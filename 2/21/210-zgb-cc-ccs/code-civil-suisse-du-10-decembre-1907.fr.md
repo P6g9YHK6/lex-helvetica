@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20020301/fr"
-version_date: "2002-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20030101/fr"
+version_date: "2003-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 26 février 2002)
+du 10 décembre 1907 (Etat le 17 décembre 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2727,9 +2727,9 @@ La procédure de constatation ou de contestation de la filiation est réglée pa
 
 ###### Art. 264[^art_264-1]
 
-Un enfant peut être adopté si les futurs parents adoptifs lui ont fourni des soins et ont pourvu à son éducation pendant au moins deux ans et si toutes les circonstances permettent de prévoir que l’établissement d’un lien de filiation servira au bien de l’enfant sans porter une atteinte inéquitable à la situation d’autres enfants des parents adoptifs.
+Un enfant peut être adopté si les futurs parents adoptifs lui ont fourni des soins et ont pourvu à son éducation pendant au moins un an et si toutes les circonstances permettent de prévoir que l’établissement d’un lien de filiation servira au bien de l’enfant sans porter une atteinte inéquitable à la situation d’autres enfants des parents adoptifs.
 
-[^art_264-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+[^art_264-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l'adoption et aux mesures de protection de l'enfant en cas d'adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
 ###### II. Adoption <br>conjointe
 
@@ -2881,13 +2881,25 @@ L’enfant mineur acquiert, en lieu et place de son droit de cité cantonal et c
 
 [^art_268a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
 
-###### III. Secret <br>de l’adoption
+###### Dbis. Secret <br>de l’adoption
 
 ###### Art. 268*b*[^art_268b-1]
 
 L’identité des parents adoptifs ne sera révélée aux parents de l’enfant qu’avec leur consentement.
 
 [^art_268b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
+
+###### Dter. Information sur l’identité <br>des parents biologiques
+
+###### Art. 268*c*[^art_268c-1]
+
+<sup>1</sup> A partir de 18 ans révolus, l’enfant peut obtenir les données relatives à l’identité de ses parents biologiques; il a le droit d’obtenir ces données avant ses 18 ans lorsqu’il peut faire valoir un intérêt légitime.
+
+<sup>2</sup> Avant de communiquer à l’enfant les données demandées, l’autorité ou l’office qui les détient en informe les parents biologiques dans la mesure du possible. Si ces derniers refusent de rencontrer l’enfant, celui-ci doit en être avisé et doit être informé des droits de la personnalité des parents biologiques.
+
+<sup>3</sup> Les cantons désignent un office approprié, qui conseille l’enfant, à sa demande.
+
+[^art_268c-1]: Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l'adoption et aux mesures de protection de l'enfant en cas d'adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
 ###### E. Action en <br>annulation
 
@@ -2921,17 +2933,19 @@ L’action doit être intentée dans les six mois à compter du jour où le moti
 
 [^art_269b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
 
-###### F. Placement <br>d’enfants en <br>vue d’adoption
+###### F. Activité d'intermédiaire en <br>vue d’adoption
 
 ###### Art. 269*c*[^art_269c-1]
 
-<sup>1</sup> Les cantons exercent la surveillance sur le placement d’enfants en vue de leur adoption future.
+<sup>1</sup> La Confédération exerce la surveillance sur l’activité d’intermédiaire en vue d’adoption.
 
-<sup>2</sup> Celui qui fait de tels placements à titre professionnel ou en relation avec sa profession doit avoir une autorisation; le placement par les organes de la tutelle est réservé.
+<sup>2</sup> Celui qui exerce l’activité d’intermédiaire à titre professionnel ou en relation avec sa profession est soumis à autorisation; le placement par les organes de tutelle est réservé.
 
-<sup>3</sup> Le Conseil fédéral édicte les prescriptions d’exécution.
+<sup>3</sup> Le Conseil fédéral édicte les dispositions d’exécution; il règle en outre, s’agissant des conditions d’autorisation et de la surveillance, la collaboration avec les autorités cantonales compétentes en matière de placement d’enfants en vue d’adoption.
 
-[^art_269c-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
+<sup>4</sup> Les décisions de l’autorité de surveillance peuvent faire l’objet d’un recours à la commission de recours en matière d’activité d’intermé-diaire en vue d’adoption.
+
+[^art_269c-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l'adoption et aux mesures de protection de l'enfant en cas d'adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
 #### Titre huitième: Des effets de la filiation[^titre_huitième_des_effets_de_la_filiatio-1]
 
@@ -3587,9 +3601,12 @@ La procédure est réglée par la législation cantonale, sous réserve des pres
 
 <sup>1</sup> Le placement d’enfants auprès de parents nourriciers est soumis à l’autorisation et à la surveillance de l’autorité tutélaire ou d’un autre office du domicile des parents nourriciers, désigné par le droit cantonal.
 
+<sup>1bis</sup> Lorsqu’un enfant est placé en vue de son adoption, une autorité cantonale unique est compétente.[^art_316-2]
+
 <sup>2</sup> Le Conseil fédéral édicte des prescriptions d’exécution.
 
 [^art_316-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+[^art_316-2]: Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l'adoption et aux mesures de protection de l'enfant en cas d'adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
 ###### IX. Collaboration dans <br>la protection <br>de la jeunesse
 
@@ -5123,7 +5140,7 @@ La réserve est:
 
 <sup>1</sup> L’un des conjoints peut, par disposition pour cause de mort, laisser au survivant l’usufruit de toute la part dévolue à leurs enfants communs.[^art_473-1]
 
-<sup>2</sup> Cet usufruit tient lieu du droit de succession attribué par la loi au conjoint survivant en concours avec ces descendants. Outre cet usufruit, la quotité disponible est d'un quart de la succession.[^art_473-2]
+<sup>2</sup> Cet usufruit tient lieu du droit de succession attribué par la loi au conjoint survivant en concours avec ces descendants. Outre cet usufruit, la quotité disponible est d’un quart de la succession.[^art_473-2]
 
 <sup>3</sup> Si le conjoint survivant se remarie, son usufruit cesse de grever pour l’avenir la partie de la succession qui, au décès du testateur, n’aurait pas pu être l’objet du legs d’usufruit selon les règles ordinaires sur les réserves des descendants.[^art_473-3]
 
@@ -10696,6 +10713,16 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 <sup>3</sup> La requête doit être présentée dans les cinq ans dès l’entrée en vigueur des nouvelles dispositions.
 
 [^art_12c-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
+
+###### 4. Activité d’intermédiaire <br>en vue d’adoption
+
+###### Art. 12*c*bis[^art_12cbis-1]
+
+<sup>1</sup> Les autorisations données par l’autorité cantonale de surveillance en matière d’activité d’intermédiaire en vue d’adoption restent valables jusqu’à leur expiration.
+
+<sup>2</sup> L’autorité cantonale de surveillance en matière d’activité d’intermédiaire en vue d’adoption transmet immédiatement à l’autorité fédérale de surveillance tous les dossiers concernant la surveillance et les procédures d’autorisation déposés dans les cinq années précédant l’entrée en vigueur de la modification du 22 juin 2001.
+
+[^art_12cbis-1]: Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l'adoption et aux mesures de protection de l'enfant en cas d'adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
 ##### IIIter. Contestation de la légitimation
 
