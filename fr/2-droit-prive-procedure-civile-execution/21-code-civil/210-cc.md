@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040701/fr"
-version_date: "2004-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20050101/fr"
+version_date: "2005-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 22 juin 2004)
+du 10 décembre 1907 (Etat le 21 décembre 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1049,7 +1049,7 @@ L’autorité cantonale compétente ou, si la fondation relève de la Confédér
 - 1. la définition et les principes de la prévoyance professionnelle et le salaire ou le revenu assuré (art. 1),
 - 2. les versements supplémentaires pour la retraite anticipée <br>(art. 13*a*, al. 8[^art_89bis-7]),
 - 3. les bénéficiaires de prestations de survivants (art. 20*a*),
-- 4. l’adaptation à l’évolution des prix des prestations réglementaires (art. 36, al. 2 et 3),
+- 4. [^art_89bis-8] l’adaptation à l’évolution des prix des prestations réglementaires (art. 36, al. 2 à 4),
 - 5. la prescription des droits et la conservation des pièces (art. 41),
 - 6. la responsabilité (art. 52),
 - 7. le contrôle (art. 53),
@@ -1068,7 +1068,7 @@ L’autorité cantonale compétente ou, si la fondation relève de la Confédér
 - 20. les dispositions pénales (art. 75 à 79),
 - 21. le rachat (art. 79*b*),
 - 22. le salaire et le revenu assurable (art. 79*c*),
-- 23. l’information des assurés (art. 86*b*).[^art_89bis-8]
+- 23. l’information des assurés (art. 86*b*).[^art_89bis-9]
 
 [^art_89bis-1]: Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958 (RO 1958 389 392; FF 1956 II 845).
 [^art_89bis-2]: RS 220
@@ -1077,7 +1077,8 @@ L’autorité cantonale compétente ou, si la fondation relève de la Confédér
 [^art_89bis-5]: Abrogé par le ch. III de la LF du 21 juin 1996 (RO 1996 3067; FF 1996 I 516 533).
 [^art_89bis-6]: RS 831.40
 [^art_89bis-7]: L’art. 13*a* entrera en vigueur en même temps qu’une 11e révision de l’AVS.
-[^art_89bis-8]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RS 831.40). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avril 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677 1700; FF 2000 2495).
+[^art_89bis-8]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635 4638; FF 2003 5835).
+[^art_89bis-9]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RS 831.40). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avril 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677 1700; FF 2000 2495).
 
 ## Livre deuxième: Droit de la famille
 
@@ -5180,7 +5181,7 @@ Pour conclure un pacte successoral, le disposant doit être majeur.
 
 ###### Art. 470
 
-<sup>1</sup> Celui qui laisse des descendants, ses père et mère ou son conjoint, a la faculté de disposer pour cause de mort. de ce qui excède le montant de leur réserve.[^art_470-1]
+<sup>1</sup> Celui qui laisse des descendants, ses père et mère ou son conjoint, a la faculté de disposer pour cause de mort de ce qui excède le montant de leur réserve.[^art_470-1]
 
 <sup>2</sup> En dehors de ces cas, il peut disposer de toute la succession.
 
@@ -5248,7 +5249,7 @@ Les assurances en cas de décès constituées sur la tête du défunt et qu’il
 
 L’héritier réservataire peut être déshérité par disposition pour cause de mort:
 
-- 1. [^art_477-1] lorsqu’il a commis un infraction pénale grave contre le défunt ou l’un de ses proches;
+- 1. [^art_477-1] lorsqu’il a commis une infraction pénale grave contre le défunt ou l’un de ses proches;
 - 2. lorsqu’il a gravement failli aux devoirs que la loi lui impose envers le défunt ou sa famille.
 
 [^art_477-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
@@ -9250,7 +9251,7 @@ Les effets de l’aliénation et de la division de l’immeuble sont régis en m
 
 ###### Art. 848[^art_848-1]
 
-<sup>1</sup> Le capital de la lettre de rente grevant un immeuble agricoles ne peut excéder la valeur de rendement.
+<sup>1</sup> Le capital de la lettre de rente grevant un immeuble agricole ne peut excéder la valeur de rendement.
 
 <sup>2</sup> Le capital de la lettre de rente grevant un immeuble non agricole ne peut excéder les trois cinquièmes de la moyenne entre la valeur de rendement non agricole et la valeur du sol et des constructions; les valeurs déterminantes sont estimées selon une procédure officielle réglée par la législation cantonale.
 
@@ -10082,6 +10083,13 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>2</sup> Il comprend le grand livre, les documents complémentaires (plan, rôle, pièces justificatives, état descriptif) et le journal.
 
+<sup>3</sup> Le registre foncier peut être tenu sur papier ou au moyen de l’informatique.[^art_942-1]
+
+<sup>4</sup> En cas de tenue informatisée du registre foncier, les données inscrites produisent des effets juridiques si elles sont correctement enregistrées dans le système et si les appareils de l’office du registre foncier en permettent la lecture sous forme de chiffres et de lettres par des procédés techniques ou sous forme de plans.[^art_942-2]
+
+[^art_942-1]: Introduit par le ch. 1 de l'annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
+[^art_942-2]: Introduit par le ch. 1 de l'annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
+
 ###### 2. Immatriculation
 
 ###### a. Immeubles <br>immatriculés
@@ -10155,6 +10163,8 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 ###### 4. Ordonnances
 
+###### a. En général
+
 ###### Art. 949
 
 <sup>1</sup> Le Conseil fédéral arrête les formulaires du registre foncier, rend les ordonnances nécessaires et peut prescrire la tenue de registres accessoires.
@@ -10163,15 +10173,25 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 [^art_949-1]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369; FF 1988 II 1293).
 
-###### 4bis. Moyens techniques <br>auxiliaires
+###### b. Tenue informatisée du <br>registre foncier
 
 ###### Art. 949*a*[^art_949a-1]
 
-<sup>1</sup> Le Conseil fédéral peut autoriser un canton à tenir le registre foncier par traitement électronique des données.
+<sup>1</sup> Le canton qui veut tenir le registre foncier au moyen de l’informatique doit obtenir une autorisation du Département fédéral de justice et police.
 
-<sup>2</sup> Le Conseil fédéral règle les conditions d’une telle tenue et les exigences qui lui sont liées.
+<sup>2</sup> Le Conseil fédéral règle:
 
-[^art_949a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
+- 1. la procédure d’autorisation;
+- 2. l’étendue et les détails techniques de la tenue du registre au moyen de l’informatique, en particulier le processus par lequel les inscriptions déploient leurs effets;
+- 3. les conditions auxquelles, le cas échéant, les communications et les transactions conduites avec le registre foncier peuvent se faire par voie électronique;
+- 4. les conditions auxquelles, le cas échéant, les données du grand livre consultables sans justification d’un intérêt peuvent être mises à la disposition du public;
+- 5. l’accès aux données, l’enregistrement des interrogations et les conditions justifiant le retrait du droit d’accès en cas d’usage abusif;
+- 6. la protection des données;
+- 7. la conservation des données à long terme et leur archivage.
+
+<sup>3</sup> Le Département fédéral de justice et police ainsi que le Département fédéral de la défense, de la protection de la population et des sports définissent des modèles de données et des interfaces uniformes pour le registre foncier et pour la mensuration cadastrale.
+
+[^art_949a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404 1409; FF 1988 III 889). Nouvelle teneur selon le ch. 1 de l'annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 
 ###### 5. Plan
 
@@ -10209,7 +10229,7 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>1</sup> L’organisation des bureaux du registre foncier, la formation des arrondissements, la nomination et le traitement des fonctionnaires, ainsi que la surveillance, sont réglés par les cantons.
 
-<sup>2</sup> Les dispositions prises par les cantons. à l’exclusion de celles qui concernent la nomination et le traitement des fonctionnaires, sont soumises à l’approbation de la Confédération.[^art_953-1]
+<sup>2</sup> Les dispositions prises par les cantons, à l’exclusion de celles qui concernent la nomination et le traitement des fonctionnaires, sont soumises à l’approbation de la Confédération.[^art_953-1]
 
 [^art_953-1]: Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369: FF 1988 II 1293).
 
@@ -10396,37 +10416,35 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 [^art_969-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
 
-##### C. Publicité du <br>registre foncier
+##### C. Publicité du registre foncier
 
 ###### I. Communication de renseignements et consultation
 
-###### Art. 970
+###### Art. 970[^art_970-1]
 
-<sup>1</sup> Chacun a le droit d’apprendre qui est inscrit comme propriétaire d’un immeuble au registre foncier.[^art_970-1]
+<sup>1</sup> Celui qui fait valoir un intérêt a le droit de consulter le registre foncier ou de s’en faire délivrer des extraits.
 
-<sup>2</sup> Celui qui justifie de son intérêt a le droit de consulter le registre foncier ou de s’en faire délivrer des extraits.[^art_970-2]
+<sup>2</sup> Toute personne a accès aux informations suivantes du grand livre:
 
-<sup>3</sup> Nul ne peut se prévaloir de ce qu’il n’a pas connu une inscription portée au registre foncier.
+- 1. la désignation de l’immeuble et son descriptif;
+- 2. le nom et l’identité du propriétaire;
+- 3. le type de propriété et la date d’acquisition.
 
-[^art_970-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
-[^art_970-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
+<sup>3</sup> Le Conseil fédéral détermine quelles autres indications, en matière de servitudes, de charges foncières et de mentions, peuvent être mises à la disposition du public sans justification d’un intérêt particulier. Ce faisant, il tient compte de la protection de la personnalité.
+
+<sup>4</sup> Nul ne peut se prévaloir de ce qu’il n’a pas connu une inscription portée au registre foncier.
+
+[^art_970-1]: Nouvelle teneur selon le ch. 1 de l'annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 
 ###### II. Publications
 
 ###### Art. 970*a*[^art_970a-1]
 
-<sup>1</sup> Les cantons publient dans un délai approprié les acquisitions de propriété immobilière. Les acquisitions faites par voie de succession ne sont pas publiées.
+<sup>1</sup> Les cantons peuvent prévoir que les acquisitions de propriété immobilière sont publiées.
 
-<sup>2</sup> La publication porte sur:
+<sup>2</sup> En cas de partage successoral, d’avancement d’hoirie, de contrat de mariage ou de liquidation du régime, la contre-prestation n’est pas publiée.
 
-- a. le numéro de l’immeuble, sa surface, sa nature et son lieu de situation ainsi que sur la nature des bâtiments mentionnés dans l’état descriptif;
-- b. les noms et le domicile ou le siège des personnes qui aliènent la propriété et de celles qui l’acquièrent;
-- c. la date de l’acquisition de la propriété par l’aliénateur;
-- d. les parts de copropriété et de propriété par étages.
-
-<sup>3</sup> Les cantons peuvent prévoir la publication d’autres données, notamment de la contre-prestation, et renoncer à publier les acquisitions de petites surfaces ou de parts de copropriété ou de propriété par étages d’importance minime. Seules les données mentionnées au deuxième alinéa peuvent être publiées en cas de partage successoral, d’avancement d’hoirie, de contrat de mariage ou de liquidation de biens.
-
-[^art_970a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
+[^art_970a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404 1409; FF 1988 III 889). Nouvelle teneur selon le ch. 1 de l'annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 
 ##### D. Effets
 
@@ -11286,7 +11304,7 @@ Les règles du présent code concernant les droits réels sont applicables, d’
 
 ##### Art. 50
 
-Les contrats conclus avant l’entrée en vigueur du code civil demeurent valables, même si les formes observée ne répondaient pas à celles de la loi nouvelle.
+Les contrats conclus avant l’entrée en vigueur du code civil demeurent valables, même si les formes observées ne répondaient pas à celles de la loi nouvelle.
 
 ### Chapitre II: Mesures d’exécution
 
@@ -11674,7 +11692,7 @@ La femme peut disposer des biens matrimoniaux dans la mesure où elle a qualité
 
 ###### Art. 204
 
-<sup>1</sup> Le femme ne peut répudier une succession qu’avec le consentement du mari.
+<sup>1</sup> La femme ne peut répudier une succession qu’avec le consentement du mari.
 
 <sup>2</sup> Si ce consentement lui est refusé, elle peut recourir à l’autorité tutélaire.
 
