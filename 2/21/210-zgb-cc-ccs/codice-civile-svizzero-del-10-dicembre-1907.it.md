@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040601/it"
-version_date: "2004-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040701/it"
+version_date: "2004-07-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 4 maggio 2004)
+del 10 dicembre 1907 (Stato 22 giugno 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -25,8 +25,8 @@ decreta:
 
 Codice civile svizzero
 
-[^preamble-1]: RU 24 233, 27 263 e CS 2 3 ? [CS 1 3]. A questa disposizione corrisponde ora l’art. 122 della Cost. federale del 18 apr. 1999 (RS 101).
-[^preamble-2]: Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RS 272).
+[^preamble-1]: Questa disposizione corrisponde all’art. 122 della Cost. federale del 18 apr. 1999 (RS 101).
+[^preamble-2]: Nuovo testo giusta il n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
 
 ## Titolo preliminare
 
@@ -198,7 +198,7 @@ Gli atti di chi è incapace di discernimento non producono alcun effetto giuridi
 
 <sup>1</sup> Il grado della parentela è determinato dal numero delle generazioni.[^art_20-1]
 
-<sup>2</sup> Due persone sono fra loro parenti in linea retta se una discende dall’altra; sono parenti in linea collaterale se discendono da un autore comune, ma non l’una dall’altra.
+<sup>2</sup> Due persone sono fra loro parenti in linea retta se una discende <br>dall’altra; sono parenti in linea collaterale se discendono da un autore comune, ma non l’una dall’altra.
 
 [^art_20-1]: Nuovo testo giusta il n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653 2663; FF 1971 II 85).
 
@@ -372,7 +372,7 @@ La dimora in un luogo allo scopo di frequentarvi le scuole e il collocamento in 
 
 ###### Art. 28*h*[^art_28h-1]
 
-<sup>1</sup> Il testo della risposta deve limitarsi concisamente all’oggetto dell’esposizione di fatti contestata.
+<sup>1</sup> Il testo della risposta deve limitarsi concisamente all’oggetto <br>dell’esposizione di fatti contestata.
 
 <sup>2</sup> La risposta può essere rifiutata se è manifestamente inesatta o contraria alla legge o ai buoni costumi.
 
@@ -524,7 +524,7 @@ L’istanza cade se, entro il termine indicato, la persona sparita od assente si
 
 ###### Art. 39
 
-<sup>1</sup> Per la documentazione dello stato civile si tengono appositi registri.
+<sup>1</sup> Per la documentazione dello stato civile si tengono appositi registri elettronici.[^art_39-1]
 
 <sup>2</sup> Lo stato civile comprende in particolare i dati seguenti:
 
@@ -534,7 +534,9 @@ L’istanza cade se, entro il termine indicato, la persona sparita od assente si
 - 4. i diritti di attinenza cantonali e comunali;
 - 5. la cittadinanza nazionale.
 
-###### II. Obbligo di notificazione e protezione dei dati
+[^art_39-1]: Nuovo testo giusta il n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
+
+###### II. Obbligo di notificazione
 
 ###### Art. 40
 
@@ -542,7 +544,9 @@ L’istanza cade se, entro il termine indicato, la persona sparita od assente si
 
 <sup>2</sup> Esso può prescrivere che per le infrazioni all’obbligo di notificazione sia comminata una multa.
 
-<sup>3</sup> Esso provvede nell’ambito degli atti dello stato civile alla tutela della personalità e dei diritti fondamentali delle persone i cui dati sono oggetto di elaborazione.
+<sup>3</sup> …[^art_40-1]
+
+[^art_40-1]: Abrogato dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), con effetto dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
 
 ###### III. Prova di dati non controversi
 
@@ -567,6 +571,28 @@ L’istanza cade se, entro il termine indicato, la persona sparita od assente si
 ###### Art. 43
 
 Le autorità dello stato civile rettificano d’ufficio errori che dipendono da sbaglio o disattenzione manifesti.
+
+##### V. Protezione e divulgazione dei dati
+
+###### Art. 43*a*[^art_43a-1]
+
+<sup>1</sup> Il Consiglio federale provvede, nell’ambito della documentazione dello stato civile, alla tutela della personalità e dei diritti fondamentali delle persone i cui dati sono oggetto di elaborazione.
+
+<sup>2</sup> Disciplina la divulgazione di dati a privati che possono dimostrare un interesse diretto degno di protezione.
+
+<sup>3</sup> Designa le autorità estranee allo stato civile cui sono divulgati, regolarmente o su richiesta, i dati necessari all’adempimento dei loro compiti legali. È fatta salva la divulgazione di dati in virtù di prescrizioni previste da una legge cantonale.
+
+<sup>4</sup> Hanno accesso mediante procedura di richiamo ai dati necessari alla verifica dell’identità di una persona:
+
+- 1. le autorità di rilascio ai sensi della legge federale del 22 giugno 2001[^art_43a-2] sui documenti d’identità dei cittadini svizzeri;
+- 2. il servizio federale competente per la gestione del sistema di ricerca informatizzato di polizia di cui all’articolo 351bis del Codice penale[^art_43a-3] e i servizi di filtraggio dei corpi di polizia cantonali e comunali collegati a tale sistema;
+- 3. il servizio federale competente per la gestione del casellario giudiziale informatizzato di cui all’articolo 359 del Codice penale;
+- 4. il servizio federale competente per la ricerca di persone scomparse[^art_43a-4].
+
+[^art_43a-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
+[^art_43a-2]: RS 143.1
+[^art_43a-3]: RS 311.0
+[^art_43a-4]: Attualmente l’Ufficio federale di polizia.
 
 ##### B. Organizzazione
 
@@ -599,7 +625,26 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 - 4. decide circa il riconoscimento e la trascrizione dei fatti concernenti lo stato civile avvenuti all’estero, nonché delle decisioni relative allo stato civile prese da autorità estere;
 - 5. assicura la formazione e il perfezionamento delle persone operanti nell’ambito dello stato civile.
 
-<sup>3</sup> La Confederazione esercita l’alta vigilanza.
+<sup>3</sup> La Confederazione esercita l’alta vigilanza. Può impugnare le decisioni degli ufficiali dello stato civile e delle autorità di vigilanza mediante i rimedi giuridici cantonali.[^art_45-1]
+
+[^art_45-1]: Nuovo testo giusta il n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
+
+##### I*a*. Banca dati centrale
+
+###### Art. 45*a*[^art_45a-1]
+
+<sup>1</sup> La Confederazione gestisce per i Cantoni una banca dati centrale.
+
+<sup>2</sup> La banca dati è finanziata dai Cantoni. I costi sono ripartiti in base al numero di abitanti.
+
+<sup>3</sup> Nei limiti della legge e con la partecipazione dei Cantoni, il Consiglio federale disciplina:
+
+- 1. la procedura di collaborazione;
+- 2. i diritti di accesso delle autorità dello stato civile;
+- 3. le misure organizzative e tecniche necessarie per garantire la protezione e la sicurezza dei dati;
+- 4. l’archiviazione.
+
+[^art_45a-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
 
 ###### II. Responsabilità
 
@@ -640,6 +685,14 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 <sup>3</sup> Per garantire un’esecuzione tecnicamente corretta il Consiglio federale può stabilire esigenze minime per la formazione e il perfezionamento delle persone operanti nell’ambito dello stato civile, nonché per il tasso d’occupazione degli ufficiali dello stato civile.
 
 <sup>4</sup> Stabilisce gli emolumenti da riscuotere in materia di stato civile.
+
+<sup>5</sup> Determina a quali condizioni è possibile procedere per via elettronica:
+
+- 1. alla notificazione di fatti dello stato civile;
+- 2. al rilascio di dichiarazioni concernenti lo stato civile;
+- 3. alla notificazione di comunicazioni e al rilascio di estratti dei registri.[^art_48-1]
+
+[^art_48-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
 
 ###### II. Diritto <br>cantonale
 
@@ -947,7 +1000,7 @@ La fondazione può essere contestata dagli eredi o creditori del fondatore al pa
 
 L’autorità cantonale competente o, per le fondazioni soggette alla sorveglianza della Confederazione, il Consiglio federale[^art_85-1] può, sopra proposta dell’autorità di vigilanza e sentito l’organo superiore della fondazione, modificarne l’organismo, quando ciò sia urgentemente richiesto per la conservazione del patrimonio o per il mantenimento del fine.
 
-[^art_85-1]: Ora: il Dip. competente del CF (art. 47 della L del 21 marzo 1997 sull’organizzazione dell’amministrazione – RS 172.010). Contro le decisioni del Dip. e quelle delle autorità cantonali di vigilanza è ammissibile il ricorso al TF (art. 97 e segg. OG – RS 173.110).
+[^art_85-1]: Ora: il Dip. competente del CF (art. 47 della L del 21 mar. 1997 sull’organizzazione dell’amministrazione – RS 172.010). Contro le decisioni del Dip. e quelle delle autorità cantonali di vigilanza è ammissibile il ricorso al TF (art. 97 e segg. OG – RS 173.110).
 
 ###### II. Del fine
 
@@ -1002,28 +1055,28 @@ L’autorità cantonale competente o, per le fondazioni soggette alla sorveglian
 <sup>6</sup> Per le fondazioni di previdenza a favore del personale che operano nel campo della previdenza professionale per la vecchiaia, i superstiti e l’invalidità vigono inoltre le seguenti disposizioni della legge federale del 25 giugno 1982[^art_89bis-5] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità concernenti:
 
 - 1. la definizione e i principi della previdenza professionale nonché il salario o reddito assicurabile (art. 1),
-- 2. gli acquisti supplementari per il prelievo anticipato della prestazione di vecchiaia (art. 13a cpv. 8[^art_89bis-6]),
-- 3. i beneficiari di prestazioni per i superstiti (art. 20a),
+- 2. gli acquisti supplementari per il prelievo anticipato della prestazione di vecchiaia (art. 13*a* cpv. 8[^art_89bis-6]),
+- 3. i beneficiari di prestazioni per i superstiti (art. 20*a*),
 - 4. l’adeguamento delle prestazioni regolamentari all’evoluzione dei prezzi (art. 36 cpv. 2 e 3),
 - 5. la prescrizione dei diritti e la conservazione di documenti (art. 41),
 - 6. la responsabilità (art. 52),
 - 7. il controllo (art. 53),
-- 8. i conflitti di interesse (art. 53a),
-- 9. la liquidazione parziale o totale (art. 53b–53d),
-- 10. lo scioglimento dei contratti (art. 53e),
-- 11. il fondo di garanzia (art. 56 cpv. 1 lett. c e cpv. 2–5, 56a, 57 <br>e 59),
+- 8. i conflitti di interesse (art. 53*a*),
+- 9. la liquidazione parziale o totale (art. 53*b*–53*d*),
+- 10. lo scioglimento dei contratti (art. 53*e*),
+- 11. il fondo di garanzia (art. 56 cpv. 1 lett. c e cpv. 2–5, 56*a*, 57 <br>e 59),
 - 12. la vigilanza (art. 61, 62 e 64),
 - 13. gli emolumenti (art. 63a),
 - 14. la sicurezza finanziaria (art. 65 cpv. 1 e 3, 66 cpv. 4, 67 e 69),
-- 15. la trasparenza (art. 65a),
-- 16. le riserve (art. 65b),
+- 15. la trasparenza (art. 65*a*),
+- 16. le riserve (art. 65*b*),
 - 17. i contratti assicurativi tra istituti di previdenza e istituti d’assicurazione (art. 68 cpv. 3 e 4),
 - 18. l’amministrazione del patrimonio (art. 71),
 - 19. il contenzioso (art. 73 e 74),
 - 20. le disposizioni penali (art. 75–79),
-- 21. il riscatto (art. 79b),
-- 22. il salario assicurabile e il reddito assicurabile (art. 79c),
-- 23. l’informazione degli assicurati (art. 86b).[^art_89bis-7]
+- 21. il riscatto (art. 79*b*),
+- 22. il salario assicurabile e il reddito assicurabile (art. 79*c*),
+- 23. l’informazione degli assicurati (art. 86*b*).[^art_89bis-7]
 
 [^art_89bis-1]: Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393 395).
 [^art_89bis-2]: RS 220
@@ -1031,7 +1084,7 @@ L’autorità cantonale competente o, per le fondazioni soggette alla sorveglian
 [^art_89bis-4]: Abrogato dal n. III della LF del 21 giu. 1996 (RU 1996 3067; FF 1996 I 493 509).
 [^art_89bis-5]: RS 831.40
 [^art_89bis-6]: L’art. 13*a* entrerà in vigore con una 11<sup>a</sup> revisione dell’AVS.
-[^art_89bis-7]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.40). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 ( ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677 1699; FF 2000 2431).
+[^art_89bis-7]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.40). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677 1699; FF 2000 2431).
 
 ## Libro secondo: Del diritto di famiglia
 
@@ -1651,7 +1704,7 @@ La convenzione o la sentenza che fissa contributi di mantenimento deve menzionar
 
 #### Titolo quinto[^titolo_quinto_degli_effetti_del_matrimon-1]: Degli effetti del matrimonio in generale
 
-[^titolo_quinto_degli_effetti_del_matrimon-1]: Nuovo testo del titolo quinto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119). Vedi anche gli art. 8–8b del titolo finale, qui di seguito.
+[^titolo_quinto_degli_effetti_del_matrimon-1]: Nuovo testo del titolo quinto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119). Vedi anche gli art. 8–8*b* del titolo finale, qui di seguito.
 
 ##### A. Unione coniugale; diritti doveri dei <br>coniugi
 
@@ -1852,7 +1905,7 @@ Se un coniuge non adempie il suo obbligo di mantenimento, il giudice può ordina
 
 #### Titolo sesto[^titolo_sesto_del_regime_dei_beni_fra_i_c-1]: Del regime dei beni fra i coniugi
 
-[^titolo_sesto_del_regime_dei_beni_fra_i_c-1]: Nuovo testo del titolo sesto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119). Vedi anche gli art. 9–11a del titolo finale, qui di seguito.
+[^titolo_sesto_del_regime_dei_beni_fra_i_c-1]: Nuovo testo del titolo sesto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119). Vedi anche gli art. 9–11*a* del titolo finale, qui di seguito.
 
 ##### Capo primo: Disposizioni generali
 
@@ -3151,7 +3204,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 <sup>2</sup> Se la filiazione è stabilita, il convenuto può essere obbligato a depositare o pagare provvisoriamente adeguati contributi.
 
-<sup>3</sup> Il deposito avviene mediante versamento a un istituto finanziario designato dal giudice.
+<sup>3</sup> Il deposito avviene mediante versamento a un istituto finanziario <br>designato dal giudice.
 
 [^art_281-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
@@ -3169,7 +3222,7 @@ Se l’azione di mantenimento è proposta con quella di paternità e la paternit
 
 ###### Art. 283[^art_283-1]
 
-Quando la paternità sia presunta e la presunzione non possa essere infirmata da prove rapidamente esperibili, il convenuto, ad istanza dell’attore, deve già prima della sentenza pagare adeguati contributi per il mantenimento del figlio.
+Quando la paternità sia presunta e la presunzione non possa essere infirmata da prove rapidamente esperibili, il convenuto, ad istanza <br>dell’attore, deve già prima della sentenza pagare adeguati contributi per il mantenimento del figlio.
 
 [^art_283-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
@@ -4702,7 +4755,7 @@ Il consenso dell’autorità di vigilanza, previa decisione dell’autorità tut
 - 3. l’acquisto o la liquidazione di un negozio e l’entrata in una società con responsabilità personale illimitata o con considerevole partecipazione di capitale;
 - 4. i contratti di vitalizio e di rendita vitalizia;
 - 5. l’accettazione o la rinuncia di un’eredità e la stipulazione di contratti successori;
-- 6. [^art_422-1] ...
+- 6. ...[^art_422-1]
 - 7. i contratti fra il tutelato e il suo tutore.
 
 [^art_422-1]: Abrogati dal n. I 4 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1).
@@ -8145,7 +8198,7 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 <sup>2</sup> Per l’acquisto dell’usufrutto su cose mobili e fondi e per l’iscrizione valgono, salvo disposizione contraria, le prescrizioni circa la proprietà.
 
-###### 2. Usufrutto legale
+###### 2. ...
 
 ###### Art. 747[^art_747-1]
 
@@ -8417,7 +8470,7 @@ Le disposizioni circa l’usufrutto delle selve sono applicabili per analogia ag
 
 <sup>3</sup> Soggiace alle disposizioni circa l’usufrutto, in quanto la legge non disponga altrimenti.
 
-###### II. Diritto dell’usuario
+###### II. Diritto <br>dell’usuario
 
 ###### Art. 777
 
@@ -8531,7 +8584,7 @@ Le disposizioni sull’esercizio del diritto di riversione sono applicabili a og
 
 ###### Art. 779*i*[^art_779i-1]
 
-<sup>1</sup> Il proprietario del fondo può domandare a qualunque superficiario di garantire il canone del diritto di superficie mediante una ipoteca dell’importo massimo di tre prestazioni annue costituita sul diritto di superficie intavolato nel registro fondiario.
+<sup>1</sup> Il proprietario del fondo può domandare a qualunque superficiario di garantire il canone del diritto di superficie mediante una ipoteca <br>dell’importo massimo di tre prestazioni annue costituita sul diritto di superficie intavolato nel registro fondiario.
 
 <sup>2</sup> Se il canone non consta di prestazioni annue uguali, l’ipoteca è iscritta per l’importo che, ripartendo uniformemente il canone, rappresenta tre prestazioni annue.
 
@@ -9787,7 +9840,7 @@ Il pegno è costituito con la consegna dell’oggetto impegnato all’istituto e
 
 <sup>3</sup> Questa facoltà spetta all’interessato, dopo sei mesi dalla scadenza, anche se l’istituto si è espressamente riservato di riconsegnare l’oggetto soltanto contro restituzione della polizza.
 
-###### 2. Diritto dell’istituto
+###### 2. Diritto <br>dell’istituto
 
 ###### Art. 913
 
@@ -10328,7 +10381,7 @@ Un’annotazione non impedisce l’iscrizione di un diritto di grado posteriore.
 
 <sup>2</sup> Se però il titolo giuridico è stabilito e si tratta solo di completare la prova del diritto di disporre, si può far luogo ad un’iscrizione provvisoria col consenso del proprietario o per ordine del giudice.
 
-###### IV. Modo dell’iscrizione
+###### IV. Modo <br>dell’iscrizione
 
 ###### 1. In genere
 
@@ -10520,9 +10573,19 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 
 <sup>3</sup> Le procedure in corso al momento dell’entrata in vigore del Codice civile saranno ricominciate secondo le disposizioni della legge nuova, tenuto calcolo del tempo già trascorso, oppure, a richiesta degli interessati, saranno proseguite secondo la legge anteriore, osservati i termini della medesima.
 
-##### III. Persone giuridiche
+##### II*a*. Banca dati centrale dello stato civile
 
 ###### Art. 6*a*[^art_6a-1]
+
+<sup>1</sup> Il Consiglio federale disciplina il passaggio alla gestione elettronica dei registri.
+
+<sup>2</sup> La Confederazione si assume le spese d’investimento fino a 5 milioni di franchi.
+
+[^art_6a-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
+
+##### III. Persone giuridiche
+
+###### Art. 6*b*[^art_6b-1]
 
 <sup>1</sup> Le organizzazioni corporative, gli istituti e le fondazioni che hanno acquisito la personalità giuridica sotto la legge precedente, la conservano sotto questo codice, anche se non potessero acquistarla secondo le sue disposizioni.
 
@@ -10530,7 +10593,7 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 
 <sup>3</sup> I diritti inerenti alla personalità sono determinati per tutte le persone giuridiche da questo codice, dal momento della sua entrata in vigore.
 
-[^art_6a-1]: Originario art. 7
+[^art_6b-1]: Originario art. 7 e art. 6*a*.
 
 #### C. Diritto di famiglia
 
@@ -11151,9 +11214,9 @@ Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codi
 
 <sup>1</sup> Di regola la misurazione del terreno deve precedere l’impianto del registro fondiario.
 
-<sup>2</sup> Tuttavia questo può essere introdotto anche prima con l’autorizzazione della Confederazione[^art_40-1], in quanto esistano registri d’estimo sufficienti.
+<sup>2</sup> Tuttavia questo può essere introdotto anche prima con l’autorizzazione della Confederazione[^art_40-2], in quanto esistano registri d’estimo sufficienti.
 
-[^art_40-1]: Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
+[^art_40-2]: Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
 
 ###### c. Epoca dell’esecuzione
 
@@ -11193,13 +11256,13 @@ Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codi
 
 ###### 4. Diritti reali soppressi
 
-###### Art. 45[^art_45-1]
+###### Art. 45[^art_45-2]
 
 <sup>1</sup> I diritti reali che non potrebbero più essere costituiti secondo le disposizioni sul registro fondiario, come le piante nel fondo altrui, i diritti di anticresi e simili non vi possono essere iscritti, ma vi devono essere menzionati in modo opportuno.
 
 <sup>2</sup> Estinguendosi per qualsiasi causa, questi diritti eccezionali non possono più essere ristabiliti.
 
-[^art_45-1]: Nuovo testo giusta il n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009 1022; FF 1962 1809).
+[^art_45-2]: Nuovo testo giusta il n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009 1022; FF 1962 1809).
 
 ###### 5. Introduzione del registro <br>differita
 
@@ -11382,7 +11445,7 @@ Il Codice federale delle obbligazioni del 14 giugno 1881[^art_60-4].
 
 I coniugi sono sottoposti al regime dell’unione dei beni in quanto non abbiano altrimenti disposto per convenzione matrimoniale o non sia loro applicato il regime eccezionale.
 
-##### B. Regime convenzionale
+##### B. Regime <br>convenzionale
 
 ###### I. Scelta del regime
 
