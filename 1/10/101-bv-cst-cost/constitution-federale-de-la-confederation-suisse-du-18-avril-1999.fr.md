@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20030401/fr"
-version_date: "2003-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20030801/fr"
+version_date: "2003-08-01"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 15 octobre 2002)
+du 18 avril 1999 (Etat le 15 juillet 2003)
 
 Préambule
 
@@ -1152,16 +1152,15 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>3</sup> La Confédération peut légiférer afin de lutter contre l’octroi d’avantages fiscaux injustifiés.
 
-#### Art. 130 Taxe sur la valeur ajoutée[^art_130taxe-1]*
+#### Art. 130 Taxe sur la valeur ajoutée*
 
 <sup>1</sup> La Confédération peut percevoir une taxe sur la valeur ajoutée, d’un taux maximal de 6,5 %, sur les livraisons de biens et les prestations de services, y compris les livraisons à soi-même, ainsi que sur les importations.
 
 2 5 % du produit de cette taxe sont affectés à des mesures en faveur des classes inférieures de revenus.
 
-<sup>3</sup> Si, par suite de l’évolution de la pyramide des âges, le financement de l’assurance-vieillesse, survivants et invalidité n’est plus assuré, la Confédération peut dans une loi fédérale, relever d’un point au plus le taux de la taxe sur la valeur ajoutée[^art_130taxe-2].
+<sup>3</sup> Si, par suite de l’évolution de la pyramide des âges, le financement de l’assurance-vieillesse, survivants et invalidité n’est plus assuré, la Confédération peut dans une loi fédérale, relever d’un point au plus le taux de la taxe sur la valeur ajoutée[^art_130taxe-1].
 
-[^art_130taxe-1]: * avec disposition transitoire
-[^art_130taxe-2]: Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 1 à 3 de la loi du 2 sept. 1999 sur la TVA, dans la teneur du 23 déc. 1999 (RS 641.20), qui fixe avec effet au 1er janv. 2001, le taux ordinaire à 7,6 %, le taux réduit à 2,4 %, et jusqu’au 31 déc. 2003 le taux spécial grevant les prestations du secteur de l’hébergement, à 3,6 %.
+[^art_130taxe-1]: Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 1 à 3 de la loi du 2 sept. 1999 sur la TVA (RS 641.20) qui fixe, avec effet au 1er janv. 2001, le taux ordinaire à 7,6 %, le taux réduit à 2,4 % et jusqu’au 31 déc. 2006, le taux spécial grevant les prestations du secteur de l’hébergement à 3,6 %.
 
 #### Art. 131 Impôts à la consommation spéciaux*
 
@@ -1217,11 +1216,23 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 #### Art. 138 Initiative populaire tendant à la révision totale de la Constitution
 
-1 100 000 citoyens et citoyennes ayant le droit de vote peuvent proposer la révision totale de la Constitution.
+1 100 000 citoyens et citoyennes ayant le droit de vote peuvent, dans un délai de 18 mois à compter de la publication officielle de leur initiative, proposer la révision totale de la Constitution.[^art_138initiative-1]
 
 <sup>2</sup> Cette proposition est soumise au vote du peuple.
 
-#### Art. 139 Initiative populaire tendant à la révision partielle de la Constitution
+[^art_138initiative-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+
+#### Art. 139 (nouveau)[^art_139-1] Initiative populaire rédigée tendant à la révision partielle de la Constitution
+
+1 100 000 citoyens et citoyennes ayant le droit de vote peuvent, dans un délai de 18 mois à compter de la publication officielle de leur initiative, demander la révision partielle de la Constitution sous la forme d’un projet rédigé.
+
+<sup>2</sup> Lorsqu’une initiative populaire ne respecte pas le principe de l’unité de la forme, celui de l’unité de la matière ou les règles impératives du droit international, l’Assemblée fédérale la déclare totalement ou partiellement nulle.
+
+<sup>3</sup> L’initiative est soumise au vote du peuple et des cantons. L’Assemblée fédérale en recommande l’acceptation ou le rejet. Elle peut lui opposer un contre-projet.
+
+[^art_139-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+
+#### Art. 139 (ancien)[^art_139-2] Initiative populaire tendant à la révision partielle de la Constitution
 
 1 100 000 citoyens et citoyennes ayant le droit de vote peuvent demander la révision partielle de la Constitution.
 
@@ -1231,9 +1242,25 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 <sup>4</sup> Si l’Assemblée fédérale approuve une initiative populaire conçue en termes généraux, elle élabore la révision partielle dans le sens de l’initiative et la soumet au vote du peuple et des cantons. Si elle rejette l’initiative, elle la soumet au vote du peuple, qui décide s’il faut lui donner suite. En cas d’acceptation par le peuple, l’Assemblée fédérale élabore le projet demandé par l’initiative.
 
-<sup>5</sup> Toute initiative présentée sous la forme d’un projet rédigé est soumise au vote du peuple et des cantons. L’Assemblée fédérale en recommande l’acceptation ou le rejet. Dans ce dernier cas, elle peut lui opposer un contre-projet.
+<sup>5</sup> …
 
-<sup>6</sup> Le peuple et les cantons votent simultanément sur l’initiative et sur le contre-projet. Le corps électoral peut approuver les deux projets à la fois. Il peut indiquer quel projet l’emporte au cas où les deux seraient acceptés; si l’un des projets obtient la majorité des votants et l’autre la majorité des cantons, aucun des deux n’entre en vigueur.
+<sup>6</sup> Le peuple et les cantons votent simultanément sur l’initiative et sur le contre-projet. Le corps électoral peut approuver les deux projets à la fois. ...
+
+[^art_139-2]: Ces dispositions restent pour l’instant applicables et l’initiative populaire conçue en termes généraux est encore possible (voir ch. II de l’AF du 19 juin 2003 – RO 2003 1953).
+
+#### Art. 139*a*[^art_139a-1]
+
+[^art_139a-1]: Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Cet article n’est pas encore en vigueur.
+
+#### Art. 139*b*[^art_139bproc-1] Procédure applicable lors du vote sur une initiative et <br>son contre-projet
+
+<sup>1</sup> …
+
+<sup>2</sup> Ils peuvent approuver les deux projets à la fois. Ils peuvent indiquer, en réponse à la question subsidiaire, le projet auquel ils donnent la préférence au cas où les deux seraient acceptés.
+
+<sup>3</sup> S’agissant des modifications constitutionnelles qui ont été approuvées, si, en réponse à la question subsidiaire, l’un des projets obtient la majorité des voix des votants, et l’autre la majorité des voix des cantons, le projet qui entre en vigueur est celui qui, en réponse à la question subsidiaire, a enregistré la plus forte somme des pourcentages des voix des votants et des voix des cantons.
+
+[^art_139bproc-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur pour les al. 2 et 3 depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525). L’al. 1 entre en vigueur à une date ultérieure.
 
 #### Art. 140 Référendum obligatoire
 
@@ -1251,7 +1278,7 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 #### Art. 141 Référendum facultatif
 
-<sup>1</sup> Sont soumis au vote du peuple, à la demande de 50 000 citoyens et citoyennes ayant le droit de vote ou de huit cantons:
+<sup>1</sup> Si 50 000 citoyens et citoyennes ayant le droit de vote ou huit cantons le demandent dans les 100 jours à compter de la publication officielle de l’acte, sont soumis au vote du peuple:[^art_141r-1]
 
 - a. les lois fédérales;
 - b. les lois fédérales déclarées urgentes dont la durée de validité dépasse un an;
@@ -1259,9 +1286,21 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 - d. les traités internationaux qui:
   - 1. sont d’une durée indéterminée et ne sont pas dénonçables;
   - 2. prévoient l’adhésion à une organisation internationale;
-  - 3. entraînent une unification multilatérale du droit.
+  - 3. [^art_141r-2] contiennent des dispositions importantes fixant des règles de droit ou dont la mise en œuvre exige l’adoption de lois fédérales.
 
-<sup>2</sup> L’Assemblée fédérale peut soumettre d’autres traités internationaux au référendum facultatif.
+<sup>2</sup> …[^art_141r-3]
+
+[^art_141r-1]: Acceptée en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+[^art_141r-2]: Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+[^art_141r-3]: Abrogé en votation populaire du 9 fév. 2003, avec effet au 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+
+#### Art. 141*a*[^art_141amise-1] Mise en œuvre des traités internationaux
+
+<sup>1</sup> Lorsque l’arrêté portant approbation d’un traité international est soumis au référendum obligatoire, l’Assemblée fédérale peut y intégrer les modifications constitutionnelles liées à la mise en œuvre du traité.
+
+<sup>2</sup> Lorsque l’arrêté portant approbation d’un traité international est sujet au référendum, l’Assemblée fédérale peut y intégrer les modifications de lois liées à la mise en œuvre du traité.
+
+[^art_141amise-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784).
 
 #### Art. 142 Majorités requises
 
@@ -1364,6 +1403,15 @@ L’Assemblée fédérale dispose des Services du parlement. Elle peut faire app
 <sup>1</sup> Le Conseil national et le Conseil des Etats délibèrent séparément.
 
 <sup>2</sup> Les décisions de l’Assemblée fédérale requièrent l’approbation des deux conseils.
+
+<sup>3</sup> La loi prévoit de garantir, en cas de divergences entre les deux conseils, qu’un arrêté soit pris sur:
+
+- a. la validité ou la nullité partielle d’une initiative populaire;
+- b. ...
+- c. ...
+- d. le budget ou ses suppléments.[^art_156d-1]
+
+[^art_156d-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur pour les let. a et d depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525). Les let. b et c entrent en vigueur à une date ultérieure.
 
 ##### Art. 157 Délibérations communes
 
@@ -1656,7 +1704,7 @@ Le Tribunal fédéral et les autres autorités sont tenus d’appliquer les lois
 
 <sup>3</sup> La loi peut instituer d’autres autorités judiciaires de la Confédération.
 
-[^art_191aautres-1]: Accepté en votation populaire du 12 mars 2000, en vigueur pour l’al. 1 depuis le 1er avril 2003 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002 – RO 2002 3148 3147; FF 1997 I , 1999 7834, 2000 2656, 2001 3764). Les autres alinéas entrent en vigueur à une date ultérieure.
+[^art_191aautres-1]: Accepté en votation populaire du 12 mars 2000, en vigueur pour l’al. 1 depuis le 1er avril 2003 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002 – RO 2002 3148 3147; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000). Les autres alinéas entrent en vigueur à une date ultérieure.
 
 ## Titre 6: Révision de la Constitution et dispositions transitoires
 
@@ -1815,7 +1863,7 @@ Les assurés qui font partie de la génération d’entrée et qui, pour cette r
 
 <sup>9</sup> Si l’excédent de dépenses dépasse à nouveau 2 % des recettes, le montant excédentaire devra être ramené à ce taux au cours de l’exercice suivant. Si la conjoncture économique l’exige, l’Assemblée fédérale peut proroger le délai de deux ans au plus par le biais d’une ordonnance. Au reste, la procédure prévue aux al. 4 à 8 est applicable.
 
-<sup>10</sup> La présente disposition transitoire reste en vigueur jusqu’à ce qu’elle soit remplacée par des mesures de droit constitutionnel visant à limiter le déficit et l’endet-tement.
+<sup>10</sup> La présente disposition transitoire reste en vigueur jusqu’à ce qu’elle soit remplacée par des mesures de droit constitutionnel visant à limiter le déficit et l’endettement.
 
 13\. Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
 
@@ -1898,7 +1946,7 @@ Jusqu’à la nouvelle réglementation de la péréquation financière entre les
 [^art_196dispositions-4]: RS 822.11
 [^art_196dispositions-5]: Il s’agit de l’art. 126, dans la teneur du 18 avril 1999.
 [^art_196dispositions-6]: RS 313.0
-[^art_196dispositions-7]: Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 2 de la loi du 2 sept. 1999 sur la TVA, dans la teneur du 23 déc. 1999 (RS 641.20), pour les prestations du secteur de l’hébergement, qui fixe ce taux spécial à 3,6 % jusqu’au 31 déc. 2003.
+[^art_196dispositions-7]: Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 2 de la loi du 2 sept. 1999 sur la TVA (RS 641.20) qui fixe, pour les prestations du secteur de l’hébergement, ce taux spécial à 3,6 % jusqu’au 31 déc. 2006.
 
 #### Art. 197[^art_197dispositions-1] Dispositions transitoires après acceptation de la Constitution <br>du 18 avril 1999
 
@@ -1906,23 +1954,23 @@ Jusqu’à la nouvelle réglementation de la péréquation financière entre les
 
 <sup>1</sup> La Suisse adhère à l’Organisation des Nations Unies (ONU).
 
-<sup>2</sup> Le Conseil fédéral est autorisé à adresser au Secrétaire général de l’ONU une demande d’admission de la Suisse et une déclaration d’acceptation des obligations de la Charte des Nations Unies.
+<sup>2</sup> Le Conseil fédéral est autorisé à adresser au Secrétaire général de l’ONU une demande d’admission de la Suisse et une déclaration d’acceptation des obligations de la Charte des Nations Unies[^art_197dispositions-2].
 
-Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-2]
+Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-3]
 
 Dispositions finales de l’arrêté fédéral du 18 décembre 1998
 
 II
 
-<sup>1</sup> La Constitution fédérale de la Confédération suisse du 29 mai 1874[^art_197dispositions-3] est abrogée.
+<sup>1</sup> La Constitution fédérale de la Confédération suisse du 29 mai 1874[^art_197dispositions-4] est abrogée.
 
 <sup>2</sup> Les dispositions constitutionnelles suivantes, qui doivent être converties en normes légales, restent applicables jusqu’à l’entrée en vigueur de ces normes:
 
-a. Art. 32quater, al. 6[^art_197dispositions-4]
+a. Art. 32quater, al. 6[^art_197dispositions-5]
 
 Le colportage et les autres modes de vente ambulante des boissons spiritueuses sont interdits.
 
-b. Art. 36quinquies, al. 1, 1re phrase, al. 2, phrases 2 à 5 et al. 4, 2e phrase[^art_197dispositions-5]
+b. Art. 36quinquies, al. 1, 1re phrase, al. 2, phrases 2 à 5 et al. 4, 2e phrase[^art_197dispositions-6]
 
 <sup>1</sup> La Confédération perçoit pour l’utilisation des routes nationales de première et de deuxième classe une redevance annuelle de 40 francs sur les véhicules automobiles et les remorques immatriculés en Suisse ou à l’étranger dont le poids total ne dépasse pas 3,5 t pour chacune de ces deux catégories de véhicules. ...
 
@@ -1930,7 +1978,7 @@ b. Art. 36quinquies, al. 1, 1re phrase, al. 2, phrases 2 à 5 et al. 4, 2e phras
 
 <sup>4</sup> ... La loi pourra aussi étendre la perception de la redevance à d’autres catégories de véhicules qui ne sont pas soumises à la redevance sur le trafic des poids lourds.
 
-c. Art. 121bis, al. 1, 2 et 3, phrases 1 et 2[^art_197dispositions-6]
+c. Art. 121bis, al. 1, 2 et 3, phrases 1 et 2[^art_197dispositions-7]
 
 <sup>1</sup> Lorsque l’Assemblée fédérale élabore un contre-projet, trois questions seront soumises aux électeurs sur le même bulletin de vote. Chaque électeur peut déclarer sans réserve:
 
@@ -2089,7 +2137,7 @@ Armes 107
 Arrêté fédéral
 
 - – forme des actes 163
-- – référendum facultatif 141
+- – référendum facultatif 141, 141*a*
 
 Art 69
 
@@ -2223,7 +2271,7 @@ Bourses d’études 66
 
 Branches économiques 103, 196 ch. 7
 
-Budget 126, 167, 183
+Budget 126, 167, 156, 183
 
 But 2
 
@@ -2479,7 +2527,7 @@ Contournement, route de 84, 196 ch. 1
 
 Contrats-cadre de bail 109
 
-Contre-projet 139, ch. II
+Contre-projet 139, 139*a*, 139*b*, 139 ancien
 
 Convention collective de travail 110
 
@@ -2635,6 +2683,8 @@ Dispositions
 
 Distribution de matériel de guerre 107
 
+Divergences entre les conseils 156
+
 Diversité
 
 - – culturelle et linguistique 69
@@ -2694,7 +2744,7 @@ Droit
 - – en général 5
 - – et devoirs des Suisses et Suissesses de l’étranger 40
 - – fédéral
-- – international 5, 139, 191, 193, 194
+- – international 5, 139, 139*a*, 141*a* 191, 193, 194, 139 ancien
 - – pénal 123
 - – politiques 34, 37, 39, 136, 164, 189
 - – régaliens des cantons 94
@@ -2931,7 +2981,7 @@ Femme
 
 - – assurance-maternité 116
 - – égalité 8
-- – ervice militaire 59
+- – service militaire 59
 
 Fête nationale 110, 196 ch. 9
 
@@ -3128,13 +3178,13 @@ Initiative
 
 - – de membres de l’Assemblée fédérale, de groupes parlementaires, de commissions parlementaires ou de cantons 160
 - – du Conseil fédéral 181
-- – populaire 138, 139, 142
-- – private 41
+- – populaire 138, 139, 139*a*, 139*b*, 142, 139 ancien
+- – privée 41
 
 Initiative populaire
 
-- – avec contre-projet 139, ch. II
-- – en général 136, 138–139, 142, 173
+- – avec contre-projet 139, 139*a*, 139*b*
+- – en général 136, 138–139*a*, 142, 156, 173, 139 ancien
 
 Innocence, présomption d’ 32
 
@@ -3157,7 +3207,7 @@ Institutions
 
 Instruction publique 62
 
-Integration 41
+Intégration 41
 
 Intégration des personnes handicapées 112
 
@@ -3174,13 +3224,13 @@ Intérêt, public 5, 36
 
 Intérêts des cantons 45, 54, 55
 
-Médiation de la Confédération 56
+Intermédiaire de la Confédération 56
 
 Invalides, intégration des 112
 
 Invalidité 41
 
-Invalidité d’une initiative 139
+Invalidité d’une initiative 139, 139*a*, 156, 139 ancien
 
 Italien 4, 70
 
@@ -3303,7 +3353,7 @@ Loi
   - – applicabilité 191
   - – déclarée urgente 140, 141, 165
   - – formes 163, 164
-  - – référendum facultatif 141
+  - – référendum facultatif 141, 141*a*
   - – référendum obligatoire 140
 - – forme 163
 - – mise en œuvre 182
@@ -3325,12 +3375,11 @@ Maisons de jeu 106, 196 ch. 8
 
 Maîtres d’ouvrage œuvrant à la construction de logements d’utilité publique 108
 
-Majorité 136
-
 Majorité
 
-- – des cantons 139, 142
-- – des votants 139, 142
+- – 18 ans 136
+- – des cantons 139, 139*b*, 142, 139 ancien
+- – des votants 139, 139*a*, 139*b*, 142, 139 ancien
 
 Majorités
 
@@ -3399,7 +3448,11 @@ Minorités, linguistiques 70
 
 Mise en danger de la santé 118
 
-Mise en œuvre du droit fédéral 46, 164
+Mise en œuvre
+
+- – du droit fédéral 46, 156 164
+- – d’une initiative 156
+- – des traités 141*a*
 
 Mise sur pied de l’armée 173, 185
 
@@ -3519,7 +3572,7 @@ Origine 8
 
 Orphelin 41
 
-Oui, double 139, ch. II
+Oui, double 139*b*
 
 Ouvrages de protection, construction d’ 86
 
@@ -3749,7 +3802,8 @@ Progression, à froid 128
 Projet
 
 - – du Conseil fédéral 181
-- – rédigé 139
+- – rédigé 139, 139 ancien
+- – initiative populaire générale 139*a*
 
 Prolongation du bail 109
 
@@ -3761,7 +3815,7 @@ Propos tenus devant les conseils 162
 
 Proposition
 
-- – conçue en termes généraux 139, 140
+- – conçue en termes généraux 139*a*, 140
 - – droit de 160
 
 Propriété 26
@@ -3862,9 +3916,9 @@ Réélection
 Référendum
 
 - – en général 136
-- – facultatif 141
+- – facultatif 141, 141*a*
 - – majorités 142
-- – obligatoire 140
+- – obligatoire 140, 141*a*
 
 Refoulement 25
 
@@ -3957,15 +4011,15 @@ Revenu
 
 Révision
 
-- – de la Constitution fédérale 140, 192–195
+- – de la Constitution fédérale 140, 141*a*, 192–195
 - – des constitutions cantonales 51
 - – partielle de la Constitution fédérale
-  - – initiative tendant à la 139
+  - – initiative tendant à la 139, 139*a*
   - – procédure 194
-  - – référendum obligatoire 140
+  - – référendum obligatoire 140, 141*a*
 - – totale de la Constitution fédérale
   - – initiative tendant à la 138
-  - – procédure 193
+  - – procédure 156, 193
   - – référendum obligatoire 140
 
 Romanche 4, 70
@@ -3984,7 +4038,7 @@ Saint-Gall 1
 
 Salaire 8
 
-Santé 41, 118–120a
+Santé 41, 118–120
 
 Schaffhouse 1
 
@@ -4152,8 +4206,9 @@ Traités internationaux
 - – compétence de l’Assemblée fédérale 166
 - – compétence du Conseil fédéral 184
 - – consultation 147
-- – référendum facultatif 141
-- – référendum obligatoire 140
+- – mise en oeuvre de 141*a*
+- – référendum facultatif 141, 141*a*
+- – référendum obligatoire 140, 141*a*
 - – violation 189
 
 Transmission de maladies 118, 119
@@ -4197,12 +4252,10 @@ Troupes, levée dans les cas d’urgence 185
 
 U
 
-Unification multilatérale du droit 141
-
 Unité
 
-- – de la forme 194
-- – de la matière 139, 194
+- – de la forme 139, 139*a*, 194, 139 ancien
+- – de la matière 139, 139*a*, 194, 139 ancien
 - – en général (Préambule)
 - – réglementation uniforme 42
 
@@ -4226,11 +4279,11 @@ Valais 1
 
 Valeur litigieuse 97
 
-Validité des initiatives populaires 173
+<br>Validité des initiatives populaires 156, 173
 
 Vaud 1
 
-<br>Véhicules
+Véhicules
 
 - – à moteur 82–86
 - – articulés 196 ch. 2
@@ -4265,17 +4318,17 @@ Vote de l’Etat 142
 Votations
 
 - – fédérales 136
-- – référendum facultatif 141
-- – référendum obligatoire 140
-- – sur des initiatives 138, 139
+- – référendum facultatif 141, 141*a*
+- – référendum obligatoire 140, 141*a*
+- – sur des initiatives 138, 139, 139*a*, 139*b*, 139 ancien
 - – sur des lois fédérales déclarées <br>urgentes 165
 
 Votations populaires
 
 - – fédérales 136
-- – référendum facultatif 141, 142
-- – référendum obligatoire 140, 142
-- – sur des initiatives 138, 139
+- – référendum facultatif 141, 141*a*, 142
+- – référendum obligatoire 140, 141*a*, 142
+- – sur des initiatives 138, 139, 139*a*, 139*b*, 139 ancien
 - – sur des lois fédérales déclarées <br>urgentes 165
 
 Vulgarisation, agricole 104
@@ -4285,8 +4338,9 @@ Z
 Zurich 1
 
 [^art_197dispositions-1]: Accepté en votation populaire du 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002 – RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
-[^art_197dispositions-2]: AF du 18 avril 1999 (RO 1999 2555; FF 1999 7145)
-[^art_197dispositions-3]: [RS 1 3; RO 1949 1614 art. 2, 1951 603 art. 2, 1957 1041 art. 2, 1958 371 art. 2 798 art. 2 800 art. 2, 1959 234 art. 2 942 art. 2, 1961 486 art. 2, 1962 783 art. 2 1695 art. 2 1858, 1964 93 art. 2, 1966 1730 art. 2, 1969 1265 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1509 art. 2 1512 art. 2, 1973 429 art. 2 ch. I à IV 1051 art. 2 1455, 1974 721 art. 2 ch. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025, 1026 1648, 1987 282 art. 2 al. 2 1125, 1988 art. 1 al. 2, 1991 246 247 art. 1 al. 2 1122 1578, 1992 1579 art. 2 al. 2, 1993 3040 3041 art. 1 al. 2, 1994 258 263 265 267 ch. II 1096 1097 1099 1101 art. 1 al. 2, 1995 1455, 1996 1490 à 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^art_197dispositions-4]: Art. 105
-[^art_197dispositions-5]: Art. 86 al. 2
-[^art_197dispositions-6]: Art. 139 al. 6
+[^art_197dispositions-2]: RS 0.120
+[^art_197dispositions-3]: AF du 18 avril 1999 (RO 1999 2555; FF 1999 7145)
+[^art_197dispositions-4]: [RS 1 3; RO 1949 1614 art. 2, 1951 603 art. 2, 1957 1041 art. 2, 1958 371 art. 2 798 art. 2 800 art. 2, 1959 234 art. 2 942 art. 2, 1961 486 art. 2, 1962 783 art. 2 1695 art. 2 1858, 1964 93 art. 2, 1966 1730 art. 2, 1969 1265 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1509 art. 2 1512 art. 2, 1973 429 art. 2 ch. I à IV 1051 art. 2 1455, 1974 721 art. 2 ch. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025, 1026 1648, 1987 282 art. 2 al. 2 1125, 1988 art. 1 al. 2, 1991 246 247 art. 1 al. 2 1122 1578, 1992 1579 art. 2 al. 2, 1993 3040 3041 art. 1 al. 2, 1994 258 263 265 267 ch. II 1096 1097 1099 1101 art. 1 al. 2, 1995 1455, 1996 1490 à 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+[^art_197dispositions-5]: Art. 105
+[^art_197dispositions-6]: Art. 86 al. 2
+[^art_197dispositions-7]: Art. 139 al. 6

@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20030401/de"
-version_date: "2003-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20030801/de"
+version_date: "2003-08-01"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 15. Oktober 2002)
+vom 18. April 1999 (Stand am 15. Juli 2003)
 
 Präambel
 
@@ -115,7 +115,7 @@ Wer in Not gerät und nicht in der Lage ist, für sich zu sorgen, hat Anspruch a
 
 #### Art. 13 Schutz der Privatsphäre
 
-<sup>1</sup> Jede Person hat Anspruch auf Achtung ihres Privat- und Familienlebens, ihrer Wohnung sowie ihres Brief-, Post- und Fernmeldeverkehrs.
+<sup>1</sup> Jede Person hat Anspruch auf Achtung ihres Privat- und Familienlebens, ihrer Wohnung sowie ihres Brief, Post- und Fernmeldeverkehrs.
 
 <sup>2</sup> Jede Person hat Anspruch auf Schutz vor Missbrauch ihrer persönlichen Daten.
 
@@ -621,7 +621,7 @@ Bund und Kantone streben ein auf Dauer ausgewogenes Verhältnis zwischen der Nat
 
 ##### Art. 77 Wald
 
-<sup>1</sup> Der Bund sorgt dafür, dass der Wald seine Schutz-, Nutz- und Wohlfahrtsfunktionen erfüllen kann.
+<sup>1</sup> Der Bund sorgt dafür, dass der Wald seine Schutz, Nutz- und Wohlfahrtsfunktionen erfüllen kann.
 
 <sup>2</sup> Er legt Grundsätze über den Schutz des Waldes fest.
 
@@ -856,9 +856,11 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 [^art_102landesversorgung-1]: * Mit Übergangsbestimmung
 
-###### Art. 103 Strukturpolitik*
+###### Art. 103 Strukturpolitik[^art_103strukturpolitik-1]*
 
 Der Bund kann wirtschaftlich bedrohte Landesgegenden unterstützen sowie Wirtschaftszweige und Berufe fördern, wenn zumutbare Selbsthilfemassnahmen zur Sicherung ihrer Existenz nicht ausreichen. Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
+
+[^art_103strukturpolitik-1]: * Mit Übergangsbestimmung
 
 ###### Art. 104 Landwirtschaft
 
@@ -1160,7 +1162,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>3</sup> Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann der Satz der Mehrwertsteuer in der Form eines Bundesgesetzes um höchstens 1 Prozentpunkt angehoben werden[^art_130mehrwertsteuer-1].
 
-[^art_130mehrwertsteuer-1]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 1–3 des BG vom 2. Sept. 1999 über die Mehrwertsteuer, in der Fassung vom 23. Dez. 1999 (SR 641.20). Danach betragen die Mehrwertsteuersätze mit Wirkung ab 1. Jan. 2001 7,6 % (Normalsatz), 2,4 % (ermässigter Satz) und 3,6 % (Sondersatz für Beherbergungsleistungen bis zum 31. Dez. 2003).
+[^art_130mehrwertsteuer-1]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 1–3 des BG vom 2. Sept. 1999 über die Mehrwertsteuer (SR 641.20). Danach betragen die Mehrwertsteuersätze mit Wirkung ab 1. Jan. 2001 7,6 % (Normalsatz), 2,4 % (ermässigter Satz) und 3,6 % (Sondersatz für Beherbergungsleistungen bis zum 31. Dez. 2006).
 
 #### Art. 131 Besondere Verbrauchssteuern[^art_131besondere-1]*
 
@@ -1216,11 +1218,23 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 #### Art. 138 Volksinitiative auf Totalrevision der Bundesverfassung
 
-1 100 000 Stimmberechtigte können eine Totalrevision der Bundesverfassung vorschlagen.
+1 100 000 Stimmberechtigte können innert 18 Monaten seit der amtlichen Veröffentlichung ihrer Initiative eine Totalrevision der Bundesverfassung vorschlagen.[^art_138volksinitiative-1]
 
 <sup>2</sup> Dieses Begehren ist dem Volk zur Abstimmung zu unterbreiten.
 
-#### Art. 139 Volksinitiative auf Teilrevision der Bundesverfassung
+[^art_138volksinitiative-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+
+#### Art. 139 (neu)[^art_139-1] Formulierte Volksinitiative auf Teilrevision der <br> Bundesverfassung
+
+1 100 000 Stimmberechtigte können innert 18 Monaten seit der amtlichen Veröffentlichung ihrer Initiative in der Form eines ausgearbeiteten Entwurfs eine Teilrevision der Bundesverfassung verlangen.
+
+<sup>2</sup> Verletzt die Initiative die Einheit der Form, die Einheit der Materie oder zwingende Bestimmungen des Völkerrechts, so erklärt die Bundesversammlung sie für ganz oder teilweise ungültig.
+
+<sup>3</sup> Die Initiative wird Volk und Ständen zur Abstimmung unterbreitet. Die Bundesversammlung empfiehlt die Initiative zur Annahme oder zur Ablehnung. Sie kann der Initiative einen Gegenentwurf gegenüberstellen.
+
+[^art_139-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+
+#### Art. 139 (alt)[^art_139-2] Volksinitiative auf Teilrevision der Bundesverfassung
 
 1 100 000 Stimmberechtigte können eine Teilrevision der Bundesverfassung verlangen.
 
@@ -1228,11 +1242,27 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 <sup>3</sup> Verletzt die Initiative die Einheit der Form, die Einheit der Materie oder zwingende Bestimmungen des Völkerrechts, so erklärt die Bundesversammlung sie für ganz oder teilweise ungültig.
 
-<sup>4</sup> Ist die Bundesversammlung mit einer Initiative in der Form der allgemeinen Anregung einverstanden, so arbeitet sie die Teilrevision im Sinn der Initiative aus und unterbreitet sie Volk und Ständen zur Abstimmung. Lehnt sie die Initiative ab, so unterbreitet sie diese dem Volk zur Abstimmung; das Volk entscheidet, ob der Initiative Folge zu geben ist. Stimmt es zu, so arbeitet die Bundesversammlung eine entsprechende Vorlage aus.
+<sup>4</sup> Ist die Bundesversammlung mit einer Initiative in der Form der allgemeinen Anregung einverstanden, so arbeitet sie die Teilrevision im Sinn der Initiative aus und unterbreitet sie Volk und Ständen zur Abstimmung. Lehnt sie die Initiative ab, so unterbreitet sie diese dem Volk zur Abstimmung; das Volk entscheidet, ob der <br>Initiative Folge zu geben ist. Stimmt es zu, so arbeitet die Bundesversammlung eine entsprechende Vorlage aus.
 
-<sup>5</sup> Eine Initiative in der Form des ausgearbeiteten Entwurfs wird Volk und Ständen zur Abstimmung unterbreitet. Die Bundesversammlung empfiehlt die Initiative zur Annahme oder zur Ablehnung. Empfiehlt sie die Ablehnung, so kann sie ihr einen Gegenentwurf gegenüberstellen.
+<sup>5</sup> …
 
-<sup>6</sup> Volk und Stände stimmen gleichzeitig über die Initiative und den Gegenentwurf ab. Die Stimmberechtigten können beiden Vorlagen zustimmen. Sie können angeben, welcher Vorlage sie den Vorrang geben, falls beide angenommen werden; erzielt dabei die eine Vorlage mehr Volks- und die andere mehr Standesstimmen, so tritt keine der Vorlagen in Kraft.
+<sup>6</sup> Volk und Stände stimmen gleichzeitig über die Initiative und den Gegenentwurf ab. ...
+
+[^art_139-2]: Bis auf weiteres bleiben diese Bestimmungen in Kraft und damit die Initiative in der Form der allgemeinen Anregung möglich (siehe Ziff. II des BB vom 19. Juni 2003 – AS 2003 1953).
+
+#### Art. 139*a*[^art_139a-1]
+
+[^art_139a-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Dieser Art. ist noch nicht in Kraft.
+
+#### Art. 139*b*[^art_139b-1] Verfahren bei Initiative und Gegenentwurf
+
+<sup>1</sup> …
+
+<sup>2</sup> Sie können beiden Vorlagen zustimmen. In der Stichfrage können sie angeben, welcher Vorlage sie den Vorrang geben, falls beide angenommen werden.
+
+<sup>3</sup> Erzielt bei angenommenen Verfassungsänderungen in der Stichfrage die eine Vorlage mehr Volks- und die andere mehr Standesstimmen, so tritt die Vorlage in Kraft, bei welcher der prozentuale Anteil der Volksstimmen und der prozentuale Anteil der Standesstimmen in der Stichfrage die grössere Summe ergeben.
+
+[^art_139b-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Abs. 2 und 3 in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Abs. 1 tritt zu einem späteren Zeitpunkt in Kraft.
 
 #### Art. 140 Obligatorisches Referendum
 
@@ -1250,7 +1280,7 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 #### Art. 141 Fakultatives Referendum
 
-<sup>1</sup> Auf Verlangen von 50 000 Stimmberechtigten oder acht Kantonen werden dem Volk zur Abstimmung unterbreitet:
+<sup>1</sup> Verlangen es 50 000 Stimmberechtigte oder acht Kantone innerhalb von 100 Tagen seit der amtlichen Veröffentlichung des Erlasses, so werden dem Volk zur Abstimmung vorgelegt:[^art_141fakultatives-1]
 
 - a. Bundesgesetze;
 - b. dringlich erklärte Bundesgesetze, deren Geltungsdauer ein Jahr übersteigt;
@@ -1258,9 +1288,21 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 - d. völkerrechtliche Verträge, die:
   - 1. unbefristet und unkündbar sind;
   - 2. den Beitritt zu einer internationalen Organisation vorsehen;
-  - 3. eine multilaterale Rechtsvereinheitlichung herbeiführen.
+  - 3. [^art_141fakultatives-2] wichtige rechtsetzende Bestimmungen enthalten oder deren Umsetzung den Erlass von Bundesgesetzen erfordert.
 
-<sup>2</sup> Die Bundesversammlung kann weitere völkerrechtliche Verträge dem fakultativen Referendum unterstellen.
+<sup>2</sup> …[^art_141fakultatives-3]
+
+[^art_141fakultatives-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^art_141fakultatives-2]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^art_141fakultatives-3]: Aufgehoben in der Volksabstimmung vom 9. Febr. 2003, mit Wirkung seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+
+#### Art. 141*a*[^art_141a-1] Umsetzung von völkerrechtlichen Verträgen
+
+<sup>1</sup> Untersteht der Genehmigungsbeschluss eines völkerrechtlichen Vertrags dem obligatorischen Referendum, so kann die Bundesversammlung die Verfassungsänderungen, die der Umsetzung des Vertrages dienen, in den Genehmigungsbeschluss aufnehmen.
+
+<sup>2</sup> Untersteht der Genehmigungsbeschluss eines völkerrechtlichen Vertrags dem fakultativen Referendum, so kann die Bundesversammlung die Gesetzesänderungen, die der Umsetzung des Vertrages dienen, in den Genehmigungsbeschluss aufnehmen.
+
+[^art_141a-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
 
 #### Art. 142 Erforderliche Mehrheiten
 
@@ -1363,6 +1405,15 @@ Die Bundesversammlung verfügt über Parlamentsdienste. Sie kann Dienststellen d
 <sup>1</sup> Nationalrat und Ständerat verhandeln getrennt.
 
 <sup>2</sup> Für Beschlüsse der Bundesversammlung ist die Übereinstimmung beider Räte erforderlich.
+
+<sup>3</sup> Das Gesetz sieht Bestimmungen vor, um sicherzustellen, dass bei Uneinigkeit der Räte Beschlüsse zu Stande kommen über:
+
+- a. die Gültigkeit oder Teilungültigkeit einer Volksinitiative;
+- b. ...
+- c. ...
+- d. den Voranschlag oder einen Nachtrag.[^art_156getrennte-1]
+
+[^art_156getrennte-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Bst. a und d in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Bst. b und c treten zu einem späteren Zeitpunkt in Kraft.
 
 ##### Art. 157 Gemeinsame Verhandlung
 
@@ -1631,7 +1682,7 @@ Der Bundesrat unterbreitet der Bundesversammlung Entwürfe zu ihren Erlassen.
 <sup>1</sup> Das Bundesgericht beurteilt:
 
 - a. Beschwerden wegen Verletzung verfassungsmässiger Rechte;
-- b. Beschwerden wegen Verletzung der Gemeindeautonomie und anderer Garantien der Kantone zu Gunsten öffentlichrechtlicher Körperschaften;
+- b. Beschwerden wegen Verletzung der Gemeindeautonomie und anderer <br>Garantien der Kantone zu Gunsten öffentlichrechtlicher Körperschaften;
 - c. Beschwerden wegen Verletzung von Staatsverträgen oder von Verträgen der Kantone;
 - d. öffentlichrechtliche Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen.
 
@@ -1647,7 +1698,7 @@ Der Bundesrat unterbreitet der Bundesversammlung Entwürfe zu ihren Erlassen.
 
 Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen rechtsanwendenden Behörden massgebend.
 
-#### Art. 191*a*[^art_191aweitere-1] Weitere richterliche Behörden des Bundes
+#### Art. 191*a*[^art_191a-1] Weitere richterliche Behörden des Bundes
 
 <sup>1</sup> Der Bund bestellt ein Strafgericht; dieses beurteilt erstinstanzlich Straffälle, die das Gesetz der Gerichtsbarkeit des Bundes zuweist. Das Gesetz kann weitere Zuständigkeiten des Bundesstrafgerichts begründen.
 
@@ -1655,7 +1706,7 @@ Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen recht
 
 <sup>3</sup> Das Gesetz kann weitere richterliche Behörden des Bundes vorsehen.
 
-[^art_191aweitere-1]: Angenommen in der Volksabstimmung vom 12. März 2000, Abs. 1 in Kraft seit 1. April 2003 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 – AS 2002 3148 3147; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202). Die übrigen Abs. treten zu einem späteren Zeitpunkt in Kraft.
+[^art_191a-1]: Angenommen in der Volksabstimmung vom 12. März 2000, Abs. 1 in Kraft seit 1. April 2003 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 – AS 2002 3148 3147; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202). Die übrigen Abs. treten zu einem späteren Zeitpunkt in Kraft.
 
 ## 6. Titel: Revision der Bundesverfassung und Übergangsbestimmungen
 
@@ -1897,7 +1948,7 @@ Bis zur Neuordnung des Finanzausgleichs unter den Kantonen beträgt der Kantonsa
 [^art_196-3]: SR 822.11
 [^art_196-4]: Es handelt sich um Art. 126 in der Fassung vom 18. April 1999.
 [^art_196-5]: SR 313.0
-[^art_196-6]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 2 des BG vom 2. Sept. 1999 über die Mehrwertsteuer, in der Fassung vom 23. Dez. 1999 (SR 641.20). Danach beträgt der Sondersatz für Beherbergungsleistungen ab 1. Jan. 2001 3,6 % und gilt bis zum 31. Dez. 2003.
+[^art_196-6]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 2 des BG vom 2. Sept. 1999 über die Mehrwertsteuer (SR 641.20). Danach beträgt der Sondersatz für Beherbergungsleistungen ab 1. Jan. 2001 3,6 % und gilt bis zum 31. Dez. 2006.
 
 #### Art. 197[^art_197-1] Übergangsbestimmungen nach Annahme der Bundesverfassung <br>vom 18. April 1999
 
@@ -1905,12 +1956,13 @@ Bis zur Neuordnung des Finanzausgleichs unter den Kantonen beträgt der Kantonsa
 
 <sup>1</sup> Die Schweiz tritt der Organisation der Vereinten Nationen bei.
 
-<sup>2</sup> Der Bundesrat wird ermächtigt, an den Generalsekretär der Organisation der Vereinten Nationen (UNO) ein Gesuch der Schweiz um Aufnahme in diese Organisation und eine Erklärung zur Erfüllung der in der UN-Charta enthaltenen Verpflichtungen zu richten.
+<sup>2</sup> Der Bundesrat wird ermächtigt, an den Generalsekretär der Organisation der Vereinten Nationen (UNO) ein Gesuch der Schweiz um Aufnahme in diese Organisation und eine Erklärung zur Erfüllung der in der UN-Charta[^art_197-2] enthaltenen Verpflichtungen zu richten.
 
-Datum des Inkrafttretens: 1. Januar 2000[^art_197-2]
+Datum des Inkrafttretens: 1. Januar 2000[^art_197-3]
 
 [^art_197-1]: Angenommen in der Volksabstimmung vom 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
-[^art_197-2]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
+[^art_197-2]: SR 0.120
+[^art_197-3]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
 
 ## Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 
@@ -1966,7 +2018,7 @@ Aargau 1
 
 Abgaben
 
-- – grundlegende Bestimungen über 164
+- – grundlegende Bestimmungen über 164
 - – konjunkturstabilisierende Zuschläge auf 100
 - – anstelle von Militär- und Ersatzdienst (Wehrpflichtersatz) 59
 - – Nationalstrassenbenützung 86, Ziff. II
@@ -1987,10 +2039,10 @@ Abstammung 38
 Abstimmungen
 
 - – des Bundes 136
-- – obligatorisches Referendum 140
-- – fakultatives Referendum 141
+- – obligatorisches Referendum 140, 141*a*
+- – fakultatives Referendum 141, 141*a*
 - – über dringlich erklärte Bundesgesetze 165
-- – über Initiativen 138, 139
+- – über Initiativen 138, 139, 139*a*, 139*b*
 
 Adoption 38
 
@@ -2001,6 +2053,8 @@ Aktivdienst 173, 185
 Alkohol 105
 
 Alkoholkonsum 105
+
+Allgemeine Volksinitiative 139*a*
 
 Allgemeinverbindlicherklärung
 
@@ -2016,7 +2070,7 @@ Alter 8, 41
 
 Alters-, Hinterlassenen- und Invalidenvorsorge 111
 
-Alters-, Hinterlassenen- und Invalidenversicherung 112, 130, 196 <br>Ziff. 10
+Alters-, Hinterlassenen- und Invalidenversicherung 112, 130, 196 Ziff. 10
 
 Altersjahr 136
 
@@ -2060,7 +2114,7 @@ Anlagen
 
 Anpassung von Revisionsvorlagen Ziff. III
 
-Anregung, allgemeine 139, 140
+Anregung, allgemeine 139alt, 140
 
 Ansprüche auf staatliche Leistung 41
 
@@ -2110,13 +2164,13 @@ Aufgaben
 - – staatliche 35
 - – regionale 48
 
-Aufgabenteilung zwischen Bund und Kantonen 3, 54–135
+Aufgabenteilung zwischen Bund und <br>Kantonen 3, 54–135
 
 Aufgebot der Armee 173, 185
 
 Aufhebung der Bundesverfassung vom 29. Mai 1874 Ziff. II
 
-Aufrechterhaltung der öffentlichen Ordnung 52, 58
+Aufrechterhaltung der öffentlichen <br>Ordnung 52, 58
 
 Aufsicht
 
@@ -2176,7 +2230,7 @@ Aussenwirtschaft 100
 
 Aussenwirtschaftspolitik 101
 
-Ausserhumanbereich der Gen- <br>technologie 120
+Ausserhumanbereich der Gentechnologie 120
 
 Äusserungen in den Räten 162
 
@@ -2269,7 +2323,7 @@ Bern 1
 
 Berufe
 
-- – allgemein 95, 196 Ziff. 5,
+- – allgemein 95, 196 Ziff. 5
 - – Förderung der 103, 196 Ziff. 7
 - – Berufswahl 27
 
@@ -2347,7 +2401,7 @@ Brotgetreide 196 Ziff. 6
 Bund
 
 - – allgemein (Präambel), 1
-- – Verhältnis zwischen Bund und Kantonen 3, 42-53
+- – Verhältnis zwischen Bund und Kantonen 3, 42–53
 - – Zuständigkeiten 54–125
 - – Zweck 2
 
@@ -2371,7 +2425,7 @@ Bundesgesetz
 
 - – dringlich erklärtes 140, 141, 165
 - – Erlassformen 163, 164
-- – fakultatives Referendum 141
+- – fakultatives Referendum 141, 141*a*
 - – Massgeblichkeit 191
 - – obligatorisches Referendum 140
 
@@ -2414,7 +2468,7 @@ Bundesstrafgericht 191a
 
 Bundesverfassung
 
-- – Beschränkung der Souveränität der Kantone 3
+- – Beschränkung der Souveränität der <br>Kantone 3
 - – Durchsetzung 173
 - – Inkrafttreten 195
 - – Revision 192–194
@@ -2540,8 +2594,8 @@ Einhaltung des Bundesrechts 49, 186
 Einheit
 
 - – allgemein (Präambel)
-- – der Materie 139, 194
-- – der Form 194
+- – der Materie 139, 194, 139alt
+- – der Form 139, 194, 139alt
 - – einheitliche Regelung 42
 
 Einkommen, bäuerliches 104
@@ -2583,7 +2637,7 @@ Embryonen 119
 
 Embryonenspende 119
 
-Energie, Zuständigkeiten des Bundes 89-91
+Energie, Zuständigkeiten des Bundes 89–91
 
 Energietransport 91
 
@@ -2602,7 +2656,7 @@ Entwicklung
 
 Entwurf
 
-- – ausgearbeiteter 139
+- – ausgearbeiteter 139, 139alt
 - – des Bundesrates 181
 
 Epidemien 118
@@ -2632,7 +2686,7 @@ Errichtung öffentlicher Werke 81
 
 Errungenschaften (Präambel)
 
-Ersatzabgabe anstelle von Militär-und Ersatzdienst 59
+Ersatzabgabe anstelle von Militär- und <br>Ersatzdienst 59
 
 Ersatzdienst, ziviler 40, 59
 
@@ -2667,7 +2721,7 @@ Fahrzeuge, Energieverbrauch der 89
 
 Fahrzeugkategorien
 
-- – für die Schwerverkehrsabgabe196 Ziff. 2
+- – für die Schwerverkehrsabgabe 196 Ziff. 2
 - – für die Nationalstrassenabgabe Ziff. II
 
 Familie 8, 14, 41, 108, 116
@@ -2783,7 +2837,7 @@ Gebühren für die Strassenbenützung 82
 
 Gefährdung der Gesundheit 118
 
-Gegenentwurf 139, Ziff. II
+Gegenentwurf 139–139*b*, 139alt, Ziff. II
 
 Geheimhaltungspflichten gegenüber Kommissionen 169
 
@@ -2811,7 +2865,7 @@ Gemeinschaften
 Genehmigung
 
 - – kantonaler Erlasse 186
-- – völkerrechtlicher Verträge 184
+- – völkerrechtlicher Verträge 141*a*, 184
 - – von Verträgen der Kantone 172
 
 General, Wahl 168
@@ -2857,7 +2911,7 @@ Geschlecht 8
 
 Gesellschaft
 
-- – allgmein 6
+- – allgemein 6
 - – Statistik 65
 
 Gesellschaftswagen 196 Ziff. 2
@@ -2925,7 +2979,7 @@ Grundstück- und Grundpfandverkehr, Besteuerung 132
 
 Grundversorgung im Post- und Fernmeldewesen 92
 
-Gültigkeit von Volksinitiativen 173
+Gültigkeit von Volksinitiativen 156, 173
 
 Güter, lebenswichtige 102, 196 Ziff. 6
 
@@ -3003,7 +3057,7 @@ Initiative
 
 - – der Ratsmitglieder, Fraktionen, Kommissionen und Kantone 160
 - – des Bundesrates 181
-- – des Volkes 138, 139, 142
+- – des Volkes 138, 139, 139*a*, 139*b*, 142, 139alt
 - – private 41
 
 Inkrafttreten
@@ -3036,7 +3090,7 @@ Italienisch 4, 70
 
 J
 
-Ja, doppeltes 139, Ziff. II
+Ja, doppeltes 139*b*, Ziff. II
 
 Jagd 79
 
@@ -3280,7 +3334,7 @@ Medienfreiheit 17
 
 Mehrheiten
 
-- – bei Voksabstimmungen 142
+- – bei Volksabstimmungen 142
 - – bei Ratsabstimmungen 159
 
 Mehrsprachigkeit 70
@@ -3360,7 +3414,7 @@ Nationalbank 99
 Nationalrat,
 
 - – Amtsdauer 145
-- – Neuwahl bei Totalrevision der Ver- <br>fassung 193
+- – Neuwahl bei Totalrevision der Verfassung 193
 - – Unvereinbarkeiten 144
 - – Verfahren 156–162
 - – Wahlen 136
@@ -3446,7 +3500,7 @@ Organe, staatliche 5, 9
 Organisation
 
 - – der Armee 60
-- – der Bundesbehörden, grundlegende Bestimmungen 164
+- – der Bundesbehörden, grundlegende <br>Bestimmungen 164
 - – des Bundesgerichts 188
 - – der Bundesversammlung 148–155
 - – der Bundesverwaltung 178
@@ -3577,6 +3631,7 @@ Rechtsetzung
 
 - – des Bundesrats 182
 - – durch die Bundesversammlung 163–165
+- – in völkerrechtlichen Verträgen 141
 - – Mitwirkung der Kantone 45
 
 Rechtsetzungsbefugnisse, Übertragung der 164
@@ -3599,16 +3654,14 @@ Rechtsschutz in der Verwaltung 177
 
 Rechtsstaatlichkeit 5
 
-Rechtsvereinheitlichung, multilaterale 141
-
 Redaktionsgeheimnis 17
 
 Referendum
 
 - – allgemein 136
 - – Mehrheiten 142
-- – fakultatives 141
-- – obligatorisches 140
+- – fakultatives 141, 141*a*
+- – obligatorisches 140, 141*a*
 
 Regalrechte der Kantone 94
 
@@ -3791,10 +3844,11 @@ Staatstätigkeit 173
 
 Staatsverträge
 
-- – fakultatives Referendum 141
-- – obligatorisches Referendum 140
+- – fakultatives Referendum 141, 141*a*
+- – obligatorisches Referendum 140, 141*a*
 - – Massgeblichkeit 191
 - – Verletzung 189
+- – Umsetzung 141*a*
 - – Vernehmlassung 147
 - – Zuständigkeit der Bundesversammlung 166
 - – Zuständigkeit des Bundesrates 184
@@ -3814,7 +3868,7 @@ Ständerat
 - – Zusammensetzung und Wahl 150
 - – Zweikammersystem 148
 
-Ständemehr 139, 142
+Ständemehr 139, 139*b*, 142, 139alt
 
 Standesstimme 142
 
@@ -3884,8 +3938,8 @@ Streik 28
 
 <br>Streitigkeiten
 
-- – zwischen Arbeitnehmern und Arbeitgebern 28
-- – zwischen Bund und Kantonen oder zwischen Kantonen 44, 189
+- – zwischen Arbeitnehmern und Arbeit- <br>gebern 28
+- – zwischen Bund und Kantonen oder <br>zwischen Kantonen 44, 189
 
 Streitwertgrenze
 
@@ -3909,8 +3963,8 @@ Tätigkeit staatliche 180
 
 Teilrevision der Bundesverfassung
 
-- – Initiative auf 139
-- – obligatorsiches Referendum 140
+- – Initiative auf 139, 139*a*, 139alt
+- – obligatorisches Referendum 140, 141*a*
 - – Verfahren 194
 
 Territorialitätsprinzip bezüglich Sprachen 70
@@ -3934,7 +3988,7 @@ Todesstrafe 10
 Totalrevision der Bundesverfassung
 
 - – Initiative auf 138
-- – Verfahren 193
+- – Verfahren 156, 193
 - – obligatorisches Referendum 140
 
 Töten von Tieren 80
@@ -3974,13 +4028,17 @@ U
 - – von Verwaltungsaufgaben 178
 - – schwerer Krankheiten 118, 119
 
-Überzeugung, religiöse, weltanschauliche 8,15
+Überzeugung, religiöse, weltanschauliche 8, 15
 
 Überzeugung, politische 8
 
 Umfahrungsstrassen 84, 196 Ziff. 1
 
-Umsetzung des Bundesrechts 46, 164
+Umsetzung
+
+- – des Bundesrechts 46, 156, 164
+- – einer Allgemeinen Volksinitiative 156
+- – von völkerrechtlichen Verträgen 141*a*
 
 Umwelt
 
@@ -3997,7 +4055,7 @@ Unabhängigkeit
 - – richterliche 30
 - – von Radio und Fernsehen 93
 
-Uneinigkeit der Räte 140
+Uneinigkeit der Räte 140, 156
 
 Unfall 41
 
@@ -4005,7 +4063,7 @@ Unfallversicherung 117
 
 Unfruchtbarkeit 119
 
-Ungültigkeit einer Initiative 139
+Ungültigkeit einer Initiative 139, 139*a*, 156, 139alt
 
 UNO Beitritt der Schweiz 197 Ziff. 1
 
@@ -4137,7 +4195,7 @@ Verteidigungsrechte 32
 Verträge
 
 - – der Kantone mit dem Ausland 56, 172, 186
-- – völkerrechtliche 140, 141, 147, 166, 184, 189, 191
+- – völkerrechtliche 140, 141, 141*a,* 147, 166, 184, 189, 191
 - – zwischen Kantonen 48, 172, 186, 189
 
 Vertretung der Schweiz nach aussen 184
@@ -4170,29 +4228,29 @@ Volk (Präambel)
 
 Volk und Stände 136–142
 
-Völkerrecht 5, 139, 191, 193, 194
+Völkerrecht 5, 139, 139*a*, 141*a*, 191, 193, 194, 139alt
 
 Volksabstimmungen
 
 - – eidgenössische 136
-- – fakultatives Referendum 141, 142
-- – obligatorisches Referendum 140, 142
+- – fakultatives Referendum 141, 141*a,* 142
+- – obligatorisches Referendum 140, 141*a*, 142
 - – über dringlich erklärte Bundesgesetze 165
-- – über Initiativen 138, 139
+- – über Initiativen 138, 139, 139*a*, 139*b,* 139alt
 
-<br>Volksinitiative
+Volksinitiative
 
-- – allgemein 136, 138–139, 142, 173
-- – mit Gegenentwurf 139, Ziff. II
+- – allgemein 136, 138–139*a*, 142, 156, 173, 139alt
+- – mit Gegenentwurf 139–139*b*, Ziff. II
 
-Volksmehr 139, 142
+Volksmehr 139–139*b*, 142, 139alt
 
 Vollzug
 
 - – allgemein 46, 182
 - – grundlegende Bestimmungen über den 164
 
-Voranschlag 126 2, 167, 183
+Voranschlag 126, 156, 167, 183
 
 Vorrang des Bundesrechts 49
 
@@ -4325,7 +4383,7 @@ Wohnung 41
 
 Wohnungsbau 108
 
-<br>Wohnungssuchende 41
+Wohnungssuchende 41
 
 Würde 7, 120
 
@@ -4360,15 +4418,15 @@ Zusammenarbeit
 
 Zusammenhalt des Landes 2
 
-Zusammenwirken von Bund und Kantonen 44-49
+Zusammenwirken von Bund und Kantonen 44–49
 
 Zuschlag zur Verbrauchssteuer auf Treibstoffen 86, 131
 
 Zuständigkeiten
 
-- – des Bundes 54-135
+- – des Bundes 54–135
 - – der Bundesversammlung 163–173
-- – des Bundesrates 180-187
+- – des Bundesrates 180–187
 - – des Bundesgerichts 189
 - – der Kantone gegenüber Ausland 56
 
