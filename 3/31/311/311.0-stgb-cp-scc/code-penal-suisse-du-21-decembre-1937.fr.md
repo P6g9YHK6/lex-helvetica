@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20031201/fr"
-version_date: "2003-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040101/fr"
+version_date: "2004-01-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 14 octobre 2003)
+du 21 décembre 1937 (Etat le 22 décembre 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2902,6 +2902,19 @@ sera puni de l’emprisonnement et de l’amende.
 
 ### Titre huitième: Crimes ou délits contre la santé publique
 
+#### Mise en danger <br>par des orga- <br>nismes génétiquement modifiés ou pathogènes
+
+##### Art.230bis[^art_230bis-1]
+
+<sup>1</sup> Celui qui, intentionnellement, aura disséminé dans l’environnement des organismes génétiquement modifiés ou pathogènes, aura perturbé l’exploitation d’une installation destinée à la recherche sur ces organismes, à leur conservation ou à leur production, ou aura gêné leur transport, sera puni de la réclusion pour dix ans au plus, s’il savait ou devait savoir que par ses actes:
+
+- a. il mettait en danger la vie et l’intégrité corporelle des personnes ou
+- b. il mettait gravement en danger la composition naturelle des populations animales et végétales ou leur habitat.
+
+<sup>2</sup> La peine sera l’emprisonnement si l’auteur a agi par négligence.
+
+[^art_230bis-1]: Introduit par le ch. 1 de l’annexe à la loi du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RS 814.91).
+
 #### Propagation <br>d’une maladie <br>de l’homme
 
 ##### Art. 231
@@ -4433,7 +4446,7 @@ Les crimes ou délits politiques qui sont la cause ou la suite de troubles par l
 <sup>1</sup> Sont également soumis à la juridiction fédérale les infractions aux art. 260ter, 260quinquies, 305bis, 305ter et 322ter à 322septies ainsi que les crimes qui sont le fait d’une organisation criminelle au sens de l’art. 260ter:[^art_340bis-2]
 
 - a. si les actes punissables ont été commis pour une part prépondérante à l’étranger;
-- b. si les actes punissables ont été commis dans plusieurs cantons sans qu’il y ait de prédominance évidante dans l’un d’entre eux.
+- b. si les actes punissables ont été commis dans plusieurs cantons sans qu’il y ait de prédominance évidente dans l’un d’entre eux.
 
 <sup>2</sup> Pour les crimes prévus aux deuxième et onzième titres, le ministère public de la Confédération peut ouvrir une procédure d’investigation:
 
@@ -4866,7 +4879,8 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - f. l’Office fédéral de l’immigration, de l’intégration et de l’émigration;
 - g. les autorités cantonales de la police des étrangers;
 - h. les autorités cantonales chargées de la circulation routière;
-- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_360bis-3].
+- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_360bis-3];
+- j. [^art_360bis-4] l’organe d’exécution du service civil.
 
 <sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données, étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
 
@@ -4888,6 +4902,7 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 [^art_360bis-1]: Introduit par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 3505 3508; FF 1997 IV 1149).
 [^art_360bis-2]: La désignation de l’unité administrative a été adaptée selon l’art. 4*a* de l’O du 15 juin 1998 sur les publications officielles (RS 170.512.1).
 [^art_360bis-3]: RS 120
+[^art_360bis-4]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
 
 #### Mesures <br>et peines <br>concernant les adolescents
 

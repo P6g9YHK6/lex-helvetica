@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20031201/de"
-version_date: "2003-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040101/de"
+version_date: "2004-01-01"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937 (Stand am 14. Oktober 2003)
+vom 21. Dezember 1937  (Stand am 22. Dezember 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -571,7 +571,7 @@ Diese Ziffer gilt sinngemäss, wenn eine ambulante Behandlung unter Aufschub der
 
 <sup>5.</sup> Artikel 40 über Unterbrechung des Vollzugs ist anwendbar, soweit der Zweck der Massnahme dies zulässt.
 
-<sup>6.</sup> Sind seit der Verurteilung, dem Rückversetzungsbeschluss oder der Unterbrechung der Massnahme mehr als fünf Jahre verstrichen, ohne dass deren Vollzug begonnen oder fortgesetzt werden konnte, so entscheidet der Richter, ob und wieweit die nicht vollzogenen Strafen noch vollstreckt werden sollen wenn die Massnahme nicht mehr nötig ist. Für die Verwahrung ist die Frist zehn Jahre; im Fall der Strafverjährung ist auch die Verwahrung nicht mehr zu vollziehen.
+<sup>6.</sup> Sind seit der Verurteilung, dem Rückversetzungsbeschluss oder der Unterbrechung der Massnahme mehr als fünf Jahre verstrichen, ohne dass deren Vollzug begonnen oder fortgesetzt werden konnte, so entscheidet der Richter, ob und wieweit die nicht vollzogenen Strafen noch vollstreckt werden sollen, wenn die Massnahme nicht mehr nötig ist. Für die Verwahrung ist die Frist zehn Jahre; im Fall der Strafverjährung ist auch die Verwahrung nicht mehr zu vollziehen.
 
 [^art_45-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561). 
 
@@ -2708,7 +2708,9 @@ Ist nur ein geringer Schaden entstanden, so kann auf Gefängnis erkannt werden.
 
 <sup>2</sup> Ist nur Eigentum in unbedeutendem Umfange gefährdet worden, so kann auf Gefängnis erkannt werden.
 
-#### Gefährdung ohne verbrecherische Absicht. Fahrlässige Gefährdung
+#### Gefährdung ohne verbrecherische
+
+#### Absicht. Fahrlässige Gefährdung
 
 ##### Art. 225
 
@@ -2778,6 +2780,17 @@ wird mit Gefängnis und mit Busse bestraft.
 
 ### Achter Titel: Verbrechen und Vergehen gegen die öffentliche Gesundheit 
 
+#### Gefährdung durch gentechnisch veränderte oder pathogene Organismen
+
+##### Art. 230<sup>bis 163</sup>
+
+<sup>1</sup> Wer vorsätzlich gentechnisch veränderte oder pathogene Organismen freisetzt oder den Betrieb einer Anlage zu ihrer Erforschung, Aufbewahrung oder Produktion oder ihren Transport stört, wird mit Zuchthaus bis zu zehn Jahren bestraft, wenn er weiss oder wissen muss, dass er durch diese Handlungen:
+
+- a. Leib und Leben von Menschen gefährdet; oder
+- b. die natürliche Zusammensetzung der Lebensgemeinschaften von Tieren und Pflanzen oder deren Lebensräume schwer gefährdet.
+
+<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Gefängnis.
+
 #### Verbreiten menschlicher Krankheiten
 
 ##### Art. 231
@@ -2792,9 +2805,7 @@ Hat der Täter aus gemeiner Gesinnung gehandelt, so ist die Strafe Zuchthaus bis
 
 ##### Art. 232
 
-<sup>1.</sup> Wer vorsätzlich eine Seuche unter Haustieren verbreitet, wird mit Gefängnis bestraft.
-
-Hat der Täter aus gemeiner Gesinnung einen grossen Schaden verursacht, so ist die Strafe Zuchthaus bis zu fünf Jahren.
+<sup>1.</sup> Wer vorsätzlich eine Seuche unter Haustieren verbreitet, wird mit Gefängnis bestraft. Hat der Täter aus gemeiner Gesinnung einen grossen Schaden verursacht, so ist die Strafe Zuchthaus bis zu fünf Jahren.
 
 <sup>2.</sup> Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
 
@@ -2950,13 +2961,11 @@ wer falsche oder verfälschte Zeichen dieser Art als echt oder unverfälscht ver
 
 wird mit Gefängnis oder mit Busse bestraft.
 
-#### Fälschungsgeräte; unrechtmässiger Gebrauch von Geräten
+#### Fälschungsgeräte; unrechtmässiger
 
 ##### Art. 247
 
-Wer Geräte zum Fälschen oder Verfälschen von Metallgeld, Papiergeld, Banknoten oder amtlichen Wertzeichen anfertigt oder sich verschafft, um sie unrechtmässig zu gebrauchen,
-
-wer Geräte, womit Metallgeld, Papiergeld, Banknoten oder amtliche Wertzeichen hergestellt werden, unrechtmässig gebraucht,
+Wer Geräte zum Fälschen oder Verfälschen von Metallgeld, Papiergeld, Banknoten oder amtlichen Wertzeichen anfertigt oder sich verschafft, um sie unrechtmässig zu gebrauchen, wer Geräte, womit Metallgeld, Papiergeld, Banknoten oder amtliche Wertzeichen hergestellt werden, unrechtmässig gebraucht,
 
 wird mit Gefängnis bestraft.
 
@@ -2968,7 +2977,9 @@ Wer zum Zwecke der Täuschung in Handel und Verkehr
 
 an Massen, Gewichten, Waagen oder andern Messinstrumenten ein falsches Eichzeichen anbringt oder ein vorhandenes Eichzeichen verfälscht,
 
-an geeichten Massen, Gewichten, Waagen oder andern Messinstrumenten Veränderungen vornimmt, falsche oder verfälschte Masse, Gewichte, Waagen oder andere Messinstrumente gebraucht,
+an geeichten Massen, Gewichten, Waagen oder andern Messinstrumenten Veränderungen vornimmt,
+
+falsche oder verfälschte Masse, Gewichte, Waagen oder andere Messinstrumente gebraucht,
 
 wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 
@@ -2994,9 +3005,7 @@ Die Bestimmungen dieses Titels finden auch Anwendung auf Metallgeld, Papiergeld,
 
 ##### Art. 251[^art_251-1]
 
-<sup>1.</sup> Wer in der Absicht, jemanden am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen Vorteil zu verschaffen,
-
-eine Urkunde fälscht oder verfälscht, die echte Unterschrift oder das echte Handzeichen eines andern zur Herstellung einer unechten Urkunde benützt oder eine rechtlich erhebliche Tatsache unrichtig beurkundet oder beurkunden lässt,
+<sup>1.</sup> Wer in der Absicht, jemanden am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen Vorteil zu verschaffen, eine Urkunde fälscht oder verfälscht, die echte Unterschrift oder das echte Handzeichen eines andern zur Herstellung einer unechten Urkunde benützt oder eine rechtlich erhebliche Tatsache unrichtig beurkundet oder beurkunden lässt,
 
 eine Urkunde dieser Art zur Täuschung gebraucht,
 
@@ -3094,7 +3103,9 @@ Wer die Bevölkerung durch Androhen oder Vorspiegeln einer Gefahr für Leib, Leb
 
 Art. 111 Vorsätzliche Tötung
 
-Art. 112 Mord Art. 122 Schwere Körperverletzung
+Art. 112 Mord
+
+Art. 122 Schwere Körperverletzung
 
 Art. 140 Raub
 
@@ -3115,7 +3126,7 @@ Art. 264 Völkermord.[^art_260-2]
 
 #### Kriminelle Organisation
 
-##### Art. 260<sup>ter 172</sup>
+##### Art. 260<sup>ter 173</sup>
 
 <sup>1.</sup> Wer sich an einer Organisation beteiligt, die ihren Aufbau und ihre personelle Zusammensetzung geheimhält und die den Zweck verfolgt, Gewaltverbrechen zu begehen oder sich mit verbrecherischen Mitteln zu bereichern,
 
@@ -3129,13 +3140,13 @@ wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 
 #### Gefährdung der öffentlichen Sicherheit mit Waffen
 
-##### Art. 260<sup>quater 173</sup>
+##### Art. 260<sup>quater 174</sup>
 
 Wer jemandem Schusswaffen, gesetzlich verbotene Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile verkauft, vermietet, schenkt, überlässt oder vermittelt, obwohl er weiss oder annehmen muss, dass sie zur Begehung eines Vergehens oder Verbrechens dienen sollen, wird mit Gefängnis bis zu fünf Jahren oder mit Busse bestraft, sofern kein schwererer Straftatbestand erfüllt ist,
 
 #### Finanzierung des Terrorismus
 
-##### Art. 260<sup>quinquies174</sup>
+##### Art. 260<sup>quinquies175</sup>
 
 <sup>1</sup> Wer in der Absicht, ein Gewaltverbrechen zu finanzieren, mit dem die Bevölkerung eingeschüchtert oder ein Staat oder eine internationale Organisation zu einem Tun oder Unterlassen genötigt werden soll, Vermögenswerte sammelt oder zur Verfügung stellt, wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 
@@ -3153,15 +3164,15 @@ Wer öffentlich und in gemeiner Weise die Überzeugung anderer in Glaubenssachen
 
 wer eine verfassungsmässig gewährleistete Kultushandlung böswillig verhindert, stört oder öffentlich verspottet,
 
-wer einen Ort oder einen Gegenstand, die für einen verfassungsmässig gewährleisteten Kultus oder für eine solche Kultushandlung bestimmt sind, böswillig verunehrt,
-
-wird mit Gefängnis bis zu sechs Monaten oder mit Busse bestraft.
+wer einen Ort oder einen Gegenstand, die für einen verfassungsmässig gewährleisteten Kultus oder für eine solche Kultushandlung bestimmt sind, böswillig verunehrt, wird mit Gefängnis bis zu sechs Monaten oder mit Busse bestraft.
 
 #### Rassendiskriminierung
 
-##### Art. 261<sup>bis 175</sup>
+##### Art. 261<sup>bis 176</sup>
 
-Wer öffentlich gegen eine Person oder eine Gruppe von Personen wegen ihrer Rasse, Ethnie oder Religion zu Hass oder Diskriminierung aufruft, wer öffentlich Ideologien verbreitet, die auf die systematische Herabsetzung oder Verleumdung der Angehörigen einer Rasse, Ethnie oder Religion gerichtet sind, wer mit dem gleichen Ziel Propagandaaktionen organisiert, fördert oder daran teilnimmt,
+Wer öffentlich gegen eine Person oder eine Gruppe von Personen wegen ihrer Rasse, Ethnie oder Religion zu Hass oder Diskriminierung aufruft, wer öffentlich Ideologien verbreitet, die auf die systematische Herabsetzung oder Verleumdung der Angehörigen einer Rasse, Ethnie oder Religion gerichtet sind,
+
+wer mit dem gleichen Ziel Propagandaaktionen organisiert, fördert oder daran teilnimmt,
 
 wer öffentlich durch Wort, Schrift, Bild, Gebärden, Tätlichkeiten oder in anderer Weise eine Person oder eine Gruppe von Personen wegen ihrer Rasse, Ethnie oder Religion in einer gegen die Menschenwürde verstossenden Weise herabsetzt oder diskriminiert oder aus einem dieser Gründe Völkermord oder andere Verbrechen gegen die Menschlichkeit leugnet, gröblich verharmlost oder zu rechtfertigen sucht,
 
@@ -3253,7 +3264,7 @@ In schweren Fällen kann auf lebenslängliches Zuchthaus erkannt werden.
 
 ##### Gegen die Sicherheit der Schweiz gerichtete ausländische Unternehmungen
 
-###### Art. 266<sup>bis 183</sup>
+###### Art. 266<sup>bis 184</sup>
 
 <sup>1</sup> Wer mit dem Zwecke, ausländische, gegen die Sicherheit der Schweiz gerichtete Unternehmungen oder Bestrebungen hervorzurufen oder zu unterstützen, mit einem fremden Staat oder mit ausländischen Parteien oder mit andern Organisationen im Ausland oder mit ihren Agenten in Verbindung tritt oder unwahre oder entstellende Behauptungen aufstellt oder verbreitet, wird mit Gefängnis bis zu fünf Jahren bestraft.
 
@@ -3377,7 +3388,7 @@ Wer eine Propaganda des Auslandes betreibt, die auf den gewaltsamen Umsturz der 
 
 ##### Rechtswidrige Vereinigung
 
-###### Art. 275<sup>ter 194</sup>
+###### Art. 275<sup>ter 195</sup>
 
 Wer eine Vereinigung gründet, die bezweckt oder deren Tätigkeit darauf gerichtet ist, Handlungen vorzunehmen, die gemäss den Artikeln 265, 266, 266<sup>bis</sup>, 271-274, 275 und 275<sup>bis</sup> mit Strafe bedroht sind,
 
@@ -3465,7 +3476,7 @@ wer das Ergebnis einer Wahl, einer Abstimmung oder einer Unterschriftensammlung 
 
 #### Stimmenfang
 
-##### Art. 282<sup>bis 195</sup>
+##### Art. 282<sup>bis 196</sup>
 
 Wer Wahl- oder Stimmzettel planmässig einsammelt, ausfüllt oder ändert oder wer derartige Wahl- oder Stimmzettel verteilt, wird mit Haft oder mit Busse bestraft.
 
@@ -3694,7 +3705,7 @@ Ein schwerer Fall liegt insbesondere vor, wenn der Täter:
 <sup>3.</sup> Der Täter wird auch bestraft, wenn die Haupttat im Ausland begangen wurde und diese auch am Begehungsort strafbar ist.[^art_305-4]
 
 [^art_305-3]: Eingefügt durch Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Aug. 1990 (AS 1990 1077 1078; BBl 1989 II 1061). 
-[^art_305-4]: Berichtigt von der Redaktionskommission der BVers [Art. 33 des Geschäftsverkehrsgesetzes vom 23. März 1962 – AS 1974 1051]. 
+[^art_305-4]: Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG vom 23. März 1962 – AS 1974 1051]. 
 
 #### Mangelnde Sorgfalt bei Finanzgeschäften und Melderecht[^mangelnde_sorgfalt_bei_finanzgeschäften_-1]
 
@@ -3854,7 +3865,7 @@ Ebenso werden Studierende bestraft, die ein Geheimnis offenbaren, das sie bei ih
 
 #### Berufsgeheimnis in der medizinischen Forschung
 
-##### Art. 321<sup>bis 217</sup>
+##### Art. 321<sup>bis 218</sup>
 
 <sup>1</sup> Wer ein Berufsgeheimnis unbefugterweise offenbart, das er durch seine Tätigkeit für die Forschung im Bereich der Medizin oder des Gesundheitswesens erfahren hat, wird nach Artikel 321 bestraft.
 
@@ -3876,7 +3887,7 @@ Ebenso werden Studierende bestraft, die ein Geheimnis offenbaren, das sie bei ih
 
 #### Verletzung des Post- und Fernmeldegeheimnisses
 
-##### Art. 321<sup>ter 218</sup>
+##### Art. 321<sup>ter 219</sup>
 
 <sup>1</sup> Wer als Beamter, Angestellter oder Hilfsperson einer Organisation, die Post- oder Fernmeldedienste erbringt, einem Dritten Angaben über den Post-, Zahlungs- oder den Fernmeldeverkehr der Kundschaft macht, eine verschlossene Sendung öffnet oder ihrem Inhalt nachforscht, oder einem Dritten Gelegenheit gibt, eine solche Handlung zu begehen, wird mit Gefängnis oder Busse bestraft.
 
@@ -3908,9 +3919,9 @@ Wer als Verantwortlicher nach Artikel 27 Absätze 2 und 3 eine Veröffentlichung
 
 [^art_322-2]: Eingefügt durch Ziff. I des BG  vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525). 
 
-### Neunzehnter Titel:[^neunzehnter_titel_221_bestechung-1] Bestechung
+### Neunzehnter Titel:[^neunzehnter_titel_222_bestechung-1] Bestechung
 
-[^neunzehnter_titel_221_bestechung-1]: Eingefügt durch Ziff. I 1 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121 1126; BBl 1999 5497). 
+[^neunzehnter_titel_222_bestechung-1]: Eingefügt durch Ziff. I 1 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121 1126; BBl 1999 5497). 
 
 #### 1. Bestechung schweizerischer Amtsträger. Bestechen
 
@@ -3962,9 +3973,9 @@ wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 
 <sup>3.</sup> Amtsträgern gleichgestellt sind Private, die öffentliche Aufgaben erfüllen.
 
-### Zwanzigster Titel:[^zwanzigster_titel_222-1]
+### Zwanzigster Titel:[^zwanzigster_titel_223-1]
 
-[^zwanzigster_titel_222-1]: Ursprünglich 19. Tit.
+[^zwanzigster_titel_223-1]: Ursprünglich 19. Tit.
 
 #### Übertretungen bundesrechtlicher Bestimmungen
 
@@ -4020,7 +4031,7 @@ wird mit Haft oder mit Busse bestraft.
 
 ##### Widerhandlungen gegen die Bestimmungen zum Schutz der Mieter von Wohn- und Geschäftsräumen
 
-###### Art. 325<sup>bis 229</sup>
+###### Art. 325<sup>bis 230</sup>
 
 Wer den Mieter unter Androhung von Nachteilen, insbesondere der späteren Kündigung des Mietverhältnisses, davon abhält oder abzuhalten versucht, Mietzinse oder sonstige Forderungen des Vermieters anzufechten,
 
@@ -4050,7 +4061,7 @@ so sind die Artikel 323–325, nach welchen besondere persönliche Merkmale die 
 
 ##### 2. im Falle von Artikel 325bis
 
-###### Art. 326<sup>bis 232</sup>
+###### Art. 326<sup>bis 233</sup>
 
 <sup>1</sup> Werden die im Artikel 325<sup>bis</sup> unter Strafe gestellten Handlungen beim Besorgen der Angelegenheiten einer juristischen Person, Kollektiv- oder Kommanditgesellschaft oder Einzelfirma oder sonst in Ausübung geschäftlicher oder dienstlicher Verrichtungen für einen anderen begangen, so finden die Strafbestimmungen auf diejenigen natürlichen Personen Anwendung, die diese Handlungen begangen haben.
 
@@ -4060,7 +4071,7 @@ so sind die Artikel 323–325, nach welchen besondere persönliche Merkmale die 
 
 ###### Übertretung firmenrechtlicher Bestimmungen
 
-###### Art. 326<sup>ter 233</sup>
+###### Art. 326<sup>ter 234</sup>
 
 Wer für ein im Handelsregister eingetragenes Unternehmen eine Bezeichnung verwendet, die mit der im Handelsregister eingetragenen nicht übereinstimmt und die irreführen kann,
 
@@ -4074,7 +4085,7 @@ wird mit Haft oder mit Busse bestraft.
 
 ###### Unwahre Auskunft durch eine Personalvorsorgeeinrichtung
 
-###### Art. 326<sup>quater 234</sup>
+###### Art. 326<sup>quater 235</sup>
 
 Wer als Organ einer Personalvorsorgeeinrichtung gesetzlich verpflichtet ist, Begünstigten oder Aufsichtsbehörden Auskunft zu erteilen und keine oder eine unwahre Auskunft erteilt, wird mit Haft oder mit Busse bestraft.
 
@@ -4360,7 +4371,7 @@ Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so bezeichn
 
 ##### a. Automatisiertes Fahndungssystem (RIPOL)
 
-###### Art. 351<sup>bis 255</sup>
+###### Art. 351<sup>bis 256</sup>
 
 <sup>1</sup> Der Bund führt zusammen mit den Kantonen ein automatisiertes Personen- und Sachfahndungssystem (RIPOL) zur Unterstützung von Behörden des Bundes und der Kantone bei der Erfüllung folgender gesetzlicher Aufgaben:
 
@@ -4405,17 +4416,17 @@ Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so bezeichn
 
 ##### b. Zusammenarbeit mit INTERPOL Zuständigkeit
 
-###### Art. 351<sup>ter 259</sup>
+###### Art. 351<sup>ter 260</sup>
 
 <sup>1</sup> Das Bundesamt für Polizei[^art_351-5] nimmt die Aufgaben eines Nationalen Zentralbüros im Sinne der Statuten der Internationalen Kriminalpolizeilichen Organisation (INTERPOL) wahr.
 
 <sup>2</sup> Es ist zuständig für die Informationsvermittlung zwischen den Strafverfolgungsbehörden von Bund und Kantonen einerseits sowie den Nationalen Zentralbüros anderer Staaten und dem Generalsekretariat von INTERPOL andererseits.
 
-[^art_351-5]: Berichtigt von der Redaktionskommission der BVers [Art. 33 des Geschäftsverkehrsgesetzes vom 23. März 1962 – AS 1974 1051]. 
+[^art_351-5]: Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG vom 23. März 1962 – AS 1974 1051]. 
 
 ###### Aufgaben
 
-###### Art. 351<sup>quater 261</sup>
+###### Art. 351<sup>quater 262</sup>
 
 <sup>1</sup> Das Bundesamt für Polizei[^art_351-6] vermittelt kriminalpolizeiliche Informationen zur Verfolgung von Straftaten und zur Vollstreckung von Strafen und Massnahmen.
 
@@ -4425,12 +4436,12 @@ Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so bezeichn
 
 <sup>4</sup> Zur Verhinderung und Aufklärung von Straftaten kann das Bundesamt für Polizei[^art_351-7]von Privaten Informationen entgegennehmen und Private orientieren, wenn dies im Interesse der betroffenen Person ist und deren Zustimmung vorliegt oder nach den Umständen vorausgesetzt werden kann.
 
-[^art_351-6]: Berichtigt von der Redaktionskommission der BVers [Art. 33 des Geschäftsverkehrsgesetzes vom 23. März 1962 – AS 1974 1051]. 
-[^art_351-7]: Berichtigt von der Redaktionskommission der BVers [Art. 33 des Geschäftsverkehrsgesetzes vom 23. März 1962 – AS 1974 1051]. 
+[^art_351-6]: Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG vom 23. März 1962 – AS 1974 1051]. 
+[^art_351-7]: Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG vom 23. März 1962 – AS 1974 1051]. 
 
 ###### Datenschutz
 
-###### Art. 351<sup>quinquies 264</sup>
+###### Art. 351<sup>quinquies 265</sup>
 
 <sup>1</sup> Der Austausch kriminalpolizeilicher Informationen richtet sich nach den Grundsätzen des Rechtshilfegesetzes vom 20. März 1981[^art_351-8] sowie nach den vom Bundesrat als anwendbar erklärten Statuten und Reglementen von INTERPOL.
 
@@ -4440,17 +4451,17 @@ Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so bezeichn
 
 [^art_351-8]: SR 351.1
 [^art_351-9]: SR 235.1
-[^art_351-10]: Berichtigt von der Redaktionskommission der BVers [Art. 33 des Geschäftsverkehrsgesetzes vom 23. März 1962 – AS 1974 1051]. 
+[^art_351-10]: Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG vom 23. März 1962 – AS 1974 1051]. 
 
 ###### Finanzhilfen und Abgeltungen
 
-###### Art. 351<sup>sexies 268</sup>
+###### Art. 351<sup>sexies 269</sup>
 
 Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 
 ##### c. Zusammenarbeit bei der Identifizierung von Personen
 
-###### Art. 351<sup>septies 269</sup>
+###### Art. 351<sup>septies 270</sup>
 
 <sup>1</sup> Das Bundesamt für Polizei[^art_351-11] registriert und speichert erkennungsdienstliche Daten, die von Behörden der Kantone, des Bundes und des Auslandes bei Strafverfolgungen oder bei der Erfüllung anderer gesetzlicher Aufgaben erhoben und ihm übermittelt worden sind. Es vergleicht diese Daten untereinander, um eine gesuchte oder unbekannte Personen zu identifizieren.
 
@@ -4465,7 +4476,7 @@ Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 
 ##### d. Informatisiertes Personennachweis-, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei
 
-###### Art. 351<sup>octies 271</sup>
+###### Art. 351<sup>octies 272</sup>
 
 <sup>1</sup> Das Bundesamt für Polizei betreibt ein informatisiertes Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS). Dieses kann besonders schützenswerte Personendaten und Persönlichkeitsprofile enthalten. Die Daten im IPAS dürfen nur bearbeitet werden, um:
 
@@ -4591,9 +4602,9 @@ Stellt eine Untersuchungsbehörde fest, dass pornographische Gegenstände (Art. 
 [^art_358-1]: Fassung gemäss Ziff. 1 des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992 (AS 1992 1670 1678; BBl 1985 II 1009). 
 [^art_358-2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. 
 
-#### Vierter Titel<sup>bis</sup>:[^vierter_titelbis_281-1]
+#### Vierter Titel<sup>bis</sup>:[^vierter_titelbis_282-1]
 
-[^vierter_titelbis_281-1]: Eingefügt durch Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009). 
+[^vierter_titelbis_282-1]: Eingefügt durch Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009). 
 
 #### Mitteilung bei strafbaren Handlungen gegenüber Unmündigen 
 
@@ -4657,7 +4668,7 @@ Ist an einem Unmündigen eine strafbare Handlung begangen worden, so sind die zu
 
 #### Bearbeitung der Daten und Einsicht
 
-##### Art. 360<sup>bis 289</sup>
+##### Art. 360<sup>bis 290</sup>
 
 <sup>1</sup> Folgende Behörden bearbeiten im Register Personendaten über Verurteilungen (Art. 360 Abs. 2):
 
@@ -4676,7 +4687,8 @@ Ist an einem Unmündigen eine strafbare Handlung begangen worden, so sind die zu
 - f. das Bundesamt für Zuwanderung, Integration und Auswanderung;
 - g. die kantonalen Fremdenpolizeibehörden;
 - h. die für den Strassenverkehr zuständigen Behörden der Kantone;
-- i. die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsüberprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 1997[^art_360-3] über Massnahmen zur Wahrung der inneren Sicherheit.
+- i. die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsüberprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 1997[^art_360-3] über Massnahmen zur Wahrung der inneren Sicherheit;
+- j.[^art_360-4] die Vollzugsstelle für den Zivildienst.
 
 <sup>3</sup> Der Bundesrat kann, wenn es die Anzahl der Auskunftsersuchen rechtfertigt, nach Anhörung des Eidgenössischen Datenschutzbeauftragten bis zur Inkraftsetzung der Rechtsgrundlagen in einem formellen Gesetz die Einsichtsrechte nach Absatz 2 auf weitere Justiz- und Verwaltungsbehörden des Bundes und der Kantone ausdehnen.
 
@@ -4697,6 +4709,7 @@ Ist an einem Unmündigen eine strafbare Handlung begangen worden, so sind die zu
 
 [^art_360-2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. 
 [^art_360-3]: SR 120
+[^art_360-4]: Eingefügt durch Ziff. II des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843 4854; BBl 2001 6127). 
 
 #### Massnahmen und Strafen betreffend Jugendliche
 
@@ -4795,17 +4808,15 @@ Zur Durchführung der Erziehungshilfe und der Schutzaufsicht können geeignete f
 
 <sup>1</sup> Die Kantone ordnen das Verfahren gegen Kinder und gegen Jugendliche.
 
-<sup>2</sup> …[^art_371-1]
-
-[^art_371-1]: Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1971 777 807, 1973 1840; BBl 1965 I 561). 
-
 #### Zuständigkeit der Behörden
 
 ##### Art. 372[^art_372-1]
 
 <sup>1.</sup> Für das Verfahren gegen Kinder und gegen Jugendliche sind die Behörden des Wohnsitzes oder, wenn das Kind oder der Jugendliche sich dauernd an einem andern Ort aufhält, die Behörden des Aufenthaltsortes zuständig. Übertretungen werden am Begehungsort verfolgt.
 
-In Ermangelung eines Wohnsitzes oder eines dauernden Aufenthaltes finden die allgemeinen Bestimmungen über den Gerichtsstand Anwendung. Bestehen zwischen Kantonen Anstände über die Zuständigkeit, so entscheidet der Bundesrat.
+In Ermangelung eines Wohnsitzes oder eines dauernden Aufenthaltes finden die allgemeinen Bestimmungen über den Gerichtsstand Anwendung.
+
+Bestehen zwischen Kantonen Anstände über die Zuständigkeit, so entscheidet der Bundesrat.
 
 <sup>2.</sup> Die schweizerische Behörde kann von einer Strafverfolgung absehen, wenn die zuständige Behörde des Staates, in dem sich der Täter dauernd aufhält, ein Verfahren wegen dieser Tat eingeleitet hat oder einzuleiten sich bereit erklärt.
 
@@ -4826,7 +4837,7 @@ Die Kantone bestimmen, unter Vorbehalt der Unterstützungspflicht der Verwandten
 
 #### 1. Im allgemei-
 
-##### nen. Pflicht zum Strafvollzuge
+##### nen. Pflicht zum
 
 ###### Art. 374
 
@@ -4880,7 +4891,9 @@ Personen, die nach diesem Gesetz in eine Anstalt eingewiesen werden, soll für d
 
 Für jeden Schützling wird ein Fürsorger bezeichnet.[^art_379-2]
 
-2\. Die Schutzaufsicht ist von dem Kanton auszuüben, der sie verfügt hat. Vorbehalten bleiben die Möglichkeit der Abtretung des Strafvollzuges oder der Schutzaufsicht an einen andern Kanton und die Regelung des Vollzuges bei Zusammentreffen mehrerer Strafen und Massnahmen. Übersiedelt der Schützling in einen andern Kanton, so hat dessen Schutzaufsichtsamt auf Ersuchen des Kantons, der die Schutzaufsicht verfügt hat, bei der Bestellung des Fürsorgers mitzuhelfen.
+2\. Die Schutzaufsicht ist von dem Kanton auszuüben, der sie verfügt hat. Vorbehalten bleiben die Möglichkeit der Abtretung des Strafvollzuges oder der Schutzaufsicht an einen andern Kanton und die Regelung des Vollzuges bei Zusammentreffen mehrerer Strafen und Massnahmen.
+
+Übersiedelt der Schützling in einen andern Kanton, so hat dessen Schutzaufsichtsamt auf Ersuchen des Kantons, der die Schutzaufsicht verfügt hat, bei der Bestellung des Fürsorgers mitzuhelfen.
 
 Ist der Schützling aus dem Vollzugskanton ausgewiesen, so bleibt die Ausweisung für die Dauer der Schutzaufsicht aufgeschoben.
 
@@ -4933,13 +4946,15 @@ Die Kantone können mit Privatanstalten, die den Anforderungen dieses Gesetzes e
 
 [^art_384-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561). 
 
-#### 2. Räume und Anstalten für die Einschliessung Jugendlicher 3.–4. ...
+#### 2. Räume und Anstalten für die
 
 ##### Art. 385[^art_385-1]
 
 Die Kantone sorgen dafür, dass für die Einschliessung Jugendlicher (Art. 95) geeignete Räume oder Anstalten zur Verfügung stehen.
 
 [^art_385-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974 (AS 1971 777 807, 1973 1840; BBl 1965 I 561). 
+
+#### 3.–4. ...
 
 ##### Art. 386–390[^art_386-1]
 
@@ -5015,8 +5030,7 @@ Die Kantone haben gegenüber Urteilen, die auf Grund dieses oder eines andern Bu
 - a. den Vollzug von Gesamtstrafen, Zusatzstrafen und mehreren gleichzeitig vollziehbaren Einzelstrafen und Massnahmen,
 - b. die Übernahme des Vollzuges von Strafen und Massnahmen durch einen andern Kanton,
 - c. die Beteiligung des Heimat- und Wohnkantons an den Kosten des Vollzuges von Strafen und Massnahmen,
-- d. das Vorgehen, wenn ein Täter zwischen der Begehung der Tat und der Beurteilung oder während des Vollzuges einer Strafe oder Massnahme von einer Altersstufe in eine andere übertritt, sowie wenn die strafbaren Handlungen in verschiedenen Altersstufen verübt wurden,
-- e. den tageweisen Vollzug von Haftstrafen und Einschliessungsstrafen von nicht mehr als zwei Wochen, sowie den Vollzug von Einschliessungsstrafen in besondern Lagern und ähnlichen Einrichtungen,
+- d. das Vorgehen, wenn ein Täter zwischen der Begehung der Tat und der Beurteilung oder während des Vollzuges einer Strafe oder Massnahme von einer Altersstufe in eine andere übertritt, sowie wenn die strafbaren Handlungen in verschiedenen Altersstufen verübt wurden, e. den tageweisen Vollzug von Haftstrafen und Einschliessungsstrafen von nicht mehr als zwei Wochen, sowie den Vollzug von Einschliessungsstrafen in besondern Lagern und ähnlichen Einrichtungen,
 - f. den Vollzug der Haftstrafen und Einschliessungsstrafen in der Form, dass der Verurteilte nur die Freizeit und die Nacht in der Anstalt zu verbringen hat,
 - g. den Vollzug von Strafen und Massnahmen an kranken gebrechlichen und betagten Personen,
 - h. die gänzliche Entfernung des Strafregistereintrags,
@@ -5042,10 +5056,16 @@ Die Kantone haben gegenüber Urteilen, die auf Grund dieses oder eines andern Bu
 <sup>2</sup> Insbesondere sind aufgehoben:
 
 - a. das Bundesgesetz vom 4. Februar 1853[^art_398-1] über das Bundesstrafrecht der schweizerischen Eidgenossenschaft; das Bundesgesetz vom 30. Juli 1859[^art_398-2] betreffend die Werbung und den Eintritt in den fremden Kriegsdienst; der Bundesbeschluss vom 5. Juni 1902[^art_398-3] betreffend Revision von Artikel 67 des Bundesgesetzes vom 4. Februar 1853 über das Bundesstrafrecht; das Bundesgesetz vom 30. März 1906[^art_398-4] betreffend Ergänzung des Bundesstrafrechts vom 4. Februar 1853 in bezug auf die anarchistischen Verbrechen; das Bundesgesetz vom 8. Oktober 1936[^art_398-5] betreffend Angriffe auf die Unabhängigkeit der Eidgenossenschaft;
-- b. das Bundesgesetz vom 24. Juli 1852[^art_398-6] über die Auslieferung von Verbrechern oder Angeschuldigten; das Bundesgesetz vom 2. Februar 1872[^art_398-7] betreffend Ergänzung des Auslieferungsgesetzes; das Konkordat vom 8. Juni 1809 und 8. Juli 1818 betreffend die Ausschreibung, Verfolgung, Festsetzung und Auslieferung von Verbrechern oder Beschuldigten, die diesfälligen Kosten, die Verhöre und Evokation von Zeugen in Kriminalfällen und die Restitution gestohlener Effekte
-- c. Artikel 25 Ziffer 3 des Schuldbetreibungs- und Konkursgesetzes[^art_398-8];
-- d. das Bundesgesetz vom 1. Juli 1922[^art_398-9] betreffend Umwandlung der Geldbusse in Gefängnis und die in andern Bundesgesetzen enthaltenen Bestimmungen über die Umwandlung der Bussen;
-- e. Artikel 55–59 des Bundesgesetzes vom 24. Juni 1902[^art_398-10] betreffend die elektrischen Schwach- und Starkstromanlagen; f. Artikel 36, 37, 42, 43, 44, 47, 49–52 und 53 Absatz 2 des Lebensmittelgesetzes[^art_398-11];
+
+b. das Bundesgesetz vom 24. Juli 1852[^art_398-6] über die Auslieferung von Verbrechern oder Angeschuldigten; das Bundesgesetz vom 2. Februar 1872[^art_398-7] betreffend Ergänzung des Auslieferungsgesetzes; das Konkordat vom 8. Juni 1809 und 8. Juli 1818 betreffend die Ausschreibung, Verfolgung, Festsetzung und Auslieferung von Verbrechern oder Beschuldigten, die diesfälligen Kosten, die Verhöre und Evokation von Zeugen in Kriminalfällen und die Restitution gestohlener Effekte
+
+c. Artikel 25 Ziffer 3 des Schuldbetreibungs- und Konkursgesetzes[^art_398-8];
+
+d. das Bundesgesetz vom 1. Juli 1922[^art_398-9] betreffend Umwandlung der Geldbusse in Gefängnis und die in andern Bundesgesetzen enthaltenen Bestimmungen über die Umwandlung der Bussen;
+
+e. Artikel 55–59 des Bundesgesetzes vom 24. Juni 1902[^art_398-10] betreffend die elektrischen Schwach- und Starkstromanlagen;
+
+f. Artikel 36, 37, 42, 43, 44, 47, 49–52 und 53 Absatz 2 des Lebensmittelgesetzes[^art_398-11];
 
 g. Artikel 30 und 32 des Bundesgesetzes vom 24. Juni 1909[^art_398-12] über Mass und Gewicht;
 
@@ -5053,17 +5073,12 @@ h. Artikel 66–71 des Bundesgesetzes vom 7. April 1921[^art_398-13] über die S
 
 i. in Artikel 38 Absatz 3 des Bundesgesetzes vom 14. Oktober 1922[^art_398-14] betreffend den Telegrafen- und Telefonverkehr, die Worte: «und der Kantone»;
 
-k. vom Bundesgesetz vom 2. Oktober 1924[^art_398-15] betreffend den Postverkehr, Artikel 56 Absatz 1; Artikel 58, soweit er Postwertzeichen betrifft; Artikel 62 Ziffer 1 Absatz 4; in Artikel 63 die Worte: «und der Kantone»;
+k. vom Bundesgesetz vom 2. Oktober 1924[^art_398-15] betreffend den Postverkehr, Artikel 56 Absatz 1; Artikel 58, soweit er Postwertzeichen betrifft; Artikel 62 Ziffer 1 Absatz 4; in Artikel 63 die Worte: «und der Kantone»; l. das Bundesgesetz vom 19. Dezember 1924[^art_398-16] betreffend den verbrecherischen Gebrauch von Sprengstoffen und giftigen Gasen;
 
-l. das Bundesgesetz vom 19. Dezember 1924[^art_398-16] betreffend den verbrecherischen Gebrauch von Sprengstoffen und giftigen Gasen;
-
-m. das Bundesgesetz vom 30. September 1925[^art_398-17] betreffend Bestrafung des Frauen- und Kinderhandels sowie der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen;
-
-n. Artikel 13–18, 23–25 und 27 des Bundesgesetzes vom 3. Juni 1931[^art_398-18] über das Münzwesen;
-
-o. Artikel 9, 10 Ziffern 1 und 4, Artikel 19–21, 27 Absatz 2[^art_398-19], Artikel 71, 72, 260, 261, 262 Absätze 1 und 2, Artikel 263 Absätze 1, 2 und 4, Artikel 327–330, 335–338 des Bundesstrafrechtspflegegesetzes[^art_398-20];
-
-p. Artikel 1–7 des Bundesbeschlusses vom 21. Juni 1935[^art_398-21] betreffend den Schutz der Sicherheit der Eidgenossenschaft.
+- m. das Bundesgesetz vom 30. September 1925[^art_398-17] betreffend Bestrafung des Frauen- und Kinderhandels sowie der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen;
+- n. Artikel 13–18, 23–25 und 27 des Bundesgesetzes vom 3. Juni 1931[^art_398-18] über das Münzwesen;
+- o. Artikel 9, 10 Ziffern 1 und 4, Artikel 19–21, 27 Absatz 2[^art_398-19], Artikel 71, 72, 260, 261, 262 Absätze 1 und 2, Artikel 263 Absätze 1, 2 und 4, Artikel 327–330, 335–338 des Bundesstrafrechtspflegegesetzes[^art_398-20];
+- p. Artikel 1–7 des Bundesbeschlusses vom 21. Juni 1935[^art_398-21] betreffend den Schutz der Sicherheit der Eidgenossenschaft.
 
 [^art_398-1]: [BS 3 303 Art. 342 Abs. 2 Ziff. 3, 4 766 Art. 61, 7 754 Art. 69 Ziff. 4 867 Art. 48; AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6] 
 [^art_398-2]: [AS VI 312]
@@ -5124,7 +5139,9 @@ Mit dem Inkrafttreten dieses Gesetzes werden die nachstehenden Bestimmungen des 
 
 <sup>2</sup> Vorbehalten bleiben die strafrechtlichen Bestimmungen der Kantone über Gegenstände, die dieses Gesetz der kantonalen Gesetzgebung ausdrücklich überlassen hat.
 
-##### Art. 400<sup>bis 352</sup>
+##### Art. 400<sup>bis 354</sup>
+
+#### Inkrafttreten dieses Gesetzes
 
 ##### Art. 401
 
@@ -5136,9 +5153,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden die nachstehenden Bestimmungen des 
 
 II[^schlussbestimmungen_der_änderung_vom_18_-2]
 
-Die nach diesem Gesetz erforderliche Anstaltsreform[^schlussbestimmungen_der_änderung_vom_18_-3] ist von den Kantonen so bald als möglich, spätestens jedoch innert zehn Jahren nach Inkrafttreten der revidierten Bestimmungen durchzuführen. Für Heime und Anstalten nach Artikel 93<sup>ter</sup> des Gesetzes beträgt diese Frist längstens zwölf Jahre. Der Bundesrat trifft in der Zwischenzeit die nötigen Anordnungen.
-
-III
+Die nach diesem Gesetz erforderliche Anstaltsreform[^schlussbestimmungen_der_änderung_vom_18_-3] ist von den Kantonen so bald als möglich, spätestens jedoch innert zehn Jahren nach Inkrafttreten der revidierten Bestimmungen durchzuführen. Für Heime und Anstalten nach Artikel 93<sup>ter</sup> des Gesetzes beträgt diese Frist längstens zwölf Jahre. Der Bundesrat trifft in der Zwischenzeit die nötigen Anordnungen. III
 
 1\.  Das Verhältnis der neuen Bestimmungen zum bisherigen Recht bestimmt sich nach den Regeln der Artikel 336 Buchstabe e, 337 und 338.
 
@@ -5150,7 +5165,9 @@ Artikel 1 des Bundesgesetzes vom 29. April 1920[^schlussbestimmungen_der_änderu
 
 …
 
-Die Folgen der in früheren Urteilen ausgesprochenen Einstellungen in der bürgerlichen Ehrenfähigkeit fallen mit dem Inkrafttreten dieses Gesetzes dahin, soweit sie nicht die Wählbarkeit in Behörden und öffentliche Ämter betreffen. 4.  Artikel 241 Absatz 1 des Bundesgesetzes vom 15. Juni 1934[^schlussbestimmungen_der_änderung_vom_18_-5] über die Bundesstrafrechtspflege wird wie folgt geändert:
+Die Folgen der in früheren Urteilen ausgesprochenen Einstellungen in der bürgerlichen Ehrenfähigkeit fallen mit dem Inkrafttreten dieses Gesetzes dahin, soweit sie nicht die Wählbarkeit in Behörden und öffentliche Ämter betreffen.
+
+4\.  Artikel 241 Absatz 1 des Bundesgesetzes vom 15. Juni 1934[^schlussbestimmungen_der_änderung_vom_18_-5] über die Bundesstrafrechtspflege wird wie folgt geändert:
 
 …
 
@@ -5221,9 +5238,8 @@ Anstiftung Art. 24
 
 Gehilfenschaft Art. 25
 
-Persönliche Verhältnisse Art. 26
+Persönliche Verhältnisse Art. 26 6. Strafbarkeit der Medien Art. 27 Art. 27<sup>bis</sup> Quellenschutz
 
-- 6. Strafbarkeit der Medien Art. 27 Art. 27<sup>bis</sup> Quellenschutz
 - 7. Strafantrag.
 
 Antragsrecht Art. 28
@@ -5250,7 +5266,9 @@ Zuchthausstrafe Art. 35
 
 Gefängnisstrafe Art. 36
 
-Vollzug der Zuchthaus- und Gefängnisstrafe Art. 37 Art. 37<sup>bis</sup> Vollzug kurzer Gefängnisstrafen
+Vollzug der Zuchthaus- und Gefängnisstrafe Art. 37
+
+Vollzug kurzer Gefängnisstrafen Art. 37<sup>bis</sup>
 
 Bedingte Entlassung Art. 38
 
@@ -5286,9 +5304,9 @@ Verbindung mit Freiheitsstrafe Art. 50
 
 Amtsunfähigkeit Art. 51
 
-aufgehoben Art. 52
+aufgehoben Art. 52 Entziehung der elterlichen Gewalt und der Vormundschaft Art. 53
 
-Entziehung der elterlichen Gewalt und der Vormundschaft Art. 53 Verbot, einen Beruf, ein Gewerbe oder ein Handelsgeschäft auszuüben Art. 54
+Verbot, einen Beruf, ein Gewerbe oder ein Handelsgeschäft auszuüben Art. 54
 
 Landesverweisung Art. 55
 
@@ -5619,9 +5637,9 @@ Verjährung Art. 178
 
 - 2. Strafbare Handlungen gegen den Geheim- oder Privatbereich.
 
-Verletzung des Schriftgeheimnisses Art. 179 Art. 179<sup>bis</sup> Abhören und Aufnehmen fremder Gespräche
+Verletzung des Schriftgeheimnisses Art. 179
 
-Unbefugtes Aufnehmen von Gesprächen Art. 179<sup>ter</sup>
+Art. 179<sup>bis</sup> Abhören und Aufnehmen fremder Gespräche Art. 179<sup>ter</sup> Unbefugtes Aufnehmen von Gesprächen
 
 Verletzung des Geheim- oder Privatbereichs durch Aufnahmegeräte Art. 179<sup>quater</sup> Nicht strafbare Handlungen Art. 179<sup>quinquies</sup>
 
@@ -5728,6 +5746,8 @@ Beseitigung oder Nichtanbringung von Sicherheitsvorrichtungen Art. 230
 
 ### Achter Titel: Verbrechen und Vergehen gegen die öffentliche Gesundheit 
 
+Gefährdung durch gentechnisch veränderte oder pathogene Organismen Art. 230<sup>bis</sup>
+
 Verbreiten menschlicher Krankheiten Art. 231
 
 Verbreiten von Tierseuchen Art. 232
@@ -5742,9 +5762,7 @@ Inverkehrbringen von gesundheitsschädlichem Futter Art. 236
 
 ### Neunter Titel: Verbrechen und Vergehen gegen den öffentlichen Verkehr 
 
-Störung des öffentlichen Verkehrs Art. 237
-
-Störung des Eisenbahnverkehrs Art. 238
+Störung des öffentlichen Verkehrs Art. 237 Störung des Eisenbahnverkehrs Art. 238
 
 Störung von Betrieben, die der Allgemeinheit dienen Art. 239
 
@@ -5808,9 +5826,7 @@ Störung der Glaubens- und Kultusfreiheit Art. 261
 
 Rassendiskriminierung Art. 261<sup>bis</sup>
 
-Störung des Totenfriedens Art. 262
-
-Verübung einer Tat in selbstverschuldeter Unzurechnungsfähigkeit Art. 263
+Störung des Totenfriedens Art. 262 Verübung einer Tat in selbstverschuldeter Unzurechnungsfähigkeit Art. 263
 
 #### Zwölfter Titel<sup>bis</sup>: Straftaten gegen die Interessen der Völkergemeinschaft 
 
