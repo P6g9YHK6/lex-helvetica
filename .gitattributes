@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.md linguist-detectable
+*.svg binary
+*.png binary
+*.jpg binary
+*.gif binary

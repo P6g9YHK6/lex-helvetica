@@ -1,0 +1,29 @@
+name: Error in a law text
+description: Missing or garbled text, a broken table, an article that does not match Fedlex
+labels: ["text-error"]
+body:
+  - type: input
+    id: path
+    attributes:
+      label: File
+      description: Path of the file, for example de/2 Privatrecht/21 Zivilgesetzbuch/210 Schweizerisches Zivilgesetzbuch (ZGB).md
+    validations:
+      required: true
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Language
+      options: [de, fr, it, rm, en]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: The article or passage, and what it should say.
+    validations:
+      required: true
+  - type: input
+    id: fedlex
+    attributes:
+      label: Link on fedlex.admin.ch
