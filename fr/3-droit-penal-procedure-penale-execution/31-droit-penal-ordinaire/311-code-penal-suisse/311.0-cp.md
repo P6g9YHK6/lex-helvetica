@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20000701/fr"
-version_date: "2000-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20001215/fr"
+version_date: "2000-12-15"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 25 juillet 2000)
+du 21 décembre 1937 (Etat le 5 décembre 2000)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1566,9 +1566,7 @@ Si le délinquant a tué avec une absence particulière de scrupules, notamment 
 
 ###### Art. 113[^art_113-1]
 
-Si le délinquant a tué alors qu’il était en proie à une émotion violente que les circonstances rendaient excusable, ou qu’il était au moment de <br>
-
-l’acte dans un état de profond désarroi, il sera puni de la réclusion pour dix ans au plus ou de l’emprisonnement pour un à cinq ans.
+Si le délinquant a tué alors qu’il était en proie à une émotion violente que les circonstances rendaient excusable, ou qu’il était au moment de l’acte dans un état de profond désarroi, il sera puni de la réclusion pour dix ans au plus ou de l’emprisonnement pour un à cinq ans.
 
 [^art_113-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
 
@@ -3170,16 +3168,24 @@ Celui qui aura jeté l'alarme dans la population par la menace ou l'annonce fall
 
 ##### Art 260bis[^art_260bis-1]
 
-<sup>1</sup> Sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement, celui qui aura pris, conformément à un plan, des dispositions concrètes d’ordre technique ou d’organisation, dont la nature et l’ampleur indiquent qu’il s’apprêtait à passer à l’exécution de l’un des actes suivants:
+<sup>1</sup> Sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement celui qui aura pris, conformément à un plan, des dispositions concrètes d’ordre technique ou organisationnel, dont la nature et l’ampleur indiquent qu’il s’apprêtait à passer à l’exécution de l’un des actes suivants:
 
-Art. 111 Meurtre <br>Art. 112 Assassinat <br>Art. 122 Lésions corporelles graves <br>Art. 139[^art_260bis-2] Brigandage <br>Art. 183 Séquestration et enlèvement <br>Art. 185 Prise d’otage <br>Art. 221 Incendie intentionnel
+| Art. 111 | Meurtre |
+|---|---|
+| Art. 112 | Assassinat |
+| Art. 122 | Lésions corporelles graves |
+| Art. 140 | Brigandage |
+| Art. 183 | Séquestration et enlèvement |
+| Art. 185 | Prise d’otage |
+| Art. 221 | Incendie intentionnel |
+| Art. 264 | Génocide[^art_260bis-2] |
 
 <sup>2</sup> Celui qui, de son propre mouvement, aura renoncé à poursuivre jusqu’au bout son activité préparatoire, sera exempté de toute peine.
 
 <sup>3</sup> Est également punissable celui qui commet les actes préparatoires à l’étranger lorsque les infractions doivent être commises en Suisse. L’article 3, chiffre 1, 2e alinéa, est applicable.
 
 [^art_260bis-1]: Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530 1534; FF 1980 I 1216).
-[^art_260bis-2]: A l'art. 139 correspond actuellement l'art. 140
+[^art_260bis-2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725 2729; FF 1999 4911).
 
 #### Organisation criminelle
 
@@ -3257,11 +3263,30 @@ sera puni de l’emprisonnement ou de l’amende.
 
 <sup>2</sup> La peine sera l’emprisonnement si la réclusion est la seule peine prévue par la disposition qui réprime l’acte commis dans cet état.
 
+### Titre douzebis: <br>Délits contre les intérêts de la communauté internationale[^titre_douzebis_délits_contre_les_intérêt-1]
+
+[^titre_douzebis_délits_contre_les_intérêt-1]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725 2729; FF 1999 4911).
+
+#### Génocide
+
+##### Art. 264[^art_264-1]
+
+<sup>1</sup> Sera puni de la réclusion à vie ou de la réclusion pour dix ans au moins celui qui, dans le dessein de détruire, en tout ou en partie, un groupe national, racial, religieux ou ethnique:
+
+- a. aura tué des membres du groupe ou aura fait subir une atteinte grave à leur intégrité physique ou mentale;
+- b. aura soumis les membres du groupe à des conditions d’existence devant entraîner sa destruction physique totale ou partielle;
+- c. aura ordonné ou pris des mesures visant à entraver les naissances au sein du groupe;
+- d. aura transféré ou fait transférer de force des enfants du groupe à un autre groupe.
+
+<sup>2</sup> Est également punissable celui qui aura agi à l’étranger, s’il se trouve en Suisse et qu’il ne peut être extradé. L’art. 6bis, ch. 2, est applicable.
+
+<sup>3</sup> Les dispositions relatives à l’autorisation de poursuivre qui figurent à l’art. 366, al. 2, let. b, aux art. 14 et 15 de la loi du 14 mars 1958 sur la responsabilité[^art_264-2] et aux art. 1 et 4 de la loi fédérale du 26 mars 1934 sur les garanties politiques et de police en faveur de la Confédération[^art_264-3] ne sont pas applicables au génocide.
+
+[^art_264-1]: Abrogé par l’art. 37 de la LF du 9 mars 1978 sur la protection des animaux (RS 455). Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725 2729; FF 1999 4911).
+[^art_264-2]: RS 170.32
+[^art_264-3]: RS 170.21
+
 ### Titre treizième: <br>Crimes ou délits contre l’Etat et la défense nationale
-
-#### Art. 264[^art_264-1]
-
-[^art_264-1]: Abrogé par l’art. 37 de la LF du 9 mars 1978 sur la protection des animaux (RS 455).
 
 #### 1. Crimes <br>ou délits <br>contre l’Etat.
 
@@ -4291,9 +4316,9 @@ Si à ce moment la poursuite était déjà introduite, elle ne sera continuée q
 
 1.[^art_340-1] Sont soumis à la juridiction fédérale:
 
-Les infractions prévues aux titres premier et quatrième ainsi qu’aux articles 139[^art_340-2], 156, 187 et 188[^art_340-3] en tant qu’elles ont été commises contre des personnes jouissant d’une protection spéciale en vertu du droit international;
+Les infractions prévues aux titres premier et quatrième ainsi qu’aux art. 140, 156, 189 et 190, en tant qu’elles ont été commises contre des personnes jouissant d’une protection spéciale en vertu du droit international;[^art_340-2]
 
-Les infractions prévues aux articles 137 à 145[^art_340-4], en tant qu’elles concernent les locaux, archives et documents des missions diplomatiques et postes consulaires;
+Les infractions prévues aux art. 137 à 141, 144, 160 et 172ter, en tant qu’elles concernent les locaux, archives et documents des missions diplomatiques et postes consulaires;[^art_340-3]
 
 La prise d’otage selon l’article 185 destinée à contraindre des autorités fédérales ou étrangères;
 
@@ -4303,17 +4328,20 @@ Les crimes ou délits prévus au titre dixième et concernant les monnaies, le p
 
 Les crimes ou délits visés au titre onzième, en tant qu’il s’agit de titres fédéraux;
 
-Les infractions prévues à l’art. 260bis ainsi qu’aux titres 13 à 15 et au titre 17 en tant qu’elles ont été commises contre la Confédération, les autorités fédérales, contre la volonté populaire dans les élections, votations, demandes de référendum et initiatives fédérales, ou contre l’autorité ou la justice fédérale; les crimes ou délits prévus au titre 16 et les infractions commises par un membre d’une autorité fédérale ou un fonctionnaire fédéral ou contre la Confédération suisse prévues aux titres 18 et 19; les contraventions prévues aux art. 329 à 331;[^art_340-5]
+Les infractions prévues à l’art. 260bis ainsi qu’aux titres 13 à 15 et au titre 17 en tant qu’elles ont été commises contre la Confédération, les autorités fédérales, contre la volonté populaire dans les élections, votations, demandes de référendum et initiatives fédérales, ou contre l’autorité ou la justice fédérale; les crimes ou délits prévus au titre 16 et les infractions commises par un membre d’une autorité fédérale ou un fonctionnaire fédéral ou contre la Confédération suisse prévues aux titres 18 et 19; les contraventions prévues aux art. 329 à 331;[^art_340-4]
 
 Les crimes ou délits politiques qui sont la cause ou la suite de troubles par lesquels une intervention fédérale armée a été occasionnée.
 
-2\. Les dispositions des lois fédérales spéciales concernant la compétence du Tribunal fédéral demeurent réservées.
+2.[^art_340-5] Sont également soumises à la juridiction fédérale les infractions prévues au titre douzebis.
+
+3.[^art_340-6] Les dispositions des lois fédérales spéciales concernant la compétence du Tribunal fédéral sont réservées.
 
 [^art_340-1]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530 1534; FF 1980 I 1216).
-[^art_340-2]: A l'art. 139 correspond actuellement l'art. 140
-[^art_340-3]: Aux art. 187 et 188 correspondent actuellement les art. 189 et 190.
-[^art_340-4]: Aux art. 137, 139 à 141, 143 à 145 correspondent actuellement les art. 137 à 141, 144 et 160. Les art. 138 et 142 ont été remplacés par l'art. 172ter.
-[^art_340-5]: Nouvelle teneur du par. selon le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), en vigueur depuis le 1er mai 2000 (RO 2000 1121 1125; FF 1999 5045).
+[^art_340-2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725 2729; FF 1999 4911).
+[^art_340-3]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725 2729; FF 1999 4911).
+[^art_340-4]: Nouvelle teneur du par. selon le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), en vigueur depuis le 1er mai 2000 (RO 2000 1121 1125; FF 1999 5045).
+[^art_340-5]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725 2729; FF 1999 4911).
+[^art_340-6]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725 2729; FF 1999 4911).
 
 ###### Art. 341 et 342[^art_341-1]
 
@@ -4567,12 +4595,11 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 - c. l’autorisation d’accès aux données, en particulier à celles mentionnées aux al. 2, let. b et c, 3 et 4;
 - d. les droits des personnes concernées, notamment s’agissant de la consultation de leur dossier ainsi que de la rectification, de l’archivage et de la destruction de leurs données.
 
-<sup>9</sup> L’application de l’art. 14 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^art_351octies-4] est réservée pour ce qui est du droit à l’information.
+<sup>9</sup> L’application de l’art. 14 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération est réservée pour ce qui est du droit à l’information.
 
 [^art_351octies-1]: Introduit par le ch. I de la LF du 18 juin 1999 (Système informatisé de gestion et d’indexation de dossiers et de personnes de l’Office fédéral de la police), en vigueur depuis le 1er juillet 2000 (RO 2000 1855 1857; FF 1997 IV 1149).
-[^art_351octies-2]: RS 172.213.71
+[^art_351octies-2]: RS 360
 [^art_351octies-3]: RS 120
-[^art_351octies-4]: RS 172.213.71
 
 ##### 3. Entraide <br>judiciaire.
 
@@ -4621,7 +4648,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 <sup>1</sup> Aucune autorité de poursuite, aucun tribunal n’est en droit de faire un acte de procédure sur le territoire d’un autre canton sans le consentement de l’autorité cantonale compétente. En cas d’urgence, il pourra être procédé à l’acte sans ce consentement, mais l’autorité compétente devra sur-le-champ être avertie et saisie d’un exposé des faits.
 
-<sup>2</sup> La procédure applicable est celle du canton dans lequel l’acte est <br>fait.
+<sup>2</sup> La procédure applicable est celle du canton dans lequel l’acte est fait.
 
 <sup>3</sup> Les personnes demeurant dans un autre canton peuvent être citées par la poste. Les témoins peuvent exiger une avance convenable des frais de voyage.
 
@@ -5125,7 +5152,7 @@ Les cantons sont tenus de prévoir un recours en révision en faveur du condamn�
 - o. Les articles 9, 10, chiffres 1 et 4, 19, 20, 21, 27[^art_398-19], 2e alinéa 71, 72, 260, 261, 262 1er et 2e alinéas 263 1er, 2e et 4e alinéas, 327 à 330, 335 à 338 de la loi fédérale du 15 juin 1934[^art_398-20] sur la procédure pénale;
 - p. Les articles 1er à 7 de l’arrêté fédéral du 21 juin 1935[^art_398-21] tendant à garantir la sûreté de la Confédération.
 
-[^art_398-1]: [RO II 335, VI 300 art. 5, 19 244, 28 113 art. 227 al. 1 ch. 6; RS 7 752 art. 69 ch. 4 872 art. 48; RS 312.0 art. 342 al. 2 ch. 3, 734.0 art. 61]
+[^art_398-1]: [RO II 335, VI 300 art. 5, 19 244, 28 113 art. 227 al. 1 ch. 6; RS 3 295 art. 342 al. 2 ch. 3, 4 798 art. 61, 7 752 art. 69 ch. 4 872 art. 48]
 [^art_398-2]: [RO VI 300]
 [^art_398-3]: [RO 19 244]
 [^art_398-4]: [RO 22 368]
@@ -5159,17 +5186,15 @@ Dès l’entrée en vigueur du présent code, les dispositions ci-après de la l
 - c. L’article 11, dernier alinéa, de la loi fédérale du 2 octobre 1924[^art_399-3] sur les stupéfiants aura la teneur suivante:
 - .. .;
 - d. L’article 262, 3e alinéa, de la loi fédérale du 15 juin 1934[^art_399-4] sur la procédure pénale aura la teneur suivante:
-- .. .[^art_399-5];
-- e. L’article 263, 3e alinéa, de la loi fédérale du 15 juin 1934[^art_399-6] sur la procédure pénale aura la teneur suivante:
-- .. .[^art_399-7] .
+- .. .
+- e. L’article 263, 3e alinéa, de la loi fédérale du 15 juin 1934[^art_399-5] sur la procédure pénale aura la teneur suivante:
+- .. .
 
 [^art_399-1]: [RS 3 501. RO 1982 846 art. 109 al. 1]
 [^art_399-2]: [RS 4 475; RO 1979 1758, 1985 1992 ch. I 1,1991 362 ch. II 404. RO 1995 1469 art. 58 let. a]
 [^art_399-3]: [RS 4 449. RO 1952 241 art. 37 al. 2]
-[^art_399-4]: RS 312.0
-[^art_399-5]: Texte inséré dans ladite loi.
-[^art_399-6]: RS 312.0
-[^art_399-7]: Texte inséré dans ladite loi.
+[^art_399-4]: RS 312.0. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
+[^art_399-5]: La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
 
 #### Abrogation de <br>lois cantonales
 
@@ -5231,10 +5256,9 @@ Les privations des droits civiques prononcées dans des jugements antérieurs ce
 
 4\. L’article 241, 1er alinéa, de la loi fédérale du 15 juin 1934[^dispositions_finales_de_la_modification_-5] sur la procédure pénale est modifié comme il suit:
 
-...[^dispositions_finales_de_la_modification_-6] <br>
+... <br>
 
 [^dispositions_finales_de_la_modification_-2]: LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1er janv. 1974 (RO 1973 1840).
 [^dispositions_finales_de_la_modification_-3]: Nouvelle teneur selon le ch. I de l’AF du 7 oct. 1983, en vigueur jusqu’au 31 déc. 1985 (RO 1983 1346; FF 1983 III 417).
 [^dispositions_finales_de_la_modification_-4]: [RS 3 73; RO 1986 122 ch. II 4. RO 1995 1227 annexe ch. 7]
-[^dispositions_finales_de_la_modification_-5]: RS 312.0
-[^dispositions_finales_de_la_modification_-6]: Texte inséré dans ladite loi.
+[^dispositions_finales_de_la_modification_-5]: RS 312.0. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
