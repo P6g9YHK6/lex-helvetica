@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20020601/it"
-version_date: "2002-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20020701/it"
+version_date: "2002-07-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 21 maggio 2002)
+del 30 marzo 1911 (Stato 25 giugno 2002)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -4612,27 +4612,27 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 [^art_331e-4]: Nuovo testo giusta il n. 2 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118 1142; FF 1996 I 1).
 [^art_331e-5]: RS 831.40
 
-##### E. Diritti sulle invenzioni e su altri beni <br>immateriali
+###### E. Diritti sulle invenzioni e sui design
 
-###### I. Invenzioni
+###### Art. 332[^art_332-1]
 
-###### Art. 332
+<sup>1</sup> Le invenzioni e i design, tutelabili o no, che il lavoratore ha fatto o ai quali ha partecipato nello svolgimento della sua attività lavorativa e nell’adempimento dei suoi obblighi contrattuali, appartengono al datore di lavoro.
 
-<sup>1</sup> Le invenzioni, brevettabili o no, che il lavoratore ha fatto o alle quali ha partecipato nello svolgimento della sua attività lavorativa e nell’adempimento dei suoi obblighi contrattuali, appartengono al datore di lavoro.
+<sup>2</sup> Il datore di lavoro può, per accordo scritto, riservarsi l’acquisto delle invenzioni e dei design che il lavoratore ha fatto nello svolgimento della sua attività lavorativa ma non nell’adempimento dei suoi obblighi contrattuali.
 
-<sup>2</sup> Il datore di lavoro può, per accordo scritto, riservarsi l’acquisto delle invenzioni che il lavoratore ha fatto nello svolgimento della sua attività lavorativa ma non nell’adempimento dei suoi obblighi contrattuali.
+<sup>3</sup> Il lavoratore che ha fatto un’invenzione o un design conformemente al capoverso 2 deve informarne per scritto il datore di lavoro; questi deve comunicargli per scritto entro sei mesi, se vuole acquistare l’invenzione rispettivamente il design oppure lasciarglieli.
 
-<sup>3</sup> Il lavoratore che ha fatto un’invenzione conformemente al capoverso precedente deve informarne per scritto il datore di lavoro; questi deve comunicargli per scritto entro sei mesi, se vuole acquistare l’invenzione o lasciargliela.
+<sup>4</sup> Se l’invenzione o il design non sono lasciati al lavoratore, il datore di lavoro deve pagargli uno speciale equo compenso, determinato tenendo conto di tutte le circostanze, segnatamente il valore economico dell’invenzione rispettivamente del design, la cooperazione del datore di lavoro e dei suoi ausiliari, l’impiego degli impianti aziendali e le spese sopportate dal lavoratore nonché la sua situazione nell’azienda.
 
-<sup>4</sup> Se l’invenzione non è lasciata al lavoratore, il datore di lavoro deve pagargli uno speciale equo compenso, determinato tenendo conto di tutte le circostanze, segnatamente il valore economico dell’invenzione, la cooperazione del datore di lavoro e dei suoi ausiliari, l’impiego degli impianti aziendali e le spese sopportate dal lavoratore nonché la sua situazione nell’azienda.
+[^art_332-1]: Nuovo testo giusta il n. II 1 dell’all. alla L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 (RS 232.12).
 
-###### II. Disegni <br>e modelli <br>industriali
+###### II. ...
 
-###### Art. 332*a*
+###### Art. 332*a*[^art_332a-1]
 
-<sup>1</sup> Se il lavoratore crea, nello svolgimento della sua attività lavorativa e nell’adempimento dei suoi obblighi contrattuali, un disegno o modello industriale, tutelabile o no, il datore di lavoro può utilizzarlo ma soltanto nella misura richiesta dallo scopo del rapporto di lavoro.
+…
 
-<sup>2</sup> Il lavoratore non può opporsi, in modo contrario alla buona fede, all’esercizio del diritto del datore di lavoro di usare il disegno o il modello industriale.
+[^art_332a-1]: Abrogato dal n. II 1 dell’all. alla L del 5 ott. 2001 sul design (RS 232.12).
 
 ##### F. Trasferimento del rapporto di lavoro
 
@@ -7145,7 +7145,9 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 
 ###### Art. 506
 
-Il fideiussore può esigere garanzie dal debitore principale e, se il debito è scaduto, esigere la liberazione: <br>1. se il debitore principale viola le stipulazioni con esso conchiuse e specialmente se non mantiene la promessa di liberarlo entro un certo termine; <br>2. se il debitore principale cade in mora o, trasferendo il suo domicilio in un altro Stato, rende notevolmente più difficile di procedere giuridicamente contro di lui; <br>3. se per il peggioramento delle condizioni economiche del debitore principale, o per la svalutazione di garanzie, ovvero per colpa del debitore principale, il rischio del fideiussore è diventato notevolmente maggiore di quando fu prestata la fideiussione.
+Il fideiussore può esigere garanzie dal debitore principale e, se il debito è scaduto, esigere la liberazione: <br>1. se il debitore principale viola le stipulazioni con esso conchiuse e specialmente se non mantiene la promessa di liberarlo entro un certo termine; <br>2. se il debitore principale cade in mora o, trasferendo il suo domicilio in un altro Stato, rende notevolmente più difficile di procedere giuridicamente contro di lui;
+
+3\. se per il peggioramento delle condizioni economiche del debitore principale, o per la svalutazione di garanzie, ovvero per colpa del debitore principale, il rischio del fideiussore è diventato notevolmente maggiore di quando fu prestata la fideiussione.
 
 ###### b. Diritto di <br>regresso del fideiussore
 
