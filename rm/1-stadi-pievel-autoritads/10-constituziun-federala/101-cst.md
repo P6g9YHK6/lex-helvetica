@@ -5,6 +5,8 @@ short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/rm"
 version_date: "2024-03-03"
+stale: true
+current_version_date: "2029-01-01"
 type: "Conclus federal ch'è suttamess al referendum obligatoric"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
