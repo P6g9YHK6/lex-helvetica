@@ -1,0 +1,14 @@
+name: Idea or improvement
+description: Data to add, a better layout, a new way to use the history
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What it would help with
