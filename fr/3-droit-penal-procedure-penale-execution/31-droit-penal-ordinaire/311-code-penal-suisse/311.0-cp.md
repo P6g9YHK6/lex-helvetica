@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20020101/fr"
-version_date: "2002-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20020401/fr"
+version_date: "2002-04-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 18 décembre 2001)
+du 21 décembre 1937 (Etat le 26 mars 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1776,17 +1776,20 @@ Celui qui aura participé à une agression dirigée contre une ou plusieurs pers
 
 <sup>1</sup> Celui qui aura fabriqué, importé ou pris en dépôt, mis en circulation, promu, exposé, offert, montré, rendu accessibles ou mis à disposition des enregistrements sonores ou visuels, des images, d’autres objets ou des représentations qui illustrent avec insistance des actes de cruauté envers des êtres humains ou des animaux portant gravement atteinte à la dignité humaine, sans présenter aucune valeur d’ordre culturel ou scientifique digne de protection, sera puni de l’emprisonnement ou de l’amende.
 
+<sup>1bis</sup> Celui qui aura acquis, obtenu par voie électronique ou d’une autre manière ou possédé des objets ou des représentations visés à l’al. 1, dans la mesure où ils illustrent des actes de violence contre des êtres humains ou des animaux, sera puni de l’emprisonnement pour un an au plus ou de l’amende.[^art_135-2]
+
 <sup>2</sup> Les objets seront confisqués.
 
 <sup>3</sup> Si l’auteur a agi dans un dessein de lucre, la peine sera l’emprisonnement et l’amende.
 
 [^art_135-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
+[^art_135-2]: Introduit par le ch. I de la LF du 5 oct. 2001 (Infractions contre l'intégrité sexuelle; interdiction de la possession d'objets ou de représentations relevant de la pornographie dure), en vigueur depuis le 1er avril 2002 (RO 2002 408 409; FF 2000 2769).
 
 ##### Remettre à <br>des enfants <br>des substances nocives
 
 ###### Art. 136[^art_136-1]
 
-Celui qui aura remis à un enfant de moins de seize ans, ou aura mis à sa disposition des boissons alcooliques ou d’autres substances en une quantité propre à mettre en danger la santé, ou des stupéfiants au sens de la loi fédéral du 3 octobre 1951[^art_136-2] sur les stupéfiants, sera puni de l’emprisonnement ou de l’amende.
+Celui qui aura remis à un enfant de moins de seize ans, ou aura mis à sa disposition des boissons alcooliques ou d’autres substances en une quantité propre à mettre en danger la santé, ou des stupéfiants au sens de la loi fédérale du 3 octobre 1951[^art_136-2] sur les stupéfiants, sera puni de l’emprisonnement ou de l’amende.
 
 [^art_136-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
 [^art_136-2]: RS 812.121
@@ -2655,9 +2658,15 @@ Celui qui, lors d’expositions ou de représentations dans des locaux fermés, 
 
 Les objets seront confisqués.
 
+3bis.[^art_197-1] Celui qui aura acquis, obtenu par voie électronique ou d’une autre manière ou possédé des objets ou des représentations visés au ch. 1 qui ont comme contenu des actes d’ordre sexuel avec des <br>enfants ou des animaux ou comprenant des actes de violence, sera puni de l’emprisonnement pour un an au plus ou de l’amende.
+
+Les objets seront confisqués.
+
 4\. Si l’auteur a agi dans un dessein de lucre, la peine sera l’emprisonnement et l’amende.
 
 5\. Les objets ou représentations visés aux chiffres 1 à 3 ne seront pas considérés comme pornographiques lorsqu’ils auront une valeur culturelle ou scientifique digne de protection.
+
+[^art_197-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Infractions contre l'intégrité sexuelle; interdiction de la possession d'objets ou de représentations relevant de la pornographie dure), en vigueur depuis le 1er avril 2002 (RO 2002 408 409; FF 2000 2769).
 
 #### 5. Contraventions contre l’intégrité <br>sexuelle.
 
