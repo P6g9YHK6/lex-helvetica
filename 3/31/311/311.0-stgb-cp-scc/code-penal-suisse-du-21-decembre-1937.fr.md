@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20020401/fr"
-version_date: "2002-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20020701/fr"
+version_date: "2002-07-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 26 mars 2002)
+du 21 décembre 1937 (Etat le 2 juillet 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1783,7 +1783,7 @@ Celui qui aura participé à une agression dirigée contre une ou plusieurs pers
 <sup>3</sup> Si l’auteur a agi dans un dessein de lucre, la peine sera l’emprisonnement et l’amende.
 
 [^art_135-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
-[^art_135-2]: Introduit par le ch. I de la LF du 5 oct. 2001 (Infractions contre l'intégrité sexuelle; interdiction de la possession d'objets ou de représentations relevant de la pornographie dure), en vigueur depuis le 1er avril 2002 (RO 2002 408 409; FF 2000 2769).
+[^art_135-2]: Introduit par le ch. I de la LF du 5 oct. 2001 (Infractions contre l’intégrité sexuelle; interdiction de la possession d’objets ou de représentations relevant de la pornographie dure), en vigueur depuis le 1er avril 2002 (RO 2002 408 409; FF 2000 2769).
 
 ##### Remettre à <br>des enfants <br>des substances nocives
 
@@ -2666,7 +2666,7 @@ Les objets seront confisqués.
 
 5\. Les objets ou représentations visés aux chiffres 1 à 3 ne seront pas considérés comme pornographiques lorsqu’ils auront une valeur culturelle ou scientifique digne de protection.
 
-[^art_197-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Infractions contre l'intégrité sexuelle; interdiction de la possession d'objets ou de représentations relevant de la pornographie dure), en vigueur depuis le 1er avril 2002 (RO 2002 408 409; FF 2000 2769).
+[^art_197-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Infractions contre l’intégrité sexuelle; interdiction de la possession d’objets ou de représentations relevant de la pornographie dure), en vigueur depuis le 1er avril 2002 (RO 2002 408 409; FF 2000 2769).
 
 #### 5. Contraventions contre l’intégrité <br>sexuelle.
 
@@ -3843,11 +3843,16 @@ Le cas est grave, notamment lorsque le délinquant:
 
 <sup>2</sup> Si l’auteur d’un crime ou d’un délit prévu aux articles 306 et 307 a fait une déclaration fausse parce que, en disant la vérité, il se serait exposé ou aurait exposé l’un de ses proches à une poursuite pénale le juge pourra atténuer librement la peine (art. 66).
 
-#### Affaires administratives
+#### Affaires administratives et procédure devant les tribunaux internationaux
 
-##### Art. 309
+##### Art. 309[^art_309-1]
 
-Les articles 306 à 308 sont aussi applicables à la procédure devant les tribunaux administratifs, devant des arbitres et devant les autorités et fonctionnaires de l’administration ayant qualité pour recevoir des témoignages.
+Les art. 306 à 308 sont aussi applicables:
+
+- à la procédure devant les tribunaux administratifs, devant des tribunaux arbitraux et devant les autorités et fonctionnaires de l’administration ayant qualité pour recevoir des témoignages;
+- b. à la procédure devant les tribunaux internationaux dont la Suisse reconnaît la compétence obligatoire.
+
+[^art_309-1]: Nouvelle teneur selon le ch. I 1 de la LF du 22 juin 2001 (Infractions aux dispositions sur l'administration de la justice devant les tribunaux internationaux), en vigueur depuis le 1er juillet 2002 (RO 2002 1491 1492; FF 2001 359).
 
 #### Faire évader <br>des détenus
 
