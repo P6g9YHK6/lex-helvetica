@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20030101/de"
-version_date: "2003-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20030401/de"
+version_date: "2003-04-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 17. Dezember 2002)
+vom 10. Dezember 1907 (Stand am 18. März 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -3303,7 +3303,7 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 ###### Art. 296[^art_296-1]
 
-<sup>1</sup> Die Kinder stehen, solange sie unmündig sind, unter elterlicher Sorge.
+<sup>1</sup> Die Kinder stehen, solange sie unmündig sind, unter elterlicher <br>Sorge.
 
 <sup>2</sup> Unmündigen und Entmündigten steht keine elterliche Sorge zu.
 
@@ -5230,6 +5230,10 @@ Der Erblasser ist befugt, durch Verfügung von Todes wegen einem Erben den Pflic
 
 <sup>3</sup> Sind sie lediglich für andere Personen lästig oder sind sie unsinnig, so werden sie als nicht vorhanden betrachtet.
 
+<sup>4</sup> Wird ein Tier mit einer Zuwendung von Todes wegen bedacht, so gilt die entsprechende Verfügung als Auflage, für das Tier tiergerecht zu sorgen.[^art_482-1]
+
+[^art_482-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+
 ###### C. Erbeinsetzung
 
 ###### Art. 483
@@ -5453,7 +5457,7 @@ Die Kantone haben dafür zu sorgen, dass die mit der Beurkundung betrauten Beamt
 
 ###### Art. 506
 
-<sup>1</sup> Ist der Erblasser infolge ausserordentlicher Umstände, wie nahe Todesgefahr, Verkehrssperre, Epidemien oder Kriegsereignisse verhindert, sich einer der andern Errichtungsformen zu bedienen, so ist er befugt, eine mündliche letztwillige Verfügung zu errichten.
+<sup>1</sup> Ist der Erblasser infolge ausserordentlicher Umstände, wie nahe <br>Todesgefahr, Verkehrssperre, Epidemien oder Kriegsereignisse verhindert, sich einer der andern Errichtungsformen zu bedienen, so ist er befugt, eine mündliche letztwillige Verfügung zu errichten.
 
 <sup>2</sup> Zu diesem Zwecke hat er seinen letzten Willen vor zwei Zeugen zu erklären und sie zu beauftragen, seiner Verfügung die nötige Beurkundung zu verschaffen.
 
@@ -6698,13 +6702,25 @@ Die Anfechtung des Teilungsvertrages erfolgt nach den Vorschriften über die Anf
 
 #### Achtzehnter Titel: Allgemeine Bestimmungen
 
-##### A. Inhalt <br>des Eigentums
+##### A. Inhalt des <br>Eigentums
+
+##### I. Im <br>Allgemeinen
 
 ###### Art. 641
 
 <sup>1</sup> Wer Eigentümer einer Sache ist, kann in den Schranken der Rechtsordnung über sie nach seinem Belieben verfügen.
 
 <sup>2</sup> Er hat das Recht, sie von jedem, der sie ihm vorenthält, herauszuverlangen und jede ungerechtfertigte Einwirkung abzuwehren.
+
+###### II. Tiere
+
+###### Art. 641*a*[^art_641a-1]
+
+<sup>1</sup> Tiere sind keine Sachen.
+
+<sup>2</sup> Soweit für Tiere keine besonderen Regelungen bestehen, gelten für sie die auf Sachen anwendbaren Vorschriften.
+
+[^art_641a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
 
 ##### B. Umfang <br>des Eigentums
 
@@ -6898,6 +6914,18 @@ Die Bestimmungen über den Ausschluss eines Miteigentümers sind auf den Nutznie
 <sup>2</sup> Können sich die Miteigentümer über die Art der Aufhebung nicht einigen, so wird nach Anordnung des Gerichts die Sache körperlich geteilt oder, wenn dies ohne wesentliche Verminderung ihres Wertes nicht möglich ist, öffentlich oder unter den Miteigentümern versteigert.
 
 <sup>3</sup> Mit der körperlichen Teilung kann bei ungleichen Teilen eine Ausgleichung der Teile in Geld verbunden werden.
+
+###### c. Tiere des häuslichen <br>Bereichs
+
+###### Art. 651*a*[^art_651a-1]
+
+<sup>1</sup> Bei Tieren, die im häuslichen Bereich und nicht zu Vermögens- oder Erwerbszwecken gehalten werden, spricht das Gericht im Streitfall das Alleineigentum derjenigen Partei zu, die in tierschützerischer Hinsicht dem Tier die bessere Unterbringung gewährleistet.
+
+<sup>2</sup> Das Gericht kann die Person, die das Tier zugesprochen erhält, zur Leistung einer angemessenen Entschädigung an die Gegenpartei verpflichten; es bestimmt deren Höhe nach freiem Ermessen.
+
+<sup>3</sup> Es trifft die nötigen vorsorglichen Massnahmen, namentlich in Bezug auf die vorläufige Unterbringung des Tieres.
+
+[^art_651a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
 
 ###### II. Gesamteigentum
 
@@ -7531,7 +7559,7 @@ Den Kantonen bleibt es vorbehalten, zu bestimmen, in welchem Umfange Quellen, Br
 
 Eigentümer von Trinkwasserversorgungen können auf dem Wege der Enteignung die Abtretung des umliegenden Bodens verlangen, soweit es zum Schutz ihrer Quellen gegen Verunreinigung notwendig ist.
 
-##### Dritter Abschnitt: Das Stockwerkeigentum[^dritter_abschnitt_das_stockwerkeigentum-1]
+##### Dritter Abschnitt:[^dritter_abschnitt_das_stockwerkeigentum-1] Das Stockwerkeigentum
 
 [^dritter_abschnitt_das_stockwerkeigentum-1]: Eingefügt durch Ziff. II des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
 
@@ -7814,6 +7842,8 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 ###### 1. Bekanntmachung, <br>Nachfrage
 
+###### a. Im <br>Allgemeinen
+
 ###### Art. 720
 
 <sup>1</sup> Wer eine verlorene Sache findet, hat den Eigentümer davon zu benachrichtigen und, wenn er ihn nicht kennt, entweder der Polizei den Fund anzuzeigen oder selbst für eine den Umständen angemessene Bekanntmachung und Nachfrage zu sorgen.
@@ -7821,6 +7851,16 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 <sup>2</sup> Zur Anzeige an die Polizei ist er verpflichtet, wenn der Wert der Sache offenbar 10 Franken übersteigt.
 
 <sup>3</sup> Wer eine Sache in einem bewohnten Hause oder in einer dem öffentlichen Gebrauch oder Verkehr dienenden Anstalt findet, hat sie dem Hausherrn, Mieter oder den mit der Aufsicht betrauten Personen abzuliefern.
+
+###### b. Bei Tieren
+
+###### Art. 720*a*[^art_720a-1]
+
+<sup>1</sup> Wer ein verlorenes Tier findet, hat unter Vorbehalt von Artikel 720 Absatz 3 den Eigentümer davon zu benachrichtigen und, wenn er ihn nicht kennt, den Fund anzuzeigen.
+
+<sup>2</sup> Die Kantone bezeichnen die Stelle, welcher der Fund anzuzeigen ist.
+
+[^art_720a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806). Abs. 2 wird auf den 1. April 2004 in Kraft gesetzt.
 
 ###### 2. Aufbewahrung, Versteigerung
 
@@ -7838,9 +7878,16 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>1</sup> Wer seinen Pflichten als Finder nachkommt, erwirbt, wenn während fünf Jahren von der Bekanntmachung oder Anzeige an der Eigentümer nicht festgestellt werden kann, die Sache zu Eigentum.
 
+<sup>1bis</sup> Bei Tieren, die im häuslichen Bereich und nicht zu Vermögens- oder Erwerbszwecken gehalten werden, beträgt die Frist zwei Monate.[^art_722-1]
+
+<sup>1ter</sup> Vertraut der Finder das Tier einem Tierheim mit dem Willen an, den Besitz daran endgültig aufzugeben, so kann das Tierheim nach Ablauf von zwei Monaten, seitdem ihm das Tier anvertraut wurde, frei über das Tier verfügen.[^art_722-2]
+
 <sup>2</sup> Wird die Sache zurückgegeben, so hat der Finder Anspruch auf Ersatz aller Auslagen sowie auf einen angemessenen Finderlohn.
 
 <sup>3</sup> Bei Fund in einem bewohnten Hause oder in einer dem öffentlichen Gebrauch oder Verkehr dienenden Anstalt wird der Hausherr, der Mieter oder die Anstalt als Finder betrachtet, hat aber keinen Finderlohn zu beanspruchen.
+
+[^art_722-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+[^art_722-2]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
 
 ###### 4. Schatz
 
@@ -7876,7 +7923,7 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>1</sup> Hat jemand eine fremde Sache verarbeitet oder umgebildet, so gehört die neue Sache, wenn die Arbeit kostbarer ist als der Stoff, dem Verarbeiter, andernfalls dem Eigentümer des Stoffes.
 
-<sup>2</sup> Hat der Verarbeiter nicht in gutem Glauben gehandelt, so kann das Gericht, auch wenn die Arbeit kostbarer ist, die neue Sache dem Eigentümer des Stoffes zusprechen.
+<sup>2</sup> Hat der Verarbeiter nicht in gutem Glauben gehandelt, so kann das Gericht, auch wenn die Arbeit kostbarer ist, die neue Sache dem <br>Eigentümer des Stoffes zusprechen.
 
 <sup>3</sup> Vorbehalten bleiben die Ansprüche auf Schadenersatz und aus Bereicherung.
 
@@ -7896,9 +7943,13 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>1</sup> Hat jemand eine fremde bewegliche Sache ununterbrochen und unangefochten während fünf Jahren in gutem Glauben als Eigentum in seinem Besitze, so wird er durch Ersitzung Eigentümer.
 
+<sup>1bis</sup> Bei Tieren, die im häuslichen Bereich und nicht zu Vermögens- oder Erwerbszwecken gehalten werden, beträgt die Frist zwei Monate.[^art_728-1]
+
 <sup>2</sup> Unfreiwilliger Verlust des Besitzes unterbricht die Ersitzung nicht, wenn der Besitzer binnen Jahresfrist oder mittels einer während dieser Frist erhobenen Klage die Sache wieder erlangt.
 
 <sup>3</sup> Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitzung finden die Vorschriften über die Verjährung von Forderungen entsprechende Anwendung.
+
+[^art_728-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
 
 ##### C. Verlust
 
@@ -9510,7 +9561,7 @@ Der Gläubiger kann die Pfandsache nur mit Zustimmung des Verpfänders weiter ve
 
 <sup>1</sup> Der Gläubiger hat im Falle der Nichtbefriedigung ein Recht darauf, sich aus dem Erlös des Pfandes bezahlt zu machen.
 
-<sup>2</sup> Das Pfandrecht bietet ihm Sicherheit für die Forderung mit Einschluss der Vertragszinse, der Betreibungskosten und der Verzugszinse.
+<sup>2</sup> Das Pfandrecht bietet ihm Sicherheit für die Forderung mit Einschluss der Vertragszinse, der Betreibungskosten und der Verzugs- <br>zinse.
 
 ###### 2. Umfang <br>der Pfandhaft
 
@@ -9868,17 +9919,19 @@ Der Besitzer einer beweglichen Sache kann sich gegenüber jeder Klage auf die Ve
 
 Wer eine bewegliche Sache in gutem Glauben zu Eigentum oder zu einem beschränkten dinglichen Recht übertragen erhält, ist in seinem Erwerbe auch dann zu schützen, wenn sie dem Veräusserer ohne jede Ermächtigung zur Übertragung anvertraut worden war.
 
-###### b. Bei abhanden gekommenen Sachen
+###### b. Bei abhanden gekommenen <br>Sachen
 
 ###### Art. 934
 
-<sup>1</sup> Der Besitzer, dem eine bewegliche Sache gestohlen wird oder verloren geht oder sonst wider seinen Willen abhanden kommt, kann sie während fünf Jahren jedem Empfänger abfordern.
+<sup>1</sup> Der Besitzer, dem eine bewegliche Sache gestohlen wird oder verloren geht oder sonst wider seinen Willen abhanden kommt, kann sie während fünf Jahren jedem Empfänger abfordern. Vorbehalten bleibt Artikel 722.[^art_934-1]
 
 <sup>2</sup> Ist die Sache öffentlich versteigert oder auf dem Markt oder durch einen Kaufmann, der mit Waren der gleichen Art handelt, übertragen worden, so kann sie dem ersten und jedem spätern gutgläubigen Empfänger nur gegen Vergütung des von ihm bezahlten Preises abgefordert werden.
 
 <sup>3</sup> Die Rückleistung erfolgt im übrigen nach den Vorschriften über die Ansprüche des gutgläubigen Besitzers.
 
-###### c. Bei Geld- <br>und Inhaberpapieren
+[^art_934-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+
+###### c. Bei Geld- <br>und Inhaber- <br>papieren
 
 ###### Art. 935
 
@@ -10833,7 +10886,7 @@ Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober
 
 <sup>1</sup> Die Ersitzung richtet sich von dem Inkrafttreten dieses Gesetzes an nach dem neuen Recht.
 
-<sup>2</sup> Hat jedoch eine Ersitzung, die auch dem neuen Recht entspricht, unter dem bisherigen Recht begonnen, so wird die bis zum Inkrafttreten dieses Gesetzes abgelaufene Zeit an die Ersitzungsfrist verhältnismässig angerechnet.
+<sup>2</sup> Hat jedoch eine Ersitzung, die auch dem neuen Recht entspricht, unter dem bisherigen Recht begonnen, so wird die bis zum Inkraft- <br>treten dieses Gesetzes abgelaufene Zeit an die Ersitzungsfrist verhältnismässig angerechnet.
 
 ##### IV. Besondere Eigentumsrechte
 

@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030101/de"
-version_date: "2003-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030401/de"
+version_date: "2003-04-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 10. Dezember 2002)
+vom 30. März 1911 (Stand am 18. März 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -518,13 +518,21 @@ Der Kunde hat kein Widerrufsrecht, wenn er:
 
 <sup>2</sup> Der nicht ziffernmässig nachweisbare Schaden ist nach Ermessen des Richters mit Rücksicht auf den gewöhnlichen Lauf der Dinge und auf die vom Geschädigten getroffenen Massnahmen abzuschätzen.
 
+<sup>3</sup> Bei Tieren, die im häuslichen Bereich und nicht zu Vermögens- oder Erwerbszwecken gehalten werden, können die Heilungskosten auch dann angemessen als Schaden geltend gemacht werden, wenn sie den Wert des Tieres übersteigen.[^art_42-1]
+
+[^art_42-1]: Eingefügt durch Ziff. II des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+
 ###### III. Bestimmung des Ersatzes
 
 ###### Art. 43
 
 <sup>1</sup> Art und Grösse des Ersatzes für den eingetretenen Schaden bestimmt der Richter, der hiebei sowohl die Umstände als die Grösse des Verschuldens zu würdigen hat.
 
+<sup>1bis</sup> Im Falle der Verletzung oder Tötung eines Tieres, das im häuslichen Bereich und nicht zu Vermögens- oder Erwerbszwecken gehalten wird, kann er dem Affektionswert, den dieses für seinen Halter oder dessen Angehörige hatte, angemessen Rechnung tragen.[^art_43-1]
+
 <sup>2</sup> Wird Schadenersatz in Gestalt einer Rente zugesprochen, so ist der Schuldner gleichzeitig zur Sicherheitsleistung anzuhalten.
+
+[^art_43-1]: Eingefügt durch Ziff. II des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
 
 ###### IV. Herabsetzungsgründe
 
@@ -640,7 +648,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 ###### Art. 56
 
-<sup>1</sup> Für den von einem Tier angerichteten Schaden haftet, wer dasselbe hält, wenn er nicht nachweist, dass er alle nach den Umständen gebotene Sorgfalt in der Verwahrung und Beaufsichtigung angewendet habe, oder dass der Schaden auch bei Anwendung dieser Sorgfalt eingetreten wäre.
+<sup>1</sup> Für den von einem Tier angerichteten Schaden haftet, wer dasselbe hält, wenn er nicht nachweist, dass er alle nach den Umständen gebotene Sorgfalt in der Verwahrung und Beaufsichtigung angewendet <br>habe, oder dass der Schaden auch bei Anwendung dieser Sorgfalt eingetreten wäre.
 
 <sup>2</sup> Vorbehalten bleibt ihm der Rückgriff, wenn das Tier von einem andern oder durch das Tier eines andern gereizt worden ist.
 
@@ -1010,7 +1018,7 @@ Handelt es sich um die Verpflichtung zu einer andern als einer Sachleistung, so 
 
 ###### Art. 96
 
-Kann die Erfüllung der schuldigen Leistung aus einem andern in der Person des Gläubigers liegenden Grunde oder infolge einer unverschuldeten Ungewissheit über die Person des Gläubigers weder an diesen noch an einen Vertreter geschehen, so ist der Schuldner zur Hinterlegung oder zum Rücktritt berechtigt, wie beim Verzug des Gläubigers.
+Kann die Erfüllung der schuldigen Leistung aus einem andern in der Person des Gläubigers liegenden Grunde oder infolge einer unverschuldeten Ungewissheit über die Person des Gläubigers weder an <br> <br>diesen noch an einen Vertreter geschehen, so ist der Schuldner zur Hinterlegung oder zum Rücktritt berechtigt, wie beim Verzug des Gläubigers.
 
 #### Zweiter Abschnitt: Die Folgen der Nichterfüllung
 
@@ -2613,7 +2621,7 @@ Wer in Schenkungsabsicht einem andern etwas zuwendet, kann, auch wenn er es tats
 
 <sup>1</sup> Mit einer Schenkung können Bedingungen oder Auflagen verbunden werden.
 
-<sup>2</sup> Eine Schenkung, deren Vollziehbarkeit auf den Tod des Schenkers gestellt ist, stellt unter den Vorschriften über die Verfügungen von Todes wegen.
+<sup>2</sup> Eine Schenkung, deren Vollziehbarkeit auf den Tod des Schenkers gestellt ist, steht unter den Vorschriften über die Verfügungen von Todes wegen.
 
 ##### II. Vollziehung der Auflagen
 
@@ -3415,7 +3423,7 @@ Legt der Erstreckungsentscheid oder die Erstreckungsvereinbarung nichts anderes 
 
 <sup>3</sup> Das Begehren um eine zweite Erstreckung muss der Mieter der Schlichtungsbehörde spätestens 60 Tage vor Ablauf der ersten einreichen.
 
-<sup>4</sup> Die Schlichtungsbehörde versucht, eine Einigung zwischen den Parteien herbeizuführen. Kommt keine Einigung zustande, so fällt sie einen Entscheid über die Ansprüche der Vertragsparteien.
+<sup>4</sup> Die Schlichtungsbehörde versucht, eine Einigung zwischen den Parteien herbeizuführen. Kommt keine Einigung zustande, so fällt sie <br>einen Entscheid über die Ansprüche der Vertragsparteien.
 
 <sup>5</sup> Ruft die unterlegene Partei nicht innert 30 Tagen den Richter an, so wird der Entscheid rechtskräftig.
 
@@ -4447,7 +4455,7 @@ Die Forderung auf künftige Vorsorgeleistungen kann vor der Fälligkeit gültig 
 
 ###### Art. 331*c*[^art_331c-1]
 
-Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbehalt aus gesundheitlichen Gründen machen. Dieser darf höchstens fünf Jahre betragen.
+Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität <br>einen Vorbehalt aus gesundheitlichen Gründen machen. Dieser darf höchstens fünf Jahre betragen.
 
 [^art_331c-1]: Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (SR 831.42).
 
@@ -4455,7 +4463,7 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 
 ###### Art. 331*d*[^art_331d-1]
 
-<sup>1</sup> Der Arbeitnehmer kann bis drei Jahre vor Entstehung des Anspruchs auf Altersleistungen seinen Anspruch auf Vorsorgeleistungen oder einen Betrag bis zur Höhe seiner Freizügigkeitsleistung für Wohneigentum zum eigenen Bedarf verpfänden.
+<sup>1</sup> Der Arbeitnehmer kann bis drei Jahre vor Entstehung des Anspruchs auf Altersleistungen seinen Anspruch auf Vorsorgeleistungen oder <br>einen Betrag bis zur Höhe seiner Freizügigkeitsleistung für Wohneigentum zum eigenen Bedarf verpfänden.
 
 <sup>2</sup> Die Verpfändung ist auch zulässig für den Erwerb von Anteilscheinen einer Wohnbaugenossenschaft oder ähnlicher Beteiligungen, wenn der Arbeitnehmer eine dadurch mitfinanzierte Wohnung selbst benutzt.
 
@@ -9974,7 +9982,7 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 ###### Art. 703
 
-Die Generalversammlung fast ihre Beschlüsse und vollzieht ihre Wahlen, soweit das Gesetz oder die Statuten es nicht anders bestimmen, mit der absoluten Mehrheit der vertretenen Aktienstimmen.
+Die Generalversammlung fasst ihre Beschlüsse und vollzieht ihre Wahlen, soweit das Gesetz oder die Statuten es nicht anders bestimmen, mit der absoluten Mehrheit der vertretenen Aktienstimmen.
 
 ###### 2. Wichtige <br>Beschlüsse
 
@@ -10256,7 +10264,7 @@ Die zur Vertretung der Gesellschaft befugten Personen haben in der Weise zu zeic
 
 ###### Art. 720
 
-Die zur Vertretung der Gesellschaft befugten Personen sind vom Verwaltungsrat zur Eintragung in das Handelsregister anzumelden, unter Vorlegung einer beglaubigten Abschrift des Beschlusses. Sie haben ihre Unterschrift beim Handelsregisteramt zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
+Die zur Vertretung der Gesellschaft befugten Personen sind vom Verwaltungsrat zur Eintragung in das Handelsregister anzumelden, unter Vorlegung einer beglaubigten Abschrift des Beschlusses. Sie haben <br>ihre Unterschrift beim Handelsregisteramt zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
 
 ###### 5. Prokuristen und Bevollmächtigte
 
@@ -12251,7 +12259,7 @@ Die zur Vertretung der Genossenschaft befugten Personen sind von der Verwaltung 
 
 <sup>4</sup> Bei Genossenschaften mit Nachschusspflicht muss der Richter erst benachrichtigt werden, wenn der durch die Bilanz ausgewiesene Verlust nicht innert drei Monaten durch Nachschüsse der Mitglieder gedeckt wird.
 
-<sup>5</sup> Auf Antrag der Verwaltung oder eines Gläubigers kann der Richter, falls Aussicht auf Sanierung besteht, die Konkurseröffnung aufschieben. In diesem Falle trifft er die zur Erhaltung des Vermögens geeigneten Massnahmen, wie Inventaraufnahme, Bestellung eines Sachwalters.
+<sup>5</sup> Auf Antrag der Verwaltung oder eines Gläubigers kann der Richter, falls Aussicht auf Sanierung besteht, die Konkurseröffnung aufschieben. In diesem Falle trifft er die zur Erhaltung des Vermögens geeigneten Massnahmen, wie Inventaraufnahme, Bestellung eines Sach- <br>walters.
 
 <sup>6</sup> Bei konzessionierten Versicherungsgenossenschaften gelten die Ansprüche der Mitglieder aus Versicherungsverträgen als Gläubigerrechte.
 
@@ -13654,7 +13662,7 @@ für die Erhebung des Protestes mangels Annahme oder mangels Zahlung,
 
 für die Vorlegung zur Zahlung im Falle des Vermerkes «ohne Kosten»
 
-verliert der Inhaber seine Rechte gegen die Indossanten, den Aussteller und alle anderen Wechselverpflichteten, mit Ausnahme des Annehmers.
+verliert der Inhaber seine Rechte gegen die Indossanten, den Aussteller und alle anderen Wechselverpflichteten, mit Ausnahme des An- <br>nehmers.
 
 <sup>2</sup> Versäumt der Inhaber die vom Aussteller für die Vorlegung zur Annahme vorgeschriebene Frist, so verliert er das Recht, mangels Annahme und mangels Zahlung Rückgriff zu nehmen, sofern nicht der Wortlaut des Vermerkes ergibt, dass der Aussteller nur die Haftung für die Annahme hat ausschliessen wollen.
 
@@ -14637,7 +14645,7 @@ Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes[^art_1150-1] betreff
 
 <sup>1</sup> Urkunden, in denen der Zeichner sich verpflichtet, nach Ort, Zeit und Summe bestimmte Geldzahlungen zu leisten oder bestimmte Mengen vertretbarer Sachen zu liefern, können, wenn sie ausdrücklich an Ordre lauten, durch Indossament übertragen werden.
 
-<sup>2</sup> Für diese Urkunden sowie für andere indossierbare Papiere, wie Lagerscheine, Warrants, Ladescheine, gelten die Vorschriften des Wechselrechtes über die Form des Indossaments, die Legitimation des Inhabers, die Kraftloserklärung sowie über die Pflicht des Inhabers zur Herausgabe.
+<sup>2</sup> Für diese Urkunden sowie für andere indossierbare Papiere, wie <br>Lagerscheine, Warrants, Ladescheine, gelten die Vorschriften des Wechselrechtes über die Form des Indossaments, die Legitimation des Inhabers, die Kraftloserklärung sowie über die Pflicht des Inhabers zur Herausgabe.
 
 <sup>3</sup> Dagegen sind die Bestimmungen über den Wechselrückgriff auf solche Papiere nicht anwendbar.
 
@@ -15421,9 +15429,9 @@ Der Bundesrat kann allgemein oder im einzelnen Fall Vorschriften über die Umwan
 
 <sup>2</sup> Wenn bei der Aufstellung einer Bilanz ein solcher Bundesratsbeschluss zur Anwendung gekommen ist, ist dies in der Bilanz zu vermerken.
 
-#### II. ...
+### II. ...
 
-##### Art. 6[^art_6-12]
+#### Art. 6[^art_6-12]
 
 [^art_6-12]: Gegenstandslos
 
