@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20000101/de"
-version_date: "2000-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20010101/de"
+version_date: "2001-01-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,11 +15,11 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 16. März 1999)
+vom 10. Dezember 1907 (Stand am 28. Dezember 2000)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 64 der Bundesverfassung[^preamble-1], <br>nach Einsicht in eine Botschaft des Bundesrates vom 28. Mai 1904[^preamble-2],
+gestützt auf Artikel 64 der Bundesverfassung[^preamble-1],[^preamble-2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 28. Mai 1904[^preamble-3],
 
 beschliesst:
 
@@ -27,8 +27,9 @@ Schweizerisches Zivilgesetzbuch
 
 Einleitung
 
-[^preamble-1]: SR 101
-[^preamble-2]: BBl 1904 IV 1, 1907 VI 367
+[^preamble-1]: [BS 1 3]. Der genannten Bestimmung entspricht heute Art. 122 der BV vom 18. April 1999 (SR 101).
+[^preamble-2]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
+[^preamble-3]: BBl 1904 IV 1, 1907 VI 367
 
 ## A. Anwendung <br>des Rechts
 
@@ -299,15 +300,11 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 [^art_28a-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
 
-###### 3. Gerichtsstand
+###### 3. ...
 
 ###### Art. 28*b*[^art_28b-1]
 
-<sup>1</sup> Zuständig zur Beurteilung von Klagen zum Schutz der Persönlichkeit ist das Gericht am Wohnsitz des Klägers oder des Beklagten.
-
-<sup>2</sup> Macht der Kläger gleichzeitig aus der Verletzung Ansprüche auf Schadenersatz, Genugtuung oder Gewinnherausgabe geltend, so kann er diese auch an seinem Wohnsitz erheben.
-
-[^art_28b-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
+[^art_28b-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983 (AS 1984 778; BBl 1982 II 636). Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### 4. Vorsorgliche Massnahmen
 
@@ -354,11 +351,12 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>1</sup> Der Gesuchsteller hat den durch eine vorsorgliche Massnahme entstandenen Schaden zu ersetzen, wenn der Anspruch, für den sie bewilligt worden ist, nicht zu Recht bestanden hat; trifft ihn jedoch kein oder nur ein leichtes Verschulden, so kann das Gericht Begehren abweisen oder die Entschädigung herabsetzen.
 
-<sup>2</sup> Zuständig für die Beurteilung der Schadenersatzklage ist das Gericht, das die vorsorgliche Massnahme verfügt hat, oder das Gericht am Wohnsitz des Beklagten.
+<sup>2</sup> …[^art_28f-2]
 
 <sup>3</sup> Eine bestellte Sicherheit ist freizugeben, wenn feststeht, dass keine Schadenersatzklage erhoben wird; bei Ungewissheit setzt das Gericht Frist zur Klage.
 
 [^art_28f-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
+[^art_28f-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### 5. Recht auf <br>Gegendarstellung
 
@@ -410,13 +408,14 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>1</sup> Verhindert das Medienunternehmen die Ausübung des Gegendarstellungsrechts, verweigert es die Gegendarstellung oder veröffentlicht es <br>diese nicht korrekt, so kann der Betroffene das Gericht anrufen.
 
-<sup>2</sup> Zuständig für die Beurteilung der Klage ist das Gericht am Wohnsitz des Klägers oder des Beklagten.
+<sup>2</sup> …[^art_28l-2]
 
 <sup>3</sup> Das Gericht entscheidet unverzüglich aufgrund der verfügbaren Beweismittel.
 
 <sup>4</sup> Rechtsmittel haben keine aufschiebende Wirkung.
 
 [^art_28l-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
+[^art_28l-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### III. Recht <br>auf den Namen
 
@@ -485,7 +484,9 @@ Der Tod einer Person kann, auch wenn niemand die Leiche gesehen hat, als erwiese
 
 <sup>1</sup> Ist der Tod einer Person höchst wahrscheinlich, weil sie in hoher Todesgefahr verschwunden oder seit langem nachrichtlos abwesend ist, so kann sie das Gericht auf das Gesuch derer, die aus ihrem Tode Rechte ableiten, für verschollen erklären.
 
-<sup>2</sup> Zuständig ist hiefür das Gericht des letzten schweizerischen Wohnsitzes oder, wenn der Verschwundene niemals in der Schweiz gewohnt hat, das Gericht der Heimat.
+<sup>2</sup> …[^art_35-1]
+
+[^art_35-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### 2. Verfahren
 
@@ -1473,9 +1474,12 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 ###### Art. 135
 
-<sup>1</sup> Für die Scheidung, für die Abänderung des Scheidungsurteils und für die Klage auf Anweisung an die Schuldner oder auf Sicherstellung der Unterhaltsbeiträge ist das Gericht am Wohnsitz eines Ehegatten zuständig.
+<sup>1</sup> Die örtliche Zuständigkeit für die Scheidung, die Abänderung des Scheidungsurteils, die Anweisung an die Schuldner und die Sicherstellung der Unterhaltsbeiträge richtet sich nach dem Gerichtsstandsgesetz vom 24. März 2000[^art_135-1].[^art_135-2]
 
 <sup>2</sup> Wird eine Neufestsetzung von Unterhaltsbeiträgen für das mündige Kind verlangt, so richtet sich die Zuständigkeit nach den Bestimmungen über die Unterhaltspflicht der Eltern.
+
+[^art_135-1]: SR 272
+[^art_135-2]: Eingefügt durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
 
 ###### B. Rechtshängigkeit
 
@@ -1828,21 +1832,15 @@ Erfüllt ein Ehegatte seine Unterhaltspflicht gegenüber der Familie nicht, so k
 
 [^art_179-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 
-###### 7. Zuständigkeit
-
-###### Art. 180
-
-<sup>1</sup> Zuständig für Eheschutzmassnahmen ist das Gericht am Wohnsitz eines Ehegatten.
-
-<sup>2</sup> Haben die Ehegatten verschiedenen Wohnsitz und verlangen beide Eheschutzmassnahmen, so ist das Gericht zuständig, das zuerst angerufen wird.
-
-<sup>3</sup> Für die Änderung, Ergänzung oder Aufhebung der getroffenen Massnahmen ist das Gericht am bisherigen Gerichtsstand zuständig oder, wenn kein Ehegatte seinen Wohnsitz mehr dort hat, das Gericht am neuen Wohnsitz eines Ehegatten.
-
 #### Sechster Titel:[^sechster_titel_das_güterrecht_der_ehegat-1] Das Güterrecht der Ehegatten
 
 [^sechster_titel_das_güterrecht_der_ehegat-1]: Fassung des sechsten Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 9-11a des SchlT hiernach.
 
 ##### Erster Abschnitt: Allgemeine Vorschriften
+
+###### Art. 180[^art_180-1]
+
+[^art_180-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### A. Ordentlicher <br>Güterstand
 
@@ -1866,7 +1864,7 @@ Die Ehegatten unterstehen den Vorschriften über die Errungenschaftsbeteiligung,
 
 <sup>1</sup> Wer einen Ehevertrag schliessen will, muss urteilsfähig sein.
 
-<sup>2</sup> Unmündige oder Entmündigte brauchen die Zustimmung ihres <br>gesetzlichen Vertreters.
+<sup>2</sup> Unmündige oder Entmündigte brauchen die Zustimmung ihres gesetzlichen Vertreters.
 
 ###### III. Form <br>des Vertrages
 
@@ -1894,11 +1892,11 @@ Der Ehevertrag muss öffentlich beurkundet und von den vertragschliessenden Pers
 
 <sup>3</sup> Ist ein Ehegatte dauernd urteilsunfähig, so kann sein gesetzlicher Vertreter auch aus diesem Grund die Anordnung der Gütertrennung verlangen.
 
-###### 2. Zuständigkeit
+###### 2. ...
 
-###### Art. 186
+###### Art. 186[^art_186-1]
 
-Zuständig ist das Gericht am Wohnsitz eines Ehegatten.
+[^art_186-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### 3. Aufhebung
 
@@ -1924,19 +1922,21 @@ Wird über einen Ehegatten, der in Gütergemeinschaft lebt, der Konkurs eröffne
 
 Ist ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld betrieben und sein Anteil am Gesamtgut gepfändet worden, so kann die Aufsichtsbehörde in Betreibungssachen beim Gericht die Anordnung der Gütertrennung verlangen.
 
-###### b. Zuständigkeit
+###### Begehren
 
 ###### Art. 190
 
 <sup>1</sup> Das Begehren richtet sich gegen beide Ehegatten.
 
-<sup>2</sup> Zuständig ist das Gericht am Wohnsitz des Schuldners.
+<sup>2</sup> …[^art_190-1]
+
+[^art_190-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### 3. Aufhebung
 
 ###### Art. 191
 
-<sup>1</sup> Sind die Gläubiger befriedigt, so kann das Gericht auf Begehren <br>eines Ehegatten die Wiederherstellung der Gütergemeinschaft anordnen.
+<sup>1</sup> Sind die Gläubiger befriedigt, so kann das Gericht auf Begehren eines Ehegatten die Wiederherstellung der Gütergemeinschaft anordnen.
 
 <sup>2</sup> Die Ehegatten können durch Ehevertrag Errungenschaftsbeteiligung vereinbaren.
 
@@ -1954,15 +1954,11 @@ Tritt Gütertrennung ein, so gelten für die güterrechtliche Auseinandersetzung
 
 <sup>2</sup> Ist ein solches Vermögen auf einen Ehegatten übergegangen, so hat er die Schulden zu bezahlen, kann sich aber von dieser Haftung so weit befreien, als er nachweist, dass das empfangene Vermögen hiezu nicht ausreicht.
 
-###### E. Zuständigkeit <br>für Klagen <br>über die güterrechtliche Auseinandersetzung
+###### E. ...
 
-###### Art. 194
+###### Art. 194[^art_194-1]
 
-Für Klagen über die güterrechtliche Auseinandersetzung unter den Ehegatten oder ihren Erben ist zuständig:
-
-- 1. bei Auflösung des Güterstandes durch Tod das Gericht am letzten Wohnsitz des Verstorbenen;
-- 2. bei Scheidung, Trennung, Ungültigerklärung der Ehe oder gerichtlicher Gütertrennung das Gericht am hiefür geltenden Gerichtsstand;
-- 3. in den übrigen Fällen das Gericht am Wohnsitz des beklagten Ehegatten.
+[^art_194-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### F. Verwaltung <br>des Vermögens <br>eines Ehegatten durch den <br>andern
 
@@ -1976,7 +1972,7 @@ Für Klagen über die güterrechtliche Auseinandersetzung unter den Ehegatten od
 
 ###### Art. 195*a*
 
-<sup>1</sup> Jeder Ehegatte kann jederzeit vom andern verlangen, dass er bei der Aufnahme eines Inventars ihrer Vermögenswerte mit öffentlicher <br>Urkunde mitwirkt.
+<sup>1</sup> Jeder Ehegatte kann jederzeit vom andern verlangen, dass er bei der Aufnahme eines Inventars ihrer Vermögenswerte mit öffentlicher Urkunde mitwirkt.
 
 <sup>2</sup> Ein solches Inventar wird als richtig vermutet, wenn es binnen eines Jahres seit Einbringen der Vemögenswerte errichtet wurde.
 
@@ -2220,7 +2216,9 @@ Bei Scheidung, Trennung, Ungültigerklärung der Ehe oder gerichtlicher Anordnun
 
 <sup>2</sup> Das Klagerecht erlischt ein Jahr nachdem der Ehegatte oder seine Erben von der Verletzung ihrer Rechte Kenntnis erhalten haben, in jedem Fall aber zehn Jahre nach der Auflösung des Güterstandes.
 
-<sup>3</sup> Im übrigen gelten sinngemäss die Bestimmungen über die erbrechtliche Herabsetzungsklage, ausgenommen diejenigen über den Gerichtsstand.
+<sup>3</sup> Im Übrigen gelten die Bestimmungen über die erbrechtliche Herabsetzungsklage sinngemäss.[^art_220-1]
+
+[^art_220-1]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
 
 ##### Dritter Abschnitt: Die Gütergemeinschaft
 
@@ -2509,15 +2507,13 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 [^art_252-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### B. Feststellung <br>und Anfechtung des Kindesverhältnisses
+###### B. Feststellung <br>und Anfechtung <br>des Kindesverhältnisses
 
-###### I. Zuständigkeit
+###### I. ...
 
 ###### Art. 253[^art_253-1]
 
-Die Klage auf Feststellung oder Anfechtung des Kindesverhältnisses ist beim Gericht am Wohnsitz einer Partei zur Zeit der Geburt oder der Klage zu erheben.
-
-[^art_253-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_253-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### II. Verfahren
 
@@ -2559,9 +2555,11 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 
 <sup>2</sup> Die Klage des Ehemannes richtet sich gegen das Kind und die Mutter, die Klage des Kindes gegen den Ehemann und die Mutter.
 
-<sup>3</sup> Der Ehemann hat keine Klage, wenn er der Zeugung durch einen Dritten zugestimmt hat.
+<sup>3</sup> Der Ehemann hat keine Klage, wenn er der Zeugung durch einen Dritten zugestimmt hat. Für das Anfechtungsrecht des Kindes bleibt das Fortpflanzungsmedizingesetz vom 18. Dezember 1998[^art_256-2] vorbehalten.[^art_256-3]
 
 [^art_256-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_256-2]: SR 814.90
+[^art_256-3]: Fassung gemäss Art. 39 des Fortpflanzungsmedizingesetzes vom 18. Dez. 1998, in Kraft seit 1. Jan. 2001 (SR 814.90).
 
 ###### II. Klagegrund
 
@@ -2925,7 +2923,7 @@ Die Adoptiveltern dürfen ohne ihre Zustimmung den Eltern des Kindes nicht bekan
 
 <sup>1</sup> Leidet die Adoption an anderen schwerwiegenden Mängeln, so kann jedermann, der ein Interesse hat, namentlich auch die Heimat- oder Wohnsitzgemeinde, sie anfechten.
 
-<sup>2</sup> Die Anfechtung ist jedoch ausgeschlossen, wenn der Mangel <br>inzwischen behoben ist oder ausschliesslich Verfahrensvorschriften betrifft.
+<sup>2</sup> Die Anfechtung ist jedoch ausgeschlossen, wenn der Mangel inzwischen behoben ist oder ausschliesslich Verfahrensvorschriften betrifft.
 
 [^art_269a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
 
@@ -3090,17 +3088,16 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ###### D. Klage
 
-###### I. Klagerecht <br>und Zuständigkeit
+###### I. Klagerecht
 
 ###### Art. 279[^art_279-1]
 
 <sup>1</sup> Das Kind kann gegen den Vater oder die Mutter oder gegen beide klagen auf Leistung des Unterhalts für die Zukunft und für ein Jahr vor Klageerhebung.
 
-<sup>2</sup> Zuständig ist das Gericht am Wohnsitz des Klägers oder des Beklagten.
-
-<sup>3</sup> Vorbehalten bleibt die Zuständigkeit des Gerichts nach den Bestimmungen über die Feststellung des Kindesverhältnisses, die Ehescheidung und den Schutz der ehelichen Gemeinschaft.
+2—3 ...[^art_279-2]
 
 [^art_279-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_279-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### II. Verfahren
 
@@ -4060,7 +4057,7 @@ Die Aufsichtsbehörde kann die Familienvormundschaft jederzeit aufheben, wenn de
 
 <sup>1</sup> Unter Vormundschaft gehört jede mündige Person, die infolge von Geisteskrankheit oder Geistesschwäche ihre Angelegenheiten nicht zu besorgen vermag, zu ihrem Schutze dauernd des Beistandes und der Fürsorge bedarf oder die Sicherheit anderer gefährdet.
 
-<sup>2</sup> Die Verwaltungsbehörden und Gerichte haben der zuständigen <br>Behörde Anzeige zu machen, sobald sie in ihrer Amtstätigkeit von dem Eintritt eines solchen Bevormundungsfalles Kenntnis erhalten.
+<sup>2</sup> Die Verwaltungsbehörden und Gerichte haben der zuständigen Behörde Anzeige zu machen, sobald sie in ihrer Amtstätigkeit von dem Eintritt eines solchen Bevormundungsfalles Kenntnis erhalten.
 
 ###### II. Verschwendung, Trunksucht, lasterhafter Lebenswandel, Misswirtschaft
 
@@ -5705,7 +5702,7 @@ Der Herabsetzung unterliegen in erster Linie die Verfügungen von Todes wegen un
 
 ###### Art. 534
 
-<sup>1</sup> Überträgt der Erblasser sein Vermögen bei Lebzeiten auf den <br>Vertragserben, so kann dieser ein öffentliches Inventar aufnehmen lassen.
+<sup>1</sup> Überträgt der Erblasser sein Vermögen bei Lebzeiten auf den Vertragserben, so kann dieser ein öffentliches Inventar aufnehmen lassen.
 
 <sup>2</sup> Hat der Erblasser nicht alles Vermögen übertragen oder nach der Übertragung Vermögen erworben, so bezieht sich der Vertrag unter Vorbehalt einer andere Anordnung nur auf das übertragene Vermögen.
 
@@ -5741,13 +5738,15 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 <sup>2</sup> Insoweit den Zuwendungen und Teilungen, die bei Lebzeiten des Erblassers erfolgt sind, erbrechtliche Bedeutung zukommt, werden sie nach dem Stande der Erbschaft berücksichtigt, wie er beim Tode des Erblassers vorhanden ist.
 
-##### B. Ort der <br>Eröffnung und <br>Gerichtsstand
+##### B. Ort der <br>Eröffnung
 
 ###### Art. 538
 
 <sup>1</sup> Die Eröffnung des Erbganges erfolgt für die Gesamtheit des Vermögens am letzten Wohnsitze des Erblassers.
 
-<sup>2</sup> Die Klagen auf Ungültigerklärung oder Herabsetzung einer Verfügung des Erblassers sowie auf Herausgabe oder Teilung der Erbschaft sind beim Gericht dieses Wohnsitzes anzubringen.
+<sup>2</sup> …[^art_538-1]
+
+[^art_538-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ##### C. Voraussetzungen auf Seite des Erben
 
@@ -5876,11 +5875,14 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 ###### Art. 551
 
-<sup>1</sup> Die zuständige Behörde am letzten Wohnsitze des Erblassers hat von Amtes wegen die zur Sicherung des Erbganges nötigen Massregeln zu treffen.
+<sup>1</sup> Die zuständige Behörde hat von Amtes wegen die zur Sicherung des Erbganges nötigen Massregeln zu treffen.[^art_551-1]
 
 <sup>2</sup> Solche Massregeln sind insbesondere in den vom Gesetze vorgesehenen Fällen die Siegelung der Erbschaft, die Aufnahme des Inventars, die Anordnung der Erbschaftsverwaltung und die Eröffnung der letztwilligen Verfügungen.
 
-<sup>3</sup> Ist ein Erblasser nicht an seinem Wohnsitze gestorben, so macht die Behörde des Sterbeortes derjenigen des Wohnortes hievon Mitteilung und trifft die nötigen Massregeln zur Sicherung der Vermögenswerte, die der Erblasser am Orte des Todes hinterlassen hat.
+<sup>3</sup> …[^art_551-2]
+
+[^art_551-1]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
+[^art_551-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### B. Siegelung <br>der Erbschaft
 
@@ -6057,7 +6059,7 @@ Ist ein Inventar als Sicherungsmassregel aufgenommen worden, so beginnt die Fris
 
 <sup>2</sup> Die Frist zur Ausschlagung beginnt für diese Erben mit dem Zeitpunkte, da sie von dem Anfall der Erbschaft an ihren Erblasser Kenntnis erhalten, und endigt frühestens mit dem Ablauf der Frist, die ihnen gegenüber ihrem eigenen Erblasser für die Ausschlagung gegeben ist.
 
-<sup>3</sup> Schlagen die Erben aus und gelangt die Erbschaft an andere Erben, die vorher nicht berechtigt waren, so beginnt für diese die Frist mit dem Zeitpunkte, da sie von der Ausschlagung Kenntnis erhalten <br>haben.
+<sup>3</sup> Schlagen die Erben aus und gelangt die Erbschaft an andere Erben, die vorher nicht berechtigt waren, so beginnt für diese die Frist mit dem Zeitpunkte, da sie von der Ausschlagung Kenntnis erhalten haben.
 
 ###### 4. Form
 
@@ -6249,7 +6251,7 @@ Schlägt ein Vermächtnisnehmer das Vermächtnis aus, so fällt es zugunsten des
 
 <sup>2</sup> Haben die Gläubiger ohne eigene Schuld die Anmeldung zum Inventar unterlassen, oder sind deren Forderungen trotz Anmeldung in das Verzeichnis nicht aufgenommen worden, so haftet der Erbe, soweit er aus der Erbschaft bereichert ist.
 
-<sup>3</sup> In allen Fällen können die Gläubiger ihre Forderungen geltend <br>machen, soweit sie durch Pfandrecht an Erbschaftssachen gedeckt sind.
+<sup>3</sup> In allen Fällen können die Gläubiger ihre Forderungen geltend machen, soweit sie durch Pfandrecht an Erbschaftssachen gedeckt sind.
 
 ###### E. Haftung <br>für Bürgschaftsschulden
 
@@ -7639,7 +7641,9 @@ Die Gemeinschaft hat für die auf die letzten drei Jahre entfallenden Beitragsfo
 
 <sup>1</sup> Unter ihrem eigenen Namen erwirbt die Gemeinschaft das sich aus ihrer Verwaltungstätigkeit ergebende Vermögen, wie namentlich die Beitragsforderungen und die aus ihnen erzielten verfügbaren Mittel, wie den Erneuerungsfonds.
 
-<sup>2</sup> Die Gemeinschaft der Stockwerkeigentümer kann unter ihrem Namen klagen und betreiben sowie am Ort der gelegenen Sache beklagt und betrieben werden.
+<sup>2</sup> Die Gemeinschaft der Stockwerkeigentümer kann unter ihrem Namen klagen und betreiben sowie beklagt und betrieben werden.[^art_712l-1]
+
+[^art_712l-1]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
 
 ###### D. Organisation
 
@@ -8240,7 +8244,7 @@ Steht ein Vermögen in Nutzniessung, so hat der Nutzniesser die Kapitalschulden 
 
 <sup>2</sup> Soweit Früchte über dieses Mass hinaus bezogen worden sind, gehören sie dem Eigentümer.
 
-###### c. Wirtschaftliche Bestimmung
+###### b. Wirtschaftliche Bestimmung
 
 ###### Art. 769
 
@@ -8690,7 +8694,7 @@ Für die Verpfändung von landwirtschaftlichen Grundstücken gilt zudem das Bund
 
 <sup>1</sup> Bei Güterzusammenlegungen, die unter Mitwirkung oder Aufsicht öffentlicher Behörden durchgeführt werden, sind die Grundpfandrechte, die auf den abzutretenden Grundstücken lasten, im bisherigen Range auf die zum Ersatze zugewiesenen Grundstücke zu übertragen.
 
-<sup>2</sup> Tritt ein Grundstück an die Stelle von mehreren einzelnen, die für verschiedene Forderungen verpfändet oder von denen nicht alle belastet sind, so werden die Pfandrechte unter tunlichster Wahrung ihres bisherigen Ranges auf das Grundstück in seinem neuen Umfange <br>gelegt.
+<sup>2</sup> Tritt ein Grundstück an die Stelle von mehreren einzelnen, die für verschiedene Forderungen verpfändet oder von denen nicht alle belastet sind, so werden die Pfandrechte unter tunlichster Wahrung ihres bisherigen Ranges auf das Grundstück in seinem neuen Umfange gelegt.
 
 ###### 2. Kündigung <br>durch den <br>Schuldner
 
@@ -9606,7 +9610,7 @@ Ein nachgehendes Forderungspfandrecht ist nur gültig, wenn der vorgehende Pfand
 
 <sup>2</sup> Bestehen jedoch besondere Papiere für solche Nebenrechte, so gelten diese, wenn es nicht anders vereinbart ist, insoweit für mitverpfändet, als das Pfandrecht an ihnen formrichtig bestellt ist.
 
-###### I. Vertretung <br>verpfändeter <br>Aktien
+###### II. Vertretung <br>verpfändeter <br>Aktien
 
 ###### Art. 905
 
@@ -9953,7 +9957,7 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 ###### Art. 944
 
-<sup>1</sup> Die nicht im Privateigentum stehenden und die dem öffentlichen Gebrauche dienenden Grundstücke werden in das Grundbuch nur <br>aufgenommen, wenn dingliche Rechte daran zur Eintragung <br>gebracht werden sollen oder die Kantone deren Aufnahme vorschreiben.
+<sup>1</sup> Die nicht im Privateigentum stehenden und die dem öffentlichen Gebrauche dienenden Grundstücke werden in das Grundbuch nur aufgenommen, wenn dingliche Rechte daran zur Eintragung gebracht werden sollen oder die Kantone deren Aufnahme vorschreiben.
 
 <sup>2</sup> Verwandelt sich ein aufgenommenes Grundstück in ein solches, das nicht aufzunehmen ist, so wird es vom Grundbuch ausgeschlossen.
 
@@ -11202,14 +11206,13 @@ Das Bundesgesetz vom 11. April 1889[^art_58-2] über Schuldbetreibung und Konkur
 
 <sup>2</sup> …[^art_59-3]
 
-<sup>3</sup> Das Bundesgesetz vom 25. Juni 1891[^art_59-4] erhält folgende Einfügung: Art. 7*a*–7*i*
+<sup>3</sup> Das Bundesgesetz vom 25. Juni 1891 erhält folgende Einfügung: Art. 7*a*–7*i*
 
 …
 
 [^art_59-1]: Neue Numerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (SR 220).
-[^art_59-2]: [BS 2 737; AS 1972 2819 II 1, 1977 237 II 1, 1986 122 II 1. SR 291 Anhang Ziff. I Bst. a]. Siehe heute das IPRG vom 18. Dez. 1987 (SR 291).
+[^art_59-2]: [BS 2 737; AS 1972 2819 II 1, 1977 237 II 1, 1986 122 II 1. AS 1988 1776 Anhang Ziff. I Bst. a]. Siehe heute das IPRG vom 18. Dez. 1987 (SR 291).
 [^art_59-3]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191).
-[^art_59-4]: [BS 2 737; AS 1972 2819 II 1, 1977 237 II 1, 1986 122 II 1. SR 291 Anhang Ziff. I Bst. a]. Siehe heute das IPRG vom 18. Dez. 1987 (SR 291).
 
 ###### L. Aufhebung <br>von Bundeszivilrecht
 
@@ -11349,7 +11352,7 @@ Der Richter hat die Gütertrennung auf Begehren eines Gläubigers anzuordnen, we
 
 <sup>2</sup> Ist ein solches Vermögen auf einen Ehegatten übergegangen, so hat er die Schulden zu bezahlen, kann sich aber von dieser Haftung in dem Masse befreien, als er nachweist, dass das Empfangene hiezu nicht ausreicht.
 
-<sup>3</sup> Was die Ehefrau aus dem Konkurse des Ehemannes oder in <br>einer Anschlusspfändung zurück erhält, bleibt den Gläubigern des Ehemannes, soweit sie nicht auch Gläubiger der Ehefrau sind, entzogen.
+<sup>3</sup> Was die Ehefrau aus dem Konkurse des Ehemannes oder in einer Anschlusspfändung zurück erhält, bleibt den Gläubigern des Ehemannes, soweit sie nicht auch Gläubiger der Ehefrau sind, entzogen.
 
 ###### II. Auseinandersetzung bei Eintritt der Gütertrennung
 
@@ -11840,7 +11843,7 @@ Bei der Teilung kann der überlebende Ehegatte verlangen, dass ihm auf Anrechnun
 
 <sup>2</sup> An den Anteilen, die den einzelnen Kindern zufallen, behält der Ehegatte die erbrechtlichen Ansprüche.
 
-<sup>3</sup> Die Auseinandersetzung darf nicht zur Unzeit vorgenommen <br>werden.
+<sup>3</sup> Die Auseinandersetzung darf nicht zur Unzeit vorgenommen werden.
 
 ##### C. Beschränkte <br>Gütergemeinschaft
 
