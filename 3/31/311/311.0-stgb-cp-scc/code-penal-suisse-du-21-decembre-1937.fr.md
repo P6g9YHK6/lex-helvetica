@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20020701/fr"
-version_date: "2002-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20021001/fr"
+version_date: "2002-10-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 2 juillet 2002)
+du 21 décembre 1937 (Etat le 24 septembre 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -797,7 +797,7 @@ Cette détention ne pourra durer plus de deux mois. Elle sera exécutée comme l
 
 La confiscation ne sera pas prononcée lorsqu’un tiers a acquis les valeurs dans l’ignorance des faits qui l’auraient justifiée, et cela dans la mesure où il a fourni une contre-prestation adéquate ou si la confiscation se révèle à son égard d’une rigueur excessive.
 
-Le droit d’ordonner la confiscation de valeurs se prescrit par cinq ans, à moins que la poursuite de l’infraction en cause ne soit soumise à une prescription d’une durée plus longue, qui est alors applicable.
+Le droit d’ordonner la confiscation se prescrit par sept ans, à moins que la poursuite de l’infraction en cause ne soit soumise à une prescription d’une durée plus longue, qui est alors applicable.[^art_59-2]
 
 La décision de confiscation fera l’objet d’un avis officiel. Les prétentions de lésés ou de tiers s’éteignent cinq ans après l’avis officiel de confiscation.
 
@@ -812,6 +812,7 @@ L’autorité d’instruction pourra placer sous séquestre, en vue de l’exéc
 4\. Si le montant des valeurs soumises à confiscation ne peut être précisément déterminé ou si cette détermination requiert des moyens disproportionnés, le juge pourra procéder à une estimation.
 
 [^art_59-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er août 1994 (RO 1994 1614 1618; FF 1993 III 269).
+[^art_59-2]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986 2988; FF 2002 2512 1579).
 
 ###### Allocation <br>au lésé
 
@@ -962,42 +963,38 @@ Le juge déduira la détention préventive de la peine privative de liberté dan
 
 ###### Délais
 
-###### Art. 70
+###### Art. 70[^art_70-1]
 
-L’action pénale se prescrit:
+<sup>1</sup> L’action pénale se prescrit:
 
-par vingt ans, si l’infraction est passible de la réclusion à vie;
+- a. par 30 ans si l’infraction est passible d’une peine de réclusion à vie;
+- b. par 15 ans si elle est passible d’une peine d’emprisonnement de plus de trois ans ou d’une peine de réclusion;
+- c. par sept ans si elle est passible d’une autre peine.
 
-par dix ans, si elle est passible de l’emprisonnement pour plus de trois ans ou de la réclusion;[^art_70-1]
+<sup>2</sup> En cas d’actes d’ordre sexuel avec des enfants (art. 187) et des mineurs dépendants (art. 188), et en cas d’infractions au sens des art. 111, 113, 122, 189 à 191, 195 et 196 dirigés contre un enfant de moins de 16 ans, la prescription de l’action pénale court en tout cas jusqu’au jour où la victime a 25 ans.
 
-par cinq ans, si elle est passible d’une autre peine.
+<sup>3</sup> La prescription ne court plus si, avant son échéance, un jugement de première instance a été rendu.
 
-[^art_70-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290 2309; FF 1991 II 933).
+<sup>4</sup> La prescription de l’action pénale en cas d’actes d’ordre sexuel avec des enfants (art. 187) et des mineurs dépendants (art. 188), et en cas d’infractions au sens des art. 111 à 113, 122, 189 à 191, 195 et 196 dirigés contre un enfant de moins de 16 ans commis avant l’entrée en vigueur de la modification du 5 octobre 2001[^art_70-2] est fixée selon les al. 1 à 3 si elle n’est pas encore échue à cette date.
 
-###### Point <br>de départ
+[^art_70-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants), en vigueur depuis le 1er oct. 2002 (RO 2002 2993 2996; FF 2000 2769).
+[^art_70-2]: RO 2002 2993
 
-###### Art. 71
+###### Point de départ
+
+###### Art. 71[^art_71-1]
 
 La prescription court:
 
-du jour où le délinquant a exercé son activité coupable;
+- a. du jour où l’auteur a exercé son activité coupable;
+- b. du jour où le dernier acte a été commis, si cette activité s’est exercée à plusieurs reprises;
+- c. du jour où leurs agissements coupables ont cessé, s’ils ont eu une certaine durée.
 
-si cette activité s’est exercée à plusieurs reprises, du jour du dernier acte;
-
-si les agissements coupables ont eu une certaine durée, du jour où ils ont cessé.
-
-###### Suspension <br>et interruption
+[^art_71-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants), en vigueur depuis le 1er oct. 2002 (RO 2002 2993 2996; FF 2000 2769).
 
 ###### Art. 72[^art_72-1]
 
-1\. Si le délinquant subit à l’étranger une peine privative de liberté, la prescription est suspendue pendant l’exécution de cette peine.
-
-2\. La prescription est interrompue par tout acte d’instruction d’une autorité chargée de la poursuite ou par toute décision du juge dirigé contre l’auteur, en particulier par les citations et interrogatoires, les mandats d’arrêt ou de visite domiciliaire, par l’ordonnance d’expertise, ainsi que par tout recours contre une décision.[^art_72-2]
-
-A chaque interruption, un nouveau délai de prescription commencera à courir. Néanmoins, l’action pénale sera en tout cas prescrite lorsque le délai ordinaire sera dépassé de moitié, ou, pour les infractions contre l’honneur et pour les contraventions, à l’expiration d’un délai du double de la durée normale.
-
-[^art_72-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
-[^art_72-2]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
+[^art_72-1]: Abrogé par le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants) (RO 2002 2993; FF 2000 2769).
 
 ###### 2. Prescription <br>de la peine.
 
@@ -1051,10 +1048,11 @@ A chaque interruption, un nouveau délai de prescription commence à courir. Né
 - 2. Les crimes graves prévus par les conventions de Genève du 12 août 1949[^art_75bis-2] et par les autres accords internationaux concernant la protection des victimes de la guerre, auxquels la Suisse est partie, lorsque l’infraction considérée en l’espèce présente une gravité particulière à cause des conditions dans lesquelles elle a été commise;
 - 3. Les crimes perpétrés en vue d’exercer une contrainte ou une extorsion et qui mettent en danger ou menacent de mettre en danger la vie et l’intégrité corporelle de personnes, notamment par l’utilisation de moyens d’extermination massifs, par le déclenchement d’une catastrophe ou par une prise d’otage.
 
-<sup>2</sup> Le juge peut atténuer librement la peine dans le cas où l’action pénale serait prescrite en application des articles 70 à 72.
+<sup>2</sup> Le juge peut atténuer librement la peine dans le cas où l’action pénale serait prescrite en application des articles 70 à 71.[^art_75bis-3]
 
 [^art_75bis-1]: Introduit par l’art. 109, al. 2, let. a de la loi du 20 mars 1981 sur l’entraide pénale internationale, en vigueur depuis le 1er janv. 1983 (RS 351.1). Cet article est applicable lorsque l’action pénale ou la peine n’est pas prescrite le 1er janv. 1983.
 [^art_75bis-2]: RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
+[^art_75bis-3]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986 2988; FF 2002 2512 1579).
 
 ##### Chapitre quatrième: La réhabilitation
 
@@ -1524,9 +1522,9 @@ Il ne sera pas tenu compte de la récidive si, au moment de la contravention, il
 
 ##### Art. 109[^art_109-1]
 
-L’action pénale se prescrira par une année, la peine par deux ans.
+Pour les contraventions, l’action pénale se prescrira par trois ans, la peine par deux ans.
 
-[^art_109-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
+[^art_109-1]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986 2988; FF 2002 2512 1579).
 
 #### Définitions légales
 
@@ -1602,59 +1600,59 @@ La mère qui aura tué son enfant pendant l’accouchement ou alors qu’elle se
 
 Celui qui, par négligence, aura causé la mort d’une personne sera puni de l’emprisonnement ou de l’amende.
 
-#### 2. Avortement.
+#### 2. Interruption de grossesse.
 
-##### Avortement commis <br>par la mère
+##### Interruption de grossesse punissable
 
-###### Art. 118
+###### Art. 118[^art_118-1]
 
-<sup>1</sup> La personne enceinte qui, par son propre fait ou par celui d’un tiers, se sera fait avorter sera punie de l’emprisonnement.
+<sup>1</sup> Celui qui interrompt la grossesse d’une femme avec son consentement, ou encore l’instigue ou l’aide à interrompre sa grossesse sans que les conditions fixées à l’art. 119 soient remplies sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement.
 
-<sup>2</sup> L’action pénale se prescrit par deux ans.
+<sup>2</sup> Celui qui interrompt la grossesse d’une femme sans son consentement sera puni de la réclusion pour dix ans au plus.
 
-##### Avortement commis par <br>un tiers
+<sup>3</sup> La femme qui interrompt sa grossesse, la fait interrompre ou participe à l’interruption d’une quelconque façon après la douzième semaine suivant le début des dernières règles, sans que les conditions fixées à l’art. 119, al. 1, soient remplies, sera punie de l’emprisonnement ou de l’amende.
 
-###### Art. 119
+<sup>4</sup> Les actions pénales visées aux al. 1 et 3 se prescrivent par trois ans.[^art_118-2]
 
-1\. Celui qui, avec le consentement d’une personne enceinte, l’aura fait avorter,
+[^art_118-1]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1er oct. 2002 (RO 2002 2989 2991; FF 1998 2629 4734).
+[^art_118-2]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986 2988; FF 2002 2512 1579).
 
-celui qui aura prêté assistance à une personne enceinte en vue de l’avortement,
+##### Interruption de grossesse non punissable
 
-sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement.
+###### Art. 119[^art_119-1]
 
-L’action pénale se prescrit par deux ans.
+<sup>1</sup> L’interruption de grossesse n’est pas punissable si un avis médical démontre qu’elle est nécessaire pour écarter le danger d’une atteinte grave à l’intégrité physique ou d’un état de détresse profonde de la femme enceinte. Le danger devra être d’autant plus grave que la grossesse est avancée.
 
-2\. Celui qui, sans le consentement d’une personne enceinte, l’aura fait avorter sera puni de la réclusion pour dix ans au plus.
+<sup>2</sup> L’interruption de grossesse n’est pas non plus punissable si, sur demande écrite de la femme qui invoque qu’elle se trouve en situation de détresse, elle est pratiquée au cours des douze semaines suivant le début des dernières règles par un médecin habilité à exercer sa profession. Le médecin doit au préalable s’entretenir lui-même de manière approfondie avec la femme enceinte et la conseiller.
 
-3.[^art_119-1] La peine sera la réclusion pour trois ans au moins,
+<sup>3</sup> Le consentement du représentant légal de la femme enceinte est requis si elle est incapable de discernement.
 
-si le délinquant fait métier de l’avortement.
+<sup>4</sup> Le canton désigne les cabinets et les établissements hospitaliers qui remplissent les conditions nécessaires à la pratique de l’interruption de grossesse dans les règles de l’art et au conseil approfondi de la femme enceinte.
 
-[^art_119-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
+<sup>5</sup> A des fins statistiques, toute interruption de grossesse doit être annoncée à l’autorité de santé publique compétente; l’anonymat de la femme concernée est garanti et le secret médical doit être respecté.
 
-##### Interruption <br>non punissable <br>de la grossesse
+[^art_119-1]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1er oct. 2002 (RO 2002 2989 2991; FF 1998 2629 4734).
 
-###### Art. 120
+##### Contraventions commises par le médecin
 
-1\. Il n’y a pas avortement au sens du présent code lorsque la grossesse aura été interrompue par un médecin diplômé, avec le consentement écrit de la personne enceinte et sur avis conforme d’un second médecin diplômé, en vue d’écarter un danger impossible à détourner autrement et menaçant la vie de la mère ou menaçant sérieusement sa santé d’une atteinte grave et permanente.
+###### Art. 120[^art_120-1]
 
-L’avis conforme exigé à l’alinéa premier doit être donné par un médecin qualifié comme spécialiste en raison de l’état de la personne enceinte et autorisé d’une façon générale ou dans chaque cas particulier par l’autorité compétente du canton où enceinte a son domicile ou de celui dans lequel l’opération aura lieu.
+<sup>1</sup> Sera puni des arrêts ou de l’amende le médecin qui interrompt une grossesse en application de l’art. 119, al. 2, et omet avant l’intervention:
 
-Si la personne enceinte est incapable de discernement, le consentement écrit de son représentant légal devra être requis.
+- a. d’exiger de la femme enceinte une requête écrite;
+- b. de s’entretenir lui-même de manière approfondie avec la femme enceinte, de la conseiller et de l’informer sur les risques médicaux de l’intervention ainsi que de lui remettre contre signature un dossier comportant:
+  - 1. la liste des centres de consultation qui offrent gratuitement leurs services;
+  - 2. une liste d’associations et organismes susceptibles de lui apporter une aide morale ou matérielle;
+  - 3. des informations sur les possibilités de faire adopter l’enfant;
+- c. de s’assurer lui-même, si la femme enceinte a moins de seize ans, qu’elle s’est adressée à un centre de consultation spécialisé pour mineurs.
 
-2\. Les dispositions de l’article 34, chiffre 2, demeurent réservées pour autant que la grossesse est interrompue par un médecin diplômé et qu’il s’agit d’écarter un danger imminent, impossible à détourner autrement et menaçant la vie de la mère ou menaçant sérieusement sa santé d’une atteinte grave et permanente.
+<sup>2</sup> Sera puni de la même peine le médecin qui omet d’aviser l’autorité de santé publique compétente, conformément à l’art. 119, al. 5, de l’interruption de grossesse pratiquée.
 
-Dans ce cas, le médecin traitant doit, dans les vingt-quatre heures après l’opération, aviser l’autorité compétente du canton dans lequel l’opération a eu lieu.
+[^art_120-1]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1er oct. 2002 (RO 2002 2989 2991; FF 1998 2629 4734).
 
-3\. Si la grossesse a été interrompue à cause d’un autre état de détresse grave dans lequel se trouvait la personne enceinte, le juge pourra atténuer librement la peine (art. 66).
+###### Art. 121[^art_121-1]
 
-4\. Les dispositions de l’article 32 ne sont pas applicables.
-
-##### Défaut d’avis <br>en cas d’interruption de <br>la grossesse
-
-###### Art. 121
-
-Le médecin qui, ayant interrompu une grossesse conformément à l’article 120, chiffre 2, aura omis d’en aviser l’autorité compétente sera puni des arrêts ou de l’amende.
+[^art_121-1]: Abrogé par le ch. I de la LF du 23 mars 2001 (Interruption de grossesse) (RO 2002 2989; FF 1998 2629 4734).
 
 #### 3. Lésions <br>corporelles.
 
@@ -2342,11 +2340,12 @@ A la diffamation et à la calomnie verbales sont assimilées la diffamation et l
 
 ###### Art. 178
 
-<sup>1</sup> Pour les délits contre l’honneur, l’action pénale se prescrit par deux ans.
+<sup>1</sup> Pour les délits contre l’honneur, l’action pénale se prescrit par quatre ans.[^art_178-1]
 
-<sup>2</sup> L’article 29 demeure applicable en ce qui concerne la plainte.[^art_178-1]
+<sup>2</sup> L’article 29 demeure applicable en ce qui concerne la plainte.[^art_178-2]
 
-[^art_178-1]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969 (RO 1969 327 330; FF 1968 I 609).
+[^art_178-1]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986 2988; FF 2002 2512 1579).
+[^art_178-2]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969 (RO 1969 327 330; FF 1968 I 609).
 
 #### 2. Infractions contre le <br>domaine secret <br>ou le domaine privé.
 
@@ -2548,11 +2547,10 @@ sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement.
 
 5\. ...[^art_187-1]
 
-6.[^art_187-2] L’action pénale se prescrit également par dix ans, si le délai de prescription prévu au chiffre 5 dans sa version du 21 juin 1991[^art_187-3] n’est pas encore échu le 1er septembre 1997.
+6....[^art_187-2]
 
 [^art_187-1]: Abrogé par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320)
-[^art_187-2]: Introduit par le ch. I de la LF du 21 mars 1997, en vigueur depuis le 1er sept. 1997 (RO 1997 1626; FF 1996 IV 1315 1320).
-[^art_187-3]: RO 1992 1670
+[^art_187-2]: Introduit par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320). Abrogé par le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants) (RO 2002 2993; FF 2000 2769).
 
 ##### Actes d’ordre sexuel avec <br>des personnes dépendantes
 
@@ -2706,9 +2704,10 @@ Lorsqu’une infraction prévue dans le présent titre aura été commise en com
 
 <sup>2</sup> Les mineurs n’encourront aucune peine s’ils ont été séduits.
 
-<sup>3</sup> L’action pénale se prescrit par deux ans.
+<sup>3</sup> …[^art_213-2]
 
 [^art_213-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
+[^art_213-2]: Abrogé par le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants) (RO 2002 2993; FF 2000 2769).
 
 ##### Art. 214[^art_214-1]
 
@@ -3739,9 +3738,10 @@ sera puni de l’emprisonnement ou de l’amende.
 
 <sup>2</sup> Le Conseil fédéral n’ordonnera la poursuite que si la demande en est faite par le gouvernement de l’Etat étranger dans les cas prévus à l’article 296 et par un organe de l’institution interétatique dans les cas visés à l’article 297. En temps de service actif, il pourra ordonner la poursuite même en l’absence d’une telle requête.
 
-<sup>3</sup> Dans les cas prévus aux articles 296 et 297 l’action pénale se prescrit par un an.
+<sup>3</sup> Dans les cas prévus aux articles 296 et 297 l’action pénale se prescrit par deux ans.[^art_302-2]
 
 [^art_302-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
+[^art_302-2]: Nouvelle teneur du par. selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986 2988; FF 2002 2512 1579).
 
 ### Titre dix-septième: <br>Crimes ou délits contre l’administration de la justice
 
@@ -3852,7 +3852,7 @@ Les art. 306 à 308 sont aussi applicables:
 - à la procédure devant les tribunaux administratifs, devant des tribunaux arbitraux et devant les autorités et fonctionnaires de l’administration ayant qualité pour recevoir des témoignages;
 - b. à la procédure devant les tribunaux internationaux dont la Suisse reconnaît la compétence obligatoire.
 
-[^art_309-1]: Nouvelle teneur selon le ch. I 1 de la LF du 22 juin 2001 (Infractions aux dispositions sur l'administration de la justice devant les tribunaux internationaux), en vigueur depuis le 1er juillet 2002 (RO 2002 1491 1492; FF 2001 359).
+[^art_309-1]: Nouvelle teneur selon le ch. I 1 de la LF du 22 juin 2001 (Infractions aux dispositions sur l’administration de la justice devant les tribunaux internationaux), en vigueur depuis le 1er juillet 2002 (RO 2002 1491 1492; FF 2001 359).
 
 #### Faire évader <br>des détenus
 
@@ -4270,6 +4270,16 @@ Celui qui n’aura pas donné l’avis prescrit par les articles 720, 2e alinéa
 <sup>3</sup> Les contraventions prévues par d’autres lois fédérales sont punissables même quand elles ont été commises par négligence, à moins qu’il ne ressorte de la disposition applicable que la contravention est réprimée seulement si elle a été commise intentionnellement.
 
 <sup>4</sup> La grâce sera toujours régie par les prescriptions du présent code.
+
+<sup>5</sup> Jusqu’à l’adaptation des autres lois fédérales:
+
+- a. les délais de prescription de l’action pénale sont augmentés de la moitié de la durée ordinaire pour les crimes et les délits et du double de la durée ordinaire pour les contraventions;
+- b. les délais de prescription de l’action pénale pour les contraventions qui dépassent un an sont augmentés de la durée ordinaire;
+- c. les règles sur l’interruption et la suspension de la prescription de l’action pénale sont abrogées; l’art. 11, al. 3, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_333-1] est réservé;
+- d. la prescription de l’action pénale ne court plus si, avant son échéance, un jugement de première instance a été rendu.[^art_333-2]
+
+[^art_333-1]: RS 313.0
+[^art_333-2]: Introduit par le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986 2988; FF 2002 2512 1579).
 
 ##### Renvoi à des dispositions abrogées
 
