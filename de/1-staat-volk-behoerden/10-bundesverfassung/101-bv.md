@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20000101/de"
-version_date: "2000-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20010610/de"
+version_date: "2001-06-10"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 26. Oktober 1999)
+vom 18. April 1999 (Stand am 18. September 2001)
 
 Präambel
 
@@ -579,7 +579,9 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>2</sup> Bund und Kantone können im Rahmen ihrer Zuständigkeit Massnahmen treffen zur Wahrung des öffentlichen Friedens zwischen den Angehörigen der verschiedenen Religionsgemeinschaften.
 
-<sup>3</sup> Bistümer dürfen nur mit Genehmigung des Bundes errichtet werden.
+<sup>3</sup> …[^art_72kirche-1]
+
+[^art_72kirche-1]: Aufgehoben in der Volksabstimmung vom 10. Juni 2001 (Erwahrungsbeschluss vom 22. Aug. 2001- AS 2001 2262 - und BB vom 15. Dez. 2000 - BBl 2000 6108 4038 5581, 2001 4660).
 
 #### 4. Abschnitt: Umwelt und Raumplanung
 
@@ -2285,8 +2287,6 @@ Bilanz 126
 Bildung 41, 62–68, 93
 
 Bildungsanstalten 63
-
-Bistümer 72
 
 Boden 75
 
