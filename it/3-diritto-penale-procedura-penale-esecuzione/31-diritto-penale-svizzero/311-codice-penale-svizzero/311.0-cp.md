@@ -3,21 +3,21 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19980401/it"
-version_date: "1998-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19990101/it"
+version_date: "1999-01-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
 source_format: "docx"
 ---
 
-(Stato il 17 marzo 1998)[^preface-1]¶
+(Stato il 10 novembre 1998)[^preface-1]¶
 
 311.021.12.37
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato il 17 marzo 1998)
+del 21 dicembre 1937 (Stato il 10 novembre 1998)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -442,7 +442,7 @@ Per le pene da eseguire simultaneamente rimane riservato l’articolo 397bis cap
 
 ###### Art. 43[^art_43-1]
 
-1\. Se lo stato mentale della persona che, in relazione con questo suo stato, ha commesso un atto punito dalla legge con la reclusione o con la detenzione esige un trattamento medico o una cura speciale e se si deve presumere che in tal modo si potrà evitare o diminuire il rischio di nuovi reati, il giudice può ordinare il collocamento in una casa di salute o di custodia. Il giudice può ordinare un trattamento ambulatorio in quanto l’agente non sia pericoloso per altri. <br>Se, a causa del suo stato mentale, l’agente mette gravemente in pericolo la sicurezza pubblica, il giudice ne ordina l’internamento in quanto tale misura sia necessaria per prevenire un’ulteriore esposizione a pericolo di altre persone. L’internamento è eseguito in uno stabilimento appropriato. <br>Il giudice emana la sua decisione in base a una perizia sullo stato <br>fisico e mentale e sulla necessità d’internamento, di trattamento o di <br>cura.
+1\. Se lo stato mentale della persona che, in relazione con questo suo stato, ha commesso un atto punito dalla legge con la reclusione o con la detenzione esige un trattamento medico o una cura speciale e se si deve presumere che in tal modo si potrà evitare o diminuire il rischio di nuovi reati, il giudice può ordinare il collocamento in una casa di salute o di custodia. Il giudice può ordinare un trattamento ambulatorio in quanto l’agente non sia pericoloso per altri. <br>Se, a causa del suo stato mentale, l’agente mette gravemente in pericolo la sicurezza pubblica, il giudice ne ordina l’internamento in quanto tale misura sia necessaria per prevenire un’ulteriore esposizione a pericolo di altre persone. L’internamento è eseguito in uno stabilimento appropriato. <br>Il giudice emana la sua decisione in base a una perizia sullo stato fisico e mentale e sulla necessità d’internamento, di trattamento o di cura.
 
 2\. In caso d’internamento o di collocamento in una casa di salute o di custodia, il giudice sospende l’esecuzione di una eventuale pena privativa della libertà. <br>In caso di trattamento ambulatorio, il giudice può sospendere l’esecuzione della pena per tener conto delle esigenze di questo. Egli può allora imporre al condannato determinate norme di condotta conformemente all’articolo 41 numero 2 e, se necessario, sottoporlo al patronato.
 
@@ -1192,7 +1192,7 @@ Le disposizioni concernenti l’internamento dei delinquenti abituali non sono a
 
 ###### Art. 104
 
-<sup>1</sup> Il tentativo e la complicità sono puniti soltanto nei casi espressamente previsti dalla legge. <br> 2 Il collocamento in uno degli stabilimenti previsti negli articoli 43, 44 e 100bis, la privazione della potestà dei genitori o di un ufficio tutorio, l’interdizione dall’esercizio di una professione, di un’industria o di un commercio, l’espulsione e la pubblicazione della sentenza sono permessi soltanto nei casi espressamente previsti dalla legge.[^art_104-1]
+<sup>1</sup> Il tentativo e la complicità sono puniti soltanto nei casi espressamente previsti dalla legge. <br> <br>2 Il collocamento in uno degli stabilimenti previsti negli articoli 43, 44 e 100bis, la privazione della potestà dei genitori o di un ufficio tutorio, l’interdizione dall’esercizio di una professione, di un’industria o di un commercio, l’espulsione e la pubblicazione della sentenza sono permessi soltanto nei casi espressamente previsti dalla legge.[^art_104-1]
 
 [^art_104-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474).
 
@@ -1316,7 +1316,9 @@ Chiunque per negligenza cagiona la morte di alcuno è punito con la detenzione o
 
 ###### Art. 118
 
-<sup>1</sup> La persona incinta, che si procura l’aborto col fatto proprio o di un terzo, è punita con la detenzione. <br>2 L’azione penale si prescrive in due anni.
+<sup>1</sup> La persona incinta, che si procura l’aborto col fatto proprio o di un terzo, è punita con la detenzione.
+
+<sup>2</sup> L’azione penale si prescrive in due anni.
 
 ##### Aborto procurato da terze persone
 
@@ -1889,7 +1891,7 @@ Reati di poca entità
 
 4\. Se il colpevole ritratta come non vero quanto ha detto, può essere punito con pena attenuata od andare esente da ogni pena.
 
-5\. Se il colpevole non ha fatto la prova della verità delle sue imputazioni o se le stesse erano contrarie alla verità o se il colpevole <br>le ha ritrattate, il giudice ne dà atto nella sentenza o in altro documento.
+5\. Se il colpevole non ha fatto la prova della verità delle sue imputazioni o se le stesse erano contrarie alla verità o se il colpevole le ha ritrattate, il giudice ne dà atto nella sentenza o in altro documento.
 
 [^art_173-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613).
 
@@ -2248,7 +2250,7 @@ Se un reato previsto nel presente titolo è stato commesso insieme da più perso
 
 <sup>1</sup> Chiunque compie la congiunzione carnale con un proprio ascendente o discendente o con un fratello o sorella germano, consanguineo o uterino, è punito con la detenzione.
 
-<sup>2</sup> Il minorenne va esente da pena se e stato sedotto.
+<sup>2</sup> Il minorenne va esente da pena se è stato sedotto.
 
 <sup>3</sup> L’azione penale si prescrive in due anni.
 
@@ -2680,6 +2682,14 @@ Organizzazione criminale
 3\. È punibile anche chi commette il reato all'estero, se l'organizzazione esercita o intende esercitare l'attività criminale in tutto o in parte in Svizzera. L'articolo 3 numero 1 capoverso 2 è applicabile.
 
 [^art_260ter-1]: Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° ago 1994 (RU 1994 1614 1618; FF 1993 III 193).
+
+##### Messa in pericolo della sicurezza pubblica con armi
+
+###### Art. 260quater[^art_260quater-1]
+
+Chiunque vende, loca, dona, lascia a disposizione di terzi o procura per mediazione armi da fuoco, armi vietate dalla legge, parti essenziali di armi, accessori di armi, munizioni o elementi di munizioni, sapendo o dovendo sapere che essi serviranno alla commissione di un delitto o di un crimine, è punito con la detenzione fino a cinque anni o con la multa, in quanto non ricorrano le condizioni costitutive di un reato più grave.
+
+[^art_260quater-1]: Introdotto dall’art. 41 della LF del 20 giu. 1997 sulle armi, gli accessori di armi e le munizioni, in vigore dal 1° gen. 1999 (RS 514.54).
 
 ##### Perturbamento <br>della libertà di credenza e di culto
 
@@ -3419,7 +3429,7 @@ Segreto professionale in materia di ricerca medica
 
 ###### Art. 321ter[^art_321ter-1]
 
-Violazione del segreto postale e del segreto delle telecomunicazioni
+Violazione del segreto postale e del segreto delle telecomunica <br>zioni
 
 1.Chiunque, nella sua qualità di funzionario, impiegato o ausiliario di un'organizzazione che fornisce servizi postali o delle telecomunicazioni, comunica a terzi informazioni concernenti le relazioni postali, il traffico dei pagamenti o il traffico delle telecomunicazioni dei clienti, apre invii postali chiusi o cerca di scoprirne il contenuto, dà a terzi occasione di commettere simili reati, è punito con la detenzione o con la multa.
 
@@ -3702,7 +3712,7 @@ L’esecuzione di sentenze, che sono state pronunciate secondo leggi penali ante
 
 1\. Per i reati punibili solo a querela di parte, il termine per presentare la querela è regolato dalla legge in vigore al momento in cui il fatto è stato commesso.
 
-2\. Se il presente Codice richiede la querela per punire un reato che, secondo la legge anteriore era perseguibile d’ufficio, il termine per la presentazione della querela decorre dall’attuazione del Codice. <br> Se il procedimento fosse già introdotto, esso non continuerà che a querela di parte.
+2\. Se il presente Codice richiede la querela per punire un reato che, secondo la legge anteriore era perseguibile d’ufficio, il termine per la presentazione della querela decorre dall’attuazione del Codice. Se il procedimento fosse già introdotto, esso non continuerà che a querela di parte.
 
 3\. Se il presente Codice dispone che si deve perseguire d’ufficio un reato, il quale secondo la legge anteriore era punibile solo a querela di parte, il reato commesso prima dell’attuazione del Codice è punibile solo a querela di parte.
 
@@ -4346,7 +4356,7 @@ I Cantoni devono provvedere affinché siano disponibili locali o stabilimenti ad
 
 [^art_385-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974 (RU 1971 777 808, 1973 1840; FF 1965 I 474).
 
-#### 3. 4.
+#### 3. 4...
 
 ##### Art. 386 a 390[^art_386-1]
 

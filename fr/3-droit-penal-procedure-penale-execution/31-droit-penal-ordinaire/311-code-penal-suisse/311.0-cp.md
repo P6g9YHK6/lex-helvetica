@@ -3,19 +3,19 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19980401/fr"
-version_date: "1998-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19990101/fr"
+version_date: "1999-01-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
 source_format: "docx"
 ---
 
-(Etat le 24 mars 1998)311.0
+311.0 (Etat le 10 novembre 1998)[^preface-1]¶
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 24 mars 1998)
+du 21 décembre 1937 (Etat le 10 novembre 1998)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -23,6 +23,7 @@ vu l’article 64bis de la constitution fédérale[^preamble-1]; <br>vu le messa
 
 arrête:
 
+[^preface-1]: 
 [^preamble-1]: RO 54 781, 57 1364 et RS 3 193 RS 101
 [^preamble-2]: FF 1918 IV 1
 
@@ -3190,9 +3191,17 @@ sera puni de la réclusion pour cinq ans au plus ou de l'emprisonnement.
 
 [^art_260ter-1]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er août 1994 (RO 1994 1614 1618; FF 1993 III 269).
 
-#### Atteinte à la <br>liberté de <br>croyance et <br>des cultes
+#### Mise en danger de la sécurité publique au moyen d’armes
 
-##### Art. 261
+##### Art. 260quater[^art_260quater-1]
+
+Celui qui aura vendu, loué, donné ou laissé à la disposition d’un tiers une arme à feu, une arme prohibée par la loi, un élément essentiel d’arme, des accessoires d’armes, des munitions ou des éléments de munitions, ou en aura fait le courtage, alors qu’il savait ou devait présumer qu’ils serviraient à la commission d’un délit ou d’un crime, sera puni de l’emprisonnement pour cinq ans au plus ou de l’amende, pour autant qu’il ne remplisse pas les éléments constitutifs d’une infraction plus grave.
+
+[^art_260quater-1]: Introduit par l’art. 41 de la loi du 20 juin 1997 sur les armes, en vigueur depuis le 1er janv. 1999 (RS 514.54).
+
+##### Atteinte à la <br>liberté de <br>croyance et <br>des cultes
+
+###### Art. 261
 
 Celui qui, publiquement et de façon vile, aura offensé ou bafoué les convictions d’autrui en matière de croyance, en particulier de croyance en Dieu, ou aura profané les objets de la vénération religieuse,
 
@@ -3202,9 +3211,9 @@ celui qui, méchamment, aura profané un lieu ou un objet destiné à un culte o
 
 sera puni de l’emprisonnement pour six mois au plus ou de l’amende.
 
-#### Discrimination raciale
+##### Discrimination raciale
 
-##### Art. 261bis[^art_261bis-1]
+###### Art. 261bis[^art_261bis-1]
 
 Celui qui, publiquement, aura incité à la haine ou à la discrimination envers une personne ou un groupe de personnes en raison de leur appartenance raciale, ethnique ou religieuse;
 
@@ -3220,9 +3229,9 @@ sera puni de l'emprisonnement ou de l'amende.
 
 [^art_261bis-1]: Introduit par l'art. 1er de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 2887 2889; FF 1992 III 265).
 
-#### Atteinte à la <br>paix des morts
+##### Atteinte à la <br>paix des morts
 
-##### Art. 262
+###### Art. 262
 
 1\. Celui qui aura grossièrement profané le lieu où repose un mort,
 
@@ -3234,9 +3243,9 @@ sera puni de l’emprisonnement ou de l’amende.
 
 2\. Celui qui, contre la volonté de l’ayant droit, aura soustrait un cadavre humain, une partie d’un cadavre humain, ou les cendres d’un mort sera puni de l’emprisonnement ou de l’amende.
 
-#### Actes commis <br>en état d’irresponsabilité fautive
+##### Actes commis <br>en état d’irresponsabilité fautive
 
-##### Art. 263
+###### Art. 263
 
 <sup>1</sup> Celui qui, étant en état d’irresponsabilité causée par ivresse ou intoxication dues à sa faute, aura commis un acte réprimé comme crime ou délit sera puni de l’emprisonnement pour six mois au plus ou de l’amende.
 
@@ -3279,7 +3288,7 @@ ou à provoquer de la part d’une puissance étrangère, dans les affaires de l
 
 sera puni de la réclusion ou de l’emprisonnement pour un à cinq ans.
 
-2.[^art_266-1] Celui qui aura noué des intelligences avec le gouvernement d’un Etat étranger ou avec un de ses agents dans le dessein de provoquer une guerre contre la Confédération sera puni de la réclusion pour trois ans au moins.
+<br>2.[^art_266-1] Celui qui aura noué des intelligences avec le gouvernement d’un Etat étranger ou avec un de ses agents dans le dessein de provoquer une guerre contre la Confédération sera puni de la réclusion pour trois ans au moins.
 
 Dans les cas graves, le juge pourra prononcer la réclusion à vie.
 
@@ -5096,9 +5105,7 @@ L’article premier, 3e alinéa, de la loi fédérale du 29 avril 1920[^disposit
 
 Les privations des droits civiques prononcées dans des jugements antérieurs cessent leurs effets avec l’entrée en vigueur de la présente loi en tant qu’elles ne concernent pas l’éligibilité à la charge de membre d’une autorité ou à une fonction.
 
-4\. L’article 241, 1er alinéa, de la loi fédérale du 15 juin 1934[^dispositions_finales_de_la_modification_-5] sur la procédure pénale est modifié comme il suit: <br>...[^dispositions_finales_de_la_modification_-6]
-
-<br>
+4\. L’article 241, 1er alinéa, de la loi fédérale du 15 juin 1934[^dispositions_finales_de_la_modification_-5] sur la procédure pénale est modifié comme il suit: <br>...[^dispositions_finales_de_la_modification_-6] <br>
 
 [^dispositions_finales_de_la_modification_-2]: LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1er janv. 1974 (RO 1973 1840).
 [^dispositions_finales_de_la_modification_-3]: Nouvelle teneur selon le ch. I de l’AF du 7 oct. 1983, en vigueur jusqu’au 31 déc. 1985 (RO 1983 1346; FF 1983 III 417).
