@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/fr"
-version_date: "2024-03-03"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20290101/fr"
+version_date: "2029-01-01"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (État le 3 mars 2024)
+du 18 avril 1999 (État le 1<sup>er</sup> janvier 2029)
 
 **Préambule**
 
@@ -33,7 +33,7 @@ sachant que seul est libre qui use de sa liberté et que la force de la communau
 
 arrêtent la Constitution[^preamble-1] que voici:
 
-[^preamble-1]: Accepté en [votation populaire du 18 avr. 1999](http://www.admin.ch/ch/f/pore/va/19990418/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2000 (AF du 18 déc. 1998, ACF du 11 août 1999; [RO **1999** 2556](https://fedlex.data.admin.ch/eli/oc/1999/404); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), **1999** 176 [5306](https://fedlex.data.admin.ch/eli/fga/1999/1_5986_5306_4968)).
+[^preamble-1]: Accepté en [votation populaire du 18 avr. 1999](http://www.bk.admin.ch/ch/f/pore/va/19990418/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2000 (AF du 18 déc. 1998, ACF du 11 août 1999; [RO **1999** 2556](https://fedlex.data.admin.ch/eli/oc/1999/404); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), **1999** 176 [5306](https://fedlex.data.admin.ch/eli/fga/1999/1_5986_5306_4968)).
 
 ## Titre 1 Dispositions générales
 
@@ -73,7 +73,7 @@ Les langues nationales sont l’allemand, le français, l’italien et le romanc
 
 L’attribution et l’accomplissement des tâches étatiques se fondent sur le principe de subsidiarité.
 
-[^art_5a-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_5a-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ### Art. 6 Responsabilité individuelle et sociale
 
@@ -117,7 +117,7 @@ Toute personne a le droit d’être traitée par les organes de l’État sans a
 
 <sup>3</sup> La loi prévoit des exceptions. Celles-ci ne peuvent être justifiées que par des raisons de santé ou de sécurité, par des raisons climatiques ou par des coutumes locales.
 
-[^art_10a-1]: Accepté en [votation populaire du 7 mars 2021](http://www.admin.ch/ch/f/pore/va/20210307/index.html), en vigueur depuis le 7 mars 2021 (AF du 19 juin 2020, ACF du 31 mai 2021; [RO **2021** 310](https://fedlex.data.admin.ch/eli/oc/2021/310); [FF **2017** 6109](https://fedlex.data.admin.ch/eli/fga/2017/1844); [**2019** 2895](https://fedlex.data.admin.ch/eli/fga/2019/868); [**2020** 5345](https://fedlex.data.admin.ch/eli/fga/2020/1295); [**2021** 1185](https://fedlex.data.admin.ch/eli/fga/2021/1185)).
+[^art_10a-1]: Accepté en [votation populaire du 7 mars 2021](http://www.bk.admin.ch/ch/f/pore/va/20210307/index.html), en vigueur depuis le 7 mars 2021 (AF du 19 juin 2020, ACF du 31 mai 2021; [RO **2021** 310](https://fedlex.data.admin.ch/eli/oc/2021/310); [FF **2017** 6109](https://fedlex.data.admin.ch/eli/fga/2017/1844); [**2019** 2895](https://fedlex.data.admin.ch/eli/fga/2019/868); [**2020** 5345](https://fedlex.data.admin.ch/eli/fga/2020/1295); [**2021** 1185](https://fedlex.data.admin.ch/eli/fga/2021/1185)).
 [^art_10a-2]: <sup>*</sup> avec disposition transitoire
 
 #### Art. 11 Protection des enfants et des jeunes
@@ -244,7 +244,7 @@ La liberté de l’art est garantie.
 
 Toute personne a droit à ce que sa cause soit jugée par une autorité judiciaire. La Confédération et les cantons peuvent, par la loi, exclure l’accès au juge dans des cas exceptionnels.
 
-[^art_29a-1]: Accepté en [votation populaire du 12 mars 2000](http://www.admin.ch/ch/f/pore/va/20000312/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005; [RO **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7831](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2814](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_29a-1]: Accepté en [votation populaire du 12 mars 2000](http://www.bk.admin.ch/ch/f/pore/va/20000312/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005; [RO **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7831](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2814](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 #### Art. 30 Garanties de procédure judiciaire
 
@@ -321,7 +321,7 @@ Toute personne a droit à ce que sa cause soit jugée par une autorité judiciai
 - a. des étrangers de la troisième génération;
 - b. des enfants apatrides.[^art_38-1]
 
-[^art_38-1]: Accepté en [votation populaire du 12 fév. 2017](http://www.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 12 fév. 2017 (AF du 30 sept. 2016, ACF du 13 avr. 2017; [RO **2017** 2643](https://fedlex.data.admin.ch/eli/oc/2017/259); [FF **2015** 739](https://fedlex.data.admin.ch/eli/fga/2015/62)[1253](https://fedlex.data.admin.ch/eli/fga/2015/132); [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^art_38-1]: Accepté en [votation populaire du 12 fév. 2017](http://www.bk.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 12 fév. 2017 (AF du 30 sept. 2016, ACF du 13 avr. 2017; [RO **2017** 2643](https://fedlex.data.admin.ch/eli/oc/2017/259); [FF **2015** 739](https://fedlex.data.admin.ch/eli/fga/2015/62)[1253](https://fedlex.data.admin.ch/eli/fga/2015/132); [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
 #### Art. 39 Exercice des droits politiques
 
@@ -359,7 +359,7 @@ Toute personne a droit à ce que sa cause soit jugée par une autorité judiciai
 
 <sup>4</sup> Aucun droit subjectif à des prestations de l’État ne peut être déduit directement des buts sociaux.
 
-[^art_41-1]: Acceptée en [votation populaire du 13 fév. 2022](http://www.admin.ch/ch/f/pore/va/20220213/index.html), en vigueur depuis le 13 fév. 2022 (AF du 1<sup>er</sup> oct. 2021, ACF du 11 avr. 2022; [RO **2022** 241](https://fedlex.data.admin.ch/eli/oc/2022/241); [FF **2019** 6529](https://fedlex.data.admin.ch/eli/fga/2019/2386); [**2020** 6837](https://fedlex.data.admin.ch/eli/fga/2020/1895); [**2021** 2315](https://fedlex.data.admin.ch/eli/fga/2021/2315); [**2022** 895](https://fedlex.data.admin.ch/eli/fga/2022/895)).
+[^art_41-1]: Acceptée en [votation populaire du 13 fév. 2022](http://www.bk.admin.ch/ch/f/pore/va/20220213/index.html), en vigueur depuis le 13 fév. 2022 (AF du 1<sup>er</sup> oct. 2021, ACF du 11 avr. 2022; [RO **2022** 241](https://fedlex.data.admin.ch/eli/oc/2022/241); [FF **2019** 6529](https://fedlex.data.admin.ch/eli/fga/2019/2386); [**2020** 6837](https://fedlex.data.admin.ch/eli/fga/2020/1895); [**2021** 2315](https://fedlex.data.admin.ch/eli/fga/2021/2315); [**2022** 895](https://fedlex.data.admin.ch/eli/fga/2022/895)).
 
 ## Titre 3 Confédération, cantons et communes
 
@@ -373,7 +373,7 @@ Toute personne a droit à ce que sa cause soit jugée par une autorité judiciai
 
 <sup>2</sup> …[^art_42-1]
 
-[^art_42-1]: Abrogé par la [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), avec effet au 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_42-1]: Abrogé par la [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), avec effet au 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 43 Tâches des cantons
 
@@ -391,7 +391,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>5</sup> Les tâches de l’État doivent être accomplies de manière rationnelle et adéquate.
 
-[^art_43a-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_43a-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 #### Section 2 Collaboration entre la Confédération et les cantons
 
@@ -417,8 +417,8 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> La Confédération laisse aux cantons une marge de manœuvre aussi large que possible en tenant compte de leurs particularités.[^art_46-2]
 
-[^art_46-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
-[^art_46-2]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_46-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_46-2]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 47 Autonomie des cantons
 
@@ -426,7 +426,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>2</sup> Elle laisse aux cantons suffisamment de tâches propres et respecte leur autonomie d’organisation. Elle leur laisse des sources de financement suffisantes et contribue à ce qu’ils disposent des moyens financiers nécessaires pour accomplir leurs tâches.[^art_47-1]
 
-[^art_47-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_47-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 48 Conventions intercantonales
 
@@ -443,8 +443,8 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>5</sup> Les cantons respectent le droit intercantonal.[^art_48-2]
 
-[^art_48-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
-[^art_48-2]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_48-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_48-2]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 48*a*[^art_48a-1] Déclaration de force obligatoire générale et obligation d’adhérer à des conventions
 
@@ -464,9 +464,9 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> La loi définit les conditions requises pour la déclaration de force obligatoire générale et l’obligation d’adhérer à des conventions et arrête la procédure.
 
-[^art_48a-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
-[^art_48a-2]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
-[^art_48a-3]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_48a-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_48a-2]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_48a-3]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 49 Primauté et respect du droit fédéral
 
@@ -552,7 +552,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> La mise sur pied de l’armée relève de la compétence de la Confédération.[^art_58-1]
 
-[^art_58-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_58-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 59 Service militaire et service de remplacement
 
@@ -574,7 +574,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> La Confédération peut reprendre les installations militaires des cantons moyennant une juste indemnité.
 
-[^art_60-1]: Abrogé par la [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), avec effet au 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_60-1]: Abrogé par la [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), avec effet au 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 61 Protection civile
 
@@ -598,7 +598,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> Dans l’exécution de leurs tâches, ils s’emploient à ce que les filières de formation générale et les voies de formation professionnelle trouvent une reconnaissance sociale équivalente.
 
-[^art_61a-1]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_61a-1]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 62 Instruction publique[^art_62-1]*
 
@@ -615,11 +615,11 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 <sup>6</sup> Les cantons sont associés à la préparation des actes de la Confédération qui affectent leurs compétences; leur avis revêt un poids particulier.[^art_62-6]
 
 [^art_62-1]: <sup>*</sup> avec disposition transitoire
-[^art_62-2]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
-[^art_62-3]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
-[^art_62-4]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
-[^art_62-5]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
-[^art_62-6]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_62-2]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_62-3]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_62-4]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_62-5]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_62-6]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 63[^art_63-1] Formation professionnelle
 
@@ -627,7 +627,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>2</sup> Elle encourage la diversité et la perméabilité de l’offre dans ce domaine.
 
-[^art_63-1]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_63-1]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 63*a*[^art_63a-1] Hautes écoles
 
@@ -641,7 +641,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>5</sup> Si la Confédération et les cantons n’atteignent pas les objectifs communs par leurs efforts de coordination, la Confédération légifère sur les niveaux d’enseignement et sur le passage de l’un à l’autre, sur la formation continue et sur la reconnaissance des institutions et des diplômes. De plus, la Confédération peut lier le soutien aux hautes écoles à des principes de financement uniformes et le subordonner à la répartition des tâches entre les hautes écoles dans les domaines particulièrement onéreux.
 
-[^art_63a-1]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_63a-1]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 64 Recherche
 
@@ -651,8 +651,8 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> Elle peut gérer, créer ou reprendre des centres de recherche.
 
-[^art_64-1]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
-[^art_64-2]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_64-1]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_64-2]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 64*a*[^art_64a-1] Formation continue
 
@@ -662,7 +662,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> La loi fixe les domaines et les critères.
 
-[^art_64a-1]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_64a-1]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 65 Statistique
 
@@ -670,7 +670,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>2</sup> Elle peut légiférer sur l’harmonisation et la tenue des registres officiels afin de rationaliser la collecte.
 
-[^art_65-1]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_65-1]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 66 Aides à la formation
 
@@ -678,7 +678,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>2</sup> En complément des mesures cantonales et dans le respect de l’autonomie cantonale en matière d’instruction publique, elle peut, par ailleurs, prendre elle-même des mesures destinées à promouvoir la formation.
 
-[^art_66-1]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_66-1]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 67 Encouragement des enfants et des jeunes[^art_67-1]
 
@@ -686,8 +686,8 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>2</sup> En complément des mesures cantonales, la Confédération peut favoriser les activités extra-scolaires des enfants et des jeunes.[^art_67-2]
 
-[^art_67-1]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
-[^art_67-2]: Accepté en [votation populaire du 21 mai 2006](http://www.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_67-1]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_67-2]: Accepté en [votation populaire du 21 mai 2006](http://www.bk.admin.ch/ch/f/pore/va/20060521/index.html), en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juil. 2006; [RO **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 5159](https://fedlex.data.admin.ch/eli/fga/2005/860)[5225](https://fedlex.data.admin.ch/eli/fga/2005/862)[6793](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 67*a*[^art_67a-1] Formation musicale
 
@@ -697,7 +697,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> La Confédération fixe, avec la participation des cantons, les principes applicables à l’accès des jeunes à la pratique musicale et à l’encouragement des talents musicaux.
 
-[^art_67a-1]: Accepté en [votation populaire du 23 sept. 2012](http://www.admin.ch/ch/f/pore/va/20120923/index.html), en vigueur depuis le 23 sept. 2012 (AF du 15 mars 2012, ACF du 29 janv. 2013; [RO **2013** 435](https://fedlex.data.admin.ch/eli/oc/2013/85); [FF **2009** 507](https://fedlex.data.admin.ch/eli/fga/2009/122), [**2010** 1](https://fedlex.data.admin.ch/eli/fga/2010/1), [**2012** 3205](https://fedlex.data.admin.ch/eli/fga/2012/452)[6417](https://fedlex.data.admin.ch/eli/fga/2012/1001), [**2013** 1053](https://fedlex.data.admin.ch/eli/fga/2013/166)).
+[^art_67a-1]: Accepté en [votation populaire du 23 sept. 2012](http://www.bk.admin.ch/ch/f/pore/va/20120923/index.html), en vigueur depuis le 23 sept. 2012 (AF du 15 mars 2012, ACF du 29 janv. 2013; [RO **2013** 435](https://fedlex.data.admin.ch/eli/oc/2013/85); [FF **2009** 507](https://fedlex.data.admin.ch/eli/fga/2009/122), [**2010** 1](https://fedlex.data.admin.ch/eli/fga/2010/1), [**2012** 3205](https://fedlex.data.admin.ch/eli/fga/2012/452)[6417](https://fedlex.data.admin.ch/eli/fga/2012/1001), [**2013** 1053](https://fedlex.data.admin.ch/eli/fga/2013/166)).
 
 ##### Art. 68 Sport
 
@@ -741,7 +741,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> La construction de minarets est interdite.[^art_72-1]
 
-[^art_72-1]: Accepté en [votation populaire du 29 nov. 2009](http://www.admin.ch/ch/f/pore/va/20091129/index.html), en vigueur depuis le 29 nov. 2009 (AF du 12 juin 2009, ACF du 5 mai 2010; [RO **2010** 2161](https://fedlex.data.admin.ch/eli/oc/2010/293); [FF **2008** 6259](https://fedlex.data.admin.ch/eli/fga/2008/1174)[6923](https://fedlex.data.admin.ch/eli/fga/2008/1294), [**2009** 3903](https://fedlex.data.admin.ch/eli/fga/2009/776), [**2010** 3117](https://fedlex.data.admin.ch/eli/fga/2010/606)).
+[^art_72-1]: Accepté en [votation populaire du 29 nov. 2009](http://www.bk.admin.ch/ch/f/pore/va/20091129/index.html), en vigueur depuis le 29 nov. 2009 (AF du 12 juin 2009, ACF du 5 mai 2010; [RO **2010** 2161](https://fedlex.data.admin.ch/eli/oc/2010/293); [FF **2008** 6259](https://fedlex.data.admin.ch/eli/fga/2008/1174)[6923](https://fedlex.data.admin.ch/eli/fga/2008/1294), [**2009** 3903](https://fedlex.data.admin.ch/eli/fga/2009/776), [**2010** 3117](https://fedlex.data.admin.ch/eli/fga/2010/606)).
 
 #### Section 4 Environnement et aménagement du territoire
 
@@ -773,7 +773,7 @@ La Confédération et les cantons œuvrent à l’établissement d’un équilib
 
 <sup>3</sup> Elle peut légiférer sur l’harmonisation des informations foncières officielles.
 
-[^art_75a-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_75a-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 75*b*[^art_75b-1] Résidences secondaires[^art_75b-2]*
 
@@ -781,7 +781,7 @@ La Confédération et les cantons œuvrent à l’établissement d’un équilib
 
 <sup>2</sup> La loi oblige les communes à publier chaque année leur plan de quotas de résidences principales et l’état détaillé de son exécution.
 
-[^art_75b-1]: Accepté en [votation populaire du 11 mars 2012](http://www.admin.ch/ch/f/pore/va/20120311/index.html), en vigueur depuis le 11 mars 2012 (AF du 17 juin 2011, ACF du 20 juin 2012; [RO **2012** 3627](https://fedlex.data.admin.ch/eli/oc/2012/416); [FF **2008** 1003](https://fedlex.data.admin.ch/eli/fga/2008/235)[7891](https://fedlex.data.admin.ch/eli/fga/2008/1556),[**2011** 4473](https://fedlex.data.admin.ch/eli/fga/2011/766), [**2012** 6149](https://fedlex.data.admin.ch/eli/fga/2012/969)).
+[^art_75b-1]: Accepté en [votation populaire du 11 mars 2012](http://www.bk.admin.ch/ch/f/pore/va/20120311/index.html), en vigueur depuis le 11 mars 2012 (AF du 17 juin 2011, ACF du 20 juin 2012; [RO **2012** 3627](https://fedlex.data.admin.ch/eli/oc/2012/416); [FF **2008** 1003](https://fedlex.data.admin.ch/eli/fga/2008/235)[7891](https://fedlex.data.admin.ch/eli/fga/2008/1556),[**2011** 4473](https://fedlex.data.admin.ch/eli/fga/2011/766), [**2012** 6149](https://fedlex.data.admin.ch/eli/fga/2012/969)).
 [^art_75b-2]: <sup>*</sup> avec disposition transitoire
 
 ##### Art. 76 Eaux
@@ -849,7 +849,7 @@ La Confédération peut, dans l’intérêt du pays ou d’une grande partie de 
 
 <sup>2</sup> Les prix payés par les usagers des transports publics couvrent une part appropriée des coûts.
 
-[^art_81a-1]: Accepté en [votation populaire du 9 fév. 2014](http://www.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; [RO **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 6049](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1371](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4191](https://fedlex.data.admin.ch/eli/fga/2013/897)[5872](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 3953](https://fedlex.data.admin.ch/eli/fga/2014/970)[3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_81a-1]: Accepté en [votation populaire du 9 fév. 2014](http://www.bk.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; [RO **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 6049](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1371](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4191](https://fedlex.data.admin.ch/eli/fga/2013/897)[5872](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 3953](https://fedlex.data.admin.ch/eli/fga/2014/970)[3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
 ##### Art. 82 Circulation routière
 
@@ -865,7 +865,7 @@ La Confédération peut, dans l’intérêt du pays ou d’une grande partie de 
 
 <sup>2</sup> La Confédération assure la création d’un réseau de routes nationales et veille à ce qu’il soit utilisable. Elle construit, entretient et exploite les routes nationales. Elle en supporte les coûts. Elle peut confier ces tâches en partie ou en totalité à des organismes publics, privés ou mixtes.
 
-[^art_83-1]: Accepté en [votation populaire du 12 fév. 2017](http://www.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^art_83-1]: Accepté en [votation populaire du 12 fév. 2017](http://www.bk.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
 ##### Art. 84 Transit alpin[^art_84-1]*
 
@@ -886,13 +886,13 @@ La Confédération peut, dans l’intérêt du pays ou d’une grande partie de 
 <sup>3</sup> Les cantons reçoivent une part du produit net de cette redevance. Lors du calcul de ces parts, les conséquences particulières du prélèvement de la redevance pour les régions de montagne et les régions périphériques doivent être prises en considération.
 
 [^art_85-1]: <sup>*</sup> avec disposition transitoire
-[^art_85-2]: Accepté en [votation populaire du 9 fév. 2014](http://www.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; [RO **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 6049](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1371](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4191](https://fedlex.data.admin.ch/eli/fga/2013/897)[5872](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 3953](https://fedlex.data.admin.ch/eli/fga/2014/970)[3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_85-2]: Accepté en [votation populaire du 9 fév. 2014](http://www.bk.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; [RO **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 6049](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1371](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4191](https://fedlex.data.admin.ch/eli/fga/2013/897)[5872](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 3953](https://fedlex.data.admin.ch/eli/fga/2014/970)[3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
 ##### Art. 85*a*[^art_85a-1] Redevance pour l’utilisation des routes nationales
 
 La Confédération prélève une redevance pour l’utilisation des routes nationales par les véhicules automobiles et les remorques qui ne sont pas soumis à la redevance sur la circulation des poids lourds.
 
-[^art_85a-1]: Accepté en [votation populaire du 12 fév. 2017](http://www.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^art_85a-1]: Accepté en [votation populaire du 12 fév. 2017](http://www.bk.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
 ##### Art. 86[^art_86-1] Utilisation de redevances pour des tâches et des dépenses liées à la circulation routière[^art_86-2]*
 
@@ -923,14 +923,14 @@ La Confédération prélève une redevance pour l’utilisation des routes natio
 
 <sup>5</sup> Si le besoin est avéré dans le financement spécial et en vue de constituer une provision appropriée dans le cadre de ce financement, les revenus de l’impôt à la consommation selon l’art. 131, al. 1, let. d, sont à imputer sur le financement spécial au lieu d’être affectés au fonds.
 
-[^art_86-1]: Accepté en [votation populaire du 12 fév. 2017](http://www.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018, sauf l’al. 2 let. g et l’al. 3 let. g, en vigueur depuis le 1<sup>er</sup> janv. 2020 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^art_86-1]: Accepté en [votation populaire du 12 fév. 2017](http://www.bk.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018, sauf l’al. 2 let. g et l’al. 3 let. g, en vigueur depuis le 1<sup>er</sup> janv. 2020 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 [^art_86-2]: <sup>*</sup> avec disposition transitoire
 
 ##### Art. 87 Chemins de fer et autres moyens de transport[^art_87-1][^art_87-2]*
 
 La législation sur le transport ferroviaire, les téléphériques, la navigation, l’aviation et la navigation spatiale relève de la compétence de la Confédération.
 
-[^art_87-1]: Accepté en [votation populaire du 12 fév. 2017](http://www.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^art_87-1]: Accepté en [votation populaire du 12 fév. 2017](http://www.bk.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 [^art_87-2]: <sup>*</sup> avec disposition transitoire
 
 ##### Art. 87*a*[^art_87a-1] Infrastructure ferroviaire[^art_87a-2]*
@@ -948,7 +948,7 @@ La législation sur le transport ferroviaire, les téléphériques, la navigatio
 
 <sup>4</sup> La loi peut prévoir un financement complémentaire provenant de tiers.
 
-[^art_87a-1]: Accepté en [votation populaire du 9 fév. 2014](http://www.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; [RO **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 6049](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1371](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4191](https://fedlex.data.admin.ch/eli/fga/2013/897)[5872](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 3953](https://fedlex.data.admin.ch/eli/fga/2014/970)[3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_87a-1]: Accepté en [votation populaire du 9 fév. 2014](http://www.bk.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; [RO **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 6049](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1371](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4191](https://fedlex.data.admin.ch/eli/fga/2013/897)[5872](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 3953](https://fedlex.data.admin.ch/eli/fga/2014/970)[3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 [^art_87a-2]: <sup>*</sup> avec disposition transitoire
 
 ##### Art. 87*b*[^art_87b-1] Utilisation de redevances pour des tâches et des dépenses liées au trafic aérien
@@ -959,7 +959,7 @@ La moitié du produit net de l’impôt à la consommation sur les carburants d�
 - b. contributions aux mesures de sûreté destinées à protéger le trafic aérien contre les infractions, notamment les attentats terroristes et les détournements d’avions, pour autant que ces mesures ne relèvent pas des pouvoirs publics;
 - c. contributions aux mesures visant à promouvoir un niveau élevé de sécurité technique dans le trafic aérien.
 
-[^art_87b-1]: Accepté en [votation populaire du 12 fév. 2017](http://www.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^art_87b-1]: Accepté en [votation populaire du 12 fév. 2017](http://www.bk.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
 ##### Art. 88[^art_88-1] Chemins et sentiers pédestres et voies cyclables
 
@@ -969,7 +969,7 @@ La moitié du produit net de l’impôt à la consommation sur les carburants d�
 
 <sup>3</sup> Elle prend ces réseaux en considération dans l’accomplissement de ses tâches. Elle remplace les chemins et sentiers pédestres et les voies cyclables qu’elle doit supprimer.
 
-[^art_88-1]: Accepté en [votation populaire du 23 sept. 2018](http://www.admin.ch/ch/f/pore/va/20180923/index.html), en vigueur depuis le 23 sept. 2018 (AF du 13 mars 2018, ACF du 21 janv. 2019; [RO **2019** 525](https://fedlex.data.admin.ch/eli/oc/2019/91); [FF **2016** 1631](https://fedlex.data.admin.ch/eli/fga/2016/385), [**2017** 5547](https://fedlex.data.admin.ch/eli/fga/2017/1639), [**2018** 1849](https://fedlex.data.admin.ch/eli/fga/2018/685), [**2019** 1291](https://fedlex.data.admin.ch/eli/fga/2019/279)).
+[^art_88-1]: Accepté en [votation populaire du 23 sept. 2018](http://www.bk.admin.ch/ch/f/pore/va/20180923/index.html), en vigueur depuis le 23 sept. 2018 (AF du 13 mars 2018, ACF du 21 janv. 2019; [RO **2019** 525](https://fedlex.data.admin.ch/eli/oc/2019/91); [FF **2016** 1631](https://fedlex.data.admin.ch/eli/fga/2016/385), [**2017** 5547](https://fedlex.data.admin.ch/eli/fga/2017/1639), [**2018** 1849](https://fedlex.data.admin.ch/eli/fga/2018/685), [**2019** 1291](https://fedlex.data.admin.ch/eli/fga/2019/279)).
 
 #### Section 6 Énergie et communications
 
@@ -1041,7 +1041,7 @@ La législation sur l’énergie nucléaire relève de la compétence de la Conf
 - d. toute violation des dispositions prévues aux let. a à c sera sanctionnée d’une peine privative de liberté de trois ans au plus et d’une peine pécuniaire pouvant atteindre six rémunérations annuelles.[^art_95-2]
 
 [^art_95-1]: <sup>*</sup> avec disposition transitoire
-[^art_95-2]: Accepté en [votation populaire du 3 mars 2013](http://www.admin.ch/ch/f/pore/va/20130303/index.html), en vigueur depuis le 3 mars 2013 (ACF du 15 nov. 2012 et du 30 avr. 2013; [RO **2013** 1303](https://fedlex.data.admin.ch/eli/oc/2013/297); [FF **2006** 8319](https://fedlex.data.admin.ch/eli/fga/2006/1115), [**2008** 2325](https://fedlex.data.admin.ch/eli/fga/2008/557), [**2009** 265](https://fedlex.data.admin.ch/eli/fga/2009/37), [**2012** 8503](https://fedlex.data.admin.ch/eli/fga/2012/1688), [**2013** 2759](https://fedlex.data.admin.ch/eli/fga/2013/646)).
+[^art_95-2]: Accepté en [votation populaire du 3 mars 2013](http://www.bk.admin.ch/ch/f/pore/va/20130303/index.html), en vigueur depuis le 3 mars 2013 (ACF du 15 nov. 2012 et du 30 avr. 2013; [RO **2013** 1303](https://fedlex.data.admin.ch/eli/oc/2013/297); [FF **2006** 8319](https://fedlex.data.admin.ch/eli/fga/2006/1115), [**2008** 2325](https://fedlex.data.admin.ch/eli/fga/2008/557), [**2009** 265](https://fedlex.data.admin.ch/eli/fga/2009/37), [**2012** 8503](https://fedlex.data.admin.ch/eli/fga/2012/1688), [**2013** 2759](https://fedlex.data.admin.ch/eli/fga/2013/646)).
 
 ##### Art. 96 Politique en matière de concurrence
 
@@ -1143,7 +1143,7 @@ En vue d’assurer l’approvisionnement de la population en denrées alimentair
 - d. des relations commerciales transfrontalières qui contribuent au développement durable de l’agriculture et du secteur agroalimentaire;
 - e. une utilisation des denrées alimentaires qui préserve les ressources.
 
-[^art_104a-1]: Accepté en [votation populaire du 24 sept. 2017](http://www.admin.ch/ch/f/pore/va/20170924/index.html), en vigueur depuis le 24 sept. 2017 (AF du 14 mars 2017, ACF du 30 nov. 2017; [RO **2017** 6735](https://fedlex.data.admin.ch/eli/oc/2017/752); [FF **2014** 5919](https://fedlex.data.admin.ch/eli/fga/2014/1287), [**2015** 5273](https://fedlex.data.admin.ch/eli/fga/2015/1320), [**2017** 2321](https://fedlex.data.admin.ch/eli/fga/2017/484)[7399](https://fedlex.data.admin.ch/eli/fga/2017/2279)).
+[^art_104a-1]: Accepté en [votation populaire du 24 sept. 2017](http://www.bk.admin.ch/ch/f/pore/va/20170924/index.html), en vigueur depuis le 24 sept. 2017 (AF du 14 mars 2017, ACF du 30 nov. 2017; [RO **2017** 6735](https://fedlex.data.admin.ch/eli/oc/2017/752); [FF **2014** 5919](https://fedlex.data.admin.ch/eli/fga/2014/1287), [**2015** 5273](https://fedlex.data.admin.ch/eli/fga/2015/1320), [**2017** 2321](https://fedlex.data.admin.ch/eli/fga/2017/484)[7399](https://fedlex.data.admin.ch/eli/fga/2017/2279)).
 
 ##### Art. 105 Alcool
 
@@ -1169,7 +1169,7 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 <sup>7</sup> La Confédération et les cantons coordonnent leurs efforts dans l’accomplissement de leurs tâches. La loi institue à cet effet un organe commun composé à parts égales de membres des autorités d’exécution de la Confédération et de membres des autorités d’exécution des cantons.
 
-[^art_106-1]: Accepté en [votation populaire du 11 mars 2012](http://www.admin.ch/ch/f/pore/va/20120311/index.html), en vigueur depuis le 11 mars 2012 (AF du 29 sept. 2011, ACF du 20 juin 2012; [RO **2012** 3629](https://fedlex.data.admin.ch/eli/oc/2012/417); [FF **2009** 6357](https://fedlex.data.admin.ch/eli/fga/2009/1248), [**2010** 7255](https://fedlex.data.admin.ch/eli/fga/2010/1467), [**2012** 6149](https://fedlex.data.admin.ch/eli/fga/2012/969)).
+[^art_106-1]: Accepté en [votation populaire du 11 mars 2012](http://www.bk.admin.ch/ch/f/pore/va/20120311/index.html), en vigueur depuis le 11 mars 2012 (AF du 29 sept. 2011, ACF du 20 juin 2012; [RO **2012** 3629](https://fedlex.data.admin.ch/eli/oc/2012/417); [FF **2009** 6357](https://fedlex.data.admin.ch/eli/fga/2009/1248), [**2010** 7255](https://fedlex.data.admin.ch/eli/fga/2010/1467), [**2012** 6149](https://fedlex.data.admin.ch/eli/fga/2012/969)).
 
 ##### Art. 107 Armes et matériel de guerre
 
@@ -1243,10 +1243,10 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 <sup>6</sup> …[^art_112-4]
 
-[^art_112-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
-[^art_112-2]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
-[^art_112-3]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
-[^art_112-4]: Abrogé par la [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), avec effet au 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112-2]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112-3]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112-4]: Abrogé par la [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), avec effet au 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 112*a*[^art_112a-1] Prestations complémentaires
 
@@ -1254,7 +1254,7 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 <sup>2</sup> La loi fixe le montant des prestations complémentaires et définit les tâches et les compétences de la Confédération et des cantons.
 
-[^art_112a-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112a-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 112*b*[^art_112b-1] Encouragement de l’intégration des invalides[^art_112b-2]*
 
@@ -1264,7 +1264,7 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 <sup>3</sup> La loi fixe les objectifs, les principes et les critères d’intégration des invalides.
 
-[^art_112b-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112b-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 [^art_112b-2]: <sup>*</sup> avec disposition transitoire
 
 ##### Art. 112*c*[^art_112c-1] Aide aux personnes âgées et aux personnes handicapées[^art_112c-2]*
@@ -1273,7 +1273,7 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 <sup>2</sup> La Confédération soutient les efforts déployés à l’échelle nationale en faveur des personnes âgées et des personnes handicapées. Elle peut utiliser à cette fin les ressources financières de l’assurance-vieillesse, survivants et invalidité.
 
-[^art_112c-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112c-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 [^art_112c-2]: <sup>*</sup> avec disposition transitoire
 
 ##### Art. 113 Prévoyance professionnelle[^art_113-1]*
@@ -1339,7 +1339,7 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 - a. sur la formation de base et la formation spécialisée dans le domaine des professions des soins médicaux de base et sur les conditions d’exercice de ces professions;
 - b. sur la rémunération appropriée des prestations de la médecine de famille.
 
-[^art_117a-1]: Accepté en [votation populaire du 18 mai 2014](http://www.admin.ch/ch/f/pore/va/20140518/index.html), en vigueur depuis le 18 mai 2014 (AF du 19 sept. 2013, ACF du 18 août 2014; [RO **2014** 2769](https://fedlex.data.admin.ch/eli/oc/2014/476); [FF **2010** 2679](https://fedlex.data.admin.ch/eli/fga/2010/515), [**2011** 6953](https://fedlex.data.admin.ch/eli/fga/2011/1253), [**2013** 6571](https://fedlex.data.admin.ch/eli/fga/2013/1412), [**2014** 6121](https://fedlex.data.admin.ch/eli/fga/2014/1415)).
+[^art_117a-1]: Accepté en [votation populaire du 18 mai 2014](http://www.bk.admin.ch/ch/f/pore/va/20140518/index.html), en vigueur depuis le 18 mai 2014 (AF du 19 sept. 2013, ACF du 18 août 2014; [RO **2014** 2769](https://fedlex.data.admin.ch/eli/oc/2014/476); [FF **2010** 2679](https://fedlex.data.admin.ch/eli/fga/2010/515), [**2011** 6953](https://fedlex.data.admin.ch/eli/fga/2011/1253), [**2013** 6571](https://fedlex.data.admin.ch/eli/fga/2013/1412), [**2014** 6121](https://fedlex.data.admin.ch/eli/fga/2014/1415)).
 
 ##### Art. 117*b*[^art_117b-1] Soins infirmiers[^art_117b-2]*
 
@@ -1347,7 +1347,7 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 
 <sup>2</sup> Ils garantissent qu’il y ait un nombre suffisant d’infirmiers diplômés pour couvrir les besoins croissants et que l’affectation des personnes exerçant dans le domaine des soins infirmiers corresponde à leur formation et à leurs compétences.
 
-[^art_117b-1]: Accepté en [votation populaire du 28 nov. 2021](http://www.admin.ch/ch/f/pore/va/20211128/index.html), en vigueur depuis le 28 nov. 2021 (AF du 18 juin 2021, ACF du 11 avr. 2022; [RO **2022** 240](https://fedlex.data.admin.ch/eli/oc/2022/240); [FF **2017** 7314](https://fedlex.data.admin.ch/eli/fga/2017/2238), [**2018** 7633](https://fedlex.data.admin.ch/eli/fga/2018/2676), [**2021** 1488](https://fedlex.data.admin.ch/eli/fga/2021/1488), [**2022** 894](https://fedlex.data.admin.ch/eli/fga/2022/894)).
+[^art_117b-1]: Accepté en [votation populaire du 28 nov. 2021](http://www.bk.admin.ch/ch/f/pore/va/20211128/index.html), en vigueur depuis le 28 nov. 2021 (AF du 18 juin 2021, ACF du 11 avr. 2022; [RO **2022** 240](https://fedlex.data.admin.ch/eli/oc/2022/240); [FF **2017** 7314](https://fedlex.data.admin.ch/eli/fga/2017/2238), [**2018** 7633](https://fedlex.data.admin.ch/eli/fga/2018/2676), [**2021** 1488](https://fedlex.data.admin.ch/eli/fga/2021/1488), [**2022** 894](https://fedlex.data.admin.ch/eli/fga/2022/894)).
 [^art_117b-2]: <sup>*</sup> avec disposition transitoire
 
 ##### Art. 118 Protection de la santé
@@ -1360,14 +1360,14 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 - b.[^art_118-1] la lutte contre les maladies transmissibles, les maladies très répandues et les maladies particulièrement dangereuses de l’être humain et des animaux; elle interdit notamment, pour les produits du tabac, toute forme de publicité qui atteint les enfants et les jeunes;[^art_118-2]*
 - c. la protection contre les rayons ionisants.
 
-[^art_118-1]: Acceptée en [votation populaire du 13 fév. 2022](http://www.admin.ch/ch/f/pore/va/20220213/index.html), en vigueur depuis le 13 fév. 2022 (AF du 1<sup>er</sup> oct. 2021, ACF du 11 avr. 2022; [RO **2022** 241](https://fedlex.data.admin.ch/eli/oc/2022/241); [FF **2019** 6529](https://fedlex.data.admin.ch/eli/fga/2019/2386); [**2020** 6837](https://fedlex.data.admin.ch/eli/fga/2020/1895); [**2021** 2315](https://fedlex.data.admin.ch/eli/fga/2021/2315); [**2022** 895](https://fedlex.data.admin.ch/eli/fga/2022/895)).
+[^art_118-1]: Acceptée en [votation populaire du 13 fév. 2022](http://www.bk.admin.ch/ch/f/pore/va/20220213/index.html), en vigueur depuis le 13 fév. 2022 (AF du 1<sup>er</sup> oct. 2021, ACF du 11 avr. 2022; [RO **2022** 241](https://fedlex.data.admin.ch/eli/oc/2022/241); [FF **2019** 6529](https://fedlex.data.admin.ch/eli/fga/2019/2386); [**2020** 6837](https://fedlex.data.admin.ch/eli/fga/2020/1895); [**2021** 2315](https://fedlex.data.admin.ch/eli/fga/2021/2315); [**2022** 895](https://fedlex.data.admin.ch/eli/fga/2022/895)).
 [^art_118-2]: <sup>*</sup> avec disposition transitoire
 
 ##### Art. 118*a*[^art_118a-1] Médecines complémentaires
 
 La Confédération et les cantons pourvoient, dans les limites de leurs compétences respectives, à la prise en compte des médecines complémentaires.
 
-[^art_118a-1]: Accepté en [votation populaire du 17 mai 2009](http://www.admin.ch/ch/f/pore/va/20090517/index.html), en vigueur depuis le 17 mai 2009 (AF du 3 oct. 2008, ACF du 21 oct. 2009; [RO **2009** 5325](https://fedlex.data.admin.ch/eli/oc/2009/633); [FF **2005** 5631](https://fedlex.data.admin.ch/eli/fga/2005/966), [**2006** 7191](https://fedlex.data.admin.ch/eli/fga/2006/947), [**2008** 7469](https://fedlex.data.admin.ch/eli/fga/2008/1400), [**2009** 6833](https://fedlex.data.admin.ch/eli/fga/2009/1326)).
+[^art_118a-1]: Accepté en [votation populaire du 17 mai 2009](http://www.bk.admin.ch/ch/f/pore/va/20090517/index.html), en vigueur depuis le 17 mai 2009 (AF du 3 oct. 2008, ACF du 21 oct. 2009; [RO **2009** 5325](https://fedlex.data.admin.ch/eli/oc/2009/633); [FF **2005** 5631](https://fedlex.data.admin.ch/eli/fga/2005/966), [**2006** 7191](https://fedlex.data.admin.ch/eli/fga/2006/947), [**2008** 7469](https://fedlex.data.admin.ch/eli/fga/2008/1400), [**2009** 6833](https://fedlex.data.admin.ch/eli/fga/2009/1326)).
 
 ##### Art. 118*b*[^art_118b-1] Recherche sur l’être humain
 
@@ -1380,7 +1380,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 - c. un projet de recherche ne peut être réalisé sur des personnes incapables de discernement que si des résultats équivalents ne peuvent être obtenus chez des personnes capables de discernement; lorsque le projet de recherche ne permet pas d’escompter un bénéfice direct pour les personnes incapables de discernement, les risques et les contraintes doivent être minimaux;
 - d. une expertise indépendante du projet de recherche doit avoir établi que la protection des personnes participant à ce projet est garantie.
 
-[^art_118b-1]: Accepté en [votation populaire du 7 mars 2010](http://www.admin.ch/ch/f/pore/va/20100307/index.html), en vigueur depuis le 7 mars 2010 (AF du 25 sept. 2009, ACF du 15 avr. 2010; [RO **2010** 1569](https://fedlex.data.admin.ch/eli/oc/2010/224); [FF **2007** 6345](https://fedlex.data.admin.ch/eli/fga/2007/1025), [**2009** 6005](https://fedlex.data.admin.ch/eli/fga/2009/1171), [**2010** 2397](https://fedlex.data.admin.ch/eli/fga/2010/455)).
+[^art_118b-1]: Accepté en [votation populaire du 7 mars 2010](http://www.bk.admin.ch/ch/f/pore/va/20100307/index.html), en vigueur depuis le 7 mars 2010 (AF du 25 sept. 2009, ACF du 15 avr. 2010; [RO **2010** 1569](https://fedlex.data.admin.ch/eli/oc/2010/224); [FF **2007** 6345](https://fedlex.data.admin.ch/eli/fga/2007/1025), [**2009** 6005](https://fedlex.data.admin.ch/eli/fga/2009/1171), [**2010** 2397](https://fedlex.data.admin.ch/eli/fga/2010/455)).
 
 ##### Art. 119 Procréation médicalement assistée et génie génétique dans le domaine humain
 
@@ -1396,7 +1396,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 - f. le patrimoine génétique d’une personne ne peut être analysé, enregistré et communiqué qu’avec le consentement de celle-ci ou en vertu d’une loi;
 - g. toute personne a accès aux données relatives à son ascendance.
 
-[^art_119-1]: Accepté en [votation populaire du 14 juin 2015](http://www.admin.ch/ch/f/pore/va/20150614/index.html), en vigueur depuis le 14 juin 2015 (AF du 12 déc. 2014, ACF du 21 août 2015; [RO **2015** 2887](https://fedlex.data.admin.ch/eli/oc/2015/541); [FF **2013** 5253](https://fedlex.data.admin.ch/eli/fga/2013/1075), [**2014** 9451](https://fedlex.data.admin.ch/eli/fga/2014/2098), [**2015** 5777](https://fedlex.data.admin.ch/eli/fga/2015/1509)).
+[^art_119-1]: Accepté en [votation populaire du 14 juin 2015](http://www.bk.admin.ch/ch/f/pore/va/20150614/index.html), en vigueur depuis le 14 juin 2015 (AF du 12 déc. 2014, ACF du 21 août 2015; [RO **2015** 2887](https://fedlex.data.admin.ch/eli/oc/2015/541); [FF **2013** 5253](https://fedlex.data.admin.ch/eli/fga/2013/1075), [**2014** 9451](https://fedlex.data.admin.ch/eli/fga/2014/2098), [**2015** 5777](https://fedlex.data.admin.ch/eli/fga/2015/1509)).
 
 ##### Art. 119*a*[^art_119a-1] Médecine de la transplantation
 
@@ -1406,7 +1406,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 <sup>3</sup> Le don d’organes, de tissus et de cellules humains est gratuit. Le commerce d’organes humains est interdit.
 
-[^art_119a-1]: Accepté en [votation populaire du 7 fév. 1999](http://www.admin.ch/ch/f/pore/va/19990207/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2000 (AF du 26 juin 1998, ACF du 23 mars 1999; [RO **1999** 1341](https://fedlex.data.admin.ch/eli/oc/1999/186); [FF **1997** III 613](https://fedlex.data.admin.ch/eli/fga/1997/3_653_613_557), **1998** 3059, **1999** 2675 [7967](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
+[^art_119a-1]: Accepté en [votation populaire du 7 fév. 1999](http://www.bk.admin.ch/ch/f/pore/va/19990207/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2000 (AF du 26 juin 1998, ACF du 23 mars 1999; [RO **1999** 1341](https://fedlex.data.admin.ch/eli/oc/1999/186); [FF **1997** III 613](https://fedlex.data.admin.ch/eli/fga/1997/3_653_613_557), **1998** 3059, **1999** 2675 [7967](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
 
 ##### Art. 120 Génie génétique dans le domaine non humain[^art_120-1]*
 
@@ -1436,11 +1436,11 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 <sup>6</sup> Les étrangers qui contreviennent à l’interdiction d’entrer sur le territoire ou qui y entrent illégalement de quelque manière que ce soit sont punissables. Le législateur édicte les dispositions correspondantes.[^art_121-6]
 
 [^art_121-1]: <sup>*</sup> avec disposition transitoire
-[^art_121-2]: Accepté en [votation populaire du 9 fév. 2014](http://www.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 9 fév. 2014 (AF du 27 sept. 2013, ACF du 13 mai 2014; RO**2014**1391;[FF **2011** 5845](https://fedlex.data.admin.ch/eli/fga/2011/924)**,** [**2012** 3611](https://fedlex.data.admin.ch/eli/fga/2012/506), [**2013** 279](https://fedlex.data.admin.ch/eli/fga/2013/50)[6575](https://fedlex.data.admin.ch/eli/fga/2013/1414),[**2014** 3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
-[^art_121-3]: Accepté en [votation populaire du 28 nov. 2010](http://www.admin.ch/ch/f/pore/va/20101128/index.html), en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; [RO **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1745](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4571](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 3853](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2593](https://fedlex.data.admin.ch/eli/fga/2011/395)).
-[^art_121-4]: Accepté en [votation populaire du 28 nov. 2010](http://www.admin.ch/ch/f/pore/va/20101128/index.html), en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; [RO **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1745](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4571](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 3853](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2593](https://fedlex.data.admin.ch/eli/fga/2011/395)).
-[^art_121-5]: Accepté en [votation populaire du 28 nov. 2010](http://www.admin.ch/ch/f/pore/va/20101128/index.html), en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; [RO **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1745](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4571](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 3853](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2593](https://fedlex.data.admin.ch/eli/fga/2011/395)).
-[^art_121-6]: Accepté en [votation populaire du 28 nov. 2010](http://www.admin.ch/ch/f/pore/va/20101128/index.html), en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; [RO **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1745](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4571](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 3853](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2593](https://fedlex.data.admin.ch/eli/fga/2011/395)).
+[^art_121-2]: Accepté en [votation populaire du 9 fév. 2014](http://www.bk.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 9 fév. 2014 (AF du 27 sept. 2013, ACF du 13 mai 2014; RO**2014**1391;[FF **2011** 5845](https://fedlex.data.admin.ch/eli/fga/2011/924)**,** [**2012** 3611](https://fedlex.data.admin.ch/eli/fga/2012/506), [**2013** 279](https://fedlex.data.admin.ch/eli/fga/2013/50)[6575](https://fedlex.data.admin.ch/eli/fga/2013/1414),[**2014** 3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_121-3]: Accepté en [votation populaire du 28 nov. 2010](http://www.bk.admin.ch/ch/f/pore/va/20101128/index.html), en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; [RO **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1745](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4571](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 3853](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2593](https://fedlex.data.admin.ch/eli/fga/2011/395)).
+[^art_121-4]: Accepté en [votation populaire du 28 nov. 2010](http://www.bk.admin.ch/ch/f/pore/va/20101128/index.html), en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; [RO **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1745](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4571](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 3853](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2593](https://fedlex.data.admin.ch/eli/fga/2011/395)).
+[^art_121-5]: Accepté en [votation populaire du 28 nov. 2010](http://www.bk.admin.ch/ch/f/pore/va/20101128/index.html), en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; [RO **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1745](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4571](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 3853](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2593](https://fedlex.data.admin.ch/eli/fga/2011/395)).
+[^art_121-6]: Accepté en [votation populaire du 28 nov. 2010](http://www.bk.admin.ch/ch/f/pore/va/20101128/index.html), en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; [RO **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1745](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4571](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 3853](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2593](https://fedlex.data.admin.ch/eli/fga/2011/395)).
 
 ##### Art. 121*a*[^art_121a-1] Gestion de l’immigration[^art_121a-2]*
 
@@ -1454,7 +1454,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 <sup>5</sup> La loi règle les modalités.
 
-[^art_121a-1]: Accepté en [votation populaire du 9 fév. 2014](http://www.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 9 fév. 2014 (AF du 27 sept. 2013, ACF du 13 mai 2014; RO**2014**1391;[FF **2011** 5845](https://fedlex.data.admin.ch/eli/fga/2011/924)**,** [**2012** 3611](https://fedlex.data.admin.ch/eli/fga/2012/506), [**2013** 279](https://fedlex.data.admin.ch/eli/fga/2013/50)[6575](https://fedlex.data.admin.ch/eli/fga/2013/1414),[**2014** 3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_121a-1]: Accepté en [votation populaire du 9 fév. 2014](http://www.bk.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 9 fév. 2014 (AF du 27 sept. 2013, ACF du 13 mai 2014; RO**2014**1391;[FF **2011** 5845](https://fedlex.data.admin.ch/eli/fga/2011/924)**,** [**2012** 3611](https://fedlex.data.admin.ch/eli/fga/2012/506), [**2013** 279](https://fedlex.data.admin.ch/eli/fga/2013/50)[6575](https://fedlex.data.admin.ch/eli/fga/2013/1414),[**2014** 3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 [^art_121a-2]: <sup>*</sup> avec disposition transitoire
 
 #### Section 10 Droit civil, droit pénal, métrologie
@@ -1465,7 +1465,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 <sup>2</sup> L’organisation judiciaire et l’administration de la justice en matière de droit civil sont du ressort des cantons, sauf disposition contraire de la loi.
 
-[^art_122-1]: Accepté en [votation populaire du 12 mars 2000](http://www.admin.ch/ch/f/pore/va/20000312/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005; [RO **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7831](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2814](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_122-1]: Accepté en [votation populaire du 12 mars 2000](http://www.bk.admin.ch/ch/f/pore/va/20000312/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005; [RO **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7831](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2814](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ##### Art. 123[^art_123-1] Droit pénal
 
@@ -1479,8 +1479,8 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 - b. pour l’amélioration de l’exécution des peines et des mesures;
 - c. pour le soutien des institutions où sont exécutées les mesures éducatives destinées aux enfants, aux adolescents ou aux jeunes adultes.[^art_123-2]
 
-[^art_123-1]: Accepté en [votation populaire du 12 mars 2000](http://www.admin.ch/ch/f/pore/va/20000312/index.html)et en vigueur depuis le 1<sup>er</sup> avr. 2003 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002; [RO **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7831](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2814](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
-[^art_123-2]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_123-1]: Accepté en [votation populaire du 12 mars 2000](http://www.bk.admin.ch/ch/f/pore/va/20000312/index.html)et en vigueur depuis le 1<sup>er</sup> avr. 2003 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002; [RO **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7831](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2814](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_123-2]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 123*a*[^art_123a-1]
 
@@ -1490,19 +1490,19 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 <sup>3</sup> Toute expertise concernant le délinquant est établie par au moins deux experts indépendants qui prennent en considération tous les éléments pertinents.
 
-[^art_123a-1]: Accepté en [votation populaire du 8 fév. 2004](http://www.admin.ch/ch/f/pore/va/20040208/index.html), en vigueur depuis le 8 fév. 2004 (AF du 20 juin 2003, ACF du 21 avr. 2004; [RO **2004** 2341](https://fedlex.data.admin.ch/eli/oc/2004/272); [FF **2000** 3124](https://fedlex.data.admin.ch/eli/fga/2000/693), [**2001** 3265](https://fedlex.data.admin.ch/eli/fga/2001/638), [**2003** 3979](https://fedlex.data.admin.ch/eli/fga/2003/678), [**2004** 2045](https://fedlex.data.admin.ch/eli/fga/2004/404)).
+[^art_123a-1]: Accepté en [votation populaire du 8 fév. 2004](http://www.bk.admin.ch/ch/f/pore/va/20040208/index.html), en vigueur depuis le 8 fév. 2004 (AF du 20 juin 2003, ACF du 21 avr. 2004; [RO **2004** 2341](https://fedlex.data.admin.ch/eli/oc/2004/272); [FF **2000** 3124](https://fedlex.data.admin.ch/eli/fga/2000/693), [**2001** 3265](https://fedlex.data.admin.ch/eli/fga/2001/638), [**2003** 3979](https://fedlex.data.admin.ch/eli/fga/2003/678), [**2004** 2045](https://fedlex.data.admin.ch/eli/fga/2004/404)).
 
 ##### Art. 123*b*[^art_123b-1] Imprescriptibilité de l’action pénale et de la peine pour les auteurs d’actes d’ordre sexuel ou pornographique sur des enfants impubères
 
 L’action pénale et la peine pour un acte punissable d’ordre sexuel ou pornographique sur un enfant impubère sont imprescriptibles.
 
-[^art_123b-1]: Accepté en [votation populaire du 30 nov. 2008](http://www.admin.ch/ch/f/pore/va/20081130/index.html), en vigueur depuis le 30 nov. 2008 (AF du 13 juin 2008, ACF du 23 janv. 2009; [RO **2009** 471](https://fedlex.data.admin.ch/eli/oc/2009/82); [FF **2006** 3529](https://fedlex.data.admin.ch/eli/fga/2006/386), [**2007** 5099](https://fedlex.data.admin.ch/eli/fga/2007/758), [**2008** 4749](https://fedlex.data.admin.ch/eli/fga/2008/935), [**2009** 499](https://fedlex.data.admin.ch/eli/fga/2009/121)).
+[^art_123b-1]: Accepté en [votation populaire du 30 nov. 2008](http://www.bk.admin.ch/ch/f/pore/va/20081130/index.html), en vigueur depuis le 30 nov. 2008 (AF du 13 juin 2008, ACF du 23 janv. 2009; [RO **2009** 471](https://fedlex.data.admin.ch/eli/oc/2009/82); [FF **2006** 3529](https://fedlex.data.admin.ch/eli/fga/2006/386), [**2007** 5099](https://fedlex.data.admin.ch/eli/fga/2007/758), [**2008** 4749](https://fedlex.data.admin.ch/eli/fga/2008/935), [**2009** 499](https://fedlex.data.admin.ch/eli/fga/2009/121)).
 
 ##### Art. 123*c*[^art_123c-1] Mesure consécutive aux infractions sexuelles sur des enfants, des personnes incapables de résistance ou de discernement
 
 Quiconque est condamné pour avoir porté atteinte à l’intégrité sexuelle d’un enfant ou d’une personne dépendante est définitivement privé du droit d’exercer une activité professionnelle ou bénévole en contact avec des mineurs ou des personnes dépendantes.
 
-[^art_123c-1]: Accepté en [votation populaire du 18 mai 2014](http://www.admin.ch/ch/f/pore/va/20140518/index.html), en vigueur depuis le 18 mai 2014 (ACF du 20 fév. 2014; [RO **2014** 2771](https://fedlex.data.admin.ch/eli/oc/2014/477); [FF **2009** 6359](https://fedlex.data.admin.ch/eli/fga/2009/1249), [**2011** 4125](https://fedlex.data.admin.ch/eli/fga/2011/670), [**2012** 8151](https://fedlex.data.admin.ch/eli/fga/2012/1575), [**2014** 6121](https://fedlex.data.admin.ch/eli/fga/2014/1415)[1699](https://fedlex.data.admin.ch/eli/fga/2014/304)).
+[^art_123c-1]: Accepté en [votation populaire du 18 mai 2014](http://www.bk.admin.ch/ch/f/pore/va/20140518/index.html), en vigueur depuis le 18 mai 2014 (ACF du 20 fév. 2014; [RO **2014** 2771](https://fedlex.data.admin.ch/eli/oc/2014/477); [FF **2009** 6359](https://fedlex.data.admin.ch/eli/fga/2009/1249), [**2011** 4125](https://fedlex.data.admin.ch/eli/fga/2011/670), [**2012** 8151](https://fedlex.data.admin.ch/eli/fga/2012/1575), [**2014** 6121](https://fedlex.data.admin.ch/eli/fga/2014/1415)[1699](https://fedlex.data.admin.ch/eli/fga/2014/304)).
 
 ##### Art. 124 Aide aux victimes
 
@@ -1526,7 +1526,7 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>5</sup> La loi règle les modalités.
 
-[^art_126-1]: Accepté en [votation populaire du 2 déc. 2001](http://www.admin.ch/ch/f/pore/va/20011202/index.html), en vigueur depuis le 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002; [RO **2002** 241](https://fedlex.data.admin.ch/eli/oc/2002/51); [FF **2000** 4295](https://fedlex.data.admin.ch/eli/fga/2000/962), [**2001** 2255](https://fedlex.data.admin.ch/eli/fga/2001/510)[2741](https://fedlex.data.admin.ch/eli/fga/2001/554), [**2002** 1156](https://fedlex.data.admin.ch/eli/fga/2002/150)).
+[^art_126-1]: Accepté en [votation populaire du 2 déc. 2001](http://www.bk.admin.ch/ch/f/pore/va/20011202/index.html), en vigueur depuis le 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002; [RO **2002** 241](https://fedlex.data.admin.ch/eli/oc/2002/51); [FF **2000** 4295](https://fedlex.data.admin.ch/eli/fga/2000/962), [**2001** 2255](https://fedlex.data.admin.ch/eli/fga/2001/510)[2741](https://fedlex.data.admin.ch/eli/fga/2001/554), [**2002** 1156](https://fedlex.data.admin.ch/eli/fga/2002/150)).
 
 #### Art. 127 Principes régissant l’imposition
 
@@ -1534,7 +1534,11 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>2</sup> Dans la mesure où la nature de l’impôt le permet, les principes de l’universalité, de l’égalité de traitement et de la capacité économique doivent, en particulier, être respectés.
 
+<sup>2bis</sup> Lors de la perception de l’impôt immobilier sur les résidences secondaires essentiellement à usage personnel, les cantons peuvent déroger aux principes visés à l’al. 2 dans les limites prévues par la législation fédérale et pour autant que la valeur locative des résidences secondaires à usage personnel ne soit pas imposée par la Confédération et les cantons.[^art_127-1]
+
 <sup>3</sup> La double imposition par les cantons est interdite. La Confédération prend les mesures nécessaires.
+
+[^art_127-1]: Accepté en [votation populaire du 28 sept. 2025](http://www.bk.admin.ch/ch/f/pore/va/20250928/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2029 (AF du 20 déc. 2024, ACF du 30 avr. 2026, ACF du 1<sup>er</sup> avr. 2026; [RO **2026** 212](https://fedlex.data.admin.ch/eli/oc/2026/212); [FF **2024** 1773](https://fedlex.data.admin.ch/eli/fga/2024/1773), [2101](https://fedlex.data.admin.ch/eli/fga/2024/2101); [**2025** 17](https://fedlex.data.admin.ch/eli/fga/2025/17); [**2026** 1165](https://fedlex.data.admin.ch/eli/fga/2026/1165)).
 
 #### Art. 128 Impôts directs[^art_128-1]*
 
@@ -1551,9 +1555,9 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 <sup>4</sup> Les cantons effectuent la taxation et la perception. Au moins 17 % du produit brut de l’impôt leur sont attribués. Cette part peut être réduite jusqu’à 15 % pour autant que les effets de la péréquation financière l’exigent.[^art_128-4]
 
 [^art_128-1]: <sup>*</sup> avec disposition transitoire
-[^art_128-2]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; [RO **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1388](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1245](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
-[^art_128-3]: Abrogé en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), avec effet au 1<sup>er</sup> janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; [RO **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1388](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1245](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
-[^art_128-4]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_128-2]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; [RO **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1388](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1245](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_128-3]: Abrogé en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), avec effet au 1<sup>er</sup> janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; [RO **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1388](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1245](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_128-4]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 #### Art. 129 Harmonisation fiscale
 
@@ -1576,7 +1580,7 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 - c. aux dispositions sur l’exécution énoncées à l’art. 128, al. 4, 1<sup>re</sup> phrase;
 - d. aux exceptions à l’harmonisation fiscale prévues à l’art. 129, al. 2, 2<sup>e</sup> phrase.
 
-[^art_129a-1]: Accepté en [votation populaire du 18 juin 2023](http://www.admin.ch/ch/f/pore/va/20230618/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2024 (AF du 16 déc. 2022, ACF du 12 avr. 2023, ACF du 28 août 2023; [RO **2023** 482](https://fedlex.data.admin.ch/eli/oc/2023/482); [FF **2022** 1700](https://fedlex.data.admin.ch/eli/fga/2022/1700); [**2023** 970](https://fedlex.data.admin.ch/eli/fga/2023/970), [2015](https://fedlex.data.admin.ch/eli/fga/2023/2015)).
+[^art_129a-1]: Accepté en [votation populaire du 18 juin 2023](http://www.bk.admin.ch/ch/f/pore/va/20230618/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2024 (AF du 16 déc. 2022, ACF du 12 avr. 2023, ACF du 28 août 2023; [RO **2023** 482](https://fedlex.data.admin.ch/eli/oc/2023/482); [FF **2022** 1700](https://fedlex.data.admin.ch/eli/fga/2022/1700); [**2023** 970](https://fedlex.data.admin.ch/eli/fga/2023/970), [2015](https://fedlex.data.admin.ch/eli/fga/2023/2015)).
 
 #### Art. 130[^art_130-1] Taxe sur la valeur ajoutée[^art_130-2]*
 
@@ -1594,13 +1598,13 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>4</sup> 5 % du produit non affecté de la taxe sont employés à la réduction des primes de l’assurance-maladie en faveur des classes de revenus inférieures, à moins que la loi n’attribue ce montant à une autre utilisation en faveur de ces classes.
 
-[^art_130-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; [RO **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1388](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1245](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_130-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; [RO **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1388](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1245](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 [^art_130-2]: <sup>*</sup> avec disposition transitoire
 [^art_130-3]: Depuis le 1<sup>er</sup> janv. 2024, l’impôt grevant les prestations du secteur de l’hébergement est fixé à 3,8 % (art. 25 al. 4 de la LF du 12 juin 2009 sur la TVA; [RS **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)).
 [^art_130-4]: Depuis le 1<sup>er</sup> janv. 2024, le taux normal de la taxe sur la valeur ajoutée est fixé à 8,1 % et le taux réduit à 2,6 % (art. 25 al. 1 et 2 de la LF du 12 juin 2009 sur la TVA; [RS **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)).
-[^art_130-5]: Accepté en [votation populaire du 9 fév. 2014](http://www.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; [RO **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 6049](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1371](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4191](https://fedlex.data.admin.ch/eli/fga/2013/897)[5872](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 3953](https://fedlex.data.admin.ch/eli/fga/2014/970)[3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
-[^art_130-6]: Accepté en [votation populaire du 25 sept. 2022](http://www.admin.ch/ch/f/pore/va/20220925/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2024 (AF du 17 déc. 2021, ACF du 9 déc. 2022, ACF du 20 fév. 2023; [RO **2023** 91](https://fedlex.data.admin.ch/eli/oc/2023/91); [FF **2019** 5979](https://fedlex.data.admin.ch/eli/fga/2019/2267); [**2021** 2991](https://fedlex.data.admin.ch/eli/fga/2021/2991); [**2023** 486](https://fedlex.data.admin.ch/eli/fga/2023/486)).
-[^art_130-7]: Accepté en [votation populaire du 25 sept. 2022](http://www.admin.ch/ch/f/pore/va/20220925/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2024 (AF du 17 déc. 2021, ACF du 9 déc. 2022, ACF du 20 fév. 2023; [RO **2023** 91](https://fedlex.data.admin.ch/eli/oc/2023/91); [FF **2019** 5979](https://fedlex.data.admin.ch/eli/fga/2019/2267); [**2021** 2991](https://fedlex.data.admin.ch/eli/fga/2021/2991); [**2023** 486](https://fedlex.data.admin.ch/eli/fga/2023/486)).
+[^art_130-5]: Accepté en [votation populaire du 9 fév. 2014](http://www.bk.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; [RO **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 6049](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1371](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4191](https://fedlex.data.admin.ch/eli/fga/2013/897)[5872](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 3953](https://fedlex.data.admin.ch/eli/fga/2014/970)[3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_130-6]: Accepté en [votation populaire du 25 sept. 2022](http://www.bk.admin.ch/ch/f/pore/va/20220925/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2024 (AF du 17 déc. 2021, ACF du 9 déc. 2022, ACF du 20 fév. 2023; [RO **2023** 91](https://fedlex.data.admin.ch/eli/oc/2023/91); [FF **2019** 5979](https://fedlex.data.admin.ch/eli/fga/2019/2267); [**2021** 2991](https://fedlex.data.admin.ch/eli/fga/2021/2991); [**2023** 486](https://fedlex.data.admin.ch/eli/fga/2023/486)).
+[^art_130-7]: Accepté en [votation populaire du 25 sept. 2022](http://www.bk.admin.ch/ch/f/pore/va/20220925/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2024 (AF du 17 déc. 2021, ACF du 9 déc. 2022, ACF du 20 fév. 2023; [RO **2023** 91](https://fedlex.data.admin.ch/eli/oc/2023/91); [FF **2019** 5979](https://fedlex.data.admin.ch/eli/fga/2019/2267); [**2021** 2991](https://fedlex.data.admin.ch/eli/fga/2021/2991); [**2023** 486](https://fedlex.data.admin.ch/eli/fga/2023/486)).
 
 #### Art. 131 Impôts à la consommation spéciaux[^art_131-1]*
 
@@ -1622,8 +1626,8 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 <sup>3</sup> Un dixième du produit net de l’impôt sur les boissons distillées est versé aux cantons. Ils utilisent ces fonds pour combattre les causes et les effets de l’abus de substances engendrant la dépendance.
 
 [^art_131-1]: <sup>*</sup> avec disposition transitoire
-[^art_131-2]: Accepté en [votation populaire du 12 fév. 2017](http://www.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
-[^art_131-3]: Accepté en [votation populaire du 12 fév. 2017](http://www.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^art_131-2]: Accepté en [votation populaire du 12 fév. 2017](http://www.bk.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^art_131-3]: Accepté en [votation populaire du 12 fév. 2017](http://www.bk.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
 #### Art. 132 Droit de timbre et impôt anticipé
 
@@ -1631,7 +1635,7 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>2</sup> La Confédération peut percevoir un impôt anticipé sur les revenus des capitaux mobiliers, sur les gains de loterie et sur les prestations d’assurance. Dix pour cent du produit de l’impôt anticipé est attribué aux cantons.[^art_132-1]
 
-[^art_132-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_132-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 #### Art. 133 Droits de douane
 
@@ -1655,7 +1659,7 @@ Les objets que la législation fédérale soumet à la taxe sur la valeur ajout�
 
 <sup>3</sup> La péréquation des ressources est financée par les cantons à fort potentiel de ressources et par la Confédération. Les prestations des cantons à fort potentiel de ressources équivalent au minimum à deux tiers et au maximum à 80 % de la part de la Confédération.
 
-[^art_135-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_135-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ## Titre 4 Peuple et cantons
 
@@ -1679,7 +1683,7 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 <sup>2</sup> Cette proposition est soumise au vote du peuple.
 
-[^art_138-1]: Accepté en [votation populaire du 9 fév. 2003](http://www.admin.ch/ch/f/pore/va/20030209/index.html), en vigueur depuis le 1<sup>er</sup> août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)[3518](https://fedlex.data.admin.ch/eli/fga/2003/586)[3525](https://fedlex.data.admin.ch/eli/fga/2003/588)).
+[^art_138-1]: Accepté en [votation populaire du 9 fév. 2003](http://www.bk.admin.ch/ch/f/pore/va/20030209/index.html), en vigueur depuis le 1<sup>er</sup> août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)[3518](https://fedlex.data.admin.ch/eli/fga/2003/586)[3525](https://fedlex.data.admin.ch/eli/fga/2003/588)).
 
 #### Art. 139[^art_139-1] Initiative populaire tendant à la révision partielle de la Constitution
 
@@ -1693,11 +1697,11 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 <sup>5</sup> Toute initiative revêtant la forme d’un projet rédigé est soumise au vote du peuple et des cantons. L’Assemblée fédérale en recommande l’acceptation ou le rejet. Elle peut lui opposer un contre-projet.
 
-[^art_139-1]: Accepté en [votation populaire du 27 sept. 2009](http://www.admin.ch/ch/f/pore/va/20090927/index.html), en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+[^art_139-1]: Accepté en [votation populaire du 27 sept. 2009](http://www.bk.admin.ch/ch/f/pore/va/20090927/index.html), en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 
 #### Art. 139*a*[^art_139a-1]
 
-[^art_139a-1]: Accepté en [votation populaire du 9 fév. 2003](http://www.admin.ch/ch/f/pore/va/20030209/index.html)(AF du 4 oct. 2002, ACF du 25 mars 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)). Abrogé en [votation populaire du 27 sept. 2009](http://www.admin.ch/ch/f/pore/va/20090927/index.html), avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Cet art., dans la teneur de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
+[^art_139a-1]: Accepté en [votation populaire du 9 fév. 2003](http://www.bk.admin.ch/ch/f/pore/va/20030209/index.html)(AF du 4 oct. 2002, ACF du 25 mars 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)). Abrogé en [votation populaire du 27 sept. 2009](http://www.bk.admin.ch/ch/f/pore/va/20090927/index.html), avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Cet art., dans la teneur de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
 
 #### Art. 139*b*[^art_139b-1] Procédure applicable lors du vote sur une initiative et son contre‑projet
 
@@ -1707,8 +1711,8 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 <sup>3</sup> S’agissant des modifications constitutionnelles qui ont été approuvées, si, en réponse à la question subsidiaire, l’un des projets obtient la majorité des voix des votants, et l’autre la majorité des voix des cantons, le projet qui entre en vigueur est celui qui, en réponse à la question subsidiaire, a enregistré la plus forte somme des pourcentages des voix des votants et des voix des cantons.
 
-[^art_139b-1]: Accepté en [votation populaire du 9 fév. 2003](http://www.admin.ch/ch/f/pore/va/20030209/index.html), en vigueur pour les al. 2 et 3 depuis le 1<sup>er</sup> août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)[3518](https://fedlex.data.admin.ch/eli/fga/2003/586)[3525](https://fedlex.data.admin.ch/eli/fga/2003/588)). L’al. 1, dans la teneur de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
-[^art_139b-2]: Accepté en [votation populaire du 27 sept. 2009](http://www.admin.ch/ch/f/pore/va/20090927/index.html), en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+[^art_139b-1]: Accepté en [votation populaire du 9 fév. 2003](http://www.bk.admin.ch/ch/f/pore/va/20030209/index.html), en vigueur pour les al. 2 et 3 depuis le 1<sup>er</sup> août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)[3518](https://fedlex.data.admin.ch/eli/fga/2003/586)[3525](https://fedlex.data.admin.ch/eli/fga/2003/588)). L’al. 1, dans la teneur de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
+[^art_139b-2]: Accepté en [votation populaire du 27 sept. 2009](http://www.bk.admin.ch/ch/f/pore/va/20090927/index.html), en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 
 #### Art. 140 Référendum obligatoire
 
@@ -1725,8 +1729,8 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 - b.[^art_140-2] les initiatives populaires conçues en termes généraux qui tendent à la révision partielle de la Constitution et qui ont été rejetées par l’Assemblée fédérale;
 - c. le principe d’une révision totale de la Constitution, en cas de désaccord entre les deux conseils.
 
-[^art_140-1]: Accepté en [votation populaire du 9 fév. 2003](http://www.admin.ch/ch/f/pore/va/20030209/index.html)(AF du 4 oct. 2002, ACF du 25 mars 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)). Abrogé en [votation populaire du 27 sept. 2009](http://www.admin.ch/ch/f/pore/va/20090927/index.html), avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Cette let., dans la teneur de l’AF du 4 oct. 2002, n’est jamais entrée en vigueur.
-[^art_140-2]: Accepté en [votation populaire du 27 sept. 2009](http://www.admin.ch/ch/f/pore/va/20090927/index.html), en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+[^art_140-1]: Accepté en [votation populaire du 9 fév. 2003](http://www.bk.admin.ch/ch/f/pore/va/20030209/index.html)(AF du 4 oct. 2002, ACF du 25 mars 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)). Abrogé en [votation populaire du 27 sept. 2009](http://www.bk.admin.ch/ch/f/pore/va/20090927/index.html), avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Cette let., dans la teneur de l’AF du 4 oct. 2002, n’est jamais entrée en vigueur.
+[^art_140-2]: Accepté en [votation populaire du 27 sept. 2009](http://www.bk.admin.ch/ch/f/pore/va/20090927/index.html), en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 
 #### Art. 141 Référendum facultatif
 
@@ -1743,9 +1747,9 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 <sup>2</sup> …[^art_141-3]
 
-[^art_141-1]: Accepté en [votation populaire du 9 fév. 2003](http://www.admin.ch/ch/f/pore/va/20030209/index.html), en vigueur depuis le 1<sup>er</sup> août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)[3518](https://fedlex.data.admin.ch/eli/fga/2003/586)[3525](https://fedlex.data.admin.ch/eli/fga/2003/588)).
-[^art_141-2]: Accepté en [votation populaire du 9 fév. 2003](http://www.admin.ch/ch/f/pore/va/20030209/index.html), en vigueur depuis le 1<sup>er</sup> août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)[3518](https://fedlex.data.admin.ch/eli/fga/2003/586)[3525](https://fedlex.data.admin.ch/eli/fga/2003/588)).
-[^art_141-3]: Abrogé en [votation populaire du 9 fév. 2003](http://www.admin.ch/ch/f/pore/va/20030209/index.html), avec effet au 1<sup>er</sup> août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)[3518](https://fedlex.data.admin.ch/eli/fga/2003/586)[3525](https://fedlex.data.admin.ch/eli/fga/2003/588)).
+[^art_141-1]: Accepté en [votation populaire du 9 fév. 2003](http://www.bk.admin.ch/ch/f/pore/va/20030209/index.html), en vigueur depuis le 1<sup>er</sup> août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)[3518](https://fedlex.data.admin.ch/eli/fga/2003/586)[3525](https://fedlex.data.admin.ch/eli/fga/2003/588)).
+[^art_141-2]: Accepté en [votation populaire du 9 fév. 2003](http://www.bk.admin.ch/ch/f/pore/va/20030209/index.html), en vigueur depuis le 1<sup>er</sup> août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)[3518](https://fedlex.data.admin.ch/eli/fga/2003/586)[3525](https://fedlex.data.admin.ch/eli/fga/2003/588)).
+[^art_141-3]: Abrogé en [votation populaire du 9 fév. 2003](http://www.bk.admin.ch/ch/f/pore/va/20030209/index.html), avec effet au 1<sup>er</sup> août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)[3518](https://fedlex.data.admin.ch/eli/fga/2003/586)[3525](https://fedlex.data.admin.ch/eli/fga/2003/588)).
 
 #### Art. 141*a*[^art_141a-1] Mise en œuvre des traités internationaux
 
@@ -1753,7 +1757,7 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 <sup>2</sup> Lorsque l’arrêté portant approbation d’un traité international est sujet au référendum, l’Assemblée fédérale peut y intégrer les modifications de lois liées à la mise en œuvre du traité.
 
-[^art_141a-1]: Accepté en [votation populaire du 9 fév. 2003](http://www.admin.ch/ch/f/pore/va/20030209/index.html), en vigueur depuis le 1<sup>er</sup> août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)).
+[^art_141a-1]: Accepté en [votation populaire du 9 fév. 2003](http://www.bk.admin.ch/ch/f/pore/va/20030209/index.html), en vigueur depuis le 1<sup>er</sup> août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)).
 
 #### Art. 142 Majorités requises
 
@@ -1864,9 +1868,9 @@ L’Assemblée fédérale dispose des Services du parlement. Elle peut faire app
 - c.[^art_156-2] la mise en œuvre d’un arrêté fédéral approuvé par le peuple et visant une révision totale de la Constitution;
 - d. le budget ou ses suppléments.[^art_156-3]
 
-[^art_156-1]: Accepté en [votation populaire du 27 sept. 2009](http://www.admin.ch/ch/f/pore/va/20090927/index.html), en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
-[^art_156-2]: Accepté en [votation populaire du 27 sept. 2009](http://www.admin.ch/ch/f/pore/va/20090927/index.html), en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
-[^art_156-3]: Accepté en [votation populaire du 9 fév. 2003](http://www.admin.ch/ch/f/pore/va/20030209/index.html), en vigueur pour les let. a et d depuis le 1<sup>er</sup> août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)[3518](https://fedlex.data.admin.ch/eli/fga/2003/586)[3525](https://fedlex.data.admin.ch/eli/fga/2003/588)).
+[^art_156-1]: Accepté en [votation populaire du 27 sept. 2009](http://www.bk.admin.ch/ch/f/pore/va/20090927/index.html), en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+[^art_156-2]: Accepté en [votation populaire du 27 sept. 2009](http://www.bk.admin.ch/ch/f/pore/va/20090927/index.html), en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+[^art_156-3]: Accepté en [votation populaire du 9 fév. 2003](http://www.bk.admin.ch/ch/f/pore/va/20030209/index.html), en vigueur pour les let. a et d depuis le 1<sup>er</sup> août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)[3518](https://fedlex.data.admin.ch/eli/fga/2003/586)[3525](https://fedlex.data.admin.ch/eli/fga/2003/588)).
 
 ##### Art. 157 Délibérations communes
 
@@ -1896,8 +1900,8 @@ Les séances des conseils sont publiques. La loi peut prévoir des exceptions.
 
 <sup>4</sup> L’Assemblée fédérale peut adapter les montants visés à l’al. 3, let. b, au renchérissement par une ordonnance.[^art_159-2]
 
-[^art_159-1]: Accepté en [votation populaire du 2 déc. 2001](http://www.admin.ch/ch/f/pore/va/20011202/index.html), en vigueur depuis le 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002; [RO **2002** 241](https://fedlex.data.admin.ch/eli/oc/2002/51); [FF **2000** 4295](https://fedlex.data.admin.ch/eli/fga/2000/962), [**2001** 2255](https://fedlex.data.admin.ch/eli/fga/2001/510)[2741](https://fedlex.data.admin.ch/eli/fga/2001/554), [**2002** 1156](https://fedlex.data.admin.ch/eli/fga/2002/150)).
-[^art_159-2]: Accepté en [votation populaire du 2 déc. 2001](http://www.admin.ch/ch/f/pore/va/20011202/index.html), en vigueur depuis le 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002; [RO **2002** 241](https://fedlex.data.admin.ch/eli/oc/2002/51); [FF **2000** 4295](https://fedlex.data.admin.ch/eli/fga/2000/962), [**2001** 2255](https://fedlex.data.admin.ch/eli/fga/2001/510)[2741](https://fedlex.data.admin.ch/eli/fga/2001/554), [**2002** 1156](https://fedlex.data.admin.ch/eli/fga/2002/150)).
+[^art_159-1]: Accepté en [votation populaire du 2 déc. 2001](http://www.bk.admin.ch/ch/f/pore/va/20011202/index.html), en vigueur depuis le 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002; [RO **2002** 241](https://fedlex.data.admin.ch/eli/oc/2002/51); [FF **2000** 4295](https://fedlex.data.admin.ch/eli/fga/2000/962), [**2001** 2255](https://fedlex.data.admin.ch/eli/fga/2001/510)[2741](https://fedlex.data.admin.ch/eli/fga/2001/554), [**2002** 1156](https://fedlex.data.admin.ch/eli/fga/2002/150)).
+[^art_159-2]: Accepté en [votation populaire du 2 déc. 2001](http://www.bk.admin.ch/ch/f/pore/va/20011202/index.html), en vigueur depuis le 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002; [RO **2002** 241](https://fedlex.data.admin.ch/eli/oc/2002/51); [FF **2000** 4295](https://fedlex.data.admin.ch/eli/fga/2000/962), [**2001** 2255](https://fedlex.data.admin.ch/eli/fga/2001/510)[2741](https://fedlex.data.admin.ch/eli/fga/2001/554), [**2002** 1156](https://fedlex.data.admin.ch/eli/fga/2002/150)).
 
 ##### Art. 160 Droit d’initiative et droit de proposition
 
@@ -2024,8 +2028,8 @@ Le Conseil fédéral est l’autorité directoriale et exécutive suprême de la
 
 <sup>4</sup> Les diverses régions et les communautés linguistiques doivent être équitablement représentées au Conseil fédéral.[^art_175-2]
 
-[^art_175-1]: Accepté en [votation populaire du 7 fév. 1999](http://www.admin.ch/ch/f/pore/va/19990207/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2000 (AF du 9 oct. 1998, ACF du 2 mars 1999; [RO **1999** 1239](https://fedlex.data.admin.ch/eli/oc/1999/168); [FF **1993** IV 566](https://fedlex.data.admin.ch/eli/fga/1993/4_554_566_501), **1994** III 1358, **1998** 4198, **1999** 2278 [7967](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
-[^art_175-2]: Accepté en [votation populaire du 7 fév. 1999](http://www.admin.ch/ch/f/pore/va/19990207/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2000 (AF du 9 oct. 1998, ACF du 2 mars 1999; [RO **1999** 1239](https://fedlex.data.admin.ch/eli/oc/1999/168); [FF **1993** IV 566](https://fedlex.data.admin.ch/eli/fga/1993/4_554_566_501), **1994** III 1358, **1998** 4198, **1999** 2278 [7967](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
+[^art_175-1]: Accepté en [votation populaire du 7 fév. 1999](http://www.bk.admin.ch/ch/f/pore/va/19990207/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2000 (AF du 9 oct. 1998, ACF du 2 mars 1999; [RO **1999** 1239](https://fedlex.data.admin.ch/eli/oc/1999/168); [FF **1993** IV 566](https://fedlex.data.admin.ch/eli/fga/1993/4_554_566_501), **1994** III 1358, **1998** 4198, **1999** 2278 [7967](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
+[^art_175-2]: Accepté en [votation populaire du 7 fév. 1999](http://www.bk.admin.ch/ch/f/pore/va/19990207/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2000 (AF du 9 oct. 1998, ACF du 2 mars 1999; [RO **1999** 1239](https://fedlex.data.admin.ch/eli/oc/1999/168); [FF **1993** IV 566](https://fedlex.data.admin.ch/eli/fga/1993/4_554_566_501), **1994** III 1358, **1998** 4198, **1999** 2278 [7967](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
 
 ##### Art. 176 Présidence
 
@@ -2120,7 +2124,7 @@ Le Conseil fédéral soumet à l’Assemblée fédérale des projets relatifs au
 
 ### Chapitre 4[^chapitre_4_tribunal_fédéral_et_autres_au-1] Tribunal fédéral et autres autorités judiciaires
 
-[^chapitre_4_tribunal_fédéral_et_autres_au-1]: Accepté en [votation populaire du 12 mars 2000](http://www.admin.ch/ch/f/pore/va/20000312/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005; [RO **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7831](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2814](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^chapitre_4_tribunal_fédéral_et_autres_au-1]: Accepté en [votation populaire du 12 mars 2000](http://www.bk.admin.ch/ch/f/pore/va/20000312/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005; [RO **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7831](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2814](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 #### Art. 188 Rôle du Tribunal fédéral
 
@@ -2149,7 +2153,7 @@ Le Conseil fédéral soumet à l’Assemblée fédérale des projets relatifs au
 
 <sup>4</sup> Les actes de l’Assemblée fédérale et du Conseil fédéral ne peuvent pas être portés devant le Tribunal fédéral. Les exceptions sont déterminées par la loi.
 
-[^art_189-1]: Accepté en [votation populaire du 9 fév. 2003](http://www.admin.ch/ch/f/pore/va/20030209/index.html)(AF du 4 oct. 2002, ACF du 25 mars 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)). Abrogé en [votation populaire du 27 sept. 2009](http://www.admin.ch/ch/f/pore/va/20090927/index.html), avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Cet al., dans la teneur de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
+[^art_189-1]: Accepté en [votation populaire du 9 fév. 2003](http://www.bk.admin.ch/ch/f/pore/va/20030209/index.html)(AF du 4 oct. 2002, ACF du 25 mars 2003; [RO **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4590](https://fedlex.data.admin.ch/eli/fga/2001/781)[5783](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6026](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2784](https://fedlex.data.admin.ch/eli/fga/2003/390)). Abrogé en [votation populaire du 27 sept. 2009](http://www.bk.admin.ch/ch/f/pore/va/20090927/index.html), avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1<sup>er</sup> déc. 2009; [RO **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2549](https://fedlex.data.admin.ch/eli/fga/2008/642)[2565](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 19](https://fedlex.data.admin.ch/eli/fga/2009/5)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Cet al., dans la teneur de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
 
 #### Art. 190 Droit applicable
 
@@ -2175,7 +2179,7 @@ Le Tribunal fédéral et les autres autorités sont tenus d’appliquer les lois
 
 <sup>3</sup> La loi peut instituer d’autres autorités judiciaires de la Confédération.
 
-[^art_191a-1]: Accepté en [votation populaire du 12 mars 2000](http://www.admin.ch/ch/f/pore/va/20000312/index.html), en vigueur pour l’al. 1 depuis le 1<sup>er</sup> avr. 2003 et pour les al. 2 et 3 depuis le 1<sup>er</sup> sept. 2005 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002, AF du 2 mars 2005; [RO **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2005** 1475](https://fedlex.data.admin.ch/eli/oc/2005/222); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7831](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2814](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731), [**2004** 4481](https://fedlex.data.admin.ch/eli/fga/2004/845)).
+[^art_191a-1]: Accepté en [votation populaire du 12 mars 2000](http://www.bk.admin.ch/ch/f/pore/va/20000312/index.html), en vigueur pour l’al. 1 depuis le 1<sup>er</sup> avr. 2003 et pour les al. 2 et 3 depuis le 1<sup>er</sup> sept. 2005 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002, AF du 2 mars 2005; [RO **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2005** 1475](https://fedlex.data.admin.ch/eli/oc/2005/222); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7831](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2814](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731), [**2004** 4481](https://fedlex.data.admin.ch/eli/fga/2004/845)).
 
 #### Art. 191*b* Autorités judiciaires des cantons
 
@@ -2225,7 +2229,7 @@ La Constitution révisée totalement ou partiellement entre en vigueur dès que 
 
 #### Disposition transitoire ad art. 84 (Transit alpin)
 
-[^art_196-1]: Accepté en [votation populaire du 3 mars 2002](http://www.admin.ch/ch/f/pore/va/20020303/index.html), en vigueur depuis le 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avr. 2002; [RO **2002** 885](https://fedlex.data.admin.ch/eli/oc/2002/156); [FF **2000** 2346](https://fedlex.data.admin.ch/eli/fga/2000/488), [**2001** 1117](https://fedlex.data.admin.ch/eli/fga/2001/230)[5473](https://fedlex.data.admin.ch/eli/fga/2001/891), [**2002** 3452](https://fedlex.data.admin.ch/eli/fga/2002/523)).
+[^art_196-1]: Accepté en [votation populaire du 3 mars 2002](http://www.bk.admin.ch/ch/f/pore/va/20020303/index.html), en vigueur depuis le 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avr. 2002; [RO **2002** 885](https://fedlex.data.admin.ch/eli/oc/2002/156); [FF **2000** 2346](https://fedlex.data.admin.ch/eli/fga/2000/488), [**2001** 1117](https://fedlex.data.admin.ch/eli/fga/2001/230)[5473](https://fedlex.data.admin.ch/eli/fga/2001/891), [**2002** 3452](https://fedlex.data.admin.ch/eli/fga/2002/523)).
 
 Le trafic de transit des marchandises doit avoir été transféré de la route au rail dans un délai de dix ans à compter de la date à laquelle a été adoptée l’initiative populaire pour la protection des régions alpines contre le trafic de transit.
 
@@ -2264,7 +2268,7 @@ Le trafic de transit des marchandises doit avoir été transféré de la route a
 
 [^disposition_transitoire_ad_art_85_redeva-1]: [RS **741.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8613)
 [^disposition_transitoire_ad_art_85_redeva-2]: [RS **641.81**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8159). La loi est entrée en vigueur le 1<sup>er</sup> fév. 2000.
-[^dispositions_transitoires_ad_art_86_util-1]: Accepté en [votation populaire du 12 fév. 2017](http://www.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^dispositions_transitoires_ad_art_86_util-1]: Accepté en [votation populaire du 12 fév. 2017](http://www.bk.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
 <sup>1</sup> Les grands projets ferroviaires comprennent la nouvelle ligne ferroviaire à travers les Alpes (NLFA), RAIL 2000, le raccordement de la Suisse orientale et occidentale au réseau européen des trains à haute performance et l’amélioration, au moyen de mesures actives et passives, de la protection contre le bruit le long des voies ferrées.
 
@@ -2282,10 +2286,10 @@ Le trafic de transit des marchandises doit avoir été transféré de la route a
 
 #### Disposition transitoire ad art. 90 (Énergie nucléaire)
 
-[^dispositions_transitoires_ad_art_86_util-2]: Accepté en [votation populaire du 12 fév. 2017](http://www.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
-[^dispositions_transitoires_ad_art_86_util-3]: Accepté en [votation populaire du 12 fév. 2017](http://www.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
-[^dispositions_transitoires_ad_art_86_util-4]: Accepté en [votation populaire du 12 fév. 2017](http://www.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
-[^dispositions_transitoires_ad_art_86_util-5]: Accepté en [votation populaire du 9 fév. 2014](http://www.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; [RO **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 6049](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1371](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4191](https://fedlex.data.admin.ch/eli/fga/2013/897)[5872](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 3953](https://fedlex.data.admin.ch/eli/fga/2014/970)[3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^dispositions_transitoires_ad_art_86_util-2]: Accepté en [votation populaire du 12 fév. 2017](http://www.bk.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^dispositions_transitoires_ad_art_86_util-3]: Accepté en [votation populaire du 12 fév. 2017](http://www.bk.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^dispositions_transitoires_ad_art_86_util-4]: Accepté en [votation populaire du 12 fév. 2017](http://www.bk.admin.ch/ch/f/pore/va/20170212/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; [RO **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1899](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7371](https://fedlex.data.admin.ch/eli/fga/2016/1628)[8121](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 3213](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^dispositions_transitoires_ad_art_86_util-5]: Accepté en [votation populaire du 9 fév. 2014](http://www.bk.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; [RO **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 6049](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1371](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4191](https://fedlex.data.admin.ch/eli/fga/2013/897)[5872](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 3953](https://fedlex.data.admin.ch/eli/fga/2014/970)[3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
 Jusqu’au 23 septembre 2000, aucune autorisation générale et aucune autorisation de construire, de mettre en service ou d’exploiter de nouvelles installations destinées à la production d’énergie nucléaire ne sera accordée.
 
@@ -2317,7 +2321,7 @@ Les cantons peuvent continuer pendant dix ans au moins,[^disposition_transitoire
 #### …[^x-2]
 
 [^disposition_transitoire_ad_art_110_al_3_-1]: [RS **822.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9884)
-[^x-2]: Abrogé par la [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), avec effet au 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^x-2]: Abrogé par la [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), avec effet au 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 #### Disposition transitoire ad art. 113 (Prévoyance professionnelle)
 
@@ -2329,14 +2333,14 @@ Les assurés qui font partie de la génération d’entrée et qui, pour cette r
 
 #### 13.[^13_disposition_transitoire_ad_art_128_du-1] Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
 
-[^13_disposition_transitoire_ad_art_128_du-1]: Accepté en [votation populaire du 4 mars 2018](http://www.admin.ch/ch/f/pore/va/20180304/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2021 (AF du 16 juin 2017, ACF du 13 fév. 2019; [RO **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [FF **2016** 6003](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 3941](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2801](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
+[^13_disposition_transitoire_ad_art_128_du-1]: Accepté en [votation populaire du 4 mars 2018](http://www.bk.admin.ch/ch/f/pore/va/20180304/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2021 (AF du 16 juin 2017, ACF du 13 fév. 2019; [RO **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [FF **2016** 6003](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 3941](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2801](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 
 L’impôt fédéral direct peut être perçu jusqu’à la fin de 2035.
 
 #### 14.[^14_disposition_transitoire_ad_art_130_ta-1] Disposition transitoire ad art. 130 (Taxe sur la valeur ajoutée)[^14_disposition_transitoire_ad_art_130_ta-2]
 
-[^14_disposition_transitoire_ad_art_130_ta-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; [RO **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1388](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1245](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
-[^14_disposition_transitoire_ad_art_130_ta-2]: Accepté en [votation populaire du 26 sept. 2009](http://www.admin.ch/ch/f/pore/va/20090926/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; [RO **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [FF **2005** 4377](https://fedlex.data.admin.ch/eli/fga/2005/721), [**2008** 4745](https://fedlex.data.admin.ch/eli/fga/2008/933), [**2009** 3893](https://fedlex.data.admin.ch/eli/fga/2009/772)[3899](https://fedlex.data.admin.ch/eli/fga/2009/774)[3901](https://fedlex.data.admin.ch/eli/fga/2009/775)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+[^14_disposition_transitoire_ad_art_130_ta-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; [RO **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1388](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1245](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^14_disposition_transitoire_ad_art_130_ta-2]: Accepté en [votation populaire du 26 sept. 2009](http://www.bk.admin.ch/ch/f/pore/va/20090926/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; [RO **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [FF **2005** 4377](https://fedlex.data.admin.ch/eli/fga/2005/721), [**2008** 4745](https://fedlex.data.admin.ch/eli/fga/2008/933), [**2009** 3893](https://fedlex.data.admin.ch/eli/fga/2009/772)[3899](https://fedlex.data.admin.ch/eli/fga/2009/774)[3901](https://fedlex.data.admin.ch/eli/fga/2009/775)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 
 <sup>1</sup> La taxe sur la valeur ajoutée peut être perçue jusqu’à la fin de 2035.[^14_disposition_transitoire_ad_art_130_ta-3]
 
@@ -2350,22 +2354,22 @@ L’impôt fédéral direct peut être perçu jusqu’à la fin de 2035.
 
 #### …[^x-4]
 
-[^14_disposition_transitoire_ad_art_130_ta-3]: Accepté en [votation populaire du 4 mars 2018](http://www.admin.ch/ch/f/pore/va/20180304/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2021 (AF du 16 juin 2017, ACF du 13 fév. 2019; [RO **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [FF **2016** 6003](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 3941](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2801](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
-[^14_disposition_transitoire_ad_art_130_ta-4]: Accepté en [votation populaire du 26 sept. 2009](http://www.admin.ch/ch/f/pore/va/20090926/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; [RO **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [FF **2005** 4377](https://fedlex.data.admin.ch/eli/fga/2005/721), [**2008** 4745](https://fedlex.data.admin.ch/eli/fga/2008/933), [**2009** 3893](https://fedlex.data.admin.ch/eli/fga/2009/772)[3899](https://fedlex.data.admin.ch/eli/fga/2009/774)[3901](https://fedlex.data.admin.ch/eli/fga/2009/775)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+[^14_disposition_transitoire_ad_art_130_ta-3]: Accepté en [votation populaire du 4 mars 2018](http://www.bk.admin.ch/ch/f/pore/va/20180304/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2021 (AF du 16 juin 2017, ACF du 13 fév. 2019; [RO **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [FF **2016** 6003](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 3941](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2801](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
+[^14_disposition_transitoire_ad_art_130_ta-4]: Accepté en [votation populaire du 26 sept. 2009](http://www.bk.admin.ch/ch/f/pore/va/20090926/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; [RO **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [FF **2005** 4377](https://fedlex.data.admin.ch/eli/fga/2005/721), [**2008** 4745](https://fedlex.data.admin.ch/eli/fga/2008/933), [**2009** 3893](https://fedlex.data.admin.ch/eli/fga/2009/772)[3899](https://fedlex.data.admin.ch/eli/fga/2009/774)[3901](https://fedlex.data.admin.ch/eli/fga/2009/775)[7889](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 [^14_disposition_transitoire_ad_art_130_ta-5]: [RS **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)
-[^14_disposition_transitoire_ad_art_130_ta-6]: Accepté en [votation populaire du 9 fév. 2014](http://www.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; [RO **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 6049](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1371](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4191](https://fedlex.data.admin.ch/eli/fga/2013/897)[5872](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 3953](https://fedlex.data.admin.ch/eli/fga/2014/970)[3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
-[^14_disposition_transitoire_ad_art_130_ta-7]: Accepté en [votation populaire du 9 fév. 2014](http://www.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; [RO **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 6049](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1371](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4191](https://fedlex.data.admin.ch/eli/fga/2013/897)[5872](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 3953](https://fedlex.data.admin.ch/eli/fga/2014/970)[3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
-[^x-4]: Abrogé par la [votation populaire du 4 mars 2018](http://www.admin.ch/ch/f/pore/va/20180304/index.html), avec effet au 1<sup>er</sup> janv. 2021 (AF du 16 juin 2017, ACF du 13 fév. 2019; [RO **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [FF **2016** 6003](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 3941](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2801](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
+[^14_disposition_transitoire_ad_art_130_ta-6]: Accepté en [votation populaire du 9 fév. 2014](http://www.bk.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; [RO **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 6049](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1371](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4191](https://fedlex.data.admin.ch/eli/fga/2013/897)[5872](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 3953](https://fedlex.data.admin.ch/eli/fga/2014/970)[3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^14_disposition_transitoire_ad_art_130_ta-7]: Accepté en [votation populaire du 9 fév. 2014](http://www.bk.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; [RO **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 6049](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1371](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4191](https://fedlex.data.admin.ch/eli/fga/2013/897)[5872](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 3953](https://fedlex.data.admin.ch/eli/fga/2014/970)[3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^x-4]: Abrogé par la [votation populaire du 4 mars 2018](http://www.bk.admin.ch/ch/f/pore/va/20180304/index.html), avec effet au 1<sup>er</sup> janv. 2021 (AF du 16 juin 2017, ACF du 13 fév. 2019; [RO **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [FF **2016** 6003](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 3941](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2801](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 
 #### …[^x-5]
 
-[^x-5]: Abrogé par la [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), avec effet au 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^x-5]: Abrogé par la [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), avec effet au 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 #### Art. 197[^art_197-1] Dispositions transitoires après acceptation de la Constitution du 18 avril 1999
 
 #### Adhésion de la Suisse à l’ONU
 
-[^art_197-1]: L’art. 83 a une nouvelle teneur. Accepté en [votation populaire du 3 mars 2002](http://www.admin.ch/ch/f/pore/va/20020303/index.html), en vigueur depuis le 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avr. 2002; [RO **2002** 885](https://fedlex.data.admin.ch/eli/oc/2002/156); [FF **2000** 2346](https://fedlex.data.admin.ch/eli/fga/2000/488), [**2001** 1117](https://fedlex.data.admin.ch/eli/fga/2001/230)[5473](https://fedlex.data.admin.ch/eli/fga/2001/891), [**2002** 3452](https://fedlex.data.admin.ch/eli/fga/2002/523)).
+[^art_197-1]: L’art. 83 a une nouvelle teneur. Accepté en [votation populaire du 3 mars 2002](http://www.bk.admin.ch/ch/f/pore/va/20020303/index.html), en vigueur depuis le 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avr. 2002; [RO **2002** 885](https://fedlex.data.admin.ch/eli/oc/2002/156); [FF **2000** 2346](https://fedlex.data.admin.ch/eli/fga/2000/488), [**2001** 1117](https://fedlex.data.admin.ch/eli/fga/2001/230)[5473](https://fedlex.data.admin.ch/eli/fga/2001/891), [**2002** 3452](https://fedlex.data.admin.ch/eli/fga/2002/523)).
 
 <sup>1</sup> La Suisse adhère à l’Organisation des Nations Unies (ONU).
 
@@ -2374,7 +2378,7 @@ L’impôt fédéral direct peut être perçu jusqu’à la fin de 2035.
 #### 2.[^2_disposition_transitoire_ad_art_62_inst-1] Disposition transitoire ad art. 62 (Instruction publique)
 
 [^adhésion_de_la_suisse_à_l_onu-1]: [RS **0.120**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/41)
-[^2_disposition_transitoire_ad_art_62_inst-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^2_disposition_transitoire_ad_art_62_inst-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 Dès l’entrée en vigueur de l’arrêté fédéral du 3 octobre 2003 concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons[^2_disposition_transitoire_ad_art_62_inst-2], les cantons assument les prestations actuelles de l’assurance-invalidité en matière de formation scolaire spéciale (y compris l’éducation pédago-thérapeutique précoce selon l’art. 19 de la LF du 19 juin 1959 sur l’assurance-invalidité[^2_disposition_transitoire_ad_art_62_inst-3]) jusqu’à ce qu’ils disposent de leur propre stratégie en faveur de la formation scolaire spéciale, qui doit être approuvée, mais au minimum pendant trois ans.
 
@@ -2389,14 +2393,14 @@ Les cantons achèvent le réseau des routes nationales classées dans l’arrêt
 
 [^disposition_transitoire_ad_art_83_routes-1]: [RS **725.113.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8457)
 [^disposition_transitoire_ad_art_83_routes-2]: [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785)
-[^4_disposition_transitoire_ad_art_112b_en-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^4_disposition_transitoire_ad_art_112b_en-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 Dès l’entrée en vigueur de l’arrêté fédéral du 3 octobre 2003 concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons[^4_disposition_transitoire_ad_art_112b_en-2], les cantons assument les prestations actuelles de l’assurance-invalidité en matière d’institutions, d’ateliers et de homes jusqu’à ce qu’ils disposent de leur propre stratégie approuvée en faveur des invalides, stratégie comportant aussi l’octroi de contributions cantonales aux frais de construction et d’exploitation d’institutions accueillant des résidents hors canton, mais au minimum pendant trois ans.
 
 #### 5.[^5_disposition_transitoire_ad_art_112c_ai-1] Disposition transitoire ad art. 112c (Aides aux personnes âgées et aux personnes handicapées)
 
 [^4_disposition_transitoire_ad_art_112b_en-2]: [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785)
-[^5_disposition_transitoire_ad_art_112c_ai-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^5_disposition_transitoire_ad_art_112c_ai-1]: Accepté en [votation populaire du 28 nov. 2004](http://www.bk.admin.ch/ch/f/pore/va/20041128/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005; [RO **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2155](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6035](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 883](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 Les cantons continuent de verser aux organisations d’aide et de soins à domicile les prestations destinées aux personnes âgées et aux personnes handicapées qui leur sont actuellement allouées en vertu de l’art. 101<sup>bis</sup> de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^5_disposition_transitoire_ad_art_112c_ai-2], jusqu’à ce qu’ils aient eux-mêmes mis en vigueur une réglementation en la matière.
 
@@ -2407,7 +2411,7 @@ Les cantons continuent de verser aux organisations d’aide et de soins à domic
 
 #### 7.[^7_disposition_transitoire_ad_art_120_gén-1] Disposition transitoire ad art. 120 (Génie génétique dans le domaine non humain)
 
-[^7_disposition_transitoire_ad_art_120_gén-1]: Accepté en [votation populaire du 27 nov. 2005](http://www.admin.ch/ch/f/pore/va/20051127/index.html), en vigueur depuis le 27 nov. 2005 (AF du 17 juin 2005, ACF du 19 janv. 2006; [RO **2006** 89](https://fedlex.data.admin.ch/eli/oc/2006/23); [FF **2003** 6327](https://fedlex.data.admin.ch/eli/fga/2003/1148), [**2004** 4629](https://fedlex.data.admin.ch/eli/fga/2004/882), [**2005** 3823](https://fedlex.data.admin.ch/eli/fga/2005/591), [**2006** 1037](https://fedlex.data.admin.ch/eli/fga/2006/111)).
+[^7_disposition_transitoire_ad_art_120_gén-1]: Accepté en [votation populaire du 27 nov. 2005](http://www.bk.admin.ch/ch/f/pore/va/20051127/index.html), en vigueur depuis le 27 nov. 2005 (AF du 17 juin 2005, ACF du 19 janv. 2006; [RO **2006** 89](https://fedlex.data.admin.ch/eli/oc/2006/23); [FF **2003** 6327](https://fedlex.data.admin.ch/eli/fga/2003/1148), [**2004** 4629](https://fedlex.data.admin.ch/eli/fga/2004/882), [**2005** 3823](https://fedlex.data.admin.ch/eli/fga/2005/591), [**2006** 1037](https://fedlex.data.admin.ch/eli/fga/2006/111)).
 
 L’agriculture suisse n’utilise pas d’organismes génétiquement modifiés durant les cinq ans qui suivent l’adoption de la présente disposition constitutionnelle. Ne pourront en particulier être importés ni mis en circulation:
 
@@ -2416,13 +2420,13 @@ L’agriculture suisse n’utilise pas d’organismes génétiquement modifiés 
 
 #### 8.[^8_disposition_transitoire_ad_art_121_séj-1] Disposition transitoire ad art. 121 (Séjour et établissement des étrangers)
 
-[^8_disposition_transitoire_ad_art_121_séj-1]: Accepté en [votation populaire du 28 nov. 2010](http://www.admin.ch/ch/f/pore/va/20101128/index.html), en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; [RO **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1745](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4571](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 3853](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2593](https://fedlex.data.admin.ch/eli/fga/2011/395)).
+[^8_disposition_transitoire_ad_art_121_séj-1]: Accepté en [votation populaire du 28 nov. 2010](http://www.bk.admin.ch/ch/f/pore/va/20101128/index.html), en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; [RO **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1745](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4571](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 3853](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2593](https://fedlex.data.admin.ch/eli/fga/2011/395)).
 
 Dans les cinq années qui suivent l’acceptation par le peuple et par les cantons de l’art. 121, al. 3 à 6, le législateur définit les faits constitutifs des infractions en vertu de l’art. 121, al. 3, il les complète et il édicte les dispositions pénales relatives à l’entrée illégale sur le territoire visée à l’art. 121, al. 6.
 
 #### 9.[^9_dispositions_transitoires_ad_art_75b_r-1] Dispositions transitoires ad art. 75b (Résidences secondaires)
 
-[^9_dispositions_transitoires_ad_art_75b_r-1]: Accepté en [votation populaire du 11 mars 2012](http://www.admin.ch/ch/f/pore/va/20120311/index.html), en vigueur depuis le 11 mars 2012 (AF du 17 juin 2011, ACF du 20 juin 2012; [RO **2012** 3627](https://fedlex.data.admin.ch/eli/oc/2012/416); [FF **2008** 1003](https://fedlex.data.admin.ch/eli/fga/2008/235)[7891](https://fedlex.data.admin.ch/eli/fga/2008/1556),[**2011** 4473](https://fedlex.data.admin.ch/eli/fga/2011/766), [**2012** 6149](https://fedlex.data.admin.ch/eli/fga/2012/969)).
+[^9_dispositions_transitoires_ad_art_75b_r-1]: Accepté en [votation populaire du 11 mars 2012](http://www.bk.admin.ch/ch/f/pore/va/20120311/index.html), en vigueur depuis le 11 mars 2012 (AF du 17 juin 2011, ACF du 20 juin 2012; [RO **2012** 3627](https://fedlex.data.admin.ch/eli/oc/2012/416); [FF **2008** 1003](https://fedlex.data.admin.ch/eli/fga/2008/235)[7891](https://fedlex.data.admin.ch/eli/fga/2008/1556),[**2011** 4473](https://fedlex.data.admin.ch/eli/fga/2011/766), [**2012** 6149](https://fedlex.data.admin.ch/eli/fga/2012/969)).
 
 <sup>1</sup> Le Conseil fédéral édicte par voie d’ordonnance les dispositions d’exécution nécessaires sur la construction, la vente et l’enregistrement au registre foncier si la législation correspondante n’est pas entrée en vigueur deux ans après l’acceptation de l’art. 75*b* par le peuple et les cantons.
 
@@ -2430,13 +2434,13 @@ Dans les cinq années qui suivent l’acceptation par le peuple et par les canto
 
 #### 10.[^10_disposition_transitoire_ad_art_95_al_-1] Disposition transitoire ad. art. 95, al. 3
 
-[^10_disposition_transitoire_ad_art_95_al_-1]: Accepté en [votation populaire du 3 mars 2013](http://www.admin.ch/ch/f/pore/va/20130303/index.html), en vigueur depuis le 3 mars 2013 (ACF du 15 nov. 2012 et du 30 avr. 2013; [RO **2013** 1303](https://fedlex.data.admin.ch/eli/oc/2013/297); [FF **2006** 8319](https://fedlex.data.admin.ch/eli/fga/2006/1115), [**2008** 2325](https://fedlex.data.admin.ch/eli/fga/2008/557), [**2009** 265](https://fedlex.data.admin.ch/eli/fga/2009/37), [**2012** 8503](https://fedlex.data.admin.ch/eli/fga/2012/1688), [**2013** 2759](https://fedlex.data.admin.ch/eli/fga/2013/646)).
+[^10_disposition_transitoire_ad_art_95_al_-1]: Accepté en [votation populaire du 3 mars 2013](http://www.bk.admin.ch/ch/f/pore/va/20130303/index.html), en vigueur depuis le 3 mars 2013 (ACF du 15 nov. 2012 et du 30 avr. 2013; [RO **2013** 1303](https://fedlex.data.admin.ch/eli/oc/2013/297); [FF **2006** 8319](https://fedlex.data.admin.ch/eli/fga/2006/1115), [**2008** 2325](https://fedlex.data.admin.ch/eli/fga/2008/557), [**2009** 265](https://fedlex.data.admin.ch/eli/fga/2009/37), [**2012** 8503](https://fedlex.data.admin.ch/eli/fga/2012/1688), [**2013** 2759](https://fedlex.data.admin.ch/eli/fga/2013/646)).
 
 D’ici à l’entrée en vigueur des dispositions légales, le Conseil fédéral édictera, dans un délai d’une année après l’acceptation de l’art. 95, al. 3, par le peuple et les cantons, les dispositions d’exécution nécessaires.
 
 #### 11.[^11_disposition_transitoire_ad_art_121a_g-1] Disposition transitoire ad art. 121a (Gestion de l’immigration)
 
-[^11_disposition_transitoire_ad_art_121a_g-1]: Accepté en [votation populaire du 9 fév. 2014](http://www.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 9 fév. 2014 (AF du 27 sept. 2013, ACF du 13 mai 2014; RO**2014**1391;[FF **2011** 5845](https://fedlex.data.admin.ch/eli/fga/2011/924)**,** [**2012** 3611](https://fedlex.data.admin.ch/eli/fga/2012/506), [**2013** 279](https://fedlex.data.admin.ch/eli/fga/2013/50)[6575](https://fedlex.data.admin.ch/eli/fga/2013/1414),[**2014** 3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^11_disposition_transitoire_ad_art_121a_g-1]: Accepté en [votation populaire du 9 fév. 2014](http://www.bk.admin.ch/ch/f/pore/va/20140209/index.html), en vigueur depuis le 9 fév. 2014 (AF du 27 sept. 2013, ACF du 13 mai 2014; RO**2014**1391;[FF **2011** 5845](https://fedlex.data.admin.ch/eli/fga/2011/924)**,** [**2012** 3611](https://fedlex.data.admin.ch/eli/fga/2012/506), [**2013** 279](https://fedlex.data.admin.ch/eli/fga/2013/50)[6575](https://fedlex.data.admin.ch/eli/fga/2013/1414),[**2014** 3957](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
 <sup>1</sup> Les traités internationaux contraires à l’art. 121*a* doivent être renégociés et adaptés dans un délai de trois ans à compter de l’acceptation dudit article par le peuple et les cantons.
 
@@ -2444,13 +2448,13 @@ D’ici à l’entrée en vigueur des dispositions légales, le Conseil fédéra
 
 #### 12.[^12_disposition_transitoire_ad_art_10a_in-1] Disposition transitoire ad art. 10a (Interdiction de se dissimuler le visage)
 
-[^12_disposition_transitoire_ad_art_10a_in-1]: Accepté en [votation populaire du 7 mars 2021](http://www.admin.ch/ch/f/pore/va/20210307/index.html), en vigueur depuis le 7 mars 2021 (AF du 19 juin 2020, ACF du 31 mai 2021; [RO **2021** 310](https://fedlex.data.admin.ch/eli/oc/2021/310); [FF **2017** 6109](https://fedlex.data.admin.ch/eli/fga/2017/1844); [**2019** 2895](https://fedlex.data.admin.ch/eli/fga/2019/868); [**2020** 5345](https://fedlex.data.admin.ch/eli/fga/2020/1295); [**2021** 1185](https://fedlex.data.admin.ch/eli/fga/2021/1185)).
+[^12_disposition_transitoire_ad_art_10a_in-1]: Accepté en [votation populaire du 7 mars 2021](http://www.bk.admin.ch/ch/f/pore/va/20210307/index.html), en vigueur depuis le 7 mars 2021 (AF du 19 juin 2020, ACF du 31 mai 2021; [RO **2021** 310](https://fedlex.data.admin.ch/eli/oc/2021/310); [FF **2017** 6109](https://fedlex.data.admin.ch/eli/fga/2017/1844); [**2019** 2895](https://fedlex.data.admin.ch/eli/fga/2019/868); [**2020** 5345](https://fedlex.data.admin.ch/eli/fga/2020/1295); [**2021** 1185](https://fedlex.data.admin.ch/eli/fga/2021/1185)).
 
 La législation d’exécution doit être élaborée dans les deux ans qui suivent l’acceptation de l’art. 10*a* par le peuple et les cantons.
 
 #### 13.[^13_disposition_transitoire_ad_art_117b_s-1] Disposition transitoire ad art. 117b (Soins infirmiers)
 
-[^13_disposition_transitoire_ad_art_117b_s-1]: Accepté en [votation populaire du 28 nov. 2021](http://www.admin.ch/ch/f/pore/va/20211128/index.html), en vigueur depuis le 28 nov. 2021 (AF du 18 juin 2021, ACF du 11 avr. 2022; [RO **2022** 240](https://fedlex.data.admin.ch/eli/oc/2022/240); [FF **2017** 7314](https://fedlex.data.admin.ch/eli/fga/2017/2238), [**2018** 7633](https://fedlex.data.admin.ch/eli/fga/2018/2676), [**2021** 1488](https://fedlex.data.admin.ch/eli/fga/2021/1488), [**2022** 894](https://fedlex.data.admin.ch/eli/fga/2022/894)).
+[^13_disposition_transitoire_ad_art_117b_s-1]: Accepté en [votation populaire du 28 nov. 2021](http://www.bk.admin.ch/ch/f/pore/va/20211128/index.html), en vigueur depuis le 28 nov. 2021 (AF du 18 juin 2021, ACF du 11 avr. 2022; [RO **2022** 240](https://fedlex.data.admin.ch/eli/oc/2022/240); [FF **2017** 7314](https://fedlex.data.admin.ch/eli/fga/2017/2238), [**2018** 7633](https://fedlex.data.admin.ch/eli/fga/2018/2676), [**2021** 1488](https://fedlex.data.admin.ch/eli/fga/2021/1488), [**2022** 894](https://fedlex.data.admin.ch/eli/fga/2022/894)).
 
 <sup>1</sup> La Confédération édicte, dans les limites de ses compétences, des dispositions d’exécution:
 
@@ -2466,13 +2470,13 @@ La législation d’exécution doit être élaborée dans les deux ans qui suive
 
 #### 14.[^14_disposition_transitoire_ad_art_118_al-1] Disposition transitoire ad art. 118, al. 2, let. b (Protection de la santé)
 
-[^14_disposition_transitoire_ad_art_118_al-1]: Accepté en [votation populaire du 13 fév. 2022](http://www.admin.ch/ch/f/pore/va/20220213/index.html), en vigueur depuis le 13 fév. 2022 (AF du 1<sup>er</sup> oct. 2021, ACF du 11 avr. 2022; [RO **2022** 241](https://fedlex.data.admin.ch/eli/oc/2022/241); [FF **2019** 6529](https://fedlex.data.admin.ch/eli/fga/2019/2386); [**2020** 6837](https://fedlex.data.admin.ch/eli/fga/2020/1895); [**2021** 2315](https://fedlex.data.admin.ch/eli/fga/2021/2315); [**2022** 895](https://fedlex.data.admin.ch/eli/fga/2022/895)).
+[^14_disposition_transitoire_ad_art_118_al-1]: Accepté en [votation populaire du 13 fév. 2022](http://www.bk.admin.ch/ch/f/pore/va/20220213/index.html), en vigueur depuis le 13 fév. 2022 (AF du 1<sup>er</sup> oct. 2021, ACF du 11 avr. 2022; [RO **2022** 241](https://fedlex.data.admin.ch/eli/oc/2022/241); [FF **2019** 6529](https://fedlex.data.admin.ch/eli/fga/2019/2386); [**2020** 6837](https://fedlex.data.admin.ch/eli/fga/2020/1895); [**2021** 2315](https://fedlex.data.admin.ch/eli/fga/2021/2315); [**2022** 895](https://fedlex.data.admin.ch/eli/fga/2022/895)).
 
 L’Assemblée fédérale adopte les dispositions législatives d’exécution dans les trois ans qui suivent l’acceptation de l’art. 118, al. 2, let. b, par le peuple et les cantons.
 
 #### 15.[^15_dispositions_transitoires_relatives_à-1] Dispositions transitoires relatives à l’art. 129a (Imposition particulière des grands groupes d’entreprises)
 
-[^15_dispositions_transitoires_relatives_à-1]: Accepté en [votation populaire du 18 juin 2023](http://www.admin.ch/ch/f/pore/va/20230618/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2024 (AF du 16 déc. 2022, ACF du 12 avr. 2023, ACF du 28 août 2023; [RO **2023** 482](https://fedlex.data.admin.ch/eli/oc/2023/482); [FF **2022** 1700](https://fedlex.data.admin.ch/eli/fga/2022/1700); [**2023** 970](https://fedlex.data.admin.ch/eli/fga/2023/970), [2015](https://fedlex.data.admin.ch/eli/fga/2023/2015)).
+[^15_dispositions_transitoires_relatives_à-1]: Accepté en [votation populaire du 18 juin 2023](http://www.bk.admin.ch/ch/f/pore/va/20230618/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2024 (AF du 16 déc. 2022, ACF du 12 avr. 2023, ACF du 28 août 2023; [RO **2023** 482](https://fedlex.data.admin.ch/eli/oc/2023/482); [FF **2022** 1700](https://fedlex.data.admin.ch/eli/fga/2022/1700); [**2023** 970](https://fedlex.data.admin.ch/eli/fga/2023/970), [2015](https://fedlex.data.admin.ch/eli/fga/2023/2015)).
 
 <sup>1</sup> Le Conseil fédéral peut édicter les dispositions permettant d’appliquer une imposition minimale aux grands groupes d’entreprises jusqu’à l’entrée en vigueur des dispositions légales.
 
@@ -2511,7 +2515,7 @@ L’Assemblée fédérale adopte les dispositions législatives d’exécution d
 
 #### 16.[^16_disposition_transitoire_ad_art_112_as-1] Disposition transitoire ad art. 112 (Assurance-vieillesse, survivants et invalidité)
 
-[^16_disposition_transitoire_ad_art_112_as-1]: Accepté en [votation populaire du 3 mars 2024](http://www.admin.ch/ch/f/pore/va/20240303/index.html), en vigueur depuis le 3 mars 2024 (AF du 17 mars 2023, ACF du 7 mai 2024; [RO **2024** 197](https://fedlex.data.admin.ch/eli/oc/2024/197); [FF **2021** 1505](https://fedlex.data.admin.ch/eli/fga/2021/1505); [**2022** 1485](https://fedlex.data.admin.ch/eli/fga/2022/1485); [**2023** 781](https://fedlex.data.admin.ch/eli/fga/2023/781); [**2024** 996](https://fedlex.data.admin.ch/eli/fga/2024/996)).
+[^16_disposition_transitoire_ad_art_112_as-1]: Accepté en [votation populaire du 3 mars 2024](http://www.bk.admin.ch/ch/f/pore/va/20240303/index.html), en vigueur depuis le 3 mars 2024 (AF du 17 mars 2023, ACF du 7 mai 2024; [RO **2024** 197](https://fedlex.data.admin.ch/eli/oc/2024/197); [FF **2021** 1505](https://fedlex.data.admin.ch/eli/fga/2021/1505); [**2022** 1485](https://fedlex.data.admin.ch/eli/fga/2022/1485); [**2023** 781](https://fedlex.data.admin.ch/eli/fga/2023/781); [**2024** 996](https://fedlex.data.admin.ch/eli/fga/2024/996)).
 
 <sup>1</sup> Les bénéficiaires d’une rente de vieillesse ont droit à un supplément annuel s’élevant à un douzième de leur rente annuelle.
 
@@ -3752,7 +3756,7 @@ Homme
 
 ### I
 
-**Immi****gration** 121*a*, 197 ch. 11
+**Immigration** 121*a*, 197 ch. 11
 
 **Immunité** 162
 
@@ -4128,7 +4132,7 @@ Mesures
 
 **Mise** sur pied de l’armée 173, 185
 
-**Mode de** **vie** 8
+**Mode de vie** 8
 
 **Modification** du nombre ou du statut des cantons 53
 
@@ -4665,7 +4669,7 @@ Réserves
 - – en or 99
 - – monétaires 99
 
-Résidences secondaires 75*b,* 197 ch. 9
+Résidences secondaires 75*b*, 127, 197 ch. 9
 
 Respect
 
