@@ -1,0 +1,22 @@
+name: Accessibility problem
+description: Something on the website or in a repository you cannot read, reach or use
+labels: [accessibility]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Page or file
+      description: Link to the page on the website or the file on GitHub
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What you were trying to do and what got in the way
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device and assistive technology
+      placeholder: e.g. Firefox on Windows with NVDA, Safari on iPhone with VoiceOver
