@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20010601/it"
-version_date: "2001-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20020601/it"
+version_date: "2002-06-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 24 aprile 2001)
+del 30 marzo 1911 (Stato 21 maggio 2002)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -12719,11 +12719,21 @@ L’ufficiale del registro deve vegliare d’ufficio a che gli interessati osser
 
 ### Titolo trentesimosecondo: Della contabilità commerciale
 
-#### A. Obbligo di tenere una contabilità
+#### A. Obbligo di <br>tenere e conservare i libri di commercio
 
-##### Art. 957
+##### Art. 957[^art_957-1]
 
-Chi ha l’obbligo di far iscrivere la propria ditta nel registro di commercio deve tenere regolarmente i libri che sono richiesti dalla natura e dall’estensione della sua azienda, e dai quali si possono rilevare lo stato patrimoniale di questa, i rapporti di debito e di credito derivanti dal corso degli affari ed il risultato dei singoli esercizi annuali.
+<sup>1</sup> Chi ha l’obbligo di far iscrivere la propria ditta nel registro di commercio deve tenere e conservare regolarmente i libri che sono richiesti dalla natura e dall’estensione della sua azienda e dai quali si possono rilevare lo stato patrimoniale di questa, i rapporti di debito e di credito derivanti dal corso degli affari e il risultato dei singoli esercizi annuali.
+
+<sup>2</sup> I libri, i documenti contabili e la corrispondenza d’affari possono essere tenuti e conservati per scritto, su supporto elettronico o in modo analogo, sempreché sia garantita la concordanza con i fatti aziendali cui si riferiscono.
+
+<sup>3</sup> Il conto d’esercizio e il bilancio devono essere conservati per scritto e muniti di firma. Gli altri libri di commercio, i documenti contabili e la corrispondenza d’affari possono anche essere conservati su supporto elettronico o in modo analogo, sempreché possano essere resi leggibili in ogni momento.
+
+<sup>4</sup> I libri di commercio, i documenti contabili e la corrispondenza d’affari conservati su supporto elettronico o in modo analogo hanno la stessa forza probante di quelli leggibili senza mezzi ausiliari.
+
+<sup>5</sup> Il Consiglio federale può precisare le condizioni.
+
+[^art_957-1]: Nuovo testo giusta il n. I delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002 (RU 2002 949 952; FF 1999 4457).
 
 #### B. Bilancio
 
@@ -12753,41 +12763,36 @@ Il conto d’esercizio ed il bilancio annuale devono essere allestiti secondo i 
 
 <sup>3</sup> Rimangono riservate le norme contrarie sull’allestimento dei bilanci delle società anonime, delle società in accomandita per azioni, delle società a garanzia limitata, delle società mutue d’assicurazione e delle società cooperative di credito.
 
-##### III. Firma
+#### III. Firma
 
-###### Art. 961
+##### Art. 961[^art_961-1]
 
-L’inventario, il conto d’esercizio ed il bilancio devono essere sottoscritti dal titolare della ditta o, dato il caso, da tutti i soci personalmente responsabili; nelle società anonime o in accomandita per azioni o a garanzia limitata o cooperative, essi devono essere sottoscritti dalle persone a cui è affidata la gestione.
+Il conto d’esercizio e il bilancio devono essere sottoscritti dal titolare della ditta o, dato il caso, da tutti i soci personalmente responsabili; nelle società anonime o in accomandita per azioni o a garanzia limitata o cooperative, essi devono essere sottoscritti dalle persone cui è affidata la gestione.
 
-#### C. Obbligo di conservare i libri di commercio
+[^art_961-1]: Nuovo testo giusta il n. I delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002 (RU 2002 949 952; FF 1999 4457).
+
+#### C. Durata dell’obbligo di conservare
 
 ##### Art. 962[^art_962-1]
 
-<sup>1</sup> Chi ha l’obbligo di tenere dei libri di commercio deve conservarli per dieci anni, come la corrispondenza d’affari e i documenti contabili.
+<sup>1</sup> I libri di commercio, i documenti contabili e la corrispondenza d’affari devono essere conservati per dieci anni.
 
-<sup>2</sup> Il conto d’esercizio e il bilancio devono essere conservati in originale; gli altri libri di commercio possono essere conservati sotto forma di registrazioni su supporti d’immagini, la corrispondenza d’affari e i documenti contabili sotto forma di registrazioni su supporti d’immagini e di dati, sempre che le registrazioni corrispondano ai documenti e possano in ogni momento essere rese leggibili. Il Consiglio federale può precisare le condizioni.
+<sup>2</sup> Il termine di conservazione decorre dalla fine dell’esercizio annuale nel quale sono state fatte le ultime iscrizioni, sono stati stesi i documenti contabili ed è stata ricevuta o spedita la corrispondenza d’affari.
 
-<sup>3</sup> Il termine di conservazione decorre dalla fine dell’anno civile nel quale sono state fatte le ultime iscrizioni, è stata ricevuta o spedita la corrispondenza d’affari e sono stati stesi i documenti contabili.
+[^art_962-1]: Nuovo testo giusta il n. I delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002 (RU 2002 949 952; FF 1999 4457).
 
-<sup>4</sup> Le registrazioni su supporti d’immagini o di dati hanno la stessa forza probante dei documenti.
-
-[^art_962-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1975, in vigore dal 1° lug. 1976 (RU 1976 1331 1333; FF 1975 I 1835).
-
-#### D. Obbligo <br>d’edizione
+#### D. Obbligo di edizione
 
 ##### Art. 963[^art_963-1]
 
-<sup>1</sup> Chi ha l’obbligo di tenere dei libri di commercio può, nelle controversie concernenti l’azienda, essere obbligato a produrre i detti libri, la corrispondenza d’affari e i documenti contabili, in quanto sia giustificato un interesse degno di protezione e il giudice reputi l’edizione necessaria ai fini della prova.
+<sup>1</sup> Chi ha l’obbligo di tenere libri di commercio può, nelle controversie concernenti l’azienda, essere obbligato a produrre detti libri, i documenti contabili e la corrispondenza d’affari, in quanto sia giustificato un interesse degno di protezione e il giudice reputi l’edizione necessaria ai fini della prova.
 
-<sup>2</sup> Le registrazioni su supporti d’immagini o di dati devono essere prodotte in modo da essere leggibili senza mezzi ausiliari.
+<sup>2</sup> Se i libri di commercio, i documenti contabili o la corrispondenza d’affari sono conservati su supporto elettronico o in modo analogo, il giudice o l’autorità autorizzata a chiederne l’edizione in virtù del diritto pubblico può ordinare che:
 
-[^art_963-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1975, in vigore dal 1° lug. 1976 (RU 1976 1331 1333; FF 1975 I 1835).
+- 1. siano prodotti in modo da essere leggibili senza mezzi ausiliari; o
+- 2. siano resi disponibili i mezzi atti a renderli leggibili.
 
-#### E. Disposizioni penali
-
-##### Art. 964
-
-Rimangono riservate le sanzioni penali contro chi trascura il dovere di tenere una contabilità o quello di conservare i libri e la corrispondenza d’affari.
+[^art_963-1]: Nuovo testo giusta il n. I delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002 (RU 2002 949 952; FF 1999 4457).
 
 ## Parte quinta: Dei titoli di credito (cartevalori)[^parte_quinta_dei_titoli_di_credito_carte-1]
 
@@ -12796,6 +12801,10 @@ Rimangono riservate le sanzioni penali contro chi trascura il dovere di tenere u
 ### Titolo trentesimoterzo: <br>Dei titoli nominativi, dei titoli al portatore <br>e dei titoli all’ordine
 
 #### Capo primo: Disposizioni generali
+
+##### Art. 964[^art_964-1]
+
+[^art_964-1]: Abrogato dal n. I delIa LF del 22 dic. 1999 (RU 2002 949; FF 1999 4457).
 
 ##### A. Definizione del titolo di credito
 
@@ -13023,7 +13032,7 @@ Rimangono riservate le norme speciali riguardanti la cartella ipotecaria al port
 
 ##### B. Della cambiale
 
-I. Della emissione e della forma della cambiale
+##### I. Della emissione e della forma della cambiale
 
 ###### 1. Requisiti
 
@@ -13112,7 +13121,7 @@ Chi appone la firma sulla cambiale quale rappresentante di una persona per la qu
 
 Se una cambiale, incompleta quando fu emessa, venga completata contrariamente agli accordi interceduti, l’inosservanza di tali accordi non può essere opposta al portatore, a meno che questi abbia acquistato la cambiale in mala fede, ovvero abbia commesso colpa grave acquistandola.
 
-II. Della girata
+##### II. Della girata
 
 ###### 1. Trasmissibilità
 
@@ -13204,7 +13213,7 @@ La persona contro la quale sia promossa azione cambiaria non può opporre al por
 
 <sup>2</sup> La girata senza data si presume, fino a prova contraria, fatta prima dello spirare del termine stabilito per levare protesto.
 
-III. Dell’accettazione
+##### III. Dell’accettazione
 
 ###### 1. Diritto di <br>presentazione
 
@@ -13284,7 +13293,7 @@ La cambiale può, dal portatore o da un semplice detentore, essere presentata pe
 
 <sup>2</sup> Nondimeno, se il trattario ha dato notizia dell’accettazione per iscritto al portatore o a un firmatario qualsiasi, è tenuto verso di essi nei termini dell’accettazione.
 
-IV. Dell’avallo
+##### IV. Dell’avallo
 
 ###### 1. Avallanti
 
@@ -13316,7 +13325,7 @@ IV. Dell’avallo
 
 <sup>3</sup> L’avallante che paga la cambiale acquista i diritti ad essa inerenti contro l’avallato e contro coloro che sono obbligati cambiariamente verso quest’ultimo.
 
-V. Della scadenza
+##### V. Della scadenza
 
 ###### 1. In genere
 
@@ -13376,7 +13385,7 @@ a giorno fisso.
 
 <sup>4</sup> Queste disposizioni non si applicano se da clausola della cambiale o anche dalle sole enunciazioni del titolo risulti l’intenzione di adottare norme diverse.
 
-VI. Del pagamento
+##### VI. Del pagamento
 
 ###### 1. Presentazione per il pagamento
 
@@ -13424,7 +13433,7 @@ VI. Del pagamento
 
 Se la cambiale non è presentata per il pagamento nel termine fissato dall’articolo 1028, qualsiasi debitore ha facoltà di depositare la somma presso l’autorità competente, a spese, rischio e pericolo del portatore del titolo.
 
-VII. Del regresso per mancata accettazione <br>o per mancato pagamento
+##### VII. Del regresso per mancata accettazione <br>o per mancato pagamento
 
 ###### 1. Regresso del portatore
 
@@ -13648,7 +13657,7 @@ In caso di regresso dopo un’accettazione parziale, chi paga la somma per la qu
 
 <sup>3</sup> Siffatta azione non può per contro esercitarsi contro i giranti, la cui obbligazione cambiaria è estinta.
 
-VIII. Del trasferimento della provvista
+##### VIII. Del trasferimento della provvista
 
 ###### Art. 1053
 
@@ -13658,7 +13667,7 @@ VIII. Del trasferimento della provvista
 
 <sup>3</sup> Tosto che il fallimento sia stato pubblicato o la cessione sia stata notificata al trattario, questi può pagare soltanto al portatore debitamente legittimato, contro restituzione della cambiale.
 
-IX. Dell’intervento
+##### IX. Dell’intervento
 
 ###### 1. Disposizioni generali
 
@@ -13742,7 +13751,7 @@ Il portatore che rifiuta il pagamento per intervento perde il regresso contro co
 
 <sup>3</sup> Se più persone offrono il pagamento per intervento, è preferita quella il cui pagamento libera il maggior numero di obbligati. Chi scientemente interviene in contrasto con questa disposizione perde il regresso contro coloro che sarebbero stati liberati.
 
-X. Dei duplicati e delle copie
+##### X. Dei duplicati e delle copie
 
 ###### 1. Dei duplicati
 
@@ -13797,13 +13806,13 @@ X. Dei duplicati e delle copie
 
 <sup>3</sup> Se l’originale dopo l’ultima girata apposta prima che la copia sia stata fatta, porti la clausola «da qui la girata non vale che sulla copia» od ogni altra formula equivalente, la girata fatta ulteriormente sull’originale è nulla.
 
-XI. Delle alterazioni
+##### XI. Delle alterazioni
 
 ###### Art. 1068
 
 In caso di alterazione del testo della cambiale chi ha firmato dopo l’alterazione risponde nei termini del testo alterato. Chi ha firmato prima risponde nei termini del testo originario.
 
-XII. Della prescrizione
+##### XII. Della prescrizione
 
 ###### 1. Termini
 
@@ -13831,7 +13840,7 @@ La prescrizione è interrotta mediante promovimento dell’azione, presentazione
 
 <sup>2</sup> Coll’interruzione incomincia a decorrere una nuova prescrizione di eguale durata.
 
-XIII. Dell’ammortamento
+##### XIII. Dell’ammortamento
 
 ###### 1. Misure <br>provvisionali
 
@@ -13911,7 +13920,7 @@ Qualora siano resi verosimili il possesso e lo smarrimento della cambiale, il gi
 
 <sup>2</sup> L’acquirente in buona fede della cambiale ha il diritto di essere soddisfatto sulla garanzia. Questa è svincolata quando la cambiale sia annullata o si estinguano altrimenti i diritti da essa derivanti.
 
-XIV. Disposizioni generali
+##### XIV. Disposizioni generali
 
 ###### 1. Termini
 
@@ -13958,7 +13967,7 @@ Non sono ammessi giorni di rispetto né legali né giudiziari.
 
 <sup>3</sup> La firma del cieco deve essere autenticata.
 
-XV. Del conflitto delle leggi
+##### XV. Del conflitto delle leggi
 
 ###### 1. Capacità di obbligarsi in via cambiaria
 
@@ -15648,6 +15657,8 @@ Il Consiglio federale determina l’entrata in vigore.
 4\. La presente legge abroga tutte le disposizioni ad essa contrarie, in particolare l’ordinanza del Consiglio federale del 20 febbraio 1918[^disposizioni_finali_del_capo_secondo_del-6] sulla comunione dei creditori nei prestiti per obbligazioni.
 
 5\. Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
+
+Indice
 
 [^disposizioni_finali_del_capo_secondo_del-2]: Questo art. ha ora un nuovo testo.
 [^disposizioni_finali_del_capo_secondo_del-3]: Testo inserito nel presente Codice.
