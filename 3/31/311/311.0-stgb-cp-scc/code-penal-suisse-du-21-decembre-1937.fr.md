@@ -3,17 +3,19 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19980101/fr"
-version_date: "1998-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19980401/fr"
+version_date: "1998-04-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
 source_format: "docx"
 ---
 
+(Etat le 24 mars 1998)311.0
+
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 14 octobre 1997)
+du 21 décembre 1937 (Etat le 24 mars 1998)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -66,7 +68,7 @@ s’il a subi la peine prononcée contre lui à l’étranger, si cette peine lu
 
 ###### Art. 4[^art_4-1]
 
-<sup>1</sup> Le présent code est applicable à quiconque, à l’étranger, aura commis un crime ou un délit contre l’Etat (art. 265, 266, 266bis, 267, 268, 270, 271, 275, 275bis, 275ter, se sera rendu coupable d’espionnage (art. 272 à 274 ou aura porté atteinte à la sécurité militaire (art. 276 et 277.
+<sup>1</sup> Le présent code est applicable à quiconque, à l’étranger, aura commis un crime ou un délit contre l’Etat (art. 265, 266, 266bis, 267, 268, 270, 271, 275, 275bis, 275ter), se sera rendu coupable d’espionnage (art. 272 à 274 ou aura porté atteinte à la sécurité militaire (art. 276 et 277).
 
 <sup>2</sup> Si, à raison de cette infraction, l’auteur a subi, totalement ou partiellement, une peine à l’étranger, le juge suisse imputera la peine subie sur la peine à prononcer.
 
@@ -150,7 +152,7 @@ N’est pas punissable celui qui, étant atteint d’une maladie mentale, de fai
 
 ###### Art. 11[^art_11-1]
 
-Le juge pourra atténuer librement la peine (art. 66, si, par suite d’un trouble dans sa santé mentale ou dans sa conscience, ou par suite d’un développement mental incomplet, le délinquant, au moment d’agir, ne possédait pas pleinement la faculté d’apprécier le caractère illicite de son acte ou de se déterminer d’après cette appréciation. Les mesures prévues aux articles 42 à 44 et 100bis sont réservées.
+Le juge pourra atténuer librement la peine (art. 66), si, par suite d’un trouble dans sa santé mentale ou dans sa conscience, ou par suite d’un développement mental incomplet, le délinquant, au moment d’agir, ne possédait pas pleinement la faculté d’apprécier le caractère illicite de son acte ou de se déterminer d’après cette appréciation. Les mesures prévues aux articles 42 à 44 et 100bis sont réservées.
 
 [^art_11-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
 
@@ -198,7 +200,7 @@ Les dispositions des articles 10 et 11 ne seront pas applicables si l’inculpé
 
 ###### Art. 20
 
-La peine pourra être atténuée librement par le juge (art. 66 à l’égard de celui qui a commis un crime ou un délit alors qu’il avait des raisons suffisantes de se croire en droit d’agir. Le juge pourra aussi exempter le prévenu de toute peine.
+La peine pourra être atténuée librement par le juge (art. 66) à l’égard de celui qui a commis un crime ou un délit alors qu’il avait des raisons suffisantes de se croire en droit d’agir. Le juge pourra aussi exempter le prévenu de toute peine.
 
 ##### 4. Degrés de réalisation.
 
@@ -206,7 +208,7 @@ La peine pourra être atténuée librement par le juge (art. 66 à l’égard de
 
 ###### Art. 21
 
-<sup>1</sup> La peine pourra être atténuée (art. 65 à l’égard de celui qui aura commencé l’exécution d’un crime ou d’un délit, sans toutefois poursuivre jusqu’au bout son activité coupable.
+<sup>1</sup> La peine pourra être atténuée (art. 65) à l’égard de celui qui aura commencé l’exécution d’un crime ou d’un délit, sans toutefois poursuivre jusqu’au bout son activité coupable.
 
 <sup>2</sup> Celui qui, de son propre mouvement, aura renoncé à poursuivre jusqu’au bout son activité coupable pourra être exempté de toute peine pour sa tentative.
 
@@ -214,15 +216,15 @@ La peine pourra être atténuée librement par le juge (art. 66 à l’égard de
 
 ###### Art. 22
 
-<sup>1</sup> La peine pourra être atténuée (art. 65 à l’égard de celui qui aura poursuivi jusqu’au bout son activité coupable, mais sans atteindre le résultat nécessaire pour que le crime ou le délit soit consommé.
+<sup>1</sup> La peine pourra être atténuée (art. 65) à l’égard de celui qui aura poursuivi jusqu’au bout son activité coupable, mais sans atteindre le résultat nécessaire pour que le crime ou le délit soit consommé.
 
-<sup>2</sup> Le juge pourra atténuer librement la peine (art. 66 à l’égard de celui qui, de son propre mouvement, aura empêché ou contribué à empêcher que le résultat ne se produise.
+<sup>2</sup> Le juge pourra atténuer librement la peine (art. 66) à l’égard de celui qui, de son propre mouvement, aura empêché ou contribué à empêcher que le résultat ne se produise.
 
 ###### Délit <br>impossible
 
 ###### Art. 23
 
-<sup>1</sup> Le juge pourra atténuer librement la peine (art. 66 à l’égard de celui qui aura tenté de commettre un crime ou un délit par un moyen ou contre un objet de nature telle que la perpétration de cette infraction était absolument impossible.
+<sup>1</sup> Le juge pourra atténuer librement la peine (art. 66) à l’égard de celui qui aura tenté de commettre un crime ou un délit par un moyen ou contre un objet de nature telle que la perpétration de cette infraction était absolument impossible.
 
 <sup>2</sup> Il pourra exempter le prévenu de toute peine si ce dernier a agi par défaut d’intelligence.
 
@@ -240,7 +242,7 @@ La peine pourra être atténuée librement par le juge (art. 66 à l’égard de
 
 ###### Art. 25
 
-La peine pourra être atténuée (art. 65 à l’égard de celui qui aura intentionnellement prêté assistance pour commettre un crime ou un délit.
+La peine pourra être atténuée (art. 65) à l’égard de celui qui aura intentionnellement prêté assistance pour commettre un crime ou un délit.
 
 ###### Circonstances personnelles
 
@@ -248,27 +250,33 @@ La peine pourra être atténuée (art. 65 à l’égard de celui qui aura intent
 
 Les relations, qualités et circonstances personnelles spéciales dont l’effet est d’augmenter, de diminuer ou d’exclure la peine, n’auront cet effet qu’à l’égard de l’auteur, instigateur ou complice qu’elles concernent.
 
-##### 6. Responsa- <br>bilité de la presse
+##### 6. Punissabilité des médias
 
 ###### Art. 27[^art_27-1]
 
-1\. Lorsqu’une infraction aura été commise par la voie de la presse et consommée par la publication elle-même, l’auteur de l’écrit en sera seul responsable, sous réserve des dispositions ci-après.
+<sup>1</sup> Lorsqu'une infraction aura été commise et consommée sous forme de publication par un média, l'auteur sera seul punissable, sous réserve des dispositions suivantes.
 
-2\. S’il s’agit d’un imprimé non périodique et si l’auteur de l’écrit ne peut être découvert, ou si la publication a été faite à son insu ou contre sa volonté, l’éditeur ou, à son défaut, l’imprimeur sera puni comme auteur de l’infraction.
+<sup>2</sup> Si l'auteur ne peut être découvert ou qu'il ne peut être traduit en Suisse devant un tribunal, le rédacteur responsable est punissable en vertu de l'article 322bis. A défaut de rédacteur, la personne responsable de la publication en cause est punissable en vertu de ce même article.
 
-3\. Si l’auteur d’un article paru dans un journal ou un périodique ne peut être découvert ou ne peut être traduit en Suisse devant un tribunal, ou si l’article a été publié à son insu ou contre sa volonté, le rédacteur signant comme responsable sera puni comme auteur de l’infraction.
+<sup>3</sup> Si la publication a eu lieu à l'insu de l'auteur ou contre sa volonté, le rédacteur ou, à défaut, la personne responsable de la publication, est punissable comme auteur de l'infraction.
 
-Le rédacteur n’est pas tenu de nommer l’auteur de l’article. Pour découvrir le nom de ce dernier, aucune des mesures de coercition prévues par la loi de procédure ne pourra être employée contre le rédacteur, ni contre l’imprimeur ou son personnel, ni contre l’administrateur-gérant ou l’éditeur du journal ou du périodique.
+<sup>4</sup> L'auteur d'un compte rendu véridique de débats publics ou de déclarations officielles d'une autorité n'encourra aucune peine.
 
-4\. Si la personne qui a envoyé une insertion faite dans une feuille d’annonces, ou dans la partie d’un journal ou d’un périodique réservée aux annonces ne peut être découverte, la personne désignée comme responsable des annonces, ou, à son défaut, l’éditeur ou l’imprimeur, sera puni comme auteur de l’infraction.
+[^art_27-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852 856; FF 1996 IV 533).
 
-Quand la personne désignée comme responsable des annonces est condamnée à une amende, l’éditeur en répond aussi.
+##### Protection des sources
 
-5\. L’auteur d’un compte rendu véridique des débats publics d’une autorité n’encourra aucune peine.
+###### Art. 27bis[^art_27bis-1]
 
-6\. Les dispositions du chiffre 3, 2e alinéa, ne sont pas applicables en matière de haute trahison, d’atteinte à l’indépendance de la Confédération et de trahison diplomatique (art. 265 à 267, en matière d’infractions consistant à soutenir des entreprises et menées de l’étranger contre la sécurité de la Suisse (art. 266bis en matière d’espionnage (art. 272 à 274, d’atteinte à l’ordre constitutionnel (art. 275, de propagande subversive (art. 275bis, de groupements illicites (art. 275ter et d’atteinte à la sécurité militaire (art. 276 et 277.
+<sup>1</sup> Les personnes qui, à titre professionnel, participent à la publication d'informations dans la partie rédactionnelle d'un média à caractère périodique et leurs auxiliaires n'encourront aucune peine et ne feront l'objet d'aucune mesure de coercition fondée sur le droit de procédure s'ils refusent de témoigner sur l'identité de l'auteur ou sur le contenu et les sources de leurs informations.
 
-[^art_27-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
+<sup>2</sup> Le 1er alinéa n'est pas applicable si le juge constate que:
+
+- a. le témoignage est nécessaire pour prévenir une atteinte imminente à la vie ou à l'intégrité corporelle d'une personne, ou que
+- b. à défaut du témoignage, un homicide au sens des articles 111 à 113 ou un autre crime réprimé par une peine minimale de trois ans de réclusion ou un délit au sens des articles 187, 189, 190, 191, 197, ch. 3, 260ter, 288, 305bis, 305ter, 315 et 316, ainsi que de l'article 19, chiffre 2, de la loi fédérale du 3 octobre 1951[^art_27bis-2] sur les stupéfiants, ne pourront être élucidés ou la personne inculpée d'un tel acte ne pourra être arrêtée.
+
+[^art_27bis-1]: Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852 856; FF 1996 IV 533).
+[^art_27bis-2]: RS 812.121
 
 ##### 7. Plainte <br>du lésé.
 
@@ -324,7 +332,7 @@ Ne constitue pas une infraction l’acte ordonné par la loi, ou par un devoir d
 
 <sup>1</sup> Celui qui est attaqué sans droit ou menacé sans droit d’une attaque imminente a le droit de repousser l’attaque par des moyens proportionnés aux circonstances; le même droit appartient aux tiers.
 
-<sup>2</sup> Si celui qui repousse une attaque a excédé les bornes de la légitime défense, le juge atténuera librement la peine (art. 66; si cet excès provient d’un état excusable d’excitation ou de saisissement causé par l’attaque, aucune peine ne sera encourue.
+<sup>2</sup> Si celui qui repousse une attaque a excédé les bornes de la légitime défense, le juge atténuera librement la peine (art. 66); si cet excès provient d’un état excusable d’excitation ou de saisissement causé par l’attaque, aucune peine ne sera encourue.
 
 ###### Etat <br>de nécessité
 
@@ -332,9 +340,9 @@ Ne constitue pas une infraction l’acte ordonné par la loi, ou par un devoir d
 
 1\. Lorsqu’un acte aura été commis pour préserver d’un danger imminent et impossible à détourner autrement un bien appartenant à l’auteur de l’acte, notamment la vie, l’intégrité corporelle, la liberté, l’honneur, le patrimoine, cet acte ne sera pas punissable si le danger n’était pas imputable à une faute de son auteur et si, dans les circonstances où l’acte a été commis, le sacrifice du bien menacé ne pouvait être raisonnablement exigé de l’auteur de l’acte.
 
-Si le danger était imputable à une faute de ce dernier ou si, dans les circonstances où l’acte a été commis, le sacrifice du bien menacé pouvait être raisonnablement exigé de l’auteur de l’acte, le juge atténuera librement la peine (art. 66.
+Si le danger était imputable à une faute de ce dernier ou si, dans les circonstances où l’acte a été commis, le sacrifice du bien menacé pouvait être raisonnablement exigé de l’auteur de l’acte, le juge atténuera librement la peine (art. 66).
 
-2\. Lorsqu’un acte aura été commis pour préserver d’un danger imminent et impossible à détourner autrement un bien appartenant à autrui, notamment la vie, l’intégrité corporelle, la liberté, l’honneur, le patrimoine, cet acte ne sera pas punissable. Si l’auteur pouvait se rendre compte que le sacrifice du bien menacé pouvait être raisonnablement exigé de celui auquel le bien appartenait, le juge atténuera librement la peine (art. 66.
+2\. Lorsqu’un acte aura été commis pour préserver d’un danger imminent et impossible à détourner autrement un bien appartenant à autrui, notamment la vie, l’intégrité corporelle, la liberté, l’honneur, le patrimoine, cet acte ne sera pas punissable. Si l’auteur pouvait se rendre compte que le sacrifice du bien menacé pouvait être raisonnablement exigé de celui auquel le bien appartenait, le juge atténuera librement la peine (art. 66).
 
 #### Titre troisième: <br>Peines, mesures de sûreté et autres mesures
 
@@ -414,7 +422,7 @@ L’autorité compétente examinera d’office si le détenu peut être libéré
 
 4\. Si, pendant le délai d’épreuve, le libéré commet une infraction pour laquelle il est condamné sans sursis à une peine privative de liberté de plus de trois mois, l’autorité compétente ordonnera sa réintégration dans l’établissement. Si le libéré est frappé d’une peine moins sévère ou prononcée avec sursis, l’autorité compétente pourra renoncer à la réintégration.
 
-Si, au mépris d’un avertissement formel de l’autorité compétente, <br>le libéré persiste à enfreindre une des règles de conduite à lui imposées, s’il se soustrait obstinément au patronage ou si, de toute autre manière, il trompe la confiance mise en lui, l’autorité compétente ordonnera la réintégration. Dans les cas de peu de gravité, elle pourra y renoncer.
+Si, au mépris d’un avertissement formel de l’autorité compétente, le libéré persiste à enfreindre une des règles de conduite à lui imposées, s’il se soustrait obstinément au patronage ou si, de toute autre manière, il trompe la confiance mise en lui, l’autorité compétente ordonnera la réintégration. Dans les cas de peu de gravité, elle pourra y renoncer.
 
 La détention pendant la procédure de réintégration sera imputée sur le solde de la peine.
 
@@ -440,7 +448,7 @@ Lorsque la loi prévoit alternativement l’emprisonnement ou l’amende, le jug
 
 3\. Le détenu sera astreint au travail. Il sera autorisé à se procurer lui-même une occupation appropriée. S’il n’y pourvoit pas, il devra exécuter le travail qui lui sera assigné.
 
-<br>Si les circonstances le justifient, le détenu pourra être affecté hors de l’établissement au travail qui lui sera assigné.[^art_39-3]
+Si les circonstances le justifient, le détenu pourra être affecté hors de l’établissement au travail qui lui sera assigné.[^art_39-3]
 
 [^art_39-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
 [^art_39-2]: Voir toutefois l'O (2) du 6 déc. 1982 relative au code pénal suisse (RS 311.02).
@@ -504,7 +512,7 @@ Si cela est nécessaire, le juge fera examiner l’état mental du délinquant.
 
 Après une durée égale à la moitié de la peine, mais d’au moins deux ans, l’interné qui s’est bien comporté pourra être occupé en dehors de l’établissement. Exceptionnellement, cet allégement pourra être accordé à d’autres internés, si leur état l’exige.
 
-4\. L’interné demeurera dans l’établissement pendant une durée égale aux deux tiers de la peine, mais d’au moins trois ans, déduction faite de la détention préventive imputée (art. 69.
+4\. L’interné demeurera dans l’établissement pendant une durée égale aux deux tiers de la peine, mais d’au moins trois ans, déduction faite de la détention préventive imputée (art. 69).
 
 L’autorité compétente ordonnera la libération conditionnelle pour trois ans au moment où le délai minimum fixé pour cette libération est écoulé, si l’internement ne paraît plus nécessaire; elle astreindra le libéré au patronage.
 
@@ -800,7 +808,7 @@ Le juge pourra renoncer totalement ou partiellement à la créance compensatrice
 
 L'autorité d'instruction pourra placer sous séquestre, en vue de l'exécution d'une créance compensatrice, des éléments du patrimoine de la personne concernée. Le séquestre ne crée pas de droit de préférence en faveur de l'Etat lors de l'exécution forcée de la créance compensatrice.
 
-3\. Le juge prononcera la confiscation de toutes les valeurs sur lesquelles une organisation criminelle exerce un pouvoir de disposition. Les valeurs appartenant à une personne qui a participé ou apporté son soutien à une organisation criminelle (art. 260ter sont présumées soumises, jusqu'à preuve du contraire, au pouvoir de disposition de l'organisation.
+3\. Le juge prononcera la confiscation de toutes les valeurs sur lesquelles une organisation criminelle exerce un pouvoir de disposition. Les valeurs appartenant à une personne qui a participé ou apporté son soutien à une organisation criminelle (art. 260ter) sont présumées soumises, jusqu'à preuve du contraire, au pouvoir de disposition de l'organisation.
 
 4\. Si le montant des valeurs soumises à confiscation ne peut être précisément déterminé ou si cette détermination requiert des moyens disproportionnés, le juge pourra procéder à une estimation.
 
@@ -841,7 +849,7 @@ L'autorité d'instruction pourra placer sous séquestre, en vue de l'exécution 
 
 ###### Art. 62
 
-Les peines prononcées et les mesures de sûreté sont inscrites au casier judiciaire (art. 359 à 364.
+Les peines prononcées et les mesures de sûreté sont inscrites au casier judiciaire (art. 359 à 364).
 
 ##### Chapitre deuxième: La fixation de la peine
 
@@ -879,7 +887,7 @@ lorsqu’un temps relativement long se sera écoulé depuis l’infraction et qu
 
 lorsque l’auteur était âgé de 18 à 20 ans et ne possédait pas encore pleinement la faculté d’apprécier le caractère illicite de son acte.[^art_64-1]
 
-[^art_64-1]: La dernière phrase est introduite par le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
+[^art_64-1]: Phrase introduite par le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
 
 ###### Effets de <br>l’atténuation
 
@@ -1103,7 +1111,7 @@ Dans ce cas, la radiation pourra être requise à l’expiration des délais sui
 
 ###### Art. 81[^art_81-1]
 
-<sup>1</sup> La remise de la peine par voie de grâce et l’exclusion de la conver <br>sion en cas d’amende sont assimilées à l’exécution.[^art_81-2]
+<sup>1</sup> La remise de la peine par voie de grâce et l’exclusion de la conversion en cas d’amende sont assimilées à l’exécution.[^art_81-2]
 
 <sup>2</sup> Si l’épreuve a été subie avec succès, le délai pour solliciter la réhabilitation court du jour de la libération conditionnelle; il est de cinq ans à compter de la libération définitive en cas d’internement visé à l’article 42.[^art_81-3]
 
@@ -1271,7 +1279,7 @@ L’assistance éducative vise à donner les soins, l’éducation, l’instruct
 
 ###### Art. 93ter[^art_93ter-1]
 
-<sup>1</sup> Au besoin après expertise, l’autorité d’exécution pourra transférer dans une maison de thérapie l’adolescent placé dans une maison d’éducation (art. 91 ou d’éducation au travail (art. 93bis, s’il se révèle extraordinairement difficile.
+<sup>1</sup> Au besoin après expertise, l’autorité d’exécution pourra transférer dans une maison de thérapie l’adolescent placé dans une maison d’éducation (art. 91) ou d’éducation au travail (art. 93bis), s’il se révèle extraordinairement difficile.
 
 <sup>2</sup> L’autorité d’exécution pourra transférer dans une maison de rééducation[^art_93ter-2] l’adolescent qui se révèle insupportable en maison d’éducation et ne peut être placé dans une maison de thérapie. Ce transfert peut être également ordonné à titre temporaire pour des raisons disciplinaires.
 
@@ -1282,7 +1290,7 @@ L’assistance éducative vise à donner les soins, l’éducation, l’instruct
 
 ###### Art. 94[^art_94-1]
 
-1\. Après un séjour dans un ou plusieurs établissements (art. 91, ch. 1, 93bis, 2e al., ou 93ter d’un an au moins et de deux ans au moins dans le cas prévu à l’article 91, chiffre 2, et si le but de la mesure paraît atteint, l’adolescent pourra être libéré conditionnellement par l’autorité d’exécution. La direction de l’établissement sera préalablement consultée. Un délai d’épreuve de six mois à trois ans sera imparti au libéré, avec astriction au patronage; des règles de conduite (art. 91, <br>ch. 1, 3e al. pourront lui être imposées.
+1\. Après un séjour dans un ou plusieurs établissements (art. 91, ch. 1, 93bis, 2e al., ou 93ter) d’un an au moins et de deux ans au moins dans le cas prévu à l’article 91, chiffre 2, et si le but de la mesure paraît atteint, l’adolescent pourra être libéré conditionnellement par l’autorité d’exécution. La direction de l’établissement sera préalablement consultée. Un délai d’épreuve de six mois à trois ans sera imparti au libéré, avec astriction au patronage; des règles de conduite (art. 91, <br>ch. 1, 3e al.) pourront lui être imposées.
 
 2\. Si, pendant le délai d’épreuve et au mépris d’un avertissement formel de l’autorité compétente, le libéré enfreint les règles de conduite à lui imposées ou abuse de toute autre manière de sa liberté, l’autorité d’exécution pourra lui donner un avertissement, lui imposer des règles de conduite, le réintégrer dans un établissement ou proposer à l’autorité de jugement de prendre une autre mesure.
 
@@ -1292,7 +1300,7 @@ Au besoin, l’autorité d’exécution pourra prolonger le délai d’épreuve 
 
 4\. Dès que les autres mesures prévues à l’article 91, chiffre 1, auront atteint leur but, l’autorité d’exécution y mettra fin.
 
-Si ce but n’est pas complètement atteint, elle pourra ordonner la libération conditionnelle, au besoin avec règles de conduite (art. 91, ch. 1, 3e al. et patronage. Le chiffre 2, 1er alinéa, est applicable par analogie. Règles de conduite et patronage seront rapportés dès qu’ils ne seront plus nécessaires.
+Si ce but n’est pas complètement atteint, elle pourra ordonner la libération conditionnelle, au besoin avec règles de conduite (art. 91, ch. 1, 3e al.) et patronage. Le chiffre 2, 1er alinéa, est applicable par analogie. Règles de conduite et patronage seront rapportés dès qu’ils ne seront plus nécessaires.
 
 5\. L’autorité d’exécution abrogera le placement dans une maison d’éducation ordonné en application de l’article 91, chiffre 2, au plus tard lorsque l’adolescent atteint l’âge de 25 ans révolus et les autres mesures lorsqu’il atteint l’âge de 22 ans révolus.
 
@@ -1322,7 +1330,7 @@ L’adolescent sera astreint à un travail approprié et soumis à une action é
 
 Toute détention qui n’a pas été mise à exécution pendant trois ans ne pourra plus être exécutée.
 
-4\. Lorsque le condamné à la détention aura subi les deux tiers de sa peine, mais au moins un mois, l’autorité d’exécution pourra le libérer conditionnellement, d’office ou sur requête, après avoir entendu le directeur de l’établissement. Elle fixera un délai d’épreuve de six mois au moins et de trois ans au plus, avec astriction à un patronage; elle pourra imposer des règles de conduite (art. 91, ch. 1, 3e al..
+4\. Lorsque le condamné à la détention aura subi les deux tiers de sa peine, mais au moins un mois, l’autorité d’exécution pourra le libérer conditionnellement, d’office ou sur requête, après avoir entendu le directeur de l’établissement. Elle fixera un délai d’épreuve de six mois au moins et de trois ans au plus, avec astriction à un patronage; elle pourra imposer des règles de conduite (art. 91, ch. 1, 3e al.).
 
 5\. Si, pendant le délai d’épreuve et au mépris d’un avertissement formel de l’autorité compétente, le libéré enfreint une des règles de conduite à lui imposées ou trompe de toute autre manière la confiance mise en lui, l’autorité d’exécution ordonnera la réintégration. Dans les cas de peu de gravité, elle pourra se borner à un avertissement, à lui imposer d’autres règles de conduite et à prolonger le délai d’épreuve au plus de la moitié de la durée primitivement fixée.
 
@@ -1336,7 +1344,7 @@ Si l’épreuve est subie avec succès, la libération est définitive. L’auto
 
 1\. L’autorité de jugement pourra suspendre l’exécution de la détention et de l’amende, en impartissant un délai d’épreuve de six mois à trois ans, si le comportement et le caractère de l’adolescent font prévoir qu’il ne commettra plus d’autres infractions, en particulier s’il n’en a commis auparavant aucune ou si elles étaient de très peu de gravité.
 
-2\. Sauf circonstances particulières justifiant l’exception, l’adolescent sera astreint au patronage. Des règles de conduite (art. 91, ch. 1, 3e al. pourront lui être imposées.
+2\. Sauf circonstances particulières justifiant l’exception, l’adolescent sera astreint au patronage. Des règles de conduite (art. 91, ch. 1, 3e al.) pourront lui être imposées.
 
 3\. L’autorité de jugement ordonnera l’exécution de la peine si, pendant le délai d’épreuve et au mépris d’un avertissement formel de l’autorité compétente, le condamné contrevient à une des règles de conduite à lui imposées ou trompe de toute autre manière la confiance mise en lui.
 
@@ -1350,7 +1358,7 @@ Dans les cas de peu de gravité, au lieu d’ordonner l’exécution, l’autori
 
 ###### Art. 97[^art_97-1]
 
-<sup>1</sup> L’autorité de jugement pourra ajourner sa décision lorsqu’il lui est impossible d’établir avec certitude si l’adolescent doit être l’objet d’une mesure ou d’une peine. Elle fixera un délai d’épreuve de six mois à trois ans au plus et pourra imposer des règles de conduite (art. 91, ch. 1, 3e al.. L’évolution ultérieure de l’adolescent sera suivie.
+<sup>1</sup> L’autorité de jugement pourra ajourner sa décision lorsqu’il lui est impossible d’établir avec certitude si l’adolescent doit être l’objet d’une mesure ou d’une peine. Elle fixera un délai d’épreuve de six mois à trois ans au plus et pourra imposer des règles de conduite (art. 91, ch. 1, 3e al.). L’évolution ultérieure de l’adolescent sera suivie.
 
 <sup>2</sup> Si l’adolescent ne subit pas l’épreuve avec succès, l’autorité de jugement prononcera la détention ou l’amende ou l’une des mesures prévues.
 
@@ -1637,7 +1645,7 @@ Si la personne enceinte est incapable de discernement, le consentement écrit de
 
 Dans ce cas, le médecin traitant doit, dans les vingt-quatre heures après l’opération, aviser l’autorité compétente du canton dans lequel l’opération a eu lieu.
 
-3\. Si la grossesse a été interrompue à cause d’un autre état de détresse grave dans lequel se trouvait la personne enceinte, le juge pourra atténuer librement la peine (art. 66.
+3\. Si la grossesse a été interrompue à cause d’un autre état de détresse grave dans lequel se trouvait la personne enceinte, le juge pourra atténuer librement la peine (art. 66).
 
 4\. Les dispositions de l’article 32 ne sont pas applicables.
 
@@ -1669,7 +1677,7 @@ sera puni de la réclusion pour dix ans au plus ou de l’emprisonnement pour si
 
 1\. Celui qui, intentionnellement, aura fait subir à une personne une autre atteinte à l’intégrité corporelle ou à la santé sera, sur plainte, puni de l’emprisonnement.
 
-Dans les cas de peu de gravité, le juge pourra atténuer librement la peine (art. 66.
+Dans les cas de peu de gravité, le juge pourra atténuer librement la peine (art. 66).
 
 2\. La peine sera l’emprisonnement et la poursuite aura lieu d’office,
 
@@ -2164,7 +2172,7 @@ Le créancier qui aura entraîné le débiteur à contracter des dettes à la l�
 
 ###### Art. 166
 
-Le débiteur qui aura contrevenu à l’obligation légale de tenir régulièrement ou de conserver ses livres de comptabilité, ou de dresser un bilan, de façon qu’il est devenu impossible d’établir sa situation ou de l’établir complètement, sera, s’il a été déclaré en faillite ou si un acte de défaut de biens a été dressé contre lui à la suite d’une saisie pratiquée en vertu de l’article 43 de la loi fédérale du 11 avril 1889[^art_166-1] sur la poursuite pour dettes et la faillite (LP, puni de l’emprisonnement ou de l’amende.
+Le débiteur qui aura contrevenu à l’obligation légale de tenir régulièrement ou de conserver ses livres de comptabilité, ou de dresser un bilan, de façon qu’il est devenu impossible d’établir sa situation ou de l’établir complètement, sera, s’il a été déclaré en faillite ou si un acte de défaut de biens a été dressé contre lui à la suite d’une saisie pratiquée en vertu de l’article 43 de la loi fédérale du 11 avril 1889[^art_166-1] sur la poursuite pour dettes et la faillite (LP), puni de l’emprisonnement ou de l’amende.
 
 [^art_166-1]: RS 281.1
 
@@ -2224,7 +2232,7 @@ sera puni de l’emprisonnement.
 
 ###### Art. 171bis
 
-<sup>1</sup> Lorsque la faillite est révoquée (art. 195 LP[^art_171bis-1], l'autorité compétente pourra renoncer à une poursuite pénale, à un renvoi devant le tribunal ou au prononcé d'une peine.
+<sup>1</sup> Lorsque la faillite est révoquée (art. 195 LP[^art_171bis-1]), l'autorité compétente pourra renoncer à une poursuite pénale, à un renvoi devant le tribunal ou au prononcé d'une peine.
 
 <sup>2</sup> Lorsqu'un concordat judiciaire a été conclu, le premier alinéa n'est applicable que si le débiteur ou le tiers au sens des articles 163, chiffre 2 et 164, chiffre 2, a déployé des efforts particuliers d'ordre économique et a ainsi facilité son aboutissement.
 
@@ -2258,7 +2266,7 @@ Lorsque, dans le présent titre, seule une peine privative de liberté est prév
 
 <sup>1</sup> Si l'acte ne visait qu'un élément patrimonial de faible valeur ou un dommage de moindre importance, l'auteur sera, sur plainte, puni des arrêts ou de l'amende.
 
-<sup>2</sup> Cette disposition n'est pas applicable au vol qualifié (art. 139, ch. 2 et 3, au brigandage ainsi qu'à l'extorsion et au chantage.
+<sup>2</sup> Cette disposition n'est pas applicable au vol qualifié (art. 139, ch. 2 et 3), au brigandage ainsi qu'à l'extorsion et au chantage.
 
 ### Titre troisième: <br>Infractions contre l’honneur et contre le domaine secret <br>ou le domaine privé[^titre_troisième_infractions_contre_l_hon-1]
 
@@ -2424,7 +2432,7 @@ Celui qui, par méchanceté ou par espièglerie, aura utilisé abusivement une i
 
 ###### Art. 179octies[^art_179octies-1]
 
-<sup>1</sup> N’est pas punissable celui qui, dans l’exercice d’une attribution que lui confère expressément la loi, ordonne des mesures officielles de surveillance de la correspondance postale et des télécommunications de personnes déterminées ou prescrit l’utilisation d’appareils techniques de surveillance (art. 179bis et s., à condition qu’il demande immédiatement l’approbation du juge compétent.
+<sup>1</sup> N’est pas punissable celui qui, dans l’exercice d’une attribution que lui confère expressément la loi, ordonne des mesures officielles de surveillance de la correspondance postale et des télécommunications de personnes déterminées ou prescrit l’utilisation d’appareils techniques de surveillance (art. 179bis et s.), à condition qu’il demande immédiatement l’approbation du juge compétent.
 
 <sup>2</sup> L’approbation visée au 1er alinéa peut être donnée aux fins de poursuivre ou de prévenir un crime ou un délit dont la gravité ou la particularité justifie l’intervention.
 
@@ -2499,7 +2507,7 @@ sera puni de la réclusion.
 
 3\. Dans les cas particulièrement graves, notamment lorsque l’acte a été dirigé contre un grand nombre de personnes, le juge pourra prononcer la réclusion à vie.
 
-4\. Lorsque l’auteur a renoncé à la contrainte et libéré la victime, la peine pourra être atténuée (art. 65.
+4\. Lorsque l’auteur a renoncé à la contrainte et libéré la victime, la peine pourra être atténuée (art. 65).
 
 5\. Est également punissable celui qui aura commis l’infraction à l’étranger, s’il est arrêté en Suisse et n’est pas extradé. L’article 6, chiffre 2, est applicable.
 
@@ -3153,7 +3161,7 @@ Celui qui aura jeté l'alarme dans la population par la menace ou l'annonce fall
 
 #### Actes <br>préparatoires délictueux
 
-##### Art 260*bis*[^art_260bis-1]
+##### Art 260bis[^art_260bis-1]
 
 <sup>1</sup> Sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement, celui qui aura pris, conformément à un plan, des dispositions concrètes d’ordre technique ou d’organisation, dont la nature et l’ampleur indiquent qu’il s’apprêtait à passer à l’exécution de l’un des actes suivants:
 
@@ -3176,7 +3184,7 @@ celui qui aura soutenu une telle organisation dans son activité criminelle,
 
 sera puni de la réclusion pour cinq ans au plus ou de l'emprisonnement.
 
-2\. Le juge pourra atténuer librement la peine (art. 66 à l'égard de celui qui se sera efforcé d'empêcher la poursuite de l'activité criminelle de l'organisation.
+2\. Le juge pourra atténuer librement la peine (art. 66) à l'égard de celui qui se sera efforcé d'empêcher la poursuite de l'activité criminelle de l'organisation.
 
 3\. Est également punissable celui qui aura commis l'infraction à l'étranger si l'organisation exerce ou doit exercer son activité criminelle en tout ou en partie en Suisse. L'article 3, chiffre 1, 2e alinéa, est applicable.
 
@@ -3291,7 +3299,7 @@ Dans les cas graves, le juge pourra prononcer la réclusion à vie.
 
 ###### Art. 267
 
-1\. Celui qui, intentionnellement, aura révélé ou rendu accessible à un Etat étranger, à l’un de ses agents ou au public un secret que l’intérêt de la Confédération commandait de garder,
+1\. Celui qui, intentionnellement, aura révélé ou rendu accessible à un Etat étranger ou à l'un de ses agents un secret que l'intérêt de la Confédération commandait de garder,[^art_267-1]
 
 celui qui aura falsifié, détruit, fait disparaître ou soustrait des titres ou des moyens de preuve relatifs à des rapports de droit entre la Confédération ou un canton et un Etat étranger et aura ainsi, intentionnellement, compromis des intérêts de la Confédération ou d’un canton,
 
@@ -3299,7 +3307,13 @@ celui qui, en sa qualité de représentant de la Confédération, aura intention
 
 sera puni de la réclusion ou de l’emprisonnement pour un à cinq ans.
 
-2\. La peine sera l’emprisonnement ou l’amende si le délinquant a agi par négligence.
+2\. Celui qui, intentionnellement, aura révélé ou rendu accessible au public un secret que l'intérêt de la Confédération commandait de garder, sera puni de la réclusion pour cinq ans au plus ou de l'emprisonnement.[^art_267-2]
+
+3\. La peine sera l’emprisonnement ou l’amende si le délinquant a agi par négligence.[^art_267-3]
+
+[^art_267-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852 856; FF 1996 IV 533).
+[^art_267-2]: Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852 856; FF 1996 IV 533).
+[^art_267-3]: Anciennement ch. 2.
 
 ##### Déplacement <br>de bornes officielles
 
@@ -3581,6 +3595,10 @@ Celui qui ne se sera pas conformé à une décision à lui signifiée, sous la m
 
 <sup>2</sup> La complicité est punissable.
 
+<sup>3</sup> Le juge pourra renoncer à toute peine si le secret livré à la publicité est de peu d'importance.[^art_293-1]
+
+[^art_293-1]: Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852 856; FF 1996 IV 533).
+
 #### Infraction à l’interdiction d’exercer une profession
 
 ##### Art. 294
@@ -3706,7 +3724,9 @@ sera puni de l’emprisonnement ou de l’amende.
 [^art_305-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
 [^art_305-2]: Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530 1534; FF 1980 I 1216).
 
-#### Blanchissage d’argent
+#### Blanchiment d’argent[^blanchiment_d_argent-1]
+
+[^blanchiment_d_argent-1]: Nouvelle teneur selon l’art. 43 de la loi du 10 oct. 1997 sur le blanchiment d’argent, en vigueur depuis le 1er avril 1998 (RS 955.0).
 
 ##### Art. 305bis[^art_305bis-1]
 
@@ -3719,13 +3739,14 @@ sera puni de l’emprisonnement ou de l’amende.
 Le cas est grave, notamment lorsque le délinquant:
 
 - a. Agit comme membre d’une organisation criminelle;
-- b. Agit comme membre d’une bande formée pour se livrer de manière systématique au blanchissage d’argent;
+- b. Agit comme membre d’une bande formée pour se livrer de manière systématique au blanchiment d’argent[^art_305bis-2];
 - c. Réalise un chiffre d’affaires ou un gain importants en faisant métier de blanchir de l’argent.
 
-3\. Le délinquant est aussi punissable lorsque l’infraction principale a été commise à l’étranger et lorsqu’elle est aussi punissable dans l’Etat où elle a été commise.[^art_305bis-2]
+3\. Le délinquant est aussi punissable lorsque l’infraction principale a été commise à l’étranger et lorsqu’elle est aussi punissable dans l’Etat où elle a été commise.[^art_305bis-3]
 
 [^art_305bis-1]: Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er août 1990 (RO 1990 1077 1078; FF 1989 II 961).
-[^art_305bis-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
+[^art_305bis-2]: Nouvelle teneur selon l’art. 43 de la loi du 10 oct. 1997 sur le blanchiment d’argent, en vigueur depuis le 1er avril 1998 (RS 955.0).
+[^art_305bis-3]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
 
 #### Défaut <br>de vigilance <br>en matière d’opérations financières et droit de communication[^défautde_vigilanceen_matière_d_opération-1]
 
@@ -3762,9 +3783,9 @@ Le cas est grave, notamment lorsque le délinquant:
 
 ##### Art. 308
 
-<sup>1</sup> Si l’auteur d’un crime ou d’un délit prévu aux articles 303, 304, 306 et 307 a rectifié sa fausse dénonciation ou sa fausse déclaration de son propre mouvement et avant qu’il en soit résulté un préjudice pour les droits d’autrui, le juge pourra atténuer librement la peine (art. 66; il pourra aussi exempter le délinquant de toute peine.
+<sup>1</sup> Si l’auteur d’un crime ou d’un délit prévu aux articles 303, 304, 306 et 307 a rectifié sa fausse dénonciation ou sa fausse déclaration de son propre mouvement et avant qu’il en soit résulté un préjudice pour les droits d’autrui, le juge pourra atténuer librement la peine (art. 66); il pourra aussi exempter le délinquant de toute peine.
 
-<sup>2</sup> Si l’auteur d’un crime ou d’un délit prévu aux articles 306 et 307 a fait une déclaration fausse parce que, en disant la vérité, il se serait exposé ou aurait exposé l’un de ses proches à une poursuite pénale le juge pourra atténuer librement la peine (art. 66.
+<sup>2</sup> Si l’auteur d’un crime ou d’un délit prévu aux articles 306 et 307 a fait une déclaration fausse parce que, en disant la vérité, il se serait exposé ou aurait exposé l’un de ses proches à une poursuite pénale le juge pourra atténuer librement la peine (art. 66).
 
 #### Affaires administratives
 
@@ -3930,19 +3951,25 @@ La révélation demeure punissable alors même que le détenteur du secret n’e
 
 [^art_321ter-1]: Introduit par le ch. 2 de l'annexe à la loi du 30 avril 1997 sur les télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 
-##### Contraventions <br>de presse
+#### Violation de l'obligation des médias de renseigner
 
-###### Art. 322
+##### Art. 322[^art_322-1]
 
-1\. Tout imprimé ne servant pas exclusivement aux besoins du trafic, à ceux du commerce et de l’industrie, ou à ceux de la vie de famille ou de société indiquera le nom de l’éditeur, le nom de l’imprimeur et le lieu d’impression.
+<sup>1</sup> Les entreprises de médias sont tenues d'indiquer immédiatement et par écrit à toute personne qui le demande l'adresse du siège de l'entreprise et l'identité du responsable de la publication (art. 27, 2e et 3e al.).
 
-Si ces indications font défaut, l’éditeur et l’imprimeur seront punis de l’amende.
+<sup>2</sup> Les journaux et les périodiques doivent en outre mentionner dans chaque édition l'adresse du siège de l'entreprise de médias, les participations importantes dans d'autres entreprises ainsi que le nom du rédacteur responsable. Lorsqu'un rédacteur n'est responsable que d'une partie du journal ou du périodique, il sera désigné comme rédacteur responsable de cette partie. Un rédacteur responsable sera désigné pour chaque partie du journal ou du périodique.
 
-2\. Tout journal ou périodique indiquera en outre le nom du rédacteur responsable.
+<sup>3</sup> En cas de violation du présent article, le chef de l'entreprise sera puni de l'amende. La désignation d'une personne interposée comme responsable de la publication (art. 27, 2e et 3e al.) est également punissable.
 
-Lorsqu’un rédacteur ne dirige qu’une partie du journal ou du périodique il doit être désigné comme rédacteur responsable de cette partie. Dans ce cas, un rédacteur responsable doit être désigné pour chaque partie du journal ou du périodique.
+[^art_322-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852 856; FF 1996 IV 533).
 
-A défaut de ces indications, ou si le rédacteur désigné comme responsable est une personne interposée, l’éditeur sera puni de l’amende.
+#### Défaut d'opposition à une publication constituant une infraction
+
+##### Art. 322bis[^art_322bis-1]
+
+La personne responsable au sens de l'article 27, 2e et 3e alinéas, d'une publication constituant une infraction sera punie de l'emprisonnement ou de l'amende si, intentionnellement, elle ne s'est pas opposée à la publication. Si elle a agi par négligence, la peine sera les arrêts ou l'amende.
+
+[^art_322bis-1]: Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852 856; FF 1996 IV 533).
 
 ### Titre dix-neuvième: <br>Contraventions à des dispositions du droit fédéral
 
@@ -3952,15 +3979,15 @@ A défaut de ces indications, ou si le rédacteur désigné comme responsable es
 
 Seront punis des arrêts ou de l'amende:
 
-1\. Le débiteur qui, avisé conformément à la loi, n'aura pas assisté en personne à une saisie ou à une prise d'inventaire et ne s'y sera pas fait représenter (art. 91, 1er al., ch. 1, 163, 2e al., 345, 1er al., LP[^art_323-2];
+1\. Le débiteur qui, avisé conformément à la loi, n'aura pas assisté en personne à une saisie ou à une prise d'inventaire et ne s'y sera pas fait représenter (art. 91, 1er al., ch. 1, 163, 2e al., 345, 1er al., LP[^art_323-2]);
 
-2\. Le débiteur qui, lors d'une saisie ou de l'exécution d'un séquestre, n'aura pas indiqué jusqu'à due concurrence tous les biens qui lui appartiennent, même ceux qui ne sont pas en sa possession, ainsi que ses créances et autres droits contre des tiers (art. 91, 1er al., ch. 2 et art. 275 LP;
+2\. Le débiteur qui, lors d'une saisie ou de l'exécution d'un séquestre, n'aura pas indiqué jusqu'à due concurrence tous les biens qui lui appartiennent, même ceux qui ne sont pas en sa possession, ainsi que ses créances et autres droits contre des tiers (art. 91, 1er al., ch. 2 et art. 275 LP);
 
-3\. Le débiteur qui, lors d'une prise d'inventaire, n'aura pas indiqué de façon complète tous les biens qui lui appartiennent, même ceux qui ne sont pas en sa possession, ainsi que ses créances et autres droits contre des tiers (art. 163, 2e al., 345, 1er al., LP;
+3\. Le débiteur qui, lors d'une prise d'inventaire, n'aura pas indiqué de façon complète tous les biens qui lui appartiennent, même ceux qui ne sont pas en sa possession, ainsi que ses créances et autres droits contre des tiers (art. 163, 2e al., 345, 1er al., LP);
 
-4\. Le failli qui n'aura pas indiqué tous ses biens à l'office des faillites, ou ne les aura pas mis à sa disposition (art. 222, 1er al., LP;
+4\. Le failli qui n'aura pas indiqué tous ses biens à l'office des faillites, ou ne les aura pas mis à sa disposition (art. 222, 1er al., LP);
 
-5\. Le failli qui, pendant la durée de la liquidation, ne sera pas resté à la disposition de l'administration de la faillite, à moins qu'il n'en ait été expressément dispensé (art. 229, 1er al., LP.
+5\. Le failli qui, pendant la durée de la liquidation, ne sera pas resté à la disposition de l'administration de la faillite, à moins qu'il n'en ait été expressément dispensé (art. 229, 1er al., LP).
 
 [^art_323-1]: Nouvelle teneur selon le ch. 8 de l'annexe à la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
 [^art_323-2]: RS 281.1
@@ -3971,13 +3998,13 @@ Seront punis des arrêts ou de l'amende:
 
 Seront punis de l'amende:
 
-1\. Toute personne adulte qui n'aura pas indiqué à l'office des faillites tous les biens d'un failli décédé ou en fuite avec lequel elle faisait ménage commun, ou ne les aura pas mis à la disposition de l'office (art. 222, 2e al., LP[^art_324-2];
+1\. Toute personne adulte qui n'aura pas indiqué à l'office des faillites tous les biens d'un failli décédé ou en fuite avec lequel elle faisait ménage commun, ou ne les aura pas mis à la disposition de l'office (art. 222, 2e al., LP[^art_324-2]);
 
-2\. Le débiteur d'un failli qui ne se sera pas annoncé dans le délai légal (art. 232, 2e al., ch. 3, LP;
+2\. Le débiteur d'un failli qui ne se sera pas annoncé dans le délai légal (art. 232, 2e al., ch. 3, LP);
 
-3\. Celui qui, soit en qualité de créancier gagiste, soit à tout autre titre, détient des biens appartenant à un failli et qui ne les aura pas mis à la disposition de l'office des faillites dans le délai légal (art. 232, 2e al., ch. 4, LP;
+3\. Celui qui, soit en qualité de créancier gagiste, soit à tout autre titre, détient des biens appartenant à un failli et qui ne les aura pas mis à la disposition de l'office des faillites dans le délai légal (art. 232, 2e al., ch. 4, LP);
 
-4\. Celui qui, en qualité de créancier gagiste, détient des biens appartenant à un failli et qui ne les aura pas remis aux liquidateurs à l'expiration du délai légal (art. 324, 2e al., LP;
+4\. Celui qui, en qualité de créancier gagiste, détient des biens appartenant à un failli et qui ne les aura pas remis aux liquidateurs à l'expiration du délai légal (art. 324, 2e al., LP);
 
 5\. Le tiers qui aura contrevenu à son obligation de renseigner et de remettre les objets conformément aux articles 57*a*, 1er alinéa, 91, 4e alinéa, 163, 2e alinéa, 222, 4e alinéa, et 345, 1er alinéa, de la LP.
 
@@ -4231,7 +4258,7 @@ Les crimes ou délits prévus au titre dixième et concernant les monnaies, le p
 
 Les crimes ou délits visés au titre onzième, en tant qu’il s’agit de titres fédéraux;
 
-Les infractions prévues à l’article 260bis ainsi qu’aux titres treizième à quinzième et au titre dix-septième en tant qu’elles ont été commises contre la Confédération, les autorités fédérales, contre la volonté populaire dans les élections, votations, demandes de référendum et initiatives fédérales, ou contre l’autorité ou la justice fédérale; les crimes ou délits prévus au titre seizième et les infractions commises par un fonctionnaire fédéral dans l’exercice de ses fonctions (titre dix-huitième; les contraventions prévues aux articles 329 à 331;
+Les infractions prévues à l’article 260bis ainsi qu’aux titres treizième à quinzième et au titre dix-septième en tant qu’elles ont été commises contre la Confédération, les autorités fédérales, contre la volonté populaire dans les élections, votations, demandes de référendum et initiatives fédérales, ou contre l’autorité ou la justice fédérale; les crimes ou délits prévus au titre seizième et les infractions commises par un fonctionnaire fédéral dans l’exercice de ses fonctions (titre dix-huitième); les contraventions prévues aux articles 329 à 331;
 
 Les crimes ou délits politiques qui sont la cause ou la suite de troubles par lesquels une intervention fédérale armée a été occasionnée.
 
@@ -4248,7 +4275,7 @@ Les crimes ou délits politiques qui sont la cause ou la suite de troubles par l
 
 Le Tribunal fédéral assisté du jury connaît:
 
-- a. Des cas de haute trahison envers la Confédération (art. 265;
+- a. Des cas de haute trahison envers la Confédération (art. 265);
 - b. [^art_341-1] Des cas de révolte ou de violence contre les autorités fédérales;
 - c. Des crimes ou délits visés aux articles 299 et 300;
 - d. Des crimes ou délits politiques qui sont la cause ou la suite de troubles par lesquels une intervention fédérale armée a été occasionnée;
@@ -4304,17 +4331,17 @@ Le jugement des contraventions peut être attribué à une autorité administrat
 
 [^art_346-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233). Voir aussi RO 57 1364.
 
-##### For en matière <br>de presse
+##### For en matière d'infractions commises par les médias
 
-###### Art. 347
+###### Art. 347[^art_347-1]
 
-<sup>1</sup> Pour les infractions commises en Suisse par la voie de la presse et dont les auteurs sont soumis à une responsabilité spéciale, la compétence appartient exclusivement à l’autorité du lieu où l’imprimé a été édité. Toutefois, si l’auteur de l’écrit est connu et s’il a sa résidence en Suisse, l’autorité du lieu où il a sa résidence est également compétente. Dans ce dernier cas, l’affaire est poursuivie au lieu où la première instruction a été ouverte.
+<sup>1</sup> Pour les infractions prévues à l'article 27 commises en Suisse, la compétence appartient à l'autorité du lieu où l'entreprise de médias a son siège. Si l'auteur est connu et qu'il réside en Suisse, l'autorité du lieu où il réside est également compétente. Dans ce cas, l'infraction sera poursuivie au lieu où la première instruction a été ouverte. En cas d'infractions poursuivies sur plainte, l'ayant droit peut choisir entre les deux fors.
 
-<sup>2</sup> Si le lieu d’édition est inconnu, l’autorité compétente est celle du lieu d’impression.
+<sup>2</sup> Si le for ne peut pas être déterminé selon le premier alinéa, la compétence appartient à l'autorité du lieu où le produit a été diffusé. Si la diffusion a eu lieu en plusieurs endroits, l'infraction sera poursuivie au lieu où la première instruction a été ouverte.
 
-<sup>3</sup> Si le lieu d’impression est aussi inconnu, l’autorité compétente est celle du lieu où l’imprimé a été répandu. Si l’imprimé a été répandu en différents lieux, l’autorité compétente est celle du lieu ou la première instruction a été ouverte.
+<sup>3</sup> S’il n’est pas possible de traduire l’inculpé devant la justice d’un des lieux ci-dessus, parce que le canton où il a sa résidence refuse la remise, l’autorité compétente est celle du lieu où l’inculpé a sa résidence.
 
-<sup>4</sup> S’il n’est pas possible de traduire l’inculpé devant la justice d’un des lieux ci-dessus, parce que le canton où il a sa résidence refuse la remise, l’autorité compétente est celle du lieu où l’inculpé a sa résidence.
+[^art_347-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852 856; FF 1996 IV 533).
 
 ##### For des <br>infractions commises <br>à l’étranger
 
@@ -4340,7 +4367,7 @@ Le jugement des contraventions peut être attribué à une autorité administrat
 
 Si les différentes infractions sont punies de la même peine, l’autorité compétente est celle du lieu où la première instruction a été ouverte.
 
-2\. Lorsqu’un inculpé, contrairement aux règles sur le concours d’infractions (art. 68, aura été condamné par plusieurs tribunaux à plusieurs peines privatives de liberté, le tribunal qui a prononcé la peine la plus grave fixera, à la requête du condamné, une peine d’ensemble.
+2\. Lorsqu’un inculpé, contrairement aux règles sur le concours d’infractions (art. 68), aura été condamné par plusieurs tribunaux à plusieurs peines privatives de liberté, le tribunal qui a prononcé la peine la plus grave fixera, à la requête du condamné, une peine d’ensemble.
 
 ##### Contestations <br>au sujet du for
 
@@ -4350,11 +4377,11 @@ S’il y a contestation sur l’attribution de la compétence entre les autorit�
 
 [^art_351-1]: Voir aussi l’art. 264 PP (RS 312.0).
 
-##### 2*a*. Entraide <br>en matière <br>de police <br>a. Système de recherche informatisé de police (RIPOL
+##### 2*a*. Entraide <br>en matière <br>de police <br>a. Système de recherche informatisé de police (RIPOL)
 
 ###### Art. 351bis[^art_351bis-1]
 
-<sup>1</sup> La Confédération gère, en coopération avec les cantons, un système de recherche informatisé de personnes et d’objets (RIPOL afin d’assister les autorités fédérales et cantonales dans l’accomplissement des tâches légales suivantes:
+<sup>1</sup> La Confédération gère, en coopération avec les cantons, un système de recherche informatisé de personnes et d’objets (RIPOL) afin d’assister les autorités fédérales et cantonales dans l’accomplissement des tâches légales suivantes:
 
 - a. Arrestation de personnes ou recherche de leur lieu de séjour dans le cadre d’une enquête pénale ou de l’exécution d’une peine ou d’une mesure;
 - b. Internement dans le cadre de l’exécution d’une mesure tutélaire ou privative de liberté à des fins d’assistance;
@@ -4399,7 +4426,7 @@ S’il y a contestation sur l’attribution de la compétence entre les autorit�
 
 ###### Art. 351ter[^art_351ter-1]
 
-<sup>1</sup> L’Office fédéral de la police[^art_351ter-2] assume les tâches d’un bureau central national au sens des statuts de l’Organisation internationale de police criminelle (INTERPOL.
+<sup>1</sup> L’Office fédéral de la police[^art_351ter-2] assume les tâches d’un bureau central national au sens des statuts de l’Organisation internationale de police criminelle (INTERPOL).
 
 <sup>2</sup> Il lui appartient de procéder à des échanges d’informations entre les autorités fédérales et cantonales de poursuite pénale d’une part et les bureaux centraux nationaux d’autres Etats et le Secrétariat général d’INTERPOL d’autre part.
 
@@ -4416,7 +4443,7 @@ S’il y a contestation sur l’attribution de la compétence entre les autorit�
 
 <sup>3</sup> Il peut transmettre des informations destinées à rechercher des personnes disparues ou à identifier des inconnus.
 
-<br>4 En vue de prévenir ou d’élucider des infractions, l’Office fédéral de la police[^art_351quater-3] peut recevoir des informations provenant de particuliers ou donner des informations à des particuliers, si cela est dans l’intérêt de la personne concernée et si celle-ci y a consenti ou que les circonstances permettent de présumer un tel consentement.
+<sup>4</sup> En vue de prévenir ou d’élucider des infractions, l’Office fédéral de la police[^art_351quater-3] peut recevoir des informations provenant de particuliers ou donner des informations à des particuliers, si cela est dans l’intérêt de la personne concernée et si celle-ci y a consenti ou que les circonstances permettent de présumer un tel consentement.
 
 [^art_351quater-1]: Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1er juillet 1993 (RO 1993 1988 1992; FF 1990 III 1161).
 [^art_351quater-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
@@ -4466,9 +4493,14 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 <sup>1</sup> Dans toute cause entraînant application du présent code ou d’une autre loi fédérale, la Confédération et les cantons, de même que les cantons entre eux, sont tenus de se prêter assistance. En ces matières, les mandats d’arrêt ou d’amener sont exécutoires dans toute la Suisse.
 
-<sup>2</sup> Les cantons ne peuvent refuser la remise d’un inculpé ou d’un condamné que si la cause a trait à un crime ou délit politique ou de presse. Le canton qui refuse la remise est tenu de se charger du jugement.
+<sup>2</sup> Les cantons ne peuvent refuser la remise d'un inculpé ou d'un condamné que si la cause relève d'un crime ou délit politiques ou d'un crime ou délit commis par un média. Le canton qui refuse la remise procède au jugement.[^art_352-1]
+
+<sup>3</sup> Le canton requérant ne peut poursuivre la personne remise ni pour un crime ou délit politiques ni pour un crime ou délit commis par un média, ni pour une contravention de droit cantonal, à moins que la remise n'ait été accordée à raison d'une de ces infractions.[^art_352-2]
 
 <sup>3</sup> En cas de remise d’un inculpé, le canton requérant ne pourra poursuivre ni pour un crime ou délit politique ou de presse, ni pour une contravention de droit cantonal, à moins que la remise n’ait été accordée à raison d’une de ces infractions.
+
+[^art_352-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852 856; FF 1996 IV 533).
+[^art_352-2]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852 856; FF 1996 IV 533).
 
 ##### Procédure
 
@@ -4528,7 +4560,7 @@ Toute contestation entre la Confédération et un canton ou entre cantons concer
 
 ###### Art. 358[^art_358-1]
 
-Lorsqu’une autorité d’instruction constate que des objets pornographiques (art. 197, ch. 3 ont été fabriqués sur le territoire d’un Etat étranger ou qu’ils ont été importés, elle en informera immédiatement le service central institué par le Ministère public fédéral en vue de la répression de la pornographie.
+Lorsqu’une autorité d’instruction constate que des objets pornographiques (art. 197, ch. 3) ont été fabriqués sur le territoire d’un Etat étranger ou qu’ils ont été importés, elle en informera immédiatement le service central institué par le Ministère public fédéral en vue de la répression de la pornographie.
 
 [^art_358-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1991, en vigueur depuis le 1er oct. 1992 (RO 1992 1670 1678; FF 1985 II 1021).
 
@@ -4546,7 +4578,7 @@ Lorsque, au cours d’une poursuite pour infraction commise à l’encontre de m
 
 ##### Art. 358ter
 
-Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secret professionnel ou au secret de fonction (art. 320 et 321 peuvent aviser l’autorité tutélaire des infractions commises à l’encontre de ceux-ci.
+Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secret professionnel ou au secret de fonction (art. 320 et 321) peuvent aviser l’autorité tutélaire des infractions commises à l’encontre de ceux-ci.
 
 ### Titre cinquième: Casier judiciaire
 
@@ -4611,7 +4643,7 @@ A l’exception de la réprimande et de l’amende, les mesures et les peines à
 
 - a. L’autorité requérante;
 - b. L’identité de la personne inculpée;
-- c. L’inculpation (crime et délit;
+- c. L’inculpation (crime et délit);
 - d. La date de délivrance de l’extrait.
 
 <sup>2</sup> Lorsqu’une autorité judiciaire pénale dépose dans le cadre d’une poursuite pénale une demande d’extrait du casier judiciaire, le Bureau central suisse de police lui communique les données enregistrées en vertu du 1er alinéa pour autant qu’elles concernent la même personne.
@@ -4656,7 +4688,7 @@ Une ordonnance du Conseil fédéral édictera les prescriptions complémentaires
 - a. Supprimant ou restreignant la responsabilité pénale des membres des autorités législatives des cantons à raison des opinions manifestées au cours des débats de ces autorités;
 - b. Subordonnant la poursuite pénale à l’autorisation préalable d’une autorité non judiciaire et attribuant le pouvoir de juger à une autorité spéciale, en ce qui concerne les crimes ou les délits commis dans l’exercice de leurs fonctions par les membres des autorités supérieures, exécutives ou judiciaires.
 
-[^art_366-1]: [RS 1 434. RS 170.32 art. 27 let. *a*]. Actuellement «les dispositions de la loi sur la responsabilité du 14 mars 1958» (RS 170.32).
+[^art_366-1]: [RS 1 434. RS 170.32 art. 27 let. a]. Actuellement «les dispositions de la loi sur la responsabilité du 14 mars 1958» (RS 170.32).
 [^art_366-2]: RS 170.21
 
 #### Procédure en matière de contraventions
@@ -4669,7 +4701,7 @@ Pour autant qu’elles sont soumises à la juridiction cantonale, les contravent
 
 ##### Art. 368[^art_368-1]
 
-Sous réserve des règles concernant la dette alimentaire (art. 328 CC[^art_368-2], le droit cantonal détermine qui supportera les frais d’exécution des peines et des mesures, lorsque ni le condamné, ni ses parents s’il est mineur, ne sont en état de les payer.
+Sous réserve des règles concernant la dette alimentaire (art. 328 CC[^art_368-2]), le droit cantonal détermine qui supportera les frais d’exécution des peines et des mesures, lorsque ni le condamné, ni ses parents s’il est mineur, ne sont en état de les payer.
 
 [^art_368-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
 [^art_368-2]: RS 210
@@ -4720,7 +4752,7 @@ A la requête de l’autorité étrangère, l’autorité suisse compétente sel
 
 ##### Art. 373[^art_373-1]
 
-Sous réserve des règles concernant la dette alimentaire, le droit cantonal détermine qui supportera les frais d’exécution des mesures et des peines, lorsque ni les enfants ou les adolescents, ni leurs parents, ne sont en état de les payer (art. 284 CC[^art_373-2].
+Sous réserve des règles concernant la dette alimentaire, le droit cantonal détermine qui supportera les frais d’exécution des mesures et des peines, lorsque ni les enfants ou les adolescents, ni leurs parents, ne sont en état de les payer (art. 284 CC[^art_373-2]).
 
 [^art_373-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er janv. 1974 (RO 1971 777 807, 1973 1840; FF 1965 I 569).
 [^art_373-2]: RS 210. Actuellement «art. 293».
@@ -4840,7 +4872,7 @@ A condition que les exigences légales soient respectées, les cantons pourront 
 
 ##### Art. 385[^art_385-1]
 
-Les cantons prendront les mesures pour disposer de locaux ou d’établissements propres à l’exécution de la détention d’adolescents (art. 95.
+Les cantons prendront les mesures pour disposer de locaux ou d’établissements propres à l’exécution de la détention d’adolescents (art. 95).
 
 [^art_385-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er janv. 1974 (RO 1971 777 807, 1973 1840; FF 1965 I 569).
 
@@ -4854,7 +4886,7 @@ Les cantons prendront les mesures pour disposer de locaux ou d’établissements
 
 ##### Art. 391[^art_391-1]
 
-Les cantons placeront sous surveillance, notamment médicale, les établissements privés désignés pour l’exécution des mesures d’éducation et de sûreté, de même que l’assistance éducative et le placement familial (art. 84 et 91.
+Les cantons placeront sous surveillance, notamment médicale, les établissements privés désignés pour l’exécution des mesures d’éducation et de sûreté, de même que l’assistance éducative et le placement familial (art. 84 et 91).
 
 [^art_391-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er janv. 1974 (RO 1971 777 807, 1973 1840; FF 1965 I 569).
 
@@ -4862,7 +4894,7 @@ Les cantons placeront sous surveillance, notamment médicale, les établissement
 
 ##### Art. 392
 
-Le Conseil fédéral veille à l’observation des dispositions du présent code, ainsi que des lois et règlements destinés à en assurer l’application (art. 102, ch. 2 cst.[^art_392-1].
+Le Conseil fédéral veille à l’observation des dispositions du présent code, ainsi que des lois et règlements destinés à en assurer l’application (art. 102, ch. 2 cst.[^art_392-1]).
 
 [^art_392-1]: RS 101
 
@@ -4949,7 +4981,7 @@ Les cantons sont tenus de prévoir un recours en révision en faveur du condamn�
 - a. Le code pénal fédéral du 4 février 1853[^art_398-1]; la loi fédérale du 30 juillet 1859[^art_398-2] concernant les enrôlements pour un service militaire étranger; l’arrêté fédéral du 5 juin 1902[^art_398-3] concernant la revision partielle de l’article 67 du code pénal fédéral; la loi fédérale du 30 mars 1906[^art_398-4] complétant le code pénal en ce qui concerne les crimes anarchistes; la loi fédérale du 8 octobre 1936[^art_398-5] réprimant les atteintes à l’indépendance de la Confédération;
 - b. La loi fédérale du 24 juillet 1852[^art_398-6] sur l’extradition de malfaiteurs ou d’accusés; la loi fédérale du 2 février 1872[^art_398-7] complétant la loi fédérale sur l’extradition; le concordat des 8 juin 1809 et 8 juillet 1818 relatif aux signalements, poursuites, arrestations et extraditions des criminels, ou accusés, aux frais qui en résultent, aux interrogatoires et à l’évocation de témoins en affaires criminelles et à la restitution des effets volés;
 - c. L’article 25, chiffre 3, de la loi fédérale du 11 avril 1889[^art_398-8] sur la poursuite pour dettes et la faillite;
-- <br>d. La loi fédérale du 1er juillet 1922[^art_398-9] relative à la conversion de l’amende en emprisonnement, et toutes dispositions des autres lois fédérales concernant la conversion des amendes;
+- d. La loi fédérale du 1er juillet 1922[^art_398-9] relative à la conversion de l’amende en emprisonnement, et toutes dispositions des autres lois fédérales concernant la conversion des amendes;
 - e. Les articles 55 à 59 de la loi fédérale du 24 juin 1902[^art_398-10] concernant les installations électriques à faible et à fort courant;
 - f. Les articles 36, 37, 42, 43, 44, 47, 49 à 52 et 53, 2e alinéa, de la loi fédérale du 8 décembre 1905[^art_398-11] sur le commerce des denrées alimentaires et de divers objets usuels;
 - g. Les articles 30 et 32 de la loi fédérale du 24 juin 1909[^art_398-12] sur les poids et mesures;
@@ -4976,7 +5008,7 @@ Les cantons sont tenus de prévoir un recours en révision en faveur du condamn�
 [^art_398-12]: [RS 10 3; RO 1949 II 1634, 1958 613. RS 941.20 art. 28]
 [^art_398-13]: [RS 6 76. RS 951.11 art. 70]
 [^art_398-14]: [RS 7 872; RO 1970 706 ch. II 2, 1979 1170 ch. V; RS 313.0 annexe ch. 18, 784.40 art. 75 ch. 1 let. a et 2. RO 1992 581 art. 62 ch. 1]
-[^art_398-15]: [RS 7 752; RO 1949 849 art. 1er, 1967 1533, 1969 1137 ch. II, 1972 2720, 1975 2027, 1977 2117 ch. II, 1979 1170 ch. VI, 1995 5489; RS 173.51 annexe ch. 17, 313.0 annexe ch. 17, 742.40 art. 54 ch. 4, 744.10 art. 22. RS 783.0 appendice ch. 1]
+[^art_398-15]: [RS 7 752; RO 1949 849 art. 1er, 1967 1533, 1969 1137 ch. II, 1972 2720, 1975 2027, 1977 2117 ch. II, 1979 1170 ch. VI, 1986 1974 art. 54 ch. 4, 1995 5489; RS 173.51 annexe ch. 17, 313.0 annexe ch. 17, 744.10 art. 22. RS 783.0 appendice ch. 1]
 [^art_398-16]: [RO 41 234]
 [^art_398-17]: [RO 42 9]
 [^art_398-18]: [RS 6 53. RO 1953 209 art. 19]
@@ -5058,13 +5090,15 @@ III
 
 2\. L’article 100bis, chiffre 4, ne restera en vigueur que jusqu’à la création d’un établissement fermé d’éducation au travail.
 
-3\. Les effets attachés jusqu’ici par la législation de la Confédération et des cantons à la privation des droits civiques ne valent pas pour l’inéligibilité (art. 51.
+3\. Les effets attachés jusqu’ici par la législation de la Confédération et des cantons à la privation des droits civiques ne valent pas pour l’inéligibilité (art. 51).
 
 L’article premier, 3e alinéa, de la loi fédérale du 29 avril 1920[^dispositions_finales_de_la_modification_-4] sur les conséquences de droit public de la saisie infructueuse et de la faillite est abrogé.
 
 Les privations des droits civiques prononcées dans des jugements antérieurs cessent leurs effets avec l’entrée en vigueur de la présente loi en tant qu’elles ne concernent pas l’éligibilité à la charge de membre d’une autorité ou à une fonction.
 
 4\. L’article 241, 1er alinéa, de la loi fédérale du 15 juin 1934[^dispositions_finales_de_la_modification_-5] sur la procédure pénale est modifié comme il suit: <br>...[^dispositions_finales_de_la_modification_-6]
+
+<br>
 
 [^dispositions_finales_de_la_modification_-2]: LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1er janv. 1974 (RO 1973 1840).
 [^dispositions_finales_de_la_modification_-3]: Nouvelle teneur selon le ch. I de l’AF du 7 oct. 1983, en vigueur jusqu’au 31 déc. 1985 (RO 1983 1346; FF 1983 III 417).

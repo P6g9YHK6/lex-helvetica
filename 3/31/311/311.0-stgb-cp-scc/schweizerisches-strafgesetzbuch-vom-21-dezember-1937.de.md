@@ -3,19 +3,19 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19980101/de"
-version_date: "1998-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19980401/de"
+version_date: "1998-04-01"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
 source_format: "docx"
 ---
 
-[^preface-1]¶ (Stand am 14. Oktober 1997)311.0
+(Stand am 17. März 1998)[^preface-1]¶311.0
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937 (Stand am 14. Oktober 1997)
+vom 21. Dezember 1937 (Stand am 17. März 1998)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -249,27 +249,33 @@ Wer zu einem Verbrechen oder zu einem Vergehen vorsätzlich Hilfe leistet, kann 
 
 Besondere persönliche Verhältnisse, Eigenschaften und Umstände, die die Strafbarkeit erhöhen, vermindern oder ausschliessen, werden bei dem Täter, dem Anstifter und dem Gehilfen berücksichtigt, bei dem sie vorliegen.
 
-##### 6. Verantwortlichkeit der Presse
-
 ###### Art. 27[^art_27-1]
 
-1\. Wird eine strafbare Handlung durch das Mittel der Druckerpresse begangen, und erschöpft sich die strafbare Handlung in dem Presseerzeugnis, so ist, unter Vorbehalt der nachfolgenden Bestimmungen, der Verfasser dafür allein verantwortlich.
+6\. Strafbarkeit <br>der Medien
 
-2\. Kann bei nicht periodischen Druckschriften der Verfasser nicht ermittelt werden oder hat die Veröffentlichung ohne sein Wissen oder gegen seinen Willen stattgefunden, so ist der Verleger und, wenn ein solcher fehlt, der Drucker als Täter strafbar.
+<sup>1</sup> Wird eine strafbare Handlung durch Veröffentlichung in einem Medium begangen und erschöpft sie sich in dieser Veröffentlichung, so ist, unter Vorbehalt der nachfolgenden Bestimmungen, der Autor allein strafbar.
 
-3\. Kann der Verfasser eines in einer Zeitung oder Zeitschrift erschienenen Artikels nicht ermittelt oder in der Schweiz nicht vor Gericht gestellt werden, oder hat die Veröffentlichung ohne sein Wissen oder gegen seinen Willen stattgefunden, so ist der als verantwortlich zeichnende Redaktor als Täter strafbar.
+<sup>2</sup> Kann der Autor nicht ermittelt oder in der Schweiz nicht vor Gericht gestellt werden, so ist der verantwortliche Redaktor nach Artikel 322<sup>bis</sup> strafbar. Fehlt ein verantwortlicher Redaktor, so ist jene Person nach Artikel 322<sup>bis</sup> strafbar, die für die Veröffentlichung verantwortlich ist.
 
-Der Redaktor ist nicht verpflichtet, den Namen des Verfassers zu nennen. Weder gegen den Redaktor, noch gegen den Drucker und sein Personal, noch gegen den Herausgeber oder Verleger dürfen prozessuale Zwangsmittel angewendet werden, um den Namen des Verfassers zu ermitteln.
+<sup>3</sup> Hat die Veröffentlichung ohne Wissen oder gegen den Willen des Autors stattgefunden, so ist der Redaktor oder, wenn ein solcher fehlt, die für die Veröffentlichung verantwortliche Person als Täter strafbar.
 
-4\. Kann der Einsender eines in einem Anzeigeblatt oder im Anzeigeteil einer Zeitung oder Zeitschrift erschienenen Inserates nicht ermittelt werden, so wird diejenige Person als Täter bestraft, die als für die Anzeigen verantwortlich bezeichnet ist und, wenn eine solche nicht genannt ist, der Verleger oder Drucker.
+<sup>4</sup> Die wahrheitsgetreue Berichterstattung über öffentliche Verhandlungen und amtliche Mitteilungen einer Behörde ist straflos.
 
-Wird die für die Anzeigen verantwortliche Person zu einer Busse verurteilt, so haftet dafür auch der Verleger.
+[^art_27-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
 
-5\. Die wahrheitsgetreue Berichterstattung über die öffentlichen Verhandlungen einer Behörde bleibt straflos.
+##### Quellenschutz
 
-6\. Die Bestimmungen der Ziffer 3 Absatz 2 finden keine Anwendung bei Hochverrat und Landesverrat (Art. 265–267), bei Unterstützung ausländischer Unternehmungen und Bestrebungen, die gegen die Sicherheit der Schweiz gerichtet sind (Art. 266bis), bei verbotenem Nachrichtendienst (Art. 272–274), bei Angriffen auf die verfassungsmässige Ordnung (Art. 275), bei staatsgefährlicher Propaganda (Art. 275bis), bei rechtswidriger Vereinigung (Art. 275ter) und bei Störung der militärischen Sicherheit (Art. 276 und 277).
+###### Art. 27<sup>bis</sup>[^art_27bis-1]
 
-[^art_27-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951 (AS 1951 116; BBl 1949 I 1249).
+<sup>1</sup> Verweigern Personen, die sich beruflich mit der Veröffentlichung von Informationen im redaktionellen Teil eines periodisch erscheinenden Mediums befassen, oder ihre Hilfspersonen das Zeugnis über die Identität des Autors oder über Inhalt und Quellen ihrer Informationen, so dürfen weder Strafen noch prozessuale Zwangsmassnahmen gegen sie verhängt werden.
+
+<sup>2</sup> Absatz 1 gilt nicht, wenn der Richter feststellt, dass:
+
+- a. das Zeugnis erforderlich ist, um eine Person aus einer unmittelbaren Gefahr für Leib und Leben zu retten; oder
+- b. ohne das Zeugnis ein Tötungsdelikt im Sinne der Artikel 111–113 oder ein anderes Verbrechen, das mit einer Mindeststrafe von drei Jahren Zuchthaus bedroht ist, oder eine Straftat nach den Artikeln 187, 189, 190, 191, 197 Ziffer 3, 260<sup>ter</sup>, 288, 305<sup>bis</sup>, 305<sup>ter</sup>, 315 und 316 des vorliegenden Gesetzes sowie nach Artikel 19 Ziffer 2 des Betäubungsmittelgesetzes vom <br>3. Oktober 1951[^art_27bis-2] nicht aufgeklärt werden oder der einer solchen Tat Beschuldigte nicht ergriffen werden kann.
+
+[^art_27bis-1]: Eingefügt durch Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
+[^art_27bis-2]: SR 812.121
 
 ##### 7. Strafantrag.
 
@@ -571,7 +577,7 @@ Die zuständige Behörde hat ihren Beschluss dem Richter vor der Entlassung mitz
 
 5\. Der Richter entscheidet, ob und wieweit aufgeschobene Strafen im Zeitpunkt der Entlassung aus der Anstalt oder der Behandlung noch vollstreckt werden sollen. Die zuständige Behörde äussert sich hierüber bei der Mitteilung ihres Beschlusses. Die Dauer des Freiheitsentzuges durch den Vollzug der Massnahme in einer Anstalt ist auf die Dauer der bei ihrer Anordnung aufgeschobenen Strafe anzurechnen.
 
-6\. Dieser Artikel ist sinngemäss auf Rauschgiftsüchtige anwendbar. <br>Erweist sich ein zu einer Strafe verurteilter Rauschgiftsüchtiger nachträglich als behandlungsbedürftig, behandlungsfähig und behandlungswillig, so kann ihn der Richter auf sein Gesuch hin in eine Anstalt für Rauschgiftsüchtige einweisen und den Vollzug der noch nicht verbüssten Strafe aufschieben.[^art_44-2]
+6\. Dieser Artikel ist sinngemäss auf Rauschgiftsüchtige anwendbar. Erweist sich ein zu einer Strafe verurteilter Rauschgiftsüchtiger nachträglich als behandlungsbedürftig, behandlungsfähig und behandlungswillig, so kann ihn der Richter auf sein Gesuch hin in eine Anstalt für Rauschgiftsüchtige einweisen und den Vollzug der noch nicht verbüssten Strafe aufschieben.[^art_44-2]
 
 [^art_44-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561).
 [^art_44-2]: Fassung gemäss Ziff. I des BG vom 21. Juni 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2512 2513; BBl 1985 II 1009).
@@ -1604,9 +1610,7 @@ Wer fahrlässig den Tod eines Menschen verursacht, wird mit Gefängnis oder mit 
 
 ###### Art. 119
 
-1\. Wer einer Schwangeren mit ihrer Einwilligung die Frucht abtreibt,
-
-wer einer Schwangeren zu der Abtreibung Hilfe leistet,
+1\. Wer einer Schwangeren mit ihrer Einwilligung die Frucht abtreibt, <br>wer einer Schwangeren zu der Abtreibung Hilfe leistet,
 
 wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 
@@ -1992,8 +1996,6 @@ wird mit Gefängnis oder mit Busse bestraft.
 Wer eine Handelsregisterbehörde zu einer unwahren Eintragung veranlasst oder ihr eine eintragungspflichtige Tatsache verschweigt, wird mit Gefängnis oder mit Busse bestraft.
 
 ###### Art. 154
-
-…
 
 ##### Warenfälschung
 
@@ -3176,7 +3178,7 @@ Wer die Bevölkerung durch Androhen oder Vorspiegeln einer Gefahr für Leib, Leb
 
 #### Kriminelle <br>Organisation
 
-##### Art. 260*ter*[^art_260ter-1]
+##### Art. 260ter[^art_260ter-1]
 
 1\. Wer sich an einer Organisation beteiligt, die ihren Aufbau und ihre personelle Zusammensetzung geheimhält und die den Zweck verfolgt, Gewaltverbrechen zu begehen oder sich mit verbrecherischen Mitteln zu bereichern,
 
@@ -3206,9 +3208,7 @@ wird mit Gefängnis bis zu sechs Monaten oder mit Busse bestraft.
 
 ##### Art. 261bis[^art_261bis-1]
 
-Wer öffentlich gegen eine Person oder eine Gruppe von Personen wegen ihrer Rasse, Ethnie oder Religion zu Hass oder Diskriminierung aufruft,
-
-wer öffentlich Ideologien verbreitet, die auf die systematische Herabsetzung oder Verleumdung der Angehörigen einer Rasse, Ethnie oder Religion gerichtet sind,
+Wer öffentlich gegen eine Person oder eine Gruppe von Personen wegen ihrer Rasse, Ethnie oder Religion zu Hass oder Diskriminierung aufruft, <br>wer öffentlich Ideologien verbreitet, die auf die systematische Herabsetzung oder Verleumdung der Angehörigen einer Rasse, Ethnie oder Religion gerichtet sind,
 
 wer mit dem gleichen Ziel Propagandaaktionen organisiert, fördert oder daran teilnimmt,
 
@@ -3299,7 +3299,7 @@ In schweren Fällen kann auf lebenslängliches Zuchthaus erkannt werden.
 
 ###### Art. 267
 
-1\. Wer vorsätzlich ein Geheimnis, dessen Bewahrung zum Wohle der Eidgenossenschaft geboten ist, einem fremden Staate, dessen Agenten oder der Öffentlichkeit bekannt oder zugänglich macht,
+1.Wer vorsätzlich ein Geheimnis, dessen Bewahrung zum Wohle der Eidgenossenschaft geboten ist, einem fremden Staate oder dessen Agenten bekannt oder zugänglich macht,[^art_267-1]
 
 wer Urkunden oder Beweismittel, die sich auf Rechtsverhältnisse zwischen der Eidgenossenschaft oder einem Kanton und einem ausländischen Staate beziehen, verfälscht, vernichtet, beiseiteschafft oder entwendet und dadurch die Interessen der Eidgenossenschaft oder des Kantons vorsätzlich gefährdet,
 
@@ -3307,7 +3307,13 @@ wer als Bevollmächtigter der Eidgenossenschaft vorsätzlich Unterhandlungen mit
 
 wird mit Zuchthaus oder mit Gefängnis von einem bis zu fünf Jahren bestraft.
 
-2\. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
+2.Wer vorsätzlich ein Geheimnis, dessen Bewahrung zum Wohle der Eidgenossenschaft geboten ist, der Öffentlichkeit bekannt oder zugänglich macht, wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.[^art_267-2]
+
+3\. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.[^art_267-3]
+
+[^art_267-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
+[^art_267-2]: Eingefügt durch Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
+[^art_267-3]: Ursprünglich Ziff. 2
 
 ##### Verrückung staatlicher Grenzzeichen
 
@@ -3375,9 +3381,7 @@ wird mit Gefängnis, in schweren Fällen mit Zuchthaus bestraft. Mit der Freihei
 
 ###### Art. 274[^art_274-1]
 
-1\. Wer für einen fremden Staat zum Nachteile der Schweiz militärischen Nachrichtendienst betreibt oder einen solchen Dienst einrichtet,
-
-wer für solche Dienste anwirbt oder ihnen Vorschub leistet,
+1\. Wer für einen fremden Staat zum Nachteile der Schweiz militärischen Nachrichtendienst betreibt oder einen solchen Dienst einrichtet, <br>wer für solche Dienste anwirbt oder ihnen Vorschub leistet,
 
 wird mit Gefängnis oder mit Busse bestraft.
 
@@ -3491,9 +3495,7 @@ wird mit Gefängnis oder mit Busse bestraft.
 
 ##### Art. 282
 
-1\. Wer ein Stimmregister fälscht, verfälscht, beseitigt oder vernichtet,
-
-wer unbefugt an einer Wahl oder Abstimmung oder an einem Referendums- oder Initiativbegehren teilnimmt,
+1\. Wer ein Stimmregister fälscht, verfälscht, beseitigt oder vernichtet, <br>wer unbefugt an einer Wahl oder Abstimmung oder an einem Referendums- oder Initiativbegehren teilnimmt,
 
 wer das Ergebnis einer Wahl, einer Abstimmung oder einer Unterschriftensammlung zur Ausübung des Referendums oder der Initiative fälscht, insbesondere durch Hinzufügen, Ändern, Weglassen oder Streichen von Stimmzetteln oder Unterschriften, durch unrichtiges Auszählen oder unwahre Beurkundung des Ergebnisses,
 
@@ -3586,6 +3588,10 @@ Wer der von einer zuständigen Behörde oder einem zuständigen Beamten unter Hi
 <sup>1</sup> Wer, ohne dazu berechtigt zu sein, aus Akten, Verhandlungen oder Untersuchungen einer Behörde, die durch Gesetz oder durch Beschluss der Behörde im Rahmen ihrer Befugnis als geheim erklärt worden sind, etwas an die Öffentlichkeit bringt, wird mit Haft oder mit Busse bestraft.
 
 <sup>2</sup> Die Gehilfenschaft ist strafbar.
+
+<sup>3</sup> Der Richter kann von jeglicher Strafe absehen, wenn das an die Öffentlichkeit gebrachte Geheimnis von geringer Bedeutung ist.[^art_293-1]
+
+[^art_293-1]: Eingefügt durch Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
 
 #### Uebertretung <br>eines Berufsverbotes
 
@@ -3936,19 +3942,25 @@ Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung der Berufsausübu
 
 [^art_321ter-1]: Eingefügt durch Anhang Ziff. 2 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit 1. Jan. 1998 (SR 784.10).
 
-#### Pressübertretungen
+##### Art. 322[^art_322-1]
 
-##### Art. 322
+Verletzung <br>der Auskunfts- <br>pflicht der <br>Medien
 
-1\. Auf Druckschriften, die nicht lediglich den Bedürfnissen des Verkehrs, des Gewerbes oder des geselligen oder häuslichen Lebens dienen, sind der Name des Verlegers und des Druckers und der Druckort anzugeben.
+<sup>1</sup> Medienunternehmen sind verpflichtet, jeder Person auf Anfrage unverzüglich und schriftlich ihren Sitz sowie die Identität des Verantwortlichen (Art. 27 Abs. 2 und 3) bekannt zu geben.
 
-Fehlen diese Angaben, so werden der Verleger und der Drucker mit Busse bestraft.
+<sup>2</sup> Zeitungen und Zeitschriften müssen zudem in einem Impressum den Sitz des Medienunternehmens, namhafte Beteiligungen an anderen Unternehmungen sowie den verantwortlichen Redaktor angeben. Ist ein Redaktor nur für einen Teil der Zeitung oder Zeitschrift verantwortlich, so ist er als verantwortlicher Redaktor dieses Teils anzugeben. Für jeden Teil einer solchen Zeitung oder Zeitschrift muss ein verantwortlicher Redaktor angegeben werden.
 
-2\. Auf Zeitungen und Zeitschriften ist überdies der Name des verantwortlichen Redaktors anzugeben.
+<sup>3</sup> Bei Verstössen gegen die Vorschriften dieses Artikels wird der Leiter des Medienunternehmens mit Busse bestraft. Ein Verstoss liegt auch vor, wenn eine vorgeschobene Person als verantwortlich für die Veröffentlichung (Art. 27 Abs. 2 und 3) angegeben wird.
 
-Leitet ein Redaktor nur einen Teil der Zeitung oder Zeitschrift, so ist er als verantwortlicher Redaktor dieses Teils zu bezeichnen. Für jeden Teil einer solchen Zeitung oder Zeitschrift muss ein verantwortlicher Redaktor angegeben werden.
+[^art_322-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
 
-Fehlen diese Angaben oder wird eine vorgeschobene Person als verantwortlicher Redaktor bezeichnet, so wird der Verleger mit Busse bestraft.
+##### Art. 322<sup>bis</sup>[^art_322bis-1]
+
+Nichtverhinde- <br>rung einer <br>strafbaren Ver- <br>öffentlichung
+
+Wer als Verantwortlicher nach Artikel 27 Absätze 2 und 3 eine Veröffentlichung, durch die eine strafbare Handlung begangen wird, vorsätzlich nicht verhindert, wird mit Gefängnis oder Busse bestraft. Handelt der Täter fahrlässig, so ist die Strafe Haft oder Busse.
+
+[^art_322bis-1]: Eingefügt durch Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
 
 ### Neunzehnter Titel: <br>Übertretungen bundesrechtlicher Bestimmungen
 
@@ -4023,9 +4035,7 @@ wird auf Antrag des Mieters mit Haft oder mit Busse bestraft.
 
 Handelt jemand
 
-als Organ oder als Mitglied eines Organs einer juristischen Person,
-
-als Mitarbeiter einer juristischen Person oder einer Gesellschaft, dem eine vergleichbare selbständige Entscheidungsbefugnis in seinem Tätigkeitsbereich zukommt, oder
+als Organ oder als Mitglied eines Organs einer juristischen Person, <br>als Mitarbeiter einer juristischen Person oder einer Gesellschaft, dem eine vergleichbare selbständige Entscheidungsbefugnis in seinem Tätigkeitsbereich zukommt, oder
 
 ohne Organ, Mitglied eines Organs oder Mitarbeiter zu sein, als tatsächlicher Leiter einer juristischen Person oder Gesellschaft,
 
@@ -4075,9 +4085,7 @@ Wer als Organ einer Personalvorsorgeeinrichtung gesetzlich verpflichtet ist, Beg
 
 1\. Wer, ohne die Absicht zu fälschen, schweizerische oder ausländische Banknoten so wiedergibt oder nachahmt, dass die Gefahr einer Verwechslung mit echten Noten geschaffen werden kann, insbesondere wenn die Gesamtheit, eine Seite oder der grösste Teil einer Seite einer Banknote auf einem Material und in einer Grösse, die mit Material und Grösse des Originals übereinstimmen oder ihnen nahekommen, wiedergegeben oder nachgeahmt wird,
 
-wer, ohne die Absicht zu fälschen, schweizerische oder ausländische amtliche Wertzeichen so wiedergibt oder nachahmt, dass die Gefahr einer Verwechslung mit echten Wertzeichen geschaffen werden kann,
-
-wer solche Gegenstände einführt, anbietet oder in Verkehr bringt,
+wer, ohne die Absicht zu fälschen, schweizerische oder ausländische amtliche Wertzeichen so wiedergibt oder nachahmt, dass die Gefahr einer Verwechslung mit echten Wertzeichen geschaffen werden kann, <br>wer solche Gegenstände einführt, anbietet oder in Verkehr bringt,
 
 wird mit Haft oder mit Busse bestraft.
 
@@ -4304,17 +4312,17 @@ Die Beurteilung von Übertretungen kann auch einer Verwaltungsbehörde übertrag
 
 [^art_346-1]: AS 57 1328
 
-##### Gerichtsstand <br>der Presse
+###### Art. 347[^art_347-1]
 
-###### Art. 347
+Gerichtsstand <br>bei Delikten <br>durch Medien
 
-<sup>1</sup> Bei strafbaren Handlungen, die im Inlande durch das Mittel der Druckerpresse begangen wurden, sind, soweit für sie die Verantwortlichkeit besonders geordnet ist, ausschliesslich die Behörden des Ortes zuständig, wo die Druckschrift herausgegeben wurde. Ist jedoch der Verfasser der Druckschrift bekannt und hat er seinen Wohnort in der Schweiz, so sind die Behörden des Wohnortes gleichfalls zuständig. In diesem Falle wird das Verfahren da durchgeführt, wo die Untersuchung zuerst angehoben wurde.
+<sup>1</sup> Bei einer strafbaren Handlung im Inland nach Artikel 27 sind die Behörden des Ortes zuständig, an dem das Medienunternehmen seinen Sitz hat. Ist der Autor bekannt und hat er seinen Wohnort in der Schweiz, so sind auch die Behörden seines Wohnortes zuständig. In diesem Falle wird das Verfahren dort durchgeführt, wo die Untersuchung zuerst angehoben wurde. Bei Antragsdelikten kann der Antragsberechtigte zwischen den beiden Gerichtsständen wählen.
 
-<sup>2</sup> Ist der Ort der Herausgabe unbekannt, so sind die Behörden des Ortes zuständig, wo die Schrift gedruckt wurde.
+2Besteht kein Gerichtsstand nach Absatz 1, so sind die Behörden des Ortes zuständig, an dem das Medienerzeugnis verbreitet wurde. Erfolgt die Verbreitung an mehreren Orten, so sind die Behörden des Ortes zuständig, an dem die Untersuchung zuerst angehoben wurde.
 
-<sup>3</sup> Ist auch dieser Ort unbekannt, so sind die Behörden des Ortes zuständig, wo die Druckschrift verbreitet wird. Erfolgt die Verbreitung an mehreren Orten, so sind die Behörden des Ortes zuständig, wo die Untersuchung zuerst angehoben wird.
+<sup>3</sup> Kann der Täter an keinem dieser Orte vor Gericht gestellt werden, weil sein Wohnortskanton die Zuführung verweigert, so sind die Behörden seines Wohnortes zuständig.
 
-<sup>4</sup> Kann der Täter an keinem dieser Orte vor Gericht gestellt werden, weil sein Wohnortskanton die Zuführung verweigert, so sind die Behörden seines Wohnortes zuständig.
+[^art_347-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
 
 ##### Gerichtsstand <br>bei strafbaren Handlungen im Auslande
 
@@ -4472,9 +4480,12 @@ Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 
 <sup>1</sup> In Strafsachen, auf die dieses Gesetz oder ein anderes Bundesgesetz Anwendung findet, sind der Bund und die Kantone gegenseitig und die Kantone unter sich zur Rechtshilfe verpflichtet. Insbesondere sind Haft- und Zuführungsbefehle in solchen Strafsachen in der ganzen Schweiz zu vollziehen.
 
-<sup>2</sup> Ein Kanton darf einem andern Kantone die Zuführung des Beschuldigten oder Verurteilten nur bei politischen oder durch das Mittel der Druckerpresse begangenen Verbrechen oder Vergehen verweigern. Im Falle der Verweigerung ist der Kanton verpflichtet, die Beurteilung des Beschuldigten selbst zu übernehmen.
+<sup>2</sup> Ein Kanton darf einem anderen Kanton die Zuführung des Beschuldigten oder Verurteilten nur bei politischen oder durch eine Veröffentlichung in einem Medium begangenen Verbrechen oder Vergehen verweigern. Im Falle der Verweigerung ist der Kanton verpflichtet, die Beurteilung des Beschuldigten selbst zu übernehmen.[^art_352-1]
 
-<sup>3</sup> Der Zugeführte darf vom ersuchenden Kantone weder wegen eines politischen noch wegen eines durch das Mittel der Druckerpresse begangenen Verbrechens oder Vergehens, noch wegen einer Übertretung kantonalen Rechts verfolgt werden, es sei denn, dass die Zuführung wegen einer solchen Straftat bewilligt worden ist.
+<sup>3</sup> Der Zugeführte darf vom ersuchenden Kanton weder wegen eines politischen noch wegen eines durch eine Veröffentlichung in einem Medium begangenen Verbrechens oder Vergehens, noch wegen einer Übertretung kantonalen Rechts verfolgt werden, es sei denn, dass die Zuführung wegen einer solchen Straftat bewilligt worden ist.[^art_352-2]
+
+[^art_352-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
+[^art_352-2]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
 
 ##### Verfahren
 
@@ -4985,7 +4996,7 @@ Die Kantone haben gegenüber Urteilen, die auf Grund dieses oder eines andern Bu
 [^art_398-12]: [BS 10 3; AS 1949 II 1531, 1958 587. SR 941.20 Art. 28]
 [^art_398-13]: [BS 6 74. SR 951.11 Art. 70]
 [^art_398-14]: [BS 7 867; AS 1970 706 Ziff. II 2, 1979 1170 Ziff. V; SR 313.0 Anhang Ziff. 18, 784.40 Art. 75 Ziff. 1 Bst. *a* und 2. AS 1992 581 Art. 62 Ziff. 1]
-[^art_398-15]: [BS 7 754; AS 1949 827, 1967 1485, 1969 1117 Ziff. II 1232, 1972 2667, 1975 2027, 1977 2117 Ziff. II, 1979 1170 Ziff. VI, 1995 5489; SR 173.51 Anhang Ziff. 17, 313.0 Anhang Ziff. 17, 742.40 Art. 54 Ziff. 4, 744.10 Art. 22. SR 783.0 Anhang Ziff. 1]
+[^art_398-15]: [BS 7 754; AS 1949 827, 1967 1485, 1969 1117 Ziff. II 1232, 1972 2667, 1975 2027, 1977 2117 Ziff. II, 1979 1170 Ziff. VI, 1987 1974 Art. 54 Ziff. 4, 1995 5489; SR 173.51 Anhang Ziff. 17, 313.0 Anhang Ziff. 17, 744.10 Art. 22. SR 783.0 Anhang Ziff. 1]
 [^art_398-16]: [AS 41 230]
 [^art_398-17]: [AS 42 9]
 [^art_398-18]: [BS 6 51. AS 1953 209 Art. 19]
@@ -5074,7 +5085,9 @@ Artikel 1 des Bundesgesetzes vom 29. April 1920[^schlussbestimmungen_der_änderu
 
 Die Folgen der in früheren Urteilen ausgesprochenen Einstellungen in der bürgerlichen Ehrenfähigkeit fallen mit dem Inkrafttreten dieses Gesetzes dahin, soweit sie nicht die Wählbarkeit in Behörden und öffentliche Ämter betreffen.
 
-4\. Artikel 241 Absatz 1 des Bundesstrafrechtspflegegesetzes[^schlussbestimmungen_der_änderung_vom_18_-5] wird wie folgt geändert: <br>...[^schlussbestimmungen_der_änderung_vom_18_-6]
+4\. Artikel 241 Absatz 1 des Bundesstrafrechtspflegegesetzes[^schlussbestimmungen_der_änderung_vom_18_-5] wird wie folgt geändert:
+
+…[^schlussbestimmungen_der_änderung_vom_18_-6]
 
 [^schlussbestimmungen_der_änderung_vom_18_-2]: Fassung gemäss Ziff. I des BB vom 7. Okt. 1983, in Kraft bis 31. Dez. 1985 (AS 1983 1346; BBl 1983 III 405).
 [^schlussbestimmungen_der_änderung_vom_18_-3]: BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561) und für die Art. 49 Ziff. 4 Abs. 2, 82-99, 370, 372, 373, 379 Ziff. 1 Abs. 2, 385 und 391 in Kraft seit 1. Jan. 1974 (AS 1973 1840).

@@ -3,21 +3,21 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19980101/it"
-version_date: "1998-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19980401/it"
+version_date: "1998-04-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
 source_format: "docx"
 ---
 
-(Stato il 14 ottobre 1997)[^preface-1]¶
+(Stato il 17 marzo 1998)[^preface-1]¶
 
 311.021.12.37
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato il 14 ottobre 1997)
+del 21 dicembre 1937 (Stato il 17 marzo 1998)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -177,7 +177,7 @@ Le disposizioni degli articoli 10 e 11 non sono applicabili quando l’imputato 
 
 ###### Art. 19
 
-<sup>1</sup> Chiunque ha agito per effetto di una supposizione erronea delle circostanze di fatto è giudicato secondo questa supposizione, se essa gli <br>è favorevole.
+<sup>1</sup> Chiunque ha agito per effetto di una supposizione erronea delle circostanze di fatto è giudicato secondo questa supposizione, se essa gli è favorevole.
 
 <sup>2</sup> Se il colpevole avesse potuto evitare l’errore usando le volute precauzioni è punibile per negligenza, qualora la legge reprima l’atto come reato di negligenza.
 
@@ -231,25 +231,33 @@ Può essere attenuata la pena (art. 65) di chi ha aiutato intenzionalmente altri
 
 Si tiene conto delle speciali relazioni, qualità o circostanze personali che aggravano, attenuano od escludono la pena solo per l’autore, l’istigatore o il complice a cui si riferiscono.
 
-##### 6. Responsabi- <br>lità in materia <br>di stampa
+##### 6.nPunibilità dei mass media
 
 ###### Art. 27[^art_27-1]
 
-1\. Se un reato è commesso col mezzo della stampa e consumato per effetto della pubblicazione avvenuta, solo l’autore dello scritto ne è <br>responsabile, salve le disposizioni che seguono.
+<sup>1</sup> Se un reato è commesso mediante pubblicazione in un mezzo di comunicazione sociale e consumato per effetto della pubblicazione, solo l’autore dell’opera è punito, fatte salve le disposizioni che seguono.
 
-2\. Qualora, trattandosi di stampa non periodica, l’autore dello scritto non possa essere scoperto o la pubblicazione sia avvenuta senza che egli lo sapesse o contro la sua volontà, l’editore e, in suo difetto, lo stampatore sarà punito come autore del reato.
+<sup>2</sup> Qualora l’autore dell’opera non possa essere individuato o non possa essere tradotto davanti a un tribunale svizzero, è punito il redattore responsabile giusta l’articolo 322bis. In sua mancanza, è punita giusta il medesimo articolo la persona responsabile della pubblicazione.
 
-3\. Qualora l’autore di un articolo apparso in un giornale o in un periodico non possa essere scoperto o non possa essere tradotto davanti ad un tribunale svizzero, o qualora la pubblicazione sia avvenuta senza che egli lo sapesse o contro la sua volontà, sarà punito come autore del reato il redattore che firma come responsabile. <br>Il redattore non è obbligato di dichiarare il nome dell’autore dell’articolo. Per scoprire il nome di questo autore non possono essere adoperate misure processuali di coercizione contro il redattore né contro lo stampatore o il suo personale, né contro il gerente o l’editore.
+<sup>3</sup> Qualora la pubblicazione sia avvenuta all’insaputa o contro la volontà dell’autore dell’opera, è punito come autore del reato il redattore o, in sua mancanza, la persona responsabile della pubblicazione.
 
-4\. Qualora colui che ha trasmesso una inserzione fatta in un foglio di annunci o nella parte degli annunci di un giornale o periodico non possa essere scoperto, si punisce come autore del reato la persona che è designata responsabile per gli annunci e, in suo difetto, l’editore o lo stampatore.
+<sup>4</sup> Non soggiace a pena il resoconto veritiero di deliberazioni pubbliche e di comunicazioni ufficiali di un’autorità.
 
-Se la persona responsabile per gli annunci è condannata ad una multa, anche l’editore ne risponde.
+[^art_27-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852 856; FF 1996 IV 449).
 
-5\. Non soggiace a pena il resoconto veritiero delle deliberazioni pubbliche di una autorità.
+###### Art. 27*bis*[^art_27bis-1]
 
-6\. Le disposizioni del numero 3 capoverso 2 non si applicano in materia di alto tradimento, di attentati contro l’indipendenza della Confederazione e di tradimento nelle relazioni diplomatiche (art. 265 a 267), in materia di favoreggiamento di imprese e mene dell’estero contro la sicurezza della Svizzera (art. 266bis), in materia di spionaggio (art. 272 a 274), di attentati contro l’ordine costituzionale (art. 275), di propaganda sovversiva (art. 275bis), di associazioni illecite (art. 275ter) e di attentati contro la sicurezza militare (art. 276 e 277).
+Tutela delle fonti
 
-[^art_27-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613).
+<sup>1</sup> Non possono essere inflitte pene né presi provvedimenti processuali coercitivi nei confronti di persone che si occupano professionalmente della pubblicazione di informazioni nella parte redazionale di un periodico nonché nei confronti dei loro ausiliari, se rifiutano di testimoniare sull’identità dell’autore dell’opera o su contenuto e fonti delle informazioni.
+
+<sup>2</sup> Il capoverso 1 non si applica se il giudice accerta che:
+
+- a. la testimonianza è necessaria per preservare da un pericolo imminente la vita o l’integrità fisica di una persona, oppure
+- b. senza testimonianza non è possibile far luce su un omicidio ai sensi degli articoli 111-113 o su un altro crimine punito con una pena minima di tre anni di reclusione, oppure su un reato ai sensi degli articoli 187, 189, 190, 191, 197 numero 3, 260ter, 288, 305bis, 305ter, 315 e 316 del presente codice, come pure ai sensi dell’articolo 19 numero 2 della legge del 3 ottobre 1951[^art_27bis-2] sugli stupefacenti, o se non è possibile catturare il colpevole di un simile reato.
+
+[^art_27bis-1]: Introdotto dal n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852 856; FF 1996 IV 449).
+[^art_27bis-2]: RS 812.121
 
 ##### 7. Querela della parte lesa. <br>Diritto di querela
 
@@ -2778,7 +2786,7 @@ Nei casi gravi, può essere pronunciata la reclusione perpetua.
 
 ###### Art. 267
 
-1\. Chiunque intenzionalmente rivela o rende accessibile ad uno Stato estero o ad agenti di esso o al pubblico un segreto che doveva essere conservato nell’interesse della Confederazione,
+1\. Chiunque intenzionalmente rivela o rende accessibile a uno Stato estero o ad agenti di esso un segreto che doveva essere conservato nell’interesse della Confederazione,[^art_267-1]
 
 chiunque intenzionalmente espone a pericolo gli interessi della Confederazione o di un Cantone falsificando, distruggendo, facendo scomparire o sottraendo documenti o mezzi di prova concernenti rapporti di diritto tra la Confederazione od un Cantone ed uno Stato estero,
 
@@ -2786,7 +2794,13 @@ chiunque, come rappresentante della Confederazione, intenzionalmente intavola co
 
 è punito con la reclusione o con la detenzione da uno a cinque anni.
 
-2\. La pena è della detenzione o della multa se il colpevole ha agito per negligenza.
+2.nChiunque intenzionalmente rivela o rende accessibile al pubblico un segreto che doveva essere conservato nell’interesse della Confederazione, è punito con la reclusione fino a cinque anni o con la detenzione.[^art_267-2]
+
+3\. La pena è della detenzione o della multa se il colpevole ha agito per negligenza.[^art_267-3]
+
+[^art_267-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852 856; FF 1996 IV 449).
+[^art_267-2]: Introdotto dal n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852 856; FF 1996 IV 449).
+[^art_267-3]: Originario n. 2.
 
 ###### Rimozione di termini di confine pubblici
 
@@ -3071,6 +3085,10 @@ Chiunque non ottempera ad una decisione a lui intimata da una autorità competen
 <sup>1</sup> Chiunque, senza averne diritto, rende pubblici in tutto o in parte atti, istruttorie o deliberazioni di un’autorità, dichiarati segreti in virtù di una legge o di una decisione presa dall’autorità nei limiti della propria competenza, è punito con l’arresto o con la multa.
 
 <sup>2</sup> La complicità è punibile.
+
+<sup>3</sup> Il giudice può prescindere da qualsiasi pena se il segreto portato a conoscenza del pubblico è di poca importanza.[^art_293-1]
+
+[^art_293-1]: Introdotto dal n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852 856; FF 1996 IV 449).
 
 ##### Violazione della interdizione di esercitare una professione
 
@@ -3415,21 +3433,25 @@ Violazione del segreto postale e del segreto delle telecomunicazioni
 
 [^art_321ter-1]: Introdotto dal n. 2 dell’all. alla LF del 30 apr. 1997 sulle telecomunicazioni, in vigore dal 1° gen. 1998 (RS 784.10).
 
-##### Contravvenzioni <br>di stampa
+##### Violazione dell’obbligo d’informare dei mass media
 
-###### Art. 322
+###### Art. 322[^art_322-1]
 
-1\. Sugli stampati, che non servono esclusivamente ai bisogni del commercio o dell’industria, ovvero alle relazioni di società o di famiglia, deve essere indicato il nome dell’editore e dello stampatore e il luogo della stampa.
+<sup>1</sup> Le imprese dei mezzi di comunicazione sociale sono obbligate a rendere note a ogni persona, su domanda, senza indugio e per scritto la propria sede nonché l’identità del responsabile (art. 27 cpv. 2 e 3).
 
-Se mancano tali indicazioni, l’editore e lo stampatore sono puniti con la multa.
+<sup>2</sup> Giornali e riviste devono inoltre indicare nell’impressum la sede dell’impresa, le partecipazioni rilevanti in altre imprese nonché il nome del redattore responsabile. Se un redattore è responsabile soltanto di una parte del giornale o della rivista, deve essere indicato come tale. Per ogni parte di tale giornale o rivista si deve indicare un redattore responsabile.
 
-2\. Sui giornali e sui periodici deve inoltre essere indicato il nome del redattore responsabile.
+<sup>3</sup> In caso di violazione delle prescrizioni del presente articolo il direttore dell’impresa è punito con la multa. Vi è violazione anche quando un’interposta persona è indicata come responsabile della pubblicazione (art. 27 cpv. 2 e 3).
 
-Se un redattore dirige solo una parte del giornale o del periodico, egli deve essere desig66
+[^art_322-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852 856; FF 1996 IV 449).
 
-nato come redattore responsabile di questa parte. Per ogni parte del giornale o periodico deve essere indicato un redattore responsabile.
+###### Art. 322*bis*[^art_322bis-1]
 
-Se mancano tali indicazioni o se il direttore designato come responsabile è un’interposta persona, l’editore è punito con la multa.
+Mancata opposizione a una pubblicazione punibile
+
+Chiunque, in quanto responsabile giusta l’articolo 27 capoversi 2 e 3, intenzionalmente non impedisce una pubblicazione con la quale è commesso un reato è punito con la detenzione o con la multa. Se ha agito per negligenza, la pena è dell’arresto o della multa.
+
+[^art_322bis-1]: Introdotto dal n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852 856; FF 1996 IV 449).
 
 #### Titolo diciannovesimo: <br>Delle contravvenzioni a disposizioni del diritto federale
 
@@ -3777,17 +3799,17 @@ Il giudizio sulle contravvenzioni può essere deferito ad una autorità amminist
 
 [^art_346-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613). Vedi anche RU 57 1408.
 
-##### Foro in materia <br>di stampa
+##### Foro in caso di reati commessi mediante mass media
 
-###### Art. 347
+###### Art. 347[^art_347-1]
 
-<sup>1</sup> Per i reati commessi nella Svizzera col mezzo della stampa se per essi è stabilita una responsabilità speciale, sono competenti esclusivamente le autorità del luogo in cui lo stampato fu pubblicato. Se però l’autore dello scritto è noto e se risiede nella Svizzera, sono parimente competenti le autorità del luogo di dimora. In questo ultimo caso, il procedimento è proseguito nel luogo in cui fu compiuto il primo atto d’istruzione.
+<sup>1</sup> In caso di reato in Svizzera giusta l’articolo 27 sono competenti le autorità del luogo in cui ha sede l’impresa del mezzo di comunicazione sociale. Se l’autore dell’opera è noto e risiede in Svizzera, sono parimenti competenti le autorità del luogo di dimora. In questo ultimo caso, il procedimento è attuato nel luogo in cui fu compiuto il primo atto d’istruzione. In caso di reati perseguibili a querela di parte, il querelante può scegliere tra i due fori.
 
-<sup>2</sup> Se il luogo della pubblicazione è ignoto, sono competenti le autorità del luogo in cui lo scritto fu stampato.
+<sup>2</sup> Se non è dato alcun foro giusta il capoverso 1, sono competenti le autorità del luogo in cui l’opera è stata diffusa. Se la diffusione è avvenuta in più luoghi, sono competenti le autorità del luogo in cui fu compiuto il primo atto d’istruzione.
 
-<sup>3</sup> Se anche questo luogo è ignoto, sono competenti le autorità del luogo in cui lo stampato venne diffuso. Se la diffusione è avvenuta in più luoghi, sono competenti le autorità del luogo in cui fu compiuto il primo atto d’istruzione.
+<sup>3</sup> Se il colpevole non può essere tradotto davanti al tribunale di uno di questi luoghi, perché il Cantone della sua dimora ne rifiuta la consegna, sono competenti le autorità del luogo di dimora.
 
-<sup>4</sup> Se il colpevole non può essere tradotto davanti al tribunale di uno di questi luoghi, perché il Cantone della sua dimora ne rifiuta la consegna, sono competenti le autorità del luogo di dimora.
+[^art_347-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852 856; FF 1996 IV 449).
 
 ##### Foro per i reati commessi all’estero
 
@@ -3852,7 +3874,7 @@ Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il
 
 - a. autorità elencate nel capoverso 2;
 - b. uffici di confine;
-- c. Servizio dei ricorsi del Dipartimento federale di giustizia e <br>polizia;
+- c. Servizio dei ricorsi del Dipartimento federale di giustizia <br> e polizia;
 - d. rappresentanze svizzere all’estero;
 - e. organi d’INTERPOL;
 - f. uffici della circolazione stradale;
@@ -3872,7 +3894,9 @@ Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il
 
 b. Collaborazione con <br>INTERPOL. <br>Competenza
 
-<sup>1</sup> L’Ufficio federale di polizia[^art_351ter-2] assume i compiti di ufficio centrale nazionale ai sensi degli statuti dell’Organizzazione internazionale di polizia criminale (INTERPOL). <br> 2 Esso è competente a mediare scambi d’informazioni tra le autorità federali e cantonali preposte al perseguimento penale, da un canto, e gli uffici centrali nazionali di altri Stati e il Segretariato generale di INTERPOL.
+<sup>1</sup> L’Ufficio federale di polizia[^art_351ter-2] assume i compiti di ufficio centrale nazionale ai sensi degli statuti dell’Organizzazione internazionale di polizia criminale (INTERPOL).
+
+<sup>2</sup> Esso è competente a mediare scambi d’informazioni tra le autorità federali e cantonali preposte al perseguimento penale, da un canto, e gli uffici centrali nazionali di altri Stati e il Segretariato generale di INTERPOL.
 
 [^art_351ter-1]: Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001).
 [^art_351ter-2]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC).
@@ -3881,7 +3905,13 @@ b. Collaborazione con <br>INTERPOL. <br>Competenza
 
 Compiti
 
-<sup>1</sup> L’Ufficio federale di polizia[^art_351quater-2] trasmette le informazioni di polizia criminale destinate al perseguimento di reati e all’esecuzione di pene e di misure. <br> 2 Esso può trasmettere informazioni di polizia criminale se, sulla base di circostanze concrete, si può prevedere con grande probabilità che sarà commesso un crimine o un delitto. <br> 3 Esso può trasmettere informazioni destinate alla ricerca di persone scomparse o all’identificazione di sconosciuti. <br> 4 Onde prevenire o chiarire reati l’Ufficio federale di polizia[^art_351quater-3] può ricevere informazioni da privati o fornire informazioni a privati, se ciò è nell’interesse dell’interessato, se questi ha dato il suo consenso o se le circostanze permettono di presumerlo.
+<sup>1</sup> L’Ufficio federale di polizia[^art_351quater-2] trasmette le informazioni di polizia criminale destinate al perseguimento di reati e all’esecuzione di pene e di misure.
+
+<sup>2</sup> Esso può trasmettere informazioni di polizia criminale se, sulla base di circostanze concrete, si può prevedere con grande probabilità che sarà commesso un crimine o un delitto.
+
+<sup>3</sup> Esso può trasmettere informazioni destinate alla ricerca di persone scomparse o all’identificazione di sconosciuti.
+
+<sup>4</sup> Onde prevenire o chiarire reati l’Ufficio federale di polizia[^art_351quater-3] può ricevere informazioni da privati o fornire informazioni a privati, se ciò è nell’interesse dell’interessato, se questi ha dato il suo consenso o se le circostanze permettono di presumerlo.
 
 [^art_351quater-1]: Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001).
 [^art_351quater-2]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC).
@@ -3933,9 +3963,12 @@ c. Collaborazione a scopo d’identificazione di persone
 
 <sup>1</sup> Nelle cause penali in cui è applicabile il presente Codice o altra legge federale, la Confederazione e i Cantoni, come pure i Cantoni tra di loro, sono obbligati a prestarsi assistenza. In modo particolare, gli ordini d’arresto e di comparizione forzata devono, in queste cause, essere eseguiti in tutta la Svizzera.
 
-<sup>2</sup> Un Cantone può rifiutare ad un altro Cantone la consegna di un imputato o di un condannato solo quando la causa si riferisca ad un crimine o ad un delitto politico o di stampa. Se ne rifiuta la consegna, il Cantone è obbligato ad assumere esso stesso l’incarico del giudizio.
+<sup>2</sup> Un Cantone può rifiutare a un altro Cantone la consegna di un imputato o di un condannato solo quando la causa si riferisca a un crimine o delitto politico o a un crimine o delitto commesso mediante pubblicazione in un mezzo di comunicazione sociale. Se ne rifiuta la consegna, il Cantone è obbligato ad assumere esso stesso il giudizio.[^art_352-1]
 
-<sup>3</sup> In caso di consegna di un imputato, questi non può dal Cantone richiedente essere perseguito né per un crimine o delitto politico o di stampa, né per una contravvenzione di diritto cantonale, salvo che la consegna sia stata concessa per uno di questi reati.
+<sup>3</sup> La persona consegnata non può essere perseguita dal Cantone richiedente né per un crimine o delitto politico o per un crimine o delitto commesso mediante pubblicazione in un mezzo di comunicazione sociale, né per una contravvenzione di diritto cantonale, salvo che la consegna sia stata concessa per uno di questi reati.[^art_352-2]
+
+[^art_352-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852 856; FF 1996 IV 449).
+[^art_352-2]: Nuovo testo giusta il n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852 856; FF 1996 IV 449).
 
 ##### Procedura
 
@@ -3997,7 +4030,7 @@ Le contestazioni tra la Confederazione e un Cantone ovvero tra Cantoni circa l�
 
 L’autorità istruttoria, se accerta che oggetti pornografici (art. 197 n. 3) sono stati fabbricati all’estero o importati, ne informa immediatamente l’ufficio centrale per la repressione della pornografia, istituito presso il Ministero pubblico della Confederazione.
 
-[^art_358-1]: Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992 (Ru 1992 1670 1677; FF 1985 II 901).
+[^art_358-1]: Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992 (RU 1992 1670 1677; FF 1985 II 901).
 
 ### Titolo quartobis:[^titolo_quartobis_dell_avviso_concernente-1] <br>Dell’avviso concernente i reati commessi contro minorenni
 
@@ -4447,7 +4480,7 @@ I Cantoni devono prevedere la revisione del processo a favore del condannato con
 [^art_398-12]: [CS 10 3. RU 1949 II 1564, 1958 613. RS 941.20 art. 28]. Nei testi ted. e franc., art. 30 e 32.
 [^art_398-13]: [CS 6 77. RS 951.11 art. 70]
 [^art_398-14]: [CS 7 813; RU 1970 706 n. II 2, 1979 1170 n.V; RS 313.0 all. n. 18, 784.40 art. 75 n. 1 lett. a e 2. RU 1992 581 art. 62 n. 1]
-[^art_398-15]: [CS 7 689] . Ora, gli art. 58, 62 e 63 hanno un nuovo testo.
+[^art_398-15]: [CS 7 689; RU 1949 851 art. 1, 1967 1527, 1969 1139 n. II, 1972 2500, 1975 2027, 1977 2117 n. II, 1979 1170 n. VI, 1986 1974 art. 54 n. 4, 1995 5489; RS 173.51 allegato n. 17, 313.0 allegato n. 17, 744.10 art. 22. RS 783.0 appendice n. 1]
 [^art_398-16]: [RU 41 228]
 [^art_398-17]: [RU 42 9]
 [^art_398-18]: [CS 6 53. RU 1953 213 art. 19]
