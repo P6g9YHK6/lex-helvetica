@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040601/de"
-version_date: "2004-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040701/de"
+version_date: "2004-07-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 4. Mai 2004)
+vom 10. Dezember 1907 (Stand am 22. Juni 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -44,7 +44,7 @@ Schweizerisches Zivilgesetzbuch
 
 [^art_1-1]: Ausdruck gemäss Ziff. I 1 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
-### B. Inhalt <br>der Rechtsverhältnisse
+### B. Inhalt <br>der Rechts- <br>verhältnisse
 
 #### I. Handeln <br>nach Treu und Glauben
 
@@ -62,7 +62,7 @@ Schweizerisches Zivilgesetzbuch
 
 <sup>2</sup> Wer bei der Aufmerksamkeit, wie sie nach den Umständen von ihm verlangt werden darf, nicht gutgläubig sein konnte, ist nicht berechtigt, sich auf den guten Glauben zu berufen.
 
-#### III. Gerichtliches <br>Ermessen
+#### III. Gericht- <br>liches <br>Ermessen
 
 ##### Art. 4
 
@@ -140,7 +140,7 @@ Wo das Bundesrecht für die Gültigkeit eines Rechtsgeschäftes keine besondere 
 
 Wer handlungsfähig ist, hat die Fähigkeit, durch seine Handlungen Rechte und Pflichten zu begründen.
 
-###### 2. Voraussetzungen
+###### 2. Voraus- <br>setzungen
 
 ###### a. Im allgemeinen
 
@@ -216,7 +216,7 @@ Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen d
 
 ###### V. Heimat und Wohnsitz
 
-###### 1. Heimatangehörigkeit
+###### 1. Heimat- <br>angehörigkeit
 
 ###### Art. 22
 
@@ -265,7 +265,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 ##### B. Schutz der <br>Persönlichkeit
 
-###### I. Vor übermässiger <br>Bindung
+###### I. Vor über- <br>mässiger <br>Bindung
 
 ###### Art. 27
 
@@ -309,7 +309,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 ###### 4. Vorsorgliche Massnahmen
 
-###### a. Voraussetzungen
+###### a. Voraus- <br>setzungen
 
 ###### Art. 28*c*[^art_28c-1]
 
@@ -359,7 +359,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 [^art_28f-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
 [^art_28f-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
-###### 5. Recht auf <br>Gegendarstellung
+###### 5. Recht auf <br>Gegen- <br>darstellung
 
 ###### a. Grundsatz
 
@@ -391,7 +391,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 [^art_28i-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
 
-###### d. Veröffentlichung
+###### d. Veröffent- <br>lichung
 
 ###### Art. 28*k*[^art_28k-1]
 
@@ -428,7 +428,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>2</sup> Wird jemand dadurch beeinträchtigt, dass ein anderer sich seinen Namen anmasst, so kann er auf Unterlassung dieser Anmassung sowie bei Verschulden auf Schadenersatz und, wo die Art der Beeinträchtigung es rechtfertigt, auf Leistung einer Geldsumme als Genugtuung klagen.
 
-###### 2. Namensänderung
+###### 2. Namens- <br>änderung
 
 ###### Art. 30
 
@@ -527,7 +527,7 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 ###### Art. 39
 
-<sup>1</sup> Zur Beurkundung des Personenstandes werden Register geführt.
+<sup>1</sup> Zur Beurkundung des Personenstandes werden elektronische Regis-ter geführt.[^art_39-1]
 
 <sup>2</sup> Zum Personenstand gehören insbesondere:
 
@@ -537,7 +537,9 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 - 4. die Kantons- und Gemeindebürgerrechte;
 - 5. die Staatsangehörigkeit.
 
-###### II. Meldepflicht und Datenschutz
+[^art_39-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
+
+###### II. Meldepflicht
 
 ###### Art. 40
 
@@ -545,7 +547,9 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 <sup>2</sup> Er kann vorsehen, dass Verstösse gegen die Meldepflicht mit Busse geahndet werden.
 
-<sup>3</sup> Er sorgt auf dem Gebiet der Beurkundung des Personenstandes für den Schutz der Persönlichkeit und der Grundrechte der Personen, über die Daten bearbeitet werden.
+<sup>3</sup> …[^art_40-1]
+
+[^art_40-1]: Aufgehoben durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), mit Wirkung seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
 
 ###### III. Nachweis <br>nicht streitiger <br>Angaben
 
@@ -565,17 +569,39 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 <sup>2</sup> Die kantonalen Aufsichtsbehörden sind ebenfalls klageberechtigt.
 
-###### 2. Durch die <br>Zivilstandsbehörden
+###### 2. Durch die <br>Zivilstands- <br>behörden
 
 ###### Art. 43
 
 Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensichtlichen Versehen oder Irrtum beruhen.
 
+###### V. Datenschutz und Bekanntgabe der Daten
+
+###### Art. 43*a*[^art_43a-1]
+
+<sup>1</sup> Der Bundesrat sorgt auf dem Gebiet der Beurkundung des Personenstandes für den Schutz der Persönlichkeit und der Grundrechte der Personen, über die Daten bearbeitet werden.
+
+<sup>2</sup> Er regelt die Bekanntgabe von Daten an Private, die ein unmittelbares schutzwürdiges Interesse nachweisen können.
+
+<sup>3</sup> Er bestimmt die Behörden ausserhalb des Zivilstandswesens, denen die zur Erfüllung ihrer gesetzlichen Aufgaben nötigen Daten regelmässig oder auf Anfrage bekannt gegeben werden. Vorbehalten bleiben die Vorschriften über die Bekanntgabe nach einem kantonalen Gesetz.
+
+<sup>4</sup> Auf Daten, die für die Überprüfung der Identität einer Person notwendig sind, haben im Abrufverfahren Zugriff:
+
+- 1. die ausstellenden Behörden nach dem Bundesgesetz vom 22. Juni 2001[^art_43a-2] über die Ausweise für Schweizer Staatsangehörige;
+- 2. die für die Führung des automatisierten Fahndungssystems nach Artikel 351bis des Strafgesetzbuches[^art_43a-3] zuständige Stelle des Bundes und die Filtrierstellen der im Fahndungssystem ausschreibenden kantonalen und städtischen Polizeikorps;
+- 3. die für die Führung des automatisierten Strafregisters nach Artikel 359 des Strafgesetzbuches zuständige Stelle des Bundes;
+- 4. die für die Nachforschungen nach vermissten Personen zuständige Stelle des Bundes[^art_43a-4].
+
+[^art_43a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
+[^art_43a-2]: SR 143.1
+[^art_43a-3]: SR 311.0
+[^art_43a-4]: Zurzeit das Bundesamt für Polizei
+
 ##### B. Organisation
 
-###### I. Zivilstandsbehörden
+###### I. Zivilstands- <br>behörden
 
-###### 1. Zivilstandsbeamtinnen <br>und Zivilstandsbeamte
+###### 1. Zivilstands- <br>beamtinnen <br>und Zivilstandsbeamte
 
 ###### Art. 44
 
@@ -588,7 +614,7 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 <sup>2</sup> Der Bundesrat kann ausnahmsweise eine Vertreterin oder einen Vertreter der Schweiz im Ausland mit diesen Aufgaben betrauen.
 
-###### 2. Aufsichtsbehörden
+###### 2. Aufsichts- <br>behörden
 
 ###### Art. 45
 
@@ -602,7 +628,26 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 - 4. Sie erlässt Verfügungen über die Anerkennung und die Eintragung im Ausland eingetretener Zivilstandstatsachen sowie ausländischer Entscheidungen, die den Personenstand betreffen.
 - 5. Sie sorgt für die Aus- und Weiterbildung der im Zivilstandswesen tätigen Personen.
 
-<sup>3</sup> Der Bund übt die Oberaufsicht aus.
+<sup>3</sup> Der Bund übt die Oberaufsicht aus. Er kann gegen Verfügungen der Zivilstandsbeamtinnen und Zivilstandsbeamten sowie der Aufsichtsbehörden die kantonalen Rechtsmittel einlegen.[^art_45-1]
+
+[^art_45-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
+
+###### I*a*. Zentrale <br>Datenbank
+
+###### Art. 45*a*[^art_45a-1]
+
+<sup>1</sup> Der Bund betreibt für die Kantone eine zentrale Datenbank.
+
+<sup>2</sup> Die Datenbank wird von den Kantonen finanziert. Die Kosten werden nach der Einwohnerzahl aufgeteilt.
+
+<sup>3</sup> Der Bundesrat regelt im Rahmen des Gesetzes und unter Mitwirkung der Kantone:
+
+- 1. das Verfahren der Zusammenarbeit;
+- 2. die Zugriffsrechte der Zivilstandsbehörden;
+- 3. die zur Sicherstellung des Datenschutzes und der Datensicherheit erforderlichen organisatorischen und technischen Massnahmen;
+- 4. die Archivierung.
+
+[^art_45a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
 
 ###### II. Haftung
 
@@ -612,7 +657,7 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 <sup>2</sup> Haftbar ist der Kanton; er kann auf die Personen, welche die Verletzung absichtlich oder grobfahrlässig verursacht haben, Rückgriff nehmen.
 
-<sup>3</sup> Auf Personen, die vom Bund angestellt sind, findet das Verantwortlichkeitsgesetz[^art_46-1] Anwendung.
+<sup>3</sup> Auf Personen, die vom Bund angestellt sind, findet das Verantwortlichkeitsgesetz vom 14. März 1958[^art_46-1] Anwendung.
 
 [^art_46-1]: SR 170.32
 
@@ -643,6 +688,14 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 <sup>3</sup> Zur Sicherstellung eines fachlich zuverlässigen Vollzugs kann der Bundesrat Mindestanforderungen an die Aus- und Weiterbildung der im Zivilstandswesen tätigen Personen sowie an den Beschäftigungsgrad der Zivilstandsbeamtinnen und Zivilstandsbeamten erlassen.
 
 <sup>4</sup> Er legt die im Zivilstandswesen zu erhebenden Gebühren fest.
+
+<sup>5</sup> Er bestimmt, unter welchen Voraussetzungen es zulässig ist, auf elektronischem Weg:
+
+- 1. Zivilstandsfälle zu melden;
+- 2. Erklärungen zum Personenstand abzugeben;
+- 3. Mitteilungen und Registerauszüge zuzustellen.[^art_48-1]
+
+[^art_48-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
 
 ###### II. Kantonales <br>Recht
 
@@ -678,7 +731,7 @@ Aufgehoben
 
 Die juristischen Personen sind aller Rechte und Pflichten fähig, die nicht die natürlichen Eigenschaften des Menschen, wie das Geschlecht, das Alter oder die Verwandtschaft zur notwendigen Voraussetzung haben.
 
-##### C. Handlungsfähigkeit
+##### C. Handlungs- <br>fähigkeit
 
 ###### I. Voraussetzung
 
@@ -768,7 +821,7 @@ Vereine, denen die Persönlichkeit nicht zukommt, oder die sie noch nicht erlang
 
 ##### B. Organisation
 
-###### I. Vereinsversammlung
+###### I. Vereins- <br>versammlung
 
 ###### 1. Bedeutung <br>und Einberufung
 
@@ -790,9 +843,9 @@ Vereine, denen die Persönlichkeit nicht zukommt, oder die sie noch nicht erlang
 
 <sup>3</sup> Das Recht der Abberufung besteht, wenn ein wichtiger Grund sie rechtfertigt, von Gesetzes wegen.
 
-###### 3. Vereinsbeschluss
+###### 3. Vereins- <br>beschluss
 
-###### a. Beschlussfassung
+###### a. Beschluss- <br>fassung
 
 ###### Art. 66
 
@@ -874,7 +927,7 @@ Beschlüsse, die das Gesetz oder die Statuten verletzen, kann jedes Mitglied, da
 
 ##### D. Auflösung
 
-###### I. Auflösungsarten
+###### I. Auflösungs- <br>arten
 
 ###### 1. Vereinsbeschluss
 
@@ -962,7 +1015,7 @@ Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des 
 
 [^art_86-1]: Heute: das zuständige Dep. des BR (Art. 47 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 – SR 172.010). Gegen die Entscheide des Dep. sowie der kantonalen Aufsichtsbehörden ist die Verwaltungsgerichtsbeschwerde an das BGer zulässig (Art. 97 ff. OG – SR 173.110).
 
-##### E. Familienstiftungen und kirchliche <br>Stiftungen
+##### E. Familien- <br>stiftungen und kirchliche <br>Stiftungen
 
 ###### Art. 87
 
@@ -1005,28 +1058,28 @@ Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des 
 <sup>6</sup> Für Personalfürsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, gelten überdies die folgenden Bestimmungen des Bundesgesetzes vom 25. Juni 1982[^art_89bis-6] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge über:
 
 - 1. die Definition und Grundsätze der beruflichen Vorsorge sowie des versicherbaren Lohnes oder des versicherbaren Einkommens (Art. 1),
-- 2. die zusätzlichen Einkäufe für den Vorbezug der Altersleistung <br>(Art. 13a Abs. 8[^art_89bis-7]),
-- 3. die Begünstigten bei Hinterlassenenleistungen (Art. 20a),
+- 2. die zusätzlichen Einkäufe für den Vorbezug der Altersleistung (Art. 13*a* Abs. 8[^art_89bis-7]),
+- 3. die Begünstigten bei Hinterlassenenleistungen (Art. 20*a*),
 - 4. die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2 und 3),
 - 5. die Verjährung von Ansprüchen und die Aufbewahrung von Vorsorgeunterlagen (Art. 41),
 - 6. die Verantwortlichkeit (Art. 52),
 - 7. die Kontrolle (Art. 53),
-- 8. die Interessenkonflikte (Art. 53a),
-- 9. die Teil- oder Gesamtliquidation (Art. 53b–53d),
-- 10. die Auflösung von Verträgen (Art. 53e),
-- 11. den Sicherheitsfonds (Art. 56 Abs. 1 Bst. c und Abs. 2–5, Art. 56a, 57 und 59),
+- 8. die Interessenkonflikte (Art. 53*a*),
+- 9. die Teil- oder Gesamtliquidation (Art. 53*b*–53*d*),
+- 10. die Auflösung von Verträgen (Art. 53*e*),
+- 11. den Sicherheitsfonds (Art. 56 Abs. 1 Bst. c und Abs. 2–5, Art. 56*a*, 57 und 59),
 - 12. die Aufsicht (Art. 61, 62 und 64),
-- 13. die Gebühren (Art. 63a),
+- 13. die Gebühren (Art. 63*a*),
 - 14. die finanzielle Sicherheit (Art. 65 Abs. 1 und 3, Art. 66 Abs. 4, Art. 67 und 69),
-- 15. die Transparenz (Art. 65a),
-- 16. die Rückstellungen (Art. 65b),
+- 15. die Transparenz (Art. 65*a*),
+- 16. die Rückstellungen (Art. 65*b*),
 - 17. die Versicherungsverträge zwischen Vorsorgeeinrichtungen und Versicherungseinrichtungen (Art. 68 Abs. 3 und 4),
 - 18. die Vermögensverwaltung (Art. 71),
 - 19. die Rechtspflege (Art. 73 und 74),
-- 20. die Strafbestimmungen (Art. 75 – 79),
-- 21. den Einkauf (Art. 79b),
-- 22. den versicherbaren Lohn und das versicherbare Einkommen (Art. 79c),
-- 23. die Information der Versicherten (Art. 86b).[^art_89bis-8]
+- 20. die Strafbestimmungen (Art. 75–79),
+- 21. den Einkauf (Art. 79*b*),
+- 22. den versicherbaren Lohn und das versicherbare Einkommen (Art. 79*c*),
+- 23. die Information der Versicherten (Art. 86*b*).[^art_89bis-8]
 
 [^art_89bis-1]: Eingefügt durch Ziff. II des BG vom 21. März 1958, in Kraft seit 1. Juli 1958 (AS 1958 379 381; BBl 1956 II 825).
 [^art_89bis-2]: SR 220
@@ -1091,7 +1144,7 @@ Die Ansprüche aus dem Verlöbnis verjähren mit Ablauf eines Jahres nach der Au
 
 ###### B. Ehehindernisse
 
-###### I. Verwandtschaft und <br>Stiefkindverhältnis
+###### I. Verwandtschaft und <br>Stiefkind- <br>verhältnis
 
 ###### Art. 95
 
@@ -1309,7 +1362,7 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 ##### Zweiter Abschnitt: Die Ehetrennung
 
-###### A. Voraussetzungen und Verfahren
+###### A. Voraus- <br>setzungen und Verfahren
 
 ###### Art. 117
 
@@ -1359,7 +1412,7 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 ###### I. Vor Eintritt <br>eines Vorsorgefalls
 
-###### 1. Teilung <br>der Austrittsleistungen
+###### 1. Teilung <br>der Austritts- <br>leistungen
 
 ###### Art. 122
 
@@ -1387,7 +1440,7 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 ###### E. Nachehelicher Unterhalt
 
-###### I. Voraussetzungen
+###### I. Voraus- <br>setzungen
 
 ###### Art. 125
 
@@ -1452,7 +1505,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>2</sup> Vorbehältlich einer anderen Vereinbarung entfällt sie auch bei Wiederverheiratung der berechtigten Person.
 
-###### IV. Vollstreckung
+###### IV. Voll- <br>streckung
 
 ###### 1. Inkassohilfe <br>und Vorschüsse
 
@@ -1464,7 +1517,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>3</sup> Soweit das Gemeinwesen für den Unterhalt der berechtigten Person aufkommt, geht der Unterhaltsanspruch mit allen Rechten auf das Gemeinwesen über.
 
-###### 2. Anweisungen <br>an die Schuldner und Sicherstellung
+###### 2. Anweisungen <br>an die Schuldner und Sicher- <br>stellung
 
 ###### Art. 132
 
@@ -1509,7 +1562,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 [^art_135-1]: SR 272
 [^art_135-2]: Eingefügt durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
 
-###### B. Rechtshängigkeit
+###### B. Rechts- <br>hängigkeit
 
 ###### Art. 136
 
@@ -1543,7 +1596,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>3</sup> Wer bei einer Ehe- oder Familienberatung oder bei einer Stelle für Familienmediation für die Ehegatten tätig gewesen ist, kann weder Zeugnis ablegen noch Auskunftsperson sein.
 
-###### F. Genehmigung der Vereinbarung
+###### F. Genehmigung der Verein- <br>barung
 
 ###### Art. 140
 
@@ -1611,7 +1664,7 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 ###### III. Vertretung <br>des Kindes
 
-###### 1. Voraussetzungen
+###### 1. Voraus- <br>setzungen
 
 ###### Art. 146
 
@@ -1659,7 +1712,7 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 #### Fünfter Titel:[^fünfter_titel_die_wirkungen_der_ehe_im_a-1] Die Wirkungen der Ehe im allgemeinen
 
-[^fünfter_titel_die_wirkungen_der_ehe_im_a-1]: Fassung des fünften Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 8–8b des SchlT hiernach.
+[^fünfter_titel_die_wirkungen_der_ehe_im_a-1]: Fassung des fünften Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 8–8*b* des SchlT hiernach.
 
 ##### A. Eheliche <br>Gemeinschaft; Rechte und <br>Pflichten der <br>Ehegatten
 
@@ -1713,7 +1766,7 @@ Die Ehegatten bestimmen gemeinsam die eheliche Wohnung.
 
 <sup>2</sup> Bei der Festsetzung des Betrages sind eigene Einkünfte des berechtigten Ehegatten und eine verantwortungsbewusste Vorsorge für Familie, Beruf oder Gewerbe zu berücksichtigen.
 
-###### III. Ausserordentliche <br>Beiträge eines Ehegatten
+###### III. Ausser- <br>ordentliche <br>Beiträge eines Ehegatten
 
 ###### Art. 165
 
@@ -1742,7 +1795,7 @@ Die Ehegatten bestimmen gemeinsam die eheliche Wohnung.
 
 Bei der Wahl und Ausübung seines Berufes oder Gewerbes nimmt jeder Ehegatte auf den andern und das Wohl der ehelichen Gemeinschaft Rücksicht.
 
-##### H. Rechtsgeschäfte <br>der Ehegatten
+##### H. Rechts- <br>geschäfte <br>der Ehegatten
 
 ###### I. Im allgemeinen
 
@@ -1770,7 +1823,7 @@ Jeder Ehegatte kann mit dem andern oder mit Dritten Rechtsgeschäfte abschliesse
 
 ##### K. Schutz <br>der ehelichen Gemeinschaft
 
-###### I. Beratungsstellen
+###### I. Beratungs- <br>stellen
 
 ###### Art. 171
 
@@ -1790,7 +1843,7 @@ Die Kantone sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten gemein
 
 ###### 2. Während des <br>Zusammenlebens
 
-###### a. Geldleistungen
+###### a. Geld- <br>leistungen
 
 ###### Art. 173
 
@@ -1800,7 +1853,7 @@ Die Kantone sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten gemein
 
 <sup>3</sup> Die Leistungen können für die Zukunft und für das Jahr vor Einreichung des Begehrens gefordert werden.
 
-###### b. Entzug der Vertretungsbefugnis
+###### b. Entzug der Vertretungs- <br>befugnis
 
 ###### Art. 174
 
@@ -1838,7 +1891,7 @@ Ein Ehegatte ist berechtigt, den gemeinsamen Haushalt für solange aufzuheben, a
 
 Erfüllt ein Ehegatte seine Unterhaltspflicht gegenüber der Familie nicht, so kann das Gericht dessen Schuldner anweisen, ihre Zahlungen ganz oder teilweise dem andern Ehegatten zu leisten.
 
-###### 5. Beschränkungen der Verfügungsbefugnis
+###### 5. Beschränkungen der Ver- <br>fügungsbefugnis
 
 ###### Art. 178
 
@@ -1860,7 +1913,7 @@ Erfüllt ein Ehegatte seine Unterhaltspflicht gegenüber der Familie nicht, so k
 
 #### Sechster Titel:[^sechster_titel_das_güterrecht_der_ehegat-1] Das Güterrecht der Ehegatten
 
-[^sechster_titel_das_güterrecht_der_ehegat-1]: Fassung des sechsten Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 9–11a des SchlT hiernach.
+[^sechster_titel_das_güterrecht_der_ehegat-1]: Fassung des sechsten Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 9–11*a* des SchlT hiernach.
 
 ##### Erster Abschnitt: Allgemeine Vorschriften
 
@@ -1898,7 +1951,7 @@ Die Ehegatten unterstehen den Vorschriften über die Errungenschaftsbeteiligung,
 
 Der Ehevertrag muss öffentlich beurkundet und von den vertragschliessenden Personen sowie gegebenenfalls vom gesetzlichen Vertreter unterzeichnet werden.
 
-###### C. Ausserordentlicher <br>Güterstand
+###### C. Ausser- <br>ordentlicher <br>Güterstand
 
 ###### I. Auf Begehren eines Ehegatten
 
@@ -1966,7 +2019,7 @@ Ist ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld betriebe
 
 <sup>2</sup> Die Ehegatten können durch Ehevertrag Errungenschaftsbeteiligung vereinbaren.
 
-###### III. Güterrechtliche <br>Auseinandersetzung
+###### III. Güterrecht- <br>liche <br>Auseinander- <br>setzung
 
 ###### Art. 192
 
@@ -2006,7 +2059,7 @@ Tritt Gütertrennung ein, so gelten für die güterrechtliche Auseinandersetzung
 
 ###### A. Eigentumsverhältnisse
 
-###### I. Zusammensetzung
+###### I. Zusammen- <br>setzung
 
 ###### Art. 196
 
@@ -2101,7 +2154,7 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 <sup>3</sup> Die Ehegatten regeln ihre gegenseitigen Schulden.
 
-###### 2. Mehrwertanteil des Ehegatten
+###### 2. Mehrwert- <br>anteil des Ehe- <br>gatten
 
 ###### Art. 206
 
@@ -2121,7 +2174,7 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 <sup>2</sup> Die Kapitalleistung, die ein Ehegatte von einer Vorsorgeeinrichtung oder wegen Arbeitsunfähigkeit erhalten hat, wird im Betrag des Kapitalwertes der Rente, die dem Ehegatten bei Auflösung des Güterstandes zustünde, dem Eigengut zugerechnet.
 
-###### 2. Hinzurechnung
+###### 2. Hinzu- <br>rechnung
 
 ###### Art. 208
 
@@ -2132,7 +2185,7 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 <sup>2</sup> Bei Streitigkeiten über solche Zuwendungen oder Entäusserungen kann das Urteil dem begünstigten Dritten entgegengehalten werden, wenn ihm der Streit verkündet worden ist.
 
-###### 3. Ersatzforderungen zwischen <br>Errungenschaft <br>und Eigengut
+###### 3. Ersatz- <br>forderungen zwischen <br>Errungenschaft <br>und Eigengut
 
 ###### Art. 209
 
@@ -2150,7 +2203,7 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 <sup>2</sup> Ein Rückschlag wird nicht berücksichtigt.
 
-###### IV. Wertbestimmung
+###### IV. Wert- <br>bestimmung
 
 ###### 1. Verkehrswert
 
@@ -2206,7 +2259,7 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 
 <sup>2</sup> Solche Vereinbarungen dürfen die Pflichtteilsansprüche der nichtgemeinsamen Kinder und deren Nachkommen nicht beeinträchtigen.
 
-###### b. Bei Scheidung, Trennung, Ungültigerklärung <br>der Ehe oder <br>gerichtlicher <br>Gütertrennung
+###### b. Bei Scheidung, Trennung, Ungültig- <br>erklärung der Ehe oder <br>gerichtlicher <br>Gütertrennung
 
 ###### Art. 217
 
@@ -2367,7 +2420,7 @@ Jeder Ehegatte haftet mit seinem Eigengut und dem Gesamtgut:
 - 3. für Schulden, für die auch der andere Ehegatte persönlich einzustehen hat;
 - 4. für Schulden, bei welchen die Ehegatten mit dem Dritten vereinbart haben, dass das Gesamtgut neben dem Eigengut des Schuldners haftet.
 
-###### II. Eigenschulden
+###### II. Eigen- <br>schulden
 
 ###### Art. 234
 
@@ -2521,7 +2574,7 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 [^erster_abschnitt_allgemeine_bestimmungen-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### A. Entstehung <br>des Kindesverhältnisses <br>im Allgemeinen
+###### A. Entstehung <br>des Kindes- <br>verhältnisses <br>im Allgemeinen
 
 ###### Art. 252[^art_252-1]
 
@@ -2533,7 +2586,7 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 [^art_252-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### B. Feststellung <br>und Anfechtung <br>des Kindesverhältnisses
+###### B. Feststellung <br>und Anfechtung <br>des Kindes- <br>verhältnisses
 
 ###### I. ...
 
@@ -2784,7 +2837,7 @@ Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während w
 [^art_264a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
 [^art_264a-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 
-###### III. Einzeladoption
+###### III. Einzel- <br>adoption
 
 ###### Art. 264*b*[^art_264b-1]
 
@@ -2834,7 +2887,7 @@ Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während w
 
 ###### 3. Absehen <br>von der <br>Zustimmung
 
-###### a. Voraussetzungen
+###### a. Voraus- <br>setzungen
 
 ###### Art. 265*c*[^art_265c-1]
 
@@ -2973,7 +3026,7 @@ Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in
 
 [^art_269b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
 
-###### F. Adoptivkindervermittlung
+###### F. Adoptiv- <br>kindervermittlung
 
 ###### Art. 269*c*[^art_269c-1]
 
@@ -3278,7 +3331,7 @@ Wenn die Eltern die Sorge für das Kind vernachlässigen, kann das Gericht ihre 
 
 [^art_291-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### III. Sicherstellung
+###### III. Sicher- <br>stellung
 
 ###### Art. 292[^art_292-1]
 
@@ -3326,7 +3379,7 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 [^dritter_abschnitt_die_elterliche_sorge-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976 (AS 1977 237 264; BBl 1974 II 1). Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 
-###### A. Voraussetzungen
+###### A. Voraus- <br>setzungen
 
 ###### I. Im allgemeinen
 
@@ -3448,7 +3501,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 [^art_304-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 [^art_304-3]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 
-###### b. Handlungsfähigkeit des Kindes
+###### b. Handlungs- <br>fähigkeit des Kindes
 
 ###### Art. 305[^art_305-1]
 
@@ -3523,7 +3576,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ###### IV. Entziehung <br>der elterlichen <br>Sorge
 
-###### 1. durch die vormundschaftliche <br>Aufsichtsbehörde
+###### 1. durch die vormundschaftliche <br>Aufsichts- <br>behörde
 
 ###### Art. 311[^art_311-1]
 
@@ -3599,7 +3652,7 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 
 [^art_315-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### 2. In eherechtlichen Verfahren
+###### 2. In eherecht- <br>lichen Verfahren
 
 ###### a. Zuständigkeit <br>des Gerichts
 
@@ -3630,7 +3683,7 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 
 [^art_315b-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 
-###### VIII. Pflegekinderaufsicht
+###### VIII. Pflege-£ <br>kinderaufsicht
 
 ###### Art. 316[^art_316-1]
 
@@ -3709,7 +3762,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 [^art_322-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### III. Arbeitserwerb, Berufs- und Gewerbevermögen
+###### III. Arbeits- <br>erwerb, Berufs- und Gewerbevermögen
 
 ###### Art. 323[^art_323-1]
 
@@ -3719,7 +3772,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 [^art_323-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### E. Schutz <br>des Kindesvermögens
+###### E. Schutz <br>des Kindes-£ <br>vermögens
 
 ###### I. Geeignete <br>Massnahmen
 
@@ -3771,7 +3824,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 ##### Erster Abschnitt: Die Unterstützungspflicht
 
-###### A. Unterstützungspflichtige
+###### A. Unter- <br>stützungspflichtige
 
 ###### Art. 328[^art_328-1]
 
@@ -3781,7 +3834,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 [^art_328-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 
-###### B. Umfang <br>und Geltendmachung des Anspruches
+###### B. Umfang <br>und Geltend- <br>machung des Anspruches
 
 ###### Art. 329
 
@@ -3794,7 +3847,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 [^art_329-1]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 [^art_329-2]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### C. Unterhalt <br>von Findelkindern
+###### C. Unterhalt <br>von Findel- <br>kindern
 
 ###### Art. 330
 
@@ -3804,7 +3857,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 ##### Zweiter Abschnitt: Die Hausgewalt
 
-###### A. Voraussetzung
+###### A. Voraus- <br>setzung
 
 ###### Art. 331
 
@@ -3839,7 +3892,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 ###### III. Forderung <br>der Kinder und Grosskinder
 
-###### 1. Voraussetzungen
+###### 1. Voraus- <br>setzungen
 
 ###### Art. 334[^art_334-1]
 
@@ -3849,7 +3902,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 [^art_334-1]: Fassung gemäss Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973 (AS 1973 93 102; BBl 1970 I 805, 1971 I 737).
 
-###### 2. Geltendmachung
+###### 2. Geltend- <br>machung
 
 ###### Art. 334bis[^art_334bis-1]
 
@@ -3863,7 +3916,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 ##### Dritter Abschnitt: Das Familienvermögen
 
-###### A. Familienstiftungen
+###### A. Familien- <br>stiftungen
 
 ###### Art. 335
 
@@ -3953,7 +4006,7 @@ Die Aufhebung der Gemeinderschaft erfolgt:
 - 4. wenn ein Gemeinder in Konkurs geraten ist;
 - 5. auf Verlangen eines Gemeinders aus wichtigen Gründen.
 
-###### 2. Kündigung, Zahlungsunfähigkeit, <br>Heirat
+###### 2. Kündigung, Zahlungs- <br>unfähigkeit, <br>Heirat
 
 ###### Art. 344
 
@@ -3977,7 +4030,7 @@ Die Aufhebung der Gemeinderschaft erfolgt:
 
 <sup>2</sup> Ihre Durchführung darf nicht zur Unzeit verlangt werden.
 
-###### V. Ertragsgemeinderschaft
+###### V. Ertrags- <br>gemeinderschaft
 
 ###### 1. Inhalt
 
@@ -4027,7 +4080,7 @@ Vormundschaftliche Organe sind: die vormundschaftlichen Behörden, der Vormund u
 
 <sup>2</sup> Die Kantone bestimmen diese Behörden und ordnen, wo zwei Instanzen der Aufsichtsbehörde vorgesehen sind, die Zuständigkeit dieser Instanzen.
 
-###### II. Familienvormundschaft
+###### II. Familien- <br>vormundschaft
 
 ###### 1. Zulässigkeit und Bedeutung
 
@@ -4056,7 +4109,7 @@ Die Familienvormundschaft wird auf Antrag von zwei nahen handlungsfähigen Verwa
 
 [^art_364-1]: Im französischen Text «parents ou alliés» (Verwandten oder Verschwägerten).
 
-###### 4. Sicherheitsleistung
+###### 4. Sicherheits- <br>leistung
 
 ###### Art. 365
 
@@ -4100,7 +4153,7 @@ Die Aufsichtsbehörde kann die Familienvormundschaft jederzeit aufheben, wenn de
 
 <sup>2</sup> Die Verwaltungsbehörden und Gerichte haben der zuständigen Behörde Anzeige zu machen, sobald sie in ihrer Amtstätigkeit von dem Eintritt eines solchen Bevormundungsfalles Kenntnis erhalten.
 
-###### II. Verschwendung, Trunksucht, lasterhafter Lebenswandel, Misswirtschaft
+###### II. Verschwendung, Trunksucht, laster- <br>hafter Lebenswandel, Misswirtschaft
 
 ###### Art. 370
 
@@ -4130,7 +4183,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 <sup>2</sup> Die Weiterziehung an das Bundesgericht bleibt vorbehalten.
 
-###### II. Anhörung <br>und Begutachtung
+###### II. Anhörung <br>und Begut- <br>achtung
 
 ###### Art. 374
 
@@ -4138,7 +4191,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 <sup>2</sup> Die Entmündigung wegen Geisteskrankheit oder Geistesschwäche darf nur nach Einholung des Gutachtens von Sachverständigen erfolgen, das sich auch über die Zulässigkeit einer vorgängigen Anhörung des zu Entmündigenden auszusprechen hat.
 
-###### III. Veröffentlichung
+###### III. Veröffent- <br>lichung
 
 ###### Art. 375
 
@@ -4152,7 +4205,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 ##### Dritter Abschnitt: Die Zuständigkeit
 
-###### A. Bevormundung am Wohnsitze
+###### A. Bevor- <br>mundung am Wohnsitze
 
 ###### Art. 376
 
@@ -4170,7 +4223,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 <sup>3</sup> Die Bevormundung ist in diesem Falle am neuen Wohnsitze zu veröffentlichen.
 
-###### C. Rechte <br>des Heimatkantons
+###### C. Rechte <br>des Heimat- <br>kantons
 
 ###### Art. 378
 
@@ -4182,7 +4235,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 ##### Vierter Abschnitt: Die Bestellung des Vormundes
 
-###### A. Voraussetzungen
+###### A. Voraus- <br>setzungen
 
 ###### I. Im allgemeinen
 
@@ -4194,7 +4247,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 <sup>3</sup> Die gemeinsame Führung einer Vormundschaft kann jedoch mehreren Personen nur mit ihrem Einverständnis übertragen werden.
 
-###### II. Vorrecht <br>der Verwandten und des Ehegatten
+###### II. Vorrecht <br>der Verwandten und des Ehe- <br>gatten
 
 ###### Art. 380
 
@@ -4276,7 +4329,7 @@ Zu dem Amte sind nicht wählbar:
 
 ###### IV. Ablehnung und Anfechtung
 
-###### 1. Geltendmachung
+###### 1. Geltend- <br>machung
 
 ###### Art. 388
 
@@ -4384,7 +4437,7 @@ Einer mündigen Person kann auf ihr Begehren ein Beistand gegeben werden, wenn d
 
 [^sechster_abschnitt_die_fürsorgerische_fr-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
 
-###### A. Voraussetzungen
+###### A. Voraus- <br>setzungen
 
 ###### Art. 397*a*[^art_397a-1]
 
@@ -4494,7 +4547,7 @@ Wertschriften, Kostbarkeiten, wichtige Dokumente u. dgl. sind, soweit es die Ver
 
 <sup>2</sup> Unterlässt der Vormund diese Anlage länger als einen Monat, so wird er selbst zinspflichtig.
 
-###### 2. Umwandlung von Kapitalanlagen
+###### 2. Umwandlung von Kapital- <br>anlagen
 
 ###### Art. 402
 
@@ -4652,7 +4705,7 @@ Der Vormund hat Anspruch auf eine Entschädigung, die aus dem Vermögen des Bevo
 
 Wird dem Beistand die Besorgung einer einzelnen Angelegenheit übertragen, so hat er die Anweisungen der Vormundschaftsbehörde genau zu beobachten.
 
-###### II. Für Vermögensverwaltung
+###### II. Für Ver- <br>mögensver- <br>waltung
 
 ###### Art. 419
 
@@ -4758,7 +4811,7 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 <sup>2</sup> Es bleibt jedoch den Kantonen vorbehalten, hinter dem Vormund und der Vormundschaftsbehörde vorerst die beteiligten Gemeinden oder Kreise haften zu lassen.
 
-###### B. Voraussetzung
+###### B. Voraus- <br>setzung
 
 ###### I. Betreffend <br>die Mitglieder <br>einer Behörde
 
@@ -4778,7 +4831,7 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 <sup>3</sup> Aus Arglist haften alle verantwortlichen Personen unmittelbar und solidarisch.
 
-###### C. Fürsorgerische Freiheitsentziehung
+###### C. Fürsorge- <br>rische Freiheitsentziehung
 
 ###### Art. 429*a*[^art_429a-1]
 
@@ -4788,7 +4841,7 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 [^art_429a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
 
-###### D. Geltendmachung
+###### D. Geltend- <br>machung
 
 ###### Art. 430
 
@@ -4840,7 +4893,7 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 <sup>2</sup> Die Weiterziehung an das Bundesgericht bleibt vorbehalten.
 
-###### 2. Veröffentlichung
+###### 2. Veröffent- <br>lichung
 
 ###### Art. 435
 
@@ -7549,7 +7602,7 @@ Dem Bunde, den Kantonen und den Gemeinden bleibt es vorbehalten, Beschränkungen
 
 <sup>2</sup> In den andern Fällen kann diese Wiederherstellung nur verlangt werden, wo besondere Umstände sie rechtfertigen.
 
-###### IV. Quellengemeinschaft
+###### IV. Quellen- <br>gemeinschaft
 
 ###### Art. 708
 
@@ -10519,9 +10572,19 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 <sup>3</sup> Ein zur Zeit des Inkrafttretens des neuen Rechtes schwebendes Verfahren wird unter Anrechnung der abgelaufenen Zeit nach den Bestimmungen dieses Gesetzes neu begonnen oder auf Antrag der Beteiligten nach dem bisherigen Verfahren und unter Beobachtung der bisherigen Fristen zu Ende geführt.
 
-##### III. Juristische <br>Personen
+##### II*a*. Zentrale <br>Datenbank im Zivilstandswesen
 
 ###### Art. 6*a*[^art_6a-1]
+
+<sup>1</sup> Der Bundesrat regelt den Übergang von der bisherigen auf die elekt-ronische Registerführung.
+
+<sup>2</sup> Der Bund übernimmt die Investitionskosten bis zu 5 Millionen Franken.
+
+[^art_6a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
+
+##### III. Juristische <br>Personen
+
+###### Art. 6*b*[^art_6b-1]
 
 <sup>1</sup> Personenverbände und Anstalten oder Stiftungen, die unter dem bisherigen Recht die Persönlichkeit erlangt haben, behalten sie unter dem neuen Recht bei, auch wenn sie nach dessen Bestimmungen die Persönlichkeit nicht erlangt hätten.
 
@@ -10529,7 +10592,7 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 <sup>3</sup> Der Inhalt der Persönlichkeit bestimmt sich für alle juristischen Personen, sobald dieses Gesetz in Kraft getreten ist, nach dem neuen Recht.
 
-[^art_6a-1]: Ursprünglich Art. 7.
+[^art_6b-1]: Ursprünglich Art. 6a. Vorher Art. 7.
 
 #### C. Familienrecht
 
@@ -11187,13 +11250,13 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 ###### 4. Behandlung aufgehobener <br>Rechte
 
-###### Art. 45[^art_45-1]
+###### Art. 45[^art_45-2]
 
 <sup>1</sup> Dingliche Rechte, die nach dem Grundbuchrecht nicht mehr begründet werden können, wie Eigentum an Bäumen auf fremdem Boden, Nutzungspfandrechte u. dgl. werden im Grundbuch nicht eingetragen, sind aber in zweckdienlicher Weise anzumerken.
 
 <sup>2</sup> Sind sie aus irgendwelchem Grunde untergegangen, so können sie nicht neu begründet werden.
 
-[^art_45-1]: Fassung gemäss Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_45-2]: Fassung gemäss Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
 
 ###### 5. Verschiebung der Einführung <br>des Grundbuches
 
