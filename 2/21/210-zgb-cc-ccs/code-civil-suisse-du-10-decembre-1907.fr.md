@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20010101/fr"
-version_date: "2001-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20020301/fr"
+version_date: "2002-03-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 28 décembre 2000)
+du 10 décembre 1907 (Etat le 26 février 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -941,7 +941,7 @@ La fondation peut être attaquée, comme une donation, par les héritiers ou par
 
 L’autorité cantonale compétente ou, si la fondation relève de la Confédération, le Conseil fédéral[^art_85-1] peut, sur la proposition de l’autorité de surveillance et après avoir entendu le pouvoir supérieur de la fondation, modifier l’organisation de celle-ci, lorsque cette mesure est absolument nécessaire pour conserver les biens ou pour maintenir le but du fondateur.
 
-[^art_85-1]: Actuellement «le dép. compétent du CF» (art. 47 de la LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration – RS 172.010). Le recours de droit administratif au TF est recevable contre les décisions du dép. et contre celles des autorités cantonales de surveillance (art. 97 et s. OJ – RS 173.110).
+[^art_85-1]: Actuellement «le département compétent du CF» (art. 47 de la LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration – RS 172.010). Le recours de droit administratif au TF est recevable contre les décisions du dép. et contre celles des autorités cantonales de surveillance (art. 97 et s. OJ – RS 173.110).
 
 ###### II. Du but
 
@@ -951,7 +951,7 @@ L’autorité cantonale compétente ou, si la fondation relève de la Confédér
 
 <sup>2</sup> Peuvent être supprimées ou modifiées de la même manière et dans les mêmes circonstances les charges et conditions qui compromettent le but du fondateur.
 
-[^art_86-1]: Actuellement «le dép. compétent du CF» (art. 47 de la LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration – RS 172.010). Le recours de droit administratif au TF est recevable contre les décisions du dép. et contre celles des autorités cantonales de surveillance (art. 97 et s. OJ – RS 173.110).
+[^art_86-1]: Actuellement «le département compétent du CF» (art. 47 de la LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration – RS 172.010). Le recours de droit administratif au TF est recevable contre les décisions du dép. et contre celles des autorités cantonales de surveillance (art. 97 et s. OJ – RS 173.110).
 
 ##### E. Fondations <br>de famille et fondations ecclésiastiques
 
@@ -1619,7 +1619,7 @@ Abrogés
 
 #### Titre cinquième:[^titre_cinquième_des_effets_généraux_du_m-1] Des effets généraux du mariage
 
-[^titre_cinquième_des_effets_généraux_du_m-1]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179). Voir aussi les art. 8 à 8b tit. fin., ci-après.
+[^titre_cinquième_des_effets_généraux_du_m-1]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179). Voir aussi les art. 8 à 8*b* tit. fin., ci-après.
 
 ##### A. Union <br>conjugale; <br>droits et devoirs <br>des époux
 
@@ -2541,11 +2541,11 @@ La procédure de constatation ou de contestation de la filiation est réglée pa
 
 <sup>2</sup> L’action du mari est intentée contre l’enfant et la mère, celle de l’enfant contre le mari et la mère.
 
-<sup>3</sup> Le mari ne peut intenter l’action s’il a consenti à la conception par un tiers. La loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée[^art_256-2] est réservée en ce qui concerne l'action en désaveu de l'enfant[^art_256-3]
+<sup>3</sup> Le mari ne peut intenter l’action s’il a consenti à la conception par un tiers. La loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée[^art_256-2] est réservée en ce qui concerne l’action en désaveu de l’enfant[^art_256-3]
 
 [^art_256-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 [^art_256-2]: RS 814.90
-[^art_256-3]: Nouvelle teneur selon l'art. 39 de la LF du 18 déc. 1998 sur la procréation médicalement assistée, en vigueur depuis le 1er janv. 2001 (RS 814.90).
+[^art_256-3]: Nouvelle teneur selon l’art. 39 de la LF du 18 déc. 1998 sur la procréation médicalement assistée, en vigueur depuis le 1er janv. 2001 (RS 814.90).
 
 ###### II. Moyen
 
@@ -5121,14 +5121,14 @@ La réserve est:
 
 ###### Art. 473
 
-<sup>1</sup> L’un des conjoints peut, par disposition pour cause de mort, laisser au survivant l’usufruit de toute la part dévolue à leurs enfants communs et aux enfants du seul disposant, conçus pendant le mariage, ainsi qu’à leurs descendants.[^art_473-1]
+<sup>1</sup> L’un des conjoints peut, par disposition pour cause de mort, laisser au survivant l’usufruit de toute la part dévolue à leurs enfants communs.[^art_473-1]
 
-<sup>2</sup> Cet usufruit tient lieu du droit de succession attribué par la loi au conjoint survivant en concours avec ces descendants.[^art_473-2]
+<sup>2</sup> Cet usufruit tient lieu du droit de succession attribué par la loi au conjoint survivant en concours avec ces descendants. Outre cet usufruit, la quotité disponible est d'un quart de la succession.[^art_473-2]
 
 <sup>3</sup> Si le conjoint survivant se remarie, son usufruit cesse de grever pour l’avenir la partie de la succession qui, au décès du testateur, n’aurait pas pu être l’objet du legs d’usufruit selon les règles ordinaires sur les réserves des descendants.[^art_473-3]
 
-[^art_473-1]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-[^art_473-2]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+[^art_473-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 269 270; FF 2001 1057 1901 1999).
+[^art_473-2]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 269 270; FF 2001 1057 1901 1999).
 [^art_473-3]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
 
 ###### V. Calcul de la quotité disponible
@@ -10360,13 +10360,13 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 <sup>3</sup> Les simples erreurs d’écriture sont rectifiées d’office, en conformité d’une ordonnance du Conseil fédéral.
 
-#### Titre final: <br>De l’entrée en vigueur et de l’application du code civil
+## Titre final: <br>De l’entrée en vigueur et de l’application du code civil
 
-##### Chapitre premier: <br>De l’application du droit ancien et du droit nouveau
+### Chapitre premier: <br>De l’application du droit ancien et du droit nouveau
 
-###### A. Principes <br>généraux
+#### A. Principes <br>généraux
 
-###### I. Non-rétroactivité des lois
+##### I. Non-rétroactivité des lois
 
 ###### Art. 1
 
@@ -10376,7 +10376,7 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 <sup>3</sup> Au contraire, les faits postérieurs au 1er janvier 1912 sont régis par le présent code, sous réserve des exceptions prévues par la loi.
 
-###### II. Rétroactivité
+##### II. Rétroactivité
 
 ###### 1. Ordre public et bonnes mœurs
 
@@ -10398,9 +10398,9 @@ Les cas réglés par la loi indépendamment de la volonté des parties sont soum
 
 Les effets juridiques de faits qui se sont passés sous l’empire de la loi ancienne, mais dont il n’est pas résulté de droits acquis avant la date de l’entrée en vigueur du code civil, sont régis dès cette date par la loi nouvelle.
 
-###### B. Droit des personnes
+#### B. Droit des personnes
 
-###### I. Exercice des droits civils
+##### I. Exercice des droits civils
 
 ###### Art. 5
 
@@ -10408,7 +10408,7 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 
 <sup>2</sup> Toutefois, les personnes qui, à teneur de l’ancienne loi, étaient capables d’exercer leurs droits civils lors de l’entrée en vigueur de la loi nouvelle, mais qui ne le seraient plus à teneur de celle-ci, ne subissent aucune diminution de leur capacité.
 
-###### II. Déclaration d’absence
+##### II. Déclaration d’absence
 
 ###### Art. 6
 
@@ -10418,7 +10418,7 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 
 <sup>3</sup> Si une procédure à fin de déclaration d’absence était en cours lors de l’entrée en vigueur du code civil, elle est reprise dès l’origine selon les règles de ce code, sauf à imputer le temps qui s’est écoulé dans l’intervalle; à la demande des intéressés, il est néanmoins loisible de la continuer suivant les formes et en observant les délais de la loi ancienne.
 
-###### III. Personnes morales
+##### III. Personnes morales
 
 ###### Art. 6*a*[^art_6a-1]
 
@@ -10430,9 +10430,9 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 
 [^art_6a-1]: Anciennement art. 7.
 
-###### C. Droit de la famille
+#### C. Droit de la famille
 
-###### I. Mariage
+##### I. Mariage
 
 ###### Art. 7[^art_7-1]
 
@@ -10443,7 +10443,7 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 [^art_7-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 [^art_7-2]: RO 1999 1118; FF 1996 I 1
 
-###### Ibis. Divorce
+##### Ibis. Divorce
 
 ###### 1. Principe
 
@@ -10471,7 +10471,7 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 [^art_7b-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 [^art_7b-2]: RO 1999 1118; FF 1996 I 1
 
-###### I.ter Effets généraux du mariage
+##### I.ter Effets généraux du mariage
 
 ###### 1. Principe
 
@@ -10497,7 +10497,7 @@ Dans le délai d’une année à compter de l’entrée en vigueur de la loi nou
 
 [^art_8b-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
 
-###### II. Régime matrimonial des époux mariés avant le <br>1er janvier 1912
+##### II. Régime matrimonial des époux mariés avant le <br>1er janvier 1912
 
 ###### Art. 9[^art_9-1]
 
@@ -10505,7 +10505,7 @@ Les effets pécuniaires des mariages célébrés avant le 1er janvier 1912 sont 
 
 [^art_9-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
 
-###### IIbis. régime matrimonial des époux mariés après le <br>1er janvier 1912
+##### IIbis. régime matrimonial des époux mariés après le <br>1er janvier 1912
 
 ###### 1. En général
 
@@ -10647,7 +10647,7 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 
 [^art_11a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
 
-###### III. La filiation <br>en général
+##### III. La filiation <br>en général
 
 ###### Art. 12[^art_12-1]
 
@@ -10659,7 +10659,7 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 
 [^art_12-1]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
-###### IIIbis. Adoption
+##### IIIbis. Adoption
 
 ###### 1. Maintien de l’ancien droit
 
@@ -10697,7 +10697,7 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 
 [^art_12c-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
 
-###### IIIter. Contestation de la légitimation
+##### IIIter. Contestation de la légitimation
 
 ###### Art. 12*d*[^art_12d-1]
 
@@ -10705,7 +10705,7 @@ Les dispositions de la présente loi relatives à la contestation de la reconnai
 
 [^art_12d-1]: Introduit par le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
-###### IV. Action en <br>paternité
+##### IV. Action en <br>paternité
 
 ###### 1. Actions pendantes
 
@@ -10727,7 +10727,7 @@ Les dispositions de la présente loi relatives à la contestation de la reconnai
 
 [^art_13a-1]: Introduit par le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
-###### IVbis. Délai pour agir en constatation ou en contestation des rapports de filiation
+##### IVbis. Délai pour agir en constatation ou en contestation des rapports de filiation
 
 ###### Art. 13*b*[^art_13b-1]
 
@@ -10735,7 +10735,7 @@ Celui qui accède à la majorité du fait de l’entrée en vigueur de la loi f�
 
 [^art_13b-1]: Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 1126 1132; FF 1993 I 1093).
 
-###### IVter. Aliments
+##### IVter. Aliments
 
 ###### Art. 13*c*[^art_13c-1]
 
@@ -10743,7 +10743,7 @@ Les aliments fixés avant l’entrée en vigueur de la loi fédérale du 7 octob
 
 [^art_13c-1]: Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 1126 1132; FF 1993 I 1093).
 
-###### V. Tutelle
+##### V. Tutelle
 
 ###### Art. 14
 
@@ -10753,7 +10753,7 @@ Les aliments fixés avant l’entrée en vigueur de la loi fédérale du 7 octob
 
 <sup>3</sup> Les tutelles instituées sous l’empire de la loi ancienne et qui ne sont plus admissibles à teneur de la loi nouvelle doivent prendre fin; elles subsistent toutefois jusqu’à ce qu’elles aient été levées.
 
-###### VI. Privation de liberté à des fins d’assistance
+##### VI. Privation de liberté à des fins d’assistance
 
 ###### Art. 14*a*[^art_14a-1]
 
@@ -10763,9 +10763,9 @@ Les aliments fixés avant l’entrée en vigueur de la loi fédérale du 7 octob
 
 [^art_14a-1]: Introduit par le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981 (RO 1980 31 35; FF 1977 III 1).
 
-###### D. Succession
+#### D. Succession
 
-###### I. Héritiers et dévolution
+##### I. Héritiers et dévolution
 
 ###### Art. 15
 
@@ -10773,7 +10773,7 @@ Les aliments fixés avant l’entrée en vigueur de la loi fédérale du 7 octob
 
 <sup>2</sup> Cette règle s’applique aux héritiers et à la dévolution de l’hérédité.
 
-###### II. Dispositions pour cause de <br>mort
+##### II. Dispositions pour cause de <br>mort
 
 ###### Art. 16
 
@@ -10783,9 +10783,9 @@ Les aliments fixés avant l’entrée en vigueur de la loi fédérale du 7 octob
 
 <sup>3</sup> L’action en réduction ou l’action fondée sur l’inadmissibilité du mode de disposer est régie par le présent code à l’égard de toutes les dispositions pour cause de mort dont l’auteur est décédé après l’entrée en vigueur de la loi nouvelle.
 
-###### E. Droits réels
+#### E. Droits réels
 
-###### I. En général
+##### I. En général
 
 ###### Art. 17
 
@@ -10795,7 +10795,7 @@ Les aliments fixés avant l’entrée en vigueur de la loi fédérale du 7 octob
 
 <sup>3</sup> Les droits réels dont la constitution n’est plus possible à teneur de la loi nouvelle continuent à être régis par la loi ancienne.
 
-###### II. Droit à l’inscription dans le registre foncier
+##### II. Droit à l’inscription dans le registre foncier
 
 ###### Art. 18
 
@@ -10805,7 +10805,7 @@ Les aliments fixés avant l’entrée en vigueur de la loi fédérale du 7 octob
 
 <sup>3</sup> Lorsque l’étendue d’un droit réel a été déterminée par un acte juridique antérieur à l’entrée en vigueur du présent code, elle ne subit aucun changement du fait de la loi nouvelle, à moins qu’elle ne soit incompatible avec celle-ci.
 
-###### III. Prescription acquisitive
+##### III. Prescription acquisitive
 
 ###### Art. 19
 
@@ -10813,7 +10813,7 @@ Les aliments fixés avant l’entrée en vigueur de la loi fédérale du 7 octob
 
 <sup>2</sup> Le temps écoulé jusqu’à cette époque est proportionnellement imputé sur le délai de la loi nouvelle, lorsqu’une prescription qu’elle admet aussi a commencé à courir sous l’empire de l’ancienne loi.
 
-###### IV. Droits de propriété spéciaux
+##### IV. Droits de propriété spéciaux
 
 ###### 1. Arbres plantés dans le fonds <br>d’autrui
 
@@ -10853,13 +10853,13 @@ En vue de soumettre à la loi nouvelle les propriétés par étages transformée
 
 [^art_20quater-1]: Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989 1001; FF 1962 II 1445).
 
-###### V. Servitudes <br>foncières
+##### V. Servitudes <br>foncières
 
 ###### Art. 21
 
 Les servitudes foncières établies avant l’entrée en vigueur du code civil subsistent sans inscription après l’introduction du registre foncier, mais ne peuvent être opposées aux tiers de bonne foi qu’à partir du moment où elles ont été inscrites.
 
-###### VI. Gage immobilier
+##### VI. Gage immobilier
 
 ###### 1. Reconnaissance des titres hypothécaires actuels
 
@@ -10965,7 +10965,7 @@ La dénonciation des créances garanties par des gages immobiliers et le transfe
 
 [^art_33-1]: Abrogé par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
 
-###### VII. Gage <br>mobilier
+##### VII. Gage <br>mobilier
 
 ###### 1. Forme
 
@@ -10983,7 +10983,7 @@ La dénonciation des créances garanties par des gages immobiliers et le transfe
 
 <sup>2</sup> Tout pacte commissoire conclu antérieurement est sans effet dès l’entrée en vigueur du présent code.
 
-###### VIII. Droits de rétention
+##### VIII. Droits de rétention
 
 ###### Art. 36
 
@@ -10993,13 +10993,13 @@ La dénonciation des créances garanties par des gages immobiliers et le transfe
 
 <sup>3</sup> Les effets de droits de rétention qui ont pris naissance sous l’empire de la loi ancienne sont régis par le code civil.
 
-###### IX. Possession
+##### IX. Possession
 
 ###### Art. 37
 
 La possession est régie par le présent code dès l’entrée en vigueur de celui-ci.
 
-###### X. Registre <br>foncier
+##### X. Registre <br>foncier
 
 ###### 1. Etablissement
 
@@ -11101,9 +11101,9 @@ Les règles du présent code concernant les droits réels sont applicables, d’
 
 <sup>3</sup> D’autre part, les effets du registre en faveur des tiers de bonne foi ne sont pas reconnus aussi longtemps que le registre foncier n’est pas introduit dans un canton ou qu’il n’y est pas suppléé par quelque autre institution en tenant lieu.
 
-###### F. Prescription
+#### F. Prescription
 
-###### Art. 49
+##### Art. 49
 
 <sup>1</sup> Lorsque le code civil introduit une prescription de cinq ans ou davantage, il y a lieu de tenir compte du temps écoulé pour les prescriptions commencées avant la date de l’entrée en vigueur de la loi nouvelle; ces prescriptions ne seront toutefois considérées comme accomplies que deux ans au moins à partir de cette date.
 
@@ -11111,23 +11111,23 @@ Les règles du présent code concernant les droits réels sont applicables, d’
 
 <sup>3</sup> Au surplus, la prescription est régie dès cette époque par le présent code.
 
-###### G. Forme des <br>contrats
+#### G. Forme des <br>contrats
 
-###### Art. 50
+##### Art. 50
 
 Les contrats conclus avant l’entrée en vigueur du code civil demeurent valables, même si les formes observée ne répondaient pas à celles de la loi nouvelle.
 
-##### Chapitre II: Mesures d’exécution
+### Chapitre II: Mesures d’exécution
 
-###### A. Abrogation <br>du droit civil cantonal
+#### A. Abrogation <br>du droit civil cantonal
 
-###### Art. 51
+##### Art. 51
 
 Sauf disposition contraire du droit fédéral, toutes les lois civiles des cantons sont abrogées à partir de l’entrée en vigueur du présent code.
 
-###### B. Règles complémentaires des cantons
+#### B. Règles complémentaires des cantons
 
-###### I. Droits et devoirs des cantons
+##### I. Droits et devoirs des cantons
 
 ###### Art. 52
 
@@ -11143,7 +11143,7 @@ Sauf disposition contraire du droit fédéral, toutes les lois civiles des canto
 [^art_52-2]: Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369; FF 1988 II 1293).
 [^art_52-3]: Introduit par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369; FF 1988 II 1293).
 
-###### II. Règles établies par le pouvoir fédéral à défaut <br>des cantons
+##### II. Règles établies par le pouvoir fédéral à défaut <br>des cantons
 
 ###### Art. 53
 
@@ -11151,9 +11151,9 @@ Sauf disposition contraire du droit fédéral, toutes les lois civiles des canto
 
 <sup>2</sup> Le code civil fait loi, si un canton n’exerce pas son droit d’établir des règles complémentaires qui ne sont pas indispensables.
 
-###### C. Désignation <br>des autorités compétentes
+#### C. Désignation <br>des autorités compétentes
 
-###### Art. 54
+##### Art. 54
 
 <sup>1</sup> Lorsque le code civil fait mention de l’autorité compétente, les cantons la désignent parmi les autorités existantes ou parmi celles qu’ils jugent à propos d’instituer.
 
@@ -11161,17 +11161,17 @@ Sauf disposition contraire du droit fédéral, toutes les lois civiles des canto
 
 <sup>3</sup> Les cantons règlent la procédure à suivre devant l’autorité compétente.
 
-###### D. Forme authentique
+#### D. Forme authentique
 
-###### Art. 55
+##### Art. 55
 
 <sup>1</sup> Les cantons déterminent pour leur territoire les modalités de la forme authentique.
 
 <sup>2</sup> Ils établissent également les règles à suivre pour la rédaction des actes authentiques dans une langue étrangère.
 
-###### E. Concessions hydrauliques
+#### E. Concessions hydrauliques
 
-###### Art. 56[^art_56-1]
+##### Art. 56[^art_56-1]
 
 Les règles suivantes sont applicables en matière de concessions hydrauliques, jusqu’à ce que la Confédération ait légiféré dans ce domaine:
 
@@ -11179,15 +11179,15 @@ Les concessions octroyées sur des eaux publiques pour trente ans au moins ou po
 
 [^art_56-1]: Voir actuellement l’art. 59 de la LF du 22 déc. 1916 sur l’utilisation des forces hydrauliques (RS 721.80).
 
-###### F. à H. ...
+#### F. à H. ...
 
-###### Art. 57[^art_57-1]
+##### Art. 57[^art_57-1]
 
 [^art_57-1]: Abrogé par l’art. 53 al. 1 let. b de la LF du 8 nov. 1934 sur les banques et les caisses d’épargne (RS 952.0).
 
-###### J. Poursuite pour dettes et faillite
+#### J. Poursuite pour dettes et faillite
 
-###### Art. 58[^art_58-1]
+##### Art. 58[^art_58-1]
 
 La loi fédérale du 11 avril 1889[^art_58-2] sur la poursuite pour dettes et la faillite est modifiée comme suit à partir de l’entrée en vigueur du présent code:
 
@@ -11197,9 +11197,9 @@ La loi fédérale du 11 avril 1889[^art_58-2] sur la poursuite pour dettes et la
 [^art_58-2]: RS 281.1
 [^art_58-3]: Texte inséré dans ladite loi. Pour la teneur des art. 132bis, 141 al. 3 et 258 al. 4, voir RO 24 245 tit. fin. art. 60.
 
-###### K. Application <br>du droit suisse et du droit étranger
+#### K. Application <br>du droit suisse et du droit étranger
 
-###### Art. 59[^art_59-1]
+##### Art. 59[^art_59-1]
 
 <sup>1</sup> La loi fédérale du 25 juin 1891[^art_59-2] sur les rapports de droit civil des citoyens établis ou en séjour continue à régir les Suisses à l’étranger et les étrangers en Suisse, ainsi que les conflits de lois cantonales.
 
@@ -11212,11 +11212,11 @@ Art. 7a à 7i <br>...
 [^art_59-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RS 220).
 [^art_59-2]: [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1. RO 1988 1776 annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé (RS 291).
 [^art_59-3]: Abrogé par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122; FF 1979 II 1179).
-[^art_59-4]: [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1. RS 1988 1776 annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé (RS 291).
+[^art_59-4]: [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1. RO 1988 1776 annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé (RS 291).
 
-###### L. Droit civil <br>fédéral abrogé
+#### L. Droit civil <br>fédéral abrogé
 
-###### Art. 60[^art_60-1][^art_60-2]
+##### Art. 60[^art_60-1][^art_60-2]
 
 <sup>1</sup> Sont abrogées, à partir de l’entrée en vigueur du présent code, toutes les dispositions contraires des lois civiles fédérales.
 
@@ -11233,9 +11233,9 @@ La loi fédérale du 22 juin 1881[^art_60-4] sur la capacité civile; <br>Le cod
 [^art_60-5]: [RO 5 577, 11 449]
 [^art_60-6]: [RO 5 577, 11 449]
 
-###### M. Dispositions finales
+#### M. Dispositions finales
 
-###### Art. 61[^art_61-1]
+##### Art. 61[^art_61-1]
 
 <sup>1</sup> Le code civil entrera en vigueur le 1er janvier 1912.
 
@@ -11991,3 +11991,5 @@ Chaque époux a droit aux revenus de ses biens et au produit de son travail.
 <sup>2</sup> Le registre est public; des extraits sont délivrés à quiconque en fait la demande.
 
 <sup>3</sup> La publication du contrat de mariage mentionne simplement le régime matrimonial adopté par les époux. <br>
+
+Table des matières
