@@ -1,0 +1,16 @@
+name: Wrong title, folder, date or metadata
+description: A file in the wrong place, a wrong name, a wrong date or author on a commit
+labels: ["metadata"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: File, commit or tag
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong and what is expected
+    validations:
+      required: true
