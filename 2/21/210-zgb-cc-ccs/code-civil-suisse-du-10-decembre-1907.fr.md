@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040401/fr"
-version_date: "2004-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040601/fr"
+version_date: "2004-06-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 6 avril 2004)
+du 10 décembre 1907 (Etat le 4 mai 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1024,7 +1024,7 @@ L’autorité cantonale compétente ou, si la fondation relève de la Confédér
 [^art_89bis-5]: Abrogé par le ch. III de la LF du 21 juin 1996 (RO 1996 3067; FF 1996 I 516 533).
 [^art_89bis-6]: RS 831.40
 [^art_89bis-7]: L’art. 13*a* entre en vigueur en même temps que la modification de la LAVS du 3 octobre 2003 (11e révision de l’AVS - FF 2003 6073).
-[^art_89bis-8]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RS 831.40). Nouvelle teneur selon le ch. 1 de l'annexe à la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l'exception de l'art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avril 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677 1700; FF 2000 2495).
+[^art_89bis-8]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RS 831.40). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avril 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677 1700; FF 2000 2495).
 
 ## Livre deuxième: Droit de la famille
 
@@ -1274,15 +1274,19 @@ Lorsque le juge décide que les conditions du divorce sur requête commune ne so
 
 ###### I. Après suspension de la vie commune
 
-###### Art. 114
+###### Art. 114[^art_114-1]
 
-Un époux peut demander le divorce lorsque, au début de la litispendance de la demande ou au jour du remplacement de la requête par une demande unilatérale, les conjoints ont vécu séparés pendant quatre ans au moins.
+Un époux peut demander le divorce lorsque, au début de la litispendance ou au jour du remplacement de la requête par une demande unilatérale, les conjoints ont vécu séparés pendant deux ans au moins.
+
+[^art_114-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003 (délai de séparation en droit du divorce), en vigueur depuis le 1er juin 2004 (RO 2004 2161 2162; FF 2003 3490 5310).
 
 ###### II. Rupture du lien conjugal
 
-###### Art. 115
+###### Art. 115[^art_115-1]
 
-Un époux peut demander le divorce avant l’expiration du délai de quatre ans, lorsque des motifs sérieux qui ne lui sont pas imputables rendent la continuation du mariage insupportable.
+Un époux peut demander le divorce avant l’expiration du délai de deux ans, lorsque des motifs sérieux qui ne lui sont pas imputables rendent la continuation du mariage insupportable.
+
+[^art_115-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003 (délai de séparation en droit du divorce), en vigueur depuis le 1er juin 2004 (RO 2004 2161 2162; FF 2003 3490 5310).
 
 ###### III. Consentement au divorce, demande reconventionnelle
 
@@ -10447,7 +10451,7 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 ## Titre final: <br>De l’entrée en vigueur et de l’application du code civil
 
-### Chapitre premier: <br>De l’application du droit ancien et du droit nouveau
+### Chapitre 1: <br>De l’application du droit ancien et du droit nouveau
 
 #### A. Principes <br>généraux
 
@@ -10555,6 +10559,15 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 
 [^art_7b-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 [^art_7b-2]: RO 1999 1118; FF 1996 I 1
+
+###### 3. Délai de séparation dans les procès en divorce pendants
+
+###### Art. 7*c*[^art_7c-1]
+
+Dans les procès en divorce pendants lors de l’entrée en vigueur de la modification du 19 décembre 2003[^art_7c-2] dont connaît une instance cantonale, le délai de séparation selon le nouveau droit est déterminant.
+
+[^art_7c-1]: Introduit par le ch. I de la LF du 19 déc. 2003 (délai de séparation en droit du divorce), en vigueur depuis le 1er juin 2004 (RO 2004 2161 2162; FF 2003 3490 5310).
+[^art_7c-2]: RO 2004 2161
 
 ##### Iter. Effets généraux du mariage
 
