@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20000301/it"
-version_date: "2000-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20000501/it"
+version_date: "2000-05-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,11 +13,15 @@ source_format: "pdf-a"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 29 febbraio 2000)
+del 21 dicembre 1937  (Stato 2  maggio 2000)
 
-L’Assemblea federale della Confederazione Svizzera, visto l’articolo 64<sup>bis</sup> della Costituzione federale[^preamble-1];[^preamble-2] visto il messaggio del Consiglio federale del 23 luglio 1918[^preamble-3], decreta:
+L’Assemblea federale della Confederazione Svizzera,
 
-[^preamble-1]: [CS 1 3]. A questa disposizione corrisponde ora l’art. 123 della Cost. federale del 18 apr. 1999 (RS 101).
+visto l’articolo 64<sup>bis</sup> della Costituzione federale[^preamble-1];[^preamble-2] visto il messaggio del Consiglio federale del 23 luglio 1918[^preamble-3],
+
+decreta:
+
+[^preamble-1]: [CS 1 3]. Questa disposizione corrisponde ora all’art. 123 della Cost. federale del 18 apr. 1999 (RS 101).
 [^preamble-2]: Nuovo testo giusta il n I 2 della LF dell’8 ott. 1999 concernente la soppressione delle assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
 [^preamble-3]: FF 1918 II 1
 
@@ -41,8 +45,13 @@ Nessuno può essere punito per un fatto a cui non sia dalla legge espressamente 
 
 #### Art. 3
 
-- 1. Il presente Codice si applica a chiunque commette un crimine o un delitto nella Svizzera. Se, per questo reato, il colpevole ha scontato all’estero totalmente o parzialmente una pena, il giudice svizzero la computerà in quella da pronunciare.
-- 2. Lo straniero perseguito all’estero a richiesta dell’autorità svizzera non potrà più essere punito nella Svizzera per il medesimo atto: se è stato assolto con sentenza irrevocabile del tribunale estero; se la pena, inflittagli all’estero, è stata scontata o condonata oppure è prescritta. Se la pena non è stata scontata, essa sarà eseguita nella Svizzera; se all’estero è stata scontata solo parzialmente, la residua parte sarà eseguita nella Svizzera.
+- 1. Il presente Codice si applica a chiunque commette un crimine o un delitto nella Svizzera.
+
+Se, per questo reato, il colpevole ha scontato all’estero totalmente o parzialmente una pena, il giudice svizzero la computerà in quella da pronunciare.
+
+- 2. Lo straniero perseguito all’estero a richiesta dell’autorità svizzera non potrà più essere punito nella Svizzera per il medesimo atto:
+
+se è stato assolto con sentenza irrevocabile del tribunale estero; se la pena, inflittagli all’estero, è stata scontata o condonata oppure è prescritta. Se la pena non è stata scontata, essa sarà eseguita nella Svizzera; se all’estero è stata scontata solo parzialmente, la residua parte sarà eseguita nella Svizzera.
 
 #### Crimini o delitti commessi all’estero contro lo Stato
 
@@ -104,13 +113,9 @@ Il presente Codice non è applicabile alle persone che devono essere giudicate s
 
 <sup>2</sup> Si reputano delitti i reati cui è comminata come pena più grave la detenzione.
 
-### 2. Responsabi-
+### 2. Responsabilità. Persone irresponsabili
 
-#### lità.
-
-#### Persone irresponsabili
-
-##### Art. 10[^art_10-1]
+#### Art. 10[^art_10-1]
 
 Non è punibile colui che, per malattia o debolezza di mente o per grave alterazione della coscienza, non era, nel momento del fatto, capace di valutare il carattere illecito dell’atto o, pur valutandolo, di agire secondo tale valutazione. Sono riservate le misure previste negli articoli 43 e 44.
 
@@ -144,11 +149,9 @@ Le disposizioni degli articoli 10 e 11 non sono applicabili quando l’imputato 
 
 [^art_14-1]: Abrogati dal n. I della LF del 18 mar. 1971 (RU 1971 777; FF 1965 I 474).
 
-### 3. Colpevolezza.
+### 3. Colpevolezza. Intenzione e negligenza
 
-#### Intenzione e negligenza
-
-##### Art. 18
+#### Art. 18
 
 <sup>1</sup> Salvo che la legge disponga espressamente in altro modo, è punibile solo colui che ha agito con intenzione.
 
@@ -170,11 +173,9 @@ Le disposizioni degli articoli 10 e 11 non sono applicabili quando l’imputato 
 
 Se l’agente ha avuto ragioni sufficienti per credere che l’atto fosse lecito, il giudice può attenuare la pena secondo il suo libero apprezzamento (art. 66) o prescindere da ogni pena.
 
-### 4. Tentativo.
+### 4. Tentativo. Reato tentato. Desistenza
 
-#### Reato tentato. Desistenza
-
-##### Art. 21
+#### Art. 21
 
 <sup>1</sup> Chiunque, avendo cominciato l’esecuzione di un crimine o di un delitto, non compie tutti gli atti necessari alla consumazione di esso, può essere punito con pena attenuata (art. 65).
 
@@ -196,13 +197,9 @@ Se l’agente ha avuto ragioni sufficienti per credere che l’atto fosse lecito
 
 <sup>2</sup> Se il colpevole ha agito per difetto d’intelligenza, il giudice può esentarlo da ogni pena.
 
-### 5. Partecipa-
+### 5. Partecipazione. Istigazione
 
-#### zione.
-
-#### Istigazione
-
-##### Art. 24
+#### Art. 24
 
 <sup>1</sup> Chiunque intenzionalmente determina altri a commettere un crimine o un delitto è punito, se il reato è stato commesso, con la pena applicabile all’autore.
 
@@ -240,17 +237,18 @@ Si tiene conto delle speciali relazioni, qualità o circostanze personali che ag
 
 <sup>1</sup> Non possono essere inflitte pene né presi provvedimenti processuali coercitivi nei confronti di persone che si occupano professionalmente della pubblicazione di informazioni nella parte redazionale di un periodico nonché nei confronti dei loro ausiliari, se rifiutano di testimoniare sull’identità dell’autore dell’opera o su contenuto e fonti delle informazioni.
 
-<sup>2</sup> Il capoverso 1 non si applica se il giudice accerta che: a. la testimonianza è necessaria per preservare da un pericolo imminente la vita o l’integrità fisica di una persona, oppure
+<sup>2</sup> Il capoverso 1 non si applica se il giudice accerta che:
 
-- b. senza testimonianza non è possibile far luce su un omicidio ai sensi degli articoli 111-113 o su un altro crimine punito con una pena minima di tre anni di reclusione, oppure su un reato ai sensi degli articoli 187, 189, 190, 191, 197 numero 3, 260ter, 288, 305bis, 305ter, 315 e 316 del presente codice, come pure ai sensi dell’articolo 19 numero 2 della legge del 3 ottobre 195112 sugli stupefacenti, o se non è possibile catturare il colpevole di un simile reato.
+- a. la testimonianza è necessaria per preservare da un pericolo imminente la vita o l’integrità fisica di una persona, oppure
+- b.[^art_27-3] senza testimonianza non è possibile far luce su un omicidio ai sensi degli articoli 111-113 o su un altro crimine punito con una pena minima di tre anni di reclusione, oppure su un reato ai sensi degli articoli 187, 189, 190, 191, 197 numero 3, 260<sup>ter</sup>, 305<sup>bis</sup>, 305<sup>ter</sup>e 322<sup>ter</sup>-322<sup>septies</sup> del presente Codice, come pure ai sensi dell’articolo 19 numero 2 della legge del 3 ottobre 1951[^art_27-4] sugli stupefacenti, o se non è possibile catturare il colpevole di un simile reato.
 
 [^art_27-2]: Introdotto dal n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852 856; FF 1996 IV 449).
+[^art_27-3]: Nuovo testo giusta il n. I 1 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121 1125; FF 1999 4721).
+[^art_27-4]: RS 812.121
 
-### 7. Querela della parte lesa.
+### 7. Querela della parte lesa. Diritto di querela
 
-#### Diritto di querela
-
-##### Art. 28
+#### Art. 28
 
 <sup>1</sup> Se un reato è punibile solo a querela di parte, chiunque ne è stato leso può chiedere che l’autore sia punito.
 
@@ -286,13 +284,13 @@ Quando un avente diritto presenti la querela contro uno dei compartecipi al reat
 
 <sup>4</sup> Essa non vale per un imputato che faccia opposizione.
 
-### 8. Atti leciti.
+### 8. Atti leciti. Legge, dovere d’ufficio o professionale
 
-#### Legge, dovere d’ufficio o professionale Legittima difesa
-
-##### Art. 32
+#### Art. 32
 
 Non costituisce reato l’atto che è imposto dalla legge o dal dovere d’ufficio o professionale ovvero che la legge dichiara permesso o non punibile.
+
+#### Legittima difesa
 
 ##### Art. 33
 
@@ -304,9 +302,35 @@ Non costituisce reato l’atto che è imposto dalla legge o dal dovere d’uffic
 
 ##### Art. 34
 
-<sup>1.</sup> Il fatto commesso per preservare da un pericolo imminente e non altrimenti evitabile, un bene proprio, in modo particolare la vita, l’integrità personale, la libertà, l’onore, il patrimonio, non è punibile se il pericolo non è imputabile all’agente stesso e se, nelle circostanze del caso, non si può ragionevolmente pretendere che egli rinunci al bene minacciato. Se il pericolo è imputabile all’agente stesso o se, nelle circostanze del caso, si può ragionevolmente pretendere da lui la rinuncia al bene minacciato, il giudice attenua la pena secondo il suo libero apprezzamento (art. 66).
+<sup>1.</sup> Il fatto commesso per preservare da un pericolo imminente e non
 
-<sup>2.</sup> Il fatto commesso per preservare da un pericolo imminente e non altrimenti evitabile, un bene altrui, in modo particolare la vita, l’integrità personale, la libertà, l’onore, il patrimonio, non è punibile. Se l’agente avesse potuto ritenere ragionevole la rinuncia al bene minacciato da parte della persona esposta al pericolo, il giudice attenua la pena secondo il suo libero apprezzamento (art. 66).
+altrimenti evitabile, un bene proprio, in modo particolare la vita,
+
+l’integrità personale, la libertà, l’onore, il patrimonio, non è punibile
+
+se il pericolo non è imputabile all’agente stesso e se, nelle circostanze
+
+del caso, non si può ragionevolmente pretendere che egli rinunci al
+
+bene minacciato.
+
+Se il pericolo è imputabile all’agente stesso o se, nelle circostanze del
+
+caso, si può ragionevolmente pretendere da lui la rinuncia al bene mi-
+
+nacciato, il giudice attenua la pena secondo il suo libero apprezza-
+
+mento (art. 66).
+
+<sup>2.</sup> Il fatto commesso per preservare da un pericolo imminente e non
+
+altrimenti evitabile, un bene altrui, in modo particolare la vita, l’inte-
+
+grità personale, la libertà, l’onore, il patrimonio, non è punibile. Se
+
+l’agente avesse potuto ritenere ragionevole la rinuncia al bene minacciato da parte della persona esposta al pericolo, il giudice attenua la
+
+pena secondo il suo libero apprezzamento (art. 66).
 
 ## Titolo terzo: Delle pene, delle misure di sicurezza e di altre misure Capo primo: Delle singole pene e misure
 
@@ -334,16 +358,20 @@ La durata minima della detenzione è di tre giorni; la durata massima è di tre 
 
 <sup>2.</sup> Le pene di reclusione e di detenzione possono essere scontate nello stesso stabilimento. Quest’ultimo, riservate le disposizioni speciali della presente legge, deve essere separato dagli altri stabilimenti previsti nella legge. Il condannato che, durante gli ultimi cinque anni prima del reato commesso, non ha scontato né una pena di reclusione né una pena di detenzione superiori a tre mesi e non è mai stato collocato in uno stabilimento conformemente all’articolo 42 o 91 numero 2, è collocato in uno stabilimento per condannati primari. Può essere collocato in un altro stabilimento, qualora sussistano circostanze speciali come pericolo per la collettività, grave pericolo di evasione o di incitamento al reato. L’autorità competente può collocare eccezionalmente un recidivo in uno stabilimento per condannati primari quando ciò sia opportuno e conforme allo scopo educativo della pena.
 
-<sup>3.</sup> Durante la prima fase dell’esecuzione, il condannato è tenuto in segregazione cellulare. La direzione dello stabilimento, tenuto conto dello stato di salute fisica o mentale del condannato, può prescindere da provvedimento siffatto. Essa può rimettere il condannato alla segregazione anche in un momento successivo, qualora ciò sia richiesto dal suo stato o dallo scopo dell’esecuzione. Il condannato che ha scontato almeno la metà della pena e, trattandosi di reclusione perpetua, almeno dieci anni e che ha tenuto buona condotta può essere trasferito in uno stabilimento o reparto di stabilimento dove sia concessa maggiore libertà come anche essere occupato fuori del penitenziario. Queste mitigazioni possono essere concesse anche ad altri condannati, se il loro stato lo esige. I Cantoni determinano le condizioni e i limiti delle mitigazioni che possono essere consentite progressivamente al condannato.
+<sup>3.</sup> Durante la prima fase dell’esecuzione, il condannato è tenuto in segregazione cellulare. La direzione dello stabilimento, tenuto conto dello stato di salute fisica o mentale del condannato, può prescindere da provvedimento siffatto. Essa può rimettere il condannato alla segregazione anche in un momento successivo, qualora ciò sia richiesto dal suo stato o dallo scopo dell’esecuzione. Il condannato che ha scontato almeno la metà della pena e, trattandosi di reclusione perpetua, almeno dieci anni e che ha tenuto buona condotta può essere trasferito in uno stabilimento o reparto di stabilimento dove sia concessa maggiore libertà come anche essere occupato fuori del penitenziario. Queste mitigazioni possono essere concesse anche ad altri condannati, se il loro stato lo esige.
+
+I Cantoni determinano le condizioni e i limiti delle mitigazioni che possono essere consentite progressivamente al condannato.
 
 [^art_37-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474).
 [^art_37-2]: Nuovo testo giusta il n. 1 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RS 312.5).
 
 #### Esecuzione di pene di detenzione di breve durata
 
-##### Art. 37<sup>bis17</sup>
+##### Art. 37<sup>bis18</sup>
 
-<sup>1.</sup> Se, per i suoi reati, il condannato deve scontare una pena di detenzione non superiore a tre mesi, le disposizioni sull’arresto sono applicabili. Per le pene da eseguire simultaneamente rimane riservato l’articolo 397<sup>bis</sup> capoverso 1 lettera a; lo stesso vale per le pene cumulative e le pene suppletive.
+<sup>1.</sup> Se, per i suoi reati, il condannato deve scontare una pena di detenzione non superiore a tre mesi, le disposizioni sull’arresto sono applicabili.
+
+Per le pene da eseguire simultaneamente rimane riservato l’articolo 397<sup>bis</sup> capoverso 1 lettera a; lo stesso vale per le pene cumulative e le pene suppletive.
 
 <sup>2.</sup> Se, per effetto del computo del carcere preventivo o per altri motivi, il condannato a una pena di detenzione di lunga durata deve soltanto scontare una pena residua non superiore a tre mesi, l’autorità d’esecuzione decide se dev’essere inviato in uno stabilimento per l’esecuzione delle pene di arresto. I principi d’esecuzione dell’articolo 37 rimangono, di regola, applicabili per analogia.
 
@@ -378,7 +406,7 @@ La durata minima della detenzione è di tre giorni; la durata massima è di tre 
 [^art_39-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474).
 [^art_39-2]: Vedi anche l'OCP2 del 6 dic. 1982 (RS 311.02).
 
-#### Interruzione dell’esecuzione22
+#### Interruzione dell’esecuzione 23
 
 ##### Art. 40[^art_40-1]
 
@@ -402,11 +430,9 @@ La durata minima della detenzione è di tre giorni; la durata massima è di tre 
 
 [^art_41-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474).
 
-### 2. Misure di sicurezza.
+### 2. Misure di sicurezza. Internamento dei delinquenti abituali
 
-#### Internamento dei delinquenti abituali
-
-##### Art. 42[^art_42-1] [^art_42-2]
+#### Art. 42[^art_42-1] [^art_42-2]
 
 <sup>1.</sup> Se il delinquente ha già commesso numerosi crimini o delitti intenzionali per i quali fu privato della libertà personale per un periodo complessivo di almeno due anni con pene di reclusione o di detenzione o con una misura d’educazione al lavoro o, in luogo dell’esecuzione di una pena privativa della libertà, fu già internato come delinquente abituale e commette, entro cinque anni dalla liberazione definitiva, un nuovo crimine o delitto intenzionale che dimostra la sua tendenza al reato, il giudice, invece dell’esecuzione di una pena di reclusione o di detenzione, può ordinare l’internamento. Ove occorra, il giudice fa esaminare lo stato mentale dell’internando.
 
@@ -456,7 +482,7 @@ La durata minima della detenzione è di tre giorni; la durata massima è di tre 
 [^art_44-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474).
 [^art_44-2]: Nuovo testo giusta il n. I della LF del 21 giu. 1991, in vigore dal 1° gen. 1992 (RU 1991 2512 2513; FF 1985 II 901).
 
-#### Liberazione condizionale e a titolo di prova
+#### Liberazione condizionale
 
 ##### Art. 45[^art_45-1]
 
@@ -520,7 +546,9 @@ La durata minima della detenzione è di tre giorni; la durata massima è di tre 
 
 <sup>2.</sup> Non pagando il condannato la multa nel termine fissato o non riscattandola col lavoro, l’autorità competente ordina contro di lui l’esecuzione per debiti, se può sembrare provvedimento efficace.
 
-<sup>3.</sup> La multa rimasta impagata o non riscattata col lavoro, sarà commutata dal giudice in arresto. Il giudice può, nella sentenza stessa o con decisione posteriore, escludere la commutazione quando il condannato gli abbia fornita la prova che egli si trova, senza colpa propria, nell’impossibilità di pagare la multa. La procedura è gratuita se la commutazione è esclusa con decisione posteriore alla sentenza. Nel caso di commutazione, un giorno di arresto sarà ragguagliato ad ogni trenta franchi di multa; la durata della pena d’arresto non potrà peraltro superare i tre mesi. Le disposizioni sulla sospensione condizionale della pena si applicano alla commutazione della multa in arresto.[^art_49-1] 4.[^art_49-2]Se sono adempiute le condizioni previste dall’articolo 41 numero 1, il giudice può ordinare nella sentenza che l’iscrizione della condanna al pagamento di una multa sia cancellata nel casellario giudiziale, qualora il condannato, fino allo spirare del periodo di prova da uno a due anni da fissarsi dal giudice, non sia condannato per un reato commesso durante tale periodo e qualora la multa sia stata pagata, riscattata o condonata. L’articolo 41 numeri 2 e 3 è applicabile per analogia. La cancellazione sarà ordinata d’ufficio dall’autorità competente del Cantone incaricato dell’esecuzione.[^art_49-3]
+<sup>3.</sup> La multa rimasta impagata o non riscattata col lavoro, sarà commutata dal giudice in arresto. Il giudice può, nella sentenza stessa o con decisione posteriore, escludere la commutazione quando il condannato gli abbia fornita la prova che egli si trova, senza colpa propria, nell’impossibilità di pagare la multa. La procedura è gratuita se la commutazione è esclusa con decisione posteriore alla sentenza. Nel caso di commutazione, un giorno di arresto sarà ragguagliato ad ogni trenta franchi di multa; la durata della pena d’arresto non potrà peraltro superare i tre mesi. Le disposizioni sulla sospensione condizionale della pena si applicano alla commutazione della multa in arresto.[^art_49-1]
+
+4.[^art_49-2]Se sono adempiute le condizioni previste dall’articolo 41 numero 1, il giudice può ordinare nella sentenza che l’iscrizione della condanna al pagamento di una multa sia cancellata nel casellario giudiziale, qualora il condannato, fino allo spirare del periodo di prova da uno a due anni da fissarsi dal giudice, non sia condannato per un reato commesso durante tale periodo e qualora la multa sia stata pagata, riscattata o condonata. L’articolo 41 numeri 2 e 3 è applicabile per analogia. La cancellazione sarà ordinata d’ufficio dall’autorità competente del Cantone incaricato dell’esecuzione.[^art_49-3]
 
 [^art_49-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474).
 [^art_49-2]: Introdotto dal n. I della LF del 5 ott. 1950 (RU 1951 1; FF 1949 613). Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474).
@@ -534,13 +562,9 @@ La durata minima della detenzione è di tre giorni; la durata massima è di tre 
 
 <sup>2</sup> Ove la legge commini alternativamente la pena privativa della libertà personale o la multa, il giudice può in ogni caso cumulare le due pene.
 
-### 5. Pene accesso-
+### 5. Pene accessorie. Incapacità ad esercitare una carica o un ufficio
 
-#### rie.
-
-##### Incapacità ad esercitare una carica o un ufficio
-
-###### Art. 51[^art_51-1]
+#### Art. 51[^art_51-1]
 
 <sup>1.</sup> Se, per un crimine o un delitto, un membro di un’autorità o un funzionario si è dimostrato indegno di fiducia, il giudice lo dichiarerà incapace ad essere membro d’una autorità o funzionario per un periodo da due a dieci anni.
 
@@ -550,21 +574,21 @@ La durata minima della detenzione è di tre giorni; la durata massima è di tre 
 
 [^art_51-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474).
 
-###### Art. 52[^art_52-1]
+#### Art. 52[^art_52-1]
 
 [^art_52-1]: Abrogato dal n. I della LF del 18 mar. 1971 (RU 1971 777; FF 1965 I 474).
 
-##### Privazione della potestà dei genitori e della tutela
+#### Privazione della potestà dei genitori e della tutela
 
-###### Art. 53
+##### Art. 53
 
 <sup>1</sup> Il giudice può privare della potestà dei genitori, della tutela o della curatela chi fu condannato ad una pena privativa della libertà per un crimine o un delitto col quale furono violati i doveri di genitore, di tutore o di curatore e può inoltre dichiararlo incapace di esercitare la potestà dei genitori o di essere tutore o curatore.
 
 <sup>2</sup> Negli altri casi in cui il giudice reputi che il condannato col suo reato si sia reso indegno d’esercitare la potestà dei genitori o di essere tutore o curatore, ne avvertirà l’autorità tutoria.
 
-##### Interdizione dell’esercizio di una professione, di un’industria o di un commercio
+#### Interdizione dell’esercizio di una professione, di un’industria o di un commercio
 
-###### Art. 54[^art_54-1]
+##### Art. 54[^art_54-1]
 
 <sup>1</sup> Se alcuno nell’esercizio, subordinato a un’autorizzazione ufficiale, di una professione, di un’industria o di un commercio ha commesso un crimine o un delitto, pel quale fu condannato ad una pena privativa della libertà superiore a tre mesi, e se si può temere un ulteriore abuso, il giudice può interdirgli l’esercizio della sua professione, della sua industria o del suo commercio per un tempo da sei mesi a cinque anni.
 
@@ -576,9 +600,9 @@ La durata minima della detenzione è di tre giorni; la durata massima è di tre 
 
 [^art_54-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613).
 
-##### Espulsione
+#### Espulsione
 
-###### Art. 55[^art_55-1]
+##### Art. 55[^art_55-1]
 
 <sup>1</sup> Il giudice può espellere dal territorio svizzero per un tempo da tre a quindici anni lo straniero che è stato condannato alla reclusione o alla detenzione. Nel caso di recidiva, l’espulsione può essere pronunciata a vita.
 
@@ -590,9 +614,9 @@ La durata minima della detenzione è di tre giorni; la durata massima è di tre 
 
 [^art_55-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613).
 
-##### Divieto di frequentare osterie
+#### Divieto di frequentare osterie
 
-###### Art. 56
+##### Art. 56
 
 <sup>1</sup> Se un crimine o un delitto è da attribuirsi all’abuso di bevande alcooliche, il giudice, congiuntamente con la pena, può vietare al colpevole per un tempo da sei mesi a due anni di frequentare locali di osteria in cui sono somministrate bevande alcooliche. Secondo le circostanze, l’efficacia dell’interdizione potrà essere limitata ad un territorio determinato.
 
@@ -600,11 +624,9 @@ La durata minima della detenzione è di tre giorni; la durata massima è di tre 
 
 <sup>3</sup> Il divieto ha effetto dal momento in cui la sentenza acquista forza di cosa giudicata. Se è stata pronunciata una pena privativa della libertà, la durata del divieto è computata dal giorno in cui la pena è stata scontata o condonata. Se il liberato condizionale ha, durante il periodo di prova, tenuto buona condotta, la durata del divieto è computata dal giorno della liberazione condizionale. Spirato il periodo di prova, il giudice può revocare il divieto di frequentare le osterie.
 
-### 6. Altre misure.
+### 6. Altre misure. Cauzione preventiva
 
-#### Cauzione preventiva
-
-##### Art. 57
+#### Art. 57
 
 <sup>1.</sup> Se vi è ragione di temere che chi ha proferito la minaccia di commettere un crimine o un delitto lo compia effettivamente, o se chi è già stato condannato per un crimine o un delitto manifesta l’intenzione determinata di ripeterlo, il giudice, a richiesta della persona minacciata, può esigere da lui la promessa di non commetterlo e obbligarlo a prestare adeguata cauzione.
 
@@ -614,11 +636,13 @@ La durata minima della detenzione è di tre giorni; la durata massima è di tre 
 
 #### Confisca
 
-#### a. Confisca di oggetti
+#### a. Confisca di oggetti pericolosi
 
 ##### Art. 58[^art_58-1]
 
-1 Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca degli oggetti che hanno servito o erano destinati a commettere un reato o che costituiscono il profitto di un reato se tali oggetti compromettono la sicurezza delle persone, la moralità o l'ordine pubblico. 2 Il giudice può ordinare che gli oggetti confiscati siano resi inservibili o distrutti.
+1 Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca degli oggetti che hanno servito o erano destinati a commettere un reato o che costituiscono il profitto di un reato se tali oggetti compromettono la sicurezza delle persone, la moralità o l'ordine pubblico.
+
+2 Il giudice può ordinare che gli oggetti confiscati siano resi inservibili o distrutti.
 
 [^art_58-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° ago 1994 (RU 1994 1614 1618; FF 1993 III 193).
 
@@ -626,9 +650,19 @@ La durata minima della detenzione è di tre giorni; la durata massima è di tre 
 
 ##### Art. 59[^art_59-1]
 
-<sup>1.</sup> Il giudice ordina la confisca dei valori patrimoniali che costituiscono il prodotto di un reato o erano destinati a determinare o a ricompensare l'autore di un reato, a meno che debbano essere restituiti alla persona lesa allo scopo di ristabilirne i diritti. La confisca non può essere ordinata se un terzo ha acquisito i valori patrimoniali ignorando i fatti che l'avrebbero giustificata, nella misura in cui abbia fornito una controprestazione adeguata o se la confisca costituisce nei suoi confronti una misura eccessivamente severa. Il diritto di ordinare la confisca si prescrive in cinque anni; se il perseguimento del reato soggiace a una prescrizione più lunga, questa si applica anche alla confisca. La confisca è pubblicata ufficialmente. Le pretese della persona lesa o di terzi si estinguono cinque anni dopo la pubblicazione ufficiale della confisca.
+<sup>1.</sup> Il giudice ordina la confisca dei valori patrimoniali che costituiscono il prodotto di un reato o erano destinati a determinare o a ricompensare l'autore di un reato, a meno che debbano essere restituiti alla persona lesa allo scopo di ristabilirne i diritti.
 
-<sup>2.</sup> Se i valori patrimoniali soggiacenti alla confisca non sono più reperibili, il giudice ordina in favore dello Stato un risarcimento equivalente; nei confronti di un terzo, tuttavia, il risarcimento può essere ordinato soltanto se non sia escluso giusta il numero 1 capoverso 2. Il giudice può prescindere, in tutto o in parte, dal risarcimento se risulta presumibilmente inesigibile o se impedisce seriamente il reinserimento sociale dell'interessato. In vista dell'esecuzione di un risarcimento, il giudice inquirente può sottoporre a sequestro valori patrimoniali dell'interessato. Il sequestro non fonda alcuna pretesa privilegiata in favore dello Stato in occasione dell'esecuzione forzata.
+La confisca non può essere ordinata se un terzo ha acquisito i valori patrimoniali ignorando i fatti che l'avrebbero giustificata, nella misura in cui abbia fornito una controprestazione adeguata o se la confisca costituisce nei suoi confronti una misura eccessivamente severa.
+
+Il diritto di ordinare la confisca si prescrive in cinque anni; se il perseguimento del reato soggiace a una prescrizione più lunga, questa si applica anche alla confisca.
+
+La confisca è pubblicata ufficialmente. Le pretese della persona lesa o di terzi si estinguono cinque anni dopo la pubblicazione ufficiale della confisca.
+
+<sup>2.</sup> Se i valori patrimoniali soggiacenti alla confisca non sono più reperibili, il giudice ordina in favore dello Stato un risarcimento equivalente; nei confronti di un terzo, tuttavia, il risarcimento può essere ordinato soltanto se non sia escluso giusta il numero 1 capoverso 2.
+
+Il giudice può prescindere, in tutto o in parte, dal risarcimento se risulta presumibilmente inesigibile o se impedisce seriamente il reinserimento sociale dell'interessato.
+
+In vista dell'esecuzione di un risarcimento, il giudice inquirente può sottoporre a sequestro valori patrimoniali dell'interessato. Il sequestro non fonda alcuna pretesa privilegiata in favore dello Stato in occasione dell'esecuzione forzata.
 
 <sup>3.</sup> Il giudice ordina la confisca di tutti i valori patrimoniali di cui un'organizzazione criminale ha facoltà di disporre. I valori appartenenti a una persona che abbia partecipato o sostenuto un'organizzazione criminale (art. 260<sup>ter</sup>) sono presunti sottoposti, fino a prova del contrario, alla facoltà di disporre dell'organizzazione.
 
@@ -640,8 +674,9 @@ La durata minima della detenzione è di tre giorni; la durata massima è di tre 
 
 ###### Art. 60[^art_60-1]
 
-<sup>1</sup> Se in seguito a un crimine o a un delitto una persona ha subìto un danno non coperto da nessuna assicurazione e se è prevedibile che l'agente non risarcirà il danno, il giudice assegna alla persona lesa, dietro sua richiesta, fino all'importo del risarcimento accertato giudizialmente o mediante transazione:[^art_60-2] a. la multa pagata dal condannato;
+<sup>1</sup> Se in seguito a un crimine o a un delitto una persona ha subìto un danno non coperto da nessuna assicurazione e se è prevedibile che l'agente non risarcirà il danno, il giudice assegna alla persona lesa, dietro sua richiesta, fino all'importo del risarcimento accertato giudizialmente o mediante transazione:[^art_60-2]
 
+- a. la multa pagata dal condannato;
 - b.[^art_60-3] gli oggetti e i valori patrimoniali confiscati o il ricavo della loro realizzazione, dedotte le spese;
 - c.[^art_60-4] i risarcimenti;
 - d. l’ammontare della cauzione preventiva.
@@ -667,11 +702,13 @@ La durata minima della detenzione è di tre giorni; la durata massima è di tre 
 
 <sup>4</sup> Il giudice fissa le modalità della pubblicazione.
 
-##### Casellario
+##### Casellario giudiziale
 
 ###### Art. 62
 
-Le pene pronunciate e le misure di sicurezza sono iscritte nel casellario giudiziale (art. 359 a 364).
+Le pene pronunciate e le misure di sicurezza sono iscritte nel casella-
+
+rio giudiziale (art. 359 a 364).
 
 ## Capo secondo: Della commisurazione della pena
 
@@ -681,11 +718,9 @@ Le pene pronunciate e le misure di sicurezza sono iscritte nel casellario giudiz
 
 Il giudice commisura la pena alla colpa del reo, tenendo conto dei motivi a delinquere, della vita anteriore e delle condizioni personali di lui.
 
-### 2. Attenuazione della pena
+### 2. Attenuazione della pena Circostanze attenuanti
 
-#### Circostanze attenuanti
-
-##### Art. 64
+#### Art. 64
 
 Il giudice può attenuare la pena: se il colpevole ha agito per motivi onorevoli, in istato di grave angustia, sotto l’impressione d’una grave minaccia, ad incitamento di persona a cui deve obbedienza o da cui dipende, se è stato indotto in grave tentazione dalla condotta della vittima, se ha reagito nell’impeto d’ira o d’intenso dolore, determinato da ingiusta provocazione od offesa, se ha dimostrato con fatti sincero pentimento, se specialmente ha risarcito il danno, per quanto si potesse pretendere da lui, se è trascorso un tempo relativamente lungo dal reato e se durante questo tempo il colpevole ha tenuto buona condotta, se il colpevole aveva compiuto gli anni diciotto ma non ancora i venti e non possedeva ancora la piena capacità di valutare il carattere illecito dell’atto.[^art_64-1]
 
@@ -707,7 +742,7 @@ Se il giudice reputa che la pena debba essere attenuata, egli pronuncia: invece 
 
 #### Desistenza e impunità
 
-##### Art. 66<sup>bis47</sup>
+##### Art. 66<sup>bis48</sup>
 
 <sup>1</sup> Se l’agente è stato così duramente colpito dalle conseguenze dirette del suo atto che una pena risulterebbe inappropriata, l’autorità competente prescinde dal procedimento penale, dal rinvio a giudizio o dalla punizione.
 
@@ -715,11 +750,9 @@ Se il giudice reputa che la pena debba essere attenuata, egli pronuncia: invece 
 
 <sup>3</sup> I Cantoni designano, quali autorità competenti, organi della giustizia penale.
 
-### 3. Aggravamento della pena.
+### 3. Aggravamento della pena. Recidiva
 
-#### Recidiva
-
-##### Art. 67[^art_67-1]
+#### Art. 67[^art_67-1]
 
 <sup>1.</sup> Se l’agente è condannato alla reclusione o alla detenzione e se nel momento del reato non erano ancora trascorsi cinque anni dal giorno in cui egli scontò in tutto od in parte un’altra pena di reclusione o di detenzione, il giudice aumenta la durata della pena, ma non può andar oltre al massimo della specie di pena. L’esecuzione di una misura di sicurezza in uno stabilimento a tenore dell’articolo 42, 43 o 44 oppure di una misura a tenore dell’articolo 100<sup>bis</sup> come anche il condono per effetto di grazia sono equiparati all’esecuzione della pena anteriore.
 
@@ -770,11 +803,9 @@ La prescrizione decorre: dal giorno in cui l’imputato ha compiuto il reato; se
 [^art_72-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613).
 [^art_72-2]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474).
 
-### 2. Prescrizione delle pene.
+### 2. Prescrizione delle pene. Termini
 
-#### Termini
-
-##### Art. 73
+#### Art. 73
 
 <sup>1.</sup> La pena si prescrive: in trent’anni, se si tratta della reclusione perpetua; in venticinque anni, se si tratta della reclusione per dieci anni o per un tempo maggiore; in vent’anni, se si tratta della reclusione da cinque a dieci anni; in quindici anni, se si tratta della reclusione per meno di cinque anni; in dieci anni, se si tratta della detenzione per più di un anno; in cinque anni, se si tratta di un’altra pena.
 
@@ -800,10 +831,11 @@ La prescrizione decorre dal giorno in cui la sentenza acquista forza di cosa giu
 
 ### 3. Imprescrittibilità
 
-#### Art. 75<sup>bis 54</sup>
+#### Art. 75<sup>bis 55</sup>
 
-<sup>1</sup> Sono imprescrittibili i crimini: 1. volti a sterminare od opprimere un gruppo di popolazione a cagione della sua nazionalità, della sua razza, della sua confessione o della sua appartenenza etnica, sociale o politica;
+<sup>1</sup> Sono imprescrittibili i crimini:
 
+- 1. volti a sterminare od opprimere un gruppo di popolazione a cagione della sua nazionalità, della sua razza, della sua confessione o della sua appartenenza etnica, sociale o politica;
 - 2. ritenuti gravi dalle convenzioni di Ginevra del 12 agosto 1949[^art_75-2] e dagli altri accordi internazionali, ratificati dalla Svizzera, sulla protezione delle vittime della guerra, in quanto il reato risulti particolarmente grave a cagione del modo in cui è stato commesso;
 - 3. che, come mezzi d’estorsione o coazione, mettono o minacciano di mettere in pericolo la vita e l’integrità corporale di persone, segnatamente con l’impiego di mezzi di distruzione di massa, lo scatenamento di una catastrofe o in connessione con una presa d’ostaggio.
 
@@ -917,7 +949,7 @@ L’autorità competente accerta i fatti. Nella misura in cui occorra per la dec
 
 ### Esecuzione e fine delle misure
 
-#### Art. 86<sup>bis 68</sup>
+#### Art. 86<sup>bis 69</sup>
 
 <sup>1</sup> In tutti i casi, l’autorità d’esecuzione vigila sull’educazione e sul trattamento speciale del fanciullo.
 
@@ -993,7 +1025,7 @@ L’autorità competente accerta i fatti. Nella misura in cui occorra per la dec
 
 ### Esecuzione e trasferimento in una casa di educazione al lavoro
 
-#### Art. 93<sup>bis 76</sup>
+#### Art. 93<sup>bis 77</sup>
 
 <sup>1</sup> In tutti i casi, l’autorità d’esecuzione vigila sull’educazione e sul trattamento speciale dell’adolescente.
 
@@ -1001,7 +1033,7 @@ L’autorità competente accerta i fatti. Nella misura in cui occorra per la dec
 
 ### Collocamento in una casa di educazione per adolescenti particolarmente difficili
 
-#### Art. 93<sup>ter 77</sup>
+#### Art. 93<sup>ter 78</sup>
 
 <sup>1</sup> Se l’adolescente collocato in una casa di educazione conformemente all’articolo 91 o in una casa di educazione al lavoro conformemente all’articolo 93<sup>bis</sup> si palesa straordinariamente difficile, l’autorità d’esecuzione, assunta all’occorrenza un perizia, può collocarlo in un centro terapeutico.
 
@@ -1027,7 +1059,7 @@ L’autorità competente accerta i fatti. Nella misura in cui occorra per la dec
 
 ### Fine del trattamento speciale
 
-#### Art. 94<sup>bis 80</sup>
+#### Art. 94<sup>bis 81</sup>
 
 Cessata che sia la causa della misura, l’autorità d’esecuzione ordina la liberazione da uno stabilimento a tenore dell’articolo 92. Se la causa della misura non è completamente cessata, l’autorità d’esecuzione può ordinare la liberazione a titolo di prova. L’articolo 94 numeri 1 a 3 è applicabile per analogia. L’autorità d’esecuzione può parimente ordinare il ricollocamento quando risulta che lo stato del liberato esige tale misura.
 
@@ -1095,9 +1127,9 @@ L’autorità giudicante può prescindere da qualsiasi misura o pena, se una mis
 
 [^art_99-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974 (RU 1971 777 808, 1973 1840; FF 1965 I 474).
 
-## Titolo quinto: Dei giovani adulti[^titolo_quinto_dei_giovani_adulti86-1]
+## Titolo quinto: Dei giovani adulti[^titolo_quinto_dei_giovani_adulti87-1]
 
-[^titolo_quinto_dei_giovani_adulti86-1]: Titolo introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474).
+[^titolo_quinto_dei_giovani_adulti87-1]: Titolo introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474).
 
 ### Limiti d’età. Indagini
 
@@ -1111,19 +1143,21 @@ L’autorità giudicante può prescindere da qualsiasi misura o pena, se una mis
 
 ### Collocamento in una casa d’educazione al lavoro
 
-#### Art. 100<sup>bis88 89</sup>
+#### Art. 100<sup>bis89 90</sup>
 
 <sup>1.</sup> Se l’agente è seriamente turbato o minacciato nello sviluppo del suo carattere, abbandonato o dedito alla dissolutezza o all’ozio e l’atto da lui commesso è in relazione con questo suo stato, il giudice può ordinare, invece di una pena, il collocamento in una casa d’educazione al lavoro, se si deve presumere che con siffatta misura si potranno prevenire nuovi crimini o delitti.
 
 <sup>2.</sup> La casa d’educazione al lavoro è separata dagli altri stabilimenti previsti nella legge.
 
-<sup>3.</sup> Il collocato è istruito in un lavoro che tenga conto delle sue attitudini e che lo metta in grado di guadagnarsi la vita dopo la liberazione. Il suo carattere, la sua formazione intellettuale e fisica e le sue conoscenze professionali devono essere sviluppati nella misura del possibile. Il collocato può essere autorizzato a compiere la formazione professionale o a svolgere un’attività professionale fuori dello stabilimento. 4.[^art_100-2]Se il collocato trasgredisce ostinatamente la disciplina della casa o è restìo ai metodi educativi ivi applicati, l’autorità competente può far eseguire la misura in un penitenziario. Se cessa la causa del trasferimento, l’autorità competente deve ricollocarlo nella casa d’educazione al lavoro.
+<sup>3.</sup> Il collocato è istruito in un lavoro che tenga conto delle sue attitudini e che lo metta in grado di guadagnarsi la vita dopo la liberazione. Il suo carattere, la sua formazione intellettuale e fisica e le sue conoscenze professionali devono essere sviluppati nella misura del possibile. Il collocato può essere autorizzato a compiere la formazione professionale o a svolgere un’attività professionale fuori dello stabilimento.
+
+4.[^art_100-2]Se il collocato trasgredisce ostinatamente la disciplina della casa o è restìo ai metodi educativi ivi applicati, l’autorità competente può far eseguire la misura in un penitenziario. Se cessa la causa del trasferimento, l’autorità competente deve ricollocarlo nella casa d’educazione al lavoro.
 
 [^art_100-2]: Valevole fino all’istituzione di uno stabilimento chiuso d’educazione al lavoro (n. III 2 disp. fin. mod. 18 mar. 1971, in fine al presente Codice).
 
 ### Liberazione condizionale e fine della misura
 
-#### Art. 100<sup>ter 91</sup>
+#### Art. 100<sup>ter 92</sup>
 
 <sup>1.</sup> Dopo una durata minima della misura di almeno un anno, l’autorità competente libera condizionalmente il collocato per un periodo di prova da uno a tre anni, se si deve presumere ch’egli sia atto e disposto al lavoro e che terrà buona condotta in libertà. Essa sottopone il liberato al patronato. Se, durante il periodo di prova, il liberato commette un crimine o un delitto, se, nonostante formale avvertimento dell’autorità competente, persiste a trasgredire una norma di condotta impostagli, se si sottrae ostinatamente al patronato o se, in qualsiasi altro modo, delude la fiducia in lui riposta, l’autorità competente ordina il ricollocamento nella casa di educazione al lavoro. Nei casi di lieve gravità, essa può prescindere dal ricollocamento. Se è condannato per il reato commesso, l’autorità competente può prescindere dal ricollocamento. Il ricollocamento dura due anni al massimo. La durata totale della misura non deve superare in alcun caso quattro anni e l’autorità competente vi pone fine al più tardi quando il collocato avrà compiuto i trent’anni. Se prescinde dal ricollocamento, l’autorità competente può ammonire il liberato, imporgli nuove norme di condotta e prolungargli il periodo di prova di metà al massimo della durata stabilita inizialmente.
 
@@ -1143,7 +1177,7 @@ L’autorità giudicante può prescindere da qualsiasi misura o pena, se una mis
 
 Si reputano contravvenzioni i reati cui il presente Codice commina l’arresto o la multa o soltanto la multa.
 
-### Applicazione delle disposizioni generali
+### Applicazione delle disposizioni generali della parte prima
 
 #### Art. 102
 
@@ -1177,7 +1211,11 @@ Nel caso di sospensione condizionale della pena, il periodo di prova è di un an
 
 #### Art. 106[^art_106-1]
 
-1 Salvo che la legge disponga espressamente in altro modo, il massimo della multa è di cinquemila franchi. 2 Se il delinquente ha agito per fine di lucro, il giudice non è vincolato da questo massimo. 3 Il periodo di prova per la cancellazione nel casellario giudiziale conformemente all’articolo 49 numero 4 è di un anno.
+1 Salvo che la legge disponga espressamente in altro modo, il massimo della multa è di cinquemila franchi.
+
+2 Se il delinquente ha agito per fine di lucro, il giudice non è vincolato da questo massimo.
+
+3 Il periodo di prova per la cancellazione nel casellario giudiziale conformemente all’articolo 49 numero 4 è di un anno.
 
 [^art_106-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474).
 
@@ -1207,12 +1245,16 @@ L’azione penale si prescrive in un anno, la pena in due anni.
 
 ### Art. 110
 
-Per la terminologia di questo Codice valgono le disposizioni seguenti: 1. ...[^art_110-1]
+Per la terminologia di questo Codice valgono le disposizioni seguenti:
 
+- 1. ...[^art_110-1]
 - 2. I congiunti di una persona sono il suo coniuge, i suoi parenti in linea retta, i fratelli germani, consanguinei od uterini, i genitori adottivi e i figli adottivi.
 - 3. I membri della comunione domestica sono le persone conviventi nella medesima economia domestica.
 - 4. Per funzionari s’intendono i funzionari ed impiegati di una amministrazione pubblica e della giustizia. Sono considerati funzionari anche le persone che occupano provvisoriamente un ufficio od un impiego o che esercitano temporaneamente pubbliche funzioni.
-- 5. Documenti sono tutti gli scritti destinati e atti a provare un fatto di portata giuridica ovvero tutti i segni destinati a provare un tale fatto. Le registrazioni su supporti di dati e di immagini sono equiparate a scritti, se servono allo stesso scopo.[^art_110-2] Documenti pubblici sono quelli emanati da un’autorità, da un funzionario nell’esercizio delle sue funzioni o da un pubblico ufficiale che agisca in tale qualità. Non sono considerati documenti pubblici gli atti scritti emanati in affari di diritto civile dall’amministrazione delle imprese di carattere economico e dei monopoli dello Stato o di altre corporazioni e istituti di diritto pubblico.
+- 5. Documenti sono tutti gli scritti destinati e atti a provare un fatto di portata giuridica ovvero tutti i segni destinati a provare un tale fatto. Le registrazioni su supporti di dati e di immagini sono equiparate a scritti, se servono allo stesso scopo.[^art_110-2]
+
+Documenti pubblici sono quelli emanati da un’autorità, da un funzionario nell’esercizio delle sue funzioni o da un pubblico ufficiale che agisca in tale qualità. Non sono considerati documenti pubblici gli atti scritti emanati in affari di diritto civile dall’amministrazione delle imprese di carattere economico e dei monopoli dello Stato o di altre corporazioni e istituti di diritto pubblico.
+
 - 6. Il giorno è contato in ragione di ventiquattr’ore consecutive. Il mese e l’anno sono computati secondo il calendario comune.
 - 7. È considerato carcere preventivo ogni carcerazione ordinata nel corso del procedimento penale per i bisogni dell’istruzione o per motivo di sicurezza.
 
@@ -1285,7 +1327,9 @@ Chiunque per negligenza cagiona la morte di alcuno è punito con la detenzione o
 
 <sup>1.</sup> Chiunque procura l’aborto ad una persona incinta, col di lei consenso, chi le presta aiuto nel procurarsi l’aborto, è punito con la reclusione sino a cinque anni o con la detenzione. L’azione penale si prescrive in due anni.
 
-<sup>2.</sup> Chiunque procura l’aborto ad una persona incinta, senza il consenso di lei, è punito con la reclusione sino a dieci anni. 3.[^art_119-1] La pena è della reclusione non inferiore a tre anni se il colpevole fa mestiere delle pratiche abortive.
+<sup>2.</sup> Chiunque procura l’aborto ad una persona incinta, senza il consenso di lei, è punito con la reclusione sino a dieci anni.
+
+3.[^art_119-1] La pena è della reclusione non inferiore a tre anni se il colpevole fa mestiere delle pratiche abortive.
 
 [^art_119-1]: Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901).
 
@@ -1361,7 +1405,9 @@ Chiunque espone a pericolo di morte od a grave imminente pericolo di perdita del
 
 ##### Art. 128[^art_128-1]
 
-Chiunque omette di prestare soccorso a una persona da lui ferita o in imminente pericolo di morte, ancorché, secondo le circostanze, lo si potesse da lui ragionevolmente esigere, chiunque impedisce ad un terzo di prestare soccorso o lo ostacola nell’adempimento di tale dovere, è punito con la detenzione o con la multa.
+Chiunque omette di prestare soccorso a una persona da lui ferita o in imminente pericolo di morte, ancorché, secondo le circostanze, lo si potesse da lui ragionevolmente esigere, chiunque impedisce ad un terzo di prestare soccorso o lo ostacola nell’adempimento di tale dovere,
+
+è punito con la detenzione o con la multa.
 
 [^art_128-1]: Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901).
 
@@ -1424,9 +1470,9 @@ Chiunque somministra a una persona minore di sedici anni, o le mette a disposizi
 [^art_136-1]: Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901).
 [^art_136-2]: RS 812.121
 
-## Titolo secondo:[^titolo_secondo_118-1]
+## Titolo secondo:[^titolo_secondo_119-1]
 
-[^titolo_secondo_118-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
+[^titolo_secondo_119-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
 
 ## Dei reati contro il patrimonio
 
@@ -1436,7 +1482,9 @@ Chiunque somministra a una persona minore di sedici anni, o le mette a disposizi
 
 <sup>1.</sup> Chiunque, per procacciare a sé o ad altri un indebito profitto, si appropria una cosa mobile altrui, è punito con la detenzione o con la multa, in quanto non ricorrano le condizioni degli articoli 138– 140.
 
-<sup>2.</sup> Se il colpevole ha trovato la cosa o ne è entrato in possesso in modo indipendente dalla sua volontà, se egli ha agito senza fine di lucro o se il reato è stato commesso a danno di un congiunto o di un membro della comunione domestica, è punito soltanto a querela di parte.
+<sup>2.</sup> Se il colpevole ha trovato la cosa o ne è entrato in possesso in modo indipendente dalla sua volontà, se egli ha agito senza fine di lucro o se il reato è stato commesso a danno di un congiunto o di un membro della comunione domestica,
+
+è punito soltanto a querela di parte.
 
 #### Appropriazione indebita
 
@@ -1454,13 +1502,17 @@ Chiunque somministra a una persona minore di sedici anni, o le mette a disposizi
 
 <sup>2.</sup> Il colpevole è punito con la reclusione sino a dieci anni o con la detenzione non inferiore a tre mesi se fa mestiere del furto.
 
-<sup>3.</sup> Il colpevole è punito con la reclusione fino a dieci anni o con la detenzione non inferiore a sei mesi se ha perpetrato il furto come associato ad una banda intesa a commettere furti o rapine, per commettere il furto si è munito di un’arma da fuoco o di un’altra arma pericolosa o, per il modo in cui ha perpetrato il furto, si dimostra comunque particolarmente pericoloso. 4 Il furto a danno di un congiunto o di un membro della comunione domestica è punito soltanto a querela di parte.
+<sup>3.</sup> Il colpevole è punito con la reclusione fino a dieci anni o con la detenzione non inferiore a sei mesi se ha perpetrato il furto come associato ad una banda intesa a commettere furti o rapine, per commettere il furto si è munito di un’arma da fuoco o di un’altra arma pericolosa o, per il modo in cui ha perpetrato il furto, si dimostra comunque particolarmente pericoloso.
+
+4 Il furto a danno di un congiunto o di un membro della comunione domestica è punito soltanto a querela di parte.
 
 #### Rapina
 
 ##### Art. 140
 
-<sup>1.</sup> Chiunque commette un furto usando violenza contro una persona, minacciandola di un pericolo imminente alla vita o all'integrità corporale o rendendola incapace di opporre resistenza, è punito con la reclusione sino a dieci anni o con la detenzione non inferiore a sei mesi. È punito con la stessa pena chiunque, sorpreso in flagrante reato di furto, commette uno degli atti di coazione menzionati nel comma 1 nell'intento di conservare la cosa rubata.
+<sup>1.</sup> Chiunque commette un furto usando violenza contro una persona, minacciandola di un pericolo imminente alla vita o all'integrità corporale o rendendola incapace di opporre resistenza, è punito con la reclusione sino a dieci anni o con la detenzione non inferiore a sei mesi.
+
+È punito con la stessa pena chiunque, sorpreso in flagrante reato di furto, commette uno degli atti di coazione menzionati nel comma 1 nell'intento di conservare la cosa rubata.
 
 <sup>2.</sup> Il colpevole è punito con la reclusione o con la detenzione non inferiore ad un anno se, per commettere la rapina, si è munito di un’arma da fuoco o di un’altra arma pericolosa.
 
@@ -1518,7 +1570,9 @@ Chiunque, senza fine di lucro, si introduce indebitamente, per mezzo di un dispo
 
 <sup>1.</sup> Chiunque, illecitamente, cancella, modifica o rende inservibili dati registrati o trasmessi elettronicamente o secondo un modo simile è punito, a querela di parte, con la detenzione o con la multa. Il giudice può pronunciare la reclusione sino a cinque anni se il colpevole ha causato un danno considerevole. Il perseguimento ha luogo d'ufficio.
 
-<sup>2.</sup> Chiunque allestisce, importa, mette in circolazione, propaganda, offre o rende comunque accessibili programmi che sa o deve presumere destinati a scopi di cui al numero 1, o dà indicazioni per allestirli, è punito con la detenzione o con la multa. Se il colpevole ha agito per mestiere, può essere punito con la reclusione fino a cinque anni.
+<sup>2.</sup> Chiunque allestisce, importa, mette in circolazione, propaganda, offre o rende comunque accessibili programmi che sa o deve presumere destinati a scopi di cui al numero 1, o dà indicazioni per allestirli, è punito con la detenzione o con la multa.
+
+Se il colpevole ha agito per mestiere, può essere punito con la reclusione fino a cinque anni.
 
 #### Appropriazione e sottrazione di cose date in pegno o soggette a ritenzione
 
@@ -1564,7 +1618,9 @@ Chiunque si fa ospitare o servire cibi o bibite in un esercizio pubblico albergh
 
 ##### Art. 150
 
-Chiunque, senza pagare, ottiene fraudolentemente una prestazione sapendo che la stessa è data soltanto a pagamento, in modo particolare l'utilizzazione di un mezzo di trasporto pubblico, l'accesso ad una rappresentazione, ad un'esposizione o ad una manifestazione simile, il funzionamento di un impianto per l'elaborazione di dati o di un apparecchio automatico, è punito, a querela di parte, con la detenzione o con la multa.
+Chiunque, senza pagare, ottiene fraudolentemente una prestazione sapendo che la stessa è data soltanto a pagamento, in modo particolare l'utilizzazione di un mezzo di trasporto pubblico, l'accesso ad una rappresentazione, ad un'esposizione o ad una manifestazione simile, il funzionamento di un impianto per l'elaborazione di dati o di un apparecchio automatico,
+
+è punito, a querela di parte, con la detenzione o con la multa.
 
 #### Fabbricazione e immissione in commercio di dispositivi per l'illecita decodificazione di offerte in codice
 
@@ -1586,7 +1642,9 @@ Chiunque, senza fine di lucro, inganna con astuzia una persona affermando cose f
 
 ##### Art. 152
 
-Chiunque come fondatore, titolare, socio illimitatamente responsabile, procuratore o membro dell'organo di gestione, del consiglio d'amministrazione o dell'ufficio di revisione, oppure liquidatore di una società commerciale, cooperativa o di un'altra azienda esercitata in forma commerciale, dà o fa dare, in comunicazioni al pubblico o in rapporti o proposte all'insieme dei soci o agli associati all'azienda, indicazioni false o incomplete di importanza considerevole, tali da determinare terzi ad atti di disposizione pregiudizievoli al proprio patrimonio, è punito con la detenzione o con la multa.
+Chiunque come fondatore, titolare, socio illimitatamente responsabile, procuratore o membro dell'organo di gestione, del consiglio d'amministrazione o dell'ufficio di revisione, oppure liquidatore di una società commerciale, cooperativa o di un'altra azienda esercitata in forma commerciale, dà o fa dare, in comunicazioni al pubblico o in rapporti o proposte all'insieme dei soci o agli associati all'azienda, indicazioni false o incomplete di importanza considerevole, tali da determinare terzi ad atti di disposizione pregiudizievoli al proprio patrimonio,
+
+è punito con la detenzione o con la multa.
 
 #### False comunicazioni alle autorità del registro di commercio
 
@@ -1600,7 +1658,9 @@ Chiunque induce l'autorità preposta al registro di commercio a iscrivere un fat
 
 ##### Art. 155
 
-<sup>1.</sup> Chiunque, a scopo di frode nel commercio e nelle relazioni d'affari, fabbrica merci il cui reale valore venale è inferiore a quanto fan pensare le apparenze, segnatamente perché contraffà o falsifica merci, importa, tiene in deposito o mette in circolazione tali merci, è punito con la detenzione o con la multa, eccetto che l'atto sia passibile di una pena più grave in virtù di un'altra disposizione.
+<sup>1.</sup> Chiunque, a scopo di frode nel commercio e nelle relazioni d'affari, fabbrica merci il cui reale valore venale è inferiore a quanto fan pensare le apparenze, segnatamente perché contraffà o falsifica merci, importa, tiene in deposito o mette in circolazione tali merci,
+
+è punito con la detenzione o con la multa, eccetto che l'atto sia passibile di una pena più grave in virtù di un'altra disposizione.
 
 <sup>2.</sup> Se il colpevole fa mestiere di tali operazioni, è punito con la detenzione, eccetto che l'atto sia passibile di una pena più grave in virtù di un'altra disposizione.
 
@@ -1620,7 +1680,11 @@ Chiunque induce l'autorità preposta al registro di commercio a iscrivere un fat
 
 ##### Art. 157
 
-<sup>1.</sup> Chiunque sfrutta lo stato di bisogno o di dipendenza, l'inesperienza o la carente capacità di discernimento di una persona per farle dare o promettere a sé o ad altri, come corrispettivo di una prestazione, vantaggi pecuniari che sono in manifesta sproporzione economica con la propria prestazione, chiunque acquisisce un credito usurario e lo aliena o lo fa valere, è punito con la reclusione sino a cinque anni o con la detenzione.
+<sup>1.</sup> Chiunque sfrutta lo stato di bisogno o di dipendenza, l'inesperienza o la carente capacità di discernimento di una persona per farle dare o promettere a sé o ad altri, come corrispettivo di una prestazione, vantaggi pecuniari che sono in manifesta sproporzione economica con la propria prestazione,
+
+chiunque acquisisce un credito usurario e lo aliena o lo fa valere,
+
+è punito con la reclusione sino a cinque anni o con la detenzione.
 
 <sup>2.</sup> Il colpevole è punito con la reclusione sino a dieci anni se fa mestiere dell'usura.
 
@@ -1628,7 +1692,11 @@ Chiunque induce l'autorità preposta al registro di commercio a iscrivere un fat
 
 ##### Art. 158
 
-<sup>1.</sup> Chiunque, obbligato per legge, mandato ufficiale o negozio giuridico ad amministrare il patrimonio altrui o a sorvegliarne la gestione, mancando al proprio dovere, lo danneggia o permette che ciò avvenga, è punito con la detenzione. È punito con la stessa pena chi compie tali atti dopo aver assunto senza mandato la gestione del patrimonio altrui. Il giudice può pronunciare la reclusione sino a cinque anni se il colpevole ha agito per procacciare a sé o ad altri un indebito profitto.
+<sup>1.</sup> Chiunque, obbligato per legge, mandato ufficiale o negozio giuridico ad amministrare il patrimonio altrui o a sorvegliarne la gestione, mancando al proprio dovere, lo danneggia o permette che ciò avvenga, è punito con la detenzione.
+
+È punito con la stessa pena chi compie tali atti dopo aver assunto senza mandato la gestione del patrimonio altrui.
+
+Il giudice può pronunciare la reclusione sino a cinque anni se il colpevole ha agito per procacciare a sé o ad altri un indebito profitto.
 
 <sup>2.</sup> Chiunque, per procacciare a sé o ad altri un indebito profitto, abusa della qualità di rappresentante conferitagli dalla legge, da un mandato ufficiale o da un negozio giuridico e cagiona in tal modo un danno al patrimonio del rappresentato, è punito con la reclusione sino a cinque anni o con la detenzione.
 
@@ -1644,7 +1712,11 @@ Il datore di lavoro che disattende l’obbligo di versare trattenute salariali q
 
 ##### Art. 160
 
-<sup>1.</sup> Chiunque acquista, riceve in dono o in pegno, occulta o aiuta ad alienare una cosa che sa o deve presumere ottenuta da un terzo mediante un reato contro il patrimonio, è punito con la reclusione sino a cinque anni o con la detenzione. Il ricettatore è punito con la pena comminata al reato preliminare, se questa è più mite. Ove il reato preliminare sia perseguibile solo a querela di parte, la ricettazione è punibile solo se la querela è stata sporta.
+<sup>1.</sup> Chiunque acquista, riceve in dono o in pegno, occulta o aiuta ad alienare una cosa che sa o deve presumere ottenuta da un terzo mediante un reato contro il patrimonio, è punito con la reclusione sino a cinque anni o con la detenzione.
+
+Il ricettatore è punito con la pena comminata al reato preliminare, se questa è più mite.
+
+Ove il reato preliminare sia perseguibile solo a querela di parte, la ricettazione è punibile solo se la querela è stata sporta.
 
 <sup>2.</sup> Il colpevole è punito con la reclusione sino a dieci anni o con la detenzione non inferiore a tre mesi se fa mestiere della ricettazione.
 
@@ -1652,9 +1724,13 @@ Il datore di lavoro che disattende l’obbligo di versare trattenute salariali q
 
 ##### Art. 161
 
-<sup>1.</sup> Chiunque, in qualità di membro del consiglio d’amministrazione, della direzione, dell’organo di revisione o di mandatario di una società anonima o di una società che la domina o ne dipende, in qualità di membro di un’autorità o di funzionario, o in qualità di loro ausiliario, ottiene per sé o per altri un vantaggio patrimoniale sfruttando la conoscenza di un fatto confidenziale che, se divulgato, eserciterà verosimilmente un influsso notevole sul corso di azioni, di altri titoli o effetti contabili corrispondenti della società o sul corso di opzioni su tali titoli negoziati in borsa o in preborsa in Svizzera, o portando tale fatto a conoscenza di un terzo, è punito con la detenzione o con la multa.
+<sup>1.</sup> Chiunque, in qualità di membro del consiglio d’amministrazione, della direzione, dell’organo di revisione o di mandatario di una società anonima o di una società che la domina o ne dipende, in qualità di membro di un’autorità o di funzionario, o in qualità di loro ausiliario, ottiene per sé o per altri un vantaggio patrimoniale sfruttando la conoscenza di un fatto confidenziale che, se divulgato, eserciterà verosimilmente un influsso notevole sul corso di azioni, di altri titoli o effetti contabili corrispondenti della società o sul corso di opzioni su tali titoli negoziati in borsa o in preborsa in Svizzera, o portando tale fatto a conoscenza di un terzo,
 
-<sup>2.</sup> Chiunque, avendo avuto direttamente o indirettamente conoscenza di tale fatto da parte di una delle persone elencate nel numero 1, ottiene per sè o per altri un vantaggio patrimoniale sfruttando questa informazione, è punito con la detenzione fino a un anno o con la multa.
+è punito con la detenzione o con la multa.
+
+<sup>2.</sup> Chiunque, avendo avuto direttamente o indirettamente conoscenza di tale fatto da parte di una delle persone elencate nel numero 1, ottiene per sè o per altri un vantaggio patrimoniale sfruttando questa informazione,
+
+è punito con la detenzione fino a un anno o con la multa.
 
 <sup>3.</sup> È considerato fatto a tenore dei numeri 1 e 2 un’imminente emissione di nuovi diritti di partecipazione, un raggruppamento di imprese o un’analoga fattispecie di simile portata.
 
@@ -1666,7 +1742,9 @@ Il datore di lavoro che disattende l’obbligo di versare trattenute salariali q
 
 ##### Art. 161<sup>bis</sup> [^art_161-1]
 
-Chiunque, nell'intento di influenzare notevolmente il corso di un valore mobiliare trattato in una borsa svizzera e per procacciare a sé stesso o a terzi un indebito profitto diffonde in malafede informazioni che inducono in errore oppure effettua acquisti o vendite di siffatti valori mobiliari direttamente o indirettamente per conto della medesima persona o di persone unite a questo scopo, è punito con la detenzione o con la multa.
+Chiunque, nell'intento di influenzare notevolmente il corso di un valore mobiliare trattato in una borsa svizzera e per procacciare a sé stesso o a terzi un indebito profitto diffonde in malafede informazioni che inducono in errore oppure effettua acquisti o vendite di siffatti valori mobiliari direttamente o indirettamente per conto della medesima persona o di persone unite a questo scopo,
+
+è punito con la detenzione o con la multa.
 
 [^art_161-1]: Introdotto dall’art. 46 della LF del 24 mar. 1995 sulle borse e il commercio di valori mobiliari, in vigore dal 1° feb. 1997 (RS 954.1).
 
@@ -1674,13 +1752,13 @@ Chiunque, nell'intento di influenzare notevolmente il corso di un valore mobilia
 
 #### Art. 162
 
-Chiunque rivela un segreto di fabbrica o commerciale, che aveva per legge o per contratto l’obbligo di custodire, chiunque trae profitto per sè o per altri da questa rivelazione , è punito, a querela di parte, con la detenzione o con la multa.
+Chiunque rivela un segreto di fabbrica o commerciale, che aveva per legge o per contratto l’obbligo di custodire, chiunque trae profitto per sè o per altri da questa rivelazione ,
 
-### 3. Crimini o delitti nel fallimento e nell’esecuzione per
+è punito, a querela di parte, con la detenzione o con la multa.
 
-#### debiti. Bancarotta fraudolenta e frode nel pignoramento
+### 3. Crimini o delitti nel fallimento e nell’esecuzione per debiti. Bancarotta fraudolenta e frode nel pignoramento
 
-##### Art. 163
+#### Art. 163
 
 <sup>1.</sup> Il debitore che, in danno dei suoi creditori, diminuisce fittiziamente il proprio attivo, in particolare distrae o occulta valori patrimoniali, simula debiti, riconosce debiti fittizi oppure incita un terzo a farli valere, è punito, se viene dichiarato il suo fallimento o se viene rilasciato contro di lui un attestato di carenza di beni, con la reclusione sino a cinque anni o con la detenzione.
 
@@ -1690,7 +1768,9 @@ Chiunque rivela un segreto di fabbrica o commerciale, che aveva per legge o per 
 
 ##### Art. 164
 
-<sup>1.</sup> Il debitore che, in danno dei suoi creditori, diminuisce il proprio attivo in quanto deteriora, distrugge, svaluta o rende inservibili valori patrimoniali, aliena gratuitamente o contro una prestazione manifestamente inferiore valori patrimoniali, rifiuta senza validi motivi diritti che gli spettano o rinuncia gratuitamente a tali diritti, è punito, se viene dichiarato il suo fallimento o se viene rilasciato contro di lui un attestato di carenza di beni, con la reclusione sino a cinque anni o con la detenzione.
+<sup>1.</sup> Il debitore che, in danno dei suoi creditori, diminuisce il proprio attivo in quanto deteriora, distrugge, svaluta o rende inservibili valori patrimoniali, aliena gratuitamente o contro una prestazione manifestamente inferiore valori patrimoniali, rifiuta senza validi motivi diritti che gli spettano o rinuncia gratuitamente a tali diritti,
+
+è punito, se viene dichiarato il suo fallimento o se viene rilasciato contro di lui un attestato di carenza di beni, con la reclusione sino a cinque anni o con la detenzione.
 
 <sup>2.</sup> Nelle stesse condizioni, è punito con la detenzione il terzo che compie tali atti in danno dei creditori.
 
@@ -1698,7 +1778,9 @@ Chiunque rivela un segreto di fabbrica o commerciale, che aveva per legge o per 
 
 ##### Art. 165
 
-<sup>1.</sup> Il debitore che, in un modo non previsto nell'articolo 164, a causa di una cattiva gestione, in particolare a causa di un'insufficiente dotazione di capitale, spese sproporzionate, speculazioni avventate, crediti concessi o utilizzati con leggerezza, svendita di valori patrimoniali, grave negligenza nell'esercizio della sua professione o nell'amministrazione dei suoi beni, cagiona o aggrava il proprio eccessivo indebitamento, cagiona la propria insolvenza o aggrava la sua situazione conoscendo la propria insolvenza, è punito, se viene dichiarato il suo fallimento o se viene rilasciato contro di lui un attestato di carenza di beni, con la detenzione sino a cinque anni.
+<sup>1.</sup> Il debitore che, in un modo non previsto nell'articolo 164, a causa di una cattiva gestione, in particolare a causa di un'insufficiente dotazione di capitale, spese sproporzionate, speculazioni avventate, crediti concessi o utilizzati con leggerezza, svendita di valori patrimoniali, grave negligenza nell'esercizio della sua professione o nell'amministrazione dei suoi beni, cagiona o aggrava il proprio eccessivo indebitamento, cagiona la propria insolvenza o aggrava la sua situazione conoscendo la propria insolvenza,
+
+è punito, se viene dichiarato il suo fallimento o se viene rilasciato contro di lui un attestato di carenza di beni, con la detenzione sino a cinque anni.
 
 <sup>2.</sup> Il debitore escusso in via di pignoramento è perseguito penalmente soltanto a querela di un creditore che ha ottenuto contro di lui un attestato di carenza di beni. La querela deve essere presentata entro tre mesi dal rilascio dell’attestato di carenza di beni. Non ha diritto di querela il creditore che ha indotto il debitore a contrarre debiti alla leggera, a fare spese sproporzionate o speculazioni avventate, ovvero che l’ha sfruttato in modo usurario.
 
@@ -1730,13 +1812,17 @@ Il debitore che, conoscendo la propria insolvenza e al fine di favorire alcuni d
 
 ##### Art. 169
 
-Chiunque arbitrariamente dispone in danno dei creditori di valori patrimoniali pignorati o sequestrati, compresi in un inventario della procedura di esecuzione in via di pignoramento o in via di fallimento, ovvero della procedura di ritenzione, appartenenti al patrimonio ceduto mediante un concordato con abbandono dell'attivo, oppure deteriora, distrugge, svaluta o rende inservibili tali valori patrimoniali, è punito con la detenzione.
+Chiunque arbitrariamente dispone in danno dei creditori di valori patrimoniali pignorati o sequestrati, compresi in un inventario della procedura di esecuzione in via di pignoramento o in via di fallimento, ovvero della procedura di ritenzione, appartenenti al patrimonio ceduto mediante un concordato con abbandono dell'attivo, oppure deteriora, distrugge, svaluta o rende inservibili tali valori patrimoniali,
+
+è punito con la detenzione.
 
 #### Conseguimento fraudolento di un concordato giudiziale
 
 ##### Art. 170
 
-Il debitore che, allo scopo di ottenere una moratoria o l’omologazione di un concordato giudiziale, induce in errore sulla propria situazione patrimoniale i creditori, il commissario del concordato o l’autorità dei concordati, in modo particolare mediante contabilità inesatta o bilanci falsi, il terzo che compie tali atti a vantaggio del debitore, è punito con la detenzione.
+Il debitore che, allo scopo di ottenere una moratoria o l’omologazione di un concordato giudiziale, induce in errore sulla propria situazione patrimoniale i creditori, il commissario del concordato o l’autorità dei concordati, in modo particolare mediante contabilità inesatta o bilanci falsi, il terzo che compie tali atti a vantaggio del debitore,
+
+è punito con la detenzione.
 
 #### Concordato giudiziale
 
@@ -1762,7 +1848,9 @@ Il debitore che, allo scopo di ottenere una moratoria o l’omologazione di un c
 
 ##### Art. 172
 
-Chi ha agito in qualità di organo di una persona giuridica o di membro di un tale organo, di collaboratore di una persona giuridica o di una società nella quale esercita competenze decisionali indipendenti nel settore di attività assegnatogli, oppure di dirigente effettivo di una persona giuridica o di una società, senza esserne organo, membro di un organo o collaboratore, è punibile secondo le disposizioni del presente titolo, anche se le circostanze personali che hanno per effetto di fondare o aggravare la pena sono realizzate solo nei confronti della persona giuridica o della società in questione.
+Chi ha agito in qualità di organo di una persona giuridica o di membro di un tale organo, di collaboratore di una persona giuridica o di una società nella quale esercita competenze decisionali indipendenti nel settore di attività assegnatogli, oppure di dirigente effettivo di una persona giuridica o di una società, senza esserne organo, membro di un organo o collaboratore,
+
+è punibile secondo le disposizioni del presente titolo, anche se le circostanze personali che hanno per effetto di fondare o aggravare la pena sono realizzate solo nei confronti della persona giuridica o della società in questione.
 
 #### Cumulo di pena privativa della libertà e multa
 
@@ -1776,7 +1864,7 @@ In tutti i casi in cui nel presente titolo è comminata esclusivamente una pena 
 
 1 Se il reato concerne soltanto un elemento patrimoniale di poco valore o un danno di lieve entità, il colpevole è punito, a querela di parte, con l'arresto o con la multa. 2 Il presente disposto non è applicabile al furto aggravato (art. 139 n. 2 e 3), alla rapina e all'estorsione.
 
-## Titolo terzo: Dei delitti contro l’onore e la sfera personale riservata [^titolo_terzo-1]
+## Titolo terzo: Dei delitti contro l’onore e la sfera personale riservata[^titolo_terzo-1]
 
 [^titolo_terzo-1]: Nuovo testo giusta il n. I della LF del 20 dic. 1968, in vigore dal 1° mag. 1969 (RU 1969 327 330; FF 1968 I 427).
 
@@ -1784,7 +1872,9 @@ In tutti i casi in cui nel presente titolo è comminata esclusivamente una pena 
 
 #### Art. 173[^art_173-1]
 
-<sup>1.</sup> Chiunque, comunicando con un terzo, incolpa o rende sospetta una persona di condotta disonorevole o di altri fatti che possano nuocere alla riputazione di lei, chiunque divulga una tale incolpazione o un tale sospetto, è punito, a querela di parte, con la detenzione sino a sei mesi o con la multa.
+<sup>1.</sup> Chiunque, comunicando con un terzo, incolpa o rende sospetta una persona di condotta disonorevole o di altri fatti che possano nuocere alla riputazione di lei, chiunque divulga una tale incolpazione o un tale sospetto,
+
+è punito, a querela di parte, con la detenzione sino a sei mesi o con la multa.
 
 <sup>2.</sup> Il colpevole non incorre in alcuna pena se prova di avere detto o divulgato cose vere oppure prova di avere avuto seri motivi di considerarle vere in buona fede.
 
@@ -1800,7 +1890,9 @@ In tutti i casi in cui nel presente titolo è comminata esclusivamente una pena 
 
 ##### Art. 174
 
-<sup>1.</sup> Chiunque, comunicando con un terzo e sapendo di dire cosa non vera, incolpa o rende sospetta una persona di condotta disonorevole o di altri fatti che possano nuocere alla riputazione di lei, chiunque, sapendo di dire cosa non vera, divulga una tale incolpazione o un tale sospetto, è punito, a querela di parte, con la detenzione o con la multa.
+<sup>1.</sup> Chiunque, comunicando con un terzo e sapendo di dire cosa non vera, incolpa o rende sospetta una persona di condotta disonorevole o di altri fatti che possano nuocere alla riputazione di lei, chiunque, sapendo di dire cosa non vera, divulga una tale incolpazione o un tale sospetto,
+
+è punito, a querela di parte, con la detenzione o con la multa.
 
 <sup>2.</sup> Se il colpevole ha agito col proposito deliberato di rovinare la riputazione di una persona, la pena è della detenzione non inferiore ad un mese.
 
@@ -1838,31 +1930,37 @@ Alla diffamazione e alla calunnia verbali sono parificate la diffamazione e la c
 
 <sup>2</sup> Per l’estinzione del diritto di querela vale l’articolo 29.
 
-### 2.125 Delitti contro la sfera personale riser-
+### 2.126 Delitti contro la sfera personale riservata. Violazione di segreti privati
 
-#### vata. Violazione di segreti privati
+#### Art. 179
 
-##### Art. 179
+Chiunque, senza averne il diritto, apre uno scritto o un involto chiuso per prendere cognizione del suo contenuto, chiunque, avendo preso cognizione di fatti coll’apertura di uno scritto o di un involto chiuso a lui non destinato, li divulga o ne trae profitto,
 
-Chiunque, senza averne il diritto, apre uno scritto o un involto chiuso per prendere cognizione del suo contenuto, chiunque, avendo preso cognizione di fatti coll’apertura di uno scritto o di un involto chiuso a lui non destinato, li divulga o ne trae profitto, è punito, a querela di parte, con l’arresto o con la multa.
+è punito, a querela di parte, con l’arresto o con la multa.
 
 #### Ascolto e registrazione di conversazioni estranee
 
-##### Art. 179<sup>bis 126</sup>
+##### Art. 179<sup>bis 127</sup>
 
-Chiunque ascolta, con un apparecchio d’intercettazione, o registra, su un supporto del suono, una conversazione, estranea non pubblica senza l’assenso di tutti gl’interlocutori, chiunque sfrutta o comunica a un terzo un fatto, del quale egli sa o deve presumere d’essere venuto a conoscenza mediante un reato secondo il capoverso 1, chiunque conserva o rende accessibile a un terzo una registrazione, che sa o deve presumere eseguita mediante un reato secondo il capoverso 1, è punito, a querela di parte, con la detenzione o con la multa.
+Chiunque ascolta, con un apparecchio d’intercettazione, o registra, su un supporto del suono, una conversazione, estranea non pubblica senza l’assenso di tutti gl’interlocutori, chiunque sfrutta o comunica a un terzo un fatto, del quale egli sa o deve presumere d’essere venuto a conoscenza mediante un reato secondo il capoverso 1, chiunque conserva o rende accessibile a un terzo una registrazione, che sa o deve presumere eseguita mediante un reato secondo il capoverso 1,
+
+è punito, a querela di parte, con la detenzione o con la multa.
 
 #### Registrazione clandestina di conversazioni
 
-##### Art. 179<sup>ter 127</sup>
+##### Art. 179<sup>ter 128</sup>
 
-Chiunque, senza l’assenso degli altri interlocutori, registra su un supporto del suono una conversazione non pubblica cui partecipi, chiunque conserva, sfrutta o rende accessibile a un terzo una registrazione che sa o deve presumere eseguita mediante un reato secondo il capoverso 1, è punito, a querela di parte, con la detenzione sino ad un anno o con la multa.
+Chiunque, senza l’assenso degli altri interlocutori, registra su un supporto del suono una conversazione non pubblica cui partecipi, chiunque conserva, sfrutta o rende accessibile a un terzo una registrazione che sa o deve presumere eseguita mediante un reato secondo il capoverso 1,
+
+è punito, a querela di parte, con la detenzione sino ad un anno o con la multa.
 
 #### Violazione della sfera segreta o privata mediante apparecchi di presa d’immagini
 
-##### Art. 179<sup>quater 128</sup>
+##### Art. 179<sup>quater 129</sup>
 
-Chiunque, con un apparecchio da presa, osserva o fissa su un supporto d’immagini un fatto rientrante nella sfera segreta oppure un fatto, non osservabile senz’altro da ognuno, rientrante nella sfera privata d’una persona, senza l’assenso di quest’ultima, chiunque sfrutta o comunica a un terzo un fatto, del quale egli sa o deve presumere d’essere venuto a conoscenza mediante un reato secondo il capoverso 1, chiunque conserva o rende accessibile a un terzo una presa d’immagini, che sa o deve presumere eseguita mediante un reato secondo il capoverso 1, è punito, a querela di parte, con la detenzione o con la multa.[^art_179-1]
+Chiunque, con un apparecchio da presa, osserva o fissa su un supporto d’immagini un fatto rientrante nella sfera segreta oppure un fatto, non osservabile senz’altro da ognuno, rientrante nella sfera privata d’una persona, senza l’assenso di quest’ultima, chiunque sfrutta o comunica a un terzo un fatto, del quale egli sa o deve presumere d’essere venuto a conoscenza mediante un reato secondo il capoverso 1, chiunque conserva o rende accessibile a un terzo una presa d’immagini, che sa o deve presumere eseguita mediante un reato secondo il capoverso 1,
+
+è punito, a querela di parte, con la detenzione o con la multa.[^art_179-1]
 
 [^art_179-1]: Introdotto dal n. I della LF del 20 dic. 1968, in vigore dal 1° mag. 1969 (RU 1969 327 330; FF 1968 I 427).
 
@@ -1876,9 +1974,11 @@ Non è punibile secondo gli articoli 179<sup>bis</sup> capoverso 1 e 179<sup>ter
 
 #### Messa in circolazione e propaganda di apparecchi di ascolto, di registrazione del suono e delle immagini
 
-##### Art. 179<sup>sexies 131</sup>
+##### Art. 179<sup>sexies 132</sup>
 
-<sup>1.</sup> Chiunque fabbrica, importa, esporta, acquista, immagazzina, possiede, trasporta, consegna a un terzo, vende, noleggia, presta o, in qualsiasi altro modo, mette in circolazione apparecchi tecnici destinati specificatamente all’ascolto illecito o alla presa illecita di suoni od immagini, fornisce indicazioni per fabbricarli, oppure fa propaganda a loro favore, è punito con la detenzione o con la multa.
+<sup>1.</sup> Chiunque fabbrica, importa, esporta, acquista, immagazzina, possiede, trasporta, consegna a un terzo, vende, noleggia, presta o, in qualsiasi altro modo, mette in circolazione apparecchi tecnici destinati specificatamente all’ascolto illecito o alla presa illecita di suoni od immagini, fornisce indicazioni per fabbricarli, oppure fa propaganda a loro favore,
+
+è punito con la detenzione o con la multa.
 
 <sup>2.</sup> Il terzo, nel cui interesse l’agente ha operato, è passibile della stessa pena, qualora conoscesse l’infrazione e non abbia fatto tutto il possibile per impedirla. Se il terzo è una persona giuridica, una società in nome collettivo o in accomandita o una ditta individuale, il capoverso 1 è applicabile a coloro che hanno agito o avrebbero dovuto agire per essa.
 
@@ -1930,7 +2030,9 @@ Chiunque, usando violenza o minaccia di grave danno contro una persona, o intral
 
 #### Art. 183[^art_183-1]
 
-<sup>1.</sup> Chiunque indebitamente arresta o tiene sequestrata una persona o la priva in altro modo della libertà personale, chiunque rapisce una persona con violenza, inganno o minaccia, è punito con la reclusione sino a cinque anni o con la detenzione.
+<sup>1.</sup> Chiunque indebitamente arresta o tiene sequestrata una persona o la priva in altro modo della libertà personale, chiunque rapisce una persona con violenza, inganno o minaccia,
+
+è punito con la reclusione sino a cinque anni o con la detenzione.
 
 <sup>2.</sup> Parimenti è punito chiunque rapisce una persona incapace di discernimento, inetta a resistere o minore di sedici anni.
 
@@ -1948,7 +2050,9 @@ Il sequestro di persona ed il rapimento sono puniti con la reclusione se il colp
 
 #### Art. 185[^art_185-1]
 
-<sup>1.</sup> Chiunque sequestra o rapisce una persona o comunque se ne impadronisce per costringere un terzo a fare, omettere o tollerare un atto, chiunque per costringere un terzo, sfrutta una tal situazione creata da altri, è punito con la reclusione.
+<sup>1.</sup> Chiunque sequestra o rapisce una persona o comunque se ne impadronisce per costringere un terzo a fare, omettere o tollerare un atto, chiunque per costringere un terzo, sfrutta una tal situazione creata da altri,
+
+è punito con la reclusione.
 
 <sup>2.</sup> La pena è della reclusione non inferiore a tre anni se il colpevole ha minacciato di uccidere la vittima, di cagionarle una lesione personale grave o di trattarla con crudeltà.
 
@@ -1966,15 +2070,17 @@ Il sequestro di persona ed il rapimento sono puniti con la reclusione se il colp
 
 Chiunque, indebitamente e contro la volontà dell’avente diritto, s’introduce in una casa, in un’abitazione, in un locale chiuso di una casa, od in uno spiazzo, corte o giardino cintati e attigui ad una casa, od in un cantiere, oppure vi si trattiene contro l’ingiunzione d’uscirne fatta da chi ne ha diritto, è punito, a querela di parte, con la detenzione o con la multa.
 
-## Titolo quinto:[^titolo_quinto_139_dei_reati_contro_l_int-1] Dei reati contro l’integrità sessuale
+## Titolo quinto:[^titolo_quinto_140_dei_reati_contro_l_int-1] Dei reati contro l’integrità sessuale
 
-[^titolo_quinto_139_dei_reati_contro_l_int-1]: Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992 (RU 1992 1670 1677; FF 1985 II 901).
+[^titolo_quinto_140_dei_reati_contro_l_int-1]: Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992 (RU 1992 1670 1677; FF 1985 II 901).
 
 ### 1. Esposizione a pericolo dello sviluppo di minorenni. Atti sessuali con fanciulli
 
 #### Art. 187
 
-<sup>1.</sup> Chiunque compie un atto sessuale con una persona minore di sedici anni, induce una tale persona ad un atto sessuale, coinvolge una tale persona in un atto sessuale, è punito con la reclusione sino a cinque anni o con la detenzione.
+<sup>1.</sup> Chiunque compie un atto sessuale con una persona minore di sedici anni, induce una tale persona ad un atto sessuale, coinvolge una tale persona in un atto sessuale,
+
+è punito con la reclusione sino a cinque anni o con la detenzione.
 
 <sup>2.</sup> L’atto non è punibile se la differenza d’età tra le persone coinvolte non eccede i tre anni.
 
@@ -1982,7 +2088,9 @@ Chiunque, indebitamente e contro la volontà dell’avente diritto, s’introduc
 
 <sup>4.</sup> La pena è della detenzione se il colpevole ha agito ritenendo erroneamente che la vittima avesse almeno sedici anni, benché usando la dovuta cautela gli fosse possibile evitare l’errore.
 
-<sup>5.</sup> ...[^art_187-1] 6. L'azione penale si prescrive in dieci anni anche se il termine di prescrizione dell'atto secondo il numero 5 nella versione del 21 giugno 1991[^art_187-2] non è ancora scaduto il 1° settembre 1997.[^art_187-3]
+<sup>5.</sup> ...[^art_187-1]
+
+6\. L'azione penale si prescrive in dieci anni anche se il termine di prescrizione dell'atto secondo il numero 5 nella versione del 21 giugno 1991[^art_187-2] non è ancora scaduto il 1° settembre 1997.[^art_187-3]
 
 [^art_187-1]: Abrogato dal n. I della LF del 21 mar. 1997 (RU 1997 1626; FF 1996 IV 1135 1139).
 [^art_187-2]: RU 1992 1670
@@ -1992,7 +2100,9 @@ Chiunque, indebitamente e contro la volontà dell’avente diritto, s’introduc
 
 ##### Art. 188
 
-<sup>1.</sup> Chiunque, profittando di rapporti di educazione, di fiducia, di lavoro o comunque di dipendenza, compie un atto sessuale con un minorenne di età superiore ai sedici anni, chiunque induce una tale persona ad un atto sessuale, profittando della dipendenza in cui essa si trova, è punito con la detenzione.
+<sup>1.</sup> Chiunque, profittando di rapporti di educazione, di fiducia, di lavoro o comunque di dipendenza, compie un atto sessuale con un minorenne di età superiore ai sedici anni, chiunque induce una tale persona ad un atto sessuale, profittando della dipendenza in cui essa si trova,
+
+è punito con la detenzione.
 
 <sup>2.</sup> Se la vittima ha contratto successivamente matrimonio con il colpevole, l’autorità competente può prescindere dal procedimento penale, dal rinvio a giudizio o dalla punizione.
 
@@ -2052,7 +2162,9 @@ Chiunque, conoscendone e sfruttandone lo stato, si congiunge carnalmente o compi
 
 #### Art. 195
 
-Chiunque sospinge alla prostituzione un minorenne, chiunque, profittando di un rapporto di dipendenza o per trarne un vantaggio patrimoniale, sospinge altri alla prostituzione, chiunque lede la libertà d’azione di una persona dedita alla prostituzione sorvegliandola in questa sua attività o imponendole il luogo, il tempo, l’estensione od altre circostanze inerenti all’esercizio della prostituzione, chiunque mantiene una persona nella prostituzione, è punito con la reclusione sino a dieci anni o con la detenzione.
+Chiunque sospinge alla prostituzione un minorenne, chiunque, profittando di un rapporto di dipendenza o per trarne un vantaggio patrimoniale, sospinge altri alla prostituzione, chiunque lede la libertà d’azione di una persona dedita alla prostituzione sorvegliandola in questa sua attività o imponendole il luogo, il tempo, l’estensione od altre circostanze inerenti all’esercizio della prostituzione, chiunque mantiene una persona nella prostituzione,
+
+è punito con la reclusione sino a dieci anni o con la detenzione.
 
 #### Tratta di esseri umani
 
@@ -2078,11 +2190,15 @@ Chiunque sospinge alla prostituzione un minorenne, chiunque, profittando di un r
 
 <sup>5.</sup> Gli oggetti o rappresentazioni a tenore dei numeri 1–3 non sono considerati pornografici se hanno un valore culturale o scientifico degno di protezione.
 
-### 5. Contravvenzioni contro l’integrità sessuale. Molestie sessuali
+### 5. Contravvenzioni contro l’integrità
 
-#### Art. 198
+#### sessuale. Molestie sessuali
 
-Chiunque causa scandalo compiendo un atto sessuale in presenza di una persona che non se lo aspettava, chiunque, mediante vie di fatto o, impudentemente, mediante parole, molesta sessualmente una persona, è punito, a querela di parte, con l’arresto o con la multa.
+##### Art. 198
+
+Chiunque causa scandalo compiendo un atto sessuale in presenza di una persona che non se lo aspettava, chiunque, mediante vie di fatto o, impudentemente, mediante parole, molesta sessualmente una persona,
+
+è punito, a querela di parte, con l’arresto o con la multa.
 
 #### Esercizio illecito della prostituzione
 
@@ -2122,7 +2238,9 @@ Se un reato previsto nel presente titolo è stato commesso insieme da più perso
 
 #### Art. 215[^art_215-1]
 
-Chiunque contrae matrimonio essendo già coniugato, chiunque contrae matrimonio con una persona coniugata, è punito con la detenzione.
+Chiunque contrae matrimonio essendo già coniugato, chiunque contrae matrimonio con una persona coniugata,
+
+è punito con la detenzione.
 
 [^art_215-1]: Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901).
 
@@ -2244,7 +2362,9 @@ Chiunque sottrae o si rifiuta di restituire un minorenne alla persona che eserci
 
 #### Art. 230
 
-<sup>1.</sup> Chiunque intenzionalmente guasta, distrugge, rimuove, rende altrimenti inservibili o mette fuori uso apparecchi destinati a prevenire gli infortuni in una fabbrica o in un’altra azienda, ovvero gl’infortuni che possono esser cagionati da macchine, chiunque, contrariamente alle norme applicabili, omette di collocare tali apparecchi, e mette con ciò scientemente in pericolo la vita o l’integrità delle persone, è punito con la detenzione e con la multa.
+<sup>1.</sup> Chiunque intenzionalmente guasta, distrugge, rimuove, rende altrimenti inservibili o mette fuori uso apparecchi destinati a prevenire gli infortuni in una fabbrica o in un’altra azienda, ovvero gl’infortuni che possono esser cagionati da macchine, chiunque, contrariamente alle norme applicabili, omette di collocare tali apparecchi, e mette con ciò scientemente in pericolo la vita o l’integrità delle persone,
+
+è punito con la detenzione e con la multa.
 
 <sup>2.</sup> La pena è della detenzione e della multa se il colpevole ha agito per negligenza.
 
@@ -2324,7 +2444,9 @@ Chiunque sottrae o si rifiuta di restituire un minorenne alla persona che eserci
 
 #### Art. 239
 
-<sup>1.</sup> Chiunque intenzionalmente impedisce, perturba o mette in pericolo l’esercizio di un’impresa pubblica di comunicazione, in modo particolare l’esercizio delle strade ferrate, delle poste, dei telegrafi o dei telefoni, chiunque intenzionalmente impedisce, perturba o mette in pericolo l’esercizio di uno stabilimento o di un impianto che fornisce al pubblico acqua, luce, forza o calore, è punito con la detenzione.
+<sup>1.</sup> Chiunque intenzionalmente impedisce, perturba o mette in pericolo l’esercizio di un’impresa pubblica di comunicazione, in modo particolare l’esercizio delle strade ferrate, delle poste, dei telegrafi o dei telefoni, chiunque intenzionalmente impedisce, perturba o mette in pericolo l’esercizio di uno stabilimento o di un impianto che fornisce al pubblico acqua, luce, forza o calore,
+
+è punito con la detenzione.
 
 <sup>2.</sup> La pena è della detenzione o della multa se il colpevole ha agito per negligenza.
 
@@ -2356,27 +2478,43 @@ Chiunque sottrae o si rifiuta di restituire un minorenne alla persona che eserci
 
 <sup>2</sup> Se il colpevole o il suo mandante o il suo rappresentante ha ricevuto le monete o i biglietti di banca come genuini o inalterati, la pena è della detenzione o della multa.
 
-### Diminuzione di valore delle monete
+### Imitazione di biglietti di banca, monete o valori di bollo ufficiali senza fine di falsificazione
 
-#### Art. 243
+#### Art. 243[^art_243-1]
 
-<sup>1.</sup> Chiunque scema il valore delle monete, tosandole, limandole, sottoponendole a processi chimici o in altro modo, al fine di metterle in circolazione come intatte, è punito con la detenzione o con la multa. Se il colpevole scema per mestiere il valore delle monete, la pena è della reclusione sino a tre anni o della detenzione non inferiore ad un mese.
+<sup>1</sup> Chiunque, senza fine di falsificazione, riproduce o imita biglietti di banca in modo che possa esistere il pericolo di confusione da parte di persone o apparecchi con i biglietti di banca autentici, in particolare quando l’intero biglietto di banca, una sua faccia o la maggior parte di una faccia è riprodotta o imitata su un materiale e in un formato identici o simili a quelli dell’originale,
 
-<sup>2.</sup> Chiunque mette in circolazione come intatte monete scemate di valore, è punito con la detenzione o con la multa. Se il colpevole, il suo mandante o il suo rappresentante ha ricevuto le monete come intatte, la pena è della multa.
+chiunque, senza fine di falsificazione, fabbrica oggetti simili per conio, peso o dimensioni alle monete in corso, o che presentano valori nominali o singole particolarità di una coniatura ufficiale, in modo che possa esistere il pericolo di confusione da parte di persone o apparecchi con le monete in corso,
+
+chiunque, senza fine di falsificazione, riproduce o imita valori di bollo ufficiali in modo che possa esistere il pericolo di confusione con i valori di bollo ufficiali,
+
+chiunque importa, mette in vendita o in circolazione siffatti oggetti,
+
+è punito con la detenzione o la multa.
+
+<sup>2</sup> La pena è dell’arresto o della multa se il colpevole ha agito per negligenza.
+
+[^art_243-1]: Nuovo testo giusta il n. 3 dell'appendice della LF del 22 dic. 1999 sull'unità monetaria e i mezzi di pagamento, in vigore dal 1° mag. 2000 (RS 941.10).
 
 ### Importazione, acquisto e deposito di monete false
 
 #### Art. 244
 
-<sup>1</sup> Chiunque importa, acquista o tiene in deposito monete, carta moneta o biglietti di banca contraffatti od alterati o monete scemate di valore, al fine di metterli in circolazione come genuini, inalterati od intatti, è punito con la detenzione.
+<sup>1</sup> Chiunque importa, acquista o tiene in deposito monete, cartamoneta o biglietti di banca contraffatti o alterati, al fine di metterli in circolazione come genuini o inalterati è punito con la detenzione.[^art_244-1]
 
 <sup>2</sup> Chiunque ne importa, acquista o tiene in deposito in grande quantità, è punito con la reclusione sino a cinque anni.
+
+[^art_244-1]: Nuovo testo giusta il n. 3 dell'appendice della LF del 22 dic. 1999 sull'unità monetaria e i mezzi di pagamento, in vigore dal 1° mag. 2000 (RS 941.10).
 
 ### Falsificazione di valori di bollo ufficiali
 
 #### Art. 245
 
-<sup>1.</sup> Chiunque, al fine di metterli in circolazione come genuini od inalterati, contraffà od altera valori di bollo ufficiali, in ispecie francobolli o marche da bollo o da tassa, chiunque a valori di bollo ufficiali annullati dà l’apparenza di bolli ancora validi per usarli come tali, è punito con la detenzione. Il colpevole è punibile anche quando ha commesso il reato all’estero, se è arrestato nella Svizzera e non è estradato all’estero e se l’atto è punito nello Stato in cui fu compiuto.
+<sup>1.</sup> Chiunque, al fine di metterli in circolazione come genuini od inalterati, contraffà od altera valori di bollo ufficiali, in ispecie francobolli o marche da bollo o da tassa, chiunque a valori di bollo ufficiali annullati dà l’apparenza di bolli ancora validi per usarli come tali,
+
+è punito con la detenzione.
+
+Il colpevole è punibile anche quando ha commesso il reato all’estero, se è arrestato nella Svizzera e non è estradato all’estero e se l’atto è punito nello Stato in cui fu compiuto.
 
 <sup>2.</sup> Chiunque usa come genuini, inalterati o validi valori di bollo ufficiali contraffatti, alterati od annullati, è punito con la detenzione o con la multa.
 
@@ -2384,25 +2522,35 @@ Chiunque sottrae o si rifiuta di restituire un minorenne alla persona che eserci
 
 #### Art. 246
 
-Chiunque, al fine di usarne come genuine od inalterate, contraffà od altera marche ufficiali apposte dall’autorità ad un oggetto per constatare il risultato di un esame o la concessione di un permesso, quali per esempio i bolli di controllo dei lavori d’oro e d’argento, i bolli degli ispettori delle carni, le marche dell’Amministrazione delle dogane, chiunque usa come genuini od inalterati segni di detto genere contraffatti od alterati, è punito con la detenzione o con la multa.
+Chiunque, al fine di usarne come genuine od inalterate, contraffà od altera marche ufficiali apposte dall’autorità ad un oggetto per constatare il risultato di un esame o la concessione di un permesso, quali per esempio i bolli di controllo dei lavori d’oro e d’argento, i bolli degli ispettori delle carni, le marche dell’Amministrazione delle dogane, chiunque usa come genuini od inalterati segni di detto genere contraffatti od alterati,
+
+è punito con la detenzione o con la multa.
 
 ### Strumenti per la falsificazione e uso illegittimo di strumenti
 
 #### Art. 247
 
-Chiunque, al fine di farne uso indebito, fabbrica o si procura strumenti per la contraffazione o l’alterazione di monete, carta moneta, biglietti di banca o valori di bollo ufficiali, chiunque fa uso indebito di strumenti coi quali si fabbricano monete, carta moneta, biglietti di banca o valori di bollo ufficiali, è punito con la detenzione.
+Chiunque, al fine di farne uso indebito, fabbrica o si procura strumenti per la contraffazione o l’alterazione di monete, carta moneta, biglietti di banca o valori di bollo ufficiali, chiunque fa uso indebito di strumenti coi quali si fabbricano monete, carta moneta, biglietti di banca o valori di bollo ufficiali,
+
+è punito con la detenzione.
 
 ### Falsificazione dei pesi e delle misure
 
 #### Art. 248
 
-Chiunque, a scopo di frode nel commercio e nelle relazioni d’affari, appone una falsa bollatura a misure, pesi, bilance od altri strumenti di misura od altera la bollatura esistente, altera misure, pesi, bilance od altri strumenti di misura bollati, usa misure, pesi, bilance od altri strumenti di misura falsi od alterati, è punito con la reclusione sino a cinque anni o con la detenzione.
+Chiunque, a scopo di frode nel commercio e nelle relazioni d’affari, appone una falsa bollatura a misure, pesi, bilance od altri strumenti di misura od altera la bollatura esistente, altera misure, pesi, bilance od altri strumenti di misura bollati, usa misure, pesi, bilance od altri strumenti di misura falsi od alterati,
+
+è punito con la reclusione sino a cinque anni o con la detenzione.
 
 ### Confisca
 
-#### Art. 249
+#### Art. 249[^art_249-1]
 
-Le monete contraffatte, alterate o scemate di valore, la cartamoneta contraffatta od alterata, i biglietti di banca, i valori di bollo e le marche ufficiali, i pesi, le misure, le bilance e gli altri strumenti di misura contraffatti od alterati, come pure gli strumenti per la falsificazione, sono confiscati e resi inservibili o distrutti.
+<sup>1</sup> Le monete o la cartamoneta contraffatte o alterate, i biglietti di banca, i valori di bollo e le marche ufficiali, le misure, i pesi, le bilance o gli altri strumenti di misura contraffatti o alterati, come pure gli strumenti per la falsificazione,  sono confiscati e resi inservibili o distrutti.
+
+<sup>2</sup> Sono inoltre confiscati e resi inservibili o distrutti i biglietti di banca, le monete o i valori di bollo ufficiali riprodotti che, imitati o fabbricati senza fine di falsificazione, comportano un pericolo di confusione.
+
+[^art_249-1]: Nuovo testo giusta il n. 3 dell’appendice della LF del 22 dic. 1999 sull'unità monetaria e i mezzi di pagamento, in vigore dal 1° mag. 2000 (RS 941.10).
 
 ### Monete e bolli di valore esteri
 
@@ -2416,7 +2564,9 @@ Le disposizioni del presente titolo si applicano anche a monete, cartamonete, bi
 
 #### Art. 251[^art_251-1]
 
-<sup>1.</sup> Chiunque, al fine di nuocere al patrimonio o ad altri diritti di una persona o di procacciare a sé o ad altri un indebito profitto, forma un documento falso od altera un documento vero, oppure abusa dell’altrui firma autentica o dell’altrui segno a mano autentico per formare un documento suppositizio, oppure attesta o fa attestare in un documento, contrariamente alla verità, un fatto di importanza giuridica, o fa uso, a scopo d’inganno, di un tale documento, è punito con la reclusione sino a cinque anni o con la detenzione.
+<sup>1.</sup> Chiunque, al fine di nuocere al patrimonio o ad altri diritti di una persona o di procacciare a sé o ad altri un indebito profitto, forma un documento falso od altera un documento vero, oppure abusa dell’altrui firma autentica o dell’altrui segno a mano autentico per formare un documento suppositizio, oppure attesta o fa attestare in un documento, contrariamente alla verità, un fatto di importanza giuridica, o fa uso, a scopo d’inganno, di un tale documento,
+
+è punito con la reclusione sino a cinque anni o con la detenzione.
 
 <sup>2.</sup> Nei casi di esigua gravità, può essere pronunciata la detenzione o la multa.
 
@@ -2426,7 +2576,9 @@ Le disposizioni del presente titolo si applicano anche a monete, cartamonete, bi
 
 #### Art. 252[^art_252-1]
 
-Chiunque, al fine di migliorare la situazione propria o altrui, contraffà od altera carte di legittimazione, certificati, attestati, fa uso, a scopo di inganno, di un atto di questa natura contraffatto od alterato da un terzo, abusa, a scopo di inganno, di uno scritto di questa natura, è punito con la detenzione o con la multa.
+Chiunque, al fine di migliorare la situazione propria o altrui, contraffà od altera carte di legittimazione, certificati, attestati, fa uso, a scopo di inganno, di un atto di questa natura contraffatto od alterato da un terzo, abusa, a scopo di inganno, di uno scritto di questa natura,
+
+è punito con la detenzione o con la multa.
 
 [^art_252-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
 
@@ -2434,7 +2586,9 @@ Chiunque, al fine di migliorare la situazione propria o altrui, contraffà od al
 
 #### Art. 253
 
-Chiunque, usando inganno, induce un funzionario o un pubblico ufficiale ad attestare in un documento pubblico, contrariamente alla verità, un fatto d’importanza giuridica, in ispecie ad autenticare una firma falsa od una copia non conforme all’originale, chiunque fa uso di un documento ottenuto in tal modo per ingannare altri sul fatto in esso attestato, è punito con la reclusione sino a cinque anni o con la detenzione.
+Chiunque, usando inganno, induce un funzionario o un pubblico ufficiale ad attestare in un documento pubblico, contrariamente alla verità, un fatto d’importanza giuridica, in ispecie ad autenticare una firma falsa od una copia non conforme all’originale, chiunque fa uso di un documento ottenuto in tal modo per ingannare altri sul fatto in esso attestato,
+
+è punito con la reclusione sino a cinque anni o con la detenzione.
 
 ### Soppressioni di documento
 
@@ -2507,7 +2661,9 @@ Chiunque diffonde lo spavento nella popolazione con la minaccia o con il falso a
 
 #### Art. 260<sup>ter</sup>[^art_260-3]
 
-<sup>1.</sup> Chiunque partecipa a un'organizzazione che tiene segreti la struttura e i suoi componenti e che ha lo scopo di commettere atti di violenza criminali o di arricchirsi con mezzi criminali, chiunque sostiene una tale organizzazione nella sua attività criminale, è punito con la reclusione sino a cinque anni o con la detenzione.
+<sup>1.</sup> Chiunque partecipa a un'organizzazione che tiene segreti la struttura e i suoi componenti e che ha lo scopo di commettere atti di violenza criminali o di arricchirsi con mezzi criminali, chiunque sostiene una tale organizzazione nella sua attività criminale,
+
+è punito con la reclusione sino a cinque anni o con la detenzione.
 
 <sup>2.</sup> Il giudice può attenuare la pena (art. 66) se l'agente si sforza d'impedire la prosecuzione dell'attività criminale dell'organizzazione.
 
@@ -2517,7 +2673,7 @@ Chiunque diffonde lo spavento nella popolazione con la minaccia o con il falso a
 
 ### Messa in pericolo della sicurezza pubblica con armi
 
-#### Art. 260<sup>quater159</sup>
+#### Art. 260<sup>quater163</sup>
 
 Chiunque vende, loca, dona, lascia a disposizione di terzi o procura per mediazione armi da fuoco, armi vietate dalla legge, parti essenziali di armi, accessori di armi, munizioni o elementi di munizioni, sapendo o dovendo sapere che essi serviranno alla commissione di un delitto o di un crimine, è punito con la detenzione fino a cinque anni o con la multa, in quanto non ricorrano le condizioni costitutive di un reato più grave.
 
@@ -2525,19 +2681,25 @@ Chiunque vende, loca, dona, lascia a disposizione di terzi o procura per mediazi
 
 #### Art. 261
 
-Chiunque pubblicamente ed in modo abietto offende o schernisce le convinzioni altrui in materia di credenza, particolarmente di credenza in Dio, ovvero profana oggetti di venerazione religiosa, chiunque con malanimo impedisce, perturba o schernisce pubblicamente un atto di culto garantito dalla Costituzione, chiunque profana con malanimo un luogo od un oggetto destinati ad un culto o ad un atto di culto garantiti dalla Costituzione, è punito con la detenzione sino a sei mesi o con la multa.
+Chiunque pubblicamente ed in modo abietto offende o schernisce le convinzioni altrui in materia di credenza, particolarmente di credenza in Dio, ovvero profana oggetti di venerazione religiosa, chiunque con malanimo impedisce, perturba o schernisce pubblicamente un atto di culto garantito dalla Costituzione, chiunque profana con malanimo un luogo od un oggetto destinati ad un culto o ad un atto di culto garantiti dalla Costituzione,
+
+è punito con la detenzione sino a sei mesi o con la multa.
 
 ### Discriminazione razziale
 
-#### Art. 261<sup>bis 160</sup>
+#### Art. 261<sup>bis 164</sup>
 
-Chiunque incita pubblicamente all'odio o alla discriminazione contro una persona o un gruppo di persone per la loro razza, etnia o religione; chiunque propaga pubblicamente un'ideologia intesa a discreditare o calunniare sistematicamente i membri di una razza, etnia o religione; chiunque, nel medesimo intento, organizza o incoraggia azioni di propaganda o vi partecipa; chiunque, mediante parole, scritti, immagini, gesti, vie di fatto o in modo comunque lesivo della dignità umana, discredita o discrimina una persona o un gruppo di persone per la loro razza, etnia o religione, o che, per le medesime ragioni, disconosce, minimizza grossolanamente o cerca di giustificare il genocidio o altri crimini contro l'umanità; chiunque rifiuta ad una persona o a un gruppo di persone, per la loro razza, etnia o religione, un servizio da lui offerto e destinato al pubblico, è punito con la detenzione o con la multa.
+Chiunque incita pubblicamente all’odio o alla discriminazione contro una persona o un gruppo di persone per la loro razza, etnia o religione; chiunque propaga pubblicamente un’ideologia intesa a discreditare o calunniare sistematicamente i membri di una razza, etnia o religione; chiunque, nel medesimo intento, organizza o incoraggia azioni di propaganda o vi partecipa; chiunque, mediante parole, scritti, immagini, gesti, vie di fatto o in modo comunque lesivo della dignità umana, discredita o discrimina una persona o un gruppo di persone per la loro razza, etnia o religione, o che, per le medesime ragioni, disconosce, minimizza grossolanamente o cerca di giustificare il genocidio o altri crimini contro l'umanità; chiunque rifiuta ad una persona o a un gruppo di persone, per la loro razza, etnia o religione, un servizio da lui offerto e destinato al pubblico,
+
+è punito con la detenzione o con la multa.
 
 ### Turbamento della pace dei defunti
 
 #### Art. 262
 
-<sup>1.</sup> Chiunque profana grossolanamente la tomba di un defunto, chiunque con malanimo turba o profana un funerale od un servizio funebre, chiunque profana o pubblicamente insulta un cadavere umano, è punito con la detenzione o con la multa.
+<sup>1.</sup> Chiunque profana grossolanamente la tomba di un defunto, chiunque con malanimo turba o profana un funerale od un servizio funebre, chiunque profana o pubblicamente insulta un cadavere umano,
+
+è punito con la detenzione o con la multa.
 
 <sup>2.</sup> Chiunque, contro la volontà dell’avente diritto, sottrae un cadavere umano o parti di esso, ovvero le ceneri di un defunto, è punito con la detenzione o con la multa.
 
@@ -2559,7 +2721,9 @@ Chiunque incita pubblicamente all'odio o alla discriminazione contro una persona
 
 #### Art. 265
 
-Chiunque commette un atto diretto a mutare con la violenza la Costituzione della Confederazione[^art_265-1] o d’un Cantone[^art_265-2], ad abbattere con la violenza le autorità politiche costituzionali od a ridurle nell’impossibilità di esercitare i loro poteri, a distaccare con la violenza una parte del territorio svizzero dalla Confederazione o una parte di territorio da un Cantone, è punito con la reclusione o con la detenzione da uno a cinque anni.
+Chiunque commette un atto diretto a mutare con la violenza la Costituzione della Confederazione[^art_265-1] o d’un Cantone[^art_265-2], ad abbattere con la violenza le autorità politiche costituzionali od a ridurle nell’impossibilità di esercitare i loro poteri, a distaccare con la violenza una parte del territorio svizzero dalla Confederazione o una parte di territorio da un Cantone,
+
+è punito con la reclusione o con la detenzione da uno a cinque anni.
 
 [^art_265-1]: RS 101
 [^art_265-2]: RS 131.211/.235
@@ -2568,7 +2732,13 @@ Chiunque commette un atto diretto a mutare con la violenza la Costituzione della
 
 ##### Art. 266
 
-<sup>1.</sup> Chiunque commette un atto diretto a menomare ovvero ad esporre a pericolo l’indipendenza della Confederazione, a provocare l’ingerenza di uno Stato estero negli affari della Confederazione in modo da mettere in pericolo l’indipendenza della Confederazione, è punito con la reclusione o con la detenzione da uno a cinque anni. 2.[^art_266-1] Chiunque tiene intelligenze col governo di uno Stato estero o con agenti di esso allo scopo di provocare una guerra contro la Confederazione, è punito con la reclusione non inferiore a tre anni. Nei casi gravi, può essere pronunciata la reclusione perpetua.
+<sup>1.</sup> Chiunque commette un atto diretto a menomare ovvero ad esporre a pericolo l’indipendenza della Confederazione, a provocare l’ingerenza di uno Stato estero negli affari della Confederazione in modo da mettere in pericolo l’indipendenza della Confederazione,
+
+è punito con la reclusione o con la detenzione da uno a cinque anni.
+
+2.[^art_266-1] Chiunque tiene intelligenze col governo di uno Stato estero o con agenti di esso allo scopo di provocare una guerra contro la Confederazione, è punito con la reclusione non inferiore a tre anni.
+
+Nei casi gravi, può essere pronunciata la reclusione perpetua.
 
 [^art_266-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613).
 
@@ -2586,7 +2756,17 @@ Chiunque commette un atto diretto a mutare con la violenza la Costituzione della
 
 ##### Art. 267
 
-<sup>1.</sup> Chiunque intenzionalmente rivela o rende accessibile a uno Stato estero o ad agenti di esso un segreto che doveva essere conservato nell’interesse della Confederazione,[^art_267-1] chiunque intenzionalmente espone a pericolo gli interessi della Confederazione o di un Cantone falsificando, distruggendo, facendo scomparire o sottraendo documenti o mezzi di prova concernenti rapporti di diritto tra la Confederazione od un Cantone ed uno Stato estero, chiunque, come rappresentante della Confederazione, intenzionalmente intavola con un Governo estero negoziati a danno della Confederazione, è punito con la reclusione o con la detenzione da uno a cinque anni. 2.nChiunque intenzionalmente rivela o rende accessibile al pubblico un segreto che doveva essere conservato nell’interesse della Confederazione, è punito con la reclusione fino a cinque anni o con la detenzione.[^art_267-2] 3. La pena è della detenzione o della multa se il colpevole ha agito per negligenza.[^art_267-3]
+<sup>1.</sup> Chiunque intenzionalmente rivela o rende accessibile a uno Stato estero o ad agenti di esso un segreto che doveva essere conservato nell’interesse della Confederazione,[^art_267-1]
+
+chiunque intenzionalmente espone a pericolo gli interessi della Confederazione o di un Cantone falsificando, distruggendo, facendo scomparire o sottraendo documenti o mezzi di prova concernenti rapporti di diritto tra la Confederazione od un Cantone ed uno Stato estero,
+
+chiunque, come rappresentante della Confederazione, intenzionalmente intavola con un Governo estero negoziati a danno della Confederazione,
+
+è punito con la reclusione o con la detenzione da uno a cinque anni.
+
+2.nChiunque intenzionalmente rivela o rende accessibile al pubblico un segreto che doveva essere conservato nell’interesse della Confederazione, è punito con la reclusione fino a cinque anni o con la detenzione.[^art_267-2]
+
+3\. La pena è della detenzione o della multa se il colpevole ha agito per negligenza.[^art_267-3]
 
 [^art_267-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852 856; FF 1996 IV 449).
 [^art_267-2]: Introdotto dal n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852 856; FF 1996 IV 449).
@@ -2616,7 +2796,13 @@ Chiunque per malevolenza rimuove, danneggia o con atti oltraggia un emblema di s
 
 ##### Art. 271[^art_271-1]
 
-<sup>1.</sup> Chiunque, senza esservi autorizzato, compie sul territorio svizzero per conto di uno Stato estero atti che spettano a poteri pubblici; chiunque compie siffatti atti per conto di un partito estero o di un’altra organizzazione dell’estero; chiunque favorisce tali atti, è punito con la detenzione e, nei casi gravi, con la reclusione.
+<sup>1.</sup> Chiunque, senza esservi autorizzato, compie sul territorio svizzero per conto di uno Stato estero atti che spettano a poteri pubblici;
+
+chiunque compie siffatti atti per conto di un partito estero o di un’altra organizzazione dell’estero;
+
+chiunque favorisce tali atti,
+
+è punito con la detenzione e, nei casi gravi, con la reclusione.
 
 <sup>2.</sup> Chiunque, usando violenza, astuzia o minaccia, trae all’estero una persona per consegnarla ad un’autorità, ad un partito o ad una organizzazione analoga dell’estero o per metterne in pericolo la vita o la integrità personale, è punito con la reclusione.
 
@@ -2628,7 +2814,11 @@ Chiunque per malevolenza rimuove, danneggia o con atti oltraggia un emblema di s
 
 #### Art. 272[^art_272-1]
 
-<sup>1.</sup> Chiunque, a profitto di uno Stato estero, o di un partito estero o di un’altra organizzazione dell’estero, e a pregiudizio della Svizzera o dei suoi attinenti, abitanti o delle sue organizzazioni, esercita un servizio di spionaggio politico od organizza un servizio siffatto, chiunque arruola persone per servizi siffatti o li favorisce, è punito con la detenzione.
+<sup>1.</sup> Chiunque, a profitto di uno Stato estero, o di un partito estero o di un’altra organizzazione dell’estero, e a pregiudizio della Svizzera o dei suoi attinenti, abitanti o delle sue organizzazioni, esercita un servizio di spionaggio politico od organizza un servizio siffatto,
+
+chiunque arruola persone per servizi siffatti o li favorisce,
+
+è punito con la detenzione.
 
 <sup>2.</sup> Nei casi gravi, il giudice pronuncia la reclusione. È in modo particolare considerato come caso grave incitare ad azioni ovvero dare false informazioni atte a compromettere la sicurezza interna o esterna della Confederazione.
 
@@ -2638,13 +2828,25 @@ Chiunque per malevolenza rimuove, danneggia o con atti oltraggia un emblema di s
 
 ##### Art. 273
 
-Chiunque cerca di scoprire un segreto di fabbricazione o di affari per renderlo accessibile ad un organismo ufficiale o privato dell’estero, ovvero ad un’impresa od organizzazione privata estera, o ai loro agenti, chiunque rende accessibile un segreto di fabbricazione o di affari ad un organismo ufficiale o privato dell’estero, ovvero ad una impresa od organizzazione privata estera, o ai loro agenti, è punito con la detenzione o, nei casi gravi, con la reclusione. Con la pena privativa della libertà può essere cumulata la multa.
+Chiunque cerca di scoprire un segreto di fabbricazione o di affari per renderlo accessibile ad un organismo ufficiale o privato dell’estero, ovvero ad un’impresa od organizzazione privata estera, o ai loro agenti,
+
+chiunque rende accessibile un segreto di fabbricazione o di affari ad un organismo ufficiale o privato dell’estero, ovvero ad una impresa od organizzazione privata estera, o ai loro agenti,
+
+è punito con la detenzione o, nei casi gravi, con la reclusione.
+
+Con la pena privativa della libertà può essere cumulata la multa.
 
 #### Spionaggio militare
 
 ##### Art. 274[^art_274-1]
 
-<sup>1.</sup> Chiunque raccoglie informazioni militari per conto di uno Stato estero in danno della Svizzera, ovvero organizza un servizio siffatto; chiunque arruola persone per siffatti servizi o li favorisce, è punito con la detenzione o con la multa. Nei casi gravi, può essere pronunciata la reclusione.
+<sup>1.</sup> Chiunque raccoglie informazioni militari per conto di uno Stato estero in danno della Svizzera, ovvero organizza un servizio siffatto;
+
+chiunque arruola persone per siffatti servizi o li favorisce,
+
+è punito con la detenzione o con la multa.
+
+Nei casi gravi, può essere pronunciata la reclusione.
 
 <sup>2.</sup> La corrispondenza ed il materiale sono confiscati.
 
@@ -2672,7 +2874,13 @@ Chiunque svolge una propaganda dell’estero intesa a sovvertire con la violenza
 
 ##### Art. 275<sup>ter</sup>[^art_275-5]
 
-Chiunque costituisce un’associazione che si propone di svolgere o svolge un’attività diretta a compiere atti puniti negli articoli 265, 266, 266<sup>bis</sup>, 271 a 274, 275 e 275<sup>bis</sup>, chiunque aderisce a una tale associazione o partecipa alle sue mene, chiunque promuove la costituzione di una tale associazione o ne segue le istruzioni, è punito con la detenzione.
+Chiunque costituisce un’associazione che si propone di svolgere o svolge un’attività diretta a compiere atti puniti negli articoli 265, 266, 266<sup>bis</sup>, 271 a 274, 275 e 275<sup>bis</sup>,
+
+chiunque aderisce a una tale associazione o partecipa alle sue mene,
+
+chiunque promuove la costituzione di una tale associazione o ne segue le istruzioni,
+
+è punito con la detenzione.
 
 [^art_275-5]: Introdotto dal n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613).
 
@@ -2682,7 +2890,11 @@ Chiunque costituisce un’associazione che si propone di svolgere o svolge un’
 
 ##### Art. 276
 
-<sup>1.</sup> Chiunque pubblicamente provoca alla disobbedienza agli ordini militari, alla violazione dei doveri di servizio, al rifiuto del servizio od alla diserzione, chiunque incita una persona obbligata al servizio militare a commettere un reato siffatto, è punito con la detenzione.
+<sup>1.</sup> Chiunque pubblicamente provoca alla disobbedienza agli ordini militari, alla violazione dei doveri di servizio, al rifiuto del servizio od alla diserzione,
+
+chiunque incita una persona obbligata al servizio militare a commettere un reato siffatto,
+
+è punito con la detenzione.
 
 <sup>2.</sup> La pena è della reclusione o della detenzione se il colpevole ha provocato o incitato alla sedizione o al concerto per la sedizione.
 
@@ -2690,7 +2902,11 @@ Chiunque costituisce un’associazione che si propone di svolgere o svolge un’
 
 ##### Art. 277
 
-<sup>1.</sup> Chiunque intenzionalmente contraffà, altera, fa sparire o distrugge un ordine di marcia o di chiamata alle armi, un ordine di presentazione al reclutamento o un’istruzione diretta a persone obbligate al servizio militare, chiunque fa uso di tali ordini od istruzioni contraffatti o alterati, è punito con la reclusione o con la detenzione.
+<sup>1.</sup> Chiunque intenzionalmente contraffà, altera, fa sparire o distrugge un ordine di marcia o di chiamata alle armi, un ordine di presentazione al reclutamento o un’istruzione diretta a persone obbligate al servizio militare,
+
+chiunque fa uso di tali ordini od istruzioni contraffatti o alterati,
+
+è punito con la reclusione o con la detenzione.
 
 <sup>2.</sup> La pena è della detenzione o della multa se il colpevole ha agito per negligenza.
 
@@ -2708,25 +2924,43 @@ Chiunque impedisce o disturba un militare nell’adempimento del proprio servizi
 
 Chiunque, con violenza o minaccia di grave danno, impedisce o turba un’assemblea, un’elezione od una votazione ordinata dalla costituzione o dalla legge,
 
-chiunque impedisce od ostacola, con violenza o minaccia di grave danno, la raccolta o la consegna di firme per una domanda di referendum o d’iniziativa, è punito con la detenzione o con la multa.
+chiunque impedisce od ostacola, con violenza o minaccia di grave danno, la raccolta o la consegna di firme per una domanda di referendum o d’iniziativa,
+
+è punito con la detenzione o con la multa.
 
 ### Attentati contro il diritto di voto
 
 #### Art. 280
 
-Chiunque, con violenza o minaccia di grave danno, impedisce ad un elettore d’esercitare il diritto di voto o di firmare una domanda di referendum o d’iniziativa, chiunque, con violenza o minaccia di grave danno, costringe un elettore ad esercitare uno di questi diritti o ad esercitarlo in un senso determinato, è punito con la detenzione o con la multa.
+Chiunque, con violenza o minaccia di grave danno, impedisce ad un elettore d’esercitare il diritto di voto o di firmare una domanda di referendum o d’iniziativa,
+
+chiunque, con violenza o minaccia di grave danno, costringe un elettore ad esercitare uno di questi diritti o ad esercitarlo in un senso determinato,
+
+è punito con la detenzione o con la multa.
 
 ### Corruzione elettorale
 
 #### Art. 281
 
-Chiunque offre, promette, dà o procura ad un elettore un dono od altro profitto perché voti in un senso determinato o perché aderisca o non aderisca ad una domanda di referendum o d’iniziativa, chiunque offre, promette, dà o procura ad un elettore un dono od altro profitto perché si astenga da una elezione o votazione, l’elettore che si fa dare o promettere un tale profitto, è punito con la detenzione o con la multa.
+Chiunque offre, promette, dà o procura ad un elettore un dono od altro profitto perché voti in un senso determinato o perché aderisca o non aderisca ad una domanda di referendum o d’iniziativa,
+
+chiunque offre, promette, dà o procura ad un elettore un dono od altro profitto perché si astenga da una elezione o votazione,
+
+l’elettore che si fa dare o promettere un tale profitto,
+
+è punito con la detenzione o con la multa.
 
 ### Frode elettorale
 
 #### Art. 282
 
-<sup>1.</sup> Chiunque contraffà, altera, fa sparire o distrugge un catalogo elettorale, chiunque, senza diritto, partecipa ad una elezione o ad una votazione ovvero firma una domanda di referendum o d’iniziativa, chiunque altera il risultato di una elezione, di una votazione, di una raccolta di firme per l’esercizio del referendum o dell’iniziativa, in modo particolare aggiungendo, cambiando, omettendo o cancellando schede elettorali o firme mediante inesatta numerazione od inveritiera registrazione del risultato nel processo verbale, è punito con la detenzione o con la multa.
+<sup>1.</sup> Chiunque contraffà, altera, fa sparire o distrugge un catalogo elettorale,
+
+chiunque, senza diritto, partecipa ad una elezione o ad una votazione ovvero firma una domanda di referendum o d’iniziativa,
+
+chiunque altera il risultato di una elezione, di una votazione, di una raccolta di firme per l’esercizio del referendum o dell’iniziativa, in modo particolare aggiungendo, cambiando, omettendo o cancellando schede elettorali o firme mediante inesatta numerazione od inveritiera registrazione del risultato nel processo verbale,
+
+è punito con la detenzione o con la multa.
 
 <sup>2.</sup> Se il colpevole ha agito in qualità ufficiale, la pena è della detenzione non inferiore ad un mese. Con questa pena può essere cumulata la multa.
 
@@ -2738,7 +2972,9 @@ Chiunque raccoglie, riempie o modifica sistematicamente schede per un’elezione
 
 [^art_282-1]: Introdotto dall’art. 88 n. 1 della LF del 17 dic. 1976 sui diritti politici, in vigore dal 1° lug. 1978 (RS 161.1).
 
-### Violazione del segreto del voto Privazione dei diritti civici
+### Violazione del segreto del voto
+
+### Privazione dei diritti civici
 
 #### Art. 283
 
@@ -2750,13 +2986,15 @@ Chiunque con manovre illecite procura di conoscere il voto dato da singoli elett
 
 ## Titolo quindicesimo: Dei reati contro la pubblica autorità
 
-### Violenza o minaccia contro
+### Violenza o minaccia contro le autorità e i funzionari
 
 #### Art. 285
 
 1.[^art_285-1] Chiunque con violenza o minaccia impedisce ad una autorità, a un membro di un’autorità o ad un funzionario di compiere un atto che entra nelle loro attribuzioni, oppure li costringe ad un tale atto o mentre lo adempiono commette contro di loro vie di fatto, è punito con la detenzione o con la multa.
 
-<sup>2.</sup> Se il reato è commesso da un assembramento di persone, chiunque vi partecipa è punito con la detenzione. I compartecipi che hanno commesso atti di violenza contro le persone o le cose, sono puniti con la reclusione sino a tre anni o con la detenzione non inferiore ad un mese.
+<sup>2.</sup> Se il reato è commesso da un assembramento di persone, chiunque vi partecipa è punito con la detenzione.
+
+I compartecipi che hanno commesso atti di violenza contro le persone o le cose, sono puniti con la reclusione sino a tre anni o con la detenzione non inferiore ad un mese.
 
 [^art_285-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613).
 
@@ -2774,11 +3012,9 @@ Chiunque impedisce ad una autorità, a un membro di un’autorità o ad un funzi
 
 Chiunque per un fine illecito si arroga l’esercizio di una pubblica funzione od il potere di dare ordini militari, è punito con la detenzione o con la multa.
 
-### Corruzione attiva
+#### Art. 288[^art_288-1]
 
-#### Art. 288
-
-Chiunque offre, promette, dà o procura un dono od altro profitto ad un membro di una autorità, ad un funzionario, ad una persona chiamata a rendere giustizia, ad un arbitro, ad un perito o traduttore o interprete delegato dall’autorità, o ad una persona appartenente all’armata, perché violi i doveri del proprio ufficio o servizio, è punito con la detenzione. Con questa pena può essere cumulata la multa.
+[^art_288-1]: Abrogato dal n. I 1 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in materia di corruzione) (RU 2000 1121; FF 1999 4721).
 
 ### Sottrazione di cose requisite o sequestrate
 
@@ -2828,7 +3064,11 @@ Chiunque esercita una professione, un’industria od un commercio, il cui eserci
 
 #### Art. 295
 
-Chiunque contravviene al divieto di frequentare osterie, pronunciato contro di lui dal giudice, chiunque, come oste, potendo sapere che una persona non può frequentare osterie per divieto dell’autorità competente, le somministra o le fa somministrare bevande alcooliche, è punito con l’arresto o con la multa.
+Chiunque contravviene al divieto di frequentare osterie, pronunciato contro di lui dal giudice,
+
+chiunque, come oste, potendo sapere che una persona non può frequentare osterie per divieto dell’autorità competente, le somministra o le fa somministrare bevande alcooliche,
+
+è punito con l’arresto o con la multa.
 
 ## Titolo sedicesimo: Dei crimini o dei delitti che compromettono le relazioni con gli Stati esteri
 
@@ -2854,11 +3094,13 @@ Chiunque pubblicamente offende un’istituzione internazionale o una sua organiz
 
 Chiunque per malevolenza rimuove, danneggia o con atti oltraggia gli emblemi di sovranità di uno Stato estero esposti pubblicamente dal rappresentante riconosciuto di questo Stato, in modo particolare lo stemma o la bandiera, è punito con la detenzione o con la multa.
 
-### Violazione della sovranità territoriale di uno Stato estero
+### Violazione della sovranità
 
 #### Art. 299
 
-<sup>1.</sup> Chiunque viola la sovranità territoriale di uno Stato estero, in modo particolare compiendo illecitamente atti ufficiali nel territorio di esso, chiunque penetra nel territorio di uno Stato estero contrariamente al diritto delle genti, è punito con la detenzione o con la multa.
+<sup>1.</sup> Chiunque viola la sovranità territoriale di uno Stato estero, in modo particolare compiendo illecitamente atti ufficiali nel territorio di esso, chiunque penetra nel territorio di uno Stato estero contrariamente al diritto delle genti,
+
+è punito con la detenzione o con la multa.
 
 <sup>2.</sup> Chiunque, dal territorio della Svizzera, tenta di perturbare con violenza l’ordine politico di uno Stato estero, è punito con la detenzione.
 
@@ -2866,13 +3108,19 @@ Chiunque per malevolenza rimuove, danneggia o con atti oltraggia gli emblemi di 
 
 #### Art. 300
 
-Chiunque, dal territorio neutrale della Svizzera, intraprende o favorisce atti di ostilità contro un belligerante, chiunque intraprende atti di ostilità contro le truppe straniere ammesse nella Svizzera, è punito con la reclusione o con la detenzione.
+Chiunque, dal territorio neutrale della Svizzera, intraprende o favorisce atti di ostilità contro un belligerante,
+
+chiunque intraprende atti di ostilità contro le truppe straniere ammesse nella Svizzera,
+
+è punito con la reclusione o con la detenzione.
 
 ### Spionaggio in danno di Stati esteri
 
 #### Art. 301
 
-<sup>1.</sup> Chiunque, nel territorio della Svizzera, raccoglie informazioni militari per conto di uno Stato estero in danno di un altro Stato estero, ovvero organizza un servizio siffatto, chiunque arruola persone per servizi siffatti o li favorisce, è punito con la detenzione o con la multa.
+<sup>1.</sup> Chiunque, nel territorio della Svizzera, raccoglie informazioni militari per conto di uno Stato estero in danno di un altro Stato estero, ovvero organizza un servizio siffatto,
+
+chiunque arruola persone per servizi siffatti o li favorisce, è punito con la detenzione o con la multa.
 
 <sup>2.</sup> La corrispondenza ed il materiale sono confiscati.
 
@@ -2894,7 +3142,11 @@ Chiunque, dal territorio neutrale della Svizzera, intraprende o favorisce atti d
 
 #### Art. 303
 
-<sup>1.</sup> Chiunque denuncia all’autorità come colpevole di un crimine o di un delitto una persona che egli sa innocente, per provocare contro di essa un procedimento penale, chiunque in altro modo ordisce mene subdole per provocare un procedimento penale contro una persona che egli sa innocente, è punito con la reclusione o con la detenzione.
+<sup>1.</sup> Chiunque denuncia all’autorità come colpevole di un crimine o di un delitto una persona che egli sa innocente, per provocare contro di essa un procedimento penale,
+
+chiunque in altro modo ordisce mene subdole per provocare un procedimento penale contro una persona che egli sa innocente,
+
+è punito con la reclusione o con la detenzione.
 
 <sup>2.</sup> Se la denuncia mendace concerne una contravvenzione, la pena è della detenzione o della multa.
 
@@ -2902,7 +3154,11 @@ Chiunque, dal territorio neutrale della Svizzera, intraprende o favorisce atti d
 
 #### Art. 304
 
-<sup>1.</sup> Chiunque fa all’autorità una falsa denuncia per un atto punibile, che egli sa non commesso, chiunque falsamente incolpa, presso l’autorità, sé medesimo di un atto punibile, è punito con la detenzione o con la multa.
+<sup>1.</sup> Chiunque fa all’autorità una falsa denuncia per un atto punibile, che egli sa non commesso,
+
+chiunque falsamente incolpa, presso l’autorità, sé medesimo di un atto punibile,
+
+è punito con la detenzione o con la multa.
 
 <sup>2.</sup> Nei casi di esigua gravità il giudice può prescindere da ogni pena.
 
@@ -2925,15 +3181,19 @@ Chiunque, dal territorio neutrale della Svizzera, intraprende o favorisce atti d
 
 <sup>1.</sup> Chiunque compie un atto suscettibile di vanificare l’accertamento dell’origine, il ritrovamento o la confisca di valori patrimoniali sapendo o dovendo presumere che provengono da un crimine, è punito con la detenzione o con la multa.
 
-<sup>2.</sup> Nei casi gravi, la pena è della reclusione fino a cinque anni o della detenzione. La pena privativa della libertà è cumulata con la multa fino a un milione di franchi. Vi è caso grave segnatamente se l’autore: a. agisce come membro di un’organizzazione criminale;
+<sup>2.</sup> Nei casi gravi, la pena è della reclusione fino a cinque anni o della detenzione. La pena privativa della libertà è cumulata con la multa fino a un milione di franchi.
 
-- b. agisce come membro di una banda costituitasi per esercitare sistematicamente il riciclaggio; c. realizza una grossa cifra d’affari o un guadagno considerevole facendo mestiere del riciclaggio.
+Vi è caso grave segnatamente se l’autore:
+
+- a. agisce come membro di un’organizzazione criminale;
+- b. agisce come membro di una banda costituitasi per esercitare sistematicamente il riciclaggio;
+- c. realizza una grossa cifra d’affari o un guadagno considerevole facendo mestiere del riciclaggio.
 
 <sup>3.</sup> L’autore è punibile anche se l’atto principale è stato commesso all’estero, purché costituisca reato anche nel luogo in cui è stato compiuto.
 
 [^art_305-3]: Introdotto dal n. I della LF del 23 mar. 1990, in vigore dal 1° ago. 1990 (RU 1990 1077 1078; FF 1989 II 837).
 
-### Carente diligenza in operazioni finanziarie e diritto di comunicazione190
+### Carente diligenza in operazioni finanziarie e diritto di comunicazione195
 
 #### Art. 305<sup>ter</sup>[^art_305-4]
 
@@ -2988,7 +3248,15 @@ Gli articoli 306 a 308 si applicano anche alla procedura davanti ai tribunali am
 
 #### Art. 311
 
-<sup>1.</sup> I detenuti o le persone collocate in uno stabilimento per decisione dell’autorità, che si assembrano per aggredire di concerto i funzionari dello stabilimento od altre persone incaricate della sorveglianza, per costringere con violenza o con minaccia di violenza i funzionari dello stabilimento od altre persone incaricate della sorveglianza a fare o ad omettere un atto, per evadere violentemente, sono puniti con la detenzione non inferiore ad un mese.
+<sup>1.</sup> I detenuti o le persone collocate in uno stabilimento per decisione dell’autorità, che si assembrano
+
+per aggredire di concerto i funzionari dello stabilimento od altre persone incaricate della sorveglianza,
+
+per costringere con violenza o con minaccia di violenza i funzionari dello stabilimento od altre persone incaricate della sorveglianza a fare o ad omettere un atto,
+
+per evadere violentemente,
+
+sono puniti con la detenzione non inferiore ad un mese.
 
 <sup>2.</sup> I compartecipi, che hanno commesso atti di violenza contro le persone o le cose, sono puniti con la reclusione sino a cinque anni o con la detenzione non inferiore a tre mesi.
 
@@ -3014,25 +3282,21 @@ I membri di un'autorità o i funzionari che, al fine di procurare a sè o ad alt
 
 [^art_314-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
 
-### Corruzione passiva
+#### Art. 315 e 316[^art_315-1]
 
-#### Art. 315
-
-<sup>1</sup> I membri di un’autorità, i funzionari, le persone chiamate a rendere giustizia, gli arbitri, i periti, traduttori od interpreti delegati dall’autorità, i quali per compiere un atto contrario ai loro doveri d’ufficio anticipatamente domandano, accettano o si fanno promettere un dono od altro indebito profitto, sono puniti con la reclusione sino a tre anni o con la detenzione.
-
-<sup>2</sup> Se per effetto della corruzione il colpevole ha violato i suoi doveri d’ufficio, la pena è della reclusione sino a cinque anni o della detenzione non inferiore ad un mese.
-
-### Accettazione di doni
-
-#### Art. 316
-
-I membri di un’autorità, i funzionari, le persone chiamate a rendere giustizia, gli arbitri, i periti, traduttori od interpreti delegati dall’autorità, i quali per compiere un atto del loro ufficio non contrario ai loro doveri anticipatamente domandano, accettano o si fanno promettere un dono od altro indebito profitto, sono puniti con la detenzione sino a sei mesi o con la multa.
+[^art_315-1]: Abrogati dal n. I 1 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in materia di corruzione) (RU 2000 1121; FF 1999 4721).
 
 ### Falsità in atti formati da pubblici ufficiali o funzionari
 
 #### Art. 317[^art_317-1]
 
-<sup>1.</sup> I funzionari o i pubblici ufficiali che intenzionalmente formano un atto falso od alterano un atto vero, oppure abusano dell’altrui firma autentica o dell’altrui segno a mano autentico per formare un atto suppositizio, i funzionari o i pubblici ufficiali che intenzionalmente in un documento attestano in modo contrario alla verità un fatto d’importanza giuridica, in ispecie autenticano una firma falsa o una copia non conforme all’originale, sono puniti con la reclusione sino a cinque anni o con la detenzione 2. La pena è della multa se il colpevole ha agito per negligenza.
+<sup>1.</sup> I funzionari o i pubblici ufficiali che intenzionalmente formano un atto falso od alterano un atto vero, oppure abusano dell’altrui firma autentica o dell’altrui segno a mano autentico per formare un atto suppositizio,
+
+i funzionari o i pubblici ufficiali che intenzionalmente in un documento attestano in modo contrario alla verità un fatto d’importanza giuridica, in ispecie autenticano una firma falsa o una copia non conforme all’originale,
+
+sono puniti con la reclusione sino a cinque anni o con la detenzione
+
+2\. La pena è della multa se il colpevole ha agito per negligenza.
 
 [^art_317-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
 
@@ -3040,7 +3304,9 @@ I membri di un’autorità, i funzionari, le persone chiamate a rendere giustizi
 
 #### Art. 318
 
-<sup>1.</sup> I medici, i dentisti, i veterinari e le levatrici che intenzionalmente rilasciano un certificato contrario alla verità, il quale sia destinato ad essere prodotto all’autorità od a conseguire un indebito profitto o sia atto a ledere importanti e legittimi interessi di terzi, sono puniti con la detenzione o con la multa. Se il colpevole aveva per tale atto domandato, accettato o si era fatto promettere una ricompensa speciale, la pena è della detenzione.
+<sup>1.</sup> I medici, i dentisti, i veterinari e le levatrici che intenzionalmente rilasciano un certificato contrario alla verità, il quale sia destinato ad essere prodotto all’autorità od a conseguire un indebito profitto o sia atto a ledere importanti e legittimi interessi di terzi, sono puniti con la detenzione o con la multa.
+
+Se il colpevole aveva per tale atto domandato, accettato o si era fatto promettere una ricompensa speciale, la pena è della detenzione.
 
 <sup>2.</sup> La pena è della multa se il colpevole ha agito per negligenza.
 
@@ -3054,7 +3320,9 @@ Il funzionario che presta aiuto alla evasione di un arrestato, di un detenuto o 
 
 #### Art. 320
 
-<sup>1.</sup> Chiunque rivela un segreto, che gli è confidato nella sua qualità di membro di una autorità o di funzionario o di cui ha notizia per la sua carica o funzione, è punito con la detenzione o con la multa. La rivelazione del segreto è punibile anche dopo la cessazione della carica o della funzione.
+<sup>1.</sup> Chiunque rivela un segreto, che gli è confidato nella sua qualità di membro di una autorità o di funzionario o di cui ha notizia per la sua carica o funzione, è punito con la detenzione o con la multa.
+
+La rivelazione del segreto è punibile anche dopo la cessazione della carica o della funzione.
 
 <sup>2.</sup> La rivelazione fatta col consenso scritto dell’autorità superiore non è punibile.
 
@@ -3062,7 +3330,11 @@ Il funzionario che presta aiuto alla evasione di un arrestato, di un detenuto o 
 
 #### Art. 321
 
-<sup>1.</sup> Gli ecclesiastici, gli avvocati, i difensori, i notai, i revisori tenuti al segreto professionale in virtù del Codice delle obbligazioni[^art_321-1], i medici, i dentisti, i farmacisti, le levatrici, come pure gli ausiliari di questi professionisti, che rivelano segreti a loro confidati per ragione della loro professione o di cui hanno avuto notizia nell’esercizio della medesima sono puniti, a querela di parte, con la detenzione o con la multa. Sono parimente puniti gli studenti che rivelano un segreto di cui hanno avuto notizia nel corso dei loro studi. La rivelazione del segreto è punibile anche dopo la cessazione dell’esercizio della professione o dopo la fine degli studi.
+<sup>1.</sup> Gli ecclesiastici, gli avvocati, i difensori, i notai, i revisori tenuti al segreto professionale in virtù del Codice delle obbligazioni[^art_321-1], i medici, i dentisti, i farmacisti, le levatrici, come pure gli ausiliari di questi professionisti, che rivelano segreti a loro confidati per ragione della loro professione o di cui hanno avuto notizia nell’esercizio della medesima sono puniti, a querela di parte, con la detenzione o con la multa.
+
+Sono parimente puniti gli studenti che rivelano un segreto di cui hanno avuto notizia nel corso dei loro studi.
+
+La rivelazione del segreto è punibile anche dopo la cessazione dell’esercizio della professione o dopo la fine degli studi.
 
 <sup>2.</sup> La rivelazione non è punibile, quando sia fatta col consenso dell’interessato o con l’autorizzazione scritta data, a richiesta di chi detiene il segreto, dall’autorità superiore o dall’autorità di vigilanza.
 
@@ -3078,8 +3350,9 @@ Il funzionario che presta aiuto alla evasione di un arrestato, di un detenuto o 
 
 <sup>2</sup> Un segreto professionale può essere tolto per scopi di ricerca nei settori della medicina o della sanità pubblica se una Commissione peritale lo autorizza e se l’interessato, dopo aver preso conoscenza dei suoi diritti, non l’ha esplicitamente vietato.
 
-<sup>3</sup> La Commissione rilascia l’autorizzazione se: a. la ricerca non può essere effettuata con dati anonimizzati;
+<sup>3</sup> La Commissione rilascia l’autorizzazione se:
 
+- a. la ricerca non può essere effettuata con dati anonimizzati;
 - b. è impossibile o particolarmente difficile ottenere il consenso dell’interessato, e
 - c. l’interesse della ricerca prevale su quello della segretezza.
 
@@ -3093,13 +3366,15 @@ Il funzionario che presta aiuto alla evasione di un arrestato, di un detenuto o 
 
 [^art_321-2]: Introdotto dal n. 4 dell’all. della LF del 19 giu. 1993 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RS 235.1).
 
-### Violazione del segreto postale e del segreto delle telecomunica zioni
+### Violazione del segreto postale e del segreto delle telecomunicazioni
 
 #### Art. 321<sup>ter</sup> [^art_321-3]
 
 <sup>1</sup> .Chiunque, nella sua qualità di funzionario, impiegato o ausiliario di un'organizzazione che fornisce servizi postali o delle telecomunicazioni, comunica a terzi informazioni concernenti le relazioni postali, il traffico dei pagamenti o il traffico delle telecomunicazioni dei clienti, apre invii postali chiusi o cerca di scoprirne il contenuto, dà a terzi occasione di commettere simili reati, è punito con la detenzione o con la multa.
 
-<sup>2</sup> .È parimenti punito chiunque, per dolo, induce a violare tale obbligo una persona tenuta a conservare il segreto giusta il capoverso 1. 3.La violazione del segreto postale e del segreto delle telecomunicazioni rimane punibile anche dopo la cessazione del rapporto contrattuale.
+<sup>2</sup> .È parimenti punito chiunque, per dolo, induce a violare tale obbligo una persona tenuta a conservare il segreto giusta il capoverso 1.
+
+3.La violazione del segreto postale e del segreto delle telecomunicazioni rimane punibile anche dopo la cessazione del rapporto contrattuale.
 
 <sup>4</sup> .La violazione del segreto postale e del segreto delle telecomunicazioni non è punibile quando è richiesta per scoprire l'avente diritto o per evitare danni.
 
@@ -3121,34 +3396,88 @@ Il funzionario che presta aiuto alla evasione di un arrestato, di un detenuto o 
 
 ### Mancata opposizione a una pubblicazione punibile
 
-#### Art. 322<sup>bis198</sup>
+#### Art. 322<sup>bis204</sup>
 
 Chiunque, in quanto responsabile giusta l’articolo 27 capoversi 2 e 3, intenzionalmente non impedisce una pubblicazione con la quale è commesso un reato è punito con la detenzione o con la multa. Se ha agito per negligenza, la pena è dell’arresto o della multa.
 
-## Titolo diciannovesimo: Delle contravvenzioni a disposizioni del diritto federale
+## Titolo diciannovesimo:[^titolo_diciannovesimo_205-1]
+
+[^titolo_diciannovesimo_205-1]: Introdotto dal n. I 1 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121 1125; FF 1999 4721).
+
+## Della corruzione
+
+### 1. Corruzione di pubblici ufficiali
+
+#### svizzeri. Corruzione attiva
+
+##### Art. 322<sup>ter</sup>
+
+Chiunque offre, promette o procura un indebito vantaggio a un membro di un’autorità giudiziaria o di un’altra autorità, a un funzionario, a un perito, traduttore o interprete delegato dall’autorità, a un arbitro o a un militare, a favore di lui o di terzi, per indurlo a commettere un atto o un’omissione in relazione con la sua attività ufficiale e contrastante coi doveri d’ufficio o sottostante al suo potere d’apprezzamento, è punito con la reclusione sino a cinque anni o con la detenzione.
+
+#### Corruzione passiva
+
+##### Art. 322<sup>quater</sup>
+
+Chiunque, in qualità di membro di un’autorità giudiziaria o di un’altra autorità, di funzionario, di perito, traduttore o interprete delegato dall’autorità o di arbitro, domanda, si fa promettere o accetta un indebito vantaggio, per sé o per terzi, per commettere un atto o un’omissione in relazione con la sua attività ufficiale e contrastante coi doveri d’ufficio o sottostante al suo potere d’apprezzamento, è punito con la reclusione sino a cinque anni o con la detenzione.
+
+#### Concessione di vantaggi
+
+##### Art. 322<sup>quinquies</sup>
+
+Chiunque offre, promette o procura un indebito vantaggio a un membro di un’autorità giudiziaria o di un’altra autorità, a un funzionario, a un perito, traduttore o interprete delegato dall’autorità, a un arbitro o a un militare in considerazione dell’espletamento della sua attività ufficiale, è punito con la detenzione o con la multa.
+
+#### Accettazione di vantaggi
+
+##### Art. 322<sup>sexies</sup>
+
+Chiunque, in qualità di membro di un’autorità giudiziaria o di un’altra autorità, di funzionario, di perito, traduttore o interprete delegato dall’autorità o di arbitro, domanda, si fa promettere o accetta un indebito vantaggio in considerazione dell’espletamento della sua attività ufficiale, è punito con la detenzione o con la multa.
+
+### 2. Corruzione di pubblici ufficiali stranieri
+
+#### Art. 322<sup>septies</sup>
+
+Chiunque offre, promette o procura un indebito vantaggio a un membro di un’autorità giudiziaria o di un’altra autorità, a un funzionario, a un perito, traduttore o interprete delegato dall’autorità, a un arbitro o a un militare di un Paese straniero o di un’organizzazione internazionale, a favore di lui o di terzi, per indurlo a commettere un atto o un’omissione in relazione con la sua attività ufficiale e contrastante coi doveri d’ufficio o sottostante al suo potere d’apprezzamento, è punito con la reclusione sino a cinque anni o con la detenzione.
+
+### 3. Disposizioni comuni
+
+#### Art. 322<sup>octies</sup>
+
+<sup>1.</sup> Se la gravità del fatto e la colpa sono tanto lievi da rendere inappropriata l’inflizione di una pena, l’autorità competente prescinde dal procedimento penale, dal rinvio a giudizio o dalla punizione.
+
+<sup>2.</sup> Non sono indebiti i vantaggi ammessi dalle norme in materia di rapporti di servizio e quelli di lieve entità, usuali nelle relazioni sociali.
+
+<sup>3.</sup> Sono equiparati a pubblici ufficiali i privati che adempiono compiti pubblici.
+
+## Titolo ventesimo:[^titolo_ventesimo_206-1]
+
+[^titolo_ventesimo_206-1]: Originariamente tit. diciannovesimo.
+
+## Delle contravvenzioni a disposizioni del diritto federale
 
 ### Inosservanza da parte del debitore di norme della procedura di esecuzione e fallimento
 
 #### Art. 323[^art_323-1]
 
-Sono puniti con l'arresto o con la multa: 1. il debitore che, avvisato nelle forme di legge, non assiste e non si fa rappresentare ad un pignoramento o a una compilazione d'inventario (art. 91 cpv. 1 n. 1, 163 cpv. 2, 345 cpv. 1[^art_323-2] LEF[^art_323-3]);
+Sono puniti con l'arresto o con la multa:
 
+- 1. il debitore che, avvisato nelle forme di legge, non assiste e non si fa rappresentare ad un pignoramento o a una compilazione d'inventario (art. 91 cpv. 1 n. 1, 163 cpv. 2, 345 cpv. 1[^art_323-2] LEF[^art_323-3]);
 - 2. il debitore che non indica, sino a concorrenza di quanto sia necessario per un sufficiente pignoramento o per l'esecuzione di un sequestro, tutti i suoi beni, compresi quelli che non sono in suo possesso, come pure i suoi crediti e diritti verso terzi (art. 91 cpv. 1 n. 2, 275 LEF);
-- 3. il debitore che, all'atto della compilazione di un inventario, non indica tutti i suoi beni, compresi quelli che non sono in suo possesso, come pure i suoi crediti e diritti verso terzi (art. 163 cpv. 2, 345 cpv. 1[^art_323-4] LEF);
-- 4. il fallito che non indica all'ufficio dei fallimenti tutti i suoi beni e non li mette a disposizione di esso (art. 222 cpv. 1 LEF);
-- 5. il fallito che, senza esserne stato espressamente dispensato, non sta a disposizione dell'amministrazione durante la procedura di fallimento (art. 229 cpv. 1 LEF).
+- 3. il debitore che, all’atto della compilazione di un inventario, non indica tutti i suoi beni, compresi quelli che non sono in suo possesso, come pure i suoi crediti e diritti verso terzi (art. 163 cpv. 2, 345 cpv. 1[^art_323-4] LEF);
+- 4. il fallito che non indica all’ufficio dei fallimenti tutti i suoi beni e non li mette a disposizione di esso (art. 222 cpv. 1 LEF);
+- 5. il fallito che, senza esserne stato espressamente dispensato, non sta a disposizione dell’amministrazione durante la procedura di fallimento (art. 229 cpv. 1 LEF).
 
 [^art_323-1]: Nuovo testo giusta il n. 8 dell'all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227 1304; FF 1991 III 1).
 [^art_323-2]: Vedi ora l'art. 341 cpv. 1
 [^art_323-3]: RS 281.1
-[^art_323-4]: Vedi ora l'art. 341 cpv. 1
+[^art_323-4]: Vedi ora l’art. 341 cpv. 1
 
 ### Inosservanza da parte di terzi di norme della procedura di esecuzione e fallimento e della procedura concordataria
 
 #### Art. 324[^art_324-1]
 
-Sono puniti con la multa: 1. la persona adulta che, essendo convissuta col fallito, morto o latitante, non indica all’ufficio dei fallimenti tutti i beni del debitore e non li mette a disposizione di esso (art. 222 cpv. 2 LEF[^art_324-2]);
+Sono puniti con la multa:
 
+- 1. la persona adulta che, essendo convissuta col fallito, morto o latitante, non indica all’ufficio dei fallimenti tutti i beni del debitore e non li mette a disposizione di esso (art. 222 cpv. 2 LEF[^art_324-2]);
 - 2. chi non notifica i suoi debiti verso il fallito entro il termine per le notificazioni (art. 232 cpv. 2 n. 3 LEF);
 - 3. chi non mette a disposizione dell’ufficio dei fallimenti, entro il termine per le notificazioni, gli oggetti del fallito che egli detiene a titolo di pegno o per altro titolo (art. 232 cpv. 2 n. 4 LEF);
 - 4. chi, scaduto il termine di realizzazione, non consegna ai liquidatori oggetti del fallito che detiene a titolo di creditore pignoratizio (art. 324 cpv. 2 LEF);
@@ -3157,17 +3486,25 @@ Sono puniti con la multa: 1. la persona adulta che, essendo convissuta col falli
 [^art_324-1]: Nuovo testo giusta il n. 8 dell'all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227 1304; FF 1991 III 1).
 [^art_324-2]: RS 281.1
 
-### Inosservanza delle norme legali sulla contabilità
+### Inosservanza delle norme le-
 
 #### Art. 325
 
-Chiunque intenzionalmente o per negligenza non ottempera all’obbligo imposto dalla legge di tenere regolarmente i libri di commercio, chiunque intenzionalmente o per negligenza non ottempera all’obbligo imposto dalla legge di conservare i libri di commercio, le lettere ed i telegrammi d’affari, è punito con l’arresto o con la multa.
+Chiunque intenzionalmente o per negligenza non ottempera all’obbligo imposto dalla legge di tenere regolarmente i libri di commercio, chiunque intenzionalmente o per negligenza non ottempera all’obbligo imposto dalla legge di conservare i libri di commercio, le lettere ed i telegrammi d’affari,
+
+è punito con l’arresto o con la multa.
 
 ### Infrazioni alle disposizioni sulla protezione dei conduttori di locali d’abitazione e commerciali
 
-#### Art. 325<sup>bis 205</sup>
+#### Art. 325<sup>bis 213</sup>
 
-Chiunque, minacciando svantaggi, segnatamente lo scioglimento successivo del rapporto di locazione, impedisce o tenta di impedire il conduttore a contestare pigioni od altre pretese del locatore, chiunque dà la disdetta al conduttore poiché questi tutela o intende tutelare i diritti spettantigli in virtù del Codice delle obbligazioni [^art_325-1], chiunque impone o tenta di imporre illecitamente pigioni o altre pretese dopo il fallimento di un esperimento di conciliazione o dopo una decisione giudiziale, è punito, a querela del conduttore, con l’arresto o con la multa.
+Chiunque, minacciando svantaggi, segnatamente lo scioglimento successivo del rapporto di locazione, impedisce o tenta di impedire il conduttore a contestare pigioni od altre pretese del locatore,
+
+chiunque dà la disdetta al conduttore poiché questi tutela o intende tutelare i diritti spettantigli in virtù del Codice delle obbligazioni[^art_325-1],
+
+chiunque impone o tenta di imporre illecitamente pigioni o altre pretese dopo il fallimento di un esperimento di conciliazione o dopo una decisione giudiziale,
+
+è punito, a querela del conduttore, con l’arresto o con la multa.
 
 [^art_325-1]: RS 220
 
@@ -3177,13 +3514,21 @@ Chiunque, minacciando svantaggi, segnatamente lo scioglimento successivo del rap
 
 #### Art. 326[^art_326-1]
 
-Chi ha agito in qualità di organo di una persona giuridica o di membro di un tale organo, di collaboratore di una persona giuridica o di una società nella quale esercita competenze decisionali indipendenti nel settore di attività assegnatogli, oppure di dirigente effettivo di una persona giuridica o di una società, senza esserne organo, membro di un organo o collaboratore, è punibile secondo gli articoli 323-325, anche se le circostanze personali che hanno per effetto di fondare o aggravare la pena sono realizzate solo nei confronti della persona giuridica o della società in questione.
+Chi ha agito in qualità
+
+di organo di una persona giuridica o di membro di un tale organo,
+
+di collaboratore di una persona giuridica o di una società nella quale esercita competenze decisionali indipendenti nel settore di attività assegnatogli, oppure
+
+di dirigente effettivo di una persona giuridica o di una società, senza esserne organo, membro di un organo o collaboratore,
+
+è punibile secondo gli articoli 323-325, anche se le circostanze personali che hanno per effetto di fondare o aggravare la pena sono realizzate solo nei confronti della persona giuridica o della società in questione.
 
 [^art_326-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
 
 ### 2. Nel caso dell’articolo 325bis
 
-#### Art. 326<sup>bis 208</sup>
+#### Art. 326<sup>bis 216</sup>
 
 <sup>1</sup> Se una delle infrazioni previste nell’articolo 325<sup>bis</sup> è commessa nella gestione degli affari di una persona giuridica, di una società in nome collettivo o in accomandita o di una ditta individuale, o altrimenti nell’esercizio di incombenze d’affari o di servizio per terze persone, le disposizioni penali si applicano alle persone fisiche che l’hanno commessa.
 
@@ -3195,11 +3540,19 @@ Chi ha agito in qualità di organo di una persona giuridica o di membro di un ta
 
 ##### Art. 326<sup>ter</sup>[^art_326-2]
 
-Chiunque utilizza per un’azienda iscritta nel registro di commercio una denominazione non conforme a quella iscritta a registro e tale da indurre in errore, chiunque utilizza per un’azienda non iscritta nel registro di commercio una denominazione fallace, chiunque, senza autorizzazione, utilizza per un’azienda iscritta o non iscritta nel registro di commercio una denominazione nazionale, territoriale o regionale, chiunque suscita l’impressione che un’azienda straniera non iscritta nel registro di commercio abbia la sede o una succursale in Svizzera, è punito con l'arresto o con la multa.
+Chiunque utilizza per un'azienda iscritta nel registro di commercio una denominazione non conforme a quella iscritta a registro e tale da indurre in errore,
+
+chiunque utilizza per un'azienda non iscritta nel registro di commercio una denominazione fallace,
+
+chiunque, senza autorizzazione, utilizza per un'azienda iscritta o non iscritta nel registro di commercio una denominazione nazionale, territoriale o regionale,
+
+chiunque suscita l'impressione che un'azienda straniera non iscritta nel registro di commercio abbia la sede o una succursale in Svizzera,
+
+è punito con l'arresto o con la multa.
 
 [^art_326-2]: Introdotto dal n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
 
-#### False informazioni da parte di istituzioni di previdenza a favore del personale
+#### False informazioni da parte di istituzioni di previdenza a
 
 ##### Art. 326<sup>quater</sup>[^art_326-3]
 
@@ -3207,23 +3560,21 @@ Chiunque, tenuto legalmente nella sua qualità di organo di un istituto di previ
 
 [^art_326-3]: Introdotto dal n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
 
-#### Riproduzione e imitazione di biglietti di banca e valori di bollo ufficiali senza fine di falsificazione
-
 ##### Art. 327[^art_327-1]
 
-<sup>1.</sup> Chiunque, senza il fine di commettere un falso, riproduce o imita biglietti di banca svizzeri o esteri, in modo che possa esistere il pericolo di confusione con i biglietti di banca reali, in particolare quando l'intero biglietto di banca, una sua faccia o la maggior parte di una faccia è riprodotta o imitata su un materiale e in un formato identici o simili a quelli dell'originale, chiunque, senza il fine di commettere un falso, riproduce o imita valori di bollo ufficiali svizzeri o esteri, in modo che possa esistere il pericolo di confusione con i valori di bollo reali, chiunque importa, mette in vendita o in circolazione siffatte riproduzioni o imitazioni, è punito con l'arresto o con la multa.
-
-<sup>2.</sup> La pena è della multa se il colpevole secondo il numero 1 commi 1 e 2 ha agito per negligenza.
-
-<sup>3.</sup> Le riproduzioni e le imitazioni, oppure le stampe che le contengono, sono confiscate.
-
-[^art_327-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
+[^art_327-1]: Abrogato dal n. 3 dell'appendice della LF del 22 dic. 1999 sull'unità monetaria e i mezzi di pagamento (RS 941.10).
 
 #### Contraffazione di segni di valore postali senza fine di falsificazione
 
 ##### Art. 328
 
-<sup>1.</sup> Chiunque contraffà segni di valore postali svizzeri od esteri per metterli in circolazione come imitazioni, senza apporre a ciascuno di essi un contrassegno che indichi la contraffazione, chiunque importa, mette in vendita od in circolazione tali contraffazioni, è punito con l’arresto o con la multa. 2.[^art_328-1] Le contraffazioni sono confiscate.
+<sup>1.</sup> Chiunque contraffà segni di valore postali svizzeri od esteri per metterli in circolazione come imitazioni, senza apporre a ciascuno di essi un contrassegno che indichi la contraffazione,
+
+chiunque importa, mette in vendita od in circolazione tali contraffazioni,
+
+è punito con l’arresto o con la multa.
+
+2.[^art_328-1] Le contraffazioni sono confiscate.
 
 [^art_328-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613).
 
@@ -3231,7 +3582,13 @@ Chiunque, tenuto legalmente nella sua qualità di organo di un istituto di previ
 
 ##### Art. 329
 
-<sup>1.</sup> Chiunque indebitamente penetra in uno stabilimento od in altro luogo, il cui accesso è proibito dall’autorità militare, prende disegni di stabilimenti o di oggetti che interessano la difesa nazionale oppure riproduce o pubblica tali disegni, è punito con l’arresto o con la multa.
+<sup>1.</sup> Chiunque indebitamente
+
+penetra in uno stabilimento od in altro luogo, il cui accesso è proibito dall’autorità militare,
+
+prende disegni di stabilimenti o di oggetti che interessano la difesa nazionale oppure riproduce o pubblica tali disegni,
+
+è punito con l’arresto o con la multa.
 
 <sup>2.</sup> Il tentativo e la complicità sono punibili.
 
@@ -3247,7 +3604,7 @@ Chiunque indebitamente vende od acquista, dà o riceve in pegno, consuma, fa sco
 
 Chiunque indebitamente porta l’uniforme dell’esercito svizzero è punito con l’arresto fino ad otto giorni o con la multa.
 
-#### Omessa notificazione del rinvenimento di
+#### Omessa notificazione del rinvenimento di cose smarrite
 
 ##### Art. 332
 
@@ -3279,7 +3636,9 @@ Se in una disposizione di diritto federale è fatto riferimento a norme abrogate
 
 #### Art. 335
 
-<sup>1.</sup> Ai Cantoni rimane riservata la legislazione sulle contravvenzioni di polizia, che non sono regolate dalla legislazione federale. Essi possono comminare pene per le violazioni delle disposizioni cantonali in materia di amministrazione e di procedura.
+<sup>1.</sup> Ai Cantoni rimane riservata la legislazione sulle contravvenzioni di polizia, che non sono regolate dalla legislazione federale.
+
+Essi possono comminare pene per le violazioni delle disposizioni cantonali in materia di amministrazione e di procedura.
 
 <sup>2.</sup> Essi conservano la facoltà di emanare le disposizioni penali necessarie per assicurare l’osservanza del diritto cantonale in materia fiscale.
 
@@ -3289,8 +3648,9 @@ Se in una disposizione di diritto federale è fatto riferimento a norme abrogate
 
 #### Art. 336
 
-L’esecuzione di sentenze, che sono state pronunciate secondo leggi penali anteriori, soggiace alle seguenti restrizioni: a. se il presente Codice non punisce il fatto, per il quale è stata pronunciata la condanna, la pena non può più essere eseguita;
+L’esecuzione di sentenze, che sono state pronunciate secondo leggi penali anteriori, soggiace alle seguenti restrizioni:
 
+- a. se il presente Codice non punisce il fatto, per il quale è stata pronunciata la condanna, la pena non può più essere eseguita;
 - b. nessuna condanna alla pena di morte può essere eseguita dopo l’attuazione del Codice; la pena di morte è convertita d’ufficio nella reclusione perpetua;
 - c. se un detenuto, condannato prima dell’attuazione del presente Codice a pene privative della libertà personale in diversi Cantoni o da diversi tribunali dello stesso Cantone, deve ancora scontare, al momento dell’attuazione stessa, più di cinque anni delle pene inflitte, il Tribunale federale, a richiesta del condannato, fissa una pena unica in conformità all’articolo 68. Il Tribunale federale incarica un Cantone della esecuzione di questa pena ed impone secondo il suo libero apprezzamento ai Cantoni che ne rimangono esonerati, un contributo alle spese;
 - d. se un detenuto che al momento dell’attuazione del presente Codice sconta la sua pena è riconosciuto colpevole di un altro crimine o delitto punibile con pena privativa della libertà personale e commesso prima dell’attuazione stessa, il giudice che pronuncia la condanna fissa una pena unica e computa il carcere scontato in base alla prima sentenza;
@@ -3330,18 +3690,31 @@ L’esecuzione di sentenze, che sono state pronunciate secondo leggi penali ante
 
 ##### Art. 340
 
-1.[^art_340-1] Sono sottoposti alla giurisdizione federale: i reati previsti nei titoli primo e quarto e negli articoli 139[^art_340-2], 156, 187 e 188[^art_340-3], in quanto diretti contro persone protette in virtù del diritto internazionale; i reati previsti negli articoli 137 a 145[^art_340-4], in quanto concernano locali, archivi e documenti di missioni diplomatiche e posti consolari; la presa d’ostaggio giusta l’articolo 185, se la coazione è diretta contro autorità federali o estere; i crimini e i delitti previsti negli articoli 224 a 226; i crimini e i delitti previsti nel titolo decimo e concernenti le monete, la cartamoneta o i biglietti di banca, come pure i valori di bollo ufficiali, le altre marche ufficiali della Confederazione e i pesi e le misure; i crimini e i delitti previsti nel titolo undecimo, in quanto si tratti di documenti federali; i reati previsti nell’articolo 260<sup>bis</sup> e nei titoli tredicesimo a quindicesimo e diciassettesimo, in quanto diretti contro la Confederazione o le sue autorità, contro la volontà popolare in elezioni, votazioni e domande di referendum o d’iniziativa federali o contro l’autorità o la giustizia federali; inoltre i crimini e i delitti previsti nel titolo sedicesimo e i reati commessi da un funzionario federale nell’esercizio delle sue funzioni (titolo diciottesimo), infine le contravvenzioni previste negli articoli 329 a 331; i crimini e i delitti politici che sono causa o conseguenza di torbidi tali da rendere necessario un intervento federale armato.
+1.[^art_340-1] Sono sottoposti alla giurisdizione federale:
 
-<sup>2.</sup> Sono riservate le disposizioni contenute in leggi federali speciali concernenti la competenza del Tribunale federale.
+i reati previsti nei titoli primo e quarto e negli articoli 139[^art_340-2], 156, 187 e 188[^art_340-3], in quanto diretti contro persone protette in virtù del diritto internazionale;
+
+i reati previsti negli articoli 137 a 145[^art_340-4], in quanto concernano locali, archivi e documenti di missioni diplomatiche e posti consolari;
+
+la presa d’ostaggio giusta l’articolo 185, se la coazione è diretta contro autorità federali o estere;
+
+i crimini e i delitti previsti negli articoli 224 a 226;
+
+i crimini e i delitti previsti nel titolo decimo e concernenti le monete, la cartamoneta o i biglietti di banca, come pure i valori di bollo ufficiali, le altre marche ufficiali della Confederazione e i pesi e le misure; i crimini e i delitti previsti nel titolo undecimo, in quanto si tratti di documenti federali;
+
+i reati previsti nell’articolo 260<sup>bis</sup> e nei titoli tredicesimo a quindicesimo e diciassettesimo, in quanto diretti contro la Confederazione o le sue autorità, contro la volontà popolare in elezioni, votazioni e domande di referendum o d’iniziativa federali o contro l’autorità o la giustizia federali; inoltre i crimini e i delitti previsti nel titolo sedicesimo e i reati commessi da un membro di un’autorità federale o da un funzionario federale, o diretti contro la Confederazione, previsti nei titoli diciottesimo e diciannovesimo; infine le contravvenzioni previste negli articoli 329–331.[^art_340-5]
+
+2\. Sono riservate le disposizioni contenute in leggi federali speciali concernenti la competenza del Tribunale federale.
 
 [^art_340-1]: Nuovo testo giusta il n. I della LF del 9 ott. 1981, in vigore dal 1° ott. 1982 (RU 1982 1530 1534; FF 1980 I 1032).
 [^art_340-2]: All'art. 139 corrisponde ora l'art. 140.
 [^art_340-3]: Agli art. 187 e 188 corrispondono ora gli art. 189 e 190.
-[^art_340-4]: Agli art. 137, 139 a 141, 143 a 145 corrispondono ora gli art. 137 a 141, 144 e 160. Gli art. 138 e 142 sono stati sostituiti dall'art. 172 ter.
+[^art_340-4]: Agli art. 137, 139 a 141, 143 a 145 corrispondono ora gli art. 137 a 141, 144 e 160. Gli art. 138 e 142 sono stati sostituiti dall'art. 172ter.
+[^art_340-5]: Nuovo testo del comma giusta il n. I 1 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121 1125; FF 1999 4721).
 
 ##### Art. 341 e 342[^art_341-1]
 
-[^art_341-1]: Abrogati dal n I 2 della LF dell’8 ott. 1999 concernente la soppressione delle assise federali (RU 2000 505; FF 1999 6784).
+[^art_341-1]: Abrogati dal n I 2 della LF dell'8 ott. 1999 concernente la soppressione delle assise federali (RU 2000 505; FF 1999 6784).
 
 ### 2. Giurisdizione cantonale
 
@@ -3353,11 +3726,13 @@ I reati previsti nel presente Codice che non soggiacciono alla giurisdizione fed
 
 #### Art. 344
 
-<sup>1.</sup> Se alcuno è accusato di più reati, di cui gli uni soggiacciono alla Corte penale federale, gli altri alla giurisdizione cantonale, il Consiglio federale può, su proposta del Ministero pubblico della Confederazione, ordinare che il procedimento ed il giudizio siano congiuntamente deferiti o all’autorità federale o all’autorità cantonale. Ciò vale anche per il caso che il reato cada sotto la sanzione di più disposizioni penali, di cui le une devono essere applicate dal giudice federale, le altre dal giudice cantonale.
+<sup>1.</sup> Se alcuno è accusato di più reati, di cui gli uni soggiacciono alla Corte penale federale, gli altri alla giurisdizione cantonale, il Consiglio federale può, su proposta del Ministero pubblico della Confederazione, ordinare che il procedimento ed il giudizio siano congiuntamente deferiti o all’autorità federale o all’autorità cantonale.
+
+Ciò vale anche per il caso che il reato cada sotto la sanzione di più disposizioni penali, di cui le une devono essere applicate dal giudice federale, le altre dal giudice cantonale.
 
 <sup>2.</sup> ...[^art_344-1]
 
-[^art_344-1]: Abrogato dal n I 2 della LF dell’8 ott. 1999 concernente la soppressione delle assise federali (RU 2000 505; FF 1999 6784).
+[^art_344-1]: Abrogato dal n I 2 della LF dell'8 ott. 1999 concernente la soppressione delle assise federali (RU 2000 505; FF 1999 6784).
 
 ## Titolo quarto: Delle autorità cantonali Della loro competenza per materia e per territorio Dell’assistenza fra le autorità
 
@@ -3365,7 +3740,9 @@ I reati previsti nel presente Codice che non soggiacciono alla giurisdizione fed
 
 #### Art. 345
 
-<sup>1.</sup> I Cantoni designano le autorità, a cui sono devoluti il procedimento ed il giudizio per i reati previsti nel presente Codice, che soggiacciono alla giurisdizione cantonale. Il giudizio sulle contravvenzioni può essere deferito ad una autorità amministrativa.
+<sup>1.</sup> I Cantoni designano le autorità, a cui sono devoluti il procedimento ed il giudizio per i reati previsti nel presente Codice, che soggiacciono alla giurisdizione cantonale.
+
+Il giudizio sulle contravvenzioni può essere deferito ad una autorità amministrativa.
 
 <sup>2.</sup> I Cantoni designano le autorità competenti per eseguire le decisioni del giudice intese all’internamento, alla cura o al ricovero dei delinquenti irresponsabili o di responsabilità scemata, ovvero per far cessare siffatte misure.
 
@@ -3411,7 +3788,9 @@ I reati previsti nel presente Codice che non soggiacciono alla giurisdizione fed
 
 ##### Art. 350
 
-<sup>1.</sup> Quando si deve procedere contro la stessa persona per più reati commessi in diversi luoghi, le autorità del luogo in cui è stato commesso il reato punito con la pena più grave sono competenti anche per perseguire e giudicare gli altri reati. Se ai diversi reati è comminata la medesima pena, sono competenti le autorità del luogo in cui fu compiuto il primo atto d’istruzione.
+<sup>1.</sup> Quando si deve procedere contro la stessa persona per più reati commessi in diversi luoghi, le autorità del luogo in cui è stato commesso il reato punito con la pena più grave sono competenti anche per perseguire e giudicare gli altri reati.
+
+Se ai diversi reati è comminata la medesima pena, sono competenti le autorità del luogo in cui fu compiuto il primo atto d’istruzione.
 
 <sup>2.</sup> Se, contrariamente alle norme sul concorso di reati (art. 68), alcuno è stato condannato da più tribunali a diverse pene privative della libertà, il tribunale che ha pronunciato la pena più grave fissa, a richiesta del condannato, una pena unica.
 
@@ -3431,8 +3810,9 @@ Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il
 
 ##### Art. 351<sup>bis</sup>[^art_351-2]
 
-<sup>1</sup> La Confederazione gestisce, insieme ai Cantoni, un sistema di ricerca informatizzato di persone e oggetti (RIPOL), allo scopo di assistere le autorità federali e cantonali nell’adempimento dei compiti legali seguenti: a. arresto di persone o ricerca della loro dimora nell’ambito di un’inchiesta penale o dell’esecuzione di una pena o di una misura;
+<sup>1</sup> La Confederazione gestisce, insieme ai Cantoni, un sistema di ricerca informatizzato di persone e oggetti (RIPOL), allo scopo di assistere le autorità federali e cantonali nell’adempimento dei compiti legali seguenti:
 
+- a. arresto di persone o ricerca della loro dimora nell’ambito di un’inchiesta penale o dell’esecuzione di una pena o di una misura;
 - b. internamento di persone in caso di misure tutorie o di privazione della libertà a fini assistenziali;
 - c. ricerca della dimora delle persone scomparse;
 - d. controllo delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931[^art_351-3] concernente la dimora e il domicilio degli stranieri;
@@ -3440,8 +3820,9 @@ Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il
 - f. ricerca della dimora dei conducenti dei veicoli a motore senza protezione assicurativa;
 - g. ricerca di veicoli e oggetti perduti o rubati.
 
-<sup>2</sup> Nell’ambito previsto dal capoverso 1, le autorità seguenti possono diffondere segnalazioni tramite il RIPOL: a. Ufficio federale di polizia;
+<sup>2</sup> Nell’ambito previsto dal capoverso 1, le autorità seguenti possono diffondere segnalazioni tramite il RIPOL:
 
+- a. Ufficio federale di polizia;
 - b. Ministero pubblico della Confederazione;
 - c. Ufficio centrale per la repressione del rapimento internazionale dei minori;
 - d. Ufficio federale degli stranieri;
@@ -3450,17 +3831,20 @@ Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il
 - g. autorità della giustizia militare;
 - h. autorità cantonali di polizia e altre autorità cantonali civili.
 
-<sup>3</sup> Le autorità seguenti possono ottenere dati dal RIPOL per lo svolgimento dei compiti secondo il capoverso 1: a. autorità elencate nel capoverso 2;
+<sup>3</sup> Le autorità seguenti possono ottenere dati dal RIPOL per lo svolgimento dei compiti secondo il capoverso 1:
 
+- a. autorità elencate nel capoverso 2;
 - b. uffici di confine;
-- c. Servizio dei ricorsi del Dipartimento federale di giustizia e polizia; d. rappresentanze svizzere all’estero;
+- c. Servizio dei ricorsi del Dipartimento federale di giustizia e polizia;
+- d. rappresentanze svizzere all’estero;
 - e. organi d’INTERPOL;
 - f. uffici della circolazione stradale;
 - g. autorità cantonali di polizia degli stranieri;
 - h. altre autorità giudiziarie e amministrative.
 
-<sup>4</sup> Il Consiglio federale: a. disciplina le modalità, segnatamente la responsabilità del trattamento dei dati, il genere dei dati raccolti e la durata di conservazione dei dati e la collaborazione con i Cantoni;
+<sup>4</sup> Il Consiglio federale:
 
+- a. disciplina le modalità, segnatamente la responsabilità del trattamento dei dati, il genere dei dati raccolti e la durata di conservazione dei dati e la collaborazione con i Cantoni;
 - b. designa le autorità che possono introdurre direttamente dati nel RIPOL, quelle che possono consultarlo direttamente e quelle cui i dati possono essere di caso in caso comunicati;
 - c. disciplina i diritti procedurali delle persone interessate, in particolare la consultazione dei dati nonché la loro rettifica, archiviazione e distruzione.
 
@@ -3527,8 +3911,9 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 
 <sup>2</sup> Esso comunica il risultato di tali lavori all’autorità richiedente, alle autorità preposte al perseguimento penale che svolgono un’inchiesta contro la stessa persona nonché alle altre autorità che devono conoscere l’identità di questa persona per lo svolgimento dei loro compiti legali.
 
-<sup>3</sup> Il Consiglio federale: a. disciplina le modalità, segnatamente la responsabilità del trattamento dei dati, la cerchia delle persone rilevate e i loro diritti procedurali nonché la durata di conservazione dei dati e la collaborazione con i Cantoni;
+<sup>3</sup> Il Consiglio federale:
 
+- a. disciplina le modalità, segnatamente la responsabilità del trattamento dei dati, la cerchia delle persone rilevate e i loro diritti procedurali nonché la durata di conservazione dei dati e la collaborazione con i Cantoni;
 - b. designa le autorità competenti per la consultazione, la rettifica e la distruzione dei dati.
 
 [^art_351-14]: Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001).
@@ -3608,9 +3993,9 @@ L’autorità istruttoria, se accerta che oggetti pornografici (art. 197 n. 3) s
 
 [^art_358-1]: Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992 (RU 1992 1670 1677; FF 1985 II 901).
 
-## Titolo quarto<sup>bis</sup>:[^titolo_quartobis_241-1]
+## Titolo quarto<sup>bis</sup>:[^titolo_quartobis_250-1]
 
-[^titolo_quartobis_241-1]: Introdotto dal n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901).
+[^titolo_quartobis_250-1]: Introdotto dal n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901).
 
 ## Dell’avviso concernente i reati commessi contro minorenni
 
@@ -3624,7 +4009,11 @@ Se nell’ambito di un procedimento inerente a un reato commesso contro un minor
 
 #### Art. 358<sup>ter</sup>
 
-Se è stato commesso un reato contro un minorenne, le persone tenute al segreto d’ufficio o professionale (art. 320 e 321) hanno il diritto, nell’interesse del minorenne, di avvisarne le autorità di tutela.
+Se è stato commesso un reato contro un minorenne, le persone tenute
+
+al segreto d’ufficio o professionale (art. 320 e 321) hanno il diritto,
+
+nell’interesse del minorenne, di avvisarne le autorità di tutela.
 
 ## Titolo quinto: Del casellario giudiziale
 
@@ -3634,8 +4023,9 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 
 <sup>1</sup> L’Ufficio federale di polizia gestisce, insieme ad altre autorità federali e ai Cantoni (art. 360<sup>bis</sup> cpv. 1), un casellario giudiziale informatizzato nel quale sono iscritte le condanne e le richieste di estratti del casellario giudiziale in relazione con procedimenti penali pendenti, contenente dati personali e profili della personalità degni di particolare protezione. Nel casellario giudiziale informatizzato, i dati relativi alle condanne e quelli relativi alle richieste di estratti del casellario giudiziale in relazione con procedimenti penali pendenti sono trattati separatamente.
 
-<sup>2</sup> Il casellario ha lo scopo di assistere le autorità federali e cantonali nell’adempimento dei compiti seguenti: a. attuazione di procedimenti penali;
+<sup>2</sup> Il casellario ha lo scopo di assistere le autorità federali e cantonali nell’adempimento dei compiti seguenti:
 
+- a. attuazione di procedimenti penali;
 - b. procedure internazionali in materia d’assistenza giudiziaria e d’estradizione;
 - c. esecuzione delle pene e delle misure;
 - d. controlli di sicurezza civili e militari;
@@ -3659,9 +4049,11 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 
 <sup>1</sup> Nel casellario sono registrate soltanto le persone condannate nel territorio della Confederazione nonché gli Svizzeri condannati all’estero.
 
-<sup>2</sup> Nel casellario si iscrivono: a. le condanne per crimini e delitti;
+<sup>2</sup> Nel casellario si iscrivono:
 
-- b. le condanne per contravvenzioni al presente Codice o ad altre leggi federali, designate con ordinanza del Consiglio federale; c. le comunicazioni provenienti dall’estero circa condanne pronunciate all’estero e sottoposte all’obbligo dell’iscrizione secondo il presente Codice;
+- a. le condanne per crimini e delitti;
+- b. le condanne per contravvenzioni al presente Codice o ad altre leggi federali, designate con ordinanza del Consiglio federale;
+- c. le comunicazioni provenienti dall’estero circa condanne pronunciate all’estero e sottoposte all’obbligo dell’iscrizione secondo il presente Codice;
 - d. la menzione che una condanna è stata pronunciata con sospensione condizionale della pena;
 - e. i fatti che rendono necessaria la modifica di iscrizioni esistenti;
 - f. durante due anni, le richieste di estratti del casellario giudiziale depositate da autorità della giustizia penale in relazione con procedimenti penali pendenti in Svizzera per crimini o delitti.
@@ -3672,15 +4064,17 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 
 #### Art. 360<sup>bis</sup> [^art_360-2]
 
-<sup>1</sup> Le autorità seguenti trattano nel casellario dati personali concernenti le condanne (art. 360 cpv. 2): a. Ufficio federale di polizia;
+<sup>1</sup> Le autorità seguenti trattano nel casellario dati personali concernenti le condanne (art. 360 cpv. 2):
 
+- a. Ufficio federale di polizia;
 - b. autorità della giustizia penale;
 - c. autorità della giustizia militare;
 - d. autorità preposte all’esecuzione penale;
 - e. servizi di coordinamento cantonali.
 
-<sup>2</sup> Le autorità seguenti possono, mediante procedura di richiamo, accedere ai dati personali concernenti le condanne (art. 360 cpv. 2): a. autorità di cui al capoverso 1;
+<sup>2</sup> Le autorità seguenti possono, mediante procedura di richiamo, accedere ai dati personali concernenti le condanne (art. 360 cpv. 2):
 
+- a. autorità di cui al capoverso 1;
 - b. Ministero pubblico della Confederazione;
 - c. Polizia federale nell’ambito di indagini della polizia giudiziaria;
 - d. Gruppo del personale dell’esercito;
@@ -3696,8 +4090,9 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 
 <sup>5</sup> Ogni Cantone designa un servizio di coordinamento per il trattamento dei dati nel casellario.
 
-<sup>6</sup> Il Consiglio federale fissa le modalità, segnatamente: a. la responsabilità del trattamento dei dati;
+<sup>6</sup> Il Consiglio federale fissa le modalità, segnatamente:
 
+- a. la responsabilità del trattamento dei dati;
 - b. il genere dei dati raccolti e la loro durata di conservazione;
 - c. la collaborazione con le autorità interessate;
 - d. i compiti dei servizi di coordinamento;
@@ -3755,16 +4150,15 @@ Nel casellario giudiziale devono pure essere iscritte le misure ordinate e le pe
 
 [^art_365-1]: RS 312.0
 
-### Immunità parla-
-
-### mentare. Procedimento penale contro membri delle autorità superiori
+### Immunità parlamentare. Procedimento penale contro membri delle autorità superiori
 
 #### Art. 366
 
 <sup>1</sup> Rimangono in vigore le disposizioni della legge federale del 9 dicembre 1850[^art_366-1] sulla responsabilità delle autorità e dei funzionari della Confederazione e quelle della legge federale del 26 marzo 1934[^art_366-2] sulle garanzie politiche e di polizia in favore della Confederazione.
 
-<sup>2</sup> I Cantoni conservano il diritto di emanare disposizioni: a. che tolgono o limitano la responsabilità penale dei membri delle loro autorità legislative per espressioni usate durante deliberazioni di dette autorità;
+<sup>2</sup> I Cantoni conservano il diritto di emanare disposizioni:
 
+- a. che tolgono o limitano la responsabilità penale dei membri delle loro autorità legislative per espressioni usate durante deliberazioni di dette autorità;
 - b. che subordinano il procedimento penale per crimini o delitti commessi nell’esercizio delle loro funzioni da membri delle autorità amministrative e giudiziarie superiori cantonali all’autorizzazione preliminare di una autorità non giudiziaria, e deferiscono in tali casi il giudizio ad una autorità speciale.
 
 [^art_366-1]: [CS 1 431. RU 1958 1489 art. 27 lett. a]. Ora: le disposizioni della LF del 14 mar. 1958 sulla responsabilità (RS 170.32).
@@ -3815,9 +4209,15 @@ Per l’esecuzione dell’educazione vigilata e del patronato, possono essere ch
 
 #### Art. 372[^art_372-1]
 
-<sup>1.</sup> Per il procedimento contro fanciulli ed adolescenti sono competenti le autorità del domicilio o, se il fanciullo o l’adolescente risiede permanentemente in altro luogo, le autorità del luogo di dimora. Le contravvenzioni sono perseguite nel luogo dove sono state commesse. In difetto di un domicilio o di una dimora permanente, si applicano le disposizioni generali concernenti il foro. In caso di conflitto di competenza tra Cantoni, la decisione spetta al Consiglio federale.
+<sup>1.</sup> Per il procedimento contro fanciulli ed adolescenti sono competenti le autorità del domicilio o, se il fanciullo o l’adolescente risiede permanentemente in altro luogo, le autorità del luogo di dimora. Le contravvenzioni sono perseguite nel luogo dove sono state commesse.
 
-<sup>2.</sup> Se il prevenuto non dimora permanentemente in Svizzera, l’autorità svizzera può prescindere dal procedimento penale, se l’autorità competente dello Stato in cui l’agente dimora permanentemente ha già avviato un procedimento per questo reato o si dichiara disposta ad avviarlo. L’autorità svizzera competente secondo il numero 1 può, a richiesta dell’autorità straniera, assumere parimente il giudizio di fanciulli e adolescenti che hanno commesso un reato all’estero, sempreché siano svizzeri o domiciliati in Svizzera o dimorino permanentemente in Svizzera. L’autorità svizzera applica esclusivamente il diritto svizzero.
+In difetto di un domicilio o di una dimora permanente, si applicano le disposizioni generali concernenti il foro.
+
+In caso di conflitto di competenza tra Cantoni, la decisione spetta al Consiglio federale.
+
+<sup>2.</sup> Se il prevenuto non dimora permanentemente in Svizzera, l’autorità svizzera può prescindere dal procedimento penale, se l’autorità competente dello Stato in cui l’agente dimora permanentemente ha già avviato un procedimento per questo reato o si dichiara disposta ad avviarlo.
+
+L’autorità svizzera competente secondo il numero 1 può, a richiesta dell’autorità straniera, assumere parimente il giudizio di fanciulli e adolescenti che hanno commesso un reato all’estero, sempreché siano svizzeri o domiciliati in Svizzera o dimorino permanentemente in Svizzera. L’autorità svizzera applica esclusivamente il diritto svizzero.
 
 [^art_372-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974 (RU 1971 777 808, 1973 1840; FF 1965 I 474).
 
@@ -3878,7 +4278,15 @@ A tutte le persone, di buona condotta e di soddisfacente laboriosità, collocate
 
 #### Art. 379[^art_379-1]
 
-<sup>1.</sup> I Cantoni devono organizzare il patronato per i casi previsti dalla legge. Essi possono incaricare del patronato anche associazioni private idonee. Per ciascuna persona sottoposta al patronato, è designato un pa<sup>-</sup> trono.[^art_379-2] 2. Il patronato è esercitato dal Cantone che l’ha ordinato. Sono riservati la possibilità di cedere l’esecuzione della pena o il patronato a un altro Cantone come anche il disciplinamento dell’esecuzione nel caso di concorso di più pene e misure. Qualora la persona sottoposta si trasferisce in un altro Cantone, l’ufficio di patronato di questo Cantone deve, a richiesta di quello che ha ordinato il patronato, collaborare alla designazione del patrono. Se la persona sottoposta è espulsa dal Cantone di esecuzione, l’espulsione è sospesa per la durata del patronato.
+<sup>1.</sup> I Cantoni devono organizzare il patronato per i casi previsti dalla legge. Essi possono incaricare del patronato anche associazioni private idonee.
+
+Per ciascuna persona sottoposta al patronato, è designato un patrono.[^art_379-2]
+
+2\. Il patronato è esercitato dal Cantone che l’ha ordinato. Sono riservati la possibilità di cedere l’esecuzione della pena o il patronato a un altro Cantone come anche il disciplinamento dell’esecuzione nel caso di concorso di più pene e misure.
+
+Qualora la persona sottoposta si trasferisce in un altro Cantone, l’ufficio di patronato di questo Cantone deve, a richiesta di quello che ha ordinato il patronato, collaborare alla designazione del patrono.
+
+Se la persona sottoposta è espulsa dal Cantone di esecuzione, l’espulsione è sospesa per la durata del patronato.
 
 [^art_379-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474).
 [^art_379-2]: Comma introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974 (RU 1971 777 808, 1973 1840; FF 1965 I 474).
@@ -3887,7 +4295,9 @@ A tutte le persone, di buona condotta e di soddisfacente laboriosità, collocate
 
 #### Spese. Confisca. Devoluzioni allo
 
-#### Stato. Risarcimento dei danni. Esecuzione
+#### Stato. Risarcimento dei
+
+#### danni. Esecuzione
 
 ##### Art. 380
 
@@ -3973,8 +4383,9 @@ Il Consiglio federale vigila all’osservanza delle disposizioni del presente Co
 
 #### Art. 394
 
-Per le sentenze pronunciate in applicazione del presente Codice o di altre leggi federali, il diritto di grazia spetta: a.[^art_394-1] all’Assemblea federale, nelle cause giudicate dalla Corte penale federale o da un’autorità amministrativa della Confederazione;
+Per le sentenze pronunciate in applicazione del presente Codice o di altre leggi federali, il diritto di grazia spetta:
 
+- a.[^art_394-1] all’Assemblea federale, nelle cause giudicate dalla Corte penale federale o da un’autorità amministrativa della Confederazione;
 - b. all’autorità competente dei Cantoni nelle cause giudicate dalle autorità cantonali.
 
 [^art_394-1]: Nuovo testo giusta il n I 2 della LF dell'8 ott. 1999 concernente la soppressione delle assise federali, in vigore dal 1° mar. 2000 (RU 2000 505; FF 1999 6784).
@@ -4011,8 +4422,9 @@ I Cantoni devono prevedere la revisione del processo a favore del condannato con
 
 #### Art. 397<sup>bis</sup>[^art_397-1]
 
-<sup>1</sup> Il Consiglio federale, uditi i Cantoni, è autorizzato a emanare disposizioni completive circa: a. l’esecuzione di pene cumulative, di pene suppletive e di singole pene e misure da eseguire simultaneamente;
+<sup>1</sup> Il Consiglio federale, uditi i Cantoni, è autorizzato a emanare disposizioni completive circa:
 
+- a. l’esecuzione di pene cumulative, di pene suppletive e di singole pene e misure da eseguire simultaneamente;
 - b. l’assunzione dell’esecuzione delle pene e delle misure da parte di un altro Cantone;
 - c. la partecipazione del Cantone d’origine e del Cantone di domicilio alle spese di esecuzione delle pene e delle misure;
 - d. la procedura nel caso in cui un agente passa da una classe di età a un’altra fra il reato e il giudizio o durante l’esecuzione di una pena o di una misura e nel caso in cui i reati sono stati commessi in diverse classi di età;
@@ -4039,7 +4451,27 @@ I Cantoni devono prevedere la revisione del processo a favore del condannato con
 
 <sup>1</sup> Con l’attuazione del presente Codice sono abrogate tutte le disposizioni delle leggi penali federali contrarie allo stesso.
 
-<sup>2</sup> Sono in ispecie abrogati: a. il Codice penale federale del 4 febbraio 1853[^art_398-1]; la legge federale del 30 luglio 1859[^art_398-2] sugli arruolamenti e sull’entrata in servizio militare estero; il decreto federale del 5 giugno 1902[^art_398-3] concernente la revisione dell’articolo 67 del Codice penale federale; la legge federale del 30 marzo 1906[^art_398-4] che completa il Codice penale federale in quanto riguarda i delitti anarchici; la legge dell’8 ottobre 1936[^art_398-5] per reprimere fatti diretti a menomare l’indipendenza della Confederazione; b. la legge federale del 24 luglio 1852[^art_398-6] sulla estradizione di delinquenti od imputati; la legge federale del 2 febbraio 1872[^art_398-7] in complemento della legge d’estradizione; il concordato dell’8 giugno 1809 e dell’8 luglio 1818 relativo ai connotati, processure, arresti ed estradizioni di delinquenti o accusati, alle spese che ne risultano, agli interrogatori ed alla avocazione di testimoni in affari criminali, ed alla restituzione degli effetti rubati; c. l’articolo 25 numero 3 della legge federale dell’11 aprile 1889[^art_398-8] sulla esecuzione e sul fallimento; d. la legge federale del 1° luglio 1922[^art_398-9] concernente la commutazione della multa in prigionia e tutte le disposizioni delle altre leggi federali concernenti la commutazione delle multe; e. gli articoli 55 a 59 della legge federale del 24 giugno 1902[^art_398-10] concernente gli impianti elettrici a corrente forte e a corrente debole; f. gli articoli 36, 37, 42, 43, 44, 47, 49 a 53 capoverso 2 della legge federale dell’8 dicembre 1905[^art_398-11] sul commercio delle derrate alimentari e degli oggetti d’uso e consumo; g. gli articoli 30 a 32 della legge federale del 24 giugno 1909[^art_398-12] sui pesi e sulle misure; h. gli articoli 66 a 71 della legge federale del 7 aprile 1921[^art_398-13] sulla Banca Nazionale Svizzera; i. nell’articolo 38 capoverso 3 della legge federale del 14 ottobre 1922[^art_398-14] sulla corrispondenza telegrafica e telefonica, le parole «e dei Cantoni»; k. nella legge federale del 2 ottobre 1924[^art_398-15] sul servizio delle poste: l’articolo 56 capoverso 1; l’articolo 58 in quanto concerne i segni di valore postali; l’articolo 62 numero 1 capoverso 4; nell’articolo 63, le parole «e dei Cantoni»;
+<sup>2</sup> Sono in ispecie abrogati:
+
+- a. il Codice penale federale del 4 febbraio 1853[^art_398-1]; la legge federale del 30 luglio 1859[^art_398-2] sugli arruolamenti e sull’entrata in servizio militare estero; il decreto federale del 5 giugno 1902[^art_398-3] concernente la revisione dell’articolo 67 del Codice penale federale; la legge federale del 30 marzo 1906[^art_398-4] che completa il Codice penale federale in quanto riguarda i delitti anarchici; la legge dell’8 ottobre 1936[^art_398-5] per reprimere fatti diretti a menomare l’indipendenza della Confederazione;
+
+b. la legge federale del 24 luglio 1852[^art_398-6] sulla estradizione di delinquenti od imputati; la legge federale del 2 febbraio 1872[^art_398-7] in complemento della legge d’estradizione; il concordato dell’8 giugno 1809 e dell’8 luglio 1818 relativo ai connotati, processure, arresti ed estradizioni di delinquenti o accusati, alle spese che ne risultano, agli interrogatori ed alla avocazione di testimoni in affari criminali, ed alla restituzione degli effetti rubati;
+
+c. l’articolo 25 numero 3 della legge federale dell’11 aprile 1889[^art_398-8] sulla esecuzione e sul fallimento;
+
+d. la legge federale del 1° luglio 1922[^art_398-9] concernente la commutazione della multa in prigionia e tutte le disposizioni delle altre leggi federali concernenti la commutazione delle multe;
+
+e. gli articoli 55 a 59 della legge federale del 24 giugno 1902[^art_398-10] concernente gli impianti elettrici a corrente forte e a corrente debole;
+
+f. gli articoli 36, 37, 42, 43, 44, 47, 49 a 53 capoverso 2 della legge federale dell’8 dicembre 1905[^art_398-11] sul commercio delle derrate alimentari e degli oggetti d’uso e consumo;
+
+g. gli articoli 30 a 32 della legge federale del 24 giugno 1909[^art_398-12] sui pesi e sulle misure;
+
+h. gli articoli 66 a 71 della legge federale del 7 aprile 1921[^art_398-13] sulla Banca Nazionale Svizzera;
+
+i. nell’articolo 38 capoverso 3 della legge federale del 14 ottobre 1922[^art_398-14] sulla corrispondenza telegrafica e telefonica, le parole «e dei Cantoni»;
+
+k. nella legge federale del 2 ottobre 1924[^art_398-15] sul servizio delle poste: l’articolo 56 capoverso 1; l’articolo 58 in quanto concerne i segni di valore postali; l’articolo 62 numero 1 capoverso 4; nell’articolo 63, le parole «e dei Cantoni»;
 
 - l. la legge federale del 19 dicembre 1924[^art_398-16] concernente l’uso delittuoso di materie esplosive e di gas velenosi;
 - m. la legge federale del 30 settembre 1925[^art_398-17] concernente la repressione della tratta delle donne e dei fanciulli e la repressione della circolazione e del traffico delle pubblicazioni oscene;
@@ -4073,12 +4505,22 @@ I Cantoni devono prevedere la revisione del processo a favore del condannato con
 
 #### Art. 399
 
-Con l’attuazione del presente Codice, le disposizioni qui appresso della legislazione federale sono modificate come segue: a. l’articolo 3 numero 15 della legge federale del 22 gennaio 1892[^art_399-1] sull’estradizione agli Stati stranieri sarà del tenore seguente: ...
+Con l’attuazione del presente Codice, le disposizioni qui appresso della legislazione federale sono modificate come segue:
+
+- a. l’articolo 3 numero 15 della legge federale del 22 gennaio 1892[^art_399-1] sull’estradizione agli Stati stranieri sarà del tenore seguente:
+
+…
 
 - b. negli articoli 39, 40 e 41 della legge federale dell’8 dicembre 1905[^art_399-2] sul commercio delle derrate alimentari e degli oggetti d’uso e consumo, la pena privativa della libertà sarà la pena dell’arresto;
-- c. l’articolo 11 ultimo capoverso della legge federale del 2 ottobre 1924[^art_399-3] sui prodotti stupefacenti sarà del tenore seguente: ...
-- d. l’articolo 262 capoverso 3 della legge federale del 15 giugno 1934[^art_399-4] sulla procedura penale sarà del tenore seguente: ...[^art_399-5]
-- e. l’articolo 263 capoverso 3 della legge federale del 15 giugno 1934[^art_399-6] sulla procedura penale sarà del tenore seguente: ...[^art_399-7]
+- c. l’articolo 11 ultimo capoverso della legge federale del 2 ottobre 1924[^art_399-3] sui prodotti stupefacenti sarà del tenore seguente:
+
+... d. l’articolo 262 capoverso 3 della legge federale del 15 giugno 1934[^art_399-4] sulla procedura penale sarà del tenore seguente:
+
+…[^art_399-5]
+
+- e. l’articolo 263 capoverso 3 della legge federale del 15 giugno 1934[^art_399-6] sulla procedura penale sarà del tenore seguente:
+
+…[^art_399-7]
 
 [^art_399-1]: [CS 3 481. CS 1982 846 art. 109 cpv. 1]
 [^art_399-2]: [CS 4 463; RU 1979 1758, 1985 1992 n. I 1,1991 362 n. II 404. RU 1995 1469  art. 58 lett. a]. Vedi ora la LF del 9 ott. 1992 sulle derrate alimentari (RS 817.0).
@@ -4104,7 +4546,13 @@ Con l’attuazione del presente Codice, le disposizioni qui appresso della legis
 
 <sup>2.</sup> Nel triennio successivo all’entrata in vigore dell’articolo 179<sup>octies</sup>
 
-<sup>312</sup> , gli organi istruttori cantonali possono, fermi i presupposti dell’articolo 66 della legge federale sulla procedura penale[^art_400-2] , ordinare la sorveglianza ufficiale della corrispondenza postale, telefonica e telegrafica[^art_400-3] di determinate persone o avvalersi di apparecchi tecnici di sorveglianza fintanto che il diritto cantonale non contenga un esplicito fondamento legale a tenore del presente Codice. Il direttore cantonale di polizia può ordinare tali misure anche al fine di impedire un reato che giustifichi l’intervento, qualora determinate circostanze facciano presumere che si stia preparando un reato di tal tipo. Funge d’autorità giudiziaria competente per l’approvazione il presidente della Camera d’accusa cantonale ovvero, se non vi è una speciale camera d’accusa, il presidente del tribunale supremo. La procedura è retta per analogia dagli articoli 66<sup>bis</sup>, 66<sup>ter</sup> e 66<sup>quater</sup> capoverso 1[^art_400-4] della legge federale sulla procedura penale.
+<sup>321</sup> , gli organi istruttori cantonali possono, fermi i presupposti dell’articolo 66 della legge federale sulla procedura penale[^art_400-2] , ordinare la sorveglianza ufficiale della corrispondenza postale, telefonica e telegrafica[^art_400-3] di determinate persone o avvalersi di apparecchi tecnici di sorveglianza fintanto che il diritto cantonale non contenga un esplicito fondamento legale a tenore del presente Codice.
+
+Il direttore cantonale di polizia può ordinare tali misure anche al fine di impedire un reato che giustifichi l’intervento, qualora determinate circostanze facciano presumere che si stia preparando un reato di tal tipo.
+
+Funge d’autorità giudiziaria competente per l’approvazione il presidente della Camera d’accusa cantonale ovvero, se non vi è una speciale camera d’accusa, il presidente del tribunale supremo.
+
+La procedura è retta per analogia dagli articoli 66<sup>bis</sup>, 66<sup>ter</sup> e 66<sup>quater</sup> capoverso 1[^art_400-4] della legge federale sulla procedura penale.
 
 [^art_400-1]: Introdotto dal n. VII della LF del 23 mar. 1979 sulla protezione della sfera segreta personale, in vigore dal 1° ott. 1979 (RU 1979 1170 1179; FF 1976 I 479, II 1545).
 [^art_400-2]: RS 312.0
@@ -4132,7 +4580,15 @@ La riforma degli stabilimenti, resa necessaria dalla presente legge[^ii-1] , dev
 
 ## III
 
-1\. Il rapporto tra le nuove disposizioni e il diritto vigente si determina secondo le norme sancite negli articoli 336 lettera e, 337 e 338. 2. L’articolo 100<sup>bis</sup> numero 4 ha effetto soltanto fino all’istituzione di uno stabilimento chiuso d’educazione al lavoro. 3. Gli effetti che la legislazione federale e cantonale connetteva finora alla privazione dei diritti civici non valgono in materia di ineleggibilità (art. 51). L’articolo 1 della legge federale del 29 aprile 1920[^iii-1] sugli effetti di diritto pubblico del pignoramento infruttuoso e del fallimento è modificato come segue: ...[^iii-2] Gli effetti delle privazioni dei diritti civici pronunciate in sentenze anteriori cessano con l’entrata in vigore della presente legge in quanto non concernono l’eleggibilità a membro di un’autorità o a un pubblico ufficio. L’articolo 241 capoverso 1 della legge federale del 15 giugno 1934[^iii-3] sulla procedura penale è modificato come segue: ...[^iii-4]
+1\. Il rapporto tra le nuove disposizioni e il diritto vigente si determina secondo le norme sancite negli articoli 336 lettera e, 337 e 338.
+
+2\. L’articolo 100<sup>bis</sup> numero 4 ha effetto soltanto fino all’istituzione di uno stabilimento chiuso d’educazione al lavoro.
+
+3\. Gli effetti che la legislazione federale e cantonale connetteva finora alla privazione dei diritti civici non valgono in materia di ineleggibilità (art. 51).
+
+L’articolo 1 della legge federale del 29 aprile 1920[^iii-1] sugli effetti di diritto pubblico del pignoramento infruttuoso e del fallimento è modificato come segue: ...[^iii-2] Gli effetti delle privazioni dei diritti civici pronunciate in sentenze anteriori cessano con l’entrata in vigore della presente legge in quanto non concernono l’eleggibilità a membro di un’autorità o a un pubblico ufficio.
+
+L’articolo 241 capoverso 1 della legge federale del 15 giugno 1934[^iii-3] sulla procedura penale è modificato come segue: ...[^iii-4]
 
 [^iii-1]: [CS 3 70, 1971 n. III 3, 1986 II 4. RU 1995 1227 all. n. 7]
 [^iii-2]: Testo inserito nella L menzionata.
