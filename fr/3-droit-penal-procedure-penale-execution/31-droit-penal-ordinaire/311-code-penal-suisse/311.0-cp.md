@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040101/fr"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040301/fr"
+version_date: "2004-03-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 22 décembre 2003)
+du 21 décembre 1937 (Etat le 17 février 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2434,13 +2434,19 @@ sera, sur plainte, puni de l’emprisonnement ou de l’amende.
 
 [^art_179quater-1]: Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969 (RO 1969 327 330; FF 1968 I 609).
 
-##### Actes non <br>punissables
+##### Enregistrements non <br>punissables
 
 ###### Art. 179quinquies[^art_179quinquies-1]
 
-N’est pas punissable en vertu de l’art. 179bis, al. 1, ni de l’art. 179ter, al. 1, celui qui aura enregistré des appels de détresse pour le compte de services d’assistance, de secours ou de sécurité.
+<sup>1</sup> N’est pas punissable en vertu des art. 179bis, al. 1, et 179ter, al. 1, celui qui, en tant qu’interlocuteur ou en tant qu’abonné[^art_179quinquies-2] de la ligne utilisée, aura enregistré des conversations téléphoniques:
 
-[^art_179quinquies-1]: Introduit par le ch. I de la LF du 20 déc. 1968 (RO 1969 327; FF 1968 I 609). Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 30 avril 1997 sur les télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
+- a. avec des services d’assistance, de secours ou de sécurité;
+- b. portant sur des commandes, des mandats, des réservations ou d’autres transactions commerciales de même nature, dans le cadre de relations d’affaires;
+
+<sup>2</sup> Les art. 179bis, al. 2 et 3, et 179ter, al. 2, s’appliquent par analogie à l’utilisation des enregistrements.
+
+[^art_179quinquies-1]: Introduit par le ch. I de la LF du 20 déc. 1968 (RO 1969 327; FF 1968 I 609). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 823 824; FF 2001 2502 5556)
+[^art_179quinquies-2]: Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
 
 ##### Mise en <br>circulation <br>et réclame <br>en faveur <br>d’appareils d’écoute, de <br>prise de son <br>et de prise de <br>vues
 
