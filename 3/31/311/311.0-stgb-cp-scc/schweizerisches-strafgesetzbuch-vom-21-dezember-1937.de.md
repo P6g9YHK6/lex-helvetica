@@ -3,19 +3,19 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19980401/de"
-version_date: "1998-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19990101/de"
+version_date: "1999-01-01"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
 source_format: "docx"
 ---
 
-(Stand am 17. März 1998)[^preface-1]¶311.0
+(Stand am 10. November 1998)[^preface-1]¶311.0
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937 (Stand am 17. März 1998)
+vom 21. Dezember 1937 (Stand am 10. November 1998)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -73,7 +73,7 @@ wenn die Strafe, zu der er im Auslande verurteilt wurde, vollzogen, erlassen ode
 
 <sup>2</sup> Hat der Täter wegen der Tat im Ausland eine Strafe ganz oder teilweise verbüsst, so rechnet ihm der schweizerische Richter die verbüsste Strafe an.
 
-[^art_4-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951 (AS 1951 116; BBl 1949 I 1249.
+[^art_4-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951 (AS 1951 116; BBl 1949 I 1249).
 
 ###### Verbrechen <br>oder Vergehen <br>im Auslande <br>gegen Schweizer
 
@@ -1995,11 +1995,13 @@ wird mit Gefängnis oder mit Busse bestraft.
 
 Wer eine Handelsregisterbehörde zu einer unwahren Eintragung veranlasst oder ihr eine eintragungspflichtige Tatsache verschweigt, wird mit Gefängnis oder mit Busse bestraft.
 
-###### Art. 154
+###### Art. 154[^art_154-1]
+
+[^art_154-1]: Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2290; BBl 1991 II 969).
 
 ##### Warenfälschung
 
-###### Art. 155
+###### <br>Art. 155
 
 1\. Wer zum Zwecke der Täuschung in Handel und Verkehr
 
@@ -2107,7 +2109,7 @@ wird mit Gefängnis oder Busse bestraft.
 
 [^art_161bis-1]: Eingefügt durch Art. 46 des Börsengesetzes vom 24. März 1995, in Kraft seit 1. Febr. 1997 (SR 954.1).
 
-#### 2. Verletzung des Fabrikations- oder Geschäftsgeheimnisses
+#### 2. Verletzung des Fabrikations-oder Geschäftsgeheimnisses
 
 ##### Art. 162
 
@@ -3192,6 +3194,14 @@ wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 
 [^art_260ter-1]: Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Aug. 1994 (AS 1994 1614 1618; BBl 1993 III 277).
 
+#### Gefährdung <br>der öffentlichen Sicherheit mit Waffen
+
+##### Art. 260quater[^art_260quater-1]
+
+Wer jemandem Schusswaffen, gesetzlich verbotene Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile verkauft, vermietet, schenkt, überlässt oder vermittelt, obwohl er weiss oder annehmen muss, dass sie zur Begehung eines Vergehens oder Verbrechens dienen sollen, wird mit Gefängnis bis zu fünf Jahren oder mit Busse bestraft, sofern kein schwererer Straftatbestand erfüllt ist,
+
+[^art_260quater-1]: Eingefügt durch Art. 41 des Waffengesetzes vom 20. Juni 1997, in Kraft seit 1. Jan. 1999 (SR 514.54).
+
 #### Störung der Glaubens- und Kultusfreiheit
 
 ##### Art. 261
@@ -3242,7 +3252,7 @@ wird mit Gefängnis oder mit Busse bestraft.
 
 <sup>2</sup> Hat der Täter in diesem selbstverschuldeten Zustand eine mit Zuchthaus als einziger Strafe bedrohte Tat verübt, so ist die Strafe Gefängnis.
 
-### Dreizehnter Titel: <br>Verbrechen und Vergehen gegen den Staat und die <br>Landesverteidigung
+### Dreizehnter Titel: <br>Verbrechen und Vergehen gegen den Staat <br>und die Landesverteidigung
 
 #### Art. 264[^art_264-1]
 
@@ -4667,7 +4677,7 @@ Der Bundesrat erlässt durch Verordnung die ergänzenden Vorschriften über das 
 
 <sup>1</sup> Die Bestimmungen des Bundesgesetzes vom 9. Dezember 1850[^art_366-1] über die Verantwortlichkeit der eidgenössischen Behörden und Beamten und des Bundesgesetzes vom 26. März 1934[^art_366-2] über die politischen und polizeilichen Garantien zugunsten der Eidgenossenschaft bleiben in Kraft.
 
-<sup>2</sup> Die Kantone bleiben berechtigt, Bestimmungen zu erlassen, wonach:
+<br>2 Die Kantone bleiben berechtigt, Bestimmungen zu erlassen, wonach:
 
 - a. die strafrechtliche Verantwortlichkeit der Mitglieder ihrer gesetzgebenden Behörden wegen Äusserungen in den Verhandlungen dieser Behörden aufgehoben oder beschränkt wird;
 - b. die Strafverfolgung der Mitglieder ihrer obersten Vollziehungs- und Gerichtsbehörden wegen Verbrechen oder Vergehen im Amte vom Vorentscheid einer nicht richterlichen Behörde abhängig gemacht und die Beurteilung in solchen Fällen einer besondern Behörde übertragen wird.
@@ -5085,7 +5095,7 @@ Artikel 1 des Bundesgesetzes vom 29. April 1920[^schlussbestimmungen_der_änderu
 
 Die Folgen der in früheren Urteilen ausgesprochenen Einstellungen in der bürgerlichen Ehrenfähigkeit fallen mit dem Inkrafttreten dieses Gesetzes dahin, soweit sie nicht die Wählbarkeit in Behörden und öffentliche Ämter betreffen.
 
-4\. Artikel 241 Absatz 1 des Bundesstrafrechtspflegegesetzes[^schlussbestimmungen_der_änderung_vom_18_-5] wird wie folgt geändert:
+<br>4. Artikel 241 Absatz 1 des Bundesstrafrechtspflegegesetzes[^schlussbestimmungen_der_änderung_vom_18_-5] wird wie folgt geändert:
 
 …[^schlussbestimmungen_der_änderung_vom_18_-6]
 
