@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20040501/it"
-version_date: "2004-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20040701/it"
+version_date: "2004-07-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -19,7 +19,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 13 aprile 2004)
+del 30 marzo 1911 (Stato 1° giugno 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1828,17 +1828,21 @@ Rimangono riservate le speciali disposizioni che la legge stabilisce per la tras
 
 <sup>1</sup> Chi assume un patrimonio od un’azienda con l’attivo ed il passivo, rimane senz’altro obbligato verso i creditori per i debiti inerenti, tosto che l’assunzione sia stata comunicata ai creditori dall’assuntore o sia stata pubblicata su pubblici fogli.
 
-<sup>2</sup> Il debitore precedente rimane tuttavia obbligato solidalmente col nuovo debitore ancora per due anni, i quali cominciano a decorrere per i debiti scaduti dal giorno della comunicazione o della pubblicazione e per i non scaduti dal giorno della scadenza.
+<sup>2</sup> Il debitore precedente rimane tuttavia obbligato solidalmente col nuovo debitore per altri tre anni, i quali cominciano a decorrere, per i debiti scaduti, dal giorno della comunicazione o della pubblicazione e, per quelli non scaduti, dal giorno della scadenza.[^art_181-1]
 
 <sup>3</sup> Questa assunzione di debiti ha del resto gli stessi effetti come quella di un singolo debito.
 
-###### VI. Fusione <br>e trasformazione di aziende
+<sup>4</sup> L’assunzione di un patrimonio o di un’azienda di società commerciali, società cooperative, associazioni, fondazioni o ditte individuali iscritte nel registro di commercio è disciplinata dalle disposizioni della legge del 3 ottobre 2003[^art_181-2] sulla fusione.[^art_181-3]
 
-###### Art. 182
+[^art_181-1]: Nuovo testo giusta il n. 2 dell'all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301).
+[^art_181-2]: RS 221.301
+[^art_181-3]: Introdotto dal n. 2 dell'all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301).
 
-<sup>1</sup> Qualora un’azienda venga fusa con un’altra mediante reciproca assunzione dell’attivo e del passivo, gli effetti dell’assunzione di un patrimonio si applicano ai creditori delle due aziende e l’azienda nuova è responsabile per tutti i debiti.
+###### VI. ...
 
-<sup>2</sup> Lo stesso vale pel caso della costituzione di una società in nome collettivo od in accomandita di fronte al passivo di una azienda appartenuta sin qui ad un singolo proprietario.
+###### Art. 182[^art_182-1]
+
+[^art_182-1]: Abrogato dal n. 2 dell'all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RS 221.301).
 
 ###### VII. Divisione ereditaria: vendita di fondi
 
@@ -2315,7 +2319,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### I. ...
 
-###### Art. 226*a*–226*d*[^art_226a-1]
+###### Art. 226*a* a 226*d*[^art_226a-1]
 
 [^art_226a-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085 1094). Abrogati dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
 
@@ -2323,7 +2327,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 [^art_226e-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094). Abrogato dal n. I della LF del 14 dic. 1990 (RU 1991 974; FF 1989 III 1121, 1990 I 103).
 
-###### Art. 226*f*–226*k*[^art_226f-1]
+###### Art. 226*f* a 226*k*[^art_226f-1]
 
 [^art_226f-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085 1094). Abrogati dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
 
@@ -5537,7 +5541,7 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 340*a* | capoverso 1 (limitazioni del divieto di concorrenza); |
 | articolo 340*c* | (cessazione del divieto di concorrenza); |
 | articolo 341 | capoverso 1 (irrinunciabilità); |
-| articolo 345*a* | (obblighi del maestro di tirocinio); |
+| articolo 345*a* | (obblighi del maestro di tirocinio[^art_362-5]); |
 | articolo 346*a* | (attestato di tirocinio); |
 | articolo 349*a* | capoverso 1 (salario del commesso viaggiatore); |
 | articolo 349*b* | capoverso 3 (pagamento della provvigione); |
@@ -5547,7 +5551,7 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 352*a*: | capoverso 3 (responsabilità del lavoratore a <br>domicilio); |
 | articolo 353: | (accettazione del prodotto del lavoro); |
 | articolo 353*a*: | (pagamento del salario); |
-| articolo 353*b*: | capoverso 1 (salario in caso di impedimento al <br>lavoro).[^art_362-5] |
+| articolo 353*b*: | capoverso 1 (salario in caso di impedimento al <br>lavoro).[^art_362-6] |
 
 <sup>2</sup> Sono nulli gli accordi e le clausole di contratti normali e contratti collettivi di lavoro deroganti alle disposizioni surriferite a svantaggio del lavoratore.
 
@@ -5555,7 +5559,8 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 [^art_362-2]: Nuovo testo giusta l’art. 13 della L del 6 ott. 1989 sulle attività giovanili, in vigore dal 1° gen. 1991 (RS 446.1).
 [^art_362-3]: Nuovo testo giusta il n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1995 (RS 831.42).
 [^art_362-4]: Abrogato dal n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.42).
-[^art_362-5]: Nuovo testo giusta il n. I del DF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472 1479; FF 1984 II 494).
+[^art_362-5]: Ora: del datore di lavoro.
+[^art_362-6]: Nuovo testo giusta il n. I del DF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472 1479; FF 1984 II 494).
 
 #### Titolo undecimo: Del contratto di appalto
 
@@ -10000,15 +10005,16 @@ Salvo contraria disposizione della legge o dello statuto, l’assemblea generale
 - 3. la limitazione della trasferibilità delle azioni nominative;
 - 4. l’aumento autorizzato o condizionale del capitale;
 - 5. l’aumento del capitale con capitale proprio, mediante conferimento in natura o per un’assunzione di beni, e la concessione di vantaggi speciali;
-- 6. la limitazione o soppressione del diritto d’opzione;
+- 6. la limitazione o soppressione del diritto d’opzione.
 - 7. il trasferimento della sede della società;
-- 8. lo scioglimento della società senza liquidazione.
+- 8. ...[^art_704-2]
 
 <sup>2</sup> Le disposizioni statutarie che prevedono, per talune deliberazioni, una maggioranza superiore a quella prescritta dalla legge possono essere adottate soltanto alla maggioranza prevista.
 
 <sup>3</sup> I titolari di azioni nominative che non abbiano aderito ad una deliberazione concernente la modificazione dello scopo sociale o l’introduzione di azioni con diritto di voto privilegiato non sono vincolati, durante un periodo di sei mesi dalla pubblicazione di questa deliberazione nel «Foglio ufficiale svizzero di commercio», alle limitazioni statutarie della trasferibilità delle azioni.
 
 [^art_704-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_704-2]: Abrogato dal n. 2 dell'all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RS 221.301).
 
 ###### V. Revoca del consiglio d’amministrazione <br>e dell’ufficio <br>di revisione
 
@@ -10372,11 +10378,12 @@ I revisori devono disporre dei requisiti necessari per poter adempiere le loro f
 
 ###### Art. 727*c*[^art_727c-1]
 
-<sup>1</sup> I revisori devono essere indipendenti dal consiglio d’amministrazione e dall’azionista che dispone della maggioranza dei voti. In particolare, non possono essere né dipendenti della società da verificare né eseguire per essa lavori incompatibili con il mandato di verifica.
+<sup>1</sup> I revisori devono essere indipendenti dal consiglio d’amministrazione e dall’azionista che dispone della maggioranza dei voti. In particolare, non possono essere né dipendenti della società da verificare, né eseguire per essa lavori incompatibili con il mandato di verifica. Non possono inoltre accettare vantaggi particolari.[^art_727c-2]
 
 <sup>2</sup> Se un azionista o un creditore lo esige, essi devono altresì essere indipendenti dalle società che appartengono allo stesso gruppo.
 
 [^art_727c-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_727c-2]: Nuovo testo giusta il n. 2 dell'all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301).
 
 ###### 4. Nomina <br>di una società commerciale <br>o cooperativa
 
@@ -10565,9 +10572,11 @@ Lo scioglimento della società, eccetto che avvenga per fallimento o sentenza de
 
 ###### III. Conseguenze
 
-###### Art. 738
+###### Art. 738[^art_738-1]
 
-La società disciolta entra in liquidazione, tranne nei casi di fusione, di assunzione da parte d’una corporazione di diritto pubblico o di trasformazione in una società a garanzia limitata.
+La società sciolta entra in liquidazione, tranne nei casi di fusione, di scissione o di trasferimento del suo patrimonio a una corporazione di diritto pubblico.
+
+[^art_738-1]: Nuovo testo giusta il n. 2 dell'all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301).
 
 ##### B. Scioglimento seguito da <br>liquidazione
 
@@ -10667,47 +10676,13 @@ Terminata la liquidazione, i liquidatori devono notificare all’ufficio del reg
 
 I libri della società disciolta saranno conservati, per la durata di dieci anni, in un luogo sicuro designato dai liquidatori o, in mancanza d’accordo tra di essi, dall’ufficio del registro di commercio.
 
-##### C. Scioglimento senza <br>liquidazione
+##### C. Scioglimento senza liquidazione
 
-###### I. Fusione
+###### I. ...
 
-###### 1. Assunzione di una società <br>anonima da parte di un’altra
+###### Art. 748 a 750[^art_748-1]
 
-###### Art. 748
-
-Qualora una società anonima sia disciolta mediante assunzione del suo attivo e del suo passivo da parte di un’altra società anonima, si applicano le seguenti norme:
-
-- 1. il consiglio d’amministrazione della società assuntrice deve diffidare i creditori della società disciolta secondo le disposizioni riguardanti la liquidazione;
-- 2. il patrimonio della società disciolta dev’essere amministrato separatamente, finché i creditori di essa siano soddisfatti o garantiti. L’amministrazione spetta alla società assuntrice;
-- 3. gli amministratori della società assuntrice rispondono personalmente ed in solido verso i creditori che il patrimonio della società disciolta sia amministrato separatamente;
-- 4. finché dura l’amministrazione separata, la società conserva il suo foro anteriore;
-- 5. durante tale periodo di tempo, il patrimonio assunto si considera come patrimonio della società disciolta nei rapporti tra i creditori della medesima da un lato e, dall’altro, la società assuntrice ed i creditori di questa. Nel fallimento della società assuntrice siffatto patrimonio forma una massa distinta e deve essere, in quanto necessario, adoperato esclusivamente al soddisfacimento dei creditori della società disciolta;
-- 6. la fusione del patrimonio delle due società non può avere luogo prima del tempo in cui il patrimonio d’una società anonima disciolta può essere ripartito tra gli azionisti;
-- 7. lo scioglimento della società dev’essere notificato per l’iscrizione nel registro di commercio; la cancellazione dev’essere chiesta dopo che i creditori sociali siano stati soddisfatti o garantiti;
-- 8. dopo l’iscrizione dello scioglimento le azioni della società assuntrice destinate a soddisfare gli azionisti della società disciolta saranno loro consegnate in conformità del contratto di fusione.
-
-###### 2. Riunione di più società <br>anonime
-
-###### Art. 749
-
-<sup>1</sup> Più società anonime possono essere assunte da una società anonima costituenda, in modo che il loro patrimonio passi nel patrimonio di questa senza liquidazione.
-
-<sup>2</sup> A siffatta fusione si applicano le norme sulla costituzione della società anonima e quelle sull’assunzione di una società anonima da parte di un’altra.
-
-<sup>3</sup> Valgono inoltre le seguenti disposizioni:
-
-- 1. Per atto pubblico le società devono conchiudere il contratto di fusione, approvare lo statuto della nuova società, accertare l’assunzione di tutte le azioni delle società preesistenti ed il conferimento del loro patrimonio, nominare gli organi necessari della nuova società;
-- 2. il contratto di fusione dev’essere approvato dall’assemblea generale di ciascuna delle società che si fondono;
-- 3. in base a tali deliberazioni d’approvazione, la nuova società è, con atto pubblico, dichiarata costituita ed è iscritta nel registro di commercio;
-- 4. le azioni della nuova società sono poi, conformemente al contratto di fusione, date in cambio delle vecchie azioni.
-
-###### 3. Assunzione <br>da parte di una società in <br>accomandita per azioni
-
-###### Art. 750
-
-<sup>1</sup> Quando una società anonima sia sciolta per essere stata assunta con l’attivo ed il passivo da una società in accomandita per azioni, gli amministratori di quest’ultima rispondono personalmente ed in solido delle obbligazioni della società anonima disciolta.
-
-<sup>2</sup> Si applicano del resto per analogia le norme riguardanti l’assunzione da parte di un’altra società anonima.
+[^art_748-1]: Abrogati dal n. 2 dell'all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RS 221.301).
 
 ###### II. Assunzione <br>da parte di una corporazione di diritto pubblico
 
@@ -10909,7 +10884,9 @@ Le deliberazioni dell’assemblea generale riguardanti il cambiamento dello scop
 
 <sup>2</sup> Lo scioglimento della società in accomandita per azioni soggiace del resto alle disposizioni che reggono lo scioglimento della società anonima; tuttavia solo col consenso dell’amministrazione la società può essere sciolta mediante una deliberazione dell’assemblea generale prima del termine fissato nello statuto.
 
-<sup>3</sup> All’assunzione di una società in accomandita per azioni da parte di una società anonima o di un’altra società in accomandita per azioni s’applicano le disposizioni riguardanti la fusione di più società anonime.
+<sup>3</sup> …[^art_770-1]
+
+[^art_770-1]: Abrogato dal n. 2 dell'all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RS 221.301).
 
 #### E. Disdetta
 
@@ -11471,41 +11448,11 @@ Lo scioglimento della società, eccetto che avvenga per il fallimento di questa,
 
 Alla nomina e alla revoca di liquidatori, alla procedura di liquidazione, alla cancellazione della società nel registro di commercio ed alla conservazione dei libri si applicano le disposizioni sulla società anonima.
 
-##### E. Trasformazione di una <br>società anonima <br>in una società a garanzia limitata
-
-###### I. Requisiti
-
-###### Art. 824
-
-Una società anonima può trasformarsi senza liquidazione in una società a garanzia limitata alle seguenti condizioni:
-
-- 1. che il capitale della società a garanzia limitata non sia inferiore a quello della società anonima;
-- 2. che mediante pubblicazione conforme alle prescrizioni statutarie sia data agli azionisti la possibilità di partecipare alla nuova società fino al totale dell’importo nominale delle loro azioni;
-- 3. che questa partecipazione rappresenti almeno i due terzi del capitale sociale della società anonima.
-
-###### II. Diritti degli azionisti
-
-###### Art. 825
-
-<sup>1</sup> Ogni azionista, che non partecipa alla nuova società o che vi partecipa soltanto con una parte delle sue azioni, può chiederle il pagamento della quota proporzionale che gli spetta nel patrimonio della società disciolta.
-
-<sup>2</sup> Questa quota è calcolata in base a un bilancio, il quale nella assemblea generale degli azionisti deve ottenere una maggioranza favorevole di tre quarti almeno del capitale sociale rappresentato.
-
-###### III. Diritti dei creditori
-
-###### Art. 826
-
-<sup>1</sup> Il patrimonio della società disciolta passa senz’altro con la iscrizione della nuova società a quest’ultima.
-
-<sup>2</sup> Immediatamente dopo l’iscrizione della nuova società nel registro di commercio, i creditori della società disciolta devono essere diffidati, mediante pubblicazione, conforme alle norme statutarie e ripetuta tre volte, a notificare i loro crediti entro un congruo termine; la pubblicazione avvertirà i creditori che la nuova società diventerà loro debitrice, salvo espressa opposizione da parte loro.
-
-<sup>3</sup> I creditori, che notificano i loro crediti senza accettare la nuova società come debitrice, devono essere soddisfatti o garantiti. Solo dopo che i diritti di tutti questi creditori sono stati salvaguardati nel modo indicato, possono essere eseguiti pagamenti agli azionisti col patrimonio della società disciolta.
-
-<sup>4</sup> I gerenti rispondono personalmente ed in solido, verso i creditori della società disciolta, dell’osservanza di queste norme.
-
-<sup>5</sup> Lo scioglimento della società dev’essere notificato per l’iscrizione nel registro di commercio. La cancellazione della società disciolta dev’essere chiesta dopo che siano stati soddisfatti o garantiti i creditori che non accettano come debitrice la nuova società.
-
 #### Capo quinto: Responsabilità
+
+##### Art. 824 a 826[^art_824-1]
+
+[^art_824-1]: Abrogati dal n. 2 dell'all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RS 221.301).
 
 ##### Art. 827
 
@@ -12127,9 +12074,9 @@ Nell’assemblea generale o nella votazione per corrispondenza ogni socio ha un 
 
 <sup>1</sup> Salvo contraria disposizione della legge o dello statuto, l’assemblea generale prende le sue deliberazioni e fa le nomine di sua competenza a maggioranza assoluta dei voti emessi. La stessa norma si applica alle deliberazioni prese ed alle nomine fatte per corrispondenza.
 
-<sup>2</sup> Per lo scioglimento e la fusione della società cooperativa, come pure per la modificazione dello statuto è necessario che la maggioranza favorevole sia costituita dai due terzi dei voti emessi.[^art_888-1] Lo statuto può porre, per siffatte deliberazioni, requisiti anche più rigorosi.
+<sup>2</sup> Per lo scioglimento della società cooperativa e la modificazione del suo statuto è necessario che la maggioranza favorevole sia costituita dai due terzi dei voti emessi. Lo statuto può porre, per siffatte deliberazioni, requisiti anche più rigorosi.[^art_888-1]
 
-[^art_888-1]: RU 54 774
+[^art_888-1]: Nuovo testo giusta il n. 2 dell'all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301).
 
 ###### 2. Aumento delle prestazioni dei soci
 
@@ -12179,7 +12126,9 @@ Nell’assemblea generale o nella votazione per corrispondenza ogni socio ha un 
 
 <sup>1</sup> Le società mutue d’assicurazione al beneficio d’una concessione che hanno più di mille soci possono, mediante lo statuto, delegare in tutto o in parte i poteri dell’assemblea generale all’amministrazione.
 
-<sup>2</sup> Non possono essere delegati i poteri dell’assemblea generale riguardanti l’introduzione o l’aggravamento dell’obbligo di eseguire versamenti suppletivi, lo scioglimento della società e la sua fusione.
+<sup>2</sup> Non possono essere delegati i poteri dell’assemblea generale riguardanti l’introduzione o l’aggravamento dell’obbligo di eseguire versamenti suppletivi, lo scioglimento della società, la sua fusione, la sua scissione e la trasformazione della sua forma giuridica.[^art_893-1]
+
+[^art_893-1]: Nuovo testo giusta il n. 2 dell'all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301).
 
 ##### B. Amministrazione
 
@@ -12379,23 +12328,11 @@ Lo scioglimento della società, eccetto che avvenga per fallimento, dev’essere
 
 <sup>5</sup> Qualora lo statuto non disponga diversamente, la destinazione è deliberata dall’assemblea generale.
 
-##### D. Fusione
+##### D. ...
 
-###### Art. 914
+###### Art. 914[^art_914-1]
 
-Qualora una società cooperativa sia sciolta mediante assunzione del suo attivo e del suo passivo da parte di un’altra società cooperativa, si applicano le seguenti norme:
-
-- 1. l’amministrazione della società assuntrice deve diffidare i creditori della società disciolta secondo le disposizioni riguardanti la liquidazione;
-- 2. il patrimonio della società disciolta dev’essere amministrato separatamente, finché i creditori di essa siano soddisfatti o garantiti. L’amministrazione spetta alla società assuntrice;
-- 3. gli amministratori della società assuntrice rispondono personalmente ed in solido verso i creditori che il patrimonio della società disciolta sia amministrato separatamente;
-- 4. finché dura l’amministrazione separata, la società conserva il suo foro anteriore;
-- 5. durante tale periodo di tempo, il patrimonio assunto si considera ancora come patrimonio della società disciolta nei rapporti tra i creditori della medesima da un lato e, dall’altro, la società assuntrice ed i creditori di questa. Nel fallimento della società assuntrice siffatto patrimonio forma una massa distinta e deve essere, in quanto necessario, adoperato esclusivamente al soddisfacimento dei creditori della società disciolta;
-- 6. la fusione del patrimonio delle due società non può avere luogo prima del tempo in cui può essere disposto del patrimonio di una società cooperativa disciolta;
-- 7. lo scioglimento della società dev’essere notificato per l’iscrizione nel registro di commercio; la cancellazione dev’essere chiesta dopo che i creditori sociali siano stati soddisfatti o garantiti;
-- 8. con l’iscrizione nel registro di commercio dello scioglimento i soci della società disciolta diventano soci della società assuntrice ed hanno tutti i diritti e gli obblighi di questi;
-- 9. finché dura l’amministrazione separata, i soci della società disciolta non possono essere convenuti se non per i debiti di questa e solo in conformità delle disposizioni che reggevano la loro responsabilità prima dello scioglimento;
-- 10. durante tale periodo di tempo non può essere opposta ai creditori della società disciolta la limitazione che, per la fusione, subisse la responsabilità dei suoi soci od il loro obbligo d’eseguire versamenti suppletivi;
-- 11. qualora la fusione abbia per effetto d’introdurre o d’aggravare la responsabilità dei soci della società disciolta o il loro obbligo d’eseguire versamenti suppletivi, essa può essere deliberata soltanto a maggioranza di tre quarti di tutti i soci. Le disposizioni sulla responsabilità e sull’obbligo d’eseguire versamenti suppletivi non sono applicabili ai soci che non hanno aderito alla fusione e che entro tre mesi dalla pubblicazione della rispettiva deliberazione dichiarano di recedere dalla società.
+[^art_914-1]: Abrogato dal n. 2 dell'all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RS 221.301).
 
 ##### E. Assunzione <br>da parte d’una <br>corporazione di diritto pubblico
 
@@ -12590,6 +12527,18 @@ Il registro di commercio è pubblico; lo stesso dicasi delle notificazioni e dei
 ###### Art. 936
 
 Il Consiglio federale emana le norme particolareggiate riguardanti l’obbligo di farsi iscrivere nel registro di commercio.
+
+###### Numero di <br>identificazione
+
+###### Art. 936*a*[^art_936a-1]
+
+<sup>1</sup> Alle ditte individuali, alle società in nome collettivo, alle società in accomandita, alle società di capitali, alle società cooperative, alle associazioni, alle fondazioni e agli istituti di diritto pubblico iscritti nel registro di commercio è assegnato un numero di identificazione.
+
+<sup>2</sup> Il numero di identificazione permane invariato nel corso dell’intera esistenza del soggetto giuridico, anche in caso di trasferimento della sede o di trasformazione o di cambiamento del nome o della ditta.
+
+<sup>3</sup> Il Consiglio federale emana le disposizioni esecutive. Può prevedere che il numero di identificazione figuri, con la ditta, sulle lettere, i bollettini d’ordinazione e le fatture.
+
+[^art_936a-1]: Introdotto dal n. 2dell'all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301).
 
 ##### IV. Modificazioni
 
@@ -12904,7 +12853,7 @@ Con la girata e la consegna del titolo girato, se questo è trasferibile, tutti 
 
 <sup>2</sup> La stessa norma vale per la conversione di titoli al portatore in titoli all’ordine o nominativi. In questo caso, qualora manchi il consenso d’una delle persone a cui il titolo conferisce diritti o impone obblighi, la conversione ha effetto, ma solo tra il creditore, che l’ha operata, ed il suo diretto successore.
 
-##### E. Ammorta- <br>mento
+##### E. Ammortamento
 
 ###### I. Requisiti
 
@@ -14085,7 +14034,7 @@ L’azione d’indebito arricchimento contro il trattario, contro il domiciliata
 
 La legge del luogo dove il titolo fu emesso determina se il portatore d’una cambiale acquista il credito per il quale l’emissione fu fatta.
 
-###### f. Ammorta- <br>mento
+###### f. Ammortamento
 
 ###### Art. 1095
 
@@ -15422,11 +15371,9 @@ Le società anonime, le società in accomandita per azioni e le società coopera
 [^art_3-3]: Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393).
 [^art_3-4]: Questo art. ha ora un nuovo testo.
 
-#### III. Trasformazione di società cooperative
+##### Art. 4[^art_4-3]
 
-##### Art. 4
-
-Il Consiglio federale può, in modo generale o in singoli casi, emanare norme sulla trasformazione, senza liquidazione, di una società cooperativa in una società commerciale. Esso salvaguarderà convenientemente gli interessi dei soci e dei creditori.
+[^art_4-3]: Abrogato dal n. 2 dell'all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RS 221.301).
 
 ### C. Norme <br>riguardanti <br>il bilancio
 

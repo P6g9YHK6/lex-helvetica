@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20040501/fr"
-version_date: "2004-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20040701/fr"
+version_date: "2004-07-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 13 avril 2004)
+du 30 mars 1911 (Etat le 1er juin 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1831,17 +1831,21 @@ Sont réservées les règles spéciales auxquelles la loi soumet la cession de c
 
 <sup>1</sup> Celui qui acquiert un patrimoine ou une entreprise avec actif et passif devient responsable des dettes envers les créanciers, dès que l’acquisition a été portée par lui à leur connaissance ou qu’il l’a publiée dans les journaux.
 
-<sup>2</sup> Toutefois, l’ancien débiteur reste solidairement obligé pendant deux ans avec le nouveau; ce délai court, pour les créances exigibles, dès l’avis ou la publication, et, pour les autres créances, dès la date de leur exigibilité.
+<sup>2</sup> Toutefois, l’ancien débiteur reste solidairement obligé pendant trois ans avec le nouveau; ce délai court, pour les créances exigibles, dès l’avis ou la publication, et, pour les autres créances, dès la date de leur exigibilité.[^art_181-1]
 
 <sup>3</sup> Les effets d’un semblable transfert de passif sont d’ailleurs les mêmes que ceux du contrat de reprise de dette proprement dit.
 
-##### VI. Fusion et transformation d’entreprises
+<sup>4</sup> La cession d’un patrimoine ou d’une entreprise appartenant à des sociétés commerciales, à des sociétés coopératives, à des associations, à des fondations ou à des entreprises individuelles qui sont inscrites au registre du commerce, est régie par les dispositions de la loi du 3 octobre 2003 sur la fusion[^art_181-2].[^art_181-3]
 
-###### Art. 182
+[^art_181-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301).
+[^art_181-2]: RS 221.301
+[^art_181-3]: Introduit par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301).
 
-<sup>1</sup> Lorsque deux entreprises fusionnent en se transférant réciproquement leur actif et leur passif, les créanciers de l’une et de l’autre ont les droits dérivant de la cession d’un patrimoine, et l’entreprise nouvelle répond de tout le passif.
+##### VI. ...
 
-<sup>2</sup> Les mêmes effets s’attachent à la constitution d’une société en nom collectif ou en commandite, quant aux dettes de l’entreprise individuelle absorbée par la société.
+###### Art. 182[^art_182-1]
+
+[^art_182-1]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
 
 ##### VII. En matière de partages et de ventes immobilières
 
@@ -2245,7 +2249,7 @@ Si le titulaire du droit de préemption entend exercer son droit, il doit l’in
 
 ###### Art. 218[^art_218-1]
 
-L’aliénation des immeubles agricoles est en outre régie par la loi fédérale du 4 octobre 1991sur le droit foncier rural[^art_218-2].
+L’aliénation des immeubles agricoles est en outre régie par la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^art_218-2].
 
 [^art_218-1]: Nouvelle teneur selon l’art. 92 ch. 2 de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1er janv. 1994 (RS 211.412.11).
 [^art_218-2]: RS 211.412.11
@@ -5509,7 +5513,7 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 326 | al. 1, 3 et 4 (travail aux pièces ou à la tâche); |
 | art. 326*a* | (salaire pour travail aux pièces ou à la tâche); |
 | art. 327*a,* | al. 1 (remboursement des frais en général); |
-| art. 327*b,* | al. 1 (remboursement des frais en casd’utilisation d’un véhicule à moteur); |
+| art. 327*b,* | al. 1 (remboursement des frais en cas d’utilisation d’un véhicule à moteur); |
 | art. 327*c,* | al. 2 (avances pour les frais); |
 | art. 328 | (protection de la personne du travailleur en général); |
 | art. 328*a* | (protection de la personne du travailleur en cas de <br>communauté domestique); |
@@ -5539,7 +5543,7 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 340*a*, | al. 1 (limitations de la prohibition de faire concurrence); |
 | art. 340*c* | (fin de la prohibition de faire concurrence); |
 | art. 341, | al. 1 (impossibilité de renoncer); |
-| art. 345*a* | (obligations du maître d’apprentissage); |
+| art. 345*a* | (obligations du maître d’apprentissage[^art_362-5]); |
 | art. 346*a* | (certificat d’apprentissage); |
 | art. 349*a*, | al. 1 (salaire du voyageur de commerce); |
 | art. 349*b*, | al. 3 (paiement de la provision); |
@@ -5549,7 +5553,7 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 352*a*, | al. 3 (responsabilité du travailleur à domicile); |
 | art. 353 | (acceptation du produit du travail); |
 | art. 353*a* | (paiement du salaire); |
-| art. 353*b*, | al. 1 (paiement du salaire en cas d’empêchement de <br>travailler).[^art_362-5] |
+| art. 353*b*, | al. 1 (paiement du salaire en cas d’empêchement de <br>travailler).[^art_362-6] |
 
 <sup>2</sup> Les accords et les dispositions de contrats-types de travail et de conventions collectives qui dérogent aux dispositions susdites au détriment du travailleur, sont nuls.
 
@@ -5557,7 +5561,8 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 [^art_362-2]: Introduit par l’art. 13 de la loi du 6 oct. 1989 sur les activités de jeunesse, en vigueur depuis le 1er janv. 1991 (RS 446.1).
 [^art_362-3]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RS 831.42).
 [^art_362-4]: Abrogé par le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage (RS 831.42).
-[^art_362-5]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
+[^art_362-5]: Actuellement: de l’employeur.
+[^art_362-6]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
 ### Titre onzième: Du contrat d’entreprise
 
@@ -7705,7 +7710,7 @@ Si la société n’exploite pas une industrie en la forme commerciale, elle n�
 - 1. le nom, le domicile et la nationalité de chaque associé;
 - 2. la raison sociale et le lieu où la société a son siège;
 - 3. le moment où commence la société;
-- 4. lLes dispositions qui restreindraient le droit de représenter la société.
+- 4. les dispositions qui restreindraient le droit de représenter la société.
 
 ###### II. Représentation
 
@@ -9489,7 +9494,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 <sup>1</sup> Les actions au porteur ne peuvent être émises que si elles ont été libérées à concurrence de leur valeur nominale.
 
-<sup>2</sup> Les titres émis auparavant sont nuls. Demeure réservé l’action en dommages-intérêts.
+<sup>2</sup> Les titres émis auparavant sont nuls. Demeure réservée l’action en dommages-intérêts.
 
 ###### II. Actions <br>nominatives
 
@@ -9999,13 +10004,14 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 - 5. l’augmentation du capital-actions au moyen des fonds propres, contre apport en nature ou en vue d’une reprise de biens et l’octroi d’avantages particuliers;
 - 6. la limitation ou la suppression du droit de souscription préférentiel;
 - 7. le transfert du siège de la société;
-- 8. la dissolution de la société sans liquidation.
+- 8. ...[^art_704-2]
 
 <sup>2</sup> Les dispositions statutaires qui prévoient pour la prise de certaines décisions une plus forte majorité que celle prévue par la loi ne peuvent être adoptées qu’à la majorité prévue.
 
 <sup>3</sup> Les titulaires d’actions nominatives qui n’ont pas adhéré à une décision ayant pour objet la transformation du but social ou l’introduction d’actions à droit de vote privilégié ne sont pas liés par les restrictions statutaires de la transmissibilité des actions pendant un délai de six mois à compter de la publication de cette décision dans la *Feuille* *officielle**suisse du commerce.*
 
 [^art_704-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_704-2]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
 
 ###### V. Droit de révoquer les membres du conseil d’administration et de l’organe <br>de révision
 
@@ -10266,7 +10272,7 @@ Les personnes autorisées à représenter la société signent en ajoutant leur 
 
 ###### Art. 720
 
-Le conseil d’administration est tenue de communiquer au préposé au registre du commerce, en vue de leur inscription, les noms des personnes qui ont le droit de représenter la société, en produisant la copie certifiée conforme du document qui leur confère ce droit. Elles apposent leur signature en présence du fonctionnaire préposé au registre ou la lui remettent dûment légalisée.
+Le conseil d’administration est tenu de communiquer au préposé au registre du commerce, en vue de leur inscription, les noms des personnes qui ont le droit de représenter la société, en produisant la copie certifiée conforme du document qui leur confère ce droit. Elles apposent leur signature en présence du fonctionnaire préposé au registre ou la lui remettent dûment légalisée.
 
 ###### 5. Fondés <br>de procuration <br>et mandataires commerciaux
 
@@ -10369,11 +10375,12 @@ Les réviseurs doivent avoir les qualifications nécessaires à l’accomplissem
 
 ###### Art. 727*c*[^art_727c-1]
 
-<sup>1</sup> Les réviseurs doivent être indépendants du conseil d’administration et d’un éventuel actionnaire disposant de la majorité des voix. Ils ne peuvent en particulier être au service de la société soumise à révision ni exécuter pour elle des travaux incompatibles avec leur mandat de vérification.
+<sup>1</sup> Les réviseurs doivent être indépendants du conseil d’administration et d’un éventuel actionnaire disposant de la majorité des voix. Ils ne peuvent en particulier être au service de la société soumise à révision ni exécuter pour elle des travaux incompatibles avec leur mandat de vérification. Ils ne peuvent pas accepter des avantages particuliers.[^art_727c-2]
 
 <sup>2</sup> Ils doivent aussi être indépendants des sociétés qui appartiennent au même groupe de sociétés, si un actionnaire ou un créancier l’exige.
 
 [^art_727c-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_727c-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301).
 
 ###### 4. Election <br>d’une société commerciale <br>ou coopérative
 
@@ -10562,9 +10569,11 @@ Sauf le cas de faillite ou de décision judiciaire, la dissolution est inscrite 
 
 ###### III. Conséquences
 
-###### Art. 738
+###### Art. 738[^art_738-1]
 
-La société dissoute entre en liquidation, sauf en cas de fusion, de reprise par une corporation de droit public ou de transformation en société à responsabilité limitée.
+La société dissoute entre en liquidation, sauf en cas de fusion, de division ou de transfert de son patrimoine à une corporation de droit public.
+
+[^art_738-1]: Nouvelle teneur selon le le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301).
 
 ##### B. Dissolution avec liquidation
 
@@ -10666,45 +10675,11 @@ Les livres de la société dissoute sont conservés pendant dix ans en un lieu s
 
 ##### C. Dissolution sans liquidation
 
-###### I. Fusion
+###### I. ...
 
-###### 1. Reprise d’une société anonyme par une autre <br>société de même espèce
+###### Art. 748 à 750[^art_748-1]
 
-###### Art. 748
-
-Lorsqu’une société anonyme est dissoute par le fait qu’une autre société anonyme reprend l’actif et le passif, les dispositions suivantes sont applicables:
-
-- 1. le conseil d’administration de la société reprenante adresse, dans les formes prévues pour la liquidation, un appel aux créanciers de la société dissoute;
-- 2. l’actif de la société dissoute est administré séparément jusqu’à ce que les créanciers aient été payés ou aient reçu des sûretés. L’administration appartient à la société reprenante;
-- 3. les membres du conseil d’administration de la société reprenante répondent personnellement et solidairement, envers les créanciers, de l’administration séparée de l’actif;
-- 4. le for antérieur de la société subsiste aussi longtemps que dure l’administration séparée;
-- 5. pendant la même période, l’actif dont la reprise a eu lieu est encore considéré comme celui de la société dissoute, dans les rapports entre les créanciers de celle-ci, la société reprenante et ses créanciers. Cet actif forme, dans la faillite de la société reprenante, une masse distincte et doit être employé, autant que de besoin, exclusivement à désintéresser les créanciers de la société dissoute;
-- 6. les biens des deux sociétés ne seront pas confondus avant le moment où la répartition de l’actif d’une société dissoute peut valablement se faire entre les actionnaires;
-- 7. les membres du conseil d’administration de la société reprenante porteront la dissolution de la société, en vue de son inscription, à la connaissance du préposé au registre du commerce et feront radier la société lorsque ses créanciers auront été payés ou auront reçu des sûretés;
-- 8. une fois la dissolution inscrite, les actions de la nouvelle société destinées à désintéresser les actionnaires de la société dissoute sont remises à ceux-ci conformément aux clauses du contrat de fusion.
-
-###### 2. Réunion de plusieurs sociétés anonymes
-
-###### Art. 749
-
-<sup>1</sup> Plusieurs sociétés anonymes peuvent être absorbées par une nouvelle société anonyme, de telle sorte que leurs biens passent sans liquidation dans l’actif de cette dernière.
-
-<sup>2</sup> Cette forme de fusion est soumise aux règles applicables à la fondation des sociétés anonymes et à la reprise d’une société anonyme par une autre.
-
-<sup>3</sup> Sont en outre applicables les dispositions suivantes:
-
-- 1. par acte authentique, les sociétés destinées à être absorbées passent le contrat de fusion, établissent les statuts de la nouvelle société, constatent que toutes les actions sont reprises, que la remise de l’actif des anciennes sociétés a eu lieu et nomment les organes qui sont nécessaires au fonctionnement de la société nouvelle;
-- 2. le contrat de fusion est approuvé par l’assemblée générale de chacune des anciennes sociétés;
-- 3. après cette approbation, la constitution de la nouvelle société est constatée par acte authentique et inscrite sur le registre du commerce;
-- 4. les actions de la nouvelle société sont ensuite remises, conformément au contrat de fusion, en échange des anciennes.
-
-###### 3. Reprise par une société <br>en commandite par actions
-
-###### Art. 750
-
-<sup>1</sup> Lorsqu’une société anonyme est dissoute du fait qu’elle est reprise, avec actif et passif, par une société en commandite par actions, les membres du conseil d’administration de celle-ci deviennent personnellement et solidairement responsables des engagements de la société dissoute.
-
-<sup>2</sup> Sont d’ailleurs applicables par analogie les règles relatives à la reprise d’une société anonyme par une autre société de même espèce.
+[^art_748-1]: Abrogés par le le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
 
 ###### II. Reprise par une corporation de droit public
 
@@ -10906,7 +10881,9 @@ Les décisions de l’assemblée générale concernant la transformation du but 
 
 <sup>2</sup> La dissolution de la société est d’ailleurs soumise aux règles concernant la dissolution de la société anonyme; toutefois l’assemblée générale ne peut décider la dissolution avant le terme fixé dans les statuts que si l’administration y consent.
 
-<sup>3</sup> La reprise par une société anonyme ou une autre société en commandite par actions est soumise aux règles adoptées pour les sociétés anonymes.
+<sup>3</sup> …[^art_770-1]
+
+[^art_770-1]: Abrogé par le le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
 
 #### E. Dénonciation
 
@@ -11466,41 +11443,11 @@ La dissolution qui n’a pas pour cause la faillite est inscrite sur le registre
 
 Les règles de la société anonyme s’appliquent par analogie à la nomination et à la révocation des liquidateurs, à la procédure de liquidation, à la radiation de la société au registre du commerce et à la conservation des livres.
 
-##### E. Transformation d’une <br>société anonyme en société <br>du présent titre
-
-###### I. Conditions
-
-###### Art. 824
-
-Une société anonyme peut se transformer, sans liquidation, en société à responsabilité limitée sous les conditions suivantes:
-
-- 1. le capital de la société à responsabilité limitée ne sera pas inférieur à celui de la société anonyme;
-- 2. les actionnaires seront avisés dans la forme prévue par les statuts qu’ils peuvent participer à la nouvelle société jusqu’à concurrence du montant nominal de leurs actions;
-- 3. cette participation représentera au moins les deux tiers du capital de l’ancienne société.
-
-###### II. Droits des <br>actionnaires
-
-###### Art. 825
-
-<sup>1</sup> L’actionnaire qui n’entre pas dans la nouvelle société ou qui n’y entre pas avec toutes ses actions peut demander le remboursement de la part proportionnelle de l’avoir qui lui revient dans la société dissoute.
-
-<sup>2</sup> Cette part se calcule en conformité d’un bilan qui doit être approuvé dans l’assemblée générale des actionnaires par une majorité des trois quarts au moins du capital social représenté.
-
-###### III. Droits <br>des créanciers
-
-###### Art. 826
-
-<sup>1</sup> L’actif de la société dissoute passe, sans autre formalité, à la nouvelle société dès l’inscription de celle-ci sur le registre du commerce.
-
-<sup>2</sup> Immédiatement après cette inscription, les créanciers de la société dissoute sont sommés de produire leurs créances dans un délai convenable et avisés qu’à défaut de manifestation contraire de leur part la nouvelle société en deviendra débitrice; cette sommation est publiée trois fois dans les formes prescrites par les statuts.
-
-<sup>3</sup> Les créanciers qui produisent leurs créances sans accepter la nouvelle société pour débitrice doivent être désintéressés ou garantis. L’actif de la société dissoute ne peut être mis à contribution pour des paiements aux actionnaires tant que les droits de tous ces créanciers n’ont pas été ainsi sauvegardés.
-
-<sup>4</sup> Les gérants sont personnellement et solidairement responsables de l’observation de ces règles envers les créanciers de la société dissoute.
-
-<sup>5</sup> La dissolution de la société est portée, en vue de son inscription, à la connaissance du préposé au registre du commerce. Lorsque les créanciers qui n’acceptent pas la nouvelle société pour débitrice ont été désintéressés ou garantis, le préposé est invité à radier la société.
-
 #### Chapitre V: Responsabilité
+
+##### Art. 824 à 826[^art_824-1]
+
+[^art_824-1]: Abrogés par le le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
 
 ##### Art. 827
 
@@ -12121,7 +12068,9 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>1</sup> Sauf disposition contraire de la loi ou des statuts, l’assemblée générale prend ses décisions et procède aux élections à la majorité absolue des voix émises. La même règle s’applique aux votations par correspondance.
 
-<sup>2</sup> La majorité des deux tiers des voix émises est nécessaire pour la dissolution et la fusion de la société coopérative, de même que pour la revision des statuts. Toutefois, les statuts peuvent assujettir ces décisions à des règles plus rigoureuses.
+<sup>2</sup> La majorité des deux tiers des voix émises est nécessaire pour la dissolution de la société coopérative et pour la révision des statuts. Toutefois, les statuts peuvent assujettir ces décisions à des règles plus rigoureuses.[^art_888-1]
+
+[^art_888-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301).
 
 ###### 2. Extension des obligations <br>imposées aux <br>associées
 
@@ -12171,7 +12120,9 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>1</sup> Les sociétés d’assurance concessionnaires de plus de mille membres peuvent transférer, en vertu d’une clause statutaire, tout ou partie des attributions de l’assemblée générale à leur administration.
 
-<sup>2</sup> Ne peuvent être transférées les attributions relatives à l’introduction ou à l’extension du régime des versements supplémentaires, à la dissolution de la société ou à sa fusion.
+<sup>2</sup> Ne peuvent être transférées les attributions de l’assemblée générale relatives à l’introduction ou à l’extension du régime des versements supplémentaires, à la dissolution de la société, à sa fusion, à sa scission et à la transformation de sa forme juridique.[^art_893-1]
+
+[^art_893-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301).
 
 ##### B. Administration
 
@@ -12266,7 +12217,7 @@ L’administration est tenue de communiquer au préposé au registre du commerce
 
 <sup>5</sup> Le juge peut toutefois, à la requête de l’administration ou d’un créancier, ajourner la déclaration de faillite si un assainissement paraît probable. Il prend dans ce cas les mesures destinées à la conservation de l’avoir social, telles que l’établissement d’un inventaire ou la désignation d’un curateur.
 
-<sup>6</sup> Dans les sociétés d’assurance concessionnaires les créances des associés dérivant de contrats d’assurance sont assimilés à des créances ordinaires.
+<sup>6</sup> Dans les sociétés d’assurance concessionnaires les créances des associés dérivant de contrats d’assurance sont assimilées à des créances ordinaires.
 
 ###### VI. Restitution de paiements
 
@@ -12371,23 +12322,11 @@ Sauf le cas de faillite, la dissolution de la société est communiquée au Bure
 
 <sup>5</sup> Si les statuts n’en disposent autrement, l’affectation est du ressort de l’assemblée générale.
 
-##### D. Fusion
+##### D. ...
 
-###### Art. 914
+###### Art. 914[^art_914-1]
 
-Lorsqu’une société coopérative est dissoute par le fait qu’une autre société de même nature reprend l’actif et le passif, les dispositions suivantes sont applicables:
-
-- 1. l’administration de la société reprenante adresse, dans les formes prévues pour la liquidation, un appel aux créanciers de la société dissoute;
-- 2. l’actif de la société dissoute est administré séparément jusqu’à ce que les créanciers aient été payés ou aient reçu des sûretés. L’administration appartient à la société reprenante;
-- 3. les administrateurs de la société reprenante répondent personnellement et solidairement, envers les créanciers, de l’administration séparée de l’actif;
-- 4. le for antérieur de la société subsiste aussi longtemps que dure l’administration séparée;
-- 5. pendant la même période, l’actif dont la reprise a eu lieu est encore considéré comme celui de la société dissoute, dans les rapports entre les créanciers de celle-ci, la société reprenante et ses créanciers. Cet actif forme, dans la faillite de la société reprenante, une masse distincte et doit être employé, autant que de besoin, exclusivement à désintéresser les créanciers de la société dissoute;
-- 6. les biens des deux sociétés ne seront pas confondus avant le moment où il est permis de disposer de l’actif d’une société dissoute;
-- 7. les administrateurs de la société reprenante porteront la dissolution de la société, en vue de son inscription, à la connaissance du préposé au registre du commerce et feront radier la société lorsque ses créanciers auront été payés ou auront reçu des sûretés;
-- 8. une fois la dissolution inscrite, les membres de la société dissoute deviennent membres de la société reprenante, avec tous les droits et obligations résultant de cette qualité;
-- 9. aussi longtemps que subsiste l’administration séparée, les membres de la société dissoute ne peuvent être recherchés que pour les dettes de cette dernière et en vertu des règles qui régissaient leur responsabilité;
-- 10. durant le même laps de temps, et dans la mesure où la responsabilité des membres de la société dissoute ou leur obligation de faire des versements supplémentaires sont réduites par l’effet de la fusion, cette réduction ne peut être opposée aux créanciers de ladite société;
-- 11. lorsque, par l’effet de la fusion, naissent ou s’aggravent, pour les membres de la société dissoute, la responsabilité personnelle ou l’obligation de faire des versements supplémentaires, la décision de fusionner doit réunir la majorité des trois quarts de l’ensemble des associés. Les dispositions relatives à la responsabilité ou aux versements supplémentaires ne s’appliquent point aux associés qui n’ont pas adhéré à la décision de fusion et déclarent, en outre, leur sortie dans les trois mois à compter du jour où la décision a été publiée.
+[^art_914-1]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
 
 ##### E. Reprise par une corporation de droit public
 
@@ -12582,6 +12521,18 @@ Le registre du commerce est public; la publicité s’applique aux demandes d’
 ###### Art. 936
 
 Le Conseil fédéral édicte les prescriptions particulières concernant l’inscription obligatoire sur le registre du commerce.
+
+###### Numéro <br>d’identification
+
+###### Art. 936*a*[^art_936a-1]
+
+<sup>1</sup> Les entreprises individuelles, les sociétés en nom collectif, les sociétés en commandite, les sociétés de capitaux, les sociétés coopératives, les associations, les fondations et les instituts de droit public inscrits au registre du commerce reçoivent un numéro d’identification.
+
+<sup>2</sup> Le numéro d’identification demeure inchangé pendant toute l’existence du sujet, même en cas de transfert du siège, de transformation ou de modification du nom ou de la raison de commerce.
+
+<sup>3</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il peut prévoir que le numéro d’identification figure, avec la raison de commerce, sur les lettres, les notes de commande et les factures.
+
+[^art_936a-1]: Introduit par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301).
 
 ##### IV. Modifications
 
@@ -15029,9 +14980,9 @@ Tout obligataire qui n’a pas adhéré aux décisions visées par les art. 1180
 
 ## Dispositions transitoires de la loi fédérale du 30 mars 1911
 
-I. Le titre final du code civil suisse[^dispositions_transitoires_de_la_loi_fédé-1] reçoit les modifications suivantes: <br>Les art. 58 et 59 de ce titre sont abrogés. <br>Les art. 60 et 61 deviennent les art. 58 et 59. <br>L’art. 62 devient l’art. 60; il est modifié comme il suit: <br>...
+I. Le titre final du code civil suisse[^dispositions_transitoires_de_la_loi_fédé-1] reçoit les modifications suivantes: <br>les art. 58 et 59 de ce titre sont abrogés. <br>les art. 60 et 61 deviennent les art. 58 et 59. <br>l’art. 62 devient l’art. 60; il est modifié comme il suit: <br>...
 
-L’art. 63, al. 1 et 2 devient l’art. 61.
+l’art. 63, al. 1 et 2 devient l’art. 61.
 
 II. La présente loi entrera en vigueur le 1er janvier 1912.
 
@@ -15427,11 +15378,9 @@ Si des sociétés anonymes, sociétés en commandite par actions et sociétés c
 [^art_3-5]: Actuellement «de prévoyance» (LF du 21 mars 1958 – RO 1958 389).
 [^art_3-6]: Cet article a actuellement une nouvelle teneur.
 
-#### III. Conversion des sociétés coopératives
+##### Art. 4[^art_4-3]
 
-##### Art. 4
-
-Le Conseil fédéral peut édicter d’une façon générale ou pour un cas d’espèce des prescriptions sur la conversion sans liquidation d’une société coopérative en société commerciale. Il sauvegardera convenablement, dans ce cas, les intérêts des associés et des créanciers.
+[^art_4-3]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
 
 ### C. Règles concernant le bilan
 
