@@ -1,0 +1,15 @@
+[submodule "de"]
+	path = de
+	url = ../lex-helvetica-de.git
+[submodule "fr"]
+	path = fr
+	url = ../lex-helvetica-fr.git
+[submodule "it"]
+	path = it
+	url = ../lex-helvetica-it.git
+[submodule "rm"]
+	path = rm
+	url = ../lex-helvetica-rm.git
+[submodule "en"]
+	path = en
+	url = ../lex-helvetica-en.git
