@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20040701/de"
-version_date: "2004-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20050101/de"
+version_date: "2005-01-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Juni 2004)
+vom 30. März 1911 (Stand am 21. Dezember 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -40,7 +40,7 @@ Das Obligationenrecht
 
 ###### I. Übereinstimmende Willensäusserung
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 1
 
@@ -142,7 +142,7 @@ Ist wegen der besonderen Natur des Geschäftes oder nach den Umständen eine aus
 
 ##### B. Form <br>der Verträge
 
-###### I. Erfordernis und Bedeutung im allgemeinen
+###### I. Erfordernis und Bedeutung im Allgemeinen
 
 ###### Art. 11
 
@@ -166,7 +166,9 @@ Ist für einen Vertrag die schriftliche Form gesetzlich vorgeschrieben, so gilt 
 
 <sup>1</sup> Ein Vertrag, für den die schriftliche Form gesetzlich vorgeschrieben ist, muss die Unterschriften aller Personen tragen, die durch ihn verpflichtet werden sollen.
 
-<sup>2</sup> Sofern das Gesetz es nicht anders bestimmt, gilt als schriftliche Form auch der Brief oder das Telegramm, vorausgesetzt, dass der Brief oder die Aufgabedepesche die Unterschrift derjenigen trägt, die sich verpflichten.
+<sup>2</sup> …[^art_13-1]
+
+[^art_13-1]: Aufgehoben durch Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische Signatur, mit Wirkung seit 1. Jan. 2005 (SR 943.03).
 
 ###### c. Unterschrift
 
@@ -176,7 +178,12 @@ Ist für einen Vertrag die schriftliche Form gesetzlich vorgeschrieben, so gilt 
 
 <sup>2</sup> Eine Nachbildung der eigenhändigen Schrift auf mechanischem Wege wird nur da als genügend anerkannt, wo deren Gebrauch im Verkehr üblich ist, insbesondere wo es sich um die Unterschrift auf Wertpapieren handelt, die in grosser Zahl ausgegeben werden.
 
+<sup>2bis</sup> Der eigenhändigen Unterschrift gleichgestellt ist die qualifizierte elektronische Signatur, die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 19. Dezember 2003[^art_14-1] über die elektronische Signatur beruht. Abweichende gesetzliche oder vertragliche Regelungen bleiben vorbehalten.[^art_14-2]
+
 <sup>3</sup> Für den Blinden ist die Unterschrift nur dann verbindlich, wenn sie beglaubigt ist, oder wenn nachgewiesen wird, dass er zur Zeit der Unterzeichnung den Inhalt der Urkunde gekannt hat.
+
+[^art_14-1]: SR 943.03
+[^art_14-2]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
 
 ###### d. Ersatz der <br>Unterschrift
 
@@ -327,7 +334,7 @@ Wird beim Vertragsabschluss Antrag oder Annahme durch einen Boten oder auf ander
 
 ###### I. Mit Ermächtigung
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### a. Wirkung der Vertretung
 
@@ -415,7 +422,7 @@ Wird beim Vertragsabschluss Antrag oder Annahme durch einen Boten oder auf ander
 
 In Bezug auf die Vollmacht der Vertreter und Organe von Gesellschaften, der Prokuristen und anderer Handlungsbevollmächtigter bleiben die besonderen Vorschriften vorbehalten.
 
-##### H. Widerruf bei Haustürgeschäften und ähnlichen Verträgen
+##### H. Widerruf bei Haustürgeschäften und ähnlichen <br>Verträgen
 
 ###### I. Geltungsbereich
 
@@ -503,7 +510,11 @@ Der Kunde hat kein Widerrufsrecht, wenn er:
 
 #### Zweiter Abschnitt: <br>Die Entstehung durch unerlaubte Handlungen
 
-##### A. Haftung im allgemeinen
+##### Art. 40*g*[^art_40g-1]
+
+[^art_40g-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990 (AS 1991 846; BBl 1986 II 354). Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (SR 272).
+
+##### A. Haftung im Allgemeinen
 
 ###### I. Voraussetzungen der Haftung
 
@@ -685,7 +696,20 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 <sup>2</sup> Vorbehalten bleiben die Anordnungen der Polizei zum Schutze von Personen und Eigentum.
 
-##### F. Verjährung
+##### F. Haftung für <br>Signaturschlüssel
+
+###### Art. 59*a*[^art_59a-1]
+
+<sup>1</sup> Der Inhaber eines Signaturschlüssels haftet Drittpersonen für <br>Schäden, die diese erleiden, weil sie sich auf das qualifizierte gültige Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 19. Dezember 2003[^art_59a-2] über die elektronische Signatur verlassen haben.
+
+<sup>2</sup> Die Haftung entfällt, wenn der Inhaber des Signaturschlüssels glaubhaft darlegen kann, dass er die nach den Umständen notwendigen und zumutbaren Sicherheitsvorkehrungen getroffen hat, um den Missbrauch des Signaturschlüssels zu verhindern.
+
+<sup>3</sup> Der Bundesrat umschreibt die Sicherheitsvorkehrungen im Sinne von Absatz 2.
+
+[^art_59a-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
+[^art_59a-2]: SR 943.03
+
+##### G. Verjährung
 
 ###### Art. 60
 
@@ -695,7 +719,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 <sup>3</sup> Ist durch die unerlaubte Handlung gegen den Verletzten eine Forderung begründet worden, so kann dieser die Erfüllung auch dann verweigern, wenn sein Anspruch aus der unerlaubten Handlung verjährt ist.
 
-##### G. Verantwortlichkeit öffentlicher Beamter und Angestellter
+##### H. Verantwortlichkeit öffentlicher Beamter und Angestellter
 
 ###### Art. 61
 
@@ -707,7 +731,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 ##### A. Voraussetzung
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 62
 
@@ -887,7 +911,7 @@ Ist die vertragsmässige Frist verlängert worden, so beginnt die neue Frist, so
 
 <sup>2</sup> Er ist jedoch nicht berechtigt, einen Diskonto abzuziehen, es sei denn, dass Übereinkunft oder Übung einen solchen gestatten.
 
-###### VI. Bei zweiseitigen Verträgen
+###### VI. Bei zweiseitigen <br>Verträgen
 
 ###### 1. Ordnung in der Erfüllung
 
@@ -927,7 +951,7 @@ Wer bei einem zweiseitigen Vertrage den andern zur Erfüllung anhalten will, mus
 
 ###### 2. Bei mehreren Schulden
 
-###### a. Nach Erklärung des Schuldners oder des Gläubigers
+###### a. Nach <br>Erklärung des Schuldners oder des Gläubigers
 
 ###### Art. 86
 
@@ -1029,7 +1053,7 @@ Kann die Erfüllung der schuldigen Leistung aus einem andern in der Person des G
 
 ###### I. Ersatzpflicht des Schuldners
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 97
 
@@ -1049,7 +1073,7 @@ Kann die Erfüllung der schuldigen Leistung aus einem andern in der Person des G
 
 ###### II. Mass der <br>Haftung und Umfang des Schadenersatzes
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 99
 
@@ -1103,7 +1127,7 @@ Kann die Erfüllung der schuldigen Leistung aus einem andern in der Person des G
 
 ###### 2. Verzugszinse
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 104
 
@@ -1176,9 +1200,9 @@ Soweit ein Dritter den Gläubiger befriedigt, gehen dessen Rechte von Gesetzes w
 
 Wer einem andern die Leistung eines Dritten verspricht, ist, wenn sie nicht erfolgt, zum Ersatze des hieraus entstandenen Schadens verpflichtet.
 
-##### C. Vertrag zugunsten eines Dritten
+##### C. Vertrag <br>zugunsten eines Dritten
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 112
 
@@ -1214,7 +1238,7 @@ Eine Forderung kann durch Übereinkunft ganz oder zum Teil auch dann formlos auf
 
 #### C. Neuerung
 
-##### I. Im allgemeinen
+##### I. Im Allgemeinen
 
 ###### Art. 116
 
@@ -1256,7 +1280,7 @@ Eine Forderung kann durch Übereinkunft ganz oder zum Teil auch dann formlos auf
 
 ##### I. Voraussetzung
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 120
 
@@ -1328,7 +1352,7 @@ Mit Ablauf von zehn Jahren verjähren alle Forderungen, für die das Bundeszivil
 
 Mit Ablauf von fünf Jahren verjähren die Forderungen:
 
-- 1. für Miet, Pacht- und Kapitalzinse sowie für andere periodische Leistungen;
+- 1. für Miet-, Pacht- und Kapitalzinse sowie für andere periodische Leistungen;
 - 2. aus Lieferung von Lebensmitteln, für Beköstigung und für Wirtsschulden;
 - 3. [^art_128-1] aus Handwerksarbeit, Kleinverkauf von Waren, ärztlicher Besorgung, Berufsarbeiten von Anwälten, Rechtsagenten, Prokuratoren und Notaren sowie aus dem Arbeitsverhältnis von Arbeitnehmern.
 
@@ -1342,7 +1366,7 @@ Die in diesem Titel aufgestellten Verjährungsfristen können durch Verfügung d
 
 ###### 4. Beginn der <br>Verjährung
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 130
 
@@ -1350,7 +1374,7 @@ Die in diesem Titel aufgestellten Verjährungsfristen können durch Verfügung d
 
 <sup>2</sup> Ist eine Forderung auf Kündigung gestellt, so beginnt die Verjährung mit dem Tag, auf den die Kündigung zulässig ist.
 
-###### b. Bei periodischen Leistungen
+###### b. Bei <br>periodischen Leistungen
 
 ###### Art. 131
 
@@ -1543,7 +1567,7 @@ Ein Solidarschuldner kann, soweit es nicht anders bestimmt ist, durch seine pers
 
 ##### A. Aufschiebende Bedingung
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 151
 
@@ -1647,7 +1671,7 @@ Wird eine Bedingung in der Absicht beigefügt, eine widerrechtliche oder unsittl
 
 [^art_162-1]: Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit (SR 221.214.1).
 
-###### II. Höhe, Ungültigkeit und <br>Herabsetzung der Strafe
+###### II. Höhe, <br>Ungültigkeit und Herabsetzung der Strafe
 
 ###### Art. 163
 
@@ -1727,7 +1751,7 @@ Wenn der Schuldner, bevor ihm der Abtretende oder der Erwerber die Abtretung ang
 
 ###### 3. Gewährleistung
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 171
 
@@ -1851,7 +1875,7 @@ Die besondern Bestimmungen betreffend die Schuldübernahme bei Erbteilung und be
 
 #### Erster Abschnitt: Allgemeine Bestimmungen
 
-##### A. Rechte und Pflichten im <br>allgemeinen
+##### A. Rechte und Pflichten im <br>Allgemeinen
 
 ###### Art. 184
 
@@ -1988,7 +2012,7 @@ Sofern nicht etwas anderes vereinbart worden oder üblich ist, trägt der Verkä
 
 ###### 1. Gegenstand der Gewährleistung
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 197
 
@@ -2018,7 +2042,7 @@ Eine Vereinbarung über Aufhebung oder Beschränkung der Gewährspflicht ist ung
 
 ###### 4. Mängelrüge
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 201
 
@@ -2086,7 +2110,7 @@ Bei absichtlicher Täuschung des Käufers durch den Verkäufer findet eine Besch
 
 ###### 8. Durchführung der Wandelung
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 208
 
@@ -2172,7 +2196,7 @@ Bei absichtlicher Täuschung des Käufers durch den Verkäufer findet eine Besch
 
 <sup>1</sup> Kaufverträge, die ein Grundstück zum Gegenstande haben, bedürfen zu ihrer Gültigkeit der öffentlichen Beurkundung.
 
-<sup>2</sup> Vorverträge sowie Verträge, die ein Vorkaufs, Kaufs- oder Rückkaufsrecht an einem Grundstück begründen, bedürfen zu ihrer Gültigkeit der öffentlichen Beurkundung.[^art_216-1]
+<sup>2</sup> Vorverträge sowie Verträge, die ein Vorkaufs-, Kaufs- oder Rückkaufsrecht an einem Grundstück begründen, bedürfen zu ihrer Gültigkeit der öffentlichen Beurkundung.[^art_216-1]
 
 <sup>3</sup> Vorkaufsverträge, die den Kaufpreis nicht zum voraus bestimmen, sind in schriftlicher Form gültig.[^art_216-2]
 
@@ -2191,7 +2215,7 @@ Vorkaufs- und Rückkaufsrechte dürfen für höchstens 25 Jahre, Kaufsrechte fü
 
 ###### Art. 216*b*[^art_216b-1]
 
-<sup>1</sup> Ist nichts anderes vereinbart, so sind vertragliche Vorkaufs, Kaufs- und Rückkaufsrechte vererblich, aber nicht abtretbar.
+<sup>1</sup> Ist nichts anderes vereinbart, so sind vertragliche Vorkaufs-, Kaufs- und Rückkaufsrechte vererblich, aber nicht abtretbar.
 
 <sup>2</sup> Ist die Abtretung nach Vertrag zulässig, so bedarf sie der gleichen Form wie die Begründung.
 
@@ -2207,7 +2231,7 @@ Vorkaufs- und Rückkaufsrechte dürfen für höchstens 25 Jahre, Kaufsrechte fü
 
 [^art_216c-1]: Eingefügt durch Ziff. II des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
-###### II. Wirkungen <br>des Vorkaufsfalls, Bedingungen
+###### II. Wirkungen <br>des Vorkaufsfalls, <br>Bedingungen
 
 ###### Art. 216*d*[^art_216d-1]
 
@@ -2320,7 +2344,7 @@ Im Übrigen finden auf den Grundstückkauf die Bestimmungen über den Fahrniskau
 
 [^art_226e-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990 (AS 1991 974; BBl 1989 III 1233, 1990 I 120).
 
-###### Art. 226*f*–226*k*[^art_226f-1]
+###### Art. 226*f* –226*k*[^art_226f-1]
 
 [^art_226f-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit (SR 221.214.1).
 
@@ -2365,7 +2389,7 @@ Im Übrigen finden auf den Grundstückkauf die Bestimmungen über den Fahrniskau
 
 ###### Art. 227*b*[^art_227b-1]
 
-<sup>1</sup> Bei einem überjährigen oder auf unbestimmte Zeit abgeschlossenen Vertrag hat der Käufer die Vorauszahlungen an eine dem Bankengesetz[^art_227b-2] unterstellte Bank zu leisten. Sie sind einem auf seinen Namen lautenden Spar-, Depositen- oder Einlagekonto gutzuschreiben und in der üblichen Höhe zu verzinsen.
+<sup>1</sup> Bei einem überjährigen oder auf unbestimmte Zeit abgeschlossenen Vertrag hat der Käufer die Vorauszahlungen an eine dem Bankengesetz vom 8. November 1934[^art_227b-2] unterstellte Bank zu leisten. Sie sind einem auf seinen Namen lautenden Spar-, Depositen- oder Einlagekonto gutzuschreiben und in der üblichen Höhe zu verzinsen.
 
 <sup>2</sup> Die Bank hat die Interessen beider Parteien zu wahren. Auszahlungen bedürfen der Zustimmung der Vertragsparteien; diese kann nicht im Voraus erteilt werden.
 
@@ -2492,9 +2516,9 @@ Folgende für den Konsumkreditvertrag geltenden Bestimmungen des Bundesgesetzes 
 
 <sup>2</sup> Im Falle der Zwangsversteigerung ist die Anfechtung bei der Aufsichtsbehörde, in den andern Fällen beim Richter anzubringen.
 
-###### III. Gebundenheit des <br>Bietenden
+###### III. Gebundenheit des Bietenden
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 231
 
@@ -2524,7 +2548,7 @@ Folgende für den Konsumkreditvertrag geltenden Bestimmungen des Bundesgesetzes 
 
 <sup>1</sup> Bei Zwangsversteigerung findet, abgesehen von besonderen Zusicherungen oder von absichtlicher Täuschung der Bietenden, eine Gewährleistung nicht statt.
 
-<sup>2</sup> Der Ersteigerer erwirbt die Sache in dem Zustand und mit den Rechten und Lasten, die durch die öffentlichen Bücher oder die Versteigerungsbedingungen bekanntgegeben sind oder von Gesetzes wegen bestehen.
+<sup>2</sup> Der Ersteigerer erwirbt die Sache in dem Zustand und mit den Rechten und Lasten, die durch die öffentlichen Bücher oder die Versteigerungsbedingungen bekannt gegeben sind oder von Gesetzes wegen bestehen.
 
 <sup>3</sup> Bei freiwilliger öffentlicher Versteigerung haftet der Veräusserer wie ein anderer Verkäufer, kann aber in den öffentlich kundgegebenen Versteigerungsbedingungen die Gewährleistung mit Ausnahme der Haftung für absichtliche Täuschung von sich ablehnen.
 
@@ -2622,7 +2646,7 @@ Wer in Schenkungsabsicht einem andern etwas zuwendet, kann, auch wenn er es tats
 
 #### D. Bedingungen und Auflagen
 
-##### I. Im allgemeinen
+##### I. Im Allgemeinen
 
 ###### Art. 245
 
@@ -2752,7 +2776,7 @@ Ein Koppelungsgeschäft, das in Zusammenhang mit der Miete von Wohn- oder Gesch�
 
 ##### D. Pflichten <br>des Vermieters
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 256
 
@@ -2760,7 +2784,7 @@ Ein Koppelungsgeschäft, das in Zusammenhang mit der Miete von Wohn- oder Gesch�
 
 <sup>2</sup> Abweichende Vereinbarungen zum Nachteil des Mieters sind nichtig, wenn sie enthalten sind in:
 
-- a. vorformulierten Allgemeinen Geschäftsbedingungen;
+- a. vorformulierten allgemeinen Geschäftsbedingungen;
 - b. Mietverträgen über Wohn- oder Geschäftsräume.
 
 ###### II. Auskunftspflicht
@@ -2789,7 +2813,7 @@ Der Mietzins ist das Entgelt, das der Mieter dem Vermieter für die Überlassung
 
 ###### 2. Nebenkosten
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 257*a*
 
@@ -2801,7 +2825,7 @@ Der Mietzins ist das Entgelt, das der Mieter dem Vermieter für die Überlassung
 
 ###### Art. 257*b*
 
-<sup>1</sup> Bei Wohn- und Geschäftsräumen sind die Nebenkosten die tatsächlichen Aufwendungen des Vermieters für Leistungen, die mit dem Gebrauch zusammenhängen, wie Heizungs, Warmwasser- und ähnliche Betriebskosten, sowie für öffentliche Abgaben, die sich aus dem Gebrauch der Sache ergeben.
+<sup>1</sup> Bei Wohn- und Geschäftsräumen sind die Nebenkosten die tatsächlichen Aufwendungen des Vermieters für Leistungen, die mit dem Gebrauch zusammenhängen, wie Heizungs-, Warmwasser- und ähnliche Betriebskosten, sowie für öffentliche Abgaben, die sich aus dem Gebrauch der Sache ergeben.
 
 <sup>2</sup> Der Vermieter muss dem Mieter auf Verlangen Einsicht in die Belege gewähren.
 
@@ -2874,7 +2898,7 @@ Der Mieter muss den Mietzins und allenfalls die Nebenkosten am Ende jedes Monats
 - a. welche die Tauglichkeit zum vorausgesetzten Gebrauch zwar vermindern, aber weder ausschliessen noch erheblich beeinträchtigen;
 - b. die der Mieter während der Mietdauer auf eigene Kosten beseitigen müsste (Art. 259).
 
-##### G. Mängel <br>während der Mietdauer
+##### G. Mängel während der Mietdauer
 
 ###### I. Pflicht des Mieters zu <br>kleinen <br>Reinigungen und Ausbesserungen
 
@@ -2884,7 +2908,7 @@ Der Mieter muss Mängel, die durch kleine, für den gewöhnlichen Unterhalt erfo
 
 ###### II. Rechte <br>des Mieters
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 259*a*
 
@@ -3039,7 +3063,7 @@ Die Bestimmungen über die Veräusserung der Sache sind sinngemäss anwendbar, w
 
 ###### Art. 264
 
-<sup>1</sup> Gibt der Mieter die Sache zurück, ohne Kündigungsfrist oder termin einzuhalten, so ist er von seinen Verpflichtungen gegenüber dem Vermieter nur befreit, wenn er einen für den Vermieter zumutbaren neuen Mieter vorschlägt; dieser muss zahlungsfähig und bereit sein, den Mietvertrag zu den gleichen Bedingungen zu übernehmen.
+<sup>1</sup> Gibt der Mieter die Sache zurück, ohne Kündigungsfrist oder -termin einzuhalten, so ist er von seinen Verpflichtungen gegenüber dem Vermieter nur befreit, wenn er einen für den Vermieter zumutbaren neuen Mieter vorschlägt; dieser muss zahlungsfähig und bereit sein, den Mietvertrag zu den gleichen Bedingungen zu übernehmen.
 
 <sup>2</sup> Andernfalls muss er den Mietzins bis zu dem Zeitpunkt leisten, in dem das Mietverhältnis gemäss Vertrag oder Gesetz endet oder beendet werden kann.
 
@@ -3066,7 +3090,7 @@ Der Vermieter und der Mieter können nicht im Voraus auf das Recht verzichten, F
 
 ###### II. Kündigungsfristen und <br>-termine
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 266*a*
 
@@ -3136,7 +3160,7 @@ Der Mieter einer beweglichen Sache, die seinem privaten Gebrauch dient und vom V
 
 ###### IV. Form der Kündigung bei Wohn- und <br>Geschäftsräumen
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 266*l*
 
@@ -3168,7 +3192,7 @@ Die Kündigung ist nichtig, wenn sie den Artikeln 266*l*–266*n* nicht entspric
 
 ##### P. Rückgabe <br>der Sache
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 267
 
@@ -3312,7 +3336,7 @@ Unter Vorbehalt der Anfechtung des Anfangsmietzinses kann eine Partei vor der Sc
 
 Unter Vorbehalt der Anfechtung des Anfangsmietzinses kann der Mieter gestaffelte Mietzinse nicht anfechten.
 
-##### F. Weitergeltung des Mietvertrages während des <br>Anfechtungsverfahrens
+##### F. Weitergeltung des Mietvertrages <br>während des Anfechtungsverfahrens
 
 ###### Art. 270*e*
 
@@ -3323,9 +3347,9 @@ Der bestehende Mietvertrag gilt unverändert weiter:
 
 #### Dritter Abschnitt: <br>Kündigungsschutz bei der Miete von Wohn- <br>und Geschäftsräumen
 
-##### A. Anfechtbarkeit der <br>Kündigung
+##### A. Anfechtbarkeit der Kündigung
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 271
 
@@ -3603,7 +3627,7 @@ Der Verpächter trägt die mit der Sache verbundenen Lasten und öffentlichen Ab
 
 ##### I. Zahlung des Pachtzinses und der Nebenkosten
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 281
 
@@ -3674,7 +3698,7 @@ Der Verpächter trägt die mit der Sache verbundenen Lasten und öffentlichen Ab
 
 <sup>2</sup> Abweichende Vereinbarungen zum Nachteil des Pächters sind nichtig, wenn sie enthalten sind in:
 
-- a. vorformulierten Allgemeinen Geschäftsbedingungen;
+- a. vorformulierten allgemeinen Geschäftsbedingungen;
 - b. Pachtverträgen über Wohn- und Geschäftsräume.
 
 #### F. Erneuerungen und Änderungen
@@ -3734,7 +3758,7 @@ Für die Übertragung der Pacht von Geschäftsräumen auf einen Dritten gilt Art
 
 ##### Art. 293
 
-<sup>1</sup> Gibt der Pächter die Sache zurück, ohne Kündigungsfrist oder termin einzuhalten, so ist er von seinen Verpflichtungen gegenüber dem Verpächter nur befreit, wenn er einen für den Verpächter zumutbaren neuen Pächter vorschlägt; dieser muss zahlungsfähig und bereit sein, den Pachtvertrag zu den gleichen Bedingungen zu übernehmen.
+<sup>1</sup> Gibt der Pächter die Sache zurück, ohne Kündigungsfrist oder -termin einzuhalten, so ist er von seinen Verpflichtungen gegenüber dem Verpächter nur befreit, wenn er einen für den Verpächter zumutbaren neuen Pächter vorschlägt; dieser muss zahlungsfähig und bereit sein, den Pachtvertrag zu den gleichen Bedingungen zu übernehmen.
 
 <sup>2</sup> Andernfalls muss er den Pachtzins bis zu dem Zeitpunkt leisten, in dem das Pachtverhältnis gemäss Vertrag oder Gesetz endet oder beendet werden kann.
 
@@ -3807,7 +3831,7 @@ Stirbt der Pächter, so können sowohl seine Erben als auch der Verpächter mit 
 
 #### N. Rückgabe <br>der Sache
 
-##### I. Im allgemeinen
+##### I. Im Allgemeinen
 
 ###### Art. 299
 
@@ -3978,7 +4002,7 @@ Durch den Darlehensvertrag verpflichtet sich der Darleiher zur Übertragung des 
 
 <sup>3</sup> Die vorherige Übereinkunft, dass die Zinse zum Kapital geschlagen und mit diesem weiter verzinst werden sollen, ist ungültig unter Vorbehalt von kaufmännischen Zinsberechnungen im Kontokorrent und ähnlichen Geschäftsformen, bei denen die Berechnung von Zinseszinsen üblich ist, wie namentlich bei Sparkassen.
 
-###### II. Verjährung des Anspruchs auf Aushändigung und <br>Annahme
+###### II. Verjährung des Anspruchs auf Aushändigung und Annahme
 
 ###### Art. 315
 
@@ -4020,7 +4044,7 @@ Ein Darlehen, für dessen Rückzahlung weder ein bestimmter Termin noch eine Kü
 
 <sup>1</sup> Durch den Einzelarbeitsvertrag verpflichtet sich der Arbeitnehmer auf bestimmte oder unbestimmte Zeit zur Leistung von Arbeit im Dienst des Arbeitgebers und dieser zur Entrichtung eines Lohnes, der nach Zeitabschnitten (Zeitlohn) oder nach der geleisteten Arbeit (Akkordlohn) bemessen wird.
 
-<sup>2</sup> Als Einzelarbeitsvertrag gilt auch der Vertrag, durch den sich ein Arbeitnehmer zur regelmässigen Leistung von stunden, halbtage- oder tageweiser Arbeit (Teilzeitarbeit) im Dienst des Arbeitgebers verpflichtet.
+<sup>2</sup> Als Einzelarbeitsvertrag gilt auch der Vertrag, durch den sich ein Arbeitnehmer zur regelmässigen Leistung von stunden-, halbtage- oder tageweiser Arbeit (Teilzeitarbeit) im Dienst des Arbeitgebers verpflichtet.
 
 ###### II. Entstehung
 
@@ -4210,7 +4234,7 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 ###### Art. 325[^art_325-1]
 
-<sup>1</sup> Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann der Arbeitnehmer künftige Lohnforderungen so weit abtreten oder verpfänden, als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am Wohnsitz des Arbeitnehmers den nach Artikel 93 des Schuldbetreibungs- und Konkursgesetzes[^art_325-2] unpfändbaren Betrag fest.
+<sup>1</sup> Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann der Arbeitnehmer künftige Lohnforderungen so weit abtreten oder verpfänden, als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am Wohnsitz des Arbeitnehmers den nach Artikel 93 des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_325-2] unpfändbaren Betrag fest.
 
 <sup>2</sup> Die Abtretung und die Verpfändung künftiger Lohnforderungen zur Sicherung anderer Verbindlichkeiten sind nichtig.
 
@@ -4251,7 +4275,7 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 ###### 2. Auslagen
 
-###### a. im allgemeinen
+###### a. im Allgemeinen
 
 ###### Art. 327*a*
 
@@ -4283,7 +4307,7 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 ###### VII. Schutz der Persönlichkeit des Arbeitnehmers
 
-###### 1. im allgemeinen
+###### 1. im Allgemeinen
 
 ###### Art. 328
 
@@ -4314,7 +4338,7 @@ Der Arbeitgeber darf Daten über den Arbeitnehmer nur bearbeiten, soweit sie des
 [^art_328b-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 1992 über den Datenschutz, in Kraft seit 1. Juli 1993 (SR 235.1).
 [^art_328b-2]: SR 235.1
 
-###### VIII. Freizeit, Ferien und <br>Urlaub für ausserschulische <br>Jugendarbeit
+###### VIII. Freizeit, Ferien und <br>Urlaub für ausserschulische <br> Jugendarbeit
 
 ###### 1. Freizeit
 
@@ -4423,20 +4447,18 @@ Der Arbeitgeber darf Daten über den Arbeitnehmer nur bearbeiten, soweit sie des
 
 <sup>1</sup> Macht der Arbeitgeber Zuwendungen für die Personalvorsorge[^art_331-1] oder leisten die Arbeitnehmer Beiträge daran, so hat der Arbeitgeber diese Zuwendungen und Beiträge auf eine Stiftung, eine Genossenschaft oder eine Einrichtung des öffentlichen Rechtes zu übertragen.
 
-<sup>2</sup> Werden die Zuwendungen des Arbeitgebers und allfällige Beiträge des Arbeitnehmers zu dessen Gunsten für eine Kranken, Unfall, Lebens, Invaliden- oder Todesfallversicherung bei einer der Versicherungsaufsicht unterstellten Unternehmung oder bei einer anerkannten Krankenkasse verwendet, so hat der Arbeitgeber die Übertragung gemäss vorstehendem Absatz nicht vorzunehmen, wenn dem Arbeitnehmer mit dem Eintritt des Versicherungsfalles ein selbständiges Forderungsrecht gegen den Versicherungsträger zusteht.
+<sup>2</sup> Werden die Zuwendungen des Arbeitgebers und allfällige Beiträge des Arbeitnehmers zu dessen Gunsten für eine Kranken-, Unfall-, Lebens-, Invaliden- oder Todesfallversicherung bei einer der Versicherungsaufsicht unterstellten Unternehmung oder bei einer anerkannten Krankenkasse verwendet, so hat der Arbeitgeber die Übertragung gemäss vorstehendem Absatz nicht vorzunehmen, wenn dem Arbeitnehmer mit dem Eintritt des Versicherungsfalles ein selbständiges Forderungsrecht gegen den Versicherungsträger zusteht.
 
-<sup>3</sup> Hat der Arbeitnehmer Beiträge an eine Personalvorsorgeeinrichtung[^art_331-2] zu leisten, so ist der Arbeitgeber verpflichtet, zur gleichen Zeit mindestens gleich hohe Beiträge wie die gesamten Beiträge aller Arbeitnehmer zu entrichten; er erbringt seine Beiträge aus eigenen Mitteln oder aus Beitragsreserven der Vorsorgeeinrichtung[^art_331-3], die von ihm vorgängig hiefür geäufnet worden und gesondert ausgewiesen sind.[^art_331-4]
+<sup>3</sup> Hat der Arbeitnehmer Beiträge an eine Vorsorgeeinrichtung zu leisten, so ist der Arbeitgeber verpflichtet, zur gleichen Zeit mindestens gleich hohe Beiträge wie die gesamten Beiträge aller Arbeitnehmer zu entrichten; er erbringt seine Beiträge aus eigenen Mitteln oder aus Beitragsreserven der Vorsorgeeinrichtung, die von ihm vorgängig hierfür geäufnet worden und gesondert ausgewiesen sind. Der Arbeitgeber muss den vom Lohn des Arbeitnehmers abgezogenen Beitragsanteil zusammen mit seinem Beitragsanteil spätestens am Ende des ersten Monats nach dem Kalender- oder Versicherungsjahr, für das die Beiträge geschuldet sind, an die Vorsorgeeinrichtung überweisen.[^art_331-2]
 
-<sup>4</sup> Der Arbeitgeber hat dem Arbeitnehmer über die ihm gegen eine Vorsorgeeinrichtung[^art_331-5] oder einen Versicherungsträger zustehenden Forderungsrechte den erforderlichen Aufschluss zu erteilen.
+<sup>4</sup> Der Arbeitgeber hat dem Arbeitnehmer über die ihm gegen eine Vorsorgeeinrichtung[^art_331-3] oder einen Versicherungsträger zustehenden Forderungsrechte den erforderlichen Aufschluss zu erteilen.
 
-<sup>5</sup> Auf Verlangen der Zentralstelle 2. Säule ist der Arbeitgeber verpflichtet, ihr die Angaben zu liefern, die ihm vorliegen und die geeignet sind, die Berechtigten vergessener Guthaben oder die Einrichtungen, welche solche Guthaben führen, zu finden.[^art_331-6]
+<sup>5</sup> Auf Verlangen der Zentralstelle 2. Säule ist der Arbeitgeber verpflichtet, ihr die Angaben zu liefern, die ihm vorliegen und die geeignet sind, die Berechtigten vergessener Guthaben oder die Einrichtungen, welche solche Guthaben führen, zu finden.[^art_331-4]
 
 [^art_331-1]: Ausdruck gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (SR 831.42).
-[^art_331-2]: Ausdruck gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (SR 831.42).
+[^art_331-2]: Fassung gemäss Anhang Ziff. 2 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit 1. Jan. 2005 (AS 2004 1677 1700; BBl 2000 2637).
 [^art_331-3]: Ausdruck gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (SR 831.42).
-[^art_331-4]: Fassung gemäss Ziff. 2 des Anhangs zum BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985 (SR 831.40, 831.401 Art. 1 Abs. 1).
-[^art_331-5]: Ausdruck gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (SR 831.42).
-[^art_331-6]: Eingefügt durch Ziff. II 2 des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1384 1387; BBl 1998 5569).
+[^art_331-4]: Eingefügt durch Ziff. II 2 des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1384 1387; BBl 1998 5569).
 
 ###### II. Beginn und Ende des Vorsorgeschutzes
 
@@ -4480,7 +4502,7 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 
 <sup>5</sup> Ist der Arbeitnehmer verheiratet, so ist die Verpfändung nur zulässig, wenn sein Ehegatte schriftlich zustimmt. Kann er die Zustimmung nicht einholen oder wird sie ihm verweigert, so kann er das Gericht anrufen.
 
-<sup>6</sup> Wird das Pfand vor dem Vorsorgefall oder vor der Barauszahlung verwertet, so finden die Artikel 30*d*–30*f* und 83*a* des Bundesgesetzes vom 25. Juni 1982[^art_331d-2] über die berufliche Alters, Hinterlassenen- und Invalidenvorsorge Anwendung.
+<sup>6</sup> Wird das Pfand vor dem Vorsorgefall oder vor der Barauszahlung verwertet, so finden die Artikel 30*d*–30*f* und 83*a* des Bundesgesetzes vom 25. Juni 1982[^art_331d-2] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge Anwendung.
 
 <sup>7</sup> Der Bundesrat bestimmt:
 
@@ -4508,13 +4530,23 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 
 <sup>7</sup> Wird durch den Vorbezug oder die Verpfändung die Liquidität der Vorsorgeeinrichtung in Frage gestellt, so kann diese die Erledigung der entsprechenden Gesuche aufschieben. Sie legt in ihrem Reglement eine Prioritätenordnung für das Aufschieben dieser Vorbezüge beziehungsweise Verpfändungen fest. Der Bundesrat regelt die Einzelheiten.
 
-<sup>8</sup> Im Übrigen gelten die Artikel 30*d*–30*f* und 83*a* des Bundesgesetzes vom 25. Juni 1982[^art_331e-5] über die berufliche Alters, Hinterlassenen- und Invalidenvorsorge.
+<sup>8</sup> Im Übrigen gelten die Artikel 30*d*–30*f* und 83*a* des Bundesgesetzes vom 25. Juni 1982[^art_331e-5] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
 
 [^art_331e-1]: Eingefügt durch Ziff. II des BG vom 17. Dez. 1993 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Jan. 1995 (AS 1994 2372 2378; BBl 1992 VI 237).
 [^art_331e-2]: SR 210
 [^art_331e-3]: SR 831.42
 [^art_331e-4]: Fassung gemäss Anhang Ziff. 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 [^art_331e-5]: SR 831.40
+
+###### 3. Einschränkungen während einer Unterdeckung der Vorsorgeeinrichtung
+
+###### Art. 331*f*[^art_331f-1]
+
+<sup>1</sup> Die Vorsorgeeinrichtung kann in ihrem Reglement vorsehen, dass während der Dauer einer Unterdeckung die Verpfändung, der Vorbezug und die Rückzahlung zeitlich und betragsmässig eingeschränkt oder ganz verweigert werden können.
+
+<sup>2</sup> Der Bundesrat legt die Voraussetzungen fest, unter denen die Einschränkungen nach Absatz 1 zulässig sind, und bestimmt deren Umfang.
+
+[^art_331f-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4635 4638; BBl 2003 6399).
 
 ##### E. Rechte an <br>Erfindungen und Designs
 
@@ -4594,7 +4626,7 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 
 ###### 2. Kündigungsfristen
 
-###### a. im allgemeinen
+###### a. im Allgemeinen
 
 ###### Art. 335*a*[^art_335a-1]
 
@@ -5002,7 +5034,7 @@ Durch den Lehrvertrag verpflichten sich der Arbeitgeber, die lernende Person fü
 
 ###### II. Wirkungen
 
-###### 1. Besondere Pflichten der <br>lernenden Person und ihrer gesetzlichen Vertretung
+###### 1. Besondere Pflichten der <br>lernenden Person und ihrer gesetzlichen <br>Vertretung
 
 ###### Art. 345
 
@@ -5052,7 +5084,7 @@ Durch den Lehrvertrag verpflichten sich der Arbeitgeber, die lernende Person fü
 
 ###### Art. 347
 
-<sup>1</sup> Durch den Handelsreisendenvertrag verpflichtet sich der Handelsreisende, auf Rechnung des Inhabers eines Handels, Fabrikations- oder andern nach kaufmännischer Art geführten Geschäftes gegen Lohn Geschäfte jeder Art ausserhalb der Geschäftsräume des Arbeitgebers zu vermitteln oder abzuschliessen.
+<sup>1</sup> Durch den Handelsreisendenvertrag verpflichtet sich der Handelsreisende, auf Rechnung des Inhabers eines Handels-, Fabrikations- oder andern nach kaufmännischer Art geführten Geschäftes gegen Lohn Geschäfte jeder Art ausserhalb der Geschäftsräume des Arbeitgebers zu vermitteln oder abzuschliessen.
 
 <sup>2</sup> Nicht als Handelsreisender gilt der Arbeitnehmer, der nicht vorwiegend eine Reisetätigkeit ausübt oder nur gelegentlich oder vorübergehend für den Arbeitgeber tätig ist, sowie der Reisende, der Geschäfte auf eigene Rechnung abschliesst.
 
@@ -5117,7 +5149,7 @@ Durch den Lehrvertrag verpflichten sich der Arbeitgeber, die lernende Person fü
 
 ###### 2. Lohn
 
-###### a. im allgemeinen
+###### a. im Allgemeinen
 
 ###### Art. 349*a*
 
@@ -5199,7 +5231,7 @@ Durch den Heimarbeitsvertrag verpflichtet sich der Heimarbeitnehmer[^art_351-1],
 
 <sup>1</sup> Vor jeder Ausgabe von Arbeit hat der Arbeitgeber dem Heimarbeitnehmer die für deren Ausführung erheblichen Bedingungen bekanntzugeben, namentlich die Einzelheiten der Arbeit, soweit sie nicht durch allgemein geltende Arbeitsbedingungen geregelt sind; er hat das vom Heimarbeitnehmer zu beschaffende Material und schriftlich die dafür zu leistende Entschädigung sowie den Lohn anzugeben.
 
-<sup>2</sup> Werden die Angaben über den Lohn und über die Entschädigung für das vom Heimarbeitnehmer zu beschaffende Material nicht vor der Ausgabe der Arbeit schriftlich bekanntgegeben, so gelten dafür die üblichen Arbeitsbedingungen.
+<sup>2</sup> Werden die Angaben über den Lohn und über die Entschädigung für das vom Heimarbeitnehmer zu beschaffende Material nicht vor der Ausgabe der Arbeit schriftlich bekannt gegeben, so gelten dafür die üblichen Arbeitsbedingungen.
 
 ###### II. Besondere Pflichten des <br>Arbeitnehmers
 
@@ -5473,7 +5505,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 337*d*: | (Folgen bei ungerechtfertigtem Nichtantritt oder Verlassen der Arbeitsstelle) |
 | Artikel 339: | Absatz 1 (Fälligkeit der Forderungen) |
 | Artikel 339*a*: | (Rückgabepflichten) |
-| Artikel 340*b*: | Absätze 1 und 2 (Folgen der Übertretung des <br>Konkurrenzverbotes) |
+| Artikel 340*b*: | Absätze 1 und 2 (Folgen der Übertretung des Konkurrenzverbotes) |
 | Artikel 342: | Absatz 2 (Zivilrechtliche Wirkungen des <br>öffentlichen Rechts) |
 | ...[^art_361-3] |  |
 | Artikel 346: | (Vorzeitige Auflösung des Lehrvertrages) |
@@ -5488,11 +5520,11 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 [^art_361-3]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 [^art_361-4]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472 1479; BBl 1984 II 551).
 
-##### B. Unabänderlichkeit zuungunsten des <br>Arbeitnehmers
+##### B. Unabänderlichkeit <br>zuungunsten des Arbeitnehmers
 
 ###### Art. 362
 
-<sup>1</sup> Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf von den folgenden Vorschriften zuungunsten des Arbeitnehmers nicht abgewichen werden:
+1 Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf von den folgenden Vorschriften zuungunsten des Arbeitnehmers nicht abgewichen werden:
 
 | Artikel 321*e*: | (Haftung des Arbeitnehmers) |
 |---|---|
@@ -5501,14 +5533,14 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 322*c*: | (Provisionsabrechnung) |
 | Artikel 323*b*: | Absatz 1 zweiter Satz (Lohnabrechnung) |
 | Artikel 324: | (Lohn bei Annahmeverzug des Arbeitgebers) |
-| Artikel 324*a*: | Absätze 1 und 3 (Lohn bei Verhinderung des <br>Arbeitnehmers) |
+| Artikel 324*a*: | Absätze 1 und 3 (Lohn bei Verhinderung des Arbeitnehmers) |
 | Artikel 324*b*: | (Lohn bei obligatorischer Versicherung des Arbeitnehmers) |
 | Artikel 326: | Absätze 1, 3 und 4 (Akkordlohnarbeit) |
 | Artikel 326*a*: | (Akkordlohn |
 | Artikel 327*a*: | Absatz 1 (Auslagenersatz im Allgemeinen) |
 | Artikel 327*b*: | Absatz 1 (Auslagenersatz bei Motorfahrzeug) |
 | Artikel 327*c*: | Absatz 2 (Vorschuss für Auslagen) |
-| Artikel 328: | (Schutz der Persönlichkeit des Arbeitnehmers im allgemeinen) |
+| Artikel 328: | (Schutz der Persönlichkeit des Arbeitnehmers im Allgemeinen) |
 | Artikel 328*a*: | (Schutz der Persönlichkeit bei Hausgemeinschaft) |
 | Artikel 328*b* | (Schutz der Persönlichkeit bei der Bearbeitung von Personendaten)[^art_362-1] |
 | Artikel 329: | Absätze 1, 2 und 3 (Freizeit) |
@@ -5541,7 +5573,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 349*a*: | Absatz 1 (Lohn des Handelsreisenden) |
 | Artikel 349*b*: | Absatz 3 (Ausrichtung der Provision) |
 | Artikel 349*c*: | Absatz 1 (Lohn bei Verhinderung an der Reisetätigkeit) |
-| Artikel 349*e*: | Absatz 1 (Retentionsrecht des Handelsreisenden) |
+| Artikel 349*e*: | Absatz 1 (Retentionsrecht des Handelsreisenden |
 | Artikel 350*a*: | Absatz 1 (Provision bei Beendigung des Arbeitsverhältnisses) |
 | Artikel 352*a*: | Absatz 3 (Haftung des Heimarbeiters) |
 | Artikel 353: | (Abnahme des Arbeitserzeugnisses) |
@@ -5569,7 +5601,7 @@ Durch den Werkvertrag verpflichtet sich der Unternehmer zur Herstellung eines We
 
 ##### I. Pflichten des Unternehmers
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 364
 
@@ -5673,7 +5705,7 @@ Ist der Preis zum voraus entweder gar nicht oder nur ungefähr bestimmt worden, 
 
 #### C. Beendigung
 
-##### I. Rücktritt wegen Überschreitung des Kostenansatzes
+##### I. Rücktritt <br>wegen Überschreitung des Kostenansatzes
 
 ###### Art. 375
 
@@ -5697,7 +5729,7 @@ Ist der Preis zum voraus entweder gar nicht oder nur ungefähr bestimmt worden, 
 
 Solange das Werk unvollendet ist, kann der Besteller gegen Vergütung der bereits geleisteten Arbeit und gegen volle Schadloshaltung des Unternehmers jederzeit vom Vertrag zurücktreten.
 
-##### IV. Unmöglichkeit der Erfüllung aus Verhältnissen <br>des Bestellers
+##### IV. Unmöglichkeit der <br>Erfüllung aus Verhältnissen <br>des Bestellers
 
 ###### Art. 378
 
@@ -5705,7 +5737,7 @@ Solange das Werk unvollendet ist, kann der Besteller gegen Vergütung der bereit
 
 <sup>2</sup> Hat der Besteller die Unmöglichkeit der Ausführung verschuldet, so kann der Unternehmer überdies Schadenersatz fordern.
 
-##### V. Tod und Unfähigkeit des <br>Unternehmers
+##### V. Tod und <br>Unfähigkeit des <br>Unternehmers
 
 ###### Art. 379
 
@@ -5887,7 +5919,7 @@ Als angenommen gilt ein nicht sofort abgelehnter Auftrag, wenn er sich auf die B
 
 ###### 2. Haftung <br>für getreue Ausführung
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 398
 
@@ -6205,7 +6237,7 @@ Es bleibt den Kantonen vorbehalten, über die Verrichtungen der Börsenmäkler, 
 
 ##### D. Pflichten des Auftraggebers
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 418*f*
 
@@ -6297,7 +6329,7 @@ Soweit nicht etwas anderes vereinbart oder üblich ist, wird die Provision auf d
 
 ###### II. Kündigung
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 418*q*
 
@@ -6361,7 +6393,7 @@ Jede Vertragspartei hat auf den Zeitpunkt der Beendigung des Agenturverhältniss
 
 Wer für einen anderen ein Geschäft besorgt, ohne von ihm beauftragt zu sein, ist verpflichtet, das unternommene Geschäft so zu führen, wie es dem Vorteile und der mutmasslichen Absicht des anderen entspricht.
 
-##### II. Haftung des Geschäftsführers im allgemeinen
+##### II. Haftung des Geschäftsführers im Allgemeinen
 
 ###### Art. 420
 
@@ -6509,7 +6541,7 @@ Der Kommissionär hat an dem Kommissionsgute sowie an dem Verkaufserlöse ein Re
 
 ###### 5. Eintritt als <br>Eigenhändler
 
-###### a. Preisberechnung und <br>Provision
+###### a. Preisberechnung und Provision
 
 ###### Art. 436
 
@@ -6676,7 +6708,7 @@ Der Frachtführer hat sofort nach Ankunft des Gutes dem Empfänger Anzeige zu ma
 
 <sup>3</sup> Vorbehalten bleiben die Fälle von Arglist und grober Fahrlässigkeit des Frachtführers.
 
-#### C. Staatlich genehmigte und staatliche Transportanstalten
+#### C. Staatlich <br>genehmigte und staatliche Transportanstalten
 
 ##### Art. 455
 
@@ -6710,7 +6742,7 @@ Der Spediteur, der sich zur Ausführung des Vertrages einer öffentlichen Transp
 
 ###### Art. 458
 
-<sup>1</sup> Wer von dem Inhaber eines Handels, Fabrikations- oder eines anderen nach kaufmännischer Art geführten Gewerbes ausdrücklich oder stillschweigend ermächtigt ist, für ihn das Gewerbe zu betreiben und «per procura» die Firma zu zeichnen, ist Prokurist.
+<sup>1</sup> Wer von dem Inhaber eines Handels-, Fabrikations- oder eines anderen nach kaufmännischer Art geführten Gewerbes ausdrücklich oder stillschweigend ermächtigt ist, für ihn das Gewerbe zu betreiben und «per procura» die Firma zu zeichnen, ist Prokurist.
 
 <sup>2</sup> Der Geschäftsherr hat die Erteilung der Prokura zur Eintragung in das Handelsregister anzumelden, wird jedoch schon vor der Eintragung durch die Handlungen des Prokuristen verpflichtet.
 
@@ -7200,7 +7232,7 @@ Der Bürge kann vom Hauptschuldner Sicherstellung und, wenn die Hauptschuld fäl
 - 2. wenn der Hauptschuldner in Verzug kommt oder durch Verlegung seines Wohnsitzes in einen andern Staat seine rechtliche Verfolgung erheblich erschwert;
 - 3. wenn durch Verschlimmerung der Vermögensverhältnisse des Hauptschuldners, durch Entwertung von Sicherheiten oder durch Verschulden des Hauptschuldners die Gefahr für den Bürgen erheblich grösser geworden ist, als sie bei der Eingehung der Bürgschaft war.
 
-###### b. Das Rückgriffsrecht <br>des Bürgen. <br>aa. Im allgemeinen
+###### b. Das Rückgriffsrecht <br>des Bürgen. <br>aa. Im Allgemeinen
 
 ###### Art. 507
 
@@ -7550,7 +7582,7 @@ Kein Gesellschafter darf zu seinem besonderen Vorteile Geschäfte betreiben, dur
 
 ##### VII. Geschäftsführende und nicht geschäftsführende Gesellschafter
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 540
 
@@ -7600,7 +7632,7 @@ Kein Gesellschafter darf zu seinem besonderen Vorteile Geschäfte betreiben, dur
 
 ##### I. Auflösungsgründe
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 545
 
@@ -7672,7 +7704,7 @@ An den Verbindlichkeiten gegenüber Dritten wird durch die Auflösung der Gesell
 
 ## Dritte Abteilung:[^dritte_abteilung_die_handelsgesellschaft-1] <br>Die Handelsgesellschaften und die Genossenschaft
 
-[^dritte_abteilung_die_handelsgesellschaft-1]: Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Siehe die Schl- und Ueb zu den Tit. XXIV-XXXIII am Schluss des OR.
+[^dritte_abteilung_die_handelsgesellschaft-1]: Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Siehe die Schl- und Ueb zu den Tit. XXIV–XXXIII am Schluss des OR.
 
 ### Vierundzwanzigster Titel: Die Kollektivgesellschaft
 
@@ -7682,7 +7714,7 @@ An den Verbindlichkeiten gegenüber Dritten wird durch die Auflösung der Gesell
 
 ###### Art. 552
 
-<sup>1</sup> Die Kollektivgesellschaft ist eine Gesellschaft, in der zwei oder mehrere natürliche Personen, ohne Beschränkung ihrer Haftung gegenüber den Gesellschaftsgläubigern, sich zum Zwecke vereinigen, unter einer gemeinsamen Firma ein Handels, ein Fabrikations- oder ein anderes nach kaufmännischer Art geführtes Gewerbe zu betreiben.
+<sup>1</sup> Die Kollektivgesellschaft ist eine Gesellschaft, in der zwei oder mehrere natürliche Personen, ohne Beschränkung ihrer Haftung gegenüber den Gesellschaftsgläubigern, sich zum Zwecke vereinigen, unter einer gemeinsamen Firma ein Handels-, ein Fabrikations- oder ein anderes nach kaufmännischer Art geführtes Gewerbe zu betreiben.
 
 <sup>2</sup> Die Gesellschafter haben die Gesellschaft in das Handelsregister eintragen zu lassen.
 
@@ -7767,7 +7799,7 @@ Ohne Zustimmung der übrigen Gesellschafter darf ein Gesellschafter in dem Gesch
 
 #### Dritter Abschnitt: Verhältnis der Gesellschaft zu Dritten
 
-##### A. Im allgemeinen
+##### A. Im Allgemeinen
 
 ###### Art. 562
 
@@ -7803,7 +7835,7 @@ Enthält das Handelsregister keine entgegenstehenden Eintragungen, so sind gutgl
 
 Die Prokura sowie eine Handlungsvollmacht zum Betriebe des ganzen Gewerbes können nur mit Einwilligung aller zur Vertretung befugten Gesellschafter bestellt, dagegen durch jeden von ihnen mit Wirkung gegen Dritte widerrufen werden.
 
-###### V. Rechtsgeschäfte und Haftung aus unerlaubten Handlungen
+###### V. Rechtsgeschäfte und <br>Haftung aus <br>unerlaubten Handlungen
 
 ###### Art. 567
 
@@ -7849,7 +7881,7 @@ Die Prokura sowie eine Handlungsvollmacht zum Betriebe des ganzen Gewerbes könn
 
 <sup>2</sup> Ebenso wenig bewirkt der Konkurs eines Gesellschafters den Konkurs der Gesellschaft.
 
-<sup>3</sup> Die Rechte der Gesellschaftsgläubiger im Konkurse des einzelnen Gesellschafters richten sich nach den Vorschriften des Schuldbetreibungs- und Konkursgesetzes[^art_571-1].
+<sup>3</sup> Die Rechte der Gesellschaftsgläubiger im Konkurse des einzelnen Gesellschafters richten sich nach den Vorschriften des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_571-1].
 
 [^art_571-1]: SR 281.1
 
@@ -7873,7 +7905,7 @@ Die Prokura sowie eine Handlungsvollmacht zum Betriebe des ganzen Gewerbes könn
 
 #### Vierter Abschnitt: Auflösung und Ausscheiden
 
-##### A. Im allgemeinen
+##### A. Im Allgemeinen
 
 ###### Art. 574
 
@@ -8121,7 +8153,7 @@ Die Geschäftsführung der Gesellschaft wird durch den oder die unbeschränkt ha
 
 #### Dritter Abschnitt: Verhältnis der Gesellschaft zu Dritten
 
-##### A. Im allgemeinen
+##### A. Im <br>Allgemeinen
 
 ###### Art. 602
 
@@ -8163,13 +8195,13 @@ Ist der Name des Kommanditärs in die Firma der Gesellschaft aufgenommen worden,
 
 ###### Art. 608
 
-<sup>1</sup> Der Kommanditär haftet Dritten gegen über mit der im Handelsregister eingetragenen Kommanditsumme.
+<sup>1</sup> Der Kommanditär haftet Dritten gegenüber mit der im Handelsregister eingetragenen Kommanditsumme.
 
 <sup>2</sup> Hat er selbst oder hat die Gesellschaft mit seinem Wissen gegenüber Dritten eine höhere Kommanditsumme kundgegeben, so haftet er bis zu diesem Betrage.
 
 <sup>3</sup> Den Gläubigern steht der Nachweis offen, dass der Wertansatz von Sacheinlagen ihrem wirklichen Wert im Zeitpunkt ihres Einbringens nicht entsprochen hat.
 
-###### V. Verminderung der Kommanditsumme
+###### V. Verminderung der <br>Kommanditsumme
 
 ###### Art. 609
 
@@ -8219,7 +8251,7 @@ Ist der Name des Kommanditärs in die Firma der Gesellschaft aufgenommen worden,
 
 ##### G. Konkurs
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 615
 
@@ -8235,7 +8267,7 @@ Ist der Name des Kommanditärs in die Firma der Gesellschaft aufgenommen worden,
 
 <sup>2</sup> Was der Kommanditär auf Rechnung seiner Kommanditsumme an die Gesellschaft geleistet hat, kann er nicht als Forderung anmelden.
 
-###### III. Vorgehen gegen den unbeschränkt haftenden Gesellschafter
+###### III. Vorgehen gegen den <br>unbeschränkt haftenden Gesellschafter
 
 ###### Art. 617
 
@@ -8348,7 +8380,7 @@ Die Statuten müssen Bestimmungen enthalten über:
 
 ###### II. Weitere <br>Bestimmungen
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 627[^art_627-1]
 
@@ -8370,7 +8402,7 @@ Zu ihrer Verbindlichkeit bedürfen der Aufnahme in die Statuten Bestimmungen üb
 
 [^art_627-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### 2. Im besonderen Sacheinlagen, Sachübernahmen, <br>besondere Vorteile
+###### 2. Im besonderen Sacheinlagen, Sachübernahmen, besondere Vorteile
 
 ###### Art. 628
 
@@ -8410,7 +8442,7 @@ Zu ihrer Verbindlichkeit bedürfen der Aufnahme in die Statuten Bestimmungen üb
 
 Die Zeichnung bedarf zu ihrer Gültigkeit:
 
-- 1. der Angabe von Anzahl, Nennwert, Art, Kategorie und Aus-gabebetrag der Aktien;
+- 1. der Angabe von Anzahl, Nennwert, Art, Kategorie und Ausgabebetrag der Aktien;
 - 2. einer bedingungslosen Verpflichtung, eine dem Ausgabebetrag entsprechende Einlage zu leisten.
 
 [^art_630-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
@@ -8443,7 +8475,7 @@ Die Zeichnung bedarf zu ihrer Gültigkeit:
 
 ###### Art. 633[^art_633-1]
 
-<sup>1</sup> Einlagen in Geld müssen bei einem dem Bankengesetz[^art_633-2] unterstellten Institut zur ausschliesslichen Verfügung der Gesellschaft hinterlegt werden.
+<sup>1</sup> Einlagen in Geld müssen bei einem dem Bankengesetz vom 8. November 1934[^art_633-2] unterstellten Institut zur ausschliesslichen Verfügung der Gesellschaft hinterlegt werden.
 
 <sup>2</sup> Das Institut gibt den Betrag erst frei, wenn die Gesellschaft in das Handelsregister eingetragen ist.
 
@@ -8843,7 +8875,7 @@ Der Verwaltungsrat gibt in einem schriftlichen Bericht Rechenschaft über:
 
 <sup>1</sup> Wandel- oder Optionsrechte werden durch eine schriftliche Erklärung ausgeübt, die auf die Statutenbestimmung über die bedingte Kapitalerhöhung hinweist; verlangt das Gesetz einen Emissionsprospekt, so nimmt die Erklärung auch auf diesen Bezug.
 
-<sup>2</sup> Die Leistung der Einlage durch Geld oder Verrechnung muss bei einem Bankinstitut erfolgen, das dem Bankengesetz[^art_653e-2] unterstellt ist.
+<sup>2</sup> Die Leistung der Einlage durch Geld oder Verrechnung muss bei einem Bankinstitut erfolgen, das dem Bankengesetz vom 8. November 1934[^art_653e-2] unterstellt ist.
 
 <sup>3</sup> Die Aktionärsrechte entstehen mit der Erfüllung der Einlagepflicht.
 
@@ -8944,7 +8976,7 @@ Der Verwaltungsrat meldet dem Handelsregister spätestens drei Monate nach Absch
 
 ###### III. Rechtsstellung des <br>Partizipanten
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 656*c*[^art_656c-1]
 
@@ -8960,7 +8992,7 @@ Der Verwaltungsrat meldet dem Handelsregister spätestens drei Monate nach Absch
 
 ###### Art. 656*d*[^art_656d-1]
 
-<sup>1</sup> Den Partizipanten muss die Einberufung der Generalversammlung zusammen mit den Verhandlungsgegenständen und den Anträgen bekanntgegeben werden.
+<sup>1</sup> Den Partizipanten muss die Einberufung der Generalversammlung zusammen mit den Verhandlungsgegenständen und den Anträgen bekannt gegeben werden.
 
 <sup>2</sup> Jeder Beschluss der Generalversammlung ist unverzüglich am Gesellschaftssitz und bei den eingetragenen Zweigniederlassungen zur Einsicht der Partizipanten aufzulegen. Die Partizipanten sind in der Bekanntgabe darauf hinzuweisen.
 
@@ -8976,7 +9008,7 @@ Die Statuten können den Partizipanten einen Anspruch auf einen Vertreter im Ver
 
 ###### 4. Vermögensrechte
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 656*f*[^art_656f-1]
 
@@ -9058,9 +9090,9 @@ Die Statuten können den Partizipanten einen Anspruch auf einen Vertreter im Ver
 
 #### Zweiter Abschnitt: Rechte und Pflichten der Aktionäre
 
-##### A. Recht auf <br>Gewinn- und <br>Liquidationsanteil
+##### A. Recht auf <br>Gewinn- und Liquidationsanteil
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 660[^art_660-1]
 
@@ -9080,7 +9112,7 @@ Die Anteile am Gewinn und am Liquidationsergebnis sind, sofern die Statuten nich
 
 ##### B. Geschäftsbericht
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### 1. Inhalt
 
@@ -9113,7 +9145,7 @@ Die Anteile am Gewinn und am Liquidationsergebnis sind, sofern die Statuten nich
 
 [^art_662a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### II. Erfolgsrechnung; Mindestgliederung
+###### II. Erfolgsrechnung; <br>Mindestgliederung
 
 ###### Art. 663[^art_663-1]
 
@@ -9248,7 +9280,7 @@ Gründungs-, Kapitalerhöhungs- und Organisationskosten, die aus der Errichtung,
 
 ###### 2. Anlagevermögen
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 665[^art_665-1]
 
@@ -9360,7 +9392,7 @@ Die Aufwertungsreserve kann nur durch Umwandlung in Aktienkapital sowie durch Wi
 
 ###### II. Statutarische Reserven
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 672[^art_672-1]
 
@@ -9423,7 +9455,7 @@ Gewinnanteile an Mitglieder des Verwaltungsrates dürfen nur dem Bilanzgewinn en
 
 ##### E. Rückerstattung von <br>Leistungen
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 678[^art_678-1]
 
@@ -9676,7 +9708,7 @@ Die Gesellschaft kann nach Anhörung des Betroffenen Eintragungen im Aktienbuch 
 
 ###### 3. Vertretung <br>des Aktionärs
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 689*b*[^art_689b-1]
 
@@ -9702,7 +9734,7 @@ Schlägt die Gesellschaft den Aktionären ein Mitglied ihrer Organe oder eine an
 
 <sup>2</sup> Sind Weisungen des Hinterlegers nicht rechtzeitig erhältlich, so übt der Depotvertreter das Stimmrecht nach einer allgemeinen Weisung des Hinterlegers aus; fehlt eine solche, so folgt er den Anträgen des Verwaltungsrates.
 
-<sup>3</sup> Als Depotvertreter gelten die dem Bankengesetz[^art_689d-2] unterstellten Institute sowie gewerbsmässige Vermögensverwalter.
+<sup>3</sup> Als Depotvertreter gelten die dem Bankengesetz vom 8. November 1934[^art_689d-2] unterstellten Institute sowie gewerbsmässige Vermögensverwalter.
 
 [^art_689d-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 [^art_689d-2]: SR 952.0
@@ -9978,7 +10010,7 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 ###### IV. Beschlussfassung und Wahlen
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 703
 
@@ -10064,7 +10096,7 @@ Nichtig sind insbesondere Beschlüsse der Generalversammlung, die:
 
 [^b_der_verwaltungsrat-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### 1. Wählbarkeit
 
@@ -10180,7 +10212,7 @@ Jedes Mitglied des Verwaltungsrates kann unter Angabe der Gründe vom Präsident
 
 ###### III. Aufgaben
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 716[^art_716-1]
 
@@ -10233,7 +10265,7 @@ Jedes Mitglied des Verwaltungsrates kann unter Angabe der Gründe vom Präsident
 
 ###### V. Vertretung
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 718[^art_718-1]
 
@@ -10327,7 +10359,7 @@ Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen, die eine zu
 
 ###### I. Wahl
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 727[^art_727-1]
 
@@ -10339,7 +10371,7 @@ Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen, die eine zu
 
 ###### 2. Befähigung
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 727*a*[^art_727a-1]
 
@@ -10537,7 +10569,7 @@ Die Aufforderung an die Gläubiger und ihre Befriedigung oder Sicherstellung kö
 
 #### Fünfter Abschnitt: Auflösung der Aktiengesellschaft
 
-##### A. Auflösung im allgemeinen
+##### A. Auflösung im Allgemeinen
 
 ###### I. Gründe
 
@@ -10689,7 +10721,7 @@ Die Geschäftsbücher der aufgelösten Gesellschaft sind während zehn Jahren an
 
 ##### A. Haftung
 
-###### I. Für den Emissionsprospekt
+###### I. Für den <br>Emissionsprospekt
 
 ###### Art. 752[^art_752-1]
 
@@ -10709,7 +10741,7 @@ Gründer, Mitglieder des Verwaltungsrates und alle Personen, die bei der Gründu
 
 [^art_753-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### III. Haftung für Verwaltung, <br>Geschäfts-führung und Liquidation
+###### III. Haftung für Verwaltung, <br>Geschäftsführung und Liquidation
 
 ###### Art. 754[^art_754-1]
 
@@ -10745,7 +10777,7 @@ Alle mit der Prüfung der Jahres- und Konzernrechnung, der Gründung, der Kapita
 
 <sup>1</sup> Im Konkurs der geschädigten Gesellschaft sind auch die Gesellschaftsgläubiger berechtigt, Ersatz des Schadens an die Gesellschaft zu verlangen. Zunächst steht es jedoch der Konkursverwaltung zu, die Ansprüche von Aktionären und Gesellschaftsgläubigern geltend zu machen.
 
-<sup>2</sup> Verzichtet die Konkursverwaltung auf die Geltendmachung dieser Ansprüche, so ist hierzu jeder Aktionär oder Gläubiger berechtigt. Das Ergebnis wird vorab zur Deckung der Forderungen der klagenden Gläubiger gemäss den Bestimmungen des Schuldbetreibungs- und Konkursgesetzes[^art_757-2] verwendet. Am Überschuss nehmen die klagenden Aktionäre im Ausmass ihrer Beteiligung an der Gesellschaft teil; der Rest fällt in die Konkursmasse.
+<sup>2</sup> Verzichtet die Konkursverwaltung auf die Geltendmachung dieser Ansprüche, so ist hierzu jeder Aktionär oder Gläubiger berechtigt. Das Ergebnis wird vorab zur Deckung der Forderungen der klagenden Gläubiger gemäss den Bestimmungen des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_757-2] verwendet. Am Überschuss nehmen die klagenden Aktionäre im Ausmass ihrer Beteiligung an der Gesellschaft teil; der Rest fällt in die Konkursmasse.
 
 <sup>3</sup> Vorbehalten bleibt die Abtretung von Ansprüchen der Gesellschaft gemäss Artikel 260 des Schuldbetreibungs- und Konkursgesetzes.
 
@@ -10938,7 +10970,7 @@ Die Statuten müssen Bestimmungen enthalten über:
 
 ###### II. Weitere <br>Bestimmungen
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 777
 
@@ -11085,7 +11117,7 @@ Jeder Gesellschafter ist berechtigt, eine seinem bisherigen Anteil entsprechende
 
 ##### A. Gesellschaftsanteile
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 789
 
@@ -11238,7 +11270,7 @@ Die Teilung eines Gesellschaftsanteiles und die Veräusserung eines Teiles eines
 
 ##### E. Anspruch auf Gewinnanteil
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 804
 
@@ -11321,7 +11353,7 @@ Die für die Aktiengesellschaft geltenden Bestimmungen über die Bilanz und die 
 
 <sup>2</sup> Soweit die Statuten nicht abweichende Bestimmungen treffen, ist die Gesellschafterversammlung auch zuständig zur Einforderung von Einzahlungen auf die Stammeinlagen sowie zur Bestellung von Prokuristen und von Handlungsbevollmächtigten zum Betriebe des ganzen Gewerbes.
 
-##### B. Geschäftsführung und Vertretung
+##### B. Geschäftsführung und <br>Vertretung
 
 ###### I. Durch die <br>Gesellschafter
 
@@ -11375,7 +11407,7 @@ Die für die Aktiengesellschaft geltenden Bestimmungen über die Bilanz und die 
 
 Die Prokura sowie eine Handlungsvollmacht zum Betriebe des ganzen Gewerbes können, soweit die Statuten nichts anderes bestimmen, nur durch Gesellschaftsbeschluss bestellt werden; dagegen ist jeder Geschäftsführer zum Widerruf der Prokura und einer solchen Handlungsvollmacht berechtigt.
 
-###### VII. Anzeigepflicht bei <br>Kapitalverlust und bei Überschuldung
+###### VII. Anzeigepflicht bei Kapitalverlust und bei Überschuldung
 
 ###### Art. 817
 
@@ -11469,7 +11501,7 @@ Für die Verantwortlichkeit der bei der Gesellschaftsgründung beteiligten und d
 
 ###### I. Erfordernisse
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 830
 
@@ -11630,7 +11662,7 @@ Zu ihrer Verbindlichkeit bedürfen der Aufnahme in die Statuten:
 
 <sup>2</sup> Den Statuten bleibt vorbehalten, eine kürzere Kündigungsfrist vorzuschreiben und den Austritt auch im Laufe des Geschäftsjahres zu gestatten.
 
-###### IV. Geltendmachung im <br>Konkurs und bei Pfändung
+###### IV. Geltendmachung im Konkurs und bei Pfändung
 
 ###### Art. 845
 
@@ -11668,7 +11700,7 @@ Ist die Zugehörigkeit zu einer Genossenschaft mit einer Beamtung oder Anstellun
 
 ##### E. Übertragung der Mitgliedschaft
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 849
 
@@ -11910,7 +11942,7 @@ Bestimmungen der Statuten, welche die Haftung auf bestimmte Zeit oder auf besond
 
 <sup>2</sup> Uneinbringliche Beträge sind auf die übrigen Genossenschafter im gleichen Verhältnis zu verteilen, Überschüsse nach endgültiger Feststellung der Verteilungsliste zurückzuerstatten. Der Rückgriff der Genossenschafter unter sich bleibt vorbehalten.
 
-<sup>3</sup> Die vorläufige Feststellung der Verpflichtungen der Genossenschafter und die Verteilungsliste können nach den Vorschriften des Schuldbetreibungs- und Konkursgesetzes[^art_873-1] durch Beschwerde angefochten werden.
+<sup>3</sup> Die vorläufige Feststellung der Verpflichtungen der Genossenschafter und die Verteilungsliste können nach den Vorschriften des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_873-1] durch Beschwerde angefochten werden.
 
 <sup>4</sup> Das Verfahren wird durch eine Verordnung des Bundesgerichts geregelt.
 
@@ -12050,7 +12082,7 @@ Jeder Genossenschafter hat in der Generalversammlung oder in der Urabstimmung ei
 
 ###### VII. Beschlussfassung
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 888
 
@@ -12070,7 +12102,7 @@ Jeder Genossenschafter hat in der Generalversammlung oder in der Urabstimmung ei
 
 <sup>3</sup> Der Austritt darf in diesem Falle nicht von der Leistung einer Auslösungssumme abhängig gemacht werden.
 
-###### VIII. Abberufung der Verwaltung und <br>Kontrollstelle
+###### VIII. Abberufung der Verwaltung und Kontrollstelle
 
 ###### Art. 890
 
@@ -12178,7 +12210,7 @@ Die zur Vertretung der Genossenschaft befugten Personen sind von der Verwaltung 
 
 ###### V. Pflichten
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 902
 
@@ -12416,13 +12448,13 @@ Der Eintritt in einen Genossenschaftsverband darf für die Mitglieder der eintre
 
 ## Vierte Abteilung:[^vierte_abteilung_handelsregister_geschäf-1] <br>Handelsregister, Geschäftsfirmen und kaufmännische Buchführung
 
-[^vierte_abteilung_handelsregister_geschäf-1]: Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Siehe die Schl- und UeB zu den Tit. XXIV-XXXIII am Schluss des OR.
+[^vierte_abteilung_handelsregister_geschäf-1]: Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Siehe die Schl- und UeB zu den Tit. XXIV–XXXIII am Schluss des OR.
 
 ### Dreissigster Titel: Das Handelsregister
 
 #### A. Zweck und Einrichtung
 
-##### I. Im allgemeinen
+##### I. Im Allgemeinen
 
 ###### Art. 927
 
@@ -12444,11 +12476,23 @@ Der Eintritt in einen Genossenschaftsverband darf für die Mitglieder der eintre
 
 ##### III. Verordnung des Bundesrates
 
+###### 1. Im Allgemeinen
+
 ###### Art. 929
 
 <sup>1</sup> Der Bundesrat erlässt die Vorschriften über die Einrichtung, die Führung und die Beaufsichtigung des Handelsregisters, über das Verfahren, die Gebühren und die Beschwerdeführung.
 
 <sup>2</sup> Die Gebühren sollen der wirtschaftlichen Bedeutung des Unternehmens angepasst sein.
+
+###### 2. Bei Führung <br>des Handelsregisters mittels <br>Informatik
+
+###### Art. 929*a*[^art_929a-1]
+
+<sup>1</sup> Der Bundesrat erlässt die Vorschriften über die Führung des Handelsregisters mittels Informatik und den elektronischen Datenaustausch zwischen den Handelsregisterbehörden. Insbesondere kann er den Kantonen die Führung des Handelsregisters mittels Informatik, die Entgegennahme elektronisch eingereichter Belege, die elektronische Erfassung von Belegen und die elektronische Datenübermittlung vorschreiben.
+
+<sup>2</sup> Der Bundesrat bestimmt, ob und unter welchen Voraussetzungen die elektronische Einreichung von Anmeldungen und Belegen beim Handelsregisteramt zulässig ist. Er kann Vorschriften zur elektronischen Aufbewahrung von Belegen erlassen und den Kantonen die Ausstellung beglaubigter Handelsregisterauszüge in elektronischer Form vorschreiben.
+
+[^art_929a-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
 
 ##### IV. Öffentlichkeit
 
@@ -12464,7 +12508,11 @@ Das Handelsregister mit Einschluss der Anmeldungen und der Belege ist öffentlic
 
 <sup>2</sup> Ebenso haben alle vom Gesetze vorgeschriebenen Veröffentlichungen im Schweizerischen Handelsamtsblatt zu erfolgen.
 
+<sup>2bis</sup> Der Bundesrat kann die im Schweizerischen Handelsamtsblatt veröffentlichten Daten dem Publikum auch auf andere Art zur Verfügung stellen.[^art_931-1]
+
 <sup>3</sup> Der Bundesrat erlässt die Vorschriften über die Einrichtung des Schweizerischen Handelsamtsblattes.
+
+[^art_931-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
 
 #### B. Eintragungen
 
@@ -12877,7 +12925,7 @@ Ein Wertpapier gilt als Namenpapier, wenn es auf einen bestimmten Namen lautet u
 
 <sup>2</sup> Leistet der Schuldner ohne diesen Ausweis, so wird er gegenüber einem Dritten, der seine Berechtigung nachweist, nicht befreit.
 
-###### II. Beim <br>hinkenden Inhaberpapier
+###### II. Beim <br>hinkenden <br>Inhaberpapier
 
 ###### Art. 976
 
@@ -12903,7 +12951,7 @@ Hat sich der Schuldner im Namenpapier das Recht vorbehalten, jedem Inhaber der U
 
 ##### B. Einreden <br>des Schuldners
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 979
 
@@ -12923,7 +12971,7 @@ Hat sich der Schuldner im Namenpapier das Recht vorbehalten, jedem Inhaber der U
 
 ##### C. Kraftloserklärung
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### 1. Begehren
 
@@ -13011,7 +13059,7 @@ Wer sich durch Verträge verpflichten kann, ist wechselfähig.
 
 ##### B. Gezogener Wechsel
 
-I. Ausstellung und Form des gezogenen Wechsels
+##### I. Ausstellung und Form des gezogenen Wechsels
 
 ###### 1. Erfordernisse
 
@@ -13100,7 +13148,7 @@ Wer auf einem Wechsel seine Unterschrift als Vertreter eines anderen setzt, ohne
 
 Wenn ein Wechsel, der bei der Begebung unvollständig war, den getroffenen Vereinbarungen zuwider ausgefüllt worden ist, so kann die Nichteinhaltung dieser Vereinbarungen dem Inhaber nicht entgegengesetzt werden, es sei denn, dass er den Wechsel in bösem Glauben erworben hat oder ihm beim Erwerb eine grobe Fahrlässigkeit zur Last fällt.
 
-II. Indossament
+##### II. Indossament
 
 ###### 1. Übertragbarkeit
 
@@ -13176,7 +13224,7 @@ Wer aus dem Wechsel in Anspruch genommen wird, kann dem Inhaber keine Einwendung
 
 <sup>3</sup> Die in dem Vollmachtsindossament enthaltene Vollmacht erlischt weder mit dem Tod noch mit dem Eintritt der Handlungsunfähigkeit des Vollmachtgebers.
 
-###### 7. Offenes Pfandindossament
+###### 7. Offenes <br>Pfandindossament
 
 ###### Art. 1009
 
@@ -13192,7 +13240,7 @@ Wer aus dem Wechsel in Anspruch genommen wird, kann dem Inhaber keine Einwendung
 
 <sup>2</sup> Bis zum Beweis des Gegenteils wird vermutet, dass ein nicht datiertes Indossament vor Ablauf der für die Erhebung des Protestes bestimmten Frist auf den Wechsel gesetzt worden ist.
 
-III. Annahme
+##### III. Annahme
 
 ###### 1. Recht zur Vorlegung
 
@@ -13238,7 +13286,7 @@ Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Hä
 
 <sup>2</sup> Lautet der Wechsel auf eine bestimmte Zeit nach Sicht oder ist er infolge eines besonderen Vermerks innerhalb einer bestimmten Frist zur Annahme vorzulegen, so muss die Annahmeerklärung den Tag bezeichnen, an dem sie erfolgt ist, sofern nicht der Inhaber die Angabe des Tages der Vorlegung verlangt. Ist kein Tag angegeben, so muss der Inhaber, um seine Rückgriffsrechte gegen die Indossanten und den Aussteller zu wahren, diese Unterlassung rechtzeitig durch einen Protest feststellen lassen.
 
-###### 6. Einschränkungen der Annahme
+###### 6. Einschränkungen der <br>Annahme
 
 ###### Art. 1016
 
@@ -13256,7 +13304,7 @@ Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Hä
 
 ###### 8. Wirkung <br>der Annahme
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1018
 
@@ -13272,7 +13320,7 @@ Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Hä
 
 <sup>2</sup> Hat der Bezogene jedoch dem Inhaber oder einer Person, deren Unterschrift sich auf dem Wechsel befindet, die Annahme schriftlich mitgeteilt, so haftet er diesen nach dem Inhalt seiner Annahmeerklärung.
 
-IV. Wechselbürgschaft
+##### IV. Wechselbürgschaft
 
 ###### 1. Wechselbürgen
 
@@ -13304,9 +13352,9 @@ IV. Wechselbürgschaft
 
 <sup>3</sup> Der Wechselbürge, der den Wechsel bezahlt, erwirbt die Rechte aus dem Wechsel gegen denjenigen, für den er sich verbürgt hat, und gegen alle, die diesem wechselmässig haften.
 
-V. Verfall
+##### V. Verfall
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 1023
 
@@ -13356,7 +13404,7 @@ V. Verfall
 
 <sup>4</sup> Die Vorschriften dieses Artikels finden keine Anwendung wenn sich aus einem Vermerk im Wechsel oder sonst aus dessen Inhalt ergibt, dass etwas anderes beabsichtigt war.
 
-VI. Zahlung
+##### VI. Zahlung
 
 ###### 1. Vorlegung <br>zur Zahlung
 
@@ -13406,7 +13454,7 @@ VI. Zahlung
 
 Wird der Wechsel nicht innerhalb der im Artikel 1028 bestimmten Frist zur Zahlung vorgelegt, so kann der Schuldner die Wechselsumme bei der zuständigen Behörde auf Gefahr und Kosten des Inhabers hinterlegen.
 
-VII. Rückgriff mangels Annahme und mangels Zahlung
+##### VII. Rückgriff mangels Annahme und mangels Zahlung
 
 ###### 1. Rückgriff <br>des Inhabers
 
@@ -13596,7 +13644,7 @@ Bei dem Rückgriff nach einer Teilannahme kann derjenige, der den nicht angenomm
 
 ###### 7. Präjudizierung
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1050
 
@@ -13640,7 +13688,7 @@ verliert der Inhaber seine Rechte gegen die Indossanten, den Aussteller und alle
 
 <sup>3</sup> Ein solcher Anspruch besteht dagegen nicht gegen die Indossanten, deren wechselmässige Verbindlichkeit erloschen ist.
 
-VIII. Übergang der Deckung
+##### VIII. Übergang der Deckung
 
 ###### Art. 1053
 
@@ -13650,7 +13698,7 @@ VIII. Übergang der Deckung
 
 <sup>3</sup> Der Bezogene darf, sobald der Konkurs veröffentlicht oder ihm die Abtretung angezeigt ist, nur an den gehörig ausgewiesenen Inhaber gegen Rückgabe des Wechsels Zahlung leisten.
 
-IX. Ehreneintritt
+##### IX. Ehreneintritt
 
 ###### 1. Allgemeine Vorschriften
 
@@ -13666,7 +13714,7 @@ IX. Ehreneintritt
 
 ###### 2. Ehrenannahme
 
-###### a. Voraussetzungen. <br>Stellung des <br>Inhabers
+###### a. Voraussetzungen. Stellung des Inhabers
 
 ###### Art. 1055
 
@@ -13734,11 +13782,11 @@ Weist der Inhaber die Ehrenzahlung zurück, so verliert er den Rückgriff gegen 
 
 <sup>3</sup> Sind mehrere Ehrenzahlungen angeboten, so gebührt derjenigen der Vorzug, durch welche die meisten Wechselverpflichteten frei werden. Wer entgegen dieser Vorschrift in Kenntnis der Sachlage zu Ehren zahlt, verliert den Rückgriff gegen diejenigen, die sonst frei geworden wären.
 
-X. Ausfertigung mehrerer Stücke eines Wechsels (Duplikate), <br>Wechselabschriften (Wechselkopien)
+##### X. Ausfertigung mehrerer Stücke eines Wechsels <br>(Duplikate), Wechselabschriften (Wechselkopien)
 
 ###### 1. Ausfertigungen
 
-###### a. Recht auf mehrere Ausfertigungen
+###### a. Recht auf mehrere <br>Ausfertigungen
 
 ###### Art. 1063
 
@@ -13789,13 +13837,13 @@ X. Ausfertigung mehrerer Stücke eines Wechsels (Duplikate), <br>Wechselabschrif
 
 <sup>3</sup> Enthält die Urschrift nach dem letzten, vor Anfertigung der Abschrift daraufgesetzten Indossament den Vermerk «von hier ab gelten Indossamente nur noch auf der Abschrift» oder einen gleichbedeutenden Vermerk, so ist ein später auf die Urschrift gesetztes Indossament nichtig.
 
-XI. Änderungen des Wechsels
+##### XI. Änderungen des Wechsels
 
 ###### Art. 1068
 
 Wird der Text eines Wechsels geändert, so haften diejenigen, die nach der Änderung ihre Unterschrift auf den Wechsel gesetzt haben, entsprechend dem geänderten Text. Wer früher unterschrieben hat, haftet nach dem ursprünglichen Text.
 
-XII. Verjährung
+##### XII. Verjährung
 
 ###### 1. Fristen
 
@@ -13823,7 +13871,7 @@ Die Verjährung wird durch Anhebung der Klage, durch Einreichung des Betreibungs
 
 <sup>2</sup> Mit der Unterbrechung der Verjährung beginnt eine neue Verjährungsfrist von gleicher Dauer zu laufen.
 
-XIII. Kraftloserklärung
+##### XIII. Kraftloserklärung
 
 ###### 1. Vorsorgliche Massnahmen
 
@@ -13903,7 +13951,7 @@ Erachtet der Richter die Darstellung des Gesuchstellers über den frühern Besit
 
 <sup>2</sup> Die Sicherheit haftet dem gutgläubigen Erwerber des Wechsels. Sie wird frei, wenn der Wechsel kraftlos erklärt wird oder die Ansprüche aus ihm sonst erlöschen.
 
-XIV. Allgemeine Vorschriften
+##### XIV. Allgemeine Vorschriften
 
 ###### 1. Fristbestimmungen
 
@@ -13949,7 +13997,7 @@ Weder gesetzliche noch richterliche Respekttage werden anerkannt.
 
 <sup>3</sup> Die Unterschrift des Blinden muss beglaubigt sein.
 
-XV. Geltungsbereich der Gesetze
+##### XV. Geltungsbereich der Gesetze
 
 ###### 1. Wechselfähigkeit
 
@@ -13961,7 +14009,7 @@ XV. Geltungsbereich der Gesetze
 
 ###### 2. Form und <br>Fristen der Wechselerklärungen
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1087
 
@@ -13985,7 +14033,7 @@ Die Fristen für die Ausübung der Rückgriffsrechte werden für alle Wechselver
 
 ###### 3. Wirkung <br>der Wechselerklärungen
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1090
 
@@ -14051,7 +14099,7 @@ Der eigene Wechsel enthält:
 
 <sup>4</sup> Ein eigener Wechsel ohne Angabe des Ausstellungsortes gilt als ausgestellt an dem Orte, der bei dem Namen des Ausstellers angegeben ist.
 
-###### 3. Verweisung auf den gezogenen Wechsel
+###### 3. Verweisung auf den <br>gezogenen Wechsel
 
 ###### Art. 1098
 
@@ -14232,17 +14280,17 @@ Ist der Check einem früheren Inhaber irgendwie abhanden gekommen, so ist der In
 
 Ist ein Check auf einen Ort gezogen, dessen Kalender von dem des Ausstellungsortes abweicht, so wird der Tag der Ausstellung in den nach dem Kalender des Zahlungsortes entsprechenden Tag umgerechnet.
 
-###### 4. Einlieferung in eine Abrechnungsstelle
+###### 4. Einlieferung in eine <br>Abrechnungsstelle
 
-###### Art. 1118[^art_1118-1]
+###### Art. 1118
 
-Die Einlieferung in eine von der Schweizerischen Nationalbank anerkannte Abrechnungsstelle steht der Vorlegung zur Zahlung gleich.
+Die Einlieferung in eine von der Schweizerischen Nationalbank anerkannte Abrechnungsstelle steht der Vorlegung zur Zahlung gleich.[^art_1118-1]
 
 [^art_1118-1]: Fassung gemäss Anhang Ziff. II 2 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft seit 1. Mai 2004 (SR 951.11).
 
 ###### 5. Widerruf
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1119
 
@@ -14310,7 +14358,7 @@ Der Bezogene, der einen durch Indossament übertragbaren Check einlöst, ist ver
 
 ###### 2. Verrechnungscheck
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1125
 
@@ -14328,7 +14376,7 @@ Der Bezogene, der einen durch Indossament übertragbaren Check einlöst, ist ver
 
 <sup>1</sup> Der Inhaber eines Verrechnungschecks ist jedoch befugt, vom Bezogenen Barzahlung zu verlangen und bei Nichtzahlung Rückgriff zu nehmen, wenn über das Vermögen des Bezogenen der Konkurs eröffnet worden ist oder wenn er seine Zahlungen eingestellt hat oder wenn eine Zwangsvollstreckung in sein Vermögen fruchtlos verlaufen ist.
 
-<sup>2</sup> Dasselbe gilt, wenn der Inhaber infolge von Massnahmen, die auf Grund des Bankengesetzes[^art_1126-1] getroffen worden sind, über die Gutschrift beim Bezogenen nicht verfügen kann.
+<sup>2</sup> Dasselbe gilt, wenn der Inhaber infolge von Massnahmen, die auf Grund des Bankengesetzes vom 8. November 1934[^art_1126-1] getroffen worden sind, über die Gutschrift beim Bezogenen nicht verfügen kann.
 
 [^art_1126-1]: SR 952.0
 
@@ -14409,7 +14457,7 @@ Checks, die nicht auf den Inhaber gestellt sind und in einem anderen Lande als d
 
 ###### Art. 1135
 
-In diesem Abschnitt sind unter der Bezeichnung «Bankier» Firmen zu verstehen, die dem Bankengesetz[^art_1135-1] unterstehen.
+In diesem Abschnitt sind unter der Bezeichnung «Bankier» Firmen zu verstehen, die dem Bankengesetz vom 8. November 1934[^art_1135-1] unterstehen.
 
 [^art_1135-1]: SR 952.0
 
@@ -14471,7 +14519,7 @@ Das Recht des Landes, in dessen Gebiet der Check zahlbar ist, bestimmt:
 - 2. die Vorlegungsfrist;
 - 3. ob ein Check angenommen, zertifiziert, bestätigt oder mit einem Visum versehen werden kann, und welches die Wirkungen dieser Vermerke sind;
 - 4. ob der Inhaber eine Teilzahlung verlangen kann und ob er eine solche annehmen muss;
-- 5. ob ein Check gekreuzt oder mit dem Vermerk «nur zur Verechnung» oder mit einem gleichbedeutenden Vermerk versehen werden kann, und welches die Wirkungen der Kreuzung oder des Verrechnungsvermerks oder eines gleichbedeutenden Vermerks sind;
+- 5. ob ein Check gekreuzt oder mit dem Vermerk «nur zur Verrechnung» oder mit einem gleichbedeutenden Vermerk versehen werden kann, und welches die Wirkungen der Kreuzung oder des Verrechnungsvermerks oder eines gleichbedeutenden Vermerks sind;
 - 6. ob der Inhaber besondere Rechte auf die Deckung hat und welches der Inhalt dieser Rechte ist;
 - 7. ob der Aussteller den Check widerrufen oder gegen die Einlösung des Checks Widerspruch erheben kann;
 - 8. die Massnahmen, die im Falle des Verlustes oder des Diebstahls des Checks zu ergreifen sind;
@@ -14523,7 +14571,7 @@ Vorbehalten bleiben die besondern Bestimmungen über den Postcheck.
 
 #### Sechster Abschnitt: <br>Wechselähnliche und andere Ordrepapiere
 
-##### A. Im allgemeinen
+##### A. Im Allgemeinen
 
 ###### I. Voraussetzungen
 
@@ -14543,7 +14591,7 @@ Ein Wertpapier gilt als Ordrepapier, wenn es an Ordre lautet oder vom Gesetze al
 
 ###### I. Anweisungen an Ordre
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 1147
 
@@ -14571,7 +14619,7 @@ Anweisungen, die im Texte der Urkunde nicht als Wechsel bezeichnet sind, aber au
 
 ###### Art. 1150
 
-Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes[^art_1150-1] betreffend die Wechselbetreibung finden auf die Anweisung an Ordre keine Anwendung.
+Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_1150-1] betreffend die Wechselbetreibung finden auf die Anweisung an Ordre keine Anwendung.
 
 [^art_1150-1]: SR 281.1
 
@@ -14583,7 +14631,7 @@ Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes[^art_1150-1] betreff
 
 <sup>2</sup> Für das Zahlungsversprechen an Ordre gelten jedoch die Bestimmungen über die Ehrenzahlung nicht.
 
-<sup>3</sup> Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes[^art_1151-1] betreffend die Wechselbetreibung finden auf das Zahlungsversprechen an Ordre keine Anwendung.
+<sup>3</sup> Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_1151-1] betreffend die Wechselbetreibung finden auf das Zahlungsversprechen an Ordre keine Anwendung.
 
 [^art_1151-1]: SR 281.1
 
@@ -14670,7 +14718,7 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 ###### II. Befugnisse
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 1159
 
@@ -14720,7 +14768,7 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 ##### C. Gläubigerversammlung
 
-###### I. In allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 1164
 
@@ -14734,7 +14782,7 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 ###### II. Einberufung
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 1165
 
@@ -14754,7 +14802,7 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 <sup>1</sup> Vom Zeitpunkte der ordnungsmässigen Veröffentlichung der Einladung zur Gläubigerversammlung an bis zur rechtskräftigen Beendigung des Verfahrens vor der Nachlassbehörde bleiben die fälligen Ansprüche der Anleihensgläubiger gestundet.
 
-<sup>2</sup> Diese Stundung gilt nicht als Zahlungseinstellung im Sinne des Schuldbetreibungs- und Konkursgesetzes[^art_1166-1]; eine Konkurseröffnung ohne vorgängige Betreibung kann nicht verlangt werden.
+<sup>2</sup> Diese Stundung gilt nicht als Zahlungseinstellung im Sinne des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_1166-1]; eine Konkurseröffnung ohne vorgängige Betreibung kann nicht verlangt werden.
 
 <sup>3</sup> Während der Dauer der Stundung ist der Lauf der Verjährungs- und Verwirkungsfristen, welche durch Betreibung unterbrochen werden können, für die fälligen Ansprüche der Anleihensgläubiger gehemmt.
 
@@ -14830,11 +14878,11 @@ Der Bundesrat erlässt die Vorschriften über die Einberufung der Gläubigervers
 
 ###### 2. Beschränkungen
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1173
 
-<sup>1</sup> Kein Anleihensgläubiger kann durch Gemeinschaftsbeschluss verpflichtet werden, andere als die in Artikel I 170 vorgesehenen Eingriffe in die Gläubigerrechte zu dulden oder Leistungen zu machen, die weder in den Anleihensbedingungen vorgesehen noch mit ihm bei der Begebung der Obligation vereinbart worden sind.
+<sup>1</sup> Kein Anleihensgläubiger kann durch Gemeinschaftsbeschluss verpflichtet werden, andere als die in Artikel 1170 vorgesehenen Eingriffe in die Gläubigerrechte zu dulden oder Leistungen zu machen, die weder in den Anleihensbedingungen vorgesehen noch mit ihm bei der Begebung der Obligation vereinbart worden sind.
 
 <sup>2</sup> Zu einer Vermehrung der Gläubigerrechte ist die Gläubigergemeinschaft ohne Zustimmung des Schuldners nicht befugt.
 
@@ -14856,7 +14904,7 @@ Ein Antrag auf Ergreifung der in Artikel 1170 genannten Massnahmen darf vom Schu
 
 ###### 3. Genehmigung
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1176
 
@@ -14935,7 +14983,7 @@ Beschlüsse im Sinne der Artikel 1180 und 1181, die das Gesetz oder vertragliche
 
 ###### Art. 1184
 
-<sup>1</sup> Im Nachlassverfahren wird unter Vorbehalt der Vorschriften über die pfandversicherten Anleihen ein besonderer Beschluss der Anleihensgläubiger über die Stellungnahme zum Nachlassvertrag nicht gefasst, und es gelten für ihre Zustimmung ausschliesslich die Vorschriften des Schuldbetreibungs- und Konkursgesetzes[^art_1184-1].
+<sup>1</sup> Im Nachlassverfahren wird unter Vorbehalt der Vorschriften über die pfandversicherten Anleihen ein besonderer Beschluss der Anleihensgläubiger über die Stellungnahme zum Nachlassvertrag nicht gefasst, und es gelten für ihre Zustimmung ausschliesslich die Vorschriften des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_1184-1].
 
 <sup>2</sup> Auf die pfandversicherten Anleihensgläubiger kommen, soweit eine über die Wirkungen des Nachlassverfahrens hinausgehende Einschränkung ihrer Gläubigerrechte stattfinden soll, die Bestimmungen über die Gläubigergemeinschaft zur Anwendung.
 
@@ -14991,14 +15039,14 @@ Der Bundesrat ist beauftragt, auf Grundlage der Bestimmungen des Bundesgesetzes 
 
 #### Art. 1
 
-Artikel 219 des Schuldbetreibungs- und Konkursgesetzes[^art_1-1] erhält folgenden Zusatz:
+Artikel 219 des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_1-1] erhält folgenden Zusatz:
 
-Dritte Klasse:
+Dritte Klasse:[^art_1-2]
 
-*d.* ...[^art_1-2]
+*d.* ...
 
 [^art_1-1]: SR 281.1
-[^art_1-2]: Text siehe im genannten BG.
+[^art_1-2]: Dieser Abschn. hat heute eine neue Fassung.
 
 ### B. Unlauterer Wettbewerb
 
@@ -15042,11 +15090,11 @@ Art. 1 Abs. 4
 
 …
 
-Tit. zum 7. Abschnitt (des 2. Kapitels)
+Tit. zum 7. Abschnitt (des 2. Kapitels)[^art_2-3]
 
 …
 
-Art. 22a
+Art. 22a[^art_2-4]
 
 …
 
@@ -15055,12 +15103,14 @@ Art. 22a
 …
 
 [^art_2-2]: SR 221.213.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+[^art_2-3]: Dieser Tit. hat heute eine neue Fassung.
+[^art_2-4]: Dieser Art. hat heute eine neue Fassung.
 
 ### Art. 3
 
-Das Schuldbetreibungs- und Konkursgesetz[^art_3-1] wird wie folgt geändert:
+Das Schuldbetreibungs- und Konkursgesetz vom 11. April 1889[^art_3-1] wird wie folgt geändert:
 
-Art. 23 Abs. 1 Ziff. 2
+Art. 23 Abs. 1 Ziff. 2[^art_3-2]
 
 Aufgehoben
 
@@ -15077,16 +15127,17 @@ Art. 283 Abs. 1
 …
 
 [^art_3-1]: SR 281.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+[^art_3-2]: Dieser Art. hat heute eine neue Fassung.
 
 ### Art. 4
 
-Das Strafgesetzbuch[^art_4-1] wird wie folgt geändert:
+Das Strafgesetzbuch vom 21. Dezember 1937[^art_4-1] wird wie folgt geändert:
 
 Art. 325bis
 
 …
 
-Art. 326 Randtitel
+Art. 326 Randtitel[^art_4-2]
 
 …
 
@@ -15095,6 +15146,7 @@ Art. 326bis
 …
 
 [^art_4-1]: SR 311.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+[^art_4-2]: Dieser Art. hat heute eine neue Fassung.
 
 ### Art. 5
 
@@ -15166,15 +15218,15 @@ Das Obligationenrecht vom 30. März 1911[^art_1-4] wird wie folgt geändert:
 
 …
 
-[^art_1-4]: SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+[^art_1-4]: SR 220. Die hiernach aufgeführten Änd. sind eingefügt in diesem BG.
 
 ### Änderung <br>des ZGB
 
 #### Art. 2
 
-Das Zivilgesetzbuch (ZGB)[^art_2-3] wird wie folgt geändert:
+Das Zivilgesetzbuch (ZGB)[^art_2-5] wird wie folgt geändert:
 
-1\. Art. 89bis, Randtit. und Abs. 1, 3, 4[^art_2-4]
+1\. Art. 89bis, Randtit. und Abs. 1, 3, 4[^art_2-6]
 
 …
 
@@ -15182,38 +15234,38 @@ Das Zivilgesetzbuch (ZGB)[^art_2-3] wird wie folgt geändert:
 
 …
 
-[^art_2-3]: SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-[^art_2-4]: Abs. 4 hat heute eine neue Fassung.
+[^art_2-5]: SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+[^art_2-6]: Dieser Abs. ist heute aufgehoben.
 
 ### Änderung des Versicherungsvertragsgesetzes
 
 #### Art. 3
 
-Das Versicherungsvertragsgesetz[^art_3-2] wird wie folgt geändert:
+Das Versicherungsvertragsgesetz vom 2. April 1908[^art_3-3] wird wie folgt geändert:
 
 Art. 87
 
 …
 
-[^art_3-2]: SR 221.229.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+[^art_3-3]: SR 221.229.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
 ### Änderung des Landwirtschaftsgesetzes
 
 #### Art. 4
 
-Das Landwirtschaftsgesetz[^art_4-2] wird wie folgt geändert:
+Das Landwirtschaftsgesetz vom 3. Oktober 1951[^art_4-3] wird wie folgt geändert:
 
 Art. 100 Abs. 1
 
 …
 
-[^art_4-2]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1571 2080 Anhang Ziff. 11 3033 Art. 92 Ziff. 4, 1994 28, 1995 1469 Art. 59 Ziff. 3 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2, 2783, 1997 1187 1190, 1998 1822 3033 Anhang Bst. c]
+[^art_4-3]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1571 2080 Anhang Ziff. 11 3033 Art. 92 Ziff. 4, 1994 28, 1995 1469 Art. 59 Ziff. 3 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2, 2783, 1997 1187 1190, 1998 1822. AS 1998 3033 Anhang Bst. c]
 
 ### Änderung des Arbeitsgesetzes
 
 #### Art. 5
 
-Das Arbeitsgesetz[^art_5-1] wird wie folgt geändert:
+Das Arbeitsgesetz vom 13. März 1964[^art_5-1] wird wie folgt geändert:
 
 Art. 38
 
@@ -15241,19 +15293,19 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 - 4. Artikel 4, 8 Absätze 1, 2 und 5, 9 und 19 des Bundesgesetzes vom 12. Dezember 1940[^art_6-3] über die Heimarbeit,
 - 5. das Bundesgesetz vom 13. Juni 1941[^art_6-4] über das Anstellungsverhältnis der Handelsreisenden,
 - 6. das Bundesgesetz vom 1. April 1949[^art_6-5] über die Beschränkung der Kündigung von Anstellungsverhältnissen bei Militärdienst,
-- 7. Artikel 96 und 97 des Landwirtschaftsgesetzes[^art_6-6]
+- 7. Artikel 96 und 97 des Landwirtschaftsgesetzes vom 3. Oktober 1951[^art_6-6]
 - 8. Artikel 32 des Bundesgesetzes vom 25. September 1952[^art_6-7] über die Erwerbsausfallentschädigung an Wehrpflichtige (Erwerbsersatzordnung),
 - 9. Artikel 19 des Bundesgesetzes vom 28. September 1956[^art_6-8] über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen,
 - 10. Artikel 49 des Zivilschutzgesetzes[^art_6-9]
 - 11. Artikel 20 Absatz 2 und 59 des Bundesgesetzes vom 20. September 1963[^art_6-10] über die Berufsbildung,
-- 12. Artikel 64 und 72 Absatz 2 Buchstabe *a* des Arbeitsgesetzes[^art_6-11].
+- 12. Artikel 64 und 72 Absatz 2 Buchstabe *a* des Arbeitsgesetzes vom 13. März 1964[^art_6-11].
 
-[^art_6-1]: [BS 8 281; AS 1959 858, 1964 965 Ziff. I-III, 1968 64, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184 Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511, 1995 1328 Anhang Ziff. 1]
+[^art_6-1]: [BS 8 281; AS 1959 858, 1964 965 Ziff. I-III, 1968 64, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184 Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511. AS 1995 1328 Anhang Ziff. 1]
 [^art_6-2]: SR 821.41
 [^art_6-3]: [BS 8 229; AS 1951 1231 Art. 14 Abs. 2, 1966 57 Art. 68. AS 1983 108 Art. 21 Ziff. 3]
 [^art_6-4]: [BS 2 776; AS 1966 57 Art. 69]
 [^art_6-5]: [AS 1949 II 1293]
-[^art_6-6]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1410 Art. 92 Ziff. 4 1571 2080 Anhang Ziff. 11, 1994 28, 1995 1469 Art. 59 Ziff. 3 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2 2783, 1997 1187 1190, 1998 1822 3033 Anhang Bst. c]
+[^art_6-6]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1410 Art. 92 Ziff. 4 1571 2080 Anhang Ziff. 11, 1994 28, 1995 1469 Art. 59 Ziff. 3 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2 2783, 1997 1187 1190, 1998 1822. AS 1998 3033 Anhang Bst. c]
 [^art_6-7]: SR 834.1. Heute: BG über die Erwerbsersatzordnung für Dienstleistende in Armee und Zivilschutz (EOG).
 [^art_6-8]: SR 221.215.311
 [^art_6-9]: [AS 1962 1089, 1964 487 Art. 22 Abs. 2 Bst. b, 1968 1025 Art. 35, 1969 310 Ziff. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 Anhang Ziff. 7, 1992 288 Anhang Ziff. 22, 1993 2043 Anhang Ziff. 3, 1994 2626 Art. 71]
@@ -15295,14 +15347,14 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 #### Art. 2
 
-Der Artikel 219 des Schuldbetreibungs- und Konkursgesetzes[^art_2-5] erhält folgenden Zusatz:
+Der Artikel 219 des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_2-7] erhält folgenden Zusatz:
 
-Dritte Klasse:
+Dritte Klasse:[^art_2-8]
 
-*c.* ...[^art_2-6]
+*c.* ...
 
-[^art_2-5]: SR 281.1
-[^art_2-6]: Text siehe im genannten BG.
+[^art_2-7]: SR 281.1
+[^art_2-8]: Dieser Abschn. hat heute eine neue Fassung.
 
 ### C. Inkrafttreten
 
@@ -15345,7 +15397,7 @@ Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-5] finden auch A
 
 ### B. Anpassung <br>alter Gesellschaften an das neue Recht
 
-#### I. Im allgemeinen
+#### I. Im Allgemeinen
 
 ##### Art. 2
 
@@ -15361,17 +15413,17 @@ Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-5] finden auch A
 
 ##### Art. 3
 
-Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften vor dem Inkrafttreten dieses Gesetzes Vermögensteile zur Gründung und Unterstützung von Wohlfahrtseinrichtungen für Angestellte und Arbeiter sowie für Genossenschafter erkennbar gewidmet, so haben sie diese Fonds binnen fünf Jahren den Bestimmungen der Artikel 673[^art_3-3] und 862 anzupassen.
+Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften vor dem Inkrafttreten dieses Gesetzes Vermögensteile zur Gründung und Unterstützung von Wohlfahrtseinrichtungen für Angestellte und Arbeiter sowie für Genossenschafter erkennbar gewidmet, so haben sie diese Fonds binnen fünf Jahren den Bestimmungen der Artikel 673[^art_3-4] und 862 anzupassen.
 
-[^art_3-3]: Dieser Art. hat heute eine neue Fassung.
+[^art_3-4]: Dieser Art. hat heute eine neue Fassung.
 
-##### Art. 4[^art_4-3]
+##### Art. 4[^art_4-4]
 
-[^art_4-3]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
+[^art_4-4]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 ### C. Bilanzvorschriften
 
-#### I. Vorbehalt <br>ausserordentlicher Verhältnisse
+#### I. Vorbehalt ausserordentlicher Verhältnisse
 
 ##### Art. 5
 
@@ -15385,7 +15437,7 @@ Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften v
 
 [^art_6-12]: Gegenstandslos
 
-### D. Haftungsverhältnisse der Genossenschafter
+### D. Haftungsverhältnisse der <br>Genossenschafter
 
 #### Art. 7
 
@@ -15442,16 +15494,16 @@ Vor dem Inkrafttreten dieses Gesetzes ausgestellte Wechsel und Checks unterstehe
 
 #### Art. 13
 
-Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar 1918[^art_13-1] betreffend die Gläubigergemeinschaft bei Anleihensobligationen und der ergänzenden Bundesratsbeschlüsse[^art_13-2] angewendet worden sind, gelten diese Vorschriften auch fernerhin.
+Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar 1918[^art_13-2] betreffend die Gläubigergemeinschaft bei Anleihensobligationen und der ergänzenden Bundesratsbeschlüsse[^art_13-3] angewendet worden sind, gelten diese Vorschriften auch fernerhin.
 
-[^art_13-1]: [AS 34 231, 35 297, 36 623 893]
-[^art_13-2]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
+[^art_13-2]: [AS 34 231, 35 297, 36 623 893]
+[^art_13-3]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
 
 ### H. ...
 
-#### Art. 14[^art_14-1]
+#### Art. 14[^art_14-3]
 
-[^art_14-1]: Aufgehoben durch Ziff. I Bst. *c* des Anhangs zum IPRG vom 18. Dez. 1987 (SR 291).
+[^art_14-3]: Aufgehoben durch Ziff. I Bst. *c* des Anhangs zum IPRG vom 18. Dez. 1987 (SR 291).
 
 ### J. Abänderung des Schuldbetreibungs- und Konkursgesetzes
 
@@ -15462,7 +15514,7 @@ Das Schuldbetreibungs- und Konkursgesetz[^art_15-1] wird abgeändert wie folgt:
 …[^art_15-2]
 
 [^art_15-1]: SR 281.1
-[^art_15-2]: Es handelt sich um die Änderungen der Art. 39 Abs. 1 und 2, 47 Abs. 3, 68*a*, 178 Abs. 2 Ziff. 2, 182 Ziff. 4, 183 und 219 Abs. 4 Zweite Klasse Bst. *e*, eingefügt im genannten BG.
+[^art_15-2]: Es handelt sich um die Änderungen der Art. 39 Abs. 1 und 2, 47 Abs. 3, 68*a*, 178 Abs. 2 Ziff. 2, 182 Ziff. 4, 183 und 219 Abs. 4 Zweite Klasse Bst. e. Sie wurden eingefügt im genannten BG. Art. 39 Abs. 1, 47, 68*a,* 182 Ziff. 4 und 219 Abs. 4 Zweite Klasse sind inzwischen aufgehoben oder haben eine neue Fassung*.*
 
 ### K. Verhältnis zum Bankengesetz
 
@@ -15470,7 +15522,7 @@ Das Schuldbetreibungs- und Konkursgesetz[^art_15-1] wird abgeändert wie folgt:
 
 ##### Art. 16
 
-Die Vorschriften des Bankengesetzes[^art_16-1] bleiben vorbehalten.
+Die Vorschriften des Bankengesetzes vom 8. November 1934[^art_16-1] bleiben vorbehalten.
 
 [^art_16-1]: SR 952.0
 
@@ -15478,12 +15530,12 @@ Die Vorschriften des Bankengesetzes[^art_16-1] bleiben vorbehalten.
 
 ##### Art. 17
 
-Das Bankengesetz[^art_17-1] wird abgeändert wie folgt:
+Das Bankengesetz vom 8. November 1934[^art_17-1] wird abgeändert wie folgt:
 
 …[^art_17-2]
 
 [^art_17-1]: SR 952.0
-[^art_17-2]: Es handelt sich um die Art. 11 Abs. 2, 13 Abs. 2, 14 Abs. 4 und 39, eingefügt im genannten BG.
+[^art_17-2]: Es handelt sich um die Art. 11 Abs. 2, 13 Abs. 2, 14 Abs. 4 und 39. Sie wurden eingefügt im genannten BG. Art. 14 ist inzwischen aufgehoben und Art. 39 hat eine neue Fassung*.*
 
 ### L. Aufhebung von Bundeszivilrecht
 
@@ -15519,7 +15571,7 @@ Der Schlusstitel des Zivilgesetzbuches[^art_1-6] gilt für dieses Gesetz.
 
 ### B. Anpassung an das neue Recht
 
-#### I. Im allgemeinen
+#### I. Im Allgemeinen
 
 ##### Art. 2
 
@@ -15587,35 +15639,35 @@ Art. 7 Abs. 1 Bst. a und abis
 
 …
 
-Art. 9 Abs. 1 Bst. c und d
+Art. 9 Abs. 1 Bst. c[^art_7-6] und d
 
 …
 
-Art. 11 Bst. b[^art_7-6]
+Art. 11 Bst. b[^art_7-7]
 
 …
 
-Art. 13 Abs. 2 Bst. a zweiter Strich[^art_7-7]
+Art. 13 Abs. 2 Bst. a zweiter Strich[^art_7-8]
 
 …
 
-Art. 14 Abs. 1 Bst. a[^art_7-8] und b
+Art. 14 Abs. 1 Bst. a und b[^art_7-9]
 
 …
 
-2\. Bundesgesetz vom 13. Oktober 1965[^art_7-9] <br>über die Verrechnungssteuer
+2\. Bundesgesetz vom 13. Oktober 1965[^art_7-10] <br>über die Verrechnungssteuer
 
 Art. 4 Abs. 1 Bst. b
 
 …
 
-3\. Versicherungsaufsichtsgesetz[^art_7-10]
+3\. Versicherungsaufsichtsgesetz[^art_7-11]
 
-Art. 21 Abs. 2–4
+Art. 21 Abs. 2–4[^art_7-12]
 
 …
 
-Art. 42 Abs. 1 Bst. a[^art_7-11]
+Art. 42 Abs. 1 Bst. a[^art_7-13]
 
 …
 
@@ -15623,10 +15675,12 @@ Art. 42 Abs. 1 Bst. a[^art_7-11]
 [^art_7-5]: Diese Bst. haben heute eine neue Fassung.
 [^art_7-6]: Dieser Bst. ist heute aufgehoben.
 [^art_7-7]: Dieser Bst. ist heute aufgehoben.
-[^art_7-8]: Dieser Bst. ist heute aufgehoben.
-[^art_7-9]: SR 642.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-[^art_7-10]: SR 961.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-[^art_7-11]: Dieser Bst. hat heute eine neue Fassung.
+[^art_7-8]: Dieser Abs. hat heute eine neue Fassung.
+[^art_7-9]: Diese Bst. sind heute aufgehoben.
+[^art_7-10]: SR 642.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+[^art_7-11]: SR 961.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+[^art_7-12]: Abs. 4 hat heute eine neue Fassung.
+[^art_7-13]: Dieser Bst. hat heute eine neue Fassung.
 
 ### D. Referendum
 
