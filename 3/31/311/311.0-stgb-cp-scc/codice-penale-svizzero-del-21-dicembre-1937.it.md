@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040101/it"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040301/it"
+version_date: "2004-03-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 22  dicembre 2003)
+del 21 dicembre 1937 (Stato 17  febbraio 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -244,10 +244,9 @@ Si tiene conto delle speciali relazioni, qualità o circostanze personali che ag
 <sup>2</sup> Il capoverso 1 non si applica se il giudice accerta che:
 
 - a. la testimonianza è necessaria per preservare da un pericolo imminente la vita o l’integrità fisica di una persona, oppure
-- b.[^art_27-2] senza testimonianza non è possibile far luce su un omicidio ai sensi degli articoli 111–113 o su un altro crimine punito con una pena minima di tre anni di reclusione, oppure su un reato ai sensi degli articoli 187, 189-191, 197 numero 3, 260<sup>ter</sup>, 260<sup>quinquies</sup>, 305<sup>bis</sup>, 305<sup>ter</sup> e 322<sup>ter</sup>–322<sup>septies</sup> del presente Codice, come pure ai sensi dell’articolo 19 numero 2 della legge del 3 ottobre 1951[^art_27-3] sugli stupefacenti, o non è possibile catturare il colpevole di un simile reato.
+- b.[^art_27-2] senza testimonianza non è possibile far luce su un omicidio ai sensi degli articoli 111–113 o su un altro crimine punito con una pena minima di tre anni di reclusione, oppure su un reato ai sensi degli articoli 187, 189–191, 197 numero 3, 260<sup>ter</sup>, 260<sup>quinquies</sup>, 305<sup>bis</sup>, 305<sup>ter</sup> e 322<sup>ter</sup>–322<sup>septies</sup> del presente Codice, come pure ai sensi dell’articolo 19 numero 2 della legge del 3 ottobre 195113 sugli stupefacenti, o non è possibile catturare il colpevole di un simile reato.
 
 [^art_27-2]: Nuovo testo giusta il n. I 1 della LF del 21 mar. 2003 (Finanziamento del terrorismo), in vigore dal 1° ott. 2003 (RU 2003 3043 3047; FF 2002 4815). 
-[^art_27-3]: RS 812.121 
 
 ### 7. Querela della parte lesa. Diritto di querela
 
@@ -1274,7 +1273,7 @@ Per la terminologia di questo Codice valgono le disposizioni seguenti:
 - 3. I membri della comunione domestica sono le persone conviventi nella medesima economia domestica.
 - 4. Per funzionari s’intendono i funzionari ed impiegati di una amministrazione pubblica e della giustizia. Sono considerati funzionari anche le persone che occupano provvisoriamente un ufficio od un impiego o che esercitano temporaneamente pubbliche funzioni.
 
-4<sup>bis</sup>.[^art_110-2] Una disposizione che si basa sul concetto di cosa è applicabile anche agli animali.
+4<sup>bis</sup>.[^art_110-2]Una disposizione che si basa sul concetto di cosa è applicabile anche agli animali.
 
 - 5. Documenti sono tutti gli scritti destinati e atti a provare un fatto di portata giuridica ovvero tutti i segni destinati a provare un tale fatto. Le registrazioni su supporti di dati e di immagini sono equiparate a scritti, se servono allo stesso scopo.[^art_110-3] Documenti pubblici sono quelli emanati da un’autorità, da un funzionario nell’esercizio delle sue funzioni o da un pubblico ufficiale che agisca in tale qualità. Non sono considerati documenti pubblici gli atti scritti emanati in affari di diritto civile dall’amministrazione delle imprese di carattere economico e dei monopoli dello Stato o di altre corporazioni e istituti di diritto pubblico.
 - 6. Il giorno è contato in ragione di ventiquattr’ore consecutive. Il mese e l’anno sono computati secondo il calendario comune.
@@ -1494,14 +1493,14 @@ Chiunque prende parte ad un’aggressione, a danno di una o più persone, che ha
 
 <sup>1</sup> Chiunque fabbrica, importa, tiene in deposito, mette in circolazione, propaganda, espone, offre, mostra, lascia o rende accessibili registrazioni sonore o visive, immagini o altri oggetti o rappresentazioni che, senza avere alcun valore culturale o scientifico degno di protezione, mostrano con insistenza atti di cruda violenza verso esseri umani o animali e pertanto offendono gravemente la dignità umana, è punito con la detenzione o con la multa.
 
-<sup>1bis</sup> Chiunque acquista, si procura per via elettronica in altro modo o possiede oggetti o rappresentazioni secondo il capoverso 1 che mostrano atti di violenza verso esseri umani o animali, è punito con la detenzione sino a un anno o con la multa.[^art_135-2]
+<sup>1bis</sup> Chiunque acquista, si procura per via elettronica o in altro modo o possiede oggetti o rappresentazioni secondo il capoverso 1 che mostrano atti di violenza verso esseri umani o animali, è punito con la detenzione sino a un anno o con la multa.[^art_135-2]
 
 <sup>2</sup> Gli oggetti sono confiscati.
 
 <sup>3</sup> Se il colpevole ha agito per fine di lucro, la pena è della detenzione e della multa.
 
 [^art_135-1]: Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901). 
-[^art_135-2]: Introdotto dal n. I della LF del 5 ott. 2001(Reati contro l’integrità sessuale; divieto del possesso di pornografia dura), in vigore dal 1° apr. 2002 (RU 2002 408 409; FF 2000 2609). 
+[^art_135-2]: Introdotto dal n. I della LF del 5 ott. 2001(Reati contro l’integrità sessuale; divieto del possesso di pornografia dura), in vigore dal 1° apr. 2002 (RU 2002 408 409; FF 2000 2609). Rettificato dalla Commissione di redazione dell'AF (art. 58 cpv. 1 LParl - RS 171.10). 
 
 #### Somministrazione a fanciulli di sostanze pericolose per la salute
 
@@ -2012,11 +2011,21 @@ Chiunque, con un apparecchio da presa, osserva o fissa su un supporto d’immagi
 
 [^art_179-1]: Introdotto dal n. I della LF del 20 dic. 1968, in vigore dal 1° mag. 1969 (RU 1969 327 330; FF 1968 I 427). 
 
-#### Atti non punibili
+#### Registrazioni non punibili
 
 ##### Art. 179<sup>quinquies 142</sup>
 
-Non è punibile secondo gli articoli 179<sup>bis</sup> capoverso 1 e 179<sup>ter</sup> capoverso 1 chiunque registra chiamate d’emergenza nell’ambito di servizi d’assistenza, di salvataggio e di sicurezza.
+<sup>1</sup> Non è punibile né secondo l’articolo 179<sup>bis</sup> capoverso 1 né secondo l’articolo 179<sup>ter</sup> capoverso 1 chiunque, come interlocutore o abbonato al collegamento utilizzato:
+
+- a. registra conversazioni telefoniche con servizi d’assistenza, di salvataggio o di sicurezza;
+- b. registra, in ambito di relazioni commerciali, conversazioni
+
+| telefoniche | vertenti | su | ordinazioni, | su | mandati, | su |
+|---|---|---|---|---|---|---|
+
+prenotazioni o su analoghe operazioni preliminari.
+
+<sup>2</sup> All’utilizzazione ulteriore delle registrazioni conformemente al capoverso 1 sono applicabili per analogia gli articoli 179<sup>bis</sup> capoversi 2 e 3 e 179<sup>ter</sup> capoverso 2.
 
 #### Messa in circolazione e propaganda di apparecchi di ascolto, di registrazione del suono e delle immagini
 
@@ -2028,7 +2037,7 @@ Non è punibile secondo gli articoli 179<sup>bis</sup> capoverso 1 e 179<sup>ter
 
 <sup>2.</sup> Il terzo, nel cui interesse l’agente ha operato, è passibile della stessa pena, qualora conoscesse l’infrazione e non abbia fatto tutto il possibile per impedirla. Se il terzo è una persona giuridica, una società in nome collettivo o in accomandita o una ditta individuale, il capoverso 1 è applicabile a coloro che hanno agito o avrebbero dovuto agire per essa.
 
-#### Abuso di impianti di telecomunicazioni
+#### Abuso di impianti di telecomunica-
 
 ##### Art. 179<sup>septies</sup> [^art_179-2]
 
@@ -2154,7 +2163,9 @@ Chiunque, indebitamente e contro la volontà dell’avente diritto, s’introduc
 
 ### 2. Offese alla libertà ed all’onore
 
-#### Art. 189
+#### sessuali. Coazione sessuale
+
+##### Art. 189
 
 <sup>1</sup> Chiunque costringe una persona a subire un atto analogo alla congiunzione carnale o un altro atto sessuale, segnatamente usando minaccia o violenza, esercitando pressioni psicologiche su di lei o rendendola inetta a resistere, è punito con la reclusione sino a dieci anni o con la detenzione.
 
@@ -2232,7 +2243,7 @@ Chiunque sospinge alla prostituzione un minorenne, chiunque, profittando di un r
 
 Gli oggetti sono confiscati.
 
-3<sup>bis</sup>.[^art_197-1]  Chiunque acquista, si procura per via elettronica in altro modo o possiede oggetti o rappresentazioni a tenore del numero 1, vertenti su atti sessuali con fanciulli o animali o atti violenti, è punito con la detenzione sino a un anno o con la multa.
+3<sup>bis</sup>.[^art_197-1]  Chiunque acquista, si procura per via elettronica o in altro modo o possiede oggetti o rappresentazioni a tenore del numero 1, vertenti su atti sessuali con fanciulli, animali o atti violenti, è punito con la detenzione sino a un anno o con la multa.
 
 Gli oggetti sono confiscati.
 
@@ -2240,7 +2251,7 @@ Gli oggetti sono confiscati.
 
 <sup>5.</sup> Gli oggetti o rappresentazioni a tenore dei numeri 1–3 non sono considerati pornografici se hanno un valore culturale o scientifico degno di protezione.
 
-[^art_197-1]: Introdotto dal n. I della LF del 5 ott. 2001(Reati contro l’integrità sessuale; divieto del possesso di pornografia dura), in vigore dal 1° apr. 2002 (RU 2002 408 409; FF 2000 2609). 
+[^art_197-1]: Introdotto dal n. I della LF del 5 ott. 2001(Reati contro l’integrità sessuale; divieto del possesso di pornografia dura), in vigore dal 1° apr. 2002 (RU 2002 408 409; FF 2000 2609). Rettificato dalla Commissione di redazione dell'AF (art. 58 cpv. 1 LParl - RS 171.10). 
 
 ### 5. Contravvenzioni contro l’integrità
 
@@ -2550,9 +2561,7 @@ Se il colpevole fa mestiere di tale manipolazione o fabbricazione, la pena è de
 
 <sup>1</sup> Chiunque, senza fine di falsificazione, riproduce o imita biglietti di banca in modo che possa esistere il pericolo di confusione da parte di persone o apparecchi con i biglietti di banca autentici, in particolare quando l’intero biglietto di banca, una sua faccia o la maggior parte di una faccia è riprodotta o imitata su un materiale e in un formato identici o simili a quelli dell’originale,
 
-chiunque, senza fine di falsificazione, fabbrica oggetti simili per conio, peso o dimensioni alle monete in corso, o che presentano valori nominali o singole particolarità di una coniatura ufficiale, in modo che possa esistere il pericolo di confusione da parte di persone o apparecchi con le monete in corso,
-
-chiunque, senza fine di falsificazione, riproduce o imita valori di bollo ufficiali in modo che possa esistere il pericolo di confusione con i valori di bollo ufficiali,
+chiunque, senza fine di falsificazione, fabbrica oggetti simili per conio, peso o dimensioni alle monete in corso, o che presentano valori nominali o singole particolarità di una coniatura ufficiale, in modo che possa esistere il pericolo di confusione da parte di persone o apparecchi con le monete in corso, chiunque, senza fine di falsificazione, riproduce o imita valori di bollo ufficiali in modo che possa esistere il pericolo di confusione con i valori di bollo ufficiali,
 
 chiunque importa, mette in vendita o in circolazione siffatti oggetti,
 
@@ -2664,8 +2673,6 @@ Chiunque, usando inganno, induce un funzionario o un pubblico ufficiale ad attes
 
 <sup>2</sup> La soppressione di documenti a pregiudizio di un congiunto o di un membro della comunione domestica è perseguita soltanto a querela di parte.
 
-### Documenti esteri
-
 #### Art. 255
 
 Gli articoli 251 a 254 si applicano anche ai documenti esteri.
@@ -2676,7 +2683,7 @@ Gli articoli 251 a 254 si applicano anche ai documenti esteri.
 
 Chiunque, al fine di nuocere al patrimonio o ad altri diritti di una persona o di procacciare a sé o ad altri un indebito profitto, sopprime, rimuove, rende irriconoscibile, altera o colloca falsamente un termine od altro segno di confine, è punito con la reclusione sino a tre anni o con la detenzione.
 
-### Soppressione di segnali trigonometrici e
+### Soppressione di segnali trigonometrici e limnimetrici
 
 #### Art. 257
 
@@ -2738,7 +2745,7 @@ Art. 111 Omicidio intenzionale Art. 112 Assassinio Art. 122 Lesioni gravi Art. 1
 
 [^art_260-2]: Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° ago 1994 (RU 1994 1614 1618; FF 1993 III 193). 
 
-### Messa in pericolo della sicurezza pubblica con armi
+### Messa in pericolo della sicurezza pub-
 
 #### Art. 260<sup>quater177</sup>
 
@@ -2834,9 +2841,7 @@ Chiunque commette un atto diretto a mutare con la violenza la Costituzione della
 
 ##### Art. 266
 
-<sup>1.</sup> Chiunque commette un atto diretto a menomare ovvero ad esporre a pericolo l’indipendenza della Confederazione, a provocare l’ingerenza di uno Stato estero negli affari della Confederazione in modo da mettere in pericolo l’indipendenza della Confederazione,
-
-è punito con la reclusione o con la detenzione da uno a cinque anni.
+<sup>1.</sup> Chiunque commette un atto diretto a menomare ovvero ad esporre a pericolo l’indipendenza della Confederazione, a provocare l’ingerenza di uno Stato estero negli affari della Confederazione in modo da mettere in pericolo l’indipendenza della Confederazione, è punito con la reclusione o con la detenzione da uno a cinque anni.
 
 2.[^art_266-1]  Chiunque tiene intelligenze col governo di uno Stato estero o con agenti di esso allo scopo di provocare una guerra contro la Confederazione, è punito con la reclusione non inferiore a tre anni.
 
@@ -2916,9 +2921,7 @@ chiunque favorisce tali atti,
 
 #### Art. 272[^art_272-1]
 
-<sup>1.</sup> Chiunque, a profitto di uno Stato estero, o di un partito estero o di un’altra organizzazione dell’estero, e a pregiudizio della Svizzera o dei suoi attinenti, abitanti o delle sue organizzazioni, esercita un servizio di spionaggio politico od organizza un servizio siffatto,
-
-chiunque arruola persone per servizi siffatti o li favorisce,
+<sup>1.</sup> Chiunque, a profitto di uno Stato estero, o di un partito estero o di un’altra organizzazione dell’estero, e a pregiudizio della Svizzera o dei suoi attinenti, abitanti o delle sue organizzazioni, esercita un servizio di spionaggio politico od organizza un servizio siffatto, chiunque arruola persone per servizi siffatti o li favorisce,
 
 è punito con la detenzione.
 
@@ -2954,7 +2957,7 @@ Nei casi gravi, può essere pronunciata la reclusione.
 
 [^art_274-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613). 
 
-### 3. Messa in pericolo dell’ordine costituzionale. Attentati contro l’ordine costituzionale
+### 3. Messa in pericolo dell’ordine
 
 #### Art. 275[^art_275-1]
 
@@ -3058,9 +3061,9 @@ l’elettore che si fa dare o promettere un tale profitto,
 
 <sup>1.</sup> Chiunque contraffà, altera, fa sparire o distrugge un catalogo elettorale,
 
-chiunque, senza diritto, partecipa ad una elezione o ad una votazione ovvero firma una domanda di referendum o d’iniziativa,
+chiunque, senza diritto, partecipa ad una elezione o ad una votazione ovvero firma una domanda di referendum o d’iniziativa, chiunque altera il risultato di una elezione, di una votazione, di una raccolta di firme per l’esercizio del referendum o dell’iniziativa, in modo particolare aggiungendo, cambiando, omettendo o cancellando schede elettorali o firme mediante inesatta numerazione od inveritiera registrazione del risultato nel processo verbale,
 
-chiunque altera il risultato di una elezione, di una votazione, di una raccolta di firme per l’esercizio del referendum o dell’iniziativa, in modo particolare aggiungendo, cambiando, omettendo o cancellando schede elettorali o firme mediante inesatta numerazione od inveritiera registrazione del risultato nel processo verbale, è punito con la detenzione o con la multa.
+è punito con la detenzione o con la multa.
 
 <sup>2.</sup> Se il colpevole ha agito in qualità ufficiale, la pena è della detenzione non inferiore ad un mese. Con questa pena può essere cumulata la multa.
 
@@ -3140,7 +3143,7 @@ Chiunque rompe, rimuove o rende inefficace un segno ufficiale in modo particolar
 
 Chiunque non ottempera ad una decisione a lui intimata da una autorità competente o da un funzionario competente sotto comminatoria della pena prevista nel presente articolo, è punito con l’arresto o con la multa.
 
-### Pubblicazione di deliberazioni ufficiali segrete
+### Pubblicazione di deliberazioni
 
 #### Art. 293
 
@@ -3178,7 +3181,7 @@ Chiunque pubblicamente offende uno Stato estero nella persona del suo capo, nel 
 
 [^art_296-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613). 
 
-### Oltraggi a istituzioni internazionali
+### Oltraggi a istituzioni inter-
 
 #### Art. 297[^art_297-1]
 
@@ -3339,8 +3342,7 @@ Vi è caso grave segnatamente se l’autore:
 
 Gli articoli 306–308 si applicano anche:
 
-- a. alla procedura davanti ai tribunali amministrativi, davanti agli arbitri e davanti alle autorità e ai funzionari dell’amministrazione ai quali compete il diritto di assumere testimoni;
-- b. alla procedura davanti ai tribunali internazionali la cui competenza è riconosciuta come vincolante dalla Svizzera.
+- a. alla procedura davanti ai tribunali amministrativi, davanti agli arbitri e davanti alle autorità e ai funzionari dell’amministrazione ai quali compete il diritto di assumere testimoni; b. alla procedura davanti ai tribunali internazionali la cui competenza è riconosciuta come vincolante dalla Svizzera.
 
 [^art_309-1]: Nuovo testo giusta il n. I 1 della LF del 22 giu. 2001 (Reati contro l’amministrazione della giustizia commessi davanti a tribunali internazionali), in vigore dal 1° lug. 2002 (RU 2002 1491 1492; FF 2001 311). 
 
@@ -3452,7 +3454,7 @@ La rivelazione del segreto è punibile anche dopo la cessazione dell’esercizio
 
 [^art_321-1]: RS 220
 
-### Segreto professionale in materia di ricerca medica
+### Segreto professionale in materia di
 
 #### Art. 321<sup>bis</sup> [^art_321-2]
 
@@ -3630,7 +3632,7 @@ di organo di una persona giuridica o di membro di un tale organo, di collaborato
 
 di dirigente effettivo di una persona giuridica o di una società, senza esserne organo, membro di un organo o collaboratore,
 
-è punibile secondo gli articoli 323-325, anche se le circostanze personali che hanno per effetto di fondare o aggravare la pena sono realizzate solo nei confronti della persona giuridica o della società in questione.
+è punibile secondo gli articoli 323–325, anche se le circostanze personali che hanno per effetto di fondare o aggravare la pena sono realizzate solo nei confronti della persona giuridica o della società in questione.
 
 [^art_326-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290 2308; FF 1991 II 797). 
 
@@ -3811,7 +3813,7 @@ L’esecuzione di sentenze, che sono state pronunciate secondo leggi penali ante
 
 i reati previsti nei titoli primo e quarto e negli articoli 140, 156, 189 e 190, in quanto diretti contro persone protette in virtù del diritto internazionale, contro magistrati federali, contro membri dell’Assemblea federale, contro il procuratore generale della Confederazione o contro il suo sostituto;[^art_340-2]
 
-i reati previsti negli articoli 137-141, 144, 160 e 172<sup>ter</sup>, in quanto concernano locali, archivi e documenti di missioni diplomatiche e posti consolari;[^art_340-3]
+i reati previsti negli articoli 137–141, 144, 160 e 172<sup>ter</sup>, in quanto concernano locali, archivi e documenti di missioni diplomatiche e posti consolari;[^art_340-3]
 
 la presa d’ostaggio giusta l’articolo 185, se la coazione è diretta contro autorità federali o estere;
 
@@ -4215,20 +4217,19 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - b. procedure internazionali in materia d’assistenza giudiziaria e d’estradizione;
 - c. esecuzione delle pene e delle misure;
 - d. controlli di sicurezza civili e militari;
-- e. pronuncia e revoca delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931[^art_359-3] concernente la dimora e il domicilio degli stranieri nonché delle altre misure d’espulsione e d’allontanamento dal territorio svizzero;
-- f. esame della dignità ad ottenere asilo ai sensi della legge del 5 ottobre 1979[^art_359-4] sull’asilo;
+- e. pronuncia e revoca delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931288 concernente la dimora e il domicilio degli stranieri nonché delle altre misure d’espulsione e d’allontanamento dal territorio svizzero;
+- f. esame della dignità ad ottenere asilo ai sensi della legge del 5 ottobre 1979[^art_359-3] sull’asilo;
 - g. procedura di naturalizzazione;
-- h. rilascio e revoca di licenze di condurre o per allievo conducente ai sensi della legge federale del 19 dic. 1958[^art_359-5] sulla circolazione stradale;
+- h. rilascio e revoca di licenze di condurre o per allievo conducente ai sensi della legge federale del 19 dic. 1958[^art_359-4] sulla circolazione stradale;
 - i. esecuzione della protezione consolare;
-- j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_359-6] sulla statistica federale;
+- j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_359-5] sulla statistica federale;
 - k. pronuncia o revoca di misure tutorie o di misure di privazione della libertà a fini assistenziali.
 
 [^art_359-1]: Nuovo testo giusta il n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2000 (RU 1999 3505 3508; FF 1997 IV 1029). 
 [^art_359-2]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo. 
-[^art_359-3]: RS 142.20
-[^art_359-4]: [RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 cpv. 1, 1994 1634 n. I 8.1 2876, 1995 146 n. II 1126 n. II 1 4356, 1997 2372 2394, 1998 1582. RU 1999 2262 art. 120 lett. a]. Vedi ora la L del 26 giu. 1998 (RS 142.31). 
-[^art_359-5]: RS 741.01
-[^art_359-6]: RS 431.01
+[^art_359-3]: [RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 cpv. 1, 1994 1634 n. I 8.1 2876, 1995 146 n. II 1126 n. II 1 4356, 1997 2372 2394, 1998 1582. RU 1999 2262 art. 120 lett. a]. Vedi ora la L del 26 giu. 1998 (RS 142.31). 
+[^art_359-4]: RS 741.01
+[^art_359-5]: RS 431.01
 
 ### Contenuto
 
@@ -4273,13 +4274,12 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 dell’emigrazione;
 
 - g. autorità cantonali di polizia degli stranieri;
-- h. autorità cantonali competenti in materia di circolazione stradale;
-- i. autorità federali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997[^art_360-4] sulle misure per la salvaguardia della sicurezza interna;
+- h. autorità cantonali competenti in materia di circolazione stradale; i. autorità federali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997[^art_360-4] sulle misure per la salvaguardia della sicurezza interna;
 - j.[^art_360-5] organo d’esecuzione del servizio civile.
 
 <sup>3</sup> Qualora il numero delle domande d’informazione lo giustifichi e previa consultazione dell’Incaricato federale della protezione dei dati, il Consiglio federale può estendere il diritto d’accesso di cui al capoverso 2 ad altre autorità giudiziarie e amministrative della Confederazione e dei Cantoni sino all’entrata in vigore di una base legale in senso formale.
 
-<sup>4</sup> I dati personali concernenti richieste di estratti del casellario giudiziale registrate in relazione con procedimenti penali pendenti possono essere trattati soltanto dalle autorità di cui al capoverso 2 lettere a-e.
+<sup>4</sup> I dati personali concernenti richieste di estratti del casellario giudiziale registrate in relazione con procedimenti penali pendenti possono essere trattati soltanto dalle autorità di cui al capoverso 2 lettere a–e.
 
 <sup>5</sup> Ogni Cantone designa un servizio di coordinamento per il trattamento dei dati nel casellario.
 
@@ -4646,51 +4646,47 @@ I Cantoni devono prevedere la revisione del processo a favore del condannato con
 
 <sup>2</sup> Sono in ispecie abrogati:
 
-- a. il Codice penale federale del 4 febbraio 1853[^art_398-1]; la legge federale del 30 luglio 1859[^art_398-2] sugli arruolamenti e sull’entrata in servizio militare estero; il decreto federale del 5 giugno 1902[^art_398-3] concernente la revisione dell’articolo 67 del Codice penale federale; la legge federale del 30 marzo 1906[^art_398-4] che completa il Codice penale federale in quanto riguarda i delitti anarchici; la legge dell’8 ottobre 1936[^art_398-5] per reprimere fatti diretti a menomare l’indipendenza della Confederazione;
-- b. la legge federale del 24 luglio 1852[^art_398-6] sulla estradizione di delinquenti od imputati; la legge federale del 2 febbraio 1872[^art_398-7] in complemento della legge d’estradizione; il concordato dell’8 giugno 1809 e dell’8 luglio 1818 relativo ai connotati, processure, arresti ed estradizioni di delinquenti o accusati, alle spese che ne risultano, agli interrogatori ed alla avocazione di testimoni in affari criminali, ed alla restituzione degli effetti rubati;
-- c. l’articolo 25 numero 3 della legge federale dell’11 aprile 1889[^art_398-8] sulla esecuzione e sul fallimento;
-- d. la legge federale del 1° luglio 1922[^art_398-9] concernente la commutazione della multa in prigionia e tutte le disposizioni delle altre leggi federali concernenti la commutazione delle multe;
-- e. gli articoli 55 a 59 della legge federale del 24 giugno 1902[^art_398-10] concernente gli impianti elettrici a corrente forte e a corrente debole; f. gli articoli 36, 37, 42, 43, 44, 47, 49 a 53 capoverso 2 della legge federale dell’8 dicembre 1905[^art_398-11] sul commercio delle derrate alimentari e degli oggetti d’uso e consumo;
+- a. il Codice penale federale del 4 febbraio 1853330; la legge federale del 30 luglio 1859331 sugli arruolamenti e sull’entrata in servizio militare estero; il decreto federale del 5 giugno 1902332 concernente la revisione dell’articolo 67 del Codice penale federale; la legge federale del 30 marzo 1906[^art_398-1] che completa il Codice penale federale in quanto riguarda i delitti anarchici; la legge dell’8 ottobre 1936334 per reprimere fatti diretti a menomare l’indipendenza della Confederazione;
+- b. la legge federale del 24 luglio 1852[^art_398-2] sulla estradizione di delinquenti od imputati; la legge federale del 2 febbraio 1872[^art_398-3] in complemento della legge d’estradizione; il concordato dell’8 giugno 1809 e dell’8 luglio 1818 relativo ai connotati, processure, arresti ed estradizioni di delinquenti o accusati, alle spese che ne risultano, agli interrogatori ed alla avocazione di testimoni in affari criminali, ed alla restituzione degli effetti rubati;
+- c. l’articolo 25 numero 3 della legge federale dell’11 aprile 1889[^art_398-4] sulla esecuzione e sul fallimento;
+- d. la legge federale del 1° luglio 1922[^art_398-5] concernente la commutazione della multa in prigionia e tutte le disposizioni delle altre leggi federali concernenti la commutazione delle multe;
+- e. gli articoli 55 a 59 della legge federale del 24 giugno 1902[^art_398-6] concernente gli impianti elettrici a corrente forte e a corrente debole; f. gli articoli 36, 37, 42, 43, 44, 47, 49 a 53 capoverso 2 della legge federale dell’8 dicembre 1905[^art_398-7] sul commercio delle derrate alimentari e degli oggetti d’uso e consumo;
 
-g. gli articoli 30 a 32 della legge federale del 24 giugno 1909[^art_398-12] sui pesi e sulle misure;
+g. gli articoli 30 a 32 della legge federale del 24 giugno 1909[^art_398-8] sui pesi e sulle misure;
 
-h. gli articoli 66 a 71 della legge federale del 7 aprile 1921[^art_398-13] sulla Banca Nazionale Svizzera;
+h. gli articoli 66 a 71 della legge federale del 7 aprile 1921[^art_398-9] sulla Banca Nazionale Svizzera;
 
-i. nell’articolo 38 capoverso 3 della legge federale del 14 ottobre 1922[^art_398-14] sulla corrispondenza telegrafica e telefonica, le parole «e dei Cantoni»;
+i. nell’articolo 38 capoverso 3 della legge federale del 14 ottobre 1922[^art_398-10] sulla corrispondenza telegrafica e telefonica, le parole «e dei Cantoni»;
 
-k. nella legge federale del 2 ottobre 1924[^art_398-15] sul servizio delle poste: l’articolo 56 capoverso 1; l’articolo 58 in quanto concerne i segni di valore postali; l’articolo 62 numero 1 capoverso 4; nell’articolo 63, le parole «e dei Cantoni»;
+k. nella legge federale del 2 ottobre 1924[^art_398-11] sul servizio delle poste: l’articolo 56 capoverso 1; l’articolo 58 in quanto concerne i segni di valore postali; l’articolo 62 numero 1 capoverso 4; nell’articolo 63, le parole «e dei Cantoni»;
 
-l. la legge federale del 19 dicembre 1924[^art_398-16] concernente l’uso delittuoso di materie esplosive e di gas velenosi;
+l. la legge federale del 19 dicembre 1924[^art_398-12] concernente l’uso delittuoso di materie esplosive e di gas velenosi;
 
-m. la legge federale del 30 settembre 1925[^art_398-17] concernente la repressione della tratta delle donne e dei fanciulli e la repressione della circolazione e del traffico delle pubblicazioni oscene;
+m. la legge federale del 30 settembre 1925[^art_398-13] concernente la repressione della tratta delle donne e dei fanciulli e la repressione della circolazione e del traffico delle pubblicazioni oscene;
 
-n. gli articoli 13 a 18, 23 a 25, e 27 della legge federale del 3 giugno 1931[^art_398-18] sulle monete;
+n. gli articoli 13 a 18, 23 a 25, e 27 della legge federale del 3 giugno 1931[^art_398-14] sulle monete;
 
-o. gli articoli 9, 10 numeri 1 e 4, 19, 20, 21, 27 capoverso 2[^art_398-19], 71, 72, 260, 261, 262 capoversi 1 e 2, 263 capoversi 1, 2 e 4, 327 a 330 e 335 a 338 della legge federale del 15 giugno 1934[^art_398-20] sulla procedura penale;
+o. gli articoli 9, 10 numeri 1 e 4, 19, 20, 21, 27 capoverso 2[^art_398-15], 71, 72, 260, 261, 262 capoversi 1 e 2, 263 capoversi 1, 2 e 4, 327 a 330 e 335 a 338 della legge federale del 15 giugno 1934[^art_398-16] sulla procedura penale;
 
-p. gli articoli 1 a 7 del decreto federale del 21 giugno 1935[^art_398-21] per garantire la sicurezza della Confederazione.
+p. gli articoli 1 a 7 del decreto federale del 21 giugno 1935[^art_398-17] per garantire la sicurezza della Confederazione.
 
-[^art_398-1]: [RU III 335, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6; CS 3 286 art. 342 cpv. 2 n. 3, 4 777 art. 61, 7 813 art. 48 689 art. 69 n.4] 
-[^art_398-2]: [RU VI 284]
-[^art_398-3]: [RU 19 250]
-[^art_398-4]: [RU 22 446]
-[^art_398-5]: [RU 53 37]
-[^art_398-6]: [RU III 161, IX 87]
-[^art_398-7]: [RU X 672]
-[^art_398-8]: RS 281.1
-[^art_398-9]: [RU 38 527]
-[^art_398-10]: RS 734.0. Gli art. 55 a 57 hanno ora un nuovo testo.
-[^art_398-11]: [CS 4 463; RU 1979 1758, 1985 1992 n. I 1,1991 362 n. II 404. RU 1995 1469 art. 58 lett. a]. Vedi ora la LF del 9 ott. 1992 sulle derrate alimentari (RS 817.0). 
-[^art_398-12]: [CS 10 3. RU 1949 II 1564, 1958 613. RU 1977 2394 art. 28]. Nei testi ted. e franc., art. 30 e 32. 
-[^art_398-13]: [CS 6 77. RU 1954 499 art. 70]
-[^art_398-14]: [CS 7 813; RU 1970 706 n. II 2, 1974 1857 all. n. 18, 1979 1170 n. V, 1992 601 art. 75 n. 1 lett. a e 2. RU 1992 581 art. 62 n. 1] 
-[^art_398-15]: [CS 7 689; RU 1949 851 art. 1, 1967 1527, 1969 1139 n. II, 1972 2500,
-[^art_398-16]: [RU 41 228]
-[^art_398-17]: [RU 42 9]
-[^art_398-18]: [CS 6 53. RU 1953 213 art. 19]
-[^art_398-19]: Ora: art. 27bis.
-[^art_398-20]: RS 312.0. Ora, gli art. 71 e 72 hanno un nuovo testo.
-[^art_398-21]: [RU 51 583. CS 3 499 art. 169]
+[^art_398-1]: [RU 22 446]
+[^art_398-2]: [RU III 161, IX 87]
+[^art_398-3]: [RU X 672]
+[^art_398-4]: RS 281.1
+[^art_398-5]: [RU 38 527]
+[^art_398-6]: RS 734.0. Gli art. 55 a 57 hanno ora un nuovo testo.
+[^art_398-7]: [CS 4 463; RU 1979 1758, 1985 1992 n. I 1,1991 362 n. II 404. RU 1995 1469 art. 58 lett. a]. Vedi ora la LF del 9 ott. 1992 sulle derrate alimentari (RS 817.0). 
+[^art_398-8]: [CS 10 3. RU 1949 II 1564, 1958 613. RU 1977 2394 art. 28]. Nei testi ted. e franc., art. 30 e 32. 
+[^art_398-9]: [CS 6 77. RU 1954 499 art. 70]
+[^art_398-10]: [CS 7 813; RU 1970 706 n. II 2, 1974 1857 all. n. 18, 1979 1170 n. V, 1992 601 art. 75 n. 1 lett. a e 2. RU 1992 581 art. 62 n. 1] 
+[^art_398-11]: [CS 7 689; RU 1949 851 art. 1, 1967 1527, 1969 1139 n. II, 1972 2500,
+[^art_398-12]: [RU 41 228]
+[^art_398-13]: [RU 42 9]
+[^art_398-14]: [CS 6 53. RU 1953 213 art. 19]
+[^art_398-15]: Ora: art. 27bis.
+[^art_398-16]: RS 312.0. Ora, gli art. 71 e 72 hanno un nuovo testo.
+[^art_398-17]: [RU 51 583. CS 3 499 art. 169]
 
 ### Modificazione di disposizioni delle leggi federali
 
@@ -4792,7 +4788,7 @@ Luogo del crimine o del delitto Art. 7
 ## Titolo secondo: Della punibilità
 
 - 1. Crimini e delitti Art. 9
-- 2. Respon- sabilità.
+- 2. Responsabilità.
 
 Persone irresponsabili Art. 10
 
@@ -5030,7 +5026,7 @@ Liberazione condizionale e fine della misura Art. 100<sup>ter</sup>
 
 Punibilità Art. 100<sup>quater</sup>
 
-Procedura penale Art. 100quinquies
+Procedura penale Art. 100<sup>quinquies</sup>
 
 ## Parte seconda: Delle contravvenzioni
 
@@ -5233,7 +5229,7 @@ Registrazione clandestina di conversazioni Art. 179<sup>ter</sup>
 
 Violazione della sfera segreta o privata mediante apparecchi di presa d’immagini Art. 179<sup>quater</sup>
 
-Atti non punibili Art. 179quinquies Messa in circolazione e propaganda di apparecchi di ascolto, di registrazione del suono e delle immagini Art. 179<sup>sexies</sup>
+Registrazioni non punibili Art. 179<sup>quinquies</sup> Messa in circolazione e propaganda di apparecchi di ascolto, di registrazione del suono e delle immagini Art. 179<sup>sexies</sup>
 
 Abuso di impianti di telecomunicazioni Art. 179<sup>septies</sup>
 
@@ -5576,7 +5572,9 @@ Segreto professionale in materia di ricerca medica Art. 321<sup>bis</sup>
 
 Violazione del segreto postale e del segreto delle telecomunicazioni Art. 321<sup>ter</sup>
 
-Violazione dell’obbligo d’informare dei mass media Art. 322 Art. 322<sup>bis</sup> Mancata opposizione a una pubblicazione punibile
+Violazione dell’obbligo d’informare dei mass media Art. 322
+
+Mancata opposizione a una pubblicazione punibile Art. 322<sup>bis</sup>
 
 ## Titolo diciannovesimo: Della corruzione
 
@@ -5584,7 +5582,7 @@ Violazione dell’obbligo d’informare dei mass media Art. 322 Art. 322<sup>bis
 
 Corruzione passiva Art. 322<sup>quater</sup>
 
-Concessione di vantaggi Art. 322quinquies
+Concessione di vantaggi Art. 322<sup>quinquies</sup>
 
 Accettazione di vantaggi Art. 322<sup>sexies</sup>
 
@@ -5682,7 +5680,7 @@ Competenza Art. 351<sup>ter</sup>
 
 Compiti Art. 351<sup>quater</sup>
 
-Protezione dei dati Art. 351quinquies
+Protezione dei dati Art. 351<sup>quinquies</sup>
 
 Aiuti finanziari e indennità Art. 351<sup>sexies</sup>
 

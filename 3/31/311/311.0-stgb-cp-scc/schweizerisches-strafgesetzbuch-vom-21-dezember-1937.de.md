@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040101/de"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040301/de"
+version_date: "2004-03-01"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937  (Stand am 22. Dezember 2003)
+vom 21. Dezember 1937  (Stand am 17. Februar 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2320,11 +2320,16 @@ wer eine Aufnahme, von der er weiss oder annehmen muss, dass sie durch eine nach
 
 wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
 
-##### Nicht strafbare Handlungen
+##### Nicht strafbares Aufnehmen
 
 ###### Art. 179<sup>quinquies 139</sup>
 
-Weder nach Artikel 179<sup>bis</sup> Absatz 1, noch nach Artikel 179<sup>ter</sup> Absatz 1 macht sich strafbar, wer für Hilfs-, Rettungs- und Sicherheitsdienste Notrufe aufzeichnet.
+<sup>1</sup> Weder nach Artikel 179<sup>bis</sup> Absatz 1 noch nach Artikel 179<sup>ter</sup> Absatz 1 macht sich strafbar, wer als Gesprächsteilnehmer oder Abonnent eines beteiligten Anschlusses Fernmeldegespräche:
+
+- a. mit Hilfs-, Rettungs- und Sicherheitsdiensten aufnimmt;
+- b. im Geschäftsverkehr aufnimmt, welche Bestellungen, Aufträge, Reservationen und ähnliche Geschäftsvorfälle zum Inhalt haben.
+
+<sup>2</sup> Hinsichtlich der Verwertung der Aufnahmen gemäss Absatz 1 sind die Artikel 179<sup>bis</sup> Absätze 2 und 3 sowie 179<sup>ter</sup> Absatz 2 sinngemäss anwendbar.
 
 ##### Inverkehrbringen und Anpreisen von Abhör-, Ton- und Bildaufnahmegeräten
 
@@ -2613,10 +2618,7 @@ Wird eine strafbare Handlung dieses Titels gemeinsam von mehreren Personen ausge
 
 <sup>2</sup> Unmündige bleiben straflos, wenn sie verführt worden sind.
 
-<sup>3</sup> …[^art_213-2]
-
 [^art_213-1]: Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009). 
-[^art_213-2]: Aufgehoben durch Ziff. I des BG vom 5. Okt. 2001 (Verjährung der Strafverfolgung im allgemeinen und bei Sexualdelikten an Kindern) (AS 2002 2993; BBl 2000 2943). 
 
 ##### Art. 214[^art_214-1]
 
@@ -2795,9 +2797,7 @@ wird mit Gefängnis und mit Busse bestraft.
 
 ##### Art. 231
 
-<sup>1.</sup> Wer vorsätzlich eine gefährliche übertragbare menschliche Krankheit verbreitet, wird mit Gefängnis von einem Monat bis zu fünf Jahren bestraft.
-
-Hat der Täter aus gemeiner Gesinnung gehandelt, so ist die Strafe Zuchthaus bis zu fünf Jahren.
+<sup>1.</sup> Wer vorsätzlich eine gefährliche übertragbare menschliche Krankheit verbreitet, wird mit Gefängnis von einem Monat bis zu fünf Jahren bestraft. Hat der Täter aus gemeiner Gesinnung gehandelt, so ist die Strafe Zuchthaus bis zu fünf Jahren.
 
 <sup>2.</sup> Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
 
@@ -2805,7 +2805,9 @@ Hat der Täter aus gemeiner Gesinnung gehandelt, so ist die Strafe Zuchthaus bis
 
 ##### Art. 232
 
-<sup>1.</sup> Wer vorsätzlich eine Seuche unter Haustieren verbreitet, wird mit Gefängnis bestraft. Hat der Täter aus gemeiner Gesinnung einen grossen Schaden verursacht, so ist die Strafe Zuchthaus bis zu fünf Jahren.
+<sup>1.</sup> Wer vorsätzlich eine Seuche unter Haustieren verbreitet, wird mit Gefängnis bestraft.
+
+Hat der Täter aus gemeiner Gesinnung einen grossen Schaden verursacht, so ist die Strafe Zuchthaus bis zu fünf Jahren.
 
 <sup>2.</sup> Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
 
@@ -2839,7 +2841,7 @@ Betreibt der Täter das Behandeln oder Herstellen gesundheitsschädlichen Futter
 
 <sup>3.</sup> Die Ware wird eingezogen. Sie kann unschädlich gemacht oder vernichtet werden.
 
-#### Inverkehrbringen von gesundheitsschädlichem Futter
+#### Inverkehrbringen von gesundheits-
 
 ##### Art. 236
 
@@ -2915,9 +2917,7 @@ wird mit Gefängnis bestraft.
 
 <sup>1</sup> Wer ohne Fälschungsabsicht Banknoten so wiedergibt oder nachahmt, dass die Gefahr einer Verwechslung durch Personen oder Geräte mit echten Noten geschaffen wird, insbesondere wenn die Gesamtheit, eine Seite oder der grösste Teil einer Seite einer Banknote auf einem Material und in einer Grösse, die mit Material und Grösse des Originals übereinstimmen oder ihnen nahekommen, wiedergegeben oder nachgeahmt wird,
 
-wer ohne Fälschungsabsicht Gegenstände herstellt, die den in Kurs stehenden Münzen in Gepräge, Gewicht oder Grösse ähnlich sind oder die Nennwerte oder andere Merkmale einer amtlichen Prägung aufweisen, so dass die Gefahr einer Verwechslung durch Personen oder Geräte mit in Kurs stehenden Münzen geschaffen wird,
-
-wer ohne Fälschungsabsicht amtliche Wertzeichen so wiedergibt oder nachahmt, dass die Gefahr einer Verwechslung mit echten Wertzeichen geschaffen wird,
+wer ohne Fälschungsabsicht Gegenstände herstellt, die den in Kurs stehenden Münzen in Gepräge, Gewicht oder Grösse ähnlich sind oder die Nennwerte oder andere Merkmale einer amtlichen Prägung aufweisen, so dass die Gefahr einer Verwechslung durch Personen oder Geräte mit in Kurs stehenden Münzen geschaffen wird, wer ohne Fälschungsabsicht amtliche Wertzeichen so wiedergibt oder nachahmt, dass die Gefahr einer Verwechslung mit echten Wertzeichen geschaffen wird,
 
 wer solche Gegenstände einführt, anbietet oder in Umlauf setzt,
 
@@ -2957,15 +2957,15 @@ Der Täter ist auch strafbar, wenn er die Tat im Ausland begangen hat, in der Sc
 
 Wer amtliche Zeichen, die die Behörde an einem Gegenstand anbringt, um das Ergebnis einer Prüfung oder um eine Genehmigung festzustellen, zum Beispiel Stempel der Gold- und Silberkontrolle, Stempel der Fleischschauer, Marken der Zollverwaltung, fälscht oder verfälscht, um sie als echt oder unverfälscht zu verwenden,
 
-wer falsche oder verfälschte Zeichen dieser Art als echt oder unverfälscht verwendet,
+wer falsche oder verfälschte Zeichen dieser Art als echt oder unverfälscht verwendet, wird mit Gefängnis oder mit Busse bestraft.
 
-wird mit Gefängnis oder mit Busse bestraft.
-
-#### Fälschungsgeräte; unrechtmässiger
+#### Fälschungsgeräte; unrechtmässiger Gebrauch von Geräten
 
 ##### Art. 247
 
-Wer Geräte zum Fälschen oder Verfälschen von Metallgeld, Papiergeld, Banknoten oder amtlichen Wertzeichen anfertigt oder sich verschafft, um sie unrechtmässig zu gebrauchen, wer Geräte, womit Metallgeld, Papiergeld, Banknoten oder amtliche Wertzeichen hergestellt werden, unrechtmässig gebraucht,
+Wer Geräte zum Fälschen oder Verfälschen von Metallgeld, Papiergeld, Banknoten oder amtlichen Wertzeichen anfertigt oder sich verschafft, um sie unrechtmässig zu gebrauchen,
+
+wer Geräte, womit Metallgeld, Papiergeld, Banknoten oder amtliche Wertzeichen hergestellt werden, unrechtmässig gebraucht,
 
 wird mit Gefängnis bestraft.
 
@@ -2993,7 +2993,7 @@ wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 
 [^art_249-1]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Dez. 1999 über die Währung und die Zahlungsmittel, in Kraft seit 1. Mai 2000 (SR 941.10). 
 
-#### Geld und Wertzeichen des Auslandes
+#### Geld und Wertzeichen des
 
 ##### Art. 250
 
@@ -3005,7 +3005,9 @@ Die Bestimmungen dieses Titels finden auch Anwendung auf Metallgeld, Papiergeld,
 
 ##### Art. 251[^art_251-1]
 
-<sup>1.</sup> Wer in der Absicht, jemanden am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen Vorteil zu verschaffen, eine Urkunde fälscht oder verfälscht, die echte Unterschrift oder das echte Handzeichen eines andern zur Herstellung einer unechten Urkunde benützt oder eine rechtlich erhebliche Tatsache unrichtig beurkundet oder beurkunden lässt,
+<sup>1.</sup> Wer in der Absicht, jemanden am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen Vorteil zu verschaffen,
+
+eine Urkunde fälscht oder verfälscht, die echte Unterschrift oder das echte Handzeichen eines andern zur Herstellung einer unechten Urkunde benützt oder eine rechtlich erhebliche Tatsache unrichtig beurkundet oder beurkunden lässt,
 
 eine Urkunde dieser Art zur Täuschung gebraucht,
 
@@ -3130,9 +3132,7 @@ Art. 264 Völkermord.[^art_260-2]
 
 <sup>1.</sup> Wer sich an einer Organisation beteiligt, die ihren Aufbau und ihre personelle Zusammensetzung geheimhält und die den Zweck verfolgt, Gewaltverbrechen zu begehen oder sich mit verbrecherischen Mitteln zu bereichern,
 
-wer eine solche Organisation in ihrer verbrecherischen Tätigkeit unterstützt,
-
-wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+wer eine solche Organisation in ihrer verbrecherischen Tätigkeit unterstützt, wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 
 <sup>2.</sup> Der Richter kann die Strafe nach freiem Ermessen mildern (Art. 66), wenn der Täter sich bemüht, die weitere verbrecherische Tätigkeit der Organisation zu verhindern.
 
@@ -3160,11 +3160,11 @@ Wer jemandem Schusswaffen, gesetzlich verbotene Waffen, wesentliche Waffenbestan
 
 ##### Art. 261
 
-Wer öffentlich und in gemeiner Weise die Überzeugung anderer in Glaubenssachen, insbesondere den Glauben an Gott, beschimpft oder verspottet oder Gegenstände religiöser Verehrung verunehrt,
+Wer öffentlich und in gemeiner Weise die Überzeugung anderer in Glaubenssachen, insbesondere den Glauben an Gott, beschimpft oder verspottet oder Gegenstände religiöser Verehrung verunehrt, wer eine verfassungsmässig gewährleistete Kultushandlung böswillig verhindert, stört oder öffentlich verspottet,
 
-wer eine verfassungsmässig gewährleistete Kultushandlung böswillig verhindert, stört oder öffentlich verspottet,
+wer einen Ort oder einen Gegenstand, die für einen verfassungsmässig gewährleisteten Kultus oder für eine solche Kultushandlung bestimmt sind, böswillig verunehrt,
 
-wer einen Ort oder einen Gegenstand, die für einen verfassungsmässig gewährleisteten Kultus oder für eine solche Kultushandlung bestimmt sind, böswillig verunehrt, wird mit Gefängnis bis zu sechs Monaten oder mit Busse bestraft.
+wird mit Gefängnis bis zu sechs Monaten oder mit Busse bestraft.
 
 #### Rassendiskriminierung
 
@@ -3262,7 +3262,7 @@ In schweren Fällen kann auf lebenslängliches Zuchthaus erkannt werden.
 
 [^art_266-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249). 
 
-##### Gegen die Sicherheit der Schweiz gerichtete ausländische Unternehmungen
+##### Gegen die Sicherheit der Schweiz gerichtete ausländische Unternehmungen und Bestrebungen
 
 ###### Art. 266<sup>bis 184</sup>
 
@@ -3296,7 +3296,7 @@ wird mit Zuchthaus oder mit Gefängnis von einem bis zu fünf Jahren bestraft.
 
 Wer einen zur Feststellung der Landes-, Kantons- oder Gemeindegrenzen dienenden Grenzstein oder ein anderes diesem Zwecke dienendes Grenzzeichen beseitigt, verrückt, unkenntlich macht, falsch setzt oder verfälscht, wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 
-##### Verletzung schweizerischer
+##### Verletzung schweizerischer Gebietshoheit
 
 ###### Art. 269
 
@@ -4253,7 +4253,7 @@ die strafbaren Handlungen des Artikels 260<sup>bis</sup> sowie des dreizehnten b
 3.[^art_340-6]  Die in besonderen Bundesgesetzen enthaltenen Vorschriften über die Zuständigkeit des Bundesgerichts bleiben vorbehalten.
 
 [^art_340-1]: Fassung gemäss Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982 (AS 1982 1530 1534; BBl 1980 I 1241). 
-[^art_340-2]: Fassung gemäss Anhang Ziff. II 5 des BG vom 13. Dez. 2002 über die Bundesversammlung, in Kraft seit 1. Dez. 2003 (SR 171.10). 
+[^art_340-2]: Fassung gemäss Anhang Ziff. II 5 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (SR 171.10). 
 [^art_340-3]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 15. Dez. 2000 (AS 2000 2725 2729; BBl 1999 5327). 
 [^art_340-4]: Fassung gemäss Ziff. I 1 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121 1126; BBl 1999 5497). 
 [^art_340-5]: Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 15. Dez. 2000 (AS 2000 2725 2729; BBl 1999 5327). 
@@ -5059,7 +5059,7 @@ Die Kantone haben gegenüber Urteilen, die auf Grund dieses oder eines andern Bu
 
 b. das Bundesgesetz vom 24. Juli 1852[^art_398-6] über die Auslieferung von Verbrechern oder Angeschuldigten; das Bundesgesetz vom 2. Februar 1872[^art_398-7] betreffend Ergänzung des Auslieferungsgesetzes; das Konkordat vom 8. Juni 1809 und 8. Juli 1818 betreffend die Ausschreibung, Verfolgung, Festsetzung und Auslieferung von Verbrechern oder Beschuldigten, die diesfälligen Kosten, die Verhöre und Evokation von Zeugen in Kriminalfällen und die Restitution gestohlener Effekte
 
-c. Artikel 25 Ziffer 3 des Schuldbetreibungs- und Konkursgesetzes[^art_398-8];
+c. Artikel 25 Ziffer 3 des SchKG[^art_398-8];
 
 d. das Bundesgesetz vom 1. Juli 1922[^art_398-9] betreffend Umwandlung der Geldbusse in Gefängnis und die in andern Bundesgesetzen enthaltenen Bestimmungen über die Umwandlung der Bussen;
 
@@ -5639,9 +5639,11 @@ Verjährung Art. 178
 
 Verletzung des Schriftgeheimnisses Art. 179
 
-Art. 179<sup>bis</sup> Abhören und Aufnehmen fremder Gespräche Art. 179<sup>ter</sup> Unbefugtes Aufnehmen von Gesprächen
+Art. 179<sup>bis</sup> Abhören und Aufnehmen fremder Gespräche
 
-Verletzung des Geheim- oder Privatbereichs durch Aufnahmegeräte Art. 179<sup>quater</sup> Nicht strafbare Handlungen Art. 179<sup>quinquies</sup>
+Unbefugtes Aufnehmen von Gesprächen Art. 179<sup>ter</sup>
+
+Verletzung des Geheim- oder Privatbereichs durch Aufnahmegeräte Art. 179<sup>quater</sup> Nicht strafbares Aufnehmen Art. 179<sup>quinquies</sup>
 
 Inverkehrbringen und Anpreisen von Abhör-, Ton- und Bildaufnahmegeräten Art. 179<sup>sexies</sup> Art. 179<sup>septies</sup> Missbrauch einer Fernmeldeanlage
 
@@ -6081,7 +6083,7 @@ Zuständigkeit Art. 351<sup>ter</sup>
 
 Aufgaben Art. 351<sup>quater</sup>
 
-Datenschutz Art. 351quinquies
+Datenschutz Art. 351<sup>quinquies</sup>
 
 Finanzhilfen und Abgeltungen Art. 351<sup>sexies</sup>
 
