@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040801/fr"
-version_date: "2004-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20050101/fr"
+version_date: "2005-01-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 27 juillet 2004)
+du 21 décembre 1937 (Etat le 30 novembre 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -272,7 +272,7 @@ Les relations, qualités et circonstances personnelles spéciales dont l’effet
 
 <sup>2</sup> L’al. 1 n’est pas applicable si le juge constate que:
 
-- a. le témoignage est nécessaire pour prévenir une atteinte imminente à la vie ou à l’intégrité corporelle d’une personne, ou que
+- a. le témoignage est nécessaire pour prévenir une atteinte imminente à la vie ou à l’intégrité corporelle d’une personne ou que
 - b. [^art_27bis-2] à défaut du témoignage, un homicide au sens des art. 111 à 113 ou un autre crime réprimé par une peine minimale de trois ans de réclusion ou un délit au sens des art. 187, 189 à 191, 197, ch. 3, 260ter, 260quinquies, 305bis, 305ter et 322ter à 322septies du présent code, et de l’art. 19, ch. 2, de la loi fédérale du 3 octobre 1951 sur les stupéfiants[^art_27bis-3] ne peuvent être élucidés ou que la personne inculpée d’un tel acte ne peut être arrêtée.
 
 [^art_27bis-1]: Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852 856; FF 1996 IV 533).
@@ -820,10 +820,10 @@ L’autorité d’instruction pourra placer sous séquestre, en vue de l’exéc
 
 <sup>1</sup> Si, par suite d’un crime ou d’un délit, une personne a subi un dommage qui n’est couvert par aucune assurance, et s’il est à prévoir que le délinquant ne le réparera pas, le juge allouera au lésé, à sa demande, jusqu’à concurrence des dommages-intérêts fixés judiciairement ou par accord avec celui-ci:
 
-- a. Le montant de l’amende payée par le condamné;
-- b. [^art_60-2] Les objets et valeurs confisqués ou le produit de leur réalisation, sous déduction des frais;
-- c. [^art_60-3] Les créances compensatrices;
-- d. Le montant du cautionnement préventif.
+- a. le montant de l’amende payée par le condamné;
+- b. [^art_60-2] les objets et valeurs confisqués ou le produit de leur réalisation, sous déduction des frais;
+- c. [^art_60-3] les créances compensatrices;
+- d. le montant du cautionnement préventif.
 
 <sup>2</sup> Le juge ne pourra ordonner cette mesure qui si le lésé cède à l’Etat une part correspondante de sa créance.
 
@@ -931,7 +931,7 @@ au lieu de l’emprisonnement, les arrêts ou l’amende.
 
 <sup>1</sup> En cas de lésions corporelles simples (art. 123, ch. 2, al. 3 et 4), de voies de fait réitérées (art. 126, al. 2, let. b et c), de menaces (art. 180, al. 2) ou de contrainte (art. 181), l’autorité chargée de l’administration de la justice pénale pourra suspendre provisoirement la procédure:
 
-- a. si la victime est le conjoint ou l’ex-conjoint ou encore le partenaire hétérosexuel ou homosexuel ou l’ex-partenaire de l’auteur et que le divorce ou la séparation date de moins d’un an, et
+- a. si la victime est le conjoint ou l’ex-conjoint ou encore le partenaire hétérosexuel ou homosexuel ou l’ex-partenaire de l’auteur et que le divorce ou la séparation date de moins d’un an et
 - b. si la victime ou, lorsqu’elle n’a pas l’exercice des droits civils, son représentant légal le requiert ou donne son accord à la proposition de suspension.
 
 <sup>2</sup> La procédure sera reprise si la victime ou, lorsqu’elle n’a pas l’exercice des droits civils, son représentant légal révoque son accord, par écrit ou par oral, dans les six mois qui suivent la suspension provisoire.
@@ -1061,9 +1061,9 @@ A chaque interruption, un nouveau délai de prescription commence à courir. Né
 
 <sup>1</sup> Sont imprescriptibles:
 
-- 1. Les crimes tendant à exterminer ou à opprimer un groupe de population en raison de sa nationalité, de sa race, de sa confession ou de son appartenance ethnique, sociale ou politique;
-- 2. Les crimes graves prévus par les conventions de Genève du 12 août 1949[^art_75bis-2] et par les autres accords internationaux concernant la protection des victimes de la guerre, auxquels la Suisse est partie, lorsque l’infraction considérée en l’espèce présente une gravité particulière à cause des conditions dans lesquelles elle a été commise;
-- 3. Les crimes perpétrés en vue d’exercer une contrainte ou une extorsion et qui mettent en danger ou menacent de mettre en danger la vie et l’intégrité corporelle de personnes, notamment par l’utilisation de moyens d’extermination massifs, par le déclenchement d’une catastrophe ou par une prise d’otage.
+- 1. les crimes tendant à exterminer ou à opprimer un groupe de population en raison de sa nationalité, de sa race, de sa confession ou de son appartenance ethnique, sociale ou politique;
+- 2. les crimes graves prévus par les conventions de Genève du 12 août 1949[^art_75bis-2] et par les autres accords internationaux concernant la protection des victimes de la guerre, auxquels la Suisse est partie, lorsque l’infraction considérée en l’espèce présente une gravité particulière à cause des conditions dans lesquelles elle a été commise;
+- 3. les crimes perpétrés en vue d’exercer une contrainte ou une extorsion et qui mettent en danger ou menacent de mettre en danger la vie et l’intégrité corporelle de personnes, notamment par l’utilisation de moyens d’extermination massifs, par le déclenchement d’une catastrophe ou par une prise d’otage.
 
 <sup>2</sup> Le juge peut atténuer librement la peine dans le cas où l’action pénale serait prescrite en application des art. 70 à 71.[^art_75bis-3]
 
@@ -1103,8 +1103,8 @@ Lorsque l’interdiction d’exercer une profession, une industrie ou un commerc
 
 1\. Le préposé au casier judiciaire radiera d’office l’inscription si, dès la fin de la durée de la peine fixée par le jugement, il s’est écoulé:
 
-- – vingt ans en cas de condamnation à la réclusion ou à l’internement prévu à l’art. 42,
-- – quinze ans en cas de condamnation à l’emprisonnement ou à une autre mesure de sûreté, y compris celle que prévoit l’art. 100bis,
+- – vingt ans en cas de condamnation à la réclusion ou à l’internement prévu à l’art. 42;
+- – quinze ans en cas de condamnation à l’emprisonnement ou à une autre mesure de sûreté, y compris celle que prévoit l’art. 100bis;
 - – dix ans en cas de condamnation aux arrêts, y compris les peines d’emprisonnement de trois mois au plus exécutables selon l’art. 37bis, ch. 1.
 
 Si l’amende est prononcée comme peine principale, l’inscription sera radiée dix ans après le jugement.
@@ -1113,11 +1113,13 @@ Si l’amende est prononcée comme peine principale, l’inscription sera radié
 
 Dans ce cas, la radiation pourra être requise à l’expiration des délais suivants à compter de l’exécution du jugement:
 
-- – dix ans en cas de condamnation à la réclusion ou à l’internement prévu à l’art. 42,
-- – cinq ans en cas de condamnation à l’emprisonnement ou à l’une des autres mesures de sûreté, y compris celle que prévoit l’art. 100bis,
+- – dix ans en cas de condamnation à la réclusion ou à l’internement prévu à l’art. 42;
+- – cinq ans en cas de condamnation à l’emprisonnement ou à l’une des autres mesures de sûreté, y compris celle que prévoit l’art. 100bis;
 - – deux ans en cas de condamnation aux arrêts, y compris les peines d’emprisonnement de trois mois au plus exécutables selon l’art. 37bis, ch. 1, ou à l’amende comme peine principale.
-- La radiation pourra être ordonnée avant l’expiration de ces délais si un acte particulièrement méritoire du condamné le justifie.
-- Le juge compétent pour ordonner la radiation de la dernière peine inscrite est aussi compétent pour ordonner simultanément la radiation des autres inscriptions, si les conditions en sont remplies.
+
+La radiation pourra être ordonnée avant l’expiration de ces délais si un acte particulièrement méritoire du condamné le justifie.
+
+Le juge compétent pour ordonner la radiation de la dernière peine inscrite est aussi compétent pour ordonner simultanément la radiation des autres inscriptions, si les conditions en sont remplies.
 
 [^art_80-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
 
@@ -1579,16 +1581,16 @@ Définitions légales
 Dans le présent code, les termes ci-après sont pris dans le sens suivant:
 
 - 1. ...[^art_110-1]
-- 2. Les *proches* d’une personne sont le conjoint de cette personne, ses parents en ligne directe, ses frères et soeurs germains, consanguins ou utérins, ses parents et enfants adoptifs.
-- 3. Les *familiers* d’une personne sont ceux qui font ménage commun avec elle.
-- 4. Le terme *fonctionnaire* s’applique au fonctionnaire et à l’employé d’une administration publique ou de la justice. Sont aussi considérés comme fonctionnaires les personnes qui occupent une fonction ou un emploi à titre provisoire, ou qui exercent une fonction publique temporaire.
+- 2. les *proches* d’une personne sont le conjoint de cette personne, ses parents en ligne directe, ses frères et soeurs germains, consanguins ou utérins, ses parents et enfants adoptifs;
+- 3. les *familiers* d’une personne sont ceux qui font ménage commun avec elle;
+- 4. le terme *fonctionnaire* s’applique au fonctionnaire et à l’employé d’une administration publique ou de la justice. Sont aussi considérés comme fonctionnaires les personnes qui occupent une fonction ou un emploi à titre provisoire, ou qui exercent une fonction publique temporaire;
 
-4bis.[^art_110-2] Lorsqu’une disposition fait référence à la notion de chose, elle s’applique également aux animaux.
+4bis.[^art_110-2] lorsqu’une disposition fait référence à la notion de chose, elle s’applique également aux animaux;
 
-- 5. Sont réputés *titres* tous écrits destinés et propres à prouver un fait ayant une portée juridique et tous signes destinés à prouver un tel fait. L’enregistrement sur des supports de données et sur des supports-images est assimilé à un écrit, s’il a la même destination.[^art_110-3]
-- Sont réputés *titres authentiques* tous titres émanant d’une autorité, d’un fonctionnaire agissant en vertu de sa fonction, ou d’un officier public agissant en cette qualité. Sont exceptés toutefois les écrits émanant de l’administration des entreprises économiques et des monopoles de l’Etat ou d’autres corporations ou établissements de droit public, qui ont trait à des affaires de droit civil.
-- 6. Le jour est compté à raison de vingt-quatre heures consécutives. Le *mois* et l’*année* sont comptés de quantième à quantième.
-- 7. Est considérée comme *détention préventive* toute détention ordonnée au cours d’un procès pénal pour les besoins de l’instruction ou pour motif de sûreté.
+- 5. sont réputés *titres* tous écrits destinés et propres à prouver un fait ayant une portée juridique et tous signes destinés à prouver un tel fait. L’enregistrement sur des supports de données et sur des supports-images est assimilé à un écrit, s’il a la même destination;[^art_110-3]
+- sont réputés *titres authentiques* tous titres émanant d’une autorité, d’un fonctionnaire agissant en vertu de sa fonction, ou d’un officier public agissant en cette qualité. Sont exceptés toutefois les écrits émanant de l’administration des entreprises économiques et des monopoles de l’Etat ou d’autres corporations ou établissements de droit public, qui ont trait à des affaires de droit civil;
+- 6. le jour est compté à raison de vingt-quatre heures consécutives. Le *mois* et l’*année* sont comptés de quantième à quantième;
+- 7. est considérée comme *détention préventive* toute détention ordonnée au cours d’un procès pénal pour les besoins de l’instruction ou pour motif de sûreté.
 
 [^art_110-1]: Abrogé par le ch. I de la LF du 21 juin 1991 (RO 1992 1670; FF 1985 II 1021).
 [^art_110-2]: Introduit par le ch. III de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
@@ -4086,9 +4088,9 @@ La révélation demeure punissable alors même que le détenteur du secret n’e
 
 <sup>3</sup> La commission octroie l’autorisation dans les cas où:
 
-- a. La recherche ne peut être effectuée avec des données anonymes;
-- b. Il est impossible ou particulièrement difficile d’obtenir le consentement de l’intéressé;
-- c. Les intérêts de la recherche priment l’intérêt au maintien du secret.
+- a. la recherche ne peut être effectuée avec des données anonymes;
+- b. il est impossible ou particulièrement difficile d’obtenir le consentement de l’intéressé;
+- c. les intérêts de la recherche priment l’intérêt au maintien du secret.
 
 <sup>4</sup> La commission grève l’autorisation de charges afin de garantir la protection des données. Elle publie l’autorisation.
 
@@ -4420,11 +4422,11 @@ Ils ont le pouvoir d’édicter des peines pour les contraventions aux prescript
 
 L’exécution des jugements rendus en conformité de lois pénales antérieures à l’entrée en vigueur du présent code est soumise aux restrictions ci-après:
 
-- a. Si le présent code ne réprime pas l’acte à raison duquel la condamnation est intervenue, la peine ne pourra plus être exécutée.
-- b. Aucune condamnation à mort ne pourra être exécutée après l’entrée en vigueur du présent code; la peine de mort sera d’office convertie en réclusion à vie.
-- c. Lorsqu’un détenu, condamné avant l’entrée en vigueur du présent code à des peines privatives de liberté dans plusieurs cantons ou par plusieurs tribunaux d’un canton, aura encore à subir, au moment de cette entrée en vigueur, une détention d’une durée supérieure à cinq ans, le Tribunal fédéral, à la requête du condamné, fixera une peine d’ensemble, en conformité de l’art. 68. Le Tribunal fédéral chargera un canton de faire exécuter cette peine d’ensemble et imposera aux cantons exonérés de l’exécution une contribution aux frais, qu’il fixera d’après sa libre appréciation.
-- d. Si un détenu qui subit sa peine au moment de l’entrée en vigueur du présent code est reconnu coupable d’un autre crime ou délit passible d’une peine privative de liberté et commis avant l’entrée en vigueur du présent code, le juge qui prononce la condamnation fixera une peine d’ensemble, dont sera déduite la détention subie en vertu du premier jugement.
-- e. Les dispositions du présent code sur la libération conditionnelle sont applicables aux détenus condamnés avant l’entrée en vigueur de ce code.
+- a. si le présent code ne réprime pas l’acte à raison duquel la condamnation est intervenue, la peine ne pourra plus être exécutée;
+- b. aucune condamnation à mort ne pourra être exécutée après l’entrée en vigueur du présent code; la peine de mort sera d’office convertie en réclusion à vie;
+- c. lorsqu’un détenu, condamné avant l’entrée en vigueur du présent code à des peines privatives de liberté dans plusieurs cantons ou par plusieurs tribunaux d’un canton, aura encore à subir, au moment de cette entrée en vigueur, une détention d’une durée supérieure à cinq ans, le Tribunal fédéral, à la requête du condamné, fixera une peine d’ensemble, en conformité de l’art. 68. Le Tribunal fédéral chargera un canton de faire exécuter cette peine d’ensemble et imposera aux cantons exonérés de l’exécution une contribution aux frais, qu’il fixera d’après sa libre appréciation;
+- d. si un détenu qui subit sa peine au moment de l’entrée en vigueur du présent code est reconnu coupable d’un autre crime ou délit passible d’une peine privative de liberté et commis avant l’entrée en vigueur du présent code, le juge qui prononce la condamnation fixera une peine d’ensemble, dont sera déduite la détention subie en vertu du premier jugement;
+- e. les dispositions du présent code sur la libération conditionnelle sont applicables aux détenus condamnés avant l’entrée en vigueur de ce code.
 
 #### Prescription
 
@@ -4599,7 +4601,7 @@ Si les différentes infractions sont punies de la même peine, l’autorité com
 
 <sup>2</sup> Si les objets ou les valeurs patrimoniales à confisquer se trouvent dans plusieurs cantons et qu’elles sont en relation avec une même infraction ou un même auteur, l’autorité compétente est celle du lieu où la procédure de confiscation a été ouverte en premier lieu.
 
-[^art_350bis-1]: Introduit par le ch. 1 de l'annexe à la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
+[^art_350bis-1]: Introduit par le ch. 1 de l’annexe à la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
 
 ##### Contestations <br>au sujet du for
 
@@ -4618,45 +4620,46 @@ S’il y a contestation sur l’attribution de la compétence entre les autorit�
 
 <sup>1</sup> La Confédération gère, en coopération avec les cantons, un système de recherche informatisé de personnes et d’objets (RIPOL) afin d’assister les autorités fédérales et cantonales dans l’accomplissement des tâches légales suivantes:
 
-- a. Arrestation de personnes ou recherche de leur lieu de séjour dans le cadre d’une enquête pénale ou de l’exécution d’une peine ou d’une mesure;
-- b. Internement dans le cadre de l’exécution d’une mesure tutélaire ou privative de liberté à des fins d’assistance;
-- c. Recherche du lieu de séjour de personnes disparues;
-- d. Contrôle des mesures d’éloignement prises à l’égard d’étrangers en vertu de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^art_351bis-2];
-- e. Diffusion des interdictions d’utiliser un permis de conduire étranger non valable en Suisse;
-- f. Recherche du lieu de séjour de conducteurs de véhicules à moteur non couverts par une assurance RC;
-- g. Recherche de véhicules et d’objets perdus ou volés.
+- a. arrestation de personnes ou recherche de leur lieu de séjour dans le cadre d’une enquête pénale ou de l’exécution d’une peine ou d’une mesure;
+- b. internement dans le cadre de l’exécution d’une mesure tutélaire ou privative de liberté à des fins d’assistance;
+- c. recherche du lieu de séjour de personnes disparues;
+- d. contrôle des mesures d’éloignement prises à l’égard d’étrangers en vertu de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^art_351bis-2];
+- e. diffusion des interdictions d’utiliser un permis de conduire étranger non valable en Suisse;
+- f. recherche du lieu de séjour de conducteurs de véhicules à moteur non couverts par une assurance RC;
+- g. recherche de véhicules et d’objets perdus ou volés.
 
 <sup>2</sup> Dans le cadre du premier alinéa, les autorités suivantes peuvent diffuser des signalements par le RIPOL:
 
 - a. Office fédéral de la police;
 - b. Ministère public de la Confédération;
 - c. Autorité centrale en matière d’enlèvement international d’enfants;
-- d. Office fédéral de l’immigration, de l’intégration et de l’émigration[^art_351bis-3];
-- e. Office fédéral des réfugiés;
+- d. [^art_351bis-3] Office fédéral des migrations;
+- e. ...[^art_351bis-4]
 - f. Direction générale des douanes;
-- g. Autorités de justice militaire;
-- h. Autorités cantonales de police et autres autorités cantonales civiles.
+- g. autorités de justice militaire;
+- h. autorités cantonales de police et autres autorités cantonales civiles.
 
 <sup>3</sup> Les autorités suivantes peuvent obtenir des données du RIPOL pour l’accomplissement des tâches mentionnées à l’al. 1:
 
-- a. Autorités mentionnées à l’al. 2;
-- b. Postes frontières;
-- c. Service des recours du Département fédéral de justice et police;
+- a. autorités mentionnées à l’al. 2;
+- b. postes frontières;
+- c. service des recours du Département fédéral de justice et police;
 - d. Représentations suisses à l’étranger;
-- e. Organes d’INTERPOL;
+- e. organes d’INTERPOL;
 - f. Offices de circulation routière;
-- g. Autorités cantonales de police des étrangers;
-- h. Autres autorités judiciaires et administratives.
+- g. autorités cantonales de police des étrangers;
+- h. autres autorités judiciaires et administratives.
 
 <sup>4</sup> Le Conseil fédéral:
 
-- a. Règle les modalités, notamment la responsabilité du traitement des données, le genre de données saisies ainsi que la durée de conservation des données et la collaboration avec les cantons;
-- b. Désigne les autorités qui peuvent introduire directement des données dans le RIPOL, celles qui peuvent le consulter et celles auxquelles des données peuvent être communiquées de cas en cas;
-- c. Règle les droits de procédure des personnes concernées, notamment la consultation des données ainsi que leur rectification, leur archivage et leur destruction.
+- a. règle les modalités, notamment la responsabilité du traitement des données, le genre de données saisies ainsi que la durée de conservation des données et la collaboration avec les cantons;
+- b. désigne les autorités qui peuvent introduire directement des données dans le RIPOL, celles qui peuvent le consulter et celles auxquelles des données peuvent être communiquées de cas en cas;
+- c. règle les droits de procédure des personnes concernées, notamment la consultation des données ainsi que leur rectification, leur archivage et leur destruction.
 
 [^art_351bis-1]: Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1er juillet 1993 (RO 1993 1988 1992; FF 1990 III 1161).
 [^art_351bis-2]: RS 142.20
-[^art_351bis-3]: La désignation de l’unité administrative a été adaptée selon l’art. 4*a* de l’O du 15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_351bis-3]: Nouvelle teneur selon le ch. I 3 de l'O du 3 nov. 2004 relative à l'adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RO 2004 4655).
+[^art_351bis-4]: Abrogée par le ch. I 3 de l'O du 3 nov. 2004 relative à l'adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1<sup>er</sup> janv. 2005 (RO 2004 4655).
 
 ##### b. Collaboration avec INTERPOL.
 
@@ -4720,11 +4723,11 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 <sup>3</sup> Le Conseil fédéral:
 
-- a. Règle les modalités, notamment la responsabilité en matière de traitement des données, le cercle des personnes touchées et leurs droits de procédure, la conservation des données et la collaboration avec les cantons;
-- b. Désigne les autorités compétentes pour la consultation, la rectification et la destruction des données.
+- a. règle les modalités, notamment la responsabilité en matière de traitement des données, le cercle des personnes touchées et leurs droits de procédure, la conservation des données et la collaboration avec les cantons;
+- b. désigne les autorités compétentes pour la consultation, la rectification et la destruction des données.
 
 [^art_351septies-1]: Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1er juillet 1993 (RO 1993 1988 1992; FF 1990 III 1161).
-[^art_351septies-2]: La désignation de l’unité administrative a été adaptée selon l’art. 4*a* de l’O du 15 juin 1998 sur les publications officielles (RS 170.512.1).
+[^art_351septies-2]: La désignation de l'unité administrative a été adaptée selon l'art. 16 al. 3 de l'O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 ###### d. Système <br>informatisé de gestion et d’indexation de dossiers et de personnes de l’Office fédéral de la police
 
@@ -4858,7 +4861,7 @@ Toute contestation entre la Confédération et un canton ou entre cantons concer
 Lorsqu’une autorité d’instruction constate que des objets pornographiques (art. 197, ch. 3) ont été fabriqués sur le territoire d’un Etat étranger ou qu’ils ont été importés, elle en informera immédiatement le service central institué par l’Office fédéral de la police[^art_358-2] en vue de la répression de la pornographie.
 
 [^art_358-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1991, en vigueur depuis le 1er oct. 1992 (RO 1992 1670 1678; FF 1985 II 1021).
-[^art_358-2]: La désignation de l’unité administrative a été adaptée selon l’art. 4*a* de l’O du 15 juin 1998 sur les publications officielles (RS 170.512.1).
+[^art_358-2]: La désignation de l'unité administrative a été adaptée selon l'art. 16 al. 3 de l'O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 ### Titre quatrièmebis:[^titre_quatrièmebis_avis_concernant_des_i-1] <br>Avis concernant des infractions commises à l’encontre <br>de mineurs
 
@@ -4899,7 +4902,7 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - k. prise et levée de mesures tutélaires ou de mesures de privation de liberté à des fins d’assistance.
 
 [^art_359-1]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 3505 3508; FF 1997 IV 1149).
-[^art_359-2]: La désignation de l’unité administrative a été adaptée selon l’art. 4*a* de l’O du 15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_359-2]: La désignation de l'unité administrative a été adaptée selon l'art. 16 al. 3 de l'O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
 [^art_359-3]: RS 142.20
 [^art_359-4]: [RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1, 1994 1634 ch. I 8.1 2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394, 1998 1582. RO 1999 2262 art. 120 let. a]. Voir actuellement la loi du 26 juin 1998 (RS 142.31).
 [^art_359-5]: RS 741.01
@@ -4940,12 +4943,12 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - b. le Ministère public de la Confédération;
 - c. l’Office fédéral de la police[^art_360bis-2], dans le cadre des enquêtes de police judiciaire;
 - d. le Groupe du personnel de l’armée;
-- e. l’Office fédéral des réfugiés:
-- f. l’Office fédéral de l’immigration, de l’intégration et de l’émigration;
+- e. [^art_360bis-3] l'Office fédéral des migrations:
+- f. ...[^art_360bis-4]
 - g. les autorités cantonales de la police des étrangers;
 - h. les autorités cantonales chargées de la circulation routière;
-- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_360bis-3];
-- j. [^art_360bis-4] l’organe d’exécution du service civil.
+- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_360bis-5];
+- j. [^art_360bis-6] l’organe d’exécution du service civil.
 
 <sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données, étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
 
@@ -4965,9 +4968,11 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - h. la transmission électronique de données à l’Office fédéral de la statistique.
 
 [^art_360bis-1]: Introduit par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 3505 3508; FF 1997 IV 1149).
-[^art_360bis-2]: La désignation de l’unité administrative a été adaptée selon l’art. 4*a* de l’O du 15 juin 1998 sur les publications officielles (RS 170.512.1).
-[^art_360bis-3]: RS 120
-[^art_360bis-4]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+[^art_360bis-2]: La désignation de l'unité administrative a été adaptée selon l'art. 16 al. 3 de l'O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_360bis-3]: Nouvelle teneur selon le ch. I 3 de l'O du 3 nov. 2004 relative à l'adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RO 2004 4655).
+[^art_360bis-4]: Abrogée par le ch. I 3 de l'O du 3 nov. 2004 relative à l'adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1<sup>er</sup> janv. 2005 (RO 2004 4655).
+[^art_360bis-5]: RS 120
+[^art_360bis-6]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
 
 #### Mesures <br>et peines <br>concernant les adolescents
 
@@ -5023,8 +5028,8 @@ A l’exception de la réprimande et de l’amende, les mesures et les peines à
 
 <sup>2</sup> Les cantons conservent le droit d’édicter des dispositions:
 
-- a. Supprimant ou restreignant la responsabilité pénale des membres des autorités législatives des cantons à raison des opinions manifestées au cours des débats de ces autorités;
-- b. Subordonnant la poursuite pénale à l’autorisation préalable d’une autorité non judiciaire et attribuant le pouvoir de juger à une autorité spéciale, en ce qui concerne les crimes ou les délits commis dans l’exercice de leurs fonctions par les membres des autorités supérieures, exécutives ou judiciaires.
+- a. supprimant ou restreignant la responsabilité pénale des membres des autorités législatives des cantons à raison des opinions manifestées au cours des débats de ces autorités;
+- b. subordonnant la poursuite pénale à l’autorisation préalable d’une autorité non judiciaire et attribuant le pouvoir de juger à une autorité spéciale, en ce qui concerne les crimes ou les délits commis dans l’exercice de leurs fonctions par les membres des autorités supérieures, exécutives ou judiciaires.
 
 [^art_366-1]: [RS 1 434. RO 1958 1483 art. 27 let. a]. Actuellement «les dispositions de la loi sur la responsabilité du 14 mars 1958» (RS 170.32).
 [^art_366-2]: [RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe ch. I 414, 2003 2133 annexe ch. 3. RO 2003 3543 annexe ch. I 1]. Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
@@ -5181,7 +5186,7 @@ Si le patronné est expulsé du canton chargé de l’exécution, l’expulsion 
 
 [^art_381-1]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
 [^art_381-2]: RS 312.4
-[^art_381-3]: Introduit par le ch. 1 de l'annexe à la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
+[^art_381-3]: Introduit par le ch. 1 de l’annexe à la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
 
 ### Titre neuvième: Etablissements
 
@@ -5296,18 +5301,18 @@ Les cantons sont tenus de prévoir un recours en révision en faveur du condamn�
 
 <sup>1</sup> Après consultation des cantons, le Conseil fédéral pourra édicter des dispositions concernant:
 
-- a. L’exécution des peines d’ensemble et des peines supplémentaires, ainsi que des peines et mesures simultanément exécutables;
-- b. Le transfert de l’exécution de peines et de mesures à un autre canton;
-- c. La participation des cantons d’origine et de domicile aux frais d’exécution de peines et de mesures;
-- d. La procédure applicable, lorsqu’un délinquant passe d’une classe d’âge à une autre entre le moment de l’infraction et celui du jugement ou au cours de l’exécution de la peine ou de la mesure, de même que s’il a commis des infractions alors qu’il appartenait à des classes d’âge différentes;
-- e. L’exécution, par journées séparées, des arrêts et de la détention de deux semaines au plus, ainsi que l’exécution de la détention dans des institutions ou des camps spéciaux;
-- f. L’exécution des arrêts et de la détention avec incarcération pendant la nuit et le temps libre;
-- g. L’exécution des peines et des mesures infligées aux malades, infirmes et personnes âgées;
-- h. L’élimination des inscriptions du casier judiciaire;
-- i. Le travail et le repos nocturne dans les établissements;
-- k. L’habillement et l’ordinaire dans les établissements;
-- l. Les visites et la correspondance;
-- m. La rémunération du travail et les activités exécutées pendant le temps libre.
+- a. l’exécution des peines d’ensemble et des peines supplémentaires, ainsi que des peines et mesures simultanément exécutables;
+- b. le transfert de l’exécution de peines et de mesures à un autre canton;
+- c. la participation des cantons d’origine et de domicile aux frais d’exécution de peines et de mesures;
+- d. la procédure applicable, lorsqu’un délinquant passe d’une classe d’âge à une autre entre le moment de l’infraction et celui du jugement ou au cours de l’exécution de la peine ou de la mesure, de même que s’il a commis des infractions alors qu’il appartenait à des classes d’âge différentes;
+- e. l’exécution, par journées séparées, des arrêts et de la détention de deux semaines au plus, ainsi que l’exécution de la détention dans des institutions ou des camps spéciaux;
+- f. l’exécution des arrêts et de la détention avec incarcération pendant la nuit et le temps libre;
+- g. l’exécution des peines et des mesures infligées aux malades, infirmes et personnes âgées;
+- h. l’élimination des inscriptions du casier judiciaire;
+- i. le travail et le repos nocturne dans les établissements;
+- k. l’habillement et l’ordinaire dans les établissements;
+- l. les visites et la correspondance;
+- m. la rémunération du travail et les activités exécutées pendant le temps libre.
 
 <sup>2</sup> Sur proposition de l’autorité cantonale compétente, le Conseil fédéral pourra édicter des dispositions spéciales sur la séparation des détenues dans les établissements pour femmes.
 
@@ -5325,21 +5330,21 @@ Les cantons sont tenus de prévoir un recours en révision en faveur du condamn�
 
 <sup>2</sup> Sont notamment abrogés:
 
-- a. Le code pénal fédéral du 4 février 1853[^art_398-1]; la loi fédérale du 30 juillet 1859 concernant les enrôlements pour un service militaire étranger[^art_398-2]; l’arrêté fédéral du 5 juin 1902 concernant la revision partielle de l’art. 67 du code pénal fédéral[^art_398-3]; la loi fédérale du 30 mars 1906 complétant le code pénal en ce qui concerne les crimes anarchistes[^art_398-4]; la loi fédérale du 8 octobre 1936 réprimant les atteintes à l’indépendance de la Confédération[^art_398-5];
-- b. La loi fédérale du 24 juillet 1852 sur l’extradition de malfaiteurs ou d’accusés[^art_398-6]; la loi fédérale du 2 février 1872 complétant la loi fédérale sur l’extradition[^art_398-7]; le concordat des 8 juin 1809 et 8 juillet 1818 relatif aux signalements, poursuites, arrestations et extraditions des criminels, ou accusés, aux frais qui en résultent, aux interrogatoires et à l’évocation de témoins en affaires criminelles et à la restitution des effets volés;
-- c. L’art. 25, ch. 3, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_398-8];
-- d. La loi fédérale du 1er juillet 1922 relative à la conversion de l’amende en emprisonnement[^art_398-9], et toutes dispositions des autres lois fédérales concernant la conversion des amendes;
-- e. Les art. 55 à 59 de la loi fédérale du 24 juin 1902 concernant les installations électriques à faible et à fort courant[^art_398-10];
-- f. Les art. 36, 37, 42, 43, 44, 47, 49 à 52 et 53, al. 2, de la loi fédérale du 8 décembre 1905 sur le commerce des denrées alimentaires et de divers objets usuels[^art_398-11];
-- g. Les art. 30 et 32 de la loi fédérale du 24 juin 1909 sur les poids et mesures[^art_398-12];
-- h. Les art. 66 à 71 de la loi fédérale du 7 avril 1921 sur la Banque nationale suisse[^art_398-13];
-- i. Dans l’art. 38, al. 3, de la loi fédérale du 14 octobre 1922 réglant la correspondance télégraphique et téléphonique[^art_398-14], les mots «et cantonales»;
-- k. Dans la loi fédérale du 2 octobre 1924 sur le Service des postes[^art_398-15]: l’art. 56, al. 1; l’art. 58, en tant qu’il concerne des valeurs postales; l’art. 62, ch. 1, al. 4; à l’art. 63, les mots «et cantonales»;
-- l. La loi fédérale du 19 décembre 1924 concernant l’emploi délictueux d’explosifs et de gaz toxiques[^art_398-16];
-- m. La loi fédérale du 30 septembre 1925 concernant la répression de la traite des femmes et des enfants et la répression de la circulation et du trafic des publications obscènes[^art_398-17];
-- n. Les art. 13 à 18, 23 à 25 et 27 de la loi fédérale du 3 juin 1931 sur la monnaie[^art_398-18];
-- o. Les art. 9, 10, ch. 1 et 4, 19, 20, 21, 27[^art_398-19], al. 2 71, 72, 260, 261, 262, al. 1 et 2, 263, al. 1, 2 et 4, 327 à 330, 335 à 338 de la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_398-20];
-- p. Les art. 1 à 7 de l’arrêté fédéral du 21 juin 1935 tendant à garantir la sûreté de la Confédération[^art_398-21].
+- a. le code pénal fédéral du 4 février 1853[^art_398-1]; la loi fédérale du 30 juillet 1859 concernant les enrôlements pour un service militaire étranger[^art_398-2]; l’arrêté fédéral du 5 juin 1902 concernant la revision partielle de l’art. 67 du code pénal fédéral[^art_398-3]; la loi fédérale du 30 mars 1906 complétant le code pénal en ce qui concerne les crimes anarchistes[^art_398-4]; la loi fédérale du 8 octobre 1936 réprimant les atteintes à l’indépendance de la Confédération[^art_398-5];
+- b. la loi fédérale du 24 juillet 1852 sur l’extradition de malfaiteurs ou d’accusés[^art_398-6]; la loi fédérale du 2 février 1872 complétant la loi fédérale sur l’extradition[^art_398-7]; le concordat des 8 juin 1809 et 8 juillet 1818 relatif aux signalements, poursuites, arrestations et extraditions des criminels, ou accusés, aux frais qui en résultent, aux interrogatoires et à l’évocation de témoins en affaires criminelles et à la restitution des effets volés;
+- c. l’art. 25, ch. 3, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_398-8];
+- d. la loi fédérale du 1er juillet 1922 relative à la conversion de l’amende en emprisonnement[^art_398-9], et toutes dispositions des autres lois fédérales concernant la conversion des amendes;
+- e. les art. 55 à 59 de la loi fédérale du 24 juin 1902 concernant les installations électriques à faible et à fort courant[^art_398-10];
+- f. les art. 36, 37, 42, 43, 44, 47, 49 à 52 et 53, al. 2, de la loi fédérale du 8 décembre 1905 sur le commerce des denrées alimentaires et de divers objets usuels[^art_398-11];
+- g. les art. 30 et 32 de la loi fédérale du 24 juin 1909 sur les poids et mesures[^art_398-12];
+- h. les art. 66 à 71 de la loi fédérale du 7 avril 1921 sur la Banque nationale suisse[^art_398-13];
+- i. dans l’art. 38, al. 3, de la loi fédérale du 14 octobre 1922 réglant la correspondance télégraphique et téléphonique[^art_398-14], les mots «et cantonales»;
+- k. dans la loi fédérale du 2 octobre 1924 sur le Service des postes[^art_398-15]: l’art. 56, al. 1; l’art. 58, en tant qu’il concerne des valeurs postales; l’art. 62, ch. 1, al. 4; à l’art. 63, les mots «et cantonales»;
+- l. la loi fédérale du 19 décembre 1924 concernant l’emploi délictueux d’explosifs et de gaz toxiques[^art_398-16];
+- m. la loi fédérale du 30 septembre 1925 concernant la répression de la traite des femmes et des enfants et la répression de la circulation et du trafic des publications obscènes[^art_398-17];
+- n. les art. 13 à 18, 23 à 25 et 27 de la loi fédérale du 3 juin 1931 sur la monnaie[^art_398-18];
+- o. les art. 9, 10, ch. 1 et 4, 19, 20, 21, 27[^art_398-19], al. 2 71, 72, 260, 261, 262, al. 1 et 2, 263, al. 1, 2 et 4, 327 à 330, 335 à 338 de la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_398-20];
+- p. les art. 1 à 7 de l’arrêté fédéral du 21 juin 1935 tendant à garantir la sûreté de la Confédération[^art_398-21].
 
 [^art_398-1]: [RO II 335, VI 300 art. 5, 19 244, 28 113 art. 227 al. 1 ch. 6; RS 3 295 art. 342 al. 2 ch. 3, 4 798 art. 61, 7 752 art. 69 ch. 4 872 art. 48]
 [^art_398-2]: [RO VI 300]
@@ -5369,14 +5374,14 @@ Les cantons sont tenus de prévoir un recours en révision en faveur du condamn�
 
 Dès l’entrée en vigueur du présent code, les dispositions ci-après de la législation fédérale sont modifiées comme il suit:
 
-- a. L’art. 3, ch. 15, de la loi fédérale du 22 janvier 1892 sur l’extradition aux Etats[^art_399-1] étrangers aura la teneur suivante:
+- a. l’art. 3, ch. 15, de la loi fédérale du 22 janvier 1892 sur l’extradition aux Etats[^art_399-1] étrangers aura la teneur suivante:
 - .. .;
-- b. Dans les art. 39, 40 et 41 de la loi fédérale du 8 décembre 1905 sur le commerce des denrées alimentaires et de divers objets usuels[^art_399-2], la peine privative de liberté sera la peine des arrêts;
-- c. L’art. 11, dernier alinéa, de la loi fédérale du 2 octobre 1924 sur les stupéfiants[^art_399-3] aura la teneur suivante:
+- b. dans les art. 39, 40 et 41 de la loi fédérale du 8 décembre 1905 sur le commerce des denrées alimentaires et de divers objets usuels[^art_399-2], la peine privative de liberté sera la peine des arrêts;
+- c. l’art. 11, dernier alinéa, de la loi fédérale du 2 octobre 1924 sur les stupéfiants[^art_399-3] aura la teneur suivante:
 - .. .;
-- d. L’art. 262, al. 3, de la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_399-4] aura la teneur suivante:
+- d. l’art. 262, al. 3, de la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_399-4] aura la teneur suivante:
 - .. .
-- e. L’art. 263, al. 3, de la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_399-5] aura la teneur suivante:
+- e. l’art. 263, al. 3, de la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_399-5] aura la teneur suivante:
 - .. .
 
 [^art_399-1]: [RS 3 501. RO 1982 846 art. 109 al. 1]
