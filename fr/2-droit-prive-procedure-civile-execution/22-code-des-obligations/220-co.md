@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030601/fr"
-version_date: "2003-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20040101/fr"
+version_date: "2004-01-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 3 juin 2003)
+du 30 mars 1911 (Etat le 22 décembre 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2477,7 +2477,7 @@ Les dispositions suivantes de la loi du 23 mars 2001 sur le crédit à la consom
 
 [^art_228-1]: Nouvelle teneur selon le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
 [^art_228-2]: RS 221.214.1
-[^art_228-3]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 al. 1 LREC - RS 171.11).
+[^art_228-3]: Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
 
 ##### D. Enchères
 
@@ -2842,7 +2842,7 @@ Le locataire doit payer le loyer et, le cas échéant, les frais accessoires, à
 
 <sup>1</sup> Le locataire est tenu d’user de la chose avec le soin nécessaire.
 
-<sup>2</sup> S’il s’agit d’un immeuble, il est tenu d’avoir pour les per sonnes habitant la maison et les voisins les égards qui leur sont dus.
+<sup>2</sup> S’il s’agit d’un immeuble, il est tenu d’avoir pour les personnes habitant la maison et les voisins les égards qui leur sont dus.
 
 <sup>3</sup> Lorsque le maintien du bail est devenu insupportable pour le bailleur ou les personnes habitant la maison parce que le locataire, nonobstant une protestation écrite du bailleur, persiste à enfreindre son devoir de diligence ou à manquer d’égards envers les voisins, le bailleur peut résilier le contrat avec effet immédiat; les baux d’habitations et de locaux commerciaux peuvent être résiliés moyennant un délai de congé minimum de 30 jours pour la fin d’un mois.
 
@@ -3800,7 +3800,7 @@ L’article 265 est applicable par analogie à la compensation de créances déc
 
 En cas de décès du fermier, ses héritiers, de même que le bailleur, peuvent résilier le contrat en observant le délai de congé légal pour le prochain terme légal.
 
-##### IV. Forme du congé pour les habitations et les locaux com- <br>merciaux
+##### IV. Forme du congé pour les habitations et les locaux <br>commerciaux
 
 ###### Art. 298
 
@@ -4757,7 +4757,7 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 
 [^art_336c-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 [^art_336c-2]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RS 824.0).
-[^art_336c-3]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
+[^art_336c-3]: Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
 [^art_336c-4]: Corrigé par la Commission de rédaction le 10 nov. 1988.
 
 ###### b. Par le travailleur
@@ -4971,13 +4971,15 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 <sup>4</sup> Dans ces litiges, le juge établit d’office les faits et apprécie librement les preuves.[^art_343-3]
 
-[^art_343-1]: Abrogé
+[^art_343-1]: Abrogé par le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 [^art_343-2]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er juin 2001 (RO 2001 1048 1049; FF 2000 3261 4497).
 [^art_343-3]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
 #### Chapitre II: <br>Des contrats individuels de travail de caractère spécial
 
-##### A. Du contrat d’apprentissage
+##### A.[^a_du_contrat_d_apprentissage-1] Du contrat d’apprentissage
+
+[^a_du_contrat_d_apprentissage-1]: Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 13 déc. 2002 sur la formation professionnelle, en vigueur depuis le 1er janv. 2004 (RS 412.10).
 
 ###### I. Définition et formation
 
@@ -4985,43 +4987,45 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 ###### Art. 344
 
-Par le contrat d’apprentissage, le maître d’apprentissage s’engage à former l’apprenti à l’exercice d’une profession déterminée conformément aux règles du métier, et l’apprenti à travailler au service du maître d’apprentissage pour acquérir cette formation.
+Par le contrat d’apprentissage, l’employeur s’engage à former la <br>personne en formation à l’exercice d’une activité professionnelle déterminée, conformément aux règles du métier, et la personne en formation s’engage à travailler au service de l’employeur pour acquérir cette formation.
 
-###### 2. Formation et objet
+###### 2. Formation et projet
 
 ###### Art. 344*a*
 
 <sup>1</sup> Le contrat d’apprentissage n’est valable que s’il est passé par écrit.
 
-<sup>2</sup> Le contrat règle la nature et la durée de la formation professionnelle, le salaire, le temps d’essai, l’horaire de travail et les vacances; le temps d’essai ne doit pas être inférieur à un mois, ni supérieur à trois mois.
+<sup>2</sup> Le contrat règle la nature et la durée de la formation professionnelle, le salaire, le temps d’essai, l’horaire de travail et les vacances.
 
-<sup>3</sup> Le contrat peut contenir d’autres clauses, notamment sur la fourniture des instruments de travail, la contribution aux frais de logement et d’entretien, le paiement de primes d’assurances ou d’autres prestations des parties.
+<sup>3</sup> Le temps d’essai ne doit pas être inférieur à un mois ni supérieur à trois mois. S’il n’est pas fixé dans le contrat, il est de trois mois.
 
-<sup>4</sup> Les accords qui portent atteinte à la libre décision de l’apprenti quant à son activité professionnelle après l’apprentissage sont nuls.
+<sup>4</sup> Avant l’expiration du temps d’essai, ce dernier peut exceptionnellement être prolongé jusqu’à six mois, d’entente entre les parties et avec l’approbation des autorités cantonales.
+
+<sup>5</sup> Le contrat peut contenir d’autres clauses, notamment sur la fourniture des instruments de travail, la contribution aux frais de logement et d’entretien, le paiement de primes d’assurances ou d’autres prestations des parties.
+
+<sup>6</sup> Les accords qui portent atteinte à la libre décision de la personne en formation quant à son activité professionnelle après l’apprentissage sont nuls.
 
 ###### II. Effets
 
-###### 1. Obligations spéciales de l’apprenti et de son représentant légal
+###### 1. Obligations spéciales de la personne en formation et de son représentant légal
 
 ###### Art. 345
 
-<sup>1</sup> L’apprenti fait tous ses efforts pour atteindre le but de l’apprentissage.
+<sup>1</sup> La personne en formation s’efforce d’atteindre le but de l’appren-tissage.
 
-<sup>2</sup> Le représentant légal de l’apprenti appuie de son mieux le maître d’apprentissage dans sa tâche et favorise la bonne entente entre celui-ci et l’apprenti.
+<sup>2</sup> Le représentant légal de la personne en formation appuie de son mieux l’employeur dans sa tâche et favorise la bonne entente entre celui-ci et la personne en formation.
 
-###### 2. Obligations spéciales <br>du maître d’apprentissage
+###### 2. Obligations spéciales <br>de l’employeur
 
 ###### Art. 345*a*
 
-<sup>1</sup> Le maître d’apprentissage forme lui-même l’apprenti; toutefois, il peut confier sous sa responsabilité la formation de l’apprenti à un remplaçant ayant les capacités professionnelles et les qualités personnelles nécessaires.
+<sup>1</sup> L’employeur veille à ce que la personne en formation soit formée sous la responsabilité d’une personne du métier ayant les capacités professionnelles et les qualités personnelles nécessaires.
 
-<sup>2</sup> Il laisse à l’apprenti, sans réduction de salaire, le temps nécessaire pour suivre l’enseignement professionnel et subir l’examen de fin d’apprentissage.
+<sup>2</sup> Il laisse à la personne en formation, sans réduction de salaire, le temps nécessaire pour suivre les cours de l’école professionnelle et les cours interentreprises, et pour passer l’examen de fin d’apprentissage.
 
-<sup>3</sup> Il accorde à l’apprenti, jusqu’à l’âge de 20 ans révolus, au moins cinq semaines de vacances par année d’apprentissage.[^art_345a-1]
+<sup>3</sup> Il accorde à la personne en formation, jusqu’à l’âge de 20 ans révolus, au moins cinq semaines de vacances par année d’apprentissage.
 
-<sup>4</sup> Il ne peut occuper l’apprenti à des travaux étrangers à la profession envisagée et à des travaux aux pièces ou à la tâche que s’ils sont en relation avec l’exercice de la profession et si la formation de l’apprenti n’en est pas compromise.
-
-[^art_345a-1]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1984 (RO 1984 580 581: FF 1982 III 177).
+<sup>4</sup> Il ne peut occuper la personne en formation à des travaux étrangers à l’activité professionnelle envisagée et à des travaux aux pièces ou à la tâche que s’ils sont en relation avec l’exercice de la profession et que sa formation n’est pas compromise.
 
 ###### III. Fin du <br>contrat
 
@@ -5029,23 +5033,21 @@ Par le contrat d’apprentissage, le maître d’apprentissage s’engage à for
 
 ###### Art. 346
 
-<sup>1</sup> Pendant le temps d’essai, le contrat d’apprentissage peut être résilié en tout temps moyennant un délai de congé de sept jours.[^art_346-1]
+<sup>1</sup> Pendant le temps d’essai, le contrat d’apprentissage peut être résilié en tout temps moyennant un délai de congé de sept jours.
 
-<sup>2</sup> Le contrat d’apprentissage peut être résilié immédiatement pour de justes motifs au sens de l’article 337, notamment:
+<sup>2</sup> Le contrat d’apprentissage peut être résilié immédiatement pour de justes motifs au sens de l’art. 337, notamment:
 
-- a. Si le maître d’apprentissage ou son remplaçant n’a pas les capacités professionnelles ou les qualités personnelles nécessaires à la formation de l’apprenti;
-- b. Si l’apprenti n’a pas les aptitudes physiques ou intellectuelles indispensables à sa formation ou si sa santé ou sa moralité est compromise;
-- c. Si la formation de l’apprenti ne peut pas être achevée ou ne peut l’être que dans des conditions essentiellement différentes de celles qui avaient été prévues.
-
-[^art_346-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
+- a. si la personne responsable de la formation n’a pas les capacités professionnelles ou les qualités personnelles nécessaires pour former la personne en formation;
+- b. i la personne en formation n’a pas les aptitudes physiques ou intellectuelles indispensables à sa formation ou si sa santé ou sa moralité est compromise; la personne en formation et, le cas échéant, ses représentants légaux, doivent être entendus au préalable;
+- c. si la formation ne peut être achevée ou ne peut l’être que dans des conditions essentiellement différentes de celles qui avaient été prévues.
 
 ###### 2. Certificat d’apprentissage
 
 ###### Art. 346*a*
 
-<sup>1</sup> Le maître d’apprentissage délivre à l’apprenti, au terme de l’apprentissage, un certificat indiquant la profession apprise et la durée de l’apprentissage.
+<sup>1</sup> L’employeur délivre à la personne en formation, au terme de l’apprentissage, un certificat indiquant l’activité professionnelle apprise et la durée de l’apprentissage.
 
-<sup>2</sup> A la demande de l’apprenti ou de son représentant légal, le certificat porte aussi sur les aptitudes, le travail et la conduite de l’apprenti.
+<sup>2</sup> A la demande de la personne en formation ou de son représentant légal, le certificat porte aussi sur les aptitudes, le travail et la conduite de la personne en formation.
 
 ##### B. Du contrat d’engagement des voyageurs de commerce
 
@@ -5390,7 +5392,7 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 
 <sup>2</sup> Les salaires minimaux ne doivent pas être contraires à l’intérêt général et ne doivent pas léser les intérêts légitimes d’autres branches économiques ou d’autres milieux de la population. Ils doivent tenir équitablement compte des intérêts des minorités dans les branches économiques ou professions concernées, quand ces intérêts résultent de la diversité des conditions régionales et des entreprises.
 
-[^art_360a-1]: Introduit par le ch. 2 de l'annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RS 823.20).
+[^art_360a-1]: Introduit par le ch. 2 de l’annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RS 823.20).
 
 ###### 2. Commissions tripartites
 
@@ -5406,7 +5408,7 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 
 <sup>5</sup> Afin qu’elles soient en mesure de remplir leurs tâches, les commissions tripartites ont, dans les entreprises, le droit d’obtenir des renseignements et de consulter tout document nécessaire à l’exécution de l’enquête. En cas de litige, une autorité désignée à cet effet par la Confédération ou par le canton tranche.
 
-[^art_360b-1]: Introduit par le ch. 2 de l'annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RS 823.20).
+[^art_360b-1]: Introduit par le ch. 2 de l’annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RS 823.20).
 
 ###### 3. Secret de fonction
 
@@ -5416,7 +5418,7 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 
 <sup>2</sup> Cette obligation subsiste après la fin de leur activité au sein de la commission tripartite.
 
-[^art_360c-1]: Introduit par le ch. 2 de l'annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RS 823.20).
+[^art_360c-1]: Introduit par le ch. 2 de l’annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RS 823.20).
 
 ###### 4. Effets
 
@@ -5426,7 +5428,7 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 
 <sup>2</sup> Il ne peut pas être dérogé à un contrat-type de travail au sens de l’art. 360*a* en défaveur du travailleur.
 
-[^art_360d-1]: Introduit par le ch. 2 de l'annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RS 823.20).
+[^art_360d-1]: Introduit par le ch. 2 de l’annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RS 823.20).
 
 ###### 5. Qualité pour agir des associations
 
@@ -5434,15 +5436,15 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 
 Les associations représentant les employeurs ou les travailleurs peuvent ouvrir une action tendant à faire constater le respect ou le non-respect du contrat-type de travail au sens de l’art. 360*a*.
 
-[^art_360e-1]: Introduit par le ch. 2 de l'annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RS 823.20).
+[^art_360e-1]: Introduit par le ch. 2 de l’annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RS 823.20).
 
-###### 6. Communi- <br>cation
+###### 6. Communication
 
 ###### Art. 360*f*[^art_360f-1]
 
 Les cantons qui édictent un contrat-type de travail en application de l’art. 360*a* en font tenir un exemplaire à l’office fédéral compétent[^art_360f-2].
 
-[^art_360f-1]: Introduit par le ch. 2 de l'annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RS 823.20).
+[^art_360f-1]: Introduit par le ch. 2 de l’annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RS 823.20).
 [^art_360f-2]: Actuellement Secrétariat d’Etat à l’économie (seco).
 
 #### Chapitre IV: Dispositions impératives
@@ -9094,7 +9096,7 @@ L’annexe contient les informations suivantes:
 <sup>2</sup> Sont réputés actionnaires importants, les actionnaires et les groupes d’actionnaires liés par des conventions de vote, dont la participation dépasse 5 pour cent de l’ensemble des voix. Si une limite inférieure en pour-cent de la propriété en actions nominatives (art. 685*d*, 1er al.) est fixée par les statuts, cette limite est déterminante pour l’obligation de publier.
 
 [^art_663c-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-[^art_663c-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
+[^art_663c-2]: Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
 
 ###### VI. Rapport <br>annuel
 
@@ -9495,7 +9497,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 <sup>3</sup> Si des actions nominatives cotées[^art_685d-2] en bourse ont été acquises par succession, partage successoral ou en vertu du régime matrimonial, l’acquéreur ne peut pas être refusé comme actionnaire.
 
 [^art_685d-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-[^art_685d-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
+[^art_685d-2]: Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
 
 ###### b. Obligation d’annoncer
 
@@ -10129,7 +10131,7 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 <sup>2</sup> Le conseil d’administration peut répartir entre ses membres, pris individuellement ou groupés en comités, la charge de préparer et d’exécuter ses décisions ou de surveiller certaines affaires. Il veille à ce que ses membres soient convenablement informés.
 
 [^art_716a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-[^art_716a-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
+[^art_716a-2]: Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
 
 ###### 3. Délégation <br>de la gestion
 
