@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Fedlex (official publication of federal law)
+    url: https://www.fedlex.admin.ch
+    about: The legally binding federal text. Errors that are also on Fedlex are fixed there.
+  - name: LexFind (the cantons' collections)
+    url: https://www.lexfind.ch
+    about: Links to each canton's official collection, where its law is binding.
+  - name: Security issue
+    url: https://github.com/P6g9YHK6/lex-helvetica/security/advisories/new
+    about: Report vulnerabilities privately, not as an issue.

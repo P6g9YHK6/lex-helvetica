@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Lex Helvetica: Swiss federal and cantonal law as git history"
+type: dataset
+authors:
+  - name: "P6g9YHK6"
+url: "https://github.com/P6g9YHK6/lex-helvetica"
+repository: "https://github.com/P6g9YHK6/lex-helvetica"
+license: MPL-2.0
+abstract: >-
+  The Classified Compilation of Swiss federal law (SR) with every version provided by Fedlex,
+  and the systematic collections of the 26 cantons (LexWork, LexFind), as git repositories in
+  German, French, Italian, Romansh and English. Each commit is one amending act of the Official
+  Compilation (AS) or one cantonal change, dated to its entry into force.
+keywords:
+  - Swiss law
+  - Fedlex
+  - cantonal law
+  - legislation
+  - open data
+  - git
