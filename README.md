@@ -37,8 +37,8 @@ Laws are text that changes over time, and git is the best tool there is for text
 |---|---|---|---|---|
 | [de/](de) | Deutsch | 1900+ | 1632 | [lex-helvetica-de](https://github.com/P6g9YHK6/lex-helvetica-de) |
 | [fr/](fr) | Français | 980+ | 1564 | [lex-helvetica-fr](https://github.com/P6g9YHK6/lex-helvetica-fr) |
-| [it/](it) | Italiano | 620+ | 1875 | [lex-helvetica-it](https://github.com/P6g9YHK6/lex-helvetica-it) |
-| [rm/](rm) | Rumantsch | 29 | 1904 | [lex-helvetica-rm](https://github.com/P6g9YHK6/lex-helvetica-rm) |
+| [it/](it) | Italiano | 630+ | 1875 | [lex-helvetica-it](https://github.com/P6g9YHK6/lex-helvetica-it) |
+| [rm/](rm) | Rumantsch | 30 | 1904 | [lex-helvetica-rm](https://github.com/P6g9YHK6/lex-helvetica-rm) |
 | [en/](en) | English | 0 | - | [lex-helvetica-en](https://github.com/P6g9YHK6/lex-helvetica-en) |
 
 ## Quick start
