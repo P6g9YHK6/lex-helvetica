@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20020701/de"
-version_date: "2002-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030101/de"
+version_date: "2003-01-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 25. Juni 2002)
+vom 30. März 1911 (Stand am 10. Dezember 2002)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1632,7 +1632,9 @@ Wird eine Bedingung in der Absicht beigefügt, eine widerrechtliche oder unsittl
 
 <sup>1</sup> Die Abrede, dass Teilzahlungen im Falle des Rücktrittes dem Gläubiger verbleiben sollen, ist nach den Vorschriften über die Konventionalstrafe zu beurteilen.
 
-<sup>2</sup> Die Vorschriften über das Abzahlungsgeschäft bleiben vorbehalten.
+<sup>2</sup> …[^art_162-1]
+
+[^art_162-1]: Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit (SR 221.214.1).
 
 ###### II. Höhe, Ungültigkeit und Herabsetzung der Strafe
 
@@ -2287,151 +2289,33 @@ Im übrigen finden auf den Grundstückkauf die Bestimmungen über den Fahrniskau
 
 <sup>2</sup> Ebenso gilt der Kauf als genehmigt, wenn der Käufer den Preis ohne Vorbehalt ganz oder zum Teile bezahlt oder über die Sache in anderer Weise verfügt, als es zur Prüfung nötig ist.
 
+##### C. Teilzahlungsgeschäfte
+
+###### I. ...
+
 ###### Art. 226[^art_226-1]
 
 [^art_226-1]: Aufgehoben durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523).
 
-##### C. Teilzahlungsgeschäfte
+###### Art. 226*a*–226*d*[^art_226a-1]
 
-###### I. Der Abzahlungsvertrag
+[^art_226a-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit (SR 221.214.1).
 
-###### 1. Begriff, Form und Inhalt
+###### Art. 226*e*[^art_226e-1]
 
-###### Art. 226*a*[^art_226a-1]
+[^art_226e-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990 (AS 1991 974; BBl 1989 III 1233, 1990 I 120).
 
-<sup>1</sup> Beim Kauf auf Abzahlung verpflichtet sich der Verkäufer, dem Käufer eine bewegliche Sache vor der Zahlung des Kaufpreises zu übergeben, und der Käufer, den Kaufpreis in Teilzahlungen zu entrichten.
+###### Art. 226*f* –226*k*[^art_226f-1]
 
-<sup>2</sup> Der Abzahlungsvertrag bedarf zu seiner Gültigkeit der schriftlichen Form. Wird er vom Verkäufer gewerbsmässig abgeschlossen, so hat er folgende Angaben zu enthalten:
+[^art_226f-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit (SR 221.214.1).
 
-- 1. den Namen und den Wohnsitz der Parteien;
-- 2. den Gegenstand des Kaufes;
-- 3. den Preis bei sofortiger Barzahlung;
-- 4. den Teilzahlungszuschlag in Franken;
-- 5. den Gesamtkaufpreis;
-- 6. jede andere dem Käufer obliegende Leistung in Geld oder Waren;
-- 7. die Höhe und Fälligkeit der Anzahlung und der Raten sowie deren Zahl;
-- 8. das Recht des Käufers, innert fünf Tagen den Verzicht auf den Vertragsabschluss zu erklären;
-- 9. [^art_226a-2] die allfällige Vereinbarung eines Eigentumsvorbehaltes oder einer Abtretung der Kaufpreisforderung;
-- 10. den bei der Stundung oder beim Verzug geforderten Zins;
-- 11. den Ort und das Datum der Vertragsunterzeichnung.
+###### Art. 226*l*[^art_226l-1]
 
-<sup>3</sup> Werden der Kaufgegenstand, die Höhe der Anzahlung, der Barkaufpreis oder der Gesamtkaufpreis nicht angegeben, so ist der Vertrag ungültig, ebenso wenn er das Recht des Käufers, unter den in Artikel 226*c* genannten Bedingungen auf den Abschluss zu verzichten, nicht aufführt.
-
-[^art_226a-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
-[^art_226a-2]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1991 (AS 1991 974 975; BBl 1989 III 1233, 1990 I 120).
-
-###### 2. Zustimmung des Ehegatten bzw. des gesetzlichen Vertreters
-
-###### Art. 226*b*[^art_226b-1]
-
-<sup>1</sup> Ist der Käufer verheiratet, so bedarf der Abzahlungsvertrag zu seiner Gültigkeit der schriftlichen Zustimmung des Ehegatten, falls die Ehegatten einen gemeinsamen Haushalt führen und die Verpflichtung 1000 Franken übersteigt.
-
-<sup>2</sup> Ist der Käufer minderjährig, so bedarf der Abzahlungsvertrag zu seiner Gültigkeit der schriftlichen Zustimmung des gesetzlichen Vertreters.
-
-<sup>3</sup> Die Zustimmung ist in beiden Fällen spätestens bei der Unterzeichnung des Vertrages durch den Käufer abzugeben.
-
-[^art_226b-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
-
-###### 3. Inkrafttreten, Verzichtserklärung
-
-###### Art. 226*c*[^art_226c-1]
-
-<sup>1</sup> Der Abzahlungsvertrag tritt für den Käufer erst fünf Tage nach Erhalt eines beidseitig unterzeichneten Vertragsdoppels in Kraft. Innerhalb dieser Frist kann der Käufer dem Verkäufer schriftlich seinen Verzicht auf den Vertragsabschluss erklären. Ein im voraus erklärter Verzicht auf dieses Recht ist unverbindlich. Die Postaufgabe der Verzichtserklärung am letzten Tag der Frist genügt.
-
-<sup>2</sup> Liefert der Verkäufer vor Ablauf der in Absatz 1 genannten Frist, so darf der Käufer die Kaufsache nur zur üblichen Prüfung benützen, ansonst der Vertrag in Rechtskraft erwächst.
-
-<sup>3</sup> Verzichtet der Käufer auf den Vertragsabschluss, so darf von ihm kein Reugeld verlangt werden.
-
-[^art_226c-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
-
-###### 4. Rechte <br>und Pflichten <br>der Parteien
-
-###### a. Anzahlungspflicht und <br>Vertragsdauer
-
-###### Art. 226*d*[^art_226d-1]
-
-<sup>1</sup> Der Käufer ist verpflichtet, spätestens bei der Übergabe der Kaufsache mindestens einen Fünftel des Barkaufpreises zu bezahlen und die Restschuld innerhalb von zweieinhalb Jahren seit Vertragsabschluss zu tilgen.
-
-<sup>2</sup> Der Bundesrat wird ermächtigt, in einer Verordnung[^art_226d-2]die gesetzliche Mindestanzahlung je nach der Art des Kaufgegenstandes bis auf 10 Prozent des Barkaufpreises herabzusetzen oder bis auf 35 Prozent zu erhöhen und die gesetzliche Höchstdauer des Vertrages bis auf anderthalb Jahre zu verkürzen oder bis auf fünf Jahre zu verlängern.
-
-<sup>3</sup> Leistet der Verkäufer, ohne die volle gesetzliche Mindestanzahlung erhalten zu haben, so verliert er den Anspruch auf den nicht geleisteten Teil derselben. Jede Abrede, wonach Teilzahlungen erst nach Ablauf der gesetzlichen Höchstdauer des Vertrages zu leisten sind, ist ungültig, es sei denn, sie erfolge, weil sich die wirtschaftliche Lage des Käufers seit Vertragsabschluss wesentlich zu dessen Ungunsten verändert hat.
-
-<sup>4</sup> Erhöhungen des Kaufpreises zum Ausgleich eines Verzichts auf die Anzahlung sind ungültig.
-
-[^art_226d-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
-[^art_226d-2]: Siehe heute die V vom 23. April 1975 über die Mindestanzahlung und die Höchstdauer beim Abzahlungsvertrag (SR 221.211.43).
-
-###### b. ...
-
-###### Art. 226*e*
-
-###### c. Einreden <br>des Käufers
-
-###### Art. 226*f*[^art_226f-1]
-
-<sup>1</sup> Der Käufer kann auf das Recht, seine Forderungen aus dem Abzahlungsvertrag mit den Forderungen des Verkäufers zu verrechnen, nicht im voraus verzichten.
-
-<sup>2</sup> Die Einreden des Käufers hinsichtlich der Kaufpreisforderung können bei einer Abtretung weder beschränkt noch aufgehoben werden.
-
-[^art_226f-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523). Für die Art. 226f-226k siehe Art. 3 SchlB Änd. vom 23. März 1962 am Schluss des OR.
-
-###### d. Barauskauf
-
-###### Art. 226*g*[^art_226g-1]
-
-Der Käufer kann die Restschuld jederzeit durch eine einmalige Zahlung begleichen, sofern er hiefür keine Akzepte begeben hat. Zuschläge jeder Art zum Barkaufpreis, die nach der Dauer des Vertrages bemessen werden, sind entsprechend der Verkürzung der Vertragsdauer um mindestens die Hälfte zu ermässigen.
-
-[^art_226g-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523). Für die Art. 226f-226k siehe Art. 3 SchlB Änd. vom 23. März 1962 am Schluss des OR.
-
-###### 5. Verzug <br>des Käufers
-
-###### a. Wahlrecht <br>des Verkäufers
-
-###### Art. 226*h*[^art_226h-1]
-
-<sup>1</sup> Befindet sich der Käufer mit der Anzahlung im Verzug, so ist der Verkäufer nur berechtigt, entweder die Anzahlung zu fordern oder vom Vertrag zurückzutreten.
-
-<sup>2</sup> Befindet sich der Käufer mit Teilzahlungen im Verzug, so kann der Verkäufer entweder die fälligen Teilzahlungen oder den Restkaufpreis in einer einmaligen Zahlung fordern oder vom Vertrag zurücktreten. Den Restkaufpreis fordern oder vom Vertrag zurücktreten kann er jedoch nur, wenn er sich dies ausdrücklich vorbehalten hat und wenn der Käufer sich mit wenigstens zwei Teilzahlungen, die zusammen mindestens einen Zehntel des Gesamtkaufpreises ausmachen, oder mit einer einzigen Teilzahlung, die mindestens einen Viertel des Gesamtkaufpreises ausmacht, oder mit der letzten Teilzahlung im Verzug befindet.
-
-<sup>3</sup> Der Verkäufer hat dem Käufer eine Frist von mindestens 14 Tagen zu setzen, bevor er den Restkaufpreis fordern oder den Rücktritt erklären kann.
-
-[^art_226h-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523). Für die Art. 226f-226k siehe Art. 3 SchlB Änd. vom 23. März 1962 am Schluss des OR.
-
-###### b. Rücktritt
-
-###### Art. 226*i*[^art_226i-1]
-
-<sup>1</sup> Tritt der Verkäufer beim Verzug des Käufers nach der Lieferung der Kaufsache vom Vertrag zurück, so ist jeder Teil verpflichtet, die empfangenen Leistungen zurückzuerstatten. Der Verkäufer hat überdies Anspruch auf einen angemessenen Mietzins und eine Entschädigung für ausserordentliche Abnützung der Sache. Er kann jedoch nicht mehr fordern, als er bei der rechtzeitigen Erfüllung des Vertrages erhielte.
-
-<sup>2</sup> Tritt der Verkäufer zurück, bevor die Kaufsache geliefert ist, so kann er vom Käufer nur einen angemessenen Kapitalzins sowie Ersatz für eine seit Vertragsabschluss eingetretene Wertverminderung der Kaufsache beanspruchen. Eine allfällige Konventionalstrafe darf 10 Prozent des Barkaufpreises nicht übersteigen.
-
-[^art_226i-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523). Für die Art. 226f-226k siehe Art. 3 SchlB Änd. vom 23. März 1962 am Schluss des OR.
-
-###### c. Stundung durch den <br>Richter
-
-###### Art. 226*k*[^art_226k-1]
-
-Befindet sich der Käufer im Verzug, so ist der Richter befugt, ihm Zahlungserleichterungen zu gewähren und dem Verkäufer die Rücknahme der Kaufsache zu verweigern, wenn der Käufer Gewähr dafür bietet, dass er seine Verpflichtungen erfüllen wird, und dem Verkäufer aus der Neuregelung kein Nachteil erwächst.
-
-[^art_226k-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523). Für die Art. 226f-226k siehe Art. 3 SchlB Änd. vom 23. März 1962 am Schluss des OR.
-
-###### 6. ...
-
-###### Art. 226*l*
-
-###### 7. Geltungsbereich
+[^art_226l-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### Art. 226*m*[^art_226m-1]
 
-<sup>1</sup> Die vorstehenden Bestimmungen gelten für alle Rechtsgeschäfte und Verbindungen von solchen, insbesondere für Miet-Kauf-Verträge, soweit die Parteien damit die gleichen wirtschaftlichen Zwecke wie bei einem Kauf auf Abzahlung verfolgen, gleichgültig, welcher Rechtsform sie sich dabei bedienen.
-
-<sup>2</sup> Diese Vorschriften sind sinngemäss anzuwenden für die Gewährung von Darlehen zum Erwerb beweglicher Sachen, wenn der Verkäufer dem Darleiher die Kaufpreisforderung mit oder ohne Eigentumsvorbehalt abtritt oder wenn Verkäufer und Darleiher in anderer Weise zusammenwirken, um dem Käufer die Kaufsache gegen eine nachträgliche Leistung des Entgeltes in Teilzahlungen zu verschaffen. Der Darlehensvertrag hat insbesondere die in Artikel 226*a* Absatz 2 genannten Angaben zu enthalten, jedoch anstelle des Bar- und des Gesamtkaufpreises den Nennwert und den Gesamtbetrag des Darlehens anzuführen.
-
-<sup>3</sup> Barkäufe in Verbindung mit Teilzahlungsdarlehen unterstehen nicht den Vorschriften über den Abzahlungsvertrag, wenn die gesetzliche Mindestanzahlung beim Darleiher geleistet und der Barkaufpreis ohne Zuschlag beim Kaufabschluss getilgt wird.
-
-<sup>4</sup> Ist der Käufer im Handelsregister als Firma oder als Zeichnungsberechtigter einer Einzelfirma oder einer Handelsgesellschaft eingetragen, oder bezieht sich der Kauf auf Gegenstände, die nach ihrer Beschaffenheit vorwiegend für einen Gewerbebetrieb oder vorwiegend für berufliche Zwecke bestimmt sind, oder betragen der Gesamtkaufpreis höchstens 200 Franken und die Vertragsdauer höchstens sechs Monate, oder ist der Gesamtkaufpreis in weniger als vier Teilzahlungen, die Anzahlung inbegriffen, zu begleichen, so finden nur die Artikel 226*h* Absatz 2, 226*i* Absatz 1 und 226*k* Anwendung.
-
-[^art_226m-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
+[^art_226m-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit (SR 221.214.1).
 
 ###### Art. 227[^art_227-1]
 
@@ -2453,11 +2337,12 @@ Befindet sich der Käufer im Verzug, so ist der Richter befugt, ihm Zahlungserle
 - 4. die Zahl, die Höhe und die Fälligkeit der Vorauszahlungen sowie die Vertragsdauer;
 - 5. die zur Entgegennahme der Vorauszahlungen befugte Bank;
 - 6. den dem Käufer geschuldeten Zins;
-- 7. das Recht des Käufers, innert fünf Tagen den Verzicht auf den Vertragsabschluss zu erklären;
+- 7. [^art_227a-2] das Recht des Käufers, innert sieben Tagen den Verzicht auf den Vertragsabschluss zu erklären;
 - 8. das Recht des Käufers, den Vertrag zu kündigen, sowie das dabei zu zahlende Reugeld;
 - 9. den Ort und das Datum der Vertragsunterzeichnung.
 
 [^art_227a-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
+[^art_227a-2]: Fassung gemäss Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1).
 
 ###### 2. Rechte und Pflichten der <br>Parteien
 
@@ -2481,11 +2366,13 @@ Befindet sich der Käufer im Verzug, so ist der Richter befugt, ihm Zahlungserle
 
 <sup>1</sup> Der Käufer ist berechtigt, jederzeit gegen Zahlung des ganzen Kaufpreises die Übergabe der Kaufsache zu verlangen; er hat dabei dem Verkäufer die üblichen Lieferfristen einzuräumen, wenn dieser die Kaufsache erst beschaffen muss.
 
-<sup>2</sup> Der Verkäufer darf dem Käufer die Kaufsache nur übergeben, wenn die Vorschriften über den Abzahlungsvertrag eingehalten werden.
+<sup>2</sup> …[^art_227c-2]
 
-<sup>3</sup> Hat der Käufer mehrere Sachen gekauft oder sich das Recht zur Auswahl vorbehalten, so ist er befugt, nach Leistung der in Artikel 226*d* vorgesehenen Mindestanzahlung die Ware in Teillieferungen abzurufen, es sei denn, es handle sich um eine Sachgesamtheit. Ist nicht der ganze Kaufpreis beglichen worden, so kann der Verkäufer nur dann zu Teillieferungen verhalten werden, wenn ihm 10 Prozent der Restforderung als Sicherheit verbleiben.
+<sup>3</sup> Hat der Käufer mehrere Sachen gekauft oder sich das Recht zur Auswahl vorbehalten, so ist er befugt, die Ware in Teillieferungen abzurufen, es sei denn, es handle sich um eine Sachgesamtheit. Ist nicht der ganze Kaufpreis beglichen worden, so kann der Verkäufer nur dann zu Teillieferungen verpflichtet werden, wenn ihm 10 Prozent der Restforderung als Sicherheit verbleiben.[^art_227c-3]
 
 [^art_227c-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
+[^art_227c-2]: Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit (SR 221.214.1).
+[^art_227c-3]: Fassung gemäss Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1).
 
 ###### c. Zahlung des Kaufpreises
 
@@ -2537,13 +2424,15 @@ Bei einem überjährigen oder auf unbestimmte Zeit abgeschlossenen Vertrag ist d
 
 <sup>1</sup> Beim Verzug des Käufers mit einer oder mehreren Vorauszahlungen kann der Verkäufer lediglich die fälligen Raten fordern; sind jedoch zwei Vorauszahlungen, die zusammen mindestens einen Zehntel der Gesamtforderung ausmachen, oder ist eine einzige Vorauszahlung, die mindestens einen Viertel der Gesamtforderung ausmacht, oder ist die letzte Vorauszahlung verfallen, so ist er überdies befugt, nach unbenütztem Ablauf einer Mahnfrist von einem Monat vom Vertrag zurückzutreten.
 
-<sup>2</sup> Tritt der Verkäufer von einem Vertrag zurück, dessen Dauer höchstens ein Jahr beträgt, so findet Artikel 226*i* Absatz 2 entsprechend Anwendung. Bei einem überjährigen Vertrag kann der Verkäufer nur das nach Artikel 227*f* Absatz 2 vereinbarte Reugeld beanspruchen sowie die Vergünstigungen, die er dem Käufer über die üblichen Bankzinsen hinaus gewährt hat.
+<sup>2</sup> Tritt der Verkäufer von einem Vertrag zurück, dessen Dauer höchstens ein Jahr beträgt, so kann er vom Käufer nur einen angemessenen Kapitalzins sowie Ersatz für eine seit Vertragsabschluss eingetretene Wertverminderung der Kaufsache beanspruchen. Eine allfällige Konventionalstrafe darf 10 Prozent des Barkaufpreises nicht übersteigen.[^art_227h-2]
 
 <sup>3</sup> Hat der Käufer bei einem überjährigen Vertrag die Kaufsache abgerufen, so kann der Verkäufer einen angemessenen Kapitalzins sowie Ersatz für eine seit dem Abruf eingetretene Wertverminderung verlangen. Eine allfällige Konventionalstrafe darf 10 Prozent des Kaufpreises nicht übersteigen.
 
-<sup>4</sup> Ist jedoch die Kaufsache schon geliefert worden, so findet für den Rücktritt Artikel 226*i* Absatz 1 Anwendung.
+<sup>4</sup> Ist jedoch die Kaufsache schon geliefert worden, so ist jeder Teil verpflichtet, die empfangenen Leistungen zurückzuerstatten. Der Verkäufer hat überdies Anspruch auf einen angemessenen Mietzins und eine Entschädigung für ausserordentliche Abnützung der Sache. Er kann jedoch nicht mehr fordern, als er bei der rechtzeitigen Erfüllung des Vertrages erhielte.[^art_227h-3]
 
 [^art_227h-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
+[^art_227h-2]: Fassung gemäss Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1).
+[^art_227h-3]: Fassung gemäss Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1).
 
 ###### 5. Geltungsbereich
 
@@ -2553,16 +2442,20 @@ Die Artikel 227*a*–227*h* finden keine Anwendung, wenn der Käufer als Firma o
 
 [^art_227i-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
 
-###### III. Gemeinsame Bestimmungen
+###### 6. Anwendung <br>des Konsumkreditgesetzes
 
 ###### Art. 228[^art_228-1]
 
-<sup>1</sup> Die für den Abzahlungsvertrag geltenden Vorschriften über die Zustimmung des Ehegatten bzw. des gesetzlichen Vertreters, das Recht des Käufers, auf den Vertragsabschluss zu verzichten, die Abtretung der Kaufpreisforderung[^art_228-2], die Einreden des Käufers, die Stundung durch den Richter sowie über Gerichtsstand und Schiedsgericht finden auch auf den Vorauszahlungsvertrag Anwendung.
+Folgende für den Konsumkreditvertrag geltenden Bestimmungen des Bundesgesetzes vom 23. März 2001[^art_228-2] über den Konsumkredit gelten auch für den Vorauszahlungsvertrag:
 
-<sup>2</sup> Die Vorschriften über den Vorauszahlungsvertrag gelten sinngemäss, wenn die Lieferfrist bei einem Abzahlungsvertrag mehr als ein Jahr beträgt oder von unbestimmter Dauer ist und der Käufer vor der Lieferung der Ware Zahlungen zu leisten hat.
+- a. Artikel 13 (Zustimmung des gesetzlichen Vertreters);
+- b. Artikel 16 (Widerrufsrecht);
+- c. Artikel 19 (Einreden);
+- d. Artikel 20 (Zahlung und Sicherheit in Form von Wechseln);
+- e. Artikel 21 (Mangelhafte Erfüllung des Erwerbsvertrags).
 
-[^art_228-1]: Fassung gemäss Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
-[^art_228-2]: Ausdruck gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1991 (AS 1991 974 975; BBl 1989 III 1233, 1990 I 120).
+[^art_228-1]: Fassung gemäss Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1).
+[^art_228-2]: SR 221.214.1
 
 ##### D. Versteigerung
 
