@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20020101/de"
-version_date: "2002-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20020401/de"
+version_date: "2002-04-01"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937 (Stand am 18. Dezember 2001)
+vom 21. Dezember 1937 (Stand am 26. März 2002)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -574,7 +574,7 @@ Bei Rückversetzung in den Vollzug der Massnahme des Artikels 44 beträgt die ne
 
 Diese Ziffer gilt sinngemäss, wenn eine ambulante Behandlung unter Aufschub der Strafe gemäss Artikel 43 oder 44 angeordnet wurde.
 
-<sup>4.</sup> Bewährt sich der Entlassene bis zum Ablauf der Probezeit so ist er endgültig entlassen.
+<sup>4.</sup> Bewährt sich der Entlassene bis zum Ablauf der Probezeit, so ist er endgültig entlassen.
 
 <sup>5.</sup> Artikel 40 über Unterbrechung des Vollzugs ist anwendbar, soweit der Zweck der Massnahme dies zulässt.
 
@@ -1701,11 +1701,12 @@ Wer sich an einem Angriff auf einen oder mehrere Menschen beteiligt, der den Tod
 
 <sup>1</sup> Wer Ton- oder Bildaufnahmen, Abbildungen, andere Gegenstände oder Vorführungen, die, ohne schutzwürdigen kulturellen oder wissenschaftlichen Wert zu haben, grausame Gewalttätigkeiten gegen Menschen oder Tiere eindringlich darstellen und dabei die elementare Würde des Menschen in schwerer Weise verletzen, herstellt, einführt, lagert, in Verkehr bringt, anpreist, ausstellt, anbietet, zeigt, überlässt oder zugänglich macht, wird mit Gefängnis oder mit Busse bestraft.
 
-<sup>2</sup> Die Gegenstände werden eingezogen.
+<sup>1bis</sup> Mit Gefängnis bis zu einem Jahr oder mit Busse wird bestraft, wer Gegenstände oder Vorführungen nach Absatz 1, soweit sie Gewalttätigkeiten gegen Menschen oder Tiere darstellen, erwirbt, sich über elektronische Mittel oder sonstwie beschafft oder besitzt.<sup>2</sup> Die Gegenstände werden eingezogen.[^art_135-2]
 
 <sup>3</sup> Handelt der Täter aus Gewinnsucht, so ist die Strafe Gefängnis und Busse.
 
 [^art_135-1]: Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
+[^art_135-2]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Strafbare Handlungen gegen die sexuelle Integrität; Verbot des Besitzes harter Pornografie), in Kraft seit 1. April 2002 (AS 2002 408 409; BBl 2000 2943).
 
 #### Verabreichen gesundheitsgefährdender Stoffe an Kinder
 
@@ -1716,9 +1717,9 @@ Wer einem Kind unter 16 Jahren alkoholische Getränke oder andere Stoffe in eine
 [^art_136-1]: Fassung gemäss Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
 [^art_136-2]: SR 812.121
 
-### Zweiter Titel:[^zweiter_titel_115-1]
+### Zweiter Titel:[^zweiter_titel_116-1]
 
-[^zweiter_titel_115-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
+[^zweiter_titel_116-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
 
 #### Strafbare Handlungen gegen das Vermögen
 
@@ -1898,7 +1899,7 @@ wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
 
 ###### Herstellen und Inverkehrbringen von Materialien zur unbefugten Entschlüsselung codierter Angebote
 
-###### Art. 150<sup>bis 116</sup>
+###### Art. 150<sup>bis 117</sup>
 
 <sup>1</sup> Wer Geräte, deren Bestandteile oder Datenverarbeitungsprogramme, die zur unbefugten Entschlüsselung codierter Rundfunkprogramme oder Fernmeldedienste bestimmt und geeignet sind, herstellt, einführt, ausführt, durchführt, in Verkehr bringt oder installiert, wird, auf Antrag, mit Haft oder Busse bestraft.
 
@@ -2260,7 +2261,7 @@ Der mündlichen üblen Nachrede und der mündlichen Verleumdung ist die Äusseru
 
 <sup>2</sup> Für das Erlöschen des Antragsrechtes gilt Artikel 29.
 
-#### 2.123 Strafbare Handlungen ge-
+#### 2.124 Strafbare Handlungen ge-
 
 ##### Art. 179
 
@@ -2429,9 +2430,9 @@ wird mit Zuchthaus bestraft.
 
 Wer gegen den Willen des Berechtigten in ein Haus, in eine Wohnung, in einen abgeschlossenen Raum eines Hauses oder in einen unmittelbar zu einem Hause gehörenden umfriedeten Platz, Hof oder Garten oder in einen Werkplatz unrechtmässig eindringt oder, trotz der Aufforderung eines Berechtigten, sich zu entfernen, darin verweilt, wird, auf Antrag, mit Gefängnis oder mit Busse bestraft.
 
-### Fünfter Titel:[^fünfter_titel_137-1]
+### Fünfter Titel:[^fünfter_titel_138-1]
 
-[^fünfter_titel_137-1]: Fassung gemäss Ziff. 1 des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992 (AS 1992 1670 1678; BBl 1985 II 1009).
+[^fünfter_titel_138-1]: Fassung gemäss Ziff. 1 des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992 (AS 1992 1670 1678; BBl 1985 II 1009).
 
 #### Strafbare Handlungen gegen die sexuelle Integrität
 
@@ -2559,17 +2560,17 @@ wird mit Zuchthaus bis zu zehn Jahren oder mit Gefängnis bestraft.
 
 <sup>1.</sup> Wer pornographische Schriften, Ton- oder Bildaufnahmen, Abbildungen, andere Gegenstände solcher Art oder pornographische Vorführungen einer Person unter 16 Jahren anbietet, zeigt, überlässt, zugänglich macht oder durch Radio oder Fernsehen verbreitet, wird mit Gefängnis oder mit Busse bestraft.
 
-<sup>2.</sup> Wer Gegenstände oder Vorführungen im Sinne von Ziffer 1 öffentlich ausstellt oder zeigt oder sie sonst jemandem unaufgefordert anbietet, wird mit Busse bestraft.
+<sup>2.</sup> Wer Gegenstände oder Vorführungen im Sinne von Ziffer 1 öffentlich ausstellt oder zeigt oder sie sonst jemandem unaufgefordert anbietet, wird mit Busse bestraft. Wer die Besucher von Ausstellungen oder Vorführungen in geschlossenen Räumen im voraus auf deren pornographischen Charakter hinweist, bleibt straflos.
 
-Wer die Besucher von Ausstellungen oder Vorführungen in geschlossenen Räumen im voraus auf deren pornographischen Charakter hinweist, bleibt straflos.
+<sup>3.</sup> Wer Gegenstände oder Vorführungen im Sinne von Ziffer 1, die sexuelle Handlungen mit Kindern oder mit Tieren, menschlichen Ausscheidungen oder Gewalttätigkeiten zum Inhalt haben, herstellt, einführt, lagert, in Verkehr bringt, anpreist, ausstellt, anbietet, zeigt, überlässt oder zugänglich macht, wird mit Gefängnis oder mit Busse bestraft. Die Gegenstände werden eingezogen.
 
-<sup>3.</sup> Wer Gegenstände oder Vorführungen im Sinne von Ziffer 1, die sexuelle Handlungen mit Kindern oder mit Tieren, menschlichen Ausscheidungen oder Gewalttätigkeiten zum Inhalt haben, herstellt, einführt, lagert, in Verkehr bringt, anpreist, ausstellt, anbietet, zeigt, überlässt oder zugänglich macht, wird mit Gefängnis oder mit Busse bestraft.
-
-Die Gegenstände werden eingezogen.
+3<sup>bis</sup>.[^art_197-1] Mit Gefängnis bis zu einem Jahr oder mit Busse wird bestraft, wer Gegenstände oder Vorführungen im Sinne von Ziffer 1, die sexuelle Handlungen mit Kindern oder Tieren oder sexuelle Handlungen mit Gewalttätigkeiten zum Inhalt haben, erwirbt, sich über elektronische Mittel oder sonstwie beschafft oder besitzt. Die Gegenstände werden eingezogen.
 
 <sup>4.</sup> Handelt der Täter aus Gewinnsucht, so ist die Strafe Gefängnis und Busse.
 
 <sup>5.</sup> Gegenstände oder Vorführungen im Sinne der Ziffern 1–3 sind nicht pornographisch, wenn sie einen schutzwürdigen kulturellen oder wissenschaftlichen Wert haben.
+
+[^art_197-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Strafbare Handlungen gegen die sexuelle Integrität; Verbot des Besitzes harter Pornografie), in Kraft seit 1. April 2002 (AS 2002 408 409; BBl 2000 2943).
 
 ##### 5. Übertretungen gegen die sexuelle Integrität. Sexuelle Belästigungen
 
@@ -2835,7 +2836,7 @@ Betreibt der Täter das Behandeln oder Herstellen gesundheitsschädlichen Futter
 
 ### Neunter Titel: Verbrechen und Vergehen gegen den öffentlichen Verkehr
 
-#### Störung des öffentlichen Verkehrs
+#### Störung des öffentlichen Ver-
 
 ##### Art. 237
 
@@ -2911,7 +2912,7 @@ wird mit Gefängnis oder mit Busse bestraft.
 
 [^art_243-1]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Dez. 1999 über die Währung und die Zahlungsmittel, in Kraft seit 1. Mai 2000 (SR 941.10).
 
-#### Einführen, Erwerben, Lagern falschen Geldes
+#### Einführen, Erwerben,
 
 ##### Art. 244
 
@@ -2963,7 +2964,9 @@ Wer zum Zwecke der Täuschung in Handel und Verkehr
 
 an Massen, Gewichten, Waagen oder andern Messinstrumenten ein falsches Eichzeichen anbringt oder ein vorhandenes Eichzeichen verfälscht,
 
-an geeichten Massen, Gewichten, Waagen oder andern Messinstrumenten Veränderungen vornimmt, falsche oder verfälschte Masse, Gewichte, Waagen oder andere Messinstrumente gebraucht,
+an geeichten Massen, Gewichten, Waagen oder andern Messinstrumenten Veränderungen vornimmt,
+
+falsche oder verfälschte Masse, Gewichte, Waagen oder andere Messinstrumente gebraucht,
 
 wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 
@@ -2991,9 +2994,7 @@ Die Bestimmungen dieses Titels finden auch Anwendung auf Metallgeld, Papiergeld,
 
 <sup>1.</sup> Wer in der Absicht, jemanden am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen Vorteil zu verschaffen,
 
-eine Urkunde fälscht oder verfälscht, die echte Unterschrift oder das echte Handzeichen eines andern zur Herstellung einer unechten Urkunde benützt oder eine rechtlich erhebliche Tatsache unrichtig beurkundet oder beurkunden lässt,
-
-eine Urkunde dieser Art zur Täuschung gebraucht,
+eine Urkunde fälscht oder verfälscht, die echte Unterschrift oder das echte Handzeichen eines andern zur Herstellung einer unechten Urkunde benützt oder eine rechtlich erhebliche Tatsache unrichtig beurkundet oder beurkunden lässt, eine Urkunde dieser Art zur Täuschung gebraucht,
 
 wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 
@@ -3089,7 +3090,9 @@ Wer die Bevölkerung durch Androhen oder Vorspiegeln einer Gefahr für Leib, Leb
 
 Art. 111  Vorsätzliche Tötung
 
-Art. 112  Mord Art. 122  Schwere Körperverletzung
+Art. 112  Mord
+
+Art. 122  Schwere Körperverletzung
 
 Art. 140  Raub
 
@@ -3154,9 +3157,7 @@ wer mit dem gleichen Ziel Propagandaaktionen organisiert, fördert oder daran te
 
 wer öffentlich durch Wort, Schrift, Bild, Gebärden, Tätlichkeiten oder in anderer Weise eine Person oder eine Gruppe von Personen wegen ihrer Rasse, Ethnie oder Religion in einer gegen die Menschenwürde verstossenden Weise herabsetzt oder diskriminiert oder aus einem dieser Gründe Völkermord oder andere Verbrechen gegen die Menschlichkeit leugnet, gröblich verharmlost oder zu rechtfertigen sucht,
 
-wer eine von ihm angebotene Leistung, die für die Allgemeinheit bestimmt ist, einer Person oder einer Gruppe von Personen wegen ihrer Rasse, Ethnie oder Religion verweigert,
-
-wird mit Gefängnis oder mit Busse bestraft.
+wer eine von ihm angebotene Leistung, die für die Allgemeinheit bestimmt ist, einer Person oder einer Gruppe von Personen wegen ihrer Rasse, Ethnie oder Religion verweigert, wird mit Gefängnis oder mit Busse bestraft.
 
 [^art_261-1]: Eingefügt durch Art. 1 des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995 (AS 1994 2887 2888; BBl 1992 III 269).
 
@@ -3194,8 +3195,7 @@ wird mit Gefängnis oder mit Busse bestraft.
 
 - a. Mitglieder dieser Gruppe tötet oder auf schwerwiegende Weise in ihrer körperlichen oder geistigen Unversehrtheit schädigt;
 - b. Mitglieder der Gruppe Lebensbedingungen unterwirft, die geeignet sind, die Gruppe ganz oder teilweise zu vernichten;
-- c. Massnahmen anordnet oder trifft, die auf die Geburtenverhinderung innerhalb der Gruppe gerichtet sind;
-- d. Kinder der Gruppe gewaltsam in eine andere Gruppe überführt oder überführen lässt.
+- c. Massnahmen anordnet oder trifft, die auf die Geburtenverhinderung innerhalb der Gruppe gerichtet sind; d. Kinder der Gruppe gewaltsam in eine andere Gruppe überführt oder überführen lässt.
 
 <sup>2</sup> Strafbar ist auch der Täter, der die Tat im Ausland begangen hat, wenn er sich in der Schweiz aufhält und nicht ausgeliefert werden kann. Artikel 6<sup>bis</sup> Ziffer 2 ist anwendbar.
 
@@ -3234,9 +3234,7 @@ die Unabhängigkeit der Eidgenossenschaft zu verletzen oder zu gefährden,
 
 eine die Unabhängigkeit der Eidgenossenschaft gefährdende Einmischung einer fremden Macht in die Angelegenheiten der Eidgenossenschaft herbeizuführen,
 
-wird mit Zuchthaus oder mit Gefängnis von einem bis zu fünf Jahren bestraft.
-
-2.[^art_266-1]Wer mit der Regierung eines fremden Staates oder mit deren Agenten in Beziehung tritt, um einen Krieg gegen die Eidgenossenschaft herbeizuführen, wird mit Zuchthaus nicht unter drei Jahren bestraft.
+wird mit Zuchthaus oder mit Gefängnis von einem bis zu fünf Jahren bestraft. 2.[^art_266-1]Wer mit der Regierung eines fremden Staates oder mit deren Agenten in Beziehung tritt, um einen Krieg gegen die Eidgenossenschaft herbeizuführen, wird mit Zuchthaus nicht unter drei Jahren bestraft.
 
 In schweren Fällen kann auf lebenslängliches Zuchthaus erkannt werden.
 
@@ -3264,9 +3262,7 @@ wer als Bevollmächtigter der Eidgenossenschaft vorsätzlich Unterhandlungen mit
 
 wird mit Zuchthaus oder mit Gefängnis von einem bis zu fünf Jahren bestraft.
 
-<sup>2.</sup> Wer vorsätzlich ein Geheimnis, dessen Bewahrung zum Wohle der Eidgenossenschaft geboten ist, der Öffentlichkeit bekannt oder zugänglich macht, wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.[^art_267-2]
-
-3\. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.[^art_267-3]
+<sup>2.</sup> Wer vorsätzlich ein Geheimnis, dessen Bewahrung zum Wohle der Eidgenossenschaft geboten ist, der Öffentlichkeit bekannt oder zugänglich macht, wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.[^art_267-2] 3. Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.[^art_267-3]
 
 [^art_267-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
 [^art_267-2]: Eingefügt durch  Ziff. I des BG  vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
@@ -3440,9 +3436,7 @@ wird mit Gefängnis oder mit Busse bestraft.
 
 ##### Art. 281
 
-Wer einem Stimmberechtigten ein Geschenk oder einen andern Vorteil anbietet, verspricht, gibt oder zukommen lässt, damit er in einem bestimmten Sinne stimme oder wähle, einem Referendums- oder einem Initiativbegehren beitrete oder nicht beitrete,
-
-wer einem Stimmberechtigten ein Geschenk oder einen andern Vorteil anbietet, verspricht, gibt oder zukommen lässt, damit er an einer Wahl oder Abstimmung nicht teilnehme,
+Wer einem Stimmberechtigten ein Geschenk oder einen andern Vorteil anbietet, verspricht, gibt oder zukommen lässt, damit er in einem bestimmten Sinne stimme oder wähle, einem Referendums- oder einem Initiativbegehren beitrete oder nicht beitrete, wer einem Stimmberechtigten ein Geschenk oder einen andern Vorteil anbietet, verspricht, gibt oder zukommen lässt, damit er an einer Wahl oder Abstimmung nicht teilnehme,
 
 wer sich als Stimmberechtigter einen solchen Vorteil versprechen oder geben lässt,
 
@@ -3454,7 +3448,9 @@ wird mit Gefängnis oder mit Busse bestraft.
 
 <sup>1.</sup> Wer ein Stimmregister fälscht, verfälscht, beseitigt oder vernichtet, wer unbefugt an einer Wahl oder Abstimmung oder an einem Referendums- oder Initiativbegehren teilnimmt,
 
-wer das Ergebnis einer Wahl, einer Abstimmung oder einer Unterschriftensammlung zur Ausübung des Referendums oder der Initiative fälscht, insbesondere durch Hinzufügen, Ändern, Weglassen oder Streichen von Stimmzetteln oder Unterschriften, durch unrichtiges Auszählen oder unwahre Beurkundung des Ergebnisses, wird mit Gefängnis oder mit Busse bestraft.
+wer das Ergebnis einer Wahl, einer Abstimmung oder einer Unterschriftensammlung zur Ausübung des Referendums oder der Initiative fälscht, insbesondere durch Hinzufügen, Ändern, Weglassen oder Streichen von Stimmzetteln oder Unterschriften, durch unrichtiges Auszählen oder unwahre Beurkundung des Ergebnisses,
+
+wird mit Gefängnis oder mit Busse bestraft.
 
 <sup>2.</sup> Handelt der Täter in amtlicher Eigenschaft, so ist die Strafe Gefängnis nicht unter einem Monat. Mit Gefängnis kann Busse verbunden werden.
 
@@ -3572,7 +3568,7 @@ Wer einen fremden Staat in der Person seines Oberhauptes, in seiner Regierung od
 
 [^art_296-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249).
 
-#### Beleidigung zwischenstaatlicher
+#### Beleidigung zwischenstaatlicher Organisationen
 
 ##### Art. 297[^art_297-1]
 
@@ -3683,8 +3679,7 @@ wird mit Gefängnis oder Busse bestraft.
 
 Ein schwerer Fall liegt insbesondere vor, wenn der Täter:
 
-- a. als Mitglied einer Verbrechensorganisation handelt;
-- b. als Mitglied einer Bande handelt, die sich zur fortgesetzten Ausübung der Geldwäscherei zusammengefunden hat;
+- a. als Mitglied einer Verbrechensorganisation handelt; b. als Mitglied einer Bande handelt, die sich zur fortgesetzten Ausübung der Geldwäscherei zusammengefunden hat;
 - c. durch gewerbsmässige Geldwäscherei einen grossen Umsatz oder einen erheblichen Gewinn erzielt.
 
 <sup>3.</sup> Der Täter wird auch bestraft, wenn die Haupttat im Ausland begangen wurde und diese auch am Begehungsort strafbar ist.[^art_305-4]
@@ -3692,7 +3687,7 @@ Ein schwerer Fall liegt insbesondere vor, wenn der Täter:
 [^art_305-3]: Eingefügt durch Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Aug. 1990 (AS 1990 1077 1078; BBl 1989 II 1061).
 [^art_305-4]: Berichtigt von der Redaktionskommission der BVers (Art. 33 des Geschäftsverkehrsgesetzes vom 23. März 1962 – SR 171.11).
 
-#### Mangelnde Sorgfalt bei Finanzgeschäften und Melderecht195
+#### Mangelnde Sorgfalt bei Finanzgeschäften und Melderecht197
 
 ##### Art. 305<sup>ter</sup> [^art_305-5]
 
@@ -3755,9 +3750,7 @@ Der Teilnehmer, der Gewalt an Personen oder Sachen verübt, wird mit Zuchthaus b
 
 <sup>1.</sup> Gefangene oder andere auf amtliche Anordnung in eine Anstalt Eingewiesene, die sich in der Absicht zusammenrotten,
 
-vereint Anstaltsbeamte oder andere mit ihrer Beaufsichtigung beauftragte Personen anzugreifen,
-
-durch Gewalt oder Drohung mit Gewalt Anstaltsbeamte oder andere mit ihrer Beaufsichtigung beauftragte Personen zu einer Handlung oder Unterlassung zu nötigen,
+vereint Anstaltsbeamte oder andere mit ihrer Beaufsichtigung beauftragte Personen anzugreifen, durch Gewalt oder Drohung mit Gewalt Anstaltsbeamte oder andere mit ihrer Beaufsichtigung beauftragte Personen zu einer Handlung oder Unterlassung zu nötigen,
 
 gewaltsam auszubrechen,
 
@@ -3849,7 +3842,7 @@ Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung der Berufsausübu
 
 #### Berufsgeheimnis in der medizinischen Forschung
 
-##### Art. 321<sup>bis 201</sup>
+##### Art. 321<sup>bis 203</sup>
 
 <sup>1</sup> Wer ein Berufsgeheimnis unbefugterweise offenbart, das er durch seine Tätigkeit für die Forschung im Bereich der Medizin oder des Gesundheitswesens erfahren hat, wird nach Artikel 321 bestraft.
 
@@ -3871,7 +3864,7 @@ Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung der Berufsausübu
 
 #### Verletzung des Post- und Fernmeldegeheimnisses
 
-##### Art. 321<sup>ter 202</sup>
+##### Art. 321<sup>ter 204</sup>
 
 <sup>1</sup> Wer als Beamter, Angestellter oder Hilfsperson einer Organisation, die Post- oder Fernmeldedienste erbringt, einem Dritten Angaben über den Post-, Zahlungs- oder den Fernmeldeverkehr der Kundschaft macht, eine verschlossene Sendung öffnet oder ihrem Inhalt nachforscht, oder einem Dritten Gelegenheit gibt, eine solche Handlung zu begehen, wird mit Gefängnis oder Busse bestraft.
 
@@ -3903,9 +3896,9 @@ Wer als Verantwortlicher nach Artikel 27 Absätze 2 und 3 eine Veröffentlichung
 
 [^art_322-2]: Eingefügt durch Ziff. I des BG  vom 10. Okt. 1997, in Kraft seit 1. April 1998 (AS 1998 852 856; BBl 1996 IV 525).
 
-### Neunzehnter Titel:[^neunzehnter_titel_205_bestechung-1] Bestechung
+### Neunzehnter Titel:[^neunzehnter_titel_207_bestechung-1] Bestechung
 
-[^neunzehnter_titel_205_bestechung-1]: Eingefügt durch Ziff. I 1 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121 1126; BBl 1999 5497).
+[^neunzehnter_titel_207_bestechung-1]: Eingefügt durch Ziff. I 1 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121 1126; BBl 1999 5497).
 
 #### 1. Bestechung schweizerischer Amtsträger. Bestechen
 
@@ -3939,7 +3932,7 @@ Wer als Mitglied einer richterlichen oder anderen Behörde, als Beamter, als amt
 
 wird mit Gefängnis oder Busse bestraft.
 
-#### 2. Bestechung fremder Amts-
+#### 2. Bestechung fremder Amtsträger
 
 ##### Art. 322<sup>septies</sup>
 
@@ -3957,9 +3950,9 @@ wird mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 
 <sup>3.</sup> Amtsträgern gleichgestellt sind Private, die öffentliche Aufgaben erfüllen.
 
-### Zwanzigster Titel:[^zwanzigster_titel_206-1]
+### Zwanzigster Titel:[^zwanzigster_titel_208-1]
 
-[^zwanzigster_titel_206-1]: Ursprünglich 19. Tit.
+[^zwanzigster_titel_208-1]: Ursprünglich 19. Tit.
 
 #### Übertretungen bundesrechtlicher Bestimmungen
 
@@ -4003,13 +3996,11 @@ Mit Busse wird bestraft:
 [^art_324-1]: Fassung gemäss Anhang Ziff. 8 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
 [^art_324-2]: SR 281.1
 
-##### Ordnungswidrige Führung der Geschäftsbücher
+##### Ordnungswidrige Führung der Ge-
 
 ###### Art. 325
 
-Wer vorsätzlich oder fahrlässig der gesetzlichen Pflicht, Geschäftsbücher ordnungsmässig zu führen, nicht nachkommt,
-
-wer vorsätzlich oder fahrlässig der gesetzlichen Pflicht, Geschäftsbücher, Geschäftsbriefe und Geschäftstelegramme aufzubewahren, nicht nachkommt,
+Wer vorsätzlich oder fahrlässig der gesetzlichen Pflicht, Geschäftsbücher ordnungsmässig zu führen, nicht nachkommt, wer vorsätzlich oder fahrlässig der gesetzlichen Pflicht, Geschäftsbücher, Geschäftsbriefe und Geschäftstelegramme aufzubewahren, nicht nachkommt,
 
 wird mit Haft oder mit Busse bestraft.
 
@@ -4243,7 +4234,7 @@ die politischen Verbrechen und Vergehen, die Ursache oder Folge von Unruhen sind
 
 ###### Art. 340<sup>bis</sup> [^art_340-7]
 
-<sup>1</sup> Der Bundesgerichtsbarkeit unterstehen zudem die strafbaren Handlungen nach den Artikeln 260<sup>ter</sup>, 305<sup>bis</sup>, 305<sup>ter</sup> und 322<sup>ter</sup>–322<sup>septies</sup> so- wie die Verbrechen, die von einer kriminellen Organisation im Sinne von Artikel 260<sup>ter</sup> ausgehen, wenn:
+<sup>1</sup> Der Bundesgerichtsbarkeit unterstehen zudem die strafbaren Handlungen nach den Artikeln 260<sup>ter</sup>, 305<sup>bis</sup>, 305<sup>ter</sup> und 322<sup>ter</sup>–322<sup>septies</sup> so- wie die Verbrechen, die von einer kriminellen Organisation im Sinne von Artikel 260<sup>ter</sup> ausgehen, wenn die strafbaren Handlungen begangen wurden:
 
 - a. zu einem wesentlichen Teil im Ausland; oder
 - b. in mehreren Kantonen und dabei kein eindeutiger Schwerpunkt in einem Kanton besteht.
@@ -4348,7 +4339,7 @@ Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so bezeichn
 
 ##### a. Automatisiertes Fahndungssystem (RIPOL)
 
-###### Art. 351<sup>bis 234</sup>
+###### Art. 351<sup>bis 236</sup>
 
 <sup>1</sup> Der Bund führt zusammen mit den Kantonen ein automatisiertes Personen- und Sachfahndungssystem (RIPOL) zur Unterstützung von Behörden des Bundes und der Kantone bei der Erfüllung folgender gesetzlicher Aufgaben:
 
@@ -4393,7 +4384,7 @@ Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so bezeichn
 
 ##### b. Zusammenarbeit mit INTERPOL Zuständigkeit
 
-###### Art. 351<sup>ter 237</sup>
+###### Art. 351<sup>ter 239</sup>
 
 <sup>1</sup> Das Bundesamt für Polizei[^art_351-4] nimmt die Aufgaben eines Nationalen Zentralbüros im Sinne der Statuten der Internationalen Kriminalpolizeilichen Organisation (INTERPOL) wahr.
 
@@ -4403,7 +4394,7 @@ Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so bezeichn
 
 ###### Aufgaben
 
-###### Art. 351<sup>quater 239</sup>
+###### Art. 351<sup>quater 241</sup>
 
 <sup>1</sup> Das Bundesamt für Polizei[^art_351-5] vermittelt kriminalpolizeiliche Informationen zur Verfolgung von Straftaten und zur Vollstreckung von Strafen und Massnahmen.
 
@@ -4418,7 +4409,7 @@ Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so bezeichn
 
 ###### Datenschutz
 
-###### Art. 351<sup>quinquies 242</sup>
+###### Art. 351<sup>quinquies 244</sup>
 
 <sup>1</sup> Der Austausch kriminalpolizeilicher Informationen richtet sich nach den Grundsätzen des Rechtshilfegesetzes vom 20. März 1991[^art_351-7] sowie nach den vom Bundesrat als anwendbar erklärten Statuten und Reglementen von INTERPOL.
 
@@ -4432,13 +4423,13 @@ Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so bezeichn
 
 ###### Finanzhilfen und Abgeltungen
 
-###### Art. 351<sup>sexies 246</sup>
+###### Art. 351<sup>sexies 248</sup>
 
 Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 
 ##### c. Zusammenarbeit bei der Identifizierung von Personen
 
-###### Art. 351<sup>septies 247</sup>
+###### Art. 351<sup>septies 249</sup>
 
 <sup>1</sup> Das Bundesamt für Polizei[^art_351-10] registriert und speichert erkennungsdienstliche Daten, die von Behörden der Kantone, des Bundes und des Auslandes bei Strafverfolgungen oder bei der Erfüllung anderer gesetzlicher Aufgaben erhoben und ihm übermittelt worden sind. Es vergleicht diese Daten untereinander, um eine gesuchte oder unbekannte Personen zu identifizieren.
 
@@ -4452,7 +4443,7 @@ Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 
 ##### d. Informatisiertes Personennachweis-, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei
 
-###### Art. 351<sup>octies 249</sup>
+###### Art. 351<sup>octies 251</sup>
 
 <sup>1</sup> Das Bundesamt für Polizei betreibt ein informatisiertes Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS). Dieses kann besonders schützenswerte Personendaten und Persönlichkeitsprofile enthalten. Die Daten im IPAS dürfen nur bearbeitet werden, um:
 
@@ -4579,9 +4570,9 @@ Stellt eine Untersuchungsbehörde fest, dass pornographische Gegenstände (Art. 
 [^art_358-1]: Fassung gemäss Ziff. 1 des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992 (AS 1992 1670 1678; BBl 1985 II 1009).
 [^art_358-2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
 
-#### Vierter Titel<sup>bis</sup>:[^vierter_titelbis_259-1]
+#### Vierter Titel<sup>bis</sup>:[^vierter_titelbis_261-1]
 
-[^vierter_titelbis_259-1]: Eingefügt durch Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
+[^vierter_titelbis_261-1]: Eingefügt durch Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
 
 #### Mitteilung bei strafbaren Handlungen gegenüber Unmündigen
 
@@ -4644,7 +4635,7 @@ Ist an einem Unmündigen eine strafbare Handlung begangen worden, so sind die zu
 
 #### Bearbeitung der Daten und Einsicht
 
-##### Art. 360<sup>bis 267</sup>
+##### Art. 360<sup>bis 269</sup>
 
 <sup>1</sup> Folgende Behörden bearbeiten im Register Personendaten über Verurteilungen (Art. 360 Abs. 2):
 
@@ -4844,7 +4835,7 @@ Personen, die nach diesem Gesetz in eine Anstalt eingewiesen werden, soll für d
 
 [^art_376-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561).
 
-##### Verwendung während des Freiheitsentzuges290
+##### Verwendung während des Freiheitsentzuges292
 
 ###### Art. 377
 
