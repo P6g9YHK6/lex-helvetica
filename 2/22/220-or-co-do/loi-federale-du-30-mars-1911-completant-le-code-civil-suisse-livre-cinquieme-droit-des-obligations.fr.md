@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20020601/fr"
-version_date: "2002-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20020701/fr"
+version_date: "2002-07-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ R[^preface-1]O
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 21 mai 2002)
+du 30 mars 1911 (Etat le 25 juin 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2422,7 +2422,7 @@ Sauf s’il a remis des effets de change en vue du paiement, l’acheteur peut e
 
 ###### c. Octroi de facilités de paiement par le juge
 
-###### Art.226*k*[^art_226k-1]
+###### Art. 226*k*[^art_226k-1]
 
 Le juge peut accorder des facilités de paiement à l’acheteur en demeure et interdire au vendeur de reprendre la chose si l’acheteur offre la garantie de remplir ses obligations et s’il n’en résulte aucun préjudice pour le vendeur.
 
@@ -4619,27 +4619,23 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 [^art_331e-4]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 [^art_331e-5]: RS 831.40
 
-##### E. Droit aux inventions et autres biens immatériels
+###### E. Droit sur des inventions et des designs
 
-###### I. Inventions
+###### Art. 332[^art_332-1]
 
-###### Art. 332
+<sup>1</sup> Les inventions que le travailleur a faites et les designs qu’il a créés, ou à l’élaboration desquels il a pris part, dans l’exercice de son activité au service de l’employeur et conformément à ses obligations contractuelles, appartiennent à l’employeur, qu’ils puissent être protégés ou non.
 
-<sup>1</sup> Les inventions, brevetables ou non, que le travailleur a faites ou auxquelles il a participé dans l’exercice de son activité au service de l’employeur et conformément à ses obligations contractuelles appartiennent à l’employeur.
+<sup>2</sup> Par accord écrit, l’employeur peut se réserver un droit sur les inventions que le travailleur a faites et sur les designs qu’il a créés dans l’exercice de son activité au service de l’employeur, mais en dehors de l’accomplissement de ses obligations contractuelles.
 
-<sup>2</sup> Par accord écrit, l’employeur peut se réserver un droit sur les inventions que le travailleur a faites dans l’exercice de son activité au service de l’employeur, mais en dehors de l’accomplissement de ses obligations contractuelles.
+<sup>3</sup> Le travailleur qui a fait une invention ou créé un design visé à l’al. 2 en informe par écrit l’employeur; celui-ci lui fait savoir par écrit dans les six mois s’il entend acquérir ou lui laisser l’invention ou le design.
 
-<sup>3</sup> Le travailleur qui a fait une invention visée à l’alinéa précédent en informe par écrit l’employeur; celui-ci lui fait savoir par écrit dans les six mois s’il entend acquérir l’invention ou la lui laisser.
+<sup>4</sup> Si l’invention ou le design n’est pas laissé au travailleur, l’em-ployeur lui verse une rétribution spéciale équitable, compte tenu de toutes les circonstances, notamment de la valeur économique de l’invention ou du design, de la collaboration de l’employeur et de ses auxiliaires, de l’usage qui a été fait de ses installations, ainsi que des dépenses du travailleur et de sa situation dans l’entreprise.
 
-<sup>4</sup> Si l’invention n’est pas laissée au travailleur, l’employeur lui verse une rétribution spéciale équitable, compte tenu de toutes les circonstances, notamment de la valeur économique de l’invention, de la collaboration de l’employeur et de ses auxiliaires, de l’usage qui a été fait de ses installations, ainsi que des dépenses du travailleur et de sa situation dans l’entreprise.
+[^art_332-1]: Nouvelle teneur selon le ch. II 1 de l'annexe à la loi du 5 oct. 2001 sur les designs, en vigueur depuis le 1er juillet 2002 (RS 232.12).
 
-###### II. Dessins et modèles industriels
+###### Art. 332*a*[^art_332a-1]
 
-###### Art. 332*a*
-
-<sup>1</sup> Lorsque le travailleur crée, dans l’exercice de son activité au service de l’employeur et conformément à ses obligations contractuelles, un dessin ou modèle industriel, protégeable ou non, l’employeur peut l’utiliser dans la mesure où le but du contrat l’exige.
-
-<sup>2</sup> Le travailleur ne peut pas s’opposer, contrairement à la bonne foi, à l’exercice du droit de l’employeur d’utiliser le dessin ou le modèle.
+[^art_332a-1]: Abrogé par le ch. II 1 de l'annexe à la loi du 5 oct. 2001 sur les designs (RS 232.12).
 
 ##### F. Transfert des rapports de travail
 
@@ -11967,7 +11963,7 @@ Ne sont pas valables les dispositions statutaires qui limitent la responsabilit�
 
 <sup>2</sup> Les dispositions concernant la réduction du capital social de la société anonyme s’appliquent au surplus à la réduction et à la suppression des parts sociales.
 
-<sup>3</sup> L’atténuation de la responsabilité des associés ou de leur obligation d’opérer des versements supplémentaires ne s’applique pas aux dettes nées antérieurement à la publication des statuts revisés.
+<sup>3</sup> L’atténuation de la responsabilité des associés ou de leur obligation d’opérer des versements supplémentaires ne s’applique pas aux dettes nées antérieurement à la publication des statuts révisés.
 
 <sup>4</sup> La revision des statuts qui a pour objet soit d’introduire, soit d’aggraver la responsabilité des associés ou leur obligation d’opérer des versements supplémentaires profite à tous les créanciers dès qu’elle a été inscrite.
 
@@ -15223,12 +15219,12 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 - 11. Les articles 20, 2e alinéa, et 59 de la loi fédérale du 20 septembre 1963[^art_6-10] sur la formation professionnelle;
 - 12. Les articles 64 et 72, 2e alinéa, lettre a*,* de la loi fédérale du 13 mars 1964[^art_6-11] sur le travail dans l’industrie, l’artisanat et le commerce (loi sur le travail).
 
-[^art_6-1]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
+[^art_6-1]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
 [^art_6-2]: RS 821.41
 [^art_6-3]: [RS 8 231; RO 1951 1239 art. 14 al. 2, 1966 57 art. 68. RO 1983 108 art. 21 ch. 3]
 [^art_6-4]: [RS 2 768; RO 1966 57 art. 69]
 [^art_6-5]: [RO 1949 II 1394]
-[^art_6-6]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
+[^art_6-6]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
 [^art_6-7]: RS 834.1. Actuellement «loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée ou dans la protection civile».
 [^art_6-8]: RS 221.215.311
 [^art_6-9]: [RO 1962 1127, 1964 423 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]
@@ -15619,7 +15615,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 - 3. Les décisions de la communauté votées sous le régime de l’ancien droit demeurent valables sous celui du nouveau droit.
 - Les décisions votées après l’entrée en vigueur de la présente loi sont soumises aux prescriptions du nouveau droit.
 - Toutefois, lorsqu’un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l’ancien droit, de facilités égales ou correspondantes à celles que prévoit l’article 1170, il en sera tenu équitablement compte lors de l’application de cette disposition.
-- En outre les dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 revisant les titres vingt-quatrième à trente-troisième du code des obligations sont applicables.
+- En outre les dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 révisant les titres vingt-quatrième à trente-troisième du code des obligations sont applicables.
 - 4. La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l’ordonnance du Conseil fédéral du 20 février 1918[^dispositions_finales_du_chapitre_ii_du_t-5] sur la communauté des créanciers dans les emprunts par obligations.
 - 5. Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi. <br>
 

@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20020601/de"
-version_date: "2002-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20020701/de"
+version_date: "2002-07-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 21. Mai 2002)
+vom 30. März 1911 (Stand am 25. Juni 2002)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -4608,27 +4608,23 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 [^art_331e-4]: Fassung gemäss Anhang Ziff. 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 [^art_331e-5]: SR 831.40
 
-##### E. Rechte an Erfindungen und anderen immateriellen Gütern
+##### E. Rechte an <br>Erfindungen und Designs
 
-###### I. Erfindungen
+###### Art. 332[^art_332-1]
 
-###### Art. 332
+<sup>1</sup> Erfindungen und Designs, die der Arbeitnehmer bei Ausübung seiner dienstlichen Tätigkeit und in Erfüllung seiner vertraglichen Pflichten macht oder an deren Hervorbringung er mitwirkt, gehören unabhängig von ihrer Schutzfähigkeit dem Arbeitgeber.
 
-<sup>1</sup> Erfindungen, die der Arbeitnehmer bei Ausübung seiner dienstlichen Tätigkeit und in Erfüllung seiner vertraglichen Pflichten macht oder an deren Hervorbringung er mitwirkt, gehören unabhängig von ihrer Schutzfähigkeit dem Arbeitgeber.
+<sup>2</sup> Durch schriftliche Abrede kann sich der Arbeitgeber den Erwerb von Erfindungen und Designs ausbedingen, die vom Arbeitnehmer bei Ausübung seiner dienstlichen Tätigkeit, aber nicht in Erfüllung seiner vertraglichen Pflichten gemacht werden.
 
-<sup>2</sup> Durch schriftliche Abrede kann sich der Arbeitgeber den Erwerb von Erfindungen ausbedingen, die vom Arbeitnehmer bei Ausübung seiner dienstlichen Tätigkeit, aber nicht in Erfüllung seiner vertraglichen Pflichten gemacht werden.
+<sup>3</sup> Der Arbeitnehmer, der eine Erfindung oder ein Design gemäss Absatz 2 macht, hat davon dem Arbeitgeber schriftlich Kenntnis zu geben; dieser hat ihm innert sechs Monaten schriftlich mitzuteilen, ob er die Erfindung beziehungsweise das Design erwerben will oder sie dem Arbeitnehmer freigibt.
 
-<sup>3</sup> Der Arbeitnehmer, der eine Erfindung gemäss dem vorstehenden Absatz macht, hat davon dem Arbeitgeber schriftlich Kenntnis zu geben; dieser hat ihm innert sechs Monaten schriftlich mitzuteilen, ob er die Erfindung erwerben will oder sie dem Arbeitnehmer freigibt.
+<sup>4</sup> Wird die Erfindung oder das Design dem Arbeitnehmer nicht freigegeben, so hat ihm der Arbeitgeber eine besondere angemessene Vergütung auszurichten; bei deren Festsetzung sind alle Umstände zu berücksichtigen, wie namentlich der wirtschaftliche Wert der Erfindung beziehungsweise des Designs, die Mitwirkung des Arbeitgebers, die Inanspruchnahme seiner Hilfspersonen und Betriebseinrichtungen, sowie die Aufwendungen des Arbeitnehmers und seine Stellung im Betrieb.
 
-<sup>4</sup> Wird die Erfindung dem Arbeitnehmer nicht freigegeben, so hat ihm der Arbeitgeber eine besondere angemessene Vergütung auszurichten; bei deren Festsetzung sind alle Umstände zu berücksichtigen, wie namentlich der wirtschaftliche Wert der Erfindung, die Mitwirkung des Arbeitgebers, die Inanspruchnahme seiner Hilfspersonen und Betriebseinrichtungen, sowie die Aufwendungen des Arbeitnehmers und seine Stellung im Betrieb.
+[^art_332-1]: Fassung gemäss Anhang Ziff. II 1 des Designgesetzes vom 5. Okt. 2001, in Kraft seit 1. Juli 2002 (SR 232.12).
 
-###### II. Gewerbliche Muster und <br>Modelle
+###### Art. 332*a*[^art_332a-1]
 
-###### Art. 332*a*
-
-<sup>1</sup> Schafft der Arbeitnehmer bei Ausübung seiner dienstlichen Tätigkeit und in Erfüllung seiner vertraglichen Pflichten ein gewerbliches Muster oder Modell, so kann es der Arbeitgeber nutzen, auch wenn es nicht schutzfähig ist, aber nur soweit, als es der Zweck des Arbeitsverhältnisses erfordert.
-
-<sup>2</sup> Der Arbeitnehmer darf sich der Ausübung der Nutzungsbefugnisse durch den Arbeitgeber nicht in einer gegen Treu und Glauben verstossenden Weise widersetzen.
+[^art_332a-1]: Aufgehoben durch Anhang Ziff. II 1 des Designgesetzes vom 5. Okt. 2001 (SR 232.12).
 
 ##### F. Übergang <br>des Arbeitsverhältnisses
 
