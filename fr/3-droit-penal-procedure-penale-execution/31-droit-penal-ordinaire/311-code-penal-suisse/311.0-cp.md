@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20000501/fr"
-version_date: "2000-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20000701/fr"
+version_date: "2000-07-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 2 mai 2000)
+du 21 décembre 1937 (Etat le 25 juillet 2000)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1566,7 +1566,9 @@ Si le délinquant a tué avec une absence particulière de scrupules, notamment 
 
 ###### Art. 113[^art_113-1]
 
-Si le délinquant a tué alors qu’il était en proie à une émotion violente que les circonstances rendaient excusable, ou qu’il était au moment de l’acte dans un état de profond désarroi, il sera puni de la réclusion pour dix ans au plus ou de l’emprisonnement pour un à cinq ans.
+Si le délinquant a tué alors qu’il était en proie à une émotion violente que les circonstances rendaient excusable, ou qu’il était au moment de <br>
+
+l’acte dans un état de profond désarroi, il sera puni de la réclusion pour dix ans au plus ou de l’emprisonnement pour un à cinq ans.
 
 [^art_113-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
 
@@ -2992,9 +2994,9 @@ sera puni de l’emprisonnement ou de l’amende.
 
 [^art_243-1]: Nouvelle teneur selon le ch. 3 de l'annexe à la LF du 22 déc. 1999 sur l'unité monétaire et les moyens de paiement, en vigueur depuis le 1er mai 2000 (RS 941.10).
 
-##### Importation, acquisition <br>et prise en <br>dépôt de <br>fausse monnaie
+#### Importation, acquisition <br>et prise en <br>dépôt de <br>fausse monnaie
 
-###### Art. 244
+##### Art. 244
 
 <sup>1</sup> Celui qui aura importé, acquis ou pris en dépôt des pièces de monnaie, du papier-monnaie ou des billets de banque faux ou falsifiés, dans le dessein de les mettre en circulation comme authentiques ou comme intacts, sera puni de l’emprisonnement.[^art_244-1]
 
@@ -3002,9 +3004,9 @@ sera puni de l’emprisonnement ou de l’amende.
 
 [^art_244-1]: Nouvelle teneur selon le ch. 3 de l'annexe à la LF du 22 déc. 1999 sur l'unité monétaire et les moyens de paiement, en vigueur depuis le 1er mai 2000 (RS 941.10).
 
-##### Falsification <br>des timbres officiels <br>de valeur
+#### Falsification <br>des timbres officiels <br>de valeur
 
-###### Art. 245
+##### Art. 245
 
 1\. Celui qui, dans le dessein de les employer comme authentiques ou intacts, aura contrefait ou falsifié des timbres officiels de valeur, notamment des timbres-poste, des estampilles ou des timbres-quittances,
 
@@ -3016,9 +3018,9 @@ Le délinquant est aussi punissable lorsqu’il a commis le délit à l’étran
 
 2\. Celui qui aura employé comme authentiques, intacts ou encore valables des timbres officiels de valeur faux, falsifiés ou oblitérés, sera puni de l’emprisonnement ou de l’amende.
 
-##### Falsification <br>des marques officielles
+#### Falsification <br>des marques officielles
 
-###### Art. 246
+##### Art. 246
 
 Celui qui, dans le dessein de les employer comme authentiques ou intactes, aura contrefait ou falsifié les marques officielles que l’autorité appose sur un objet pour constater le résultat d’un examen ou l’octroi d’une autorisation, par exemple l’empreinte du poinçon du contrôle des ouvrages d’or et d’argent, les marques des inspecteurs de boucherie ou de l’administration des douanes,
 
@@ -3026,9 +3028,9 @@ celui qui aura employé comme authentiques ou intactes de telles marques contref
 
 sera puni de l’emprisonnement ou de l’amende.
 
-##### Appareils de falsification et emploi illicite d’appareils
+#### Appareils de falsification et emploi illicite d’appareils
 
-###### Art. 247
+##### Art. 247
 
 Celui qui, pour en faire un usage illicite, aura fabriqué ou se sera procuré des appareils destinés à la contrefaçon ou à la falsification des monnaies, du papier-monnaie, des billets de banque ou des timbres officiels de valeur,
 
@@ -3036,9 +3038,9 @@ celui qui aura fait un usage illicite des appareils servant à la fabrication de
 
 sera puni de l’emprisonnement.
 
-##### Falsification des poids et mesures
+#### Falsification des poids et mesures
 
-###### Art. 248
+##### Art. 248
 
 Celui qui, dans le dessein de tromper autrui dans les relations d’affaires,
 
@@ -3050,9 +3052,9 @@ ou aura fait usage de poids, mesures, balances ou autres instruments de mesure f
 
 sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement.
 
-##### Confiscation
+#### Confiscation
 
-###### Art. 249[^art_249-1]
+##### Art. 249[^art_249-1]
 
 <sup>1</sup> Les pièces de monnaie, le papier-monnaie, les billets de banque, les timbres officiels de valeur, les marques officielles, les mesures, poids, balances et autres instruments de mesure faux ou falsifiés, ainsi que les appareils servant à la falsification, seront confisqués et rendus inutilisables ou détruits.
 
@@ -3060,9 +3062,9 @@ sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement.
 
 [^art_249-1]: Nouvelle teneur selon le ch. 3 de l'annexe à la LF du 22 déc. 1999 sur l'unité monétaire et les moyens de paiement, en vigueur depuis le 1er mai 2000 (RS 941.10).
 
-##### Monnaies <br>et timbres <br>de valeur <br>étrangers
+#### Monnaies <br>et timbres <br>de valeur <br>étrangers
 
-###### Art. 250
+##### Art. 250
 
 Les dispositions du présent titre sont aussi applicables aux monnaies, au papier-monnaie, aux billets de banque et aux timbres de valeur étrangers.
 
@@ -3976,33 +3978,33 @@ La personne responsable au sens de l'article 27, 2e et 3e alinéas, d'une public
 
 #### 1. Corruption d’agents publics suisses.
 
-#### Corruption <br>active
+##### Corruption <br>active
 
-##### Art. 322*ter*
+###### Art. 322ter
 
 Celui qui aura offert, promis ou octroyé un avantage indu à un membre d’une autorité judiciaire ou autre, à un fonctionnaire, à un expert, un traducteur ou un interprète commis par une autorité, à un arbitre ou à un militaire, en faveur de l’un d’eux ou d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité officielle et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation
 
 sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement.
 
-#### Corruption <br>passive
+##### Corruption <br>passive
 
-##### Art. 322*quater*
+###### Art. 322quater
 
 Celui qui, en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, ou en tant qu’arbitre, aura sollicité, se sera fait promettre ou aura accepté un avantage indu, en sa faveur ou en celle d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité officielle et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation
 
 sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement.
 
-#### Octroi d’un avantage
+##### Octroi d’un avantage
 
-##### Art. 322*quinquies*
+###### Art. 322quinquies
 
 Celui qui aura offert, promis ou octroyé un avantage indu à un membre d’une autorité judiciaire ou autre, à un fonctionnaire, à un expert, un traducteur ou un interprète commis par une autorité, à un arbitre ou à un militaire pour qu’il accomplisse les devoirs de sa charge
 
 sera puni de l’emprisonnement ou de l’amende.
 
-#### Acceptation <br>d’un avantage
+##### Acceptation <br>d’un avantage
 
-##### Art. 322*sexies*
+###### Art. 322sexies
 
 Celui qui, en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, ou en tant qu’arbitre, aura sollicité, se sera fait promettre ou aura accepté un avantage indu pour accomplir les devoirs de sa charge
 
@@ -4010,7 +4012,7 @@ sera puni de l’emprisonnement ou de l’amende*.*
 
 #### 2. Corruption active d’agents publics étrangers
 
-##### Art. 322*septies*
+##### Art. 322septies
 
 Celui qui aura offert, promis ou octroyé un avantage indu à une personne agissant pour un Etat étranger ou une organisation internationale en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, ou en tant qu’arbitre ou militaire, en faveur de cette personne ou d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité officielle et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation
 
@@ -4018,7 +4020,7 @@ sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement*.*
 
 #### 3. Dispositions communes
 
-##### Art. 322*octies*
+##### Art. 322octies
 
 1\. Si la culpabilité de l’auteur et les conséquences de son acte sont si peu importantes qu’une peine serait inappropriée, l’autorité compétente renoncera à le poursuivre, à le renvoyer devant le tribunal ou à lui infliger une peine.
 
@@ -4519,9 +4521,62 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 [^art_351septies-1]: Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1er juillet 1993 (RO 1993 1988 1992; FF 1990 III 1161).
 
-#### 3. Entraide <br>judiciaire.
+##### d. Système informatisé de gestion et d’indexation de dossiers et de personnes de l’Office fédéral de la police
 
-##### Obligation <br>des cantons
+###### Art. 351octies[^art_351octies-1]
+
+<sup>1</sup> L’Office fédéral de la police gère un système informatisé de gestion et d’indexation de dossiers et de personnes (IPAS). Le système IPAS peut contenir des données sensibles et des profils de la personnalité. Les données de ce système ne peuvent être traitées que dans les buts suivants:
+
+- a. constater si l’office traite des données se rapportant à une personne déterminée;
+- b. traiter des données concernant les affaires de l’office;
+- c. organiser le déroulement des travaux de manière efficace et rationnelle;
+- d. gérer le suivi des dossiers;
+- e. établir des statistiques.
+
+<sup>2</sup> En vue de poursuivre les buts énoncés à l’al. 1, let. a, c et d, le système IPAS contient les données suivantes:
+
+- a. identité des personnes dont l’office traite des données;
+- b. désignation des services de l’office dans lesquels une personne déterminée est répertoriée;
+- c. désignation des systèmes d’information de l’office dans lesquels une personne déterminée est répertoriée, à l’exception des systèmes visés à l’art. 11 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^art_351octies-2];
+- d. données nécessaires à la localisation et à la gestion correcte des dossiers et des entrées électroniques ainsi qu’au suivi des dossiers.
+
+<sup>3</sup> En vue de poursuivre le but énoncé à l’al. 1, let. b, le système contient en outre, séparément des données mentionnées à l’al. 2, des données relatives aux affaires relevant des domaines suivants:
+
+- a. entraide internationale;
+- b. extradition;
+- c. service d’identification;
+- d. police administrative relevant de la compétence de l’office;
+- e. Interpol.
+
+<sup>4</sup> Le système contient en outre des documents relatifs à des personnes sur support papier ou stockés électroniquement sous forme d’images et d’entrées électroniques, à l’exception des documents et des entrées relatives aux affaires traitées par les Offices centraux de police criminelle.
+
+<sup>5</sup> Outre l’office, l’autorité fédérale compétente pour le traitement des données d’identification peut traiter les données contenues dans le système IPAS.
+
+<sup>6</sup> Les autorités ci-après peuvent consulter en ligne les données du système IPAS mentionnées à l’al. 2, let. a, b et c:
+
+- a. Ministère public de la Confédération lors de l’exécution d’enquêtes de police judiciaire;
+- b. autorités fédérales qui remplissent les tâches visées à l’art. 2, al. 3, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_351octies-3];
+- c. autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visées à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure.
+
+<sup>7</sup> Les autorités fédérales chargées de remplir des tâches relevant des douanes et de la police des frontières peuvent interroger le système en ligne afin de savoir si une personne est enregistrée auprès des offices centraux ou du service Interpol de l’office.
+
+<sup>8</sup> Le Conseil fédéral fixe les modalités, notamment en ce qui concerne:
+
+- a. la responsabilité du traitement des données, le type de données à saisir et la durée de conservation de ces données;
+- b. les services de l’office qui peuvent introduire et consulter directement des données personnelles et les autorités auxquelles des données personnelles peuvent être communiquées dans un cas d’espèce;
+- c. l’autorisation d’accès aux données, en particulier à celles mentionnées aux al. 2, let. b et c, 3 et 4;
+- d. les droits des personnes concernées, notamment s’agissant de la consultation de leur dossier ainsi que de la rectification, de l’archivage et de la destruction de leurs données.
+
+<sup>9</sup> L’application de l’art. 14 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^art_351octies-4] est réservée pour ce qui est du droit à l’information.
+
+[^art_351octies-1]: Introduit par le ch. I de la LF du 18 juin 1999 (Système informatisé de gestion et d’indexation de dossiers et de personnes de l’Office fédéral de la police), en vigueur depuis le 1er juillet 2000 (RO 2000 1855 1857; FF 1997 IV 1149).
+[^art_351octies-2]: RS 172.213.71
+[^art_351octies-3]: RS 120
+[^art_351octies-4]: RS 172.213.71
+
+##### 3. Entraide <br>judiciaire.
+
+###### Obligation <br>des cantons
 
 ###### Art. 352
 
@@ -4536,7 +4591,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 [^art_352-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852 856; FF 1996 IV 533).
 [^art_352-2]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852 856; FF 1996 IV 533).
 
-##### Procédure
+###### Procédure
 
 ###### Art. 353
 
@@ -4548,7 +4603,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 <sup>4</sup> Avant d’être remis au canton requérant, tout inculpé ou condamné sera entendu par l’autorité compétente.
 
-##### Gratuité
+###### Gratuité
 
 ###### Art. 354
 
@@ -4560,7 +4615,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 [^art_354-1]: RS 312.0. Actuellement «art. 27bis».
 
-##### Actes de <br>procédure faits <br>par un canton <br>dans un autre canton
+###### Actes de <br>procédure faits <br>par un canton <br>dans un autre canton
 
 ###### Art. 355
 
@@ -4576,7 +4631,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 [^art_355-1]: Introduit par le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
 
-##### Droit de suite
+###### Droit de suite
 
 ###### Art. 356
 
@@ -4584,13 +4639,13 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 <sup>2</sup> La personne arrêtée sera immédiatement conduite devant le plus voisin des fonctionnaires compétents pour décerner le mandat d’arrêt dans le canton où l’arrestation a eu lieu. Ce fonctionnaire entendra la personne arrêtée et prendra toutes mesures nécessaires.
 
-##### Contestations
+###### Contestations
 
 ###### Art. 357
 
 Toute contestation entre la Confédération et un canton ou entre cantons concernant l’entraide judiciaire sera jugée par le Tribunal fédéral. Jusqu’à la décision, les mesures de sécurité ordonnées seront maintenues.
 
-##### Avis concernant <br>la pornographie
+###### Avis concernant <br>la pornographie
 
 ###### Art. 358[^art_358-1]
 
