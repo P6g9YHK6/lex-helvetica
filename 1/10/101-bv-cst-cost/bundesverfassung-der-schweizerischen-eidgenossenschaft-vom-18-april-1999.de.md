@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20020303/de"
-version_date: "2002-03-03"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20030401/de"
+version_date: "2003-04-01"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 14. Mai 2002)
+vom 18. April 1999 (Stand am 15. Oktober 2002)
 
 Präambel
 
@@ -33,7 +33,7 @@ gewiss, dass frei nur ist, wer seine Freiheit gebraucht, und dass die Stärke de
 
 geben sich folgende Verfassung[^preamble-1]:
 
-[^preamble-1]: Angenommen in der Volksabstimmung vom 18. April 1999 (Erwahrungsbeschluss vom 11. Aug. 1999 – AS 1999 2556 – und BB vom 18. Dez. 1998; BBl 1999 973 162, 1997 I 1, 1999 5986).
+[^preamble-1]: Angenommen in der Volksabstimmung vom 18. April 1999 (BB vom 18. Dez. 1998, BRB vom 11. Aug. 1999 – AS 1999 2556; BBl 1997 I 1, 1999 162 5986).
 
 ## 1. Titel: Allgemeine Bestimmungen
 
@@ -581,7 +581,7 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>3</sup> …[^art_72kirche-1]
 
-[^art_72kirche-1]: Aufgehoben in der Volksabstimmung vom 10. Juni 2001 (Erwahrungsbeschluss vom 22. Aug. 2001- AS 2001 2262 - und BB vom 15. Dez. 2000 - BBl 2000 6108 4038 5581, 2001 4660).
+[^art_72kirche-1]: Aufgehoben in der Volksabstimmung vom 10. Juni 2001 (BB vom 15. Dez. 2000, BRB vom 22. Aug. 2001 – AS 2001 2262; BBl 2000 4038 5581 6108, 2001 4660).
 
 #### 4. Abschnitt: Umwelt und Raumplanung
 
@@ -690,13 +690,15 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 [^art_84alpenquerender-1]: * Mit Übergangsbestimmung
 
-##### Art. 85 Schwerverkehrsabgabe*
+##### Art. 85 Schwerverkehrsabgabe[^art_85schwerverkehrsabgabe-1]*
 
 <sup>1</sup> Der Bund kann auf dem Schwerverkehr eine leistungs- oder verbrauchsabhängige Abgabe erheben, soweit der Schwerverkehr der Allgemeinheit Kosten verursacht, die nicht durch andere Leistungen oder Abgaben gedeckt sind.
 
 <sup>2</sup> Der Reinertrag der Abgabe wird zur Deckung von Kosten verwendet, die im Zusammenhang mit dem Strassenverkehr stehen.
 
 <sup>3</sup> Die Kantone werden am Reinertrag beteiligt. Bei der Bemessung der Anteile sind die besonderen Auswirkungen der Abgabe in Berg- und Randgebieten zu berücksichtigen.
+
+[^art_85schwerverkehrsabgabe-1]: * Mit Übergangsbestimmung
 
 ##### Art. 86 Verbrauchssteuer auf Treibstoffen und übrige Verkehrsabgaben
 
@@ -743,11 +745,9 @@ Die Gesetzgebung über den Eisenbahnverkehr, die Seilbahnen, die Schifffahrt sow
 
 <sup>5</sup> Der Bund trägt in seiner Energiepolitik den Anstrengungen der Kantone und Gemeinden sowie der Wirtschaft Rechnung; er berücksichtigt die Verhältnisse in den einzelnen Landesgegenden und die wirtschaftliche Tragbarkeit.
 
-##### Art. 90 Kernenergie[^art_90kernenergie-1]*
+##### Art. 90 Kernenergie*
 
 Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
-
-[^art_90kernenergie-1]: * Mit Übergangsbestimmung
 
 ##### Art. 91 Transport von Energie
 
@@ -773,9 +773,9 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>5</sup> Programmbeschwerden können einer unabhängigen Beschwerdeinstanz vorgelegt werden.
 
-#### 7. Abschnitt: Wirtschaft
+##### 7. Abschnitt: Wirtschaft
 
-##### Art. 94 Grundsätze der Wirtschaftsordnung
+###### Art. 94 Grundsätze der Wirtschaftsordnung
 
 <sup>1</sup> Bund und Kantone halten sich an den Grundsatz der Wirtschaftsfreiheit.
 
@@ -785,7 +785,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>4</sup> Abweichungen vom Grundsatz der Wirtschaftsfreiheit, insbesondere auch Massnahmen, die sich gegen den Wettbewerb richten, sind nur zulässig, wenn sie in der Bundesverfassung vorgesehen oder durch kantonale Regalrechte begründet sind.
 
-##### Art. 95 Privatwirtschaftliche Erwerbstätigkeit[^art_95privatwirtschaftliche-1]*
+###### Art. 95 Privatwirtschaftliche Erwerbstätigkeit[^art_95privatwirtschaftliche-1]*
 
 <sup>1</sup> Der Bund kann Vorschriften erlassen über die Ausübung der privatwirtschaftlichen Erwerbstätigkeit.
 
@@ -793,7 +793,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 [^art_95privatwirtschaftliche-1]: * Mit Übergangsbestimmung
 
-##### Art. 96 Wettbewerbspolitik
+###### Art. 96 Wettbewerbspolitik
 
 <sup>1</sup> Der Bund erlässt Vorschriften gegen volkswirtschaftlich oder sozial schädliche Auswirkungen von Kartellen und anderen Wettbewerbsbeschränkungen.
 
@@ -802,7 +802,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 - a. zur Verhinderung von Missbräuchen in der Preisbildung durch marktmächtige Unternehmen und Organisationen des privaten und des öffentlichen Rechts;
 - b. gegen den unlauteren Wettbewerb.
 
-##### Art. 97 Schutz der Konsumentinnen und Konsumenten
+###### Art. 97 Schutz der Konsumentinnen und Konsumenten
 
 <sup>1</sup> Der Bund trifft Massnahmen zum Schutz der Konsumentinnen und Konsumenten.
 
@@ -810,7 +810,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>3</sup> Die Kantone sehen für Streitigkeiten bis zu einem bestimmten Streitwert ein Schlichtungsverfahren oder ein einfaches und rasches Gerichtsverfahren vor. Der Bundesrat legt die Streitwertgrenze fest.
 
-##### Art. 98 Banken und Versicherungen
+###### Art. 98 Banken und Versicherungen
 
 <sup>1</sup> Der Bund erlässt Vorschriften über das Banken- und Börsenwesen; er trägt dabei der besonderen Aufgabe und Stellung der Kantonalbanken Rechnung.
 
@@ -818,7 +818,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>3</sup> Er erlässt Vorschriften über das Privatversicherungswesen.
 
-##### Art. 99 Geld- und Währungspolitik
+###### Art. 99 Geld- und Währungspolitik
 
 <sup>1</sup> Das Geld- und Währungswesen ist Sache des Bundes; diesem allein steht das Recht zur Ausgabe von Münzen und Banknoten zu.
 
@@ -828,7 +828,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>4</sup> Der Reingewinn der Schweizerischen Nationalbank geht zu mindestens zwei Dritteln an die Kantone.
 
-##### Art. 100 Konjunkturpolitik
+###### Art. 100 Konjunkturpolitik
 
 <sup>1</sup> Der Bund trifft Massnahmen für eine ausgeglichene konjunkturelle Entwicklung, insbesondere zur Verhütung und Bekämpfung von Arbeitslosigkeit und Teuerung.
 
@@ -842,13 +842,13 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>6</sup> Der Bund kann die Unternehmen zur Bildung von Arbeitsbeschaffungsreserven verpflichten; er gewährt dafür Steuererleichterungen und kann dazu auch die Kantone verpflichten. Nach der Freigabe der Reserven entscheiden die Unternehmen frei über deren Einsatz im Rahmen der gesetzlichen Verwendungszwecke.
 
-##### Art. 101 Aussenwirtschaftspolitik
+###### Art. 101 Aussenwirtschaftspolitik
 
 <sup>1</sup> Der Bund wahrt die Interessen der schweizerischen Wirtschaft im Ausland.
 
 <sup>2</sup> In besonderen Fällen kann er Massnahmen treffen zum Schutz der inländischen Wirtschaft. Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
 
-##### Art. 102 Landesversorgung[^art_102landesversorgung-1]*
+###### Art. 102 Landesversorgung[^art_102landesversorgung-1]*
 
 <sup>1</sup> Der Bund stellt die Versorgung des Landes mit lebenswichtigen Gütern und Dienstleistungen sicher für den Fall machtpolitischer oder kriegerischer Bedrohungen sowie in schweren Mangellagen, denen die Wirtschaft nicht selbst zu begegnen vermag. Er trifft vorsorgliche Massnahmen.
 
@@ -856,11 +856,11 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 [^art_102landesversorgung-1]: * Mit Übergangsbestimmung
 
-##### Art. 103 Strukturpolitik*
+###### Art. 103 Strukturpolitik*
 
 Der Bund kann wirtschaftlich bedrohte Landesgegenden unterstützen sowie Wirtschaftszweige und Berufe fördern, wenn zumutbare Selbsthilfemassnahmen zur Sicherung ihrer Existenz nicht ausreichen. Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
 
-##### Art. 104 Landwirtschaft
+###### Art. 104 Landwirtschaft
 
 <sup>1</sup> Der Bund sorgt dafür, dass die Landwirtschaft durch eine nachhaltige und auf den Markt ausgerichtete Produktion einen wesentlichen Beitrag leistet zur:
 
@@ -881,27 +881,27 @@ Der Bund kann wirtschaftlich bedrohte Landesgegenden unterstützen sowie Wirtsch
 
 <sup>4</sup> Er setzt dafür zweckgebundene Mittel aus dem Bereich der Landwirtschaft und allgemeine Bundesmittel ein.
 
-##### Art. 105 Alkohol
+###### Art. 105 Alkohol
 
 Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wasser ist Sache des Bundes. Der Bund trägt insbesondere den schädlichen Wirkungen des Alkoholkonsums Rechnung.
 
-##### Art. 106 Glücksspiele[^art_106gl-1]*
+###### Art. 106 Glücksspiele[^art_106gl-1]*
 
 <sup>1</sup> Die Gesetzgebung über Glücksspiele und Lotterien ist Sache des Bundes.
 
 <sup>2</sup> Für die Errichtung und den Betrieb von Spielbanken ist eine Konzession des Bundes erforderlich. Er berücksichtigt bei der Konzessionserteilung die regionalen Gegebenheiten und die Gefahren des Glücksspiels.
 
-<sup>3</sup> Der Bund erhebt eine ertragsabhängige Spielbankenabgabe; diese darf 80 Prozent der Bruttospielerträge aus dem Betrieb der Spielbanken nicht übersteigen. Sie wird zur Deckung des Bundesbeitrags an die Alters-, Hinterlassenen- und Invalidenversicherung verwendet.
+<sup>3</sup> Der Bund erhebt eine ertragsabhängige Spielbankenabgabe; diese darf 80 Prozent der Bruttospielerträge aus dem Betrieb der Spielbanken nicht übersteigen. Sie wird zur Deckung des Bundesbeitrags an die Alters, Hinterlassenen- und Invalidenversicherung verwendet.
 
 <sup>4</sup> Für die Zulassung von Geschicklichkeitsspielautomaten mit Gewinnmöglichkeit sind die Kantone zuständig.
 
 [^art_106gl-1]: * Mit Übergangsbestimmung
 
-##### Art. 107 Waffen und Kriegsmaterial
+###### Art. 107 Waffen und Kriegsmaterial
 
 <sup>1</sup> Der Bund erlässt Vorschriften gegen den Missbrauch von Waffen, Waffenzubehör und Munition.
 
-<sup>2</sup> Er erlässt Vorschriften über die Herstellung, die Beschaffung und den Vertrieb sowie über die Ein-, Aus- und Durchfuhr von Kriegsmaterial.
+<sup>2</sup> Er erlässt Vorschriften über die Herstellung, die Beschaffung und den Vertrieb sowie über die Ein, Aus- und Durchfuhr von Kriegsmaterial.
 
 #### 8. Abschnitt: Wohnen, Arbeit, soziale Sicherheit und Gesundheit
 
@@ -938,11 +938,11 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 ##### Art. 111 Alters-, Hinterlassenen- und Invalidenvorsorge
 
-<sup>1</sup> Der Bund trifft Massnahmen für eine ausreichende Alters-, Hinterlassenen- und Invalidenvorsorge. Diese beruht auf drei Säulen, nämlich der eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung, der beruflichen Vorsorge und der Selbstvorsorge.
+<sup>1</sup> Der Bund trifft Massnahmen für eine ausreichende Alters, Hinterlassenen- und Invalidenvorsorge. Diese beruht auf drei Säulen, nämlich der eidgenössischen Alters, Hinterlassenen- und Invalidenversicherung, der beruflichen Vorsorge und der Selbstvorsorge.
 
-<sup>2</sup> Der Bund sorgt dafür, dass die eidgenössische Alters-, Hinterlassenen- und Invalidenversicherung sowie die berufliche Vorsorge ihren Zweck dauernd erfüllen können.
+<sup>2</sup> Der Bund sorgt dafür, dass die eidgenössische Alters, Hinterlassenen- und Invalidenversicherung sowie die berufliche Vorsorge ihren Zweck dauernd erfüllen können.
 
-<sup>3</sup> Er kann die Kantone verpflichten, Einrichtungen der eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung sowie der beruflichen Vorsorge von der Steuerpflicht zu befreien und den Versicherten und ihren Arbeitgeberinnen und Arbeitgebern auf Beiträgen und anwartschaftlichen Ansprüchen Steuererleichterungen zu gewähren.
+<sup>3</sup> Er kann die Kantone verpflichten, Einrichtungen der eidgenössischen Alters, Hinterlassenen- und Invalidenversicherung sowie der beruflichen Vorsorge von der Steuerpflicht zu befreien und den Versicherten und ihren Arbeitgeberinnen und Arbeitgebern auf Beiträgen und anwartschaftlichen Ansprüchen Steuererleichterungen zu gewähren.
 
 <sup>4</sup> Er fördert in Zusammenarbeit mit den Kantonen die Selbstvorsorge namentlich durch Massnahmen der Steuer- und Eigentumspolitik.
 
@@ -1056,7 +1056,7 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 
 <sup>3</sup> Die Spende von menschlichen Organen, Geweben und Zellen ist unentgeltlich. Der Handel mit menschlichen Organen ist verboten.
 
-[^art_119a-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (Erwahrungsbeschluss des BR vom 23. März 1999 - AS 1999 1341 - und BB vom 26. Juni 1998 - BBl 1997 III 653, 1998 3473, 1999 2912 8768).
+[^art_119a-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (BB vom 26. Juni 1998, BRB vom 23. März 1999 – AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768).
 
 ##### Art. 120 Gentechnologie im Ausserhumanbereich
 
@@ -1082,17 +1082,19 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 
 <sup>3</sup> Rechtskräftige Zivilurteile sind in der ganzen Schweiz vollstreckbar.
 
-##### Art. 123 Strafrecht
+##### Art. 123[^art_123strafrecht-1] Strafrecht
 
-<sup>1</sup> Die Gesetzgebung auf dem Gebiet des Strafrechts ist Sache des Bundes.
+<sup>1</sup> Die Gesetzgebung auf dem Gebiet des Strafrechts und des Strafprozessrechts ist Sache des Bundes.
 
-<sup>2</sup> Der Bund kann den Kantonen Beiträge gewähren:
+<sup>2</sup> Für die Organisation der Gerichte, die Rechtsprechung in Strafsachen sowie den Straf- und Massnahmenvollzug sind die Kantone zuständig, soweit das Gesetz nichts anderes vorsieht.
+
+<sup>3</sup> Der Bund kann den Kantonen Beiträge gewähren:
 
 - a. für die Errichtung von Anstalten;
 - b. für Verbesserungen im Straf- und Massnahmenvollzug;
 - c. an Einrichtungen, die erzieherische Massnahmen an Kindern, Jugendlichen und jungen Erwachsenen vollziehen.
 
-<sup>3</sup> Für die Organisation der Gerichte, das gerichtliche Verfahren und die Rechtsprechung in Strafsachen sind die Kantone zuständig.
+[^art_123strafrecht-1]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. April 2003 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 – AS 2002 3148 3147; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
 
 ##### Art. 124 Opferhilfe
 
@@ -1116,7 +1118,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>5</sup> Das Gesetz regelt die Einzelheiten.
 
-[^art_126haushaltf-1]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (Erwahrungsbeschluss vom 4. Febr. 2002 - AS 2002 241 242 - und BB vom 22. Juni 2001 - BBl 2001 2878, 2000 4653, 2001 2387, 2002 1209).
+[^art_126haushaltf-1]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
 
 #### Art. 127 Grundsätze der Besteuerung
 
@@ -1150,18 +1152,17 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>3</sup> Der Bund kann Vorschriften gegen ungerechtfertigte steuerliche Vergünstigungen erlassen.
 
-#### Art. 130 Mehrwertsteuer[^art_130mehrwertsteuer-1]*
+#### Art. 130 Mehrwertsteuer*
 
 <sup>1</sup> Der Bund kann auf Lieferungen von Gegenständen und auf Dienstleistungen einschliesslich Eigenverbrauch sowie auf Einfuhren eine Mehrwertsteuer mit einem Höchstsatz von 6,5 Prozent erheben.
 
 2 5 Prozent des Steuerertrags werden für Massnahmen zur Entlastung unterer Einkommensschichten verwendet.
 
-<sup>3</sup> Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters-, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann der Satz der Mehrwertsteuer in der Form eines Bundesgesetzes um höchstens 1 Prozentpunkt angehoben werden[^art_130mehrwertsteuer-2].
+<sup>3</sup> Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann der Satz der Mehrwertsteuer in der Form eines Bundesgesetzes um höchstens 1 Prozentpunkt angehoben werden[^art_130mehrwertsteuer-1].
 
-[^art_130mehrwertsteuer-1]: * Mit Übergangsbestimmung
-[^art_130mehrwertsteuer-2]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 1-3 des BG vom 2. Sept. 1999 über die Mehrwertsteuer, in der Fassung vom 23. Dez. 1999 (SR 641.20). Danach betragen die Mehrwertsteuersätze mit Wirkung ab 1. Jan. 2001 7,6% (Normalsatz), 2,4% (ermässigter Satz) und 3,6% (Sondersatz für Beherbergungsleistungen bis zum 31. Dez. 2003).
+[^art_130mehrwertsteuer-1]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 1–3 des BG vom 2. Sept. 1999 über die Mehrwertsteuer, in der Fassung vom 23. Dez. 1999 (SR 641.20). Danach betragen die Mehrwertsteuersätze mit Wirkung ab 1. Jan. 2001 7,6 % (Normalsatz), 2,4 % (ermässigter Satz) und 3,6 % (Sondersatz für Beherbergungsleistungen bis zum 31. Dez. 2003).
 
-#### Art. 131 Besondere Verbrauchssteuern*
+#### Art. 131 Besondere Verbrauchssteuern[^art_131besondere-1]*
 
 <sup>1</sup> Der Bund kann besondere Verbrauchssteuern erheben auf:
 
@@ -1174,6 +1175,8 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 <sup>2</sup> Er kann auf der Verbrauchssteuer auf Treibstoffen einen Zuschlag erheben.
 
 <sup>3</sup> Die Kantone erhalten 10 Prozent des Reinertrags aus der Besteuerung der gebrannten Wasser. Diese Mittel sind zur Bekämpfung der Ursachen und Wirkungen von Suchtproblemen zu verwenden.
+
+[^art_131besondere-1]: * Mit Übergangsbestimmung
 
 #### Art. 132 Stempelsteuer und Verrechnungssteuer*
 
@@ -1389,8 +1392,8 @@ Die Sitzungen der Räte sind öffentlich. Das Gesetz kann Ausnahmen vorsehen.
 
 <sup>4</sup> Die Bundesversammlung kann die Beträge nach Absatz 3 Buchstabe b mit einer Verordnung der Teuerung anpassen.[^art_159verhandlungsf-2]
 
-[^art_159verhandlungsf-1]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (Erwahrungsbeschluss vom 4. Febr. 2002 - AS 2002 241 242 - und BB vom 22. Juni 2001 - BBl 2001 2878, 2000 4653, 2001 2387, 2002 1209).
-[^art_159verhandlungsf-2]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (Erwahrungsbeschluss vom 4. Febr. 2002 - AS 2002 241 242 - und BB vom 22. Juni 2001 - BBl 2001 2878, 2000 4653, 2001 2387, 2002 1209).
+[^art_159verhandlungsf-1]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^art_159verhandlungsf-2]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
 
 ##### Art. 160 Initiativrecht und Antragsrecht
 
@@ -1517,8 +1520,8 @@ Der Bundesrat ist die oberste leitende und vollziehende Behörde des Bundes.
 
 <sup>4</sup> Dabei ist darauf Rücksicht zu nehmen, dass die Landesgegenden und Sprachregionen angemessen vertreten sind.[^art_175zusammensetzung-2]
 
-[^art_175zusammensetzung-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (Erwahrungsbeschluss des BR vom 2. März 1999 - AS 1999 1239 - und BB vom 9. Okt. 1998 - BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
-[^art_175zusammensetzung-2]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (Erwahrungsbeschluss des BR vom 2. März 1999 - AS 1999 1239 - und BB vom 9. Okt. 1998 - BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
+[^art_175zusammensetzung-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
+[^art_175zusammensetzung-2]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
 
 ##### Art. 176 Vorsitz
 
@@ -1634,15 +1637,25 @@ Der Bundesrat unterbreitet der Bundesversammlung Entwürfe zu ihren Erlassen.
 
 <sup>2</sup> Das Gesetz kann bestimmte Fälle anderen Bundesbehörden zur Entscheidung zuweisen.
 
-#### Art. 190 Zivil-, Straf- und Verwaltungsgerichtsbarkeit
+#### Art. 190 Zivil, Straf- und Verwaltungsgerichtsbarkeit
 
-<sup>1</sup> Das Gesetz bestimmt die Zuständigkeit des Bundesgerichts in Zivil-, Straf- und Verwaltungssachen sowie in anderen Bereichen des Rechts.
+<sup>1</sup> Das Gesetz bestimmt die Zuständigkeit des Bundesgerichts in Zivil, Straf- und Verwaltungssachen sowie in anderen Bereichen des Rechts.
 
 <sup>2</sup> Die Kantone können dem Bundesgericht mit Zustimmung der Bundesversammlung Streitigkeiten aus dem kantonalen Verwaltungsrecht zur Beurteilung zuweisen.
 
 #### Art. 191 Massgebendes Recht
 
 Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen rechtsanwendenden Behörden massgebend.
+
+#### Art. 191*a*[^art_191aweitere-1] Weitere richterliche Behörden des Bundes
+
+<sup>1</sup> Der Bund bestellt ein Strafgericht; dieses beurteilt erstinstanzlich Straffälle, die das Gesetz der Gerichtsbarkeit des Bundes zuweist. Das Gesetz kann weitere Zuständigkeiten des Bundesstrafgerichts begründen.
+
+<sup>2</sup> Der Bund bestellt richterliche Behörden für die Beurteilung von öffentlich-rechtlichen Streitigkeiten aus dem Zuständigkeitsbereich der Bundesverwaltung.
+
+<sup>3</sup> Das Gesetz kann weitere richterliche Behörden des Bundes vorsehen.
+
+[^art_191aweitere-1]: Angenommen in der Volksabstimmung vom 12. März 2000, Abs. 1 in Kraft seit 1. April 2003 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 – AS 2002 3148 3147; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202). Die übrigen Abs. treten zu einem späteren Zeitpunkt in Kraft.
 
 ## 6. Titel: Revision der Bundesverfassung und Übergangsbestimmungen
 
@@ -1686,25 +1699,26 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 
 2\. Übergangsbestimmung zu Art. 85 (Pauschale Schwerverkehrsabgabe)
 
-<sup>1</sup> Der Bund erhebt für die Benützung der dem allgemeinen Verkehr geöffneten <br>Strassen auf in- und ausländischen Motorfahrzeugen und Anhängern mit einem Gesamtgewicht von je über 3,5 t eine jährliche Abgabe.
+<sup>1</sup> Der Bund erhebt für die Benützung der dem allgemeinen Verkehr geöffneten Strassen auf in- und ausländischen Motorfahrzeugen und Anhängern mit einem Gesamtgewicht von je über 3,5 t eine jährliche Abgabe.
 
 <sup>2</sup> Diese Abgabe beträgt:
 
 |  | a. | für Lastwagen und Sattelmotorfahrzeuge von |  |  |
 |---|---|---|---|---|
-|  |  | – | über 3,5 bis 12 t | Fr. 650 |
-|  |  | – | über 12 bis 18 t | Fr. 2000 |
-|  |  | – | über 18 bis 26 t | Fr. 3000 |
-|  |  | – | über 26 t | Fr. 4000 |
+|  |  |  |  | Fr. |
+|  |  | – | über 3,5 bis 12 t | 650 |
+|  |  | – | über 12 bis 18 t | 2000 |
+|  |  | – | über 18 bis 26 t | 3000 |
+|  |  | – | über 26 t | 4000 |
 |  | b. | für Anhänger von |  |  |
-|  |  | – | über 3,5 bis 8 t | Fr. 650 |
-|  |  | – | über 8 bis 10 t | Fr. 1500 |
-|  |  | – | von über 10 t | Fr. 2000 |
-|  | c. | für Gesellschaftswagen | Fr. 650 |  |
+|  |  | – | über 3,5 bis 8 t | 650 |
+|  |  | – | über 8 bis 10 t | 1500 |
+|  |  | – | von über 10 t | 2000 |
+|  | c. | für Gesellschaftswagen | 650 |  |
 
 <sup>3</sup> Die Abgabesätze können in der Form eines Bundesgesetzes angepasst werden, sofern die Strassenverkehrskosten dies rechtfertigen.
 
-<sup>4</sup> Ausserdem kann der Bundesrat die Tarifkategorie ab 12 t nach Absatz 2 auf dem Verordnungsweg an allfällige Änderungen der Gewichtskategorien im Strassenverkehrsgesetz[^art_196-2] anpassen.
+<sup>4</sup> Ausserdem kann der Bundesrat die Tarifkategorie ab 12 t nach Absatz 2 auf dem Verordnungsweg an allfällige Änderungen der Gewichtskategorien im Strassenverkehrsgesetz vom 19. Dezember 1958[^art_196-2] anpassen.
 
 <sup>5</sup> Der Bundesrat bestimmt für Fahrzeuge, die nicht das ganze Jahr in der Schweiz im Verkehr stehen, entsprechend abgestufte Abgabesätze; er berücksichtigt den Erhebungsaufwand.
 
@@ -1716,9 +1730,9 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 
 3\. Übergangsbestimmung zu Art. 87 (Eisenbahnen und weitere Verkehrsträger)
 
-<sup>1</sup>Die Eisenbahngrossprojekte umfassen die Neue Eisenbahn-Alpentransversale (NEAT), BAHN 2000, den Anschluss der Ost- und Westschweiz an das europäische Eisenbahn-Hochleistungsnetz sowie die Verbesserung des Lärmschutzes entlang der Eisenbahnstrecken durch aktive und passive Massnahmen.
+<sup>1</sup> Die Eisenbahngrossprojekte umfassen die Neue Eisenbahn-Alpentransversale (NEAT), BAHN 2000, den Anschluss der Ost- und Westschweiz an das europäische Eisenbahn-Hochleistungsnetz sowie die Verbesserung des Lärmschutzes entlang der Eisenbahnstrecken durch aktive und passive Massnahmen.
 
-<sup>2</sup>Der Bundesrat kann zur Finanzierung der Eisenbahngrossprojekte:
+<sup>2</sup> Der Bundesrat kann zur Finanzierung der Eisenbahngrossprojekte:
 
 - a. den vollen Ertrag der pauschalen Schwerverkehrsabgabe nach Artikel 196 Ziffer 2 bis zur Inkraftsetzung der leistungs- oder verbrauchsabhängigen Schwerverkehrsabgabe nach Artikel 85 verwenden und dafür die Abgabesätze bis um höchstens 100 Prozent erhöhen;
 - b. höchstens zwei Drittel des Ertrags der leistungs- oder verbrauchsabhängigen Schwerverkehrsabgabe nach Artikel 85 verwenden;
@@ -1735,7 +1749,7 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 
 4\. Übergangsbestimmung zu Art. 90 (Kernenergie)
 
-Bis zum 23. September 2000 werden keine Rahmen-, Bau-, Inbetriebnahme- oder Betriebsbewilligungen für neue Einrichtungen zur Erzeugung von Kernenergie erteilt.
+Bis zum 23. September 2000 werden keine Rahmen, Bau, Inbetriebnahme- oder Betriebsbewilligungen für neue Einrichtungen zur Erzeugung von Kernenergie erteilt.
 
 5\. Übergangsbestimmung zu Art. 95 (Privatwirtschaftliche Erwerbstätigkeit)
 
@@ -1770,9 +1784,9 @@ Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfass
 
 <sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes[^art_196-3] nicht angerechnet.
 
-10\. Übergangsbestimmung zu Art. 112 (Alters-, Hinterlassenen- und Invalidenversicherung)
+10\. Übergangsbestimmung zu Art. 112 (Alters, Hinterlassenen- und Invalidenversicherung)
 
-Solange die eidgenössische Alters-, Hinterlassenen- und Invalidenversicherung den Existenzbedarf nicht deckt, richtet der Bund den Kantonen Beiträge an die Finanzierung von Ergänzungsleistungen aus.
+Solange die eidgenössische Alters, Hinterlassenen- und Invalidenversicherung den Existenzbedarf nicht deckt, richtet der Bund den Kantonen Beiträge an die Finanzierung von Ergänzungsleistungen aus.
 
 11\. Übergangsbestimmung zu Art. 113 (Berufliche Vorsorge)
 
@@ -1862,7 +1876,7 @@ Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2006 befristet.
 - k. Für die Umsatzbesteuerung von Münz- und Feingold sowie von Gegenständen, die bereits einer fiskalischen Sonderbelastung unterliegen, können abweichende Bestimmungen erlassen werden.
 - l. Vereinfachungen können angeordnet werden, wenn sich daraus weder auf die Steuereinnahmen noch auf die Wettbewerbsverhältnisse in wesentlichem Ausmass Auswirkungen ergeben und sofern dadurch die Steuerabrechnung für andere Steuerpflichtige nicht übermässig erschwert wird.
 - m. Steuerhinterziehung und Steuergefährdung werden analog dem übrigen Steuerstrafrecht des Bundes bestraft.
-- n. Die in Artikel 7 des Bundesgesetzes über das Verwaltungsstrafrecht[^art_196-5] für die Strafbarkeit der Geschäftsbetriebe vorgesehene Sonderordnung kann auch auf Fälle angewendet werden, in denen eine Busse von mehr als 5000 Franken in Betracht kommt.
+- n. Die in Artikel 7 des Bundesgesetzes vom 22. März 1974[^art_196-5] über das Verwaltungsstrafrecht für die Strafbarkeit der Geschäftsbetriebe vorgesehene Sonderordnung kann auch auf Fälle angewendet werden, in denen eine Busse von mehr als 5000 Franken in Betracht kommt.
 
 <sup>2</sup> Während der ersten fünf Jahre nach Einführung der Mehrwertsteuer werden pro Jahr 5 Prozent des Ertrages dieser Steuer für die Prämienverbilligung in der Krankenversicherung zu Gunsten unterer Einkommensschichten verwendet. Die Bundesversammlung beschliesst, wie dieser zweckgebundene Anteil der Mehrwertsteuer nach Ablauf dieser Frist weiterzuverwenden ist.
 
@@ -1878,12 +1892,12 @@ Die Biersteuer wird bis zum Erlass eines Bundesgesetzes nach dem bisherigen Rech
 
 Bis zur Neuordnung des Finanzausgleichs unter den Kantonen beträgt der Kantonsanteil am Ertrag der Verrechnungssteuer 12 Prozent. Liegt der Satz der Verrechnungssteuer über 30 Prozent, so beträgt der Kantonsanteil 10 Prozent.
 
-[^art_196-1]: Angenommen in der Volksabstimmung vom 3. März 2002 (Erwahrungsbeschluss des BR vom 26. April 2002 - AS 2002 885 - und BB vom 5. Okt. 2001 - BBl 2001 5731, 2000 2453, 2001 1183, 2002 3690).
+[^art_196-1]: Angenommen in der Volksabstimmung vom 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
 [^art_196-2]: SR 741.01
 [^art_196-3]: SR 822.11
 [^art_196-4]: Es handelt sich um Art. 126 in der Fassung vom 18. April 1999.
 [^art_196-5]: SR 313.0
-[^art_196-6]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 2 des BG vom 2. Sept. 1999 über die Mehrwertsteuer, in der Fassung vom 23. Dez. 1999 (SR 641.20). Danach beträgt der Sondersatz für Beherbergungsleistungen ab 1. Jan. 2001 3,6% und gilt bis zum 31. Dez. 2003.
+[^art_196-6]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 2 des BG vom 2. Sept. 1999 über die Mehrwertsteuer, in der Fassung vom 23. Dez. 1999 (SR 641.20). Danach beträgt der Sondersatz für Beherbergungsleistungen ab 1. Jan. 2001 3,6 % und gilt bis zum 31. Dez. 2003.
 
 #### Art. 197[^art_197-1] Übergangsbestimmungen nach Annahme der Bundesverfassung <br>vom 18. April 1999
 
@@ -1895,7 +1909,7 @@ Bis zur Neuordnung des Finanzausgleichs unter den Kantonen beträgt der Kantonsa
 
 Datum des Inkrafttretens: 1. Januar 2000[^art_197-2]
 
-[^art_197-1]: Angenommen in der Volksabstimmung vom 3. März 2002 (Erwahrungsbeschluss des BR vom 26. April 2002 - AS 2002 885 - und BB vom 5. Okt. 2001 - BBl 2001 5731, 2000 2453, 2001 1183, 2002 3690).
+[^art_197-1]: Angenommen in der Volksabstimmung vom 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
 [^art_197-2]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
 
 ## Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
@@ -1906,19 +1920,29 @@ II
 
 2 Die folgenden Bestimmungen der Bundesverfassung, die in Gesetzesrecht zu überführen sind, gelten weiter bis zum Inkrafttreten der entsprechenden gesetzlichen Bestimmungen:
 
-- a. *Art. 32**quater**Abs. 6*[^schlussbestimmungen_des_bundesbeschlusse-2]
-- Das Hausieren mit geistigen Getränken sowie ihr Verkauf im Umherziehen sind untersagt.
-- b. *Art. 36**quinquies**Abs. 1 erster Satz, 2 zweiter - letzter Satz und 4 zweiter Satz*[^schlussbestimmungen_des_bundesbeschlusse-3]
-- 1 Der Bund erhebt für die Benützung der Nationalstrassen erster und zweiter Klasse auf in- und ausländischen Motorfahrzeugen und Anhängern bis zu einem Gesamtgewicht von je 3,5 Tonnen eine jährliche Abgabe von 40 Franken. ...
-- 2 ... Der Bundesrat kann bestimmte Fahrzeuge von der Abgabe befreien und Sonderregelungen treffen, insbesondere für Fahrten im Grenzbereich. Dadurch dürfen im Ausland immatrikulierte Fahrzeuge nicht besser gestellt werden als schweizerische. Der Bundesrat kann für Übertretungen Bussen vorsehen. Die Kantone ziehen die Abgabe für die im Inland immatrikulierten Fahrzeuge ein und überwachen die Einhaltung der Vorschriften bei allen Fahrzeugen.
-- 4 ... Das Gesetz kann die Abgabe auf weitere Fahrzeugkategorien, die nicht der Schwerverkehrsabgabe unterstehen, ausdehnen.
-- c. *Art. 121**bis**Abs. 1, 2 und Abs. 3 erster und zweiter Satz*[^schlussbestimmungen_des_bundesbeschlusse-4]
-- 1 Beschliesst die Bundesversammlung einen Gegenentwurf, so werden den Stimmberechtigten auf dem gleichen Stimmzettel drei Fragen vorgelegt. Jeder Stimmberechtigte kann uneingeschränkt erklären:
-  - 1. ob er das Volksbegehren dem geltenden Recht vorziehe;
-  - 2. ob er den Gegenentwurf dem geltenden Recht vorziehe;
-  - 3. welche der beiden Vorlagen in Kraft treten soll, falls Volk und Stände beide Vorlagen dem geltenden Recht vorziehen sollten.
-- 2 Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen fallen ausser Betracht.
-- 3 Werden sowohl das Volksbegehren als auch der Gegenentwurf angenommen, so entscheidet das Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage mehr Volks- und mehr Standesstimmen erzielt. ...
+a. Art. 32quater Abs. 6[^schlussbestimmungen_des_bundesbeschlusse-2]
+
+Das Hausieren mit geistigen Getränken sowie ihr Verkauf im Umherziehen sind untersagt.
+
+b. Art. 36quinquies Abs. 1 erster Satz, 2 zweiter–letzter Satz und 4 zweiter Satz[^schlussbestimmungen_des_bundesbeschlusse-3]
+
+1 Der Bund erhebt für die Benützung der Nationalstrassen erster und zweiter Klasse auf in- und ausländischen Motorfahrzeugen und Anhängern bis zu einem Gesamtgewicht von je 3,5 Tonnen eine jährliche Abgabe von 40 Franken. ...
+
+2 ... Der Bundesrat kann bestimmte Fahrzeuge von der Abgabe befreien und Sonderregelungen treffen, insbesondere für Fahrten im Grenzbereich. Dadurch dürfen im Ausland immatrikulierte Fahrzeuge nicht besser gestellt werden als schweizerische. Der Bundesrat kann für Übertretungen Bussen vorsehen. Die Kantone ziehen die Abgabe für die im Inland immatrikulierten Fahrzeuge ein und überwachen die Einhaltung der Vorschriften bei allen Fahrzeugen.
+
+4 ... Das Gesetz kann die Abgabe auf weitere Fahrzeugkategorien, die nicht der Schwerverkehrsabgabe unterstehen, ausdehnen.
+
+c. Art. 121bis Abs. 1, 2 und Abs. 3 erster und zweiter Satz[^schlussbestimmungen_des_bundesbeschlusse-4]
+
+1 Beschliesst die Bundesversammlung einen Gegenentwurf, so werden den Stimmberechtigten auf dem gleichen Stimmzettel drei Fragen vorgelegt. Jeder Stimmberechtigte kann uneingeschränkt erklären:
+
+- 1. ob er das Volksbegehren dem geltenden Recht vorziehe;
+- 2. ob er den Gegenentwurf dem geltenden Recht vorziehe;
+- 3. welche der beiden Vorlagen in Kraft treten soll, falls Volk und Stände beide Vorlagen dem geltenden Recht vorziehen sollten.
+
+2 Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen fallen ausser Betracht.
+
+3 Werden sowohl das Volksbegehren als auch der Gegenentwurf angenommen, so entscheidet das Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage mehr Volks- und mehr Standesstimmen erzielt. ...
 
 III
 
@@ -2385,6 +2409,8 @@ Bundessteuern
 - – Grundsätze 127
 - – direkte 128, 196 Ziff. 13
 - – indirekte 85, 106, 130–132, 196 Ziff. 2, 14, 15
+
+Bundesstrafgericht 191a
 
 Bundesverfassung
 
@@ -3830,6 +3856,8 @@ Stipendien 66
 
 Störung der Ordnung in einem Kanton 52
 
+Strafgericht des Bundes 191a
+
 Straf- und Massnahmenvollzug 123
 
 Strafprozessrecht 123
@@ -3837,6 +3865,8 @@ Strafprozessrecht 123
 Strafrecht 123
 
 Strafanstalten 123
+
+Straffälle. Gerichtsbarkeit des Bundes 191a
 
 Strafverfahren 32
 
@@ -3852,7 +3882,7 @@ Strassenverkehr
 
 Streik 28
 
-Streitigkeiten
+<br>Streitigkeiten
 
 - – zwischen Arbeitnehmern und Arbeitgebern 28
 - – zwischen Bund und Kantonen oder zwischen Kantonen 44, 189
@@ -4150,7 +4180,7 @@ Volksabstimmungen
 - – über dringlich erklärte Bundesgesetze 165
 - – über Initiativen 138, 139
 
-Volksinitiative
+<br>Volksinitiative
 
 - – allgemein 136, 138–139, 142, 173
 - – mit Gegenentwurf 139, Ziff. II
@@ -4295,11 +4325,11 @@ Wohnung 41
 
 Wohnungsbau 108
 
-Wohnungssuchende 41
+<br>Wohnungssuchende 41
 
 Würde 7, 120
 
-<br>Z
+Z
 
 Zensur 17
 
@@ -4325,7 +4355,7 @@ Zürich 1
 
 Zusammenarbeit
 
-- – von Bund und Kantonen 44-49, 172, 185
+- – von Bund und Kantonen 44–49, 172, 185
 - – von Bund und Kantonen in der Raumplanung 75
 
 Zusammenhalt des Landes 2
@@ -4337,7 +4367,7 @@ Zuschlag zur Verbrauchssteuer auf Treibstoffen 86, 131
 Zuständigkeiten
 
 - – des Bundes 54-135
-- – der Bundesversammlung 163-173
+- – der Bundesversammlung 163–173
 - – des Bundesrates 180-187
 - – des Bundesgerichts 189
 - – der Kantone gegenüber Ausland 56

@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20020303/it"
-version_date: "2002-03-03"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20030401/it"
+version_date: "2003-04-01"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 14 maggio 2002)
+del 18 aprile 1999 (Stato 15 ottobre 2002)
 
 Preambolo
 
@@ -33,7 +33,7 @@ Consci che libero è soltanto chi usa della sua libertà e che la forza di un po
 
 *si sono dati la presente Costituzione*[^preamble-1]*:*
 
-[^preamble-1]: Accettata nella votazione popolare del 18 aprile 1999 (DF dell’11 ago. 1999 – RU 1999 2556 – e DF del 18 dic. 1999; FF 1999 839 151, 1997 I 1, 1999 4968).
+[^preamble-1]: Accettata nella votazione popolare del 18 aprile 1999 (DF del 18 dic. 1998, DCF dell’11 ago. 1999 – RU 1999 2556; FF 1997 I 1, 1999 151 4968).
 
 ## Titolo primo: Disposizioni generali
 
@@ -581,7 +581,7 @@ La Confederazione salvaguarda l’autonomia dei Cantoni.
 
 <sup>3</sup> …[^art_72chiesa-1]
 
-[^art_72chiesa-1]: Abrogato nella votazione popolare del 10 giugno 2001 (DCF del 22 ago. 2001 - RU 2001 2262 - e DF del 15 dic. 2000 - FF 2000 5344 3510 4860, 2001 4200).
+[^art_72chiesa-1]: Abrogato nella votazione popolare del 10 giugno 2001 (DF del 15 dic. 2000, DCF del 22 ago. 2001 – RU 2001 2262; FF 2000 3510 4860 5344, 2001 4200).
 
 ### Sezione 4: Ambiente e pianificazione del territorio
 
@@ -946,7 +946,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 
 <sup>4</sup> In collaborazione con i Cantoni, promuove la previdenza individuale, in particolare mediante provvedimenti di politica fiscale e di politica della proprietà.
 
-##### Art. 112 Assicurazione vecchiaia, superstiti e invalidità*
+##### Art. 112 Assicurazione vecchiaia, superstiti e invalidità[^art_112assicurazione-1]*
 
 <sup>1</sup> La Confederazione emana prescrizioni sull’assicurazione vecchiaia, superstiti e invalidità.
 
@@ -968,6 +968,8 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 
 <sup>6</sup> La Confederazione promuove l’integrazione degli invalidi e sostiene gli sforzi a favore degli anziani, dei superstiti e degli invalidi. A tal fine, può attingere ai fondi dell’assicurazione vecchiaia, superstiti e invalidità.
 
+[^art_112assicurazione-1]: * Con disposizione transitoria.
+
 ##### Art. 113 Previdenza professionale[^art_113previdenza-1]*
 
 <sup>1</sup> La Confederazione emana prescrizioni sulla previdenza professionale.
@@ -975,7 +977,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 <sup>2</sup> In tale ambito si attiene ai principi seguenti:
 
 - a. la previdenza professionale, insieme con l’assicurazione vecchiaia, superstiti e invalidità, deve rendere possibile l’adeguata continuazione del tenore di vita abituale;
-- b. la previdenza professionale è obbligatoria per i dipendenti ; la legge può prevedere eccezioni;
+- b. la previdenza professionale è obbligatoria per i dipendenti; la legge può prevedere eccezioni;
 - c. i datori di lavoro assicurano i dipendenti presso un istituto previdenziale; per quanto necessario, la Confederazione offre loro la possibilità di assicurare i lavoratori presso un istituto di previdenza federale;
 - d. chi esercita un’attività indipendente può assicurarsi facoltativamente presso un istituto di previdenza;
 - e. per dati gruppi d’indipendenti, la Confederazione può dichiarare obbligatoria la previdenza professionale, in generale o per singoli rischi.
@@ -1054,7 +1056,7 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 
 <sup>3</sup> La donazione di organi, tessuti e cellule umane è gratuita. Il commercio di organi umani è vietato.
 
-[^art_119amedicina-1]: Accettato nella votazione popolare del 7 feb. 1999 (DCF del 23 mar. 1999 – RU 1999 1341 – e DF del 26 giu. 1998 – FF 1997 III 557, 1998 2741, 1999 2511 7589).
+[^art_119amedicina-1]: Accettato nella votazione popolare del 7 feb. 1999 (DF del 26 giu. 1998, DCF del 23 mar. 1999 – RU 1999 1341; FF 1997 III 557, 1998 2741, 1999 2511 7589).
 
 ##### Art. 120 Ingegneria genetica in ambito non umano
 
@@ -1080,17 +1082,19 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 
 <sup>3</sup> Le sentenze civili passate in giudicato sono esecutorie in tutta la Svizzera.
 
-##### Art. 123 Diritto penale
+##### Art. 123[^art_123diritto-1] Diritto penale
 
-<sup>1</sup> La legislazione nel campo del diritto penale compete alla Confederazione.
+<sup>1</sup> La legislazione nel campo del diritto penale e della procedura penale compete alla Confederazione.
 
-<sup>2</sup> La Confederazione può concedere contributi ai Cantoni:
+<sup>2</sup> L’organizzazione dei tribunali e l’amministrazione della giustizia in materia penale, nonché l’esecuzione delle pene e delle misure competono ai Cantoni, salvo diversa disposizione della legge.
+
+<sup>3</sup> La Confederazione può concedere contributi ai Cantoni:
 
 - a. per la costruzione di stabilimenti;
 - b. per migliorie nell’esecuzione delle pene e delle misure;
 - c. per istituzioni dove vengono eseguite misure educative nei confronti di fanciulli, adolescenti e giovani adulti.
 
-<sup>3</sup> L’organizzazione dei tribunali, la procedura giudiziaria e l’amministrazione della giustizia in materia penale competono ai Cantoni.
+[^art_123diritto-1]: Accettato nella votazione popolare del 12 mar. 2000 e in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148 3147; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
 
 ##### Art. 124 Aiuto alle vittime di reati
 
@@ -1114,7 +1118,7 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 <sup>5</sup> La legge disciplina i particolari.
 
-[^art_126gestione-1]: Accettato nella votazione popolare del 2 dic. 2001 (DCF del 4 feb. 2002 – RU 2002 242 – e DF del 22 giu. 2001 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+[^art_126gestione-1]: Accettato nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
 
 #### Art. 127 Principi dell’imposizione fiscale
 
@@ -1124,7 +1128,7 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 <sup>3</sup> La doppia imposizione intercantonale è vietata. La Confederazione prende i provvedimenti necessari.
 
-#### Art. 128 Imposte dirette*
+#### Art. 128 Imposte dirette[^art_128imposte-1]*
 
 <sup>1</sup> La Confederazione può riscuotere un’imposta diretta:
 
@@ -1137,6 +1141,8 @@ La legislazione sulla metrologia compete alla Confederazione.
 <sup>3</sup> Le conseguenze della progressione a freddo per l’imposta sul reddito delle persone fisiche sono compensate periodicamente.
 
 <sup>4</sup> I Cantoni provvedono all’imposizione e all’esazione . Tre decimi del gettito fiscale lordo spettano ai Cantoni; almeno un sesto di questa quota è devoluto alla perequazione finanziaria intercantonale.
+
+[^art_128imposte-1]: * Con disposizione transitoria.
 
 #### Art. 129 Armonizzazione fiscale
 
@@ -1155,7 +1161,7 @@ La legislazione sulla metrologia compete alla Confederazione.
 <sup>3</sup> Se, a causa dell’evolversi della piramide delle età, il finanziamento dell’assicurazione vecchiaia, superstiti e invalidità non fosse più garantito, l’aliquota dell’imposta sul valore aggiunto può essere maggiorata di 1 punto percentuale al massimo mediante legge federale[^art_130imposta-2].
 
 [^art_130imposta-1]: * Con disposizione transitoria.
-[^art_130imposta-2]: Il legislatore ha fatto uso di questa competenza: si veda in merito l’art. 36 cpv. 1-3 della L del 2 set. 1999 sull’IVA nel testo del 23 dic. 1999 (RS 641.20). A partire dal 1° gen. 2001, le aliquote dell’imposta sul valore aggiunto ammontano a: 7,6% (aliquota normale), 2,4% (aliquota ridotta) e 3,6% (aliquota speciale per le prestazioni del settore alberghiero fino al 31 dic. 2003).
+[^art_130imposta-2]: Il legislatore ha fatto uso di questa competenza: si veda in merito l’art. 36 cpv. 1–3 della L del 2 set. 1999 sull’IVA nel testo del 23 dic. 1999 (RS 641.20). A partire dal 1° gen. 2001, le aliquote dell’imposta sul valore aggiunto ammontano a: 7,6 % (aliquota normale), 2,4 % (aliquota ridotta) e 3,6 % (aliquota speciale per le prestazioni del settore alberghiero fino al 31 dic. 2003).
 
 #### Art. 131 Imposte speciali di consumo*
 
@@ -1171,13 +1177,11 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 <sup>3</sup> Il 10 per cento del prodotto netto dell’imposizione delle bevande distillate è devoluto ai Cantoni. È impiegato per combattere, nelle sue cause e nei suoi effetti, l’abuso di sostanze che generano dipendenza.
 
-#### Art. 132 Tassa di bollo e imposta preventiva[^art_132tassa-1]*
+#### Art. 132 Tassa di bollo e imposta preventiva*
 
 <sup>1</sup> La Confederazione può riscuotere una tassa di bollo sui titoli, sulle quietanze di premi d’assicurazione e su altri documenti delle operazioni commerciali; ne sono eccettuati i documenti delle operazioni fondiarie e ipotecarie.
 
 <sup>2</sup> La Confederazione può riscuotere un’imposta preventiva sul reddito dei capitali mobili, sulle vincite alle lotterie e sulle prestazioni assicurative.
-
-[^art_132tassa-1]: * Con disposizione transitoria.
 
 #### Art. 133 Dazi
 
@@ -1387,8 +1391,8 @@ Le sedute delle Camere sono pubbliche. La legge può prevedere eccezioni.
 
 <sup>4</sup> L’Assemblea federale può adeguare al rincaro mediante ordinanza gli importi di cui al capoverso 3 lettera b.[^art_159quorum-2]
 
-[^art_159quorum-1]: Accettato nella votazione popolare del 2 dic. 2001 (DCF del 4 feb. 2002 – RU 2002 242 – e DF del 22 giu. 2001 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
-[^art_159quorum-2]: Accettato nella votazione popolare del 2 dic. 2001 (DCF del 4 feb. 2002 – RU 2002 242 – e DF del 22 giu. 2001 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+[^art_159quorum-1]: Accettato nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+[^art_159quorum-2]: Accettato nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
 
 ##### Art. 160 Diritto di iniziativa e di proposta
 
@@ -1515,8 +1519,8 @@ Il Consiglio federale è la suprema autorità direttiva ed esecutiva della Confe
 
 <sup>4</sup> Le diverse regioni e le componenti linguistiche del Paese devono essere equamente rappresentate.[^art_175composizione-2]
 
-[^art_175composizione-1]: Accettato nella votazione popolare del 7 feb. 1999 (DCF del 2 mar. 1999 – RU 1999 1239 – e DF del 9 ott. 1998 – FF 1993 IV 501, 1994 III 1236, 1998 3787, 1999 2144 7589).
-[^art_175composizione-2]: Accettato nella votazione popolare del 7 feb. 1999 (DCF del 2 mar. 1999 – RU 1999 1239 – e DF del 9 ott. 1998 – FF 1993 IV 501, 1994 III 1236, 1998 3787, 1999 2144 7589).
+[^art_175composizione-1]: Accettato nella votazione popolare del 7 feb. 1999 (DF del 9 ott. 1998, DCF del 2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787, 1999 2144 7589).
+[^art_175composizione-2]: Accettato nella votazione popolare del 7 feb. 1999 (DF del 9 ott. 1998, DCF del 2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787, 1999 2144 7589).
 
 ##### Art. 176 Presidenza
 
@@ -1642,6 +1646,16 @@ Il Consiglio federale sottopone all’Assemblea federale disegni di atti legisla
 
 Le leggi federali e il diritto internazionale sono determinanti per il Tribunale federale e per le altre autorità incaricate dell’applicazione del diritto.
 
+#### Art. 191*a*[^art_191aaltre-1] Altre autorità giudiziarie della Confederazione
+
+<sup>1</sup> La Confederazione istituisce una Corte penale; la Corte giudica in prima istanza le cause penali che la legge attribuisce alla giurisdizione federale. La legge può conferirle altre competenze.
+
+<sup>2</sup> La Confederazione istituisce autorità giudiziarie per giudicare le controversie di diritto pubblico inerenti alla sfera di competenze dell’amministrazione federale.
+
+<sup>3</sup> La legge può prevedere altre autorità giudiziarie della Confederazione.
+
+[^art_191aaltre-1]: Accettato nella votazione popolare del 12 mar. 2000 e in vigore per il cpv. 1 dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148 3147 ; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764). L’entrata in vigore delle altre disposizioni sarà stabilita ulteriormente.
+
 ## Titolo sesto: <br>Revisione della Costituzione federale e disposizioni transitorie
 
 ### Capitolo 1: Revisione
@@ -1688,20 +1702,21 @@ Il trasferimento del trasporto merci di transito dalla strada alla ferrovia deve
 
 <sup>2</sup> La tassa ammonta a:
 
-- a. per gli autocarri e i veicoli articolati:
-  - – di oltre 3,5 fino a 12 tonnellate Fr. 650
-  - – di oltre 12 fino a 18 tonnellate Fr. 2000
-  - – di oltre 18 fino a 26 tonnellate Fr. 3000
-  - – di oltre 26 tonnellate Fr. 4000
-- b. per i rimorchi:
-  - – di oltre 3,5 fino a 8 tonnellate Fr. 650
-  - – di oltre 8 fino a 10 tonnellate Fr. 1500
-  - – di oltre 10 tonnellate Fr. 2000
-- c. per gli autobus: Fr. 650
+|  | a. | per gli autocarri e i veicoli articolati: | Fr. |
+|---|---|---|---|
+|  | – di oltre 3,5 fino a 12 tonnellate | 650 |  |
+|  | – di oltre 12 fino a 18 tonnellate | 2000 |  |
+|  | – di oltre 18 fino a 26 tonnellate | 3000 |  |
+|  | – di oltre 26 tonnellate | 4000 |  |
+|  | b. | per i rimorchi: | 650 |
+|  | – di oltre 3,5 fino a 8 tonnellate | 650 |  |
+|  | – di oltre 8 fino a 10 tonnellate | 1500 |  |
+|  | – di oltre 10 tonnellate | 2000 |  |
+|  | c. | per gli autobus: | 650 |
 
 <sup>3</sup> L’ammontare della tassa può essere adattato mediante legge federale, sempreché i costi del traffico stradale lo giustifichino.
 
-<sup>4</sup> Inoltre, il Consiglio federale può, mediante ordinanza, adeguare la categoria tariffale dalle 12 tonnellate in poi secondo il capoverso 2 a eventuali modifiche delle categorie di peso nella legge sulla circolazione stradale[^art_196disposizioni-2].
+<sup>4</sup> Inoltre, il Consiglio federale può, mediante ordinanza, adeguare la categoria tariffale dalle 12 tonnellate in poi secondo il capoverso 2 a eventuali modifiche delle categorie di peso nella legge federale del 19 dicembre 1958[^art_196disposizioni-2] sulla circolazione stradale.
 
 <sup>5</sup> Per i veicoli che non circolano in Svizzera tutto l’anno, il Consiglio federale gradua corrispondentemente l’ammontare della tassa; considera il dispendio causato dalla riscossione.
 
@@ -1717,7 +1732,7 @@ Il trasferimento del trasporto merci di transito dalla strada alla ferrovia deve
 
 <sup>2</sup> Per finanziare i grandi progetti ferroviari il Consiglio federale può:
 
-- a. fino all’entrata in vigore della tassa sul traffico pesante commisurata alle prestazioni o al consumo di cui all’articolo 85, utilizzare l’intero prodotto della tassa forfettaria sul traffico pesante di cui all’articolo 196 numero 2 e, a tal fine, al massimo raddoppiare le aliquote;
+- a. fino all’entrata in vigore della tassa sul traffico pesante commisurata alle prestazioni o al consumo di cui all’articolo 85, utilizzare l’intero prodotto della tassa forfetaria sul traffico pesante di cui all’articolo 196 numero 2 e, a tal fine, al massimo raddoppiare le aliquote;
 - b. utilizzare al massimo due terzi del prodotto della tassa sul traffico pesante commisurata alle prestazioni o al consumo di cui all’articolo 85;
 - c. utilizzare fondi provenienti dall’imposta sugli oli minerali di cui all’articolo 86 capoverso 3 lettera b per coprire nella misura del 25 per cento le spese globali per le linee di base della NFTA;
 - d. prelevare fondi sul mercato dei capitali, ma al massimo fino a concorrenza del 25 per cento delle spese globali della NFTA, di Ferrovia 2000 e del raccordo della Svizzera orientale e occidentale alla rete ferroviaria europea ad alta velocità;
@@ -1773,7 +1788,7 @@ Fintanto che l’assicurazione per la vecchiaia, i superstiti e l’invalidità 
 
 11\. Disposizione transitoria dell’art. 113 (Previdenza professionale)
 
-Gli assicurati che appartengono alla generazione d’entrata e che non dispongono pertanto di un periodo intero di contribuzione devono poter beneficiare della protezione minima prescritta dalla legge, a seconda dell’importo del loro reddito, entro 10-20 anni dall’entrata in vigore di quest’ultima.
+Gli assicurati che appartengono alla generazione d’entrata e che non dispongono pertanto di un periodo intero di contribuzione devono poter beneficiare della protezione minima prescritta dalla legge, a seconda dell’importo del loro reddito, entro 10–20 anni dall’entrata in vigore di quest’ultima.
 
 12\. Disposizione transitoria dell’art. 126[^art_196disposizioni-4] (Gestione finanziaria)
 
@@ -1859,7 +1874,7 @@ La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2006
 - k. per l’imposizione della cifra d’affari dell’oro monetato, dell’oro fino, nonché di beni già gravati da un onere fiscale speciale possono essere emanate norme derogatorie;
 - l. possono essere ordinate semplificazioni se esse non si ripercuotono in notevole misura sul gettito fiscale o sulle condizioni di concorrenza e non provocano complicazioni eccessive dei conteggi di altri contribuenti;
 - m. la sottrazione fiscale e la messa in pericolo dell’imposta sono punite analogamente a quanto previsto dall’altro diritto penale fiscale della Confederazione;
-- n. la regolamentazione speciale relativa alla punibilità delle aziende, prevista nell’articolo 7 della legge federale sul diritto penale amministrativo[^art_196disposizioni-5], può essere applicata anche ai casi in cui entra in linea di conto una multa superiore ai 5000 franchi.
+- n. la regolamentazione speciale relativa alla punibilità delle aziende, prevista nell’articolo 7 della legge federale del 22 marzo 1974[^art_196disposizioni-5] sul diritto penale amministrativo, può essere applicata anche ai casi in cui entra in linea di conto una multa superiore ai 5000 franchi.
 
 <sup>2</sup> Durante i primi 5 anni dall’introduzione dell’imposta sul valore aggiunto, il 5 per cento del gettito dell’imposta è impiegato ogni anno per ridurre i premi dell’assicurazione contro le malattie, a favore delle classi di reddito inferiori. L’Assemblea federale decide sulla destinazione di tale quota una volta scaduto detto termine.
 
@@ -1875,12 +1890,12 @@ Fino all’emanazione della nuova legge federale, l’imposta sulla birra è ris
 
 Fino all’entrata in vigore del nuovo ordinamento della perequazione finanziaria, la quota cantonale di partecipazione al gettito dell’imposta preventiva è del 12 per cento. Se l’aliquota dell’imposta preventiva è di oltre il 30 per cento, la quota cantonale si riduce al 10 per cento.
 
-[^art_196disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DCF del 26 apr. 2002 – RU 2002 885 – e DF del 5 ott. 2001 – FF 2001 5157, 2000 2204, 2001 1035, 2002 3320).
+[^art_196disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
 [^art_196disposizioni-2]: RS 741.01
 [^art_196disposizioni-3]: RS 822.11
 [^art_196disposizioni-4]: Trattasi dell’ art. 126 nel testo del 18 apr. 1999.
 [^art_196disposizioni-5]: RS 313.0
-[^art_196disposizioni-6]: Il legislatore ha fatto uso di questa competenza: si veda in merito l’art. 36 cpv. 2 della L del 2 set. 1999 sull’IVA, nel testo del 23 dic. 1999 che istituisce un’aliquota speciale dell’imposta sul valore aggiunto per le prestazioni alberghiere (RS 641.20). Fino al 31 dic. 2003 l’aliquota speciale per le prestazioni alberghiere ammonta al 3,6%.
+[^art_196disposizioni-6]: Il legislatore ha fatto uso di questa competenza: si veda in merito l’art. 36 cpv. 2 della L del 2 set. 1999 sull’IVA, nel testo del 23 dic. 1999 che istituisce un’aliquota speciale dell’imposta sul valore aggiunto per le prestazioni alberghiere (RS 641.20). Fino al 31 dic. 2003 l’aliquota speciale per le prestazioni alberghiere ammonta al 3,6 %.
 
 #### Art. 197[^art_197disposizioni-1] Disposizioni transitorie successive all’accettazione <br>della Costituzione federale del 18 aprile 1999
 
@@ -1892,29 +1907,39 @@ Fino all’entrata in vigore del nuovo ordinamento della perequazione finanziari
 
 Data dell’entrata in vigore: 1 gennaio 2000[^art_197disposizioni-2]
 
-[^art_197disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DCF del 26 apr. 2002 – RU 2002 885 – e DF del 5 ott. 2001 – FF 2001 5157, 2000 2204, 2001 1035, 2002 3320).
-[^art_197disposizioni-2]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784)
+<br>
 
-### Disposizioni finali del Decreto federale 18 dicembre 1998
+Disposizioni finali del Decreto federale 18 dicembre 1998
 
 II
 
-1 La Costituzione federale della Confederazione Svizzera del 29 maggio 1874[^disposizioni_finali_del_decreto_federale-1] è abrogata.
+<sup>1</sup> La Costituzione federale della Confederazione Svizzera del 29 maggio 1874[^art_197disposizioni-3] è abrogata.
 
-2 Le seguenti disposizioni della Costituzione federale abrogata che devono essere trasposte a livello di legge rimangono nondimeno applicabili fino all’entrata in vigore delle pertinenti disposizioni legislative:
+<sup>2</sup> Le seguenti disposizioni della Costituzione federale abrogata che devono essere trasposte a livello di legge rimangono nondimeno applicabili fino all’entrata in vigore delle pertinenti disposizioni legislative:
 
-- a. *Art. 32**quater* *cpv. 6*[^disposizioni_finali_del_decreto_federale-2] <br>Per le bevande spiritose sono vietati il commercio ambulante e ogni forma di vendita girovaga.
-- b. *Art. 36**quinquies**cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo*[^disposizioni_finali_del_decreto_federale-3]
-- 1 La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 tonnellate. ...
-- 2 ... [Il Consiglio federale] Può esentare dalla tassa determinati veicoli e prevedere disposizioni speciali, segnatamente per gli spostamenti nelle zone di confine. Queste disposizioni non devono privilegiare i veicoli immatricolati all’estero. Il Consiglio federale può prevedere multe in casi di contravvenzione. I Cantoni prelevano la tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle prescrizioni per tutti i veicoli.
-- 4 ... Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
-- c. *Art. 121**bis**cpv. 1, 2 e 3 primo e secondo periodo*[^disposizioni_finali_del_decreto_federale-4]
-- 1 Se l’Assemblea federale adotta un controprogetto, ai votanti sono poste sulla stessa scheda tre domande. Ogni votante può dichiarare senza riserve:
-  - 1. se preferisce l’iniziativa popolare al diritto vigente;
-  - 2. se preferisce il controprogetto al diritto vigente;
-  - 3. quale dei due testi dovrà entrare in vigore nel caso in cui Popolo e Cantoni li abbiano preferiti entrambi al diritto vigente.
-- 2 La maggioranza assoluta è accertata separatamente per ogni domanda. Non è tenuto conto delle domande lasciate senza risposta.
-- 3 Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. ...
+a. Art. 32quater cpv. 6[^art_197disposizioni-4]
+
+Per le bevande spiritose sono vietati il commercio ambulante e ogni forma di vendita girovaga.
+
+b. Art. 36quinquies cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo[^art_197disposizioni-5]
+
+<sup>1</sup> La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 tonnellate. ...
+
+<sup>2</sup> ... [Il Consiglio federale] Può esentare dalla tassa determinati veicoli e prevedere disposizioni speciali, segnatamente per gli spostamenti nelle zone di confine. Queste disposizioni non devono privilegiare i veicoli immatricolati all’estero. Il Consiglio federale può prevedere multe in casi di contravvenzione. I Cantoni prelevano la tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle prescrizioni per tutti i veicoli.
+
+<sup>4</sup> ... Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
+
+c. Art. 121bis cpv. 1, 2 e 3 primo e secondo periodo[^art_197disposizioni-6]
+
+<sup>1</sup> Se l’Assemblea federale adotta un controprogetto, ai votanti sono poste sulla stessa scheda tre domande. Ogni votante può dichiarare senza riserve:
+
+- 1. se preferisce l’iniziativa popolare al diritto vigente;
+- 2. se preferisce il controprogetto al diritto vigente;
+- 3. quale dei due testi dovrà entrare in vigore nel caso in cui Popolo e Cantoni li abbiano preferiti entrambi al diritto vigente.
+
+<sup>2</sup> La maggioranza assoluta è accertata separatamente per ogni domanda. Non è tenuto conto delle domande lasciate senza risposta.
+
+<sup>3</sup> Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. ...
 
 III
 
@@ -1922,13 +1947,15 @@ L’Assemblea federale adeguerà formalmente alla nuova Costituzione federale le
 
 IV
 
-1 Il presente decreto sottostà al voto del Popolo e dei Cantoni.
+<sup>1</sup> Il presente decreto sottostà al voto del Popolo e dei Cantoni.
 
-2 L’Assemblea federale ne determina l’entrata in vigore.
+<sup>2</sup> L’Assemblea federale ne determina l’entrata in vigore.
 
 Indice analitico
 
-I numeri arabi si riferiscono agli articoli e i numeri romani alle disposizioni finali del Decreto federale del 18 dicembre 1998. <br>Le indicazioni sono solo informali e non sono giuridicamente vincolanti.
+I numeri arabi si riferiscono agli articoli e i numeri romani alle disposizioni finali del Decreto federale del 18 dicembre 1998.
+
+Le indicazioni sono solo informali e non sono giuridicamente vincolanti.
 
 A
 
@@ -1960,7 +1987,7 @@ Acquisto
 - – di materiale bellico 107
 - – di terreni 108
 
-Adeguamento del disegno di revisione, cifra III
+Adeguamento del disegno di revisione, <br>cifra III
 
 Adesione a organizzazioni o a comunità 140
 
@@ -2001,7 +2028,7 @@ Alimenti 118
 Alpi
 
 - – contributi a strade alpine 86
-- – protezione dal traffico di transito 84, 196 n. 1
+- – protezione dal traffico di transito 84, <br>196 n. 1
 
 Alta vigilanza
 
@@ -2052,7 +2079,7 @@ Approvvigionamento
 - – del Paese 102, 196 n. 6
 - – della popolazione con prodotti agricoli 104
 
-Arbitrio, protezione dall’ 9
+Arbitrio, protezione dall’- 9
 
 Argovia 1
 
@@ -2458,7 +2485,7 @@ Controversie
 - – di diritto pubblico 44, 189
 - – nell’ambito del diritto amministrativo cantonale 190
 - – procedura giudiziaria per 97
-- – tra Confederazione e Cantoni o tra Cantoni 44, 189
+- – tra Confederazione e Cantoni o tra <br>Cantoni 44, 189
 
 Convinzioni
 
@@ -2476,6 +2503,8 @@ Coordinamento
 Corporazioni 37
 
 Corrispondenza epistolare 13
+
+Corte penale 191*a*
 
 Costi
 
@@ -2684,7 +2713,7 @@ Drenaggio fiscale 128
 
 Durata del mandato
 
-- – dei membri del Consiglio nazionale, dei membri del Consiglio federale, del cancelliere della Confederazione, dei giudici del Tribunale federale 145
+- – dei membri del Consiglio nazionale, dei membri del Consiglio federale, del <br>cancelliere della Confederazione, dei <br>giudici del Tribunale federale 145
 - – dei presidenti delle Camere 152
 
 Durata di validità delle leggi federali 140, 141
@@ -2716,7 +2745,7 @@ Elezione
 - – da parte dell’Assemblea federale 157, 167
 - – del Consiglio degli Stati 150
 - – del Consiglio nazionale 149
-- – del Consiglio federale, del cancelliere della Confederazione, dei giudici del Tribunale federale, del generale 168
+- – del Consiglio federale, del cancelliere della Confederazione, dei giudici del <br>Tribunale federale, del generale 168
 
 Embrioni 119
 
@@ -2749,7 +2778,7 @@ Erogazione di energia 91
 Esecuzione
 
 - – del diritto federale 46, 164, 186
-- – disposizioni fondamentali in materia di 164
+- – disposizioni fondamentali in materia <br>di 164
 - – in generale 46, 182
 
 Esercito 58, 60, 173
@@ -2998,7 +3027,7 @@ Impugnabilità di disdette abusive 109
 
 Incompatibilità 144
 
-Indebitamento freno all’ 126
+Indebitamento freno all’- 126
 
 Indennità di espropriazione 26
 
@@ -3029,7 +3058,7 @@ Ingegneria genetica 119, 120
 
 Iniziativa
 
-- – da parte di membri del Parlamento, gruppi, commissioni parlamentari e Cantoni 160
+- – da parte di membri del Parlamento, <br>gruppi, commissioni parlamentari e <br>Cantoni 160
 - – del Consiglio federale 181
 - – privata 41
 
@@ -3154,7 +3183,7 @@ Libertà
 
 Limite
 
-- – del valore litigioso nell’ambito della protezione dei consumatori 97
+- – del valore litigioso nell’ambito della <br>protezione dei consumatori 97
 - – dell’attività dello Stato 5
 
 Limiti dei diritti fondamentali 36
@@ -3319,7 +3348,7 @@ ONU Adesione della Svizzera 197 n. 1
 
 Oociti 119
 
-Operazioni fondiarie e ipotecarie, tassazione 132
+Operazioni fondiarie e ipotecarie, <br>tassazione 132
 
 Opere
 
@@ -3362,7 +3391,7 @@ Organizzazione
 - – dell’esercito 60
 - – dell’Amministrazione federale 178
 - – dell’Assemblea federale 148–155
-- – delle autorità federali, disposizioni fondamentali 164
+- – delle autorità federali, disposizioni <br>fondamentali 164
 
 Organizzazioni
 
@@ -3401,7 +3430,7 @@ Paludi 78
 
 Pari opportunità 2
 
-Partecipazione dei Cantoni al processo decisionale della Confederazione 45
+Partecipazione dei Cantoni al processo <br>decisionale della Confederazione 45
 
 Partiti
 
@@ -3649,7 +3678,7 @@ Quorum 159
 
 Quota cantonale
 
-- – del prodotto della tassa sul traffico pesante 85, 196 n. 2
+- – del prodotto della tassa sul traffico <br>pesante 85, 196 n. 2
 - – del prodotto delle imposte federali dirette 128
 - – di partecipazione all’imposta preventiva 196 n. 16
 
@@ -3670,7 +3699,7 @@ Rapporti
 
 Rapporto
 
-- – del Consiglio federale all’Assemblea federale 187
+- – del Consiglio federale all’Assemblea <br>federale 187
 - – sulla gestione del Consiglio federale 187
 
 Rappresentanza della Svizzera nei confronti dell’estero 184
@@ -3736,7 +3765,7 @@ Revisione
 - – della Costituzione federale 192–195
 - – delle costituzioni cantonali 51
 
-Revisione parziale della Costituzione federale
+Revisione parziale della Costituzione <br>federale
 
 - – iniziativa sulla 139
 - – procedura 194
@@ -3925,8 +3954,8 @@ Sostegno
 
 - – agli indigenti 115
 - – agli Svizzeri all’estero 40
-- – ai congiunti di chi perisce prestando servizio civile 59, 61
-- – ai congiunti di chi perisce prestando servizio militare 59
+- – ai congiunti di chi perisce prestando <br>servizio civile 59, 61
+- – ai congiunti di chi perisce prestando <br>servizio militare 59
 - – tra Confederazione e Cantoni 44
 
 Sostentamento 41
@@ -4094,6 +4123,7 @@ Tribunale federale
 
 - – amministrazione del 188
 - – come istanza unica 32
+- – Corte penale 191*a*
 - – in generale 188-191
 - – organizzazione 188
 
@@ -4107,7 +4137,7 @@ Tributi
 - – disposizioni fondamentali in materia di 164
 - – supplementi per stabilizzare la congiuntura 100
 - – alternativa al servizio militare e al servizio sostitutivo (tassa d’esenzione) 59
-- – utilizzazione delle strade nazionali 86, cifra II
+- – utilizzazione delle strade nazionali 86, <br>cifra II
 - – traffico pesante, 196 n. 2
 - – casinò 106
 - – imposte 127–134
@@ -4169,7 +4199,7 @@ Uscite
 - – in generale 126, 167
 - – maggioranza richiesta per 159
 
-Utilità pubblica, enti e organizzazioni dedite alla costruzione d’abitazioni a scopi di 108
+Utilità pubblica, enti e organizzazioni <br>dedite alla costruzione d’abitazioni a scopi di 108
 
 Utilizzazione delle strade 85, 86, 196 n. 2, cifra II
 
@@ -4183,7 +4213,7 @@ Valore litigioso 97
 
 Varietà genetica 120
 
-Vaud 1
+<br>Vaud 1
 
 Vedovanza 41
 
@@ -4193,7 +4223,7 @@ Veicoli
 - – articolati 196 n. 2
 - – consumo energetico di 89
 
-<br>Vendita di distillati 105
+Vendita di distillati 105
 
 Verifica dell’efficacia 170
 
@@ -4238,7 +4268,9 @@ Zugo 1
 
 Zurigo 1
 
-[^disposizioni_finali_del_decreto_federale-1]: [RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II 1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^disposizioni_finali_del_decreto_federale-2]: Art. 105
-[^disposizioni_finali_del_decreto_federale-3]: Art. 86 cpv. 2
-[^disposizioni_finali_del_decreto_federale-4]: Art. 139 cpv. 6
+[^art_197disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
+[^art_197disposizioni-2]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784)
+[^art_197disposizioni-3]: [RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II 1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+[^art_197disposizioni-4]: Art. 105
+[^art_197disposizioni-5]: Art. 86 cpv. 2
+[^art_197disposizioni-6]: Art. 139 cpv. 6

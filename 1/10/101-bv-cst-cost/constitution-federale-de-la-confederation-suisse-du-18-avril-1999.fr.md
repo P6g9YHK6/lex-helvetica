@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20020303/fr"
-version_date: "2002-03-03"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20030401/fr"
+version_date: "2003-04-01"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,11 +13,11 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 14 mai 2002)
+du 18 avril 1999 (Etat le 15 octobre 2002)
 
 Préambule
 
-Au nom de Dieu Tout-Puissant! <br>
+Au nom de Dieu Tout-Puissant!
 
 Le peuple et les cantons suisses,
 
@@ -33,7 +33,7 @@ Sachant que seul est libre qui use de sa liberté et que la force de la communau
 
 Arrêtent la Constitution[^preamble-1] que voici:
 
-[^preamble-1]: Accepté en votation populaire du 18 avril 1999 (ACF du 11 août 1999 – RO 1999 2556 – et AF du 18 déc. 1998 – FF 1997 I 1, 1999 176 5306).
+[^preamble-1]: Accepté en votation populaire du 18 avril 1999 (AF du 18 déc. 1998, ACF du 11 août 1999 – RO 1999 2556; FF 1997 I 1, 1999 176 5306).
 
 ## Titre premier: Dispositions générales
 
@@ -581,7 +581,7 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>3</sup> …[^art_72eglise-1]
 
-[^art_72eglise-1]: Abrogé en votation populaire du 10 juin 2001 (ACF du 22 août 2001 - RO 2001 2262 - et AF du 15 déc. 2000 - FF 2000 5681 3719 5159, 2001 4458)
+[^art_72eglise-1]: Abrogé en votation populaire du 10 juin 2001 (AF du 15 déc. 2000, ACF du 22 août 2001 – RO 2001 2262; FF 2000 3719 5159 5681, 2001 4458).
 
 #### Section 4: Environnement et aménagement du territoire
 
@@ -970,7 +970,7 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 [^art_112assurance-1]: * avec disposition transitoire
 
-##### Art. 113 Prévoyance professionnelle*
+##### Art. 113 Prévoyance professionnelle[^art_113pr-1]*
 
 <sup>1</sup> La Confédération légifère sur la prévoyance professionnelle.
 
@@ -985,6 +985,8 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 <sup>3</sup> La prévoyance professionnelle est financée par les cotisations des assurés; lorsque l’assuré est salarié, l’employeur prend à sa charge au moins la moitié du montant de la cotisation.
 
 <sup>4</sup> Les institutions de prévoyance doivent satisfaire aux exigences minimales fixées par le droit fédéral; la Confédération peut, pour résoudre des problèmes particuliers, prévoir des mesures s’appliquant à l’ensemble du pays.
+
+[^art_113pr-1]: * avec disposition transitoire
 
 ##### Art. 114 Assurance-chômage
 
@@ -1054,7 +1056,7 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 
 <sup>3</sup> Le don d’organes, de tissus et de cellules humaines est gratuit. Le commerce d’organes humains est interdit.
 
-[^art_119am-1]: Accepté en votation populaire du 7 fév. 1999 (ACF du 23 mars 1999 – RO 1999 1341 – et AF du 26 juin 1998 – FF 1997 III 613, 1998 3059, 1999 2675 7967).
+[^art_119am-1]: Accepté en votation populaire du 7 fév. 1999 (AF du 26 juin 1998, ACF du 23 mars 1999 – RO 1999 1341; FF 1997 III 613, 1998 3059, 1999 2675 7967).
 
 ##### Art. 120 Génie génétique dans le domaine non humain
 
@@ -1080,17 +1082,19 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 
 <sup>3</sup> Les jugements civils ayant force de chose jugée sont exécutoires dans toute la Suisse.
 
-##### Art. 123 Droit pénal
+##### Art. 123[^art_123droit-1] Droit pénal
 
-<sup>1</sup> La législation en matière de droit pénal relève de la compétence de la Confédération.
+<sup>1</sup> La législation en matière de droit pénal et de procédure pénale relève de la compétence de la Confédération.
 
-<sup>2</sup> La Confédération peut octroyer aux cantons des contributions:
+<sup>2</sup> L’organisation judiciaire et l’administration de la justice ainsi que l’exécution des peines et des mesures en matière de droit pénal sont du ressort des cantons, sauf disposition contraire de la loi.
+
+<sup>3</sup> La Confédération peut octroyer aux cantons des contributions:
 
 - a. pour la construction d’établissements;
 - b. pour l’amélioration de l’exécution des peines et des mesures;
 - c. pour le soutien des institutions où sont exécutées les mesures éducatives destinées aux enfants, aux adolescents ou aux jeunes adultes.
 
-<sup>3</sup> L’organisation judiciaire, la procédure et l’administration de la justice en matière de droit pénal sont du ressort des cantons.
+[^art_123droit-1]: Accepté en votation populaire du 12 mars 2000 et en vigueur depuis le 1er avril 2003 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002 – RO 2002 3148 3147; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
 
 ##### Art. 124 Aide aux victimes
 
@@ -1114,7 +1118,7 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>5</sup> La loi règle les modalités.
 
-[^art_126gestion-1]: Accepté en votation populaire du 2 déc. 2001 (ACF du 4 fév. 2002 – RO 2002 242 – et AF du 22 juin 2001 – RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
+[^art_126gestion-1]: Accepté en votation populaire du 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002 – RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
 
 #### Art. 127 Principes régissant l’imposition
 
@@ -1124,7 +1128,7 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>3</sup> La double imposition par les cantons est interdite. La Confédération prend les mesures nécessaires.
 
-#### Art. 128 Impôts directs*
+#### Art. 128 Impôts directs[^art_128imp-1]*
 
 <sup>1</sup> La Confédération peut percevoir des impôts directs:
 
@@ -1138,6 +1142,8 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>4</sup> Les cantons effectuent la taxation et la perception. Trois dixièmes du produit brut de l’impôt leur sont attribués; un sixième au moins de ces montants est affecté à la péréquation financière intercantonale.
 
+[^art_128imp-1]: * avec disposition transitoire
+
 #### Art. 129 Harmonisation fiscale
 
 <sup>1</sup> La Confédération fixe les principes de l’harmonisation des impôts directs de la Confédération, des cantons et des communes; elle prend en considération les efforts des cantons en matière d’harmonisation.
@@ -1148,14 +1154,14 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 #### Art. 130 Taxe sur la valeur ajoutée[^art_130taxe-1]*
 
-<sup>1</sup> La Confédération peut percevoir une taxe sur la valeur ajoutée, d’un taux maximal de 6,5 pour cent, sur les livraisons de biens et les prestations de services, y compris les livraisons à soi-même, ainsi que sur les importations.
+<sup>1</sup> La Confédération peut percevoir une taxe sur la valeur ajoutée, d’un taux maximal de 6,5 %, sur les livraisons de biens et les prestations de services, y compris les livraisons à soi-même, ainsi que sur les importations.
 
-2 5 pour cent du produit de cette taxe sont affectés à des mesures en faveur des classes inférieures de revenus.
+2 5 % du produit de cette taxe sont affectés à des mesures en faveur des classes inférieures de revenus.
 
 <sup>3</sup> Si, par suite de l’évolution de la pyramide des âges, le financement de l’assurance-vieillesse, survivants et invalidité n’est plus assuré, la Confédération peut dans une loi fédérale, relever d’un point au plus le taux de la taxe sur la valeur ajoutée[^art_130taxe-2].
 
 [^art_130taxe-1]: * avec disposition transitoire
-[^art_130taxe-2]: Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 1 à 3 de la loi du 2 sept. 1999 sur la TVA, dans la teneur du 23 déc. 1999 (RS 641.20), qui fixe avec effet au 1er janv. 2001, le taux ordinaire à 7,6%, le taux réduit à 2,4%, et jusqu’au 31 déc. 2003 le taux spécial grevant les prestations du secteur de l’hébergement, à 3,6%.
+[^art_130taxe-2]: Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 1 à 3 de la loi du 2 sept. 1999 sur la TVA, dans la teneur du 23 déc. 1999 (RS 641.20), qui fixe avec effet au 1er janv. 2001, le taux ordinaire à 7,6 %, le taux réduit à 2,4 %, et jusqu’au 31 déc. 2003 le taux spécial grevant les prestations du secteur de l’hébergement, à 3,6 %.
 
 #### Art. 131 Impôts à la consommation spéciaux*
 
@@ -1171,11 +1177,13 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>3</sup> Un dixième du produit net de l’impôt sur les boissons distillées est versé aux cantons. Ils utilisent ces fonds pour combattre les causes et les effets de l’abus de substances engendrant la dépendance.
 
-#### Art. 132 Droit de timbre et impôt anticipé*
+#### Art. 132 Droit de timbre et impôt anticipé[^art_132droit-1]*
 
 <sup>1</sup> La Confédération peut percevoir des droits de timbre sur les papiers-valeurs, sur les quittances de primes d’assurance et sur d’autres titres concernant des opérations commerciales; les titres concernant des opérations immobilières et hypothécaires sont exonérés du droit de timbre.
 
 <sup>2</sup> La Confédération peut percevoir un impôt anticipé sur les revenus des capitaux mobiliers, sur les gains de loterie et sur les prestations d’assurance.
+
+[^art_132droit-1]: * avec disposition transitoire
 
 #### Art. 133 Droits de douane
 
@@ -1385,8 +1393,8 @@ Les séances des conseils sont publiques. La loi peut prévoir des exceptions.
 
 <sup>4</sup> L’Assemblée fédérale peut adapter les montants visés à l’al. 3, let. b, au renchérissement par une ordonnance.[^art_159quorum-2]
 
-[^art_159quorum-1]: Acceptée en votation populaire du 2 déc. 2001 (ACF du 4 fév. 2002 – RO 2002 242 – et AF du 22 juin 2001 – RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
-[^art_159quorum-2]: Accepté en votation populaire du 2 déc. 2001 (ACF du 4 fév. 2002 – RO 2002 242 – et AF du 22 juin 2001 – RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
+[^art_159quorum-1]: Acceptée en votation populaire du 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002 – RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
+[^art_159quorum-2]: Acceptée en votation populaire du 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002 – RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
 
 ##### Art. 160 Droit d’initiative et droit de proposition
 
@@ -1513,8 +1521,8 @@ Le Conseil fédéral est l’autorité directoriale et exécutive suprême de la
 
 <sup>4</sup> Les diverses régions et les communautés linguistiques doivent être équitablement représentées au Conseil fédéral.[^art_175composition-2]
 
-[^art_175composition-1]: Accepté en votation populaire du 7 fév. 1999 (ACF du 2 mars 1999 – RO 1999 1239 – et AF du 9 oct. 1998 – FF 1993 IV 566, 1994 III 1358, 1998 4198, 1999 2278 7967).
-[^art_175composition-2]: Accepté en votation populaire du 7 fév. 1999 (ACF du 2 mars 1999 – RO 1999 1239 – et AF du 9 oct. 1998 – FF 1993 IV 566, 1994 III 1358, 1998 4198, 1999 2278 7967).
+[^art_175composition-1]: Accepté en votation populaire du 7 fév. 1999 (AF du 9 oct. 1998, ACF du 2 mars 1999 – RO 1999 1239; FF 1993 IV 566, 1994 III 1358, 1998 4198, 1999 2278 7967).
+[^art_175composition-2]: Accepté en votation populaire du 7 fév. 1999 (AF du 9 oct. 1998, ACF du 2 mars 1999 – RO 1999 1239; FF 1993 IV 566, 1994 III 1358, 1998 4198, 1999 2278 7967).
 
 ##### Art. 176 Présidence
 
@@ -1640,6 +1648,16 @@ Le Conseil fédéral soumet à l’Assemblée fédérale des projets relatifs au
 
 Le Tribunal fédéral et les autres autorités sont tenus d’appliquer les lois fédérales et le droit international.
 
+#### Art. 191*a*[^art_191aautres-1] Autres autorités judiciaires de la Confédération
+
+<sup>1</sup> La Confédération institue un tribunal pénal; celui-ci connaît en première instance des cas que la loi attribue à la juridiction fédérale. La loi peut conférer d’autres compétences au tribunal pénal fédéral.
+
+<sup>2</sup> La Confédération institue des autorités judiciaires pour connaître des contestations de droit public relevant des domaines de compétences de l’administration fédérale.
+
+<sup>3</sup> La loi peut instituer d’autres autorités judiciaires de la Confédération.
+
+[^art_191aautres-1]: Accepté en votation populaire du 12 mars 2000, en vigueur pour l’al. 1 depuis le 1er avril 2003 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002 – RO 2002 3148 3147; FF 1997 I , 1999 7834, 2000 2656, 2001 3764). Les autres alinéas entrent en vigueur à une date ultérieure.
+
 ## Titre 6: Révision de la Constitution et dispositions transitoires
 
 ### Chapitre premier: Révision
@@ -1684,26 +1702,27 @@ Le trafic de transit des marchandises doit avoir été transféré de la route a
 
 <sup>1</sup> La Confédération perçoit une redevance annuelle sur les véhicules automobiles et les remorques immatriculés en Suisse ou à l’étranger dont le poids total est, pour chacune de ces deux catégories de véhicules, supérieur à 3,5 t, pour l’utilisation des routes ouvertes au trafic général.
 
-| 2 Cette redevance s’élève à: | Fr. |  |  |
+<sup>2</sup> Cette redevance s’élève à:
+
+|  | a. | pour les camions et les véhicules articulés dont le tonnage | Fr. |
 |---|---|---|---|
-| a. | pour les camions et les véhicules articulés dont le tonnage |  |  |
-|  | – | est supérieur à 3,5 t et inférieur ou égal à 12 t | 650 |
-|  | – | est supérieur à 12 t et inférieur ou égal à 18 t | 2000 |
-|  | – | est supérieur à 18 t et inférieur ou égal à 26 t | 3000 |
-|  | – | est supérieur à 26 t | 4000 |
-| b. | pour les remorques dont le tonnage | 650 |  |
-|  | – | est supérieur à 3,5 t et inférieur ou égal à 8 t | 650 |
-|  | – | est supérieur à 8 t et inférieur ou égal à 10 t | 1500 |
-|  | – | est supérieur à 10 t | 2000 |
-| c. | pour les autocars | 650 |  |
+|  | – est supérieur à 3,5 t et inférieur ou égal à 12 t | 650 |  |
+|  | – est supérieur à 12 t et inférieur ou égal à 18 t | 2000 |  |
+|  | – est supérieur à 18 t et inférieur ou égal à 26 t | 3000 |  |
+|  | – est supérieur à 26 t | 4000 |  |
+|  | b. | pour les remorques dont le tonnage | 650 |
+|  | – est supérieur à 3,5 t et inférieur ou égal à 8 t | 650 |  |
+|  | – est supérieur à 8 t et inférieur ou égal à 10 t | 1500 |  |
+|  | – est supérieur à 10 t | 2000 |  |
+|  | c. | pour les autocars | 650 |
 
 <sup>3</sup> Les montants de cette redevance peuvent être adaptés par une loi fédérale dans la mesure où le coût du trafic routier le justifie.
 
-<sup>4</sup> En outre, le Conseil fédéral peut, par voie d’ordonnance, adapter les montants de la redevance applicables au-dessus de 12 t, mentionnés au 2e alinéa, en fonction d’éventuelles modifications des catégories de poids définies dans la loi du 19 décembre 1958 sur la circulation routière[^art_196dispositions-2].
+<sup>4</sup> En outre, le Conseil fédéral peut, par voie d’ordonnance, adapter les montants de la redevance applicables au-dessus de 12 t, mentionnés à l’al. 2, en fonction d’éventuelles modifications des catégories de poids définies dans la loi du 19 décembre 1958 sur la circulation routière[^art_196dispositions-2].
 
 <sup>5</sup> Pour les véhicules qui ne sont mis en circulation en Suisse qu’une partie de l’année, le Conseil fédéral fixe les montants de la redevance en fonction de cette durée; il prend en considération le coût de la perception.
 
-<sup>6</sup> Le Conseil fédéral règle l’exécution. Il peut établir pour des catégories de véhicules spéciaux les montants prévus au 2e alinéa, exempter de la redevance certains véhicules et établir, notamment pour les déplacements dans les zones frontalières, une réglementation particulière. Celle-ci ne doit pas privilégier les véhicules immatriculés à l’étranger au détriment des véhicules suisses. Le Conseil fédéral peut prévoir des amendes en cas d’infraction. Les cantons perçoivent la redevance pour les véhicules immatriculés en Suisse.
+<sup>6</sup> Le Conseil fédéral règle l’exécution. Il peut établir pour des catégories de véhicules spéciaux les montants prévus à l’al. 2, exempter de la redevance certains véhicules et établir, notamment pour les déplacements dans les zones frontalières, une réglementation particulière. Celle-ci ne doit pas privilégier les véhicules immatriculés à l’étranger au détriment des véhicules suisses. Le Conseil fédéral peut prévoir des amendes en cas d’infraction. Les cantons perçoivent la redevance pour les véhicules immatriculés en Suisse.
 
 <sup>7</sup> La perception de cette redevance peut être restreinte ou supprimée par une loi.
 
@@ -1715,16 +1734,16 @@ Le trafic de transit des marchandises doit avoir été transféré de la route a
 
 <sup>2</sup> Pour financer les grands projets ferroviaires, le Conseil fédéral peut:
 
-- a. jusqu’à l’entrée en vigueur de la redevance sur le trafic des poids lourds liée aux prestations ou à la consommation prévue à l’article 85 utiliser le produit total de la redevance forfaitaire sur les poids lourds prévue à l’article 196, chiffre 2, et à cet effet augmenter le taux de la redevance de 100 % au plus;
-- b. utiliser deux tiers au plus du produit de la redevance sur le trafic des poids lourds liée aux prestations ou à la consommation prévue à l’article 85;
-- c. utiliser les fonds provenant de l’impôt sur les huiles minérales prévu à l’article 86, 3e alinéa, lettre b, pour couvrir à raison de 25% les coûts occasionnés par les lignes de base de la NLFA;
+- a. jusqu’à l’entrée en vigueur de la redevance sur le trafic des poids lourds liée aux prestations ou à la consommation prévue à l’art. 85 utiliser le produit total de la redevance forfaitaire sur les poids lourds prévue à l’art. 196, ch. 2, et à cet effet augmenter le taux de la redevance de 100 % au plus;
+- b. utiliser deux tiers au plus du produit de la redevance sur le trafic des poids lourds liée aux prestations ou à la consommation prévue à l’art. 85;
+- c. utiliser les fonds provenant de l’impôt sur les huiles minérales prévu à l’art. 86, al. 3, let. b, pour couvrir à raison de 25 % les coûts occasionnés par les lignes de base de la NLFA;
 - d. prélever des fonds sur le marché des capitaux, jusqu’à concurrence de 25 % au plus des coûts occasionnés par les projets de la NLFA, RAIL 2000 et le raccordement de la Suisse orientale et occidentale au réseau européen des trains à haute performance;
-- e. relever de 0,1 point tous les taux de l’impôt sur la valeur ajoutée (y compris le supplément) prévus à l’article 196, chiffre 14, et fixés à l’article 130;
+- e. relever de 0,1 point tous les taux de l’impôt sur la valeur ajoutée (y compris le supplément) prévus à l’art. 196, ch. 14, et fixés à l’art. 130;
 - f. faire appel aux possibilités d’un financement complémentaire privé ou réalisé grâce à des organisations internationales.
 
-<sup>3</sup> Le financement des grands projets ferroviaires mentionnés au 1er alinéa est assuré par un fonds juridiquement dépendant de la Confédération et doté d’une comptabilité propre. Les ressources provenant des redevances et impôts mentionnés au 2e alinéa sont comptabilisées dans le compte financier de la Confédération et versées au fonds durant la même année. La Confédération peut accorder des avances au fonds. L’Assemblée fédérale édicte le règlement du fonds sous la forme d’une ordonnance.
+<sup>3</sup> Le financement des grands projets ferroviaires mentionnés au 1er alinéa est assuré par un fonds juridiquement dépendant de la Confédération et doté d’une comptabilité propre. Les ressources provenant des redevances et impôts mentionnés à l’al. 2 sont comptabilisées dans le compte financier de la Confédération et versées au fonds durant la même année. La Confédération peut accorder des avances au fonds. L’Assemblée fédérale édicte le règlement du fonds sous la forme d’une ordonnance.
 
-<sup>4</sup> Les quatre grands projets ferroviaires mentionnés au 1er alinéa sont régis par des lois fédérales. La nécessité de chaque grand projet doit être globalement établie, de même que l’état d’avancement de sa planification. Dans le cadre du projet de la NLFA, les différentes phases de la construction doivent figurer dans la loi fédérale y relative. L’Assemblée fédérale alloue les fonds nécessaires par des crédits d’engagement. Le Conseil fédéral approuve les étapes de la construction et détermine le calendrier.
+<sup>4</sup> Les quatre grands projets ferroviaires mentionnés à l’al. 1 sont régis par des lois fédérales. La nécessité de chaque grand projet doit être globalement établie, de même que l’état d’avancement de sa planification. Dans le cadre du projet de la NLFA, les différentes phases de la construction doivent figurer dans la loi fédérale y relative. L’Assemblée fédérale alloue les fonds nécessaires par des crédits d’engagement. Le Conseil fédéral approuve les étapes de la construction et détermine le calendrier.
 
 <sup>5</sup> Le présent chiffre est applicable jusqu’à l’achèvement des travaux de construction et du financement (remboursement des avances) des grands projets ferroviaires mentionnés à l’al. 1.
 
@@ -1748,7 +1767,7 @@ Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-3] 
 
 8\. Disposition transitoire ad art. 106 (Jeux de hasard)
 
-<sup>1</sup> L’article 106 prendra effet à l’entrée en vigueur d’une nouvelle loi fédérale sur les jeux de hasard et les maisons de jeu.
+<sup>1</sup> L’art. 106 prendra effet à l’entrée en vigueur d’une nouvelle loi fédérale sur les jeux de hasard et les maisons de jeu.
 
 <sup>2</sup> Jusqu’à cette date, les dispositions suivantes sont applicables:
 
@@ -1759,13 +1778,13 @@ Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-3] 
 - e. Le quart des recettes brutes des jeux sera versé à la Confédération, qui l’affectera, sans égard à ses propres prestations, aux victimes des dévastations naturelles, ainsi qu’à des œuvres d’utilité publique.
 - f. La Confédération peut aussi prendre les mesures nécessaires concernant les loteries.
 
-9\. Disposition transitoire ad art. 110, 3e al. (Jour de la fête nationale)
+9\. Disposition transitoire ad art. 110, al. 3 (Jour de la fête nationale)
 
 <sup>1</sup> Le Conseil fédéral règle les modalités jusqu’à l’entrée en vigueur de la nouvelle législation fédérale.
 
-<sup>2</sup> Le jour de la fête nationale n’est pas compté au nombre des jours fériés fixés à l’article 18, 2e alinéa, de la loi du 13 mars 1964 sur le travail[^art_196dispositions-4].
+<sup>2</sup> Le jour de la fête nationale n’est pas compté au nombre des jours fériés fixés à l’art. 18, al. 2, de la loi du 13 mars 1964 sur le travail[^art_196dispositions-4].
 
-10\. Disposition transitoire ad art. 112 (Assurance-vieillesse, survivants et <br> invalidité)
+10\. Disposition transitoire ad art. 112 (Assurance-vieillesse, survivants et <br>invalidité)
 
 Tant que l’assurance-vieillesse, survivants et invalidité fédérale ne couvre pas les besoins vitaux, la Confédération verse aux cantons des aides destinées à financer des prestations complémentaires.
 
@@ -1777,24 +1796,24 @@ Les assurés qui font partie de la génération d’entrée et qui, pour cette r
 
 <sup>1</sup> Les excédents de dépenses enregistrés dans le compte financier de la Confédération sont réduits par des économies jusqu’à ce que l’équilibre des comptes soit pour l’essentiel atteint.
 
-<sup>2</sup> L’excédent de dépenses comptabilisé au terme de l’exercice 1999 ne doit pas dépasser 5 milliards de francs et au terme de l’exercice 2000, 2,5 milliards de francs; au terme de l’exercice 2001, il doit avoir été ramené à un montant n’excédant pas 2 pour cent des recettes.
+<sup>2</sup> L’excédent de dépenses comptabilisé au terme de l’exercice 1999 ne doit pas dépasser 5 milliards de francs et au terme de l’exercice 2000, 2,5 milliards de francs; au terme de l’exercice 2001, il doit avoir été ramené à un montant n’excédant pas 2 % des recettes.
 
-<sup>3</sup> Si la situation économique l’exige, la majorité des membres des deux conseils peut, par une ordonnance, proroger les délais mentionnés au 2e alinéa de deux ans au plus.
+<sup>3</sup> Si la situation économique l’exige, la majorité des membres des deux conseils peut, par une ordonnance, proroger les délais mentionnés à l’al. 2 de deux ans au plus.
 
-<sup>4</sup> L’Assemblée fédérale et le Conseil fédéral tiennent compte des objectifs mentionnés au 2e alinéa lors de l’établissement du budget et du plan financier pluriannuel, ainsi que lors de l’examen de tout projet impliquant des engagements financiers.
+<sup>4</sup> L’Assemblée fédérale et le Conseil fédéral tiennent compte des objectifs mentionnés à l’al. 2 lors de l’établissement du budget et du plan financier pluriannuel, ainsi que lors de l’examen de tout projet impliquant des engagements financiers.
 
 <sup>5</sup> Le Conseil fédéral utilise les possibilités d’économies qui se présentent lors de l’application du budget. A cet effet, il peut bloquer des crédits d’engagements ou des crédits de paiement déjà autorisés. Les prétentions fondées sur des dispositions légales et, dans des cas d’espèce, les prestations formellement garanties sont réservées.
 
-<sup>6</sup> Si les objectifs mentionnés au 2e alinéa ne sont pas atteints, le Conseil fédéral fixe le montant supplémentaire qu’il s’agira d’économiser. A cet effet:
+<sup>6</sup> Si les objectifs mentionnés à l’al. 2 ne sont pas atteints, le Conseil fédéral fixe le montant supplémentaire qu’il s’agira d’économiser. A cet effet:
 
 - a. il décide des économies supplémentaires qui sont de son ressort;
 - b. il propose à l’Assemblée fédérale les modifications de lois nécessaires.
 
-<sup>7</sup> Le Conseil fédéral fixe le montant total des économies supplémentaires de sorte que les objectifs soient atteints au plus tard deux ans après l’expiration des délais fixés au 2e alinéa. Les mesures d’économies s’appliquent tant aux prestations versées à des tiers qu’au domaine propre de la Confédération.
+<sup>7</sup> Le Conseil fédéral fixe le montant total des économies supplémentaires de sorte que les objectifs soient atteints au plus tard deux ans après l’expiration des délais fixés à l’al. 2. Les mesures d’économies s’appliquent tant aux prestations versées à des tiers qu’au domaine propre de la Confédération.
 
-<sup>8</sup> Les deux conseils se prononcent sur les propositions du Conseil fédéral durant la même session et font entrer en vigueur l’acte édicté en suivant la procédure prévue à l’article 165 de la Constitution; ils sont liés par le montant des économies fixé par le Conseil fédéral en vertu du 6<sup>e</sup> alinéa.
+<sup>8</sup> Les deux conseils se prononcent sur les propositions du Conseil fédéral durant la même session et font entrer en vigueur l’acte édicté en suivant la procédure prévue à l’art. 165 de la Constitution; ils sont liés par le montant des économies fixé par le Conseil fédéral en vertu de l’al. 6.
 
-<sup>9</sup> Si l’excédent de dépenses dépasse à nouveau 2 pour cent des recettes, le montant excédentaire devra être ramené à ce taux au cours de l’exercice suivant. Si la conjoncture économique l’exige, l’Assemblée fédérale peut proroger le délai de deux ans au plus par le biais d’une ordonnance. Au reste, la procédure prévue aux alinéas 4 à 8 est applicable.
+<sup>9</sup> Si l’excédent de dépenses dépasse à nouveau 2 % des recettes, le montant excédentaire devra être ramené à ce taux au cours de l’exercice suivant. Si la conjoncture économique l’exige, l’Assemblée fédérale peut proroger le délai de deux ans au plus par le biais d’une ordonnance. Au reste, la procédure prévue aux al. 4 à 8 est applicable.
 
 <sup>10</sup> La présente disposition transitoire reste en vigueur jusqu’à ce qu’elle soit remplacée par des mesures de droit constitutionnel visant à limiter le déficit et l’endet-tement.
 
@@ -1832,17 +1851,17 @@ L’impôt fédéral direct peut être prélevé jusqu’à la fin de 2006.
   - 4. les artistes-peintres et les sculpteurs, pour les œuvres d’art qu’ils ont créées personnellement.
 - En vue de sauvegarder la neutralité concurrentielle ou de simplifier la perception de l’impôt, l’assujettissement volontaire des entreprises et des personnes mentionnées ci-dessus peut être autorisé et le droit de déduire l’impôt préalable, accordé.
 - e. L’impôt s’élève:
-  - 1. à 2 pour cent sur la livraison et l’importation des biens suivants, qui peuvent être définis de manière plus précise par le Conseil fédéral:
-  - – eau amenée par des conduites;
-  - – denrées alimentaires solides et liquides, à l’exclusion des bois sons alcooliques;
-  - – bétail, volailles, poissons;
-  - – céréales;
-  - – semences, tubercules et oignons à planter, plantes vivantes, boutures, greffons, ainsi que fleurs coupées et rameaux, également en bouquets, couronnes et arrangements analogues;
-  - – médicaments;
-  - – fourrages, acides destinés à l’ensilage, litières, engrais et préparations pour la protection des plantes;
-  - – journaux, revues et livres, ainsi que d’autres imprimés dans la mesure définie par le Conseil fédéral;
-  - 2. à 2 pour cent sur les prestations des organismes de radio et de télévision, lorsqu’elles n’ont pas de caractère commercial;
-  - 3. à 6,5 pour cent sur les livraisons et l’importation d’autres biens, ainsi que sur les autres prestations soumises à l’impôt.
+  - 1. à 2 % sur la livraison et l’importation des biens suivants, qui peuvent être définis de manière plus précise par le Conseil fédéral:
+    - – eau amenée par des conduites;
+    - – denrées alimentaires solides et liquides, à l’exclusion des boissons alcooliques;
+    - – bétail, volailles, poissons;
+    - – céréales;
+    - – semences, tubercules et oignons à planter, plantes vivantes, boutures, greffons, ainsi que fleurs coupées et rameaux, également en bouquets, couronnes et arrangements analogues;
+    - – médicaments;
+    - – fourrages, acides destinés à l’ensilage, litières, engrais et préparations pour la protection des plantes;
+    - – journaux, revues et livres, ainsi que d’autres imprimés dans la mesure définie par le Conseil fédéral;
+  - 2. à 2 % sur les prestations des organismes de radio et de télévision, lorsqu’elles n’ont pas de caractère commercial;
+  - 3. à 6,5 % sur les livraisons et l’importation d’autres biens, ainsi que sur les autres prestations soumises à l’impôt.
 - f. L’impôt se calcule sur la contre-prestation et, lorsqu’il n’y a pas de contre-prestation ou qu’il s’agit d’une importation, sur la valeur du bien ou de la prestation de service.
 - g. Est redevable de l’impôt:
   - 1. le contribuable qui effectue une transaction imposable;
@@ -1851,15 +1870,15 @@ L’impôt fédéral direct peut être prélevé jusqu’à la fin de 2006.
 - h. Le contribuable doit l’impôt sur son chiffre d’affaires imposable; s’il destine les biens qui lui ont été livrés et les prestations de service qui lui ont été fournies à des transactions imposables en Suisse ou à l’étranger, il peut déduire dans son décompte à titre d’impôt préalable:
   - 1. l’impôt que lui ont transféré d’autres contribuables;
   - 2. l’impôt payé lors de l’importation de biens ou pour l’acquisition de prestations de services en provenance de l’étranger;
-  - 3. 2 pour cent du prix des produits naturels qu’il a acquis auprès d’entreprises qui, en vertu de la lettre d, chiffre 3, ne sont pas assujetties à l’impôt.
+  - 3. 2 % du prix des produits naturels qu’il a acquis auprès d’entreprises qui, en vertu de la let. d, ch. 3, ne sont pas assujetties à l’impôt.
 - Les dépenses n’ayant pas de caractère commercial ne donnent pas droit à la déduction de l’impôt préalable.
 - i. La période de décompte de l’impôt et de la déduction de l’impôt préalable s’étend, en règle générale, au trimestre civil.
 - k. Des règles dérogatoires peuvent être édictées pour l’imposition au titre de l’impôt sur le chiffre d’affaires de l’or frappé en pièces de monnaie, de l’or fin, ainsi que des biens déjà grevés d’une charge fiscale spéciale.
 - l. Des simplifications peuvent être ordonnées si elles n’affectent de façon notable ni les recettes fiscales, ni les conditions de concurrence et si elles n’entraînent pas une complication excessive des décomptes d’autres contribuables.
 - m. La soustraction d’impôt et la mise en péril de l’impôt sont punis par analogie avec les autres dispositions pénales fiscales de la Confédération.
-- n. La réglementation spéciale relative à la punissabilité des entreprises, prévue à l’article 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_196dispositions-6], peut s’appliquer aussi au cas où une amende supérieure à 5000 francs entre en ligne de compte.
+- n. La réglementation spéciale relative à la punissabilité des entreprises, prévue à l’art. 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_196dispositions-6], peut s’appliquer aussi au cas où une amende supérieure à 5000 francs entre en ligne de compte.
 
-<sup>2</sup> Pour les cinq premières années consécutives à l’introduction de la taxe sur la valeur ajoutée, 5 pour cent annuels du produit de cette taxe sont affectés à la réduction des primes de l’assurance-maladie en faveur des classes de revenus inférieures. L’Assemblée fédérale décide du mode d’utilisation ultérieure de cette part de la taxe sur la valeur ajoutée.
+<sup>2</sup> Pour les cinq premières années consécutives à l’introduction de la taxe sur la valeur ajoutée, 5 % annuels du produit de cette taxe sont affectés à la réduction des primes de l’assurance-maladie en faveur des classes de revenus inférieures. L’Assemblée fédérale décide du mode d’utilisation ultérieure de cette part de la taxe sur la valeur ajoutée.
 
 <sup>3</sup> La Confédération peut, par voie législative, fixer un taux inférieur de la taxe sur la valeur ajoutée pour les prestations touristiques fournies sur le territoire suisse, pour autant qu’elles soient consommées dans une large mesure par des étrangers et pour autant que la situation concurrentielle l’exige[^art_196dispositions-7].
 
@@ -1871,15 +1890,15 @@ L’impôt sur la bière sera prélevé selon le droit en vigueur jusqu’à l�
 
 16\. Disposition transitoire ad art. 132 (Part du produit de l’impôt anticipé versée aux cantons)
 
-Jusqu’à la nouvelle réglementation de la péréquation financière entre les cantons, la part du produit de l’impôt anticipé versée aux cantons est de 12 pour cent. Si le taux de l’impôt anticipé dépasse 30 pour cent, la part des cantons est de 10 pour cent.
+Jusqu’à la nouvelle réglementation de la péréquation financière entre les cantons, la part du produit de l’impôt anticipé versée aux cantons est de 12 %. Si le taux de l’impôt anticipé dépasse 30 pour cent, la part des cantons est de 10 %.
 
-[^art_196dispositions-1]: Accepté en votation populaire du 3 mars 2002 (ACF du 26 avril 2002 – RO 2002 885 – et AF du 5 oct. 2001 – FF 2001 5473, 2000 2346, 2001 1117, 2002 3452).
+[^art_196dispositions-1]: Accepté en votation populaire du 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002 – RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_196dispositions-2]: RS 741.01
-[^art_196dispositions-3]: Lire: " Les cantons peuvent continuer pendant dix ans au plus, dès l’entrée en vigueur ...", conformément aux versions allemande et italienne, qui ont la teneur suivante: " Die Kantone können während längstens zehn Jahren ab Inkrafttreten ..."; " Per non oltre dieci anni dall’entrata in vigore ...".
+[^art_196dispositions-3]: Lire: «Les cantons peuvent continuer pendant dix ans *au plus*, dès l’entrée en vigueur ...», conformément aux versions allemande et italienne, qui ont la teneur suivante: «Die Kantone können während *längstens* zehn Jahren ab Inkrafttreten ...»; «Per *non oltre* dieci anni dall’entrata in vigore ...».
 [^art_196dispositions-4]: RS 822.11
-[^art_196dispositions-5]: Il s'agit de l'art. 126, dans la teneur du 18 avril 1999.
+[^art_196dispositions-5]: Il s’agit de l’art. 126, dans la teneur du 18 avril 1999.
 [^art_196dispositions-6]: RS 313.0
-[^art_196dispositions-7]: Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 2 de la loi du 2 sept. 1999 sur la TVA, dans la teneur du 23 déc. 1999 (RS 641.20), pour les prestations du secteur de l’hébergement, qui fixe ce taux spécial à 3,6% jusqu’au 31 déc. 2003.
+[^art_196dispositions-7]: Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 2 de la loi du 2 sept. 1999 sur la TVA, dans la teneur du 23 déc. 1999 (RS 641.20), pour les prestations du secteur de l’hébergement, qui fixe ce taux spécial à 3,6 % jusqu’au 31 déc. 2003.
 
 #### Art. 197[^art_197dispositions-1] Dispositions transitoires après acceptation de la Constitution <br>du 18 avril 1999
 
@@ -1891,40 +1910,37 @@ Jusqu’à la nouvelle réglementation de la péréquation financière entre les
 
 Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-2]
 
-[^art_197dispositions-1]: Accepté en votation populaire du 3 mars 2002 (ACF du 26 avril 2002 – RO 2002 885 – et AF du 5 oct. 2001 – FF 2001 5473, 2000 2346, 2001 1117, 2002 3452).
-[^art_197dispositions-2]: AF du 18 avril 1999 (RO 1999 2555; FF 1999 7145)
-
-#### Dispositions finales de l’arrêté fédéral du 18 décembre 1998
+Dispositions finales de l’arrêté fédéral du 18 décembre 1998
 
 II
 
-1 La Constitution fédérale de la Confédération suisse du 29 mai 1874[^dispositions_finales_de_l_arrêté_fédéral-1] est abrogée.
+<sup>1</sup> La Constitution fédérale de la Confédération suisse du 29 mai 1874[^art_197dispositions-3] est abrogée.
 
-2 Les dispositions constitutionnelles suivantes, qui doivent être converties en normes légales, restent applicables jusqu’à l’entrée en vigueur de ces normes:
+<sup>2</sup> Les dispositions constitutionnelles suivantes, qui doivent être converties en normes légales, restent applicables jusqu’à l’entrée en vigueur de ces normes:
 
-a. Art. 32quater, 6e al.[^dispositions_finales_de_l_arrêté_fédéral-2]
+a. Art. 32quater, al. 6[^art_197dispositions-4]
 
 Le colportage et les autres modes de vente ambulante des boissons spiritueuses sont interdits.
 
-b. Art. 36quinquies, al. 1, 1re phrase, al. 2, phrases 2 à 5 et al. 4, 2e phrase[^dispositions_finales_de_l_arrêté_fédéral-3]
+b. Art. 36quinquies, al. 1, 1re phrase, al. 2, phrases 2 à 5 et al. 4, 2e phrase[^art_197dispositions-5]
 
-1 La Confédération perçoit pour l’utilisation des routes nationales de première et de deuxième classe une redevance annuelle de 40 francs sur les véhicules automobiles et les remorques immatriculés en Suisse ou à l’étranger dont le poids total ne dépasse pas 3,5 t pour chacune de ces deux catégories de véhicules. . . .
+<sup>1</sup> La Confédération perçoit pour l’utilisation des routes nationales de première et de deuxième classe une redevance annuelle de 40 francs sur les véhicules automobiles et les remorques immatriculés en Suisse ou à l’étranger dont le poids total ne dépasse pas 3,5 t pour chacune de ces deux catégories de véhicules. ...
 
-2 . . . Le Conseil fédéral peut exempter certains véhicules de la redevance et établir, notamment pour les déplacements dans les zones frontalières, une réglementation particulière. Celle-ci ne devra pas privilégier les véhicules immatriculés à l’étranger au détriment des véhicules suisses. Le Conseil fédéral peut prévoir des amendes en cas d’infraction. Les cantons perçoivent la redevance pour les véhicules immatriculés en Suisse et contrôlent le respect des prescriptions par tous les véhicules.
+<sup>2</sup> ... Le Conseil fédéral peut exempter certains véhicules de la redevance et établir, notamment pour les déplacements dans les zones frontalières, une réglementation particulière. Celle-ci ne devra pas privilégier les véhicules immatriculés à l’étranger au détriment des véhicules suisses. Le Conseil fédéral peut prévoir des amendes en cas d’infraction. Les cantons perçoivent la redevance pour les véhicules immatriculés en Suisse et contrôlent le respect des prescriptions par tous les véhicules.
 
-4 . . . La loi pourra aussi étendre la perception de la redevance à d’autres catégories de véhicules qui ne sont pas soumises à la redevance sur le trafic des poids lourds.
+<sup>4</sup> ... La loi pourra aussi étendre la perception de la redevance à d’autres catégories de véhicules qui ne sont pas soumises à la redevance sur le trafic des poids lourds.
 
-c. Art. 121bis, 1er, 2e et 3e al., phrases 1 et 2[^dispositions_finales_de_l_arrêté_fédéral-4]
+c. Art. 121bis, al. 1, 2 et 3, phrases 1 et 2[^art_197dispositions-6]
 
-1 Lorsque l’Assemblée fédérale élabore un contre-projet, trois questions seront soumises aux électeurs sur le même bulletin de vote. Chaque électeur peut déclarer sans réserve:
+<sup>1</sup> Lorsque l’Assemblée fédérale élabore un contre-projet, trois questions seront soumises aux électeurs sur le même bulletin de vote. Chaque électeur peut déclarer sans réserve:
 
 - 1. S’il préfère l’initiative populaire au régime en vigueur;
 - 2. S’il préfère le contre-projet au régime en vigueur;
 - 3. Lequel des deux textes devrait entrer en vigueur au cas où le peuple et les cantons préféreraient les deux textes au régime en vigueur.
 
-2 La majorité absolue est déterminée séparément pour chacune des questions. Les questions sans réponse ne sont pas prise en considération.
+<sup>2</sup> La majorité absolue est déterminée séparément pour chacune des questions. Les questions sans réponse ne sont pas prise en considération.
 
-3 Lorsque tant l’initiative populaire que le contre-projet sont acceptés, c’est le résultat donné par les réponses à la troisième question qui emporte la décision. Entre en vigueur le texte qui, à cette question, recueille le plus de voix d’électeurs et le plus de voix de cantons. . . .
+<sup>3</sup> Lorsque tant l’initiative populaire que le contre-projet sont acceptés, c’est le résultat donné par les réponses à la troisième question qui emporte la décision. Entre en vigueur le texte qui, à cette question, recueille le plus de voix d’électeurs et le plus de voix de cantons. ...
 
 III
 
@@ -1932,9 +1948,9 @@ Les modifications de la Constitution fédérale du 29 mai 1874 sont adaptées pa
 
 IV
 
-1 Le présent arrêté est soumis au vote du peuple et des cantons.
+<sup>1</sup> Le présent arrêté est soumis au vote du peuple et des cantons.
 
-2 L’Assemblée fédérale fixe la date de l’entrée en vigueur.
+<sup>2</sup> L’Assemblée fédérale fixe la date de l’entrée en vigueur.
 
 Table des matières
 
@@ -2140,6 +2156,7 @@ Autorité
 - – étrangère 56
 - – fédérale 143–191
 - – indépendante pour les plaintes relatives aux programmes 93
+- – judiciaire de la Confédération 191*a*
 - – suprême 148
 
 Avantages, fiscaux 129
@@ -4213,14 +4230,14 @@ Validité des initiatives populaires 173
 
 Vaud 1
 
-Véhicules
+<br>Véhicules
 
 - – à moteur 82–86
 - – articulés 196 ch. 2
 - – catégories de 196 ch. 2, ch. II
 - – consommation d’énergie des 89
 
-<br>Vente d’alcool 105
+Vente d’alcool 105
 
 Veuvage 41
 
@@ -4267,7 +4284,9 @@ Z
 
 Zurich 1
 
-[^dispositions_finales_de_l_arrêté_fédéral-1]: [RS 1 3; RO 1949 1614 art. 2, 1951 603 art. 2, 1957 1041 art. 2, 1958 371 art. 2 798 art. 2 800 art. 2, 1959 234 art. 2 942 art. 2, 1961 486 art. 2, 1962 783 art. 2 1695 art. 2 1858, 1964 93 art. 2, 1966 1730 art. 2, 1969 1265 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1509 art. 2 1512 art. 2, 1973 429 art. 2 ch. I à IV 1051 art. 2 1455, 1974 721 art. 2 ch. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025, 1026 1648, 1987 282 art. 2 al. 2 1125, 1988 art. 1 al. 2, 1991 246 247 art. 1 al. 2 1122 1578, 1992 1579 art. 2 al. 2, 1993 3040 3041 art. 1 al. 2, 1994 258 263 265 267 ch. II 1096 1097 1099 1101 art. 1 al. 2, 1995 1455, 1996 1490 à 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^dispositions_finales_de_l_arrêté_fédéral-2]: Art. 105
-[^dispositions_finales_de_l_arrêté_fédéral-3]: Art. 86 al. 2
-[^dispositions_finales_de_l_arrêté_fédéral-4]: Art. 139 al. 6
+[^art_197dispositions-1]: Accepté en votation populaire du 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002 – RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
+[^art_197dispositions-2]: AF du 18 avril 1999 (RO 1999 2555; FF 1999 7145)
+[^art_197dispositions-3]: [RS 1 3; RO 1949 1614 art. 2, 1951 603 art. 2, 1957 1041 art. 2, 1958 371 art. 2 798 art. 2 800 art. 2, 1959 234 art. 2 942 art. 2, 1961 486 art. 2, 1962 783 art. 2 1695 art. 2 1858, 1964 93 art. 2, 1966 1730 art. 2, 1969 1265 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1509 art. 2 1512 art. 2, 1973 429 art. 2 ch. I à IV 1051 art. 2 1455, 1974 721 art. 2 ch. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025, 1026 1648, 1987 282 art. 2 al. 2 1125, 1988 art. 1 al. 2, 1991 246 247 art. 1 al. 2 1122 1578, 1992 1579 art. 2 al. 2, 1993 3040 3041 art. 1 al. 2, 1994 258 263 265 267 ch. II 1096 1097 1099 1101 art. 1 al. 2, 1995 1455, 1996 1490 à 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+[^art_197dispositions-4]: Art. 105
+[^art_197dispositions-5]: Art. 86 al. 2
+[^art_197dispositions-6]: Art. 139 al. 6
