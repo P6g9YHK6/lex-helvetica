@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20030101/fr"
-version_date: "2003-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20030401/fr"
+version_date: "2003-04-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 17 décembre 2002)
+du 10 décembre 1907 (Etat le 18 mars 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2729,7 +2729,7 @@ La procédure de constatation ou de contestation de la filiation est réglée pa
 
 Un enfant peut être adopté si les futurs parents adoptifs lui ont fourni des soins et ont pourvu à son éducation pendant au moins un an et si toutes les circonstances permettent de prévoir que l’établissement d’un lien de filiation servira au bien de l’enfant sans porter une atteinte inéquitable à la situation d’autres enfants des parents adoptifs.
 
-[^art_264-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l'adoption et aux mesures de protection de l'enfant en cas d'adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
+[^art_264-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
 ###### II. Adoption <br>conjointe
 
@@ -2899,7 +2899,7 @@ L’identité des parents adoptifs ne sera révélée aux parents de l’enfant 
 
 <sup>3</sup> Les cantons désignent un office approprié, qui conseille l’enfant, à sa demande.
 
-[^art_268c-1]: Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l'adoption et aux mesures de protection de l'enfant en cas d'adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
+[^art_268c-1]: Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
 ###### E. Action en <br>annulation
 
@@ -2933,7 +2933,7 @@ L’action doit être intentée dans les six mois à compter du jour où le moti
 
 [^art_269b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
 
-###### F. Activité d'intermédiaire en <br>vue d’adoption
+###### F. Activité d’intermédiaire en <br>vue d’adoption
 
 ###### Art. 269*c*[^art_269c-1]
 
@@ -2943,9 +2943,9 @@ L’action doit être intentée dans les six mois à compter du jour où le moti
 
 <sup>3</sup> Le Conseil fédéral édicte les dispositions d’exécution; il règle en outre, s’agissant des conditions d’autorisation et de la surveillance, la collaboration avec les autorités cantonales compétentes en matière de placement d’enfants en vue d’adoption.
 
-<sup>4</sup> Les décisions de l’autorité de surveillance peuvent faire l’objet d’un recours à la commission de recours en matière d’activité d’intermé-diaire en vue d’adoption.
+<sup>4</sup> Les décisions de l’autorité de surveillance peuvent faire l’objet d’un recours à la commission de recours en matière d’activité d'intermédiaire en vue d’adoption.
 
-[^art_269c-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l'adoption et aux mesures de protection de l'enfant en cas d'adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
+[^art_269c-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
 #### Titre huitième: Des effets de la filiation[^titre_huitième_des_effets_de_la_filiatio-1]
 
@@ -3606,7 +3606,7 @@ La procédure est réglée par la législation cantonale, sous réserve des pres
 <sup>2</sup> Le Conseil fédéral édicte des prescriptions d’exécution.
 
 [^art_316-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-[^art_316-2]: Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l'adoption et aux mesures de protection de l'enfant en cas d'adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
+[^art_316-2]: Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
 ###### IX. Collaboration dans <br>la protection <br>de la jeunesse
 
@@ -5231,6 +5231,10 @@ L’héritier réservataire peut être déshérité par disposition pour cause d
 
 <sup>3</sup> Sont réputées non écrites les charges et conditions qui n’ont pas de sens ou qui sont purement vexatoires pour des tiers.
 
+<sup>4</sup> La libéralité pour cause de mort faite à un animal est réputée charge de prendre soin de l’animal de manière appropriée.[^art_482-1]
+
+[^art_482-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+
 ###### C. Institution <br>d’héritier
 
 ###### Art. 483
@@ -6698,11 +6702,25 @@ Le partage peut être rescindé pour les mêmes causes que les autres contrats.
 
 ##### A. Eléments du droit de propriété
 
+###### I. En général[^i_en_général-1]
+
+[^i_en_général-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+
 ###### Art. 641
 
 <sup>1</sup> Le propriétaire d’une chose a le droit d’en disposer librement, dans les limites de la loi.
 
 <sup>2</sup> Il peut la revendiquer contre quiconque la détient sans droit et repousser toute usurpation.
+
+###### II. Animaux
+
+###### Art. 641*a*[^art_641a-1]
+
+<sup>1</sup> Les animaux ne sont pas des choses.
+
+<sup>2</sup> Sauf disposition contraire, les dispositions s’appliquant aux choses sont également valables pour les animaux.
+
+[^art_641a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
 
 ##### B. Etendue du droit de propriété
 
@@ -6896,6 +6914,18 @@ Les dispositions relatives à l’exclusion d’un copropriétaire s’appliquen
 <sup>2</sup> Si les copropriétaires ne s’entendent pas sur le mode du partage, le juge ordonne le partage en nature et, si la chose ne peut être divisée sans diminution notable de sa valeur, la vente soit aux enchères publiques, soit entre les copropriétaires.
 
 <sup>3</sup> Dans le cas de partage en nature, l’inégalité des parts peut être compensée par des soultes.
+
+###### c. Animaux <br>vivant en milieu domestique
+
+###### Art. 651*a*[^art_651a-1]
+
+<sup>1</sup> Lorsqu’il s’agit d’animaux qui vivent en milieu domestique et ne sont pas gardés dans un but patrimonial ou de gain, le juge attribue en cas de litige la propriété exclusive à la partie qui, en vertu des critères appliqués en matière de protection des animaux, représente la meilleure solution pour l’animal.
+
+<sup>2</sup> Le juge peut condamner l’attributaire de l’animal à verser à l’autre partie une indemnité équitable; il en fixe librement le montant.
+
+<sup>3</sup> Le juge prend les mesures provisionnelles nécessaires, en particulier pour le placement provisoire de l’animal.
+
+[^art_651a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
 
 ###### II. Propriété <br>commune
 
@@ -7813,6 +7843,10 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 ###### 1. Publicité et recherches
 
+###### a. En général[^a_en_général-3]
+
+[^a_en_général-3]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+
 ###### Art. 720
 
 <sup>1</sup> Celui qui trouve une chose perdue est tenu d’en informer le propriétaire et, s’il ne le connaît pas, d’aviser la police ou de prendre les mesures de publicité et de faire les recherches commandées par les circonstances.
@@ -7820,6 +7854,17 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 <sup>2</sup> Il est tenu d’aviser la police, lorsque la valeur de la chose est manifestement supérieure à 10 francs.
 
 <sup>3</sup> Celui qui trouve une chose dans une maison habitée ou dans des locaux et installations affectés à un service public doit la déposer entre les mains du maître de la maison, du locataire ou du personnel chargé de la surveillance.
+
+###### b. Animaux
+
+###### Art. 720*a*[^art_720a-1]
+
+<sup>1</sup> Sous réserve de l’art. 720, al. 3, celui qui trouve un animal perdu est tenu d’en informer le propriétaire ou, à défaut, l’autorité compétente.
+
+<sup>2</sup> Les cantons désignent l’autorité au sens de l’al. 1.[^art_720a-2]
+
+[^art_720a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+[^art_720a-2]: Cet alinéa entre en vigueur le 1er avril 2004.
 
 ###### 2. Garde de la chose et vente <br>aux enchères
 
@@ -7837,9 +7882,16 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 <sup>1</sup> La chose est acquise à celui qui l’a trouvée et qui a satisfait à ses obligations, si le propriétaire ne peut être découvert dans les cinq ans à compter de l’avis à la police ou des mesures de publicité.
 
+<sup>1bis</sup> Lorsqu’il s’agit d’animaux qui vivent en milieu domestique et ne sont pas gardés dans un but patrimonial ou de gain, le délai est de deux mois.[^art_722-1]
+
+<sup>1ter</sup> Lorsque la personne qui a trouvé l’animal le confie à un refuge avec la volonté d’en abandonner définitivement la possession, le refuge peut disposer librement de l’animal deux mois après que celui-ci lui a été confié.[^art_722-2]
+
 <sup>2</sup> Lorsqu’elle est restituée au propriétaire, celui qui l’a trouvée a droit au remboursement de tous ses frais et à une gratification équitable.
 
 <sup>3</sup> Si la chose a été trouvée dans une maison habitée ou dans des locaux et installations affectés à un service public, le maître de la maison, le locataire ou l’établissement ont les obligations de celui qui a trouvé la chose, mais ne peuvent réclamer une gratification.
+
+[^art_722-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+[^art_722-2]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
 
 ###### 4. Trésor
 
@@ -7895,9 +7947,13 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 <sup>1</sup> Celui qui de bonne foi, à titre de propriétaire, paisiblement et sans interruption, a possédé pendant cinq ans la chose d’autrui en devient propriétaire par prescription.
 
+<sup>1bis</sup> Lorsqu’il s’agit d’animaux qui vivent en milieu domestique et ne sont pas gardés dans un but patrimonial ou de gain, le délai est de deux mois.[^art_728-1]
+
 <sup>2</sup> La prescription n’est pas interrompue par la perte involontaire de la possession, pourvu que celle-ci soit recouvrée dans l’année ou par une action intentée dans le même délai.
 
 <sup>3</sup> Les règles établies pour la prescription des créances s’appliquent à la computation des délais, à l’interruption et à la suspension de la prescription acquisitive.
+
+[^art_728-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
 
 ##### C. Perte de la propriété mobilière
 
@@ -9875,11 +9931,13 @@ L’acquéreur de bonne foi auquel une chose mobilière est transférée à titr
 
 ###### Art. 934
 
-<sup>1</sup> Le possesseur auquel une chose mobilière a été volée ou qui l’a perdue, ou qui s’en trouve dessaisi de quelque autre manière sans sa volonté, peut la revendiquer pendant cinq ans.
+<sup>1</sup> Le possesseur auquel une chose mobilière a été volée ou qui l’a perdue, ou qui s’en trouve dessaisi de quelque autre manière sans sa volonté, peut la revendiquer pendant cinq ans. L’art. 722 est réservé.[^art_934-1]
 
 <sup>2</sup> Lorsque la chose a été acquise dans des enchères publiques, dans un marché ou d’un marchand d’objets de même espèce, elle ne peut plus être revendiquée ni contre le premier acquéreur, ni contre un autre acquéreur de bonne foi, si ce n’est à la condition de lui rembourser le prix qu’il a payé.
 
 <sup>3</sup> La restitution est soumise d’ailleurs aux règles concernant les droits du possesseur de bonne foi.
+
+[^art_934-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
 
 ###### c. Monnaie et <br>titres au porteur
 
@@ -10488,7 +10546,7 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 [^art_7b-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 [^art_7b-2]: RO 1999 1118; FF 1996 I 1
 
-##### I.ter Effets généraux du mariage
+##### Iter. Effets généraux du mariage
 
 ###### 1. Principe
 
@@ -10722,7 +10780,7 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 
 <sup>2</sup> L’autorité cantonale de surveillance en matière d’activité d’intermédiaire en vue d’adoption transmet immédiatement à l’autorité fédérale de surveillance tous les dossiers concernant la surveillance et les procédures d’autorisation déposés dans les cinq années précédant l’entrée en vigueur de la modification du 22 juin 2001.
 
-[^art_12cbis-1]: Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l'adoption et aux mesures de protection de l'enfant en cas d'adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
+[^art_12cbis-1]: Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
 ##### IIIter. Contestation de la légitimation
 

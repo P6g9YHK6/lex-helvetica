@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030101/it"
-version_date: "2003-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030401/it"
+version_date: "2003-04-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 10 dicembre 2002)
+del 30 marzo 1911 (Stato 18 marzo 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -300,7 +300,7 @@ Le disposizioni relative all’errore sono applicabili per analogia, se nella co
 
 <sup>1</sup> Il contratto non obbliga colui che lo ha conchiuso per timore ragionevole causato dal fatto illecito dell’altra parte o di una terza persona.
 
-<sup>2</sup> Se la minaccia è il fatto di un terzo, la parte minacciata che vuol liberarsi dal contratto deve, ove l’equità lo richieda, risarcire il danno all’altra parte, a meno che questi abbia conosciuto o dovuto conoscere la minaccia.
+<sup>2</sup> Se la minaccia è il fatto di un terzo, la parte minacciata che vuol liberarsi dal contratto deve, ove l’equità lo richieda, risarcire il danno <br>all’altra parte, a meno che questi abbia conosciuto o dovuto conoscere la minaccia.
 
 ###### 2. Timore <br>ragionevole
 
@@ -518,13 +518,21 @@ Il cliente non ha diritto di revoca se:
 
 <sup>2</sup> Il danno di cui non può essere provato il preciso importo, è stabilito dal prudente criterio del giudice avuto riguardo all’ordinario andamento delle cose ed alle misure prese dal danneggiato.
 
+<sup>3</sup> Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, le spese di cura possono essere fatte valere adeguatamente come danno anche quando eccedono il valore dell’animale.[^art_42-1]
+
+[^art_42-1]: Introdotto dal n. II della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
+
 ###### III. Fissazione del risarcimento
 
 ###### Art. 43
 
 <sup>1</sup> Il modo e la misura del risarcimento per il danno prodotto sono determinati dal giudice con equo apprezzamento delle circostanze e della gravità della colpa.
 
+<sup>1bis</sup> In caso di ferimento o uccisione di un animale domestico non tenuto a scopo patrimoniale o lucrativo, egli può tener conto adeguatamente del valore affettivo che esso aveva per il suo detentore o i suoi congiunti.[^art_43-1]
+
 <sup>2</sup> Se il risarcimento è pronunciato nella forma di una rendita, il debitore deve contemporaneamente essere condannato a fornire garanzia.
+
+[^art_43-1]: Introdotto dal n. II della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
 
 ###### IV. Motivi <br>di riduzione
 
@@ -612,7 +620,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 ###### Art. 53
 
-<sup>1</sup> Nel giudizio circa l’esistenza o la non esistenza della colpa e la capacità o l’incapacità di discernimento il giudice non è vincolato dalle disposizioni di diritto penale, che regolano l’imputabilità, né dalla sentenza di assoluzione in sede penale.
+<sup>1</sup> Nel giudizio circa l’esistenza o la non esistenza della colpa e la <br>capacità o l’incapacità di discernimento il giudice non è vincolato dalle disposizioni di diritto penale, che regolano l’imputabilità, né dalla sentenza di assoluzione in sede penale.
 
 <sup>2</sup> Così pure il giudice civile non è vincolato dalla sentenza penale circa l’apprezzamento della colpa e la determinazione del danno.
 
@@ -652,7 +660,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 ###### Art. 57
 
-<sup>1</sup> Il possessore di un fondo può impadronirsi degli animali altrui che vi recano danno, e ritenerli in garanzia del risarcimento, e, dove sia giustificato dalle circostanze, anche ucciderli.
+<sup>1</sup> Il possessore di un fondo può impadronirsi degli animali altrui che vi recano danno, e ritenerli in garanzia del risarcimento, e, dove sia <br>giustificato dalle circostanze, anche ucciderli.
 
 <sup>2</sup> Deve però tosto avvertirne il proprietario, e, se non gli è noto, far le pratiche necessarie per rintracciarlo.
 
@@ -1393,7 +1401,7 @@ Prescritto il credito principale, sono insieme prescritti gli interessi e le alt
 
 La prescrizione è interrotta:
 
-- 1. mediante riconoscimento del debito per parte del debitore, in ispecie mediante il pagamento di interessi o di acconti e la dazione di pegni o fideiussioni;
+- 1. mediante riconoscimento del debito per parte del debitore, in ispecie mediante il pagamento di interessi o di acconti e la <br>dazione di pegni o fideiussioni;
 - 2. mediante atti di esecuzione, azione od eccezione aventi un giudice od un arbitro, e così pure mediante insinuazione nel fallimento o citazione avanti l’ufficio di conciliazione.
 
 ###### 2. Effetti della interruzione fra coobbligati
@@ -1424,7 +1432,7 @@ La prescrizione è interrotta:
 
 <sup>2</sup> Quando l’interruzione avviene mediante esecuzione per debiti, la prescrizione ricomincia ad ogni singolo atto esecutivo.
 
-<sup>3</sup> Quando l’interruzione ha luogo mediante insinuazione nel fallimento, la nuova prescrizione comincia dal momento nel quale, a norma della procedura sul fallimento, si può nuovamente far valere il credito.
+<sup>3</sup> Quando l’interruzione ha luogo mediante insinuazione nel fallimento, la nuova prescrizione comincia dal momento nel quale, a <br>norma della procedura sul fallimento, si può nuovamente far valere il credito.
 
 ##### V. Termine suppletorio in caso di rigetto dell’azione
 
@@ -1484,7 +1492,7 @@ Il giudice non può supplire d’ufficio l’eccezione di prescrizione.
 
 ###### Art. 145
 
-<sup>1</sup> Il debitore solidale può opporre al creditore soltanto le eccezioni derivanti o dai suoi rapporti personali col medesimo o dalla causa stessa o dall’oggetto dell’obbligazione solidale.
+<sup>1</sup> Il debitore solidale può opporre al creditore soltanto le eccezioni <br>derivanti o dai suoi rapporti personali col medesimo o dalla causa <br>stessa o dall’oggetto dell’obbligazione solidale.
 
 <sup>2</sup> Ogni debitore solidale è responsabile verso gli altri se non fa valere le eccezioni comuni a tutti.
 
@@ -1498,7 +1506,7 @@ Salvo disposizione contraria, un debitore solidale non può col suo fatto person
 
 ###### Art. 147
 
-<sup>1</sup> In quanto uno dei debitori solidali ha soddisfatto il creditore mediante pagamento o compensazione, anche gli altri sono liberati.
+<sup>1</sup> In quanto uno dei debitori solidali ha soddisfatto il creditore <br>mediante pagamento o compensazione, anche gli altri sono liberati.
 
 <sup>2</sup> La liberazione di un debitore solidale, senza che il creditore sia stato soddisfatto, giova agli altri solo in quanto ciò sia giustificato dalle circostanze o dalla natura dell’obbligazione.
 
@@ -1520,7 +1528,7 @@ Salvo disposizione contraria, un debitore solidale non può col suo fatto person
 
 <sup>1</sup> Il debitore solidale cui spetta il regresso subentra in tutte le ragioni del creditore fino a concorrenza di quanto gli ha pagato.
 
-<sup>2</sup> Il creditore è responsabile ove abbia avvantaggiato la posizione giuridica di un debitore solidale a danno degli altri.
+<sup>2</sup> Il creditore è responsabile ove abbia avvantaggiato la posizione <br>giuridica di un debitore solidale a danno degli altri.
 
 ##### B. Credito <br>solidale
 
@@ -1550,7 +1558,7 @@ Salvo disposizione contraria, un debitore solidale non può col suo fatto person
 
 <sup>1</sup> Il debitore obbligato sotto condizione, finché questa è pendente, non può fare alcuna cosa che possa impedire il debito adempimento della sua obbligazione.
 
-<sup>2</sup> Il creditore sotto condizione, i cui diritti siano in pericolo, può richiedere tutti gli atti conservativi, come se il suo credito non fosse soggetto a condizione.
+<sup>2</sup> Il creditore sotto condizione, i cui diritti siano in pericolo, può <br>richiedere tutti gli atti conservativi, come se il suo credito non fosse soggetto a condizione.
 
 <sup>3</sup> Col verificarsi della condizione cadono le disposizioni anteriormente prese, in quanto ne pregiudichino gli effetti.
 
@@ -1638,7 +1646,7 @@ La condizione diretta allo scopo di promuovere un atto od una omissione illecita
 
 <sup>2</sup> …[^art_162-1]
 
-[^art_162-1]: Abrogato dal n. II 2 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
+[^art_162-1]: Abrogato dal n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
 
 ###### II. Ammontare, nullità e <br>riduzione della pena
 
@@ -1688,7 +1696,7 @@ La trasmissione del credito ordinata da legge o sentenza giudiziale è efficace 
 
 ###### Art. 167
 
-Il debitore è validamente liberato se, prima che il cedente o il cessionario gli abbia partecipato la cessione, abbia pagato in buona fede all’originario creditore o, in caso di più cessioni, ad un cessionario posteriore in diritto.
+Il debitore è validamente liberato se, prima che il cedente o il cessionario gli abbia partecipato la cessione, abbia pagato in buona fede al- <br>l’originario creditore o, in caso di più cessioni, ad un cessionario posteriore in diritto.
 
 ###### b. Rifiuto del pagamento <br>e deposito
 
@@ -1772,7 +1780,7 @@ Rimangono riservate le speciali disposizioni che la legge stabilisce per la tras
 
 <sup>2</sup> La proposta dell’assuntore può farsi nel senso che egli o con la sua autorizzazione il precedente debitore comunichi l’assunzione del debito al creditore.
 
-<sup>3</sup> L’accettazione del creditore può essere espressa o risultare dalle circostanze, ed è presunta se egli abbia senza riserve accettato dall’assuntore un pagamento o aderito ad altro atto implicante la qualità di debitore.
+<sup>3</sup> L’accettazione del creditore può essere espressa o risultare dalle <br>circostanze, ed è presunta se egli abbia senza riserve accettato dall’assuntore un pagamento o aderito ad altro atto implicante la <br>qualità di debitore.
 
 ###### 2. Abbandono della proposta
 
@@ -1824,7 +1832,7 @@ Rimangono riservate le speciali disposizioni che la legge stabilisce per la tras
 
 ###### Art. 182
 
-<sup>1</sup> Qualora un’azienda venga fusa con un’altra mediante reciproca assunzione dell’attivo e del passivo, gli effetti dell’assunzione di un patrimonio si applicano ai creditori delle due aziende e l’azienda nuova è responsabile per tutti i debiti.
+<sup>1</sup> Qualora un’azienda venga fusa con un’altra mediante reciproca <br>assunzione dell’attivo e del passivo, gli effetti dell’assunzione di un patrimonio si applicano ai creditori delle due aziende e l’azienda nuova è responsabile per tutti i debiti.
 
 <sup>2</sup> Lo stesso vale pel caso della costituzione di una società in nome collettivo od in accomandita di fronte al passivo di una azienda appartenuta sin qui ad un singolo proprietario.
 
@@ -1884,7 +1892,7 @@ Sono riservate le disposizioni speciali sull’assunzione dei debiti nella divis
 
 ###### Art. 188
 
-Salvo patto od uso contrario, le spese della consegna e particolarmente quelle della misura e del peso sono a carico del venditore, le spese dell’atto e del ricevimento a carico del compratore.
+Salvo patto od uso contrario, le spese della consegna e particolarmente quelle della misura e del peso sono a carico del venditore, le spese <br>dell’atto e del ricevimento a carico del compratore.
 
 ###### 2. Spese <br>di trasporto
 
@@ -2305,7 +2313,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### Art. 226*a*–226*d*[^art_226a-1]
 
-[^art_226a-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085 1094). Abrogati dal n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
+[^art_226a-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085 1094). Abrogati dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
 
 ###### Art. 226*e*[^art_226e-1]
 
@@ -2313,7 +2321,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### Art. 226*f*–226*k*[^art_226f-1]
 
-[^art_226f-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085 1094). Abrogati dal n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
+[^art_226f-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085 1094). Abrogati dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
 
 ###### Art. 226*l*[^art_226l-1]
 
@@ -2321,7 +2329,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### Art. 226*m*[^art_226m-1]
 
-[^art_226m-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice. Abrogato dal n. II 1 dell'allegato 2 alla LF del 23 mar. 2001 (RS 221.214.1).
+[^art_226m-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice. Abrogato dal n. II 1 dell’allegato 2 alla LF del 23 mar. 2001 (RS 221.214.1).
 
 ###### Art. 227[^art_227-1]
 
@@ -2348,7 +2356,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 - 9. il luogo e il giorno della firma del contratto.
 
 [^art_227a-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
-[^art_227a-2]: Abrogato dal n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
+[^art_227a-2]: Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
 
 ###### 2. Diritti e <br>obblighi delle parti
 
@@ -2378,8 +2386,8 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 <sup>3</sup> Il compratore che ha acquistato più cose o si è riservato il diritto di scelta può, se le cose non costituiscono un complesso, chiedere che gli siano rimesse mediante consegne parziali. Qualora il prezzo di vendita non sia interamente pagato, il venditore può essere tenuto a eseguire consegne parziali soltanto se gli rimanga, come sicurezza, il 10 per cento del saldo.[^art_227c-3]
 
 [^art_227c-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
-[^art_227c-2]: Abrogato dal n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
-[^art_227c-3]: Nuovo testo giusta il n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1).
+[^art_227c-2]: Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
+[^art_227c-3]: Nuovo testo giusta il n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1).
 
 ###### c. Pagamento <br>del prezzo
 
@@ -2438,8 +2446,8 @@ Se il contratto è conchiuso per più di un anno o per un tempo indeterminato, i
 <sup>4</sup> Quando la merce sia stata consegnata, ciascuna parte è tenuta a restituire le prestazioni ricevute. Il venditore ha inoltre diritto a un equo corrispettivo per l’uso della cosa e a un’indennità per il deperimento straordinario della stessa. Egli non può tuttavia pretendere più di quanto avrebbe ricevuto se il contratto fosse stato adempiuto per tempo.[^art_227h-3]
 
 [^art_227h-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
-[^art_227h-2]: Nuovo testo giusta il n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1).
-[^art_227h-3]: Nuovo testo giusta il n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1).
+[^art_227h-2]: Nuovo testo giusta il n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1).
+[^art_227h-3]: Nuovo testo giusta il n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1).
 
 ###### 5. Campo <br>d’applicazione
 
@@ -2461,7 +2469,7 @@ Sono applicabili alla vendita a rate anticipate le seguenti disposizioni della l
 - d. articolo 20 (pagamento e garanzia a mezzo di cambiali);
 - e. articolo 21 (esecuzione viziata del contratto d’acquisto).
 
-[^art_228-1]: Nuovo testo giusta il n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1).
+[^art_228-1]: Nuovo testo giusta il n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1).
 [^art_228-2]: RS 221.214.1
 
 ##### D. Incanto
@@ -2518,7 +2526,7 @@ Sono applicabili alla vendita a rate anticipate le seguenti disposizioni della l
 
 <sup>2</sup> Il deliberatario acquista la cosa nello stato e con i diritti e gli oneri che risultano dai pubblici registri o dalle condizioni di incanto o che esistono per legge.
 
-<sup>3</sup> Nella vendita per incanto pubblico volontario l’alienante è tenuto alla garanzia come un altro venditore, ma può nelle condizioni dell’incanto pubblicamente annunciate sottrarsi all’obbligo della garanzia, ad eccezione della responsabilità pel dolo.
+<sup>3</sup> Nella vendita per incanto pubblico volontario l’alienante è tenuto alla garanzia come un altro venditore, ma può nelle condizioni dell’incanto pubblicamente annunciate sottrarsi all’obbligo della garanzia, ad <br>eccezione della responsabilità pel dolo.
 
 ###### VI. Trapasso della proprietà
 
@@ -3848,7 +3856,7 @@ Per il fitto annuale scaduto e per quello in corso il locatore di locali commerc
 
 ##### Art. 301
 
-In caso di controversie derivanti dall’affitto, alla competenza delle autorità e alla procedura sono applicabili per analogia le disposizioni in materia di locazione (art. 274–274*g*).
+In caso di controversie derivanti dall’affitto, alla competenza delle <br>autorità e alla procedura sono applicabili per analogia le disposizioni in materia di locazione (art. 274–274*g*).
 
 #### R. Affitto di <br>bestiame e soccida
 
@@ -3856,7 +3864,7 @@ In caso di controversie derivanti dall’affitto, alla competenza delle autorit�
 
 ###### Art. 302
 
-<sup>1</sup> Nell’affitto di bestiame e nella soccida non compresi nell’affitto di un fondo agricolo, gli utili del bestiame appartengono, ove non sia diversamente stabilito dal contratto o dall’uso locale, all’affittuario.
+<sup>1</sup> Nell’affitto di bestiame e nella soccida non compresi nell’affitto di un fondo agricolo, gli utili del bestiame appartengono, ove non sia <br>diversamente stabilito dal contratto o dall’uso locale, all’affittuario.
 
 <sup>2</sup> Il nutrimento e la cura del bestiame sono a carico dell’affittuario, che deve corrispondere al locatore il fitto in denaro o in una parte degli utili.
 
@@ -3868,7 +3876,7 @@ In caso di controversie derivanti dall’affitto, alla competenza delle autorit�
 
 <sup>2</sup> L’affittuario può pretendere dal locatore il rimborso delle spese straordinarie di cura che non siano state cagionate per sua colpa.
 
-<sup>3</sup> Egli deve inoltre dare il più presto possibile avviso al locatore di accidenti o di malattie di una certa gravità.
+<sup>3</sup> Egli deve inoltre dare il più presto possibile avviso al locatore di <br>accidenti o di malattie di una certa gravità.
 
 ##### III. Disdetta
 
@@ -3912,7 +3920,7 @@ Il comodato è un contratto per cui il comodante si obbliga a concedere al comod
 
 ###### Art. 308
 
-Se più persone hanno insieme preso a prestito una cosa, ne sono responsabili solidalmente.
+Se più persone hanno insieme preso a prestito una cosa, ne sono <br>responsabili solidalmente.
 
 ##### C. Fine
 
@@ -3960,11 +3968,11 @@ Il mutuo è un contratto per cui il mutuante si obbliga a trasferire al mutuatar
 
 ###### Art. 314
 
-<sup>1</sup> Ove il contratto non determini la misura degli interessi, questi si reputano pattuiti nella misura che è d’uso per quella specie di mutui al tempo e nel luogo in cui il mutuo fu ricevuto.
+<sup>1</sup> Ove il contratto non determini la misura degli interessi, questi si <br>reputano pattuiti nella misura che è d’uso per quella specie di mutui al tempo e nel luogo in cui il mutuo fu ricevuto.
 
 <sup>2</sup> Salvo patto contrario, gli interessi convenuti s’intendono annuali.
 
-<sup>3</sup> Non è valido il patto preventivo che gli interessi verranno aggiunti al capitale e produrranno nuovi interessi, fatta eccezione degli interessi commerciali nei conti correnti e simili operazioni in cui sogliono computarsi gli interessi degli interessi, come in ispecie per le casse di risparmio.
+<sup>3</sup> Non è valido il patto preventivo che gli interessi verranno aggiunti al capitale e produrranno nuovi interessi, fatta eccezione degli interessi commerciali nei conti correnti e simili operazioni in cui sogliono computarsi gli interessi degli interessi, come in ispecie per le casse di <br>risparmio.
 
 ###### II. Prescrizione dell’azione per la consegna e per l’accettazione
 
@@ -4016,9 +4024,9 @@ Un mutuo la cui restituzione non sia stata pattuita entro un dato termine, né d
 
 <sup>1</sup> Salvo disposizione contraria della legge, il contratto individuale di lavoro non richiede per la sua validità forma speciale.
 
-<sup>2</sup> Esso è considerato conchiuso anche quando il datore di lavoro accetta, per un certo tempo, l’esecuzione d’un lavoro, la cui prestazione secondo le circostanze non può attendersi senza salario.
+<sup>2</sup> Esso è considerato conchiuso anche quando il datore di lavoro <br>accetta, per un certo tempo, l’esecuzione d’un lavoro, la cui prestazione secondo le circostanze non può attendersi senza salario.
 
-<sup>3</sup> Se il lavoratore, in buona fede, lavora al servizio del datore di lavoro in base ad un contratto che risulti successivamente nullo, ambedue devono adempiere gli obblighi derivanti dal rapporto di lavoro come nel caso di contratto valido, fino a quando l’uno o l’altro mette fine al rapporto per invalidità del contratto.
+<sup>3</sup> Se il lavoratore, in buona fede, lavora al servizio del datore di lavoro in base ad un contratto che risulti successivamente nullo, ambedue <br>devono adempiere gli obblighi derivanti dal rapporto di lavoro come nel caso di contratto valido, fino a quando l’uno o l’altro mette fine al rapporto per invalidità del contratto.
 
 ##### B. Obblighi del lavoratore
 
@@ -4038,7 +4046,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>3</sup> Durante il rapporto di lavoro, il lavoratore non può eseguire lavoro rimunerato per conto di un terzo nella misura in cui leda il dovere di fedeltà verso il datore di lavoro, segnatamente facendogli concorrenza.
 
-<sup>4</sup> Durante il rapporto di lavoro, il lavoratore non può utilizzare né rilevare fatti di natura confidenziale, segnatamente i segreti di fabbricazione e di affari, di cui ha avuto conoscenza al servizio del datore di lavoro; egli è tenuto al segreto anche dopo la fine del rapporto di lavoro nella misura in cui la tutela degli interessi legittimi del datore di lavoro lo esiga.
+<sup>4</sup> Durante il rapporto di lavoro, il lavoratore non può utilizzare né <br>rilevare fatti di natura confidenziale, segnatamente i segreti di fabbricazione e di affari, di cui ha avuto conoscenza al servizio del datore di lavoro; egli è tenuto al segreto anche dopo la fine del rapporto di <br>lavoro nella misura in cui la tutela degli interessi legittimi del datore di lavoro lo esiga.
 
 ###### III. Rendiconto <br>e restituzione
 
@@ -4136,13 +4144,13 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>3</sup> La partecipazione al risultato dell’esercizio è pagata non appena il risultato è accertato, ma al più tardi sei mesi dopo la fine dell’esercizio annuale.
 
-<sup>4</sup> Proporzionalmente al lavoro già eseguito, il datore di lavoro deve accordare al lavoratore nel bisogno le anticipazioni che può ragionevolmente fargli.
+<sup>4</sup> Proporzionalmente al lavoro già eseguito, il datore di lavoro deve <br>accordare al lavoratore nel bisogno le anticipazioni che può ragionevolmente fargli.
 
 ###### 2. Trattenuta
 
 ###### Art. 323*a*
 
-<sup>1</sup> In quanto sia stato convenuto o sia d’uso o stabilito mediante contratto normale o contratto collettivo, il datore di lavoro può trattenere una parte del salario.
+<sup>1</sup> In quanto sia stato convenuto o sia d’uso o stabilito mediante <br>contratto normale o contratto collettivo, il datore di lavoro può trattenere una parte del salario.
 
 <sup>2</sup> La trattenuta non può superare un decimo del salario scaduto il giorno di paga né in totale il salario di una settimana lavorativa; tuttavia, una trattenuta maggiore può essere prevista mediante contratto normale o contratto collettivo.
 
@@ -4152,7 +4160,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 ###### Art. 323*b*
 
-<sup>1</sup> Il salario in denaro è pagato in moneta legale durante il tempo di lavoro, in quanto non sia diversamente convenuto o d’uso; al lavoratore è consegnato un rendiconto.
+<sup>1</sup> Il salario in denaro è pagato in moneta legale durante il tempo di <br>lavoro, in quanto non sia diversamente convenuto o d’uso; al lavoratore è consegnato un rendiconto.
 
 <sup>2</sup> Il datore di lavoro può compensare il salario con un credito verso il lavoratore soltanto nella misura in cui il salario sia pignorabile; tuttavia, i crediti per danno cagionato intenzionalmente possono essere compensati senza restrizione.
 
@@ -4265,7 +4273,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 ###### Art. 327*c*
 
-<sup>1</sup> Il rimborso delle spese, secondo il conteggio del lavoratore, deve essere effettuato con il pagamento del salario, in quanto non sia convenuto o d’uso un termine più breve.
+<sup>1</sup> Il rimborso delle spese, secondo il conteggio del lavoratore, deve <br>essere effettuato con il pagamento del salario, in quanto non sia convenuto o d’uso un termine più breve.
 
 <sup>2</sup> Se il lavoratore sopporta regolarmente spese per l’adempimento degli obblighi contrattuali, anticipazioni adeguate devono essergli pagate a intervalli determinati ma almeno ogni mese.
 
@@ -4277,7 +4285,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>1</sup> Nei rapporti di lavoro, il datore di lavoro deve rispettare e proteggere la personalità del lavoratore, avere il dovuto riguardo per la sua salute e vigilare alla salvaguardia della moralità. In particolare, deve vigilare affinché il lavoratore non subisca molestie sessuali e, se lo stesso fosse vittima di tali molestie, non subisca ulteriori svantaggi.[^art_328-1]
 
-<sup>2</sup> Egli deve prendere i provvedimenti realizzabili secondo lo stato della tecnica ed adeguati alle condizioni dell’azienda o dell’economia domestica, che l’esperienza ha dimostrato necessari per la tutela della vita, della salute e dell’integrità personale del lavoratore, in quanto il singolo rapporto di lavoro e la natura del lavoro consentano equamente di pretenderlo.[^art_328-2]
+<sup>2</sup> Egli deve prendere i provvedimenti realizzabili secondo lo stato della tecnica ed adeguati alle condizioni dell’azienda o dell’economia <br>domestica, che l’esperienza ha dimostrato necessari per la tutela della vita, della salute e dell’integrità personale del lavoratore, in quanto il singolo rapporto di lavoro e la natura del lavoro consentano equamente di pretenderlo.[^art_328-2]
 
 [^art_328-1]: Per. introdotto dal n. 3 dell’all. alla LF del 24 mar. 1995 sulla parità dei sessi, in vigore dal 1° lug. 1996 (RS 151.1).
 [^art_328-2]: Nuovo testo giusta il n. 3 dell’all. alla LF del 24 mar. 1995 sulla parità dei sessi, in vigore dal 1° lug. 1996 (RS 151.1).
@@ -4312,11 +4320,11 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 
 <sup>1</sup> Il datore di lavoro deve concedere al lavoratore un giorno di libero alla settimana, di regola la domenica o se le circostanze non lo permettono, un giorno feriale intero.
 
-<sup>2</sup> Se condizioni particolari lo giustificano, il datore di lavoro può, eccezionalmente e con il consenso del lavoratore, raggruppare più giorni di libero a cui questi ha diritto o accordargli due mezze giornate di libero al posto di un giorno intero.
+<sup>2</sup> Se condizioni particolari lo giustificano, il datore di lavoro può, <br>eccezionalmente e con il consenso del lavoratore, raggruppare più giorni di libero a cui questi ha diritto o accordargli due mezze giornate di libero al posto di un giorno intero.
 
 <sup>3</sup> Il datore di lavoro deve inoltre concedere al lavoratore le ore e i giorni di libero usuali e, se il contratto è disdetto, il tempo necessario per cercare un altro lavoro.
 
-<sup>4</sup> Nel determinare il tempo libero si deve tener debitamente contro degli interessi del datore di lavoro e del lavoratore.
+<sup>4</sup> Nel determinare il tempo libero si deve tener debitamente contro <br>degli interessi del datore di lavoro e del lavoratore.
 
 ###### 2. Vacanze
 
@@ -4339,7 +4347,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 
 <sup>1</sup> Se nel corso di un anno di lavoro il lavoratore è impedito per propria colpa di lavorare complessivamente per più di un mese, il datore di lavoro può ridurgli la durata delle vacanze di un dodicesimo per ogni mese completo di assenza dal lavoro.[^art_329b-1]
 
-<sup>2</sup> Se l’impedimento non dura complessivamente più d’un mese nel corso d’un anno di lavoro ed è causato da motivi inerenti alla persona del lavoratore, come malattia, infortunio, adempimento d’un obbligo legale, esercizio d’una funzione pubblica o congedo giovanile, senza che vi sia colpa da parte sua, il datore di lavoro non ha diritto di ridurre la durata delle vacanze.[^art_329b-2]
+<sup>2</sup> Se l’impedimento non dura complessivamente più d’un mese nel corso d’un anno di lavoro ed è causato da motivi inerenti alla persona del lavoratore, come malattia, infortunio, adempimento d’un obbligo <br>legale, esercizio d’una funzione pubblica o congedo giovanile, senza che vi sia colpa da parte sua, il datore di lavoro non ha diritto di ridurre la durata delle vacanze.[^art_329b-2]
 
 <sup>3</sup> Il datore di lavoro non può neppure ridurre le vacanze di una lavoratrice che, causa gravidanza o puerperio, è impedita di lavorare per due mesi al massimo.
 
@@ -4536,7 +4544,7 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 <sup>1bis</sup> Se al rapporto di lavoro oggetto del trasferimento è applicabile un contratto collettivo, l’acquirente è tenuto ad osservarlo per un anno, sempreché non cessi prima per scadenza o disdetta.[^art_333-2]
 
-<sup>2</sup> Nel caso di opposizione, il rapporto di lavoro è sciolto alla scadenza del termine legale di disdetta; sino a tale momento, l’acquirente dell’azienda e il lavoratore sono tenuti ad adempiere il contratto.
+<sup>2</sup> Nel caso di opposizione, il rapporto di lavoro è sciolto alla scadenza del termine legale di disdetta; sino a tale momento, l’acquirente del- <br>l’azienda e il lavoratore sono tenuti ad adempiere il contratto.
 
 <sup>3</sup> Il precedente datore di lavoro e l’acquirente dell’azienda rispondono solidalmente dei crediti del lavoratore divenuti esigibili prima del trasferimento e dopo sino al momento in cui il rapporto di lavoro possa essere sciolto normalmente od è sciolto per opposizione del lavoratore al trasferimento.
 
@@ -5494,7 +5502,7 @@ Il committente non può far valere i diritti accordatigli in caso di opera difet
 
 ###### Art. 372
 
-<sup>1</sup> Il committente deve pagare la mercede all’atto della consegna dell’opera.
+<sup>1</sup> Il committente deve pagare la mercede all’atto della consegna del- <br>l’opera.
 
 <sup>2</sup> Se fu pattuito che debba farsi la consegna dell’opera in parti e pagarsi in rate la mercede, questa dovrà essere pagata per ciascuna delle singole parti del lavoro all’atto della relativa consegna.
 
@@ -6881,7 +6889,7 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 
 <sup>4</sup> Se, nell’intenzione di eludere l’atto pubblico, la somma garantita è divisa in importi più piccoli, per la fideiussione di questi è richiesta la forma prescritta per il totale.
 
-<sup>5</sup> Per le modificazioni successive della fideiussione, che non consistono nell’aumento della somma o nella trasformazione di una fideiussione semplice in una solidale, basta la forma scritta. Se il debito è assunto da un terzo in modo che il debitore ne sia liberato, la fideiussione si estingue qualora il fideiussore non consenta per iscritto all’assunzione del debito.
+<sup>5</sup> Per le modificazioni successive della fideiussione, che non consistono nell’aumento della somma o nella trasformazione di una fideiussione semplice in una solidale, basta la forma scritta. Se il debito è assunto da un terzo in modo che il debitore ne sia liberato, la fideiussione si estingue qualora il fideiussore non consenta per iscritto al- <br>l’assunzione del debito.
 
 <sup>6</sup> La procura speciale per prestare fideiussione e la promessa di prestarla, fatta all’altro contraente o ad un terzo, richiedono pure la forma prescritta per la fideiussione. Mediante stipulazione scritta la responsabilità del fideiussore può essere limitata alla parte del debito principale che sarà estinta per la prima.
 
@@ -12427,7 +12435,7 @@ Il registro di commercio è pubblico; lo stesso dicasi delle notificazioni e dei
 
 <sup>1</sup> Le succursali svizzere di ditte, la cui sede principale si trova nella Svizzera, devono essere iscritte nella loro sede dopo essere state iscritte nella sede principale.
 
-<sup>2</sup> Le succursali svizzere di ditte, la cui sede principale si trova all’estero, sono tenute a farsi iscrivere; l’iscrizione s’opera come se la loro sede principale si trovasse nella Svizzera, salvo le deroghe rese necessarie dalla legislazione estera. Per siffatte succursali deve essere designato un mandatario domiciliato nella Svizzera ed autorizzato a rappresentarle.
+<sup>2</sup> Le succursali svizzere di ditte, la cui sede principale si trova al- <br>l’estero, sono tenute a farsi iscrivere; l’iscrizione s’opera come se la loro sede principale si trovasse nella Svizzera, salvo le deroghe rese necessarie dalla legislazione estera. Per siffatte succursali deve essere designato un mandatario domiciliato nella Svizzera ed autorizzato a rappresentarle.
 
 ###### 3. Norme <br>d’esecuzione
 

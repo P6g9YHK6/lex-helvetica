@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20021001/fr"
-version_date: "2002-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20030401/fr"
+version_date: "2003-04-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 24 septembre 2002)
+du 21 décembre 1937 (Etat le 18 mars 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1536,13 +1536,17 @@ Dans le présent code, les termes ci-après sont pris dans le sens suivant:
 - 2. Les *proches* d’une personne sont le conjoint de cette personne, ses parents en ligne directe, ses frères et soeurs germains, consanguins ou utérins, ses parents et enfants adoptifs.
 - 3. Les *familiers* d’une personne sont ceux qui font ménage commun avec elle.
 - 4. Le terme *fonctionnaire* s’applique au fonctionnaire et à l’employé d’une administration publique ou de la justice. Sont aussi considérés comme fonctionnaires les personnes qui occupent une fonction ou un emploi à titre provisoire, ou qui exercent une fonction publique temporaire.
-- 5. Sont réputés *titres* tous écrits destinés et propres à prouver un fait ayant une portée juridique et tous signes destinés à prouver un tel fait. L’enregistrement sur des supports de données et sur des supports-images est assimilé à un écrit, s’il a la même destination.[^art_110-2]
+
+4bis.[^art_110-2] Lorsqu’une disposition fait référence à la notion de chose, elle s’applique également aux animaux.
+
+- 5. Sont réputés *titres* tous écrits destinés et propres à prouver un fait ayant une portée juridique et tous signes destinés à prouver un tel fait. L’enregistrement sur des supports de données et sur des supports-images est assimilé à un écrit, s’il a la même destination.[^art_110-3]
 - Sont réputés *titres authentiques* tous titres émanant d’une autorité, d’un fonctionnaire agissant en vertu de sa fonction, ou d’un officier public agissant en cette qualité. Sont exceptés toutefois les écrits émanant de l’administration des entreprises économiques et des monopoles de l’Etat ou d’autres corporations ou établissements de droit public, qui ont trait à des affaires de droit civil.
 - 6. Le jour est compté à raison de vingt-quatre heures consécutives. Le *mois* et l’*année* sont comptés de quantième à quantième.
 - 7. Est considérée comme *détention préventive* toute détention ordonnée au cours d’un procès pénal pour les besoins de l’instruction ou pour motif de sûreté.
 
 [^art_110-1]: Abrogé par le ch. I de la LF du 21 juin 1991 (RO 1992 1670; FF 1985 II 1021).
-[^art_110-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290 2309; FF 1991 II 933).
+[^art_110-2]: Introduit par le ch. III de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+[^art_110-3]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290 2309; FF 1991 II 933).
 
 ## Livre deuxième: Dispositions spéciales
 
@@ -4247,11 +4251,12 @@ Celui qui aura porté d’une manière illicite l’uniforme de l’armée suiss
 
 #### Défaut d’avis <br>en cas <br>de trouvaille
 
-##### Art. 332
+##### Art. 332[^art_332-1]
 
-Celui qui n’aura pas donné l’avis prescrit par les articles 720, 2e alinéa, et 725, 1er alinéa, du code civil suisse[^art_332-1] pour une chose qu’il a trouvée ou qui a été amenée en sa puissance sera puni de l’amende.
+Celui qui n’aura pas donné l’avis prescrit aux articles 720, 2e alinéa, 720*a*, et 725, 1er alinéa, du code civil suisse[^art_332-2], sera puni de l’amende.
 
-[^art_332-1]: RS 210
+[^art_332-1]: Nouvelle teneur selon le ch. III de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+[^art_332-2]: RS 210
 
 ## Livre troisième: <br>Entrée en vigueur et application du code pénal
 
@@ -4506,7 +4511,7 @@ S’il y a contestation sur l’attribution de la compétence entre les autorit�
 - a. Office fédéral de la police;
 - b. Ministère public de la Confédération;
 - c. Autorité centrale en matière d’enlèvement international d’enfants;
-- d. Office fédéral des étrangers;
+- d. Office fédéral de l'immigration, de l'intégration et de l'émigration[^art_351bis-3];
 - e. Office fédéral des réfugiés;
 - f. Direction générale des douanes;
 - g. Autorités de justice militaire;
@@ -4531,6 +4536,7 @@ S’il y a contestation sur l’attribution de la compétence entre les autorit�
 
 [^art_351bis-1]: Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1er juillet 1993 (RO 1993 1988 1992; FF 1990 III 1161).
 [^art_351bis-2]: RS 142.20
+[^art_351bis-3]: La désignation de l’unité administrative a été adaptée selon l’art. 4*a* de l’O du 15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
 
 ##### b. Collaboration avec INTERPOL.
 
@@ -4813,7 +4819,7 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - c. l’Office fédéral de la police[^art_360bis-2], dans le cadre des enquêtes de police judiciaire;
 - d. le Groupe du personnel de l’armée;
 - e. l’Office fédéral des réfugiés:
-- f. l’Office fédéral des étrangers;
+- f. l’Office fédéral de l'immigration, de l'intégration et de l'émigration;
 - g. les autorités cantonales de la police des étrangers;
 - h. les autorités cantonales chargées de la circulation routière;
 - i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_360bis-3].

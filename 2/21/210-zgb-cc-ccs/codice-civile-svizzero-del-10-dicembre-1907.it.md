@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20030101/it"
-version_date: "2003-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20030401/it"
+version_date: "2003-04-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 17 dicembre 2002)
+del 10 dicembre 1907 (Stato 18 marzo 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1781,7 +1781,7 @@ I Cantoni provvedono affinché, in caso di difficoltà matrimoniali, i coniugi p
 
 ###### Art. 175
 
-Un coniuge è autorizzato a sospendere la comunione domestica sintanto che la convivenza pone in grave pericolo la sua personalità, la sua sicurezza economica o il bene della famiglia.
+Un coniuge è autorizzato a sospendere la comunione domestica <br>sintanto che la convivenza pone in grave pericolo la sua personalità, la sua sicurezza economica o il bene della famiglia.
 
 ###### b. Organizzazione della vita separata
 
@@ -1793,7 +1793,7 @@ Un coniuge è autorizzato a sospendere la comunione domestica sintanto che la co
 - 2. prende le misure riguardanti l’abitazione e le suppellettili domestiche;
 - 3. ordina la separazione dei beni se le circostanze la giustificano.
 
-<sup>2</sup> Un coniuge può parimente proporre l’istanza quando la convivenza sia impossibile, segnatamente perché l’altro la rifiuta senza valido motivo.
+<sup>2</sup> Un coniuge può parimenti proporre l’istanza quando la convivenza sia impossibile, segnatamente perché l’altro la rifiuta senza valido motivo.
 
 <sup>3</sup> Se i coniugi hanno figli minorenni, il giudice prende le misure necessarie secondo le disposizioni sugli effetti della filiazione.
 
@@ -2733,7 +2733,7 @@ La procedura di accertamento o di contestazione della filiazione è stabilita da
 
 Il minorenne può essere adottato quando i futuri genitori adottivi gli abbiano prodigato cure e provveduto alla sua educazione, durante almeno un anno, e l’insieme delle circostanze consenta di prevedere che il vincolo di filiazione servirà al suo bene, senza pregiudicare, in modo non equo, altri figli dei genitori adottivi.
 
-[^art_264-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull'adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
+[^art_264-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
 
 ###### II. Adozione congiunta
 
@@ -2903,7 +2903,7 @@ I genitori adottivi, se non vi acconsentono, non possono essere resi noti ai gen
 
 <sup>3</sup> I Cantoni designano un ufficio adeguato incaricato di consigliare il figlio che ne faccia richiesta.
 
-[^art_268c-1]: Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull'adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
+[^art_268c-1]: Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
 
 ###### E. Contestazione
 
@@ -2949,7 +2949,7 @@ L’azione deve essere proposta entro sei mesi dal momento in cui fu conosciuto 
 
 <sup>4</sup> Le decisioni dell’autorità di vigilanza possono essere impugnate con ricorso alla Commissione di ricorso in materia di collocamento in vista d’adozione.
 
-[^art_269c-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (FF 1971 II 85). Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull'adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
+[^art_269c-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (FF 1971 II 85). Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
 
 #### Titolo ottavo: Degli effetti della filiazione[^titolo_ottavo_degli_effetti_della_filiaz-1]
 
@@ -3439,7 +3439,7 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 <sup>1</sup> Se il bene del figlio è minacciato e i genitori non vi rimediano o non sono in grado di rimediarvi, l’autorità tutoria ordina le misure opportune per la protezione del figlio.
 
-<sup>2</sup> L’autorità tutoria vi è parimente tenuta riguardo ai figli collocati presso genitori affilianti o viventi altrimenti fuori della comunione domestica dei genitori.
+<sup>2</sup> L’autorità tutoria vi è parimenti tenuta riguardo ai figli collocati presso genitori affilianti o viventi altrimenti fuori della comunione domestica dei genitori.
 
 <sup>3</sup> L’autorità tutoria può segnatamente ammonire i genitori, gli affilianti od il figlio, impartire loro istruzioni per la cura, l’educazione o l’istruzione e designare una persona o un ufficio idoneo che abbia diritto di controllo e informazione.
 
@@ -3604,7 +3604,7 @@ La procedura è stabilita dal diritto cantonale, riservate le seguenti norme:
 <sup>2</sup> Il Consiglio federale emana norme esecutive.
 
 [^art_316-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
-[^art_316-2]: Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull'adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
+[^art_316-2]: Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
 
 ###### IX. Cooperazione dell’aiuto alla gioventù
 
@@ -3704,7 +3704,7 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 <sup>2</sup> L’autorità tutoria prende la stessa misura anche in caso di pericolo per la sostanza del figlio non amministrata dai genitori.
 
-<sup>3</sup> Se v’è da temere che i redditi o le parti della sostanza del figlio destinate all’uso o liberate non saranno impiegate conformemente alla destinazione, l’autorità tutoria può parimente affidarne l’amministrazione a un curatore.
+<sup>3</sup> Se v’è da temere che i redditi o le parti della sostanza del figlio destinate all’uso o liberate non saranno impiegate conformemente alla destinazione, l’autorità tutoria può parimenti affidarne l’amministrazione a un curatore.
 
 [^art_325-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
@@ -3796,7 +3796,7 @@ Cessando l’autorità o l’amministrazione parentale, i genitori devono conseg
 
 <sup>1</sup> Il capo di famiglia è responsabile del danno cagionato da un membro minorenne od interdetto, infermo o debole di mente, in quanto non possa dimostrare avere egli adoperato nella vigilanza la diligenza ordinaria e quale era richiesta dalle circostanze.
 
-<sup>2</sup> Il capo di famiglia deve vegliare a che un membro della famiglia infermo o debole di mente non abbia ad esporre sè stesso od altri a pericolo o danno.
+<sup>2</sup> Il capo di famiglia deve vegliare a che un membro della famiglia infermo o debole di mente non abbia ad esporre sé stesso od altri a pericolo o danno.
 
 <sup>3</sup> Ove occorra, si rivolgerà all’autorità competente per i provvedimenti necessari.
 
@@ -3988,7 +3988,7 @@ Gli organi della tutela sono le autorità di tutela, il tutore e il curatore.
 
 <sup>1</sup> Le autorità di tutela sono l’autorità tutoria e l’autorità di vigilanza.
 
-<sup>2</sup> I Cantoni designano queste autorità e, quando sieno istituite due istanze per l’autorità di vigilanza, ne regolano le rispettive competenze.
+<sup>2</sup> I Cantoni designano queste autorità e, quando siano istituite due istanze per l’autorità di vigilanza, ne regolano le rispettive competenze.
 
 ###### II. Tutela di famiglia
 
@@ -4069,7 +4069,7 @@ L’autorità di vigilanza può in ogni tempo far cessare la tutela di famiglia,
 
 ###### Art. 370
 
-È soggetta a tutela ogni persona maggiorenne, che per prodigalità, abuso di bevande spiritose, scostumatezza o per il modo della propria amministrazione espone sè medesima o la sua famiglia al pericolo di cadere nel bisogno o nell’indigenza, o richiede durevole assistenza e protezione o mette in pericolo l’altrui sicurezza.
+È soggetta a tutela ogni persona maggiorenne, che per prodigalità, abuso di bevande spiritose, scostumatezza o per il modo della propria amministrazione espone sé medesima o la sua famiglia al pericolo di cadere nel bisogno o nell’indigenza, o richiede durevole assistenza e protezione o mette in pericolo l’altrui sicurezza.
 
 ###### III. Pena privativa della libertà
 
@@ -4977,7 +4977,7 @@ L’esame e l’approvazione della relazione finale e del conto di chiusura da p
 
 ###### Art. 455
 
-<sup>1</sup> Trattandosi di errore di conteggio o di una causa di responsabilità che potè essere scoperta solo dopo cominciato il termine ordinario della prescrizione, l’azione di responsabilità si prescrive in un anno dalla scoperta dell’errore o della causa di responsabilità ed in ogni caso in dieci anni dal principio del termine della prescrizione ordinaria.
+<sup>1</sup> Trattandosi di errore di conteggio o di una causa di responsabilità che poté essere scoperta solo dopo cominciato il termine ordinario della prescrizione, l’azione di responsabilità si prescrive in un anno dalla scoperta dell’errore o della causa di responsabilità ed in ogni caso in dieci anni dal principio del termine della prescrizione ordinaria.
 
 <sup>2</sup> Se l’azione civile deriva da un atto punibile, può essere fatta valere anche dopo la decorrenza di questo termine fino a che non sia prescritta l’azione penale.
 
@@ -5021,7 +5021,7 @@ L’esame e l’approvazione della relazione finale e del conto di chiusura da p
 
 ###### Art. 459
 
-<sup>1</sup> Se il defunto non lascia nè discendenti nè eredi della stirpe dei genitori, l’eredità è devoluta ai parenti della stirpe degli avi.
+<sup>1</sup> Se il defunto non lascia né discendenti né eredi della stirpe dei genitori, l’eredità è devoluta ai parenti della stirpe degli avi.
 
 <sup>2</sup> Se al defunto sopravvivono gli avi delle linee paterna e materna, essi succedono in ogni linea in parti eguali.
 
@@ -5029,7 +5029,7 @@ L’esame e l’approvazione della relazione finale e del conto di chiusura da p
 
 <sup>4</sup> Essendo premorto l’avo o l’ava della linea paterna o della linea materna senza lasciare discendenti propri, l’intera metà è devoluta agli altri eredi della medesima linea.
 
-<sup>5</sup> Se non vi sono eredi della linea paterna o materna, l’intiera eredità è devoluta agli eredi dell’altra linea.
+<sup>5</sup> Se non vi sono eredi della linea paterna o materna, l’intera eredità è devoluta agli eredi dell’altra linea.
 
 ###### IV. Estensione del diritto di successione
 
@@ -5051,7 +5051,7 @@ Il coniuge superstite riceve:
 
 - 1. in concorso con i discendenti, la metà della successione;
 - 2. in concorso con eredi della stirpe dei genitori, tre quarti della successione;
-- 3. se non vi sono nè discendenti nè eredi della stirpe dei genitori, l’intera successione.
+- 3. se non vi sono né discendenti né eredi della stirpe dei genitori, l’intera successione.
 
 [^art_462-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
 
@@ -5180,7 +5180,7 @@ Mediante disposizione a causa di morte, l’erede può essere privato della legi
 
 ###### Art. 478
 
-<sup>1</sup> Il diseredato non può prender parte alla divisione della eredità nè proporre l’azione di riduzione.
+<sup>1</sup> Il diseredato non può prender parte alla divisione della eredità né proporre l’azione di riduzione.
 
 <sup>2</sup> Salvo contraria disposizione del defunto, la porzione del diseredato è devoluta agli eredi legittimi del disponente come se il diseredato fosse premorto.
 
@@ -5223,6 +5223,10 @@ Mediante disposizione a causa di morte, l’erede può essere privato della legi
 <sup>2</sup> Gli oneri e le condizioni immorali od illecite rendono nulla la disposizione.
 
 <sup>3</sup> Gli oneri e le condizioni senza senso o meramente vessatorie per i terzi si hanno per non apposti.
+
+<sup>4</sup> La liberalità per disposizione a causa di morte fatta a un animale equivale all’onere di prendersi cura dell’animale in maniera appropriata.[^art_482-1]
+
+[^art_482-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
 
 ###### C. Istituzione d’erede
 
@@ -5987,7 +5991,7 @@ L’apposizione dei sigilli può essere ordinata nei casi previsti dal diritto c
 
 <sup>2</sup> Salve le eccezioni previste dalla legge, i crediti, la proprietà, gli altri diritti reali ed il possesso del defunto passano senz’altro agli eredi, ed i debiti del medesimo diventano loro debiti personali.
 
-<sup>3</sup> Per gli eredi istituiti, gli effetti dell’acquisto risalgono al momento dell’apertura della successione, e gli eredi legittimi sono tenuti a consegnar loro l’eredità secondo le regole del possesso.
+<sup>3</sup> Per gli eredi istituiti, gli effetti dell’acquisto risalgono al momento dell’apertura della successione, e gli eredi legittimi sono tenuti a <br>consegnar loro l’eredità secondo le regole del possesso.
 
 ###### II. Usufruttuari
 
@@ -6255,7 +6259,7 @@ La rinuncia al legato fatta dal legatario profitta al debitore di esso, eccettoc
 
 ###### Art. 590
 
-<sup>1</sup> I creditori del defunto i cui crediti non risultano dall’inventario, perchè hanno omesso di notificarli, non hanno azione nè contro l’erede personalmente, nè contro l’eredità.
+<sup>1</sup> I creditori del defunto i cui crediti non risultano dall’inventario, <br>perché hanno omesso di notificarli, non hanno azione nè contro l’erede personalmente, nè contro l’eredità.
 
 <sup>2</sup> Tuttavia l’erede rimane responsabile, nella misura in cui si trova arricchito dall’eredità, verso quei creditori che avessero tralasciato la notificazione senza loro colpa, od il cui credito fosse stato omesso nell’inventario benché notificato.
 
@@ -6355,7 +6359,7 @@ La liquidazione delle eredità oberate è fatta dall’ufficio dei fallimenti a 
 
 L’azione del legatario si prescrive in dieci anni dal giorno della comunicazione della disposizione, o dal giorno dell’esigibilità del legato, o da quello in cui il legato diventò posteriormente esigibile.
 
-#### Titolo diciasettesimo: Della divisione dell’eredità
+#### Titolo diciassettesimo: Della divisione dell’eredità
 
 ##### Capo primo: Della comunione prima della divisione
 
@@ -6377,7 +6381,7 @@ L’azione del legatario si prescrive in dieci anni dal giorno della comunicazio
 
 <sup>1</sup> Gli eredi sono solidalmente responsabili per i debiti della successione.
 
-<sup>2</sup> L’equa indennità dovuta ai figli o agli abiatici per prestazioni conferite alla comunione domestica del defunto è computata nei debiti della successione, semprechè non ne derivi l’insolvenza di questa.[^art_603-1]
+<sup>2</sup> L’equa indennità dovuta ai figli o agli abiatici per prestazioni conferite alla comunione domestica del defunto è computata nei debiti della successione, sempreché non ne derivi l’insolvenza di questa.[^art_603-1]
 
 [^art_603-1]: Introdotto dal n. I 1 della LF del 6 ott. 1972, in vigore dal 15 feb. 1973 (RU 1973 99 107; FF 1970 I 601, 1971 I 543).
 
@@ -6690,11 +6694,23 @@ L’azione di rescissione del contratto di divisione è soggetta alle norme dell
 
 ##### A. Caratteri della proprietà
 
+##### I. In generale
+
 ###### Art. 641
 
 <sup>1</sup> Il proprietario di una cosa ne può disporre liberamente entro i limiti dell’ordine giuridico.
 
 <sup>2</sup> Egli può rivendicarla contro chiunque la ritenga senza diritto e respingere qualsiasi indebita ingerenza.
+
+Art. 641a[^art_641-1]
+
+[^art_641-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
+
+###### II. Animali
+
+1 Gli animali non sono cose.
+
+2 Salvo disciplinamenti particolari, le prescrizioni applicabili alle cose sono parimenti valide per gli animali.
 
 ##### B. Estensione della proprietà
 
@@ -6888,6 +6904,18 @@ Le disposizioni concernenti l’esclusione d’un comproprietario si applicano p
 <sup>2</sup> Quando i comproprietari non si accordino circa il modo della divisione, il giudice ordina la divisione della cosa in natura, ed ove questa non si possa fare senza notevole diminuzione del valore, ne ordina la licitazione fra i comproprietari od ai pubblici incanti.
 
 <sup>3</sup> Trattandosi di divisione in natura la differenza dei lotti può essere conguagliata in denaro.
+
+Art. 651a[^art_651-1]
+
+[^art_651-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
+
+###### c. Animali <br>domestici
+
+1 Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, in caso di litigio il tribunale ne attribuisce la proprietà esclusiva alla parte in grado di garantire loro la sistemazione migliore dal profilo della protezione degli animali.
+
+2 Il giudice può obbligare la parte a cui è attribuito l’animale a versare un adeguato indennizzo alla controparte; egli ne determina liberamente l’ammontare secondo il suo apprezzamento.
+
+3 Il tribunale adotta le necessarie misure provvisionali, segnatamente in relazione alla sistemazione provvisoria dell’animale.
 
 ###### II. Proprietà comune
 
@@ -7802,7 +7830,9 @@ Le cose senza padrone diventano proprietà di colui che se ne impossessa con l�
 
 ###### III. Oggetti <br>trovati
 
-###### 1. Pubblicazione ed indagine
+###### 1. Pubblicazione <br>ed indagine
+
+###### a. In generale
 
 ###### Art. 720
 
@@ -7811,6 +7841,16 @@ Le cose senza padrone diventano proprietà di colui che se ne impossessa con l�
 <sup>2</sup> L’avviso alla polizia è obbligatorio se il valore della cosa è manifestamente superiore ai dieci franchi.
 
 <sup>3</sup> Chi ritrova una cosa in una casa abitata o in uno stabilimento destinato al servizio od al trasporto pubblico, deve consegnarla al padrone di casa, al locatario od alle persone incaricate della sorveglianza.
+
+Art. 720a[^art_720-1]
+
+[^art_720-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207). Il cpv. 2 entra in vigore il 1° apr. 2004.
+
+###### b. Nel caso di animali
+
+1 Chi trova un animale smarrito è tenuto, fatto salvo l’articolo 720 capoverso 3, a darne avviso al proprietario e, non conoscendolo, a darne avviso agli oggetti smarriti.
+
+2 I Cantoni designano l’ufficio a cui rivolgere l’avviso.
 
 ###### 2. Custodia ed incanto pubblico
 
@@ -7828,9 +7868,16 @@ Le cose senza padrone diventano proprietà di colui che se ne impossessa con l�
 
 <sup>1</sup> Chi ha trovato la cosa ed ha adempiuto agli obblighi che gli incombevano, l’acquista in sua proprietà, qualora non se ne scopra il proprietario, entro cinque anni dalla pubblicazione o dall’avviso dato.
 
+<sup>1bis</sup> Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, il termine è di due mesi.[^art_722-1]
+
+<sup>1ter</sup> Qualora la persona che trova l’animale affida quest’ultimo a un rifugio con il proposito di rinunciare definitivamente al suo possesso, il rifugio può, trascorsi due mesi dal momento in cui gli è stato affidato l’animale, disporne liberamente.[^art_722-2]
+
 <sup>2</sup> Se la cosa può essere riconsegnata, egli ha diritto al rimborso di tutte le spese e ad un’equa mercede.
 
 <sup>3</sup> Se una cosa fu trovata in una casa abitata o in uno stabilimento destinato al servizio od al trasporto pubblico, il padrone di casa, il locatario o lo stabilimento è considerato come ritrovatore, ma non ha diritto alla mercede.
+
+[^art_722-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
+[^art_722-2]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
 
 ###### 4. Tesoro
 
@@ -7886,9 +7933,13 @@ Le cose senza padrone diventano proprietà di colui che se ne impossessa con l�
 
 <sup>1</sup> Chi per cinque anni possiede un’altrui cosa mobile, in buona fede, pacificamente, senza interruzione ed a titolo di proprietà, ne diventa proprietario per prescrizione acquisitiva.
 
+<sup>1bis</sup> Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, il termine è di due mesi.[^art_728-1]
+
 <sup>2</sup> La perdita involontaria del possesso non interrompe questa prescrizione, se il possessore ricupera la cosa nel termine di un anno o mediante azione proposta nel medesimo termine.
 
 <sup>3</sup> Per il computo dei termini, l’interruzione e la sospensione della prescrizione acquisitiva valgono le norme circa la prescrizione dei crediti.
+
+[^art_728-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
 
 ##### C. Perdita della proprietà <br>mobiliare
 
@@ -8044,7 +8095,7 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 ###### Art. 745
 
-<sup>1</sup> L’usufrutto può essere costituito sopra beni mobili, fondi, diritti o un’intiera sostanza.
+<sup>1</sup> L’usufrutto può essere costituito sopra beni mobili, fondi, diritti o un’intera sostanza.
 
 <sup>2</sup> Esso attribuisce all’usufruttuario il pieno godimento della cosa, salvo contraria disposizione.
 
@@ -8228,7 +8279,7 @@ Tanto il proprietario quanto l’usufruttuario hanno diritto di chiedere in ogni
 
 ###### Art. 766
 
-Quando l’usufrutto comprenda un’intiera sostanza, l’usufruttuario deve sopportare gli interessi dei debiti, ma se le circostanze lo giustificano, può domandare di esserne liberato limitando il suo usufrutto all’eccedenza attiva dopo pagati i debiti.
+Quando l’usufrutto comprenda un’intera sostanza, l’usufruttuario deve sopportare gli interessi dei debiti, ma se le circostanze lo giustificano, può domandare di esserne liberato limitando il suo usufrutto all’eccedenza attiva dopo pagati i debiti.
 
 ###### d. Assicurazione
 
@@ -9324,7 +9375,7 @@ Il titolo rilasciato in forma regolare come cartella ipotecaria o come rendita f
 
 ###### Art. 871
 
-<sup>1</sup> Quando il creditore di una cartella ipotecaria o di una rendita fondiaria sia ignoto da dieci anni, durante i quali non furono chiesti gl’in teressi, il proprietario del fondo gravato può pretendere che il creditore sia diffidato mediante pubblico bando ad annunciarsi, a norma delle disposizioni sulle persone scomparse.
+<sup>1</sup> Quando il creditore di una cartella ipotecaria o di una rendita fondiaria sia ignoto da dieci anni, durante i quali non furono chiesti gl’interessi, il proprietario del fondo gravato può pretendere che il creditore sia diffidato mediante pubblico bando ad annunciarsi, a norma delle disposizioni sulle persone scomparse.
 
 <sup>2</sup> Se il creditore non si annuncia e se dalle indagini risulta che secondo ogni probabilità il credito non è più in vigore, il titolo è annullato dal giudice ed il posto di pegno diventa libero.
 
@@ -9377,7 +9428,7 @@ Le cartelle ipotecarie e le rendite fondiarie emesse per serie sono regolate dal
 
 <sup>2</sup> Tutti i titoli di una serie portano un numero progressivo e sono fatti col medesimo formulario.
 
-<sup>3</sup> Se i titoli er serie non sono emessi dal proprietario del fondo, l’emittente dev’essere indicato come rappresentante dei creditori e del debitore.
+<sup>3</sup> Se i titoli per serie non sono emessi dal proprietario del fondo, l’emittente dev’essere indicato come rappresentante dei creditori e del debitore.
 
 ###### III. Ammortizzazione
 
@@ -9868,11 +9919,13 @@ Chi in buona fede ha ricevuto una cosa mobile a titolo di proprietà o di un dir
 
 ###### Art. 934
 
-<sup>1</sup> Il possessore, a cui fu rubata una cosa mobile, o che l’ha smarrita, o che ne fu altrimenti privato contro la sua volontà, la può rivendicare entro cinque anni da qualsiasi acquirente.
+<sup>1</sup> Il possessore, a cui fu rubata una cosa mobile, o che l’ha smarrita, o che ne fu altrimenti privato contro la sua volontà, la può rivendicare entro cinque anni da qualsiasi acquirente. È fatto salvo l’articolo 722.[^art_934-1]
 
 <sup>2</sup> Se la cosa è stata acquistata all’asta pubblica, in un mercato, o da un negoziante di cose della medesima specie, essa può del pari essere rivendicata contro il primo od ogni successivo acquirente di buona fede, ma solo dietro compenso del prezzo sborsato.
 
 <sup>3</sup> Del resto la restituzione ha luogo secondo le norme relative ai diritti del possessore di buona fede.
+
+[^art_934-1]: Nuovo testo giusta il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
 
 ###### c. Denaro e titoli al portatore
 
@@ -9924,7 +9977,7 @@ Chi in buona fede ha ricevuto una cosa mobile a titolo di proprietà o di un dir
 
 ###### Art. 940
 
-<sup>1</sup> Chi possiede una cosa in mala fede deve restituirla all’avente diritto, e risarcire tutti i danni cagionati dalla illecita detenzione, nonchè i frutti che ha percepito o trascurato di percepire.
+<sup>1</sup> Chi possiede una cosa in mala fede deve restituirla all’avente diritto, e risarcire tutti i danni cagionati dalla illecita detenzione, nonché i frutti che ha percepito o trascurato di percepire.
 
 <sup>2</sup> Egli può farsi rimborsare solo quelle spese, che sarebbero state necessarie anche per il rivendicante.
 
@@ -10703,7 +10756,7 @@ Le norme sulla protezione dei creditori in caso di modificazione del regime dei 
 
 ###### Art. 12*c*[^art_12c-1]
 
-<sup>1</sup> Una persona maggiorenne o interdetta può essere adottata secondo le nuove disposizioni sull’adozione dei minorenni qualora il diritto previgente non ne abbia permesso l’adozione durante la minore età, ma le condizioni del nuovo diritto fossero state già allora adempite.
+<sup>1</sup> Una persona maggiorenne o interdetta può essere adottata secondo le nuove disposizioni sull’adozione dei minorenni qualora il diritto <br>previgente non ne abbia permesso l’adozione durante la minore età, ma le condizioni del nuovo diritto fossero state già allora adempite.
 
 <sup>2</sup> Le disposizioni del previgente e nuovo diritto sul consenso dei genitori all’adozione di minorenni non sono tuttavia applicabili.
 
@@ -10719,7 +10772,7 @@ Le norme sulla protezione dei creditori in caso di modificazione del regime dei 
 
 <sup>2</sup> Le autorità cantonali di vigilanza sugli uffici di collocamento in vista d’adozione trasmettono senza indugio all’Autorità federale di vigilanza tutti gli incartamenti concernenti la vigilanza e le procedure di autorizzazione allestiti nei cinque anni precedenti l’entrata in vigore della modifica dell’articolo 269*c* del 22 giugno 2001.
 
-[^art_12cbis-1]: Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull'adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
+[^art_12cbis-1]: Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
 
 ###### IIIter. Contestazione della legittimazione
 
@@ -10847,7 +10900,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 <sup>2</sup> I Cantoni sono autorizzati ad abolire od a restringere questi diritti preesistenti.
 
-[^art_20-2]: Nuovo testo giusta il n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009 1022; FF 1962 1809).
+[^art_20-2]: Nuovo testo giusta il n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 RU 1964 1009 1022; FF 1962 1809).
 
 ###### 2. Proprietà per piani
 

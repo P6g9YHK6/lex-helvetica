@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030101/fr"
-version_date: "2003-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030401/fr"
+version_date: "2003-04-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ R[^preface-1]O
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 10 décembre 2002)
+du 30 mars 1911 (Etat le 18 mars 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -521,13 +521,21 @@ L’acquéreur ne peut invoquer son droit de révocation:
 
 <sup>2</sup> Lorsque le montant exact du dommage ne peut être établi, le juge le détermine équitablement en considération du cours ordinaire des choses et des mesures prises par la partie lésée.
 
+<sup>3</sup> Les frais de traitement pour les animaux qui vivent en milieu <br>domestique et ne sont pas gardés dans un but patrimonial ou de gain font l’objet d’un remboursement approprié, même s’ils sont supérieurs à la valeur de l’animal.[^art_42-1]
+
+[^art_42-1]: Introduit par le ch. II de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+
 ###### III. Fixation de l’indemnité
 
 ###### Art. 43
 
 <sup>1</sup> Le juge détermine le mode ainsi que l’étendue de la réparation, d’après les circonstances et la gravité de la faute.
 
+<sup>1bis</sup> Lorsqu’un animal qui vit en milieu domestique et n’est pas gardé dans un but patrimonial ou de gain, est blessé ou tué, le juge peut tenir compte dans une mesure appropriée de la valeur affective de l’animal pour son détenteur ou les proches de celui-ci.[^art_43-1]
+
 <sup>2</sup> Des dommages-intérêts ne peuvent être alloués sous forme de rente que si le débiteur est en même temps astreint à fournir des sûretés.
+
+[^art_43-1]: Introduit par le ch. II de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
 
 ###### IV. Réduction de l’indemnité
 
@@ -10170,7 +10178,7 @@ La société répond des actes illicites commis dans la gestion de ses affaires 
 
 ###### Art. 725*a*[^art_725a-1]
 
-<sup>1</sup> Au vu de l’avis, le juge déclare la faillite. Il peut l’ajourner, à la requête du conseil d’administration ou d’un créancier, si l’assainissement de la société paraît possible; dans ce cas, il prend les mesures propres à la conservation de l’actif social.
+<sup>1</sup> Au vu de l’avis, le juge déclare la faillite. Il peut l’ajourner, à la requête du conseil d’administration ou d’un créancier, si l’assai-nissement de la société paraît possible; dans ce cas, il prend les mesures propres à la conservation de l’actif social.
 
 <sup>2</sup> Le juge peut désigner un curateur et soit priver le conseil d’administration de son pouvoir de disposition soit subordonner ses décisions à l’accord du curateur. Il définit en détail les attributions de celui-ci.
 
