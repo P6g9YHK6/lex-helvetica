@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Lex Helvetica: Swiss federal law as git history"
+type: dataset
+authors:
+  - name: "P6g9YHK6"
+url: "https://github.com/P6g9YHK6/lex-helvetica"
+repository: "https://github.com/P6g9YHK6/lex-helvetica"
+license: MPL-2.0
+abstract: >-
+  The Classified Compilation of Swiss federal law (SR) with every version provided by Fedlex,
+  as git repositories in German, French, Italian, Romansh and English. Each commit is one
+  amending act of the Official Compilation (AS), dated to its entry into force.
+keywords:
+  - Swiss law
+  - Fedlex
+  - legislation
+  - open data
+  - git
