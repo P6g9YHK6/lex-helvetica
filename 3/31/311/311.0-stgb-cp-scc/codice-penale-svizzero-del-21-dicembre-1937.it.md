@@ -3,15 +3,15 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19970201/it"
-version_date: "1997-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19970901/it"
+version_date: "1997-09-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
 source_format: "docx"
 ---
 
-(Stato il 14° gennaio 1997)
+(Stato il 29° luglio 1997)
 
 <br> <br>311.021.12.37
 
@@ -21,7 +21,7 @@ source_format: "docx"
 
 [^preface-1]¶Codice penale svizzero
 
-del 21 dicembre 1937 (Stato il 14° gennaio 1997)
+del 21 dicembre 1937 (Stato il 29° luglio 1997)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -2080,7 +2080,7 @@ Il debitore che viola il dovere impostogli dalla legge di tenere regolarmente e 
 
 ###### Art. 167
 
-Il debitore che, conoscendo la propria insolvenza e al fine di favorire alcuni dei suoi in danno degli altri, compie atti tendenti a tale scopo, in ispecie paga debiti non scaduti, estingue un debito scaduto con mezzi di pagamento diversi dagli usuali, garantisce un debito con mezzi propri senza essere obbligato, è punito con la detenzione, se viene dichiarato il suo fallimento o se contro di lui viene rilasciato un attestato di carenza di beni.
+Il debitore che, conoscendo la propria insolvenza e al fine di favorire alcuni dei suoi creditori in danno degli altri, compie atti tendenti a tale scopo, in ispecie paga debiti non scaduti, estingue un debito scaduto con mezzi di pagamento diversi dagli usuali, garantisce un debito con mezzi propri senza essere obbligato, è punito con la detenzione, se viene dichiarato il suo fallimento o se contro di lui viene rilasciato un attestato di carenza di beni.
 
 ###### Art. 168
 
@@ -2431,7 +2431,13 @@ coinvolge una tale persona in un atto sessuale,
 
 4\. La pena è della detenzione se il colpevole ha agito ritenendo erroneamente che la vittima avesse almeno sedici anni, benché usando la dovuta cautela gli fosse possibile evitare l’errore.
 
-5\. L’azione penale si prescrive in cinque anni.
+5\. ...[^art_187-1]©f_ABO_97_1626®2)
+
+6\. L'azione penale si prescrive in dieci anni anche se il termine di prescrizione dell'atto secondo il numero 5 nella versione del 21 giugno 1991[^art_187-2]©f_RU_1992_1670®3) non è ancora scaduto il 1° settembre 1997.[^art_187-3]©f_INO_97_1626®4)
+
+[^art_187-1]: ©f_ABO_97_1626® 2) Abrogato dal n. I della LF del 21 mar. 1997 (RU 1997 1626; FF 1996 IV 1135 1139).
+[^art_187-2]: ©f_RU_1992_1670® 3) RU 1992 1670
+[^art_187-3]: ©f_INO_97_1626® 4) Introdotto dal dal n. I della LF del 21 mar. 1997, in vigore dal 1° set. 1997 (RU 1997 1626; FF 1996 IV 1135 1139).
 
 ###### Atti sessuali <br>con persone dipendenti
 
@@ -4095,7 +4101,7 @@ i reati previsti negli articoli 137 a 145[^art_340-4]©f_ART_137®4), in quanto 
 
 la presa d’ostaggio giusta l’articolo 185, se la coazione è diretta contro autorità federali o estere;
 
-i crimini e i difetti previsti negli articoli 224 a 226;
+i crimini e i delitti previsti negli articoli 224 a 226;
 
 i crimini e i delitti previsti nel titolo decimo e concernenti le monete, la cartamoneta o i biglietti di banca, come pure i valori di bollo <br>ufficiali, le altre marche ufficiali della Confederazione e i pesi e le misure;
 
@@ -4284,7 +4290,7 @@ b. designa le autorità che possono introdurre direttamente dati nel RIPOL, quel
 
 c. disciplina i diritti procedurali delle persone interessate, in particolare la consultazione dei dati nonché la loro rettifica, archiviazione e distruzione.
 
-[^art_351-1]: ©f_VEDI_ATRESÌ_L__19® 1) Vedi atresì l’art. 264 PP (RS 312.0).
+[^art_351-1]: ©f_VEDI_ATRESÌ_L__19® 1) Vedi altresì l’art. 264 PP (RS 312.0).
 [^art_351-2]: ©f_INTRO_FF_1990_1001® 1) Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001).
 [^art_351-3]: ©f_RS_142_20____0® 2) RS 142.20
 
