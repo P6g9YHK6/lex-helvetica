@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20040208/de"
-version_date: "2004-02-08"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20050302/de"
+version_date: "2005-03-02"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 11. Mai 2004)
+vom 18. April 1999 (Stand am 29. März 2005)
 
 ## Präambel
 
@@ -115,7 +115,7 @@ Wer in Not gerät und nicht in der Lage ist, für sich zu sorgen, hat Anspruch a
 
 #### Art. 13 Schutz der Privatsphäre
 
-<sup>1</sup> Jede Person hat Anspruch auf Achtung ihres Privat- und Familienlebens, ihrer Wohnung sowie ihres Brief, Post- und Fernmeldeverkehrs.
+<sup>1</sup> Jede Person hat Anspruch auf Achtung ihres Privat- und Familienlebens, ihrer Wohnung sowie ihres Brief-, Post- und Fernmeldeverkehrs.
 
 <sup>2</sup> Jede Person hat Anspruch auf Schutz vor Missbrauch ihrer persönlichen Daten.
 
@@ -690,15 +690,13 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 [^art_84alpenquerender-1]: * Mit Übergangsbestimmung
 
-##### Art. 85 Schwerverkehrsabgabe[^art_85schwerverkehrsabgabe-1]*
+##### Art. 85 Schwerverkehrsabgabe*
 
 <sup>1</sup> Der Bund kann auf dem Schwerverkehr eine leistungs- oder verbrauchsabhängige Abgabe erheben, soweit der Schwerverkehr der Allgemeinheit Kosten verursacht, die nicht durch andere Leistungen oder Abgaben gedeckt sind.
 
 <sup>2</sup> Der Reinertrag der Abgabe wird zur Deckung von Kosten verwendet, die im Zusammenhang mit dem Strassenverkehr stehen.
 
 <sup>3</sup> Die Kantone werden am Reinertrag beteiligt. Bei der Bemessung der Anteile sind die besonderen Auswirkungen der Abgabe in Berg- und Randgebieten zu berücksichtigen.
-
-[^art_85schwerverkehrsabgabe-1]: * Mit Übergangsbestimmung
 
 ##### Art. 86 Verbrauchssteuer auf Treibstoffen und übrige Verkehrsabgaben
 
@@ -773,9 +771,9 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>5</sup> Programmbeschwerden können einer unabhängigen Beschwerdeinstanz vorgelegt werden.
 
-##### 7. Abschnitt: Wirtschaft
+#### 7. Abschnitt: Wirtschaft
 
-###### Art. 94 Grundsätze der Wirtschaftsordnung
+##### Art. 94 Grundsätze der Wirtschaftsordnung
 
 <sup>1</sup> Bund und Kantone halten sich an den Grundsatz der Wirtschaftsfreiheit.
 
@@ -785,7 +783,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>4</sup> Abweichungen vom Grundsatz der Wirtschaftsfreiheit, insbesondere auch Massnahmen, die sich gegen den Wettbewerb richten, sind nur zulässig, wenn sie in der Bundesverfassung vorgesehen oder durch kantonale Regalrechte begründet sind.
 
-###### Art. 95 Privatwirtschaftliche Erwerbstätigkeit[^art_95privatwirtschaftliche-1]*
+##### Art. 95 Privatwirtschaftliche Erwerbstätigkeit[^art_95privatwirtschaftliche-1]*
 
 <sup>1</sup> Der Bund kann Vorschriften erlassen über die Ausübung der privatwirtschaftlichen Erwerbstätigkeit.
 
@@ -793,7 +791,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 [^art_95privatwirtschaftliche-1]: * Mit Übergangsbestimmung
 
-###### Art. 96 Wettbewerbspolitik
+##### Art. 96 Wettbewerbspolitik
 
 <sup>1</sup> Der Bund erlässt Vorschriften gegen volkswirtschaftlich oder sozial schädliche Auswirkungen von Kartellen und anderen Wettbewerbsbeschränkungen.
 
@@ -802,7 +800,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 - a. zur Verhinderung von Missbräuchen in der Preisbildung durch marktmächtige Unternehmen und Organisationen des privaten und des öffentlichen Rechts;
 - b. gegen den unlauteren Wettbewerb.
 
-###### Art. 97 Schutz der Konsumentinnen und Konsumenten
+##### Art. 97 Schutz der Konsumentinnen und Konsumenten
 
 <sup>1</sup> Der Bund trifft Massnahmen zum Schutz der Konsumentinnen und Konsumenten.
 
@@ -810,7 +808,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>3</sup> Die Kantone sehen für Streitigkeiten bis zu einem bestimmten Streitwert ein Schlichtungsverfahren oder ein einfaches und rasches Gerichtsverfahren vor. Der Bundesrat legt die Streitwertgrenze fest.
 
-###### Art. 98 Banken und Versicherungen
+##### Art. 98 Banken und Versicherungen
 
 <sup>1</sup> Der Bund erlässt Vorschriften über das Banken- und Börsenwesen; er trägt dabei der besonderen Aufgabe und Stellung der Kantonalbanken Rechnung.
 
@@ -818,7 +816,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>3</sup> Er erlässt Vorschriften über das Privatversicherungswesen.
 
-###### Art. 99 Geld- und Währungspolitik
+##### Art. 99 Geld- und Währungspolitik
 
 <sup>1</sup> Das Geld- und Währungswesen ist Sache des Bundes; diesem allein steht das Recht zur Ausgabe von Münzen und Banknoten zu.
 
@@ -828,7 +826,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>4</sup> Der Reingewinn der Schweizerischen Nationalbank geht zu mindestens zwei Dritteln an die Kantone.
 
-###### Art. 100 Konjunkturpolitik
+##### Art. 100 Konjunkturpolitik
 
 <sup>1</sup> Der Bund trifft Massnahmen für eine ausgeglichene konjunkturelle Entwicklung, insbesondere zur Verhütung und Bekämpfung von Arbeitslosigkeit und Teuerung.
 
@@ -842,13 +840,13 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>6</sup> Der Bund kann die Unternehmen zur Bildung von Arbeitsbeschaffungsreserven verpflichten; er gewährt dafür Steuererleichterungen und kann dazu auch die Kantone verpflichten. Nach der Freigabe der Reserven entscheiden die Unternehmen frei über deren Einsatz im Rahmen der gesetzlichen Verwendungszwecke.
 
-###### Art. 101 Aussenwirtschaftspolitik
+##### Art. 101 Aussenwirtschaftspolitik
 
 <sup>1</sup> Der Bund wahrt die Interessen der schweizerischen Wirtschaft im Ausland.
 
 <sup>2</sup> In besonderen Fällen kann er Massnahmen treffen zum Schutz der inländischen Wirtschaft. Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
 
-###### Art. 102 Landesversorgung[^art_102landesversorgung-1]*
+##### Art. 102 Landesversorgung[^art_102landesversorgung-1]*
 
 <sup>1</sup> Der Bund stellt die Versorgung des Landes mit lebenswichtigen Gütern und Dienstleistungen sicher für den Fall machtpolitischer oder kriegerischer Bedrohungen sowie in schweren Mangellagen, denen die Wirtschaft nicht selbst zu begegnen vermag. Er trifft vorsorgliche Massnahmen.
 
@@ -856,13 +854,13 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 [^art_102landesversorgung-1]: * Mit Übergangsbestimmung
 
-###### Art. 103 Strukturpolitik[^art_103strukturpolitik-1]*
+##### Art. 103 Strukturpolitik[^art_103strukturpolitik-1]*
 
 Der Bund kann wirtschaftlich bedrohte Landesgegenden unterstützen sowie Wirtschaftszweige und Berufe fördern, wenn zumutbare Selbsthilfemassnahmen zur Sicherung ihrer Existenz nicht ausreichen. Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
 
 [^art_103strukturpolitik-1]: * Mit Übergangsbestimmung
 
-###### Art. 104 Landwirtschaft
+##### Art. 104 Landwirtschaft
 
 <sup>1</sup> Der Bund sorgt dafür, dass die Landwirtschaft durch eine nachhaltige und auf den Markt ausgerichtete Produktion einen wesentlichen Beitrag leistet zur:
 
@@ -883,11 +881,11 @@ Der Bund kann wirtschaftlich bedrohte Landesgegenden unterstützen sowie Wirtsch
 
 <sup>4</sup> Er setzt dafür zweckgebundene Mittel aus dem Bereich der Landwirtschaft und allgemeine Bundesmittel ein.
 
-###### Art. 105 Alkohol
+##### Art. 105 Alkohol
 
 Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wasser ist Sache des Bundes. Der Bund trägt insbesondere den schädlichen Wirkungen des Alkoholkonsums Rechnung.
 
-###### Art. 106 Glücksspiele[^art_106gl-1]*
+##### Art. 106 Glücksspiele[^art_106gl-1]*
 
 <sup>1</sup> Die Gesetzgebung über Glücksspiele und Lotterien ist Sache des Bundes.
 
@@ -899,7 +897,7 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 [^art_106gl-1]: * Mit Übergangsbestimmung
 
-###### Art. 107 Waffen und Kriegsmaterial
+##### Art. 107 Waffen und Kriegsmaterial
 
 <sup>1</sup> Der Bund erlässt Vorschriften gegen den Missbrauch von Waffen, Waffenzubehör und Munition.
 
@@ -948,7 +946,7 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>4</sup> Er fördert in Zusammenarbeit mit den Kantonen die Selbstvorsorge namentlich durch Massnahmen der Steuer- und Eigentumspolitik.
 
-##### Art. 112 Alters, Hinterlassenen- und Invalidenversicherung[^art_112alters-1]*
+##### Art. 112 Alters, Hinterlassenen- und Invalidenversicherung*
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die Alters, Hinterlassenen- und Invalidenversicherung.
 
@@ -969,8 +967,6 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 <sup>5</sup> Die Leistungen des Bundes werden in erster Linie aus dem Reinertrag der Tabaksteuer, der Steuer auf gebrannten Wassern und der Abgabe aus dem Betrieb von Spielbanken gedeckt.
 
 <sup>6</sup> Der Bund fördert die Eingliederung Invalider und unterstützt Bestrebungen zugunsten Betagter, Hinterlassener und Invalider. Für diesen Zweck kann er Mittel aus der Alters, Hinterlassenen- und Invalidenversicherung verwenden.
-
-[^art_112alters-1]: * Mit Übergangsbestimmung
 
 ##### Art. 113 Berufliche Vorsorge[^art_113berufliche-1]*
 
@@ -1164,17 +1160,18 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>3</sup> Der Bund kann Vorschriften gegen ungerechtfertigte steuerliche Vergünstigungen erlassen.
 
-#### Art. 130 Mehrwertsteuer*
+#### Art. 130 Mehrwertsteuer[^art_130mehrwertsteuer-1]*
 
 <sup>1</sup> Der Bund kann auf Lieferungen von Gegenständen und auf Dienstleistungen einschliesslich Eigenverbrauch sowie auf Einfuhren eine Mehrwertsteuer mit einem Höchstsatz von 6,5 Prozent erheben.
 
 2 5 Prozent des Steuerertrags werden für Massnahmen zur Entlastung unterer Einkommensschichten verwendet.
 
-<sup>3</sup> Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann der Satz der Mehrwertsteuer in der Form eines Bundesgesetzes um höchstens 1 Prozentpunkt angehoben werden[^art_130mehrwertsteuer-1].
+<sup>3</sup> Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann der Satz der Mehrwertsteuer in der Form eines Bundesgesetzes um höchstens 1 Prozentpunkt angehoben werden[^art_130mehrwertsteuer-2].
 
-[^art_130mehrwertsteuer-1]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 1–3 des BG vom 2. Sept. 1999 über die Mehrwertsteuer (SR 641.20). Danach betragen die Mehrwertsteuersätze mit Wirkung ab 1. Jan. 2001 7,6 % (Normalsatz), 2,4 % (ermässigter Satz) und 3,6 % (Sondersatz für Beherbergungsleistungen bis zum 31. Dez. 2006).
+[^art_130mehrwertsteuer-1]: * Mit Übergangsbestimmung
+[^art_130mehrwertsteuer-2]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 1–3 des BG vom 2. Sept. 1999 über die Mehrwertsteuer (SR 641.20). Danach betragen die Mehrwertsteuersätze mit Wirkung ab 1. Jan. 2001 7,6 % (Normalsatz), 2,4 % (ermässigter Satz) und 3,6 % (Sondersatz für Beherbergungsleistungen bis zum 31. Dez. 2006).
 
-#### Art. 131 Besondere Verbrauchssteuern[^art_131besondere-1]*
+#### Art. 131 Besondere Verbrauchssteuern*
 
 <sup>1</sup> Der Bund kann besondere Verbrauchssteuern erheben auf:
 
@@ -1187,8 +1184,6 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 <sup>2</sup> Er kann auf der Verbrauchssteuer auf Treibstoffen einen Zuschlag erheben.
 
 <sup>3</sup> Die Kantone erhalten 10 Prozent des Reinertrags aus der Besteuerung der gebrannten Wasser. Diese Mittel sind zur Bekämpfung der Ursachen und Wirkungen von Suchtproblemen zu verwenden.
-
-[^art_131besondere-1]: * Mit Übergangsbestimmung
 
 #### Art. 132 Stempelsteuer und Verrechnungssteuer[^art_132stempelsteuer-1]*
 
@@ -1718,7 +1713,7 @@ Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen recht
 
 <sup>3</sup> Das Gesetz kann weitere richterliche Behörden des Bundes vorsehen.
 
-[^art_191a-1]: Angenommen in der Volksabstimmung vom 12. März 2000, Abs. 1 in Kraft seit 1. April 2003 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 – AS 2002 3148 3147; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202). Die übrigen Abs. treten zu einem späteren Zeitpunkt in Kraft.
+[^art_191a-1]: Angenommen in der Volksabstimmung vom 12. März 2000, Abs. 1 in Kraft seit 1. April 2003 und die Abs. 2 und 3 am 1. Sept. 2005 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 und 2. März 2005 – AS 2002 3148 3147, 2005 1475; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2004 4787).
 
 ## 6. Titel: Revision der Bundesverfassung und Übergangsbestimmungen
 
@@ -2496,7 +2491,7 @@ Bundesversammlung
 - – Verfahren 156–162
 - – Zuständigkeiten 163–173
 
-Bundesverwaltung 178–179
+Bundesverwaltung 178–179, 191a
 
 Bürgergemeinden 37
 
@@ -3495,6 +3490,8 @@ Obwalden 1
 
 Öffentlichkeit der Gerichtsverhandlung 30
 
+Öffentlichrechtliche Streitigkeiten 191a
+
 Offiziere, Ernennung und Beförderung 60
 
 Opfer von Elementarschäden 196 Ziff. 8
@@ -3706,6 +3703,8 @@ Richter, Richterin
 - – bei Freiheitsentzug 31
 - – des Bundesgerichts, Wahl 168
 - – des Bundesgerichts, Unvereinbarkeiten 144
+
+Richterliche Behörden 191a
 
 Rohrleitungsanlagen 91
 
@@ -4454,6 +4453,8 @@ Zustimmung des Volkes 51
 Zweck 2
 
 Zweikammersystem 148
+
+Inhaltsverzeichnis
 
 [^schlussbestimmungen_des_bundesbeschlusse-1]: [BS 1 3; AS 1949 1511, 1951 606, 1957 1027, 1958 362 768 770, 1959 224 912, 1961 476, 1962 749 1637 1804, 1964 97, 1966 1672, 1969 1249, 1970 1649, 1971 325 905 907, 1972 1481 1484, 1973 429 1051 1455, 1974 721, 1975 1205, 1976 713 715 2003, 1977 807 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150, 151 658 659 1025 1026 1648, 1987 282 1125, 1988 352, 1991 246 247 1122, 1992 1578 1579, 1993 3040 3041, 1994 258 263 265 267 1096 1097 1099 1101, 1995 1455, 1996 1490 1491 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
 [^schlussbestimmungen_des_bundesbeschlusse-2]: Art. 105
