@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20040208/fr"
-version_date: "2004-02-08"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20050302/fr"
+version_date: "2005-03-02"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 11 mai 2004)
+du 18 avril 1999 (Etat le 29 mars 2005)
 
 ## Préambule
 
@@ -1715,7 +1715,7 @@ Le Tribunal fédéral et les autres autorités sont tenus d’appliquer les lois
 
 <sup>3</sup> La loi peut instituer d’autres autorités judiciaires de la Confédération.
 
-[^art_191aautres-1]: Accepté en votation populaire du 12 mars 2000, en vigueur pour l’al. 1 depuis le 1er avril 2003 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002 – RO 2002 3148 3147; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000). Les autres alinéas entrent en vigueur à une date ultérieure.
+[^art_191aautres-1]: Accepté en votation populaire du 12 mars 2000, en vigueur pour l’al. 1 depuis le 1er avril 2003 et pour les al. 2 et 3 depuis le 1er sept. 2005 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002, AF du 2 mars 2005 – RO 2002 3148 3147, 2005 1475; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000, 2004 4481).
 
 ## Titre 6: Révision de la Constitution et dispositions transitoires
 
@@ -2015,7 +2015,7 @@ IV
 
 2 L’Assemblée fédérale fixe la date de l’entrée en vigueur.
 
-Table des matières
+Index des matières
 
 Les chiffres arabes se rapportent aux articles, les chiffres romains aux dispositions finales de l’Arrêté fédéral du 18 décembre 1998. Les indications sont informelles et n’ont pas de valeur juridique.
 
@@ -4355,6 +4355,8 @@ Vulgarisation, agricole 104
 Z
 
 Zurich 1
+
+Table des matières
 
 [^dispositions_finales_de_l_arrêté_fédéral-1]: [RS 1 3; RO 1949 1614 art. 2, 1951 603 art. 2, 1957 1041 art. 2, 1958 371 art. 2 798 art. 2 800 art. 2, 1959 234 art. 2 942 art. 2, 1961 486 art. 2, 1962 783 art. 2 1695 art. 2 1858, 1964 93 art. 2, 1966 1730 art. 2, 1969 1265 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1509 art. 2 1512 art. 2, 1973 429 art. 2 ch. I à IV 1051 art. 2 1455, 1974 721 art. 2 ch. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025, 1026 1648, 1987 282 art. 2 al. 2 1125, 1988 art. 1 al. 2, 1991 246 247 art. 1 al. 2 1122 1578, 1992 1579 art. 2 al. 2, 1993 3040 3041 art. 1 al. 2, 1994 258 263 265 267 ch. II 1096 1097 1099 1101 art. 1 al. 2, 1995 1455, 1996 1490 à 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
 [^dispositions_finales_de_l_arrêté_fédéral-2]: Art. 105

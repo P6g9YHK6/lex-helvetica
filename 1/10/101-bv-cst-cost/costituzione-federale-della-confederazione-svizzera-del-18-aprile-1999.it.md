@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20040208/it"
-version_date: "2004-02-08"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20050302/it"
+version_date: "2005-03-02"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 11 maggio 2004)
+del 18 aprile 1999 (Stato 29 marzo 2005)
 
 ## Preambolo
 
@@ -1162,18 +1162,17 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 <sup>3</sup> La Confederazione può emanare prescrizioni contro il conferimento di agevolazioni fiscali ingiustificate.
 
-#### Art. 130 Imposta sul valore aggiunto[^art_130imposta-1]*
+#### Art. 130 Imposta sul valore aggiunto*
 
 <sup>1</sup> La Confederazione può riscuotere un’imposta sul valore aggiunto, con un’aliquota massima del 6,5 per cento, sulle forniture di beni e sulle prestazioni di servizi, <br>compreso il consumo proprio, nonché sulle importazioni.
 
 <sup>2</sup> Il 5 per cento del prodotto dell’imposta è destinato a provvedimenti di sgravio delle classi di reddito inferiori.
 
-<sup>3</sup> Se, a causa dell’evolversi della piramide delle età, il finanziamento dell’assicurazione vecchiaia, superstiti e invalidità non fosse più garantito, l’aliquota dell’imposta sul valore aggiunto può essere maggiorata di 1 punto percentuale al massimo mediante legge federale[^art_130imposta-2].
+<sup>3</sup> Se, a causa dell’evolversi della piramide delle età, il finanziamento dell’assicurazione vecchiaia, superstiti e invalidità non fosse più garantito, l’aliquota dell’imposta sul valore aggiunto può essere maggiorata di 1 punto percentuale al massimo mediante legge federale[^art_130imposta-1].
 
-[^art_130imposta-1]: * Con disposizione transitoria.
-[^art_130imposta-2]: Il legislatore ha fatto uso di questa competenza: si veda in merito l’art. 36 cpv. 1–3 della L del 2 set. 1999 sull’IVA (RS 641.20). A partire dal 1° gen. 2001 e fino al 31 dic. 2006, le aliquote dell’imposta sul valore aggiunto ammontano a: 7,6 % (aliquota normale), 2,4 % (aliquota ridotta) e 3,6 % (aliquota speciale per le prestazioni del settore alberghiero).
+[^art_130imposta-1]: Il legislatore ha fatto uso di questa competenza: si veda in merito l’art. 36 cpv. 1–3 della L del 2 set. 1999 sull’IVA (RS 641.20). A partire dal 1° gen. 2001 e fino al 31 dic. 2006, le aliquote dell’imposta sul valore aggiunto ammontano a: 7,6 % (aliquota normale), 2,4 % (aliquota ridotta) e 3,6 % (aliquota speciale per le prestazioni del settore alberghiero).
 
-#### Art. 131 Imposte speciali di consumo*
+#### Art. 131 Imposte speciali di consumo[^art_131imposte-1]*
 
 <sup>1</sup> La Confederazione può riscuotere imposte speciali di consumo su:
 
@@ -1186,6 +1185,8 @@ La legislazione sulla metrologia compete alla Confederazione.
 <sup>2</sup> Può riscuotere una sovrimposta sui carburanti.
 
 <sup>3</sup> Il 10 per cento del prodotto netto dell’imposizione delle bevande distillate è <br>devoluto ai Cantoni. È impiegato per combattere, nelle sue cause e nei suoi effetti, l’abuso di sostanze che generano dipendenza.
+
+[^art_131imposte-1]: * Con disposizione transitoria.
 
 #### Art. 132 Tassa di bollo e imposta preventiva*
 
@@ -1712,7 +1713,7 @@ Le leggi federali e il diritto internazionale sono determinanti per il Tribunale
 
 <sup>3</sup> La legge può prevedere altre autorità giudiziarie della Confederazione.
 
-[^art_191aaltre-1]: Accettato nella votazione popolare del 12 mar. 2000 e in vigore per il cpv. 1 dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148 3147 ; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764). L’entrata in vigore delle altre disposizioni sarà stabilita ulteriormente.
+[^art_191aaltre-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore, per il cpv. 1 dal 1° apr. 2003, per i cpv. 2 e 3 dal 1° set. 2005 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002, DF del 2 mar. 2005 – RU 2002 3148 3147, 2005 1475; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764 e 2004 4228).
 
 ## Titolo sesto: <br>Revisione della Costituzione federale e disposizioni transitorie
 
@@ -2108,7 +2109,7 @@ Ambito non umano dell’ingegneria genetica 120
 
 Amministrazione della giustizia in materia penale 123
 
-Amministrazione federale 178–179
+Amministrazione federale 178–179, 191*a*
 
 Amnistia 173
 
@@ -2238,7 +2239,7 @@ Autorità
 - – di ricorso in materia di programmi 93
 - – estere 56
 - – federali 143–191
-- – giudiziarie 29
+- – giudiziarie 29, 191*a*
 
 Aviazione 87
 
@@ -4345,6 +4346,8 @@ Z
 Zugo 1
 
 Zurigo 1
+
+Indice
 
 [^disposizioni_finali_del_decreto_federale-1]: [RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II 1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
 [^disposizioni_finali_del_decreto_federale-2]: Art. 105
