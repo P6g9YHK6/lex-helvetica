@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20050101/fr"
-version_date: "2005-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20050201/fr"
+version_date: "2005-02-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 30 novembre 2004)
+du 21 décembre 1937 (Etat le 28 décembre 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2898,6 +2898,28 @@ Le juge pourra prononcer l’emprisonnement si le dommage est de peu d’importa
 
 <sup>3</sup> Celui qui, sachant ou devant présumer qu’une personne se propose de faire un emploi délictueux d’explosifs ou de gaz toxiques, lui aura fourni des indications pour les fabriquer sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement pour un mois au moins.
 
+#### Danger imputable à l’énergie nucléaire, à la <br>radioactivité et <br>aux rayonnements ionisants
+
+##### Art. 226bis[^art_226bis-1]
+
+<sup>1</sup> Quiconque, intentionnellement, aura mis en danger la vie ou la santé de personnes ou des biens d’une valeur considérable appartenant à des tiers en se servant de l’énergie nucléaire, de matières radioactives ou de rayonnements ionisants sera puni de la réclusion ou de l’emprisonnement, ainsi que d’une amende de 500 000 francs au plus.
+
+<sup>2</sup> Si l’auteur agit par négligence, il sera puni de l’emprisonnement de cinq ans au plus et d’une amende de 100 000 francs au plus.
+
+[^art_226bis-1]: Introduit par le ch. II 2 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+
+#### Actes <br>préparatoires punissables
+
+##### Art. 226ter[^art_226ter-1]
+
+<sup>1</sup> Quiconque aura préparé systématiquement, sur le plan technique ou organisationnel, des actes mettant en danger la vie ou la santé de personnes ou des biens appartenant à des tiers d’une valeur considérable en ayant recours à l’énergie nucléaire, aux matières radioactives ou aux rayonnements ionisants sera puni de la réclusion de cinq ans au plus ou de l’emprisonnement, ainsi que d’une amende de 100 000 francs au plus.
+
+<sup>2</sup> Quiconque aura produit des substances radioactives, aura construit des installations ou fabriqué des appareils ou des objets qui en contiennent ou qui peuvent émettre des rayons ionisants, s’en sera procuré, en aura remis à un tiers, reçu d’un tiers, conservé, dissimulé ou transporté, alors qu’il savait ou devait présumer qu’ils étaient destinés à un emploi délictueux, sera puni de la réclusion de dix ans au plus ou de l’emprisonnement ainsi que d’une amende de 100 000 francs au plus.
+
+<sup>3</sup> Quiconque aura fourni à un tiers des indications pour produire de telles substances ou pour fabriquer de tels installations, appareils ou objets, alors qu’il savait ou devait présumer qu’ils étaient destinés à un emploi délictueux, sera puni de la réclusion de cinq ans au plus ou de l’emprisonnement ainsi que d’une amende de 100 000 francs au plus.
+
+[^art_226ter-1]: Introduit par le ch. II 2 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+
 #### Inondation. <br>Ecroulement
 
 ##### Art. 227
@@ -4472,26 +4494,27 @@ Les infractions prévues aux art. 137 à 141, 144, 160 et 172ter, en tant qu’e
 
 La prise d’otage selon l’art. 185 destinée à contraindre des autorités fédérales ou étrangères;
 
-Les crimes ou délits prévus aux art. 224 à 226;
+Les crimes ou délits prévus aux art. 224 à 226ter;[^art_340-4]
 
 Les crimes ou délits prévus au titre dixième et concernant les monnaies, le papier-monnaie ou les billets de banque, ainsi que les timbres officiels de valeur ou les autres marques officielles de la Confédération et les poids et mesures;
 
 Les crimes ou délits visés au titre onzième, en tant qu’il s’agit de titres fédéraux;
 
-Les infractions prévues à l’art. 260bis ainsi qu’aux titres 13 à 15 et au titre 17 en tant qu’elles ont été commises contre la Confédération, les autorités fédérales, contre la volonté populaire dans les élections, votations, demandes de référendum et initiatives fédérales, ou contre l’autorité ou la justice fédérale; les crimes ou délits prévus au titre 16 et les infractions commises par un membre d’une autorité fédérale ou un fonctionnaire fédéral ou contre la Confédération suisse prévues aux titres 18 et 19; les contraventions prévues aux art. 329 à 331;[^art_340-4]
+Les infractions prévues à l’art. 260bis ainsi qu’aux titres 13 à 15 et au titre 17 en tant qu’elles ont été commises contre la Confédération, les autorités fédérales, contre la volonté populaire dans les élections, votations, demandes de référendum et initiatives fédérales, ou contre l’autorité ou la justice fédérale; les crimes ou délits prévus au titre 16 et les infractions commises par un membre d’une autorité fédérale ou un fonctionnaire fédéral ou contre la Confédération suisse prévues aux titres 18 et 19; les contraventions prévues aux art. 329 à 331;[^art_340-5]
 
 Les crimes ou délits politiques qui sont la cause ou la suite de troubles par lesquels une intervention fédérale armée a été occasionnée.
 
-2.[^art_340-5] Sont également soumises à la juridiction fédérale les infractions prévues au titre douzebis.
+2.[^art_340-6] Sont également soumises à la juridiction fédérale les infractions prévues au titre douzebis.
 
-3.[^art_340-6] Les dispositions des lois fédérales spéciales concernant la compétence du Tribunal pénal fédéral sont réservées.
+3.[^art_340-7] Les dispositions des lois fédérales spéciales concernant la compétence du Tribunal pénal fédéral sont réservées.
 
 [^art_340-1]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530 1534; FF 1980 I 1216).
 [^art_340-2]: Nouvelle teneur selon le ch. II 5 de l’annexe à la loi du 13 déc. 2002 sur le Parlement, en vigueur depuis le 1er déc. 2003 (RS 171.10).
 [^art_340-3]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725 2729; FF 1999 4911).
-[^art_340-4]: Nouvelle teneur du par. selon le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), en vigueur depuis le 1er mai 2000 (RO 2000 1121 1125; FF 1999 5045).
-[^art_340-5]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725 2729; FF 1999 4911).
-[^art_340-6]: Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2725; FF 1999 4911). Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+[^art_340-4]: Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+[^art_340-5]: Nouvelle teneur du par. selon le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), en vigueur depuis le 1er mai 2000 (RO 2000 1121 1125; FF 1999 5045).
+[^art_340-6]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725 2729; FF 1999 4911).
+[^art_340-7]: Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2725; FF 1999 4911). Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
 
 ##### En matière de crime organisé, de financement du terrorisme et de criminalité économique
 
@@ -4658,8 +4681,8 @@ S’il y a contestation sur l’attribution de la compétence entre les autorit�
 
 [^art_351bis-1]: Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1er juillet 1993 (RO 1993 1988 1992; FF 1990 III 1161).
 [^art_351bis-2]: RS 142.20
-[^art_351bis-3]: Nouvelle teneur selon le ch. I 3 de l'O du 3 nov. 2004 relative à l'adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RO 2004 4655).
-[^art_351bis-4]: Abrogée par le ch. I 3 de l'O du 3 nov. 2004 relative à l'adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1<sup>er</sup> janv. 2005 (RO 2004 4655).
+[^art_351bis-3]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RO 2004 4655).
+[^art_351bis-4]: Abrogée par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1<sup>er</sup> janv. 2005 (RO 2004 4655).
 
 ##### b. Collaboration avec INTERPOL.
 
@@ -4727,7 +4750,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 - b. désigne les autorités compétentes pour la consultation, la rectification et la destruction des données.
 
 [^art_351septies-1]: Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1er juillet 1993 (RO 1993 1988 1992; FF 1990 III 1161).
-[^art_351septies-2]: La désignation de l'unité administrative a été adaptée selon l'art. 16 al. 3 de l'O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_351septies-2]: La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 ###### d. Système <br>informatisé de gestion et d’indexation de dossiers et de personnes de l’Office fédéral de la police
 
@@ -4861,7 +4884,7 @@ Toute contestation entre la Confédération et un canton ou entre cantons concer
 Lorsqu’une autorité d’instruction constate que des objets pornographiques (art. 197, ch. 3) ont été fabriqués sur le territoire d’un Etat étranger ou qu’ils ont été importés, elle en informera immédiatement le service central institué par l’Office fédéral de la police[^art_358-2] en vue de la répression de la pornographie.
 
 [^art_358-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1991, en vigueur depuis le 1er oct. 1992 (RO 1992 1670 1678; FF 1985 II 1021).
-[^art_358-2]: La désignation de l'unité administrative a été adaptée selon l'art. 16 al. 3 de l'O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_358-2]: La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 ### Titre quatrièmebis:[^titre_quatrièmebis_avis_concernant_des_i-1] <br>Avis concernant des infractions commises à l’encontre <br>de mineurs
 
@@ -4902,7 +4925,7 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - k. prise et levée de mesures tutélaires ou de mesures de privation de liberté à des fins d’assistance.
 
 [^art_359-1]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 3505 3508; FF 1997 IV 1149).
-[^art_359-2]: La désignation de l'unité administrative a été adaptée selon l'art. 16 al. 3 de l'O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_359-2]: La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
 [^art_359-3]: RS 142.20
 [^art_359-4]: [RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1, 1994 1634 ch. I 8.1 2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394, 1998 1582. RO 1999 2262 art. 120 let. a]. Voir actuellement la loi du 26 juin 1998 (RS 142.31).
 [^art_359-5]: RS 741.01
@@ -4943,7 +4966,7 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - b. le Ministère public de la Confédération;
 - c. l’Office fédéral de la police[^art_360bis-2], dans le cadre des enquêtes de police judiciaire;
 - d. le Groupe du personnel de l’armée;
-- e. [^art_360bis-3] l'Office fédéral des migrations:
+- e. [^art_360bis-3] l’Office fédéral des migrations:
 - f. ...[^art_360bis-4]
 - g. les autorités cantonales de la police des étrangers;
 - h. les autorités cantonales chargées de la circulation routière;
@@ -4968,9 +4991,9 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - h. la transmission électronique de données à l’Office fédéral de la statistique.
 
 [^art_360bis-1]: Introduit par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 3505 3508; FF 1997 IV 1149).
-[^art_360bis-2]: La désignation de l'unité administrative a été adaptée selon l'art. 16 al. 3 de l'O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^art_360bis-3]: Nouvelle teneur selon le ch. I 3 de l'O du 3 nov. 2004 relative à l'adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RO 2004 4655).
-[^art_360bis-4]: Abrogée par le ch. I 3 de l'O du 3 nov. 2004 relative à l'adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1<sup>er</sup> janv. 2005 (RO 2004 4655).
+[^art_360bis-2]: La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_360bis-3]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RO 2004 4655).
+[^art_360bis-4]: Abrogée par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1<sup>er</sup> janv. 2005 (RO 2004 4655).
 [^art_360bis-5]: RS 120
 [^art_360bis-6]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
 
