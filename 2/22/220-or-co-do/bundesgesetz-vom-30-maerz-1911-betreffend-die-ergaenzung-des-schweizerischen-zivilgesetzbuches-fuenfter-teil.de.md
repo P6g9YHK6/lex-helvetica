@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20010601/de"
-version_date: "2001-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20020601/de"
+version_date: "2002-06-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 24. April 2001)
+vom 30. März 1911 (Stand am 21. Mai 2002)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -5481,34 +5481,59 @@ Das zwingende Recht des Bundes und der Kantone geht den Bestimmungen des Gesamta
 
 <sup>1</sup> Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf von den folgenden Vorschriften weder zuungunsten des Arbeitgebers noch des Arbeitnehmers abgewichen werden:
 
-| Artikel 321*c*: | Absatz 1 (Überstundenarbeit) |
-|---|---|
-| Artikel 323: | Absatz 4 (Vorschuss) |
-| Artikel 323*b*: | Absatz 2 (Verrechnung mit Gegenforderungen) |
-| Artikel 325: | Absatz 2 (Abtretung und Verpfändung von Lohnforderungen) |
-| Artikel 326: | Absatz 2 (Zuweisung von Arbeit) |
-| Artikel 329*d*: | Absätze 2 und 3 (Ferienlohn) |
-| Artikel 331: | Absätze 1 und 2 (Zuwendungen für die <br>Personalfürsorge) |
-| Artikel 331*b:* | (Abtretung und Verpfändung von Forderungen auf <br>Vorsorgeleistungen)[^art_361-1] |
-| ...[^art_361-2] |  |
-| Artikel 334: | Absatz 3 (Kündigung beim langjährigen <br>Arbeitsverhältnis) |
-| Artikel 335: | (Kündigung des Arbeitsverhältnisses) |
-| Artikel 336: | Absatz 1 (Missbräuchliche Kündigung) |
-| Artikel 336*a*: | (Entschädigung bei missbräuchlicher Kündigung) |
-| Artikel 336*b*: | (Geltendmachung der Entschädigung) |
-| Artikel 336*d*: | (Kündigung zur Unzeit durch den Arbeitnehmer) |
-| Artikel 337: | Absätze 1 und 2 (Fristlose Auflösung aus wichtigen Gründen) |
-| Artikel 337*b*: | Absatz 1 (Folgen bei gerechtfertigter Auflösung) |
-| Artikel 337*d*: | (Folgen bei ungerechtfertigtem Nichtantritt oder Verlassen der Arbeitsstelle) |
-| Artikel 339: | Absatz 1 (Fälligkeit der Forderungen) |
-| Artikel 339*a*: | (Rückgabepflichten) |
-| Artikel 340*b*: | Absätze 1 und 2 (Folgen der Übertretung des Konkurrenzverbotes) |
-| Artikel 342: | Absatz 2 (Zivilrechtliche Wirkungen des öffentlichen Rechts) |
-| ...[^art_361-3] |  |
-| Artikel 346: | (Vorzeitige Auflösung des Lehrvertrages) |
-| Artikel 349*c*: | Absatz 3 (Verhinderung an der Reisetätigkeit) |
-| Artikel 350: | (Besondere Kündigung) |
-| Artikel 350*a*: | Absatz 2 (Rückgabepflichten).[^art_361-4] |
+Artikel 321*c*: Absatz 1 (Überstundenarbeit)
+
+Artikel 323: Absatz 4 (Vorschuss)
+
+Artikel 323*b*: Absatz 2 (Verrechnung mit Gegenforderungen)
+
+Artikel 325: Absatz 2 (Abtretung und Verpfändung <br> von Lohnforderungen)
+
+Artikel 326: Absatz 2 (Zuweisung von Arbeit)
+
+Artikel 329*d*: Absätze 2 und 3 (Ferienlohn)
+
+Artikel 331: Absätze 1 und 2 (Zuwendungen für die <br> Personalfürsorge)
+
+Artikel 331*b:* (Abtretung und Verpfändung von Forderungen <br> auf Vorsorgeleistungen)[^art_361-1]
+
+…[^art_361-2]
+
+Artikel 334: Absatz 3 (Kündigung beim langjährigen <br> Arbeitsverhältnis)
+
+Artikel 335: (Kündigung des Arbeitsverhältnisses)
+
+Artikel 336: Absatz 1 (Missbräuchliche Kündigung)
+
+Artikel 336*a*: (Entschädigung bei missbräuchlicher Kündigung)
+
+Artikel 336*b*: (Geltendmachung der Entschädigung)
+
+Artikel 336*d*: (Kündigung zur Unzeit durch den Arbeitnehmer)
+
+Artikel 337: Absätze 1 und 2 (Fristlose Auflösung aus <br> wichtigen Gründen)
+
+Artikel 337*b*: Absatz 1 (Folgen bei gerechtfertigter Auflösung)
+
+Artikel 337*d*: (Folgen bei ungerechtfertigtem Nichtantritt <br> oder Verlassen der Arbeitsstelle)
+
+Artikel 339: Absatz 1 (Fälligkeit der Forderungen)
+
+Artikel 339*a*: (Rückgabepflichten)
+
+Artikel 340*b*: Absätze 1 und 2 (Folgen der Übertretung <br> des Konkurrenzverbotes)
+
+Artikel 342: Absatz 2 (Zivilrechtliche Wirkungen <br> des öffentlichen Rechts)
+
+…[^art_361-3]
+
+Artikel 346: (Vorzeitige Auflösung des Lehrvertrages)
+
+Artikel 349*c*: Absatz 3 (Verhinderung an der Reisetätigkeit)
+
+Artikel 350: (Besondere Kündigung)
+
+Artikel 350*a*: Absatz 2 (Rückgabepflichten).[^art_361-4]
 
 <sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitgebers oder des Arbeitnehmers abweichen, sind nichtig.
 
@@ -5523,59 +5548,109 @@ Das zwingende Recht des Bundes und der Kantone geht den Bestimmungen des Gesamta
 
 1 Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf von den folgenden Vorschriften zuungunsten des Arbeitnehmers nicht abgewichen werden:
 
-| Artikel 321*e*: | (Haftung des Arbeitnehmers) |
-|---|---|
-| Artikel 322*a*: | Absätze 2 und 3 (Anteil am Geschäftsergebnis) |
-| Artikel 322*b*: | Absätze 1 und 2 (Entstehung des Provisionsanspruchs) |
-| Artikel 322*c*: | (Provisionsabrechnung) |
-| Artikel 323*b*: | Absatz 1 zweiter Satz (Lohnabrechnung) |
-| Artikel 324: | (Lohn bei Annahmeverzug des Arbeitgebers) |
-| Artikel 324*a*: | Absätze 1 und 3 (Lohn bei Verhinderung des <br> Arbeitnehmers) |
-| Artikel 324*b*: | (Lohn bei obligatorischer Versicherung des Arbeitnehmers) |
-| Artikel 326: | Absätze 1, 3 und 4 (Akkordlohnarbeit |
-| Artikel 326*a*: | (Akkordlohn |
-| Artikel 327*a*: | Absatz 1 (Auslagenersatz im allgemeinen) |
-| Artikel 327*b*: | Absatz 1 (Auslagenersatz bei Motorfahrzeug) |
-| Artikel 327*c*: | Absatz 2 (Vorschuss für Auslagen) |
-| Artikel 328: | (Schutz der Persönlichkeit des Arbeitnehmers im allgemeinen) |
-| Artikel 328*a*: | (Schutz der Persönlichkeit bei Hausgemeinschaft) |
-| Artikel 328*b* | (Schutz der Persönlichkeit bei der Bearbeitung von Personendaten)[^art_362-1] |
-| Artikel 329: | Absätze 1, 2 und 3 (Freizeit) |
-| Artikel 329*a*: | Absätze 1 und 3 (Dauer der Ferien) |
-| Artikel 329*b*: | Absätze 2 und 3 (Kürzung der Ferien) |
-| Artikel 329*c*: | (Zusammenhang und Zeitpunkt der Ferien) |
-| Artikel 329*d*: | Absatz 1 (Ferienlohn) |
-| Artikel 329*e*: | Absätze 1 und 3 (Jugendurlaub)[^art_362-2] |
-| Artikel 330: | Absätze 1, 3 und 4 (Kaution) |
-| Artikel 330*a*: | (Zeugnis) |
-| Artikel 331: | Absätze 3 und 4 (Beitragsleistung und Auskunftspflicht bei Personalfürsorge) |
-| Artikel 331*a*: | (Beginn und Ende des Vorsorgeschutzes)[^art_362-3] |
-| ...[^art_362-4] |  |
-| Artikel 332: | Absatz 4 (Vergütung bei Erfindungen) |
-| Artikel 333: | Absatz 3 (Haftung bei Übergang des Arbeitsverhältnisses) |
-| Artikel 336: | Absatz 2 (Missbräuchliche Kündigung durch den Arbeitgeber) |
-| Artikel 336*c*: | (Kündigung zur Unzeit durch den Arbeitgeber) |
-| Artikel 337*a*: | (Fristlose Auflösung wegen Lohngefährdung) |
-| Artikel 337*c*: | Absatz 1 (Folgen bei ungerechtfertigter Entlassung) |
-| Artikel 338: | (Tod des Arbeitnehmers) |
-| Artikel 338*a*: | (Tod des Arbeitgebers) |
-| Artikel 339*b*: | (Voraussetzungen der Abgangsentschädigung) |
-| Artikel 339*d*: | (Ersatzleistungen) |
-| Artikel 340: | Absatz 1 (Voraussetzungen des Konkurrenzverbotes) |
-| Artikel 340*a*: | Absatz 1 (Beschränkung des Konkurrenzverbotes) |
-| Artikel 340*c*: | (Wegfall des Konkurrenzverbotes) |
-| Artikel 341: | Absatz 1 (Unverzichtbarkeit) |
-| Artikel 345*a*: | (Pflichten des Lehrmeisters) |
-| Artikel 346*a*: | (Lehrzeugnis) |
-| Artikel 349*a*: | Absatz 1 (Lohn des Handelsreisenden) |
-| Artikel 349*b*: | Absatz 3 (Ausrichtung der Provision) |
-| Artikel 349*c*: | Absatz 1 (Lohn bei Verhinderung an der Reisetätigkeit) |
-| Artikel 349*e*: | Absatz 1 (Retentionsrecht des Handelsreisenden) |
-| Artikel 350*a*: | Absatz 1 (Provision bei Beendigung des Arbeitsverhältnisses) |
-| Artikel 352*a*: | Absatz 3 (Haftung des Heimarbeiters) |
-| Artikel 353: | (Abnahme des Arbeitserzeugnisses) |
-| Artikel 353*a*: | (Ausrichtung des Lohnes) |
-| Artikel 353*b*: | Absatz 1 (Lohn bei Verhinderung an der <br> Arbeitsleistung).[^art_362-5] |
+Artikel 321*e*: (Haftung des Arbeitnehmers)
+
+Artikel 322*a*: Absätze 2 und 3 (Anteil am Geschäftsergebnis)
+
+Artikel 322*b*: Absätze 1 und 2 (Entstehung des <br> Provisionsanspruchs)
+
+Artikel 322*c*: (Provisionsabrechnung)
+
+Artikel 323*b*: Absatz 1 zweiter Satz (Lohnabrechnung)
+
+Artikel 324: (Lohn bei Annahmeverzug des Arbeitgebers)
+
+Artikel 324*a*: Absätze 1 und 3 (Lohn bei Verhinderung des <br> Arbeitnehmers)
+
+Artikel 324*b*: (Lohn bei obligatorischer Versicherung <br> des Arbeitnehmers)
+
+Artikel 326: Absätze 1, 3 und 4 (Akkordlohnarbeit
+
+Artikel 326*a*: (Akkordlohn
+
+Artikel 327*a*: Absatz 1 (Auslagenersatz im allgemeinen)
+
+Artikel 327*b*: Absatz 1 (Auslagenersatz bei Motorfahrzeug)
+
+Artikel 327*c*: Absatz 2 (Vorschuss für Auslagen)
+
+Artikel 328: (Schutz der Persönlichkeit des Arbeitnehmers <br> im allgemeinen)
+
+Artikel 328*a*: (Schutz der Persönlichkeit bei Hausgemeinschaft)
+
+Artikel 328*b* (Schutz der Persönlichkeit bei der Bearbeitung <br> von Personendaten)[^art_362-1]
+
+Artikel 329: Absätze 1, 2 und 3 (Freizeit)
+
+Artikel 329*a*: Absätze 1 und 3 (Dauer der Ferien)
+
+Artikel 329*b*: Absätze 2 und 3 (Kürzung der Ferien)
+
+Artikel 329*c*: (Zusammenhang und Zeitpunkt der Ferien)
+
+Artikel 329*d*: Absatz 1 (Ferienlohn)
+
+Artikel 329*e*: Absätze 1 und 3 (Jugendurlaub)[^art_362-2]
+
+Artikel 330: Absätze 1, 3 und 4 (Kaution)
+
+Artikel 330*a*: (Zeugnis)
+
+Artikel 331: Absätze 3 und 4 (Beitragsleistung und Auskunfts- <br> pflicht bei Personalfürsorge)
+
+Artikel 331*a*: (Beginn und Ende des Vorsorgeschutzes)[^art_362-3]
+
+…[^art_362-4]
+
+Artikel 332: Absatz 4 (Vergütung bei Erfindungen)
+
+Artikel 333: Absatz 3 (Haftung bei Übergang des Arbeitsver- <br> hältnisses)
+
+Artikel 336: Absatz 2 (Missbräuchliche Kündigung durch <br> den Arbeitgeber)
+
+Artikel 336*c*: (Kündigung zur Unzeit durch den Arbeitgeber)
+
+Artikel 337*a*: (Fristlose Auflösung wegen Lohngefährdung)
+
+Artikel 337*c*: Absatz 1 (Folgen bei ungerechtfertigter Entlassung)
+
+Artikel 338: (Tod des Arbeitnehmers)
+
+Artikel 338*a*: (Tod des Arbeitgebers)
+
+Artikel 339*b*: (Voraussetzungen der Abgangsentschädigung)
+
+Artikel 339*d*: (Ersatzleistungen)
+
+Artikel 340: Absatz 1 (Voraussetzungen des Konkurrenz- <br> verbotes)
+
+Artikel 340*a*: Absatz 1 (Beschränkung des Konkurrenzverbotes)
+
+Artikel 340*c*: (Wegfall des Konkurrenzverbotes)
+
+Artikel 341: Absatz 1 (Unverzichtbarkeit)
+
+Artikel 345*a*: (Pflichten des Lehrmeisters)
+
+Artikel 346*a*: (Lehrzeugnis)
+
+Artikel 349*a*: Absatz 1 (Lohn des Handelsreisenden)
+
+Artikel 349*b*: Absatz 3 (Ausrichtung der Provision)
+
+Artikel 349*c*: Absatz 1 (Lohn bei Verhinderung an der Reise- <br> tätigkeit)
+
+Artikel 349*e*: Absatz 1 (Retentionsrecht des Handelsreisenden)
+
+Artikel 350*a*: Absatz 1 (Provision bei Beendigung des <br> Arbeitsverhältnisses)
+
+Artikel 352*a*: Absatz 3 (Haftung des Heimarbeiters)
+
+Artikel 353: (Abnahme des Arbeitserzeugnisses)
+
+Artikel 353*a*: (Ausrichtung des Lohnes)
+
+Artikel 353*b*: Absatz 1 (Lohn bei Verhinderung an <br> der Arbeitsleistung).[^art_362-5]
 
 <sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitnehmers abweichen, sind nichtig.
 
@@ -12782,11 +12857,21 @@ Der Registerführer ist von Amtes wegen verpflichtet, die Beteiligten zur Beobac
 
 ### Zweiunddreissigster Titel: <br>Die kaufmännische Buchführung
 
-#### A. Pflicht zur Buchführung
+#### A. Pflicht zur <br>Führung und <br>Aufbewahrung <br>der Geschäftsbücher
 
-##### Art. 957
+##### Art. 957[^art_957-1]
 
-Wer verpflichtet ist, seine Firma in das Handelsregister eintragen zu lassen, ist gehalten, diejenigen Bücher ordnungsmässig zu führen, die nach Art und Umfang seines Geschäftes nötig sind, um die Vermögenslage des Geschäftes und die mit dem Geschäftsbetriebe zusammenhängenden Schuld- und Forderungsverhältnisse sowie die Betriebsergebnisse der einzelnen Geschäftsjahre festzustellen.
+<sup>1</sup> Wer verpflichtet ist, seine Firma in das Handelsregister eintragen zu lassen, ist gehalten, diejenigen Bücher ordnungsgemäss zu führen und aufzubewahren, die nach Art und Umfang seines Geschäftes nötig sind, um die Vermögenslage des Geschäftes und die mit dem Geschäftsbetriebe zusammenhängenden Schuld- und Forderungsverhältnisse sowie die Ergebnisse der einzelnen Geschäftsjahre festzustellen.
+
+<sup>2</sup> Die Bücher, die Buchungsbelege und die Geschäftskorrespondenz können schriftlich, elektronisch oder in vergleichbarer Weise geführt und aufbewahrt werden, soweit dadurch die Übereinstimmung mit den zu Grunde liegenden Geschäftsvorfällen gewährleistet ist.
+
+<sup>3</sup> Betriebsrechnung und Bilanz sind schriftlich und unterzeichnet aufzubewahren. Die übrigen Geschäftsbücher, die Buchungsbelege und die Geschäftskorrespondenz können auch elektronisch oder in vergleichbarer Weise aufbewahrt werden, wenn sie jederzeit lesbar gemacht werden können.
+
+<sup>4</sup> Elektronisch oder in vergleichbarer Weise aufbewahrte Geschäftsbücher, Buchungsbelege und Geschäftskorrespondenz haben die gleiche Beweiskraft wie solche, die ohne Hilfsmittel lesbar sind.
+
+<sup>5</sup> Der Bundesrat kann die Voraussetzungen näher umschreiben.
+
+[^art_957-1]: Fassung gemäss Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Juni 2002 (AS 2002 949 952; BBl 1999 5149).
 
 #### B. Bilanzvorschriften
 
@@ -12818,39 +12903,34 @@ Betriebsrechnung und Jahresbilanz sind nach allgemein anerkannten kaufmännische
 
 ##### III. Unterzeichnung
 
-###### Art. 961
+###### Art. 961[^art_961-1]
 
-Inventar, Betriebsrechnung und Bilanz sind von dem Firmainhaber, gegebenenfalls von sämtlichen persönlich haftenden Gesellschaftern und, wenn es sich um eine Aktiengesellschaft, Kommanditaktiengesellschaft, Gesellschaft mit beschränkter Haftung oder Genossenschaft handelt, von den mit der Geschäftsführung betrauten Personen zu unterzeichnen.
+Betriebsrechnung und Bilanz sind vom Firmeninhaber, gegebenenfalls von sämtlichen persönlich haftenden Gesellschaftern und, wenn es sich um eine Aktiengesellschaft, Kommanditaktiengesellschaft, Gesellschaft mit beschränkter Haftung oder Genossenschaft handelt, von den mit der Geschäftsführung betrauten Personen zu unterzeichnen.
 
-#### C. Pflicht zur Aufbewahrung der Geschäftsbücher
+[^art_961-1]: Fassung gemäss Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Juni 2002 (AS 2002 949 952; BBl 1999 5149).
+
+#### C. Dauer der <br>Aufbewahrungs- <br>pflicht
 
 ##### Art. 962[^art_962-1]
 
-<sup>1</sup> Wer zur Führung von Geschäftsbüchern verpflichtet ist, hat diese, die Geschäftskorrespondenz und die Buchungsbelege während zehn Jahren aufzubewahren.
+<sup>1</sup> Die Geschäftsbücher, die Buchungsbelege und die Geschäftskorrespondenz sind während zehn Jahren aufzubewahren.
 
-<sup>2</sup> Betriebsrechnung und Bilanz sind im Original aufzubewahren; die übrigen Geschäftsbücher können als Aufzeichnungen auf Bildträgern, Geschäftskorrespondenz und Buchungsbelege als Aufzeichnungen auf Bild- oder Datenträgern aufbewahrt werden, wenn die Aufzeichnungen mit den Unterlagen übereinstimmen und jederzeit lesbar gemacht werden können. Der Bundesrat kann die Voraussetzungen naher umschreiben.
+<sup>2</sup> Die Aufbewahrungsfrist beginnt mit dem Ablauf des Geschäftsjahres, in dem die letzten Eintragungen vorgenommen wurden, die Buchungsbelege entstanden sind und die Geschäftskorrespondenz ein- oder ausgegangen ist.
 
-<sup>3</sup> Die Aufbewahrungsfrist beginnt mit dem Ablauf des Kalenderjahres, in dem die letzten Eintragungen vorgenommen wurden, die Geschäftskorrespondenz ein- oder ausgegangen ist und die Buchungsbelege entstanden sind.
-
-<sup>4</sup> Aufzeichnungen auf Bild- oder Datenträgern haben die gleiche Beweiskraft wie die Unterlagen selbst.
-
-[^art_962-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1975, in Kraft seit 1. Juli 1976 (AS 1976 1331 1333; BBl 1975 I 1777).
+[^art_962-1]: Fassung gemäss Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Juni 2002 (AS 2002 949 952; BBl 1999 5149).
 
 #### D. Editionspflicht
 
 ##### Art. 963[^art_963-1]
 
-<sup>1</sup> Wer zur Führung von Geschäftsbüchern verpflichtet ist, kann bei Streitigkeiten, die das Geschäft betreffen, angehalten werden, Geschäftsbücher, Geschäftskorrespondenz und Buchungsbelege vorzulegen, wenn ein schutzwürdiges Interesse nachgewiesen wird und der Richter diese Unterlagen für den Beweis als notwendig erachtet.
+<sup>1</sup> Wer zur Führung von Geschäftsbüchern verpflichtet ist, kann bei Streitigkeiten, die das Geschäft betreffen, angehalten werden, Geschäftsbücher, Buchungsbelege und Geschäftskorrespondenz vorzulegen, wenn ein schutzwürdiges Interesse nachgewiesen wird und das Gericht dies für den Beweis als notwendig erachtet.
 
-<sup>2</sup> Aufzeichnungen auf Bild- oder Datenträgern sind so vorzulegen, dass sie ohne Hilfsmittel lesbar sind.
+<sup>2</sup> Werden die Geschäftsbücher, die Buchungsbelege oder die Geschäftskorrespondenz elektronisch oder in vergleichbarer Weise aufbewahrt, so kann das Gericht oder die Behörde, die kraft öffentlichen Rechts ihre Edition verlangen kann, anordnen, dass:
 
-[^art_963-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1975, in Kraft seit 1. Juli 1976 (AS 1976 1331 1333; BBl 1975 I 1777).
+- 1. sie so vorgelegt werden, dass sie ohne Hilfsmittel gelesen werden können; oder
+- 2. die Mittel zur Verfügung gestellt werden, mit denen sie lesbar gemacht werden können.
 
-#### E. Strafbestimmungen
-
-##### Art. 964
-
-Vorbehalten bleiben Strafbestimmungen über die Verletzung der Pflicht zur Buchführung sowie zur Aufbewahrung von Geschäftsbüchern und Geschäftskorrespondenzen.
+[^art_963-1]: Fassung gemäss Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Juni 2002 (AS 2002 949 952; BBl 1999 5149).
 
 ## Fünfte Abteilung:[^fünfte_abteilung_die_wertpapiere-1] Die Wertpapiere
 
@@ -12859,6 +12939,10 @@ Vorbehalten bleiben Strafbestimmungen über die Verletzung der Pflicht zur Buchf
 ### Dreiunddreissigster Titel: <br>Die Namen-, Inhaber- und Ordrepapiere
 
 #### Erster Abschnitt: Allgemeine Bestimmungen
+
+##### Art. 964[^art_964-1]
+
+[^art_964-1]: Aufgehoben durch Ziff. I des BG vom 22. Dez. 1999 (AS 2002 949; BBl 1999 5149).
 
 ##### A. Begriff <br>des Wertpapiers
 
@@ -13086,7 +13170,7 @@ Wer sich durch Verträge verpflichten kann, ist wechselfähig.
 
 ##### B. Gezogener Wechsel
 
-I. Ausstellung und Form des gezogenen Wechsels
+##### *I. Ausstellung und Form des gezogenen Wechsels*
 
 ###### 1. Erfordernisse
 
@@ -13175,7 +13259,7 @@ Wer auf einem Wechsel seine Unterschrift als Vertreter eines anderen setzt, ohne
 
 Wenn ein Wechsel, der bei der Begebung unvollständig war, den getroffenen Vereinbarungen zuwider ausgefüllt worden ist, so kann die Nichteinhaltung dieser Vereinbarungen dem Inhaber nicht entgegengesetzt werden, es sei denn, dass er den Wechsel in bösem Glauben erworben hat oder ihm beim Erwerb eine grobe Fahrlässigkeit zur Last fällt.
 
-II. Indossament
+##### *II. Indossament*
 
 ###### 1. Übertragbarkeit
 
@@ -13267,7 +13351,7 @@ Wer aus dem Wechsel in Anspruch genommen wird, kann dem Inhaber keine Einwendung
 
 <sup>2</sup> Bis zum Beweis des Gegenteils wird vermutet, dass ein nicht datiertes Indossament vor Ablauf der für die Erhebung des Protestes bestimmten Frist auf den Wechsel gesetzt worden ist.
 
-III. Annahme
+##### *III. Annahme*
 
 ###### 1. Recht zur Vorlegung
 
@@ -13347,7 +13431,7 @@ Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Hä
 
 <sup>2</sup> Hat der Bezogene jedoch dem Inhaber oder einer Person, deren Unterschrift sich auf dem Wechsel befindet, die Annahme schriftlich mitgeteilt, so haftet er diesen nach dem Inhalt seiner Annahmeerklärung.
 
-IV. Wechselbürgschaft
+##### *IV. Wechselbürgschaft*
 
 ###### 1. Wechselbürgen
 
@@ -13379,7 +13463,7 @@ IV. Wechselbürgschaft
 
 <sup>3</sup> Der Wechselbürge, der den Wechsel bezahlt, erwirbt die Rechte aus dem Wechsel gegen denjenigen, für den er sich verbürgt hat, und gegen alle, die diesem wechselmässig haften.
 
-V. Verfall
+##### *V. Verfall*
 
 ###### 1. Im allgemeinen
 
@@ -13431,7 +13515,7 @@ V. Verfall
 
 <sup>4</sup> Die Vorschriften dieses Artikels finden keine Anwendung wenn sich aus einem Vermerk im Wechsel oder sonst aus dessen Inhalt ergibt, dass etwas anderes beabsichtigt war.
 
-VI. Zahlung
+##### *VI. Zahlung*
 
 ###### 1. Vorlegung <br>zur Zahlung
 
@@ -13479,7 +13563,7 @@ VI. Zahlung
 
 Wird der Wechsel nicht innerhalb der im Artikel 1028 bestimmten Frist zur Zahlung vorgelegt, so kann der Schuldner die Wechselsumme bei der zuständigen Behörde auf Gefahr und Kosten des Inhabers hinterlegen.
 
-VII. Rückgriff mangels Annahme und mangels Zahlung
+##### *VII. Rückgriff mangels Annahme und mangels Zahlung*
 
 ###### 1. Rückgriff <br>des Inhabers
 
@@ -13713,7 +13797,7 @@ verliert der Inhaber seine Rechte gegen die Indossanten, den Aussteller und alle
 
 <sup>3</sup> Ein solcher Anspruch besteht dagegen nicht gegen die Indossanten, deren wechselmässige Verbindlichkeit erloschen ist.
 
-VIII. Übergang der Deckung
+##### *VIII. Übergang der Deckung*
 
 ###### Art. 1053
 
@@ -13723,7 +13807,7 @@ VIII. Übergang der Deckung
 
 <sup>3</sup> Der Bezogene darf, sobald der Konkurs veröffentlicht oder ihm die Abtretung angezeigt ist, nur an den gehörig ausgewiesenen Inhaber gegen Rückgabe des Wechsels Zahlung leisten.
 
-IX. Ehreneintritt
+##### *IX. Ehreneintritt*
 
 ###### 1. Allgemeine Vorschriften
 
@@ -13807,7 +13891,7 @@ Weist der Inhaber die Ehrenzahlung zurück, so verliert er den Rückgriff gegen 
 
 <sup>3</sup> Sind mehrere Ehrenzahlungen angeboten, so gebührt derjenigen der Vorzug, durch welche die meisten Wechselverpflichteten frei werden. Wer entgegen dieser Vorschrift in Kenntnis der Sachlage zu Ehren zahlt, verliert den Rückgriff gegen diejenigen, die sonst frei geworden wären.
 
-X. Ausfertigung mehrerer Stücke eines Wechsels (Duplikate), <br>Wechselabschriften (Wechselkopien)
+##### *X. Ausfertigung mehrerer Stücke eines Wechsels (Duplikate),* <br>*Wechselabschriften (Wechselkopien)*
 
 ###### 1. Ausfertigungen
 
@@ -13862,13 +13946,13 @@ X. Ausfertigung mehrerer Stücke eines Wechsels (Duplikate), <br>Wechselabschrif
 
 <sup>3</sup> Enthält die Urschrift nach dem letzten, vor Anfertigung der Abschrift daraufgesetzten Indossament den Vermerk «von hier ab gelten Indossamente nur noch auf der Abschrift» oder einen gleichbedeutenden Vermerk, so ist ein später auf die Urschrift gesetztes Indossament nichtig.
 
-XI. Änderungen des Wechsels
+##### *XI. Änderungen des Wechsels*
 
 ###### Art. 1068
 
 Wird der Text eines Wechsels geändert, so haften diejenigen, die nach der Änderung ihre Unterschrift auf den Wechsel gesetzt haben, entsprechend dem geänderten Text. Wer früher unterschrieben hat, haftet nach dem ursprünglichen Text.
 
-XII. Verjährung
+##### *XII. Verjährung*
 
 ###### 1. Fristen
 
@@ -13896,7 +13980,7 @@ Die Verjährung wird durch Anhebung der Klage, durch Einreichung des Betreibungs
 
 <sup>2</sup> Mit der Unterbrechung der Verjährung beginnt eine neue Verjährungsfrist von gleicher Dauer zu laufen.
 
-XIII. Kraftloserklärung
+##### *XIII. Kraftloserklärung*
 
 ###### 1. Vorsorgliche Massnahmen
 
@@ -13976,7 +14060,7 @@ Erachtet der Richter die Darstellung des Gesuchstellers über den frühern Besit
 
 <sup>2</sup> Die Sicherheit haftet dem gutgläubigen Erwerber des Wechsels. Sie wird frei, wenn der Wechsel kraftlos erklärt wird oder die Ansprüche aus ihm sonst erlöschen.
 
-XIV. Allgemeine Vorschriften
+##### *XIV. Allgemeine Vorschriften*
 
 ###### 1. Fristbestimmungen
 
@@ -14022,7 +14106,7 @@ Weder gesetzliche noch richterliche Respekttage werden anerkannt.
 
 <sup>3</sup> Die Unterschrift des Blinden muss beglaubigt sein.
 
-XV. Geltungsbereich der Gesetze
+##### *XV. Geltungsbereich der Gesetze*
 
 ###### 1. Wechselfähigkeit
 
@@ -15513,7 +15597,7 @@ Vor dem Inkrafttreten dieses Gesetzes ausgestellte Wechsel und Checks unterstehe
 
 Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar 1918[^art_13-1] betreffend die Gläubigergemeinschaft bei Anleihensobligationen und der ergänzenden Bundesratsbeschlüsse[^art_13-2] angewendet worden sind, gelten diese Vorschriften auch fernerhin.
 
-[^art_13-1]: [AS 34 231, 35 297, 36 623 893. SR 220 am Schluss, SchlB zum zweiten Abschn. des XXXIV. Tit. Ziff. 4]
+[^art_13-1]: [AS 34 231, 35 297, 36 623 893]
 [^art_13-2]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
 
 ### H. ...
@@ -15560,7 +15644,7 @@ Das Bankengesetz[^art_17-1] wird abgeändert wie folgt:
 
 Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zivilrechtlichen Bestimmungen des Bundes, insbesondere die dritte Abteilung des Obligationenrechts, betitelt: «Die Handelsgesellschaften, Wertpapiere und Geschäftsfirmen» (BG vom 14. Juni 1881[^art_18-1] über das Obligationenrecht, Art. 552–715 und 720–880), aufgehoben.
 
-[^art_18-1]: [AS 5 635, 11 490: SR 221.229.1 Art. 103 Abs. 1. SR 210 SchlT Art. 60 Abs. 2]
+[^art_18-1]: [AS 5 635, 11 490; BS 2 784 Art. 103 Abs. 1. BS 2 3 SchlT Art. 60 Abs. 2]
 
 ### M. Inkrafttreten dieses Gesetzes
 
@@ -15724,7 +15808,39 @@ Der Bundesrat bestimmt das Inkrafttreten.
 - 4. Mit dem Inkrafttreten dieses Gesetzes werden die widersprechenden Bestimmungen, insbesondere die Verordnung des Bundesrates vom 20. Februar 1918[^schlussbestimmungen_zum_zweiten_abschnit-5] betreffend die Gläubigergemeinschaft bei Anleihensobligationen, aufgehoben.
 - 5. Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
+Inhaltsverzeichnis
+
 [^schlussbestimmungen_zum_zweiten_abschnit-2]: Dieser Art. hat heute eine neue Fassung.
 [^schlussbestimmungen_zum_zweiten_abschnit-3]: [BS 10 454; AS 1949 I 791 Ziff. II 2, II 1665, 1950 II 963, 1953 509. AS 1955 1107 Art. 80 Bst. *c*]
 [^schlussbestimmungen_zum_zweiten_abschnit-4]: Für den Text dieser Bestimmungen siehe AS 1949 I 791.
 [^schlussbestimmungen_zum_zweiten_abschnit-5]: [AS 34 231, 35 297, 36 623 893]
+
+### *I. Ausstellung und Form des gezogenen Wechsels*
+
+### *II. Indossament*
+
+### *III. Annahme*
+
+### *IV. Wechselbürgschaft*
+
+### *V. Verfall*
+
+### *VI. Zahlung*
+
+### *VII. Rückgriff mangels Annahme und mangels Zahlung*
+
+### *VIII. Übergang der Deckung*
+
+IX. Ehreneintritt
+
+### *X. Ausfertigung mehrerer Stücke eines Wechsels (Duplikate),* <br>*Wechselabschriften (Wechselkopien)*
+
+### *XI. Änderungen des Wechsels*
+
+### *XII. Verjährung*
+
+### *XIII. Kraftloserklärung*
+
+### *XIV. Allgemeine Vorschriften*
+
+### *XV. Geltungsbereich der Gesetze*

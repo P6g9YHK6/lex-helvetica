@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20010601/fr"
-version_date: "2001-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20020601/fr"
+version_date: "2002-06-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ R[^preface-1]O
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 24 avril 2001)
+du 30 mars 1911 (Etat le 21 mai 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -417,7 +417,7 @@ Sont réservées les dispositions spéciales sur les pouvoirs des représentants
 
 ##### H. Droit de révocation en matière de démarchage à domicile ou de contrats semblables
 
-###### I. Champ d’application
+###### I. Champ <br>d’application
 
 ###### Art. 40*a*[^art_40a-1]
 
@@ -573,7 +573,7 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 ###### 3. Atteinte à la personnalité
 
-###### Art 49[^art_49-1]
+###### Art. 49[^art_49-1]
 
 <sup>1</sup> Celui qui subit une atteinte illicite à sa personnalité a droit à une somme d’argent à titre de réparation morale, pour autant que la gravité de l’atteinte le justifie et que l’auteur ne lui ait pas donné satisfaction autrement[^art_49-2].
 
@@ -1685,7 +1685,7 @@ Lorsque la condition stipulée a pour objet de provoquer soit un acte, soit une 
 
 Lorsque la cession s’opère en vertu de la loi ou d’un jugement, elle est opposable aux tiers sans aucune formalité et même indépendamment de toute manifestation de volonté de la part du précédent créancier.
 
-##### II. Effets de la session
+##### II. Effets de la cession
 
 ###### 1. Situation du débiteur cédé
 
@@ -2422,7 +2422,7 @@ Sauf s’il a remis des effets de change en vue du paiement, l’acheteur peut e
 
 ###### c. Octroi de facilités de paiement par le juge
 
-###### Art 226*k*[^art_226k-1]
+###### Art.226*k*[^art_226k-1]
 
 Le juge peut accorder des facilités de paiement à l’acheteur en demeure et interdire au vendeur de reprendre la chose si l’acheteur offre la garantie de remplir ses obligations et s’il n’en résulte aucun préjudice pour le vendeur.
 
@@ -6349,7 +6349,7 @@ Celui qui, sans mandat, gère l’affaire d’autrui, est tenu de la gérer conf
 
 <sup>1</sup> Lorsque son intérêt commandait que la gestion fût entreprise, le maître doit rembourser au gérant, en principal et intérêts, toutes ses dépenses nécessaires ainsi que ses dépenses utiles justifiées par les circonstances, le décharger dans la même mesure de tous les engagements qu’il a pris et l’indemniser de tout autre dommage que le juge fixera librement.
 
-<sup>2</sup> Cette disposition peut être invoquée par celui qui a donné à sa <br>gestion les soins nécessaires, même si le résultat espéré n’a pas été obtenu.
+<sup>2</sup> Cette disposition peut être invoquée par celui qui a donné à sa gestion les soins nécessaires, même si le résultat espéré n’a pas été obtenu.
 
 <sup>3</sup> A l’égard des dépenses que le gérant n’est pas admis à répéter, il a le droit d’enlèvement comme en matière d’enrichissement illégitime.
 
@@ -7901,7 +7901,7 @@ La sortie d’un associé, ainsi que la continuation des affaires par l’un des
 
 ##### A. Règle
 
-###### Art 582
+###### Art. 582
 
 La liquidation de la société dissoute s’opère conformément aux dispositions qui suivent, à moins que les associés ne soient convenus d’un autre règlement ou que la société ne soit en faillite.
 
@@ -11735,7 +11735,7 @@ Lorsque la qualité d’associé est transférée ou acquise par voie de success
 
 ##### A. Constatation de la qualité d’associé
 
-###### Art 852
+###### Art. 852
 
 <sup>1</sup> Les statuts peuvent prescrire l’établissement d’une pièce constatant la qualité d’associé.
 
@@ -11831,7 +11831,7 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 ###### 5. Fonds de prévoyance
 
-###### Art 862
+###### Art. 862
 
 <sup>1</sup> Les statuts peuvent notamment prévoir la constitution de fonds destinés soit à créer et à soutenir des institutions[^art_862-1] de prévoyance[^art_862-2] au profit d’employés et d’ouvriers de l’entreprise, soit à favoriser des associés.
 
@@ -12737,11 +12737,21 @@ Le préposé au registre du commerce doit inviter d’office les intéressés à
 
 ### Titre trente-deuxième: De la comptabilité commerciale
 
-#### A. Obligation <br>de tenir une comptabilité
+#### A. Obligation <br>de tenir et de conserver les livres
 
-##### Art. 957
+##### Art. 957[^art_957-1]
 
-Quiconque a l’obligation de faire inscrire sa raison de commerce sur le registre du commerce doit posséder les livres exigés par la nature et l’étendue de ses affaires; il les tiendra exactement et de manière qu’ils révèlent à la fois la situation financière de l’entreprise, l’état des dettes et créances se rattachant à l’exploitation, de même que le résultat des exercices annuels.
+<sup>1</sup> Quiconque a l’obligation de faire inscrire sa raison de commerce au registre du commerce doit tenir et conserver, conformément aux principes de régularité, les livres exigés par la nature et l’étendue de ses affaires; ceux-ci refléteront à la fois la situation financière de l’entreprise, l’état des dettes et des créances se rattachant à l’exploitation, de même que le résultat des exercices annuels.
+
+<sup>2</sup> Les livres, les pièces comptables et la correspondance peuvent être tenus et conservés par écrit, par un moyen électronique ou par un moyen comparable, pour autant que la conformité avec la transaction de base soit garantie.
+
+<sup>3</sup> Le compte d’exploitation et le bilan doivent être conservés par écrit et signés. Les autres livres, les pièces comptables et la correspondance peuvent être conservés également par un moyen électronique ou par un moyen comparable, pour autant qu’ils puissent être rendus lisibles en tout temps.
+
+<sup>4</sup> Les livres, les pièces comptables et la correspondance conservés par un moyen électronique ou par un moyen comparable ont la même force probante que ceux qui sont lisibles sans l’aide d’instruments.
+
+<sup>5</sup> Le Conseil fédéral peut préciser les modalités.
+
+[^art_957-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er juin 2002 (RO 2002 949 952; FF 1999 4753).
 
 #### B. Règles concernant le bilan
 
@@ -12773,39 +12783,34 @@ Le compte d’exploitation et le bilan annuel sont dressés conformément aux pr
 
 ##### III. Signature
 
-###### Art. 961
+###### Art. 961[^art_961-1]
 
-L’inventaire, le compte d’exploitation et le bilan sont signés par le chef de la maison ou, le cas échéant, par tous les associés personnellement responsables; s’il s’agit de sociétés anonymes, de sociétés en commandite par actions, de sociétés à responsabilité limitée ou de sociétés coopératives, ils sont signés par les personnes chargées de la gestion.
+Le compte d’exploitation et le bilan sont signés par le chef d’entreprise ou, le cas échéant, par tous les associés personnellement responsables; s’il s’agit de sociétés anonymes, de sociétés en commandite par actions, de sociétés à responsabilité limitée ou de sociétés coopératives, ils sont signés par les personnes chargées de la gestion.
 
-#### C. Obligation <br>de conserver <br>les livres
+[^art_961-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er juin 2002 (RO 2002 949 952; FF 1999 4753).
+
+#### C. Durée de conservation
 
 ##### Art. 962[^art_962-1]
 
-<sup>1</sup> Toute personne astreinte à tenir des livres doit les conserver pendant dix ans, de même que la correspondance et les pièces comptables.
+<sup>1</sup> Les livres, les pièces comptables et la correspondance doivent être conservés pendant dix ans.
 
-<sup>2</sup> Le compte d’exploitation et le bilan doivent être conservés en original; les autres livres peuvent être conservés sous forme d’enregistrements sur des supports d’images, la correspondance et les pièces comptables sous forme d’enregistrements sur des supports de données ou d’images, pourvu que les enregistrements correspondent aux documents et puissent être rendus lisibles en tout temps. Le Conseil fédéral peut préciser les conditions.
+<sup>2</sup> Le délai commence à courir à partir de la fin de l’exercice annuel au cours duquel les dernières inscriptions ont été faites, les pièces comptables établies et la correspondance reçue ou expédiée.
 
-<sup>3</sup> Le délai commence à courir à partir de la fin de l’année civile au cours de laquelle les dernières inscriptions ont été faites, la correspondance reçue ou expédiée et les pièces comptables établies.
+[^art_962-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er juin 2002 (RO 2002 949 952; FF 1999 4753).
 
-<sup>4</sup> Les enregistrements sur des supports de données ou d’images ont la même valeur probante que les documents.
-
-[^art_962-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1975, en vigueur depuis le 1er juillet 1976 (RO 1976 1331 1333; FF 1975 I 1809).
-
-#### D. Obligation de produire livres et correspondance
+#### D. Obligation de produire les livres
 
 ##### Art. 963[^art_963-1]
 
-<sup>1</sup> Toute personne astreinte à tenir des livres peut être obligée, dans les contestations qui concernent l’entreprise, de produire ses livres, sa correspondance et les pièces comptables, si un intérêt digne de protection est démontré et si le juge estime cette production nécessaire à l’administration de la preuve.
+<sup>1</sup> Toute personne astreinte à tenir des livres peut être obligée, dans les contestations qui concernent l’entreprise, de produire ses livres, ses pièces comptables et sa correspondance, si un intérêt digne de protection est démontré et si le juge estime cette production nécessaire à l’administration de la preuve.
 
-<sup>2</sup> Les enregistrements sur des supports de données ou d’images doivent être produits de manière à être lisibles sans l’aide d’instruments.
+<sup>2</sup> Lorsque les livres, les pièces comptables ou la correspondance sont conservés par un moyen électronique ou par un moyen comparable, le juge ou l’autorité qui peut en exiger la production en vertu du droit public peut ordonner:
 
-[^art_963-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1975, en vigueur depuis le 1er juillet 1976 (RO 1976 1331 1333; FF 1975 I 1809).
+- 1. qu’ils soient produits de manière à être lisibles sans l’aide d’instruments ou
+- 2. que soient mis à sa disposition les moyens nécessaires pour les rendre lisibles.
 
-#### E. Dispositions pénales
-
-##### Art. 964
-
-Demeurent réservées les dispositions pénales réprimant la violation du devoir de tenir des livres, ainsi que de conserver les livres et la correspondance.
+[^art_963-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er juin 2002 (RO 2002 949 952; FF 1999 4753).
 
 ## Cinquième partie: Des papiers-valeurs[^cinquième_partie_des_papiers_valeurs-1]
 
@@ -12814,6 +12819,10 @@ Demeurent réservées les dispositions pénales réprimant la violation du devoi
 ### Titre trente-troisième: <br>Des titres nominatifs, au porteur ou à ordre
 
 #### Chapitre premier: Dispositions générales
+
+##### Art. 964[^art_964-1]
+
+[^art_964-1]: Abrogé par le ch. I de la LF du 22 déc. 1999 (RO 2002 949; FF 1999 4753).
 
 ##### A. Définition <br>du papier-valeur
 
@@ -13043,7 +13052,7 @@ Quiconque est capable de s’obliger par contrat peut s’obliger par lettre de 
 
 ##### B. De la lettre de change
 
-I. De la création et de la forme de la lettre de change
+##### I. De la création et de la forme de la lettre de change
 
 ###### 1. Enonciations
 
@@ -13132,7 +13141,7 @@ Quiconque appose sa signature sur une lettre de change, comme représentant d’
 
 Si une lettre de change, incomplète à l’émission, a été complétée contrairement aux accords intervenus, l’inobservation de ces accords ne peut pas être opposée au porteur, à moins qu’il n’ait acquis la lettre de change de mauvaise foi ou que, en l’acquérant, il n’ait commis une faute lourde.
 
-II. De l’endossement
+##### II. De l’endossement
 
 ###### 1. Transmissibilité
 
@@ -13224,7 +13233,7 @@ Les personnes actionnées en vertu de la lettre de change ne peuvent pas opposer
 
 <sup>2</sup> Sauf preuve contraire, l’endossement sans date est censé avoir été fait avant l’expiration du délai fixé pour dresser le protêt.
 
-III. De l’acceptation
+##### III. De l’acceptation
 
 ###### 1. Droit <br>de présentation
 
@@ -13304,7 +13313,7 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 <sup>2</sup> Toutefois, si le tiré a fait connaître son acceptation par écrit au porteur ou à un signataire quelconque, il est tenu envers ceux-ci dans les termes de son acceptation.
 
-IV. De l’aval
+##### IV. De l’aval
 
 ###### 1. Donneurs d’aval
 
@@ -13336,7 +13345,7 @@ IV. De l’aval
 
 <sup>3</sup> Quand il paie la lettre de change, le donneur d’aval acquiert les droits résultant de la lettre de change contre le garanti et contre ceux qui sont tenus envers ce dernier en vertu de la lettre de change.
 
-V. De l’échéance
+##### V. De l’échéance
 
 ###### 1. En général
 
@@ -13388,7 +13397,7 @@ V. De l’échéance
 
 <sup>4</sup> Ces règles ne sont pas applicables si une clause de la lettre de change, ou même les simples énonciations du titre, indiquent que l’intention a été d’adopter des règles différentes.
 
-VI. Du paiement
+##### VI. Du paiement
 
 ###### 1. Présentation au paiement
 
@@ -13436,7 +13445,7 @@ VI. Du paiement
 
 A défaut de présentation de la lettre de change au paiement dans le délai fixé par l’article 1028, tout débiteur a la faculté d’en remettre le montant en dépôt à l’autorité compétente, aux frais, risques et périls du porteur.
 
-VII. Des recours faute d’acceptation et faute de paiement
+##### VII. Des recours faute d’acceptation et faute de paiement
 
 ###### 1. Recours <br>du porteur
 
@@ -13666,7 +13675,7 @@ pour la présentation au paiement en cas de clause de retour sans frais, le port
 
 <sup>3</sup> Les endosseurs dont l’obligation est éteinte ne peuvent être l’objet de cette action.
 
-VIII. Du transfert de la provision
+##### VIII. Du transfert de la provision
 
 ###### Art. 1053
 
@@ -13676,7 +13685,7 @@ VIII. Du transfert de la provision
 
 <sup>3</sup> Après publication de la faillite ou notification de la cession, le tiré ne peut payer qu’au porteur dûment légitimé, contre remise de la lettre de change.
 
-IX. De l’intervention
+##### IX. De l’intervention
 
 ###### 1. Dispositions générales
 
@@ -13760,7 +13769,7 @@ Le porteur qui refuse le paiement par intervention perd ses recours contre ceux 
 
 <sup>3</sup> En cas de concurrence pour le paiement par intervention, celui qui opère le plus de libération est préféré. Celui qui intervient, en connaissance de cause, contrairement à cette règle, perd ses recours contre ceux qui auraient été libérés.
 
-X. De la pluralité d’exemplaires (duplicata) et des copies
+##### X. De la pluralité d’exemplaires (duplicata) et des copies
 
 ###### 1. Pluralité d’exemplaires
 
@@ -13815,13 +13824,13 @@ X. De la pluralité d’exemplaires (duplicata) et des copies
 
 <sup>3</sup> Si le titre original, après le dernier endossement survenu avant que la copie ne soit faite, porte la clause: «à partir d’ici l’endossement ne vaut que sur la copie» ou toute autre formule équivalente, un endossement signé ultérieurement sur l’original est nul.
 
-XI. Des altérations
+##### XI. Des altérations
 
 ###### Art. 1068
 
 En cas d’altération du texte d’une lettre de change, les signataires postérieurs à cette altération sont tenus dans les termes du texte altéré. Les signataires antérieurs le sont dans les termes du texte originaire.
 
-XII. De la prescription
+##### XII. De la prescription
 
 ###### 1. Délais
 
@@ -13849,7 +13858,7 @@ La prescription est interrompue par l’introduction d’une action en justice, 
 
 <sup>2</sup> Lorsque la prescription est interrompue, une nouvelle prescription de même durée commence à courir.
 
-XIII. De l’annulation
+##### XIII. De l’annulation
 
 ###### 1. Mesures <br>provisionnelles
 
@@ -13929,7 +13938,7 @@ Après ces justifications, le juge somme le détenteur inconnu de produire la le
 
 <sup>2</sup> Le montant de la sûreté garantit celui qui, de bonne foi, est devenu acquéreur de la lettre de change; il peut être retiré si le titre est annulé ou si les droits en dérivant sont éteints pour quelque autre cause.
 
-XIV. Dispositions générales
+##### XIV. Dispositions générales
 
 ###### 1. Délais
 
@@ -13976,7 +13985,7 @@ Aucun jour de grâce, ni légal ni judiciaire n’est admis.
 
 <sup>3</sup> La signature de l’aveugle doit être légalisée.
 
-XV. Du conflit des lois
+##### XV. Du conflit des lois
 
 ###### 1. Capacité <br>de s’obliger
 
@@ -14992,7 +15001,7 @@ Tout obligataire qui n’a pas adhéré aux décisions visées par les articles 
 
 <sup>1</sup> Les droits conférés par la loi à la communauté des créanciers et à son représentant ne peuvent être supprimés, ni restreints par les conditions de l’emprunt ou par des conventions spéciales entre les créanciers et le débiteur.
 
-<sup>2</sup> Sont réservées les dispositions des conditions de l’emprunt qui <br>rendent les décisions de l’assemblée des créanciers plus difficiles à obtenir.
+<sup>2</sup> Sont réservées les dispositions des conditions de l’emprunt qui rendent les décisions de l’assemblée des créanciers plus difficiles à obtenir.
 
 ## Dispositions transitoires de la loi fédérale du 30 mars 1911
 
@@ -15413,7 +15422,7 @@ Les lettres de change et les chèques créés avant l’entrée en vigueur de la
 
 Les dispositions de l’ordonnance du 20 février 1918[^art_13-1] sur la communauté des créanciers dans les emprunts par obligations, de même que les arrêtés complémentaires du Conseil fédéral[^art_13-2], demeurent applicables aux cas qui ont été réglés sous leur empire.
 
-[^art_13-1]: [RO 34 231, 35 301, 36 637 913. RS 2 189 in fine, ch. 4 des disp. fin. du chap. II du tit. XXXIV]
+[^art_13-1]: [RO 34 231, 35 301, 36 637 913]
 [^art_13-2]: [RO 51 684, 53 454, 57 1549, 58 936, 62 1072, 63 1343]
 
 ### H. ...
@@ -15612,7 +15621,9 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 - Toutefois, lorsqu’un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l’ancien droit, de facilités égales ou correspondantes à celles que prévoit l’article 1170, il en sera tenu équitablement compte lors de l’application de cette disposition.
 - En outre les dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 revisant les titres vingt-quatrième à trente-troisième du code des obligations sont applicables.
 - 4. La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l’ordonnance du Conseil fédéral du 20 février 1918[^dispositions_finales_du_chapitre_ii_du_t-5] sur la communauté des créanciers dans les emprunts par obligations.
-- 5. Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
+- 5. Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi. <br>
+
+Table des matières
 
 [^dispositions_finales_du_chapitre_ii_du_t-2]: Cet article a actuellement une nouvelle teneur.
 [^dispositions_finales_du_chapitre_ii_du_t-3]: [RS 10 440; RO 1949 I 820 ch. II ch. 2 II 1769, 1950 II 995, 1953 505. RO 1955 1129 art. 80 let. c]
