@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030401/de"
-version_date: "2003-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030601/de"
+version_date: "2003-06-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 18. März 2003)
+vom 30. März 1911 (Stand am 3. Juni 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -83,7 +83,7 @@ Das Obligationenrecht
 
 <sup>2</sup> Er darf dabei voraussetzen, dass sein Antrag rechtzeitig angekommen sei.
 
-<sup>3</sup> Trifft die rechtzeitig abgesandte Annahmeerklärung erst nach jenem Zeitpunkte bei dem Antragsteller ein, so ist dieser, wenn er nicht gebunden sein will, verpflichtet, ohne Verzug hievon Anzeige zu machen.
+<sup>3</sup> Trifft die rechtzeitig abgesandte Annahmeerklärung erst nach jenem Zeitpunkte bei dem Antragsteller ein, so ist dieser, wenn er nicht gebunden sein will, verpflichtet, ohne Verzug hievon Anzeige zu <br>machen.
 
 ###### 3. Stillschweigende Annahme
 
@@ -155,7 +155,7 @@ Ist wegen der besonderen Natur des Geschäftes oder nach den Umständen eine aus
 
 ###### Art. 12
 
-Ist für einen Vertrag die schriftliche Form gesetzlich vorgeschrieben, so gilt diese Vorschrift auch für jede Abänderung, mit Ausnahme von ergänzenden Nebenbestimmungen, die mit der Urkunde nicht im Widerspruche stehen.
+Ist für einen Vertrag die schriftliche Form gesetzlich vorgeschrieben, so gilt diese Vorschrift auch für jede Abänderung, mit Ausnahme von ergänzenden Nebenbestimmungen, die mit der Urkunde nicht im <br>Widerspruche stehen.
 
 ###### b. Erfordernisse
 
@@ -4625,7 +4625,7 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität <br>einen Vo
 
 ###### Art. 335*d*[^art_335d-1]
 
-Als Massenentlassung gelten Kündigungen, die der Arbeitgeber innert 30 Tagen in einem Betrieb aus Gründen ausspricht, die in keinem Zusammenhang mit der Person des Arbeitnehmers stehen, und von denen betroffen werden:
+Als Massenentlassung gelten Kündigungen, die der Arbeitgeber innert 30 Tagen in einem Betrieb aus Gründen ausspricht, die in keinem <br>Zusammenhang mit der Person des Arbeitnehmers stehen, und von denen betroffen werden:
 
 - 1. mindestens 10 Arbeitnehmer in Betrieben, die in der Regel mehr als 20 und weniger als 100 Arbeitnehmer beschäftigen;
 - 2. mindestens 10 Prozent der Arbeitnehmer in Betrieben, die in der Regel mindestens 100 und weniger als 300 Arbeitnehmer beschäftigen;
@@ -5356,7 +5356,7 @@ Das zwingende Recht des Bundes und der Kantone geht den Bestimmungen des Gesamta
 
 <sup>1</sup> Erstreckt sich der Geltungsbereich des Normalarbeitsvertrages auf das Gebiet mehrerer Kantone, so ist für den Erlass der Bundesrat, andernfalls der Kanton zuständig.
 
-<sup>2</sup> Vor dem Erlass ist der Normalarbeitsvertrag angemessen zu veröffentlichen und eine Frist anzusetzen, innert deren jedermann, der ein Interesse glaubhaft macht, schriftlich dazu Stellung nehmen kann; ausserdem sind Berufsverbände oder gemeinnützige Vereinigungen, die ein Interesse haben, anzuhören.
+<sup>2</sup> Vor dem Erlass ist der Normalarbeitsvertrag angemessen zu veröffentlichen und eine Frist anzusetzen, innert deren jedermann, der ein Interesse glaubhaft macht, schriftlich dazu Stellung nehmen kann; <br>ausserdem sind Berufsverbände oder gemeinnützige Vereinigungen, die ein Interesse haben, anzuhören.
 
 <sup>3</sup> Der Normalarbeitsvertrag tritt in Kraft, wenn er nach den für die amtlichen Veröffentlichungen geltenden Vorschriften bekanntgemacht worden ist.
 
@@ -5369,6 +5369,71 @@ Das zwingende Recht des Bundes und der Kantone geht den Bestimmungen des Gesamta
 <sup>1</sup> Die Bestimmungen des Normalarbeitsvertrages gelten unmittelbar für die ihm unterstellten Arbeitsverhältnisse, soweit nichts anderes verabredet wird.
 
 <sup>2</sup> Der Normalarbeitsvertrag kann vorsehen, dass Abreden, die von einzelnen seiner Bestimmungen abweichen, zu ihrer Gültigkeit der schriftlichen Form bedürfen.
+
+###### IV. Mindestlöhne
+
+###### 1. Voraussetzungen
+
+###### Art. 360*a*[^art_360a-1]
+
+<sup>1</sup> Werden innerhalb einer Branche oder einem Beruf die orts, berufs- oder branchenüblichen Löhne wiederholt in missbräuchlicher Weise unterboten und liegt kein Gesamtarbeitsvertrag mit Bestimmungen über Mindestlöhne vor, der allgemein verbindlich erklärt werden kann, so kann die zuständige Behörde zur Bekämpfung oder Verhinderung von Missbräuchen auf Antrag der tripartiten Kommission nach Artikel 360*b* einen befristeten Normalarbeitsvertrag erlassen, der nach Regionen und gegebenenfalls Orten differenzierte Mindestlöhne vorsieht.
+
+<sup>2</sup> Die Mindestlöhne dürfen weder dem Gesamtinteresse zuwiderlaufen noch die berechtigten Interessen anderer Branchen oder Bevölkerungskreise beeinträchtigen. Sie müssen den auf regionalen oder betrieblichen Verschiedenheiten beruhenden Minderheitsinteressen der betroffenen Branchen oder Berufe angemessen Rechnung tragen.
+
+[^art_360a-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
+
+###### 2. Tripartite <br>Kommissionen
+
+###### Art. 360*b*[^art_360b-1]
+
+<sup>1</sup> Der Bund und jeder Kanton setzen eine tripartite Kommission ein, die sich aus einer gleichen Zahl von Arbeitgeber- und Arbeitnehmervertretern sowie Vertretern des Staates zusammensetzt.
+
+<sup>2</sup> Bezüglich der Wahl ihrer Vertreter nach Absatz 1 steht den Arbeitgeber- und Arbeitnehmerverbänden ein Vorschlagsrecht zu.
+
+<sup>3</sup> Die Kommissionen beobachten den Arbeitsmarkt. Stellen sie Missbräuche im Sinne von Artikel 360*a* Absatz 1 fest, so suchen sie in der Regel eine direkte Verständigung mit den betroffenen Arbeitgebern. Gelingt dies innert zwei Monaten nicht, so beantragen sie der zuständigen Behörde den Erlass eines Normalarbeitsvertrages, der für die betroffenen Branchen oder Berufe Mindestlöhne vorsieht.
+
+<sup>4</sup> Ändert sich die Arbeitsmarktsituation in den betroffenen Branchen, so beantragt die tripartite Kommission der zuständigen Behörde die Änderung oder die Aufhebung des Normalarbeitsvertrags.
+
+<sup>5</sup> Um die ihnen übertragenen Aufgaben wahrzunehmen, haben die tripartiten Kommissionen in den Betrieben das Recht auf Auskunft und Einsichtnahme in alle Dokumente, die für die Durchführung der Untersuchung notwendig sind. Im Streitfall entscheidet eine hierfür vom Bund beziehungsweise vom Kanton bezeichnete Behörde.
+
+[^art_360b-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2003 (SR 823.20).
+
+###### 3. Amtsgeheimnis
+
+###### Art. 360*c*[^art_360c-1]
+
+<sup>1</sup> Die Mitglieder der tripartiten Kommissionen unterstehen dem Amtsgeheimnis; sie sind insbesondere über betriebliche und private Angelegenheiten, die ihnen in dieser Eigenschaft zur Kenntnis gelangen, zur Verschwiegenheit gegenüber Drittpersonen verpflichtet.
+
+<sup>2</sup> Die Pflicht zur Verschwiegenheit bleibt auch nach dem Ausscheiden aus der tripartiten Kommission bestehen.
+
+[^art_360c-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2003 (SR 823.20).
+
+###### 4. Wirkungen
+
+###### Art. 360*d*[^art_360d-1]
+
+<sup>1</sup> Der Normalarbeitsvertrag nach Artikel 360*a* gilt auch für Arbeitnehmer, die nur vorübergehend in seinem örtlichen Geltungsbereich tätig sind, sowie für verliehene Arbeitnehmer.
+
+<sup>2</sup> Durch Abrede darf vom Normalarbeitsvertrag nach Artikel 360*a* nicht zu Ungunsten des Arbeitnehmers abgewichen werden.
+
+[^art_360d-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
+
+###### 5. Klagerecht <br>der Verbände
+
+###### Art. 360*e*[^art_360e-1]
+
+Den Arbeitgeber- und den Arbeitnehmerverbänden steht ein Anspruch auf gerichtliche Feststellung zu, ob ein Arbeitgeber den Normalarbeitsvertrag nach Artikel 360*a* einhält.
+
+[^art_360e-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
+
+###### 6. Meldung
+
+###### Art. 360*f*[^art_360f-1]
+
+Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, so stellt er dem zuständigen Bundesamt[^art_360f-2] ein Exemplar zu.
+
+[^art_360f-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
+[^art_360f-2]: Gegenwärtig Staatssekretariat für Wirtschaft (seco)
 
 #### Vierter Abschnitt: Zwingende Vorschriften
 
@@ -5461,7 +5526,7 @@ Artikel 324*a*: Absätze 1 und 3 (Lohn bei Verhinderung des <br> Arbeitnehmers)
 
 Artikel 324*b*: (Lohn bei obligatorischer Versicherung <br> des Arbeitnehmers)
 
-Artikel 326: Absätze 1, 3 und 4 (Akkordlohnarbeit
+Artikel 326: Absätze 1, 3 und 4 (Akkordlohnarbeit)
 
 Artikel 326*a*: (Akkordlohn
 
@@ -5493,7 +5558,7 @@ Artikel 330: Absätze 1, 3 und 4 (Kaution)
 
 Artikel 330*a*: (Zeugnis)
 
-Artikel 331: Absätze 3 und 4 (Beitragsleistung und Auskunfts- <br> pflicht bei Personalfürsorge)
+Artikel 331: Absätze 3 und 4 (Beitragsleistung und Auskunftspflicht bei Personalfürsorge)
 
 Artikel 331*a*: (Beginn und Ende des Vorsorgeschutzes)[^art_362-3]
 
@@ -5501,7 +5566,7 @@ Artikel 331*a*: (Beginn und Ende des Vorsorgeschutzes)[^art_362-3]
 
 Artikel 332: Absatz 4 (Vergütung bei Erfindungen)
 
-Artikel 333: Absatz 3 (Haftung bei Übergang des Arbeitsver- <br> hältnisses)
+Artikel 333: Absatz 3 (Haftung bei Übergang des <br> Arbeitsverhältnisses)
 
 Artikel 336: Absatz 2 (Missbräuchliche Kündigung durch <br> den Arbeitgeber)
 
@@ -5519,7 +5584,7 @@ Artikel 339*b*: (Voraussetzungen der Abgangsentschädigung)
 
 Artikel 339*d*: (Ersatzleistungen)
 
-Artikel 340: Absatz 1 (Voraussetzungen des Konkurrenz- <br> verbotes)
+Artikel 340: Absatz 1 (Voraussetzungen des <br> Konkurrenzverbotes)
 
 Artikel 340*a*: Absatz 1 (Beschränkung des Konkurrenzverbotes)
 
@@ -5535,7 +5600,7 @@ Artikel 349*a*: Absatz 1 (Lohn des Handelsreisenden)
 
 Artikel 349*b*: Absatz 3 (Ausrichtung der Provision)
 
-Artikel 349*c*: Absatz 1 (Lohn bei Verhinderung an der Reise- <br> tätigkeit)
+Artikel 349*c*: Absatz 1 (Lohn bei Verhinderung an der <br> Reisetätigkeit)
 
 Artikel 349*e*: Absatz 1 (Retentionsrecht des Handelsreisenden)
 
@@ -6810,7 +6875,7 @@ Durch die Anweisung wird der Angewiesene ermächtigt, Geld, Wertpapiere oder and
 
 ###### Art. 469
 
-Verweigert der Angewiesene die vom Anweisungsempfänger geforderte Zahlung oder erklärt er zum voraus, an ihn nicht zahlen zu wollen, so ist dieser bei Vermeidung von Schadenersatz verpflichtet, den Anweisenden sofort zu benachrichtigen.
+Verweigert der Angewiesene die vom Anweisungsempfänger ge- <br>forderte Zahlung oder erklärt er zum voraus, an ihn nicht zahlen zu wollen, so ist dieser bei Vermeidung von Schadenersatz verpflichtet, den Anweisenden sofort zu benachrichtigen.
 
 #### C. Widerruf
 
@@ -6902,7 +6967,7 @@ Haben mehrere die Sache gemeinschaftlich zur Aufbewahrung erhalten, so haften si
 
 ###### Art. 480
 
-Haben mehrere eine Sache, deren Rechtsverhältnisse streitig oder unklar sind, zur Sicherung ihrer Ansprüche bei einem Dritten (dem Sequester) hinterlegt, so darf dieser die Sache nur mit Zustimmung der Beteiligten oder auf Geheiss des Richters herausgeben.
+Haben mehrere eine Sache, deren Rechtsverhältnisse streitig oder unklar sind, zur Sicherung ihrer Ansprüche bei einem Dritten (dem <br>Sequester) hinterlegt, so darf dieser die Sache nur mit Zustimmung der Beteiligten oder auf Geheiss des Richters herausgeben.
 
 #### B. Die Hinterlegung vertretbarer Sachen
 
@@ -7072,7 +7137,7 @@ Haben mehrere eine Sache, deren Rechtsverhältnisse streitig oder unklar sind, z
 
 <sup>2</sup> Bestehen für die verbürgte Forderung Pfandrechte, so kann der einfache Bürge, solange der Hauptschuldner nicht in Konkurs geraten ist oder Nachlassstundung erhalten hat, verlangen, dass der Gläubiger sich vorerst an diese halte.
 
-<sup>3</sup> Hat sich der Bürge nur zur Deckung des Ausfalls verpflichtet (Schadlosbürgschaft), so kann er erst belangt werden, wenn gegen den Hauptschuldner ein definitiver Verlustschein vorliegt, oder wenn der Hauptschuldner den Wohnsitz ins Ausland verlegt hat und in der Schweiz nicht mehr belangt werden kann, oder wenn infolge Verlegung des Wohnsitzes im Ausland eine erhebliche Erschwerung der Rechtsverfolgung eingetreten ist. Ist ein Nachlassvertrag abgeschlossen worden, so kann der Bürge für den nachgelassenen Teil der Hauptschuld sofort nach Inkrafttreten des Nachlassvertrages belangt werden.
+<sup>3</sup> Hat sich der Bürge nur zur Deckung des Ausfalls verpflichtet (Schadlosbürgschaft), so kann er erst belangt werden, wenn gegen den Hauptschuldner ein definitiver Verlustschein vorliegt, oder wenn der Hauptschuldner den Wohnsitz ins Ausland verlegt hat und in der Schweiz nicht mehr belangt werden kann, oder wenn infolge Ver- <br>legung des Wohnsitzes im Ausland eine erhebliche Erschwerung der Rechtsverfolgung eingetreten ist. Ist ein Nachlassvertrag abgeschlossen worden, so kann der Bürge für den nachgelassenen Teil der Hauptschuld sofort nach Inkrafttreten des Nachlassvertrages belangt werden.
 
 <sup>4</sup> Gegenteilige Vereinbarungen bleiben vorbehalten.
 
@@ -7236,7 +7301,7 @@ Der Bürge kann vom Hauptschuldner Sicherstellung und, wenn die Hauptschuld fäl
 
 <sup>2</sup> Vereinigen sich aber die Haftung als Hauptschuldner und diejenige aus der Bürgschaft in einer und derselben Person, so bleiben dem Gläubiger die ihm aus der Bürgschaft zustehenden besondern Vorteile gewahrt.
 
-<sup>3</sup> Jede Bürgschaft natürlicher Personen fällt nach Ablauf von 20 Jahren nach ihrer Eingehung dahin. Ausgenommen sind die gegenüber der Eidgenossenschaft oder ihren öffentlich-rechtlichen Anstalten oder gegenüber einem Kanton für öffentlich-rechtliche Verpflichtungen, wie Zölle, Steuern u. dgl., und für Frachten eingegangenen Bürgschaften sowie die Amts- und Dienstbürgschaften und die Bürgschaften für periodisch wiederkehrende Leistungen.
+<sup>3</sup> Jede Bürgschaft natürlicher Personen fällt nach Ablauf von 20 Jahren nach ihrer Eingehung dahin. Ausgenommen sind die gegenüber der Eidgenossenschaft oder ihren öffentlich-rechtlichen Anstalten oder <br>gegenüber einem Kanton für öffentlich-rechtliche Verpflichtungen, wie Zölle, Steuern u. dgl., und für Frachten eingegangenen Bürgschaften sowie die Amts- und Dienstbürgschaften und die Bürgschaften für periodisch wiederkehrende Leistungen.
 
 <sup>4</sup> Während des letzten Jahres dieser Frist kann die Bürgschaft, selbst wenn sie für eine längere Frist eingegangen worden ist, geltend gemacht werden, sofern der Bürge sie nicht vorher verlängert oder durch eine neue Bürgschaft ersetzt hat.
 
@@ -7662,7 +7727,7 @@ Kein Gesellschafter darf zu seinem besonderen Vorteile Geschäfte betreiben, dur
 
 <sup>1</sup> Die Auseinandersetzung nach Auflösung der Gesellschaft ist von allen Gesellschaftern gemeinsam vorzunehmen mit Einschluss derjenigen, die von der Geschäftsführung ausgeschlossen waren.
 
-<sup>2</sup> Wenn jedoch der Gesellschaftsvertrag sich nur auf bestimmte einzelne Geschäfte bezog, die ein Gesellschafter in eigenem Namen auf gemeinsame Rechnung zu besorgen hatte, so hat er diese Geschäfte auch nach Auflösung der Gesellschaft allein zu erledigen und den übrigen Gesellschaftern Rechnung abzulegen.
+<sup>2</sup> Wenn jedoch der Gesellschaftsvertrag sich nur auf bestimmte einzelne Geschäfte bezog, die ein Gesellschafter in eigenem Namen auf <br>gemeinsame Rechnung zu besorgen hatte, so hat er diese Geschäfte auch nach Auflösung der Gesellschaft allein zu erledigen und den übrigen Gesellschaftern Rechnung abzulegen.
 
 ##### IV. Haftung gegenüber Dritten
 
@@ -9624,7 +9689,7 @@ Lehnt die Gesellschaft das Gesuch des Erwerbers um Anerkennung innert 20 Tagen n
 
 ###### Art. 686*a*[^art_686a-1]
 
-Die Gesellschaft kann nach Anhörung des Betroffenen Eintragungen im Aktienbuch streichen, wenn diese durch falsche Angaben des Erwerbers zustande gekommen sind. Dieser muss über die Streichung sofort informiert werden.
+Die Gesellschaft kann nach Anhörung des Betroffenen Eintragungen im Aktienbuch streichen, wenn diese durch falsche Angaben des <br>Erwerbers zustande gekommen sind. Dieser muss über die Streichung sofort informiert werden.
 
 [^art_686a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
@@ -11906,7 +11971,7 @@ Die Genossenschafter sind verpflichtet, die Interessen der Genossenschaft in gut
 
 <sup>1</sup> Die Statuten regeln die Beitrags- und Leistungspflicht.
 
-<sup>2</sup> Sind die Genossenschafter zur Einzahlung von Genossenschaftsanteilen oder zu andern Beitragsleistungen verpflichtet, so hat die Genossenschaft diese Leistungen unter Ansetzung einer angemessenen Frist und mit eingeschriebenem Brief einzufordern.
+<sup>2</sup> Sind die Genossenschafter zur Einzahlung von Genossenschaftsanteilen oder zu andern Beitragsleistungen verpflichtet, so hat die <br>Genossenschaft diese Leistungen unter Ansetzung einer angemessenen Frist und mit eingeschriebenem Brief einzufordern.
 
 <sup>3</sup> Wird auf die erste Aufforderung nicht bezahlt und kommt der Genossenschafter auch einer zweiten Zahlungsaufforderung innert Monatsfrist nicht nach, so kann er, sofern ihm dies mit eingeschriebenem Brief angedroht worden ist, seiner Genossenschaftsrechte verlustig erklärt werden.
 
@@ -12259,7 +12324,7 @@ Die zur Vertretung der Genossenschaft befugten Personen sind von der Verwaltung 
 
 <sup>4</sup> Bei Genossenschaften mit Nachschusspflicht muss der Richter erst benachrichtigt werden, wenn der durch die Bilanz ausgewiesene Verlust nicht innert drei Monaten durch Nachschüsse der Mitglieder gedeckt wird.
 
-<sup>5</sup> Auf Antrag der Verwaltung oder eines Gläubigers kann der Richter, falls Aussicht auf Sanierung besteht, die Konkurseröffnung aufschieben. In diesem Falle trifft er die zur Erhaltung des Vermögens geeigneten Massnahmen, wie Inventaraufnahme, Bestellung eines Sach- <br>walters.
+<sup>5</sup> Auf Antrag der Verwaltung oder eines Gläubigers kann der Richter, falls Aussicht auf Sanierung besteht, die Konkurseröffnung aufschieben. In diesem Falle trifft er die zur Erhaltung des Vermögens geeigneten Massnahmen, wie Inventaraufnahme, Bestellung eines Sachwalters.
 
 <sup>6</sup> Bei konzessionierten Versicherungsgenossenschaften gelten die Ansprüche der Mitglieder aus Versicherungsverträgen als Gläubigerrechte.
 
@@ -12376,7 +12441,7 @@ Wird eine Genossenschaft in der Weise aufgelöst, dass sie mit Aktiven und Passi
 - 2. Das Vermögen der aufgelösten Genossenschaft ist so lange getrennt zu verwalten, bis ihre Gläubiger befriedigt oder sichergestellt sind. Die Verwaltung ist von der übernehmenden Genossenschaft zu führen.
 - 3. Die Mitglieder der Verwaltung der übernehmenden Genossenschaft sind den Gläubigern persönlich und solidarisch dafür verantwortlich, dass die Verwaltung getrennt geführt wird.
 - 4. Für die Dauer der getrennten Vermögensverwaltung bleibt der bisherige Gerichtsstand der Genossenschaft bestehen.
-- 5. Für die gleiche Zeit gilt im Verhältnis der Gläubiger der aufgelösten Genossenschaft zu der übernehmenden Genossenschaft und deren Gläubigern das übernommene Vermögen als Vermögen der aufgelösten Genossenschaft. Im Konkurse der übernehmenden Genossenschaft bildet dieses Vermögen eine besondere Masse und ist, soweit nötig, ausschliesslich zur Befriedigung der Gläubiger der aufgelösten Genossenschaft zu verwenden.
+- 5. Für die gleiche Zeit gilt im Verhältnis der Gläubiger der aufgelösten Genossenschaft zu der übernehmenden Genossenschaft und deren Gläubigern das übernommene Vermögen als Vermögen der aufgelösten Genossenschaft. Im Konkurse der übernehmenden Genossenschaft bildet dieses Vermögen eine besondere Masse und ist, soweit nötig, ausschliesslich zur <br>Befriedigung der Gläubiger der aufgelösten Genossenschaft zu verwenden.
 - 6. Die Vereinigung des Vermögens der beiden Genossenschaften ist erst in dem Zeitpunkte zulässig, in dem über das Vermögen einer aufgelösten Genossenschaft verfügt werden darf.
 - 7. Die Auflösung der Genossenschaft ist zur Eintragung in das Handelsregister anzumelden; nach Befriedigung oder Sicherstellung ihrer Gläubiger ist die Löschung zu veranlassen.
 - 8. Mit der Eintragung der Auflösung der Genossenschaft in das Handelsregister gelten deren Mitglieder als Genossenschafter der übernehmenden Genossenschaft mit allen Rechten und Pflichten.
@@ -12806,7 +12871,7 @@ Betriebsrechnung und Bilanz sind vom Firmeninhaber, gegebenenfalls von sämtlich
 
 [^art_961-1]: Fassung gemäss Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Juni 2002 (AS 2002 949 952; BBl 1999 5149).
 
-#### C. Dauer der <br>Aufbewahrungs- <br>pflicht
+#### C. Dauer der <br>Aufbewahrungspflicht
 
 ##### Art. 962[^art_962-1]
 
@@ -13662,7 +13727,7 @@ für die Erhebung des Protestes mangels Annahme oder mangels Zahlung,
 
 für die Vorlegung zur Zahlung im Falle des Vermerkes «ohne Kosten»
 
-verliert der Inhaber seine Rechte gegen die Indossanten, den Aussteller und alle anderen Wechselverpflichteten, mit Ausnahme des An- <br>nehmers.
+verliert der Inhaber seine Rechte gegen die Indossanten, den Aussteller und alle anderen Wechselverpflichteten, mit Ausnahme des Annehmers.
 
 <sup>2</sup> Versäumt der Inhaber die vom Aussteller für die Vorlegung zur Annahme vorgeschriebene Frist, so verliert er das Recht, mangels Annahme und mangels Zahlung Rückgriff zu nehmen, sofern nicht der Wortlaut des Vermerkes ergibt, dass der Aussteller nur die Haftung für die Annahme hat ausschliessen wollen.
 
@@ -15298,14 +15363,14 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
 [^art_6-1]: [BS 8 281; AS 1959 858, 1964 965 Ziff. I-III, 1968 64, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184 Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511, 1995 1328 Anhang Ziff. 1]
 [^art_6-2]: SR 821.41
-[^art_6-3]: [BS 8 229; AS 1951 1231 Art. 14 Abs. 2; SR 822.11 Art. 68. SR 822.31 Art. 21 Ziff. 3]
+[^art_6-3]: [BS 8 229; AS 1951 1231 Art. 14 Abs. 2, 1966 57 Art. 68. AS 1983 108 Art. 21 Ziff. 3]
 [^art_6-4]: [BS 2 776; AS 1966 57 Art. 69]
 [^art_6-5]: [AS 1949 II 1293]
 [^art_6-6]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1410 Art. 92 Ziff. 4 1571 2080 Anhang Ziff. 11, 1994 28, 1995 1469 Art. 59 Ziff. 3 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2 2783, 1997 1187 1190, 1998 1822 3033 Anhang Bst. c]
 [^art_6-7]: SR 834.1. Heute: BG über die Erwerbsersatzordnung für Dienstleistende in Armee und Zivilschutz (EOG).
 [^art_6-8]: SR 221.215.311
 [^art_6-9]: [AS 1962 1089, 1964 487 Art. 22 Abs. 2 Bst. b, 1968 1025 Art. 35, 1969 310 Ziff. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 Anhang Ziff. 7, 1992 288 Anhang Ziff. 22, 1993 2043 Anhang Ziff. 3, 1994 2626 Art. 71]
-[^art_6-10]: [AS 1965 321 428, 1968 86, 1972 1681, 1975 1078 Ziff. III, 1977 2249 Ziff. I 331. SR 412.10 Art. 75]
+[^art_6-10]: [AS 1965 321 428, 1968 86, 1972 1681, 1975 1078 Ziff. III, 1977 2249 Ziff. I 331. AS 1979 1687 Art. 75]
 [^art_6-11]: SR 822.11
 
 ### Anpassung altrechtlicher Verhältnisse

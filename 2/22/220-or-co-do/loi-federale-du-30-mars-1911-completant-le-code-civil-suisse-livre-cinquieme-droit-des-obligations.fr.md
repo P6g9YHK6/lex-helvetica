@@ -3,21 +3,21 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030401/fr"
-version_date: "2003-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030601/fr"
+version_date: "2003-06-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
 source_format: "doc"
 ---
 
-R[^preface-1]O
+[^preface-1]RO
 
 # Loi fédérale <br>complétant le Code civil suisse
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 18 mars 2003)
+du 30 mars 1911 (Etat le 3 juin 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -27,7 +27,7 @@ arrête:
 
 Code des obligations
 
-[^preface-1]: RO 27 321; RS 2 189
+[^preface-1]: R RO 27 321; RS 2 189
 [^preamble-1]: FF 1905 II 1, 1909 III 747, 1911 I 695
 
 ## Première partie: Dispositions générales
@@ -2463,7 +2463,7 @@ Les articles 227*a* à 227*h* sont inapplicables lorsque l’acheteur est inscri
 
 [^art_227i-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
 
-##### 6. Application de la loi fédérale sur le crédit à la consommation
+###### 6. Application de la loi fédérale sur le crédit à la consommation
 
 ###### Art. 228[^art_228-1]
 
@@ -4320,9 +4320,7 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 
 ###### VIII. Congé hebdomadaire, vacances et congé pour les activités de jeunesse extra-scolaires
 
-###### 1. Congé[^1_congé-1]
-
-[^1_congé-1]: Nouvelle teneur selon l’art. 13 de la loi du 6 oct. 1989 sur les activités de jeunesse, en vigueur depuis le 1er janv. 1991 (RS 446.1).
+###### 1. Congé
 
 ###### Art. 329
 
@@ -4541,9 +4539,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 ##### F. Transfert des rapports de travail
 
-###### 1. Effets[^1_effets-1]
-
-[^1_effets-1]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994 (RO 1994 804 807; FF 1993 I 757).
+###### 1. Effets
 
 ###### Art. 333
 
@@ -5383,6 +5379,71 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 <sup>1</sup> Sauf accord contraire, le contrat-type de travail s’applique directement aux rapports de travail qu’il régit.
 
 <sup>2</sup> Le contrat-type peut prévoir que les accords dérogeant à certaines de ses dispositions doivent être passés en la forme écrite.
+
+###### IV. Salaires minimaux
+
+###### 1. Conditions
+
+###### Art. 360*a*[^art_360a-1]
+
+<sup>1</sup> Si, au sein d’une branche économique ou d’une profession, les salaires usuels dans la localité, la branche ou la profession font l’objet d’une sous-enchère abusive et répétée et qu’il n’existe pas de convention collective de travail contenant des dispositions relatives aux salaires minimaux pouvant être étendue, l’autorité compétente peut édicter, sur proposition de la commission tripartite visée à l’art. 360*b*, un contrat-type de travail d’une durée limitée prévoyant des salaires minimaux différenciés selon les régions et, le cas échéant, selon les localités, dans le but de combattre ou de prévenir les abus.
+
+<sup>2</sup> Les salaires minimaux ne doivent pas être contraires à l’intérêt général et ne doivent pas léser les intérêts légitimes d’autres branches économiques ou d’autres milieux de la population. Ils doivent tenir équitablement compte des intérêts des minorités dans les branches économiques ou professions concernées, quand ces intérêts résultent de la diversité des conditions régionales et des entreprises.
+
+[^art_360a-1]: Introduit par le ch. 2 de l'annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RS 823.20).
+
+###### 2. Commissions tripartites
+
+###### Art. 360*b*[^art_360b-1]
+
+<sup>1</sup> La Confédération et chaque canton instituent une commission tripartite composée en nombre égal de représentants des employeurs et des travailleurs ainsi que de représentants de l’Etat.
+
+<sup>2</sup> Les associations d’employeurs et de travailleurs peuvent proposer des représentants dans les commissions prévues à l’al. 1.
+
+<sup>3</sup> Les commissions observent le marché du travail. Si elles constatent des abus au sens de l’art. 360*a*, al. 1, elles tentent en règle générale de trouver un accord avec les employeurs concernés. Si elles n’y parviennent pas dans un délai de deux mois, elles proposent à l’autorité compétente d’édicter pour les branches ou professions concernées un contrat-type de travail fixant des salaires minimaux.
+
+<sup>4</sup> Si l’évolution de la situation dans les branches concernées le justifie, la commission tripartite propose à l’autorité compétente la modification ou l’abrogation du contrat-type de travail.
+
+<sup>5</sup> Afin qu’elles soient en mesure de remplir leurs tâches, les commissions tripartites ont, dans les entreprises, le droit d’obtenir des renseignements et de consulter tout document nécessaire à l’exécution de l’enquête. En cas de litige, une autorité désignée à cet effet par la Confédération ou par le canton tranche.
+
+[^art_360b-1]: Introduit par le ch. 2 de l'annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RS 823.20).
+
+###### 3. Secret de fonction
+
+###### Art. 360*c*[^art_360c-1]
+
+<sup>1</sup> Les membres des commissions tripartites sont soumis au secret de fonction; ils ont en particulier l’obligation de garder le secret envers les tiers sur toutes les indications de nature commerciale ou privée dont ils ont eu connaissance en leur qualité de membre.
+
+<sup>2</sup> Cette obligation subsiste après la fin de leur activité au sein de la commission tripartite.
+
+[^art_360c-1]: Introduit par le ch. 2 de l'annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RS 823.20).
+
+###### 4. Effets
+
+###### Art. 360*d*[^art_360d-1]
+
+<sup>1</sup> Le contrat-type de travail au sens de l’art. 360*a* s’applique également aux travailleurs qui ne sont actifs que pour une période limitée dans son champ d’application territorial, ainsi qu’aux travailleurs dont les services ont été loués.
+
+<sup>2</sup> Il ne peut pas être dérogé à un contrat-type de travail au sens de l’art. 360*a* en défaveur du travailleur.
+
+[^art_360d-1]: Introduit par le ch. 2 de l'annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RS 823.20).
+
+###### 5. Qualité pour agir des associations
+
+###### Art. 360*e*[^art_360e-1]
+
+Les associations représentant les employeurs ou les travailleurs peuvent ouvrir une action tendant à faire constater le respect ou le non-respect du contrat-type de travail au sens de l’art. 360*a*.
+
+[^art_360e-1]: Introduit par le ch. 2 de l'annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RS 823.20).
+
+###### 6. Communi- <br>cation
+
+###### Art. 360*f*[^art_360f-1]
+
+Les cantons qui édictent un contrat-type de travail en application de l’art. 360*a* en font tenir un exemplaire à l’office fédéral compétent[^art_360f-2].
+
+[^art_360f-1]: Introduit par le ch. 2 de l'annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RS 823.20).
+[^art_360f-2]: Actuellement Secrétariat d’Etat à l’économie (seco).
 
 #### Chapitre IV: Dispositions impératives
 
@@ -6912,7 +6973,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>1</sup> Une personne mariée ne peut cautionner valablement qu’avec le consentement écrit de son conjoint donné préalablement ou au plus tard simultanément dans l’espèce, à moins que les époux ne soient séparés de corps par jugement.
 
-<sup>2</sup> Ce consentement n’est pas nécessaire si le cautionnement est donné par une personne inscrite sur le registre du commerce en qualité de chef d’une raison individuelle, de membre d’une société en nom collectif, de membre indéfiniment responsable d’une société en commandite, d’administrateur ou de directeur d’une société anonyme, d’administrateur d’une société en commandite par actions ou d’associé-gérant d’une société à responsabilité limitée.
+<sup>2</sup> Ce consentement n’est pas nécessaire si le cautionnement est donné par une personne inscrite sur le registre du commerce en qualité de chef d’une raison individuelle, de membre d’une société en nom collectif, de membre indéfiniment responsable d’une société en commandite, d’administrateur ou de directeur d’une société anonyme, d’administrateur d’une société en commandite par actions ou d’associé- <br>gérant d’une société à responsabilité limitée.
 
 <sup>3</sup> Pour les modifications subséquentes d’un cautionnement, le consentement du conjoint n’est nécessaire que si le montant total doit être augmenté ou un cautionnement simple transformé en un cautionnement solidaire ou si la modification a pour effet de diminuer notablement les sûretés.
 
@@ -8361,9 +8422,7 @@ Un réviseur vérifie le rapport de fondation et atteste par écrit qu’il est 
 
 ##### G. Inscription <br>au registre <br>du commerce
 
-###### I. Réquisition[^i_réquisition-1]
-
-[^i_réquisition-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### I. Réquisition
 
 ###### Art. 640
 
@@ -8416,9 +8475,7 @@ Sont inscrits au registre du commerce:
 
 ##### H. Acquisition de la personnalité
 
-###### I. Moment; inaccomplissement des conditions légales[^i_moment_inaccomplissement_des_condition-1]
-
-[^i_moment_inaccomplissement_des_condition-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### I. Moment; inaccomplissement des conditions légales
 
 ###### Art. 643
 
@@ -8756,9 +8813,7 @@ Dans les trois mois qui suivent la clôture de l’exercice, le conseil d’admi
 
 ###### III. Actions privilégiées
 
-###### 1. Conditions[^1_conditions-1]
-
-[^1_conditions-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 1. Conditions
 
 ###### Art. 654
 
@@ -9791,9 +9846,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 ###### II. Convocation et inscription <br>à l’ordre du jour
 
-###### 1. Droit et <br>obligation[^1_droit_et_obligation-1]
-
-[^1_droit_et_obligation-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 1. Droit et <br>obligation
 
 ###### Art. 699
 
@@ -9848,9 +9901,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 ###### IV. Décisions <br>et élections
 
-###### 1. En général[^1_en_général-1]
-
-[^1_en_général-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 1. En général
 
 ###### Art. 703
 
@@ -9887,9 +9938,7 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 
 ###### VI. Droit d’attaquer les décisions de l’assemblée générale
 
-###### 1. Qualité pour agir et motifs[^1_qualité_pour_agir_et_motifs-1]
-
-[^1_qualité_pour_agir_et_motifs-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 1. Qualité pour agir et motifs
 
 ###### Art. 706
 
@@ -9939,9 +9988,7 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 ###### I. En général
 
-###### 1. Eligibilité[^1_eligibilité-1]
-
-[^1_eligibilité-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 1. Eligibilité
 
 ###### Art. 707
 
@@ -10178,7 +10225,7 @@ La société répond des actes illicites commis dans la gestion de ses affaires 
 
 ###### Art. 725*a*[^art_725a-1]
 
-<sup>1</sup> Au vu de l’avis, le juge déclare la faillite. Il peut l’ajourner, à la requête du conseil d’administration ou d’un créancier, si l’assai-nissement de la société paraît possible; dans ce cas, il prend les mesures propres à la conservation de l’actif social.
+<sup>1</sup> Au vu de l’avis, le juge déclare la faillite. Il peut l’ajourner, à la requête du conseil d’administration ou d’un créancier, si l’assainissement de la société paraît possible; dans ce cas, il prend les mesures propres à la conservation de l’actif social.
 
 <sup>2</sup> Le juge peut désigner un curateur et soit priver le conseil d’administration de son pouvoir de disposition soit subordonner ses décisions à l’accord du curateur. Il définit en détail les attributions de celui-ci.
 
@@ -10452,9 +10499,7 @@ La société dissoute entre en liquidation, sauf en cas de fusion, de reprise pa
 
 ###### II. Désignation et révocation <br>des liquidateurs
 
-###### 1. Désignation[^1_désignation-1]
-
-[^1_désignation-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 1. Désignation
 
 ###### Art. 740
 
@@ -12862,9 +12907,7 @@ Le débiteur qui s’est réservé, sur le titre nominatif, la faculté de payer
 
 ###### I. En général
 
-###### 1. Requête[^1_requête-1]
-
-[^1_requête-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
+###### 1. Requête
 
 ###### Art. 981
 
@@ -15130,7 +15173,7 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 [^art_6-7]: RS 834.1. Actuellement «loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée ou dans la protection civile».
 [^art_6-8]: RS 221.215.311
 [^art_6-9]: [RO 1962 1127, 1964 423 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]
-[^art_6-10]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RO 1979 1687 art. 785]
+[^art_6-10]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RO 1979 1687 art. 75]
 [^art_6-11]: RS 822.11
 
 ### Adaptation <br>des rapports juridiques nés sous l’empire <br>de l’ancien droit
@@ -15519,7 +15562,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 - Toutefois, lorsqu’un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l’ancien droit, de facilités égales ou correspondantes à celles que prévoit l’article 1170, il en sera tenu équitablement compte lors de l’application de cette disposition.
 - En outre les dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 révisant les titres vingt-quatrième à trente-troisième du code des obligations sont applicables.
 - 4. La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l’ordonnance du Conseil fédéral du 20 février 1918[^dispositions_finales_du_chapitre_ii_du_t-5] sur la communauté des créanciers dans les emprunts par obligations.
-- 5. Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi. <br>
+- 5. Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 Table des matières
 
