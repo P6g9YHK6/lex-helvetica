@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20030401/it"
-version_date: "2003-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040101/it"
+version_date: "2004-01-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 18 marzo 2003)
+del 10 dicembre 1907 (Stato 2 dicembre 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -110,7 +110,7 @@ Ove la legge non disponga altrimenti, chi vuol dedurre il suo diritto da una cir
 
 ##### Art. 10
 
-Se il diritto federale non fa dipendere la validità di un negozio <br>giuridico dall’osservanza di una forma speciale, il diritto cantonale non può prescrivere una forma speciale neppure per la prova del medesimo.
+Se il diritto federale non fa dipendere la validità di un negozio giuridico dall’osservanza di una forma speciale, il diritto cantonale non può prescrivere una forma speciale neppure per la prova del medesimo.
 
 ## Libro primo: Del diritto delle persone
 
@@ -619,7 +619,7 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 
 <sup>1</sup> L’autorità cantonale di vigilanza reprime disciplinarmente le trasgressioni intenzionali o per negligenza ai doveri d’ufficio commesse dalle persone operanti negli uffici dello stato civile.
 
-<sup>2</sup> Le sanzioni disciplinari consistono nell’ammonimento, nella multa fino a franchi 1000 oppure, in casi gravi, nella destituzione.m
+<sup>2</sup> Le sanzioni disciplinari consistono nell’ammonimento, nella multa fino a franchi 1000 oppure, in casi gravi, nella destituzione.
 
 <sup>3</sup> È fatta salva l’azione penale.
 
@@ -743,7 +743,7 @@ La procedura di liquidazione del patrimonio di una persona giuridica avviene con
 
 ###### Art. 61
 
-<sup>1</sup> Approvati dagli statuti e costituita la direzione, l’associazione è autorizzata a farsi iscrivere nel registro di commercio.
+<sup>1</sup> Approvati gli statuti e costituita la direzione, l’associazione è autorizzata a farsi iscrivere nel registro di commercio.
 
 <sup>2</sup> L’iscrizione è obbligatoria se per conseguire il suo fine l’associazione esercita uno stabilimento d’indole commerciale.
 
@@ -947,7 +947,7 @@ La fondazione può essere contestata dagli eredi o creditori del fondatore al pa
 
 L’autorità cantonale competente o, per le fondazioni soggette alla sorveglianza della Confederazione, il Consiglio federale[^art_85-1] può, sopra proposta dell’autorità di vigilanza e sentito l’organo superiore della fondazione, modificarne l’organismo, quando ciò sia urgentemente richiesto per la conservazione del patrimonio o per il mantenimento del fine.
 
-[^art_85-1]: Ora: il Dip. competente del CF (art. 47 della L del 21 marzo 1997 sull’organizzazione dell’amministrazione - RS 172.010). Contro le decisioni del Dip. e quelle delle autorità cantonali di vigilanza è ammissibile il ricorso al TF (art. 97 e segg. OG - RS 173.110).
+[^art_85-1]: Ora: il Dip. competente del CF (art. 47 della L del 21 marzo 1997 sull’organizzazione dell’amministrazione – RS 172.010). Contro le decisioni del Dip. e quelle delle autorità cantonali di vigilanza è ammissibile il ricorso al TF (art. 97 e segg. OG – RS 173.110).
 
 ###### II. Del fine
 
@@ -957,7 +957,7 @@ L’autorità cantonale competente o, per le fondazioni soggette alla sorveglian
 
 <sup>2</sup> Nelle stesse circostanze possono essere tolti o modificati gli oneri o le condizioni della fondazione che ne pregiudicano il fine.
 
-[^art_86-1]: Ora: il Dip. competente del CF (art. 61 cpv. 2 e 3 della L del 19 set. 1978 sull’organizzazione dell’amministrazione - RS 172.010). Contro le decisioni del Dip. e quelle delle autorità cantonali di vigilanza è ammissibile il ricorso al TF (art. 97 e segg. OG - RS 173.110).
+[^art_86-1]: Ora: il Dip. competente del CF (art. 61 cpv. 2 e 3 della L del 19 set. 1978 sull’organizzazione dell’amministrazione – RS 172.010). Contro le decisioni del Dip. e quelle delle autorità cantonali di vigilanza è ammissibile il ricorso al TF (art. 97 e segg. OG – RS 173.110).
 
 ##### E. Fondazioni di famiglia ed <br>ecclesiastiche
 
@@ -977,7 +977,7 @@ L’autorità cantonale competente o, per le fondazioni soggette alla sorveglian
 
 <sup>2</sup> Avviene per sentenza del giudice quando il fine sia diventato illecito od immorale.
 
-###### II. Diritto all’azione e cancellazione dal registro
+###### II. Diritto <br>all’azione e <br>cancellazione dal registro
 
 ###### Art. 89
 
@@ -1254,13 +1254,13 @@ Ove risulti che le condizioni del divorzio su richiesta comune non sono soddisfa
 
 ###### B. Divorzio su azione di un coniuge
 
-###### I. Dopo la sospensione della vita comune
+###### I. Dopo la <br>sospensione della vita <br>comune
 
 ###### Art. 114
 
 Un coniuge può domandare il divorzio se al momento della litispendenza o il giorno della sostituzione della richiesta con un’azione unilaterale i coniugi sono vissuti separati almeno da quattro anni.
 
-###### II. Rottura del vincolo coniugale
+###### II. Rottura del vincolo <br>coniugale
 
 ###### Art. 115
 
@@ -1342,7 +1342,7 @@ Quando un coniuge domanda il divorzio dopo sospensione della vita in comune o pe
 
 <sup>2</sup> Il giudice può rifiutare in tutto o in parte la divisione ove appaia manifestamente iniqua dal profilo della liquidazione del regime dei beni oppure della situazione economica dei coniugi dopo il divorzio.
 
-###### II. Dopo il sopraggiungere di un caso di previdenza o d’impossibilità della divisione
+###### II. Dopo il <br>sopraggiungere di un caso di previdenza o d’impossibilità della divisione
 
 ###### Art. 124
 
@@ -1482,7 +1482,7 @@ Il giudice può decidere che il contributo di mantenimento sia aumentato o ridot
 
 <sup>2</sup> La domanda di divorzio o di modifica della sentenza di divorzio da parte di un coniuge è pendente con l’introduzione dell’azione.
 
-###### C. Misure provvisionali durante la procedura di divorzio
+###### C. Misure <br>provvisionali durante la procedura di divorzio
 
 ###### Art. 137
 
@@ -1610,7 +1610,7 @@ La convenzione o la sentenza che fissa contributi di mantenimento deve menzionar
 
 <sup>2</sup> La convenzione sugli effetti patrimoniali del divorzio passata in giudicato può essere impugnata mediante domanda di revisione per vizi nella conclusione del contratto.
 
-###### II. In caso di divorzio su richiesta comune
+###### II. In caso di divorzio su <br>richiesta comune
 
 ###### Art. 149
 
@@ -1707,7 +1707,7 @@ I coniugi scelgono insieme l’abitazione coniugale.
 
 Nella scelta e nell’esercizio della propria professione od impresa ciascun coniuge usa riguardo nei confronti dell’altro e tiene conto del bene dell’unione coniugale.
 
-##### H. Negozi giuridici dei coniugi
+##### H. Negozi <br>giuridici dei coniugi
 
 ###### I. In genere
 
@@ -1781,7 +1781,7 @@ I Cantoni provvedono affinché, in caso di difficoltà matrimoniali, i coniugi p
 
 ###### Art. 175
 
-Un coniuge è autorizzato a sospendere la comunione domestica <br>sintanto che la convivenza pone in grave pericolo la sua personalità, la sua sicurezza economica o il bene della famiglia.
+Un coniuge è autorizzato a sospendere la comunione domestica sintanto che la convivenza pone in grave pericolo la sua personalità, la sua sicurezza economica o il bene della famiglia.
 
 ###### b. Organizzazione della vita separata
 
@@ -1825,7 +1825,7 @@ Se un coniuge non adempie il suo obbligo di mantenimento, il giudice può ordina
 
 #### Titolo sesto[^titolo_sesto_del_regime_dei_beni_fra_i_c-1]: Del regime dei beni fra i coniugi
 
-[^titolo_sesto_del_regime_dei_beni_fra_i_c-1]: Nuovo testo del titolo sesto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119). Vedi anche gli art. 9-11a del titolo finale, qui di seguito.
+[^titolo_sesto_del_regime_dei_beni_fra_i_c-1]: Nuovo testo del titolo sesto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119). Vedi anche gli art. 9–11a del titolo finale, qui di seguito.
 
 ##### Capo primo: Disposizioni generali
 
@@ -2267,7 +2267,7 @@ Il regime della comunione dei beni comprende i beni comuni e i beni propri di ci
 
 Sono considerati comuni tutti i beni di cui non sia provato che siano beni propri di un coniuge.
 
-###### B. Amministrazione e disposizione
+###### B. Amministrazione e <br>disposizione
 
 ###### I. Beni comuni
 
@@ -2374,7 +2374,7 @@ Il capitale ricevuto da un coniuge da un’istituzione di previdenza o per imped
 
 <sup>2</sup> Un debito grava la massa patrimoniale cui è materialmente connesso, ma nel dubbio i beni comuni.
 
-###### IV. Partecipazione al plusvalore
+###### IV. Partecipazione al <br>plusvalore
 
 ###### Art. 239
 
@@ -2388,7 +2388,7 @@ Per il valore dei beni comuni esistenti allo scioglimento del regime dei beni è
 
 ###### VI. Ripartizione
 
-###### 1. In caso di morte o di pattuizione di un altro regime dei beni
+###### 1. In caso di morte o di <br>pattuizione di un altro regime dei beni
 
 ###### Art. 241
 
@@ -2470,7 +2470,7 @@ Ciascun coniuge risponde per i propri debiti con tutta la sua sostanza.
 
 <sup>2</sup> Il coniuge debitore può tuttavia chiedere dilazioni qualora il pagamento di debiti pecuniari o la restituzione di cose gli arrecasse serie difficoltà tali da mettere in pericolo l’unione coniugale; se le circostanze lo giustificano, dovrà fornire garanzie.
 
-###### D. Attribuzione in caso di comproprietà
+###### D. Attribuzione in caso di <br>comproprietà
 
 ###### Art. 251
 
@@ -2758,7 +2758,7 @@ Il minorenne può essere adottato quando i futuri genitori adottivi gli abbiano 
 
 [^art_264b-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653 2663; FF 1971 II 85).
 
-###### IV. Età e consenso dell’adottando
+###### IV. Età e <br>consenso dell’adottando
 
 ###### Art. 265[^art_265-1]
 
@@ -3599,7 +3599,7 @@ La procedura è stabilita dal diritto cantonale, riservate le seguenti norme:
 
 <sup>1</sup> L’affiliante abbisogna di un’autorizzazione dell’autorità tutoria o di un altro ufficio del suo domicilio designato dal diritto cantonale e soggiace alla loro vigilanza.
 
-1bisSe un affiliando viene accolto a scopo di futura adozione, è competente un’unica autorità cantonale.[^art_316-2]
+<sup>1bis</sup> Se un affiliando viene accolto a scopo di futura adozione, è competente un’unica autorità cantonale.[^art_316-2]
 
 <sup>2</sup> Il Consiglio federale emana norme esecutive.
 
@@ -4776,7 +4776,7 @@ Il tutore ed i membri delle autorità di tutela devono, nell’adempimento del l
 
 <sup>2</sup> …[^art_431-2]
 
-[^art_431-1]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
+[^art_431-1]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
 [^art_431-2]: Abrogato dal n. I 1 della LF del 7 ott. 1994 (RU 1995 1126; FF 1993 I 921).
 
 ###### B. Condannati
@@ -7205,7 +7205,12 @@ Nei casi in cui il valore della costruzione superi manifestamente quello del suo
 
 <sup>1</sup> Ove alcuno collochi piante di altrui proprietà nel proprio fondo o piante proprie nel fondo altrui, ne derivano gli stessi diritti ed obblighi come se si trattasse dell’impiego di materiale di costruzione o di costruzioni mobiliari.
 
-<sup>2</sup> È vietata la costituzione di servitù analoghe ai diritti di superficie su piante e selve.
+<sup>2</sup> Una servitù analoga al diritto di superficie su singole piante e piantagioni può essere costituita per un minimo di dieci e un massimo di 100 anni.[^art_678-1]
+
+<sup>3</sup> Il proprietario gravato può, prima della scadenza della durata pattuita, esigere il riscatto della servitù se ha concluso un contratto d’affitto sull’utilizzazione del suolo con il titolare della servitù e se tale contratto viene sciolto. Il giudice determina le conseguenze patrimoniali apprezzando tutte le circostanze.[^art_678-2]
+
+[^art_678-1]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4121 4122; FF 2002 4208).
+[^art_678-2]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4121 4122; FF 2002 4208).
 
 ###### V. Responsabilità del proprietario
 
@@ -8098,6 +8103,10 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 <sup>1</sup> L’usufrutto può essere costituito sopra beni mobili, fondi, diritti o un’intera sostanza.
 
 <sup>2</sup> Esso attribuisce all’usufruttuario il pieno godimento della cosa, salvo contraria disposizione.
+
+<sup>3</sup> L’esercizio dell’usufrutto su un fondo può anche essere limitato a una determinata parte di un edificio o del fondo.[^art_745-1]
+
+[^art_745-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4121 4122; FF 2002 4208).
 
 ###### II. Costituzione
 
@@ -9931,7 +9940,7 @@ Chi in buona fede ha ricevuto una cosa mobile a titolo di proprietà o di un dir
 
 ###### Art. 935
 
-<sup>1</sup> Il denaro ed i titoli al portatore non possono essere rivendicati contro il detentore di buona fede, anche se il precedente possessore ne sia stato privato contro la sua volontà.
+Il denaro ed i titoli al portatore non possono essere rivendicati contro il detentore di buona fede, anche se il precedente possessore ne sia stato privato contro la sua volontà.
 
 ###### d. Mala fede
 
@@ -10378,7 +10387,7 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 ###### Art. 973
 
-1°°Chi in buona fede, riferendosi ad un’iscrizione nel registro, ha acquistato una proprietà od altri diritti reali, dev’essere protetto nel suo acquisto.
+<sup>1</sup> Chi in buona fede, riferendosi ad un’iscrizione nel registro, ha acquistato una proprietà od altri diritti reali, dev’essere protetto nel suo acquisto.
 
 <sup>2</sup> La presente disposizione non si applica ai confini dei fondi compresi nei territori interessati da spostamenti di terreno permanenti designati tali dai Cantoni.[^art_973-1]
 
