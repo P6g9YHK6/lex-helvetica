@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20030801/it"
-version_date: "2003-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20040208/it"
+version_date: "2004-02-08"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,9 +13,9 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 15 luglio 2003)
+del 18 aprile 1999 (Stato 11 maggio 2004)
 
-Preambolo
+## Preambolo
 
 In nome di Dio Onnipotente,
 
@@ -31,9 +31,9 @@ Coscienti delle acquisizioni comuni nonché delle loro responsabilità verso le 
 
 Consci che libero è soltanto chi usa della sua libertà e che la forza di un popolo si commisura al benessere dei più deboli dei suoi membri,
 
-*si sono dati la presente Costituzione*[^preamble-1]*:*
+*si sono dati la presente Costituzione*[^preambolo-1]*:*
 
-[^preamble-1]: Accettata nella votazione popolare del 18 aprile 1999 (DF del 18 dic. 1998, DCF dell’11 ago. 1999 – RU 1999 2556; FF 1997 I 1, 1999 151 4968).
+[^preambolo-1]: Accettata nella votazione popolare del 18 aprile 1999 (DF del 18 dic. 1998, DCF dell’11 ago. 1999 – RU 1999 2556; FF 1997 I 1, 1999 151 4968).
 
 ## Titolo primo: Disposizioni generali
 
@@ -322,7 +322,7 @@ La libertà dell’arte è garantita.
 - c. la famiglia sia promossa e protetta quale comunità di adulti e bambini;
 - d. le persone abili al lavoro possano provvedere al proprio sostentamento con un lavoro a condizioni adeguate;
 - e. ognuno possa trovare, per sé stesso e per la sua famiglia, un’abitazione <br>adeguata e a condizioni sopportabili;
-- f. i fanciulli e gli adolescenti nonché le persone in età lavorativa possano istruirsi e perfezionarsi secondo le loro capacità;
+- f. i fanciulli e gli adolescenti nonché le persone in età lavorativa possano <br>istruirsi e perfezionarsi secondo le loro capacità;
 - g. i fanciulli e gli adolescenti siano aiutati nel loro sviluppo, cosicché diventino persone indipendenti e socialmente responsabili, e sostenuti nella loro integrazione sociale, culturale e politica.
 
 <sup>2</sup> La Confederazione e i Cantoni si adoperano affinché ognuno sia assicurato contro le conseguenze economiche della vecchiaia, dell’invalidità, della malattia, <br>dell’infortunio, della disoccupazione, della maternità, dell’orfanità e della vedovanza.
@@ -591,7 +591,7 @@ La Confederazione e i Cantoni operano a favore di un rapporto durevolmente equil
 
 #### Art. 74 Protezione dell’ambiente
 
-<sup>1</sup> La Confederazione emana prescrizioni sulla protezione dell’uomo e del suo ambiente naturale da effetti nocivi o molesti.
+<sup>1</sup> La Confederazione emana prescrizioni sulla protezione dell’uomo e del suo <br>ambiente naturale da effetti nocivi o molesti.
 
 <sup>2</sup> Si adopera per impedire tali effetti. I costi delle misure di prevenzione e rimozione sono a carico di chi li ha causati.
 
@@ -824,7 +824,7 @@ La legislazione nel campo dell’energia nucleare compete alla Confederazione.
 
 <sup>2</sup> La Banca nazionale svizzera, in quanto banca centrale indipendente, conduce una politica monetaria nell’interesse generale del Paese; è amministrata con la collaborazione e sotto la vigilanza della Confederazione.
 
-<sup>3</sup> La Banca nazionale costituisce sufficienti riserve monetarie attingendo ai suoi proventi; parte di tali riserve è costituita in oro.
+<sup>3</sup> La Banca nazionale costituisce sufficienti riserve monetarie attingendo ai suoi <br>proventi; parte di tali riserve è costituita in oro.
 
 <sup>4</sup> L’utile netto della Banca nazionale spetta per almeno due terzi ai Cantoni.
 
@@ -858,7 +858,7 @@ La legislazione nel campo dell’energia nucleare compete alla Confederazione.
 
 ##### Art. 103 Politica strutturale*
 
-La Confederazione può sostenere le regioni del Paese economicamente minacciate nonché promuovere rami economici e professioni che, nonostante le misure di solidarietà che si possono ragionevolmente esigere da loro, non riescono ad assicurare la propria esistenza. Se necessario, può derogare al principio della libertà economica.
+La Confederazione può sostenere le regioni del Paese economicamente minacciate nonché promuovere rami economici e professioni che, nonostante le misure di solidarietà che si possono ragionevolmente esigere da loro, non riescono ad assicurare la <br>propria esistenza. Se necessario, può derogare al principio della libertà economica.
 
 ##### Art. 104 Agricoltura
 
@@ -959,7 +959,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 
 <sup>3</sup> L’assicurazione è finanziata:
 
-- a. con i contributi degli assicurati; la metà dei contributi dei dipendenti è a carico del datore di lavoro;
+- a. con i contributi degli assicurati; la metà dei contributi dei dipendenti è a <br>carico del datore di lavoro;
 - b. con prestazioni finanziarie della Confederazione e, per quanto la legge lo preveda, dei Cantoni.
 
 <sup>4</sup> Le prestazioni della Confederazione e dei Cantoni assommano insieme a non oltre la metà delle spese.
@@ -976,7 +976,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 
 <sup>2</sup> In tale ambito si attiene ai principi seguenti:
 
-- a. la previdenza professionale, insieme con l’assicurazione vecchiaia, superstiti e invalidità, deve rendere possibile l’adeguata continuazione del tenore di vita abituale;
+- a. la previdenza professionale, insieme con l’assicurazione vecchiaia, superstiti e invalidità, deve rendere possibile l’adeguata continuazione del tenore di <br>vita abituale;
 - b. la previdenza professionale è obbligatoria per i dipendenti; la legge può <br>prevedere eccezioni;
 - c. i datori di lavoro assicurano i dipendenti presso un istituto previdenziale; per quanto necessario, la Confederazione offre loro la possibilità di assicurare i lavoratori presso un istituto di previdenza federale;
 - d. chi esercita un’attività indipendente può assicurarsi facoltativamente presso un istituto di previdenza;
@@ -1043,7 +1043,7 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 - a. tutti i tipi di clonazione e gli interventi nel patrimonio genetico di cellule germinali e embrioni umani sono inammissibili;
 - b. il patrimonio germinale e genetico non umano non può essere trasferito nel patrimonio genetico umano né fuso con quest’ultimo;
 - c. le tecniche di procreazione assistita possono essere applicate solo quando non vi sono altri modi per curare l’infecondità o per ovviare al pericolo di trasmissione di malattie gravi, non però per preformare determinati caratteri nel nascituro o a fini di ricerca; la fecondazione di oociti umani fuori del corpo della donna è permessa solo alle condizioni stabilite dalla legge; fuori del corpo della donna possono essere sviluppati in embrioni solo tanti oociti umani quanti se ne possono trapiantare immediatamente;
-- d. la donazione di embrioni e ogni altra forma di maternità sostitutiva sono inammissibili;
+- d. la donazione di embrioni e ogni altra forma di maternità sostitutiva sono <br>inammissibili;
 - e. non può essere fatto commercio di patrimonio germinale umano né di <br>prodotti da embrioni;
 - f. il patrimonio genetico di una persona può essere analizzato, registrato o rivelato soltanto con il suo consenso o in base a una prescrizione legale;
 - g. ognuno ha accesso ai suoi dati genetici.
@@ -1094,7 +1094,17 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 - b. per migliorie nell’esecuzione delle pene e delle misure;
 - c. per istituzioni dove vengono eseguite misure educative nei confronti di <br>fanciulli, adolescenti e giovani adulti.
 
-[^art_123diritto-1]: Accettato nella votazione popolare del 12 mar. 2000 e in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148 3147; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^art_123diritto-1]: Accettato nella votazione popolare del 12 mar. 2000 ed in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148 3147; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+
+##### Art. 123*a*[^art_123a-1]
+
+<sup>1</sup> Considerato il forte rischio di ricaduta, il criminale sessuomane o violento che nelle perizie necessarie alla formulazione della sentenza è stato definito estremamente pericoloso e classificato come refrattario alla terapia deve essere internato a vita. Liberazioni anticipate e permessi di libera uscita sono esclusi.
+
+<sup>2</sup> È possibile redigere nuove perizie solo qualora nuove conoscenze scientifiche permettano di dimostrare che il criminale può essere curato e dunque non rappresenta più alcun pericolo per la collettività. Se sulla base di queste nuove perizie è posta fine all’internamento, la responsabilità per una ricaduta è assunta dall’autorità che ha posto fine all’internamento.
+
+<sup>3</sup> Tutte le perizie necessarie al giudizio del criminale sessuomane o violento devono essere redatte da almeno due periti esperti reciprocamente indipendenti e tenendo conto di tutti gli elementi importanti per il giudizio.
+
+[^art_123a-1]: Accettato nella votazione popolare dell’8 feb. 2004 (DF del 20 giu. 2003, DCF del 21 apr. 2004 – RU 2004 2341; FF 2000 2947, 2001 3063, 2003 3833, 2004 1935).
 
 ##### Art. 124 Aiuto alle vittime di reati
 
@@ -1132,7 +1142,7 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 <sup>1</sup> La Confederazione può riscuotere un’imposta diretta:
 
-- a. sul reddito delle persone fisiche, con un’aliquota massima dell’11,5 per cento;
+- a. sul reddito delle persone fisiche, con un’aliquota massima dell’11,5 per <br>cento;
 - b. sul reddito netto delle persone giuridiche, con un’aliquota massima del 9,8 per cento;
 - c. sul capitale e sulle riserve delle persone giuridiche, con un’aliquota massima dello 0,825 per mille.
 
@@ -1243,9 +1253,9 @@ I partiti partecipano alla formazione dell’opinione e della volontà popolari.
 
 <sup>5</sup> …
 
-<sup>6</sup> Popolo e Cantoni votano nel contempo sull’iniziativa e sul controprogetto. I votanti possono approvare entrambi i testi. ...
+<sup>6</sup> Popolo e Cantoni votano nel contempo sull’iniziativa e sul controprogetto. ...
 
-[^art_139-2]: Queste disposizioni restano per il momento applicabili e l’iniziativa presentata in forma di proposta generica è ancora possibile (vedi cifra II del DF 19 giu. 2003 – RU 2003 1853).
+[^art_139-2]: Queste disposizioni restano per il momento applicabili e l’iniziativa presentata in forma di proposta generica è ancora possibile (vedi cifra II del DF 19 giu. 2003 – RU 2003 1953).
 
 #### Art. 139*a*[^art_139a-1]
 
@@ -1434,7 +1444,7 @@ Le sedute delle Camere sono pubbliche. La legge può prevedere eccezioni.
 <sup>3</sup> Richiedono tuttavia il consenso della maggioranza dei membri di ciascuna Camera:
 
 - a. la dichiarazione dell’urgenza di leggi federali;
-- b. le disposizioni in materia di sussidi contenute in leggi e decreti federali di obbligatorietà generale nonché i crediti d’impegno e le dotazioni finanziarie implicanti nuove spese uniche di oltre 20 milioni di franchi o nuove spese ricorrenti di oltre 2 milioni di franchi;
+- b. le disposizioni in materia di sussidi contenute in leggi e decreti federali di obbligatorietà generale nonché i crediti d’impegno e le dotazioni finanziarie implicanti nuove spese uniche di oltre 20 milioni di franchi o nuove spese <br>ricorrenti di oltre 2 milioni di franchi;
 - c. [^art_159quorum-1] l’aumento delle uscite totali in caso di fabbisogno finanziario eccezionale ai sensi dell’articolo 126 capoverso 3.
 
 <sup>4</sup> L’Assemblea federale può adeguare al rincaro mediante ordinanza gli importi di cui al capoverso 3 lettera b.[^art_159quorum-2]
@@ -1646,7 +1656,7 @@ Il Consiglio federale sottopone all’Assemblea federale disegni di atti legisla
 
 <sup>2</sup> Approva gli atti normativi dei Cantoni laddove l’esecuzione del diritto federale lo richieda.
 
-<sup>3</sup> Può sollevare reclamo contro i trattati intercantonali o contro quelli dai Cantoni con l’estero.
+<sup>3</sup> Può sollevare reclamo contro i trattati intercantonali o contro quelli conclusi dai Cantoni con l’estero.
 
 <sup>4</sup> Provvede all’osservanza del diritto federale nonché delle costituzioni cantonali e dei trattati intercantonali e prende le misure necessarie.
 
@@ -1782,7 +1792,7 @@ Il trasferimento del trasporto merci di transito dalla strada alla ferrovia deve
 
 - a. fino all’entrata in vigore della tassa sul traffico pesante commisurata alle prestazioni o al consumo di cui all’articolo 85, utilizzare l’intero prodotto della tassa forfetaria sul traffico pesante di cui all’articolo 196 numero 2 e, a tal fine, al massimo raddoppiare le aliquote;
 - b. utilizzare al massimo due terzi del prodotto della tassa sul traffico pesante commisurata alle prestazioni o al consumo di cui all’articolo 85;
-- c. utilizzare fondi provenienti dall’imposta sugli oli minerali di cui all’articolo 86 capoverso 3 lettera b per coprire nella misura del 25 per cento le spese globali per le linee di base della NFTA;
+- c. utilizzare fondi provenienti dall’imposta sugli oli minerali di cui all’articolo 86 capoverso 3 lettera b per coprire nella misura del 25 per cento le <br>spese globali per le linee di base della NFTA;
 - d. prelevare fondi sul mercato dei capitali, ma al massimo fino a concorrenza del 25 per cento delle spese globali della NFTA, di Ferrovia 2000 e del <br>raccordo della Svizzera orientale e occidentale alla rete ferroviaria europea ad alta velocità;
 - e. aumentare di 0,1 punti percentuali tutte le aliquote dell’imposta sul valore aggiunto (supplemento compreso) di cui all’articolo 196 numero 14, stabilite secondo l’articolo 130;
 - f. avvalersi di possibili sistemi di finanziamento comportanti un contributo complementare privato o realizzato grazie a organizzazioni internazionali.
@@ -1828,7 +1838,7 @@ Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i
 
 <sup>1</sup> Sino all’entrata in vigore della nuova legislazione federale, il Consiglio federale disciplina i particolari.
 
-<sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi secondo l’articolo 18 capoverso 2 della legge sul lavoro[^art_196disposizioni-3].
+<sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi <br>secondo l’articolo 18 capoverso 2 della legge del 13 marzo 1944[^art_196disposizioni-3] sul lavoro.
 
 10\. Disposizione transitoria dell’art. 112 (Assicurazione per la vecchiaia, <br>i superstiti e l’invalidità)
 
@@ -1859,7 +1869,7 @@ Gli assicurati che appartengono alla generazione d’entrata e che non dispongon
 
 <sup>8</sup> Le Camere federali decidono in merito alle proposte del Consiglio federale durante la stessa sessione e pongono in vigore la loro decisione conformemente all’articolo 165 della Costituzione federale; esse sono vincolate dall’importo di risparmio fissato dal Consiglio federale conformemente al capoverso 6.
 
-<sup>9</sup> Se, nell’ambito di un esercizio ulteriore, l’eccedenza di uscite supera nuovamente del 2 per cento le entrate, l’importo eccedentario va ricondotto a questo tasso nel corso dell’esercizio successivo. Se la congiuntura economica lo richiede, l’Assemblea federale può, mediante ordinanza, prorogare il termine di due anni al massimo. Per il resto, si applica la procedura di cui ai capoversi 4-8.
+<sup>9</sup> Se, nell’ambito di un esercizio ulteriore, l’eccedenza di uscite supera nuovamente del 2 per cento le entrate, l’importo eccedentario va ricondotto a questo tasso nel corso dell’esercizio successivo. Se la congiuntura economica lo richiede, l’Assemblea federale può, mediante ordinanza, prorogare il termine di due anni al massimo. Per il resto, si applica la procedura di cui ai capoversi 4–8.
 
 <sup>10</sup> La presente disposizione resta in vigore sino alla sua sostituzione tramite misure costituzionali volte a limitare il disavanzo e l’indebitamento.
 
@@ -1902,18 +1912,18 @@ La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2006
     - – derrate alimentari solide e liquide, escluse le bevande alcoliche,
     - – bestiame, pollame, pesce,
     - – cereali,
-    - – semenze, tubercoli e cipolle da piantare, piante vive, germogli, innesti, nonché fiori recisi e rami, anche in mazzi, corone e arrangiamenti similari,
+    - – semenze, tubercoli e cipolle da piantare, piante vive, germogli, <br>innesti, nonché fiori recisi e rami, anche in mazzi, corone e arrangiamenti similari,
     - – foraggi, acidi destinati all’insilamento, strami, concimi e preparazioni per la protezione delle piante,
     - – medicinali,
     - – giornali, riviste e libri, nonché altri stampati nella misura stabilita dal Consiglio federale;
-  - 2. al 2,0 per cento sulle prestazioni degli enti radiotelevisivi, escluse quelle di natura commerciale;
-  - 3. al 6,5 per cento sulle forniture e l’importazione di altri beni, nonché sugli altri servizi assoggettati all’imposta;
+  - 2. al 2,0 per cento sulle prestazioni degli enti radiotelevisivi, escluse <br>quelle di natura commerciale;
+  - 3. al 6,5 per cento sulle forniture e l’importazione di altri beni, nonché <br>sugli altri servizi assoggettati all’imposta;
 - f. l’imposta è calcolata sulla controprestazione; se non vi è controprestazione o se si tratta di importazione, sul valore del bene o del servizio;
 - g. l’imposta è dovuta:
   - 1. dal contribuente che effettua una transazione imponibile,
   - 2. dal destinatario del servizio in provenienza dall’estero, purché il costo complessivo superi 10 000 franchi all’anno,
   - 3. dalla persona che per l’importazione di un bene è assoggettata al dazio doganale o tenuta a fare una dichiarazione in dogana;
-- h. il contribuente deve l’imposta sulla cifra d’affari imponibile; se destina i beni o i servizi che gli sono stati forniti a transazioni imponibili in Svizzera o all’estero, nel suo conteggio può dedurre a titolo di imposta precedente:
+- h. il contribuente deve l’imposta sulla cifra d’affari imponibile; se destina i <br>beni o i servizi che gli sono stati forniti a transazioni imponibili in Svizzera o all’estero, nel suo conteggio può dedurre a titolo di imposta precedente:
   - 1. l’imposta che gli è stata addossata da altri contribuenti e
   - 2. l’imposta pagata al momento dell’importazione dei beni o dell’acquisizione dei servizi in provenienza dall’estero,
   - 3. il 2,0 per cento del prezzo dei prodotti naturali che ha acquistato da imprese non assoggettate all’imposta secondo la lettera d numero 3.
@@ -1955,37 +1965,41 @@ Fino all’entrata in vigore del nuovo ordinamento della perequazione finanziari
 
 Data dell’entrata in vigore: 1 gennaio 2000[^art_197disposizioni-3]
 
-Disposizioni finali del Decreto federale 18 dicembre 1998
+[^art_197disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
+[^art_197disposizioni-2]: RS 0.120
+[^art_197disposizioni-3]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784)
+
+### Disposizioni finali del Decreto federale 18 dicembre 1998
 
 II
 
-<sup>1</sup> La Costituzione federale della Confederazione Svizzera del 29 maggio 1874[^art_197disposizioni-4] è abrogata.
+1 La Costituzione federale della Confederazione Svizzera del 29 maggio 1874[^disposizioni_finali_del_decreto_federale-1] è abrogata.
 
-<sup>2</sup> Le seguenti disposizioni della Costituzione federale abrogata che devono essere trasposte a livello di legge rimangono nondimeno applicabili fino all’entrata in vigore delle pertinenti disposizioni legislative:
+2 Le seguenti disposizioni della Costituzione federale abrogata che devono essere trasposte a livello di legge rimangono nondimeno applicabili fino all’entrata in vigore delle pertinenti disposizioni legislative:
 
-a. Art. 32quater cpv. 6[^art_197disposizioni-5]
+a. Art. 32quater cpv. 6[^disposizioni_finali_del_decreto_federale-2]
 
 Per le bevande spiritose sono vietati il commercio ambulante e ogni forma di vendita girovaga.
 
-b. Art. 36quinquies cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo[^art_197disposizioni-6]
+b. Art. 36quinquies cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo[^disposizioni_finali_del_decreto_federale-3]
 
-<sup>1</sup> La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 <br>tonnellate. ...
+1 La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 <br>tonnellate. ...
 
-<sup>2</sup> ... [Il Consiglio federale] Può esentare dalla tassa determinati veicoli e prevedere disposizioni speciali, segnatamente per gli spostamenti nelle zone di confine. Queste disposizioni non devono privilegiare i veicoli immatricolati all’estero. Il Consiglio federale può prevedere multe in casi di contravvenzione. I Cantoni prelevano la <br>tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle prescrizioni per tutti i veicoli.
+2 ... [Il Consiglio federale] Può esentare dalla tassa determinati veicoli e prevedere disposizioni speciali, segnatamente per gli spostamenti nelle zone di confine. Queste disposizioni non devono privilegiare i veicoli immatricolati all’estero. Il Consiglio federale può prevedere multe in casi di contravvenzione. I Cantoni prelevano la <br>tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle prescrizioni per tutti i veicoli.
 
-<sup>4</sup> ... Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
+4 ... Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
 
-c. Art. 121bis cpv. 1, 2 e 3 primo e secondo periodo[^art_197disposizioni-7]
+c. Art. 121bis cpv. 1, 2 e 3 primo e secondo periodo[^disposizioni_finali_del_decreto_federale-4]
 
-<sup>1</sup> Se l’Assemblea federale adotta un controprogetto, ai votanti sono poste sulla stessa scheda tre domande. Ogni votante può dichiarare senza riserve:
+1 Se l’Assemblea federale adotta un controprogetto, ai votanti sono poste sulla stessa scheda tre domande. Ogni votante può dichiarare senza riserve:
 
 - 1. se preferisce l’iniziativa popolare al diritto vigente;
 - 2. se preferisce il controprogetto al diritto vigente;
 - 3. quale dei due testi dovrà entrare in vigore nel caso in cui Popolo e Cantoni li abbiano preferiti entrambi al diritto vigente.
 
-<sup>2</sup> La maggioranza assoluta è accertata separatamente per ogni domanda. Non è tenuto conto delle domande lasciate senza risposta.
+2 La maggioranza assoluta è accertata separatamente per ogni domanda. Non è tenuto conto delle domande lasciate senza risposta.
 
-<sup>3</sup> Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. ...
+3 Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. ...
 
 III
 
@@ -1993,9 +2007,9 @@ L’Assemblea federale adeguerà formalmente alla nuova Costituzione federale le
 
 IV
 
-<sup>1</sup> Il presente decreto sottostà al voto del Popolo e dei Cantoni.
+1 Il presente decreto sottostà al voto del Popolo e dei Cantoni.
 
-<sup>2</sup> L’Assemblea federale ne determina l’entrata in vigore.
+2 L’Assemblea federale ne determina l’entrata in vigore.
 
 Indice analitico
 
@@ -2582,6 +2596,8 @@ Creatura 120
 
 Creazione di occasioni di lavoro 100
 
+Criminale sessuomane o violento 123*a*
+
 Cultura 69
 
 Cure 41
@@ -2705,7 +2721,7 @@ Diritto
 - – di voto in materia cantonale e comunale 39
 - – in generale 5
 - – internazionale 5, 139, 139*a*, 141*a*, 191, 193, 194
-- – penale 123
+- – penale 123, 123*a*
 
 Diritto federale
 
@@ -3147,6 +3163,8 @@ Interdizione 136
 Interesse, pubblico 5, 36
 
 Interessi dei Cantoni 45, 54, 55
+
+Internato a vita 123*a*
 
 Interventi su animali vivi 80
 
@@ -4328,10 +4346,7 @@ Zugo 1
 
 Zurigo 1
 
-[^art_197disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
-[^art_197disposizioni-2]: RS 0.120
-[^art_197disposizioni-3]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784)
-[^art_197disposizioni-4]: [RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II 1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^art_197disposizioni-5]: Art. 105
-[^art_197disposizioni-6]: Art. 86 cpv. 2
-[^art_197disposizioni-7]: Art. 139 cpv. 6
+[^disposizioni_finali_del_decreto_federale-1]: [RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II 1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+[^disposizioni_finali_del_decreto_federale-2]: Art. 105
+[^disposizioni_finali_del_decreto_federale-3]: Art. 86 cpv. 2
+[^disposizioni_finali_del_decreto_federale-4]: Art. 139 cpv. 6

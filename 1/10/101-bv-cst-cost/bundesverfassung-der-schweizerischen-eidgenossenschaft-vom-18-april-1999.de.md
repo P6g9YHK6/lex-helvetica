@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20030801/de"
-version_date: "2003-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20040208/de"
+version_date: "2004-02-08"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,9 +13,9 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 15. Juli 2003)
+vom 18. April 1999 (Stand am 11. Mai 2004)
 
-Präambel
+## Präambel
 
 Im Namen Gottes des Allmächtigen!
 
@@ -31,9 +31,9 @@ im Bewusstsein der gemeinsamen Errungenschaften und der Verantwortung gegenüber
 
 gewiss, dass frei nur ist, wer seine Freiheit gebraucht, und dass die Stärke des Volkes sich misst am Wohl der Schwachen,
 
-geben sich folgende Verfassung[^preamble-1]:
+geben sich folgende Verfassung[^präambel-1]:
 
-[^preamble-1]: Angenommen in der Volksabstimmung vom 18. April 1999 (BB vom 18. Dez. 1998, BRB vom 11. Aug. 1999 – AS 1999 2556; BBl 1997 I 1, 1999 162 5986).
+[^präambel-1]: Angenommen in der Volksabstimmung vom 18. April 1999 (BB vom 18. Dez. 1998, BRB vom 11. Aug. 1999 – AS 1999 2556; BBl 1997 I 1, 1999 162 5986).
 
 ## 1. Titel: Allgemeine Bestimmungen
 
@@ -1098,6 +1098,16 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 
 [^art_123strafrecht-1]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. April 2003 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 – AS 2002 3148 3147; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
 
+##### Art. 123*a*[^art_123a-1]
+
+<sup>1</sup> Wird ein Sexual- oder Gewaltstraftäter in den Gutachten, die für das Gerichtsurteil nötig sind, als extrem gefährlich erachtet und nicht therapierbar eingestuft, ist er wegen des hohen Rückfallrisikos bis an sein Lebensende zu verwahren. Frühzeitige Entlassung und Hafturlaub sind ausgeschlossen.
+
+<sup>2</sup> Nur wenn durch neue, wissenschaftliche Erkenntnisse erwiesen wird, dass der Täter geheilt werden kann und somit keine Gefahr mehr für die Öffentlichkeit darstellt, können neue Gutachten erstellt werden. Sollte auf Grund dieser neuen Gutachten die Verwahrung aufgehoben werden, so muss die Haftung für einen Rückfall des Täters von der Behörde übernommen werden, die die Verwahrung aufgehoben hat.
+
+<sup>3</sup> Alle Gutachten zur Beurteilung der Sexual- und Gewaltstraftäter sind von mindestens zwei voneinander unabhängigen, erfahrenen Fachleuten unter Berücksichtigung aller für die Beurteilung wichtigen Grundlagen zu erstellen.
+
+[^art_123a-1]: Angenommen in der Volksabstimmung vom 8. Febr. 2004 (BB vom 20. Juni 2003, BRB vom 21. April 2004 – AS 2004 2341; BBl 2000 3336, 2001 3433, 2003 4434, 2004 2199).
+
 ##### Art. 124 Opferhilfe
 
 Bund und Kantone sorgen dafür, dass Personen, die durch eine Straftat in ihrer körperlichen, psychischen oder sexuellen Unversehrtheit beeinträchtigt worden sind, Hilfe erhalten und angemessen entschädigt werden, wenn sie durch die Straftat in wirtschaftliche Schwierigkeiten geraten.
@@ -1180,11 +1190,13 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 [^art_131besondere-1]: * Mit Übergangsbestimmung
 
-#### Art. 132 Stempelsteuer und Verrechnungssteuer*
+#### Art. 132 Stempelsteuer und Verrechnungssteuer[^art_132stempelsteuer-1]*
 
 <sup>1</sup> Der Bund kann auf Wertpapieren, auf Quittungen von Versicherungsprämien und auf anderen Urkunden des Handelsverkehrs eine Stempelsteuer erheben; ausgenommen von der Stempelsteuer sind Urkunden des Grundstück- und Grundpfandverkehrs.
 
 <sup>2</sup> Der Bund kann auf dem Ertrag von beweglichem Kapitalvermögen, auf Lotteriegewinnen und auf Versicherungsleistungen eine Verrechnungssteuer erheben.
+
+[^art_132stempelsteuer-1]: * Mit Übergangsbestimmung
 
 #### Art. 133 Zölle
 
@@ -1759,6 +1771,7 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 |  |  |  |  | Fr. |
 |  |  | – | über 3,5 bis 12 t | 650 |
 |  |  | – | über 12 bis 18 t | 2000 |
+|  |  |  |  | Fr. |
 |  |  | – | über 18 bis 26 t | 3000 |
 |  |  | – | über 26 t | 4000 |
 |  | b. | für Anhänger von |  |  |
@@ -1833,7 +1846,7 @@ Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfass
 
 <sup>1</sup> Bis zum Inkrafttreten der geänderten Bundesgesetzgebung regelt der Bundesrat die Einzelheiten.
 
-<sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes[^art_196-3] nicht angerechnet.
+<sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964[^art_196-3] nicht angerechnet.
 
 10\. Übergangsbestimmung zu Art. 112 (Alters, Hinterlassenen- und Invalidenversicherung)
 
@@ -1964,7 +1977,7 @@ Datum des Inkrafttretens: 1. Januar 2000[^art_197-3]
 [^art_197-2]: SR 0.120
 [^art_197-3]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
 
-## Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
+### Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 
 II
 
@@ -2008,7 +2021,7 @@ IV
 
 Sachverzeichnis
 
-Die arabische Zahlen beziehen sich auf die Artikelnummern, römische Ziffern auf die Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998.
+Die arabischen Zahlen beziehen sich auf die Artikelnummern, römische Ziffern auf die Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998.
 
 Die Hinweise sind bloss informell und haben keine rechtliche Verbindlichkeit.
 
@@ -3784,6 +3797,8 @@ Selbstvorsorge 111
 
 Sessionen 151
 
+Sexual- und Gewaltstraftäter 123a
+
 Sicherheit
 
 - – allgemein 2, 57, 121, 173, 185
@@ -3912,7 +3927,7 @@ Störung der Ordnung in einem Kanton 52
 
 Strafgericht des Bundes 191a
 
-Straf- und Massnahmenvollzug 123
+Straf- und Massnahmenvollzug 123, 123a
 
 Strafprozessrecht 123
 
@@ -3938,7 +3953,7 @@ Streik 28
 
 <br>Streitigkeiten
 
-- – zwischen Arbeitnehmern und Arbeit- <br>gebern 28
+- – zwischen Arbeitnehmern und Arbeitgebern 28
 - – zwischen Bund und Kantonen oder <br>zwischen Kantonen 44, 189
 
 Streitwertgrenze
@@ -4205,6 +4220,8 @@ Vertrieb von Kriegsmaterial 107
 Verursacher von Umwelteinwirkungen 74
 
 Verurteilung 32
+
+Verwahrung 123a
 
 Verwaisung 41
 

@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20030801/fr"
-version_date: "2003-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20040208/fr"
+version_date: "2004-02-08"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,9 +13,9 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 15 juillet 2003)
+du 18 avril 1999 (Etat le 11 mai 2004)
 
-Préambule
+## Préambule
 
 Au nom de Dieu Tout-Puissant!
 
@@ -31,9 +31,9 @@ Conscients des acquis communs et de leur devoir d’assumer leurs responsabilit�
 
 Sachant que seul est libre qui use de sa liberté et que la force de la communauté <br>se mesure au bien-être du plus faible de ses membres,
 
-Arrêtent la Constitution[^preamble-1] que voici:
+Arrêtent la Constitution[^préambule-1] que voici:
 
-[^preamble-1]: Accepté en votation populaire du 18 avril 1999 (AF du 18 déc. 1998, ACF du 11 août 1999 – RO 1999 2556; FF 1997 I 1, 1999 176 5306).
+[^préambule-1]: Accepté en votation populaire du 18 avril 1999 (AF du 18 déc. 1998, ACF du 11 août 1999 – RO 1999 2556; FF 1997 I 1, 1999 176 5306).
 
 ## Titre premier: Dispositions générales
 
@@ -1096,6 +1096,16 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 
 [^art_123droit-1]: Accepté en votation populaire du 12 mars 2000 et en vigueur depuis le 1er avril 2003 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002 – RO 2002 3148 3147; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
 
+##### Art. 123*a*[^art_123a-1]
+
+<sup>1</sup> Si un délinquant sexuel ou violent est qualifié d’extrêmement dangereux et non amendable dans les expertises nécessaires au jugement, il est interné à vie en raison du risque élevé de récidive. Toute mise en liberté anticipée et tout congé sont exclus.
+
+<sup>2</sup> De nouvelles expertises ne sont effectuées que si de nouvelles connaissances scientifiques permettent d’établir que le délinquant peut être amendé et qu’il ne représente dès lors plus de danger pour la collectivité. L’autorité qui prononce la levée de l’internement au vu de ces expertises est responsable en cas de récidive.
+
+<sup>3</sup> Toute expertise concernant le délinquant est établie par au moins deux experts indépendants qui prennent en considération tous les éléments pertinents.
+
+[^art_123a-1]: Accepté en votation populaire du 8 fév. 2004 (AF du 20 juin 2003, ACF du 21 avril 2004 - RO 2004 2341; FF 2000 3124, 2001 3265, 2003 3979, 2004 2045).
+
 ##### Art. 124 Aide aux victimes
 
 La Confédération et les cantons veillent à ce que les victimes d’une infraction portant atteinte à leur intégrité physique, psychique ou sexuelle bénéficient d’une aide et reçoivent une juste indemnité si elles connaissent des difficultés matérielles en raison de l’infraction.
@@ -1152,15 +1162,16 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>3</sup> La Confédération peut légiférer afin de lutter contre l’octroi d’avantages fiscaux injustifiés.
 
-#### Art. 130 Taxe sur la valeur ajoutée*
+#### Art. 130 Taxe sur la valeur ajoutée[^art_130taxe-1]*
 
 <sup>1</sup> La Confédération peut percevoir une taxe sur la valeur ajoutée, d’un taux maximal de 6,5 %, sur les livraisons de biens et les prestations de services, y compris les livraisons à soi-même, ainsi que sur les importations.
 
 2 5 % du produit de cette taxe sont affectés à des mesures en faveur des classes inférieures de revenus.
 
-<sup>3</sup> Si, par suite de l’évolution de la pyramide des âges, le financement de l’assurance-vieillesse, survivants et invalidité n’est plus assuré, la Confédération peut dans une loi fédérale, relever d’un point au plus le taux de la taxe sur la valeur ajoutée[^art_130taxe-1].
+<sup>3</sup> Si, par suite de l’évolution de la pyramide des âges, le financement de l’assurance-vieillesse, survivants et invalidité n’est plus assuré, la Confédération peut dans une loi fédérale, relever d’un point au plus le taux de la taxe sur la valeur ajoutée[^art_130taxe-2].
 
-[^art_130taxe-1]: Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 1 à 3 de la loi du 2 sept. 1999 sur la TVA (RS 641.20) qui fixe, avec effet au 1er janv. 2001, le taux ordinaire à 7,6 %, le taux réduit à 2,4 % et jusqu’au 31 déc. 2006, le taux spécial grevant les prestations du secteur de l’hébergement à 3,6 %.
+[^art_130taxe-1]: * avec disposition transitoire
+[^art_130taxe-2]: Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 1 à 3 de la loi du 2 sept. 1999 sur la TVA (RS 641.20) qui fixe, avec effet au 1er janv. 2001, le taux ordinaire à 7,6 %, le taux réduit à 2,4 % et jusqu’au 31 déc. 2006, le taux spécial grevant les prestations du secteur de l’hébergement à 3,6 %.
 
 #### Art. 131 Impôts à la consommation spéciaux*
 
@@ -1232,7 +1243,7 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 [^art_139-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
 
-#### Art. 139 (ancien)[^art_139-2] Initiative populaire tendant à la révision partielle de la Constitution
+#### Art. 139 (ancien)[^art_139-2] Initiative populaire tendant à la révision partielle de la <br> Constitution
 
 1 100 000 citoyens et citoyennes ayant le droit de vote peuvent demander la révision partielle de la Constitution.
 
@@ -1244,7 +1255,7 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 <sup>5</sup> …
 
-<sup>6</sup> Le peuple et les cantons votent simultanément sur l’initiative et sur le contre-projet. Le corps électoral peut approuver les deux projets à la fois. ...
+<sup>6</sup> Le peuple et les cantons votent simultanément sur l’initiative et sur le contre-projet. ...
 
 [^art_139-2]: Ces dispositions restent pour l’instant applicables et l’initiative populaire conçue en termes généraux est encore possible (voir ch. II de l’AF du 19 juin 2003 – RO 2003 1953).
 
@@ -1923,7 +1934,7 @@ L’impôt fédéral direct peut être prélevé jusqu’à la fin de 2006.
 - i. La période de décompte de l’impôt et de la déduction de l’impôt préalable s’étend, en règle générale, au trimestre civil.
 - k. Des règles dérogatoires peuvent être édictées pour l’imposition au titre de l’impôt sur le chiffre d’affaires de l’or frappé en pièces de monnaie, de l’or fin, ainsi que des biens déjà grevés d’une charge fiscale spéciale.
 - l. Des simplifications peuvent être ordonnées si elles n’affectent de façon notable ni les recettes fiscales, ni les conditions de concurrence et si elles n’entraînent pas une complication excessive des décomptes d’autres contribuables.
-- m. La soustraction d’impôt et la mise en péril de l’impôt sont punis par analogie avec les autres dispositions pénales fiscales de la Confédération.
+- m. La soustraction d’impôt et la mise en péril de l’impôt sont punies par analogie avec les autres dispositions pénales fiscales de la Confédération.
 - n. La réglementation spéciale relative à la punissabilité des entreprises, prévue à l’art. 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_196dispositions-6], peut s’appliquer aussi au cas où une amende supérieure à 5000 francs entre en ligne de compte.
 
 <sup>2</sup> Pour les cinq premières années consécutives à l’introduction de la taxe sur la valeur ajoutée, 5 % annuels du produit de cette taxe sont affectés à la réduction des primes de l’assurance-maladie en faveur des classes de revenus inférieures. L’Assemblée fédérale décide du mode d’utilisation ultérieure de cette part de la taxe sur la valeur ajoutée.
@@ -1958,37 +1969,41 @@ Jusqu’à la nouvelle réglementation de la péréquation financière entre les
 
 Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-3]
 
-Dispositions finales de l’arrêté fédéral du 18 décembre 1998
+[^art_197dispositions-1]: Accepté en votation populaire du 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002 – RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
+[^art_197dispositions-2]: RS 0.120
+[^art_197dispositions-3]: AF du 18 avril 1999 (RO 1999 2555; FF 1999 7145)
+
+### Dispositions finales de l’arrêté fédéral du 18 décembre 1998
 
 II
 
-<sup>1</sup> La Constitution fédérale de la Confédération suisse du 29 mai 1874[^art_197dispositions-4] est abrogée.
+1 La Constitution fédérale de la Confédération suisse du 29 mai 1874[^dispositions_finales_de_l_arrêté_fédéral-1] est abrogée.
 
-<sup>2</sup> Les dispositions constitutionnelles suivantes, qui doivent être converties en normes légales, restent applicables jusqu’à l’entrée en vigueur de ces normes:
+2 Les dispositions constitutionnelles suivantes, qui doivent être converties en normes légales, restent applicables jusqu’à l’entrée en vigueur de ces normes:
 
-a. Art. 32quater, al. 6[^art_197dispositions-5]
+a. Art. 32quater, al. 6[^dispositions_finales_de_l_arrêté_fédéral-2]
 
 Le colportage et les autres modes de vente ambulante des boissons spiritueuses sont interdits.
 
-b. Art. 36quinquies, al. 1, 1re phrase, al. 2, phrases 2 à 5 et al. 4, 2e phrase[^art_197dispositions-6]
+b. Art. 36quinquies, al. 1, 1re phrase, al. 2, phrases 2 à 5 et al. 4, 2e phrase[^dispositions_finales_de_l_arrêté_fédéral-3]
 
-<sup>1</sup> La Confédération perçoit pour l’utilisation des routes nationales de première et de deuxième classe une redevance annuelle de 40 francs sur les véhicules automobiles et les remorques immatriculés en Suisse ou à l’étranger dont le poids total ne dépasse pas 3,5 t pour chacune de ces deux catégories de véhicules. ...
+1 La Confédération perçoit pour l’utilisation des routes nationales de première et de deuxième classe une redevance annuelle de 40 francs sur les véhicules automobiles et les remorques immatriculés en Suisse ou à l’étranger dont le poids total ne dépasse pas 3,5 t pour chacune de ces deux catégories de véhicules. ...
 
-<sup>2</sup> ... Le Conseil fédéral peut exempter certains véhicules de la redevance et établir, notamment pour les déplacements dans les zones frontalières, une réglementation particulière. Celle-ci ne devra pas privilégier les véhicules immatriculés à l’étranger au détriment des véhicules suisses. Le Conseil fédéral peut prévoir des amendes en cas d’infraction. Les cantons perçoivent la redevance pour les véhicules immatriculés en Suisse et contrôlent le respect des prescriptions par tous les véhicules.
+2 ... Le Conseil fédéral peut exempter certains véhicules de la redevance et établir, notamment pour les déplacements dans les zones frontalières, une réglementation particulière. Celle-ci ne devra pas privilégier les véhicules immatriculés à l’étranger au détriment des véhicules suisses. Le Conseil fédéral peut prévoir des amendes en cas d’infraction. Les cantons perçoivent la redevance pour les véhicules immatriculés en Suisse et contrôlent le respect des prescriptions par tous les véhicules.
 
-<sup>4</sup> ... La loi pourra aussi étendre la perception de la redevance à d’autres catégories de véhicules qui ne sont pas soumises à la redevance sur le trafic des poids lourds.
+4 ... La loi pourra aussi étendre la perception de la redevance à d’autres catégories de véhicules qui ne sont pas soumises à la redevance sur le trafic des poids lourds.
 
-c. Art. 121bis, al. 1, 2 et 3, phrases 1 et 2[^art_197dispositions-7]
+c. Art. 121bis, al. 1, 2 et 3, phrases 1 et 2[^dispositions_finales_de_l_arrêté_fédéral-4]
 
-<sup>1</sup> Lorsque l’Assemblée fédérale élabore un contre-projet, trois questions seront soumises aux électeurs sur le même bulletin de vote. Chaque électeur peut déclarer sans réserve:
+1 Lorsque l’Assemblée fédérale élabore un contre-projet, trois questions seront soumises aux électeurs sur le même bulletin de vote. Chaque électeur peut déclarer sans réserve:
 
 - 1. S’il préfère l’initiative populaire au régime en vigueur;
 - 2. S’il préfère le contre-projet au régime en vigueur;
 - 3. Lequel des deux textes devrait entrer en vigueur au cas où le peuple et les cantons préféreraient les deux textes au régime en vigueur.
 
-<sup>2</sup> La majorité absolue est déterminée séparément pour chacune des questions. Les questions sans réponse ne sont pas prise en considération.
+2 La majorité absolue est déterminée séparément pour chacune des questions. Les questions sans réponse ne sont pas prises en considération.
 
-<sup>3</sup> Lorsque tant l’initiative populaire que le contre-projet sont acceptés, c’est le résultat donné par les réponses à la troisième question qui emporte la décision. Entre en vigueur le texte qui, à cette question, recueille le plus de voix d’électeurs et le plus de voix de cantons. ...
+3 Lorsque tant l’initiative populaire que le contre-projet sont acceptés, c’est le résultat donné par les réponses à la troisième question qui emporte la décision. Entre en vigueur le texte qui, à cette question, recueille le plus de voix d’électeurs et le plus de voix de cantons. ...
 
 III
 
@@ -1996,9 +2011,9 @@ Les modifications de la Constitution fédérale du 29 mai 1874 sont adaptées pa
 
 IV
 
-<sup>1</sup> Le présent arrêté est soumis au vote du peuple et des cantons.
+1 Le présent arrêté est soumis au vote du peuple et des cantons.
 
-<sup>2</sup> L’Assemblée fédérale fixe la date de l’entrée en vigueur.
+2 L’Assemblée fédérale fixe la date de l’entrée en vigueur.
 
 Table des matières
 
@@ -2614,6 +2629,8 @@ Délibérations
 - – des conseils 156, 157
 - – quorum des conseils 159
 
+Délinquant sexuel ou violent 123*a*
+
 Demi-canton 1, 142, 150
 
 Démocratie
@@ -3225,6 +3242,8 @@ Intérêt, public 5, 36
 Intérêts des cantons 45, 54, 55
 
 Intermédiaire de la Confédération 56
+
+Internement à vie 123*a*
 
 Invalides, intégration des 112
 
@@ -4279,9 +4298,9 @@ Valais 1
 
 Valeur litigieuse 97
 
-<br>Validité des initiatives populaires 156, 173
+Validité des initiatives populaires 156, 173
 
-Vaud 1
+<br>Vaud 1
 
 Véhicules
 
@@ -4337,10 +4356,7 @@ Z
 
 Zurich 1
 
-[^art_197dispositions-1]: Accepté en votation populaire du 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002 – RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
-[^art_197dispositions-2]: RS 0.120
-[^art_197dispositions-3]: AF du 18 avril 1999 (RO 1999 2555; FF 1999 7145)
-[^art_197dispositions-4]: [RS 1 3; RO 1949 1614 art. 2, 1951 603 art. 2, 1957 1041 art. 2, 1958 371 art. 2 798 art. 2 800 art. 2, 1959 234 art. 2 942 art. 2, 1961 486 art. 2, 1962 783 art. 2 1695 art. 2 1858, 1964 93 art. 2, 1966 1730 art. 2, 1969 1265 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1509 art. 2 1512 art. 2, 1973 429 art. 2 ch. I à IV 1051 art. 2 1455, 1974 721 art. 2 ch. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025, 1026 1648, 1987 282 art. 2 al. 2 1125, 1988 art. 1 al. 2, 1991 246 247 art. 1 al. 2 1122 1578, 1992 1579 art. 2 al. 2, 1993 3040 3041 art. 1 al. 2, 1994 258 263 265 267 ch. II 1096 1097 1099 1101 art. 1 al. 2, 1995 1455, 1996 1490 à 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^art_197dispositions-5]: Art. 105
-[^art_197dispositions-6]: Art. 86 al. 2
-[^art_197dispositions-7]: Art. 139 al. 6
+[^dispositions_finales_de_l_arrêté_fédéral-1]: [RS 1 3; RO 1949 1614 art. 2, 1951 603 art. 2, 1957 1041 art. 2, 1958 371 art. 2 798 art. 2 800 art. 2, 1959 234 art. 2 942 art. 2, 1961 486 art. 2, 1962 783 art. 2 1695 art. 2 1858, 1964 93 art. 2, 1966 1730 art. 2, 1969 1265 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1509 art. 2 1512 art. 2, 1973 429 art. 2 ch. I à IV 1051 art. 2 1455, 1974 721 art. 2 ch. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025, 1026 1648, 1987 282 art. 2 al. 2 1125, 1988 art. 1 al. 2, 1991 246 247 art. 1 al. 2 1122 1578, 1992 1579 art. 2 al. 2, 1993 3040 3041 art. 1 al. 2, 1994 258 263 265 267 ch. II 1096 1097 1099 1101 art. 1 al. 2, 1995 1455, 1996 1490 à 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+[^dispositions_finales_de_l_arrêté_fédéral-2]: Art. 105
+[^dispositions_finales_de_l_arrêté_fédéral-3]: Art. 86 al. 2
+[^dispositions_finales_de_l_arrêté_fédéral-4]: Art. 139 al. 6
