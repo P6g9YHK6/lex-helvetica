@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040701/fr"
-version_date: "2004-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040801/fr"
+version_date: "2004-08-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er juin 2004)
+du 21 décembre 1937 (Etat le 27 juillet 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -4591,6 +4591,16 @@ Si les différentes infractions sont punies de la même peine, l’autorité com
 
 2\. Lorsqu’un inculpé, contrairement aux règles sur le concours d’infractions (art. 68), aura été condamné par plusieurs tribunaux à plusieurs peines privatives de liberté, le tribunal qui a prononcé la peine la plus grave fixera, à la requête du condamné, une peine d’ensemble.
 
+##### For en cas de confiscation indépendante
+
+###### Art. 350bis[^art_350bis-1]
+
+<sup>1</sup> Les confiscations indépendantes doivent être exécutées au lieu où se trouvent les objets ou les valeurs patrimoniales à confisquer.
+
+<sup>2</sup> Si les objets ou les valeurs patrimoniales à confisquer se trouvent dans plusieurs cantons et qu’elles sont en relation avec une même infraction ou un même auteur, l’autorité compétente est celle du lieu où la procédure de confiscation a été ouverte en premier lieu.
+
+[^art_350bis-1]: Introduit par le ch. 1 de l'annexe à la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
+
 ##### Contestations <br>au sujet du for
 
 ###### Art. 351[^art_351-1]
@@ -5167,7 +5177,11 @@ Si le patronné est expulsé du canton chargé de l’exécution, l’expulsion 
 
 <sup>2</sup> Dans les causes jugées par la cour des affaires pénales du Tribunal pénal fédéral, ce produit appartient à la Confédération.[^art_381-1]
 
+<sup>3</sup> Les dispositions de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^art_381-2] sont réservées.[^art_381-3]
+
 [^art_381-1]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+[^art_381-2]: RS 312.4
+[^art_381-3]: Introduit par le ch. 1 de l'annexe à la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
 
 ### Titre neuvième: Etablissements
 

@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040701/de"
-version_date: "2004-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040801/de"
+version_date: "2004-08-01"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937  (Stand am 1. Juni 2004)
+vom 21. Dezember 1937  (Stand am 27. Juli 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -4428,6 +4428,14 @@ Sind diese strafbaren Handlungen mit der gleichen Strafe bedroht, so sind die Be
 
 <sup>2.</sup> Ist jemand entgegen der Vorschrift über das Zusammentreffen mehrerer strafbarer Handlungen (Art. 68) von mehreren Gerichten zu mehreren Freiheitsstrafen verurteilt worden, so setzt das Gericht, das die schwerste Strafe ausgesprochen hat, auf Gesuch des Verurteilten eine Gesamtstrafe fest.
 
+##### Gerichtsstand bei selbständiger Einziehung
+
+###### Art. 350<sup>bis 265</sup>
+
+<sup>1</sup> Selbständige Einziehungen sind am Ort durchzuführen, an dem sich die einzuziehenden Gegenstände oder Vermögenswerte befinden.
+
+<sup>2</sup> Befinden sich die einzuziehenden Gegenstände oder Vermögenswerte in mehreren Kantonen und hängen sie auf Grund der gleichen strafbaren Handlung oder der gleichen Täterschaft zusammen, so sind die Behörden des Ortes zuständig, an dem das Einziehungsverfahren zuerst angehoben wurde.
+
 ##### Streitiger Gerichtsstand
 
 ###### Art. 351[^art_351-1]
@@ -4441,7 +4449,7 @@ Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so bezeichn
 
 ##### a. Automatisiertes Fahndungssystem (RIPOL)
 
-###### Art. 351<sup>bis 267</sup>
+###### Art. 351<sup>bis 268</sup>
 
 <sup>1</sup> Der Bund führt zusammen mit den Kantonen ein automatisiertes Personen- und Sachfahndungssystem (RIPOL) zur Unterstützung von Behörden des Bundes und der Kantone bei der Erfüllung folgender gesetzlicher Aufgaben:
 
@@ -4478,16 +4486,15 @@ Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so bezeichn
 <sup>4</sup> Der Bundesrat:
 
 - a. regelt die Einzelheiten, insbesondere die Verantwortung für die Datenbearbeitung, die Kategorien der zu erfassenden Daten, die Aufbewahrungsdauer der Daten und die Zusammenarbeit mit den Kantonen;
-- b. bestimmt die Behörden, welche Personendaten direkt ins RIPOL eingeben, solche direkt abfragen oder denen Personendaten im Einzelfall bekanntgegeben werden können;
-- c. regelt die Verfahrensrechte der betroffenen Personen, insbesondere die Einsicht in ihre Daten sowie deren Berichtigung, Archivierung und Vernichtung.
+- b. bestimmt die Behörden, welche Personendaten direkt ins RIPOL eingeben, solche direkt abfragen oder denen Personendaten im Einzelfall bekanntgegeben werden können; c. regelt die Verfahrensrechte der betroffenen Personen, insbesondere die Einsicht in ihre Daten sowie deren Berichtigung, Archivierung und Vernichtung.
 
 [^art_351-3]: SR 142.20
 [^art_351-4]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen. 
 [^art_351-5]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen. 
 
-##### b. Zusammenarbeit mit INTERPOL
+##### b. Zusammenarbeit mit INTERPOL Zuständigkeit
 
-###### Art. 351<sup>ter 271</sup>
+###### Art. 351<sup>ter 272</sup>
 
 <sup>1</sup> Das Bundesamt für Polizei[^art_351-6] nimmt die Aufgaben eines Nationalen Zentralbüros im Sinne der Statuten der Internationalen Kriminalpolizeilichen Organisation (INTERPOL) wahr.
 
@@ -4497,7 +4504,7 @@ Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so bezeichn
 
 ###### Aufgaben
 
-###### Art. 351<sup>quater 273</sup>
+###### Art. 351<sup>quater 274</sup>
 
 <sup>1</sup> Das Bundesamt für Polizei[^art_351-7] vermittelt kriminalpolizeiliche Informationen zur Verfolgung von Straftaten und zur Vollstreckung von Strafen und Massnahmen.
 
@@ -4512,7 +4519,7 @@ Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so bezeichn
 
 ###### Datenschutz
 
-###### Art. 351<sup>quinquies 276</sup>
+###### Art. 351<sup>quinquies 277</sup>
 
 <sup>1</sup> Der Austausch kriminalpolizeilicher Informationen richtet sich nach den Grundsätzen des Rechtshilfegesetzes vom 20. März 1981[^art_351-9] sowie nach den vom Bundesrat als anwendbar erklärten Statuten und Reglementen von INTERPOL.
 
@@ -4526,13 +4533,13 @@ Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so bezeichn
 
 ###### Finanzhilfen und Abgeltungen
 
-###### Art. 351<sup>sexies 280</sup>
+###### Art. 351<sup>sexies 281</sup>
 
 Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 
 ##### c. Zusammenarbeit bei der Identifizierung von Personen
 
-###### Art. 351<sup>septies 281</sup>
+###### Art. 351<sup>septies 282</sup>
 
 <sup>1</sup> Das Bundesamt für Polizei[^art_351-12] registriert und speichert erkennungsdienstliche Daten, die von Behörden der Kantone, des Bundes und des Auslandes bei Strafverfolgungen oder bei der Erfüllung anderer gesetzlicher Aufgaben erhoben und ihm übermittelt worden sind. Es vergleicht diese Daten untereinander, um eine gesuchte oder unbekannte Personen zu identifizieren.
 
@@ -4547,13 +4554,14 @@ Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 
 ##### d. Informatisiertes Personennachweis-, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei
 
-###### Art. 351<sup>octies 283</sup>
+###### Art. 351<sup>octies 284</sup>
 
 <sup>1</sup> Das Bundesamt für Polizei betreibt ein informatisiertes Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS). Dieses kann besonders schützenswerte Personendaten und Persönlichkeitsprofile enthalten. Die Daten im IPAS dürfen nur bearbeitet werden, um:
 
 - a. festzustellen, ob im Bundesamt über eine bestimmte Person Daten bearbeitet werden;
 - b. Daten über die Geschäfte des Bundesamtes zu bearbeiten;
-- c. die Arbeitsabläufe rationell und effizient zu gestalten; d. eine Geschäftskontrolle zu führen;
+- c. die Arbeitsabläufe rationell und effizient zu gestalten;
+- d. eine Geschäftskontrolle zu führen;
 - e. Statistiken zu erstellen.
 
 <sup>2</sup> Zur Erfüllung der in Absatz 1 Buchstaben a, c und d genannten Bearbeitungszwecke enthält das System:
@@ -4658,7 +4666,7 @@ Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 
 <sup>2</sup> Der Festgenommene ist sofort dem nächsten zur Ausstellung eines Haftbefehls ermächtigten Beamten des Kantons der Festnahme zuzuführen. Dieser hört den Festgenommenen zu Protokoll an und trifft die erforderlichen weitern Verfügungen.
 
-##### Anstände zwischen Kantonen
+##### Anstände zwischen
 
 ###### Art. 357[^art_357-1]
 
@@ -4675,9 +4683,9 @@ Stellt eine Untersuchungsbehörde fest, dass pornographische Gegenstände (Art. 
 [^art_358-1]: Fassung gemäss Ziff. 1 des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992 (AS 1992 1670 1678; BBl 1985 II 1009). 
 [^art_358-2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. 
 
-#### Vierter Titel<sup>bis</sup>:[^vierter_titelbis_294-1]
+#### Vierter Titel<sup>bis</sup>:[^vierter_titelbis_295-1]
 
-[^vierter_titelbis_294-1]: Eingefügt durch Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009). 
+[^vierter_titelbis_295-1]: Eingefügt durch Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009). 
 
 #### Mitteilung bei strafbaren Handlungen gegenüber Unmündigen 
 
@@ -4730,17 +4738,17 @@ Ist an einem Unmündigen eine strafbare Handlung begangen worden, so sind die zu
 
 <sup>2</sup> Ins Register sind aufzunehmen:
 
-- a. die Verurteilungen wegen Verbrechen und Vergehen;
-- b. die Verurteilungen wegen der durch Verordnung des Bundesrates zu bezeichnenden Übertretungen dieses oder eines anderen Bundesgesetzes;
+- a. die Verurteilungen wegen Verbrechen und Vergehen; b. die Verurteilungen wegen der durch Verordnung des Bundesrates zu bezeichnenden Übertretungen dieses oder eines anderen Bundesgesetzes;
 - c. die aus dem Ausland eingehenden Mitteilungen über dort erfolgte, nach diesem Gesetz eintragungspflichtige Verurteilungen;
 - d. die Tatsache, dass eine Verurteilung mit bedingtem Strafvollzug erfolgt ist;
-- e. die Tatsachen, die eine Änderung erfolgter Eintragungen herbeiführen; f. während zwei Jahren Gesuche von Strafjustizbehörden um Strafregisterauszug im Rahmen eines in der Schweiz hängigen Strafverfahrens wegen Verbrechen und Vergehen.
+- e. die Tatsachen, die eine Änderung erfolgter Eintragungen herbeiführen;
+- f. während zwei Jahren Gesuche von Strafjustizbehörden um Strafregisterauszug im Rahmen eines in der Schweiz hängigen Strafverfahrens wegen Verbrechen und Vergehen.
 
 [^art_360-1]: Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000 (AS 1999 3505 3508; BBl 1997 IV 1293). 
 
 #### Bearbeitung der Daten und Einsicht
 
-##### Art. 360<sup>bis 302</sup>
+##### Art. 360<sup>bis 303</sup>
 
 <sup>1</sup> Folgende Behörden bearbeiten im Register Personendaten über Verurteilungen (Art. 360 Abs. 2):
 
@@ -4784,7 +4792,7 @@ Ist an einem Unmündigen eine strafbare Handlung begangen worden, so sind die zu
 [^art_360-3]: SR 120
 [^art_360-4]: Eingefügt durch Ziff. II des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843 4854; BBl 2001 6127). 
 
-#### Massnahmen und Strafen betreffend Jugendliche
+#### Massnahmen und Strafen betreffend
 
 ##### Art. 361[^art_361-1]
 
@@ -4990,7 +4998,11 @@ Ist der Schützling aus dem Vollzugskanton ausgewiesen, so bleibt die Ausweisung
 
 <sup>2</sup> In den von der Strafkammer des Bundesstrafgerichts beurteilten Fällen verfügt darüber der Bund.[^art_381-1]
 
+<sup>3</sup> Vorbehalten sind die Bestimmungen des Bundesgesetzes vom 19. März 2004[^art_381-2] über die Teilung eingezogener Vermögenswerte.[^art_381-3]
+
 [^art_381-1]: Fassung gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (SR 173.71). 
+[^art_381-2]: SR 312.4
+[^art_381-3]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (SR 312.4). 
 
 ### Neunter Titel: Anstalten
 
@@ -5027,8 +5039,6 @@ Die Kantone können mit Privatanstalten, die den Anforderungen dieses Gesetzes e
 Die Kantone sorgen dafür, dass für die Einschliessung Jugendlicher (Art. 95) geeignete Räume oder Anstalten zur Verfügung stehen.
 
 [^art_385-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974 (AS 1971 777 807, 1973 1840; BBl 1965 I 561). 
-
-#### 3.–4. ...
 
 ##### Art. 386–390[^art_386-1]
 
@@ -5132,7 +5142,10 @@ Die Kantone haben gegenüber Urteilen, die auf Grund dieses oder eines andern Bu
 
 - a. das Bundesgesetz vom 4. Februar 1853[^art_398-1] über das Bundesstrafrecht der schweizerischen Eidgenossenschaft; das Bundesgesetz vom 30. Juli 1859[^art_398-2] betreffend die Werbung und den Eintritt in den fremden Kriegsdienst; der Bundesbeschluss vom
 - 5. Juni 1902[^art_398-3] betreffend Revision von Artikel 67 des Bundesgesetzes vom 4. Februar 1853 über das Bundesstrafrecht; das Bundesgesetz vom 30. März 1906[^art_398-4] betreffend Ergänzung des Bundesstrafrechts vom 4. Februar 1853 in bezug auf die anarchistischen Verbrechen; das Bundesgesetz vom 8. Oktober 1936[^art_398-5] betreffend Angriffe auf die Unabhängigkeit der Eidgenossenschaft;
-- b. das Bundesgesetz vom 24. Juli 1852[^art_398-6] über die Auslieferung von Verbrechern oder Angeschuldigten; das Bundesgesetz vom 2. Februar 1872[^art_398-7] betreffend Ergänzung des Auslieferungsgesetzes; das Konkordat vom 8. Juni 1809 und 8. Juli 1818 betreffend die Ausschreibung, Verfolgung, Festsetzung und Auslieferung von Verbrechern oder Beschuldigten, die diesfälligen Kosten, die Verhöre und Evokation von Zeugen in Kriminalfällen und die Restitution gestohlener Effekte c. Artikel 25 Ziffer 3 des Schuldbetreibungs- und Konkursgesetzes[^art_398-8];
+
+b. das Bundesgesetz vom 24. Juli 1852[^art_398-6] über die Auslieferung von Verbrechern oder Angeschuldigten; das Bundesgesetz vom 2. Februar 1872[^art_398-7] betreffend Ergänzung des Auslieferungsgesetzes; das Konkordat vom 8. Juni 1809 und 8. Juli 1818 betreffend die Ausschreibung, Verfolgung, Festsetzung und Auslieferung von Verbrechern oder Beschuldigten, die diesfälligen Kosten, die Verhöre und Evokation von Zeugen in Kriminalfällen und die Restitution gestohlener Effekte
+
+c. Artikel 25 Ziffer 3 des Schuldbetreibungs- und Konkursgesetzes[^art_398-8];
 
 d. das Bundesgesetz vom 1. Juli 1922[^art_398-9] betreffend Umwandlung der Geldbusse in Gefängnis und die in andern Bundesgesetzen enthaltenen Bestimmungen über die Umwandlung der Bussen;
 
@@ -5148,12 +5161,9 @@ i. in Artikel 38 Absatz 3 des Bundesgesetzes vom 14. Oktober 1922[^art_398-14] b
 
 k. vom Bundesgesetz vom 2. Oktober 1924[^art_398-15] betreffend den Postverkehr, Artikel 56 Absatz 1; Artikel 58, soweit er Postwertzeichen betrifft; Artikel 62 Ziffer 1 Absatz 4; in Artikel 63 die Worte: «und der Kantone»;
 
-l. das Bundesgesetz vom 19. Dezember 1924[^art_398-16] betreffend den verbrecherischen Gebrauch von Sprengstoffen und giftigen Gasen;
-
-m. das Bundesgesetz vom 30. September 1925[^art_398-17] betreffend Bestrafung des Frauen- und Kinderhandels sowie der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen;
-
-n. Artikel 13–18, 23–25 und 27 des Bundesgesetzes vom 3. Juni 1931[^art_398-18] über das Münzwesen;
-
+- l. das Bundesgesetz vom 19. Dezember 1924[^art_398-16] betreffend den verbrecherischen Gebrauch von Sprengstoffen und giftigen Gasen;
+- m. das Bundesgesetz vom 30. September 1925[^art_398-17] betreffend Bestrafung des Frauen- und Kinderhandels sowie der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen;
+- n. Artikel 13–18, 23–25 und 27 des Bundesgesetzes vom 3. Juni 1931[^art_398-18] über das Münzwesen;
 - o. Artikel 9, 10 Ziffern 1 und 4, Artikel 19–21, 27 Absatz 2[^art_398-19], Artikel 71, 72, 260, 261, 262 Absätze 1 und 2, Artikel 263 Absätze 1, 2 und 4, Artikel 327–330, 335–338 des Bundesstrafrechtspflegegesetzes[^art_398-20];
 - p. Artikel 1–7 des Bundesbeschlusses vom 21. Juni 1935[^art_398-21] betreffend den Schutz der Sicherheit der Eidgenossenschaft.
 
@@ -5196,9 +5206,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden die nachstehenden Bestimmungen des 
 
 - d. Artikel 262 Absatz 3 des Bundesgesetzes vom 15. Juni 1934[^art_399-4] über die Bundesstrafrechtspflege erhält folgenden Wortlaut:
 
-…
-
-- e. Artikel 263 Absatz 3 des Bundesgesetzes vom 15. Juni 1934 über die Bundesstrafrechtspflege erhält folgenden Wortlaut:
+... e. Artikel 263 Absatz 3 des Bundesgesetzes vom 15. Juni 1934 über die Bundesstrafrechtspflege erhält folgenden Wortlaut:
 
 …[^art_399-5]
 
@@ -5216,7 +5224,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden die nachstehenden Bestimmungen des 
 
 <sup>2</sup> Vorbehalten bleiben die strafrechtlichen Bestimmungen der Kantone über Gegenstände, die dieses Gesetz der kantonalen Gesetzgebung ausdrücklich überlassen hat.
 
-##### Art. 400<sup>bis 367</sup>
+##### Art. 400<sup>bis 370</sup>
 
 #### Inkrafttreten dieses Gesetzes
 
@@ -5230,15 +5238,15 @@ Mit dem Inkrafttreten dieses Gesetzes werden die nachstehenden Bestimmungen des 
 
 II[^schlussbestimmungen_der_änderung_vom_18_-2]
 
-Die nach diesem Gesetz erforderliche Anstaltsreform[^schlussbestimmungen_der_änderung_vom_18_-3] ist von den Kantonen so bald als möglich, spätestens jedoch innert zehn Jahren nach Inkrafttreten der revidierten Bestimmungen durchzuführen. Für Heime und Anstalten nach Artikel 93<sup>ter</sup> des Gesetzes beträgt diese Frist längstens zwölf Jahre. Der Bundesrat trifft in der Zwischenzeit die nötigen Anordnungen.
-
-III
+Die nach diesem Gesetz erforderliche Anstaltsreform[^schlussbestimmungen_der_änderung_vom_18_-3] ist von den Kantonen so bald als möglich, spätestens jedoch innert zehn Jahren nach Inkrafttreten der revidierten Bestimmungen durchzuführen. Für Heime und Anstalten nach Artikel 93<sup>ter</sup> des Gesetzes beträgt diese Frist längstens zwölf Jahre. Der Bundesrat trifft in der Zwischenzeit die nötigen Anordnungen. III
 
 1\. Das Verhältnis der neuen Bestimmungen zum bisherigen Recht bestimmt sich nach den Regeln der Artikel 336 Buchstabe e, 337 und 338.
 
 2\. Artikel 100<sup>bis</sup> Ziffer 4 gilt nur bis zur Schaffung einer geschlossenen Arbeitserziehungsanstalt.
 
-3\. Die Folgen, welche die bisherige Gesetzgebung des Bundes und der Kantone an die Einstellung in der bürgerlichen Ehrenfähigkeit knüpfte, gelten nicht für die Amtsunfähigkeit (Art. 51). Artikel 1 des Bundesgesetzes vom 29. April 1920[^schlussbestimmungen_der_änderung_vom_18_-4] betreffend die öffentlich-rechtlichen Folgen der fruchtlosen Pfändung und des Konkurses erhält folgenden Wortlaut:
+3\. Die Folgen, welche die bisherige Gesetzgebung des Bundes und der Kantone an die Einstellung in der bürgerlichen Ehrenfähigkeit knüpfte, gelten nicht für die Amtsunfähigkeit (Art. 51).
+
+Artikel 1 des Bundesgesetzes vom 29. April 1920[^schlussbestimmungen_der_änderung_vom_18_-4] betreffend die öffentlich-rechtlichen Folgen der fruchtlosen Pfändung und des Konkurses erhält folgenden Wortlaut:
 
 …
 
@@ -6105,6 +6113,8 @@ Gerichtsstand bei Delikten durch Medien Art. 347
 Gerichtsstand bei strafbaren Handlungen im Auslande Art. 348
 
 Gerichtsstand der Teilnehmer Art. 349 Gerichtsstand bei Zusammentreffen mehrerer strafbarer Handlungen Art. 350
+
+Gerichtsstand bei selbständiger Einziehung Art. 350<sup>bis</sup>
 
 Streitiger Gerichtsstand Art. 351
 

@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040701/it"
-version_date: "2004-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20040801/it"
+version_date: "2004-08-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 1° giugno 2004)
+del 21 dicembre 1937 (Stato 27  luglio 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -4002,6 +4002,14 @@ Se ai diversi reati è comminata la medesima pena, sono competenti le autorità 
 
 <sup>2.</sup> Se, contrariamente alle norme sul concorso di reati (art. 68), alcuno è stato condannato da più tribunali a diverse pene privative della libertà, il tribunale che ha pronunciato la pena più grave fissa, a richiesta del condannato, una pena unica.
 
+#### Foro in caso di confisca indipendente
+
+##### Art. 350<sup>bis 268</sup>
+
+<sup>1</sup> Le confische indipendenti dalla punibilità di una data persona sono eseguite nel luogo in cui si trovano gli oggetti o i valori patrimoniali da confiscare.
+
+<sup>2</sup> Se gli oggetti o i valori patrimoniali si trovano in diversi Cantoni e sono in relazione con uno stesso reato o uno stesso autore, l’autorità competente è quella del luogo in cui è stato aperto il primo procedimento di confisca.
+
 #### Contestazioni sul foro
 
 ##### Art. 351[^art_351-1]
@@ -4047,8 +4055,7 @@ dell’emigrazione[^art_351-5];
 
 <sup>3</sup> Le autorità seguenti possono ottenere dati dal RIPOL per lo svolgimento dei compiti secondo il capoverso 1:
 
-- a. autorità elencate nel capoverso 2;
-- b. uffici di confine;
+- a. autorità elencate nel capoverso 2; b. uffici di confine;
 - c. Servizio dei ricorsi del Dipartimento federale di giustizia e polizia;
 - d. rappresentanze svizzere all’estero;
 - e. organi d’INTERPOL;
@@ -4097,7 +4104,7 @@ dell’emigrazione[^art_351-5];
 
 ##### Protezione dei dati
 
-###### Art. 351<sup>quinquies 278</sup>
+###### Art. 351<sup>quinquies 279</sup>
 
 <sup>1</sup> Lo scambio di informazioni di polizia criminale è retto dai principi della legge federale del 20 marzo 1981[^art_351-11] sull’assistenza internazionale in materia penale nonché dagli statuti e regolamenti d’INTERPOL dichiarati applicabili dal Consiglio federale.
 
@@ -4107,7 +4114,7 @@ dell’emigrazione[^art_351-5];
 
 [^art_351-11]: RS 351.1
 [^art_351-12]: RS 235.1
-[^art_351-13]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale  [art. 33 LRC – RU 1974 1051].  
+[^art_351-13]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC – RU 1974 1051].  
 
 ##### Aiuti finanziari e indennità
 
@@ -4117,7 +4124,7 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 
 [^art_351-14]: Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001). 
 
-#### c. Collaborazione a scopo d’identificazione di persone
+#### c. Collaborazione a scopo
 
 ##### Art. 351<sup>septies</sup> [^art_351-15]
 
@@ -4174,8 +4181,7 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 
 <sup>8</sup> Il Consiglio federale fissa le modalità, segnatamente:
 
-- a. la responsabilità del trattamento dei dati, il genere dei dati raccolti e la loro durata di conservazione;
-- b. i servizi dell’Ufficio federale autorizzati a introdurre e consultare direttamente dati personali nel sistema nonché le autorità cui possono essere di caso in caso comunicati dati personali;
+- a. la responsabilità del trattamento dei dati, il genere dei dati raccolti e la loro durata di conservazione; b. i servizi dell’Ufficio federale autorizzati a introdurre e consultare direttamente dati personali nel sistema nonché le autorità cui possono essere di caso in caso comunicati dati personali;
 - c. il diritto d’accesso, in particolare ai dati secondo i capoversi 2 lettere b e c, 3 e 4;[^art_351-20]
 - d. i diritti delle persone interessate, in particolare per quanto riguarda l’informazione nonché la rettifica, l’archiviazione e la distruzione dei dati.
 
@@ -4264,9 +4270,9 @@ L’autorità istruttoria, se accerta che oggetti pornografici (art. 197 n. 3) s
 [^art_358-1]: Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992 (RU 1992 1670 1677; FF 1985 II 901). 
 [^art_358-2]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). 
 
-## Titolo quarto<sup>bis</sup>:[^titolo_quartobis_296-1]
+## Titolo quarto<sup>bis</sup>:[^titolo_quartobis_297-1]
 
-[^titolo_quartobis_296-1]: Introdotto dal n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901). 
+[^titolo_quartobis_297-1]: Introdotto dal n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901). 
 
 ## Dell’avviso concernente i reati commessi contro minorenni
 
@@ -4300,8 +4306,7 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - f. esame della dignità ad ottenere asilo ai sensi della legge del 5 ottobre 1979[^art_359-4] sull’asilo;
 - g. procedura di naturalizzazione;
 - h. rilascio e revoca di licenze di condurre o per allievo conducente ai sensi della legge federale del 19 dicembre 1958[^art_359-5] sulla circolazione stradale;
-- i. esecuzione della protezione consolare;
-- j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_359-6] sulla statistica federale;
+- i. esecuzione della protezione consolare; j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_359-6] sulla statistica federale;
 - k. pronuncia o revoca di misure tutorie o di misure di privazione della libertà a fini assistenziali.
 
 [^art_359-1]: Nuovo testo giusta il n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2000 (RU 1999 3505 3508; FF 1997 IV 1029). 
@@ -4320,7 +4325,8 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 <sup>2</sup> Nel casellario si iscrivono:
 
 - a. le condanne per crimini e delitti;
-- b. le condanne per contravvenzioni al presente Codice o ad altre leggi federali, designate con ordinanza del Consiglio federale; c. le comunicazioni provenienti dall’estero circa condanne pronunciate all’estero e sottoposte all’obbligo dell’iscrizione secondo il presente Codice;
+- b. le condanne per contravvenzioni al presente Codice o ad altre leggi federali, designate con ordinanza del Consiglio federale;
+- c. le comunicazioni provenienti dall’estero circa condanne pronunciate all’estero e sottoposte all’obbligo dell’iscrizione secondo il presente Codice;
 - d. la menzione che una condanna è stata pronunciata con sospensione condizionale della pena;
 - e. i fatti che rendono necessaria la modifica di iscrizioni esistenti;
 - f. durante due anni, le richieste di estratti del casellario giudiziale depositate da autorità della giustizia penale in relazione con procedimenti penali pendenti in Svizzera per crimini o delitti.
@@ -4486,9 +4492,7 @@ Per l’esecuzione dell’educazione vigilata e del patronato, possono essere ch
 
 <sup>1.</sup> Per il procedimento contro fanciulli ed adolescenti sono competenti le autorità del domicilio o, se il fanciullo o l’adolescente risiede permanentemente in altro luogo, le autorità del luogo di dimora. Le contravvenzioni sono perseguite nel luogo dove sono state commesse.
 
-In difetto di un domicilio o di una dimora permanente, si applicano le disposizioni generali concernenti il foro.
-
-In caso di conflitto di competenza tra Cantoni, la decisione spetta al Tribunale penale federale.[^art_372-2]
+In difetto di un domicilio o di una dimora permanente, si applicano le disposizioni generali concernenti il foro. In caso di conflitto di competenza tra Cantoni, la decisione spetta al Tribunale penale federale.[^art_372-2]
 
 2\.  Se il prevenuto non dimora permanentemente in Svizzera, l’autorità svizzera può prescindere dal procedimento penale, se l’autorità competente dello Stato in cui l’agente dimora permanentemente ha già avviato un procedimento per questo reato o si dichiara disposta ad avviarlo.
 
@@ -4587,7 +4591,11 @@ Se la persona sottoposta è espulsa dal Cantone di esecuzione, l’espulsione è
 
 <sup>2</sup> Nelle cause giudicate dalla Corte penale del Tribunale penale federale dispone invece la Confederazione.[^art_381-1]
 
+<sup>3</sup> Sono salve le disposizioni della legge federale del 19 marzo 2004[^art_381-2] sulla ripartizione dei valori patrimoniali confiscati. [^art_381-3]
+
 [^art_381-1]: Nuovo testo giusta il n. 8 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 173.71). 
+[^art_381-2]: RS 312.4
+[^art_381-3]: Introdotto dal n. 1 dell'all. alla LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4). 
 
 ## Titolo nono: Degli stabilimenti
 
@@ -4729,9 +4737,11 @@ I Cantoni devono prevedere la revisione del processo a favore del condannato con
 
 - a. il Codice penale federale del 4 febbraio 1853[^art_398-1]; la legge federale del 30 luglio 1859[^art_398-2] sugli arruolamenti e sull’entrata in servizio militare estero; il decreto federale del 5 giugno 1902[^art_398-3] concernente la revisione dell’articolo 67 del Codice penale federale; la legge federale del 30 marzo 1906[^art_398-4] che completa il Codice penale federale in quanto riguarda i delitti anarchici; la legge dell’8 ottobre 1936[^art_398-5] per reprimere fatti diretti a menomare l’indipendenza della Confederazione;
 - b. la legge federale del 24 luglio 1852[^art_398-6] sulla estradizione di delinquenti od imputati; la legge federale del 2 febbraio 1872[^art_398-7] in complemento della legge d’estradizione; il concordato dell’8 giugno 1809 e dell’8 luglio 1818 relativo ai connotati, processure, arresti ed estradizioni di delinquenti o accusati, alle spese che ne risultano, agli interrogatori ed alla avocazione di testimoni in affari criminali, ed alla restituzione degli effetti rubati;
-- c. l’articolo 25 numero 3 della legge federale dell’11 aprile 1889[^art_398-8] sulla esecuzione e sul fallimento;
-- d. la legge federale del 1° luglio 1922[^art_398-9] concernente la commutazione della multa in prigionia e tutte le disposizioni delle altre leggi federali concernenti la commutazione delle multe;
-- e. gli articoli 55 a 59 della legge federale del 24 giugno 1902[^art_398-10] concernente gli impianti elettrici a corrente forte e a corrente debole; f. gli articoli 36, 37, 42, 43, 44, 47, 49 a 53 capoverso 2 della legge federale dell’8 dicembre 1905[^art_398-11] sul commercio delle derrate alimentari e degli oggetti d’uso e consumo;
+- c. l’articolo 25 numero 3 della legge federale dell’11 aprile 1889[^art_398-8] sulla esecuzione e sul fallimento; d. la legge federale del 1° luglio 1922[^art_398-9] concernente la commutazione della multa in prigionia e tutte le disposizioni delle altre leggi federali concernenti la commutazione delle multe;
+
+e. gli articoli 55 a 59 della legge federale del 24 giugno 1902[^art_398-10] concernente gli impianti elettrici a corrente forte e a corrente debole;
+
+f. gli articoli 36, 37, 42, 43, 44, 47, 49 a 53 capoverso 2 della legge federale dell’8 dicembre 1905[^art_398-11] sul commercio delle derrate alimentari e degli oggetti d’uso e consumo;
 
 g. gli articoli 30 a 32 della legge federale del 24 giugno 1909[^art_398-12] sui pesi e sulle misure;
 
@@ -4747,9 +4757,8 @@ m. la legge federale del 30 settembre 1925[^art_398-17] concernente la repressio
 
 n. gli articoli 13 a 18, 23 a 25, e 27 della legge federale del 3 giugno 1931[^art_398-18] sulle monete;
 
-o. gli articoli 9, 10 numeri 1 e 4, 19, 20, 21, 27 capoverso 2[^art_398-19], 71, 72, 260, 261, 262 capoversi 1 e 2, 263 capoversi 1, 2 e 4, 327 a 330 e 335 a 338 della legge federale del 15 giugno 1934[^art_398-20] sulla procedura penale;
-
-p. gli articoli 1 a 7 del decreto federale del 21 giugno 1935[^art_398-21] per garantire la sicurezza della Confederazione.
+- o. gli articoli 9, 10 numeri 1 e 4, 19, 20, 21, 27 capoverso 2[^art_398-19], 71, 72, 260, 261, 262 capoversi 1 e 2, 263 capoversi 1, 2 e 4, 327 a 330 e 335 a 338 della legge federale del 15 giugno 1934[^art_398-20] sulla procedura penale;
+- p. gli articoli 1 a 7 del decreto federale del 21 giugno 1935[^art_398-21] per garantire la sicurezza della Confederazione.
 
 [^art_398-1]: [RU III 335, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6; CS 3 286 art. 342 cpv. 2 n. 3, 4 777 art. 61, 7 813 art. 48 689 art. 69 n.4] 
 [^art_398-2]: [RU VI 284]
@@ -4810,7 +4819,7 @@ Con l’attuazione del presente Codice, le disposizioni qui appresso della legis
 
 <sup>2</sup> Sono però riservate le disposizioni di diritto penale dei Cantoni sopra materie che il presente Codice ha espressamente riservate alla legislazione cantonale.
 
-#### Art. 400<sup>bis 368</sup>
+#### Art. 400<sup>bis 371</sup>
 
 ### Attuazione del Codice
 
@@ -4830,11 +4839,11 @@ III
 
 1\.  Il rapporto tra le nuove disposizioni e il diritto vigente si determina secondo le norme sancite negli articoli 336 lettera e, 337 e 338.
 
-2\.  L’articolo 100<sup>bis</sup> numero 4 ha effetto soltanto fino all’istituzione di uno stabilimento chiuso d’educazione al lavoro.
+2\.  L’articolo 100<sup>bis</sup> numero 4 ha effetto soltanto fino all’istituzione di uno stabilimento chiuso d’educazione al lavoro. 3.  Gli effetti che la legislazione federale e cantonale connetteva finora alla privazione dei diritti civici non valgono in materia di ineleggibilità (art. 51).
 
-3\.  Gli effetti che la legislazione federale e cantonale connetteva finora alla privazione dei diritti civici non valgono in materia di ineleggibilità (art. 51).
+L’articolo 1 della legge federale del 29 aprile 1920[^disposizioni_finali_della_modificazione_-4] sugli effetti di diritto pubblico del pignoramento infruttuoso e del fallimento è modificato come segue: ...
 
-L’articolo 1 della legge federale del 29 aprile 1920[^disposizioni_finali_della_modificazione_-4] sugli effetti di diritto pubblico del pignoramento infruttuoso e del fallimento è modificato come segue: ... Gli effetti delle privazioni dei diritti civici pronunciate in sentenze anteriori cessano con l’entrata in vigore della presente legge in quanto non concernono l’eleggibilità a membro di un’autorità o a un pubblico ufficio.
+Gli effetti delle privazioni dei diritti civici pronunciate in sentenze anteriori cessano con l’entrata in vigore della presente legge in quanto non concernono l’eleggibilità a membro di un’autorità o a un pubblico ufficio.
 
 4\.  L’articolo 241 capoverso 1 della legge federale del 15 giugno 1934[^disposizioni_finali_della_modificazione_-5] sulla procedura penale è modificato come segue: ...
 
@@ -4893,7 +4902,7 @@ Errore di diritto Art. 20
 
 - 4. Tentativo.
 
-Reato tentato. Desistenza Art. 21
+Reato tentto.Desistenza Art. 21
 
 Reato mancato. Pentimento attivo Art. 22
 
@@ -4907,9 +4916,9 @@ Complicità Art. 25
 
 Circostanze personali Art. 26
 
-- 6.nPunibilità dei mass media Art. 27
+- 6. Punibilità dei mass media Art. 27
 
-Art. 27<sup>bis</sup> Tutela delle fonti
+Tutela delle fonti Art. 27<sup>bis</sup>
 
 - 7. Querela della parte lesa.
 
@@ -4945,7 +4954,7 @@ Liberazione condizionale Art. 38
 
 Arresto Art. 39
 
-Interruzione dell’esecuzione Art. 40
+Interruzione dell’esecu- zione Art. 40
 
 Sospensione condizionale della pena Art. 41
 
@@ -4963,9 +4972,7 @@ Liberazione condizionale e a titolo di prova Art. 45
 
 Patronato Art. 47
 
-- 4. Multa.
-
-Importo Art. 48
+- 4. Multa. Importo Art. 48
 
 Esazione Art. 49
 
@@ -4977,9 +4984,9 @@ Incapacità ad esercitare una carica o un ufficio Art. 51
 
 Art. 52
 
-Privazione della potestà dei genitori e della tutela Art. 53 Interdizione dell’esercizio di una professione, di un’industria o di un commercio Art. 54
+Privazione della potestà dei genitori e della tutela Art. 53
 
-Espulsione Art. 55
+Interdizione dell’esercizio di una professione, di un’industria o di un commercio Art. 54 Espulsione Art. 55
 
 Divieto di frequentare osterie Art. 56
 
@@ -5013,7 +5020,7 @@ Attenuazione libera Art. 66
 
 Coniuge o partner quale vittima Art. 66<sup>ter</sup>
 
-- 3. Aggravamento della pena
+- 3. Aggravamento della pena.
 
 Recidiva Art. 67
 
@@ -5023,7 +5030,9 @@ Concorso di reati o di disposizioni penali Art. 68
 
 ## Capo terzo: Della prescrizione
 
-- 1. Prescrizione dell’azione penale. Termini Art. 70
+- 1. Prescrizione dell’azione penale.
+
+Termini Art. 70
 
 Decorrenza Art. 71
 
@@ -5043,7 +5052,9 @@ Sospensione e interruzione Art. 75
 
 Art. 76
 
-Reintegrazione nella capacità ad esercitare una carica o un ufficio Art. 77 Reintegrazione nell’esercizio della potestà dei genitori o della tutela Art. 78
+Reintegrazione nella capacità ad esercitare una carica o un ufficio Art. 77
+
+Reintegrazione nell’esercizio della potestà dei genitori o della tutela Art. 78
 
 Revoca della interdizione di esercitare una professione, una industria o un commercio Art. 79
 
@@ -5113,7 +5124,7 @@ Liberazione condizionale e fine della misura Art. 100<sup>ter</sup>
 
 Punibilità Art. 100<sup>quater</sup>
 
-Procedura penale Art. 100<sup>quinquies</sup>
+Procedura penale Art. 100quinquies
 
 ## Parte seconda: Delle contravvenzioni
 
@@ -5237,9 +5248,7 @@ Frode dello scotto Art. 149
 
 Conseguimento fraudolento di una prestazione Art. 150
 
-Fabbricazione e immissione in commercio di dispositivi per l’illecita decodificazione di offerte in codice Art. 150<sup>bis</sup>
-
-Danno patrimoniale procurato con astuzia Art. 151
+Fabbricazione e immissione in commercio di dispositivi per l’illecita decodificazione di offerte in codice Art. 150<sup>bis</sup> Danno patrimoniale procurato con astuzia Art. 151
 
 False indicazioni su attività commerciali Art. 152
 
@@ -5249,7 +5258,9 @@ Art. 154
 
 Contraffazione di merci Art. 155
 
-Estorsione Art. 156 Usura Art. 157
+Estorsione Art. 156
+
+Usura Art. 157
 
 Amministrazione infedele Art. 158
 
@@ -5318,7 +5329,9 @@ Registrazione clandestina di conversazioni Art. 179<sup>ter</sup>
 
 Violazione della sfera segreta o privata mediante apparecchi di presa d’immagini Art. 179<sup>quater</sup>
 
-Registrazioni non punibili Art. 179<sup>quinquies</sup> Messa in circolazione e propaganda di apparecchi di ascolto, di registrazione del suono e delle immagini Art. 179<sup>sexies</sup>
+Registrazioni non punibili Art. 179quinquies
+
+Messa in circolazione e propaganda di apparecchi di ascolto, di registrazione del suono e delle immagini Art. 179<sup>sexies</sup>
 
 Abuso di impianti di telecomunicazioni Art. 179<sup>septies</sup>
 
@@ -5371,9 +5384,7 @@ Promovimento della prostituzione Art. 195
 Tratta di esseri umani Art. 196
 
 - 4. Pornografia Art. 197
-- 5. Contravvenzioni contro l’integrità sessuale.
-
-Molestie sessuali Art. 198
+- 5. Contravvenzioni contro l’integrità sessuale. Molestie sessuali Art. 198
 
 Esercizio illecito della prostituzione Art. 199
 
@@ -5499,11 +5510,9 @@ Organizzazione criminale Art. 260<sup>ter</sup>
 
 Messa in pericolo della sicurezza pubblica con armi Art. 260<sup>quater</sup>
 
-Finanziamento del terrorismo Art. 260<sup>quinquies</sup>
+Finanziamento del terrorismo Art. 260quinquies
 
-Perturbamento della libertà di credenza e di culto Art. 261
-
-Discriminazione razziale Art. 261<sup>bis</sup>
+Perturbamento della libertà di credenza e di culto Art. 261 Discriminazione razziale Art. 261<sup>bis</sup>
 
 Turbamento della pace dei defunti Art. 262
 
@@ -5565,9 +5574,7 @@ Attentati contro il diritto di voto Art. 280
 
 Corruzione elettorale Art. 281
 
-Frode elettorale Art. 282
-
-Incetta di voti Art. 282<sup>bis</sup>
+Frode elettorale Art. 282 Incetta di voti Art. 282<sup>bis</sup>
 
 Violazione del segreto del voto Art. 283
 
@@ -5629,9 +5636,7 @@ Dichiarazione falsa di una parte in giudizio Art. 306
 
 Falsa testimonianza, falsa perizia, falsa traduzione od interpretazione Art. 307
 
-Attenuazione di pene Art. 308
-
-Cause amministrative e procedura davanti a tribunali internazionali Art. 309
+Attenuazione di pene Art. 308 Cause amministrative e procedura davanti a tribunali internazionali Art. 309
 
 Liberazione di detenuti Art. 310
 
@@ -5649,7 +5654,7 @@ Art. 315 e 316
 
 Falsità in atti formati da pubblici ufficiali o funzionari Art. 317
 
-Art. 317<sup>bis</sup> Atti non punibili
+Atti non punibili Art. 317<sup>bis</sup>
 
 Falso certificato medico Art. 318
 
@@ -5673,7 +5678,7 @@ Mancata opposizione a una pubblicazione punibile Art. 322<sup>bis</sup>
 
 Corruzione passiva Art. 322<sup>quater</sup>
 
-Concessione di vantaggi Art. 322<sup>quinquies</sup>
+Concessione di vantaggi Art. 322quinquies
 
 Accettazione di vantaggi Art. 322<sup>sexies</sup>
 
@@ -5693,9 +5698,11 @@ Infrazioni alle disposizioni sulla protezione dei conduttori di locali d’abita
 Persone giuridiche, società commerciali e ditte individuali
 
 - 1. Nel caso degli articoli 323–325 Art. 326
-- 2. Nel caso dell’articolo 325<sup>bis</sup> Art. 326<sup>bis</sup>
+- 2. Nel caso dell’arti- colo 325<sup>bis</sup> Art. 326<sup>bis</sup>
 
-Contravvenzioni alle disposizioni sulle ditte commerciali Art. 326<sup>ter</sup> False informazioni da parte di istituzioni di previdenza a favore del personale Art. 326<sup>quater</sup>
+Contravvenzioni alle disposizioni sulle ditte commerciali Art. 326<sup>ter</sup>
+
+False informazioni da parte di istituzioni di previdenza a favore del personale Art. 326<sup>quater</sup>
 
 Art. 327
 
@@ -5747,10 +5754,10 @@ Art. 341 e 342
 
 Art. 344
 
-## Titolo quarto: Delle autorità cantonali. Della loro competenza per materia e per territorio. Dell’assistenza fra le autorità 
+## Titolo quarto: Delle autorità cantonali Della loro competenza per materia e per territorio Dell’assistenza fra le autorità 
 
 - 1. Competenza per materia Art. 345
-- 2. Competenza per ragione di territorio
+- 2. Competenza per ragione di territorio.
 
 Foro del luogo del reato Art. 346
 
@@ -5761,6 +5768,8 @@ Foro per i reati commessi all’estero Art. 348
 Foro per i compartecipi Art. 349
 
 Foro in caso di concorso di reati Art. 350
+
+Foro in caso di confisca indipendente Art. 350<sup>bis</sup>
 
 Contestazioni sul foro Art. 351
 
@@ -5773,7 +5782,7 @@ Competenza Art. 351<sup>ter</sup>
 
 Compiti Art. 351<sup>quater</sup>
 
-Protezione dei dati Art. 351<sup>quinquies</sup>
+Protezione dei dati Art. 351quinquies
 
 Aiuti finanziari e indennità Art. 351<sup>sexies</sup>
 
@@ -5805,9 +5814,9 @@ Diritto d’avviso Art. 358<sup>ter</sup>
 
 Scopo Art. 359
 
-Contenuto Art. 360
+Contenuto Art. 360 Trattamento dei dati e accesso Art. 360<sup>bis</sup>
 
-Trattamento dei dati e accesso Art. 360 Misure e pene per adolescenti Art. 361
+Misure e pene per adolescenti Art. 361
 
 Art. 362
 
@@ -5854,9 +5863,9 @@ Impiego durante la privazione della libertà Art. 377
 Impiego dopo la liberazione Art. 378
 
 - 3. Patronato Art. 379
-- 4. Multe.
+- 4. Multe. Spese. Confisca. Devoluzioni allo Stato. Risarcimento dei danni.
 
-Spese. Confisca. Devoluzioni allo Stato. Risarcimento dei danni. Esecuzione Art. 380
+Esecuzione Art. 380
 
 Disposizione del ricavo Art. 381
 
@@ -5901,5 +5910,3 @@ Abrogazione di leggi cantonali Art. 400
 Art. 400<sup>bis</sup>
 
 Attuazione del Codice Art. 401
-
-## Disposizioni finali della modificazione del 18 marzo 1971 
