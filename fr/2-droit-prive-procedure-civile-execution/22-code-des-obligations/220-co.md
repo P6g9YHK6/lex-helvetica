@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20000501/fr"
-version_date: "2000-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20010101/fr"
+version_date: "2001-01-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ R[^preface-1]O
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 2 mai 2000)
+du 30 mars 1911 (Etat le 3 octobre 2000)
 
 L'Assemblée fédérale de la Confédération suisse,
 
@@ -500,14 +500,6 @@ L'acquéreur ne peut invoquer son droit de révocation:
 <sup>4</sup> L'acquéreur ne doit aucun autre dédommagement au fournisseur.
 
 [^art_40f-1]: Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er juillet 1991 (RO 1991 846 848; FF 1986 II 360).
-
-###### VI. For
-
-###### Art. 40*g*[^art_40g-1]
-
-En cas de litige portant sur le droit de révocation, l'acquéreur peut saisir le tribunal au domicile du défendeur ou à son propre domicile.
-
-[^art_40g-1]: Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er juillet 1991 (RO 1991 846 848; FF 1986 II 360).
 
 #### Chapitre II: Des obligations résultant d'actes illicites
 
@@ -993,7 +985,9 @@ Le créancier est en demeure lorsqu'il refuse sans motif légitime d'accepter la
 
 <sup>1</sup> Lorsque le créancier est en demeure, le débiteur a le droit de consigner la chose aux frais et risques du créancier et de se libérer ainsi de son obligation.
 
-<sup>2</sup> Le juge du lieu du paiement décide du lieu de la consignation; toutefois les marchandises peuvent, même sans décision du juge, être consignées dans un entrepôt.
+<sup>2</sup> Le juge décide du lieu de la consignation; toutefois les marchandises peuvent, même sans décision du juge, être consignées dans un entrepôt.[^art_92-1]
+
+[^art_92-1]: Nouvelle teneur selon le ch. 5 de l'annexe à la loi du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
 
 ###### b. Droit de <br>vendre
 
@@ -2434,13 +2428,9 @@ Le juge peut accorder des facilités de paiement à l'acheteur en demeure et int
 
 [^art_226k-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226*f* à 226*k*, voir l'art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
 
-###### 6. For et tribunal arbitral
+###### 6. ...
 
-###### Art. 226*l*[^art_226l-1]
-
-Pour le jugement des contestations découlant d'une vente par acomptes, l'acheteur domicilié en Suisse ne peut pas renoncer d'avance au for de son domicile, ni convenir avec le vendeur d'une juridiction arbitrale.
-
-[^art_226l-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
+###### Art. 226*l*
 
 ###### 7. Champ d'application
 
@@ -3595,19 +3585,9 @@ Les cantons désignent les autorités compétentes et règlent la procédure.
 
 <sup>3</sup> Les cantons peuvent désigner comme autorité de conciliation les organes paritaires prévus dans des contrats-cadres ou dans des conventions semblables.
 
-##### C. For
+##### C. ...
 
 ###### Art. 274*b*
-
-<sup>1</sup> Les litiges relatifs aux baux à loyer sont portés:
-
-- a. Lorsqu'il s'agit de baux d'immeubles, devant l'autorité de conciliation et le juge du lieu de situation de l'immeuble;
-- b. Lorsqu'il s'agit de baux de choses mobilières, devant le juge du domicile du défendeur.
-
-<sup>2</sup> Le locataire domicilié en Suisse ne peut pas renoncer à l'avance au for prévu au premier alinéa lorsqu'il s'agit:
-
-- a. De locaux d'habitation;
-- b. De choses mobilières louées par le locataire pour son usage privé et par le bailleur dans l'exercice de son activité professionnelle.
 
 ##### D. Tribunal arbitral
 
@@ -4834,7 +4814,7 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 - b. Pendant que le travailleur, représentant élu des travailleurs, est membre d'une commission d'entreprise ou d'une institution liée à l'entreprise et que l'employeur ne peut prouver qu'il avait un motif justifié de résiliation.
 - c. [^art_336-3] Sans respecter la procédure de consultation prévue pour les licenciements collectifs (art. 335*f*).
 
-<sup>3</sup> Dans les cas prévus au 2e alinéa, lettre b, la protection du représentant des travailleurs dont le mandat a pris fin en raison <br>d'un transfert des rapports de travail (art. 333) est maintenue jusqu'au moment où ce mandat aurait expiré si le transfert n'avait pas eu lieu.[^art_336-4]
+<sup>3</sup> Dans les cas prévus au 2e alinéa, lettre b, la protection du représentant des travailleurs dont le mandat a pris fin en raison d'un transfert des rapports de travail (art. 333) est maintenue jusqu'au moment où ce mandat aurait expiré si le transfert n'avait pas eu lieu.[^art_336-4]
 
 [^art_336-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 [^art_336-2]: Nouvelle teneur selon le ch. 3 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RS 824.0).
@@ -5089,16 +5069,17 @@ En cas d'insolvabilité de l'employeur, le travailleur peut résilier immédiate
 
 ###### Art. 343
 
-<sup>1</sup> Les litiges relevant du contrat de travail seront portés, à choix, devant le for du domicile du défendeur ou du lieu de l'exploitation ou du ménage pour lequel le travailleur accomplit son travail.
+<sup>1</sup> …[^art_343-1]
 
-<sup>2</sup> Les cantons sont tenus de soumettre à une procédure simple et rapide tous les litiges résultant du contrat de travail dont la valeur litigieuse ne dépasse pas 20 000 francs; le montant de la demande détermine la valeur litigieuse, sans égard aux conclusions reconventionnelles.[^art_343-1]
+<sup>2</sup> Les cantons sont tenus de soumettre à une procédure simple et rapide tous les litiges résultant du contrat de travail dont la valeur litigieuse ne dépasse pas 20 000 francs; le montant de la demande détermine la valeur litigieuse, sans égard aux conclusions reconventionnelles.[^art_343-2]
 
 <sup>3</sup> Dans les litiges au sens de l'alinéa précédent, les parties n'ont à supporter ni émoluments ni frais judiciaires; toutefois, le juge peut infliger une amende à la partie téméraire et mettre à sa charge tout ou partie des émoluments et frais judiciaires.
 
-<sup>4</sup> Dans ces litiges, le juge établit d'office les faits et apprécie librement les preuves.[^art_343-2]
+<sup>4</sup> Dans ces litiges, le juge établit d'office les faits et apprécie librement les preuves.[^art_343-3]
 
-[^art_343-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
+[^art_343-1]: Abrogé par le ch. 5 de l'annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 [^art_343-2]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
+[^art_343-3]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
 #### Chapitre II: <br>Des contrats individuels de travail de caractère spécial
 
@@ -5513,13 +5494,14 @@ Le droit impératif de la Confédération et des cantons l'emporte sur la conven
 
 <sup>1</sup> Il ne peut être dérogé aux dispositions ci-après par accord, contrat-type de travail ou convention collective, ni au détriment de l'employeur ni au détriment du travailleur:
 
-article 321*c*, 1er alinéa (heures de travail supplémentaire); <br>article 323, 4e alinéa (avances); <br>article 323*b*, 2e alinéa (compensation avec des créances <br> contre l'autre partie); <br>article 325, 2e alinéa (cession et mise en gage de créances de salaire); <br>article 326, 2e alinéa (fourniture de travail); <br>article 329*d*, 2e et 3e alinéas (salaire afférent aux vacances); <br>article 331, 1er et 2e alinéas (prestations pour la prévoyance en faveur du personnel); <br>article 331*b*, (cession et mise en gage de créances en prestations de prévoyance);[^art_361-1] <br>...[^art_361-2] <br>article 334, 3e alinéa (résiliation en cas de contrat de longue durée); <br>article 335 (résiliation du contrat); <br>article 336, 1er alinéa (résiliation abusive); <br>article 336*a* (indemnité en cas de résiliation abusive); <br>article 336*b* (indemnité, procédure); <br>article 336*d* (résiliation en temps inopportun par le travailleur); <br>article 337, 1er et 2e alinéas (résiliation immédiate pour justes motifs); <br>article 337*b*, 1er alinéa (conséquences de la résiliation justifiée); <br>article 337*d* (conséquences de la non-entrée en service ou de l'abandon injustifié de l'emploi); <br>article 339, 1er alinéa (exigibilité des créances); <br>article 339*a* (restitution); <br>article 340*b*, 1er et 2e alinéas (conséquences des contraventions à la prohibition de faire concurrence); <br>article 342, 2e alinéa (effets de droit civil du droit public); <br>article 343, 1er alinéa (choix du for ordinaire); <br>article 346 (résiliation anticipée du contrat d'apprentis sage); <br>article 349*c*, 3e alinéa (empêchement de voyager); <br>article 350 (cas spécial de résiliation); <br>article 350*a*, 2e alinéa (restitution).[^art_361-3]
+article 321*c*, 1er alinéa (heures de travail supplémentaire); <br>article 323, 4e alinéa (avances); <br>article 323*b*, 2e alinéa (compensation avec des créances <br> contre l'autre partie); <br>article 325, 2e alinéa (cession et mise en gage de créances de salaire); <br>article 326, 2e alinéa (fourniture de travail); <br>article 329*d*, 2e et 3e alinéas (salaire afférent aux vacances); <br>article 331, 1er et 2e alinéas (prestations pour la prévoyance en faveur du personnel); <br>article 331*b*, (cession et mise en gage de créances en prestations de prévoyance);[^art_361-1] <br>...[^art_361-2] <br>article 334, 3e alinéa (résiliation en cas de contrat de longue durée); <br>article 335 (résiliation du contrat); <br>article 336, 1er alinéa (résiliation abusive); <br>article 336*a* (indemnité en cas de résiliation abusive); <br>article 336*b* (indemnité, procédure); <br>article 336*d* (résiliation en temps inopportun par le travailleur); <br>article 337, 1er et 2e alinéas (résiliation immédiate pour justes motifs); <br>article 337*b*, 1er alinéa (conséquences de la résiliation justifiée); <br>article 337*d* (conséquences de la non-entrée en service ou de l'abandon injustifié de l'emploi); <br>article 339, 1er alinéa (exigibilité des créances); <br>article 339*a* (restitution); <br>article 340*b*, 1er et 2e alinéas (conséquences des contraventions à la prohibition de faire concurrence); <br>article 342, 2e alinéa (effets de droit civil du droit public); <br>...[^art_361-3] <br>article 346 (résiliation anticipée du contrat d'apprentis sage); <br>article 349*c*, 3e alinéa (empêchement de voyager); <br>article 350 (cas spécial de résiliation); <br>article 350*a*, 2e alinéa (restitution).[^art_361-4]
 
 <sup>2</sup> Les accords et les dispositions de contrats-types de travail et de conventions collectives qui dérogent aux dispositions susdites au détriment de l'employeur ou du travailleur, sont nuls.
 
 [^art_361-1]: Introduit par le ch. 2 de l'annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RS 831.42).
 [^art_361-2]: Abrogé par le ch. 2 de l'annexe à la loi du 17 déc. 1993 sur le libre passage (RS 831.42).
-[^art_361-3]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
+[^art_361-3]: Abrogé par le ch. 5 de l'annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+[^art_361-4]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
 ##### B. Dispositions auxquelles <br>il ne peut pas être dérogé <br>au détriment du travailleur
 
@@ -6349,7 +6331,7 @@ Celui qui, sans mandat, gère l'affaire d'autrui, est tenu de la gérer conform�
 
 <sup>2</sup> Sa responsabilité doit toutefois être appréciée avec moins de rigueur quand il a géré l'affaire du maître pour prévenir un dommage dont ce dernier était menacé.
 
-<sup>3</sup> Lorsqu'il a entrepris la gestion contre la volonté que le maître a manifestée en termes exprès ou de quelque autre manière reconnaissable, et si cette défense n'était contraire ni aux lois, ni aux moeurs, il est tenu même des cas fortuits, à moins qu'il ne prouve qu'ils seraient aussi survenus sans son immixtion. <br>
+<sup>3</sup> Lorsqu'il a entrepris la gestion contre la volonté que le maître a manifestée en termes exprès ou de quelque autre manière reconnaissable, et si cette défense n'était contraire ni aux lois, ni aux moeurs, il est tenu même des cas fortuits, à moins qu'il ne prouve qu'ils seraient aussi survenus sans son immixtion.
 
 ##### III. Incapacité <br>du gérant
 
@@ -6515,7 +6497,7 @@ Le commissionnaire n'est plus admis à se porter personnellement acheteur ou ven
 
 ##### Art. 439
 
-Le commissionnaire-expéditeur ou agent de transport qui, moyennant salaire et en son propre nom, se charge d'expédier ou de réexpédier des marchandises pour le compte de son commettant, est assimilé au commissionnaire, mais n'en est pas moins soumis, en ce qui concerne le transport des marchandises, aux dispositions qui régissent le voiturier. <br>
+Le commissionnaire-expéditeur ou agent de transport qui, moyennant salaire et en son propre nom, se charge d'expédier ou de réexpédier des marchandises pour le compte de son commettant, est assimilé au commissionnaire, mais n'en est pas moins soumis, en ce qui concerne le transport des marchandises, aux dispositions qui régissent le voiturier.
 
 ### Titre seizième: Du contrat de transport
 
@@ -8530,7 +8512,9 @@ Sont inscrits au registre du commerce:
 
 <sup>2</sup> La demande d'inscription est faite par les membres du conseil d'administration chargés de représenter la société
 
-<sup>3</sup> L'inscription crée, pour les affaires de la succursale, un for à son siège, en sus du for de l'établissement principal.
+<sup>3</sup> …[^art_642-1]
+
+[^art_642-1]: Abrogé par le ch. 5 de l'annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
 ##### H. Acquisition de la personnalité
 
@@ -9121,7 +9105,7 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 <sup>2</sup> L'actif circulant se subdivise en liquidités, créances résultant de ventes et de prestations de services, autres créances et stocks; l'actif immobilisé, en immobilisations financières, corporelles et incorporelles.
 
-<sup>3</sup> Les fonds étrangers se subdivisent en dettes sur achats et prestations de services, autres dettes à court terme, dettes à long terme et provisions pour risques et charges; les fonds propres en capital-actions, réserves légales et autres réserves, et en bénéfice résultant du bilan. <br>
+<sup>3</sup> Les fonds étrangers se subdivisent en dettes sur achats et prestations de services, autres dettes à court terme, dettes à long terme et provisions pour risques et charges; les fonds propres en capital-actions, réserves légales et autres réserves, et en bénéfice résultant du bilan.
 
 <sup>4</sup> Sont également indiqués séparément la part non libérée du capital-actions, le montant global des participations, des créances et des dettes envers d'autres sociétés du groupe ou envers les actionnaires qui détiennent une participation dans la société, les comptes de régularisation et le déficit résultant du bilan.
 
@@ -10807,13 +10791,11 @@ Toutes les personnes qui s'occupent de la vérification des comptes annuels et d
 
 <sup>2</sup> Si les dommages-intérêts dérivent d'une infraction soumise par les lois pénales à une prescription de plus longue durée, cette prescription s'applique à l'action civile.
 
-##### E. For
-
-###### Art. 761
-
-L'action peut être ouverte devant le juge au siège de la société contre toutes les personnes responsables.
-
 #### Chapitre VII: Participation de corporations de droit public
+
+##### Art. 761[^art_761-1]
+
+[^art_761-1]: Abrogé par le ch. 5 de l'annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
 ##### Art. 762
 
@@ -10930,7 +10912,7 @@ Les décisions de l'assemblée générale concernant la transformation du but so
 
 ###### Art. 773
 
-Le capital social ne peut être inférieur à 20 000 francs ni excéder <br>2 millions de francs.
+Le capital social ne peut être inférieur à 20 000 francs ni excéder 2 millions de francs.
 
 ##### C. Part sociale
 
@@ -11048,7 +11030,9 @@ Sont inscrits sur le registre du commerce:
 
 <sup>2</sup> La demande d'inscription est signée par tous les gérants.
 
-<sup>3</sup> L'inscription crée, pour les affaires de la succursale, un for à son siège en sus du for de l'établissement principal.
+<sup>3</sup> …[^art_782-1]
+
+[^art_782-1]: Abrogé par le ch. 5 de l'annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
 ##### H. Acquisition de la personnalité
 
@@ -11609,7 +11593,9 @@ Ne sont valables qu'à la condition de figurer dans les statuts les dispositions
 
 <sup>2</sup> La demande d'inscription est faite par les administrateurs chargés de représenter la société.
 
-<sup>3</sup> L'inscription crée, pour les affaires de la succursale, un for à son siège, en sus du for de l'établissement principal.
+<sup>3</sup> …[^art_837-1]
+
+[^art_837-1]: Abrogé par le ch. 5 de l'annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
 ###### V. Acquisition de la personnalité
 
@@ -12967,19 +12953,23 @@ Le débiteur qui s'est réservé, sur le titre nominatif, la faculté de payer e
 
 ##### C. Annulation
 
-###### I. Des titres <br>au porteur en général
+###### I. En général
 
-###### 1. For et justification de <br>la requête
+###### 1. Requête[^1_requête-1]
+
+[^1_requête-1]: Nouvelle teneur selon le ch. 5 de l'annexe à la loi du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
 
 ###### Art. 981
 
 <sup>1</sup> L'annulation des titres au porteur, tels qu'actions, obligations, bons de jouissance, feuilles de coupons, talons pour le renouvellement des feuilles de coupons, mais à l'exclusion des coupons isolés, est prononcée par le juge à la requête de l'ayant droit.
 
-<sup>2</sup> Le juge compétent est celui du domicile du débiteur et, s'il s'agit d'actions, celui du lieu où la société anonyme a son siège.
+<sup>2</sup> …[^art_981-1]
 
 <sup>3</sup> Le requérant doit rendre plausible qu'il a possédé le titre et qu'il l'a perdu.
 
 <sup>4</sup> Lorsque le porteur a perdu seulement la feuille de coupons ou le talon dont le titre était muni, il suffit que le titre principal soit produit à l'appui de sa requête.
+
+[^art_981-1]: Abrogé par le ch. 5 de l'annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
 ###### 2. Défense <br>de payer
 
@@ -13865,9 +13855,11 @@ XIII. De l'annulation
 
 ###### Art. 1072
 
-<sup>1</sup> Celui qui est dessaisi sans sa volonté d'une lettre de change peut requérir du juge du lieu où le paiement doit être fait une ordonnance interdisant au tiré de payer le titre.
+<sup>1</sup> Celui qui est dessaisi sans sa volonté d’une lettre de change peut requérir du juge une ordonnance interdisant au tiré de payer le titre.[^art_1072-1]
 
 <sup>2</sup> Dans cette ordonnance, le juge autorise le tiré à consigner, lors de l'échéance, le montant de la lettre de change et il désigne le lieu de la consignation.
+
+[^art_1072-1]: Nouvelle teneur selon le ch. 5 de l'annexe à la loi du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
 
 ###### 2. Si le détenteur du titre est connu
 
@@ -14106,7 +14098,7 @@ les jours fériés, la computation des délais, l'interdiction des jours de grâ
 
 <sup>1</sup> Le souscripteur d'un billet à ordre est obligé de la même manière que l'accepteur d'une lettre de change.
 
-<sup>2</sup> Les billets à ordre payables à un certain délai de vue doivent être présentés au visa du souscripteur dans les délais fixés à l'article 1013. Le délai de vue court de la date du visa signé du souscripteur sur le billet. Le refus du souscripteur de donner son visa daté est constaté <br>par un protêt (art. 1015) dont la date sert de point de départ au délai <br>de vue.
+<sup>2</sup> Les billets à ordre payables à un certain délai de vue doivent être présentés au visa du souscripteur dans les délais fixés à l'article 1013. Le délai de vue court de la date du visa signé du souscripteur sur le billet. Le refus du souscripteur de donner son visa daté est constaté par un protêt (art. 1015) dont la date sert de point de départ au délai de vue.
 
 #### Chapitre V: Du chèque
 
@@ -14785,7 +14777,9 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 <sup>3</sup> Si le débiteur ne donne pas suite à la demande, le juge peut autoriser ses auteurs à convoquer eux-mêmes l'assemblée.
 
-<sup>4</sup> Le juge compétent est celui du domicile actuel ou du dernier domicile du débiteur en Suisse, le cas échéant, celui du lieu de son dernier établissement industriel ou commercial.
+<sup>4</sup> …[^art_1165-1]
+
+[^art_1165-1]: Abrogé par le ch. 5 de l'annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
 ###### 2. Sursis
 
@@ -15218,7 +15212,7 @@ Sont abrogés dès l'entrée en vigueur de la présente loi:
 - 9. L'article 19 de la loi fédérale du 28 septembre 1956[^art_6-8] permettant d'étendre le champ d'application de la convention collective de travail;
 - 10. L'article 49 de la loi fédérale du 23 mars 1962[^art_6-9] sur la protection civile;
 - 11. Les articles 20, 2e alinéa, et 59 de la loi fédérale du 20 septembre 1963[^art_6-10] sur la formation professionnelle;
-- 12. Les articles 64 et 72, 2e alinéa, lettre a*,* de la loi fédérale du <br>13 mars 1964[^art_6-11] sur le travail dans l'industrie, l'artisanat et le commerce (loi sur le travail).
+- 12. Les articles 64 et 72, 2e alinéa, lettre a*,* de la loi fédérale du 13 mars 1964[^art_6-11] sur le travail dans l'industrie, l'artisanat et le commerce (loi sur le travail).
 
 [^art_6-1]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
 [^art_6-2]: RS 821.41
@@ -15303,7 +15297,7 @@ Le Conseil fédéral fixe la date de l'entrée en vigueur de la présente loi.
 
 [^dispositions_transitoires_du_titre_vingt-2]: RS 631.0
 
-## Dispositions finales et transitoires des titres vingt-quatrième à trente-troisième[^dispositions_finales_et_transitoires_des-1]
+## Dispositions finales et transitoires des titres <br>vingt-quatrième à trente-troisième[^dispositions_finales_et_transitoires_des-1]
 
 [^dispositions_finales_et_transitoires_des-1]: Introduites par la LF du 18 déc. 1936 (RO 53 185; FF 1928 I 233, 1932 I 217).
 
@@ -15465,7 +15459,7 @@ La loi fédérale du 8 novembre 1934[^art_17-1] sur les banques et les caisses d
 
 3\. L'article 14 est complété par un 4e alinéa, de la teneur suivante:
 
-... <br>
+…
 
 4\. L'article 39 est abrogé et remplacé par la disposition suivante:
 
@@ -15618,7 +15612,7 @@ Le Conseil fédéral fixe la date de l'entrée en vigueur.
 - Toutefois, lorsqu'un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l'ancien droit, de facilités égales ou correspondantes à celles que prévoit l'article 1170, il en sera tenu équitablement compte lors de l'application de cette disposition.
 - En outre les dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 revisant les titres vingt-quatrième à trente-troisième du code des obligations sont applicables.
 - 4. La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l'ordonnance du Conseil fédéral du 20 février 1918[^dispositions_finales_du_chapitre_ii_du_t-5] sur la communauté des créanciers dans les emprunts par obligations.
-- 5. Le Conseil fédéral fixe la date de l'entrée en vigueur de la présente loi. <br>
+- 5. Le Conseil fédéral fixe la date de l'entrée en vigueur de la présente loi.
 
 [^dispositions_finales_du_chapitre_ii_du_t-2]: Cet article a actuellement une nouvelle teneur.
 [^dispositions_finales_du_chapitre_ii_du_t-3]: [RS 10 440; RO 1949 I 820 ch. II ch. 2 II 1769, 1950 II 995, 1953 505. RO 1955 1129 art. 80 let. c]
