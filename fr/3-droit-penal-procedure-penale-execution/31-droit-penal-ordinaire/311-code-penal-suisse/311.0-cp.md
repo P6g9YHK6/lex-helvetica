@@ -3,21 +3,21 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19970201/fr"
-version_date: "1997-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/19970901/fr"
+version_date: "1997-09-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
 source_format: "docx"
 ---
 
-(Etat le 14ème janvier 1997)[^preface-1]¶
+(Etat le 29ème juillet 1997)[^preface-1]¶
 
 86311.01942010119371221311.0
 
 Code pénal suisse
 
-du 21 décembre 1937 (Etat le 14 janvier 1997)
+du 21 décembre 1937 (Etat le 29 juillet 1997)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2477,7 +2477,13 @@ sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement.
 
 4\. La peine sera l’emprisonnement si l’auteur a agi en admettant par erreur que sa victime était âgée de 16 ans au moins alors qu’en usant des précautions voulues il aurait pu éviter l’erreur.
 
-5\. L’action pénale se prescrit par cinq ans.
+5....[^art_187-1]©f_ABROG_971626®2)
+
+6.[^art_187-2]©f_INT_971626®3) L'action pénale se prescrit également par dix ans, si le délai de prescription prévu au chiffre 5 dans sa version du 21 juin 1991[^art_187-3]©f_RO_921670®4) n'est pas encore échu le 1er septembre 1997.
+
+[^art_187-1]: ©f_ABROG_971626® 2) Abrogé par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320)
+[^art_187-2]: ©f_INT_971626® 3) Introduit par le ch. I de la LF du 21 mars 1997, en vigueur depuis le 1er sept. 1997 (RO 1997 1626; FF 1996 IV 1315 1320).
+[^art_187-3]: ©f_RO_921670® 4) RO 1992 1670
 
 ##### Actes d’ordre sexuel avec <br>des personnes dépendantes
 
@@ -2495,7 +2501,7 @@ sera puni de l’emprisonnement.
 
 ##### Contrainte <br>sexuelle
 
-###### Art. 189
+###### <br>Art. 189
 
 1 Celui qui, notamment en usant de menace ou de violence envers une personne, en exerçant sur elle des pressions d’ordre psychique ou en la mettant hors d’état de résister l’aura contrainte à subir un acte analogue à l’acte sexuel ou un autre acte d’ordre sexuel, sera puni de la réclusion pour dix ans au plus ou de l’emprisonnement.
 
