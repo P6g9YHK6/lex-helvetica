@@ -3,21 +3,21 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20000101/fr"
-version_date: "2000-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20000501/fr"
+version_date: "2000-05-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
-source_format: "docx"
+source_format: "doc"
 ---
 
-[^preface-1]¶ (Etat le 27 avril 1999)220 up6
+R[^preface-1]O
 
 # Loi fédérale <br>complétant le Code civil suisse
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 27 avril 1999)
+du 30 mars 1911 (Etat le 2 mai 2000)
 
 L'Assemblée fédérale de la Confédération suisse,
 
@@ -909,11 +909,13 @@ Celui qui poursuit l'exécution d'un contrat bilatéral doit avoir exécuté ou 
 
 ###### I. Monnaie du pays
 
-###### Art. 84
+###### Art. 84[^art_84-1]
 
-<sup>1</sup> Le paiement d'une dette qui a pour objet une somme d'argent se fait en monnaie du pays.
+<sup>1</sup> Le paiement d'une dette qui a pour objet une somme d'argent se fait en moyens de paiement ayant cours légal dans la monnaie due.
 
-<sup>2</sup> Si le contrat indique une monnaie qui n'a pas cours légal dans le lieu du paiement, la dette peut être acquittée en monnaie du pays au cours du jour de l'échéance, à moins que l'exécution littérale du contrat n'ait été stipulée par les mots «valeur effective» ou par quelque autre expression analogue.
+<sup>2</sup> Si la dette est exprimée dans une monnaie qui n’est pas la monnaie du pays du lieu de paiement, elle peut être acquittée en monnaie du pays au cours du jour de l’échéance, à moins que l’exécution littérale du contrat n’ait été stipulée par les mots «valeur effective» ou par quelqu’autre complément analogue.
+
+[^art_84-1]: Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 22 déc. 1999 sur l'unité monétaire et les moyens de paiement, en vigueur depuis le 1er mai 2000 (RS 941.10).
 
 ###### II. Imputation
 
@@ -2219,9 +2221,7 @@ Les droits de préemption et de réméré peuvent être convenus pour une durée
 
 [^art_216d-1]: Introduit par le ch. II de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
 
-###### III. Exercice, préemption[^iii_exercice_préemption-1]
-
-[^iii_exercice_préemption-1]: Lire "péremption" (Dans le texte allemand "Verwirkung" et dans le texte italien "Perenzione").
+###### III. Exercice, préemption
 
 ###### Art. 216*e*[^art_216e-1]
 
@@ -4414,8 +4414,8 @@ Le travailleur exécute en personne le travail dont il s'est chargé, à moins q
 
 <sup>2</sup> Il prend, pour protéger la vie, la santé et l'intégrité personnelle du travailleur, les mesures commandées par l'expérience, applicables en l'état de la technique, et adaptées aux conditions de l'exploitation ou du ménage, dans la mesure où les rapports de travail et la nature du travail permettent équitablement de l'exiger de lui.[^art_328-2]
 
-[^art_328-1]: Phrase introduite par le ch. 3 de l'annexe à la loi du 24 mars 1995 sur l'égalité, en vigueur depuis le 1er juillet 1996 (RS 151).
-[^art_328-2]: Nouvelle teneur selon le ch. 3 de l'annexe à la loi du 24 mars 1995 sur l'égalité, en vigueur depuis le 1er juillet 1996 (RS 151).
+[^art_328-1]: Phrase introduite par le ch. 3 de l'annexe à la loi du 24 mars 1995 sur l'égalité, en vigueur depuis le 1er juillet 1996 (RS 151.1).
+[^art_328-2]: Nouvelle teneur selon le ch. 3 de l'annexe à la loi du 24 mars 1995 sur l'égalité, en vigueur depuis le 1er juillet 1996 (RS 151.1).
 
 ###### 2. Communauté domestique
 
@@ -6349,11 +6349,11 @@ Celui qui, sans mandat, gère l'affaire d'autrui, est tenu de la gérer conform�
 
 <sup>2</sup> Sa responsabilité doit toutefois être appréciée avec moins de rigueur quand il a géré l'affaire du maître pour prévenir un dommage dont ce dernier était menacé.
 
-<sup>3</sup> Lorsqu'il a entrepris la gestion contre la volonté que le maître a manifestée en termes exprès ou de quelque autre manière reconnaissable, et si cette défense n'était contraire ni aux lois, ni aux moeurs, il est tenu même des cas fortuits, à moins qu'il ne prouve qu'ils seraient aussi survenus sans son immixtion.
+<sup>3</sup> Lorsqu'il a entrepris la gestion contre la volonté que le maître a manifestée en termes exprès ou de quelque autre manière reconnaissable, et si cette défense n'était contraire ni aux lois, ni aux moeurs, il est tenu même des cas fortuits, à moins qu'il ne prouve qu'ils seraient aussi survenus sans son immixtion. <br>
 
 ##### III. Incapacité <br>du gérant
 
-###### <br>Art. 421
+###### Art. 421
 
 <sup>1</sup> Si le gérant était incapable de s'obliger par contrat, il n'est responsable de sa gestion que jusqu'à concurrence de son enrichissement ou du bénéfice dont il s'est dessaisi de mauvaise foi.
 
@@ -6515,7 +6515,7 @@ Le commissionnaire n'est plus admis à se porter personnellement acheteur ou ven
 
 ##### Art. 439
 
-Le commissionnaire-expéditeur ou agent de transport qui, moyennant salaire et en son propre nom, se charge d'expédier ou de réexpédier des marchandises pour le compte de son commettant, est assimilé au commissionnaire, mais n'en est pas moins soumis, en ce qui concerne le transport des marchandises, aux dispositions qui régissent le voiturier.
+Le commissionnaire-expéditeur ou agent de transport qui, moyennant salaire et en son propre nom, se charge d'expédier ou de réexpédier des marchandises pour le compte de son commettant, est assimilé au commissionnaire, mais n'en est pas moins soumis, en ce qui concerne le transport des marchandises, aux dispositions qui régissent le voiturier. <br>
 
 ### Titre seizième: Du contrat de transport
 
@@ -7288,6 +7288,14 @@ La caution peut requérir des sûretés du débiteur et, si la dette est exigibl
 
 <sup>3</sup> Les loteries ou tirages au sort autorisés à l'étranger ne jouissent pas, en Suisse, de la protection de la loi, à moins que l'autorité compétente n'ait permis la vente des billets.
 
+#### D. Jeu dans les maisons de jeu, prêts des maisons de jeu
+
+##### Art. 515*a*[^art_515a-1]
+
+Les jeux de hasard dans les maisons de jeu donnent un droit de créance dans la mesure où ils se sont déroulés dans une maison de jeu autorisée par l’autorité compétente.
+
+[^art_515a-1]: Introduit par le ch. 5 de l'annexe à la loi du 18 déc. 1998 sur les maisons de jeu, en vigueur depuis le 1er avril 2000 (RS 935.52).
+
 ### Titre vingt-deuxième: <br>De la rente viagère et du contrat d'entretien viager
 
 #### A. Rente viagère
@@ -7320,9 +7328,7 @@ Le contrat de rente viagère n'est valable que s'il a été fait en la forme éc
 
 <sup>3</sup> Si le débiteur tombe en faillite, le créancier peut faire valoir ses droits en réclamant un capital équivalent à celui qu'exigerait, au moment de l'ouverture de la faillite, la constitution d'une rente égale auprès d'une caisse de rentes sérieuse.
 
-###### 2. Cessibilité[^2_cessibilité-1]
-
-[^2_cessibilité-1]: Nouvelle teneur selon le ch. 6 de l'annexe à la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
+###### 2. Cessibilité
 
 ###### Art. 519
 
@@ -8345,9 +8351,7 @@ Ne sont valables qu'à la condition de figurer dans les statuts les dispositions
 
 [^art_627-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### 2. Dispositions particulières <br>relatives aux <br>apports en nature, aux reprises de biens et aux avantages particuliers[^2_dispositions_particulières_relatives_a-1]
-
-[^2_dispositions_particulières_relatives_a-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 2. Dispositions particulières <br>relatives aux <br>apports en nature, aux reprises de biens et aux avantages particuliers
 
 ###### Art. 628
 
@@ -8564,9 +8568,7 @@ Sont inscrits au registre du commerce:
 
 [^art_646-1]: Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757).
 
-##### J. Modification des statuts[^j_modification_des_statuts-1]
-
-[^j_modification_des_statuts-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+##### J. Modification des statuts
 
 ###### Art. 647
 
@@ -8888,9 +8890,7 @@ Dans les trois mois qui suivent la clôture de l'exercice, le conseil d'administ
 
 [^art_655-1]: Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757).
 
-###### 2. Droits attachés aux actions privilégiées[^2_droits_attachés_aux_actions_privilégié-1]
-
-[^2_droits_attachés_aux_actions_privilégié-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 2. Droits attachés aux actions privilégiées
 
 ###### Art. 656
 
@@ -9121,9 +9121,9 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 <sup>2</sup> L'actif circulant se subdivise en liquidités, créances résultant de ventes et de prestations de services, autres créances et stocks; l'actif immobilisé, en immobilisations financières, corporelles et incorporelles.
 
-<sup>3</sup> Les fonds étrangers se subdivisent en dettes sur achats et prestations de services, autres dettes à court terme, dettes à long terme et provisions pour risques et charges; les fonds propres en capital-actions, réserves légales et autres réserves, et en bénéfice résultant du bilan.
+<sup>3</sup> Les fonds étrangers se subdivisent en dettes sur achats et prestations de services, autres dettes à court terme, dettes à long terme et provisions pour risques et charges; les fonds propres en capital-actions, réserves légales et autres réserves, et en bénéfice résultant du bilan. <br>
 
-<br>4 Sont également indiqués séparément la part non libérée du capital-actions, le montant global des participations, des créances et des dettes envers d'autres sociétés du groupe ou envers les actionnaires qui détiennent une participation dans la société, les comptes de régularisation et le déficit résultant du bilan.
+<sup>4</sup> Sont également indiqués séparément la part non libérée du capital-actions, le montant global des participations, des créances et des dettes envers d'autres sociétés du groupe ou envers les actionnaires qui détiennent une participation dans la société, les comptes de régularisation et le déficit résultant du bilan.
 
 [^art_663a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
@@ -9614,9 +9614,7 @@ La société peut, après avoir entendu la personne concernée, biffer les inscr
 
 [^art_686a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### 5. Actions nominatives non <br>entièrement <br>libérées[^5_actions_nominatives_non_entièrement_li-1]
-
-[^5_actions_nominatives_non_entièrement_li-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 5. Actions nominatives non <br>entièrement <br>libérées
 
 ###### Art. 687
 
@@ -9705,9 +9703,7 @@ Si la société propose aux actionnaires de les faire représenter à une assemb
 
 [^art_689e-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### 4. S'il y a plusieurs ayants droit[^4_s_il_y_a_plusieurs_ayants_droit-1]
-
-[^4_s_il_y_a_plusieurs_ayants_droit-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 4. S'il y a plusieurs ayants droit
 
 ###### Art. 690
 
@@ -9999,9 +9995,7 @@ Si la loi ou les statuts n'en disposent pas autrement, l'assemblée générale p
 
 [^art_704-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### V. Droit de révoquer les membres du conseil d'administration et de l'organe <br>de révision[^v_droit_de_révoquer_les_membres_du_conse-1]
-
-[^v_droit_de_révoquer_les_membres_du_conse-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### V. Droit de révoquer les membres du conseil d'administration et de l'organe <br>de révision
 
 ###### Art. 705
 
@@ -10310,9 +10304,7 @@ La société répond des actes illicites commis dans la gestion de ses affaires 
 
 [^art_725a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### VIII. Révocation et suspension[^viii_révocation_et_suspension-1]
-
-[^viii_révocation_et_suspension-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### VIII. Révocation et suspension
 
 ###### Art. 726
 
@@ -11851,9 +11843,7 @@ Les associés exercent, dans l'assemblée générale ou dans les votations par c
 
 <sup>3</sup> Si une portion de l'excédent supérieure au taux usuel de l'intérêt pour les prêts à long terme sans sûretés spéciales est répartie sur les parts sociales, il est également prélevé au profit du fonds de réserve un dixième du montant dépassant le susdit taux.
 
-###### 5. Fonds de prévoyance[^5_fonds_de_prévoyance-1]
-
-[^5_fonds_de_prévoyance-1]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958 (RO 1958 389 392; FF 1956 II 845).
+###### 5. Fonds de prévoyance
 
 ###### Art 862
 
@@ -15021,7 +15011,7 @@ II. La présente loi entrera en vigueur le 1er janvier 1912.
 Le Conseil fédéral est chargé, conformément aux dispositions de la loi fédérale du 17 juin 1874[^dispositions_transitoires_de_la_loi_fédé-2] concernant les votations populaires sur les lois et arrêtés fédéraux, de publier la présente loi.
 
 [^dispositions_transitoires_de_la_loi_fédé-1]: RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
-[^dispositions_transitoires_de_la_loi_fédé-2]: [RS 1 162; RO 1962 827 art. 11 al. 3. RS 161.1 art. 89 let. b]
+[^dispositions_transitoires_de_la_loi_fédé-2]: [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
 
 ## Dispositions finales de la modification du 23 mars 1962[^dispositions_finales_de_la_modification_-1]
 
@@ -15046,7 +15036,7 @@ Les articles premier et 13 de la loi fédérale du 30 septembre 1943[^art_2-1] s
 
 …
 
-[^art_2-1]: [RS 2 945; RO 1970 308, 1978 2057. RS 241 art. 28]
+[^art_2-1]: [RS 2 945; RO 1970 308, 1978 2057. RO 1988 223 art. 28]
 
 ### C. Dispositions transitoires
 
@@ -15195,7 +15185,7 @@ La loi fédérale du 3 octobre 1951[^art_4-2] sur l'amélioration de l'agricultu
 
 Art. 100, 1er al. <br>...
 
-[^art_4-2]: [RO 1953 1095, 1954 1399 art. 1er, 1958 688, 1959 610, 1960 1334, 1962 205 1185 art. 14 1463, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 2611, 1992 1986 art. 36 al. 1, 1993 1571, 1994 28, 1995 1837 3517 ch. I 2, 1996 2783, 1997 1187 1190, 1998 1822; RS 211.412.11 art. 92 ch. 4, 414.71 annexe ch. 2, 431.01 annexe ch. 11, 616.1 appendice ch. 25, 814.20 art. 75 ch. 5, 817.0 art. 59 ch. 3, 832.20 annexe ch. 6. RS 910.1 annexe let. c].
+[^art_4-2]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
 
 ### Modification <br>de la loi <br>sur le travail
 
@@ -15230,16 +15220,16 @@ Sont abrogés dès l'entrée en vigueur de la présente loi:
 - 11. Les articles 20, 2e alinéa, et 59 de la loi fédérale du 20 septembre 1963[^art_6-10] sur la formation professionnelle;
 - 12. Les articles 64 et 72, 2e alinéa, lettre a*,* de la loi fédérale du <br>13 mars 1964[^art_6-11] sur le travail dans l'industrie, l'artisanat et le commerce (loi sur le travail).
 
-[^art_6-1]: [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1977 2249 ch. I 611, 1982 196, 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511; RS 832.20 annexe ch. 1, 837.0 art. 114, 961.01 annexe ch. 4. RS 832.10 annexe ch. 1]
+[^art_6-1]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
 [^art_6-2]: RS 821.41
-[^art_6-3]: [RS 8 231; RO 1951 1239 art. 14 al. 2; RS 822.11 art. 68. RS 822.31 art. 21 ch. 3]
+[^art_6-3]: [RS 8 231; RO 1951 1239 art. 14 al. 2, 1966 57 art. 68. RO 1983 108 art. 21 ch. 3]
 [^art_6-4]: [RS 2 768; RO 1966 57 art. 69]
 [^art_6-5]: [RO 1949 II 1394]
-[^art_6-6]: [RO 1953 1095, 1954 1399 art. 1er, 1958 688, 1959 610, 1960 1334, 1962 205 1185 art. 14 1463, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 2611, 1992 1986 art. 36 al. 1, 1993 1571, 1994 28, 1995 1837 3517 ch. I 2, 1996 2783, 1997 1187 1190, 1998 1822; RS 211.412.11 art. 92 ch. 4, 414.71 annexe ch. 2, 431.01 annexe ch. 11, 616.1 appendice ch. 25, 814.20 art. 75 ch. 5, 817.0 art. 59 ch. 3, 832.20 annexe ch. 6. RS 910.1 annexe let. c].
+[^art_6-6]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
 [^art_6-7]: RS 834.1. Actuellement «loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l'armée ou dans la protection civile».
 [^art_6-8]: RS 221.215.311
-[^art_6-9]: [RO 1962 1127, 1968 81, 1969 318 ch. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe ch. 22; RS 520.2 art. 22 al. 2 let. b, 520.3 art. 35, 833.1 annexe ch. 3. RS 520.1 art. 71]
-[^art_6-10]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RS 412.10 art. 785]
+[^art_6-9]: [RO 1962 1127, 1964 423 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]
+[^art_6-10]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RO 1979 1687 art. 785]
 [^art_6-11]: RS 822.11
 
 ### Adaptation <br>des rapports juridiques nés sous l'empire <br>de l'ancien droit
@@ -15339,9 +15329,7 @@ Les dispositions du titre final du code civil suisse du 10 décembre 1907[^art_1
 
 <sup>4</sup> Le Conseil fédéral peut, dans un cas déterminé, prolonger l'application de la loi ancienne aux sociétés coopératives d'assurance et de crédit. La demande doit lui en être faite avant l'expiration de trois ans à partir de l'entrée en vigueur de la loi.
 
-#### II. Fonds de bienfaisance[^ii_fonds_de_bienfaisance-1]
-
-[^ii_fonds_de_bienfaisance-1]: Actuellement «de prévoyance» (LF du 21 mars 1958 – RO 1958 389).
+#### II. Fonds de bienfaisance
 
 ##### Art. 3
 
@@ -15431,7 +15419,7 @@ Les lettres de change et les chèques créés avant l'entrée en vigueur de la p
 
 Les dispositions de l'ordonnance du 20 février 1918[^art_13-1] sur la communauté des créanciers dans les emprunts par obligations, de même que les arrêtés complémentaires du Conseil fédéral[^art_13-2], demeurent applicables aux cas qui ont été réglés sous leur empire.
 
-[^art_13-1]: [RO 34 231, 35 301, 36 637 913. RS 220 in fine, ch. 4 des disp. fin. du chap. II du tit. XXXIV]
+[^art_13-1]: [RO 34 231, 35 301, 36 637 913. RS 2 189 in fine, ch. 4 des disp. fin. du chap. II du tit. XXXIV]
 [^art_13-2]: [RO 51 684, 53 454, 57 1549, 58 936, 62 1072, 63 1343]
 
 ### H. ...
@@ -15477,9 +15465,9 @@ La loi fédérale du 8 novembre 1934[^art_17-1] sur les banques et les caisses d
 
 3\. L'article 14 est complété par un 4e alinéa, de la teneur suivante:
 
-…
+... <br>
 
-<br>4. L'article 39 est abrogé et remplacé par la disposition suivante:
+4\. L'article 39 est abrogé et remplacé par la disposition suivante:
 
 …
 
@@ -15491,7 +15479,7 @@ La loi fédérale du 8 novembre 1934[^art_17-1] sur les banques et les caisses d
 
 Sont abrogées, à compter de l'entrée en vigueur de la présente loi, toutes les dispositions contraires du droit civil fédéral, en particulier la troisième partie du code fédéral des obligations, du 14 juin 1881[^art_18-1], intitulée: «Des sociétés commerciales, des papiers-valeurs et des raisons de commerce» (art. 552 à 715, 720 à 880).
 
-[^art_18-1]: [RO 5 577, 11 449; RS 221.229.1 art. 103 al. 1. RS 210 tit. fin. art. 60 al. 2]
+[^art_18-1]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1. RS 2 3 tit. fin. art. 60 al. 2]
 
 ### M. Entrée en <br>vigueur de la présente loi
 
@@ -15630,9 +15618,7 @@ Le Conseil fédéral fixe la date de l'entrée en vigueur.
 - Toutefois, lorsqu'un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l'ancien droit, de facilités égales ou correspondantes à celles que prévoit l'article 1170, il en sera tenu équitablement compte lors de l'application de cette disposition.
 - En outre les dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 revisant les titres vingt-quatrième à trente-troisième du code des obligations sont applicables.
 - 4. La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l'ordonnance du Conseil fédéral du 20 février 1918[^dispositions_finales_du_chapitre_ii_du_t-5] sur la communauté des créanciers dans les emprunts par obligations.
-- 5. Le Conseil fédéral fixe la date de l'entrée en vigueur de la présente loi.
-
-<br>
+- 5. Le Conseil fédéral fixe la date de l'entrée en vigueur de la présente loi. <br>
 
 [^dispositions_finales_du_chapitre_ii_du_t-2]: Cet article a actuellement une nouvelle teneur.
 [^dispositions_finales_du_chapitre_ii_du_t-3]: [RS 10 440; RO 1949 I 820 ch. II ch. 2 II 1769, 1950 II 995, 1953 505. RO 1955 1129 art. 80 let. c]

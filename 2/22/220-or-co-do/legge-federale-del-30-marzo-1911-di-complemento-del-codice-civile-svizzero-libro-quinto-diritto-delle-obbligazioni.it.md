@@ -3,23 +3,21 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20000101/it"
-version_date: "2000-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20000501/it"
+version_date: "2000-05-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
-source_format: "docx"
+source_format: "doc"
 ---
 
-[^preface-1]¶ (Stato 27 aprile 1999)
-
-220 <br> <br>
+<br> <br>
 
 # Legge federale <br>di complemento del Codice civile svizzero
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 27 aprile 1999)
+del 30 marzo 1911 (Stato 2 maggio 2000)
 
 L'Assemblea federale della Confederazione Svizzera,
 
@@ -28,8 +26,6 @@ visto i messaggi del Consiglio federale del 3 marzo 1905 e del 1° giugno 1909,
 decreta:
 
 Codice delle obbligazioni
-
-[^preface-1]: RU 27 377 e CS 2 193
 
 ## Parte prima: Disposizioni generali
 
@@ -910,11 +906,13 @@ Chi domanda l'adempimento di un contratto bilaterale deve averlo per parte sua g
 
 ###### I. Moneta del paese
 
-###### Art. 84
+###### Art. 84[^art_84-1]
 
-<sup>1</sup> I debiti pecuniari devono essere pagati in moneta del paese.
+<sup>1</sup> I debiti pecuniari devono essere pagati con mezzi legali di pagamento della moneta in cui è stato contratto il debito.
 
-<sup>2</sup> Se la specie di moneta indicata nel contratto non ha corso legale nel luogo di pagamento, questo potrà farsi in moneta del paese al corso del giorno della scadenza, a meno che colla parola «effettiva» o con altra simile aggiunta non sia stato stipulato l'adempimento letterale del contratto.
+<sup>2</sup> Se il debito è espresso in una moneta che non è moneta del Paese nel luogo di pagamento, questo potrà farsi in moneta del Paese al corso del giorno della scadenza, a meno che con la parola «effettiva» o con altra simile aggiunta non sia stato stipulato l’adempimento letterale del contratto.
+
+[^art_84-1]: Nuovo testo giusta il n. 2 dell'appendice della LF del 22 dic. 1999 sull'unità monetaria e i mezzi di pagamento, in vigore dal 1° mag. 2000 (RS 941.10).
 
 ###### II. Imputazione
 
@@ -4406,8 +4404,8 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>2</sup> Egli deve prendere i provvedimenti realizzabili secondo lo stato della tecnica ed adeguati alle condizioni dell'azienda o dell'economia domestica, che l'esperienza ha dimostrato necessari per la tutela della vita, della salute e dell'integrità personale del lavoratore, in quanto il singolo rapporto di lavoro e la natura del lavoro consentano equamente di pretenderlo.[^art_328-2]
 
-[^art_328-1]: Per. introdotto dal n. 3 dell'all. alla LF del 24 mar. 1995 sulla parità dei sessi, in vigore dal 1° lug. 1996 (RS 151).
-[^art_328-2]: Nuovo testo giusta il n. 3 dell'all. alla LF del 24 mar. 1995 sulla parità dei sessi, in vigore dal 1° lug. 1996 (RS 151).
+[^art_328-1]: Per. introdotto dal n. 3 dell'all. alla LF del 24 mar. 1995 sulla parità dei sessi, in vigore dal 1° lug. 1996 (RS 151.1).
+[^art_328-2]: Nuovo testo giusta il n. 3 dell'all. alla LF del 24 mar. 1995 sulla parità dei sessi, in vigore dal 1° lug. 1996 (RS 151.1).
 
 ###### 2. Nella comunione domestica
 
@@ -4428,12 +4426,10 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in quanto si riferiscano all'idoneità lavorativa o siano necessari all'esecuzione del contratto di lavoro. Inoltre, sono applicabili le disposizioni della legge federale del 19 giugno 1992[^art_328b-3] sulla protezione dei dati.
 
 [^art_328b-1]: Introdotto dal n. 2 dall'all. della LF del 18 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RS 235.1).
-[^art_328b-2]: Testo rettificato dalla Commissione di redazione dell'Assemblea fedearale (art. 33 LRC).
+[^art_328b-2]: Testo rettificato dalla Commissione di redazione dell'Assemblea federale (art. 33 LRC).
 [^art_328b-3]: RS 291
 
-###### VIII. Tempo <br>libero, vacanze <br>e congedo per <br>attività giovanili extrascola- <br>stiche[^viii_tempo_libero_vacanze_e_congedo_per_-1]
-
-[^viii_tempo_libero_vacanze_e_congedo_per_-1]: Nuovo testo giusta l'art. 13 della L del 6 ott. 1989 sulle attività giovanili, in vigore dal 1° gen. 1991 (RS 446.1).
+###### VIII. Tempo <br>libero, vacanze <br>e congedo per <br>attività giovanili extrascola- <br>stiche
 
 ###### 1. Tempo libero
 
@@ -7273,6 +7269,14 @@ Il fideiussore può esigere garanzie dal debitore principale e, se il debito è 
 
 <sup>3</sup> Alle lotterie od estrazioni a sorte autorizzate all'estero è accordata nella Svizzera protezione, solo quando la competente autorità svizzera abbia permesso la vendita dei biglietti.
 
+#### D. Gioco nelle case da gioco, prestiti delle <br>case da gioco
+
+##### Art. 515*a*[^art_515a-1]
+
+I giochi d’azzardo nelle case da gioco danno luogo a pretese deducibili in giudizio per quanto la casa da gioco sia stata approvata dall’autorità competente.
+
+[^art_515a-1]: Introdotto dal n. 5 dell'all. della LF del 18 dic. 1998 sulle case da gioco, in vigore dal 1° apr. 2000 (RS 935.52).
+
 ### Titolo ventesimosecondo: <br>Della rendita vitalizia e del vitalizio
 
 #### A. Contratto di rendita vitalizia
@@ -7305,9 +7309,7 @@ Per la validità del contratto di rendita vitalizia si richiede l'atto scritto.
 
 <sup>3</sup> Se il debitore della rendita cade in fallimento, il creditore potrà pretendere un capitale eguale a quello, che si richiederebbe al momento della dichiarazione di fallimento per la costituzione di un'eguale rendita vitalizia presso un accreditato istituto di assicurazioni.
 
-###### 2. Cedibilità[^2_cedibilità-1]
-
-[^2_cedibilità-1]: Nuovo testo giusta il n. 6 dell'all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227 1307; FF 1991 III 1).
+###### 2. Cedibilità
 
 ###### Art. 519
 
@@ -8458,9 +8460,7 @@ Un revisore verifica la relazione sulla costituzione e attesta per scritto che �
 
 ##### G. Iscrizione nel registro di commercio
 
-###### I. Notifica- <br>zione[^i_notifica_zione-1]
-
-[^i_notifica_zione-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### I. Notifica- <br>zione
 
 ###### Art. 640
 
@@ -8510,9 +8510,7 @@ Vanno iscritte nel registro di commercio le seguenti indicazioni:
 
 ##### H. Acquisto <br>della personalità
 
-###### I. Momento; mancanza dei requisiti[^i_momento_mancanza_dei_requisiti-1]
-
-[^i_momento_mancanza_dei_requisiti-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### I. Momento; mancanza dei requisiti
 
 ###### Art. 643
 
@@ -8544,9 +8542,7 @@ Vanno iscritte nel registro di commercio le seguenti indicazioni:
 
 [^art_646-1]: Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
 
-##### J. Modificazione dello statuto[^j_modificazione_dello_statuto-1]
-
-[^j_modificazione_dello_statuto-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+##### J. Modificazione dello statuto
 
 ###### Art. 647
 
@@ -8852,9 +8848,7 @@ Entro tre mesi dalla chiusura dell'esercizio, il consiglio d'amministrazione not
 
 ###### III. Azioni <br>privilegiate
 
-###### 1. Condizioni[^1_condizioni-1]
-
-[^1_condizioni-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### 1. Condizioni
 
 ###### Art. 654
 
@@ -8868,9 +8862,7 @@ Entro tre mesi dalla chiusura dell'esercizio, il consiglio d'amministrazione not
 
 [^art_655-1]: Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733 784; FF 1983 II 713).
 
-###### 2.Diritti inerenti alle azioni privilegiate[^2_diritti_inerenti_alle_azioni_privilegi-1]
-
-[^2_diritti_inerenti_alle_azioni_privilegi-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### 2.Diritti inerenti alle azioni privilegiate
 
 ###### Art. 656
 
@@ -9132,9 +9124,7 @@ L'allegato contiene:
 
 [^art_663b-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### V. Rapporti di partecipazione in caso di società con azioni[^v_rapporti_di_partecipazione_in_caso_di_-1] quotate in borsa
-
-[^v_rapporti_di_partecipazione_in_caso_di_-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### V. Rapporti di partecipazione in caso di società con azioni quotate in borsa
 
 ###### Art. 663*c*[^art_663c-1]
 
@@ -9369,9 +9359,7 @@ Lo statuto può in particolare prevedere anche la costituzione di riserve destin
 
 ##### D. Dividendi, interessi per il periodo d'avviamento e tantièmes
 
-###### I. Dividendi[^i_dividendi-1]
-
-[^i_dividendi-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### I. Dividendi
 
 ###### Art. 675
 
@@ -9694,9 +9682,7 @@ Se propone agli azionisti un membro dei suoi organi o altra persona da essa dipe
 
 [^art_689e-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### 4. In caso di proprietà collettiva e d'usufrutto[^4_in_caso_di_proprietà_collettiva_e_d_us-1]
-
-[^4_in_caso_di_proprietà_collettiva_e_d_us-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### 4. In caso di proprietà collettiva e d'usufrutto
 
 ###### Art. 690
 
@@ -9902,9 +9888,7 @@ Il diritto di voto nasce non appena sia versato sull'azione l'importo determinat
 
 ###### II. Convocazione e iscrizione all'ordine del giorno
 
-###### 1. Diritto <br>e obbligo[^1_diritto_e_obbligo-1]
-
-[^1_diritto_e_obbligo-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### 1. Diritto <br>e obbligo
 
 ###### Art. 699
 
@@ -9959,9 +9943,7 @@ Il diritto di voto nasce non appena sia versato sull'azione l'importo determinat
 
 ###### IV. Deliberazioni e nomine
 
-###### 1. In genere[^1_in_genere-1]
-
-[^1_in_genere-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### 1. In genere
 
 ###### Art. 703
 
@@ -9988,9 +9970,7 @@ Salvo contraria disposizione della legge o dello statuto, l'assemblea generale p
 
 [^art_704-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### V. Revoca del consiglio d'amministrazione <br>e dell'ufficio <br>di revisione[^v_revoca_del_consiglio_d_amministrazione-1]
-
-[^v_revoca_del_consiglio_d_amministrazione-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### V. Revoca del consiglio d'amministrazione <br>e dell'ufficio <br>di revisione
 
 ###### Art. 705
 
@@ -10000,9 +9980,7 @@ Salvo contraria disposizione della legge o dello statuto, l'assemblea generale p
 
 ###### VI. Diritto di contestare le <br>deliberazioni dell'assemblea generale
 
-###### 1. Legittimazio - <br>ne e motivi[^1_legittimazio_ne_e_motivi-1]
-
-[^1_legittimazio_ne_e_motivi-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### 1. Legittimazio - <br>ne e motivi
 
 ###### Art. 706
 
@@ -10052,9 +10030,7 @@ Sono nulle in particolare le deliberazioni dell'assemblea generale che:
 
 ###### I. In genere
 
-###### 1. Eleggibilità[^1_eleggibilità-1]
-
-[^1_eleggibilità-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### 1. Eleggibilità
 
 ###### Art. 707
 
@@ -10300,9 +10276,7 @@ La società risponde del danno che una persona, a cui è affidata la sua gestion
 
 [^art_725a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### VIII. Revoca e <br> sospensione[^viii_revoca_e_sospensione-1]
-
-[^viii_revoca_e_sospensione-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### VIII. Revoca e <br> sospensione
 
 ###### Art. 726
 
@@ -10567,9 +10541,7 @@ La società disciolta entra in liquidazione, tranne nei casi di fusione, di assu
 
 ###### II. Nomina e revoca dei liquidatori
 
-###### 1. Nomina[^1_nomina-1]
-
-[^1_nomina-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### 1. Nomina
 
 ###### Art. 740
 
@@ -10765,7 +10737,7 @@ Tutti coloro che si occupano della verifica del conto annuale o di gruppo, della
 
 ###### Art. 757[^art_757-1]
 
-<sup>1</sup> Nel fallimento della società lesa, anche i creditori della stessa hanno diritto di chiedere che alla società sia risarcito il danno da essa subìto. Incombe nondimeno in primo luogo all'amministrazione del fallimento di far valere le pretese degli azionisti e dei creditori della so-cietà.
+<sup>1</sup> Nel fallimento della società lesa, anche i creditori della stessa hanno diritto di chiedere che alla società sia risarcito il danno da essa subìto. Incombe nondimeno in primo luogo all'amministrazione del fallimento di far valere le pretese degli azionisti e dei creditori della società.
 
 <sup>2</sup> Se l'amministrazione del fallimento rinuncia a far valere tali pretese, ogni azionista o creditore della società è legittimato ad esercitarle. Il ricavo è destinato dapprima a coprire, secondo le disposizioni della legge federale sull'esecuzione e sul fallimento[^art_757-2], le pretese dei creditori che hanno agito in giudizio. All'eccedenza partecipano gli azionisti che hanno agito in giudizio nella misura della loro partecipazione alla società; il resto entra nella massa.
 
@@ -11844,9 +11816,7 @@ I soci esercitano mediante partecipazione all'assemblea generale o, nei casi pre
 
 ###### 5. Fondi di
 
-###### previdenza[^previdenza-1]
-
-[^previdenza-1]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393 395).
+###### previdenza
 
 ###### Art. 862
 
@@ -14492,7 +14462,7 @@ Nei termini previsti dalla presente legge non si computa il giorno da cui cominc
 
 <sup>3</sup> Parimente gli obblighi assunti all'estero per assegno bancario da uno Svizzero sono validi nella Svizzera verso un altro Svizzero, purché sia stata osservata la forma prescritta dalla legge svizzera.
 
-###### 3. Effetti degli ob-blighi derivanti da assegno bancario
+###### 3. Effetti degli obblighi derivanti da assegno bancario
 
 ###### a. Legge del luogo di sottoscrizione
 
@@ -15010,7 +14980,7 @@ II. La presente legge entrerà in vigore col 1° gennaio 1912. Conforme alla leg
 
 [^disposizioni_transitorie_della_legge_fed-1]: RS 210
 [^disposizioni_transitorie_della_legge_fed-2]: Testo inserito nel CC.
-[^disposizioni_transitorie_della_legge_fed-3]: [CS 1 168; RU 1962 848 art. 11 cpv. 3. RS 161.1 art. 89 lett. b]
+[^disposizioni_transitorie_della_legge_fed-3]: [CS 1 168; RU 1962 848 art. 11 cpv. 3. RU 1978 688 art. 89 lett. b]
 
 ## Disposizioni finali della modificazione del 23 marzo 1962[^disposizioni_finali_della_modificazione_-1]
 
@@ -15026,7 +14996,7 @@ Terza classe
 
 *d.* *...*
 
-[^art_1-1]: RS 281.1. La mod. qui appresso è inserita nella L menzionata.
+[^art_1-1]: RS 281.1. La modificazione qui appresso è inserita nella L menzionata.
 
 ### B. Concorrenza sleale
 
@@ -15034,7 +15004,7 @@ Terza classe
 
 Negli articoli 1 e 13 della legge federale del 30 settembre 1943[^art_2-1] sulla concorrenza sleale, sono aggiunte le disposizioni seguenti (art. 1 lett. i e k; art. 13 lett. h e i):
 
-[^art_2-1]: [CS 2 935; RU 1970 308, 1978 2057. RS 241 art. 28]
+[^art_2-1]: [CS 2 935; RU 1970 308, 1978 2057. RU 1988 233 art. 28]
 
 ### C. Disposizioni transitorie
 
@@ -15084,7 +15054,7 @@ Art. 25b
 
 …
 
-[^art_2-2]: RS 221.213.2. Le mod. qui appresso sono inserite nella L menzionata.
+[^art_2-2]: RS 221.213.2. Le modificazioni qui appresso sono inserite nella L menzionata.
 
 ### Art. 3
 
@@ -15102,7 +15072,7 @@ Art. 283 cpv. 1
 
 …
 
-[^art_3-1]: RS 281.1. Le mod. qui appresso sono inserite nella L menzionata.
+[^art_3-1]: RS 281.1. Le modificazioni qui appresso sono inserite nella L menzionata.
 
 ### Art. 4
 
@@ -15120,7 +15090,7 @@ Art. 326bis
 
 …
 
-[^art_4-1]: RS 311.0. Le mod. qui appresso sono inserite nel Codice menzionato.
+[^art_4-1]: RS 311.0. Le modificazioni qui appresso sono inserite nel Codice menzionato.
 
 ### Art. 5
 
@@ -15188,7 +15158,7 @@ Il Codice delle obbligazioni del 30 marzo 1911 è modificato come segue:[^art_1-
 
 …
 
-[^art_1-3]: Le mod. qui appresso sono inserite nel presente Codice.
+[^art_1-3]: Le modificazioni qui appresso sono inserite nel presente Codice.
 [^art_1-4]: Modificazione del testo tedesco.
 [^art_1-5]: Modificazione dei testi tedesco e francese.
 
@@ -15206,7 +15176,7 @@ Il Codice civile svizzero del 10 dicembre 1907[^art_2-3] è modificato come segu
 
 …
 
-[^art_2-3]: RS 210. Le mod. qui appresso sono inserite nel CC.
+[^art_2-3]: RS 210. Le modificazioni qui appresso sono inserite nel CC.
 [^art_2-4]: Questa disp. ha ora un nuovo testo; per quello quivi modificato vedi RU 1971 1461 n. II art. 2.
 
 ### Modificazione della legge sul contratto di <br>assicurazione
@@ -15219,7 +15189,7 @@ Articolo 87:
 
 …
 
-[^art_3-2]: RS 221.229.1. La mod. qui appresso è inserita nella L menzionata.
+[^art_3-2]: RS 221.229.1. La modificazione qui appresso è inserita nella L menzionata.
 
 ### Modificazione della legge <br>sull'agricoltura
 
@@ -15231,7 +15201,7 @@ Articolo 100 capoverso 1:
 
 …
 
-[^art_4-2]: [RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1974 763, 1975 1204, 1977 2249 I 921 942 931, 1979 2060, 1988 640, 1989 504 art. 33 lett. c, 1991 362 II 51 2611, 1992 1986 art. 36 cpv. 1, 1993 1571, 1994 28, 1995 1837 3517 I 2, 1997 1187 1190, 1998 1822 art. 15; RS 211.412.11 art. 92 n. 4, 414.71 all. n. 2, 431.01 all. n. 11, 616.1 all. n. 25, 814.20 art. 75 n. 5, 817.0 art. 59 n. 3, 832.20 all n. 6. RS 910.1 all. lett. c]
+[^art_4-2]: [RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1974 763, 1975 1204, 1977 2249 I 921 942 931, 1979 2060, 1982 1676 all n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 II 51 857 all. n. 25 2611, 1992 1986 art. 36 cpv. 1 1860 art. 75 n. 5, 1993 1410 art. 92 n. 4 1571 2080 all. n. 11, 1994 28, 1995 1469 art. 59 n. 3 1837 3517 I 2, 1996 2588 all. n. 2, 1997 1187 1190, 1998 1822 art. 15. RU 1988 3033 all. lett. c]
 
 ### Modificazione della legge sul lavoro
 
@@ -15251,7 +15221,7 @@ Articolo 49 capoverso 3:
 
 …
 
-[^art_5-1]: RS 822.11. Le mod. qui appresso sono inserite nella L menzionata.
+[^art_5-1]: RS 822.11. Le modificazioni qui appresso sono inserite nella L menzionata.
 
 ### Abrogazione <br>di disposizioni <br>di diritto federale
 
@@ -15272,16 +15242,16 @@ All'entrata in vigore della presente legge sono abrogati:
 - 11. gli articoli 20 capoverso 2 e 59 della legge federale del 20 settembre 1963[^art_6-10] sulla formazione professionale;
 - 12. gli articoli 64 e 72 capoverso 2 lettera a della legge federale del 13 marzo 1964[^art_6-11] sul lavoro nell'industria, nell'artigianato e nel commercio (Legge sul lavoro).
 
-[^art_6-1]: [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1977 2249 n. I 611, 1982 196, 1990 1091, 1991 362 n. II 412, 1992 288 all. n. 37, 1995 511; RS 832.20 all. n. 1, 837.0 art. 114, 961.01 all. n. 4. RS 832.10 all. n. 1]
+[^art_6-1]: [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1977 2249 n. I 611, 1978 1837 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091, 1991 362 n. II 412, 1992 288 all. n. 37, 1995 511. RU 1995 1328 all. n. 1]
 [^art_6-2]: RS 821.41
-[^art_6-3]: [CS 8 223; RU 1951 1273 art. 14 cpv. 2; RS 822.11 art. 68. RS 822.31 art. 21 n. 3]
+[^art_6-3]: [CS 8 223; RU 1951 1273 art. 14 cpv. 2, 1966 57 art. 68. RU 1983 108 art. 21 n. 3]
 [^art_6-4]: [CS 2 763; RU 1966 57 art. 69]
 [^art_6-5]: [RU 1949 II 1117]
-[^art_6-6]: [RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1974 763, 1975 1204, 1977 2249 I 921 942 931, 1979 2060, 1988 640, 1989 504 art. 33 lett. c, 1991 362 II 51 2611, 1992 1986 art. 36 cpv. 1, 1993 1571, 1994 28, 1995 1837 3517 I 2, 1997 1187 1190, 1998 1822 art. 15; RS 211.412.11 art. 92 n. 4, 414.71 all. n. 2, 431.01 all. n. 11, 616.1 all. n. 25, 814.20 art. 75 n. 5, 817.0 art. 59 n. 3, 832.20 all n. 6. RS 910.1 all. lett. c]
+[^art_6-6]: [RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1974 763, 1975 1204, 1977 2249 I 921 942 931, 1979 2060, 1982 1676 all n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 II 51 857 all. n. 25 2611, 1992 1986 art. 36 cpv. 1 1860 art. 75 n. 5, 1993 1410 art. 92 n. 4 1571 2080 all. n. 11, 1994 28, 1995 1469 art. 59 n. 3 1837 3517 I 2, 1996 2588 all. n. 2, 1997 1187 1190, 1998 1822 art. 15. RU 1988 3033 all. lett. c]
 [^art_6-7]: RS 843.1. Ora: LF sulle indennità di perdita di guadagno in caso di servizio militare o di protezione civile.
 [^art_6-8]: RS 221.215.311
-[^art_6-9]: [RU 1962 1131, 1968 83, 1969 319 n. III, 1971 751, 1978 50 266 484, 1985 1649, 1990 1882 app. n. 7, 1992 288 all. n. 22; RS 520.2 art. 22 cpv. 2 lett. b, 520.3 art. 35, 833.1 all. n. 3. RS 520.1 art. 71].
-[^art_6-10]: [RU 1965 321, 1968 89, 1972 1885, 1975 1078 n. III; RU 1977 2249 n. I 331. RS 412.10 art. 75]
+[^art_6-9]: [RU 1962 1131, 1964 486 art. 22 cpv. 2 lett. b, 1968 83 981 art. 35, 1969 319 n. III, 1971 751, 1978 50 266 484, 1985 1649, 1990 1882 app. n. 7, 1992 288 all. n. 22, 1993 3043 all. n. 3. RU 1994 2626 art. 71].
+[^art_6-10]: [RU 1965 321, 1968 89, 1972 1885, 1975 1078 n. III; RU 1977 2249 n. I 331. RS 1979 1687 art. 75]
 [^art_6-11]: RS 822.11
 
 ### Adattamento di rapporti giuridici sorti sotto il <br>diritto anteriore
@@ -15325,7 +15295,7 @@ Terza classe
 
 *c*. ...
 
-[^art_2-5]: RS 281.1. La mod. qui appresso è inserita nella L menzionata.
+[^art_2-5]: RS 281.1. La modificazione qui appresso è inserita nella L menzionata.
 
 ### C. Attuazione
 
@@ -15354,23 +15324,23 @@ Il Consiglio federale fissa la data dell'entrata in vigore della presente legge.
 
 [^disposizioni_transitorie_del_titolo_xx-2]: RS 631.0
 
-### Disposizioni finali e transitorie dei titoli XXIV a XXXIII[^disposizioni_finali_e_transitorie_dei_ti-1]
+## Disposizioni finali e transitorie dei titoli XXIV a XXXIII[^disposizioni_finali_e_transitorie_dei_ti-1]
 
 [^disposizioni_finali_e_transitorie_dei_ti-1]: Introdotte dalla LF del 18 dic. 1936 (RU 53 189; FF 1931 539, 1932 201).
 
-#### A. Riferimento al titolo finale
+### A. Riferimento al titolo finale
 
-##### Art. 1
+#### Art. 1
 
 Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^art_1-6] valgono anche per la presente legge.
 
 [^art_1-6]: RS 210
 
-#### B. Adattamento al nuovo diritto delle società <br>anteriori
+### B. Adattamento al nuovo diritto delle società <br>anteriori
 
-##### I. In genere
+#### I. In genere
 
-###### Art. 2
+##### Art. 2
 
 <sup>1</sup> Le società anonime, le società in accomandita per azioni e le società cooperative che sono iscritte nel registro di commercio al momento dell'attuazione della presente legge, ma non rispondono alle prescrizioni di questa, devono, entro il termine di cinque anni, porre il loro statuto in consonanza alle nuove disposizioni.
 
@@ -15380,42 +15350,40 @@ Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 190
 
 <sup>4</sup> Per le società mutue d'assicurazione e le società cooperative di credito, il Consiglio federale può, in singoli casi, prorogare l'applicazione del diritto anteriore. La domanda dev'essergli presentata entro tre anni dall'attuazione della legge.
 
-##### II. Fondi di <br>beneficenza[^ii_fondi_di_beneficenza-1]
+#### II. Fondi di <br>beneficenza
 
-[^ii_fondi_di_beneficenza-1]: Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393).
-
-###### Art. 3
+##### Art. 3
 
 Le società anonime, le società in accomandita per azioni e le società cooperative che abbiano, prima dell'attuazione di questa legge, destinato in modo manifesto beni a creare e sostenere istituzioni di beneficenza[^art_3-3] a favore d'impiegati, di operai o, nel caso della cooperativa, anche di soci, devono, entro cinque anni, porre questi fondi in consonanza alle norme degli articoli 673[^art_3-4] e 862.
 
 [^art_3-3]: Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393).
 [^art_3-4]: Questo art. ha ora un nuovo testo.
 
-##### III. Trasformazione di società cooperative
+#### III. Trasformazione di società cooperative
 
-###### Art. 4
+##### Art. 4
 
 Il Consiglio federale può, in modo generale o in singoli casi, emanare norme sulla trasformazione, senza liquidazione, di una società cooperativa in una società commerciale. Esso salvaguarderà convenientemente gli interessi dei soci e dei creditori.
 
-#### C. Norme <br>riguardanti <br>il bilancio
+### C. Norme <br>riguardanti <br>il bilancio
 
-##### I. Deroga in <br>caso di crisi <br>economica
+#### I. Deroga in <br>caso di crisi <br>economica
 
-###### Art. 5
+##### Art. 5
 
 <sup>1</sup> Quando difficoltà economiche straordinarie lo richiedano, il Consiglio federale ha la facoltà di emanare norme che consentano a chi è tenuto di allestire un bilancio di non seguire tutte le regole poste dalla presente legge. La decisione del Consiglio federale dev'essere pubblicata.
 
 <sup>2</sup> Se nell'allestimento d'un bilancio fu applicata una siffatta decisione del Consiglio federale, deve esserne fatta menzione nel bilancio.
 
-##### II. Perdite anteriori sulle valute estere
+#### II. Perdite anteriori sulle valute estere
 
-###### Art. 6[^art_6-12]
+##### Art. 6[^art_6-12]
 
 [^art_6-12]: Privo d'oggetto.
 
-#### D. Responsabi-lità dei soci delle società cooperative
+### D. Responsabi-lità dei soci delle società cooperative
 
-##### Art. 7
+#### Art. 7
 
 <sup>1</sup> Le modificazioni che la presente legge arreca alla responsabilità dei soci delle società cooperative non menomano i diritti dei creditori esistenti al momento della sua attuazione.
 
@@ -15425,25 +15393,25 @@ Il Consiglio federale può, in modo generale o in singoli casi, emanare norme su
 
 [^art_7-3]: RU 27 377
 
-#### E. Ditte
+### E. Ditte
 
-##### Art. 8
+#### Art. 8
 
 <sup>1</sup> Le ditte esistenti al momento dell'attuazione della presente legge, che non fossero conformi alle sue disposizioni, possono continuare a sussistere invariate per due anni.
 
 <sup>2</sup> In caso di qualsiasi modificazione prima che sia trascorso questo termine, esse devono tuttavia essere poste in consonanza alla legge nuova.
 
-#### F. Titoli di credito anteriormente emessi
+### F. Titoli di credito anteriormente emessi
 
-##### I. Titoli nominativi
+#### I. Titoli nominativi
 
-###### Art. 9
+##### Art. 9
 
 I libretti di cassa di risparmio e di deposito, i buoni di risparmio e di deposito emessi come titoli nominativi prima della attuazione delle presente legge sono sottoposti alle norme dell'articolo 977 sull'ammortamento anche quando il debitore non si era espressamente riservato nel titolo il diritto di pagare validamente senza presentazione del medesimo e senza ammortamento.
 
-##### II. Azioni
+#### II. Azioni
 
-###### 1. Valore <br>nominale
+##### 1. Valore <br>nominale
 
 ###### Art. 10
 
@@ -15452,7 +15420,7 @@ Il valore nominale d'azioni emesse prima dell'attuazione della presente legge pu
 - 1. mantenuto, anche se inferiori a cento franchi;
 - 2. diminuito a meno di cento franchi, purché ciò avvenga entro il termine di tre anni dall'attuazione della presente legge ed in occasione di una riduzione del capitale sociale.
 
-###### 2. Azioni al portatore non interamente liberate
+##### 2. Azioni al portatore non interamente liberate
 
 ###### Art. 11
 
@@ -15460,30 +15428,30 @@ Il valore nominale d'azioni emesse prima dell'attuazione della presente legge pu
 
 <sup>2</sup> I diritti e le obbligazioni dei loro sottoscrittori e dei loro acquirenti sono regolati dal diritto anteriore.
 
-##### III. Cambiali ed assegni bancari
+#### III. Cambiali ed assegni bancari
 
-###### Art. 12
+##### Art. 12
 
 Le cambiali e gli assegni bancari emessi prima dell'attuazione della presente legge soggiacciono interamente al diritto anteriore.
 
-#### G. Comunione dei creditori
+### G. Comunione dei creditori
 
-##### Art. 13
+#### Art. 13
 
 Le disposizioni dell'ordinanza del 20 febbraio 1918[^art_13-1] concernente la comunione dei creditori nei prestiti in obbligazioni e dei decreti completivi del Consiglio federale[^art_13-2] rimangono in vigore per i casi ai quali esse furono applicate.
 
-[^art_13-1]: [RU 34 249, 35 396, 36 599 933. RS 220 in fine, disp. fin. cap. II tit. XXXIV n. 4]
+[^art_13-1]: [RU 34 249, 35 396, 36 599 933. CS 2 193 in fine, disp. fin. cap. II tit. XXXIV n. 4]
 [^art_13-2]: [RU 51 779, 53 459, 57 1595, 58 978, 62 1105, 63 1348]
 
-#### H. Trasferimento di sede di società estere
+### H. Trasferimento di sede di società estere
 
-##### Art. 14[^art_14-1]
+#### Art. 14[^art_14-1]
 
 [^art_14-1]: Abrogato dal n. I lett. *c* dell'all. alla LF del 18 dic. 1987 sul diritto privato internazionale (RS 291).
 
-#### J. Modificazioni della legge sulla esecuzione e sul fallimento
+### J. Modificazioni della legge sulla esecuzione e sul fallimento
 
-##### Art. 15
+#### Art. 15
 
 La legge federale dell'11 aprile 1889[^art_15-1] sulla esecuzione e sul fallimento è modificata come segue:
 
@@ -15492,19 +15460,19 @@ La legge federale dell'11 aprile 1889[^art_15-1] sulla esecuzione e sul fallimen
 [^art_15-1]: RS 281.1
 [^art_15-2]: Trattasi degli art. 39 cpv. 1 n. 4bis e 7bis, 39 cpv. 2, 47 cpv. 3, 68*a*, 178 cpv. 2 n. 2, 182 n. 4, 183 e 219 cpv. 4 seconda classe lett. *e,* modificazioni inserite nella L menzionata.
 
-#### K. Rapporto <br>con la legge <br>su le banche
+### K. Rapporto <br>con la legge <br>su le banche
 
-##### I. Riserva <br>generale
+#### I. Riserva <br>generale
 
-###### Art. 16
+##### Art. 16
 
 Rimangono riservate le norme della legge federale dell'8 novembre 1934[^art_16-1] su le banche e le casse di risparmio.
 
 [^art_16-1]: RS 952.0
 
-##### II. Modifica- <br>zione di alcune norme
+#### II. Modifica- <br>zione di alcune norme
 
-###### Art. 17
+##### Art. 17
 
 La legge federale dell'8 novembre 1934[^art_17-1] su le banche e le casse di risparmio è modificata come segue:
 
@@ -15513,17 +15481,17 @@ La legge federale dell'8 novembre 1934[^art_17-1] su le banche e le casse di ris
 [^art_17-1]: RS 952.0
 [^art_17-2]: Trattasi degli art. 11 cpv. 2, 13 cpv. 2, 14 cpv. 4 e 39, inseriti nella L menzionata.
 
-#### L. Abrogazione di diritto civile federale
+### L. Abrogazione di diritto civile federale
 
-##### Art. 18
+#### Art. 18
 
 Con l'attuazione della presente legge rimangono abrogate le disposizioni del diritto civile federale incompatibili con essa, in ispecie la parte terza del Codice federale delle obbligazioni del 14 giugno 1881[^art_18-1], intitolata: «Delle società di commercio, delle cartevalori e delle ditte commerciali (art. 552 a 715 e 720 a 880).
 
-[^art_18-1]: [RU 5 577, 11 490; RS 221.229.1 art. 103 cpv. 1. RS 210 tit. fin. art. 60 cpv. 2]
+[^art_18-1]: [RU 5 577, 11 490; CS 2 770 art. 103 cpv. 1. CS 2 3 tit. fin. art. 60 cpv. 2]
 
-#### M. Attuazioni della presente legge
+### M. Attuazioni della presente legge
 
-##### Art. 19
+#### Art. 19
 
 <sup>1</sup> La presente legge sarà attuata il 1° luglio 1937.
 
@@ -15645,14 +15613,14 @@ Art. 42 cpv. 1 lett. a[^art_7-12]
 
 …
 
-[^art_7-4]: RS 641.10. Le mod. qui appresso sono inserite nella L menzionata.
+[^art_7-4]: RS 641.10. Le modificazioni qui appresso sono inserite nella L menzionata.
 [^art_7-5]: Questa disposizione ha ora un nuovo testo.
 [^art_7-6]: Questa disposizione ha ora un nuovo testo.
 [^art_7-7]: Questa disposizione ha ora un nuovo testo.
 [^art_7-8]: Questa disposizione ha ora un nuovo testo.
 [^art_7-9]: Questa disposizione ha ora un nuovo testo.
-[^art_7-10]: RS 642.21. La mod. qui appresso è inserita nella L menzionata.
-[^art_7-11]: RS 961.01. Le mod. qui appresso sono inserite nella L menzionata.
+[^art_7-10]: RS 642.21. La modificazione qui appresso è inserita nella L menzionata.
+[^art_7-11]: RS 961.01. Le modificazioni qui appresso sono inserite nella L menzionata.
 [^art_7-12]: Questa disposizione ha ora un nuovo testo.
 
 ### D. Referendum

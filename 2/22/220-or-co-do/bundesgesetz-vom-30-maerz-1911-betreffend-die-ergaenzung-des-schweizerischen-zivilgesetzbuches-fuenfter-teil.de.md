@@ -3,21 +3,19 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20000101/de"
-version_date: "2000-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20000501/de"
+version_date: "2000-05-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
-source_format: "docx"
+source_format: "doc"
 ---
 
-[^preface-1]¶ (Stand am 27. April 1999)
-
-220 <br> <br>
+<br> <br>
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 27. April 1999)
+vom 30. März 1911 (Stand am 2. Mai 2000)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -27,7 +25,6 @@ beschliesst:
 
 Das Obligationenrecht
 
-[^preface-1]: AS 27 317 und BS 2 199
 [^preamble-1]: BBl 1905 II 1, 1909 III 725, 1911 I 845
 
 ## Erste Abteilung: Allgemeine Bestimmungen
@@ -224,7 +221,7 @@ Ein Schuldbekenntnis ist gültig auch ohne die Angabe eines Verpflichtungsgrunde
 
 <sup>2</sup> Betrifft aber der Mangel bloss einzelne Teile des Vertrages, so sind nur diese nichtig, sobald nicht anzunehmen ist, dass er ohne den nichtigen Teil überhaupt nicht geschlossen worden wäre.
 
-###### III. Uebervorteilung
+###### III. Übervorteilung
 
 ###### Art. 21
 
@@ -879,7 +876,7 @@ Die Erfüllung muss an dem festgesetzten Tage während der gewöhnlichen Geschä
 
 Ist die vertragsmässige Frist verlängert worden, so beginnt die neue Frist, sofern sich aus dem Vertrage nicht etwas anderes ergibt, am ersten Tage nach Ablauf der alten Frist.
 
-###### IV. Vorzeitige <br>Erfüllung
+###### V. Vorzeitige <br>Erfüllung
 
 ###### Art. 81
 
@@ -905,13 +902,15 @@ Wer bei einem zweiseitigen Vertrage den andern zur Erfüllung anhalten will, mus
 
 ##### D. Zahlung
 
-###### I. Landesmünze
+###### I. Landeswährung
 
-###### Art. 84
+###### Art. 84[^art_84-1]
 
-<sup>1</sup> Geldschulden sind in Landesmünze zu bezahlen.
+<sup>1</sup> Geldschulden sind in gesetzlichen Zahlungsmitteln der geschuldeten Währung zu bezahlen.
 
-<sup>2</sup> Ist in dem Vertrage eine Münzsorte bestimmt, die am Zahlungsorte keinen gesetzlichen Kurs hat, so kann die geschuldete Summe nach ihrem Werte zur Verfallzeit dennoch in der Landesmünze bezahlt werden, sofern nicht durch den Gebrauch des Wortes «effektiv» oder eines ähnlichen Zusatzes die wortgetreue Erfüllung des Vertrages ausbedungen ist.
+<sup>2</sup> Lautet die Schuld auf eine Währung, die am Zahlungsort nicht Landeswährung ist, so kann die geschuldete Summe nach ihrem Wert zur Verfallzeit dennoch in Landeswährung bezahlt werden, sofern nicht durch den Gebrauch des Wortes «effektiv» oder eines ähnlichen Zusatzes die wortgetreue Erfüllung des Vertrags ausbedungen ist.
+
+[^art_84-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Dez. 1999 über die Währung und die Zahlungsmittel, in Kraft seit 1. Mai 2000 (SR 941.10).
 
 ###### II. Anrechnung
 
@@ -1517,7 +1516,7 @@ Ein Solidarschuldner kann, soweit es nicht anders bestimmt ist, durch seine pers
 
 <sup>3</sup> Was von einem Mitschuldner nicht erhältlich ist, haben die übrigen gleichmässig zu tragen.
 
-###### 2. Uebergang der Gläubigerrechte
+###### 2. Übergang der Gläubigerrechte
 
 ###### Art. 149
 
@@ -1673,7 +1672,7 @@ Wird eine Bedingung in der Absicht beigefügt, eine widerrechtliche oder unsittl
 
 <sup>2</sup> Die Verpflichtung zum Abschluss eines Abtretungsvertrages kann formlos begründet werden.
 
-###### 2. Uebergang kraft Gesetzes oder Richterspruchs
+###### 2. Übergang kraft Gesetzes oder Richterspruchs
 
 ###### Art. 166
 
@@ -1707,7 +1706,7 @@ Wenn der Schuldner, bevor ihm der Abtretende oder der Erwerber die Abtretung ang
 
 <sup>2</sup> Ist eine Gegenforderung des Schuldners in diesem Zeitpunkt noch nicht fällig gewesen, so kann er sie dennoch zur Verrechnung bringen, wenn sie nicht später als die abgetretene Forderung fällig geworden ist.
 
-###### 2. Uebergang der Vorzugs- und Nebenrechte, Urkunden und Beweismittel
+###### 2. Übergang der Vorzugs- und Nebenrechte, Urkunden und Beweismittel
 
 ###### Art. 170
 
@@ -1809,7 +1808,7 @@ Wo das Gesetz für die Übertragung von Forderungen besondere Bestimmungen aufst
 
 <sup>2</sup> Ausserdem kann der Gläubiger von dem Übernehmer Ersatz des Schadens verlangen, der ihm hiebei infolge des Verlustes früher erlangter Sicherheiten od. dgl. entstanden ist, insoweit der Übernehmer nicht darzutun vermag, dass ihm an dem Dahinfallen der Schuldübernahme und an der Schädigung des Gläubigers keinerlei Verschulden zur Last falle.
 
-##### V. Uebernahme eines Vermögens oder eines Geschäftes
+##### V. Übernahme eines Vermögens oder eines Geschäftes
 
 ###### Art. 181
 
@@ -2171,16 +2170,17 @@ Bei absichtlicher Täuschung des Käufers durch den Verkäufer findet eine Besch
 
 Vorkaufs- und Rückkaufsrechte dürfen für höchstens 25 Jahre, Kaufsrechte für höchstens zehn Jahre vereinbart und im Grundbuch vorgemerkt werden.
 
-Art. 216*b*[^art_216a-2]
-
 [^art_216a-1]: Eingefügt durch Ziff. II des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-[^art_216a-2]: Eingefügt durch Ziff. II des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
 ##### Ater. Vererblichkeit und <br>Abtretung
 
-1 Ist nichts anderes vereinbart, so sind vertragliche Vorkaufs-, Kaufs- und Rückkaufsrechte vererblich, aber nicht abtretbar.
+###### Art. 216*b*[^art_216b-1]
 
-2 Ist die Abtretung nach Vertrag zulässig, so bedarf sie der gleichen Form wie die Begründung.
+<sup>1</sup> Ist nichts anderes vereinbart, so sind vertragliche Vorkaufs-, Kaufs- und Rückkaufsrechte vererblich, aber nicht abtretbar.
+
+<sup>2</sup> Ist die Abtretung nach Vertrag zulässig, so bedarf sie der gleichen Form wie die Begründung.
+
+[^art_216b-1]: Eingefügt durch Ziff. II des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
 ##### Aquater. Vorkaufsrechte <br>I. Vorkaufsfall
 
@@ -3024,7 +3024,7 @@ Wird die Tauglichkeit der Sache zum vorausgesetzten Gebrauch beeinträchtigt ode
 
 Hat der Mieter durch den Mangel Schaden erlitten, so muss ihm der Vermieter dafür Ersatz leisten, wenn er nicht beweist, dass ihn kein Verschulden trifft.
 
-###### 5. Uebernahme des Rechtsstreits
+###### 5. Übernahme des Rechtsstreits
 
 ###### Art. 259*f*
 
@@ -3121,7 +3121,7 @@ Die Bestimmungen über die Veräusserung der Sache sind sinngemäss anwendbar, w
 
 <sup>3</sup> Der Mieter haftet dem Vermieter dafür, dass der Untermieter die Sache nicht anders gebraucht, als es ihm selbst gestattet ist. Der Vermieter kann den Untermieter unmittelbar dazu anhalten.
 
-##### L. Uebertragung der Miete auf <br>einen Dritten
+##### L. Übertragung der Miete auf <br>einen Dritten
 
 ###### Art. 263
 
@@ -3832,7 +3832,7 @@ Das Mietrecht (Art. 261–261*b*) gilt sinngemäss bei:
 
 <sup>3</sup> Der Pächter haftet dem Verpächter dafür, dass der Unterpächter oder der Mieter die Sache nicht anders benutzt, als es ihm selbst gestattet ist. Der Verpächter kann Unterpächter und Mieter unmittelbar dazu anhalten.
 
-#### J. Uebertragung der Pacht auf <br>einen Dritten
+#### J. Übertragung der Pacht auf <br>einen Dritten
 
 ##### Art. 292
 
@@ -4168,7 +4168,7 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 <sup>2</sup> Er hat dem Arbeitgeber auch alles sofort herauszugeben, was er in Ausübung seiner vertraglichen Tätigkeit hervorbringt.
 
-###### IV. Ueberstundenarbeit
+###### IV. Überstundenarbeit
 
 ###### Art. 321*c*
 
@@ -4399,9 +4399,9 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 <sup>2</sup> Er hat zum Schutz von Leben, Gesundheit und persönlicher Integrität der Arbeitnehmerinnen und Arbeitnehmer die Massnahmen zu treffen, die nach der Erfahrung notwendig, nach dem Stand der Technik anwendbar und den Verhältnissen des Betriebes oder Haushaltes angemessen sind, soweit es mit Rücksicht auf das einzelne Arbeitsverhältnis und die Natur der Arbeitsleistung[^art_328-2] ihm billigerweise zugemutet werden kann.[^art_328-3]
 
-[^art_328-1]: Zweiter Satz eingefügt durch Anhang Ziff. 3 des Gleichstellungsgesetzes vom 24. März 1995, in Kraft seit 1. Juli 1996 (SR 151).
+[^art_328-1]: Zweiter Satz eingefügt durch Anhang Ziff. 3 des Gleichstellungsgesetzes vom 24. März 1995, in Kraft seit 1. Juli 1996 (SR 151.1).
 [^art_328-2]: Berichtigt von der Redaktionskommission der BVers (Art. 33 des Geschäftsverkehrsgesetzes – SR 171.11).
-[^art_328-3]: Fassung gemäss Anhang Ziff. 3 des Gleichstellungsgesetzes vom 24. März 1995, in Kraft seit 1. Juli 1996 (SR 151).
+[^art_328-3]: Fassung gemäss Anhang Ziff. 3 des Gleichstellungsgesetzes vom 24. März 1995, in Kraft seit 1. Juli 1996 (SR 151.1).
 
 ###### 2. bei Hausgemeinschaft
 
@@ -4422,9 +4422,7 @@ Der Arbeitgeber darf Daten über den Arbeitnehmer nur bearbeiten, soweit sie des
 [^art_328b-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 1992 über den Datenschutz, in Kraft seit 1. Juli 1993 (SR 235.1).
 [^art_328b-2]: SR 235.1
 
-###### VIII. Freizeit, Ferien und <br>Urlaub für ausserschulische Jugendarbeit[^viii_freizeit_ferien_und_urlaub_für_auss-1]
-
-[^viii_freizeit_ferien_und_urlaub_für_auss-1]: Fassung gemäss Art. 13 des BG vom 6. Okt. 1989 über die Förderung der ausserschulischen Jugendarbeit (JFG), in Kraft seit 1. Jan. 1991 (SR 446.1).
+###### VIII. Freizeit, Ferien und <br>Urlaub für ausserschulische Jugendarbeit
 
 ###### 1. Freizeit
 
@@ -4503,7 +4501,7 @@ Der Arbeitgeber darf Daten über den Arbeitnehmer nur bearbeiten, soweit sie des
 
 [^art_329e-1]: Eingefügt durch Art. 13 des JFG vom 6. Okt. 1989, in Kraft seit 1. Jan. 1991 (SR 446.1).
 
-###### IX. Uebrige <br>Pflichten
+###### IX. Übrige <br>Pflichten
 
 ###### 1. Kaution
 
@@ -4527,9 +4525,7 @@ Der Arbeitgeber darf Daten über den Arbeitnehmer nur bearbeiten, soweit sie des
 
 ##### D. Personalvorsorge
 
-###### I. Pflichten des Arbeitgebers[^i_pflichten_des_arbeitgebers-1]
-
-[^i_pflichten_des_arbeitgebers-1]: Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (SR 831.42).
+###### I. Pflichten des Arbeitgebers
 
 ###### Art. 331
 
@@ -4652,11 +4648,11 @@ V. Wohneigentumsförderung <br>1. Verpfändung
 
 ###### Art. 333
 
-F. Uebergang <br>des Arbeitsverhältnisses <br>1. Wirkungen[^art_333-1]
+F. Übergang <br>des Arbeitsverhältnisses <br>1. Wirkungen
 
-<sup>1</sup> Überträgt der Arbeitgeber den Betrieb oder einen Betriebsteil auf einen Dritten, so geht das Arbeitsverhältnis mit allen Rechten und Pflichten mit dem Tage der Betriebsnachfolge auf den Erwerber über, sofern der Arbeitnehmer den Übergang nicht ablehnt.[^art_333-2]
+<sup>1</sup> Überträgt der Arbeitgeber den Betrieb oder einen Betriebsteil auf einen Dritten, so geht das Arbeitsverhältnis mit allen Rechten und Pflichten mit dem Tage der Betriebsnachfolge auf den Erwerber über, sofern der Arbeitnehmer den Übergang nicht ablehnt.[^art_333-1]
 
-<sup>1bis</sup> Ist auf das übertragene Arbeitsverhältnis ein Gesamtarbeitsvertrag anwendbar, so muss der Erwerber diesen während eines Jahres einhalten, sofern er nicht vorher abläuft oder infolge Kündigung endet.[^art_333-3]
+<sup>1bis</sup> Ist auf das übertragene Arbeitsverhältnis ein Gesamtarbeitsvertrag anwendbar, so muss der Erwerber diesen während eines Jahres einhalten, sofern er nicht vorher abläuft oder infolge Kündigung endet.[^art_333-2]
 
 <sup>2</sup> Bei Ablehnung des Überganges wird das Arbeitsverhältnis auf den Ablauf der gesetzlichen Kündigungsfrist aufgelöst; der Erwerber des Betriebes und der Arbeitnehmer sind bis dahin zur Erfüllung des Vertrages verpflichtet.
 
@@ -4665,8 +4661,7 @@ F. Uebergang <br>des Arbeitsverhältnisses <br>1. Wirkungen[^art_333-1]
 <sup>4</sup> Im übrigen ist der Arbeitgeber nicht berechtigt, die Rechte aus dem Arbeitsverhältnis auf einen Dritten zu übertragen, sofern nichts anderes verabredet ist oder sich aus den Umständen ergibt.
 
 [^art_333-1]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994 (AS 1994 804 807; BBl 1993 I 805).
-[^art_333-2]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994 (AS 1994 804 807; BBl 1993 I 805).
-[^art_333-3]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994 (AS 1994 804 807; BBl 1993 I 805).
+[^art_333-2]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994 (AS 1994 804 807; BBl 1993 I 805).
 
 ###### Art. 333*a*[^art_333a-1]
 
@@ -5495,7 +5490,7 @@ Das zwingende Recht des Bundes und der Kantone geht den Bestimmungen des Gesamta
 
 ###### Art. 361
 
-1 Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf von den folgenden Vorschriften weder zuungunsten des Arbeitgebers noch des Arbeitnehmers abgewichen werden:
+<sup>1</sup> Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf von den folgenden Vorschriften weder zuungunsten des Arbeitgebers noch des Arbeitnehmers abgewichen werden:
 
 | Artikel 321*c*: | Absatz 1 (Überstundenarbeit) |
 |---|---|
@@ -5526,7 +5521,7 @@ Das zwingende Recht des Bundes und der Kantone geht den Bestimmungen des Gesamta
 | Artikel 350: | (Besondere Kündigung) |
 | Artikel 350*a*: | Absatz 2 (Rückgabepflichten).[^art_361-3] |
 
-2 Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitgebers oder des Arbeitnehmers abweichen, sind nichtig.
+<sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitgebers oder des Arbeitnehmers abweichen, sind nichtig.
 
 [^art_361-1]: Eingefügt durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (SR 831.42).
 [^art_361-2]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993 (SR 831.42).
@@ -5820,7 +5815,7 @@ Durch den Verlagsvertrag verpflichten sich der Urheber eines literarischen oder 
 
 <sup>2</sup> Ebensowenig hat der Verleger, dem eine Gesamtausgabe sämtlicher Werke oder einer ganzen Gattung von Werken desselben Urhebers überlassen worden ist, das Recht, von den einzelnen Werken besondere Ausgaben zu veranstalten.
 
-##### VII. Uebersetzungsrecht
+##### VII. Übersetzungsrecht
 
 ###### Art. 387
 
@@ -5942,7 +5937,7 @@ Als angenommen gilt ein nicht sofort abgelehnter Auftrag, wenn er sich auf die B
 
 [^art_398-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 7 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und UeB des X. Tit.).
 
-###### b. Bei Uebertragung der Besorgung auf einen Dritten
+###### b. Bei Übertragung der Besorgung auf einen Dritten
 
 ###### Art. 399
 
@@ -5960,7 +5955,7 @@ Als angenommen gilt ein nicht sofort abgelehnter Auftrag, wenn er sich auf die B
 
 <sup>2</sup> Gelder mit deren Ablieferung er sich im Rückstande befindet, hat er zu verzinsen.
 
-###### 4. Uebergang <br>der erworbenen Rechte
+###### 4. Übergang <br>der erworbenen Rechte
 
 ###### Art. 401
 
@@ -7351,6 +7346,14 @@ Der Bürge kann vom Hauptschuldner Sicherstellung und, wenn die Hauptschuld fäl
 
 <sup>3</sup> Für auswärts gestattete Lotterien oder Ausspielverträge wird in der Schweiz ein Rechtsschutz nur gewährt, wenn die zuständige schweizerische Behörde den Vertrieb der Lose bewilligt hat.
 
+#### D. Spiel in Spielbanken, Darlehen von Spielbanken
+
+##### Art. 515*a*[^art_515a-1]
+
+Aus Glücksspielen in Spielbanken entstehen klagbare Forderungen, sofern die Spielbank von der zuständigen Behörde genehmigt wurde.
+
+[^art_515a-1]: Eingefügt durch Anhang Ziff. 5 des Spielbankengesetzes vom 18. Dez. 1998, in Kraft seit 1. April 2000 (SR 935.52).
+
 ### Zweiundzwanzigster Titel: <br>Der Leibrentenvertrag und die Verpfründung
 
 #### A. Leibrentenvertrag
@@ -7383,9 +7386,7 @@ Der Leibrentenvertrag bedarf zu seiner Gültigkeit der schriftlichen Form.
 
 <sup>3</sup> Fällt der Leibrentenschuldner in Konkurs, so ist der Leibrentengläubiger berechtigt, seine Ansprüche in Form einer Kapitalforderung geltend zu machen, deren Wert durch das Kapital bestimmt wird, womit die nämliche Leibrente zur Zeit der Konkurseröffnung bei einer soliden Rentenanstalt bestellt werden könnte.
 
-###### 2. Uebertragbarkeit[^2_uebertragbarkeit-1]
-
-[^2_uebertragbarkeit-1]: Fassung gemäss Anhang Ziff. 6 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
+###### 2. Übertragbarkeit
 
 ###### Art. 519
 
@@ -8407,9 +8408,7 @@ Zu ihrer Verbindlichkeit bedürfen der Aufnahme in die Statuten Bestimmungen üb
 
 [^art_627-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### 2. Im besonderen Sacheinlagen, Sachübernahmen, besondere Vorteile[^2_im_besonderen_sacheinlagen_sachübernah-1]
-
-[^2_im_besonderen_sacheinlagen_sachübernah-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### 2. Im besonderen Sacheinlagen, Sachübernahmen, besondere Vorteile
 
 ###### Art. 628
 
@@ -8539,9 +8538,7 @@ Ein Revisor prüft den Gründungsbericht und bestätigt schriftlich, dass dieser
 
 ##### G. Eintragung <br>in das Handelsregister
 
-###### I. Anmeldung[^i_anmeldung-1]
-
-[^i_anmeldung-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### I. Anmeldung
 
 ###### Art. 640
 
@@ -8591,9 +8588,7 @@ In das Handelsregister sind einzutragen:
 
 ##### H. Erwerb der Persönlichkeit
 
-###### I. Zeitpunkt; mangelnde Voraussetzungen[^i_zeitpunkt_mangelnde_voraussetzungen-1]
-
-[^i_zeitpunkt_mangelnde_voraussetzungen-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### I. Zeitpunkt; mangelnde Voraussetzungen
 
 ###### Art. 643
 
@@ -8625,9 +8620,7 @@ In das Handelsregister sind einzutragen:
 
 [^art_646-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745)
 
-##### J. Statutenänderung[^j_statutenänderung-1]
-
-[^j_statutenänderung-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786: BBl 1983 II 745).
+##### J. Statutenänderung
 
 ###### Art. 647
 
@@ -8933,9 +8926,7 @@ Der Verwaltungsrat meldet dem Handelsregister spätestens drei Monate nach Absch
 
 ###### III. Vorzugsaktien
 
-###### 1. Voraussetzungen[^1_voraussetzungen-1]
-
-[^1_voraussetzungen-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### 1. Voraussetzungen
 
 ###### Art. 654
 
@@ -8949,9 +8940,7 @@ Der Verwaltungsrat meldet dem Handelsregister spätestens drei Monate nach Absch
 
 [^art_655-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
 
-###### 2. Stellung der Vorzugsaktien[^2_stellung_der_vorzugsaktien-1]
-
-[^2_stellung_der_vorzugsaktien-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### 2. Stellung der Vorzugsaktien
 
 ###### Art. 656
 
@@ -9675,9 +9664,7 @@ Die Gesellschaft kann nach Anhörung des Betroffenen Eintragungen im Aktienbuch 
 
 [^art_686a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### 5. Nicht voll einbezahlte <br>Namenaktien[^5_nicht_voll_einbezahlte_namenaktien-1]
-
-[^5_nicht_voll_einbezahlte_namenaktien-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### 5. Nicht voll einbezahlte <br>Namenaktien
 
 ###### Art. 687
 
@@ -9766,9 +9753,7 @@ Schlägt die Gesellschaft den Aktionären ein Mitglied ihrer Organe oder eine an
 
 [^art_689e-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### 4. Mehrere <br>Berechtigte[^4_mehrere_berechtigte-1]
-
-[^4_mehrere_berechtigte-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### 4. Mehrere <br>Berechtigte
 
 ###### Art. 690
 
@@ -9974,9 +9959,7 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 ###### II. Einberufung und Traktandierung
 
-###### 1. Recht <br>und Pflicht[^1_recht_und_pflicht-1]
-
-[^1_recht_und_pflicht-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### 1. Recht <br>und Pflicht
 
 ###### Art. 699
 
@@ -10031,9 +10014,7 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 ###### IV. Beschlussfassung und Wahlen
 
-###### 1. Im allgemeinen[^1_im_allgemeinen-1]
-
-[^1_im_allgemeinen-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991. in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### 1. Im allgemeinen
 
 ###### Art. 703
 
@@ -10060,9 +10041,7 @@ Die Generalversammlung fast ihre Beschlüsse und vollzieht ihre Wahlen, soweit d
 
 [^art_704-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991. in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### V. Abberufung des Verwaltungsrates und der Revisionsstelle[^v_abberufung_des_verwaltungsrates_und_de-1]
-
-[^v_abberufung_des_verwaltungsrates_und_de-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### V. Abberufung des Verwaltungsrates und der Revisionsstelle
 
 ###### Art. 705
 
@@ -10072,9 +10051,7 @@ Die Generalversammlung fast ihre Beschlüsse und vollzieht ihre Wahlen, soweit d
 
 ###### VI. Anfechtung von Generalversammlungsbeschlüssen
 
-###### 1. Legitimation und Gründe[^1_legitimation_und_gründe-1]
-
-[^1_legitimation_und_gründe-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### 1. Legitimation und Gründe
 
 ###### Art. 706
 
@@ -10124,9 +10101,7 @@ Nichtig sind insbesondere Beschlüsse der Generalversammlung, die:
 
 ###### I. Im allgemeinen
 
-###### 1. Wählbarkeit[^1_wählbarkeit-1]
-
-[^1_wählbarkeit-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### 1. Wählbarkeit
 
 ###### Art. 707
 
@@ -10269,7 +10244,7 @@ Jedes Mitglied des Verwaltungsrates kann unter Angabe der Gründe vom Präsident
 [^art_716a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 [^art_716a-2]: Berichtigt von der Redaktionskommission der BVers (Art. 33 des Geschäftsverkehrsgesetzes – SR 171.11).
 
-###### 3. Uebertragung der Geschäftsführung
+###### 3. Übertragung der Geschäftsführung
 
 ###### Art. 716*b*[^art_716b-1]
 
@@ -10371,9 +10346,7 @@ Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen, die eine zu
 
 [^art_725a-1]: Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### VIII. Abberufung und Einstellung[^viii_abberufung_und_einstellung-1]
-
-[^viii_abberufung_und_einstellung-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### VIII. Abberufung und Einstellung
 
 ###### Art. 726
 
@@ -10594,7 +10567,7 @@ Die Herabsetzung des Aktienkapitals darf erst nach Ablauf der den Gläubigern ge
 
 ###### Art. 735
 
-Die Aufforderung an die Gläubiger und ihre Befriedigung oder Sicherstellung können unterbleiben, wenn das Aktienkapital zum Zwekke der Beseitigung einer durch Verluste entstandenen Unterbilanz in einem diese letztere nicht übersteigenden Betrage herabgesetzt wird.
+Die Aufforderung an die Gläubiger und ihre Befriedigung oder Sicherstellung können unterbleiben, wenn das Aktienkapital zum Zwecke der Beseitigung einer durch Verluste entstandenen Unterbilanz in einem diese letztere nicht übersteigenden Betrage herabgesetzt wird.
 
 #### Fünfter Abschnitt: Auflösung der Aktiengesellschaft
 
@@ -10640,9 +10613,7 @@ Die aufgelöste Gesellschaft tritt in Liquidation, unter Vorbehalt der Fälle de
 
 ###### II. Bestellung und Abberufung der Liquidatoren
 
-###### 1. Bestellung[^1_bestellung-1]
-
-[^1_bestellung-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### 1. Bestellung
 
 ###### Art. 740
 
@@ -10679,7 +10650,7 @@ Die aufgelöste Gesellschaft tritt in Liquidation, unter Vorbehalt der Fälle de
 
 <sup>2</sup> Die aus den Geschäftsbüchern ersichtlichen oder in anderer Weise bekannten Gläubiger sind durch besondere Mitteilung, unbekannte Gläubiger und solche mit unbekanntem Wohnort durch öffentliche Bekanntmachung im Schweizerischen Handelsamtsblatt und überdies in der von den Statuten vorgesehenen Form von der Auflösung der Gesellschaft in Kenntnis zu setzen und zur Anmeldung ihrer Ansprüche aufzufordern.
 
-###### 2. Uebrige <br>Aufgaben
+###### 2. Übrige <br>Aufgaben
 
 ###### Art. 743
 
@@ -10762,7 +10733,7 @@ Wird eine Aktiengesellschaft in der Weise aufgelöst, dass sie mit Aktiven und P
 - 3. Auf Grund der Genehmigungsbeschlüsse wird in öffentlicher Urkunde die neue Gesellschaft als gegründet erklärt und in das Handelsregister eingetragen.
 - 4. Hierauf werden die Aktien der neuen Gesellschaft nach Massgabe des Fusionsvertrages gegen Ablieferung der alten Aktien ausgehändigt.
 
-###### 3. Uebernahme durch eine Kommanditaktiengesellschaft
+###### 3. Übernahme durch eine Kommanditaktiengesellschaft
 
 ###### Art. 750
 
@@ -10770,7 +10741,7 @@ Wird eine Aktiengesellschaft in der Weise aufgelöst, dass sie mit Aktiven und P
 
 <sup>2</sup> Im übrigen finden die Vorschriften betreffend die Übernahme durch eine andere Aktiengesellschaft entsprechende Anwendung.
 
-###### II. Uebernahme durch eine <br>Körperschaft <br>des öffentlichen Rechts
+###### II. Übernahme durch eine <br>Körperschaft <br>des öffentlichen Rechts
 
 ###### Art. 751
 
@@ -11202,7 +11173,7 @@ Jeder Gesellschafter ist berechtigt, eine seinem bisherigen Anteil entsprechende
 
 <sup>4</sup> Die Geschäftsführer haften für einen durch mangelhafte Führung des Anteilbuches und der Listen oder durch unrichtige Angaben verursachten Schaden persönlich und solidarisch.
 
-###### III. Uebertragung
+###### III. Übertragung
 
 ###### 1. Abtretung
 
@@ -11787,7 +11758,7 @@ Falls die Statuten dem ausscheidenden Mitglied einen Anteil am Vermögen der Gen
 
 Ist die Zugehörigkeit zu einer Genossenschaft mit einer Beamtung oder Anstellung verknüpft oder die Folge eines Vertragsverhältnisses, wie bei einer Versicherungsgenossenschaft, so fällt die Mitgliedschaft, sofern die Statuten es nicht anders ordnen, mit dem Aufhören der Beamtung oder Anstellung oder des Vertrages dahin.
 
-##### E. Uebertragung der Mitgliedschaft
+##### E. Übertragung der Mitgliedschaft
 
 ###### I. Im allgemeinen
 
@@ -11799,7 +11770,7 @@ Ist die Zugehörigkeit zu einer Genossenschaft mit einer Beamtung oder Anstellun
 
 <sup>3</sup> Ist die Zugehörigkeit zu einer Genossenschaft mit einem Vertrage verknüpft, so können die Statuten bestimmen, dass die Mitgliedschaft mit der Übernahme des Vertrages ohne weiteres auf den Rechtsnachfolger übergeht.
 
-###### II. Durch Uebertragung von Grundstücken oder wirtschaftlichen Betrieben
+###### II. Durch Übertragung von Grundstücken oder wirtschaftlichen Betrieben
 
 ###### Art. 850
 
@@ -12037,7 +12008,7 @@ Bestimmungen der Statuten, welche die Haftung auf bestimmte Zeit oder auf besond
 
 [^art_873-1]: SR 281.1
 
-###### f. Aenderung <br>der Haftungsbestimmungen
+###### f. Änderung <br>der Haftungsbestimmungen
 
 ###### Art. 874
 
@@ -12447,7 +12418,7 @@ Wird eine Genossenschaft in der Weise aufgelöst, dass sie mit Aktiven und Passi
 - 10. Während der gleichen Dauer kann, soweit die Haftung der Mitglieder der aufgelösten Genossenschaft oder ihre Nachschusspflicht durch die Vereinigung eine Minderung erfährt, diese Minderung den Gläubigern der aufgelösten Genossenschaft nicht entgegengehalten werden.
 - 11. Wenn infolge der Fusion für die Mitglieder der aufgelösten Genossenschaft die persönliche Haftung oder die Nachschusspflicht eingeführt oder vermehrt wird, so kann der Fusionsbeschluss nur mit einer Mehrheit von drei Vierteilen sämtlicher Genossenschafter gefasst werden. Die Vorschriften über die Haftung und die Nachschusspflicht sind auf die Genossenschafter nicht anwendbar, die dem Fusionsbeschluss nicht zugestimmt haben und überdies binnen drei Monaten seit der Veröffentlichung des Beschlusses den Austritt erklären.
 
-##### E. Uebernahme durch eine <br>Körperschaft <br>des öffentlichen Rechts
+##### E. Übernahme durch eine <br>Körperschaft <br>des öffentlichen Rechts
 
 ###### Art. 915
 
@@ -12521,7 +12492,7 @@ Drei oder mehr Genossenschaften können einen Genossenschaftsverband bilden und 
 
 Die Verwaltung wird, sofern die Statuten es nicht anders bestimmen, aus Mitgliedern der angeschlossenen Genossenschaften gebildet.
 
-###### III. Ueberwachung. <br>Anfechtung
+###### III. Überwachung. <br>Anfechtung
 
 ###### Art. 924
 
@@ -12581,7 +12552,7 @@ Der Eintritt in einen Genossenschaftsverband darf für die Mitglieder der eintre
 
 <sup>2</sup> Die Gebühren sollen der wirtschaftlichen Bedeutung des Unternehmens angepasst sein.
 
-##### IV. Oeffentlichkeit
+##### IV. Öffentlichkeit
 
 ###### Art. 930
 
@@ -12641,7 +12612,7 @@ Das Handelsregister mit Einschluss der Anmeldungen und der Belege ist öffentlic
 
 Der Bundesrat erlässt die näheren Vorschriften über die Pflicht zur Eintragung in das Handelsregister.
 
-##### IV. Aenderungen
+##### IV. Änderungen
 
 ###### Art. 937
 
@@ -12653,15 +12624,15 @@ Ist eine Tatsache im Handelsregister eingetragen, so muss auch jede Änderung di
 
 Wenn das Geschäft, dessen Firma eingetragen ist, zu bestehen aufhört oder auf eine andere Person übergeht, so sind die bisherigen Inhaber oder deren Erben verpflichtet, die Firma löschen zu lassen.
 
-Art. 939
-
 ##### VI. Konkurs von Handelsgesellschaften und Genossenschaften
 
-1 Ist über eine Handelsgesellschaft oder über eine Genossenschaft der Konkurs eröffnet worden, so hat der Handelsregisterführer nach Empfang der amtlichen Mitteilung des Konkurserkenntnisses die dadurch bewirkte Auflösung der Gesellschaft oder Genossenschaft in das Handelsregister einzutragen.
+###### Art. 939
 
-2 Wird der Konkurs widerrufen, so ist auf die amtliche Mitteilung des Widerrufs hin diese Eintragung im Handelsregister zu löschen.
+<sup>1</sup> Ist über eine Handelsgesellschaft oder über eine Genossenschaft der Konkurs eröffnet worden, so hat der Handelsregisterführer nach Empfang der amtlichen Mitteilung des Konkurserkenntnisses die dadurch bewirkte Auflösung der Gesellschaft oder Genossenschaft in das Handelsregister einzutragen.
 
-3 Nach Schluss des Konkursverfahrens ist auf die amtliche Mitteilung des Schlusserkenntnisses hin die Gesellschaft oder Genossenschaft im Handelsregister zu löschen.
+<sup>2</sup> Wird der Konkurs widerrufen, so ist auf die amtliche Mitteilung des Widerrufs hin diese Eintragung im Handelsregister zu löschen.
+
+<sup>3</sup> Nach Schluss des Konkursverfahrens ist auf die amtliche Mitteilung des Schlusserkenntnisses hin die Gesellschaft oder Genossenschaft im Handelsregister zu löschen.
 
 ##### VII. Pflichten des Registerführers
 
@@ -12747,7 +12718,7 @@ Wer zur Anmeldung einer Eintragung in das Handelsregister verpflichtet ist und d
 
 <sup>4</sup> Die Namen anderer Personen als der unbeschränkt haftenden Gesellschafter dürfen in der Firma einer Kollektivgesellschaft, Kommanditgesellschaft oder Kommanditaktiengesellschaft nicht enthalten sein.
 
-###### b. Aenderung <br>der Firma
+###### b. Änderung <br>der Firma
 
 ###### Art. 948
 
@@ -12787,7 +12758,7 @@ Wer zur Anmeldung einer Eintragung in das Handelsregister verpflichtet ist und d
 
 <sup>2</sup> Die Firma der Zweigniederlassung eines Unternehmens, dessen Sitz sich im Auslande befindet, muss überdies den Ort der Hauptniederlassung, den Ort der Zweigniederlassung und die ausdrückliche Bezeichnung als solche enthalten.
 
-##### V. Uebernahme eines Geschäftes
+##### V. Übernahme eines Geschäftes
 
 ###### Art. 953
 
@@ -12801,7 +12772,7 @@ Wer zur Anmeldung einer Eintragung in das Handelsregister verpflichtet ist und d
 
 Die bisherige Firma kann beibehalten werden, wenn der darin enthaltene Name des Geschäftsinhabers oder eines Gesellschafters von Gesetzes wegen oder durch die zuständige Behörde geändert worden ist.
 
-#### B. Ueberwachung
+#### B. Überwachung
 
 ##### Art. 955
 
@@ -12909,7 +12880,7 @@ Wertpapier ist jede Urkunde, mit der ein Recht derart verknüpft ist, dass es oh
 
 <sup>2</sup> Der Schuldner wird durch eine bei Verfall erfolgte Leistung an den durch die Urkunde ausgewiesenen Gläubiger befreit, wenn ihm nicht Arglist oder grobe Fahrlässigkeit zur Last fällt.
 
-##### C. Uebertragung des Wertpapiers
+##### C. Übertragung des Wertpapiers
 
 ###### I. Allgemeine Form
 
@@ -13210,7 +13181,7 @@ Wenn ein Wechsel, der bei der Begebung unvollständig war, den getroffenen Verei
 
 II. Indossament
 
-###### 1. Uebertragbarkeit
+###### 1. Übertragbarkeit
 
 ###### Art. 1001
 
@@ -13830,7 +13801,7 @@ Weist der Inhaber die Ehrenzahlung zurück, so verliert er den Rückgriff gegen 
 
 <sup>2</sup> Der Wechsel und der etwa erhobene Protest sind dem Ehrenzahler auszuhändigen.
 
-###### e. Uebergang der Inhaberrechte. Mehrere Ehrenzahlungen
+###### e. Übergang der Inhaberrechte. Mehrere Ehrenzahlungen
 
 ###### Art. 1062
 
@@ -14115,7 +14086,7 @@ Die Zahlung des Wechsels bei Verfall, insbesondere die Berechnung des Verfalltag
 
 Der Bereicherungsanspruch gegen den Bezogenen, den Domiziliaten und die Person oder Firma, für deren Rechnung der Aussteller den Wechsel gezogen hat, bestimmt sich nach dem Recht des Landes, in dessen Gebiet diese Personen ihren Wohnsitz haben.
 
-###### e. Uebergang <br>der Deckung
+###### e. Übergang <br>der Deckung
 
 ###### Art. 1094
 
@@ -14248,7 +14219,7 @@ Der Check kann bei einem Dritten, am Wohnort des Bezogenen oder an einem andern 
 
 ##### II. Übertragung
 
-###### 1. Uebertragbarkeit
+###### 1. Übertragbarkeit
 
 ###### Art. 1108
 
@@ -15108,7 +15079,7 @@ Die Artikel 1 und 13 des Bundesgesetzes vom 30. September 1943[^art_2-1] über d
 
 [^art_2-1]: [BS 2 951; AS 1978 2057. SR 241 Art. 28]
 
-### C. Uebergangsrecht
+### C. Übergangsrecht
 
 #### Art. 3
 
@@ -15206,7 +15177,7 @@ Art. 326bis
 
 [^schluss_und_übergangsbestimmungen_zum_x_-1]: Eingefügt durch Ziff. II des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465 1507; BBl 1967 II 241).
 
-### Aenderung <br>des OR
+### Änderung <br>des OR
 
 #### Art. 1
 
@@ -15262,7 +15233,7 @@ Das Obligationenrecht vom 30. März 1911[^art_1-4] wird wie folgt geändert:
 
 [^art_1-4]: SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
-### Aenderung <br>des ZGB
+### Änderung <br>des ZGB
 
 #### Art. 2
 
@@ -15279,7 +15250,7 @@ Das Zivilgesetzbuch (ZGB)[^art_2-3] wird wie folgt geändert:
 [^art_2-3]: SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 [^art_2-4]: Abs. 4 hat heute eine neue Fassung.
 
-### Aenderung des Versicherungsvertragsgesetzes
+### Änderung des Versicherungsvertragsgesetzes
 
 #### Art. 3
 
@@ -15291,7 +15262,7 @@ Art. 87
 
 [^art_3-2]: SR 221.229.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
-### Aenderung des Landwirtschaftsgesetzes
+### Änderung des Landwirtschaftsgesetzes
 
 #### Art. 4
 
@@ -15303,7 +15274,7 @@ Art. 100 Abs. 1
 
 [^art_4-2]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 2611, 1992 1986 Art. 36 Abs. 1, 1993 1571, 1994 28, 1995 1837 3517 Ziff. I 2, 1996 2783, 1997 1187 1190, 1998 1822; SR 211.412.11 Art. 92 Ziff. 4, 414.71 Anhang Ziff. 2, 431.01 Anhang Ziff. 11, 616.1 Anhang Ziff. 25, 814.20 Art. 75 Ziff. 5, 817.0 Art. 59 Ziff. 3, 832.20 Anhang Ziff. 6. SR 910.1 Anhang Bst. c]
 
-### Aenderung des Arbeitsgesetzes
+### Änderung des Arbeitsgesetzes
 
 #### Art. 5
 
@@ -15375,7 +15346,7 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 [^schlussbestimmungen_zum_vierten_abschnit-1]: Eingefügt durch Ziff. II des BG vom 4. Febr. 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 802 808; BBl 1947 III 661).
 
-### A. Uebergangsrecht
+### A. Übergangsrecht
 
 #### Art. 1
 
@@ -15659,7 +15630,7 @@ Gesellschaften, die in Anwendung von Artikel 10 der Schluss- und Übergangsbesti
 
 Hat eine Gesellschaft durch blosse Wiedergabe von Bestimmungen des bisherigen Rechts für bestimmte Beschlüsse Vorschriften über qualifizierte Mehrheiten in die Statuten übernommen, so kann binnen eines Jahres seit dem Inkrafttreten dieses Gesetzes mit absoluter Mehrheit aller an einer Generalversammlung vertretenen Aktienstimmen die Anpassung an das neue Recht beschlossen werden.
 
-### C. Aenderung von Bundesgesetzen
+### C. Änderung von Bundesgesetzen
 
 #### Art. 7
 
@@ -15687,7 +15658,7 @@ Art. 9 Abs. 1 Bst. c und d
 
 …
 
-<br>Art. 11 Bst. b[^art_7-6]
+Art. 11 Bst. b[^art_7-6]
 
 …
 
