@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20020701/it"
-version_date: "2002-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030101/it"
+version_date: "2003-01-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 25 giugno 2002)
+del 30 marzo 1911 (Stato 10 dicembre 2002)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1636,7 +1636,9 @@ La condizione diretta allo scopo di promuovere un atto od una omissione illecita
 
 <sup>1</sup> Le disposizioni sulla pena convenzionale sono applicabili al patto che i pagamenti rateali restano acquisiti al creditore in caso di recesso.
 
-<sup>2</sup> Sono riservate le disposizioni sulla vendita a pagamenti rateali.
+<sup>2</sup> …[^art_162-1]
+
+[^art_162-1]: Abrogato dal n. II 2 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
 
 ###### II. Ammontare, nullità e <br>riduzione della pena
 
@@ -2299,146 +2301,27 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ##### C. Vendite a rate
 
-###### I. Vendite a pagamento rateale
+###### I. ...
 
-###### 1. Definizione, forma e <br>contenuto
+###### Art. 226*a*–226*d*[^art_226a-1]
 
-###### Art. 226*a*[^art_226a-1]
+[^art_226a-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085 1094). Abrogati dal n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
 
-<sup>1</sup> Nella vendita a pagamento rateale, il venditore si obbliga a consegnare una cosa mobile al compratore prima dell’intero pagamento del prezzo e il compratore a pagare il prezzo a rate prestabilite.
+###### Art. 226*e*[^art_226e-1]
 
-<sup>2</sup> Il contratto di vendita a pagamento rateale richiede per la sua validità la forma scritta. Il contratto che dal venditore sia conchiuso per professione deve menzionare:
+[^art_226e-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094). Abrogato dal n. I della LF del 14 dic. 1990 (RU 1991 974; FF 1989 III 1121, 1990 I 103).
 
-- 1. il nome e il domicilio delle parti;
-- 2. l’oggetto della vendita;
-- 3. il prezzo di vendita a pronti contanti;
-- 4. il sovrapprezzo, indicato in franchi, per il pagamento rateale;
-- 5. il prezzo complessivo di vendita;
-- 6. ogni altra prestazione, in denaro o in natura, a carico del compratore;
-- 7. l’ammontare e la scadenza del pagamento iniziale e delle rate e il numero di queste;
-- 8. il diritto del compratore di dichiarare, entro cinque giorni, che rinuncia a conchiudere il contratto;
-- 9. [^art_226a-2] all’occorrenza, la riserva della proprietà e la cessione del credito del venditore;
-- 10. l’interesse esigibile nel caso di prorogazione o di mora;
-- 11. il luogo e il giorno della firma del contratto.
+###### Art. 226*f*–226*k*[^art_226f-1]
 
-<sup>3</sup> È nullo il contratto che non menziona l’oggetto della vendita, l’ammontare del pagamento iniziale, il prezzo di vendita a contanti, il prezzo complessivo di vendita o il diritto del compratore di rinunciare, secondo l’articolo 226c, a conchiudere il contratto.
+[^art_226f-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085 1094). Abrogati dal n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
 
-[^art_226a-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
-[^art_226a-2]: Nuovo testo giusta il n. I della LF del 14 dic. 1990, in vigore dal 1° lug. 1991 (RU 1991 974 975; FF 1989 III 1121, 1990 I 103).
+###### Art. 226*l*[^art_226l-1]
 
-###### 2. Consenso del coniuge o del rappresentante legale
-
-###### Art. 226*b*[^art_226b-1]
-
-<sup>1</sup> Ove il compratore sia persona coniugata e i coniugi vivano in comunione domestica, per la validità del contratto in cui l’obbligazione superi la somma di mille franchi è richiesto il consenso scritto del coniuge.
-
-<sup>2</sup> Ove il compratore sia persona minorenne, per la validità del contratto è richiesto il consenso scritto del rappresentante legale.
-
-<sup>3</sup> Nei due casi, il consenso dev’essere dato, il più tardi, all’atto della firma del contratto da parte del compratore.
-
-[^art_226b-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
-
-###### 3. Entrata in <br>vigore; <br>dichiarazione di rinuncia
-
-###### Art. 226*c*[^art_226c-1]
-
-<sup>1</sup> Per il compratore, il contratto entra in vigore cinque giorni dopo che ne ha ricevuto copia firmata dalle parti. Durante questo termine, egli può dichiarare in scritto al venditore che rinuncia a conchiudere il contratto. La rinuncia anticipata a questo diritto è nulla. Il termine è osservato se la dichiarazione di rinuncia è consegnata alla posta il giorno della scadenza.
-
-<sup>2</sup> Se il venditore fornisce la cosa prima che sia decorso il termine indicato nel capoverso 1, il compratore non può servirsene se non in quanto occorra per la prova o esame usuale, altrimenti il contratto entra in vigore.
-
-<sup>3</sup> Nessuna indennità è dovuta dal compratore che rinunci a conchiudere il contratto.
-
-[^art_226c-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
-
-###### 4. Diritti e <br>obblighi delle parti
-
-###### a. Pagamento iniziale e durata del contratto
-
-###### Art. 226*d*[^art_226d-1]
-
-<sup>1</sup> Non più tardi della consegna della cosa, il compratore deve fare un pagamento iniziale di almeno un quinto del prezzo a contanti e terminare il pagamento entro due anni e mezzo dalla conclusione del contratto.
-
-<sup>2</sup> Il Consiglio federale può, per ordinanza[^art_226d-2], diminuire fino al dieci per cento del prezzo di vendita a contanti il pagamento iniziale minimo prescritto, oppure aumentarlo fino al trentacinque per cento, e abbreviare fino a un anno e mezzo la durata massima del contratto, oppure allungarla fino a cinque anni, secondo la specie della cosa venduta.
-
-<sup>3</sup> Il venditore che consegna la cosa al compratore senza avere ricevuto l’intero pagamento iniziale minimo legale, perde il diritto al saldo dello stesso. È nullo il patto che preveda il pagamento di rate dopo il decorso della durata massima legale del contratto, salvo che la condizione economica del compratore non sia essenzialmente peggiorata dopo la conclusione del contratto.
-
-<sup>4</sup> È parimenti nullo ogni aumento del prezzo di vendita per compensare una rinuncia al pagamento iniziale.
-
-[^art_226d-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
-[^art_226d-2]: Vedi l’O del 23 apr. 1975 concernente il pagamento iniziale e la durata del contratto nella vendita a pagamento rateale (RS 221.211.43).
-
-###### b. ...
-
-###### Art. 226*e*
-
-###### c. Eccezioni del compratore
-
-###### Art. 226*f*[^art_226f-1]
-
-<sup>1</sup> Il compratore non può rinunciare anticipatamente al diritto di compensare il credito derivantegli dalla vendita a pagamento rateale, con i crediti del venditore.
-
-<sup>2</sup> Le eccezioni del compratore circa il credito risultante dal prezzo di vendita non possono, nel caso di cessione, essere ristrette né annullate.
-
-[^art_226f-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice.
-
-###### d. Pagamento <br>a contanti <br>del saldo
-
-###### Art. 226*g*[^art_226g-1]
-
-Il compratore può sempre pagare in una sola volta il saldo del prezzo, salvo che per il pagamento non abbia dato degli effetti cambiari. Tutti gli aumenti del prezzo di vendita a contanti, calcolati secondo la durata del contratto, sono diminuiti almeno di una metà in ragione della minor durata dello stesso.
-
-[^art_226g-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice.
-
-###### 5. Mora del compratore
-
-###### a. Opzione del venditore
-
-###### Art. 226*h*[^art_226h-1]
-
-<sup>1</sup> Se il compratore è in mora al pagamento iniziale, il venditore ha soltanto il diritto di chiederlo o di recedere dal contratto.
-
-<sup>2</sup> Se il compratore è in mora al pagamento di rate, il venditore può chiedere le rate scadute. Qualora se ne sia riservata la facoltà e la mora concerna almeno due rate per un ammontare non inferiore a un decimo del prezzo complessivo di vendita o una rata pari almeno a un quarto dello stesso o l’ultima rata, il venditore[^art_226h-2] può anche chiedere il saldo del prezzo oppure recedere dal contratto.
-
-<sup>3</sup> Il venditore non può esigere il saldo del prezzo, né recedere dal contratto, prima d’aver concesso al compratore un termine di almeno quattordici giorni.
-
-[^art_226h-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice.
-[^art_226h-2]: RU 1964 1284.
-
-###### b. Recesso
-
-###### Art. 226*i*[^art_226i-1]
-
-<sup>1</sup> Se, per la mora del compratore, il venditore recede dal contratto dopo la consegna della cosa, ciascuna parte è tenuta a restituire le prestazioni ricevute. Il venditore ha inoltre diritto a un equo compenso per l’uso della cosa e a un indennità per il deprezzamento straordinario della stessa. Egli, tuttavia, non può pretendere più di quanto avrebbe ricevuto se il contratto fosse stato eseguito per tempo.
-
-<sup>2</sup> Il venditore che recede dal contratto prima della consegna della cosa non può pretendere dal compratore che un equo interesse di capitale e un’indennità per il deprezzamento della cosa dopo la conclusione del contratto. La pena convenzionale non può superare il dieci per cento del prezzo di vendita a contanti.
-
-[^art_226i-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice.
-
-###### c. Agevolezze concesse dal giudice
-
-###### Art. 226*k*[^art_226k-1]
-
-Il giudice può concedere delle agevolezze di pagamento al compratore in mora e vietare al venditore di riprendere la cosa, qualora il compratore assicuri d’adempiere i suoi obblighi e non ne consegua alcun pregiudizio al venditore.
-
-[^art_226k-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice.
-
-###### 6. ...
-
-###### Art. 226*l*
-
-###### 7. Campo <br>d’applicazione
+[^art_226l-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094). Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro (RS 272).
 
 ###### Art. 226*m*[^art_226m-1]
 
-<sup>1</sup> Le disposizioni che precedono si applicano a tutti i negozi giuridici e combinazioni di negozi giuridici, segnatamente ai contratti di nolo e vendita, con i quali le parti perseguano uno scopo economico identico a quello conseguibile con la vendita a pagamento rateale, qualunque sia la forma giuridica di cui si valgono.
-
-<sup>2</sup> Esse si applicano per analogia ai mutui concessi per l’acquisto di cose mobili, quando il venditore cede al mutuante il suo credito verso il compratore, con o senza riserva di proprietà, o quando il venditore e il mutuante cooperano in altro modo per procurare al compratore la cosa mediante pagamento rateale e successivo del prezzo. Il contratto di mutuo deve contenere, in particolare, le menzioni indicate nell’articolo 226*a* capoverso 2, ma indicare, in luogo del prezzo di vendita a contanti e di quello complessivo di vendita, il valore nominale e l’ammontare complessivo del mutuo.
-
-<sup>3</sup> Non sono sottoposte alle disposizioni sulla vendita a pagamento rateale le compere a contanti combinate con mutui rimborsabili a rate, qualora il pagamento iniziale minimo legale sia fatto al mutuante e il prezzo sia pagato a contanti e senza sopraprezzo all’atto della vendita.
-
-<sup>4</sup> Se il compratore è iscritto nel registro di commercio come ditta o come persona autorizzata a firmare per una ditta individuale o una società commerciale, se la vendita concerne una cosa che, per sua natura, sia destinata soprattutto a un’impresa artigianale o industriale o a un uso professionale, se il prezzo complessivo di vendita non supera duecento franchi né la durata del contratto sei mesi, oppure se il prezzo complessivo di vendita dev’essere pagato in meno di quattro rate, compreso il pagamento iniziale, sono applicabili soltanto gli articoli 226*h* capoverso 2, 226*i* capoverso 1, e 226*k*.
-
-[^art_226m-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
+[^art_226m-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice. Abrogato dal n. II 1 dell'allegato 2 alla LF del 23 mar. 2001 (RS 221.214.1).
 
 ###### Art. 227[^art_227-1]
 
@@ -2460,11 +2343,12 @@ Il giudice può concedere delle agevolezze di pagamento al compratore in mora e 
 - 4. il numero, l’ammontare e la scadenza delle rate, la durata del contratto;
 - 5. la banca autorizzata a ricevere i versamenti anticipati;
 - 6. l’interesse dovuto al compratore;
-- 7. il diritto del compratore di dichiarare, entro cinque giorni, che rinuncia a conchiudere il contratto;
+- 7. [^art_227a-2] il diritto del compratore di dichiarare, entro sette giorni, che rinuncia a concludere il contratto;
 - 8. il diritto del compratore di disdire il contratto, e la pena di recesso dovuta in tale caso;
 - 9. il luogo e il giorno della firma del contratto.
 
 [^art_227a-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
+[^art_227a-2]: Abrogato dal n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
 
 ###### 2. Diritti e <br>obblighi delle parti
 
@@ -2489,11 +2373,13 @@ Il giudice può concedere delle agevolezze di pagamento al compratore in mora e 
 
 <sup>1</sup> Il compratore può chiedere, in ogni tempo, la consegna della cosa, pagando l’intero prezzo di vendita; se il venditore deve prima procurarsela, il compratore è tenuto a concedergli il termine usuale di consegna.
 
-<sup>2</sup> Il venditore può consegnare la cosa al compratore soltanto se sono osservate le disposizioni sul contratto di vendita a pagamento rateale.
+<sup>2</sup> …[^art_227c-2]
 
-<sup>3</sup> Il compratore che ha acquistato più cose o si è riservato il diritto di scelta, può, se le cose non costituiscono un complesso, chiedere che gli siano rimesse mediante consegne parziali, previo il pagamento iniziale minimo prescritto nell’articolo 226*i*. Qualora il prezzo di vendita non sia interamente pagato, il venditore può essere tenuto a eseguire delle consegne parziali, soltanto se gli rimanga, come sicurezza, il dieci per cento del saldo.
+<sup>3</sup> Il compratore che ha acquistato più cose o si è riservato il diritto di scelta può, se le cose non costituiscono un complesso, chiedere che gli siano rimesse mediante consegne parziali. Qualora il prezzo di vendita non sia interamente pagato, il venditore può essere tenuto a eseguire consegne parziali soltanto se gli rimanga, come sicurezza, il 10 per cento del saldo.[^art_227c-3]
 
 [^art_227c-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
+[^art_227c-2]: Abrogato dal n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RS 221.214.1).
+[^art_227c-3]: Nuovo testo giusta il n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1).
 
 ###### c. Pagamento <br>del prezzo
 
@@ -2545,13 +2431,15 @@ Se il contratto è conchiuso per più di un anno o per un tempo indeterminato, i
 
 <sup>1</sup> Se il compratore è in mora al pagamento di una o più rate, il venditore può chiedere soltanto le rate scadute; tuttavia, ove la mora concerna due rate ammontanti almeno a un decimo del credito complessivo o una rata pari almeno a un quarto dello stesso o l’ultima rata, il venditore ha, dopo un termine di diffida di un mese, il diritto di disdire il contratto.
 
-<sup>2</sup> Qualora il venditore receda da un contratto conchiuso per un tempo non superiore a un anno, si applicano per analogia le disposizioni dell’articolo 226*i* capoverso 2. Se la durata del contratto è superiore a un anno, il venditore può chiedere soltanto la pena di recesso pattuita secondo l’articolo 227*f* capoverso 2, e i vantaggi eccedenti il saggio bancario usuale, concessi al compratore.
+<sup>2</sup> Qualora receda da un contratto concluso per un tempo non superiore a un anno, il venditore può pretendere dal compratore soltanto un equo interesse del capitale e un’indennità per il deprezzamento della merce avvenuto dopo la conclusione del contratto. Un’eventuale pena convenzionale non può superare il 10 per cento del prezzo di vendita a contanti.[^art_227h-2]
 
 <sup>3</sup> Ove, trattandosi di un contratto conchiuso per più di un anno, il compratore abbia chiesto la consegna della cosa, il venditore ha diritto a un equo interesse per il capitale e a un’indennità per il deprezzamento subito dalla cosa nel frattempo. La pena convenzionale non può superare il dieci per cento del prezzo di vendita.
 
-<sup>4</sup> Quando la merce sia stata consegnata, è applicabile al recesso l’articolo 226*i* capoverso 1.
+<sup>4</sup> Quando la merce sia stata consegnata, ciascuna parte è tenuta a restituire le prestazioni ricevute. Il venditore ha inoltre diritto a un equo corrispettivo per l’uso della cosa e a un’indennità per il deperimento straordinario della stessa. Egli non può tuttavia pretendere più di quanto avrebbe ricevuto se il contratto fosse stato adempiuto per tempo.[^art_227h-3]
 
 [^art_227h-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
+[^art_227h-2]: Nuovo testo giusta il n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1).
+[^art_227h-3]: Nuovo testo giusta il n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1).
 
 ###### 5. Campo <br>d’applicazione
 
@@ -2561,16 +2449,20 @@ Gli articoli 227*a* e 227*h* non si applicano se il compratore è iscritto nel r
 
 [^art_227i-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
 
-###### III. Disposizioni comuni
+###### 6. Applicazione della legge sul <br>credito al <br>consumo
 
 ###### Art. 228[^art_228-1]
 
-<sup>1</sup> Le disposizioni sulla vendita a pagamento rateale concernenti il consenso del coniuge o del rappresentante legale, il diritto del compratore di rinunciare alla conclusione del contratto, la cessione del credito del venditore, le eccezioni del compratore, la concessione di agevolezze dal giudice, il foro e il tribunale arbitrale sono applicabili alla vendita a rate anticipate.[^art_228-2]
+Sono applicabili alla vendita a rate anticipate le seguenti disposizioni della legge federale del 23 marzo 2001[^art_228-2] sul credito al consumo:
 
-<sup>2</sup> Le disposizioni sulla vendita a rate anticipate sono applicabili per analogia alla vendita a pagamento rateale, qualora il termine di consegna sia superiore a un anno oppure indeterminato, e il compratore sia tenuto a fare dei pagamenti prima della consegna della cosa.
+- a. articolo 13 (consenso del rappresentante legale);
+- b. articolo 16 (diritto di revoca);
+- c. articolo 19 (eccezioni del consumatore);
+- d. articolo 20 (pagamento e garanzia a mezzo di cambiali);
+- e. articolo 21 (esecuzione viziata del contratto d’acquisto).
 
-[^art_228-1]: Nuovo testo giusta il n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
-[^art_228-2]: Nuovo testo giusta il n. I della LF del 14 dic. 1990, in vigore dal 1° lug. 1991 (RU 1991 974 975; FF 1989 III 1121, 1990 I 103).
+[^art_228-1]: Nuovo testo giusta il n. II 1 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RS 221.214.1).
+[^art_228-2]: RS 221.214.1
 
 ##### D. Incanto
 
@@ -5483,9 +5375,7 @@ Il diritto imperativo federale e cantonale prevale sul contratto collettivo; non
 
 articolo 321*c* capoverso 1 (lavoro straordinario); <br>articolo 323 capoverso 4 (anticipazioni); <br>articolo 323*b* capoverso 2 (compensazione con crediti); <br>articolo 325 capoverso 2 (cessione e costituzione in pegno di crediti di salario); <br>articolo 326 capoverso 2 (affidamento di lavoro); <br>articolo 329*d* capoversi 2 e 3 (salario relativo alle vacanze); <br>articolo 331 capoversi 1 e 2 (devoluzioni a scopo di previdenza a favore del personale); <br>articolo 331*b* (cessione e costituzione in pegno di crediti in <br> prestazioni di previdenza);
 
-...[^art_361-1] <br>articolo 334 capoverso 3 (disdetta del rapporto di lavoro di lunga durata); <br>articolo 335 (disdetta del rapporto di lavoro); <br>articolo 336 capoverso 1 (disdetta abusiva); <br>articolo 336*a* (indennità in caso di disdetta abusiva); <br>articolo 336*b* (indennità, procedura); <br>
-
-articolo 336*d* (disdetta in tempo inopportuno da parte del lavoratore); <br>articolo 337 capoversi 1 e 2 (risoluzione immediata per cause <br> gravi); <br>articolo 337*b* capoverso 1 (conseguenze della risoluzione <br> giustificata); <br>articolo 337*d* (conseguenze del mancato inizio o dell’abbandono ingiustificato dell’impiego); <br>articolo 339 capoverso 1 (esigibilità dei crediti); <br>articolo 339*a* (obbligo di restituzione); <br>articolo 340*b* capoversi 1 e 2 (effetti della contravvenzione al divieto di concorrenza); <br>articolo 342 capoverso 2 (effetti di diritto civile del diritto <br> pubblico); <br>...[^art_361-2] <br>articolo 346 (disdetta anticipata del rapporto di tirocinio); <br>articolo 349*c* capoverso 3 (impedimento di viaggiare); <br>articolo 350 (caso speciale di disdetta); <br>articolo 350*a* capoverso 2 (obbligo di restituzione).[^art_361-3]
+...[^art_361-1] <br>articolo 334 capoverso 3 (disdetta del rapporto di lavoro di lunga durata); <br>articolo 335 (disdetta del rapporto di lavoro); <br>articolo 336 capoverso 1 (disdetta abusiva); <br>articolo 336*a* (indennità in caso di disdetta abusiva); <br>articolo 336*b* (indennità, procedura); <br>articolo 336*d* (disdetta in tempo inopportuno da parte del lavoratore); <br>articolo 337 capoversi 1 e 2 (risoluzione immediata per cause <br> gravi); <br>articolo 337*b* capoverso 1 (conseguenze della risoluzione <br> giustificata); <br>articolo 337*d* (conseguenze del mancato inizio o dell’abbandono ingiustificato dell’impiego); <br>articolo 339 capoverso 1 (esigibilità dei crediti); <br>articolo 339*a* (obbligo di restituzione); <br>articolo 340*b* capoversi 1 e 2 (effetti della contravvenzione al divieto di concorrenza); <br>articolo 342 capoverso 2 (effetti di diritto civile del diritto <br> pubblico); <br>...[^art_361-2] <br>articolo 346 (disdetta anticipata del rapporto di tirocinio); <br>articolo 349*c* capoverso 3 (impedimento di viaggiare); <br>articolo 350 (caso speciale di disdetta); <br>articolo 350*a* capoverso 2 (obbligo di restituzione).[^art_361-3]
 
 <sup>2</sup> Sono nulli gli accordi e le clausole di contratti normali e contratti collettivi di lavoro deroganti alle disposizioni surriferite a svantaggio del datore di lavoro o del lavoratore.
 

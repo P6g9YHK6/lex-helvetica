@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20020701/fr"
-version_date: "2002-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030101/fr"
+version_date: "2003-01-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ R[^preface-1]O
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 25 juin 2002)
+du 30 mars 1911 (Etat le 10 décembre 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -25,14 +25,14 @@ vu les messages du Conseil fédéral des 3 mars 1905 et 1er juin 1909[^preamble-
 
 arrête:
 
-Code des Obligations
+Code des obligations
 
 [^preface-1]: RO 27 321; RS 2 189
 [^preamble-1]: FF 1905 II 1, 1909 III 747, 1911 I 695
 
 ## Première partie: Dispositions générales
 
-### Titre premier: De la formation des Obligations
+### Titre premier: De la formation des obligations
 
 #### Chapitre premier: Des obligations résultant d’un contrat
 
@@ -293,7 +293,7 @@ Les règles concernant l’erreur s’appliquent par analogie, lorsque la volont
 
 <sup>1</sup> La partie induite à contracter par le dol de l’autre n’est pas obligée, même si son erreur n’est pas essentielle.
 
-<sup>2</sup> La partie qui est victime du dol d’un tiers demeure obligée, à moins que l’autre partie n’ait connu ou dût connaître le dol lors de la conclusion du contrat.
+<sup>2</sup> La partie qui est victime du dol d’un tiers demeure obligée, à moins que l’autre partie n’ait connu ou dû connaître le dol lors de la conclusion du contrat.
 
 ###### III. Crainte <br>fondée
 
@@ -335,7 +335,7 @@ Les règles concernant l’erreur s’appliquent par analogie, lorsque la volont
 
 <sup>1</sup> Les droits et les obligations dérivant d’un contrat fait au nom d’une autre personne par un représentant autorisé passent au représenté.
 
-<sup>2</sup> Lorsque au moment de la conclusion du contrat le représentant ne s’est pas fait connaître comme tel, le représenté ne devient directement créancier ou débiteur que si celui avec lequel il contracte devait inférer des circonstances qu’il existait un rapport de représentation, ou s’il lui était indiffèrent de traiter avec l’un ou l’autre.
+<sup>2</sup> Lorsque au moment de la conclusion du contrat le représentant ne s’est pas fait connaître comme tel, le représenté ne devient directement créancier ou débiteur que si celui avec lequel il contracte devait inférer des circonstances qu’il existait un rapport de représentation, ou s’il lui était indifférent de traiter avec l’un ou l’autre.
 
 <sup>3</sup> Dans les autres cas, une cession de la créance ou une reprise de la dette est nécessaire en conformité des principes qui régissent ces actes.
 
@@ -535,7 +535,7 @@ L’acquéreur ne peut invoquer son droit de révocation:
 
 <sup>1</sup> Le juge peut réduire les dommages-intérêts, ou même n’en point allouer, lorsque la partie lésée a consenti à la lésion ou lorsque des faits dont elle est responsable ont contribué à créer le dommage, à l’augmenter, ou qu’ils ont aggravé la situation du débiteur.
 
-<sup>2</sup> Lorsque le préjudice n’a été cause ni intentionnellement ni par l’effet d’une grave négligence ou imprudence, et que sa réparation exposerait le débiteur à la gène, le juge peut équitablement réduire les dommages-intérêts.
+<sup>2</sup> Lorsque le préjudice n’a été causé ni intentionnellement ni par l’effet d’une grave négligence ou imprudence, et que sa réparation exposerait le débiteur à la gêne, le juge peut équitablement réduire les dommages-intérêts.
 
 ###### V. Cas particuliers
 
@@ -582,7 +582,7 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 [^art_49-1]: Nouvelle teneur selon le ch. II 1 de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1985 (RO 1984 778 782; FF 1982 II 661).
 [^art_49-2]: Dans le texte allemand «... und diese nicht anders wiedergutgemacht worden ist» et dans le texte italien «... e questa non sia stata riparata in altro modo...» (... et que le préjudice subi n’ait pas été réparé autrement...).
 
-###### VI. Responsabilité générale
+###### VI. Responsabilité plurale
 
 ###### 1. En cas d’acte illicite
 
@@ -594,7 +594,7 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 <sup>3</sup> Le receleur n’est tenu du dommage qu’autant qu’il a reçu une part du gain ou causé un préjudice par le fait de sa coopération.
 
-###### 2. Concours de diverses causes de dommage
+###### 2. Concours de diverses causes du dommage
 
 ###### Art. 51
 
@@ -610,7 +610,7 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 <sup>2</sup> Le juge détermine équitablement le montant de la réparation due par celui qui porte atteinte aux biens d’autrui pour se préserver ou pour préserver un tiers d’un dommage ou d’un danger imminent.
 
-<sup>3</sup> Celui qui recourt à la force pour protéger ses droits ne doit aucune réparation, si, d’après les circonstances, l’intervention de l’autorité ne pouvait être obtenue en temps utile et s’il n’existait pas d’autre moyen d’empêcher que ces droits ne fussent perdus ou en fût rendu beaucoup plus difficile.
+<sup>3</sup> Celui qui recourt à la force pour protéger ses droits ne doit aucune réparation, si, d’après les circonstances, l’intervention de l’autorité ne pouvait être obtenue en temps utile et s’il n’existait pas d’autre moyen d’empêcher que ces droits ne fussent perdus ou que l’exercice n’en fût rendu beaucoup plus difficile.
 
 ###### VIII. Relation entre droit civil et droit pénal
 
@@ -632,7 +632,7 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 ###### Art. 55
 
-<sup>1</sup> L employeur est responsable du dommage causé par ses travailleurs ou ses autres auxiliaires dans l’accomplissement de leur travail, s’il ne prouve qu’il a pris tous les soins commandés par les circonstances pour détourner un dommage de ce genre ou que sa diligence n’eût pas empêché le dommage de se produire.[^art_55-1]
+<sup>1</sup> L’employeur est responsable du dommage causé par ses travailleurs ou ses autres auxiliaires dans l’accomplissement de leur travail, s’il ne prouve qu’il a pris tous les soins commandés par les circonstances pour détourner un dommage de ce genre ou que sa diligence n’eût pas empêché le dommage de se produire.[^art_55-1]
 
 <sup>2</sup> L’employeur a son recours contre la personne qui a causé le préjudice, en tant qu’elle est responsable du dommage.
 
@@ -722,7 +722,7 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 ##### B. Etendue de la restitution
 
-###### I. Obligation du défendeur
+###### I. Obligations du défendeur
 
 ###### Art. 64
 
@@ -760,7 +760,7 @@ Il n’y a pas lieu à répétition de ce qui a été donné en vue d’atteindr
 
 ###### Art. 68
 
-Le débiteur est tenu d’exécuter personnellement son obligation que si le créancier a intérêt à ce qu’elle soit exécutée par le débiteur lui-même.
+Le débiteur n’est tenu d’exécuter personnellement son obligation que si le créancier a intérêt à ce qu’elle soit exécutée par le débiteur lui-même.
 
 ###### II. Objet de l’exécution
 
@@ -893,7 +893,7 @@ Celui qui poursuit l’exécution d’un contrat bilatéral doit avoir exécuté
 
 ###### Art. 83
 
-<sup>1</sup> Si dans un contrat bilatéral, les droits de l’une des parties sont mis en péril parce que l’autre est devenue insolvable, et notamment en cas de faillite ou de saisie infructueuse, la partie ainsi menacée peut se refuser à exécuter jusqu’à ce que l’exécution de l’obligation contractée à son profit ait été garantie.
+<sup>1</sup> Si, dans un contrat bilatéral, les droits de l’une des parties sont mis en péril parce que l’autre est devenue insolvable, et notamment en cas de faillite ou de saisie infructueuse, la partie ainsi menacée peut se refuser à exécuter jusqu’à ce que l’exécution de l’obligation contractée à son profit ait été garantie.
 
 <sup>2</sup> Elle peut se départir du contrat si cette garantie ne lui est pas fournie, à sa requête, dans un délai convenable.
 
@@ -939,7 +939,7 @@ Celui qui poursuit l’exécution d’un contrat bilatéral doit avoir exécuté
 
 <sup>3</sup> Si aucune des dettes n’est échue, l’imputation se fait sur celle qui présente le moins de garanties pour le créancier.
 
-###### III. Quittance en remise du titre
+###### III. Quittance et remise du titre
 
 ###### 1. Droit de les exiger
 
@@ -965,7 +965,7 @@ Celui qui poursuit l’exécution d’un contrat bilatéral doit avoir exécuté
 
 <sup>1</sup> Si le créancier prétend avoir perdu son titre, le débiteur qui paie peut l’obliger à lui délivrer une déclaration authentique, ou dûment légalisée, constatant l’annulation du titre et l’extinction de la dette.
 
-<sup>2</sup> Sont réservées les dispositions concernant l’annulation de papiers-valeurs.
+<sup>2</sup> Sont réservées les dispositions concernant l’annulation des papiers-valeurs.
 
 ##### E. Demeure du créancier
 
@@ -1069,7 +1069,7 @@ Le débiteur est autorisé à consigner ou à se départir du contrat, comme dan
 
 ###### Art. 101
 
-<sup>1</sup> Celui qui, même d’une manière licite, confie à des auxiliaires, tels que des personnes vivant en ménage avec lui ou des travailleurs, le soin d’exécuter une obligation ou d’exercer un droit dérivant d’une obligation est responsable envers l’autre partie du dommage qu’ils causent dans l’accomplissement de leur travail.[^art_101-1]
+<sup>1</sup> Celui qui, même d’une manière licite, confie à des auxiliaires, tels que des personnes vivant en ménage avec lui ou des travailleurs, le soin d’exécuter une obligation ou d’exercer un droit dérivant d’une obligation, est responsable envers l’autre partie du dommage qu’ils causent dans l’accomplissement de leur travail.[^art_101-1]
 
 <sup>2</sup> Une convention préalable peut exclure en tout ou en partie la responsabilité dérivant du fait des auxiliaires.
 
@@ -1232,7 +1232,7 @@ Il n’est besoin d’aucune forme spéciale pour annuler ou réduire convention
 
 ##### Art. 118
 
-<sup>1</sup> L’obligation est éteinte par confusion, lorsque les qualité de créancier et de débiteur se trouvent réunies dans la même personne.
+<sup>1</sup> L’obligation est éteinte par confusion, lorsque les qualités de créancier et de débiteur se trouvent réunies dans la même personne.
 
 <sup>2</sup> L’obligation renaît, si la confusion vient à cesser.
 
@@ -1280,7 +1280,7 @@ Celui qui s’est obligé en faveur d’un tiers ne peut compenser sa dette avec
 
 <sup>1</sup> Les créanciers ont le droit, dans la faillite du débiteur, de compenser leurs créances, même si elles ne sont pas exigibles, avec celles que le failli peut avoir contre eux.
 
-<sup>2</sup> L’inadmissibilité et la révocabilité de la compensation en cas de faillite du débiteur est régie par la loi fédérale du 11 avril 1889[^art_123-1] sur la poursuite pour dettes et la faillite.
+<sup>2</sup> L’inadmissibilité ou la révocabilité de la compensation en cas de faillite du débiteur est régie par la loi fédérale du 11 avril 1889[^art_123-1] sur la poursuite pour dettes et la faillite.
 
 [^art_123-1]: RS 281.1
 
@@ -1301,7 +1301,7 @@ Celui qui s’est obligé en faveur d’un tiers ne peut compenser sa dette avec
 Ne peuvent être éteintes par compensation contre la volonté du créancier:
 
 - 1. Les créances ayant pour objet soit la restitution, soit la contre-valeur d’une chose déposée, soustraite sans droit ou retenue par dol;
-- 2. Les créances dont la nature spéciale exige le paiement effectif entre les mains du créancier, telles que des aliments et le salaire absolument nécessaires à l’entretien du débiteur[^art_125-1] et de sa famille.
+- 2. Les créances dont la nature spéciale exige le paiement effectif entre les mains du créancier, telles que des aliments et le salaire absolument nécessaires à l’entretien du débiteur[^art_125-1] et de sa famille;
 - 3. Les créances dérivant du droit public en faveur de l’Etat et des communes.
 
 [^art_125-1]: Dans les textes allemand «des Gläubigers» et italien «del creditore». Il faut lire en français «du créancier».
@@ -1348,13 +1348,13 @@ Les délais de prescription fixés dans le présent titre ne peuvent être modif
 
 <sup>1</sup> La prescription court dès que la créance est devenue exigible.
 
-<sup>2</sup> Si l’exigibilité de la créance est subordonné à un avertissement, la prescription court dès le jour pour lequel cet avertissement pouvait être donné.
+<sup>2</sup> Si l’exigibilité de la créance est subordonnée à un avertissement, la prescription court dès le jour pour lequel cet avertissement pouvait être donné.
 
-###### b. En matière de prestations périodiques
+###### b. En matière de prestations <br>périodiques
 
 ###### Art. 131
 
-<sup>1</sup> En matière de rentes viagères et autres prestations périodiques analogues, la prescription court, quant au droit d’en réclamer le service, dès le jour de l’exigibilité du premier terme, demeuré impayé.
+<sup>1</sup> En matière de rentes viagères et autres prestations périodiques analogues, la prescription court, quant au droit d’en réclamer le service, dès le jour de l’exigibilité du premier terme demeuré impayé.
 
 <sup>2</sup> La prescription de la créance entraîne celle des arrérages.
 
@@ -1483,7 +1483,7 @@ Le juge ne peut suppléer d’office le moyen résultant de la prescription.
 
 ###### Art. 144
 
-<sup>1</sup> Le créancier peut, à son choix exiger de tous les débiteurs solidaires ou de l’un d’eux l’exécution intégrale ou partielle de l’obligation.
+<sup>1</sup> Le créancier peut, à son choix, exiger de tous les débiteurs solidaires ou de l’un d’eux l’exécution intégrale ou partielle de l’obligation.
 
 <sup>2</sup> Les débiteurs demeurent tous obligés jusqu’à l’extinction totale de la dette.
 
@@ -1557,7 +1557,7 @@ Sauf stipulation contraire, l’un des débiteurs solidaires ne peut aggraver pa
 
 <sup>1</sup> Tant que la condition n’est pas accomplie, le débiteur doit s’abstenir de tout acte qui empêcherait que l’obligation ne fût dûment exécutée.
 
-<sup>2</sup> Le créancier dont les droits conditionnels sont mis en peut prendre les mêmes mesures conservatoires que si sa créance était pure et simple.
+<sup>2</sup> Le créancier dont les droits conditionnels sont mis en péril peut prendre les mêmes mesures conservatoires que si sa créance était pure et simple.
 
 <sup>3</sup> Tout acte de disposition accompli avant l’avènement de la condition est nul en tant qu’il compromet les effets de celle-ci.
 
@@ -1637,13 +1637,15 @@ Lorsque la condition stipulée a pour objet de provoquer soit un acte, soit une 
 
 <sup>2</sup> Le créancier dont le dommage dépasse le montant de la peine, ne peut réclamer une indemnité supérieure qu’en établissant une faute à la charge du débiteur.
 
-###### 3. Droit du créancier aux versement partiels en cas de résiliation
+###### 3. Droit du créancier aux versements <br>partiels en cas de résiliation
 
 ###### Art. 162
 
 <sup>1</sup> Les dispositions concernant la clause pénale sont applicables à la convention par laquelle les versements partiels effectués restent, en cas de résiliation, acquis au créancier.
 
-<sup>2</sup> Sont réservées les règles de la vente par acomptes.
+<sup>2</sup> …[^art_162-1]
+
+[^art_162-1]: Abrogé par le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation (RS 221.214.1).
 
 ###### II. Montant, nullité et réduction de la peine
 
@@ -1845,7 +1847,7 @@ Sont réservées les dispositions spéciales relatives à la reprise de dette en
 
 #### Chapitre premier: Dispositions générales
 
-##### A. Droits et obligations des parties: en général
+##### A. Droits et obligations des parties; en général
 
 ###### Art. 184
 
@@ -1990,7 +1992,7 @@ Sauf usage ou convention contraire, les frais de la délivrance, notamment ceux 
 
 <sup>2</sup> Il répond de ces défauts, même s’il les ignorait.
 
-###### b. Dans le commerce de bétail
+###### b. Dans le commerce du bétail
 
 ###### Art. 198
 
@@ -2304,155 +2306,37 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 [^art_226-1]: Abrogé par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537).
 
-##### C. Ventes à tempérament
+##### C. Vente à <br>tempérament
 
-###### I. La vente par acomptes
+###### I. ...
 
-###### 1. Définition; forme et contenu du contrat
+###### Art. 226*a* à 226*d*[^art_226a-1]
 
-###### Art. 226*a*[^art_226a-1]
+[^art_226a-1]: Introduits par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogés par le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation (RS 221.214.1).
 
-<sup>1</sup> Dans la vente par acomptes, le vendeur s’oblige à livrer à l’acheteur une chose mobilière avant le paiement intégral du prix et l’acheteur à s’acquitter du prix par paiements partiels.
+###### Art. 226*e*[^art_226e-1]
 
-<sup>2</sup> La validité du contrat de vente par acomptes est subordonnée à l’observation de la forme écrite. Le contrat conclu par un vendeur à titre professionnel doit contenir les indications suivantes:
+[^art_226e-1]: Introduit par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogé par le ch. I de la LF du 14 déc. 1990 (RO 1991 974; FF 1989 III 1189, 1990 I 108).
 
-- 1. Le nom et le domicile des parties;
-- 2. L’objet de la vente;
-- 3. Le prix de vente au comptant;
-- 4. Le supplément de prix, indiqué en francs, résultant du paiement par acomptes;
-- 5. Le prix de vente global;
-- 6. Toute autre prestation, en espèces ou en nature, à la charge de l’acheteur;
-- 7. Le montant et l’échéance du versement initial et des acomptes, ainsi que le nombre des acomptes;
-- 8. Le droit de l’acheteur de déclarer au vendeur, dans le délai de cinq jours, qu’il renonce à la conclusion du contrat;
-- 9. [^art_226a-2] Le cas échéant, le pacte de réserve de propriété et la cession de la créance du vendeur;
-- 10. L’intérêt exigible de l’acheteur au bénéfice d’un sursis ou en demeure;
-- 11. Le lieu et la date de la signature du contrat.
+###### Art. 226*f à* 226*k*[^art_226f-1]
 
-<sup>3</sup> Si l’objet de la vente, le montant du versement initial, le prix de vente au comptant et le prix de vente global ne sont pas indiqués, le contrat est nul; il l’est également lorsqu’il ne contient pas la mention du droit pour l’acheteur de renoncer à sa conclusion aux conditions prévues par l’article 226*c*.
+[^art_226f-1]: Introduits par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogés par le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation (RS 221.214.1).
 
-[^art_226a-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
-[^art_226a-2]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juillet 1991 (RO 1991 974 975; FF 1989 III 1189, 1990 I 108).
+###### Art. 226*l*[^art_226l-1]
 
-###### 2. Consentement du conjoint ou du représentant légal
-
-###### Art. 226*b*[^art_226b-1]
-
-<sup>1</sup> La validité d’une vente par acomptes conclue par un acheteur marié est subordonnée au consentement écrit du conjoint, à la condition que les époux vivent en ménage commun et que l’engagement dépasse la somme de 1000 francs.
-
-<sup>2</sup> La validité d’une vente par acomptes conclue par un acheteur mineur est subordonnée au consentement écrit du représentant légal.
-
-<sup>3</sup> Dans les deux cas, le consentement doit être donné au plus tard au moment de la signature du contrat par l’acheteur.
-
-[^art_226b-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
-
-###### 3. Entrée en vigueur, déclaration de renonciation
-
-###### Art. 226*c*[^art_226c-1]
-
-<sup>1</sup> Le contrat n’entre en vigueur pour l’acheteur que cinq jours après la remise en ses mains d’une copie signée par les parties. Pendant ce délai, l’acheteur peut déclarer par écrit au vendeur qu’il renonce à la conclusion du contrat. La renonciation anticipée à ce droit est nulle. Le délai est observé si la déclaration de renonciation est remise à la poste le dernier jour du délai.
-
-<sup>2</sup> Si le vendeur livre la chose avant l’expiration du délai mentionné au 1er alinéa, l’acheteur ne peut l’utiliser que dans la mesure nécessaire à l’examen usuel, faute de quoi le contrat entre en vigueur.
-
-<sup>3</sup> Si l’acheteur renonce à la conclusion du contrat, aucun dédit ne peut être réclame.
-
-[^art_226c-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
-
-###### 4. Droits et obligations des parties
-
-###### a. Versement initial et durée du contrat
-
-###### Art. 226*d*[^art_226d-1]
-
-<sup>1</sup> L’acheteur est tenu d’effectuer au plus tard au moment de la livraison un versement initial minimum du cinquième du prix de vente au comptant et d’acquitter le solde dans un délai de deux ans et demi dès la conclusion du contrat.
-
-<sup>2</sup> Suivant la nature de l’objet de la vente, le Conseil fédéral peut, par voie d’ordonnance[^art_226d-2], abaisser le versement initial légal jusqu’à 10 pour cent du prix de vente au comptant ou l’élever jusqu’à 35 pour cent et réduire jusqu’à un an et demi la durée légale maximum du contrat ou la prolonger jusqu’à cinq ans.
-
-<sup>3</sup> Le vendeur qui livre la chose à l’acheteur sans avoir reçu en entier le versement initial minimum fixé par la loi perd tout droit à la partie non payée de ce versement. Toute convention prévoyant le paiement d’acomptes à verser après l’expiration de la durée légale maximum du contrat est nulle, sauf si depuis la conclusion du contrat la situation économique de l’acheteur s’est modifiée considérablement à son détriment.
-
-<sup>4</sup> Toute augmentation du prix de vente tendant à compenser une renonciation au versement initial est nulle.
-
-[^art_226d-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
-[^art_226d-2]: Voir actuellement l’O du 23 avril 1975 concernant le versement initial minimum et la durée maximum du contrat en matière de vente par acomptes (RS 221.211.43).
-
-###### b. ...
-
-###### Art. 226*e*
-
-###### c. Exceptions de l’acheteur
-
-###### Art. 226*f*[^art_226f-1]
-
-<sup>1</sup> L’acheteur ne peut pas renoncer d’avance au droit de compenser avec les créances du vendeur la créance que la vente par acomptes lui donne envers ce dernier.
-
-<sup>2</sup> Les exceptions de l’acheteur quant à la créance résultant du prix de vente ne peuvent, en cas de cession, être ni restreintes ni annulées.
-
-[^art_226f-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226*f* à 226*k*, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
-
-###### d. Paiement du solde au comptant
-
-###### Art. 226*g*[^art_226g-1]
-
-Sauf s’il a remis des effets de change en vue du paiement, l’acheteur peut en tout temps acquitter en un seul versement le solde du prix de vente. Toutes les majorations du prix de vente au comptant, calculées d’après la durée du contrat, sont réduites au moins de moitié proportionnellement à la réduction de la durée du contrat.
-
-[^art_226g-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226*f* à 226*k*, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
-
-###### 5. Demeure de l’acheteur
-
-###### a. Droit d’option du vendeur
-
-###### Art. 226*h*[^art_226h-1]
-
-<sup>1</sup> Si l’acheteur est en demeure pour le paiement du versement initial, le vendeur ne peut qu’exiger ce versement ou résilier le contrat.
-
-<sup>2</sup> Si l’acheteur est en demeure pour le paiement d’acomptes, le vendeur peut exiger soit les acomptes échus, soit le solde du prix de vente en un seul versement ou résilier le contrat. Il ne peut toutefois exiger le solde du prix de vente ou résilier le contrat que s’il s’est expressément réservé cette faculté et si l’acheteur est en demeure pour au moins deux acomptes représentant ensemble au moins le dixième du prix de vente global ou pour un seul acompte représentant au moins le quart de ce prix ou pour le dernier acompte.
-
-<sup>3</sup> Le vendeur doit impartir à l’acheteur un délai de quatorze jours au moins avant de pouvoir exiger le solde du prix de vente ou résilier le contrat.
-
-[^art_226h-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226*f* à 226*k*, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
-
-###### b. Résiliation
-
-###### Art. 226*i*[^art_226i-1]
-
-<sup>1</sup> Si l’acheteur est en demeure et que le vendeur résilie le contrat après avoir livré la chose, ils sont tenus de restituer les prestations qu’ils se sont faites. Le vendeur peut en outre réclamer un loyer équitable et une indemnité pour la détérioration de la chose. Il ne peut cependant exiger plus que ce qu’il aurait obtenu si le contrat avait été exécuté à temps.
-
-<sup>2</sup> Si le vendeur résilie le contrat avant d’avoir livré la chose, il ne peut exiger de l’acheteur qu’un intérêt équitable sur le capital et une indemnité pour la moins-value subie par la chose depuis la conclusion du contrat. Si une peine conventionnelle a été prévue, elle ne peut pas dépasser 10 pour cent du prix de vente au comptant.
-
-[^art_226i-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226*f* à 226*k*, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
-
-###### c. Octroi de facilités de paiement par le juge
-
-###### Art. 226*k*[^art_226k-1]
-
-Le juge peut accorder des facilités de paiement à l’acheteur en demeure et interdire au vendeur de reprendre la chose si l’acheteur offre la garantie de remplir ses obligations et s’il n’en résulte aucun préjudice pour le vendeur.
-
-[^art_226k-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226*f* à 226*k*, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
-
-###### 6. ...
-
-###### Art. 226*l*
-
-###### 7. Champ d’application
+[^art_226l-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537). Abrogé par le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
 ###### Art. 226*m*[^art_226m-1]
 
-<sup>1</sup> Les dispositions qui précédent s’appliquent à tous les actes juridiques et combinaisons d’actes juridiques, en particulier aux contrats de location-vente, en tant que les parties visent les mêmes buts économiques que dans la vente par acomptes, quelles que soient les formes juridiques dont elles se servent.
-
-<sup>2</sup> Ces dispositions sont applicables par analogie aux prêts accordés pour permettre d’acquérir des choses mobilières, lorsque le vendeur cède au prêteur sa créance envers l’acheteur, avec ou sans réserve de propriété, ou que le vendeur et le prêteur s’entendent d’une autre manière pour procurer la chose à l’acheteur contre paiement ultérieur du prix par acomptes. Le contrat de prêt doit contenir en particulier les indications énumérées à l’article 226*a*, 2e alinéa, le prix de vente au comptant et le prix de vente global étant toutefois remplacés par la valeur nominale et le montant global du prêt.
-
-<sup>3</sup> Les dispositions sur la vente par acomptes sont inapplicables aux achats au comptant effectués au moyen de prêts par acomptes si le versement initial minimum fixé par la loi a été fait en mains du prêteur et si le prix de vente au comptant est acquitté sans supplément lors de la conclusion de la vente.
-
-<sup>4</sup> Les articles 226*h*, 2e alinéa, 226*i*, 1er alinéa, et 226*k* sont seuls applicables lorsque l’acheteur est inscrit au registre du commerce comme raison sociale ou comme personne autorisée à signer pour une raison individuelle ou une société commerciale ou lorsque la vente se rapporte à des objets qui, par leur nature, sont destinés surtout à une entreprise artisanale ou industrielle ou à un usage professionnel; il en est de même lorsque le prix de vente global ne dépasse pas 200 francs, ni la durée du contrat six mois, ou lorsque le prix de vente global doit être payé en moins de quatre acomptes, versement initial compris.
-
-[^art_226m-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
+[^art_226m-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537). Abrogé par le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation (RS 221.214.1).
 
 ###### Art. 227[^art_227-1]
 
 [^art_227-1]: Abrogé par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537).
 
-###### II. La vente avec paiements préalables
+###### II. La vente avec paiements <br>préalables
 
-###### 1. Définition: forme et contenu du contrat
+###### 1. Définition; forme et contenu du contrat
 
 ###### Art. 227*a*[^art_227a-1]
 
@@ -2466,11 +2350,12 @@ Le juge peut accorder des facilités de paiement à l’acheteur en demeure et i
 - 4. Le nombre, le montant et l’échéance des paiements préalables, ainsi que la durée du contrat;
 - 5. La banque habilitée à recevoir les paiements préalables;
 - 6. L’intérêt dû à l’acheteur;
-- 7. Le droit de l’acheteur de déclarer au vendeur, dans le délai de cinq jours, qu’il renonce à la conclusion du contrat;
+- 7. [^art_227a-2] Le droit de l’acheteur de déclarer au vendeur, dans le délai de sept jours, qu’il renonce à la conclusion du contrat;
 - 8. Le droit de dénonciation de l’acheteur, ainsi que le dédit à payer de ce fait;
 - 9. Le lieu et la date de la signature du contrat.
 
 [^art_227a-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
+[^art_227a-2]: Nouvelle teneur selon le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
 
 ###### 2. Droits et obligations des parties
 
@@ -2494,17 +2379,19 @@ Le juge peut accorder des facilités de paiement à l’acheteur en demeure et i
 
 <sup>1</sup> L’acheteur peut en tout temps exiger la livraison de la chose contre paiement du prix de vente entier; il doit toutefois accorder au vendeur les délais de livraison usuels si celui-ci doit d’abord se procurer la chose.
 
-<sup>2</sup> Le vendeur ne peut livrer la chose à l’acheteur que si les dispositions relatives au contrat de vente par acomptes sont respectées.
+<sup>2</sup> …[^art_227c-2]
 
-<sup>3</sup> Lorsque l’acheteur a acquis plusieurs choses ou s’est réservé le droit de choisir, il peut se les faire remettre par livraisons partielles après avoir effectué le versement initial minimum prévu à l’article 226*d*, à moins que la chose ne forme un ensemble. Lorsque le prix de vente n’est pas entièrement versé, le vendeur titre de sûreté 10 pour cent du solde de la créance.
+<sup>3</sup> Lorsque l’acheteur a acquis plusieurs choses ou s’est réservé le droit de choisir, il peut se les faire remettre par livraisons partielles, à moins que la chose ne forme un ensemble. Lorsque le prix de vente n’est pas entièrement versé, le vendeur ne peut être tenu à des livraisons partielles que s’il lui reste à titre de sûreté dix pour cent du solde de la créance.[^art_227c-3]
 
 [^art_227c-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
+[^art_227c-2]: Abrogé par le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation (RS 221.214.1).
+[^art_227c-3]: Nouvelle teneur selon le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
 
 ###### c. Paiement du prix
 
 ###### Art. 227*d*[^art_227d-1]
 
-Lorsque le contrat est conclu pour plus d’une année ou pour une durée indéterminée, le prix de vente doit être acquitté lors de la livraison de la chose. L’acheteur peut cependant déjà libérer en faveur du vendeur son avoir jusqu’à concurrence du tiers du prix en ce sens ne peut pas être stipulé lors de la conclusion du contrat.
+Lorsque le contrat est conclu pour plus d’une année ou pour une durée indéterminée, le prix de vente doit être acquitté lors de la livraison de la chose. L’acheteur peut cependant déjà libérer en faveur du vendeur son avoir jusqu’à concurrence du tiers du prix de vente au moment où il se fait livrer la chose. Un engagement en ce sens ne peut pas être stipulé lors de la conclusion du contrat.
 
 [^art_227d-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
 
@@ -2528,7 +2415,7 @@ Lorsque le contrat est conclu pour plus d’une année ou pour une durée indét
 
 <sup>1</sup> Jusqu’au moment où il se fait livrer la chose, l’acheteur peut en tout temps dénoncer le contrat dont la durée dépasse une année ou est indéterminée.
 
-<sup>2</sup> Le dédit à payer par l’acheteur qui dénonce le contrat ne peut pas dépasser 2,5 pour cent ou 5 pour cent de la créance globale du vendeur, ni excéder 100 francs ou 250 francs, suivant que la dénonciation intervient dans le délai d’un mois dès la conclusion du contrat ou plus tard. D’autre part, l’acheteur a droit au remboursement de ses paiements préalables, avec intérêt au taux bancaire usuel, dans la mesure où ils excédent le montant du dédit.
+<sup>2</sup> Le dédit à payer par l’acheteur qui dénonce le contrat ne peut pas dépasser 2,5 pour cent ou 5 pour cent de la créance globale du vendeur, ni excéder 100 francs ou 250 francs, suivant que la dénonciation intervient dans le délai d’un mois dès la conclusion du contrat ou plus tard. D’autre part, l’acheteur a droit au remboursement de ses paiements préalables, avec intérêt au taux bancaire usuel, dans la mesure où ils excèdent le montant du dédit.
 
 <sup>3</sup> Aucun dédit ne peut être exigé si le contrat est dénoncé parce que l’acheteur est décédé ou est devenu durablement incapable de gagner, que les paiements préalables sont perdus ou encore que le vendeur refuse de remplacer le contrat par une vente par acomptes aux conditions usuelles.
 
@@ -2550,13 +2437,15 @@ Lorsque le contrat est conclu pour plus d’une année ou pour une durée indét
 
 <sup>1</sup> Lorsque l’acheteur est en demeure pour un ou plusieurs paiements préalables, le vendeur ne peut exiger que les paiements échus; toutefois, lorsque deux paiements représentant ensemble au moins le dixième de la créance globale ou un seul paiement préalable représentant au moins le quart de cette créance ou encore le dernier paiement sont échus, le vendeur est en outre en droit de résilier le contrat après l’expiration d’un délai d’un mois.
 
-<sup>2</sup> Lorsque le vendeur résilie le contrat conclu pour une année au plus, l’article 226*i*, 2e alinéa, est applicable par analogie. Lorsque la durée du contrat dépasse une année, le vendeur ne peut exiger que le dédit au sens de l’article 227*f*, 2e alinéa, ainsi que les bonifications qu’il avait accordées à l’acheteur en plus des intérêts bancaires au taux usuel.
+<sup>2</sup> Le vendeur qui résilie un contrat conclu pour une année au plus ne peut exiger de l’acheteur qu’un intérêt équitable sur le capital et une indemnité pour la moins-value subie par la chose depuis la conclusion du contrat. Si une peine conventionnelle a été prévue, elle ne peut dépasser dix pour cent du prix de vente au comptant.[^art_227h-2]
 
 <sup>3</sup> Si, dans le cas d’un contrat conclu pour plus d’une année, l’acheteur a demandé la livraison de la chose, le vendeur peut exiger un intérêt équitable sur le capital et une indemnité pour la moins-value subie entre-temps par la chose. Si une peine conventionnelle a été prévue, elle ne peut pas excéder 10 pour cent du prix de vente.
 
-<sup>4</sup> Si la chose a déjà été livrée, l’article 226*i*, 1er alinéa, est applicable à la résiliation du contrat.
+<sup>4</sup> Si la chose a déjà été livrée, les parties sont tenues de restituer les prestations qu’elles se sont faites. Le vendeur peut en outre réclamer un loyer équitable et une indemnité pour la détérioration de la chose. Il ne peut cependant exiger plus que ce qu’il aurait obtenu si le contrat avait été exécuté à temps.[^art_227h-3]
 
 [^art_227h-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
+[^art_227h-2]: Nouvelle teneur selon le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
+[^art_227h-3]: Nouvelle teneur selon le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
 
 ###### 5. Champ d’application
 
@@ -2566,16 +2455,21 @@ Les articles 227*a* à 227*h* sont inapplicables lorsque l’acheteur est inscri
 
 [^art_227i-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
 
-###### III: Dispositions communes
+##### 6. Application de la loi fédérale sur le crédit à la consommation
 
 ###### Art. 228[^art_228-1]
 
-<sup>1</sup> Les dispositions en matière de vente par acomptes concernant le consentement du conjoint ou du représentant légal, le droit de l’acheteur de renoncer à la conclusion du contrat, la cession de la créance du vendeur, les exceptions de l’acheteur, l’octroi de facilités de paiement par le juge, le for et le tribunal arbitral sont applicables à la vente avec paiements préalables.[^art_228-2]
+Les dispositions suivantes de la loi du 23 mars 2001 sur le crédit à la consommation[^art_228-2] sont applicables à la vente avec paiements préalables:
 
-<sup>2</sup> Les dispositions sur la vente avec paiements préalables sont applicables par analogie à la vente par acomptes lorsque le délai de livraison dépasse une année ou est indéterminé et que l’acheteur doit effectuer des paiements avant la livraison de la chose.
+- a. Art. 13 (Consentement du représentant légal)[^art_228-3];
+- b. Art. 16 (Droit de révocation);
+- c. Art. 19 (Exceptions du consommateur);
+- d. Art. 20 (Paiement et garantie sous forme de lettres de change);
+- e. Art. 21 (Exécution défectueuse du contrat d’acquisition).
 
-[^art_228-1]: Nouvelle teneur selon le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
-[^art_228-2]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juillet 1991 (RO 1991 974 975; FF 1989 III 1189, 1990 I 108).
+[^art_228-1]: Nouvelle teneur selon le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
+[^art_228-2]: RS 221.214.1
+[^art_228-3]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 al. 1 LREC - RS 171.11).
 
 ##### D. Enchères
 
@@ -2637,7 +2531,7 @@ Les articles 227*a* à 227*h* sont inapplicables lorsque l’acheteur est inscri
 
 ###### Art. 235
 
-<sup>1</sup> L’adjudicataire d’un meuble en acquiert la propriété dès matière d’immeubles, la propriété n’est transférée que par l’inscription au registre foncier.
+<sup>1</sup> L’adjudicataire d’un meuble en acquiert la propriété dès l’adjudication; en matière d’immeubles, la propriété n’est transférée que par l’inscription au registre foncier.
 
 <sup>2</sup> Le préposé aux enchères communique immédiatement au conservateur du registre foncier, pour que ce fonctionnaire procède à l’inscription, l’adjudication constatée par le procès-verbal de vente.
 
@@ -2655,7 +2549,7 @@ Les cantons peuvent, en matière d’enchères publiques, édicter d’autres r�
 
 ###### Art. 237
 
-Les règles de la vente s’appliquent au contrat d’échange, en ce sens que chacun des copermutants est traité comme vendeur a la chose qu’il promet et comme acheteur quant à la chose qui lui est promise.
+Les règles de la vente s’appliquent au contrat d’échange, en ce sens que chacun des copermutants est traité comme vendeur quant à la chose qu’il promet et comme acheteur quant à la chose qui lui est promise.
 
 ##### B. Garantie
 
@@ -2970,7 +2864,7 @@ Le locataire doit payer le loyer et, le cas échéant, les frais accessoires, à
 
 <sup>1</sup> Si le bailleur ne délivre pas la chose à la date convenue ou qu’il la délivre avec des défauts qui excluent ou entravent considérablement l’usage pour lequel elle a été louée, le locataire peut invoquer les articles 107 à 109 concernant l’inexécution des contrats.
 
-<sup>2</sup> Si malgré de tels défauts, le locataire accepte la chose et réclame l’exécution parfaite du contrat, il ne peut faire valoir que les prétentions qu’il serait en droit d’élever si les défauts étaient apparus pendant le bail (art. 259*a* à 259*i*).
+<sup>2</sup> Si, malgré de tels défauts, le locataire accepte la chose et réclame l’exécution parfaite du contrat, il ne peut faire valoir que les prétentions qu’il serait en droit d’élever si les défauts étaient apparus pendant le bail (art. 259*a* à 259*i*).
 
 <sup>3</sup> Le locataire peut faire valoir les prétentions prévues aux articles 259*a* à 259*i* même si, au moment de la délivrance, la chose présente des défauts:
 
@@ -3537,7 +3431,7 @@ A défaut d’un jugement ou d’un accord contraires, le locataire peut résili
 
 <sup>5</sup> La partie qui succombe peut saisir le juge dans les 30 jours, à défaut de quoi la décision de l’autorité de conciliation devient définitive.
 
-##### D. Logement de famille
+##### D. Logement de la famille
 
 ###### Art. 273*a*
 
@@ -3710,7 +3604,7 @@ Le bailleur supporte les contributions publiques et les charges qui grèvent la 
 
 ###### Art. 281
 
-<sup>1</sup> Le fermier doit payer le fermage et, le cas échéant. les frais accessoires à la fin de chaque année de bail, mais au plus tard à l’expiration du bail, sauf convention ou usage local contraires.
+<sup>1</sup> Le fermier doit payer le fermage et, le cas échéant, les frais accessoires à la fin de chaque année de bail, mais au plus tard à l’expiration du bail, sauf convention ou usage local contraires.
 
 <sup>2</sup> En ce qui concerne les frais accessoires, l’article 257*a* est applicable.
 
@@ -3914,7 +3808,7 @@ En cas de décès du fermier, ses héritiers, de même que le bailleur, peuvent 
 
 ###### Art. 299
 
-<sup>1</sup> A la fin du bail, le fermier doit restituer la chose, avec tous les objets portés à l’inventaire dans l’état où ils se trouvent
+<sup>1</sup> A la fin du bail, le fermier doit restituer la chose, avec tous les objets portés à l’inventaire, dans l’état où ils se trouvent.
 
 <sup>2</sup> Il a droit à une indemnité pour les améliorations qui résultent:
 
@@ -4031,7 +3925,7 @@ Ceux qui ont conjointement emprunté la même chose en sont solidairement respon
 
 ##### C. Extinction
 
-###### I. En cas de prêts pour un usage convenu
+###### I. En cas de prêt pour un usage convenu
 
 ###### Art. 309
 
@@ -4163,7 +4057,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 <sup>2</sup> Il remet en outre immédiatement à l’employeur tout ce qu’il produit par son activité contractuelle.
 
-###### IV. Heures de travail supplémentaire
+###### IV. Heures de travail supplémentaires
 
 ###### Art. 321*c*
 
@@ -4205,7 +4099,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 ###### Art. 322*a*
 
-<sup>1</sup> Si en vertu du contrat, le travailleur a droit à une part du bénéfice ou du chiffre d’affaires ou participe d’une autre manière au résultat de l’exploitation, cette part est calculée sur la base du résultat de l’exercice annuel, déterminé conformément aux prescriptions légales et aux principes commerciaux généralement reconnus.
+<sup>1</sup> Si, en vertu du contrat, le travailleur a droit à une part du bénéfice ou du chiffre d’affaires ou participe d’une autre manière au résultat de l’exploitation, cette part est calculée sur la base du résultat de l’exercice annuel, déterminé conformément aux prescriptions légales et aux principes commerciaux généralement reconnus.
 
 <sup>2</sup> L’employeur fournit les renseignements nécessaires au travailleur ou, à sa place, à un expert désigné en commun ou par le juge; il autorise le travailleur ou l’expert à consulter les livres de comptabilité dans la mesure où le contrôle l’exige.
 
@@ -4229,7 +4123,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 <sup>1</sup> Si le travailleur n’est pas tenu par le contrat d’établir un relevé de ses provisions, l’employeur lui remet à chaque échéance un décompte indiquant les affaires qui donnent droit à une provision.
 
-<sup>2</sup> L employeur fournit les renseignements nécessaires au travailleur ou, à sa place, à un expert désigné en commun ou par le juge; il autorise le travailleur ou l’expert à consulter les livres et les pièces justificatives dans la mesure où le contrôle l’exige.
+<sup>2</sup> L’employeur fournit les renseignements nécessaires au travailleur ou, à sa place, à un expert désigné en commun ou par le juge; il autorise le travailleur ou l’expert à consulter les livres et les pièces justificatives dans la mesure où le contrôle l’exige.
 
 ###### 4. Gratification
 
@@ -4350,7 +4244,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 <sup>1</sup> Sauf accord ou usage contraire, l’employeur fournit au travailleur les instruments de travail et les matériaux dont celui-ci a besoin.
 
-<sup>2</sup> Si d’entente avec l’employeur, le travailleur fournit lui-même des instruments de travail ou des matériaux, il est indemnisé convenablement, sauf accord ou usage contraire.
+<sup>2</sup> Si, d’entente avec l’employeur, le travailleur fournit lui-même des instruments de travail ou des matériaux, il est indemnisé convenablement, sauf accord ou usage contraire.
 
 ###### 2. Frais
 
@@ -4368,7 +4262,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 ###### Art. 327*b*
 
-<sup>1</sup> Si d’entente avec l’employeur, le travailleur utilise pour son travail son propre véhicule à moteur ou un véhicule à moteur mis à sa disposition par l’employeur, il a droit au remboursement des frais courants d’usage et d’entretien, dans la mesure où le véhicule sert à l’exécution du travail.
+<sup>1</sup> Si, d’entente avec l’employeur, le travailleur utilise pour son travail son propre véhicule à moteur ou un véhicule à moteur mis à sa disposition par l’employeur, il a droit au remboursement des frais courants d’usage et d’entretien, dans la mesure où le véhicule sert à l’exécution du travail.
 
 <sup>2</sup> S’il fournit le véhicule à moteur d’entente avec l’employeur, le travailleur a droit en outre au paiement des impôts sur le véhicule et des primes d’assurance contre la responsabilité civile, ainsi qu’à une indemnité d’usure équitable, dans la mesure où le véhicule sert à l’exécution du travail.
 
@@ -4416,7 +4310,7 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 [^art_328b-1]: Introduit par le ch. 2 de l’annexe à la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juillet 1993 (RS 235.1).
 [^art_328b-2]: RS 235.1
 
-###### VIII. Congé hebdomadaire, vacances et congé pour les activités de jeunesse extrascolaires
+###### VIII. Congé hebdomadaire, vacances et congé pour les activités de jeunesse extra-scolaires
 
 ###### 1. Congé[^1_congé-1]
 
@@ -4629,13 +4523,13 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 <sup>3</sup> Le travailleur qui a fait une invention ou créé un design visé à l’al. 2 en informe par écrit l’employeur; celui-ci lui fait savoir par écrit dans les six mois s’il entend acquérir ou lui laisser l’invention ou le design.
 
-<sup>4</sup> Si l’invention ou le design n’est pas laissé au travailleur, l’em-ployeur lui verse une rétribution spéciale équitable, compte tenu de toutes les circonstances, notamment de la valeur économique de l’invention ou du design, de la collaboration de l’employeur et de ses auxiliaires, de l’usage qui a été fait de ses installations, ainsi que des dépenses du travailleur et de sa situation dans l’entreprise.
+<sup>4</sup> Si l’invention ou le design n’est pas laissé au travailleur, l’employeur lui verse une rétribution spéciale équitable, compte tenu de toutes les circonstances, notamment de la valeur économique de l’invention ou du design, de la collaboration de l’employeur et de ses auxiliaires, de l’usage qui a été fait de ses installations, ainsi que des dépenses du travailleur et de sa situation dans l’entreprise.
 
-[^art_332-1]: Nouvelle teneur selon le ch. II 1 de l'annexe à la loi du 5 oct. 2001 sur les designs, en vigueur depuis le 1er juillet 2002 (RS 232.12).
+[^art_332-1]: Nouvelle teneur selon le ch. II 1 de l’annexe à la loi du 5 oct. 2001 sur les designs, en vigueur depuis le 1er juillet 2002 (RS 232.12).
 
 ###### Art. 332*a*[^art_332a-1]
 
-[^art_332a-1]: Abrogé par le ch. II 1 de l'annexe à la loi du 5 oct. 2001 sur les designs (RS 232.12).
+[^art_332a-1]: Abrogé par le ch. II 1 de l’annexe à la loi du 5 oct. 2001 sur les designs (RS 232.12).
 
 ##### F. Transfert des rapports de travail
 
@@ -4679,7 +4573,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 <sup>1</sup> Le contrat de durée déterminée prend fin sans qu’il soit nécessaire de donner congé.
 
-<sup>2</sup> Si après l’expiration de la période convenue, le contrat de durée déterminée est reconduit tacitement, il est réputé être un contrat de durée indéterminée.
+<sup>2</sup> Si, après l’expiration de la période convenue, le contrat de durée déterminée est reconduit tacitement, il est réputé être un contrat de durée indéterminée.
 
 <sup>3</sup> Le contrat conclu pour plus de dix ans peut être résilié après dix ans par chacune des parties pour la fin d’un mois, moyennant un délai de congé de six mois.
 
@@ -4968,7 +4862,7 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 <sup>1</sup> Au moment où le contrat prend fin, les parties se rendent tout ce qu’elles se sont remis pour la durée du contrat, de même que tout ce que l’une d’elles pourrait avoir reçu de tiers pour le compte de l’autre.
 
-<sup>2</sup> Le travailleur restitue notamment les véhicules à moteur et les permis de circulation, de même que les avances de salaire et de frais dans la mesure où elles excédent ses créances.
+<sup>2</sup> Le travailleur restitue notamment les véhicules à moteur et les permis de circulation, de même que les avances de salaire et de frais dans la mesure où elles excèdent ses créances.
 
 <sup>3</sup> Les droits de rétention des parties sont réservés.
 
@@ -4990,7 +4884,7 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 <sup>2</sup> Si le montant de l’indemnité n’est pas déterminé, le juge le fixe selon sa libre appréciation, compte tenu de toutes les circonstances; l’indemnité ne doit toutefois pas dépasser le montant du salaire pour huit mois.
 
-<sup>3</sup> L’indemnité peut être réduite ou supprimée si le travailleur a résilié le contrat sans justes motifs ou si l’employeur l’a résilié avec effet immédiat pour de justes motifs ou si le paiement de cette indemnité l’exposerait à la gène.
+<sup>3</sup> L’indemnité peut être réduite ou supprimée si le travailleur a résilié le contrat sans justes motifs ou si l’employeur l’a résilié avec effet immédiat pour de justes motifs ou si le paiement de cette indemnité l’exposerait à la gêne.
 
 <sup>4</sup> L’indemnité est due au moment où les rapports de travail prennent fin, mais l’échéance peut en être différée par un accord écrit, par un contrat-type de travail, par une convention collective ou par le juge.
 
@@ -5073,7 +4967,7 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 <sup>4</sup> Dans ces litiges, le juge établit d’office les faits et apprécie librement les preuves.[^art_343-3]
 
-[^art_343-1]: Abrogé par le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+[^art_343-1]: Abrogé
 [^art_343-2]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er juin 2001 (RO 2001 1048 1049; FF 2000 3261 4497).
 [^art_343-3]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
@@ -5137,7 +5031,7 @@ Par le contrat d’apprentissage, le maître d’apprentissage s’engage à for
 
 - a. Si le maître d’apprentissage ou son remplaçant n’a pas les capacités professionnelles ou les qualités personnelles nécessaires à la formation de l’apprenti;
 - b. Si l’apprenti n’a pas les aptitudes physiques ou intellectuelles indispensables à sa formation ou si sa santé ou sa moralité est compromise;
-- c. Si la formation de l’apprenti ne peut pas être achevée ou ne peut l’être dans des conditions essentiellement différentes de celles qui avaient été prévues.
+- c. Si la formation de l’apprenti ne peut pas être achevée ou ne peut l’être que dans des conditions essentiellement différentes de celles qui avaient été prévues.
 
 [^art_346-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
@@ -5721,7 +5615,7 @@ Le contrat d’édition est un contrat par lequel l’auteur d’une oeuvre litt
 
 <sup>2</sup> Il fixe le prix de vente, sans toutefois pouvoir l’élever de façon à entraver l’écoulement de l’ouvrage.
 
-##### V. Amélioration et corrections
+##### V. Améliorations et corrections
 
 ###### Art. 385
 
@@ -13065,7 +12959,7 @@ La lettre de change contient:
 - 7. L’indication de la date et du lieu où la lettre est créée;
 - 8. La signature de celui qui émet la lettre (tireur).
 
-###### 2. Défauts d’énonciations
+###### 2. Défaut d’énonciations
 
 ###### Art. 992
 
@@ -13385,7 +13279,7 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 ###### Art. 1027
 
-<sup>1</sup> Quand une lettre de change est payable à jour fixe dans un lieu où le calendrier est diffèrent de celui du lieu de l’émission, la date de l’échéance est considérée comme fixée d’après le calendrier du lieu de paiement.
+<sup>1</sup> Quand une lettre de change est payable à jour fixe dans un lieu où le calendrier est différent de celui du lieu de l’émission, la date de l’échéance est considérée comme fixée d’après le calendrier du lieu de paiement.
 
 <sup>2</sup> Quand une lettre de change tirée entre deux places ayant des calendriers différents est payable à un certain délai de date, le jour de l’émission est ramené au jour correspondant du calendrier du lieu de paiement et l’échéance est fixée en conséquence.
 
@@ -13651,7 +13545,7 @@ pour la présentation au paiement en cas de clause de retour sans frais, le port
 
 <sup>1</sup> Quand la présentation de la lettre de change ou la confection du protêt dans les délais prescrits est empêchée par un obstacle insurmontable (prescription légale d’un Etat quelconque ou autre cas de force majeure), ces délais sont prolongés.
 
-<sup>2</sup> Le porteur est tenu de donner, sans retard, avis du cas de force majeure à son endosseur et de mentionner cet avis, daté et signé de lui, sur la lettre de change ou sur une allonge: pour le surplus, les dispositions de l’article 1042 sont applicables.
+<sup>2</sup> Le porteur est tenu de donner, sans retard, avis du cas de force majeure à son endosseur et de mentionner cet avis, daté et signé de lui, sur la lettre de change ou sur une allonge; pour le surplus, les dispositions de l’article 1042 sont applicables.
 
 <sup>3</sup> Après la cessation de la force majeure, le porteur doit, sans retard, présenter la lettre à l’acceptation ou au paiement et, s’il y a lieu, faire dresser le protêt.
 
@@ -13719,7 +13613,7 @@ L’acceptation par intervention est mentionnée sur la lettre de change; elle e
 
 <sup>1</sup> L’accepteur par intervention est obligé envers le porteur et envers les endosseurs postérieurs à celui pour le compte duquel il est intervenu, de la même manière que celui-ci.
 
-<sup>2</sup> Malgré l’acceptation par intervention, celui pour lequel elle a été faite et ses garants peuvent exiger du porteur, contre remboursement de la somme indiquée à l’article 1045, la remise de la lettre de charge, du protêt et d’un compte acquitté, s’il y a lieu.
+<sup>2</sup> Malgré l’acceptation par intervention, celui pour lequel elle a été faite et ses garants peuvent exiger du porteur, contre remboursement de la somme indiquée à l’article 1045, la remise de la lettre de change, du protêt et d’un compte acquitté, s’il y a lieu.
 
 ###### 3. Paiement par intervention
 
@@ -13733,7 +13627,7 @@ L’acceptation par intervention est mentionnée sur la lettre de change; elle e
 
 <sup>3</sup> Il doit être fait au plus tard le lendemain du dernier jour admis pour la confection du protêt faute de paiement.
 
-###### b. Obligation <br>du porteur
+###### b. Obligations <br>du porteur
 
 ###### Art. 1059
 
@@ -13785,13 +13679,13 @@ Le porteur qui refuse le paiement par intervention perd ses recours contre ceux 
 
 <sup>1</sup> Le paiement fait sur un des exemplaires est libératoire, alors même qu’il n’est pas stipulé que ce paiement annule l’effet des autres exemplaires. Toutefois, le tiré reste tenu à raison de chaque exemplaire accepté dont il n’a pas obtenu la restitution.
 
-<sup>2</sup> L’endosseur qui a transféré les exemplaires à différentes personnes, ainsi que les endosseurs subséquents, sont tenu à raison de tous les exemplaires portant leur signature et qui n’ont pas été restitués.
+<sup>2</sup> L’endosseur qui a transféré les exemplaires à différentes personnes, ainsi que les endosseurs subséquents, sont tenus à raison de tous les exemplaires portant leur signature et qui n’ont pas été restitués.
 
 ###### c. Mention <br>de l’acceptation
 
 ###### Art. 1065
 
-<sup>1</sup> Celui qui a envoyé un des exemplaires à l’acceptation indiquer sur les autres exemplaires le nom de la personne entre les mains de laquelle cet exemplaire se trouve. Celle-ci est tenue de le remettre au porteur légitime d’un autre exemplaire.
+<sup>1</sup> Celui qui a envoyé un des exemplaires à l’acceptation doit indiquer sur les autres exemplaires le nom de la personne entre les mains de laquelle cet exemplaire se trouve. Celle-ci est tenue de le remettre au porteur légitime d’un autre exemplaire.
 
 <sup>2</sup> Si elle s’y refuse, le porteur ne peut exercer de recours qu’après avoir fait constater par un protêt:
 
@@ -13924,7 +13818,7 @@ Après ces justifications, le juge somme le détenteur inconnu de produire la le
 
 <sup>1</sup> Lorsque la lettre de change n’est pas produite dans le délai imparti, le juge en prononce l’annulation.
 
-<sup>2</sup> Dès lors l’action de change peut être encore intentée contre l’accepteur.
+<sup>2</sup> Dès lors, l’action de change peut être encore intentée contre l’accepteur.
 
 ###### 5. Ordonnances du juge
 
@@ -14477,7 +14371,7 @@ Les délais prévus par la présente loi ne comprennent pas le jour qui leur ser
 
 ###### Art. 1138
 
-<sup>1</sup> La loi du pays où le chèque est payable détermine les per sonnes sur lesquelles un chèque peut être tiré.
+<sup>1</sup> La loi du pays où le chèque est payable détermine les personnes sur lesquelles un chèque peut être tiré.
 
 <sup>2</sup> Si, d’après cette loi, le titre est nul comme chèque en raison de la personne sur laquelle il a été tiré, les obligations résultant des signatures y apposées dans d’autres pays dont les lois ne contiennent pas ladite disposition sont néanmoins valables.
 
@@ -14776,7 +14670,7 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 ###### Art. 1165
 
-<sup>1</sup> L’assemblée de créanciers est convoquée par le débiteur.
+<sup>1</sup> L’assemblée des créanciers est convoquée par le débiteur.
 
 <sup>2</sup> Le débiteur est tenu de la convoquer dans les vingt jours lorsque des créanciers qui possèdent ensemble au moins un vingtième du capital en circulation ou lorsque le représentant de la communauté le demandent par écrit en indiquant le but et les motifs de cette convocation.
 
@@ -15184,7 +15078,7 @@ La loi fédérale du 3 octobre 1951[^art_4-2] sur l’amélioration de l’agric
 
 Art. 100, 1er al. <br>...
 
-[^art_4-2]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
+[^art_4-2]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
 
 ### Modification <br>de la loi <br>sur le travail
 
