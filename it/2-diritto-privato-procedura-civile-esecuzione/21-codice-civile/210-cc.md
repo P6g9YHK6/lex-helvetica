@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20020301/it"
-version_date: "2002-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20030101/it"
+version_date: "2003-01-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 26 febbraio 2002)
+del 10 dicembre 1907 (Stato 17 dicembre 2002)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -2727,15 +2727,13 @@ La procedura di accertamento o di contestazione della filiazione è stabilita da
 [^capo_quarto_dell_adozione-1]: Primitivo capo terzo
 [^capo_quarto_dell_adozione-2]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
-###### A. Adozione di minorenni
-
-###### I. Condizioni generali
+###### A. Adozione di minori <br>I. Condizioni <br>generali
 
 ###### Art. 264[^art_264-1]
 
-Il minorenne può essere adottato quando i futuri genitori adottivi gli abbiano prodigato cure e provveduto alla sua educazione, durante almeno due anni, e l’insieme delle circostanze consenta di prevedere che il vincolo di filiazione servirà al suo bene, senza pregiudicare, in modo non equo, altri figli dei genitori adottivi.
+Il minorenne può essere adottato quando i futuri genitori adottivi gli abbiano prodigato cure e provveduto alla sua educazione, durante almeno un anno, e l’insieme delle circostanze consenta di prevedere che il vincolo di filiazione servirà al suo bene, senza pregiudicare, in modo non equo, altri figli dei genitori adottivi.
 
-[^art_264-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
+[^art_264-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull'adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
 
 ###### II. Adozione congiunta
 
@@ -2887,13 +2885,25 @@ Il figlio minorenne acquista la cittadinanza cantonale e l’attinenza comunale 
 
 [^art_268a-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653 2663; FF 1971 II 85).
 
-###### III. Segreto
+###### Dbis. Segreto
 
 ###### Art. 268*b*[^art_268b-1]
 
 I genitori adottivi, se non vi acconsentono, non possono essere resi noti ai genitori del sangue.
 
 [^art_268b-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653 2663; FF 1971 II 85).
+
+###### Dter. Informazione circa l’identità dei genitori del <br>sangue
+
+###### Art. 268*c*[^art_268c-1]
+
+<sup>1</sup> Se ha compiuto il diciottesimo anno di età, il figlio può in ogni tempo chiedere informazioni concernenti l’identità dei genitori del sangue; può farlo prima di aver raggiunto tale età se ha un interesse degno di protezione.
+
+<sup>2</sup> Prima di comunicare i dati richiesti, l’autorità o l’ufficio che ne dispone informa, per quanto possibile, i genitori del sangue. Se questi ultimi rifiutano di stabilire un contatto personale, il figlio ne è informato ed è reso attento sui diritti della personalità dei genitori del sangue.
+
+<sup>3</sup> I Cantoni designano un ufficio adeguato incaricato di consigliare il figlio che ne faccia richiesta.
+
+[^art_268c-1]: Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull'adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
 
 ###### E. Contestazione
 
@@ -2927,17 +2937,19 @@ L’azione deve essere proposta entro sei mesi dal momento in cui fu conosciuto 
 
 [^art_269b-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653 2663; FF 1971 II 85).
 
-###### F. Collocamento in vista <br>d’adozione
+###### F. Collocamento <br>in vista <br>d’adozione
 
 ###### Art. 269*c*[^art_269c-1]
 
-<sup>1</sup> I Cantoni esercitano la vigilanza sul collocamento degli adottandi.
+<sup>1</sup> La Confederazione esercita la vigilanza sul collocamento degli adottandi.
 
-<sup>2</sup> Chi si occupa di questi collocamenti a titolo professionale o in relazione alla sua professione deve avere un’autorizzazione; è riservato il collocamento tramite gli organi di tutela.
+<sup>2</sup> Chi si occupa di questi collocamenti a titolo professionale o in relazione alla sua professione deve avere un’autorizzazione; è fatto salvo il collocamento tramite gli organi di tutela.
 
-<sup>3</sup> Il Consiglio federale emana le norme esecutive.
+<sup>3</sup> Il Consiglio federale emana le norme esecutive e disciplina il concorso dell’autorità cantonale competente in materia di collocamento in vista d’adozione, nell’accertamento delle condizioni per l’autorizzazione e nella vigilanza.
 
-[^art_269c-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653 2663; FF 1971 II 85).
+<sup>4</sup> Le decisioni dell’autorità di vigilanza possono essere impugnate con ricorso alla Commissione di ricorso in materia di collocamento in vista d’adozione.
+
+[^art_269c-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (FF 1971 II 85). Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull'adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
 
 #### Titolo ottavo: Degli effetti della filiazione[^titolo_ottavo_degli_effetti_della_filiaz-1]
 
@@ -3587,9 +3599,12 @@ La procedura è stabilita dal diritto cantonale, riservate le seguenti norme:
 
 <sup>1</sup> L’affiliante abbisogna di un’autorizzazione dell’autorità tutoria o di un altro ufficio del suo domicilio designato dal diritto cantonale e soggiace alla loro vigilanza.
 
+1bisSe un affiliando viene accolto a scopo di futura adozione, è competente un’unica autorità cantonale.[^art_316-2]
+
 <sup>2</sup> Il Consiglio federale emana norme esecutive.
 
 [^art_316-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
+[^art_316-2]: Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull'adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
 
 ###### IX. Cooperazione dell’aiuto alla gioventù
 
@@ -9309,7 +9324,9 @@ Il titolo rilasciato in forma regolare come cartella ipotecaria o come rendita f
 
 ###### Art. 871
 
-<sup>1</sup> Quando il creditore di una cartella ipotecaria o di una rendita fondiaria sia ignoto da dieci anni, durante i quali non furono chiesti gl’interessi, il proprietario del fondo gravato può pretendere che il creditore sia diffidato mediante pubblico bando ad annunciarsi, a norma delle disposizioni sulle persone scomparse. 2 Se il creditore non si annuncia e se dalle indagini risulta che secondo ogni probabilità il credito non è più in vigore, il titolo è annullato dal giudice ed il posto di pegno diventa libero.
+<sup>1</sup> Quando il creditore di una cartella ipotecaria o di una rendita fondiaria sia ignoto da dieci anni, durante i quali non furono chiesti gl’in teressi, il proprietario del fondo gravato può pretendere che il creditore sia diffidato mediante pubblico bando ad annunciarsi, a norma delle disposizioni sulle persone scomparse.
+
+<sup>2</sup> Se il creditore non si annuncia e se dalle indagini risulta che secondo ogni probabilità il credito non è più in vigore, il titolo è annullato dal giudice ed il posto di pegno diventa libero.
 
 ###### V. Eccezioni del debitore
 
@@ -10693,6 +10710,16 @@ Le norme sulla protezione dei creditori in caso di modificazione del regime dei 
 <sup>3</sup> La richiesta dev’essere presentata entro cinque anni a contare dall’entrata in vigore delle nuove disposizioni.
 
 [^art_12c-1]: Introdotto dal n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653 2663; FF 1971 II 85).
+
+###### 4. Collocamento <br>in vista <br>d’adozione
+
+###### Art. 12*cbis*[^art_12cbis-1]
+
+<sup>1</sup> Le autorizzazioni rilasciate dall’autorità cantonale di vigilanza restano valide sino alla loro scadenza.
+
+<sup>2</sup> Le autorità cantonali di vigilanza sugli uffici di collocamento in vista d’adozione trasmettono senza indugio all’Autorità federale di vigilanza tutti gli incartamenti concernenti la vigilanza e le procedure di autorizzazione allestiti nei cinque anni precedenti l’entrata in vigore della modifica dell’articolo 269*c* del 22 giugno 2001.
+
+[^art_12cbis-1]: Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull'adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
 
 ###### IIIter. Contestazione della legittimazione
 

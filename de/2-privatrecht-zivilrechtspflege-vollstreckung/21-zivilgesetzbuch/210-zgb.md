@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20020301/de"
-version_date: "2002-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20030101/de"
+version_date: "2003-01-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 26. Februar 2002)
+vom 10. Dezember 1907 (Stand am 17. Dezember 2002)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2738,9 +2738,9 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 
 ###### Art. 264[^art_264-1]
 
-Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während wenigstens zweier Jahre Pflege und Erziehung erwiesen haben und nach den gesamten Umständen zu erwarten ist, die Begründung eines Kindesverhältnisses diene seinem Wohl, ohne andere Kinder der Adoptiveltern in unbilliger Weise zurückzusetzen.
+Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während wenigstens eines Jahres Pflege und Erziehung erwiesen haben und nach den gesamten Umständen zu erwarten ist, die Begründung eines Kindesverhältnisses diene seinem Wohl, ohne andere Kinder der Adoptiveltern in unbilliger Weise zurückzusetzen.
 
-[^art_264-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_264-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31).
 
 ###### II. Gemeinschaftliche <br>Adoption
 
@@ -2892,13 +2892,25 @@ Das unmündige Kind erhält anstelle seines bisherigen das Kantons- und Gemeinde
 
 [^art_268a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
 
-###### III. Adoptionsgeheimnis
+###### Dbis. Adoptions- <br>geheimnis
 
 ###### Art. 268*b*[^art_268b-1]
 
 Die Adoptiveltern dürfen ohne ihre Zustimmung den Eltern des Kindes nicht bekanntgegeben werden.
 
 [^art_268b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+
+###### Dter. Auskunft über die Personalien der leiblichen Eltern
+
+###### Art. 268*c*[^art_268c-1]
+
+<sup>1</sup> Hat das Kind das 18. Lebensjahr vollendet, so kann es jederzeit Auskunft über die Personalien seiner leiblichen Eltern verlangen; vorher kann es Auskunft verlangen, wenn es ein schutzwürdiges Interesse hat.
+
+<sup>2</sup> Bevor die Behörde oder Stelle, welche über die gewünschten Angaben verfügt, Auskunft erteilt, informiert sie wenn möglich die leiblichen Eltern. Lehnen diese den persönlichen Kontakt ab, so ist das Kind darüber zu informieren und auf die Persönlichkeitsrechte der leiblichen Eltern aufmerksam zu machen.
+
+<sup>3</sup> Die Kantone bezeichnen eine geeignete Stelle, welche das Kind auf Wunsch beratend unterstützt.
+
+[^art_268c-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31).
 
 ###### E. Anfechtung
 
@@ -2936,13 +2948,15 @@ Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in
 
 ###### Art. 269*c*[^art_269c-1]
 
-<sup>1</sup> Die Kantone üben die Aufsicht über die Vermittlung von Kindern zur spätern Adoption aus.
+<sup>1</sup> Der Bund übt die Aufsicht über die Vermittlung von Kindern zur Adoption aus.
 
-<sup>2</sup> Wer diese Vermittlung berufsmässig oder im Zusammenhang mit seinem Berufe betreibt, bedarf einer Bewilligung; die Vermittlung durch vormundschaftliche Organe bleibt vorbehalten.
+<sup>2</sup> Wer diese Vermittlung berufsmässig oder im Zusammenhang mit seinem Beruf betreibt, bedarf einer Bewilligung; die Vermittlung durch vormundschaftliche Organe bleibt vorbehalten.
 
-<sup>3</sup> Der Bundesrat erlässt die Ausführungsvorschriften.
+<sup>3</sup> Der Bundesrat erlässt die Ausführungsbestimmungen und regelt die Mitwirkung der für die Aufnahme von Kindern zum Zweck späterer Adoption zuständigen kantonalen Behörde bei der Abklärung der Bewilligungsvoraussetzungen und bei der Aufsicht.
 
-[^art_269c-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200.)
+<sup>4</sup> Verfügungen der Aufsichtsbehörde können mit Beschwerde bei der Rekurskommission für die Adoptionsvermittlung angefochten werden.
+
+[^art_269c-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31).
 
 #### Achter Titel: Die Wirkungen des Kindesverhältnisses[^achter_titel_die_wirkungen_des_kindesver-1]
 
@@ -3593,9 +3607,12 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 
 <sup>1</sup> Wer Pflegekinder aufnimmt, bedarf einer Bewilligung der Vormundschaftsbehörde oder einer andern vom kantonalen Recht bezeichneten Stelle seines Wohnsitzes und steht unter deren Aufsicht.
 
+<sup>1bis</sup> Wird ein Pflegekind zum Zweck der späteren Adoption aufgenommen, so ist eine einzige kantonale Behörde zuständig.[^art_316-2]
+
 <sup>2</sup> Der Bundesrat erlässt Ausführungsvorschriften.
 
 [^art_316-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_316-2]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31).
 
 ###### IX. Zusammenarbeit in der <br>Jugendhilfe
 
@@ -10351,7 +10368,7 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 <sup>3</sup> Die Berichtigung blosser Schreibfehler erfolgt von Amtes wegen nach Massgabe einer hierüber vom Bundesrate zu erlassenden Verordnung.
 
-## Schlusstitel: Anwendungs- und Einführungsbestimmungen[^schlusstitel_anwendungs_und_einführungsb-1]
+## Schlusstitel: <br>Anwendungs- und Einführungsbestimmungen[^schlusstitel_anwendungs_und_einführungsb-1]
 
 [^schlusstitel_anwendungs_und_einführungsb-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 
@@ -10692,7 +10709,17 @@ Bereitet bei einer güterrechtlichen Auseinandersetzung im Zusammenhang mit dem 
 
 [^art_12c-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
 
-###### IIIter. Anfechtung der Ehelicherklärung
+###### 4. Adoptionsvermittlung
+
+###### Art. 12*c*bis[^art_12cbis-1]
+
+<sup>1</sup> Die von den kantonalen Aufsichtsbehörden über die Adoptionsvermittlungsstellen erteilten Bewilligungen bleiben bis zu ihrem Ablauf gültig.
+
+<sup>2</sup> Die kantonalen Aufsichtsbehörden über die Adoptionsvermittlungsstellen übermitteln der Aufsichtsbehörde des Bundes unverzüglich alle die Aufsicht und die Bewilligungsverfahren betreffenden Akten, die innerhalb der letzten fünf Jahre vor Inkrafttreten der Änderung von Artikel 269*c* vom 22. Juni 2001 angelegt worden sind.
+
+[^art_12cbis-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31).
+
+##### IIIter. Anfechtung der Ehelicherklärung
 
 ###### Art. 12*d*[^art_12d-1]
 
@@ -10780,7 +10807,7 @@ Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober
 
 #### E. Sachenrecht
 
-##### I. Dringliche Rechte im allgemeinen
+##### I. Dingliche Rechte im allgemeinen
 
 ###### Art. 17
 
