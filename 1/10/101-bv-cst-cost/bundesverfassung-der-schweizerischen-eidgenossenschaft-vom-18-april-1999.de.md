@@ -3,23 +3,21 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20010610/de"
-version_date: "2001-06-10"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20011202/de"
+version_date: "2001-12-02"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
-source_format: "doc"
+source_format: "pdf-a"
 ---
 
-# Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
+# Bundesverfassung der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 18. September 2001)
+vom 18. April 1999 (Stand am 19. Februar 2002)
 
-Präambel
+## Präambel
 
-Im Namen Gottes des Allmächtigen!
-
-Das Schweizervolk und die Kantone,
+Im Namen Gottes des Allmächtigen! Das Schweizervolk und die Kantone,
 
 in der Verantwortung gegenüber der Schöpfung,
 
@@ -31,9 +29,9 @@ im Bewusstsein der gemeinsamen Errungenschaften und der Verantwortung gegenüber
 
 gewiss, dass frei nur ist, wer seine Freiheit gebraucht, und dass die Stärke des Volkes sich misst am Wohl der Schwachen,
 
-geben sich folgende Verfassung[^preamble-1]:
+geben sich folgende Verfassung[^präambel-1]:
 
-[^preamble-1]: Angenommen in der Volksabstimmung vom 18. April 1999 (Erwahrungsbeschluss vom 11. Aug. 1999 – AS 1999 2556 – und BB vom 18. Dez. 1998; BBl 1999 973 162, 1997 I 1, 1999 5986).
+[^präambel-1]: Angenommen in der Volksabstimmung vom 18. April 1999 (Erwahrungsbeschluss vom 11. Aug. 1999 –  AS 1999 2556 – und BB vom 18. Dez. 1998; BBl 1999 973 162, 1997 I 1, 1999 5986).
 
 ## 1. Titel: Allgemeine Bestimmungen
 
@@ -73,15 +71,13 @@ Die Landessprachen sind Deutsch, Französisch, Italienisch und Rätoromanisch.
 
 Jede Person nimmt Verantwortung für sich selber wahr und trägt nach ihren Kräften zur Bewältigung der Aufgaben in Staat und Gesellschaft bei.
 
-## 2. Titel: Grundrechte, Bürgerrechte und Sozialziele
+## 2. Titel: Grundrechte, Bürgerrechte und Sozialziele 1. Kapitel: Grundrechte
 
-### 1. Kapitel: Grundrechte
-
-#### Art. 7 Menschenwürde
+### Art. 7 Menschenwürde
 
 Die Würde des Menschen ist zu achten und zu schützen.
 
-#### Art. 8 Rechtsgleichheit
+### Art. 8 Rechtsgleichheit
 
 <sup>1</sup> Alle Menschen sind vor dem Gesetz gleich.
 
@@ -91,11 +87,11 @@ Die Würde des Menschen ist zu achten und zu schützen.
 
 <sup>4</sup> Das Gesetz sieht Massnahmen zur Beseitigung von Benachteiligungen der Behinderten vor.
 
-#### Art. 9 Schutz vor Willkür und Wahrung von Treu und Glauben
+### Art. 9 Schutz vor Willkür und Wahrung von Treu und Glauben
 
 Jede Person hat Anspruch darauf, von den staatlichen Organen ohne Willkür und nach Treu und Glauben behandelt zu werden.
 
-#### Art. 10 Recht auf Leben und auf persönliche Freiheit
+### Art. 10 Recht auf Leben und auf persönliche Freiheit
 
 <sup>1</sup> Jeder Mensch hat das Recht auf Leben. Die Todesstrafe ist verboten.
 
@@ -103,27 +99,27 @@ Jede Person hat Anspruch darauf, von den staatlichen Organen ohne Willkür und n
 
 <sup>3</sup> Folter und jede andere Art grausamer, unmenschlicher oder erniedrigender Behandlung oder Bestrafung sind verboten.
 
-#### Art. 11 Schutz der Kinder und Jugendlichen
+### Art. 11 Schutz der Kinder und Jugendlichen
 
 <sup>1</sup> Kinder und Jugendliche haben Anspruch auf besonderen Schutz ihrer Unversehrtheit und auf Förderung ihrer Entwicklung.
 
 <sup>2</sup> Sie üben ihre Rechte im Rahmen ihrer Urteilsfähigkeit aus.
 
-#### Art. 12 Recht auf Hilfe in Notlagen
+### Art. 12 Recht auf Hilfe in Notlagen
 
 Wer in Not gerät und nicht in der Lage ist, für sich zu sorgen, hat Anspruch auf Hilfe und Betreuung und auf die Mittel, die für ein menschenwürdiges Dasein unerlässlich sind.
 
-#### Art. 13 Schutz der Privatsphäre
+### Art. 13 Schutz der Privatsphäre
 
 <sup>1</sup> Jede Person hat Anspruch auf Achtung ihres Privat- und Familienlebens, ihrer Wohnung sowie ihres Brief-, Post- und Fernmeldeverkehrs.
 
 <sup>2</sup> Jede Person hat Anspruch auf Schutz vor Missbrauch ihrer persönlichen Daten.
 
-#### Art. 14 Recht auf Ehe und Familie
+### Art. 14 Recht auf Ehe und Familie
 
 Das Recht auf Ehe und Familie ist gewährleistet.
 
-#### Art. 15 Glaubens- und Gewissensfreiheit
+### Art. 15 Glaubens- und Gewissensfreiheit
 
 <sup>1</sup> Die Glaubens- und Gewissensfreiheit ist gewährleistet.
 
@@ -133,7 +129,7 @@ Das Recht auf Ehe und Familie ist gewährleistet.
 
 <sup>4</sup> Niemand darf gezwungen werden, einer Religionsgemeinschaft beizutreten oder anzugehören, eine religiöse Handlung vorzunehmen oder religiösem Unterricht zu folgen.
 
-#### Art. 16 Meinungs- und Informationsfreiheit
+### Art. 16 Meinungs- und Informationsfreiheit
 
 <sup>1</sup> Die Meinungs- und Informationsfreiheit ist gewährleistet.
 
@@ -141,7 +137,7 @@ Das Recht auf Ehe und Familie ist gewährleistet.
 
 <sup>3</sup> Jede Person hat das Recht, Informationen frei zu empfangen, aus allgemein zugänglichen Quellen zu beschaffen und zu verbreiten.
 
-#### Art. 17 Medienfreiheit
+### Art. 17 Medienfreiheit
 
 <sup>1</sup> Die Freiheit von Presse, Radio und Fernsehen sowie anderer Formen der öffentlichen fernmeldetechnischen Verbreitung von Darbietungen und Informationen ist gewährleistet.
 
@@ -149,29 +145,29 @@ Das Recht auf Ehe und Familie ist gewährleistet.
 
 <sup>3</sup> Das Redaktionsgeheimnis ist gewährleistet.
 
-#### Art. 18 Sprachenfreiheit
+### Art. 18 Sprachenfreiheit
 
 Die Sprachenfreiheit ist gewährleistet.
 
-#### Art. 19 Anspruch auf Grundschulunterricht
+### Art. 19 Anspruch auf Grundschulunterricht
 
 Der Anspruch auf ausreichenden und unentgeltlichen Grundschulunterricht ist gewährleistet.
 
-#### Art. 20 Wissenschaftsfreiheit
+### Art. 20 Wissenschaftsfreiheit
 
 Die Freiheit der wissenschaftlichen Lehre und Forschung ist gewährleistet.
 
-#### Art. 21 Kunstfreiheit
+### Art. 21 Kunstfreiheit
 
 Die Freiheit der Kunst ist gewährleistet.
 
-#### Art. 22 Versammlungsfreiheit
+### Art. 22 Versammlungsfreiheit
 
 <sup>1</sup> Die Versammlungsfreiheit ist gewährleistet.
 
 <sup>2</sup> Jede Person hat das Recht, Versammlungen zu organisieren, an Versammlungen teilzunehmen oder Versammlungen fernzubleiben.
 
-#### Art. 23 Vereinigungsfreiheit
+### Art. 23 Vereinigungsfreiheit
 
 <sup>1</sup> Die Vereinigungsfreiheit ist gewährleistet.
 
@@ -179,13 +175,13 @@ Die Freiheit der Kunst ist gewährleistet.
 
 <sup>3</sup> Niemand darf gezwungen werden, einer Vereinigung beizutreten oder anzugehören.
 
-#### Art. 24 Niederlassungsfreiheit
+### Art. 24 Niederlassungsfreiheit
 
 <sup>1</sup> Schweizerinnen und Schweizer haben das Recht, sich an jedem Ort des Landes niederzulassen.
 
 <sup>2</sup> Sie haben das Recht, die Schweiz zu verlassen oder in die Schweiz einzureisen.
 
-#### Art. 25 Schutz vor Ausweisung, Auslieferung und Ausschaffung
+### Art. 25 Schutz vor Ausweisung, Auslieferung und Ausschaffung
 
 <sup>1</sup> Schweizerinnen und Schweizer dürfen nicht aus der Schweiz ausgewiesen werden; sie dürfen nur mit ihrem Einverständnis an eine ausländische Behörde ausgeliefert werden.
 
@@ -193,19 +189,19 @@ Die Freiheit der Kunst ist gewährleistet.
 
 <sup>3</sup> Niemand darf in einen Staat ausgeschafft werden, in dem ihm Folter oder eine andere Art grausamer und unmenschlicher Behandlung oder Bestrafung droht.
 
-#### Art. 26 Eigentumsgarantie
+### Art. 26 Eigentumsgarantie
 
 <sup>1</sup> Das Eigentum ist gewährleistet.
 
 <sup>2</sup> Enteignungen und Eigentumsbeschränkungen, die einer Enteignung gleichkommen, werden voll entschädigt.
 
-#### Art. 27 Wirtschaftsfreiheit
+### Art. 27 Wirtschaftsfreiheit
 
 <sup>1</sup> Die Wirtschaftsfreiheit ist gewährleistet.
 
 <sup>2</sup> Sie umfasst insbesondere die freie Wahl des Berufes sowie den freien Zugang zu einer privatwirtschaftlichen Erwerbstätigkeit und deren freie Ausübung.
 
-#### Art. 28 Koalitionsfreiheit
+### Art. 28 Koalitionsfreiheit
 
 <sup>1</sup> Die Arbeitnehmerinnen und Arbeitnehmer, die Arbeitgeberinnen und Arbeitgeber sowie ihre Organisationen haben das Recht, sich zum Schutz ihrer Interessen zusammenzuschliessen, Vereinigungen zu bilden und solchen beizutreten oder fernzubleiben.
 
@@ -215,7 +211,7 @@ Die Freiheit der Kunst ist gewährleistet.
 
 <sup>4</sup> Das Gesetz kann bestimmten Kategorien von Personen den Streik verbieten.
 
-#### Art. 29 Allgemeine Verfahrensgarantien
+### Art. 29 Allgemeine Verfahrensgarantien
 
 <sup>1</sup> Jede Person hat in Verfahren vor Gerichts- und Verwaltungsinstanzen Anspruch auf gleiche und gerechte Behandlung sowie auf Beurteilung innert angemessener Frist.
 
@@ -223,7 +219,7 @@ Die Freiheit der Kunst ist gewährleistet.
 
 <sup>3</sup> Jede Person, die nicht über die erforderlichen Mittel verfügt, hat Anspruch auf unentgeltliche Rechtspflege, wenn ihr Rechtsbegehren nicht aussichtslos erscheint. Soweit es zur Wahrung ihrer Rechte notwendig ist, hat sie ausserdem Anspruch auf unentgeltlichen Rechtsbeistand.
 
-#### Art. 30 Gerichtliche Verfahren
+### Art. 30 Gerichtliche Verfahren
 
 <sup>1</sup> Jede Person, deren Sache in einem gerichtlichen Verfahren beurteilt werden muss, hat Anspruch auf ein durch Gesetz geschaffenes, zuständiges, unabhängiges und unparteiisches Gericht. Ausnahmegerichte sind untersagt.
 
@@ -231,7 +227,7 @@ Die Freiheit der Kunst ist gewährleistet.
 
 <sup>3</sup> Gerichtsverhandlung und Urteilsverkündung sind öffentlich. Das Gesetz kann Ausnahmen vorsehen.
 
-#### Art. 31 Freiheitsentzug
+### Art. 31 Freiheitsentzug
 
 <sup>1</sup> Die Freiheit darf einer Person nur in den vom Gesetz selbst vorgesehenen Fällen und nur auf die im Gesetz vorgeschriebene Weise entzogen werden.
 
@@ -241,7 +237,7 @@ Die Freiheit der Kunst ist gewährleistet.
 
 <sup>4</sup> Jede Person, der die Freiheit nicht von einem Gericht entzogen wird, hat das Recht, jederzeit ein Gericht anzurufen. Dieses entscheidet so rasch wie möglich über die Rechtmässigkeit des Freiheitsentzugs.
 
-#### Art. 32 Strafverfahren
+### Art. 32 Strafverfahren
 
 <sup>1</sup> Jede Person gilt bis zur rechtskräftigen Verurteilung als unschuldig.
 
@@ -249,19 +245,19 @@ Die Freiheit der Kunst ist gewährleistet.
 
 <sup>3</sup> Jede verurteilte Person hat das Recht, das Urteil von einem höheren Gericht überprüfen zu lassen. Ausgenommen sind die Fälle, in denen das Bundesgericht als einzige Instanz urteilt.
 
-#### Art. 33 Petitionsrecht
+### Art. 33 Petitionsrecht
 
 <sup>1</sup> Jede Person hat das Recht, Petitionen an Behörden zu richten; es dürfen ihr daraus keine Nachteile erwachsen.
 
 <sup>2</sup> Die Behörden haben von Petitionen Kenntnis zu nehmen.
 
-#### Art. 34 Politische Rechte
+### Art. 34 Politische Rechte
 
 <sup>1</sup> Die politischen Rechte sind gewährleistet.
 
 <sup>2</sup> Die Garantie der politischen Rechte schützt die freie Willensbildung und die unverfälschte Stimmabgabe.
 
-#### Art. 35 Verwirklichung der Grundrechte
+### Art. 35 Verwirklichung der Grundrechte
 
 <sup>1</sup> Die Grundrechte müssen in der ganzen Rechtsordnung zur Geltung kommen.
 
@@ -269,7 +265,7 @@ Die Freiheit der Kunst ist gewährleistet.
 
 <sup>3</sup> Die Behörden sorgen dafür, dass die Grundrechte, soweit sie sich dazu eignen, auch unter Privaten wirksam werden.
 
-#### Art. 36 Einschränkungen von Grundrechten
+### Art. 36 Einschränkungen von Grundrechten
 
 <sup>1</sup> Einschränkungen von Grundrechten bedürfen einer gesetzlichen Grundlage. Schwerwiegende Einschränkungen müssen im Gesetz selbst vorgesehen sein. Ausgenommen sind Fälle ernster, unmittelbarer und nicht anders abwendbarer Gefahr.
 
@@ -320,8 +316,7 @@ Die Freiheit der Kunst ist gewährleistet.
 - a. jede Person an der sozialen Sicherheit teilhat;
 - b. jede Person die für ihre Gesundheit notwendige Pflege erhält;
 - c. Familien als Gemeinschaften von Erwachsenen und Kindern geschützt und gefördert werden;
-- d. Erwerbsfähige ihren Lebensunterhalt durch Arbeit zu angemessenen Bedingungen bestreiten können;
-- e. Wohnungssuchende für sich und ihre Familie eine angemessene Wohnung zu tragbaren Bedingungen finden können;
+- d. Erwerbsfähige ihren Lebensunterhalt durch Arbeit zu angemessenen Bedingungen bestreiten können; e. Wohnungssuchende für sich und ihre Familie eine angemessene Wohnung zu tragbaren Bedingungen finden können;
 - f. Kinder und Jugendliche sowie Personen im erwerbsfähigen Alter sich nach ihren Fähigkeiten bilden, aus- und weiterbilden können;
 - g. Kinder und Jugendliche in ihrer Entwicklung zu selbstständigen und sozial verantwortlichen Personen gefördert und in ihrer sozialen, kulturellen und politischen Integration unterstützt werden.
 
@@ -331,25 +326,21 @@ Die Freiheit der Kunst ist gewährleistet.
 
 <sup>4</sup> Aus den Sozialzielen können keine unmittelbaren Ansprüche auf staatliche Leistungen abgeleitet werden.
 
-## 3. Titel: Bund, Kantone und Gemeinden
+## 3. Titel: Bund, Kantone und Gemeinden 1. Kapitel: Verhältnis von Bund und Kantonen 1. Abschnitt: Aufgaben von Bund und Kantonen
 
-### 1. Kapitel: Verhältnis von Bund und Kantonen
-
-#### 1. Abschnitt: Aufgaben von Bund und Kantonen
-
-##### Art. 42 Aufgaben des Bundes
+### Art. 42 Aufgaben des Bundes
 
 <sup>1</sup> Der Bund erfüllt die Aufgaben, die ihm die Bundesverfassung zuweist.
 
 <sup>2</sup> Er übernimmt die Aufgaben, die einer einheitlichen Regelung bedürfen.
 
-##### Art. 43 Aufgaben der Kantone
+### Art. 43 Aufgaben der Kantone
 
 Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erfüllen.
 
-#### 2. Abschnitt: Zusammenwirken von Bund und Kantonen
+### 2. Abschnitt: Zusammenwirken von Bund und Kantonen
 
-##### Art. 44 Grundsätze
+#### Art. 44 Grundsätze
 
 <sup>1</sup> Bund und Kantone unterstützen einander in der Erfüllung ihrer Aufgaben und arbeiten zusammen.
 
@@ -357,13 +348,13 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>3</sup> Streitigkeiten zwischen Kantonen oder zwischen Kantonen und dem Bund werden nach Möglichkeit durch Verhandlung und Vermittlung beigelegt.
 
-##### Art. 45 Mitwirkung an der Willensbildung des Bundes
+#### Art. 45 Mitwirkung an der Willensbildung des Bundes
 
 <sup>1</sup> Die Kantone wirken nach Massgabe der Bundesverfassung an der Willensbildung des Bundes mit, insbesondere an der Rechtsetzung.
 
 <sup>2</sup> Der Bund informiert die Kantone rechtzeitig und umfassend über seine Vorhaben; er holt ihre Stellungnahmen ein, wenn ihre Interessen betroffen sind.
 
-##### Art. 46 Umsetzung des Bundesrechts
+#### Art. 46 Umsetzung des Bundesrechts
 
 <sup>1</sup> Die Kantone setzen das Bundesrecht nach Massgabe von Verfassung und Gesetz um.
 
@@ -371,11 +362,11 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>3</sup> Der Bund trägt der finanziellen Belastung Rechnung, die mit der Umsetzung des Bundesrechts verbunden ist, indem er den Kantonen ausreichende Finanzierungsquellen belässt und für einen angemessenen Finanzausgleich sorgt.
 
-##### Art. 47 Eigenständigkeit der Kantone
+#### Art. 47 Eigenständigkeit der Kantone
 
 Der Bund wahrt die Eigenständigkeit der Kantone.
 
-##### Art. 48 Verträge zwischen Kantonen
+#### Art. 48 Verträge zwischen Kantonen
 
 <sup>1</sup> Die Kantone können miteinander Verträge schliessen sowie gemeinsame Organisationen und Einrichtungen schaffen. Sie können namentlich Aufgaben von regionalem Interesse gemeinsam wahrnehmen.
 
@@ -383,15 +374,15 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>3</sup> Verträge zwischen Kantonen dürfen dem Recht und den Interessen des Bundes sowie den Rechten anderer Kantone nicht zuwiderlaufen. Sie sind dem Bund zur Kenntnis zu bringen.
 
-##### Art. 49 Vorrang und Einhaltung des Bundesrechts
+#### Art. 49 Vorrang und Einhaltung des Bundesrechts
 
 <sup>1</sup> Bundesrecht geht entgegenstehendem kantonalem Recht vor.
 
 <sup>2</sup> Der Bund wacht über die Einhaltung des Bundesrechts durch die Kantone.
 
-#### 3. Abschnitt: Gemeinden
+### 3. Abschnitt: Gemeinden
 
-##### Art. 50
+#### Art. 50
 
 <sup>1</sup> Die Gemeindeautonomie ist nach Massgabe des kantonalen Rechts gewährleistet.
 
@@ -399,21 +390,21 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>3</sup> Er nimmt dabei Rücksicht auf die besondere Situation der Städte und der Agglomerationen sowie der Berggebiete.
 
-#### 4. Abschnitt: Bundesgarantien
+### 4. Abschnitt: Bundesgarantien
 
-##### Art. 51 Kantonsverfassungen
+#### Art. 51 Kantonsverfassungen
 
 <sup>1</sup> Jeder Kanton gibt sich eine demokratische Verfassung. Diese bedarf der Zustimmung des Volkes und muss revidiert werden können, wenn die Mehrheit der Stimmberechtigten es verlangt.
 
 <sup>2</sup> Die Kantonsverfassungen bedürfen der Gewährleistung des Bundes. Der Bund gewährleistet sie, wenn sie dem Bundesrecht nicht widersprechen.
 
-##### Art. 52 Verfassungsmässige Ordnung
+#### Art. 52 Verfassungsmässige Ordnung
 
 <sup>1</sup> Der Bund schützt die verfassungsmässige Ordnung der Kantone.
 
 <sup>2</sup> Er greift ein, wenn die Ordnung in einem Kanton gestört oder bedroht ist und der betroffene Kanton sie nicht selber oder mit Hilfe anderer Kantone schützen kann.
 
-##### Art. 53 Bestand und Gebiet der Kantone
+#### Art. 53 Bestand und Gebiet der Kantone
 
 <sup>1</sup> Der Bund schützt Bestand und Gebiet der Kantone.
 
@@ -423,11 +414,9 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>4</sup> Grenzbereinigungen können Kantone unter sich durch Vertrag vornehmen.
 
-### 2. Kapitel: Zuständigkeiten
+### 2. Kapitel: Zuständigkeiten 1. Abschnitt: Beziehungen zum Ausland
 
-#### 1. Abschnitt: Beziehungen zum Ausland
-
-##### Art. 54 Auswärtige Angelegenheiten
+#### Art. 54 Auswärtige Angelegenheiten
 
 <sup>1</sup> Die auswärtigen Angelegenheiten sind Sache des Bundes.
 
@@ -435,7 +424,7 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>3</sup> Er nimmt Rücksicht auf die Zuständigkeiten der Kantone und wahrt ihre Interessen.
 
-##### Art. 55 Mitwirkung der Kantone an aussenpolitischen Entscheiden
+#### Art. 55 Mitwirkung der Kantone an aussenpolitischen Entscheiden
 
 <sup>1</sup> Die Kantone wirken an der Vorbereitung aussenpolitischer Entscheide mit, die ihre Zuständigkeiten oder ihre wesentlichen Interessen betreffen.
 
@@ -443,7 +432,7 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>3</sup> Den Stellungnahmen der Kantone kommt besonderes Gewicht zu, wenn sie in ihren Zuständigkeiten betroffen sind. In diesen Fällen wirken die Kantone in geeigneter Weise an internationalen Verhandlungen mit.
 
-##### Art. 56 Beziehungen der Kantone mit dem Ausland
+#### Art. 56 Beziehungen der Kantone mit dem Ausland
 
 <sup>1</sup> Die Kantone können in ihren Zuständigkeitsbereichen mit dem Ausland Verträge schliessen.
 
@@ -579,9 +568,9 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>2</sup> Bund und Kantone können im Rahmen ihrer Zuständigkeit Massnahmen treffen zur Wahrung des öffentlichen Friedens zwischen den Angehörigen der verschiedenen Religionsgemeinschaften.
 
-<sup>3</sup> …[^art_72kirche-1]
+<sup>3</sup> …[^art_72-1]
 
-[^art_72kirche-1]: Aufgehoben in der Volksabstimmung vom 10. Juni 2001 (Erwahrungsbeschluss vom 22. Aug. 2001- AS 2001 2262 - und BB vom 15. Dez. 2000 - BBl 2000 6108 4038 5581, 2001 4660).
+[^art_72-1]: Aufgehoben in der Volksabstimmung vom 10. Juni 2001 (Erwahrungsbeschluss vom 22. Aug. 2001- AS 2001 2262 - und BB vom 15. Dez. 2000 - BBl 2000 6108 4038 5581, 2001 4660).
 
 #### 4. Abschnitt: Umwelt und Raumplanung
 
@@ -680,7 +669,7 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 <sup>3</sup> Bund und Kantone tragen die Kosten der Nationalstrassen gemeinsam. Der Kostenanteil der einzelnen Kantone richtet sich nach ihrer Belastung durch die Nationalstrassen, nach ihrem Interesse an diesen Strassen und nach ihrer Finanzkraft.
 
-##### Art. 84 Alpenquerender Transitverkehr[^art_84alpenquerender-1]*
+##### Art. 84 Alpenquerender Transitverkehr<sup>*</sup>
 
 <sup>1</sup> Der Bund schützt das Alpengebiet vor den negativen Auswirkungen des Transitverkehrs. Er begrenzt die Belastungen durch den Transitverkehr auf ein Mass, das für Menschen, Tiere und Pflanzen sowie ihre Lebensräume nicht schädlich ist.
 
@@ -688,9 +677,7 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 <sup>3</sup> Die Transitstrassen-Kapazität im Alpengebiet darf nicht erhöht werden. Von dieser Beschränkung ausgenommen sind Umfahrungsstrassen, die Ortschaften vom Durchgangsverkehr entlasten.
 
-[^art_84alpenquerender-1]: * Mit Übergangsbestimmung
-
-##### Art. 85 Schwerverkehrsabgabe*
+##### Art. 85 Schwerverkehrsabgabe<sup>*</sup>
 
 <sup>1</sup> Der Bund kann auf dem Schwerverkehr eine leistungs- oder verbrauchsabhängige Abgabe erheben, soweit der Schwerverkehr der Allgemeinheit Kosten verursacht, die nicht durch andere Leistungen oder Abgaben gedeckt sind.
 
@@ -704,7 +691,7 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 <sup>2</sup> Er erhebt eine Abgabe für die Benützung der Nationalstrassen durch Motorfahrzeuge und Anhänger, die nicht der Schwerverkehrsabgabe unterstehen.
 
-<sup>3</sup> Er verwendet die Hälfte des Reinertrags der Verbrauchssteuer auf Treibstoffen sowie den Reinertrag der Nationalstrassenabgabe für folgende Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr:
+<sup>3</sup> Er verwendet die Hälfte des Reinertrags der Verbrauchssteuer auf Treibstoffen so- wie den Reinertrag der Nationalstrassenabgabe für folgende Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr:
 
 - a. die Errichtung, den Unterhalt und den Betrieb von Nationalstrassen;
 - b. Massnahmen zur Förderung des kombinierten Verkehrs und des Transports begleiteter Motorfahrzeuge sowie zur Trennung des Verkehrs;
@@ -715,11 +702,9 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 <sup>4</sup> Reichen diese Mittel nicht aus, so erhebt der Bund einen Zuschlag zur Verbrauchssteuer.
 
-##### Art. 87 Eisenbahnen und weitere Verkehrsträger[^art_87eisenbahnen-1]*
+##### Art. 87 Eisenbahnen und weitere Verkehrsträger<sup>*</sup>
 
 Die Gesetzgebung über den Eisenbahnverkehr, die Seilbahnen, die Schifffahrt sowie über die Luft- und Raumfahrt ist Sache des Bundes.
-
-[^art_87eisenbahnen-1]: * Mit Übergangsbestimmung
 
 ##### Art. 88 Fuss- und Wanderwege
 
@@ -743,11 +728,9 @@ Die Gesetzgebung über den Eisenbahnverkehr, die Seilbahnen, die Schifffahrt sow
 
 <sup>5</sup> Der Bund trägt in seiner Energiepolitik den Anstrengungen der Kantone und Gemeinden sowie der Wirtschaft Rechnung; er berücksichtigt die Verhältnisse in den einzelnen Landesgegenden und die wirtschaftliche Tragbarkeit.
 
-##### Art. 90 Kernenergie[^art_90kernenergie-1]*
+##### Art. 90 Kernenergie<sup>*</sup>
 
 Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
-
-[^art_90kernenergie-1]: * Mit Übergangsbestimmung
 
 ##### Art. 91 Transport von Energie
 
@@ -785,13 +768,11 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>4</sup> Abweichungen vom Grundsatz der Wirtschaftsfreiheit, insbesondere auch Massnahmen, die sich gegen den Wettbewerb richten, sind nur zulässig, wenn sie in der Bundesverfassung vorgesehen oder durch kantonale Regalrechte begründet sind.
 
-##### Art. 95 Privatwirtschaftliche Erwerbstätigkeit[^art_95privatwirtschaftliche-1]*
+##### Art. 95 Privatwirtschaftliche Erwerbstätigkeit<sup>*</sup>
 
 <sup>1</sup> Der Bund kann Vorschriften erlassen über die Ausübung der privatwirtschaftlichen Erwerbstätigkeit.
 
 <sup>2</sup> Er sorgt für einen einheitlichen schweizerischen Wirtschaftsraum. Er gewährleistet, dass Personen mit einer wissenschaftlichen Ausbildung oder mit einem eidgenössischen, kantonalen oder kantonal anerkannten Ausbildungsabschluss ihren Beruf in der ganzen Schweiz ausüben können.
-
-[^art_95privatwirtschaftliche-1]: * Mit Übergangsbestimmung
 
 ##### Art. 96 Wettbewerbspolitik
 
@@ -848,13 +829,11 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>2</sup> In besonderen Fällen kann er Massnahmen treffen zum Schutz der inländischen Wirtschaft. Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
 
-##### Art. 102 Landesversorgung[^art_102landesversorgung-1]*
+##### Art. 102 Landesversorgung<sup>*</sup>
 
 <sup>1</sup> Der Bund stellt die Versorgung des Landes mit lebenswichtigen Gütern und Dienstleistungen sicher für den Fall machtpolitischer oder kriegerischer Bedrohungen sowie in schweren Mangellagen, denen die Wirtschaft nicht selbst zu begegnen vermag. Er trifft vorsorgliche Massnahmen.
 
 <sup>2</sup> Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
-
-[^art_102landesversorgung-1]: * Mit Übergangsbestimmung
 
 ##### Art. 103 Strukturpolitik*
 
@@ -885,7 +864,7 @@ Der Bund kann wirtschaftlich bedrohte Landesgegenden unterstützen sowie Wirtsch
 
 Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wasser ist Sache des Bundes. Der Bund trägt insbesondere den schädlichen Wirkungen des Alkoholkonsums Rechnung.
 
-##### Art. 106 Glücksspiele[^art_106gl-1]*
+##### Art. 106 Glücksspiele<sup>*</sup>
 
 <sup>1</sup> Die Gesetzgebung über Glücksspiele und Lotterien ist Sache des Bundes.
 
@@ -894,8 +873,6 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 <sup>3</sup> Der Bund erhebt eine ertragsabhängige Spielbankenabgabe; diese darf 80 Prozent der Bruttospielerträge aus dem Betrieb der Spielbanken nicht übersteigen. Sie wird zur Deckung des Bundesbeitrags an die Alters-, Hinterlassenen- und Invalidenversicherung verwendet.
 
 <sup>4</sup> Für die Zulassung von Geschicklichkeitsspielautomaten mit Gewinnmöglichkeit sind die Kantone zuständig.
-
-[^art_106gl-1]: * Mit Übergangsbestimmung
 
 ##### Art. 107 Waffen und Kriegsmaterial
 
@@ -921,7 +898,7 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>2</sup> Er kann Vorschriften über die Allgemeinverbindlicherklärung von Rahmenmietverträgen erlassen. Solche dürfen nur allgemeinverbindlich erklärt werden, wenn sie begründeten Minderheitsinteressen sowie regionalen Verschiedenheiten angemessen Rechnung tragen und die Rechtsgleichheit nicht beeinträchtigen.
 
-##### Art. 110 Arbeit[^art_110arbeit-1]*
+##### Art. 110 Arbeit<sup>*</sup>
 
 <sup>1</sup> Der Bund kann Vorschriften erlassen über:
 
@@ -934,8 +911,6 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>3</sup> Der 1. August ist Bundesfeiertag. Er ist arbeitsrechtlich den Sonntagen gleichgestellt und bezahlt.
 
-[^art_110arbeit-1]: * * Mit Übergangsbestimmung
-
 ##### Art. 111 Alters-, Hinterlassenen- und Invalidenvorsorge
 
 <sup>1</sup> Der Bund trifft Massnahmen für eine ausreichende Alters-, Hinterlassenen- und Invalidenvorsorge. Diese beruht auf drei Säulen, nämlich der eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung, der beruflichen Vorsorge und der Selbstvorsorge.
@@ -946,9 +921,9 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>4</sup> Er fördert in Zusammenarbeit mit den Kantonen die Selbstvorsorge namentlich durch Massnahmen der Steuer- und Eigentumspolitik.
 
-##### Art. 112 Alters, Hinterlassenen- und Invalidenversicherung[^art_112alters-1]*
+##### Art. 112 Alters-, Hinterlassenen- und Invalidenversicherung<sup>*</sup>
 
-<sup>1</sup> Der Bund erlässt Vorschriften über die Alters, Hinterlassenen- und Invalidenversicherung.
+<sup>1</sup> Der Bund erlässt Vorschriften über die Alters-, Hinterlassenen- und Invalidenversicherung.
 
 <sup>2</sup> Er beachtet dabei folgende Grundsätze:
 
@@ -966,17 +941,15 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>5</sup> Die Leistungen des Bundes werden in erster Linie aus dem Reinertrag der Tabaksteuer, der Steuer auf gebrannten Wassern und der Abgabe aus dem Betrieb von Spielbanken gedeckt.
 
-<sup>6</sup> Der Bund fördert die Eingliederung Invalider und unterstützt Bestrebungen zugunsten Betagter, Hinterlassener und Invalider. Für diesen Zweck kann er Mittel aus der Alters, Hinterlassenen- und Invalidenversicherung verwenden.
+<sup>6</sup> Der Bund fördert die Eingliederung Invalider und unterstützt Bestrebungen zugunsten Betagter, Hinterlassener und Invalider. Für diesen Zweck kann er Mittel aus der Alters-, Hinterlassenen- und Invalidenversicherung verwenden.
 
-[^art_112alters-1]: * Mit Übergangsbestimmung
-
-##### Art. 113 Berufliche Vorsorge[^art_113berufliche-1]*
+##### Art. 113 Berufliche Vorsorge<sup>*</sup>
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die berufliche Vorsorge.
 
 <sup>2</sup> Er beachtet dabei folgende Grundsätze:
 
-- a. Die berufliche Vorsorge ermöglicht zusammen mit der Alters, Hinterlassenen- und Invalidenversicherung die Fortsetzung der gewohnten Lebenshaltung in angemessener Weise.
+- a. Die berufliche Vorsorge ermöglicht zusammen mit der Alters-, Hinterlassenen- und Invalidenversicherung die Fortsetzung der gewohnten Lebenshaltung in angemessener Weise.
 - b. Die berufliche Vorsorge ist für Arbeitnehmerinnen und Arbeitnehmer obligatorisch; das Gesetz kann Ausnahmen vorsehen.
 - c. Die Arbeitgeberinnen und Arbeitgeber versichern ihre Arbeitnehmerinnen und Arbeitnehmer bei einer Vorsorgeeinrichtung; soweit erforderlich, ermöglicht ihnen der Bund, die Arbeitnehmerinnen und Arbeitnehmer in einer eidgenössischen Vorsorgeeinrichtung zu versichern.
 - d. Selbstständigerwerbende können sich freiwillig bei einer Vorsorgeeinrichtung versichern.
@@ -985,8 +958,6 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 <sup>3</sup> Die berufliche Vorsorge wird durch die Beiträge der Versicherten finanziert, wobei die Arbeitgeberinnen und Arbeitgeber mindestens die Hälfte der Beiträge ihrer Arbeitnehmerinnen und Arbeitnehmer bezahlen.
 
 <sup>4</sup> Vorsorgeeinrichtungen müssen den bundesrechtlichen Mindestanforderungen genügen; der Bund kann für die Lösung besonderer Aufgaben gesamtschweizerische Massnahmen vorsehen.
-
-[^art_113berufliche-1]: * Mit Übergangsbestimmung
 
 ##### Art. 114 Arbeitslosenversicherung
 
@@ -1000,7 +971,7 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>3</sup> Die Versicherung wird durch die Beiträge der Versicherten finanziert, wobei die Arbeitgeberinnen und Arbeitgeber für ihre Arbeitnehmerinnen und Arbeitnehmer die Hälfte der Beiträge bezahlen.
 
-<sup>4</sup> Bund und Kantone erbringen bei ausserordentlichen Verhältnissen finanzielle Leistungen.
+<sup>4</sup> Bund und Kantone erbringen bei ausserordentlichen Verhältnissen finanzielle  Leistungen.
 
 <sup>5</sup> Der Bund kann Vorschriften über die Arbeitslosenfürsorge erlassen.
 
@@ -1048,7 +1019,7 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 - f. Das Erbgut einer Person darf nur untersucht, registriert oder offenbart werden, wenn die betroffene Person zustimmt oder das Gesetz es vorschreibt.
 - g. Jede Person hat Zugang zu den Daten über ihre Abstammung.
 
-##### Art. 119*a*[^art_119atransplantationsmedizin-1] Transplantationsmedizin
+##### Art. 119a [^art_119a-1] Transplantationsmedizin
 
 <sup>1</sup> Der Bund erlässt Vorschriften auf dem Gebiet der Transplantation von Organen, Geweben und Zellen. Er sorgt dabei für den Schutz der Menschenwürde, der Persönlichkeit und der Gesundheit.
 
@@ -1056,7 +1027,7 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 
 <sup>3</sup> Die Spende von menschlichen Organen, Geweben und Zellen ist unentgeltlich. Der Handel mit menschlichen Organen ist verboten.
 
-[^art_119atransplantationsmedizin-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (Erwahrungsbeschluss des BR vom 23. März 1999 - AS 1999 1341 - und BB vom 26. Juni 1998 - BBl 1997 III 653, 1998 3473, 1999 2912 8768).
+[^art_119a-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (Erwahrungsbeschluss des BR vom 23. März 1999 - AS 1999 1341 - und BB vom 26. Juni 1998 - BBl 1997 III 653, 1998 3473, 1999 2912 8768).
 
 ##### Art. 120 Gentechnologie im Ausserhumanbereich
 
@@ -1064,7 +1035,7 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 
 <sup>2</sup> Der Bund erlässt Vorschriften über den Umgang mit Keim- und Erbgut von Tieren, Pflanzen und anderen Organismen. Er trägt dabei der Würde der Kreatur sowie der Sicherheit von Mensch, Tier und Umwelt Rechnung und schützt die genetische Vielfalt der Tier- und Pflanzenarten.
 
-#### 9. Abschnitt: <br>Aufenthalt und Niederlassung von Ausländerinnen und Ausländern
+#### 9. Abschnitt: Aufenthalt und Niederlassung von Ausländerinnen und Ausländern
 
 ##### Art. 121
 
@@ -1104,13 +1075,19 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 ### 3. Kapitel: Finanzordnung
 
-#### Art. 126 Haushaltführung[^art_126haushaltf-1]*
+#### Art. 126[^art_126-1] Haushaltführung
 
 <sup>1</sup> Der Bund hält seine Ausgaben und Einnahmen auf Dauer im Gleichgewicht.
 
-<sup>2</sup> Er trägt einen allfälligen Fehlbetrag seiner Bilanz ab; dabei nimmt er Rücksicht auf die Wirtschaftslage.
+<sup>2</sup> Der Höchstbetrag der im Voranschlag zu bewilligenden Gesamtausgaben richtet sich unter Berücksichtigung der Wirtschaftslage nach den geschätzten Einnahmen.
 
-[^art_126haushaltf-1]: * Mit Übergangsbestimmung
+<sup>3</sup> Bei ausserordentlichem Zahlungsbedarf kann der Höchstbetrag nach Absatz 2 angemessen erhöht werden. Über eine Erhöhung beschliesst die Bundesversammlung nach Artikel 159 Absatz 3 Buchstabe c.
+
+<sup>4</sup> Überschreiten die in der Staatsrechnung ausgewiesenen Gesamtausgaben den Höchstbetrag nach Absatz 2 oder 3, so sind die Mehrausgaben in den Folgejahren zu kompensieren.
+
+<sup>5</sup> Das Gesetz regelt die Einzelheiten.
+
+[^art_126-1]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (Erwahrungsbeschluss vom 4. Febr. 2002 - AS 2002 241 242 - und BB vom 22. Juni 2001 - AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
 
 #### Art. 127 Grundsätze der Besteuerung
 
@@ -1120,7 +1097,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>3</sup> Die interkantonale Doppelbesteuerung ist untersagt. Der Bund trifft die erforderlichen Massnahmen.
 
-#### Art. 128 Direkte Steuern*
+#### Art. 128 Direkte Steuern<sup>*</sup>
 
 <sup>1</sup> Der Bund kann eine direkte Steuer erheben:
 
@@ -1142,18 +1119,17 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>3</sup> Der Bund kann Vorschriften gegen ungerechtfertigte steuerliche Vergünstigungen erlassen.
 
-#### Art. 130 Mehrwertsteuer[^art_130mehrwertsteuer-1]*
+#### Art. 130 Mehrwertsteuer<sup>*</sup>
 
 <sup>1</sup> Der Bund kann auf Lieferungen von Gegenständen und auf Dienstleistungen einschliesslich Eigenverbrauch sowie auf Einfuhren eine Mehrwertsteuer mit einem Höchstsatz von 6,5 Prozent erheben.
 
-2 5 Prozent des Steuerertrags werden für Massnahmen zur Entlastung unterer Einkommensschichten verwendet.
+<sup>2</sup> 5 Prozent des Steuerertrags werden für Massnahmen zur Entlastung unterer Einkommensschichten verwendet.
 
-<sup>3</sup> Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters-, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann der Satz der Mehrwertsteuer in der Form eines Bundesgesetzes um höchstens 1 Prozentpunkt angehoben werden[^art_130mehrwertsteuer-2].
+<sup>3</sup> Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters-, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann der Satz der Mehrwertsteuer in der Form eines Bundesgesetzes um höchstens 1 Prozentpunkt angehoben werden[^art_130-1].
 
-[^art_130mehrwertsteuer-1]: * Mit Übergangsbestimmung
-[^art_130mehrwertsteuer-2]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. den Bundesbeschluss vom 20. März 1998 über die Anhebung der Mehrwertsteuersätze für die AHV/IV (AS 1998 1803). Danach betragen die Mehrwertsteuersätze mit Wirkung ab 1. Jan. 1999 7,5% (Normalsatz), 2,3% (ermässigter Satz) und 3,5% (Sondersatz für Beherbergungsleistungen).
+[^art_130-1]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. den Bundesbeschluss vom 20. März 1998 über die Anhebung der Mehrwertsteuersätze für die AHV/IV (AS 1998 1803). Danach betragen die Mehrwertsteuersätze mit Wirkung ab 1. Jan. 1999 7,5% (Normalsatz), 2,3% (ermässigter Satz) und 3,5% (Sondersatz für Beherbergungsleistungen).
 
-#### Art. 131 Besondere Verbrauchssteuern*
+#### Art. 131 Besondere Verbrauchssteuern<sup>*</sup>
 
 <sup>1</sup> Der Bund kann besondere Verbrauchssteuern erheben auf:
 
@@ -1167,7 +1143,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>3</sup> Die Kantone erhalten 10 Prozent des Reinertrags aus der Besteuerung der gebrannten Wasser. Diese Mittel sind zur Bekämpfung der Ursachen und Wirkungen von Suchtproblemen zu verwenden.
 
-#### Art. 132 Stempelsteuer und Verrechnungssteuer*
+#### Art. 132 Stempelsteuer und Verrechnungssteuer<sup>*</sup>
 
 <sup>1</sup> Der Bund kann auf Wertpapieren, auf Quittungen von Versicherungsprämien und auf anderen Urkunden des Handelsverkehrs eine Stempelsteuer erheben; ausgenommen von der Stempelsteuer sind Urkunden des Grundstück- und Grundpfandverkehrs.
 
@@ -1187,17 +1163,15 @@ Was die Bundesgesetzgebung als Gegenstand der Mehrwertsteuer, der besonderen Ver
 
 <sup>2</sup> Er berücksichtigt bei der Gewährung von Bundesbeiträgen die Finanzkraft der Kantone und die Berggebiete.
 
-## 4. Titel: Volk und Stände
+## 4. Titel: Volk und Stände 1. Kapitel: Allgemeine Bestimmungen
 
-### 1. Kapitel: Allgemeine Bestimmungen
-
-#### Art. 136 Politische Rechte
+### Art. 136 Politische Rechte
 
 <sup>1</sup> Die politischen Rechte in Bundessachen stehen allen Schweizerinnen und Schweizern zu, die das 18. Altersjahr zurückgelegt haben und die nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt sind. Alle haben die gleichen politischen Rechte und Pflichten.
 
 <sup>2</sup> Sie können an den Nationalratswahlen und an den Abstimmungen des Bundes teilnehmen sowie Volksinitiativen und Referenden in Bundesangelegenheiten ergreifen und unterzeichnen.
 
-#### Art. 137 Politische Parteien
+### Art. 137 Politische Parteien
 
 Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes mit.
 
@@ -1205,13 +1179,13 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 #### Art. 138 Volksinitiative auf Totalrevision der Bundesverfassung
 
-1 100 000 Stimmberechtigte können eine Totalrevision der Bundesverfassung vorschlagen.
+<sup>1</sup> 100 000 Stimmberechtigte können eine Totalrevision der Bundesverfassung vorschlagen.
 
 <sup>2</sup> Dieses Begehren ist dem Volk zur Abstimmung zu unterbreiten.
 
 #### Art. 139 Volksinitiative auf Teilrevision der Bundesverfassung
 
-1 100 000 Stimmberechtigte können eine Teilrevision der Bundesverfassung verlangen.
+<sup>1</sup> 100 000 Stimmberechtigte können eine Teilrevision der Bundesverfassung verlangen.
 
 <sup>2</sup> Die Volksinitiative auf Teilrevision der Bundesverfassung kann die Form der allgemeinen Anregung oder des ausgearbeiteten Entwurfs haben.
 
@@ -1243,11 +1217,11 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 - a. Bundesgesetze;
 - b. dringlich erklärte Bundesgesetze, deren Geltungsdauer ein Jahr übersteigt;
-- c. Bundesbeschlüsse, soweit Verfassung oder Gesetz dies vorsehen;
+- c. Bundesbeschlüsse, soweit  Verfassung oder Gesetz dies vorsehen;
 - d. völkerrechtliche Verträge, die:
-  - 1. unbefristet und unkündbar sind;
-  - 2. den Beitritt zu einer internationalen Organisation vorsehen;
-  - 3. eine multilaterale Rechtsvereinheitlichung herbeiführen.
+- 1. unbefristet und unkündbar sind;
+- 2. den Beitritt zu einer internationalen Organisation vorsehen;
+- 3. eine multilaterale Rechtsvereinheitlichung herbeiführen.
 
 <sup>2</sup> Die Bundesversammlung kann weitere völkerrechtliche Verträge dem fakultativen Referendum unterstellen.
 
@@ -1261,15 +1235,13 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 <sup>4</sup> Die Kantone Obwalden, Nidwalden, Basel-Stadt, Basel-Landschaft, Appenzell Ausserrhoden und Appenzell Innerrhoden haben je eine halbe Standesstimme.
 
-## 5. Titel: Bundesbehörden
+## 5. Titel: Bundesbehörden 1. Kapitel: Allgemeine Bestimmungen
 
-### 1. Kapitel: Allgemeine Bestimmungen
-
-#### Art. 143 Wählbarkeit
+### Art. 143 Wählbarkeit
 
 In den Nationalrat, in den Bundesrat und in das Bundesgericht sind alle Stimmberechtigten wählbar.
 
-#### Art. 144 Unvereinbarkeiten
+### Art. 144 Unvereinbarkeiten
 
 <sup>1</sup> Die Mitglieder des Nationalrates, des Ständerates, des Bundesrates sowie die Richterinnen und Richter des Bundesgerichts können nicht gleichzeitig einer anderen dieser Behörden angehören.
 
@@ -1277,29 +1249,27 @@ In den Nationalrat, in den Bundesrat und in das Bundesgericht sind alle Stimmber
 
 <sup>3</sup> Das Gesetz kann weitere Unvereinbarkeiten vorsehen.
 
-#### Art. 145 Amtsdauer
+### Art. 145 Amtsdauer
 
 Die Mitglieder des Nationalrates und des Bundesrates sowie die Bundeskanzlerin oder der Bundeskanzler werden auf die Dauer von vier Jahren gewählt. Für die Richterinnen und Richter des Bundesgerichts beträgt die Amtsdauer sechs Jahre.
 
-#### Art. 146 Staatshaftung
+### Art. 146 Staatshaftung
 
 Der Bund haftet für Schäden, die seine Organe in Ausübung amtlicher Tätigkeiten widerrechtlich verursachen.
 
-#### Art. 147 Vernehmlassungsverfahren
+### Art. 147 Vernehmlassungsverfahren
 
 Die Kantone, die politischen Parteien und die interessierten Kreise werden bei der Vorbereitung wichtiger Erlasse und anderer Vorhaben von grosser Tragweite sowie bei wichtigen völkerrechtlichen Verträgen zur Stellungnahme eingeladen.
 
-### 2. Kapitel: Bundesversammlung
+### 2. Kapitel: Bundesversammlung 1. Abschnitt: Organisation
 
-#### 1. Abschnitt: Organisation
-
-##### Art. 148 Stellung
+#### Art. 148 Stellung
 
 <sup>1</sup> Die Bundesversammlung übt unter Vorbehalt der Rechte von Volk und Ständen die oberste Gewalt im Bund aus.
 
 <sup>2</sup> Die Bundesversammlung besteht aus zwei Kammern, dem Nationalrat und dem Ständerat; beide Kammern sind einander gleichgestellt.
 
-##### Art. 149 Zusammensetzung und Wahl des Nationalrates
+#### Art. 149 Zusammensetzung und Wahl des Nationalrates
 
 <sup>1</sup> Der Nationalrat besteht aus 200 Abgeordneten des Volkes.
 
@@ -1309,7 +1279,7 @@ Die Kantone, die politischen Parteien und die interessierten Kreise werden bei d
 
 <sup>4</sup> Die Sitze werden nach der Bevölkerungszahl auf die Kantone verteilt. Jeder Kanton hat mindestens einen Sitz.
 
-##### Art. 150 Zusammensetzung und Wahl des Ständerates
+#### Art. 150 Zusammensetzung und Wahl des Ständerates
 
 <sup>1</sup> Der Ständerat besteht aus 46 Abgeordneten der Kantone.
 
@@ -1317,17 +1287,17 @@ Die Kantone, die politischen Parteien und die interessierten Kreise werden bei d
 
 <sup>3</sup> Die Wahl in den Ständerat wird vom Kanton geregelt.
 
-##### Art. 151 Sessionen
+#### Art. 151 Sessionen
 
 <sup>1</sup> Die Räte versammeln sich regelmässig zu Sessionen. Das Gesetz regelt die Einberufung.
 
 <sup>2</sup> Ein Viertel der Mitglieder eines Rates oder der Bundesrat können die Einberufung der Räte zu einer ausserordentlichen Session verlangen.
 
-##### Art. 152 Vorsitz
+#### Art. 152 Vorsitz
 
 Jeder Rat wählt aus seiner Mitte für die Dauer eines Jahres eine Präsidentin oder einen Präsidenten sowie die erste Vizepräsidentin oder den ersten Vizepräsidenten und die zweite Vizepräsidentin oder den zweiten Vizepräsidenten. Die Wiederwahl für das folgende Jahr ist ausgeschlossen.
 
-##### Art. 153 Parlamentarische Kommissionen
+#### Art. 153 Parlamentarische Kommissionen
 
 <sup>1</sup> Jeder Rat setzt aus seiner Mitte Kommissionen ein.
 
@@ -1337,11 +1307,11 @@ Jeder Rat wählt aus seiner Mitte für die Dauer eines Jahres eine Präsidentin 
 
 <sup>4</sup> Zur Erfüllung ihrer Aufgaben stehen den Kommissionen Auskunftsrechte, Einsichtsrechte und Untersuchungsbefugnisse zu. Deren Umfang wird durch das Gesetz geregelt.
 
-##### Art. 154 Fraktionen
+#### Art. 154 Fraktionen
 
 Die Mitglieder der Bundesversammlung können Fraktionen bilden.
 
-##### Art. 155 Parlamentsdienste
+#### Art. 155 Parlamentsdienste
 
 Die Bundesversammlung verfügt über Parlamentsdienste. Sie kann Dienststellen der Bundesverwaltung beiziehen. Das Gesetz regelt die Einzelheiten.
 
@@ -1376,9 +1346,13 @@ Die Sitzungen der Räte sind öffentlich. Das Gesetz kann Ausnahmen vorsehen.
 <sup>3</sup> Der Zustimmung der Mehrheit der Mitglieder jedes der beiden Räte bedürfen jedoch:
 
 - a. die Dringlicherklärung von Bundesgesetzen;
-- b. Subventionsbestimmungen sowie Verpflichtungskredite und Zahlungsrahmen, die neue einmalige Ausgaben von mehr als 20 Millionen Franken oder neue wiederkehrende Ausgaben von mehr als 2 Millionen Franken nach sich ziehen.
+- b. Subventionsbestimmungen sowie Verpflichtungskredite und Zahlungsrahmen, die neue einmalige Ausgaben von mehr als 20 Millionen Franken oder neue wiederkehrende Ausgaben von mehr als 2 Millionen Franken nach sich ziehen;
+- c.[^art_159-1] die Erhöhung der Gesamtausgaben bei ausserordentlichem Zahlungsbedarf nach Artikel 126 Absatz 3.
 
-<sup>4</sup> Die Bundesversammlung kann diese Beträge mit einer Verordnung der Teuerung anpassen.
+<sup>4</sup> Die Bundesversammlung kann die Beträge nach Absatz 3 Buchstabe b mit einer Verordnung der Teuerung anpassen.[^art_159-2]
+
+[^art_159-1]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (Erwahrungsbeschluss vom 4. Febr. 2002- AS 2002 241 242 - und BB vom 22. Juni 2001 - AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^art_159-2]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (Erwahrungsbeschluss vom 4. Febr. 2002- AS 2002 241 242 - und BB vom 22. Juni 2001 - AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
 
 ##### Art. 160 Initiativrecht und Antragsrecht
 
@@ -1487,28 +1461,26 @@ Die Bundesversammlung kann dem Bundesrat Aufträge erteilen. Das Gesetz regelt d
 
 <sup>3</sup> Das Gesetz kann der Bundesversammlung weitere Aufgaben und Befugnisse übertragen.
 
-### 3. Kapitel: Bundesrat und Bundesverwaltung
+### 3. Kapitel: Bundesrat und Bundesverwaltung 1. Abschnitt: Organisation und Verfahren
 
-#### 1. Abschnitt: Organisation und Verfahren
-
-##### Art. 174 Bundesrat
+#### Art. 174 Bundesrat
 
 Der Bundesrat ist die oberste leitende und vollziehende Behörde des Bundes.
 
-##### Art. 175 Zusammensetzung und Wahl
+#### Art. 175 Zusammensetzung und Wahl
 
 <sup>1</sup> Der Bundesrat besteht aus sieben Mitgliedern.
 
 <sup>2</sup> Die Mitglieder des Bundesrates werden von der Bundesversammlung nach jeder Gesamterneuerung des Nationalrates gewählt.
 
-<sup>3</sup> Sie werden aus allen Schweizerbürgerinnen und Schweizerbürgern, welche als Mitglieder des Nationalrates wählbar sind, auf die Dauer von vier Jahren gewählt.[^art_175zusammensetzung-1]
+<sup>3</sup> Sie werden aus allen Schweizerbürgerinnen und Schweizerbürgern, welche als Mitglieder des Nationalrates wählbar sind, auf die Dauer von vier Jahren gewählt.[^art_175-1]
 
-<sup>4</sup> Dabei ist darauf Rücksicht zu nehmen, dass die Landesgegenden und Sprachregionen angemessen vertreten sind.[^art_175zusammensetzung-2]
+<sup>4</sup> Dabei ist darauf Rücksicht zu nehmen, dass die Landesgegenden und Sprachregionen angemessen vertreten sind.[^art_175-2]
 
-[^art_175zusammensetzung-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (Erwahrungsbeschluss des BR vom 2. März 1999 - AS 1999 1239 - und BB vom 9. Okt. 1998 - BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
-[^art_175zusammensetzung-2]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (Erwahrungsbeschluss des BR vom 2. März 1999 - AS 1999 1239 - und BB vom 9. Okt. 1998 - BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
+[^art_175-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (Erwahrungsbeschluss des BR vom 2. März 1999 - AS 1999 1239 - und BB vom 9. Okt. 1998 - BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
+[^art_175-2]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (Erwahrungsbeschluss des BR vom 2. März 1999 - AS 1999 1239 - und BB vom 9. Okt. 1998 - BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
 
-##### Art. 176 Vorsitz
+#### Art. 176 Vorsitz
 
 <sup>1</sup> Die Bundespräsidentin oder der Bundespräsident führt den Vorsitz im Bundesrat.
 
@@ -1516,7 +1488,7 @@ Der Bundesrat ist die oberste leitende und vollziehende Behörde des Bundes.
 
 <sup>3</sup> Die Wiederwahl für das folgende Jahr ist ausgeschlossen. Die Bundespräsidentin oder der Bundespräsident kann nicht zur Vizepräsidentin oder zum Vizepräsidenten des folgenden Jahres gewählt werden.
 
-##### Art. 177 Kollegial- und Departementalprinzip
+#### Art. 177 Kollegial- und Departementalprinzip
 
 <sup>1</sup> Der Bundesrat entscheidet als Kollegium.
 
@@ -1524,7 +1496,7 @@ Der Bundesrat ist die oberste leitende und vollziehende Behörde des Bundes.
 
 <sup>3</sup> Den Departementen oder den ihnen unterstellten Verwaltungseinheiten werden Geschäfte zur selbstständigen Erledigung übertragen; dabei muss der Rechtsschutz sichergestellt sein.
 
-##### Art. 178 Bundesverwaltung
+#### Art. 178 Bundesverwaltung
 
 <sup>1</sup> Der Bundesrat leitet die Bundesverwaltung. Er sorgt für ihre zweckmässige Organisation und eine zielgerichtete Erfüllung der Aufgaben.
 
@@ -1532,7 +1504,7 @@ Der Bundesrat ist die oberste leitende und vollziehende Behörde des Bundes.
 
 <sup>3</sup> Verwaltungsaufgaben können durch Gesetz Organisationen und Personen des öffentlichen oder des privaten Rechts übertragen werden, die ausserhalb der Bundesverwaltung stehen.
 
-##### Art. 179 Bundeskanzlei
+#### Art. 179 Bundeskanzlei
 
 Die Bundeskanzlei ist die allgemeine Stabsstelle des Bundesrates. Sie wird von einer Bundeskanzlerin oder einem Bundeskanzler geleitet.
 
@@ -1632,17 +1604,15 @@ Der Bundesrat unterbreitet der Bundesversammlung Entwürfe zu ihren Erlassen.
 
 Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen rechtsanwendenden Behörden massgebend.
 
-## 6. Titel: Revision der Bundesverfassung und Übergangsbestimmungen
+## 6. Titel: Revision der Bundesverfassung und Übergangsbestimmungen 1. Kapitel: Revision
 
-### 1. Kapitel: Revision
-
-#### Art. 192 Grundsatz
+### Art. 192 Grundsatz
 
 <sup>1</sup> Die Bundesverfassung kann jederzeit ganz oder teilweise revidiert werden.
 
 <sup>2</sup> Wo die Bundesverfassung und die auf ihr beruhende Gesetzgebung nichts anderes bestimmen, erfolgt die Revision auf dem Weg der Gesetzgebung.
 
-#### Art. 193 Totalrevision
+### Art. 193 Totalrevision
 
 <sup>1</sup> Eine Totalrevision der Bundesverfassung kann vom Volk oder von einem der beiden Räte vorgeschlagen oder von der Bundesversammlung beschlossen werden.
 
@@ -1652,7 +1622,7 @@ Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen recht
 
 <sup>4</sup> Die zwingenden Bestimmungen des Völkerrechts dürfen nicht verletzt werden.
 
-#### Art. 194 Teilrevision
+### Art. 194 Teilrevision
 
 <sup>1</sup> Eine Teilrevision der Bundesverfassung kann vom Volk verlangt oder von der Bundesversammlung beschlossen werden.
 
@@ -1660,39 +1630,46 @@ Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen recht
 
 <sup>3</sup> Die Volksinitiative auf Teilrevision muss zudem die Einheit der Form wahren.
 
-#### Art. 195 Inkrafttreten
+### Art. 195 Inkrafttreten
 
 Die ganz oder teilweise revidierte Bundesverfassung tritt in Kraft, wenn sie von Volk und Ständen angenommen ist.
 
 ### 2. Kapitel: Übergangsbestimmungen
 
-#### Art. 196
+#### Departementalprinzip 177 Derogation kantonalen Rechts 49 Deutsch 4, 70 Dienstleistungen, lebenswichtige 102 Direktzahlungen 104 Diskriminierung 8 Doppelbesteuerung, interkantonale 127 Dringlicherklärung von Bundesgesetzen 159, 165 Drittwirkung der Grundrechte 35 Düngstoffe 104 Durchfuhr von Kriegsmaterial 107 Durchführung des Bundesrechts 186 Durchgangsstrassen 82 Durchgangsverkehr 84, 196 Ziff. 1 Durchsetzung des Bundesrechts 49, 173
 
-1\. Übergangsbestimmung zu Art. 84 (Alpenquerender Transitverkehr)
+#### Ehe 14 Eidgenossenschaft 1, 2 Eigenbedarf 108 Eigenständigkeit der Kantone 3, 43, 47 Eigentum 26 Eigentumsbeschränkungen 26 Eigentumsgarantie 26 Eigentumspolitik 111 Einberufung der Räte 151 Einbürgerung
+
+#### Oberaufsicht – der Bundesversammlung 169 – über die Strassen 82 – über Nationalstrassen 83 Obwalden 1 Öffentlichkeit der Gerichtsverhandlung 30 Offiziere, Ernennung und Beförderung 60 Opfer von Elementarschäden 196 Ziff. 8 Opferhilfe 124 Ordnung – internationale 2 – im Kanton 52 – öffentliche 58 – verfassungsmässige 52 Organe, staatliche 5, 9 Organisation – der Armee 60 – der Bundesbehörden, grundlegende Bestimmungen 164 – des Bundesgerichts 188 – der Bundesversammlung 148–155 – der Bundesverwaltung 178 – der Gerichte 122, 123 – der Kantone 48 Organisationen – des gemeinnützigen Wohnungsbaus 108 – für kollektive Sicherheit 140 – internationale 141 – marktmächtige 96 Organismen 118, 120 Ortsbilder 78
+
+##### Art. 196
+
+<sup>1.</sup> Übergangsbestimmung zu Art. 84 (Alpenquerender Transitverkehr)
 
 Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach der Annahme der Volksinitiative zum Schutz des Alpengebietes vor dem Transitverkehr abgeschlossen sein.
 
-2\. Übergangsbestimmung zu Art. 85 (Pauschale Schwerverkehrsabgabe)
+<sup>2.</sup> Übergangsbestimmung zu Art. 85 (Pauschale Schwerverkehrsabgabe)
 
-<sup>1</sup> Der Bund erhebt für die Benützung der dem allgemeinen Verkehr geöffneten <br>Strassen auf in- und ausländischen Motorfahrzeugen und Anhängern mit einem Gesamtgewicht von je über 3,5 t eine jährliche Abgabe.
+<sup>1</sup> Der Bund erhebt für die Benützung der dem allgemeinen Verkehr geöffneten Strassen auf in- und ausländischen Motorfahrzeugen und Anhängern mit einem Gesamtgewicht von je über 3,5 t eine jährliche Abgabe.
 
 <sup>2</sup> Diese Abgabe beträgt:
 
-|  | a. | für Lastwagen und Sattelmotorfahrzeuge von |  |  |
-|---|---|---|---|---|
-|  |  | – | über 3,5 bis 12 t | Fr. 650 |
-|  |  | – | über 12 bis 18 t | Fr. 2000 |
-|  |  | – | über 18 bis 26 t | Fr. 3000 |
-|  |  | – | über 26 t | Fr. 4000 |
-|  | b. | für Anhänger von |  |  |
-|  |  | – | über 3,5 bis 8 t | Fr. 650 |
-|  |  | – | über 8 bis 10 t | Fr. 1500 |
-|  |  | – | von über 10 t | Fr. 2000 |
-|  | c. | für Gesellschaftswagen | Fr. 650 |  |
+- a. für Lastwagen und Sattelmotorfahrzeuge von
+
+| – | über 3,5 bis 12 t | Fr.   650 |
+|---|---|---|
+| – | über 12 bis 18 t | Fr. 2000 |
+| – | über 18 bis 26 t | Fr. 3000 |
+| – | über 26 t | Fr. 4000 |
+| b. | für Anhänger von |
+| – | über 3,5 bis 8 t | Fr.   650 |
+| – | über 8 bis 10 t | Fr. 1500 |
+| – | von über 10 t | Fr. 2000 |
+| c. | für Gesellschaftswagen | Fr.   650 |
 
 <sup>3</sup> Die Abgabesätze können in der Form eines Bundesgesetzes angepasst werden, sofern die Strassenverkehrskosten dies rechtfertigen.
 
-<sup>4</sup> Ausserdem kann der Bundesrat die Tarifkategorie ab 12 t nach Absatz 2 auf dem Verordnungsweg an allfällige Änderungen der Gewichtskategorien im Strassenverkehrsgesetz[^art_196-1] anpassen.
+<sup>4</sup> Ausserdem kann der Bundesrat die Tarifkategorie ab 12 t nach Absatz 2 auf dem Verordnungsweg an allfällige Änderungen der Gewichtskategorien im Strassenverkehrsgesetz<sup>10</sup> anpassen.
 
 <sup>5</sup> Der Bundesrat bestimmt für Fahrzeuge, die nicht das ganze Jahr in der Schweiz im Verkehr stehen, entsprechend abgestufte Abgabesätze; er berücksichtigt den Erhebungsaufwand.
 
@@ -1702,11 +1679,11 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 
 <sup>8</sup> Diese Bestimmung gilt bis zum Inkrafttreten des Schwerverkehrsabgabegesetzes vom 19. Dezember 1997.
 
-3\. Übergangsbestimmung zu Art. 87 (Eisenbahnen und weitere Verkehrsträger)
+<sup>3.</sup> Übergangsbestimmung zu Art. 87 (Eisenbahnen und weitere Verkehrsträger)
 
-<sup>1</sup>Die Eisenbahngrossprojekte umfassen die Neue Eisenbahn-Alpentransversale (NEAT), BAHN 2000, den Anschluss der Ost- und Westschweiz an das europäische Eisenbahn-Hochleistungsnetz sowie die Verbesserung des Lärmschutzes entlang der Eisenbahnstrecken durch aktive und passive Massnahmen.
+<sup>1</sup> Die Eisenbahngrossprojekte umfassen die Neue Eisenbahn-Alpentransversale (NEAT), BAHN 2000, den Anschluss der Ost- und Westschweiz an das europäische Eisenbahn-Hochleistungsnetz sowie die Verbesserung des Lärmschutzes entlang der Eisenbahnstrecken durch aktive und passive Massnahmen.
 
-<sup>2</sup>Der Bundesrat kann zur Finanzierung der Eisenbahngrossprojekte:
+<sup>2</sup> Der Bundesrat kann zur Finanzierung der Eisenbahngrossprojekte:
 
 - a. den vollen Ertrag der pauschalen Schwerverkehrsabgabe nach Artikel 196 Ziffer 2 bis zur Inkraftsetzung der leistungs- oder verbrauchsabhängigen Schwerverkehrsabgabe nach Artikel 85 verwenden und dafür die Abgabesätze bis um höchstens 100 Prozent erhöhen;
 - b. höchstens zwei Drittel des Ertrags der leistungs- oder verbrauchsabhängigen Schwerverkehrsabgabe nach Artikel 85 verwenden;
@@ -1719,27 +1696,27 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 
 <sup>4</sup> Die vier Eisenbahngrossprojekte gemäss Absatz 1 werden in der Form von Bundesgesetzen beschlossen. Für jedes Grossprojekt als Ganzes sind Bedarf und Ausführungsreife nachzuweisen. Beim NEAT-Projekt bilden die einzelnen Bauphasen Bestandteil des Bundesgesetzes. Die Bundesversammlung bewilligt die erforderlichen Mittel mit Verpflichtungskrediten. Der Bundesrat genehmigt die Bauetappen und bestimmt den Zeitplan.
 
-<sup>5</sup>Diese Bestimmung gilt bis zum Abschluss der Bauarbeiten und der Finanzierung (Rückzahlung der Bevorschussung) der in Absatz 1 erwähnten Eisenbahngrossprojekte.
+<sup>5</sup> Diese Bestimmung gilt bis zum Abschluss der Bauarbeiten und der Finanzierung (Rückzahlung der Bevorschussung) der in Absatz 1 erwähnten Eisenbahngrossprojekte.
 
-4\. Übergangsbestimmung zu Art. 90 (Kernenergie)
+<sup>4.</sup> Übergangsbestimmung zu Art. 90 (Kernenergie)
 
 Bis zum 23. September 2000 werden keine Rahmen-, Bau-, Inbetriebnahme- oder Betriebsbewilligungen für neue Einrichtungen zur Erzeugung von Kernenergie erteilt.
 
-5\. Übergangsbestimmung zu Art. 95 (Privatwirtschaftliche Erwerbstätigkeit)
+<sup>5.</sup> Übergangsbestimmung zu Art. 95 (Privatwirtschaftliche Erwerbstätigkeit)
 
 Bis zum Erlass einer Bundesgesetzgebung sind die Kantone zur gegenseitigen Anerkennung von Ausbildungsabschlüssen verpflichtet.
 
-6\. Übergangsbestimmung zu Art. 102 (Landesversorgung)
+<sup>6.</sup> Übergangsbestimmung zu Art. 102 (Landesversorgung)
 
 <sup>1</sup> Der Bund stellt die Versorgung des Landes mit Brotgetreide und Backmehl sicher.
 
 <sup>2</sup> Diese Übergangsbestimmung bleibt längstens bis zum 31. Dezember 2003 in Kraft.
 
-7\. Übergangsbestimmung zu Art. 103 (Strukturpolitik)
+<sup>7.</sup> Übergangsbestimmung zu Art. 103 (Strukturpolitik)
 
 Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfassung bestehende Regelungen beibehalten, welche zur Sicherung der Existenz bedeutender Teile eines bestimmten Zweigs des Gastgewerbes die Eröffnung von Betrieben vom Bedürfnis abhängig machen.
 
-8\. Übergangsbestimmung zu Art. 106 (Glücksspiele)
+<sup>8.</sup> Übergangsbestimmung zu Art. 106 (Glücksspiele)
 
 <sup>1</sup> Artikel 106 tritt mit dem Inkrafttreten eines neuen Bundesgesetzes über Glücksspiele und Spielbanken in Kraft.
 
@@ -1752,149 +1729,141 @@ Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfass
 - e. Ein Viertel der Roheinnahmen aus dem Spielbetrieb ist dem Bund abzuliefern, der diesen Anteil ohne Anrechnung auf seine eigenen Leistungen den Opfern von Elementarschäden sowie gemeinnützigen Fürsorgeeinrichtungen zuwenden soll.
 - f. Der Bund kann auch in Beziehung auf die Lotterien geeignete Massnahmen treffen.
 
-9\. Übergangsbestimmung zu Art. 110 Abs. 3 (Bundesfeiertag)
+<sup>9.</sup> Übergangsbestimmung zu Art. 110 Abs. 3 (Bundesfeiertag)
 
 <sup>1</sup> Bis zum Inkrafttreten der geänderten Bundesgesetzgebung regelt der Bundesrat die Einzelheiten.
 
-<sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes[^art_196-2] nicht angerechnet.
+<sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes[^art_196-1] nicht angerechnet.
 
-10\. Übergangsbestimmung zu Art. 112 (Alters-, Hinterlassenen- und Invalidenversicherung)
+<sup>10.</sup> Übergangsbestimmung zu Art. 112 (Alters-, Hinterlassenen- und Invalidenversicherung)
 
 Solange die eidgenössische Alters-, Hinterlassenen- und Invalidenversicherung den Existenzbedarf nicht deckt, richtet der Bund den Kantonen Beiträge an die Finanzierung von Ergänzungsleistungen aus.
 
-11\. Übergangsbestimmung zu Art. 113 (Berufliche Vorsorge)
+<sup>11.</sup> Übergangsbestimmung zu Art. 113 (Berufliche Vorsorge)
 
 Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die volle Beitragszeit verfügen, sollen je nach Höhe ihres Einkommens innert 10 bis 20 Jahren nach Inkrafttreten des Gesetzes den gesetzlich vorgeschriebenen Mindestschutz erhalten.
 
-12\. Übergangsbestimmung zu Art. 126 (Haushaltführung)
-
-<sup>1</sup> Die Ausgabenüberschüsse in der Finanzrechnung des Bundes sind durch Einsparungen zu verringern, bis der Rechnungsausgleich im Wesentlichen erreicht ist.
-
-<sup>2</sup> Der Ausgabenüberschuss darf im Rechnungsjahr 1999 5 Milliarden Franken und im Rechnungsjahr 2000 2,5 Milliarden Franken nicht überschreiten; im Rechnungsjahr 2001 muss er auf höchstens 2 Prozent der Einnahmen abgebaut sein.
-
-<sup>3</sup> Wenn es die Wirtschaftslage erfordert, kann die Mehrheit der Mitglieder beider Räte die Fristen nach Absatz 2 durch eine Verordnung um insgesamt höchstens zwei Jahre erstrecken.
-
-<sup>4</sup> Bundesversammlung und Bundesrat berücksichtigen die Vorgaben nach Absatz 2 bei der Erstellung des Voranschlags und des mehrjährigen Finanzplans sowie bei der Behandlung aller Vorlagen mit finanziellen Auswirkungen.
-
-<sup>5</sup> Der Bundesrat nutzt beim Vollzug des Voranschlags die sich bietenden Sparmöglichkeiten. Dazu kann er bereits bewilligte Verpflichtungs- und Zahlungskredite sperren. Gesetzliche Ansprüche und im Einzelfall rechtskräftig zugesicherte Leistungen bleiben vorbehalten.
-
-<sup>6</sup> Werden die Vorgaben nach Absatz 2 verfehlt, so legt der Bundesrat fest, welcher Betrag zusätzlich eingespart werden muss. Zu diesem Zweck:
-
-- a. beschliesst er zusätzliche Einsparungen in seiner Zuständigkeit;
-- b. beantragt er der Bundesversammlung die für zusätzliche Einsparungen notwendigen Änderungen von Gesetzen.
-
-<sup>7</sup> Der Bundesrat bemisst den Gesamtbetrag der zusätzlichen Einsparungen so, dass die Vorgaben mit höchstens zweijähriger Verspätung erreicht werden können. Die Einsparungen sollen sowohl bei den Leistungen an Dritte als auch im bundeseigenen Bereich vorgenommen werden.
-
-<sup>8</sup> Die eidgenössischen Räte beschliessen über die Anträge des Bundesrates in derselben Session und setzen ihren Erlass nach Artikel 165 der Verfassung in Kraft; sie sind an den Betrag der Sparvorhaben des Bundesrates nach Absatz 6 gebunden.
-
-<sup>9</sup> Übersteigt der Ausgabenüberschuss in einem späteren Rechnungsjahr erneut 2 Prozent der Einnahmen, so ist er im jeweils folgenden Rechnungsjahr auf diesen Zielwert abzubauen. Wenn die Wirtschaftslage es erfordert, kann die Bundesversammlung die Frist durch eine Verordnung um höchstens zwei Jahre erstrecken. Im Übrigen richtet sich das Vorgehen nach den Absätzen 4–8.
-
-<sup>10</sup> Diese Bestimmung gilt so lange, bis sie durch verfassungsrechtliche Massnahmen zur Defizit- und Verschuldensbegrenzung abgelöst wird.
+<sup>12.</sup> ...<sup>12</sup>
 
 13\. Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
 
 Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2006 befristet.
 
-14\. Übergangsbestimmung zu Art. 130 (Mehrwertsteuer)
+<sup>14.</sup> Übergangsbestimmung zu Art. 130 (Mehrwertsteuer)
 
 <sup>1</sup> Bis zum Inkrafttreten eines Mehrwertsteuergesetzes werden die Ausführungsbestimmungen durch den Bundesrat erlassen. Für die Ausführungsbestimmungen gelten die folgenden Grundsätze:
 
 - a. Der Steuer unterliegen:
-  - 1. die Lieferungen von Gegenständen und die Dienstleistungen, die ein Unternehmen im Inland gegen Entgelt ausführt (einschliesslich Eigenverbrauch);
-  - 2. die Einfuhr von Gegenständen.
+- 1. die Lieferungen von Gegenständen und die Dienstleistungen, die ein Unternehmen im Inland gegen Entgelt ausführt (einschliesslich Eigenverbrauch);
+- 2. die Einfuhr von Gegenständen.
 - b. Von der Steuer sind, ohne Anspruch auf Vorsteuerabzug, ausgenommen:
-  - 1. die von der Schweizerischen Post im Rahmen der reservierten Dienste erbrachten Leistungen mit Ausnahme der Personenbeförderung;
-  - 2. die Leistungen im Bereich des Gesundheitswesens;
-  - 3. die Leistungen im Bereich der Sozialfürsorge und der sozialen Sicherheit;
-  - 4. die Leistungen im Bereich der Erziehung, des Unterrichts sowie der Kinder- und Jugendbetreuung;
-  - 5. die kulturellen Leistungen;
-  - 6. die Versicherungsumsätze;
-  - 7. die Umsätze im Bereich des Geld- und Kapitalverkehrs mit Ausnahme der Vermögensverwaltung und des Inkassogeschäfts;
-  - 8. die Übertragung, die Vermietung auf Dauer sowie die Verpachtung von Grundstücken;
-  - 9. Wetten, Lotterien und sonstige Glücksspiele;
-  - 10. die Leistungen, die Einrichtungen ohne Gewinnstreben ihren Mitgliedern gegen einen statutarisch festgesetzten Beitrag erbringen;
-  - 11. die Lieferungen von als solchen verwendeten inländischen amtlichen Wertzeichen.
-- Zur Wahrung der Wettbewerbsneutralität oder zur Vereinfachung der Steuererhebung kann die freiwillige Versteuerung von in diesem Buchstaben genannten Umsätzen mit Anspruch auf Vorsteuerabzug zugelassen werden.
-- c. Von der Steuer sind, mit Anspruch auf Vorsteuerabzug, befreit:
-  - 1. die Ausfuhr von Gegenständen und die ins Ausland erbrachten Dienstleistungen;
-  - 2. die mit der Ausfuhr oder Durchfuhr von Gegenständen zusammenhängenden Dienstleistungen.
-- d. Von der Steuerpflicht für die Umsätze im Inland sind ausgenommen:
-  - 1. Unternehmen mit einem jährlichen steuerbaren Gesamtumsatz von nicht mehr als 75 000 Franken;
-  - 2. Unternehmen mit einem jährlichen steuerbaren Gesamtumsatz von nicht mehr als 250 000 Franken, sofern der Steuerbetrag, nach Abzug der Vorsteuer, regelmässig 4000 Franken pro Jahr nicht übersteigt;
-  - 3. Landwirte, Forstwirte und Gärtner, die ausschliesslich Erzeugnisse aus dem eigenen Betrieb liefern, sowie Viehhändler;
-  - 4. Kunstmaler und Bildhauer für die von ihnen persönlich hergestellten Kunstwerke.
-- Zur Wahrung der Wettbewerbsneutralität oder zur Vereinfachung der Steuererhebung kann die freiwillige Unterstellung unter die Steuerpflicht mit Anspruch auf Vorsteuerabzug zugelassen werden.
-- e. Die Steuer beträgt:
-  - 1. 2,0 Prozent auf den Lieferungen und der Einfuhr folgender Gegenstände, die der Bundesrat näher umschreiben kann:
-    - – Wasser in Leitungen,
-    - – Ess- und Trinkwaren, ausgenommen alkoholische Getränke,
-    - – Vieh, Geflügel, Fische,
-    - – Getreide,
-    - – Sämereien, Setzknollen und -zwiebeln, lebende Pflanzen, Stecklinge, Pfropfreiser sowie Schnittblumen und Zweige, auch zu Sträussen, Kränzen und dergleichen gebunden,
-    - – Futtermittel, Silagesäuren, Streumittel, Düngemittel und Pflanzenschutzstoffe,
-    - – Medikamente,
-    - – Zeitungen, Zeitschriften, Bücher und andere Druckerzeugnisse in dem vom Bundesrat zu bestimmenden Ausmass;
-  - 2. 2,0 Prozent auf den Leistungen der Radio- und Fernsehanstalten mit Ausnahme derjenigen mit gewerblichem Charakter;
-  - 3. 6,5 Prozent auf den Lieferungen und der Einfuhr anderer Gegenstände sowie auf allen übrigen der Steuer unterstellten Leistungen.
-- f. Die Steuer wird vom Entgelt berechnet; beim Fehlen eines Entgelts sowie bei der Einfuhr ist der Wert des Gegenstandes oder der Dienstleistung massgebend.
-- g. Die Steuer schuldet:
-  - 1. der Steuerpflichtige, der einen steuerbaren Umsatz bewirkt;
-  - 2. der Empfänger von Dienstleistungen, die aus dem Ausland bezogen werden, sofern deren Gesamtbetrag jährlich 10 000 Franken übersteigt;
-  - 3. der Zollzahlungs- oder Zollmeldepflichtige, der einen Gegenstand einführt.
-- h. Der Steuerpflichtige schuldet die Steuer auf seinem steuerbaren Umsatz; verwendet er die ihm gelieferten Gegenstände und die ihm erbrachten Dienstleistungen für steuerbare Umsätze im In- oder Ausland, so kann er in seiner Steuerabrechnung von der von ihm geschuldeten Steuer als Vorsteuer abziehen:
-  - 1. die von anderen Steuerpflichtigen auf ihn überwälzte und
-  - 2. die auf der Einfuhr von Gegenständen oder auf dem Bezug von Dienstleistungen aus dem Ausland entrichtete Steuer;
-  - 3. 2,0 Prozent des Preises der Urprodukte, die er von nicht steuerpflichtigen Unternehmen nach Buchstabe d Ziffer 3 bezogen hat.
-- Für Ausgaben, die keinen geschäftlichen Charakter haben, besteht kein Vorsteuerabzugsrecht.
-- i. Über die Steuer und die Vorsteuer wird in der Regel vierteljährlich abgerechnet.
-- k. Für die Umsatzbesteuerung von Münz- und Feingold sowie von Gegenständen, die bereits einer fiskalischen Sonderbelastung unterliegen, können abweichende Bestimmungen erlassen werden.
-- l. Vereinfachungen können angeordnet werden, wenn sich daraus weder auf die Steuereinnahmen noch auf die Wettbewerbsverhältnisse in wesentlichem Ausmass Auswirkungen ergeben und sofern dadurch die Steuerabrechnung für andere Steuerpflichtige nicht übermässig erschwert wird.
-- m. Steuerhinterziehung und Steuergefährdung werden analog dem übrigen Steuerstrafrecht des Bundes bestraft.
-- n. Die in Artikel 7 des Bundesgesetzes über das Verwaltungsstrafrecht[^art_196-3] für die Strafbarkeit der Geschäftsbetriebe vorgesehene Sonderordnung kann auch auf Fälle angewendet werden, in denen eine Busse von mehr als 5000 Franken in Betracht kommt.
+- 1. die von der Schweizerischen Post im Rahmen der reservierten Dienste erbrachten Leistungen mit Ausnahme der Personenbeförderung;
+- 2. die Leistungen im Bereich des Gesundheitswesens;
+- 3. die Leistungen im Bereich der Sozialfürsorge und der sozialen Sicherheit;
+- 4. die Leistungen im Bereich der Erziehung, des Unterrichts sowie der Kinder- und Jugendbetreuung;
+- 5. die kulturellen Leistungen;
+- 6. die Versicherungsumsätze; 7. die Umsätze im Bereich des Geld- und Kapitalverkehrs mit Ausnahme der Vermögensverwaltung und des Inkassogeschäfts;
+- 8. die Übertragung, die Vermietung auf Dauer sowie die Verpachtung von Grundstücken;
+- 9. Wetten, Lotterien und sonstige Glücksspiele;
+- 10. die Leistungen, die Einrichtungen ohne Gewinnstreben ihren Mitgliedern gegen einen statutarisch festgesetzten Beitrag erbringen;
+- 11. die Lieferungen von als solchen verwendeten inländischen amtlichen Wertzeichen.
+
+Zur Wahrung der Wettbewerbsneutralität oder zur Vereinfachung der Steuererhebung kann die freiwillige Versteuerung von in diesem Buchstaben genannten Umsätzen mit Anspruch auf Vorsteuerabzug zugelassen werden.
+
+c. Von der Steuer sind, mit Anspruch auf Vorsteuerabzug, befreit:
+
+- 1. die Ausfuhr von Gegenständen und die ins Ausland erbrachten Dienstleistungen;
+- 2. die mit der Ausfuhr oder Durchfuhr von Gegenständen zusammenhängenden Dienstleistungen.
+
+d. Von der Steuerpflicht für die Umsätze im Inland sind ausgenommen:
+
+- 1. Unternehmen mit einem jährlichen steuerbaren Gesamtumsatz von nicht mehr als 75 000 Franken;
+- 2. Unternehmen mit einem jährlichen steuerbaren Gesamtumsatz von nicht mehr als 250 000 Franken, sofern der Steuerbetrag, nach Abzug der Vorsteuer, regelmässig 4000 Franken pro Jahr nicht übersteigt;
+- 3. Landwirte, Forstwirte und Gärtner, die ausschliesslich Erzeugnisse aus dem eigenen Betrieb liefern, sowie Viehhändler;
+- 4. Kunstmaler und Bildhauer für die von ihnen persönlich hergestellten Kunstwerke.
+
+Zur Wahrung der Wettbewerbsneutralität oder zur Vereinfachung der Steuererhebung kann die freiwillige Unterstellung unter die Steuerpflicht mit Anspruch auf Vorsteuerabzug zugelassen werden.
+
+e. Die Steuer beträgt:
+
+- 1. 2,0 Prozent auf den Lieferungen und der Einfuhr folgender Gegenstände, die der Bundesrat näher umschreiben kann: – Wasser in Leitungen, – Ess- und Trinkwaren, ausgenommen alkoholische Getränke, – Vieh, Geflügel, Fische, – Getreide, – Sämereien, Setzknollen und -zwiebeln, lebende Pflanzen, Stecklinge, Pfropfreiser sowie Schnittblumen und Zweige, auch zu Sträussen, Kränzen und dergleichen gebunden, – Futtermittel, Silagesäuren, Streumittel, Düngemittel und Pflanzenschutzstoffe, – Medikamente, – Zeitungen, Zeitschriften, Bücher und andere Druckerzeugnisse in dem vom Bundesrat zu bestimmenden Ausmass;
+- 2. 2,0 Prozent auf den Leistungen der Radio- und Fernsehanstalten mit Ausnahme derjenigen mit gewerblichem Charakter;
+- 3. 6,5 Prozent auf den Lieferungen und der Einfuhr anderer Gegenstände sowie auf allen übrigen der Steuer unterstellten Leistungen.
+
+f. Die Steuer wird vom Entgelt berechnet; beim Fehlen eines Entgelts sowie bei der Einfuhr ist der Wert des Gegenstandes oder der Dienstleistung massgebend.
+
+g. Die Steuer schuldet:
+
+- 1. der Steuerpflichtige, der einen steuerbaren Umsatz bewirkt;
+- 2. der Empfänger von Dienstleistungen, die aus dem Ausland bezogen werden, sofern deren Gesamtbetrag jährlich 10 000 Franken übersteigt;
+- 3. der Zollzahlungs- oder Zollmeldepflichtige, der einen Gegenstand einführt.
+
+h. Der Steuerpflichtige schuldet die Steuer auf seinem steuerbaren Umsatz; verwendet er die ihm gelieferten Gegenstände und die ihm erbrachten Dienstleistungen für steuerbare Umsätze im In- oder Ausland, so kann er in seiner Steuerabrechnung von der von ihm geschuldeten Steuer als Vorsteuer abziehen:
+
+- 1. die von anderen Steuerpflichtigen auf ihn überwälzte und
+- 2. die auf der Einfuhr von Gegenständen oder auf dem Bezug von Dienstleistungen aus dem Ausland entrichtete Steuer;
+- 3. 2,0 Prozent des Preises der Urprodukte, die er von nicht steuerpflichtigen Unternehmen nach Buchstabe d Ziffer 3 bezogen hat.
+
+Für Ausgaben, die keinen geschäftlichen Charakter haben, besteht kein Vorsteuerabzugsrecht.
+
+i. Über die Steuer und die Vorsteuer wird in der Regel vierteljährlich abgerechnet.
+
+k. Für die Umsatzbesteuerung von Münz- und Feingold sowie von Gegenständen, die bereits einer fiskalischen Sonderbelastung unterliegen, können abweichende Bestimmungen erlassen werden.
+
+l. Vereinfachungen können angeordnet werden, wenn sich daraus weder auf die Steuereinnahmen noch auf die Wettbewerbsverhältnisse in wesentlichem Ausmass Auswirkungen ergeben und sofern dadurch die Steuerabrechnung für andere Steuerpflichtige nicht übermässig erschwert wird.
+
+m. Steuerhinterziehung und Steuergefährdung werden analog dem übrigen Steuerstrafrecht des Bundes bestraft. Die in Artikel 7 des Bundesgesetzes über das Verwaltungsstrafrecht[^art_196-2] für die
+
+- n. Strafbarkeit der Geschäftsbetriebe vorgesehene Sonderordnung kann auch auf Fälle angewendet werden, in denen eine Busse von mehr als 5000 Franken in Betracht kommt.
 
 <sup>2</sup> Während der ersten fünf Jahre nach Einführung der Mehrwertsteuer werden pro Jahr 5 Prozent des Ertrages dieser Steuer für die Prämienverbilligung in der Krankenversicherung zu Gunsten unterer Einkommensschichten verwendet. Die Bundesversammlung beschliesst, wie dieser zweckgebundene Anteil der Mehrwertsteuer nach Ablauf dieser Frist weiterzuverwenden ist.
 
-<sup>3</sup> Für bestimmte im Inland erbrachte Tourismusleistungen kann der Bund im Gesetz einen tieferen Satz der Mehrwertsteuer festlegen, sofern diese Dienstleistungen in erheblichem Ausmass durch Ausländer konsumiert werden und die Wettbewerbsfähigkeit es erfordert[^art_196-4].
+<sup>3</sup> Für bestimmte im Inland erbrachte Tourismusleistungen kann der Bund im Gesetz einen tieferen Satz der Mehrwertsteuer festlegen, sofern diese Dienstleistungen in erheblichem Ausmass durch Ausländer konsumiert werden und die Wettbewerbsfähigkeit es erfordert[^art_196-3].
 
 <sup>4</sup> Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2006 befristet.
 
-15\. Übergangsbestimmung zu Art. 131 (Biersteuer)
+<sup>15.</sup> Übergangsbestimmung zu Art. 131 (Biersteuer)
 
 Die Biersteuer wird bis zum Erlass eines Bundesgesetzes nach dem bisherigen Recht erhoben.
 
-16\. Übergangsbestimmung zu Art. 132 (Kantonsanteil an der Verrechnungssteuer)
+<sup>16.</sup> Übergangsbestimmung zu Art. 132 (Kantonsanteil an der Verrechnungssteuer)
 
 Bis zur Neuordnung des Finanzausgleichs unter den Kantonen beträgt der Kantonsanteil am Ertrag der Verrechnungssteuer 12 Prozent. Liegt der Satz der Verrechnungssteuer über 30 Prozent, so beträgt der Kantonsanteil 10 Prozent.
 
-Datum des Inkrafttretens: 1. Januar 2000[^art_196-5]
+[^art_196-1]: SR 822.11 Die UeB zu Art. 126 (Haushaltführung) ist heute gegenstandslos.
+[^art_196-2]: SR 313.0
+[^art_196-3]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 2 des BG vom 2. Sept. 1999 über die Mehrwertsteuer, in der Fassung des 23. Dez. 1999 (SR 641.20). Danach beträgt der Sondersatz für Beherbergungsleistungen ab 1. Jan. 2001 3,6% und gilt bis zum 31. Dez. 2003. BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
 
-[^art_196-1]: SR 741.01
-[^art_196-2]: SR 822.11
-[^art_196-3]: SR 313.0
-[^art_196-4]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. den Bundesbeschluss vom 22. März 1996 über einen Sondersatz der Mehrwertsteuer für Beherbergungsleistungen (AS 1996 2379). Danach beträgt der Sondersatz für Beherbergungsleistungen ab 1. Okt. 1996 3% und gilt bis zum 31. Dez. 2001.
-[^art_196-5]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
-
-## Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
+#### Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 
 II
 
-1 Die Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874[^schlussbestimmungen_des_bundesbeschlusse-1] wird aufgehoben.
+<sup>1</sup> Die Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874[^schlussbestimmungen_des_bundesbeschlusse-1] wird aufgehoben.
 
-2 Die folgenden Bestimmungen der Bundesverfassung, die in Gesetzesrecht zu überführen sind, gelten weiter bis zum Inkrafttreten der entsprechenden gesetzlichen Bestimmungen:
+<sup>2</sup> Die folgenden Bestimmungen der Bundesverfassung, die in Gesetzesrecht zu überführen sind, gelten weiter bis zum Inkrafttreten der entsprechenden gesetzlichen Bestimmungen:
 
-- a. *Art. 32**quater**Abs. 6*[^schlussbestimmungen_des_bundesbeschlusse-2]
-- Das Hausieren mit geistigen Getränken sowie ihr Verkauf im Umherziehen sind untersagt.
-- b. *Art. 36**quinquies**Abs. 1 erster Satz, 2 zweiter - letzter Satz und 4 zweiter Satz*[^schlussbestimmungen_des_bundesbeschlusse-3]
-- 1 Der Bund erhebt für die Benützung der Nationalstrassen erster und zweiter Klasse auf in- und ausländischen Motorfahrzeugen und Anhängern bis zu einem Gesamtgewicht von je 3,5 Tonnen eine jährliche Abgabe von 40 Franken. ...
-- 2 ... Der Bundesrat kann bestimmte Fahrzeuge von der Abgabe befreien und Sonderregelungen treffen, insbesondere für Fahrten im Grenzbereich. Dadurch dürfen im Ausland immatrikulierte Fahrzeuge nicht besser gestellt werden als schweizerische. Der Bundesrat kann für Übertretungen Bussen vorsehen. Die Kantone ziehen die Abgabe für die im Inland immatrikulierten Fahrzeuge ein und überwachen die Einhaltung der Vorschriften bei allen Fahrzeugen.
-- 4 ... Das Gesetz kann die Abgabe auf weitere Fahrzeugkategorien, die nicht der Schwerverkehrsabgabe unterstehen, ausdehnen.
-- c. *Art. 121**bis**Abs. 1, 2 und Abs. 3 erster und zweiter Satz*[^schlussbestimmungen_des_bundesbeschlusse-4]
-- 1 Beschliesst die Bundesversammlung einen Gegenentwurf, so werden den Stimmberechtigten auf dem gleichen Stimmzettel drei Fragen vorgelegt. Jeder Stimmberechtigte kann uneingeschränkt erklären:
-  - 1. ob er das Volksbegehren dem geltenden Recht vorziehe;
-  - 2. ob er den Gegenentwurf dem geltenden Recht vorziehe;
-  - 3. welche der beiden Vorlagen in Kraft treten soll, falls Volk und Stände beide Vorlagen dem geltenden Recht vorziehen sollten.
-- 2 Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen fallen ausser Betracht.
-- 3 Werden sowohl das Volksbegehren als auch der Gegenentwurf angenommen, so entscheidet das Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage mehr Volks- und mehr Standesstimmen erzielt. ...
+- a. Art. 32<sup>quater</sup> Abs. 6 [^schlussbestimmungen_des_bundesbeschlusse-2]
+
+Das Hausieren mit geistigen Getränken sowie ihr Verkauf im Umherziehen sind untersagt.
+
+- b. Art. 36<sup>quinquies</sup> Abs. 1 erster Satz, 2 zweiter - letzter Satz  und 4 zweiter Satz[^schlussbestimmungen_des_bundesbeschlusse-3]
+
+<sup>1</sup> Der Bund erhebt für die Benützung der Nationalstrassen erster und zweiter Klasse auf in- und ausländischen Motorfahrzeugen und Anhängern bis zu einem Gesamtgewicht von je 3,5 Tonnen eine jährliche Abgabe von 40 Franken. ...
+
+<sup>2</sup> ... Der Bundesrat kann bestimmte Fahrzeuge von der Abgabe befreien und Sonderregelungen treffen, insbesondere für Fahrten im Grenzbereich. Dadurch dürfen im Ausland immatrikulierte Fahrzeuge nicht besser gestellt werden als schweizerische. Der Bundesrat kann für Übertretungen Bussen vorsehen. Die Kantone ziehen die Abgabe für die im Inland immatrikulierten Fahrzeuge ein und überwachen die Einhaltung der Vorschriften bei allen Fahrzeugen.
+
+<sup>4</sup> ... Das Gesetz kann die Abgabe auf weitere Fahrzeugkategorien, die nicht der Schwerverkehrsabgabe unterstehen, ausdehnen.
+
+- c. Art. 121<sup>bis</sup> Abs. 1, 2 und Abs. 3 erster und zweiter Satz<sup>19</sup>
+
+<sup>1</sup> Beschliesst die Bundesversammlung einen Gegenentwurf, so werden den Stimmberechtigten auf dem gleichen Stimmzettel drei Fragen vorgelegt. Jeder Stimmberechtigte kann uneingeschränkt erklären:
+
+- 1. ob er das Volksbegehren dem geltenden Recht vorziehe;
+- 2. ob er den Gegenentwurf dem geltenden Recht vorziehe; 3. welche der beiden Vorlagen in Kraft treten soll, falls Volk und Stände beide Vorlagen dem geltenden Recht vorziehen sollten.
+
+<sup>2</sup> Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen fallen ausser Betracht.
+
+<sup>3</sup> Werden sowohl das Volksbegehren als auch der Gegenentwurf angenommen, so entscheidet das Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage mehr Volks- und mehr Standesstimmen erzielt. ...
 
 III
 
@@ -1902,486 +1871,57 @@ III
 
 IV
 
-1 Dieser Beschluss wird Volk und Ständen zur Abstimmung unterbreitet.
+<sup>1</sup> Dieser Beschluss wird Volk und Ständen zur Abstimmung unterbreitet.
 
-2 Die Bundesversammlung bestimmt das Inkrafttreten.
+<sup>2</sup> Die Bundesversammlung bestimmt das Inkrafttreten.
 
-Sachverzeichnis
+[^schlussbestimmungen_des_bundesbeschlusse-1]: [BS 1 3; AS 1949 1511, 1951 606, 1957 1027, 1958 362 768 770, 1959 224 912, 1961 476, 1962 749 1637 1804, 1964 97, 1966 1672, 1969 1249, 1970 1649, 1971 325 905 907, 1972 1481 1484, 1973 429 1051 1455, 1974 721, 1975 1205, 1976 713 715 2003, 1977 807 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150, 151 658 659 1025 1026 1648, 1987 282 1125, 1988 352, 1991 246 247 1122, 1992 1578 1579, 1993 3040 3041, 1994 258 263 265 267 1096 1097 1099 1101, 1995 1455, 1996 1490 1491 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+[^schlussbestimmungen_des_bundesbeschlusse-2]: Art. 105
+[^schlussbestimmungen_des_bundesbeschlusse-3]: Art. 86 Abs. 2 Art. 139 Abs. 6
 
-Die arabische Zahlen beziehen sich auf die Artikelnummern, römische Ziffern auf die Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998.
+#### Sachverzeichnis
 
-Die Hinweise sind bloss informell und haben keine rechtliche Verbindlichkeit.
-
-A
-
-Aargau 1
-
-Abgaben
-
-- – grundlegende Bestimungen über 164
-- – konjunkturstabilisierende Zuschläge auf 100
-- – anstelle von Militär- und Ersatzdienst (Wehrpflichtersatz) 59
-- – Nationalstrassenbenützung 86, Ziff. II
-- – Schwerverkehr 85, 196 Ziff. 2
-- – Spielbanken 106
-- – Steuern 127–134
-- – Wassernutzung 76
-
-Abgeordnete
-
-- – des Volkes 149
-- – der Kantone 150
-
-Abschluss von völkerrechtlichen Verträgen 166
-
-Abstammung 38
-
-Abstimmungen
-
-- – des Bundes 136
-- – obligatorisches Referendum 140
-- – fakultatives Referendum 141
-- – über dringlich erklärte Bundesgesetze 165
-- – über Initiativen 138, 139
-
-Adoption 38
-
-Agglomerationen 50
-
-Aktivdienst 173, 185
-
-Alkohol 105
-
-Alkoholkonsum 105
-
-Allgemeinverbindlicherklärung
-
-- – von Rahmenmietverträgen 109
-- – von Gesamtarbeitsverträgen 110
-
-Alpen
-
-- – Beiträge für Alpenstrassen 86
-- – Schutz vor Transitverkehr 84, 196 Ziff. 1
-
-Alter 8, 41
-
-Alters-, Hinterlassenen- und Invalidenvorsorge 111
-
-Alters-, Hinterlassenen- und Invalidenversicherung 112, 130, 196 <br>Ziff. 10
-
-Altersjahr 136
+Die arabische Zahlen beziehen sich auf die Artikelnummern, römische Ziffern auf die Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998. Die Hinweise sind bloss informell und haben keine rechtliche Verbindlichkeit.
 
 Amnestie 173
 
-Amt, Unvereinbarkeiten mit einem 144
+#### A
 
-Amtshilfe 44
+Amt, Unvereinbarkeiten mit einem 144 Aargau 1 Amtshilfe 44 Abgaben – grundlegende Bestimungen über 164 Amtsdauer – konjunkturstabilisierende Zuschläge auf – Nationalrat, Bundesrat, Bundeskanzler, 100 Bundeskanzlerin, Bundesrichter, Bundes- – anstelle von Militär- und Ersatzdienst richterin 145 (Wehrpflichtersatz) 59 – Ratspräsidenten 152 – Nationalstrassenbenützung 86, Ziff. II Amtssprachen – Schwerverkehr 85, 196 Ziff. 2 – des Bundes 70 – Spielbanken 106 – der Kantone 70 – Steuern 127–134 Änderung – Wassernutzung 76 – der Bundesverfassung 140 Abgeordnete – im Bestand der Kantone 53 – des Volkes 149 Anerkennung von Ausbildungsabschlüssen – der Kantone 150 95, 196 Ziff. 5 Abschluss von völkerrechtlichen Verträgen Anfechtbarkeit missbräuchlicher Kündi- 166 gungen 109 Abstammung 38 Angehörige, Benachrichtigung 31 Abstimmungen Angelegenheiten, auswärtige 54, 184 – des Bundes 136 – obligatorisches Referendum 140 Anhänger 196 Ziff. 2, Ziff. II – fakultatives Referendum 141 Anklage 32 – über dringlich erklärte Bundesgesetze 165 Anlagen – über Initiativen 138, 139 – in Mooren 78 Adoption 38 – Energieverbrauch von 89 Agglomerationen 50 Anpassung von Revisionsvorlagen Ziff. III Aktivdienst 173, 185 Anregung, allgemeine 139, 140 Alkohol 105 Ansprüche auf staatliche Leistung 41 Alkoholkonsum 105 Antragsrecht 160 Allgemeinverbindlicherklärung Appenzell – von Rahmenmietverträgen 109 – Ausserrhoden 1 – von Gesamtarbeitsverträgen 110 – Innerrhoden 1 Alpen Arbeit 8, 41, 110, 196 Ziff. 9 – Beiträge für Alpenstrassen 86 Arbeit, ausserschulische 67 – Schutz vor Transitverkehr 84, 196 Ziff. 1 Arbeitgeber, Arbeitgeberinnen 28, 110, Alter 8, 41 111, 112, 113, 114 Alters-, Hinterlassenen- und Invaliden- Arbeitnehmer, Arbeitnehmerinnen 28, 110, vorsorge 111 111, 112, 113, 114 Alters-, Hinterlassenen- und Invalidenver- Arbeitsbeschaffung 100 sicherung 112, 130, 196 Ziff. 10 Arbeitsbeziehungen 28 Altersjahr 136 Arbeitsfrieden 28 Arbeitslosenfürsorge 114 Ausrottung, Schutz bedrohter Arten vor 78
 
-Amtsdauer
+Arbeitslosenversicherung 114 Ausrüstung der Armee 60
 
-- – Nationalrat, Bundesrat, Bundeskanzler, Bundeskanzlerin, Bundesrichter, Bundesrichterin 145
-- – Ratspräsidenten 152
+Arbeitslosigkeit 41, 100, 114 Ausschaffung 25
 
-Amtssprachen
+Arbeitsvermittlung 110 Aussenpolitik 54, 55, 166
 
-- – des Bundes 70
-- – der Kantone 70
+Armee 58, 173 Aussenwirtschaft 100
 
-Änderung
+Armut in der Welt 54 Aussenwirtschaftspolitik 101
 
-- – der Bundesverfassung 140
-- – im Bestand der Kantone 53
+Arten, bedrohte 78 Ausserhumanbereich der Gentechnologie 120 Artenvielfalt 79 Äusserungen in den Räten 162 Asyl 121 Aussperrung 28 Aufenthalt 121 Ausübung Aufgaben – politischer Rechte 39 – staatliche 35 – einer Erwerbstätigkeit 27 – regionale 48 Auswärtige Angelegenheiten 54 Aufgabenteilung zwischen Bund und Kantonen 3, 54–135 Ausweisung 25
 
-Anerkennung von Ausbildungsabschlüssen 95, 196 Ziff. 5
+Aufgebot der Armee 173, 185 Autobahnvignette 86, Ziff. II
 
-Anfechtbarkeit missbräuchlicher Kündigungen 109
+Aufhebung der Bundesverfassung vom Automobilsteuer 131 29. Mai 1874 Ziff. II Autonomie Aufrechterhaltung der öffentlichen Ord- – der Kantone 3, 43, 47 nung 52, 58 – in der Programmgestaltung 93
 
-Angehörige, Benachrichtigung 31
+Aufsicht – über Bundesverwaltung 187
 
-Angelegenheiten, auswärtige 54, 184
+#### B
 
-Anhänger 196 Ziff. 2, Ziff. II
+– über Schulen 62 Backmehl 196 Ziff. 6 Aufsichtskommissionen 169 Bahn 2000 196 Ziff. 3 Aufträge an den Bundesrat 171 Banken 98 Ausbildung Sozialziel 41 Banknoten 99 Ausbildungsabschluss 95, 196 Ziff. 5 Basel Ausbildungsbeihilfen 66 – Landschaft 1 – Berufsbildung 63 – Stadt 1 – Grundschulunterricht 62 – im Sport 68 Bauernbetriebe 104 – in der Armee 60 Baurationalisierung 108 – in Kunst und Musik 69 Bedrohungen 58, 102 – landwirtschaftliche 104 – wissenschaftliche 95, 196 Ziff. 5 Bedürfnisklausel im Gastgewerbe 196 Ziff. 7 Ausfuhr von Kriegsmaterial 107 Bedürftige 108, 115 Ausgaben – allgemein 126, 167 Befruchtung 119 – erforderliches Mehr für 159 Begnadigung 157, 173 Ausgabenpolitik 100 Behandlung, grausame, unmenschliche oder Auskunftsrechte der Kommissionen 153 erniedrigende 10, 25 Ausland 54–56, 166, 184 Behinderte 8, 108 Ausländer, Ausländerin 121 Behinderung 8 Auslandschweizer, Auslandschweizerinnen Behörden 40 – ausländische 56 – des Bundes 143–191 Auslieferung 25 – zivile 58 Ausnahmegerichte 30 Beistand von Bund und Kantonen 44 Ausreise 24, 121 Beitragszeit in der beruflichen Vorsorge 196 Beziehungen Ziff. 11 – zum Ausland 54, 166 – zwischen Bund und Kantonen 44–49, Beitritt zu Organisationen und 172, 186 Gemeinschaften 140 Biersteuer 131, 196 Ziff. 15 Bekleidung in der Armee 60 Bildung 41, 62–68, 93 Bemessung von Steuern 127, 129 Bildungsanstalten 63 Benachrichtigung der Angehörigen 31 Boden 75 Benachteiligung 8 Bodenveränderungen in Mooren 78 Benützbarkeit der Nationalstrassen 83 Börsenwesen 98 Benützung der Strassen 85, 86, 196 Ziff. 2, Ziff. II Brennstoffe, Beförderung in Rohrleitungen 91 Beratung, landwirtschaftliche 104 Briefverkehr 13 Berggebiete 50, 85, 135 Brotgetreide 196 Ziff. 6 Bericht des Bundesrats 187 Bund Bern 1 – allgemein (Präambel), 1 Berufe – Verhältnis zwischen Bund und Kantonen – allgemein 95, 196 Ziff. 5, 3, 42-53 – Förderung der 103, 196 Ziff. 7 – Zuständigkeiten 54–125 – Berufswahl 27 – Zweck 2 Berufsbildung 63 Bundesbehörden 143–191 Berufsverbände 97 Bundesbeschluss Beschaffung – Erlassformen 163 – fakultatives Referendum 141 – von Kriegsmaterial 107 – von Land 108 Bundesfeiertag 110, 196 Ziff. 9 Beschluss der Bundesversammlung 156 Bundesgarantien 51–53 Beschwerdeinstanz für Programm- Bundesgericht beschwerden 93 – allgemein 188–191 – als einzige Instanz 32 Beschwerden an den Bundesrat 187 Bundesgesetz Besiedlung 75, 104 – dringlich erklärtes 140, 141, 165 Bestand der Kantone 53 – Erlassformen 163, 164 Besteuerung – fakultatives Referendum 141 – Grundsätze der 127 – Massgeblichkeit 191 – Ausschluss der  134 – obligatorisches Referendum 140 Bestimmungen, rechtsetzende 163, 164 Bundeskanzlei 179 Bestrafung, grausame, unmenschliche oder Bundeskanzler, Bundeskanzlerin erniedrigende 10, 25 – Amtsdauer 145 – Wahl 168 Betagte 108 Bundespräsident, Bundespräsidentin 176 Betäubungsmittel 118 Bundesrat Betreuung 12 – Amtsdauer 145 Betriebe, bäuerliche 104 – Antragsrecht 160 Beurteilung – Organisation und Verfahren 174–179 – durch höheres Gericht 32 – Unvereinbarkeiten 144 – durch richterliche Behörde 29 – Wahl 168, 175 – Zuständigkeiten 180–187 Bevölkerung – Schutz der 57, 58 Bundesrecht – Statistik 65 – Durchführung und Einhaltung 186 – Vorrang 49 Bewegungsfreiheit 10 Bundesrichter, Bundesrichterinnen – Amtsdauer 145 – Unvereinbarkeiten 144 – Wahl 168
 
-Anklage 32
+Bundessteuern – Grundsätze 127 – direkte  128, 196 Ziff. 13 – indirekte 85,  106, 130–132, 196 Ziff. 2, 14, 15
 
-Anlagen
-
-- – in Mooren 78
-- – Energieverbrauch von 89
-
-Anpassung von Revisionsvorlagen Ziff. III
-
-Anregung, allgemeine 139, 140
-
-Ansprüche auf staatliche Leistung 41
-
-Antragsrecht 160
-
-Appenzell
-
-- – Ausserrhoden 1
-- – Innerrhoden 1
-
-Arbeit 8, 41, 110, 196 Ziff. 9
-
-Arbeit, ausserschulische 67
-
-Arbeitgeber, Arbeitgeberinnen 28, 110, 111, 112, 113, 114
-
-Arbeitnehmer, Arbeitnehmerinnen 28, 110, 111, 112, 113, 114
-
-Arbeitsbeschaffung 100
-
-Arbeitsbeziehungen 28
-
-Arbeitsfrieden 28
-
-Arbeitslosenfürsorge 114
-
-Arbeitslosenversicherung 114
-
-Arbeitslosigkeit 41, 100, 114
-
-Arbeitsvermittlung 110
-
-Armee 58, 173
-
-Armut in der Welt 54
-
-Arten, bedrohte 78
-
-Artenvielfalt 79
-
-Asyl 121
-
-Aufenthalt 121
-
-Aufgaben
-
-- – staatliche 35
-- – regionale 48
-
-Aufgabenteilung zwischen Bund und Kantonen 3, 54–135
-
-Aufgebot der Armee 173, 185
-
-Aufhebung der Bundesverfassung vom 29. Mai 1874 Ziff. II
-
-Aufrechterhaltung der öffentlichen Ordnung 52, 58
-
-Aufsicht
-
-- – über Bundesverwaltung 187
-- – über Schulen 62
-
-Aufsichtskommissionen 169
-
-Aufträge an den Bundesrat 171
-
-Ausbildung Sozialziel 41
-
-Ausbildungsabschluss 95, 196 Ziff. 5
-
-Ausbildungsbeihilfen 66
-
-- – Berufsbildung 63
-- – Grundschulunterricht 62
-- – im Sport 68
-- – in der Armee 60
-- – in Kunst und Musik 69
-- – landwirtschaftliche 104
-- – wissenschaftliche 95, 196 Ziff. 5
-
-Ausfuhr von Kriegsmaterial 107
-
-Ausgaben
-
-- – allgemein 126, 167, 196 Ziff. 12
-- – erforderliches Mehr für 159
-
-Ausgabenpolitik 100
-
-Ausgabenüberschuss 196 Ziff. 12
-
-Auskunftsrechte der Kommissionen 153
-
-Ausland 54–56, 166, 184
-
-Ausländer, Ausländerin 121
-
-Auslandschweizer, Auslandschweizerinnen 40
-
-Auslieferung 25
-
-Ausnahmegerichte 30
-
-Ausreise 24, 121
-
-Ausrottung, Schutz bedrohter Arten vor 78
-
-Ausrüstung der Armee 60
-
-Ausschaffung 25
-
-Aussenpolitik 54, 55, 166
-
-Aussenwirtschaft 100
-
-Aussenwirtschaftspolitik 101
-
-Ausserhumanbereich der Gen- <br>technologie 120
-
-Äusserungen in den Räten 162
-
-Aussperrung 28
-
-Ausübung
-
-- – politischer Rechte 39
-- – einer Erwerbstätigkeit 27
-
-Auswärtige Angelegenheiten 54
-
-Ausweisung 25
-
-Autobahnvignette 86, Ziff. II
-
-Automobilsteuer 131
-
-Autonomie
-
-- – der Kantone 3, 43, 47
-- – in der Programmgestaltung 93
-
-B
-
-Backmehl 196 Ziff. 6
-
-Bahn 2000 196 Ziff. 3
-
-Banken 98
-
-Banknoten 99
-
-Basel
-
-- – Landschaft 1
-- – Stadt 1
-
-Bauernbetriebe 104
-
-Baurationalisierung 108
-
-Bedrohungen 58, 102
-
-Bedürfnisklausel im Gastgewerbe 196 <br>Ziff. 7
-
-Bedürftige 108, 115
-
-Befruchtung 119
-
-Begnadigung 157, 173
-
-Behandlung, grausame, unmenschliche oder erniedrigende 10, 25
-
-Behinderte 8, 108
-
-Behinderung 8
-
-Behörden
-
-- – ausländische 56
-- – des Bundes 143–191
-- – zivile 58
-
-Beistand von Bund und Kantonen 44
-
-Beitragszeit in der beruflichen Vorsorge 196 Ziff. 11
-
-Beitritt zu Organisationen und Gemeinschaften 140
-
-Bekleidung in der Armee 60
-
-Bemessung von Steuern 127, 129
-
-Benachrichtigung der Angehörigen 31
-
-Benachteiligung 8
-
-Benützbarkeit der Nationalstrassen 83
-
-Benützung der Strassen 85, 86, 196 Ziff. 2, Ziff. II
-
-Beratung, landwirtschaftliche 104
-
-Berggebiete 50, 85, 135
-
-Bericht des Bundesrats 187
-
-Bern 1
-
-Berufe
-
-- – allgemein 95, 196 Ziff. 5,
-- – Förderung der 103, 196 Ziff. 7
-- – Berufswahl 27
-
-Berufsbildung 63
-
-Berufsverbände 97
-
-Beschaffung
-
-- – von Kriegsmaterial 107
-- – von Land 108
-
-Beschluss der Bundesversammlung 156
-
-Beschwerdeinstanz für Programmbeschwerden 93
-
-Beschwerden an den Bundesrat 187
-
-Besiedlung 75, 104
-
-Bestand der Kantone 53
-
-Besteuerung
-
-- – Grundsätze der 127
-- – Ausschluss der 134
-
-Bestimmungen, rechtsetzende 163, 164
-
-Bestrafung, grausame, unmenschliche oder erniedrigende 10, 25
-
-Betagte 108
-
-Betäubungsmittel 118
-
-Betreuung 12
-
-Betriebe, bäuerliche 104
-
-Beurteilung
-
-- – durch höheres Gericht 32
-- – durch richterliche Behörde 29
-
-Bevölkerung
-
-- – Schutz der 57, 58
-- – Statistik 65
-
-Bewegungsfreiheit 10
-
-Beziehungen
-
-- – zum Ausland 54, 166
-- – zwischen Bund und Kantonen 44–49, 172, 186
-
-Biersteuer 131, 196 Ziff. 15
-
-Bilanz 126
-
-Bildung 41, 62–68, 93
-
-Bildungsanstalten 63
-
-Boden 75
-
-Bodenveränderungen in Mooren 78
-
-Börsenwesen 98
-
-Brennstoffe, Beförderung in Rohrleitungen 91
-
-Briefverkehr 13
-
-Brotgetreide 196 Ziff. 6
-
-Bund
-
-- – allgemein (Präambel), 1
-- – Verhältnis zwischen Bund und Kantonen 3, 42-53
-- – Zuständigkeiten 54–125
-- – Zweck 2
-
-Bundesbehörden 143–191
-
-Bundesbeschluss
-
-- – Erlassformen 163
-- – fakultatives Referendum 141
-
-Bundesfeiertag 110, 196 Ziff. 9
-
-Bundesgarantien 51–53
-
-Bundesgericht
-
-- – allgemein 188–191
-- – als einzige Instanz 32
-
-Bundesgesetz
-
-- – dringlich erklärtes 140, 141, 165
-- – Erlassformen 163, 164
-- – fakultatives Referendum 141
-- – Massgeblichkeit 191
-- – obligatorisches Referendum 140
-
-Bundeskanzlei 179
-
-Bundeskanzler, Bundeskanzlerin
-
-- – Amtsdauer 145
-- – Wahl 168
-
-Bundespräsident, Bundespräsidentin 176
-
-Bundesrat
-
-- – Amtsdauer 145
-- – Antragsrecht 160
-- – Organisation und Verfahren 174–179
-- – Unvereinbarkeiten 144
-- – Wahl 168, 175
-- – Zuständigkeiten 180–187
-
-Bundesrecht
-
-- – Durchführung und Einhaltung 186
-- – Vorrang 49
-
-Bundesrichter, Bundesrichterinnen
-
-- – Amtsdauer 145
-- – Unvereinbarkeiten 144
-- – Wahl 168
-
-Bundessteuern
-
-- – Grundsätze 127
-- – direkte 128, 196 Ziff. 13
-- – indirekte 85, 106, 130–132, 196 Ziff. 2, 14, 15
-
-Bundesverfassung
-
-- – Beschränkung der Souveränität der Kantone 3
-- – Durchsetzung 173
-- – Inkrafttreten 195
-- – Revision 192–194
-- – Zweck 2
+Bundesverfassung – Beschränkung der Souveränität der Kantone 3 – Durchsetzung 173 – Inkrafttreten 195 – Revision 192–194 – Zweck 2
 
 Bundesverfassung vom 29. Mai 1874, Aufhebung Ziff. II
 
-Bundesversammlung
+Bundesversammlung – Organisation 148–155 – vereinigte 157 – Verfahren 156–162
 
-- – Organisation 148–155
-- – vereinigte 157
-- – Verfahren 156–162
-- – Zuständigkeiten 163–173
+#### E
+
+– Zuständigkeiten 163–173
 
 Bundesverwaltung 178–179
 
@@ -2391,919 +1931,85 @@ Bürger, Bürgerinnen 2
 
 Bürgerrecht 37, 38
 
-C
+#### C
 
 Chancengleichheit 2
 
 Chemikalien 104, 118
 
-D
+#### D
 
-Dasein, menschenwürdiges 12
-
-Daten
-
-- – Schutz der 13
-- – statistische 65
-- – über die Abstammung 119
-
-Defizitbegrenzung 196 Ziff. 12
-
-Deklaration für Lebensmittel 104
-
-Delegation von Rechtsetzungsbefugnissen 164
-
-Delegationen von Aufsichtskommissionen 169
-
-Demokratie
-
-- – allgemein (Präambel)
-- – in der Welt 54
-- – demokratische Verfassungen 51
-
-Departemente 177–178
-
-Departementsvorsteher, Departementsvorsteherin 178
-
-Departementalprinzip 177
-
-Derogation kantonalen Rechts 49
-
-Deutsch 4, 70
-
-Dienstleistungen, lebenswichtige 102
-
-Direktzahlungen 104
-
-Diskriminierung 8
-
-Doppelbesteuerung, interkantonale 127
-
-Dringlicherklärung von Bundesgesetzen 159, 165
-
-Drittwirkung der Grundrechte 35
-
-Düngstoffe 104
-
-Durchfuhr von Kriegsmaterial 107
-
-Durchführung des Bundesrechts 186
-
-Durchgangsstrassen 82
-
-Durchgangsverkehr 84, 196 Ziff. 1
-
-Durchsetzung des Bundesrechts 49, 173
-
-E
-
-Ehe 14
-
-Eidgenossenschaft 1, 2
-
-Eigenbedarf 108
-
-Eigenständigkeit der Kantone 3, 43, 47
-
-Eigentum 26
-
-Eigentumsbeschränkungen 26
-
-Eigentumsgarantie 26
-
-Eigentumspolitik 111
-
-Einberufung der Räte 151
-
-Einbürgerung
-
-- – von Ausländern 38
-- – staatenloser Kinder 38
-
-Einbürgerungsbewilligung 38
-
-Einfuhr
-
-- – gebrannter Wasser 105
-- – von Kriegsmaterial 107
-
-Eingliederung Invalider 112
-
-Eingriffe am lebenden Tier 80
-
-Einhaltung des Bundesrechts 49, 186
-
-Einheit
-
-- – allgemein (Präambel)
-- – der Materie 139, 194
-- – der Form 194
-- – einheitliche Regelung 42
-
-Einkommen, bäuerliches 104
-
-Einkommenssteuer 128, 129, 196 Ziff. 13
-
-Einnahmen 126
-
-Einnahmenpolitik 100
-
-Einreise 24, 121
-
-Einrichtungen
-
-- – der Kantone 48
-- – militärische 60
-
-Einsatz der Armee 58, 185
-
-Einschränkungen von Grundrechten 36
-
-Einsparungen 196 Ziff. 12
-
-Einsprache gegen Verträge der Kantone 172, 186
-
-Eintrittsgeneration 196 Ziff. 11
-
-Einzelakte 173
-
-Eisenbahnen
-
-- – allgemein 87, 196 Ziff. 3
-- – Eisenbahngrossprojekte 196 Ziff. 3
-- – Eisenbahnverkehr 87, 196 Ziff. 3
-
-Eizellen 119
-
-Elementarschäden 196 Ziff. 8
+Einnahmenpolitik 100 Ersatzabgabe anstelle von Militär-und Ersatzdienst 59 Einreise 24, 121 Ersatzdienst, ziviler 40, 59 Einrichtungen – Erschliessung 108 – der Kantone 48 – Erstreckung von Mietverhältnissen 109 – militärische 60 Erwachsene, Sozialziele 41 Einsatz der Armee 58, 185 Erwachsenenbildung 67 Einschränkungen von Grundrechten 36 Erwerbsausfall Einsprache gegen Verträge der Kantone – im Militär 59 172, 186 – im Zivilschutz 61 Eintrittsgeneration 196 Ziff. 11 Erwerbsersatz 114 Einzelakte 173 Erwerbsfähige, Sozialziele 41 Eisenbahnen Erwerbstätigkeit – allgemein 87, 196 Ziff. 3 – allgemein 95, 196 Ziff. 5 – Eisenbahngrossprojekte 196 Ziff. 3 – in Bundesbehörden 144 – Eisenbahnverkehr 87, 196 Ziff. 3 Evaluation 170 Eizellen 119 Existenzbedarf 112, 196 Ziff. 10 Elementarschäden 196 Ziff. 8
 
 Embryonen 119
 
+#### F
+
 Embryonenspende 119
 
-Energie, Zuständigkeiten des Bundes 89-91
+Energie, Zuständigkeiten des Bundes 89-91 Fahrzeuge, Energieverbrauch der 89
 
-Energietransport 91
+Energietransport 91 Fahrzeugkategorien – für die Schwerverkehrsabgabe196 Ziff. 2 Energiepolitik 89 – für die Nationalstrassenabgabe Ziff. II Enteignung im Interesse des Natur- und Familie 8, 14, 41, 108, 116 Heimatschutzes 78 Familienausgleichskasse 116 Entmündigung 136 Familienleben 13 Entschädigung bei Enteignungen 26 Familienzulagen 116 Entwicklung – nachhaltige 2 Feiertag 110, 196 Ziff. 9 – der Kinder und Jugendlichen 11 Fernmeldedienste 92 Entwurf Fernmeldetechnik 17, 92 – ausgearbeiteter 139 Fernmeldeverkehr 13 – des Bundesrates 181 Fernmeldewesen 92 Epidemien 118 Fernsehen 17, 93 Erbgut – von Menschen 119 Film 71 – von Tieren, Pflanzen und Organismen 120 Finanzausgleich unter den Kantonen Erdgas, Besteuerung von 131 – allgemein 46, 128, 135, 196 Ziff. 16 – im Strassenwesen 86 Erdöl, Besteuerung von 131 Finanzdienstleistungen 98 Ergänzungsleistungen 196 Ziff. 10 Finanzen, öffentliche 100, 167, 183 Erklärungen des Bundesrates 157 Finanzierungsquellen 46 Erlasse – der Bundesversammlung, Form der 163 Finanzkraft – Entwürfe des Bundesrats 181 – der Kantone 135 – Vernehmlassung über 147 – für die Kosten der Nationalstrassen 83
 
-Energiepolitik 89
+Erneuerung befristeter Gesetze 165 Finanzordnung 126–135, 196 Ziff. 13–15
 
-Enteignung im Interesse des Natur- und Heimatschutzes 78
+Errichtung öffentlicher Werke 81 Finanzplan 183
 
-Entmündigung 136
+Errungenschaften (Präambel) Fische 79
 
-Entschädigung bei Enteignungen 26
+Fischerei 79 Flüchtlinge 25 Geldwesen 99, 100
 
-Entwicklung
+Folter 10, 25 Geltungsdauer von Bundesgesetzen 140, 141 Formationen kantonale 58, 60 Gemeinden 50 Forschung – Bundeskompetenz 64 Gemeindeautonomie 50, 189 – Forschungsfreiheit 20 Gemeinschaften – in der Fortpflanzungsmedizin 119 – supranationale 140 – landwirtschaftliche 104 – religiöse 15 Forschungsstätten 64 Genehmigung Fortpflanzung 119 – kantonaler Erlasse 186 – völkerrechtlicher Verträge 184 Fortpflanzungsmedizin 119 – von Verträgen der Kantone 172 Fraktion General, Wahl 168 – Initiativrecht 160 – Institution 154 Generationen, künftige (Präambel)
 
-- – nachhaltige 2
-- – der Kinder und Jugendlichen 11
+Französisch 4, 70 Genf 1
 
-Entwurf
-
-- – ausgearbeiteter 139
-- – des Bundesrates 181
-
-Epidemien 118
-
-Erbgut
-
-- – von Menschen 119
-- – von Tieren, Pflanzen und Organismen 120
-
-Erdgas, Besteuerung von 131
-
-Erdöl, Besteuerung von 131
-
-Ergänzungsleistungen 196 Ziff. 10
-
-Erklärungen des Bundesrates 157
-
-Erlasse
-
-- – der Bundesversammlung, Form der 163
-- – Entwürfe des Bundesrats 181
-- – Vernehmlassung über 147
-
-Erneuerung befristeter Gesetze 165
-
-Errichtung öffentlicher Werke 81
-
-Errungenschaften (Präambel)
-
-Ersatzabgabe anstelle von Militär-und Ersatzdienst 59
-
-Ersatzdienst, ziviler 40, 59
-
-- – Erschliessung 108
-- – Erstreckung von Mietverhältnissen 109
-
-Erwachsene, Sozialziele 41
-
-Erwachsenenbildung 67
-
-Erwerbsausfall
-
-- – im Militär 59
-- – im Zivilschutz 61
-
-Erwerbsersatz 114
-
-Erwerbsfähige, Sozialziele 41
-
-Erwerbstätigkeit
-
-- – allgemein 95, 196 Ziff. 5
-- – in Bundesbehörden 144
-
-Evaluation 170
-
-Existenzbedarf 112, 196 Ziff. 10
-
-F
-
-Fahrzeuge, Energieverbrauch der 89
-
-Fahrzeugkategorien
-
-- – für die Schwerverkehrsabgabe196 Ziff. 2
-- – für die Nationalstrassenabgabe Ziff. II
-
-Familie 8, 14, 41, 108, 116
-
-Familienausgleichskasse 116
-
-Familienleben 13
-
-Familienzulagen 116
-
-Fehlbetrag in der Bilanz 126, 196 Ziff. 12
-
-Feiertag 110, 196 Ziff. 9
-
-Fernmeldedienste 92
-
-Fernmeldetechnik 17, 92
-
-Fernmeldeverkehr 13
-
-Fernmeldewesen 92
-
-Fernsehen 17, 93
-
-Film 71
-
-Finanzausgleich unter den Kantonen
-
-- – allgemein 46, 128, 135, 196 Ziff. 16
-- – im Strassenwesen 86
-
-Finanzdienstleistungen 98
-
-Finanzen, öffentliche 100, 167, 183
-
-Finanzierungsquellen 46
-
-Finanzkraft
-
-- – der Kantone 135
-- – für die Kosten der Nationalstrassen 83
-
-Finanzordnung 126–35, 196 Ziff. 12–15
-
-Finanzplan 183, 196 Ziff. 12
-
-Finanzrechnung 196 Ziff. 12
-
-Fische 79
-
-Fischerei 79
-
-Flüchtlinge 25
-
-Folter 10, 25
-
-Formationen kantonale 58, 60
-
-Forschung
-
-- – Bundeskompetenz 64
-- – Forschungsfreiheit 20
-- – in der Fortpflanzungsmedizin 119
-- – landwirtschaftliche 104
-
-Forschungsstätten 64
-
-Fortpflanzung 119
-
-Fortpflanzungsmedizin 119
-
-Fraktion
-
-- – Initiativrecht 160
-- – Institution 154
-
-Französisch 4, 70
-
-Frau
-
-- – Rechtsgleichheit 8
-- – Militärdienst 59
-- – Mutterschaftsversicherung 116
-
-Freiburg 1
-
-Freiheit
-
-- – allgemein (Präambel), 2
-- – persönliche 10
-- – Entzug der 31
-
-Fremdenverkehr 196 Ziff. 8
-
-Frieden
-
-- – allgemein (Präambel), 58
-- – zwischen Religionsgemeinschaften 72
-
-Fürsorgeeinrichtungen 196 Ziff. 8
-
-Fusswege 88
-
-G
-
-Garantien der Kantone 189
-
-Gastgewerbe 196 Ziff. 7
-
-Gebäude, Energieverbrauch 89
-
-Gebiet der Kantone 53
-
-Gebietsveränderungen zwischen Kantonen 53
-
-Gebühren für die Strassenbenützung 82
-
-Gefährdung der Gesundheit 118
-
-Gegenentwurf 139, Ziff. II
-
-Geheimhaltungspflichten gegenüber Kommissionen 169
-
-Gehör, rechtliches 29
-
-Geisteskrankheit 136
-
-Geistesschwäche 136
-
-Geldpolitik 99
-
-Geldwesen 99, 100
-
-Geltungsdauer von Bundesgesetzen 140, 141
-
-Gemeinden 50
-
-Gemeindeautonomie 50, 189
-
-Gemeinschaften
-
-- – supranationale 140
-- – religiöse 15
-
-Genehmigung
-
-- – kantonaler Erlasse 186
-- – völkerrechtlicher Verträge 184
-- – von Verträgen der Kantone 172
-
-General, Wahl 168
-
-Generationen, künftige (Präambel)
-
-Genf 1
-
-Gentechnologie 119, 120
-
-Geräte, Energieverbrauch der 89
-
-Gericht
-
-- – zuständiges 30
-- – des Wohnsitzes 30
-
-Gerichtsinstanzen 29
-
-Gerichtsstand 30
-
-Gerichtsverfahren betreffend Konsumentenschutz 97
-
-Gerichtsverhandlung 30
-
-Gerichtsverwaltung 188
-
-Gesamtarbeitsverträge 110
-
-Gesamterneuerung des Nationalrates 149
-
-Gesamtgewicht 196 Ziff. 2
+Frau Gentechnologie 119, 120 – Rechtsgleichheit 8 Geräte, Energieverbrauch der 89 – Militärdienst 59 Gericht – Mutterschaftsversicherung 116 – zuständiges 30 Freiburg 1 – des Wohnsitzes 30 Freiheit Gerichtsinstanzen 29 – allgemein (Präambel), 2 Gerichtsstand 30 – persönliche 10 – Entzug der 31 Gerichtsverfahren betreffend Konsumentenschutz 97 Fremdenverkehr 196 Ziff. 8 Gerichtsverhandlung 30 Frieden – allgemein (Präambel), 58 Gerichtsverwaltung 188 – zwischen Religionsgemeinschaften 72 Gesamtarbeitsverträge 110 Fürsorgeeinrichtungen 196 Ziff. 8 Gesamterneuerung des Nationalrates 149 Fusswege 88 Gesamtgewicht 196 Ziff. 2
 
 Gesamtwirtschaft 94
 
-Geschäftsbericht des Bundesrats 187
+#### G
 
-Geschäftsführung des Bundesrats 187
+Geschäftsbericht des Bundesrats 187 Garantien der Kantone 189 Geschäftsführung des Bundesrats 187 Gastgewerbe 196 Ziff. 7 Geschicklichkeitsspielautomaten 106 Gebäude, Energieverbrauch 89 Geschlecht 8 Gebiet der Kantone 53 Gesellschaft – allgmein 6 Gebietsveränderungen zwischen Kantonen – Statistik 65 53 Gesellschaftswagen 196 Ziff. 2 Gebühren für die Strassenbenützung 82 Gesetze Gefährdung der Gesundheit 118 – des Bundes 164, 165 Gegenentwurf 139, Ziff. II – der Kantone 37 Geheimhaltungspflichten gegenüber – dringliche 165 Kommissionen 169 – Erlassform 163 – Inhalt 164 Gehör, rechtliches 29 – Rechtsgleichheit 8 Geisteskrankheit 136 – Vollzug 182 Geistesschwäche 136 Gestaltungsfreiheit der Kantone 46 Geldpolitik 99 Gesundheit 41, 118–120a Getränke, alkoholische 105, 131, 196 Hausieren mit geistigen Getränken Ziff II Ziff. 14, Ziff. 15, Ziff. II Haushaltführung 126, 183 Gewährleistung von Kantonsverfassungen Heilmittel 118 durch den Bund 51, 172 Heimatschutz 78 Gewalt, oberste 148 Heirat 38 Gewässerschutz 76 Herkunft 8 Gewissensfreiheit 15 Herstellung Glarus 1 – gebrannter Wasser 105 Glaubensfreiheit 15 – von Kriegsmaterial 107
 
-Geschicklichkeitsspielautomaten 106
+Gleichberechtigung 8 Hilfe – in Notlagen 12 Gleichstellung 8 – anderer Kantone 52 Glücksspiele 106, 196 Ziff. 8 Hilfsstoffe 104 Gold 99 Hinterlassenenvorsorge 111 Gott (Präambel) Hinterlassenenversicherung 112, 130, 196 Graubünden 1, 70 Ziff. 10 Grenzbereinigungen unter Kantonen 53 Hochschulen 63 Grundbesitz, bäuerlicher 104 Höchstrente 112 Grundlage, gesetzliche 5, 36 Humanbereich der Gentechnologie 119 Grundrechte – Grundrechtskatalog 7–34
 
-Geschlecht 8
+#### I
 
-Gesellschaft
+– Einschränkung 36 – Verwirklichung 35 Immunität 162 Grundsätze rechtsstaatlichen Handelns 5 Information – des Bundes durch Kantone 56 Grundschulunterricht – Grundrecht 19 – der Kantone durch den Bund 55 – Zuständigkeiten 62 – durch Radio und Fernsehen 93 – durch Bundesrat 180 Grundstück- und Grundpfandverkehr, Besteuerung 132 Informationsfreiheit 16
 
-- – allgmein 6
-- – Statistik 65
+Grundversorgung im Post- und Fern- Initiative meldewesen 92 – der Ratsmitglieder, Fraktionen, Kommissionen und Kantone 160 Gültigkeit von Volksinitiativen 173 – des Bundesrates 181 Güter, lebenswichtige 102, 196 Ziff. 6 – des Volkes 138, 139, 142 – private 41 Gütertransitverkehr 84, 196 Ziff. 1 Inkrafttreten – von Verfassungsrevisionen 195
 
-Gesellschaftswagen 196 Ziff. 2
+#### H
 
-Gesetze
-
-- – des Bundes 164, 165
-- – der Kantone 37
-- – dringliche 165
-- – Erlassform 163
-- – Inhalt 164
-- – Rechtsgleichheit 8
-- – Vollzug 182
-
-Gestaltungsfreiheit der Kantone 46
-
-Gesundheit 41, 118–120a
-
-Getränke, alkoholische 105, 131, 196 <br>Ziff. 14, Ziff. 15, Ziff. II
-
-Gewährleistung von Kantonsverfassungen durch den Bund 51, 172
-
-Gewalt, oberste 148
-
-Gewässerschutz 76
-
-Gewissensfreiheit 15
-
-Glarus 1
-
-Glaubensfreiheit 15
-
-Gleichberechtigung 8
-
-Gleichstellung 8
-
-Glücksspiele 106, 196 Ziff. 8
-
-Gold 99
-
-Gott (Präambel)
-
-Graubünden 1, 70
-
-Grenzbereinigungen unter Kantonen 53
-
-Grundbesitz, bäuerlicher 104
-
-Grundlage, gesetzliche 5, 36
-
-Grundrechte
-
-- – Grundrechtskatalog 7–34
-- – Einschränkung 36
-- – Verwirklichung 35
-
-Grundsätze rechtsstaatlichen Handelns 5
-
-Grundschulunterricht
-
-- – Grundrecht 19
-- – Zuständigkeiten 62
-
-Grundstück- und Grundpfandverkehr, Besteuerung 132
-
-Grundversorgung im Post- und Fernmeldewesen 92
-
-Gültigkeit von Volksinitiativen 173
-
-Güter, lebenswichtige 102, 196 Ziff. 6
-
-Gütertransitverkehr 84, 196 Ziff. 1
-
-H
-
-Haft 31
-
-Halbkantone 1, 142, 150
-
-Handel mit menschlichem Keimgut und Embryonen 119
-
-Handeln des Staates 5
-
-Handlung, religiöse 15
-
-Harmonisierung
-
-- – der direkten Steuern 129
-- – amtlicher Register 65
-
-Hauptstrassen 86
-
-Hauseigentum 108
-
-Hausieren mit geistigen Getränken Ziff II
-
-Haushaltführung 126, 183, 196 Ziff. 12
-
-Heilmittel 118
-
-Heimatschutz 78
-
-Heirat 38
-
-Herkunft 8
-
-Herstellung
-
-- – gebrannter Wasser 105
-- – von Kriegsmaterial 107
-
-Hilfe
-
-- – in Notlagen 12
-- – anderer Kantone 52
-
-Hilfsstoffe 104
-
-Hinterlassenenvorsorge 111
-
-Hinterlassenenversicherung 112, 130, 196 Ziff. 10
-
-Hochschulen 63
-
-Höchstrente 112
-
-Humanbereich der Gentechnologie 119
-
-I
-
-Immunität 162
-
-Information
-
-- – des Bundes durch Kantone 56
-- – der Kantone durch den Bund 55
-- – durch Radio und Fernsehen 93
-- – durch Bundesrat 180
-
-Informationsfreiheit 16
-
-Initiative
-
-- – der Ratsmitglieder, Fraktionen, Kommissionen und Kantone 160
-- – des Bundesrates 181
-- – des Volkes 138, 139, 142
-- – private 41
-
-Inkrafttreten
-
-- – von Verfassungsrevisionen 195
-- – der Verfassung Ziff. IV
-- – bei Dringlichkeit 165
-
-Instruktionsverbot 161
-
-Integration 41
-
-Interesse, öffentliches 5, 36
-
-Interessen der Kantone 45, 54, 55
-
-Interessenbindungen der Parlamentarier 161
-
-Invalidenversicherung 112, 130, 196 <br>Ziff. 10
-
-Invalidenvorsorge 111
-
-Invalide, Eingliederung 112
-
-Invalidität 41
-
-Investitionshilfen 104
-
-Italienisch 4, 70
-
-J
-
-Ja, doppeltes 139, Ziff. II
-
-Jagd 79
-
-Jugendliche
-
-- – Schutz 11
-- – Sozialziele 41
-- – ausserschulische Arbeit 67
-- – erzieherische Massnahmen 123
-
-Jugendsport 68
-
-Jura 1
-
-K
-
-Kammern 148
-
-Kantone
-
-- – allgemein (Präambel)
-- – Eidgenossenschaft 1
-- – Souveränität 3
-- – Stellung 148
-- – Beteiligung am Vernehmlassungsverfahren 147
-- – fakultatives Referendum der 141
-- – Initiativrecht 160
-- – mehrsprachige 70
-- – Verhältnis zum Bund 3, 42–53
-- – Vertretung im Nationalrat 149
-
-Kantonalbanken 98
-
-Kantonsanteil
-
-- – am Ertrag der direkten Bundessteuer 128
-- – am Ertrag der Schwerverkehrsabgabe 85, 196 Ziff. 2
-- – am Ertrag der Verrechnungssteuer 196 Ziff. 16
-
-Kantonsverfassungen 51, 172, 186
-
-Kapazität der Transitstrassen 84, 196 Ziff. 1
-
-Kartelle 96
-
-Katastrophen 61
-
-Keimgut
-
-- – von Menschen 119
-- – von Tieren 120
-
-Keimzellen 119
-
-Kernenergie 90, 196 Ziff. 4
-
-Kerngehalt der Grundrechte 36
-
-Kinder
-
-- – ausserschulische Arbeit 67
-- – Einbürgerung staatenloser 38
-- – erzieherische Massnahmen 123
-- – genetische Eigenschaften 119
-- – Grundschulunterricht 62
-- – Schutz 11
-- – Sozialziele 41
+– der Verfassung Ziff. IV – bei Dringlichkeit 165 Haft 31 Instruktionsverbot 161 Halbkantone 1, 142, 150 Integration 41 Handel mit menschlichem Keimgut und Embryonen 119 Interesse, öffentliches 5, 36 Handeln des Staates 5 Interessen der Kantone 45, 54, 55 Handlung, religiöse 15 Interessenbindungen der Parlamentarier 161 Harmonisierung – der direkten Steuern 129 Invalidenversicherung 112, 130, 196 – amtlicher Register 65 Ziff. 10 Hauptstrassen 86 Invalidenvorsorge 111 Hauseigentum 108 Invalide, Eingliederung 112 Invalidität 41 – genetische Eigenschaften 119 – Grundschulunterricht 62 Investitionshilfen 104 – Schutz 11 Italienisch 4, 70 – Sozialziele 41
 
 Kino 71
 
-Kirche 72
+#### J Kirche 72
 
-Klonen 119
+Klonen 119 Ja, doppeltes 139, Ziff. II
 
-Koalitionsfreiheit 28, 110
+Koalitionsfreiheit 28, 110 Jagd 79
 
-Kollegialprinzip 177
-
-Kommission
-
-- – parlamentarische 153
-- – Initiativrecht 160
-
-Kommunikation 92–93
-
-Kompetenzen
-
-- – des Bundes 54–125
-- – der Kantone 3
+Kollegialprinzip 177 Jugendliche – Schutz 11 Kommission – Sozialziele 41 – parlamentarische 153 – ausserschulische Arbeit 67 – Initiativrecht 160 – erzieherische Massnahmen 123 Kommunikation 92–93 Jugendsport 68 Kompetenzen Jura 1 – des  Bundes 54–125 – der Kantone 3
 
 Konflikte, bewaffnete 61
 
-Konjunktur, Entwicklung der 100
+#### K
 
-Konjunkturlage 100
+Konjunktur, Entwicklung der 100 Kammern 148 Konjunkturlage 100 Kantone Konjunkturpolitik 100 – allgemein (Präambel) – Eidgenossenschaft 1 Konkordate 48 – Souveränität 3 Konsumenten, Konsumentinnen 97 – Stellung 148 – Beteiligung am Vernehmlassungs- Konsumentenorganisationen 97 verfahren 147 Konzession für Spielbanken 106, 196 Ziff. 8 – fakultatives Referendum der 141 Koordination – Initiativrecht 160 – höherer Bildungsanstalten 63 – mehrsprachige 70 – der Forschung 64 – Verhältnis zum Bund 3, 42–53 – Vertretung im Nationalrat 149 Korporationen 37 Kantonalbanken 98 Kosten – Nationalstrassen 83 Kantonsanteil – Kostenanteil der Kantone an den – am Ertrag der direkten Bundessteuer 128 Nationalstrassen 83 – am Ertrag der Schwerverkehrsabgabe 85, – Schwerverkehr 85 196 Ziff. 2 – Strassen 86 – am Ertrag der Verrechnungssteuer 196 – Strassenverkehr 85, 86, 196 Ziff. 2 Ziff. 16 – Umweltschutz 74 Kantonsverfassungen 51, 172, 186 Krankenversicherung Kapazität der Transitstrassen 84, 196 Ziff. 1 – allgemein 117 Kartelle 96 – Prämienverbilligung 196 Ziff. 14
 
-Konjunkturpolitik 100
-
-Konkordate 48
-
-Konsumenten, Konsumentinnen 97
-
-Konsumentenorganisationen 97
-
-Konzession für Spielbanken 106, 196 Ziff. 8
-
-Koordination
-
-- – höherer Bildungsanstalten 63
-- – der Forschung 64
-
-Korporationen 37
-
-Kosten
-
-- – Nationalstrassen 83
-- – Kostenanteil der Kantone an den Nationalstrassen 83
-- – Schwerverkehr 85
-- – Strassen 86
-- – Strassenverkehr 85, 86, 196 Ziff. 2
-- – Umweltschutz 74
-
-Krankenversicherung
-
-- – allgemein 117
-- – Prämienverbilligung 196 Ziff. 14
-
-Krankheit
-
-- – Sozialziele 41
-- – Krankenversicherung 118
-- – Schutz vor 119
-
-Kreatur 120
-
-Kreditwesen 100
-
-Kriegsmaterial 107
-
-Kriegsverhinderung 58
-
-Kühlzwecke, Wasser für 76
-
-Kultur 69
-
-Kulturdenkmäler 78
-
-Kulturlandschaft 104
-
-Kündigungen im Mietwesen 109
-
-Kunst 69
-
-Kunstfreiheit 21
-
-Kursäle 196 Ziff. 8
-
-L
-
-Land
-
-- – Unabhängigkeit 2
-- – Sicherheit 57
-- – Schutz 58
-- – Wohnungsbau 108
-
-Landesgegenden, wirtschaftlich bedrohte 103, 196 Ziff. 7
-
-Landessprachen 4
-
-Landesversorgung 102, 196 Ziff. 6
-
-Landesverteidigung 57–61
-
-Landschaften 78
-
-Landschaftsschutz 86
-
-Landwirtschaft 104
-
-Lärmschutz bei Eisenbahnen 196 Ziff. 3
-
-Lastwagen 85, 196 Ziff. 2
-
-Leben, Recht auf 10
-
-Lebensform 8
-
-Lebensgrundlagen, natürliche 2, 54, 104
-
-Lebenshaltung, gewohnte 113, 196 Ziff. 11
-
-Lebensmittel 118
-
-Lebensräume 78
-
-Lebensunterhalt 41
-
-Legalitätsprinzip 5
-
-Lehre 20
-
-Leihmutterschaft 119
-
-Leistungsfähigkeit, wirtschaftliche 127
-
-Leistungsnachweis ökologischer 104
-
-Leitung von Schulen 62
-
-Lieferung von Energie 91
-
-Lohn 8
-
-Lotteriegewinne 106, 132, 196 Ziff. 8
-
-Lotterien 106, 196 Ziff. 8, 14
-
-Luftfahrt 87
-
-Luzern 1
-
-M
-
-Mangellagen 102
-
-Mann
-
-- – Rechtsgleichheit 8
-- – Militärdienst 59
-
-Markt für landwirtschaftliche Produkte 104
-
-Mass und Gewicht 125
+Katastrophen 61 Krankheit – Sozialziele 41 Keimgut – Krankenversicherung 118 – von Menschen 119 – Schutz vor 119 – von Tieren 120 Kreatur 120 Keimzellen 119 Kreditwesen 100 Kernenergie 90, 196 Ziff. 4 Kriegsmaterial 107 Kerngehalt der Grundrechte 36 Kriegsverhinderung 58 Kinder – ausserschulische Arbeit 67 Kühlzwecke, Wasser für 76 – Einbürgerung staatenloser 38 Kultur 69 – erzieherische Massnahmen 123 Kulturdenkmäler 78 M Kulturlandschaft 104 Mangellagen 102 Kündigungen im Mietwesen 109 Mann – Rechtsgleichheit 8 Kunst 69 – Militärdienst 59 Kunstfreiheit 21 Markt für landwirtschaftliche Produkte 104 Kursäle 196 Ziff. 8 Mass und Gewicht 125
 
 Massnahmen, erzieherische 123
 
-Medien 93
+#### L
 
-Medienfreiheit 17
-
-Mehrheiten
-
-- – bei Voksabstimmungen 142
-- – bei Ratsabstimmungen 159
-
-Mehrsprachigkeit 70
-
-Mehrwertsteuer 130, 134, 196 Ziff. 14
-
-Meinungsbildung 93, 137
-
-Meinungsfreiheit 16
-
-Mensch
-
-- – Würde 7
-- – Rechtsgleichheit 8
-
-Menschenrechte 54
-
-Menschenwürde 7, 12, 119
-
-Messwesen 125
-
-Mietverhältnisse 109
-
-Mietwesen 109
-
-Mietzinse 109
-
-Militärdienst 40, 59
-
-Militärgesetzgebung 60
-
-Milizprinzip 58
-
-Minderheiten, sprachliche 70
-
-Mindestrente 112
-
-Mineralöle,
-
-- – Besteuerung 131
-- – Verwendung der Mittel aus der Steuer 86, 196 Ziff. 3
-
-Missbrauch persönlicher Daten 13
-
-Missbräuche im Mietwesen 109
-
-Mittel, verfügbare 41
-
-Mitwirkung
-
-- – der Kantone an der Willensbildung des Bundes 45
-- – der Kantone an aussenpolitischen Entscheiden 55
-- – Mitwirkungsrechte der Bundesversammlung 184
+Medien 93 Land Medienfreiheit 17 – Unabhängigkeit 2 Mehrheiten – Sicherheit 57 – bei Voksabstimmungen 142 – Schutz 58 – bei Ratsabstimmungen 159 – Wohnungsbau 108 Mehrsprachigkeit 70 Landesgegenden, wirtschaftlich bedrohte 103, 196 Ziff. 7 Mehrwertsteuer 130, 134, 196 Ziff. 14 Landessprachen 4 Meinungsbildung 93, 137 Landesversorgung 102, 196 Ziff. 6 Meinungsfreiheit 16 Landesverteidigung 57–61 Mensch – Würde 7 Landschaften 78 – Rechtsgleichheit 8 Landschaftsschutz 86 Menschenrechte 54 Landwirtschaft 104 Menschenwürde 7, 12, 119 Lärmschutz bei Eisenbahnen 196 Ziff. 3 Messwesen 125 Lastwagen 85, 196 Ziff. 2 Mietverhältnisse 109 Leben, Recht auf 10 Mietwesen 109 Lebensform 8 Mietzinse 109 Lebensgrundlagen, natürliche 2, 54, 104 Militärdienst 40, 59 Lebenshaltung, gewohnte 113, 196 Ziff. 11 Militärgesetzgebung 60 Lebensmittel 118 Milizprinzip 58 Lebensräume 78 Minderheiten, sprachliche 70 Lebensunterhalt 41 Mindestrente 112 Legalitätsprinzip 5 Mineralöle, Lehre 20 – Besteuerung 131 Leihmutterschaft 119 – Verwendung der Mittel aus der Steuer 86, 196 Ziff. 3 Leistungsfähigkeit, wirtschaftliche 127 Missbrauch persönlicher Daten 13 Leistungsnachweis ökologischer 104 Missbräuche im Mietwesen 109 Leitung von Schulen 62 Mittel, verfügbare 41 Lieferung von Energie 91 Mitwirkung Lohn 8 – der Kantone an der Willensbildung des Lotteriegewinne 106, 132, 196 Ziff. 8 Bundes 45 Lotterien 106, 196 Ziff. 8, 14 – der Kantone an aussenpolitischen Entscheiden 55 Luftfahrt 87 – Mitwirkungsrechte der Bundes- Luzern 1 versammlung 184
 
 Moore 78
 
-Moratorium in der Kernenergie 196 Ziff. 4
-
-Motorfahrzeuge 82–86, Ziff. II
-
-Munition 107
+Moratorium in der Kernenergie 196 Ziff. 4 Motorfahrzeuge 82–86, Ziff. II O Munition 107
 
 Münzen 99
 
@@ -3313,21 +2019,13 @@ Mutterschaft 41
 
 Mutterschaftsversicherung 116
 
-N
+#### N
 
 Nachhaltigkeit (Präambel), 2, 73
 
 Nationalbank 99
 
-Nationalrat,
-
-- – Amtsdauer 145
-- – Neuwahl bei Totalrevision der Ver- <br>fassung 193
-- – Unvereinbarkeiten 144
-- – Verfahren 156–162
-- – Wahlen 136
-- – Zusammensetzung und Wahl 149
-- – Zweikammersystem 148
+Nationalrat, – Amtsdauer 145 – Neuwahl bei Totalrevision der Verfassung 193 – Unvereinbarkeiten 144 – Verfahren 156–162 – Wahlen 136 – Zusammensetzung und Wahl 149 – Zweikammersystem 148
 
 Nationalratspräsident, Nationalratspräsidentin 152, 157
 
@@ -3351,1000 +2049,104 @@ Neuenburg 1
 
 Neuwahlen wegen Verfassungsrevision 193
 
-Neutralität 173, 185
+#### P
 
-Neuzugezogene 39
+Prämienverbilligung 196 Ziff. 14 Rechtsbeistand, unentgeltlicher 29
 
-Nidwalden 1
-
-Niederlassung 24, 121
-
-Niederlassungsfreiheit 24
-
-Niederschläge 76
-
-Not in der Welt 54
-
-Notlage 12, 61
-
-Notverordnung 185
-
-Notverfügung 185
-
-Nutzung
-
-- – des Bodens 75
-- – der Moore 78
-- – des Wassers 76
-- – der Gewässer 76
-
-O
-
-Oberaufsicht
-
-- – der Bundesversammlung 169
-- – über die Strassen 82
-- – über Nationalstrassen 83
-
-Obwalden 1
-
-Öffentlichkeit der Gerichtsverhandlung 30
-
-Offiziere, Ernennung und Beförderung 60
-
-Opfer von Elementarschäden 196 Ziff. 8
-
-Opferhilfe 124
-
-Ordnung
-
-- – internationale 2
-- – im Kanton 52
-- – öffentliche 58
-- – verfassungsmässige 52
-
-Organe, staatliche 5, 9
-
-Organisation
-
-- – der Armee 60
-- – der Bundesbehörden, grundlegende Bestimmungen 164
-- – des Bundesgerichts 188
-- – der Bundesversammlung 148–155
-- – der Bundesverwaltung 178
-- – der Gerichte 122, 123
-- – der Kantone 48
-
-Organisationen
-
-- – des gemeinnützigen Wohnungsbaus 108
-- – für kollektive Sicherheit 140
-- – internationale 141
-- – marktmächtige 96
-
-Organismen 118, 120
-
-Ortsbilder 78
-
-P
-
-Parlamentsdienste 155
-
-Parteien
-
-- – Beteiligung am Vernehmlassungsverfahren 147
-- – Institution 137
-
-Person 6, 9
-
-Personenbeförderungsregal 92
-
-Petitionen 33
-
-Petitionsrecht 33
-
-Pflanzenarten 120
-
-Pflege 41
-
-Pflichten, politische 136
-
-Planungen der Staatstätigkeit 173
-
-Postwesen 92
-
-Postverkehr 13
-
-Prämienverbilligung 196 Ziff. 14
-
-Preisbildung 96
-
-Preisentwicklung, Anpassung der Renten an die 112
-
-Presse 17, 93
-
-Private 5
-
-Privatleben 13
-
-Privatsphäre 13
-
-Privatversicherungswesen 98
-
-Produktionsformen 104
-
-Programmbeschwerden 93
-
-Programmgestaltung 93
-
-Progression, kalte 128
-
-Proporz 149
-
-Prozessrecht
-
-- – Zivilrecht 122
-- – Strafrecht 123
-
-R
-
-Rabatte, konjunkturstabilisierende 100
-
-Radio 17, 93
-
-Rahmenbedingungen für die Wirtschaft 94
-
-Rahmenmietverträge 109
-
-Randgebiete 85
-
-Rasse 8
-
-Räte, Sessionen 151
-
-Ratifizierung 184
-
-Rationalisierung 108
-
-Rätoromanisch 4, 70
-
-Ratsmitglied, Initiativ- und Antragsrecht 160
-
-Raum, Statistik 65
-
-Raumfahrt 87
-
-Raumplanung 75
-
-Rechnungsausgleich 196 Ziff. 12
-
-Rechnungsjahr 196 Ziff. 12
-
-Recht
-
-- – allgemein 5
-- – für das Bundesgericht massgebendes 191
-
-Rechte
-
-- – der Kantone 3
-- – der Kinder und Jugendlichen 11
-- – des Volkes 2
-- – politische 34, 37, 39, 136, 164, 189
-- – Einschränkung verfassungsmässiger 164
-- – Verletzung verfassungsmässiger 189
-- – und Pflichten der Auslandschweizerinnen und Auslandschweizer 40
-
-Rechtmässigkeit des Freiheitsentzugs 31
-
-Rechtsbeistand, unentgeltlicher 29
-
-Rechtsetzung
-
-- – des Bundesrats 182
-- – durch die Bundesversammlung 163–165
-- – Mitwirkung der Kantone 45
-
-Rechtsetzungsbefugnisse, Übertragung der 164
-
-Rechtsgleichheit 8, 109
-
-Rechtshilfe 44
-
-Rechtsmittel der Konsumentenorganisationen 97
-
-Rechtspflege, unentgeltliche 29
-
-Rechtsprechung
-
-- – des Bundesgerichts 188–189
-- – in Strafsachen 123
-- – in Zivilsachen 122
-
-Rechtsschutz in der Verwaltung 177
-
-Rechtsstaatlichkeit 5
-
-Rechtsvereinheitlichung, multilaterale 141
+Preisbildung 96 Rechtsetzung – des Bundesrats 182 Preisentwicklung, Anpassung der Renten an – durch die Bundesversammlung 163–165 die 112 – Mitwirkung der Kantone 45 Presse 17, 93 Rechtsetzungsbefugnisse, Übertragung der Private 5 164 Privatleben 13 Rechtsgleichheit 8, 109 Privatsphäre 13 Rechtshilfe 44 Privatversicherungswesen 98 Rechtsmittel der Konsumentenorganisationen 97 Produktionsformen 104 Rechtspflege, unentgeltliche 29 Programmbeschwerden 93 Rechtsprechung Programmgestaltung 93 – des Bundesgerichts 188–189 Progression, kalte 128 – in Strafsachen 123 Proporz 149 – in Zivilsachen 122 Prozessrecht Rechtsschutz in der Verwaltung 177 – Zivilrecht 122 Rechtsstaatlichkeit 5 – Strafrecht 123 Rechtsvereinheitlichung, multilaterale 141
 
 Redaktionsgeheimnis 17
 
-Referendum
+#### R
 
-- – allgemein 136
-- – Mehrheiten 142
-- – fakultatives 141
-- – obligatorisches 140
+Referendum Rabatte, konjunkturstabilisierende 100 – allgemein 136 – Mehrheiten 142 Radio 17, 93 – fakultatives 141 Rahmenbedingungen für die Wirtschaft 94 – obligatorisches 140 Rahmenmietverträge 109 Regalrechte der Kantone 94 Randgebiete 85 Regelung, einheitliche 42 Rasse 8 Regierungspolitik 180 Räte, Sessionen 151 Register, amtliche 65 Ratifizierung 184 Reinigung gebrannter Wasser 105 Rationalisierung 108 Religion 15 Rätoromanisch 4, 70 Religionsgemeinschaften 15, 72 Ratsmitglied, Initiativ- und Antragsrecht Renten 112, 196 Ziff. 10 160 Reserven in Gold 99 Raum, Statistik 65 Restwassermengen 76 Raumfahrt 87 Revision Raumplanung 75 – der Bundesverfassung 192–195 Recht – kantonaler Verfassungen 51 – allgemein 5 Richter, Richterin – für das Bundesgericht massgebendes 191 – bei Freiheitsentzug 31 Rechte – des Bundesgerichts, Wahl 168 – der Kantone 3 – des Bundesgerichts, Unvereinbarkeiten – der Kinder und Jugendlichen 11 144 – des Volkes 2 Rohrleitungsanlagen 91 – politische 34, 37, 39, 136, 164, 189 Rücksichtnahme – Einschränkung verfassungsmässiger 164 – allgemein (Präambel) – Verletzung verfassungsmässiger 189 – von Bund und Kantonen, gegenseitige 44 – und Pflichten der Auslandschweizerinnen und Auslandschweizer 40
 
-Regalrechte der Kantone 94
+Rechtmässigkeit des Freiheitsentzugs 31
 
-Regelung, einheitliche 42
+#### S Selbsthilfemassnahmen 102
 
-Regierungspolitik 180
+Selbstvorsorge 111 Sattelmotorfahrzeug 196 Ziff. 2 Sessionen 151 Säugetiere 79 Sicherheit Säulen der Vorsorge 111–113 – allgemein 2, 57, 121, 173, 185 Schaden – innere 52, 57, 58, 173, 185 – gesundheitlicher 59 – soziale 41, 110–117 – von Bundesorganen verursachter 146 – von Mensch, Tier und Umwelt 120 Schaffhausen 1 – wirtschaftliche 94
 
-Register, amtliche 65
+Schifffahrt 87 Sitzungen, Öffentlichkeit der 158
 
-Reinigung gebrannter Wasser 105
+Schlichtungsverfahren 97 Solidarität (Präambel)
 
-Religion 15
+Schlichtungsverhandlungen 28 Solothurn 1
 
-Religionsgemeinschaften 15, 72
+Schlussbestimmungen Ziff. II–IV Sonntag 110, 196 Ziff. 9
 
-Renten 112, 196 Ziff. 10
+Schöpfung (Präambel) Souveränität der Kantone 3
 
-Reserven in Gold 99
+Schranken staatlichen Handelns 5 Sozialversicherungen 40
 
-Restwassermengen 76
+Schuldenbremse 126, 159 <sup>3 c</sup> Sozialziele 41
 
-Revision
+Schulen 19, 62 Spielbanken 106, 196 Ziff. 8
 
-- – der Bundesverfassung 192–195
-- – kantonaler Verfassungen 51
+Schulhoheit 62, 66 Spielbankenabgabe 106, 112, 196 Ziff. 8
 
-Richter, Richterin
+Schuljahr 62 Sport 68
 
-- – bei Freiheitsentzug 31
-- – des Bundesgerichts, Wahl 168
-- – des Bundesgerichts, Unvereinbarkeiten 144
+Schulwesen 62 Sportschule 68
 
-Rohrleitungsanlagen 91
-
-Rücksichtnahme
-
-- – allgemein (Präambel)
-- – von Bund und Kantonen, gegenseitige 44
-
-S
-
-Sattelmotorfahrzeug 196 Ziff. 2
-
-Säugetiere 79
-
-Säulen der Vorsorge 111–113
-
-Schaden
-
-- – gesundheitlicher 59
-- – von Bundesorganen verursachter 146
-
-Schaffhausen 1
-
-Schifffahrt 87
-
-Schlichtungsverfahren 97
-
-Schlichtungsverhandlungen 28
-
-Schlussbestimmungen Ziff. II–IV
-
-Schöpfung (Präambel)
-
-Schranken staatlichen Handelns 5
-
-Schulen 19, 62
-
-Schulhoheit 62, 66
-
-Schuljahr 62
-
-Schulwesen 62
-
-Schutz
-
-- – der Arbeitnehmerinnen und Arbeitnehmer 110
-- – der Gesundheit 118
-- – der inländischen Wirtschaft 101
-- – der Menschenwürde, der Persönlichkeit und der Familie 119
-- – der Tiere 80
-- – der Tier- und Pflanzenwelt 78
-- – des Waldes 77
-- – von Personen und Gütern 61
-- – vor Missbräuchen der Fortpflanzungsmedizin und der Gentechnologie 119, 120
-- – vor Willkür 9
-
-Schutzbauten gegen Naturgewalten 86
-
-Schutzdienst 61
-
-Schutzfunktion des Waldes 77
-
-Schweizerbürger, Schweizerbürgerin 37
-
-Schweizer, Schweizerinnen
-
-- – Ausweisungsverbot 25
-- – Militärdienst 59
-
-Schweizerische Eidgenossenschaft 1, 2
-
-Schweizervolk (Präambel), 1
-
-Schwerverkehrsabgabe 85, 86, 196 Ziff. 2 und 3
-
-Schwyz 1
-
-Seilbahnen 87
-
-Selbständigerwerbende 113
-
-Selbsthilfe der Landwirtschaft 104
-
-Selbsthilfemassnahmen 102
-
-Selbstvorsorge 111
-
-Sessionen 151
-
-Sicherheit
-
-- – allgemein 2, 57, 121, 173, 185
-- – innere 52, 57, 58, 173, 185
-- – soziale 41, 110–117
-- – von Mensch, Tier und Umwelt 120
-- – wirtschaftliche 94
-
-Sitzungen, Öffentlichkeit der 158
-
-Solidarität (Präambel)
-
-Solothurn 1
-
-Sonntag 110, 196 Ziff. 9
-
-Souveränität der Kantone 3
-
-Sozialversicherungen 40
-
-Sozialziele 41
-
-Spielbanken 106, 196 Ziff. 8
-
-Spielbankenabgabe 106, 112, 196 Ziff. 8
-
-Sport 68
-
-Sportschule 68
-
-Sportunterricht 68
-
-Sprache
-
-- – Amtssprachen 70
-- – Diskriminierung 8
-- – im Gerichtsverfahren 31
-- – mehrsprachige Kantone 70
-
-Sprachenfreiheit 18
-
-Sprachgemeinschaften 70
-
-Sprachminderheiten 70
-
-St. Gallen 1
-
-Staat
-
-- – Verhältnis zur Gesellschaft 6
-- – Verhältnis zur Kirche 72
-
-Staatshaftung 146
-
-Staatsrechnung 167, 183
-
-Staatstätigkeit 173
-
-Staatsverträge
-
-- – fakultatives Referendum 141
-- – obligatorisches Referendum 140
-- – Massgeblichkeit 191
-- – Verletzung 189
-- – Vernehmlassung 147
-- – Zuständigkeit der Bundesversammlung 166
-- – Zuständigkeit des Bundesrates 184
-
-Stabilisierung der Konjunktur 100
-
-Stabsstelle des Bundesrates 179
-
-Städte 50
-
-Stände 136–142, 195
-
-Ständerat
-
-- – Unvereinbarkeiten 144
-- – Verfahren 156–162
-- – Zusammensetzung und Wahl 150
-- – Zweikammersystem 148
-
-Ständemehr 139, 142
+Schutz Sportunterricht 68 – der Arbeitnehmerinnen und Arbeitnehmer Sprache 110 – Amtssprachen 70 – der Gesundheit 118 – Diskriminierung 8 – der inländischen Wirtschaft 101 – im Gerichtsverfahren 31 – der Menschenwürde, der Persönlichkeit – mehrsprachige Kantone 70 und der Familie 119 Sprachenfreiheit 18 – der Tiere 80 – der Tier- und Pflanzenwelt 78 Sprachgemeinschaften 70 – des Waldes 77 Sprachminderheiten 70 – von Personen und Gütern 61 St. Gallen 1 – vor Missbräuchen der Fortpflanzungsmedizin und der Gentechnologie 119, 120 Staat – vor Willkür 9 – Verhältnis zur Gesellschaft 6 – Verhältnis zur Kirche 72 Schutzbauten gegen Naturgewalten 86 Staatshaftung 146 Schutzdienst 61 Staatsrechnung 167, 183 Schutzfunktion des Waldes 77 Staatstätigkeit 173 Schweizerbürger, Schweizerbürgerin 37 Staatsverträge Schweizer, Schweizerinnen – fakultatives Referendum 141 – Ausweisungsverbot 25 – obligatorisches Referendum 140 – Militärdienst 59 – Massgeblichkeit 191 Schweizerische Eidgenossenschaft 1, 2 – Verletzung 189 Schweizervolk (Präambel), 1 – Vernehmlassung 147 – Zuständigkeit der Bundesversammlung Schwerverkehrsabgabe 85, 86, 196 Ziff. 2 166 und 3 – Zuständigkeit des Bundesrates 184 Schwyz 1 Stabilisierung der Konjunktur 100 Seilbahnen 87 Stabsstelle des Bundesrates 179 Selbständigerwerbende 113 Städte 50 Selbsthilfe der Landwirtschaft 104 Stände 136–142, 195 Streitwertgrenze – im Konsumentenschutz 97 Ständerat – Unvereinbarkeiten 144 Strukturpolitik 103, 196 Ziff. 7 – Verfahren 156–162 Subsidiarität 3, 42 – Zusammensetzung und Wahl 150 Subventionsbestimmungen 159 – Zweikammersystem 148 Suchtprobleme, Bekämpfung der 131 Ständemehr 139, 142
 
 Standesstimme 142
 
+#### T
+
 Statistik 65
 
-Stätte, geschichtliche 78
+Stätte, geschichtliche 78 Tabaksteuer 112, 131
 
-Stauanlagen 76
+Stauanlagen 76 Tarife im Post- und Fernmeldewesen 92
 
-Stellung, soziale 8
+Stellung, soziale 8 Tätigkeit staatliche 180
 
-Stellungnahme der Kantone 45, 55
+Stellungnahme der Kantone 45, 55 Teilrevision der Bundesverfassung – Initiative auf 139 Stempelsteuer 132, 134 – obligatorsiches Referendum 140 Steuererleichterungen 100, 111 – Verfahren 194 Steuerharmonisierung 129 Territorialitätsprinzip bezüglich Sprachen Steuern 70 – Ausgestaltung 127 Tessin 1, 70 – direkte  128, 196 Ziff. 13 Teuerung – indirekte 85, 86, 106, 130–132, 196 – Massnahmen gegen die 100 Ziff. 14, 15 – Anpassung der Steuern an die 128 – Zweckbindung von 85, 86, 112, 196 – Anpassung beschlossener Ausgaben an Ziff. 3 die 159 Steuerveranlagung 128 Thurgau 1 Stimmabgabe, unverfälschte 34 Tierarten 120 Stimmberechtigte 51, 143 Tier, Umgang mit dem 80 Stimmrecht Todesstrafe 10 – in kantonalen und kommunalen Angelegenheiten 39 Totalrevision der Bundesverfassung – in eidgenössischen Angelegenheiten 39 – Initiative auf 138 – Verfahren 193 Stipendien 66 – obligatorisches Referendum 140 Störung der Ordnung in einem Kanton 52 Töten von Tieren 80 Straf- und Massnahmenvollzug 123 Tourismusleistungen 196 Ziff. 14 Strafprozessrecht 123 Träger des gemeinnützigen Wohnungsbaus Strafrecht 123 108 Strafanstalten 123 Transitverkehr, alpenquerender 84, 196 Strafverfahren 32 Ziff. 1
 
-Stempelsteuer 132, 134
+Strahlen, ionisierende 118 Transplantation 119a
 
-Steuererleichterungen 100, 111
+Strassen, öffentliche 82 Transplantationsmedizin 119a
 
-Steuerharmonisierung 129
-
-Steuern
-
-- – Ausgestaltung 127
-- – direkte 128, 196 Ziff. 13
-- – indirekte 85, 86, 106, 130–132, 196 <br>Ziff. 14, 15
-- – Zweckbindung von 85, 86, 112, 196 <br>Ziff. 3
-
-Steuerveranlagung 128
-
-Stimmabgabe, unverfälschte 34
-
-Stimmberechtigte 51, 143
-
-Stimmrecht
-
-- – in kantonalen und kommunalen Angelegenheiten 39
-- – in eidgenössischen Angelegenheiten 39
-
-Stipendien 66
-
-Störung der Ordnung in einem Kanton 52
-
-Straf- und Massnahmenvollzug 123
-
-Strafprozessrecht 123
-
-Strafrecht 123
-
-Strafanstalten 123
-
-Strafverfahren 32
-
-Strahlen, ionisierende 118
-
-Strassen, öffentliche 82
-
-Strassenverkehr
-
-- – Zuständigkeit des Bundes 82
-- – Kosten 85, 86, 196 Ziff. 2
-- – Verwendung der Abgaben 86
-
-Streik 28
-
-Streitigkeiten
-
-- – zwischen Arbeitnehmern und Arbeitgebern 28
-- – zwischen Bund und Kantonen oder zwischen Kantonen 44, 189
-
-Streitwertgrenze
-
-- – im Konsumentenschutz 97
-
-Strukturpolitik 103, 196 Ziff. 7
-
-Subsidiarität 3, 42
-
-Subventionsbestimmungen 159
-
-Suchtprobleme, Bekämpfung der 131
-
-T
-
-Tabaksteuer 112, 131
-
-Tarife im Post- und Fernmeldewesen 92
-
-Tätigkeit staatliche 180
-
-Teilrevision der Bundesverfassung
-
-- – Initiative auf 139
-- – obligatorsiches Referendum 140
-- – Verfahren 194
-
-Territorialitätsprinzip bezüglich Sprachen 70
-
-Tessin 1, 70
-
-Teuerung
-
-- – Massnahmen gegen die 100
-- – Anpassung der Steuern an die 128
-- – Anpassung beschlossener Ausgaben an die 159
-
-Thurgau 1
-
-Tierarten 120
-
-Tier, Umgang mit dem 80
-
-Todesstrafe 10
-
-Totalrevision der Bundesverfassung
-
-- – Initiative auf 138
-- – Verfahren 193
-- – obligatorisches Referendum 140
-
-Töten von Tieren 80
-
-Tourismusleistungen 196 Ziff. 14
-
-Träger des gemeinnützigen Wohnungsbaus 108
-
-Transitverkehr, alpenquerender 84, 196 Ziff. 1
-
-Transplantation 119a
-
-Transplantationsmedizin 119a
-
-Transport
-
-- – von Energie 91
-- – begleiteter Fahrzeuge 86
-
-Treibstoffe
-
-- – Besteuerung der 86, 131
-- – Beförderung in Rohrleitungen 91
-
-Trennung des Verkehrs 86
-
-Treu und Glauben 5, 9
-
-Truppen, Aufgebot in dringlichen Fällen 185
-
-U
-
-Übergangsbestimmung 196
-
-Übertragung
-
-- – von Verwaltungsaufgaben 178
-- – schwerer Krankheiten 118, 119
-
-Überzeugung, religiöse, weltanschauliche 8,15
-
-Überzeugung, politische 8
-
-Umfahrungsstrassen 84, 196 Ziff. 1
-
-Umsetzung des Bundesrechts 46, 164
-
-Umwelt
-
-- – Zuständigkeit des Bundes 73–80
-- – Statistik 65
-- – Schutz 74
-- – Beiträge für den 86
-- – in der Landwirtschaft 104
-
-Unabhängigkeit (Präambel), 2, 54, 173, 185
-
-Unabhängigkeit
-
-- – richterliche 30
-- – von Radio und Fernsehen 93
-
-Uneinigkeit der Räte 140
-
-Unfall 41
-
-Unfallversicherung 117
-
-Unfruchtbarkeit 119
-
-Ungültigkeit einer Initiative 139
-
-Unschuldsvermutung 32
-
-Unterhaltung 93
-
-Unterhaltungsspiele 196 Ziff. 8
-
-Unternehmen, marktmächtige 96
-
-Unterricht
-
-- – religiöser 15
-- – an Grundschulen 19
-
-Unterstützung
-
-- – Angehöriger geschädigter Militärdienstpflichtiger 59
-- – Angehöriger geschädigter Zivildienstpflichtiger 61
-- – der Auslandschweizerinnen und Auslandschweizer 40
-- – Bedürftiger 115
-
-Untersuchungshaft 31
-
-Unvereinbarkeiten 144
-
-Unversehrtheit 10, 11, 124
-
-Uri 1
-
-Urteil 31
-
-Urteilsfähigkeit der Kinder und Jugendlichen 11
+Strassenverkehr Transport – Zuständigkeit des Bundes 82 – von Energie 91 – Kosten 85, 86, 196 Ziff. 2 – begleiteter Fahrzeuge 86 – Verwendung der Abgaben 86 Treibstoffe Streik 28 – Besteuerung der 86, 131 – Beförderung in Rohrleitungen 91 Streitigkeiten – zwischen Arbeitnehmern und Trennung des Verkehrs 86 Arbeitgebern 28 Treu und Glauben 5, 9 – zwischen Bund und Kantonen oder zwischen Kantonen 44, 189 Truppen, Aufgebot in dringlichen Fällen Urteilsfähigkeit der Kinder und 185 Jugendlichen 11
 
 Urteilsverkündung 30
 
-V
+#### U V
 
-Verantwortung
+Übergangsbestimmung 196
 
-- – allgemein (Präambel), 6
-- – Persönliche 41
+Übertragung Verantwortung – von Verwaltungsaufgaben 178 – allgemein (Präambel), 6 – schwerer Krankheiten 118, 119 – Persönliche 41
 
-Verbilligung des Wohnungsbaus und der Wohnkosten 108
+Überzeugung, religiöse, weltanschauliche Verbilligung des Wohnungsbaus und der 8,15 Wohnkosten 108
 
-Verbrauchssteuern 131, 134
+Überzeugung, politische 8 Verbrauchssteuern 131, 134
 
-Vereinigte Bundesversammlung 157
+Umfahrungsstrassen 84, 196 Ziff. 1 Vereinigte Bundesversammlung 157
 
-Vereinigungen 23, 28
+Umsetzung des Bundesrechts 46, 164 Vereinigungen 23, 28
 
-Vereinigungsfreiheit 23
+Umwelt Vereinigungsfreiheit 23 – Zuständigkeit des Bundes 73–80 – Verfahren – Statistik 65 – gerichtliches 30 – Schutz 74 – der Verfassungsrevision 192–195 – Beiträge für den 86 – Garantien 29 – in der Landwirtschaft 104 Verfassungsgerichtsbarkeit Unabhängigkeit (Präambel), 2, 54, 173, 185 – Zuständigkeit des Bundesgerichts 189 – nicht für Bundesgesetze 191 Unabhängigkeit – richterliche 30 Verfassungsgrundlage dringlich erklärter – von Radio und Fernsehen 93 Bundesgesetze 165
 
-- – Verfahren
-- – gerichtliches 30
-- – der Verfassungsrevision 192–195
-- – Garantien 29
+Uneinigkeit der Räte 140 Vergünstigungen, steuerliche 129
 
-Verfassungsgerichtsbarkeit
+Unfall 41 Verhältnismässigkeitsprinzip 5, 36
 
-- – Zuständigkeit des Bundesgerichts 189
-- – nicht für Bundesgesetze 191
+Unfallversicherung 117 Verhandlungen – internationale 55 Unfruchtbarkeit 119 – der Räte 156, 157 Ungültigkeit einer Initiative 139 – Verhandlungsfähigkeit der Räte 159 Unschuldsvermutung 32 Verkauf gebrannter Wasser 105 Unterhaltung 93 Verkehr – Zuständigkeiten des Bundes 82–88, 196 Unterhaltungsspiele 196 Ziff. 8 Ziff. 2 Unternehmen, marktmächtige 96 – internationaler 86 Unterricht – kombinierter 84, 86, 196 Ziff. 1 – religiöser 15 – Verkehrsabgaben 82, 85, 86 – an Grundschulen 19 Verkehrsbetriebe des Bundes auf dem Unterstützung Wasser 76 – Angehöriger geschädigter Militärdienst- Verkehrsträger 87 pflichtiger 59 Verletzung verfassungsmässiger Rechte 189 – Angehöriger geschädigter Zivildienstpflichtiger 61 Verlust des Bürgerrechts 38 – der Auslandschweizerinnen und Ausland- Vermittlung des Bundes 56 schweizer 40 – Bedürftiger 115 Vernehmlassungsverfahren 147
 
-Verfassungsgrundlage dringlich erklärter Bundesgesetze 165
+Untersuchungshaft 31 Verordnungen – der Bundesversammlung 163, 173 Unvereinbarkeiten 144 – des Bundesrats 182 Unversehrtheit 10, 11, 124 – befristete 184, 185 – selbständige 184 Uri 1 Verpflichtungen der Kantone, grundlegende Urteil 31 Bestimmungen über 164 Verrechnungssteuer 132, 134, 196 Ziff. 16 – grundlegende Bestimmungen über den 164 Versammlungsfreiheit 22 Voranschlag 126 <sup>2</sup>, 167, 183 Versicherungen 98 Vorrang des Bundesrechts 49 Versicherungsleistungen – Besteuerung der 132 Vorsitz des National- und des Ständerats – der Mutterschaftsversicherung 116 152
 
-Vergünstigungen, steuerliche 129
-
-Verhältnismässigkeitsprinzip 5, 36
-
-Verhandlungen
-
-- – internationale 55
-- – der Räte 156, 157
-- – Verhandlungsfähigkeit der Räte 159
-
-Verkauf gebrannter Wasser 105
-
-Verkehr
-
-- – Zuständigkeiten des Bundes 82–88, 196 Ziff. 2
-- – internationaler 86
-- – kombinierter 84, 86, 196 Ziff. 1
-- – Verkehrsabgaben 82, 85, 86
-
-Verkehrsbetriebe des Bundes auf dem Wasser 76
-
-Verkehrsträger 87
-
-Verletzung verfassungsmässiger Rechte 189
-
-Verlust des Bürgerrechts 38
-
-Vermittlung des Bundes 56
-
-Vernehmlassungsverfahren 147
-
-Verordnungen
-
-- – der Bundesversammlung 163, 173
-- – des Bundesrats 182
-- – befristete 184, 185
-- – selbständige 184
-
-Verpflichtungen der Kantone, grundlegende Bestimmungen über 164
-
-Verpflichtungskredite 196 Ziff. 12
-
-Verrechnungssteuer 132, 134, 196 Ziff. 16
-
-Versammlungsfreiheit 22
-
-Verschuldensbegrenzung 196 Ziff. 12
-
-Versicherungen 98
-
-Versicherungsleistungen
-
-- – Besteuerung der 132
-- – der Mutterschaftsversicherung 116
-
-Versicherungsobligatorium 112, 113, 116, 117, 196 Ziff. 11
-
-Versicherungsprämien, Steuern auf 132
+Versicherungsobligatorium 112, 113, 116, Vorsorge, berufliche 111, 113, 196 Ziff. 11 117, 196 Ziff. 11 Vorsorgeeinrichtung 113 Versicherungsprämien, Steuern auf 132
 
 Versorgung
 
-- – des Landes 102, 196 Ziff. 6
-- – der Bevölkerung mit Landwirtschaftsprodukten 104
+#### W
 
-Verteidigungsrechte 32
+– des Landes 102, 196 Ziff. 6 – der Bevölkerung mit Landwirtschafts- Waadt 1 produkten 104 Waffen 107 Verteidigungsrechte 32 Waffenzubehör 107 Verträge Wahlen – der Kantone mit dem Ausland 56, 172, – des Nationalrates 149 186 – des Ständerates 150 – völkerrechtliche 140, 141, 147, 166, 184, – des Bundesrates, des Bundeskanzlers, der 189, 191 Bundeskanzlerin, des Bundesgerichts, des – zwischen Kantonen 48, 172, 186, 189 Generals 168 Vertretung der Schweiz nach aussen 184 – durch den Bundesrat 187 – durch die Bundesversammlung 157, 167 Vertrieb von Kriegsmaterial 107 Wählbarkeit in Bundesbehörden 143 Verursacher von Umwelteinwirkungen 74 Wahlkreis 149 Verurteilung 32 Währungspolitik 99 Verwaisung 41 Währungsreserven 99 Verwaltungsaufgaben 178 Währungswesen 99 Verwaltungsinstanzen 29 Wald 77 Verwirklichung der Grundrechte, 35 Wallis 1 Verwitwung 41 Wanderwege 88 Vielfalt – des Landes (Präambel), 2 Wanderwegnetze 88 – kulturelle und sprachliche 69 Warenverkehr, grenzüberschreitender 133 – genetische 120 Wartefrist 39 Vögel 79 Wasser 76, 196 Ziff. 14 Volk (Präambel) Wasserbau 76 Volk und Stände 136–142 Wasserkreislauf 76 Völkerrecht 5, 139, 191, 193, 194 Wasserzins 76 Volksabstimmungen Wasser, gebrannte 105, 131 – eidgenössische 136 – fakultatives Referendum 141, 142 Wehrpflichtersatz 59 – obligatorisches Referendum 140, 142 Weiterbildung 41 – über dringlich erklärte Bundesgesetze 165 – über Initiativen 138, 139 Weltanschauung 15
 
-Verträge
-
-- – der Kantone mit dem Ausland 56, 172, 186
-- – völkerrechtliche 140, 141, 147, 166, 184, 189, 191
-- – zwischen Kantonen 48, 172, 186, 189
-
-Vertretung der Schweiz nach aussen 184
-
-Vertrieb von Kriegsmaterial 107
-
-Verursacher von Umwelteinwirkungen 74
-
-Verurteilung 32
-
-Verwaisung 41
-
-Verwaltungsaufgaben 178
-
-Verwaltungsinstanzen 29
-
-Verwirklichung der Grundrechte, 35
-
-Verwitwung 41
-
-Vielfalt
-
-- – des Landes (Präambel), 2
-- – kulturelle und sprachliche 69
-- – genetische 120
-
-Vögel 79
-
-Volk (Präambel)
-
-Volk und Stände 136–142
-
-Völkerrecht 5, 139, 191, 193, 194
-
-Volksabstimmungen
-
-- – eidgenössische 136
-- – fakultatives Referendum 141, 142
-- – obligatorisches Referendum 140, 142
-- – über dringlich erklärte Bundesgesetze 165
-- – über Initiativen 138, 139
-
-Volksinitiative
-
-- – allgemein 136, 138–139, 142, 173
-- – mit Gegenentwurf 139, Ziff. II
-
-Volksmehr 139, 142
-
-Vollzug
-
-- – allgemein 46, 182
-- – grundlegende Bestimmungen über den 164
-
-Voranschlag 167, 183, 196 Ziff. 12
-
-Vorrang des Bundesrechts 49
-
-Vorsitz des National- und des Ständerats 152
-
-Vorsorge, berufliche 111, 113, 196 Ziff. 11
-
-Vorsorgeeinrichtung 113
-
-W
-
-Waadt 1
-
-Waffen 107
-
-Waffenzubehör 107
-
-Wahlen
-
-- – des Nationalrates 149
-- – des Ständerates 150
-- – des Bundesrates, des Bundeskanzlers, der Bundeskanzlerin, des Bundesgerichts, des Generals 168
-- – durch den Bundesrat 187
-- – durch die Bundesversammlung 157, 167
-
-Wählbarkeit in Bundesbehörden 143
-
-Wahlkreis 149
-
-Währungspolitik 99
-
-Währungsreserven 99
-
-Währungswesen 99
-
-Wald 77
-
-Wallis 1
-
-Wanderwege 88
-
-Wanderwegnetze 88
-
-Warenverkehr, grenzüberschreitender 133
-
-Wartefrist 39
-
-Wasser 76, 196 Ziff. 14
-
-Wasserbau 76
-
-Wasserkreislauf 76
-
-Wasserzins 76
-
-Wasser, gebrannte 105, 131
-
-Wehrpflichtersatz 59
-
-Weiterbildung 41
-
-Weltanschauung 15
-
-Werke, öffentliche 81
-
-Wertpapiere 132
-
-Wettbewerb
-
-- – Grundsatz 94
-- – unlauterer 96, 97
-- – Beschränkungen 96
-
-Wettbewerbsneutralität 196 Ziff. 14
-
-Wettbewerbspolitik 96
-
-Wiedereinbürgerung 38
-
-Wiederwahl
-
-- – von Ratspräsidenten 152
-- – des Bundespräsidenten 176
-
-Willensbildung
-
-- – politische 34, 137
-- – des Bundes 45
-
-Willkürverbot 9
-
-Wirksamkeit der Massnahmen 170
-
-Wirtschaft
-
-- – Zuständigkeiten des Bundes 94–107
-- – Statistik 65
-
-Wirtschaftsfreiheit 27, 94, 100, 101, 102, 103, 104, 196 Ziff. 7
-
-Wirtschaftslage 126, 196 Ziff. 12
-
-Wirtschaftsordnung 94
-
-Wirtschaftsraum 95
-
-Wirtschaftsverbände 97
-
-Wirtschaftszweige 103, 196 Ziff. 7
-
-Wissenschaftsfreiheit 20
-
-Wohl (Präambel)
-
-Wohlfahrt 2, 54, 94
-
-Wohnbauförderung 108
-
-Wohneigentumsförderung 108
-
-Wohnen 108-109
-
-Wohnkanton 115
-
-Wohnkosten 108
-
-Wohnsitz 39
-
-Wohnung 41
-
-Wohnungsbau 108
+Volksinitiative Werke, öffentliche 81 – allgemein 136, 138–139, 142, 173 Wertpapiere 132 – mit Gegenentwurf 139, Ziff. II Wettbewerb Volksmehr 139, 142 – Grundsatz 94 Vollzug – unlauterer 96, 97 – Beschränkungen 96 – allgemein 46, 182 Wettbewerbsneutralität 196 Ziff. 14 Z Wettbewerbspolitik 96 Zensur 17 Wiedereinbürgerung 38 Zentralbank 99 Wiederwahl Zivilklage 30 – von Ratspräsidenten 152 Zivilprozessrecht 122 – des Bundespräsidenten 176 Zivilrecht 122 Willensbildung – politische 34, 137 Zivilschutz 61 – des Bundes 45 Zölle 133 Willkürverbot 9 Zug 1 Wirksamkeit der Massnahmen 170 Zugang Wirtschaft – zu privatwirtschaftlicher Erwerbstätigkeit – Zuständigkeiten des Bundes 94–107 27 – Statistik 65 Zürich 1 Wirtschaftsfreiheit 27, 94, 100, 101, 102, Zusammenarbeit 103, 104, 196 Ziff. 7 – von Bund und Kantonen 44-49, 172, 185 Wirtschaftslage 126 – von Bund und Kantonen in der Raumplanung 75 Wirtschaftsordnung 94 Zusammenhalt des Landes 2 Wirtschaftsraum 95 Zusammenwirken von Bund und Kantonen Wirtschaftsverbände 97 44-49 Wirtschaftszweige 103, 196 Ziff. 7 Zuschlag zur Verbrauchssteuer auf Wissenschaftsfreiheit 20 Treibstoffen 86, 131 Wohl (Präambel) Zuständigkeiten – des Bundes 54-135 Wohlfahrt 2, 54, 94 – der Bundesversammlung 163-173 Wohnbauförderung 108 – des Bundesrates 180-187 Wohneigentumsförderung 108 – des Bundesgerichts 189 – der Kantone gegenüber Ausland 56 Wohnen 108-109 Zuständigkeitskonflikte oberster Bundes- Wohnkanton 115 behörden 157, 173 Wohnkosten 108 Zustimmung des Volkes 51 Wohnsitz 39 Zweck 2 Wohnung 41 Zweikammersystem 148 Wohnungsbau 108
 
 Wohnungssuchende 41
 
 Würde 7, 120
-
-Z
-
-Zahlungskredite 196 Ziff. 12
-
-Zensur 17
-
-Zentralbank 99
-
-Zivilklage 30
-
-Zivilprozessrecht 122
-
-Zivilrecht 122
-
-Zivilschutz 61
-
-Zölle 133
-
-Zug 1
-
-Zugang
-
-- – zu privatwirtschaftlicher Erwerbstätigkeit 27
-
-Zürich 1
-
-Zusammenarbeit
-
-- – von Bund und Kantonen 44-49, 172, 185
-- – von Bund und Kantonen in der Raumplanung 75
-
-Zusammenhalt des Landes 2
-
-Zusammenwirken von Bund und Kantonen 44-49
-
-Zuschlag zur Verbrauchssteuer auf Treibstoffen 86, 131
-
-Zuständigkeiten
-
-- – des Bundes 54-135
-- – der Bundesversammlung 163-173
-- – des Bundesrates 180-187
-- – des Bundesgerichts 189
-- – der Kantone gegenüber Ausland 56
-
-Zuständigkeitskonflikte oberster Bundesbehörden 157, 173
-
-Zustimmung des Volkes 51
-
-Zweck 2
-
-Zweikammersystem 148
-
-[^schlussbestimmungen_des_bundesbeschlusse-1]: [BS 1 3; AS 1949 1511, 1951 606, 1957 1027, 1958 362 768 770, 1959 224 912, 1961 476, 1962 749 1637 1804, 1964 97, 1966 1672, 1969 1249, 1970 1649, 1971 325 905 907, 1972 1481 1484, 1973 429 1051 1455, 1974 721, 1975 1205, 1976 713 715 2003, 1977 807 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150, 151 658 659 1025 1026 1648, 1987 282 1125, 1988 352, 1991 246 247 1122, 1992 1578 1579, 1993 3040 3041, 1994 258 263 265 267 1096 1097 1099 1101, 1995 1455, 1996 1490 1491 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^schlussbestimmungen_des_bundesbeschlusse-2]: Art. 105
-[^schlussbestimmungen_des_bundesbeschlusse-3]: Art. 86 Abs. 2
-[^schlussbestimmungen_des_bundesbeschlusse-4]: Art. 139 Abs. 6
