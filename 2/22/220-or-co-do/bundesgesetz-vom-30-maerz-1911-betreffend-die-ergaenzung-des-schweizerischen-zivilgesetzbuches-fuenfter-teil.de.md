@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20000501/de"
-version_date: "2000-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20010101/de"
+version_date: "2001-01-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,11 +15,11 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 2. Mai 2000)
+vom 30. März 1911 (Stand am 3. Oktober 2000)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-nach Einsicht in die Botschaften des Bundesrates vom 3. März 1905 und 1. Juni 1909[^preamble-1],
+nach Einsicht in die Botschaften des Bundesrates vom 3. März 1905 und <br>1. Juni 1909[^preamble-1],
 
 beschliesst:
 
@@ -119,7 +119,7 @@ Ist wegen der besonderen Natur des Geschäftes oder nach den Umständen eine aus
 
 <sup>1</sup> Wer durch Preisausschreiben oder Auslobung für eine Leistung eine Belohnung aussetzt, hat diese seiner Auskündung gemäss zu entrichten.
 
-<sup>2</sup> Tritt er zurück, bevor die Leistung erfolgt ist, so hat er denjenigen, die auf Grund der Auskündung in guten Treuen Aufwendungen gemacht haben, hiefür bis höchstens zum Betrag der ausgesetzten Belohnung Ersatz zu leisten, sofern er nicht beweist, dass ihnen die Leistung doch nicht gelungen wäre.
+<sup>2</sup> Tritt er zurück, bevor die Leistung erfolgt ist, so hat er denjenigen, die auf Grund der Auskündung in guten Treuen Aufwendungen gemacht haben, hierfür bis höchstens zum Betrag der ausgesetzten Belohnung Ersatz zu leisten, sofern er nicht beweist, dass ihnen die Leistung doch nicht gelungen wäre.
 
 ###### 6. Widerruf des Antrages und der Annahme
 
@@ -268,7 +268,7 @@ Der Vertrag ist für denjenigen unverbindlich, der sich beim Abschluss in einem 
 
 <sup>1</sup> Die Berufung auf Irrtum ist unstatthaft, wenn sie Treu und Glauben widerspricht.
 
-<sup>2</sup> Insbesondere muss der Irrende den Vertrag gelten lassen, wie er ihn verstanden hat, sobald der andere sich hiezu bereit erklärt.
+<sup>2</sup> Insbesondere muss der Irrende den Vertrag gelten lassen, wie er ihn verstanden hat, sobald der andere sich hierzu bereit erklärt.
 
 ###### 4. Fahrlässiger <br>Irrtum
 
@@ -334,7 +334,7 @@ Wird beim Vertragsabschluss Antrag oder Annahme durch einen Boten oder auf ander
 
 <sup>2</sup> Hat der Vertreter bei dem Vertragsabschlusse sich nicht als solcher zu erkennen gegeben, so wird der Vertretene nur dann unmittelbar berechtigt oder verpflichtet, wenn der andere aus den Umständen auf das Vertretungsverhältnis schliessen musste, oder wenn es ihm gleichgültig war, mit wem er den Vertrag schliesse.
 
-<sup>3</sup> Ist dies nicht der Fall, so bedarf es einer Abtretung der Forderung oder einer Schuldübernahme nach den hiefür geltenden Grundsätzen.
+<sup>3</sup> Ist dies nicht der Fall, so bedarf es einer Abtretung der Forderung oder einer Schuldübernahme nach den hierfür geltenden Grundsätzen.
 
 ###### b. Umfang der Ermächtigung
 
@@ -376,7 +376,7 @@ Wird beim Vertragsabschluss Antrag oder Annahme durch einen Boten oder auf ander
 
 <sup>1</sup> Ist dem Bevollmächtigten eine Vollmachtsurkunde ausgestellt worden, so ist er nach dem Erlöschen der Vollmacht zur Rückgabe oder gerichtlichen Hinterlegung der Urkunde verpflichtet.
 
-<sup>2</sup> Wird er von dem Vollmachtgeber oder seinen Rechtsnachfolgern hiezu nicht angehalten, so sind diese den gutgläubigen Dritten für den Schaden verantwortlich.
+<sup>2</sup> Wird er von dem Vollmachtgeber oder seinen Rechtsnachfolgern hierzu nicht angehalten, so sind diese den gutgläubigen Dritten für den Schaden verantwortlich.
 
 ###### d. Zeitpunkt der Wirkung des <br>Erlöschens der Vollmacht
 
@@ -497,14 +497,6 @@ Der Kunde hat kein Widerrufsrecht, wenn er:
 <sup>4</sup> Der Kunde schuldet dem Anbieter keine weitere Entschädigung.
 
 [^art_40f-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Juli 1991 (AS 1991 846 848; BBl 1986 II 354).
-
-###### VI. Gerichtsstand
-
-###### Art. 40*g*[^art_40g-1]
-
-Bei Streitigkeiten über das Widerrufsrecht kann der Kunde den Richter am Wohnsitz des Beklagten oder an seinem eigenen Wohnsitz anrufen.
-
-[^art_40g-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Juli 1991 (AS 1991 846 848; BBl 1986 II 354).
 
 #### Zweiter Abschnitt: <br>Die Entstehung durch unerlaubte Handlungen
 
@@ -630,7 +622,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 <sup>1</sup> Aus Billigkeit kann der Richter auch eine nicht urteilsfähige Person, die Schaden verursacht hat, zu teilweisem oder vollständigem Ersatze verurteilen.
 
-<sup>2</sup> Hat jemand vorübergehend die Urteilsfähigkeit verloren und in diesem Zustand Schaden angerichtet, so ist er hiefür ersatzpflichtig, wenn er nicht nachweist, dass dieser Zustand ohne sein Verschulden eingetreten ist.
+<sup>2</sup> Hat jemand vorübergehend die Urteilsfähigkeit verloren und in diesem Zustand Schaden angerichtet, so ist er hierfür ersatzpflichtig, wenn er nicht nachweist, dass dieser Zustand ohne sein Verschulden eingetreten ist.
 
 ##### C. Haftung des Geschäftsherrn
 
@@ -640,7 +632,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 <sup>2</sup> Der Geschäftsherr kann auf denjenigen, der den Schaden gestiftet hat, insoweit Rückgriff nehmen, als dieser selbst schadenersatzpflichtig ist.
 
-[^art_55-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 2 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und UeB des X. Tit.).
+[^art_55-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 2 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
 ##### D. Haftung <br>für Tiere
 
@@ -672,7 +664,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 <sup>1</sup> Der Eigentümer eines Gebäudes oder eines andern Werkes hat den Schaden zu ersetzen, den diese infolge von fehlerhafter Anlage oder Herstellung oder von mangelhafter Unterhaltung verursachen.
 
-<sup>2</sup> Vorbehalten bleibt ihm der Rückgriff auf andere, die ihm hiefür verantwortlich sind.
+<sup>2</sup> Vorbehalten bleibt ihm der Rückgriff auf andere, die ihm hierfür verantwortlich sind.
 
 ###### II. Sichernde Massregeln
 
@@ -988,7 +980,9 @@ Der Gläubiger kommt in Verzug, wenn er die Annahme der gehörig angebotenen Lei
 
 <sup>1</sup> Wenn der Gläubiger sich im Verzuge befindet, so ist der Schuldner berechtigt, die geschuldete Sache auf Gefahr und Kosten des Gläubigers zu hinterlegen und sich dadurch von seiner Verbindlichkeit zu befreien.
 
-<sup>2</sup> Den Ort der Hinterlegung hat der Richter des Erfüllungsortes zu bestimmen, jedoch können Waren auch ohne richterliche Bestimmung in einem Lagerhause hinterlegt werden.
+<sup>2</sup> Den Ort der Hinterlegung hat der Richter zu bestimmen, jedoch können Waren auch ohne richterliche Bestimmung in einem Lagerhause hinterlegt werden.[^art_92-1]
+
+[^art_92-1]: Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
 
 ###### b. Recht <br>zum Verkauf
 
@@ -1074,7 +1068,7 @@ Kann die Erfüllung der schuldigen Leistung aus einem andern in der Person des G
 
 <sup>3</sup> Steht aber der Verzichtende im Dienst des andern oder folgt die Verantwortlichkeit aus dem Betriebe eines obrigkeitlich konzessionierten Gewerbes, so darf die Haftung höchstens für leichtes Verschulden wegbedungen werden.
 
-[^art_101-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 3 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR. Schl- und UeB des X. Tit.).
+[^art_101-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 3 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR. Schl- und Ueb des X. Tit.).
 
 ##### B. Verzug <br>des Schuldners
 
@@ -1327,7 +1321,7 @@ Mit Ablauf von fünf Jahren verjähren die Forderungen:
 - 2. aus Lieferung von Lebensmitteln, für Beköstigung und für Wirtsschulden;
 - 3. [^art_128-1] aus Handwerksarbeit, Kleinverkauf von Waren, ärztlicher Besorgung, Berufsarbeiten von Anwälten, Rechtsagenten, Prokuratoren und Notaren sowie aus dem Arbeitsverhältnis von Arbeitnehmern.
 
-[^art_128-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 4 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und UeB des X. Tit.).
+[^art_128-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 4 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
 ###### 3. Unabänderlichkeit der Fristen
 
@@ -1385,7 +1379,7 @@ Mit dem Hauptanspruche verjähren die aus ihm entspringenden Zinse und andere Ne
 <sup>3</sup> Vorbehalten bleiben die besondern Vorschriften des Schuldbetreibungs- und Konkursrechtes.
 
 [^art_134-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
-[^art_134-2]: Fassung gemäss Ziff. II Art. 1 Ziff. 5 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und UeB des X. Tit.).
+[^art_134-2]: Fassung gemäss Ziff. II Art. 1 Ziff. 5 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
 ##### IV. Unterbrechung der Verjährung
 
@@ -1608,7 +1602,7 @@ Wird eine Bedingung in der Absicht beigefügt, eine widerrechtliche oder unsittl
 
 ###### Art. 159[^art_159-1]
 
-[^art_159-1]: Aufgehoben durch Ziff. II Art. 6 Ziff. 1 des BG vom 25. Juni 1971 (am Schluss des OR, Schl- und UeB des X. Tit.).
+[^art_159-1]: Aufgehoben durch Ziff. II Art. 6 Ziff. 1 des BG vom 25. Juni 1971 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
 ##### C. Konventionalstrafe
 
@@ -2417,13 +2411,9 @@ Befindet sich der Käufer im Verzug, so ist der Richter befugt, ihm Zahlungserle
 
 [^art_226k-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523). Für die Art. 226f-226k siehe Art. 3 SchlB Änd. vom 23. März 1962 am Schluss des OR.
 
-###### 6. Gerichtsstand und Schiedsgericht
+###### 6. ...
 
-###### Art. 226*l*[^art_226l-1]
-
-Der in der Schweiz wohnhafte Käufer kann für die Beurteilung von Streitigkeiten aus einem Abzahlungsvertrag nicht im vor aus auf den Gerichtsstand an seinem Wohnsitz verzichten oder mit dem Verkäufer einen Schiedsgerichtsvertrag abschliessen.
-
-[^art_226l-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
+###### Art. 226*l*
 
 ###### 7. Geltungsbereich
 
@@ -3580,19 +3570,9 @@ Die Kantone bezeichnen die zuständigen Behörden und regeln das Verfahren.
 
 <sup>3</sup> Die Kantone können die paritätischen Organe, die in Rahmenmietverträgen oder ähnlichen Abkommen vorgesehen sind, als Schlichtungsbehörden bezeichnen.
 
-##### C. Gerichtsstand
+##### C. ...
 
 ###### Art. 274*b*
-
-<sup>1</sup> Zuständig für Streitigkeiten aus dem Mietverhältnis sind:
-
-- a. bei der Miete unbeweglicher Sachen die Schlichtungsbehörde und der Richter am Ort der Sache;
-- b. bei der Miete beweglicher Sachen der Richter am Wohnsitz des Beklagten.
-
-<sup>2</sup> Der in der Schweiz wohnhafte Mieter kann nicht zum voraus auf den Gerichtsstand nach Absatz 1 verzichten bei:
-
-- a. Wohnräumen;
-- b. beweglichen Sachen, die seinem privaten Gebrauch dienen und vom Vermieter im Rahmen seiner gewerblichen Tätigkeit vermietet werden.
 
 ##### D. Schiedsgericht
 
@@ -4116,7 +4096,7 @@ Ein Darlehen, für dessen Rückzahlung weder ein bestimmter Termin noch eine Kü
 
 ### Zehnter Titel:[^zehnter_titel_der_arbeitsvertrag-1] Der Arbeitsvertrag
 
-[^zehnter_titel_der_arbeitsvertrag-1]: Fassung gemäss Ziff. I des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465 1507; BBl 1967 II 241). Siehe auch Art. 7 Schl- und UeB des X. Tit. am Schluss des OR.
+[^zehnter_titel_der_arbeitsvertrag-1]: Fassung gemäss Ziff. I des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465 1507; BBl 1967 II 241). Siehe auch Art. 7 Schl- und Ueb des X. Tit. am Schluss des OR.
 
 #### Erster Abschnitt: Der Einzelarbeitsvertrag
 
@@ -5066,16 +5046,17 @@ Wird der Arbeitgeber zahlungsunfähig, so kann der Arbeitnehmer das Arbeitsverh�
 
 ###### Art. 343
 
-<sup>1</sup> Für Streitigkeiten aus dem Arbeitsverhältnis gilt wahlweise der Gerichtsstand des Wohnsitzes des Beklagten oder des Ortes des Betriebs oder Haushalts, für den der Arbeitnehmer Arbeit leistet.
+<sup>1</sup> …[^art_343-1]
 
-<sup>2</sup> Die Kantone haben für Streitigkeiten aus dem Arbeitsverhältnis bis zu einem Streitwert von 20 000 Franken ein einfaches und rasches Verfahren vorzusehen; der Streitwert bemisst sich nach der eingeklagten Forderung, ohne Rücksicht auf Widerklagebegehren.[^art_343-1]
+<sup>2</sup> Die Kantone haben für Streitigkeiten aus dem Arbeitsverhältnis bis zu einem Streitwert von 20 000 Franken ein einfaches und rasches Verfahren vorzusehen; der Streitwert bemisst sich nach der eingeklagten Forderung, ohne Rücksicht auf Widerklagebegehren.[^art_343-2]
 
 <sup>3</sup> Bei Streitigkeiten im Sinne des vorstehenden Absatzes dürfen den Parteien weder Gebühren noch Auslagen des Gerichts auferlegt werden; jedoch kann bei mutwilliger Prozessführung der Richter gegen die fehlbare Partei Bussen aussprechen und ihr Gebühren und Auslagen des Gerichts ganz oder teilweise auferlegen.
 
-<sup>4</sup> Bei diesen Streitigkeiten stellt der Richter den Sachverhalt von Amtes wegen fest und würdigt die Beweise nach freiem Ermessen.[^art_343-2]
+<sup>4</sup> Bei diesen Streitigkeiten stellt der Richter den Sachverhalt von Amtes wegen fest und würdigt die Beweise nach freiem Ermessen.[^art_343-3]
 
-[^art_343-1]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472 1479; BBl 1984 II 551).
+[^art_343-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 [^art_343-2]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472 1479; BBl 1984 II 551).
+[^art_343-3]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472 1479; BBl 1984 II 551).
 
 #### Zweiter Abschnitt: Besondere Einzelarbeitsverträge
 
@@ -5515,17 +5496,18 @@ Das zwingende Recht des Bundes und der Kantone geht den Bestimmungen des Gesamta
 | Artikel 339*a*: | (Rückgabepflichten) |
 | Artikel 340*b*: | Absätze 1 und 2 (Folgen der Übertretung des Konkurrenzverbotes) |
 | Artikel 342: | Absatz 2 (Zivilrechtliche Wirkungen des öffentlichen Rechts) |
-| Artikel 343: | Absatz 1 (Wahl des Gerichtsstandes) |
+| ...[^art_361-3] |  |
 | Artikel 346: | (Vorzeitige Auflösung des Lehrvertrages) |
 | Artikel 349*c*: | Absatz 3 (Verhinderung an der Reisetätigkeit) |
 | Artikel 350: | (Besondere Kündigung) |
-| Artikel 350*a*: | Absatz 2 (Rückgabepflichten).[^art_361-3] |
+| Artikel 350*a*: | Absatz 2 (Rückgabepflichten).[^art_361-4] |
 
 <sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitgebers oder des Arbeitnehmers abweichen, sind nichtig.
 
 [^art_361-1]: Eingefügt durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (SR 831.42).
 [^art_361-2]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993 (SR 831.42).
-[^art_361-3]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472 1479; BBl 1984 II 551).
+[^art_361-3]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
+[^art_361-4]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472 1479; BBl 1984 II 551).
 
 ##### B. Unabänderlichkeit zuungunsten des Arbeitnehmers
 
@@ -5538,7 +5520,7 @@ Das zwingende Recht des Bundes und der Kantone geht den Bestimmungen des Gesamta
 | Artikel 322*a*: | Absätze 2 und 3 (Anteil am Geschäftsergebnis) |
 | Artikel 322*b*: | Absätze 1 und 2 (Entstehung des Provisionsanspruchs) |
 | Artikel 322*c*: | (Provisionsabrechnung) |
-| Artikel 323*b*: | Absatz 1 zweiter Satz (Lohnabrechnung |
+| Artikel 323*b*: | Absatz 1 zweiter Satz (Lohnabrechnung) |
 | Artikel 324: | (Lohn bei Annahmeverzug des Arbeitgebers) |
 | Artikel 324*a*: | Absätze 1 und 3 (Lohn bei Verhinderung des <br> Arbeitnehmers) |
 | Artikel 324*b*: | (Lohn bei obligatorischer Versicherung des Arbeitnehmers) |
@@ -5617,7 +5599,7 @@ Durch den Werkvertrag verpflichtet sich der Unternehmer zur Herstellung eines We
 
 <sup>3</sup> Er hat in Ermangelung anderweitiger Verabredung oder Übung für die zur Ausführung des Werkes nötigen Hilfsmittel, Werkzeuge und Gerätschaften auf seine Kosten zu sorgen.
 
-[^art_364-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 6 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und UeB des X. Tit.).
+[^art_364-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 6 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
 ###### 2. Betreffend den Stoff
 
@@ -5935,7 +5917,7 @@ Als angenommen gilt ein nicht sofort abgelehnter Auftrag, wenn er sich auf die B
 
 <sup>3</sup> Er hat das Geschäft persönlich zu besorgen, ausgenommen, wenn er zur Übertragung an einen Dritten ermächtigt oder durch die Umstände genötigt ist, oder wenn eine Vertretung übungsgemäss als zulässig betrachtet wird.
 
-[^art_398-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 7 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und UeB des X. Tit.).
+[^art_398-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 7 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
 ###### b. Bei Übertragung der Besorgung auf einen Dritten
 
@@ -6175,7 +6157,7 @@ Ist der Mäkler in einer Weise, die dem Vertrage widerspricht, für den andern t
 
 Ist für den Nachweis der Gelegenheit zum Abschluss oder für die Vermittlung eines Einzelarbeitsvertrages oder eines Grundstückkaufes ein unverhältnismässig hoher Mäklerlohn vereinbart worden, so kann ihn der Richter auf Antrag des Schuldners auf einen angemessenen Betrag herabsetzen.
 
-[^art_417-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 8 bzw. 9 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und UeB des X. Tit.).
+[^art_417-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 8 bzw. 9 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
 ##### C. Vorbehalt kantonalen Rechtes
 
@@ -6197,7 +6179,7 @@ Es bleibt den Kantonen vorbehalten, über die Verrichtungen der Börsenmäkler, 
 
 <sup>2</sup> Auf Agenten, die als solche bloss im Nebenberuf tätig sind, finden die Vorschriften dieses Abschnittes insoweit Anwendung, als die Parteien nicht schriftlich etwas anderes vereinbart haben. Die Vorschriften über das Delcredere, das Konkurrenzverbot und die Auflösung des Vertrages aus wichtigen Gründen dürfen nicht zum Nachteil des Agenten wegbedungen werden.
 
-[^art_418a-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 8 bzw. 9 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und UeB des X. Tit.).
+[^art_418a-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 8 bzw. 9 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
 ###### II. Anwendbares Recht
 
@@ -6792,7 +6774,7 @@ Der Spediteur, der sich zur Ausführung des Vertrages einer öffentlichen Transp
 
 ##### Art. 463[^art_463-1]
 
-[^art_463-1]: Aufgehoben durch Ziff. II Art. 6 Ziff. 1 des BG vom 25. Juni 1971 (am Schluss des OR, Schl- und UeB des X. Tit.).
+[^art_463-1]: Aufgehoben durch Ziff. II Art. 6 Ziff. 1 des BG vom 25. Juni 1971 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
 #### D. Konkurrenzverbot
 
@@ -6802,7 +6784,7 @@ Der Spediteur, der sich zur Ausführung des Vertrages einer öffentlichen Transp
 
 <sup>2</sup> Bei Übertretung dieser Vorschrift kann der Geschäftsherr Ersatz des verursachten Schadens fordern und die betreffenden Geschäfte auf eigene Rechnung übernehmen.
 
-[^art_464-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 10 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und UeB des X. Tit.).
+[^art_464-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 10 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
 #### E. Erlöschen <br>der Prokura und der andern Handlungsvollmachten
 
@@ -6812,7 +6794,7 @@ Der Spediteur, der sich zur Ausführung des Vertrages einer öffentlichen Transp
 
 <sup>2</sup> Der Tod des Geschäftsherrn oder der Eintritt seiner Handlungsunfähigkeit hat das Erlöschen der Prokura oder Handlungsvollmacht nicht zur Folge.
 
-[^art_465-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 11 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und UeB des X. Tit.).
+[^art_465-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 11 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
 ### Achtzehnter Titel: Die Anweisung
 
@@ -7050,7 +7032,7 @@ Haben mehrere eine Sache, deren Rechtsverhältnisse streitig oder unklar sind, z
 
 ### Zwanzigster Titel:[^zwanzigster_titel_die_bürgschaft-1] Die Bürgschaft
 
-[^zwanzigster_titel_die_bürgschaft-1]: Fassung gemäss Ziff. I des BG vom 10. Dez. 1941, in Kraft seit 1. Juli 1942 (AS 58 279 290 644; BBl 1939 II 841). Die UeB zu diesem Tit. siehe am Schluss des OR.
+[^zwanzigster_titel_die_bürgschaft-1]: Fassung gemäss Ziff. I des BG vom 10. Dez. 1941, in Kraft seit 1. Juli 1942 (AS 58 279 290 644; BBl 1939 II 841). Die Ueb zu diesem Tit. siehe am Schluss des OR.
 
 #### A. Voraussetzungen
 
@@ -7204,7 +7186,7 @@ Haben mehrere eine Sache, deren Rechtsverhältnisse streitig oder unklar sind, z
 
 <sup>4</sup> Weigert sich der Gläubiger ungerechtfertigterweise, diese Handlungen vorzunehmen, oder hat er sich der vorhandenen Beweismittel oder der Pfänder und sonstigen Sicherheiten, für die er verantwortlich ist, böswillig oder grobfahrlässig entäussert, so wird der Bürge frei. Er kann das Geleistete zurückfordern und für den ihm darüber hinaus erwachsenen Schaden Ersatz verlangen.
 
-[^art_503-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 12 des BG vom 25. Juni 1971 in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und UeB des X. Tit.).
+[^art_503-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 12 des BG vom 25. Juni 1971 in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
 ###### f. Anspruch <br>auf Zahlungsannahme
 
@@ -7710,7 +7692,7 @@ An den Verbindlichkeiten gegenüber Dritten wird durch die Auflösung der Gesell
 
 ## Dritte Abteilung:[^dritte_abteilung_die_handelsgesellschaft-1] <br>Die Handelsgesellschaften und die Genossenschaft
 
-[^dritte_abteilung_die_handelsgesellschaft-1]: Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Siehe die Schl- und UeB zu den Tit. XXIV-XXXIII am Schluss des OR.
+[^dritte_abteilung_die_handelsgesellschaft-1]: Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Siehe die Schl- und Ueb zu den Tit. XXIV-XXXIII am Schluss des OR.
 
 ### Vierundzwanzigster Titel: Die Kollektivgesellschaft
 
@@ -8572,7 +8554,7 @@ In das Handelsregister sind einzutragen:
 - 8. die Art der Ausübung der Vertretung;
 - 9. die Namen der Mitglieder des Verwaltungsrates und der zur Vertretung befugten Personen unter Angabe von Wohnsitz und Staatsangehörigkeit;
 - 10. der Name oder die Firma der Revisoren, unter Angabe des Wohnsitzes, des Sitzes oder einer im Handelsregister eingetragenen Zweigniederlassung;
-- 11. die Art und Weise, wie die von der Gesellschaft ausgehenden Bekanntmachungen erfolgen und, wenn die Statuten hierüber <br>eine Bestimmung enthalten, wie der Verwaltungsrat den Aktionären seine Erklärungen kundgibt.
+- 11. die Art und Weise, wie die von der Gesellschaft ausgehenden Bekanntmachungen erfolgen und, wenn die Statuten hierüber eine Bestimmung enthalten, wie der Verwaltungsrat den Aktionären seine Erklärungen kundgibt.
 
 [^art_641-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
@@ -8584,7 +8566,9 @@ In das Handelsregister sind einzutragen:
 
 <sup>2</sup> Die Anmeldung ist von den mit der Vertretung betrauten Mitgliedern des Verwaltungsrates einzureichen.
 
-<sup>3</sup> Die Eintragung begründet neben dem Gerichtsstand des Gesellschaftssitzes einen Gerichtsstand am Ort der Zweigniederlassung für Klagen aus ihrem Geschäftsbetrieb.
+<sup>3</sup> …[^art_642-1]
+
+[^art_642-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ##### H. Erwerb der Persönlichkeit
 
@@ -8879,7 +8863,7 @@ Der Verwaltungsrat gibt in einem schriftlichen Bericht Rechenschaft über:
 
 <sup>1</sup> Wandel- oder Optionsrechte werden durch eine schriftliche Erklärung ausgeübt, die auf die Statutenbestimmung über die bedingte Kapitalerhöhung hinweist; verlangt das Gesetz einen Emissionsprospekt, so nimmt die Erklärung auch auf diesen Bezug.
 
-<sup>2</sup> Die Leistung der Einlage durch Geld oder Verrechnung muss bei <br>einem Bankinstitut erfolgen, das dem Bankengesetz[^art_653e-2] unterstellt ist.
+<sup>2</sup> Die Leistung der Einlage durch Geld oder Verrechnung muss bei einem Bankinstitut erfolgen, das dem Bankengesetz[^art_653e-2] unterstellt ist.
 
 <sup>3</sup> Die Aktionärsrechte entstehen mit der Erfüllung der Einlagepflicht.
 
@@ -10636,7 +10620,7 @@ Die aufgelöste Gesellschaft tritt in Liquidation, unter Vorbehalt der Fälle de
 
 <sup>1</sup> Die Generalversammlung kann die von ihr ernannten Liquidatoren jederzeit abberufen.
 
-<sup>2</sup> Auf Antrag eines Aktionärs kann der Richter, sofern wichtige <br>Gründe vorliegen, Liquidatoren abberufen und nötigenfalls andere ernennen.
+<sup>2</sup> Auf Antrag eines Aktionärs kann der Richter, sofern wichtige Gründe vorliegen, Liquidatoren abberufen und nötigenfalls andere ernennen.
 
 [^art_741-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
@@ -10848,13 +10832,11 @@ Alle mit der Prüfung der Jahres- und Konzernrechnung, der Gründung, der Kapita
 
 <sup>2</sup> Wird die Klage aus einer strafbaren Handlung hergeleitet, für die das Strafrecht eine längere Verjährung vorschreibt, so gilt diese auch für den Zivilanspruch.
 
-##### E. Gerichtsstand
-
-###### Art. 761
-
-Die Klage kann gegen alle verantwortlichen Personen beim Richter am Sitz der Gesellschaft angebracht werden.
-
 #### Siebenter Abschnitt: <br>Beteiligung von Körperschaften des öffentlichen Rechts
+
+##### Art. 761[^art_761-1]
+
+[^art_761-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ##### Art. 762
 
@@ -11089,7 +11071,9 @@ In das Handelsregister sind einzutragen:
 
 <sup>2</sup> Die Anmeldung ist von sämtlichen Geschäftsführern einzureichen.
 
-<sup>3</sup> Die Eintragung begründet neben dem Gerichtsstand des Gesellschaftssitzes einen Gerichtsstand am Ort der Zweigniederlassung für Klagen aus ihrem Geschäftsbetriebe.
+<sup>3</sup> …[^art_782-1]
+
+[^art_782-1]: Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
 
 ##### H. Erwerb der Persönlichkeit
 
@@ -11650,7 +11634,9 @@ Zu ihrer Verbindlichkeit bedürfen der Aufnahme in die Statuten:
 
 <sup>2</sup> Die Anmeldung ist von den mit der Vertretung betrauten Mitgliedern der Verwaltung einzureichen.
 
-<sup>3</sup> Die Eintragung begründet neben dem Gerichtsstand des Hauptsitzes einen Gerichtsstand am Ort der Zweigniederlassung für Klagen aus ihrem Geschäftsbetrieb.
+<sup>3</sup> …[^art_837-1]
+
+[^art_837-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### V. Erwerb der Persönlichkeit
 
@@ -13006,17 +12992,19 @@ Hat sich der Schuldner im Namenpapier das Recht vorbehalten, jedem Inhaber der U
 
 ###### I. Im allgemeinen
 
-###### 1. Zuständigkeit. Begründung des Begehrens
+###### 1. Begehren
 
 ###### Art. 981
 
 <sup>1</sup> Inhaberpapiere, wie Aktien, Obligationen, Genussscheine, Couponsbogen, Bezugsscheine für Couponsbogen, jedoch mit Ausschluss einzelner Coupons, werden auf Begehren des Berechtigten durch den Richter kraftlos erklärt.
 
-<sup>2</sup> Zuständig ist der Richter am Wohnsitz des Schuldners und bei Aktien der Richter am Sitz der Aktiengesellschaft.
+<sup>2</sup> …[^art_981-1]
 
 <sup>3</sup> Der Gesuchsteller hat den Besitz und Verlust der Urkunde glaubhaft zu machen.
 
 <sup>4</sup> Ist dem Inhaber eines mit Couponsbogen oder Bezugsschein versehenen Papiers bloss der Couponsbogen oder Bezugsschein abhanden gekommen, so genügt zur Begründung des Begehrens die Vorzeigung des Haupttitels.
+
+[^art_981-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### 2. Zahlungsverbot
 
@@ -13906,9 +13894,11 @@ XIII. Kraftloserklärung
 
 ###### Art. 1072
 
-<sup>1</sup> Derjenige, dem ein Wechsel abhanden gekommen ist, kann beim Richter des Zahlungsortes verlangen, dass dem Bezogenen die Bezahlung des Wechsels verboten werde.
+<sup>1</sup> Derjenige, dem ein Wechsel abhanden gekommen ist, kann beim Richter verlangen, dass dem Bezogenen die Bezahlung des Wechsels verboten werde.[^art_1072-1]
 
 <sup>2</sup> Der Richter ermächtigt mit dem Zahlungsverbot den Bezogenen, am Verfalltage den Wechselbetrag zu hinterlegen, und bestimmt den Ort der Hinterlegung.
+
+[^art_1072-1]: Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
 
 ###### 2. Bekannter <br>Inhaber
 
@@ -14132,7 +14122,9 @@ Der eigene Wechsel enthält:
 
 <sup>1</sup> Für den eigenen Wechsel gelten, soweit sie nicht mit seinem Wesen in Widerspruch stehen, die für den gezogenen Wechsel gegebenen Vorschriften über: <br>das Indossament (Art. 1001–1010); <br>den Verfall (Art. 1023–1027); <br>die Zahlung (Art. 1028–1032); <br>den Rückgriff mangels Zahlung (Art. 1033–1047, 1049–1051); <br>die Ehrenzahlung (Art. 1054, 1058–1062); <br>die Abschriften (Art. 1066 und 1067); <br>die Änderungen (Art. 1068); <br>die Verjährung (Art. 1069–1071); <br>die Kraftloserklärung (Art. 1072–1080); <br>die Feiertage, die Fristenberechnung, das Verbot der Respekttage, den Ort der Vornahme wechselrechtlicher Handlungen und die Unterschrift (Art. 1081–1085).
 
-<sup>2</sup> Ferner gelten für den eigenen Wechsel die Vorschriften über gezogene Wechsel, die bei einem Dritten oder an einem von dem Wohnort des Bezogenen verschiedenen Ort zahlbar sind (Art. 994 und 1017), über den Zinsvermerk (Art. 995), über die Abweichungen bei der Angabe der Wechselsumme (Art. 996), über die Folgen einer ungültigen Unterschrift (Art. 997) oder die Unterschrift einer Person, die ohne Vertretungsbefugnis handelt oder ihre Vertretungsbefugnis überschreitet (Art. 998), und über den Blankowechsel (Art. 1000). <br>3 Ebenso finden auf den eigenen Wechsel die Vorschriften über die Wechselbürgschaft Anwendung (Art. 1020–1022); im Falle des Artikels 1021 Absatz 4 gilt die Wechselbürgschaft, wenn die Erklärung nicht angibt, für wen sie geleistet wird, für den Aussteller des eigenen Wechsels.
+<sup>2</sup> Ferner gelten für den eigenen Wechsel die Vorschriften über gezogene Wechsel, die bei einem Dritten oder an einem von dem Wohnort des Bezogenen verschiedenen Ort zahlbar sind (Art. 994 und 1017), über den Zinsvermerk (Art. 995), über die Abweichungen bei der Angabe der Wechselsumme (Art. 996), über die Folgen einer ungültigen Unterschrift (Art. 997) oder die Unterschrift einer Person, die ohne Vertretungsbefugnis handelt oder ihre Vertretungsbefugnis überschreitet (Art. 998), und über den Blankowechsel (Art. 1000).
+
+<sup>3</sup> Ebenso finden auf den eigenen Wechsel die Vorschriften über die Wechselbürgschaft Anwendung (Art. 1020–1022); im Falle des Artikels 1021 Absatz 4 gilt die Wechselbürgschaft, wenn die Erklärung nicht angibt, für wen sie geleistet wird, für den Aussteller des eigenen Wechsels.
 
 ###### 4. Haftung des Ausstellers. Vorlegung zur Sichtnahme
 
@@ -14745,7 +14737,7 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 ###### Art. 1159
 
-<sup>1</sup> Der Vertreter hat die Befugnisse, die ihm durch das Gesetz, die <br>Anleihensbedingungen oder die Gläubigerversammlung übertragen werden.
+<sup>1</sup> Der Vertreter hat die Befugnisse, die ihm durch das Gesetz, die Anleihensbedingungen oder die Gläubigerversammlung übertragen werden.
 
 <sup>2</sup> Er verlangt vom Schuldner, wenn die Voraussetzungen vorliegen, die Einberufung einer Gläubigerversammlung, vollzieht deren Beschlüsse und vertritt die Gemeinschaft im Rahmen der ihn übertragenen Befugnisse.
 
@@ -14815,7 +14807,9 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 <sup>3</sup> Entspricht der Schuldner diesem Begehren nicht, so kann der Richter die Gesuchsteller ermächtigen, von sich aus eine Gläubigerversammlung einzuberufen.
 
-<sup>4</sup> Zuständig ist der Richter des gegenwärtigen oder letzten Wohnsitzes oder der geschäftlichen Niederlassung des Schuldners in der Schweiz.
+<sup>4</sup> …[^art_1165-1]
+
+[^art_1165-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### 2. Stundung
 
@@ -15050,7 +15044,7 @@ Der Bundesrat ist beauftragt, auf Grundlage der Bestimmungen des Bundesgesetzes 
 
 [^übergangsbestimmungen_des_bundesgesetzes-1]: SR 210
 [^übergangsbestimmungen_des_bundesgesetzes-2]: Text der Änderungen siehe im ZGB.
-[^übergangsbestimmungen_des_bundesgesetzes-3]: [BS 1 173; AS 1962 789 Art. 11 Abs. 3. SR 161.1 Art. 89 Bst. b]
+[^übergangsbestimmungen_des_bundesgesetzes-3]: [BS 1 173; AS 1962 789 Art. 11 Abs. 3, 1978 712 Art. 89 Bst. b]
 
 ## Schlussbestimmungen der Änderung <br>vom 23. März 1962[^schlussbestimmungen_der_änderung_vom_23_-1]
 
@@ -15077,7 +15071,7 @@ Die Artikel 1 und 13 des Bundesgesetzes vom 30. September 1943[^art_2-1] über d
 
 …
 
-[^art_2-1]: [BS 2 951; AS 1978 2057. SR 241 Art. 28]
+[^art_2-1]: [BS 2 951; AS 1978 2057, 1988 223 Art. 28]
 
 ### C. Übergangsrecht
 
@@ -15272,7 +15266,7 @@ Art. 100 Abs. 1
 
 …
 
-[^art_4-2]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 2611, 1992 1986 Art. 36 Abs. 1, 1993 1571, 1994 28, 1995 1837 3517 Ziff. I 2, 1996 2783, 1997 1187 1190, 1998 1822; SR 211.412.11 Art. 92 Ziff. 4, 414.71 Anhang Ziff. 2, 431.01 Anhang Ziff. 11, 616.1 Anhang Ziff. 25, 814.20 Art. 75 Ziff. 5, 817.0 Art. 59 Ziff. 3, 832.20 Anhang Ziff. 6. SR 910.1 Anhang Bst. c]
+[^art_4-2]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1571 2080 Anhang Ziff. 11 3033 Art. 92 Ziff. 4, 1994 28, 1995 1469 Art. 59 Ziff. 3 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2, 2783, 1997 1187 1190, 1998 1822 3033 Anhang Bst. c]
 
 ### Änderung des Arbeitsgesetzes
 
@@ -15313,15 +15307,15 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 - 11. Artikel 20 Absatz 2 und 59 des Bundesgesetzes vom 20. September 1963[^art_6-10] über die Berufsbildung,
 - 12. Artikel 64 und 72 Absatz 2 Buchstabe *a* des Arbeitsgesetzes[^art_6-11].
 
-[^art_6-1]: [BS 8 281; AS 1959 858, 1964 965 Ziff. I-III, 1968 64, 1977 2249 Ziff. I 611, 1982 196, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511; SR 832.20 Anhang Ziff. 1, 837.0 Art. 114, 961.01 Anhang Ziff. 4. SR 832.10 Anhang Ziff. 1]
+[^art_6-1]: [BS 8 281; AS 1959 858, 1964 965 Ziff. I-III, 1968 64, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184 Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511, 1995 1328 Anhang Ziff. 1]
 [^art_6-2]: SR 821.41
 [^art_6-3]: [BS 8 229; AS 1951 1231 Art. 14 Abs. 2; SR 822.11 Art. 68. SR 822.31 Art. 21 Ziff. 3]
 [^art_6-4]: [BS 2 776; AS 1966 57 Art. 69]
 [^art_6-5]: [AS 1949 II 1293]
-[^art_6-6]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 2611, 1992 1986 Art. 36 Abs. 1, 1993 1571, 1994 28, 1995 1837 3517 Ziff. I 2, 1996 2783, 1997 1187 1190, 1998 1822; SR 211.412.11 Art. 92 Ziff. 4, 414.71 Anhang Ziff. 2, 431.01 Anhang Ziff. 11, 616.1 Anhang Ziff. 25, 814.20 Art. 75 Ziff. 5, 817.0 Art. 59 Ziff. 3, 832.20 Anhang Ziff. 6. SR 910.1 Anhang Bst. c]
+[^art_6-6]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1410 Art. 92 Ziff. 4 1571 2080 Anhang Ziff. 11, 1994 28, 1995 1469 Art. 59 Ziff. 3 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2 2783, 1997 1187 1190, 1998 1822 3033 Anhang Bst. c]
 [^art_6-7]: SR 834.1. Heute: BG über die Erwerbsersatzordnung für Dienstleistende in Armee und Zivilschutz (EOG).
 [^art_6-8]: SR 221.215.311
-[^art_6-9]: [AS 1962 1089, 1969 310 Ziff. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 Anhang Ziff. 7, 1992 288 Anhang Ziff. 22; SR 520.2 Art. 22 Abs. 2 Bst. b, 520.3 Art. 35, 833.1 Anhang Ziff. 3. SR 520.1 Art. 71]
+[^art_6-9]: [AS 1962 1089, 1964 487 Art. 22 Abs. 2 Bst. b, 1968 1025 Art. 35, 1969 310 Ziff. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 Anhang Ziff. 7, 1992 288 Anhang Ziff. 22, 1993 2043 Anhang Ziff. 3, 1994 2626 Art. 71]
 [^art_6-10]: [AS 1965 321 428, 1968 86, 1972 1681, 1975 1078 Ziff. III, 1977 2249 Ziff. I 331. SR 412.10 Art. 75]
 [^art_6-11]: SR 822.11
 
