@@ -3,74 +3,68 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040101/de"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040401/de"
+version_date: "2004-04-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
-source_format: "doc"
+source_format: "pdf-a"
 ---
-
-[^preface-1]¶
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 2. Dezember 2003)
+vom 10. Dezember 1907 (Stand am 6. April 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 64 der Bundesverfassung[^preamble-1],[^preamble-2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 28. Mai 1904[^preamble-3],
+gestützt auf Artikel 64 der Bundesverfassung[^preamble-1],[^preamble-2] nach Einsicht in eine Botschaft des Bundesrates vom 28. Mai 1904[^preamble-3],
 
 beschliesst:
 
-Schweizerisches Zivilgesetzbuch
+[^preamble-1]: [BS 1 3]. Dieser Bestimmung entspricht Artikel 122 der Bundesverfassung vom 18. April 1999 (SR 101). 
+[^preamble-2]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272). 
+[^preamble-3]: BBl 1904 IV 1, 1907 VI 367 
 
-[^preface-1]: ¶ AS 24 233, 27 207 und BS 2 3
-[^preamble-1]: [BS 1 3]. Dieser Bestimmung entspricht Artikel 122 der Bundesverfassung vom 18. April 1999 (SR 101).
-[^preamble-2]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
-[^preamble-3]: BBl 1904 IV 1, 1907 VI 367
+## Schweizerisches Zivilgesetzbuch Einleitung 
 
-## Einleitung
+### Art. 1
 
-### A. Anwendung <br>des Rechts
+A. Anwendung [^art_1-1] Das Gesetz findet auf alle Rechtsfragen Anwendung, für die es nach des Rechts Wortlaut oder Auslegung eine Bestimmung enthält.
 
-#### Art. 1
-
-<sup>1</sup> Das Gesetz findet auf alle Rechtsfragen Anwendung, für die es nach Wortlaut oder Auslegung eine Bestimmung enthält.
-
-<sup>2</sup> Kann dem Gesetz keine Vorschrift entnommen werden, so soll das Gericht[^art_1-1] nach Gewohnheitsrecht und, wo auch ein solches fehlt, nach der Regel entscheiden, die es als Gesetzgeber aufstellen würde.
+<sup>2</sup> Kann dem Gesetz keine Vorschrift entnommen werden, so soll das Gericht[^art_1-2] nach Gewohnheitsrecht und, wo auch ein solches fehlt, nach der Regel entscheiden, die es als Gesetzgeber aufstellen würde.
 
 <sup>3</sup> Es folgt dabei bewährter Lehre und Überlieferung.
 
-[^art_1-1]: Ausdruck gemäss Ziff. I 1 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^art_1-1]: [BS 1 3]. Dieser Bestimmung entspricht Artikel 122 der Bundesverfassung vom 18. April 1999 (SR 101). 
+[^art_1-2]: Ausdruck gemäss Ziff. I 1 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). Diese Änd. ist im ganzen Erlass berücksichtigt. 
 
-### B. Inhalt <br>der Rechtsverhältnisse
+### Art. 2
 
-#### I. Handeln <br>nach Treu und Glauben
+B. Inhalt [^art_2-1] Jedermann hat in der Ausübung seiner Rechte und in der Erfüllung der Rechtsverseiner Pflichten nach Treu und Glauben zu handeln. hältnisse I. Handeln
 
-##### Art. 2
+<sup>2</sup> Der offenbare Missbrauch eines Rechtes findet keinen Rechtsschutz. nach Treu und Glauben
 
-<sup>1</sup> Jedermann hat in der Ausübung seiner Rechte und in der Erfüllung seiner Pflichten nach Treu und Glauben zu handeln.
+[^art_2-1]: [BS 1 3]. Dieser Bestimmung entspricht Artikel 122 der Bundesverfassung vom 18. April 1999 (SR 101). 
 
-<sup>2</sup> Der offenbare Missbrauch eines Rechtes findet keinen Rechtsschutz.
+### Art. 3
 
-#### II. Guter Glaube
-
-##### Art. 3
-
-<sup>1</sup> Wo das Gesetz eine Rechtswirkung an den guten Glauben einer Person geknüpft hat, ist dessen Dasein zu vermuten.
+II. Guter Glaube [^art_3-1] Wo das Gesetz eine Rechtswirkung an den guten Glauben einer Person geknüpft hat, ist dessen Dasein zu vermuten.
 
 <sup>2</sup> Wer bei der Aufmerksamkeit, wie sie nach den Umständen von ihm verlangt werden darf, nicht gutgläubig sein konnte, ist nicht berechtigt, sich auf den guten Glauben zu berufen.
 
-#### III. Gerichtliches <br>Ermessen
+[^art_3-1]: [BS 1 3]. Dieser Bestimmung entspricht Artikel 122 der Bundesverfassung vom 18. April 1999 (SR 101). 
 
-##### Art. 4
+### III. Gerichtliches[^iii_gerichtliches_ermessen-1] Ermessen
+
+[^iii_gerichtliches_ermessen-1]: Ausdruck gemäss Ziff. I 1 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). Diese Änd. ist im ganzen Erlass berücksichtigt. 
+
+#### Art. 4
 
 Wo das Gesetz das Gericht auf sein Ermessen oder auf die Würdigung der Umstände oder auf wichtige Gründe verweist, hat es seine Entscheidung nach Recht und Billigkeit zu treffen.
 
-#### C. Verhältnis <br>zu den <br>Kantonen
+### C. Verhältnis zu den Kantonen
 
-#### I. Kantonales <br>Zivilrecht und Ortsübung
+#### I. Kantonales Zivilrecht und Ortsübung
 
 ##### Art. 5
 
@@ -78,7 +72,7 @@ Wo das Gesetz das Gericht auf sein Ermessen oder auf die Würdigung der Umständ
 
 <sup>2</sup> Wo das Gesetz auf die Übung oder den Ortsgebrauch verweist, gilt das bisherige kantonale Recht als deren Ausdruck, solange nicht eine abweichende Übung nachgewiesen ist.
 
-#### II. Öffentliches Recht der <br>Kantone
+#### II. Öffentliches Recht der Kantone
 
 ##### Art. 6
 
@@ -86,13 +80,13 @@ Wo das Gesetz das Gericht auf sein Ermessen oder auf die Würdigung der Umständ
 
 <sup>2</sup> Sie können in den Schranken ihrer Hoheit den Verkehr mit gewissen Arten von Sachen beschränken oder untersagen oder die Rechtsgeschäfte über solche Sachen als ungültig bezeichnen.
 
-### D. Allgemeine <br>Bestimmungen <br>des Obligationenrechtes
+### D. Allgemeine Bestimmungen des Obligationenrechtes
 
 #### Art. 7
 
 Die allgemeinen Bestimmungen des Obligationenrechtes[^art_7-1] über die Entstehung, Erfüllung und Aufhebung der Verträge finden auch Anwendung auf andere zivilrechtliche Verhältnisse.
 
-[^art_7-1]: SR 220
+[^art_7-1]: SR 220 
 
 ### E. Beweisregeln
 
@@ -102,7 +96,7 @@ Die allgemeinen Bestimmungen des Obligationenrechtes[^art_7-1] über die Entsteh
 
 Wo das Gesetz es nicht anders bestimmt, hat derjenige das Vorhandensein einer behaupteten Tatsache zu beweisen, der aus ihr Rechte ableitet.
 
-#### II. Beweis mit <br>öffentlicher <br>Urkunde
+#### II. Beweis mit öffentlicher Urkunde
 
 ##### Art. 9
 
@@ -116,31 +110,27 @@ Wo das Gesetz es nicht anders bestimmt, hat derjenige das Vorhandensein einer be
 
 Wo das Bundesrecht für die Gültigkeit eines Rechtsgeschäftes keine besondere Form vorsieht, darf das kantonale Recht auch für die Beweisbarkeit des Rechtsgeschäftes eine solche nicht vorschreiben.
 
-## Erster Teil: Das Personenrecht
+## Erster Teil: Das Personenrecht Erster Titel: Die natürlichen Personen Erster Abschnitt: Das Recht der Persönlichkeit 
 
-### Erster Titel: Die natürlichen Personen
+### A. Persönlichkeit im allgemeinen
 
-#### Erster Abschnitt: Das Recht der Persönlichkeit
+#### I. Rechtsfähigkeit
 
-##### A. Persönlichkeit im allgemeinen
-
-###### I. Rechtsfähigkeit
-
-###### Art. 11
+##### Art. 11
 
 <sup>1</sup> Rechtsfähig ist jedermann.
 
 <sup>2</sup> Für alle Menschen besteht demgemäss in den Schranken der Rechtsordnung die gleiche Fähigkeit, Rechte und Pflichten zu haben.
 
-###### II. Handlungsfähigkeit
+#### II. Handlungsfähigkeit
 
-###### 1. Inhalt
+##### 1. Inhalt
 
 ###### Art. 12
 
 Wer handlungsfähig ist, hat die Fähigkeit, durch seine Handlungen Rechte und Pflichten zu begründen.
 
-###### 2. Voraussetzungen
+##### 2. Voraussetzungen
 
 ###### a. Im allgemeinen
 
@@ -154,13 +144,13 @@ Die Handlungsfähigkeit besitzt, wer mündig und urteilsfähig ist.
 
 Mündig ist, wer das 18. Lebensjahr vollendet hat.
 
-[^art_14-1]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169).
+[^art_14-1]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169). 
 
 ###### c. ...
 
 ###### Art. 15[^art_15-1]
 
-[^art_15-1]: Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 1126; BBl 1993 I 1169).
+[^art_15-1]: Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 1126; BBl 1993 I 1169). 
 
 ###### d. Urteilsfähigkeit
 
@@ -168,21 +158,19 @@ Mündig ist, wer das 18. Lebensjahr vollendet hat.
 
 Urteilsfähig im Sinne dieses Gesetzes ist ein jeder, dem nicht wegen seines Kindesalters oder infolge von Geisteskrankheit, Geistesschwäche, Trunkenheit oder ähnlichen Zuständen die Fähigkeit mangelt, vernunftgemäss zu handeln.
 
-###### III. Handlungsunfähigkeit
+#### III. Handlungsunfähigkeit
 
-###### 1. Im allgemeinen
-
-###### Art. 17
+##### Art. 17
 
 Handlungsunfähig sind die Personen, die nicht urteilsfähig, oder die unmündig oder entmündigt sind.
 
-###### 2. Fehlen der <br>Urteilsfähigkeit
+##### 2. Fehlen der Urteilsfähigkeit
 
 ###### Art. 18
 
 Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen durch seine Handlungen keine rechtliche Wirkung herbeizuführen.
 
-###### 3. Urteilsfähige Unmündige oder Entmündigte
+##### 3. Urteilsfähige Unmündige oder Entmündigte
 
 ###### Art. 19
 
@@ -192,9 +180,11 @@ Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen d
 
 <sup>3</sup> Sie werden aus unerlaubten Handlungen schadenersatzpflichtig.
 
-###### IV. Verwandtschaft und <br>Schwägerschaft
+#### IV.[^iv_verwandtschaft_und_schwägerschaft-1]Verwandtschaft und Schwägerschaft
 
-###### 1. Verwandtschaft
+[^iv_verwandtschaft_und_schwägerschaft-1]: Fassung des Randtit. gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829, 1973 92; BBl 1971 I 1200). 
+
+##### 1. Verwandtschaft
 
 ###### Art. 20
 
@@ -202,9 +192,9 @@ Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen d
 
 <sup>2</sup> In gerader Linie sind zwei Personen miteinander verwandt, wenn die eine von der andern abstammt, und in der Seitenlinie, wenn sie von einer dritten Person abstammen und unter sich nicht in gerader Linie verwandt sind.
 
-[^art_20-1]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_20-1]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
-###### 2. Schwägerschaft
+##### 2. Schwägerschaft
 
 ###### Art. 21
 
@@ -212,11 +202,11 @@ Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen d
 
 <sup>2</sup> Die Schwägerschaft wird durch die Auflösung der Ehe, die sie begründet hat, nicht aufgehoben.
 
-[^art_21-1]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_21-1]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
-###### V. Heimat und Wohnsitz
+#### V. Heimat und Wohnsitz
 
-###### 1. Heimatangehörigkeit
+##### 1. Heimatangehörigkeit
 
 ###### Art. 22
 
@@ -226,7 +216,7 @@ Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen d
 
 <sup>3</sup> Wenn einer Person das Bürgerrecht an mehreren Orten zusteht, so ist für ihre Heimatangehörigkeit der Ort entscheidend, wo sie zugleich ihren Wohnsitz hat oder zuletzt gehabt hat, und mangels eines solchen Wohnsitzes der Ort, dessen Bürgerrecht von ihr oder ihren Vorfahren zuletzt erworben worden ist.
 
-###### 2. Wohnsitz
+##### 2. Wohnsitz
 
 ###### a. Begriff
 
@@ -238,7 +228,7 @@ Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen d
 
 <sup>3</sup> Die geschäftliche Niederlassung wird von dieser Bestimmung nicht betroffen.
 
-###### b. Wechsel im Wohnsitz oder <br>Aufenthalt
+###### b. Wechsel im Wohnsitz oder Aufenthalt
 
 ###### Art. 24
 
@@ -246,7 +236,7 @@ Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen d
 
 <sup>2</sup> Ist ein früher begründeter Wohnsitz nicht nachweisbar oder ist ein im Ausland begründeter Wohnsitz aufgegeben und in der Schweiz kein neuer begründet worden, so gilt der Aufenthaltsort als Wohnsitz.
 
-###### c. Wohnsitz <br>nicht selbständiger Personen
+###### c. Wohnsitz nicht selbständiger Personen
 
 ###### Art. 25[^art_25-1]
 
@@ -254,28 +244,26 @@ Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen d
 
 <sup>2</sup> Bevormundete Personen haben ihren Wohnsitz am Sitz der Vormundschaftsbehörde.
 
-[^art_25-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
-[^art_25-2]: Ausdruck gemäss Ziff. I 1 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^art_25-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
+[^art_25-2]: Ausdruck gemäss Ziff. I 1 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). Diese Änd. ist im ganzen Erlass berücksichtigt. 
 
-###### d. Aufenthalt <br>in Anstalten
+###### d. Aufenthalt in Anstalten
 
 ###### Art. 26
 
-Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Unterbringung einer Person in einer Erziehungs, Versorgungs, Heil- oder Strafanstalt begründen keinen Wohnsitz.
+Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Unterbringung einer Person in einer Erziehungs-, Versorgungs-, Heil- oder Strafanstalt begründen keinen Wohnsitz.
 
-##### B. Schutz der <br>Persönlichkeit
+### B. Schutz der Persönlichkeit
 
-###### I. Vor übermässiger <br>Bindung
-
-###### Art. 27
+#### Art. 27
 
 <sup>1</sup> Auf die Rechts- und Handlungsfähigkeit kann niemand ganz oder zum Teil verzichten.
 
 <sup>2</sup> Niemand kann sich seiner Freiheit entäussern oder sich in ihrem Gebrauch in einem das Recht oder die Sittlichkeit verletzenden Grade beschränken.
 
-###### II. Gegen <br>Verletzungen
+#### II. Gegen Verletzungen
 
-###### 1. Grundsatz
+##### 1. Grundsatz
 
 ###### Art. 28[^art_28-1]
 
@@ -283,11 +271,13 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>2</sup> Eine Verletzung ist widerrechtlich, wenn sie nicht durch Einwilligung des Verletzten, durch ein überwiegendes privates oder öffentliches Interesse oder durch Gesetz gerechtfertigt ist.
 
-[^art_28-1]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
+[^art_28-1]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636). 
 
-###### 2. Klage
+##### 2. Klage
 
-###### Art. 28*a*[^art_28a-1]
+##### 3. ...
+
+###### Art. 28a[^art_28a-1]
 
 <sup>1</sup> Der Kläger kann dem Gericht beantragen:
 
@@ -299,19 +289,17 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>3</sup> Vorbehalten bleiben die Klagen auf Schadenersatz und Genugtuung sowie auf Herausgabe eines Gewinns entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag.
 
-[^art_28a-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
+[^art_28a-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636). 
 
-###### 3. ...
+###### Art. 28b[^art_28b-1]
 
-###### Art. 28*b*[^art_28b-1]
+[^art_28b-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983 (AS 1984 778; BBl 1982 II 636). Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272). 
 
-[^art_28b-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983 (AS 1984 778; BBl 1982 II 636). Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
-
-###### 4. Vorsorgliche Massnahmen
+##### 4. Vorsorgliche Massnahmen
 
 ###### a. Voraussetzungen
 
-###### Art. 28*c*[^art_28c-1]
+###### Art. 28c[^art_28c-1]
 
 <sup>1</sup> Wer glaubhaft macht, dass er in seiner Persönlichkeit widerrechtlich verletzt ist oder eine solche Verletzung befürchten muss und dass ihm aus der Verletzung ein nicht leicht wiedergutzumachender Nachteil droht, kann die Anordnung vorsorglicher Massnahmen verlangen.
 
@@ -322,11 +310,11 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>3</sup> Eine Verletzung durch periodisch erscheinende Medien kann das Gericht jedoch nur dann vorsorglich verbieten oder beseitigen, wenn sie einen besonders schweren Nachteil verursachen kann, offensichtlich kein Rechtfertigungsgrund vorliegt und die Massnahme nicht unverhältnismässig erscheint.
 
-[^art_28c-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
+[^art_28c-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636). 
 
 ###### b. Verfahren
 
-###### Art. 28*d*[^art_28d-1]
+###### Art. 28d[^art_28d-1]
 
 <sup>1</sup> Das Gericht gibt dem Gesuchsgegner Gelegenheit, sich zu äussern.
 
@@ -334,21 +322,21 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>3</sup> Kann eine vorsorgliche Massnahme dem Gesuchsgegner schaden, so kann das Gericht vom Gesuchsteller eine Sicherheitsleistung verlangen.
 
-[^art_28d-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
+[^art_28d-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636). 
 
 ###### c. Vollstreckung
 
-###### Art. 28*e*[^art_28e-1]
+###### Art. 28e[^art_28e-1]
 
 <sup>1</sup> Vorsorgliche Massnahmen werden in allen Kantonen wie Urteile vollstreckt.
 
 <sup>2</sup> Vorsorgliche Massnahmen, die angeordnet werden, bevor die Klage rechtshängig ist, fallen dahin, wenn der Gesuchsteller nicht innerhalb der vom Gericht festgesetzten Frist, spätestens aber innert 30 Tagen, Klage erhebt.
 
-[^art_28e-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
+[^art_28e-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636). 
 
 ###### d. Schadenersatz
 
-###### Art. 28*f*[^art_28f-1]
+###### Art. 28f [^art_28f-1]
 
 <sup>1</sup> Der Gesuchsteller hat den durch eine vorsorgliche Massnahme entstandenen Schaden zu ersetzen, wenn der Anspruch, für den sie bewilligt worden ist, nicht zu Recht bestanden hat; trifft ihn jedoch kein oder nur ein leichtes Verschulden, so kann das Gericht Begehren abweisen oder die Entschädigung herabsetzen.
 
@@ -356,44 +344,44 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>3</sup> Eine bestellte Sicherheit ist freizugeben, wenn feststeht, dass keine Schadenersatzklage erhoben wird; bei Ungewissheit setzt das Gericht Frist zur Klage.
 
-[^art_28f-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
-[^art_28f-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
+[^art_28f-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636). 
+[^art_28f-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272). 
 
-###### 5. Recht auf <br>Gegendarstellung
+##### 5. Recht auf Gegendarstellung
 
 ###### a. Grundsatz
 
-###### Art. 28*g*[^art_28g-1]
+###### Art. 28g[^art_28g-1]
 
 <sup>1</sup> Wer durch Tatsachendarstellungen in periodisch erscheinenden Medien, insbesondere Presse, Radio und Fernsehen, in seiner Persönlichkeit unmittelbar betroffen ist, hat Anspruch auf Gegendarstellung.
 
 <sup>2</sup> Kein Anspruch auf Gegendarstellung besteht, wenn über öffentliche Verhandlungen einer Behörde wahrheitsgetreu berichtet wurde und die betroffene Person an den Verhandlungen teilgenommen hat.
 
-[^art_28g-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
+[^art_28g-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636). 
 
-###### b. Form <br>und Inhalt
+###### b. Form und Inhalt
 
-###### Art. 28*h*[^art_28h-1]
+###### Art. 28h[^art_28h-1]
 
 <sup>1</sup> Der Text der Gegendarstellung ist in knapper Form auf den Gegenstand der beanstandeten Darstellung zu beschränken.
 
 <sup>2</sup> Die Gegendarstellung kann verweigert werden, wenn sie offensichtlich unrichtig ist oder wenn sie gegen das Recht oder die guten Sitten verstösst.
 
-[^art_28h-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
+[^art_28h-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636). 
 
 ###### c. Verfahren
 
-###### Art. 28*i*[^art_28i-1]
+###### Art. 28i[^art_28i-1]
 
 <sup>1</sup> Der Betroffene muss den Text der Gegendarstellung innert 20 Tagen, nachdem er von der beanstandeten Tatsachendarstellung Kenntnis erhalten hat, spätestens jedoch drei Monate nach der Verbreitung, an das Medienunternehmen absenden.
 
 <sup>2</sup> Das Medienunternehmen teilt dem Betroffenen unverzüglich mit, wann es die Gegendarstellung veröffentlicht oder weshalb es sie zurückweist.
 
-[^art_28i-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
+[^art_28i-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636). 
 
 ###### d. Veröffentlichung
 
-###### Art. 28*k*[^art_28k-1]
+###### Art. 28k[^art_28k-1]
 
 <sup>1</sup> Die Gegendarstellung ist sobald als möglich zu veröffentlichen, und zwar so, dass sie den gleichen Personenkreis wie die beanstandete Tatsachendarstellung erreicht.
 
@@ -401,11 +389,11 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>3</sup> Die Veröffentlichung der Gegendarstellung erfolgt kostenlos.
 
-[^art_28k-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
+[^art_28k-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636). 
 
-###### e. Anrufung <br>des Gerichts
+###### e. Anrufung des Gerichts
 
-###### Art. 28*l*[^art_28l-1]
+###### Art. 28l[^art_28l-1]
 
 <sup>1</sup> Verhindert das Medienunternehmen die Ausübung des Gegendarstellungsrechts, verweigert es die Gegendarstellung oder veröffentlicht es diese nicht korrekt, so kann der Betroffene das Gericht anrufen.
 
@@ -415,12 +403,12 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>4</sup> Rechtsmittel haben keine aufschiebende Wirkung.
 
-[^art_28l-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
-[^art_28l-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
+[^art_28l-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636). 
+[^art_28l-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272). 
 
-###### III. Recht <br>auf den Namen
+#### III. Recht auf den Namen
 
-###### 1. Namensschutz
+##### 1. Namensschutz
 
 ###### Art. 29
 
@@ -428,7 +416,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>2</sup> Wird jemand dadurch beeinträchtigt, dass ein anderer sich seinen Namen anmasst, so kann er auf Unterlassung dieser Anmassung sowie bei Verschulden auf Schadenersatz und, wo die Art der Beeinträchtigung es rechtfertigt, auf Leistung einer Geldsumme als Genugtuung klagen.
 
-###### 2. Namensänderung
+##### 2. Namensänderung
 
 ###### Art. 30
 
@@ -438,22 +426,22 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>3</sup> Wer durch Namensänderung verletzt wird, kann sie binnen Jahresfrist, nachdem er von ihr Kenntnis erlangt hat, gerichtlich anfechten.
 
-[^art_30-1]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_30-2]: Aufgehoben durch Ziff. I 2 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1). Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_30-1]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_30-2]: Aufgehoben durch Ziff. I 2 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1). Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-##### C. Anfang <br>und Ende der <br>Persönlichkeit
+### C. Anfang und Ende der Persönlichkeit
 
-###### I. Geburt <br>und Tod
+#### I. Geburt und Tod
 
-###### Art. 31
+##### Art. 31
 
 <sup>1</sup> Die Persönlichkeit beginnt mit dem Leben nach der vollendeten Geburt und endet mit dem Tode.
 
 <sup>2</sup> Vor der Geburt ist das Kind unter dem Vorbehalt rechtsfähig, dass es lebendig geboren wird.
 
-###### II. Beweis
+#### II. Beweis
 
-###### 1. Beweislast
+##### 1. Beweislast
 
 ###### Art. 32
 
@@ -461,7 +449,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>2</sup> Kann nicht bewiesen werden, dass von mehreren gestorbenen Personen die eine die andere überlebt habe, so gelten sie als gleichzeitig gestorben.
 
-###### 2. Beweismittel
+##### 2. Beweismittel
 
 ###### a. Im allgemeinen
 
@@ -471,15 +459,15 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>2</sup> Fehlen solche oder sind die vorhandenen als unrichtig erwiesen, so kann der Beweis auf andere Weise erbracht werden.
 
-###### b. Anzeichen <br>des Todes
+###### b. Anzeichen des Todes
 
 ###### Art. 34
 
 Der Tod einer Person kann, auch wenn niemand die Leiche gesehen hat, als erwiesen betrachtet werden, sobald die Person unter Umständen verschwunden ist, die ihren Tod als sicher erscheinen lassen.
 
-###### III. Verschollenerklärung
+#### III. Verschollenerklärung
 
-###### 1. Im allgemeinen
+##### 1. Im allgemeinen
 
 ###### Art. 35
 
@@ -487,9 +475,9 @@ Der Tod einer Person kann, auch wenn niemand die Leiche gesehen hat, als erwiese
 
 <sup>2</sup> …[^art_35-1]
 
-[^art_35-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
+[^art_35-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272). 
 
-###### 2. Verfahren
+##### 2. Verfahren
 
 ###### Art. 36
 
@@ -499,13 +487,13 @@ Der Tod einer Person kann, auch wenn niemand die Leiche gesehen hat, als erwiese
 
 <sup>3</sup> Diese Frist ist auf mindestens ein Jahr seit der erstmaligen Auskündung anzusetzen.
 
-###### 3. Wegfallen <br>des Gesuches
+##### 3. Wegfallen des Gesuches
 
 ###### Art. 37
 
 Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Nachrichten über ihn ein, oder wird der Zeitpunkt seines Todes nachgewiesen, so fällt das Gesuch dahin.
 
-###### 4. Wirkung
+##### 4. Wirkung
 
 ###### Art. 38
 
@@ -515,15 +503,15 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 <sup>3</sup> Die Verschollenerklärung löst die Ehe auf.[^art_38-1]
 
-[^art_38-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_38-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-#### Zweiter Abschnitt:[^zweiter_abschnitt_die_beurkundung_des_pe-1] Die Beurkundung des Personenstandes
+### Zweiter Abschnitt:[^zweiter_abschnitt_33_die_beurkundung_des-1] Die Beurkundung des Personenstandes
 
-[^zweiter_abschnitt_die_beurkundung_des_pe-1]: Fassung gemäss Ziff. I 1 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^zweiter_abschnitt_33_die_beurkundung_des-1]: Fassung gemäss Ziff. I 1 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-##### A. Register
+#### A. Register
 
-###### I. Allgemeines
+##### I. Allgemeines
 
 ###### Art. 39
 
@@ -537,7 +525,7 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 - 4. die Kantons- und Gemeindebürgerrechte;
 - 5. die Staatsangehörigkeit.
 
-###### II. Meldepflicht und Datenschutz
+##### II. Meldepflicht und Datenschutz
 
 ###### Art. 40
 
@@ -547,7 +535,7 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 <sup>3</sup> Er sorgt auf dem Gebiet der Beurkundung des Personenstandes für den Schutz der Persönlichkeit und der Grundrechte der Personen, über die Daten bearbeitet werden.
 
-###### III. Nachweis <br>nicht streitiger <br>Angaben
+##### III. Nachweis nicht streitiger Angaben
 
 ###### Art. 41
 
@@ -555,9 +543,9 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 <sup>2</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte ermahnt die erklärende Person zur Wahrheit und weist sie auf die Straffolgen einer falschen Erklärung hin.
 
-###### IV. Bereinigung
+##### IV. Bereinigung
 
-###### 1. Durch das <br>Gericht
+###### 1. Durch das Gericht
 
 ###### Art. 42
 
@@ -565,17 +553,17 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 <sup>2</sup> Die kantonalen Aufsichtsbehörden sind ebenfalls klageberechtigt.
 
-###### 2. Durch die <br>Zivilstandsbehörden
+###### 2. Durch die Zivilstandsbehörden
 
 ###### Art. 43
 
 Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensichtlichen Versehen oder Irrtum beruhen.
 
-##### B. Organisation
+#### B. Organisation
 
-###### I. Zivilstandsbehörden
+##### I. Zivilstandsbehörden
 
-###### 1. Zivilstandsbeamtinnen <br>und Zivilstandsbeamte
+###### 1. Zivilstandsbeamtinnen und Zivilstandsbeamte
 
 ###### Art. 44
 
@@ -604,7 +592,7 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 <sup>3</sup> Der Bund übt die Oberaufsicht aus.
 
-###### II. Haftung
+##### II. Haftung
 
 ###### Art. 46
 
@@ -614,9 +602,9 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 <sup>3</sup> Auf Personen, die vom Bund angestellt sind, findet das Verantwortlichkeitsgesetz[^art_46-1] Anwendung.
 
-[^art_46-1]: SR 170.32
+[^art_46-1]: SR 170.32 
 
-###### III. Disziplinarmassnahmen
+##### III. Disziplinarmassnahmen
 
 ###### Art. 47
 
@@ -626,9 +614,9 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 <sup>3</sup> Vorbehalten bleibt die strafrechtliche Verfolgung.
 
-##### C. Ausführungsbestimmungen
+#### C. Ausführungsbestimmungen
 
-###### I. Bundesrecht
+##### I. Bundesrecht
 
 ###### Art. 48
 
@@ -644,7 +632,7 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 <sup>4</sup> Er legt die im Zivilstandswesen zu erhebenden Gebühren fest.
 
-###### II. Kantonales <br>Recht
+##### II. Kantonales Recht
 
 ###### Art. 49
 
@@ -658,13 +646,11 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 Aufgehoben
 
-### Zweiter Titel: Die juristischen Personen
+### Zweiter Titel: Die juristischen Personen Erster Abschnitt: Allgemeine Bestimmungen 
 
-#### Erster Abschnitt: Allgemeine Bestimmungen
+#### A. Persönlichkeit
 
-##### A. Persönlichkeit
-
-###### Art. 52
+##### Art. 52
 
 <sup>1</sup> Die körperschaftlich organisierten Personenverbindungen und die einem besondern Zwecke gewidmeten und selbständigen Anstalten erlangen das Recht der Persönlichkeit durch die Eintragung in das Handelsregister.
 
@@ -672,21 +658,21 @@ Aufgehoben
 
 <sup>3</sup> Personenverbindungen und Anstalten zu unsittlichen oder widerrechtlichen Zwecken können das Recht der Persönlichkeit nicht erlangen.
 
-##### B. Rechtsfähigkeit
+#### B. Rechtsfähigkeit
 
-###### Art. 53
+##### Art. 53
 
 Die juristischen Personen sind aller Rechte und Pflichten fähig, die nicht die natürlichen Eigenschaften des Menschen, wie das Geschlecht, das Alter oder die Verwandtschaft zur notwendigen Voraussetzung haben.
 
-##### C. Handlungsfähigkeit
+#### C. Handlungsfähigkeit
 
-###### I. Voraussetzung
+##### I. Voraussetzung
 
 ###### Art. 54
 
 Die juristischen Personen sind handlungsfähig, sobald die nach Gesetz und Statuten hiefür unentbehrlichen Organe bestellt sind.
 
-###### II. Betätigung
+##### II. Betätigung
 
 ###### Art. 55
 
@@ -696,15 +682,15 @@ Die juristischen Personen sind handlungsfähig, sobald die nach Gesetz und Statu
 
 <sup>3</sup> Für ihr Verschulden sind die handelnden Personen ausserdem persönlich verantwortlich.
 
-##### D. Wohnsitz
+#### D. Wohnsitz
 
-###### Art. 56
+##### Art. 56
 
 Der Wohnsitz der juristischen Personen befindet sich, wenn ihre Statuten es nicht anders bestimmen, an dem Orte, wo ihre Verwaltung geführt wird.
 
-##### E. Aufhebung
+#### E. Aufhebung
 
-###### I. Vermögensverwendung
+##### I. Vermögensverwendung
 
 ###### Art. 57
 
@@ -714,15 +700,15 @@ Der Wohnsitz der juristischen Personen befindet sich, wenn ihre Statuten es nich
 
 <sup>3</sup> Wird eine juristische Person wegen Verfolgung unsittlicher oder widerrechtlicher Zwecke gerichtlich aufgehoben, so fällt das Vermögen an das Gemeinwesen, auch wenn etwas anderes bestimmt worden ist.
 
-###### II. Liquidation
+##### II. Liquidation
 
 ###### Art. 58
 
 Das Verfahren bei der Liquidation des Vermögens der juristischen Personen richtet sich nach den Vorschriften, die für die Genossenschaften aufgestellt sind.
 
-##### F. Vorbehalt <br>des öffentlichen und des <br>Gesellschafts- und Genossenschaftsrechtes
+#### F. Vorbehalt des öffentlichen und des Gesellschafts- und Genossenschaftsrechtes
 
-###### Art. 59
+##### Art. 59
 
 <sup>1</sup> Für die öffentlich-rechtlichen und kirchlichen Körperschaften und Anstalten bleibt das öffentliche Recht des Bundes und der Kantone vorbehalten.
 
@@ -752,13 +738,13 @@ Das Verfahren bei der Liquidation des Vermögens der juristischen Personen richt
 
 <sup>3</sup> Der Anmeldung sind die Statuten und das Verzeichnis der Vorstandsmitglieder beizufügen.
 
-###### III. Vereine <br>ohne Persönlichkeit
+###### III. Vereine ohne Persönlichkeit
 
 ###### Art. 62
 
 Vereine, denen die Persönlichkeit nicht zukommt, oder die sie noch nicht erlangt haben, sind den einfachen Gesellschaften gleichgestellt.
 
-###### IV. Verhältnis <br>der Statuten <br>zum Gesetz
+###### IV. Verhältnis der Statuten zum Gesetz
 
 ###### Art. 63
 
@@ -770,7 +756,7 @@ Vereine, denen die Persönlichkeit nicht zukommt, oder die sie noch nicht erlang
 
 ###### I. Vereinsversammlung
 
-###### 1. Bedeutung <br>und Einberufung
+###### 1. Bedeutung und Einberufung
 
 ###### Art. 64
 
@@ -800,7 +786,7 @@ Vereine, denen die Persönlichkeit nicht zukommt, oder die sie noch nicht erlang
 
 <sup>2</sup> Die schriftliche Zustimmung aller Mitglieder zu einem Antrag ist einem Beschlusse der Vereinsversammlung gleichgestellt.
 
-###### b. Stimmrecht <br>und Mehrheit
+###### b. Stimmrecht und Mehrheit
 
 ###### Art. 67
 
@@ -910,7 +896,7 @@ Ist der Verein im Handelsregister eingetragen, so hat der Vorstand oder das Geri
 
 Zur Errichtung einer Stiftung bedarf es der Widmung eines Vermögens für einen besondern Zweck.
 
-###### II. Form der <br>Errichtung
+###### II. Form der Errichtung
 
 ###### Art. 81
 
@@ -942,17 +928,17 @@ Eine Stiftung kann von den Erben oder den Gläubigern des Stifters gleich einer 
 
 <sup>2</sup> Die Aufsichtsbehörde hat dafür zu sorgen, dass das Stiftungsvermögen seinen Zwecken gemäss verwendet wird.
 
-##### D. Umwandlung <br>der Stiftung
+##### D. Umwandlung der Stiftung
 
-###### I. Änderung <br>der Organisation
+###### I. Änderung der Organisation
 
 ###### Art. 85
 
 Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des Bundes steht, der Bundesrat[^art_85-1] darf auf Antrag der Aufsichtsbehörde und nach Anhörung des obersten Stiftungsorganes die Organisation der Stiftung abändern, wenn die Erhaltung des Vermögens oder die Wahrung des Zweckes der Stiftung die Abänderung dringend erheischt.
 
-[^art_85-1]: Heute: das zuständige Dep. des BR (Art. 47 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 – SR 172.010). Gegen die Entscheide des Dep. sowie der kantonalen Aufsichtsbehörden ist die Verwaltungsgerichtsbeschwerde an das BGer zulässig (Art. 97 ff. OG – SR 173.110).
+[^art_85-1]: Heute: das zuständige Dep. des BR (Art. 47 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 – SR 172.010). Gegen die Entscheide des Dep. sowie der kantonalen Aufsichtsbehörden ist die Verwaltungsgerichtsbeschwerde an das BGer zulässig (Art. 97 ff. OG – SR 173.110).  
 
-###### II. Änderung <br>des Zweckes
+###### II. Änderung des Zweckes
 
 ###### Art. 86
 
@@ -960,9 +946,9 @@ Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des 
 
 <sup>2</sup> Unter den gleichen Voraussetzungen können Auflagen oder Bedingungen, die den Stiftungszweck beeinträchtigen, aufgehoben oder abgeändert werden.
 
-[^art_86-1]: Heute: das zuständige Dep. des BR (Art. 47 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 – SR 172.010). Gegen die Entscheide des Dep. sowie der kantonalen Aufsichtsbehörden ist die Verwaltungsgerichtsbeschwerde an das BGer zulässig (Art. 97 ff. OG – SR 173.110).
+[^art_86-1]: Heute: das zuständige Dep. des BR (Art. 47 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 – SR 172.010). Gegen die Entscheide des Dep. sowie der kantonalen Aufsichtsbehörden ist die Verwaltungsgerichtsbeschwerde an das BGer zulässig (Art. 97 ff. OG – SR 173.110). 
 
-##### E. Familienstiftungen und kirchliche <br>Stiftungen
+##### E. Familienstiftungen und kirchliche Stiftungen
 
 ###### Art. 87
 
@@ -980,7 +966,7 @@ Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des 
 
 <sup>2</sup> Sie erfolgt durch das Gericht, wenn der Zweck der Stiftung widerrechtlich oder unsittlich geworden ist.
 
-###### II. Klagerecht und Löschung <br>im Register
+###### II. Klagerecht und Löschung
 
 ###### Art. 89
 
@@ -988,43 +974,83 @@ Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des 
 
 <sup>2</sup> Die Aufhebung ist dem Registerführer behufs Löschung des Eintrages anzuzeigen.
 
-##### G. Personalfürsorgestiftungen
+##### G. Personalfürsorgestiftungen[^g_personalfürsorgestiftungen-1]
 
-###### Art. 89bis[^art_89bis-1]
+[^g_personalfürsorgestiftungen-1]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (SR 220 am Schluss, Schl- und UeB zum X. Tit.). 
 
-<sup>1</sup> Für Personalfürsorgeeinrichtungen, die gemäss Artikel 331 des Obligationenrechts[^art_89bis-2] in Form der Stiftung errichtet worden sind, gelten überdies noch folgende Bestimmungen.[^art_89bis-3]
+###### Art. 89<sup>bis 37</sup>
+
+<sup>1</sup> Für Personalfürsorgeeinrichtungen, die gemäss Artikel 331 des Obligationenrechts[^art_89-1] in Form der Stiftung errichtet worden sind, gelten überdies noch folgende Bestimmungen.[^art_89-2]
 
 <sup>2</sup> Die Stiftungsorgane haben den Begünstigten über die Organisation, die Tätigkeit und die Vermögenslage der Stiftung den erforderlichen Aufschluss zu erteilen.
 
-<sup>3</sup> Leisten die Arbeitnehmer Beiträge an die Stiftung, so sind sie an der Verwaltung wenigstens nach Massgabe dieser Beiträge zu beteiligen; soweit möglich haben die Arbeitnehmer ihre Vertretung aus dem Personal des Arbeitgebers zu wählen.[^art_89bis-4]
+<sup>3</sup> Leisten die Arbeitnehmer Beiträge an die Stiftung, so sind sie an der Verwaltung wenigstens nach Massgabe dieser Beiträge zu beteiligen; soweit möglich haben die Arbeitnehmer ihre Vertretung aus dem Personal des Arbeitgebers zu wählen.[^art_89-3]
 
-<sup>4</sup> …[^art_89bis-5]
+<sup>4</sup> …[^art_89-4]
 
 <sup>5</sup> Die Begünstigten können auf Ausrichtung von Leistungen der Stiftung klagen, wenn sie Beiträge an diese entrichtet haben oder wenn ihnen nach den Stiftungsbestimmungen ein Rechtsanspruch auf Leistungen zusteht.
 
-<sup>6</sup> Für Personalfürsorgestiftungen, die auf dem Gebiet der Alters, Hinterlassenen- und Invalidenvorsorge tätig sind, gelten überdies die folgenden Bestimmungen des Bundesgesetzes vom 25. Juni 1982[^art_89bis-6] über die berufliche Alters, Hinterlassenen- und Invalidenvorsorge: Artikel 52 (Verantwortlichkeit), Artikel 53 (Kontrolle), die Artikel 56 Absatz 1 Buchstabe c und Absätze 2–5, 56*a*, 57 und 59 (Sicherheitsfonds), die Artikel 61 und 62 (Aufsicht), Artikel 71 (Vermögensverwaltung), die Artikel 73 und 74 (Rechtspflege) sowie die Artikel 75–79 (Strafbestimmungen).[^art_89bis-7]
+<sup>6</sup> Für Personalfürsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, gelten überdies die folgenden Bestimmungen des Bundesgesetzes vom 25. Juni 1982[^art_89-5] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge über:
 
-[^art_89bis-1]: Eingefügt durch Ziff. II des BG vom 21. März 1958, in Kraft seit 1. Juli 1958 (AS 1958 379 381; BBl 1956 II 825).
-[^art_89bis-2]: SR 220
-[^art_89bis-3]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (SR 220 am Schluss, Schl- und UeB zum X. Tit.).
-[^art_89bis-4]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (SR 220 am Schluss, Schl- und UeB zum X. Tit.).
-[^art_89bis-5]: Aufgehoben durch Ziff. III des BG vom 21. Juni 1996 (AS 1996 3067; BBl 1996 I 564 580).
-[^art_89bis-6]: SR 831.40
-[^art_89bis-7]: Eingefügt durch Ziff. 1 des Anhangs zum BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (SR 831.40). Fassung gemäss Ziff. III des BG vom 21. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3067 3070; BBl 1996 I 564 580).
+- 1. die Definition und Grundsätze der beruflichen Vorsorge sowie des versicherbaren Lohnes oder des versicherbaren Einkommens (Art. 1),
+- 2. die zusätzlichen Einkäufe für den Vorbezug der Altersleistung (Art. 13a Abs. 8[^art_89-6]),
+- 3. die Begünstigten bei Hinterlassenenleistungen (Art. 20a), 4. die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2 und 3),
 
-## Zweiter Teil: Das Familienrecht
+5\. die Verjährung von Ansprüchen und die Aufbewahrung von Vorsorgeunterlagen (Art. 41),
 
-### Erste Abteilung: Das Eherecht
+6\. die Verantwortlichkeit (Art. 52),
 
-#### Dritter Titel:[^dritter_titel_die_eheschliessung-1] Die Eheschliessung
+7\. die Kontrolle (Art. 53),
 
-[^dritter_titel_die_eheschliessung-1]: Fassung gemäss Ziff. I 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+8\. die Interessenkonflikte (Art. 53a),
 
-##### Erster Abschnitt: Das Verlöbnis
+9\. die Teil- oder Gesamtliquidation (Art. 53b–53d),
 
-###### A. Verlobung
+10\. die Auflösung von Verträgen (Art. 53e),
 
-###### Art. 90
+11\. den Sicherheitsfonds (Art. 56 Abs. 1 Bst. c und Abs. 2–5, Art. 56a, 57 und 59),
+
+12\. die Aufsicht (Art. 61, 62 und 64),
+
+13\. die Gebühren (Art. 63a),
+
+14\. die finanzielle Sicherheit (Art. 65 Abs. 1 und 3, Art. 66 Abs. 4, Art. 67 und 69),
+
+15\. die Transparenz (Art. 65a),
+
+16\. die Rückstellungen (Art. 65b),
+
+17\. die Versicherungsverträge zwischen Vorsorgeeinrichtungen und Versicherungseinrichtungen (Art. 68 Abs. 3 und 4),
+
+18\. die Vermögensverwaltung (Art. 71),
+
+19\. die Rechtspflege (Art. 73 und 74),
+
+20\. die Strafbestimmungen (Art. 75 – 79),
+
+21\. den Einkauf (Art. 79b),
+
+22\. den versicherbaren Lohn und das versicherbare Einkommen (Art. 79c),
+
+23\. die Information der Versicherten (Art. 86b).[^art_89-7]
+
+[^art_89-1]: SR 220 
+[^art_89-2]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (SR 220 am Schluss, Schl- und UeB zum X. Tit.). 
+[^art_89-3]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (SR 220 am Schluss, Schl- und UeB zum X. Tit.). 
+[^art_89-4]: Aufgehoben durch Ziff. III des BG vom 21. Juni 1996 (AS 1996 3067; BBl 1996 I 564 580). 
+[^art_89-5]: SR 831.40 
+[^art_89-6]: Art. 13a tritt mit der 11. AHV-Revision vom 3. Okt. 2003 (BBl 2003 6629) in Kraft. 
+[^art_89-7]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (SR 831.40). Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10-12, 14 (mit Ausnahme von Art. 66 Abs. 4), 15, 17-20 und 23 in Kraft seit 1. April 2004, Ziff. 3-5, 8, 9, 13, 14 (Art. 66 Abs. 4) und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 (AS 2004 1677 1700; BBl 2000 2637). 
+
+## Zweiter Teil: Das Familienrecht Erste Abteilung: Das Eherecht Dritter Titel:[^zweiter_teil_das_familienrecht-1] Die Eheschliessung 
+
+[^zweiter_teil_das_familienrecht-1]: Fassung gemäss Ziff. I 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
+
+### Erster Abschnitt: Das Verlöbnis
+
+#### A. Verlobung
+
+##### Art. 90
 
 <sup>1</sup> Das Verlöbnis wird durch das Eheversprechen begründet.
 
@@ -1032,9 +1058,9 @@ Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des 
 
 <sup>3</sup> Aus dem Verlöbnis entsteht kein klagbarer Anspruch auf Eingehung der Ehe.
 
-###### B. Auflösung <br>des Verlöbnisses
+#### B. Auflösung des Verlöbnisses
 
-###### I. Geschenke
+##### I. Geschenke
 
 ###### Art. 91
 
@@ -1042,31 +1068,31 @@ Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des 
 
 <sup>2</sup> Sind die Geschenke nicht mehr vorhanden, so richtet sich die Rückerstattung nach den Bestimmungen über die ungerechtfertigte Bereicherung.
 
-###### II. Beitragspflicht
+##### II. Beitragspflicht
 
 ###### Art. 92
 
 Hat einer der Verlobten im Hinblick auf die Eheschliessung in guten Treuen Veranstaltungen getroffen, so kann er bei Auflösung des Verlöbnisses vom andern einen angemessenen Beitrag verlangen, sofern dies nach den gesamten Umständen nicht als unbillig erscheint.
 
-###### III. Verjährung
+##### III. Verjährung
 
 ###### Art. 93
 
 Die Ansprüche aus dem Verlöbnis verjähren mit Ablauf eines Jahres nach der Auflösung.
 
-##### Zweiter Abschnitt: Die Ehevoraussetzungen
+### Zweiter Abschnitt: Die Ehevoraussetzungen
 
-###### A. Ehefähigkeit
+#### A. Ehefähigkeit
 
-###### Art. 94
+##### Art. 94
 
 <sup>1</sup> Um die Ehe eingehen zu können, müssen die Brautleute das 18. Altersjahr zurückgelegt haben und urteilsfähig sein.
 
 <sup>2</sup> Die entmündigte Person braucht die Zustimmung des gesetzlichen Vertreters. Sie kann gegen die Verweigerung dieser Zustimmung das Gericht anrufen.
 
-###### B. Ehehindernisse
+#### B. Ehehindernisse
 
-###### I. Verwandtschaft und <br>Stiefkindverhältnis
+##### I. Verwandtschaft und Stiefkindverhältnis
 
 ###### Art. 95
 
@@ -1077,17 +1103,17 @@ Die Ansprüche aus dem Verlöbnis verjähren mit Ablauf eines Jahres nach der Au
 
 <sup>2</sup> Die Adoption hebt das Ehehindernis der Verwandtschaft zwischen dem Adoptivkind und seinen Nachkommen einerseits und seiner angestammten Familie anderseits nicht auf.
 
-###### II. Frühere Ehe
+##### II. Frühere Ehe
 
 ###### Art. 96
 
 Wer eine neue Ehe eingehen will, hat den Nachweis zu erbringen, dass die frühere Ehe für ungültig erklärt oder aufgelöst worden ist.
 
-##### Dritter Abschnitt: <br>Vorbereitung der Eheschliessung und Trauung
+### Dritter Abschnitt: Vorbereitung der Eheschliessung und Trauung 
 
-###### A. Grundsätze
+#### A. Grundsätze
 
-###### Art. 97
+##### Art. 97
 
 <sup>1</sup> Die Ehe wird nach dem Vorbereitungsverfahren vor der Zivilstandsbeamtin oder dem Zivilstandsbeamten geschlossen.
 
@@ -1095,9 +1121,9 @@ Wer eine neue Ehe eingehen will, hat den Nachweis zu erbringen, dass die früher
 
 <sup>3</sup> Eine religiöse Eheschliessung darf vor der Ziviltrauung nicht durchgeführt werden.
 
-###### B. Vorbereitungsverfahren
+#### B. Vorbereitungsverfahren
 
-###### I. Gesuch
+##### I. Gesuch
 
 ###### Art. 98
 
@@ -1107,7 +1133,7 @@ Wer eine neue Ehe eingehen will, hat den Nachweis zu erbringen, dass die früher
 
 <sup>3</sup> Sie haben ihre Personalien mittels Dokumenten zu belegen und beim Zivilstandsamt persönlich zu erklären, dass sie die Ehevoraussetzungen erfüllen; sie legen die nötigen Zustimmungen vor.
 
-###### II. Durchführung und Abschluss des Vorbereitungsverfahrens
+##### II. Durchführung und Abschluss des Vorbereitungsverfahrens
 
 ###### Art. 99
 
@@ -1121,7 +1147,7 @@ Wer eine neue Ehe eingehen will, hat den Nachweis zu erbringen, dass die früher
 
 <sup>3</sup> Es legt im Einvernehmen mit den Verlobten im Rahmen der kantonalen Vorschriften den Zeitpunkt der Trauung fest oder stellt auf Antrag eine Ermächtigung zur Trauung in einem andern Zivilstandskreis aus.
 
-###### III. Fristen
+##### III. Fristen
 
 ###### Art. 100
 
@@ -1129,9 +1155,9 @@ Wer eine neue Ehe eingehen will, hat den Nachweis zu erbringen, dass die früher
 
 <sup>2</sup> Ist einer der Verlobten in Todesgefahr und ist zu befürchten, dass die Trauung bei Beachtung der Frist von zehn Tagen nicht mehr möglich ist, so kann die Zivilstandsbeamtin oder der Zivilstandsbeamte auf ärztliche Bestätigung hin die Frist abkürzen oder die Trauung unverzüglich vornehmen.
 
-###### C. Trauung
+#### C. Trauung
 
-###### I. Ort
+##### I. Ort
 
 ###### Art. 101
 
@@ -1141,7 +1167,7 @@ Wer eine neue Ehe eingehen will, hat den Nachweis zu erbringen, dass die früher
 
 <sup>3</sup> Weisen die Verlobten nach, dass es für sie offensichtlich unzumutbar ist, sich in das Trauungslokal zu begeben, so kann die Trauung an einem andern Ort stattfinden.
 
-###### II. Form
+##### II. Form
 
 ###### Art. 102
 
@@ -1151,23 +1177,23 @@ Wer eine neue Ehe eingehen will, hat den Nachweis zu erbringen, dass die früher
 
 <sup>3</sup> Bejahen die Verlobten die Frage, wird die Ehe durch ihre beidseitige Zustimmung als geschlossen erklärt.
 
-###### D. Ausführungsbestimmungen
+#### D. Ausführungsbestimmungen
 
-###### Art. 103
+##### Art. 103
 
 Der Bundesrat und, im Rahmen ihrer Zuständigkeit, die Kantone erlassen die nötigen Ausführungsbestimmungen.
 
-##### Vierter Abschnitt: Die Eheungültigkeit
+### Vierter Abschnitt: Die Eheungültigkeit
 
-###### A. Grundsatz
+#### A. Grundsatz
 
-###### Art. 104
+##### Art. 104
 
 Die vor der Zivilstandsbeamtin oder dem Zivilstandsbeamten geschlossene Ehe kann nur aus einem in diesem Abschnitt vorgesehenen Grund für ungültig erklärt werden.
 
-###### B. Unbefristete <br>Ungültigkeit
+#### B. Unbefristete Ungültigkeit
 
-###### I. Gründe
+##### I. Gründe
 
 ###### Art. 105
 
@@ -1177,9 +1203,9 @@ Ein Ungültigkeitsgrund liegt vor, wenn:
 - 2. zur Zeit der Eheschliessung einer der Ehegatten nicht urteilsfähig ist und seither nicht wieder urteilsfähig geworden ist;
 - 3. die Eheschliessung infolge Verwandtschaft oder Stiefkindverhältnis unter den Ehegatten verboten ist.
 
-[^art_105-1]: Es handelt sich um einen feststehenden Rechtsbegriff, der sich auf Personen beider Geschlechter bezieht (im Gegensatz zu den Ausdrücken «Ehemann» und «Ehefrau»).
+[^art_105-1]: Es handelt sich um einen feststehenden Rechtsbegriff, der sich auf Personen beider Geschlechter bezieht (im Gegensatz zu den Ausdrücken «Ehemann» und «Ehefrau»). 
 
-###### II. Klage
+##### II. Klage
 
 ###### Art. 106
 
@@ -1189,9 +1215,9 @@ Ein Ungültigkeitsgrund liegt vor, wenn:
 
 <sup>3</sup> Die Klage kann jederzeit eingereicht werden.
 
-###### C. Befristete <br>Ungültigkeit
+#### C. Befristete Ungültigkeit
 
-###### I. Gründe
+##### I. Gründe
 
 ###### Art. 107
 
@@ -1202,7 +1228,7 @@ Ein Ehegatte kann verlangen, dass die Ehe für ungültig erklärt wird, wenn er:
 - 3. die Ehe geschlossen hat, weil er über wesentliche persönliche Eigenschaften des anderen absichtlich getäuscht worden ist;
 - 4. die Ehe geschlossen hat, weil er mit einer nahen und erheblichen Gefahr für das Leben, die Gesundheit oder die Ehre seiner selbst oder einer ihm nahe verbundenen Person bedroht wurde.
 
-###### II. Klage
+##### II. Klage
 
 ###### Art. 108
 
@@ -1210,29 +1236,29 @@ Ein Ehegatte kann verlangen, dass die Ehe für ungültig erklärt wird, wenn er:
 
 <sup>2</sup> Das Klagerecht geht nicht auf die Erben über; ein Erbe kann jedoch an der bereits erhobenen Klage festhalten.
 
-###### D. Wirkungen des Urteils
+#### D. Wirkungen des Urteils
 
-###### Art. 109
+##### Art. 109
 
 <sup>1</sup> Die Ungültigkeit einer Ehe wird erst wirksam, nachdem das Gericht die Ungültigerklärung ausgesprochen hat; bis zum Urteil hat die Ehe mit Ausnahme der erbrechtlichen Ansprüche, die der überlebende Ehegatte in jedem Fall verliert, alle Wirkungen einer gültigen Ehe.
 
 <sup>2</sup> Für die Wirkungen der gerichtlichen Ungültigerklärung auf die Ehegatten und die Kinder gelten sinngemäss die Bestimmungen über die Scheidung.
 
-###### E. Zuständigkeit und Verfahren
+#### E. Zuständigkeit und Verfahren
 
-###### Art. 110
+##### Art. 110
 
 Die Zuständigkeit und das Verfahren richten sich sinngemäss nach den Vorschriften des Scheidungsrechts.
 
-#### Vierter Titel:[^vierter_titel_die_ehescheidung_und_die_e-1] Die Ehescheidung und die Ehetrennung
+### Vierter Titel:[^vierter_titel_48_die_ehescheidung_und_di-1] Die Ehescheidung und die Ehetrennung
 
-[^vierter_titel_die_ehescheidung_und_die_e-1]: Fassung gemäss Ziff. I 3 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^vierter_titel_48_die_ehescheidung_und_di-1]: Fassung gemäss Ziff. I 3 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-##### Erster Abschnitt: Die Scheidungsvoraussetzungen
+#### Erster Abschnitt: Die Scheidungsvoraussetzungen
 
-###### A. Scheidung <br>auf gemeinsames Begehren
+##### A. Scheidung auf gemeinsames Begehren
 
-###### I. Umfassende <br>Einigung
+###### I. Umfassende Einigung
 
 ###### Art. 111
 
@@ -1252,15 +1278,13 @@ Die Zuständigkeit und das Verfahren richten sich sinngemäss nach den Vorschrif
 
 <sup>3</sup> Zu den Scheidungsfolgen, über die sie sich nicht einig sind, stellt jeder Ehegatte Anträge, über welche das Gericht im Scheidungsurteil entscheidet.
 
-###### III. Wechsel <br>zur Scheidung <br>auf Klage
+###### III. Wechsel zur Scheidung auf Klage
 
 ###### Art. 113
 
 Gelangt das Gericht zum Entscheid, dass die Voraussetzungen für eine Scheidung auf gemeinsames Begehren nicht erfüllt sind, so setzt es jedem Ehegatten eine Frist, um das Scheidungsbegehren durch eine Klage zu ersetzen.
 
-###### B. Scheidung <br>auf Klage <br>eines Ehegatten
-
-###### I. Nach <br>Getrenntleben
+##### B. Scheidung auf Klage eines Ehegatten
 
 ###### Art. 114
 
@@ -1278,9 +1302,9 @@ Vor Ablauf der vierjährigen Frist kann ein Ehegatte die Scheidung verlangen, we
 
 Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit und stimmt der andere Ehegatte ausdrücklich zu oder erhebt er Widerklage, so sind die Bestimmungen über die Scheidung auf gemeinsames Begehren sinngemäss anwendbar.
 
-##### Zweiter Abschnitt: Die Ehetrennung
+#### Zweiter Abschnitt: Die Ehetrennung
 
-###### A. Voraussetzungen und Verfahren
+##### A. Voraussetzungen und Verfahren
 
 ###### Art. 117
 
@@ -1290,7 +1314,7 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 <sup>3</sup> Das Recht, die Scheidung zu verlangen, wird durch das Trennungsurteil nicht berührt.
 
-###### B. Trennungsfolgen
+##### B. Trennungsfolgen
 
 ###### Art. 118
 
@@ -1298,9 +1322,9 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 <sup>2</sup> Im übrigen finden die Bestimmungen über Massnahmen zum Schutz der ehelichen Gemeinschaft sinngemäss Anwendung.
 
-##### Dritter Abschnitt: Die Scheidungsfolgen
+#### Dritter Abschnitt: Die Scheidungsfolgen
 
-###### A. Stellung <br>geschiedener <br>Ehegatten
+##### A. Stellung geschiedener Ehegatten
 
 ###### Art. 119
 
@@ -1308,7 +1332,7 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 <sup>2</sup> Das Kantons- und Gemeindebürgerrecht wird von der Scheidung nicht berührt.
 
-###### B. Güterrecht <br>und Erbrecht
+##### B. Güterrecht und Erbrecht
 
 ###### Art. 120
 
@@ -1316,7 +1340,7 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 <sup>2</sup> Geschiedene Ehegatten haben zueinander kein gesetzliches Erbrecht und können aus Verfügungen von Todes wegen, die sie vor der Rechtshängigkeit des Scheidungsverfahrens errichtet haben, keine Ansprüche erheben.
 
-###### C. Wohnung <br>der Familie
+##### C. Wohnung der Familie
 
 ###### Art. 121
 
@@ -1326,11 +1350,11 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 <sup>3</sup> Gehört die Wohnung der Familie einem Ehegatten, so kann das Gericht dem anderen unter den gleichen Voraussetzungen und gegen angemessene Entschädigung oder unter Anrechnung auf Unterhaltsbeiträge ein befristetes Wohnrecht einräumen. Wenn wichtige neue Tatsachen es erfordern, ist das Wohnrecht einzuschränken oder aufzuheben.
 
-###### D. Berufliche Vorsorge
+##### D. Berufliche Vorsorge
 
-###### I. Vor Eintritt <br>eines Vorsorgefalls
+###### I. Vor Eintritt eines Vorsorgefalls
 
-###### 1. Teilung <br>der Austrittsleistungen
+###### 1. Teilung der Austrittsleistungen
 
 ###### Art. 122
 
@@ -1338,9 +1362,9 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 <sup>2</sup> Stehen den Ehegatten gegenseitig Ansprüche zu, so ist nur der Differenzbetrag zu teilen.
 
-[^art_122-1]: SR 831.42
+[^art_122-1]: SR 831.42 
 
-###### 2. Verzicht <br>und Ausschluss
+###### 2. Verzicht und Ausschluss
 
 ###### Art. 123
 
@@ -1348,7 +1372,7 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 <sup>2</sup> Das Gericht kann die Teilung ganz oder teilweise verweigern, wenn sie aufgrund der güterrechtlichen Auseinandersetzung oder der wirtschaftlichen Verhältnisse nach der Scheidung offensichtlich unbillig wäre.
 
-###### II. Nach Eintritt eines Vorsorgefalls oder bei <br>Unmöglichkeit <br>der Teilung
+###### II. Nach Eintritt eines Vorsorgefalls oder bei Unmöglichkeit der Teilung
 
 ###### Art. 124
 
@@ -1356,7 +1380,7 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 <sup>2</sup> Das Gericht kann den Schuldner verpflichten, die Entschädigung sicherzustellen, wenn es die Umstände rechtfertigen.
 
-###### E. Nachehelicher Unterhalt
+##### E. Nachehelicher Unterhalt
 
 ###### I. Voraussetzungen
 
@@ -1377,8 +1401,7 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 <sup>3</sup> Ein Beitrag kann ausnahmsweise versagt oder gekürzt werden, wenn er offensichtlich unbillig wäre, insbesondere weil die berechtigte Person:
 
-- 1. ihre Pflicht, zum Unterhalt der Familie beizutragen, grob verletzt hat;
-- 2. ihre Bedürftigkeit mutwillig herbeigeführt hat;
+- 1. ihre Pflicht, zum Unterhalt der Familie beizutragen, grob verletzt hat; 2. ihre Bedürftigkeit mutwillig herbeigeführt hat;
 - 3. gegen die verpflichtete Person oder eine dieser nahe verbundenen Person eine schwere Straftat begangen hat.
 
 ###### II. Modalitäten des Unterhaltsbeitrages
@@ -1393,19 +1416,19 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 ###### III. Rente
 
-###### 1. Besondere <br>Vereinbarungen
+###### 1. Besondere Vereinbarungen
 
 ###### Art. 127
 
 Die Ehegatten können in der Vereinbarung die Änderung der darin festgesetzten Rente ganz oder teilweise ausschliessen.
 
-###### 2. Anpassung <br>an die Teuerung
+###### 2. Anpassung an die Teuerung
 
 ###### Art. 128
 
 Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Veränderungen der Lebenskosten ohne weiteres erhöht oder vermindert.
 
-###### 3. Abänderung <br>durch Urteil
+###### 3. Abänderung durch Urteil
 
 ###### Art. 129
 
@@ -1415,7 +1438,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>3</sup> Die berechtigte Person kann innerhalb von fünf Jahren seit der Scheidung die Festsetzung einer Rente oder deren Erhöhung verlangen, wenn im Urteil festgehalten worden ist, dass keine zur Deckung des gebührenden Unterhalts ausreichende Rente festgesetzt werden konnte, die wirtschaftlichen Verhältnisse der verpflichteten Person sich aber entsprechend verbessert haben.
 
-###### 4. Erlöschen <br>von Gesetzes <br>wegen
+###### 4. Erlöschen von Gesetzes
 
 ###### Art. 130
 
@@ -1425,7 +1448,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 ###### IV. Vollstreckung
 
-###### 1. Inkassohilfe <br>und Vorschüsse
+###### 1. Inkassohilfe und Vorschüsse
 
 ###### Art. 131
 
@@ -1435,7 +1458,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>3</sup> Soweit das Gemeinwesen für den Unterhalt der berechtigten Person aufkommt, geht der Unterhaltsanspruch mit allen Rechten auf das Gemeinwesen über.
 
-###### 2. Anweisungen <br>an die Schuldner und Sicherstellung
+###### 2. Anweisungen an die Schuldner und Sicherstellung
 
 ###### Art. 132
 
@@ -1443,9 +1466,9 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>2</sup> Vernachlässigt die verpflichtete Person beharrlich die Erfüllung der Unterhaltspflicht oder ist anzunehmen, dass sie Anstalten zur Flucht trifft oder ihr Vermögen verschleudert oder beiseiteschafft, so kann sie verpflichtet werden, für die künftigen Unterhaltsbeiträge angemessene Sicherheit zu leisten.
 
-###### F. Kinder
+##### F. Kinder
 
-###### I. Elternrechte <br>und -pflichten
+###### I. Elternrechte und -pflichten
 
 ###### Art. 133
 
@@ -1455,7 +1478,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>3</sup> Haben die Eltern sich in einer genehmigungsfähigen Vereinbarung über ihre Anteile an der Betreuung des Kindes und die Verteilung der Unterhaltskosten verständigt, so belässt das Gericht auf gemeinsamen Antrag beiden Eltern die elterliche Sorge, sofern dies mit dem Kindeswohl vereinbar ist.
 
-###### II. Veränderung <br>der Verhältnisse
+###### II. Veränderung der Verhältnisse
 
 ###### Art. 134
 
@@ -1467,9 +1490,9 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>4</sup> Hat das Gericht über die Änderung der elterlichen Sorge oder des Unterhaltsbeitrages für das unmündige Kind zu befinden, so regelt es nötigenfalls auch den persönlichen Verkehr neu; in den andern Fällen entscheidet die Vormundschaftsbehörde über die Änderung des persönlichen Verkehrs.
 
-##### Vierter Abschnitt: Das Scheidungsverfahren
+#### Vierter Abschnitt: Das Scheidungsverfahren
 
-###### A. Zuständigkeit
+##### A. Zuständigkeit
 
 ###### Art. 135
 
@@ -1477,10 +1500,10 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>2</sup> Wird eine Neufestsetzung von Unterhaltsbeiträgen für das mündige Kind verlangt, so richtet sich die Zuständigkeit nach den Bestimmungen über die Unterhaltspflicht der Eltern.
 
-[^art_135-1]: SR 272
-[^art_135-2]: Eingefügt durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
+[^art_135-1]: SR 272 
+[^art_135-2]: Eingefügt durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).  
 
-###### B. Rechtshängigkeit
+##### B. Rechtshängigkeit
 
 ###### Art. 136
 
@@ -1488,7 +1511,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>2</sup> Die Rechtshängigkeit der Klage eines Ehegatten auf Scheidung oder Abänderung des Scheidungsurteils tritt mit der Klageanhebung ein.
 
-###### C. Vorsorgliche <br>Massnahmen <br>während des <br>Scheidungsverfahrens
+##### C. Vorsorgliche Massnahmen während des Scheidungsverfahrens
 
 ###### Art. 137
 
@@ -1496,7 +1519,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>2</sup> Das Gericht trifft die nötigen vorsorglichen Massnahmen. Es kann vorsorgliche Massnahmen auch dann anordnen, wenn die Ehe aufgelöst ist, aber das Verfahren über Scheidungsfolgen fortdauert. Die Bestimmungen über die Massnahmen zum Schutz der ehelichen Gemeinschaft sind sinngemäss anwendbar. Unterhaltsbeiträge können für die Zukunft und für das Jahr vor Einreichung des Begehrens gefordert werden.
 
-###### D. Neue Anträge
+##### D. Neue Anträge
 
 ###### Art. 138
 
@@ -1504,7 +1527,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>2</sup> Die Scheidungsklage kann jederzeit in eine Trennungsklage umgewandelt werden.
 
-###### E. Erforschung des Sachverhalts
+##### E. Erforschung des Sachverhalts
 
 ###### Art. 139
 
@@ -1512,9 +1535,9 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>2</sup> Es darf Tatsachen, die zur Begründung einer Klage auf Scheidung dienen, nur dann als erwiesen annehmen, wenn es sich von deren Vorhandensein überzeugt hat.
 
-<sup>3</sup> Wer bei einer Ehe- oder Familienberatung oder bei einer Stelle für Familienmediation für die Ehegatten tätig gewesen ist, kann weder Zeugnis ablegen noch Auskunftsperson sein.
+<sup>3</sup> Wer bei einer Ehe- oder Familienberatung oder bei einer Stelle für Familienmediation  für die Ehegatten tätig gewesen ist, kann weder Zeugnis ablegen noch Auskunftsperson sein.
 
-###### F. Genehmigung der Vereinbarung
+##### F. Genehmigung der Vereinbarung
 
 ###### Art. 140
 
@@ -1522,7 +1545,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>2</sup> Das Gericht spricht die Genehmigung aus, wenn es sich davon überzeugt hat, dass die Ehegatten aus freiem Willen und nach reiflicher Überlegung die Vereinbarung geschlossen haben und diese klar, vollständig und nicht offensichtlich unangemessen ist.
 
-###### G. Berufliche <br>Vorsorge; <br>Teilung der Austrittsleistungen
+##### G. Berufliche Vorsorge; Teilung der Austrittsleistungen
 
 ###### I. Einigung
 
@@ -1549,9 +1572,9 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 - 3. die Einrichtungen der beruflichen Vorsorge, bei denen den Ehegatten voraussichtlich Guthaben zustehen;
 - 4. die Höhe der Guthaben der Ehegatten, die diese Einrichtungen gemeldet haben.
 
-[^art_142-1]: SR 831.42
+[^art_142-1]: SR 831.42 
 
-###### H. Unterhaltsbeiträge
+##### H. Unterhaltsbeiträge
 
 ###### Art. 143
 
@@ -1562,7 +1585,7 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 - 3. welcher Betrag zur Deckung des gebührenden Unterhalts des berechtigten Ehegatten fehlt, wenn eine nachträgliche Erhöhung der Rente vorbehalten wird;
 - 4. ob und in welchem Ausmass die Rente sich den Veränderungen der Lebenskosten anpasst.
 
-###### J. Kinder
+##### J. Kinder
 
 ###### I. Anhörung
 
@@ -1572,7 +1595,7 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 <sup>2</sup> Die Kinder werden in geeigneter Weise durch das Gericht oder durch eine beauftragte Drittperson persönlich angehört, soweit nicht ihr Alter oder andere wichtige Gründe dagegen sprechen.
 
-###### II. Abklärung <br>der Verhältnisse
+###### II. Abklärung der Verhältnisse
 
 ###### Art. 145
 
@@ -1580,7 +1603,7 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 <sup>2</sup> Nötigenfalls zieht es Sachverständige bei und erkundigt sich bei der Vormundschaftsbehörde oder einer in der Jugendhilfe tätigen Stelle.
 
-###### III. Vertretung <br>des Kindes
+###### III. Vertretung des Kindes
 
 ###### 1. Voraussetzungen
 
@@ -1596,7 +1619,7 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 <sup>3</sup> Auf Antrag des urteilsfähigen Kindes ist die Beistandschaft anzuordnen.
 
-###### 2. Bestellung <br>und Aufgaben
+###### 2. Bestellung und Aufgaben
 
 ###### Art. 147
 
@@ -1606,7 +1629,7 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 <sup>3</sup> Dem Kind dürfen keine Gerichts- oder Parteikosten auferlegt werden.
 
-###### K. Rechtsmittel
+##### K. Rechtsmittel
 
 ###### I. Im allgemeinen
 
@@ -1616,7 +1639,7 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 <sup>2</sup> Die rechtskräftige Vereinbarung über die vermögensrechtlichen Scheidungsfolgen kann bei Mängeln im Vertragsschluss mit Revision angefochten werden.
 
-###### II. Bei Scheidung auf gemeinsames <br>Begehren
+###### II. Bei Scheidung auf gemeinsames Begehren
 
 ###### Art. 149
 
@@ -1626,15 +1649,15 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 ###### Art. 150–158
 
-*Aufgehoben*
+Aufgehoben
 
-#### Fünfter Titel:[^fünfter_titel_die_wirkungen_der_ehe_im_a-1] Die Wirkungen der Ehe im allgemeinen
+### Fünfter Titel:[^fünfter_titel_53_die_wirkungen_der_ehe_i-1] Die Wirkungen der Ehe im allgemeinen
 
-[^fünfter_titel_die_wirkungen_der_ehe_im_a-1]: Fassung des fünften Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 8–8b des SchlT hiernach.
+[^fünfter_titel_53_die_wirkungen_der_ehe_i-1]: Fassung des fünften Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 8–8b des SchlT hiernach. 
 
-##### A. Eheliche <br>Gemeinschaft; Rechte und <br>Pflichten der <br>Ehegatten
+#### A. Eheliche Gemeinschaft; Rechte und Pflichten der Ehegatten
 
-###### Art. 159
+##### Art. 159
 
 <sup>1</sup> Durch die Trauung werden die Ehegatten zur ehelichen Gemeinschaft verbunden.
 
@@ -1642,9 +1665,9 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 <sup>3</sup> Sie schulden einander Treue und Beistand.
 
-##### B. Familienname
+#### B. Familienname
 
-###### Art. 160
+##### Art. 160
 
 <sup>1</sup> Der Name des Ehemannes ist der Familienname der Ehegatten.
 
@@ -1652,21 +1675,21 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 <sup>3</sup> Trägt sie bereits einen solchen Doppelnamen, so kann sie lediglich den ersten Namen voranstellen.
 
-##### C. Kantons- <br>und Gemeindebürgerrecht
+#### C. Kantons- und Gemeindebürgerrecht
 
-###### Art. 161
+##### Art. 161
 
 Die Ehefrau erhält das Kantons- und Gemeindebürgerrecht des Ehemannes, ohne das Kantons- und Gemeindebürgerrecht zu verlieren, das sie als ledig hatte.
 
-##### D. Eheliche <br>Wohnung
+#### D. Eheliche Wohnung
 
-###### Art. 162
+##### Art. 162
 
 Die Ehegatten bestimmen gemeinsam die eheliche Wohnung.
 
-##### E. Unterhalt <br>der Familie
+#### E. Unterhalt der Familie
 
-###### I. Im allgemeinen
+##### I. Im allgemeinen
 
 ###### Art. 163
 
@@ -1676,7 +1699,7 @@ Die Ehegatten bestimmen gemeinsam die eheliche Wohnung.
 
 <sup>3</sup> Dabei berücksichtigen sie die Bedürfnisse der ehelichen Gemeinschaft und ihre persönlichen Umstände.
 
-###### II. Betrag zur <br>freien Verfügung
+##### II. Betrag zur freien Verfügung
 
 ###### Art. 164
 
@@ -1684,7 +1707,7 @@ Die Ehegatten bestimmen gemeinsam die eheliche Wohnung.
 
 <sup>2</sup> Bei der Festsetzung des Betrages sind eigene Einkünfte des berechtigten Ehegatten und eine verantwortungsbewusste Vorsorge für Familie, Beruf oder Gewerbe zu berücksichtigen.
 
-###### III. Ausserordentliche <br>Beiträge eines Ehegatten
+##### III. Ausserordentliche Beiträge eines Ehegatten
 
 ###### Art. 165
 
@@ -1692,11 +1715,11 @@ Die Ehegatten bestimmen gemeinsam die eheliche Wohnung.
 
 <sup>2</sup> Dies gilt auch, wenn ein Ehegatte aus seinem Einkommen oder Vermögen an den Unterhalt der Familie bedeutend mehr beigetragen hat, als er verpflichtet war.
 
-<sup>3</sup> Ein Ehegatte kann aber keine Entschädigung fordern, wenn er seinen ausserordentlichen Beitrag aufgrund eines Arbeits, Darlehens- oder Gesellschaftsvertrages oder eines andern Rechtsverhältnisses geleistet hat.
+<sup>3</sup> Ein Ehegatte kann aber keine Entschädigung fordern, wenn er seinen ausserordentlichen Beitrag aufgrund eines Arbeits-, Darlehens- oder Gesellschaftsvertrages oder eines andern Rechtsverhältnisses geleistet hat.
 
-##### F. Vertretung <br>der ehelichen <br>Gemeinschaft
+#### F. Vertretung der ehelichen Gemeinschaft
 
-###### Art. 166
+##### Art. 166
 
 <sup>1</sup> Jeder Ehegatte vertritt während des Zusammenlebens die eheliche Gemeinschaft für die laufenden Bedürfnisse der Familie.
 
@@ -1707,21 +1730,21 @@ Die Ehegatten bestimmen gemeinsam die eheliche Wohnung.
 
 <sup>3</sup> Jeder Ehegatte verpflichtet sich durch seine Handlungen persönlich und, soweit diese nicht für Dritte erkennbar über die Vertretungsbefugnis hinausgehen, solidarisch auch den andern Ehegatten.
 
-##### G. Beruf <br>und Gewerbe <br>der Ehegatten
+#### G. Beruf und Gewerbe der Ehegatten
 
-###### Art. 167
+##### Art. 167
 
 Bei der Wahl und Ausübung seines Berufes oder Gewerbes nimmt jeder Ehegatte auf den andern und das Wohl der ehelichen Gemeinschaft Rücksicht.
 
-##### H. Rechtsgeschäfte <br>der Ehegatten
+#### H. Rechtsgeschäfte der Ehegatten
 
-###### I. Im allgemeinen
+##### I. Im allgemeinen
 
 ###### Art. 168
 
 Jeder Ehegatte kann mit dem andern oder mit Dritten Rechtsgeschäfte abschliessen, sofern das Gesetz nichts anderes bestimmt.
 
-###### II. Wohnung <br>der Familie
+##### II. Wohnung der Familie
 
 ###### Art. 169
 
@@ -1729,9 +1752,9 @@ Jeder Ehegatte kann mit dem andern oder mit Dritten Rechtsgeschäfte abschliesse
 
 <sup>2</sup> Kann der Ehegatte diese Zustimmung nicht einholen oder wird sie ihm ohne triftigen Grund verweigert, so kann er das Gericht anrufen.
 
-##### J. Auskunftspflicht
+#### J. Auskunftspflicht
 
-###### Art. 170
+##### Art. 170
 
 <sup>1</sup> Jeder Ehegatte kann vom andern Auskunft über dessen Einkommen, Vermögen und Schulden verlangen.
 
@@ -1739,15 +1762,15 @@ Jeder Ehegatte kann mit dem andern oder mit Dritten Rechtsgeschäfte abschliesse
 
 <sup>3</sup> Vorbehalten bleibt das Berufsgeheimnis der Rechtsanwälte, Notare, Ärzte, Geistlichen und ihrer Hilfspersonen.
 
-##### K. Schutz <br>der ehelichen Gemeinschaft
+#### K. Schutz der ehelichen Gemeinschaft
 
-###### I. Beratungsstellen
+##### I. Beratungsstellen
 
 ###### Art. 171
 
 Die Kantone sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten gemeinsam oder einzeln an Ehe- oder Familienberatungsstellen wenden können.
 
-###### II. Gerichtliche Massnahmen
+##### II. Gerichtliche Massnahmen
 
 ###### 1. Im allgemeinen
 
@@ -1759,7 +1782,7 @@ Die Kantone sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten gemein
 
 <sup>3</sup> Wenn nötig, trifft das Gericht auf Begehren eines Ehegatten die vom Gesetz vorgesehenen Massnahmen.
 
-###### 2. Während des <br>Zusammenlebens
+###### 2. Während des Zusammenlebens
 
 ###### a. Geldleistungen
 
@@ -1781,7 +1804,7 @@ Die Kantone sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten gemein
 
 <sup>3</sup> Gutgläubigen Dritten gegenüber ist der Entzug nur wirksam, wenn er auf Anordnung des Gerichts veröffentlicht worden ist.
 
-###### 3. Aufhebung <br>des gemeinsamen Haushaltes
+###### 3. Aufhebung des gemeinsamen Haushaltes
 
 ###### a. Gründe
 
@@ -1789,7 +1812,7 @@ Die Kantone sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten gemein
 
 Ein Ehegatte ist berechtigt, den gemeinsamen Haushalt für solange aufzuheben, als seine Persönlichkeit, seine wirtschaftliche Sicherheit oder das Wohl der Familie durch das Zusammenleben ernstlich gefährdet ist.
 
-###### b. Regelung des <br>Getrenntlebens
+###### b. Regelung des Getrenntlebens
 
 ###### Art. 176
 
@@ -1803,7 +1826,7 @@ Ein Ehegatte ist berechtigt, den gemeinsamen Haushalt für solange aufzuheben, a
 
 <sup>3</sup> Haben die Ehegatten unmündige Kinder, so trifft das Gericht nach den Bestimmungen über die Wirkungen des Kindesverhältnisses die nötigen Massnahmen.
 
-###### 4. Anweisungen <br>an die Schuldner
+###### 4. Anweisungen an die Schuldner
 
 ###### Art. 177
 
@@ -1819,7 +1842,7 @@ Erfüllt ein Ehegatte seine Unterhaltspflicht gegenüber der Familie nicht, so k
 
 <sup>3</sup> Untersagt es einem Ehegatten, über ein Grundstück zu verfügen, lässt es dies von Amtes wegen im Grundbuch anmerken.
 
-###### 6. Veränderung <br>der Verhältnisse
+###### 6. Veränderung der Verhältnisse
 
 ###### Art. 179[^art_179-1]
 
@@ -1827,27 +1850,27 @@ Erfüllt ein Ehegatte seine Unterhaltspflicht gegenüber der Familie nicht, so k
 
 <sup>2</sup> Nehmen die Ehegatten das Zusammenleben wieder auf, so fallen die für das Getrenntleben angeordneten Massnahmen mit Ausnahme der Gütertrennung und der Kindesschutzmassnahmen dahin.
 
-[^art_179-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
-
-#### Sechster Titel:[^sechster_titel_das_güterrecht_der_ehegat-1] Das Güterrecht der Ehegatten
-
-[^sechster_titel_das_güterrecht_der_ehegat-1]: Fassung des sechsten Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 9–11a des SchlT hiernach.
-
-##### Erster Abschnitt: Allgemeine Vorschriften
+[^art_179-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### Art. 180[^art_180-1]
 
-[^art_180-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
+[^art_180-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272). 
 
-###### A. Ordentlicher <br>Güterstand
+### Sechster Titel:[^sechster_titel_56_das_güterrecht_der_ehe-1] Das Güterrecht der Ehegatten
+
+[^sechster_titel_56_das_güterrecht_der_ehe-1]: Fassung des sechsten Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 9–11a des SchlT hiernach. 
+
+#### Erster Abschnitt: Allgemeine Vorschriften
+
+##### A. Ordentlicher Güterstand
 
 ###### Art. 181
 
 Die Ehegatten unterstehen den Vorschriften über die Errungenschaftsbeteiligung, sofern sie nicht durch Ehevertrag etwas anderes vereinbaren oder der ausserordentliche Güterstand eingetreten ist.
 
-###### B. Ehevertrag
+##### B. Ehevertrag
 
-###### I. Inhalt <br>des Vertrages
+###### I. Inhalt des Vertrages
 
 ###### Art. 182
 
@@ -1863,13 +1886,13 @@ Die Ehegatten unterstehen den Vorschriften über die Errungenschaftsbeteiligung,
 
 <sup>2</sup> Unmündige oder Entmündigte brauchen die Zustimmung ihres gesetzlichen Vertreters.
 
-###### III. Form <br>des Vertrages
+###### III. Form des Vertrages
 
 ###### Art. 184
 
 Der Ehevertrag muss öffentlich beurkundet und von den vertragschliessenden Personen sowie gegebenenfalls vom gesetzlichen Vertreter unterzeichnet werden.
 
-###### C. Ausserordentlicher <br>Güterstand
+##### C. Ausserordentlicher Güterstand
 
 ###### I. Auf Begehren eines Ehegatten
 
@@ -1882,8 +1905,7 @@ Der Ehevertrag muss öffentlich beurkundet und von den vertragschliessenden Pers
 <sup>2</sup> Ein wichtiger Grund liegt namentlich vor:
 
 - 1. wenn der andere Ehegatte überschuldet ist oder sein Anteil am Gesamtgut gepfändet wird;
-- 2. wenn der andere Ehegatte die Interessen des Gesuchstellers oder der Gemeinschaft gefährdet;
-- 3. wenn der andere Ehegatte in ungerechtfertigter Weise die erforderliche Zustimmung zu einer Verfügung über das Gesamtgut verweigert;
+- 2. wenn der andere Ehegatte die Interessen des Gesuchstellers oder der Gemeinschaft gefährdet; 3. wenn der andere Ehegatte in ungerechtfertigter Weise die erforderliche Zustimmung zu einer Verfügung über das Gesamtgut verweigert;
 - 4. wenn der andere Ehegatte dem Gesuchsteller die Auskunft über sein Einkommen, sein Vermögen und seine Schulden oder über das Gesamtgut verweigert;
 - 5. wenn der andere Ehegatte dauernd urteilsunfähig ist.
 
@@ -1893,7 +1915,7 @@ Der Ehevertrag muss öffentlich beurkundet und von den vertragschliessenden Pers
 
 ###### Art. 186[^art_186-1]
 
-[^art_186-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
+[^art_186-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272). 
 
 ###### 3. Aufhebung
 
@@ -1903,7 +1925,7 @@ Der Ehevertrag muss öffentlich beurkundet und von den vertragschliessenden Pers
 
 <sup>2</sup> Ist der Grund der Gütertrennung weggefallen, so kann das Gericht auf Begehren eines Ehegatten die Wiederherstellung des früheren Güterstandes anordnen.
 
-###### II. Bei Konkurs <br>und Pfändung
+###### II. Bei Konkurs und Pfändung
 
 ###### 1. Bei Konkurs
 
@@ -1919,15 +1941,9 @@ Wird über einen Ehegatten, der in Gütergemeinschaft lebt, der Konkurs eröffne
 
 Ist ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld betrieben und sein Anteil am Gesamtgut gepfändet worden, so kann die Aufsichtsbehörde in Betreibungssachen beim Gericht die Anordnung der Gütertrennung verlangen.
 
-###### Begehren
-
 ###### Art. 190
 
 <sup>1</sup> Das Begehren richtet sich gegen beide Ehegatten.
-
-<sup>2</sup> …[^art_190-1]
-
-[^art_190-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
 ###### 3. Aufhebung
 
@@ -1937,13 +1953,15 @@ Ist ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld betriebe
 
 <sup>2</sup> Die Ehegatten können durch Ehevertrag Errungenschaftsbeteiligung vereinbaren.
 
-###### III. Güterrechtliche <br>Auseinandersetzung
+###### III. Güterrechtliche Auseinandersetzung
 
 ###### Art. 192
 
 Tritt Gütertrennung ein, so gelten für die güterrechtliche Auseinandersetzung die Bestimmungen des bisherigen Güterstandes, sofern das Gesetz nichts anderes bestimmt.
 
-###### D. Schutz <br>der Gläubiger
+##### D. Schutz der Gläubiger
+
+##### E. ...
 
 ###### Art. 193
 
@@ -1951,13 +1969,11 @@ Tritt Gütertrennung ein, so gelten für die güterrechtliche Auseinandersetzung
 
 <sup>2</sup> Ist ein solches Vermögen auf einen Ehegatten übergegangen, so hat er die Schulden zu bezahlen, kann sich aber von dieser Haftung so weit befreien, als er nachweist, dass das empfangene Vermögen hiezu nicht ausreicht.
 
-###### E. ...
-
 ###### Art. 194[^art_194-1]
 
-[^art_194-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
+[^art_194-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272). 
 
-###### F. Verwaltung <br>des Vermögens <br>eines Ehegatten durch den <br>andern
+##### F. Verwaltung des Vermögens eines Ehegatten durch den andern
 
 ###### Art. 195
 
@@ -1965,17 +1981,17 @@ Tritt Gütertrennung ein, so gelten für die güterrechtliche Auseinandersetzung
 
 <sup>2</sup> Die Bestimmungen über die Tilgung von Schulden zwischen Ehegatten bleiben vorbehalten.
 
-###### G. Inventar
+##### G. Inventar
 
-###### Art. 195*a*
+###### Art. 195a
 
 <sup>1</sup> Jeder Ehegatte kann jederzeit vom andern verlangen, dass er bei der Aufnahme eines Inventars ihrer Vermögenswerte mit öffentlicher Urkunde mitwirkt.
 
 <sup>2</sup> Ein solches Inventar wird als richtig vermutet, wenn es binnen eines Jahres seit Einbringen der Vemögenswerte errichtet wurde.
 
-##### Zweiter Abschnitt: <br>Der ordentliche Güterstand der Errungenschaftsbeteiligung
+#### Zweiter Abschnitt: Der ordentliche Güterstand der Errungenschaftsbeteiligung 
 
-###### A. Eigentumsverhältnisse
+##### A. Eigentumsverhältnisse
 
 ###### I. Zusammensetzung
 
@@ -2006,11 +2022,11 @@ Der Güterstand der Errungenschaftsbeteiligung umfasst die Errungenschaft und da
 Eigengut sind von Gesetzes wegen:
 
 - 1. die Gegenstände, die einem Ehegatten ausschliesslich zum persönlichen Gebrauch dienen;
-- 2. die Vermögenswerte, die einem Ehegatten zu Beginn des Güterstandes gehören oder ihm später durch Erbgang oder sonstwie unentgeltlich zufallen;
+- 2. die Vermögenswerte, die einem Ehegatten zu Beginn des Güterstandes gehören oder ihm später durch Erbgang oder sonst- wie unentgeltlich zufallen;
 - 3. Genugtuungsansprüche;
 - 4. Ersatzanschaffungen für Eigengut.
 
-###### 2. Nach <br>Ehevertrag
+###### 2. Nach Ehevertrag
 
 ###### Art. 199
 
@@ -2028,7 +2044,7 @@ Eigengut sind von Gesetzes wegen:
 
 <sup>3</sup> Alles Vermögen eines Ehegatten gilt bis zum Beweis des Gegenteils als Errungenschaft.
 
-###### B. Verwaltung, <br>Nutzung und <br>Verfügung
+##### B. Verwaltung, Nutzung und Verfügung
 
 ###### Art. 201
 
@@ -2036,13 +2052,13 @@ Eigengut sind von Gesetzes wegen:
 
 <sup>2</sup> Steht ein Vermögenswert im Miteigentum beider Ehegatten, so kann kein Ehegatte ohne Zustimmung des andern über seinen Anteil verfügen, sofern nichts anderes vereinbart ist.
 
-###### C. Haftung <br>gegenüber <br>Dritten
+##### C. Haftung gegenüber Dritten
 
 ###### Art. 202
 
 Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
-###### D. Schulden <br>zwischen <br>Ehegatten
+##### D. Schulden zwischen Ehegatten
 
 ###### Art. 203
 
@@ -2050,9 +2066,9 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 <sup>2</sup> Bereitet indessen die Zahlung von Geldschulden oder die Erstattung geschuldeter Sachen dem verpflichteten Ehegatten ernstliche Schwierigkeiten, welche die eheliche Gemeinschaft gefährden, so kann er verlangen, dass ihm Fristen eingeräumt werden; die Forderung ist sicherzustellen, wenn es die Umstände rechtfertigen.
 
-###### E. Auflösung <br>des Güterstandes und Auseinandersetzung
+##### E. Auflösung des Güterstandes und Auseinandersetzung
 
-###### I. Zeitpunkt <br>der Auflösung
+###### I. Zeitpunkt der Auflösung
 
 ###### Art. 204
 
@@ -2060,7 +2076,7 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 <sup>2</sup> Bei Scheidung, Trennung, Ungültigerklärung der Ehe oder gerichtlicher Anordnung der Gütertrennung wird die Auflösung des Güterstandes auf den Tag zurückbezogen, an dem das Begehren eingereicht worden ist.
 
-###### II. Rücknahme von Vermögenswerten und <br>Regelung der Schulden
+###### II. Rücknahme von Vermögenswerten und Regelung der Schulden
 
 ###### 1. Im allgemeinen
 
@@ -2082,9 +2098,9 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 <sup>3</sup> Die Ehegatten können durch schriftliche Vereinbarung den Mehrwertanteil ausschliessen oder ändern.
 
-###### III. Berechnung <br>des Vorschlages jedes Ehegatten
+###### III. Berechnung des Vorschlages jedes Ehegatten
 
-###### 1. Ausscheidung <br>der Errungenschaft und des Eigengutes
+###### 1. Ausscheidung der Errungenschaft und des Eigengutes
 
 ###### Art. 207
 
@@ -2103,7 +2119,7 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 <sup>2</sup> Bei Streitigkeiten über solche Zuwendungen oder Entäusserungen kann das Urteil dem begünstigten Dritten entgegengehalten werden, wenn ihm der Streit verkündet worden ist.
 
-###### 3. Ersatzforderungen zwischen <br>Errungenschaft <br>und Eigengut
+###### 3. Ersatzforderungen zwischen Errungenschaft und Eigengut
 
 ###### Art. 209
 
@@ -2141,7 +2157,7 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 
 <sup>3</sup> Die erbrechtlichen Bestimmungen über die Bewertung und über den Anteil der Miterben am Gewinn gelten sinngemäss.
 
-###### b. Besondere <br>Umstände
+###### b. Besondere Umstände
 
 ###### Art. 213
 
@@ -2157,7 +2173,7 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 
 <sup>2</sup> Für Vermögenswerte, die zur Errungenschaft hinzugerechnet werden, ist der Zeitpunkt massgebend, in dem sie veräussert worden sind.
 
-###### V. Beteiligung <br>am Vorschlag
+###### V. Beteiligung am Vorschlag
 
 ###### 1. Nach Gesetz
 
@@ -2177,7 +2193,7 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 
 <sup>2</sup> Solche Vereinbarungen dürfen die Pflichtteilsansprüche der nichtgemeinsamen Kinder und deren Nachkommen nicht beeinträchtigen.
 
-###### b. Bei Scheidung, Trennung, Ungültigerklärung <br>der Ehe oder <br>gerichtlicher <br>Gütertrennung
+###### b. Bei Scheidung, Trennung, Ungültigerklärung der Ehe oder gerichtlicher Gütertrennung
 
 ###### Art. 217
 
@@ -2193,7 +2209,7 @@ Bei Scheidung, Trennung, Ungültigerklärung der Ehe oder gerichtlicher Anordnun
 
 <sup>2</sup> Die Beteiligungsforderung und der Mehrwertanteil sind, soweit die Parteien nichts anderes vereinbaren, vom Abschluss der Auseinandersetzung an zu verzinsen und, wenn es die Umstände rechtfertigen, sicherzustellen.
 
-###### 2. Wohnung <br>und Hausrat
+###### 2. Wohnung und Hausrat
 
 ###### Art. 219
 
@@ -2205,7 +2221,7 @@ Bei Scheidung, Trennung, Ungültigerklärung der Ehe oder gerichtlicher Anordnun
 
 <sup>4</sup> An Räumlichkeiten, in denen der Erblasser einen Beruf ausübte oder ein Gewerbe betrieb und die ein Nachkomme zu dessen Weiterführung benötigt, kann der überlebende Ehegatte diese Rechte nicht beanspruchen; die Vorschriften des bäuerlichen Erbrechts bleiben vorbehalten.
 
-###### 3. Klage <br>gegen Dritte
+###### 3. Klage gegen Dritte
 
 ###### Art. 220
 
@@ -2215,11 +2231,11 @@ Bei Scheidung, Trennung, Ungültigerklärung der Ehe oder gerichtlicher Anordnun
 
 <sup>3</sup> Im Übrigen gelten die Bestimmungen über die erbrechtliche Herabsetzungsklage sinngemäss.[^art_220-1]
 
-[^art_220-1]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
+[^art_220-1]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272). 
 
-##### Dritter Abschnitt: Die Gütergemeinschaft
+#### Dritter Abschnitt: Die Gütergemeinschaft
 
-###### A. Eigentumsverhältnisse
+##### A. Eigentumsverhältnisse
 
 ###### I. Zusammensetzung
 
@@ -2229,7 +2245,7 @@ Der Güterstand der Gütergemeinschaft umfasst das Gesamtgut und das Eigengut je
 
 ###### II. Gesamtgut
 
-###### 1. Allgemeine <br>Gütergemeinschaft
+###### 1. Allgemeine Gütergemeinschaft
 
 ###### Art. 222
 
@@ -2239,7 +2255,7 @@ Der Güterstand der Gütergemeinschaft umfasst das Gesamtgut und das Eigengut je
 
 <sup>3</sup> Kein Ehegatte kann über seinen Anteil am Gesamtgut verfügen.
 
-###### 2. Beschränkte <br>Gütergemeinschaften
+###### 2. Beschränkte Gütergemeinschaften
 
 ###### a. Errungenschaftsgemeinschaft
 
@@ -2273,11 +2289,11 @@ Der Güterstand der Gütergemeinschaft umfasst das Gesamtgut und das Eigengut je
 
 Alle Vermögenswerte gelten als Gesamtgut, solange nicht bewiesen ist, dass sie Eigengut eines Ehegatten sind.
 
-###### B. Verwaltung <br>und Verfügung
+##### B. Verwaltung und Verfügung
 
 ###### I. Gesamtgut
 
-###### 1. Ordentliche <br>Verwaltung
+###### 1. Ordentliche Verwaltung
 
 ###### Art. 227
 
@@ -2295,13 +2311,13 @@ Alle Vermögenswerte gelten als Gesamtgut, solange nicht bewiesen ist, dass sie 
 
 <sup>3</sup> Die Bestimmungen über die Vertretung der ehelichen Gemeinschaft bleiben vorbehalten.
 
-###### 3. Beruf oder <br>Gewerbe der <br>Gemeinschaft
+###### 3. Beruf oder Gewerbe der Gemeinschaft
 
 ###### Art. 229
 
 Übt ein Ehegatte mit Zustimmung des andern mit Mitteln des Gesamtgutes allein einen Beruf aus oder betreibt er allein ein Gewerbe, so kann er alle Rechtsgeschäfte vornehmen, die diese Tätigkeiten mit sich bringen.
 
-###### 4. Ausschlagung <br>und Annahme <br>von Erbschaften
+###### 4. Ausschlagung und Annahme von Erbschaften
 
 ###### Art. 230
 
@@ -2325,7 +2341,7 @@ Alle Vermögenswerte gelten als Gesamtgut, solange nicht bewiesen ist, dass sie 
 
 <sup>2</sup> Fallen die Erträge in das Eigengut, werden die Kosten der Verwaltung diesem belastet.
 
-###### C. Haftung <br>gegenüber <br>Dritten
+##### C. Haftung gegenüber Dritten
 
 ###### I. Vollschulden
 
@@ -2346,7 +2362,7 @@ Jeder Ehegatte haftet mit seinem Eigengut und dem Gesamtgut:
 
 <sup>2</sup> Vorbehalten bleiben die Ansprüche wegen Bereicherung der Gemeinschaft.
 
-###### D. Schulden <br>zwischen <br>Ehegatten
+##### D. Schulden zwischen Ehegatten
 
 ###### Art. 235
 
@@ -2354,7 +2370,7 @@ Jeder Ehegatte haftet mit seinem Eigengut und dem Gesamtgut:
 
 <sup>2</sup> Bereitet indessen die Zahlung von Geldschulden oder die Erstattung geschuldeter Sachen dem verpflichteten Ehegatten ernstliche Schwierigkeiten, welche die eheliche Gemeinschaft gefährden, so kann er verlangen, dass ihm Fristen eingeräumt werden; die Forderung ist sicherzustellen, wenn es die Umstände rechtfertigen.
 
-###### E. Auflösung <br>des Güterstandes und Auseinandersetzung
+##### E. Auflösung des Güterstandes und Auseinandersetzung
 
 ###### I. Zeitpunkt der Auflösung
 
@@ -2366,13 +2382,13 @@ Jeder Ehegatte haftet mit seinem Eigengut und dem Gesamtgut:
 
 <sup>3</sup> Für die Zusammensetzung des Gesamtgutes und des Eigengutes ist der Zeitpunkt der Auflösung des Güterstandes massgebend.
 
-###### II. Zuweisung <br>zum Eigengut
+###### II. Zuweisung zum Eigengut
 
 ###### Art. 237
 
 Die Kapitalleistung, die ein Ehegatte von einer Vorsorgeeinrichtung oder wegen Arbeitsunfähigkeit erhalten hat und die Gesamtgut geworden ist, wird im Betrag des Kapitalwertes der Rente, die dem Ehegatten bei Auflösung des Güterstandes zustünde, dem Eigengut zugerechnet.
 
-###### III. Ersatzforderungen <br>zwischen <br>Gesamtgut <br>und Eigengut
+###### III. Ersatzforderungen zwischen Gesamtgut und Eigengut
 
 ###### Art. 238
 
@@ -2394,7 +2410,7 @@ Massgebend für den Wert des bei Auflösung des Güterstandes vorhandenen Gesamt
 
 ###### VI. Teilung
 
-###### 1. Bei Tod oder Vereinbarung <br>eines andern <br>Güterstandes
+###### 1. Bei Tod oder Vereinbarung eines andern Güterstandes
 
 ###### Art. 241
 
@@ -2422,7 +2438,7 @@ Massgebend für den Wert des bei Auflösung des Güterstandes vorhandenen Gesamt
 
 Wird die Gütergemeinschaft durch Tod eines Ehegatten aufgelöst, so kann der überlebende Ehegatte verlangen, dass ihm auf Anrechnung überlassen wird, was unter der Errungenschaftsbeteiligung sein Eigengut wäre.
 
-###### 2. Wohnung <br>und Hausrat
+###### 2. Wohnung und Hausrat
 
 ###### Art. 244
 
@@ -2438,15 +2454,15 @@ Wird die Gütergemeinschaft durch Tod eines Ehegatten aufgelöst, so kann der ü
 
 Weist ein Ehegatte ein überwiegendes Interesse nach, so kann er verlangen, dass ihm auch andere Vermögenswerte auf Anrechnung zugeteilt werden.
 
-###### 4. Andere <br>Teilungsvorschriften
+###### 4. Andere Teilungsvorschriften
 
 ###### Art. 246
 
 Im Übrigen gelten die Bestimmungen über die Teilung von Miteigentum und die Durchführung der Erbteilung sinngemäss.
 
-##### Vierter Abschnitt: Die Gütertrennung
+#### Vierter Abschnitt: Die Gütertrennung
 
-###### A. Verwaltung, <br>Nutzung und <br>Verfügung
+##### A. Verwaltung, Nutzung und Verfügung
 
 ###### I. Im allgemeinen
 
@@ -2462,13 +2478,13 @@ Innerhalb der gesetzlichen Schranken verwaltet und nutzt jeder Ehegatte sein Ver
 
 <sup>2</sup> Kann dieser Beweis nicht erbracht werden, so wird Miteigentum beider Ehegatten angenommen.
 
-###### B. Haftung <br>gegenüber <br>Dritten
+##### B. Haftung gegenüber Dritten
 
 ###### Art. 249
 
 Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
-###### C. Schulden <br>zwischen <br>Ehegatten
+##### C. Schulden zwischen Ehegatten
 
 ###### Art. 250
 
@@ -2476,23 +2492,23 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 <sup>2</sup> Bereitet indessen die Zahlung von Geldschulden oder die Erstattung geschuldeter Sachen dem verpflichteten Ehegatten ernstliche Schwierigkeiten, welche die eheliche Gemeinschaft gefährden, so kann er verlangen, dass ihm Fristen eingeräumt werden; die Forderung ist sicherzustellen, wenn es die Umstände rechtfertigen.
 
-###### D. Zuweisung <br>bei Miteigentum
+##### D. Zuweisung bei Miteigentum
 
 ###### Art. 251
 
 Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegendes Interesse nach, so kann er bei Auflösung des Güterstandes neben den übrigen gesetzlichen Massnahmen verlangen, dass ihm dieser Vermögenswert gegen Entschädigung des andern Ehegatten ungeteilt zugewiesen wird.
 
-### Zweite Abteilung: Die Verwandtschaft
+##### Zweite Abteilung: Die Verwandtschaft Siebenter Titel: Die Entstehung des Kindesverhältnisses[^zweite_abteilung_die_verwandtschaft-1] 
 
-#### Siebenter Titel: Die Entstehung des Kindesverhältnisses[^siebenter_titel_die_entstehung_des_kinde-1]
+[^zweite_abteilung_die_verwandtschaft-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-[^siebenter_titel_die_entstehung_des_kinde-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+#### Erster Abschnitt: Allgemeine Bestimmungen[^erster_abschnitt_allgemeine_bestimmungen-1]
 
-##### Erster Abschnitt: Allgemeine Bestimmungen[^erster_abschnitt_allgemeine_bestimmungen-1]
+[^erster_abschnitt_allgemeine_bestimmungen-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-[^erster_abschnitt_allgemeine_bestimmungen-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+##### A. Entstehung des Kindesverhältnisses im Allgemeinen
 
-###### A. Entstehung <br>des Kindesverhältnisses <br>im Allgemeinen
+##### B. Feststellung und Anfechtung des Kindesverhältnisses
 
 ###### Art. 252[^art_252-1]
 
@@ -2502,15 +2518,13 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 <sup>3</sup> Ausserdem entsteht das Kindesverhältnis durch Adoption.
 
-[^art_252-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-
-###### B. Feststellung <br>und Anfechtung <br>des Kindesverhältnisses
+[^art_252-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### I. ...
 
 ###### Art. 253[^art_253-1]
 
-[^art_253-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
+[^art_253-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272). 
 
 ###### II. Verfahren
 
@@ -2518,16 +2532,15 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird durch das kantonale Prozessrecht geordnet unter Vorbehalt folgender Vorschriften:
 
-- 1. Das Gericht erforscht den Sachverhalt von Amtes wegen und würdigt die Beweise nach freier Überzeugung.
-- 2. Die Parteien und Dritte haben an Untersuchungen mitzuwirken, die zur Aufklärung der Abstammung nötig und ohne Gefahr für die Gesundheit sind.
+- 1. Das Gericht erforscht den Sachverhalt von Amtes wegen und würdigt die Beweise nach freier Überzeugung. 2. Die Parteien und Dritte haben an Untersuchungen mitzuwirken, die zur Aufklärung der Abstammung nötig und ohne Gefahr für die Gesundheit sind.
 
-[^art_254-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_254-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-##### Zweiter Abschnitt: Die Vaterschaft des Ehemannes[^zweiter_abschnitt_die_vaterschaft_des_eh-1]
+#### Zweiter Abschnitt: Die Vaterschaft des Ehemannes[^zweiter_abschnitt_die_vaterschaft_des_eh-1]
 
-[^zweiter_abschnitt_die_vaterschaft_des_eh-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^zweiter_abschnitt_die_vaterschaft_des_eh-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### A. Vermutung
+##### A. Vermutung
 
 ###### Art. 255[^art_255-1]
 
@@ -2537,9 +2550,9 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 
 <sup>3</sup> Wird der Ehemann für verschollen erklärt, so gilt er als Vater, wenn das Kind vor Ablauf von 300 Tagen seit dem Zeitpunkt der Todesgefahr oder der letzten Nachricht geboren worden ist.
 
-[^art_255-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_255-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-###### B. Anfechtung
+##### B. Anfechtung
 
 ###### I. Klagerecht
 
@@ -2554,36 +2567,36 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 
 <sup>3</sup> Der Ehemann hat keine Klage, wenn er der Zeugung durch einen Dritten zugestimmt hat. Für das Anfechtungsrecht des Kindes bleibt das Fortpflanzungsmedizingesetz vom 18. Dezember 1998[^art_256-2] vorbehalten.[^art_256-3]
 
-[^art_256-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_256-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 [^art_256-2]: SR 814.90
-[^art_256-3]: Fassung gemäss Art. 39 des Fortpflanzungsmedizingesetzes vom 18. Dez. 1998, in Kraft seit 1. Jan. 2001 (SR 814.90).
+[^art_256-3]: Fassung gemäss Art. 39 des Fortpflanzungsmedizingesetzes vom 18. Dez. 1998, in Kraft seit 1. Jan. 2001 (SR 814.90). 
 
 ###### II. Klagegrund
 
-###### 1. Bei Zeugung während <br>der Ehe
+###### 1. Bei Zeugung
 
-###### Art. 256*a*[^art_256a-1]
+###### Art. 256a[^art_256a-1]
 
 <sup>1</sup> Ist ein Kind während der Ehe gezeugt worden, so hat der Kläger nachzuweisen, dass der Ehemann nicht der Vater ist.
 
 <sup>2</sup> Ist das Kind frühestens 180 Tage nach Abschluss und spätestens 300 Tage nach Auflösung der Ehe durch Tod geboren, so wird vermutet, dass es während der Ehe gezeugt worden ist.[^art_256a-2]
 
-[^art_256a-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_256a-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_256a-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_256a-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-###### 2. Bei Zeugung <br>vor der Ehe <br>oder während <br>Aufhebung <br>des Haushaltes
+###### 2. Bei Zeugung vor der Ehe oder während Aufhebung des Haushaltes
 
-###### Art. 256*b*[^art_256b-1]
+###### Art. 256b[^art_256b-1]
 
 <sup>1</sup> Ist ein Kind vor Abschluss der Ehe oder zu einer Zeit gezeugt worden, da der gemeinsame Haushalt aufgehoben war, so ist die Anfechtung nicht weiter zu begründen.
 
 <sup>2</sup> Die Vaterschaft des Ehemannes wird jedoch auch in diesem Fall vermutet, wenn glaubhaft gemacht wird, dass er um die Zeit der Empfängnis der Mutter beigewohnt hat.
 
-[^art_256b-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_256b-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### III. Klagefrist
 
-###### Art. 256*c*[^art_256c-1]
+###### Art. 256c[^art_256c-1]
 
 <sup>1</sup> Der Ehemann hat die Klage binnen Jahresfrist einzureichen, seitdem er die Geburt und die Tatsache erfahren hat, dass er nicht der Vater ist oder dass ein Dritter der Mutter um die Zeit der Empfängnis beigewohnt hat, in jedem Fall aber vor Ablauf von fünf Jahren seit der Geburt.
 
@@ -2591,9 +2604,9 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 
 <sup>3</sup> Nach Ablauf der Frist wird eine Anfechtung zugelassen, wenn die Verspätung mit wichtigen Gründen entschuldigt wird.
 
-[^art_256c-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_256c-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### C. Zusammentreffen zweier <br>Vermutungen
+##### C. Zusammentreffen zweier Vermutungen
 
 ###### Art. 257[^art_257-1]
 
@@ -2601,10 +2614,10 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 
 <sup>2</sup> Wird diese Vermutung beseitigt, so gilt der erste Ehemann als Vater.
 
-[^art_257-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_257-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_257-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_257-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-###### D. Klage <br>der Eltern
+##### D. Klage der Eltern
 
 ###### Art. 258[^art_258-1]
 
@@ -2614,9 +2627,9 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 
 <sup>3</sup> Die einjährige Klagefrist beginnt frühestens mit der Kenntnis des Todes oder der Urteilsunfähigkeit des Ehemannes.
 
-[^art_258-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_258-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### E. Heirat <br>der Eltern
+##### E. Heirat der Eltern
 
 ###### Art. 259[^art_259-1]
 
@@ -2631,15 +2644,15 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 
 <sup>3</sup> Die Vorschriften über die Anfechtung der Anerkennung finden entsprechende Anwendung.
 
-[^art_259-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_259-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-##### Dritter Abschnitt: Anerkennung und Vaterschaftsurteil[^dritter_abschnitt_anerkennung_und_vaters-1]
+#### Dritter Abschnitt: Anerkennung und Vaterschaftsurteil[^dritter_abschnitt_anerkennung_und_vaters-1]
 
-[^dritter_abschnitt_anerkennung_und_vaters-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^dritter_abschnitt_anerkennung_und_vaters-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### A. Anerkennung
+##### A. Anerkennung
 
-###### I. Zulässigkeit <br>und Form
+###### I. Zulässigkeit und Form
 
 ###### Art. 260[^art_260-1]
 
@@ -2649,13 +2662,13 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 
 <sup>3</sup> Die Anerkennung erfolgt durch Erklärung vor dem Zivilstandsbeamten oder durch letztwillige Verfügung oder, wenn eine Klage auf Feststellung der Vaterschaft hängig ist, vor dem Gericht.
 
-[^art_260-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_260-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### II. Anfechtung
 
 ###### 1. Klagerecht
 
-###### Art. 260*a*[^art_260a-1]
+###### Art. 260a[^art_260a-1]
 
 <sup>1</sup> Die Anerkennung kann von jedermann, der ein Interesse hat, beim Gericht angefochten werden, namentlich von der Mutter, vom Kind und nach seinem Tode von den Nachkommen sowie von der Heimat- oder Wohnsitzgemeinde des Anerkennenden.
 
@@ -2663,21 +2676,21 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 
 <sup>3</sup> Die Klage richtet sich gegen den Anerkennenden und das Kind, soweit diese nicht selber klagen.
 
-[^art_260a-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_260a-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### 2. Klagegrund
 
-###### Art. 260*b*[^art_260b-1]
+###### Art. 260b[^art_260b-1]
 
 <sup>1</sup> Der Kläger hat zu beweisen, dass der Anerkennende nicht der Vater des Kindes ist.
 
 <sup>2</sup> Mutter und Kind haben diesen Beweis jedoch nur zu erbringen, wenn der Anerkennende glaubhaft macht, dass er der Mutter um die Zeit der Empfängnis beigewohnt habe.
 
-[^art_260b-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_260b-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### 3. Klagefrist
 
-###### Art. 260*c*[^art_260c-1]
+###### Art. 260c[^art_260c-1]
 
 <sup>1</sup> Die Klage ist binnen Jahresfrist einzureichen, seitdem der Kläger von der Anerkennung und von der Tatsache Kenntnis erhielt, dass der Anerkennende nicht der Vater ist oder dass ein Dritter der Mutter um die Zeit der Empfängnis beigewohnt hat, oder seitdem er den Irrtum entdeckte oder seitdem die Drohung wegfiel, in jedem Fall aber vor Ablauf von fünf Jahren seit der Anerkennung.
 
@@ -2685,9 +2698,9 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 
 <sup>3</sup> Nach Ablauf der Frist wird eine Anfechtung zugelassen, wenn die Verspätung mit wichtigen Gründen entschuldigt wird.
 
-[^art_260c-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_260c-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### B. Vaterschaftsklage
+##### B. Vaterschaftsklage
 
 ###### I. Klagerecht
 
@@ -2697,9 +2710,9 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 
 <sup>2</sup> Die Klage richtet sich gegen den Vater oder, wenn er gestorben ist, nacheinander gegen seine Nachkommen, Eltern oder Geschwister oder, wenn solche fehlen, gegen die zuständige Behörde seines letzten Wohnsitzes.
 
-<sup>3</sup> Ist der Vater gestorben, so wird seiner Ehefrau zur Wahrung ihrer Interessen die Einreichung der Klage vom Gericht mitgeteilt.
+<sup>3</sup> Ist der Vater gestorben, so wird seiner Ehefrau zur Wahrung ihrer Interessen die Einreichung der Klage vom  Gericht mitgeteilt.
 
-[^art_261-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_261-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### II. Vermutung
 
@@ -2711,7 +2724,7 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 
 <sup>3</sup> Die Vermutung fällt weg, wenn der Beklagte nachweist, dass seine Vaterschaft ausgeschlossen oder weniger wahrscheinlich ist als die eines Dritten.
 
-[^art_262-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_262-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### III. Klagefrist
 
@@ -2726,25 +2739,25 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 
 <sup>3</sup> Nach Ablauf der Frist wird eine Klage zugelassen, wenn die Verspätung mit wichtigen Gründen entschuldigt wird.
 
-[^art_263-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_263-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-##### Vierter Abschnitt[^vierter_abschnitt_die_adoption-1]: Die Adoption
+##### Vierter Abschnitt[^vierter_abschnitt88_die_adoption-1]: Die Adoption
 
-[^vierter_abschnitt_die_adoption-1]: Ursprünglich Dritter Abschnitt.
+[^vierter_abschnitt88_die_adoption-1]: Ursprünglich Dritter Abschnitt. 
 
-###### A. Adoption <br>Unmündiger
+###### A. Adoption Unmündiger
 
-###### I. Allgemeine <br>Voraussetzungen
+###### I. Allgemeine Voraussetzungen
 
 ###### Art. 264[^art_264-1]
 
 Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während wenigstens eines Jahres Pflege und Erziehung erwiesen haben und nach den gesamten Umständen zu erwarten ist, die Begründung eines Kindesverhältnisses diene seinem Wohl, ohne andere Kinder der Adoptiveltern in unbilliger Weise zurückzusetzen.
 
-[^art_264-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31).
+[^art_264-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31). 
 
-###### II. Gemeinschaftliche <br>Adoption
+###### II. Gemeinschaftliche Adoption
 
-###### Art. 264*a*[^art_264a-1]
+###### Art. 264a[^art_264a-1]
 
 <sup>1</sup> Ehegatten können nur gemeinschaftlich adoptieren; anderen Personen ist die gemeinschaftliche Adoption nicht gestattet.
 
@@ -2752,20 +2765,20 @@ Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während w
 
 <sup>3</sup> Eine Person darf das Kind ihres Ehegatten adoptieren, wenn die Ehegatten seit mindestens fünf Jahren verheiratet sind.[^art_264a-2]
 
-[^art_264a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
-[^art_264a-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_264a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
+[^art_264a-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### III. Einzeladoption
 
-###### Art. 264*b*[^art_264b-1]
+###### Art. 264b[^art_264b-1]
 
 <sup>1</sup> Eine unverheiratete Person darf allein adoptieren, wenn sie das 35. Altersjahr zurückgelegt hat.
 
 <sup>2</sup> Eine verheiratete Person, die das 35. Altersjahr zurückgelegt hat, darf allein adoptieren, wenn sich die gemeinschaftliche Adoption als unmöglich erweist, weil der Ehegatte dauernd urteilsunfähig oder seit mehr als 2 Jahren mit unbekanntem Aufenthalt abwesend, oder wenn die Ehe seit mehr als 3 Jahren gerichtlich getrennt ist.
 
-[^art_264b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_264b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
-###### IV. Alter und <br>Zustimmung <br>des Kindes
+###### IV. Alter und Zustimmung des Kindes
 
 ###### Art. 265[^art_265-1]
 
@@ -2775,13 +2788,13 @@ Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während w
 
 <sup>3</sup> Ist es bevormundet, so kann, auch wenn es urteilsfähig ist, die Adoption nur mit Zustimmung der vormundschaftlichen Aufsichtsbehörde erfolgen.
 
-[^art_265-1]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_265-1]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
-###### V. Zustimmung <br>der Eltern
+###### V. Zustimmung der Eltern
 
 ###### 1. Form
 
-###### Art. 265*a*[^art_265a-1]
+###### Art. 265a[^art_265a-1]
 
 <sup>1</sup> Die Adoption bedarf der Zustimmung des Vaters und der Mutter des Kindes.
 
@@ -2789,11 +2802,11 @@ Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während w
 
 <sup>3</sup> Sie ist gültig, selbst wenn die künftigen Adoptiveltern nicht genannt oder noch nicht bestimmt sind.
 
-[^art_265a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_265a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
 ###### 2. Zeitpunkt
 
-###### Art. 265*b*[^art_265b-1]
+###### Art. 265b[^art_265b-1]
 
 <sup>1</sup> Die Zustimmung darf nicht vor Ablauf von sechs Wochen seit der Geburt des Kindes erteilt werden.
 
@@ -2801,24 +2814,24 @@ Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während w
 
 <sup>3</sup> Wird sie nach einem Widerruf erneuert, so ist sie endgültig.
 
-[^art_265b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_265b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
-###### 3. Absehen <br>von der <br>Zustimmung
+###### 3. Absehen von der Zustimmung
 
 ###### a. Voraussetzungen
 
-###### Art. 265*c*[^art_265c-1]
+###### Art. 265c[^art_265c-1]
 
 Von der Zustimmung eines Elternteils kann abgesehen werden,
 
 - 1. wenn er unbekannt, mit unbekanntem Aufenthalt länger abwesend oder dauernd urteilsunfähig ist,
 - 2. wenn er sich um das Kind nicht ernstlich gekümmert hat.
 
-[^art_265c-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_265c-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
 ###### b. Entscheid
 
-###### Art. 265*d*[^art_265d-1]
+###### Art. 265d [^art_265d-1]
 
 <sup>1</sup> Wird das Kind zum Zwecke späterer Adoption untergebracht und fehlt die Zustimmung eines Elternteils, so entscheidet die Vormundschaftsbehörde am Wohnsitz des Kindes, auf Gesuch einer Vermittlungsstelle oder der Adoptiveltern und in der Regel vor Beginn der Unterbringung, ob von dieser Zustimmung abzusehen sei.
 
@@ -2826,9 +2839,9 @@ Von der Zustimmung eines Elternteils kann abgesehen werden,
 
 <sup>3</sup> Wird von der Zustimmung eines Elternteils abgesehen, weil er sich um das Kind nicht ernstlich gekümmert hat, so ist ihm der Entscheid schriftlich mitzuteilen.
 
-[^art_265d-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_265d-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
-###### B. Adoption <br>Mündiger und <br>Entmündigter
+###### B. Adoption Mündiger und Entmündigter
 
 ###### Art. 266[^art_266-1]
 
@@ -2842,7 +2855,7 @@ Von der Zustimmung eines Elternteils kann abgesehen werden,
 
 <sup>3</sup> Im übrigen finden die Bestimmungen über die Adoption Unmündiger entsprechende Anwendung.
 
-[^art_266-1]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_266-1]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
 ###### C. Wirkung
 
@@ -2856,15 +2869,15 @@ Von der Zustimmung eines Elternteils kann abgesehen werden,
 
 <sup>3</sup> Bei der Adoption kann dem Kind ein neuer Vorname gegeben werden.
 
-[^art_267-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_267-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### II. Heimat
 
-###### Art. 267*a*[^art_267a-1]
+###### Art. 267a[^art_267a-1]
 
 Das unmündige Kind erhält anstelle seines bisherigen das Kantons- und Gemeindebürgerrecht der Adoptiveltern.
 
-[^art_267a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_267a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
 ###### D. Verfahren
 
@@ -2878,11 +2891,11 @@ Das unmündige Kind erhält anstelle seines bisherigen das Kantons- und Gemeinde
 
 <sup>3</sup> Wird das Kind nach Einreichung des Gesuches mündig, so bleiben die Bestimmungen über die Adoption Unmündiger anwendbar, wenn deren Voraussetzungen vorher erfüllt waren.
 
-[^art_268-1]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_268-1]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
 ###### II. Untersuchung
 
-###### Art. 268*a*[^art_268a-1]
+###### Art. 268a[^art_268a-1]
 
 <sup>1</sup> Die Adoption darf erst nach umfassender Untersuchung aller wesentlichen Umstände, nötigenfalls unter Beizug von Sachverständigen, ausgesprochen werden.
 
@@ -2890,19 +2903,21 @@ Das unmündige Kind erhält anstelle seines bisherigen das Kantons- und Gemeinde
 
 <sup>3</sup> Haben die Adoptiveltern Nachkommen, so ist deren Einstellung zur Adoption zu würdigen.
 
-[^art_268a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_268a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
-###### Dbis.Adoptionsgeheimnis
+###### Dbis.Adoptionsg eheimnis[^dbis_adoptionsg_eheimnis-1]
 
-###### Art. 268*b*[^art_268b-1]
+[^dbis_adoptionsg_eheimnis-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31). 
+
+###### Art. 268b[^art_268b-1]
 
 Die Adoptiveltern dürfen ohne ihre Zustimmung den Eltern des Kindes nicht bekanntgegeben werden.
 
-[^art_268b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_268b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
 ###### Dter.Auskunft über die Personalien der leiblichen Eltern
 
-###### Art. 268*c*[^art_268c-1]
+###### Art. 268c[^art_268c-1]
 
 <sup>1</sup> Hat das Kind das 18. Lebensjahr vollendet, so kann es jederzeit Auskunft über die Personalien seiner leiblichen Eltern verlangen; vorher kann es Auskunft verlangen, wenn es ein schutzwürdiges Interesse hat.
 
@@ -2910,13 +2925,13 @@ Die Adoptiveltern dürfen ohne ihre Zustimmung den Eltern des Kindes nicht bekan
 
 <sup>3</sup> Die Kantone bezeichnen eine geeignete Stelle, welche das Kind auf Wunsch beratend unterstützt.
 
-[^art_268c-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31).
+[^art_268c-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31). 
 
 ###### E. Anfechtung
 
 ###### I. Gründe
 
-###### 1. Fehlen der <br>Zustimmung
+###### 1. Fehlen der Zustimmung
 
 ###### Art. 269[^art_269-1]
 
@@ -2924,29 +2939,29 @@ Die Adoptiveltern dürfen ohne ihre Zustimmung den Eltern des Kindes nicht bekan
 
 <sup>2</sup> Den Eltern steht diese Klage jedoch nicht zu, wenn sie den Entscheid ans Bundesgericht weiterziehen können.
 
-[^art_269-1]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_269-1]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
-###### 2. Andere <br>Mängel
+###### 2. Andere Mängel
 
-###### Art. 269*a*[^art_269a-1]
+###### Art. 269a[^art_269a-1]
 
 <sup>1</sup> Leidet die Adoption an anderen schwerwiegenden Mängeln, so kann jedermann, der ein Interesse hat, namentlich auch die Heimat- oder Wohnsitzgemeinde, sie anfechten.
 
 <sup>2</sup> Die Anfechtung ist jedoch ausgeschlossen, wenn der Mangel inzwischen behoben ist oder ausschliesslich Verfahrensvorschriften betrifft.
 
-[^art_269a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_269a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
 ###### II. Klagefrist
 
-###### Art. 269*b*[^art_269b-1]
+###### Art. 269b[^art_269b-1]
 
 Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in jedem Falle binnen zwei Jahren seit der Adoption zu erheben.
 
-[^art_269b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_269b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
 ###### F. Adoptivkindervermittlung
 
-###### Art. 269*c*[^art_269c-1]
+###### Art. 269c[^art_269c-1]
 
 <sup>1</sup> Der Bund übt die Aufsicht über die Vermittlung von Kindern zur Adoption aus.
 
@@ -2956,17 +2971,17 @@ Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in
 
 <sup>4</sup> Verfügungen der Aufsichtsbehörde können mit Beschwerde bei der Rekurskommission für die Adoptionsvermittlung angefochten werden.
 
-[^art_269c-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31).
+[^art_269c-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31). 
 
-#### Achter Titel: Die Wirkungen des Kindesverhältnisses[^achter_titel_die_wirkungen_des_kindesver-1]
+### Achter Titel: Die Wirkungen des Kindesverhältnisses[^achter_titel_die_wirkungen_des_kindesver-1]
 
-[^achter_titel_die_wirkungen_des_kindesver-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^achter_titel_die_wirkungen_des_kindesver-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-##### Erster Abschnitt: <br>Die Gemeinschaft der Eltern und Kinder[^erster_abschnitt_die_gemeinschaft_der_el-1]
+#### Erster Abschnitt: Die Gemeinschaft der Eltern und Kinder[^erster_abschnitt-1] 
 
-[^erster_abschnitt_die_gemeinschaft_der_el-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^erster_abschnitt-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### A. Familienname
+##### A. Familienname
 
 ###### Art. 270[^art_270-1]
 
@@ -2974,10 +2989,10 @@ Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in
 
 <sup>2</sup> Sind sie nicht miteinander verheiratet, so erhält das Kind den Namen der Mutter, oder, wenn diese infolge früherer Eheschliessung einen Doppelnamen führt, den ersten Namen.[^art_270-2]
 
-[^art_270-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_270-2]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_270-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_270-2]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-###### B. Heimat
+##### B. Heimat
 
 ###### Art. 271[^art_271-1]
 
@@ -2987,19 +3002,19 @@ Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in
 
 <sup>3</sup> Erwirbt das Kind unverheirateter Eltern durch Namensänderung den Familiennamen des Vaters, weil es unter seiner elterlichen Sorge aufwächst, so erhält es das Kantons- und Gemeindebürgerrecht des Vaters.
 
-[^art_271-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_271-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### C. Beistand <br>und Gemeinschaft
+##### C. Beistand und Gemeinschaft
 
 ###### Art. 272[^art_272-1]
 
 Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schuldig, die das Wohl der Gemeinschaft erfordert.
 
-[^art_272-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_272-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### D. Persönlicher <br>Verkehr
+##### D. Persönlicher Verkehr
 
-###### I. Eltern und <br>Kinder
+###### I. Eltern und Kinder
 
 ###### 1. Grundsatz
 
@@ -3011,7 +3026,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 <sup>3</sup> Der Vater oder die Mutter können verlangen, dass ihr Anspruch auf persönlichen Verkehr geregelt wird.
 
-[^art_273-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_273-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### 2. Schranken
 
@@ -3023,18 +3038,18 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 <sup>3</sup> Haben die Eltern der Adoption ihres Kindes zugestimmt oder kann von ihrer Zustimmung abgesehen werden, so erlischt das Recht auf persönlichen Verkehr, sobald das Kind zum Zwecke künftiger Adoption untergebracht wird.
 
-[^art_274-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_274-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_274-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_274-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### II. Dritte
 
-###### Art. 274*a*[^art_274a-1]
+###### Art. 274a[^art_274a-1]
 
 <sup>1</sup> Liegen ausserordentliche Umstände vor, so kann der Anspruch auf persönlichen Verkehr auch andern Personen, insbesondere Verwandten, eingeräumt werden, sofern dies dem Wohle des Kindes dient.
 
 <sup>2</sup> Die für die Eltern aufgestellten Schranken des Besuchsrechtes gelten sinngemäss.
 
-[^art_274a-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_274a-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### III. Zuständigkeit
 
@@ -3046,11 +3061,11 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 <sup>3</sup> Bestehen noch keine Anordnungen über den Anspruch von Vater und Mutter, so kann der persönliche Verkehr nicht gegen den Willen der Person ausgeübt werden, welcher die elterliche Sorge oder Obhut zusteht.
 
-[^art_275-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_275-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-###### E. Information <br>und Auskunft
+##### E. Information und Auskunft
 
-###### Art. 275*a*[^art_275a-1]
+###### Art. 275a[^art_275a-1]
 
 <sup>1</sup> Eltern ohne elterliche Sorge sollen über besondere Ereignisse im Leben des Kindes benachrichtigt und vor Entscheidungen, die für die Entwicklung des Kindes wichtig sind, angehört werden.
 
@@ -3058,13 +3073,13 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 <sup>3</sup> Die Bestimmungen über die Schranken des persönlichen Verkehrs und die Zuständigkeit gelten sinngemäss.
 
-[^art_275a-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_275a-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-##### Zweiter Abschnitt: Die Unterhaltspflicht der Eltern[^zweiter_abschnitt_die_unterhaltspflicht_-1]
+#### Zweiter Abschnitt: Die Unterhaltspflicht der Eltern[^zweiter_abschnitt_die_unterhaltspflicht_-1]
 
-[^zweiter_abschnitt_die_unterhaltspflicht_-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^zweiter_abschnitt_die_unterhaltspflicht_-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### A. Gegenstand <br>und Umfang
+##### A. Gegenstand und Umfang
 
 ###### Art. 276[^art_276-1]
 
@@ -3074,9 +3089,9 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 <sup>3</sup> Die Eltern sind von der Unterhaltspflicht in dem Mass befreit, als dem Kinde zugemutet werden kann, den Unterhalt aus seinem Arbeitserwerb oder andern Mitteln zu bestreiten.
 
-[^art_276-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_276-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### B. Dauer
+##### B. Dauer
 
 ###### Art. 277[^art_277-1]
 
@@ -3084,10 +3099,10 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 <sup>2</sup> Hat es dann noch keine angemessene Ausbildung, so haben die Eltern, soweit es ihnen nach den gesamten Umständen zugemutet werden darf, für seinen Unterhalt aufzukommen, bis eine entsprechende Ausbildung ordentlicherweise abgeschlossen werden kann.[^art_277-2]
 
-[^art_277-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_277-2]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169).
+[^art_277-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_277-2]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169). 
 
-###### C. Verheiratete <br>Eltern
+##### C. Verheiratete Eltern
 
 ###### Art. 278[^art_278-1]
 
@@ -3095,11 +3110,11 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 <sup>2</sup> Jeder Ehegatte hat dem andern in der Erfüllung der Unterhaltspflicht gegenüber vorehelichen Kindern in angemessener Weise beizustehen.
 
-[^art_278-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_278-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### D. Klage
+##### D. Klage
 
-###### I. Klagerecht
+###### I. Klagerecht 128
 
 ###### Art. 279[^art_279-1]
 
@@ -3107,8 +3122,8 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 2—3 ...[^art_279-2]
 
-[^art_279-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_279-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
+[^art_279-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_279-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272). 
 
 ###### II. Verfahren
 
@@ -3120,7 +3135,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 <sup>3</sup> Die Unterhaltsklage kann mit der Vaterschaftsklage verbunden werden.
 
-[^art_280-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_280-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### III. Vorsorgliche Massregeln
 
@@ -3134,9 +3149,9 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 <sup>3</sup> Die Hinterlegung erfolgt durch Zahlung an eine vom Gericht bezeichnete Kasse.
 
-[^art_281-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_281-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### 2. Vor der <br>Feststellung <br>der Vaterschaft
+###### 2. Vor der Feststellung der Vaterschaft
 
 ###### a. Hinterlegung
 
@@ -3144,15 +3159,15 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 Ist die Unterhaltsklage zusammen mit der Vaterschaftsklage eingereicht worden und die Vaterschaft glaubhaft gemacht, so hat der Beklagte auf Begehren des Klägers schon vor dem Urteil die Entbindungskosten und angemessene Beiträge an den Unterhalt von Mutter und Kind zu hinterlegen.
 
-[^art_282-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_282-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### b. Vorläufige <br>Zahlung
+###### b. Vorläufige Zahlung
 
 ###### Art. 283[^art_283-1]
 
 Ist die Vaterschaft zu vermuten und wird die Vermutung durch die ohne Verzug verfügbaren Beweismittel nicht zerstört, so hat der Beklagte auf Begehren des Klägers schon vor dem Urteil angemessene Beiträge an den Unterhalt des Kindes zu zahlen.
 
-[^art_283-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_283-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### 3. Zuständigkeit
 
@@ -3160,9 +3175,9 @@ Ist die Vaterschaft zu vermuten und wird die Vermutung durch die ohne Verzug ver
 
 Über die Hinterlegung, die vorläufige Zahlung, die Auszahlung hinterlegter Beiträge und die Rückerstattung vorläufiger Zahlungen entscheidet das für die Beurteilung der Klage zuständige Gericht.
 
-[^art_284-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_284-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### IV. Bemessung <br>des Unterhaltsbeitrages
+###### IV. Bemessung des Unterhaltsbeitrages
 
 ###### Art. 285[^art_285-1]
 
@@ -3174,11 +3189,11 @@ Ist die Vaterschaft zu vermuten und wird die Vermutung durch die ohne Verzug ver
 
 <sup>3</sup> Der Unterhaltsbeitrag ist zum voraus auf die Termine zu entrichten, die das Gericht festsetzt.
 
-[^art_285-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_285-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
-[^art_285-3]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_285-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_285-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
+[^art_285-3]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-###### V. Veränderung <br>der Verhältnisse
+###### V. Veränderung der Verhältnisse
 
 ###### Art. 286[^art_286-1]
 
@@ -3188,12 +3203,12 @@ Ist die Vaterschaft zu vermuten und wird die Vermutung durch die ohne Verzug ver
 
 <sup>3</sup> Bei nicht vorhergesehenen ausserordentlichen Bedürfnissen des Kindes kann das Gericht die Eltern zur Leistung eines besonderen Beitrags verpflichten.[^art_286-2]
 
-[^art_286-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_286-2]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_286-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_286-2]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-###### E. Verträge über die Unterhaltspflicht
+##### E. Verträge über die Unterhaltspflicht
 
-###### I. Periodische <br>Leistungen
+###### I. Periodische Leistungen
 
 ###### Art. 287[^art_287-1]
 
@@ -3203,7 +3218,7 @@ Ist die Vaterschaft zu vermuten und wird die Vermutung durch die ohne Verzug ver
 
 <sup>3</sup> Wird der Vertrag in einem gerichtlichen Verfahren geschlossen, so ist für die Genehmigung das Gericht zuständig.
 
-[^art_287-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_287-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### II. Abfindung
 
@@ -3216,9 +3231,9 @@ Ist die Vaterschaft zu vermuten und wird die Vermutung durch die ohne Verzug ver
 - 1. wenn die vormundschaftliche Aufsichtsbehörde, oder bei Abschluss in einem gerichtlichen Verfahren, das Gericht die Genehmigung erteilt hat, und
 - 2. wenn die Abfindungssumme an die dabei bezeichnete Stelle entrichtet worden ist.
 
-[^art_288-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_288-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### F. Erfüllung
+##### F. Erfüllung
 
 ###### I. Gläubiger
 
@@ -3228,18 +3243,18 @@ Ist die Vaterschaft zu vermuten und wird die Vermutung durch die ohne Verzug ver
 
 <sup>2</sup> Kommt jedoch das Gemeinwesen für den Unterhalt auf, so geht der Unterhaltsanspruch mit allen Rechten auf das Gemeinwesen über.
 
-[^art_289-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_289-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_289-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_289-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### II. Vollstreckung
 
-###### 1. Geeignete <br>Hilfe
+###### 1. Geeignete Hilfe
 
 ###### Art. 290[^art_290-1]
 
 Erfüllt der Vater oder die Mutter die Unterhaltspflicht nicht, so hat die Vormundschaftsbehörde oder eine andere vom kantonalen Recht bezeichnete Stelle auf Gesuch dem anderen Elternteil bei der Vollstreckung des Unterhaltsanspruches in geeigneter Weise und unentgeltlich zu helfen.
 
-[^art_290-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_290-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### 2. Anweisungen an die Schuldner
 
@@ -3247,7 +3262,7 @@ Erfüllt der Vater oder die Mutter die Unterhaltspflicht nicht, so hat die Vormu
 
 Wenn die Eltern die Sorge für das Kind vernachlässigen, kann das Gericht ihre Schuldner anweisen, die Zahlungen ganz oder zum Teil an den gesetzlichen Vertreter des Kindes zu leisten.
 
-[^art_291-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_291-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### III. Sicherstellung
 
@@ -3255,9 +3270,9 @@ Wenn die Eltern die Sorge für das Kind vernachlässigen, kann das Gericht ihre 
 
 Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, oder ist anzunehmen, dass sie Anstalten zur Flucht treffen oder ihr Vermögen verschleudern oder beiseite schaffen, so kann das Gericht sie verpflichten, für die künftigen Unterhaltsbeiträge angemessene Sicherheit zu leisten.
 
-[^art_292-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_292-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### G. Öffentliches Recht
+##### G. Öffentliches Recht
 
 ###### Art. 293[^art_293-1]
 
@@ -3265,9 +3280,9 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 <sup>2</sup> Ausserdem regelt das öffentliche Recht die Ausrichtung von Vorschüssen für den Unterhalt des Kindes, wenn die Eltern ihrer Unterhaltspflicht nicht nachkommen.
 
-[^art_293-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_293-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### H. Pflegeeltern
+##### H. Pflegeeltern
 
 ###### Art. 294[^art_294-1]
 
@@ -3275,15 +3290,14 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 <sup>2</sup> Unentgeltlichkeit ist zu vermuten, wenn Kinder von nahen Verwandten oder zum Zweck späterer Adoption aufgenommen werden.
 
-[^art_294-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_294-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### J. Ansprüche der unverheirateten Mutter
+##### J. Ansprüche der unverheirateten Mutter
 
 ###### Art. 295[^art_295-1]
 
-<sup>1</sup> Die Mutter kann spätestens bis ein Jahr nach der Geburt bei dem für die Vaterschaftsklage zuständigen Gericht gegen den Vater oder dessen Erben auf Ersatz klagen:
+<sup>1</sup> Die Mutter kann spätestens bis ein Jahr nach der Geburt bei dem für die Vaterschaftsklage zuständigen Gericht gegen den Vater oder dessen Erben auf Ersatz klagen: 1. für die Entbindungskosten;
 
-- 1. für die Entbindungskosten;
 - 2. für die Kosten des Unterhaltes während mindestens vier Wochen vor und mindestens acht Wochen nach der Geburt;
 - 3. für andere infolge der Schwangerschaft oder der Entbindung notwendig gewordene Auslagen unter Einschluss der ersten Ausstattung des Kindes.
 
@@ -3291,13 +3305,13 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 <sup>3</sup> Leistungen Dritter, auf welche die Mutter nach Gesetz oder Vertrag Anspruch hat, sind anzurechnen, soweit es die Umstände rechtfertigen.
 
-[^art_295-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_295-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-##### Dritter Abschnitt: Die elterliche Sorge[^dritter_abschnitt_die_elterliche_sorge-1]
+#### Dritter Abschnitt: Die elterliche Sorge[^dritter_abschnitt_die_elterliche_sorge_1-1]
 
-[^dritter_abschnitt_die_elterliche_sorge-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976 (AS 1977 237 264; BBl 1974 II 1). Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^dritter_abschnitt_die_elterliche_sorge_1-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976 (AS 1977 237 264; BBl 1974 II 1). Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-###### A. Voraussetzungen
+##### A. Voraussetzungen
 
 ###### I. Im allgemeinen
 
@@ -3307,9 +3321,9 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 <sup>2</sup> Unmündigen und Entmündigten steht keine elterliche Sorge zu.
 
-[^art_296-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_296-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-###### II. Verheiratete <br>Eltern
+###### II. Verheiratete Eltern
 
 ###### Art. 297[^art_297-1]
 
@@ -3319,11 +3333,9 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 <sup>3</sup> Nach dem Tode eines Ehegatten steht die elterliche Sorge dem überlebenden Ehegatten zu; bei Scheidung entscheidet das Gericht nach den Bestimmungen über die Ehescheidung.
 
-[^art_297-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_297-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### III. Unverheiratete Eltern
-
-###### 1. Im allgemeinen
 
 ###### Art. 298[^art_298-1]
 
@@ -3331,17 +3343,17 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 <sup>2</sup> Ist die Mutter unmündig, entmündigt oder gestorben oder ist ihr die elterliche Sorge entzogen, so überträgt die Vormundschaftbehörde die elterliche Sorge dem Vater oder bestellt dem Kind einen Vormund, je nachdem, was das Wohl des Kindes erfordert.
 
-[^art_298-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_298-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-###### 2. Gemeinsame <br>elterliche Sorge
+###### 2. Gemeinsame elterliche Sorge
 
-###### Art. 298*a*[^art_298a-1]
+###### Art. 298a[^art_298a-1]
 
 <sup>1</sup> Haben die Eltern sich in einer genehmigungsfähigen Vereinbarung über ihre Anteile an der Betreuung des Kindes und die Verteilung der Unterhaltskosten verständigt, so überträgt ihnen die Vormundschaftsbehörde auf gemeinsamen Antrag die elterliche Sorge, sofern dies mit dem Kindeswohl vereinbar ist.
 
 <sup>2</sup> Auf Begehren eines Elternteils, des Kindes oder der Vormundschaftsbehörde ist die Zuteilung der elterlichen Sorge durch die vormundschaftliche Aufsichtsbehörde neu zu regeln, wenn dies wegen wesentlicher Veränderung der Verhältnisse zum Wohl des Kindes geboten ist.
 
-[^art_298a-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_298a-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### IV. Stiefeltern
 
@@ -3349,7 +3361,7 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber dessen Kindern in angemessener Weise beizustehen und ihn zu vertreten, wenn es die Umstände erfordern.
 
-[^art_299-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_299-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### V. Pflegeeltern
 
@@ -3359,9 +3371,9 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>2</sup> Vor wichtigen Entscheidungen sollen die Pflegeeltern angehört werden.
 
-[^art_300-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_300-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### B. Inhalt
+##### B. Inhalt
 
 ###### I. Im allgemeinen
 
@@ -3375,7 +3387,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>4</sup> Die Eltern geben dem Kind den Vornamen.
 
-[^art_301-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_301-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### II. Erziehung
 
@@ -3387,9 +3399,9 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>3</sup> Zu diesem Zweck sollen sie in geeigneter Weise mit der Schule und, wo es die Umstände erfordern, mit der öffentlichen und gemeinnützigen Jugendhilfe zusammenarbeiten.
 
-[^art_302-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_302-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### III. Religiöse <br>Erziehung
+###### III. Religiöse Erziehung
 
 ###### Art. 303[^art_303-1]
 
@@ -3399,13 +3411,11 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>3</sup> Hat ein Kind das 16. Altersjahr zurückgelegt, so entscheidet es selbständig über sein religiöses Bekenntnis.
 
-[^art_303-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_303-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### IV. Vertretung
 
-###### 1. Dritten <br>gegenüber
-
-###### a. Im allgemeinen
+###### 1. Dritten gegenüber
 
 ###### Art. 304[^art_304-1]
 
@@ -3415,9 +3425,9 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>3</sup> Die Bestimmungen über die Vertretung des Bevormundeten finden entsprechende Anwendung mit Ausschluss der Vorschriften über die Mitwirkung der vormundschaftlichen Behörden.
 
-[^art_304-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_304-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
-[^art_304-3]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_304-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_304-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
+[^art_304-3]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### b. Handlungsfähigkeit des Kindes
 
@@ -3427,7 +3437,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>2</sup> Für Verpflichtungen des Kindes haftet sein Vermögen ohne Rücksicht auf die elterlichen Vermögensrechte.
 
-[^art_305-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_305-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### 2. Innerhalb der Gemeinschaft
 
@@ -3437,12 +3447,12 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>2</sup> Haben die Eltern in einer Angelegenheit Interessen, die denen des Kindes widersprechen, so finden die Bestimmungen über die Vertretungsbeistandschaft Anwendung.
 
-[^art_306-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_306-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_306-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_306-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-###### C. Kindesschutz
+##### C. Kindesschutz
 
-###### I. Geeignete <br>Massnahmen
+###### I. Geeignete Massnahmen
 
 ###### Art. 307[^art_307-1]
 
@@ -3452,7 +3462,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>3</sup> Sie kann insbesondere die Eltern, die Pflegeeltern oder das Kind ermahnen, ihnen bestimmte Weisungen für die Pflege, Erziehung oder Ausbildung erteilen und eine geeignete Person oder Stelle bestimmen, der Einblick und Auskunft zu geben ist.
 
-[^art_307-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_307-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### II. Beistandschaft
 
@@ -3466,9 +3476,9 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>3</sup> Die elterliche Sorge kann entsprechend beschränkt werden.
 
-[^art_308-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_308-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### 2. Feststellung <br>der Vaterschaft
+###### 2. Feststellung der Vaterschaft
 
 ###### Art. 309[^art_309-1]
 
@@ -3478,9 +3488,9 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>3</sup> Ist das Kindesverhältnis festgestellt oder die Vaterschaftsklage binnen zwei Jahren seit der Geburt nicht erhoben worden, so hat die Vormundschaftsbehörde auf Antrag des Beistandes darüber zu entscheiden, ob die Beistandschaft aufzuheben oder andere Kindesschutzmassnahmen anzuordnen seien.
 
-[^art_309-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_309-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### III. Aufhebung <br>der elterlichen <br>Obhut
+###### III. Aufhebung der elterlichen Obhut
 
 ###### Art. 310[^art_310-1]
 
@@ -3490,11 +3500,11 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>3</sup> Hat ein Kind längere Zeit bei Pflegeeltern gelebt, so kann die Vormundschaftsbehörde den Eltern seine Rücknahme untersagen, wenn diese die Entwicklung des Kindes ernstlich zu gefährden droht.
 
-[^art_310-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_310-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### IV. Entziehung <br>der elterlichen <br>Sorge
+###### IV. Entziehung der elterlichen Sorge
 
-###### 1. durch die vormundschaftliche <br>Aufsichtsbehörde
+###### 1. durch die vormundschaftliche Aufsichtsbehörde
 
 ###### Art. 311[^art_311-1]
 
@@ -3507,9 +3517,9 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>3</sup> Die Entziehung ist, wenn nicht ausdrücklich das Gegenteil angeordnet wird, gegenüber allen, auch den später geborenen Kindern wirksam.
 
-[^art_311-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_311-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### 2. durch die <br>Vormundschaftsbehörde
+###### 2. durch die Vormundschaftsbehörde
 
 ###### Art. 312[^art_312-1]
 
@@ -3518,9 +3528,9 @@ Die Vormundschaftsbehörde entzieht die elterliche Sorge:
 - 1. wenn die Eltern aus wichtigen Gründen darum nachsuchen;
 - 2. wenn sie in eine künftige Adoption des Kindes durch ungenannte Dritte eingewilligt haben.
 
-[^art_312-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_312-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### V. Änderung <br>der Verhältnisse
+###### V. Änderung der Verhältnisse
 
 ###### Art. 313[^art_313-1]
 
@@ -3528,25 +3538,27 @@ Die Vormundschaftsbehörde entzieht die elterliche Sorge:
 
 <sup>2</sup> Die elterliche Sorge darf in keinem Fall vor Ablauf eines Jahres nach ihrer Entziehung wiederhergestellt werden.
 
-[^art_313-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_313-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### VI. Verfahren
 
-###### 1. Im allgemeinen
+###### 1. Im allgemeinen[^1_im_allgemeinen-1]
+
+[^1_im_allgemeinen-1]: Fassung gemäss Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1). 
 
 ###### Art. 314[^art_314-1]
 
 Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender Vorschriften:
 
-- 1. [^art_314-2]Vor dem Erlass von Kindesschutzmassnahmen ist das Kind in geeigneter Weise durch die vormundschaftliche Behörde oder durch eine beauftragte Drittperson persönlich anzuhören, soweit nicht sein Alter oder andere wichtige Gründe dagegen sprechen.
+- 1.[^art_314-2]Vor dem Erlass von Kindesschutzmassnahmen ist das Kind in geeigneter Weise durch die vormundschaftliche Behörde oder durch eine beauftragte Drittperson persönlich anzuhören, soweit nicht sein Alter oder andere wichtige Gründe dagegen sprechen.
 - 2. Hat eine Beschwerde gegen eine Kindesschutzmassnahme aufschiebende Wirkung, so kann ihr diese von der anordnenden oder von der Beschwerdeinstanz entzogen werden.
 
-[^art_314-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_314-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_314-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_314-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### 2. Bei fürsorgerischer Freiheitsentziehung
 
-###### Art. 314*a*[^art_314a-1]
+###### Art. 314a[^art_314a-1]
 
 <sup>1</sup> Wird das Kind von einer Behörde in einer Anstalt untergebracht, so gelten die Vorschriften über die gerichtliche Beurteilung und das Verfahren bei fürsorgerischer Freiheitsentziehung gegenüber mündigen oder entmündigten Personen sinngemäss.
 
@@ -3554,11 +3566,13 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 
 <sup>3</sup> Für die Fälle, in denen Gefahr im Verzuge liegt oder das Kind psychisch krank ist, können die Kantone die Zuständigkeit zur Unterbringung in einer Anstalt ausser der Vormundschaftsbehörde auch andern geeigneten Stellen einräumen.
 
-[^art_314a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978. in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
+[^art_314a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978. in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1). 
 
 ###### VII. Zuständigkeit
 
-###### 1. Im allgemeinen
+###### 1. Im allgemeinen[^1_im_allgemeinen-2]
+
+[^1_im_allgemeinen-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### Art. 315[^art_315-1]
 
@@ -3568,13 +3582,13 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 
 <sup>3</sup> Trifft die Behörde am Aufenthaltsort eine Kindesschutzmassnahme, so benachrichtigt sie die Wohnsitzbehörde.
 
-[^art_315-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_315-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### 2. In eherechtlichen Verfahren
 
-###### a. Zuständigkeit <br>des Gerichts
+###### a. Zuständigkeit des Gerichts
 
-###### Art. 315*a*[^art_315a-1]
+###### Art. 315a[^art_315a-1]
 
 <sup>1</sup> Hat das Gericht nach den Bestimmungen über die Ehescheidung oder den Schutz der ehelichen Gemeinschaft die Beziehungen der Eltern zu den Kindern zu gestalten, so trifft es auch die nötigen Kindesschutzmassnahmen und betraut die vormundschaftlichen Behörden mit dem Vollzug.
 
@@ -3585,11 +3599,11 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 - 1. ein vor dem gerichtlichen Verfahren eingeleitetes Kindesschutzverfahren weiterzuführen;
 - 2. die zum Schutz des Kindes sofort notwendigen Massnahmen anzuordnen, wenn sie das Gericht voraussichtlich nicht rechtzeitig treffen kann.
 
-[^art_315a-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1). Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_315a-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1). Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-###### b. Abänderung <br>gerichtlicher <br>Anordnungen
+###### b. Abänderung gerichtlicher Anordnungen
 
-###### Art. 315*b*[^art_315b-1]
+###### Art. 315b[^art_315b-1]
 
 <sup>1</sup> Zur Abänderung gerichtlicher Anordnungen über die Kindeszuteilung und den Kindesschutz ist das Gericht zuständig:
 
@@ -3599,7 +3613,7 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 
 <sup>2</sup> In den übrigen Fällen sind die vormundschaftlichen Behörden zuständig.
 
-[^art_315b-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_315b-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### VIII. Pflegekinderaufsicht
 
@@ -3611,22 +3625,22 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 
 <sup>2</sup> Der Bundesrat erlässt Ausführungsvorschriften.
 
-[^art_316-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_316-2]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31).
+[^art_316-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_316-2]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31). 
 
-###### IX. Zusammenarbeit in der <br>Jugendhilfe
+###### IX. Zusammenarbeit in der Jugendhilfe
 
 ###### Art. 317[^art_317-1]
 
 Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbeit der Behörden und Stellen auf dem Gebiet des zivilrechtlichen Kindesschutzes, des Jugendstrafrechts und der übrigen Jugendhilfe.
 
-[^art_317-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_317-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-##### Vierter Abschnitt: Das Kindesvermögen[^vierter_abschnitt_das_kindesvermögen-1]
+#### Vierter Abschnitt: Das Kindesvermögen[^vierter_abschnitt_das_kindesvermögen184-1]
 
-[^vierter_abschnitt_das_kindesvermögen-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^vierter_abschnitt_das_kindesvermögen184-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### A. Verwaltung
+##### A. Verwaltung
 
 ###### Art. 318[^art_318-1]
 
@@ -3636,9 +3650,9 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 <sup>3</sup> Erachtet es die Vormundschaftsbehörde nach Art und Grösse des Kindesvermögens und nach den persönlichen Verhältnissen der Eltern für angezeigt, so ordnet sie die periodische Rechnungsstellung und Berichterstattung an.
 
-[^art_318-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_318-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### B. Verwendung <br>der Erträge
+##### B. Verwendung der Erträge
 
 ###### Art. 319[^art_319-1]
 
@@ -3646,9 +3660,9 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 <sup>2</sup> Ein Überschuss fällt ins Kindesvermögen.
 
-[^art_319-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_319-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### C. Anzehrung <br>des Kindesvermögens
+##### C. Anzehrung des Kindesvermögens
 
 ###### Art. 320[^art_320-1]
 
@@ -3656,9 +3670,9 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 <sup>2</sup> Erweist es sich für die Bestreitung der Kosten des Unterhalts, der Erziehung oder der Ausbildung als notwendig, so kann die Vormundschaftsbehörde den Eltern gestatten, auch das übrige Kindesvermögen in bestimmten Beträgen anzugreifen.
 
-[^art_320-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_320-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### D. Freies <br>Kindesvermögen
+##### D. Freies Kindesvermögen
 
 ###### I. Zuwendungen
 
@@ -3668,7 +3682,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 <sup>2</sup> Die Verwaltung durch die Eltern ist nur dann ausgeschlossen, wenn dies bei der Zuwendung ausdrücklich bestimmt wird.
 
-[^art_321-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_321-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### II. Pflichtteil
 
@@ -3678,7 +3692,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 <sup>2</sup> Überträgt der Erblasser die Verwaltung einem Dritten, so kann die Vormundschaftsbehörde diesen zur periodischen Rechnungsstellung und Berichterstattung anhalten.
 
-[^art_322-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_322-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
 ###### III. Arbeitserwerb, Berufs- und Gewerbevermögen
 
@@ -3688,11 +3702,11 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 <sup>2</sup> Lebt das Kind mit den Eltern in häuslicher Gemeinschaft, so können sie verlangen, dass es einen angemessenen Beitrag an seinen Unterhalt leistet.
 
-[^art_323-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_323-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### E. Schutz <br>des Kindesvermögens
+##### E. Schutz des Kindesvermögens
 
-###### I. Geeignete <br>Massnahmen
+###### I. Geeignete Massnahmen
 
 ###### Art. 324[^art_324-1]
 
@@ -3702,9 +3716,9 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 <sup>3</sup> Auf das Verfahren und die Zuständigkeit finden die Bestimmungen über den Kindesschutz entsprechende Anwendung.
 
-[^art_324-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_324-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### II. Entziehung <br>der Verwaltung
+###### II. Entziehung der Verwaltung
 
 ###### Art. 325[^art_325-1]
 
@@ -3714,9 +3728,9 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 <sup>3</sup> Ist zu befürchten, dass die Erträge oder die für den Verbrauch bestimmten oder freigegebenen Beträge des Kindesvermögens nicht bestimmungsgemäss verwendet werden, so kann die Vormundschaftsbehörde auch deren Verwaltung einem Beistand übertragen.
 
-[^art_325-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_325-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### F. Ende der <br>Verwaltung
+##### F. Ende der Verwaltung
 
 ###### I. Rückerstattung
 
@@ -3724,7 +3738,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermögen aufgrund einer Abrechnung an das mündige Kind oder an den Vormund oder Beistand des Kindes herauszugeben.
 
-[^art_326-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_326-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### II. Verantwortlichkeit
 
@@ -3736,25 +3750,25 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 <sup>3</sup> Für die Beträge, die sie befugtermassen für das Kind oder den Haushalt verwendet haben, schulden sie keinen Ersatz.
 
-[^art_327-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_327-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-#### Neunter Titel: Die Familiengemeinschaft
+### Neunter Titel: Die Familiengemeinschaft Erster Abschnitt: Die Unterstützungspflicht 
 
-##### Erster Abschnitt: Die Unterstützungspflicht
+#### A. Unterstützungspflichtige
 
-###### A. Unterstützungspflichtige
-
-###### Art. 328[^art_328-1]
+##### Art. 328[^art_328-1]
 
 <sup>1</sup> Wer in günstigen Verhältnissen lebt, ist verpflichtet, Verwandte in auf- und absteigender Linie zu unterstützen, die ohne diesen Beistand in Not geraten würden.
 
 <sup>2</sup> Die Unterhaltspflicht der Eltern und des Ehegatten bleibt vorbehalten.
 
-[^art_328-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_328-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-###### B. Umfang <br>und Geltendmachung des Anspruches
+#### B. Umfang und Geltendmachung des Anspruches[^b_umfang_und_geltendmachung_des_anspruch-1]
 
-###### Art. 329
+[^b_umfang_und_geltendmachung_des_anspruch-1]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+
+##### Art. 329
 
 <sup>1</sup> Der Anspruch auf Unterstützung ist gegen die Pflichtigen in der Reihenfolge ihrer Erbberechtigung geltend zu machen und geht auf die Leistung, die zum Lebensunterhalt des Bedürftigen erforderlich und den Verhältnissen des Pflichtigen angemessen ist.
 
@@ -3762,20 +3776,20 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 <sup>3</sup> Die Bestimmungen über die Unterhaltsklage des Kindes und über den Übergang seines Unterhaltsanspruches auf das Gemeinwesen finden entsprechende Anwendung.[^art_329-2]
 
-[^art_329-1]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_329-2]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_329-1]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
+[^art_329-2]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### C. Unterhalt <br>von Findelkindern
+#### C. Unterhalt von Findelkindern
 
-###### Art. 330
+##### Art. 330
 
 <sup>1</sup> Findelkinder werden von der Gemeinde unterhalten, in der sie eingebürgert worden sind.
 
 <sup>2</sup> Wird die Abstammung eines Findelkindes festgestellt, so kann diese Gemeinde die unterstützungspflichtigen Verwandten und in letzter Linie das unterstützungspflichtige Gemeinwesen zum Ersatz der Auslagen anhalten, die sein Unterhalt ihr verursacht hat.
 
-##### Zweiter Abschnitt: Die Hausgewalt
+#### Zweiter Abschnitt: Die Hausgewalt
 
-###### A. Voraussetzung
+##### A. Voraussetzung
 
 ###### Art. 331
 
@@ -3783,12 +3797,12 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 <sup>2</sup> Die Hausgewalt erstreckt sich auf alle Personen, die als Verwandte[^art_331-1] und Verschwägerte oder auf Grund eines Vertragsverhältnisses als Arbeitnehmer oder in ähnlicher Stellung in dem gemeinsamen Haushalte leben.[^art_331-2]
 
-[^art_331-1]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
-[^art_331-2]: Fassung gemäss Ziff. II Art. 2 Ziff. 2 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (SR 220 am Schluss, Schl- und UeB zum X. Tit.).
+[^art_331-1]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
+[^art_331-2]: Fassung gemäss Ziff. II Art. 2 Ziff. 2 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (SR 220 am Schluss, Schl- und UeB zum X. Tit.). 
 
-###### B. Wirkung
+##### B. Wirkung
 
-###### I. Hausordnung <br>und Fürsorge
+###### I. Hausordnung und Fürsorge
 
 ###### Art. 332
 
@@ -3808,7 +3822,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 <sup>3</sup> Nötigenfalls soll es bei der zuständigen Behörde zwecks Anordnung der erforderlichen Vorkehrungen Anzeige machen.
 
-###### III. Forderung <br>der Kinder und Grosskinder
+###### III. Forderung der Kinder und Grosskinder
 
 ###### 1. Voraussetzungen
 
@@ -3818,11 +3832,11 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 <sup>2</sup> Im Streitfalle entscheidet das Gericht über die Höhe der Entschädigung, ihre Sicherung und die Art und Weise der Bezahlung.
 
-[^art_334-1]: Fassung gemäss Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973 (AS 1973 93 102; BBl 1970 I 805, 1971 I 737).
+[^art_334-1]: Fassung gemäss Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973 (AS 1973 93 102; BBl 1970 I 805, 1971 I 737). 
 
 ###### 2. Geltendmachung
 
-###### Art. 334bis[^art_334bis-1]
+###### Art. 334<sup>bis 202</sup>
 
 <sup>1</sup> Die den Kindern oder Grosskindern zustehende Entschädigung kann mit dem Tode des Schuldners geltend gemacht werden.
 
@@ -3830,11 +3844,9 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 <sup>3</sup> Sie unterliegt keiner Verjährung, muss aber spätestens bei der Teilung der Erbschaft des Schuldners geltend gemacht werden.
 
-[^art_334bis-1]: Eingefügt durch Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973 (AS 1973 93 102; BBl 1970 I 805, 1971 I 737).
+#### Dritter Abschnitt: Das Familienvermögen
 
-##### Dritter Abschnitt: Das Familienvermögen
-
-###### A. Familienstiftungen
+##### A. Familienstiftungen
 
 ###### Art. 335
 
@@ -3842,7 +3854,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 <sup>2</sup> Die Errichtung von Familienfideikommissen ist nicht mehr gestattet.
 
-###### B. Gemeinderschaften
+##### B. Gemeinderschaften
 
 ###### I. Begründung
 
@@ -3870,7 +3882,7 @@ Der Vertrag über die Begründung einer Gemeinderschaft bedarf zu seiner Gültig
 
 ###### III. Wirkung
 
-###### 1. Art der <br>Gemeinderschaft
+###### 1. Art der Gemeinderschaft
 
 ###### Art. 339
 
@@ -3880,7 +3892,7 @@ Der Vertrag über die Begründung einer Gemeinderschaft bedarf zu seiner Gültig
 
 <sup>3</sup> Sie können während der Gemeinderschaft weder eine Teilung beanspruchen noch über ihre Gemeinschaftsanteile verfügen.
 
-###### 2. Leitung und <br>Vertretung
+###### 2. Leitung und Vertretung
 
 ###### a. Im allgemeinen
 
@@ -3890,7 +3902,7 @@ Der Vertrag über die Begründung einer Gemeinderschaft bedarf zu seiner Gültig
 
 <sup>2</sup> Jeder von ihnen kann ohne Mitwirkung der übrigen gewöhnliche Verwaltungshandlungen vornehmen.
 
-###### b. Befugnis <br>des Hauptes
+###### b. Befugnis des Hauptes
 
 ###### Art. 341
 
@@ -3900,7 +3912,7 @@ Der Vertrag über die Begründung einer Gemeinderschaft bedarf zu seiner Gültig
 
 <sup>3</sup> Die Ausschliessung der andern von der Vertretung ist jedoch gutgläubigen Dritten gegenüber nur dann wirksam, wenn der Vertreter im Handelsregister eingetragen ist.
 
-###### 3. Gemeinschaftsgut und <br>persönliches <br>Vermögen
+###### 3. Gemeinschaftsgut und persönliches Vermögen
 
 ###### Art. 342
 
@@ -3924,7 +3936,7 @@ Die Aufhebung der Gemeinderschaft erfolgt:
 - 4. wenn ein Gemeinder in Konkurs geraten ist;
 - 5. auf Verlangen eines Gemeinders aus wichtigen Gründen.
 
-###### 2. Kündigung, Zahlungsunfähigkeit, <br>Heirat
+###### 2. Kündigung, Zahlungsunfähigkeit, Heirat
 
 ###### Art. 344
 
@@ -3932,7 +3944,7 @@ Die Aufhebung der Gemeinderschaft erfolgt:
 
 <sup>2</sup> Verheiratet sich ein Gemeinder, so kann er ohne Kündigung die Abfindung beanspruchen.
 
-###### 3. Tod eines <br>Gemeinders
+###### 3. Tod eines Gemeinders
 
 ###### Art. 345
 
@@ -3958,7 +3970,7 @@ Die Aufhebung der Gemeinderschaft erfolgt:
 
 <sup>2</sup> Dieser Anteil ist, wenn keine andere Abrede getroffen wird, nach dem Durchschnittsertrage des Gemeinschaftsgutes für eine angemessene längere Periode in billiger Weise festzusetzen, unter Berücksichtigung der Leistungen des Übernehmers.
 
-###### 2. Besondere <br>Aufhebungsgründe
+###### 2. Besondere Aufhebungsgründe
 
 ###### Art. 348
 
@@ -3972,15 +3984,11 @@ Die Aufhebung der Gemeinderschaft erfolgt:
 
 [^art_349-1]: Aufgehoben durch Ziff. I 4 des BG vom 26. Juni 1998 (AS 1999 1118; BBl 1996 I 1).
 
-### Dritte Abteilung: Die Vormundschaft
-
-#### Zehnter Titel: Die allgemeine Ordnung der Vormundschaft
-
-##### Erster Abschnitt: Die vormundschaftlichen Organe
-
 ###### Art. 359[^art_359-1]
 
-[^art_359-1]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
+[^art_359-1]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333). 
+
+##### Dritte Abteilung: Die Vormundschaft Zehnter Titel: Die allgemeine Ordnung der Vormundschaft Erster Abschnitt: Die vormundschaftlichen Organe 
 
 ###### A. Im allgemeinen
 
@@ -3988,9 +3996,9 @@ Die Aufhebung der Gemeinderschaft erfolgt:
 
 Vormundschaftliche Organe sind: die vormundschaftlichen Behörden, der Vormund und der Beistand.
 
-###### B. Vormundschaftliche <br>Behörden
+###### B. Vormundschaftliche Behörden
 
-###### I. Staatliche <br>Organe
+###### I. Staatliche Organe
 
 ###### Art. 361
 
@@ -4041,7 +4049,7 @@ Die Familienvormundschaft wird auf Antrag von zwei nahen handlungsfähigen Verwa
 
 Die Aufsichtsbehörde kann die Familienvormundschaft jederzeit aufheben, wenn der Familienrat seine Pflicht nicht erfüllt oder wenn die Interessen des Bevormundeten es erfordern.
 
-###### C. Vormund <br>und Beistand
+###### C. Vormund und Beistand
 
 ###### Art. 367
 
@@ -4051,9 +4059,9 @@ Die Aufsichtsbehörde kann die Familienvormundschaft jederzeit aufheben, wenn de
 
 <sup>3</sup> Für den Beistand gelten, soweit keine besonderen Vorschriften aufgestellt sind, die Bestimmungen dieses Gesetzes über den Vormund.
 
-##### Zweiter Abschnitt: Die Bevormundungsfälle
+#### Zweiter Abschnitt: Die Bevormundungsfälle
 
-###### A. Unmündigkeit
+##### A. Unmündigkeit
 
 ###### Art. 368
 
@@ -4061,7 +4069,7 @@ Die Aufsichtsbehörde kann die Familienvormundschaft jederzeit aufheben, wenn de
 
 <sup>2</sup> Die Zivilstandsbeamten, Verwaltungsbehörden und Gerichte haben der zuständigen Behörde Anzeige zu machen, sobald sie in ihrer Amtstätigkeit von dem Eintritt eines solchen Bevormundungsfalles Kenntnis erhalten.
 
-###### B. Unfähigkeit Mündiger
+##### B. Unfähigkeit Mündiger
 
 ###### I. Geisteskrankheit und Geistesschwäche
 
@@ -4085,13 +4093,13 @@ Unter Vormundschaft gehört jede mündige Person, die durch Verschwendung, Trunk
 
 <sup>2</sup> Die Strafvollzugsbehörde hat, sobald ein solcher Verurteilter seine Strafe antritt, der zuständigen Behörde Mitteilung zu machen.
 
-###### IV. Eigenes <br>Begehren
+###### IV. Eigenes Begehren
 
 ###### Art. 372
 
 Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn sie dartut, dass sie infolge von Altersschwäche oder andern Gebrechen oder von Unerfahrenheit ihre Angelegenheiten nicht gehörig zu besorgen vermag.
 
-###### C. Verfahren
+##### C. Verfahren
 
 ###### I. Im allgemeinen
 
@@ -4101,7 +4109,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 <sup>2</sup> Die Weiterziehung an das Bundesgericht bleibt vorbehalten.
 
-###### II. Anhörung <br>und Begutachtung
+###### II. Anhörung und Begutachtung
 
 ###### Art. 374
 
@@ -4119,11 +4127,11 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 <sup>3</sup> Vor der Veröffentlichung kann die Bevormundung gutgläubigen Dritten nicht entgegengehalten werden.
 
-[^art_375-1]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
+[^art_375-1]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1). 
 
-##### Dritter Abschnitt: Die Zuständigkeit
+#### Dritter Abschnitt: Die Zuständigkeit
 
-###### A. Bevormundung am Wohnsitze
+##### A. Bevormundung am Wohnsitze
 
 ###### Art. 376
 
@@ -4131,7 +4139,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 <sup>2</sup> Die Kantone sind berechtigt, für ihre im Kanton wohnenden Bürger die vormundschaftlichen Behörden der Heimat als zuständig zu erklären, insofern auch die Armenunterstützung ganz oder teilweise der Heimatgemeinde obliegt.
 
-###### B. Wechsel <br>des Wohnsitzes
+##### B. Wechsel des Wohnsitzes
 
 ###### Art. 377
 
@@ -4141,7 +4149,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 <sup>3</sup> Die Bevormundung ist in diesem Falle am neuen Wohnsitze zu veröffentlichen.
 
-###### C. Rechte <br>des Heimatkantons
+##### C. Rechte des Heimatkantons
 
 ###### Art. 378
 
@@ -4151,9 +4159,9 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 <sup>3</sup> Wenn über die religiöse Erziehung eines bevormundeten Unmündigen eine Verfügung zu treffen ist, so hat die Behörde des Wohnsitzes die Weisung der heimatlichen Vormundschaftsbehörde einzuholen und zu befolgen.
 
-##### Vierter Abschnitt: Die Bestellung des Vormundes
+#### Vierter Abschnitt: Die Bestellung des Vormundes
 
-###### A. Voraussetzungen
+##### A. Voraussetzungen
 
 ###### I. Im allgemeinen
 
@@ -4165,7 +4173,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 <sup>3</sup> Die gemeinsame Führung einer Vormundschaft kann jedoch mehreren Personen nur mit ihrem Einverständnis übertragen werden.
 
-###### II. Vorrecht <br>der Verwandten und des Ehegatten
+###### II. Vorrecht der Verwandten und des Ehegatten
 
 ###### Art. 380
 
@@ -4179,7 +4187,7 @@ Sprechen keine wichtigen Gründe dagegen, so hat die Behörde einem tauglichen n
 
 Hat die zu bevormundende Person oder deren Vater oder Mutter jemand als den Vormund ihres Vertrauens bezeichnet, so soll dieser Bezeichnung, wenn nicht wichtige Gründe dagegen sprechen, Folge geleistet werden.
 
-###### IV. Allgemeine Pflicht zur <br>Übernahme
+###### IV. Allgemeine Pflicht zur Übernahme
 
 ###### Art. 382
 
@@ -4187,7 +4195,7 @@ Hat die zu bevormundende Person oder deren Vater oder Mutter jemand als den Vorm
 
 <sup>2</sup> Die Pflicht zur Übernahme des Amtes besteht nicht, wenn der Vormund durch den Familienrat ernannt wird.
 
-[^art_382-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_382-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### V. Ablehnungsgründe
 
@@ -4208,16 +4216,15 @@ Die Übernahme des Amtes können ablehnen:
 
 Zu dem Amte sind nicht wählbar:
 
-- 1. wer selbst bevormundet ist;
-- 2. wer nicht im Besitz der bürgerlichen Ehren und Rechte[^art_384-1] steht, oder einen unehrenhaften Lebenswandel führt;
+- 1. wer selbst bevormundet ist; 2. wer nicht im Besitz der bürgerlichen Ehren und Rechte[^art_384-1] steht, oder einen unehrenhaften Lebenswandel führt;
 - 3. wer Interessen hat, die in erheblicher Weise denjenigen der zu bevormundenden Person widerstreiten, oder wer mit ihr verfeindet ist;
 - 4. die Mitglieder der beteiligten vormundschaftlichen Behörden, solange andere taugliche Personen vorhanden sind.
 
-[^art_384-1]: Die Einstellung in der bürgerlichen Ehrenfähigkeit ist heute abgeschafft (Aufhebung der Art. 52, 76, 171 und 284 StGB – SR 311.0 – sowie der Art. 28 Abs. 2 Satz 2 in der Fassung vom 13. Juni 1927 – BS 3 391 –, 29 Abs. 2 Satz 2 in der Fassung vom 13. Juni 1941 – BS 3 391 –, 39 und 57 MStG, in der Fassung vom 13. Juni 1941 – SR 321.0). Jedoch fallen die Folgen einer solchen, in einem Urteil des bürgerlichen Strafrechtes vor dem 1. Juli 1971 ausgesprochenen Einstellung in Bezug auf die Wählbarkeit in Behörden und öffentliche Ämter nicht dahin (SR 311.0 am Schluss, SchlB Änd. vom 18. März 1971 Ziff. III 3 Abs. 3) und ebenso nicht die Folgen der Einstellung, die gemäss dem Militärstrafrecht in Urteilen vor dem 1. Febr. 1975 ausgesprochen wurde (SR 321.0 am Schluss, SchlB Änd. vom 4. Okt. 1974 Ziff. II 2).
+[^art_384-1]: Die Einstellung in der bürgerlichen Ehrenfähigkeit ist heute abgeschafft (Aufhebung der Art. 52, 76, 171 und 284 StGB – SR 311.0 – sowie der Art. 28 Abs. 2 Satz 2 in der Fassung vom 13. Juni 1927 – BS 3 391 –, 29 Abs. 2 Satz 2 in der Fassung vom 13. Juni 1941 – BS 3 391 –, 39 und 57 MStG, in der Fassung vom 13. Juni 1941 – SR 321.0). Jedoch fallen die Folgen einer solchen, in einem Urteil des bürgerlichen Strafrechtes vor dem 1. Juli 1971 ausgesprochenen Einstellung in Bezug auf die Wählbarkeit in Behörden und öffentliche Ämter nicht dahin (SR 311.0 am Schluss, SchlB Änd. vom 18. März 1971 Ziff. III 3 Abs. 3) und ebenso nicht die Folgen der Einstellung, die gemäss dem Militärstrafrecht in Urteilen vor dem 1. Febr. 1975 ausgesprochen wurde (SR 321.0 am Schluss, SchlB Änd. vom 4. Okt. 1974 Ziff. II 2). 
 
-###### B. Ordnung <br>der Wahl
+##### B. Ordnung der Wahl
 
-###### I. Ernennung <br>des Vormundes
+###### I. Ernennung des Vormundes
 
 ###### Art. 385
 
@@ -4227,7 +4234,7 @@ Zu dem Amte sind nicht wählbar:
 
 <sup>3</sup> Wenn mündige Kinder entmündigt werden, so tritt an Stelle der Vormundschaft in der Regel die elterliche Sorge.
 
-###### II. Vorläufige <br>Fürsorge
+###### II. Vorläufige Fürsorge
 
 ###### Art. 386
 
@@ -4257,7 +4264,7 @@ Zu dem Amte sind nicht wählbar:
 
 <sup>3</sup> Wird von der Vormundschaftsbehörde die Ablehnung oder Anfechtung als begründet anerkannt, so trifft sie eine neue Wahl, andernfalls unterbreitet sie die Angelegenheit mit ihrem Berichte der Aufsichtsbehörde zur Entscheidung.
 
-###### 2. Vorläufige <br>Pflicht des <br>Gewählten
+###### 2. Vorläufige Pflicht des Gewählten
 
 ###### Art. 389
 
@@ -4271,15 +4278,15 @@ Der Gewählte ist trotz der Ablehnung oder Anfechtung bei seiner Verantwortlichk
 
 <sup>2</sup> Wird der Gewählte entlassen, so trifft die Vormundschaftsbehörde unverweilt eine neue Wahl.
 
-###### V. Übergabe <br>des Amtes
+###### V. Übergabe des Amtes
 
 ###### Art. 391
 
 Ist die Wahl endgültig getroffen, so erfolgt die Übergabe des Amtes an den Vormund durch die Vormundschaftsbehörde.
 
-##### Fünfter Abschnitt: Die Beistandschaft
+#### Fünfter Abschnitt: Die Beistandschaft
 
-###### A. Fälle der <br>Beistandschaft
+##### A. Fälle der Beistandschaft
 
 ###### I. Vertretung
 
@@ -4305,7 +4312,7 @@ Fehlt einem Vermögen die nötige Verwaltung, so hat die Vormundschaftsbehörde 
 - 4. bei einer Körperschaft oder Stiftung, solange die erforderlichen Organe mangeln und nicht auf andere Weise für die Verwaltung gesorgt ist;
 - 5. bei öffentlicher Sammlung von Geldern für wohltätige und andere dem öffentlichen Wohle dienende Zwecke, solange für die Verwaltung oder Verwendung nicht gesorgt ist.
 
-###### 2. Auf eigenes <br>Begehren
+###### 2. Auf eigenes Begehren
 
 ###### Art. 394
 
@@ -4329,7 +4336,7 @@ Einer mündigen Person kann auf ihr Begehren ein Beistand gegeben werden, wenn d
 
 <sup>2</sup> Unter den gleichen Voraussetzungen kann die Verwaltung des Vermögens dem Schutzbedürftigen entzogen werden, während er über die Erträgnisse die freie Verfügung behält.
 
-###### B. Zuständigkeit
+##### B. Zuständigkeit
 
 ###### Art. 396
 
@@ -4339,7 +4346,7 @@ Einer mündigen Person kann auf ihr Begehren ein Beistand gegeben werden, wenn d
 
 <sup>3</sup> Der Heimatgemeinde stehen zur Wahrung der Interessen ihrer Angehörigen die gleichen Befugnisse zu wie bei der Vormundschaft.
 
-###### C. Bestellung <br>des Beistandes
+##### C. Bestellung des Beistandes
 
 ###### Art. 397
 
@@ -4349,15 +4356,15 @@ Einer mündigen Person kann auf ihr Begehren ein Beistand gegeben werden, wenn d
 
 <sup>3</sup> Wird die Ernennung nicht veröffentlicht, so wird sie dem Betreibungsamt am jeweiligen Wohnsitz der betroffenen Person mitgeteilt, sofern dies nicht als unzweckmässig erscheint.[^art_397-1]
 
-[^art_397-1]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
+[^art_397-1]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1). 
 
-##### Sechster Abschnitt: <br>Die fürsorgerische Freiheitsentziehung[^sechster_abschnitt_die_fürsorgerische_fr-1]
+#### Sechster Abschnitt: Die fürsorgerische Freiheitsentziehung[^sechster_abschnitt-1] 
 
-[^sechster_abschnitt_die_fürsorgerische_fr-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
+[^sechster_abschnitt-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1). 
 
-###### A. Voraussetzungen
+##### A. Voraussetzungen
 
-###### Art. 397*a*[^art_397a-1]
+###### Art. 397a[^art_397a-1]
 
 <sup>1</sup> Eine mündige oder entmündigte Person darf wegen Geisteskrankheit, Geistesschwäche, Trunksucht, anderen Suchterkrankungen oder schwerer Verwahrlosung in einer geeigneten Anstalt untergebracht oder zurückbehalten werden, wenn ihr die nötige persönliche Fürsorge nicht anders erwiesen werden kann.
 
@@ -4365,11 +4372,11 @@ Einer mündigen Person kann auf ihr Begehren ein Beistand gegeben werden, wenn d
 
 <sup>3</sup> Die betroffene Person muss entlassen werden, sobald ihr Zustand es erlaubt.
 
-[^art_397a-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
+[^art_397a-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1). 
 
-###### B. Zuständigkeit
+##### B. Zuständigkeit
 
-###### Art. 397*b*[^art_397b-1]
+###### Art. 397b[^art_397b-1]
 
 <sup>1</sup> Zuständig für den Entscheid ist eine vormundschaftliche Behörde am Wohnsitz oder, wenn Gefahr im Verzuge liegt, eine vormundschaftliche Behörde am Aufenthaltsort der betroffenen Person.
 
@@ -4377,31 +4384,31 @@ Einer mündigen Person kann auf ihr Begehren ein Beistand gegeben werden, wenn d
 
 <sup>3</sup> Hat eine vormundschaftliche Behörde die Unterbringung oder Zurückbehaltung angeordnet, so befindet sie auch über die Entlassung; in den andern Fällen entscheidet darüber die Anstalt.
 
-[^art_397b-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
+[^art_397b-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1). 
 
-###### C. Mitteilungspflicht
+##### C. Mitteilungspflicht
 
-###### Art. 397*c*[^art_397c-1]
+###### Art. 397c[^art_397c-1]
 
 Die vormundschaftliche Behörde am Aufenthaltsort und die andern vom kantonalen Recht bezeichneten Stellen benachrichtigen die vormundschaftliche Behörde am Wohnsitz, wenn sie eine entmündigte Person in einer Anstalt unterbringen oder zurückbehalten oder wenn sie für eine mündige Person weitere vormundschaftliche Massnahmen als notwendig erachten.
 
-[^art_397c-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
+[^art_397c-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1). 
 
-###### D. Gerichtliche <br>Beurteilung
+##### D. Gerichtliche Beurteilung
 
-###### Art. 397*d*[^art_397d-1]
+###### Art. 397d [^art_397d-1]
 
 <sup>1</sup> Die betroffene oder eine ihr nahe stehende Person kann gegen den Entscheid innert zehn Tagen nach der Mitteilung schriftlich das Gericht anrufen.
 
 <sup>2</sup> Dieses Recht besteht auch bei Abweisung eines Entlassungsgesuches.
 
-[^art_397d-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
+[^art_397d-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1). 
 
-###### E. Verfahren <br>in den <br>Kantonen
+##### E. Verfahren in den Kantonen
 
 ###### I. Im allgemeinen
 
-###### Art. 397*e*[^art_397e-1]
+###### Art. 397e[^art_397e-1]
 
 Das Verfahren wird durch das kantonale Recht geordnet mit folgenden Vorbehalten:
 
@@ -4411,11 +4418,11 @@ Das Verfahren wird durch das kantonale Recht geordnet mit folgenden Vorbehalten:
 - 4. Die Stelle, welche die Einweisung angeordnet hat, oder das Gericht kann dem Begehren um gerichtliche Beurteilung aufschiebende Wirkung erteilen.
 - 5. Bei psychisch Kranken darf nur unter Beizug von Sachverständigen entschieden werden; ist dies in einem gerichtlichen Verfahren bereits einmal erfolgt, so können obere Gerichte darauf verzichten.
 
-[^art_397e-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
+[^art_397e-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1). 
 
 ###### II. Vor Gericht
 
-###### Art. 397*f*[^art_397f-1]
+###### Art. 397f [^art_397f-1]
 
 <sup>1</sup> Das Gericht entscheidet in einem einfachen und raschen Verfahren.
 
@@ -4423,15 +4430,13 @@ Das Verfahren wird durch das kantonale Recht geordnet mit folgenden Vorbehalten:
 
 <sup>3</sup> Das Gericht erster Instanz muss diese Person mündlich einvernehmen.
 
-[^art_397f-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
+[^art_397f-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1). 
 
-#### Elfter Titel: Die Führung der Vormundschaft
+### Elfter Titel: Die Führung der Vormundschaft Erster Abschnitt: Das Amt des Vormundes 
 
-##### Erster Abschnitt: Das Amt des Vormundes
+#### A. Übernahme des Amtes
 
-###### A. Übernahme <br>des Amtes
-
-###### I. Inventaraufnahme
+##### I. Inventaraufnahme
 
 ###### Art. 398
 
@@ -4441,13 +4446,13 @@ Das Verfahren wird durch das kantonale Recht geordnet mit folgenden Vorbehalten:
 
 <sup>3</sup> Wo die Umstände es rechtfertigen, kann die Aufsichtsbehörde auf Antrag des Vormundes und der Vormundschaftsbehörde die Aufnahme eines öffentlichen Inventars anordnen, das für die Gläubiger die gleiche Wirkung hat wie das öffentliche Inventar des Erbrechts.
 
-###### II. Verwahrung von Wertsachen
+##### II. Verwahrung von Wertsachen
 
 ###### Art. 399
 
 Wertschriften, Kostbarkeiten, wichtige Dokumente u. dgl. sind, soweit es die Verwaltung des Mündelvermögens gestattet, unter Aufsicht der Vormundschaftsbehörde an sicherem Orte aufzubewahren.
 
-###### III. Veräusserung von <br>beweglichen <br>Sachen
+##### III. Veräusserung von beweglichen Sachen
 
 ###### Art. 400
 
@@ -4455,9 +4460,9 @@ Wertschriften, Kostbarkeiten, wichtige Dokumente u. dgl. sind, soweit es die Ver
 
 <sup>2</sup> Gegenstände, die für die Familie oder den Bevormundeten persönlich einen besondern Wert haben, sollen wenn immer möglich nicht veräussert werden.
 
-###### IV. Anlage <br>von Barschaft
+##### IV. Anlage von Barschaft
 
-###### 1. Pflicht <br>zur Anlage
+###### 1. Pflicht zur Anlage
 
 ###### Art. 401
 
@@ -4473,13 +4478,13 @@ Wertschriften, Kostbarkeiten, wichtige Dokumente u. dgl. sind, soweit es die Ver
 
 <sup>2</sup> Die Umwandlung soll aber nicht zur Unzeit, sondern unter Wahrung der Interessen des Bevormundeten vorgenommen werden.
 
-###### V. Geschäft <br>und Gewerbe
+##### V. Geschäft und Gewerbe
 
 ###### Art. 403
 
 Findet sich in dem Vermögen ein Geschäft, ein Gewerbe od. dgl., so hat die Vormundschaftsbehörde die nötigen Weisungen zur Liquidation oder zur Weiterführung zu erteilen.
 
-###### VI. Grundstücke
+##### VI. Grundstücke
 
 ###### Art. 404
 
@@ -4489,13 +4494,15 @@ Findet sich in dem Vermögen ein Geschäft, ein Gewerbe od. dgl., so hat die Vor
 
 <sup>3</sup> Ausnahmsweise kann mit Genehmigung der Aufsichtsbehörde der Verkauf aus freier Hand stattfinden.
 
-###### B. Fürsorge <br>und Vertretung
+#### B. Fürsorge und Vertretung
 
-###### I. Fürsorge <br>für die Person
+##### I. Fürsorge für die Person
 
 ###### 1. Bei Unmündigkeit
 
-###### a. Im allgemeinen
+###### a. Im allgemeinen[^a_im_allgemeinen-1]
+
+[^a_im_allgemeinen-1]: Berichtigung durch die Redaktionskommission der Bundesversammlung [Art. 33 GVG – AS 1974 1051]. 
 
 ###### Art. 405
 
@@ -4505,7 +4512,7 @@ Findet sich in dem Vermögen ein Geschäft, ein Gewerbe od. dgl., so hat die Vor
 
 ###### b. Bei fürsorgerischer Freiheitsentziehung
 
-###### Art. 405*a*[^art_405a-1]
+###### Art. 405a[^art_405a-1]
 
 <sup>1</sup> Über die Unterbringung des Unmündigen in einer Anstalt entscheidet auf Antrag des Vormundes die Vormundschaftsbehörde oder, wenn Gefahr im Verzuge liegt, auch der Vormund.
 
@@ -4513,7 +4520,7 @@ Findet sich in dem Vermögen ein Geschäft, ein Gewerbe od. dgl., so hat die Vor
 
 <sup>3</sup> Hat das Kind das 16. Altersjahr noch nicht zurückgelegt, so kann es nicht selber gerichtliche Beurteilung verlangen.
 
-[^art_405a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
+[^art_405a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1). 
 
 ###### 2. Bei Entmündigung
 
@@ -4523,9 +4530,9 @@ Findet sich in dem Vermögen ein Geschäft, ein Gewerbe od. dgl., so hat die Vor
 
 <sup>2</sup> Liegt Gefahr im Verzuge, so kann der Vormund nach den Bestimmungen über die fürsorgerische Freiheitsentziehung die Unterbringung oder Zurückbehaltung in einer Anstalt anordnen.
 
-[^art_406-1]: Fassung gemäss Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
+[^art_406-1]: Fassung gemäss Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1). 
 
-###### II. Vertretung
+##### II. Vertretung
 
 ###### 1. Im allgemeinen
 
@@ -4533,13 +4540,13 @@ Findet sich in dem Vermögen ein Geschäft, ein Gewerbe od. dgl., so hat die Vor
 
 Der Vormund vertritt den Bevormundeten in allen rechtlichen Angelegenheiten, unter Vorbehalt der Mitwirkung der vormundschaftlichen Behörden.
 
-###### 2. Verbotene <br>Geschäfte
+###### 2. Verbotene Geschäfte
 
 ###### Art. 408
 
 Zu Lasten des Bevormundeten dürfen keine Bürgschaften eingegangen, keine erheblichen Schenkungen vorgenommen und keine Stiftungen errichtet werden.
 
-###### 3. Mitwirkung <br>des Bevormundeten
+###### 3. Mitwirkung des Bevormundeten
 
 ###### Art. 409
 
@@ -4547,9 +4554,9 @@ Zu Lasten des Bevormundeten dürfen keine Bürgschaften eingegangen, keine erheb
 
 <sup>2</sup> Die Zustimmung des Bevormundeten befreit den Vormund nicht von seiner Verantwortlichkeit.
 
-###### 4. Eigenes <br>Handeln
+###### 4. Eigenes Handeln
 
-###### a. Zustimmung <br>des Vormundes
+###### a. Zustimmung des Vormundes
 
 ###### Art. 410
 
@@ -4557,7 +4564,7 @@ Zu Lasten des Bevormundeten dürfen keine Bürgschaften eingegangen, keine erheb
 
 <sup>2</sup> Der andere Teil wird frei, wenn die Genehmigung nicht innerhalb einer angemessenen Frist erfolgt, die er selber ansetzt oder durch das Gericht ansetzen lässt.
 
-###### b. Mangel der <br>Zustimmung
+###### b. Mangel der Zustimmung
 
 ###### Art. 411
 
@@ -4565,15 +4572,15 @@ Zu Lasten des Bevormundeten dürfen keine Bürgschaften eingegangen, keine erheb
 
 <sup>2</sup> Hat der Bevormundete den andern Teil zu der irrtümlichen Annahme seiner Handlungsfähigkeit verleitet, so ist er ihm für den verursachten Schaden verantwortlich.
 
-###### 5. Beruf oder <br>Gewerbe
+###### 5. Beruf oder Gewerbe
 
 ###### Art. 412
 
 Der Bevormundete, dem die Vormundschaftsbehörde den selbständigen Betrieb eines Berufes oder Gewerbes ausdrücklich oder stillschweigend gestattet, kann alle Geschäfte vornehmen, die zu dem regelmässigen Betriebe gehören, und haftet hieraus mit seinem ganzen Vermögen.
 
-###### C. Vermögensverwaltung
+#### C. Vermögensverwaltung
 
-###### I. Pflicht zur <br>Verwaltung <br>und Rechnungsführung
+##### I. Pflicht zur Verwaltung und Rechnungsführung
 
 ###### Art. 413
 
@@ -4583,15 +4590,15 @@ Der Bevormundete, dem die Vormundschaftsbehörde den selbständigen Betrieb eine
 
 <sup>3</sup> Ist der Bevormundete urteilsfähig und wenigstens 16 Jahre alt, so soll er, soweit tunlich, zur Rechnungsablegung zugezogen werden.
 
-###### II. Freies <br>Vermögen
+##### II. Freies Vermögen
 
 ###### Art. 414
 
 Was einem Bevormundeten zur freien Verwendung zugewiesen wird, oder was er mit Einwilligung des Vormundes durch eigene Arbeit erwirbt, kann er frei verwalten.
 
-###### D. Amtsdauer
+#### D. Amtsdauer
 
-###### Art. 415
+##### Art. 415
 
 <sup>1</sup> Die Vormundschaft wird in der Regel auf zwei Jahre übertragen.
 
@@ -4599,15 +4606,15 @@ Was einem Bevormundeten zur freien Verwendung zugewiesen wird, oder was er mit E
 
 <sup>3</sup> Nach Ablauf von vier Jahren ist er befugt, die Weiterführung der Vormundschaft abzulehnen.
 
-###### E. Entschädigung des <br>Vormundes
+#### E. Entschädigung des Vormundes
 
-###### Art. 416
+##### Art. 416
 
 Der Vormund hat Anspruch auf eine Entschädigung, die aus dem Vermögen des Bevormundeten entrichtet und von der Vormundschaftsbehörde für jede Rechnungsperiode nach der Mühe, die die Verwaltung verursacht, und nach dem Ertrage des Vermögens festgesetzt wird.
 
-##### Zweiter Abschnitt: Das Amt des Beistandes
+#### Zweiter Abschnitt: Das Amt des Beistandes
 
-###### A. Stellung <br>des Beistandes
+##### A. Stellung des Beistandes
 
 ###### Art. 417
 
@@ -4615,7 +4622,7 @@ Der Vormund hat Anspruch auf eine Entschädigung, die aus dem Vermögen des Bevo
 
 <sup>2</sup> Die Amtsdauer und die Entschädigung werden von der Vormundschaftsbehörde festgestellt.
 
-###### B. Inhalt der Beistandschaft
+##### B. Inhalt der Beistandschaft
 
 ###### I. Für ein einzelnes Geschäft
 
@@ -4631,9 +4638,9 @@ Wird dem Beistand die Besorgung einer einzelnen Angelegenheit übertragen, so ha
 
 <sup>2</sup> Verfügungen, die darüber hinausgehen, darf er nur auf Grund besonderer Ermächtigung vornehmen, die ihm der Vertretene selbst oder, wenn dieser hiezu nicht fähig ist, die Vormundschaftsbehörde erteilt.
 
-##### Dritter Abschnitt: <br>Die Mitwirkung der vormundschaftlichen Behörden
+#### Dritter Abschnitt: Die Mitwirkung der vormundschaftlichen Behörden 
 
-###### A. Beschwerden
+##### A. Beschwerden
 
 ###### Art. 420
 
@@ -4641,7 +4648,7 @@ Wird dem Beistand die Besorgung einer einzelnen Angelegenheit übertragen, so ha
 
 <sup>2</sup> Gegen die Beschlüsse der Vormundschaftsbehörde kann binnen zehn Tagen nach deren Mitteilung bei der Aufsichtsbehörde Beschwerde geführt werden.
 
-###### B. Zustimmung
+##### B. Zustimmung
 
 ###### I. Der Vormundschaftsbehörde
 
@@ -4672,7 +4679,7 @@ Die Zustimmung der Vormundschaftsbehörde wird für folgende Fälle gefordert:
 
 Die Zustimmung der Aufsichtsbehörde wird, nachdem die Beschlussfassung der Vormundschaftsbehörde vorausgegangen ist, für folgende Fälle gefordert:
 
-- 1. [^art_422-1] Adoption eines Bevormundeten oder durch einen Bevormundeten;
+- 1.[^art_422-1] Adoption eines Bevormundeten oder durch einen Bevormundeten;
 - 2. Erwerb eines Bürgerrechts oder Verzicht auf ein solches;
 - 3. Übernahme oder Liquidation eines Geschäftes, Eintritt in eine Gesellschaft mit persönlicher Haftung oder erheblicher Kapitalbeteiligung;
 - 4. Leibgedings-, Leibrenten- und Verpfründungsverträge;
@@ -4680,10 +4687,10 @@ Die Zustimmung der Aufsichtsbehörde wird, nachdem die Beschlussfassung der Vorm
 - 6. ...[^art_422-2]
 - 7. Verträge zwischen Mündel und Vormund.
 
-[^art_422-1]: Fassung gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_422-1]: Fassung gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 [^art_422-2]: Aufgehoben durch Ziff. I 4 des BG vom 26. Juni 1998 (AS 1999 1118; BBl 1996 I 1).
 
-###### C. Prüfung <br>von Berichten <br>und Rechnungen
+##### C. Prüfung von Berichten und Rechnungen
 
 ###### Art. 423
 
@@ -4693,13 +4700,13 @@ Die Zustimmung der Aufsichtsbehörde wird, nachdem die Beschlussfassung der Vorm
 
 <sup>3</sup> Die Kantone können der Aufsichtsbehörde eine Nachprüfung und die Genehmigung übertragen.
 
-###### D. Bedeutung <br>der Zustimmung
+##### D. Bedeutung der Zustimmung
 
 ###### Art. 424
 
 Ist ein Geschäft ohne die vom Gesetze verlangte Zustimmung der zuständigen vormundschaftlichen Behörde für den Bevormundeten abgeschlossen worden, so hat es für ihn nur die Wirkung eines ohne Zustimmung seines Vertreters von ihm selbst abgeschlossenen Geschäftes.
 
-###### E. Kantonale <br>Verordnungen
+##### E. Kantonale Verordnungen
 
 ###### Art. 425
 
@@ -4709,19 +4716,19 @@ Ist ein Geschäft ohne die vom Gesetze verlangte Zustimmung der zuständigen vor
 
 <sup>3</sup> Diese Erlasse bedürfen zu ihrer Gültigkeit der Genehmigung des Bundes[^art_425-1].
 
-[^art_425-1]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333). Diese Änderung ist im ganzen Erlass berücksichtigt.
+[^art_425-1]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333). Diese Änderung ist im ganzen Erlass berücksichtigt. 
 
-##### Vierter Abschnitt: <br>Die Verantwortlichkeit der vormundschaftlichen Organe
+#### Vierter Abschnitt: Die Verantwortlichkeit der vormundschaftlichen Organe 
 
-###### A. Im allgemeinen
+##### A. Im allgemeinen
 
-###### I. Vormund <br>und Behörden
+###### I. Vormund und Behörden
 
 ###### Art. 426
 
 Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der Ausübung ihres Amtes die Regeln einer sorgfältigen Verwaltung zu beobachten und haften für den Schaden, den sie absichtlich oder fahrlässig verschulden.
 
-###### II. Gemeinden, <br>Kreise <br>und Kanton
+###### II. Gemeinden, Kreise und Kanton
 
 ###### Art. 427
 
@@ -4729,9 +4736,9 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 <sup>2</sup> Es bleibt jedoch den Kantonen vorbehalten, hinter dem Vormund und der Vormundschaftsbehörde vorerst die beteiligten Gemeinden oder Kreise haften zu lassen.
 
-###### B. Voraussetzung
+##### B. Voraussetzung
 
-###### I. Betreffend <br>die Mitglieder <br>einer Behörde
+###### I. Betreffend die Mitglieder einer Behörde
 
 ###### Art. 428
 
@@ -4739,7 +4746,7 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 <sup>2</sup> Jedes der haftbaren Mitglieder trägt den Schaden für seinen Anteil.
 
-###### II. Im Verhältnis der Organe <br>untereinander
+###### II. Im Verhältnis der Organe untereinander
 
 ###### Art. 429
 
@@ -4749,17 +4756,19 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 <sup>3</sup> Aus Arglist haften alle verantwortlichen Personen unmittelbar und solidarisch.
 
-###### C. Fürsorgerische Freiheitsentziehung
+##### C. Fürsorgerische Freiheitsentziehung
 
-###### Art. 429*a*[^art_429a-1]
+###### Art. 429a[^art_429a-1]
 
 <sup>1</sup> Wer durch eine widerrechtliche Freiheitsentziehung verletzt wird, hat Anspruch auf Schadenersatz und, wo die Schwere der Verletzung es rechtfertigt, auf Genugtuung.
 
 <sup>2</sup> Haftbar ist der Kanton unter Vorbehalt des Rückgriffs gegen die Personen, welche die Verletzung absichtlich oder grobfahrlässig verursacht haben.
 
-[^art_429a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
+[^art_429a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1). 
 
-###### D. Geltendmachung
+##### D. Geltendmachung[^d_geltendmachung-1]
+
+[^d_geltendmachung-1]: Ursprünglich Bst. C.
 
 ###### Art. 430
 
@@ -4767,13 +4776,11 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 <sup>2</sup> Die Klage aus der Verantwortlichkeit darf nicht von der vorgängigen Prüfung durch eine Verwaltungsbehörde abhängig gemacht werden.
 
-#### Zwölfter Titel: Das Ende der Vormundschaft
+### Zwölfter Titel: Das Ende der Vormundschaft Erster Abschnitt: Das Ende der Bevormundung 
 
-##### Erster Abschnitt: Das Ende der Bevormundung
+#### A. Bei Unmündigen
 
-###### A. Bei <br>Unmündigen
-
-###### Art. 431
+##### Art. 431
 
 <sup>1</sup> Die Vormundschaft über eine unmündige Person hört mit dem Zeitpunkt auf, da die Mündigkeit eintritt.
 
@@ -4781,19 +4788,17 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 [^art_431-1]: Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 1126; BBl 1993 I 1169).
 
-###### B. Bei <br>Verurteilten
+#### B. Bei Verurteilten
 
-###### Art. 432
+##### Art. 432
 
 <sup>1</sup> Die Vormundschaft über eine zu Freiheitsstrafe verurteilte Person hört auf mit der Beendigung der Haft.
 
 <sup>2</sup> Die zeitweilige oder bedingte Entlassung hebt die Vormundschaft nicht auf.
 
-###### C. Bei andern <br>Bevormundeten
+#### C. Bei andern Bevormundeten
 
-###### I. Voraussetzung der Aufhebung
-
-###### Art. 433
+##### Art. 433
 
 <sup>1</sup> Die Vormundschaft über andere Personen endigt mit der Aufhebung durch die zuständige Behörde.
 
@@ -4801,7 +4806,7 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 <sup>3</sup> Der Bevormundete sowie jedermann, der ein Interesse hat, kann die Aufhebung der Vormundschaft beantragen.
 
-###### II. Verfahren
+##### II. Verfahren
 
 ###### 1. Im allgemeinen
 
@@ -4821,7 +4826,7 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 <sup>3</sup> Wurde die Entmündigung dem Betreibungsamt mitgeteilt, so ist auch die Aufhebung oder die Übertragung an einen neuen Wohnort mitzuteilen.[^art_435-1]
 
-[^art_435-1]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
+[^art_435-1]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1). 
 
 ###### 3. Bei Geisteskrankheit
 
@@ -4829,21 +4834,21 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 Die Aufhebung einer wegen Geisteskrankheit oder Geistesschwäche angeordneten Vormundschaft darf nur erfolgen, nachdem das Gutachten von Sachverständigen eingeholt und festgestellt ist, dass der Bevormundungsgrund nicht mehr besteht.
 
-###### 4. Bei Verschwendung, Trunksucht, <br>lasterhaftem <br>Lebenswandel, Misswirtschaft
+###### 4. Bei Verschwendung, Trunksucht, lasterhaftem Lebenswandel, Misswirtschaft
 
 ###### Art. 437
 
 Die Aufhebung einer wegen Verschwendung, Trunksucht, lasterhaften Lebenswandels oder wegen der Art und Weise der Vermögensverwaltung angeordneten Vormundschaft darf der Bevormundete nur dann beantragen, wenn er seit mindestens einem Jahre mit Hinsicht auf den Bevormundungsgrund nicht mehr Anlass zu Beschwerden gegeben hat.
 
-###### 5. Bei eigenem <br>Begehren
+###### 5. Bei eigenem Begehren
 
 ###### Art. 438
 
 Die Aufhebung einer auf eigenes Begehren des Bevormundeten angeordneten Vormundschaft darf nur erfolgen, wenn der Grund des Begehrens dahingefallen ist.
 
-###### D. Im Falle <br>der Beistandschaft
+#### D. Im Falle der Beistandschaft
 
-###### I. Im allgemeinen
+##### I. Im allgemeinen
 
 ###### Art. 439
 
@@ -4853,7 +4858,9 @@ Die Aufhebung einer auf eigenes Begehren des Bevormundeten angeordneten Vormunds
 
 <sup>3</sup> Die Beistandschaft des Beirates endigt mit der Aufhebung durch die zuständige Behörde nach den Vorschriften über die Aufhebung der Vormundschaft.
 
-###### II. Veröffentlichung und <br>Mitteilung
+##### II. Veröffentlichung und Mitteilung[^ii_veröffentlichung_und_mitteilung-1]
+
+[^ii_veröffentlichung_und_mitteilung-1]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1). 
 
 ###### Art. 440
 
@@ -4861,25 +4868,25 @@ Die Aufhebung einer auf eigenes Begehren des Bevormundeten angeordneten Vormunds
 
 <sup>2</sup> Das Aufhören der Beistandschaft oder der Wechsel des Wohnsitzes der verbeiständeten Person ist dem Betreibungsamt mitzuteilen, wenn die Ernennung des Beistandes mitgeteilt wurde.[^art_440-1]
 
-[^art_440-1]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
+[^art_440-1]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1). 
 
-##### Zweiter Abschnitt: <br>Das Ende des vormundschaftlichen Amtes
+#### Zweiter Abschnitt: Das Ende des vormundschaftlichen Amtes 
 
-###### A. Handlungsunfähigkeit, Tod
+##### A. Handlungsunfähigkeit, Tod
 
 ###### Art. 441
 
 Das Amt des Vormundes hört mit dem Zeitpunkt auf, da er handlungsunfähig wird oder stirbt.
 
-###### B. Entlassung, Nichtwiederwahl
+##### B. Entlassung, Nichtwiederwahl
 
-###### I. Ablauf der <br>Amtsdauer
+###### I. Ablauf der Amtsdauer
 
 ###### Art. 442
 
 Das Amt des Vormundes hört auf mit Ablauf der Zeit, für die er bestellt worden ist, sofern er nicht bestätigt wird.
 
-###### II. Eintritt von Ausschliessungs- oder <br>Ablehnungsgründen
+###### II. Eintritt von Ausschliessungs- oder Ablehnungsgründen
 
 ###### Art. 443
 
@@ -4887,13 +4894,13 @@ Das Amt des Vormundes hört auf mit Ablauf der Zeit, für die er bestellt worden
 
 <sup>2</sup> Tritt ein Ablehnungsgrund ein, so kann der Vormund in der Regel die Entlassung vor Ablauf der Amtsdauer nicht verlangen.
 
-###### III. Pflicht zur <br>Weiterführung
+###### III. Pflicht zur Weiterführung
 
 ###### Art. 444
 
 Der Vormund ist verpflichtet, die notwendigen Geschäfte der Vormundschaft weiter zu führen, bis sein Nachfolger das Amt übernommen hat.
 
-###### C. Amtsenthebung
+##### C. Amtsenthebung
 
 ###### I. Gründe
 
@@ -4905,7 +4912,7 @@ Der Vormund ist verpflichtet, die notwendigen Geschäfte der Vormundschaft weite
 
 ###### II. Verfahren
 
-###### 1. Auf Antrag <br>und von Amtes wegen
+###### 1. Auf Antrag und von Amtes wegen
 
 ###### Art. 446
 
@@ -4921,13 +4928,13 @@ Der Vormund ist verpflichtet, die notwendigen Geschäfte der Vormundschaft weite
 
 <sup>2</sup> Bei geringen Unregelmässigkeiten kann die Enthebung bloss angedroht und dem Vormund eine Busse bis auf 100 Franken auferlegt werden.
 
-###### 3. Vorläufige <br>Massregeln
+###### 3. Vorläufige Massregeln
 
 ###### Art. 448
 
 Ist Gefahr im Verzuge, so kann die Vormundschaftsbehörde den Vormund vorläufig im Amte einstellen und nötigenfalls seine Verhaftung und die Beschlagnahme seines Vermögens veranlassen.
 
-###### 4. Weitere <br>Massregeln
+###### 4. Weitere Massregeln
 
 ###### Art. 449
 
@@ -4939,21 +4946,21 @@ Neben der Amtsenthebung und der Verhängung von Strafen hat die Vormundschaftsbe
 
 Gegen die Verfügungen der Vormundschaftsbehörde kann die Entscheidung der Aufsichtsbehörde angerufen werden.
 
-##### Dritter Abschnitt: Die Folgen der Beendigung
+#### Dritter Abschnitt: Die Folgen der Beendigung
 
-###### A. Schlussrechnung und <br>Vermögensübergabe
+##### A. Schlussrechnung und Vermögensübergabe
 
 ###### Art. 451
 
 Geht das vormundschaftliche Amt zu Ende, so hat der Vormund der Vormundschaftsbehörde einen Schlussbericht zu erstatten und eine Schlussrechnung einzureichen sowie das Vermögen zur Übergabe an den Bevormundeten, an dessen Erben oder an den Amtsnachfolger bereit zu halten.
 
-###### B. Prüfung des Schlussberichtes und der Schlussrechnung
+##### B. Prüfung des Schlussberichtes und der Schlussrechnung
 
 ###### Art. 452
 
 Der Schlussbericht und die Schlussrechnung werden durch die vormundschaftlichen Behörden in gleicher Weise geprüft und genehmigt wie die periodische Berichterstattung und Rechnungsstellung.
 
-###### C. Entlassung des Vormundes
+##### C. Entlassung des Vormundes
 
 ###### Art. 453
 
@@ -4963,9 +4970,9 @@ Der Schlussbericht und die Schlussrechnung werden durch die vormundschaftlichen 
 
 <sup>3</sup> Gleichzeitig ist ihnen von der Entlassung des Vormundes oder von der Verweigerung der Genehmigung der Schlussrechnung Mitteilung zu machen.
 
-###### D. Geltendmachung der <br>Verantwortlichkeit
+##### D. Geltendmachung der Verantwortlichkeit
 
-###### I. Ordentliche <br>Verjährung
+###### I. Ordentliche Verjährung
 
 ###### Art. 454
 
@@ -4975,7 +4982,7 @@ Der Schlussbericht und die Schlussrechnung werden durch die vormundschaftlichen 
 
 <sup>3</sup> Die Verjährung der Klage gegen die Mitglieder der vormundschaftlichen Behörden, gegen die Gemeinden oder Kreise oder den Kanton beginnt in keinem Falle vor dem Aufhören der Vormundschaft.
 
-###### II. Ausserordentliche <br>Verjährung
+###### II. Ausserordentliche Verjährung
 
 ###### Art. 455
 
@@ -4983,21 +4990,19 @@ Der Schlussbericht und die Schlussrechnung werden durch die vormundschaftlichen 
 
 <sup>2</sup> Wird die Verantwortlichkeitsklage aus einer strafbaren Handlung hergeleitet, so kann sie auch nach Ablauf dieser Fristen noch so lange geltend gemacht werden, als die Strafklage nicht verjährt ist.
 
-## Dritter Teil: Das Erbrecht
+###### Art. 456[^art_456-1]
 
-### Erste Abteilung: Die Erben
+[^art_456-1]: Aufgehoben durch Anhang Ziff. 4 des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1). 
 
-#### Dreizehnter Titel: Die gesetzlichen Erben
+## Dritter Teil: Das Erbrecht Erste Abteilung: Die Erben Dreizehnter Titel: Die gesetzlichen Erben 
 
-##### Art. 456[^art_456-1]
+### A. Verwandte[^a_verwandte_erben-1] Erben
 
-[^art_456-1]: Aufgehoben durch Anhang Ziff. 4 des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1).
+[^a_verwandte_erben-1]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
-##### A. Verwandte <br>Erben
+#### I. Nachkommen
 
-###### I. Nachkommen
-
-###### Art. 457
+##### Art. 457
 
 <sup>1</sup> Die nächsten Erben eines Erblassers sind seine Nachkommen.
 
@@ -5005,9 +5010,9 @@ Der Schlussbericht und die Schlussrechnung werden durch die vormundschaftlichen 
 
 <sup>3</sup> An die Stelle vorverstorbener Kinder treten ihre Nachkommen, und zwar in allen Graden nach Stämmen.
 
-###### II. Elterlicher <br>Stamm
+#### II. Elterlicher Stamm
 
-###### Art. 458
+##### Art. 458
 
 <sup>1</sup> Hinterlässt der Erblasser keine Nachkommen, so gelangt die Erbschaft an den Stamm der Eltern.
 
@@ -5017,9 +5022,9 @@ Der Schlussbericht und die Schlussrechnung werden durch die vormundschaftlichen 
 
 <sup>4</sup> Fehlt es an Nachkommen auf einer Seite, so fällt die ganze Erbschaft an die Erben der andern Seite.
 
-###### III. Grosselterlicher Stamm
+#### III. Grosselterlicher Stamm
 
-###### Art. 459
+##### Art. 459
 
 <sup>1</sup> Hinterlässt der Erblasser weder Nachkommen noch Erben des elterlichen Stammes, so gelangt die Erbschaft an den Stamm der Grosseltern.
 
@@ -5031,21 +5036,21 @@ Der Schlussbericht und die Schlussrechnung werden durch die vormundschaftlichen 
 
 <sup>5</sup> Fehlt es an Erben der väterlichen oder der mütterlichen Seite, so fällt die ganze Erbschaft an die Erben der andern Seite.
 
-###### IV. Umfang der Erbberechtigung
+#### IV. Umfang der Erbberechtigung
 
-###### Art. 460[^art_460-1]
+##### Art. 460[^art_460-1]
 
 Mit dem Stamm der Grosseltern hört die Erbberechtigung der Verwandten auf.
 
-[^art_460-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_460-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-###### Art. 461[^art_461-1]
+##### Art. 461[^art_461-1]
 
 [^art_461-1]: Aufgehoben durch Ziff. I 2 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1).
 
-##### B. Überlebender Ehegatte
+### B. Überlebender Ehegatte
 
-###### Art. 462[^art_462-1]
+#### Art. 462[^art_462-1]
 
 Der überlebende Ehegatte erhält:
 
@@ -5053,45 +5058,43 @@ Der überlebende Ehegatte erhält:
 - 2. wenn er mit Erben des elterlichen Stammes zu teilen hat, drei Viertel der Erbschaft;
 - 3. wenn auch keine Erben des elterlichen Stammes vorhanden sind, die ganze Erbschaft.
 
-[^art_462-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_462-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-##### C. ...
+### C. ...
 
-###### Art. 463–464[^art_463-1]
+#### Art. 463–464[^art_463-1]
 
 [^art_463-1]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191)
 
-###### Art. 465[^art_465-1]
+#### Art. 465[^art_465-1]
 
-[^art_465-1]: Aufgehoben durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Siehe jedoch Art. 12a SchlT hiernach.
+[^art_465-1]: Aufgehoben durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Siehe jedoch Art. 12a SchlT hiernach. 
 
-##### D. Gemeinwesen
+### D. Gemeinwesen
 
-###### Art. 466[^art_466-1]
+#### Art. 466[^art_466-1]
 
 Hinterlässt der Erblasser keine Erben, so fällt die Erbschaft an den Kanton, in dem der Erblasser den letzten Wohnsitz gehabt hat, oder an die Gemeinde, die von der Gesetzgebung dieses Kantons als berechtigt bezeichnet wird.
 
-[^art_466-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_466-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-#### Vierzehnter Titel: Die Verfügungen von Todes wegen
+### Vierzehnter Titel: Die Verfügungen von Todes wegen Erster Abschnitt: Die Verfügungsfähigkeit 
 
-##### Erster Abschnitt: Die Verfügungsfähigkeit
+#### A. Letztwillige Verfügung
 
-###### A. Letztwillige <br>Verfügung
-
-###### Art. 467
+##### Art. 467
 
 Wer urteilsfähig ist und das 18. Altersjahr zurückgelegt hat, ist befugt, unter Beobachtung der gesetzlichen Schranken und Formen über sein Vermögen letztwillig zu verfügen.
 
-###### B. Erbvertrag
+#### B. Erbvertrag
 
-###### Art. 468
+##### Art. 468
 
 Zur Abschliessung eines Erbvertrages bedarf der Erblasser der Mündigkeit.
 
-###### C. Mangelhafter Wille
+#### C. Mangelhafter Wille
 
-###### Art. 469
+##### Art. 469
 
 <sup>1</sup> Verfügungen, die der Erblasser unter dem Einfluss von Irrtum, arglistiger Täuschung, Drohung oder Zwang errichtet hat, sind ungültig.
 
@@ -5099,11 +5102,11 @@ Zur Abschliessung eines Erbvertrages bedarf der Erblasser der Mündigkeit.
 
 <sup>3</sup> Enthält eine Verfügung einen offenbaren Irrtum in Bezug auf Personen oder Sachen, und lässt sich der wirkliche Wille des Erblassers mit Bestimmtheit feststellen, so ist die Verfügung in diesem Sinne richtig zu stellen.
 
-##### Zweiter Abschnitt: Die Verfügungsfreiheit
+#### Zweiter Abschnitt: Die Verfügungsfreiheit
 
-###### A. Verfügbarer <br>Teil
+##### A. Verfügbarer Teil
 
-###### I. Umfang <br>der Verfügungsbefugnis
+###### I. Umfang der Verfügungsbefugnis
 
 ###### Art. 470
 
@@ -5111,7 +5114,7 @@ Zur Abschliessung eines Erbvertrages bedarf der Erblasser der Mündigkeit.
 
 <sup>2</sup> Wer keine der genannten Erben hinterlässt, kann über sein ganzes Vermögen von Todes wegen verfügen.
 
-[^art_470-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_470-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
 ###### II. Pflichtteil
 
@@ -5123,11 +5126,11 @@ Der Pflichtteil beträgt:
 - 2. für jedes der Eltern die Hälfte;
 - 3. für den überlebenden Ehegatten die Hälfte.
 
-[^art_471-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
-
-###### III. ...
+[^art_471-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
 ###### Art. 472[^art_472-1]
+
+III. ...
 
 [^art_472-1]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191).
 
@@ -5141,9 +5144,9 @@ Der Pflichtteil beträgt:
 
 <sup>3</sup> Im Falle der Wiederverheiratung entfällt die Nutzniessung auf jenem Teil der Erbschaft, der im Zeitpunkt des Erbganges nach den ordentlichen Bestimmungen über den Pflichtteil der Nachkommen nicht hätte mit der Nutzniessung belastet werden können.[^art_473-3]
 
-[^art_473-1]: Fassung gemäss Ziff. I des ZGB vom 5. Okt 2001, in Kraft seit 1. März 2002 (AS 2002 269 270; BBl 2001 1121 2011 2111).
-[^art_473-2]: Fassung gemäss Ziff. I des ZGB vom 5. Okt 2001, in Kraft seit 1. März 2002 (AS 2002 269 270; BBl 2001 1121 2011 2111).
-[^art_473-3]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_473-1]: Fassung gemäss Ziff. I des ZGB vom 5. Okt 2001, in Kraft seit 1. März 2002 (AS 2002 269 270; BBl 2001 1121 2011 2111). 
+[^art_473-2]: Fassung gemäss Ziff. I des ZGB vom 5. Okt 2001, in Kraft seit 1. März 2002 (AS 2002 269 270; BBl 2001 1121 2011 2111). 
+[^art_473-3]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
 ###### V. Berechnung des verfügbaren Teils
 
@@ -5167,7 +5170,7 @@ Die Zuwendungen unter Lebenden werden insoweit zum Vermögen hinzugerechnet, als
 
 Ist ein auf den Tod des Erblassers gestellter Versicherungsanspruch mit Verfügung unter Lebenden oder von Todes wegen zugunsten eines Dritten begründet oder bei Lebzeiten des Erblassers unentgeltlich auf einen Dritten übertragen worden, so wird der Rückkaufswert des Versicherungsanspruches im Zeitpunkt des Todes des Erblassers zu dessen Vermögen gerechnet.
 
-###### B. Enterbung
+##### B. Enterbung
 
 ###### I. Gründe
 
@@ -5175,10 +5178,10 @@ Ist ein auf den Tod des Erblassers gestellter Versicherungsanspruch mit Verfügu
 
 Der Erblasser ist befugt, durch Verfügung von Todes wegen einem Erben den Pflichtteil zu entziehen:
 
-- 1. [^art_477-1] wenn der Erbe gegen den Erblasser oder gegen eine diesem nahe verbundene Person eine schwere Straftat begangen hat;
+- 1.[^art_477-1] wenn der Erbe gegen den Erblasser oder gegen eine diesem nahe verbundene Person eine schwere Straftat begangen hat;
 - 2. wenn er gegenüber dem Erblasser oder einem von dessen Angehörigen die ihm obliegenden familienrechtlichen Pflichten schwer verletzt hat.
 
-[^art_477-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_477-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### II. Wirkung
 
@@ -5208,9 +5211,9 @@ Der Erblasser ist befugt, durch Verfügung von Todes wegen einem Erben den Pflic
 
 <sup>2</sup> Diese Enterbung fällt jedoch auf Begehren des Enterbten dahin, wenn bei der Eröffnung des Erbganges Verlustscheine nicht mehr bestehen, oder wenn deren Gesamtbetrag einen Vierteil des Erbteils nicht übersteigt.
 
-##### Dritter Abschnitt: Die Verfügungsarten
+#### Dritter Abschnitt: Die Verfügungsarten
 
-###### A. Im allgemeinen
+##### A. Im allgemeinen
 
 ###### Art. 481
 
@@ -5218,7 +5221,7 @@ Der Erblasser ist befugt, durch Verfügung von Todes wegen einem Erben den Pflic
 
 <sup>2</sup> Der Teil, über den er nicht verfügt hat, fällt an die gesetzlichen Erben.
 
-###### B. Auflagen <br>und <br>Bedingungen
+##### B. Auflagen und Bedingungen
 
 ###### Art. 482
 
@@ -5230,9 +5233,9 @@ Der Erblasser ist befugt, durch Verfügung von Todes wegen einem Erben den Pflic
 
 <sup>4</sup> Wird ein Tier mit einer Zuwendung von Todes wegen bedacht, so gilt die entsprechende Verfügung als Auflage, für das Tier tiergerecht zu sorgen.[^art_482-1]
 
-[^art_482-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+[^art_482-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806). 
 
-###### C. Erbeinsetzung
+##### C. Erbeinsetzung
 
 ###### Art. 483
 
@@ -5240,7 +5243,7 @@ Der Erblasser ist befugt, durch Verfügung von Todes wegen einem Erben den Pflic
 
 <sup>2</sup> Als Erbeinsetzung ist jede Verfügung zu betrachten, nach der ein Bedachter die Erbschaft insgesamt oder zu einem Bruchteil erhalten soll.
 
-###### D. Vermächtnis
+##### D. Vermächtnis
 
 ###### I. Inhalt
 
@@ -5270,15 +5273,15 @@ Der Erblasser ist befugt, durch Verfügung von Todes wegen einem Erben den Pflic
 
 <sup>3</sup> Hat der Erblasser ein Vermächtnis zugunsten eines der gesetzlichen oder eingesetzten Erben aufgestellt, so kann dieser es auch dann beanspruchen, wenn er die Erbschaft ausschlägt.
 
-###### E. Ersatzverfügung
+##### E. Ersatzverfügung
 
 ###### Art. 487
 
 Der Erblasser kann in seiner Verfügung eine oder mehrere Personen bezeichnen, denen die Erbschaft oder das Vermächtnis für den Fall des Vorabsterbens oder der Ausschlagung des Erben oder Vermächtnisnehmers zufallen soll.
 
-###### F. Nacherbeneinsetzung
+##### F. Nacherbeneinsetzung
 
-###### I. Bezeichnung <br>des Nacherben
+###### I. Bezeichnung des Nacherben
 
 ###### Art. 488
 
@@ -5288,7 +5291,7 @@ Der Erblasser kann in seiner Verfügung eine oder mehrere Personen bezeichnen, d
 
 <sup>3</sup> Die gleichen Bestimmungen gelten für das Vermächtnis.
 
-###### II. Zeitpunkt <br>der Auslieferung
+###### II. Zeitpunkt der Auslieferung
 
 ###### Art. 489
 
@@ -5310,15 +5313,13 @@ Der Erblasser kann in seiner Verfügung eine oder mehrere Personen bezeichnen, d
 
 ###### IV. Rechtsstellung
 
-###### 1. Des Vorerben
-
 ###### Art. 491
 
 <sup>1</sup> Der Vorerbe erwirbt die Erbschaft wie ein anderer eingesetzter Erbe.
 
 <sup>2</sup> Er wird Eigentümer der Erbschaft unter der Pflicht zur Auslieferung.
 
-###### 2. Des <br>Nacherben
+###### 2. Des Nacherben
 
 ###### Art. 492
 
@@ -5328,7 +5329,7 @@ Der Erblasser kann in seiner Verfügung eine oder mehrere Personen bezeichnen, d
 
 <sup>3</sup> Erlebt der Vorerbe den Tod des Erblassers nicht, oder ist er erbunwürdig, oder schlägt er die Erbschaft aus, so fällt sie an den Nacherben.
 
-###### G. Stiftungen
+##### G. Stiftungen
 
 ###### Art. 493
 
@@ -5336,7 +5337,7 @@ Der Erblasser kann in seiner Verfügung eine oder mehrere Personen bezeichnen, d
 
 <sup>2</sup> Die Stiftung ist jedoch nur dann gültig, wenn sie den gesetzlichen Vorschriften entspricht.
 
-###### H. Erbverträge
+##### H. Erbverträge
 
 ###### I. Erbeinsetzungs- und Vermächtnisvertrag
 
@@ -5360,7 +5361,7 @@ Der Erblasser kann in seiner Verfügung eine oder mehrere Personen bezeichnen, d
 
 <sup>3</sup> Wo der Vertrag nicht etwas anderes anordnet, wirkt der Erbverzicht auch gegenüber den Nachkommen des Verzichtenden.
 
-###### 2. Lediger <br>Anfall
+###### 2. Lediger Anfall
 
 ###### Art. 496
 
@@ -5368,15 +5369,15 @@ Der Erblasser kann in seiner Verfügung eine oder mehrere Personen bezeichnen, d
 
 <sup>2</sup> Ist der Verzicht zugunsten von Miterben erfolgt, so wird vermutet, dass er nur gegenüber den Erben des Stammes, der sich vom nächsten ihnen gemeinsamen Vorfahren ableitet, ausgesprochen sei und gegenüber entfernteren Erben nicht bestehe.
 
-###### 3. Rechte <br>der Erbschaftsgläubiger
+###### 3. Rechte der Erbschaftsgläubiger
 
 ###### Art. 497
 
 Ist der Erblasser zur Zeit der Eröffnung des Erbganges zahlungsunfähig, und werden seine Gläubiger von den Erben nicht befriedigt, so können der Verzichtende und seine Erben insoweit in Anspruch genommen werden, als sie für den Erbverzicht innerhalb der letzten fünf Jahre vor dem Tode des Erblassers aus dessen Vermögen eine Gegenleistung erhalten haben und hieraus zur Zeit des Erbganges noch bereichert sind.
 
-##### Vierter Abschnitt: Die Verfügungsformen
+#### Vierter Abschnitt: Die Verfügungsformen
 
-###### A. Letztwillige Verfügungen
+##### A. Letztwillige Verfügungen
 
 ###### I. Errichtung
 
@@ -5394,7 +5395,7 @@ Der Erblasser kann eine letztwillige Verfügung entweder mit öffentlicher Beurk
 
 Die öffentliche letztwillige Verfügung erfolgt unter Mitwirkung von zwei Zeugen vor dem Beamten, Notar oder einer anderen Urkundsperson, die nach kantonalem Recht mit diesen Geschäften betraut sind.
 
-###### b. Mitwirkung <br>des Beamten
+###### b. Mitwirkung des Beamten
 
 ###### Art. 500
 
@@ -5404,7 +5405,7 @@ Die öffentliche letztwillige Verfügung erfolgt unter Mitwirkung von zwei Zeuge
 
 <sup>3</sup> Der Beamte hat die Urkunde zu datieren und ebenfalls zu unterschreiben.
 
-###### c. Mitwirkung <br>der Zeugen
+###### c. Mitwirkung der Zeugen
 
 ###### Art. 501
 
@@ -5414,7 +5415,7 @@ Die öffentliche letztwillige Verfügung erfolgt unter Mitwirkung von zwei Zeuge
 
 <sup>3</sup> Es ist nicht erforderlich, dass die Zeugen vom Inhalt der Urkunde Kenntnis erhalten.
 
-###### d. Errichtung <br>ohne Lesen <br>und Unterschrift <br>des Erblassers
+###### d. Errichtung ohne Lesen und Unterschrift des Erblassers
 
 ###### Art. 502
 
@@ -5422,7 +5423,7 @@ Die öffentliche letztwillige Verfügung erfolgt unter Mitwirkung von zwei Zeuge
 
 <sup>2</sup> Die Zeugen haben in diesem Falle nicht nur die Erklärung des Erblassers und ihre Wahrnehmung über seine Verfügungsfähigkeit zu bezeugen, sondern auch mit ihrer Unterschrift zu bestätigen, dass die Urkunde in ihrer Gegenwart dem Erblasser vom Beamten vorgelesen worden sei.
 
-###### e. Mitwirkende <br>Personen
+###### e. Mitwirkende Personen
 
 ###### Art. 503
 
@@ -5430,8 +5431,8 @@ Die öffentliche letztwillige Verfügung erfolgt unter Mitwirkung von zwei Zeuge
 
 <sup>2</sup> Der beurkundende Beamte und die Zeugen sowie die Verwandten in gerader Linie und die Geschwister oder Ehegatten dieser Personen dürfen in der Verfügung nicht bedacht werden.
 
-[^art_503-1]: Die Einstellung in der bürgerlichen Ehrenfähigkeit ist heute abgeschafft (Aufhebung der Art. 52, 76, 171 und 284 StGB – SR 311.0 – sowie der Art. 28 Abs. 2 Satz 2 in der Fassung vom 13. Juni 1927 – BS 3 391 –, 29 Abs. 2 Satz 2 in der Fassung vom 13. Juni 1941 – BS 3 391 –, 39 und 57 MStG, in der Fassung vom 13. Juni 1941 – SR 321.0). Jedoch fallen die Folgen einer solchen, in einem Urteil des bürgerlichen Strafrechtes vor dem 1. Juli 1971 ausgesprochenen Einstellung in Bezug auf die Wählbarkeit in Behörden und öffentliche Ämter nicht dahin (SR 311.0 am Schluss, SchlB Änd. vom 18. März 1971 Ziff. III 3 Abs. 3) und ebenso nicht die Folgen der Einstellung, die gemäss dem Militärstrafrecht in Urteilen vor dem 1. Febr. 1975 ausgesprochen wurde (SR 321.0 am Schluss, SchlB Änd. vom 4. Okt. 1974 Ziff. II 2).
-[^art_503-2]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_503-1]: Die Einstellung in der bürgerlichen Ehrenfähigkeit ist heute abgeschafft (Aufhebung der Art. 52, 76, 171 und 284 StGB – SR 311.0 – sowie der Art. 28 Abs. 2 Satz 2 in der Fassung vom 13. Juni 1927 – BS 3 391 –, 29 Abs. 2 Satz 2 in der Fassung vom 13. Juni 1941 – BS 3 391 –, 39 und 57 MStG, in der Fassung vom 13. Juni 1941 – SR 321.0). Jedoch fallen die Folgen einer solchen, in einem Urteil des bürgerlichen Strafrechtes vor dem 1. Juli 1971 ausgesprochenen Einstellung in Bezug auf die Wählbarkeit in Behörden und öffentliche Ämter nicht dahin (SR 311.0 am Schluss, SchlB Änd. vom 18. März 1971 Ziff. III 3 Abs. 3) und ebenso nicht die Folgen der Einstellung, die gemäss dem Militärstrafrecht in Urteilen vor dem 1. Febr. 1975 ausgesprochen wurde (SR 321.0 am Schluss, SchlB Änd. vom 4. Okt. 1974 Ziff. II 2). 
+[^art_503-2]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
 ###### f. Aufbewahrung der Verfügung
 
@@ -5447,9 +5448,9 @@ Die Kantone haben dafür zu sorgen, dass die mit der Beurkundung betrauten Beamt
 
 <sup>2</sup> Die Kantone haben dafür zu sorgen, dass solche Verfügungen offen oder verschlossen einer Amtsstelle zur Aufbewahrung übergeben werden können.
 
-[^art_505-1]: Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4882 4883; BBl 1994 III 516, V 607).
+[^art_505-1]: Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4882 4883; BBl 1994 III 516, V 607). 
 
-###### 4. Mündliche <br>Verfügung
+###### 4. Mündliche Verfügung
 
 ###### a. Verfügung
 
@@ -5471,13 +5472,13 @@ Die Kantone haben dafür zu sorgen, dass die mit der Beurkundung betrauten Beamt
 
 <sup>3</sup> Errichtet der Erblasser die mündliche Verfügung im Militärdienst, so kann ein Offizier mit Hauptmanns- oder höherem Rang die Gerichtsbehörde ersetzen.
 
-###### c. Verlust <br>der Gültigkeit
+###### c. Verlust der Gültigkeit
 
 ###### Art. 508
 
 Wird es dem Erblasser nachträglich möglich, sich einer der andern Verfügungsformen zu bedienen, so verliert nach 14 Tagen, von diesem Zeitpunkt an gerechnet, die mündliche Verfügung ihre Gültigkeit.
 
-###### II. Widerruf <br>und Vernichtung
+###### II. Widerruf und Vernichtung
 
 ###### 1. Widerruf
 
@@ -5495,7 +5496,7 @@ Wird es dem Erblasser nachträglich möglich, sich einer der andern Verfügungsf
 
 <sup>2</sup> Wird die Urkunde durch Zufall oder aus Verschulden anderer vernichtet, so verliert die Verfügung unter Vorbehalt der Ansprüche auf Schadenersatz gleichfalls ihre Gültigkeit, insofern ihr Inhalt nicht genau und vollständig festgestellt werden kann.
 
-###### 3. Spätere <br>Verfügung
+###### 3. Spätere Verfügung
 
 ###### Art. 511
 
@@ -5503,7 +5504,7 @@ Wird es dem Erblasser nachträglich möglich, sich einer der andern Verfügungsf
 
 <sup>2</sup> Ebenso wird eine letztwillige Verfügung über eine bestimmte Sache dadurch aufgehoben, dass der Erblasser über die Sache nachher eine Verfügung trifft, die mit jener nicht vereinbar ist.
 
-###### B. Erbverträge
+##### B. Erbverträge
 
 ###### I. Errichtung
 
@@ -5515,9 +5516,9 @@ Wird es dem Erblasser nachträglich möglich, sich einer der andern Verfügungsf
 
 ###### II. Aufhebung
 
-###### 1. Unter <br>Lebenden
+###### 1. Unter Lebenden
 
-###### a. Durch Vertrag und letztwillige <br>Verfügung
+###### a. Durch Vertrag und letztwillige Verfügung
 
 ###### Art. 513
 
@@ -5535,7 +5536,7 @@ Wer auf Grund eines Erbvertrages Leistungen unter Lebenden zu fordern hat, kann,
 
 [^art_514-1]: SR 220
 
-###### 2. Vorabsterben <br>des Erben
+###### 2. Vorabsterben des Erben
 
 ###### Art. 515
 
@@ -5543,15 +5544,15 @@ Wer auf Grund eines Erbvertrages Leistungen unter Lebenden zu fordern hat, kann,
 
 <sup>2</sup> Ist der Erblasser zur Zeit des Todes des Erben aus dem Vertrage bereichert, so können die Erben des Verstorbenen, wenn es nicht anders bestimmt ist, diese Bereicherung herausverlangen.
 
-###### C. Verfügungsbeschränkung
+##### C. Verfügungsbeschränkung
 
 ###### Art. 516
 
 Tritt für den Erblasser nach Errichtung einer Verfügung von Todes wegen eine Beschränkung der Verfügungsfreiheit ein, so wird die Verfügung nicht aufgehoben, wohl aber der Herabsetzungsklage unterstellt.
 
-##### Fünfter Abschnitt: Die Willensvollstrecker
+#### Fünfter Abschnitt: Die Willensvollstrecker
 
-###### A. Erteilung <br>des Auftrages
+##### A. Erteilung des Auftrages
 
 ###### Art. 517
 
@@ -5561,7 +5562,7 @@ Tritt für den Erblasser nach Errichtung einer Verfügung von Todes wegen eine B
 
 <sup>3</sup> Sie haben Anspruch auf angemessene Vergütung für ihre Tätigkeit.
 
-###### B. Inhalt <br>des Auftrages
+##### B. Inhalt des Auftrages
 
 ###### Art. 518
 
@@ -5571,9 +5572,9 @@ Tritt für den Erblasser nach Errichtung einer Verfügung von Todes wegen eine B
 
 <sup>3</sup> Sind mehrere Willensvollstrecker bestellt, so stehen ihnen diese Befugnisse unter Vorbehalt einer anderen Anordnung des Erblassers gemeinsam zu.
 
-##### Sechster Abschnitt: <br>Die Ungültigkeit und Herabsetzung der Verfügungen
+#### Sechster Abschnitt: Die Ungültigkeit und Herabsetzung der Verfügungen 
 
-###### A. Ungültigkeitsklage
+##### A. Ungültigkeitsklage
 
 ###### I. Bei Verfügungsunfähigkeit, mangelhaftem Willen, Rechtswidrigkeit und Unsittlichkeit
 
@@ -5589,7 +5590,9 @@ Tritt für den Erblasser nach Errichtung einer Verfügung von Todes wegen eine B
 
 ###### II. Bei Formmangel
 
-###### 1. Im allgemeinen
+###### 1. Im allgemeinen[^1_im_allgemeinen-3]
+
+[^1_im_allgemeinen-3]: Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4882 4883; BBl 1994 III 516, V 607). 
 
 ###### Art. 520
 
@@ -5599,13 +5602,13 @@ Tritt für den Erblasser nach Errichtung einer Verfügung von Todes wegen eine B
 
 <sup>3</sup> Für das Recht zur Klage gelten die gleichen Vorschriften wie im Falle der Verfügungsunfähigkeit.
 
-###### 2. Bei eigenhändiger <br>letztwilliger Verfügung
+###### 2. Bei eigenhändiger letztwilliger Verfügung
 
-###### Art. 520*a*[^art_520a-1]
+###### Art. 520a[^art_520a-1]
 
 Liegt der Mangel einer eigenhändigen letztwilligen Verfügung darin, dass Jahr, Monat oder Tag nicht oder unrichtig angegeben sind, so kann sie nur dann für ungültig erklärt werden, wenn sich die erforderlichen zeitlichen Angaben nicht auf andere Weise feststellen lassen und das Datum für die Beurteilung der Verfügungsfähigkeit, der Reihenfolge mehrerer Verfügungen oder einer anderen, die Gültigkeit der Verfügung betreffenden Frage notwendig ist.
 
-[^art_520a-1]: Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4882 4883; BBl 1994 III 516, V 607).
+[^art_520a-1]: Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4882 4883; BBl 1994 III 516, V 607). 
 
 ###### III. Verjährung
 
@@ -5617,7 +5620,7 @@ Liegt der Mangel einer eigenhändigen letztwilligen Verfügung darin, dass Jahr,
 
 <sup>3</sup> Einredeweise kann die Ungültigkeit einer Verfügung jederzeit geltend gemacht werden.
 
-###### B. Herabsetzungsklage
+##### B. Herabsetzungsklage
 
 ###### I. Voraussetzungen
 
@@ -5635,7 +5638,7 @@ Liegt der Mangel einer eigenhändigen letztwilligen Verfügung darin, dass Jahr,
 
 Enthält eine Verfügung von Todes wegen Zuwendungen an mehrere pflichtteilsberechtigte Erben im Sinne einer Begünstigung, so findet bei Überschreitung der Verfügungsbefugnis unter den Miterben eine Herabsetzung im Verhältnis der Beträge statt, die ihnen über ihren Pflichtteil hinaus zugewendet sind.
 
-###### 3. Rechte <br>der Gläubiger
+###### 3. Rechte der Gläubiger
 
 ###### Art. 524
 
@@ -5653,13 +5656,13 @@ Enthält eine Verfügung von Todes wegen Zuwendungen an mehrere pflichtteilsbere
 
 <sup>2</sup> Wird die Zuwendung an einen Bedachten, der zugleich mit Vermächtnissen beschwert ist, herabgesetzt, so kann er unter dem gleichen Vorbehalt verlangen, dass auch diese Vermächtnisse verhältnismässig herabgesetzt werden.
 
-###### 2. Vermächtnis <br>einer einzelnen <br>Sache
+###### 2. Vermächtnis einer einzelnen Sache
 
 ###### Art. 526
 
 Gelangt das Vermächtnis einer einzelnen Sache, die ohne Schädigung ihres Wertes nicht geteilt werden kann, zur Herabsetzung, so kann der Bedachte entweder gegen Vergütung des Mehrbetrages die Sache selbst oder anstatt der Sache den verfügbaren Betrag beanspruchen.
 
-###### 3. Bei Verfügungen unter <br>Lebenden
+###### 3. Bei Verfügungen unter Lebenden
 
 ###### a. Fälle
 
@@ -5714,9 +5717,9 @@ Der Herabsetzung unterliegen in erster Linie die Verfügungen von Todes wegen un
 
 <sup>3</sup> Einredeweise kann der Herabsetzungsanspruch jederzeit geltend gemacht werden.
 
-##### Siebenter Abschnitt: Klagen aus Erbverträgen
+#### Siebenter Abschnitt: Klagen aus Erbverträgen
 
-###### A. Ansprüche bei Ausrichtung zu Lebzeiten <br>des Erblassers
+##### A. Ansprüche bei Ausrichtung zu Lebzeiten des Erblassers
 
 ###### Art. 534
 
@@ -5726,7 +5729,7 @@ Der Herabsetzung unterliegen in erster Linie die Verfügungen von Todes wegen un
 
 <sup>3</sup> Soweit die Übergabe bei Lebzeiten stattgefunden hat, gehen Rechte und Pflichten aus dem Vertrag unter Vorbehalt einer anderen Anordnung auf die Erben des eingesetzten Erben über.
 
-###### B. Ausgleichung beim Erbverzicht
+##### B. Ausgleichung beim Erbverzicht
 
 ###### I. Herabsetzung
 
@@ -5744,11 +5747,9 @@ Der Herabsetzung unterliegen in erster Linie die Verfügungen von Todes wegen un
 
 Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die Erbschaft verpflichtet, so hat er die Wahl, entweder diese Rückleistung auf sich zu nehmen oder die ganze Leistung in die Teilung einzuwerfen und an dieser teilzunehmen, als ob er nicht verzichtet hätte.
 
-### Zweite Abteilung: Der Erbgang
+##### Zweite Abteilung: Der Erbgang Fünfzehnter Titel: Die Eröffnung des Erbganges 
 
-#### Fünfzehnter Titel: Die Eröffnung des Erbganges
-
-##### A. Voraussetzung auf Seite des Erblassers
+###### A. Voraussetzung auf Seite des Erblassers
 
 ###### Art. 537
 
@@ -5756,17 +5757,15 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 <sup>2</sup> Insoweit den Zuwendungen und Teilungen, die bei Lebzeiten des Erblassers erfolgt sind, erbrechtliche Bedeutung zukommt, werden sie nach dem Stande der Erbschaft berücksichtigt, wie er beim Tode des Erblassers vorhanden ist.
 
-##### B. Ort der <br>Eröffnung
+###### B. Ort der Eröffnung [^b_ort_der_eröffnung-1]
+
+[^b_ort_der_eröffnung-1]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272). 
 
 ###### Art. 538
 
 <sup>1</sup> Die Eröffnung des Erbganges erfolgt für die Gesamtheit des Vermögens am letzten Wohnsitze des Erblassers.
 
-<sup>2</sup> …[^art_538-1]
-
-[^art_538-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
-
-##### C. Voraussetzungen auf Seite des Erben
+###### C. Voraussetzungen auf Seite des Erben
 
 ###### I. Fähigkeit
 
@@ -5793,7 +5792,7 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 <sup>2</sup> Durch Verzeihung des Erblassers wird die Erbunwürdigkeit aufgehoben.
 
-###### b. Wirkung <br>auf Nachkommen
+###### b. Wirkung auf Nachkommen
 
 ###### Art. 541
 
@@ -5801,7 +5800,7 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 <sup>2</sup> Seine Nachkommen beerben den Erblasser, wie wenn er vor dem Erblasser gestorben wäre.
 
-###### II. Erleben <br>des Erbganges
+###### II. Erleben des Erbganges
 
 ###### 1. Als Erbe
 
@@ -5819,7 +5818,7 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 <sup>2</sup> Stirbt er vor dem Erblasser, so fällt sein Vermächtnis, wenn kein anderer Wille aus der Verfügung nachgewiesen werden kann, zugunsten desjenigen weg, der zur Ausrichtung verpflichtet gewesen wäre.
 
-###### 3. Das Kind <br>vor der <br>Geburt
+###### 3. Das Kind vor der Geburt
 
 ###### Art. 544
 
@@ -5835,11 +5834,11 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 <sup>2</sup> Ist kein Vorerbe genannt, so gelten die gesetzlichen Erben als Vorerben.
 
-##### D. Verschollenheit
+###### D. Verschollenheit
 
-###### I. Beerbung <br>eines Verschollenen
+###### I. Beerbung eines Verschollenen
 
-###### 1. Erbgang <br>gegen Sicherstellung
+###### 1. Erbgang gegen Sicherstellung
 
 ###### Art. 546
 
@@ -5875,7 +5874,7 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 <sup>2</sup> Ebenso können die Erben des Verschollenen sich auf die Verschollenerklärung berufen, die von seinen Miterben erwirkt worden ist.
 
-###### IV. Verfahren von Amtes <br>wegen
+###### IV. Verfahren von Amtes wegen
 
 ###### Art. 550
 
@@ -5885,13 +5884,11 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 <sup>3</sup> Gegenüber dem Verschollenen selbst und den besser Berechtigten besteht die gleiche Pflicht zur Rückerstattung wie für die eingewiesenen Erben.
 
-#### Sechzehnter Titel: Die Wirkung des Erbganges
+### Sechzehnter Titel: Die Wirkung des Erbganges Erster Abschnitt: Die Sicherungsmassregeln 
 
-##### Erster Abschnitt: Die Sicherungsmassregeln
+#### A. Im allgemeinen
 
-###### A. Im allgemeinen
-
-###### Art. 551
+##### Art. 551
 
 <sup>1</sup> Die zuständige Behörde hat von Amtes wegen die zur Sicherung des Erbganges nötigen Massregeln zu treffen.[^art_551-1]
 
@@ -5899,18 +5896,18 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 <sup>3</sup> …[^art_551-2]
 
-[^art_551-1]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
-[^art_551-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
+[^art_551-1]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272). 
+[^art_551-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272). 
 
-###### B. Siegelung <br>der Erbschaft
+#### B. Siegelung der Erbschaft
 
-###### Art. 552
+##### Art. 552
 
 Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantonale Recht sie vorsieht.
 
-###### C. Inventar
+#### C. Inventar
 
-###### Art. 553
+##### Art. 553
 
 <sup>1</sup> Die Aufnahme eines Inventars wird angeordnet:
 
@@ -5922,9 +5919,9 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 <sup>3</sup> Die Aufnahme eines Inventars kann durch die kantonale Gesetzgebung für weitere Fälle vorgeschrieben werden.
 
-###### D. Erbschaftsverwaltung
+#### D. Erbschaftsverwaltung
 
-###### I. Im allgemeinen
+##### I. Im allgemeinen
 
 ###### Art. 554
 
@@ -5939,7 +5936,7 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 <sup>3</sup> Stirbt eine bevormundete Person, so liegt, wenn keine andere Anordnung getroffen wird, die Erbschaftsverwaltung dem Vormunde ob.
 
-###### II. Bei unbekannten Erben
+##### II. Bei unbekannten Erben
 
 ###### Art. 555
 
@@ -5947,9 +5944,9 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 <sup>2</sup> Erfolgt während dieser Frist keine Anmeldung und sind der Behörde keine Erben bekannt, so fällt die Erbschaft unter Vorbehalt der Erbschaftsklage an das erbberechtigte Gemeinwesen.
 
-###### E. Eröffnung <br>der letztwilligen Verfügung
+#### E. Eröffnung der letztwilligen Verfügung
 
-###### I. Pflicht zur Einlieferung
+##### I. Pflicht zur Einlieferung
 
 ###### Art. 556
 
@@ -5959,7 +5956,7 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 <sup>3</sup> Nach der Einlieferung hat die Behörde, soweit tunlich nach Anhörung der Beteiligten, entweder die Erbschaft einstweilen den gesetzlichen Erben zu überlassen oder die Erbschaftsverwaltung anzuordnen.
 
-###### II. Eröffnung
+##### II. Eröffnung
 
 ###### Art. 557
 
@@ -5969,7 +5966,7 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 <sup>3</sup> Hinterlässt der Erblasser mehr als eine Verfügung, so sind sie alle der Behörde einzuliefern und von ihr zu eröffnen.
 
-###### III. Mitteilung an die Beteiligten
+##### III. Mitteilung an die Beteiligten
 
 ###### Art. 558
 
@@ -5977,7 +5974,7 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 <sup>2</sup> An Bedachte unbekannten Aufenthalts erfolgt die Mitteilung durch eine angemessene öffentliche Auskündung.
 
-###### IV. Auslieferung der Erbschaft
+##### IV. Auslieferung der Erbschaft
 
 ###### Art. 559
 
@@ -5985,11 +5982,13 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 <sup>2</sup> Zugleich wird gegebenen Falles der Erbschaftsverwalter angewiesen, ihnen die Erbschaft auszuliefern.
 
-##### Zweiter Abschnitt: Der Erwerb der Erbschaft
+#### Zweiter Abschnitt: Der Erwerb der Erbschaft
 
-###### A. Erwerb
+##### A. Erwerb
 
 ###### I. Erben
+
+###### II. ...
 
 ###### Art. 560
 
@@ -5998,8 +5997,6 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 <sup>2</sup> Mit Vorbehalt der gesetzlichen Ausnahmen gehen die Forderungen, das Eigentum, die beschränkten dinglichen Rechte und der Besitz des Erblassers ohne weiteres auf sie über, und die Schulden des Erblassers werden zu persönlichen Schulden der Erben.
 
 <sup>3</sup> Der Erwerb der eingesetzten Erben wird auf den Zeitpunkt der Eröffnung des Erbganges zurückbezogen, und es haben die gesetzlichen Erben ihnen die Erbschaft nach den Besitzesregeln herauszugeben.
-
-###### II. ...
 
 ###### Art. 561[^art_561-1]
 
@@ -6025,7 +6022,7 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 <sup>2</sup> Ist ein Versicherungsanspruch auf den Tod des Erblassers vermacht, so kann ihn der Bedachte unmittelbar geltend machen.
 
-###### 3. Verhältnis <br>von Gläubiger <br>und Vermächtnisnehmer
+###### 3. Verhältnis von Gläubiger und Vermächtnisnehmer
 
 ###### Art. 564
 
@@ -6041,7 +6038,7 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 <sup>2</sup> Die Vermächtnisnehmer können jedoch höchstens im Umfange der zur Zeit der Rückforderung noch vorhandenen Bereicherung in Anspruch genommen werden.
 
-###### B. Ausschlagung
+##### B. Ausschlagung
 
 ###### I. Erklärung
 
@@ -6069,7 +6066,7 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 Ist ein Inventar als Sicherungsmassregel aufgenommen worden, so beginnt die Frist zur Ausschlagung für alle Erben mit dem Tage, an dem die Behörde ihnen von dem Abschlusse des Inventars Kenntnis gegeben hat.
 
-###### 3. Übergang <br>der Ausschlagungsbefugnis
+###### 3. Übergang der Ausschla-
 
 ###### Art. 569
 
@@ -6097,7 +6094,7 @@ Ist ein Inventar als Sicherungsmassregel aufgenommen worden, so beginnt die Fris
 
 <sup>2</sup> Hat ein Erbe sich vor Ablauf der Frist in die Angelegenheiten der Erbschaft eingemischt oder Handlungen vorgenommen, die nicht durch die blosse Verwaltung der Erbschaft und durch den Fortgang der Geschäfte des Erblassers gefordert waren, oder hat er Erbschaftssachen sich angeeignet oder verheimlicht, so kann er die Erbschaft nicht mehr ausschlagen.
 
-###### III. Ausschlagung eines <br>Miterben
+###### III. Ausschlagung eines Miterben
 
 ###### Art. 572
 
@@ -6105,7 +6102,7 @@ Ist ein Inventar als Sicherungsmassregel aufgenommen worden, so beginnt die Fris
 
 <sup>2</sup> Hinterlässt der Erblasser eine Verfügung von Todes wegen, so gelang der Anteil, den ein eingesetzter Erbe ausschlägt, wenn kein anderer Wille des Erblassers aus der Verfügung ersichtlich ist, an dessen nächsten gesetzlichen Erben.
 
-###### IV. Ausschlagung aller <br>nächsten Erben
+###### IV. Ausschlagung aller nächsten Erben
 
 ###### 1. Im allgemeinen
 
@@ -6135,7 +6132,7 @@ Haben die Nachkommen die Erbschaft ausgeschlagen, so wird der überlebende Ehega
 
 Aus wichtigen Gründen kann die zuständige Behörde den gesetzlichen und den eingesetzten Erben eine Fristverlängerung gewähren oder eine neue Frist ansetzen.
 
-###### VI. Ausschlagung eines <br>Vermächtnisses
+###### VI. Ausschlagung eines Vermächtnisses
 
 ###### Art. 577
 
@@ -6151,7 +6148,7 @@ Schlägt ein Vermächtnisnehmer das Vermächtnis aus, so fällt es zugunsten des
 
 <sup>3</sup> Ein Überschuss dient in erster Linie zur Befriedigung der anfechtenden Gläubiger und fällt nach Deckung der übrigen Schulden an die Erben, zu deren Gunsten ausgeschlagen wurde.
 
-###### VIII. Haftung <br>im Falle der <br>Ausschlagung
+###### VIII. Haftung im Falle der Ausschlagung
 
 ###### Art. 579
 
@@ -6161,9 +6158,9 @@ Schlägt ein Vermächtnisnehmer das Vermächtnis aus, so fällt es zugunsten des
 
 <sup>3</sup> Gutgläubige Erben haften nur, soweit sie noch bereichert sind.
 
-##### Dritter Abschnitt: Das öffentliche Inventar
+#### Dritter Abschnitt: Das öffentliche Inventar
 
-###### A. Voraussetzung
+##### A. Voraussetzung
 
 ###### Art. 580
 
@@ -6173,7 +6170,7 @@ Schlägt ein Vermächtnisnehmer das Vermächtnis aus, so fällt es zugunsten des
 
 <sup>3</sup> Wird es von einem der Erben gestellt, so gilt es auch für die übrigen.
 
-###### B. Verfahren
+##### B. Verfahren
 
 ###### I. Inventar
 
@@ -6195,7 +6192,7 @@ Schlägt ein Vermächtnisnehmer das Vermächtnis aus, so fällt es zugunsten des
 
 <sup>3</sup> Die Frist ist auf mindestens einen Monat, vom Tage der ersten Auskündung an gerechnet, anzusetzen.
 
-###### III. Aufnahme von Amtes <br>wegen
+###### III. Aufnahme von Amtes wegen
 
 ###### Art. 583
 
@@ -6211,7 +6208,7 @@ Schlägt ein Vermächtnisnehmer das Vermächtnis aus, so fällt es zugunsten des
 
 <sup>2</sup> Die Kosten werden von der Erbschaft und, wo diese nicht ausreicht, von den Erben getragen, die das Inventar verlangt haben.
 
-###### C. Verhältnis <br>der Erben <br>während des <br>Inventars
+##### C. Verhältnis der Erben während des Inventars
 
 ###### I. Verwaltung
 
@@ -6221,7 +6218,7 @@ Schlägt ein Vermächtnisnehmer das Vermächtnis aus, so fällt es zugunsten des
 
 <sup>2</sup> Gestattet die Behörde die Fortsetzung des Geschäftes des Erblassers durch einen Erben, so sind dessen Miterben befugt, Sicherstellung zu verlangen.
 
-###### II. Betreibung, <br>Prozesse, <br>Verjährung
+###### II. Betreibung, Prozesse, Verjährung
 
 ###### Art. 586
 
@@ -6231,9 +6228,9 @@ Schlägt ein Vermächtnisnehmer das Vermächtnis aus, so fällt es zugunsten des
 
 <sup>3</sup> Prozesse können mit Ausnahme von dringenden Fällen weder fortgesetzt noch angehoben werden.
 
-###### D. Wirkung
+##### D. Wirkung
 
-###### I. Frist zur <br>Erklärung
+###### I. Frist zur Erklärung
 
 ###### Art. 587
 
@@ -6249,9 +6246,9 @@ Schlägt ein Vermächtnisnehmer das Vermächtnis aus, so fällt es zugunsten des
 
 <sup>2</sup> Gibt er keine Erklärung ab, so hat er die Erbschaft unter öffentlichem Inventar angenommen.
 
-###### III. Folgen der <br>Annahme unter <br>öffentlichem <br>Inventar
+###### III. Folgen der Annahme unter öffentlichem Inventar
 
-###### 1. Haftung <br>nach Inventar
+###### 1. Haftung nach Inventar
 
 ###### Art. 589
 
@@ -6261,7 +6258,7 @@ Schlägt ein Vermächtnisnehmer das Vermächtnis aus, so fällt es zugunsten des
 
 <sup>3</sup> Für die Schulden, die im Inventar verzeichnet sind, haftet der Erbe sowohl mit der Erbschaft als mit seinem eigenen Vermögen.
 
-###### 2. Haftung <br>ausser Inventar
+###### 2. Haftung ausser Inventar
 
 ###### Art. 590
 
@@ -6271,23 +6268,23 @@ Schlägt ein Vermächtnisnehmer das Vermächtnis aus, so fällt es zugunsten des
 
 <sup>3</sup> In allen Fällen können die Gläubiger ihre Forderungen geltend machen, soweit sie durch Pfandrecht an Erbschaftssachen gedeckt sind.
 
-###### E. Haftung <br>für Bürgschaftsschulden
+##### E. Haftung für Bürgschaftsschulden
 
 ###### Art. 591
 
 Bürgschaftsschulden des Erblassers werden im Inventar besonders aufgezeichnet und können gegen den Erben, auch wenn er die Erbschaft annimmt, nur bis zu dem Betrage geltend gemacht werden, der bei der konkursmässigen Tilgung aller Schulden aus der Erbschaft auf die Bürgschaftsschulden fallen würde.
 
-###### F. Erwerb <br>durch das <br>Gemeinwesen
+##### F. Erwerb durch das Gemeinwesen
 
 ###### Art. 592
 
 Fällt eine Erbschaft an das Gemeinwesen, so wird von Amtes wegen ein Rechnungsruf vorgenommen, und es haftet das Gemeinwesen für die Schulden der Erbschaft nur im Umfange der Vermögenswerte, die es aus der Erbschaft erworben hat.
 
-##### Vierter Abschnitt: Die amtliche Liquidation
+#### Vierter Abschnitt: Die amtliche Liquidation
 
-###### A. Voraussetzung
+##### A. Voraussetzung
 
-###### I. Begehren <br>eines Erben
+###### I. Begehren
 
 ###### Art. 593
 
@@ -6297,7 +6294,7 @@ Fällt eine Erbschaft an das Gemeinwesen, so wird von Amtes wegen ein Rechnungsr
 
 <sup>3</sup> Im Falle der amtlichen Liquidation werden die Erben für die Schulden der Erbschaft nicht haftbar.
 
-###### II. Begehren <br>der Gläubiger <br>des Erblassers
+###### II. Begehren der Gläubiger des Erblassers
 
 ###### Art. 594
 
@@ -6305,7 +6302,7 @@ Fällt eine Erbschaft an das Gemeinwesen, so wird von Amtes wegen ein Rechnungsr
 
 <sup>2</sup> Die Vermächtnisnehmer können unter der gleichen Voraussetzung zu ihrer Sicherstellung vorsorgliche Massregeln verlangen.
 
-###### B. Verfahren
+##### B. Verfahren
 
 ###### I. Verwaltung
 
@@ -6317,7 +6314,7 @@ Fällt eine Erbschaft an das Gemeinwesen, so wird von Amtes wegen ein Rechnungsr
 
 <sup>3</sup> Der Erbschaftsverwalter steht unter der Aufsicht der Behörde, und die Erben sind befugt, bei dieser gegen die von ihm beabsichtigten oder getroffenen Massregeln Beschwerde zu erheben.
 
-###### II. Ordentliche <br>Liquidation
+###### II. Ordentliche Liquidation
 
 ###### Art. 596
 
@@ -6333,9 +6330,9 @@ Fällt eine Erbschaft an das Gemeinwesen, so wird von Amtes wegen ein Rechnungsr
 
 Ist die Erbschaft überschuldet, so erfolgt die Liquidation durch das Konkursamt nach den Vorschriften des Konkursrechtes.
 
-##### Fünfter Abschnitt: Die Erbschaftsklage
+#### Fünfter Abschnitt: Die Erbschaftsklage
 
-###### A. Voraussetzung
+##### A. Voraussetzung
 
 ###### Art. 598
 
@@ -6343,7 +6340,7 @@ Ist die Erbschaft überschuldet, so erfolgt die Liquidation durch das Konkursamt
 
 <sup>2</sup> Das Gericht trifft auf Verlangen des Klägers die zu dessen Sicherung erforderlichen Massregeln, wie Anordnung von Sicherstellung oder Ermächtigung zu einer Vormerkung im Grundbuch.
 
-###### B. Wirkung
+##### B. Wirkung
 
 ###### Art. 599
 
@@ -6351,7 +6348,7 @@ Ist die Erbschaft überschuldet, so erfolgt die Liquidation durch das Konkursamt
 
 <sup>2</sup> Auf die Ersitzung an Erbschaftssachen kann sich der Beklagte gegenüber der Erbschaftsklage nicht berufen.
 
-###### C. Verjährung
+##### C. Verjährung
 
 ###### Art. 600
 
@@ -6359,19 +6356,17 @@ Ist die Erbschaft überschuldet, so erfolgt die Liquidation durch das Konkursamt
 
 <sup>2</sup> Gegenüber einem bösgläubigen Beklagten beträgt die Verjährungsfrist stets 30 Jahre.
 
-###### D. Klage der <br>Vermächtnisnehmer
+##### D. Klage der Vermächtnisnehmer
 
 ###### Art. 601
 
 Die Klage des Vermächtnisnehmers verjährt mit dem Ablauf von zehn Jahren, von der Mitteilung der Verfügung oder vom Zeitpunkt an gerechnet, auf den das Vermächtnis später fällig wird.
 
-#### Siebenzehnter Titel: Die Teilung der Erbschaft
+### Siebenzehnter Titel: Die Teilung der Erbschaft Erster Abschnitt: Die Gemeinschaft vor der Teilung 
 
-##### Erster Abschnitt: Die Gemeinschaft vor der Teilung
+#### A. Wirkung des Erbganges
 
-###### A. Wirkung <br>des Erbganges
-
-###### I. Erbengemeinschaft
+##### I. Erbengemein-
 
 ###### Art. 602
 
@@ -6381,7 +6376,7 @@ Die Klage des Vermächtnisnehmers verjährt mit dem Ablauf von zehn Jahren, von 
 
 <sup>3</sup> Auf Begehren eines Miterben kann die zuständige Behörde für die Erbengemeinschaft bis zur Teilung eine Vertretung bestellen.
 
-###### II. Haftung <br>der Erben
+##### II. Haftung der Erben
 
 ###### Art. 603
 
@@ -6389,11 +6384,11 @@ Die Klage des Vermächtnisnehmers verjährt mit dem Ablauf von zehn Jahren, von 
 
 <sup>2</sup> Die angemessene Entschädigung, die den Kindern oder Grosskindern für Zuwendungen an den mit dem Erblasser gemeinsam geführten Haushalt geschuldet wird, ist zu den Erbschaftsschulden zu rechnen, soweit dadurch nicht eine Überschuldung der Erbschaft entsteht.[^art_603-1]
 
-[^art_603-1]: Eingefügt durch Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973 (AS 1973 93 102; BBl 1970 I 805, 1971 I 737).
+[^art_603-1]: Eingefügt durch Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973 (AS 1973 93 102; BBl 1970 I 805, 1971 I 737). 
 
-###### B. Teilungsanspruch
+#### B. Teilungsanspruch
 
-###### Art. 604
+##### Art. 604
 
 <sup>1</sup> Jeder Miterbe kann zu beliebiger Zeit die Teilung der Erbschaft verlangen, soweit er nicht durch Vertrag oder Vorschrift des Gesetzes zur Gemeinschaft verpflichtet ist.
 
@@ -6401,23 +6396,23 @@ Die Klage des Vermächtnisnehmers verjährt mit dem Ablauf von zehn Jahren, von 
 
 <sup>3</sup> Den Miterben eines zahlungsunfähigen Erben steht die Befugnis zu, zur Sicherung ihrer Ansprüche sofort nach dem Erbgange vorsorgliche Massregeln zu verlangen.
 
-###### C. Verschiebung <br>der Teilung
+#### C. Verschiebung der Teilung
 
-###### Art. 605
+##### Art. 605
 
 <sup>1</sup> Ist beim Erbgang auf ein noch nicht geborenes Kind Rücksicht zu nehmen, so muss die Teilung bis zum Zeitpunkte seiner Geburt verschoben werden.
 
 <sup>2</sup> Ebenso lange hat die Mutter, soweit dies für ihren Unterhalt erforderlich ist, Anspruch auf den Genuss am Gemeinschaftsvermögen.
 
-###### D. Anspruch <br>der Hausgenossen
+#### D. Anspruch der Hausgenossen
 
-###### Art. 606
+##### Art. 606
 
 Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterhalt erhalten haben, können verlangen, dass ihnen nach dem Tode des Erblassers der Unterhalt noch während eines Monats auf Kosten der Erbschaft zuteil werde.
 
-##### Zweiter Abschnitt: Die Teilungsart
+#### Zweiter Abschnitt: Die Teilungsart
 
-###### A. Im allgemeinen
+##### A. Im allgemeinen
 
 ###### Art. 607
 
@@ -6427,9 +6422,9 @@ Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterha
 
 <sup>3</sup> Miterben, die sich im Besitze von Erbschaftssachen befinden oder Schuldner des Erblassers sind, haben hierüber bei der Teilung genauen Aufschluss zu geben.
 
-###### B. Ordnung <br>der Teilung
+##### B. Ordnung der Teilung
 
-###### I. Verfügung <br>des Erblassers
+###### I. Verfügung des Erblassers
 
 ###### Art. 608
 
@@ -6447,7 +6442,7 @@ Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterha
 
 <sup>2</sup> Dem kantonalen Recht bleibt es vorbehalten, noch für weitere Fälle eine amtliche Mitwirkung bei der Teilung vorzusehen.
 
-###### C. Durchführung der Teilung
+##### C. Durchführung der Teilung
 
 ###### I. Gleichberechtigung der Erben
 
@@ -6459,7 +6454,7 @@ Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterha
 
 <sup>3</sup> Jeder Miterbe kann verlangen, dass die Schulden des Erblassers vor der Teilung der Erbschaft getilgt oder sichergestellt werden.
 
-###### II. Bildung <br>von Losen
+###### II. Bildung von Losen
 
 ###### Art. 611
 
@@ -6469,7 +6464,7 @@ Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterha
 
 <sup>3</sup> Die Verteilung der Lose erfolgt nach Vereinbarung oder durch Losziehung unter den Erben.
 
-###### III. Zuweisung <br>und Verkauf <br>einzelner <br>Sachen
+###### III. Zuweisung und Verkauf einzelner Sachen
 
 ###### Art. 612
 
@@ -6481,7 +6476,7 @@ Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterha
 
 ###### IV. Zuweisung der Wohnung und des Hausrates an den überlebenden Ehegatten
 
-###### Art. 612*a*[^art_612a-1]
+###### Art. 612a[^art_612a-1]
 
 <sup>1</sup> Befinden sich das Haus oder die Wohnung, worin die Ehegatten gelebt haben, oder Hausratsgegenstände in der Erbschaft, so kann der überlebende Ehegatte verlangen, dass ihm das Eigentum daran auf Anrechnung zugeteilt wird.
 
@@ -6489,11 +6484,11 @@ Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterha
 
 <sup>3</sup> An Räumlichkeiten, in denen der Erblasser einen Beruf ausübte oder ein Gewerbe betrieb und die ein Nachkomme zu dessen Weiterführung benötigt, kann der überlebende Ehegatte diese Rechte nicht beanspruchen; die Vorschriften des bäuerlichen Erbrechts bleiben vorbehalten.
 
-[^art_612a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_612a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-###### D. Besondere Gegenstände
+##### D. Besondere Gegenstände
 
-###### I. Zusammengehörende <br>Sachen, <br>Familienschriften
+###### I. Zusammenge-
 
 ###### Art. 613
 
@@ -6503,13 +6498,13 @@ Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterha
 
 <sup>3</sup> Können sich die Erben nicht einigen, so entscheidet die zuständige Behörde über die Veräusserung oder die Zuweisung mit oder ohne Anrechnung, unter Berücksichtigung des Ortsgebrauches und, wo ein solcher nicht besteht, der persönlichen Verhältnisse der Erben.
 
-###### I.bis Landwirtschaftliches <br>Inventar
+###### I.bis Landwirtschaftliches Inventar
 
-###### Art. 613*a*[^art_613a-1]
+###### Art. 613a[^art_613a-1]
 
 Stirbt der Pächter eines landwirtschaftlichen Gewerbes und führt einer seiner Erben die Pacht allein weiter, so kann dieser verlangen, dass ihm das gesamte Inventar (Vieh, Gerätschaften, Vorräte usw.) unter Anrechnung auf seinen Erbteil zum Nutzwert zugewiesen wird.
 
-[^art_613a-1]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11).
+[^art_613a-1]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11). 
 
 ###### II. Forderungen des Erblassers an Erben
 
@@ -6517,7 +6512,7 @@ Stirbt der Pächter eines landwirtschaftlichen Gewerbes und führt einer seiner 
 
 Forderungen, die der Erblasser an einen der Erben gehabt hat, sind bei der Teilung diesem anzurechnen.
 
-###### III. Verpfändete <br>Erbschaftssachen
+###### III. Verpfändete Erbschaftssachen
 
 ###### Art. 615
 
@@ -6525,7 +6520,7 @@ Erhält ein Erbe bei der Teilung eine Erbschaftssache, die für Schulden des Erb
 
 ###### Art. 616[^art_616-1]
 
-[^art_616-1]: Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche Bodenrecht (SR 211.412.11).
+[^art_616-1]: Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche Bodenrecht (SR 211.412.11). 
 
 ###### IV. Grundstücke
 
@@ -6537,7 +6532,7 @@ Erhält ein Erbe bei der Teilung eine Erbschaftssache, die für Schulden des Erb
 
 Grundstücke sind den Erben zum Verkehrswert anzurechnen, der ihnen im Zeitpunkt der Teilung zukommt.
 
-[^art_617-1]: Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11).
+[^art_617-1]: Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11). 
 
 ###### b. Schatzungsverfahren
 
@@ -6545,26 +6540,22 @@ Grundstücke sind den Erben zum Verkehrswert anzurechnen, der ihnen im Zeitpunkt
 
 <sup>1</sup> Können sich die Erben über den Anrechnungswert nicht verständigen, so wird er durch amtlich bestellte Sachverständige endgültig festgestellt.
 
-<sup>2</sup> …[^art_618-1]
-
-[^art_618-1]: Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
-
-###### V. Landwirtschaftliche <br>Gewerbe und Grundstücke
+###### V. Landwirtschaftliche Gewerbe und Grundstücke
 
 ###### Art. 619[^art_619-1]
 
 Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundstücken gilt das Bundesgesetz vom 4. Oktober 1991[^art_619-2] über das bäuerliche Bodenrecht.
 
-[^art_619-1]: Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11).
+[^art_619-1]: Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11). 
 [^art_619-2]: SR 211.412.11
-
-##### Dritter Abschnitt: Die Ausgleichung
 
 ###### Art. 620–625[^art_620-1]
 
-[^art_620-1]: Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche Bodenrecht (SR 211.412.11).
+[^art_620-1]: Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche Bodenrecht (SR 211.412.11). 
 
-###### A. Ausgleichungspflicht <br>der Erben
+#### Dritter Abschnitt: Die Ausgleichung
+
+##### A. Ausgleichungspflicht der Erben
 
 ###### Art. 626
 
@@ -6572,7 +6563,7 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 <sup>2</sup> Was der Erblasser seinen Nachkommen als Heiratsgut, Ausstattung oder durch Vermögensabtretung, Schulderlass u. dgl. zugewendet hat, steht, sofern der Erblasser nicht ausdrücklich das Gegenteil verfügt, unter der Ausgleichungspflicht.
 
-###### B. Ausgleichung bei Wegfallen <br>von Erben
+##### B. Ausgleichung bei Wegfallen von Erben
 
 ###### Art. 627
 
@@ -6580,7 +6571,7 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 <sup>2</sup> Nachkommen eines Erben sind in Bezug auf die Zuwendungen, die dieser erhalten hat, auch dann zur Ausgleichung verpflichtet, wenn die Zuwendungen nicht auf sie übergegangen sind.
 
-###### C. Berechnungsart
+##### C. Berechnungsart
 
 ###### I. Einwerfung oder Anrechnung
 
@@ -6590,7 +6581,7 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 <sup>2</sup> Vorbehalten bleiben abweichende Anordnungen des Erblassers sowie die Ansprüche der Miterben auf Herabsetzung der Zuwendungen.
 
-###### II. Verhältnis <br>zum Erbanteil
+###### II. Verhältnis zum Erbanteil
 
 ###### Art. 629
 
@@ -6606,7 +6597,7 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 <sup>2</sup> Verwendungen und Schaden sowie bezogene Früchte sind unter den Erben nach den Besitzesregeln in Anschlag zu bringen.
 
-###### D. Erziehungskosten
+##### D. Erziehungskosten
 
 ###### Art. 631
 
@@ -6614,23 +6605,23 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 <sup>2</sup> Kindern, die noch in der Ausbildung stehen oder die gebrechlich sind, ist bei der Teilung ein angemessener Vorausbezug einzuräumen.[^art_631-1]
 
-[^art_631-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_631-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-###### E. Gelegenheitsgeschenke
+##### E. Gelegenheitsgeschenke
 
 ###### Art. 632
 
 Übliche Gelegenheitsgeschenke stehen nicht unter der Ausgleichungspflicht.
 
-##### Vierter Abschnitt: Abschluss und Wirkung der Teilung
-
 ###### Art. 633[^art_633-1]
 
-[^art_633-1]: Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
+[^art_633-1]: Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972 (AS 1973 93; BBl 1970 I 805,
 
-###### A. Abschluss <br>des Vertrages
+#### Vierter Abschnitt: Abschluss und Wirkung der Teilung
 
-###### I. Teilungsvertrag
+##### A. Abschluss des Vertrages
+
+###### I. Teilungsver-
 
 ###### Art. 634
 
@@ -6638,7 +6629,7 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 <sup>2</sup> Der Teilungsvertrag bedarf zu seiner Gültigkeit der schriftlichen Form.
 
-###### II. Vertrag <br>über angefallene Erbanteile
+###### II. Vertrag über angefallene Erbanteile
 
 ###### Art. 635
 
@@ -6646,7 +6637,7 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 <sup>2</sup> Werden sie von einem Erben mit einem Dritten abgeschlossen, so geben sie diesem kein Recht auf Mitwirkung bei der Teilung, sondern nur einen Anspruch auf den Anteil, der dem Erben aus der Teilung zugewiesen wird.
 
-[^art_635-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_635-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
 ###### III. Verträge vor dem Erbgang
 
@@ -6656,7 +6647,7 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 <sup>2</sup> Leistungen, die auf Grund solcher Verträge gemacht worden sind, können zurückgefordert werden.
 
-###### B. Haftung <br>der Miterben <br>unter sich
+##### B. Haftung der Miterben unter sich
 
 ###### I. Gewährleistung
 
@@ -6668,15 +6659,15 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 <sup>3</sup> Die Klage aus der Gewährleistungspflicht verjährt mit Ablauf eines Jahres nach der Teilung oder nach dem Zeitpunkt, auf den die Forderungen später fällig werden.
 
-###### II. Anfechtung <br>der Teilung
+###### II. Anfechtung der Teilung
 
 ###### Art. 638
 
 Die Anfechtung des Teilungsvertrages erfolgt nach den Vorschriften über die Anfechtung der Verträge im Allgemeinen.
 
-###### C. Haftung <br>gegenüber <br>Dritten
+##### C. Haftung gegenüber Dritten
 
-###### I. Solidare <br>Haftung
+###### I. Solidare Haftung
 
 ###### Art. 639
 
@@ -6684,7 +6675,7 @@ Die Anfechtung des Teilungsvertrages erfolgt nach den Vorschriften über die Anf
 
 <sup>2</sup> Die solidare Haftung der Miterben verjährt mit Ablauf von fünf Jahren nach der Teilung oder nach dem Zeitpunkt, auf den die Forderung später fällig geworden ist.
 
-###### II. Rückgriff <br>auf die Miterben
+###### II. Rückgriff auf die Miterben
 
 ###### Art. 640
 
@@ -6694,45 +6685,43 @@ Die Anfechtung des Teilungsvertrages erfolgt nach den Vorschriften über die Anf
 
 <sup>3</sup> Im Übrigen haben die Erben mangels anderer Abrede die Schulden unter sich im Verhältnis der Erbanteile zu tragen.
 
-## Vierter Teil: Das Sachenrecht
+## Vierter Teil: Das Sachenrecht Erste Abteilung: Das Eigentum Achtzehnter Titel: Allgemeine Bestimmungen 
 
-### Erste Abteilung: Das Eigentum
+### A. Inhalt des Eigentums
 
-#### Achtzehnter Titel: Allgemeine Bestimmungen
+#### I. Im Allgemeinen[^i_im_allgemeinen-1]
 
-##### A. Inhalt des <br>Eigentums
+[^i_im_allgemeinen-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806). 
 
-##### I. Im <br>Allgemeinen
-
-###### Art. 641
+##### Art. 641
 
 <sup>1</sup> Wer Eigentümer einer Sache ist, kann in den Schranken der Rechtsordnung über sie nach seinem Belieben verfügen.
 
 <sup>2</sup> Er hat das Recht, sie von jedem, der sie ihm vorenthält, herauszuverlangen und jede ungerechtfertigte Einwirkung abzuwehren.
 
-###### II. Tiere
+#### II. Tiere
 
-###### Art. 641*a*[^art_641a-1]
+##### Art. 641a[^art_641a-1]
 
 <sup>1</sup> Tiere sind keine Sachen.
 
 <sup>2</sup> Soweit für Tiere keine besonderen Regelungen bestehen, gelten für sie die auf Sachen anwendbaren Vorschriften.
 
-[^art_641a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+[^art_641a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806). 
 
-##### B. Umfang <br>des Eigentums
+### B. Umfang des Eigentums
 
-###### I. Bestandteile
+#### I. Bestandteile
 
-###### Art. 642
+##### Art. 642
 
 <sup>1</sup> Wer Eigentümer einer Sache ist, hat das Eigentum an allen ihren Bestandteilen.
 
 <sup>2</sup> Bestandteil einer Sache ist alles, was nach der am Orte üblichen Auffassung zu ihrem Bestande gehört und ohne ihre Zerstörung, Beschädigung oder Veränderung nicht abgetrennt werden kann.
 
-###### II. Natürliche Früchte
+#### II. Natürliche Früchte
 
-###### Art. 643
+##### Art. 643
 
 <sup>1</sup> Wer Eigentümer einer Sache ist, hat das Eigentum auch an ihren natürlichen Früchten.
 
@@ -6740,9 +6729,9 @@ Die Anfechtung des Teilungsvertrages erfolgt nach den Vorschriften über die Anf
 
 <sup>3</sup> Bis zur Trennung sind die natürlichen Früchte Bestandteil der Sache.
 
-###### III. Zugehör
+#### III. Zugehör
 
-###### 1. Umschreibung
+##### 1. Umschreibung
 
 ###### Art. 644
 
@@ -6752,17 +6741,17 @@ Die Anfechtung des Teilungsvertrages erfolgt nach den Vorschriften über die Anf
 
 <sup>3</sup> Ist eine Sache Zugehör, so vermag eine vorübergehende Trennung von der Hauptsache ihr diese Eigenschaft nicht zu nehmen.
 
-###### 2. Ausschluss
+##### 2. Ausschluss
 
 ###### Art. 645
 
 Zugehör sind niemals solche bewegliche Sachen, die dem Besitzer der Hauptsache nur zum vorübergehenden Gebrauche oder zum Verbrauche dienen, oder die zu der Eigenart der Hauptsache in keiner Beziehung stehen, sowie solche, die nur zur Aufbewahrung oder zum Verkauf oder zur Vermietung mit der Hauptsache in Verbindung gebracht sind.
 
-##### C. Gemeinschaftliches <br>Eigentum
+### C. Gemeinschaftliches Eigentum
 
-###### I. Miteigentum
+#### I. Miteigentum
 
-###### 1. Verhältnis der Miteigentümer
+##### 1. Verhältnis der Miteigentümer
 
 ###### Art. 646
 
@@ -6772,7 +6761,7 @@ Zugehör sind niemals solche bewegliche Sachen, die dem Besitzer der Hauptsache 
 
 <sup>3</sup> Jeder Miteigentümer hat für seinen Anteil die Rechte und Pflichten eines Eigentümers, und es kann dieser Anteil von ihm veräussert und verpfändet und von seinen Gläubigern gepfändet werden.
 
-###### 2. Nutzungs- <br>und Verwaltungsordnung
+##### 2. Nutzungs- und Verwaltungsordnung
 
 ###### Art. 647[^art_647-1]
 
@@ -6783,41 +6772,41 @@ Zugehör sind niemals solche bewegliche Sachen, die dem Besitzer der Hauptsache 
 - 1. zu verlangen, dass die für die Erhaltung des Wertes und der Gebrauchsfähigkeit der Sache notwendigen Verwaltungshandlungen durchgeführt und nötigenfalls vom Gericht angeordnet werden;
 - 2. von sich aus auf Kosten aller Miteigentümer die Massnahmen zu ergreifen, die sofort getroffen werden müssen, um die Sache vor drohendem oder wachsendem Schaden zu bewahren.
 
-[^art_647-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_647-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
-###### 3. Gewöhnliche Verwaltungshandlungen
+##### 3. Gewöhnliche Verwaltungshandlungen
 
-###### Art. 647*a*[^art_647a-1]
+###### Art. 647a[^art_647a-1]
 
-<sup>1</sup> Zu den gewöhnlichen Verwaltungshandlungen ist jeder Miteigentümer befugt, insbesondere zur Vornahme von Ausbesserungen, Anbau- und Erntearbeiten, zur kurzfristigen Verwahrung und Aufsicht sowie zum Abschluss der dazu dienenden Verträge und zur Ausübung der Befugnisse, die sich aus ihnen und aus den Miet, Pacht- und Werkverträgen ergeben, einschliesslich der Bezahlung und Entgegennahme von Geldbeträgen für die Gesamtheit.
+<sup>1</sup> Zu den gewöhnlichen Verwaltungshandlungen ist jeder Miteigentümer befugt, insbesondere zur Vornahme von Ausbesserungen, Anbau- und Erntearbeiten, zur kurzfristigen Verwahrung und Aufsicht sowie zum Abschluss der dazu dienenden Verträge und zur Ausübung der Befugnisse, die sich aus ihnen und aus den Miet-, Pacht- und Werkverträgen ergeben, einschliesslich der Bezahlung und Entgegennahme von Geldbeträgen für die Gesamtheit.
 
 <sup>2</sup> Mit Zustimmung der Mehrheit aller Miteigentümer kann die Zuständigkeit zu diesen Verwaltungshandlungen unter Vorbehalt der Bestimmungen des Gesetzes über die notwendigen und dringlichen Massnahmen anders geregelt werden.
 
-[^art_647a-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_647a-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
-###### 4. Wichtigere <br>Verwaltungshandlungen
+##### 4. Wichtigere Verwaltungshandlungen
 
-###### Art. 647*b*[^art_647b-1]
+###### Art. 647b[^art_647b-1]
 
 <sup>1</sup> Mit Zustimmung der Mehrheit aller Miteigentümer, die zugleich den grösseren Teil der Sache vertritt, können wichtigere Verwaltungshandlungen durchgeführt werden, insbesondere die Änderung der Kulturart oder Benutzungsweise, der Abschluss und die Auflösung von Miet- und Pachtverträgen, die Beteiligung an Bodenverbesserungen und die Bestellung eines Verwalters, dessen Zuständigkeit nicht auf gewöhnliche Verwaltungshandlungen beschränkt ist.
 
 <sup>2</sup> Vorbehalten bleiben die Bestimmungen über die notwendigen baulichen Massnahmen.
 
-[^art_647b-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_647b-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
-###### 5. Bauliche <br>Massnahmen
+##### 5. Bauliche Massnahmen
 
 ###### a. Notwendige
 
-###### Art. 647*c*[^art_647c-1]
+###### Art. 647c[^art_647c-1]
 
 Unterhalts-, Wiederherstellungs- und Erneuerungsarbeiten, die für die Erhaltung des Wertes und der Gebrauchsfähigkeit der Sache nötig sind, können mit Zustimmung der Mehrheit aller Miteigentümer ausgeführt werden, soweit sie nicht als gewöhnliche Verwaltungshandlungen von jedem einzelnen vorgenommen werden dürfen.
 
-[^art_647c-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_647c-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
 ###### b. Nützliche
 
-###### Art. 647*d*[^art_647d-1]
+###### Art. 647d[^art_647d-1]
 
 <sup>1</sup> Erneuerungs- und Umbauarbeiten, die eine Wertsteigerung oder Verbesserung der Wirtschaftlichkeit oder Gebrauchsfähigkeit der Sache bezwecken, bedürfen der Zustimmung der Mehrheit aller Miteigentümer, die zugleich den grösseren Teil der Sache vertritt.
 
@@ -6825,19 +6814,19 @@ Unterhalts-, Wiederherstellungs- und Erneuerungsarbeiten, die für die Erhaltung
 
 <sup>3</sup> Verlangt die Änderung von einem Miteigentümer Aufwendungen, die ihm nicht zumutbar sind, insbesondere weil sie in einem Missverhältnis zum Vermögenswert seines Anteils stehen, so kann sie ohne seine Zustimmung nur durchgeführt werden, wenn die übrigen Miteigentümer seinen Kostenanteil auf sich nehmen, soweit er den ihm zumutbaren Betrag übersteigt.
 
-[^art_647d-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_647d-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
-###### c. Der Verschönerung und <br>Bequemlichkeit dienende
+###### c. Der Verschönerung und Bequemlichkeit dienende
 
-###### Art. 647*e*[^art_647e-1]
+###### Art. 647e[^art_647e-1]
 
 <sup>1</sup> Bauarbeiten, die lediglich der Verschönerung, der Ansehnlichkeit der Sache oder der Bequemlichkeit im Gebrauch dienen, dürfen nur mit Zustimmung aller Miteigentümer ausgeführt werden.
 
 <sup>2</sup> Werden solche Arbeiten mit Zustimmung der Mehrheit aller Miteigentümer, die zugleich den grösseren Teil der Sache vertritt, angeordnet, so können sie auch gegen den Willen eines nicht zustimmenden Miteigentümers ausgeführt werden, sofern dieser durch sie in seinem Nutzungs- und Gebrauchsrecht nicht dauernd beeinträchtigt wird, und die übrigen Miteigentümer ihm für eine bloss vorübergehende Beeinträchtigung Ersatz leisten und seinen Kostenanteil übernehmen.
 
-[^art_647e-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_647e-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
-###### 6. Verfügung <br>über die Sache
+##### 6. Verfügung über die Sache
 
 ###### Art. 648[^art_648-1]
 
@@ -6847,9 +6836,9 @@ Unterhalts-, Wiederherstellungs- und Erneuerungsarbeiten, die für die Erhaltung
 
 <sup>3</sup> Bestehen Grundpfandrechte oder Grundlasten an Miteigentumsanteilen, so können die Miteigentümer die Sache selbst nicht mehr mit solchen Rechten belasten.
 
-[^art_648-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_648-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
-###### 7. Tragung <br>der Kosten <br>und Lasten
+##### 7. Tragung der Kosten und Lasten
 
 ###### Art. 649[^art_649-1]
 
@@ -6857,41 +6846,41 @@ Unterhalts-, Wiederherstellungs- und Erneuerungsarbeiten, die für die Erhaltung
 
 <sup>2</sup> Hat ein Miteigentümer solche Ausgaben über diesen Anteil hinaus getragen, so kann er von den anderen nach dem gleichen Verhältnis Ersatz verlangen.
 
-[^art_649-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_649-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
-###### 8. Eintritt des <br>Erwerbers <br>eines Anteils
+##### 8. Eintritt des Erwerbers eines Anteils
 
-###### Art. 649*a*[^art_649a-1]
+###### Art. 649a[^art_649a-1]
 
 Die von den Miteigentümern vereinbarte Nutzungs- und Verwaltungsordnung und die von ihnen gefassten Verwaltungsbeschlüsse sowie die gerichtlichen Urteile und Verfügungen sind auch für den Rechtsnachfolger eines Miteigentümers und für den Erwerber eines dinglichen Rechtes an einem Miteigentumsanteil verbindlich.
 
-[^art_649a-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_649a-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
-###### 9. Ausschluss <br>aus der Gemeinschaft
+##### 9. Ausschluss aus der Gemeinschaft
 
 ###### a. Miteigentümer
 
-###### Art. 649*b*[^art_649b-1]
+###### Art. 649b[^art_649b-1]
 
 <sup>1</sup> Der Miteigentümer kann durch gerichtliches Urteil aus der Gemeinschaft ausgeschlossen werden, wenn durch sein Verhalten oder das Verhalten von Personen, denen er den Gebrauch der Sache überlassen oder für die er einzustehen hat, Verpflichtungen gegenüber allen oder einzelnen Mitberechtigten so schwer verletzt werden, dass diesen die Fortsetzung der Gemeinschaft nicht zugemutet werden kann.
 
 <sup>2</sup> Umfasst die Gemeinschaft nur zwei Miteigentümer, so steht jedem das Klagerecht zu; im übrigen bedarf es zur Klage, wenn nichts anderes vereinbart ist, der Ermächtigung durch einen Mehrheitsbeschluss aller Miteigentümer mit Ausnahme des Beklagten.
 
-<sup>3</sup> Erkennt das Gericht auf Ausschluss des Beklagten, so verurteilt es ihn zur Veräusserung seines Anteils und ordnet für den Fall, dass der Anteil nicht binnen der angesetzten Frist veräussert wird, dessen öffentliche Versteigerung nach den Vorschriften über die Zwangsverwertung von Grundstücken an unter Ausschluss der Bestimmungen über die Auflösung des Miteigentumsverhältnisses.
+<sup>3</sup> Erkennt das Gericht  auf Ausschluss des Beklagten, so verurteilt es ihn zur Veräusserung seines Anteils und ordnet für den Fall, dass der Anteil nicht binnen der angesetzten Frist veräussert wird, dessen öffentliche Versteigerung nach den Vorschriften über die Zwangsverwertung von Grundstücken an unter Ausschluss der Bestimmungen über die Auflösung des Miteigentumsverhältnisses.
 
-[^art_649b-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_649b-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
-###### b. Andere <br>Berechtigte
+###### b. Andere Berechtigte
 
-###### Art. 649*c*[^art_649c-1]
+###### Art. 649c[^art_649c-1]
 
 Die Bestimmungen über den Ausschluss eines Miteigentümers sind auf den Nutzniesser und auf den Inhaber eines anderen dinglichen oder vorgemerkten persönlichen Nutzungsrechtes an einem Miteigentumsanteil sinngemäss anwendbar.
 
-[^art_649c-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_649c-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
-###### 10. Aufhebung
+##### 10. Aufhebung
 
-###### a. Anspruch <br>auf Teilung
+###### a. Anspruch auf Teilung
 
 ###### Art. 650[^art_650-1]
 
@@ -6901,9 +6890,9 @@ Die Bestimmungen über den Ausschluss eines Miteigentümers sind auf den Nutznie
 
 <sup>3</sup> Die Aufhebung darf nicht zur Unzeit verlangt werden.
 
-[^art_650-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_650-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
-###### b. Art der <br>Teilung
+###### b. Art der Teilung
 
 ###### Art. 651
 
@@ -6913,9 +6902,9 @@ Die Bestimmungen über den Ausschluss eines Miteigentümers sind auf den Nutznie
 
 <sup>3</sup> Mit der körperlichen Teilung kann bei ungleichen Teilen eine Ausgleichung der Teile in Geld verbunden werden.
 
-###### c. Tiere des häuslichen <br>Bereichs
+###### c. Tiere des häuslichen Bereichs
 
-###### Art. 651*a*[^art_651a-1]
+###### Art. 651a[^art_651a-1]
 
 <sup>1</sup> Bei Tieren, die im häuslichen Bereich und nicht zu Vermögens- oder Erwerbszwecken gehalten werden, spricht das Gericht im Streitfall das Alleineigentum derjenigen Partei zu, die in tierschützerischer Hinsicht dem Tier die bessere Unterbringung gewährleistet.
 
@@ -6923,17 +6912,17 @@ Die Bestimmungen über den Ausschluss eines Miteigentümers sind auf den Nutznie
 
 <sup>3</sup> Es trifft die nötigen vorsorglichen Massnahmen, namentlich in Bezug auf die vorläufige Unterbringung des Tieres.
 
-[^art_651a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+[^art_651a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806). 
 
-###### II. Gesamteigentum
+#### II. Gesamteigentum
 
-###### 1. Voraussetzung
+##### 1. Voraussetzung
 
 ###### Art. 652
 
 Haben mehrere Personen, die durch Gesetzesvorschrift oder Vertrag zu einer Gemeinschaft verbunden sind, eine Sache kraft ihrer Gemeinschaft zu Eigentum, so sind sie Gesamteigentümer, und es geht das Recht eines jeden auf die ganze Sache.
 
-###### 2. Wirkung
+##### 2. Wirkung
 
 ###### Art. 653
 
@@ -6943,7 +6932,7 @@ Haben mehrere Personen, die durch Gesetzesvorschrift oder Vertrag zu einer Gemei
 
 <sup>3</sup> Solange die Gemeinschaft dauert, ist ein Recht auf Teilung oder die Verfügung über einen Bruchteil der Sache ausgeschlossen.
 
-###### 3. Aufhebung
+##### 3. Aufhebung
 
 ###### Art. 654
 
@@ -6951,37 +6940,35 @@ Haben mehrere Personen, die durch Gesetzesvorschrift oder Vertrag zu einer Gemei
 
 <sup>2</sup> Die Teilung geschieht, wo es nicht anders bestimmt ist, nach den Vorschriften über das Miteigentum.
 
-###### III. Gemeinschaftliches <br>Eigentum <br>an landwirtschaftlichen <br>Gewerben und Grundstücken
+#### III. Gemeinschaftliches Eigentum an landwirtschaftlichen Gewerben und Grundstücken
 
-###### Art. 654*a*[^art_654a-1]
+##### Art. 654a[^art_654a-1]
 
 Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewerben und Grundstücken gilt zudem das Bundesgesetz vom 4. Oktober 1991[^art_654a-2] über das bäuerliche Bodenrecht.
 
-[^art_654a-1]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11).
+[^art_654a-1]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11). 
 [^art_654a-2]: SR 211.412.11
 
-#### Neunzehnter Titel: Das Grundeigentum
+### Neunzehnter Titel: Das Grundeigentum Erster Abschnitt: Gegenstand, Erwerb und Verlust des Grundeigentums 
 
-##### Erster Abschnitt: <br>Gegenstand, Erwerb und Verlust des Grundeigentums
+#### A. Gegenstand
 
-###### A. Gegenstand
-
-###### Art. 655[^art_655-1]
+##### Art. 655[^art_655-1]
 
 <sup>1</sup> Gegenstand des Grundeigentums sind die Grundstücke.
 
 <sup>2</sup> Grundstücke im Sinne dieses Gesetzes sind:
 
 - 1. die Liegenschaften;
-- 2. die in das Grundbuch aufgenommenen selbständigen <br>und dauernden Rechte;
+- 2. die in das Grundbuch aufgenommenen selbständigen und dauernden Rechte;
 - 3. die Bergwerke;
 - 4. die Miteigentumsanteile an Grundstücken.
 
-[^art_655-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_655-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
-###### B. Erwerb
+#### B. Erwerb
 
-###### I. Eintragung
+##### I. Eintragung
 
 ###### Art. 656
 
@@ -6989,7 +6976,7 @@ Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewer
 
 <sup>2</sup> Bei Aneignung, Erbgang, Enteignung, Zwangsvollstreckung oder gerichtlichem Urteil erlangt indessen der Erwerber schon vor der Eintragung das Eigentum, kann aber im Grundbuch erst dann über das Grundstück verfügen, wenn die Eintragung erfolgt ist.
 
-###### II. Erwerbsarten
+##### II. Erwerbsarten
 
 ###### 1. Übertragung
 
@@ -7007,7 +6994,7 @@ Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewer
 
 <sup>2</sup> Die Aneignung von Land, das nicht im Grundbuch aufgenommen ist, steht unter den Bestimmungen über die herrenlosen Sachen.
 
-###### 3. Bildung <br>neuen Landes
+###### 3. Bildung neuen Landes
 
 ###### Art. 659
 
@@ -7019,7 +7006,9 @@ Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewer
 
 ###### 4. Bodenverschiebung
 
-###### a. im allgemeinen
+###### a. im allgemeinen[^a_im_allgemeinen-2]
+
+[^a_im_allgemeinen-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
 ###### Art. 660
 
@@ -7029,7 +7018,7 @@ Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewer
 
 ###### b. dauernde
 
-###### Art. 660*a*[^art_660a-1]
+###### Art. 660a[^art_660a-1]
 
 <sup>1</sup> Der Grundsatz, wonach Bodenverschiebungen keine Änderung der Grenzen bewirken, gilt nicht für Gebiete mit dauernden Bodenverschiebungen, wenn diese Gebiete vom Kanton als solche bezeichnet worden sind.
 
@@ -7037,21 +7026,21 @@ Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewer
 
 <sup>3</sup> Die Zugehörigkeit eines Grundstücks zu einem solchen Gebiet ist in geeigneter Weise den Beteiligten mitzuteilen und im Grundbuch anzumerken.
 
-[^art_660a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_660a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
-###### c. Neufestsetzung <br>der Grenze
+###### c. Neufestsetzung der Grenze
 
-###### Art. 660*b*[^art_660b-1]
+###### Art. 660b[^art_660b-1]
 
 <sup>1</sup> Wird eine Grenze wegen einer Bodenverschiebung unzweckmässig, so kann jeder betroffene Grundeigentümer verlangen, dass sie neu festgesetzt wird.
 
 <sup>2</sup> Ein Mehr- oder Minderwert ist auszugleichen.
 
-[^art_660b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_660b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
 ###### 5. Ersitzung
 
-###### a. Ordentliche <br>Ersitzung
+###### a. Ordentliche Ersitzung
 
 ###### Art. 661
 
@@ -7073,7 +7062,7 @@ Ist jemand ungerechtfertigt im Grundbuch als Eigentümer eingetragen, so kann se
 
 Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitzung finden die Vorschriften über die Verjährung von Forderungen entsprechende Anwendung.
 
-###### 6. Herrenlose <br>und öffentliche Sachen
+###### 6. Herrenlose und öffentliche Sachen
 
 ###### Art. 664
 
@@ -7083,7 +7072,7 @@ Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitz
 
 <sup>3</sup> Das kantonale Recht stellt über die Aneignung des herrenlosen Landes, die Ausbeutung und den Gemeingebrauch der öffentlichen Sachen, wie der Strassen und Plätze, Gewässer und Flussbetten die erforderlichen Bestimmungen auf.
 
-###### III. Recht auf <br>Eintragung
+##### III. Recht auf Eintragung
 
 ###### Art. 665
 
@@ -7093,19 +7082,19 @@ Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitz
 
 <sup>3</sup> Änderungen am Grundeigentum, die von Gesetzes wegen durch Gütergemeinschaft oder deren Auflösung eintreten, werden auf Anmeldung eines Ehegatten hin im Grundbuch eingetragen.[^art_665-1]
 
-[^art_665-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_665-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-###### C. Verlust
+#### C. Verlust
 
-###### Art. 666
+##### Art. 666
 
 <sup>1</sup> Das Grundeigentum geht unter mit der Löschung des Eintrages sowie mit dem vollständigen Untergang des Grundstückes.
 
 <sup>2</sup> Der Zeitpunkt, auf den im Falle der Enteignung der Verlust eintritt, wird durch das Enteignungsrecht des Bundes und der Kantone bestimmt.
 
-##### Zweiter Abschnitt: <br>Inhalt und Beschränkung des Grundeigentums
+#### Zweiter Abschnitt: Inhalt und Beschränkung des Grundeigentums 
 
-###### A. Inhalt
+##### A. Inhalt
 
 ###### I. Umfang
 
@@ -7117,7 +7106,7 @@ Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitz
 
 ###### II. Abgrenzung
 
-###### 1. Art der <br>Abgrenzung
+###### 1. Art der Abgrenzung
 
 ###### Art. 668
 
@@ -7127,7 +7116,7 @@ Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitz
 
 <sup>3</sup> Die Vermutung gilt nicht für die vom Kanton bezeichneten Gebiete mit Bodenverschiebungen.[^art_668-1]
 
-[^art_668-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_668-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
 ###### 2. Abgrenzungspflicht
 
@@ -7135,7 +7124,7 @@ Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitz
 
 Jeder Grundeigentümer ist verpflichtet, auf das Begehren seines Nachbarn zur Feststellung einer ungewissen Grenze mitzuwirken, sei es bei Berichtigung der Grundbuchpläne oder bei Anbringung von Grenzzeichen.
 
-###### 3. Miteigentum an Vorrichtungen zur <br>Abgrenzung
+###### 3. Miteigentum an Vorrichtungen zur Abgrenzung
 
 ###### Art. 670
 
@@ -7143,7 +7132,7 @@ Stehen Vorrichtungen zur Abgrenzung zweier Grundstücke, wie Mauern, Hecken, Zä
 
 ###### III. Bauten auf dem Grundstück
 
-###### 1. Boden- und <br>Baumaterial
+###### 1. Boden- und Baumaterial
 
 ###### a. Eigentumsverhältnis
 
@@ -7165,13 +7154,13 @@ Stehen Vorrichtungen zur Abgrenzung zweier Grundstücke, wie Mauern, Hecken, Zä
 
 <sup>3</sup> Bei bösem Glauben des bauenden Materialeigentümers kann es auch nur dasjenige zusprechen, was der Bau für den Grundeigentümer allermindestens wert ist.
 
-###### c. Zuweisung <br>des Grundeigentums
+###### c. Zuweisung des Grundeigentums
 
 ###### Art. 673
 
 Übersteigt der Wert des Baues offenbar den Wert des Bodens, so kann derjenige, der sich in gutem Glauben befindet, verlangen, dass das Eigentum an Bau und Boden gegen angemessene Entschädigung dem Materialeigentümer zugewiesen werde.
 
-###### 2. Überragende <br>Bauten
+###### 2. Überragende Bauten
 
 ###### Art. 674
 
@@ -7217,16 +7206,16 @@ Stehen Vorrichtungen zur Abgrenzung zweier Grundstücke, wie Mauern, Hecken, Zä
 
 <sup>3</sup> Der belastete Eigentümer kann vor Ablauf der vereinbarten Dauer die Ablösung der Dienstbarkeit verlangen, wenn er mit dem Dienstbarkeitsberechtigten einen Pachtvertrag über die Nutzung des Bodens abgeschlossen hat und dieser Vertrag beendigt wird. Das Gericht bestimmt die vermögensrechtlichen Folgen unter Würdigung aller Umstände.[^art_678-2]
 
-[^art_678-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4121 4122; BBl 2002 4721).
-[^art_678-2]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4121 4122; BBl 2002 4721).
+[^art_678-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4121 4122; BBl 2002 4721). 
+[^art_678-2]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4121 4122; BBl 2002 4721). 
 
-###### V. Verantwortlichkeit <br>des Grundeigentümers
+###### V. Verantwortlichkeit des Grundeigentümers
 
 ###### Art. 679
 
 Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreitet, geschädigt oder mit Schaden bedroht, so kann er auf Beseitigung der Schädigung oder auf Schutz gegen drohenden Schaden und auf Schadenersatz klagen.
 
-###### B. Beschränkungen
+##### B. Beschränkungen
 
 ###### I. Im allgemeinen
 
@@ -7250,11 +7239,11 @@ Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreite
 
 <sup>3</sup> Gesetzliche Vorkaufsrechte können weder vererbt noch abgetreten werden. Sie gehen den vertraglichen Vorkaufsrechten vor.
 
-[^art_681-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_681-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
 ###### 2. Ausübung
 
-###### Art. 681*a*[^art_681a-1]
+###### Art. 681a[^art_681a-1]
 
 <sup>1</sup> Der Verkäufer muss die Vorkaufsberechtigten über den Abschluss und den Inhalt des Kaufvertrags in Kenntnis setzen.
 
@@ -7262,19 +7251,21 @@ Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreite
 
 <sup>3</sup> Der Vorkaufsberechtigte kann seinen Anspruch innerhalb dieser Fristen gegenüber jedem Eigentümer des Grundstücks geltend machen.
 
-[^art_681a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_681a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
-###### 3. Abänderung, <br>Verzicht
+###### 3. Abänderung, Verzicht
 
-###### Art. 681*b*[^art_681b-1]
+###### Art. 681b[^art_681b-1]
 
 <sup>1</sup> Die Vereinbarung, mit welcher ein gesetzliches Vorkaufsrecht ausgeschlossen oder abgeändert wird, bedarf zu ihrer Gültigkeit der öffentlichen Beurkundung. Sie kann im Grundbuch vorgemerkt werden, wenn das Vorkaufsrecht dem jeweiligen Eigentümer eines andern Grundstücks zusteht.
 
 <sup>2</sup> Nach Eintritt des Vorkaufsfalls kann der Berechtigte schriftlich auf die Ausübung eines gesetzlichen Vorkaufsrechts verzichten.
 
-[^art_681b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_681b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
-###### 4. Im Miteigentums und im Baurechtsverhältnis
+###### 4. Im Miteigentums und im Baurechtsverhältnis[^4_im_miteigentums_und_im_baurechtsverhäl-1]
+
+[^4_im_miteigentums_und_im_baurechtsverhäl-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
 ###### Art. 682[^art_682-1]
 
@@ -7282,28 +7273,28 @@ Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreite
 
 <sup>2</sup> Ein Vorkaufsrecht gegenüber jedem Erwerber haben auch der Eigentümer eines Grundstückes, das mit einem selbständigen und dauernden Baurecht belastet ist, an diesem Recht und der Inhaber dieses Rechts am belasteten Grundstück, soweit dieses durch die Ausübung seines Rechtes in Anspruch genommen wird.
 
-3...[^art_682-3]
+<sup>3</sup> …[^art_682-3]
 
-[^art_682-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
-[^art_682-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-[^art_682-3]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953).
+[^art_682-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
+[^art_682-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
+[^art_682-3]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953). 
 
 ###### 5. Vorkaufsrecht an landwirtschaftlichen Gewerben und Grundstücken
 
-###### Art. 682*a*[^art_682a-1]
+###### Art. 682a[^art_682a-1]
 
 Für die Vorkaufsrechte an landwirtschaftlichen Gewerben und Grundstücken gilt zudem das Bundesgesetz vom 4. Oktober 1991[^art_682a-2] über das bäuerliche Bodenrecht.
 
-[^art_682a-1]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11).
+[^art_682a-1]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11). 
 [^art_682a-2]: SR 211.412.11
 
 ###### Art. 683[^art_683-1]
 
-[^art_683-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953).
+[^art_683-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953). 
 
 ###### III. Nachbarrecht
 
-###### 1. Art der <br>Bewirtschaftung
+###### 1. Art der Bewirtschaftung
 
 ###### Art. 684
 
@@ -7311,7 +7302,7 @@ Für die Vorkaufsrechte an landwirtschaftlichen Gewerben und Grundstücken gilt 
 
 <sup>2</sup> Verboten sind insbesondere alle schädlichen und nach Lage und Beschaffenheit der Grundstücke oder nach Ortsgebrauch nicht gerechtfertigten Einwirkungen durch Rauch oder Russ, lästige Dünste, Lärm oder Erschütterung.
 
-###### 2. Graben <br>und Bauen
+###### 2. Graben und Bauen
 
 ###### a. Regel
 
@@ -7321,7 +7312,7 @@ Für die Vorkaufsrechte an landwirtschaftlichen Gewerben und Grundstücken gilt 
 
 <sup>2</sup> Auf Bauten, die den Vorschriften des Nachbarrechtes zuwiderlaufen, finden die Bestimmungen betreffend überragende Bauten Anwendung.
 
-###### b. Kantonale <br>Vorschriften
+###### b. Kantonale Vorschriften
 
 ###### Art. 686
 
@@ -7341,7 +7332,7 @@ Für die Vorkaufsrechte an landwirtschaftlichen Gewerben und Grundstücken gilt 
 
 <sup>3</sup> Auf Waldgrundstücke, die aneinander grenzen, finden diese Vorschriften keine Anwendung.
 
-###### b. Kantonale <br>Vorschriften
+###### b. Kantonale Vorschriften
 
 ###### Art. 688
 
@@ -7377,7 +7368,7 @@ Die Kantone sind befugt, für Anpflanzungen je nach der Art des Grundstückes un
 
 <sup>3</sup> Solche Durchleitungen werden, wenn es der Berechtigte verlangt, auf seine Kosten in das Grundbuch eingetragen.
 
-###### b. Wahrung <br>der Interessen <br>des Belasteten
+###### b. Wahrung der Interessen des Belasteten
 
 ###### Art. 692
 
@@ -7385,7 +7376,7 @@ Die Kantone sind befugt, für Anpflanzungen je nach der Art des Grundstückes un
 
 <sup>2</sup> Wo ausserordentliche Umstände es rechtfertigen, kann er bei oberirdischen Leitungen verlangen, dass ihm das Stück Land, über das diese Leitungen geführt werden sollen, in angemessenem Umfange gegen volle Entschädigung abgenommen werde.
 
-###### c. Änderung <br>der Verhältnisse
+###### c. Änderung der Verhältnisse
 
 ###### Art. 693
 
@@ -7407,13 +7398,13 @@ Die Kantone sind befugt, für Anpflanzungen je nach der Art des Grundstückes un
 
 <sup>3</sup> Bei der Festsetzung des Notweges ist auf die beidseitigen Interessen Rücksicht zu nehmen.
 
-###### b. Andere <br>Wegrechte
+###### b. Andere Wegrechte
 
 ###### Art. 695
 
 Den Kantonen bleibt es vorbehalten, über die Befugnis des Grundeigentümers, zum Zwecke der Bewirtschaftung oder Vornahme von Ausbesserungen und Bauten das nachbarliche Grundstück zu betreten, sowie über das Streck- oder Tretrecht, den Tränkweg, Winterweg, Brachweg, Holzlass, Reistweg u. dgl. nähere Vorschriften aufzustellen.
 
-###### c. Anmerkung <br>im Grundbuch
+###### c. Anmerkung im Grundbuch
 
 ###### Art. 696
 
@@ -7435,7 +7426,7 @@ Den Kantonen bleibt es vorbehalten, über die Befugnis des Grundeigentümers, zu
 
 An die Kosten der Vorrichtungen zur Ausübung der nachbarrechtlichen Befugnisse haben die Grundeigentümer im Verhältnis ihres Interesses beizutragen.
 
-###### IV. Recht <br>auf Zutritt <br>und Abwehr
+###### IV. Recht auf Zutritt und Abwehr
 
 ###### 1. Zutritt
 
@@ -7445,7 +7436,7 @@ An die Kosten der Vorrichtungen zur Ausübung der nachbarrechtlichen Befugnisse 
 
 <sup>2</sup> Über das Betreten fremden Eigentums zur Ausübung von Jagd und Fischerei kann das kantonale Recht nähere Vorschriften aufstellen.
 
-###### 2. Wegschaffung <br>zugeführter <br>Sachen u. dgl.
+###### 2. Wegschaffung zugeführter Sachen u. dgl.
 
 ###### Art. 700
 
@@ -7453,7 +7444,7 @@ An die Kosten der Vorrichtungen zur Ausübung der nachbarrechtlichen Befugnisse 
 
 <sup>2</sup> Für den hieraus entstehenden Schaden kann er Ersatz verlangen und hat hiefür an diesen Sachen ein Retentionsrecht.
 
-###### 3. Abwehr <br>von Gefahr <br>und Schaden
+###### 3. Abwehr von Gefahr und Schaden
 
 ###### Art. 701
 
@@ -7461,13 +7452,13 @@ An die Kosten der Vorrichtungen zur Ausübung der nachbarrechtlichen Befugnisse 
 
 <sup>2</sup> Für den hieraus entstehenden Schaden ist angemessener Ersatz zu leisten.
 
-###### V. Öffentlichrechtliche <br>Beschränkungen
+###### V. Öffentlichrechtliche Beschränkungen
 
 ###### 1. Im allgemeinen
 
 ###### Art. 702
 
-Dem Bunde, den Kantonen und den Gemeinden bleibt es vorbehalten, Beschränkungen des Grundeigentums zum allgemeinen Wohl aufzustellen, wie namentlich betreffend die Bau, Feuer- und Gesundheitspolizei, das Forst- und Strassenwesen, den Reckweg, die Errichtung von Grenzmarken und Vermessungszeichen, die Bodenverbesserungen, die Zerstückelung der Güter, die Zusammenlegung von ländlichen Fluren und von Baugebiet, die Erhaltung von Altertümern und Naturdenkmälern, die Sicherung der Landschaften und Aussichtspunkte vor Verunstaltung und den Schutz von Heilquellen.
+Dem Bunde, den Kantonen und den Gemeinden bleibt es vorbehalten, Beschränkungen des Grundeigentums zum allgemeinen Wohl aufzustellen, wie namentlich betreffend die Bau-, Feuer- und Gesundheitspolizei, das Forst- und Strassenwesen, den Reckweg, die Errichtung von Grenzmarken und Vermessungszeichen, die Bodenverbesserungen, die Zerstückelung der Güter, die Zusammenlegung von ländlichen Fluren und von Baugebiet, die Erhaltung von Altertümern und Naturdenkmälern, die Sicherung der Landschaften und Aussichtspunkte vor Verunstaltung und den Schutz von Heilquellen.
 
 ###### 2. Bodenverbesserungen
 
@@ -7479,12 +7470,12 @@ Dem Bunde, den Kantonen und den Gemeinden bleibt es vorbehalten, Beschränkungen
 
 <sup>3</sup> Die kantonale Gesetzgebung kann die Durchführung solcher Bodenverbesserungen noch weiter erleichtern und die entsprechenden Vorschriften auf Baugebiete und Gebiete mit dauernden Bodenverschiebungen anwendbar erklären.[^art_703-2]
 
-[^art_703-1]: Fassung gemäss Art. 121 des Landwirtschaftsgesetzes, in Kraft seit 1. Jan. 1954 [AS 1953 1073].
-[^art_703-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_703-1]: Fassung gemäss Art. 121 des Landwirtschaftsgesetzes, in Kraft seit 1. Jan. 1954 [AS 1953 1073]. 
+[^art_703-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
-###### C. Rechte <br>an Quellen <br>und Brunnen
+##### C. Rechte an Quellen und Brunnen
 
-###### I. Quelleneigentum und <br>Quellenrecht
+###### I. Quelleneigentum und Quellenrecht
 
 ###### Art. 704
 
@@ -7494,7 +7485,7 @@ Dem Bunde, den Kantonen und den Gemeinden bleibt es vorbehalten, Beschränkungen
 
 <sup>3</sup> Das Grundwasser ist den Quellen gleichgestellt.
 
-###### II. Ableitung <br>von Quellen
+###### II. Ableitung von Quellen
 
 ###### Art. 705
 
@@ -7502,7 +7493,7 @@ Dem Bunde, den Kantonen und den Gemeinden bleibt es vorbehalten, Beschränkungen
 
 <sup>2</sup> Ergeben sich hieraus Anstände unter Kantonen, so entscheidet darüber endgültig der Bundesrat.
 
-###### III. Abgraben <br>von Quellen
+###### III. Abgraben von Quellen
 
 ###### 1. Schadenersatz
 
@@ -7530,7 +7521,7 @@ Dem Bunde, den Kantonen und den Gemeinden bleibt es vorbehalten, Beschränkungen
 
 <sup>3</sup> Widersetzt sich einer der Berechtigten, so ist jeder von ihnen zur ordnungsgemässen Fassung und Ableitung seiner Quelle auch dann befugt, wenn die Stärke der anderen Quellen dadurch beeinträchtigt wird, und hat hiefür nur insoweit Ersatz zu leisten, als seine Quelle durch die neuen Vorrichtungen verstärkt worden ist.
 
-###### V. Benutzung <br>von Quellen
+###### V. Benutzung von Quellen
 
 ###### Art. 709
 
@@ -7546,7 +7537,7 @@ Den Kantonen bleibt es vorbehalten, zu bestimmen, in welchem Umfange Quellen, Br
 
 <sup>3</sup> Ändern sich die Verhältnisse, so kann eine Abänderung der getroffenen Ordnung verlangt werden.
 
-###### VII. Pflicht <br>zur Abtretung
+###### VII. Pflicht zur Abtretung
 
 ###### 1. Des Wassers
 
@@ -7562,15 +7553,15 @@ Den Kantonen bleibt es vorbehalten, zu bestimmen, in welchem Umfange Quellen, Br
 
 Eigentümer von Trinkwasserversorgungen können auf dem Wege der Enteignung die Abtretung des umliegenden Bodens verlangen, soweit es zum Schutz ihrer Quellen gegen Verunreinigung notwendig ist.
 
-##### Dritter Abschnitt:[^dritter_abschnitt_das_stockwerkeigentum-1] Das Stockwerkeigentum
+#### Dritter Abschnitt:[^dritter_abschnitt_309_das_stockwerkeigen-1] Das Stockwerkeigentum
 
-[^dritter_abschnitt_das_stockwerkeigentum-1]: Eingefügt durch Ziff. II des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^dritter_abschnitt_309_das_stockwerkeigen-1]: Eingefügt durch Ziff. II des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
-###### A. Inhalt und <br>Gegenstand
+##### A. Inhalt und Gegenstand
 
 ###### I. Inhalt
 
-###### Art. 712*a*
+###### Art. 712a
 
 <sup>1</sup> Stockwerkeigentum ist der Miteigentumsanteil an einem Grundstück, der dem Miteigentümer das Sonderrecht gibt, bestimmte Teile eines Gebäudes ausschliesslich zu benutzen und innen auszubauen.
 
@@ -7580,7 +7571,7 @@ Eigentümer von Trinkwasserversorgungen können auf dem Wege der Enteignung die 
 
 ###### II. Gegenstand
 
-###### Art. 712*b*
+###### Art. 712b
 
 <sup>1</sup> Gegenstand des Sonderrechts können einzelne Stockwerke oder Teile von Stockwerken sein, die als Wohnungen oder als Einheiten von Räumen zu geschäftlichen oder anderen Zwecken mit eigenem Zugang in sich abgeschlossen sein müssen, aber getrennte Nebenräume umfassen können.
 
@@ -7594,7 +7585,7 @@ Eigentümer von Trinkwasserversorgungen können auf dem Wege der Enteignung die 
 
 ###### III. Verfügung
 
-###### Art. 712*c*
+###### Art. 712c
 
 <sup>1</sup> Von Gesetzes wegen hat der Stockwerkeigentümer kein Vorkaufsrecht gegenüber jedem Dritten, der einen Anteil erwirbt, doch kann es im Begründungsakt oder durch nachherige Vereinbarung errichtet und im Grundbuch vorgemerkt werden.
 
@@ -7602,11 +7593,11 @@ Eigentümer von Trinkwasserversorgungen können auf dem Wege der Enteignung die 
 
 <sup>3</sup> Die Einsprache ist unwirksam, wenn sie ohne wichtigen Grund erhoben worden ist, worüber auf Begehren des Einspruchsgegners das Gericht im summarischen Verfahren entscheidet.
 
-###### B. Begründung <br>und Untergang
+##### B. Begründung und Untergang
 
 ###### I. Begründungsakt
 
-###### Art. 712*d*
+###### Art. 712d
 
 <sup>1</sup> Das Stockwerkeigentum wird durch Eintragung im Grundbuch begründet.
 
@@ -7619,7 +7610,7 @@ Eigentümer von Trinkwasserversorgungen können auf dem Wege der Enteignung die 
 
 ###### II. Wertquoten
 
-###### Art. 712*e*
+###### Art. 712e
 
 <sup>1</sup> Im Begründungsakt ist ausser der räumlichen Ausscheidung der Anteil eines jeden Stockwerkes in Hundertsteln oder Tausendsteln des Wertes der Liegenschaft oder des Baurechts anzugeben.
 
@@ -7627,7 +7618,7 @@ Eigentümer von Trinkwasserversorgungen können auf dem Wege der Enteignung die 
 
 ###### III. Untergang
 
-###### Art. 712*f*
+###### Art. 712f
 
 <sup>1</sup> Das Stockwerkeigentum endigt mit dem Untergang der Liegenschaft oder des Baurechtes und mit der Löschung im Grundbuch.
 
@@ -7635,11 +7626,11 @@ Eigentümer von Trinkwasserversorgungen können auf dem Wege der Enteignung die 
 
 <sup>3</sup> Die Aufhebung kann von jedem Stockwerkeigentümer verlangt werden, wenn das Gebäude zu mehr als der Hälfte seines Wertes zerstört und der Wiederaufbau nicht ohne eine für ihn schwer tragbare Belastung durchführbar ist; doch können die Stockwerkeigentümer, welche die Gemeinschaft fortsetzen wollen, die Aufhebung durch Abfindung der übrigen abwenden.
 
-###### C. Verwaltung <br>und Benutzung
+##### C. Verwaltung und Benutzung
 
 ###### I. Die anwendbaren Bestimmungen
 
-###### Art. 712*g*
+###### Art. 712g
 
 <sup>1</sup> Für die Zuständigkeit zu Verwaltungshandlungen und baulichen Massnahmen gelten die Bestimmungen über das Miteigentum.
 
@@ -7647,11 +7638,11 @@ Eigentümer von Trinkwasserversorgungen können auf dem Wege der Enteignung die 
 
 <sup>3</sup> Im übrigen kann jeder Stockwerkeigentümer verlangen, dass ein Reglement über die Verwaltung und Benutzung aufgestellt und im Grundbuch angemerkt werde, das zu seiner Verbindlichkeit der Annahme durch Beschluss mit der Mehrheit der Stockwerkeigentümer, die zugleich zu mehr als der Hälfte anteilsberechtigt ist, bedarf und mit dieser Mehrheit, auch wenn es im Begründungsvertrag aufgestellt worden ist, geändert werden kann.
 
-###### II. Gemeinschaftliche <br>Kosten und <br>Lasten
+###### II. Gemeinschaftliche Kosten und Lasten
 
-###### 1. Bestand <br>und Verteilung
+###### 1. Bestand und Verteilung
 
-###### Art. 712*h*
+###### Art. 712h
 
 <sup>1</sup> Die Stockwerkeigentümer haben an die Lasten des gemeinschaftlichen Eigentums und an die Kosten der gemeinschaftlichen Verwaltung Beiträge nach Massgabe ihrer Wertquoten zu leisten.
 
@@ -7664,11 +7655,11 @@ Eigentümer von Trinkwasserversorgungen können auf dem Wege der Enteignung die 
 
 <sup>3</sup> Dienen bestimmte gemeinschaftliche Bauteile, Anlagen oder Einrichtungen einzelnen Stockwerkeinheiten nicht oder nur in ganz geringem Masse, so ist dies bei der Verteilung der Kosten zu berücksichtigen.
 
-###### 2. Haftung <br>für Beiträge
+###### 2. Haftung für Beiträge
 
 ###### a. Gesetzliches Pfandrecht
 
-###### Art. 712*i*
+###### Art. 712i
 
 <sup>1</sup> Die Gemeinschaft hat für die auf die letzten drei Jahre entfallenden Beitragsforderungen Anspruch gegenüber jedem jeweiligen Stockwerkeigentümer auf Errichtung eines Pfandrechtes an dessen Anteil.
 
@@ -7678,27 +7669,27 @@ Eigentümer von Trinkwasserversorgungen können auf dem Wege der Enteignung die 
 
 ###### b. Retentionsrecht
 
-###### Art. 712*k*
+###### Art. 712k
 
 Die Gemeinschaft hat für die auf die letzten drei Jahre entfallenden Beitragsforderungen an den beweglichen Sachen, die sich in den Räumen eines Stockwerkeigentümers befinden und zu deren Einrichtung oder Benutzung gehören, ein Retentionsrecht wie ein Vermieter.
 
 ###### III. Handlungsfähigkeit der Gemeinschaft
 
-###### Art. 712*l*
+###### Art. 712l
 
 <sup>1</sup> Unter ihrem eigenen Namen erwirbt die Gemeinschaft das sich aus ihrer Verwaltungstätigkeit ergebende Vermögen, wie namentlich die Beitragsforderungen und die aus ihnen erzielten verfügbaren Mittel, wie den Erneuerungsfonds.
 
 <sup>2</sup> Die Gemeinschaft der Stockwerkeigentümer kann unter ihrem Namen klagen und betreiben sowie beklagt und betrieben werden.[^art_712l-1]
 
-[^art_712l-1]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
+[^art_712l-1]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272). 
 
-###### D. Organisation
+##### D. Organisation
 
 ###### I. Versammlung der Stockwerkeigentümer
 
 ###### 1. Zuständigkeit und rechtliche Stellung
 
-###### Art. 712*m*
+###### Art. 712m
 
 <sup>1</sup> Ausser den in andern Bestimmungen genannten hat die Versammlung der Stockwerkeigentümer insbesondere die folgenden Befugnisse:
 
@@ -7711,17 +7702,17 @@ Die Gemeinschaft hat für die auf die letzten drei Jahre entfallenden Beitragsfo
 
 <sup>2</sup> Soweit das Gesetz nicht besondere Bestimmungen enthält, finden auf die Versammlung der Stockwerkeigentümer und auf den Ausschuss die Vorschriften über die Organe des Vereins und über die Anfechtung von Vereinsbeschlüssen Anwendung.
 
-###### 2. Einberufung <br>und Leitung
+###### 2. Einberufung und Leitung
 
-###### Art. 712*n*
+###### Art. 712n
 
 <sup>1</sup> Die Versammlung der Stockwerkeigentümer wird vom Verwalter einberufen und geleitet, wenn sie nicht anders beschlossen hat.
 
 <sup>2</sup> Die Beschlüsse sind zu protokollieren, und das Protokoll ist vom Verwalter oder von dem den Vorsitz führenden Stockwerkeigentümer aufzubewahren.
 
-###### 3. Ausübung <br>des Stimmrechtes
+###### 3. Ausübung des Stimmrechtes
 
-###### Art. 712*o*
+###### Art. 712o
 
 <sup>1</sup> Mehrere Personen, denen ein Stockwerk gemeinschaftlich zusteht, haben nur eine Stimme, die sie durch einen Vertreter abgeben.
 
@@ -7729,7 +7720,7 @@ Die Gemeinschaft hat für die auf die letzten drei Jahre entfallenden Beitragsfo
 
 ###### 4. Beschlussfähigkeit
 
-###### Art. 712*p*
+###### Art. 712p
 
 <sup>1</sup> Die Versammlung der Stockwerkeigentümer ist beschlussfähig, wenn die Hälfte aller Stockwerkeigentümer, die zugleich zur Hälfte anteilsberechtigt ist, mindestens aber zwei Stockwerkeigentümer, anwesend oder vertreten sind.
 
@@ -7737,11 +7728,11 @@ Die Gemeinschaft hat für die auf die letzten drei Jahre entfallenden Beitragsfo
 
 <sup>3</sup> Die zweite Versammlung ist beschlussfähig, wenn der dritte Teil aller Stockwerkeigentümer, mindestens aber zwei, anwesend oder vertreten sind.
 
-###### II. Der <br>Verwalter
+###### II. Der Verwalter
 
 ###### 1. Bestellung
 
-###### Art. 712*q*
+###### Art. 712q
 
 <sup>1</sup> Kommt die Bestellung des Verwalters durch die Versammlung der Stockwerkeigentümer nicht zustande, so kann jeder Stockwerkeigentümer die Ernennung des Verwalters durch das Gericht verlangen.
 
@@ -7749,7 +7740,7 @@ Die Gemeinschaft hat für die auf die letzten drei Jahre entfallenden Beitragsfo
 
 ###### 2. Abberufung
 
-###### Art. 712*r*
+###### Art. 712r
 
 <sup>1</sup> Durch Beschluss der Versammlung der Stockwerkeigentümer kann der Verwalter unter Vorbehalt allfälliger Entschädigungsansprüche jederzeit abberufen werden.
 
@@ -7759,9 +7750,9 @@ Die Gemeinschaft hat für die auf die letzten drei Jahre entfallenden Beitragsfo
 
 ###### 3. Aufgaben
 
-###### a. Ausführung der Bestimmungen und <br>Beschlüsse über die Verwaltung und Benutzung
+###### a. Ausführung der Bestimmungen und Beschlüsse über die Verwaltung
 
-###### Art. 712*s*
+###### Art. 712s
 
 <sup>1</sup> Der Verwalter vollzieht alle Handlungen der gemeinschaftlichen Verwaltung gemäss den Vorschriften des Gesetzes und des Reglementes sowie gemäss den Beschlüssen der Versammlung der Stockwerkeigentümer und trifft von sich aus alle dringlichen Massnahmen zur Abwehr oder Beseitigung von Schädigungen.
 
@@ -7769,9 +7760,9 @@ Die Gemeinschaft hat für die auf die letzten drei Jahre entfallenden Beitragsfo
 
 <sup>3</sup> Er wacht darüber, dass in der Ausübung der Sonderrechte und in der Benutzung der gemeinschaftlichen Teile des Grundstückes und Gebäudes sowie der gemeinschaftlichen Einrichtungen die Vorschriften des Gesetzes, des Reglementes und der Hausordnung befolgt werden.
 
-###### b. Vertretung <br>nach aussen
+###### b. Vertretung nach aussen
 
-###### Art. 712*t*
+###### Art. 712t
 
 <sup>1</sup> Der Verwalter vertritt in allen Angelegenheiten der gemeinschaftlichen Verwaltung, die in den Bereich seiner gesetzlichen Aufgaben fallen, sowohl die Gemeinschaft als auch die Stockwerkeigentümer nach aussen.
 
@@ -7779,17 +7770,17 @@ Die Gemeinschaft hat für die auf die letzten drei Jahre entfallenden Beitragsfo
 
 <sup>3</sup> An die Stockwerkeigentümer insgesamt gerichtete Erklärungen, Aufforderungen, Urteile und Verfügungen können durch Zustellung an den Verwalter an seinem Wohnsitz oder am Ort der gelegenen Sache wirksam mitgeteilt werden.
 
-#### Zwanzigster Titel: Das Fahrniseigentum
+### Zwanzigster Titel: Das Fahrniseigentum
 
-##### A. Gegenstand
+#### A. Gegenstand
 
-###### Art. 713
+##### Art. 713
 
 Gegenstand des Fahrniseigentums sind die ihrer Natur nach beweglichen körperlichen Sachen sowie die Naturkräfte, die der rechtlichen Herrschaft unterworfen werden können und nicht zu den Grundstücken gehören.
 
-##### B. Erwerbsarten
+#### B. Erwerbsarten
 
-###### I. Übertragung
+##### I. Übertragung
 
 ###### 1. Besitzübergang
 
@@ -7815,7 +7806,7 @@ Gegenstand des Fahrniseigentums sind die ihrer Natur nach beweglichen körperlic
 
 Gegenstände, die mit Eigentumsvorbehalt übertragen worden sind, kann der Eigentümer nur unter der Bedingung zurückverlangen, dass er die vom Erwerber geleisteten Abzahlungen unter Abzug eines angemessenen Mietzinses und einer Entschädigung für Abnützung zurückerstattet.
 
-###### 3. Erwerb <br>ohne Besitz
+###### 3. Erwerb ohne Besitz
 
 ###### Art. 717
 
@@ -7823,15 +7814,15 @@ Gegenstände, die mit Eigentumsvorbehalt übertragen worden sind, kann der Eigen
 
 <sup>2</sup> Das Gericht entscheidet hierüber nach seinem Ermessen.
 
-###### II. Aneignung
+##### II. Aneignung
 
-###### 1. Herrenlose <br>Sachen
+###### 1. Herrenlose Sachen
 
 ###### Art. 718
 
 Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem Willen, ihr Eigentümer zu werden, in Besitz nimmt.
 
-###### 2. Herrenlos <br>werdende Tiere
+###### 2. Herrenlos werdende Tiere
 
 ###### Art. 719
 
@@ -7841,11 +7832,13 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>3</sup> Bienenschwärme werden dadurch, dass sie auf fremden Boden gelangen, nicht herrenlos.
 
-###### III. Fund
+##### III. Fund
 
-###### 1. Bekanntmachung, <br>Nachfrage
+###### 1. Bekanntmachung, Nachfrage
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen[^a_im_allgemeinen-3]
+
+[^a_im_allgemeinen-3]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806). 
 
 ###### Art. 720
 
@@ -7857,13 +7850,13 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 ###### b. Bei Tieren
 
-###### Art. 720*a*[^art_720a-1]
+###### Art. 720a[^art_720a-1]
 
 <sup>1</sup> Wer ein verlorenes Tier findet, hat unter Vorbehalt von Artikel 720 Absatz 3 den Eigentümer davon zu benachrichtigen und, wenn er ihn nicht kennt, den Fund anzuzeigen.
 
 <sup>2</sup> Die Kantone bezeichnen die Stelle, welcher der Fund anzuzeigen ist.
 
-[^art_720a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806). Abs. 2 wird auf den 1. April 2004 in Kraft gesetzt.
+[^art_720a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806). Abs. 2 wird auf den 1. April 2004 in Kraft gesetzt. 
 
 ###### 2. Aufbewahrung, Versteigerung
 
@@ -7875,7 +7868,7 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>3</sup> Der Steigerungserlös tritt an die Stelle der Sache.
 
-###### 3. Eigentumserwerb, <br>Herausgabe
+###### 3. Eigentumserwerb, Herausgabe
 
 ###### Art. 722
 
@@ -7889,8 +7882,8 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>3</sup> Bei Fund in einem bewohnten Hause oder in einer dem öffentlichen Gebrauch oder Verkehr dienenden Anstalt wird der Hausherr, der Mieter oder die Anstalt als Finder betrachtet, hat aber keinen Finderlohn zu beanspruchen.
 
-[^art_722-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
-[^art_722-2]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+[^art_722-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806). 
+[^art_722-2]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806). 
 
 ###### 4. Schatz
 
@@ -7902,7 +7895,7 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>3</sup> Der Finder hat Anspruch auf eine angemessene Vergütung, die jedoch die Hälfte des Wertes des Schatzes nicht übersteigen darf.
 
-###### 5. Wissenschaftliche <br>Gegenstände
+###### 5. Wissenschaftliche Gegenstände
 
 ###### Art. 724
 
@@ -7912,7 +7905,7 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>3</sup> Der Finder und im Falle des Schatzes auch der Eigentümer haben Anspruch auf eine angemessene Vergütung, die jedoch den Wert der Gegenstände nicht übersteigen soll.
 
-###### IV. Zuführung
+##### IV. Zuführung
 
 ###### Art. 725
 
@@ -7920,7 +7913,7 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>2</sup> Fliegt ein Bienenschwarm in einen fremden bevölkerten Bienenstock, so fällt er ohne Entschädigungspflicht dem Eigentümer dieses Stockes zu.
 
-###### V. Verarbeitung
+##### V. Verarbeitung
 
 ###### Art. 726
 
@@ -7930,7 +7923,7 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>3</sup> Vorbehalten bleiben die Ansprüche auf Schadenersatz und aus Bereicherung.
 
-###### VI. Verbindung und Vermischung
+##### VI. Verbindung und Vermischung
 
 ###### Art. 727
 
@@ -7940,7 +7933,7 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>3</sup> Vorbehalten bleiben die Ansprüche auf Schadenersatz und aus Bereicherung.
 
-###### VII. Ersitzung
+##### VII. Ersitzung
 
 ###### Art. 728
 
@@ -7952,21 +7945,17 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>3</sup> Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitzung finden die Vorschriften über die Verjährung von Forderungen entsprechende Anwendung.
 
-[^art_728-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+[^art_728-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806). 
 
-##### C. Verlust
+#### C. Verlust
 
-###### Art. 729
+##### Art. 729
 
 Das Fahrniseigentum geht, trotz Verlust des Besitzes, erst dadurch unter, dass der Eigentümer sein Recht aufgibt, oder dass in der Folge ein anderer das Eigentum erwirbt.
 
-### Zweite Abteilung: Die beschränkten dinglichen Rechte
+#### Zweite Abteilung: Die beschränkten dinglichen Rechte Einundzwanzigster Titel: Die Dienstbarkeiten und Grundlasten Erster Abschnitt: Die Grunddienstbarkeiten 
 
-#### Einundzwanzigster Titel: <br>Die Dienstbarkeiten und Grundlasten
-
-##### Erster Abschnitt: Die Grunddienstbarkeiten
-
-###### A. Gegenstand
+##### A. Gegenstand
 
 ###### Art. 730
 
@@ -7974,7 +7963,7 @@ Das Fahrniseigentum geht, trotz Verlust des Besitzes, erst dadurch unter, dass d
 
 <sup>2</sup> Eine Verpflichtung zur Vornahme von Handlungen kann mit der Grunddienstbarkeit nur nebensächlich verbunden sein.
 
-###### B. Errichtung <br>und Untergang
+##### B. Errichtung und Untergang
 
 ###### I. Errichtung
 
@@ -7994,7 +7983,7 @@ Das Fahrniseigentum geht, trotz Verlust des Besitzes, erst dadurch unter, dass d
 
 Der Vertrag über Errichtung einer Grunddienstbarkeit bedarf zu seiner Gültigkeit der schriftlichen Form.
 
-###### 3. Errichtung <br>zu eigenen <br>Lasten
+###### 3. Errichtung zu eigenen
 
 ###### Art. 733
 
@@ -8016,7 +8005,7 @@ Jede Grunddienstbarkeit geht unter mit der Löschung des Eintrages sowie mit dem
 
 <sup>2</sup> Solange die Löschung nicht erfolgt ist, bleibt die Dienstbarkeit als dingliches Recht bestehen.
 
-###### 3. Ablösung durch das <br>Gericht
+###### 3. Ablösung durch das Gericht
 
 ###### Art. 736
 
@@ -8024,7 +8013,7 @@ Jede Grunddienstbarkeit geht unter mit der Löschung des Eintrages sowie mit dem
 
 <sup>2</sup> Ist ein Interesse des Berechtigten zwar noch vorhanden, aber im Vergleich zur Belastung von unverhältnismässig geringer Bedeutung, so kann die Dienstbarkeit gegen Entschädigung ganz oder teilweise abgelöst werden.
 
-###### C. Inhalt
+##### C. Inhalt
 
 ###### I. Umfang
 
@@ -8038,7 +8027,7 @@ Jede Grunddienstbarkeit geht unter mit der Löschung des Eintrages sowie mit dem
 
 <sup>3</sup> Der Belastete darf nichts vornehmen, was die Ausübung der Dienstbarkeit verhindert oder erschwert.
 
-###### 2. Nach <br>dem Eintrag
+###### 2. Nach dem Eintrag
 
 ###### Art. 738
 
@@ -8052,13 +8041,13 @@ Jede Grunddienstbarkeit geht unter mit der Löschung des Eintrages sowie mit dem
 
 Ändern sich die Bedürfnisse des berechtigten Grundstückes, so darf dem Verpflichteten eine Mehrbelastung nicht zugemutet werden.
 
-###### 4. Nach <br>kantonalem <br>Recht und <br>Ortsgebrauch
+###### 4. Nach kantonalem Recht und Ortsgebrauch
 
 ###### Art. 740
 
 Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterweg, Holzweg, ferner der Weiderechte, Holzungsrechte, Tränkerechte, Wässerungsrechte u. dgl. wird, soweit sie für den einzelnen Fall nicht geordnet sind, durch das kantonale Recht und den Ortsgebrauch bestimmt.
 
-###### II. Last des <br>Unterhaltes
+###### II. Last des Unterhaltes
 
 ###### Art. 741
 
@@ -8066,7 +8055,7 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 <sup>2</sup> Dient die Vorrichtung auch den Interessen des Belasteten, so tragen beide die Last des Unterhaltes nach Verhältnis ihrer Interessen.
 
-###### III. Veränderungen der <br>Belastung
+###### III. Veränderungen der Belastung
 
 ###### 1. Verlegung
 
@@ -8090,7 +8079,7 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 <sup>3</sup> Der Grundbuchverwalter teilt dem Berechtigten das Begehren mit und nimmt die Löschung vor, wenn dieser binnen Monatsfrist nicht Einspruch erhebt.
 
-###### b. Des belasteten <br>Grundstückes
+###### b. Des belasteten Grundstückes
 
 ###### Art. 744
 
@@ -8100,9 +8089,9 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 <sup>3</sup> Der Grundbuchverwalter teilt dem Berechtigen das Begehren mit und nimmt die Löschung vor, wenn dieser binnen Monatsfrist nicht Einspruch erhebt.
 
-##### Zweiter Abschnitt: <br>Nutzniessung und andere Dienstbarkeiten
+#### Zweiter Abschnitt: Nutzniessung und andere Dienstbarkeiten 
 
-###### A. Nutzniessung
+##### A. Nutzniessung
 
 ###### I. Gegenstand
 
@@ -8114,19 +8103,19 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 <sup>3</sup> Die Ausübung der Nutzniessung an einem Grundstück kann auf einen bestimmten Teil eines Gebäudes oder auf einen bestimmten Teil des Grundstücks beschränkt werden.[^art_745-1]
 
-[^art_745-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4121 4122; BBl 2002 4721).
+[^art_745-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4121 4122; BBl 2002 4721). 
 
 ###### II. Entstehung
 
 ###### 1. Im allgemeinen
+
+###### 2. ...
 
 ###### Art. 746
 
 <sup>1</sup> Zur Bestellung einer Nutzniessung ist bei beweglichen Sachen oder Forderungen die Übertragung auf den Erwerber und bei Grundstücken die Eintragung in das Grundbuch erforderlich.
 
 <sup>2</sup> Für den Erwerb bei beweglichen Sachen und bei Grundstücken sowie für die Eintragung gelten, soweit es nicht anders geordnet ist, die Bestimmungen über das Eigentum.
-
-###### 2. ...
 
 ###### Art. 747[^art_747-1]
 
@@ -8152,7 +8141,7 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 <sup>2</sup> Sie kann jedoch für diese höchstens 100 Jahre dauern.
 
-###### 3. Ersatz bei <br>Untergang
+###### 3. Ersatz bei Untergang
 
 ###### Art. 750
 
@@ -8188,7 +8177,7 @@ Ist die Nutzniessung beendigt, so hat der Besitzer dem Eigentümer den Gegenstan
 
 <sup>2</sup> Vorrichtungen, die er erstellt hat, für die ihm aber der Eigentümer keinen Ersatz leisten will, kann er wegnehmen, ist aber verpflichtet, den vorigen Stand wieder herzustellen.
 
-###### 5. Verjährung <br>der Ersatzansprüche
+###### 5. Verjährung der Ersatzansprüche
 
 ###### Art. 754
 
@@ -8196,7 +8185,7 @@ Die Ersatzansprüche des Eigentümers wegen Veränderung oder Wertverminderung d
 
 ###### IV. Inhalt
 
-###### 1. Rechte des <br>Nutzniessers
+###### 1. Rechte des Nutzniessers
 
 ###### a. Im allgemeinen
 
@@ -8208,7 +8197,7 @@ Die Ersatzansprüche des Eigentümers wegen Veränderung oder Wertverminderung d
 
 <sup>3</sup> Bei der Ausübung dieses Rechtes hat er nach den Regeln einer sorgfältigen Wirtschaft zu verfahren.
 
-###### b. Natürliche <br>Früchte
+###### b. Natürliche Früchte
 
 ###### Art. 756
 
@@ -8232,7 +8221,7 @@ Zinse von Nutzniessungskapitalien und andere periodische Leistungen gehören dem
 
 <sup>2</sup> Der Eigentümer ist befugt, seine Rechte diesem gegenüber unmittelbar geltend zu machen.
 
-###### 2. Rechte des <br>Eigentümers
+###### 2. Rechte des Eigentümers
 
 ###### a. Aufsicht
 
@@ -8250,7 +8239,7 @@ Der Eigentümer kann gegen jeden widerrechtlichen oder der Sache nicht angemesse
 
 <sup>3</sup> Für die Sicherstellung bei Wertpapieren genügt deren Hinterlegung.
 
-###### c. Sicherstellung bei Schenkung <br>und gesetzlicher <br>Nutzniessung
+###### c. Sicherstellung bei Schenkung und gesetzlicher Nutzniessung
 
 ###### Art. 761
 
@@ -8258,7 +8247,7 @@ Der Eigentümer kann gegen jeden widerrechtlichen oder der Sache nicht angemesse
 
 <sup>2</sup> Bei der gesetzlichen Nutzniessung steht der Anspruch unter der besondern Ordnung des Rechtsverhältnisses.
 
-###### d. Folge der <br>Nichtleistung <br>der Sicherheit
+###### d. Folge der Nichtleistung der Sicherheit
 
 ###### Art. 762
 
@@ -8272,7 +8261,7 @@ Der Eigentümer und der Nutzniesser haben das Recht, jederzeit zu verlangen, das
 
 ###### 4. Lasten
 
-###### a. Erhaltung <br>der Sache
+###### a. Erhaltung der Sache
 
 ###### Art. 764
 
@@ -8282,7 +8271,7 @@ Der Eigentümer und der Nutzniesser haben das Recht, jederzeit zu verlangen, das
 
 <sup>3</sup> Schafft der Eigentümer nicht Abhilfe, so ist der Nutzniesser befugt, auf Kosten des Eigentümers sich selbst zu helfen.
 
-###### b. Unterhalt <br>und Bewirtschaftung
+###### b. Unterhalt und Bewirtschaftung
 
 ###### Art. 765
 
@@ -8306,7 +8295,7 @@ Steht ein Vermögen in Nutzniessung, so hat der Nutzniesser die Kapitalschulden 
 
 <sup>2</sup> Die Versicherungsprämien hat in diesem Falle, sowie wenn eine bereits versicherte Sache in Nutzniessung kommt, für die Zeit seiner Nutzniessung der Nutzniesser zu tragen.
 
-###### V. Besondere <br>Fälle
+###### V. Besondere Fälle
 
 ###### 1. Grundstücke
 
@@ -8376,7 +8365,7 @@ Auf die Nutzniessung an Gegenständen, deren Nutzung in der Gewinnung von Bodenb
 
 <sup>3</sup> Sowohl der Gläubiger als der Nutzniesser haben Anspruch auf sichere und zinstragende Neuanlage der Kapitalien.
 
-###### c. Recht auf <br>Abtretung
+###### c. Recht auf Abtretung
 
 ###### Art. 775
 
@@ -8386,7 +8375,7 @@ Auf die Nutzniessung an Gegenständen, deren Nutzung in der Gewinnung von Bodenb
 
 <sup>3</sup> Der Übergang erfolgt, wenn kein Verzicht vorliegt, erst mit der Sicherstellung.
 
-###### B. Wohnrecht
+##### B. Wohnrecht
 
 ###### I. Im allgemeinen
 
@@ -8416,9 +8405,9 @@ Auf die Nutzniessung an Gegenständen, deren Nutzung in der Gewinnung von Bodenb
 
 <sup>2</sup> Hat er nur ein Mitbenutzungsrecht, so fallen die Unterhaltskosten dem Eigentümer zu.
 
-###### C. Baurecht
+##### C. Baurecht
 
-###### I. Gegenstand <br>und Aufnahme <br>in das Grundbuch
+###### I. Gegenstand und Aufnahme
 
 ###### Art. 779
 
@@ -8430,33 +8419,33 @@ Auf die Nutzniessung an Gegenständen, deren Nutzung in der Gewinnung von Bodenb
 
 ###### II. Vertrag
 
-###### Art. 779*a*[^art_779a-1]
+###### Art. 779a[^art_779a-1]
 
 Der Vertrag über die Begründung eines selbständigen und dauernden Baurechtes bedarf zu seiner Gültigkeit der öffentlichen Beurkundung.
 
-[^art_779a-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969).
+[^art_779a-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969). 
 
-###### III. Inhalt <br>und Umfang
+###### III. Inhalt und Umfang
 
-###### Art. 779*b*[^art_779b-1]
+###### Art. 779b[^art_779b-1]
 
 Die vertraglichen Bestimmungen über den Inhalt und Umfang des Baurechtes, wie namentlich über Lage, Gestalt, Ausdehnung und Zweck der Bauten sowie über die Benutzung nicht überbauter Flächen, die mit seiner Ausübung in Anspruch genommen werden, sind für jeden Erwerber des Baurechtes und des belasteten Grundstückes verbindlich.
 
-[^art_779b-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969).
+[^art_779b-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969). 
 
-###### IV. Folgen <br>des Ablaufs <br>der Dauer
+###### IV. Folgen des Ablaufs der Dauer
 
 ###### 1. Heimfall
 
-###### Art. 779*c*[^art_779c-1]
+###### Art. 779c[^art_779c-1]
 
 Geht das Baurecht unter, so fallen die bestehenden Bauwerke dem Grundeigentümer heim, indem sie zu Bestandteilen seines Grundstückes werden.
 
-[^art_779c-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969).
+[^art_779c-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969). 
 
 ###### 2. Entschädigung
 
-###### Art. 779*d*[^art_779d-1]
+###### Art. 779d [^art_779d-1]
 
 <sup>1</sup> Der Grundeigentümer hat dem bisherigen Bauberechtigten für die heimfallenden Bauwerke eine angemessene Entschädigung zu leisten, die jedoch den Gläubigern, denen das Baurecht verpfändet war, für ihre noch bestehenden Forderungen haftet und ohne ihre Zustimmung dem bisherigen Bauberechtigten nicht ausbezahlt werden darf.
 
@@ -8464,77 +8453,77 @@ Geht das Baurecht unter, so fallen die bestehenden Bauwerke dem Grundeigentümer
 
 <sup>3</sup> Die Eintragung muss spätestens drei Monate nach dem Untergang des Baurechtes erfolgen.
 
-[^art_779d-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969).
+[^art_779d-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969). 
 
 ###### 3. Vereinbarungen
 
-###### Art. 779*e*[^art_779e-1]
+###### Art. 779e[^art_779e-1]
 
 Über die Höhe der Entschädigung und das Verfahren zu ihrer Festsetzung sowie über die Aufhebung der Entschädigungspflicht und über die Wiederherstellung des ursprünglichen Zustandes der Liegenschaft können Vereinbarungen in der Form, die für die Begründung des Baurechtes vorgeschrieben ist, getroffen und im Grundbuch vorgemerkt werden.
 
-[^art_779e-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969).
+[^art_779e-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969). 
 
 ###### V. Vorzeitiger Heimfall
 
 ###### 1. Voraussetzungen
 
-###### Art. 779*f*[^art_779f-1]
+###### Art. 779f[^art_779f-1]
 
 Wenn der Bauberechtigte in grober Weise sein dingliches Recht überschreitet oder vertragliche Verpflichtungen verletzt, so kann der Grundeigentümer den vorzeitigen Heimfall herbeiführen, indem er die Übertragung des Baurechts mit allen Rechten und Lasten auf sich selber verlangt.
 
-[^art_779f-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969).
+[^art_779f-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969). 
 
-###### 2. Ausübung <br>des Heimfallsrechtes
+###### 2. Ausübung des Heimfallsrechtes
 
-###### Art. 779*g*[^art_779g-1]
+###### Art. 779g[^art_779g-1]
 
 <sup>1</sup> Das Heimfallsrecht kann nur ausgeübt werden, wenn für die heimfallenden Bauwerke eine angemessene Entschädigung geleistet wird, bei deren Bemessung das schuldhafte Verhalten des Bauberechtigten als Herabsetzungsgrund berücksichtigt werden kann.
 
 <sup>2</sup> Die Übertragung des Baurechtes auf den Grundeigentümer erfolgt erst, wenn die Entschädigung bezahlt oder sichergestellt ist.
 
-[^art_779g-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969).
+[^art_779g-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969). 
 
-###### 3. Andere <br>Anwendungsfälle
+###### 3. Andere Anwendungsfälle
 
-###### Art. 779*h*[^art_779h-1]
+###### Art. 779h[^art_779h-1]
 
 Den Vorschriften über die Ausübung des Heimfallsrechtes unterliegt jedes Recht, das sich der Grundeigentümer zur vorzeitigen Aufhebung oder Rückübertragung des Baurechtes wegen Pflichtverletzung des Bauberechtigten vorbehalten hat.
 
-[^art_779h-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969).
+[^art_779h-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969). 
 
-###### VI. Haftung <br>für den Baurechtszins
+###### VI. Haftung für den Baurechtszins
 
-###### 1. Anspruch <br>auf Errichtung <br>eines Pfandrechts
+###### 1. Anspruch auf Errichtung
 
-###### Art. 779*i*[^art_779i-1]
+###### Art. 779i[^art_779i-1]
 
 <sup>1</sup> Zur Sicherung des Baurechtszinses hat der Grundeigentümer gegenüber dem jeweiligen Bauberechtigten Anspruch auf Errichtung eines Pfandrechtes an dem in das Grundbuch aufgenommenen Baurecht im Höchstbetrag von drei Jahresleistungen.
 
 <sup>2</sup> Ist die Gegenleistung nicht in gleichmässigen Jahresleistungen festgesetzt, so besteht der Anspruch auf das gesetzliche Pfandrecht für den Betrag, der bei gleichmässiger Verteilung auf drei Jahre entfällt.
 
-[^art_779i-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969).
+[^art_779i-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969). 
 
 ###### 2. Eintragung
 
-###### Art. 779*k*[^art_779k-1]
+###### Art. 779k[^art_779k-1]
 
 <sup>1</sup> Das Pfandrecht kann jederzeit eingetragen werden, solange das Baurecht besteht, und ist von der Löschung im Zwangsverwertungsverfahren ausgenommen.
 
 <sup>2</sup> Im Übrigen sind die Bestimmungen über die Errichtung des Bauhandwerkerpfandrechtes sinngemäss anwendbar.
 
-[^art_779k-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969).
+[^art_779k-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969). 
 
 ###### VII. Höchstdauer
 
-###### Art. 779*l*[^art_779l-1]
+###### Art. 779l [^art_779l-1]
 
 <sup>1</sup> Das Baurecht kann als selbständiges Recht auf höchstens 100 Jahre begründet werden.
 
 <sup>2</sup> Es kann jederzeit in der für die Begründung vorgeschriebenen Form auf eine neue Dauer von höchstens 100 Jahren verlängert werden, doch ist eine zum voraus eingegangene Verpflichtung hiezu nicht verbindlich.
 
-[^art_779l-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969).
+[^art_779l-1]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969). 
 
-###### D. Quellenrecht
+##### D. Quellenrecht
 
 ###### Art. 780
 
@@ -8544,7 +8533,7 @@ Den Vorschriften über die Ausübung des Heimfallsrechtes unterliegt jedes Recht
 
 <sup>3</sup> Ist das Quellenrecht selbständig und dauernd, so kann es als Grundstück in das Grundbuch aufgenommen werden.
 
-###### E. Andere <br>Dienstbarkeiten
+##### E. Andere Dienstbarkeiten
 
 ###### Art. 781
 
@@ -8554,9 +8543,9 @@ Den Vorschriften über die Ausübung des Heimfallsrechtes unterliegt jedes Recht
 
 <sup>3</sup> Im Übrigen stehen sie unter den Bestimmungen über die Grunddienstbarkeiten.
 
-##### Dritter Abschnitt: Die Grundlasten
+#### Dritter Abschnitt: Die Grundlasten
 
-###### A. Gegenstand
+##### A. Gegenstand
 
 ###### Art. 782
 
@@ -8566,11 +8555,11 @@ Den Vorschriften über die Ausübung des Heimfallsrechtes unterliegt jedes Recht
 
 <sup>3</sup> Unter Vorbehalt der Gült und der öffentlich-rechtlichen Grundlasten kann eine Grundlast nur eine Leistung zum Inhalt haben, die sich entweder aus der wirtschaftlichen Natur des belasteten Grundstückes ergibt, oder die für die wirtschaftlichen Bedürfnisse eines berechtigten Grundstückes bestimmt ist.
 
-###### B. Errichtung <br>und Untergang
+##### B. Errichtung und Untergang
 
 ###### I. Errichtung
 
-###### 1. Eintragung <br>und Erwerbsart
+###### 1. Eintragung und Erwerbsart
 
 ###### Art. 783
 
@@ -8606,7 +8595,7 @@ Wird eine Grundlast zum Zwecke der Sicherung einer Geldforderung begründet, so 
 
 ###### 2. Ablösung
 
-###### a. Durch den <br>Gläubiger
+###### a. Durch den Gläubiger
 
 ###### Art. 787
 
@@ -8643,7 +8632,7 @@ Die Ablösung erfolgt um den Betrag, der im Grundbuch als Gesamtwert der Grundla
 
 <sup>2</sup> Die einzelne Leistung unterliegt der Verjährung von dem Zeitpunkte an, da sie zur persönlichen Schuld des Pflichtigen wird.
 
-###### C. Inhalt
+##### C. Inhalt
 
 ###### I. Gläubigerrecht
 
@@ -8661,13 +8650,11 @@ Die Ablösung erfolgt um den Betrag, der im Grundbuch als Gesamtwert der Grundla
 
 <sup>2</sup> Wird das belastete Grundstück zerstückelt, so treten für die Grundlast die gleichen Folgen ein wie bei der Gült.
 
-#### Zweiundzwanzigster Titel: Das Grundpfand
+### Zweiundzwanzigster Titel: Das Grundpfand Erster Abschnitt: Allgemeine Bestimmungen 
 
-##### Erster Abschnitt: Allgemeine Bestimmungen
+#### A. Voraussetzungen
 
-###### A. Voraussetzungen
-
-###### I. Arten
+##### I. Arten
 
 ###### Art. 793
 
@@ -8675,7 +8662,7 @@ Die Ablösung erfolgt um den Betrag, der im Grundbuch als Gesamtwert der Grundla
 
 <sup>2</sup> Die Bestellung anderer Arten des Grundpfandes ist nicht gestattet.
 
-###### II. Gestalt <br>der Forderung
+##### II. Gestalt der Forderung
 
 ###### 1. Betrag
 
@@ -8693,9 +8680,9 @@ Die Ablösung erfolgt um den Betrag, der im Grundbuch als Gesamtwert der Grundla
 
 <sup>2</sup> Die kantonale Gesetzgebung kann den Höchstbetrag des Zinsfusses bestimmen, der für Forderungen zulässig ist, für die ein Grundstück zu Pfand gesetzt wird.
 
-###### III. Grundstück
+##### III. Grundstück
 
-###### 1. Verpfändbarkeit
+###### 1. Verpfändbar-
 
 ###### Art. 796
 
@@ -8705,7 +8692,7 @@ Die Ablösung erfolgt um den Betrag, der im Grundbuch als Gesamtwert der Grundla
 
 ###### 2. Bestimmtheit
 
-###### a. Bei einem <br>Grundstück
+###### a. Bei einem Grundstück
 
 ###### Art. 797
 
@@ -8725,16 +8712,16 @@ Die Ablösung erfolgt um den Betrag, der im Grundbuch als Gesamtwert der Grundla
 
 ###### 3. Landwirtschaftliche Grundstücke
 
-###### Art. 798*a*[^art_798a-1]
+###### Art. 798a[^art_798a-1]
 
 Für die Verpfändung von landwirtschaftlichen Grundstücken gilt zudem das Bundesgesetz vom 4. Oktober 1991[^art_798a-2] über das bäuerliche Bodenrecht.
 
-[^art_798a-1]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11).
+[^art_798a-1]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11). 
 [^art_798a-2]: SR 211.412.11
 
-###### B. Errichtung <br>und Untergang
+#### B. Errichtung und Untergang
 
-###### I. Errichtung
+##### I. Errichtung
 
 ###### 1. Eintragung
 
@@ -8744,7 +8731,7 @@ Für die Verpfändung von landwirtschaftlichen Grundstücken gilt zudem das Bund
 
 <sup>2</sup> Der Vertrag auf Errichtung eines Grundpfandes bedarf zu seiner Verbindlichkeit der öffentlichen Beurkundung.
 
-###### 2. Bei gemeinschaftlichem <br>Eigentum
+###### 2. Bei gemeinschaftlichem Eigentum
 
 ###### Art. 800
 
@@ -8752,7 +8739,7 @@ Für die Verpfändung von landwirtschaftlichen Grundstücken gilt zudem das Bund
 
 <sup>2</sup> Steht ein Grundstück in Gesamteigentum, so kann es nur insgesamt und im Namen aller Eigentümer verpfändet werden.
 
-###### II. Untergang
+##### II. Untergang
 
 ###### Art. 801
 
@@ -8760,9 +8747,9 @@ Für die Verpfändung von landwirtschaftlichen Grundstücken gilt zudem das Bund
 
 <sup>2</sup> Der Untergang infolge von Enteignung steht unter dem Enteignungsrecht des Bundes und der Kantone.
 
-###### III. Grundpfänder bei Güterzusammenlegung
+##### III. Grundpfänder bei Güterzusammenlegung
 
-###### 1. Verlegung <br>der Pfandrechte
+###### 1. Verlegung der Pfandrechte
 
 ###### Art. 802
 
@@ -8770,13 +8757,13 @@ Für die Verpfändung von landwirtschaftlichen Grundstücken gilt zudem das Bund
 
 <sup>2</sup> Tritt ein Grundstück an die Stelle von mehreren einzelnen, die für verschiedene Forderungen verpfändet oder von denen nicht alle belastet sind, so werden die Pfandrechte unter tunlichster Wahrung ihres bisherigen Ranges auf das Grundstück in seinem neuen Umfange gelegt.
 
-###### 2. Kündigung <br>durch den <br>Schuldner
+###### 2. Kündigung durch den Schuldner
 
 ###### Art. 803
 
 Der Schuldner ist befugt, Pfandrechte auf Grundstücken, die in eine Güterzusammenlegung einbezogen sind, auf den Zeitpunkt der Durchführung dieser Unternehmung mit einer Kündigungsfrist von drei Monaten abzulösen.
 
-###### 3. Entschädigung <br>in Geld
+###### 3. Entschädigung in Geld
 
 ###### Art. 804
 
@@ -8784,9 +8771,9 @@ Der Schuldner ist befugt, Pfandrechte auf Grundstücken, die in eine Güterzusam
 
 <sup>2</sup> An den Schuldner dürfen solche Beträge ohne Zustimmung der Gläubiger nicht ausbezahlt werden, sobald sie mehr als den zwanzigsten Teil der Pfandforderung betragen, oder sobald das neue Grundstück nicht mehr hinreichende Sicherheit darbietet.
 
-###### C. Wirkung
+#### C. Wirkung
 
-###### I. Umfang der <br>Pfandhaft
+##### I. Umfang der Pfandhaft
 
 ###### Art. 805
 
@@ -8796,7 +8783,7 @@ Der Schuldner ist befugt, Pfandrechte auf Grundstücken, die in eine Güterzusam
 
 <sup>3</sup> Vorbehalten bleiben die Rechte Dritter an der Zugehör.
 
-###### II. Miet- und <br>Pachtzinse
+##### II. Miet- und Pachtzinse
 
 ###### Art. 806
 
@@ -8806,13 +8793,13 @@ Der Schuldner ist befugt, Pfandrechte auf Grundstücken, die in eine Güterzusam
 
 <sup>3</sup> Rechtsgeschäfte des Grundeigentümers über noch nicht verfallene Miet- oder Pachtzinsforderungen sowie die Pfändung durch andere Gläubiger sind gegenüber einem Grundpfandgläubiger, der vor der Fälligkeit der Zinsforderung Betreibung auf Verwertung des Unterpfandes angehoben hat, nicht wirksam.
 
-###### III. Verjährung
+##### III. Verjährung
 
 ###### Art. 807
 
 Forderungen, für die ein Grundpfand eingetragen ist, unterliegen keiner Verjährung.
 
-###### IV. Sicherungsbefugnisse
+##### IV. Sicherungsbefugnisse
 
 ###### 1. Massregeln bei Wertverminderung
 
@@ -8826,7 +8813,7 @@ Forderungen, für die ein Grundpfand eingetragen ist, unterliegen keiner Verjäh
 
 <sup>3</sup> Für die Kosten der Vorkehrungen kann er vom Eigentümer Ersatz verlangen und hat dafür an dem Grundstück ohne Eintragung in das Grundbuch ein Pfandrecht, das jeder eingetragenen Belastung vorgeht.
 
-###### b. Sicherung, Wiederherstellung, <br>Abzahlung
+###### b. Sicherung, Wiederherstellung, Abzahlung
 
 ###### Art. 809
 
@@ -8844,13 +8831,13 @@ Forderungen, für die ein Grundpfand eingetragen ist, unterliegen keiner Verjäh
 
 <sup>2</sup> Der Gläubiger kann jedoch Vorkehrungen zur Beseitigung oder Abwehr der Wertverminderung treffen und hat für deren Kosten an dem Grundstück ohne Schuldpflicht des Eigentümers und ohne Eintragung in das Grundbuch ein Pfandrecht, das jeder eingetragenen Belastung vorgeht.
 
-###### 3. Abtrennung <br>kleiner Stücke
+###### 3. Abtrennung kleiner Stücke
 
 ###### Art. 811
 
 Wird ein Teil des Grundstückes, der auf weniger als den zwanzigsten Teil der Pfandforderung zu werten ist, veräussert, so kann der Gläubiger die Entlassung dieses Stückes aus der Pfandhaft nicht verweigern, sobald eine verhältnismässige Abzahlung geleistet wird oder der Rest des Grundstückes ihm hinreichende Sicherheit bietet.
 
-###### V. Weitere <br>Belastung
+##### V. Weitere Belastung
 
 ###### Art. 812
 
@@ -8860,7 +8847,7 @@ Wird ein Teil des Grundstückes, der auf weniger als den zwanzigsten Teil der Pf
 
 <sup>3</sup> Der aus der Dienstbarkeit oder Grundlast Berechtigte hat jedoch gegenüber nachfolgenden Eingetragenen für den Wert der Belastung Anspruch auf vorgängige Befriedigung aus dem Erlöse.
 
-###### VI. Pfandstelle
+##### VI. Pfandstelle
 
 ###### 1. Wirkung der Pfandstellen
 
@@ -8870,7 +8857,7 @@ Wird ein Teil des Grundstückes, der auf weniger als den zwanzigsten Teil der Pf
 
 <sup>2</sup> Grundpfandrechte können in zweitem oder beliebigem Rang errichtet werden, sobald ein bestimmter Betrag als Vorgang bei der Eintragung vorbehalten wird.
 
-###### 2. Pfandstellen <br>untereinander
+###### 2. Pfandstellen untereinander
 
 ###### Art. 814
 
@@ -8880,15 +8867,15 @@ Wird ein Teil des Grundstückes, der auf weniger als den zwanzigsten Teil der Pf
 
 <sup>3</sup> Vereinbarungen über das Nachrücken von Grundpfandgläubigern haben nur dann dingliche Wirkung, wenn sie vorgemerkt sind.
 
-###### 3. Leere <br>Pfandstellen
+###### 3. Leere Pfandstellen
 
 ###### Art. 815
 
 Ist ein Grundpfandrecht ohne Vorhandensein eines vorgehenden in späterem Rang errichtet, hat der Schuldner über einen vorgehenden Pfandtitel nicht verfügt, oder beträgt die vorgehende Forderung weniger, als eingetragen ist, so wird bei der Pfandverwertung der Erlös aus dem Pfande ohne Rücksicht auf die leeren Pfandstellen den wirklichen Pfandgläubigern nach ihrem Range zugewiesen.
 
-###### VII. Befriedigung aus dem Pfande
+##### VII. Befriedigung aus dem Pfande
 
-###### 1. Art der <br>Befriedigung
+###### 1. Art der Befriedigung
 
 ###### Art. 816
 
@@ -8898,7 +8885,7 @@ Ist ein Grundpfandrecht ohne Vorhandensein eines vorgehenden in späterem Rang e
 
 <sup>3</sup> Sind mehrere Grundstücke für die gleiche Forderung verpfändet, so ist die Betreibung auf Pfandverwertung gleichzeitig gegen alle zu richten, die Verwertung aber nach Anordnung des Betreibungsamtes nur soweit nötig durchzuführen.
 
-###### 2. Verteilung <br>des Erlöses
+###### 2. Verteilung des Erlöses
 
 ###### Art. 817
 
@@ -8906,7 +8893,7 @@ Ist ein Grundpfandrecht ohne Vorhandensein eines vorgehenden in späterem Rang e
 
 <sup>2</sup> Gläubiger gleichen Ranges haben unter sich Anspruch auf gleichmässige Befriedigung.
 
-###### 3. Umfang <br>der Sicherung
+###### 3. Umfang der Sicherung
 
 ###### Art. 818
 
@@ -8918,13 +8905,13 @@ Ist ein Grundpfandrecht ohne Vorhandensein eines vorgehenden in späterem Rang e
 
 <sup>2</sup> Der ursprünglich vereinbarte Zins darf nicht zum Nachteil nachgehender Grundpfandgläubiger über fünf vom Hundert erhöht werden.
 
-###### 4. Sicherung <br>für erhaltende Auslagen
+###### 4. Sicherung für erhaltende Auslagen
 
 ###### Art. 819
 
 Hat der Pfandgläubiger zur Erhaltung der Pfandsache notwendige Auslagen gemacht, insbesondere die vom Eigentümer geschuldeten Versicherungsprämien bezahlt, so kann er hiefür ohne Eintragung in das Grundbuch die gleiche Sicherung beanspruchen wie für seine Pfandforderung.
 
-###### VIII. Pfandrecht bei Bodenverbesserungen
+##### VIII. Pfandrecht bei Bodenverbesserungen
 
 ###### 1. Vorrang
 
@@ -8934,7 +8921,7 @@ Hat der Pfandgläubiger zur Erhaltung der Pfandsache notwendige Auslagen gemacht
 
 <sup>2</sup> Wird eine solche Bodenverbesserung ohne staatliche Subvention durchgeführt, so kann der Eigentümer dieses Pfandrecht für höchstens zwei Dritteile seines Kostenanteiles eintragen lassen.
 
-###### 2. Tilgung <br>der Schuld und <br>des Pfandrechtes
+###### 2. Tilgung der Schuld und des Pfandrechtes
 
 ###### Art. 821
 
@@ -8942,7 +8929,7 @@ Hat der Pfandgläubiger zur Erhaltung der Pfandsache notwendige Auslagen gemacht
 
 <sup>2</sup> Das Pfandrecht erlischt für die Forderung und für jede Annuität nach Ablauf von drei Jahren seit Eintritt der Fälligkeit, und es rücken die nachfolgenden Pfandgläubiger nach.
 
-###### IX. Anspruch <br>auf die <br>Versicherungssumme
+##### IX. Anspruch auf die Versicherungssumme
 
 ###### Art. 822
 
@@ -8952,7 +8939,7 @@ Hat der Pfandgläubiger zur Erhaltung der Pfandsache notwendige Auslagen gemacht
 
 <sup>3</sup> Im Übrigen bleiben die Vorschriften der Kantone über die Feuerversicherung vorbehalten.
 
-###### X. Vertretung <br>des Gläubigers
+##### X. Vertretung des Gläubigers
 
 ###### Art. 823
 
@@ -8960,9 +8947,9 @@ Hat der Pfandgläubiger zur Erhaltung der Pfandsache notwendige Auslagen gemacht
 
 <sup>2</sup> Zuständig ist die Vormundschaftsbehörde des Ortes, wo das Unterpfand liegt.
 
-##### Zweiter Abschnitt: Die Grundpfandverschreibung
+#### Zweiter Abschnitt: Die Grundpfandverschreibung
 
-###### A. Zweck <br>und Gestalt
+##### A. Zweck und Gestalt
 
 ###### Art. 824
 
@@ -8970,7 +8957,7 @@ Hat der Pfandgläubiger zur Erhaltung der Pfandsache notwendige Auslagen gemacht
 
 <sup>2</sup> Das verpfändete Grundstück braucht nicht Eigentum des Schuldners zu sein.
 
-###### B. Errichtung <br>und Untergang
+##### B. Errichtung und Untergang
 
 ###### I. Errichtung
 
@@ -8984,13 +8971,13 @@ Hat der Pfandgläubiger zur Erhaltung der Pfandsache notwendige Auslagen gemacht
 
 ###### II. Untergang
 
-###### 1. Recht auf <br>Löschung
+###### 1. Recht auf Löschung
 
 ###### Art. 826
 
 Ist die Forderung untergegangen, so kann der Eigentümer des belasteten Grundstückes vom Gläubiger verlangen dass er die Löschung des Eintrages bewillige.
 
-###### 2. Stellung des <br>Eigentümers
+###### 2. Stellung des Eigentümers
 
 ###### Art. 827
 
@@ -8998,7 +8985,7 @@ Ist die Forderung untergegangen, so kann der Eigentümer des belasteten Grundst�
 
 <sup>2</sup> Befriedigt er den Gläubiger, so geht das Forderungsrecht auf ihn über.
 
-###### 3. Einseitige <br>Ablösung
+###### 3. Einseitige Ablösung
 
 ###### a. Voraussetzung und Geltendmachung
 
@@ -9010,7 +8997,7 @@ Ist die Forderung untergegangen, so kann der Eigentümer des belasteten Grundst�
 
 <sup>3</sup> Der Ablösungsbetrag wird unter die Gläubiger nach ihrem Range verteilt.
 
-###### b. Öffentliche <br>Versteigerung
+###### b. Öffentliche Versteigerung
 
 ###### Art. 829
 
@@ -9020,7 +9007,7 @@ Ist die Forderung untergegangen, so kann der Eigentümer des belasteten Grundst�
 
 <sup>3</sup> Die Kosten der Versteigerung hat im Falle der Erzielung eines höheren Preises der Erwerber, andernfalls der Gläubiger, der sie verlangt hat, zu tragen.
 
-###### c. Amtliche <br>Schätzung
+###### c. Amtliche Schätzung
 
 ###### Art. 830
 
@@ -9032,7 +9019,7 @@ Das kantonale Recht kann an Stelle der öffentlichen Versteigerung eine amtliche
 
 Eine Kündigung der Forderung durch den Gläubiger ist gegenüber dem Eigentümer der Pfandsache, der nicht Schuldner ist, nur dann wirksam, wenn sie gegenüber Schuldner und Eigentümer erfolgt.
 
-###### C. Wirkung
+##### C. Wirkung
 
 ###### I. Eigentum und Schuldnerschaft
 
@@ -9054,7 +9041,7 @@ Eine Kündigung der Forderung durch den Gläubiger ist gegenüber dem Eigentüme
 
 <sup>3</sup> Haben die Erwerber die Schuldpflicht für die auf ihren Grundstücken lastenden Pfandforderungen übernommen, so wird der frühere Schuldner frei, wenn der Gläubiger diesem gegenüber nicht binnen Jahresfrist schriftlich erklärt, ihn beibehalten zu wollen.
 
-###### 3. Anzeige <br>der Schuldübernahme
+###### 3. Anzeige der Schuldübernahme
 
 ###### Art. 834
 
@@ -9068,15 +9055,15 @@ Eine Kündigung der Forderung durch den Gläubiger ist gegenüber dem Eigentüme
 
 Die Übertragung der Forderung, für die eine Grundpfandverschreibung errichtet ist, bedarf zu ihrer Gültigkeit keiner Eintragung in das Grundbuch.
 
-###### D. Gesetzliches Grundpfandrecht
+##### D. Gesetzliches Grundpfandrecht
 
-###### I. Ohne <br>Eintragung
+###### I. Ohne Eintragung
 
 ###### Art. 836
 
-Die gesetzlichen Pfandrechte des kantonalen Rechtes aus öffentlich-rechtlichen oder andern für die Grundeigentümer allgemein verbindlichen Verhältnissen bedürfen, wo es nicht anders geordnet ist, zu ihrer Gültigkeit keiner Eintragung.
+Die gesetzlichen Pfandrechte des kantonalen Rechtes aus öffentlichrechtlichen oder andern für die Grundeigentümer allgemein verbindlichen Verhältnissen bedürfen, wo es nicht anders geordnet ist, zu ihrer Gültigkeit keiner Eintragung.
 
-###### II. Mit <br>Eintragung
+###### II. Mit Eintragung
 
 ###### 1. Fälle
 
@@ -9090,13 +9077,13 @@ Die gesetzlichen Pfandrechte des kantonalen Rechtes aus öffentlich-rechtlichen 
 
 <sup>2</sup> Auf diese gesetzlichen Grundpfandrechte kann der Berechtigte nicht zum voraus Verzicht leisten.
 
-###### 2. Verkäufer, <br>Miterben und <br>Gemeinder
+###### 2. Verkäufer, Miterben und Gemeinder
 
 ###### Art. 838
 
 Die Eintragung des Pfandrechtes des Verkäufers, der Miterben oder Gemeinder muss spätestens drei Monate nach der Übertragung des Eigentums erfolgen.
 
-###### 3. Handwerker <br>und Unternehmer
+###### 3. Handwerker und Unternehmer
 
 ###### a. Eintragung
 
@@ -9124,11 +9111,11 @@ Gelangen mehrere gesetzliche Pfandrechte der Handwerker und Unternehmer zur Eint
 
 <sup>3</sup> Sobald der Beginn des Werkes auf Anzeige eines Berechtigten im Grundbuch angemerkt ist, dürfen bis zum Ablauf der Eintragungsfrist Pfandrechte nur als Grundpfandverschreibungen eingetragen werden.
 
-##### Dritter Abschnitt: Schuldbrief und Gült
+#### Dritter Abschnitt: Schuldbrief und Gült
 
-###### A. Schuldbrief
+##### A. Schuldbrief
 
-###### I. Zweck <br>und Gestalt
+###### I. Zweck
 
 ###### Art. 842
 
@@ -9150,7 +9137,7 @@ Durch den Schuldbrief wird eine persönliche Forderung begründet, die grundpfä
 
 <sup>2</sup> Das kantonale Recht kann einschränkende Bestimmungen über die Kündbarkeit der Schuldbriefe aufstellen.
 
-###### IV. Stellung <br>des Eigentümers
+###### IV. Stellung des Eigentümers
 
 ###### Art. 845
 
@@ -9164,9 +9151,9 @@ Durch den Schuldbrief wird eine persönliche Forderung begründet, die grundpfä
 
 Für die Folgen der Veräusserung und der Zerstückelung des Grundstückes gelten die Bestimmungen über die Grundpfandverschreibung.
 
-###### B. Gült
+##### B. Gült
 
-###### I. Zweck <br>und Gestalt
+###### I. Zweck und Gestalt
 
 ###### Art. 847
 
@@ -9184,9 +9171,9 @@ Für die Folgen der Veräusserung und der Zerstückelung des Grundstückes gelte
 
 <sup>2</sup> Auf einem nichtlandwirtschaftlichen Grundstück kann eine Gült bis zu drei Fünfteln des Mittelwerts aus dem nichtlandwirtschaftlichen Ertragswert und dem Boden- und Bauwert errichtet werden; die massgebenden Werte werden durch eine amtliche Schätzung ermittelt, die durch das kantonale Recht zu ordnen ist.
 
-[^art_848-1]: Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Oktober 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11).Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11).
+[^art_848-1]: Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Oktober 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11). 
 
-###### III. Haftung <br>des Staates
+###### III. Haftung des Staates
 
 ###### Art. 849
 
@@ -9202,7 +9189,7 @@ Für die Folgen der Veräusserung und der Zerstückelung des Grundstückes gelte
 
 <sup>2</sup> Der Gültgläubiger kann die Gültforderung ausser in den vom Gesetz bestimmten Fällen nur je auf Ende einer Periode von 15 Jahren mit vorausgehender jährlicher Kündigungsfrist ablösen.[^art_850-1]
 
-[^art_850-1]: Fassung gemäss Art. 93 des BG vom 12. Dez. 1940 über die Entschuldung landwirtschaftlicher Heimwesen, in Kraft seit 1. Jan. 1947 [BS 9 80].
+[^art_850-1]: Fassung gemäss Art. 93 des BG vom 12. Dez. 1940 über die Entschuldung landwirtschaftlicher Heimwesen, in Kraft seit 1. Jan. 1947 [BS 9 80]. 
 
 ###### V. Schuldpflicht und Eigentum
 
@@ -9224,17 +9211,17 @@ Für die Folgen der Veräusserung und der Zerstückelung des Grundstückes gelte
 
 <sup>3</sup> Im Falle der Ablösung hat der Gläubiger binnen Monatsfrist, nachdem die Verlegung rechtskräftig geworden ist, auf ein Jahr zu kündigen.
 
-###### VII. Kantonale <br>und Erbengülten
+###### VII. Kantonale und Erbengülten
 
 ###### Art. 853
 
 Für die Gülten, die unter dem kantonalen Rechte errichtet worden sind, insbesondere betreffend die Zinsbeschränkungen und die Bedeutung der Pfandstelle, sowie für die Erbengülten bleiben die besondern gesetzlichen Bestimmungen vorbehalten.
 
-###### C. Gemeinsame Bestimmungen
+##### C. Gemeinsame Bestimmungen
 
 ###### I. Errichtung
 
-###### 1. Gestalt der <br>Forderung
+###### 1. Gestalt der Forderung
 
 ###### Art. 854
 
@@ -9268,17 +9255,17 @@ Schuldbrief und Gült dürfen weder Bedingung noch Gegenleistung enthalten.
 
 <sup>3</sup> Sie dürfen dem Gläubiger oder seinem Beauftragten nur mit ausdrücklicher Einwilligung des Schuldners und des Eigentümers des belasteten Grundstückes ausgehändigt werden.
 
-[^art_857-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_857-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
-###### c. Form des <br>Pfandtitels
+###### c. Form des Pfandtitels
 
 ###### Art. 858
 
 Die Formen des Schuldbriefes und der Gült werden durch Verordnung des Bundesrates festgestellt.
 
-###### 4. Bezeichnung <br>des Gläubigers
+###### 4. Bezeichnung des Gläubigers
 
-###### a. Bei der <br>Ausfertigung
+###### a. Bei der Ausfertigung
 
 ###### Art. 859
 
@@ -9330,23 +9317,23 @@ Die Formen des Schuldbriefes und der Gült werden durch Verordnung des Bundesrat
 
 Schuldbrief und Gült dürfen im Grundbuch nicht gelöscht werden, bevor der Pfandtitel entkräftet oder durch das Gericht für kraftlos erklärt worden ist.
 
-###### III. Rechte <br>des Gläubigers
+###### III. Rechte des Gläubigers
 
-###### 1. Schutz <br>des guten <br>Glaubens
+###### 1. Schutz des guten Glaubens
 
-###### a. Auf Grund <br>des Eintrages
+###### a. Auf Grund des Eintrages
 
 ###### Art. 865
 
 Die Forderung aus Schuldbrief oder Gült besteht dem Eintrage gemäss für jedermann zu Recht, der sich in gutem Glauben auf das Grundbuch verlassen hat.
 
-###### b. Auf Grund <br>des Pfandtitels
+###### b. Auf Grund des Pfandtitels
 
 ###### Art. 866
 
 Der formrichtig als Schuldbrief oder Gült erstellte Pfandtitel besteht seinem Wortlaute gemäss für jedermann zu Recht, der sich in gutem Glauben auf die Urkunde verlassen hat.
 
-###### c. Verhältnis <br>des Titels <br>zum Eintrag
+###### c. Verhältnis des Titels zum Eintrag
 
 ###### Art. 867
 
@@ -9382,7 +9369,7 @@ Der formrichtig als Schuldbrief oder Gült erstellte Pfandtitel besteht seinem W
 
 <sup>3</sup> In gleicher Weise kann der Schuldner die Kraftloserklärung verlangen, wenn ein abbezahlter Titel vermisst wird.
 
-###### 2. Aufrufung <br>des Gläubigers
+###### 2. Aufrufung des Gläubigers
 
 ###### Art. 871
 
@@ -9390,7 +9377,7 @@ Der formrichtig als Schuldbrief oder Gült erstellte Pfandtitel besteht seinem W
 
 <sup>2</sup> Meldet sich der Gläubiger nicht, und ergibt die Untersuchung mit hoher Wahrscheinlichkeit, dass die Forderung nicht mehr zu Recht besteht, so wird der Titel durch das Gericht für kraftlos erklärt und die Pfandstelle frei.
 
-###### V. Einreden <br>des Schuldners
+###### V. Einreden des Schuldners
 
 ###### Art. 872
 
@@ -9412,9 +9399,9 @@ Der Gläubiger hat dem Schuldner auf sein Verlangen bei der vollständigen Zahlu
 
 <sup>3</sup> Ohne diese Eintragung kann jeder gutgläubige Erwerber des Titels die Wirkung der Änderung im Rechtsverhältnis von sich ablehnen, mit Ausnahme der Abzahlungen, die mit in dem Titel vorgeschriebenen Annuitäten stattfinden.
 
-##### Vierter Abschnitt: <br>Ausgabe von Anleihenstiteln mit Grundpfandrecht
+#### Vierter Abschnitt: Ausgabe von Anleihenstiteln mit Grundpfandrecht 
 
-###### A. Obligationen für Anleihen <br>mit Pfandrecht
+##### A. Obligationen für Anleihen mit Pfandrecht
 
 ###### Art. 875
 
@@ -9423,7 +9410,7 @@ Anleihensobligationen, die auf den Namen der Gläubiger oder auf den Inhaber lau
 - 1. durch Errichtung einer Grundpfandverschreibung oder eines Schuldbriefes für das ganze Anleihen und die Bezeichnung eines Stellvertreters für die Gläubiger und den Schuldner;
 - 2. durch die Errichtung eines Grundpfandrechtes für das ganze Anleihen zugunsten der Ausgabestelle und Bestellung eines Pfandrechtes an dieser Grundpfandforderung für die Obligationsgläubiger.
 
-###### B. Ausgabe von Schuldbriefen <br>und Gülten <br>in Serien
+##### B. Ausgabe von Schuldbriefen und Gülten in Serien
 
 ###### I. Im allgemeinen
 
@@ -9485,21 +9472,19 @@ Die Ausgabestelle kann, auch wo sie als Vertreter bestellt ist, an den Schuldbed
 
 <sup>2</sup> Bei Gülten haben die Kantone die Vornahme dieser Auslosungen und Tilgungen amtlich überwachen zu lassen.
 
-###### c. Verwendung <br>der Rückzahlungen
+###### c. Verwendung der Rückzahlun-
 
 ###### Art. 883
 
 Rückzahlungen sind in allen Fällen bei der nächsten Auslosung zur Tilgung von Pfandtiteln zu verwenden.
 
-#### Dreiundzwanzigster Titel: Das Fahrnispfand
+### Dreiundzwanzigster Titel: Das Fahrnispfand Erster Abschnitt: Faustpfand und Retentionsrecht 
 
-##### Erster Abschnitt: Faustpfand und Retentionsrecht
+#### A. Faustpfand
 
-###### A. Faustpfand
+##### I. Bestellung
 
-###### I. Bestellung
-
-###### 1. Besitz des <br>Gläubigers
+###### 1. Besitz des Gläubigers
 
 ###### Art. 884
 
@@ -9519,8 +9504,8 @@ Rückzahlungen sind in allen Fällen bei der nächsten Auslosung zur Tilgung von
 
 <sup>3</sup> Für die Eintragungen im Protokoll und die damit verbundenen Verrichtungen können die Kantone Gebühren erheben; sie bezeichnen die Kreise, in denen die Protokolle geführt werden, und die Beamten, die mit deren Führung betraut sind.[^art_885-2]
 
-[^art_885-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-[^art_885-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_885-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
+[^art_885-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
 ###### 3. Nachverpfändung
 
@@ -9528,13 +9513,13 @@ Rückzahlungen sind in allen Fällen bei der nächsten Auslosung zur Tilgung von
 
 Ein nachgehendes Faustpfand wird dadurch bestellt, dass der Faustpfandgläubiger schriftlich von der Nachverpfändung benachrichtigt und angewiesen wird, nach seiner Befriedigung das Pfand an den nachfolgenden Gläubiger herauszugeben.
 
-###### 4. Verpfändung durch den Pfandgläubiger
+###### 4. Verpfändung durch den
 
 ###### Art. 887
 
 Der Gläubiger kann die Pfandsache nur mit Zustimmung des Verpfänders weiter verpfänden.
 
-###### II. Untergang
+##### II. Untergang
 
 ###### 1. Besitzesverlust
 
@@ -9560,9 +9545,9 @@ Der Gläubiger kann die Pfandsache nur mit Zustimmung des Verpfänders weiter ve
 
 <sup>2</sup> Hat der Gläubiger das Pfand eigenmächtig veräussert oder weiter verpfändet, so haftet er für allen hieraus entstandenen Schaden.
 
-###### III. Wirkung
+##### III. Wirkung
 
-###### 1. Rechte des <br>Gläubigers
+###### 1. Rechte des Gläubigers
 
 ###### Art. 891
 
@@ -9570,7 +9555,7 @@ Der Gläubiger kann die Pfandsache nur mit Zustimmung des Verpfänders weiter ve
 
 <sup>2</sup> Das Pfandrecht bietet ihm Sicherheit für die Forderung mit Einschluss der Vertragszinse, der Betreibungskosten und der Verzugszinse.
 
-###### 2. Umfang <br>der Pfandhaft
+###### 2. Umfang der Pfandhaft
 
 ###### Art. 892
 
@@ -9580,7 +9565,7 @@ Der Gläubiger kann die Pfandsache nur mit Zustimmung des Verpfänders weiter ve
 
 <sup>3</sup> Früchte, die zur Zeit der Pfandverwertung Bestandteil der Pfandsache sind, unterliegen der Pfandhaft.
 
-###### 3. Rang der <br>Pfandrechte
+###### 3. Rang der Pfandrechte
 
 ###### Art. 893
 
@@ -9594,9 +9579,9 @@ Der Gläubiger kann die Pfandsache nur mit Zustimmung des Verpfänders weiter ve
 
 Jede Abrede, wonach die Pfandsache dem Gläubiger, wenn er nicht befriedigt wird, als Eigentum zufallen soll, ist ungültig.
 
-###### B. Retentionsrecht
+#### B. Retentionsrecht
 
-###### I. Voraussetzungen
+##### I. Voraussetzungen
 
 ###### Art. 895
 
@@ -9606,7 +9591,7 @@ Jede Abrede, wonach die Pfandsache dem Gläubiger, wenn er nicht befriedigt wird
 
 <sup>3</sup> Der Gläubiger hat das Retentionsrecht, soweit nicht Dritten Rechte aus früherem Besitze zustehen, auch dann, wenn die Sache, die er in gutem Glauben empfangen hat, nicht dem Schuldner gehört.
 
-###### II. Ausnahmen
+##### II. Ausnahmen
 
 ###### Art. 896
 
@@ -9614,7 +9599,7 @@ Jede Abrede, wonach die Pfandsache dem Gläubiger, wenn er nicht befriedigt wird
 
 <sup>2</sup> Ebenso ist die Retention ausgeschlossen, wenn ihr eine vom Gläubiger übernommene Verpflichtung, oder eine vom Schuldner vor oder bei der Übergabe der Sache erteilte Vorschrift oder die öffentliche Ordnung entgegensteht.
 
-###### III. Bei Zahlungsunfähigkeit
+##### III. Bei Zahlungsunfähigkeit
 
 ###### Art. 897
 
@@ -9622,7 +9607,7 @@ Jede Abrede, wonach die Pfandsache dem Gläubiger, wenn er nicht befriedigt wird
 
 <sup>2</sup> Ist die Zahlungsunfähigkeit erst nach der Übergabe der Sache eingetreten oder dem Gläubiger bekannt geworden, so kann dieser die Retention auch dann ausüben, wenn ihr eine von ihm vorher übernommene Verpflichtung oder eine besondere Vorschrift des Schuldners entgegensteht.
 
-###### IV. Wirkung
+##### IV. Wirkung
 
 ###### Art. 898
 
@@ -9630,9 +9615,9 @@ Jede Abrede, wonach die Pfandsache dem Gläubiger, wenn er nicht befriedigt wird
 
 <sup>2</sup> Zur Verwertung zurückbehaltener Namenpapiere hat in Vertretung des Schuldners der Betreibungs- oder der Konkursbeamte das Erforderliche vorzunehmen.
 
-##### Zweiter Abschnitt: <br>Das Pfandrecht an Forderungen und andern Rechten
+#### Zweiter Abschnitt: Das Pfandrecht an Forderungen und andern Rechten 
 
-###### A. Im allgemeinen
+##### A. Im allgemeinen
 
 ###### Art. 899
 
@@ -9640,7 +9625,7 @@ Jede Abrede, wonach die Pfandsache dem Gläubiger, wenn er nicht befriedigt wird
 
 <sup>2</sup> Das Pfandrecht an ihnen steht, wo es nicht anders geordnet ist, unter den Bestimmungen über das Faustpfand.
 
-###### B. Errichtung
+##### B. Errichtung
 
 ###### I. Bei Forderungen mit oder ohne Schuldschein
 
@@ -9674,9 +9659,9 @@ Jede Abrede, wonach die Pfandsache dem Gläubiger, wenn er nicht befriedigt wird
 
 Ein nachgehendes Forderungspfandrecht ist nur gültig, wenn der vorgehende Pfandgläubiger vom Gläubiger der Forderung oder vom nachgehenden Pfandgläubiger von der Nachverpfändung schriftlich benachrichtigt wird.
 
-###### C. Wirkung
+##### C. Wirkung
 
-###### I. Umfang <br>der Pfandhaft
+###### I. Umfang der Pfandhaft
 
 ###### Art. 904
 
@@ -9684,7 +9669,7 @@ Ein nachgehendes Forderungspfandrecht ist nur gültig, wenn der vorgehende Pfand
 
 <sup>2</sup> Bestehen jedoch besondere Papiere für solche Nebenrechte, so gelten diese, wenn es nicht anders vereinbart ist, insoweit für mitverpfändet, als das Pfandrecht an ihnen formrichtig bestellt ist.
 
-###### II. Vertretung <br>verpfändeter <br>Aktien
+###### II. Vertretung verpfändeter Aktien
 
 ###### Art. 905
 
@@ -9700,11 +9685,11 @@ Verpfändete Aktien werden in der Generalversammlung durch die Aktionäre und ni
 
 <sup>3</sup> Wo diese fehlt, hat er den geschuldeten Betrag zu hinterlegen.
 
-##### Dritter Abschnitt: Das Versatzpfand
+#### Dritter Abschnitt: Das Versatzpfand
 
-###### A. Versatzanstalt
+##### A. Versatzanstalt
 
-###### I. Erteilung <br>der Gewerbebefugnis
+###### I. Erteilung der Gewerbebefugnis
 
 ###### Art. 907
 
@@ -9722,7 +9707,7 @@ Verpfändete Aktien werden in der Generalversammlung durch die Aktionäre und ni
 
 <sup>2</sup> Sie kann jederzeit widerrufen werden, wenn die Anstalt die Bestimmungen, denen ihr Betrieb unterstellt ist, nicht beobachtet.
 
-###### B. Versatzpfandrecht
+##### B. Versatzpfandrecht
 
 ###### I. Errichtung
 
@@ -9732,7 +9717,7 @@ Das Versatzpfand wird dadurch begründet, dass der Pfandgegenstand der Anstalt �
 
 ###### II. Wirkung
 
-###### 1. Verkauf <br>des Pfandes
+###### 1. Verkauf des Pfandes
 
 ###### Art. 910
 
@@ -9740,7 +9725,7 @@ Das Versatzpfand wird dadurch begründet, dass der Pfandgegenstand der Anstalt �
 
 <sup>2</sup> Eine persönliche Forderung kann die Anstalt nicht geltend machen.
 
-###### 2. Recht auf <br>den Überschuss
+###### 2. Recht auf den Überschuss
 
 ###### Art. 911
 
@@ -9750,9 +9735,9 @@ Das Versatzpfand wird dadurch begründet, dass der Pfandgegenstand der Anstalt �
 
 <sup>3</sup> Der Anspruch auf den Überschuss verjährt in fünf Jahren nach dem Verkauf der Sache.
 
-###### III. Auslösung <br>des Pfandes
+###### III. Auslösung des Pfandes
 
-###### 1. Recht <br>auf Auslösung
+###### 1. Recht auf Auslösung
 
 ###### Art. 912
 
@@ -9762,7 +9747,7 @@ Das Versatzpfand wird dadurch begründet, dass der Pfandgegenstand der Anstalt �
 
 <sup>3</sup> Diese Befugnis steht dem Berechtigten nach Ablauf von sechs Monaten seit der Fälligkeit auch dann zu, wenn die Anstalt sich ausdrücklich vorbehalten hat, das Pfand nur gegen Rückgabe des Scheines auszulösen.
 
-###### 2. Rechte <br>der Anstalt
+###### 2. Rechte der Anstalt
 
 ###### Art. 913
 
@@ -9770,13 +9755,13 @@ Das Versatzpfand wird dadurch begründet, dass der Pfandgegenstand der Anstalt �
 
 <sup>2</sup> Hat die Anstalt sich ausdrücklich vorbehalten, das Pfand gegen Rückgabe des Scheines an jedermann herauszugeben, so ist sie zu dieser Herausgabe befugt, solange sie nicht weiss oder wissen sollte, dass der Inhaber auf unredliche Weise in den Besitz des Scheines gelangt ist.
 
-###### C. Kauf <br>auf Rückkauf
+##### C. Kauf auf Rückkauf
 
 ###### Art. 914
 
 Der gewerbsmässige Kauf auf Rückkauf wird dem Versatzpfande gleichgestellt.
 
-###### D. Ordnung <br>des Gewerbes
+##### D. Ordnung des Gewerbes
 
 ###### Art. 915
 
@@ -9784,19 +9769,17 @@ Der gewerbsmässige Kauf auf Rückkauf wird dem Versatzpfande gleichgestellt.
 
 <sup>2</sup> …[^art_915-1]
 
-[^art_915-1]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
+[^art_915-1]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333). 
 
-##### Vierter Abschnitt: Die Pfandbriefe
-
-### Dritte Abteilung: Besitz und Grundbuch
-
-#### Vierundzwanzigster Titel: Der Besitz
+#### Vierter Abschnitt: Die Pfandbriefe
 
 ##### Art. 916–918[^art_916-1]
 
-[^art_916-1]: Aufgehoben durch Art. 52 Abs. 2 des Pfandbriefgesetzes vom 25. Juni 1930 (SR 211.423.4).
+[^art_916-1]: Aufgehoben durch Art. 52 Abs. 2 des Pfandbriefgesetzes vom 25. Juni 1930 (SR 211.423.4). 
 
-##### A. Begriff <br>und Arten
+##### Dritte Abteilung: Besitz und Grundbuch Vierundzwanzigster Titel: Der Besitz 
+
+###### A. Begriff und Arten
 
 ###### I. Begriff
 
@@ -9820,9 +9803,9 @@ Der gewerbsmässige Kauf auf Rückkauf wird dem Versatzpfande gleichgestellt.
 
 Eine ihrer Natur nach vorübergehende Verhinderung oder Unterlassung der Ausübung der tatsächlichen Gewalt hebt den Besitz nicht auf.
 
-##### B. Übertragung
+###### B. Übertragung
 
-###### I. Unter <br>Anwesenden
+###### I. Unter Anwesenden
 
 ###### Art. 922
 
@@ -9830,13 +9813,13 @@ Eine ihrer Natur nach vorübergehende Verhinderung oder Unterlassung der Ausübu
 
 <sup>2</sup> Die Übergabe ist vollzogen, sobald sich der Empfänger mit Willen des bisherigen Besitzers in der Lage befindet, die Gewalt über die Sache auszuüben.
 
-###### II. Unter <br>Abwesenden
+###### II. Unter Abwesenden
 
 ###### Art. 923
 
 Geschieht die Übergabe unter Abwesenden, so ist sie mit der Übergabe der Sache an den Empfänger oder dessen Stellvertreter vollzogen.
 
-###### III. Ohne <br>Übergabe
+###### III. Ohne Übergabe
 
 ###### Art. 924
 
@@ -9846,7 +9829,7 @@ Geschieht die Übergabe unter Abwesenden, so ist sie mit der Übergabe der Sache
 
 <sup>3</sup> Der Dritte kann dem Erwerber die Herausgabe aus den gleichen Gründen verweigern, aus denen er sie dem Veräusserer hätte verweigern können.
 
-###### IV. Bei <br>Warenpapieren
+###### IV. Bei Warenpapieren
 
 ###### Art. 925
 
@@ -9854,11 +9837,11 @@ Geschieht die Übergabe unter Abwesenden, so ist sie mit der Übergabe der Sache
 
 <sup>2</sup> Steht jedoch dem gutgläubigen Empfänger des Warenpapiers ein gutgläubiger Empfänger der Ware gegenüber, so geht dieser jenem vor.
 
-##### C. Bedeutung
+###### C. Bedeutung
 
 ###### I. Besitzesschutz
 
-###### 1. Abwehr <br> von Angriffen
+###### 1. Abwehr von Angriffen
 
 ###### Art. 926
 
@@ -9868,7 +9851,7 @@ Geschieht die Übergabe unter Abwesenden, so ist sie mit der Übergabe der Sache
 
 <sup>3</sup> Er hat sich dabei jeder nach den Umständen nicht gerechtfertigten Gewalt zu enthalten.
 
-###### 2. Klage <br>aus Besitzesentziehung
+###### 2. Klage aus Besitzesentziehung
 
 ###### Art. 927
 
@@ -9878,7 +9861,7 @@ Geschieht die Übergabe unter Abwesenden, so ist sie mit der Übergabe der Sache
 
 <sup>3</sup> Die Klage geht auf Rückgabe der Sache und Schadenersatz.
 
-###### 3. Klage aus <br>Besitzesstörung
+###### 3. Klage aus Besitzesstörung
 
 ###### Art. 928
 
@@ -9918,7 +9901,7 @@ Geschieht die Übergabe unter Abwesenden, so ist sie mit der Übergabe der Sache
 
 Der Besitzer einer beweglichen Sache kann sich gegenüber jeder Klage auf die Vermutung zugunsten seines besseren Rechtes berufen, unter Vorbehalt der Bestimmungen über eigenmächtige Entziehung oder Störung des Besitzes.
 
-###### 4. Verfügungs- <br>und Rückforderungsrecht
+###### 4. Verfügungs- und Rückforderungsrecht
 
 ###### a. Bei anvertrauten Sachen
 
@@ -9926,7 +9909,7 @@ Der Besitzer einer beweglichen Sache kann sich gegenüber jeder Klage auf die Ve
 
 Wer eine bewegliche Sache in gutem Glauben zu Eigentum oder zu einem beschränkten dinglichen Recht übertragen erhält, ist in seinem Erwerbe auch dann zu schützen, wenn sie dem Veräusserer ohne jede Ermächtigung zur Übertragung anvertraut worden war.
 
-###### b. Bei abhanden gekommenen <br>Sachen
+###### b. Bei abhanden gekommenen Sachen
 
 ###### Art. 934
 
@@ -9936,15 +9919,15 @@ Wer eine bewegliche Sache in gutem Glauben zu Eigentum oder zu einem beschränkt
 
 <sup>3</sup> Die Rückleistung erfolgt im Übrigen nach den Vorschriften über die Ansprüche des gutgläubigen Besitzers.
 
-[^art_934-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+[^art_934-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806). 
 
-###### c. Bei Geld- <br>und Inhaberpapieren
+###### c. Bei Geld- und Inhaberpapieren
 
 ###### Art. 935
 
 Geld und Inhaberpapiere können, auch wenn sie dem Besitzer gegen seinen Willen abhanden gekommen sind, dem gutgläubigen Empfänger nicht abgefordert werden.
 
-###### d. Bei bösem <br>Glauben
+###### d. Bei bösem Glauben
 
 ###### Art. 936
 
@@ -9952,7 +9935,7 @@ Geld und Inhaberpapiere können, auch wenn sie dem Besitzer gegen seinen Willen 
 
 <sup>2</sup> Hatte jedoch auch der frühere Besitzer nicht in gutem Glauben erworben, so kann er einem spätern Besitzer die Sache nicht abfordern.
 
-###### 5. Vermutung <br>bei Grundstücken
+###### 5. Vermutung bei Grundstücken
 
 ###### Art. 937
 
@@ -9962,7 +9945,7 @@ Geld und Inhaberpapiere können, auch wenn sie dem Besitzer gegen seinen Willen 
 
 ###### III. Verantwortlichkeit
 
-###### 1. Gutgläubiger <br>Besitzer
+###### 1. Gutgläubiger Besitzer
 
 ###### a. Nutzung
 
@@ -9982,7 +9965,7 @@ Geld und Inhaberpapiere können, auch wenn sie dem Besitzer gegen seinen Willen 
 
 <sup>3</sup> Die vom Besitzer bezogenen Früchte sind auf die Forderung für die Verwendungen anzurechnen.
 
-###### 2. Bösgläubiger <br>Besitzer
+###### 2. Bösgläubiger Besitzer
 
 ###### Art. 940
 
@@ -9998,11 +9981,11 @@ Geld und Inhaberpapiere können, auch wenn sie dem Besitzer gegen seinen Willen 
 
 Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers anrechnen, insofern auch dessen Besitz zur Ersitzung tauglich gewesen ist.
 
-#### Fünfundzwanzigster Titel: Das Grundbuch
+### Fünfundzwanzigster Titel: Das Grundbuch
 
-##### A. Einrichtung
+#### A. Einrichtung
 
-###### I. Bestand
+##### I. Bestand
 
 ###### 1. Im allgemeinen
 
@@ -10027,7 +10010,7 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 <sup>2</sup> Über die Voraussetzungen und über die Art der Aufnahme der selbständigen und dauernden Rechte, der Bergwerke und der Miteigentumsanteile an Grundstücken setzt eine Verordnung des Bundesrates das Nähere fest.
 
-[^art_943-1]: Fassung gemäss Ziff. III des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_943-1]: Fassung gemäss Ziff. III des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
 ###### b. Ausnahmen
 
@@ -10039,7 +10022,7 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 <sup>3</sup> …[^art_944-1]
 
-[^art_944-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953).
+[^art_944-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953). 
 
 ###### 3. Bücher
 
@@ -10073,7 +10056,7 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 <sup>3</sup> Der Eigentümer kann jederzeit die Ausscheidung einzelner Grundstücke aus einem Kollektivblatte verlangen, unter Vorbehalt der daran bestehenden Rechte.
 
-###### d. Tagebuch, <br>Belege
+###### d. Tagebuch, Belege
 
 ###### Art. 948
 
@@ -10091,15 +10074,15 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 <sup>2</sup> Die Kantone sind ermächtigt, über die Eintragung der dinglichen Rechte an Grundstücken, die dem kantonalen Rechte unterstellt bleiben, besondere Vorschriften aufzustellen, die jedoch zu ihrer Gültigkeit der Genehmigung des Bundes bedürfen.
 
-###### 4bis. Andere <br>technische <br>Hilfsmittel
+###### 4bis. Andere technische Hilfsmittel
 
-###### Art. 949*a*[^art_949a-1]
+###### Art. 949a[^art_949a-1]
 
 <sup>1</sup> Der Bundesrat kann einen Kanton ermächtigen, das Grundbuch mit elektronischer Datenverarbeitung zu führen.
 
 <sup>2</sup> Der Bundesrat bestimmt die Voraussetzungen und legt die Anforderungen an eine solche Grundbuchführung fest.
 
-[^art_949a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_949a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
 ###### 5. Grundbuchpläne
 
@@ -10109,7 +10092,7 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 <sup>2</sup> Der Bundesrat bestimmt, nach welchen Grundsätzen die Pläne anzulegen sind.
 
-###### II. Grundbuchführung
+##### II. Grundbuchführung
 
 ###### 1. Kreise
 
@@ -10121,7 +10104,7 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 <sup>2</sup> Die Grundstücke werden in das Grundbuch des Kreises aufgenommen, in dem sie liegen.
 
-###### b. Grundstücke <br>in mehreren <br>Kreisen
+###### b. Grundstücke in mehreren Kreisen
 
 ###### Art. 952
 
@@ -10139,7 +10122,7 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 <sup>2</sup> Die kantonalen Vorschriften, ausgenommen jene über die Ernennung und die Besoldung der Beamten, bedürfen der Genehmigung des Bundes.[^art_953-1]
 
-[^art_953-1]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
+[^art_953-1]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333). 
 
 ###### 3. Gebühren
 
@@ -10149,7 +10132,7 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 <sup>2</sup> Für Eintragungen, die mit Bodenverbesserungen oder mit Bodenaustausch zum Zwecke der Abrundung landwirtschaftlicher Betriebe zusammenhangen, dürfen keine Gebühren erhoben werden.
 
-###### III. Grundbuchbeamte
+##### III. Grundbuchbeamte
 
 ###### 1. Haftbarkeit
 
@@ -10171,7 +10154,9 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 <sup>3</sup> Für die Weiterziehung dieser Entscheidungen an die Bundesbehörden wird eine besondere Regelung vorbehalten.
 
-###### 3. Disziplinarmassnahmen
+###### 3. Disziplinarmassnahmen[^3_disziplinarmassnahmen-1]
+
+[^3_disziplinarmassnahmen-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### Art. 957
 
@@ -10181,14 +10166,14 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 <sup>3</sup> Vorbehalten bleibt die strafgerichtliche Verfolgung.
 
-[^art_957-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
-[^art_957-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_957-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
+[^art_957-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-##### B. Eintragung
+#### B. Eintragung
 
-###### I. Grundbucheinträge
+##### I. Grundbucheinträge
 
-###### 1. Eigentum <br>und dingliche <br>Rechte
+###### 1. Eigentum und dingliche Rechte
 
 ###### Art. 958
 
@@ -10215,15 +10200,15 @@ In das Grundbuch werden folgende Rechte an Grundstücken eingetragen:
 <sup>1</sup> Verfügungsbeschränkungen können für einzelne Grundstücke vorgemerkt werden:
 
 - 1. auf Grund einer amtlichen Anordnung zur Sicherung streitiger oder vollziehbarer Ansprüche;
-- 2. [^art_960-1] auf Grund einer Pfändung;
-- 3. [^art_960-2] auf Grund eines Rechtsgeschäftes, für das diese Vormerkung im Gesetz vorgesehen ist, wie für die Anwartschaft des Nacherben.
+- 2.[^art_960-1] auf Grund einer Pfändung;
+- 3.[^art_960-2] auf Grund eines Rechtsgeschäftes, für das diese Vormerkung im Gesetz vorgesehen ist, wie für die Anwartschaft des Nacherben.
 
 <sup>2</sup> Die Verfügungsbeschränkungen erhalten durch die Vormerkung Wirkung gegenüber jedem später erworbenen Rechte.
 
-[^art_960-1]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
-[^art_960-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_960-1]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1). 
+[^art_960-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-###### c. Vorläufige <br>Eintragung
+###### c. Vorläufige Eintragung
 
 ###### Art. 961
 
@@ -10236,15 +10221,15 @@ In das Grundbuch werden folgende Rechte an Grundstücken eingetragen:
 
 <sup>3</sup> Über das Begehren entscheidet das Gericht in schnellem Verfahren und bewilligt, nachdem der Ansprecher seine Berechtigung glaubhaft gemacht hat, die Vormerkung, indem es deren Wirkung zeitlich und sachlich genau feststellt und nötigenfalls zur gerichtlichen Geltendmachung der Ansprüche eine Frist ansetzt.
 
-###### d. Eintragung <br>nachgehender <br>Rechte
+###### d. Eintragung nachgehender Rechte
 
-###### Art. 961*a*[^art_961a-1]
+###### Art. 961a[^art_961a-1]
 
 Eine Vormerkung hindert die Eintragung eines im Rang nachgehenden Rechts nicht.
 
-[^art_961a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_961a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
-###### II. Öffentlichrechtliche <br>Beschränkungen
+##### II. Öffentlichrechtliche Beschränkungen
 
 ###### Art. 962
 
@@ -10252,7 +10237,7 @@ Eine Vormerkung hindert die Eintragung eines im Rang nachgehenden Rechts nicht.
 
 <sup>2</sup> Diese Vorschriften bedürfen zu ihrer Gültigkeit der Genehmigung des Bundes.
 
-###### III. Voraussetzung der <br>Eintragung
+##### III. Voraussetzung der Eintragung
 
 ###### 1. Anmeldungen
 
@@ -10266,7 +10251,7 @@ Eine Vormerkung hindert die Eintragung eines im Rang nachgehenden Rechts nicht.
 
 <sup>3</sup> Die mit der öffentlichen Beurkundung beauftragten Beamten können durch die Kantone angewiesen werden, die von ihnen beurkundeten Geschäfte zur Eintragung anzumelden.
 
-###### b. Bei <br>Löschungen
+###### b. Bei Löschungen
 
 ###### Art. 964
 
@@ -10276,7 +10261,7 @@ Eine Vormerkung hindert die Eintragung eines im Rang nachgehenden Rechts nicht.
 
 ###### 2. Ausweise
 
-###### a. Gültiger <br>Ausweis
+###### a. Gültiger Ausweis
 
 ###### Art. 965
 
@@ -10286,7 +10271,7 @@ Eine Vormerkung hindert die Eintragung eines im Rang nachgehenden Rechts nicht.
 
 <sup>3</sup> Der Ausweis über den Rechtsgrund liegt in dem Nachweise, dass die für dessen Gültigkeit erforderliche Form erfüllt ist.
 
-###### b. Ergänzung <br>des Ausweises
+###### b. Ergänzung des Ausweises
 
 ###### Art. 966
 
@@ -10294,7 +10279,7 @@ Eine Vormerkung hindert die Eintragung eines im Rang nachgehenden Rechts nicht.
 
 <sup>2</sup> Wenn jedoch der Rechtsgrund hergestellt ist und es sich nur um eine Ergänzung des Ausweises über das Verfügungsrecht handelt, so kann mit Einwilligung des Eigentümers oder auf gerichtliche Verfügung eine vorläufige Eintragung stattfinden.
 
-###### IV. Art der <br>Eintragung
+##### IV. Art der Eintragung
 
 ###### 1. Im allgemeinen
 
@@ -10312,7 +10297,7 @@ Eine Vormerkung hindert die Eintragung eines im Rang nachgehenden Rechts nicht.
 
 Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des berechtigten und des belasteten Grundstückes.
 
-###### V. Anzeigepflicht
+##### V. Anzeigepflicht
 
 ###### Art. 969
 
@@ -10320,11 +10305,13 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 <sup>2</sup> Die Fristen, die für die Anfechtung solcher Verfügungen aufgestellt sind, nehmen ihren Anfang mit der Zustellung dieser Anzeige.
 
-[^art_969-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_969-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
-##### C. Öffentlichkeit des Grundbuchs
+#### C. Öffentlichkeit des Grundbuchs
 
-###### I. Auskunftserteilung und Einsichtnahme
+##### I. Auskunftserteilung und Einsichtnahme[^i_auskunftserteilung_und_einsichtnahme-1]
+
+[^i_auskunftserteilung_und_einsichtnahme-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
 ###### Art. 970
 
@@ -10334,12 +10321,12 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 <sup>3</sup> Die Einwendung, dass jemand eine Grundbucheintragung nicht gekannt habe, ist ausgeschlossen.
 
-[^art_970-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-[^art_970-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_970-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
+[^art_970-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
-###### II. Veröffentlichungen
+##### II. Veröffentlichungen
 
-###### Art. 970*a*[^art_970a-1]
+###### Art. 970a[^art_970a-1]
 
 <sup>1</sup> Die Kantone veröffentlichen innert angemessener Frist den Erwerb des Eigentums an Grundstücken. Der Erwerb durch Erbgang wird nicht veröffentlicht.
 
@@ -10352,11 +10339,11 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 <sup>3</sup> Die Kantone können die Veröffentlichung weiterer Angaben, namentlich der Gegenleistung, vorsehen und auf die Veröffentlichung des Erwerbs kleiner Flächen sowie geringfügiger Anteile oder Wertquoten verzichten. Im Falle einer Erbteilung, eines Erbvorbezugs, eines Ehevertrags oder einer güterrechtlichen Auseinandersetzung dürfen nur die Angaben nach Absatz 2 veröffentlicht werden.
 
-[^art_970a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_970a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
-##### D. Wirkung
+#### D. Wirkung
 
-###### I. Bedeutung der Nichteintragung
+##### I. Bedeutung der Nichteintragung
 
 ###### Art. 971
 
@@ -10364,7 +10351,7 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 <sup>2</sup> Im Rahmen des Eintrages kann der Inhalt eines Rechtes durch die Belege oder auf andere Weise nachgewiesen werden.
 
-###### II. Bedeutung <br>der Eintragung
+##### II. Bedeutung der Eintragung
 
 ###### 1. Im allgemeinen
 
@@ -10376,7 +10363,7 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 <sup>3</sup> Wo nach kantonalem Recht die öffentliche Beurkundung durch den Grundbuchverwalter vermittelst Einschreibung in das Urkundenprotokoll erfolgt, tritt diese an die Stelle der Einschreibung in das Tagebuch.
 
-###### 2. Gegenüber <br>gutgläubigen <br>Dritten
+###### 2. Gegenüber gutgläubigen Dritten
 
 ###### Art. 973
 
@@ -10384,9 +10371,9 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 <sup>2</sup> Diese Bestimmung gilt nicht für Grenzen von Grundstücken in den vom Kanton bezeichneten Gebieten mit Bodenverschiebungen.[^art_973-1]
 
-[^art_973-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_973-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
-###### 3. Gegenüber <br>bösgläubigen <br>Dritten
+###### 3. Gegenüber bösgläubigen Dritten
 
 ###### Art. 974
 
@@ -10396,9 +10383,9 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 <sup>3</sup> Wer durch einen solchen Eintrag in einem dinglichen Recht verletzt ist, kann sich unmittelbar gegenüber dem bösgläubigen Dritten auf die Mangelhaftigkeit des Eintrages berufen.
 
-##### E. Aufhebung <br>und Veränderung <br>der Einträge
+#### E. Aufhebung und Veränderung der Einträge
 
-###### I. Bei ungerechtfertigtem Eintrag
+##### I. Bei ungerechtfertigtem Eintrag
 
 ###### Art. 975
 
@@ -10406,7 +10393,7 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 <sup>2</sup> Vorbehalten bleiben die von gutgläubigen Dritten durch Eintragung erworbenen dinglichen Rechte und die Ansprüche auf Schadenersatz.
 
-###### II. Bei Untergang des eingetragenen Rechts
+##### II. Bei Untergang des eingetragenen Rechts
 
 ###### Art. 976[^art_976-1]
 
@@ -10416,9 +10403,9 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 <sup>3</sup> Wer durch die Löschung in seinen Rechten verletzt wird, kann auf Wiedereintragung klagen.
 
-[^art_976-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_976-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953). 
 
-###### III. Berichtigungen
+##### III. Berichtigungen
 
 ###### Art. 977
 
@@ -10428,17 +10415,17 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 <sup>3</sup> Die Berichtigung blosser Schreibfehler erfolgt von Amtes wegen nach Massgabe einer hierüber vom Bundesrate zu erlassenden Verordnung.
 
-## Schlusstitel: <br>Anwendungs- und Einführungsbestimmungen[^schlusstitel_anwendungs_und_einführungsb-1]
+### Schlusstitel: Anwendungs- und Einführungsbestimmungen[^schlusstitel-1] 
 
-[^schlusstitel_anwendungs_und_einführungsb-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^schlusstitel-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-### Erster Abschnitt: <br>Die Anwendung bisherigen und neuen Rechts[^erster_abschnitt_die_anwendung_bisherige-1]
+#### Erster Abschnitt: Die Anwendung bisherigen und neuen Rechts[^erster_abschnitt-2] 
 
-[^erster_abschnitt_die_anwendung_bisherige-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^erster_abschnitt-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
-#### A. Allgemeine <br>Bestimmungen
+##### A. Allgemeine Bestimmungen
 
-##### I. Regel <br>der Nichtrückwirkung
+###### I. Regel der Nichtrückwirkung
 
 ###### Art. 1
 
@@ -10448,9 +10435,9 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 <sup>3</sup> Die nach diesem Zeitpunkte eingetretenen Tatsachen dagegen werden, soweit das Gesetz eine Ausnahme nicht vorgesehen hat, nach dem neuen Recht beurteilt.
 
-##### II. Rückwirkung
+###### II. Rückwirkung
 
-###### 1. Öffentliche <br>Ordnung und Sittlichkeit
+###### 1. Öffentliche Ordnung und Sittlichkeit
 
 ###### Art. 2
 
@@ -10458,21 +10445,21 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 <sup>2</sup> Demgemäss finden Vorschriften des bisherigen Rechtes, die nach der Auffassung des neuen Rechtes der öffentlichen Ordnung oder Sittlichkeit widersprechen, nach dessen Inkrafttreten keine Anwendung mehr.
 
-###### 2. Inhalt <br>der Rechtsverhältnisse <br>kraft Gesetzes
+###### 2. Inhalt der Rechtsverhältnisse kraft Gesetzes
 
 ###### Art. 3
 
 Rechtsverhältnisse, deren Inhalt unabhängig vom Willen der Beteiligten durch das Gesetz umschrieben wird, sind nach dem Inkrafttreten dieses Gesetzes nach dem neuen Recht zu beurteilen, auch wenn sie vor diesem Zeitpunkte begründet worden sind.
 
-###### 3. Nicht <br>erworbene <br>Rechte
+###### 3. Nicht erworbene Rechte
 
 ###### Art. 4
 
 Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind, durch die aber zur Zeit des Inkrafttretens des neuen Rechtes ein rechtlich geschützter Anspruch nicht begründet gewesen ist, stehen nach diesem Zeitpunkt in Bezug auf ihre Wirkung unter dem neuen Recht.
 
-#### B. Personenrecht
+##### B. Personenrecht
 
-##### I. Handlungsfähigkeit
+###### I. Handlungsfähigkeit
 
 ###### Art. 5
 
@@ -10480,7 +10467,7 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 <sup>2</sup> Wer indessen nach dem bisherigen Recht zur Zeit des Inkrafttretens dieses Gesetzes handlungsfähig gewesen ist, nach den Bestimmungen des neuen Rechtes aber nicht handlungsfähig wäre, wird auch nach diesem Zeitpunkte als handlungsfähig anerkannt.
 
-##### II. Verschollenheit
+###### II. Verschollenheit
 
 ###### Art. 6
 
@@ -10490,9 +10477,9 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 <sup>3</sup> Ein zur Zeit des Inkrafttretens des neuen Rechtes schwebendes Verfahren wird unter Anrechnung der abgelaufenen Zeit nach den Bestimmungen dieses Gesetzes neu begonnen oder auf Antrag der Beteiligten nach dem bisherigen Verfahren und unter Beobachtung der bisherigen Fristen zu Ende geführt.
 
-##### III. Juristische <br>Personen
+###### III. Juristische Personen
 
-###### Art. 6*a*[^art_6a-1]
+###### Art. 6a[^art_6a-1]
 
 <sup>1</sup> Personenverbände und Anstalten oder Stiftungen, die unter dem bisherigen Recht die Persönlichkeit erlangt haben, behalten sie unter dem neuen Recht bei, auch wenn sie nach dessen Bestimmungen die Persönlichkeit nicht erlangt hätten.
 
@@ -10502,9 +10489,9 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 [^art_6a-1]: Ursprünglich Art. 7.
 
-#### C. Familienrecht
+##### C. Familienrecht
 
-##### I. Eheschliessung
+###### I. Eheschliessung
 
 ###### Art. 7[^art_7-2]
 
@@ -10512,14 +10499,14 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 <sup>2</sup> Ehen, für die nach dem bisherigen Recht ein Ungültigkeitsgrund vorliegt, können, sobald das neue Recht in Kraft getreten ist, nur nach dessen Bestimmungen für ungültig erklärt werden, wobei jedoch die vor diesem Zeitpunkt abgelaufene Zeit bei der Fristbestimmung angerechnet wird.
 
-[^art_7-2]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_7-2]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 [^art_7-3]: AS 1999 1118; BBl 1996 I 1
 
-##### Ibis. Scheidung
+###### Ibis. Scheidung
 
 ###### 1. Grundsatz
 
-###### Art. 7*a*[^art_7a-1]
+###### Art. 7a[^art_7a-1]
 
 <sup>1</sup> Für die Scheidung gilt das neue Recht, sobald das Bundesgesetz vom 26. Juni 1998[^art_7a-2] in Kraft getreten ist.
 
@@ -10527,12 +10514,12 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 <sup>3</sup> Die Abänderung des Scheidungsurteils erfolgt nach den Vorschriften des früheren Rechts unter Vorbehalt der Bestimmungen über die Kinder und das Verfahren.
 
-[^art_7a-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_7a-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 [^art_7a-2]: AS 1999 1118; BBl 1996 I 1
 
-###### 2. Rechtshängige <br>Scheidungsprozesse
+###### 2. Rechtshängige Scheidungsprozesse
 
-###### Art. 7*b*[^art_7b-1]
+###### Art. 7b[^art_7b-1]
 
 <sup>1</sup> Auf die Scheidungsprozesse, die beim Inkrafttreten des Bundesgesetzes vom 26. Juni 1998[^art_7b-2] rechtshängig und die von einer kantonalen Instanz zu beurteilen sind, findet das neue Recht Anwendung.
 
@@ -10540,10 +10527,10 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 <sup>3</sup> Das Bundesgericht entscheidet nach bisherigem Recht, wenn der angefochtene Entscheid vor dem Inkrafttreten des Bundesgesetzes vom 26. Juni 1998 ergangen ist; dies gilt auch bei einer allfälligen Rückweisung an die kantonale Instanz.
 
-[^art_7b-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_7b-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 [^art_7b-2]: AS 1999 1118; BBl 1996 I 1
 
-##### Iter. Wirkungen <br>der Ehe im <br>Allgemeinen
+###### Iter. Wirkungen der Ehe im Allgemeinen
 
 ###### 1. Grundsatz
 
@@ -10551,49 +10538,57 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 Für die Wirkungen der Ehe im Allgemeinen gilt das neue Recht, sobald das Bundesgesetz vom 5. Oktober 1984 in Kraft getreten ist.
 
-[^art_8-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_8-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
 
 ###### 2. Name
 
-###### Art. 8*a*[^art_8a-1]
+###### Art. 8a[^art_8a-1]
 
 Die Frau, die sich unter dem bisherigen Recht verheiratet hat, kann binnen Jahresfrist seit Inkrafttreten des neuen Rechts gegenüber dem Zivilstandsbeamten erklären, sie stelle den Namen, den sie vor der Heirat trug, dem Familiennamen voran.
 
-[^art_8a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_8a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
 ###### 3. Bürgerrecht
 
-###### Art. 8*b*[^art_8b-1]
+###### Art. 8b[^art_8b-1]
 
 Die Schweizerin, die sich unter dem bisherigen Recht verheiratet hat, kann binnen Jahresfrist seit Inkrafttreten des neuen Rechts gegenüber der zuständigen Behörde ihres ehemaligen Heimatkantons erklären, sie nehme das Bürgerrecht, das sie als ledig hatte, wieder an.
 
-[^art_8b-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_8b-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-##### II. Güterrecht <br>der vor <br>1. Januar 1912 geschlossenen Ehen
+###### II. Güterrecht der vor
+
+###### 1. Januar 1912 geschlossenen Ehen[^1_januar_1912_geschlossenen_ehen-1]
+
+[^1_januar_1912_geschlossenen_ehen-1]: Für die Anwendung des Übergangsrechtes siehe auch die früheren Bestimmungen des sechsten Tit. am Schluss des ZGB. 
 
 ###### Art. 9[^art_9-1]
 
 Für die güterrechtlichen Wirkungen der Ehen, die vor dem 1. Januar 1912 geschlossen worden sind, gelten die an diesem Tag in Kraft getretenen Bestimmungen des Zivilgesetzbuches über die Anwendung bisherigen und neuen Rechts.
 
-[^art_9-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_9-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-##### IIbis. Güterrecht der nach <br>1. Januar 1912 <br>geschlossenen Ehen
+###### IIbis. Güterrecht der nach
+
+###### 1. Januar 1912[^1_januar_1912_geschlossenen_ehen-2] geschlossenen Ehen
+
+[^1_januar_1912_geschlossenen_ehen-2]: Siehe die bis zum 31. Dez. 1987 gültigen Bestimmungen am Schluss des vorliegenden Textes. 
 
 ###### 1. Im allgemeinen
 
-###### Art. 9*a*[^art_9a-1]
+###### Art. 9a[^art_9a-1]
 
 <sup>1</sup> Für die Ehen, die beim Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984 bestehen, gilt das neue Recht, soweit nichts anderes bestimmt ist.
 
 <sup>2</sup> Für die güterrechtlichen Wirkungen der Ehen, die vor Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984 aufgelöst worden sind, gilt das bisherige Recht.
 
-[^art_9a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_9a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-###### 2. Wechsel <br>von der Güterverbindung zur Errungenschaftsbeteiligung
+###### 2. Wechsel von der Güterverbindung zur Errungenschaftsbeteiligung
 
-###### a. Änderung <br>der Vermögensmassen
+###### a. Änderung der Vermögensmassen
 
-###### Art. 9*b*[^art_9b-1]
+###### Art. 9b[^art_9b-1]
 
 <sup>1</sup> Für Ehegatten, die bisher unter dem Güterstand der Güterverbindung gestanden haben, gelten im Verhältnis untereinander und gegenüber Dritten die Vorschriften über die Errungenschaftsbeteiligung.
 
@@ -10601,19 +10596,19 @@ Für die güterrechtlichen Wirkungen der Ehen, die vor dem 1. Januar 1912 geschl
 
 <sup>3</sup> Die Frau nimmt ihr eingebrachtes Gut, das ins Eigentum des Mannes übergegangen ist, in ihr Eigentum zurück oder macht hierfür eine Ersatzforderung geltend.
 
-[^art_9b-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_9b-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
 ###### b. Vorrecht
 
-###### Art. 9*c*[^art_9c-1]
+###### Art. 9c[^art_9c-1]
 
 Die bisherigen Bestimmungen über die Ersatzforderungen der Ehefrau für das eingebrachte und nicht mehr vorhandene Frauengut bei Konkurs und Pfändung von Vermögenswerten des Ehemannes bleiben nach Inkrafttreten des neuen Rechts noch zehn Jahre anwendbar.
 
-[^art_9c-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_9c-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
 ###### c. Güterrechtliche Auseinandersetzung unter dem neuen Recht
 
-###### Art. 9*d*[^art_9d-1]
+###### Art. 9d [^art_9d-1]
 
 <sup>1</sup> Nach Inkrafttreten des neuen Rechts richtet sich die güterrechtliche Auseinandersetzung unter den Ehegatten für die ganze Dauer des früheren und des neuen ordentlichen Güterstandes nach den Vorschriften über die Errungenschaftsbeteiligung, es sei denn, die Ehegatten haben im Zeitpunkt des Inkrafttretens des neuen Rechts die güterrechtliche Auseinandersetzung nach den Bestimmungen über die Güterverbindung bereits abgeschlossen.
 
@@ -10621,11 +10616,11 @@ Die bisherigen Bestimmungen über die Ersatzforderungen der Ehefrau für das ein
 
 <sup>3</sup> Wird der Güterstand aufgelöst, weil eine vor dem Inkrafttreten des neuen Rechts erhobene Klage gutgeheissen worden ist, so richtet sich die güterrechtliche Auseinandersetzung nach dem bisherigen Recht.
 
-[^art_9d-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_9d-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-###### 3. Beibehaltung <br>der Güterverbindung
+###### 3. Beibehaltung der Güterverbindung
 
-###### Art. 9*e*[^art_9e-1]
+###### Art. 9e[^art_9e-1]
 
 <sup>1</sup> Ehegatten, die unter dem ordentlichen Güterstand der Güterverbindung stehen, ohne diesen Güterstand ehevertraglich geändert zu haben, können bis spätestens ein Jahr nach Inkrafttreten des neuen Rechts durch Einreichung einer gemeinsamen schriftlichen Erklärung beim Güterrechtsregisteramt an ihrem Wohnsitz vereinbaren, die Güterverbindung beizubehalten; das Güterrechtsregisteramt führt ein Verzeichnis der Beibehaltserklärungen, das jedermann einsehen kann.
 
@@ -10633,15 +10628,15 @@ Die bisherigen Bestimmungen über die Ersatzforderungen der Ehefrau für das ein
 
 <sup>3</sup> Für das Sondergut der Ehegatten gelten inskünftig die neuen Vorschriften über die Gütertrennung.
 
-[^art_9e-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_9e-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-###### 4. Beibehaltung <br>der gesetzlichen <br>oder gerichtlichen Gütertrennung
+###### 4. Beibehaltung der gesetzlichen oder gerichtlichen Gütertrennung
 
-###### Art. 9*f*[^art_9f-1]
+###### Art. 9f [^art_9f-1]
 
 Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetreten, so gelten für die Ehegatten die neuen Bestimmungen über die Gütertrennung.
 
-[^art_9f-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_9f-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
 ###### 5. Ehevertrag
 
@@ -10655,53 +10650,53 @@ Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetrete
 
 <sup>3</sup> Vereinbarungen über die Vor- und Rückschlagsbeteiligung bei der Güterverbindung dürfen die Pflichtteilsansprüche der nichtgemeinsamen Kinder und deren Nachkommen nicht beeinträchtigen.
 
-[^art_10-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_10-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-###### b. Rechtskraft gegenüber <br>Dritten
+###### b. Rechtskraft gegenüber
 
-###### Art. 10*a*[^art_10a-1]
+###### Art. 10a[^art_10a-1]
 
 <sup>1</sup> Dritten kann der Güterstand nur entgegengehalten werden, wenn sie ihn kennen oder kennen sollten.
 
 <sup>2</sup> Hat der Ehevertrag keine Rechtskraft gegenüber Dritten, so gelten im Verhältnis zu ihnen fortan die Bestimmungen über die Errungenschaftsbeteiligung.
 
-[^art_10a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_10a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-###### c. Unterstellung unter das neue <br>Recht
+###### c. Unterstellung unter das neue Recht
 
-###### Art. 10*b*[^art_10b-1]
+###### Art. 10b[^art_10b-1]
 
 <sup>1</sup> Ehegatten, die unter Güterverbindung stehen, diesen Güterstand aber ehevertraglich geändert haben, können bis spätestens ein Jahr nach Inkrafttreten des neuen Rechts durch Einreichung einer gemeinsamen schriftlichen Erklärung beim Güterrechtsregisteramt an ihrem Wohnsitz vereinbaren, ihre Rechtsverhältnisse dem neuen ordentlichen Güterstand der Errungenschaftsbeteiligung zu unterstellen.
 
 <sup>2</sup> In diesem Falle gilt die vertragliche Beteiligung am Vorschlag inskünftig für die Gesamtsumme des Vorschlages beider Ehegatten, sofern nicht durch Ehevertrag etwas anderes vereinbart wird.
 
-[^art_10b-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_10b-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-###### d. Vertragliche Gütertrennung <br>nach bisherigem Recht
+###### d. Vertragliche Gütertrennung nach bisherigem Recht
 
-###### Art. 10*c*[^art_10c-1]
+###### Art. 10c[^art_10c-1]
 
 Haben die Ehegatten unter dem bisherigen Recht Gütertrennung vereinbart, so gelten für sie inskünftig die neuen Bestimmungen über die Gütertrennung.
 
-[^art_10c-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_10c-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-###### e. Im Hinblick auf das Inkrafttreten des <br>neuen Rechts abgeschlossene Eheverträge
+###### e. Im Hinblick auf das Inkrafttreten des neuen Rechts abgeschlossene Eheverträge
 
-###### Art. 10*d*[^art_10d-1]
+###### Art. 10d [^art_10d-1]
 
 Eheverträge, die vor dem Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984 geschlossen werden, aber erst unter dem neuen Recht ihre Wirkungen entfalten sollen, bedürfen nicht der Genehmigung der Vormundschaftsbehörde.
 
-[^art_10d-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_10d-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
 ###### f. Güterrechtsregister
 
-###### Art. 10*e*[^art_10e-1]
+###### Art. 10e[^art_10e-1]
 
 <sup>1</sup> Mit Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984 werden keine neuen Eintragungen im Güterrechtsregister mehr vorgenommen.
 
 <sup>2</sup> Das Recht, ins Register Einsicht zu nehmen, bleibt gewahrt.
 
-[^art_10e-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_10e-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
 ###### 6. Tilgung von Schulden bei der güterrechtlichen Auseinandersetzung
 
@@ -10709,17 +10704,17 @@ Eheverträge, die vor dem Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984 g
 
 Bereitet bei einer güterrechtlichen Auseinandersetzung im Zusammenhang mit dem Inkrafttreten des neuen Rechts die Zahlung von Geldschulden oder die Erstattung geschuldeter Sachen dem verpflichteten Ehegatten ernstliche Schwierigkeiten, so kann er verlangen, dass ihm Zahlungsfristen eingeräumt werden; die Forderung ist sicherzustellen, wenn es die Umstände rechtfertigen.
 
-[^art_11-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_11-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-###### 7. Schutz <br>der Gläubiger
+###### 7. Schutz der Gläubiger
 
-###### Art. 11*a*[^art_11a-1]
+###### Art. 11a[^art_11a-1]
 
 Ändert sich das eheliche Güterrecht mit dem Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984, so gelten für die Haftung die Bestimmungen über den Schutz der Gläubiger bei Änderung des Güterstandes.
 
-[^art_11a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_11a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). 
 
-##### III. Das Kindesverhältnis im <br>Allgemeinen
+###### III. Das Kindesverhältnis im Allgemeinen
 
 ###### Art. 12[^art_12-1]
 
@@ -10729,25 +10724,25 @@ Bereitet bei einer güterrechtlichen Auseinandersetzung im Zusammenhang mit dem 
 
 <sup>3</sup> Eine unter dem bisherigen Recht durch behördliche Verfügung erfolgte Übertragung oder Entziehung der elterlichen Gewalt bleibt auch nach Inkrafttreten des neuen Rechts wirksam.
 
-[^art_12-1]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_12-1]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-##### IIIbis. Adoption
+###### IIIbis. Adoption
 
-###### 1. Fortdauer <br>des bisherigen Rechts
+###### 1. Fortdauer des bisherigen
 
-###### Art. 12*a*[^art_12a-1]
+###### Art. 12a[^art_12a-1]
 
 <sup>1</sup> Die Adoption, die vor Inkrafttreten der neuen Bestimmungen des Bundesgesetzes vom 30. Juni 1972 über die Änderung des Schweizerischen Zivilgesetzbuches ausgesprochen worden ist, steht weiterhin unter dem am 1. Januar 1912[^art_12a-2] in Kraft getretenen Recht; Zustimmungen, die nach diesem Recht gültig erteilt worden sind, bleiben in jedem Falle wirksam.
 
 <sup>2</sup> Personen, die beim Inkrafttreten des Bundesgesetzes vom 7. Oktober 1994 noch nicht 20 Jahre alt sind, können auch nach Eintritt der Mündigkeit noch nach den Bestimmungen über die Unmündigen adoptiert werden, sofern das Gesuch innerhalb von zwei Jahren seit Inkrafttreten des Bundesgesetzes und vor dem 20. Geburtstag eingereicht wird.[^art_12a-3]
 
-[^art_12a-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
-[^art_12a-2]: Art. 465 ZGB in der Fassung vom 1. Jan. 1912: 1 Das angenommene Kind und seine Nachkommen haben zum Annehmenden das gleiche Erbrecht wie die ehelichen Nachkommen. 2 Der Annehmende und seine Blutsverwandten haben kein Erbrecht gegenüber dem angenommenen Kinde.
-[^art_12a-3]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169).
+[^art_12a-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
+[^art_12a-2]: Art. 465 ZGB in der Fassung vom 1. Jan. 1912: 1 Das angenommene Kind und seine Nachkommen haben zum Annehmenden das gleiche Erbrecht wie die ehelichen Nachkommen. 2 Der Annehmende und seine Blutsverwandten haben kein Erbrecht gegenüber dem angenommenen Kinde. 
+[^art_12a-3]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169). 
 
-###### 2. Unterstellung unter das <br>neue Recht
+###### 2. Unterstellung unter das neue Recht
 
-###### Art. 12*b*[^art_12b-1]
+###### Art. 12b[^art_12b-1]
 
 <sup>1</sup> Eine nach dem bisherigen Recht ausgesprochene Adoption einer unmündigen Person kann auf gemeinsames Begehren der Adoptiveltern und des Adoptivkindes binnen fünf Jahren nach Inkrafttreten der neuen Bestimmungen diesen unterstellt werden.
 
@@ -10755,11 +10750,11 @@ Bereitet bei einer güterrechtlichen Auseinandersetzung im Zusammenhang mit dem 
 
 <sup>3</sup> Anwendbar sind die neuen Bestimmungen über das Verfahren; die Zustimmung der Eltern ist nicht erforderlich.
 
-[^art_12b-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_12b-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
-###### 3. Adoption <br>mündiger oder <br>entmündigter Personen
+###### 3. Adoption mündiger oder entmündigter Personen
 
-###### Art. 12*c*[^art_12c-1]
+###### Art. 12c[^art_12c-1]
 
 <sup>1</sup> Eine mündige oder entmündigte Person kann nach den neuen Bestimmungen über die Adoption Unmündiger adoptiert werden, wenn das bisherige Recht die Adoption während ihrer Unmündigkeit nicht zugelassen hat, die Voraussetzungen des neuen Rechts aber damals erfüllt gewesen wären.
 
@@ -10767,29 +10762,27 @@ Bereitet bei einer güterrechtlichen Auseinandersetzung im Zusammenhang mit dem 
 
 <sup>3</sup> Das Gesuch ist binnen fünf Jahren seit Inkrafttreten der neuen Bestimmungen zu stellen.
 
-[^art_12c-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_12c-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200). 
 
 ###### 4. Adoptionsvermittlung
 
-###### Art. 12*c*bis[^art_12cbis-1]
+###### Art. 12c<sup>bis 392</sup>
 
 <sup>1</sup> Die von den kantonalen Aufsichtsbehörden über die Adoptionsvermittlungsstellen erteilten Bewilligungen bleiben bis zu ihrem Ablauf gültig.
 
-<sup>2</sup> Die kantonalen Aufsichtsbehörden über die Adoptionsvermittlungsstellen übermitteln der Aufsichtsbehörde des Bundes unverzüglich alle die Aufsicht und die Bewilligungsverfahren betreffenden Akten, die innerhalb der letzten fünf Jahre vor Inkrafttreten der Änderung von Artikel 269*c* vom 22. Juni 2001 angelegt worden sind.
+<sup>2</sup> Die kantonalen Aufsichtsbehörden über die Adoptionsvermittlungsstellen übermitteln der Aufsichtsbehörde des Bundes unverzüglich alle die Aufsicht und die Bewilligungsverfahren betreffenden Akten, die innerhalb der letzten fünf Jahre vor Inkrafttreten der Änderung von Artikel 269c vom 22. Juni 2001 angelegt worden sind.
 
-[^art_12cbis-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31).
+###### IIIter. Anfechtung der Ehelicherklärung
 
-##### IIIter. Anfechtung der Ehelicherklärung
-
-###### Art. 12*d*[^art_12d-1]
+###### Art. 12d[^art_12d-1]
 
 Für die Anfechtung einer unter dem bisherigen Recht erfolgten Ehelicherklärung gelten sinngemäss die Bestimmungen des neuen Rechts über die Anfechtung einer Anerkennung nach der Heirat der Eltern.
 
-[^art_12d-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_12d-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-##### IV. Vaterschaftsklage
+###### IV. Vaterschaftsklage
 
-###### 1. Hängige <br>Klagen
+###### 1. Hängige Klagen
 
 ###### Art. 13[^art_13-1]
 
@@ -10797,35 +10790,35 @@ Für die Anfechtung einer unter dem bisherigen Recht erfolgten Ehelicherklärung
 
 <sup>2</sup> Die Wirkungen bis zum Inkrafttreten des neuen Rechts bestimmen sich nach dem bisherigen Recht.
 
-[^art_13-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_13-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-###### 2. Neue <br>Klagen
+###### 2. Neue Klagen
 
-###### Art. 13*a*[^art_13a-1]
+###### Art. 13a[^art_13a-1]
 
 <sup>1</sup> Ist vor Inkrafttreten des neuen Rechts durch gerichtliche Entscheidung oder durch Vertrag eine Verpflichtung des Vaters zu Vermögensleistungen begründet worden und hat das Kind beim Inkrafttreten des neuen Rechts das zehnte Altersjahr noch nicht vollendet, so kann es binnen zwei Jahren nach den Bestimmungen des neuen Rechts auf Feststellung des Kindesverhältnisses klagen.
 
 <sup>2</sup> Beweist der Beklagte, dass seine Vaterschaft ausgeschlossen oder weniger wahrscheinlich ist als diejenige eines Dritten, so erlischt der Anspruch auf künftigen Unterhalt.
 
-[^art_13a-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
+[^art_13a-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1). 
 
-##### IVbis. Frist für die Feststellung und die Anfechtung des Kindesverhältnisses
+###### IVbis. Frist für die Feststellung und die Anfechtung des Kindesverhältnisses
 
-###### Art. 13*b*[^art_13b-1]
+###### Art. 13b[^art_13b-1]
 
 Wer durch das Inkrafttreten des Bundesgesetzes vom 7. Oktober 1994 mündig wird, kann in jedem Fall noch während eines Jahres eine Klage auf Feststellung oder Anfechtung des Kindesverhältnisses einreichen.
 
-[^art_13b-1]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169).
+[^art_13b-1]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169). 
 
-##### IVter. Unterhaltsbeiträge
+###### IVter. Unterhaltsbeiträge
 
-###### Art. 13*c*[^art_13c-1]
+###### Art. 13c[^art_13c-1]
 
 Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober 1994 bis zur Mündigkeit festgelegt worden sind, werden bis zur Vollendung des 20. Altersjahres geschuldet.
 
-[^art_13c-1]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169).
+[^art_13c-1]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169). 
 
-##### V. Vormundschaft
+###### V. Vormundschaft
 
 ###### Art. 14
 
@@ -10835,19 +10828,19 @@ Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober
 
 <sup>3</sup> Bevormundungen, die nach bisherigem Recht eingetreten sind, nach dem neuen Recht aber nicht zulässig sein würden, sind aufzuheben, bleiben aber bis zum Zeitpunkte der Aufhebung in Kraft.
 
-##### VI. Fürsorgerische Freiheitsentziehung
+###### VI. Fürsorgerische Freiheitsentziehung
 
-###### Art. 14*a*[^art_14a-1]
+###### Art. 14a[^art_14a-1]
 
 <sup>1</sup> Sobald die Gesetzesänderung vom 6. Oktober 1978 in Kraft ist, steht die fürsorgerische Freiheitsentziehung unter dem neuen Recht.
 
 <sup>2</sup> Wer sich zu diesem Zeitpunkt in einer Anstalt befindet, ist binnen eines Monats über sein Recht, den Richter anzurufen, zu unterrichten.
 
-[^art_14a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
+[^art_14a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1). 
 
-#### D. Erbrecht
+##### D. Erbrecht
 
-##### I. Erbe und <br>Erbgang
+###### I. Erbe und Erbgang
 
 ###### Art. 15
 
@@ -10855,7 +10848,7 @@ Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober
 
 <sup>2</sup> Diese Vorschrift bezieht sich sowohl auf die Erben als auf den Erbgang.
 
-##### II. Verfügungen von Todes <br>wegen
+###### II. Verfügungen von Todes wegen
 
 ###### Art. 16
 
@@ -10865,9 +10858,9 @@ Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober
 
 <sup>3</sup> Die Anfechtung wegen Überschreitung der Verfügungsfreiheit oder wegen der Art der Verfügung richtet sich bei allen Verfügungen von Todes wegen nach den Bestimmungen des neuen Rechtes, wenn der Erblasser nach dessen Inkrafttreten gestorben ist.
 
-#### E. Sachenrecht
+##### E. Sachenrecht
 
-##### I. Dingliche Rechte im <br>allgemeinen
+###### I. Dingliche Rechte im allgemeinen
 
 ###### Art. 17
 
@@ -10877,7 +10870,7 @@ Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober
 
 <sup>3</sup> Wäre ihre Errichtung nach dem neuen Rechte nicht mehr möglich, so bleiben sie unter dem bisherigen Recht.
 
-##### II. Anspruch <br>auf Eintragung <br>im Grundbuch
+###### II. Anspruch auf Eintragung im Grundbuch
 
 ###### Art. 18
 
@@ -10887,7 +10880,7 @@ Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober
 
 <sup>3</sup> Der vor dem Inkrafttreten dieses Gesetzes durch Rechtsgeschäft festgesetzte Inhalt eines dinglichen Verhältnisses bleibt auch unter dem neuen Recht anerkannt, soweit er nicht mit diesem unverträglich ist.
 
-##### III. Ersitzung
+###### III. Ersitzung
 
 ###### Art. 19
 
@@ -10895,9 +10888,9 @@ Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober
 
 <sup>2</sup> Hat jedoch eine Ersitzung, die auch dem neuen Recht entspricht, unter dem bisherigen Recht begonnen, so wird die bis zum Inkrafttreten dieses Gesetzes abgelaufene Zeit an die Ersitzungsfrist verhältnismässig angerechnet.
 
-##### IV. Besondere Eigentumsrechte
+###### IV. Besondere Eigentumsrechte
 
-###### 1. Bäume <br>auf fremdem <br>Boden
+###### 1. Bäume auf fremdem Boden
 
 ###### Art. 20[^art_20-2]
 
@@ -10905,43 +10898,37 @@ Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober
 
 <sup>2</sup> Die Kantone sind befugt, diese Verhältnisse zu beschränken oder aufzuheben.
 
-[^art_20-2]: Fassung gemäss Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_20-2]: Fassung gemäss Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
 ###### 2. Stockwerkeigentum
 
 ###### a. Ursprüngliches
 
-###### Art. 20bis[^art_20bis-1]
+###### Art. 20<sup>bis 400</sup>
 
 Das vom früheren kantonalen Recht beherrschte Stockwerkeigentum ist den neuen Vorschriften dieses Gesetzes unterstellt, auch wenn die Stockwerke oder Stockwerkteile nicht als Wohnungen oder Geschäftsraumeinheiten in sich abgeschlossen sind.
 
-[^art_20bis-1]: Eingefügt durch Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
-
 ###### b. Umgewandeltes
 
-###### Art. 20ter[^art_20ter-1]
+###### Art. 20<sup>ter 401</sup>
 
 <sup>1</sup> Die Kantone können auch Stockwerkeigentum, das in Formen des am 1. Januar 1912 in Kraft getretenen Rechtes in das Grundbuch eingetragen worden ist, den neuen Vorschriften über das Stockwerkeigentum unterstellen.
 
 <sup>2</sup> Die Unterstellung wird wirksam mit der entsprechenden Änderung der Einträge im Grundbuch.
 
-[^art_20ter-1]: Eingefügt durch Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+###### c. Bereinigung der Grundbücher
 
-###### c. Bereinigung <br>der Grundbücher
-
-###### Art. 20quater[^art_20quater-1]
+###### Art. 20<sup>quater 402</sup>
 
 Die Kantone können zur Durchführung der Unterstellung des umgewandelten Stockwerkeigentums unter die neuen Vorschriften und zur Eintragung des bestehenden eigentlichen Stockwerkeigentums die Bereinigung der Grundbücher anordnen und dafür besondere Verfahrensvorschriften erlassen.
 
-[^art_20quater-1]: Eingefügt durch Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
-
-##### V. Grunddienstbarkeiten
+###### V. Grunddienstbarkeiten
 
 ###### Art. 21
 
 Die vor dem Inkrafttreten dieses Gesetzes entstandenen Grunddienstbarkeiten bleiben nach der Einführung des Grundbuches auch ohne Eintragung in Kraft, können aber, solange sie nicht eingetragen sind, gutgläubigen Dritten gegenüber nicht geltend gemacht werden.
 
-##### VI. Grundpfandrechte
+###### VI. Grundpfandrechte
 
 ###### 1. Anerkennung der bestehenden Pfandtitel
 
@@ -10951,7 +10938,7 @@ Die vor dem Inkrafttreten dieses Gesetzes entstandenen Grunddienstbarkeiten blei
 
 <sup>2</sup> Den Kantonen bleibt es jedoch vorbehalten, eine Neuausfertigung der bestehenden Pfandtitel auf der Grundlage des neuen Rechtes mit bestimmten Fristen vorzuschreiben.
 
-###### 2. Errichtung <br>von Pfandrechten
+###### 2. Errichtung von Pfandrechten
 
 ###### Art. 23
 
@@ -10959,7 +10946,7 @@ Die vor dem Inkrafttreten dieses Gesetzes entstandenen Grunddienstbarkeiten blei
 
 <sup>2</sup> Für deren Errichtung bleiben bis zur Einführung des Grundbuches die bisherigen kantonal-rechtlichen Formen in Kraft.
 
-###### 3. Tilgung <br>von Titeln
+###### 3. Tilgung von Titeln
 
 ###### Art. 24
 
@@ -10975,7 +10962,7 @@ Die vor dem Inkrafttreten dieses Gesetzes entstandenen Grunddienstbarkeiten blei
 
 <sup>2</sup> Hat jedoch der Gläubiger vermöge besonderer Abrede gewisse Gegenstände in rechtsgültiger Weise mit dem Grundstück verpfändet erhalten, so bleibt das Pfandrecht an diesen in Kraft, auch wenn sie nach dem neuen Recht nicht mitverpfändet sein würden.
 
-###### 5. Rechte und Pflichten aus <br>dem Grundpfand
+###### 5. Rechte und Pflichten aus dem Grundpfand
 
 ###### a. Im allgemeinen
 
@@ -11015,9 +11002,9 @@ Die Kündbarkeit der Pfandforderungen und die Übertragung der Pfandtitel werden
 
 <sup>2</sup> Die Kantone können weitere Übergangsbestimmungen aufstellen.[^art_30-3]
 
-[^art_30-3]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
+[^art_30-3]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333). 
 
-###### 8. Einschränkung nach dem <br>Schätzungswert
+###### 8. Einschränkung nach dem Schätzungswert
 
 ###### a. Im allgemeinen
 
@@ -11027,7 +11014,7 @@ Die Kündbarkeit der Pfandforderungen und die Übertragung der Pfandtitel werden
 
 <sup>2</sup> Pfandstellen, die unter dem bisherigen Recht in gültiger Weise belastet worden sind, bleiben unter dem neuen bis zu ihrer Löschung gewahrt, und es können die bestehenden Pfandrechte auf diesen Pfandstellen erneuert werden ohne Rücksicht auf die beschränkenden Vorschriften des neuen Rechtes.
 
-###### b. Fortdauer <br>des bisherigen Rechtes
+###### b. Fortdauer des bisherigen Rechtes
 
 ###### Art. 32
 
@@ -11045,9 +11032,9 @@ Die Kündbarkeit der Pfandforderungen und die Übertragung der Pfandtitel werden
 
 <sup>3</sup> …[^art_33-1]
 
-[^art_33-1]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
+[^art_33-1]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333). 
 
-##### VII. Fahrnispfandrechte
+###### VII. Fahrnispfandrechte
 
 ###### 1. Formvorschriften
 
@@ -11065,7 +11052,7 @@ Die Kündbarkeit der Pfandforderungen und die Übertragung der Pfandtitel werden
 
 <sup>2</sup> Ein vor dem Inkrafttreten dieses Gesetzes geschlossener Verfallsvertrag verliert mit diesem Zeitpunkte seine Gültigkeit.
 
-##### VIII. Retentionsrecht
+###### VIII. Retentionsrecht
 
 ###### Art. 36
 
@@ -11075,15 +11062,15 @@ Die Kündbarkeit der Pfandforderungen und die Übertragung der Pfandtitel werden
 
 <sup>3</sup> Früher entstandene Retentionsrechte unterliegen bezüglich ihrer Wirksamkeit den Bestimmungen dieses Gesetzes.
 
-##### IX. Besitz
+###### IX. Besitz
 
 ###### Art. 37
 
 Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
-##### X. Grundbuch
+###### X. Grundbuch
 
-###### 1. Anlegung <br>des Grundbuches
+###### 1. Anlegung des Grundbuches
 
 ###### Art. 38
 
@@ -11103,7 +11090,7 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 <sup>3</sup> Die nähere Ordnung der Kostentragung wird endgültig durch die Bundesversammlung aufgestellt.
 
-###### b. Verhältnis <br>zum Grundbuch
+###### b. Verhältnis zum Grundbuch
 
 ###### Art. 40
 
@@ -11119,7 +11106,7 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 <sup>2</sup> Die Vermessung und die Einführung des Grundbuches kann für die einzelnen Bezirke eines Kantons nacheinander erfolgen.
 
-###### d. Art der <br>Vermessung
+###### d. Art der Vermessung
 
 ###### Art. 42
 
@@ -11127,7 +11114,7 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 <sup>2</sup> Über Gebiete, für die eine genauere Vermessung nicht erforderlich ist, wie Wälder und Weiden von beträchtlicher Ausdehnung, soll eine vereinfachte Planaufnahme angeordnet werden.
 
-###### 3. Eintragung <br>der dinglichen Rechte
+###### 3. Eintragung der dinglichen Rechte
 
 ###### a. Verfahren
 
@@ -11147,7 +11134,7 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 <sup>2</sup> Der Gesetzgebung des Bundes oder der Kantone bleibt es vorbehalten, alle im Grundbuche nicht eingetragenen dinglichen Rechte auf einen bestimmten Zeitpunkt nach vorausgehender Auskündung für aufgehoben zu erklären.
 
-###### 4. Behandlung aufgehobener <br>Rechte
+###### 4. Behandlung aufgehobener Rechte
 
 ###### Art. 45[^art_45-1]
 
@@ -11155,9 +11142,9 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 <sup>2</sup> Sind sie aus irgendwelchem Grunde untergegangen, so können sie nicht neu begründet werden.
 
-[^art_45-1]: Fassung gemäss Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_45-1]: Fassung gemäss Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461). 
 
-###### 5. Verschiebung der Einführung <br>des Grundbuches
+###### 5. Verschiebung der Einführung des Grundbuches
 
 ###### Art. 46
 
@@ -11171,7 +11158,7 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 Das Sachenrecht dieses Gesetzes tritt im Allgemeinen in Kraft, auch ohne dass die Grundbücher angelegt worden sind.
 
-###### 7. Wirkung <br>kantonaler Formen
+###### 7. Wirkung kantonaler Formen
 
 ###### Art. 48
 
@@ -11181,9 +11168,9 @@ Das Sachenrecht dieses Gesetzes tritt im Allgemeinen in Kraft, auch ohne dass di
 
 <sup>3</sup> Dagegen besteht, solange nicht das Grundbuch selbst eingeführt oder eine andere Einrichtung ihm gleichgestellt ist, eine Grundbuchwirkung zugunsten des gutgläubigen Dritten nicht.
 
-#### F. Verjährung
+##### F. Verjährung
 
-##### Art. 49
+###### Art. 49
 
 <sup>1</sup> Wo eine Verjährung von fünf oder mehr Jahren neu eingeführt ist, wird der abgelaufene Zeitraum einer vor dem Inkrafttreten dieses Gesetzes begonnenen Verjährung angerechnet, wobei jedoch zur Vollendung der Verjährung noch mindestens zwei Jahre seit diesem Zeitpunkte ablaufen müssen.
 
@@ -11191,27 +11178,27 @@ Das Sachenrecht dieses Gesetzes tritt im Allgemeinen in Kraft, auch ohne dass di
 
 <sup>3</sup> Im Übrigen gelten für die Verjährung von diesem Zeitpunkte an die Bestimmungen des neuen Rechtes.
 
-#### G. Vertragsformen
+##### G. Vertragsformen
 
-##### Art. 50
+###### Art. 50
 
 Verträge, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen worden sind, behalten ihre Gültigkeit, auch wenn ihre Form den Vorschriften des neuen Rechtes nicht entspricht.
 
-### Zweiter Abschnitt: <br>Einführungs- und Übergangsbestimmungen
+#### Zweiter Abschnitt: Einführungs- und Übergangsbestimmungen 
 
-#### A. Aufhebung <br>des kantonalen Zivilrechtes
+##### A. Aufhebung des kantonalen Zivilrechtes
 
-##### Art. 51
+###### Art. 51
 
 Mit dem Inkrafttreten dieses Gesetzes sind die zivilrechtlichen Bestimmungen der Kantone aufgehoben, soweit nicht bundesrechtlich etwas anderes vorgesehen ist.
 
-#### B. Ergänzende kantonale <br>Anordnungen
+##### B. Ergänzende kantonale Anordnungen
 
-##### I. Recht <br>und Pflicht <br>der Kantone
+###### I. Recht und Pflicht der Kantone
 
 ###### Art. 52
 
-<sup>1</sup> Die Kantone treffen die zur Ergänzung dieses Gesetzes vorgesehenen Anordnungen, wie namentlich in Bezug auf die Zuständigkeit der Behörden und die Einrichtung der Zivilstands, Vormundschafts- und Grundbuchämter.
+<sup>1</sup> Die Kantone treffen die zur Ergänzung dieses Gesetzes vorgesehenen Anordnungen, wie namentlich in Bezug auf die Zuständigkeit der Behörden und die Einrichtung der Zivilstands-, Vormundschafts- und Grundbuchämter.
 
 <sup>2</sup> Soweit das neue Recht zu seiner Ausführung notwendig der Ergänzung durch kantonale Anordnungen bedarf, sind die Kantone verpflichtet, solche aufzustellen, und können sie vorläufig auf dem Verordnungswege erlassen.[^art_52-1]
 
@@ -11219,11 +11206,11 @@ Mit dem Inkrafttreten dieses Gesetzes sind die zivilrechtlichen Bestimmungen der
 
 <sup>4</sup> Kantonale Anordnungen zu den übrigen Bestimmungen des Zivilgesetzbuches bedürfen nur dann einer Genehmigung, wenn sie im Anschluss an eine Änderung des Bundesrechts erlassen werden.[^art_52-3]
 
-[^art_52-1]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
-[^art_52-2]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
-[^art_52-3]: Eingefügt durch Ziff. II 21 des BG vom 15. Dez 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
+[^art_52-1]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333). 
+[^art_52-2]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333). 
+[^art_52-3]: Eingefügt durch Ziff. II 21 des BG vom 15. Dez 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333). 
 
-##### II. Ersatzverordnungen <br>des Bundes
+###### II. Ersatzverordnungen des Bundes
 
 ###### Art. 53
 
@@ -11231,9 +11218,9 @@ Mit dem Inkrafttreten dieses Gesetzes sind die zivilrechtlichen Bestimmungen der
 
 <sup>2</sup> Macht ein Kanton in einer Sache, die einer ergänzenden Verordnung nicht notwendig bedarf, von seiner Befugnis keinen Gebrauch, so verbleibt es bei den Vorschriften dieses Gesetzes.
 
-#### C. Bezeichnung der zuständigen Behörden
+##### C. Bezeichnung der zuständigen Behörden
 
-##### Art. 54
+###### Art. 54
 
 <sup>1</sup> Wo dieses Gesetz von einer zuständigen Behörde spricht, bestimmen die Kantone, welche bereits vorhandene oder erst zu schaffende Behörde zuständig sein soll.
 
@@ -11241,65 +11228,63 @@ Mit dem Inkrafttreten dieses Gesetzes sind die zivilrechtlichen Bestimmungen der
 
 <sup>3</sup> Das Verfahren vor der zuständigen Behörde ordnen die Kantone.
 
-#### D. Öffentliche <br>Beurkundung
+##### D. Öffentliche Beurkundung
 
-##### Art. 55
+###### Art. 55
 
 <sup>1</sup> Die Kantone bestimmen, in welcher Weise auf ihrem Gebiete die öffentliche Beurkundung hergestellt wird.
 
 <sup>2</sup> Sie haben für die Errichtung von öffentlichen Urkunden in fremder Sprache ordnende Bestimmungen aufzustellen.
 
-#### E. Wasserrechtsverleihungen
+##### E. Wasserrechtsverleihungen
 
-##### Art. 56[^art_56-1]
+###### Art. 56[^art_56-1]
 
 Bis zum Erlass einer bundesrechtlichen Ordnung gilt für die Wasserrechtsverleihungen folgende Bestimmung:
 
 Die Wasserrechtsverleihungen an öffentlichen Gewässern können, sobald sie auf wenigstens 30 Jahre oder auf unbestimmte Zeit ausgestellt und nicht als Dienstbarkeit mit einem herrschenden Grundstück verbunden sind, als selbständige und dauernde Rechte in das Grundbuch aufgenommen werden.
 
-[^art_56-1]: Siehe heute Art. 59 des BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
+[^art_56-1]: Siehe heute Art. 59 des BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80). 
 
-#### F.–H.
+###### Art. 57[^art_57-1]
 
-##### Art. 57[^art_57-1]
+[^art_57-1]: Aufgehoben durch Art. 53 Abs. 1 Bst. b des BG vom 8. Nov. 1934 über die Banken und Sparkassen (SR 952.0). 
 
-[^art_57-1]: Aufgehoben durch Art. 53 Abs. 1 Bst. b des BG vom 8. Nov. 1934 über die Banken und Sparkassen (SR 952.0).
+##### J. Schuldbetreibung und Konkurs
 
-#### J. Schuldbetreibung <br>und Konkurs
-
-##### Art. 58[^art_58-1]
+###### Art. 58[^art_58-1]
 
 Das Bundesgesetz vom 11. April 1889[^art_58-2] über Schuldbetreibung und Konkurs wird mit dem Inkrafttreten dieses Gesetzes abgeändert wie folgt:
 
 …[^art_58-3]
 
-[^art_58-1]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (SR 220).
+[^art_58-1]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (SR 220). 
 [^art_58-2]: SR 281.1
-[^art_58-3]: Text siehe im genannten BG. Für die Fassung der Art. 132bis, 141 Abs. 3 und 258 Abs. 4 siehe AS 24 233 SchlT Art. 60.
+[^art_58-3]: Text siehe im genannten BG. Für die Fassung der Art. 132bis, 141 Abs. 3 und 258 Abs. 4 siehe AS 24 233 SchlT Art. 60. 
 
-#### K. Anwendung schweizerischen <br>und fremden <br>Rechtes
+##### K. Anwendung schweizerischen und fremden Rechtes
 
-##### Art. 59[^art_59-1]
+###### Art. 59[^art_59-1]
 
 <sup>1</sup> Das Bundesgesetz vom 25. Juni 1891[^art_59-2] betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter bleibt für die Rechtsverhältnisse der Schweizer im Auslande und der Ausländer in der Schweiz, und soweit kantonal verschiedenes Recht zur Anwendung kommt, in Kraft.
 
 <sup>2</sup> …[^art_59-3]
 
-<sup>3</sup> Das Bundesgesetz vom 25. Juni 1891 erhält folgende Einfügung: Art. 7*a*–7*i*
+<sup>3</sup> Das Bundesgesetz vom 25. Juni 1891 erhält folgende Einfügung: Art. 7a–7i
 
 …
 
-[^art_59-1]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (SR 220).
-[^art_59-2]: [BS 2 737; AS 1972 2819 II 1, 1977 237 II 1, 1986 122 II 1. AS 1988 1776 Anhang Ziff. I Bst. a]. Siehe heute das IPRG vom 18. Dez. 1987 (SR 291).
+[^art_59-1]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (SR 220). 
+[^art_59-2]: [BS 2 737; AS 1972 2819 II 1, 1977 237 II 1, 1986 122 II 1. AS 1988 1776 Anhang Ziff. I Bst. a]. Siehe heute das IPRG vom 18. Dez. 1987 (SR 291). 
 [^art_59-3]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191).
 
-#### L. Aufhebung <br>von Bundeszivilrecht
+##### L. Aufhebung von Bundeszivilrecht
 
-##### Art. 60[^art_60-1]
+###### Art. 60[^art_60-1]
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zivilrechtlichen Bestimmungen des Bundes aufgehoben.
 
-<sup>2</sup> Insbesondere sind aufgehoben: <br>das Bundesgesetz vom 24. Dezember 1874[^art_60-2] betreffend Feststellung und Beurkundung des Zivilstandes und die Ehe; <br>das Bundesgesetz vom 22. Juni 1881[^art_60-3] betreffend die persönliche Handlungsfähigkeit; <br>das Bundesgesetz vom 14. Juni 1881[^art_60-4] über das Obligationenrecht.
+<sup>2</sup> Insbesondere sind aufgehoben: das Bundesgesetz vom 24. Dezember 1874[^art_60-2] betreffend Feststellung und Beurkundung des Zivilstandes und die Ehe; das Bundesgesetz vom 22. Juni 1881[^art_60-3] betreffend die persönliche Handlungsfähigkeit; das Bundesgesetz vom 14. Juni 1881[^art_60-4] über das Obligationenrecht.
 
 <sup>3</sup> In Geltung bleiben die Spezialgesetze betreffend das Eisenbahn-, Dampfschiff-, Post-, Telegraphen- und Telefonrecht, die Verpfändung und Zwangsliquidation der Eisenbahnen, diejenigen betreffend die Fabrikarbeit und die Haftbarkeit aus Fabrikbetrieb und aus andern Unternehmungen sowie alle Bundesgesetze über Gegenstände des Obligationenrechts, die neben dem Bundesgesetz vom 14. Juni 1881[^art_60-5] über das Obligationenrecht erlassen worden sind.
 
@@ -11309,33 +11294,31 @@ Das Bundesgesetz vom 11. April 1889[^art_58-2] über Schuldbetreibung und Konkur
 [^art_60-4]: [AS 5 635, 11 490; SR 221.229.1 Art. 103 Abs. 1]
 [^art_60-5]: [AS 5 635, 11 490]
 
-#### M. Schlussbestimmung
+##### M. Schlussbestimmung
 
-##### Art. 61[^art_61-1]
+###### Art. 61[^art_61-1]
 
 <sup>1</sup> Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
 
 <sup>2</sup> Der Bundesrat ist unter Zustimmung der Bundesversammlung befugt, einzelne Bestimmungen schon früher in Kraft zu setzen.
 
-[^art_61-1]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (SR 220).
+[^art_61-1]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (SR 220). 
 
-## Wortlaut der früheren Bestimmungen[^wortlaut_der_früheren_bestimmungen_des_s-1] des sechsten Titels
+##### Wortlaut der früheren Bestimmungen[^wortlaut_der_früheren_bestimmungen423_de-1] des sechsten Titels
 
-[^wortlaut_der_früheren_bestimmungen_des_s-1]: BS 2 3. Diese Bestimmungen sind als Übergangsrecht insofern noch anwendbar, als es die Art. 9a ff. SchlT (Revision des Eherechtes vom 5. Okt. 1984) vorsehen.
+[^wortlaut_der_früheren_bestimmungen423_de-1]: BS 2 3. Diese Bestimmungen sind als Übergangsrecht insofern noch anwendbar, als es die Art. 9a ff. SchlT (Revision des Eherechtes vom 5. Okt. 1984) vorsehen. 
 
-### Sechster Titel: Das Güterrecht der Ehegatten
+### Sechster Titel: Das Güterrecht der Ehegatten Erster Abschnitt: Allgemeine Vorschriften 
 
-#### Erster Abschnitt: Allgemeine Vorschriften
+#### A. Ordentlicher Güterstand
 
-##### A. Ordentlicher Güterstand
-
-###### Art. 178
+##### Art. 178
 
 Die Ehegatten stehen unter den Vorschriften der Güterverbindung, insofern sie nicht durch Ehevertrag etwas anderes vereinbaren oder unter ihnen der ausserordentliche Güterstand eingetreten ist.
 
-##### B. Güterstand <br>des Ehevertrages
+#### B. Güterstand des Ehevertrages
 
-###### I. Inhalt <br>des Vertrages
+##### I. Inhalt des Vertrages
 
 ###### Art. 179
 
@@ -11345,7 +11328,7 @@ Die Ehegatten stehen unter den Vorschriften der Güterverbindung, insofern sie n
 
 <sup>3</sup> Ein nach Eingehung der Ehe abgeschlossener Ehevertrag darf die bisherige Haftung des Vermögens gegenüber Dritten nicht beeinträchtigen.
 
-###### II. Vertragsfähigkeit
+##### II. Vertragsfähigkeit
 
 ###### Art. 180
 
@@ -11353,7 +11336,7 @@ Die Ehegatten stehen unter den Vorschriften der Güterverbindung, insofern sie n
 
 <sup>2</sup> Sind sie unmündig oder entmündigt, so ist die Zustimmung ihrer gesetzlichen Vertreter erforderlich.
 
-###### III. Form <br>des Vertrages
+##### III. Form des Vertrages
 
 ###### Art. 181
 
@@ -11363,9 +11346,9 @@ Die Ehegatten stehen unter den Vorschriften der Güterverbindung, insofern sie n
 
 <sup>3</sup> Der Ehevertrag erhält Rechtskraft gegenüber Dritten nach den Vorschriften über das Güterrechtsregister.
 
-##### C. Ausserordentlicher <br>Güterstand
+#### C. Ausserordentlicher Güterstand
 
-###### I. Gesetzliche <br>Gütertrennung
+##### I. Gesetzliche Gütertrennung
 
 ###### Art. 182
 
@@ -11373,7 +11356,7 @@ Die Ehegatten stehen unter den Vorschriften der Güterverbindung, insofern sie n
 
 <sup>2</sup> Sind zur Zeit der Eheschliessung Gläubiger vorhanden, die Verlustscheine besitzen, so kann jedes der Brautleute die Gütertrennung dadurch begründen, dass es diesen Güterstand vor der Trauung in das Güterrechtsregister eintragen lässt.
 
-###### II. Gerichtliche Gütertrennung
+##### II. Gerichtliche Gütertrennung
 
 ###### 1. Auf Begehren der Ehefrau
 
@@ -11401,7 +11384,7 @@ Der Richter hat auf Begehren des Ehemannes die Gütertrennung anzuordnen:
 
 Der Richter hat die Gütertrennung auf Begehren eines Gläubigers anzuordnen, wenn dieser bei der gegen einen Ehegatten durchgeführten Betreibung auf Pfändung zu Verlust gekommen ist.
 
-###### III. Beginn der Gütertrennung
+##### III. Beginn der Gütertrennung
 
 ###### Art. 186
 
@@ -11411,7 +11394,7 @@ Der Richter hat die Gütertrennung auf Begehren eines Gläubigers anzuordnen, we
 
 <sup>3</sup> Der Eintritt der Gütertrennung wird im Falle des Konkurses oder des gerichtlichen Urteils zur Eintragung in das Güterrechtsregister von Amtes wegen angemeldet.
 
-###### IV. Aufhebung der Gütertrennung
+##### IV. Aufhebung der Gütertrennung
 
 ###### Art. 187
 
@@ -11421,9 +11404,9 @@ Der Richter hat die Gütertrennung auf Begehren eines Gläubigers anzuordnen, we
 
 <sup>3</sup> Die Wiederherstellung ist zur Eintragung in das Güterrechtsregister von Amtes wegen anzumelden.
 
-##### D. Wechsel des Güterstandes
+#### D. Wechsel des Güterstandes
 
-###### I. Haftung
+##### I. Haftung
 
 ###### Art. 188
 
@@ -11433,7 +11416,7 @@ Der Richter hat die Gütertrennung auf Begehren eines Gläubigers anzuordnen, we
 
 <sup>3</sup> Was die Ehefrau aus dem Konkurse des Ehemannes oder in einer Anschlusspfändung zurück erhält, bleibt den Gläubigern des Ehemannes, soweit sie nicht auch Gläubiger der Ehefrau sind, entzogen.
 
-###### II. Auseinandersetzung bei Eintritt der Gütertrennung
+##### II. Auseinandersetzung bei Eintritt der Gütertrennung
 
 ###### Art. 189
 
@@ -11443,9 +11426,9 @@ Der Richter hat die Gütertrennung auf Begehren eines Gläubigers anzuordnen, we
 
 <sup>3</sup> Behält der Ehemann während der Auseinandersetzung Frauengut in seiner Verfügungsgewalt, so hat er auf Verlangen der Ehefrau Sicherheit zu leisten.
 
-##### E. Sondergut
+#### E. Sondergut
 
-###### I. Entstehung
+##### I. Entstehung
 
 ###### 1. Im allgemeinen
 
@@ -11455,7 +11438,7 @@ Der Richter hat die Gütertrennung auf Begehren eines Gläubigers anzuordnen, we
 
 <sup>2</sup> Was ein Ehegatte als Pflichtteil von seinen Verwandten zu beanspruchen hat, kann ihm nicht als Sondergut zugewendet werden.
 
-###### 2. Kraft <br>Gesetzes
+###### 2. Kraft Gesetzes
 
 ###### Art. 191
 
@@ -11465,7 +11448,7 @@ Kraft Gesetzes sind Sondergut:
 - 2. die Vermögenswerte des Frauengutes, mit denen die Ehefrau einen Beruf oder ein Gewerbe betreibt;
 - 3. der Erwerb der Ehefrau aus selbständiger Arbeit.
 
-###### II. Wirkung
+##### II. Wirkung
 
 ###### Art. 192
 
@@ -11473,7 +11456,7 @@ Kraft Gesetzes sind Sondergut:
 
 <sup>2</sup> Die Ehefrau hat ihren Arbeitserwerb, soweit erforderlich, für die Bedürfnisse des Haushaltes zu verwenden.
 
-###### III. Beweislast
+##### III. Beweislast
 
 ###### Art. 193
 
@@ -11483,7 +11466,7 @@ Behauptet ein Ehegatte, dass ein Vermögenswert zum Sondergut gehöre, so ist er
 
 ##### A. Eigentumsverhältnisse
 
-###### I. Eheliches <br>Vermögen
+###### I. Eheliches Vermögen
 
 ###### Art. 194
 
@@ -11491,7 +11474,7 @@ Behauptet ein Ehegatte, dass ein Vermögenswert zum Sondergut gehöre, so ist er
 
 <sup>2</sup> Ausgenommen hievon ist das Sondergut der Ehefrau.
 
-###### II. Eigentum <br>von Mann <br>und Frau
+###### II. Eigentum von Mann und Frau
 
 ###### Art. 195
 
@@ -11511,7 +11494,7 @@ Behauptet ein Ehegatte, dass ein Vermögenswert zum Sondergut gehöre, so ist er
 
 ###### IV. Inventar
 
-###### 1. Errichtung <br>und Beweiskraft
+###### 1. Errichtung und Beweiskraft
 
 ###### Art. 197
 
@@ -11519,7 +11502,7 @@ Behauptet ein Ehegatte, dass ein Vermögenswert zum Sondergut gehöre, so ist er
 
 <sup>2</sup> Ist ein solches Inventar binnen sechs Monaten nach der Einbringung errichtet worden, so wird es als richtig vermutet.
 
-###### 2. Bedeutung <br>der Schätzung
+###### 2. Bedeutung der Schätzung
 
 ###### Art. 198
 
@@ -11527,13 +11510,13 @@ Behauptet ein Ehegatte, dass ein Vermögenswert zum Sondergut gehöre, so ist er
 
 <sup>2</sup> Sind Gegenstände in guten Treuen während der Ehe unter dem Schätzungswerte veräussert worden, so tritt der Erlös an die Stelle der Schätzungssumme.
 
-###### V. Eigentum <br>des Ehemannes <br>am Frauengut
+###### V. Eigentum des Ehemannes am Frauengut
 
 ###### Art. 199
 
 Mit der Schätzung kann unter Beobachtung der Vorschriften über den Ehevertrag binnen sechs Monaten nach der Einbringung des Frauengutes die Bestimmung verbunden werden, dass das Frauengut zum Schätzungsbetrag in das Eigentum des Ehemannes übergehen und die Frauengutsforderung unverändert bleiben soll.
 
-##### B. Verwaltung, Nutzung, <br>Verfügungsbefugnis
+##### B. Verwaltung, Nutzung, Verfügungsbefugnis
 
 ###### I. Verwaltung
 
@@ -11581,7 +11564,7 @@ Soweit die Vertretung der ehelichen Gemeinschaft es rechtfertigt, hat die Ehefra
 
 <sup>2</sup> Gegen die Verweigerung kann die Ehefrau die Entscheidung der Vormundschaftsbehörde anrufen.
 
-##### C. Sicherung <br>der Ehefrau
+##### C. Sicherung der Ehefrau
 
 ###### Art. 205
 
@@ -11605,9 +11588,9 @@ Der Ehemann ist haftbar:
 - 2. für die Schulden, die er während der Ehe begründet;
 - 3. für die Schulden, die sich aus der Vertretung der ehelichen Gemeinschaft durch die Ehefrau ergeben.
 
-###### II. Haftung <br>der Ehefrau
+###### II. Haftung der Ehefrau
 
-###### 1. Mit dem <br>ganzen <br>Vermögen
+###### 1. Mit dem ganzen Vermögen
 
 ###### Art. 207
 
@@ -11621,7 +11604,7 @@ Der Ehemann ist haftbar:
 
 <sup>2</sup> Für die Schulden, die von ihr oder vom Ehemanne für den gemeinsamen Haushalt eingegangen werden, haftet sie, soweit der Ehemann nicht zahlungsfähig ist.
 
-###### 2. Mit dem <br>Sondergut
+###### 2. Mit dem Sondergut
 
 ###### Art. 208
 
@@ -11643,9 +11626,9 @@ Der Ehemann ist haftbar:
 
 <sup>2</sup> Sind Sondergutsschulden der Ehefrau aus dem ehelichen Vermögen oder Schulden, für die eheliches Vermögen haftet, aus dem Sondergute getilgt worden, so kann die Ausgleichung schon während der Ehe gefordert werden.
 
-###### II. Konkurs <br>des Ehemannes und Pfändung
+###### II. Konkurs des Ehemannes und Pfändung
 
-###### 1. Anspruch <br>der Ehefrau
+###### 1. Anspruch der Ehefrau
 
 ###### Art. 210
 
@@ -11665,9 +11648,9 @@ Der Ehemann ist haftbar:
 
 [^art_211-1]: SR 281.1
 
-##### F. Auflösung <br>des ehelichen <br>Vermögens
+##### F. Auflösung des ehelichen Vermögens
 
-###### I. Tod der <br>Ehefrau
+###### I. Tod der Ehefrau
 
 ###### Art. 212
 
@@ -11675,7 +11658,7 @@ Der Ehemann ist haftbar:
 
 <sup>2</sup> Für das Fehlende hat der Ehemann, soweit er verantwortlich ist und unter Anrechnung dessen, was er von der Ehefrau zu fordern hat, Ersatz zu leisten.
 
-###### II. Tod des <br>Ehemannes
+###### II. Tod des Ehemannes
 
 ###### Art. 213
 
@@ -11695,7 +11678,7 @@ Stirbt der Ehemann, so nimmt die Ehefrau das noch vorhandene eingebrachte Frauen
 
 ##### A. Allgemeine Gütergemeinschaft
 
-###### I. Eheliches <br>Vermögen
+###### I. Eheliches Vermögen
 
 ###### Art. 215
 
@@ -11747,9 +11730,9 @@ Der Ehemann ist persönlich und mit dem Gesamtgute haftbar:
 - 2. für die Schulden, die sich aus der Vertretung der ehelichen Gemeinschaft durch die Ehefrau ergeben;
 - 3. für alle andern Schulden, die während der Ehe durch ihn oder zu Lasten des Gesamtgutes durch die Ehefrau begründet werden.
 
-###### 2. Schulden <br>der Ehefrau
+###### 2. Schulden der Ehefrau
 
-###### a. Der Ehefrau <br>und des Gesamtgutes
+###### a. Der Ehefrau und des Gesamtgutes
 
 ###### Art. 220
 
@@ -11803,9 +11786,9 @@ Während der Dauer der Gütergemeinschaft geht die Zwangsvollstreckung für die 
 
 [^art_224-1]: SR 281.1
 
-###### V. Auflösung <br>des ehelichen <br>Vermögens
+###### V. Auflösung des ehelichen Vermögens
 
-###### 1. Grösse <br>der Anteile
+###### 1. Grösse der Anteile
 
 ###### a. Nach Gesetz
 
@@ -11873,7 +11856,7 @@ Bei der Teilung kann der überlebende Ehegatte verlangen, dass ihm auf Anrechnun
 
 ###### IV. Aufhebung
 
-###### 1. Durch <br>Erklärung
+###### 1. Durch Erklärung
 
 ###### Art. 232
 
@@ -11904,7 +11887,7 @@ Bei der Teilung kann der überlebende Ehegatte verlangen, dass ihm auf Anrechnun
 
 <sup>2</sup> Wird diese Aufhebung von dem Gläubiger eines Kindes gefordert, so können die übrigen Beteiligten verlangen, dass es ausscheide.
 
-###### 4. Durch Heirat <br>oder Tod <br>eines Kindes
+###### 4. Durch Heirat oder Tod eines Kindes
 
 ###### Art. 235
 
@@ -11924,7 +11907,7 @@ Bei der Teilung kann der überlebende Ehegatte verlangen, dass ihm auf Anrechnun
 
 <sup>3</sup> Die Auseinandersetzung darf nicht zur Unzeit vorgenommen werden.
 
-##### C. Beschränkte <br>Gütergemeinschaft
+##### C. Beschränkte Gütergemeinschaft
 
 ###### I. Mit Gütertrennung
 
@@ -11954,7 +11937,7 @@ Bei der Teilung kann der überlebende Ehegatte verlangen, dass ihm auf Anrechnun
 
 <sup>3</sup> Für das bei Eingehung oder während der Ehe von Mann und Frau eingebrachte Vermögen gelten die Regeln der Güterverbindung.
 
-###### 2. Beteiligung <br>am Vor- und Rückschlag
+###### 2. Beteiligung am Vor- und Rückschlag
 
 ###### Art. 240
 
@@ -11974,7 +11957,7 @@ Bei der Teilung kann der überlebende Ehegatte verlangen, dass ihm auf Anrechnun
 
 <sup>2</sup> Wird sie durch Ehevertrag begründet, so erstreckt sie sich auf das ganze Vermögen, insoweit nicht im Vertrag besondere Ausnahmen aufgestellt sind.
 
-##### B. Eigentum, Verwaltung <br>und Nutzung
+##### B. Eigentum, Verwaltung und Nutzung
 
 ###### Art. 242
 
@@ -11996,7 +11979,7 @@ Bei der Teilung kann der überlebende Ehegatte verlangen, dass ihm auf Anrechnun
 
 <sup>3</sup> Für die Schulden, die vom Ehemann oder von der Ehefrau für den gemeinsamen Haushalt eingegangen werden, haftet die Ehefrau im Falle der Zahlungsunfähigkeit des Ehemannes.
 
-###### II. Konkurs <br>des Ehemannes und Pfändung
+###### II. Konkurs des Ehemannes und Pfändung
 
 ###### Art. 244
 
@@ -12004,7 +11987,7 @@ Bei der Teilung kann der überlebende Ehegatte verlangen, dass ihm auf Anrechnun
 
 <sup>2</sup> Vorbehalten bleiben die Bestimmungen über die Ehesteuer.
 
-##### D. Einkünfte <br>und Erwerb
+##### D. Einkünfte und Erwerb
 
 ###### Art. 245
 
@@ -12048,7 +12031,7 @@ Die Einkünfte und der Erwerb gehören dem Ehegatten, von dessen Vermögen oder 
 
 <sup>2</sup> Die Eintragung erfolgt, wo das Gesetz es nicht anders bestimmt oder der Ehevertrag die Eintragung nicht ausdrücklich ausschliesst, auf das einseitige Begehren eines Ehegatten.
 
-###### II. Ort der <br>Eintragung
+###### II. Ort der Eintragung
 
 ###### Art. 250
 
@@ -12068,4 +12051,2430 @@ Die Einkünfte und der Erwerb gehören dem Ehegatten, von dessen Vermögen oder 
 
 <sup>3</sup> Die Veröffentlichung der Eheverträge hat nur anzugeben, welchen Güterstand die Ehegatten gewählt haben.
 
-Inhaltsverzeichnis
+##### Inhaltsverzeichnis
+
+##### Einleitung A. Anwendung des Rechts Art. 1 B. Inhalt der Rechtsverhältnisse 
+
+I. Handeln nach Treu und Glauben Art. 2
+
+II. Guter Glaube Art. 3
+
+III. Gerichtliches Ermessen Art. 4
+
+##### C. Verhältnis zu den Kantonen
+
+I. Kantonales Zivilrecht und Ortsübung Art. 5
+
+II. Öffentliches Recht der Kantone Art. 6
+
+##### D. Allgemeine Bestimmungen des Obligationenrechtes Art. 7 E. Beweisregeln 
+
+I. Beweislast Art. 8
+
+II. Beweis mit öffentlicher Urkunde Art. 9
+
+III. Beweisvorschriften Art. 10
+
+## Erster Teil: Das Personenrecht
+
+### Erster Titel: Die natürlichen Personen Erster Abschnitt: Das Recht der Persönlichkeit A. Persönlichkeit im allgemeinen 
+
+I. Rechtsfähigkeit Art. 11
+
+II. Handlungsfähigkeit
+
+- 1. Inhalt Art. 12
+- 2. Voraussetzungen
+- a. Im allgemeinen Art. 13
+- b. Mündigkeit
+- c. ... Art. 14
+
+Art. 15
+
+- d. Urteilsfähigkeit Art. 16
+
+III. Handlungsunfähigkeit
+
+- 1. Im allgemeinen Art. 17
+- 2. Fehlen der Urteilsfähigkeit Art. 18
+- 3. Urteilsfähige Unmündige oder Entmündigte Art. 19
+
+IV. Verwandtschaft und Schwägerschaft
+
+- 1. Verwandtschaft Art. 20
+- 2. Schwägerschaft Art. 21 V. Heimat und Wohnsitz
+- 1. Heimatangehörigkeit Art. 22
+- 2. Wohnsitz
+- a. Begriff Art. 23
+- b. Wechsel im Wohnsitz oder Aufenthalt Art. 24
+- c. Wohnsitz nicht selbständiger Personen Art. 25
+- d. Aufenthalt in Anstalten Art. 26
+
+#### B. Schutz der Persönlichkeit
+
+I. Vor übermässiger Bindung Art. 27
+
+II. Gegen Verletzungen
+
+- 1. Grundsatz Art. 28
+- 2. Klage
+- 3. ... Art. 28a
+
+Art. 28b
+
+- 4. Vorsorgliche Massnahmen
+- a. Voraussetzungen Art. 28c
+- b. Verfahren Art. 28d
+- c. Vollstreckung Art. 28e
+- d. Schadenersatz Art. 28f
+- 5. Recht auf Gegendarstellung
+- a. Grundsatz Art. 28g
+- b. Form und Inhalt Art. 28h
+- c. Verfahren Art. 28i
+- d. Veröffentlichung Art. 28k
+- e. Anrufung des Gerichts Art. 28l
+
+III. Recht auf den Namen
+
+- 1. Namensschutz Art. 29
+- 2. Namensänderung Art. 30
+
+#### C. Anfang und Ende der Persönlichkeit
+
+I. Geburt und Tod Art. 31
+
+II. Beweis
+
+- 1. Beweislast Art. 32
+- 2. Beweismittel
+- a. Im allgemeinen Art. 33
+- b. Anzeichen des Todes Art. 34
+
+III. Verschollenerklärung
+
+- 1. Im allgemeinen Art. 35
+- 2. Verfahren Art. 36
+- 3. Wegfallen des Gesuches Art. 37
+- 4. Wirkung Art. 38
+
+#### Zweiter Abschnitt: Die Beurkundung des Personenstandes A. Register 
+
+I. Allgemeines Art. 39
+
+II. Meldepflicht und Datenschutz Art. 40
+
+III. Nachweis nicht streitiger Angaben Art. 41
+
+IV. Bereinigung
+
+- 1. Durch das Gericht Art. 42
+- 2. Durch die Zivilstandsbehörden Art. 43
+
+##### B. Organisation
+
+I. Zivilstandsbehörden
+
+- 1. Zivilstandsbeamtinnen und Zivilstandsbeamte Art. 44
+- 2. Aufsichtsbehörden Art. 45
+
+II. Haftung Art. 46
+
+III. Disziplinarmassnahmen Art. 47
+
+##### C. Ausführungsbestimmungen
+
+I. Bundesrecht Art. 48
+
+II. Kantonales Recht Art. 49
+
+Art. 50 und 51
+
+### Zweiter Titel: Die juristischen Personen Erster Abschnitt: Allgemeine Bestimmungen A. Persönlichkeit Art. 52 B. Rechtsfähigkeit Art. 53 C. Handlungsfähigkeit 
+
+I. Voraussetzung Art. 54
+
+II. Betätigung Art. 55
+
+#### D. Wohnsitz Art. 56 E. Aufhebung 
+
+I. Vermögensverwendung Art. 57
+
+II. Liquidation Art. 58
+
+#### F. Vorbehalt des öffentlichen und des Gesellschafts- und Genossenschaftsrechtes Art. 59 
+
+#### Zweiter Abschnitt: Die Vereine A. Gründung 
+
+I. Körperschaftliche Personenverbindung Art. 60
+
+II. Eintragung Art. 61
+
+III. Vereine ohne Persönlichkeit Art. 62
+
+IV. Verhältnis der Statuten zum Gesetz Art. 63
+
+##### B. Organisation
+
+I. Vereinsversammlung
+
+- 1. Bedeutung und Einberufung Art. 64
+- 2. Zuständigkeit Art. 65
+- 3. Vereinsbeschluss
+- a. Beschlussfassung Art. 66
+- b. Stimmrecht und Mehrheit Art. 67
+- c. Ausschliessung vom Stimmrecht Art. 68
+
+II. Vorstand Art. 69
+
+##### C. Mitgliedschaft
+
+I. Ein- und Austritt Art. 70
+
+II. Beitragspflicht Art. 71
+
+III. Ausschliessung Art. 72
+
+IV. Stellung ausgeschiedener Mitglieder Art. 73
+
+V. Schutz des Vereinszweckes Art. 74
+
+VI. Schutz der Mitgliedschaft Art. 75
+
+##### D. Auflösung
+
+I. Auflösungsarten
+
+- 1. Vereinsbeschluss Art. 76
+- 2. Von Gesetzes wegen Art. 77
+- 3. Urteil Art. 78
+
+II. Löschung des Registereintrages Art. 79
+
+#### Dritter Abschnitt: Die Stiftungen A. Errichtung 
+
+I. Im allgemeinen Art. 80
+
+II. Form der Errichtung Art. 81
+
+III. Anfechtung Art. 82
+
+##### B. Organisation Art. 83 C. Aufsicht Art. 84 D. Umwandlung der Stiftung 
+
+I. Änderung der Organisation Art. 85 II. Änderung des Zweckes Art. 86
+
+##### E. Familienstiftungen und kirchliche Stiftungen Art. 87 F. Aufhebung 
+
+I. Von Gesetzes wegen und durch das Gericht Art. 88
+
+II. Klagerecht und Löschung im Register Art. 89
+
+##### G. Personalfürsorgestiftungen Art. 89<sup>bis</sup>
+
+## Zweiter Teil: Das Familienrecht Erste Abteilung: Das Eherecht 
+
+### Dritter Titel: Die Eheschliessung Erster Abschnitt: Das Verlöbnis A. Verlobung Art. 90 B. Auflösung des Verlöbnisses 
+
+I. Geschenke Art. 91
+
+II. Beitragspflicht Art. 92
+
+III. Verjährung Art. 93
+
+#### Zweiter Abschnitt: Die Ehevoraussetzungen A. Ehefähigkeit Art. 94 B. Ehehindernisse 
+
+I. Verwandtschaft und Stiefkindverhältnis Art. 95
+
+II. Frühere Ehe Art. 96
+
+#### Dritter Abschnitt: Vorbereitung der Eheschliessung und Trauung A. Grundsätze Art. 97 B. Vorbereitungsverfahren 
+
+I. Gesuch Art. 98
+
+II. Durchführung und Abschluss des Vorbereitungsverfahrens Art. 99
+
+III. Fristen Art. 100
+
+##### C. Trauung
+
+I. Ort Art. 101
+
+II. Form Art. 102
+
+##### D. Ausführungsbestimmungen Art. 103 Vierter Abschnitt: Die Eheungültigkeit A. Grundsatz Art. 104 
+
+##### B. Unbefristete Ungültigkeit
+
+I. Gründe Art. 105
+
+II. Klage Art. 106
+
+##### C. Befristete Ungültigkeit
+
+I. Gründe Art. 107
+
+II. Klage Art. 108
+
+##### D. Wirkungen des Urteils Art. 109 E. Zuständigkeit und Verfahren Art. 110 Vierter Titel: Die Ehescheidung und die Ehetrennung Erster Abschnitt: Die Scheidungsvoraussetzungen A. Scheidung auf gemeinsames Begehren 
+
+I. Umfassende Einigung Art. 111
+
+II. Teileinigung Art. 112
+
+III. Wechsel zur Scheidung auf Klage Art. 113
+
+##### B. Scheidung auf Klage eines Ehegatten
+
+I. Nach Getrenntleben Art. 114
+
+II. Unzumutbarkeit Art. 115
+
+III. Zustimmung zur Scheidungsklage, Widerklage Art. 116
+
+#### Zweiter Abschnitt: Die Ehetrennung A. Voraussetzungen und Verfahren Art. 117 B. Trennungsfolgen Art. 118 Dritter Abschnitt: Die Scheidungsfolgen A. Stellung geschiedener Ehegatten Art. 119 B. Güterrecht und Erbrecht Art. 120 C. Wohnung der Familie Art. 121 D. Berufliche Vorsorge 
+
+I. Vor Eintritt eines Vorsorgefalls
+
+- 1. Teilung der Austrittsleistungen Art. 122
+- 2. Verzicht und Ausschluss Art. 123
+
+II. Nach Eintritt eines Vorsorgefalls oder bei Unmöglichkeit der Teilung Art. 124
+
+##### E. Nachehelicher Unterhalt
+
+I. Voraussetzungen Art. 125
+
+II. Modalitäten des Unterhaltsbeitrages Art. 126 III. Rente
+
+- 1. Besondere Vereinbarungen Art. 127
+- 2. Anpassung an die Teuerung Art. 128
+- 3. Abänderung durch Urteil Art. 129
+- 4. Erlöschen von Gesetzes wegen Art. 130
+
+IV. Vollstreckung
+
+- 1. Inkassohilfe und Vorschüsse Art. 131
+- 2. Anweisungen an die Schuldner und Sicherstellung Art. 132
+
+##### F. Kinder
+
+I. Elternrechte und -pflichten Art. 133
+
+II. Veränderung der Verhältnisse Art. 134
+
+#### Vierter Abschnitt: Das Scheidungsverfahren A. Zuständigkeit Art. 135 B. Rechtshängigkeit Art. 136 C. Vorsorgliche Massnahmen während des Scheidungsverfahrens Art. 137 D. Neue Anträge Art. 138 E. Erforschung des Sachverhalts Art. 139 F. Genehmigung der Vereinbarung Art. 140 G. Berufliche Vorsorge; Teilung der Austrittsleistungen 
+
+I. Einigung Art. 141
+
+II. Uneinigkeit Art. 142
+
+##### H. Unterhaltsbeiträge Art. 143 J. Kinder 
+
+I. Anhörung Art. 144
+
+II. Abklärung der Verhältnisse Art. 145
+
+III. Vertretung des Kindes
+
+- 1. Voraussetzungen Art. 146
+- 2. Bestellung und Aufgaben Art. 147
+
+##### K. Rechtsmittel
+
+I. Im allgemeinen Art. 148
+
+II. Bei Scheidung auf gemeinsames Begehren Art. 149
+
+Art. 150–158
+
+### Fünfter Titel: Die Wirkungen der Ehe im allgemeinen A. Eheliche Gemeinschaft; Rechte und Pflichten der Ehegatten Art. 159 
+
+#### B. Familienname Art. 160 C. Kantons- und Gemeindebürgerrecht Art. 161 D. Eheliche Wohnung Art. 162 E. Unterhalt der Familie 
+
+I. Im allgemeinen Art. 163
+
+II. Betrag zur freien Verfügung Art. 164
+
+III. Ausserordentliche Beiträge eines Ehegatten Art. 165
+
+#### F. Vertretung der ehelichen Gemeinschaft Art. 166 G. Beruf und Gewerbe der Ehegatten Art. 167 H. Rechtsgeschäfte der Ehegatten 
+
+I. Im allgemeinen Art. 168
+
+II. Wohnung der Familie Art. 169
+
+#### J. Auskunftspflicht Art. 170 K. Schutz der ehelichen Gemeinschaft 
+
+I. Beratungsstellen Art. 171
+
+II. Gerichtliche Massnahmen
+
+- 1. Im allgemeinen Art. 172
+- 2. Während des Zusammenlebens
+- a. Geldleistungen Art. 173
+- b. Entzug der Vertretungsbefugnis Art. 174
+- 3. Aufhebung des gemeinsamen Haushaltes
+- a. Gründe Art. 175
+- b. Regelung des Getrenntlebens Art. 176
+- 4. Anweisungen an die Schuldner Art. 177
+- 5. Beschränkungen der Verfügungsbefugnis Art. 178
+- 6. Veränderung der Verhältnisse Art. 179
+
+Art. 180
+
+### Sechster Titel: Das Güterrecht der Ehegatten Erster Abschnitt: Allgemeine Vorschriften A. Ordentlicher Güterstand Art. 181 B. Ehevertrag 
+
+I. Inhalt des Vertrages Art. 182
+
+II. Vertragsfähigkeit Art. 183
+
+III. Form des Vertrages Art. 184
+
+#### C. Ausserordentlicher Güterstand
+
+I. Auf Begehren eines Ehegatten
+
+- 1. Anordnung
+- 2. ... Art. 185
+
+Art. 186
+
+- 3. Aufhebung Art. 187
+
+II. Bei Konkurs und Pfändung
+
+- 1. Bei Konkurs Art. 188
+- 2. Bei Pfändung
+- a. Anordnung Art. 189
+
+Begehren Art. 190
+
+- 3. Aufhebung Art. 191
+
+III. Güterrechtliche Auseinandersetzung Art. 192
+
+#### D. Schutz der Gläubiger E. ... Art. 193 
+
+Art. 194
+
+#### F. Verwaltung des Vermögens eines Ehegatten durch den andern Art. 195 G. Inventar Art. 195a Zweiter Abschnitt: Der ordentliche Güterstand der Errungenschaftsbeteiligung A. Eigentumsverhältnisse 
+
+I. Zusammensetzung Art. 196
+
+II. Errungenschaft Art. 197
+
+III. Eigengut
+
+- 1. Nach Gesetz Art. 198
+- 2. Nach Ehevertrag Art. 199
+
+IV. Beweis Art. 200
+
+#### B. Verwaltung, Nutzung und Verfügung Art. 201 C. Haftung gegenüber Dritten Art. 202 D. Schulden zwischen Ehegatten Art. 203 E. Auflösung des Güterstandes und Auseinandersetzung 
+
+I. Zeitpunkt der Auflösung Art. 204
+
+II. Rücknahme von Vermögenswerten und Regelung der Schulden
+
+- 1. Im allgemeinen Art. 205
+- 2. Mehrwertanteil des Ehegatten Art. 206 III. Berechnung des Vorschlages jedes Ehegatten
+- 1. Ausscheidung der Errungenschaft und des Eigengutes Art. 207
+- 2. Hinzurechnung Art. 208
+- 3. Ersatzforderungen zwischen Errungenschaft und Eigengut Art. 209
+- 4. Vorschlag Art. 210
+
+IV. Wertbestimmung
+
+- 1. Verkehrswert Art. 211
+- 2. Ertragswert
+- a. Im allgemeinen Art. 212
+- b. Besondere Umstände Art. 213
+- 3. Massgebender Zeitpunkt Art. 214
+
+V. Beteiligung am Vorschlag
+
+- 1. Nach Gesetz Art. 215
+- 2. Nach Vertrag
+- a. Im allgemeinen Art. 216
+- b. Bei Scheidung, Trennung, Ungültigerklärung der Ehe oder gerichtlicher Gütertrennung Art. 217
+
+VI. Bezahlung der Beteiligungsforderung und des Mehrwertanteils
+
+- 1. Zahlungsaufschub Art. 218
+- 2. Wohnung und Hausrat Art. 219
+- 3. Klage gegen Dritte Art. 220
+
+#### Dritter Abschnitt: Die Gütergemeinschaft A. Eigentumsverhältnisse 
+
+I. Zusammensetzung Art. 221
+
+II. Gesamtgut
+
+- 1. Allgemeine Gütergemeinschaft Art. 222
+- 2. Beschränkte Gütergemeinschaften
+- a. Errungenschaftsgemeinschaft Art. 223
+- b. Andere Gütergemeinschaften Art. 224
+
+III. Eigengut Art. 225
+
+IV. Beweis Art. 226
+
+##### B. Verwaltung und Verfügung
+
+I. Gesamtgut
+
+- 1. Ordentliche Verwaltung Art. 227
+- 2. Ausserordentliche Verwaltung Art. 228
+- 3. Beruf oder Gewerbe der Gemeinschaft Art. 229
+- 4. Ausschlagung und Annahme von Erbschaften Art. 230
+- 5. Verantwortlichkeit und Verwaltungskosten Art. 231
+
+II. Eigengut Art. 232
+
+##### C. Haftung gegenüber Dritten
+
+I. Vollschulden Art. 233
+
+II. Eigenschulden Art. 234
+
+##### D. Schulden zwischen Ehegatten Art. 235 E. Auflösung des Güterstandes und Auseinandersetzung 
+
+I. Zeitpunkt der Auflösung Art. 236
+
+II. Zuweisung zum Eigengut Art. 237
+
+III. Ersatzforderungen zwischen Gesamtgut und Eigengut Art. 238
+
+IV. Mehrwertanteil Art. 239
+
+V. Wertbestimmung Art. 240
+
+VI. Teilung
+
+- 1. Bei Tod oder Vereinbarung eines andern Güterstandes Art. 241
+- 2. In den übrigen Fällen Art. 242
+
+VII. Durchführung der Teilung
+
+- 1. Eigengut Art. 243
+- 2. Wohnung und Hausrat Art. 244
+- 3. Andere Vermögenswerte Art. 245
+- 4. Andere Teilungsvorschriften Art. 246
+
+#### Vierter Abschnitt: Die Gütertrennung A. Verwaltung, Nutzung und Verfügung 
+
+I. Im allgemeinen Art. 247
+
+II. Beweis Art. 248
+
+##### B. Haftung gegenüber Dritten Art. 249 C. Schulden zwischen Ehegatten Art. 250 D. Zuweisung bei Miteigentum Art. 251 
+
+##### Zweite Abteilung: Die Verwandtschaft
+
+### Siebenter Titel: Die Entstehung des Kindesverhältnisses Erster Abschnitt: Allgemeine Bestimmungen A. Entstehung des Kindesverhältnisses im allgemeinen B. Feststellung und Anfechtung des Kindesverhältnisses 
+
+I. ... Art. 252
+
+Art. 253
+
+II. Verfahren Art. 254
+
+#### Zweiter Abschnitt: Die Vaterschaft des Ehemannes A. Vermutung Art. 255 B. Anfechtung 
+
+I. Klagerecht Art. 256
+
+II. Klagegrund
+
+- 1. Bei Zeugung während der Ehe Art. 256a
+- 2. Bei Zeugung vor der Ehe oder während Aufhebung des Haushaltes Art. 256b
+
+III. Klagefrist Art. 256c
+
+##### C. Zusammentreffen zweier Vermutungen Art. 257 D. Klage der Eltern Art. 258 E. Heirat der Eltern Art. 259 Dritter Abschnitt: Anerkennung und Vaterschaftsurteil A. Anerkennung 
+
+I. Zulässigkeit und Form Art. 260
+
+II. Anfechtung
+
+- 1. Klagerecht Art. 260a
+- 2. Klagegrund Art. 260b
+- 3. Klagefrist Art. 260c
+
+##### B. Vaterschaftsklage
+
+I. Klagerecht Art. 261
+
+II. Vermutung Art. 262
+
+III. Klagefrist Art. 263
+
+#### Vierter Abschnitt: Die Adoption A. Adoption Unmündiger 
+
+I. Allgemeine Voraussetzungen Art. 264
+
+II. Gemeinschaftliche Adoption Art. 264a
+
+III. Einzeladoption Art. 264b
+
+IV. Alter und Zustimmung des Kindes Art. 265
+
+V. Zustimmung der Eltern
+
+- 1. Form Art. 265a
+- 2. Zeitpunkt Art. 265b
+- 3. Absehen von der Zustimmung
+- a. Voraussetzungen Art. 265c
+- b. Entscheid Art. 265d
+
+##### B. Adoption Mündiger und Entmündigter Art. 266
+
+##### C. Wirkung
+
+I. Im allgemeinen Art. 267
+
+II. Heimat Art. 267a
+
+##### D. Verfahren
+
+I. Im allgemeinen Art. 268
+
+II. Untersuchung Art. 268a
+
+##### D<sup>bis</sup>. Adoptionsgeheimnis Art. 268b D<sup>ter</sup>. Auskunft über die Personalien der leiblichen Eltern Art. 268c E. Anfechtung 
+
+I. Gründe
+
+- 1. Fehlen der Zustimmung Art. 269
+- 2. Andere Mängel Art. 269a
+
+II. Klagefrist Art. 269b
+
+##### F. Adoptivkindervermittlung Art. 269c Achter Titel: Die Wirkungen des Kindesverhältnisses Erster Abschnitt: Die Gemeinschaft der Eltern und Kinder A. Familienname Art. 270 B. Heimat Art. 271 C. Beistand und Gemeinschaft Art. 272 D. Persönlicher Verkehr 
+
+I. Eltern und Kinder
+
+- 1. Grundsatz Art. 273
+- 2. Schranken Art. 274
+
+II. Dritte Art. 274a
+
+III. Zuständigkeit Art. 275
+
+##### E. Information und Auskunft Art. 275a Zweiter Abschnitt: Die Unterhaltspflicht der Eltern A. Gegenstand und Umfang Art. 276 B. Dauer Art. 277 C. Verheiratete Eltern Art. 278 D. Klage 
+
+I. Klagerecht Art. 279
+
+II. Verfahren Art. 280 III. Vorsorgliche Massregeln
+
+- 1. Im allgemeinen Art. 281
+- 2. Vor der Feststellung der Vaterschaft
+- a. Hinterlegung Art. 282
+- b. Vorläufige Zahlung Art. 283
+- 3. Zuständigkeit Art. 284
+
+IV. Bemessung des Unterhaltsbeitrages Art. 285
+
+V. Veränderung der Verhältnisse Art. 286
+
+##### E. Verträge über die Unterhaltspflicht
+
+I. Periodische Leistungen Art. 287
+
+II. Abfindung Art. 288
+
+##### F. Erfüllung
+
+I. Gläubiger Art. 289
+
+II. Vollstreckung
+
+- 1. Geeignete Hilfe Art. 290
+- 2. Anweisungen an die Schuldner Art. 291
+
+III. Sicherstellung Art. 292
+
+##### G. Öffentliches Recht Art. 293 H. Pflegeeltern Art. 294 J. Ansprüche der unverheirateten Mutter Art. 295 Dritter Abschnitt: Die elterliche Sorge A. Voraussetzungen 
+
+I. Im allgemeinen Art. 296
+
+II. Verheiratete Eltern Art. 297
+
+III. Unverheiratete Eltern
+
+- 1. Im allgemeinen Art. 298
+- 2. Gemeinsame elterliche Sorge Art. 298a
+
+IV. Stiefeltern Art. 299
+
+V. Pflegeeltern Art. 300
+
+##### B. Inhalt
+
+I. Im allgemeinen Art. 301
+
+II. Erziehung Art. 302
+
+III. Religiöse Erziehung Art. 303
+
+IV. Vertretung
+
+- 1. Dritten gegenüber
+- a. Im allgemeinen Art. 304
+- b. Handlungsfähigkeit des Kindes Art. 305
+- 2. Innerhalb der Gemeinschaft Art. 306
+
+##### C. Kindesschutz
+
+I. Geeignete Massnahmen Art. 307
+
+II. Beistandschaft
+
+- 1. Im allgemeinen Art. 308
+- 2. Feststellung der Vaterschaft Art. 309
+
+III. Aufhebung der elterlichen Obhut Art. 310
+
+IV. Entziehung der elterlichen Sorge
+
+- 1. durch die vormundschaftliche Aufsichtsbehörde Art. 311
+- 2. durch die Vormundschaftsbehörde Art. 312
+
+V. Änderung der Verhältnisse Art. 313
+
+VI. Verfahren
+
+- 1. Im allgemeinen Art. 314
+- 2. Bei fürsorgerischer Freiheitsentziehung Art. 314a
+
+VII. Zuständigkeit
+
+- 1. Im allgemeinen Art. 315
+- 2. In eherechtlichen Verfahren
+- a. Zuständigkeit des Gerichts Art. 315a
+- b. Abänderung gerichtlicher Anordnungen Art. 315b
+
+VIII. Pflegekinderaufsicht Art. 316
+
+IX. Zusammenarbeit in der Jugendhilfe Art. 317
+
+#### Vierter Abschnitt: Das Kindesvermögen A. Verwaltung Art. 318 B. Verwendung der Erträge Art. 319 C. Anzehrung des Kindesvermögens Art. 320 D. Freies Kindesvermögen 
+
+I. Zuwendungen Art. 321
+
+II. Pflichtteil Art. 322
+
+III. Arbeitserwerb,
+
+Berufs- und Gewerbevermögen Art. 323
+
+##### E. Schutz des Kindesvermögens
+
+I. Geeignete Massnahmen Art. 324
+
+II. Entziehung der Verwaltung Art. 325
+
+##### F. Ende der Verwaltung
+
+I. Rückerstattung Art. 326
+
+II. Verantwortlichkeit Art. 327
+
+### Neunter Titel: Die Familiengemeinschaft Erster Abschnitt: Die Unterstützungspflicht A. Unterstützungspflichtige Art. 328 B. Umfang und Geltendmachung des Anspruches Art. 329 C. Unterhalt von Findelkindern Art. 330 Zweiter Abschnitt: Die Hausgewalt A. Voraussetzung Art. 331 B. Wirkung 
+
+I. Hausordnung und Fürsorge Art. 332
+
+II. Verantwortlichkeit Art. 333
+
+III. Forderung der Kinder und Grosskinder
+
+- 1. Voraussetzungen Art. 334
+- 2. Geltendmachung Art. 334<sup>bis</sup>
+
+#### Dritter Abschnitt: Das Familienvermögen A. Familienstiftungen Art. 335 B. Gemeinderschaften 
+
+I. Begründung
+
+- 1. Befugnis Art. 336
+- 2. Form Art. 337
+
+II. Dauer Art. 338
+
+III. Wirkung
+
+- 1. Art der Gemeinderschaft Art. 339
+- 2. Leitung und Vertretung
+- a. Im allgemeinen Art. 340
+- b. Befugnis des Hauptes Art. 341
+- 3. Gemeinschaftsgut und persönliches Vermögen Art. 342
+
+IV. Aufhebung
+
+- 1. Gründe Art. 343
+- 2. Kündigung, Zahlungsunfähigkeit, Heirat Art. 344
+- 3. Tod eines Gemeinders Art. 345
+- 4. Teilungsregel Art. 346
+
+V. Ertragsgemeinderschaft
+
+- 1. Inhalt Art. 347
+- 2. Besondere Aufhebungsgründe Art. 348
+
+Art. 349–358
+
+Art. 359
+
+##### Dritte Abteilung: Die Vormundschaft
+
+### Zehnter Titel: Die allgemeine Ordnung der Vormundschaft Erster Abschnitt: Die vormundschaftlichen Organe A. Im allgemeinen Art. 360 B. Vormundschaftliche Behörden 
+
+I. Staatliche Organe Art. 361
+
+II. Familienvormundschaft
+
+- 1. Zulässigkeit und Bedeutung Art. 362
+- 2. Anordnung Art. 363
+- 3. Familienrat Art. 364
+- 4. Sicherheitsleistung Art. 365
+- 5. Aufhebung Art. 366
+
+#### C. Vormund und Beistand Art. 367 Zweiter Abschnitt: Die Bevormundungsfälle A. Unmündigkeit Art. 368 B. Unfähigkeit Mündiger 
+
+I. Geisteskrankheit und Geistesschwäche Art. 369
+
+II. Verschwendung, Trunksucht, lasterhafter Lebenswandel, Misswirtschaft Art. 370
+
+III. Freiheitsstrafe Art. 371
+
+IV. Eigenes Begehren Art. 372
+
+#### C. Verfahren
+
+I. Im allgemeinen Art. 373
+
+II. Anhörung und Begutachtung Art. 374
+
+III. Veröffentlichung Art. 375
+
+#### Dritter Abschnitt: Die Zuständigkeit A. Bevormundung am Wohnsitze Art. 376 B. Wechsel des Wohnsitzes Art. 377 C. Rechte des Heimatkantons Art. 378 Vierter Abschnitt: Die Bestellung des Vormundes A. Voraussetzungen 
+
+I. Im allgemeinen Art. 379
+
+II. Vorrecht der Verwandten und des Ehegatten Art. 380
+
+III. Wünsche des Bevormundeten und der Eltern Art. 381 IV. Allgemeine Pflicht zur Übernahme Art. 382
+
+V. Ablehnungsgründe Art. 383
+
+VI. Ausschliessungsgründe Art. 384
+
+##### B. Ordnung der Wahl
+
+I. Ernennung des Vormundes Art. 385
+
+II. Vorläufige Fürsorge Art. 386
+
+III. Mitteilung und Veröffentlichung Art. 387
+
+IV. Ablehnung und Anfechtung
+
+- 1. Geltendmachung Art. 388
+- 2. Vorläufige Pflicht des Gewählten Art. 389
+- 3. Entscheidung Art. 390
+
+V. Übergabe des Amtes Art. 391
+
+#### Fünfter Abschnitt: Die Beistandschaft A. Fälle der Beistandschaft 
+
+I. Vertretung Art. 392
+
+II. Vermögensverwaltung
+
+- 1. Kraft Gesetzes Art. 393
+- 2. Auf eigenes Begehren Art. 394
+
+III. Beschränkung der Handlungsfähigkeit Art. 395
+
+##### B. Zuständigkeit Art. 396 C. Bestellung des Beistandes Art. 397 Sechster Abschnitt: Die fürsorgerische Freiheitsentziehung A. Voraussetzungen Art. 397a B. Zuständigkeit Art. 397b C. Mitteilungspflicht Art. 397c D. Gerichtliche Beurteilung Art. 397d E. Verfahren in den Kantonen 
+
+I. Im allgemeinen Art. 397e
+
+II. Vor Gericht Art. 397f
+
+### Elfter Titel: Die Führung der Vormundschaft Erster Abschnitt: Das Amt des Vormundes A. Übernahme des Amtes 
+
+I. Inventaraufnahme Art. 398
+
+II. Verwahrung von Wertsachen Art. 399
+
+III. Veräusserung von beweglichen Sachen Art. 400 IV. Anlage von Barschaft
+
+- 1. Pflicht zur Anlage Art. 401
+- 2. Umwandlung von Kapitalanlagen Art. 402
+
+V. Geschäft und Gewerbe Art. 403
+
+VI. Grundstücke Art. 404
+
+#### B. Fürsorge und Vertretung
+
+I. Fürsorge für die Person
+
+- 1. Bei Unmündigkeit
+- a. Im allgemeinen Art. 405
+- b. Bei fürsorgerischer Freiheitsentziehung Art. 405a
+- 2. Bei Entmündigung Art. 406
+
+II. Vertretung
+
+- 1. Im allgemeinen Art. 407
+- 2. Verbotene Geschäfte Art. 408
+- 3. Mitwirkung des Bevormundeten Art. 409
+- 4. Eigenes Handeln
+- a. Zustimmung des Vormundes Art. 410
+- b. Mangel der Zustimmung Art. 411
+- 5. Beruf oder Gewerbe Art. 412
+
+#### C. Vermögensverwaltung
+
+I. Pflicht zur Verwaltung und Rechnungsführung Art. 413
+
+II. Freies Vermögen Art. 414
+
+#### D. Amtsdauer Art. 415 E. Entschädigung des Vormundes Art. 416 Zweiter Abschnitt: Das Amt des Beistandes A. Stellung des Beistandes Art. 417 B. Inhalt der Beistandschaft 
+
+I. Für ein einzelnes Geschäft Art. 418
+
+II. Für Vermögensverwaltung Art. 419
+
+#### Dritter Abschnitt: Die Mitwirkung der vormundschaftlichen Behörden A. Beschwerden Art. 420 
+
+B. Zustimmung
+
+I. Der Vormundschaftsbehörde Art. 421
+
+II. Der Aufsichtsbehörde Art. 422
+
+##### C. Prüfung von Berichten und Rechnungen Art. 423 D. Bedeutung der Zustimmung Art. 424 
+
+##### E. Kantonale Verordnungen Art. 425 Vierter Abschnitt: Die Verantwortlichkeit der vormundschaftlichen Organe A. Im allgemeinen 
+
+I. Vormund und Behörden Art. 426
+
+II. Gemeinden, Kreise und Kanton Art. 427
+
+##### B. Voraussetzung
+
+I. Betreffend die Mitglieder einer Behörde Art. 428
+
+II. Im Verhältnis der Organe untereinander Art. 429
+
+##### C. Fürsorgerische Freiheitsentziehung Art. 429a D. Geltendmachung Art. 430 Zwölfter Titel: Das Ende der Vormundschaft Erster Abschnitt: Das Ende der Bevormundung A. Bei Unmündigen Art. 431 B. Bei Verurteilten Art. 432 C. Bei andern Bevormundeten 
+
+I. Voraussetzung der Aufhebung Art. 433
+
+II. Verfahren
+
+- 1. Im allgemeinen Art. 434
+- 2. Veröffentlichung Art. 435
+- 3. Bei Geisteskrankheit Art. 436
+- 4. Bei Verschwendung, Trunksucht, lasterhaftem Lebenswandel, Misswirtschaft Art. 437
+- 5. Bei eigenem Begehren Art. 438
+
+##### D. Im Falle der Beistandschaft
+
+I. Im allgemeinen Art. 439
+
+II. Veröffentlichung und Mitteilung Art. 440
+
+#### Zweiter Abschnitt: Das Ende des vormundschaftlichen Amtes A. Handlungsunfähigkeit, Tod Art. 441 B. Entlassung, Nichtwiederwahl 
+
+I. Ablauf der Amtsdauer Art. 442
+
+II. Eintritt von Ausschliessungs- oder Ablehnungsgründen Art. 443
+
+III. Pflicht zur Weiterführung Art. 444
+
+##### C. Amtsenthebung
+
+I. Gründe Art. 445
+
+II. Verfahren
+
+- 1. Auf Antrag und von Amtes wegen Art. 446
+- 2. Untersuchung und Bestrafung Art. 447
+- 3. Vorläufige Massregeln Art. 448
+- 4. Weitere Massregeln Art. 449
+- 5. Beschwerde Art. 450
+
+#### Dritter Abschnitt: Die Folgen der Beendigung A. Schlussrechnung und Vermögensübergabe Art. 451 B. Prüfung des Schlussberichtes und der Schlussrechnung Art. 452 C. Entlassung des Vormundes Art. 453 D. Geltendmachung der Verantwortlichkeit 
+
+I. Ordentliche Verjährung Art. 454
+
+II. Ausserordentliche Verjährung Art. 455
+
+Art. 456
+
+## Dritter Teil: Das Erbrecht Erste Abteilung: Die Erben 
+
+### Dreizehnter Titel: Die gesetzlichen Erben A. Verwandte Erben 
+
+I. Nachkommen Art. 457
+
+II. Elterlicher Stamm Art. 458
+
+III. Grosselterlicher Stamm Art. 459
+
+IV. Umfang der Erbberechtigung Art. 460
+
+Art. 461
+
+#### B. Überlebender Ehegatte C. ... Art. 462 
+
+Art. 463–464
+
+Art. 465
+
+#### D. Gemeinwesen Art. 466 Vierzehnter Titel: Die Verfügungen von Todes wegen Erster Abschnitt: Die Verfügungsfähigkeit A. Letztwillige Verfügung Art. 467 B. Erbvertrag Art. 468 
+
+#### C. Mangelhafter Wille Art. 469 Zweiter Abschnitt: Die Verfügungsfreiheit A. Verfügbarer Teil 
+
+I. Umfang der Verfügungsbefugnis Art. 470
+
+II. Pflichtteil
+
+III. ... Art. 471
+
+Art. 472
+
+IV. Begünstigung des Ehegatten Art. 473
+
+V. Berechnung des verfügbaren Teils
+
+- 1. Schuldenabzug Art. 474
+- 2. Zuwendungen unter Lebenden Art. 475
+- 3. Versicherungsansprüche Art. 476
+
+#### B. Enterbung
+
+I. Gründe Art. 477
+
+II. Wirkung Art. 478
+
+III. Beweislast Art. 479
+
+IV. Enterbung eines Zahlungsunfähigen Art. 480
+
+#### Dritter Abschnitt: Die Verfügungsarten A. Im allgemeinen Art. 481 B. Auflagen und Bedingungen Art. 482 C. Erbeinsetzung Art. 483 D. Vermächtnis 
+
+I. Inhalt Art. 484
+
+II. Verpflichtung des Beschwerten Art. 485
+
+III. Verhältnis zur Erbschaft Art. 486
+
+##### E. Ersatzverfügung Art. 487 F. Nacherbeneinsetzung 
+
+I. Bezeichnung des Nacherben Art. 488
+
+II. Zeitpunkt der Auslieferung Art. 489
+
+III. Sicherungsmittel Art. 490
+
+IV. Rechtsstellung
+
+- 1. Des Vorerben Art. 491
+- 2. Des Nacherben Art. 492
+
+##### G. Stiftungen Art. 493 H. Erbverträge 
+
+I. Erbeinsetzungs- und Vermächtnisvertrag Art. 494 II. Erbverzicht
+
+- 1. Bedeutung Art. 495
+- 2. Lediger Anfall Art. 496
+- 3. Rechte der Erbschaftsgläubiger Art. 497
+
+#### Vierter Abschnitt: Die Verfügungsformen A. Letztwillige Verfügungen 
+
+I. Errichtung
+
+- 1. Im allgemeinen Art. 498
+- 2. Öffentliche Verfügung
+- a. Errichtungsform Art. 499
+- b. Mitwirkung des Beamten Art. 500
+- c. Mitwirkung der Zeugen Art. 501
+- d. Errichtung ohne Lesen und Unterschrift des Erblassers Art. 502
+- e. Mitwirkende Personen Art. 503
+- f. Aufbewahrung der Verfügung Art. 504
+- 3. Eigenhändige Verfügung Art. 505
+- 4. Mündliche Verfügung
+- a. Verfügung Art. 506
+- b. Beurkundung Art. 507
+- c. Verlust der Gültigkeit Art. 508
+
+II. Widerruf und Vernichtung
+
+- 1. Widerruf Art. 509
+- 2. Vernichtung Art. 510
+- 3. Spätere Verfügung Art. 511
+
+##### B. Erbverträge
+
+I. Errichtung Art. 512
+
+II. Aufhebung
+
+- 1. Unter Lebenden
+- a. Durch Vertrag und letztwillige Verfügung Art. 513
+- b. Durch Rücktritt vom Vertrag Art. 514
+- 2. Vorabsterben des Erben Art. 515
+
+##### C. Verfügungsbeschränkung Art. 516 Fünfter Abschnitt: Die Willensvollstrecker A. Erteilung des Auftrages Art. 517 B. Inhalt des Auftrages Art. 518 
+
+#### Sechster Abschnitt: Die Ungültigkeit und Herabsetzung der Verfügungen A. Ungültigkeitsklage 
+
+I. Bei Verfügungsunfähigkeit, mangelhaftem Willen, Rechtswidrigkeit und Unsittlichkeit Art. 519
+
+II. Bei Formmangel
+
+- 1. Im allgemeinen Art. 520
+- 2. Bei eigenhändiger letztwilliger Verfügung Art. 520a
+
+III. Verjährung Art. 521
+
+##### B. Herabsetzungsklage
+
+I. Voraussetzungen
+
+- 1. Im allgemeinen Art. 522
+- 2. Begünstigung der Pflichtteilsberechtigten Art. 523
+- 3. Rechte der Gläubiger Art. 524
+
+II. Wirkung
+
+- 1. Herabsetzung im allgemeinen Art. 525
+- 2. Vermächtnis einer einzelnen Sache Art. 526
+- 3. Bei Verfügungen unter Lebenden
+- a. Fälle Art. 527
+- b. Rückleistung Art. 528
+- 4. Versicherungsansprüche Art. 529
+- 5. Bei Nutzniessung und Renten Art. 530
+- 6. Bei Nacherbeneinsetzung Art. 531
+
+III. Durchführung Art. 532
+
+IV. Verjährung Art. 533
+
+#### Siebenter Abschnitt: Klagen aus Erbverträgen A. Ansprüche bei Ausrichtung zu Lebzeiten des Erblassers Art. 534 B. Ausgleichung beim Erbverzicht 
+
+I. Herabsetzung Art. 535
+
+II. Rückleistung Art. 536
+
+##### Zweite Abteilung: Der Erbgang
+
+### Fünfzehnter Titel: Die Eröffnung des Erbganges A. Voraussetzung auf Seite des Erblassers Art. 537 B. Ort der Eröffnung Art. 538 
+
+#### C. Voraussetzungen auf Seite des Erben
+
+I. Fähigkeit
+
+- 1. Rechtsfähigkeit Art. 539
+- 2. Erbunwürdigkeit
+- a. Gründe Art. 540
+- b. Wirkung auf Nachkommen Art. 541
+
+II. Erleben des Erbganges
+
+- 1. Als Erbe Art. 542
+- 2. Als Vermächtnisnehmer Art. 543
+- 3. Das Kind vor der Geburt Art. 544
+- 4. Nacherben Art. 545
+
+#### D. Verschollenheit
+
+I. Beerbung eines Verschollenen
+
+- 1. Erbgang gegen Sicherstellung Art. 546
+- 2. Aufhebung der Verschollenheit und Rückerstattung Art. 547
+
+II. Erbrecht des Verschollenen Art. 548
+
+III. Verhältnis der beiden Fälle zueinander Art. 549
+
+IV. Verfahren von Amtes wegen Art. 550
+
+### Sechzehnter Titel: Die Wirkung des Erbganges Erster Abschnitt: Die Sicherungsmassregeln A. Im allgemeinen Art. 551 B. Siegelung der Erbschaft Art. 552 C. Inventar Art. 553 D. Erbschaftsverwaltung 
+
+I. Im allgemeinen Art. 554
+
+II. Bei unbekannten Erben Art. 555
+
+#### E. Eröffnung der letztwilligen Verfügung
+
+I. Pflicht zur Einlieferung Art. 556
+
+II. Eröffnung Art. 557
+
+III. Mitteilung an die Beteiligten Art. 558
+
+IV. Auslieferung der Erbschaft Art. 559
+
+#### Zweiter Abschnitt: Der Erwerb der Erbschaft A. Erwerb 
+
+I. Erben
+
+II. ... Art. 560
+
+Art. 561 III. Vermächtnisnehmer
+
+- 1. Erwerb Art. 562
+- 2. Gegenstand Art. 563
+- 3. Verhältnis von Gläubiger und Vermächtnisnehmer Art. 564
+- 4. Herabsetzung Art. 565
+
+##### B. Ausschlagung
+
+I. Erklärung
+
+- 1. Befugnis Art. 566
+- 2. Befristung
+- a. Im allgemeinen Art. 567
+- b. Bei Inventaraufnahme Art. 568
+- 3. Übergang der Ausschlagungsbefugnis Art. 569
+- 4. Form Art. 570
+
+II. Verwirkung der Ausschlagungsbefugnis Art. 571
+
+III. Ausschlagung eines Miterben Art. 572
+
+IV. Ausschlagung aller nächsten Erben
+
+- 1. Im allgemeinen Art. 573
+- 2. Befugnis der überlebenden Ehegatten Art. 574
+- 3. Ausschlagung zugunsten nachfolgender Erben Art. 575
+
+V. Fristverlängerung Art. 576
+
+VI. Ausschlagung eines Vermächtnisses Art. 577
+
+VII. Sicherung für die Gläubiger des Erben Art. 578
+
+VIII. Haftung im Falle der Ausschlagung Art. 579
+
+#### Dritter Abschnitt: Das öffentliche Inventar A. Voraussetzung Art. 580 B. Verfahren 
+
+I. Inventar Art. 581
+
+II. Rechnungsruf Art. 582
+
+III. Aufnahme von Amtes wegen Art. 583
+
+IV. Ergebnis Art. 584
+
+##### C. Verhältnis der Erben während des Inventars
+
+I. Verwaltung Art. 585
+
+II. Betreibung, Prozesse, Verjährung Art. 586
+
+##### D. Wirkung
+
+I. Frist zur Erklärung Art. 587
+
+II. Erklärung Art. 588
+
+III. Folgen der Annahme unter öffentlichem Inventar
+
+- 1. Haftung nach Inventar Art. 589
+- 2. Haftung ausser Inventar Art. 590
+
+##### E. Haftung für Bürgschaftsschulden Art. 591 F. Erwerb durch das Gemeinwesen Art. 592 Vierter Abschnitt: Die amtliche Liquidation A. Voraussetzung 
+
+I. Begehren eines Erben Art. 593
+
+II. Begehren der Gläubiger des Erblassers Art. 594
+
+##### B. Verfahren
+
+I. Verwaltung Art. 595
+
+II. Ordentliche Liquidation Art. 596
+
+III. Konkursamtliche Liquidation Art. 597
+
+#### Fünfter Abschnitt: Die Erbschaftsklage A. Voraussetzung Art. 598 B. Wirkung Art. 599 C. Verjährung Art. 600 D. Klage der Vermächtnisnehmer Art. 601 Siebenzehnter Titel: Die Teilung der Erbschaft Erster Abschnitt: Die Gemeinschaft vor der Teilung A. Wirkung des Erbganges 
+
+I. Erbengemeinschaft Art. 602
+
+II. Haftung der Erben Art. 603
+
+##### B. Teilungsanspruch Art. 604 C. Verschiebung der Teilung Art. 605 D. Anspruch der Hausgenossen Art. 606 Zweiter Abschnitt: Die Teilungsart A. Im allgemeinen Art. 607 B. Ordnung der Teilung 
+
+I. Verfügung des Erblassers Art. 608
+
+II. Mitwirkung der Behörde Art. 609
+
+##### C. Durchführung der Teilung
+
+I. Gleichberechtigung der Erben Art. 610
+
+II. Bildung von Losen Art. 611
+
+III. Zuweisung und Verkauf einzelner Sachen Art. 612 IV. Zuweisung der Wohnung und des Hausrates an den überlebenden Ehegatten Art. 612a
+
+##### D. Besondere Gegenstände
+
+I. Zusammengehörende Sachen, Familienschriften Art. 613
+
+##### I<sup>.</sup><sup>bis</sup> Landwirtschaftliches Inventar Art. 613a
+
+II. Forderungen des Erblassers an Erben Art. 614
+
+III. Verpfändete Erbschaftssachen Art. 615
+
+Art. 616
+
+IV. Grundstücke
+
+- 1. Übernahme
+- a. Anrechnungswert Art. 617
+- b. Schatzungsverfahren Art. 618
+
+V. Landwirtschaftliche Gewerbe und Grundstücke Art. 619
+
+Art. 620–625
+
+#### Dritter Abschnitt: Die Ausgleichung A. Ausgleichungspflicht der Erben Art. 626 B. Ausgleichung bei Wegfallen von Erben Art. 627 C. Berechnungsart 
+
+I. Einwerfung oder Anrechnung Art. 628
+
+II. Verhältnis zum Erbanteil Art. 629
+
+III. Ausgleichungswert Art. 630
+
+##### D. Erziehungskosten Art. 631 E. Gelegenheitsgeschenke Art. 632 
+
+Art. 633
+
+#### Vierter Abschnitt: Abschluss und Wirkung der Teilung A. Abschluss des Vertrages 
+
+I. Teilungsvertrag Art. 634
+
+II. Vertrag über angefallene Erbanteile Art. 635
+
+III. Verträge vor dem Erbgang Art. 636
+
+##### B. Haftung der Miterben unter sich
+
+I. Gewährleistung Art. 637
+
+II. Anfechtung der Teilung Art. 638
+
+##### C. Haftung gegenüber Dritten
+
+I. Solidare Haftung Art. 639
+
+II. Rückgriff auf die Miterben Art. 640
+
+## Vierter Teil: Das Sachenrecht Erste Abteilung: Das Eigentum 
+
+### Achtzehnter Titel: Allgemeine Bestimmungen A. Inhalt des Eigentums 
+
+I. Im Allgemeinen Art. 641
+
+II. Tiere Art. 641a
+
+#### B. Umfang des Eigentums
+
+I. Bestandteile Art. 642
+
+II. Natürliche Früchte Art. 643
+
+III. Zugehör
+
+- 1. Umschreibung Art. 644
+- 2. Ausschluss Art. 645
+
+#### C. Gemeinschaftliches Eigentum
+
+I. Miteigentum
+
+- 1. Verhältnis der Miteigentümer Art. 646
+- 2. Nutzungs- und Verwaltungsordnung Art. 647
+- 3. Gewöhnliche Verwaltungshandlungen Art. 647a
+- 4. Wichtigere Verwaltungshandlungen Art. 647b
+- 5. Bauliche Massnahmen
+- a. Notwendige Art. 647c
+- b. Nützliche Art. 647d
+- c. Der Verschönerung und Bequemlichkeit dienende Art. 647e
+- 6. Verfügung über die Sache Art. 648
+- 7. Tragung der Kosten und Lasten Art. 649
+- 8. Eintritt des Erwerbers eines Anteils Art. 649a
+- 9. Ausschluss aus der Gemeinschaft
+- a. Miteigentümer Art. 649b
+- b. Andere Berechtigte Art. 649c
+- 10. Aufhebung
+- a. Anspruch auf Teilung Art. 650
+- b. Art der Teilung Art. 651
+- c. Tiere des häuslichen Bereichs Art. 651a
+
+II. Gesamteigentum
+
+- 1. Voraussetzung Art. 652
+- 2. Wirkung Art. 653
+- 3. Aufhebung Art. 654 III. Gemeinschaftliches Eigentum an landwirtschaftlichen Gewerben und Grundstücken Art. 654a
+
+### Neunzehnter Titel: Das Grundeigentum Erster Abschnitt: Gegenstand, Erwerb und Verlust des Grundeigentums A. Gegenstand Art. 655 B. Erwerb 
+
+I. Eintragung Art. 656
+
+II. Erwerbsarten
+
+- 1. Übertragung Art. 657
+- 2. Aneignung Art. 658
+- 3. Bildung neuen Landes Art. 659
+- 4. Bodenverschiebung
+- a. im allgemeinen Art. 660
+- b. dauernde Art. 660a
+- c. Neufestsetzung der Grenze Art. 660b
+- 5. Ersitzung
+- a. Ordentliche Ersitzung Art. 661
+- b. Ausserordentliche Ersitzung Art. 662
+- c. Fristen Art. 663
+- 6. Herrenlose und öffentliche Sachen Art. 664
+
+III. Recht auf Eintragung Art. 665
+
+#### C. Verlust Art. 666 Zweiter Abschnitt: Inhalt und Beschränkung des Grundeigentums A. Inhalt 
+
+I. Umfang Art. 667
+
+II. Abgrenzung
+
+- 1. Art der Abgrenzung Art. 668
+- 2. Abgrenzungspflicht Art. 669
+- 3. Miteigentum an Vorrichtungen zur Abgrenzung Art. 670
+
+III. Bauten auf dem Grundstück
+
+- 1. Boden- und Baumaterial
+- a. Eigentumsverhältnis Art. 671
+- b. Ersatz Art. 672
+- c. Zuweisung des Grundeigentums Art. 673
+- 2. Überragende Bauten Art. 674
+- 3. Baurecht Art. 675
+- 4. Leitungen Art. 676
+- 5. Fahrnisbauten Art. 677
+
+IV. Einpflanzungen auf dem Grundstück Art. 678
+
+V. Verantwortlichkeit des Grundeigentümers Art. 679
+
+#### B. Beschränkungen
+
+I. Im allgemeinen Art. 680
+
+II. Veräusserungsbeschränkungen; gesetzliche Vorkaufsrechte
+
+- 1. Grundsätze Art. 681
+- 2. Ausübung Art. 681a
+- 3. Abänderung, Verzicht Art. 681b
+- 4. Im Miteigentums und im Baurechtsverhältnis Art. 682
+- 5. Vorkaufsrecht an landwirtschaftlichen Gewerben und Grundstücken Art. 682a
+
+Art. 683
+
+III. Nachbarrecht
+
+- 1. Art der Bewirtschaftung Art. 684
+- 2. Graben und Bauen
+- a. Regel Art. 685
+- b. Kantonale Vorschriften Art. 686
+- 3. Pflanzen
+- a. Regel Art. 687
+- b. Kantonale Vorschriften Art. 688
+- 4. Wasserablauf Art. 689
+- 5. Entwässerungen Art. 690
+- 6. Durchleitungen
+- a. Pflicht zur Duldung Art. 691
+- b. Wahrung der Interessen des Belasteten Art. 692
+- c. Änderung der Verhältnisse Art. 693
+- 7. Wegrechte
+- a. Notweg Art. 694
+- b. Andere Wegrechte Art. 695
+- c. Anmerkung im Grundbuch Art. 696
+- 8. Einfriedung Art. 697
+- 9. Unterhaltspflicht Art. 698
+
+IV. Recht auf Zutritt und Abwehr
+
+- 1. Zutritt Art. 699
+- 2. Wegschaffung zugeführter Sachen u. dgl. Art. 700
+- 3. Abwehr von Gefahr und Schaden Art. 701 V. Öffentlichrechtliche Beschränkungen
+- 1. Im allgemeinen Art. 702
+- 2. Bodenverbesserungen Art. 703
+
+#### C. Rechte an Quellen und Brunnen
+
+I. Quelleneigentum und Quellenrecht Art. 704
+
+II. Ableitung von Quellen Art. 705
+
+III. Abgraben von Quellen
+
+- 1. Schadenersatz Art. 706
+- 2. Wiederherstellung Art. 707
+
+IV. Quellengemeinschaft Art. 708
+
+V. Benutzung von Quellen Art. 709
+
+VI. Notbrunnen Art. 710
+
+VII. Pflicht zur Abtretung
+
+- 1. Des Wassers Art. 711
+- 2. Des Bodens Art. 712
+
+#### Dritter Abschnitt: Das Stockwerkeigentum A. Inhalt und Gegenstand 
+
+I. Inhalt Art. 712a
+
+II. Gegenstand Art. 712b
+
+III. Verfügung Art. 712c
+
+##### B. Begründung und Untergang
+
+I. Begründungsakt Art. 712d
+
+II. Wertquoten Art. 712e
+
+III. Untergang Art. 712f
+
+##### C. Verwaltung und Benutzung
+
+I. Die anwendbaren Bestimmungen Art. 712g
+
+II. Gemeinschaftliche Kosten und Lasten
+
+- 1. Bestand und Verteilung Art. 712h
+- 2. Haftung für Beiträge
+- a. Gesetzliches Pfandrecht Art. 712i
+- b. Retentionsrecht Art. 712k
+
+III. Handlungsfähigkeit der Gemeinschaft Art. 712l
+
+##### D. Organisation
+
+I. Versammlung der Stockwerkeigentümer
+
+- 1. Zuständigkeit und rechtliche Stellung Art. 712m
+- 2. Einberufung und Leitung Art. 712n
+- 3. Ausübung des Stimmrechtes Art. 712o
+- 4. Beschlussfähigkeit Art. 712p
+
+II. Der Verwalter
+
+- 1. Bestellung Art. 712q
+- 2. Abberufung Art. 712r
+- 3. Aufgaben
+- a. Ausführung der Bestimmungen und Beschlüsse über die Verwaltung und Benutzung Art. 712s
+- b. Vertretung nach aussen Art. 712t
+
+### Zwanzigster Titel: Das Fahrniseigentum A. Gegenstand Art. 713 B. Erwerbsarten 
+
+I. Übertragung
+
+- 1. Besitzübergang Art. 714
+- 2. Eigentumsvorbehalt
+- a. Im allgemeinen Art. 715
+- b. Bei Abzahlungsgeschäften Art. 716
+- 3. Erwerb ohne Besitz Art. 717
+
+II. Aneignung
+
+- 1. Herrenlose Sachen Art. 718
+- 2. Herrenlos werdende Tiere Art. 719
+
+III. Fund
+
+- 1. Bekanntmachung, Nachfrage
+- a. Im Allgemeinen Art. 720
+- b. Bei Tieren Art. 720a
+- 2. Aufbewahrung, Versteigerung Art. 721
+- 3. Eigentumserwerb, Herausgabe Art. 722
+- 4. Schatz Art. 723
+- 5. Wissenschaftliche Gegenstände Art. 724
+
+IV. Zuführung Art. 725
+
+V. Verarbeitung Art. 726
+
+VI. Verbindung und Vermischung Art. 727
+
+VII. Ersitzung Art. 728
+
+#### C. Verlust Art. 729
+
+#### Zweite Abteilung: Die beschränkten dinglichen Rechte 
+
+### Einundzwanzigster Titel: Die Dienstbarkeiten und Grundlasten Erster Abschnitt: Die Grunddienstbarkeiten A. Gegenstand Art. 730 B. Errichtung und Untergang 
+
+I. Errichtung
+
+- 1. Eintragung Art. 731
+- 2. Vertrag Art. 732
+- 3. Errichtung zu eigenen Lasten Art. 733
+
+II. Untergang
+
+- 1. Im allgemeinen Art. 734
+- 2. Vereinigung Art. 735
+- 3. Ablösung durch das Gericht Art. 736
+
+#### C. Inhalt
+
+I. Umfang
+
+- 1. Im allgemeinen Art. 737
+- 2. Nach dem Eintrag Art. 738
+- 3. Bei verändertem Bedürfnis Art. 739
+- 4. Nach kantonalem Recht und Ortsgebrauch Art. 740
+
+II. Last des Unterhaltes Art. 741
+
+III. Veränderungen der Belastung
+
+- 1. Verlegung Art. 742
+- 2. Teilung
+- a. Des berechtigten Grundstückes Art. 743
+- b. Des belasteten Grundstückes Art. 744
+
+#### Zweiter Abschnitt: Nutzniessung und andere Dienstbarkeiten A. Nutzniessung 
+
+I. Gegenstand Art. 745
+
+II. Entstehung
+
+- 1. Im allgemeinen
+- 2. ... Art. 746
+
+Art. 747 III. Untergang
+
+- 1. Gründe Art. 748
+- 2. Dauer Art. 749
+- 3. Ersatz bei Untergang Art. 750
+- 4. Rückleistung
+- a. Pflicht Art. 751
+- b. Verantwortlichkeit Art. 752
+- c. Verwendungen Art. 753
+- 5. Verjährung der Ersatzansprüche Art. 754
+
+IV. Inhalt
+
+- 1. Rechte des Nutzniessers
+- a. Im allgemeinen Art. 755
+- b. Natürliche Früchte Art. 756
+- c. Zinse Art. 757
+- d. Übertragbarkeit Art. 758
+- 2. Rechte des Eigentümers
+- a. Aufsicht Art. 759
+- b. Sicherstellung Art. 760
+- c. Sicherstellung bei Schenkung und gesetzlicher Nutzniessung Art. 761
+- d. Folge der Nichtleistung der Sicherheit Art. 762
+- 3. Inventarpflicht Art. 763
+- 4. Lasten
+- a. Erhaltung der Sache Art. 764
+- b. Unterhalt und Bewirtschaftung Art. 765
+- c. Zinspflicht bei Nutzniessung an einem Vermögen Art. 766
+- d. Versicherung Art. 767
+
+V. Besondere Fälle
+
+- 1. Grundstücke
+- a. Früchte Art. 768
+- b. Wirtschaftliche Bestimmung Art. 769
+- c. Wald Art. 770
+- d. Bergwerke Art. 771
+- 2. Verbrauchbare und geschätzte Sachen Art. 772
+- 3. Forderungen
+- a. Inhalt Art. 773
+- b. Rückzahlungen und Neuanlage Art. 774
+- c. Recht auf Abtretung Art. 775
+
+##### B. Wohnrecht
+
+I. Im allgemeinen Art. 776
+
+II. Ansprüche des Wohnungsberechtigten Art. 777
+
+III. Lasten Art. 778
+
+##### C. Baurecht
+
+I. Gegenstand und Aufnahme in das Grundbuch Art. 779
+
+II. Vertrag Art. 779a
+
+III. Inhalt und Umfang Art. 779b
+
+IV. Folgen des Ablaufs der Dauer
+
+- 1. Heimfall Art. 779c
+- 2. Entschädigung Art. 779d
+- 3. Vereinbarungen Art. 779e
+
+V. Vorzeitiger Heimfall
+
+- 1. Voraussetzungen Art. 779f
+- 2. Ausübung des Heimfallsrechtes Art. 779g
+- 3. Andere Anwendungsfälle Art. 779h
+
+VI. Haftung für den Baurechtszins
+
+- 1. Anspruch auf Errichtung eines Pfandrechts Art. 779i
+- 2. Eintragung Art. 779k
+
+VII. Höchstdauer Art. 779l
+
+##### D. Quellenrecht Art. 780 E. Andere Dienstbarkeiten Art. 781 Dritter Abschnitt: Die Grundlasten A. Gegenstand Art. 782 B. Errichtung und Untergang 
+
+I. Errichtung
+
+- 1. Eintragung und Erwerbsart Art. 783
+- 2. Öffentlichrechtliche Grundlasten Art. 784
+- 3. Bei Sicherungszwecken Art. 785
+
+II. Untergang
+
+- 1. Im allgemeinen Art. 786
+- 2. Ablösung
+- a. Durch den Gläubiger Art. 787
+- b. Durch den Schuldner Art. 788
+- c. Ablösungsbetrag Art. 789
+- 3. Verjährung Art. 790
+
+##### C. Inhalt
+
+I. Gläubigerrecht Art. 791
+
+II. Schuldpflicht Art. 792
+
+### Zweiundzwanzigster Titel: Das Grundpfand Erster Abschnitt: Allgemeine Bestimmungen A. Voraussetzungen 
+
+I. Arten Art. 793
+
+II. Gestalt der Forderung
+
+- 1. Betrag Art. 794
+- 2. Zinse Art. 795
+
+III. Grundstück
+
+- 1. Verpfändbarkeit Art. 796
+- 2. Bestimmtheit
+- a. Bei einem Grundstück Art. 797
+- b. Bei mehreren Grundstücken Art. 798
+- 3. Landwirtschaftliche Grundstücke Art. 798a
+
+#### B. Errichtung und Untergang
+
+I. Errichtung
+
+- 1. Eintragung Art. 799
+- 2. Bei gemeinschaftlichem Eigentum Art. 800
+
+II. Untergang Art. 801
+
+III. Grundpfänder bei Güterzusammenlegung
+
+- 1. Verlegung der Pfandrechte Art. 802
+- 2. Kündigung durch den Schuldner Art. 803
+- 3. Entschädigung in Geld Art. 804
+
+#### C. Wirkung
+
+I. Umfang der Pfandhaft Art. 805
+
+II. Miet- und Pachtzinse Art. 806
+
+III. Verjährung Art. 807
+
+IV. Sicherungsbefugnisse
+
+- 1. Massregeln bei Wertverminderung
+- a. Untersagung und Selbsthilfe Art. 808
+- b. Sicherung, Wiederherstellung, Abzahlung Art. 809
+- 2. Unverschuldete Wertverminderung Art. 810
+- 3. Abtrennung kleiner Stücke Art. 811
+
+V. Weitere Belastung Art. 812 VI. Pfandstelle
+
+- 1. Wirkung der Pfandstellen Art. 813
+- 2. Pfandstellen untereinander Art. 814
+- 3. Leere Pfandstellen Art. 815
+
+VII. Befriedigung aus dem Pfande
+
+- 1. Art der Befriedigung Art. 816
+- 2. Verteilung des Erlöses Art. 817
+- 3. Umfang der Sicherung Art. 818
+- 4. Sicherung für erhaltende Auslagen Art. 819
+
+VIII. Pfandrecht bei Bodenverbesserungen
+
+- 1. Vorrang Art. 820
+- 2. Tilgung der Schuld und des Pfandrechtes Art. 821
+
+IX. Anspruch auf die Versicherungssumme Art. 822
+
+X. Vertretung des Gläubigers Art. 823
+
+#### Zweiter Abschnitt: Die Grundpfandverschreibung A. Zweck und Gestalt Art. 824 B. Errichtung und Untergang 
+
+I. Errichtung Art. 825
+
+II. Untergang
+
+- 1. Recht auf Löschung Art. 826
+- 2. Stellung des Eigentümers Art. 827
+- 3. Einseitige Ablösung
+- a. Voraussetzung und Geltendmachung Art. 828
+- b. Öffentliche Versteigerung Art. 829
+- c. Amtliche Schätzung Art. 830
+- 4. Kündigung Art. 831
+
+##### C. Wirkung
+
+I. Eigentum und Schuldnerschaft
+
+- 1. Veräusserung Art. 832
+- 2. Zerstückelung Art. 833
+- 3. Anzeige der Schuldübernahme Art. 834
+
+II. Übertragung der Forderung Art. 835
+
+##### D. Gesetzliches Grundpfandrecht
+
+I. Ohne Eintragung Art. 836
+
+II. Mit Eintragung
+
+- 1. Fälle Art. 837
+- 2. Verkäufer, Miterben und Gemeinder Art. 838
+- 3. Handwerker und Unternehmer
+- a. Eintragung Art. 839
+- b. Rang Art. 840
+- c. Vorrecht Art. 841
+
+#### Dritter Abschnitt: Schuldbrief und Gült A. Schuldbrief 
+
+I. Zweck und Gestalt Art. 842
+
+II. Schätzung Art. 843
+
+III. Kündigung Art. 844
+
+IV. Stellung des Eigentümers Art. 845
+
+V. Veräusserung, Zerstückelung Art. 846
+
+##### B. Gült
+
+I. Zweck und Gestalt Art. 847
+
+II. Belastungsgrenze Art. 848
+
+III. Haftung des Staates Art. 849
+
+IV. Ablösbarkeit Art. 850
+
+V. Schuldpflicht und Eigentum Art. 851
+
+VI. Zerstückelung Art. 852
+
+VII. Kantonale und Erbengülten Art. 853
+
+##### C. Gemeinsame Bestimmungen
+
+I. Errichtung
+
+- 1. Gestalt der Forderung Art. 854
+- 2. Verhältnis zur ursprünglichen Forderung Art. 855
+- 3. Eintrag und Pfandtitel
+- a. Notwendigkeit des Pfandtitels Art. 856
+- b. Ausfertigung des Pfandtitels Art. 857
+- c. Form des Pfandtitels Art. 858
+- 4. Bezeichnung des Gläubigers
+- a. Bei der Ausfertigung Art. 859
+- b. Mit Stellvertretung Art. 860
+- 5. Zahlungsort Art. 861
+- 6. Zahlung nach Übertragung der Forderung Art. 862
+
+II. Untergang
+
+- 1. Wegfall des Gläubigers Art. 863
+- 2. Löschung Art. 864
+
+III. Rechte des Gläubigers
+
+- 1. Schutz des guten Glaubens
+- a. Auf Grund des Eintrages Art. 865 b. Auf Grund des Pfandtitels Art. 866
+- c. Verhältnis des Titels zum Eintrag Art. 867
+- 2. Geltendmachung Art. 868
+- 3. Übertragung Art. 869
+
+IV. Kraftloserklärung
+
+- 1. Bei Verlust Art. 870
+- 2. Aufrufung des Gläubigers Art. 871
+
+V. Einreden des Schuldners Art. 872
+
+VI. Herausgabe des Pfandtitels bei Zahlung Art. 873
+
+VII. Änderungen im Rechtsverhältnis Art. 874
+
+#### Vierter Abschnitt: Ausgabe von Anleihenstiteln mit Grundpfandrecht A. Obligationen für Anleihen mit Pfandrecht Art. 875 B. Ausgabe von Schuldbriefen und Gülten in Serien 
+
+I. Im allgemeinen Art. 876
+
+II. Gestalt Art. 877
+
+III. Amortisation Art. 878
+
+IV. Eintragung Art. 879
+
+V. Wirkung
+
+- 1. Ausgabestelle Art. 880
+- 2. Rückzahlung
+- a. Tilgungsplan Art. 881
+- b. Aufsicht Art. 882
+- c. Verwendung der Rückzahlungen Art. 883
+
+### Dreiundzwanzigster Titel: Das Fahrnispfand Erster Abschnitt: Faustpfand und Retentionsrecht A. Faustpfand 
+
+I. Bestellung
+
+- 1. Besitz des Gläubigers Art. 884
+- 2. Viehverpfändung Art. 885
+- 3. Nachverpfändung Art. 886
+- 4. Verpfändung durch den Pfandgläubiger Art. 887
+
+II. Untergang
+
+- 1. Besitzesverlust Art. 888
+- 2. Rückgabepflicht Art. 889
+- 3. Haftung des Gläubigers Art. 890 III. Wirkung
+- 1. Rechte des Gläubigers Art. 891
+- 2. Umfang der Pfandhaft Art. 892
+- 3. Rang der Pfandrechte Art. 893
+- 4. Verfallsvertrag Art. 894
+
+#### B. Retentionsrecht
+
+I. Voraussetzungen Art. 895
+
+II. Ausnahmen Art. 896
+
+III. Bei Zahlungsunfähigkeit Art. 897
+
+IV. Wirkung Art. 898
+
+#### Zweiter Abschnitt: Das Pfandrecht an Forderungen und andern Rechten A. Im allgemeinen Art. 899 B. Errichtung 
+
+I. Bei Forderungen mit oder ohne Schuldschein Art. 900
+
+II. Bei Wertpapieren Art. 901
+
+III. Bei Warenpapieren Art. 902
+
+IV. Nachverpfändung Art. 903
+
+##### C. Wirkung
+
+I. Umfang der Pfandhaft Art. 904
+
+II. Vertretung verpfändeter Aktien Art. 905
+
+III. Verwaltung und Abzahlung Art. 906
+
+#### Dritter Abschnitt: Das Versatzpfand A. Versatzanstalt 
+
+I. Erteilung der Gewerbebefugnis Art. 907
+
+II. Dauer Art. 908
+
+##### B. Versatzpfandrecht
+
+I. Errichtung Art. 909
+
+II. Wirkung
+
+- 1. Verkauf des Pfandes Art. 910
+- 2. Recht auf den Überschuss Art. 911
+
+III. Auslösung des Pfandes
+
+- 1. Recht auf Auslösung Art. 912
+- 2. Rechte der Anstalt Art. 913
+
+##### C. Kauf auf Rückkauf Art. 914 D. Ordnung des Gewerbes Art. 915 
+
+#### Vierter Abschnitt: Die Pfandbriefe
+
+Art. 916–918
+
+##### Dritte Abteilung: Besitz und Grundbuch
+
+### Vierundzwanzigster Titel: Der Besitz A. Begriff und Arten 
+
+I. Begriff Art. 919
+
+II. Selbständiger und unselbständiger Besitz Art. 920
+
+III. Vorübergehende Unterbrechung Art. 921
+
+#### B. Übertragung
+
+I. Unter Anwesenden Art. 922
+
+II. Unter Abwesenden Art. 923
+
+III. Ohne Übergabe Art. 924
+
+IV. Bei Warenpapieren Art. 925
+
+#### C. Bedeutung
+
+I. Besitzesschutz
+
+- 1. Abwehr von Angriffen Art. 926
+- 2. Klage aus Besitzesentziehung Art. 927
+- 3. Klage aus Besitzesstörung Art. 928
+- 4. Zulässigkeit und Verjährung der Klage Art. 929
+
+II. Rechtsschutz
+
+- 1. Vermutung des Eigentums Art. 930
+- 2. Vermutung bei unselbständigem Besitz Art. 931
+- 3. Klage gegen den Besitzer Art. 932
+- 4. Verfügungs- und Rückforderungsrecht
+- a. Bei anvertrauten Sachen Art. 933
+- b. Bei abhanden gekommenen Sachen Art. 934
+- c. Bei Geld- und Inhaberpapieren Art. 935
+- d. Bei bösem Glauben Art. 936
+- 5. Vermutung bei Grundstücken Art. 937
+
+III. Verantwortlichkeit
+
+- 1. Gutgläubiger Besitzer
+- a. Nutzung Art. 938
+- b. Ersatzforderungen Art. 939
+- 2. Bösgläubiger Besitzer Art. 940
+
+IV. Ersitzung Art. 941
+
+### Fünfundzwanzigster Titel: Das Grundbuch A. Einrichtung 
+
+I. Bestand
+
+- 1. Im allgemeinen Art. 942
+- 2. Aufnahme
+- a. Gegenstand Art. 943
+- b. Ausnahmen Art. 944
+- 3. Bücher
+- a. Hauptbuch Art. 945
+- b. Grundbuchblatt Art. 946
+- c. Kollektivblätter Art. 947
+- d. Tagebuch, Belege Art. 948
+- 4. Verordnungen Art. 949
+
+4<sup>bis</sup>. Andere technische Hilfsmittel Art. 949a
+
+- 5. Grundbuchpläne Art. 950
+
+II. Grundbuchführung
+
+- 1. Kreise
+- a. Zugehörigkeit Art. 951
+- b. Grundstücke in mehreren Kreisen Art. 952
+- 2. Grundbuchämter Art. 953
+- 3. Gebühren Art. 954
+
+III. Grundbuchbeamte
+
+- 1. Haftbarkeit Art. 955
+- 2. Aufsicht Art. 956
+- 3. Disziplinarmassnahmen Art. 957
+
+#### B. Eintragung
+
+I. Grundbucheinträge
+
+- 1. Eigentum und dingliche Rechte Art. 958
+- 2. Vormerkungen
+- a. Persönliche Rechte Art. 959
+- b. Verfügungsbeschränkungen Art. 960
+- c. Vorläufige Eintragung Art. 961
+- d. Eintragung nachgehender Rechte Art. 961a
+
+II. Öffentlichrechtliche Beschränkungen Art. 962
+
+III. Voraussetzung der Eintragung
+
+- 1. Anmeldungen
+- a. Bei Eintragungen Art. 963
+- b. Bei Löschungen Art. 964 2. Ausweise
+- a. Gültiger Ausweis Art. 965
+- b. Ergänzung des Ausweises Art. 966
+
+IV. Art der Eintragung
+
+- 1. Im allgemeinen Art. 967
+- 2. Bei Dienstbarkeiten Art. 968
+
+V. Anzeigepflicht Art. 969
+
+#### C. Öffentlichkeit des Grundbuchs
+
+I. Auskunftserteilung und Einsichtnahme Art. 970
+
+II. Veröffentlichungen Art. 970a
+
+#### D. Wirkung
+
+I. Bedeutung der Nichteintragung Art. 971
+
+II. Bedeutung der Eintragung
+
+- 1. Im allgemeinen Art. 972
+- 2. Gegenüber gutgläubigen Dritten Art. 973
+- 3. Gegenüber bösgläubigen Dritten Art. 974
+
+#### E. Aufhebung und Veränderung der Einträge
+
+I. Bei ungerechtfertigtem Eintrag Art. 975
+
+II. Bei Untergang des eingetragenen Rechts Art. 976
+
+III. Berichtigungen Art. 977
+
+### Schlusstitel: Anwendungs- und Einführungsbestimmungen Erster Abschnitt: Die Anwendung bisherigen und neuen Rechts A. Allgemeine Bestimmungen 
+
+I. Regel der Nichtrückwirkung Art. 1
+
+II. Rückwirkung
+
+- 1. Öffentliche Ordnung und Sittlichkeit Art. 2
+- 2. Inhalt der Rechtsverhältnisse kraft Gesetzes Art. 3
+- 3. Nicht erworbene Rechte Art. 4
+
+#### B. Personenrecht
+
+I. Handlungsfähigkeit Art. 5
+
+II. Verschollenheit Art. 6
+
+III. Juristische Personen Art. 6a
+
+#### C. Familienrecht
+
+I. Eheschliessung Art. 7 I<sup>bis</sup>. Scheidung
+
+- 1. Grundsatz Art. 7a
+- 2. Rechtshängige Scheidungsprozesse Art. 7b
+
+I<sup>ter</sup>. Wirkungen der Ehe im allgemeinen
+
+- 1. Grundsatz Art. 8
+- 2. Name Art. 8a
+- 3. Bürgerrecht Art. 8b
+
+II. Güterrecht der vor 1. Januar 1912 geschlossenen Ehen Art. 9
+
+II<sup>bis</sup>. Güterrecht der nach 1. Januar 1912 geschlossenen Ehen
+
+- 1. Im allgemeinen Art. 9a
+- 2. Wechsel von der Güterverbindung zur Errungenschaftsbeteiligung
+- a. Änderung der Vermögensmassen Art. 9b
+- b. Vorrecht Art. 9c
+- c. Güterrechtliche Auseinandersetzung unter dem neuen Recht Art. 9d
+- 3. Beibehaltung der Güterverbindung Art. 9e
+- 4. Beibehaltung der gesetzlichen oder gerichtlichen Gütertrennung Art. 9f
+- 5. Ehevertrag
+- a. Im allgemeinen Art. 10
+- b. Rechtskraft gegenüber Dritten Art. 10a
+- c. Unterstellung unter das neue Recht Art. 10b
+- d. Vertragliche Gütertrennung nach bisherigem Recht Art. 10c
+- e. Im Hinblick auf das Inkrafttreten des neuen Rechts abgeschlossene Eheverträge Art. 10d
+- f. Güterrechtsregister Art. 10e
+- 6. Tilgung von Schulden bei der güterrechtlichen Auseinandersetzung Art. 11
+- 7. Schutz der Gläubiger Art. 11a
+
+III. Das Kindesverhältnis im allgemeinen Art. 12
+
+III<sup>bis</sup>. Adoption
+
+- 1. Fortdauer des bisherigen Rechts Art. 12a
+- 2. Unterstellung unter das neue Recht Art. 12b
+- 3. Adoption mündiger oder entmündigter Personen Art. 12c Art. 12c<sup>bis</sup>
+- 4. Adoptionsvermittlung
+
+III<sup>ter</sup>. Anfechtung der Ehelicherklärung Art. 12d
+
+IV. Vaterschaftsklage
+
+- 1. Hängige Klagen Art. 13 2. Neue Klagen Art. 13a
+
+IV<sup>bis</sup>. Frist für die Feststellung und die Anfechtung des Kindesverhältnisses Art. 13b
+
+IV<sup>ter</sup>. Unterhaltsbeiträge Art. 13c
+
+V. Vormundschaft Art. 14
+
+VI. Fürsorgerische Freiheitsentziehung Art. 14a
+
+#### D. Erbrecht
+
+I. Erbe und Erbgang Art. 15
+
+II. Verfügungen von Todes wegen Art. 16
+
+#### E. Sachenrecht
+
+I. Dingliche Rechte im allgemeinen Art. 17
+
+II. Anspruch auf Eintragung im Grundbuch Art. 18
+
+III. Ersitzung Art. 19
+
+IV. Besondere Eigentumsrechte
+
+- 1. Bäume auf fremdem Boden Art. 20
+- 2. Stockwerkeigentum
+- a. Ursprüngliches Art. 20<sup>bis</sup>
+- b. Umgewandeltes Art. 20<sup>ter</sup>
+- c. Bereinigung der Grundbücher Art. 20<sup>quater</sup>
+
+V. Grunddienstbarkeiten Art. 21
+
+VI. Grundpfandrechte
+
+- 1. Anerkennung der bestehenden Pfandtitel Art. 22
+- 2. Errichtung von Pfandrechten Art. 23
+- 3. Tilgung von Titeln Art. 24
+- 4. Umfang der Pfandhaft Art. 25
+- 5. Rechte und Pflichten aus dem Grundpfand
+- a. Im allgemeinen Art. 26
+- b. Sicherungsrechte Art. 27
+- c. Kündigung, Übertragung Art. 28
+- 6. Rang Art. 29
+- 7. Pfandstelle Art. 30
+- 8. Einschränkung nach dem Schätzungswert
+- a. Im allgemeinen Art. 31
+- b. Fortdauer des bisherigen Rechtes Art. 32
+- 9. Gleichstellung bisheriger Pfandarten mit solchen des neuen Rechtes Art. 33
+
+VII. Fahrnispfandrechte
+
+- 1. Formvorschriften Art. 34
+- 2. Wirkung Art. 35 VIII. Retentionsrecht Art. 36
+
+IX. Besitz Art. 37
+
+X. Grundbuch
+
+- 1. Anlegung des Grundbuches Art. 38
+- 2. Vermessung
+- a. Kosten Art. 39
+- b. Verhältnis zum Grundbuch Art. 40
+- c. Zeit der Durchführung Art. 41
+- d. Art der Vermessung Art. 42
+- 3. Eintragung der dinglichen Rechte
+- a. Verfahren Art. 43
+- b. Folge der Nichteintragung Art. 44
+- 4. Behandlung aufgehobener Rechte Art. 45
+- 5. Verschiebung der Einführung des Grundbuches Art. 46
+- 6. Einführung des Sachenrechtes vor dem Grundbuch Art. 47
+- 7. Wirkung kantonaler Formen Art. 48
+
+#### F. Verjährung Art. 49 G. Vertragsformen Art. 50 Zweiter Abschnitt: Einführungs- und Übergangsbestimmungen A. Aufhebung des kantonalen Zivilrechtes Art. 51 B. Ergänzende kantonale Anordnungen 
+
+I. Recht und Pflicht der Kantone Art. 52
+
+II. Ersatzverordnungen des Bundes Art. 53
+
+#### C. Bezeichnung der zuständigen Behörden Art. 54 D. Öffentliche Beurkundung Art. 55 E. Wasserrechtsverleihungen F.–H. Art. 56 
+
+Art. 57
+
+#### J. Schuldbetreibung und Konkurs Art. 58 K. Anwendung schweizerischen und fremden Rechtes Art. 59 L. Aufhebung von Bundeszivilrecht Art. 60 M. Schlussbestimmung Art. 61 
+
+#### Wortlaut der früheren Bestimmungen des sechsten Titels 
+
+### Sechster Titel: Das Güterrecht der Ehegatten Erster Abschnitt: Allgemeine Vorschriften A. Ordentlicher Güterstand Art. 178 B. Güterstand des Ehevertrages 
+
+I. Inhalt des Vertrages Art. 179
+
+II. Vertragsfähigkeit Art. 180
+
+III. Form des Vertrages Art. 181
+
+#### C. Ausserordentlicher Güterstand
+
+I. Gesetzliche Gütertrennung Art. 182
+
+II. Gerichtliche Gütertrennung
+
+- 1. Auf Begehren der Ehefrau Art. 183
+- 2. Auf Begehren des Ehemannes Art. 184
+- 3. Auf Begehren der Gläubiger Art. 185
+
+III. Beginn der Gütertrennung Art. 186
+
+IV. Aufhebung der Gütertrennung Art. 187
+
+#### D. Wechsel des Güterstandes
+
+I. Haftung Art. 188
+
+II. Auseinandersetzung bei Eintritt der Gütertrennung Art. 189
+
+#### E. Sondergut
+
+I. Entstehung
+
+- 1. Im allgemeinen Art. 190
+- 2. Kraft Gesetzes Art. 191
+
+II. Wirkung Art. 192
+
+III. Beweislast Art. 193
+
+#### Zweiter Abschnitt: Die Güterverbindung A. Eigentumsverhältnisse 
+
+I. Eheliches Vermögen Art. 194
+
+II. Eigentum von Mann und Frau Art. 195
+
+III. Beweis Art. 196
+
+IV. Inventar
+
+- 1. Errichtung und Beweiskraft Art. 197
+- 2. Bedeutung der Schätzung Art. 198
+
+V. Eigentum des Ehemannes am Frauengut Art. 199
+
+##### B. Verwaltung, Nutzung, Verfügungsbefugnis
+
+I. Verwaltung Art. 200
+
+II. Nutzung Art. 201
+
+III. Verfügungsbefugnis
+
+- 1. Des Ehemannes Art. 202
+- 2. Der Ehefrau
+- a. Im allgemeinen Art. 203
+- b. Ausschlagung von Erbschaften Art. 204
+
+##### C. Sicherung der Ehefrau Art. 205 D. Haftung 
+
+I. Haftung des Ehemannes Art. 206
+
+II. Haftung der Ehefrau
+
+- 1. Mit dem ganzen Vermögen Art. 207
+- 2. Mit dem Sondergut Art. 208
+
+##### E. Ersatzforderungen
+
+I. Fälligkeit Art. 209
+
+II. Konkurs des Ehemannes und Pfändung
+
+- 1. Anspruch der Ehefrau Art. 210
+- 2. Vorrecht Art. 211
+
+##### F. Auflösung des ehelichen Vermögens
+
+I. Tod der Ehefrau Art. 212
+
+II. Tod des Ehemannes Art. 213
+
+III. Vor- und Rückschlag Art. 214
+
+#### Dritter Abschnitt: Die Gütergemeinschaft A. Allgemeine Gütergemeinschaft 
+
+I. Eheliches Vermögen Art. 215
+
+II. Verwaltung und Verfügungsbefugnis
+
+- 1. Verwaltung Art. 216
+- 2. Verfügungsbefugnis
+- a. Verfügung über Gesamtgut Art. 217
+- b. Ausschlagung von Erbschaften Art. 218
+
+III. Haftung
+
+- 1. Schulden des Ehemannes Art. 219
+- 2. Schulden der Ehefrau
+- a. Der Ehefrau und des Gesamtgutes Art. 220
+- b. Sondergutsschulden Art. 221
+- 3. Zwangsvollstreckung Art. 222 IV. Ersatzforderungen
+- 1. Im allgemeinen Art. 223
+- 2. Frauengutsforderung Art. 224
+
+V. Auflösung des ehelichen Vermögens
+
+- 1. Grösse der Anteile
+- a. Nach Gesetz Art. 225
+- b. Nach Vertrag Art. 226
+- 2. Haftung des Überlebenden Art. 227
+- 3. Anrechnung Art. 228
+
+##### B. Fortgesetzte Gütergemeinschaft
+
+I. Voraussetzung Art. 229
+
+II. Umfang Art. 230
+
+III. Verwaltung und Vertretung Art. 231
+
+IV. Aufhebung
+
+- 1. Durch Erklärung Art. 232
+- 2. Von Gesetzes wegen Art. 233
+- 3. Durch Urteil Art. 234
+- 4. Durch Heirat oder Tod eines Kindes Art. 235
+- 5. Teilungsart Art. 236
+
+##### C. Beschränkte Gütergemeinschaft
+
+I. Mit Gütertrennung Art. 237
+
+II. Mit Güterverbindung Art. 238
+
+III. Errungenschaftsgemeinschaft
+
+- 1. Umfang Art. 239
+- 2. Beteiligung am Vor- und Rückschlag Art. 240
+
+#### Vierter Abschnitt: Die Gütertrennung A. Ausdehnung Art. 241 B. Eigentum, Verwaltung und Nutzung Art. 242 C. Haftung 
+
+I. Im allgemeinen Art. 243
+
+II. Konkurs des Ehemannes und Pfändung Art. 244
+
+##### D. Einkünfte und Erwerb Art. 245 E. Tragung der ehelichen Lasten Art. 246 F. Ehesteuer Art. 247 Fünfter Abschnitt: Das Güterrechtsregister A. Rechtskraft Art. 248 
+
+##### B. Eintragung
+
+I. Gegenstand Art. 249
+
+II. Ort der Eintragung Art. 250
+
+##### C. Registerführung Art. 251

@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040101/fr"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040401/fr"
+version_date: "2004-04-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 2 décembre 2003)
+du 10 décembre 1907 (Etat le 6 avril 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -723,7 +723,7 @@ Les biens des personnes morales sont liquidés en conformité des règles applic
 
 ##### A. Constitution
 
-###### I. Organisation <br>corporative
+###### I. Organisation corporative
 
 ###### Art. 60
 
@@ -747,17 +747,17 @@ Les biens des personnes morales sont liquidés en conformité des règles applic
 
 Les associations qui ne peuvent acquérir la personnalité ou qui ne l’ont pas encore acquise sont assimilées aux sociétés simples.
 
-###### IV. Relation <br>entre les statuts <br>et la loi
+###### IV. Relation <br>entre les statuts et la loi
 
 ###### Art. 63
 
-<sup>1</sup> Les s suivants sont applicables, si les statuts ne renferment pas de règles concernant l’organisation de l’association et ses rapports avec les sociétaires.
+<sup>1</sup> Les articles suivants sont applicables, si les statuts ne renferment pas de règles concernant l’organisation de l’association et ses rapports avec les sociétaires.
 
 <sup>2</sup> Les statuts ne peuvent déroger aux règles dont l’application a lieu en vertu d’une disposition impérative de la loi.
 
 ##### B. Organisation
 
-###### I. Assemblée <br>générale
+###### I. Assemblée générale
 
 ###### 1. Attributions <br>et convocation
 
@@ -991,7 +991,31 @@ L’autorité cantonale compétente ou, si la fondation relève de la Confédér
 
 <sup>5</sup> Les bénéficiaires peuvent exiger en justice des prestations de la fondation, lorsqu’ils lui ont versé des contributions ou que les dispositions régissant la fondation leur donnent un droit à des prestations.
 
-<sup>6</sup> Les fondations de prévoyance en faveur du personnel, dont l’activité s’étend au domaine de la prévoyance vieillesse, survivants et invalidité, sont en outre régies par les dispositions suivantes de la loi fédérale du 25 juin 1982[^art_89bis-6] sur la prévoyance professionnelle vieillesse, survivants et invalidité: art. 52 (responsabilité), 53 (contrôle), 56, al. 1, let. c, et al. 2 à 5, 56*a*, 57 et 59 (fonds de garantie), 61 et 62 (surveillance), 71 (administration de la fortune), 73 et 74 (contentieux) et 75 à 79 (dispositions pénales).[^art_89bis-7]
+<sup>6</sup> Les fondations de prévoyance en faveur du personnel dont l’activité s’étend au domaine de la prévoyance vieillesse, survivants et inva-lidité sont en outre régies par les dispositions suivantes de la loi fédérale du 25 juin 1982 régissant la prévoyance professionnelle, vieillesse, survivants et invalidité[^art_89bis-6] sur:
+
+- 1. la définition et les principes de la prévoyance professionnelle et le salaire ou le revenu assuré (art. 1),
+- 2. les versements supplémentaires pour la retraite anticipée <br>(art. 13*a*, al. 8[^art_89bis-7]),
+- 3. les bénéficiaires de prestations de survivants (art. 20*a*),
+- 4. l’adaptation à l’évolution des prix des prestations réglementaires (art. 36, al. 2 et 3),
+- 5. la prescription des droits et la conservation des pièces (art. 41),
+- 6. la responsabilité (art. 52),
+- 7. le contrôle (art. 53),
+- 8. les conflits d’intérêts (art. 53*a*),
+- 9. la liquidation partielle ou totale (art. 53*b* à 53*d*),
+- 10. la résiliation de contrats (art. 53*e*),
+- 11. le fonds de garantie (art. 56, al. 1, let. c, al. 2 à 5, art. 56*a*, 57 et 59),
+- 12. la surveillance (art. 61, 62 et 64),
+- 13. les émoluments (art. 63*a*),
+- 14. la sécurité financière (art. 65, al. 1 et 3, art. 66, al. 4, art. 67 et 69),
+- 15. la transparence (art. 65*a*),
+- 16. les réserves (art. 65*b*),
+- 17. les contrats d’assurance entre institutions de prévoyance et institutions d’assurance (art. 68, al. 3 et 4),
+- 18. l’administration de la fortune (art. 71),
+- 19. le contentieux (art. 73 et 74),
+- 20. les dispositions pénales (art. 75 à 79),
+- 21. le rachat (art. 79*b*),
+- 22. le salaire et le revenu assurable (art. 79*c*),
+- 23. l’information des assurés (art. 86*b*).[^art_89bis-8]
 
 [^art_89bis-1]: Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958 (RO 1958 389 392; FF 1956 II 845).
 [^art_89bis-2]: RS 220
@@ -999,7 +1023,8 @@ L’autorité cantonale compétente ou, si la fondation relève de la Confédér
 [^art_89bis-4]: Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RS 220 in fine, disp. fin. et trans. tit. X).
 [^art_89bis-5]: Abrogé par le ch. III de la LF du 21 juin 1996 (RO 1996 3067; FF 1996 I 516 533).
 [^art_89bis-6]: RS 831.40
-[^art_89bis-7]: Introduit par le ch. 1 de l’annexe à la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40). Nouvelle teneur selon le ch. III de la LF du 21 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3067 3070; FF 1996 I 516 533).
+[^art_89bis-7]: L’art. 13*a* entre en vigueur en même temps que la modification de la LAVS du 3 octobre 2003 (11e révision de l’AVS - FF 2003 6073).
+[^art_89bis-8]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RS 831.40). Nouvelle teneur selon le ch. 1 de l'annexe à la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l'exception de l'art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avril 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677 1700; FF 2000 2495).
 
 ## Livre deuxième: Droit de la famille
 
