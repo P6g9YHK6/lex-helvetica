@@ -5,6 +5,8 @@ short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20261001/en"
 version_date: "2026-10-01"
+stale: true
+current_version_date: "2027-07-01"
 type: "Federal act"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
