@@ -3,13 +3,15 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20030601/it"
-version_date: "2003-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20040101/it"
+version_date: "2004-01-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
 source_format: "doc"
 ---
+
+[^preface-1]¶
 
 <br> <br>
 
@@ -17,7 +19,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 3 giugno 2003)
+del 30 marzo 1911 (Stato 22 dicembre 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -26,6 +28,8 @@ visto i messaggi del Consiglio federale del 3 marzo 1905 e del 1° giugno 1909,
 decreta:
 
 Codice delle obbligazioni
+
+[^preface-1]: ¶ RU 27 377 e CS 2 193
 
 ## Parte prima: Disposizioni generali
 
@@ -560,7 +564,7 @@ Il cliente non ha diritto di revoca se:
 
 ###### Art. 46
 
-<sup>1</sup> Nel caso di lesione corporale, il danneggiato ha diritto al rimborso delle spese e al risarcimento del danno derivante dal totale o parziale impedimento al lavoro, avuto riguardo alla difficoltà creata al suo avvenire economico.
+<sup>1</sup> Nel caso di lesione corporale, il danneggiato ha diritto al rimborso delle spese e al risarcimento del danno derivante dal totale o parziale impedimento al lavoro, avuto riguardo alla difficoltà creata al suo <br>avvenire economico.
 
 <sup>2</sup> Se al momento del giudizio le conseguenze della lesione non sono sufficientemente accertate, il giudice può riservare la modificazione della sentenza fino a due anni dalla sua data.
 
@@ -828,7 +832,7 @@ Allorché l’obbligazione ha per oggetto più prestazioni, di cui l’una o l�
 
 ###### Art. 75
 
-Può essere chiesto ed eseguito immediatamente l’adempimento di un’obbligazione, pel quale il tempo non sia determinato né dal contratto né dalla natura del rapporto giuridico.
+Può essere chiesto ed eseguito immediatamente l’adempimento di un’obbligazione, pel quale il tempo non sia determinato né dal <br>contratto né dalla natura del rapporto giuridico.
 
 ###### II. Obbligazione a termine
 
@@ -1380,7 +1384,7 @@ Prescritto il credito principale, sono insieme prescritti gli interessi e le alt
 <sup>1</sup> La prescrizione non comincia, o, se cominciata, resta sospesa:
 
 - 1. [^art_134-1] per i crediti dei figli contro i genitori durante l’esercizio dell’autorità parentale;
-- 2. per i crediti dei tutelati contro il tutore e le autorità di tutela durante la tutela;
+- 2. per i crediti dei tutelati contro il tutore e le autorità di tutela <br>durante la tutela;
 - 3. per i crediti dei coniugi fra loro durante il matrimonio;
 - 4. [^art_134-2] per i crediti contro il datore di lavoro dei lavoratori che vivono nella sua economia domestica, durante il tempo del rapporto di lavoro;
 - 5. finché il debitore abbia l’usufrutto del credito;
@@ -2047,7 +2051,7 @@ Il venditore che abbia intenzionalmente ingannato il compratore non può invocar
 
 <sup>1</sup> Se la cosa, che si pretende difettosa, è spedita da altro luogo, e il venditore non ha rappresentanti nel luogo del ricevimento, il compratore è tenuto a provvedere per la provvisoria custodia della medesima né può rimandarla senz’altro al venditore.
 
-<sup>2</sup> Egli deve farne verificare regolarmente e senza indugio lo stato, <br>altrimenti sarà tenuto egli stesso a provare che i pretesi difetti esistevano già al momento del ricevimento.
+<sup>2</sup> Egli deve farne verificare regolarmente e senza indugio lo stato, <br>altrimenti sarà tenuto egli stesso a provare che i pretesi difetti <br>esistevano già al momento del ricevimento.
 
 <sup>3</sup> Ove siavi pericolo di rapido deterioramento della cosa spedita, il compratore può, e, quando l’interesse del venditore lo richieda, deve farla vendere coll’intervento dell’autorità competente del luogo in cui essa trovasi, ma è tenuto sotto pena del risarcimento dei danni a darne al più presto possibile notizia al venditore.
 
@@ -2419,7 +2423,7 @@ Se il contratto è conchiuso per più di un anno o per un tempo indeterminato, i
 
 <sup>2</sup> La pena di recesso dovuta dal compratore non può superare il due e mezzo o il cinque per cento del credito complessivo del venditore, né cento o duecentocinquanta franchi, secondo che la disdetta sia data nel termine di un mese dalla conclusione del contratto o più tardi. Il <br>compratore ha diritto al rimborso dei pagamenti rateali, con l’interesse al saggio bancario usuale, in quanto superino tale pena.
 
-<sup>3</sup> La pena di recesso non è dovuta quando il contratto sia disdetto per la morte o una durevole incapacità al guadagno del compratore, nel caso di perdita delle rate o se il venditore ricusi di sostituire al contratto una vendita a pagamento rateale secondo le condizioni usuali.
+<sup>3</sup> La pena di recesso non è dovuta quando il contratto sia disdetto per la morte o una durevole incapacità al guadagno del compratore, nel caso di perdita delle rate o se il venditore ricusi di sostituire al <br>contratto una vendita a pagamento rateale secondo le condizioni usuali.
 
 [^art_227f-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
 
@@ -4308,8 +4312,8 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in quanto si riferiscano all’idoneità lavorativa o siano necessari all’esecuzione del contratto di lavoro. Inoltre, sono applicabili le disposizioni della legge federale del 19 giugno 1992[^art_328b-3] sulla protezione dei dati.
 
-[^art_328b-1]: Introdotto dal n. 2 dall’all. della LF del 18 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RS 235.1).
-[^art_328b-2]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC).
+[^art_328b-1]: Introdotto dal n. 2 dall’all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RS 235.1).
+[^art_328b-2]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC - RU 1974 1051].
 [^art_328b-3]: RS 291
 
 ###### VIII. Tempo <br>libero, vacanze <br>e congedo per <br>attività giovanili extrascolasthe
@@ -4756,7 +4760,7 @@ Per licenziamento collettivo si intendono le disdette date in un’azienda dal d
 
 [^art_336c-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472 1479; FF 1984 II 494).
 [^art_336c-2]: Nuovo testo giusta il n. 3 dell’all. alla LF del 6 ott. 1995 sul servizio civile sostitutivo, in vigore dal 1° ott. 1996 (RS 824.0).
-[^art_336c-3]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RS 171.11).
+[^art_336c-3]: Rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
 
 ###### b. da parte del lavoratore
 
@@ -4974,7 +4978,9 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 #### Capo secondo: <br>Dei contratti individuali speciali di lavoro
 
-##### A. Del contratto di tirocinio
+##### A.[^a_del_contratto_di_tirocinio-1] Del contratto di tirocinio
+
+[^a_del_contratto_di_tirocinio-1]: Nuovo testo giusta il n. II 3 dell’all. alla LF del 13 dic. 2002 sulla formazione professionale, in vigore dal 1° gen. 2004 (RS 412.10).
 
 ###### I. Definizione <br>e formazione
 
@@ -4982,7 +4988,7 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 ###### Art. 344
 
-Mediante il contratto di tirocinio, il maestro di tirocinio si obbliga a formare adeguatamente l’apprendista in una determinata professione, e l’apprendista a lavorare a questo scopo al servizio del maestro.
+Mediante il contratto di tirocinio, il datore di lavoro si obbliga a formare adeguatamente la persona in formazione in una determinata attività professionale, e la persona in formazione a lavorare a questo scopo al servizio del datore di lavoro.
 
 ###### 2. Formazione <br>e contenuto
 
@@ -4990,11 +4996,15 @@ Mediante il contratto di tirocinio, il maestro di tirocinio si obbliga a formare
 
 <sup>1</sup> Il contratto di tirocinio richiede per la sua validità la forma scritta.
 
-<sup>2</sup> Il contratto deve disciplinare la natura e la durata della formazione professionale, il salario, il tempo di prova come anche l’orario di lavoro e le vacanze; il tempo di prova non può durare meno di un mese né più di tre.
+<sup>2</sup> Il contratto deve disciplinare il tipo e la durata della formazione professionale, il salario, il tempo di prova come anche l’orario di lavoro e le vacanze.
 
-<sup>3</sup> Il contratto può contenere altre disposizioni, segnatamente circa gli utensili, i contributi alle spese di alloggio e di vitto, la assunzione di premi di assicurazione o altre prestazioni delle parti.
+<sup>3</sup> Il tempo di prova non può durare meno di un mese né più di tre. Se il contratto non stabilisce il tempo di prova, quest’ultimo dura tre mesi.
 
-<sup>4</sup> Gli accordi, che pregiudicano la libera decisione dell’apprendista sulla sua attività professionale dopo il tirocinio, sono nulli.
+<sup>4</sup> Prima della sua scadenza, il tempo di prova può essere eccezionalmente prolungato, fino a sei mesi, d’intesa fra le parti e con l’approvazione delle autorità cantonali.
+
+<sup>5</sup> Il contratto può contenere altre disposizioni, segnatamente circa gli utensili, i contributi alle spese di alloggio e di vitto, l’assunzione di premi di assicurazione o altre prestazioni delle parti.
+
+<sup>6</sup> Gli accordi che pregiudicano la libera decisione dell’apprendista sulla sua attività professionale dopo il tirocinio sono nulli.
 
 ###### II. Effetti
 
@@ -5004,23 +5014,21 @@ Mediante il contratto di tirocinio, il maestro di tirocinio si obbliga a formare
 
 <sup>1</sup> L’apprendista deve fare tutto il possibile per conseguire lo scopo del tirocinio.
 
-<sup>2</sup> Il rappresentante legale dell’apprendista deve sostenere, per il <br>meglio, il maestro di tirocinio nell’adempimento del suo compito e promuovere la buona intesa fra maestro e apprendista.
+<sup>2</sup> Il rappresentante legale dell’apprendista deve sostenere, per il meglio, il datore di lavoro nell’adempimento del suo compito e promuovere la buona intesa fra datore di lavoro e apprendista.
 
-###### 2. Obblighi <br>speciali del maestro di tirocinio
+###### 2. Obblighi <br>speciali del datore di lavoro
 
 ###### Art. 345*a*
 
-<sup>1</sup> Il maestro di tirocinio deve formare egli stesso l’apprendista; tuttavia, sotto la sua responsabilità, egli può affidarne la formazione ad un <br>sostituto che possieda le capacità professionali e qualità personali necessarie.
+1 1 Il datore di lavoro deve provvedere affinché il tirocinio si svolga sotto la responsabilità di una persona del mestiere che possieda le capacità professionali e qualità personali necessarie.
 
-<sup>2</sup> Il maestro di tirocinio deve concedere all’apprendista, senza deduzione di salario, il tempo necessario per frequentare l’insegnamento professionale e per sostenere l’esame di fine tirocinio.
+<sup>2</sup> Il datore di lavoro deve concedere all’apprendista, senza deduzione di salario, il tempo necessario per frequentare la scuola professionale di base e i corsi interaziendali e per sostenere gli esami di fine tirocinio.
 
-<sup>3</sup> Il maestro di tirocinio deve accordare all’apprendista, fino all’età di 20 anni compiuti, almeno cinque settimane di vacanza per anno di <br>tirocinio.[^art_345a-1]
+<sup>3</sup> Il datore di lavoro deve accordare all’apprendista, fino all’età di 20 anni compiuti, almeno cinque settimane di vacanza per anno di tirocinio.
 
-<sup>4</sup> L’apprendista può essere occupato ad altri lavori che quelli professionali ed a lavori a cottimo solo in quanto essi siano in relazione con la professione e non pregiudichino la formazione.
+<sup>4</sup> L’apprendista può essere occupato in lavori diversi da quelli professionali e in lavori a cottimo solo in quanto essi siano in relazione con la professione e non pregiudichino la formazione.
 
-[^art_345a-1]: Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° lug. 1984 (RU 1984 580 581; FF 1982 III 161).
-
-###### III. Fine del rapporto di tirocinio
+###### III. Fine del <br>rapporto di tirocinio
 
 ###### 1. Disdetta <br>anticipata
 
@@ -5028,19 +5036,19 @@ Mediante il contratto di tirocinio, il maestro di tirocinio si obbliga a formare
 
 <sup>1</sup> Durante il tempo di prova, il rapporto di tirocinio può essere disdetto in qualsiasi tempo con un preavviso di sette giorni.
 
-<sup>2</sup> Il rapporto di tirocinio può essere disdetto immediatamente per cause gravi nel senso dell’articolo 337, segnatamente:
+<sup>2</sup> Il rapporto di tirocinio può essere disdetto immediatamente per cause gravi nel senso dell’articolo 337, segnatamente se:
 
-- a. se il maestro di tirocinio od il suo sostituto non possiede le <br>capacità professionali e qualità personali necessarie per la <br>formazione dell’apprendista;
-- b. se l’apprendista non possiede le attitudini fisiche o intellettuali indispensabili alla sua formazione o se la sua salute o moralità sono compromesse;
-- c. se la formazione dell’apprendista non può essere terminata o lo può essere soltanto in condizioni essenzialmente diverse di quelle previste.
+- a. la persona del mestiere responsabile della formazione non possiede le capacità professionali o qualità personali necessarie per la formazione dell’apprendista;
+- b. l’apprendista non possiede le attitudini fisiche o intellettuali indispensabili alla sua formazione o se la sua salute o moralità sono compromesse; l’apprendista e, se del caso, i suoi rappresentanti legali devono essere preventivamente sentiti;
+- c. la formazione non può essere terminata o lo può essere soltanto in condizioni essenzialmente diverse da quelle previste.
 
 ###### 2. Attestato di tirocinio
 
 ###### Art. 346*a*
 
-<sup>1</sup> Terminato il tirocinio, il maestro deve rilasciare all’apprendista un attestato contenente le necessarie indicazioni sulla professione imparata e sulla durata del tirocinio.
+<sup>1</sup> Terminato il tirocinio, il datore di lavoro deve rilasciare all’apprendista un attestato contenente le necessarie indicazioni sull’attività professionale imparata e sulla durata del tirocinio.
 
-<sup>2</sup> A richiesta dell’apprendista o del suo rappresentante legale, l’attestato deve contenere anche indicazioni sulle attitudini e sulle prestazioni nonché sulla condotta dell’apprendista.
+<sup>2</sup> A richiesta dell’apprendista o del suo rappresentante legale, l’attestato deve contenere anche indicazioni sulle attitudini, sulle prestazioni e sulla condotta dell’apprendista.
 
 ##### B. Del contratto d’impiego del commesso viaggiatore
 
@@ -9027,7 +9035,7 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 <sup>4</sup> Valgono inoltre le disposizioni sulla contabilità commerciale.
 
 [^art_662a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_662a-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RS 171.11).
+[^art_662a-2]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
 
 ###### II. Conto economico; articolazione minima
 
@@ -9042,9 +9050,9 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 <sup>4</sup> Il conto economico deve far apparire l’utile o la perdita dell’esercizio.
 
 [^art_663-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_663-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RS 171.11).
-[^art_663-3]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RS 171.11).
-[^art_663-4]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RS 171.11).
+[^art_663-2]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
+[^art_663-3]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
+[^art_663-4]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
 
 ###### III. Bilancio; <br>articolazione <br>minima
 
@@ -9090,7 +9098,7 @@ L’allegato contiene:
 <sup>2</sup> Sono azionisti importanti gli azionisti e i gruppi di azionisti legati da convenzioni di voto, la cui partecipazione eccede il 5 per cento <br>dell’insieme dei voti. Se lo statuto prevede un limite inferiore, in per cento, del numero di azioni nominative (art. 685*d* cpv. 1), questo limite è determinante per l’obbligo di indicare.
 
 [^art_663c-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_663c-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RS 171.11).
+[^art_663c-2]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
 
 ###### VI. Rapporto annuale
 
@@ -9467,7 +9475,7 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 <sup>7</sup> Lo statuto non può stabilire condizioni che rendano più difficile la trasferibilità.
 
 [^art_685b-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_685b-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RS 171.11).
+[^art_685b-2]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
 
 ###### b. Effetti
 
@@ -9494,7 +9502,7 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 <sup>3</sup> Se azioni nominative quotate[^art_685d-2] in borsa sono state acquistate per successione, divisione ereditaria o in virtù del regime matrimoniale dei beni, l’acquirente non può essere rifiutato come azionista.
 
 [^art_685d-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_685d-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RS 171.11).
+[^art_685d-2]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
 
 ###### b. Obbligo di annunciare
 
@@ -10128,7 +10136,7 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 <sup>2</sup> Il consiglio d’amministrazione può attribuire la preparazione e l’esecuzione delle sue decisioni o la vigilanza su determinati affari a comitati di amministratori o a singoli amministratori. Provvede per un’adeguata informazione dei suoi membri.
 
 [^art_716a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_716a-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RS 171.11).
+[^art_716a-2]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
 
 ###### 3. Delega della gestione
 
@@ -10283,7 +10291,7 @@ I revisori devono disporre dei requisiti necessari per poter adempiere le loro f
 <sup>2</sup> Il Consiglio federale fissa i requisiti professionali dei revisori particolarmente qualificati.
 
 [^art_727b-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_727b-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RS 171.11).
+[^art_727b-2]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
 
 ###### 3. Indipendenza
 
