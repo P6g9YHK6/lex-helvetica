@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20000101/it"
-version_date: "2000-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20010610/it"
+version_date: "2001-06-10"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 26 ottobre 1999)
+del 18 aprile 1999 (Stato 18 settembre 2001)
 
 Preambolo
 
@@ -579,7 +579,9 @@ La Confederazione salvaguarda l’autonomia dei Cantoni.
 
 <sup>2</sup> Nell’ambito delle loro competenze, la Confederazione e i Cantoni possono prendere provvedimenti per preservare la pace pubblica fra gli aderenti alle diverse comunità religiose.
 
-<sup>3</sup> L’istituzione di diocesi sottostà all’approvazione della Confederazione.
+<sup>3</sup> …[^art_72chiesa-1]
+
+[^art_72chiesa-1]: Abrogato nella votazione popolare del 10 giugno 2001 (DCF del 22 ago. 2001 - RU 2001 2262 - e DF del 15 dic. 2000 - FF 2000 5344 3510 4860, 2001 4200).
 
 ### Sezione 4: Ambiente e pianificazione del territorio
 
@@ -1902,11 +1904,11 @@ IV
 
 1 Il presente decreto sottostà al voto del Popolo e dei Cantoni.
 
-2 L’Assemblea federale ne determina l’entrata in vigore. <br>
+2 L’Assemblea federale ne determina l’entrata in vigore.
 
 Indice analitico
 
-I numeri arabi si riferiscono agli articolie i numeri romani alle disposizioni finali del Decreto federale del 18 dicembre 1998. <br>Le indicazioni sono solo informali e non sono giuridicamente vincolanti.
+I numeri arabi si riferiscono agli articoli e i numeri romani alle disposizioni finali del Decreto federale del 18 dicembre 1998. <br>Le indicazioni sono solo informali e non sono giuridicamente vincolanti.
 
 A
 

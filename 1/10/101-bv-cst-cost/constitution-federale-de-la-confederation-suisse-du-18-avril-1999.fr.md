@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20000101/fr"
-version_date: "2000-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20010610/fr"
+version_date: "2001-06-10"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 26 octobre 1999)
+du 18 avril 1999 (Etat le 18 septembre 2001)
 
 Préambule
 
@@ -579,7 +579,9 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>2</sup> Dans les limites de leurs compétences respectives, la Confédération et les cantons peuvent prendre des mesures propres à maintenir la paix entre les membres des diverses communautés religieuses.
 
-<sup>3</sup> Il ne peut être érigé d’évêché sans l’approbation de la Confédération.
+<sup>3</sup> …[^art_72eglise-1]
+
+[^art_72eglise-1]: Abrogé en votation populaire du 10 juin 2001 (ACF du 22 août 2001 - RO 2001 2262 - et AF du 15 déc. 2000 - FF 2000 5681 3719 5159, 2001 4458)
 
 #### Section 4: Environnement et aménagement du territoire
 
@@ -688,15 +690,13 @@ La Confédération peut, dans l’intérêt du pays ou d’une grande partie de 
 
 [^art_84transit-1]: * avec disposition transitoire
 
-##### Art. 85 Redevance sur la circulation des poids lourds[^art_85redevance-1]*
+##### Art. 85 Redevance sur la circulation des poids lourds*
 
 <sup>1</sup> La Confédération peut prélever sur la circulation des poids lourds une redevance proportionnelle aux prestations ou à la consommation si ce trafic entraîne pour la collectivité des coûts non couverts par d’autres prestations ou redevances.
 
 <sup>2</sup> Le produit net de la redevance sert à couvrir les frais liés à la circulation routière.
 
 <sup>3</sup> Les cantons reçoivent une part du produit net de cette redevance. Lors du calcul de ces parts, les conséquences particulières du prélèvement de la redevance pour les régions de montagne et les régions périphériques doivent être prises en considération.
-
-[^art_85redevance-1]: * avec disposition transitoire
 
 ##### Art. 86 Impôt à la consommation sur les carburants et autres redevances <br>sur la circulation
 
@@ -743,9 +743,11 @@ La législation sur le transport ferroviaire, les téléphériques, la navigatio
 
 <sup>5</sup> Dans sa politique énergétique, la Confédération tient compte des efforts des cantons, des communes et des milieux économiques; elle prend en considération les réalités de chaque région et les limites de ce qui est économiquement supportable.
 
-##### Art. 90 Energie nucléaire*
+##### Art. 90 Energie nucléaire[^art_90energie-1]*
 
 La législation sur l’énergie nucléaire relève de la compétence de la Confédération.
+
+[^art_90energie-1]: * avec disposition transitoire
 
 ##### Art. 91 Transport d’énergie
 
@@ -854,11 +856,9 @@ La législation sur l’énergie nucléaire relève de la compétence de la Conf
 
 [^art_102approvisionnement-1]: * avec disposition transitoire
 
-##### Art. 103 Politique structurelle[^art_103politique-1]*
+##### Art. 103 Politique structurelle*
 
 La Confédération peut soutenir les régions économiquement menacées et promouvoir des branches économiques et des professions si les mesures d’entraide que l’on peut raisonnablement exiger d’elles ne suffisent pas à assurer leur existence. Elle peut, au besoin, déroger au principe de la liberté économique.
-
-[^art_103politique-1]: * avec disposition transitoire
 
 ##### Art. 104 Agriculture
 
@@ -1165,13 +1165,11 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>3</sup> Un dixième du produit net de l’impôt sur les boissons distillées est versé aux cantons. Ils utilisent ces fonds pour combattre les causes et les effets de l’abus de substances engendrant la dépendance.
 
-#### Art. 132 Droit de timbre et impôt anticipé[^art_132droit-1]*
+#### Art. 132 Droit de timbre et impôt anticipé*
 
 <sup>1</sup> La Confédération peut percevoir des droits de timbre sur les papiers-valeurs, sur les quittances de primes d’assurance et sur d’autres titres concernant des opérations commerciales; les titres concernant des opérations immobilières et hypothécaires sont exonérés du droit de timbre.
 
 <sup>2</sup> La Confédération peut percevoir un impôt anticipé sur les revenus des capitaux mobiliers, sur les gains de loterie et sur les prestations d’assurance.
-
-[^art_132droit-1]: * avec disposition transitoire
 
 #### Art. 133 Droits de douane
 
@@ -1691,7 +1689,7 @@ Le trafic de transit des marchandises doit avoir été transféré de la route a
 
 <sup>3</sup> Les montants de cette redevance peuvent être adaptés par une loi fédérale dans la mesure où le coût du trafic routier le justifie.
 
-<sup>4</sup> En outre, le Conseil fédéral peut, par voie d’ordonnance, adapter les montants de la redevance applicables au-dessus de 12 t, mentionnés au 2e alinéa, en fonction d’éventuelles modifications des catégories de poids définies dans la loi sur la circulation routière[^art_196-1].
+<sup>4</sup> En outre, le Conseil fédéral peut, par voie d’ordonnance, adapter les montants de la redevance applicables au-dessus de 12 t, mentionnés au 2e alinéa, en fonction d’éventuelles modifications des catégories de poids définies dans la loi du 19 décembre 1958 sur la circulation routière[^art_196-1].
 
 <sup>5</sup> Pour les véhicules qui ne sont mis en circulation en Suisse qu’une partie de l’année, le Conseil fédéral fixe les montants de la redevance en fonction de cette durée; il prend en considération le coût de la perception.
 
@@ -1755,7 +1753,7 @@ Les cantons peuvent continuer pendant dix ans au moins,[^art_196-2] dès l’ent
 
 <sup>1</sup> Le Conseil fédéral règle les modalités jusqu’à l’entrée en vigueur de la nouvelle législation fédérale.
 
-<sup>2</sup> Le jour de la fête nationale n’est pas compté au nombre des jours fériés fixés à l’article 18, 2e alinéa, de la loi sur le travail[^art_196-3].
+<sup>2</sup> Le jour de la fête nationale n’est pas compté au nombre des jours fériés fixés à l’article 18, 2e alinéa, de la loi du 13 mars 1964 sur le travail[^art_196-3].
 
 10\. Disposition transitoire ad art. 112 (Assurance-vieillesse, survivants et <br> invalidité)
 
@@ -1849,7 +1847,7 @@ L’impôt fédéral direct peut être prélevé jusqu’à la fin de 2006.
 - k. Des règles dérogatoires peuvent être édictées pour l’imposition au titre de l’impôt sur le chiffre d’affaires de l’or frappé en pièces de monnaie, de l’or fin, ainsi que des biens déjà grevés d’une charge fiscale spéciale.
 - l. Des simplifications peuvent être ordonnées si elles n’affectent de façon notable ni les recettes fiscales, ni les conditions de concurrence et si elles n’entraînent pas une complication excessive des décomptes d’autres contribuables.
 - m. La soustraction d’impôt et la mise en péril de l’impôt sont punis par analogie avec les autres dispositions pénales fiscales de la Confédération.
-- n. La réglementation spéciale relative à la punissabilité des entreprises, prévue à l’article 7 de la loi fédérale sur le droit pénal administratif[^art_196-4], peut s’appliquer aussi au cas où une amende supérieure à 5000 francs entre en ligne de compte.
+- n. La réglementation spéciale relative à la punissabilité des entreprises, prévue à l’article 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_196-4], peut s’appliquer aussi au cas où une amende supérieure à 5000 francs entre en ligne de compte.
 
 <sup>2</sup> Pour les cinq premières années consécutives à l’introduction de la taxe sur la valeur ajoutée, 5 pour cent annuels du produit de cette taxe sont affectés à la réduction des primes de l’assurance-maladie en faveur des classes de revenus inférieures. L’Assemblée fédérale décide du mode d’utilisation ultérieure de cette part de la taxe sur la valeur ajoutée.
 
@@ -2845,8 +2843,6 @@ Etre humain
 
 Evaluation 170
 
-Evêchés 72
-
 Evolution des prix, adaptation des rentes <br>à l’ 112
 
 Excédents de dépenses 196 ch. 12
@@ -3590,7 +3586,7 @@ Perte
 
 - – de la nationalité et des droits de cité 38
 - – de revenu lors du service de protection civile 61
-- – de revenu lors du service militaire59
+- – de revenu lors du service militaire 59
 
 Pétitions 33
 
@@ -3807,7 +3803,7 @@ Recherche
 
 Réclamation contre les conventions conclues par les cantons 172, 186
 
-Reconnaissance des titres sanctionnant une formation 95, 196 Ziff. 5
+Reconnaissance des titres sanctionnant une formation 95, 196 ch. 5
 
 Recours
 
@@ -4248,7 +4244,7 @@ Votations
 - – fédérales 136
 - – référendum facultatif 141
 - – référendum obligatoire 140
-- – sur des initiatives138, 139
+- – sur des initiatives 138, 139
 - – sur des lois fédérales déclarées <br>urgentes 165
 
 Votations populaires
