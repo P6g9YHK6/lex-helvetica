@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20050101/fr"
-version_date: "2005-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20050601/fr"
+version_date: "2005-06-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 21 décembre 2004)
+du 30 mars 1911 (Etat le 3 mai 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2016,6 +2016,15 @@ Sauf usage ou convention contraire, les frais de la délivrance, notamment ceux 
 
 <sup>3</sup> Il doit alors rendre au vendeur la partie de la chose dont il n’a pas été évincé, avec les profits qu’il en a retirés dans l’intervalle.
 
+###### c. Biens culturels
+
+###### Art. 196*a*[^art_196a-1]
+
+Pour les biens culturels au sens de l’art. 2, al. 1, de la loi du 20 juin 2003 sur le transfert des biens culturels[^art_196a-2], l’action en garantie en cas d’éviction se prescrit par un an à compter du moment où l’acheteur a découvert les défauts; elle se prescrit dans tous les cas par 30 ans à compter de la conclusion du contrat*.*
+
+[^art_196a-1]: Introduit par l’art. 32 ch. 2 de la loi du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RS 444.1).
+[^art_196a-2]: RS 444.1
+
 ###### III. Garantie en raison des <br>défauts de la chose
 
 ###### 1. Objet de la garantie
@@ -2144,9 +2153,14 @@ Le vendeur qui a induit l’acheteur en erreur intentionnellement ne peut se pr�
 
 <sup>1</sup> Toute action en garantie pour les défauts de la chose se prescrit par un an dès la livraison faite à l’acheteur, même si ce dernier n’a découvert les défauts que plus tard; sauf le cas dans lequel le vendeur aurait promis sa garantie pour un délai plus long.
 
+<sup>1bis</sup> Pour les biens culturels au sens de l’art. 2, al. 1, de la loi du 20 juin 2003 sur le transfert des biens culturels[^art_210-1], l’action se prescrit par un an à compter du moment où l’acheteur a découvert les défauts; elle se prescrit dans tous les cas par 30 ans à compter de la conclusion du contrat*.*[^art_210-2]
+
 <sup>2</sup> Les exceptions dérivant des défauts de la chose subsistent, lorsque l’avis prévu par la loi a été donné au vendeur dans l’année à compter de la livraison.
 
 <sup>3</sup> Le vendeur ne peut invoquer la prescription d’un an, s’il est prouvé qu’il a induit l’acheteur en erreur intentionnellement.
+
+[^art_210-1]: RS 444.1
+[^art_210-2]: Introduit par l’art. 32 ch. 2 de la loi du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RS 444.1).
 
 ##### C. Obligations de l’acheteur
 
@@ -15703,7 +15717,7 @@ Art. 42, al. 1, let. a[^art_7-13]
 [^art_7-9]: Ces dispositions sont abrogées.
 [^art_7-10]: RS 642.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
 [^art_7-11]: RS 961.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[^art_7-12]: L'al. 4 a actuellement une nouvelle teneur.
+[^art_7-12]: L’al. 4 a actuellement une nouvelle teneur.
 [^art_7-13]: Cette disposition a actuellement une nouvelle teneur.
 
 ### D. Référendum
