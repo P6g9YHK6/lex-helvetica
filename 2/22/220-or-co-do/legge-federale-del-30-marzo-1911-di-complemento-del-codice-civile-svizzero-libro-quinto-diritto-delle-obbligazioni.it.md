@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20050101/it"
-version_date: "2005-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20050601/it"
+version_date: "2005-06-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -19,7 +19,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 21 dicembre 2004)
+del 30 marzo 1911 (Stato 3 maggio 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -850,7 +850,7 @@ Allorché l’obbligazione ha per oggetto più prestazioni, di cui l’una o l�
 
 <sup>3</sup> Quando l’obbligazione dev’essere adempiuta al domicilio del creditore, e questi ne abbia reso molto più gravoso l’adempimento per aver cambiato il suo domicilio dopo la nascita dell’obbligazione, il debitore ha diritto di adempierla al domicilio primitivo del creditore.
 
-##### C. Tempo dell’adempimento
+##### C. Tempo <br>dell’adempimento
 
 ###### I. Obbligazione senza termine
 
@@ -876,7 +876,7 @@ Può essere chiesto ed eseguito immediatamente l’adempimento di un’obbligazi
 
 - 1. l’ultimo giorno del termine, se questo è fissato a giorni, non comprendendo nel computo del termine il giorno in cui fu conchiuso il contratto, e, se il termine è di otto o quindici giorni, s’intenderanno non una o due settimane ma otto o quindici giorni interi;
 - 2. quel giorno dell’ultima settimana che pel nome corrisponde a quello in cui fu conchiuso il contratto, se il termine fu stabilito a settimane;
-- 3. quel giorno dell’ultimo mese che per il numero corrisponde a quello in cui fu conchiuso il contratto, se il termine fu stabilito a mesi o ad uno spazio di tempo comprendente più mesi (un anno, un semestre, un trimestre), e, se un tal giorno manca nell’ultimo mese, l’adempimento avrà luogo l’ultimo giorno di detto mese.
+- 3. quel giorno dell’ultimo mese che per il numero corrisponde a quello in cui fu conchiuso il contratto, se il termine fu stabilito a mesi o ad uno spazio di tempo comprendente più mesi (un anno, un semestre, un trimestre), e, se un tal giorno manca <br>nell’ultimo mese, l’adempimento avrà luogo l’ultimo giorno di detto mese.
 
 L’espressione «mezzo mese» equivale al termine di quindici giorni, i quali si contano per gli ultimi, se il termine è di uno o più mesi e mezzo.
 
@@ -1277,7 +1277,7 @@ Un credito può essere mediante convenzione annullato in tutto od in parte senza
 
 <sup>2</sup> Nei contratti bilaterali il debitore così liberato è tenuto di restituire, secondo le norme dell’indebito arricchimento, la controprestazione già ricevuta e non può più chiedere quanto gli sarebbe ancora dovuto.
 
-<sup>3</sup> Sono eccettuati i casi in cui per disposizione di legge o secondo il tenore del contratto il rischio è passato a carico del creditore prima dell’adempimento.
+<sup>3</sup> Sono eccettuati i casi in cui per disposizione di legge o secondo il tenore del contratto il rischio è passato a carico del creditore prima <br>ell’adempimento.
 
 #### F. <br>Compensazione
 
@@ -1291,7 +1291,7 @@ Un credito può essere mediante convenzione annullato in tutto od in parte senza
 
 <sup>2</sup> Il debitore può opporre la compensazione sebbene il suo credito sia contestato.
 
-<sup>3</sup> Un credito prescritto può essere opposto in compensazione, se non era ancora prescritto al momento in cui poteva essere compensato coll’altro credito.
+<sup>3</sup> Un credito prescritto può essere opposto in compensazione, se non era ancora prescritto al momento in cui poteva essere compensato <br>coll’altro credito.
 
 ###### 2. Nella <br>fideiussione
 
@@ -1924,7 +1924,7 @@ Sono riservate le disposizioni speciali sull’assunzione dei debiti nella divis
 
 ###### Art. 188
 
-Salvo patto od uso contrario, le spese della consegna e particolarmente quelle della misura e del peso sono a carico del venditore, le spese dell’atto e del ricevimento a carico del compratore.
+Salvo patto od uso contrario, le spese della consegna e particolarmente quelle della misura e del peso sono a carico del venditore, le spese <br>dell’atto e del ricevimento a carico del compratore.
 
 ###### 2. Spese <br>di trasporto
 
@@ -1964,7 +1964,7 @@ Salvo patto od uso contrario, le spese della consegna e particolarmente quelle d
 
 <sup>1</sup> Il venditore è tenuto a garantire, che la cosa venduta non venga totalmente o parzialmente evitta da un terzo al compratore in virtù dei diritti già sussistenti al momento della conclusione del contratto.
 
-<sup>2</sup> Se il compratore al momento del contratto conosceva il pericolo dell’evizione, il venditore è tenuto alla garanzia solo in quanto l’abbia espressamente promessa.
+<sup>2</sup> Se il compratore al momento del contratto conosceva il pericolo <br>dell’evizione, il venditore è tenuto alla garanzia solo in quanto l’abbia espressamente promessa.
 
 <sup>3</sup> Il patto che escluda o limiti l’obbligo della garanzia è nullo, quando il venditore abbia deliberatamente dissimulato il diritto del terzo.
 
@@ -1999,7 +1999,7 @@ Salvo patto od uso contrario, le spese della consegna e particolarmente quelle d
 - 1. la restituzione del prezzo già pagato e degli interessi, salvo deduzione dei frutti percetti o che avrebbe negletto di percepire e degli altri profitti;
 - 2. il rimborso delle spese fatte per la cosa in quanto non lo possa ottenere dal terzo;
 - 3. il rimborso di tutte le spese giudiziali e stragiudiziali causate dal processo, eccetto quelle che si sarebbero evitate con la denuncia della lite;
-- 4. il risarcimento d’ogni altro danno direttamente cagionato dall’evizione.
+- 4. il risarcimento d’ogni altro danno direttamente cagionato <br>dall’evizione.
 
 <sup>2</sup> Il venditore è tenuto a risarcire ogni altro danno, in quanto non provi che non gli incombe nessuna colpa.
 
@@ -2012,6 +2012,15 @@ Salvo patto od uso contrario, le spese della consegna e particolarmente quelle d
 <sup>2</sup> Ove però risulti dalle circostanze, che il compratore, se avesse preveduto la parziale evizione, non avrebbe conchiuso il contratto, può anche chiederne la risoluzione.
 
 <sup>3</sup> In tal caso deve restituire al venditore la parte non evitta della cosa con gli utili ricavati nel frattempo.
+
+###### c. Beni culturali
+
+###### Art. 196*a*[^art_196a-1]
+
+Per i beni culturali ai sensi dell’articolo 2 capoverso 1 della legge del 20 giugno 2003[^art_196a-2] sul trasferimento dei beni culturali l’azione di <br>garanzia in caso di evizione si prescrive in un anno dopo che il <br>compratore ha scoperto il vizio, ma in ogni caso in 30 anni dopo la conclusione del contratto
+
+[^art_196a-1]: Introdotto dall'art. 32 n. 2 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RS 444.1).
+[^art_196a-2]: RS 444.1
 
 ###### III. Garanzia pei difetti della cosa
 
@@ -2141,9 +2150,14 @@ Il venditore che abbia intenzionalmente ingannato il compratore non può invocar
 
 <sup>1</sup> Le azioni di garanzia per difetti della cosa si prescrivono col decorso d’un anno dalla consegna della cosa al compratore, sebbene questi non ne abbia scoperto se non più tardi i difetti, a meno che il venditore abbia espressamente promesso la garanzia per un tempo più lungo.
 
+<sup>1bis</sup> Per i beni culturali ai sensi dell’articolo 2 capoverso 1 della legge del 20 giugno 2003[^art_210-1] sul trasferimento dei beni culturali l’azione di garanzia si prescrive in un anno dopo che il compratore ha scoperto il vizio, ma in ogni caso in 30 anni dopo la conclusione del contratto.[^art_210-2]
+
 <sup>2</sup> Le eccezioni del compratore pei difetti della cosa continuano a sussistere quando, entro un anno dalla consegna, fu fatta al venditore la notificazione prescritta.
 
 <sup>3</sup> Il venditore non può invocare la prescrizione di un anno, ove sia provato che egli trasse deliberatamente in inganno il compratore.
+
+[^art_210-1]: RS 444.1
+[^art_210-2]: Introdotto dall'art. 32 n. 2 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RS 444.1).
 
 ##### C. Obblighi del compratore
 
@@ -2331,7 +2345,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### Art. 225
 
-<sup>1</sup> Quando la cosa sia stata consegnata al compratore prima della prova o dell’esame, la vendita si ritiene approvata, se egli non dichiari di rifiutare la cosa o non la restituisca nel termine pattuito o fissato dall’uso, o in difetto di termine, subito dopo la diffida del venditore.
+<sup>1</sup> Quando la cosa sia stata consegnata al compratore prima della prova o dell’esame, la vendita si ritiene approvata, se egli non dichiari di rifiutare la cosa o non la restituisca nel termine pattuito o fissato <br>dall’uso, o in difetto di termine, subito dopo la diffida del venditore.
 
 <sup>2</sup> La vendita ritiensi pure approvata, quando il compratore paghi senza riserva l’intero prezzo o parte del medesimo, o disponga della cosa diversamente da ciò che è necessario per la prova o l’esame.
 
@@ -2548,7 +2562,7 @@ Sono applicabili alla vendita a rate anticipate le seguenti disposizioni della l
 
 <sup>1</sup> L’acquirente deve pagare in contanti il prezzo di aggiudicazione, a meno che le condizioni dell’incanto non dispongano altrimenti.
 
-<sup>2</sup> Se il pagamento non è fatto in contanti o secondo le condizioni dell’incanto, il venditore può recedere immediatamente dalla vendita.
+<sup>2</sup> Se il pagamento non è fatto in contanti o secondo le condizioni <br>dell’incanto, il venditore può recedere immediatamente dalla vendita.
 
 ###### V. Garanzia
 
@@ -3027,7 +3041,7 @@ Se un terzo fa valere sulla cosa un diritto incompatibile con quello del condutt
 
 ###### Art. 261*a*
 
-Se il locatore concede a un terzo un diritto reale limitato e quest’operazione equivale ad un mutamento di proprietario, le disposizioni sull’alienazione della cosa si applicano per analogia.
+Se il locatore concede a un terzo un diritto reale limitato e quest’operazione equivale ad un mutamento di proprietario, le disposizioni <br>sull’alienazione della cosa si applicano per analogia.
 
 ###### III. Annotazione nel registro <br>fondiario
 
@@ -3138,7 +3152,7 @@ Nella locazione di cose mobili, ciascuna delle parti può dare la disdetta con p
 
 ###### Art. 266*g*
 
-<sup>1</sup> Ciascuna delle parti può, per motivi gravi che le rendano incomportabile l’adempimento del contratto, dare la disdetta osservando il termine legale di preavviso per una scadenza qualsiasi.
+<sup>1</sup> Ciascuna delle parti può, per motivi gravi che le rendano incomportabile l’adempimento del contratto, dare la disdetta osservando il <br>termine legale di preavviso per una scadenza qualsiasi.
 
 <sup>2</sup> Il giudice determina le conseguenze patrimoniali della disdetta anticipata apprezzando tutte le circostanze.
 
@@ -3262,7 +3276,7 @@ Di regola non sono abusive segnatamente le pigioni che:
 - b. sono giustificate dal rincaro dei costi o da prestazioni suppletive del locatore;
 - c. ove trattasi di costruzioni recenti, sono nei limiti del reddito lordo compensante i costi;
 - d. servono esclusivamente a compensare una riduzione della pigione accordata precedentemente nell’ambito di una ridistribuzione dei costi usuali di finanziamento e sono fissate in un piano di pagamento previamente comunicato al conduttore;
-- e. garantiscono unicamente il potere d’acquisto del capitale, sopportante i rischi;
+- e. garantiscono unicamente il potere d’acquisto del capitale, <br>sopportante i rischi;
 - f. non eccedono i canoni raccomandati nei contratti-quadro di locazione di associazioni di locatori e inquilini o di organizzazioni che tutelano analoghi interessi.
 
 ##### B. Pigioni <br>indicizzate
@@ -3695,10 +3709,10 @@ Il locatore sottostà ai tributi pubblici e agli oneri che gravano sulla cosa af
 
 ##### Art. 288
 
-<sup>1</sup> Le disposizioni in materia di locazione (art. 258 e 259*a*-259*i*) sono applicabili per analogia se:
+<sup>1</sup> Le disposizioni in materia di locazione (art. 258 e 259*a*–259*i*) sono applicabili per analogia se:
 
-- a. il locatore non consegna la cosa nel momento pattuito o la consegna con difetti;
-- b. sopravvengono difetti della cosa che non sono imputabili all’affittuario né sono a suo carico, oppure questi è turbato nell’uso pattuito della cosa.
+- a. il locatore non consegna la cosa nel momento pattuito o la <br>consegna con difetti;
+- b. sopravvengono difetti della cosa che non sono imputabili all’affittuario né sono a suo carico, oppure questi è turbato <br>nell’uso pattuito della cosa.
 
 <sup>2</sup> Sono nulle le clausole che derogano a svantaggio dell’affittuario previste in:
 
@@ -3805,7 +3819,7 @@ L’articolo 265 è applicabile per analogia alla compensazione di crediti e deb
 
 ###### Art. 297
 
-<sup>1</sup> Ciascuna delle parti può, per motivi gravi che le rendano incomportabile l’adempimento del contratto, dare la disdetta osservando il termine legale di preavviso per una scadenza qualsiasi.
+<sup>1</sup> Ciascuna delle parti può, per motivi gravi che le rendano incomportabile l’adempimento del contratto, dare la disdetta osservando il <br>termine legale di preavviso per una scadenza qualsiasi.
 
 <sup>2</sup> Il giudice determina le conseguenze patrimoniali della disdetta anticipata apprezzando tutte le circostanze.
 
@@ -4218,9 +4232,11 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>2</sup> Se un tempo più lungo non è stato convenuto o stabilito per contratto normale o contratto collettivo, il datore di lavoro deve pagare, nel primo anno di servizio, il salario per almeno tre settimane e, poi, per un tempo adeguatamente più lungo, secondo la durata del rapporto di lavoro e le circostanze particolari.
 
-<sup>3</sup> Il datore di lavoro deve concedere le stesse prestazioni alla lavoratrice in caso di gravidanza e di puerperio.
+<sup>3</sup> Il datore di lavoro deve concedere le stesse prestazioni alla lavoratrice in caso di gravidanza.[^art_324a-1]
 
 <sup>4</sup> Alle disposizioni precedenti può essere derogato mediante accordo scritto, contratto normale o contratto collettivo, che sancisca un ordinamento almeno equivalente per il lavoratore.
+
+[^art_324a-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
 
 ###### b. Eccezioni
 
@@ -4344,7 +4360,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 [^art_328b-2]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC – RU 1974 1051].
 [^art_328b-3]: RS 291
 
-###### VIII. Tempo <br>libero, vacanze <br>e congedo per <br>attività giovanili extrascolastiche
+###### VIII. Tempo <br>libero, vacanze, congedo per <br>attività giovanili <br>e congedo di <br>maternità
 
 ###### 1. Tempo libero
 
@@ -4381,13 +4397,15 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 
 <sup>2</sup> Se l’impedimento non dura complessivamente più d’un mese nel corso d’un anno di lavoro ed è causato da motivi inerenti alla persona del lavoratore, come malattia, infortunio, adempimento d’un obbligo legale, esercizio d’una funzione pubblica o congedo giovanile, senza che vi sia colpa da parte sua, il datore di lavoro non ha diritto di ridurre la durata delle vacanze.[^art_329b-2]
 
-<sup>3</sup> Il datore di lavoro non può neppure ridurre le vacanze di una lavoratrice che, causa gravidanza o puerperio, è impedita di lavorare per due mesi al massimo.
+<sup>3</sup> Il datore di lavoro non può neppure ridurre le vacanze di una lavoratrice che, causa gravidanza, è impedita di lavorare per due mesi al massimo o ha fruito del congedo di maternità ai sensi della legge del 25 settembre 1952[^art_329b-3] sulle indennità di perdita di guadagno.[^art_329b-4]
 
-<sup>4</sup> Alle disposizioni dei capoversi 2 e 3 può essere derogato mediante contratto normale o collettivo di lavoro a condizione tuttavia che tale ordinamento costituisca, nell’insieme, una soluzione almeno equivalente per i lavoratori.[^art_329b-3]
+<sup>4</sup> Alle disposizioni dei capoversi 2 e 3 può essere derogato mediante contratto normale o collettivo di lavoro a condizione tuttavia che tale ordinamento costituisca, nell’insieme, una soluzione almeno equivalente per i lavoratori.[^art_329b-5]
 
 [^art_329b-1]: Nuovo testo giusta l’art. 117 della L del 25 giu. 1982 sull’assicurazione contro la disoccupazione, in vigore dal 1° gen. 1984 (RS 837.0, 837.01).
 [^art_329b-2]: Nuovo testo giusta l’art. 13 della L del 6 ott. 1989 sulle attività giovanili, in vigore dal 1° gen. 1991 (RS 446.1).
-[^art_329b-3]: Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° gen. 1984 (RU 1984 580 581; FF 1982 III 161).
+[^art_329b-3]: RS 834.1
+[^art_329b-4]: Nuovo testo giusta il n. 1 dell’all. alla LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+[^art_329b-5]: Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° gen. 1984 (RU 1984 580 581; FF 1982 III 161).
 
 ###### c. Continuità <br>e data
 
@@ -4422,6 +4440,14 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 <sup>4</sup> A richiesta del datore di lavoro, il lavoratore deve fornire la prova delle sue attività e funzioni giovanili extrascolastiche.
 
 [^art_329e-1]: Introdotto dall’art. 13 della L del 6 ott. 1989, in vigore dal 1° gen. 1991 (RS 446.1).
+
+###### 4. Congedo di maternità
+
+###### Art. 329*f*[^art_329f-1]
+
+Dopo il parto la lavoratrice ha diritto a un congedo di maternità di almeno 14 settimane.
+
+[^art_329f-1]: Introdotto dal n. 1 dell’all. alla LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
 
 ###### IX. Altri <br>obblighi
 
@@ -4818,7 +4844,7 @@ Per licenziamento collettivo si intendono le disdette date in un’azienda dal d
 
 ###### Art. 337
 
-<sup>1</sup> Il datore di lavoro e il lavoratore possono in ogni tempo recedere immediatamente dal rapporto di lavoro per cause gravi; a richiesta dell’altra parte, la risoluzione immediata dev’essere motivata per scritto.[^art_337-1]
+<sup>1</sup> Il datore di lavoro e il lavoratore possono in ogni tempo recedere immediatamente dal rapporto di lavoro per cause gravi; a richiesta <br>dell’altra parte, la risoluzione immediata dev’essere motivata per scritto.[^art_337-1]
 
 <sup>2</sup> È considerata causa grave, in particolare, ogni circostanza che non permetta per ragioni di buona fede di esigere da chi dà la disdetta che abbia a continuare nel contratto.
 
@@ -4991,7 +5017,7 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 <sup>1</sup> Sono riservate:
 
-- a. [^art_342-1] le prescrizioni federali, cantonali e comunali concernenti il rapporto di servizio di diritto pubblico sempreché non inerenti all’articolo 331 capoverso 5 e agli articoli 331*a*-331*e*;
+- a. [^art_342-1] le prescrizioni federali, cantonali e comunali concernenti il rapporto di servizio di diritto pubblico sempreché non inerenti all’articolo 331 capoverso 5 e agli articoli 331*a*–331*e*;
 - b. le prescrizioni federali e cantonali di diritto pubblico concernenti il lavoro e la formazione professionale.
 
 <sup>2</sup> Se le prescrizioni federali o cantonali concernenti il lavoro e la formazione professionale impongono al datore di lavoro o al lavoratore un obbligo di diritto pubblico, l’altra parte ha una azione di diritto civile per ottenere l’adempimento, in quanto l’obbligo possa essere oggetto di un contratto individuale di lavoro.
@@ -5556,11 +5582,12 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 329*c* | (continuità e data delle vacanze); |
 | articolo 329*d* | capoverso 1 (salario relativo alle vacanze); |
 | articolo 329*e* | capoversi 1 e 3 (congedo giovanile);[^art_362-2] |
+| articolo 329*f* | (congedo di maternità);[^art_362-3] |
 | articolo 330 | capoversi 1, 3 e 4 (cauzione); |
 | articolo 330*a* | (attestato); |
 | articolo 331 | capoversi 3 e 4 (contributi e obbligo di informazione nel campo della previdenza a favore del personale); |
-| articolo 331*a* | (inizio e fine della previdenza);[^art_362-3] |
-| ...[^art_362-4] |  |
+| articolo 331*a* | (inizio e fine della previdenza);[^art_362-4] |
+| ...[^art_362-5] |  |
 | articolo 332 | capoverso 4 (compenso in caso d’invenzione); |
 | articolo 333 | capoverso 3 (responsabilità in caso di trasferimento del rapporto di lavoro); |
 | articolo 336 | capoverso 2 (disdetta abusiva da parte del datore di lavoro); |
@@ -5575,7 +5602,7 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 340*a* | capoverso 1 (limitazioni del divieto di concorrenza); |
 | articolo 340*c* | (cessazione del divieto di concorrenza); |
 | articolo 341 | capoverso 1 (irrinunciabilità); |
-| articolo 345*a* | (obblighi del maestro di tirocinio[^art_362-5]); |
+| articolo 345*a* | (obblighi del maestro di tirocinio[^art_362-6]); |
 | articolo 346*a* | (attestato di tirocinio); |
 | articolo 349*a* | capoverso 1 (salario del commesso viaggiatore); |
 | articolo 349*b* | capoverso 3 (pagamento della provvigione); |
@@ -5585,16 +5612,17 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 352*a* | capoverso 3 (responsabilità del lavoratore a <br>domicilio); |
 | articolo 353 | (accettazione del prodotto del lavoro); |
 | articolo 353*a* | (pagamento del salario); |
-| articolo 353*b* | capoverso 1 (salario in caso di impedimento al <br>lavoro).[^art_362-6] |
+| articolo 353*b* | capoverso 1 (salario in caso di impedimento al <br>lavoro).[^art_362-7] |
 
 <sup>2</sup> Sono nulli gli accordi e le clausole di contratti normali e contratti collettivi di lavoro deroganti alle disposizioni surriferite a svantaggio del lavoratore.
 
 [^art_362-1]: Introdotto dal n. 2 dell’all. della LF del 19 giu. 1993 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RS 235.1).
 [^art_362-2]: Nuovo testo giusta l’art. 13 della L del 6 ott. 1989 sulle attività giovanili, in vigore dal 1° gen. 1991 (RS 446.1).
-[^art_362-3]: Nuovo testo giusta il n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1995 (RS 831.42).
-[^art_362-4]: Abrogato dal n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.42).
-[^art_362-5]: Ora: del datore di lavoro.
-[^art_362-6]: Nuovo testo giusta il n. I del DF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472 1479; FF 1984 II 494).
+[^art_362-3]: Introdotto dal n. 1 dell’all. alla LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+[^art_362-4]: Nuovo testo giusta il n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1995 (RS 831.42).
+[^art_362-5]: Abrogato dal n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.42).
+[^art_362-6]: Ora: del datore di lavoro.
+[^art_362-7]: Nuovo testo giusta il n. I del DF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472 1479; FF 1984 II 494).
 
 #### Titolo undecimo: Del contratto di appalto
 
@@ -8155,7 +8183,7 @@ L’amministrazione della società è affidata al socio od ai soci illimitatamen
 
 <sup>1</sup> L’accomandante non è soggetto a perdita se non fino al totale del capitale da esso accomandato.
 
-<sup>2</sup> In difetto di speciali stipulazioni, la misura della partecipazione dell’accomandante agli utili ed alle perdite è rimessa al libero apprezzamento del giudice.
+<sup>2</sup> In difetto di speciali stipulazioni, la misura della partecipazione <br>dell’accomandante agli utili ed alle perdite è rimessa al libero apprezzamento del giudice.
 
 <sup>3</sup> Qualora il capitale accomandato non sia stato interamente versato o sia stato diminuito, possono esservi aggiunti gli interessi, gli utili e l’onorario, che fosse dovuto all’accomandante, ma solo fino a che sia raggiunto l’ammontare iscritto del capitale accomandato.
 
@@ -8253,7 +8281,7 @@ L’accomandante, il cui nome faccia parte della ditta sociale è responsabile v
 
 ###### Art. 614
 
-<sup>1</sup> Il creditore della società, che è ad un tempo debitore personale <br>dell’accomandante, può opporgli la compensazione solo qualora l’accomandante risponda illimitatamente.
+<sup>1</sup> Il creditore della società, che è ad un tempo debitore personale <br>dell’accomandante, può opporgli la compensazione solo qualora <br>l’accomandante risponda illimitatamente.
 
 <sup>2</sup> Per il resto la compensazione è regolata dalle norme riguardanti la società in nome collettivo.
 
@@ -8973,7 +9001,7 @@ Entro tre mesi dalla chiusura dell’esercizio, il consiglio d’amministrazione
 
 <sup>2</sup> Le disposizioni sul capitale minimo e sui conferimenti minimi totali non sono applicabili.
 
-<sup>3</sup> In materia di limitazione dell’acquisto delle azioni proprie, di riserva generale, di istituzione di una verifica speciale contro la volontà dell’assemblea generale e di avviso obbligatorio in caso di perdita di capitale, il capitale di partecipazione va aggiunto al capitale azionario.
+<sup>3</sup> In materia di limitazione dell’acquisto delle azioni proprie, di riserva generale, di istituzione di una verifica speciale contro la volontà <br>dell’assemblea generale e di avviso obbligatorio in caso di perdita di capitale, il capitale di partecipazione va aggiunto al capitale azionario.
 
 <sup>4</sup> L’aumento autorizzato o condizionale del capitale azionario e del capitale di partecipazione non può eccedere in totale la metà della somma del capitale azionario e del capitale di partecipazione esistenti.
 
@@ -9033,7 +9061,7 @@ Lo statuto può accordare ai partecipanti il diritto di avere un rappresentante 
 
 ###### Art. 656*g*[^art_656g-1]
 
-<sup>1</sup> All’atto della creazione di un capitale di partecipazione, gli azionisti hanno lo stesso diritto d’opzione di cui dispongono in occasione dell’emissione di nuove azioni.
+<sup>1</sup> All’atto della creazione di un capitale di partecipazione, gli azionisti hanno lo stesso diritto d’opzione di cui dispongono in occasione <br>dell’emissione di nuove azioni.
 
 <sup>2</sup> Se il capitale azionario e il capitale di partecipazione sono aumentati simultaneamente e nella stessa proporzione, lo statuto può prevedere che gli azionisti possono sottoscrivere solo azioni e i partecipanti solo buoni di partecipazione.
 
@@ -9127,7 +9155,7 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 <sup>1</sup> Il consiglio d’amministrazione allestisce per ogni esercizio una relazione sulla gestione, che si compone del conto annuale, del rapporto annuale e, in quanto la legge lo esiga, del conto di gruppo.
 
-<sup>2</sup> Il conto annuale si compone del conto economico, del bilancio e dell’allegato.
+<sup>2</sup> Il conto annuale si compone del conto economico, del bilancio e <br>dell’allegato.
 
 [^art_662-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
@@ -9211,7 +9239,7 @@ L’allegato contiene:
 
 <sup>1</sup> Le società con azioni quotate in borsa sono tenute, in quanto li conoscano o li dovrebbero conoscere, ad indicare, nell’allegato del bilancio, gli azionisti importanti e le loro partecipazioni[^art_663c-2].
 
-<sup>2</sup> Sono azionisti importanti gli azionisti e i gruppi di azionisti legati da convenzioni di voto, la cui partecipazione eccede il 5 per cento dell’insieme dei voti. Se lo statuto prevede un limite inferiore, in per cento, del numero di azioni nominative (art. 685*d* cpv. 1), questo limite è determinante per l’obbligo di indicare.
+<sup>2</sup> Sono azionisti importanti gli azionisti e i gruppi di azionisti legati da convenzioni di voto, la cui partecipazione eccede il 5 per cento <br>dell’insieme dei voti. Se lo statuto prevede un limite inferiore, in per cento, del numero di azioni nominative (art. 685*d* cpv. 1), questo limite è determinante per l’obbligo di indicare.
 
 [^art_663c-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 [^art_663c-2]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
@@ -9578,7 +9606,7 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 <sup>1</sup> La società può respingere la domanda di approvazione, se invoca un grave motivo previsto dallo statuto o se offre all’alienante di assumere le azioni per proprio conto, per conto di altri azionisti o per conto di terzi al loro valore reale al momento della domanda.
 
-<sup>2</sup> Sono considerati gravi motivi le disposizioni concernenti la composizione della cerchia degli azionisti, le quali giustifichino il rifiuto tenuto conto dello scopo sociale o dell’indipendenza economica dell’impresa.
+<sup>2</sup> Sono considerati gravi motivi le disposizioni concernenti la composizione della cerchia degli azionisti, le quali giustifichino il rifiuto tenuto conto dello scopo sociale o dell’indipendenza economica <br>dell’impresa.
 
 <sup>3</sup> La società può inoltre rifiutare l’iscrizione nel libro delle azioni se l’acquirente non dichiara espressamente che ha acquistato le azioni in proprio nome e per proprio conto.
 
@@ -10325,7 +10353,7 @@ Il consiglio d’amministrazione può nominare procuratori e altri mandatari.
 
 ###### Art. 722[^art_722-1]
 
-La società risponde del danno che una persona, a cui è affidata la sua gestione o rappresentanza, ha cagionato con atti illeciti commessi nell’esercizio d’incombenze sociali.
+La società risponde del danno che una persona, a cui è affidata la sua gestione o rappresentanza, ha cagionato con atti illeciti commessi <br>nell’esercizio d’incombenze sociali.
 
 [^art_722-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
@@ -10341,7 +10369,7 @@ La società risponde del danno che una persona, a cui è affidata la sua gestion
 
 <sup>1</sup> Se risulta dall’ultimo bilancio annuale che la metà del capitale azionario e delle riserve legali non è più coperta, il consiglio d’amministrazione convoca immediatamente l’assemblea generale e le propone misure di risanamento.
 
-<sup>2</sup> Se esiste fondato timore che la società abbia un’eccedenza di debiti, deve essere allestito un bilancio intermedio soggetto alla verifica dell’ufficio di revisione. Ove risulti da tale bilancio che i debiti sociali non sono coperti né stimando i beni secondo il valore d’esercizio, né stimandoli secondo il valore di alienazione, il consiglio d’amministrazione ne avvisa il giudice, salvo che creditori della società accettino, per questa insufficienza d’attivo, di essere relegati a un grado inferiore a quello di tutti gli altri creditori della società.[^art_725-2]
+<sup>2</sup> Se esiste fondato timore che la società abbia un’eccedenza di debiti, deve essere allestito un bilancio intermedio soggetto alla verifica <br>dell’ufficio di revisione. Ove risulti da tale bilancio che i debiti sociali non sono coperti né stimando i beni secondo il valore d’esercizio, né stimandoli secondo il valore di alienazione, il consiglio d’amministrazione ne avvisa il giudice, salvo che creditori della società accettino, per questa insufficienza d’attivo, di essere relegati a un grado inferiore a quello di tutti gli altri creditori della società.[^art_725-2]
 
 [^art_725-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 [^art_725-2]: RU 1993 2766
@@ -11150,7 +11178,7 @@ Ogni socio ha il diritto di partecipare all’aumento in misura proporzionata al
 
 <sup>1</sup> La società deve tenere un libro delle quote, nel quale devono iscriversi il nome di ciascun socio, l’ammontare del suo conferimento e delle prestazioni eseguite su di esso, come pure tutti i trasferimenti delle quote ed ogni modificazione di questi dati.
 
-<sup>2</sup> Al principio di ogni anno civile un elenco dei nomi dei soci, delle quote sociali e delle prestazioni eseguite su di esse, sottoscritto dai gerenti, dev’essere consegnato all’ufficio del registro di commercio o a questo dev’essere comunicato che, posteriormente alla consegna dell’ultimo elenco, non è avvenuto cambiamento alcuno.
+<sup>2</sup> Al principio di ogni anno civile un elenco dei nomi dei soci, delle quote sociali e delle prestazioni eseguite su di esse, sottoscritto dai gerenti, dev’essere consegnato all’ufficio del registro di commercio o a questo dev’essere comunicato che, posteriormente alla consegna <br>dell’ultimo elenco, non è avvenuto cambiamento alcuno.
 
 <sup>3</sup> Gli elenchi consegnati all’ufficio del registro di commercio sono pubblici.
 
@@ -12048,7 +12076,7 @@ Nelle società cooperative che hanno più di trecento soci o nelle quali la magg
 
 ###### Art. 881
 
-<sup>1</sup> L’assemblea generale è convocata dall’amministrazione o da ogni altro organo al quale lo statuto ne dia il diritto e, quando occorra, dall’ufficio di revisione. Il diritto di convocarla spetta anche ai liquidatori ed ai rappresentanti degli obbligazionisti.
+<sup>1</sup> L’assemblea generale è convocata dall’amministrazione o da ogni altro organo al quale lo statuto ne dia il diritto e, quando occorra, <br>dall’ufficio di revisione. Il diritto di convocarla spetta anche ai liquidatori ed ai rappresentanti degli obbligazionisti.
 
 <sup>2</sup> L’assemblea generale dev’essere convocata quando ne sia fatta richiesta da un decimo almeno dei soci o, se il numero di questi è minore di trenta, da almeno tre soci.
 
@@ -12303,7 +12331,7 @@ L’amministrazione deve notificare per l’iscrizione all’ufficio del registr
 
 <sup>1</sup> I revisori devono in ispecial modo verificare se il conto d’esercizio ed il bilancio corrispondono ai libri, se questi sono regolarmente tenuti e se i risultati dell’esercizio e lo stato patrimoniale esposti dall’amministrazione si giustificano oggettivamente secondo le norme applicabili. Qualora i soci siano personalmente responsabili o tenuti ad eseguire versamenti suppletivi, i revisori devono inoltre verificare se l’elenco dei soci è regolarmente tenuto.
 
-<sup>2</sup> A tal uopo l’amministrazione deve presentare ai revisori i libri ed i documenti giustificativi e, se richiestane, dare loro schiarimenti sull’inventario e sui criteri che servirono ad allestirlo, nonché su singoli punti determinati.
+<sup>2</sup> A tal uopo l’amministrazione deve presentare ai revisori i libri ed i documenti giustificativi e, se richiestane, dare loro schiarimenti <br>sull’inventario e sui criteri che servirono ad allestirlo, nonché su singoli punti determinati.
 
 ###### 2. Relazione
 
@@ -12504,7 +12532,7 @@ L’ingresso d’una società cooperativa in una federazione non può avere per 
 
 <sup>1</sup> Il Consiglio federale determina per via d’ordinanza l’organizzazione, la tenuta e la sorveglianza del registro di commercio, la procedura, le tasse e le vie di ricorso.
 
-<sup>2</sup> Le tasse devono essere proporzionate all’importanza economica dell’impresa.
+<sup>2</sup> Le tasse devono essere proporzionate all’importanza economica <br>dell’impresa.
 
 ###### 2.Tenuta informatizzata <br>del registro <br>di commercio
 
@@ -13198,7 +13226,7 @@ Se una cambiale, incompleta quando fu emessa, venga completata contrariamente ag
 
 <sup>1</sup> La girata deve essere scritta sulla cambiale o su un foglio ad essa attaccato (allungamento). Dev’essere sottoscritta dal girante.
 
-<sup>2</sup> La girata è valida ancorché il beneficiario non sia indicato o il girante abbia apposto soltanto la firma (girata in bianco). In questo caso la girata per essere valida deve essere scritta a tergo della cambiale o sull’allungamento.
+<sup>2</sup> La girata è valida ancorché il beneficiario non sia indicato o il girante abbia apposto soltanto la firma (girata in bianco). In questo caso la girata per essere valida deve essere scritta a tergo della cambiale o <br>ull’allungamento.
 
 ###### 4. Effetti
 
@@ -13296,7 +13324,7 @@ La cambiale può, dal portatore o da un semplice detentore, essere presentata pe
 
 ###### Art. 1014
 
-<sup>1</sup> Il trattario può chiedere che gli sia fatta una seconda presentazione il giorno seguente alla prima. Gli interessati non possono prevalersi dell’inosservanza di tale richiesta se non sia stata menzionata nel protesto.
+<sup>1</sup> Il trattario può chiedere che gli sia fatta una seconda presentazione il giorno seguente alla prima. Gli interessati non possono prevalersi <br>dell’inosservanza di tale richiesta se non sia stata menzionata nel protesto.
 
 <sup>2</sup> Il portatore non è obbligato a consegnare al trattario la cambiale presentata per l’accettazione.
 
@@ -13925,7 +13953,7 @@ La prescrizione è interrotta mediante promovimento dell’azione, presentazione
 
 ###### Art. 1075
 
-Qualora siano resi verosimili il possesso e lo smarrimento della cambiale, il giudice diffida, mediante pubblico avviso, lo sconosciuto portatore a produrla entro un dato termine, sotto comminatoria dell’ammortamento.
+Qualora siano resi verosimili il possesso e lo smarrimento della cambiale, il giudice diffida, mediante pubblico avviso, lo sconosciuto portatore a produrla entro un dato termine, sotto comminatoria <br>dell’ammortamento.
 
 ###### c. Termini
 
@@ -14446,7 +14474,7 @@ Il portatore può chiedere in via di regresso:
 
 <sup>1</sup> Se un ostacolo insormontabile (disposizione di legge di uno Stato o altro caso di forza maggiore) impedisce di presentare l’assegno bancario, di levare il protesto o di ottenere la constatazione equivalente nei termini stabiliti, questi sono prolungati.
 
-<sup>2</sup> Il portatore è tenuto a dare avviso senza indugio del caso di forza maggiore al girante precedente e a fare, sull’assegno bancario o sull’allungamento, menzione datata e sottoscritta di questo avviso; per il resto si applicano le disposizioni dell’articolo 1042.
+<sup>2</sup> Il portatore è tenuto a dare avviso senza indugio del caso di forza maggiore al girante precedente e a fare, sull’assegno bancario o <br>sull’allungamento, menzione datata e sottoscritta di questo avviso; per il resto si applicano le disposizioni dell’articolo 1042.
 
 <sup>3</sup> Cessata la forza maggiore, il portatore deve presentare senza indugio l’assegno bancario per il pagamento e, se necessario, levare protesto od ottenere la constatazione equivalente.
 
@@ -14543,7 +14571,7 @@ La legge del Paese, nel quale è pagabile l’assegno bancario, determina:
 - 5. se l’assegno bancario può essere sbarrato o munito della clausola «da accreditare» o di una espressione equivalente e quali sono gli effetti dello sbarramento o di detta clausola o espressione equivalente;
 - 6. se il portatore ha diritti speciali sulla provvista e quali;
 - 7. se il traente può revocare l’assegno bancario o fare opposizione a che sia pagato;
-- 8. i provvedimenti da prendere in caso di perdita o di furto dell’assegno bancario;
+- 8. i provvedimenti da prendere in caso di perdita o di furto <br>dell’assegno bancario;
 - 9. se occorre un protesto o una constatazione equivalente per preservare il diritto di regresso contro i giranti, il traente e gli altri obbligati.
 
 ###### c. Legge del luogo di <br>domicilio
@@ -14699,7 +14727,7 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 
 <sup>1</sup> I documenti emessi per merci depositate presso magazzinieri o consegnate a vetturali non valgono come titoli di credito, ma solo come ricevute o altri documenti probatori, qualora non rispondano ai requisiti formali previsti dalla legge per i titoli rappresentanti merci.
 
-<sup>2</sup> I documenti emessi dai magazzinieri, che non hanno ottenuto dall’autorità competente l’autorizzazione d’emetterli richiesta dalla legge, valgono come titoli di credito, se rispondono ai requisiti formali legali. Gli emittenti sono puniti dalla competente autorità cantonale con l’ammenda fino ai mille franchi.
+<sup>2</sup> I documenti emessi dai magazzinieri, che non hanno ottenuto <br>dall’autorità competente l’autorizzazione d’emetterli richiesta dalla legge, valgono come titoli di credito, se rispondono ai requisiti formali legali. Gli emittenti sono puniti dalla competente autorità cantonale con l’ammenda fino ai mille franchi.
 
 ### Titolo trentesimoquarto: Dei prestiti in obbligazioni
 
@@ -14966,7 +14994,7 @@ L’approvazione può essere negata soltanto nei casi seguenti:
 
 <sup>2</sup> L’istanza dev’essere presentata entro il termine di sei mesi a contare dal giorno in cui l’obbligazionista ha avuto notizia dell’irregolarità della deliberazione.
 
-<sup>3</sup> Il debitore e ogni obbligazionista possono, nel termine di 30 giorni, conformemente alla procedura di ricorso in materia di esecuzione e fallimento, ricorrere al Tribunale federale contro la revocazione dell’approvazione allorché essa viola la legge o non è adeguata alle circostanze. Del pari, l’obbligazionista richiedente può ricorrere contro il rifiuto di revocare l’approvazione.
+<sup>3</sup> Il debitore e ogni obbligazionista possono, nel termine di 30 giorni, conformemente alla procedura di ricorso in materia di esecuzione e fallimento, ricorrere al Tribunale federale contro la revocazione <br>dell’approvazione allorché essa viola la legge o non è adeguata alle circostanze. Del pari, l’obbligazionista richiedente può ricorrere contro il rifiuto di revocare l’approvazione.
 
 ###### II. Altre decisioni
 
@@ -15279,7 +15307,7 @@ Articolo 100 capoverso 1:
 
 #### Art. 5
 
-La legge federale del 13 marzo 1964[^art_5-1] sul lavoro nell’industria, nell’artigianato e nel commercio (Legge sul lavoro) è modificata come segue:
+La legge federale del 13 marzo 1964[^art_5-1] sul lavoro nell’industria, <br>nell’artigianato e nel commercio (Legge sul lavoro) è modificata come segue:
 
 Articolo 38:
 
@@ -15495,7 +15523,7 @@ Il valore nominale d’azioni emesse prima dell’attuazione della presente legg
 
 ###### Art. 11
 
-<sup>1</sup> Le azioni ed i certificati provvisori al portatore emessi prima dell’attuazione della presente legge non soggiacciono alle disposizioni dell’articolo 683 e dei capoversi 1 e 3 dell’articolo 688.
+<sup>1</sup> Le azioni ed i certificati provvisori al portatore emessi prima dell’attuazione della presente legge non soggiacciono alle disposizioni <br>dell’articolo 683 e dei capoversi 1 e 3 dell’articolo 688.
 
 <sup>2</sup> I diritti e le obbligazioni dei loro sottoscrittori e dei loro acquirenti sono regolati dal diritto anteriore.
 
