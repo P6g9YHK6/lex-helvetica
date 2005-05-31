@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20050101/de"
-version_date: "2005-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20050601/de"
+version_date: "2005-06-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 21. Dezember 2004)
+vom 10. Dezember 1907 (Stand am 17. Mai 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -889,11 +889,11 @@ Der Vorstand hat das Recht und die Pflicht, nach den Befugnissen, die die Statut
 
 ###### II. Beitragspflicht
 
-###### Art. 71
+###### Art. 71[^art_71-1]
 
-<sup>1</sup> Die Beiträge der Mitglieder werden durch die Statuten festgesetzt.
+Beiträge können von den Mitgliedern verlangt werden, sofern die Statuten dies vorsehen.
 
-<sup>2</sup> Solange es an einer solchen Festsetzung fehlt, haben die Mitglieder die zur Verfolgung des Vereinszweckes und zur Deckung der Vereinsschulden nötigen Beiträge zu gleichen Teilen zu leisten.
+[^art_71-1]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004 (Festlegung der Beitragspflicht von Vereinsmitgliedern), in Kraft seit 1. Juni 2005 (AS 2005 2117 2118; BBl 2004 4835 4843).
 
 ###### III. Ausschliessung
 
@@ -924,6 +924,14 @@ Eine Umwandlung des Vereinszweckes kann keinem Mitgliede aufgenötigt werden.
 ###### Art. 75
 
 Beschlüsse, die das Gesetz oder die Statuten verletzen, kann jedes Mitglied, das nicht zugestimmt hat, von Gesetzes wegen binnen Monatsfrist, nachdem es von ihnen Kenntnis erhalten hat, beim Gericht anfechten.
+
+##### Cbis. Haftung
+
+###### Art. 75*a*[^art_75a-1]
+
+Für die Verbindlichkeiten des Vereins haftet das Vereinsvermögen. Es haftet ausschliesslich, sofern die Statuten nichts anderes bestimmen.
+
+[^art_75a-1]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2004 (Festlegung der Beitragspflicht von Vereinsmitgliedern), in Kraft seit 1. Juni 2005 (AS 2005 2117 2118; BBl 2004 4835 4843).
 
 ##### D. Auflösung
 
@@ -2638,8 +2646,8 @@ Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird dur
 <sup>3</sup> Der Ehemann hat keine Klage, wenn er der Zeugung durch einen Dritten zugestimmt hat. Für das Anfechtungsrecht des Kindes bleibt das Fortpflanzungsmedizingesetz vom 18. Dezember 1998[^art_256-2] vorbehalten.[^art_256-3]
 
 [^art_256-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_256-2]: SR 814.90
-[^art_256-3]: Fassung gemäss Art. 39 des Fortpflanzungsmedizingesetzes vom 18. Dez. 1998, in Kraft seit 1. Jan. 2001 (SR 814.90).
+[^art_256-2]: SR 810.11
+[^art_256-3]: Fassung gemäss Art. 39 des Fortpflanzungsmedizingesetzes vom 18. Dez. 1998, in Kraft seit 1. Jan. 2001 (SR 810.11).
 
 ###### II. Klagegrund
 
@@ -7989,11 +7997,16 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 ###### Art. 724
 
-<sup>1</sup> Werden herrenlose Naturkörper oder Altertümer von erheblichem wissenschaftlichem Wert aufgefunden, so gelangen sie in das Eigentum des Kantons, in dessen Gebiet sie gefunden worden sind.
+<sup>1</sup> Herrenlose Naturkörper oder Altertümer von wissenschaftlichem Wert sind Eigentum des Kantons, in dessen Gebiet sie gefunden worden sind.[^art_724-1]
+
+<sup>1bis</sup> Ohne Genehmigung der zuständigen kantonalen Behörden können solche Sachen nicht veräussert werden. Sie können weder ersessen noch gutgläubig erworben werden. Der Herausgabeanspruch verjährt nicht.[^art_724-2]
 
 <sup>2</sup> Der Eigentümer, in dessen Grundstück solche Gegenstände aufgefunden werden, ist verpflichtet, ihre Ausgrabung zu gestatten gegen Ersatz des dadurch verursachten Schadens.
 
 <sup>3</sup> Der Finder und im Falle des Schatzes auch der Eigentümer haben Anspruch auf eine angemessene Vergütung, die jedoch den Wert der Gegenstände nicht übersteigen soll.
+
+[^art_724-1]: Fassung gemäss Art. 32 Ziff. 1 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (SR 444.1).
+[^art_724-2]: Eingefügt durch Art. 32 Ziff. 1 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (SR 444.1).
 
 ###### IV. Zuführung
 
@@ -8031,11 +8044,15 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>1bis</sup> Bei Tieren, die im häuslichen Bereich und nicht zu Vermögens- oder Erwerbszwecken gehalten werden, beträgt die Frist zwei Monate.[^art_728-1]
 
+<sup>1ter</sup> Unter Vorbehalt gesetzlicher Ausnahmen beträgt die Ersitzungsfrist für Kulturgüter im Sinne von Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom 20. Juni 2003[^art_728-2] 30 Jahre.[^art_728-3]
+
 <sup>2</sup> Unfreiwilliger Verlust des Besitzes unterbricht die Ersitzung nicht, wenn der Besitzer binnen Jahresfrist oder mittels einer während dieser Frist erhobenen Klage die Sache wieder erlangt.
 
 <sup>3</sup> Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitzung finden die Vorschriften über die Verjährung von Forderungen entsprechende Anwendung.
 
 [^art_728-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+[^art_728-2]: SR 444.1
+[^art_728-3]: Eingefügt durch Art. 32 Ziff. 1 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (SR 444.1).
 
 ##### C. Verlust
 
@@ -10015,11 +10032,15 @@ Wer eine bewegliche Sache in gutem Glauben zu Eigentum oder zu einem beschränkt
 
 <sup>1</sup> Der Besitzer, dem eine bewegliche Sache gestohlen wird oder verloren geht oder sonst wider seinen Willen abhanden kommt, kann sie während fünf Jahren jedem Empfänger abfordern. Vorbehalten bleibt Artikel 722.[^art_934-1]
 
+<sup>1bis</sup> Das Rückforderungsrecht für Kulturgüter im Sinne von Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom 20. Juni 2003[^art_934-2], die gegen den Willen des Eigentümers abhanden gekommen sind, verjährt ein Jahr, nachdem der Eigentümer Kenntnis erlangt hat, wo und bei wem sich das Kulturgut befindet, spätestens jedoch 30 Jahre nach dem Abhandenkommen.[^art_934-3]
+
 <sup>2</sup> Ist die Sache öffentlich versteigert oder auf dem Markt oder durch einen Kaufmann, der mit Waren der gleichen Art handelt, übertragen worden, so kann sie dem ersten und jedem spätern gutgläubigen Empfänger nur gegen Vergütung des von ihm bezahlten Preises abgefordert werden.
 
 <sup>3</sup> Die Rückleistung erfolgt im Übrigen nach den Vorschriften über die Ansprüche des gutgläubigen Besitzers.
 
 [^art_934-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+[^art_934-2]: SR 444.1
+[^art_934-3]: Eingefügt durch Art. 32 Ziff. 1 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (SR 444.1).
 
 ###### c. Bei Geld- <br>und Inhaberpapieren
 

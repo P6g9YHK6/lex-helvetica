@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20050101/it"
-version_date: "2005-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20050601/it"
+version_date: "2005-06-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 21 dicembre 2004)
+del 10 dicembre 1907 (Stato 17 maggio 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -884,13 +884,13 @@ La direzione ha il diritto e il dovere di curare gli interessi dell’associazio
 
 <sup>3</sup> La qualità di socio non si può alienare né trasmettere per successione.
 
-###### II. Contribuzioni
+###### II. Contributi
 
-###### Art. 71
+###### Art. 71[^art_71-1]
 
-<sup>1</sup> Le contribuzioni dei soci sono stabilite dagli statuti.
+Se gli statuti lo prevedono, i soci possono essere tenuti a versare contributi.
 
-<sup>2</sup> Finché gli statuti non abbiano disposto in proposito, i soci devono fornire per quote eguali le contribuzioni necessarie al conseguimento del fine e per far fronte ai debiti sociali.
+[^art_71-1]: Nuovo testo giusta il n. I della LF del 17 dic. 2004 (Determinazione dei contributi dei membri di associazioni), in vigore dal 1° giu. 2005 (RU 2005 2117 2118; FF 2004 4277 4285).
 
 ###### III. Esclusione
 
@@ -921,6 +921,14 @@ A nessun socio può essere imposto un cambiamento del fine sociale.
 ###### Art. 75
 
 Ogni socio ha, per legge, il diritto di contestare davanti al giudice le risoluzioni contrarie alla legge od agli statuti ch’egli non abbia consentite, entro un mese da quando ne ha avuto conoscenza.
+
+###### Cbis. Responsa- <br>bilità
+
+###### Art. 75*a*[^art_75a-1]
+
+Il patrimonio sociale risponde delle obbligazioni dell’associazione. Salvo disposizione contraria degli statuti, tale responsabilità è esclusiva.
+
+[^art_75a-1]: Introdotto dal n. I della LF del 17 dic. 2004 (Determinazione dei contributi dei membri di associazioni), in vigore dal 1° giu. 2005 (RU 2005 2117 2118; FF 2004 4277 4285).
 
 ##### D. Scioglimento
 
@@ -1331,7 +1339,9 @@ La competenza e la procedura sono rette per analogia dalle disposizioni del diri
 
 Ove risulti che le condizioni del divorzio su richiesta comune non sono soddisfatte, il giudice impartisce un termine a ogni coniuge affinché la richiesta sia sostituita con un’azione unilaterale.
 
-###### B. Divorzio <br>su azione di <br>un coniuge <br>I. Dopo la sospensione della vita comune
+###### B. Divorzio <br>su azione di <br>un coniuge
+
+###### I. Dopo la sospensione della vita comune
 
 ###### Art. 114[^art_114-1]
 
@@ -2411,7 +2421,7 @@ Ciascun coniuge risponde con i suoi beni propri e con i beni comuni:
 - 1. per i debiti contratti nell’esercizio del suo potere di rappresentanza dell’unione coniugale o di amministrazione dei beni comuni;
 - 2. per i debiti contratti nell’esercizio della sua professione od impresa, sempreché essa sia esercitata attingendo ai beni comuni o i redditi della medesima confluiscano nei beni comuni;
 - 3. per i debiti che obbligano personalmente anche l’altro coniuge;
-- 4. per i debiti per i quali i coniugi hanno convenuto con il terzo che il debitore risponderà, oltre che con i suoi beni propri, <br>anche con quelli comuni.
+- 4. per i debiti per i quali i coniugi hanno convenuto con il terzo che il debitore risponderà, oltre che con i suoi beni propri, anche con quelli comuni.
 
 ###### II. Debiti propri
 
@@ -2630,8 +2640,8 @@ La procedura di accertamento o di contestazione della filiazione è stabilita da
 <sup>3</sup> L’azione è improponibile per il marito che ha consentito al concepimento da parte di un terzo. Riguardo il diritto di contestazione del figlio è fatta salva la legge del 18 dicembre 1998[^art_256-2] sulla medicina della procreazione.[^art_256-3]
 
 [^art_256-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
-[^art_256-2]: RS 814.90
-[^art_256-3]: Nuovo testo giusta l’art. 39 della LF del 18 dic. 1998 sulla medicina della procreazione, in vigore dal 1° gen. 2001 (RS 814.90).
+[^art_256-2]: RS 810.11
+[^art_256-3]: Nuovo testo giusta l’art. 39 della LF del 18 dic. 1998 sulla medicina della procreazione, in vigore dal 1° gen. 2001 (RS 810.11).
 
 ###### II. Motivo
 
@@ -3223,7 +3233,7 @@ Se l’azione di mantenimento è proposta con quella di paternità e la paternit
 
 ###### Art. 283[^art_283-1]
 
-Quando la paternità sia presunta e la presunzione non possa essere infirmata da prove rapidamente esperibili, il convenuto, ad istanza dell’attore, deve già prima della sentenza pagare adeguati contributi per il mantenimento del figlio.
+Quando la paternità sia presunta e la presunzione non possa essere infirmata da prove rapidamente esperibili, il convenuto, ad istanza <br>dell’attore, deve già prima della sentenza pagare adeguati contributi per il mantenimento del figlio.
 
 [^art_283-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
@@ -3581,7 +3591,7 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 [^art_311-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
-###### 2. Da parte dell’autorità tutoria
+###### 2. Da parte <br>dell’autorità tutoria
 
 ###### Art. 312[^art_312-1]
 
@@ -4290,7 +4300,7 @@ Sono ineleggibili:
 - 3. le persone che hanno una seria collisione d’interesse od inimicizia col tutelato;
 - 4. i membri delle autorità di tutela competenti, in quanto si possano trovare altre persone idonee.
 
-[^art_384-1]: La privazione dei diritti civici è ora abolita (abrogazione degli art. 52, 76, 171 e 284 CP - RS 311.0 - e degli art. 28 cpv. 2 per. 2 nel testo del 13 giu. 1927 - CS 3 371 - 29 cpv. 2 per. 2 nel testo del 13 giu. 1941 - CS 3 371 -, 39 e 57, nel testo del 13 giu. 1941, CPM - RS 321.0). Gli effetti di tale privazione, pronunciata secondo il diritto penale ordinario in sentenze anteriori al 1° lug. 1971, non sono per altro cessati quanto all’eleggibilità a un pubblico ufficio (RS 311.0 in fine, disp. fin. mod. 18 mar. 1971 n. III 3 cma 3) e, del pari, per gli effetti di tale privazione pronunciata secondo il diritto penale militare in sentenze anteriori al 1° feb. 1975 (RS 321.0 in fine, disp. fin. mod. 4 ott. 1974 n. II 2).
+[^art_384-1]: La privazione dei diritti civici è ora abolita (abrogazione degli art. 52, 76, 171 e 284 CP – RS 311.0 – e degli art. 28 cpv. 2 per. 2 nel testo del 13 giu. 1927 – CS 3 371 - 29 cpv. 2 per. 2 nel testo del 13 giu. 1941 - CS 3 371 –, 39 e 57, nel testo del 13 giu. 1941, CPM – RS 321.0). Gli effetti di tale privazione, pronunciata secondo il diritto penale ordinario in sentenze anteriori al 1° lug. 1971, non sono per altro cessati quanto all’eleggibilità a un pubblico ufficio (RS 311.0 in fine, disp. fin. mod. 18 mar. 1971 n. III 3 cma 3) e, del pari, per gli effetti di tale privazione pronunciata secondo il diritto penale militare in sentenze anteriori al 1° feb. 1975 (RS 321.0 in fine, disp. fin. mod. 4 ott. 1974 n. II 2).
 
 ###### B. Procedura per la nomina
 
@@ -4722,7 +4732,7 @@ Il curatore nominato per singoli affari deve uniformarsi esattamente alle istruz
 
 ###### B. Autorizzazione
 
-###### I. Da parte dell’autorità tutoria
+###### I. Da parte <br>dell’autorità tutoria
 
 ###### Art. 421
 
@@ -4857,7 +4867,7 @@ Il tutore ed i membri delle autorità di tutela devono, nell’adempimento del l
 
 <sup>2</sup> …[^art_431-2]
 
-[^art_431-1]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
+[^art_431-1]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 [^art_431-2]: Abrogato dal n. I 1 della LF del 7 ott. 1994 (RU 1995 1126; FF 1993 I 921).
 
 ###### B. Condannati
@@ -5505,9 +5515,9 @@ Il testamento pubblico si fa, con l’intervento di due testimoni, davanti un fu
 
 <sup>1</sup> Non possono cooperare alla confezione del testamento, né come funzionari, né come testimoni, le persone che non hanno l’esercizio della capacità civile, o che sono private dell’esercizio dei diritti civici a seguito di sentenza penale[^art_503-1], o che non sanno leggere o scrivere, nonché i parenti in linea retta, i fratelli e le sorelle del testatore ed i loro coniugi, ed il coniuge del testatore stesso.[^art_503-2]
 
-<sup>2</sup> Il testamento non può contenere alcuna disposizione a favore del funzionario che lo redige, nè dei testimoni, nè dei parenti consanguinei in linea retta o dei fratelli, sorelle o coniugi dei medesimi.
+<sup>2</sup> Il testamento non può contenere alcuna disposizione a favore del funzionario che lo redige, né dei testimoni, né dei parenti consanguinei in linea retta o dei fratelli, sorelle o coniugi dei medesimi.
 
-[^art_503-1]: La privazione dei diritti civici è ora abolita (abrogazione degli art. 52, 76, 171 e 284 CP - RS 311.0 - e degli art. 28 cpv. 2 per. 2 nel testo del 13 giu. 1927 - CS 3 371 - 29 cpv. 2 per. 2 nel testo del 13 giu. 1941 - CS 3 371 -, 39 e 57, nel testo del 13 giu. 1941, CMP - RS 321.0). Gli effetti di tale privazione, pronunciata secondo il diritto penale ordinario in sentenze anteriori al 1° lug. 1971, non sono per altro cessati quanto all’eleggibilità a un pubblico ufficio (RS 311.0 in fine, disp. fin. mod. 18 mar. 1971 n. III 3 cma 3) e, del pari, per gli effetti di tale privazione pronunciata secondo il diritto penale militare in sentenze anteriori al 1° feb. 1975 (RS 321.0 in fine, disp. fin. mod. 4 ott. 1974 n. II 2).
+[^art_503-1]: La privazione dei diritti civici è ora abolita (abrogazione degli art. 52, 76, 171 e 284 CP – RS 311.0 – e degli art. 28 cpv. 2 per. 2 nel testo del 13 giu. 1927 – CS 3 371 – 29 cpv. 2 per. 2 nel testo del 13 giu. 1941 – CS 3 371 –, 39 e 57, nel testo del 13 giu. 1941, CMP – RS 321.0). Gli effetti di tale privazione, pronunciata secondo il diritto penale ordinario in sentenze anteriori al 1° lug. 1971, non sono per altro cessati quanto all’eleggibilità a un pubblico ufficio (RS 311.0 in fine, disp. fin. mod. 18 mar. 1971 n. III 3 cma 3) e, del pari, per gli effetti di tale privazione pronunciata secondo il diritto penale militare in sentenze anteriori al 1° feb. 1975 (RS 321.0 in fine, disp. fin. mod. 4 ott. 1974 n. II 2).
 [^art_503-2]: Nuovo testo giusta il n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653 2663; FF 1971 II 85).
 
 ###### f. Conservazione dei testamenti
@@ -5636,7 +5646,7 @@ Verificandosi pel disponente, dopo la disposizione a causa di morte, una causa d
 
 <sup>3</sup> Esse hanno diritto ad un equo compenso per le loro prestazioni.
 
-###### B. Poteri dell’esecutore
+###### B. Poteri <br>dell’esecutore
 
 ###### Art. 518
 
@@ -5658,7 +5668,7 @@ Verificandosi pel disponente, dopo la disposizione a causa di morte, una causa d
 
 - 1. se al momento in cui fu fatta, il disponente non aveva la capacità di disporre;
 - 2. se non è l’espressione di una libera volontà;
-- 3. se è illecita od immorale in sè stessa o per la condizione da cui dipende.
+- 3. se è illecita od immorale in sé stessa o per la condizione da cui dipende.
 
 <sup>2</sup> L’azione di nullità può essere proposta da chiunque come erede o legatario abbia interesse a far annullare la disposizione.
 
@@ -6340,7 +6350,7 @@ La rinuncia al legato fatta dal legatario profitta al debitore di esso, eccettoc
 
 ###### Art. 590
 
-<sup>1</sup> I creditori del defunto i cui crediti non risultano dall’inventario, perché hanno omesso di notificarli, non hanno azione nè contro l’erede personalmente, nè contro l’eredità.
+<sup>1</sup> I creditori del defunto i cui crediti non risultano dall’inventario, perché hanno omesso di notificarli, non hanno azione né contro l’erede personalmente, né contro l’eredità.
 
 <sup>2</sup> Tuttavia l’erede rimane responsabile, nella misura in cui si trova arricchito dall’eredità, verso quei creditori che avessero tralasciato la notificazione senza loro colpa, od il cui credito fosse stato omesso nell’inventario benché notificato.
 
@@ -7353,7 +7363,7 @@ Chiunque sia danneggiato o minacciato di danno per il fatto che un proprietario 
 
 <sup>1</sup> I comproprietari hanno un diritto di prelazione verso qualunque terzo non comproprietario che acquisti una parte del fondo. Se più comproprietari fanno valere il diritto di prelazione, la parte è attribuita loro in proporzione alle rispettive quote di comproprietà.[^art_682-2]
 
-<sup>2</sup> Il diritto di prelazione spetta anche al proprietario di un fondo gravato da un diritto di superficie per sè stante e permanente verso chiunque acquisti tale diritto, e al superficiario, nella misura in cui il fondo serva all’esercizio del suo diritto, verso chiunque acquisti il fondo.
+<sup>2</sup> Il diritto di prelazione spetta anche al proprietario di un fondo gravato da un diritto di superficie per sé stante e permanente verso chiunque acquisti tale diritto, e al superficiario, nella misura in cui il fondo serva all’esercizio del suo diritto, verso chiunque acquisti il fondo.
 
 <sup>3</sup> …[^art_682-3]
 
@@ -7530,7 +7540,7 @@ I proprietari devono contribuire in proporzione del loro interesse alle spese pe
 
 ###### Art. 701
 
-<sup>1</sup> Ove qualcuno non possa sottrarre sè od altri ad un danno sovrastante o ad un pericolo imminente se non violando la proprietà fondiaria di un terzo, questi è tenuto di soffrire la violazione, purché il danno effettivo o temuto sia assai maggiore del pregiudizio che risulta per lui.
+<sup>1</sup> Ove qualcuno non possa sottrarre sé od altri ad un danno sovrastante o ad un pericolo imminente se non violando la proprietà fondiaria di un terzo, questi è tenuto di soffrire la violazione, purché il danno effettivo o temuto sia assai maggiore del pregiudizio che risulta per lui.
 
 <sup>2</sup> Il danno che ne consegue dev’essere equamente risarcito.
 
@@ -7979,11 +7989,16 @@ Art. 720a[^art_720-1]
 
 ###### Art. 724
 
-<sup>1</sup> Gli oggetti senza padrone, di rilevante pregio scientifico per la loro rarità naturale e per la loro antichità, si ritengono proprietà del Cantone nel cui territorio sono scoperti.
+<sup>1</sup> Le rarità naturali e le antichità senza padrone e di pregio scientifico sono proprietà del Cantone nel cui territorio sono state scoperte.[^art_724-1]
+
+<sup>1bis</sup> Tali cose non possono essere alienate senza il consenso delle autorità cantonali competenti. Esse non possono essere acquistate né per usucapione né in buona fede. Il diritto alla riconsegna è imprescrittibile.[^art_724-2]
 
 <sup>2</sup> Il proprietario nel cui fondo sono scoperti è tenuto a permetterne gli scavi, mediante il risarcimento dei danni che gliene derivano.
 
 <sup>3</sup> Lo scopritore, e trattandosi di tesoro anche il proprietario, hanno diritto ad un equo compenso, che non può oltrepassare, nel suo complesso, il valore degli oggetti.
+
+[^art_724-1]: Nuovo testo giusta l’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RS 444.1).
+[^art_724-2]: Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RS 444.1).
 
 ###### IV. Cose trasportate e animali sfuggiti
 
@@ -8021,11 +8036,15 @@ Art. 720a[^art_720-1]
 
 <sup>1bis</sup> Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, il termine è di due mesi.[^art_728-1]
 
+<sup>1ter</sup> Fatte salve le eccezioni stabilite dalla legge, il termine di prescrizione acquisitiva per beni culturali ai sensi dell’articolo 2 capoverso 1 della legge del 20 giugno 2003[^art_728-2] sul trasferimento dei beni culturali è di 30 anni.[^art_728-3]
+
 <sup>2</sup> La perdita involontaria del possesso non interrompe questa prescrizione, se il possessore ricupera la cosa nel termine di un anno o mediante azione proposta nel medesimo termine.
 
 <sup>3</sup> Per il computo dei termini, l’interruzione e la sospensione della prescrizione acquisitiva valgono le norme circa la prescrizione dei crediti.
 
 [^art_728-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
+[^art_728-2]: RS 444.1
+[^art_728-3]: Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RS 444.1).
 
 ##### C. Perdita della proprietà <br>mobiliare
 
@@ -9113,7 +9132,7 @@ In luogo degli incanti pubblici, il diritto cantonale può prescrivere una stima
 
 La disdetta del creditore per il pagamento non è efficace in confronto del proprietario del fondo ipotecato ove non sia data tanto a lui quanto al debitore.
 
-###### C. Effetti dell’ipoteca
+###### C. Effetti <br>dell’ipoteca
 
 ###### I. Proprietà e rapporti di debito
 
@@ -10011,11 +10030,15 @@ Chi in buona fede ha ricevuto una cosa mobile a titolo di proprietà o di un dir
 
 <sup>1</sup> Il possessore, a cui fu rubata una cosa mobile, o che l’ha smarrita, o che ne fu altrimenti privato contro la sua volontà, la può rivendicare entro cinque anni da qualsiasi acquirente. È fatto salvo l’articolo 722.[^art_934-1]
 
+<sup>1bis</sup> Il diritto di rivendicazione per beni culturali ai sensi dell’articolo 2 capoverso 1 della legge del 20 giugno 2003[^art_934-2] sul trasferimento dei beni culturali, andati persi contro la volontà del proprietario, si prescrive in un anno dopo che il proprietario è venuto a conoscenza dell’ubicazione e del detentore dei beni, ma al più tardi in 30 anni dopo la perdita dei beni.[^art_934-3]
+
 <sup>2</sup> Se la cosa è stata acquistata all’asta pubblica, in un mercato, o da un negoziante di cose della medesima specie, essa può del pari essere rivendicata contro il primo od ogni successivo acquirente di buona fede, ma solo dietro compenso del prezzo sborsato.
 
 <sup>3</sup> Del resto la restituzione ha luogo secondo le norme relative ai diritti del possessore di buona fede.
 
 [^art_934-1]: Nuovo testo giusta il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
+[^art_934-2]: RS 444.1
+[^art_934-3]: Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RS 444.1).
 
 ###### c. Denaro e titoli al portatore
 
@@ -10097,8 +10120,8 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 
 <sup>4</sup> In caso di tenuta informatizzata del registro fondiario, i dati iscritti sono giuridicamente efficaci se sono correttamente registrati nel sistema e se gli apparecchi dell’ufficio del registro fondiario ne permettono la lettura sotto forma di cifre e di lettere mediante procedimenti tecnici o la loro presentazione sotto forma di piani.[^art_942-2]
 
-[^art_942-1]: Introdotto dal n. 1 dell'all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RS 943.03).
-[^art_942-2]: Introdotto dal n. 1 dell'all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RS 943.03).
+[^art_942-1]: Introdotto dal n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RS 943.03).
+[^art_942-2]: Introdotto dal n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RS 943.03).
 
 ###### 2. Intavolazione
 
@@ -10199,7 +10222,7 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 - 6. la protezione dei dati;
 - 7. la conservazione dei dati a lungo termine e la loro archiviazione.
 
-[^art_949a-1]: Introdotto giusta il n. I della LF del 4 ott. 1991 (RU 1993 1404 1409; FF 1988 III 821). Nuovo testo giusta il n. 1 dell'all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RS 943.03).
+[^art_949a-1]: Introdotto giusta il n. I della LF del 4 ott. 1991 (RU 1993 1404 1409; FF 1988 III 821). Nuovo testo giusta il n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RS 943.03).
 
 ###### 5. Mappa <br>catastale
 
@@ -10444,7 +10467,7 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 <sup>4</sup> Nessuno può eccepire di non aver avuto conoscenza di un’iscrizione nel registro fondiario.
 
-[^art_970-1]: Nuovo testo giusta il n. 1 dell'all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RS 943.03).
+[^art_970-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RS 943.03).
 
 ###### II. Pubblicazioni
 
@@ -10454,7 +10477,7 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 <sup>2</sup> Non possono però pubblicare la controprestazione in caso di divisione ereditaria, acconto della quota ereditaria, convenzione matrimoniale o liquidazione dei rapporti patrimoniali tra i coniugi.
 
-[^art_970a-1]: Introdotto giusta il n. I della LF del 4 ott. 1991 (RU 1993 1404 1409; FF 1988 III 821). Nuovo testo giusta il n. 1 dell'all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RS 943.03).
+[^art_970a-1]: Introdotto giusta il n. I della LF del 4 ott. 1991 (RU 1993 1404 1409; FF 1988 III 821). Nuovo testo giusta il n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RS 943.03).
 
 ##### D. Effetti
 
@@ -10466,7 +10489,7 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 <sup>2</sup> L’estensione del diritto può essere dimostrata coi documenti od in altro modo entro i limiti dell’iscrizione.
 
-###### II. Effetti dell’iscrizione
+###### II. Effetti <br>dell’iscrizione
 
 ###### 1. In genere
 
@@ -11233,7 +11256,7 @@ Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codi
 
 [^art_40-2]: Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
 
-###### c. Epoca dell’esecuzione
+###### c. Epoca <br>dell’esecuzione
 
 ###### Art. 41
 

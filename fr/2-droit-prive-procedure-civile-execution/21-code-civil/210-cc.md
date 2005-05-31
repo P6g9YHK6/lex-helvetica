@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20050101/fr"
-version_date: "2005-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20050601/fr"
+version_date: "2005-06-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 21 décembre 2004)
+du 10 décembre 1907 (Etat le 17 mai 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -878,11 +878,11 @@ La direction a le droit et le devoir de gérer les affaires de l’association e
 
 ###### II. Cotisations
 
-###### Art. 71
+###### Art. 71[^art_71-1]
 
-<sup>1</sup> Les cotisations sont fixées par les statuts.
+Les membres de l'association peuvent être tenus de verser des cotisations si les statuts le prévoient.
 
-<sup>2</sup> A défaut de disposition statutaire, les membres de l’association contribuent dans une mesure égale aux dépenses que rendent nécessaires le but social et l’acquittement des dettes.
+[^art_71-1]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004 (Fixation des cotisations des membres d'associations), en vigueur depuis le 1er juin 2005 (RO 2005 2117 2118; FF 2004 4529 4537).
 
 ###### III. Exclusion
 
@@ -913,6 +913,14 @@ La transformation du but social ne peut être imposée à aucun sociétaire.
 ###### Art. 75
 
 Tout sociétaire est autorisé de par la loi à attaquer en justice, dans le mois à compter du jour où il en a eu connaissance, les décisions auxquelles il n’a pas adhéré et qui violent des dispositions légales ou statutaires.
+
+##### Cbis. Responsabilité
+
+###### Art. 75*a*[^art_75a-1]
+
+Sauf disposition contraire des statuts, l’association répond seule de ses dettes, qui sont garanties par sa fortune sociale.
+
+[^art_75a-1]: Introduit par le ch. I de la LF du 17 déc. 2004 (Fixation des cotisations des membres d'associations), en vigueur depuis le 1er juin 2005 (RO 2005 2117 2118; FF 2004 4529 4537).
 
 ##### D. Dissolution
 
@@ -1047,7 +1055,7 @@ L’autorité cantonale compétente ou, si la fondation relève de la Confédér
 <sup>6</sup> Les fondations de prévoyance en faveur du personnel dont l’activité s’étend au domaine de la prévoyance vieillesse, survivants et invalidité sont en outre régies par les dispositions suivantes de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^art_89bis-6] sur:
 
 - 1. la définition et les principes de la prévoyance professionnelle et le salaire ou le revenu assuré (art. 1),
-- 2. les versements supplémentaires pour la retraite anticipée <br>(art. 13*a*, al. 8[^art_89bis-7]),
+- 2. les versements supplémentaires pour la retraite anticipée (art. 13*a*, al. 8[^art_89bis-7]),
 - 3. les bénéficiaires de prestations de survivants (art. 20*a*),
 - 4. [^art_89bis-8] l’adaptation à l’évolution des prix des prestations réglementaires (art. 36, al. 2 à 4),
 - 5. la prescription des droits et la conservation des pièces (art. 41),
@@ -2625,8 +2633,8 @@ La procédure de constatation ou de contestation de la filiation est réglée pa
 <sup>3</sup> Le mari ne peut intenter l’action s’il a consenti à la conception par un tiers. La loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée[^art_256-2] est réservée en ce qui concerne l’action en désaveu de l’enfant[^art_256-3]
 
 [^art_256-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-[^art_256-2]: RS 814.90
-[^art_256-3]: Nouvelle teneur selon l’art. 39 de la LF du 18 déc. 1998 sur la procréation médicalement assistée, en vigueur depuis le 1er janv. 2001 (RS 814.90).
+[^art_256-2]: RS 810.11
+[^art_256-3]: Nouvelle teneur selon l’art. 39 de la LF du 18 déc. 1998 sur la procréation médicalement assistée, en vigueur depuis le 1er janv. 2001 (RS 810.11).
 
 ###### II. Moyen
 
@@ -3561,7 +3569,7 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 [^art_310-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
-###### IV. Retrait de <br>l’autorité parentale
+###### IV. Retrait de <br>l’autorité <br>parentale
 
 ###### 1. Par l’autorité tutélaire de surveillance
 
@@ -6192,7 +6200,7 @@ Lorsqu’un inventaire a été dressé à titre de mesure conservatoire, le dél
 
 Lorsque la succession est répudiée par les descendants, le conjoint survivant en est avisé par l’autorité et il a un mois pour accepter.
 
-###### 3. Répudiation au profit <br>d’héritiers éloignés
+###### 3. Répudiation au profit <br>d’héritiers <br>éloignés
 
 ###### Art. 575
 
@@ -7975,11 +7983,16 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 ###### Art. 724
 
-<sup>1</sup> Les curiosités naturelles ou les antiquités qui n’appartiennent à personne et qui offrent un intérêt scientifique considérable deviennent la propriété du canton sur le territoire duquel elles ont été trouvées.
+<sup>1</sup> Les curiosités naturelles et les antiquités qui n’appartiennent à personne et qui offrent un intérêt scientifique sont la propriété du canton sur le territoire duquel elles ont été trouvées.[^art_724-1]
+
+<sup>1bis</sup> Elles ne peuvent être aliénées sans l’autorisation des autorités cantonales compétentes. Elles ne peuvent faire l’objet d’une prescription acquisitive ni être acquise de bonne foi. L’action en revendication est imprescriptible*.*[^art_724-2]
 
 <sup>2</sup> Le propriétaire dans le fonds duquel sont trouvées des choses semblables est obligé de permettre les fouilles nécessaires, moyennant qu’il soit indemnisé du préjudice causé par ces travaux.
 
 <sup>3</sup> L’auteur de la découverte et de même, s’il s’agit d’un trésor, le propriétaire a droit à une indemnité équitable, qui n’excédera pas la valeur de la chose.
+
+[^art_724-1]: Nouvelle teneur selon l’art. 32 ch. 1 de la loi du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RS 444.1).
+[^art_724-2]: Introduit par l’art. 32 ch. 1 de la loi du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RS 444.1).
 
 ###### IV. Epaves
 
@@ -8017,11 +8030,15 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 <sup>1bis</sup> Lorsqu’il s’agit d’animaux qui vivent en milieu domestique et ne sont pas gardés dans un but patrimonial ou de gain, le délai est de deux mois.[^art_728-1]
 
+<sup>1ter</sup> Sauf exception prévue par la loi, le délai de prescription acquisitive pour les biens culturels au sens de l’art. 2, al. 1, de la loi du 20 juin 2003 sur le transfert des biens culturels[^art_728-2] est de 30 ans.[^art_728-3]
+
 <sup>2</sup> La prescription n’est pas interrompue par la perte involontaire de la possession, pourvu que celle-ci soit recouvrée dans l’année ou par une action intentée dans le même délai.
 
 <sup>3</sup> Les règles établies pour la prescription des créances s’appliquent à la computation des délais, à l’interruption et à la suspension de la prescription acquisitive.
 
 [^art_728-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+[^art_728-2]: RS 444.1
+[^art_728-3]: Introduit par l’art. 32 ch. 1 de la loi du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RS 444.1).
 
 ##### C. Perte de la propriété <br>mobilière
 
@@ -10003,11 +10020,15 @@ L’acquéreur de bonne foi auquel une chose mobilière est transférée à titr
 
 <sup>1</sup> Le possesseur auquel une chose mobilière a été volée ou qui l’a perdue, ou qui s’en trouve dessaisi de quelque autre manière sans sa volonté, peut la revendiquer pendant cinq ans. L’art. 722 est réservé.[^art_934-1]
 
+<sup>1bis</sup> L’action en revendication portant sur des biens culturels au sens de l’art. 2, al. 1, de la loi du 20 juin 2003 sur le transfert des biens culturels[^art_934-2] dont le propriétaire s’est trouvé dessaisi sans sa volonté se prescrit par un an à compter du moment où le propriétaire a eu connaissance du lieu où se trouve l’objet et de l’identité du possesseur, mais au plus tard par 30 ans après qu’il en a été dessaisi.[^art_934-3]
+
 <sup>2</sup> Lorsque la chose a été acquise dans des enchères publiques, dans un marché ou d’un marchand d’objets de même espèce, elle ne peut plus être revendiquée ni contre le premier acquéreur, ni contre un autre acquéreur de bonne foi, si ce n’est à la condition de lui rembourser le prix qu’il a payé.
 
 <sup>3</sup> La restitution est soumise d’ailleurs aux règles concernant les droits du possesseur de bonne foi.
 
 [^art_934-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+[^art_934-2]: RS 444.1
+[^art_934-3]: Introduit par l’art. 32 ch. 1 de la loi du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RS 444.1).
 
 ###### c. Monnaie et <br>titres au porteur
 
@@ -10087,8 +10108,8 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>4</sup> En cas de tenue informatisée du registre foncier, les données inscrites produisent des effets juridiques si elles sont correctement enregistrées dans le système et si les appareils de l’office du registre foncier en permettent la lecture sous forme de chiffres et de lettres par des procédés techniques ou sous forme de plans.[^art_942-2]
 
-[^art_942-1]: Introduit par le ch. 1 de l'annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
-[^art_942-2]: Introduit par le ch. 1 de l'annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
+[^art_942-1]: Introduit par le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
+[^art_942-2]: Introduit par le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 
 ###### 2. Immatriculation
 
@@ -10191,7 +10212,7 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>3</sup> Le Département fédéral de justice et police ainsi que le Département fédéral de la défense, de la protection de la population et des sports définissent des modèles de données et des interfaces uniformes pour le registre foncier et pour la mensuration cadastrale.
 
-[^art_949a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404 1409; FF 1988 III 889). Nouvelle teneur selon le ch. 1 de l'annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
+[^art_949a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404 1409; FF 1988 III 889). Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 
 ###### 5. Plan
 
@@ -10434,7 +10455,7 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 <sup>4</sup> Nul ne peut se prévaloir de ce qu’il n’a pas connu une inscription portée au registre foncier.
 
-[^art_970-1]: Nouvelle teneur selon le ch. 1 de l'annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
+[^art_970-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 
 ###### II. Publications
 
@@ -10444,7 +10465,7 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 <sup>2</sup> En cas de partage successoral, d’avancement d’hoirie, de contrat de mariage ou de liquidation du régime, la contre-prestation n’est pas publiée.
 
-[^art_970a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404 1409; FF 1988 III 889). Nouvelle teneur selon le ch. 1 de l'annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
+[^art_970a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404 1409; FF 1988 III 889). Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 
 ##### D. Effets
 
@@ -11066,7 +11087,7 @@ Les servitudes foncières établies avant l’entrée en vigueur du code civil s
 
 <sup>2</sup> Les formes prévues par les anciennes lois cantonales restent applicables jusqu’à l’introduction du registre foncier.
 
-###### 3. Titres acquittés
+###### 3. Titres <br>acquittés
 
 ###### Art. 24
 
@@ -11082,7 +11103,7 @@ Les servitudes foncières établies avant l’entrée en vigueur du code civil s
 
 <sup>2</sup> Toutefois, lorsque certains objets ont été par convention spéciale valablement affectés de gage avec l’immeuble grevé, cette affectation n’est pas modifiée par la loi nouvelle, même si lesdits objets ne pouvaient être engagés dans ces conditions à teneur du code civil.
 
-###### 5. Droits et obligations dérivant <br>du gage immobilier
+###### 5. Droits et <br>obligations dérivant <br>du gage <br>immobilier
 
 ###### a. En général
 
@@ -11114,7 +11135,7 @@ La dénonciation des créances garanties par des gages immobiliers et le transfe
 
 <sup>2</sup> Après l’introduction du registre foncier, le rang sera déterminé en conformité du présent code.
 
-###### 7. Case hypothécaire
+###### 7. Case <br>hypothécaire
 
 ###### Art. 30
 
@@ -11248,7 +11269,7 @@ La possession est régie par le présent code dès l’entrée en vigueur de cel
 
 <sup>3</sup> Les droits réels inscrits dans les registres publics conformément à la loi ancienne seront portés d’office au registre foncier, à moins qu’ils ne soient incompatibles avec la loi nouvelle.
 
-###### b. Conséquences du défaut d’inscription
+###### b. Conséquences du défaut <br>d’inscription
 
 ###### Art. 44
 
@@ -11332,7 +11353,7 @@ Sauf disposition contraire du droit fédéral, toutes les lois civiles des canto
 [^art_52-2]: Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369; FF 1988 II 1293).
 [^art_52-3]: Introduit par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369; FF 1988 II 1293).
 
-##### II. Règles établies par le pouvoir fédéral à défaut <br>des cantons
+##### II. Règles <br>établies par le pouvoir fédéral à défaut <br>des cantons
 
 ###### Art. 53
 
