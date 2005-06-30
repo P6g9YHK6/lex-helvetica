@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20050601/fr"
-version_date: "2005-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20050701/fr"
+version_date: "2005-07-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -4237,9 +4237,11 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 <sup>2</sup> Sous réserve de délais plus longs fixés par accord, contrat-type de travail ou convention collective, l’employeur paie pendant la première année de service le salaire de trois semaines et, ensuite, le salaire pour une période plus longue fixée équitablement, compte tenu de la durée des rapports de travail et des circonstances particulières.
 
-<sup>3</sup> En cas de grossesse et d’accouchement de la travailleuse, l’employeur a les mêmes obligations.
+<sup>3</sup> En cas de grossesse de la travailleuse, l’employeur est tenu de lui verser le salaire dans la même mesure.[^art_324a-1]
 
 <sup>4</sup> Un accord écrit, un contrat-type de travail ou une convention collective peut déroger aux présentes dispositions à condition d’accorder au travailleur des prestations au moins équivalentes.
+
+[^art_324a-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
 
 ###### b. Exceptions
 
@@ -4360,7 +4362,7 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 [^art_328b-1]: Introduit par le ch. 2 de l’annexe à la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juillet 1993 (RS 235.1).
 [^art_328b-2]: RS 235.1
 
-###### VIII. Congé hebdomadaire, vacances et <br>congé pour les activités de <br>jeunesse extra-scolaires
+###### VIII. Congé hebdomadaire, vacances et <br>congé pour les activités de <br>jeunesse et congé de maternité
 
 ###### 1. Congé
 
@@ -4397,13 +4399,15 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 
 <sup>2</sup> Si la durée de l’empêchement n’est pas supérieure à un mois au cours d’une année de service, et si elle est provoquée, sans qu’il y ait faute de sa part, par des causes inhérentes à la personne du travailleur, telles que maladie, accident, accomplissement d’une obligation légale, exercice d’une fonction publique ou prise d’un congé-jeunesse, l’employeur n’a pas le droit de réduire la durée des vacances.[^art_329b-2]
 
-<sup>3</sup> L’employeur ne peut pas non plus diminuer les vacances d’une travailleuse si, en raison d’une grossesse et d’un accouchement, elle est empêchée de travailler pendant deux mois au plus.
+<sup>3</sup> L’employeur ne peut pas non plus diminuer les vacances d’une travailleuse si, en raison d’une grossesse, elle est empêchée de travailler pendant deux mois au plus, ou si elle a bénéficié des allocations de maternité au sens de la loi du 25 septembre 1952 sur les allocations pour perte de gain (LAPG)[^art_329b-3].[^art_329b-4]
 
-<sup>4</sup> Un contrat-type de travail ou une convention collective peut déroger aux al. 2 et 3, à la condition d’offrir, dans l’ensemble, une réglementation au moins équivalente pour les travailleurs.[^art_329b-3]
+<sup>4</sup> Un contrat-type de travail ou une convention collective peut déroger aux al. 2 et 3, à la condition d’offrir, dans l’ensemble, une réglementation au moins équivalente pour les travailleurs.[^art_329b-5]
 
 [^art_329b-1]: Nouvelle teneur selon l’art. 117 de la loi du 25 juin 1982 sur l’assurance-chômage, en vigueur depuis le 1er janv. 1984 (RS 837.0, 837.01).
 [^art_329b-2]: Nouvelle teneur selon l’art. 13 de la loi du 6 oct. 1989 sur les activités de jeunesse, en vigueur depuis le 1er janv. 1991 (RS 446.1).
-[^art_329b-3]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1984 (RO 1984 580 581; FF 1982 III 177).
+[^art_329b-3]: RS 834.1
+[^art_329b-4]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+[^art_329b-5]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1984 (RO 1984 580 581; FF 1982 III 177).
 
 ###### c. Continuité et date
 
@@ -4438,6 +4442,14 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 <sup>4</sup> A la demande de l’employeur, le travailleur apportera la preuve des tâches et des fonctions qui lui ont été attribuées dans le cadre des activités de jeunesse extra-scolaires.
 
 [^art_329e-1]: Introduit par l’art. 13 de la loi du 6 oct. 1989 sur les activités de jeunesse, en vigueur depuis le 1er janv. 1991 (RS 446.1).
+
+###### 4. Congé <br>de maternité
+
+###### Art. 329*f*[^art_329f-1]
+
+En cas de maternité, la travailleuse a droit, après l’accouchement, à un congé d’au moins 14 semaines.
+
+[^art_329f-1]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
 
 ###### IX. Autres obligations
 
@@ -5547,7 +5559,7 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 
 ###### Art. 362
 
-<sup>1</sup> Il ne peut pas être dérogé aux dispositions ci-après par accord, contrat-type de travail ou convention collective, au détriment du travailleur:
+<sup>1</sup> Il ne peut pas être dérogé aux dispositions ci-après par accord, contrat-type de travail ou convention collective, au détriment de la travailleuse ou du travailleur:[^art_362-1]
 
 | art. 321*e* | (responsabilité du travailleur); |
 |---|---|
@@ -5565,18 +5577,19 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 327*c,* | al. 2 (avances pour les frais); |
 | art. 328 | (protection de la personne du travailleur en général); |
 | art. 328*a* | (protection de la personne du travailleur en cas de <br>communauté domestique); |
-| art. 328*b* | (Protection de la personnalité lors du traitement de <br>données personnelles);[^art_362-1] |
+| art. 328*b* | (Protection de la personnalité lors du traitement de <br>données personnelles);[^art_362-2] |
 | art. 329, | al. 1, 2 et 3 (congé); |
 | art. 329*a,* | al. 1 et 3 (durée des vacances); |
 | art. 329*b,* | al. 2 et 3 (réduction de la durée des vacances); |
 | art. 329*c* | (continuité et date des vacances); |
 | art. 329*d,* | al. 1 (salaire afférent aux vacances); |
-| art. 329*e,* | al. 1 et 3 (congé-jeunesse);[^art_362-2] |
+| art. 329*e,* | al. 1 et 3 (congé-jeunesse);[^art_362-3] |
+| art. 329*f* | (congé de maternité);[^art_362-4] |
 | art. 330, | al. 1, 3 et 4 (sûreté); |
 | art. 330*a* | (certificat); |
 | art. 331, | al. 3 et 4 (contributions et renseignements en matière de prévoyance en faveur du personnel); |
-| art. 331*a* | (début et fin de la prévoyance);[^art_362-3] |
-| ...[^art_362-4] |  |
+| art. 331*a* | (début et fin de la prévoyance);[^art_362-5] |
+| ...[^art_362-6] |  |
 | art. 332, | al. 4 (rétribution en cas d’invention); |
 | art. 333, | al. 3 (responsabilité en cas de transfert des rapports de travail); |
 | art. 336, | al. 2 (résiliation abusive de la part de l’employeur); |
@@ -5591,7 +5604,7 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 340*a*, | al. 1 (limitations de la prohibition de faire concurrence); |
 | art. 340*c* | (fin de la prohibition de faire concurrence); |
 | art. 341, | al. 1 (impossibilité de renoncer); |
-| art. 345*a* | (obligations du maître d’apprentissage[^art_362-5]); |
+| art. 345*a* | (obligations du maître d’apprentissage[^art_362-7]); |
 | art. 346*a* | (certificat d’apprentissage); |
 | art. 349*a*, | al. 1 (salaire du voyageur de commerce); |
 | art. 349*b*, | al. 3 (paiement de la provision); |
@@ -5601,16 +5614,18 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 352*a*, | al. 3 (responsabilité du travailleur à domicile); |
 | art. 353 | (acceptation du produit du travail); |
 | art. 353*a* | (paiement du salaire); |
-| art. 353*b*, | al. 1 (paiement du salaire en cas d’empêchement de <br>travailler).[^art_362-6] |
+| art. 353*b*, | al. 1 (paiement du salaire en cas d’empêchement de <br>travailler).[^art_362-8] |
 
 <sup>2</sup> Les accords et les dispositions de contrats-types de travail et de conventions collectives qui dérogent aux dispositions susdites au détriment du travailleur, sont nuls.
 
-[^art_362-1]: Introduit par le ch. 2 de l’annexe à la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juillet 1993 (RS 235.1).
-[^art_362-2]: Introduit par l’art. 13 de la loi du 6 oct. 1989 sur les activités de jeunesse, en vigueur depuis le 1er janv. 1991 (RS 446.1).
-[^art_362-3]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RS 831.42).
-[^art_362-4]: Abrogé par le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage (RS 831.42).
-[^art_362-5]: Actuellement: de l’employeur.
-[^art_362-6]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
+[^art_362-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+[^art_362-2]: Introduit par le ch. 2 de l’annexe à la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juillet 1993 (RS 235.1).
+[^art_362-3]: Introduit par l’art. 13 de la loi du 6 oct. 1989 sur les activités de jeunesse, en vigueur depuis le 1er janv. 1991 (RS 446.1).
+[^art_362-4]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+[^art_362-5]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RS 831.42).
+[^art_362-6]: Abrogé par le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage (RS 831.42).
+[^art_362-7]: Actuellement: de l’employeur.
+[^art_362-8]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
 ### Titre onzième: Du contrat d’entreprise
 
