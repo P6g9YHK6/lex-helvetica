@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20050302/it"
-version_date: "2005-03-02"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20051127/it"
+version_date: "2005-11-27"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 29 marzo 2005)
+del 18 aprile 1999 (Stato 31 gennaio 2006)
 
 ## Preambolo
 
@@ -1058,11 +1058,13 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 
 [^art_119amedicina-1]: Accettato nella votazione popolare del 7 feb. 1999 (DF del 26 giu. 1998, DCF del 23 mar. 1999 – RU 1999 1341; FF 1997 III 557, 1998 2741, 1999 2511 7589).
 
-##### Art. 120 Ingegneria genetica in ambito non umano
+##### Art. 120 Ingegneria genetica in ambito non umano[^art_120ingegneria-1]*
 
 <sup>1</sup> L’essere umano e il suo ambiente vanno protetti dagli abusi dell’ingegneria genetica.
 
 <sup>2</sup> La Confederazione emana prescrizioni sull’impiego del patrimonio germinale e genetico di animali, piante e altri organismi. In tale ambito tiene conto della dignità della creatura nonché della sicurezza dell’essere umano, degli animali e <br>dell’ambiente e protegge la varietà genetica delle specie animali e vegetali.
+
+[^art_120ingegneria-1]: * Con disposizione transitoria.
 
 #### Sezione 9: Dimora e domicilio degli stranieri
 
@@ -1964,11 +1966,19 @@ Fino all’entrata in vigore del nuovo ordinamento della perequazione finanziari
 
 <sup>2</sup> Il Consiglio federale è abilitato a rivolgere al Segretario generale dell’Organizzazione delle Nazioni Unite una richiesta della Svizzera ai fini dell’ammissione in seno a tale organizzazione e una dichiarazione di intenti per l’adempimento degli obblighi che risultano dallo Statuto delle Nazioni Unite[^art_197disposizioni-2].
 
-Data dell’entrata in vigore: 1 gennaio 2000[^art_197disposizioni-3]
+7.[^art_197disposizioni-3] Disposizione transitoria dell’art. 120 (Ingegneria genetica in ambito non umano)
+
+Nei cinque anni seguenti l’accettazione della presente disposizione costituzionale l’agricoltura svizzera non utilizza organismi geneticamente modificati. Non possono in particolare essere importati né messi in circolazione:
+
+- a. le piante, le parti di piante e le sementi geneticamente modificate che possono riprodursi e sono destinate a essere utilizzate nell’ambiente per fini agricoli, orticoli o forestali;
+- b. gli animali geneticamente modificati destinati alla produzione di alimenti e altri prodotti agricoli.
+
+Data dell’entrata in vigore: 1 gennaio 2000[^art_197disposizioni-4]
 
 [^art_197disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
 [^art_197disposizioni-2]: RS 0.120
-[^art_197disposizioni-3]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784)
+[^art_197disposizioni-3]: Accettato nella votazione popolare del 27 nov. 2005 (DF del 17 giu. 2005, DCF del 19 gen. 2006 – RU 2006 89; FF 2003 6017, 2004 4365, 2005 3637, 2006 973). I n. 2 – 6 sono riservati per le disp. trans. della nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (NPC) accettati dal Popolo e dai Cantoni il 28 nov. 2004.
+[^art_197disposizioni-4]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784)
 
 ### Disposizioni finali del Decreto federale 18 dicembre 1998
 
@@ -2074,7 +2084,7 @@ Agevolazioni fiscali 100, 111, 129
 
 Agglomerati 50
 
-Agricoltura 104
+Agricoltura 104, 197 n. 7
 
 Aiuto
 
@@ -2104,8 +2114,9 @@ Ambiente
 - – protezione 74, 104
 - – provvedimenti di protezione 86
 - – statistica 65
+- – utilizzazione di organismi geneticamente modificati 120, 197 n. 7
 
-Ambito non umano dell’ingegneria genetica 120
+Ambito non umano dell’ingegneria genetica 120, 197 n. 7
 
 Amministrazione della giustizia in materia penale 123
 
@@ -2379,6 +2390,10 @@ Chimica
 Ciclo idrologico 76
 
 Cinematografia 71
+
+Circolazione
+
+- – messa in - di organismi geneticamente modificati 197 n. 7
 
 Circolazione stradale
 
@@ -2749,7 +2764,7 @@ Disposizioni
 
 - – finali cifre II–IV
 - – in materia di sussidi 159
-- – transitorie 196
+- – transitorie 196, 197
 
 Distillati 105, 131
 
@@ -3063,6 +3078,7 @@ Importazione
 
 - – di distillati 105
 - – di materiale bellico 107
+- – di organismi geneticamente modificati 197 n. 7
 
 Imposizione fiscale
 
@@ -3124,7 +3140,7 @@ Informazione
 
 Infortunio 41
 
-Ingegneria genetica 119, 120
+Ingegneria genetica 119, 120, 197 n. 7
 
 Iniziativa
 
@@ -3454,7 +3470,7 @@ Orfanità 41
 
 Organi dello Stato 5, 9
 
-Organismi 118, 120
+Organismi 118, 120, 197 n. 7
 
 Organizzazione
 
@@ -4047,9 +4063,9 @@ Spazio economico 95
 
 Specie
 
-- – animali 120
+- – animali 120, 197 n. 7
 - – minacciate 78
-- – vegetali 120
+- – vegetali 120, 197 n. 7
 
 Spese
 
