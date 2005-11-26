@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20050302/fr"
-version_date: "2005-03-02"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20051127/fr"
+version_date: "2005-11-27"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 29 mars 2005)
+du 18 avril 1999 (Etat le 31 janvier 2006)
 
 ## Préambule
 
@@ -946,7 +946,7 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 <sup>4</sup> En collaboration avec les cantons, elle encourage la prévoyance individuelle, notamment par des mesures fiscales et par une politique facilitant l’accession à la propriété.
 
-##### Art. 112 Assurance-vieillesse, survivants et invalidité[^art_112assurance-1]*
+##### Art. 112 Assurance-vieillesse, survivants et invalidité*
 
 <sup>1</sup> La Confédération légifère sur l’assurance-vieillesse, survivants et invalidité.
 
@@ -967,8 +967,6 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 <sup>5</sup> Les prestations de la Confédération sont financées prioritairement par le produit net de l’impôt sur le tabac, de l’impôt sur les boissons distillées et de l’impôt sur les recettes des maisons de jeu.
 
 <sup>6</sup> La Confédération encourage l’intégration des personnes handicapées et soutient les efforts entrepris en faveur des personnes âgées, des survivants et des invalides. Elle peut utiliser à cette fin les ressources financières de l’assurance-vieillesse, survivants et invalidité.
-
-[^art_112assurance-1]: * avec disposition transitoire
 
 ##### Art. 113 Prévoyance professionnelle[^art_113pr-1]*
 
@@ -1058,11 +1056,13 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 
 [^art_119am-1]: Accepté en votation populaire du 7 fév. 1999 (AF du 26 juin 1998, ACF du 23 mars 1999 – RO 1999 1341; FF 1997 III 613, 1998 3059, 1999 2675 7967).
 
-##### Art. 120 Génie génétique dans le domaine non humain
+##### Art. 120 Génie génétique dans le domaine non humain[^art_120g-1]*
 
 <sup>1</sup> L’être humain et son environnement doivent être protégés contre les abus en matière de génie génétique.
 
 <sup>2</sup> La Confédération légifère sur l’utilisation du patrimoine germinal et génétique des animaux, des végétaux et des autres organismes. Ce faisant, elle respecte l’intégrité des organismes vivants et la sécurité de l’être humain, de l’animal et de l’environnement et protège la diversité génétique des espèces animales et végétales.
+
+[^art_120g-1]: * avec disposition transitoire
 
 #### Section 9: Séjour et établissement des étrangers
 
@@ -1800,7 +1800,7 @@ Le trafic de transit des marchandises doit avoir été transféré de la route a
 - e. relever de 0,1 point tous les taux de l’impôt sur la valeur ajoutée (y compris le supplément) prévus à l’art. 196, ch. 14, et fixés à l’art. 130;
 - f. faire appel aux possibilités d’un financement complémentaire privé ou réalisé grâce à des organisations internationales.
 
-<sup>3</sup> Le financement des grands projets ferroviaires mentionnés au 1er alinéa est assuré par un fonds juridiquement dépendant de la Confédération et doté d’une comptabilité propre. Les ressources provenant des redevances et impôts mentionnés à l’al. 2 sont comptabilisées dans le compte financier de la Confédération et versées au fonds durant la même année. La Confédération peut accorder des avances au fonds. L’Assemblée fédérale édicte le règlement du fonds sous la forme d’une ordonnance.
+<sup>3</sup> Le financement des grands projets ferroviaires mentionnés à l’al. 1 est assuré par un fonds juridiquement dépendant de la Confédération et doté d’une comptabilité propre. Les ressources provenant des redevances et impôts mentionnés à l’al. 2 sont comptabilisées dans le compte financier de la Confédération et versées au fonds durant la même année. La Confédération peut accorder des avances au fonds. L’Assemblée fédérale édicte le règlement du fonds sous la forme d’une ordonnance.
 
 <sup>4</sup> Les quatre grands projets ferroviaires mentionnés à l’al. 1 sont régis par des lois fédérales. La nécessité de chaque grand projet doit être globalement établie, de même que l’état d’avancement de sa planification. Dans le cadre du projet de la NLFA, les différentes phases de la construction doivent figurer dans la loi fédérale y relative. L’Assemblée fédérale alloue les fonds nécessaires par des crédits d’engagement. Le Conseil fédéral approuve les étapes de la construction et détermine le calendrier.
 
@@ -1967,11 +1967,19 @@ Jusqu’à la nouvelle réglementation de la péréquation financière entre les
 
 <sup>2</sup> Le Conseil fédéral est autorisé à adresser au Secrétaire général de l’ONU une demande d’admission de la Suisse et une déclaration d’acceptation des obligations de la Charte des Nations Unies[^art_197dispositions-2].
 
-Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-3]
+7.[^art_197dispositions-3] Disposition transitoire ad art. 120 (Génie génétique dans le domaine <br>non humain)
+
+L’agriculture suisse n’utilise pas d’organismes génétiquement modifiés durant les cinq ans qui suivent l’adoption de la présente disposition constitutionnelle. Ne pourront en particulier être importés ni mis en circulation:
+
+- a. les plantes, les parties de plantes et les semences génétiquement modifiées qui peuvent se reproduire et sont destinées à être utilisées dans l’environnement à des fins agricoles, horticoles ou forestières;
+- b. les animaux génétiquement modifiés destinés à la production d’aliments et d’autres produits agricoles.
+
+Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-4]
 
 [^art_197dispositions-1]: Accepté en votation populaire du 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002 – RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_197dispositions-2]: RS 0.120
-[^art_197dispositions-3]: AF du 18 avril 1999 (RO 1999 2555; FF 1999 7145)
+[^art_197dispositions-3]: Accepté en votation populaire du 27 nov. 2005 (AF du 17 juin 2005, ACF du 19 janv. 2006 – RO 2006 89; FF 2003 6327, 2004 4629, 2005 3823, 2006 1037). Les ch. 2 à 6 sont réservés pour les disp. trans. concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), acceptées par le peuple et les cantons le 28 nov. 2004.
+[^art_197dispositions-4]: AF du 18 avril 1999 (RO 1999 2555; FF 1999 7145)
 
 ### Dispositions finales de l’arrêté fédéral du 18 décembre 1998
 
@@ -2087,7 +2095,7 @@ Affaires, étrangères 54, 184
 
 Agents thérapeutiques 118
 
-Agriculture 104
+Agriculture 104, 197 ch. 7
 
 Aide (voir aussi Assistance)
 
@@ -2145,7 +2153,7 @@ Arbitraire, interdiction de l’ 9
 
 Argovie 1
 
-Armée 58, 173
+Armée 58, 60, 173
 
 Armes 107
 
@@ -2696,7 +2704,7 @@ Dispositions
 - – finales ch. II–IV
 - – fixant des règles de droit 163, 164
 - – relatives aux subventions 159
-- – transitoires 196
+- – transitoires 196, 197
 
 Distribution de matériel de guerre 107
 
@@ -2716,7 +2724,7 @@ Domaine
 - – de la monnaie 100
 - – du crédit 100
 - – humain du génie génétique 119
-- – non humain du génie génétique 120
+- – non humain du génie génétique 120, 197 ch. 7
 
 Domicile, canton de 115
 
@@ -2889,6 +2897,7 @@ Environnement
 - – dans l’agriculture 104
 - – protection 74
 - – statistique 65
+- – utilisation d'organismes génétiquement modifiés 120, 197 ch. 7
 
 Epidémies 118
 
@@ -2902,9 +2911,9 @@ Espace économique 95
 
 Espèces
 
-- – animales 120
+- – animales 120, 197 ch. 7
 - – menacées 78
-- – végétales 120
+- – végétales 120, 197 ch. 7
 
 Essence des droits fondamentaux 36
 
@@ -3079,7 +3088,7 @@ Générations, futures (Préambule)
 
 Genève 1
 
-Génie génétique 119, 120
+Génie génétique 119, 120, 197 ch. 7
 
 Gestion du Conseil fédéral 187
 
@@ -3144,6 +3153,7 @@ Importation
 
 - – de boissons distillées 105
 - – de matériel de guerre 107
+- – d'organismes génétiquement modifiés 197 ch. 7
 
 Imposition
 
@@ -3467,6 +3477,8 @@ Minorités, linguistiques 70
 
 Mise en danger de la santé 118
 
+Mise en circulation d'organismes <br>génétiquement modifiés 197 ch. 7
+
 Mise en œuvre
 
 - – du droit fédéral 46, 156 164
@@ -3585,7 +3597,7 @@ Organisations
 - – occupant une position dominante sur le marché 96
 - – œuvrant à la construction de logements d’utilité publique 108
 
-Organismes 118, 120
+Organismes 118, 120, 197 ch. 7
 
 Origine 8
 
@@ -4300,7 +4312,7 @@ Valeur litigieuse 97
 
 Validité des initiatives populaires 156, 173
 
-<br>Vaud 1
+Vaud 1
 
 Véhicules
 

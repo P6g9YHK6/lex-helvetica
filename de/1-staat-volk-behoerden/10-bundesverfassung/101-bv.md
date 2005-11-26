@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20050302/de"
-version_date: "2005-03-02"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20051127/de"
+version_date: "2005-11-27"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 29. März 2005)
+vom 18. April 1999 (Stand am 31. Januar 2006)
 
 ## Präambel
 
@@ -1046,7 +1046,7 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 - f. Das Erbgut einer Person darf nur untersucht, registriert oder offenbart werden, wenn die betroffene Person zustimmt oder das Gesetz es vorschreibt.
 - g. Jede Person hat Zugang zu den Daten über ihre Abstammung.
 
-##### Art. 119*a*[^art_119a-1] Transplantationsmedizin
+##### Art. 119*a*[^art_119atransplantationsmedizin-1] Transplantationsmedizin
 
 <sup>1</sup> Der Bund erlässt Vorschriften auf dem Gebiet der Transplantation von Organen, Geweben und Zellen. Er sorgt dabei für den Schutz der Menschenwürde, der Persönlichkeit und der Gesundheit.
 
@@ -1054,9 +1054,9 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 
 <sup>3</sup> Die Spende von menschlichen Organen, Geweben und Zellen ist unentgeltlich. Der Handel mit menschlichen Organen ist verboten.
 
-[^art_119a-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (BB vom 26. Juni 1998, BRB vom 23. März 1999 – AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768).
+[^art_119atransplantationsmedizin-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (BB vom 26. Juni 1998, BRB vom 23. März 1999 – AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768). * Mit Übergangsbestimmung
 
-##### Art. 120 Gentechnologie im Ausserhumanbereich
+##### Art. 120 Gentechnologie im Ausserhumanbereich*
 
 <sup>1</sup> Der Mensch und seine Umwelt sind vor Missbräuchen der Gentechnologie geschützt.
 
@@ -1261,7 +1261,7 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 [^art_139a-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Dieser Art. ist noch nicht in Kraft.
 
-#### Art. 139*b*[^art_139b-1] Verfahren bei Initiative und Gegenentwurf
+#### Art. 139*b*[^art_139bverfahren-1] Verfahren bei Initiative und Gegenentwurf
 
 <sup>1</sup> …
 
@@ -1269,7 +1269,7 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 <sup>3</sup> Erzielt bei angenommenen Verfassungsänderungen in der Stichfrage die eine Vorlage mehr Volks- und die andere mehr Standesstimmen, so tritt die Vorlage in Kraft, bei welcher der prozentuale Anteil der Volksstimmen und der prozentuale Anteil der Standesstimmen in der Stichfrage die grössere Summe ergeben.
 
-[^art_139b-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Abs. 2 und 3 in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Abs. 1 tritt zu einem späteren Zeitpunkt in Kraft.
+[^art_139bverfahren-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Abs. 2 und 3 in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Abs. 1 tritt zu einem späteren Zeitpunkt in Kraft.
 
 #### Art. 140 Obligatorisches Referendum
 
@@ -1303,13 +1303,13 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 [^art_141fakultatives-2]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
 [^art_141fakultatives-3]: Aufgehoben in der Volksabstimmung vom 9. Febr. 2003, mit Wirkung seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
 
-#### Art. 141*a*[^art_141a-1] Umsetzung von völkerrechtlichen Verträgen
+#### Art. 141*a*[^art_141aumsetzung-1] Umsetzung von völkerrechtlichen Verträgen
 
 <sup>1</sup> Untersteht der Genehmigungsbeschluss eines völkerrechtlichen Vertrags dem obligatorischen Referendum, so kann die Bundesversammlung die Verfassungsänderungen, die der Umsetzung des Vertrages dienen, in den Genehmigungsbeschluss aufnehmen.
 
 <sup>2</sup> Untersteht der Genehmigungsbeschluss eines völkerrechtlichen Vertrags dem fakultativen Referendum, so kann die Bundesversammlung die Gesetzesänderungen, die der Umsetzung des Vertrages dienen, in den Genehmigungsbeschluss aufnehmen.
 
-[^art_141a-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^art_141aumsetzung-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
 
 #### Art. 142 Erforderliche Mehrheiten
 
@@ -1705,7 +1705,7 @@ Der Bundesrat unterbreitet der Bundesversammlung Entwürfe zu ihren Erlassen.
 
 Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen rechtsanwendenden Behörden massgebend.
 
-#### Art. 191*a*[^art_191a-1] Weitere richterliche Behörden des Bundes
+#### Art. 191*a*[^art_191aweitere-1] Weitere richterliche Behörden des Bundes
 
 <sup>1</sup> Der Bund bestellt ein Strafgericht; dieses beurteilt erstinstanzlich Straffälle, die das Gesetz der Gerichtsbarkeit des Bundes zuweist. Das Gesetz kann weitere Zuständigkeiten des Bundesstrafgerichts begründen.
 
@@ -1713,7 +1713,7 @@ Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen recht
 
 <sup>3</sup> Das Gesetz kann weitere richterliche Behörden des Bundes vorsehen.
 
-[^art_191a-1]: Angenommen in der Volksabstimmung vom 12. März 2000, Abs. 1 in Kraft seit 1. April 2003 und die Abs. 2 und 3 am 1. Sept. 2005 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 und 2. März 2005 – AS 2002 3148 3147, 2005 1475; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2004 4787).
+[^art_191aweitere-1]: Angenommen in der Volksabstimmung vom 12. März 2000, Abs. 1 in Kraft seit 1. April 2003 und die Abs. 2 und 3 seit 1. Sept. 2005 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 und 2. März 2005 – AS 2002 3148 3147, 2005 1475; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2004 4787).
 
 ## 6. Titel: Revision der Bundesverfassung und Übergangsbestimmungen
 
@@ -1966,11 +1966,19 @@ Bis zur Neuordnung des Finanzausgleichs unter den Kantonen beträgt der Kantonsa
 
 <sup>2</sup> Der Bundesrat wird ermächtigt, an den Generalsekretär der Organisation der Vereinten Nationen (UNO) ein Gesuch der Schweiz um Aufnahme in diese Organisation und eine Erklärung zur Erfüllung der in der UN-Charta[^art_197-2] enthaltenen Verpflichtungen zu richten.
 
-Datum des Inkrafttretens: 1. Januar 2000[^art_197-3]
+7.[^art_197-3] Übergangsbestimmung zu Art. 120 (Gentechnologie im Ausserhumanbereich)
+
+Die schweizerische Landwirtschaft bleibt für die Dauer von fünf Jahren nach Annahme dieser Verfassungsbestimmung gentechnikfrei. Insbesondere dürfen weder eingeführt noch in Verkehr gebracht werden:
+
+- a. gentechnisch veränderte vermehrungsfähige Pflanzen, Pflanzenteile und Saatgut, welche für die landwirtschaftliche, gartenbauliche oder forstwirtschaftliche Anwendung in der Umwelt bestimmt sind;
+- b. gentechnisch veränderte Tiere, welche für die Produktion von Lebensmitteln und anderen landwirtschaftlichen Erzeugnissen bestimmt sind.
+
+Datum des Inkrafttretens: 1. Januar 2000[^art_197-4]
 
 [^art_197-1]: Angenommen in der Volksabstimmung vom 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
 [^art_197-2]: SR 0.120
-[^art_197-3]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
+[^art_197-3]: Angenommen in der Volksabstimmung vom 27. Nov. 2005 (BB vom 17. Juni 2005, BRB vom 19. Jan. 2006 – AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061). Die Ziff. 2–6 sind reserviert für die UeB zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), angenommen in der Volksabstimmung vom 28. Nov. 2004.
+[^art_197-4]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
 
 ### Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 
@@ -2155,7 +2163,7 @@ Arbeitslosigkeit 41, 100, 114
 
 Arbeitsvermittlung 110
 
-Armee 58, 173
+Armee 58, 60, 173, 185
 
 Armut in der Welt 54
 
@@ -2238,7 +2246,7 @@ Aussenwirtschaft 100
 
 Aussenwirtschaftspolitik 101
 
-Ausserhumanbereich der Gentechnologie 120
+Ausserhumanbereich der Gentechnologie 120, 197 Ziff. 7
 
 Äusserungen in den Räten 162
 
@@ -2592,6 +2600,7 @@ Einfuhr
 
 - – gebrannter Wasser 105
 - – von Kriegsmaterial 107
+- – gentechnisch veränderter Organismen <br>197 Ziff. 7
 
 Eingliederung Invalider 112
 
@@ -2882,7 +2891,7 @@ Generationen, künftige (Präambel)
 
 Genf 1
 
-Gentechnologie 119, 120
+Gentechnologie 119, 120, 197 Ziff. 7
 
 Geräte, Energieverbrauch der 89
 
@@ -3052,6 +3061,11 @@ I
 
 Immunität 162
 
+Import
+
+- – gebrannter Wasser 105
+- – von Kriegsmaterial 107
+
 Information
 
 - – des Bundes durch Kantone 56
@@ -3091,6 +3105,10 @@ Invalidenvorsorge 111
 Invalide, Eingliederung 112
 
 Invalidität 41
+
+Inverkehrbringen
+
+- – gentechnisch veränderter Organismen <br>197 Ziff. 7
 
 Investitionshilfen 104
 
@@ -3277,7 +3295,7 @@ Landschaften 78
 
 Landschaftsschutz 86
 
-Landwirtschaft 104
+Landwirtschaft 104, 197 Ziff. 7
 
 Lärmschutz bei Eisenbahnen 196 Ziff. 3
 
@@ -3524,7 +3542,7 @@ Organisationen
 - – internationale 141
 - – marktmächtige 96
 
-Organismen 118, 120
+Organismen 118, 120, 197 Ziff. 7
 
 Ortsbilder 78
 
@@ -3545,7 +3563,7 @@ Petitionen 33
 
 Petitionsrecht 33
 
-Pflanzenarten 120
+Pflanzenarten 120, 197 Ziff. 7
 
 Pflege 41
 
@@ -3948,9 +3966,7 @@ Strassenverkehr
 - – Kosten 85, 86, 196 Ziff. 2
 - – Verwendung der Abgaben 86
 
-Streik 28
-
-<br>Streitigkeiten
+Streik 28 <br>Streitigkeiten
 
 - – zwischen Arbeitnehmern und Arbeitgebern 28
 - – zwischen Bund und Kantonen oder <br>zwischen Kantonen 44, 189
@@ -3993,7 +4009,7 @@ Teuerung
 
 Thurgau 1
 
-Tierarten 120
+Tierarten 120, 197 Ziff. 7
 
 Tier, Umgang mit dem 80
 
@@ -4037,6 +4053,8 @@ U
 
 Übergangsbestimmung 196
 
+- – nach Annahme der BV vom <br>18. April 1999 197
+
 Übertragung
 
 - – von Verwaltungsaufgaben 178
@@ -4061,6 +4079,7 @@ Umwelt
 - – Schutz 74
 - – Beiträge für den 86
 - – in der Landwirtschaft 104
+- – Verwendung gentechnisch veränderter Organismen 120, 197 Ziff. 7
 
 Unabhängigkeit (Präambel), 2, 54, 173, 185
 
