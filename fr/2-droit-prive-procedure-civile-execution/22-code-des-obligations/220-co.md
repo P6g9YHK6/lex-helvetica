@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20050701/fr"
-version_date: "2005-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20051201/fr"
+version_date: "2005-12-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 3 mai 2005)
+du 30 mars 1911 (Etat le 29 novembre 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -7120,13 +7120,14 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>1</sup> Une personne mariée ne peut cautionner valablement qu’avec le consentement écrit de son conjoint donné préalablement ou au plus tard simultanément dans l’espèce, à moins que les époux ne soient séparés de corps par jugement.
 
-<sup>2</sup> Ce consentement n’est pas nécessaire si le cautionnement est donné par une personne inscrite sur le registre du commerce en qualité de chef d’une raison individuelle, de membre d’une société en nom collectif, de membre indéfiniment responsable d’une société en commandite, d’administrateur ou de directeur d’une société anonyme, d’administrateur d’une société en commandite par actions ou d’associé-gérant d’une société à responsabilité limitée.
+<sup>2</sup> …[^art_494-1]
 
 <sup>3</sup> Pour les modifications subséquentes d’un cautionnement, le consentement du conjoint n’est nécessaire que si le montant total doit être augmenté ou un cautionnement simple transformé en un cautionnement solidaire ou si la modification a pour effet de diminuer notablement les sûretés.
 
-<sup>4</sup> …[^art_494-1]
+<sup>4</sup> …[^art_494-2]
 
-[^art_494-1]: Abrogé par le ch. II 2 de la LF du 5 oct. 1984 modifiant le CC (RO 1986 122; FF 1979 II 1179).
+[^art_494-1]: Abrogé par le ch. I de la LF du 17 juin 2005 (Cautionnement. Consentement du conjoint), avec effet au 1er déc. 2005 (RO 2005 5097 5098; FF 2004 4647 4657)
+[^art_494-2]: Abrogé par le ch. II 2 de la LF du 5 oct. 1984 modifiant le CC (RO 1986 122; FF 1979 II 1179).
 
 #### B. Objet
 

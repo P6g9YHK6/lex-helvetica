@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20050701/de"
-version_date: "2005-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20051201/de"
+version_date: "2005-12-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 3. Mai 2005)
+vom 30. März 1911 (Stand am 29. November 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -40,7 +40,7 @@ Das Obligationenrecht
 
 ###### I. Übereinstimmende Willensäusserung
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 1
 
@@ -334,7 +334,7 @@ Wird beim Vertragsabschluss Antrag oder Annahme durch einen Boten oder auf ander
 
 ###### I. Mit Ermächtigung
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### a. Wirkung der Vertretung
 
@@ -700,7 +700,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 ###### Art. 59*a*[^art_59a-1]
 
-<sup>1</sup> Der Inhaber eines Signaturschlüssels haftet Drittpersonen für Schäden, die diese erleiden, weil sie sich auf das qualifizierte gültige Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 19. Dezember 2003[^art_59a-2] über die elektronische Signatur verlassen haben.
+<sup>1</sup> Der Inhaber eines Signaturschlüssels haftet Drittpersonen für <br>Schäden, die diese erleiden, weil sie sich auf das qualifizierte gültige Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 19. Dezember 2003[^art_59a-2] über die elektronische Signatur verlassen haben.
 
 <sup>2</sup> Die Haftung entfällt, wenn der Inhaber des Signaturschlüssels glaubhaft darlegen kann, dass er die nach den Umständen notwendigen und zumutbaren Sicherheitsvorkehrungen getroffen hat, um den Missbrauch des Signaturschlüssels zu verhindern.
 
@@ -731,7 +731,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 ##### A. Voraussetzung
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 62
 
@@ -1053,7 +1053,7 @@ Kann die Erfüllung der schuldigen Leistung aus einem andern in der Person des G
 
 ###### I. Ersatzpflicht des Schuldners
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 97
 
@@ -1073,7 +1073,7 @@ Kann die Erfüllung der schuldigen Leistung aus einem andern in der Person des G
 
 ###### II. Mass der <br>Haftung und Umfang des Schadenersatzes
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 99
 
@@ -1127,7 +1127,7 @@ Kann die Erfüllung der schuldigen Leistung aus einem andern in der Person des G
 
 ###### 2. Verzugszinse
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 104
 
@@ -1202,7 +1202,7 @@ Wer einem andern die Leistung eines Dritten verspricht, ist, wenn sie nicht erfo
 
 ##### C. Vertrag <br>zugunsten eines Dritten
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 112
 
@@ -1238,7 +1238,7 @@ Eine Forderung kann durch Übereinkunft ganz oder zum Teil auch dann formlos auf
 
 #### C. Neuerung
 
-##### I. Im <br>Allgemeinen
+##### I. Im Allgemeinen
 
 ###### Art. 116
 
@@ -1280,7 +1280,7 @@ Eine Forderung kann durch Übereinkunft ganz oder zum Teil auch dann formlos auf
 
 ##### I. Voraussetzung
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 120
 
@@ -1366,7 +1366,7 @@ Die in diesem Titel aufgestellten Verjährungsfristen können durch Verfügung d
 
 ###### 4. Beginn der <br>Verjährung
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 130
 
@@ -1567,7 +1567,7 @@ Ein Solidarschuldner kann, soweit es nicht anders bestimmt ist, durch seine pers
 
 ##### A. Aufschiebende Bedingung
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 151
 
@@ -2021,7 +2021,7 @@ Für Kulturgüter im Sinne von Artikel 2 Absatz 1 des Kulturgütertransfergesetz
 
 ###### 1. Gegenstand der Gewährleistung
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 197
 
@@ -2051,7 +2051,7 @@ Eine Vereinbarung über Aufhebung oder Beschränkung der Gewährspflicht ist ung
 
 ###### 4. Mängelrüge
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 201
 
@@ -2119,7 +2119,7 @@ Bei absichtlicher Täuschung des Käufers durch den Verkäufer findet eine Besch
 
 ###### 8. Durchführung der Wandelung
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 208
 
@@ -2532,7 +2532,7 @@ Folgende für den Konsumkreditvertrag geltenden Bestimmungen des Bundesgesetzes 
 
 ###### III. Gebundenheit des Bietenden
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 231
 
@@ -2660,7 +2660,7 @@ Wer in Schenkungsabsicht einem andern etwas zuwendet, kann, auch wenn er es tats
 
 #### D. Bedingungen und Auflagen
 
-##### I. Im <br>Allgemeinen
+##### I. Im Allgemeinen
 
 ###### Art. 245
 
@@ -2790,7 +2790,7 @@ Ein Koppelungsgeschäft, das in Zusammenhang mit der Miete von Wohn- oder Gesch�
 
 ##### D. Pflichten <br>des Vermieters
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 256
 
@@ -2827,7 +2827,7 @@ Der Mietzins ist das Entgelt, das der Mieter dem Vermieter für die Überlassung
 
 ###### 2. Nebenkosten
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 257*a*
 
@@ -2912,7 +2912,7 @@ Der Mieter muss den Mietzins und allenfalls die Nebenkosten am Ende jedes Monats
 - a. welche die Tauglichkeit zum vorausgesetzten Gebrauch zwar vermindern, aber weder ausschliessen noch erheblich beeinträchtigen;
 - b. die der Mieter während der Mietdauer auf eigene Kosten beseitigen müsste (Art. 259).
 
-##### G. Mängel <br>während der Mietdauer
+##### G. Mängel während der Mietdauer
 
 ###### I. Pflicht des Mieters zu <br>kleinen <br>Reinigungen und Ausbesserungen
 
@@ -3104,7 +3104,7 @@ Der Vermieter und der Mieter können nicht im Voraus auf das Recht verzichten, F
 
 ###### II. Kündigungsfristen und <br>-termine
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 266*a*
 
@@ -3174,7 +3174,7 @@ Der Mieter einer beweglichen Sache, die seinem privaten Gebrauch dient und vom V
 
 ###### IV. Form der Kündigung bei Wohn- und <br>Geschäftsräumen
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 266*l*
 
@@ -3206,7 +3206,7 @@ Die Kündigung ist nichtig, wenn sie den Artikeln 266*l*–266*n* nicht entspric
 
 ##### P. Rückgabe <br>der Sache
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 267
 
@@ -3845,7 +3845,7 @@ Stirbt der Pächter, so können sowohl seine Erben als auch der Verpächter mit 
 
 #### N. Rückgabe <br>der Sache
 
-##### I. Im <br>Allgemeinen
+##### I. Im Allgemeinen
 
 ###### Art. 299
 
@@ -4228,9 +4228,11 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 <sup>2</sup> Sind durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag nicht längere Zeitabschnitte bestimmt, so hat der Arbeitgeber im ersten Dienstjahr den Lohn für drei Wochen und nachher für eine angemessene längere Zeit zu entrichten, je nach der Dauer des Arbeitsverhältnisses und den besonderen Umständen.
 
-<sup>3</sup> Bei Schwangerschaft und Niederkunft der Arbeitnehmerin hat der Arbeitgeber den Lohn im gleichen Umfang zu entrichten.
+<sup>3</sup> Bei Schwangerschaft der Arbeitnehmerin hat der Arbeitgeber den Lohn im gleichen Umfang zu entrichten.[^art_324a-1]
 
 <sup>4</sup> Durch schriftliche Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag kann eine von den vorstehenden Bestimmungen abweichende Regelung getroffen werden, wenn sie für den Arbeitnehmer mindestens gleichwertig ist.
+
+[^art_324a-1]: Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
 
 ###### b. Ausnahmen
 
@@ -4289,7 +4291,7 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 ###### 2. Auslagen
 
-###### a. im <br>Allgemeinen
+###### a. im Allgemeinen
 
 ###### Art. 327*a*
 
@@ -4321,7 +4323,7 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 ###### VII. Schutz der Persönlichkeit des Arbeitnehmers
 
-###### 1. im <br>Allgemeinen
+###### 1. im Allgemeinen
 
 ###### Art. 328
 
@@ -4352,7 +4354,7 @@ Der Arbeitgeber darf Daten über den Arbeitnehmer nur bearbeiten, soweit sie des
 [^art_328b-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 1992 über den Datenschutz, in Kraft seit 1. Juli 1993 (SR 235.1).
 [^art_328b-2]: SR 235.1
 
-###### VIII. Freizeit, Ferien und <br>Urlaub für ausserschulische <br> Jugendarbeit
+###### VIII. Freizeit, <br>Ferien, Urlaub für Jugendarbeit und Mutterschaftsurlaub
 
 ###### 1. Freizeit
 
@@ -4389,13 +4391,15 @@ Der Arbeitgeber darf Daten über den Arbeitnehmer nur bearbeiten, soweit sie des
 
 <sup>2</sup> Beträgt die Verhinderung insgesamt nicht mehr als einen Monat im Dienstjahr und ist sie durch Gründe, die in der Person des Arbeitnehmers liegen, wie Krankheit, Unfall, Erfüllung gesetzlicher Pflichten, Ausübung eines öffentlichen Amtes oder Jugendurlaub, ohne Verschulden des Arbeitnehmers verursacht, so dürfen die Ferien vom Arbeitgeber nicht gekürzt werden.[^art_329b-2]
 
-<sup>3</sup> Die Ferien dürfen vom Arbeitgeber auch nicht gekürzt werden, wenn eine Arbeitnehmerin wegen Schwangerschaft und Niederkunft bis zu zwei Monate an der Arbeitsleistung verhindert ist.
+<sup>3</sup> Die Ferien dürfen vom Arbeitgeber auch nicht gekürzt werden, wenn eine Arbeitnehmerin wegen Schwangerschaft bis zu zwei Monaten an der Arbeitsleistung verhindert ist oder weil sie die Mutterschaftsentschädigung im Sinne des Erwerbsersatzgesetzes vom 25. September 1952[^art_329b-3] (EOG) bezogen hat.[^art_329b-4]
 
-<sup>4</sup> Durch Normalarbeitsvertrag oder Gesamtarbeitsvertrag kann eine von den Absätzen 2 und 3 abweichende Regelung getroffen werden, wenn sie für den Arbeitnehmer im Ganzen mindestens gleichwertig ist.[^art_329b-3]
+<sup>4</sup> Durch Normalarbeitsvertrag oder Gesamtarbeitsvertrag kann eine von den Absätzen 2 und 3 abweichende Regelung getroffen werden, wenn sie für den Arbeitnehmer im Ganzen mindestens gleichwertig ist.[^art_329b-5]
 
 [^art_329b-1]: Fassung gemäss Art. 117 des Arbeitslosenversicherungsgesetzes, in Kraft seit 1. Jan. 1984 (SR 837.0, 837.01).
 [^art_329b-2]: Fassung gemäss Art. 13 des JFG vom 6. Okt. 1989, in Kraft seit 1. Jan. 1991 (SR 446.1).
-[^art_329b-3]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1984 (AS 1984 580 581; BBl 1982 III 201).
+[^art_329b-3]: SR 834.1
+[^art_329b-4]: Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
+[^art_329b-5]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1984 (AS 1984 580 581; BBl 1982 III 201).
 
 ###### c. Zusammenhang und Zeitpunkt
 
@@ -4430,6 +4434,14 @@ Der Arbeitgeber darf Daten über den Arbeitnehmer nur bearbeiten, soweit sie des
 <sup>4</sup> Der Arbeitnehmer hat auf Verlangen des Arbeitgebers seine Tätigkeiten und Funktionen in der Jugendarbeit nachzuweisen.
 
 [^art_329e-1]: Eingefügt durch Art. 13 des JFG vom 6. Okt. 1989, in Kraft seit 1. Jan. 1991 (SR 446.1).
+
+###### 4. Mutterschafts- <br>urlaub
+
+###### Art. 329*f*[^art_329f-1]
+
+Nach der Niederkunft hat die Arbeitnehmerin Anspruch auf einen Mutterschaftsurlaub von mindestens 14 Wochen.
+
+[^art_329f-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
 
 ###### IX. Übrige <br>Pflichten
 
@@ -5498,34 +5510,34 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 
 <sup>1</sup> Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf von den folgenden Vorschriften weder zuungunsten des Arbeitgebers noch des Arbeitnehmers abgewichen werden:
 
-| Artikel 321*c*: | Absatz 1 (Überstundenarbeit) |
+| Artikel 321c: | Absatz 1 (Überstundenarbeit) |
 |---|---|
 | Artikel 323: | Absatz 4 (Vorschuss) |
-| Artikel 323*b*: | Absatz 2 (Verrechnung mit Gegenforderungen) |
+| Artikel 323b: | Absatz 2 (Verrechnung mit Gegenforderungen) |
 | Artikel 325: | Absatz 2 (Abtretung und Verpfändung von Lohnforderungen) |
 | Artikel 326: | Absatz 2 (Zuweisung von Arbeit) |
-| Artikel 329*d*: | Absätze 2 und 3 (Ferienlohn) |
+| Artikel 329d: | Absätze 2 und 3 (Ferienlohn) |
 | Artikel 331: | Absätze 1 und 2 (Zuwendungen für die Personalfürsorge) |
-| Artikel 331*b:* | (Abtretung und Verpfändung von Forderungen auf Vorsorgeleistungen)[^art_361-1] |
+| Artikel 331b: | (Abtretung und Verpfändung von Forderungen auf Vorsorgeleistungen)[^art_361-1] |
 | ...[^art_361-2] |  |
 | Artikel 334: | Absatz 3 (Kündigung beim langjährigen Arbeitsverhältnis) |
 | Artikel 335: | (Kündigung des Arbeitsverhältnisses) |
 | Artikel 336: | Absatz 1 (Missbräuchliche Kündigung) |
-| Artikel 336*a*: | (Entschädigung bei missbräuchlicher Kündigung) |
-| Artikel 336*b*: | (Geltendmachung der Entschädigung) |
-| Artikel 336*d*: | (Kündigung zur Unzeit durch den Arbeitnehmer) |
+| Artikel 336a: | (Entschädigung bei missbräuchlicher Kündigung) |
+| Artikel 336b: | (Geltendmachung der Entschädigung) |
+| Artikel 336d: | (Kündigung zur Unzeit durch den Arbeitnehmer) |
 | Artikel 337: | Absätze 1 und 2 (Fristlose Auflösung aus wichtigen Gründen) |
-| Artikel 337*b*: | Absatz 1 (Folgen bei gerechtfertigter Auflösung) |
-| Artikel 337*d*: | (Folgen bei ungerechtfertigtem Nichtantritt oder Verlassen der Arbeitsstelle) |
+| Artikel 337b: | Absatz 1 (Folgen bei gerechtfertigter Auflösung) |
+| Artikel 337d: | (Folgen bei ungerechtfertigtem Nichtantritt oder Verlassen der Arbeitsstelle) |
 | Artikel 339: | Absatz 1 (Fälligkeit der Forderungen) |
-| Artikel 339*a*: | (Rückgabepflichten) |
-| Artikel 340*b*: | Absätze 1 und 2 (Folgen der Übertretung des Konkurrenzverbotes) |
+| Artikel 339a: | (Rückgabepflichten) |
+| Artikel 340b: | Absätze 1 und 2 (Folgen der Übertretung des Konkurrenzverbotes) |
 | Artikel 342: | Absatz 2 (Zivilrechtliche Wirkungen des <br>öffentlichen Rechts) |
 | ...[^art_361-3] |  |
 | Artikel 346: | (Vorzeitige Auflösung des Lehrvertrages) |
-| Artikel 349*c*: | Absatz 3 (Verhinderung an der Reisetätigkeit) |
+| Artikel 349c: | Absatz 3 (Verhinderung an der Reisetätigkeit) |
 | Artikel 350: | (Besondere Kündigung) |
-| Artikel 350*a*: | Absatz 2 (Rückgabepflichten).[^art_361-4] |
+| Artikel 350a: | Absatz 2 (Rückgabepflichten).[^art_361-4] |
 
 <sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitgebers oder des Arbeitnehmers abweichen, sind nichtig.
 
@@ -5538,70 +5550,73 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 
 ###### Art. 362
 
-1 Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf von den folgenden Vorschriften zuungunsten des Arbeitnehmers nicht abgewichen werden:
+1 Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf von den folgenden Vorschriften zuungunsten der Arbeitnehmerin oder des Arbeitnehmers nicht abgewichen werden:[^art_362-1]
 
-| Artikel 321*e*: | (Haftung des Arbeitnehmers) |
+| Artikel 321e: | (Haftung des Arbeitnehmers) |
 |---|---|
-| Artikel 322*a*: | Absätze 2 und 3 (Anteil am Geschäftsergebnis) |
-| Artikel 322*b*: | Absätze 1 und 2 (Entstehung des Provisionsanspruchs) |
-| Artikel 322*c*: | (Provisionsabrechnung) |
-| Artikel 323*b*: | Absatz 1 zweiter Satz (Lohnabrechnung) |
+| Artikel 322a: | Absätze 2 und 3 (Anteil am Geschäftsergebnis) |
+| Artikel 322b: | Absätze 1 und 2 (Entstehung des Provisionsanspruchs) |
+| Artikel 322c: | (Provisionsabrechnung) |
+| Artikel 323b: | Absatz 1 zweiter Satz (Lohnabrechnung) |
 | Artikel 324: | (Lohn bei Annahmeverzug des Arbeitgebers) |
-| Artikel 324*a*: | Absätze 1 und 3 (Lohn bei Verhinderung des Arbeitnehmers) |
-| Artikel 324*b*: | (Lohn bei obligatorischer Versicherung des Arbeitnehmers) |
+| Artikel 324a: | Absätze 1 und 3 (Lohn bei Verhinderung des Arbeitnehmers) |
+| Artikel 324b: | (Lohn bei obligatorischer Versicherung des Arbeitnehmers) |
 | Artikel 326: | Absätze 1, 3 und 4 (Akkordlohnarbeit) |
-| Artikel 326*a*: | (Akkordlohn |
-| Artikel 327*a*: | Absatz 1 (Auslagenersatz im Allgemeinen) |
-| Artikel 327*b*: | Absatz 1 (Auslagenersatz bei Motorfahrzeug) |
-| Artikel 327*c*: | Absatz 2 (Vorschuss für Auslagen) |
+| Artikel 326a: | (Akkordlohn |
+| Artikel 327a: | Absatz 1 (Auslagenersatz im Allgemeinen) |
+| Artikel 327b: | Absatz 1 (Auslagenersatz bei Motorfahrzeug) |
+| Artikel 327c: | Absatz 2 (Vorschuss für Auslagen) |
 | Artikel 328: | (Schutz der Persönlichkeit des Arbeitnehmers im Allgemeinen) |
-| Artikel 328*a*: | (Schutz der Persönlichkeit bei Hausgemeinschaft) |
-| Artikel 328*b* | (Schutz der Persönlichkeit bei der Bearbeitung von Personendaten)[^art_362-1] |
+| Artikel 328a: | (Schutz der Persönlichkeit bei Hausgemeinschaft) |
+| Artikel 328b | (Schutz der Persönlichkeit bei der Bearbeitung von Personendaten)[^art_362-2] |
 | Artikel 329: | Absätze 1, 2 und 3 (Freizeit) |
-| Artikel 329*a*: | Absätze 1 und 3 (Dauer der Ferien) |
-| Artikel 329*b*: | Absätze 2 und 3 (Kürzung der Ferien) |
-| Artikel 329*c*: | (Zusammenhang und Zeitpunkt der Ferien) |
-| Artikel 329*d*: | Absatz 1 (Ferienlohn) |
-| Artikel 329*e*: | Absätze 1 und 3 (Jugendurlaub)[^art_362-2] |
+| Artikel 329a: | Absätze 1 und 3 (Dauer der Ferien) |
+| Artikel 329b: | Absätze 2 und 3 (Kürzung der Ferien) |
+| Artikel 329c: | (Zusammenhang und Zeitpunkt der Ferien) |
+| Artikel 329d: | Absatz 1 (Ferienlohn) |
+| Artikel 329e: | Absätze 1 und 3 (Jugendurlaub)[^art_362-3] |
+| Artikel 329f: | (Mutterschaftsurlaub)[^art_362-4] |
 | Artikel 330: | Absätze 1, 3 und 4 (Kaution) |
-| Artikel 330*a*: | (Zeugnis) |
+| Artikel 330a: | (Zeugnis) |
 | Artikel 331: | Absätze 3 und 4 (Beitragsleistung und Auskunftspflicht bei Personalfürsorge) |
-| Artikel 331*a*: | (Beginn und Ende des Vorsorgeschutzes)[^art_362-3] |
-| ...[^art_362-4] |  |
+| Artikel 331a: | (Beginn und Ende des Vorsorgeschutzes)[^art_362-5] |
+| ...[^art_362-6] |  |
 | Artikel 332: | Absatz 4 (Vergütung bei Erfindungen) |
 | Artikel 333: | Absatz 3 (Haftung bei Übergang des Arbeitsverhältnisses) |
 | Artikel 336: | Absatz 2 (Missbräuchliche Kündigung durch den Arbeitgeber) |
-| Artikel 336*c*: | (Kündigung zur Unzeit durch den Arbeitgeber) |
-| Artikel 337*a*: | (Fristlose Auflösung wegen Lohngefährdung) |
-| Artikel 337*c*: | Absatz 1 (Folgen bei ungerechtfertigter Entlassung) |
+| Artikel 336c: | (Kündigung zur Unzeit durch den Arbeitgeber) |
+| Artikel 337a: | (Fristlose Auflösung wegen Lohngefährdung) |
+| Artikel 337c: | Absatz 1 (Folgen bei ungerechtfertigter Entlassung) |
 | Artikel 338: | (Tod des Arbeitnehmers) |
-| Artikel 338*a*: | (Tod des Arbeitgebers) |
-| Artikel 339*b*: | (Voraussetzungen der Abgangsentschädigung) |
-| Artikel 339*d*: | (Ersatzleistungen) |
+| Artikel 338a: | (Tod des Arbeitgebers) |
+| Artikel 339b: | (Voraussetzungen der Abgangsentschädigung) |
+| Artikel 339d: | (Ersatzleistungen) |
 | Artikel 340: | Absatz 1 (Voraussetzungen des Konkurrenzverbotes) |
-| Artikel 340*a*: | Absatz 1 (Beschränkung des Konkurrenzverbotes) |
-| Artikel 340*c*: | (Wegfall des Konkurrenzverbotes) |
+| Artikel 340a: | Absatz 1 (Beschränkung des Konkurrenzverbotes) |
+| Artikel 340c: | (Wegfall des Konkurrenzverbotes) |
 | Artikel 341: | Absatz 1 (Unverzichtbarkeit) |
-| Artikel 345*a*: | (Pflichten des Lehrmeisters[^art_362-5]) |
-| Artikel 346*a*: | (Lehrzeugnis) |
-| Artikel 349*a*: | Absatz 1 (Lohn des Handelsreisenden) |
-| Artikel 349*b*: | Absatz 3 (Ausrichtung der Provision) |
-| Artikel 349*c*: | Absatz 1 (Lohn bei Verhinderung an der Reisetätigkeit) |
-| Artikel 349*e*: | Absatz 1 (Retentionsrecht des Handelsreisenden |
-| Artikel 350*a*: | Absatz 1 (Provision bei Beendigung des Arbeitsverhältnisses) |
-| Artikel 352*a*: | Absatz 3 (Haftung des Heimarbeiters) |
+| Artikel 345a: | (Pflichten des Lehrmeisters[^art_362-7]) |
+| Artikel 346a: | (Lehrzeugnis) |
+| Artikel 349a: | Absatz 1 (Lohn des Handelsreisenden) |
+| Artikel 349b: | Absatz 3 (Ausrichtung der Provision) |
+| Artikel 349c: | Absatz 1 (Lohn bei Verhinderung an der Reisetätigkeit) |
+| Artikel 349e: | Absatz 1 (Retentionsrecht des Handelsreisenden |
+| Artikel 350a: | Absatz 1 (Provision bei Beendigung des Arbeitsverhältnisses) |
+| Artikel 352a: | Absatz 3 (Haftung des Heimarbeiters) |
 | Artikel 353: | (Abnahme des Arbeitserzeugnisses) |
-| Artikel 353*a*: | (Ausrichtung des Lohnes) |
-| Artikel 353*b*: | Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).[^art_362-6] |
+| Artikel 353a: | (Ausrichtung des Lohnes) |
+| Artikel 353b: | Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).[^art_362-8] |
 
 <sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitnehmers abweichen, sind nichtig.
 
-[^art_362-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 1992 über den Datenschutz, in Kraft seit 1. Juli 1993 (SR 235.1).
-[^art_362-2]: Eingefügt durch Art. 13 des JFG vom 6. Okt. 1989, in Kraft seit 1. Jan. 1991 (SR 446.1).
-[^art_362-3]: Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (SR 831.42).
-[^art_362-4]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993 (SR 831.42).
-[^art_362-5]: Heute: des Arbeitgebers.
-[^art_362-6]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472 1479; BBl 1984 II 551).
+[^art_362-1]: Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
+[^art_362-2]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 1992 über den Datenschutz, in Kraft seit 1. Juli 1993 (SR 235.1).
+[^art_362-3]: Eingefügt durch Art. 13 des JFG vom 6. Okt. 1989, in Kraft seit 1. Jan. 1991 (SR 446.1).
+[^art_362-4]: Eingefügt durch Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
+[^art_362-5]: Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (SR 831.42).
+[^art_362-6]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993 (SR 831.42).
+[^art_362-7]: Heute: des Arbeitgebers.
+[^art_362-8]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472 1479; BBl 1984 II 551).
 
 ### Elfter Titel: Der Werkvertrag
 
@@ -5615,7 +5630,7 @@ Durch den Werkvertrag verpflichtet sich der Unternehmer zur Herstellung eines We
 
 ##### I. Pflichten des Unternehmers
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 364
 
@@ -5841,7 +5856,7 @@ Das Recht, eine Übersetzung des Werkes zu veranstalten, bleibt, wenn nichts and
 
 <sup>3</sup> Hat der Verleger das Recht zu mehreren Auflagen, so wird vermutet, dass für jede folgende von ihm veranstaltete Auflage dieselben Honorar- und übrigen Vertragsbedingungen gelten, wie für die erste Auflage.
 
-###### 2. Fälligkeit <br>Abrechnung und Freiexemplare
+###### 2. Fälligkeit Abrechnung und Freiexemplare
 
 ###### Art. 389
 
@@ -5933,7 +5948,7 @@ Als angenommen gilt ein nicht sofort abgelehnter Auftrag, wenn er sich auf die B
 
 ###### 2. Haftung <br>für getreue Ausführung
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 398
 
@@ -6251,7 +6266,7 @@ Es bleibt den Kantonen vorbehalten, über die Verrichtungen der Börsenmäkler, 
 
 ##### D. Pflichten des Auftraggebers
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 418*f*
 
@@ -6343,7 +6358,7 @@ Soweit nicht etwas anderes vereinbart oder üblich ist, wird die Provision auf d
 
 ###### II. Kündigung
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 418*q*
 
@@ -7098,13 +7113,14 @@ Haben mehrere eine Sache, deren Rechtsverhältnisse streitig oder unklar sind, z
 
 <sup>1</sup> Die Bürgschaft einer verheirateten Person bedarf zu ihrer Gültigkeit der im einzelnen Fall vorgängig oder spätestens gleichzeitig abgegebenen schriftlichen Zustimmung des Ehegatten, wenn die Ehe nicht durch richterliches Urteil getrennt ist.
 
-<sup>2</sup> Diese Zustimmung ist nicht erforderlich für die Bürgschaft einer Person, die im Handelsregister eingetragen ist als Inhaber einer Einzelfirma, als Mitglied einer Kollektivgesellschaft, als unbeschränkt haftendes Mitglied einer Kommanditgesellschaft, als Mitglied der Verwaltung oder Geschäftsführung einer Aktiengesellschaft, als Mitglied der Verwaltung einer Kommanditaktiengesellschaft oder als geschäftsführendes Mitglied einer Gesellschaft mit beschränkter Haftung.
+<sup>2</sup> …[^art_494-1]
 
 <sup>3</sup> Für nachträgliche Abänderungen einer Bürgschaft ist die Zustimmung des andern Ehegatten nur erforderlich, wenn der Haftungsbetrag erhöht oder eine einfache Bürgschaft in eine Solidarbürgschaft umgewandelt werden soll, oder wenn die Änderung eine erhebliche Verminderung der Sicherheiten bedeutet.
 
-<sup>4</sup> …[^art_494-1]
+<sup>4</sup> …[^art_494-2]
 
-[^art_494-1]: Aufgehoben durch Ziff. II 2 des BG vom 5. Okt. 1984 über die Änderung des ZGB (AS 1986 122; BBl 1979 II 1191).
+[^art_494-1]: Aufgehoben durch Ziff. I des BG vom 17. Juni 2005 (Bürgschaften. Zustimmung des Ehegatten), mit Wirkung seit 1. Dez. 2005 (AS 2005 5097 5098; BBl 2004 4955 4965).
+[^art_494-2]: Aufgehoben durch Ziff. II 2 des BG vom 5. Okt. 1984 über die Änderung des ZGB (AS 1986 122; BBl 1979 II 1191).
 
 #### B. Inhalt
 
@@ -7646,7 +7662,7 @@ Kein Gesellschafter darf zu seinem besonderen Vorteile Geschäfte betreiben, dur
 
 ##### I. Auflösungsgründe
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 545
 
@@ -7813,7 +7829,7 @@ Ohne Zustimmung der übrigen Gesellschafter darf ein Gesellschafter in dem Gesch
 
 #### Dritter Abschnitt: Verhältnis der Gesellschaft zu Dritten
 
-##### A. Im <br>Allgemeinen
+##### A. Im Allgemeinen
 
 ###### Art. 562
 
@@ -7919,7 +7935,7 @@ Die Prokura sowie eine Handlungsvollmacht zum Betriebe des ganzen Gewerbes könn
 
 #### Vierter Abschnitt: Auflösung und Ausscheiden
 
-##### A. Im <br>Allgemeinen
+##### A. Im Allgemeinen
 
 ###### Art. 574
 
@@ -9104,9 +9120,9 @@ Die Statuten können den Partizipanten einen Anspruch auf einen Vertreter im Ver
 
 #### Zweiter Abschnitt: Rechte und Pflichten der Aktionäre
 
-##### A. Recht auf <br>Gewinn- und <br>Liquidationsanteil
+##### A. Recht auf <br>Gewinn- und Liquidationsanteil
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 660[^art_660-1]
 
@@ -9126,7 +9142,7 @@ Die Anteile am Gewinn und am Liquidationsergebnis sind, sofern die Statuten nich
 
 ##### B. Geschäftsbericht
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### 1. Inhalt
 
@@ -9294,7 +9310,7 @@ Gründungs-, Kapitalerhöhungs- und Organisationskosten, die aus der Errichtung,
 
 ###### 2. Anlagevermögen
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 665[^art_665-1]
 
@@ -9406,7 +9422,7 @@ Die Aufwertungsreserve kann nur durch Umwandlung in Aktienkapital sowie durch Wi
 
 ###### II. Statutarische Reserven
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 672[^art_672-1]
 
@@ -9469,7 +9485,7 @@ Gewinnanteile an Mitglieder des Verwaltungsrates dürfen nur dem Bilanzgewinn en
 
 ##### E. Rückerstattung von <br>Leistungen
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 678[^art_678-1]
 
@@ -9722,7 +9738,7 @@ Die Gesellschaft kann nach Anhörung des Betroffenen Eintragungen im Aktienbuch 
 
 ###### 3. Vertretung <br>des Aktionärs
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 689*b*[^art_689b-1]
 
@@ -10024,7 +10040,7 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 ###### IV. Beschlussfassung und Wahlen
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 703
 
@@ -10110,7 +10126,7 @@ Nichtig sind insbesondere Beschlüsse der Generalversammlung, die:
 
 [^b_der_verwaltungsrat-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### 1. Wählbarkeit
 
@@ -10226,7 +10242,7 @@ Jedes Mitglied des Verwaltungsrates kann unter Angabe der Gründe vom Präsident
 
 ###### III. Aufgaben
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 716[^art_716-1]
 
@@ -10279,7 +10295,7 @@ Jedes Mitglied des Verwaltungsrates kann unter Angabe der Gründe vom Präsident
 
 ###### V. Vertretung
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 718[^art_718-1]
 
@@ -10373,7 +10389,7 @@ Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen, die eine zu
 
 ###### I. Wahl
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 727[^art_727-1]
 
@@ -10385,7 +10401,7 @@ Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen, die eine zu
 
 ###### 2. Befähigung
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 727*a*[^art_727a-1]
 
@@ -10749,7 +10765,7 @@ Sind bei der Gründung einer Gesellschaft oder bei der Ausgabe von Aktien, Oblig
 
 Gründer, Mitglieder des Verwaltungsrates und alle Personen, die bei der Gründung mitwirken, werden sowohl der Gesellschaft als den einzelnen Aktionären und Gesellschaftsgläubigern für den Schaden verantwortlich, wenn sie
 
-- 1. absichtlich oder fahrlässig Sacheinlagen, Sachübernahmen oder die Gewährung besonderer Vorteile zugunsten von Aktionären oder anderen Personen in den Statuten, einem Gründungsbericht oder einem Kapitalerhöhungsbericht unrichtig oder irreführend angeben, verschweigen oder verschleiern, oder bei der Genehmigung einer solchen Massnahme in anderer Weise dem Gesetz zuwiderhandeln;
+- 1. absichtlich oder fahrlässig Sacheinlagen, Sachübernahmen oder die Gewährung besonderer Vorteile zugunsten von Aktionären oder anderen Personen in den Statuten, einem Gründungsbericht oder einem Kapitalerhöhungsbericht unrichtig oder irreführend angeben, verschweigen oder verschleiern, <br>oder bei der Genehmigung einer solchen Massnahme in anderer Weise dem Gesetz zuwiderhandeln;
 - 2. absichtlich oder fahrlässig die Eintragung der Gesellschaft in das Handelsregister aufgrund einer Bescheinigung oder Urkunde veranlassen, die unrichtige Angaben enthält;
 - 3. wissentlich dazu beitragen, dass Zeichnungen zahlungsunfähiger Personen angenommen werden.
 
@@ -10984,7 +11000,7 @@ Die Statuten müssen Bestimmungen enthalten über:
 
 ###### II. Weitere <br>Bestimmungen
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 777
 
@@ -11131,7 +11147,7 @@ Jeder Gesellschafter ist berechtigt, eine seinem bisherigen Anteil entsprechende
 
 ##### A. Gesellschaftsanteile
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 789
 
@@ -11284,7 +11300,7 @@ Die Teilung eines Gesellschaftsanteiles und die Veräusserung eines Teiles eines
 
 ##### E. Anspruch auf Gewinnanteil
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 804
 
@@ -11714,7 +11730,7 @@ Ist die Zugehörigkeit zu einer Genossenschaft mit einer Beamtung oder Anstellun
 
 ##### E. Übertragung der Mitgliedschaft
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 849
 
@@ -12096,7 +12112,7 @@ Jeder Genossenschafter hat in der Generalversammlung oder in der Urabstimmung ei
 
 ###### VII. Beschlussfassung
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 888
 
@@ -12468,7 +12484,7 @@ Der Eintritt in einen Genossenschaftsverband darf für die Mitglieder der eintre
 
 #### A. Zweck und Einrichtung
 
-##### I. Im <br>Allgemeinen
+##### I. Im Allgemeinen
 
 ###### Art. 927
 
@@ -12490,7 +12506,7 @@ Der Eintritt in einen Genossenschaftsverband darf für die Mitglieder der eintre
 
 ##### III. Verordnung des Bundesrates
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 929
 
@@ -12965,7 +12981,7 @@ Hat sich der Schuldner im Namenpapier das Recht vorbehalten, jedem Inhaber der U
 
 ##### B. Einreden <br>des Schuldners
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 979
 
@@ -12985,7 +13001,7 @@ Hat sich der Schuldner im Namenpapier das Recht vorbehalten, jedem Inhaber der U
 
 ##### C. Kraftloserklärung
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### 1. Begehren
 
@@ -13142,7 +13158,7 @@ Der Wechsel kann bei einem Dritten, am Wohnorte des Bezogenen oder an einem ande
 
 Trägt ein Wechsel Unterschriften von Personen, die eine Wechselverbindlichkeit nicht eingehen können, gefälschte Unterschriften, Unterschriften erdichteter Personen oder Unterschriften, die aus irgendeinem anderen Grunde für die Personen, die unterschrieben haben oder mit deren Namen unterschrieben worden ist, keine Verbindlichkeit begründen, so hat dies auf die Gültigkeit der übrigen Unterschriften keinen Einfluss.
 
-###### 8. Unterschrift ohne <br>Ermächtigung
+###### 8. Unterschrift ohne Ermächtigung
 
 ###### Art. 998
 
@@ -13318,7 +13334,7 @@ Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Hä
 
 ###### 8. Wirkung <br>der Annahme
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1018
 
@@ -13368,7 +13384,7 @@ Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Hä
 
 ##### V. Verfall
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 1023
 
@@ -13658,7 +13674,7 @@ Bei dem Rückgriff nach einer Teilannahme kann derjenige, der den nicht angenomm
 
 ###### 7. Präjudizierung
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1050
 
@@ -14023,7 +14039,7 @@ Weder gesetzliche noch richterliche Respekttage werden anerkannt.
 
 ###### 2. Form und <br>Fristen der Wechselerklärungen
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1087
 
@@ -14047,7 +14063,7 @@ Die Fristen für die Ausübung der Rückgriffsrechte werden für alle Wechselver
 
 ###### 3. Wirkung <br>der Wechselerklärungen
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1090
 
@@ -14372,7 +14388,7 @@ Der Bezogene, der einen durch Indossament übertragbaren Check einlöst, ist ver
 
 ###### 2. Verrechnungscheck
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1125
 
@@ -14505,7 +14521,7 @@ Bei der Berechnung der in diesem Gesetz vorgesehenen Fristen wird der Tag, an de
 
 <sup>2</sup> Ist nach diesem Recht der Check im Hinblick auf die Person des Bezogenen nichtig, so sind gleichwohl die Verpflichtungen aus Unterschriften gültig, die in Ländern auf den Check gesetzt worden sind, deren Recht die Nichtigkeit aus einem solchen Grunde nicht vorsieht.
 
-###### 2. Form und <br>Fristen der Checkerklärungen
+###### 2. Form und Fristen der Checkerklärungen
 
 ###### Art. 1139
 
@@ -14585,7 +14601,7 @@ Vorbehalten bleiben die besondern Bestimmungen über den Postcheck.
 
 #### Sechster Abschnitt: <br>Wechselähnliche und andere Ordrepapiere
 
-##### A. Im <br>Allgemeinen
+##### A. Im Allgemeinen
 
 ###### I. Voraussetzungen
 
@@ -14605,7 +14621,7 @@ Ein Wertpapier gilt als Ordrepapier, wenn es an Ordre lautet oder vom Gesetze al
 
 ###### I. Anweisungen an Ordre
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 1147
 
@@ -14732,7 +14748,7 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 ###### II. Befugnisse
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 1159
 
@@ -14752,7 +14768,7 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 <sup>3</sup> Der Vertreter ist zu solchen Verhandlungen einzuladen und hat Anspruch auf rechtzeitige Mitteilung der für die Verhandlungen massgebenden Grundlagen.
 
-###### 3. Bei pfandgesicherten <br>Anleihen
+###### 3. Bei pfandgesicherten Anleihen
 
 ###### Art. 1161
 
@@ -14782,7 +14798,7 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 ##### C. Gläubigerversammlung
 
-###### I. Im <br>Allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 1164
 
@@ -14796,7 +14812,7 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 ###### II. Einberufung
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 1165
 
@@ -14892,7 +14908,7 @@ Der Bundesrat erlässt die Vorschriften über die Einberufung der Gläubigervers
 
 ###### 2. Beschränkungen
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1173
 
@@ -14918,7 +14934,7 @@ Ein Antrag auf Ergreifung der in Artikel 1170 genannten Massnahmen darf vom Schu
 
 ###### 3. Genehmigung
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 1176
 
@@ -15307,10 +15323,10 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 - 4. Artikel 4, 8 Absätze 1, 2 und 5, 9 und 19 des Bundesgesetzes vom 12. Dezember 1940[^art_6-3] über die Heimarbeit,
 - 5. das Bundesgesetz vom 13. Juni 1941[^art_6-4] über das Anstellungsverhältnis der Handelsreisenden,
 - 6. das Bundesgesetz vom 1. April 1949[^art_6-5] über die Beschränkung der Kündigung von Anstellungsverhältnissen bei Militärdienst,
-- 7. Artikel 96 und 97 des Landwirtschaftsgesetzes vom 3. Oktober 1951[^art_6-6]
-- 8. Artikel 32 des Bundesgesetzes vom 25. September 1952[^art_6-7] über die Erwerbsausfallentschädigung an Wehrpflichtige (Erwerbsersatzordnung),
-- 9. Artikel 19 des Bundesgesetzes vom 28. September 1956[^art_6-8] über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen,
-- 10. Artikel 49 des Zivilschutzgesetzes[^art_6-9]
+- 7. Artikel 96 und 97 des Landwirtschaftsgesetzes vom 3. Oktober 1951[^art_6-6],
+- 8. Artikel 32 des Bundesgesetzes vom 25. September 1952[^art_6-7] <br>über die Erwerbsausfallentschädigung an Wehrpflichtige (Erwerbsersatzordnung),
+- 9. Artikel 19 des Bundesgesetzes vom 28. September 1956[^art_6-8] <br>über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen,
+- 10. Artikel 49 des Zivilschutzgesetzes[^art_6-9],
 - 11. Artikel 20 Absatz 2 und 59 des Bundesgesetzes vom 20. September 1963[^art_6-10] über die Berufsbildung,
 - 12. Artikel 64 und 72 Absatz 2 Buchstabe *a* des Arbeitsgesetzes vom 13. März 1964[^art_6-11].
 
@@ -15411,7 +15427,7 @@ Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-5] finden auch A
 
 ### B. Anpassung <br>alter Gesellschaften an das neue Recht
 
-#### I. Im <br>Allgemeinen
+#### I. Im Allgemeinen
 
 ##### Art. 2
 
@@ -15585,7 +15601,7 @@ Der Schlusstitel des Zivilgesetzbuches[^art_1-6] gilt für dieses Gesetz.
 
 ### B. Anpassung an das neue Recht
 
-#### I. Im <br>Allgemeinen
+#### I. Im Allgemeinen
 
 ##### Art. 2
 
@@ -15725,37 +15741,11 @@ Der Bundesrat bestimmt das Inkrafttreten.
 
 Inhaltsverzeichnis
 
+A. Haft- und Reugeld Art. 158
+
+E. Rechte an Erfindungen und Designs Art. 332
+
 [^schlussbestimmungen_zum_zweiten_abschnit-2]: Dieser Art. hat heute eine neue Fassung.
 [^schlussbestimmungen_zum_zweiten_abschnit-3]: [BS 10 454; AS 1949 I 791 Ziff. II 2, II 1665, 1950 II 963, 1953 509. AS 1955 1107 Art. 80 Bst. *c*]
 [^schlussbestimmungen_zum_zweiten_abschnit-4]: Für den Text dieser Bestimmungen siehe AS 1949 I 791.
 [^schlussbestimmungen_zum_zweiten_abschnit-5]: [AS 34 231, 35 297, 36 623 893]
-
-### *I. Ausstellung und Form des gezogenen Wechsels*
-
-### *II. Indossament*
-
-### *III. Annahme*
-
-### *IV. Wechselbürgschaft*
-
-### *V. Verfall*
-
-### *VI. Zahlung*
-
-### *VII. Rückgriff mangels Annahme und mangels Zahlung*
-
-### *VIII. Übergang der Deckung*
-
-IX. Ehreneintritt
-
-### *X. Ausfertigung mehrerer Stücke eines Wechsels (Duplikate),* <br>*Wechselabschriften (Wechselkopien)*
-
-### *XI. Änderungen des Wechsels*
-
-### *XII. Verjährung*
-
-### *XIII. Kraftloserklärung*
-
-### *XIV. Allgemeine Vorschriften*
-
-### *XV. Geltungsbereich der Gesetze*
