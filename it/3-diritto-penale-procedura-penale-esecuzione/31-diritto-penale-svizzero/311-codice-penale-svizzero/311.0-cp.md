@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20050201/it"
-version_date: "2005-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20060101/it"
+version_date: "2006-01-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 28  dicembre 2004)
+del 21 dicembre 1937 (Stato 27  dicembre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -2850,9 +2850,15 @@ Chiunque incita pubblicamente all’odio o alla discriminazione contro una perso
 
 chiunque propaga pubblicamente un’ideologia intesa a discreditare o calunniare sistematicamente i membri di una razza, etnia o religione;
 
-chiunque, nel medesimo intento, organizza o incoraggia azioni di propaganda o vi partecipa; chiunque, mediante parole, scritti, immagini, gesti, vie di fatto o in modo comunque lesivo della dignità umana, discredita o discrimina una persona o un gruppo di persone per la loro razza, etnia o religione, o che, per le medesime ragioni, disconosce, minimizza grossolanamente o cerca di giustificare il genocidio o altri crimini contro l’umanità; chiunque rifiuta ad una persona o a un gruppo di persone, per la loro razza, etnia o religione, un servizio da lui offerto e destinato al pubblico,
+chiunque, nel medesimo intento, organizza o incoraggia azioni di propaganda o vi partecipa;
+
+chiunque, pubblicamente, mediante parole, scritti, immagini, gesti, vie di fatto o in modo comunque lesivo della dignità umana, discredita o discrimina una persona o un gruppo di persone per la loro razza, etnia o religione o, per le medesime ragioni, disconosce, minimizza grossolanamente o cerca di giustificare il genocidio o altri crimini contro l’umanità;[^art_261-1]
+
+chiunque rifiuta ad una persona o a un gruppo di persone, per la loro razza, etnia o religione, un servizio da lui offerto e destinato al pubblico,
 
 è punito con la detenzione o con la multa.
+
+[^art_261-1]: RU 2005 1165
 
 ### Turbamento della pace dei defunti
 
@@ -3494,7 +3500,7 @@ sono puniti con la reclusione sino a cinque anni o con la detenzione
 
 ### Atti non punibili
 
-#### Art. 317<sup>bis 230</sup>
+#### Art. 317<sup>bis 231</sup>
 
 <sup>1</sup> Non è punibile giusta gli articoli 251, 252, 255 e 317 colui che, con l’approvazione del giudice, allestisce, altera o utilizza, nel quadro di un’inchiesta mascherata, documenti atti a costituire o conservare la sua identità fittizia.
 
@@ -3596,13 +3602,13 @@ La rivelazione del segreto è punibile anche dopo la cessazione dell’esercizio
 
 ### Mancata opposizione a una pubblicazione punibile
 
-#### Art. 322<sup>bis 235</sup>
+#### Art. 322<sup>bis 236</sup>
 
 Chiunque, in quanto responsabile giusta l’articolo 27 capoversi 2 e 3, intenzionalmente non impedisce una pubblicazione con la quale è commesso un reato è punito con la detenzione o con la multa. Se ha agito per negligenza, la pena è dell’arresto o della multa.
 
-## Titolo diciannovesimo:[^titolo_diciannovesimo_236-1]
+## Titolo diciannovesimo:[^titolo_diciannovesimo_237-1]
 
-[^titolo_diciannovesimo_236-1]: Introdotto dal n. I 1 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121 1125; FF 1999 4721). 
+[^titolo_diciannovesimo_237-1]: Introdotto dal n. I 1 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121 1125; FF 1999 4721). 
 
 ## Della corruzione
 
@@ -3650,9 +3656,9 @@ Chiunque offre, promette o procura un indebito vantaggio a un membro di un’aut
 
 <sup>3.</sup> Sono equiparati a pubblici ufficiali i privati che adempiono compiti pubblici.
 
-## Titolo ventesimo:[^titolo_ventesimo_237-1]
+## Titolo ventesimo:[^titolo_ventesimo_238-1]
 
-[^titolo_ventesimo_237-1]: Originariamente tit. diciannovesimo.
+[^titolo_ventesimo_238-1]: Originariamente tit. diciannovesimo.
 
 ## Delle contravvenzioni a disposizioni del diritto federale
 
@@ -3700,7 +3706,7 @@ chiunque intenzionalmente o per negligenza non ottempera all’obbligo imposto d
 
 ### Infrazioni alle disposizioni sulla protezione dei conduttori di locali d’abitazione e commerciali
 
-#### Art. 325<sup>bis 244</sup>
+#### Art. 325<sup>bis 245</sup>
 
 Chiunque, minacciando svantaggi, segnatamente lo scioglimento successivo del rapporto di locazione, impedisce o tenta di impedire il conduttore a contestare pigioni od altre pretese del locatore,
 
@@ -3730,7 +3736,7 @@ di dirigente effettivo di una persona giuridica o di una società, senza esserne
 
 ### 2. Nel caso dell’articolo 325bis
 
-#### Art. 326<sup>bis 247</sup>
+#### Art. 326<sup>bis 248</sup>
 
 <sup>1</sup> Se una delle infrazioni previste nell’articolo 325<sup>bis</sup> è commessa nella gestione degli affari di una persona giuridica, di una società in nome collettivo o in accomandita o di una ditta individuale, o altrimenti nell’esercizio di incombenze d’affari o di servizio per terze persone, le disposizioni penali si applicano alle persone fisiche che l’hanno commessa.
 
@@ -3929,7 +3935,7 @@ i crimini e i delitti politici che sono causa o consequenza di torbidi tali da r
 
 #### Indagini in caso di criminalità organizzata, finanziamento del terrorismo  e
 
-##### Art. 340<sup>bis 263</sup>
+##### Art. 340<sup>bis 264</sup>
 
 <sup>1</sup> Sono inoltre sottoposti alla giurisdizione federale i reati previsti negli articoli 260<sup>ter</sup>, 260<sup>quinquies</sup>, 305<sup>bis</sup>, 305<sup>ter</sup> e 322<sup>ter</sup>–322<sup>septies</sup>, nonché i crimini commessi da un’organizzazione criminale ai sensi dell’articolo 260<sup>ter</sup>, a condizione che i reati: [^art_340-8] a. siano stati commessi prevalentemente all’estero; oppure
 
@@ -4023,7 +4029,7 @@ Se ai diversi reati è comminata la medesima pena, sono competenti le autorità 
 
 #### Foro in caso di confisca indipendente
 
-##### Art. 350<sup>bis 271</sup>
+##### Art. 350<sup>bis 272</sup>
 
 <sup>1</sup> Le confische indipendenti dalla punibilità di una data persona sono eseguite nel luogo in cui si trovano gli oggetti o i valori patrimoniali da confiscare.
 
@@ -4031,9 +4037,9 @@ Se ai diversi reati è comminata la medesima pena, sono competenti le autorità 
 
 #### Contestazioni sul foro
 
-##### Art. 351<sup>272</sup>
+##### Art. 351<sup>273</sup>
 
-Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il Tribunale penale federale designa il Cantone cui spetta il diritto e il dovere di perseguire e di giudicare.<sup>273</sup>
+Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il Tribunale penale federale designa il Cantone cui spetta il diritto e il dovere di perseguire e di giudicare.<sup>274</sup>
 
 #### 2a. Assistenza in materia di
 
@@ -4116,7 +4122,7 @@ Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il
 
 ##### Protezione dei dati
 
-###### Art. 351<sup>quinquies 283</sup>
+###### Art. 351<sup>quinquies 284</sup>
 
 <sup>1</sup> Lo scambio di informazioni di polizia criminale è retto dai principi della legge federale del 20 marzo 1981[^art_351-10] sull’assistenza internazionale in materia penale nonché dagli statuti e regolamenti d’INTERPOL dichiarati applicabili dal Consiglio federale.
 
@@ -4283,9 +4289,9 @@ L’autorità istruttoria, se accerta che oggetti pornografici (art. 197 n. 3) s
 [^art_358-1]: Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992 (RU 1992 1670 1677; FF 1985 II 901). 
 [^art_358-2]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). 
 
-## Titolo quarto<sup>bis</sup>:[^titolo_quartobis_301-1]
+## Titolo quarto<sup>bis</sup>:[^titolo_quartobis_302-1]
 
-[^titolo_quartobis_301-1]: Introdotto dal n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901). 
+[^titolo_quartobis_302-1]: Introdotto dal n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901). 
 
 ## Dell’avviso concernente i reati commessi contro minorenni
 
@@ -4608,7 +4614,7 @@ Se la persona sottoposta è espulsa dal Cantone di esecuzione, l’espulsione è
 
 ## Titolo nono: Degli stabilimenti
 
-### 1. Stabilimenti. Obbligo dei
+### 1. Stabilimenti. Obbligo dei Cantoni di istituirli
 
 #### Art. 382[^art_382-1]
 
@@ -4634,7 +4640,7 @@ I Cantoni possono conchiudere intese con stabilimenti privati, purché quest’u
 
 [^art_384-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474). 
 
-### 2. Locali e stabilimenti per la carcerazione di adolescenti
+### 2. Locali e stabilimenti per la
 
 #### Art. 385[^art_385-1]
 
@@ -4644,9 +4650,10 @@ I Cantoni devono provvedere affinché siano disponibili locali o stabilimenti ad
 
 ### 3. e 4. ...
 
-#### Art. 386 a 390[^art_386-1]
+#### Art. 386[^art_386-1] a 390[^art_386-2]
 
-[^art_386-1]: Abrogati dall’art. 7 cpv. 2 della LF del 6 ott. 1966 sui sussidi federali agli stabilimenti penitenziari e alle case di educazione [RU 1967 32]. 
+[^art_386-1]: Per il testo del nuovo art. 386, entrato in vigore anticipatamente, vedi alla fine del presente testo. A motivo dell’entrata in vigore anticipata, non è possibile inserire correttamente questa disposizione nella sistematica del CP attualmente in vigore. 
+[^art_386-2]: Abrogati dall’art. 7 cpv. 2 della LF del 6 ott. 1966 sui sussidi federali agli stabilimenti penitenziari e alle case di educazione [RU 1967 32]. 
 
 ### 5. Vigilanza cantonale
 
@@ -4746,7 +4753,10 @@ I Cantoni devono prevedere la revisione del processo a favore del condannato con
 
 - a. il Codice penale federale del 4 febbraio 1853[^art_398-1]; la legge federale del 30 luglio 1859[^art_398-2] sugli arruolamenti e sull’entrata in servizio militare estero; il decreto federale del 5 giugno 1902[^art_398-3] concernente la revisione dell’articolo 67 del Codice penale federale; la legge federale del 30 marzo 1906[^art_398-4] che completa il Codice penale federale in quanto riguarda i delitti anarchici; la legge dell’8 ottobre 1936[^art_398-5] per reprimere fatti diretti a menomare l’indipendenza della Confederazione;
 - b. la legge federale del 24 luglio 1852[^art_398-6] sulla estradizione di delinquenti od imputati; la legge federale del 2 febbraio 1872[^art_398-7] in complemento della legge d’estradizione; il concordato dell’8 giugno 1809 e dell’8 luglio 1818 relativo ai connotati, processure, arresti ed estradizioni di delinquenti o accusati, alle spese che ne risultano, agli interrogatori ed alla avocazione di testimoni in affari criminali, ed alla restituzione degli effetti rubati;
-- c. l’articolo 25 numero 3 della legge federale dell’11 aprile 1889[^art_398-8] sulla esecuzione e sul fallimento; d. la legge federale del 1° luglio 1922[^art_398-9] concernente la commutazione della multa in prigionia e tutte le disposizioni delle altre leggi federali concernenti la commutazione delle multe;
+
+c. l’articolo 25 numero 3 della legge federale dell’11 aprile 1889[^art_398-8] sulla esecuzione e sul fallimento;
+
+d. la legge federale del 1° luglio 1922[^art_398-9] concernente la commutazione della multa in prigionia e tutte le disposizioni delle altre leggi federali concernenti la commutazione delle multe;
 
 e. gli articoli 55 a 59 della legge federale del 24 giugno 1902[^art_398-10] concernente gli impianti elettrici a corrente forte e a corrente debole;
 
@@ -4762,10 +4772,8 @@ k. nella legge federale del 2 ottobre 1924[^art_398-15] sul servizio delle poste
 
 l. la legge federale del 19 dicembre 1924[^art_398-16] concernente l’uso delittuoso di materie esplosive e di gas velenosi;
 
-m. la legge federale del 30 settembre 1925[^art_398-17] concernente la repressione della tratta delle donne e dei fanciulli e la repressione della circolazione e del traffico delle pubblicazioni oscene;
-
-n. gli articoli 13 a 18, 23 a 25, e 27 della legge federale del 3 giugno 1931[^art_398-18] sulle monete;
-
+- m. la legge federale del 30 settembre 1925[^art_398-17] concernente la repressione della tratta delle donne e dei fanciulli e la repressione della circolazione e del traffico delle pubblicazioni oscene;
+- n. gli articoli 13 a 18, 23 a 25, e 27 della legge federale del 3 giugno 1931[^art_398-18] sulle monete;
 - o. gli articoli 9, 10 numeri 1 e 4, 19, 20, 21, 27 capoverso 2[^art_398-19], 71, 72, 260, 261, 262 capoversi 1 e 2, 263 capoversi 1, 2 e 4, 327 a 330 e 335 a 338 della legge federale del 15 giugno 1934[^art_398-20] sulla procedura penale;
 - p. gli articoli 1 a 7 del decreto federale del 21 giugno 1935[^art_398-21] per garantire la sicurezza della Confederazione.
 
@@ -4808,9 +4816,7 @@ Con l’attuazione del presente Codice, le disposizioni qui appresso della legis
 
 - d. l’articolo 262 capoverso 3 della legge federale del 15 giugno 1934[^art_399-4] sulla procedura penale sarà del tenore seguente:
 
-…
-
-- e. l’articolo 263 capoverso 3 della legge federale del 15 giugno 1934[^art_399-5] sulla procedura penale sarà del tenore seguente:
+... e. l’articolo 263 capoverso 3 della legge federale del 15 giugno 1934[^art_399-5] sulla procedura penale sarà del tenore seguente:
 
 …
 
@@ -4828,7 +4834,7 @@ Con l’attuazione del presente Codice, le disposizioni qui appresso della legis
 
 <sup>2</sup> Sono però riservate le disposizioni di diritto penale dei Cantoni sopra materie che il presente Codice ha espressamente riservate alla legislazione cantonale.
 
-#### Art. 400<sup>bis 377</sup>
+#### Art. 400<sup>bis 379</sup>
 
 ### Attuazione del Codice
 
@@ -4842,13 +4848,13 @@ Con l’attuazione del presente Codice, le disposizioni qui appresso della legis
 
 II
 
-La riforma degli stabilimenti, resa necessaria dalla presente legge[^disposizioni_finali_della_modificazione_-2], deve essere eseguita dai Cantoni il più presto possibile, e in ogni caso entro dieci anni dall’entrata in vigore delle disposizioni modificate. Per gli istituti di cui all’articolo 93<sup>ter</sup> CP, il termine è di dodici anni al massimo. Il Consiglio federale prenderà le disposizioni necessarie per il periodo transitorio.[^disposizioni_finali_della_modificazione_-3]
-
-III
+La riforma degli stabilimenti, resa necessaria dalla presente legge[^disposizioni_finali_della_modificazione_-2], deve essere eseguita dai Cantoni il più presto possibile, e in ogni caso entro dieci anni dall’entrata in vigore delle disposizioni modificate. Per gli istituti di cui all’articolo 93<sup>ter</sup> CP, il termine è di dodici anni al massimo. Il Consiglio federale prenderà le disposizioni necessarie per il periodo transitorio.[^disposizioni_finali_della_modificazione_-3] III
 
 1\.  Il rapporto tra le nuove disposizioni e il diritto vigente si determina secondo le norme sancite negli articoli 336 lettera e, 337 e 338.
 
-2\.  L’articolo 100<sup>bis</sup> numero 4 ha effetto soltanto fino all’istituzione di uno stabilimento chiuso d’educazione al lavoro. 3.  Gli effetti che la legislazione federale e cantonale connetteva finora alla privazione dei diritti civici non valgono in materia di ineleggibilità (art. 51).
+2\.  L’articolo 100<sup>bis</sup> numero 4 ha effetto soltanto fino all’istituzione di uno stabilimento chiuso d’educazione al lavoro.
+
+3\.  Gli effetti che la legislazione federale e cantonale connetteva finora alla privazione dei diritti civici non valgono in materia di ineleggibilità (art. 51).
 
 L’articolo 1 della legge federale del 29 aprile 1920[^disposizioni_finali_della_modificazione_-4] sugli effetti di diritto pubblico del pignoramento infruttuoso e del fallimento è modificato come segue: ...
 
@@ -4861,6 +4867,24 @@ Gli effetti delle privazioni dei diritti civici pronunciate in sentenze anterior
 [^disposizioni_finali_della_modificazione_-3]: Nuovo testo giusta il n. I del DF del 7 ott. 1983, in vigore fino al 31 dic. 1985 (RU 1983 1346; FF 1983 III 309). 
 [^disposizioni_finali_della_modificazione_-4]: [CS 3 70, 1971 n. III 3, 1986 II 4. RU 1995 1227 all. n. 7]
 [^disposizioni_finali_della_modificazione_-5]: RS 312.0. La modificazione qui appresso è inserita nella L menzionata
+
+## Tenore del nuovo art. 386 giusta la modifica del 13 dicembre 2002[^tenore_del_nuovo_art_386_giusta_la_modif-1] 
+
+[^tenore_del_nuovo_art_386_giusta_la_modif-1]: FF 2002 7351
+
+### 1. Misure preventive
+
+#### Art. 386[^art_386-3]
+
+<sup>1</sup> La Confederazione può prendere misure di informazione, di educazione o altre misure intese a evitare i reati e a prevenire la criminalità.
+
+<sup>2</sup> Può sostenere progetti che perseguono gli obiettivi del capoverso 1.
+
+<sup>3</sup> Può partecipare a organizzazioni che eseguono misure ai sensi del capoverso 1 oppure istituire e sostenere simili organizzazioni.
+
+<sup>4</sup> Il Consiglio federale disciplina il contenuto, gli obiettivi e il genere delle misure preventive.
+
+[^art_386-3]: In vigore dal 1° gen. 2006 giusta l'O del 2 dic. 2005 (RU 2005 5723).
 
 ## Indice
 
@@ -5920,3 +5944,7 @@ Abrogazione di leggi cantonali Art. 400
 Art. 400<sup>bis</sup>
 
 Attuazione del Codice Art. 401
+
+## Disposizioni finali della modificazione del 18 marzo 1971 Tenore del nuovo art. 386 giusta la modifica del 13 dicembre 2002 
+
+- 1. Misure preventive Art. 386

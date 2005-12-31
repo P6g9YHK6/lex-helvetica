@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20050201/fr"
-version_date: "2005-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20060101/fr"
+version_date: "2006-01-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 28 décembre 2004)
+du 21 décembre 1937 (Etat le 27 décembre 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1572,11 +1572,11 @@ Il ne sera pas tenu compte de la récidive si, au moment de la contravention, il
 
 Pour les contraventions, l’action pénale se prescrira par trois ans, la peine par deux ans.
 
-Définitions légales
-
 [^art_109-1]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986 2988; FF 2002 2512 1579).
 
-##### Art. 110
+### Définitions légales
+
+#### Art. 110
 
 Dans le présent code, les termes ci-après sont pris dans le sens suivant:
 
@@ -4287,9 +4287,9 @@ sera, sur plainte du locataire, puni des arrêts ou de l’amende.
 
 #### Personnes <br>morales, <br>sociétés commerciales et <br>entreprises <br>individuelles
 
-#### 1. En cas des <br>art. 323 à 325
+##### 1. En cas des <br>art. 323 à 325
 
-##### Art. 326[^art_326-1]
+###### Art. 326[^art_326-1]
 
 Celui qui aura agi en qualité
 
@@ -4303,9 +4303,9 @@ sera punissable en vertu des art. 323 à 325, même si ceux-ci subordonnent la p
 
 [^art_326-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290 2309; FF 1991 II 933).
 
-#### 2. En cas de l’art. 325bis
+##### 2. En cas de l’art. 325bis
 
-##### Art. 326bis[^art_326bis-1]
+###### Art. 326bis[^art_326bis-1]
 
 <sup>1</sup> Si l’une des infractions prévues à l’art. 325bis est commise dans la gestion d’une personne morale, d’une société en nom collectif, d’une société en commandite ou d’une entreprise individuelle, ou de quelque autre manière dans l’exercice d’une activité pour un tiers, les dispositions pénales sont applicables aux personnes physiques qui ont commis l’infraction.
 
@@ -4315,9 +4315,9 @@ sera punissable en vertu des art. 323 à 325, même si ceux-ci subordonnent la p
 
 [^art_326bis-1]: Introduit par le ch. II art. 4 de la LF du 15 déc. 1989 modifiant le CO (bail à loyer et bail à ferme), en vigueur depuis le 1er juillet 1990 (RS 220 in fine, disp. fin. tit. VIII et VIIIbis).
 
-##### Contravention aux dispositions concernant les raisons de <br>commerce
+#### Contravention aux dispositions concernant les raisons de <br>commerce
 
-###### Art. 326ter[^art_326ter-1]
+##### Art. 326ter[^art_326ter-1]
 
 Celui qui, pour désigner une entreprise inscrite au registre du commerce, aura utilisé une dénomination non conforme à cette inscription et de nature à induire en erreur,
 
@@ -4329,21 +4329,21 @@ sera puni des arrêts ou de l’amende.
 
 [^art_326ter-1]: Introduit par le ch. I de la LF du 17 juin 1994 (RO 1994 2290; FF 1991 II 933). Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301).
 
-##### Faux renseignements émanant d’une institution de prévoyance en faveur du <br>personnel
+#### Faux renseignements émanant d’une institution de prévoyance en faveur du <br>personnel
 
-###### Art. 326quater[^art_326quater-1]
+##### Art. 326quater[^art_326quater-1]
 
 Celui qui, en sa qualité d’organe d’une institution de prévoyance en faveur du personnel, est tenu légalement de renseigner les bénéficiaires et les autorités de surveillance et ne le fait pas ou donne des renseignements contraires à la vérité sera puni des arrêts ou de l’amende.
 
 [^art_326quater-1]: Introduit par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290 2309; FF 1991 II 933).
 
-###### Art. 327[^art_327-1]
+##### Art. 327[^art_327-1]
 
 [^art_327-1]: Abrogé par le ch. 3 de l’annexe à la LF du 22 déc. 1999 sur l’unité monétaire et les moyens de paiement (RS 941.10).
 
-##### Contrefaçon de valeurs postales sans dessein de faux
+#### Contrefaçon de valeurs postales sans dessein de faux
 
-###### Art. 328
+##### Art. 328
 
 1\. Celui qui, dans le dessein de les mettre en circulation comme fac-similés, aura contrefait des valeurs postales suisses ou étrangères sans marquer chaque pièce d’un signe la désignant comme fac-similé,
 
@@ -4355,9 +4355,9 @@ sera puni des arrêts ou de l’amende.
 
 [^art_328-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
 
-##### Violation <br>de secrets <br>militaires
+#### Violation <br>de secrets <br>militaires
 
-###### Art. 329
+##### Art. 329
 
 1\. Celui qui, d’une manière illicite,
 
@@ -4369,21 +4369,21 @@ sera puni des arrêts ou de l’amende.
 
 2\. La tentative et la complicité sont punissables.
 
-##### Trafic <br>de matériel <br>séquestré ou <br>réquisitionné <br>par l’armée
+#### Trafic <br>de matériel <br>séquestré ou <br>réquisitionné <br>par l’armée
 
-###### Art. 330
+##### Art. 330
 
 Celui qui, d’une manière illicite, aura vendu ou acquis, donné ou reçu en gage, consommé, fait disparaître, détruit ou mis hors d’usage des objets séquestrés ou réquisitionnés par l’administration de l’armée dans l’intérêt de la défense nationale sera puni des arrêts pour un mois au plus ou de l’amende.
 
-##### Port indu <br>de l’uniforme militaire
+#### Port indu <br>de l’uniforme militaire
 
-###### Art. 331
+##### Art. 331
 
 Celui qui aura porté d’une manière illicite l’uniforme de l’armée suisse sera puni des arrêts pour huit jours au plus ou de l’amende.
 
-##### Défaut d’avis <br>en cas <br>de trouvaille
+#### Défaut d’avis <br>en cas <br>de trouvaille
 
-###### Art. 332[^art_332-1]
+##### Art. 332[^art_332-1]
 
 Celui qui n’aura pas donné l’avis prescrit aux art. 720, al. 2, 720*a*, et 725, al. 1, du code civil suisse[^art_332-2], sera puni de l’amende.
 
@@ -4596,7 +4596,7 @@ Le jugement des contraventions peut être attribué à une autorité administrat
 
 <sup>1</sup> Si l’infraction a été commise à l’étranger, ou s’il n’est pas possible de déterminer en quel lieu elle a été commise, l’autorité compétente est celle du lieu où l’auteur de l’infraction a sa résidence. S’il n’a pas de résidence en Suisse, l’autorité compétente est celle de son lieu d’origine. S’il n’a en Suisse ni résidence ni lieu d’origine, l’autorité compétente est celle du lieu où il a été arrêté.
 
-<sup>2</sup> Si la compétence ne peut être fondée sur aucun de ces fors, l’autorité compétente est celle du canton qui a provoque l’extradition. En pareil cas, le gouvernement du canton désigne l’autorité à laquelle appartient la compétence locale.
+<sup>2</sup> Si la compétence ne peut être fondée sur aucun de ces fors, l’autorité compétente est celle du canton qui a provoqué l’extradition. En pareil cas, le gouvernement du canton désigne l’autorité à laquelle appartient la compétence locale.
 
 ##### For en cas de participation
 
@@ -5253,7 +5253,7 @@ Les cantons prendront les mesures pour disposer de locaux ou d’établissements
 
 ##### Art. 386 à 390[^art_386-1]
 
-[^art_386-1]: Abrogés par l’art. 7 al. 2 de la LF du 6 oct. 1966 sur les subventions de la Confédération aux établissements servant à l’exécution des peines et mesures et aux maisons d’éducation [RO 1967 31].
+[^art_386-1]: Abrogés par l’art. 7 al. 2 de la LF du 6 oct. 1966 sur les subventions de la Confédération aux établissements servant à l’exécution des peines et mesures et aux maisons d’éducation [RO 1967 31]. Voir cependant l'art. 386 dans la version de la modification du 13 déc. 2002 à la fin du présent texte.
 
 #### 5. Surveillance cantonale
 
@@ -5433,11 +5433,13 @@ Dès l’entrée en vigueur du présent code, les dispositions ci-après de la l
 
 <sup>2</sup> Avant le 31 décembre 1940, les cantons soumettront à l’approbation du Conseil fédéral les lois d’application du présent code. Si un canton laisse passer ce terme, le Conseil fédéral rendra provisoirement, en son lieu et place, les ordonnances nécessaires et portera le fait à la connaissance de l’Assemblée fédérale.
 
-Dispositions finales de la modification du 18 mars 1971[^art_401-1]
+#### Dispositions finales de la modification du 18 mars 1971[^dispositions_finales_de_la_modification_-1]
+
+[^dispositions_finales_de_la_modification_-1]: LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1er janv. 1974 (RO 1973 1840).
 
 II
 
-La réforme des établissements nécessitée par le présent code[^art_401-2] sera opérée par les cantons dès que possible, mais au plus tard dans les dix ans à compter de l’entrée en vigueur des dispositions révisées. Pour les établissements au sens de l’art. 93ter du code pénal ce délai est de douze ans au plus. Le Conseil fédéral édictera les arrêtés nécessaires pour la période transitoire.[^art_401-3]
+La réforme des établissements nécessitée par le présent code[^dispositions_finales_de_la_modification_-2] sera opérée par les cantons dès que possible, mais au plus tard dans les dix ans à compter de l’entrée en vigueur des dispositions révisées. Pour les établissements au sens de l’art. 93ter du code pénal ce délai est de douze ans au plus. Le Conseil fédéral édictera les arrêtés nécessaires pour la période transitoire.[^dispositions_finales_de_la_modification_-3]
 
 III
 
@@ -5447,18 +5449,35 @@ III
 
 3\. Les effets attachés jusqu’ici par la législation de la Confédération et des cantons à la privation des droits civiques ne valent pas pour l’inéligibilité (art. 51).
 
-L’art. 1, al. 3, de la loi fédérale du 29 avril 1920 sur les conséquences de droit public de la saisie infructueuse et de la faillite[^art_401-4] est abrogé.
+L’art. 1, al. 3, de la loi fédérale du 29 avril 1920 sur les conséquences de droit public de la saisie infructueuse et de la faillite[^dispositions_finales_de_la_modification_-4] est abrogé.
 
 Les privations des droits civiques prononcées dans des jugements antérieurs cessent leurs effets avec l’entrée en vigueur de la présente loi en tant qu’elles ne concernent pas l’éligibilité à la charge de membre d’une autorité ou à une fonction.
 
-4\. L’art. 241, al. 1, de la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_401-5] est modifié comme il suit:
+4\. L’art. 241, al. 1, de la loi fédérale du 15 juin 1934 sur la procédure pénale[^dispositions_finales_de_la_modification_-5] est modifié comme il suit:
 
 …
 
+[^dispositions_finales_de_la_modification_-2]: LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1er janv. 1974 (RO 1973 1840).
+[^dispositions_finales_de_la_modification_-3]: Nouvelle teneur selon le ch. I de l’AF du 7 oct. 1983, en vigueur jusqu’au 31 déc. 1985 (RO 1983 1346; FF 1983 III 417).
+[^dispositions_finales_de_la_modification_-4]: [RS 3 73; RO 1986 122 ch. II 4. RO 1995 1227 annexe ch. 7]
+[^dispositions_finales_de_la_modification_-5]: RS 312.0. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
+
+## Article 386 dans la teneur de la modification du <br>13 décembre 2002[^article_386_dans_la_teneur_de_la_modific-1]
+
+[^article_386_dans_la_teneur_de_la_modific-1]: FF 2002 7658
+
+### 1. Mesures préventives
+
+#### Art. 386[^art_386-2]
+
+<sup>1</sup> La Confédération peut prendre des mesures d’information et d’éducation ou d’autres mesures visant à éviter les infractions et à prévenir la délinquance.
+
+<sup>2</sup> Elle peut soutenir des projets visant le but mentionné à l’al. 1.
+
+<sup>3</sup> Elle peut s’engager auprès d’organisations qui mettent en œuvre des mesures prévues par l’al. 1 et soutenir ou créer de telles organisations.
+
+<sup>4</sup> Le Conseil fédéral arrête le contenu, les objectifs et les modalités des mesures préventives.
+
 Table des matières
 
-[^art_401-1]: LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1er janv. 1974 (RO 1973 1840).
-[^art_401-2]: LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1er janv. 1974 (RO 1973 1840).
-[^art_401-3]: Nouvelle teneur selon le ch. I de l’AF du 7 oct. 1983, en vigueur jusqu’au 31 déc. 1985 (RO 1983 1346; FF 1983 III 417).
-[^art_401-4]: [RS 3 73; RO 1986 122 ch. II 4. RO 1995 1227 annexe ch. 7]
-[^art_401-5]: RS 312.0. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
+[^art_386-2]: En vigueur depuis le 1er janv. 2006 (RO 2005 5723).

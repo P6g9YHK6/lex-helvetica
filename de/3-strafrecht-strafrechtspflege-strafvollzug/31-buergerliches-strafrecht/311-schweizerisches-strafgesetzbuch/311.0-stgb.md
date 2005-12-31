@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20050201/de"
-version_date: "2005-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20060101/de"
+version_date: "2006-01-01"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937  (Stand am 28. Dezember 2004)
+vom 21. Dezember 1937  (Stand am 27. Dezember 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -3180,19 +3180,7 @@ Wer die Bevölkerung durch Androhen oder Vorspiegeln einer Gefahr für Leib, Leb
 
 <sup>1</sup> Mit Zuchthaus bis zu fünf Jahren oder mit Gefängnis wird bestraft, wer planmässig konkrete technische oder organisatorische Vorkehrungen trifft, deren Art und Umfang zeigen, dass er sich anschickt, eine der folgenden strafbaren Handlungen auszuführen:
 
-Art. 111 Vorsätzliche Tötung
-
-Art. 112 Mord Art. 122 Schwere Körperverletzung
-
-Art. 140 Raub
-
-Art. 183 Freiheitsberaubung und Entführung
-
-Art. 185 Geiselnahme
-
-Art. 221 Brandstiftung
-
-Art. 264 Völkermord.[^art_260-2]
+Art. 111 Vorsätzliche Tötung Art. 112 Mord Art. 122 Schwere Körperverletzung Art. 140 Raub Art. 183 Freiheitsberaubung und Entführung Art. 185 Geiselnahme Art. 221 Brandstiftung Art. 264 Völkermord.[^art_260-2]
 
 <sup>2</sup> Führt der Täter aus eigenem Antrieb die Vorbereitungshandlung nicht zu Ende, so bleibt er straflos.
 
@@ -5055,7 +5043,7 @@ Die Kantone können mit Privatanstalten, die den Anforderungen dieses Gesetzes e
 
 [^art_384-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561). 
 
-#### 2. Räume und Anstalten für die Einschliessung Jugendlicher
+#### 2. Räume und Anstalten für die
 
 ##### Art. 385[^art_385-1]
 
@@ -5063,9 +5051,11 @@ Die Kantone sorgen dafür, dass für die Einschliessung Jugendlicher (Art. 95) g
 
 [^art_385-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974 (AS 1971 777 807, 1973 1840; BBl 1965 I 561). 
 
+#### 3.–4. ...
+
 ##### Art. 386–390[^art_386-1]
 
-[^art_386-1]: Aufgehoben durch Art. 7 Abs. 2 des BG vom 6. Okt. 1966 über Bundesbeiträge an Strafvollzugs- und Erziehungsanstalten [AS 1967 29]. 
+[^art_386-1]: Aufgehoben durch Art. 7 Abs. 2 des BG vom 6. Okt. 1966 über Bundesbeiträge an Strafvollzugs- und Erziehungsanstalten [AS 1967 29]. Siehe jedoch Art. 386 in der Fassung der Änd. vom 13. Dez. 2002  (Allg. Teil StGB) am Schluss dieses Textes. Diese Bestimmung lässt sich – bedingt durch die vorzeitige Inkraftsetzung – nicht korrekt in die Systematik des geltenden StGB integrieren. 
 
 #### 5. Aufsicht der Kantone
 
@@ -5136,8 +5126,7 @@ Die Kantone haben gegenüber Urteilen, die auf Grund dieses oder eines andern Bu
 
 - a. den Vollzug von Gesamtstrafen, Zusatzstrafen und mehreren gleichzeitig vollziehbaren Einzelstrafen und Massnahmen,
 - b. die Übernahme des Vollzuges von Strafen und Massnahmen durch einen andern Kanton,
-- c. die Beteiligung des Heimat- und Wohnkantons an den Kosten des Vollzuges von Strafen und Massnahmen,
-- d. das Vorgehen, wenn ein Täter zwischen der Begehung der Tat und der Beurteilung oder während des Vollzuges einer Strafe oder Massnahme von einer Altersstufe in eine andere übertritt, sowie wenn die strafbaren Handlungen in verschiedenen Altersstufen verübt wurden,
+- c. die Beteiligung des Heimat- und Wohnkantons an den Kosten des Vollzuges von Strafen und Massnahmen, d. das Vorgehen, wenn ein Täter zwischen der Begehung der Tat und der Beurteilung oder während des Vollzuges einer Strafe oder Massnahme von einer Altersstufe in eine andere übertritt, sowie wenn die strafbaren Handlungen in verschiedenen Altersstufen verübt wurden,
 - e. den tageweisen Vollzug von Haftstrafen und Einschliessungsstrafen von nicht mehr als zwei Wochen, sowie den Vollzug von Einschliessungsstrafen in besondern Lagern und ähnlichen Einrichtungen,
 - f. den Vollzug der Haftstrafen und Einschliessungsstrafen in der Form, dass der Verurteilte nur die Freizeit und die Nacht in der Anstalt zu verbringen hat,
 - g. den Vollzug von Strafen und Massnahmen an kranken gebrechlichen und betagten Personen,
@@ -5180,10 +5169,9 @@ g. Artikel 30 und 32 des Bundesgesetzes vom 24. Juni 1909[^art_398-12] über Mas
 
 h. Artikel 66–71 des Bundesgesetzes vom 7. April 1921[^art_398-13] über die Schweizerische Nationalbank;
 
-i. in Artikel 38 Absatz 3 des Bundesgesetzes vom 14. Oktober 1922[^art_398-14] betreffend den Telegrafen- und Telefonverkehr, die Worte: «und der Kantone»;
+i. in Artikel 38 Absatz 3 des Bundesgesetzes vom 14. Oktober 1922[^art_398-14] betreffend den Telegrafen- und Telefonverkehr, die Worte: «und der Kantone»; k. vom Bundesgesetz vom 2. Oktober 1924[^art_398-15] betreffend den Postverkehr, Artikel 56 Absatz 1; Artikel 58, soweit er Postwertzeichen betrifft; Artikel 62 Ziffer 1 Absatz 4; in Artikel 63 die Worte: «und der Kantone»;
 
-k. vom Bundesgesetz vom 2. Oktober 1924[^art_398-15] betreffend den Postverkehr, Artikel 56 Absatz 1; Artikel 58, soweit er Postwertzeichen betrifft; Artikel 62 Ziffer 1 Absatz 4; in Artikel 63 die Worte: «und der Kantone»; l. das Bundesgesetz vom 19. Dezember 1924[^art_398-16] betreffend den verbrecherischen Gebrauch von Sprengstoffen und giftigen Gasen;
-
+- l. das Bundesgesetz vom 19. Dezember 1924[^art_398-16] betreffend den verbrecherischen Gebrauch von Sprengstoffen und giftigen Gasen;
 - m. das Bundesgesetz vom 30. September 1925[^art_398-17] betreffend Bestrafung des Frauen- und Kinderhandels sowie der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen;
 - n. Artikel 13–18, 23–25 und 27 des Bundesgesetzes vom 3. Juni 1931[^art_398-18] über das Münzwesen;
 - o. Artikel 9, 10 Ziffern 1 und 4, Artikel 19–21, 27 Absatz 2[^art_398-19], Artikel 71, 72, 260, 261, 262 Absätze 1 und 2, Artikel 263 Absätze 1, 2 und 4, Artikel 327–330, 335–338 des Bundesstrafrechtspflegegesetzes[^art_398-20];
@@ -5262,7 +5250,9 @@ Mit dem Inkrafttreten dieses Gesetzes werden die nachstehenden Bestimmungen des 
 
 II[^schlussbestimmungen_der_änderung_vom_18_-2]
 
-Die nach diesem Gesetz erforderliche Anstaltsreform[^schlussbestimmungen_der_änderung_vom_18_-3] ist von den Kantonen so bald als möglich, spätestens jedoch innert zehn Jahren nach Inkrafttreten der revidierten Bestimmungen durchzuführen. Für Heime und Anstalten nach Artikel 93<sup>ter</sup> des Gesetzes beträgt diese Frist längstens zwölf Jahre. Der Bundesrat trifft in der Zwischenzeit die nötigen Anordnungen. III
+Die nach diesem Gesetz erforderliche Anstaltsreform[^schlussbestimmungen_der_änderung_vom_18_-3] ist von den Kantonen so bald als möglich, spätestens jedoch innert zehn Jahren nach Inkrafttreten der revidierten Bestimmungen durchzuführen. Für Heime und Anstalten nach Artikel 93<sup>ter</sup> des Gesetzes beträgt diese Frist längstens zwölf Jahre. Der Bundesrat trifft in der Zwischenzeit die nötigen Anordnungen.
+
+III
 
 1\. Das Verhältnis der neuen Bestimmungen zum bisherigen Recht bestimmt sich nach den Regeln der Artikel 336 Buchstabe e, 337 und 338.
 
@@ -5285,6 +5275,24 @@ Die Folgen der in früheren Urteilen ausgesprochenen Einstellungen in der bürge
 [^schlussbestimmungen_der_änderung_vom_18_-3]: BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561) und für die Art. 49 Ziff. 4 Abs. 2, 82-99, 370, 372, 373, 379 Ziff. 1 Abs. 2, 385 und 391 in Kraft seit 1. Jan. 1974 (AS 1973 1840). 
 [^schlussbestimmungen_der_änderung_vom_18_-4]: [BS 3 78; AS 1986 122 Ziff. II 4. AS 1995 1227 Anhang Ziff. 7]
 [^schlussbestimmungen_der_änderung_vom_18_-5]: SR 312.0
+
+##### Artikel 386 in der Fassung der Änderung vom 13. Dezember 2002[^art_386-2] 
+
+[^art_386-2]: BBl 2002 8240
+
+##### 1. Präventionsmassnahmen
+
+###### Art. 386[^art_386-3]
+
+<sup>1</sup> Der Bund kann Aufklärungs-, Erziehungs- und weitere Massnahmen ergreifen, die darauf hinzielen, Straftaten zu verhindern und der Kriminalität vorzubeugen.
+
+<sup>2</sup> Er kann Projekte unterstützen, die das unter Absatz 1 erwähnte Ziel haben.
+
+<sup>3</sup> Er kann sich an Organisationen beteiligen, welche Massnahmen im Sinne von Absatz 1 durchführen, oder derartige Organisationen schaffen und unterstützen.
+
+<sup>4</sup> Der Bundesrat regelt Inhalt, Ziele und Art der Präventionsmassnahmen.
+
+[^art_386-3]: In Kraft seit 1. Jan. 2006 gemäss V vom 2. Dez. 2005 (AS 2005 5723).
 
 #### Inhaltsverzeichnis
 
@@ -5347,8 +5355,9 @@ Anstiftung Art. 24
 
 Gehilfenschaft Art. 25
 
-Persönliche Verhältnisse Art. 26 6. Strafbarkeit der Medien Art. 27 Art. 27<sup>bis</sup> Quellenschutz
+Persönliche Verhältnisse Art. 26
 
+- 6. Strafbarkeit der Medien Art. 27 Art. 27<sup>bis</sup> Quellenschutz
 - 7. Strafantrag.
 
 Antragsrecht Art. 28
@@ -5413,9 +5422,9 @@ Verbindung mit Freiheitsstrafe Art. 50
 
 Amtsunfähigkeit Art. 51
 
-Aufgehoben Art. 52 Entziehung der elterlichen Gewalt und der Vormundschaft Art. 53
+Aufgehoben Art. 52
 
-Verbot, einen Beruf, ein Gewerbe oder ein Handelsgeschäft auszuüben Art. 54
+Entziehung der elterlichen Gewalt und der Vormundschaft Art. 53 Verbot, einen Beruf, ein Gewerbe oder ein Handelsgeschäft auszuüben Art. 54
 
 Landesverweisung Art. 55
 
@@ -5603,9 +5612,9 @@ Aufgehoben Art. 121
 
 - 3. Körperverletzung.
 
-Schwere Körperverletzung Art. 122 Einfache Körperverletzung Art. 123
+Schwere Körperverletzung Art. 122
 
-Aufgehoben Art. 124
+Einfache Körperverletzung Art. 123 Aufgehoben Art. 124
 
 Fahrlässige Körperverletzung Art. 125
 
@@ -5665,9 +5674,9 @@ Herstellen und Inverkehrbringen von Materialien zur Art. 150<sup>bis</sup> unbef
 
 Arglistige Vermögensschädigung Art. 151
 
-Unwahre Angaben über kaufmännische Gewerbe Art. 152 Unwahre Angaben gegenüber Handelsregisterbehörden Art. 153
+Unwahre Angaben über kaufmännische Gewerbe Art. 152
 
-Aufgehoben Art. 154
+Unwahre Angaben gegenüber Handelsregisterbehörden Art. 153 Aufgehoben Art. 154
 
 Warenfälschung Art. 155
 
@@ -5783,9 +5792,7 @@ Menschenhandel Art. 196
 
 Sexuelle Belästigungen Art. 198
 
-Unzulässige Ausübung der Prostitution Art. 199
-
-- 6. Gemeinsame Begehung Art. 200
+Unzulässige Ausübung der Prostitution Art. 199 6. Gemeinsame Begehung Art. 200
 
 Aufgehoben Art. 201–212
 
@@ -6281,3 +6288,7 @@ Aufhebung kantonalen Rechts Art. 400 Art. 400<sup>bis</sup> Aufgehoben
 Inkrafttreten dieses Gesetzes Art. 401
 
 #### Schlussbestimmungen der Änderung vom 8. März 1971
+
+##### Artikel 386 in der Fassung der Änderung vom 13. Dezember 2002 
+
+- 1. Präventionsmassnahmen Art. 386
