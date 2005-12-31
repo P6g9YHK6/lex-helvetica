@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20050601/de"
-version_date: "2005-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20060101/de"
+version_date: "2006-01-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 17. Mai 2005)
+vom 10. Dezember 1907 (Stand am 27. Dezember 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -142,7 +142,7 @@ Wer handlungsfähig ist, hat die Fähigkeit, durch seine Handlungen Rechte und P
 
 ###### 2. Voraussetzungen
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 13
 
@@ -170,7 +170,7 @@ Urteilsfähig im Sinne dieses Gesetzes ist ein jeder, dem nicht wegen seines Kin
 
 ###### III. Handlungsunfähigkeit
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 17
 
@@ -463,7 +463,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 ###### 2. Beweismittel
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 33
 
@@ -479,7 +479,7 @@ Der Tod einer Person kann, auch wenn niemand die Leiche gesehen hat, als erwiese
 
 ###### III. Verschollenerklärung
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 35
 
@@ -765,7 +765,9 @@ Der Wohnsitz der juristischen Personen befindet sich, wenn ihre Statuten es nich
 
 <sup>2</sup> Das Vermögen ist dem bisherigen Zwecke möglichst entsprechend zu verwenden.
 
-<sup>3</sup> Wird eine juristische Person wegen Verfolgung unsittlicher oder widerrechtlicher Zwecke gerichtlich aufgehoben, so fällt das Vermögen an das Gemeinwesen, auch wenn etwas anderes bestimmt worden ist.
+<sup>3</sup> Wird eine juristische Person wegen Verfolgung unsittlicher oder widerrechtlicher Zwecke aufgehoben, so fällt das Vermögen an das Gemeinwesen, auch wenn etwas anderes bestimmt worden ist.[^art_57-1]
+
+[^art_57-1]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
 
 ###### II. Liquidation
 
@@ -965,7 +967,7 @@ Ist der Verein im Handelsregister eingetragen, so hat der Vorstand oder das Geri
 
 ##### A. Errichtung
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 80
 
@@ -975,9 +977,14 @@ Zur Errichtung einer Stiftung bedarf es der Widmung eines Vermögens für einen 
 
 ###### Art. 81
 
-<sup>1</sup> Die Errichtung erfolgt in der Form einer öffentlichen Urkunde oder durch letztwillige Verfügung.
+<sup>1</sup> Die Stiftung wird durch eine öffentliche Urkunde oder durch eine Verfügung von Todes wegen errichtet.[^art_81-1]
 
 <sup>2</sup> Die Eintragung in das Handelsregister erfolgt auf Grund der Stiftungsurkunde und nötigenfalls nach Anordnung der Aufsichtsbehörde unter Angabe der Mitglieder der Verwaltung.
+
+<sup>3</sup> Die Behörde, welche die Verfügung von Todes wegen eröffnet, teilt dem Handelsregisterführer die Errichtung der Stiftung mit.[^art_81-2]
+
+[^art_81-1]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+[^art_81-2]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
 
 ###### III. Anfechtung
 
@@ -987,13 +994,51 @@ Eine Stiftung kann von den Erben oder den Gläubigern des Stifters gleich einer 
 
 ##### B. Organisation
 
-###### Art. 83
+###### I. Im <br>Allgemeinen
+
+###### Art. 83[^art_83-1]
 
 <sup>1</sup> Die Organe der Stiftung und die Art der Verwaltung werden durch die Stiftungsurkunde festgestellt.
 
-<sup>2</sup> Ist die vorgesehene Organisation nicht genügend, so hat die Aufsichtsbehörde die nötigen Verfügungen zu treffen.
+<sup>2</sup> Ist die vorgesehene Organisation nicht genügend, fehlt der Stiftung eines der vorgeschriebenen Organe oder ist eines dieser Organe nicht rechtmässig zusammengesetzt, so ergreift die Aufsichtsbehörde die erforderlichen Massnahmen. Sie kann insbesondere:
 
-<sup>3</sup> Können diese nicht zweckdienlich getroffen werden, so hat die Aufsichtsbehörde das Vermögen, sofern der Stifter keinen Einspruch erhebt oder nicht eine Bestimmung der Stiftungsurkunde ausdrücklich entgegensteht, einer andern Stiftung mit möglichst gleichartigem Zwecke zuzuwenden.
+- 1. der Stiftung eine Frist zur Herstellung des rechtmässigen Zustandes setzen;
+- 2. das fehlende Organ oder einen Sachwalter ernennen.
+
+<sup>3</sup> Kann eine zweckdienliche Organisation der Stiftung nicht gewährleistet werden, so wendet die Aufsichtsbehörde das Vermögen einer anderen Stiftung mit möglichst gleichartigem Zweck zu.
+
+<sup>4</sup> Die Stiftung trägt die Kosten der Massnahmen.
+
+[^art_83-1]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+
+###### II. Revisionsstelle
+
+###### 1. Bezeichnung
+
+###### Art. 83*a*[^art_83a-1]
+
+<sup>1</sup> Das oberste Stiftungsorgan bezeichnet eine Revisionsstelle.
+
+<sup>2</sup> Die mit der Revision beauftragten Personen müssen von der Stiftung unabhängig sein. Sie dürfen insbesondere nicht:
+
+- 1. einem anderen Stiftungsorgan angehören;
+- 2. in einem Arbeitsverhältnis zur Stiftung stehen;
+- 3. enge verwandtschaftliche Beziehungen zu Mitgliedern von Stiftungsorganen haben;
+- 4. Destinatäre der Stiftung sein.
+
+<sup>3</sup> Der Bundesrat kann bestimmen, unter welchen Voraussetzungen die Stiftung ausnahmsweise einen besonders befähigten Revisor beiziehen muss.
+
+<sup>4</sup> Die Aufsichtsbehörde kann eine Stiftung von der Pflicht befreien, eine Revisionsstelle zu bezeichnen. Der Bundesrat legt die Voraussetzungen der Befreiung fest.
+
+[^art_83a-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+
+###### 2. Tätigkeit
+
+###### Art. 83*b*[^art_83b-1]
+
+Die Revisionsstelle prüft jährlich die Rechnungsführung und die Vermögenslage der Stiftung und erstellt einen Bericht zuhanden des obersten Stiftungsorgans.
+
+[^art_83b-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
 
 ##### C. Aufsicht
 
@@ -1001,27 +1046,82 @@ Eine Stiftung kann von den Erben oder den Gläubigern des Stifters gleich einer 
 
 <sup>1</sup> Die Stiftungen stehen unter der Aufsicht des Gemeinwesens (Bund, Kanton, Gemeinde), dem sie nach ihrer Bestimmung angehören.
 
+<sup>1bis</sup> Die Kantone können die ihren Gemeinden angehörenden Stiftungen der kantonalen Aufsichtsbehörde unterstellen.[^art_84-1]
+
 <sup>2</sup> Die Aufsichtsbehörde hat dafür zu sorgen, dass das Stiftungsvermögen seinen Zwecken gemäss verwendet wird.
+
+[^art_84-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+
+##### Cbis. Massnahmen bei Überschuldung und Zahlungsunfähigkeit
+
+###### Art. 84*a*[^art_84a-1]
+
+<sup>1</sup> Besteht begründete Besorgnis, dass die Stiftung überschuldet ist oder ihre Verbindlichkeiten längerfristig nicht mehr erfüllen kann, so stellt das oberste Stiftungsorgan auf Grund der Veräusserungswerte eine Zwischenbilanz auf und legt sie der Revisionsstelle zur Prüfung vor. Verfügt die Stiftung über keine Revisionsstelle, so legt das oberste Stiftungsorgan die Zwischenbilanz der Aufsichtsbehörde vor.
+
+<sup>2</sup> Stellt die Revisionsstelle fest, dass die Stiftung überschuldet ist oder ihre Verbindlichkeiten längerfristig nicht erfüllen kann, so legt sie die Zwischenbilanz der Aufsichtsbehörde vor.
+
+<sup>3</sup> Die Aufsichtsbehörde hält das oberste Stiftungsorgan zur Einleitung der erforderlichen Massnahmen an. Bleibt dieses untätig, so trifft die Aufsichtsbehörde die nötigen Massnahmen.
+
+<sup>4</sup> Nötigenfalls beantragt die Aufsichtsbehörde vollstreckungsrechtliche Massnahmen; die aktienrechtlichen Bestimmungen über die Eröffnung oder den Aufschub des Konkurses sind sinngemäss anwendbar.
+
+[^art_84a-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+
+##### Cter. Buch-führung
+
+###### Art. 84*b*[^art_84b-1]
+
+<sup>1</sup> Die Stiftung ist zur Buchführung verpflichtet. Die Bestimmungen des Obligationenrechts über die kaufmännische Buchführung sind sinngemäss anwendbar.
+
+<sup>2</sup> Betreibt die Stiftung ein nach kaufmännischer Art geführtes Gewerbe, so sind für die Rechnungslegung und für die Offenlegung der Jahresrechnung die Bestimmungen des Aktienrechts sinngemäss anwendbar.
+
+[^art_84b-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
 
 ##### D. Umwandlung <br>der Stiftung
 
-###### I. Änderung <br>der Organisation
+###### I. Änderung der <br>Organisation
 
-###### Art. 85
+###### Art. 85[^art_85-1]
 
-Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des Bundes steht, der Bundesrat[^art_85-1] darf auf Antrag der Aufsichtsbehörde und nach Anhörung des obersten Stiftungsorganes die Organisation der Stiftung abändern, wenn die Erhaltung des Vermögens oder die Wahrung des Zweckes der Stiftung die Abänderung dringend erheischt.
+Die zuständige Bundes- oder Kantonsbehörde kann auf Antrag der Aufsichtsbehörde und nach Anhörung des obersten Stiftungsorgans die Organisation der Stiftung ändern, wenn die Erhaltung des Vermögens oder die Wahrung des Stiftungszwecks die Änderung dringend erfordert.
 
-[^art_85-1]: Heute: das zuständige Dep. des BR (Art. 47 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 – SR 172.010). Gegen die Entscheide des Dep. sowie der kantonalen Aufsichtsbehörden ist die Verwaltungsgerichtsbeschwerde an das BGer zulässig (Art. 97 ff. OG – SR 173.110).
+[^art_85-1]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
 
-###### II. Änderung <br>des Zweckes
+###### II. Änderung <br>des Zwecks
+
+###### 1. Auf Antrag der Aufsichtsbehörde oder <br>des obersten Stiftungsorgans
 
 ###### Art. 86
 
-<sup>1</sup> Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des Bundes steht, der Bundesrat[^art_86-1] darf auf Antrag der Aufsichtsbehörde und nach Anhörung des obersten Stiftungsorganes den Zweck der Stiftung abändern, wenn ihr ursprünglicher Zweck eine ganz andere Bedeutung oder Wirkung erhalten hat, so dass die Stiftung dem Willen des Stifters offenbar entfremdet worden ist.
+<sup>1</sup> Die zuständige Bundes- oder Kantonsbehörde kann auf Antrag der Aufsichtsbehörde oder des obersten Stiftungsorgans den Zweck der Stiftung ändern, wenn deren ursprünglicher Zweck eine ganz andere Bedeutung oder Wirkung erhalten hat, so dass die Stiftung dem Willen des Stifters offenbar entfremdet worden ist.[^art_86-1]
 
 <sup>2</sup> Unter den gleichen Voraussetzungen können Auflagen oder Bedingungen, die den Stiftungszweck beeinträchtigen, aufgehoben oder abgeändert werden.
 
-[^art_86-1]: Heute: das zuständige Dep. des BR (Art. 47 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 – SR 172.010). Gegen die Entscheide des Dep. sowie der kantonalen Aufsichtsbehörden ist die Verwaltungsgerichtsbeschwerde an das BGer zulässig (Art. 97 ff. OG – SR 173.110).
+[^art_86-1]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+
+###### 2. Auf Antrag des Stifters oder auf Grund seiner Verfügung von Todes wegen
+
+###### Art. 86*a*[^art_86a-1]
+
+<sup>1</sup> Die zuständige Bundes- oder Kantonsbehörde ändert den Zweck einer Stiftung auf Antrag des Stifters oder auf Grund von dessen Verfügung von Todes wegen, wenn in der Stiftungsurkunde eine Zweckänderung vorbehalten worden ist und seit der Errichtung der Stiftung oder seit der letzten vom Stifter verlangten Änderung mindestens zehn Jahre verstrichen sind.
+
+<sup>2</sup> Verfolgt die Stiftung einen öffentlichen oder gemeinnützigen Zweck nach Artikel 56 Buchstabe g des Bundesgesetzes vom 14. Dezember 1990[^art_86a-2] über die direkte Bundessteuer, so muss der geänderte Zweck ebenfalls öffentlich oder gemeinnützig sein.
+
+<sup>3</sup> Das Recht auf Änderung des Stiftungszwecks ist unvererblich und unübertragbar. Ist der Stifter eine juristische Person, so erlischt dieses Recht spätestens 20 Jahre nach der Errichtung der Stiftung.
+
+<sup>4</sup> Haben mehrere Personen die Stiftung errichtet, so können sie die Änderung des Stiftungszwecks nur gemeinsam verlangen.
+
+<sup>5</sup> Die Behörde, welche die Verfügung von Todes wegen eröffnet, teilt der zuständigen Aufsichtsbehörde die Anordnung zur Änderung des Stiftungszwecks mit.
+
+[^art_86a-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+[^art_86a-2]: SR 642.11
+
+###### III. Unwesentliche <br>Änderungen der Stiftungsurkunde
+
+###### Art. 86*b*[^art_86b-1]
+
+Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentliche Änderungen der Stiftungsurkunde vornehmen, sofern dies aus triftigen sachlichen Gründen als geboten erscheint und keine Rechte Dritter beeinträchtigt.
+
+[^art_86b-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
 
 ##### E. Familienstiftungen und kirchliche <br>Stiftungen
 
@@ -1029,25 +1129,36 @@ Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des 
 
 <sup>1</sup> Die Familienstiftungen und die kirchlichen Stiftungen sind unter Vorbehalt des öffentlichen Rechtes der Aufsichtsbehörde nicht unterstellt.
 
+<sup>1bis</sup> Sie sind von der Pflicht befreit, eine Revisionsstelle zu bezeichnen.[^art_87-1]
+
 <sup>2</sup> Über Anstände privatrechtlicher Natur entscheidet das Gericht.
 
-##### F. Aufhebung
+[^art_87-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
 
-###### I. Von Gesetzes wegen und durch das Gericht
+##### F. Aufhebung und Löschung im Register
 
-###### Art. 88
+###### I. Aufhebung durch die zuständige Behörde
 
-<sup>1</sup> Die Aufhebung einer Stiftung erfolgt von Gesetzes wegen, sobald ihr Zweck unerreichbar geworden ist.
+###### Art. 88[^art_88-1]
 
-<sup>2</sup> Sie erfolgt durch das Gericht, wenn der Zweck der Stiftung widerrechtlich oder unsittlich geworden ist.
+<sup>1</sup> Die zuständige Bundes- oder Kantonsbehörde hebt die Stiftung auf Antrag oder von Amtes wegen auf, wenn:
 
-###### II. Klagerecht und Löschung <br>im Register
+- 1. deren Zweck unerreichbar geworden ist und die Stiftung durch eine Änderung der Stiftungsurkunde nicht aufrechterhalten werden kann; oder
+- 2. deren Zweck widerrechtlich oder unsittlich geworden ist.
 
-###### Art. 89
+<sup>2</sup> Familienstiftungen und kirchliche Stiftungen werden durch das Gericht aufgehoben.
 
-<sup>1</sup> Zur Klage berechtigt ist die Aufsichtsbehörde sowie jedermann, der ein Interesse hat.
+[^art_88-1]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
 
-<sup>2</sup> Die Aufhebung ist dem Registerführer behufs Löschung des Eintrages anzuzeigen.
+###### II. Antrags- und Klagerecht, Löschung <br>im Register
+
+###### Art. 89[^art_89-1]
+
+<sup>1</sup> Zur Antragsstellung oder zur Klage auf Aufhebung der Stiftung berechtigt ist jede Person, die ein Interesse hat.
+
+<sup>2</sup> Die Aufhebung ist dem Registerführer zur Löschung des Eintrags anzumelden.
+
+[^art_89-1]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
 
 ##### G. Personalfürsorgestiftungen
 
@@ -1153,16 +1264,15 @@ Die Ansprüche aus dem Verlöbnis verjähren mit Ablauf eines Jahres nach der Au
 
 ###### B. Ehehindernisse
 
-###### I. Verwandtschaft und <br>Stiefkindverhältnis
+###### I. Verwandtschaft
 
 ###### Art. 95
 
-<sup>1</sup> Die Eheschliessung ist verboten:
-
-- 1. zwischen Verwandten in gerader Linie sowie zwischen Geschwistern oder Halbgeschwistern, gleichgültig ob sie miteinander durch Abstammung oder durch Adoption verwandt sind;
-- 2. zwischen Stiefeltern und Stiefkindern; das Ehehindernis bleibt auch bestehen, wenn die Ehe, die das Stiefkindverhältnis begründet hat, für ungültig erklärt oder aufgelöst worden ist.
+<sup>1</sup> Die Eheschliessung ist zwischen Verwandten in gerader Linie sowie zwischen Geschwistern oder Halbgeschwistern, gleichgültig ob sie miteinander durch Abstammung oder durch Adoption verwandt sind, verboten.[^art_95-1]
 
 <sup>2</sup> Die Adoption hebt das Ehehindernis der Verwandtschaft zwischen dem Adoptivkind und seinen Nachkommen einerseits und seiner angestammten Familie anderseits nicht auf.
+
+[^art_95-1]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2006 (SR 211.231).
 
 ###### II. Frühere Ehe
 
@@ -1262,9 +1372,10 @@ Ein Ungültigkeitsgrund liegt vor, wenn:
 
 - 1. zur Zeit der Eheschliessung einer der Ehegatten[^art_105-1] bereits verheiratet ist und die frühere Ehe nicht durch Scheidung oder Tod des Partners aufgelöst worden ist;
 - 2. zur Zeit der Eheschliessung einer der Ehegatten nicht urteilsfähig ist und seither nicht wieder urteilsfähig geworden ist;
-- 3. die Eheschliessung infolge Verwandtschaft oder Stiefkindverhältnis unter den Ehegatten verboten ist.
+- 3. [^art_105-2] die Eheschliessung infolge Verwandtschaft unter den Ehegatten verboten ist.
 
 [^art_105-1]: Es handelt sich um einen feststehenden Rechtsbegriff, der sich auf Personen beider Geschlechter bezieht (im Gegensatz zu den Ausdrücken «Ehemann» und «Ehefrau»).
+[^art_105-2]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2006 (SR 211.231).
 
 ###### II. Klage
 
@@ -1699,7 +1810,7 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 ###### K. Rechtsmittel
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 148
 
@@ -1757,7 +1868,7 @@ Die Ehegatten bestimmen gemeinsam die eheliche Wohnung.
 
 ##### E. Unterhalt <br>der Familie
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 163
 
@@ -1806,7 +1917,7 @@ Bei der Wahl und Ausübung seines Berufes oder Gewerbes nimmt jeder Ehegatte auf
 
 ##### H. Rechtsgeschäfte der Ehegatten
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 168
 
@@ -1840,7 +1951,7 @@ Die Kantone sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten gemein
 
 ###### II. Gerichtliche Massnahmen
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 172
 
@@ -2062,7 +2173,7 @@ Tritt Gütertrennung ein, so gelten für die güterrechtliche Auseinandersetzung
 
 <sup>1</sup> Jeder Ehegatte kann jederzeit vom andern verlangen, dass er bei der Aufnahme eines Inventars ihrer Vermögenswerte mit öffentlicher Urkunde mitwirkt.
 
-<sup>2</sup> Ein solches Inventar wird als richtig vermutet, wenn es binnen eines Jahres seit Einbringen der Vemögenswerte errichtet wurde.
+<sup>2</sup> Ein solches Inventar wird als richtig vermutet, wenn es binnen eines Jahres seit Einbringen der Vermögenswerte errichtet wurde.
 
 ##### Zweiter Abschnitt: <br>Der ordentliche Güterstand der Errungenschaftsbeteiligung
 
@@ -2153,7 +2264,7 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 ###### II. Rücknahme von Vermögenswerten und <br>Regelung der Schulden
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 205
 
@@ -2222,7 +2333,7 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 
 ###### 2. Ertragswert
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 212
 
@@ -2260,7 +2371,7 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 
 ###### 2. Nach Vertrag
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 216
 
@@ -2268,7 +2379,7 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 
 <sup>2</sup> Solche Vereinbarungen dürfen die Pflichtteilsansprüche der nichtgemeinsamen Kinder und deren Nachkommen nicht beeinträchtigen.
 
-###### b. Bei Scheidung, Trennung, Ungültigerklärung der Ehe oder gerichtlicher Gütertrennung
+###### b. Bei Scheidung, Trennung, Ungültigerklärung der Ehe oder <br>gerichtlicher <br>Gütertrennung
 
 ###### Art. 217
 
@@ -2539,7 +2650,7 @@ Im Übrigen gelten die Bestimmungen über die Teilung von Miteigentum und die Du
 
 ###### A. Verwaltung, <br>Nutzung und <br>Verfügung
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 247
 
@@ -2937,7 +3048,7 @@ Von der Zustimmung eines Elternteils kann abgesehen werden,
 
 ###### C. Wirkung
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 267[^art_267-1]
 
@@ -2959,7 +3070,7 @@ Das unmündige Kind erhält anstelle seines bisherigen das Kantons- und Gemeinde
 
 ###### D. Verfahren
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 268[^art_268-1]
 
@@ -3215,7 +3326,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ###### III. Vorsorgliche Massregeln
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 281[^art_281-1]
 
@@ -3390,7 +3501,7 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 ###### A. Voraussetzungen
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 296[^art_296-1]
 
@@ -3414,7 +3525,7 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 ###### III. Unverheiratete Eltern
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 298[^art_298-1]
 
@@ -3454,7 +3565,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ###### B. Inhalt
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 301[^art_301-1]
 
@@ -3496,7 +3607,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ###### 1. Dritten <br>gegenüber
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 304[^art_304-1]
 
@@ -3547,7 +3658,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ###### II. Beistandschaft
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 308[^art_308-1]
 
@@ -3623,7 +3734,7 @@ Die Vormundschaftsbehörde entzieht die elterliche Sorge:
 
 ###### VI. Verfahren
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 314[^art_314-1]
 
@@ -3649,7 +3760,7 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 
 ###### VII. Zuständigkeit
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 315[^art_315-1]
 
@@ -3973,7 +4084,7 @@ Der Vertrag über die Begründung einer Gemeinderschaft bedarf zu seiner Gültig
 
 ###### 2. Leitung und <br>Vertretung
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 340
 
@@ -4073,7 +4184,7 @@ Die Aufhebung der Gemeinderschaft erfolgt:
 
 [^art_359-1]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
 
-###### A. Im Allgemeinen
+###### A. Im <br>Allgemeinen
 
 ###### Art. 360
 
@@ -4184,7 +4295,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 ###### C. Verfahren
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 373
 
@@ -4246,7 +4357,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 ###### A. Voraussetzungen
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 379
 
@@ -4490,7 +4601,7 @@ Die vormundschaftliche Behörde am Aufenthaltsort und die andern vom kantonalen 
 
 ###### E. Verfahren <br>in den <br>Kantonen
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 397*e*[^art_397e-1]
 
@@ -4586,7 +4697,7 @@ Findet sich in dem Vermögen ein Geschäft, ein Gewerbe od. dgl., so hat die Vor
 
 ###### 1. Bei Unmündigkeit
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 405
 
@@ -4606,7 +4717,7 @@ Findet sich in dem Vermögen ein Geschäft, ein Gewerbe od. dgl., so hat die Vor
 
 [^art_405a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
 
-###### 2. Bei Entmündigung
+###### 2. Bei <br>Entmündigung
 
 ###### Art. 406[^art_406-1]
 
@@ -4618,7 +4729,7 @@ Findet sich in dem Vermögen ein Geschäft, ein Gewerbe od. dgl., so hat die Vor
 
 ###### II. Vertretung
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 407
 
@@ -4708,7 +4819,7 @@ Der Vormund hat Anspruch auf eine Entschädigung, die aus dem Vermögen des Bevo
 
 ###### B. Inhalt der Beistandschaft
 
-###### I. Für ein einzelnes Geschäft
+###### I. Für ein <br>einzelnes Geschäft
 
 ###### Art. 418
 
@@ -4804,7 +4915,7 @@ Ist ein Geschäft ohne die vom Gesetze verlangte Zustimmung der zuständigen vor
 
 ##### Vierter Abschnitt: <br>Die Verantwortlichkeit der vormundschaftlichen Organe
 
-###### A. Im Allgemeinen
+###### A. Im <br>Allgemeinen
 
 ###### I. Vormund <br>und Behörden
 
@@ -4894,7 +5005,7 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 ###### II. Verfahren
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 434
 
@@ -4934,7 +5045,7 @@ Die Aufhebung einer auf eigenes Begehren des Bevormundeten angeordneten Vormunds
 
 ###### D. Im Falle <br>der Beistandschaft
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 439
 
@@ -5301,7 +5412,7 @@ Der Erblasser ist befugt, durch Verfügung von Todes wegen einem Erben den Pflic
 
 ##### Dritter Abschnitt: Die Verfügungsarten
 
-###### A. Im Allgemeinen
+###### A. Im <br>Allgemeinen
 
 ###### Art. 481
 
@@ -5471,7 +5582,7 @@ Ist der Erblasser zur Zeit der Eröffnung des Erbganges zahlungsunfähig, und we
 
 ###### I. Errichtung
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 498
 
@@ -5680,7 +5791,7 @@ Tritt für den Erblasser nach Errichtung einer Verfügung von Todes wegen eine B
 
 ###### II. Bei Formmangel
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 520
 
@@ -5712,7 +5823,7 @@ Liegt der Mangel einer eigenhändigen letztwilligen Verfügung darin, dass Jahr,
 
 ###### I. Voraussetzungen
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 522
 
@@ -5980,7 +6091,7 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 ##### Erster Abschnitt: Die Sicherungsmassregeln
 
-###### A. Im Allgemeinen
+###### A. Im <br>Allgemeinen
 
 ###### Art. 551
 
@@ -6015,7 +6126,7 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 ###### D. Erbschaftsverwaltung
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 554
 
@@ -6146,7 +6257,7 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 ###### 2. Befristung
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 567
 
@@ -6198,7 +6309,7 @@ Ist ein Inventar als Sicherungsmassregel aufgenommen worden, so beginnt die Fris
 
 ###### IV. Ausschlagung aller <br>nächsten Erben
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 573
 
@@ -6508,7 +6619,7 @@ Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterha
 
 ##### Zweiter Abschnitt: Die Teilungsart
 
-###### A. Im Allgemeinen
+###### A. Im <br>Allgemeinen
 
 ###### Art. 607
 
@@ -7110,7 +7221,7 @@ Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewer
 
 ###### 4. Bodenverschiebung
 
-###### a. im Allgemeinen
+###### a. im <br>Allgemeinen
 
 ###### Art. 660
 
@@ -7319,7 +7430,7 @@ Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreite
 
 ###### B. Beschränkungen
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 680
 
@@ -7365,7 +7476,7 @@ Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreite
 
 [^art_681b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
-###### 4. Im Miteigentums und im Baurechtsverhältnis
+###### 4. Im Miteigentums- und im Baurechtsverhältnis
 
 ###### Art. 682[^art_682-1]
 
@@ -7379,7 +7490,7 @@ Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreite
 [^art_682-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 [^art_682-3]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953).
 
-###### 5. Vorkaufsrecht an landwirtschaftlichen Gewerben und Grundstücken
+###### 5. Vorkaufsrecht an landwirtschaftlichen <br>Gewerben und Grundstücken
 
 ###### Art. 682*a*[^art_682a-1]
 
@@ -7554,7 +7665,7 @@ An die Kosten der Vorrichtungen zur Ausübung der nachbarrechtlichen Befugnisse 
 
 ###### V. Öffentlichrechtliche <br>Beschränkungen
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 702
 
@@ -7892,7 +8003,7 @@ Gegenstand des Fahrniseigentums sind die ihrer Natur nach beweglichen körperlic
 
 ###### 2. Eigentumsvorbehalt
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 715
 
@@ -8102,7 +8213,7 @@ Der Eigentümer ist befugt, auf seinem Grundstück zugunsten eines andern ihm ge
 
 ###### II. Untergang
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 734
 
@@ -8128,7 +8239,7 @@ Jede Grunddienstbarkeit geht unter mit der Löschung des Eintrages sowie mit dem
 
 ###### I. Umfang
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 737
 
@@ -8218,7 +8329,7 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 ###### II. Entstehung
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 746
 
@@ -8298,7 +8409,7 @@ Die Ersatzansprüche des Eigentümers wegen Veränderung oder Wertverminderung d
 
 ###### 1. Rechte des <br>Nutzniessers
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 755
 
@@ -8488,7 +8599,7 @@ Auf die Nutzniessung an Gegenständen, deren Nutzung in der Gewinnung von Bodenb
 
 ###### B. Wohnrecht
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 776
 
@@ -8696,7 +8807,7 @@ Wird eine Grundlast zum Zwecke der Sicherung einer Geldforderung begründet, so 
 
 ###### II. Untergang
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 786
 
@@ -9525,7 +9636,7 @@ Anleihensobligationen, die auf den Namen der Gläubiger oder auf den Inhaber lau
 
 ###### B. Ausgabe von Schuldbriefen <br>und Gülten <br>in Serien
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 876
 
@@ -9732,7 +9843,7 @@ Jede Abrede, wonach die Pfandsache dem Gläubiger, wenn er nicht befriedigt wird
 
 ##### Zweiter Abschnitt: <br>Das Pfandrecht an Forderungen und andern Rechten
 
-###### A. Im Allgemeinen
+###### A. Im <br>Allgemeinen
 
 ###### Art. 899
 
@@ -10108,7 +10219,7 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 ###### I. Bestand
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 942
 
@@ -10196,7 +10307,7 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 ###### 4. Verordnungen
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 949
 
@@ -10204,7 +10315,7 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 <sup>2</sup> Die Kantone sind ermächtigt, über die Eintragung der dinglichen Rechte an Grundstücken, die dem kantonalen Rechte unterstellt bleiben, besondere Vorschriften aufzustellen, die jedoch zu ihrer Gültigkeit der Genehmigung des Bundes bedürfen.
 
-###### b. Bei Führung <br>des Grundbuchs mittels Informatik
+###### b. Bei Führung <br>des Grundbuchs mittels <br>Informatik
 
 ###### Art. 949*a*[^art_949a-1]
 
@@ -10419,7 +10530,7 @@ Eine Vormerkung hindert die Eintragung eines im Rang nachgehenden Rechts nicht.
 
 ###### IV. Art der <br>Eintragung
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 967
 
@@ -10473,7 +10584,7 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 <sup>2</sup> Nicht veröffentlichen dürfen sie die Gegenleistung bei einer Erbteilung, einem Erbvorbezug, einem Ehevertrag oder einer güterrechtlichen Auseinandersetzung.
 
-[^art_970a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), (AS 1993 1404; BBl 1988 III 953). Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
+[^art_970a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), (AS 1993 1404; BBl 1988 III 953). Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
 
 ##### D. Wirkung
 
@@ -10487,7 +10598,7 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 ###### II. Bedeutung <br>der Eintragung
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 972
 
@@ -10597,7 +10708,7 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 ###### Art. 5
 
-<sup>1</sup> Die Handlungsfähigkeit wird in allen Fällen nach den Bestimmungen dieses Gesetzes Beurteilt.
+<sup>1</sup> Die Handlungsfähigkeit wird in allen Fällen nach den Bestimmungen dieses Gesetzes beurteilt.
 
 <sup>2</sup> Wer indessen nach dem bisherigen Recht zur Zeit des Inkrafttretens dieses Gesetzes handlungsfähig gewesen ist, nach den Bestimmungen des neuen Rechtes aber nicht handlungsfähig wäre, wird auch nach diesem Zeitpunkte als handlungsfähig anerkannt.
 
@@ -10719,7 +10830,7 @@ Für die güterrechtlichen Wirkungen der Ehen, die vor dem 1. Januar 1912 geschl
 
 ##### IIbis. Güterrecht der nach <br>1. Januar 1912 <br>geschlossenen Ehen
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 9*a*[^art_9a-1]
 
@@ -10785,7 +10896,7 @@ Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetrete
 
 ###### 5. Ehevertrag
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 10[^art_10-1]
 
@@ -11117,7 +11228,7 @@ Die vor dem Inkrafttreten dieses Gesetzes entstandenen Grunddienstbarkeiten blei
 
 ###### 5. Rechte und Pflichten aus <br>dem Grundpfand
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 26
 
@@ -11159,7 +11270,7 @@ Die Kündbarkeit der Pfandforderungen und die Übertragung der Pfandtitel werden
 
 ###### 8. Einschränkung nach dem <br>Schätzungswert
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 31
 
@@ -11175,7 +11286,7 @@ Die Kündbarkeit der Pfandforderungen und die Übertragung der Pfandtitel werden
 
 <sup>2</sup> Ausserdem bleiben sie bis zu ihrer Aufhebung durch die Kantone auch in Anwendung für die Errichtung vertragsmässiger Grundpfandverschreibungen auf ländlichen Grundstücken.
 
-###### 9. Gleichstellung bisheriger Pfandarten mit solchen des neuen Rechtes
+###### 9. Gleichstellung bisheriger <br>Pfandarten mit solchen des neuen Rechtes
 
 ###### Art. 33
 
@@ -11401,9 +11512,9 @@ Die Wasserrechtsverleihungen an öffentlichen Gewässern können, sobald sie auf
 
 #### F.–H.
 
-##### Art. 57[^art_57-1]
+##### Art. 57[^art_57-2]
 
-[^art_57-1]: Aufgehoben durch Art. 53 Abs. 1 Bst. b des BG vom 8. Nov. 1934 über die Banken und Sparkassen (SR 952.0).
+[^art_57-2]: Aufgehoben durch Art. 53 Abs. 1 Bst. b des BG vom 8. Nov. 1934 über die Banken und Sparkassen (SR 952.0).
 
 #### J. Schuldbetreibung <br>und Konkurs
 
@@ -11587,7 +11698,7 @@ Der Richter hat die Gütertrennung auf Begehren eines Gläubigers anzuordnen, we
 
 ###### I. Entstehung
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 190
 
@@ -11707,7 +11818,7 @@ Mit der Schätzung kann unter Beobachtung der Vorschriften über den Ehevertrag 
 
 ###### 2. Der Ehefrau
 
-###### a. Im Allgemeinen
+###### a. Im <br>Allgemeinen
 
 ###### Art. 203
 
@@ -11925,7 +12036,7 @@ Während der Dauer der Gütergemeinschaft geht die Zwangsvollstreckung für die 
 
 ###### IV. Ersatzforderungen
 
-###### 1. Im Allgemeinen
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 223
 
@@ -12126,7 +12237,7 @@ Bei der Teilung kann der überlebende Ehegatte verlangen, dass ihm auf Anrechnun
 
 ##### C. Haftung
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 243
 
@@ -12209,3 +12320,5 @@ Die Einkünfte und der Erwerb gehören dem Ehegatten, von dessen Vermögen oder 
 <sup>3</sup> Die Veröffentlichung der Eheverträge hat nur anzugeben, welchen Güterstand die Ehegatten gewählt haben.
 
 Inhaltsverzeichnis
+
+Erster Abschnitt: Die Grunddienstbarkeiten

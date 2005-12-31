@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20050601/fr"
-version_date: "2005-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20060101/fr"
+version_date: "2006-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 17 mai 2005)
+du 10 décembre 1907 (Etat le 27 décembre 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -248,7 +248,7 @@ Les actes de celui qui est incapable de discernement n’ont pas d’effet jurid
 
 [^art_25-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 
-###### d. Séjour <br>dans des établissements
+###### d. Séjour <br>dans des <br>établissements
 
 ###### Art. 26
 
@@ -754,7 +754,9 @@ Le domicile des personnes morales est, sauf disposition contraire des statuts, a
 
 <sup>2</sup> La destination primitive des biens sera maintenue dans la mesure du possible.
 
-<sup>3</sup> La dévolution au profit d’une corporation publique aura lieu, nonobstant toute autre disposition, si la personne morale est dissoute judiciairement parce que son but était illicite ou contraire aux mœurs.
+<sup>3</sup> La dévolution au profit d’une corporation publique aura lieu, nonobstant toute autre disposition, si la personne morale est dissoute parce que son but était illicite ou contraire aux mœurs.[^art_57-1]
+
+[^art_57-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 ###### II. Liquidation
 
@@ -880,9 +882,9 @@ La direction a le droit et le devoir de gérer les affaires de l’association e
 
 ###### Art. 71[^art_71-1]
 
-Les membres de l'association peuvent être tenus de verser des cotisations si les statuts le prévoient.
+Les membres de l’association peuvent être tenus de verser des cotisations si les statuts le prévoient.
 
-[^art_71-1]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004 (Fixation des cotisations des membres d'associations), en vigueur depuis le 1er juin 2005 (RO 2005 2117 2118; FF 2004 4529 4537).
+[^art_71-1]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004 (Fixation des cotisations des membres d’associations), en vigueur depuis le 1er juin 2005 (RO 2005 2117 2118; FF 2004 4529 4537).
 
 ###### III. Exclusion
 
@@ -920,7 +922,7 @@ Tout sociétaire est autorisé de par la loi à attaquer en justice, dans le moi
 
 Sauf disposition contraire des statuts, l’association répond seule de ses dettes, qui sont garanties par sa fortune sociale.
 
-[^art_75a-1]: Introduit par le ch. I de la LF du 17 déc. 2004 (Fixation des cotisations des membres d'associations), en vigueur depuis le 1er juin 2005 (RO 2005 2117 2118; FF 2004 4529 4537).
+[^art_75a-1]: Introduit par le ch. I de la LF du 17 déc. 2004 (Fixation des cotisations des membres d’associations), en vigueur depuis le 1er juin 2005 (RO 2005 2117 2118; FF 2004 4529 4537).
 
 ##### D. Dissolution
 
@@ -964,9 +966,14 @@ La fondation a pour objet l’affectation de biens en faveur d’un but spécial
 
 ###### Art. 81
 
-<sup>1</sup> La fondation est constituée par acte authentique ou par testament.
+<sup>1</sup> La fondation est constituée par acte authentique ou par disposition pour cause de mort.[^art_81-1]
 
 <sup>2</sup> L’inscription au registre du commerce s’opère à teneur de l’acte de fondation et, au besoin, suivant les instructions de l’autorité de surveillance; elle indique les noms des membres de la direction.
+
+<sup>3</sup> L’autorité qui procède à l’ouverture de la disposition pour cause de mort avise le préposé au registre du commerce de la constitution de la fondation.[^art_81-2]
+
+[^art_81-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+[^art_81-2]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 ###### III. Action <br>des héritiers <br>et créanciers
 
@@ -976,13 +983,51 @@ La fondation peut être attaquée, comme une donation, par les héritiers ou par
 
 ##### B. Organisation
 
-###### Art. 83
+###### I. En général
+
+###### Art. 83[^art_83-1]
 
 <sup>1</sup> L’acte de fondation indique les organes de celle-ci et le mode d’administration.
 
-<sup>2</sup> A défaut d’indications suffisantes, l’autorité de surveillance prend les mesures nécessaires.
+<sup>2</sup> Lorsque l’organisation prévue par l’acte de fondation n’est pas suffisante, que la fondation ne possède pas les organes prescrits ou qu’un de ces organes n’est pas composé conformément aux prescriptions, l’autorité de surveillance prend les mesures nécessaires. Elle peut notamment:
 
-<sup>3</sup> Lorsque la fondation ne peut être organisée conformément à son but, les biens sont remis par l’autorité de surveillance, si le fondateur ou une clause expresse de l’acte ne s’y oppose, à une autre fondation dont le but est aussi pareil que possible à celui qui avait été prévu.
+- 1. fixer un délai à la fondation pour se conformer aux dispositions légales;
+- 2. nommer l’organe qui fait défaut ou un commissaire.
+
+<sup>3</sup> Lorsque la fondation ne peut être organisée conformément à son but, l’autorité de surveillance remet les biens à une autre fondation dont le but se rapproche autant que possible de celui qui avait été prévu.
+
+<sup>4</sup> La fondation supporte les frais de ces mesures.
+
+[^art_83-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+
+###### II. Organe de révision
+
+###### 1. Désignation
+
+###### Art. 83*a*[^art_83a-1]
+
+<sup>1</sup> L’organe suprême de la fondation désigne un organe de révision.
+
+<sup>2</sup> Les personnes mandatées pour la révision doivent être indépendantes de la fondation. Elles ne peuvent en particulier:
+
+- 1. appartenir à un autre organe de la fondation;
+- 2. être liées à la fondation par des rapports de travail;
+- 3. avoir des liens de parenté étroits avec des membres des organes de la fondation;
+- 4. être bénéficiaires de la fondation.
+
+<sup>3</sup> Le Conseil fédéral peut déterminer à quelles conditions la fondation doit exceptionnellement faire appel à un réviseur particulièrement qualifié.
+
+<sup>4</sup> L’autorité de surveillance peut dispenser la fondation de l’obligation de désigner un organe de révision. Le Conseil fédéral fixe les conditions de la dispense.
+
+[^art_83a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+
+###### 2. Attributions
+
+###### Art. 83*b*[^art_83b-1]
+
+L’organe de révision vérifie annuellement la comptabilité et la situation patrimoniale de la fondation et établit un rapport à l’attention de l’organe suprême de celle-ci.
+
+[^art_83b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 ##### C. Surveillance
 
@@ -990,53 +1035,119 @@ La fondation peut être attaquée, comme une donation, par les héritiers ou par
 
 <sup>1</sup> Les fondations sont placées sous la surveillance de la corporation publique (Confédération, canton, commune) dont elles relèvent par leur but.
 
+<sup>1bis</sup> Les cantons peuvent soumettre les fondations dont la surveillance relève des communes au contrôle de l’autorité cantonale de surveillance.[^art_84-1]
+
 <sup>2</sup> L’autorité de surveillance pourvoit à ce que les biens des fondations soient employés conformément à leur destination.
+
+[^art_84-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+
+##### Cbis. Mesures <br>en cas de surendettement et <br>d’insolvabilité
+
+###### Art. 84*a*[^art_84a-1]
+
+<sup>1</sup> Si des raisons sérieuses laissent craindre que la fondation est surendettée ou qu’elle est insolvable à long terme, l’organe suprême de la fondation dresse un bilan intermédiaire fondé sur la valeur vénale des biens et le soumet pour examen à l’organe de révision. Si la fondation n’a pas d’organe de révision, l’organe suprême de la fondation soumet le bilan intermédiaire à l’autorité de surveillance
+
+<sup>2</sup> Si l’organe de révision constate que la fondation est surendettée ou qu’elle est insolvable à long terme, il remet le bilan intermédiaire à l’autorité de surveillance.
+
+<sup>3</sup> L’autorité de surveillance ordonne à l’organe suprême de la fondation de prendre les mesures nécessaires. S’il ne le fait pas, l’autorité de surveillance prend elle-même les mesures qui s’imposent.
+
+<sup>4</sup> Au besoin, l’autorité de surveillance demande que des mesures d’exécution forcée soient prises; les dispositions du droit des sociétés anonymes relatives à l’ouverture ou l’ajournement de la faillite sont applicables par analogie.
+
+[^art_84a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+
+##### Cter. Comptabilité
+
+###### Art. 84*b*[^art_84b-1]
+
+<sup>1</sup> La fondation doit tenir une comptabilité. Les dispositions du code des obligations relatives à la comptabilité commerciale sont applicables par analogie.
+
+<sup>2</sup> Lorsque la fondation exploite une industrie en la forme commerciale, les dispositions du droit de la société anonyme relatives à l’établissement des comptes et à leur publication sont applicables par analogie.
+
+[^art_84b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 ##### D. Modification
 
-###### I. De l’organisation
+###### I. De <br>l’organisation
 
-###### Art. 85
+###### Art. 85[^art_85-1]
 
-L’autorité cantonale compétente ou, si la fondation relève de la Confédération, le Conseil fédéral[^art_85-1] peut, sur la proposition de l’autorité de surveillance et après avoir entendu le pouvoir supérieur de la fondation, modifier l’organisation de celle-ci, lorsque cette mesure est absolument nécessaire pour conserver les biens ou pour maintenir le but du fondateur.
+L’autorité fédérale ou cantonale compétente peut, sur la proposition de l’autorité de surveillance et après avoir entendu l’organe suprême de la fondation, modifier l’organisation de celle-ci, lorsque cette mesure est absolument nécessaire pour conserver les biens ou pour maintenir le but de la fondation.
 
-[^art_85-1]: Actuellement «le département compétent du CF» (art. 47 de la LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration – RS 172.010). Le recours de droit administratif au TF est recevable contre les décisions du dép. et contre celles des autorités cantonales de surveillance (art. 97 ss OJ – RS 173.110).
+[^art_85-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 ###### II. Du but
 
+###### 1. Sur requête <br>de l’autorité de surveillance ou de l’organe suprême de la fondation
+
 ###### Art. 86
 
-<sup>1</sup> L’autorité cantonale compétente ou, si la fondation relève de la Confédération, le Conseil fédéral[^art_86-1] peut, sur la proposition de l’autorité de surveillance et après avoir entendu le pouvoir supérieur de la fondation, modifier le but de celle-ci, lorsque le caractère ou la portée du but primitif a varié au point que la fondation a manifestement cessé de répondre aux intentions du fondateur.
+<sup>1</sup> L’autorité fédérale ou cantonale compétente peut, sur requête de l’autorité de surveillance ou de l’organe suprême de la fondation, modifier le but de celle-ci, lorsque le caractère ou la portée du but primitif a varié au point que la fondation ne répond manifestement plus aux intentions du fondateur.[^art_86-1]
 
 <sup>2</sup> Peuvent être supprimées ou modifiées de la même manière et dans les mêmes circonstances les charges et conditions qui compromettent le but du fondateur.
 
-[^art_86-1]: Actuellement «le département compétent du CF» (art. 47 de la LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration – RS 172.010). Le recours de droit administratif au TF est recevable contre les décisions du dép. et contre celles des autorités cantonales de surveillance (art. 97 ss OJ – RS 173.110).
+[^art_86-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
-##### E. Fondations <br>de famille et fondations ecclésiastiques
+###### 2. Sur requête ou en raison d’une disposition pour cause de mort <br>du fondateur
+
+###### Art. 86*a*[^art_86a-1]
+
+<sup>1</sup> L’autorité fédérale ou cantonale compétente modifie, sur requête du fondateur ou en raison d’une disposition pour cause de mort prise par celui-ci, le but de la fondation lorsque l’acte de fondation réserve cette possibilité et que 10 ans au moins se sont écoulés depuis la constitution de la fondation ou depuis la dernière modification requise par le fondateur.
+
+<sup>2</sup> Si la fondation poursuit un but de service public ou d’utilité publique au sens de l’art. 56, let. g, de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^art_86a-2], le nouveau but doit demeurer un but de service public ou d’utilité publique.
+
+<sup>3</sup> Le droit d’exiger la modification du but est incessible et ne passe pas aux héritiers. Lorsque le fondateur est une personne morale, ce droit s’éteint au plus tard 20 ans après la constitution de la fondation.
+
+<sup>4</sup> Lorsque la fondation a été constituée par plusieurs fondateurs, ceux-ci doivent requérir la modification du but conjointement.
+
+<sup>5</sup> L’autorité qui procède à l’ouverture de la disposition pour cause de mort avise l’autorité de surveillance compétente de la disposition prévoyant la modification du but de la fondation.
+
+[^art_86a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+[^art_86a-2]: RS 642.11
+
+###### III. Modifications accessoires de l’acte de <br>fondation
+
+###### Art. 86*b*[^art_86b-1]
+
+L’autorité de surveillance peut, après avoir entendu l’organe suprême de la fondation, apporter des modifications accessoires à l’acte de fondation lorsque celles-ci sont commandées par des motifs objectivement justifiés et qu’elles ne lèsent pas les droits de tiers.
+
+[^art_86b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+
+##### E. Fondations <br>de famille et <br>fondations <br>ecclésiastiques
 
 ###### Art. 87
 
 <sup>1</sup> Sous réserve des règles du droit public, les fondations de famille et les fondations ecclésiastiques ne sont pas soumises au contrôle de l’autorité de surveillance.
 
+<sup>1bis</sup> Elles sont déliées de l’obligation de désigner un organe de révision.[^art_87-1]
+
 <sup>2</sup> Les contestations de droit privé sont tranchées par le juge.
 
-##### F. Dissolution
+[^art_87-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
-###### I. De par la loi <br>et par jugement
+##### F. Dissolution et radiation
 
-###### Art. 88
+###### I. Dissolution <br>par l’autorité compétente
 
-<sup>1</sup> La fondation est dissoute de plein droit lorsque son but a cessé d’être réalisable.
+###### Art. 88[^art_88-1]
 
-<sup>2</sup> La dissolution a lieu par jugement lorsque le but de la fondation est devenu illicite ou contraire aux mœurs.
+<sup>1</sup> L’autorité fédérale ou cantonale compétente prononce la dissolution de la fondation, sur requête ou d’office lorsque:
 
-###### II. Droit <br>de la requérir <br>et radiation
+- 1. le but de la fondation ne peut plus être atteint et que la fondation ne peut être maintenue par une modification de l’acte de fondation ou
+- 2. le but de la fondation est devenu illicite ou contraire aux mœurs.
 
-###### Art. 89
+<sup>2</sup> La dissolution de fondations de famille et de fondations ecclésiastiques est prononcée par le tribunal.
 
-<sup>1</sup> La dissolution peut être provoquée par l’autorité de surveillance et par tout intéressé.
+[^art_88-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
-<sup>2</sup> Elle est déclarée au préposé chargé de radier.
+###### II. Requête <br>et action en dissolution, radiation de l’inscription
+
+###### Art. 89[^art_89-1]
+
+<sup>1</sup> La requête ou l’action en dissolution de la fondation peut être intentée par toute personne intéressée.
+
+<sup>2</sup> La dissolution est communiquée au préposé au registre du commerce afin qu’il procède à la radiation de l’inscription.
+
+[^art_89-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 ##### G. Institutions <br>de prévoyance <br>en faveur du <br>personnel
 
@@ -1142,16 +1253,15 @@ Les actions découlant des fiançailles se prescrivent par un an à compter de l
 
 ###### B. Empêchements
 
-###### I. Lien de <br>parenté et lien d’alliance avec l’enfant du conjoint
+###### I. Lien de <br>parenté
 
 ###### Art. 95
 
-<sup>1</sup> Le mariage est prohibé:
-
-- 1. entre parents en ligne directe, ainsi qu’entre frères et sœurs germains, consanguins ou utérins, que la parenté repose sur la descendance ou sur l’adoption;
-- 2. entre alliés, dans le cas particulier du lien unissant une personne et l’enfant de son conjoint; l’empêchement subsiste lorsque le mariage dont résulte l’alliance a été annulé ou dissous.
+<sup>1</sup> Le mariage est prohibé entre parents en ligne directe, ainsi qu’entre frères et sœurs germains, consanguins ou utérins, que la parenté repose sur la descendance ou sur l’adoption.[^art_95-1]
 
 <sup>2</sup> L’adoption ne supprime pas l’empêchement résultant de la parenté qui existe entre l’adopté et ses descendants, d’une part, et sa famille naturelle, d’autre part.
+
+[^art_95-1]: Nouvelle teneur selon le ch. 8 de l'annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2006 (RS 211.231).
 
 ###### II. Mariage <br>antérieur
 
@@ -1251,7 +1361,9 @@ Le mariage doit être annulé:
 
 - 1. lorsqu’un des époux était déjà marié au moment de la célébration et que le précédent mariage n’a pas été dissous par le divorce ou par le décès de son conjoint;
 - 2. lorsqu’un des époux était incapable de discernement au moment de la célébration et qu’il n’a pas recouvré la capacité de discernement depuis lors;
-- 3. lorsque le mariage était prohibé en raison de la nature d’un lien de parenté ou d’alliance avec l’enfant du conjoint.
+- 3. [^art_105-1] lorsque le mariage était prohibé en raison de la nature d’un lien de parenté.
+
+[^art_105-1]: Nouvelle teneur selon le ch. 8 de l'annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2006 (RS 211.231).
 
 ###### II. Action
 
@@ -1304,7 +1416,7 @@ Les dispositions qui régissent la compétence et la procédure en cas de divorc
 
 ##### Chapitre premier: Des conditions du divorce
 
-###### A. Divorce sur requête commune
+###### A. Divorce sur requête <br>commune
 
 ###### I. Accord <br>complet
 
@@ -1326,15 +1438,15 @@ Les dispositions qui régissent la compétence et la procédure en cas de divorc
 
 <sup>3</sup> Chaque époux dépose des conclusions sur les effets du divorce qui n’ont pas fait l’objet d’un accord; le juge se prononce sur ces conclusions dans le jugement de divorce.
 
-###### III. Remplacement par une demande unilatérale
+###### III. Remplacement par une demande <br>unilatérale
 
 ###### Art. 113
 
 Lorsque le juge décide que les conditions du divorce sur requête commune ne sont pas remplies, il impartit à chaque époux un délai pour remplacer la requête par une demande unilatérale.
 
-###### B. Divorce sur demande unilatérale
+###### B. Divorce sur demande <br>unilatérale
 
-###### I. Après suspension de la vie commune
+###### I. Après <br>suspension de la vie commune
 
 ###### Art. 114[^art_114-1]
 
@@ -1350,7 +1462,7 @@ Un époux peut demander le divorce avant l’expiration du délai de deux ans, l
 
 [^art_115-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003 (délai de séparation en droit du divorce), en vigueur depuis le 1er juin 2004 (RO 2004 2161 2162; FF 2003 3490 5310).
 
-###### III. Consentement au divorce, demande reconventionnelle
+###### III. Consentement au divorce, demande <br>reconventionnelle
 
 ###### Art. 116
 
@@ -1566,7 +1678,7 @@ Le juge peut décider que la contribution d’entretien sera augmentée ou rédu
 
 <sup>2</sup> La demande d’un époux tendant au divorce ou à la modification du jugement de divorce est pendante à compter de l’ouverture de l’action.
 
-###### C. Mesures provisoires <br>pendant la procédure de divorce
+###### C. Mesures provisoires <br>pendant la <br>procédure de <br>divorce
 
 ###### Art. 137
 
@@ -4570,9 +4682,9 @@ Si des entreprises commerciales, industrielles ou autres font partie du patrimoi
 
 <sup>3</sup> La vente peut se faire exceptionnellement de gré à gré, avec l’approbation de l’autorité de surveillance.
 
-###### B. Soins personnels et représentation
+###### B. Soins <br>personnels et représentation
 
-###### I. Soins personnels
+###### I. Soins <br>personnels
 
 ###### 1. Mineurs
 
@@ -4795,7 +4907,7 @@ Les actes faits sans le consentement légalement requis de l’autorité de tute
 
 ###### A. En général
 
-###### I. Tuteur et autorités
+###### I. Tuteur et <br>autorités
 
 ###### Art. 426
 
@@ -4819,7 +4931,7 @@ Le tuteur et les membres des autorités de tutelle sont tenus d’observer, dans
 
 <sup>2</sup> Les membres responsables sont tenus chacun pour sa quote-part.
 
-###### II. Entre les <br>différents organes de la tutelle
+###### II. Entre les <br>différents <br>organes de la tutelle
 
 ###### Art. 429
 
@@ -5077,7 +5189,7 @@ Ce rapport et le compte final sont examinés et approuvés par les autorités de
 
 ##### A. Les parents
 
-###### I. Les descendants
+###### I. Les <br>descendants
 
 ###### Art. 457
 
@@ -5227,7 +5339,7 @@ La réserve est:
 [^art_473-2]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 269 270; FF 2001 1057 1901 1999).
 [^art_473-3]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 
-###### V. Calcul de la quotité disponible
+###### V. Calcul de la quotité <br>disponible
 
 ###### 1. Déduction des dettes
 
@@ -5342,7 +5454,7 @@ L’héritier réservataire peut être déshérité par disposition pour cause d
 
 <sup>2</sup> Le débiteur du legs a les droits et les obligations d’un gérant d’affaires pour impenses et détériorations postérieures à l’ouverture de la succession.
 
-###### III. Rapport entre legs et succession
+###### III. Rapport entre legs et <br>succession
 
 ###### Art. 486
 
@@ -5504,7 +5616,7 @@ Le testament public est reçu, avec le concours de deux témoins, par un notaire
 
 <sup>2</sup> Les témoins certifient, par une attestation signée d’eux, non seulement que le testateur leur a fait la déclaration ci-dessus et leur a paru capable de disposer, mais que l’acte lui a été lu en leur présence par l’officier public.
 
-###### e. Personnes concourant à l’acte
+###### e. Personnes concourant <br>à l’acte
 
 ###### Art. 503
 
@@ -5708,7 +5820,7 @@ Lorsque l’indication de l’année, du mois ou du jour de l’établissement d
 
 <sup>2</sup> Les clauses relatives aux lots des héritiers légaux sont tenues pour de simples règles de partage, si la disposition ne révèle pas une intention contraire de son auteur.
 
-###### 2. Libéralités en faveur de réservataires
+###### 2. Libéralités en faveur de <br>réservataires
 
 ###### Art. 523
 
@@ -6194,7 +6306,7 @@ Lorsqu’un inventaire a été dressé à titre de mesure conservatoire, le dél
 
 <sup>2</sup> Le solde de la liquidation, après paiement des dettes, revient aux ayants droit, comme s’ils n’avaient pas répudié.
 
-###### 2. Droit du <br>conjoint survivant
+###### 2. Droit du <br>conjoint <br>survivant
 
 ###### Art. 574
 
@@ -6570,7 +6682,7 @@ Les héritiers qui, à l’époque du décès, étaient logés et nourris dans l
 
 [^art_612a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 
-###### D. Règles <br>relatives à certains objets
+###### D. Règles <br>relatives à <br>certains objets
 
 ###### I. Objets formant un tout, papiers <br>de famille
 
@@ -6685,7 +6797,7 @@ La reprise et l’imputation des entreprises et des immeubles agricoles sont ré
 
 <sup>2</sup> Relativement aux fruits perçus, aux impenses et aux détériorations, les héritiers ont les droits et les obligations du possesseur.
 
-###### D. Frais d’éducation
+###### D. Frais <br>d’éducation
 
 ###### Art. 631
 
@@ -6715,7 +6827,7 @@ Les présents d’usage ne sont pas sujets au rapport.
 
 <sup>2</sup> Cet acte n’est valable que s’il est fait en la forme écrite.
 
-###### II. Convention sur parts héréditaires
+###### II. Convention sur parts <br>héréditaires
 
 ###### Art. 635
 
@@ -6817,7 +6929,7 @@ Le partage peut être rescindé pour les mêmes causes que les autres contrats.
 
 <sup>3</sup> Les fruits naturels font partie intégrante de la chose jusqu’à leur séparation.
 
-###### III. Les accessoires
+###### III. Les <br>accessoires
 
 ###### 1. Définition
 
@@ -7875,7 +7987,7 @@ La propriété mobilière a pour objet les choses qui peuvent se transporter d�
 
 <sup>2</sup> Celui qui, étant de bonne foi, est mis à titre de propriétaire en possession d’un meuble en acquiert la propriété, même si l’auteur du transfert n’avait pas qualité pour l’opérer; la propriété lui est acquise dès qu’il est protégé selon les règles de la possession.
 
-###### 2. Pacte de <br>réserve de propriété
+###### 2. Pacte de <br>réserve de <br>propriété
 
 ###### a. En général
 
@@ -8336,7 +8448,7 @@ Le propriétaire peut s’opposer à tout acte d’usage illicite ou non conform
 
 <sup>3</sup> Si l’usufruit a pour objet des papiers-valeurs, le dépôt des titres suffit.
 
-###### c. Sûretés dans <br>les cas de donations et d’usufruits légaux
+###### c. Sûretés dans <br>les cas de <br>donations et d’usufruits légaux
 
 ###### Art. 761
 
@@ -8504,7 +8616,7 @@ L’usufruit des choses dont la jouissance consiste dans l’extraction de parti
 
 ###### C. Droit de <br>superficie
 
-###### I. Objet et immatriculation au <br>registre <br>foncier
+###### I. Objet et <br>immatriculation au registre <br>foncier
 
 ###### Art. 779
 
@@ -8846,7 +8958,7 @@ L’engagement des immeubles agricoles est en outre régi par la loi fédérale 
 
 <sup>2</sup> L’extinction, dans les cas d’expropriation pour cause d’utilité publique, est régie par les lois spéciales de la Confédération et des cantons.
 
-###### III. Dans les cas <br>de réunions parcellaires
+###### III. Dans les cas <br>de réunions <br>parcellaires
 
 ###### 1. Déplacement <br>de la garantie
 
@@ -8946,7 +9058,7 @@ Lorsque le propriétaire de l’immeuble grevé en aliène une parcelle d’une 
 
 <sup>3</sup> A l’égard toutefois des créanciers postérieurement inscrits, l’ayant droit peut, en cas de réalisation, exiger que la valeur de la servitude ou de la charge foncière lui soit payée par préférence.
 
-###### VI. Case hypothécaire
+###### VI. Case <br>hypothécaire
 
 ###### 1. Effets
 
@@ -9158,7 +9270,7 @@ L’inscription au registre foncier n’est pas nécessaire pour valider la cess
 
 ###### D. Hypothèques légales
 
-###### I. Sans inscription
+###### I. Sans <br>inscription
 
 ###### Art. 836
 
@@ -9328,7 +9440,7 @@ Les lettres de rente créées sous l’empire de la législation cantonale demeu
 
 La cédule hypothécaire et la lettre de rente ne comportent ni condition ni contre-prestation.
 
-###### 2. Rapport du titre avec l’obligation primitive
+###### 2. Rapport du titre avec <br>l’obligation primitive
 
 ###### Art. 855
 
@@ -9511,7 +9623,7 @@ Des obligations nominatives ou au porteur peuvent être garanties par un gage im
 - 1. en constituant une hypothèque ou une cédule hypothécaire pour la totalité de l’emprunt et en désignant un représentant des créanciers et du débiteur;
 - 2. en constituant un gage immobilier pour la totalité de l’emprunt au profit de l’établissement chargé de l’émission et en grevant la créance ainsi garantie d’un gage en faveur des obligataires.
 
-###### B. Cédules hypothécaires et lettres de rente émises <br>en série
+###### B. Cédules <br>hypothécaires et lettres de rente émises <br>en série
 
 ###### I. En général
 
@@ -9555,7 +9667,7 @@ L’établissement qui émet les titres ne peut, même lorsqu’il a été dési
 
 ###### 2. Remboursement
 
-###### a. Plan d’amortissement
+###### a. Plan <br>d’amortissement
 
 ###### Art. 881
 
@@ -9748,7 +9860,7 @@ Est nulle toute clause qui autoriserait le créancier à s’approprier le gage 
 
 <sup>2</sup> L’engagement d’autres papiers-valeurs ne peut avoir lieu que par la remise du titre muni d’un endossement ou d’une cession.
 
-###### III. Titres représentatifs de <br>marchandises et warrants
+###### III. Titres <br>représentatifs de <br>marchandises et warrants
 
 ###### Art. 902
 
@@ -10008,7 +10120,7 @@ Le possesseur d’une chose mobilière peut opposer à toute action dirigée con
 
 ###### 4. Droit de disposition et de revendication
 
-###### a. Choses confiées
+###### a. Choses <br>confiées
 
 ###### Art. 933
 
@@ -10234,7 +10346,7 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>2</sup> Les immeubles sont immatriculés au registre de l’arrondissement dans lequel ils sont situés.
 
-###### b. Immeubles <br>situés dans <br>plusieurs arrondissements
+###### b. Immeubles <br>situés dans <br>plusieurs <br>arrondissements
 
 ###### Art. 952
 
@@ -10313,7 +10425,7 @@ Le registre foncier est destiné à l’inscription des droits immobiliers suiva
 
 ###### 2. Annotations
 
-###### a. Droits personnels
+###### a. Droits <br>personnels
 
 ###### Art. 959
 
@@ -10469,7 +10581,7 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 ##### D. Effets
 
-###### I. Effets du défaut d’inscription
+###### I. Effets du <br>défaut d’inscription
 
 ###### Art. 971
 
@@ -10697,7 +10809,7 @@ Dans le délai d’une année à compter de l’entrée en vigueur de la loi nou
 
 [^art_8b-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 
-##### II. Régime matrimonial des époux mariés avant le <br>1er janvier 1912
+##### II. Régime <br>matrimonial des époux mariés avant le <br>1er janvier 1912
 
 ###### Art. 9[^art_9-1]
 
@@ -10821,7 +10933,7 @@ Les contrats de mariage conclus avant l’entrée en vigueur de la loi fédéral
 
 [^art_10d-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 
-###### f. Registre des régimes matrimoniaux
+###### f. Registre des régimes <br>matrimoniaux
 
 ###### Art. 10*e*[^art_10e-1]
 
@@ -10907,7 +11019,7 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 
 [^art_12cbis-1]: Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
-##### IIIter. Contestation de la légitimation
+##### IIIter. Contestation de la <br>légitimation
 
 ###### Art. 12*d*[^art_12d-1]
 
@@ -10917,7 +11029,7 @@ Les dispositions de la présente loi relatives à la contestation de la reconnai
 
 ##### IV. Action en <br>paternité
 
-###### 1. Actions pendantes
+###### 1. Actions <br>pendantes
 
 ###### Art. 13[^art_13-1]
 
@@ -10937,7 +11049,7 @@ Les dispositions de la présente loi relatives à la contestation de la reconnai
 
 [^art_13a-1]: Introduit par le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
-##### IVbis. Délai pour agir en constatation ou en contestation des rapports de filiation
+##### IVbis. Délai pour agir en constatation ou en <br>contestation des rapports de <br>filiation
 
 ###### Art. 13*b*[^art_13b-1]
 
@@ -11005,7 +11117,7 @@ Les aliments fixés avant l’entrée en vigueur de la loi fédérale du 7 octob
 
 <sup>3</sup> Les droits réels dont la constitution n’est plus possible à teneur de la loi nouvelle continuent à être régis par la loi ancienne.
 
-##### II. Droit à l’inscription dans le registre foncier
+##### II. Droit à <br>l’inscription dans le registre foncier
 
 ###### Art. 18
 
@@ -11069,7 +11181,7 @@ En vue de soumettre à la loi nouvelle les propriétés par étages transformée
 
 Les servitudes foncières établies avant l’entrée en vigueur du code civil subsistent sans inscription après l’introduction du registre foncier, mais ne peuvent être opposées aux tiers de bonne foi qu’à partir du moment où elles ont été inscrites.
 
-##### VI. Gage immobilier
+##### VI. Gage <br>immobilier
 
 ###### 1. Reconnaissance des titres hypothécaires actuels
 
@@ -11295,7 +11407,7 @@ La possession est régie par le présent code dès l’entrée en vigueur de cel
 
 <sup>2</sup> Les formes de la loi cantonale qui doivent déployer ces effets seront exactement désignées.
 
-###### 6. Entrée en <br>vigueur du <br>régime des droits réels avant l’établissement du registre foncier
+###### 6. Entrée en <br>vigueur du <br>régime des droits réels avant <br>l’établissement du registre <br>foncier
 
 ###### Art. 47
 
@@ -11335,7 +11447,7 @@ Les contrats conclus avant l’entrée en vigueur du code civil demeurent valabl
 
 Sauf disposition contraire du droit fédéral, toutes les lois civiles des cantons sont abrogées à partir de l’entrée en vigueur du présent code.
 
-#### B. Règles complémentaires des cantons
+#### B. Règles <br>complémentaires des cantons
 
 ##### I. Droits et <br>devoirs des cantons
 
@@ -11353,7 +11465,7 @@ Sauf disposition contraire du droit fédéral, toutes les lois civiles des canto
 [^art_52-2]: Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369; FF 1988 II 1293).
 [^art_52-3]: Introduit par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369; FF 1988 II 1293).
 
-##### II. Règles <br>établies par le pouvoir fédéral à défaut <br>des cantons
+##### II. Règles <br>établies par le pouvoir fédéral <br>à défaut <br>des cantons
 
 ###### Art. 53
 
@@ -11391,9 +11503,9 @@ Les concessions octroyées sur des eaux publiques pour trente ans au moins ou po
 
 #### F. à H. ...
 
-##### Art. 57[^art_57-1]
+##### Art. 57[^art_57-2]
 
-[^art_57-1]: Abrogé par l’art. 53 al. 1 let. b de la LF du 8 nov. 1934 sur les banques et les caisses d’épargne (RS 952.0).
+[^art_57-2]: Abrogé par l’art. 53 al. 1 let. b de la LF du 8 nov. 1934 sur les banques et les caisses d’épargne (RS 952.0).
 
 #### J. Poursuite pour dettes et faillite
 
@@ -11469,7 +11581,7 @@ La loi fédérale du 22 juin 1881[^art_60-4] sur la capacité civile; <br>Le cod
 
 Les époux sont placés sous le régime de l’union des biens, à moins qu’ils n’aient adopté un autre régime par contrat de mariage ou qu’ils ne soient soumis au régime matrimonial extraordinaire.
 
-##### B. Régime conventionnel
+##### B. Régime <br>conventionnel
 
 ###### I. Choix du <br>régime
 
@@ -11489,7 +11601,7 @@ Les époux sont placés sous le régime de l’union des biens, à moins qu’il
 
 <sup>2</sup> Le mineur et l’interdit doivent être autorisés par leur représentant légal.
 
-###### III. Forme du contrat de mariage
+###### III. Forme du contrat de <br>mariage
 
 ###### Art. 181
 
@@ -11619,7 +11731,7 @@ La qualité de bien réservé doit être établie par le conjoint qui l’allèg
 
 ##### A. Propriété
 
-###### I. Biens matrimoniaux
+###### I. Biens <br>matrimoniaux
 
 ###### Art. 194
 
@@ -11999,7 +12111,7 @@ Le conjoint survivant peut demander que les biens entrés de son chef dans la co
 
 <sup>3</sup> L’exécution forcée est exclue entre les membres de la communauté, de la même manière qu’entre époux.
 
-###### III. Administration et représentation
+###### III. Administration et <br>représentation
 
 ###### Art. 231
 
@@ -12009,7 +12121,7 @@ Le conjoint survivant peut demander que les biens entrés de son chef dans la co
 
 ###### IV. Dissolution
 
-###### 1. Par les intéressés
+###### 1. Par les <br>intéressés
 
 ###### Art. 232
 
@@ -12062,7 +12174,7 @@ Le conjoint survivant peut demander que les biens entrés de son chef dans la co
 
 ##### C. Communauté réduite
 
-###### I. Avec stipulation de séparation de biens
+###### I. Avec <br>stipulation de séparation de biens
 
 ###### Art. 237
 
@@ -12070,7 +12182,7 @@ Le conjoint survivant peut demander que les biens entrés de son chef dans la co
 
 <sup>2</sup> Les biens exclus sont soumis aux règles de la séparation de biens.
 
-###### II. Avec stipulation d’union <br>des biens
+###### II. Avec <br>stipulation d’union <br>des biens
 
 ###### Art. 238
 

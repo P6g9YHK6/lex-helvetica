@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20050601/it"
-version_date: "2005-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20060101/it"
+version_date: "2006-01-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 17 maggio 2005)
+del 10 dicembre 1907 (Stato 27 dicembre 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -74,7 +74,7 @@ Codice civile svizzero
 
 <sup>2</sup> Quando la legge si riferisce all’uso od all’uso locale, il diritto cantonale finora esistente vale come espressione dei medesimi, in quanto non sia provato un uso che vi deroghi.
 
-#### II. Diritto pubblico cantonale
+#### II. Diritto <br>pubblico cantonale
 
 ##### Art. 6
 
@@ -264,7 +264,7 @@ La dimora in un luogo allo scopo di frequentarvi le scuole e il collocamento in 
 
 ##### B. Protezione della personalità
 
-###### I. Contro impegni eccessivi
+###### I. Contro <br>impegni <br>eccessivi
 
 ###### Art. 27
 
@@ -760,9 +760,12 @@ Il domicilio delle persone giuridiche, salvo diversa disposizione degli statuti,
 
 <sup>1</sup> Venendo sciolta una persona giuridica, il suo patrimonio decade agli enti pubblici (Confederazione, Cantone, Comune) ai quali è appartenuta secondo la sua destinazione, salvo che sia altrimenti disposto dalla legge, dagli statuti, dall’atto di fondazione o dai suoi organi competenti.
 
-<sup>2</sup> Il patrimonio dev’essere applicato ad uno scopo possibilmente affine a quello precedentemente seguito.
+<sup>2</sup> Il patrimonio dev’essere applicato a uno scopo quanto possibile affine a quello precedentemente seguito.[^art_57-1]
 
-<sup>3</sup> Qualora una persona giuridica venga giudizialmente sciolta perché si propone un fine immorale od illecito, il patrimonio decade a favore degli enti pubblici malgrado ogni contraria disposizione.
+<sup>3</sup> Qualora una persona giuridica venga sciolta perché si propone un fine immorale o illecito, il patrimonio decade a favore degli enti pubblici nonostante ogni contraria disposizione.[^art_57-2]
+
+[^art_57-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+[^art_57-2]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 ###### II. Liquidazione
 
@@ -816,7 +819,7 @@ Le associazioni che non possono avere o non hanno ancora la personalità giuridi
 
 <sup>2</sup> Gli statuti non possono derogare a quelle disposizioni la cui osservanza è prescritta per legge.
 
-##### B. Loro organizzazione
+##### B. Loro <br>organizzazione
 
 ###### I. Assemblea sociale
 
@@ -972,9 +975,14 @@ Per costituire una fondazione occorre che siano destinati dei beni al conseguime
 
 ###### Art. 81
 
-<sup>1</sup> La costituzione avviene per atto pubblico o per disposizione di ultima volontà.
+<sup>1</sup> La fondazione è costituita per atto pubblico o per disposizione a causa di morte.
 
-<sup>2</sup> L’iscrizione nel registro di commercio si eseguisce secondo l’atto di fondazione od, occorrendo, secondo le istruzioni dell’autorità di vigilanza; indica inoltre i nomi dei membri dell’amministrazione.
+<sup>2</sup> L’iscrizione nel registro di commercio si eseguisce secondo l’atto di fondazione od, occorrendo, secondo le istruzioni dell’autorità di vigilanza; indica inoltre i nomi dei membri dell’amministrazione.[^art_81-1]
+
+<sup>3</sup> L’autorità che procede alla pubblicazione della disposizione a causa di morte comunica all’ufficiale del registro di commercio la costituzione della fondazione.[^art_81-2]
+
+[^art_81-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+[^art_81-2]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 ###### III. Contestazione
 
@@ -984,13 +992,51 @@ La fondazione può essere contestata dagli eredi o creditori del fondatore al pa
 
 ##### B. Organizzazione
 
-###### Art. 83
+###### I. In genere
 
-<sup>1</sup> Gli organi della fondazione ed il modo di amministrarla sono determinati dall’atto di fondazione.
+###### Art. 83[^art_83-1]
 
-<sup>2</sup> Se l’organizzazione prevista non è sufficientemente determinata, l’autorità di vigilanza deve ordinare le misure necessarie.
+<sup>1</sup> Gli organi della fondazione e il modo di amministrarla sono determinati dall’atto di fondazione.
 
-<sup>3</sup> Ove non sia possibile di organizzare la fondazione conformemente al suo fine, l’autorità di vigilanza ne devolve il patrimonio ad un’altra fondazione avente uno scopo possibilmente affine, eccettoché vi si opponga il fondatore od una espressa disposizione dell’atto di fondazione.
+<sup>2</sup> Se l’organizzazione prevista non è sufficiente, se la fondazione è priva di uno degli organi prescritti o se uno di tali organi non è composto regolarmente, l’autorità di vigilanza prende le misure necessarie. Può segnatamente:
+
+- 1. assegnare alla fondazione un termine per regolarizzare la situazione;
+- 2. nominare l’organo mancante o un commissario.
+
+<sup>3</sup> Se non è possibile organizzare la fondazione conformemente al suo fine, l’autorità di vigilanza ne devolve il patrimonio a un’altra fondazione avente uno scopo quanto possibile affine.
+
+<sup>4</sup> La fondazione si assume le spese di queste misure.
+
+[^art_83-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+
+###### II. Ufficio <br>di revisione
+
+###### 1. Designazione
+
+###### Art. 83a[^art_83a-1]
+
+<sup>1</sup> L’organo superiore della fondazione designa un ufficio di revisione.
+
+<sup>2</sup> Le persone incaricate della revisione devono essere indipendenti dalla fondazione. Non possono in particolare:
+
+- 1. far parte di un altro organo della fondazione;
+- 2. essere vincolate alla fondazione da un rapporto di lavoro;
+- 3. avere stretti legami di parentela con membri di organi della fondazione;
+- 4. essere destinatari della fondazione.
+
+<sup>3</sup> Il Consiglio federale può stabilire quando la fondazione deve eccezionalmente far capo a un revisore particolarmente qualificato.
+
+<sup>4</sup> L’autorità di vigilanza può esonerare la fondazione dall’obbligo di designare un ufficio di revisione. Il Consiglio federale ne stabilisce le condizioni.
+
+[^art_83a-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+
+###### 2. Attribuzioni
+
+###### Art. 83*b*[^art_83b-1]
+
+L’ufficio di revisione verifica ogni anno la contabilità e la situazione patrimoniale della fondazione e redige una relazione a destinazione dell’organo superiore della stessa.
+
+[^art_83b-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 ##### C. Vigilanza
 
@@ -998,27 +1044,82 @@ La fondazione può essere contestata dagli eredi o creditori del fondatore al pa
 
 <sup>1</sup> Le fondazioni sono sottoposte alla vigilanza degli enti pubblici (Confederazione, Cantone o Comune) a cui appartengono per la loro destinazione.
 
+<sup>1bis</sup> I Cantoni possono sottoporre alla vigilanza della competente autorità cantonale le fondazioni di pertinenza comunale.[^art_84-1]
+
 <sup>2</sup> L’autorità di vigilanza provvede affinché i beni siano impiegati conformemente al fine della fondazione.
+
+[^art_84-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+
+##### Cbis. Misure in caso di eccedenza dei debiti e d’insolvenza
+
+###### Art. 84*a*[^art_84a-1]
+
+<sup>1</sup> Se esiste fondato timore che la fondazione abbia un’eccedenza di debiti o che per lungo tempo non sarà più in grado di far fronte ai propri impegni, l’organo superiore della fondazione stila un bilancio intermedio in base al valore di alienazione dei beni e lo sottopone per verifica all’ufficio di revisione. Se la fondazione non dispone di un ufficio di revisione, l’organo superiore della fondazione sottopone il bilancio intermedio all’autorità di vigilanza.
+
+<sup>2</sup> Se constata che la fondazione ha un’eccedenza di debiti o che per lungo tempo non sarà più in grado di far fronte ai propri impegni, l’ufficio di revisione sottopone il bilancio intermedio all’autorità di vigilanza.
+
+<sup>3</sup> L’autorità di vigilanza ordina al consiglio di fondazione di prendere le misure necessarie. Se il consiglio di fondazione non vi provvede, l’autorità di vigilanza prende essa stessa le misure occorrenti.
+
+<sup>4</sup> All’occorrenza, l’autorità di vigilanza chiede che siano prese misure di esecuzione forzata; le disposizioni del diritto della società anonima concernenti la dichiarazione o il differimento del fallimento sono applicabili per analogia.
+
+[^art_84a-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+
+##### Cter. Contabilità
+
+###### Art. 84*b*[^art_84b-1]
+
+<sup>1</sup> La fondazione tiene una contabilità. Le disposizioni del Codice delle obbligazioni concernenti la contabilità commerciale sono applicabili per analogia.
+
+<sup>2</sup> Se la fondazione esercita un’impresa in forma commerciale, le disposizioni del diritto della società anonima concernenti l’allestimento e la pubblicazione del conto annuale sono applicabili per analogia.
+
+[^art_84b-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 ##### D. Modificazione
 
-###### I. Della organizzazione
+###### I. Dell’organizzazione
 
-###### Art. 85
+###### Art. 85[^art_85-1]
 
-L’autorità cantonale competente o, per le fondazioni soggette alla sorveglianza della Confederazione, il Consiglio federale[^art_85-1] può, sopra proposta dell’autorità di vigilanza e sentito l’organo superiore della fondazione, modificarne l’organismo, quando ciò sia urgentemente richiesto per la conservazione del patrimonio o per il mantenimento del fine.
+L’autorità federale o cantonale competente può, su proposta dell’autorità di vigilanza e sentito l’organo superiore della fondazione, modificare l’organizzazione della fondazione quando ciò sia urgentemente richiesto per la conservazione del patrimonio o per il mantenimento del fine.
 
-[^art_85-1]: Ora: il Dip. competente del CF (art. 47 della L del 21 mar. 1997 sull’organizzazione dell’amministrazione – RS 172.010). Contro le decisioni del Dip. e quelle delle autorità cantonali di vigilanza è ammissibile il ricorso al TF (art. 97 e segg. OG – RS 173.110).
+[^art_85-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 ###### II. Del fine
 
+###### 1. Su proposta dell’autorità di vigilanza o dell’organo <br>superiore della fondazione
+
 ###### Art. 86
 
-<sup>1</sup> L’autorità cantonale competente o, per le fondazioni soggette alla sorveglianza della Confederazione, il Consiglio federale[^art_86-1] può, dietro proposta dell’autorità di vigilanza e sentito l’organo superiore della fondazione, modificarne il fine, se questo ha assunto un carattere o sortito un effetto affatto diverso da quello che aveva in origine, cosicché la fondazione manifestamente più non corrisponda all’intenzione del fondatore.
+<sup>1</sup> L’autorità federale o cantonale competente può, su proposta dell’autorità di vigilanza o dell’organo superiore della fondazione, modificare il fine della fondazione se questo ha assunto un carattere o sortito un effetto affatto diverso da quello che aveva in origine, cosicché la fondazione manifestamente più non corrisponda all’intenzione del fondatore.[^art_86-1]
 
 <sup>2</sup> Nelle stesse circostanze possono essere tolti o modificati gli oneri o le condizioni della fondazione che ne pregiudicano il fine.
 
-[^art_86-1]: Ora: il Dip. competente del CF (art. 61 cpv. 2 e 3 della L del 19 set. 1978 sull’organizzazione dell’amministrazione – RS 172.010). Contro le decisioni del Dip. e quelle delle autorità cantonali di vigilanza è ammissibile il ricorso al TF (art. 97 e segg. OG – RS 173.110).
+[^art_86-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+
+###### 2. Su richiesta del fondatore o in virtù di una sua disposizione a causa di morte
+
+###### Art. 86*a*[^art_86a-1]
+
+<sup>1</sup> L’autorità federale o cantonale competente modifica il fine della fondazione su richiesta del fondatore o in virtù di una sua disposizione a causa di morte se tale possibilità è stata prevista nell’atto di fondazione e sono trascorsi almeno dieci anni dalla costituzione della fondazione o dall’ultima modifica chiesta dal fondatore.
+
+<sup>2</sup> Se la fondazione persegue uno scopo pubblico o di utilità pubblica secondo l’articolo 56 lettera g della legge federale del 14 dicembre 1990[^art_86a-2] sull’imposta federale diretta, anche il nuovo fine dev’essere pubblico o di utilità pubblica.
+
+<sup>3</sup> Il diritto di esigere la modifica del fine non si può cedere e non si trasmette per successione. Se il fondatore è una persona giuridica, esso si estingue al più tardi dopo venti anni dalla costituzione della fondazione.
+
+<sup>4</sup> Se la fondazione è stata costituita da più persone, esse possono chiedere la modifica del fine soltanto congiuntamente.
+
+<sup>5</sup> L’autorità che procede alla pubblicazione della disposizione a causa di morte comunica all’autorità di vigilanza competente la prevista modifica del fine della fondazione.
+
+[^art_86a-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+[^art_86a-2]: RS 642.11
+
+###### III. Modifiche accessorie dell’atto <br>di fondazione
+
+###### Art. 86*b*[^art_86b-1]
+
+L’autorità di vigilanza può, sentito l’organo superiore della fondazione, apportare modifiche accessorie all’atto di fondazione, sempreché esse siano richieste da motivi oggettivamente fondati e non pregiudichino i diritti di terzi.
+
+[^art_86b-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 ##### E. Fondazioni di famiglia ed <br>ecclesiastiche
 
@@ -1026,25 +1127,36 @@ L’autorità cantonale competente o, per le fondazioni soggette alla sorveglian
 
 <sup>1</sup> Non sono soggette alle autorità di vigilanza le fondazioni di famiglia e le fondazioni ecclesiastiche riservate le prescrizioni del diritto pubblico.
 
+<sup>1bis</sup> Le fondazioni di famiglia e le fondazioni ecclesiastiche non sono tenute a designare un ufficio di revisione.[^art_87-1]
+
 <sup>2</sup> Le controversie di diritto privato sono di competenza del giudice.
 
-##### F. Soppressione
+[^art_87-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
-###### I. Per legge o <br>per sentenza
+##### F. Soppressione e cancellazione dal registro
 
-###### Art. 88
+###### I. Soppressione da parte dell’autorità competente
 
-<sup>1</sup> La soppressione di una fondazione avviene per legge quando il suo fine non possa più essere raggiunto.
+###### Art. 88[^art_88-1]
 
-<sup>2</sup> Avviene per sentenza del giudice quando il fine sia diventato illecito od immorale.
+<sup>1</sup> L’autorità federale o cantonale competente pronuncia la soppressione della fondazione, su richiesta o d’ufficio, se:
 
-###### II. Diritto <br>all’azione e <br>cancellazione dal registro
+- 1. il fine non può più essere conseguito e la fondazione non può essere mantenuta mediante una modifica dell’atto di fondazione; o
+- 2. il fine è diventato illecito o immorale.
 
-###### Art. 89
+<sup>2</sup> La soppressione delle fondazioni di famiglia e delle fondazioni ecclesiastiche è pronunciata dal giudice.
 
-<sup>1</sup> La soppressione può essere domandata dall’autorità di vigilanza o da chiunque vi abbia un interesse.
+[^art_88-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
-<sup>2</sup> Essa viene notificata all’ufficio del registro per la cancellazione.
+###### II. Legittima- <br>zione attiva, <br>cancellazione <br>dal registro
+
+###### Art. 89[^art_89-1]
+
+<sup>1</sup> La richiesta o azione di soppressione della fondazione può essere proposta da chiunque vi abbia un interesse.
+
+<sup>2</sup> La soppressione è notificata all’ufficiale del registro di commercio affinché proceda alla cancellazione dell’iscrizione.
+
+[^art_89-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
 ##### G. Fondazioni di previdenza a favore del <br>personale
 
@@ -1149,16 +1261,15 @@ Le azioni derivanti dal fidanzamento si prescrivono in un anno dalla rottura del
 
 ###### B. Impedimenti al matrimonio
 
-###### I. Parentela e affinità in linea discendente
+###### I. Parentela
 
 ###### Art. 95
 
-<sup>1</sup> È proibito contrarre matrimonio:
-
-- 1. tra parenti in linea retta nonché tra i fratelli o le sorelle germani, consanguinei o uterini, senza distinzione di parentela per discendenza o adozione;
-- 2. tra patrigno o matrigna e i rispettivi figliastri; questo impedimento vale ancorché il matrimonio da cui deriva sia stato dichiarato nullo o sia stato sciolto.
+<sup>1</sup> È proibito contrarre matrimonio tra parenti in linea retta nonché tra fratelli o sorelle germani, consanguinei o uterini, senza distinzione di parentela per discendenza o adozione.[^art_95-1]
 
 <sup>2</sup> L’adozione non annulla l’impedimento della parentela esistente fra l’adottato e i suoi discendenti, da un lato, e la sua famiglia del sangue dall’altro.
+
+[^art_95-1]: Nuovo testo giusta il n. 8 dell’all. alla LF del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2006 (RS 211.231).
 
 ###### II. Matrimonio antecedente
 
@@ -1258,7 +1369,9 @@ Il matrimonio celebrato da un ufficiale dello stato civile può essere annullato
 
 - 1. al momento della celebrazione uno degli sposi era già coniugato e il precedente matrimonio non era stato sciolto per divorzio o morte del coniuge;
 - 2. al momento della celebrazione uno degli sposi non era capace di discernimento e da allora non ha riacquistato la capacità di discernimento;
-- 3. la celebrazione era vietata per parentela o per affinità in linea discendente.
+- 3. [^art_105-1] la celebrazione era vietata per parentela.
+
+[^art_105-1]: Nuovo testo giusta il n. 8 dell’all. alla LF del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2006 (RS 211.231).
 
 ###### II. Azione
 
@@ -1490,7 +1603,7 @@ I coniugi possono disporre nella convenzione che la rendita ivi fissata non sar�
 
 Il giudice può decidere che il contributo di mantenimento sia aumentato o ridotto automaticamente in funzione di determinati cambiamenti del costo della vita.
 
-###### 3. Modifica mediante sentenza
+###### 3. Modifica mediante <br>sentenza
 
 ###### Art. 129
 
@@ -1540,7 +1653,7 @@ Il giudice può decidere che il contributo di mantenimento sia aumentato o ridot
 
 <sup>3</sup> A istanza comune dei genitori, il giudice dispone la prosecuzione dell’esercizio in comune dell’autorità parentale, purché ciò sia compatibile con il bene del figlio e i genitori gli sottopongano per omologazione una convenzione che stabilisca la loro partecipazione alla cura del figlio e fissi la ripartizione delle spese del suo mantenimento.
 
-###### II. Modificazione delle circostanze
+###### II. Modificazione delle <br>circostanze
 
 ###### Art. 134
 
@@ -1599,7 +1712,7 @@ Il giudice può decidere che il contributo di mantenimento sia aumentato o ridot
 
 <sup>3</sup> Non possono essere sentiti come testimoni né come persone chiamate a fornire informazioni coloro che hanno operato in veste di consulenti in materia matrimoniale o familiare oppure in veste di mediatori in materia familiare.
 
-###### F. Omologazione della convenzione
+###### F. Omologazione della <br>convenzione
 
 ###### Art. 140
 
@@ -1761,7 +1874,7 @@ I coniugi scelgono insieme l’abitazione coniugale.
 
 <sup>3</sup> In tale ambito, tengono conto dei bisogni dell’unione coniugale e della loro situazione personale.
 
-###### II. Somma a libera disposizione
+###### II. Somma a libera <br>disposizione
 
 ###### Art. 164
 
@@ -1856,7 +1969,7 @@ I Cantoni provvedono affinché, in caso di difficoltà matrimoniali, i coniugi p
 
 <sup>3</sup> Le prestazioni possono essere pretese per il futuro e per l’anno precedente l’istanza.
 
-###### b. Privazione della rappresentanza
+###### b. Privazione della <br>rappresentanza
 
 ###### Art. 174
 
@@ -2262,7 +2375,7 @@ In caso di liquidazione, i beni sono stimati secondo il valore venale.
 
 <sup>2</sup> Tali convenzioni non devono pregiudicare i diritti alla legittima dei figli non comuni e dei loro discendenti.
 
-###### b. In caso di divorzio, separazione, nullità del matrimonio o separazione dei beni giudiziale
+###### b. In caso di divorzio, <br>separazione, nullità del matrimonio o separazione dei beni giudiziale
 
 ###### Art. 217
 
@@ -2334,7 +2447,7 @@ Il regime della comunione dei beni comprende i beni comuni e i beni propri di ci
 
 <sup>2</sup> I redditi dei beni propri entrano nei beni comuni.
 
-###### b. Altre comunioni
+###### b. Altre <br>comunioni
 
 ###### Art. 224
 
@@ -3233,7 +3346,7 @@ Se l’azione di mantenimento è proposta con quella di paternità e la paternit
 
 ###### Art. 283[^art_283-1]
 
-Quando la paternità sia presunta e la presunzione non possa essere infirmata da prove rapidamente esperibili, il convenuto, ad istanza <br>dell’attore, deve già prima della sentenza pagare adeguati contributi per il mantenimento del figlio.
+Quando la paternità sia presunta e la presunzione non possa essere infirmata da prove rapidamente esperibili, il convenuto, ad istanza dell’attore, deve già prima della sentenza pagare adeguati contributi per il mantenimento del figlio.
 
 [^art_283-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
@@ -3316,7 +3429,7 @@ Il giudice competente per l’azione decide su il deposito, il pagamento provvis
 
 ###### II. Esecuzione
 
-###### 1. Aiuto appropriato
+###### 1. Aiuto <br>appropriato
 
 ###### Art. 290[^art_290-1]
 
@@ -3891,7 +4004,7 @@ Cessando l’autorità o l’amministrazione parentale, i genitori devono conseg
 
 <sup>3</sup> Ove occorra, si rivolgerà all’autorità competente per i provvedimenti necessari.
 
-###### III. Credito dei figli degli <br>abiatici
+###### III. Credito dei figli e degli <br>abiatici
 
 ###### 1. Condizioni
 
@@ -4156,13 +4269,13 @@ L’autorità di vigilanza può in ogni tempo far cessare la tutela di famiglia,
 
 <sup>2</sup> Le autorità amministrative e giudiziarie che nell’esercizio delle loro funzioni vengono a conoscenza di un caso di tutela di questa natura devono notificarlo alle autorità competenti.
 
-###### II. Prodigalità, alcoolismo, scostumatezza, cattiva amministrazione
+###### II. Prodigalità, alcoolismo, scostumatezza, cattiva <br>amministrazione
 
 ###### Art. 370
 
 È soggetta a tutela ogni persona maggiorenne, che per prodigalità, abuso di bevande spiritose, scostumatezza o per il modo della propria amministrazione espone sé medesima o la sua famiglia al pericolo di cadere nel bisogno o nell’indigenza, o richiede durevole assistenza e protezione o mette in pericolo l’altrui sicurezza.
 
-###### III. Pena privativa della libertà
+###### III. Pena <br>privativa della libertà
 
 ###### Art. 371
 
@@ -4837,7 +4950,7 @@ Il tutore ed i membri delle autorità di tutela devono, nell’adempimento del l
 
 <sup>3</sup> In caso di dolo, tutte le persone responsabili sono tenute direttamente e solidalmente.
 
-###### C. Privazione della libertà a scopo d’assistenza
+###### C. Privazione della libertà a scopo <br>d’assistenza
 
 ###### Art. 429*a*[^art_429a-1]
 
@@ -4918,7 +5031,7 @@ Il tutore ed i membri delle autorità di tutela devono, nell’adempimento del l
 
 La revoca della tutela, decretata per causa di infermità o debolezza di mente, può essere pronunciata solo dietro relazione di periti e quando sia stabilito che la causa d’interdizione più non esiste.
 
-###### 4. Prodigalità, alcoolismo, scostumatezza e cattiva amministrazione
+###### 4. Prodigalità, alcoolismo, scostumatezza e cattiva <br>amministrazione
 
 ###### Art. 437
 
@@ -6032,7 +6145,7 @@ L’apposizione dei sigilli può essere ordinata nei casi previsti dal diritto c
 
 <sup>2</sup> Se entro questo termine nessun erede si annuncia e l’autorità non ne conosce alcuno, l’eredità decade a favore dell’ente pubblico chiamato alla successione, riservata la petizione d’eredità.
 
-###### E. Pubblicazione delle disposizioni d’ultima volontà
+###### E. Pubblicazione delle <br>disposizioni d’ultima volontà
 
 ###### I. Obbligo di consegnarle
 
@@ -6054,7 +6167,7 @@ L’apposizione dei sigilli può essere ordinata nei casi previsti dal diritto c
 
 <sup>3</sup> Ove il defunto abbia lasciato più di un testamento, tutti devono essere presentati all’autorità e dalla medesima pubblicati.
 
-###### III. Comunicazione ai beneficati
+###### III. Comunicazione ai <br>beneficati
 
 ###### Art. 558
 
@@ -6200,7 +6313,7 @@ Quando l’inventario sia stato eseguito come provvedimento assicurativo, il ter
 
 <sup>2</sup> Fatta la liquidazione, quanto rimane dopo il pagamento dei debiti appartiene agli aventi diritto come se non avessero rinunciato.
 
-###### 2. Facoltà del coniuge superstite
+###### 2. Facoltà del <br>coniuge <br>superstite
 
 ###### Art. 574
 
@@ -6296,7 +6409,7 @@ La rinuncia al legato fatta dal legatario profitta al debitore di esso, eccettoc
 
 <sup>2</sup> Le spese dell’inventario sono a carico dell’eredità e, dove questa non basti, degli eredi che lo hanno richiesto.
 
-###### C. Situazione degli eredi durante l’inventario
+###### C. Situazione degli eredi <br>durante l’inventario
 
 ###### I. Amministrazione
 
@@ -6336,7 +6449,7 @@ La rinuncia al legato fatta dal legatario profitta al debitore di esso, eccettoc
 
 ###### III. Conseguenza dell’accettazione con beneficio d’inventario
 
-###### 1. Responsabilità secondo l’inventario
+###### 1. Responsabilità secondo <br>l’inventario
 
 ###### Art. 589
 
@@ -6356,7 +6469,7 @@ La rinuncia al legato fatta dal legatario profitta al debitore di esso, eccettoc
 
 <sup>3</sup> In ogni caso i creditori possono far valere i loro diritti, in quanto sieno garantiti da pegno sopra beni ereditari.
 
-###### E. Responsabilità per le fideiussioni
+###### E. Responsabilità per le <br>fideiussioni
 
 ###### Art. 591
 
@@ -6412,7 +6525,7 @@ La grida deve essere pubblicata d’officio quando la successione sia devoluta a
 
 <sup>3</sup> Gli eredi possono domandare che già durante la liquidazione sieno loro consegnati, del tutto o in parte, le cose o il danaro non indispensabili alla medesima.
 
-###### III. Liquidazione in via di fallimento
+###### III. Liquidazione in via di <br>fallimento
 
 ###### Art. 597
 
@@ -6576,7 +6689,7 @@ Gli eredi, che al tempo dell’aperta successione ricevevano il loro manteniment
 
 [^art_612a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. l; FF 1979 II 1119).
 
-###### D. Oggetti particolari
+###### D. Oggetti <br>particolari
 
 ###### I. Complessi di cose. Scritti di famiglia
 
@@ -6793,19 +6906,19 @@ L’azione di rescissione del contratto di divisione è soggetta alle norme dell
 
 <sup>2</sup> Egli può rivendicarla contro chiunque la ritenga senza diritto e respingere qualsiasi indebita ingerenza.
 
-Art. 641a[^art_641-1]
-
-[^art_641-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
-
 ###### II. Animali
 
-1 Gli animali non sono cose.
+###### Art. 641*a*[^art_641a-1]
 
-2 Salvo disciplinamenti particolari, le prescrizioni applicabili alle cose sono parimenti valide per gli animali.
+<sup>1</sup> Gli animali non sono cose.
+
+<sup>2</sup> Salvo disciplinamenti particolari, le prescrizioni applicabili alle cose sono parimenti valide per gli animali.
+
+[^art_641a-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
 
 ##### B. Estensione della proprietà
 
-###### I. Parti costitutive
+###### I. Parti <br>costitutive
 
 ###### Art. 642
 
@@ -6855,7 +6968,7 @@ Non possono mai reputarsi accessori quelle cose mobili che servono solo all’us
 
 <sup>3</sup> Ogni comproprietario ha per la sua parte i diritti e gli obblighi di un proprietario; essa parte può essere da lui alienata o costituita in pegno o pignorata dai suoi creditori.
 
-###### 2. Regolamento per l’uso e l’amministrazione
+###### 2. Regolamento per l’uso e <br>l’amministrazione
 
 ###### Art. 647[^art_647-1]
 
@@ -6868,7 +6981,7 @@ Non possono mai reputarsi accessori quelle cose mobili che servono solo all’us
 
 [^art_647-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009 1022; FF 1962 1809).
 
-###### 3. Atti dell’ordinaria amministrazione
+###### 3. Atti <br>dell’ordinaria amministrazione
 
 ###### Art. 647*a*[^art_647a-1]
 
@@ -6878,7 +6991,7 @@ Non possono mai reputarsi accessori quelle cose mobili che servono solo all’us
 
 [^art_647a-1]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009 1022; FF 1962 1809).
 
-###### 4. Atti di amministrazione più importanti
+###### 4. Atti di <br>amministrazione più importanti
 
 ###### Art. 647*b*[^art_647b-1]
 
@@ -6910,7 +7023,7 @@ I lavori di manutenzione, di riparazione e di rinnovazione necessari a conservar
 
 [^art_647d-1]: Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009 1002; FF 1962 1809).
 
-###### c. Diretti all’abbellimento e alla comodità
+###### c. Diretti <br>all’abbellimento e alla comodità
 
 ###### Art. 647*e*[^art_647e-1]
 
@@ -6996,17 +7109,17 @@ Le disposizioni concernenti l’esclusione d’un comproprietario si applicano p
 
 <sup>3</sup> Trattandosi di divisione in natura la differenza dei lotti può essere conguagliata in denaro.
 
-Art. 651a[^art_651-1]
-
-[^art_651-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
-
 ###### c. Animali <br>domestici
 
-1 Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, in caso di litigio il tribunale ne attribuisce la proprietà esclusiva alla parte in grado di garantire loro la sistemazione migliore dal profilo della protezione degli animali.
+###### Art. 651*a*[^art_651a-1]
 
-2 Il giudice può obbligare la parte a cui è attribuito l’animale a versare un adeguato indennizzo alla controparte; egli ne determina liberamente l’ammontare secondo il suo apprezzamento.
+<sup>1</sup> Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, in caso di litigio il tribunale ne attribuisce la proprietà esclusiva alla parte in grado di garantire loro la sistemazione migliore dal profilo della protezione degli animali.
 
-3 Il tribunale adotta le necessarie misure provvisionali, segnatamente in relazione alla sistemazione provvisoria dell’animale.
+<sup>2</sup> Il giudice può obbligare la parte a cui è attribuito l’animale a versare un adeguato indennizzo alla controparte; egli ne determina liberamente l’ammontare secondo il suo apprezzamento.
+
+<sup>3</sup> Il tribunale adotta le necessarie misure provvisionali, segnatamente in relazione alla sistemazione provvisoria dell’animale.
+
+[^art_651a-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207).
 
 ###### II. Proprietà comune
 
@@ -7254,7 +7367,7 @@ Quando in confine tra due fondi esistano delle opere divisorie, come muri, siepi
 
 Nei casi in cui il valore della costruzione superi manifestamente quello del suolo, la parte in buona fede può domandare che la proprietà della costruzione e del fondo sia attribuita al proprietario del materiale mediante equa indennità.
 
-###### 2. Opere sporgenti sul fondo altrui
+###### 2. Opere <br>sporgenti sul fondo altrui
 
 ###### Art. 674
 
@@ -7386,7 +7499,7 @@ I diritti di prelazione su aziende e fondi agricoli sono inoltre retti dalla leg
 
 ###### III. Rapporti di vicinato
 
-###### 1. Modo di esercitare i propri diritti
+###### 1. Modo di <br>esercitare i propri diritti
 
 ###### Art. 684
 
@@ -7938,15 +8051,15 @@ Le cose senza padrone diventano proprietà di colui che se ne impossessa con l�
 
 <sup>3</sup> Chi ritrova una cosa in una casa abitata o in uno stabilimento destinato al servizio od al trasporto pubblico, deve consegnarla al padrone di casa, al locatario od alle persone incaricate della sorveglianza.
 
-Art. 720a[^art_720-1]
-
-[^art_720-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207). Il cpv. 2 entra in vigore il 1° apr. 2004.
-
 ###### b. Nel caso di animali
 
-1 Chi trova un animale smarrito è tenuto, fatto salvo l’articolo 720 capoverso 3, a darne avviso al proprietario e, non conoscendolo, a darne avviso agli oggetti smarriti.
+###### Art. 720*a*[^art_720a-1]
 
-2 I Cantoni designano l’ufficio a cui rivolgere l’avviso.
+<sup>1</sup> Chi trova un animale smarrito è tenuto, fatto salvo l’articolo 720 capoverso 3, a darne avviso al proprietario e, non conoscendolo, a darne avviso agli oggetti smarriti.
+
+<sup>2</sup> I Cantoni designano l’ufficio a cui rivolgere l’avviso.
+
+[^art_720a-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207). Il cpv. 2 entra in vigore il 1° apr. 2004.
 
 ###### 2. Custodia ed incanto pubblico
 
@@ -7958,7 +8071,7 @@ Art. 720a[^art_720-1]
 
 <sup>3</sup> Il ricavo della vendita sostituisce la cosa.
 
-###### 3. Acquisto della proprietà, riconsegna
+###### 3. Acquisto della proprietà, <br>riconsegna
 
 ###### Art. 722
 
@@ -8000,7 +8113,7 @@ Art. 720a[^art_720-1]
 [^art_724-1]: Nuovo testo giusta l’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RS 444.1).
 [^art_724-2]: Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RS 444.1).
 
-###### IV. Cose trasportate e animali sfuggiti
+###### IV. Cose <br>trasportate e animali sfuggiti
 
 ###### Art. 725
 
@@ -8356,7 +8469,7 @@ Il proprietario può fare opposizione ad ogni uso illecito o non conforme alla n
 
 Quando l’usufruttuario non presti, entro un congruo termine assegnatogli, la garanzia per la cosa usufruita, o non desiste dall’uso illecito della cosa, malgrado l’opposizione del proprietario, il giudice gliene toglie il possesso ed ordina la nomina di un curatore fino a nuova disposizione.
 
-###### 3. Obbligo dell’inventario
+###### 3. Obbligo <br>dell’inventario
 
 ###### Art. 763
 
@@ -9018,7 +9131,7 @@ Qualora un diritto di pegno sia stato costituito in grado posteriore senza che n
 
 <sup>2</sup> L’interesse originariamente convenuto non può essere elevato oltre il cinque per cento a pregiudizio dei creditori pignoratizi posteriori.
 
-###### 4. Garanzia per le spese di conservazione
+###### 4. Garanzia per le spese di <br>conservazione
 
 ###### Art. 819
 
@@ -9404,7 +9517,7 @@ I formulari delle cartelle ipotecarie e delle rendite fondiarie sono stabiliti p
 
 <sup>3</sup> Se il titolo è munito di tagliandi d’interesse, il pagamento è fatto solo al loro portatore.
 
-###### 6. Pagamento dopo la trasmissione del creditore
+###### 6. Pagamento dopo la <br>trasmissione del creditore
 
 ###### Art. 862
 
@@ -9444,7 +9557,7 @@ Il credito derivante da una cartella ipotecaria o da una rendita fondiaria esist
 
 Il titolo rilasciato in forma regolare come cartella ipotecaria o come rendita fondiaria, fa stato secondo il suo tenore letterale, per chiunque in buona fede siasi riferito al documento.
 
-###### c. Rapporto fra il titolo e l’iscrizione
+###### c. Rapporto fra il titolo e <br>l’iscrizione
 
 ###### Art. 867
 
@@ -9452,7 +9565,7 @@ Il titolo rilasciato in forma regolare come cartella ipotecaria o come rendita f
 
 <sup>2</sup> Chi ha acquistato il titolo in buona fede ha però diritto alla rifusione dei danni secondo le norme relative al registro fondiario.
 
-###### 2. Esercizio dei diritti del creditore
+###### 2. Esercizio dei diritti del <br>creditore
 
 ###### Art. 868
 
@@ -9500,7 +9613,7 @@ Il debitore può far valere solo quelle eccezioni, le quali si riferiscono all�
 
 Fatto il pagamento integrale, il debitore può esigere che il creditore gli rimetta il titolo non invalidato.
 
-###### VII. Modificazione nel rapporto giuridico
+###### VII. Modificazione nel <br>rapporto giuridico
 
 ###### Art. 874
 
@@ -9512,7 +9625,7 @@ Fatto il pagamento integrale, il debitore può esigere che il creditore gli rime
 
 ##### Capo quarto: <br>Della emissione di titoli di prestito con garanzia immobiliare
 
-###### A. Obbligazioni di prestiti con garanzia immobiliare
+###### A. Obbligazioni di prestiti con garanzia <br>immobiliare
 
 ###### Art. 875
 
@@ -9521,7 +9634,7 @@ Le obbligazioni di un prestito, nominative od al portatore, possono essere garan
 - 1. mediante costituzione di un’ipoteca o di una cartella ipotecaria per l’intiero prestito, con designazione di un rappresentante dei creditori e del debitore;
 - 2. mediante costituzione di un pegno immobiliare per l’intiero prestito a favore dell’istituto o della persona incaricata dell’emissione e la costituzione, a favore dei creditori delle obbligazioni, di un diritto di pegno sul titolo ipotecario complessivo.
 
-###### B. Emissione di cartelle ipotecarie e di rendite fondiarie per serie
+###### B. Emissione di cartelle <br>ipotecarie e di rendite fondiarie per serie
 
 ###### I. In genere
 
@@ -9565,7 +9678,7 @@ L’emittente, ancorché sia designato come rappresentante, non può apportare a
 
 ###### 2. Rimborso
 
-###### a. Piano di ammortizzazione
+###### a. Piano di <br>ammortizzazione
 
 ###### Art. 881
 
@@ -9593,7 +9706,7 @@ I rimborsi devono in ogni caso essere applicati all’ammortizzazione in occasio
 
 ##### Capo primo: Del pegno manuale e del diritto di ritenzione
 
-###### A. Pegno manuale
+###### A. Pegno <br>manuale
 
 ###### I. Costituzione
 
@@ -9750,7 +9863,7 @@ Il creditore pignoratizio non può senza il consenso del pignorante dare in pegn
 
 <sup>3</sup> Per la costituzione di pegno sopra altri diritti, è necessaria, oltre la scrittura di pegno, l’osservanza delle formalità prescritte per la loro trasmissione.
 
-###### II. Per cartevalori
+###### II. Per <br>cartevalori
 
 ###### Art. 901
 
@@ -9838,7 +9951,7 @@ Il pegno è costituito con la consegna dell’oggetto impegnato all’istituto e
 
 <sup>2</sup> L’istituto non può far valere un credito personale.
 
-###### 2. Diritto sull’eccedenza
+###### 2. Diritto <br>sull’eccedenza
 
 ###### Art. 911
 
@@ -9934,7 +10047,7 @@ Il possesso non si perde per un impedimento od un’interruzione del suo eserciz
 
 Se la consegna ha luogo fra assenti, essa è compiuta con la consegna della cosa all’acquirente od al suo rappresentante.
 
-###### III. Senza consegna
+###### III. Senza <br>consegna
 
 ###### Art. 924
 
@@ -9944,7 +10057,7 @@ Se la consegna ha luogo fra assenti, essa è compiuta con la consegna della cosa
 
 <sup>3</sup> Il terzo può rifiutare la consegna all’acquirente per gli stessi motivi per i quali l’avrebbe potuta rifiutare all’alienante.
 
-###### IV. Titoli rappresentanti merci
+###### IV. Titoli <br>rappresentanti merci
 
 ###### Art. 925
 
@@ -10184,7 +10297,7 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 
 <sup>3</sup> Il proprietario può sempre domandare che una singola parcella sia intavolata a parte, sotto riserva dei diritti acquisiti.
 
-###### d. Libro giornale, documenti
+###### d. Libro <br>giornale, documenti
 
 ###### Art. 948
 
@@ -10296,7 +10409,7 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 
 <sup>3</sup> È riservato uno speciale regolamento circa l’ulteriore diritto di ricorso all’autorità federale.
 
-###### 3. Misure disciplinari
+###### 3. Misure <br>disciplinari
 
 ###### Art. 957
 
@@ -10311,7 +10424,7 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 
 ##### B. Iscrizione
 
-###### I. Diritti da iscriversi
+###### I. Diritti da <br>iscriversi
 
 ###### 1. Proprietà e diritti reali
 
@@ -10384,7 +10497,7 @@ Un’annotazione non impedisce l’iscrizione di un diritto di grado posteriore.
 
 ###### 1. Indicazioni
 
-###### a. Per le iscrizioni
+###### a. Per le <br>iscrizioni
 
 ###### Art. 963
 
@@ -10394,7 +10507,7 @@ Un’annotazione non impedisce l’iscrizione di un diritto di grado posteriore.
 
 <sup>3</sup> I funzionari ai quali è commessa dal diritto cantonale la celebrazione degli atti pubblici, possono essere incaricati dai Cantoni di notificare per l’iscrizione nel registro fondiario i rapporti giuridici risultanti dai loro atti.
 
-###### b. Per le cancellazioni
+###### b. Per le <br>cancellazioni
 
 ###### Art. 964
 
@@ -10452,7 +10565,7 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 ##### C. Pubblicità del registro
 
-###### I. Comunicazione di informazioni e consultazione
+###### I. Comunicazione di <br>informazioni e consultazione
 
 ###### Art. 970[^art_970-1]
 
@@ -10571,7 +10684,7 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 ##### II. Retroattività
 
-###### 1. Ordine pubblico e buoni costumi
+###### 1. Ordine <br>pubblico e buoni costumi
 
 ###### Art. 2
 
@@ -10579,7 +10692,7 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 <sup>2</sup> Perciò le disposizioni del diritto anteriore incompatibili con l’ordine pubblico ed i buoni costumi secondo il concetto della nuova legge si ritengono abrogate.
 
-###### 2. Rapporti regolati dalla legge
+###### 2. Rapporti <br>regolati dalla legge
 
 ###### Art. 3
 
@@ -10709,7 +10822,7 @@ La svizzera maritatasi sotto la legge anteriore può entro un anno dall’entrat
 
 [^art_8b-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1 FF 1979 II 1119).
 
-##### II. Regime dei beni nei matrimoni celebrati prima del 1° gennaio 1912
+##### II. Regime dei beni nei <br>matrimoni celebrati prima del 1° gennaio 1912
 
 ###### Art. 9[^art_9-1]
 
@@ -10718,7 +10831,7 @@ Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono
 [^art_9-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
 [^art_9-2]: Per l’applicazione del diritto transitorio vedi anche le previgenti disposizioni del titolo sesto, alla fine del Codice civile.
 
-##### II.bis Regime dei beni nei matrimoni celebrati dopo il 1o gennaio 1912
+##### II.bis Regime dei beni nei <br>matrimoni celebrati dopo il 1o gennaio 1912
 
 ###### 1. In genere
 
@@ -10730,7 +10843,7 @@ Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono
 
 [^art_9a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1 FF 1979 II 1119).
 
-###### 2. Passaggio dall’unione dei beni alla partecipazione agli acquisti
+###### 2. Passaggio dall’unione dei beni alla <br>partecipazione agli acquisti
 
 ###### a. Modificazione delle masse patrimoniali
 
@@ -10874,7 +10987,7 @@ Le norme sulla protezione dei creditori in caso di modificazione del regime dei 
 
 ###### IIIbis. Adozione
 
-###### 1. Mantenimento del diritto anteriore
+###### 1. Mantenimento del diritto <br>anteriore
 
 ###### Art. 12*a*[^art_12a-1]
 
@@ -10950,7 +11063,7 @@ Le disposizioni della legge nuova sulla contestazione del riconoscimento dopo il
 
 [^art_13a-1]: Introdotto dal n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
-#### IVbis. Termine per l’accertamento e la contestazione del rapporto di filiazione
+#### IVbis. Termine per l’accertamento e la <br>contestazione del rapporto di <br>filiazione
 
 ##### Art. 13*b*[^art_13b-1]
 
@@ -10976,7 +11089,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 <sup>3</sup> Le tutele incominciate secondo il diritto anteriore, non ammesse dal nuovo codice, devono essere sciolte, ma sussistono sino alla dichiarazione di scioglimento.
 
-##### VI. Privazione della libertà a scopo d’assistenza
+##### VI. Privazione della libertà a scopo <br>d’assistenza
 
 ###### Art. 14*a*[^art_14a-1]
 
@@ -11038,7 +11151,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 ##### IV. Diritti di proprietà speciali
 
-###### 1. Alberi nell’altrui fondo
+###### 1. Alberi <br>nell’altrui fondo
 
 ###### Art. 20[^art_20-2]
 
@@ -11082,7 +11195,7 @@ Per assoggettare alla nuova legge la proprietà per piani trasformata e iscriver
 
 Le servitù costituite prima dell’entrata in vigore di questo codice rimangono in vigore senza iscrizione anche dopo l’introduzione del registro fondiario, ma finché non sono iscritte non sono opponibili ai terzi di buona fede.
 
-##### VI. Pegno immobiliare
+##### VI. Pegno <br>immobiliare
 
 ###### 1. Riconoscimento dei titoli preesistenti
 
@@ -11190,7 +11303,7 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 [^art_33-1]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
 
-##### VII. Pegno mobiliare
+##### VII. Pegno <br>mobiliare
 
 ###### 1. Formalità
 
@@ -11284,7 +11397,7 @@ Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codi
 
 <sup>3</sup> I diritti reali già iscritti nei libri pubblici conformemente al diritto anteriore, saranno trascritti d’officio nel registro fondiario in quanto possano essere costituiti secondo la legge nuova.
 
-###### b. Conseguenza della non iscrizione
+###### b. Conseguenza della non <br>iscrizione
 
 ###### Art. 44
 
@@ -11406,9 +11519,9 @@ Le concessioni di acque pubbliche, in quanto siano date per almeno trent’anni 
 
 #### F. a H. ...
 
-##### Art. 57[^art_57-1]
+##### Art. 57[^art_57-3]
 
-[^art_57-1]: Abrogato dall’art. 53 cpv. 1 lett. b della LF dell’8 nov. 1934 su le banche e le casse di risparmio (RS 952.0).
+[^art_57-3]: Abrogato dall’art. 53 cpv. 1 lett. b della LF dell’8 nov. 1934 su le banche e le casse di risparmio (RS 952.0).
 
 #### J. Modificazioni della legge <br>sull’esecuzione e sul fallimento
 
@@ -11845,7 +11958,7 @@ Morendo il marito, la moglie ricupera i beni da lei apportati che si rinvenisser
 
 ##### A. Comunione universale
 
-###### I. Beni matrimoniali
+###### I. Beni <br>matrimoniali
 
 ###### Art. 215
 
@@ -11855,7 +11968,7 @@ Morendo il marito, la moglie ricupera i beni da lei apportati che si rinvenisser
 
 <sup>3</sup> Se un coniuge afferma che un bene non appartiene alla comunione deve fornirne la prova.
 
-###### II. Amministrazione e disposizione
+###### II. Amministrazione e <br>disposizione
 
 ###### 1. Ordinaria
 
@@ -12013,7 +12126,7 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>3</sup> La procedura esecutiva fra i membri della comunione è soggetta alle restrizioni stabilite per i coniugi.
 
-###### III. Amministrazione e rappresentanza
+###### III. Amministrazione e <br>rappresentanza
 
 ###### Art. 231
 
@@ -12054,7 +12167,7 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>2</sup> Se lo scioglimento è chiesto dal creditore di uno dei figli, gli altri membri della comunione possono domandare la sua esclusione.
 
-###### 4. Per matrimonio o per morte di un figlio
+###### 4. Per <br>matrimonio o per morte di un figlio
 
 ###### Art. 235
 
@@ -12146,7 +12259,7 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>3</sup> In caso di insolvenza del marito, la moglie è tenuta per i debiti contratti dall’uno o dall’altro dei coniugi per l’economia domestica comune.
 
-###### II. Fallimento del marito o pignoramento
+###### II. Fallimento del marito o <br>pignoramento
 
 ###### Art. 244
 
