@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20051201/fr"
-version_date: "2005-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20060101/fr"
+version_date: "2006-01-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 29 novembre 2005)
+du 30 mars 1911 (Etat le 6 décembre 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -48,7 +48,7 @@ Code des obligations
 
 <sup>2</sup> Cette manifestation peut être expresse ou tacite.
 
-###### 2. Points secondaires réservés
+###### 2. Points <br>secondaires réservés
 
 ###### Art. 2
 
@@ -168,7 +168,7 @@ Lorsque la loi exige qu’un contrat soit fait en la forme écrite, cette règle
 
 <sup>2</sup> …[^art_13-1]
 
-[^art_13-1]: Abrogé par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, avec effet au 1<sup>er</sup> janv. 2005 (RS 943.03).
+[^art_13-1]: Abrogé par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, avec effet au 1er janv. 2005 (RS 943.03).
 
 ###### c. Signature
 
@@ -183,7 +183,7 @@ Lorsque la loi exige qu’un contrat soit fait en la forme écrite, cette règle
 <sup>3</sup> La signature des aveugles ne les oblige que si elle a été dûment légalisée, ou s’il est établi qu’ils ont connu le texte de l’acte au moment de signer.
 
 [^art_14-1]: RS 943.03
-[^art_14-2]: Introduit par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RS 943.03).
+[^art_14-2]: Introduit par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 
 ###### d. Marques <br>pouvant remplacer la signature
 
@@ -422,7 +422,7 @@ Les règles concernant l’erreur s’appliquent par analogie, lorsque la volont
 
 Sont réservées les dispositions spéciales sur les pouvoirs des représentants et organes de sociétés, ainsi que des fondés de procuration et autres mandataires commerciaux.
 
-##### H. Droit de <br>révocation en matière de <br>démarchage à domicile ou de contrats <br>semblables
+##### H. Droit de <br>révocation en matière de <br>démarchage <br>à domicile ou de contrats <br>semblables
 
 ###### I. Champ <br>d’application
 
@@ -701,13 +701,13 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 ###### Art. 59*a*[^art_59a-1]
 
-<sup>1</sup> Le titulaire d’une clé de signature répond envers les tiers des <br>dommages que ces derniers ont subis parce qu’ils se sont fiés à un certificat qualifié valable délivré par un fournisseur de services de certification reconnu au sens de la loi du 19 décembre 2003 sur la signature électronique[^art_59a-2].
+<sup>1</sup> Le titulaire d’une clé de signature répond envers les tiers des dommages que ces derniers ont subis parce qu’ils se sont fiés à un certificat qualifié valable délivré par un fournisseur de services de certification reconnu au sens de la loi du 19 décembre 2003 sur la signature électronique[^art_59a-2].
 
 <sup>2</sup> Le titulaire de la clé de signature est libéré de sa responsabilité s’il peut établir de manière crédible qu’il a pris les mesures de sécurité raisonnablement imposées par les circonstances pour éviter une utilisation abusive de la clé de signature.
 
 <sup>3</sup> Le Conseil fédéral arrête les mesures de sécurité à prendre au sens de l’al. 2.
 
-[^art_59a-1]: Introduit par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RS 943.03).
+[^art_59a-1]: Introduit par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 [^art_59a-2]: RS 943.03
 
 ##### G. Prescription
@@ -1871,7 +1871,7 @@ Sont réservées les règles spéciales auxquelles la loi soumet la cession de c
 
 [^art_182-1]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
 
-##### VII. En matière de partages et de ventes immobilières
+##### VII. En matière de partages et de ventes <br>immobilières
 
 ###### Art. 183
 
@@ -1941,7 +1941,7 @@ Sauf usage ou convention contraire, les frais de la délivrance, notamment ceux 
 
 ###### 3. Demeure du vendeur
 
-###### a. Dans les <br>ventes commerciales
+###### a. Dans les <br>ventes <br>commerciales
 
 ###### Art. 190
 
@@ -2164,7 +2164,7 @@ Le vendeur qui a induit l’acheteur en erreur intentionnellement ne peut se pr�
 
 ##### C. Obligations de l’acheteur
 
-###### I. Paiement du prix et acceptation de la chose
+###### I. Paiement du prix et <br>acceptation de la chose
 
 ###### Art. 211
 
@@ -2275,7 +2275,7 @@ Si le titulaire du droit de préemption entend exercer son droit, il doit l’in
 
 [^art_216e-1]: Introduit par le ch. II de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
 
-##### B. Vente conditionnelle et <br>réserve de propriété
+##### B. Vente <br>conditionnelle et <br>réserve de propriété
 
 ###### Art. 217
 
@@ -3139,7 +3139,7 @@ Une partie peut résilier le bail d’une habitation en observant un délai de c
 
 Une partie peut résilier le bail d’un local commercial en observant un délai de congé de six mois pour le terme fixé par l’usage local ou, à défaut d’un tel usage, pour la fin d’un trimestre de bail.
 
-###### 5. Chambres meublées et <br>places de stationnement
+###### 5. Chambres meublées et <br>places de <br>stationnement
 
 ###### Art. 266*e*
 
@@ -3539,7 +3539,7 @@ Les cantons désignent les autorités compétentes et règlent la procédure.
 
 Pour les baux d’habitations, les parties ne peuvent pas exclure la compétence des autorités de conciliation et des autorités judiciaires en désignant par convention des tribunaux arbitraux. L’art. 274*a*, al. 1, let. e, est réservé.
 
-##### E. Procédure relative aux baux d’habitations et de locaux commerciaux
+##### E. Procédure <br>relative aux baux d’habitations et de locaux <br>commerciaux
 
 ###### I. Principe
 
@@ -4451,7 +4451,7 @@ En cas de maternité, la travailleuse a droit, après l’accouchement, à un co
 
 [^art_329f-1]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
 
-###### IX. Autres obligations
+###### IX. Autres <br>obligations
 
 ###### 1. Sûreté
 
@@ -4489,7 +4489,7 @@ En cas de maternité, la travailleuse a droit, après l’accouchement, à un co
 
 <sup>5</sup> L’employeur livre à la Centrale du 2e pilier, sur demande de celle-ci, les informations dont il dispose et qui pourraient permettre de retrouver les ayants droit d’avoirs oubliés ou les institutions qui les gèrent.[^art_331-3]
 
-[^art_331-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1<sup>er</sup> janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
+[^art_331-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 [^art_331-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RS 831.42).
 [^art_331-3]: Introduit par le ch. II 2 de la LF du 18 déc. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1384 1387; FF 1998 4873).
 
@@ -4521,7 +4521,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 [^art_331c-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RS 831.42).
 
-###### V. Encouragement à la propriété du logement
+###### V. Encouragement à la <br>propriété du logement
 
 ###### 1. Mise en gage
 
@@ -6241,7 +6241,7 @@ Les cantons peuvent soumettre à des prescriptions spéciales les agents de chan
 
 ##### B. Obligations de l’agent
 
-###### I. Règles générales et ducroire
+###### I. Règles <br>générales et ducroire
 
 ###### Art. 418*c*
 
@@ -6487,7 +6487,7 @@ Si les actes du gérant ont été ratifiés par le maître, les règles du manda
 
 ##### II. Obligations du commissionnaire
 
-###### 1. Avis obligatoire et assurance
+###### 1. Avis <br>obligatoire et assurance
 
 ###### Art. 426
 
@@ -6551,7 +6551,7 @@ Si les actes du gérant ont été ratifiés par le maître, les règles du manda
 
 <sup>2</sup> Quant aux affaires qui n’ont pu être faites pour d’autres causes, le commissionnaire peut seulement réclamer, pour ses démarches, l’indemnité qui est due selon l’usage de la place.
 
-###### b. Déchéance; commissionnaire tenu pour acheteur ou vendeur
+###### b. Déchéance; commissionnaire tenu pour <br>acheteur ou vendeur
 
 ###### Art. 433
 
@@ -7024,7 +7024,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>3</sup> Les créances de l’entrepositaire sont garanties par un droit de rétention sur les marchandises, aussi longtemps qu’il est en possession de celles-ci ou qu’il en peut disposer au moyen du titre qui les représente.
 
-##### V. Restitution des marchandises
+##### V. Restitution des <br>marchandises
 
 ###### Art. 486
 
@@ -7237,7 +7237,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 [^art_503-1]: Nouvelle teneur selon le ch. II art. 1er ch. 12 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du présent code, disp. fin. et trans. tit. X).
 
-###### f. Droit d’imposer le paiement
+###### f. Droit <br>d’imposer le paiement
 
 ###### Art. 504
 
@@ -7247,7 +7247,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>3</sup> Si le créancier y consent, la caution peut le désintéresser même avant l’exigibilité de la dette. Elle ne peut cependant exercer son droit de recours contre le débiteur avant que la dette ne soit exigible.
 
-###### g. Avis du créancier et <br>intervention dans la faillite et <br>le concordat du débiteur
+###### g. Avis du <br>créancier et <br>intervention dans la faillite et <br>le concordat du débiteur
 
 ###### Art. 505
 
@@ -7295,7 +7295,7 @@ La caution peut requérir des sûretés du débiteur et, si la dette est exigibl
 
 <sup>3</sup> Est réservée l’action résultant de l’enrichissement illégitime du créancier.
 
-#### C. Fin du cautionnement
+#### C. Fin du <br>cautionnement
 
 ##### I. En vertu <br>de la loi
 
@@ -7844,7 +7844,7 @@ La société peut, sous sa raison sociale, acquérir des droits et s’engager, 
 
 ##### B. Représentation
 
-###### I. Droit de représenter la société
+###### I. Droit de <br>représenter la société
 
 ###### Art. 563
 
@@ -8072,7 +8072,7 @@ Les héritiers d’un associé doivent désigner un mandataire commun, qui les r
 
 Après la fin de la liquidation, les liquidateurs requièrent la radiation de la raison sociale au registre du commerce.
 
-##### H. Conservation des livres et autres documents
+##### H. Conservation des livres et <br>autres documents
 
 ###### Art. 590
 
@@ -8623,7 +8623,7 @@ Sont inscrits au registre du commerce:
 
 ##### H. Acquisition de la personnalité
 
-###### I. Moment; inaccomplissement des conditions légales
+###### I. Moment; <br>inaccomplissement des conditions <br>légales
 
 ###### Art. 643
 
@@ -9409,9 +9409,10 @@ L’actif immobilisé peut être évalué au plus à son prix d’acquisition ou
 
 <sup>5</sup> Sous réserve des dispositions de droit public, les entreprises de transport concessionnaires ne sont pas tenues de constituer cette réserve.
 
-<sup>6</sup> Les institutions d’assurance doivent constituer cette réserve selon un plan de gestion approuvé par l’autorité de surveillance compétente.
+<sup>6</sup> …[^art_671-2]
 
 [^art_671-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_671-2]: Abrogé par le ch. II 1 de l'annexe à la loi du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RS 961.01).
 
 ###### 2. Réserve pour actions propres
 
@@ -10072,7 +10073,7 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 
 <sup>2</sup> Les dispositions statutaires qui prévoient pour la prise de certaines décisions une plus forte majorité que celle prévue par la loi ne peuvent être adoptées qu’à la majorité prévue.
 
-<sup>3</sup> Les titulaires d’actions nominatives qui n’ont pas adhéré à une décision ayant pour objet la transformation du but social ou l’introduction d’actions à droit de vote privilégié ne sont pas liés par les restrictions statutaires de la transmissibilité des actions pendant un délai de six mois à compter de la publication de cette décision dans la *Feuille* *officielle**suisse du commerce.*
+<sup>3</sup> Les titulaires d’actions nominatives qui n’ont pas adhéré à une décision ayant pour objet la transformation du but social ou l’introduction d’actions à droit de vote privilégié ne sont pas liés par les restrictions statutaires de la transmissibilité des actions pendant un délai de six mois à compter de la publication de cette décision dans la *Feuille officielle suisse du commerce.*
 
 [^art_704-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 [^art_704-2]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
@@ -11850,7 +11851,9 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 <sup>3</sup> Lorsque les réserves ne dépassent pas la moitié de la fortune sociale restante ou, s’il existe des titres constatant les parts sociales, la moitié du capital social, elles ne peuvent être affectées qu’à couvrir des pertes ou à des mesures tendant à permettre que le but social soit atteint en temps de crise.
 
-<sup>4</sup> Les sociétés d’assurance concessionnaires constituent leur fonds de réserve conformément au plan d’exploitation approuvé par le Conseil fédéral.
+<sup>4</sup> …[^art_860-1]
+
+[^art_860-1]: Abrogé par le ch. II 1 de l'annexe à la loi du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RS 961.01).
 
 ###### 4. Emploi de l’excédent par les sociétés de crédit
 
@@ -12649,6 +12652,14 @@ Lorsqu’une maison dont la raison de commerce est inscrite cesse d’exister ou
 ###### Art. 941
 
 Le préposé au registre du commerce doit inviter les intéressés à requérir les inscriptions obligatoires et, au besoin, y procéder d’office.
+
+###### 3. Information <br>de l’autorité de surveillance
+
+###### Art. 941*a*[^art_941a-1]
+
+Le préposé au registre du commerce informe l’autorité de surveillance de tout manquement aux exigences légales portant sur l’organisation des fondations.
+
+[^art_941a-1]: Introduit par le ch. 1 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 ##### VIII. Inobservation des <br>prescriptions
 
@@ -15348,7 +15359,7 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 [^art_6-4]: [RS 2 768; RO 1966 57 art. 69]
 [^art_6-5]: [RO 1949 II 1394]
 [^art_6-6]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
-[^art_6-7]: RS 834.1. Actuellement «loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée ou dans la protection civile».
+[^art_6-7]: RS 834.1. Actuellement «LF sur les allocations pour perte de gain en cas de service et de maternité».
 [^art_6-8]: RS 221.215.311
 [^art_6-9]: [RO 1962 1127, 1964 423 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]
 [^art_6-10]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RO 1979 1687 art. 75]
