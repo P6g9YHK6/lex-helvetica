@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20060101/fr"
-version_date: "2006-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20060401/fr"
+version_date: "2006-04-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,11 +15,11 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 27 décembre 2005)
+du 21 décembre 1937 (Etat le 28 mars 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 64bis de la constitution[^preamble-1],[^preamble-2], <br>vu le message du Conseil fédéral du 23 juillet 1918[^preamble-3],
+vu l’art. 64bis de la constitution[^preamble-1],[^preamble-2] <br>vu le message du Conseil fédéral du 23 juillet 1918[^preamble-3],
 
 arrête:
 
@@ -4800,9 +4800,33 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 <sup>9</sup> L’application de l’art. 14 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération est réservée pour ce qui est du droit à l’information.
 
+*Art. 351**novies*[^art_351octies-4]
+
 [^art_351octies-1]: Introduit par le ch. I de la LF du 18 juin 1999 (Système informatisé de gestion et d’indexation de dossiers et de personnes de l’Office fédéral de la police), en vigueur depuis le 1er juillet 2000 (RO 2000 1855 1857; FF 1997 IV 1149).
 [^art_351octies-2]: RS 360
 [^art_351octies-3]: RS 120
+[^art_351octies-4]: Introduit par l'art. 2 de l'AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Confédération suisse et l’Office européen de police, en vigueur depuis le 1er avril 2006 (RO 2006 1017 1018; FF 2005 895).
+
+###### e. Coopération avec Europol.
+
+##### Echange de données
+
+1 L’Office fédéral de la police peut transmettre des données personnelles à l’Office européen de police (Europol), y compris des données sensibles et des profils de la personnalité.
+
+2 La transmission de ces données est soumise notamment aux conditions prévues aux art. 3 et 10 à 13 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^echange_de_données-1].
+
+3 Lorsqu’il transmet des données à Europol, l’Office fédéral de la police lui notifie leur finalité ainsi que toute restriction de traitement à laquelle il est lui-même soumis par le droit fédéral ou le droit cantonal.
+
+[^echange_de_données-1]: RS 0.360.268.2
+
+##### Extension du mandat
+
+###### Art. 351decies[^art_351decies-1]
+
+Le Conseil fédéral est autorisé à convenir avec Europol d’une modification du champ d’application du mandat, dans le cadre de l’art. 3, par. 3, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^art_351decies-2].
+
+[^art_351decies-1]: Introduit par l'art. 2 de l'AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Confédération suisse et l’Office européen de police, en vigueur depuis le 1er avril 2006 (RO 2006 1017 1018; FF 2005 895).
+[^art_351decies-2]: RS 0.360.268.2
 
 #### 3. Entraide <br>judiciaire.
 
@@ -5253,7 +5277,7 @@ Les cantons prendront les mesures pour disposer de locaux ou d’établissements
 
 ##### Art. 386 à 390[^art_386-1]
 
-[^art_386-1]: Abrogés par l’art. 7 al. 2 de la LF du 6 oct. 1966 sur les subventions de la Confédération aux établissements servant à l’exécution des peines et mesures et aux maisons d’éducation [RO 1967 31]. Voir cependant l'art. 386 dans la version de la modification du 13 déc. 2002 à la fin du présent texte.
+[^art_386-1]: Abrogés par l’art. 7 al. 2 de la LF du 6 oct. 1966 sur les subventions de la Confédération aux établissements servant à l’exécution des peines et mesures et aux maisons d’éducation [RO 1967 31]. Voir cependant l’art. 386 dans la version de la modification du 13 déc. 2002 à la fin du présent texte.
 
 #### 5. Surveillance cantonale
 
