@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20060101/it"
-version_date: "2006-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20060401/it"
+version_date: "2006-04-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -19,7 +19,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 6 dicembre 2005)
+del 30 marzo 1911 (Stato 28 marzo 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -4471,6 +4471,22 @@ Dopo il parto la lavoratrice ha diritto a un congedo di maternità di almeno 14 
 
 <sup>2</sup> A richiesta esplicita del lavoratore, l’attestato deve essere limitato alla natura e alla durata del rapporto di lavoro.
 
+###### 3. Obbligo di informare
+
+###### Art. 330*b*[^art_330b-1]
+
+<sup>1</sup> Se il rapporto di lavoro è stato stipulato per una durata indeterminata o per più di un mese, il datore di lavoro deve informare per scritto il lavoratore, al più tardi un mese dopo l’inizio del rapporto di lavoro, su:
+
+- a. il nome dei contraenti;
+- b. la data d’inizio del rapporto di lavoro;
+- c. la funzione del lavoratore;
+- d. il salario e gli eventuali supplementi salariali;
+- e. la durata settimanale del lavoro.
+
+<sup>2</sup> Se elementi contrattuali oggetto dell’obbligo di informare di cui al capoverso 1 sono modificati durante il rapporto di lavoro, le modifiche devono essere comunicate per scritto al lavoratore al più tardi un mese dopo la loro entrata in vigore.
+
+[^art_330b-1]: Introdotto dall'art. 2 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203 5863).
+
 ##### D. Previdenza <br>a favore del <br>personale
 
 ###### I. Obblighi del datore di lavoro
@@ -5471,7 +5487,10 @@ Il diritto imperativo federale e cantonale prevale sul contratto collettivo; non
 
 <sup>5</sup> Per adempiere i compiti loro affidati, le Commissioni tripartite hanno il diritto di ottenere informazioni dalle aziende e di consultare tutti i documenti necessari all’esecuzione dell’inchiesta. In caso di contestazione decide in merito l’autorità competente designata dalla Confederazione o dal Cantone.
 
+<sup>6</sup> Se necessario per l’esecuzione delle loro inchieste, le Commissioni tripartite che ne fanno domanda ricevono dall’Ufficio federale di statistica i dati personali contenuti in contratti collettivi di impresa.[^art_360b-2]
+
 [^art_360b-1]: Introdotto dal n. 2 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2003 (RS 823.20).
+[^art_360b-2]: Introdotto dall'art. 2 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203 5863).
 
 ###### 3. Segreto d’ufficio
 
@@ -9415,7 +9434,7 @@ L’attivo fisso non può essere valutato con un importo superiore al prezzo d�
 <sup>6</sup> …[^art_671-2]
 
 [^art_671-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_671-2]: Abrogato dal n. II 1 dell'all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 (RS 961.01).
+[^art_671-2]: Abrogato dal n. II 1 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 (RS 961.01).
 
 ###### 2. Riserva per azioni proprie
 
@@ -11859,7 +11878,7 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 <sup>4</sup> …[^art_860-1]
 
-[^art_860-1]: Abrogato dal n. II 1 dell'all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 (RS 961.01).
+[^art_860-1]: Abrogato dal n. II 1 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 (RS 961.01).
 
 ###### 4. Avanzo netto nelle società <br>cooperative <br>di credito
 
