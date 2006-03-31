@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20060101/fr"
-version_date: "2006-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20060401/fr"
+version_date: "2006-04-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 6 décembre 2005)
+du 30 mars 1911 (Etat le 28 mars 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -4473,6 +4473,22 @@ En cas de maternité, la travailleuse a droit, après l’accouchement, à un co
 
 <sup>2</sup> A la demande expresse du travailleur, le certificat ne porte que sur la nature et la durée des rapports de travail.
 
+###### 3. Obligation d’informer
+
+###### Art. 330*b*[^art_330b-1]
+
+<sup>1</sup> Lorsque le rapport de travail a été convenu pour une durée indéterminée ou pour plus d’un mois, l’employeur doit informer le travailleur par écrit, au plus tard un mois après le début du rapport de travail, sur les points suivants:
+
+- a. le nom des parties;
+- b. la date du début du rapport de travail;
+- c. la fonction du travailleur;
+- d. le salaire et les éventuels suppléments salariaux;
+- e. la durée hebdomadaire du travail.
+
+<sup>2</sup> Lorsque des éléments faisant l’objet de l’information écrite obligatoire au sens de l’al. 1 sont modifiés durant le rapport de travail, les modifications doivent être communiquées par écrit au travailleur, au plus tard un mois après qu’elles ont pris effet.
+
+[^art_330b-1]: Introduit par l'art. 2 ch. 2 de l'AF du 17 déc. 2004 portant approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+
 ##### D. Prévoyance en faveur du <br>personnel
 
 ###### I. Obligations de l’employeur
@@ -5472,7 +5488,10 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 
 <sup>5</sup> Afin qu’elles soient en mesure de remplir leurs tâches, les commissions tripartites ont, dans les entreprises, le droit d’obtenir des renseignements et de consulter tout document nécessaire à l’exécution de l’enquête. En cas de litige, une autorité désignée à cet effet par la Confédération ou par le canton tranche.
 
+<sup>6</sup> Lorsque cela est nécessaire à l’exécution de leurs enquêtes, les commissions tripartites qui en font la demande peuvent obtenir de l’Office fédéral de la statistique les données individuelles contenues dans des conventions collectives de travail d’entreprises.[^art_360b-2]
+
 [^art_360b-1]: Introduit par le ch. 2 de l’annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RS 823.20).
+[^art_360b-2]: Introduit par l'art. 2 ch. 2 de l'AF du 17 déc. 2004 portant approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
 
 ###### 3. Secret de fonction
 
@@ -9412,7 +9431,7 @@ L’actif immobilisé peut être évalué au plus à son prix d’acquisition ou
 <sup>6</sup> …[^art_671-2]
 
 [^art_671-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-[^art_671-2]: Abrogé par le ch. II 1 de l'annexe à la loi du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RS 961.01).
+[^art_671-2]: Abrogé par le ch. II 1 de l’annexe à la loi du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RS 961.01).
 
 ###### 2. Réserve pour actions propres
 
@@ -11853,7 +11872,7 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 <sup>4</sup> …[^art_860-1]
 
-[^art_860-1]: Abrogé par le ch. II 1 de l'annexe à la loi du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RS 961.01).
+[^art_860-1]: Abrogé par le ch. II 1 de l’annexe à la loi du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RS 961.01).
 
 ###### 4. Emploi de l’excédent par les sociétés de crédit
 
