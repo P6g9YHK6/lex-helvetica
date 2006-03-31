@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20060101/it"
-version_date: "2006-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20060401/it"
+version_date: "2006-04-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 27  dicembre 2005)
+del 21 dicembre 1937 (Stato 28  marzo 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -4037,9 +4037,12 @@ Se ai diversi reati è comminata la medesima pena, sono competenti le autorità 
 
 #### Contestazioni sul foro
 
-##### Art. 351<sup>273</sup>
+##### Art. 351[^art_351-1]
 
-Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il Tribunale penale federale designa il Cantone cui spetta il diritto e il dovere di perseguire e di giudicare.<sup>274</sup>
+Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il Tribunale penale federale designa il Cantone cui spetta il diritto e il dovere di perseguire e di giudicare.[^art_351-2]
+
+[^art_351-1]: Nuovo testo giusta il n. 8 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 173.71). 
+[^art_351-2]: Vedi altresì l’art. 264 PP (RS 312.0).
 
 #### 2a. Assistenza in materia di
 
@@ -4047,14 +4050,14 @@ Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il
 
 #### a. Sistema di ricerca informatizzato di polizia (RIPOL)
 
-##### Art. 351<sup>bis</sup> [^art_351-1]
+##### Art. 351<sup>bis</sup> [^art_351-3]
 
 <sup>1</sup> La Confederazione gestisce, insieme ai Cantoni, un sistema di ricerca informatizzato di persone e oggetti (RIPOL), allo scopo di assistere le autorità federali e cantonali nell’adempimento dei compiti legali seguenti:
 
 - a. arresto di persone o ricerca della loro dimora nell’ambito di un’inchiesta penale o dell’esecuzione di una pena o di una misura;
 - b. internamento di persone in caso di misure tutorie o di privazione della libertà a fini assistenziali;
 - c. ricerca della dimora delle persone scomparse;
-- d. controllo delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931[^art_351-2] concernente la dimora e il domicilio degli stranieri;
+- d. controllo delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931[^art_351-4] concernente la dimora e il domicilio degli stranieri;
 - e. comunicazione di disconoscimenti di licenze di condurre straniere;
 - f. ricerca della dimora dei conducenti dei veicoli a motore senza protezione assicurativa;
 - g. ricerca di veicoli e oggetti perduti o rubati.
@@ -4064,10 +4067,10 @@ Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il
 - a. Ufficio federale di polizia;
 - b. Ministero pubblico della Confederazione;
 - c. Ufficio centrale per la repressione del rapimento internazionale dei minori;
-- d. Ufficio federale della migrazione;[^art_351-3]
-- e. ...[^art_351-4]
+- d. Ufficio federale della migrazione;[^art_351-5] e. ...[^art_351-6]
 - f. Direzione generale delle dogane;
-- g. autorità della giustizia militare; h. autorità cantonali di polizia e altre autorità cantonali civili.
+- g. autorità della giustizia militare;
+- h. autorità cantonali di polizia e altre autorità cantonali civili.
 
 <sup>3</sup> Le autorità seguenti possono ottenere dati dal RIPOL per lo svolgimento dei compiti secondo il capoverso 1:
 
@@ -4086,67 +4089,67 @@ Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il
 - b. designa le autorità che possono introdurre direttamente dati nel RIPOL, quelle che possono consultarlo direttamente e quelle cui i dati possono essere di caso in caso comunicati;
 - c. disciplina i diritti procedurali delle persone interessate, in particolare la consultazione dei dati nonché la loro rettifica, archiviazione e distruzione.
 
-[^art_351-1]: Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001). 
-[^art_351-2]: RS 142.20
-[^art_351-3]: Nuovo testo giusta il n. I 3 dell’O del 3 nov. 2004 concernente l’adeguamento delle disposizioni legali in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 1° gen. 2005 (RU 2004 4655). 
-[^art_351-4]: Abrogata dal n. I 3 dell’O del 3 nov. 2004 concernente l’adeguamento delle disposizioni legali in seguito alla fusione degli uffici federali IMES e UFR, con effetto dal 1° gen. 2005 (RU 2004 4655). 
+[^art_351-3]: Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001). 
+[^art_351-4]: RS 142.20
+[^art_351-5]: Nuovo testo giusta il n. I 3 dell’O del 3 nov. 2004 concernente l’adeguamento delle disposizioni legali in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 1° gen. 2005 (RU 2004 4655). 
+[^art_351-6]: Abrogata dal n. I 3 dell’O del 3 nov. 2004 concernente l’adeguamento delle disposizioni legali in seguito alla fusione degli uffici federali IMES e UFR, con effetto dal 1° gen. 2005 (RU 2004 4655). 
 
 #### b. Collaborazione con
 
 ##### INTERPOL. Competenza
 
-###### Art. 351<sup>ter</sup> [^art_351-5]
+###### Art. 351<sup>ter</sup> [^art_351-7]
 
-<sup>1</sup> L’Ufficio federale di polizia[^art_351-6] assume i compiti di ufficio centrale nazionale ai sensi degli statuti dell’Organizzazione internazionale di polizia criminale (INTERPOL).
+<sup>1</sup> L’Ufficio federale di polizia[^art_351-8] assume i compiti di ufficio centrale nazionale ai sensi degli statuti dell’Organizzazione internazionale di polizia criminale (INTERPOL).
 
 <sup>2</sup> Esso è competente a mediare scambi d’informazioni tra le autorità federali e cantonali preposte al perseguimento penale, da un canto, e gli uffici centrali nazionali di altri Stati e il Segretariato generale di INTERPOL.
 
-[^art_351-5]: Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001). 
-[^art_351-6]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC – RU 1974 1051]. 
+[^art_351-7]: Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001). 
+[^art_351-8]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC – RU 1974 1051]. 
 
 ##### Compiti
 
-###### Art. 351<sup>quater</sup> [^art_351-7]
+###### Art. 351<sup>quater</sup> [^art_351-9]
 
-<sup>1</sup> L’Ufficio federale di polizia[^art_351-8] trasmette le informazioni di polizia criminale destinate al perseguimento di reati e all’esecuzione di pene e di misure.
+<sup>1</sup> L’Ufficio federale di polizia[^art_351-10] trasmette le informazioni di polizia criminale destinate al perseguimento di reati e all’esecuzione di pene e di misure.
 
 <sup>2</sup> Esso può trasmettere informazioni di polizia criminale se, sulla base di circostanze concrete, si può prevedere con grande probabilità che sarà commesso un crimine o un delitto.
 
 <sup>3</sup> Esso può trasmettere informazioni destinate alla ricerca di persone scomparse o all’identificazione di sconosciuti.
 
-<sup>4</sup> Onde prevenire o chiarire reati l’Ufficio federale di polizia[^art_351-9] può ricevere informazioni da privati o fornire informazioni a privati, se ciò è nell’interesse dell’interessato, se questi ha dato il suo consenso o se le circostanze permettono di presumerlo.
+<sup>4</sup> Onde prevenire o chiarire reati l’Ufficio federale di polizia[^art_351-11] può ricevere informazioni da privati o fornire informazioni a privati, se ciò è nell’interesse dell’interessato, se questi ha dato il suo consenso o se le circostanze permettono di presumerlo.
 
-[^art_351-7]: Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001). 
-[^art_351-8]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC – RU 1974 1051].  
-[^art_351-9]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC – RU 1974 1051].  
+[^art_351-9]: Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001). 
+[^art_351-10]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC – RU 1974 1051].  
+[^art_351-11]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC – RU 1974 1051].  
 
 ##### Protezione dei dati
 
 ###### Art. 351<sup>quinquies 284</sup>
 
-<sup>1</sup> Lo scambio di informazioni di polizia criminale è retto dai principi della legge federale del 20 marzo 1981[^art_351-10] sull’assistenza internazionale in materia penale nonché dagli statuti e regolamenti d’INTERPOL dichiarati applicabili dal Consiglio federale.
+<sup>1</sup> Lo scambio di informazioni di polizia criminale è retto dai principi della legge federale del 20 marzo 1981[^art_351-12] sull’assistenza internazionale in materia penale nonché dagli statuti e regolamenti d’INTERPOL dichiarati applicabili dal Consiglio federale.
 
-<sup>2</sup> La legge federale del 19 giugno 1992[^art_351-11] sulla protezione dei dati regge lo scambio d’informazioni destinate alla ricerca di persone scomparse e all’identificazione di sconosciuti e per scopi amministrativi.
+<sup>2</sup> La legge federale del 19 giugno 1992[^art_351-13] sulla protezione dei dati regge lo scambio d’informazioni destinate alla ricerca di persone scomparse e all’identificazione di sconosciuti e per scopi amministrativi.
 
-<sup>3</sup> L’Ufficio federale di polizia[^art_351-12] può trasmettere informazioni direttamente agli uffici centrali nazionali di altri Stati, se lo Stato destinatario soggiace alle prescrizioni d’INTERPOL in materia di protezione dei dati.
+<sup>3</sup> L’Ufficio federale di polizia[^art_351-14] può trasmettere informazioni direttamente agli uffici centrali nazionali di altri Stati, se lo Stato destinatario soggiace alle prescrizioni d’INTERPOL in materia di protezione dei dati.
 
-[^art_351-10]: RS 351.1
-[^art_351-11]: RS 235.1
-[^art_351-12]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC – RU 1974 1051].  
+[^art_351-12]: RS 351.1
+[^art_351-13]: RS 235.1
+[^art_351-14]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC – RU 1974 1051].  
 
 ##### Aiuti finanziari e indennità
 
-###### Art. 351<sup>sexies</sup> [^art_351-13]
+###### Art. 351<sup>sexies</sup> [^art_351-15]
 
 La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 
-[^art_351-13]: Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001). 
+[^art_351-15]: Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001). 
 
 #### c. Collaborazione a scopo d’identificazione di persone
 
-##### Art. 351<sup>septies</sup> [^art_351-14]
+##### Art. 351<sup>septies</sup> [^art_351-16]
 
-<sup>1</sup> L’Ufficio federale di polizia[^art_351-15] registra e memorizza i dati segnaletici rilevati e trasmessigli da autorità cantonali, federali o straniere nel quadro di perseguimenti penali o nello svolgimento di altri compiti legali. Esso confronta tra loro tali dati, allo scopo di identificare una persona ricercata o sconosciuta.
+<sup>1</sup> L’Ufficio federale di polizia[^art_351-17] registra e memorizza i dati segnaletici rilevati e trasmessigli da autorità cantonali, federali o straniere nel quadro di perseguimenti penali o nello svolgimento di altri compiti legali. Esso confronta tra loro tali dati, allo scopo di identificare una persona ricercata o sconosciuta.
 
 <sup>2</sup> Esso comunica il risultato di tali lavori all’autorità richiedente, alle autorità preposte al perseguimento penale che svolgono un’inchiesta contro la stessa persona nonché alle altre autorità che devono conoscere l’identità di questa persona per lo svolgimento dei loro compiti legali.
 
@@ -4155,12 +4158,12 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 - a. disciplina le modalità, segnatamente la responsabilità del trattamento dei dati, la cerchia delle persone rilevate e i loro diritti procedurali nonché la durata di conservazione dei dati e la collaborazione con i Cantoni;
 - b. designa le autorità competenti per la consultazione, la rettifica e la distruzione dei dati.
 
-[^art_351-14]: Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001). 
-[^art_351-15]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).  
+[^art_351-16]: Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988 1992; FF 1990 III 1001). 
+[^art_351-17]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).  
 
 #### d. Sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli in seno all’Ufficio federale di polizia
 
-##### Art. 351<sup>octies</sup> [^art_351-16]
+##### Art. 351<sup>octies</sup> [^art_351-18]
 
 <sup>1</sup> L’Ufficio federale di polizia gestisce un sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli (IPAS). Il sistema può contenere dati personali e profili della personalità degni di particolare protezione. I dati dell’IPAS possono essere trattati soltanto allo scopo di:
 
@@ -4174,7 +4177,7 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 
 - a. le generalità delle persone i cui dati sono trattati dall’Ufficio federale di polizia;
 - b. la designazione dei servizi dell’Ufficio federale di polizia nei quali sono trattati dati relativi a una data persona;
-- c. la designazione dei sistemi d’informazione dell’Ufficio federale di polizia nei quali una data persona è registrata, ad eccezione dei sistemi previsti dall’articolo 11 della legge federale del 7 ottobre 1994[^art_351-17] sugli Uffici centrali di polizia giudiziaria della Confederazione;
+- c. la designazione dei sistemi d’informazione dell’Ufficio federale di polizia nei quali una data persona è registrata, ad eccezione dei sistemi previsti dall’articolo 11 della legge federale del 7 ottobre 1994[^art_351-19] sugli Uffici centrali di polizia giudiziaria della Confederazione;
 - d. i dati necessari alla localizzazione e alla regolare gestione dei fascicoli o delle iscrizioni elettroniche nonché al controllo delle pratiche.
 
 <sup>3</sup> Per adempiere lo scopo enunciato nel capoverso 1 lettera b, il sistema contiene inoltre, separatamente rispetto ai dati di cui al capoverso 2, dati relativi agli ambiti seguenti:
@@ -4191,8 +4194,7 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 
 <sup>6</sup> Le autorità seguenti possono accedere ai dati dell’IPAS ai sensi del capoverso 2 lettere a, b e c mediante procedura di richiamo:
 
-- a. il Ministero pubblico della Confederazione per l’attuazione di inchieste di polizia giudiziaria;
-- b. l’autorità federale che assume i compiti ai sensi dell’articolo 2 capoverso 3 della legge federale del 21 marzo 1997[^art_351-18] sulle misure per la salvaguardia della sicurezza interna;
+- a. il Ministero pubblico della Confederazione per l’attuazione di inchieste di polizia giudiziaria; b. l’autorità federale che assume i compiti ai sensi dell’articolo 2 capoverso 3 della legge federale del 21 marzo 1997[^art_351-20] sulle misure per la salvaguardia della sicurezza interna;
 - c. l’autorità federale che attua i controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna.
 
 <sup>7</sup> Le autorità federali preposte a compiti doganali e di polizia di confine possono chiedere, mediante procedura di richiamo, se una persona è registrata presso gli uffici centrali o il servizio Interpol dell’Ufficio federale di polizia.
@@ -4201,15 +4203,37 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 
 - a. la responsabilità del trattamento dei dati, il genere dei dati raccolti e la loro durata di conservazione;
 - b. i servizi dell’Ufficio federale di polizia autorizzati a introdurre e consultare direttamente dati personali nel sistema nonché le autorità cui possono essere di caso in caso comunicati dati personali;
-- c. il diritto d’accesso, in particolare ai dati secondo i capoversi 2 lettere b e c, 3 e 4;[^art_351-19]
+- c. il diritto d’accesso, in particolare ai dati secondo i capoversi 2 lettere b e c, 3 e 4;[^art_351-21]
 - d. i diritti delle persone interessate, in particolare per quanto riguarda l’informazione nonché la rettifica, l’archiviazione e la distruzione dei dati.
 
 <sup>9</sup> Per quanto riguarda il diritto d’informazione, rimane salva l’applicazione dell’articolo 14 della legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione.
 
-[^art_351-16]: Introdotto dal n. I della LF del 18 giu. 1999 (Sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli in seno all’Ufficio federale di polizia), in vigore dal 1° lug. 2000 (RU 2000 1855 1857; FF 1997 IV 1029). 
-[^art_351-17]: RS 360
-[^art_351-18]: RS 120
-[^art_351-19]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+[^art_351-18]: Introdotto dal n. I della LF del 18 giu. 1999 (Sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli in seno all’Ufficio federale di polizia), in vigore dal 1° lug. 2000 (RU 2000 1855 1857; FF 1997 IV 1029). 
+[^art_351-19]: RS 360
+[^art_351-20]: RS 120
+[^art_351-21]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+
+#### e. Cooperazione con Europol Scambio di dati
+
+##### Art. 351<sup>novies</sup> [^art_351-22]
+
+<sup>1</sup> L’Ufficio federale di polizia può trasmettere all’Ufficio europeo di polizia (Europol) dati personali, inclusi quelli degni di particolare protezione e profili della personalità.
+
+<sup>2</sup> La trasmissione di questi dati sottostà segnatamente alle condizioni indicate negli articoli 3 e 10–13 dell’Accordo del 24 settembre 2004[^art_351-23] tra la Confederazione Svizzera e l’Ufficio europeo di polizia.
+
+<sup>3</sup> Contemporaneamente alla trasmissione dei dati, l’Ufficio federale di polizia informa Europol sullo scopo a cui i dati sono destinati, come pure su tutte le altre restrizioni concernenti il loro trattamento cui esso stesso sottostà in conformità della legislazione federale o cantonale.
+
+[^art_351-22]: Introdotto dall'art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero l’Acc. tra la Confederazione Svizzera e l’Ufficio europeo di polizia, in vigore dal 1° apr. 2006 (RU 2006 1017 1018; FF 2005 859). 
+[^art_351-23]: RS 0.360.268.2
+
+##### Estensione del mandato
+
+###### Art. 351<sup>decies</sup> [^art_351-24]
+
+Il Consiglio federale è autorizzato a convenire con Europol modifiche del campo d’applicazione del mandato nell’ambito dell’articolo 3 paragrafo 3 dell’Accordo del 24 settembre 2004[^art_351-25] tra la Confederazione Svizzera e l’Ufficio europeo di polizia.
+
+[^art_351-24]: Introdotto dall'art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero l’Acc. tra la Confederazione Svizzera e l’Ufficio europeo di polizia, in vigore dal 1° apr. 2006 (RU 2006 1017 1018; FF 2005 859). 
+[^art_351-25]: RS 0.360.268.2
 
 ### 3. Assistenza fra le autorità. Obbligo dei Cantoni
 
@@ -4289,9 +4313,9 @@ L’autorità istruttoria, se accerta che oggetti pornografici (art. 197 n. 3) s
 [^art_358-1]: Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992 (RU 1992 1670 1677; FF 1985 II 901). 
 [^art_358-2]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). 
 
-## Titolo quarto<sup>bis</sup>:[^titolo_quartobis_302-1]
+## Titolo quarto<sup>bis</sup>:[^titolo_quartobis_306-1]
 
-[^titolo_quartobis_302-1]: Introdotto dal n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901). 
+[^titolo_quartobis_306-1]: Introdotto dal n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901). 
 
 ## Dell’avviso concernente i reati commessi contro minorenni
 
@@ -4323,7 +4347,8 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - d. controlli di sicurezza civili e militari;
 - e. pronuncia e revoca delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931[^art_359-3] concernente la dimora e il domicilio degli stranieri nonché delle altre misure d’espulsione e d’allontanamento dal territorio svizzero;
 - f. esame della dignità ad ottenere asilo ai sensi della legge del 5 ottobre 1979[^art_359-4] sull’asilo;
-- g. procedura di naturalizzazione; h. rilascio e revoca di licenze di condurre o per allievo conducente ai sensi della legge federale del 19 dicembre 1958[^art_359-5] sulla circolazione stradale;
+- g. procedura di naturalizzazione;
+- h. rilascio e revoca di licenze di condurre o per allievo conducente ai sensi della legge federale del 19 dicembre 1958[^art_359-5] sulla circolazione stradale;
 - i. esecuzione della protezione consolare;
 - j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_359-6] sulla statistica federale;
 - k. pronuncia o revoca di misure tutorie o di misure di privazione della libertà a fini assistenziali.
@@ -4361,8 +4386,7 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - a. Ufficio federale di giustizia;
 - b. autorità della giustizia penale;
 - c. autorità della giustizia militare;
-- d. autorità preposte all’esecuzione penale;
-- e. servizi di coordinamento cantonali.
+- d. autorità preposte all’esecuzione penale; e. servizi di coordinamento cantonali.
 
 <sup>2</sup> Le autorità seguenti possono, mediante procedura di richiamo, accedere ai dati personali concernenti le condanne (art. 360 cpv. 2):
 
@@ -4386,7 +4410,8 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 <sup>6</sup> Il Consiglio federale fissa le modalità, segnatamente:
 
 - a. la responsabilità del trattamento dei dati;
-- b. il genere dei dati raccolti e la loro durata di conservazione; c. la collaborazione con le autorità interessate;
+- b. il genere dei dati raccolti e la loro durata di conservazione;
+- c. la collaborazione con le autorità interessate;
 - d. i compiti dei servizi di coordinamento;
 - e. il diritto d’informazione e gli altri diritti procedurali a tutela delle persone interessate;
 - f. la sicurezza dei dati;
@@ -4537,7 +4562,7 @@ Riservati gli obblighi di assistenza tra i parenti, i Cantoni determinano chi de
 
 <sup>2</sup> Sono parificate alle sentenze le decisioni in materia penale delle autorità di polizia o di altre autorità competenti ed i decreti delle autorità di accusa.
 
-#### Computo del carcere
+#### Computo del carcere preventivo
 
 ##### Art. 375
 
@@ -4575,9 +4600,9 @@ A tutte le persone, di buona condotta e di soddisfacente laboriosità, collocate
 
 #### Art. 379[^art_379-1]
 
-<sup>1.</sup> I Cantoni devono organizzare il patronato per i casi previsti dalla legge. Essi possono incaricare del patronato anche associazioni private idonee.
+<sup>1.</sup> I Cantoni devono organizzare il patronato per i casi previsti dalla legge. Essi possono incaricare del patronato anche associazioni private idonee. Per ciascuna persona sottoposta al patronato, è designato un patrono.[^art_379-2]
 
-Per ciascuna persona sottoposta al patronato, è designato un patrono.[^art_379-2] 2.  Il patronato è esercitato dal Cantone che l’ha ordinato. Sono riservati la possibilità di cedere l’esecuzione della pena o il patronato a un altro Cantone come anche il disciplinamento dell’esecuzione nel caso di concorso di più pene e misure.
+2\.  Il patronato è esercitato dal Cantone che l’ha ordinato. Sono riservati la possibilità di cedere l’esecuzione della pena o il patronato a un altro Cantone come anche il disciplinamento dell’esecuzione nel caso di concorso di più pene e misure.
 
 Qualora la persona sottoposta si trasferisce in un altro Cantone, l’ufficio di patronato di questo Cantone deve, a richiesta di quello che ha ordinato il patronato, collaborare alla designazione del patrono.
 
@@ -4726,8 +4751,7 @@ I Cantoni devono prevedere la revisione del processo a favore del condannato con
 - b. l’assunzione dell’esecuzione delle pene e delle misure da parte di un altro Cantone;
 - c. la partecipazione del Cantone d’origine e del Cantone di domicilio alle spese di esecuzione delle pene e delle misure;
 - d. la procedura nel caso in cui un agente passa da una classe di età a un’altra fra il reato e il giudizio o durante l’esecuzione di una pena o di una misura e nel caso in cui i reati sono stati commessi in diverse classi di età;
-- e. l’esecuzione, in giorni separati, dell’arresto e della carcerazione non superiori a due settimane e l’esecuzione della carcerazione in campi speciali e istituti analoghi;
-- f. l’esecuzione dell’arresto e della carcerazione in modo che il condannato debba trascorrere nello stabilimento soltanto il tempo libero e la notte;
+- e. l’esecuzione, in giorni separati, dell’arresto e della carcerazione non superiori a due settimane e l’esecuzione della carcerazione in campi speciali e istituti analoghi; f. l’esecuzione dell’arresto e della carcerazione in modo che il condannato debba trascorrere nello stabilimento soltanto il tempo libero e la notte;
 - g. l’esecuzione delle pene e misure nei confronti di ammalati, persone gracili e anziane;
 - h. l’eliminazione delle iscrizioni nel casellario giudiziale;
 - i. il lavoro negli stabilimenti e il riposo notturno;
@@ -4770,9 +4794,8 @@ i. nell’articolo 38 capoverso 3 della legge federale del 14 ottobre 1922[^art_
 
 k. nella legge federale del 2 ottobre 1924[^art_398-15] sul servizio delle poste: l’articolo 56 capoverso 1; l’articolo 58 in quanto concerne i segni di valore postali; l’articolo 62 numero 1 capoverso 4; nell’articolo 63, le parole «e dei Cantoni»;
 
-l. la legge federale del 19 dicembre 1924[^art_398-16] concernente l’uso delittuoso di materie esplosive e di gas velenosi;
+l. la legge federale del 19 dicembre 1924[^art_398-16] concernente l’uso delittuoso di materie esplosive e di gas velenosi; m. la legge federale del 30 settembre 1925[^art_398-17] concernente la repressione della tratta delle donne e dei fanciulli e la repressione della circolazione e del traffico delle pubblicazioni oscene;
 
-- m. la legge federale del 30 settembre 1925[^art_398-17] concernente la repressione della tratta delle donne e dei fanciulli e la repressione della circolazione e del traffico delle pubblicazioni oscene;
 - n. gli articoli 13 a 18, 23 a 25, e 27 della legge federale del 3 giugno 1931[^art_398-18] sulle monete;
 - o. gli articoli 9, 10 numeri 1 e 4, 19, 20, 21, 27 capoverso 2[^art_398-19], 71, 72, 260, 261, 262 capoversi 1 e 2, 263 capoversi 1, 2 e 4, 327 a 330 e 335 a 338 della legge federale del 15 giugno 1934[^art_398-20] sulla procedura penale;
 - p. gli articoli 1 a 7 del decreto federale del 21 giugno 1935[^art_398-21] per garantire la sicurezza della Confederazione.
@@ -4816,7 +4839,9 @@ Con l’attuazione del presente Codice, le disposizioni qui appresso della legis
 
 - d. l’articolo 262 capoverso 3 della legge federale del 15 giugno 1934[^art_399-4] sulla procedura penale sarà del tenore seguente:
 
-... e. l’articolo 263 capoverso 3 della legge federale del 15 giugno 1934[^art_399-5] sulla procedura penale sarà del tenore seguente:
+…
+
+- e. l’articolo 263 capoverso 3 della legge federale del 15 giugno 1934[^art_399-5] sulla procedura penale sarà del tenore seguente:
 
 …
 
@@ -4834,7 +4859,7 @@ Con l’attuazione del presente Codice, le disposizioni qui appresso della legis
 
 <sup>2</sup> Sono però riservate le disposizioni di diritto penale dei Cantoni sopra materie che il presente Codice ha espressamente riservate alla legislazione cantonale.
 
-#### Art. 400<sup>bis 379</sup>
+#### Art. 400<sup>bis 383</sup>
 
 ### Attuazione del Codice
 
@@ -4884,7 +4909,7 @@ Gli effetti delle privazioni dei diritti civici pronunciate in sentenze anterior
 
 <sup>4</sup> Il Consiglio federale disciplina il contenuto, gli obiettivi e il genere delle misure preventive.
 
-[^art_386-3]: In vigore dal 1° gen. 2006 giusta l'O del 2 dic. 2005 (RU 2005 5723).
+[^art_386-3]: In vigore dal 1° gen. 2006 giusta l’O del 2 dic. 2005 (RU 2005 5723).
 
 ## Indice
 
@@ -4951,9 +4976,7 @@ Circostanze personali Art. 26
 
 - 6. Punibilità dei mass media Art. 27
 
-Tutela delle fonti Art. 27<sup>bis</sup>
-
-- 7. Querela della parte lesa.
+Tutela delle fonti Art. 27<sup>bis</sup> 7. Querela della parte lesa.
 
 Diritto di querela Art. 28
 
@@ -5350,9 +5373,7 @@ Disposizione comune Art. 176
 
 Ingiuria Art. 177
 
-Prescrizione Art. 178
-
-- 2. Delitti contro la sfera personale riservata.
+Prescrizione Art. 178 2. Delitti contro la sfera personale riservata.
 
 Violazione di segreti privati Art. 179
 
@@ -5416,7 +5437,8 @@ Promovimento della prostituzione Art. 195
 
 Tratta di esseri umani Art. 196
 
-- 4. Pornografia Art. 197 5. Contravvenzioni contro l’integrità sessuale.
+- 4. Pornografia Art. 197
+- 5. Contravvenzioni contro l’integrità sessuale.
 
 Molestie sessuali Art. 198
 
@@ -5822,6 +5844,10 @@ Aiuti finanziari e indennità Art. 351<sup>sexies</sup>
 
 - c. Collaborazione a scopo d’identificazione di persone Art. 351<sup>septies</sup>
 - d. Sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli in seno all’Ufficio federale di polizia Art. 351<sup>octies</sup>
+- e. Cooperazione con Europol. Scambio di dati Art. 351<sup>novies</sup>
+
+Estensione del mandato Art. 351<sup>decies</sup>
+
 - 3. Assistenza fra le autorità.
 
 Obbligo dei Cantoni Art. 352
@@ -5848,7 +5874,9 @@ Diritto d’avviso Art. 358<sup>ter</sup>
 
 Scopo Art. 359
 
-Contenuto Art. 360 Trattamento dei dati e accesso Art. 360<sup>bis</sup>
+Contenuto Art. 360
+
+Trattamento dei dati e accesso Art. 360<sup>bis</sup>
 
 Misure e pene per adolescenti Art. 361
 
@@ -5914,7 +5942,8 @@ Obblighi dei Cantoni per l’esercizio Art. 383
 Stabilimenti privati Art. 384
 
 - 2. Locali e stabilimenti per la carcerazione di adolescenti Art. 385
-- 3. e 4. ... Art. 386 a 390 5. Vigilanza cantonale Art. 391
+- 3. e 4. ... Art. 386 a 390
+- 5. Vigilanza cantonale Art. 391
 - 6. Vigilanza superiore della Confederazione Art. 392
 
 Art. 393

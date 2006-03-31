@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20060101/de"
-version_date: "2006-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20060401/de"
+version_date: "2006-04-01"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937  (Stand am 27. Dezember 2005)
+vom 21. Dezember 1937  (Stand am 28. März 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -4613,6 +4613,26 @@ Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 [^art_351-14]: SR 360
 [^art_351-15]: SR 120
 
+##### e. Zusammenarbeit mit Europol Datenaustausch
+
+###### Art. 351<sup>novies 291</sup>
+
+<sup>1</sup> Das Bundesamt für Polizei kann dem Europäischen Polizeiamt (Europol) Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, weitergeben.
+
+<sup>2</sup> Für die Weitergabe dieser Daten gelten insbesondere die Voraussetzungen nach den Artikeln 3 und 10–13 des Abkommens vom 24. September 2004[^art_351-16] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt.
+
+<sup>3</sup> Gleichzeitig mit der Weitergabe von Daten unterrichtet das Bundesamt für Polizei Europol über die Zweckbestimmung der Daten sowie über alle Beschränkungen hinsichtlich ihrer Bearbeitung, die ihm selbst nach Massgabe der eidgenössischen oder der kantonalen Gesetzgebung auferlegt sind.
+
+[^art_351-16]: SR 0.360.268.2
+
+###### Mandatserweiterung
+
+###### Art. 351<sup>decies 293</sup>
+
+Der Bundesrat wird ermächtigt, mit Europol im Rahmen von Artikel 3 Absatz 3 des Abkommens vom 24. September 2004[^art_351-17] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt Änderungen des Mandatsbereichs zu vereinbaren.
+
+[^art_351-17]: SR 0.360.268.2
+
 #### 3. Rechtshilfe. Verpflichtung gegenüber dem Bund und unter den Kantonen
 
 ##### Art. 352
@@ -4692,9 +4712,9 @@ Stellt eine Untersuchungsbehörde fest, dass pornographische Gegenstände (Art. 
 [^art_358-1]: Fassung gemäss Ziff. 1 des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992 (AS 1992 1670 1678; BBl 1985 II 1009). 
 [^art_358-2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. 
 
-#### Vierter Titel<sup>bis</sup>:[^vierter_titelbis_299-1]
+#### Vierter Titel<sup>bis</sup>:[^vierter_titelbis_303-1]
 
-[^vierter_titelbis_299-1]: Eingefügt durch Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009). 
+[^vierter_titelbis_303-1]: Eingefügt durch Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009). 
 
 #### Mitteilung bei strafbaren Handlungen gegenüber Unmündigen 
 
@@ -4758,7 +4778,7 @@ Ist an einem Unmündigen eine strafbare Handlung begangen worden, so sind die zu
 
 #### Bearbeitung der Daten und Einsicht
 
-##### Art. 360<sup>bis 307</sup>
+##### Art. 360<sup>bis 311</sup>
 
 <sup>1</sup> Folgende Behörden bearbeiten im Register Personendaten über Verurteilungen (Art. 360 Abs. 2):
 
@@ -4770,7 +4790,8 @@ Ist an einem Unmündigen eine strafbare Handlung begangen worden, so sind die zu
 
 <sup>2</sup> Folgende Behörden dürfen durch ein Abrufverfahren Einsicht in die Personendaten über Verurteilungen (Art. 360 Abs. 2) nehmen:
 
-- a. die Behörden nach Absatz 1; b. die Bundesanwaltschaft;
+- a. die Behörden nach Absatz 1;
+- b. die Bundesanwaltschaft;
 - c. das Bundesamt für Polizei[^art_360-2] im Rahmen von gerichtspolizeilichen Ermittlungsverfahren;
 - d. die Untergruppe Personelles der Armee;
 - e.[^art_360-3] das Bundesamt für Migration;
@@ -4900,6 +4921,10 @@ Zur Durchführung der Erziehungshilfe und der Schutzaufsicht können geeignete f
 
 <sup>1</sup> Die Kantone ordnen das Verfahren gegen Kinder und gegen Jugendliche.
 
+<sup>2</sup> …[^art_371-1]
+
+[^art_371-1]: Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1971 777 807, 1973 1840; BBl 1965 I 561). 
+
 #### Zuständigkeit der Behörden
 
 ##### Art. 372[^art_372-1]
@@ -4930,7 +4955,7 @@ Die Kantone bestimmen, unter Vorbehalt der Unterstützungspflicht der Verwandten
 
 #### 1. Im Allgemei-
 
-##### nen. Pflicht zum
+##### nen. Pflicht zum Strafvollzuge
 
 ###### Art. 374
 
@@ -4958,9 +4983,7 @@ Personen, die nach diesem Gesetz in eine Anstalt eingewiesen werden, soll für d
 
 [^art_376-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561). 
 
-##### Verwendung während des Freiheitsentzuges[^verwendung_während_des_freiheitsentzuges-1]
-
-[^verwendung_während_des_freiheitsentzuges-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561). 
+##### Verwendung während des
 
 ###### Art. 377
 
@@ -5043,7 +5066,7 @@ Die Kantone können mit Privatanstalten, die den Anforderungen dieses Gesetzes e
 
 [^art_384-1]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561). 
 
-#### 2. Räume und Anstalten für die
+#### 2. Räume und Anstalten für die Einschliessung Jugendlicher
 
 ##### Art. 385[^art_385-1]
 
@@ -5126,7 +5149,8 @@ Die Kantone haben gegenüber Urteilen, die auf Grund dieses oder eines andern Bu
 
 - a. den Vollzug von Gesamtstrafen, Zusatzstrafen und mehreren gleichzeitig vollziehbaren Einzelstrafen und Massnahmen,
 - b. die Übernahme des Vollzuges von Strafen und Massnahmen durch einen andern Kanton,
-- c. die Beteiligung des Heimat- und Wohnkantons an den Kosten des Vollzuges von Strafen und Massnahmen, d. das Vorgehen, wenn ein Täter zwischen der Begehung der Tat und der Beurteilung oder während des Vollzuges einer Strafe oder Massnahme von einer Altersstufe in eine andere übertritt, sowie wenn die strafbaren Handlungen in verschiedenen Altersstufen verübt wurden,
+- c. die Beteiligung des Heimat- und Wohnkantons an den Kosten des Vollzuges von Strafen und Massnahmen,
+- d. das Vorgehen, wenn ein Täter zwischen der Begehung der Tat und der Beurteilung oder während des Vollzuges einer Strafe oder Massnahme von einer Altersstufe in eine andere übertritt, sowie wenn die strafbaren Handlungen in verschiedenen Altersstufen verübt wurden,
 - e. den tageweisen Vollzug von Haftstrafen und Einschliessungsstrafen von nicht mehr als zwei Wochen, sowie den Vollzug von Einschliessungsstrafen in besondern Lagern und ähnlichen Einrichtungen,
 - f. den Vollzug der Haftstrafen und Einschliessungsstrafen in der Form, dass der Verurteilte nur die Freizeit und die Nacht in der Anstalt zu verbringen hat,
 - g. den Vollzug von Strafen und Massnahmen an kranken gebrechlichen und betagten Personen,
@@ -5154,28 +5178,28 @@ Die Kantone haben gegenüber Urteilen, die auf Grund dieses oder eines andern Bu
 
 - a. das Bundesgesetz vom 4. Februar 1853[^art_398-1] über das Bundesstrafrecht der schweizerischen Eidgenossenschaft; das Bundesgesetz vom 30. Juli 1859[^art_398-2] betreffend die Werbung und den Eintritt in den fremden Kriegsdienst; der Bundesbeschluss vom
 - 5. Juni 1902[^art_398-3] betreffend Revision von Artikel 67 des Bundesgesetzes vom 4. Februar 1853 über das Bundesstrafrecht; das Bundesgesetz vom 30. März 1906[^art_398-4] betreffend Ergänzung des Bundesstrafrechts vom 4. Februar 1853 in bezug auf die anarchistischen Verbrechen; das Bundesgesetz vom 8. Oktober 1936[^art_398-5] betreffend Angriffe auf die Unabhängigkeit der Eidgenossenschaft;
-
-b. das Bundesgesetz vom 24. Juli 1852[^art_398-6] über die Auslieferung von Verbrechern oder Angeschuldigten; das Bundesgesetz vom 2. Februar 1872[^art_398-7] betreffend Ergänzung des Auslieferungsgesetzes; das Konkordat vom 8. Juni 1809 und 8. Juli 1818 betreffend die Ausschreibung, Verfolgung, Festsetzung und Auslieferung von Verbrechern oder Beschuldigten, die diesfälligen Kosten, die Verhöre und Evokation von Zeugen in Kriminalfällen und die Restitution gestohlener Effekte
-
-c. Artikel 25 Ziffer 3 des Schuldbetreibungs- und Konkursgesetzes[^art_398-8];
-
-d. das Bundesgesetz vom 1. Juli 1922[^art_398-9] betreffend Umwandlung der Geldbusse in Gefängnis und die in andern Bundesgesetzen enthaltenen Bestimmungen über die Umwandlung der Bussen;
-
-e. Artikel 55–59 des Bundesgesetzes vom 24. Juni 1902[^art_398-10] betreffend die elektrischen Schwach- und Starkstromanlagen;
-
-f. Artikel 36, 37, 42, 43, 44, 47, 49–52 und 53 Absatz 2 des Lebensmittelgesetzes[^art_398-11];
+- b. das Bundesgesetz vom 24. Juli 1852[^art_398-6] über die Auslieferung von Verbrechern oder Angeschuldigten; das Bundesgesetz vom 2. Februar 1872[^art_398-7] betreffend Ergänzung des Auslieferungsgesetzes; das Konkordat vom 8. Juni 1809 und 8. Juli 1818 betreffend die Ausschreibung, Verfolgung, Festsetzung und Auslieferung von Verbrechern oder Beschuldigten, die diesfälligen Kosten, die Verhöre und Evokation von Zeugen in Kriminalfällen und die Restitution gestohlener Effekte
+- c. Artikel 25 Ziffer 3 des Schuldbetreibungs- und Konkursgesetzes[^art_398-8];
+- d. das Bundesgesetz vom 1. Juli 1922[^art_398-9] betreffend Umwandlung der Geldbusse in Gefängnis und die in andern Bundesgesetzen enthaltenen Bestimmungen über die Umwandlung der Bussen;
+- e. Artikel 55–59 des Bundesgesetzes vom 24. Juni 1902[^art_398-10] betreffend die elektrischen Schwach- und Starkstromanlagen; f. Artikel 36, 37, 42, 43, 44, 47, 49–52 und 53 Absatz 2 des Lebensmittelgesetzes[^art_398-11];
 
 g. Artikel 30 und 32 des Bundesgesetzes vom 24. Juni 1909[^art_398-12] über Mass und Gewicht;
 
 h. Artikel 66–71 des Bundesgesetzes vom 7. April 1921[^art_398-13] über die Schweizerische Nationalbank;
 
-i. in Artikel 38 Absatz 3 des Bundesgesetzes vom 14. Oktober 1922[^art_398-14] betreffend den Telegrafen- und Telefonverkehr, die Worte: «und der Kantone»; k. vom Bundesgesetz vom 2. Oktober 1924[^art_398-15] betreffend den Postverkehr, Artikel 56 Absatz 1; Artikel 58, soweit er Postwertzeichen betrifft; Artikel 62 Ziffer 1 Absatz 4; in Artikel 63 die Worte: «und der Kantone»;
+i. in Artikel 38 Absatz 3 des Bundesgesetzes vom 14. Oktober 1922[^art_398-14] betreffend den Telegrafen- und Telefonverkehr, die Worte: «und der Kantone»;
 
-- l. das Bundesgesetz vom 19. Dezember 1924[^art_398-16] betreffend den verbrecherischen Gebrauch von Sprengstoffen und giftigen Gasen;
-- m. das Bundesgesetz vom 30. September 1925[^art_398-17] betreffend Bestrafung des Frauen- und Kinderhandels sowie der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen;
-- n. Artikel 13–18, 23–25 und 27 des Bundesgesetzes vom 3. Juni 1931[^art_398-18] über das Münzwesen;
-- o. Artikel 9, 10 Ziffern 1 und 4, Artikel 19–21, 27 Absatz 2[^art_398-19], Artikel 71, 72, 260, 261, 262 Absätze 1 und 2, Artikel 263 Absätze 1, 2 und 4, Artikel 327–330, 335–338 des Bundesstrafrechtspflegegesetzes[^art_398-20];
-- p. Artikel 1–7 des Bundesbeschlusses vom 21. Juni 1935[^art_398-21] betreffend den Schutz der Sicherheit der Eidgenossenschaft.
+k. vom Bundesgesetz vom 2. Oktober 1924[^art_398-15] betreffend den Postverkehr, Artikel 56 Absatz 1; Artikel 58, soweit er Postwertzeichen betrifft; Artikel 62 Ziffer 1 Absatz 4; in Artikel 63 die Worte: «und der Kantone»;
+
+l. das Bundesgesetz vom 19. Dezember 1924[^art_398-16] betreffend den verbrecherischen Gebrauch von Sprengstoffen und giftigen Gasen;
+
+m. das Bundesgesetz vom 30. September 1925[^art_398-17] betreffend Bestrafung des Frauen- und Kinderhandels sowie der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen;
+
+n. Artikel 13–18, 23–25 und 27 des Bundesgesetzes vom 3. Juni 1931[^art_398-18] über das Münzwesen;
+
+o. Artikel 9, 10 Ziffern 1 und 4, Artikel 19–21, 27 Absatz 2[^art_398-19], Artikel 71, 72, 260, 261, 262 Absätze 1 und 2, Artikel 263 Absätze 1, 2 und 4, Artikel 327–330, 335–338 des Bundesstrafrechtspflegegesetzes[^art_398-20];
+
+p. Artikel 1–7 des Bundesbeschlusses vom 21. Juni 1935[^art_398-21] betreffend den Schutz der Sicherheit der Eidgenossenschaft.
 
 [^art_398-1]: [BS 3 303 Art. 342 Abs. 2 Ziff. 3, 4 766 Art. 61, 7 754 Art. 69 Ziff. 4 867 Art. 48; AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6] 
 [^art_398-2]: [AS VI 312]
@@ -5236,9 +5260,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden die nachstehenden Bestimmungen des 
 
 <sup>2</sup> Vorbehalten bleiben die strafrechtlichen Bestimmungen der Kantone über Gegenstände, die dieses Gesetz der kantonalen Gesetzgebung ausdrücklich überlassen hat.
 
-##### Art. 400<sup>bis 376</sup>
-
-#### Inkrafttreten dieses Gesetzes
+##### Art. 400<sup>bis 380</sup>
 
 ##### Art. 401
 
@@ -5264,9 +5286,7 @@ Artikel 1 des Bundesgesetzes vom 29. April 1920[^schlussbestimmungen_der_änderu
 
 …
 
-Die Folgen der in früheren Urteilen ausgesprochenen Einstellungen in der bürgerlichen Ehrenfähigkeit fallen mit dem Inkrafttreten dieses Gesetzes dahin, soweit sie nicht die Wählbarkeit in Behörden und öffentliche Ämter betreffen.
-
-4\. Artikel 241 Absatz 1 des Bundesgesetzes vom 15. Juni 1934[^schlussbestimmungen_der_änderung_vom_18_-5] über die Bundesstrafrechtspflege wird wie folgt geändert:
+Die Folgen der in früheren Urteilen ausgesprochenen Einstellungen in der bürgerlichen Ehrenfähigkeit fallen mit dem Inkrafttreten dieses Gesetzes dahin, soweit sie nicht die Wählbarkeit in Behörden und öffentliche Ämter betreffen. 4. Artikel 241 Absatz 1 des Bundesgesetzes vom 15. Juni 1934[^schlussbestimmungen_der_änderung_vom_18_-5] über die Bundesstrafrechtspflege wird wie folgt geändert:
 
 …
 
@@ -5492,9 +5512,7 @@ Ruhen und Unterbrechung Art. 75
 
 #### Vierter Abschnitt: Die Rehabilitation
 
-Aufgehoben Art. 76
-
-Wiedereinsetzung in die Amtsfähigkeit Art. 77
+Aufgehoben Art. 76 Wiedereinsetzung in die Amtsfähigkeit Art. 77
 
 Wiedereinsetzung in die elterliche Gewalt und in die Fähigkeit, Vormund zu sein Art. 78
 
@@ -5614,7 +5632,9 @@ Aufgehoben Art. 121
 
 Schwere Körperverletzung Art. 122
 
-Einfache Körperverletzung Art. 123 Aufgehoben Art. 124
+Einfache Körperverletzung Art. 123
+
+Aufgehoben Art. 124
 
 Fahrlässige Körperverletzung Art. 125
 
@@ -5676,13 +5696,13 @@ Arglistige Vermögensschädigung Art. 151
 
 Unwahre Angaben über kaufmännische Gewerbe Art. 152
 
-Unwahre Angaben gegenüber Handelsregisterbehörden Art. 153 Aufgehoben Art. 154
+Unwahre Angaben gegenüber Handelsregisterbehörden Art. 153
+
+Aufgehoben Art. 154
 
 Warenfälschung Art. 155
 
-Erpressung Art. 156
-
-Wucher Art. 157
+Erpressung Art. 156 Wucher Art. 157
 
 Ungetreue Geschäftsbesorgung Art. 158
 
@@ -5737,9 +5757,7 @@ Verjährung Art. 178
 
 Verletzung des Schriftgeheimnisses Art. 179 Art. 179<sup>bis</sup> Abhören und Aufnehmen fremder Gespräche Art. 179<sup>ter</sup> Unbefugtes Aufnehmen von Gesprächen
 
-Verletzung des Geheim- oder Privatbereichs durch Art. 179<sup>quater</sup> Aufnahmegeräte
-
-Nicht strafbares Aufnehmen Art. 179<sup>quinquies</sup>
+Verletzung des Geheim- oder Privatbereichs durch Art. 179<sup>quater</sup> Aufnahmegeräte Nicht strafbares Aufnehmen Art. 179<sup>quinquies</sup>
 
 Inverkehrbringen und Anpreisen von Abhör-, Ton- und Bild- Art. 179<sup>sexies</sup> aufnahmegeräten Art. 179<sup>septies</sup> Missbrauch einer Fernmeldeanlage Art. 179<sup>octies</sup> Amtliche Überwachung, Straflosigkeit Art. 179<sup>novies</sup> Unbefugtes Beschaffen von Personendaten
 
@@ -5792,15 +5810,15 @@ Menschenhandel Art. 196
 
 Sexuelle Belästigungen Art. 198
 
-Unzulässige Ausübung der Prostitution Art. 199 6. Gemeinsame Begehung Art. 200
+Unzulässige Ausübung der Prostitution Art. 199
+
+- 6. Gemeinsame Begehung Art. 200
 
 Aufgehoben Art. 201–212
 
 ### Sechster Titel: Verbrechen und Vergehen gegen die Familie
 
-Inzest Art. 213
-
-Aufgehoben Art. 214
+Inzest Art. 213 Aufgehoben Art. 214
 
 Mehrfache Ehe Art. 215
 
@@ -5852,13 +5870,13 @@ Verbreiten von Schädlingen Art. 233
 
 Verunreinigung von Trinkwasser Art. 234
 
-Herstellen von gesundheitsschädlichem Futter Art. 235 Inverkehrbringen von gesundheitsschädlichem Futter Art. 236
+Herstellen von gesundheitsschädlichem Futter Art. 235
+
+Inverkehrbringen von gesundheitsschädlichem Futter Art. 236
 
 ### Neunter Titel: Verbrechen und Vergehen gegen den öffentlichen Verkehr 
 
-Störung des öffentlichen Verkehrs Art. 237
-
-Störung des Eisenbahnverkehrs Art. 238
+Störung des öffentlichen Verkehrs Art. 237 Störung des Eisenbahnverkehrs Art. 238
 
 Störung von Betrieben, die der Allgemeinheit dienen Art. 239
 
@@ -5910,11 +5928,11 @@ Schreckung der Bevölkerung Art. 258
 
 Landfriedensbruch Art. 260
 
-Strafbare Vorbereitungshandlungen Art. 260<sup>bis</sup> Art. 260<sup>ter</sup> Kriminelle Organisation Art. 260<sup>quater</sup> Gefährdung der öffentlichen Sicherheit mit Waffen Art. 260<sup>quinquies</sup> Finanzierung des Terrorismus Störung der Glaubens- und Kultusfreiheit Art. 261 Art. 261<sup>bis</sup> Rassendiskriminierung
+Strafbare Vorbereitungshandlungen Art. 260<sup>bis</sup> Art. 260<sup>ter</sup> Kriminelle Organisation Art. 260<sup>quater</sup> Gefährdung der öffentlichen Sicherheit mit Waffen Art. 260<sup>quinquies</sup> Finanzierung des Terrorismus
 
-Störung des Totenfriedens Art. 262
+Störung der Glaubens- und Kultusfreiheit Art. 261 Art. 261<sup>bis</sup> Rassendiskriminierung
 
-Verübung einer Tat in selbstverschuldeter Unzurechnungsfähigkeit Art. 263
+Störung des Totenfriedens Art. 262 Verübung einer Tat in selbstverschuldeter Unzurechnungsfähigkeit Art. 263
 
 #### Zwölfter Titel<sup>bis</sup>: Straftaten gegen die Interessen der Völkergemeinschaft 
 
@@ -6036,7 +6054,9 @@ Strafmilderungen Art. 308
 
 Verwaltungssachen und Verfahren vor internationalen Gerichten Art. 309
 
-Befreiung von Gefangenen Art. 310 Meuterei von Gefangenen Art. 311
+Befreiung von Gefangenen Art. 310
+
+Meuterei von Gefangenen Art. 311
 
 ### Achtzehnter Titel: Strafbare Handlungen gegen die Amts- und Berufspflicht 
 
@@ -6083,9 +6103,7 @@ Widerhandlungen gegen die Bestimmungen zum Schutz der Art. 325<sup>bis</sup> Mie
 Anwendung auf juristische Personen, Handelsgesellschaften und Einzelfirmen
 
 - 1. im Falle der Artikel 323–325 Art. 326 Art. 326<sup>bis</sup>
-- 2. im Falle von Artikel 325<sup>bis</sup> Art. 326<sup>ter</sup> Übertretung firmenrechtlicher Bestimmungen Unwahre Auskunft durch eine Personalvorsorgeeinrichtung Art. 326<sup>quater</sup>
-
-Aufgehoben Art. 327
+- 2. im Falle von Artikel 325<sup>bis</sup> Art. 326<sup>ter</sup> Übertretung firmenrechtlicher Bestimmungen Unwahre Auskunft durch eine Personalvorsorgeeinrichtung Art. 326<sup>quater</sup> Aufgehoben Art. 327
 
 Nachmachen von Postwertzeichen ohne Fälschungsabsicht Art. 328
 
@@ -6144,9 +6162,9 @@ Gerichtsstand des Ortes der Begehung Art. 346
 
 Gerichtsstand bei Delikten durch Medien Art. 347
 
-Gerichtsstand bei strafbaren Handlungen im Auslande Art. 348 Gerichtsstand der Teilnehmer Art. 349
+Gerichtsstand bei strafbaren Handlungen im Auslande Art. 348
 
-Gerichtsstand bei Zusammentreffen mehrerer strafbarer Handlungen Art. 350
+Gerichtsstand der Teilnehmer Art. 349 Gerichtsstand bei Zusammentreffen mehrerer strafbarer Handlungen Art. 350
 
 Gerichtsstand bei selbständiger Einziehung Art. 350<sup>bis</sup>
 
@@ -6167,6 +6185,12 @@ Finanzhilfen und Abgeltungen Art. 351<sup>sexies</sup>
 
 - c. Zusammenarbeit bei der Identifizierung von Personen Art. 351<sup>septies</sup>
 - d. Informatisiertes Personennachweis-, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei Art. 351<sup>octies</sup>
+- e. Zusammenarbeit mit Europol
+
+Datensaustausch Art. 351<sup>novies</sup>
+
+Mandatserweiterung Art. 351<sup>decies</sup>
+
 - 3. Rechtshilfe.
 
 Verpflichtung gegenüber dem Bund und unter den Kantonen Art. 352
@@ -6205,7 +6229,9 @@ Aufgehoben Art. 364
 
 ### Sechster Titel: Verfahren
 
-Verfahren der kantonalen Strafbehörden Art. 365 Parlamentarische Immunität. Strafverfolgung gegen Mitglieder der obersten Behörden Art. 366
+Verfahren der kantonalen Strafbehörden Art. 365
+
+Parlamentarische Immunität. Strafverfolgung gegen Mitglieder der obersten Behörden Art. 366
 
 Verfahren bei Übertretungen Art. 367
 
@@ -6269,7 +6295,9 @@ Aufgehoben Art. 393
 
 - 1. Begnadigung.
 
-Zuständigkeit Art. 394 Begnadigungsgesuch Art. 395
+Zuständigkeit Art. 394
+
+Begnadigungsgesuch Art. 395
 
 Wirkungen Art. 396
 
