@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20051127/de"
-version_date: "2005-11-27"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20060521/de"
+version_date: "2006-05-21"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 31. Januar 2006)
+vom 18. April 1999 (Stand am 8. August 2006)
 
 ## Präambel
 
@@ -383,6 +383,28 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>3</sup> Verträge zwischen Kantonen dürfen dem Recht und den Interessen des Bundes sowie den Rechten anderer Kantone nicht zuwiderlaufen. Sie sind dem Bund zur Kenntnis zu bringen.
 
+##### Art. 48*a*[^art_48aallgemeinverbindlicherkl-1] Allgemeinverbindlicherklärung und Beteiligungspflicht
+
+<sup>1</sup> Auf Antrag interessierter Kantone kann der Bund in folgenden Aufgabenbereichen interkantonale Verträge allgemein verbindlich erklären oder Kantone zur Beteiligung an interkantonalen Verträgen verpflichten:
+
+- a. Straf- und Massnahmenvollzug;
+- b. [^art_48aallgemeinverbindlicherkl-2] Schulwesen hinsichtlich der in Artikel 62 Absatz 4 genannten Bereiche;
+- c. [^art_48aallgemeinverbindlicherkl-3] kantonale Hochschulen;
+- d. Kultureinrichtungen von überregionaler Bedeutung;
+- e. Abfallbewirtschaftung;
+- f. Abwasserreinigung;
+- g. Agglomerationsverkehr;
+- h. Spitzenmedizin und Spezialkliniken;
+- i. Institutionen zur Eingliederung und Betreuung von Invaliden.
+
+<sup>2</sup> Die Allgemeinverbindlicherklärung erfolgt in der Form eines Bundesbeschlusses.
+
+<sup>3</sup> Das Gesetz legt die Voraussetzungen für die Allgemeinverbindlicherklärung und für die Beteiligungsverpflichtung fest und regelt das Verfahren.
+
+[^art_48aallgemeinverbindlicherkl-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005 – BBl 2002 2291, 2003 6591, 2005 951). Dieser Art. ist mit Ausnahme von Abs. 1 Bst. b und c noch nicht in Kraft.
+[^art_48aallgemeinverbindlicherkl-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_48aallgemeinverbindlicherkl-3]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+
 ##### Art. 49 Vorrang und Einhaltung des Bundesrechts
 
 <sup>1</sup> Bundesrecht geht entgegenstehendem kantonalem Recht vor.
@@ -501,43 +523,105 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 #### 3. Abschnitt: Bildung, Forschung und Kultur
 
+##### Art. 61*a*[^art_61abildungsraum-1] Bildungsraum Schweiz
+
+<sup>1</sup> Bund und Kantone sorgen gemeinsam im Rahmen ihrer Zuständigkeiten für eine hohe Qualität und Durchlässigkeit des Bildungsraumes Schweiz.
+
+<sup>2</sup> Sie koordinieren ihre Anstrengungen und stellen ihre Zusammenarbeit durch gemeinsame Organe und andere Vorkehren sicher.
+
+<sup>3</sup> Sie setzen sich bei der Erfüllung ihrer Aufgaben[^art_61abildungsraum-2] dafür ein, dass allgemein bildende und berufsbezogene Bildungswege eine gleichwertige gesellschaftliche Anerkennung finden.
+
+[^art_61abildungsraum-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_61abildungsraum-2]: Berichtigt von der Redaktionskommission der BVers, Art. 58 Abs. 1 ParlG (SR 171.10).
+
 ##### Art. 62 Schulwesen
 
 <sup>1</sup> Für das Schulwesen sind die Kantone zuständig.
 
-<sup>2</sup> Sie sorgen für einen ausreichenden Grundschulunterricht, der allen Kindern offen steht. Der Grundschulunterricht ist obligatorisch und untersteht staatlicher Leitung oder Aufsicht. An öffentlichen Schulen ist er unentgeltlich. Das Schuljahr beginnt zwischen Mitte August und Mitte September.
+<sup>2</sup> Sie sorgen für einen ausreichenden Grundschulunterricht, der allen Kindern offen steht. Der Grundschulunterricht ist obligatorisch und untersteht staatlicher Leitung oder Aufsicht. An öffentlichen Schulen ist er unentgeltlich.[^art_62schulwesen-1]
 
-##### Art. 63 Berufsbildung und Hochschulen
+<sup>3</sup> …[^art_62schulwesen-2]
+
+<sup>4</sup> Kommt auf dem Koordinationsweg keine Harmonisierung des Schulwesens im Bereich des Schuleintrittsalters und der Schulpflicht, der Dauer und Ziele der Bildungsstufen und von deren Übergängen sowie der Anerkennung von Abschlüssen zustande, so erlässt der Bund die notwendigen Vorschriften.[^art_62schulwesen-3]
+
+<sup>5</sup> Der Bund regelt den Beginn des Schuljahres.[^art_62schulwesen-4]
+
+<sup>6</sup> Bei der Vorbereitung von Erlassen des Bundes, welche die Zuständigkeit der Kantone betreffen, kommt der Mitwirkung der Kantone besonderes Gewicht zu.[^art_62schulwesen-5]
+
+[^art_62schulwesen-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_62schulwesen-2]: Dieser durch die Änd. vom 3. Okt. 2003 (BBl 2003 6591, 2005 951) eingefügte Abs. ist noch nicht in Kraft.
+[^art_62schulwesen-3]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_62schulwesen-4]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_62schulwesen-5]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+
+##### Art. 63[^art_63berufsbildung-1] Berufsbildung
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die Berufsbildung.
 
-<sup>2</sup> Er betreibt technische Hochschulen; er kann weitere Hochschulen und andere höhere Bildungsanstalten errichten, betreiben oder unterstützen. Er kann die Unterstützung davon abhängig machen, dass die Koordination sichergestellt ist.
+<sup>2</sup> Er fördert ein breites und durchlässiges Angebot im Bereich der Berufsbildung.
+
+[^art_63berufsbildung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+
+##### Art. 63*a*[^art_63ahochschulen-1] Hochschulen
+
+<sup>1</sup> Der Bund betreibt die Eidgenössischen Technischen Hochschulen. Er kann weitere Hochschulen und andere Institutionen des Hochschulbereichs errichten, übernehmen oder betreiben.
+
+<sup>2</sup> Er unterstützt die kantonalen Hochschulen und kann an weitere von ihm anerkannte Institutionen des Hochschulbereichs Beiträge entrichten.
+
+<sup>3</sup> Bund und Kantone sorgen gemeinsam für die Koordination und für die Gewährleistung der Qualitätssicherung im schweizerischen Hochschulwesen. Sie nehmen dabei Rücksicht auf die Autonomie der Hochschulen und ihre unterschiedlichen Trägerschaften und achten auf die Gleichbehandlung von Institutionen mit gleichen Aufgaben.
+
+<sup>4</sup> Zur Erfüllung ihrer Aufgaben schliessen Bund und Kantone Verträge ab und übertragen bestimmte Befugnisse an gemeinsame Organe. Das Gesetz regelt die Zuständigkeiten, die diesen übertragen werden können, und legt die Grundsätze von Organisation und Verfahren der Koordination fest.
+
+<sup>5</sup> Erreichen Bund und Kantone auf dem Weg der Koordination die gemeinsamen Ziele nicht, so erlässt der Bund Vorschriften über die Studienstufen und deren Übergänge, über die Weiterbildung und über die Anerkennung von Institutionen und Abschlüssen. Zudem kann der Bund die Unterstützung der Hochschulen an einheitliche Finanzierungsgrundsätze binden und von der Aufgabenteilung zwischen den Hochschulen in besonders kostenintensiven Bereichen abhängig machen.
+
+[^art_63ahochschulen-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 64 Forschung
 
-<sup>1</sup> Der Bund fördert die wissenschaftliche Forschung.
+<sup>1</sup> Der Bund fördert die wissenschaftliche Forschung und die Innovation.[^art_64forschung-1]
 
-<sup>2</sup> Er kann die Förderung insbesondere davon abhängig machen, dass die Koordination sichergestellt ist.
+<sup>2</sup> Er kann die Förderung insbesondere davon abhängig machen, dass die Qualitätssicherung und die Koordination sichergestellt sind.[^art_64forschung-2]
 
 <sup>3</sup> Er kann Forschungsstätten errichten, übernehmen oder betreiben.
 
+[^art_64forschung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_64forschung-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+
+##### Art. 64*a*[^art_64aweiterbildung-1] Weiterbildung
+
+<sup>1</sup> Der Bund legt Grundsätze über die Weiterbildung fest.
+
+<sup>2</sup> Er kann die Weiterbildung fördern.
+
+<sup>3</sup> Das Gesetz legt die Bereiche und die Kriterien fest.
+
+[^art_64aweiterbildung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+
 ##### Art. 65 Statistik
 
-<sup>1</sup> Der Bund erhebt die notwendigen statistischen Daten über den Zustand und die Entwicklung von Bevölkerung, Wirtschaft, Gesellschaft, Raum und Umwelt in der Schweiz.
+<sup>1</sup> Der Bund erhebt die notwendigen statistischen Daten über den Zustand und die Entwicklung von Bevölkerung, Wirtschaft, Gesellschaft, Bildung, Forschung, Raum und Umwelt in der Schweiz.[^art_65statistik-1]
 
 <sup>2</sup> Er kann Vorschriften über die Harmonisierung und Führung amtlicher Register erlassen, um den Erhebungsaufwand möglichst gering zu halten.
 
-##### Art. 66 Ausbildungsbeihilfen
+[^art_65statistik-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
-<sup>1</sup> Der Bund kann den Kantonen Beiträge an ihre Aufwendungen für Stipendien und andere Ausbildungsbeihilfen gewähren.
+##### Art. 66 Ausbildungsbeiträge[^art_66ausbildungsbeitr-1]
+
+<sup>1</sup> Der Bund kann den Kantonen Beiträge an ihre Aufwendungen für Ausbildungsbeiträge an Studierende von Hochschulen und anderen Institutionen des höheren Bildungswesens gewähren. Er kann die interkantonale Harmonisierung der Ausbildungsbeiträge fördern und Grundsätze für die Ausrichtung von Ausbildungsbeiträgen festlegen.[^art_66ausbildungsbeitr-2]
 
 <sup>2</sup> Er kann zudem in Ergänzung zu den kantonalen Massnahmen und unter Wahrung der kantonalen Schulhoheit eigene Massnahmen zur Förderung der Ausbildung ergreifen.
 
-##### Art. 67 Jugend und Erwachsenenbildung
+[^art_66ausbildungsbeitr-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_66ausbildungsbeitr-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+
+##### Art. 67 Förderung von Kindern und Jugendlichen[^art_67f-1]
 
 <sup>1</sup> Bund und Kantone tragen bei der Erfüllung ihrer Aufgaben den besonderen Förderungs- und Schutzbedürfnissen von Kindern und Jugendlichen Rechnung.
 
-<sup>2</sup> Der Bund kann in Ergänzung zu kantonalen Massnahmen die ausserschulische Arbeit mit Kindern und Jugendlichen sowie die Erwachsenenbildung unterstützen.
+<sup>2</sup> Der Bund kann in Ergänzung zu kantonalen Massnahmen die ausserschulische Arbeit mit Kindern und Jugendlichen unterstützen.[^art_67f-2]
+
+[^art_67f-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_67f-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 68 Sport
 
@@ -743,9 +827,11 @@ Die Gesetzgebung über den Eisenbahnverkehr, die Seilbahnen, die Schifffahrt sow
 
 <sup>5</sup> Der Bund trägt in seiner Energiepolitik den Anstrengungen der Kantone und Gemeinden sowie der Wirtschaft Rechnung; er berücksichtigt die Verhältnisse in den einzelnen Landesgegenden und die wirtschaftliche Tragbarkeit.
 
-##### Art. 90 Kernenergie*
+##### Art. 90 Kernenergie[^art_90kernenergie-1]*
 
 Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
+
+[^art_90kernenergie-1]: * Mit Übergangsbestimmung
 
 ##### Art. 91 Transport von Energie
 
@@ -2074,8 +2160,9 @@ Allgemeine Volksinitiative 139*a*
 
 Allgemeinverbindlicherklärung
 
-- – von Rahmenmietverträgen 109
 - – von Gesamtarbeitsverträgen 110
+- – von interkantonalen Verträgen 48a
+- – von Rahmenmietverträgen 109
 
 Alpen
 
@@ -2105,6 +2192,7 @@ Amtssprachen
 
 - – des Bundes 70
 - – der Kantone 70
+- – Vertretung am Bundesgericht 188
 
 Änderung
 
@@ -2201,10 +2289,8 @@ Ausbildung Sozialziel 41
 
 Ausbildungsabschluss 95, 196 Ziff. 5
 
-Ausbildungsbeihilfen 66
+Ausbildungsbeiträge 66
 
-- – Berufsbildung 63
-- – Grundschulunterricht 62
 - – im Sport 68
 - – in der Armee 60
 - – in Kunst und Musik 69
@@ -2375,6 +2461,8 @@ Betagte 108
 
 Betäubungsmittel 118
 
+Beteiligungspflicht an interkantonalen Verträgen 48a
+
 Betreuung 12
 
 Betriebe, bäuerliche 104
@@ -2398,9 +2486,10 @@ Bewegungsfreiheit 10
 
 Biersteuer 131, 196 Ziff. 15
 
-Bildung 41, 62–68, 93
+Bildung 41, 48*a*, 61*a*–68, 93
 
-Bildungsanstalten 63
+- – Bildungsraum Schweiz 61*a*
+- – Statistik 65
 
 Boden 75
 
@@ -2712,8 +2801,6 @@ Ersatzdienst, ziviler 40, 59
 
 Erwachsene, Sozialziele 41
 
-Erwachsenenbildung 67
-
 Erwerbsausfall
 
 - – im Militär 59
@@ -2799,6 +2886,7 @@ Forschung
 - – Forschungsfreiheit 20
 - – in der Fortpflanzungsmedizin 119
 - – landwirtschaftliche 104
+- – Statistik 65
 
 Forschungsstätten 64
 
@@ -3016,8 +3104,9 @@ Handlung, religiöse 15
 
 Harmonisierung
 
-- – der direkten Steuern 129
 - – amtlicher Register 65
+- – der direkten Steuern 129
+- – des Schulwesens 62
 
 Hauptstrassen 86
 
@@ -3051,7 +3140,7 @@ Hinterlassenenvorsorge 111
 
 Hinterlassenenversicherung 112, 130, 196 Ziff. 10
 
-Hochschulen 63
+Hochschulen 63*a*
 
 Höchstrente 112
 
@@ -3087,6 +3176,8 @@ Inkrafttreten
 - – von Verfassungsrevisionen 195
 - – der Verfassung Ziff. IV
 - – bei Dringlichkeit 165
+
+Innovation 64
 
 Instruktionsverbot 161
 
@@ -3225,7 +3316,8 @@ Konzession für Spielbanken 106, 196 Ziff. 8
 
 Koordination
 
-- – höherer Bildungsanstalten 63
+- – im Hochschulwesen 63*a*
+- – im Schulwesen 62
 - – der Forschung 64
 
 Korporationen 37
@@ -3938,8 +4030,6 @@ Stimmrecht
 - – in kantonalen und kommunalen Angelegenheiten 39
 - – in eidgenössischen Angelegenheiten 39
 
-Stipendien 66
-
 Störung der Ordnung in einem Kanton 52
 
 Strafgericht des Bundes 191a
@@ -4229,7 +4319,7 @@ Verträge
 
 - – der Kantone mit dem Ausland 56, 172, 186
 - – völkerrechtliche 140, 141, 141*a,* 147, 166, 184, 189, 191
-- – zwischen Kantonen 48, 172, 186, 189
+- – zwischen Kantonen 48, 48a, 172, 186, 189
 
 Vertretung der Schweiz nach aussen 184
 
@@ -4309,7 +4399,7 @@ Wahlen
 - – des Ständerates 150
 - – des Bundesrates, des Bundeskanzlers, der Bundeskanzlerin, des Bundesgerichts, des Generals 168
 - – durch den Bundesrat 187
-- – durch die Bundesversammlung 157, 167
+- – durch die Bundesversammlung 157, 168
 
 Wählbarkeit in Bundesbehörden 143
 
@@ -4345,7 +4435,7 @@ Wasser, gebrannte 105, 131
 
 Wehrpflichtersatz 59
 
-Weiterbildung 41
+Weiterbildung 64*a*
 
 Weltanschauung 15
 
