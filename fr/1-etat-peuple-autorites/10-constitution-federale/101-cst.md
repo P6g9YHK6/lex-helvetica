@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20051127/fr"
-version_date: "2005-11-27"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20060521/fr"
+version_date: "2006-05-21"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 31 janvier 2006)
+du 18 avril 1999 (Etat le 8 août 2006)
 
 ## Préambule
 
@@ -383,6 +383,29 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>3</sup> Les conventions intercantonales ne doivent être contraires ni au droit et aux intérêts de la Confédération, ni au droit des autres cantons. Elles doivent être portées à la connaissance de la Confédération.
 
+##### Art. 48*a*[^art_48ad-1] Déclaration de force obligatoire générale et <br>obligation d’adhérer à des conventions
+
+<sup>1</sup> A la demande des cantons intéressés, la Confédération peut donner force obligatoire générale à des conventions intercantonales ou obliger certains cantons à adhérer à des conventions intercantonales dans les domaines suivants:
+
+- a. exécution des peines et des mesures;
+- b. [^art_48ad-2] instruction publique pour les domaines visés à l’art. 62, al. 4;
+- c. [^art_48ad-3] hautes écoles cantonales;
+- d. institutions culturelles d’importance suprarégionale;
+- e. gestion des déchets;
+- f. épuration des eaux usées;
+- g. transports en agglomération;
+- h. médecine de pointe et cliniques spéciales;
+- i. institutions d’intégration et de prise en charge des personnes handicapées.
+
+<sup>2</sup> La déclaration de force obligatoire générale prend la forme d’un arrêté fédéral.
+
+<sup>3</sup> La loi fixe les conditions requises pour la déclaration de force obligatoire générale et l’obligation d’adhérer à des conventions et règle la procédure.[^art_48ad-4]
+
+[^art_48ad-1]: Accepté en votation populaire du 28 nov. 2004 (AF du 3 oct. 2003, ACF du 26 janv. 2005 - FF 2002 2155, 2003 6035, 2005 883). Cet art., à l'exception des al. 1 let. b et c et 3, n'est pas encore en vigueur.
+[^art_48ad-2]: Acceptée en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_48ad-3]: Acceptée en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_48ad-4]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+
 ##### Art. 49 Primauté et respect du droit fédéral
 
 <sup>1</sup> Le droit fédéral prime le droit cantonal qui lui est contraire.
@@ -501,43 +524,103 @@ La Confédération respecte l’autonomie des cantons.
 
 #### Section 3: Formation, recherche et culture
 
+##### Art. 61*a*[^art_61aespace-1] Espace suisse de formation
+
+<sup>1</sup> Dans les limites de leurs compétences respectives, la Confédération et les cantons veillent ensemble à la qualité et à la perméabilité de l’espace suisse de formation.
+
+<sup>2</sup> Ils coordonnent leurs efforts et assurent leur coopération par des organes communs et en prenant d’autres mesures.
+
+<sup>3</sup> Dans l’exécution de leurs tâches, ils s’emploient à ce que les filières de formation générale et les voies de formation professionnelle trouvent une reconnaissance sociale équivalente.
+
+[^art_61aespace-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+
 ##### Art. 62 Instruction publique
 
 <sup>1</sup> L’instruction publique est du ressort des cantons.
 
-<sup>2</sup> Les cantons pourvoient à un enseignement de base suffisant ouvert à tous les enfants. Cet enseignement est obligatoire et placé sous la direction ou la surveillance des autorités publiques. Il est gratuit dans les écoles publiques. L’année scolaire débute entre la mi-août et la mi-septembre.
+<sup>2</sup> Les cantons pourvoient à un enseignement de base suffisant ouvert à tous les enfants. Cet enseignement est obligatoire et placé sous la direction ou la surveillance des autorités publiques. Il est gratuit dans les écoles publiques.[^art_62instruction-1]
 
-##### Art. 63 Formation professionnelle et hautes écoles
+<sup>3</sup> …[^art_62instruction-2]
+
+<sup>4</sup> Si les efforts de coordination n’aboutissent pas à une harmonisation de l’instruction publique concernant la scolarité obligatoire, l’âge de l’entrée à l’école, la durée et les objectifs des niveaux d’enseignement et le passage de l’un à l’autre, ainsi que la reconnaissance des diplômes, la Confédération légifère dans la mesure nécessaire.[^art_62instruction-3]
+
+<sup>5</sup> La Confédération règle le début de l’année scolaire.[^art_62instruction-4]
+
+<sup>6</sup> Les cantons sont associés à la préparation des actes de la Confédération qui affectent leurs compétences; leur avis revêt un poids particulier.[^art_62instruction-5]
+
+[^art_62instruction-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_62instruction-2]: Cet al. introduit par la modification du 3. oct. 2003 (FF 2003 6035, 2005 883) n'est pas encore en vigueur.
+[^art_62instruction-3]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_62instruction-4]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_62instruction-5]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+
+##### Art. 63[^art_63formation-1] Formation professionnelle
 
 <sup>1</sup> La Confédération légifère sur la formation professionnelle.
 
-<sup>2</sup> Elle gère les écoles polytechniques fédérales; elle peut créer, gérer ou soutenir d’autres hautes écoles et d’autres établissements d’enseignement supérieur. Elle peut subordonner son soutien à la mise en place de mesures de coordination.
+<sup>2</sup> Elle encourage la diversité et la perméabilité de l’offre dans ce domaine.
+
+[^art_63formation-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+
+##### Art. 63*a*[^art_63ahautes-1] Hautes écoles
+
+<sup>1</sup> La Confédération gère les écoles polytechniques fédérales. Elle peut créer, reprendre ou gérer d’autres hautes écoles et d’autres institutions du domaine des hautes écoles.
+
+<sup>2</sup> Elle soutient les hautes écoles cantonales et peut verser des contributions à d’autres institutions du domaine des hautes écoles reconnues par elle.
+
+<sup>3</sup> La Confédération et les cantons veillent ensemble à la coordination et à la garantie de l’assurance de la qualité dans l’espace suisse des hautes écoles. Ce faisant, ils tiennent compte de l’autonomie des hautes écoles et des différentes collectivités responsables, et veillent à l’égalité de traitement des institutions assumant des tâches de même nature.
+
+<sup>4</sup> Pour accomplir leurs tâches, la Confédération et les cantons concluent des accords et délèguent certaines compétences à des organes communs. La loi définit les compétences qui peuvent être déléguées à ces organes et fixe les principes applicables à l’organisation et à la procédure en matière de coordination.
+
+<sup>5</sup> Si la Confédération et les cantons n’atteignent pas les objectifs communs par leurs efforts de coordination, la Confédération légifère sur les niveaux d’enseignement et sur le passage de l’un à l’autre, sur la formation continue et sur la reconnaissance des institutions et des diplômes. De plus, la Confédération peut lier le soutien aux hautes écoles à des principes de financement uniformes et le subordonner à la répartition des tâches entre les hautes écoles dans les domaines particulièrement onéreux.
+
+[^art_63ahautes-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 64 Recherche
 
-<sup>1</sup> La Confédération encourage la recherche scientifique.
+<sup>1</sup> La Confédération encourage la recherche scientifique et l’innovation.[^art_64recherche-1]
 
-<sup>2</sup> Elle peut subordonner son soutien notamment à la mise en place de mesures de coordination.
+<sup>2</sup> Elle peut subordonner son soutien notamment à l’assurance de la qualité et à la mise en place de mesures de coordination.[^art_64recherche-2]
 
 <sup>3</sup> Elle peut gérer, créer ou reprendre des centres de recherche.
 
+[^art_64recherche-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_64recherche-2]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+
+##### Art. 64*a*[^art_64aformation-1] Formation continue
+
+<sup>1</sup> La Confédération fixe les principes applicables à la formation continue.
+
+<sup>2</sup> Elle peut encourager la formation continue.
+
+<sup>3</sup> La loi fixe les domaines et les critères.
+
+[^art_64aformation-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+
 ##### Art. 65 Statistique
 
-<sup>1</sup> La Confédération collecte les données statistiques nécessaires concernant l’état et l’évolution de la population, de l’économie, de la société, du territoire et de l’environnement en Suisse.
+<sup>1</sup> La Confédération collecte les données statistiques nécessaires concernant l’état et l’évolution de la population, de l’économie, de la société, de la formation, de la recherche, du territoire et de l’environnement en Suisse.[^art_65statistique-1]
 
 <sup>2</sup> Elle peut légiférer sur l’harmonisation et la tenue des registres officiels afin de rationaliser la collecte.
 
+[^art_65statistique-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+
 ##### Art. 66 Aides à la formation
 
-<sup>1</sup> La Confédération peut accorder des contributions aux cantons pour l’octroi de bourses ou d’autres aides à la formation.
+<sup>1</sup> La Confédération peut accorder des contributions aux cantons pour l’octroi d’aides à la formation destinées aux étudiants des hautes écoles et autres institutions d’enseignement supérieur. Elle peut encourager l’harmonisation entre les cantons en matière d’aides à la formation et fixer les principes applicables à leur octroi.[^art_66aides-1]
 
 <sup>2</sup> En complément des mesures cantonales et dans le respect de l’autonomie cantonale en matière d’instruction publique, elle peut, par ailleurs, prendre elle-même des mesures destinées à promouvoir la formation.
 
-##### Art. 67 Besoins des jeunes et formation des adultes
+[^art_66aides-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+
+##### Art. 67 Encouragement des enfants et des jeunes[^art_67encouragement-1]
 
 <sup>1</sup> Dans l’accomplissement de leurs tâches, la Confédération et les cantons tiennent compte des besoins de développement et de protection propres aux enfants et aux jeunes.
 
-<sup>2</sup> En complément des mesures cantonales, la Confédération peut favoriser les activités extra-scolaires des enfants et des jeunes et la formation des adultes.
+<sup>2</sup> En complément des mesures cantonales, la Confédération peut favoriser les activités extra-scolaires des enfants et des jeunes.[^art_67encouragement-2]
+
+[^art_67encouragement-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_67encouragement-2]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 68 Sport
 
@@ -2153,7 +2236,7 @@ Arbitraire, interdiction de l’ 9
 
 Argovie 1
 
-Armée 58, 60, 173
+Armée 58, 59, 60, 173, 185
 
 Armes 107
 
@@ -2557,7 +2640,7 @@ Convention collective de travail 110
 Conventions
 
 - – des cantons avec l’étranger 56, 172, 186
-- – entre cantons 48, 172, 186, 189
+- – entre cantons 48, 48*a*, 172, 186, 189
 - – internationales, voir traités internationaux
 
 Convictions
@@ -2823,7 +2906,7 @@ Election
 - – du Conseil des Etats 150
 - – du Conseil fédéral, du chancelier de la Confédération, du Tribunal fédéral, du général 168
 - – du Conseil national 149
-- – par l’Assemblée fédérale 157, 167
+- – par l’Assemblée fédérale 157, 168
 - – par le Conseil fédéral 187
 
 Eléments naturels 86
@@ -2897,7 +2980,7 @@ Environnement
 - – dans l’agriculture 104
 - – protection 74
 - – statistique 65
-- – utilisation d'organismes génétiquement modifiés 120, 197 ch. 7
+- – utilisation d’organismes génétiquement modifiés 120, 197 ch. 7
 
 Epidémies 118
 
@@ -3029,10 +3112,11 @@ Force obligatoire générale
 
 - – de contrats-cadres de bail 109
 - – de conventions collectives de travail 110
+- – des conventions intercantonales 48*a*
 
 Forêt 77
 
-Formation 41, 62–68, 93
+Formation 41, 48*a*, 61*a*–68, 93
 
 Formation
 
@@ -3041,16 +3125,18 @@ Formation
 - – artistique et musicale 69
 - – au sport 68
 - – buts sociaux 41
-- – continue 41
+- – continue 41, 64*a*
 - – dans l’armée 60
 - – des adultes 67
 - – diplôme 95, 196 ch. 5
 - – enseignement de base 62
+- – espace suisse de formation 61*a*
 - – de l’opinion
   - – au plan fédéral 45
   - – en matière de radio et télévision 93
   - – politique 54, 137
 - – professionnelle 63
+- – statistique 65
 - – universitaire 95, 196 ch. 5
 
 Formations cantonales 58, 60
@@ -3122,6 +3208,7 @@ Handicapés 8, 108
 Harmonisation
 
 - – des impôts directs 129
+- – de l'instruction publique 62
 - – fiscale 129
 - – registres officiels 65
 
@@ -3131,7 +3218,7 @@ Haute surveillance
 - – sur les routes 82
 - – sur les routes nationales 83
 
-Hautes écoles 63
+Hautes écoles 63, 63*a*
 
 Homme
 
@@ -3153,7 +3240,7 @@ Importation
 
 - – de boissons distillées 105
 - – de matériel de guerre 107
-- – d'organismes génétiquement modifiés 197 ch. 7
+- – d’organismes génétiquement modifiés 197 ch. 7
 
 Imposition
 
@@ -3324,7 +3411,7 @@ Langues
 - – liberté de la langue 18
 - – minorités linguistiques 70
 - – nationales 4
-- – officielles 70
+- – officielles 70, 188
 
 Légalité de la privation de liberté 31
 
@@ -3477,7 +3564,7 @@ Minorités, linguistiques 70
 
 Mise en danger de la santé 118
 
-Mise en circulation d'organismes <br>génétiquement modifiés 197 ch. 7
+Mise en circulation d’organismes <br>génétiquement modifiés 197 ch. 7
 
 Mise en œuvre
 

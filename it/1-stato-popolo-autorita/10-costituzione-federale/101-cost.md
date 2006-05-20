@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20051127/it"
-version_date: "2005-11-27"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20060521/it"
+version_date: "2006-05-21"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 31 gennaio 2006)
+del 18 aprile 1999 (Stato 8 agosto 2006)
 
 ## Preambolo
 
@@ -383,6 +383,28 @@ La Confederazione salvaguarda l’autonomia dei Cantoni.
 
 <sup>3</sup> I trattati intercantonali non devono contraddire al diritto e agli interessi della <br>Confederazione, né ai diritti di altri Cantoni. Devono essere portati a conoscenza della Confederazione.
 
+##### Art. 48*a*[^art_48aobbligatoriet-1] Obbligatorietà generale e obbligo di partecipazione
+
+<sup>1</sup> Su domanda dei Cantoni interessati, la Confederazione può dichiarare di obbligatorietà generale i trattati intercantonali conclusi nei settori seguenti o obbligare determinati Cantoni a parteciparvi:
+
+- a. esecuzione di pene e misure;
+- b. [^art_48aobbligatoriet-2] scuola, relativamente agli ambiti di cui all’articolo 62 capoverso 4;
+- c. [^art_48aobbligatoriet-3] scuole universitarie cantonali;
+- d. istituzioni culturali d’importanza sovraregionale;
+- e. gestione dei rifiuti;
+- f. depurazione delle acque;
+- g. trasporti negli agglomerati;
+- h. medicina di punta e cliniche speciali;
+- i. istituzioni d’integrazione e assistenza per gli invalidi.
+
+<sup>2</sup> L’obbligatorietà generale è conferita mediante decreto federale.
+
+<sup>3</sup> La legge definisce le condizioni per il conferimento dell’obbligatorietà generale e per l’obbligo di partecipazione e disciplina la procedura.
+
+[^art_48aobbligatoriet-1]: Accettato nella votazione popolare del 28 nov. 2004 (DF del 3 ott. 2003, DCF del 26 gen. 2005 – FF 2002 2065, 2003 5745, 2005 8449). Ad eccezione delle lett. b e c del cpv. 1, l'art. non é ancora in vigore.
+[^art_48aobbligatoriet-2]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_48aobbligatoriet-3]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+
 ##### Art. 49 Preminenza e rispetto del diritto federale
 
 <sup>1</sup> Il diritto federale prevale su quello cantonale contrario.
@@ -501,43 +523,104 @@ La Confederazione salvaguarda l’autonomia dei Cantoni.
 
 #### Sezione 3: Formazione, ricerca e cultura
 
+##### Art. 61*a*[^art_61aspazio-1] Spazio formativo svizzero
+
+<sup>1</sup> La Confederazione e i Cantoni provvedono insieme nell’ambito delle rispettive competenze a un’elevata qualità e permeabilità dello spazio formativo svizzero.
+
+<sup>2</sup> La Confederazione e i Cantoni coordinano i propri sforzi e garantiscono la collaborazione reciproca mediante organi comuni e altre misure.
+
+<sup>3</sup> Nell’adempimento dei loro compiti, la Confederazione e i Cantoni s’impegnano altresì affinché le vie della formazione generale e quelle della formazione professionale trovino un riconoscimento equivalente nella società.
+
+[^art_61aspazio-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+
 ##### Art. 62 Scuola
 
 <sup>1</sup> Il settore scolastico compete ai Cantoni.
 
-<sup>2</sup> I Cantoni provvedono a una sufficiente istruzione scolastica di base, accessibile a tutti i giovani. L’istruzione di base è obbligatoria e sottostà alla vigilanza dello <br>Stato. Nelle scuole pubbliche essa è gratuita. L’anno scolastico inizia tra metà <br>agosto e metà settembre.
+<sup>2</sup> I Cantoni provvedono a una sufficiente istruzione scolastica di base, accessibile a tutti i giovani. L’istruzione di base è obbligatoria e sottostà alla direzione o vigilanza dello Stato. Nelle scuole pubbliche è gratuita.[^art_62scuola-1]
 
-##### Art. 63 Formazione professionale e scuole universitarie
+<sup>3</sup> …[^art_62scuola-2]
+
+<sup>4</sup> Se gli sforzi di coordinamento non sfociano in un’armonizzazione del settore scolastico per quanto riguarda l’età d’inizio della scolarità e la scuola dell’obbligo, la durata e gli obiettivi delle fasi della formazione e il passaggio dall’una all’altra fase, nonché il riconoscimento dei diplomi, la Confederazione emana le norme necessarie.[^art_62scuola-3]
+
+<sup>5</sup> La Confederazione disciplina l’inizio dell’anno scolastico.[^art_62scuola-4]
+
+<sup>6</sup> È attribuita particolare importanza alla partecipazione dei Cantoni all’elaborazione degli atti legislativi federali che concernono le loro competenze.[^art_62scuola-5]
+
+[^art_62scuola-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_62scuola-2]: Il presente cpv., introdotto dalla modifica del 3 ott. 2003 (FF 2003 5745, 2005 849), non é ancora in vigore.
+[^art_62scuola-3]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_62scuola-4]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_62scuola-5]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+
+##### Art. 63[^art_63formazione-1] Formazione professionale
 
 <sup>1</sup> La Confederazione emana prescrizioni in materia di formazione professionale.
 
-<sup>2</sup> La Confederazione gestisce politecnici federali; può istituire, gestire o sostenere altre scuole universitarie e altri istituti di formazione superiore. Può subordinare il suo sostegno all’esistenza di un coordinamento.
+<sup>2</sup> In questo settore, promuove la diversità e la permeabilità dell’offerta.
+
+[^art_63formazione-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+
+##### Art. 63*a*[^art_63ascuole-1] Scuole universitarie
+
+<sup>1</sup> La Confederazione gestisce i politecnici federali. Può istituire, rilevare o gestire altre scuole universitarie e altri istituti accademici.
+
+<sup>2</sup> La Confederazione sostiene le scuole universitarie cantonali e può sussidiare altri istituti accademici da essa riconosciuti.
+
+<sup>3</sup> La Confederazione e i Cantoni provvedono insieme al coordinamento, nonché a garantire che sia assicurata la qualità nel settore delle scuole universitarie. Tengono conto dell’autonomia delle scuole universitarie e dei rispettivi enti responsabili e badano alla parità di trattamento di istituti con compiti uguali.
+
+<sup>4</sup> Per adempiere i loro compiti, la Confederazione e i Cantoni concludono accordi e delegano determinate competenze a organi comuni. La legge definisce le competenze che possono essere delegate a tali organi e stabilisce i principi che reggono l’organizzazione e le modalità del coordinamento.
+
+<sup>5</sup> Se la Confederazione e i Cantoni non raggiungono gli obiettivi comuni mediante il coordinamento, la Confederazione emana prescrizioni sulle fasi degli studi e sul passaggio dall’una all’altra fase, sul perfezionamento, nonché sul riconoscimento di istituti e diplomi. La Confederazione può inoltre vincolare il sostegno alle scuole universitarie a principi di finanziamento unitari e subordinarlo alla ripartizione dei compiti tra le scuole universitarie in settori con costi particolarmente onerosi.
+
+[^art_63ascuole-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
 
 ##### Art. 64 Ricerca
 
-<sup>1</sup> La Confederazione promuove la ricerca scientifica.
+<sup>1</sup> La Confederazione promuove la ricerca scientifica e l’innovazione.[^art_64ricerca-1]
 
-<sup>2</sup> Può subordinare il suo sostegno in particolare all’esistenza di un coordinamento.
+<sup>2</sup> Può subordinare il suo sostegno in particolare all’assicurazione della qualità e al coordinamento.[^art_64ricerca-2]
 
 <sup>3</sup> Può istituire, assumere in proprio o gestire centri di ricerca.
 
+[^art_64ricerca-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_64ricerca-2]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+
+##### Art. 64*a*[^art_64aperfezionamento-1] Perfezionamento
+
+<sup>1</sup> La Confederazione stabilisce principi in materia di perfezionamento.
+
+<sup>2</sup> Può promuovere il perfezionamento.
+
+<sup>3</sup> La legge ne determina i settori e i criteri.
+
+[^art_64aperfezionamento-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+
 ##### Art. 65 Statistica
 
-<sup>1</sup> La Confederazione rileva i dati statistici necessari sullo stato e l’evoluzione della popolazione, dell’economia, della società, del territorio e dell’ambiente in Svizzera.
+<sup>1</sup> La Confederazione rileva i dati statistici necessari sullo stato e l’evoluzione della popolazione, dell’economia, della società, della formazione, della ricerca, del territorio e dell’ambiente in Svizzera.[^art_65statistica-1]
 
 <sup>2</sup> Può emanare prescrizioni sull’armonizzazione e la gestione di registri ufficiali per contenere quanto possibile l’onere dei rilevamenti.
 
-##### Art. 66 Aiuti all’istruzione
+[^art_65statistica-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
 
-<sup>1</sup> La Confederazione può sussidiare i Cantoni per le loro spese in materia di borse di studio e di altri aiuti all’istruzione.
+##### Art. 66 Sussidi all’istruzione[^art_66sussidi-1]
+
+<sup>1</sup> La Confederazione può sussidiare i Cantoni per le loro spese in materia di sussidi all’istruzione concessi a studenti di scuole universitarie e di altri istituti superiori. Può promuovere l’armonizzazione intercantonale dei sussidi e stabilire principi per la loro concessione.[^art_66sussidi-2]
 
 <sup>2</sup> A complemento delle misure cantonali, nel rispetto dell’autonomia cantonale nel campo scolastico, può inoltre prendere propri provvedimenti per promuovere la formazione.
 
-##### Art. 67 Gioventù e formazione degli adulti
+[^art_66sussidi-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_66sussidi-2]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+
+##### Art. 67 Promozione dell’infanzia e della gioventù[^art_67promozione-1]
 
 <sup>1</sup> Nell’adempimento dei loro compiti, la Confederazione e i Cantoni tengono conto degli speciali bisogni di incoraggiamento e protezione dell’infanzia e della gioventù.
 
-<sup>2</sup> A complemento delle misure cantonali, la Confederazione può sostenere l’attività extrascolastica giovanile nonché la formazione degli adulti.
+<sup>2</sup> A complemento delle misure cantonali, la Confederazione può sostenere l’attività extrascolastica di fanciulli e adolescenti.[^art_67promozione-2]
+
+[^art_67promozione-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_67promozione-2]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 - RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
 
 ##### Art. 68 Sport
 
@@ -2234,7 +2317,7 @@ Attuazione
 
 Autobus 196 n. 2
 
-Autonomia cantonale nell’ambito scolastico 62, 66
+Autonomia cantonale nell’ambito scolastico 62
 
 Autonomia comunale 50, 189
 
@@ -2578,7 +2661,6 @@ Convocazione delle Camere 151
 Coordinamento
 
 - – della ricerca 64
-- – di istituti di formazione 63
 
 Corporazioni 37
 
@@ -2827,7 +2909,7 @@ Eleggibilità nelle Autorità federali 143
 Elezione
 
 - – da parte del Consiglio federale 187
-- – da parte dell’Assemblea federale 157, 167
+- – da parte dell’Assemblea federale 157, 168
 - – del Consiglio degli Stati 150
 - – del Consiglio nazionale 149
 - – del Consiglio federale, del cancelliere della Confederazione, dei giudici del <br>Tribunale federale, del generale 168
@@ -2866,7 +2948,7 @@ Esecuzione
 - – disposizioni fondamentali in materia <br>di 164
 - – in generale 46, 182
 
-Esercito 58, 60, 173
+Esercito 58, 59, 60, 173, 185
 
 Esercizio
 
@@ -2959,17 +3041,20 @@ Fonti di finanziamento 46
 
 Foreste 77
 
-Formazione 62–68
+Formazione 61*a*–68
 
 Formazione
 
-- – degli adulti 67
+- – degli adolescenti 67
+- – dei fanciulli 67
 - – dei prezzi 96
 - – della volontà 34, 137
 - – delle opinioni 93, 137
 - – professionale 63
+- – spazio formativo svizzero 61a
+- – perfezionamento 64a
 
-Formazioni cantonali 58, 60
+Formazioni cantonali 58, 60, 61*a*
 
 Forme di produzione 104
 
@@ -3015,6 +3100,10 @@ Giochi
 - – di svago 196 n. 8
 
 Giorno festivo 110, 196 n. 9
+
+Gioventù
+
+- – promozione 67
 
 Giudici
 
@@ -3127,6 +3216,10 @@ Indipendenza
 
 Industria alberghiera e della ristorazione 196 n. 7
 
+Infanzia
+
+– promozione 67
+
 Infecondità 119
 
 Infermità mentale 136
@@ -3191,15 +3284,13 @@ Invalidi, integrazione 112
 
 Invalidità 41
 
-Istituti di formazione superiore 63
-
 Istituto di previdenza 113
 
 Istituzioni intercantonali 48
 
 Istruzione
 
-- – aiuti 66
+- – sussidi 66
 - – attestati di fine studi 95, 196 n. 5
 - – da parte di radio e televisione 93
 - – formazione professionale 63
@@ -3288,7 +3379,7 @@ Lingue
 - – minoranze linguistiche 70
 - – nazionali 4
 - – principio della territorialità 70
-- – ufficiali 70
+- – ufficiali 70, 188
 
 Locazione, contratti quadro 109
 
@@ -3554,7 +3645,7 @@ Perequazione finanziaria
 - – in generale 46, 128, 135, 196 n. 16
 - – nel settore stradale 86
 
-Perfezionamento 41
+Perfezionamento 41, 64*a*
 
 Periodo di contribuzione nella previdenza professionale 196 n. 11
 
@@ -3716,6 +3807,7 @@ Promozione
 
 - – dell’accesso alla proprietà 108
 - – della costruzione d’abitazioni 108
+- – dell'infanzia e della gioventù 67
 
 Proporzionalità, principio della 5, 36
 
@@ -3877,7 +3969,6 @@ Ribassi per stabilizzare la congiuntura 100
 Ricerca
 
 - – agricola 104
-- – centri di 64
 - – competenza della Confederazione 64
 - – libertà della ricerca 20
 - – nella medicina riproduttiva 119
@@ -3950,9 +4041,9 @@ Scopo 2
 
 Scuola di sport 68
 
-Scuole 62, 68
+Scuole 62, 68, 63*a*
 
-Scuole universitarie 63
+Scuole universitarie 63*a*
 
 Sedute, pubblicità delle 158
 
@@ -4061,6 +4152,8 @@ Spazi vitali 78
 
 Spazio economico 95
 
+Spazio formativo svizzero 61*a*
+
 Specie
 
 - – animali 120, 197 n. 7
@@ -4108,10 +4201,13 @@ Suolo 75
 
 Supplemento sull’imposta di consumo sui carburanti 86, 131
 
-Sussidi, disposizioni in materia di 159
+Sussidi
+
+– disposizioni in materia di 159
 
 - – Sussidiarietà 3, 42
 - – Svantaggi 8
+- – all'istruzione 66
 
 Sviluppo
 
