@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20060401/fr"
-version_date: "2006-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20060701/fr"
+version_date: "2006-07-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 28 mars 2006)
+du 21 décembre 1937 (Etat le 20 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -556,7 +556,7 @@ En communiquant sa décision, l’autorité compétente dira si elle considère 
 
 [^art_43-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
 
-###### Traitement <br>des alcooliques <br>et des toxicomanes
+###### Traitement <br>des alcooliques <br>et des <br>toxicomanes
 
 ###### Art. 44[^art_44-1]
 
@@ -619,7 +619,7 @@ Le présent chiffre est applicable par analogie si un traitement ambulatoire a �
 
 [^art_45-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
 
-###### 3. Dispositions communes <br>aux peines privatives <br>de liberté et <br>aux mesures <br>de sûreté
+###### 3. Dispositions communes <br>aux peines <br>privatives <br>de liberté et <br>aux mesures <br>de sûreté
 
 ###### Art. 46[^art_46-1]
 
@@ -779,7 +779,7 @@ Cette détention ne pourra durer plus de deux mois. Elle sera exécutée comme l
 
 ###### Confiscation
 
-###### a. Confiscation d’objet dangereux
+###### a. Confiscation d’objet <br>dangereux
 
 ###### Art. 58[^art_58-1]
 
@@ -789,7 +789,7 @@ Cette détention ne pourra durer plus de deux mois. Elle sera exécutée comme l
 
 [^art_58-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er août 1994 (RO 1994 1614 1618; FF 1993 III 269).
 
-###### b. Confiscation de valeurs patrimoniales
+###### b. Confiscation de valeurs <br>patrimoniales
 
 ###### Art. 59[^art_59-1]
 
@@ -807,7 +807,7 @@ Le juge pourra renoncer totalement ou partiellement à la créance compensatrice
 
 L’autorité d’instruction pourra placer sous séquestre, en vue de l’exécution d’une créance compensatrice, des éléments du patrimoine de la personne concernée. Le séquestre ne crée pas de droit de préférence en faveur de l’Etat lors de l’exécution forcée de la créance compensatrice.
 
-3\. Le juge prononcera la confiscation de toutes les valeurs sur lesquelles une organisation criminelle exerce un pouvoir de disposition. Les valeurs appartenant à une personne qui a participé ou apporté son soutien à une organisation criminelle (art. 260ter) sont présumées soumi ses, jusqu’à preuve du contraire, au pouvoir de disposition de l’organisation.
+3\. Le juge prononcera la confiscation de toutes les valeurs sur lesquelles une organisation criminelle exerce un pouvoir de disposition. Les valeurs appartenant à une personne qui a participé ou apporté son soutien à une organisation criminelle (art. 260ter) sont présumées soumises, jusqu’à preuve du contraire, au pouvoir de disposition de l’organisation.
 
 4\. Si le montant des valeurs soumises à confiscation ne peut être précisément déterminé ou si cette détermination requiert des moyens disproportionnés, le juge pourra procéder à une estimation.
 
@@ -1481,7 +1481,7 @@ Le juge statuera dans le même sens lorsque la mesure a dû, pour un motif quelc
 
 <sup>1</sup> Un crime ou un délit qui est commis au sein d’une entreprise dans l’exercice d’activités commerciales conformes à ses buts est imputé à l’entreprise s’il ne peut être imputé à aucune personne physique déterminée en raison du manque d’organisation de l’entreprise. Dans ce cas, l’entreprise est punie d’une amende de cinq millions de francs au plus.
 
-<sup>2</sup> En cas d’infraction prévue aux art. 260ter, 260quinquies, 305bis, 322ter, 322quinquies ou 322septies, l’entreprise est punie indépendamment de la punissabilité des personnes physiques s’il doit lui être reproché de ne pas avoir pris toutes les mesures d’organisation raisonnables et nécessaires pour empêcher une telle infraction.
+<sup>2</sup> En cas d’infraction prévue aux art. 260ter, 260quinquies, 305bis, 322ter, 322quinquies ou 322septies, al. 1, ou encore à l’art. 4*a*, al. 1, let. a, de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale[^art_100quater-1], l’entreprise est punie indépendamment de la punissabilité des personnes physiques s’il doit lui être reproché de ne pas avoir pris toutes les mesures d’organisation raisonnables et nécessaires pour empêcher une telle infraction.[^art_100quater-2]
 
 <sup>3</sup> Le juge fixe l’amende en particulier d’après la gravité de l’infraction, du manque d’organisation et du dommage causé, et d’après la capacité économique de l’entreprise.
 
@@ -1491,6 +1491,9 @@ Le juge statuera dans le même sens lorsque la mesure a dû, pour un motif quelc
 - b. les personnes morales de droit public, à l’exception des corporations territoriales;
 - c. les sociétés;
 - d. les entreprises en raison individuelle.
+
+[^art_100quater-1]: RS 241
+[^art_100quater-2]: Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 7 oct. 2005 portant approbation et mise en oeuvre de la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv., en vigueur depuis le 1er juillet 2006 (RO 2006 2371 2374; FF 2004 6549).
 
 ##### Procédure <br>pénale
 
@@ -2033,7 +2036,7 @@ se sera servi d’un ordinateur ou d’un appareil automatique,
 
 sera, sur plainte, puni de l’emprisonnement ou de l’amende.
 
-##### Fabrication et mise sur le <br>marché d’équipements servant à décoder frauduleusement des services cryptés
+##### Fabrication et mise sur le <br>marché d’équipements servant à <br>décoder frauduleusement des services cryptés
 
 ###### Art. 150bis[^art_150bis-1]
 
@@ -2059,7 +2062,7 @@ aura donné ou fait donner, dans des communications au public ou dans des rappor
 
 sera puni de l’emprisonnement ou de l’amende.
 
-##### Fausses communications aux autorités <br>chargées du <br>registre du <br>commerce
+##### Fausses <br>communications aux autorités <br>chargées du <br>registre du <br>commerce
 
 ###### Art. 153
 
@@ -2171,7 +2174,7 @@ sera puni de l’emprisonnement ou de l’amende.
 
 [^art_161bis-1]: Introduit par l’art. 46 de la loi du 24 mars 1995 sur les bourses, en vigueur depuis le 1er fév. 1997 (RS 954.1).
 
-#### 2. Violation du <br>secret de fabrication ou du <br>secret commercial
+#### 2. Violation du <br>secret de <br>fabrication ou du <br>secret <br>commercial
 
 ##### Art. 162
 
@@ -2199,7 +2202,7 @@ sera, s’il a été déclaré en faillite ou si un acte de défaut de biens a �
 
 2\. Le tiers qui, dans les mêmes conditions, se sera livré à ces agissements de manière à causer un dommage aux créanciers sera puni de l’emprisonnement.
 
-##### Diminution <br>effective de l’actif au préjudice des <br>créanciers
+##### Diminution <br>effective de l’actif au <br>préjudice des <br>créanciers
 
 ###### Art. 164
 
@@ -2255,7 +2258,7 @@ Le débiteur qui, alors qu’il se savait insolvable et dans le dessein de favor
 
 <sup>3</sup> Celui qui se sera fait accorder ou promettre de tels avantages encourra la même peine.
 
-##### Détournement <br>de valeurs patrimoniales mises sous main de justice
+##### Détournement <br>de valeurs <br>patrimoniales mises sous main de justice
 
 ###### Art. 169
 
@@ -2420,7 +2423,7 @@ celui qui, ayant pris connaissance de certains faits en ouvrant un pli ou colis 
 
 sera, sur plainte, puni des arrêts ou de l’amende.
 
-##### Ecoute et enregistrement <br>de conversations entre d’autres personnes
+##### Ecoute et <br>enregistrement <br>de conversations entre d’autres personnes
 
 ###### Art. 179bis[^art_179bis-1]
 
@@ -2824,7 +2827,7 @@ sera puni de l’emprisonnement.
 
 [^art_218-1]: Abrogé par le ch. I de la LF du 23 juin 1989 (RO 1989 2449; FF 1985 II 1021).
 
-#### Violation du devoir d’assistance ou d’éducation
+#### Violation du devoir <br>d’assistance ou d’éducation
 
 ##### Art. 219[^art_219-1]
 
@@ -3584,9 +3587,9 @@ Dans les cas graves, le juge pourra prononcer la réclusion.
 
 [^art_274-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
 
-#### 3. Mise en <br>danger de <br>l’ordre constitutionnel.
+#### 3. Mise en <br>danger de <br>l’ordre <br>constitutionnel.
 
-##### Atteintes à <br>l’ordre constitutionnel
+##### Atteintes à <br>l’ordre <br>constitutionnel
 
 ###### Art. 275[^art_275-1]
 
@@ -4100,7 +4103,7 @@ La révélation demeure punissable alors même que le détenteur du secret n’e
 
 [^art_321-1]: RS 220
 
-#### Secret professionnel <br>en matière <br>de recherche médicale
+#### Secret <br>professionnel <br>en matière <br>de recherche médicale
 
 ##### Art. 321bis[^art_321bis-1]
 
@@ -4198,13 +4201,17 @@ Celui qui, en tant que membre d’une autorité judiciaire ou autre, en tant que
 
 sera puni de l’emprisonnement ou de l’amende*.*
 
-#### 2. Corruption active d’agents publics étrangers
+#### 2. Corruption d’agents publics étrangers
 
 ##### Art. 322septies
 
-Celui qui aura offert, promis ou octroyé un avantage indu à une personne agissant pour un Etat étranger ou une organisation internationale en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, ou en tant qu’arbitre ou militaire, en faveur de cette personne ou d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité officielle et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation
+Celui qui aura offert, promis ou octroyé un avantage indu à une personne agissant pour un Etat étranger ou une organisation internationale en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, ou en tant qu’arbitre ou militaire, en faveur de cette personne ou d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité officielle et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation,
+
+celui qui, agissant pour un Etat étranger ou une organisation internationale en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, en tant qu’arbitre ou militaire, aura sollicité, se sera fait promettre ou aura accepté, en sa faveur ou en faveur d’un tiers, un avantage indu pour l’exécution ou l’omission d’un acte en relation avec son activité officielle et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation,[^art_322septies-1]
 
 sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement*.*
+
+[^art_322septies-1]: Par. 2 introduit par l’art. 2 ch. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv., en vigueur depuis le 1er juillet 2006 (RO 2006 2371 2374; FF 2004 6549).
 
 #### 3. Dispositions communes
 
@@ -4285,19 +4292,13 @@ sera, sur plainte du locataire, puni des arrêts ou de l’amende.
 [^art_325bis-1]: Introduit par le ch. II art. 4 de la LF du 15 déc. 1989 modifiant le CO (bail à loyer et bail à ferme), en vigueur depuis le 1er juillet 1990 (RS 220 in fine, disp. fin. tit. VIII et VIIIbis).
 [^art_325bis-2]: RS 220
 
-#### Personnes <br>morales, <br>sociétés commerciales et <br>entreprises <br>individuelles
+#### Personnes <br>morales, <br>sociétés <br>commerciales et <br>entreprises <br>individuelles
 
 ##### 1. En cas des <br>art. 323 à 325
 
 ###### Art. 326[^art_326-1]
 
-Celui qui aura agi en qualité
-
-d’organe d’une personne morale ou de membre d’un tel organe,
-
-de collaborateur d’une personne morale ou d’une société, muni d’un pouvoir de décision indépendant dans le secteur d’activité dont il est chargé ou
-
-de dirigeant effectif d’une personne morale ou d’une société, dont il n’est ni un organe, ni membre d’un organe, ni un collaborateur,
+Celui qui aura agi en qualité d’organe d’une personne morale ou de membre d’un tel organe, de collaborateur d’une personne morale ou d’une société, muni d’un pouvoir de décision indépendant dans le secteur d’activité dont il est chargé ou de dirigeant effectif d’une personne morale ou d’une société, dont il n’est ni un organe, ni membre d’un organe, ni un collaborateur,
 
 sera punissable en vertu des art. 323 à 325, même si ceux-ci subordonnent la punissabilité de l’acte ou l’aggravation de la peine à des qualités personnelles particulières qui lui font défaut mais que possède la personne morale ou la société en cause.
 
@@ -4438,7 +4439,7 @@ Ils ont le pouvoir d’édicter des peines pour les contraventions aux prescript
 
 ### Titre deuxième: <br>Relation entre le code pénal et la législation antérieure
 
-#### Exécution des jugements antérieurs à l’entrée en vigueur du code pénal
+#### Exécution des jugements <br>antérieurs à l’entrée en vigueur du code pénal
 
 ##### Art. 336
 
@@ -4682,7 +4683,7 @@ S’il y a contestation sur l’attribution de la compétence entre les autorit�
 [^art_351bis-1]: Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1er juillet 1993 (RO 1993 1988 1992; FF 1990 III 1161).
 [^art_351bis-2]: RS 142.20
 [^art_351bis-3]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RO 2004 4655).
-[^art_351bis-4]: Abrogée par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1<sup>er</sup> janv. 2005 (RO 2004 4655).
+[^art_351bis-4]: Abrogée par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005 (RO 2004 4655).
 
 ##### b. Collaboration avec INTERPOL.
 
@@ -4750,7 +4751,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 - b. désigne les autorités compétentes pour la consultation, la rectification et la destruction des données.
 
 [^art_351septies-1]: Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1er juillet 1993 (RO 1993 1988 1992; FF 1990 III 1161).
-[^art_351septies-2]: La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_351septies-2]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 ###### d. Système <br>informatisé de gestion et d’indexation de dossiers et de personnes de l’Office fédéral de la police
 
@@ -4800,24 +4801,24 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 <sup>9</sup> L’application de l’art. 14 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération est réservée pour ce qui est du droit à l’information.
 
-*Art. 351**novies*[^art_351octies-4]
-
 [^art_351octies-1]: Introduit par le ch. I de la LF du 18 juin 1999 (Système informatisé de gestion et d’indexation de dossiers et de personnes de l’Office fédéral de la police), en vigueur depuis le 1er juillet 2000 (RO 2000 1855 1857; FF 1997 IV 1149).
 [^art_351octies-2]: RS 360
 [^art_351octies-3]: RS 120
-[^art_351octies-4]: Introduit par l'art. 2 de l'AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Confédération suisse et l’Office européen de police, en vigueur depuis le 1er avril 2006 (RO 2006 1017 1018; FF 2005 895).
 
 ###### e. Coopération avec Europol.
 
 ##### Echange de données
 
-1 L’Office fédéral de la police peut transmettre des données personnelles à l’Office européen de police (Europol), y compris des données sensibles et des profils de la personnalité.
+###### Art. 351novies[^art_351novies-1]
 
-2 La transmission de ces données est soumise notamment aux conditions prévues aux art. 3 et 10 à 13 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^echange_de_données-1].
+<sup>1</sup> L’Office fédéral de la police peut transmettre des données personnelles à l’Office européen de police (Europol), y compris des données sensibles et des profils de la personnalité.
 
-3 Lorsqu’il transmet des données à Europol, l’Office fédéral de la police lui notifie leur finalité ainsi que toute restriction de traitement à laquelle il est lui-même soumis par le droit fédéral ou le droit cantonal.
+<sup>2</sup> La transmission de ces données est soumise notamment aux conditions prévues aux art. 3 et 10 à 13 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^art_351novies-2].
 
-[^echange_de_données-1]: RS 0.360.268.2
+<sup>3</sup> Lorsqu’il transmet des données à Europol, l’Office fédéral de la police lui notifie leur finalité ainsi que toute restriction de traitement à laquelle il est lui-même soumis par le droit fédéral ou le droit cantonal.
+
+[^art_351novies-1]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Confédération suisse et l’Office européen de police, en vigueur depuis le 1er avril 2006 (RO 2006 1017 1018; FF 2005 895).
+[^art_351novies-2]: RS 0.360.268.2
 
 ##### Extension du mandat
 
@@ -4825,7 +4826,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 Le Conseil fédéral est autorisé à convenir avec Europol d’une modification du champ d’application du mandat, dans le cadre de l’art. 3, par. 3, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^art_351decies-2].
 
-[^art_351decies-1]: Introduit par l'art. 2 de l'AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Confédération suisse et l’Office européen de police, en vigueur depuis le 1er avril 2006 (RO 2006 1017 1018; FF 2005 895).
+[^art_351decies-1]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Confédération suisse et l’Office européen de police, en vigueur depuis le 1er avril 2006 (RO 2006 1017 1018; FF 2005 895).
 [^art_351decies-2]: RS 0.360.268.2
 
 #### 3. Entraide <br>judiciaire.
@@ -4908,7 +4909,7 @@ Toute contestation entre la Confédération et un canton ou entre cantons concer
 Lorsqu’une autorité d’instruction constate que des objets pornographiques (art. 197, ch. 3) ont été fabriqués sur le territoire d’un Etat étranger ou qu’ils ont été importés, elle en informera immédiatement le service central institué par l’Office fédéral de la police[^art_358-2] en vue de la répression de la pornographie.
 
 [^art_358-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1991, en vigueur depuis le 1er oct. 1992 (RO 1992 1670 1678; FF 1985 II 1021).
-[^art_358-2]: La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_358-2]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 ### Titre quatrièmebis:[^titre_quatrièmebis_avis_concernant_des_i-1] <br>Avis concernant des infractions commises à l’encontre <br>de mineurs
 
@@ -4949,7 +4950,7 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - k. prise et levée de mesures tutélaires ou de mesures de privation de liberté à des fins d’assistance.
 
 [^art_359-1]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 3505 3508; FF 1997 IV 1149).
-[^art_359-2]: La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_359-2]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
 [^art_359-3]: RS 142.20
 [^art_359-4]: [RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1, 1994 1634 ch. I 8.1 2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394, 1998 1582. RO 1999 2262 art. 120 let. a]. Voir actuellement la loi du 26 juin 1998 (RS 142.31).
 [^art_359-5]: RS 741.01
@@ -4997,7 +4998,7 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_360bis-5];
 - j. [^art_360bis-6] l’organe d’exécution du service civil.
 
-<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données, étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
+<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_360bis-7], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
 
 <sup>4</sup> Les données personnelles concernant les demandes d’extrait du casier judiciaire déposées dans le cadre d’enquêtes pénales en cours ne peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e.
 
@@ -5016,10 +5017,11 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 
 [^art_360bis-1]: Introduit par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 3505 3508; FF 1997 IV 1149).
 [^art_360bis-2]: La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^art_360bis-3]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RO 2004 4655).
-[^art_360bis-4]: Abrogée par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1<sup>er</sup> janv. 2005 (RO 2004 4655).
+[^art_360bis-3]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1er janv. 2005 (RO 2004 4655).
+[^art_360bis-4]: Abrogée par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005 (RO 2004 4655).
 [^art_360bis-5]: RS 120
 [^art_360bis-6]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+[^art_360bis-7]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 #### Mesures <br>et peines <br>concernant les adolescents
 
@@ -5211,7 +5213,7 @@ Si le patronné est expulsé du canton chargé de l’exécution, l’expulsion 
 [^art_379-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
 [^art_379-2]: Alinéa introduit par le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er janv. 1974 (RO 1971 777 807, 1973 1840; FF 1965 I 569).
 
-#### 4. Amendes, <br>frais, confiscations, dévolutions à l’Etat et dommages-intérêts.
+#### 4. Amendes, <br>frais, confiscations, dévolutions à l’Etat et dommages- <br>intérêts.
 
 ##### Exécution
 
