@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20060701/it"
-version_date: "2006-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20061201/it"
+version_date: "2006-12-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 20  giugno 2006)
+del 21 dicembre 1937 (Stato 19  dicembre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -780,14 +780,16 @@ Il giudice computa nella pena privativa della libertà personale il carcere prev
 - b. in quindici anni, se per il reato è comminata la detenzione superiore a tre anni o la reclusione;
 - c. in sette anni, se per il reato è comminata un’altra pena.
 
-<sup>2</sup> In caso di atti sessuali con fanciulli (art. 187) e minori dipendenti (art. 188), come pure di reati secondo gli articoli 111, 113, 122, 189– 191, 195 e 196 diretti contro persone minori di sedici anni, l’azione penale non si prescrive prima che la vittima abbia compiuto venticinque anni.
+<sup>2</sup> In caso di atti sessuali con fanciulli (art. 187) e minori dipendenti (art. 188), come pure di reati secondo gli articoli 111, 113, 122, 182, 189–191 e 195 diretti contro persone minori di sedici anni, l’azione penale non si prescrive prima che la vittima abbia compiuto venticinque anni.[^art_70-2]
 
 <sup>3</sup> Se prima della scadenza del termine di prescrizione è stata pronunciata una sentenza di prima istanza, la prescrizione si estingue.
 
-<sup>4</sup> In caso di atti sessuali con fanciulli (art. 187) e minori dipendenti (art. 188), di reati secondo gli articoli 111–113, 122, 189–191, 195 e 196 diretti contro persone minori di sedici anni, la prescrizione dell’azione penale è retta dai capoversi 1–3 se il reato è stato commesso prima dell’entrata in vigore della modifica del 5 ottobre 2001[^art_70-2] e il relativo termine di prescrizione non è ancora scaduto a tale data.
+<sup>4</sup> In caso di atti sessuali con fanciulli (art. 187) e minori dipendenti (art. 188), come pure di reati secondo gli articoli 111–113, 122, 182, 189–191 e 195 diretti contro persone minori di sedici anni, la prescrizione dell’azione penale è retta dai capoversi 1–3 se il reato è stato commesso prima dell’entrata in vigore della modifica del 5 ottobre 2001[^art_70-3] e il relativo termine di prescrizione non è ancora scaduto a tale data.[^art_70-4]
 
 [^art_70-1]: Nuovo testo giusta il n. I della LF del 5 ott. 2001 (Prescrizione dell’azione penale in generale e in caso di reati sessuali commessi su fanciulli), in vigore dal 1° ott. 2002 (RU 2002 2993 2996; FF 2000 2609). 
-[^art_70-2]: RU 2002 2993 
+[^art_70-2]: Nuovo testo giusta l'art. 2 n. 1 del DF del 24 mar. 2006 che approva e traspone nel diritto svizzero il Prot. facoltativo del 25 mag. 2000 alla Conv. sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia, in vigore dal 1° dic. 2006 (RU 2006 5437 5440; FF 2005 2513). 
+[^art_70-3]: RU 2002 2993 
+[^art_70-4]: Nuovo testo giusta l'art. 2 n. 1 del DF del 24 mar. 2006 che approva e traspone nel diritto svizzero il Prot. facoltativo del 25 mag. 2000 alla Conv. sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia, in vigore dal 1° dic. 2006 (RU 2006 5437 5440; FF 2005 2513). 
 
 #### Decorrenza
 
@@ -833,7 +835,7 @@ La prescrizione decorre dal giorno in cui la sentenza acquista forza di cosa giu
 
 ### 3. Imprescrittibilità
 
-#### Art. 75<sup>bis 59</sup>
+#### Art. 75<sup>bis 61</sup>
 
 <sup>1</sup> Sono imprescrittibili i crimini:
 
@@ -950,9 +952,9 @@ L’autorità competente accerta i fatti. Nella misura in cui occorra per la dec
 
 [^art_86-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974 (RU 1971 777 808, 1973 1840; FF 1965 I 474). 
 
-### Esecuzione e fine delle misure
+### Esecuzione e fine delle
 
-#### Art. 86<sup>bis 74</sup>
+#### Art. 86<sup>bis 76</sup>
 
 <sup>1</sup> In tutti i casi, l’autorità d’esecuzione vigila sull’educazione e sul trattamento speciale del fanciullo.
 
@@ -1030,7 +1032,7 @@ Con l’educazione vigilata, si provvede affinché all’adolescente siano date 
 
 ### Esecuzione e trasferimento in una casa di educazione al lavoro
 
-#### Art. 93<sup>bis 82</sup>
+#### Art. 93<sup>bis 84</sup>
 
 <sup>1</sup> In tutti i casi, l’autorità d’esecuzione vigila sull’educazione e sul trattamento speciale dell’adolescente.
 
@@ -1038,7 +1040,7 @@ Con l’educazione vigilata, si provvede affinché all’adolescente siano date 
 
 ### Collocamento in una casa di educazione per adolescenti particolarmente difficili
 
-#### Art. 93<sup>ter 83</sup>
+#### Art. 93<sup>ter 85</sup>
 
 <sup>1</sup> Se l’adolescente collocato in una casa di educazione conformemente all’articolo 91 o in una casa di educazione al lavoro conformemente all’articolo 93<sup>bis</sup> si palesa straordinariamente difficile, l’autorità d’esecuzione, assunta all’occorrenza un perizia, può collocarlo in un centro terapeutico.
 
@@ -1064,7 +1066,7 @@ Con l’educazione vigilata, si provvede affinché all’adolescente siano date 
 
 ### Fine del trattamento speciale
 
-#### Art. 94<sup>bis 86</sup>
+#### Art. 94<sup>bis 88</sup>
 
 Cessata che sia la causa della misura, l’autorità d’esecuzione ordina la liberazione da uno stabilimento a tenore dell’articolo 92. Se la causa della misura non è completamente cessata, l’autorità d’esecuzione può ordinare la liberazione a titolo di prova. L’articolo 94 numeri 1 a 3 è applicabile per analogia. L’autorità d’esecuzione può parimente ordinare il ricollocamento quando risulta che lo stato del liberato esige tale misura.
 
@@ -1134,9 +1136,9 @@ L’autorità giudicante può prescindere da qualsiasi misura o pena, se una mis
 
 [^art_99-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974 (RU 1971 777 808, 1973 1840; FF 1965 I 474). 
 
-## Titolo quinto: Dei giovani adulti[^titolo_quinto_dei_giovani_adulti92-1]
+## Titolo quinto: Dei giovani adulti[^titolo_quinto_dei_giovani_adulti94-1]
 
-[^titolo_quinto_dei_giovani_adulti92-1]: Titolo introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474). 
+[^titolo_quinto_dei_giovani_adulti94-1]: Titolo introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474). 
 
 ### Limiti d’età. Indagini
 
@@ -1150,7 +1152,7 @@ L’autorità giudicante può prescindere da qualsiasi misura o pena, se una mis
 
 ### Collocamento in una casa d’educazione al lavoro
 
-#### Art. 100<sup>bis94 95</sup>
+#### Art. 100<sup>bis96 97</sup>
 
 <sup>1.</sup> Se l’agente è seriamente turbato o minacciato nello sviluppo del suo carattere, abbandonato o dedito alla dissolutezza o all’ozio e l’atto da lui commesso è in relazione con questo suo stato, il giudice può ordinare, invece di una pena, il collocamento in una casa d’educazione al lavoro, se si deve presumere che con siffatta misura si potranno prevenire nuovi crimini o delitti.
 
@@ -1164,7 +1166,7 @@ L’autorità giudicante può prescindere da qualsiasi misura o pena, se una mis
 
 ### Liberazione condizionale e fine della misura
 
-#### Art. 100<sup>ter 97</sup>
+#### Art. 100<sup>ter 99</sup>
 
 <sup>1.</sup> Dopo una durata minima della misura di almeno un anno, l’autorità competente libera condizionalmente il collocato per un periodo di prova da uno a tre anni, se si deve presumere ch’egli sia atto e disposto al lavoro e che terrà buona condotta in libertà. Essa sottopone il liberato al patronato. Se, durante il periodo di prova, il liberato commette un crimine o un delitto, se, nonostante formale avvertimento dell’autorità competente, persiste a trasgredire una norma di condotta impostagli, se si sottrae ostinatamente al patronato o se, in qualsiasi altro modo, delude la fiducia in lui riposta, l’autorità competente ordina il ricollocamento nella casa di educazione al lavoro. Nei casi di lieve gravità, essa può prescindere dal ricollocamento. Se è condannato per il reato commesso, l’autorità competente può prescindere dal ricollocamento. Il ricollocamento dura due anni al massimo. La durata totale della misura non deve superare in alcun caso quattro anni e l’autorità competente vi pone fine al più tardi quando il collocato avrà compiuto i trent’anni. Se prescinde dal ricollocamento, l’autorità competente può ammonire il liberato, imporgli nuove norme di condotta e prolungargli il periodo di prova di metà al massimo della durata stabilita inizialmente.
 
@@ -1176,9 +1178,9 @@ L’autorità giudicante può prescindere da qualsiasi misura o pena, se una mis
 
 <sup>5.</sup> L’articolo 45 numeri 1, 2, 4 e 5 è applicabile.
 
-## Titolo sesto: [^titolo_sesto_98_della_responsabilità_del-1] Della responsabilità dell’impresa
+## Titolo sesto: [^titolo_sesto_100_della_responsabilità_de-1] Della responsabilità dell’impresa
 
-[^titolo_sesto_98_della_responsabilità_del-1]: Introdotto dal n. I 1 della LF del 21 mar. 2003 (Finanziamento del terrorismo), in vigore dal 1° ott. 2003 (RU 2003 3043 3047; FF 2002 4815). 
+[^titolo_sesto_100_della_responsabilità_de-1]: Introdotto dal n. I 1 della LF del 21 mar. 2003 (Finanziamento del terrorismo), in vigore dal 1° ott. 2003 (RU 2003 3043 3047; FF 2002 4815). 
 
 ### Punibilità
 
@@ -1197,7 +1199,7 @@ L’autorità giudicante può prescindere da qualsiasi misura o pena, se una mis
 - c. le società;
 - d. le ditte individuali.
 
-[^art_100-3]: RS 241 
+[^art_100-3]: RS 241
 [^art_100-4]: Nuovo testo giusta l’art. 2 n. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. agg., in vigore dal 1° lug. 2006 (RU 2006 2371 2374; FF 2004 6189). 
 
 ### Procedura penale
@@ -1242,7 +1244,7 @@ Le disposizioni concernenti l’internamento dei delinquenti abituali non sono a
 
 [^art_104-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474). 
 
-### Sospensione condizionale
+### Sospensione condizionale della pena
 
 #### Art. 105
 
@@ -1398,7 +1400,8 @@ Chiunque per negligenza cagiona la morte di alcuno è punito con la detenzione o
 - a. chiedere alla gestante una richiesta scritta;
 - b. tenere personalmente un colloquio approfondito con la gestante e di fornirle tutte le informazioni utili, informarla sui rischi medici dell’intervento e consegnarle, contro firma, un opuscolo contenente:
 - 1. un elenco dei consultori messi a disposizione gratuitamente,
-- 2. una lista delle associazioni e degli organismi suscettibili di fornire un aiuto morale o materiale, 3. informazioni sulle possibilità di adozione del nascituro; e
+- 2. una lista delle associazioni e degli organismi suscettibili di fornire un aiuto morale o materiale,
+- 3. informazioni sulle possibilità di adozione del nascituro; e
 - c. assicurarsi personalmente che la gestante di meno di sedici anni si sia rivolta a un consultorio per minorenni,
 
 è punito con l’arresto o con la multa.
@@ -1427,7 +1430,9 @@ Chiunque intenzionalmente ferisce una persona mettendone in pericolo la vita, ch
 
 <sup>1.</sup> Chiunque intenzionalmente cagiona un danno in altro modo al corpo od alla salute di una persona, è punito, a querela di parte, con la detenzione. Nei casi poco gravi, il giudice può attenuare la pena secondo il suo libero apprezzamento (art. 66).
 
-<sup>2.</sup> La pena è della detenzione e il colpevole è perseguito d’ufficio, se egli ha fatto uso di veleno, di un’arma o di un oggetto pericoloso, se egli ha agito contro una persona incapace di difendersi o contro una persona, segnatamente un fanciullo, della quale aveva la custodia o doveva aver cura, se egli è il coniuge della vittima e ha agito durante il matrimonio o nell’anno successivo al divorzio, se egli è il partner eterosessuale o omosessuale della vittima, a condizione che essi vivevano in comunione domestica per un tempo indeterminato e l’atto sia stato commesso durante questo tempo o nell’anno successivo alla separazione.[^art_123-2]
+<sup>2.</sup> La pena è della detenzione e il colpevole è perseguito d’ufficio, se egli ha fatto uso di veleno, di un’arma o di un oggetto pericoloso, se egli ha agito contro una persona incapace di difendersi o contro una persona, segnatamente un fanciullo, della quale aveva la custodia o doveva aver cura, se egli è il coniuge della vittima e ha agito durante il matrimonio o nell’anno successivo al divorzio,
+
+se egli è il partner eterosessuale o omosessuale della vittima, a condizione che essi vivevano in comunione domestica per un tempo indeterminato e l’atto sia stato commesso durante questo tempo o nell’anno successivo alla separazione.[^art_123-2]
 
 [^art_123-1]: Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901). 
 [^art_123-2]: Terzo e quarto comma introdotti dal n. I della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi o tra partner), in vigore dal 1° apr. 2004 (RU 2004 1403 1406; FF 2003 1732 1761).  
@@ -1472,9 +1477,7 @@ Chiunque espone a pericolo di morte od a grave imminente pericolo di perdita del
 
 ##### Art. 128[^art_128-1]
 
-Chiunque omette di prestare soccorso a una persona da lui ferita o in imminente pericolo di morte, ancorché, secondo le circostanze, lo si potesse da lui ragionevolmente esigere, chiunque impedisce ad un terzo di prestare soccorso o lo ostacola nell’adempimento di tale dovere,
-
-è punito con la detenzione o con la multa.
+Chiunque omette di prestare soccorso a una persona da lui ferita o in imminente pericolo di morte, ancorché, secondo le circostanze, lo si potesse da lui ragionevolmente esigere, chiunque impedisce ad un terzo di prestare soccorso o lo ostacola nell’adempimento di tale dovere, è punito con la detenzione o con la multa.
 
 [^art_128-1]: Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901). 
 
@@ -1540,9 +1543,9 @@ Chiunque somministra a una persona minore di sedici anni, o le mette a disposizi
 [^art_136-1]: Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901). 
 [^art_136-2]: RS 812.121
 
-## Titolo secondo:[^titolo_secondo_134-1]
+## Titolo secondo:[^titolo_secondo_136-1]
 
-[^titolo_secondo_134-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290 2308; FF 1991 II 797). 
+[^titolo_secondo_136-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290 2308; FF 1991 II 797). 
 
 ## Dei reati contro il patrimonio
 
@@ -1560,9 +1563,7 @@ Chiunque somministra a una persona minore di sedici anni, o le mette a disposizi
 
 ##### Art. 138
 
-<sup>1.</sup> Chiunque, per procacciare a sé o ad altri un indebito profitto, si appropria una cosa mobile altrui che gli è stata affidata, chiunque indebitamente impiega a profitto proprio o di un terzo valori patrimoniali affidatigli,
-
-è punito con la reclusione sino a cinque anni o con la detenzione.
+<sup>1.</sup> Chiunque, per procacciare a sé o ad altri un indebito profitto, si appropria una cosa mobile altrui che gli è stata affidata, chiunque indebitamente impiega a profitto proprio o di un terzo valori patrimoniali affidatigli, è punito con la reclusione sino a cinque anni o con la detenzione.
 
 L’appropriazione indebita a danno di un congiunto o di un membro della comunione domestica è punita soltanto a querela di parte.
 
@@ -1584,7 +1585,9 @@ L’appropriazione indebita a danno di un congiunto o di un membro della comunio
 
 ##### Art. 140
 
-<sup>1.</sup> Chiunque commette un furto usando violenza contro una persona, minacciandola di un pericolo imminente alla vita o all’integrità corporale o rendendola incapace di opporre resistenza, è punito con la reclusione sino a dieci anni o con la detenzione non inferiore a sei mesi. È punito con la stessa pena chiunque, sorpreso in flagrante reato di furto, commette uno degli atti di coazione menzionati nel comma 1 nell’intento di conservare la cosa rubata.
+<sup>1.</sup> Chiunque commette un furto usando violenza contro una persona, minacciandola di un pericolo imminente alla vita o all’integrità corporale o rendendola incapace di opporre resistenza, è punito con la reclusione sino a dieci anni o con la detenzione non inferiore a sei mesi.
+
+È punito con la stessa pena chiunque, sorpreso in flagrante reato di furto, commette uno degli atti di coazione menzionati nel comma 1 nell’intento di conservare la cosa rubata.
 
 <sup>2.</sup> Il colpevole è punito con la reclusione o con la detenzione non inferiore ad un anno se, per commettere la rapina, si è munito di un’arma da fuoco o di un’altra arma pericolosa.
 
@@ -1688,7 +1691,9 @@ Chiunque si fa ospitare o servire cibi o bibite in un esercizio pubblico albergh
 
 ##### Art. 150
 
-Chiunque, senza pagare, ottiene fraudolentemente una prestazione sapendo che la stessa è data soltanto a pagamento, in modo particolare l’utilizzazione di un mezzo di trasporto pubblico, l’accesso ad una rappresentazione, ad un’esposizione o ad una manifestazione simile, il funzionamento di un impianto per l’elaborazione di dati o di un apparecchio automatico,
+Chiunque, senza pagare, ottiene fraudolentemente una prestazione sapendo che la stessa è data soltanto a pagamento, in modo particolare l’utilizzazione di un mezzo di trasporto pubblico, l’accesso ad una rappresentazione, ad un’esposizione o ad una manifestazione simile,
+
+il funzionamento di un impianto per l’elaborazione di dati o di un apparecchio automatico,
 
 è punito, a querela di parte, con la detenzione o con la multa.
 
@@ -2016,7 +2021,7 @@ Chiunque, senza averne il diritto, apre uno scritto o un involto chiuso per pren
 
 #### Ascolto e registrazione di conversazioni estranee
 
-##### Art. 179<sup>bis 143</sup>
+##### Art. 179<sup>bis 145</sup>
 
 Chiunque ascolta, con un apparecchio d’intercettazione, o registra, su un supporto del suono, una conversazione, estranea non pubblica senza l’assenso di tutti gl’interlocutori, chiunque sfrutta o comunica a un terzo un fatto, del quale egli sa o deve presumere d’essere venuto a conoscenza mediante un reato secondo il capoverso 1, chiunque conserva o rende accessibile a un terzo una registrazione, che sa o deve presumere eseguita mediante un reato secondo il capoverso 1,
 
@@ -2024,7 +2029,7 @@ Chiunque ascolta, con un apparecchio d’intercettazione, o registra, su un supp
 
 #### Registrazione clandestina di conversazioni
 
-##### Art. 179<sup>ter 144</sup>
+##### Art. 179<sup>ter 146</sup>
 
 Chiunque, senza l’assenso degli altri interlocutori, registra su un supporto del suono una conversazione non pubblica cui partecipi, chiunque conserva, sfrutta o rende accessibile a un terzo una registrazione che sa o deve presumere eseguita mediante un reato secondo il capoverso 1,
 
@@ -2032,7 +2037,7 @@ Chiunque, senza l’assenso degli altri interlocutori, registra su un supporto d
 
 #### Violazione della sfera segreta o privata mediante apparecchi di presa d’immagini
 
-##### Art. 179<sup>quater 145</sup>
+##### Art. 179<sup>quater 147</sup>
 
 Chiunque, con un apparecchio da presa, osserva o fissa su un supporto d’immagini un fatto rientrante nella sfera segreta oppure un fatto, non osservabile senz’altro da ognuno, rientrante nella sfera privata d’una persona, senza l’assenso di quest’ultima, chiunque sfrutta o comunica a un terzo un fatto, del quale egli sa o deve presumere d’essere venuto a conoscenza mediante un reato secondo il capoverso 1, chiunque conserva o rende accessibile a un terzo una presa d’immagini, che sa o deve presumere eseguita mediante un reato secondo il capoverso 1,
 
@@ -2042,7 +2047,7 @@ Chiunque, con un apparecchio da presa, osserva o fissa su un supporto d’immagi
 
 #### Registrazioni non punibili
 
-##### Art. 179<sup>quinquies 147</sup>
+##### Art. 179<sup>quinquies 149</sup>
 
 <sup>1</sup> Non è punibile né secondo l’articolo 179<sup>bis</sup> capoverso 1 né secondo l’articolo 179<sup>ter</sup> capoverso 1 chiunque, come interlocutore o abbonato al collegamento utilizzato:
 
@@ -2053,7 +2058,7 @@ Chiunque, con un apparecchio da presa, osserva o fissa su un supporto d’immagi
 
 #### Messa in circolazione e propaganda di apparecchi di ascolto, di registrazione del suono e delle immagini
 
-##### Art. 179<sup>sexies 148</sup>
+##### Art. 179<sup>sexies 150</sup>
 
 <sup>1.</sup> Chiunque fabbrica, importa, esporta, acquista, immagazzina, possiede, trasporta, consegna a un terzo, vende, noleggia, presta o, in qualsiasi altro modo, mette in circolazione apparecchi tecnici destinati specificatamente all’ascolto illecito o alla presa illecita di suoni od immagini, fornisce indicazioni per fabbricarli, oppure fa propaganda a loro favore,
 
@@ -2109,9 +2114,19 @@ Chiunque sottrae da una collezione dati personali degni di particolare protezion
 
 Chiunque, usando violenza o minaccia di grave danno contro una persona, o intralciando in altro modo la libertà d’agire di lei, la costringe a fare, omettere o tollerare un atto, è punito con la detenzione o con la multa.
 
+### Tratta di esseri umani
+
 #### Art. 182[^art_182-1]
 
-[^art_182-1]: Abrogato dal n. I della LF del 9 ott. 1981 (RU 1982 1530; FF 1980 I 1032).
+<sup>1</sup> Chiunque, come offerente, intermediario o destinatario, fa commercio di un essere umano a scopo di sfruttamento sessuale, di sfruttamento del suo lavoro o di prelievo di un suo organo, è punito con la reclusione o con la detenzione. Il reclutamento di un essere umano per i medesimi scopi è parificato alla tratta.
+
+<sup>2</sup> Se la vittima è minorenne o se l’autore fa mestiere della tratta di esseri umani, la pena è della reclusione.
+
+<sup>3</sup> In ogni caso è pronunciata anche la multa.
+
+<sup>4</sup> È punibile anche chi commette il reato all’estero. L’articolo 6<sup>bis</sup> è applicabile.
+
+[^art_182-1]: Abrogato dal n. I della LF del 9 ott. 1981 (RU 1982 1530; FF 1980 I 1032). Nuovo testo giusta l'art. 2 n. 1 del DF del 24 mar. 2006 che approva e traspone nel diritto svizzero il Prot. facoltativo del 25 mag. 2000 alla Conv. sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia, in vigore dal 1° dic. 2006 (RU 2006 5437 5440; FF 2005 2513). 
 
 ### Sequestro di persona e rapimento
 
@@ -2157,9 +2172,9 @@ Il sequestro di persona ed il rapimento sono puniti con la reclusione se il colp
 
 Chiunque, indebitamente e contro la volontà dell’avente diritto, s’introduce in una casa, in un’abitazione, in un locale chiuso di una casa, od in uno spiazzo, corte o giardino cintati e attigui ad una casa, od in un cantiere, oppure vi si trattiene contro l’ingiunzione d’uscirne fatta da chi ne ha diritto, è punito, a querela di parte, con la detenzione o con la multa.
 
-## Titolo quinto:[^titolo_quinto_158_dei_reati_contro_l_int-1] Dei reati contro l’integrità sessuale
+## Titolo quinto:[^titolo_quinto_160_dei_reati_contro_l_int-1] Dei reati contro l’integrità sessuale
 
-[^titolo_quinto_158_dei_reati_contro_l_int-1]: Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992 (RU 1992 1670 1677; FF 1985 II 901). 
+[^titolo_quinto_160_dei_reati_contro_l_int-1]: Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992 (RU 1992 1670 1677; FF 1985 II 901). 
 
 ### 1. Esposizione a pericolo dello sviluppo di minorenni. Atti sessuali con fanciulli
 
@@ -2258,15 +2273,9 @@ Chiunque sospinge alla prostituzione un minorenne, chiunque, profittando di un r
 
 è punito con la reclusione sino a dieci anni o con la detenzione.
 
-#### Tratta di esseri umani
+#### Art. 196[^art_196-1]
 
-##### Art. 196
-
-<sup>1</sup> Chiunque, per favorire l’altrui libidine, esercita la tratta di esseri umani, è punito con la reclusione o con la detenzione non inferiore a sei mesi.
-
-<sup>2</sup> Chiunque compie atti preparatori per la tratta di esseri umani, è punito con la reclusione sino a cinque anni o con la detenzione.
-
-<sup>3</sup> In tutti i casi, il colpevole è inoltre punito con la multa.
+[^art_196-1]: Abrogato dall'art. 2 n. 1 del DF del 24 mar. 2006 che approva e traspone nel diritto svizzero il Prot. facoltativo del 25 mag. 2000 alla Conv. sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia, con effetto dal 1° dic. 2006 (RU 2006 5437 5440; FF 2005 2513). 
 
 ### 4. Pornografia
 
@@ -2437,7 +2446,7 @@ Chiunque sottrae o si rifiuta di restituire un minorenne alla persona che eserci
 
 ### Pericolo dovuto all’energia nucleare, alla radioattività e a raggi ionizzanti
 
-#### Art. 226<sup>bis176</sup>
+#### Art. 226<sup>bis179</sup>
 
 <sup>1</sup> Chiunque intenzionalmente mette in pericolo la vita o la salute umana o la proprietà altrui di notevole valore con l’energia nucleare, sostanze radioattive o raggi ionizzanti è punito con la reclusione o con la detenzione, nonché con la multa fino a 500 000 franchi.
 
@@ -2445,7 +2454,7 @@ Chiunque sottrae o si rifiuta di restituire un minorenne alla persona che eserci
 
 ### Atti preparatori punibili
 
-#### Art. 226<sup>ter177</sup>
+#### Art. 226<sup>ter180</sup>
 
 <sup>1</sup> Chiunque prende, conformemente a un piano, concrete disposizioni tecniche o organizzative per mettere in pericolo la vita o la salute umana o la proprietà altrui di notevole valore con l’energia nucleare, sostanze radioattive o raggi ionizzanti è punito con la reclusione fino a cinque anni o con la detenzione, nonché con la multa fino a 100 000 franchi.
 
@@ -2493,7 +2502,7 @@ chiunque, contrariamente alle norme applicabili, omette di collocare tali appare
 
 ### Pericoli causati da organismi geneticamente modificati o patogeni
 
-#### Art. 230<sup>bis178</sup>
+#### Art. 230<sup>bis181</sup>
 
 <sup>1</sup> Chiunque, intenzionalmente, immette nell’ambiente organismi geneticamente modificati o patogeni, disturba il funzionamento di un impianto destinato al loro studio o alla loro conservazione o produzione o ne disturba il trasporto, è punito con la reclusione sino a dieci anni, se sa o deve sapere che con tali atti:
 
@@ -2780,7 +2789,7 @@ Chiunque diffonde lo spavento nella popolazione con la minaccia o con il falso a
 
 ### Atti preparatori punibili
 
-#### Art. 260<sup>bis 186</sup>
+#### Art. 260<sup>bis 189</sup>
 
 <sup>1</sup> È punito con la reclusione sino a cinque anni o con la detenzione chiunque prende, conformemente a un piano, concrete disposizioni tecniche o organizzative la cui natura ed estensione mostrano ch’egli si accinge a commettere uno dei seguenti reati:
 
@@ -2820,13 +2829,13 @@ Art. 221  Incendio intenzionale Art. 264  Genocidio[^art_260-1]
 
 ### Messa in pericolo della sicurezza pubblica con armi
 
-#### Art. 260<sup>quater189</sup>
+#### Art. 260<sup>quater192</sup>
 
 Chiunque vende, loca, dona, lascia a disposizione di terzi o procura per mediazione armi da fuoco, armi vietate dalla legge, parti essenziali di armi, accessori di armi, munizioni o elementi di munizioni, sapendo o dovendo sapere che essi serviranno alla commissione di un delitto o di un crimine, è punito con la detenzione fino a cinque anni o con la multa, in quanto non ricorrano le condizioni costitutive di un reato più grave.
 
 ### Finanziamento del terrorismo
 
-#### Art. 260<sup>quinquies 190</sup>
+#### Art. 260<sup>quinquies 193</sup>
 
 <sup>1</sup> Chiunque raccoglie o mette a disposizione valori patrimoniali nell’intento di finanziare atti di violenza criminali volti a intimidire la popolazione o a costringere uno Stato o un’organizzazione internazionale a fare o ad omettere un atto è punito con la reclusione fino a cinque anni o con la detenzione.
 
@@ -2846,7 +2855,7 @@ Chiunque pubblicamente ed in modo abietto offende o schernisce le convinzioni al
 
 ### Discriminazione razziale
 
-#### Art. 261<sup>bis 191</sup>
+#### Art. 261<sup>bis 194</sup>
 
 Chiunque incita pubblicamente all’odio o alla discriminazione contro una persona o un gruppo di persone per la loro razza, etnia o religione;
 
@@ -3500,7 +3509,7 @@ sono puniti con la reclusione sino a cinque anni o con la detenzione
 
 ### Atti non punibili
 
-#### Art. 317<sup>bis 233</sup>
+#### Art. 317<sup>bis 236</sup>
 
 <sup>1</sup> Non è punibile giusta gli articoli 251, 252, 255 e 317 colui che, con l’approvazione del giudice, allestisce, altera o utilizza, nel quadro di un’inchiesta mascherata, documenti atti a costituire o conservare la sua identità fittizia.
 
@@ -3602,13 +3611,13 @@ La rivelazione del segreto è punibile anche dopo la cessazione dell’esercizio
 
 ### Mancata opposizione a una pubblicazione punibile
 
-#### Art. 322<sup>bis 238</sup>
+#### Art. 322<sup>bis 241</sup>
 
 Chiunque, in quanto responsabile giusta l’articolo 27 capoversi 2 e 3, intenzionalmente non impedisce una pubblicazione con la quale è commesso un reato è punito con la detenzione o con la multa. Se ha agito per negligenza, la pena è dell’arresto o della multa.
 
-## Titolo diciannovesimo:[^titolo_diciannovesimo_239-1]
+## Titolo diciannovesimo:[^titolo_diciannovesimo_242-1]
 
-[^titolo_diciannovesimo_239-1]: Introdotto dal n. I 1 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121 1125; FF 1999 4721). 
+[^titolo_diciannovesimo_242-1]: Introdotto dal n. I 1 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121 1125; FF 1999 4721). 
 
 ## Della corruzione
 
@@ -3662,9 +3671,9 @@ chiunque in qualità di membro di un’autorità giudiziaria o di un’altra aut
 
 <sup>3.</sup> Sono equiparati a pubblici ufficiali i privati che adempiono compiti pubblici.
 
-## Titolo ventesimo:[^titolo_ventesimo_241-1]
+## Titolo ventesimo:[^titolo_ventesimo_244-1]
 
-[^titolo_ventesimo_241-1]: Originariamente tit. diciannovesimo.
+[^titolo_ventesimo_244-1]: Originariamente tit. diciannovesimo.
 
 ## Delle contravvenzioni a disposizioni del diritto federale
 
@@ -3712,7 +3721,7 @@ chiunque intenzionalmente o per negligenza non ottempera all’obbligo imposto d
 
 ### Infrazioni alle disposizioni sulla protezione dei conduttori di locali d’abitazione e commerciali
 
-#### Art. 325<sup>bis 248</sup>
+#### Art. 325<sup>bis 251</sup>
 
 Chiunque, minacciando svantaggi, segnatamente lo scioglimento successivo del rapporto di locazione, impedisce o tenta di impedire il conduttore a contestare pigioni od altre pretese del locatore,
 
@@ -3740,7 +3749,7 @@ di dirigente effettivo di una persona giuridica o di una società, senza esserne
 
 ### 2. Nel caso dell’articolo 325bis
 
-#### Art. 326<sup>bis 251</sup>
+#### Art. 326<sup>bis 254</sup>
 
 <sup>1</sup> Se una delle infrazioni previste nell’articolo 325<sup>bis</sup> è commessa nella gestione degli affari di una persona giuridica, di una società in nome collettivo o in accomandita o di una ditta individuale, o altrimenti nell’esercizio di incombenze d’affari o di servizio per terze persone, le disposizioni penali si applicano alle persone fisiche che l’hanno commessa.
 
@@ -3942,7 +3951,7 @@ i crimini e i delitti politici che sono causa o consequenza di torbidi tali da r
 
 [^indagini_in_caso_di_criminalità_organizz-1]: Nuovo testo giusta il n. I 1 della LF del 21 mar. 2003 (Finanziamento del terrorismo), in vigore dal 1° ott. 2003 (RU 2003 3043 3047; FF 2002 4815). 
 
-##### Art. 340<sup>bis 267</sup>
+##### Art. 340<sup>bis 270</sup>
 
 <sup>1</sup> Sono inoltre sottoposti alla giurisdizione federale i reati previsti negli articoli 260<sup>ter</sup>, 260<sup>quinquies</sup>, 305<sup>bis</sup>, 305<sup>ter</sup> e 322<sup>ter</sup>–322<sup>septies</sup>, nonché i crimini commessi da un’organizzazione criminale ai sensi dell’articolo 260<sup>ter</sup>, a condizione che i reati: [^art_340-8]
 
@@ -4039,7 +4048,7 @@ Se ai diversi reati è comminata la medesima pena, sono competenti le autorità 
 
 #### Foro in caso di confisca indipendente
 
-##### Art. 350<sup>bis 275</sup>
+##### Art. 350<sup>bis 278</sup>
 
 <sup>1</sup> Le confische indipendenti dalla punibilità di una data persona sono eseguite nel luogo in cui si trovano gli oggetti o i valori patrimoniali da confiscare.
 
@@ -4136,7 +4145,7 @@ Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il
 
 ##### Protezione dei dati
 
-###### Art. 351<sup>quinquies 287</sup>
+###### Art. 351<sup>quinquies 290</sup>
 
 <sup>1</sup> Lo scambio di informazioni di polizia criminale è retto dai principi della legge federale del 20 marzo 1981[^art_351-12] sull’assistenza internazionale in materia penale nonché dagli statuti e regolamenti d’INTERPOL dichiarati applicabili dal Consiglio federale.
 
@@ -4195,7 +4204,8 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 
 - a. assistenza giudiziaria internazionale;
 - b. estradizione;
-- c. servizio d’identificazione; d. polizia amministrativa di competenza dell’Ufficio federale;
+- c. servizio d’identificazione;
+- d. polizia amministrativa di competenza dell’Ufficio federale;
 - e. Interpol.
 
 <sup>4</sup> Il sistema contiene inoltre documenti relativi a persone, su supporto cartaceo o sotto forma di immagini registrate elettronicamente, e iscrizioni su supporto elettronico, ad eccezione di documenti e iscrizioni relative a casi degli Uffici centrali di polizia giudiziaria.
@@ -4324,9 +4334,9 @@ L’autorità istruttoria, se accerta che oggetti pornografici (art. 197 n. 3) s
 [^art_358-1]: Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992 (RU 1992 1670 1677; FF 1985 II 901). 
 [^art_358-2]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). 
 
-## Titolo quarto<sup>bis</sup>:[^titolo_quartobis_309-1]
+## Titolo quarto<sup>bis</sup>:[^titolo_quartobis_312-1]
 
-[^titolo_quartobis_309-1]: Introdotto dal n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901). 
+[^titolo_quartobis_312-1]: Introdotto dal n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449 2456; FF 1985 II 901). 
 
 ## Dell’avviso concernente i reati commessi contro minorenni
 
@@ -4873,7 +4883,7 @@ Con l’attuazione del presente Codice, le disposizioni qui appresso della legis
 
 <sup>2</sup> Sono però riservate le disposizioni di diritto penale dei Cantoni sopra materie che il presente Codice ha espressamente riservate alla legislazione cantonale.
 
-#### Art. 400<sup>bis 387</sup>
+#### Art. 400<sup>bis 390</sup>
 
 ### Attuazione del Codice
 
@@ -5412,7 +5422,7 @@ Minaccia Art. 180
 
 Coazione Art. 181
 
-Art. 182
+Tratta di esseri umani Art. 182
 
 Sequestro di persona e rapimento Art. 183
 
@@ -5448,12 +5458,14 @@ Esibizionismo Art. 194
 
 Promovimento della prostituzione Art. 195
 
-Tratta di esseri umani Art. 196
+Art. 196
 
 - 4. Pornografia Art. 197
 - 5. Contravvenzioni contro l’integrità sessuale.
 
-Molestie sessuali Art. 198 Esercizio illecito della prostituzione Art. 199
+Molestie sessuali Art. 198
+
+Esercizio illecito della prostituzione Art. 199
 
 - 6. Reato collettivo Art. 200
 

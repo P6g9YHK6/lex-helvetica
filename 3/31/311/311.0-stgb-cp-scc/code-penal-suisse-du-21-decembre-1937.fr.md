@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20060701/fr"
-version_date: "2006-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20061201/fr"
+version_date: "2006-12-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 20 juin 2006)
+du 21 décembre 1937 (Etat le 19 décembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -988,14 +988,16 @@ Le juge déduira la détention préventive de la peine privative de liberté dan
 - b. par 15 ans si elle est passible d’une peine d’emprisonnement de plus de trois ans ou d’une peine de réclusion;
 - c. par sept ans si elle est passible d’une autre peine.
 
-<sup>2</sup> En cas d’actes d’ordre sexuel avec des enfants (art. 187) et des mineurs dépendants (art. 188), et en cas d’infractions au sens des art. 111, 113, 122, 189 à 191, 195 et 196 dirigés contre un enfant de moins de 16 ans, la prescription de l’action pénale court en tout cas jusqu’au jour où la victime a 25 ans.
+<sup>2</sup> En cas d’actes d’ordre sexuel avec des enfants (art. 187) et des mineurs dépendants (art. 188), et en cas d’infractions au sens des art. 111, 113, 122, 182, 189 à 191 et 195 dirigées contre un enfant de moins de 16 ans, la prescription de l’action pénale court en tout cas jusqu’au jour où la victime a 25 ans.[^art_70-2]
 
 <sup>3</sup> La prescription ne court plus si, avant son échéance, un jugement de première instance a été rendu.
 
-<sup>4</sup> La prescription de l’action pénale en cas d’actes d’ordre sexuel avec des enfants (art. 187) et des mineurs dépendants (art. 188), et en cas d’infractions au sens des art. 111 à 113, 122, 189 à 191, 195 et 196 dirigés contre un enfant de moins de 16 ans commis avant l’entrée en vigueur de la modification du 5 octobre 2001[^art_70-2] est fixée selon les al. 1 à 3 si elle n’est pas encore échue à cette date.
+<sup>4</sup> La prescription de l’action pénale en cas d’actes d’ordre sexuel avec des enfants (art. 187) et des mineurs dépendants (art. 188), et en cas d’infractions au sens des art. 111 à 113, 122, 182, 189 à 191 et 195 dirigées contre un enfant de moins de 16 ans commis avant l’entrée en vigueur de la modification du 5 octobre 2001[^art_70-3] est fixée selon les al. 1 à 3 si elle n’est pas encore échue à cette date.[^art_70-4]
 
 [^art_70-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants), en vigueur depuis le 1er oct. 2002 (RO 2002 2993 2996; FF 2000 2769).
-[^art_70-2]: RO 2002 2993
+[^art_70-2]: Nouvelle teneur selon l'art. 2 ch. 1 de l'AF du 24 mars 2006 portant approbation et mise en oeuvre du Protocole facultatif du 25 mai 2000 se rapportant à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants, en vigueur depuis le 1er déc. 2006 (RO 2006 5437 5440; FF 2005 2639).
+[^art_70-3]: RO 2002 2993
+[^art_70-4]: Nouvelle teneur selon l'art. 2 ch. 1 de l'AF du 24 mars 2006 portant approbation et mise en oeuvre du Protocole facultatif du 25 mai 2000 se rapportant à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants, en vigueur depuis le 1er déc. 2006 (RO 2006 5437 5440; FF 2005 2639).
 
 ###### Point de départ
 
@@ -1095,7 +1097,9 @@ Lorsqu’un délinquant aura été déclaré incapable d’exercer la puissance 
 
 ###### Art. 79
 
-Lorsque l’interdiction d’exercer une profession, une industrie ou un commerce aura été prononcée contre un délinquant, et lorsque deux ans au moins se seront écoulés depuis l’exécution du jugement, le juge, à la requête du condamné, pourra lever l’interdiction s’il n’y a plus d’abus à craindre et si le condamné a, autant qu’on pouvait l’attendre de lui, réparé le dommage fixé judiciairement ou par accord avec le lésé.
+Lorsque l’interdiction d’exercer une profession, une industrie ou un commerce aura été prononcée contre un délinquant, et lorsque deux ans au moins se seront écoulés depuis l’exécution du jugement, le
+
+juge, à la requête du condamné, pourra lever l’interdiction s’il n’y a plus d’abus à craindre et si le condamné a, autant qu’on pouvait l’attendre de lui, réparé le dommage fixé judiciairement ou par accord avec le lésé.
 
 ###### Radiation de l’inscription au casier judiciaire
 
@@ -1678,7 +1682,9 @@ Celui qui, par négligence, aura causé la mort d’une personne sera puni de l�
 
 <sup>1</sup> L’interruption de grossesse n’est pas punissable si un avis médical démontre qu’elle est nécessaire pour écarter le danger d’une atteinte grave à l’intégrité physique ou d’un état de détresse profonde de la femme enceinte. Le danger devra être d’autant plus grave que la grossesse est avancée.
 
-<sup>2</sup> L’interruption de grossesse n’est pas non plus punissable si, sur demande écrite de la femme qui invoque qu’elle se trouve en situation de détresse, elle est pratiquée au cours des douze semaines suivant le début des dernières règles par un médecin habilité à exercer sa profession. Le médecin doit au préalable s’entretenir lui-même de manière approfondie avec la femme enceinte et la conseiller.
+<sup>2</sup> L’interruption de grossesse n’est pas non plus punissable si, sur demande écrite de la femme qui invoque qu’elle se trouve en situation de détresse, elle est pratiquée au cours des douze semaines suivant le
+
+début des dernières règles par un médecin habilité à exercer sa profession. Le médecin doit au préalable s’entretenir lui-même de manière approfondie avec la femme enceinte et la conseiller.
 
 <sup>3</sup> Le consentement du représentant légal de la femme enceinte est requis si elle est incapable de discernement.
 
@@ -2539,9 +2545,19 @@ Celui qui aura soustrait d’un fichier des données personnelles sensibles ou d
 
 Celui qui, en usant de violence envers une personne ou en la menaçant d’un dommage sérieux, ou en l’entravant de quelque autre manière dans sa liberté d’action, l’aura obligée à faire, à ne pas faire ou à laisser faire un acte sera puni de l’emprisonnement ou de l’amende.
 
+#### Traite d’êtres humains
+
 ##### Art. 182[^art_182-1]
 
-[^art_182-1]: Abrogé par le ch. I de la LF du 9 oct. 1981 (RO 1982 1530; FF 1980 I 1216).
+<sup>1</sup> Celui qui, en qualité d’offreur, d’intermédiaire ou d’acquéreur, se livre à la traite d’un être humain à des fins d’exploitation sexuelle, d’exploitation de son travail ou en vue du prélèvement d’un organe, est puni de la réclusion ou de l’emprisonnement. Le fait de recruter une personne à ces fins est assimilé à la traite.
+
+<sup>2</sup> Si la victime est mineure ou si l’auteur fait métier de la traite d’êtres humains, la peine est la réclusion.
+
+<sup>3</sup> Dans tous les cas, l’auteur est puni en outre de l’amende.
+
+<sup>4</sup> Est également punissable celui qui commet l’infraction à l’étranger. L’art. 6bis est applicable.
+
+[^art_182-1]: Abrogé par le ch. I de la LF du 9 oct. 1981 (RO 1982 1530; FF 1980 I 1216). Nouvelle teneur selon l'art. 2 ch. 1 de l'AF du 24 mars 2006 portant approbation et mise en oeuvre du Protocole facultatif du 25 mai 2000 se rapportant à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants, en vigueur depuis le 1er déc. 2006 (RO 2006 5437 5440; FF 2005 2639).
 
 #### Séquestration <br>et enlèvement
 
@@ -2716,15 +2732,9 @@ celui qui aura maintenu une personne dans la prostitution,
 
 sera puni de la réclusion pour dix ans au plus ou de l’emprisonnement.
 
-##### Traite d’êtres humains
+###### Art. 196[^art_196-1]
 
-###### Art. 196
-
-<sup>1</sup> Celui qui, pour satisfaire les passions d’autrui, se sera livré à la traite d’êtres humains, sera puni de la réclusion ou de l’emprisonnement pour six mois au moins.
-
-<sup>2</sup> Celui qui aura pris des dispositions en vue de la traite d’êtres humains, sera puni de la réclusion pour cinq ans au plus ou de l’emprisonnement.
-
-<sup>3</sup> Dans tous les cas, l’auteur sera puni en outre de l’amende.
+[^art_196-1]: Abrogé par l'art. 2 ch. 1 de l'AF du 24 mars 2006 portant approbation et mise en oeuvre du Protocole facultatif du 25 mai 2000 se rapportant à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants, avec effet au 1er déc. 2006 (RO 2006 5437 5440; FF 2005 2639).
 
 #### 4. Pornographie
 
@@ -3481,7 +3491,9 @@ Dans les cas graves, le juge pourra prononcer la réclusion à vie.
 
 ###### Art. 266bis[^art_266bis-1]
 
-<sup>1</sup> Celui qui, à l’effet de provoquer ou de soutenir des entreprises ou menées de l’étranger contre la sécurité de la Suisse, sera entré en rapport avec un Etat étranger, ou avec des partis étrangers, ou avec d’autres organisations à l’étranger, ou avec leurs agents, ou aura lancé ou propagé des informations inexactes ou tendancieuses, sera puni de l’emprisonnement pour cinq ans au plus.
+<sup>1</sup> Celui qui, à l’effet de provoquer ou de soutenir des entreprises ou menées de l’étranger contre la sécurité de la Suisse, sera entré en rapport avec un Etat étranger, ou avec des partis étrangers, ou avec
+
+d’autres organisations à l’étranger, ou avec leurs agents, ou aura lancé ou propagé des informations inexactes ou tendancieuses, sera puni de l’emprisonnement pour cinq ans au plus.
 
 <sup>2</sup> Dans les cas graves, le juge pourra prononcer la réclusion.
 
@@ -5016,7 +5028,7 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - h. la transmission électronique de données à l’Office fédéral de la statistique.
 
 [^art_360bis-1]: Introduit par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 3505 3508; FF 1997 IV 1149).
-[^art_360bis-2]: La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_360bis-2]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 [^art_360bis-3]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1er janv. 2005 (RO 2004 4655).
 [^art_360bis-4]: Abrogée par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005 (RO 2004 4655).
 [^art_360bis-5]: RS 120
