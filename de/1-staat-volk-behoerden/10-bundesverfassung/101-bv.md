@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20060521/de"
-version_date: "2006-05-21"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -223,6 +223,12 @@ Die Freiheit der Kunst ist gewährleistet.
 
 <sup>3</sup> Jede Person, die nicht über die erforderlichen Mittel verfügt, hat Anspruch auf unentgeltliche Rechtspflege, wenn ihr Rechtsbegehren nicht aussichtslos erscheint. Soweit es zur Wahrung ihrer Rechte notwendig ist, hat sie ausserdem Anspruch auf unentgeltlichen Rechtsbeistand.
 
+#### Art. 29*a*[^art_29arechtsweggarantie-1] Rechtsweggarantie
+
+Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch eine richterliche Behörde. Bund und Kantone können durch Gesetz die richterliche Beurteilung in Ausnahmefällen ausschliessen.
+
+[^art_29arechtsweggarantie-1]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+
 #### Art. 30 Gerichtliche Verfahren
 
 <sup>1</sup> Jede Person, deren Sache in einem gerichtlichen Verfahren beurteilt werden muss, hat Anspruch auf ein durch Gesetz geschaffenes, zuständiges, unabhängiges und unparteiisches Gericht. Ausnahmegerichte sind untersagt.
@@ -402,8 +408,8 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 <sup>3</sup> Das Gesetz legt die Voraussetzungen für die Allgemeinverbindlicherklärung und für die Beteiligungsverpflichtung fest und regelt das Verfahren.
 
 [^art_48aallgemeinverbindlicherkl-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005 – BBl 2002 2291, 2003 6591, 2005 951). Dieser Art. ist mit Ausnahme von Abs. 1 Bst. b und c noch nicht in Kraft.
-[^art_48aallgemeinverbindlicherkl-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_48aallgemeinverbindlicherkl-3]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_48aallgemeinverbindlicherkl-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_48aallgemeinverbindlicherkl-3]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 49 Vorrang und Einhaltung des Bundesrechts
 
@@ -531,7 +537,7 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>3</sup> Sie setzen sich bei der Erfüllung ihrer Aufgaben[^art_61abildungsraum-2] dafür ein, dass allgemein bildende und berufsbezogene Bildungswege eine gleichwertige gesellschaftliche Anerkennung finden.
 
-[^art_61abildungsraum-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_61abildungsraum-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 [^art_61abildungsraum-2]: Berichtigt von der Redaktionskommission der BVers, Art. 58 Abs. 1 ParlG (SR 171.10).
 
 ##### Art. 62 Schulwesen
@@ -548,11 +554,11 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>6</sup> Bei der Vorbereitung von Erlassen des Bundes, welche die Zuständigkeit der Kantone betreffen, kommt der Mitwirkung der Kantone besonderes Gewicht zu.[^art_62schulwesen-5]
 
-[^art_62schulwesen-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_62schulwesen-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 [^art_62schulwesen-2]: Dieser durch die Änd. vom 3. Okt. 2003 (BBl 2003 6591, 2005 951) eingefügte Abs. ist noch nicht in Kraft.
-[^art_62schulwesen-3]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_62schulwesen-4]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_62schulwesen-5]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_62schulwesen-3]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_62schulwesen-4]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_62schulwesen-5]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 63[^art_63berufsbildung-1] Berufsbildung
 
@@ -560,7 +566,7 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>2</sup> Er fördert ein breites und durchlässiges Angebot im Bereich der Berufsbildung.
 
-[^art_63berufsbildung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_63berufsbildung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 63*a*[^art_63ahochschulen-1] Hochschulen
 
@@ -574,7 +580,7 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>5</sup> Erreichen Bund und Kantone auf dem Weg der Koordination die gemeinsamen Ziele nicht, so erlässt der Bund Vorschriften über die Studienstufen und deren Übergänge, über die Weiterbildung und über die Anerkennung von Institutionen und Abschlüssen. Zudem kann der Bund die Unterstützung der Hochschulen an einheitliche Finanzierungsgrundsätze binden und von der Aufgabenteilung zwischen den Hochschulen in besonders kostenintensiven Bereichen abhängig machen.
 
-[^art_63ahochschulen-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_63ahochschulen-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 64 Forschung
 
@@ -584,8 +590,8 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>3</sup> Er kann Forschungsstätten errichten, übernehmen oder betreiben.
 
-[^art_64forschung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_64forschung-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_64forschung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_64forschung-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 64*a*[^art_64aweiterbildung-1] Weiterbildung
 
@@ -595,7 +601,7 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>3</sup> Das Gesetz legt die Bereiche und die Kriterien fest.
 
-[^art_64aweiterbildung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_64aweiterbildung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 65 Statistik
 
@@ -603,7 +609,7 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>2</sup> Er kann Vorschriften über die Harmonisierung und Führung amtlicher Register erlassen, um den Erhebungsaufwand möglichst gering zu halten.
 
-[^art_65statistik-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_65statistik-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 66 Ausbildungsbeiträge[^art_66ausbildungsbeitr-1]
 
@@ -611,8 +617,8 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>2</sup> Er kann zudem in Ergänzung zu den kantonalen Massnahmen und unter Wahrung der kantonalen Schulhoheit eigene Massnahmen zur Förderung der Ausbildung ergreifen.
 
-[^art_66ausbildungsbeitr-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_66ausbildungsbeitr-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_66ausbildungsbeitr-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_66ausbildungsbeitr-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 67 Förderung von Kindern und Jugendlichen[^art_67f-1]
 
@@ -620,8 +626,8 @@ Der Bund wahrt die Eigenständigkeit der Kantone.
 
 <sup>2</sup> Der Bund kann in Ergänzung zu kantonalen Massnahmen die ausserschulische Arbeit mit Kindern und Jugendlichen unterstützen.[^art_67f-2]
 
-[^art_67f-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_67f-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 - AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_67f-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_67f-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 68 Sport
 
@@ -772,7 +778,7 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 <sup>3</sup> Die Transitstrassen-Kapazität im Alpengebiet darf nicht erhöht werden. Von dieser Beschränkung ausgenommen sind Umfahrungsstrassen, die Ortschaften vom Durchgangsverkehr entlasten.
 
-[^art_84alpenquerender-1]: * Mit Übergangsbestimmung
+[^art_84alpenquerender-1]: * Mit Übergangsbestimmung.
 
 ##### Art. 85 Schwerverkehrsabgabe*
 
@@ -803,7 +809,7 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 Die Gesetzgebung über den Eisenbahnverkehr, die Seilbahnen, die Schifffahrt sowie über die Luft- und Raumfahrt ist Sache des Bundes.
 
-[^art_87eisenbahnen-1]: * Mit Übergangsbestimmung
+[^art_87eisenbahnen-1]: * Mit Übergangsbestimmung.
 
 ##### Art. 88 Fuss- und Wanderwege
 
@@ -831,7 +837,7 @@ Die Gesetzgebung über den Eisenbahnverkehr, die Seilbahnen, die Schifffahrt sow
 
 Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
-[^art_90kernenergie-1]: * Mit Übergangsbestimmung
+[^art_90kernenergie-1]: * Mit Übergangsbestimmung.
 
 ##### Art. 91 Transport von Energie
 
@@ -875,7 +881,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>2</sup> Er sorgt für einen einheitlichen schweizerischen Wirtschaftsraum. Er gewährleistet, dass Personen mit einer wissenschaftlichen Ausbildung oder mit einem eidgenössischen, kantonalen oder kantonal anerkannten Ausbildungsabschluss ihren Beruf in der ganzen Schweiz ausüben können.
 
-[^art_95privatwirtschaftliche-1]: * Mit Übergangsbestimmung
+[^art_95privatwirtschaftliche-1]: * Mit Übergangsbestimmung.
 
 ##### Art. 96 Wettbewerbspolitik
 
@@ -938,13 +944,11 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>2</sup> Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
 
-[^art_102landesversorgung-1]: * Mit Übergangsbestimmung
+[^art_102landesversorgung-1]: * Mit Übergangsbestimmung.
 
-##### Art. 103 Strukturpolitik[^art_103strukturpolitik-1]*
+##### Art. 103 Strukturpolitik*
 
 Der Bund kann wirtschaftlich bedrohte Landesgegenden unterstützen sowie Wirtschaftszweige und Berufe fördern, wenn zumutbare Selbsthilfemassnahmen zur Sicherung ihrer Existenz nicht ausreichen. Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
-
-[^art_103strukturpolitik-1]: * Mit Übergangsbestimmung
 
 ##### Art. 104 Landwirtschaft
 
@@ -981,7 +985,7 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>4</sup> Für die Zulassung von Geschicklichkeitsspielautomaten mit Gewinnmöglichkeit sind die Kantone zuständig.
 
-[^art_106gl-1]: * Mit Übergangsbestimmung
+[^art_106gl-1]: * Mit Übergangsbestimmung.
 
 ##### Art. 107 Waffen und Kriegsmaterial
 
@@ -1020,7 +1024,7 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>3</sup> Der 1. August ist Bundesfeiertag. Er ist arbeitsrechtlich den Sonntagen gleichgestellt und bezahlt.
 
-[^art_110arbeit-1]: * Mit Übergangsbestimmung
+[^art_110arbeit-1]: * Mit Übergangsbestimmung.
 
 ##### Art. 111 Alters-, Hinterlassenen- und Invalidenvorsorge
 
@@ -1032,7 +1036,7 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>4</sup> Er fördert in Zusammenarbeit mit den Kantonen die Selbstvorsorge namentlich durch Massnahmen der Steuer- und Eigentumspolitik.
 
-##### Art. 112 Alters, Hinterlassenen- und Invalidenversicherung*
+##### Art. 112 Alters, Hinterlassenen- und Invalidenversicherung[^art_112alters-1]*
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die Alters, Hinterlassenen- und Invalidenversicherung.
 
@@ -1054,6 +1058,8 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>6</sup> Der Bund fördert die Eingliederung Invalider und unterstützt Bestrebungen zugunsten Betagter, Hinterlassener und Invalider. Für diesen Zweck kann er Mittel aus der Alters, Hinterlassenen- und Invalidenversicherung verwenden.
 
+[^art_112alters-1]: * Mit Übergangsbestimmung.
+
 ##### Art. 113 Berufliche Vorsorge[^art_113berufliche-1]*
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die berufliche Vorsorge.
@@ -1070,7 +1076,7 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>4</sup> Vorsorgeeinrichtungen müssen den bundesrechtlichen Mindestanforderungen genügen; der Bund kann für die Lösung besonderer Aufgaben gesamtschweizerische Massnahmen vorsehen.
 
-[^art_113berufliche-1]: * Mit Übergangsbestimmung
+[^art_113berufliche-1]: * Mit Übergangsbestimmung.
 
 ##### Art. 114 Arbeitslosenversicherung
 
@@ -1080,7 +1086,7 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 - a. Die Versicherung gewährt angemessenen Erwerbsersatz und unterstützt Massnahmen zur Verhütung und Bekämpfung der Arbeitslosigkeit.
 - b. Der Beitritt ist für Arbeitnehmerinnen und Arbeitnehmer obligatorisch; das Gesetz kann Ausnahmen vorsehen.
-- c. Selbständigerwerbende können sich freiwillig versichern.
+- c. Selbstständigerwerbende können sich freiwillig versichern.
 
 <sup>3</sup> Die Versicherung wird durch die Beiträge der Versicherten finanziert, wobei die Arbeitgeberinnen und Arbeitgeber für ihre Arbeitnehmerinnen und Arbeitnehmer die Hälfte der Beiträge bezahlen.
 
@@ -1140,7 +1146,7 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 
 <sup>3</sup> Die Spende von menschlichen Organen, Geweben und Zellen ist unentgeltlich. Der Handel mit menschlichen Organen ist verboten.
 
-[^art_119atransplantationsmedizin-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (BB vom 26. Juni 1998, BRB vom 23. März 1999 – AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768). * Mit Übergangsbestimmung
+[^art_119atransplantationsmedizin-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (BB vom 26. Juni 1998, BRB vom 23. März 1999 – AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768). * Mit Übergangsbestimmung.
 
 ##### Art. 120 Gentechnologie im Ausserhumanbereich*
 
@@ -1158,13 +1164,13 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 
 #### 10. Abschnitt: Zivilrecht, Strafrecht, Messwesen
 
-##### Art. 122 Zivilrecht
+##### Art. 122[^art_122zivilrecht-1] Zivilrecht
 
-<sup>1</sup> Die Gesetzgebung auf dem Gebiet des Zivilrechts ist Sache des Bundes.
+<sup>1</sup> Die Gesetzgebung auf dem Gebiet des Zivilrechts und des Zivilprozessrechts ist Sache des Bundes.
 
-<sup>2</sup> Für die Organisation der Gerichte, das gerichtliche Verfahren und die Rechtsprechung in Zivilsachen sind die Kantone zuständig.
+<sup>2</sup> Für die Organisation der Gerichte und die Rechtsprechung in Zivilsachen sind die Kantone zuständig, soweit das Gesetz nichts anderes vorsieht.
 
-<sup>3</sup> Rechtskräftige Zivilurteile sind in der ganzen Schweiz vollstreckbar.
+[^art_122zivilrecht-1]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
 
 ##### Art. 123[^art_123strafrecht-1] Strafrecht
 
@@ -1227,8 +1233,8 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 <sup>1</sup> Der Bund kann eine direkte Steuer erheben:
 
 - a. von höchstens 11,5 Prozent auf dem Einkommen der natürlichen Personen;
-- b. von höchstens 9,8 Prozent auf dem Reinertrag der juristischen Personen;
-- c. von höchstens 0,825 Promille auf dem Kapital und auf den Reserven der juristischen Personen.
+- b. [^art_128direkte-2] von höchstens 8,5 Prozent auf dem Reinertrag der juristischen Personen;
+- c. ...[^art_128direkte-3]
 
 <sup>2</sup> Der Bund nimmt bei der Festsetzung der Tarife auf die Belastung durch die direkten Steuern der Kantone und Gemeinden Rücksicht.
 
@@ -1236,7 +1242,9 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>4</sup> Die Steuer wird von den Kantonen veranlagt und eingezogen. Vom Rohertrag der Steuer fallen drei Zehntel den Kantonen zu; davon wird mindestens ein Sechstel für den Finanzausgleich unter den Kantonen verwendet.
 
-[^art_128direkte-1]: * Mit Übergangsbestimmung
+[^art_128direkte-1]: * Mit Übergangsbestimmung.
+[^art_128direkte-2]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_128direkte-3]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
 
 #### Art. 129 Steuerharmonisierung
 
@@ -1246,16 +1254,20 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>3</sup> Der Bund kann Vorschriften gegen ungerechtfertigte steuerliche Vergünstigungen erlassen.
 
-#### Art. 130 Mehrwertsteuer[^art_130mehrwertsteuer-1]*
+#### Art. 130[^art_130mehrwertsteuer-1] Mehrwertsteuer[^art_130mehrwertsteuer-2]*
 
-<sup>1</sup> Der Bund kann auf Lieferungen von Gegenständen und auf Dienstleistungen einschliesslich Eigenverbrauch sowie auf Einfuhren eine Mehrwertsteuer mit einem Höchstsatz von 6,5 Prozent erheben.
+<sup>1</sup> Der Bund kann auf Lieferungen von Gegenständen und auf Dienstleistungen einschliesslich Eigenverbrauch sowie auf Einfuhren eine Mehrwertsteuer mit einem Normalsatz von höchstens 6,5 Prozent und einem reduzierten Satz von mindestens 2,0 Prozent erheben.
 
-2 5 Prozent des Steuerertrags werden für Massnahmen zur Entlastung unterer Einkommensschichten verwendet.
+<sup>2</sup> Das Gesetz kann für die Besteuerung der Beherbergungsleistungen einen Satz zwischen dem reduzierten Satz und dem Normalsatz festlegen.[^art_130mehrwertsteuer-3]
 
-<sup>3</sup> Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann der Satz der Mehrwertsteuer in der Form eines Bundesgesetzes um höchstens 1 Prozentpunkt angehoben werden[^art_130mehrwertsteuer-2].
+<sup>3</sup> Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters-, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann in der Form eines Bundesgesetzes der Normalsatz um höchstens 1 Prozentpunkt und der reduzierte Satz um höchstens 0,3 Prozentpunkte erhöht werden.[^art_130mehrwertsteuer-4]
 
-[^art_130mehrwertsteuer-1]: * Mit Übergangsbestimmung
-[^art_130mehrwertsteuer-2]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 1–3 des BG vom 2. Sept. 1999 über die Mehrwertsteuer (SR 641.20). Danach betragen die Mehrwertsteuersätze mit Wirkung ab 1. Jan. 2001 7,6 % (Normalsatz), 2,4 % (ermässigter Satz) und 3,6 % (Sondersatz für Beherbergungsleistungen bis zum 31. Dez. 2006).
+4 5 Prozent des nicht zweckgebundenen Ertrags werden für die Prämienverbilligung in der Krankenversicherung zu Gunsten unterer Einkommensschichten verwendet, sofern nicht durch Gesetz eine andere Verwendung zur Entlastung unterer Einkommensschichten festgelegt wird.
+
+[^art_130mehrwertsteuer-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_130mehrwertsteuer-2]: * Mit Übergangsbestimmung.
+[^art_130mehrwertsteuer-3]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 2 des BG vom 2. Sept. 1999 über die Mehrwertsteuer (SR 641.20). Danach beträgt der Mehrwertsteuersatz mit Wirkung ab 1. Jan. 2001 3,6 % (Sondersatz für Beherbergungsleistungen bis zum 31. Dez. 2010).
+[^art_130mehrwertsteuer-4]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 1 und 3 des BG vom 2. Sept. 1999 über die Mehrwertsteuer (SR 641.20). Danach betragen die Mehrwertsteuersätze mit Wirkung ab 1. Jan. 2001 7,6 % (Normalsatz) und 2,4 % (ermässigter Satz).
 
 #### Art. 131 Besondere Verbrauchssteuern*
 
@@ -1277,7 +1289,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>2</sup> Der Bund kann auf dem Ertrag von beweglichem Kapitalvermögen, auf Lotteriegewinnen und auf Versicherungsleistungen eine Verrechnungssteuer erheben.
 
-[^art_132stempelsteuer-1]: * Mit Übergangsbestimmung
+[^art_132stempelsteuer-1]: * Mit Übergangsbestimmung.
 
 #### Art. 133 Zölle
 
@@ -1335,7 +1347,7 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 <sup>3</sup> Verletzt die Initiative die Einheit der Form, die Einheit der Materie oder zwingende Bestimmungen des Völkerrechts, so erklärt die Bundesversammlung sie für ganz oder teilweise ungültig.
 
-<sup>4</sup> Ist die Bundesversammlung mit einer Initiative in der Form der allgemeinen Anregung einverstanden, so arbeitet sie die Teilrevision im Sinn der Initiative aus und unterbreitet sie Volk und Ständen zur Abstimmung. Lehnt sie die Initiative ab, so unterbreitet sie diese dem Volk zur Abstimmung; das Volk entscheidet, ob der <br>Initiative Folge zu geben ist. Stimmt es zu, so arbeitet die Bundesversammlung eine entsprechende Vorlage aus.
+<sup>4</sup> Ist die Bundesversammlung mit einer Initiative in der Form der allgemeinen Anregung einverstanden, so arbeitet sie die Teilrevision im Sinn der Initiative aus und unterbreitet sie Volk und Ständen zur Abstimmung. Lehnt sie die Initiative ab, so unterbreitet sie diese dem Volk zur Abstimmung; das Volk entscheidet, ob der Initiative Folge zu geben ist. Stimmt es zu, so arbeitet die Bundesversammlung eine entsprechende Vorlage aus.
 
 <sup>5</sup> …
 
@@ -1758,38 +1770,48 @@ Der Bundesrat unterbreitet der Bundesversammlung Entwürfe zu ihren Erlassen.
 
 <sup>2</sup> Das Gesetz kann dem Bundesrat weitere Aufgaben und Befugnisse übertragen.
 
-### 4. Kapitel: Bundesgericht
+### 4. Kapitel:[^4_kapitel_bundesgericht_und_andere_richt-1] Bundesgericht und andere richterliche Behörden
 
-#### Art. 188 Stellung
+[^4_kapitel_bundesgericht_und_andere_richt-1]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+
+#### Art. 188 Stellung des Bundesgerichts
 
 <sup>1</sup> Das Bundesgericht ist die oberste rechtsprechende Behörde des Bundes.
 
 <sup>2</sup> Das Gesetz bestimmt die Organisation und das Verfahren.
 
-<sup>3</sup> Das Bundesgericht bestellt seine Verwaltung.
+<sup>3</sup> Das Gericht verwaltet sich selbst.
 
-<sup>4</sup> Bei der Wahl der Richterinnen und Richter des Bundesgerichts nimmt die Bundesversammlung auf eine Vertretung der Amtssprachen Rücksicht.
+#### Art. 189 Zuständigkeiten des Bundesgerichts
 
-#### Art. 189 Verfassungsgerichtsbarkeit
+<sup>1</sup> Das Bundesgericht beurteilt Streitigkeiten wegen Verletzung:
 
-<sup>1</sup> Das Bundesgericht beurteilt:
+- a. von Bundesrecht;
+- b. von Völkerrecht;
+- c. von interkantonalem Recht;
+- d. von kantonalen verfassungsmässigen Rechten;
+- e. der Gemeindeautonomie und anderer Garantien der Kantone zu Gunsten von öffentlich-rechtlichen Körperschaften;
+- f. von eidgenössischen und kantonalen Bestimmungen über die politischen Rechte.
 
-- a. Beschwerden wegen Verletzung verfassungsmässiger Rechte;
-- b. Beschwerden wegen Verletzung der Gemeindeautonomie und anderer <br>Garantien der Kantone zu Gunsten öffentlichrechtlicher Körperschaften;
-- c. Beschwerden wegen Verletzung von Staatsverträgen oder von Verträgen der Kantone;
-- d. öffentlichrechtliche Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen.
+<sup>2</sup> Es beurteilt Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen.
 
-<sup>2</sup> Das Gesetz kann bestimmte Fälle anderen Bundesbehörden zur Entscheidung zuweisen.
+<sup>3</sup> Das Gesetz kann weitere Zuständigkeiten des Bundesgerichts begründen.
 
-#### Art. 190 Zivil, Straf- und Verwaltungsgerichtsbarkeit
+<sup>4</sup> Akte der Bundesversammlung und des Bundesrates können beim Bundesgericht nicht angefochten werden. Ausnahmen bestimmt das Gesetz.
 
-<sup>1</sup> Das Gesetz bestimmt die Zuständigkeit des Bundesgerichts in Zivil, Straf- und Verwaltungssachen sowie in anderen Bereichen des Rechts.
-
-<sup>2</sup> Die Kantone können dem Bundesgericht mit Zustimmung der Bundesversammlung Streitigkeiten aus dem kantonalen Verwaltungsrecht zur Beurteilung zuweisen.
-
-#### Art. 191 Massgebendes Recht
+#### Art. 190 Massgebendes Recht
 
 Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen rechtsanwendenden Behörden massgebend.
+
+#### Art. 191 Zugang zum Bundesgericht
+
+<sup>1</sup> Das Gesetz gewährleistet den Zugang zum Bundesgericht.
+
+<sup>2</sup> Für Streitigkeiten, die keine Rechtsfrage von grundsätzlicher Bedeutung betreffen, kann es eine Streitwertgrenze vorsehen.
+
+<sup>3</sup> Für bestimmte Sachgebiete kann das Gesetz den Zugang zum Bundesgericht ausschliessen.
+
+<sup>4</sup> Für offensichtlich unbegründete Beschwerden kann das Gesetz ein vereinfachtes Verfahren vorsehen.
 
 #### Art. 191*a*[^art_191aweitere-1] Weitere richterliche Behörden des Bundes
 
@@ -1800,6 +1822,16 @@ Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen recht
 <sup>3</sup> Das Gesetz kann weitere richterliche Behörden des Bundes vorsehen.
 
 [^art_191aweitere-1]: Angenommen in der Volksabstimmung vom 12. März 2000, Abs. 1 in Kraft seit 1. April 2003 und die Abs. 2 und 3 seit 1. Sept. 2005 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 und 2. März 2005 – AS 2002 3148 3147, 2005 1475; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2004 4787).
+
+#### Art. 191*b* Richterliche Behörden der Kantone
+
+<sup>1</sup> Die Kantone bestellen richterliche Behörden für die Beurteilung von zivilrechtlichen und öffentlich-rechtlichen Streitigkeiten sowie von Straffällen.
+
+<sup>2</sup> Sie können gemeinsame richterliche Behörden einsetzen.
+
+#### Art. 191*c* Richterliche Unabhängigkeit
+
+Die richterlichen Behörden sind in ihrer rechtsprechenden Tätigkeit unabhängig und nur dem Recht verpflichtet.
 
 ## 6. Titel: Revision der Bundesverfassung und Übergangsbestimmungen
 
@@ -1883,7 +1915,7 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 - b. höchstens zwei Drittel des Ertrags der leistungs- oder verbrauchsabhängigen Schwerverkehrsabgabe nach Artikel 85 verwenden;
 - c. Mineralölsteuermittel nach Artikel 86 Absatz 3 Buchstabe b verwenden, um 25 Prozent der Gesamtaufwendungen für die Basislinien der NEAT zu decken;
 - d. Mittel auf dem Kapitalmarkt aufnehmen, höchstens aber 25 Prozent der Gesamtaufwendungen für die NEAT, BAHN 2000 und den Anschluss der Ost- und Westschweiz an das europäische Eisenbahn-Hochleistungsnetz;
-- e. sämtliche in Artikel 196 Ziffer 14 sowie nach Artikel 130 festgesetzten Sätze der Mehrwertsteuer (inkl. Zuschlag) um 0,1 Prozentpunkt anheben;
+- e. [^art_196-3] die in Artikel 130 Absätze 1–3 festgelegten Sätze der Mehrwertsteuer um 0,1 Prozentpunkt erhöhen;
 - f. eine ergänzende Finanzierung durch Private oder durch internationale Organisationen vorsehen.
 
 <sup>3</sup> Die Finanzierung der Eisenbahngrossprojekte gemäss Absatz 1 erfolgt über einen rechtlich unselbständigen Fonds mit eigener Rechnung. Die Mittel aus den in Absatz 2 erwähnten Abgaben und Steuern werden über die Finanzrechnung des Bundes verbucht und im gleichen Jahr in den Fonds eingelegt. Der Bund kann dem Fonds Vorschüsse gewähren. Die Bundesversammlung erlässt das Fondsreglement in der Form einer Verordnung.
@@ -1927,7 +1959,7 @@ Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfass
 
 <sup>1</sup> Bis zum Inkrafttreten der geänderten Bundesgesetzgebung regelt der Bundesrat die Einzelheiten.
 
-<sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964[^art_196-3] nicht angerechnet.
+<sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964[^art_196-4] nicht angerechnet.
 
 10\. Übergangsbestimmung zu Art. 112 (Alters, Hinterlassenen- und Invalidenversicherung)
 
@@ -1937,7 +1969,7 @@ Solange die eidgenössische Alters, Hinterlassenen- und Invalidenversicherung de
 
 Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die volle Beitragszeit verfügen, sollen je nach Höhe ihres Einkommens innert 10 bis 20 Jahren nach Inkrafttreten des Gesetzes den gesetzlich vorgeschriebenen Mindestschutz erhalten.
 
-12\. Übergangsbestimmung zu Art. 126[^art_196-4] (Haushaltführung)
+12\. Übergangsbestimmung zu Art. 126[^art_196-5] (Haushaltführung)
 
 <sup>1</sup> Die Ausgabenüberschüsse in der Finanzrechnung des Bundes sind durch Einsparungen zu verringern, bis der Rechnungsausgleich im Wesentlichen erreicht ist.
 
@@ -1962,72 +1994,13 @@ Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die v
 
 <sup>10</sup> Diese Bestimmung gilt so lange, bis sie durch verfassungsrechtliche Massnahmen zur Defizit- und Verschuldensbegrenzung abgelöst wird.
 
-13\. Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
+13.[^art_196-6] Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
 
-Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2006 befristet.
+Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2020 befristet.
 
-14\. Übergangsbestimmung zu Art. 130 (Mehrwertsteuer)
+14.[^art_196-7] Übergangsbestimmung zu Art. 130 (Dauer der Steuererhebung)
 
-<sup>1</sup> Bis zum Inkrafttreten eines Mehrwertsteuergesetzes werden die Ausführungsbestimmungen durch den Bundesrat erlassen. Für die Ausführungsbestimmungen gelten die folgenden Grundsätze:
-
-- a. Der Steuer unterliegen:
-  - 1. die Lieferungen von Gegenständen und die Dienstleistungen, die ein Unternehmen im Inland gegen Entgelt ausführt (einschliesslich Eigenverbrauch);
-  - 2. die Einfuhr von Gegenständen.
-- b. Von der Steuer sind, ohne Anspruch auf Vorsteuerabzug, ausgenommen:
-  - 1. die von der Schweizerischen Post im Rahmen der reservierten Dienste erbrachten Leistungen mit Ausnahme der Personenbeförderung;
-  - 2. die Leistungen im Bereich des Gesundheitswesens;
-  - 3. die Leistungen im Bereich der Sozialfürsorge und der sozialen Sicherheit;
-  - 4. die Leistungen im Bereich der Erziehung, des Unterrichts sowie der Kinder- und Jugendbetreuung;
-  - 5. die kulturellen Leistungen;
-  - 6. die Versicherungsumsätze;
-  - 7. die Umsätze im Bereich des Geld- und Kapitalverkehrs mit Ausnahme der Vermögensverwaltung und des Inkassogeschäfts;
-  - 8. die Übertragung, die Vermietung auf Dauer sowie die Verpachtung von Grundstücken;
-  - 9. Wetten, Lotterien und sonstige Glücksspiele;
-  - 10. die Leistungen, die Einrichtungen ohne Gewinnstreben ihren Mitgliedern gegen einen statutarisch festgesetzten Beitrag erbringen;
-  - 11. die Lieferungen von als solchen verwendeten inländischen amtlichen Wertzeichen.
-- Zur Wahrung der Wettbewerbsneutralität oder zur Vereinfachung der Steuererhebung kann die freiwillige Versteuerung von in diesem Buchstaben genannten Umsätzen mit Anspruch auf Vorsteuerabzug zugelassen werden.
-- c. Von der Steuer sind, mit Anspruch auf Vorsteuerabzug, befreit:
-  - 1. die Ausfuhr von Gegenständen und die ins Ausland erbrachten Dienstleistungen;
-  - 2. die mit der Ausfuhr oder Durchfuhr von Gegenständen zusammenhängenden Dienstleistungen.
-- d. Von der Steuerpflicht für die Umsätze im Inland sind ausgenommen:
-  - 1. Unternehmen mit einem jährlichen steuerbaren Gesamtumsatz von nicht mehr als 75 000 Franken;
-  - 2. Unternehmen mit einem jährlichen steuerbaren Gesamtumsatz von nicht mehr als 250 000 Franken, sofern der Steuerbetrag, nach Abzug der Vorsteuer, regelmässig 4000 Franken pro Jahr nicht übersteigt;
-  - 3. Landwirte, Forstwirte und Gärtner, die ausschliesslich Erzeugnisse aus dem eigenen Betrieb liefern, sowie Viehhändler;
-  - 4. Kunstmaler und Bildhauer für die von ihnen persönlich hergestellten Kunstwerke.
-- Zur Wahrung der Wettbewerbsneutralität oder zur Vereinfachung der Steuererhebung kann die freiwillige Unterstellung unter die Steuerpflicht mit Anspruch auf Vorsteuerabzug zugelassen werden.
-- e. Die Steuer beträgt:
-  - 1. 2,0 Prozent auf den Lieferungen und der Einfuhr folgender Gegenstände, die der Bundesrat näher umschreiben kann:
-    - – Wasser in Leitungen,
-    - – Ess- und Trinkwaren, ausgenommen alkoholische Getränke,
-    - – Vieh, Geflügel, Fische,
-    - – Getreide,
-    - – Sämereien, Setzknollen und -zwiebeln, lebende Pflanzen, Stecklinge, Pfropfreiser sowie Schnittblumen und Zweige, auch zu Sträussen, Kränzen und dergleichen gebunden,
-    - – Futtermittel, Silagesäuren, Streumittel, Düngemittel und Pflanzenschutzstoffe,
-    - – Medikamente,
-    - – Zeitungen, Zeitschriften, Bücher und andere Druckerzeugnisse in dem vom Bundesrat zu bestimmenden Ausmass;
-  - 2. 2,0 Prozent auf den Leistungen der Radio- und Fernsehanstalten mit Ausnahme derjenigen mit gewerblichem Charakter;
-  - 3. 6,5 Prozent auf den Lieferungen und der Einfuhr anderer Gegenstände sowie auf allen übrigen der Steuer unterstellten Leistungen.
-- f. Die Steuer wird vom Entgelt berechnet; beim Fehlen eines Entgelts sowie bei der Einfuhr ist der Wert des Gegenstandes oder der Dienstleistung massgebend.
-- g. Die Steuer schuldet:
-  - 1. der Steuerpflichtige, der einen steuerbaren Umsatz bewirkt;
-  - 2. der Empfänger von Dienstleistungen, die aus dem Ausland bezogen werden, sofern deren Gesamtbetrag jährlich 10 000 Franken übersteigt;
-  - 3. der Zollzahlungs- oder Zollmeldepflichtige, der einen Gegenstand einführt.
-- h. Der Steuerpflichtige schuldet die Steuer auf seinem steuerbaren Umsatz; verwendet er die ihm gelieferten Gegenstände und die ihm erbrachten Dienstleistungen für steuerbare Umsätze im In- oder Ausland, so kann er in seiner Steuerabrechnung von der von ihm geschuldeten Steuer als Vorsteuer abziehen:
-  - 1. die von anderen Steuerpflichtigen auf ihn überwälzte und
-  - 2. die auf der Einfuhr von Gegenständen oder auf dem Bezug von Dienstleistungen aus dem Ausland entrichtete Steuer;
-  - 3. 2,0 Prozent des Preises der Urprodukte, die er von nicht steuerpflichtigen Unternehmen nach Buchstabe d Ziffer 3 bezogen hat.
-- Für Ausgaben, die keinen geschäftlichen Charakter haben, besteht kein Vorsteuerabzugsrecht.
-- i. Über die Steuer und die Vorsteuer wird in der Regel vierteljährlich abgerechnet.
-- k. Für die Umsatzbesteuerung von Münz- und Feingold sowie von Gegenständen, die bereits einer fiskalischen Sonderbelastung unterliegen, können abweichende Bestimmungen erlassen werden.
-- l. Vereinfachungen können angeordnet werden, wenn sich daraus weder auf die Steuereinnahmen noch auf die Wettbewerbsverhältnisse in wesentlichem Ausmass Auswirkungen ergeben und sofern dadurch die Steuerabrechnung für andere Steuerpflichtige nicht übermässig erschwert wird.
-- m. Steuerhinterziehung und Steuergefährdung werden analog dem übrigen Steuerstrafrecht des Bundes bestraft.
-- n. Die in Artikel 7 des Bundesgesetzes vom 22. März 1974[^art_196-5] über das Verwaltungsstrafrecht für die Strafbarkeit der Geschäftsbetriebe vorgesehene Sonderordnung kann auch auf Fälle angewendet werden, in denen eine Busse von mehr als 5000 Franken in Betracht kommt.
-
-<sup>2</sup> Während der ersten fünf Jahre nach Einführung der Mehrwertsteuer werden pro Jahr 5 Prozent des Ertrages dieser Steuer für die Prämienverbilligung in der Krankenversicherung zu Gunsten unterer Einkommensschichten verwendet. Die Bundesversammlung beschliesst, wie dieser zweckgebundene Anteil der Mehrwertsteuer nach Ablauf dieser Frist weiterzuverwenden ist.
-
-<sup>3</sup> Für bestimmte im Inland erbrachte Tourismusleistungen kann der Bund im Gesetz einen tieferen Satz der Mehrwertsteuer festlegen, sofern diese Dienstleistungen in erheblichem Ausmass durch Ausländer konsumiert werden und die Wettbewerbsfähigkeit es erfordert[^art_196-6].
-
-<sup>4</sup> Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2006 befristet.
+Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2020 befristet.
 
 15\. Übergangsbestimmung zu Art. 131 (Biersteuer)
 
@@ -2039,10 +2012,11 @@ Bis zur Neuordnung des Finanzausgleichs unter den Kantonen beträgt der Kantonsa
 
 [^art_196-1]: Angenommen in der Volksabstimmung vom 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
 [^art_196-2]: SR 741.01
-[^art_196-3]: SR 822.11
-[^art_196-4]: Es handelt sich um Art. 126 in der Fassung vom 18. April 1999.
-[^art_196-5]: SR 313.0
-[^art_196-6]: Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 2 des BG vom 2. Sept. 1999 über die Mehrwertsteuer (SR 641.20). Danach beträgt der Sondersatz für Beherbergungsleistungen ab 1. Jan. 2001 3,6 % und gilt bis zum 31. Dez. 2006.
+[^art_196-3]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_196-4]: SR 822.11
+[^art_196-5]: Es handelt sich um Art. 126 in der Fassung vom 18. April 1999.
+[^art_196-6]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_196-7]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
 
 #### Art. 197[^art_197-1] Übergangsbestimmungen nach Annahme der Bundesverfassung <br>vom 18. April 1999
 
@@ -2066,7 +2040,7 @@ Datum des Inkrafttretens: 1. Januar 2000[^art_197-4]
 [^art_197-3]: Angenommen in der Volksabstimmung vom 27. Nov. 2005 (BB vom 17. Juni 2005, BRB vom 19. Jan. 2006 – AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061). Die Ziff. 2–6 sind reserviert für die UeB zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), angenommen in der Volksabstimmung vom 28. Nov. 2004.
 [^art_197-4]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
 
-### Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
+#### Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 
 II
 
@@ -2161,7 +2135,7 @@ Allgemeine Volksinitiative 139*a*
 Allgemeinverbindlicherklärung
 
 - – von Gesamtarbeitsverträgen 110
-- – von interkantonalen Verträgen 48a
+- – von interkantonalen Verträgen 48*a*
 - – von Rahmenmietverträgen 109
 
 Alpen
@@ -2192,7 +2166,6 @@ Amtssprachen
 
 - – des Bundes 70
 - – der Kantone 70
-- – Vertretung am Bundesgericht 188
 
 Änderung
 
@@ -2461,7 +2434,7 @@ Betagte 108
 
 Betäubungsmittel 118
 
-Beteiligungspflicht an interkantonalen Verträgen 48a
+Beteiligungspflicht an interkantonalen Verträgen 48*a*
 
 Betreuung 12
 
@@ -2525,6 +2498,10 @@ Bundesgericht
 
 - – allgemein 188–191
 - – als einzige Instanz 32
+- – massgebendes Recht 190
+- – Stellung 188
+- – Zugang 191
+- – Zuständigkeiten 189
 
 Bundesgesetz
 
@@ -2557,7 +2534,7 @@ Bundesrecht
 - – Durchführung und Einhaltung 186
 - – Vorrang 49
 
-<br>Bundesrichter, Bundesrichterinnen
+Bundesrichter, Bundesrichterinnen
 
 - – Amtsdauer 145
 - – Unvereinbarkeiten 144
@@ -3035,7 +3012,7 @@ Gestaltungsfreiheit der Kantone 46
 
 Gesundheit 41, 118–120a
 
-Getränke, alkoholische 105, 131, 196 <br>Ziff. 14, Ziff. 15, Ziff. II
+Getränke, alkoholische 105, 131, 196 <br>Ziff. 15, Ziff. II
 
 Gewährleistung von Kantonsverfassungen durch den Bund 51, 172
 
@@ -3316,9 +3293,9 @@ Konzession für Spielbanken 106, 196 Ziff. 8
 
 Koordination
 
+- – der Forschung 64
 - – im Hochschulwesen 63*a*
 - – im Schulwesen 62
-- – der Forschung 64
 
 Korporationen 37
 
@@ -3334,7 +3311,7 @@ Kosten
 Krankenversicherung
 
 - – allgemein 117
-- – Prämienverbilligung 196 Ziff. 14
+- – Prämienverbilligung 130
 
 Krankheit
 
@@ -3425,7 +3402,7 @@ Lohn 8
 
 Lotteriegewinne 106, 132, 196 Ziff. 8
 
-Lotterien 106, 196 Ziff. 8, 14
+Lotterien 106, 196 Ziff. 8
 
 Luftfahrt 87
 
@@ -3667,7 +3644,7 @@ Postwesen 92
 
 Postverkehr 13
 
-Prämienverbilligung 196 Ziff. 14
+Prämienverbilligung 130
 
 Preisbildung 96
 
@@ -3774,6 +3751,8 @@ Rechtsschutz in der Verwaltung 177
 
 Rechtsstaatlichkeit 5
 
+Rechtsweggarantie 29*a*
+
 Redaktionsgeheimnis 17
 
 Referendum
@@ -3814,7 +3793,10 @@ Richter, Richterin
 - – des Bundesgerichts, Wahl 168
 - – des Bundesgerichts, Unvereinbarkeiten 144
 
-Richterliche Behörden 191a
+Richterliche Behörden
+
+- – des Bundes 188–191*a*
+- – der Kantone 191*b*
 
 Rohrleitungsanlagen 91
 
@@ -3896,7 +3878,7 @@ Schwyz 1
 
 Seilbahnen 87
 
-Selbständigerwerbende 113
+Selbstständigerwerbende 113, 114
 
 Selbsthilfe der Landwirtschaft 104
 
@@ -4113,8 +4095,6 @@ Totalrevision der Bundesverfassung
 
 Töten von Tieren 80
 
-Tourismusleistungen 196 Ziff. 14
-
 Träger des gemeinnützigen Wohnungsbaus 108
 
 Transitverkehr, alpenquerender 84, 196 Ziff. 1
@@ -4175,7 +4155,7 @@ Unabhängigkeit (Präambel), 2, 54, 173, 185
 
 Unabhängigkeit
 
-- – richterliche 30
+- – richterliche 30, 191*c*
 - – von Radio und Fernsehen 93
 
 Uneinigkeit der Räte 140, 156
@@ -4319,7 +4299,7 @@ Verträge
 
 - – der Kantone mit dem Ausland 56, 172, 186
 - – völkerrechtliche 140, 141, 141*a,* 147, 166, 184, 189, 191
-- – zwischen Kantonen 48, 48a, 172, 186, 189
+- – zwischen Kantonen 48, 48*a*, 172, 186, 189
 
 Vertretung der Schweiz nach aussen 184
 
@@ -4423,7 +4403,7 @@ Warenverkehr, grenzüberschreitender 133
 
 Wartefrist 39
 
-Wasser 76, 196 Ziff. 14
+Wasser 76
 
 Wasserbau 76
 
@@ -4448,8 +4428,6 @@ Wettbewerb
 - – Grundsatz 94
 - – unlauterer 96, 97
 - – Beschränkungen 96
-
-Wettbewerbsneutralität 196 Ziff. 14
 
 Wettbewerbspolitik 96
 
