@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20060101/it"
-version_date: "2006-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 27 dicembre 2005)
+del 10 dicembre 1907 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -23,16 +23,16 @@ visto l’articolo 64 della Costituzione federale[^preamble-1];[^preamble-2] <br
 
 decreta:
 
-Codice civile svizzero
-
 [^preamble-1]: RU 24 233, 27 263 e CS 2 3 ? [CS 1 3]. A questa disposizione corrisponde ora l’art. 122 della Cost. federale del 18 apr. 1999 (RS 101).
 [^preamble-2]: Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RS 272).
 
-## Titolo preliminare
+## Codice civile svizzero
 
-### A. Applicazione <br>del diritto
+### Titolo preliminare
 
-#### Art. 1
+#### A. Applicazione <br>del diritto
+
+##### Art. 1
 
 <sup>1</sup> La legge si applica a tutte le questioni giuridiche alle quali può riferirsi la lettera od il senso di una sua disposizione.
 
@@ -40,75 +40,75 @@ Codice civile svizzero
 
 <sup>3</sup> Egli si attiene alla dottrina ed alla giurisprudenza più autorevoli.
 
-### B. Limiti dei <br>rapporti giuridici
+#### B. Limiti dei <br>rapporti giuridici
 
-#### I. Osservanza <br>della buona fede
+##### I. Osservanza <br>della buona fede
 
-##### Art. 2
+###### Art. 2
 
 <sup>1</sup> Ognuno è tenuto ad agire secondo la buona fede così nell’esercizio dei propri diritti come nell’adempimento dei propri obblighi.
 
 <sup>2</sup> Il manifesto abuso del proprio diritto non è protetto dalla legge.
 
-#### II. Effetti della <br>buona fede
+##### II. Effetti della <br>buona fede
 
-##### Art. 3
+###### Art. 3
 
 <sup>1</sup> Quando la legge fa dipendere un effetto giuridico dalla buona fede di una persona, la buona fede si presume.
 
 <sup>2</sup> Nessuno può invocare la propria buona fede quando questa sia incompatibile con l’attenzione che le circostanze permettevano di esigere da lui.
 
-#### III. Apprezzamento del <br>giudice
+##### III. Apprezzamento del <br>giudice
 
-##### Art. 4
+###### Art. 4
 
 <sup>1</sup> Il giudice è tenuto a decidere secondo il diritto e l’equità quando la legge si rimette al suo prudente criterio o fa dipendere la decisione dall’apprezzamento delle circostanze, o da motivi gravi.
 
-### C. Rapporti col diritto cantonale
+#### C. Rapporti col diritto cantonale
 
-#### I. Diritto civile dei Cantoni ed uso locale
+##### I. Diritto civile dei Cantoni ed uso locale
 
-##### Art. 5
+###### Art. 5
 
 <sup>1</sup> I Cantoni sono autorizzati ad emanare ed abrogare disposizioni di diritto civile nelle materie riservate al diritto cantonale.
 
 <sup>2</sup> Quando la legge si riferisce all’uso od all’uso locale, il diritto cantonale finora esistente vale come espressione dei medesimi, in quanto non sia provato un uso che vi deroghi.
 
-#### II. Diritto <br>pubblico cantonale
+##### II. Diritto <br>pubblico cantonale
 
-##### Art. 6
+###### Art. 6
 
 <sup>1</sup> Il diritto civile federale non limita le competenze di diritto pubblico dei Cantoni.
 
 <sup>2</sup> I Cantoni possono, nei limiti della loro sovranità, interdire o limitare il commercio di determinate cose o dichiarare nulli i rapporti contrattuali relativi alle medesime.
 
-### D. Disposizioni generali del Codice delle obbligazioni
+#### D. Disposizioni generali del Codice delle obbligazioni
 
-#### Art. 7
+##### Art. 7
 
 Le disposizioni generali del Codice delle obbligazioni[^art_7-1] relative alla conclusione, all’adempimento ed alla risoluzione dei contratti sono applicabili anche ad altri rapporti di diritto civile.
 
 [^art_7-1]: RS 220
 
-### E. Prove
+#### E. Prove
 
-#### I. Onere della prova
+##### I. Onere della prova
 
-##### Art. 8
+###### Art. 8
 
 Ove la legge non disponga altrimenti, chi vuol dedurre il suo diritto da una circostanza di fatto da lui asserita, deve fornirne la prova.
 
-#### II. Prova dei documenti <br>pubblici
+##### II. Prova dei documenti <br>pubblici
 
-##### Art. 9
+###### Art. 9
 
 <sup>1</sup> I registri pubblici ed i pubblici documenti fanno piena prova dei fatti che attestano, finché non sia dimostrata l’inesattezza del loro contenuto.
 
 <sup>2</sup> Questa prova non è soggetta ad alcuna forma speciale.
 
-#### III. Disposizioni circa le prove
+##### III. Disposizioni circa le prove
 
-##### Art. 10
+###### Art. 10
 
 Se il diritto federale non fa dipendere la validità di un negozio giuridico dall’osservanza di una forma speciale, il diritto cantonale non può prescrivere una forma speciale neppure per la prova del medesimo.
 
@@ -204,13 +204,13 @@ Gli atti di chi è incapace di discernimento non producono alcun effetto giuridi
 
 ###### 2. Affinità
 
-###### Art. 21
+###### Art. 21[^art_21-1]
 
-<sup>1</sup> Chi è parente di una persona è affine nella stessa linea e nello stesso grado col coniuge di questa.[^art_21-1]
+<sup>1</sup> Chi è parente di una persona è affine nella stessa linea e nello stesso grado con il coniuge o il partner registrato di questa.
 
-<sup>2</sup> L’affinità non cessa con lo scioglimento del matrimonio da cui deriva.
+<sup>2</sup> L’affinità non cessa con lo scioglimento del matrimonio o dell’unione domestica registrata da cui deriva.
 
-[^art_21-1]: Nuovo testo giusta il n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653 2663; FF 1971 II 85).
+[^art_21-1]: Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
 ###### V. Cittadinanza e domicilio
 
@@ -3151,9 +3151,10 @@ L’azione deve essere proposta entro sei mesi dal momento in cui fu conosciuto 
 
 <sup>3</sup> Il Consiglio federale emana le norme esecutive e disciplina il concorso dell’autorità cantonale competente in materia di collocamento in vista d’adozione, nell’accertamento delle condizioni per l’autorizzazione e nella vigilanza.
 
-<sup>4</sup> Le decisioni dell’autorità di vigilanza possono essere impugnate con ricorso alla Commissione di ricorso in materia di collocamento in vista d’adozione.
+<sup>4</sup> …[^art_269c-2]
 
 [^art_269c-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (FF 1971 II 85). Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
+[^art_269c-2]: Abrogato dal n. 15 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32).
 
 #### Titolo ottavo: Degli effetti della filiazione[^titolo_ottavo_degli_effetti_della_filiaz-1]
 
@@ -3944,9 +3945,10 @@ Cessando l’autorità o l’amministrazione parentale, i genitori devono conseg
 
 <sup>1</sup> Chi vive in condizioni agiate è tenuto a soccorrere i parenti in linea ascendente e discendente quando senza di ciò essi cadessero nel bisogno.
 
-<sup>2</sup> È fatto salvo l’obbligo di mantenimento dei genitori e del coniuge.
+<sup>2</sup> È fatto salvo l’obbligo di mantenimento dei genitori e del coniuge o del partner registrato.[^art_328-2]
 
 [^art_328-1]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118 1142; FF 1996 I 1).
+[^art_328-2]: Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
 ###### B. Oggetto <br>e modo <br>dell’azione
 
@@ -5247,17 +5249,18 @@ Il diritto di successione dei parenti cessa con la stirpe degli avi.
 
 [^art_461-1]: Abrogato dal n. I 2 della LF del 25 giu. 1976 (RU 1977 237; FF 1974 II 1).
 
-##### B. Coniuge <br>superstite
+##### B. Coniuge <br>superstite e <br>partner registrato superstite
 
 ###### Art. 462[^art_462-1]
 
-Il coniuge superstite riceve:
+Il coniuge superstite o il partner registrato superstite riceve:[^art_462-2]
 
 - 1. in concorso con i discendenti, la metà della successione;
 - 2. in concorso con eredi della stirpe dei genitori, tre quarti della successione;
 - 3. se non vi sono né discendenti né eredi della stirpe dei genitori, l’intera successione.
 
 [^art_462-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_462-2]: Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
 ##### C. Figlio <br>adottivo
 
@@ -5311,9 +5314,11 @@ Per concludere un contratto successorio il disponente deve essere maggiorenne.
 
 ###### Art. 470
 
-<sup>1</sup> Chi muore lasciando discendenti, genitori od il coniuge può disporre per causa di morte della parte dei suoi beni eccedente la loro porzione legittima.
+<sup>1</sup> Chi muore lasciando discendenti, genitori, il coniuge o il partner registrato può disporre per causa di morte della parte dei suoi beni eccedente la loro porzione legittima.[^art_470-1]
 
 <sup>2</sup> Chi non lascia eredi in questi gradi può disporre per causa di morte di tutti i suoi beni.
+
+[^art_470-1]: Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
 ###### II. Porzione legittima
 
@@ -5323,9 +5328,10 @@ La porzione legittima è:
 
 - 1. di tre quarti della quota ereditaria per i discendenti;
 - 2. della metà per ciascuno dei genitori;
-- 3. della metà per il coniuge superstite.
+- 3. [^art_471-2] della metà per il coniuge superstite o il partner registrato superstite.
 
 [^art_471-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_471-2]: Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
 ###### III. Riserva del diritto cantonale
 
@@ -6687,7 +6693,10 @@ Gli eredi, che al tempo dell’aperta successione ricevevano il loro manteniment
 
 <sup>3</sup> Questi diritti del coniuge superstite non si estendono ai locali di cui un discendente ha bisogno per continuare la professione od impresa esercitatavi dal defunto; sono salve le disposizioni del diritto successorio rurale.
 
+<sup>4</sup> Il presente articolo si applica per analogia ai partner registrati.[^art_612a-2]
+
 [^art_612a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. l; FF 1979 II 1119).
+[^art_612a-2]: Introdotto dal n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
 ###### D. Oggetti <br>particolari
 

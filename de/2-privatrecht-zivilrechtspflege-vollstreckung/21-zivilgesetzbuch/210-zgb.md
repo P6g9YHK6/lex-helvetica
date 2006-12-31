@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20060101/de"
-version_date: "2006-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 27. Dezember 2005)
+vom 10. Dezember 1907 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -23,18 +23,18 @@ gestützt auf Artikel 64 der Bundesverfassung[^preamble-1],[^preamble-2] <br>nac
 
 beschliesst:
 
-Schweizerisches Zivilgesetzbuch
-
 [^preface-1]: ¶ AS 24 233, 27 207 und BS 2 3
 [^preamble-1]: [BS 1 3]. Dieser Bestimmung entspricht Artikel 122 der Bundesverfassung vom 18. April 1999 (SR 101).
 [^preamble-2]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
 [^preamble-3]: BBl 1904 IV 1, 1907 VI 367
 
-## Einleitung
+## Schweizerisches Zivilgesetzbuch
 
-### A. Anwendung <br>des Rechts
+### Einleitung
 
-#### Art. 1
+#### A. Anwendung <br>des Rechts
+
+##### Art. 1
 
 <sup>1</sup> Das Gesetz findet auf alle Rechtsfragen Anwendung, für die es nach Wortlaut oder Auslegung eine Bestimmung enthält.
 
@@ -44,75 +44,75 @@ Schweizerisches Zivilgesetzbuch
 
 [^art_1-1]: Ausdruck gemäss Ziff. I 1 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
-### B. Inhalt <br>der Rechtsverhältnisse
+#### B. Inhalt <br>der Rechtsverhältnisse
 
-#### I. Handeln <br>nach Treu und Glauben
+##### I. Handeln <br>nach Treu und Glauben
 
-##### Art. 2
+###### Art. 2
 
 <sup>1</sup> Jedermann hat in der Ausübung seiner Rechte und in der Erfüllung seiner Pflichten nach Treu und Glauben zu handeln.
 
 <sup>2</sup> Der offenbare Missbrauch eines Rechtes findet keinen Rechtsschutz.
 
-#### II. Guter Glaube
+##### II. Guter Glaube
 
-##### Art. 3
+###### Art. 3
 
 <sup>1</sup> Wo das Gesetz eine Rechtswirkung an den guten Glauben einer Person geknüpft hat, ist dessen Dasein zu vermuten.
 
 <sup>2</sup> Wer bei der Aufmerksamkeit, wie sie nach den Umständen von ihm verlangt werden darf, nicht gutgläubig sein konnte, ist nicht berechtigt, sich auf den guten Glauben zu berufen.
 
-#### III. Gerichtliches Ermessen
+##### III. Gerichtliches Ermessen
 
-##### Art. 4
+###### Art. 4
 
 Wo das Gesetz das Gericht auf sein Ermessen oder auf die Würdigung der Umstände oder auf wichtige Gründe verweist, hat es seine Entscheidung nach Recht und Billigkeit zu treffen.
 
-#### C. Verhältnis <br>zu den <br>Kantonen
+##### C. Verhältnis <br>zu den <br>Kantonen
 
-#### I. Kantonales <br>Zivilrecht und Ortsübung
+##### I. Kantonales <br>Zivilrecht und Ortsübung
 
-##### Art. 5
+###### Art. 5
 
 <sup>1</sup> Soweit das Bundesrecht die Geltung kantonalen Rechtes vorbehält, sind die Kantone befugt, zivilrechtliche Bestimmungen aufzustellen oder aufzuheben.
 
 <sup>2</sup> Wo das Gesetz auf die Übung oder den Ortsgebrauch verweist, gilt das bisherige kantonale Recht als deren Ausdruck, solange nicht eine abweichende Übung nachgewiesen ist.
 
-#### II. Öffentliches Recht der <br>Kantone
+##### II. Öffentliches Recht der <br>Kantone
 
-##### Art. 6
+###### Art. 6
 
 <sup>1</sup> Die Kantone werden in ihren öffentlich-rechtlichen Befugnissen durch das Bundeszivilrecht nicht beschränkt.
 
 <sup>2</sup> Sie können in den Schranken ihrer Hoheit den Verkehr mit gewissen Arten von Sachen beschränken oder untersagen oder die Rechtsgeschäfte über solche Sachen als ungültig bezeichnen.
 
-### D. Allgemeine <br>Bestimmungen <br>des Obligationenrechtes
+#### D. Allgemeine <br>Bestimmungen <br>des Obligationenrechtes
 
-#### Art. 7
+##### Art. 7
 
 Die allgemeinen Bestimmungen des Obligationenrechtes[^art_7-1] über die Entstehung, Erfüllung und Aufhebung der Verträge finden auch Anwendung auf andere zivilrechtliche Verhältnisse.
 
 [^art_7-1]: SR 220
 
-### E. Beweisregeln
+#### E. Beweisregeln
 
-#### I. Beweislast
+##### I. Beweislast
 
-##### Art. 8
+###### Art. 8
 
 Wo das Gesetz es nicht anders bestimmt, hat derjenige das Vorhandensein einer behaupteten Tatsache zu beweisen, der aus ihr Rechte ableitet.
 
-#### II. Beweis mit <br>öffentlicher <br>Urkunde
+##### II. Beweis mit <br>öffentlicher <br>Urkunde
 
-##### Art. 9
+###### Art. 9
 
 <sup>1</sup> Öffentliche Register und öffentliche Urkunden erbringen für die durch sie bezeugten Tatsachen vollen Beweis, solange nicht die Unrichtigkeit ihres Inhaltes nachgewiesen ist.
 
 <sup>2</sup> Dieser Nachweis ist an keine besondere Form gebunden.
 
-#### III. Beweisvorschriften
+##### III. Beweisvorschriften
 
-##### Art. 10
+###### Art. 10
 
 Wo das Bundesrecht für die Gültigkeit eines Rechtsgeschäftes keine besondere Form vorsieht, darf das kantonale Recht auch für die Beweisbarkeit des Rechtsgeschäftes eine solche nicht vorschreiben.
 
@@ -206,13 +206,13 @@ Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen d
 
 ###### 2. Schwägerschaft
 
-###### Art. 21
+###### Art. 21[^art_21-1]
 
-<sup>1</sup> Wer mit einer Person verwandt[^art_21-1] ist, ist mit deren Ehegatten in der gleichen Linie und in dem gleichen Grade verschwägert.
+<sup>1</sup> Wer mit einer Person verwandt ist, ist mit deren Ehegatten, deren eingetragener Partnerin oder deren eingetragenem Partner in der gleichen Linie und in dem gleichen Grade verschwägert.
 
-<sup>2</sup> Die Schwägerschaft wird durch die Auflösung der Ehe, die sie begründet hat, nicht aufgehoben.
+<sup>2</sup> Die Schwägerschaft wird durch die Auflösung der Ehe oder der eingetragenen Partnerschaft, die sie begründet hat, nicht aufgehoben.
 
-[^art_21-1]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
+[^art_21-1]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 ###### V. Heimat und Wohnsitz
 
@@ -265,7 +265,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 ##### B. Schutz der <br>Persönlichkeit
 
-###### I. Vor über- <br>mässiger <br>Bindung
+###### I. Vor übermässiger Bindung
 
 ###### Art. 27
 
@@ -937,7 +937,7 @@ Für die Verbindlichkeiten des Vereins haftet das Vereinsvermögen. Es haftet au
 
 ##### D. Auflösung
 
-###### I. Auflösungs- <br>arten
+###### I. Auflösungsarten
 
 ###### 1. Vereinsbeschluss
 
@@ -1886,7 +1886,7 @@ Die Ehegatten bestimmen gemeinsam die eheliche Wohnung.
 
 <sup>2</sup> Bei der Festsetzung des Betrages sind eigene Einkünfte des berechtigten Ehegatten und eine verantwortungsbewusste Vorsorge für Familie, Beruf oder Gewerbe zu berücksichtigen.
 
-###### III. Ausser- <br>ordentliche <br>Beiträge eines Ehegatten
+###### III. Ausserordentliche <br>Beiträge eines Ehegatten
 
 ###### Art. 165
 
@@ -1943,7 +1943,7 @@ Jeder Ehegatte kann mit dem andern oder mit Dritten Rechtsgeschäfte abschliesse
 
 ##### K. Schutz <br>der ehelichen Gemeinschaft
 
-###### I. Beratungs- <br>stellen
+###### I. Beratungsstellen
 
 ###### Art. 171
 
@@ -2071,7 +2071,7 @@ Die Ehegatten unterstehen den Vorschriften über die Errungenschaftsbeteiligung,
 
 Der Ehevertrag muss öffentlich beurkundet und von den vertragschliessenden Personen sowie gegebenenfalls vom gesetzlichen Vertreter unterzeichnet werden.
 
-###### C. Ausser- <br>ordentlicher <br>Güterstand
+###### C. Ausserordentlicher <br>Güterstand
 
 ###### I. Auf Begehren eines Ehegatten
 
@@ -2540,7 +2540,7 @@ Jeder Ehegatte haftet mit seinem Eigengut und dem Gesamtgut:
 - 3. für Schulden, für die auch der andere Ehegatte persönlich einzustehen hat;
 - 4. für Schulden, bei welchen die Ehegatten mit dem Dritten vereinbart haben, dass das Gesamtgut neben dem Eigengut des Schuldners haftet.
 
-###### II. Eigen- <br>schulden
+###### II. Eigenschulden
 
 ###### Art. 234
 
@@ -3156,9 +3156,10 @@ Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in
 
 <sup>3</sup> Der Bundesrat erlässt die Ausführungsbestimmungen und regelt die Mitwirkung der für die Aufnahme von Kindern zum Zweck späterer Adoption zuständigen kantonalen Behörde bei der Abklärung der Bewilligungsvoraussetzungen und bei der Aufsicht.
 
-<sup>4</sup> Verfügungen der Aufsichtsbehörde können mit Beschwerde bei der Rekurskommission für die Adoptionsvermittlung angefochten werden.
+<sup>4</sup> …[^art_269c-2]
 
 [^art_269c-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31).
+[^art_269c-2]: Aufgehoben durch Anhang Ziff. 15 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 #### Achter Titel: Die Wirkungen des Kindesverhältnisses[^achter_titel_die_wirkungen_des_kindesver-1]
 
@@ -3944,15 +3945,16 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 ##### Erster Abschnitt: Die Unterstützungspflicht
 
-###### A. Unter- <br>stützungspflichtige
+###### A. Unterstützungspflichtige
 
 ###### Art. 328[^art_328-1]
 
 <sup>1</sup> Wer in günstigen Verhältnissen lebt, ist verpflichtet, Verwandte in auf- und absteigender Linie zu unterstützen, die ohne diesen Beistand in Not geraten würden.
 
-<sup>2</sup> Die Unterhaltspflicht der Eltern und des Ehegatten bleibt vorbehalten.
+<sup>2</sup> Die Unterhaltspflicht der Eltern und des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners bleibt vorbehalten.[^art_328-2]
 
 [^art_328-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
+[^art_328-2]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 ###### B. Umfang <br>und Geltendmachung des Anspruches
 
@@ -4667,7 +4669,7 @@ Wertschriften, Kostbarkeiten, wichtige Dokumente u. dgl. sind, soweit es die Ver
 
 <sup>2</sup> Unterlässt der Vormund diese Anlage länger als einen Monat, so wird er selbst zinspflichtig.
 
-###### 2. Umwandlung von Kapital- <br>anlagen
+###### 2. Umwandlung von Kapitalanlagen
 
 ###### Art. 402
 
@@ -5245,17 +5247,17 @@ Mit dem Stamm der Grosseltern hört die Erbberechtigung der Verwandten auf.
 
 [^art_461-1]: Aufgehoben durch Ziff. I 2 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1).
 
-##### B. Überlebender Ehegatte
+##### B. Überlebende <br>Ehegatten und überlebende <br>eingetragene <br>Partnerinnen <br>oder Partner
 
 ###### Art. 462[^art_462-1]
 
-Der überlebende Ehegatte erhält:
+Überlebende Ehegatten und überlebende eingetragene Partnerinnen oder Partner erhalten:
 
-- 1. wenn er mit Nachkommen zu teilen hat, die Hälfte der Erbschaft;
-- 2. wenn er mit Erben des elterlichen Stammes zu teilen hat, drei Viertel der Erbschaft;
+- 1. wenn sie mit Nachkommen zu teilen haben, die Hälfte der Erbschaft;
+- 2. wenn sie mit Erben des elterlichen Stammes zu teilen haben, drei Viertel der Erbschaft;
 - 3. wenn auch keine Erben des elterlichen Stammes vorhanden sind, die ganze Erbschaft.
 
-[^art_462-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_462-1]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 ##### C. ...
 
@@ -5309,11 +5311,11 @@ Zur Abschliessung eines Erbvertrages bedarf der Erblasser der Mündigkeit.
 
 ###### Art. 470
 
-<sup>1</sup> Wer Nachkommen, Eltern oder den Ehegatten als seine nächsten Erben hinterlässt, kann bis zu deren Pflichtteil über sein Vermögen von Todes wegen verfügen.[^art_470-1]
+<sup>1</sup> Wer Nachkommen, Eltern, den Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner hinterlässt, kann bis zu deren Pflichtteil über sein Vermögen von Todes wegen verfügen.[^art_470-1]
 
 <sup>2</sup> Wer keine der genannten Erben hinterlässt, kann über sein ganzes Vermögen von Todes wegen verfügen.
 
-[^art_470-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_470-1]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 ###### II. Pflichtteil
 
@@ -5323,9 +5325,10 @@ Der Pflichtteil beträgt:
 
 - 1. für einen Nachkommen drei Viertel des gesetzlichen Erbanspruches;
 - 2. für jedes der Eltern die Hälfte;
-- 3. für den überlebenden Ehegatten die Hälfte.
+- 3. [^art_471-2] für den überlebenden Ehegatten, die eingetragene Partnerin oder den eingetragenen Partner die Hälfte.
 
 [^art_471-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_471-2]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 ###### III. ...
 
@@ -6691,7 +6694,10 @@ Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterha
 
 <sup>3</sup> An Räumlichkeiten, in denen der Erblasser einen Beruf ausübte oder ein Gewerbe betrieb und die ein Nachkomme zu dessen Weiterführung benötigt, kann der überlebende Ehegatte diese Rechte nicht beanspruchen; die Vorschriften des bäuerlichen Erbrechts bleiben vorbehalten.
 
+<sup>4</sup> Die gleiche Regelung gilt bei eingetragener Partnerschaft sinngemäss.[^art_612a-2]
+
 [^art_612a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_612a-2]: Eingefügt durch Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 ###### D. Besondere Gegenstände
 
@@ -11557,8 +11563,8 @@ Das Bundesgesetz vom 11. April 1889[^art_58-2] über Schuldbetreibung und Konkur
 [^art_60-1]: Fassung gemäss Ziff. I des UeB OR, in Kraft seit 1. Jan. 1912 (SR 220).
 [^art_60-2]: [AS 1 506]
 [^art_60-3]: [AS 5 556]
-[^art_60-4]: [AS 5 635, 11 490; SR 221.229.1 Art. 103 Abs. 1]
-[^art_60-5]: [AS 5 635, 11 490]
+[^art_60-4]: [AS 5 635, 11 490; BS 2 784 Art. 103 Abs. 1]
+[^art_60-5]: [AS 5 635, 11 490; BS 2 784 Art. 103 Abs. 1]
 
 #### M. Schlussbestimmung
 
