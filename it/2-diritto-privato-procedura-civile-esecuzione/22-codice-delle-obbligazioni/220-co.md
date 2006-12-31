@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20060401/it"
-version_date: "2006-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20070101/it"
+version_date: "2007-01-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -19,7 +19,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 28 marzo 2006)
+del 30 marzo 1911 (Stato 4 luglio 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -27,9 +27,9 @@ visto i messaggi del Consiglio federale del 3 marzo 1905 e del 1° giugno 1909,
 
 decreta:
 
-Codice delle obbligazioni
-
 [^preface-1]: ¶ RU 27 377 e CS 2 193
+
+## Codice delle obbligazioni
 
 ## Parte prima: Disposizioni generali
 
@@ -1277,7 +1277,7 @@ Un credito può essere mediante convenzione annullato in tutto od in parte senza
 
 <sup>2</sup> Nei contratti bilaterali il debitore così liberato è tenuto di restituire, secondo le norme dell’indebito arricchimento, la controprestazione già ricevuta e non può più chiedere quanto gli sarebbe ancora dovuto.
 
-<sup>3</sup> Sono eccettuati i casi in cui per disposizione di legge o secondo il tenore del contratto il rischio è passato a carico del creditore prima ell’adempimento.
+<sup>3</sup> Sono eccettuati i casi in cui per disposizione di legge o secondo il tenore del contratto il rischio è passato a carico del creditore prima dell’adempimento.
 
 #### F. <br>Compensazione
 
@@ -1410,7 +1410,8 @@ Prescritto il credito principale, sono insieme prescritti gli interessi e le alt
 - 1. [^art_134-1] per i crediti dei figli contro i genitori durante l’esercizio dell’autorità parentale;
 - 2. per i crediti dei tutelati contro il tutore e le autorità di tutela durante la tutela;
 - 3. per i crediti dei coniugi fra loro durante il matrimonio;
-- 4. [^art_134-2] per i crediti contro il datore di lavoro dei lavoratori che vivono nella sua economia domestica, durante il tempo del rapporto di lavoro;
+- 3bis. [^art_134-2] per i crediti fra i partner durante l’unione domestica registrata;
+- 4. [^art_134-3] per i crediti contro il datore di lavoro dei lavoratori che vivono nella sua economia domestica, durante il tempo del rapporto di lavoro;
 - 5. finché il debitore abbia l’usufrutto del credito;
 - 6. finché sia impossibile di promuovere l’azione davanti un tribunale svizzero.
 
@@ -1419,7 +1420,8 @@ Prescritto il credito principale, sono insieme prescritti gli interessi e le alt
 <sup>3</sup> Sono riservate le disposizioni speciali delle leggi sull’esecuzione e sul fallimento.
 
 [^art_134-1]: Nuovo testo giusta il n. 2 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118 1142; FF 1996 I 1).
-[^art_134-2]: Nuovo testo giusta il n. II art. 1 n. 5 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (in fine al presente Codice, disp. fin. e trans. tit. X).
+[^art_134-2]: Introdotto dal n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+[^art_134-3]: Nuovo testo giusta il n. II art. 1 n. 5 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (in fine al presente Codice, disp. fin. e trans. tit. X).
 
 ##### IV. Interruzione della <br>prescrizione
 
@@ -3196,11 +3198,17 @@ Il conduttore di una cosa mobile destinata al suo uso privato e locata dal locat
 
 <sup>2</sup> Il coniuge che non può ottenere questo consenso, o cui il consenso è negato senza valido motivo, può ricorrere al giudice.
 
+<sup>3</sup> Il presente articolo si applica per analogia ai partner registrati.[^art_266m-1]
+
+[^art_266m-1]: Introdotto dal n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+
 ###### b. Disdetta da parte del locatore
 
-###### Art. 266*n*
+###### Art. 266*n*[^art_266n-1]
 
-La disdetta data dal locatore e l’imposizione di un termine di pagamento con comminatoria di disdetta (art. 257*d*) devono essere notificate separatamente al conduttore ed al suo coniuge.
+La disdetta data dal locatore e l’imposizione di un termine di pagamento con comminatoria di disdetta (art. 257*d*) devono essere notificate separatamente al conduttore ed al suo coniuge o al suo partner registrato.
+
+[^art_266n-1]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
 ###### 3. Nullità della disdetta
 
@@ -3484,6 +3492,10 @@ Se la decisione di protrazione o le parti non dispongono altrimenti, il condutto
 
 <sup>2</sup> Le convenzioni concernenti la protrazione della locazione sono valide soltanto se concluse con ambedue i coniugi.
 
+<sup>3</sup> Il presente articolo si applica per analogia ai partner registrati.[^art_273a-1]
+
+[^art_273a-1]: Introdotto dal n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+
 ##### E. Sublocazione
 
 ###### Art. 273*b*
@@ -3705,7 +3717,7 @@ Il locatore sottostà ai tributi pubblici e agli oneri che gravano sulla cosa af
 
 <sup>3</sup> Il locatore deve annunciare tempestivamente all’affittuario i lavori e le ispezioni e nell’eseguirli aver riguardo per gli interessi di quest’ultimo; alle eventuali pretese dell’affittuario di riduzione del fitto e risarcimento dei danni sono applicabili per analogia le disposizioni in materia di locazione (art. 259*d* e 259*e*).
 
-#### E. Diritti <br>dell’affittuario in caso di inadempimento del contratto o di difetti della cosa
+#### E. Diritti <br>dell’affittuario in caso di inadempimento del <br>contratto o di difetti della cosa
 
 ##### Art. 288
 
@@ -4254,7 +4266,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 ###### Art. 325[^art_325-1]
 
-<sup>1</sup> Il lavoratore può cedere o costituire in pegno il salario futuro soltanto nella misura del pignorabile e per garantire i doveri di mantenimento derivanti dal diritto di famiglia; a domanda di un interessato, l’ufficio di esecuzione del domicilio del lavoratore determina la somma impignorabile, conformemente all’articolo 93 della legge federale sulla esecuzione e sul fallimento[^art_325-2].
+<sup>1</sup> Il lavoratore può cedere o costituire in pegno il salario futuro soltanto nella misura del pignorabile e per garantire i doveri di mantenimento derivanti dal diritto di famiglia; a domanda di un interessato, l’ufficio di esecuzione del domicilio del lavoratore determina la somma impignorabile, conformemente all’articolo 93 della legge federale dell’11 aprile 1889[^art_325-2] sulla esecuzione e sul fallimento.
 
 <sup>2</sup> Qualsiasi cessione o costituzione in pegno del salario futuro a garanzia di altri obblighi è nulla.
 
@@ -4485,7 +4497,7 @@ Dopo il parto la lavoratrice ha diritto a un congedo di maternità di almeno 14 
 
 <sup>2</sup> Se elementi contrattuali oggetto dell’obbligo di informare di cui al capoverso 1 sono modificati durante il rapporto di lavoro, le modifiche devono essere comunicate per scritto al lavoratore al più tardi un mese dopo la loro entrata in vigore.
 
-[^art_330b-1]: Introdotto dall'art. 2 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203 5863).
+[^art_330b-1]: Introdotto dall’art. 2 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203 5863).
 
 ##### D. Previdenza <br>a favore del <br>personale
 
@@ -4548,9 +4560,9 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 <sup>4</sup> I lavoratori d’oltre 50 anni possono costituire in pegno al massimo la prestazione di libero passaggio a cui avevano diritto all’età di 50 anni, oppure la metà della prestazione di libero passaggio accumulata fino al momento della costituzione in pegno.
 
-<sup>5</sup> Per i lavoratori coniugati, la costituzione in pegno è ammessa solamente con il consenso scritto del coniuge. Se il consenso non può essere ottenuto oppure se è negato, il lavoratore può rivolgersi al giudice.
+<sup>5</sup> Per i lavoratori coniugati, la costituzione in pegno è ammessa solamente con il consenso scritto del coniuge. Se il consenso non può essere ottenuto oppure se è negato, il lavoratore può rivolgersi al giudice. La presente disposizione si applica anche ai partner registrati.[^art_331d-2]
 
-<sup>6</sup> Se la costituzione in pegno avviene prima di un caso di previdenza o del pagamento in contanti, trovano applicazione gli articoli 30*d*–30*f* e 83*a* della legge federale del 25 giugno 1982[^art_331d-2] sulla previdenza professionale per la vecchiaia, l’invalidità e i superstiti.
+<sup>6</sup> Se la costituzione in pegno avviene prima di un caso di previdenza o del pagamento in contanti, trovano applicazione gli articoli 30*d*–30*f* e 83*a* della legge federale del 25 giugno 1982[^art_331d-3] sulla previdenza professionale per la vecchiaia, l’invalidità e i superstiti.
 
 <sup>7</sup> Il Consiglio federale determina:
 
@@ -4558,7 +4570,8 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 - b. le condizioni da soddisfare per costituire in pegno quote di partecipazione a una cooperativa di costruzione di abitazioni o forme analoghe di partecipazione.
 
 [^art_331d-1]: Introdotto dal n. II della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 3272; FF 1992 VI 209).
-[^art_331d-2]: RS 831.40
+[^art_331d-2]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+[^art_331d-3]: RS 831.40
 
 ###### 2. Prelievo <br>anticipato
 
@@ -4572,19 +4585,20 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 <sup>4</sup> Il prelievo comporta in pari tempo una riduzione delle prestazioni di previdenza, calcolata in base ai rispettivi regolamenti di previdenza e alle basi tecniche degli istituti di previdenza. Per evitare le conseguenze di un’eventuale riduzione delle prestazioni in caso di decesso o d’invalidità, l’istituto di previdenza stesso offre un’assicurazione complementare o si presta quale intermediario per la stipulazione di un’assicurazione complementare.
 
-<sup>5</sup> Per i lavoratori coniugati il prelievo è ammesso solamente con il consenso scritto del coniuge. Se il consenso non può essere ottenuto o se viene negato, il lavoratore può rivolgersi al giudice.
+<sup>5</sup> Per i lavoratori coniugati il prelievo è ammesso solamente con il consenso scritto del coniuge. Se il consenso non può essere ottenuto o se viene negato, il lavoratore può rivolgersi al giudice. La presente disposizione si applica anche ai partner registrati.[^art_331e-2]
 
-<sup>6</sup> Quando i coniugi divorziano prima del sopraggiungere di un caso di previdenza, il versamento anticipato è considerato una prestazione di libero passaggio ed è diviso secondo gli articoli 122, 123 e 141 del Codice civile[^art_331e-2] e l’articolo 22 della legge del 17 dicembre 1993[^art_331e-3] sul libero passaggio.[^art_331e-4]
+<sup>6</sup> Quando i coniugi divorziano prima del sopraggiungere di un caso di previdenza, il versamento anticipato è considerato una prestazione di libero passaggio ed è diviso secondo gli articoli 122, 123 e 141 del Codice civile[^art_331e-3] e l’articolo 22 della legge del 17 dicembre 1993[^art_331e-4] sul libero passaggio. La presente disposizione si applica anche in caso di scioglimento giudiziale dell’unione domestica registrata.[^art_331e-5]
 
 <sup>7</sup> Se il prelievo anticipato o la costituzione in pegno pregiudicano le liquidità dell’istituto di previdenza, quest’ultimo può differire il disbrigo delle relative domande. L’istituto di previdenza fissa nel suo regolamento un ordine delle priorità per il differimento di questi prelievi anticipati o di queste costituzioni in pegno. Il Consiglio federale disciplina i particolari.
 
-<sup>8</sup> Sono inoltre applicabili gli articoli 30*d*–30*f* e 83*a* della legge federale del 25 giugno 1982[^art_331e-5] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+<sup>8</sup> Sono inoltre applicabili gli articoli 30*d*–30*f* e 83*a* della legge federale del 25 giugno 1982[^art_331e-6] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 [^art_331e-1]: Introdotto dal n. II della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 3272 2378; FF 1992 VI 209).
-[^art_331e-2]: RS 210
-[^art_331e-3]: RS 831.42
-[^art_331e-4]: Nuovo testo giusta il n. 2 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118 1142; FF 1996 I 1).
-[^art_331e-5]: RS 831.40
+[^art_331e-2]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+[^art_331e-3]: RS 210
+[^art_331e-4]: RS 831.42
+[^art_331e-5]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+[^art_331e-6]: RS 831.40
 
 ###### 3. Restrizioni in caso di copertura insufficiente dell’istituto di previdenza
 
@@ -4919,7 +4933,9 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 <sup>1</sup> Con la morte del lavoratore, il rapporto di lavoro si estingue.
 
-<sup>2</sup> Tuttavia, il datore di lavoro deve pagare il salario per un altro mese a contare dal giorno della morte e, se il rapporto di lavoro è durato più di cinque anni, per due altri mesi sempreché il lavoratore lasci il coniuge o figli minorenni o, in mancanza di questi eredi, altre persone verso le quali egli adempiva un obbligo di assistenza.
+<sup>2</sup> Tuttavia, il datore di lavoro deve pagare il salario per un altro mese a contare dal giorno della morte e, se il rapporto di lavoro è durato più di cinque anni, per due altri mesi sempreché il lavoratore lasci il coniuge, il partner registrato o figli minorenni o, in mancanza di questi eredi, altre persone verso le quali egli adempiva un obbligo di assistenza.[^art_338-1]
+
+[^art_338-1]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
 ###### 2. Morte del <br>datore di lavoro
 
@@ -4959,7 +4975,9 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 <sup>1</sup> Se il rapporto di lavoro di un lavoratore avente almeno cinquant’anni di età cessa dopo venti o più anni di servizio, il datore di lavoro deve pagare al lavoratore un’indennità di partenza.
 
-<sup>2</sup> Se il lavoratore muore durante il rapporto di lavoro, la indennità deve essere pagata al coniuge superstite o ai figli minorenni o, in mancanza di questi eredi, alle altre persone verso le quali il lavoratore adempiva un obbligo di assistenza.
+<sup>2</sup> Se il lavoratore muore durante il rapporto di lavoro, l’indennità deve essere pagata al coniuge superstite, al partner registrato superstite o ai figli minorenni o, in mancanza di questi eredi, alle altre persone verso le quali il lavoratore adempiva un obbligo di assistenza.[^art_339b-1]
+
+[^art_339b-1]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
 ###### b. Importo ed esigibilità
 
@@ -5490,7 +5508,7 @@ Il diritto imperativo federale e cantonale prevale sul contratto collettivo; non
 <sup>6</sup> Se necessario per l’esecuzione delle loro inchieste, le Commissioni tripartite che ne fanno domanda ricevono dall’Ufficio federale di statistica i dati personali contenuti in contratti collettivi di impresa.[^art_360b-2]
 
 [^art_360b-1]: Introdotto dal n. 2 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2003 (RS 823.20).
-[^art_360b-2]: Introdotto dall'art. 2 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203 5863).
+[^art_360b-2]: Introdotto dall’art. 2 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203 5863).
 
 ###### 3. Segreto d’ufficio
 
@@ -5527,7 +5545,7 @@ Le associazioni dei datori di lavoro e dei lavoratori sono legittimate ad adire 
 Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360*a*, il Cantone ne notifica un esemplare all’ufficio federale[^art_360f-2] competente.
 
 [^art_360f-1]: Introdotto dal n. 2 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RS 823.20).
-[^art_360f-2]: Attualmente il Segretariato di Stato dell’economia (Seco).
+[^art_360f-2]: Attualmente il Segretariato di Stato dell’economia (SECO).
 
 #### Capo quarto: Disposizioni imperative
 
@@ -6128,7 +6146,7 @@ La dichiarazione di recesso e la disdetta del contratto devono avvenire in forma
 
 <sup>1</sup> Il mandatario informa il mandante, prima della sottoscrizione del contratto e durante l’esecuzione del medesimo, delle particolari difficoltà che potrebbero sorgere nell’adempimento del mandato, in considerazione delle circostanze personali del mandante.
 
-<sup>2</sup> Nel trattamento dei dati personali del mandante, il mandatario è tenuto alla discrezione; sono fatte salve le disposizioni della legge federale del 19 giugno 1992 sulla protezione dei dati[^art_406g-1].
+<sup>2</sup> Nel trattamento dei dati personali del mandante, il mandatario è tenuto alla discrezione; sono fatte salve le disposizioni della legge federale del 19 giugno 1992[^art_406g-1] sulla protezione dei dati.
 
 [^art_406g-1]: RS 235.1
 
@@ -7139,10 +7157,10 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 
 <sup>3</sup> Per le modificazioni successive di una fideiussione, il consenso del coniuge è richiesto soltanto se la somma garantita deve essere aumentata o una fideiussione semplice trasformata in solidale o se la modificazione ha per effetto di diminuire notevolmente le garanzie.
 
-<sup>4</sup> …[^art_494-2]
+<sup>4</sup> Il presente articolo si applica per analogia ai partner registrati.[^art_494-2]
 
 [^art_494-1]: Abrogato dal n. I della LF del 17 giu. 2005 (Fideiussione. Consenso del coniuge), con effetto dal 1° dic. 2005 (RU 2005 5097 5098; FF 2004 4383 4393).
-[^art_494-2]: Abrogato dal n. II della LF del 5 ott. 1984 che modifica il CC (RU 1986 122; FF 1979 II 1119).
+[^art_494-2]: Abrogato dal n. II della LF del 5 ott. 1984 che modifica il CC (RU 1986 122; FF 1979 II 1119). Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
 #### B. Oggetto
 
@@ -7704,7 +7722,7 @@ Nessun socio può fare per proprio conto affari, che possano frustrare o pregiud
 
 <sup>2</sup> Per motivi gravi, lo scioglimento d’una società può domandarsi anche prima dello spirare del termine convenuto, e senza preavviso quando la società sia stipulata per un tempo indeterminato.
 
-###### 2. Società a tempo indeterminato
+###### 2. Società a <br>tempo indeterminato
 
 ###### Art. 546
 
@@ -8359,7 +8377,7 @@ Nel fallimento dell’accomandante non spetta né ai creditori della società n�
 
 <sup>3</sup> La società anonima può proporsi anche un fine non economico.
 
-[^art_620-1]: Nuovo termine giusta il n. II 1 della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713). Di detta modificazione è tenuto conto in tutto il presente testo.
+[^art_620-1]: Nuovo termine giusta il n. II 1 della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713). Di detta modifica è tenuto conto in tutto il presente testo.
 
 ##### B. Capitale <br>minimo
 
@@ -8413,7 +8431,7 @@ Il capitale azionario non può essere inferiore a 100 000 franchi.
 
 <sup>2</sup> Quando in seguito il numero degli azionisti scenda sotto questo minimo o la società manchi degli organi prescritti, il giudice può, ad istanza d’un azionista o d’un creditore, pronunciare lo scioglimento della società, a meno che questa entro un congruo termine si ponga in consonanza alla legge. Qualora sia proposta l’azione, il giudice può, ad istanza d’una parte, ordinare misure provvisionali.
 
-[^art_625-1]: Nuovo termine giusta il n. II 3 della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713). Di detta modificazione è tenuto conto in tutto il presente testo.
+[^art_625-1]: Nuovo termine giusta il n. II 3 della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713). Di detta modifica è tenuto conto in tutto il presente testo.
 
 ##### E. Statuto
 
@@ -8530,7 +8548,7 @@ Per essere valida, la sottoscrizione deve contenere:
 
 ###### Art. 633[^art_633-1]
 
-<sup>1</sup> I conferimenti in denaro devono essere depositati presso un istituto soggetto alla legge federale su le banche e le casse di risparmio[^art_633-2] ed essere tenuti a disposizione esclusiva della società.
+<sup>1</sup> I conferimenti in denaro devono essere depositati presso un istituto soggetto alla legge federale dell’8 novembre 1934[^art_633-2] su le banche e le casse di risparmio ed essere tenuti a disposizione esclusiva della società.
 
 <sup>2</sup> L’istituto può consegnare questa somma alla società solo dopo l’iscrizione di quest’ultima nel registro di commercio.
 
@@ -8930,7 +8948,7 @@ Il consiglio d’amministrazione dà in una relazione scritta ragguagli su:
 
 <sup>1</sup> I diritti di conversione o d’opzione sono esercitati con una dichiarazione scritta che rinvia alla disposizione statutaria sull’aumento condizionale del capitale; se la legge prescrive un prospetto d’emissione, la dichiarazione vi si riferisce parimenti.
 
-<sup>2</sup> I conferimenti in denaro o mediante compensazione si effettuano presso un istituto bancario soggetto alla legge federale su le banche e le casse di risparmio[^art_653e-2].
+<sup>2</sup> I conferimenti in denaro o mediante compensazione si effettuano presso un istituto bancario soggetto alla legge federale dell’8 novembre 1934[^art_653e-2] su le banche e le casse di risparmio.
 
 <sup>3</sup> I diritti dell’azionista nascono non appena sia stato adempiuto l’obbligo del conferimento.
 
@@ -9232,7 +9250,7 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 [^art_663a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### IV. Allegato
+###### IV. Allegato <br>1. In generale
 
 ###### Art. 663*b*[^art_663b-1]
 
@@ -9253,7 +9271,47 @@ L’allegato contiene:
 
 [^art_663b-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### V. Rapporti di partecipazione in caso di società con azioni quotate in borsa
+###### 2. Indicazioni supplementari <br>per le società <br>con azioni quotate <br>in borsa <br>a. Retribuzioni
+
+###### Art. 663*b*bis[^art_663bbis-1]
+
+<sup>1</sup> Le società con azioni quotate in borsa sono tenute ad indicare nell’allegato del bilancio:
+
+- 1. tutte le retribuzioni da esse direttamente o indirettamente corrisposte a membri attuali del consiglio d’amministrazione;
+- 2. tutte le retribuzioni da esse direttamente o indirettamente corrisposte a persone cui il consiglio d’amministrazione ha delegato in tutto o in parte la gestione della società (direzione);
+- 3. tutte le retribuzioni da esse direttamente o indirettamente corrisposte a membri attuali del consiglio consultivo;
+- 4. le retribuzioni da esse direttamente o indirettamente corrisposte a ex membri del consiglio d’amministrazione, della direzione e del consiglio consultivo, sempre che abbiano una relazione con l’attività svolta a suo tempo da costoro in veste di organi della società o non siano usuali sul mercato;
+- 5. le retribuzioni non usuali sul mercato da esse direttamente o indirettamente corrisposte a persone vicine a quelle menzionate nei numeri 1–4.
+
+<sup>2</sup> Sono considerate retribuzioni in particolare:
+
+- 1. gli onorari, i salari, i bonus e gli accrediti;
+- 2. le partecipazioni agli utili, le partecipazioni alla cifra d’affari e altre forme di partecipazione al risultato dell’esercizio;
+- 3. le prestazioni in natura;
+- 4. l’attribuzione di partecipazioni, di diritti di conversione e d’opzione;
+- 5. le indennità di partenza;
+- 6. le fideiussioni, gli impegni di garanzia, le costituzioni di pegni a favore di terzi e altre forme di garanzia;
+- 7. la rinuncia a crediti;
+- 8. le spese per il conseguimento di prestazioni previdenziali o che ne accrescono l’entità;
+- 9. tutte le prestazioni che retribuiscono lavori supplementari.
+
+<sup>3</sup> Nell’allegato del bilancio vanno inoltre indicati:
+
+- 1. tutti i mutui e crediti non ancora rimborsati concessi ai membri attuali del consiglio d’amministrazione, della direzione e del consiglio consultivo;
+- 2. i mutui e crediti non ancora rimborsati concessi a condizioni non usuali sul mercato a ex membri del consiglio d’amministrazione, della direzione e del consiglio consultivo;
+- 3. i mutui e crediti non ancora rimborsati concessi a condizioni non usuali sul mercato a persone vicine a quelle menzionate nei numeri 1 e 2.
+
+<sup>4</sup> Le indicazioni concernenti le retribuzioni e i crediti devono comprendere:
+
+- 1. l’importo totale corrisposto al consiglio d’amministrazione e l’importo percepito da ciascun membro, con menzione del suo nominativo e della sua funzione;
+- 2. l’importo totale corrisposto alla direzione e l’importo massimo percepito da un singolo membro, con menzione del suo nominativo e della sua funzione;
+- 3. l’importo totale corrisposto al consiglio consultivo e l’importo percepito da ciascun membro, con menzione del suo nominativo e della sua funzione.
+
+<sup>5</sup> Le retribuzioni e i crediti concessi a persone vicine ai membri del consiglio d’amministrazione o della direzione vanno dichiarati separatamente. Non è necessario indicare i nominativi di tali persone. Per il rimanente, sono applicabili per analogia le norme concernenti le indicazioni relative alle retribuzioni e ai crediti concessi ai membri del consiglio d’amministrazione e della direzione.
+
+[^art_663bbis-1]: Introdotto dal n. I della LF del 7 ott. 2005 (trasparenza delle retribuzioni corrisposte ai membri del consiglio d’amministrazione e della direzione), in vigore dal 1° gen. 2007 (RU 2006 2629 2632; FF 2004 3995).
+
+###### b. Partecipazioni
 
 ###### Art. 663*c*[^art_663c-1]
 
@@ -9261,10 +9319,13 @@ L’allegato contiene:
 
 <sup>2</sup> Sono azionisti importanti gli azionisti e i gruppi di azionisti legati da convenzioni di voto, la cui partecipazione eccede il 5 per cento dell’insieme dei voti. Se lo statuto prevede un limite inferiore, in per cento, del numero di azioni nominative (art. 685*d* cpv. 1), questo limite è determinante per l’obbligo di indicare.
 
+<sup>3</sup> Vanno dichiarati anche le partecipazioni alla società e i diritti di conversione e di opzione detenuti da ciascun membro attuale del consiglio d’amministrazione, della direzione e del consiglio consultivo, incluse le partecipazioni delle persone a lui vicine, con indicazione del suo nominativo e della sua funzione.[^art_663c-3]
+
 [^art_663c-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 [^art_663c-2]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+[^art_663c-3]: Introdotto dal n. I della LF del 7 ott. 2005 (trasparenza delle retribuzioni corrisposte ai membri del consiglio d’amministrazione e della direzione), in vigore dal 1° gen. 2007 (RU 2006 2629 2632; FF 2004 3995).
 
-###### VI. Rapporto annuale
+###### V. Rapporto annuale
 
 ###### Art. 663*d*[^art_663d-1]
 
@@ -9274,9 +9335,7 @@ L’allegato contiene:
 
 [^art_663d-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### VII. Conto di gruppo
-
-###### 1. Allestimento obbligatorio
+###### VI. Conto di gruppo <br>1. Allestimento obbligatorio
 
 ###### Art. 663*e*[^art_663e-1]
 
@@ -9317,7 +9376,7 @@ L’allegato contiene:
 
 [^art_663g-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1993 (RU 1992 733 784; FF 1983 II 713).
 
-###### VIII. Protezione e adeguamento
+###### VII. Protezione e adeguamento
 
 ###### Art. 663*h*[^art_663h-1]
 
@@ -9327,9 +9386,7 @@ L’allegato contiene:
 
 [^art_663h-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### IX. Valutazione
-
-###### 1. Spese di <br>costituzione, d’aumento del capitale e d’organizzazione
+###### VIII. Valuta- <br>zione <br>1. Spese di costituzione, d’aumento <br>del capitale e d’organiz-zazione
 
 ###### Art. 664[^art_664-1]
 
@@ -9711,7 +9768,7 @@ Se la società non rifiuta il riconoscimento entro venti giorni, l’acquirente 
 
 <sup>3</sup> La società è tenuta a far menzione sul titolo dell’avvenuta iscrizione.
 
-<sup>4</sup> Nei confronti della società si considera azionista o usufruttuario <br>soltanto chi è iscritto nel libro delle azioni.
+<sup>4</sup> Nei confronti della società si considera azionista o usufruttuario soltanto chi è iscritto nel libro delle azioni.
 
 [^art_686-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
@@ -9797,7 +9854,7 @@ Se propone agli azionisti un membro dei suoi organi o altra persona da essa dipe
 
 <sup>2</sup> Se le istruzioni del deponente non sono date tempestivamente, il rappresentante depositario esercita il diritto di voto conformemente alle istruzioni generali del deponente; in difetto di queste segue le proposte del consiglio d’amministrazione.
 
-<sup>3</sup> Sono considerati rappresentanti depositari gli istituti soggetti alla legge federale su le banche e le casse di risparmio[^art_689d-2], come pure gli amministratori professionali di beni.
+<sup>3</sup> Sono considerati rappresentanti depositari gli istituti soggetti alla legge federale dell’8 novembre 1934[^art_689d-2] su le banche e le casse di risparmio, come pure gli amministratori professionali di beni.
 
 [^art_689d-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 [^art_689d-2]: RS 952.0
@@ -10839,9 +10896,9 @@ Tutti coloro che si occupano della verifica del conto annuale o di gruppo, della
 
 <sup>1</sup> Nel fallimento della società lesa, anche i creditori della stessa hanno diritto di chiedere che alla società sia risarcito il danno da essa subìto. Incombe nondimeno in primo luogo all’amministrazione del fallimento di far valere le pretese degli azionisti e dei creditori della società.
 
-<sup>2</sup> Se l’amministrazione del fallimento rinuncia a far valere tali pretese, ogni azionista o creditore della società è legittimato ad esercitarle. Il ricavo è destinato dapprima a coprire, secondo le disposizioni della legge federale sull’esecuzione e sul fallimento[^art_757-2], le pretese dei creditori che hanno agito in giudizio. All’eccedenza partecipano gli azionisti che hanno agito in giudizio nella misura della loro partecipazione alla società; il resto entra nella massa.
+<sup>2</sup> Se l’amministrazione del fallimento rinuncia a far valere tali pretese, ogni azionista o creditore della società è legittimato ad esercitarle. Il ricavo è destinato dapprima a coprire, secondo le disposizioni della legge federale dell’11 aprile 1889[^art_757-2] sull’esecuzione e sul fallimento, le pretese dei creditori che hanno agito in giudizio. All’eccedenza partecipano gli azionisti che hanno agito in giudizio nella misura della loro partecipazione alla società; il resto entra nella massa.
 
-<sup>3</sup> È fatta salva la cessione delle pretese della società, giusta l’articolo 260 della legge federale sull’esecuzione e sul fallimento.
+<sup>3</sup> È fatta salva la cessione delle pretese della società, giusta l’articolo 260 della legge federale dell’11 aprile 1889 ull’esecuzione e sul fallimento.
 
 [^art_757-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 [^art_757-2]: RS 281.1
@@ -11163,7 +11220,7 @@ Vanno iscritte nel registro di commercio le seguenti indicazioni:
 
 <sup>2</sup> Anche nuovi soci possono partecipare all’aumento.
 
-###### 2. Diritto d’opzione del socio
+###### 2. Diritto <br>d’opzione del socio
 
 ###### Art. 787
 
@@ -11471,7 +11528,7 @@ Le disposizioni sul bilancio e sui fondi di riserva della società anonima si ap
 
 La procura ed il mandato commerciale per l’esercizio di tutto lo stabilimento possono essere conferiti solo con deliberazione sociale, qualora lo statuto non disponga diversamente; invece, ciascun gerente può revocare la procura o siffatto mandato.
 
-###### VII. Avviso obbligatorio in caso di perdita del capitale sociale e di insolvenza
+###### VII. Avviso <br>obbligatorio in caso di perdita del capitale <br>sociale e di insolvenza
 
 ###### Art. 817
 
@@ -15091,7 +15148,7 @@ Contro le deliberazioni previste negli articoli 1180 e 1181 ogni obbligazionista
 
 <sup>2</sup> Sono riservate le disposizioni delle condizioni del prestito che possono assoggettare a requisiti più rigorosi le deliberazioni dell’assemblea degli obbligazionisti.
 
-## Disposizioni transitorie della legge federale <br>del 30 marzo 1911
+##### Disposizioni transitorie della legge federale <br>del 30 marzo 1911
 
 I. Il titolo finale del Codice civile svizzero del 10 dicembre 1907[^disposizioni_transitorie_della_legge_fed-1] è modificato come segue:
 
@@ -15103,13 +15160,13 @@ II. La presente legge entrerà in vigore col 1° gennaio 1912. Conforme alla leg
 [^disposizioni_transitorie_della_legge_fed-2]: Testo inserito nel CC.
 [^disposizioni_transitorie_della_legge_fed-3]: [CS 1 168; RU 1962 848 art. 11 cpv. 3. RU 1978 688 art. 89 lett. b]
 
-## Disposizioni finali della modificazione del 23 marzo 1962[^disposizioni_finali_della_modificazione_-1]
+##### Disposizioni finali della modificazione del 23 marzo 1962[^disposizioni_finali_della_modificazione_-1]
 
 [^disposizioni_finali_della_modificazione_-1]: Introdotte dal n. II della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
 
-### A. Privilegio nel fallimento
+###### A. Privilegio nel fallimento
 
-#### Art. 1
+###### Art. 1
 
 Nell’articolo 219 della legge federale dell’11 aprile 1889[^art_1-1] sulla esecuzione e sul fallimento è aggiunta la disposizione seguente:
 
@@ -15120,39 +15177,39 @@ Terza classe[^art_1-2]
 [^art_1-1]: RS 281.1
 [^art_1-2]: Questa sezione ha ora un nuovo testo.
 
-### B. Concorrenza sleale
+###### B. Concorrenza sleale
 
-#### Art. 2
+###### Art. 2
 
 Negli articoli 1 e 13 della legge federale del 30 settembre 1943[^art_2-1] sulla concorrenza sleale, sono aggiunte le disposizioni seguenti (art. 1 lett. i e k; art. 13 lett. h e i):
 
 [^art_2-1]: [CS 2 935; RU 1970 308, 1978 2057. RU 1988 233 art. 28]
 
-### C. Disposizioni transitorie
+###### C. Disposizioni transitorie
 
-#### Art. 3
+###### Art. 3
 
 <sup>1</sup> Gli articoli 226*f* e 226*k* sono applicabili alle vendite a pagamento rateale conchiuse prima dell’entrata in vigore della presente legge.
 
 <sup>2</sup> Per le vendite a rate anticipate conchiuse prima dell’entrata in vigore della presente legge è applicabile soltanto l’articolo 226*k*. Tuttavia, questi contratti vanno posti in consonanza con l’articolo 227*b* entro un anno dall’entrata in vigore della legge, altrimenti decadono e tutto l’avere del compratore, compresi gli interessi e i vantaggi, gli dev’essere rimesso.
 
-### D. Entrata <br>in vigore
+###### D. Entrata <br>in vigore
 
-#### Art. 4
+###### Art. 4
 
 Il Consiglio federale stabilisce il giorno in cui la presente legge entra in vigore.
 
-## Disposizioni finali dei titoli ottavo e ottavobis[^disposizioni_finali_dei_titoli_ottavo_e_-1]
+##### Disposizioni finali dei titoli ottavo e ottavobis[^disposizioni_finali_dei_titoli_ottavo_e_-1]
 
 [^disposizioni_finali_dei_titoli_ottavo_e_-1]: Introdotte dal n. II della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 (RU 1990 802 833; FF 1985 I 1202).
 
-### Art. 1
+###### Art. 1
 
 Il decreto federale del 30 giugno 1972[^art_1-3] concernente provvedimenti contro gli abusi in materia di locazione è abrogato.
 
 [^art_1-3]: [RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
 
-### Art. 2
+###### Art. 2
 
 La legge federale del 4 ottobre 1985[^art_2-2] sull’affitto agricolo è modificata come segue:
 
@@ -15176,11 +15233,11 @@ Art. 25b
 
 …
 
-[^art_2-2]: RS 221.213.2. Le modificazioni qui appresso sono inserite nella L menzionata.
+[^art_2-2]: RS 221.213.2. Le modifiche qui appresso sono inserite nella L menzionata.
 [^art_2-3]: Questo tit. ha ora un nuovo testo.
 [^art_2-4]: Questo art. ha ora un nuovo testo.
 
-### Art. 3
+###### Art. 3
 
 La legge federale sull’esecuzione e sul fallimento[^art_3-1] è modificata come segue:
 
@@ -15200,10 +15257,10 @@ Art. 283 cpv. 1
 
 …
 
-[^art_3-1]: RS 281.1. Le modificazioni qui appresso sono inserite nella L menzionata.
+[^art_3-1]: RS 281.1. Le modifiche qui appresso sono inserite nella L menzionata.
 [^art_3-2]: Questo art. ha ora un nuovo testo.
 
-### Art. 4
+###### Art. 4
 
 Il Codice penale svizzero[^art_4-1] è modificato come segue:
 
@@ -15219,30 +15276,30 @@ Art. 326bis
 
 …
 
-[^art_4-1]: RS 311.0. Le modificazioni qui appresso sono inserite nel Codice menzionato.
+[^art_4-1]: RS 311.0. Le modifiche qui appresso sono inserite nel Codice menzionato.
 [^art_4-2]: Questo tit. ha ora un nuvo testo.
 
-### Art. 5
+###### Art. 5
 
 <sup>1</sup> Le disposizioni sulla protezione dalle disdette in materia di locazione e affitti di locali di abitazione e commerciali sono applicabili alle locazioni e agli affitti per i quali è data la disdetta dopo l’entrata in vigore della presente legge.
 
 <sup>2</sup> Se tuttavia la disdetta per una locazione o un affitto è stata data prima dell’entrata in vigore della presente legge ma con effetto posteriore all’entrata in vigore, i termini per contestarla e per presentare la richiesta di protrazione (art. 273) decorrono dall’entrata in vigore della legge.
 
-### Art. 6
+###### Art. 6
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-## Disposizioni finali e transitorie del titolo X[^disposizioni_finali_e_transitorie_del_ti-1]
+##### Disposizioni finali e transitorie del titolo X[^disposizioni_finali_e_transitorie_del_ti-1]
 
 [^disposizioni_finali_e_transitorie_del_ti-1]: Introdotte dal n. II della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461 1504; FF 1968 II 177).
 
-### Modificazione del CO
+###### Modificazione del CO
 
-#### Art. 1
+###### Art. 1
 
-Il Codice delle obbligazioni del 30 marzo 1911 è modificato come segue:[^art_1-4]
+Il Codice delle obbligazioni[^art_1-4] è modificato come segue:
 
 1\. Articolo 34 capoverso 1:
 
@@ -15292,15 +15349,15 @@ Il Codice delle obbligazioni del 30 marzo 1911 è modificato come segue:[^art_1-
 
 …
 
-[^art_1-4]: Le modificazioni qui appresso sono inserite nel presente Codice.
-[^art_1-5]: Modificazione del testo tedesco.
-[^art_1-6]: Modificazione dei testi tedesco e francese.
+[^art_1-4]: Le modifiche qui appresso sono inserite nel presente Codice.
+[^art_1-5]: Modifica del testo tedesco.
+[^art_1-6]: Modifica dei testi tedesco e francese.
 
-### Modificazione del CC
+###### Modificazione del CC
 
-#### Art. 2
+###### Art. 2
 
-Il Codice civile svizzero del 10 dicembre 1907[^art_2-5] è modificato come segue:
+Il Codice civile svizzero[^art_2-5] è modificato come segue:
 
 1\. Articolo 89bis marginale e capoverso 1:[^art_2-6]
 
@@ -15310,13 +15367,13 @@ Il Codice civile svizzero del 10 dicembre 1907[^art_2-5] è modificato come segu
 
 …
 
-[^art_2-5]: RS 210. Le modificazioni qui appresso sono inserite nel CC.
+[^art_2-5]: RS 210. Le modifiche qui appresso sono inserite nel CC.
 [^art_2-6]: Questo cpv. è ora abrogato.
 [^art_2-7]: Questa disp. ha ora un nuovo testo; per quello quivi modificato vedi RU 1971 1461 n. II art. 2.
 
-### Modificazione della legge sul contratto di <br>assicurazione
+###### Modificazione della legge sul contratto di <br>assicurazione
 
-#### Art. 3
+###### Art. 3
 
 La legge federale del 2 aprile 1908[^art_3-3] sul contratto d’assicurazione è modificata come segue:
 
@@ -15324,11 +15381,11 @@ Articolo 87:
 
 …
 
-[^art_3-3]: RS 221.229.1. La modificazione qui appresso è inserita nella L menzionata.
+[^art_3-3]: RS 221.229.1. La modifica qui appresso è inserita nella L menzionata.
 
-### Modificazione della legge <br>sull’agricoltura
+###### Modificazione della legge <br>sull’agricoltura
 
-#### Art. 4
+###### Art. 4
 
 La legge federale del 3 ottobre 1951[^art_4-3] concernente il promovimento dell’agricoltura e la conservazione del ceto rurale (Legge sull’agricoltura) è modificata come segue:
 
@@ -15338,9 +15395,9 @@ Articolo 100 capoverso 1:
 
 [^art_4-3]: [RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1974 763, 1975 1204, 1977 2249 I 921 942 931, 1979 2060, 1982 1676 all n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 II 51 857 all. n. 25 2611, 1992 1986 art. 36 cpv. 1 1860 art. 75 n. 5, 1993 1410 art. 92 n. 4 1571 2080 all. n. 11, 1994 28, 1995 1469 art. 59 n. 3 1837 3517 I 2, 1996 2588 all. n. 2, 1997 1187 1190, 1998 1822 art. 15. RU 1988 3033 all. lett. c]
 
-### Modificazione della legge sul lavoro
+###### Modificazione della legge sul lavoro
 
-#### Art. 5
+###### Art. 5
 
 La legge federale del 13 marzo 1964[^art_5-1] sul lavoro nell’industria, nell’artigianato e nel commercio (Legge sul lavoro) è modificata come segue:
 
@@ -15356,11 +15413,11 @@ Articolo 49 capoverso 3:
 
 …
 
-[^art_5-1]: RS 822.11. Le modificazioni qui appresso sono inserite nella L menzionata.
+[^art_5-1]: RS 822.11. Le modifiche qui appresso sono inserite nella L menzionata.
 
-### Abrogazione <br>di disposizioni <br>di diritto federale
+###### Abrogazione <br>di disposizioni <br>di diritto federale
 
-#### Art. 6
+###### Art. 6
 
 All’entrata in vigore della presente legge sono abrogati:
 
@@ -15389,9 +15446,9 @@ All’entrata in vigore della presente legge sono abrogati:
 [^art_6-10]: [RU 1965 321, 1968 89, 1972 1885, 1975 1078 n. III; RU 1977 2249 n. I 331. RU 1979 1687 art. 75]
 [^art_6-11]: RS 822.11
 
-### Adattamento di rapporti giuridici sorti sotto il <br>diritto anteriore
+###### Adattamento di rapporti giuridici sorti sotto il <br>diritto anteriore
 
-#### Art. 7
+###### Art. 7
 
 <sup>1</sup> I contratti di lavoro (contratti individuali, normali o collettivi di lavoro) già esistenti all’entrata in vigore della presente legge devono essere adattati alle sue disposizioni entro un anno; trascorso questo termine, la nuova legge si applica a tutti i contratti di lavoro.
 
@@ -15400,19 +15457,19 @@ All’entrata in vigore della presente legge sono abrogati:
 [^art_7-1]: ° gen. 1972.
 [^art_7-2]: Nuovo testo giusta il n. I della LF del 25 giu. 1976, in vigore dal 1° gen. 1977 (RU 1976 1972 1974; FF 1976 I 1245).
 
-### Entrata in vigore
+###### Entrata in vigore
 
-#### Art. 8
+###### Art. 8
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-## Disposizioni finali dei capo quarto del titolo XIII[^disposizioni_finali_dei_capo_quarto_del_-1]
+##### Disposizioni finali dei capo quarto del titolo XIII[^disposizioni_finali_dei_capo_quarto_del_-1]
 
 [^disposizioni_finali_dei_capo_quarto_del_-1]: Introdotte dal n. II della LF del 4 feb. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 815 821).
 
-### A. Regime <br>transitorio
+###### A. Regime <br>transitorio
 
-#### Art. 1
+###### Art. 1
 
 <sup>1</sup> Gli articoli 418*d* capoverso 1, 418*f* capoverso 1, 418*k* capoverso 2, 418*o*, 418*p*, 418*r* e 418*s*, si applicano immediatamente ai contratti di agenzia già conchiusi al momento dell’entrata in vigore della nuova legge.
 
@@ -15420,9 +15477,9 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 <sup>3</sup> Salvo convenzione contraria, le disposizioni del presente capo saranno parimente applicabili, trascorso il termine di due anni, ai contratti già conchiusi al momento dell’entrata in vigore della nuova legge da persone che esercitano l’attività di agente solo accessoriamente.
 
-### B. Privilegio nel fallimento
+###### B. Privilegio nel fallimento
 
-#### Art. 2
+###### Art. 2
 
 L’articolo 219 della legge federale dell’11 aprile 1889[^art_2-8] sulla esecuzione e sul fallimento è completato con la disposizione seguente:
 
@@ -15433,13 +15490,13 @@ Terza classe[^art_2-9]
 [^art_2-8]: RS 281.1
 [^art_2-9]: Questa sezione ha ora un nuovo testo..
 
-### C. Attuazione
+###### C. Attuazione
 
-#### Art. 3
+###### Art. 3
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-## Disposizioni transitorie del titolo XX[^disposizioni_transitorie_del_titolo_xx-1]
+##### Disposizioni transitorie del titolo XX[^disposizioni_transitorie_del_titolo_xx-1]
 
 [^disposizioni_transitorie_del_titolo_xx-1]: Introdotte dal n. II della LF del 10 dic. 1941, in vigore dal 1° lug. 1942 (RU 58 303 314; FF 1940 149).
 
@@ -15460,23 +15517,23 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 [^disposizioni_transitorie_del_titolo_xx-2]: RS 631.0
 
-## Disposizioni finali e transitorie dei titoli XXIV a XXXIII[^disposizioni_finali_e_transitorie_dei_ti-1]
+##### Disposizioni finali e transitorie dei titoli XXIV a XXXIII[^disposizioni_finali_e_transitorie_dei_ti-1]
 
 [^disposizioni_finali_e_transitorie_dei_ti-1]: Introdotte dalla LF del 18 dic. 1936 (RU 53 189; FF 1931 539, 1932 201).
 
-### A. Riferimento al titolo finale
+###### A. Riferimento al titolo finale
 
-#### Art. 1
+###### Art. 1
 
 Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^art_1-7] valgono anche per la presente legge.
 
 [^art_1-7]: RS 210
 
-### B. Adattamento al nuovo diritto delle società <br>anteriori
+###### B. Adattamento al nuovo diritto delle società <br>anteriori
 
-#### I. In genere
+###### I. In genere
 
-##### Art. 2
+###### Art. 2
 
 <sup>1</sup> Le società anonime, le società in accomandita per azioni e le società cooperative che sono iscritte nel registro di commercio al momento dell’attuazione della presente legge, ma non rispondono alle prescrizioni di questa, devono, entro il termine di cinque anni, porre il loro statuto in consonanza alle nuove disposizioni.
 
@@ -15486,38 +15543,38 @@ Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 190
 
 <sup>4</sup> Per le società mutue d’assicurazione e le società cooperative di credito, il Consiglio federale può, in singoli casi, prorogare l’applicazione del diritto anteriore. La domanda dev’essergli presentata entro tre anni dall’attuazione della legge.
 
-#### II. Fondi di <br>beneficenza
+###### II. Fondi di <br>beneficenza
 
-##### Art. 3
+###### Art. 3
 
 Le società anonime, le società in accomandita per azioni e le società cooperative che abbiano, prima dell’attuazione di questa legge, destinato in modo manifesto beni a creare e sostenere istituzioni di beneficenza[^art_3-4] a favore d’impiegati, di operai o, nel caso della cooperativa, anche di soci, devono, entro cinque anni, porre questi fondi in consonanza alle norme degli articoli 673[^art_3-5] e 862.
 
 [^art_3-4]: Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393).
 [^art_3-5]: Questo art. ha ora un nuovo testo.
 
-##### Art. 4[^art_4-4]
+###### Art. 4[^art_4-4]
 
 [^art_4-4]: Abrogato dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RS 221.301).
 
-### C. Norme <br>riguardanti <br>il bilancio
+###### C. Norme <br>riguardanti <br>il bilancio
 
-#### I. Deroga in <br>caso di crisi <br>economica
+###### I. Deroga in <br>caso di crisi <br>economica
 
-##### Art. 5
+###### Art. 5
 
 <sup>1</sup> Quando difficoltà economiche straordinarie lo richiedano, il Consiglio federale ha la facoltà di emanare norme che consentano a chi è tenuto di allestire un bilancio di non seguire tutte le regole poste dalla presente legge. La decisione del Consiglio federale dev’essere pubblicata.
 
 <sup>2</sup> Se nell’allestimento d’un bilancio fu applicata una siffatta decisione del Consiglio federale, deve esserne fatta menzione nel bilancio.
 
-#### II. Perdite anteriori sulle valute estere
+###### II. Perdite anteriori sulle valute estere
 
-##### Art. 6[^art_6-12]
+###### Art. 6[^art_6-12]
 
 [^art_6-12]: Privo d’oggetto.
 
-### D. <br>Responsabilità dei soci delle società <br>cooperative
+###### D. <br>Responsabilità dei soci delle società <br>cooperative
 
-#### Art. 7
+###### Art. 7
 
 <sup>1</sup> Le modificazioni che la presente legge arreca alla responsabilità dei soci delle società cooperative non menomano i diritti dei creditori esistenti al momento della sua attuazione.
 
@@ -15527,25 +15584,25 @@ Le società anonime, le società in accomandita per azioni e le società coopera
 
 [^art_7-3]: RU 27 377
 
-### E. Ditte
+###### E. Ditte
 
-#### Art. 8
+###### Art. 8
 
 <sup>1</sup> Le ditte esistenti al momento dell’attuazione della presente legge, che non fossero conformi alle sue disposizioni, possono continuare a sussistere invariate per due anni.
 
 <sup>2</sup> In caso di qualsiasi modificazione prima che sia trascorso questo termine, esse devono tuttavia essere poste in consonanza alla legge nuova.
 
-### F. Titoli di <br>credito anteriormente emessi
+###### F. Titoli di <br>credito anteriormente emessi
 
-#### I. Titoli <br>nominativi
+###### I. Titoli <br>nominativi
 
-##### Art. 9
+###### Art. 9
 
 I libretti di cassa di risparmio e di deposito, i buoni di risparmio e di deposito emessi come titoli nominativi prima della attuazione delle presente legge sono sottoposti alle norme dell’articolo 977 sull’ammortamento anche quando il debitore non si era espressamente riservato nel titolo il diritto di pagare validamente senza presentazione del medesimo e senza ammortamento.
 
-#### II. Azioni
+###### II. Azioni
 
-##### 1. Valore <br>nominale
+###### 1. Valore <br>nominale
 
 ###### Art. 10
 
@@ -15554,7 +15611,7 @@ Il valore nominale d’azioni emesse prima dell’attuazione della presente legg
 - 1. mantenuto, anche se inferiori a cento franchi;
 - 2. diminuito a meno di cento franchi, purché ciò avvenga entro il termine di tre anni dall’attuazione della presente legge ed in occasione di una riduzione del capitale sociale.
 
-##### 2. Azioni al portatore non <br>interamente <br>liberate
+###### 2. Azioni al portatore non <br>interamente <br>liberate
 
 ###### Art. 11
 
@@ -15562,51 +15619,51 @@ Il valore nominale d’azioni emesse prima dell’attuazione della presente legg
 
 <sup>2</sup> I diritti e le obbligazioni dei loro sottoscrittori e dei loro acquirenti sono regolati dal diritto anteriore.
 
-#### III. Cambiali ed assegni bancari
+###### III. Cambiali ed assegni bancari
 
-##### Art. 12
+###### Art. 12
 
 Le cambiali e gli assegni bancari emessi prima dell’attuazione della presente legge soggiacciono interamente al diritto anteriore.
 
-### G. Comunione dei creditori
+###### G. Comunione dei creditori
 
-#### Art. 13
+###### Art. 13
 
 Le disposizioni dell’ordinanza del 20 febbraio 1918[^art_13-2] concernente la comunione dei creditori nei prestiti in obbligazioni e dei decreti completivi del Consiglio federale[^art_13-3] rimangono in vigore per i casi ai quali esse furono applicate.
 
 [^art_13-2]: [RU 34 249, 35 396, 36 599 933. CS 2 193 in fine, disp. fin. cap. II tit. XXXIV n. 4]
 [^art_13-3]: [RU 51 779, 53 459, 57 1595, 58 978, 62 1105, 63 1348]
 
-### H. Trasferimento di sede di società estere
+###### H. Trasferimento di sede di società estere
 
-#### Art. 14[^art_14-3]
+###### Art. 14[^art_14-3]
 
 [^art_14-3]: Abrogato dal n. I lett. *c* dell’all. alla LF del 18 dic. 1987 sul diritto privato internazionale (RS 291).
 
-### J. Modificazioni della legge sulla esecuzione e sul fallimento
+###### J. Modificazioni della legge sulla esecuzione e sul fallimento
 
-#### Art. 15
+###### Art. 15
 
 La legge federale dell’11 aprile 1889[^art_15-1] sulla esecuzione e sul fallimento è modificata come segue:
 
 …[^art_15-2]
 
 [^art_15-1]: RS 281.1
-[^art_15-2]: Trattasi degli art. 39 cpv. 1 e 2, 47 cpv. 3, 68*a*, 178 cpv. 2 n. 2, 182 n. 4, 183 e 219 cpv. 4 seconda classe lett. *e,* dette modificazioni sono state inserite nella L menzionata. Art. 39 cpv. 1, 47, 68*a*, 182 n. 4 e 219 cpv. 4 seconda classe, sono ora abrogati o hanno un nuovo testo.
+[^art_15-2]: Trattasi degli art. 39 cpv. 1 e 2, 47 cpv. 3, 68*a*, 178 cpv. 2 n. 2, 182 n. 4, 183 e 219 cpv. 4 seconda classe lett. *e,* dette modifiche sono state inserite nella L menzionata. Art. 39 cpv. 1, 47, 68*a*, 182 n. 4 e 219 cpv. 4 seconda classe, sono ora abrogati o hanno un nuovo testo.
 
-### K. Rapporto <br>con la legge <br>su le banche
+###### K. Rapporto <br>con la legge <br>su le banche
 
-#### I. Riserva <br>generale
+###### I. Riserva <br>generale
 
-##### Art. 16
+###### Art. 16
 
 Rimangono riservate le norme della legge federale dell’8 novembre 1934[^art_16-1] su le banche e le casse di risparmio.
 
 [^art_16-1]: RS 952.0
 
-#### II. <br>Modificazione di alcune norme
+###### II. <br>Modificazione di alcune norme
 
-##### Art. 17
+###### Art. 17
 
 La legge federale dell’8 novembre 1934[^art_17-1] su le banche e le casse di risparmio è modificata come segue:
 
@@ -15615,17 +15672,17 @@ La legge federale dell’8 novembre 1934[^art_17-1] su le banche e le casse di r
 [^art_17-1]: RS 952.0
 [^art_17-2]: Trattasi degli art. 11 cpv. 2, 13 cpv. 2, 14 cpv. 4 e 39, inseriti nella L menzionata. Art. 14 è ora abrogato e art. 39 ha un nuovo testo*.*
 
-### L. Abrogazione di diritto civile federale
+###### L. Abrogazione di diritto civile federale
 
-#### Art. 18
+###### Art. 18
 
 Con l’attuazione della presente legge rimangono abrogate le disposizioni del diritto civile federale incompatibili con essa, in ispecie la parte terza del Codice federale delle obbligazioni del 14 giugno 1881[^art_18-1], intitolata: «Delle società di commercio, delle cartevalori e delle ditte commerciali (art. 552 a 715 e 720 a 880).
 
 [^art_18-1]: [RU 5 577, 11 490; CS 2 770 art. 103 cpv. 1. CS 2 3 tit. fin. art. 60 cpv. 2]
 
-### M. Attuazioni della presente legge
+###### M. Attuazioni della presente legge
 
-#### Art. 19
+###### Art. 19
 
 <sup>1</sup> La presente legge sarà attuata il 1° luglio 1937.
 
@@ -15635,23 +15692,23 @@ Con l’attuazione della presente legge rimangono abrogate le disposizioni del d
 
 [^art_19-1]: Questo capo è stato messo in vigore nel testo del 1° apr. 1949. Per il testo primitivo vedi RU 53 189.
 
-## Disposizioni finali del titolo XXVI[^disposizioni_finali_del_titolo_xxvi-1]
+##### Disposizioni finali del titolo XXVI[^disposizioni_finali_del_titolo_xxvi-1]
 
 [^disposizioni_finali_del_titolo_xxvi-1]: Introdotte dal n. III della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-### A. Titolo finale del Codice civile
+###### A. Titolo finale del Codice civile
 
-#### Art. 1
+###### Art. 1
 
 Il titolo finale del Codice civile[^art_1-8] è applicabile parimenti alla presente legge.
 
 [^art_1-8]: RS 210
 
-### B. Adeguamento alla nuova <br>disciplina legale
+###### B. Adeguamento alla nuova <br>disciplina legale
 
-#### I. In genere
+###### I. In genere
 
-##### Art. 2
+###### Art. 2
 
 <sup>1</sup> Le società anonime e le società in accomandita per azioni che alla data dell’entrata in vigore della presente legge sono iscritte nel registro di commercio, ma non sono conformi alle nuove disposizioni legali, sono tenute ad adeguare, entro cinque anni, il loro statuto alle nuove norme.
 
@@ -15659,9 +15716,9 @@ Il titolo finale del Codice civile[^art_1-8] è applicabile parimenti alla prese
 
 <sup>3</sup> Le altre disposizioni statutarie incompatibili con la nuova disciplina legale rimangono in vigore fino al loro adeguamento, ma non oltre un periodo superiore a cinque anni.
 
-#### II. Disposizioni particolari
+###### II. Disposizioni particolari
 
-##### 1. Buoni di <br>partecipazione <br>e di godimento
+###### 1. Buoni di <br>partecipazione <br>e di godimento
 
 ###### Art. 3
 
@@ -15671,13 +15728,13 @@ Il titolo finale del Codice civile[^art_1-8] è applicabile parimenti alla prese
 
 <sup>3</sup> I titoli diversi da quelli menzionati nel capoverso 1 soggiacciono alle nuove disposizioni sui buoni di godimento anche laddove siano designati come buoni di partecipazione. Entro cinque anni, essi devono essere designati conformemente al nuovo diritto e non devono più indicare un valore nominale. Lo statuto va modificato in modo corrispondente. Rimane salva la conversione in buoni di partecipazione.
 
-##### 2. Rifiuto <br>dell’acquirente di azioni nominative
+###### 2. Rifiuto <br>dell’acquirente di azioni nominative
 
 ###### Art. 4
 
 In complemento all’articolo 685*d* capoverso 1, la società può, in virtù di una disposizione statutaria, rifiutare l’acquirente di azioni nominative quotate in borsa, in quanto e finché il riconoscimento potrebbe impedire alla società di fornire la prova richiesta dalla legislazione federale in materia di composizione della cerchia degli azionisti.
 
-##### 3. Azioni con diritto di voto privilegiato
+###### 3. Azioni con diritto di voto privilegiato
 
 ###### Art. 5
 
@@ -15685,15 +15742,15 @@ Le società che, in applicazione dell’articolo 10 delle disposizioni finali e 
 
 [^art_5-2]: Vedi qui avanti.
 
-##### 4. Maggioranze qualificate
+###### 4. Maggioranze qualificate
 
 ###### Art. 6
 
 Qualora una società abbia ripreso nello statuto, riproducendo semplicemente disposizioni del diritto previgente, disposizioni che richiedono, per determinate deliberazioni, una maggioranza qualificata, essa può, entro un anno dall’entrata in vigore della presente legge, decidere, con maggioranza assoluta dei voti rappresentati nell’assemblea generale, di adattare le predette disposizioni al nuovo diritto.
 
-### C. <br>Modificazione di leggi federali
+###### C. <br>Modificazione di leggi federali
 
-#### Art. 7
+###### Art. 7
 
 Sono modificate:
 
@@ -15747,30 +15804,30 @@ Art. 42 cpv. 1 lett. a[^art_7-13]
 
 …
 
-[^art_7-4]: RS 641.10. Le modificazioni qui appresso sono inserite nella L menzionata.
+[^art_7-4]: RS 641.10. Le modifiche qui appresso sono inserite nella L menzionata.
 [^art_7-5]: Questa disposizione ha ora un nuovo testo.
 [^art_7-6]: Questa disposizione è ora abrogata.
 [^art_7-7]: Questa disposizione è ora abrogata.
 [^art_7-8]: Questa disposizione ha ora un nuovo testo.
 [^art_7-9]: Questa disposizione è ora abrogata.
-[^art_7-10]: RS 642.21. La modificazione qui appresso è inserita nella L menzionata.
-[^art_7-11]: RS 961.01. Le modificazioni qui appresso sono inserite nella L menzionata.
+[^art_7-10]: RS 642.21. La modifica qui appresso è inserita nella L menzionata.
+[^art_7-11]: [RU 1978 1837, 1988 414, 1992 288 all. n. 66 2363 all. n. 2, 1993 3204, 1995 1328 all. n. 2 3517 I 12 5679, 2000 2355 all n. 28, 2003 232, 2004 1677 all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3].
 [^art_7-12]: Cpv. 4 ha ora un nuovo testo.
 [^art_7-13]: Questa disposizione ha ora un nuovo testo.
 
-### D. Referendum
+###### D. Referendum
 
-#### Art. 8
+###### Art. 8
 
 La presente legge sottostà al referendum facoltativo.
 
-### E. Entrata <br>in vigore
+###### E. Entrata <br>in vigore
 
-#### Art. 9
+###### Art. 9
 
 Il Consiglio federale determina l’entrata in vigore.
 
-## Disposizioni finali del capo secondo del titolo XXXIV[^disposizioni_finali_del_capo_secondo_del-1]
+##### Disposizioni finali del capo secondo del titolo XXXIV[^disposizioni_finali_del_capo_secondo_del-1]
 
 [^disposizioni_finali_del_capo_secondo_del-1]: Introdotte dal n. II della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 822 832).
 

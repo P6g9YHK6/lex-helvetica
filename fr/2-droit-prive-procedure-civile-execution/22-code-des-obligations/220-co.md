@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20060401/fr"
-version_date: "2006-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 28 mars 2006)
+du 30 mars 1911 (Etat le 4 juillet 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -25,10 +25,10 @@ vu les messages du Conseil fédéral des 3 mars 1905 et 1er juin 1909[^preamble-
 
 arrête:
 
-Code des obligations
-
 [^preface-1]: R RO 27 321; RS 2 189
 [^preamble-1]: FF 1905 II 1, 1909 III 747, 1911 I 695
+
+## Code des obligations
 
 ## Première partie: Dispositions générales
 
@@ -1413,7 +1413,8 @@ La prescription de la créance principale entraîne celle des intérêts et autr
 - 1. [^art_134-1] à l’égard des créances des enfants contre leurs père et mère, tant que dure l’autorité parentale;
 - 2. à l’égard des créances du pupille contre son tuteur ou contre les autorités de tutelle, pendant la tutelle;
 - 3. à l’égard des créances des époux l’un contre l’autre, pendant le mariage;
-- 4. [^art_134-2] à l’égard des créances des travailleurs contre l’employeur, lorsqu’ils vivent dans son ménage, pendant la durée des rapports de travail;
+- 3bis. [^art_134-2] A l’égard des créances des partenaires enregistrés l’un contre l’autre, pendant le partenariat;
+- 4. [^art_134-3] à l’égard des créances des travailleurs contre l’employeur, lorsqu’ils vivent dans son ménage, pendant la durée des rapports de travail;
 - 5. tant que le débiteur est usufruitier de la créance;
 - 6. tant qu’il est impossible de faire valoir la créance devant un tribunal suisse.
 
@@ -1422,7 +1423,8 @@ La prescription de la créance principale entraîne celle des intérêts et autr
 <sup>3</sup> Sont réservées les dispositions spéciales de la loi sur la poursuite et la faillite.
 
 [^art_134-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-[^art_134-2]: Nouvelle teneur selon le ch. II art. 1er ch. 5 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du présent code, disp. fin. et trans. tit. X).
+[^art_134-2]: Introduit par le ch. 11 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
+[^art_134-3]: Nouvelle teneur selon le ch. II art. 1 ch. 5 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du présent code, disp. fin. et trans. tit. X).
 
 ##### IV. Interruption
 
@@ -1541,7 +1543,7 @@ Sauf stipulation contraire, l’un des débiteurs solidaires ne peut aggraver pa
 
 <sup>2</sup> Si l’un des débiteurs solidaires est libéré sans que la dette ait été payée, sa libération ne profite aux autres que dans la mesure indiquée par les circonstances ou la nature de l’obligation.
 
-###### III. Rapports <br>entre les codébiteurs
+###### III. Rapports <br>entre les <br>codébiteurs
 
 ###### 1. Partage de la solidarité
 
@@ -3201,11 +3203,17 @@ Le locataire d’une chose mobilière servant à son usage privé et louée par 
 
 <sup>2</sup> S’il n’est pas possible de recueillir ce consentement ou si le conjoint le refuse sans motif légitime, le locataire peut en appeler au juge.
 
+<sup>3</sup> Le présent article s’applique par analogie aux partenaires enregistrés.[^art_266m-1]
+
+[^art_266m-1]: Introduit par le ch. 11 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
+
 ###### b. Congé donné par le bailleur
 
-###### Art. 266*n*
+###### Art. 266*n*[^art_266n-1]
 
-Le congé donné par le bailleur ainsi que la fixation d’un délai de paiement assorti d’une menace de résiliation (art. 257*d*) doivent être communiqués séparément au locataire et à son conjoint.
+Le congé donné par le bailleur ainsi que la fixation d’un délai de paiement assorti d’une menace de résiliation (art. 257*d*) doivent être communiqués séparément au locataire et à son conjoint ou à son partenaire enregistré.
+
+[^art_266n-1]: Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 ###### 3. Nullité du congé
 
@@ -3489,6 +3497,10 @@ A défaut d’un jugement ou d’un accord contraires, le locataire peut résili
 
 <sup>2</sup> Les conventions prévoyant une prolongation du bail ne sont valables que si elles sont conclues avec les deux époux.
 
+<sup>3</sup> Le présent article s’applique par analogie aux partenaires enregistrés.[^art_273a-1]
+
+[^art_273a-1]: Introduit par le ch. 11 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
+
 ##### E. Sous-location
 
 ###### Art. 273*b*
@@ -3571,7 +3583,7 @@ Pour les baux d’habitations, les parties ne peuvent pas exclure la compétence
 
 <sup>3</sup> L’art. 274*e*, al. 3, est applicable par analogie.
 
-##### F. Compétence en cas d’expulsions
+##### F. Compétence en cas <br>d’expulsions
 
 ###### Art. 274*g*
 
@@ -4487,7 +4499,7 @@ En cas de maternité, la travailleuse a droit, après l’accouchement, à un co
 
 <sup>2</sup> Lorsque des éléments faisant l’objet de l’information écrite obligatoire au sens de l’al. 1 sont modifiés durant le rapport de travail, les modifications doivent être communiquées par écrit au travailleur, au plus tard un mois après qu’elles ont pris effet.
 
-[^art_330b-1]: Introduit par l'art. 2 ch. 2 de l'AF du 17 déc. 2004 portant approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+[^art_330b-1]: Introduit par l’art. 2 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
 
 ##### D. Prévoyance en faveur du <br>personnel
 
@@ -4551,9 +4563,9 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 <sup>4</sup> Les travailleurs âgés de plus de 50 ans peuvent mettre en gage au maximum la prestation de libre passage à laquelle ils avaient droit à l’âge de 50 ans ou la moitié de la prestation de libre passage déterminante au moment de la mise en gage.
 
-<sup>5</sup> Lorsque le travailleur est marié, la mise en gage n’est autorisée que si le conjoint donne son consentement écrit. S’il n’est pas possible de recueillir ce consentement ou s’il est refusé, le travailleur peut en appeler au tribunal.
+<sup>5</sup> Lorsque le travailleur est marié, la mise en gage n’est autorisée que si le conjoint donne son consentement écrit. S’il n’est pas possible de recueillir ce consentement ou s’il est refusé, le travailleur peut en appeler au tribunal. Cette disposition s’applique aux partenaires enregistrés.[^art_331d-2]
 
-<sup>6</sup> Si le gage est réalisé avant la survenance d’un cas de prévoyance ou avant le paiement en espèces, les art. 30*d* à 30*f* et 83*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^art_331d-2] sont applicables.
+<sup>6</sup> Si le gage est réalisé avant la survenance d’un cas de prévoyance ou avant le paiement en espèces, les art. 30*d* à 30*f* et 83*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^art_331d-3] sont applicables.
 
 <sup>7</sup> Le Conseil fédéral détermine:
 
@@ -4561,7 +4573,8 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 - b. les conditions à remplir pour la mise en gage des parts d’une coopérative de construction et d’habitation ou des formes similaires de participation.
 
 [^art_331d-1]: Introduit par le ch. II de la LF du 17 déc. 1993 sur l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle, en vigueur depuis le 1er janv. 1995 (RO 1994 2372 2378; FF 1992 VI 229).
-[^art_331d-2]: RS 831.40
+[^art_331d-2]: Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
+[^art_331d-3]: RS 831.40
 
 ###### 2. Versement anticipé
 
@@ -4575,19 +4588,20 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 <sup>4</sup> Le versement entraîne simultanément une réduction des prestations de prévoyance calculée d’après les règlements de prévoyance et les bases techniques des institutions de prévoyance respectives. Afin d’éviter que la couverture de prévoyance ne soit restreinte par la diminution des prestations en cas de décès ou d’invalidité, l’institution de prévoyance offre elle-même une assurance complémentaire ou fait office d’intermédiaire pour la conclusion d’une telle assurance.
 
-<sup>5</sup> Lorsque le travailleur est marié, le versement est autorisé uniquement si le conjoint donne son consentement écrit. S’il n’est pas possible de recueillir ce consentement ou s’il est refusé, le travailleur peut en appeler au tribunal.
+<sup>5</sup> Lorsque le travailleur est marié, le versement est autorisé uniquement si le conjoint donne son consentement écrit. S’il n’est pas possible de recueillir ce consentement ou s’il est refusé, le travailleur peut en appeler au tribunal. Cette disposition s’applique aux partenaires enregistrés.[^art_331e-2]
 
-<sup>6</sup> Lorsque les époux divorcent avant la survenance d’un cas de prévoyance, le versement anticipé est considéré comme une prestation de libre passage et est partagé conformément aux art. 122, 123 et 141 du code civil suisse[^art_331e-2] et à l’art. 22 de la loi fédérale du 17 décembre 1993 sur le libre passage[^art_331e-3].[^art_331e-4]
+<sup>6</sup> Lorsque les époux divorcent avant la survenance d’un cas de prévoyance, le versement anticipé est considéré comme une prestation de libre passage et est partagé conformément aux art. 122, 123 et 141 CC[^art_331e-3] et à l’art. 22 de la loi fédérale du 17 décembre 1993 sur le libre passage[^art_331e-4]. Cette disposition est applicable en cas de dissolution judiciaire du partenariat enregistré.[^art_331e-5]
 
 <sup>7</sup> Si le versement anticipé ou la mise en gage remettent en question les liquidités de l’institution de prévoyance, celle-ci peut différer l’exécution des demandes y relatives. L’institution de prévoyance fixe dans son règlement un ordre de priorités pour l’ajournement de ces versements anticipés ou de ces mises en gage. Le Conseil fédéral règle les modalités.
 
-<sup>8</sup> Sont en outre applicables les art. 30*d* à 30*f* et 83*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^art_331e-5].
+<sup>8</sup> Sont en outre applicables les art. 30*d* à 30*f* et 83*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^art_331e-6].
 
 [^art_331e-1]: Introduit par le ch. II de la LF du 17 déc. 1993 sur l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle, en vigueur depuis le 1er janv. 1995 (RO 1994 2372 2378; FF 1992 VI 229).
-[^art_331e-2]: RS 210
-[^art_331e-3]: RS 831.42
-[^art_331e-4]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-[^art_331e-5]: RS 831.40
+[^art_331e-2]: Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
+[^art_331e-3]: RS 210
+[^art_331e-4]: RS 831.42
+[^art_331e-5]: Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
+[^art_331e-6]: RS 831.40
 
 ###### 3. Limitations en cas de découvert de l’institution de prévoyance
 
@@ -4918,7 +4932,9 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 <sup>1</sup> Le contrat prend fin au décès du travailleur.
 
-<sup>2</sup> Toutefois, l’employeur doit payer le salaire, à partir du jour du décès, pour un mois encore et, si les rapports de travail ont duré plus de cinq ans, pour deux mois encore, si le travailleur laisse un conjoint ou des enfants mineurs ou, à défaut, d’autres personnes en faveur desquelles il remplissait une obligation d’entretien.
+<sup>2</sup> Toutefois, l’employeur doit payer le salaire, à partir du jour du décès, pour un mois encore et, si les rapports de travail ont duré plus de cinq ans, pour deux mois encore, si le travailleur laisse un conjoint, un partenaire enregistré ou des enfants mineurs ou, à défaut, d’autres personnes en faveur desquelles il remplissait une obligation d’entretien.[^art_338-1]
+
+[^art_338-1]: Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 ###### 2. Décès de l’employeur
 
@@ -4958,7 +4974,9 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 <sup>1</sup> Si les rapports de travail d’un travailleur âgé d’au moins 50 ans prennent fin après vingt ans ou plus, l’employeur verse au travailleur une indemnité à raison de ces longs rapports de travail.
 
-<sup>2</sup> Si le travailleur meurt pendant la durée des rapports de travail, l’indemnité est versée au conjoint survivant ou aux enfants mineurs ou, à défaut, aux autres personnes en faveur desquelles le travailleur remplissait une obligation d’entretien.
+<sup>2</sup> Si le travailleur meurt pendant la durée des rapports de travail, l’indemnité est versée au conjoint ou au partenaire enregistré survivant, aux enfants mineurs ou, à défaut, aux autres personnes en faveur desquelles le travailleur remplissait une obligation d’entretien.[^art_339b-1]
+
+[^art_339b-1]: Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 ###### b. Montant et échéance
 
@@ -5491,7 +5509,7 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 <sup>6</sup> Lorsque cela est nécessaire à l’exécution de leurs enquêtes, les commissions tripartites qui en font la demande peuvent obtenir de l’Office fédéral de la statistique les données individuelles contenues dans des conventions collectives de travail d’entreprises.[^art_360b-2]
 
 [^art_360b-1]: Introduit par le ch. 2 de l’annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RS 823.20).
-[^art_360b-2]: Introduit par l'art. 2 ch. 2 de l'AF du 17 déc. 2004 portant approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+[^art_360b-2]: Introduit par l’art. 2 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
 
 ###### 3. Secret de fonction
 
@@ -5528,7 +5546,7 @@ Les associations représentant les employeurs ou les travailleurs peuvent ouvrir
 Les cantons qui édictent un contrat-type de travail en application de l’art. 360*a* en font tenir un exemplaire à l’office fédéral compétent[^art_360f-2].
 
 [^art_360f-1]: Introduit par le ch. 2 de l’annexe à la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RS 823.20).
-[^art_360f-2]: Actuellement Secrétariat d’Etat à l’économie (seco).
+[^art_360f-2]: Actuellement Secrétariat d’Etat à l’économie (SECO).
 
 #### Chapitre IV: Dispositions impératives
 
@@ -6456,7 +6474,7 @@ Celui qui, sans mandat, gère l’affaire d’autrui, est tenu de la gérer conf
 
 <sup>2</sup> Sa responsabilité doit toutefois être appréciée avec moins de rigueur quand il a géré l’affaire du maître pour prévenir un dommage dont ce dernier était menacé.
 
-<sup>3</sup> Lorsqu’il a entrepris la gestion contre la volonté que le maître a manifestée en termes exprès ou de quelque autre manière reconnaissable, et si cette défense n’était contraire ni aux lois, ni aux moeurs, il est tenu même des cas fortuits, à moins qu’il ne prouve qu’ils seraient aussi survenus sans son immixtion.
+<sup>3</sup> Lorsqu’il a entrepris la gestion contre la volonté que le maître a manifestée en termes exprès ou de quelque autre manière reconnaissable, et si cette défense n’était contraire ni aux lois, ni aux mœurs, il est tenu même des cas fortuits, à moins qu’il ne prouve qu’ils seraient aussi survenus sans son immixtion.
 
 ##### III. Incapacité <br>du gérant
 
@@ -7143,10 +7161,10 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>3</sup> Pour les modifications subséquentes d’un cautionnement, le consentement du conjoint n’est nécessaire que si le montant total doit être augmenté ou un cautionnement simple transformé en un cautionnement solidaire ou si la modification a pour effet de diminuer notablement les sûretés.
 
-<sup>4</sup> …[^art_494-2]
+<sup>4</sup> Le présent article s’applique par analogie aux partenaires enregistrés.[^art_494-2]
 
 [^art_494-1]: Abrogé par le ch. I de la LF du 17 juin 2005 (Cautionnement. Consentement du conjoint), avec effet au 1er déc. 2005 (RO 2005 5097 5098; FF 2004 4647 4657)
-[^art_494-2]: Abrogé par le ch. II 2 de la LF du 5 oct. 1984 modifiant le CC (RO 1986 122; FF 1979 II 1179).
+[^art_494-2]: Abrogé par le ch. II 2 de la LF du 5 oct. 1984 modifiant le CC (RO 1986 122; FF 1979 II 1179). Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231)
 
 #### B. Objet
 
@@ -9233,6 +9251,8 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 ###### IV. Annexe
 
+###### 1. En général
+
 ###### Art. 663*b*[^art_663b-1]
 
 L’annexe contient les informations suivantes:
@@ -9252,7 +9272,49 @@ L’annexe contient les informations suivantes:
 
 [^art_663b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### V. Participations dans les sociétés publiques
+###### 2. Indications supplémentaires <br>pour les sociétés <br>dont les actions sont cotées en bourse
+
+###### a. Indemnités
+
+###### Art. 663*b*bis[^art_663bbis-1]
+
+<sup>1</sup> Les sociétés dont les actions sont cotées en bourse sont tenues d’indiquer dans l’annexe au bilan:
+
+- 1. toutes les indemnités qu’elles ont versées directement ou indirectement aux membres du conseil d’administration;
+- 2. toutes les indemnités qu’elles ont versées directement ou indirectement aux personnes auxquelles le conseil d’administration a délégué tout ou partie de la gestion de la société (direction);
+- 3. toutes les indemnités qu’elles ont versées directement ou indirectement aux membres du conseil consultatif;
+- 4. les indemnités versées directement ou indirectement aux anciens membres du conseil d’administration, de la direction et du conseil consultatif lorsqu’elles sont en relation avec leur ancienne activité d’organe de la société ou lorsqu’elles ne sont pas conformes à la pratique du marché;
+- 5. les indemnités non conformes à la pratique du marché qu’elles ont versées directement ou indirectement aux proches des personnes mentionnées aux ch. 1 à 4.
+
+<sup>2</sup> Les indemnités comprennent notamment:
+
+- 1. les honoraires, les salaires, les bonifications et les notes de crédit;
+- 2. les tantièmes, les participations au chiffre d’affaires et les autres participations au résultat d’exploitation;
+- 3. les prestations en nature;
+- 4. les participations, droits de conversion et droits d’option;
+- 5. les indemnités de départ;
+- 6. les cautionnements, les obligations de garantie, la constitution de gages en faveur de tiers et autres sûretés;
+- 7. la renonciation à des créances;
+- 8. les charges qui fondent ou augmentent des droits à des prestations de prévoyance;
+- 9. l’ensemble des prestations rémunérant les travaux supplémentaires.
+
+<sup>3</sup> Doivent également être indiqués dans l’annexe au bilan:
+
+- 1. tous les prêts et autres crédits en cours consentis aux membres du conseil d’administration, de la direction et du conseil consultatif;
+- 2. les prêts et autres crédits en cours consentis aux anciens membres du conseil d’administration, de la direction et du conseil consultatif qui ne sont pas conformes à la pratique du marché;
+- 3. les prêts et autres crédits en cours non conformes à la pratique du marché consentis aux proches des personnes mentionnées aux ch. 1 et 2.
+
+<sup>4</sup> Les indications sur les indemnités et les crédits doivent inclure:
+
+- 1. le montant global accordé aux membres du conseil d’administration, ainsi que le montant accordé à chacun d’entre eux, avec mention de son nom et de sa fonction;
+- 2. le montant global accordé aux membres de la direction, ainsi que le montant accordé au membre de la direction dont la rémunération est la plus élevée, avec mention du nom et de la fonction de ce membre;
+- 3. le montant global accordé aux membres du conseil consultatif, ainsi que le montant accordé à chacun d’entre eux, avec mention de son nom et de sa fonction.
+
+<sup>5</sup> Les indemnités et les crédits perçus par les proches doivent être indiqués séparément. Il n’y a pas lieu de mentionner le nom de ces personnes. Pour le reste, les dispositions régissant les informations à fournir sur les indemnités et les crédits accordés aux membres du conseil d’administration, de la direction et du conseil consultatif sont applicables par analogie.
+
+[^art_663bbis-1]: Introduit par le le ch. I de la LF du 7 oct. 2005 (Transparence des indemnités versées aux membres du conseil d’administration et de la direction), en vigueur depuis le 1er janv. 2007 (RO 2006 2629 2632; FF 2004 4223).
+
+###### b. Participations
 
 ###### Art. 663*c*[^art_663c-1]
 
@@ -9260,10 +9322,13 @@ L’annexe contient les informations suivantes:
 
 <sup>2</sup> Sont réputés actionnaires importants, les actionnaires et les groupes d’actionnaires liés par des conventions de vote, dont la participation dépasse 5 % de l’ensemble des voix. Si une limite inférieure en pour-cent de la propriété en actions nominatives (art. 685*d*, al. 1) est fixée par les statuts, cette limite est déterminante pour l’obligation de publier.
 
+<sup>3</sup> Doivent également être indiquées les participations ainsi que les droits de conversion et d’option de chacun des membres du conseil d’administration, de la direction et du conseil consultatif y compris les participations des personnes qui leur sont proches, avec mention de leur nom et de leur fonction.[^art_663c-3]
+
 [^art_663c-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 [^art_663c-2]: Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
+[^art_663c-3]: Introduit par le le ch. I de la LF du 7 oct. 2005 (Transparence des indemnités versées aux membres du conseil d’administration et de la direction), en vigueur depuis le 1er janv. 2007 (RO 2006 2629 2632; FF 2004 4223).
 
-###### VI. Rapport <br>annuel
+###### V. Rapport <br>annuel
 
 ###### Art. 663*d*[^art_663d-1]
 
@@ -9273,7 +9338,7 @@ L’annexe contient les informations suivantes:
 
 [^art_663d-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### VII. Comptes <br>de groupe
+###### VI. Comptes <br>de groupe
 
 ###### 1. Etablissement obligatoire
 
@@ -9316,7 +9381,7 @@ L’annexe contient les informations suivantes:
 
 [^art_663g-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1993 (RO 1992 733 785; FF 1983 II 757).
 
-###### VIII. Protection et adaptation
+###### VII. Protection et adaptation
 
 ###### Art. 663*h*[^art_663h-1]
 
@@ -9326,9 +9391,9 @@ L’annexe contient les informations suivantes:
 
 [^art_663h-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### IX. Evaluation
+###### VIII. Evaluation
 
-###### 1. Frais de <br>fondation, <br>d’augmentation du capital et d’organisation
+###### 1. Frais de <br>fondation, <br>d’augmentation du capital et d’organi <br>sation
 
 ###### Art. 664[^art_664-1]
 
@@ -9590,7 +9655,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 [^art_684-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### H. Restriction à la transmissibilité
+##### H. Restriction <br>à la transmissibilité
 
 ###### I. Restriction <br>légale
 
@@ -9741,7 +9806,7 @@ La société peut, après avoir entendu la personne concernée, biffer les inscr
 
 <sup>3</sup> Pour les actions nominatives, les certificats intérimaires doivent être nominatifs. Le transfert est régi par les dispositions applicables à ces actions.
 
-##### J. Droits sociaux inhérents à la qualité d’actionnaire
+##### J. Droits sociaux inhérents à la qualité <br>d’actionnaire
 
 ###### I. Participation <br>à l’assemblée <br>générale
 
@@ -12556,7 +12621,7 @@ Les membres de la société qui entre dans une fédération ne peuvent être ast
 
 <sup>2</sup> Le Conseil fédéral règle les conditions auxquelles, le cas échéant, le dépôt électronique de réquisitions et de pièces justificatives aux offices du registre du commerce est admissible. Il peut édicter des dispositions sur la conservation des pièces justificatives et prescrire aux cantons l’établissement d’extraits certifiés conformes du registre du commerce sous forme électronique.
 
-[^art_929a-1]: Introduit par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RS 943.03).
+[^art_929a-1]: Introduit par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 
 ##### IV. Publicité
 
@@ -12576,7 +12641,7 @@ Le registre du commerce est public; la publicité s’applique aux demandes d’
 
 <sup>3</sup> Le Conseil fédéral édicte les prescriptions relatives à l’organisation de la *Feuille officielle suisse du commerce*.
 
-[^art_931-1]: Introduit par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RS 943.03).
+[^art_931-1]: Introduit par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 
 #### B. Inscriptions
 
@@ -13538,7 +13603,7 @@ Le porteur peut exercer ses recours contre les endosseurs, le tireur et les autr
 - 2. dans les cas de faillite du tiré, accepteur ou non, de cessation de ses paiements, même non constatée par un jugement, ou de saisie de ses biens demeurée infructueuse;
 - 3. dans les cas de faillite du tireur d’une lettre non acceptable.
 
-[^art_1033-1]: Dans le texte allemand, cet article compte deux alinéas. Le 2e al. commence à «même avant l’échéance».
+[^art_1033-1]: Dans le texte allemand, cet article compte deux alinéas. L’al. 2 commence à «même avant l’échéance».
 
 ###### 2. Protêt
 
@@ -14122,7 +14187,7 @@ La loi du pays où la lettre de change est payable règle la question de savoir 
 
 Le paiement à l’échéance, en particulier le calcul du jour de l’échéance et du paiement, de même que le paiement des lettres de change dont le montant est exprimé en monnaie étrangère, se règlent conformément à la loi du pays dans le territoire duquel le titre est payable.
 
-###### d. Droits dérivant de l’enrichissement
+###### d. Droits <br>dérivant de l’enrichissement
 
 ###### Art. 1093
 
@@ -14937,7 +15002,7 @@ Le Conseil fédéral édicte des règles pour la convocation de l’assemblée d
 
 <sup>2</sup> Ces mesures peuvent être combinées.
 
-###### b. S’il y a plus d’une communauté
+###### b. S’il y a plus d’une <br>communauté
 
 ###### Art. 1171
 
@@ -14973,7 +15038,7 @@ Le Conseil fédéral édicte des règles pour la convocation de l’assemblée d
 
 <sup>3</sup> Sont nulles les assurances données ou les attributions faites à certains créanciers au détriment des autres membres de la communauté.
 
-###### c. Etat de situation et bilan
+###### c. Etat de <br>situation et bilan
 
 ###### Art. 1175
 
@@ -15086,9 +15151,9 @@ Tout obligataire qui n’a pas adhéré aux décisions visées par les art. 1180
 
 <sup>2</sup> Sont réservées les dispositions des conditions de l’emprunt qui rendent les décisions de l’assemblée des créanciers plus difficiles à obtenir.
 
-## Dispositions transitoires de la loi fédérale du 30 mars 1911
+##### Dispositions transitoires de la loi fédérale du 30 mars 1911
 
-I. Le titre final du code civil suisse[^dispositions_transitoires_de_la_loi_fédé-1] reçoit les modifications suivantes: <br>les art. 58 et 59 de ce titre sont abrogés. <br>les art. 60 et 61 deviennent les art. 58 et 59. <br>l’art. 62 devient l’art. 60; il est modifié comme il suit: <br>...
+I. Le titre final du code civil[^dispositions_transitoires_de_la_loi_fédé-1] reçoit les modifications suivantes: <br>les art. 58 et 59 de ce titre sont abrogés. <br>les art. 60 et 61 deviennent les art. 58 et 59. <br>l’art. 62 devient l’art. 60; il est modifié comme il suit: <br>...
 
 l’art. 63, al. 1 et 2 devient l’art. 61.
 
@@ -15099,13 +15164,13 @@ Le Conseil fédéral est chargé, conformément aux dispositions de la loi féd�
 [^dispositions_transitoires_de_la_loi_fédé-1]: RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 [^dispositions_transitoires_de_la_loi_fédé-2]: [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
 
-## Dispositions finales de la modification du 23 mars 1962[^dispositions_finales_de_la_modification_-1]
+##### Dispositions finales de la modification du 23 mars 1962[^dispositions_finales_de_la_modification_-1]
 
 [^dispositions_finales_de_la_modification_-1]: Introduites par le ch. II de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
 
-### A. Privilège <br>dans la faillite
+###### A. Privilège <br>dans la faillite
 
-#### Art. 1
+###### Art. 1
 
 L’art. 219[^art_1-1] de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_1-2] est complété comme il suit:
 
@@ -15116,9 +15181,9 @@ d. ...
 [^art_1-1]: Cet art. a été partiellement modifié.
 [^art_1-2]: RS 281.1
 
-### B. Concurrence déloyale
+###### B. Concurrence déloyale
 
-#### Art. 2
+###### Art. 2
 
 Les art. 1 et 13 de la loi fédérale du 30 septembre 1943 sur la concurrence déloyale[^art_2-1] sont complétés comme il suit (à l’art. 1, let. i et k, à l’art. 13, let. h et i):
 
@@ -15126,31 +15191,31 @@ Les art. 1 et 13 de la loi fédérale du 30 septembre 1943 sur la concurrence d�
 
 [^art_2-1]: [RS 2 945; RO 1970 308, 1978 2057. RO 1988 223 art. 28]
 
-### C. Dispositions transitoires
+###### C. Dispositions transitoires
 
-#### Art. 3
+###### Art. 3
 
 <sup>1</sup> Les art. 226*f*, 226*g*, 226*h*, 226*i* et 226*k* sont également applicables aux ventes par acomptes conclues avant l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> L’art. 226*k* est seul applicable aux ventes avec paiements préalables conclues avant l’entrée en vigueur de la présente loi. Ces contrats doivent toutefois être adaptés dans le délai d’une année à l’art. 227*b*, à défaut de quoi ils sont caducs, l’avoir intégral de l’acheteur, intérêts et bonifications compris, devant lui être remis.
 
-### D. Entrée <br>en vigueur
+###### D. Entrée <br>en vigueur
 
-#### Art. 4
+###### Art. 4
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-## Dispositions finales des titres huitième et huitièmebis[^dispositions_finales_des_titres_huitième-1]
+##### Dispositions finales des titres huitième et huitièmebis[^dispositions_finales_des_titres_huitième-1]
 
 [^dispositions_finales_des_titres_huitième-1]: Introduites par le ch. II de la LF du 15 déc. 1989, en vigueur depuis le 1er juillet 1990 (RO 1990 802 834: FF 1985 I 1369).
 
-### Art. 1
+###### Art. 1
 
 L’arrêté fédéral du 30 juin 1972[^art_1-3] instituant des mesures contre les abus dans le secteur locatif est abrogé.
 
 [^art_1-3]: [RO 1972 1531, 1977 1269, 1982 1234, 1987 1189]
 
-### Art. 2
+###### Art. 2
 
 La loi fédérale du 4 octobre 1985 sur le bail à ferme agricole[^art_2-2] est modifiée comme il suit:
 
@@ -15177,7 +15242,7 @@ Art. 25b
 [^art_2-2]: RS 221.213.2. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 [^art_2-3]: Cet art. a actuellement une nouvelle teneur.
 
-### Art. 3
+###### Art. 3
 
 La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_3-1] est modifiée comme il suit:
 
@@ -15201,9 +15266,9 @@ Art. 283, al. 1
 [^art_3-2]: Cet art. a actuellement une nouvelle teneur.
 [^art_3-3]: Ce titre a actuellement une nouvelle teneur.
 
-### Art. 4
+###### Art. 4
 
-Le code pénal suisse[^art_4-1] est modifié comme il suit:
+Le code pénal[^art_4-1] est modifié comme il suit:
 
 Art. 325bis
 
@@ -15220,27 +15285,27 @@ Art. 326bis
 [^art_4-1]: RS 311.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 [^art_4-2]: Cet art. a actuellement une nouvelle teneur.
 
-### Art. 5
+###### Art. 5
 
 <sup>1</sup> Les dispositions sur la protection contre le congé en matière de baux à loyer et de baux à ferme portant sur des habitations ou des locaux commerciaux s’appliquent à tous les baux à loyer et à ferme pour lesquels le congé est donné après l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> Lorsqu’un bail à loyer ou à ferme a été résilié avant l’entrée en vigueur de la présente loi et que le congé ne produit effet qu’après cette date, les délais pour contester le congé et pour demander une prolongation du bail (art. 273) ne commencent à courir qu’au moment de l’entrée en vigueur de la présente loi.
 
-### Art. 6
+###### Art. 6
 
 <sup>1</sup> La présente loi est sujette au référendum facultatif.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-## Dispositions finales et transitoires du titre dixième[^dispositions_finales_et_transitoires_du_-1]
+##### Dispositions finales et transitoires du titre dixième[^dispositions_finales_et_transitoires_du_-1]
 
 [^dispositions_finales_et_transitoires_du_-1]: Introduites par le ch. II de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461 1503; FF 1967 II 249).
 
-### Modification <br>du CO
+###### Modification <br>du CO
 
-#### Art. 1
+###### Art. 1
 
-Le code des obligations du 30 mars 1911 est modifié comme il suit:[^art_1-4]
+Le code des obligations est modifié comme il suit:[^art_1-4]
 
 1\. Art. 34, al. 1
 
@@ -15292,11 +15357,11 @@ Ne concerne que le texte allemand.
 
 [^art_1-4]: Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 
-### Modification <br>du CC
+###### Modification <br>du CC
 
-#### Art. 2
+###### Art. 2
 
-Le code civil suisse du 10 décembre 1907[^art_2-4] est modifié comme il suit:
+Le code civil[^art_2-4] est modifié comme il suit:
 
 1\. Art. 89bis, titre marginal et al. 1, 3, 4[^art_2-5]
 
@@ -15309,9 +15374,9 @@ Le code civil suisse du 10 décembre 1907[^art_2-4] est modifié comme il suit:
 [^art_2-4]: RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 [^art_2-5]: L’al. 4 est abrogé.
 
-### Modification de la loi sur le <br>contrat d’assurance
+###### Modification de la loi sur le <br>contrat d’assurance
 
-#### Art. 3
+###### Art. 3
 
 La loi fédérale du 2 avril 1908 sur le contrat d’assurance[^art_3-4] est modifiée comme il suit:
 
@@ -15321,9 +15386,9 @@ Art. 87
 
 [^art_3-4]: RS 221.229.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
-### Modification <br>de la loi sur l’agriculture
+###### Modification <br>de la loi sur l’agriculture
 
-#### Art. 4
+###### Art. 4
 
 La loi fédérale du 3 octobre 1951 sur l’amélioration de l’agriculture et le maintien de la population paysanne (loi sur l’agriculture)[^art_4-3] est modifiée comme il suit:
 
@@ -15333,9 +15398,9 @@ Art. 100, al. 1
 
 [^art_4-3]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
 
-### Modification <br>de la loi <br>sur le travail
+###### Modification <br>de la loi <br>sur le travail
 
-#### Art. 5
+###### Art. 5
 
 La loi fédérale du 13 mars 1964 sur le travail dans l’industrie, l’artisanat et le commerce[^art_5-1] est modifiée comme il suit:
 
@@ -15353,9 +15418,9 @@ La loi fédérale du 13 mars 1964 sur le travail dans l’industrie, l’artisan
 
 [^art_5-1]: RS 822.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-### Abrogation <br>de dispositions de droit fédéral
+###### Abrogation <br>de dispositions de droit fédéral
 
-#### Art. 6
+###### Art. 6
 
 Sont abrogés dès l’entrée en vigueur de la présente loi:
 
@@ -15384,9 +15449,9 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 [^art_6-10]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RO 1979 1687 art. 75]
 [^art_6-11]: RS 822.11
 
-### Adaptation <br>des rapports juridiques nés sous l’empire <br>de l’ancien droit
+###### Adaptation <br>des rapports juridiques nés sous l’empire <br>de l’ancien droit
 
-#### Art. 7
+###### Art. 7
 
 <sup>1</sup> Les contrats de travail (contrats individuels de travail, contrats-types de travail et conventions collectives de travail) existant au moment de l’entrée en vigueur de la présente loi doivent être adaptés à ses dispositions dans le délai d’une année; passé ce délai, la présente loi est applicable à tous les contrats de travail.
 
@@ -15395,19 +15460,19 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 [^art_7-1]: er janv. 1972
 [^art_7-2]: Nouvelle teneur selon le ch. I de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 1972 1974; FF 1976 I 1273).
 
-### Entrée <br>en vigueur
+###### Entrée <br>en vigueur
 
-#### Art. 8
+###### Art. 8
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-## Dispositions finales du chapitre IV du titre treizième[^dispositions_finales_du_chapitre_iv_du_t-1]
+##### Dispositions finales du chapitre IV du titre treizième[^dispositions_finales_du_chapitre_iv_du_t-1]
 
 [^dispositions_finales_du_chapitre_iv_du_t-1]: Introduites par le ch. II de la LF du 4 fév. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 813 819; FF 1947 III 681).
 
-### A. Régime <br>transitoire
+###### A. Régime <br>transitoire
 
-#### Art. 1
+###### Art. 1
 
 <sup>1</sup> Les art. 418*d*, al. 1, 418*f*, al. 1, 418*k*, al. 2, 418*o*, 418*p*, 418*r* et 418*s* s’appliquent immédiatement aux contrats d’agence déjà conclus à l’entrée en vigueur de la nouvelle loi.
 
@@ -15415,9 +15480,9 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 <sup>3</sup> Sauf convention contraire, les dispositions du présent chapitre seront également applicables, après l’expiration du délai de deux ans, aux contrats déjà conclus à l’entrée en vigueur de la nouvelle loi par des personnes n’exerçant qu’accessoirement la profession d’agent.
 
-### B. Privilège <br>dans la faillite
+###### B. Privilège <br>dans la faillite
 
-#### Art. 2
+###### Art. 2
 
 L’art. 219[^art_2-6] de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_2-7] est complété par la disposition suivante:
 
@@ -15426,13 +15491,13 @@ L’art. 219[^art_2-6] de la loi fédérale du 11 avril 1889 sur la poursuite po
 [^art_2-6]: Cet art. a été partiellement modifié.
 [^art_2-7]: RS 281.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
-### C. Entrée <br>en vigueur
+###### C. Entrée <br>en vigueur
 
-#### Art. 3
+###### Art. 3
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-## Dispositions transitoires du titre vingtième[^dispositions_transitoires_du_titre_vingt-1]
+##### Dispositions transitoires du titre vingtième[^dispositions_transitoires_du_titre_vingt-1]
 
 [^dispositions_transitoires_du_titre_vingt-1]: Introduites par le ch. II de la LF du 10 déc. 1941, en vigueur depuis le 1er juillet 1942 (RO 58 279 290 646; FF 1939 II 857).
 
@@ -15453,23 +15518,23 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 [^dispositions_transitoires_du_titre_vingt-2]: RS 631.0
 
-## Dispositions finales et transitoires des titres <br>vingt-quatrième à trente-troisième[^dispositions_finales_et_transitoires_des-1]
+##### Dispositions finales et transitoires des titres <br>vingt-quatrième à trente-troisième[^dispositions_finales_et_transitoires_des-1]
 
 [^dispositions_finales_et_transitoires_des-1]: Introduites par la LF du 18 déc. 1936 (RO 53 185; FF 1928 I 233, 1932 I 217).
 
-### A. Application du titre final
+###### A. Application du titre final
 
-#### Art. 1
+###### Art. 1
 
-Les dispositions du titre final du code civil suisse du 10 décembre 1907[^art_1-5] sont applicables aux matières régies par la présente loi.
+Les dispositions du titre final du code civil[^art_1-5] sont applicables aux matières régies par la présente loi.
 
 [^art_1-5]: RS 210
 
-### B. Adaptation des sociétés <br>de l’ancien droit au nouveau régime légal
+###### B. Adaptation des sociétés <br>de l’ancien droit au nouveau régime légal
 
-#### I. En général
+###### I. En général
 
-##### Art. 2
+###### Art. 2
 
 <sup>1</sup> Les sociétés anonymes, les sociétés en commandite par actions et les sociétés coopératives inscrites sur le registre du commerce lors de l’entrée en vigueur de la présente loi, et qui ne seraient pas conformes aux règles de celle-ci, sont tenues d’adapter, dans un délai de cinq ans, leurs statuts aux exigences de la législation nouvelle.
 
@@ -15479,38 +15544,38 @@ Les dispositions du titre final du code civil suisse du 10 décembre 1907[^art_1
 
 <sup>4</sup> Le Conseil fédéral peut, dans un cas déterminé, prolonger l’application de la loi ancienne aux sociétés coopératives d’assurance et de crédit. La demande doit lui en être faite avant l’expiration de trois ans à partir de l’entrée en vigueur de la loi.
 
-#### II. Fonds de bienfaisance
+###### II. Fonds de bienfaisance
 
-##### Art. 3
+###### Art. 3
 
 Si des sociétés anonymes, sociétés en commandite par actions et sociétés coopératives ont, avant l’entrée en vigueur de la présente loi, affecté des biens d’une façon reconnaissable à la création et au soutien d’oeuvres de bienfaisance[^art_3-5] au profit d’employés, d’ouvriers ou de sociétaires, elles sont tenues d’adapter ces fonds dans le délai de cinq ans aux dispositions des art. 673[^art_3-6] et 862.
 
 [^art_3-5]: Actuellement «de prévoyance» (LF du 21 mars 1958 – RO 1958 389).
 [^art_3-6]: Cet article a actuellement une nouvelle teneur.
 
-##### Art. 4[^art_4-4]
+###### Art. 4[^art_4-4]
 
 [^art_4-4]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
 
-### C. Règles concernant le bilan
+###### C. Règles concernant le bilan
 
-#### I. Dérogation <br>en cas de crise économique
+###### I. Dérogation <br>en cas de crise économique
 
-##### Art. 5
+###### Art. 5
 
 <sup>1</sup> Lorsque des difficultés économiques extraordinaires l’exigent, le Conseil fédéral peut prescrire que les personnes et sociétés tenues de dresser un bilan auront le droit de déroger aux règles prévues par le présent code en matière de bilan. La décision doit être publiée.
 
 <sup>2</sup> Lorsqu’une telle décision a été appliquée pour l’établissement d’un bilan, il en est fait mention dans ce dernier.
 
-#### II. ...
+###### II. ...
 
-##### Art. 6[^art_6-12]
+###### Art. 6[^art_6-12]
 
 [^art_6-12]: Sans objet.
 
-### D. Responsabilité des membres d’une société <br>coopérative
+###### D. Responsabilité des membres d’une société <br>coopérative
 
-#### Art. 7
+###### Art. 7
 
 <sup>1</sup> Les modifications que subit, de par la présente loi, la responsabilité des membres de sociétés coopératives ne peuvent porter atteinte aux droits des créanciers existant lors de l’entrée en vigueur de la législation nouvelle.
 
@@ -15520,25 +15585,25 @@ Si des sociétés anonymes, sociétés en commandite par actions et sociétés c
 
 [^art_7-3]: RO 27 321
 
-### E. Raisons <br>de commerce
+###### E. Raisons <br>de commerce
 
-#### Art. 8
+###### Art. 8
 
 <sup>1</sup> Les raisons de commerce existant lors de l’entrée en vigueur de la présente loi et qui ne seraient pas conformes à ses dispositions peuvent subsister sans changement pendant deux ans à compter de ce moment.
 
 <sup>2</sup> Toutefois, si elles subissent dans l’intervalle des modifications quelconques, elles doivent être mises en harmonie avec les règles de la législation nouvelle.
 
-### F. Papiers- <br>valeurs
+###### F. Papiers- <br>valeurs
 
-#### I. Titres <br>nominatifs
+###### I. Titres <br>nominatifs
 
-##### Art. 9
+###### Art. 9
 
 Les livrets de caisse d’épargne et de dépôt, les certificats d’épargne et de dépôt, créés comme titres nominatifs avant l’entrée en vigueur de la législation nouvelle, sont régis par les dispositions de l’art. 977 relatives à l’annulation de titres même si le débiteur ne s’est pas expressément réservé, dans le titre, la faculté de payer sans que ce dernier lui soit présenté ou soit annulé.
 
-#### II. Actions
+###### II. Actions
 
-##### 1. Valeur <br>nominale
+###### 1. Valeur <br>nominale
 
 ###### Art. 10
 
@@ -15547,7 +15612,7 @@ Les actions émises avant l’entrée en vigueur de la présente loi peuvent:
 - 1. conserver une valeur nominale inférieure à 100 francs;
 - 2. être réduites dans les trois ans dès l’entrée en vigueur de la présente loi, à une valeur nominale inférieure à 100 francs en cas de réduction du capital social.
 
-##### 2. Actions <br>au porteur <br>non entièrement <br>libérées
+###### 2. Actions <br>au porteur <br>non entièrement <br>libérées
 
 ###### Art. 11
 
@@ -15555,30 +15620,30 @@ Les actions émises avant l’entrée en vigueur de la présente loi peuvent:
 
 <sup>2</sup> Les droits et obligations des souscripteurs et acquéreurs de ces titres sont régis par le droit jusqu’ici en vigueur.
 
-#### III. Lettres <br>de change <br>et chèques
+###### III. Lettres <br>de change <br>et chèques
 
-##### Art. 12
+###### Art. 12
 
 Les lettres de change et les chèques créés avant l’entrée en vigueur de la présente loi sont soumis, pour tous leurs effets, au droit ancien.
 
-### G. Communauté des créanciers
+###### G. Communauté des créanciers
 
-#### Art. 13
+###### Art. 13
 
 Les dispositions de l’ordonnance du 20 février 1918[^art_13-2] sur la communauté des créanciers dans les emprunts par obligations, de même que les arrêtés complémentaires du Conseil fédéral[^art_13-3], demeurent applicables aux cas qui ont été réglés sous leur empire.
 
 [^art_13-2]: [RO 34 231, 35 301, 36 637 913]
 [^art_13-3]: [RO 51 684, 53 454, 57 1549, 58 936, 62 1072, 63 1343]
 
-### H. ...
+###### H. ...
 
-#### Art. 14[^art_14-3]
+###### Art. 14[^art_14-3]
 
 [^art_14-3]: Abrogé par le ch. I let. c de l’annexe à la LF du 18 déc. 1987 sur le droit international privé (RS 291).
 
-### J. Modification de la loi <br>sur la poursuite pour dettes <br>et la faillite
+###### J. Modification de la loi <br>sur la poursuite pour dettes <br>et la faillite
 
-#### Art. 15
+###### Art. 15
 
 La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_15-1] est ainsi modifiée:
 
@@ -15587,19 +15652,19 @@ La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^
 [^art_15-1]: RS 281.1
 [^art_15-2]: Il s’agit des art. 39 al. 1 ch. 4bis et 7bis, 39 al. 2, 47 al. 3, 68*a*, 178 al. 2 ch. 2, 182 ch. 4, 183 et 219 al. 4 2e classe let. e*,* dont les modifications sont insérées dans ladite loi.
 
-### K. Rapport avec <br>la loi sur les banques
+###### K. Rapport avec <br>la loi sur les banques
 
-#### I. Réserve <br>générale
+###### I. Réserve <br>générale
 
-##### Art. 16
+###### Art. 16
 
 Demeurent réservées les prescriptions de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^art_16-1].
 
 [^art_16-1]: RS 952.0
 
-#### II. Modification de certaines prescriptions
+###### II. Modification de certaines prescriptions
 
-##### Art. 17
+###### Art. 17
 
 La loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^art_17-1] est modifiée comme il suit:
 
@@ -15623,17 +15688,17 @@ La loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne
 [^art_17-2]: Cet art. est abrogé.
 [^art_17-3]: Cet art. a actuellement une nouvelle teneur.
 
-### L. Abrogation du droit civil fédéral
+###### L. Abrogation du droit civil fédéral
 
-#### Art. 18
+###### Art. 18
 
 Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes les dispositions contraires du droit civil fédéral, en particulier la troisième partie du code fédéral des obligations, du 14 juin 1881[^art_18-1], intitulée: «Des sociétés commerciales, des papiers-valeurs et des raisons de commerce» (art. 552 à 715, 720 à 880).
 
 [^art_18-1]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1. RS 2 3 tit. fin. art. 60 al. 2]
 
-### M. Entrée en <br>vigueur de la présente loi
+###### M. Entrée en <br>vigueur de la présente loi
 
-#### Art. 19
+###### Art. 19
 
 <sup>1</sup> La présente loi entre en vigueur le 1er juillet 1937.
 
@@ -15643,23 +15708,23 @@ Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes
 
 [^art_19-1]: Ce chapitre a été mis en vigueur selon le texte du 1er avril 1949. Pour le texte primitif, voir RO 53 185.
 
-## Dispositions finales du titre vingt-sixième[^dispositions_finales_du_titre_vingt_sixi-1]
+##### Dispositions finales du titre vingt-sixième[^dispositions_finales_du_titre_vingt_sixi-1]
 
 [^dispositions_finales_du_titre_vingt_sixi-1]: Introduites par le ch. III de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-### A. Titre final <br>du code civil
+###### A. Titre final <br>du code civil
 
-#### Art. 1
+###### Art. 1
 
 Le titre final du code civil[^art_1-6] est applicable à la présente loi.
 
 [^art_1-6]: RS 210
 
-### B. Adaptation <br>au nouveau régime légal
+###### B. Adaptation <br>au nouveau régime légal
 
-#### I. En général
+###### I. En général
 
-##### Art. 2
+###### Art. 2
 
 <sup>1</sup> Les sociétés anonymes et les sociétés en commandite par actions inscrites au registre du commerce lors de l’entrée en vigueur de la présente loi et qui ne seraient pas conformes aux règles de celle-ci sont tenues d’adapter leurs statuts aux exigences de la législation nouvelle dans un délai de cinq ans.
 
@@ -15667,9 +15732,9 @@ Le titre final du code civil[^art_1-6] est applicable à la présente loi.
 
 <sup>3</sup> Les autres dispositions statutaires incompatibles avec le nouveau régime légal restent en vigueur jusqu’à leur adaptation, mais au plus pendant cinq ans.
 
-#### II. Dispositions particulières
+###### II. Dispositions particulières
 
-##### 1. Bons de <br>participation et de jouissance
+###### 1. Bons de <br>participation et de jouissance
 
 ###### Art. 3
 
@@ -15679,13 +15744,13 @@ Le titre final du code civil[^art_1-6] est applicable à la présente loi.
 
 <sup>3</sup> Les titres autres que ceux qui sont mentionnés au al. 1 sont soumis aux nouvelles dispositions sur les bons de jouissance, même s’ils sont qualifiés de bons de participation. Ils doivent être qualifiés conformément au nouveau droit dans un délai de cinq ans et ne peuvent plus avoir de valeur nominale. Les statuts doivent être modifiés en conséquence. La conversion en bons de participation est réservée.
 
-##### 2. Refus des <br>propriétaires d’actions <br>nominatives
+###### 2. Refus des <br>propriétaires d’actions <br>nominatives
 
 ###### Art. 4
 
 En complément à l’art. 685d, al. 1, la société peut, en vertu d’une disposition statutaire, refuser l’acquéreur d’actions nominatives cotées en bourse, pour autant et aussi longtemps que leur acceptation pourrait empêcher la société de produire la preuve exigée par la législation fédérale relative à la composition du cercle des actionnaires.
 
-##### 3. Actions <br>à droit de vote privilégié
+###### 3. Actions <br>à droit de vote privilégié
 
 ###### Art. 5
 
@@ -15693,15 +15758,15 @@ Les sociétés qui, en application de l’art. 10 des dispositions finales et tr
 
 [^art_5-2]: Ci-devant.
 
-##### 4. Majorités qualifiées
+###### 4. Majorités qualifiées
 
 ###### Art. 6
 
 Si une société, en reproduisant simplement des dispositions de l’ancien droit, a repris dans ses statuts, pour certaines décisions, les dispositions relatives à des majorités qualifiées, elle peut dans l’année qui suit l’entrée en vigueur de cette loi décider de s’adapter au nouveau droit à la majorité absolue des voix représentées a l’assemblée générale.
 
-### C. Modification de lois fédérales
+###### C. Modification de lois fédérales
 
-#### Art. 7
+###### Art. 7
 
 Sont modifiées:
 
@@ -15747,11 +15812,11 @@ Art. 4, al. 1, let. b
 
 3\. Loi fédérale du 23 juin 1978 sur la surveillance des <br>assurances[^art_7-11]
 
-Art. 21, al. 2 à 4[^art_7-12]
+Art. 21, al. 2 à 4
 
 …
 
-Art. 42, al. 1, let. a[^art_7-13]
+Art. 42, al. 1, let. a
 
 …
 
@@ -15762,23 +15827,21 @@ Art. 42, al. 1, let. a[^art_7-13]
 [^art_7-8]: Cette disposition a actuellement une nouvelle teneur.
 [^art_7-9]: Ces dispositions sont abrogées.
 [^art_7-10]: RS 642.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
-[^art_7-11]: RS 961.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[^art_7-12]: L’al. 4 a actuellement une nouvelle teneur.
-[^art_7-13]: Cette disposition a actuellement une nouvelle teneur.
+[^art_7-11]: [RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 2363 annexe ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe ch. 28, 29, 2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269 annexe ch. I 3]. Voir actuellement la loi du 17 déc. 2004 (RS 961.01).
 
-### D. Référendum
+###### D. Référendum
 
-#### Art. 8
+###### Art. 8
 
 La présente loi est sujette au référendum facultatif.
 
-### E. Entrée <br>en vigueur
+###### E. Entrée <br>en vigueur
 
-#### Art. 9
+###### Art. 9
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-## Dispositions finales du chapitre II du titre <br>trente-quatrième[^dispositions_finales_du_chapitre_ii_du_t-1]
+##### Dispositions finales du chapitre II du titre <br>trente-quatrième[^dispositions_finales_du_chapitre_ii_du_t-1]
 
 [^dispositions_finales_du_chapitre_ii_du_t-1]: Introduites par le ch. II de la LF du 1er avril 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820 830; FF 1947 III 905).
 
