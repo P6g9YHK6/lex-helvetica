@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20060521/fr"
-version_date: "2006-05-21"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20070101/fr"
+version_date: "2007-01-01"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -223,6 +223,12 @@ La liberté de l’art est garantie.
 
 <sup>3</sup> Toute personne qui ne dispose pas de ressources suffisantes a droit, à moins que sa cause paraisse dépourvue de toute chance de succès, à l’assistance judiciaire gratuite. Elle a en outre droit à l’assistance gratuite d’un défenseur, dans la mesure où la sauvegarde de ses droits le requiert.
 
+#### Art. 29*a*[^art_29agarantie-1] Garantie de l’accès au juge
+
+Toute personne a droit à ce que sa cause soit jugée par une autorité judiciaire. La Confédération et les cantons peuvent, par la loi, exclure l’accès au juge dans des cas exceptionnels.
+
+[^art_29agarantie-1]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005 – RO 2002 3148, 2006 1059; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
+
 #### Art. 30 Garanties de procédure judiciaire
 
 <sup>1</sup> Toute personne dont la cause doit être jugée dans une procédure judiciaire a droit à ce que sa cause soit portée devant un tribunal établi par la loi, compétent, indépendant et impartial. Les tribunaux d’exception sont interdits.
@@ -401,10 +407,10 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>3</sup> La loi fixe les conditions requises pour la déclaration de force obligatoire générale et l’obligation d’adhérer à des conventions et règle la procédure.[^art_48ad-4]
 
-[^art_48ad-1]: Accepté en votation populaire du 28 nov. 2004 (AF du 3 oct. 2003, ACF du 26 janv. 2005 - FF 2002 2155, 2003 6035, 2005 883). Cet art., à l'exception des al. 1 let. b et c et 3, n'est pas encore en vigueur.
-[^art_48ad-2]: Acceptée en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_48ad-3]: Acceptée en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_48ad-4]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_48ad-1]: Accepté en votation populaire du 28 nov. 2004 (AF du 3 oct. 2003, ACF du 26 janv. 2005 – FF 2002 2155, 2003 6035, 2005 883). Cet art., à l’exception des al. 1 let. b et c et 3, n’est pas encore en vigueur.
+[^art_48ad-2]: Acceptée en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_48ad-3]: Acceptée en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_48ad-4]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 49 Primauté et respect du droit fédéral
 
@@ -532,7 +538,7 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>3</sup> Dans l’exécution de leurs tâches, ils s’emploient à ce que les filières de formation générale et les voies de formation professionnelle trouvent une reconnaissance sociale équivalente.
 
-[^art_61aespace-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_61aespace-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 62 Instruction publique
 
@@ -548,11 +554,11 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>6</sup> Les cantons sont associés à la préparation des actes de la Confédération qui affectent leurs compétences; leur avis revêt un poids particulier.[^art_62instruction-5]
 
-[^art_62instruction-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_62instruction-2]: Cet al. introduit par la modification du 3. oct. 2003 (FF 2003 6035, 2005 883) n'est pas encore en vigueur.
-[^art_62instruction-3]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_62instruction-4]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_62instruction-5]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_62instruction-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_62instruction-2]: Cet al. introduit par la modification du 3. oct. 2003 (FF 2003 6035, 2005 883) n’est pas encore en vigueur.
+[^art_62instruction-3]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_62instruction-4]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_62instruction-5]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 63[^art_63formation-1] Formation professionnelle
 
@@ -560,7 +566,7 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>2</sup> Elle encourage la diversité et la perméabilité de l’offre dans ce domaine.
 
-[^art_63formation-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_63formation-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 63*a*[^art_63ahautes-1] Hautes écoles
 
@@ -574,7 +580,7 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>5</sup> Si la Confédération et les cantons n’atteignent pas les objectifs communs par leurs efforts de coordination, la Confédération légifère sur les niveaux d’enseignement et sur le passage de l’un à l’autre, sur la formation continue et sur la reconnaissance des institutions et des diplômes. De plus, la Confédération peut lier le soutien aux hautes écoles à des principes de financement uniformes et le subordonner à la répartition des tâches entre les hautes écoles dans les domaines particulièrement onéreux.
 
-[^art_63ahautes-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_63ahautes-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 64 Recherche
 
@@ -584,8 +590,8 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>3</sup> Elle peut gérer, créer ou reprendre des centres de recherche.
 
-[^art_64recherche-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_64recherche-2]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_64recherche-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_64recherche-2]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 64*a*[^art_64aformation-1] Formation continue
 
@@ -595,7 +601,7 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>3</sup> La loi fixe les domaines et les critères.
 
-[^art_64aformation-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_64aformation-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 65 Statistique
 
@@ -603,7 +609,7 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>2</sup> Elle peut légiférer sur l’harmonisation et la tenue des registres officiels afin de rationaliser la collecte.
 
-[^art_65statistique-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_65statistique-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 66 Aides à la formation
 
@@ -611,7 +617,7 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>2</sup> En complément des mesures cantonales et dans le respect de l’autonomie cantonale en matière d’instruction publique, elle peut, par ailleurs, prendre elle-même des mesures destinées à promouvoir la formation.
 
-[^art_66aides-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_66aides-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 67 Encouragement des enfants et des jeunes[^art_67encouragement-1]
 
@@ -619,8 +625,8 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>2</sup> En complément des mesures cantonales, la Confédération peut favoriser les activités extra-scolaires des enfants et des jeunes.[^art_67encouragement-2]
 
-[^art_67encouragement-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_67encouragement-2]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 - RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_67encouragement-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_67encouragement-2]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 68 Sport
 
@@ -1157,13 +1163,13 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 
 #### Section 10: Droit civil, droit pénal, métrologie
 
-##### Art. 122 Droit civil
+##### Art. 122[^art_122droit-1] Droit civil
 
-<sup>1</sup> La législation en matière de droit civil relève de la compétence de la Confédération.
+<sup>1</sup> La législation en matière de droit civil et de procédure civile relève de la compétence de la Confédération.
 
-<sup>2</sup> L’organisation judiciaire, la procédure et l’administration de la justice en matière de droit civil sont du ressort des cantons.
+<sup>2</sup> L’organisation judiciaire et l’administration de la justice en matière de droit civil sont du ressort des cantons, sauf disposition contraire de la loi.
 
-<sup>3</sup> Les jugements civils ayant force de chose jugée sont exécutoires dans toute la Suisse.
+[^art_122droit-1]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005 – RO 2002 3148, 2006 1059; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
 
 ##### Art. 123[^art_123droit-1] Droit pénal
 
@@ -1187,7 +1193,7 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 
 <sup>3</sup> Toute expertise concernant le délinquant est établie par au moins deux experts indépendants qui prennent en considération tous les éléments pertinents.
 
-[^art_123a-1]: Accepté en votation populaire du 8 fév. 2004 (AF du 20 juin 2003, ACF du 21 avril 2004 - RO 2004 2341; FF 2000 3124, 2001 3265, 2003 3979, 2004 2045).
+[^art_123a-1]: Accepté en votation populaire du 8 fév. 2004 (AF du 20 juin 2003, ACF du 21 avril 2004 – RO 2004 2341; FF 2000 3124, 2001 3265, 2003 3979, 2004 2045).
 
 ##### Art. 124 Aide aux victimes
 
@@ -1226,8 +1232,8 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 <sup>1</sup> La Confédération peut percevoir des impôts directs:
 
 - a. d’un taux maximal de 11,5 pour cent sur les revenus des personnes physiques;
-- b. d’un taux maximal de 9,8 pour cent sur le bénéfice net des personnes morales;
-- c. d’un taux maximal de 0,825 pour mille sur le capital et les réserves des personnes morales.
+- b. [^art_128imp-2] d’un taux maximal de 8,5 pour cent sur le bénéfice net des personnes morales;
+- c. ...[^art_128imp-3]
 
 <sup>2</sup> Lorsqu’elle fixe les tarifs, elle prend en considération la charge constituée par les impôts directs des cantons et des communes.
 
@@ -1236,6 +1242,8 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 <sup>4</sup> Les cantons effectuent la taxation et la perception. Trois dixièmes du produit brut de l’impôt leur sont attribués; un sixième au moins de ces montants est affecté à la péréquation financière intercantonale.
 
 [^art_128imp-1]: * avec disposition transitoire
+[^art_128imp-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
+[^art_128imp-3]: Abrogée en votation populaire du 28 nov. 2004, avec effet au 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
 
 #### Art. 129 Harmonisation fiscale
 
@@ -1245,16 +1253,20 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>3</sup> La Confédération peut légiférer afin de lutter contre l’octroi d’avantages fiscaux injustifiés.
 
-#### Art. 130 Taxe sur la valeur ajoutée[^art_130taxe-1]*
+#### Art. 130[^art_130taxe-1] Taxe sur la valeur ajoutée[^art_130taxe-2]*
 
-<sup>1</sup> La Confédération peut percevoir une taxe sur la valeur ajoutée, d’un taux maximal de 6,5 %, sur les livraisons de biens et les prestations de services, y compris les livraisons à soi-même, ainsi que sur les importations.
+<sup>1</sup> La Confédération peut percevoir une taxe sur la valeur ajoutée, d’un taux normal de 6,5 % au plus et d’un taux réduit d’au moins 2,0 %, sur les livraisons de biens et les prestations de services, y compris les prestations à soi-même, ainsi que sur les importations.
 
-2 5 % du produit de cette taxe sont affectés à des mesures en faveur des classes inférieures de revenus.
+<sup>2</sup> Pour l’imposition des prestations du secteur de l’hébergement, la loi peut fixer un taux plus bas, inférieur au taux normal et supérieur au taux réduit.[^art_130taxe-3]
 
-<sup>3</sup> Si, par suite de l’évolution de la pyramide des âges, le financement de l’assurance-vieillesse, survivants et invalidité n’est plus assuré, la Confédération peut dans une loi fédérale, relever d’un point au plus le taux de la taxe sur la valeur ajoutée[^art_130taxe-2].
+<sup>3</sup> Si, par suite de l’évolution de la pyramide des âges, le financement de l’assurance-vieillesse, survivants et invalidité n’est plus assuré, la Confédération peut, dans une loi fédérale, relever de 1 point au plus le taux normal de la taxe sur la valeur ajoutée et de 0,3 point au plus son taux réduit.[^art_130taxe-4]
 
-[^art_130taxe-1]: * avec disposition transitoire
-[^art_130taxe-2]: Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 1 à 3 de la loi du 2 sept. 1999 sur la TVA (RS 641.20) qui fixe, avec effet au 1er janv. 2001, le taux ordinaire à 7,6 %, le taux réduit à 2,4 % et jusqu’au 31 déc. 2006, le taux spécial grevant les prestations du secteur de l’hébergement à 3,6 %.
+4 5 % du produit non affecté de la taxe sont employés à la réduction des primes de l’assurance-maladie en faveur des classes de revenus inférieures, à moins que la loi n’attribue ce montant à une autre utilisation en faveur de ces classes.
+
+[^art_130taxe-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
+[^art_130taxe-2]: * avec disposition transitoire
+[^art_130taxe-3]: A partir du 1er janv. 2001, l’impôt sur les prestations du secteur de l’hébergement est de 3,6 % jusqu’au 31 déc. 2010 (art. 36 al. 2 la LF du 2 sept. 1999 régissant la taxe sur la valeur ajoutée - RS 641.20).
+[^art_130taxe-4]: Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 1 à 3 de la loi du 2 sept. 1999 sur la TVA (RS 641.20) qui fixe, avec effet au 1er janv. 2001, le taux ordinaire à 7,6 %, le taux réduit à 2,4 %.
 
 #### Art. 131 Impôts à la consommation spéciaux*
 
@@ -1316,7 +1328,7 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 [^art_138initiative-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
 
-#### Art. 139 (nouveau)[^art_139-1] Initiative populaire rédigée tendant à la révision partielle de la Constitution
+#### Art. 139 (nouveau)[^art_139-1] Initiative populaire rédigée tendant à la révision <br> partielle de la Constitution
 
 1 100 000 citoyens et citoyennes ayant le droit de vote peuvent, dans un délai de 18 mois à compter de la publication officielle de leur initiative, demander la révision partielle de la Constitution sous la forme d’un projet rédigé.
 
@@ -1757,7 +1769,9 @@ Le Conseil fédéral soumet à l’Assemblée fédérale des projets relatifs au
 
 <sup>2</sup> La loi peut attribuer au Conseil fédéral d’autres tâches et d’autres compétences.
 
-### Chapitre 4: Tribunal fédéral
+### Chapitre 4:[^chapitre_4_tribunal_fédéral_et_autres_au-1] Tribunal fédéral et autres autorités judiciaires
+
+[^chapitre_4_tribunal_fédéral_et_autres_au-1]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005 – RO 2002 3148, 2006 1059; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
 
 #### Art. 188 Rôle du Tribunal fédéral
 
@@ -1765,30 +1779,40 @@ Le Conseil fédéral soumet à l’Assemblée fédérale des projets relatifs au
 
 <sup>2</sup> La loi règle l’organisation et la procédure.
 
-<sup>3</sup> Le Tribunal fédéral règle l’organisation de son administration.
+<sup>3</sup> Le Tribunal fédéral s’administre lui-même.
 
-<sup>4</sup> Lors de l’élection des juges du Tribunal fédéral, l’Assemblée fédérale veille à ce que les langues officielles soient représentées.
+#### Art. 189 Compétences du Tribunal fédéral
 
-#### Art. 189 Juridiction constitutionnelle
+<sup>1</sup> Le Tribunal fédéral connaît des contestations pour violation:
 
-<sup>1</sup> Le Tribunal fédéral connaît:
+- a. du droit fédéral;
+- b. du droit international;
+- c. du droit intercantonal;
+- d. des droits constitutionnels cantonaux;
+- e. de l’autonomie des communes et des autres garanties accordées par les cantons aux corporations de droit public;
+- f. des dispositions fédérales et cantonales sur les droits politiques.
 
-- a. des réclamations pour violation de droits constitutionnels;
-- b. des réclamations pour violation de l’autonomie des communes et des autres garanties accordées par les cantons aux corporations de droit public;
-- c. des réclamations pour violation de traités internationaux ou de conventions intercantonales;
-- d. des différends de droit public entre la Confédération et les cantons ou entre les cantons.
+<sup>2</sup> Il connaît des différends entre la Confédération et les cantons ou entre les cantons.
 
-<sup>2</sup> La loi peut confier à d’autres autorités fédérales la tâche de trancher certains litiges.
+<sup>3</sup> La loi peut conférer d’autres compétences au Tribunal fédéral.
 
-#### Art. 190 Juridiction civile, pénale et administrative
+<sup>4</sup> Les actes de l’Assemblée fédérale et du Conseil fédéral ne peuvent pas être portés devant le Tribunal fédéral. Les exceptions sont déterminées par la loi.
 
-<sup>1</sup> La loi règle la compétence du Tribunal fédéral en matière civile, pénale et administrative ainsi que dans d’autres domaines du droit.
+#### Art. 190 Droit applicable
 
-<sup>2</sup> Les cantons peuvent, avec l’approbation de l’Assemblée fédérale, placer sous la juridiction du Tribunal fédéral des différends qui relèvent du droit administratif cantonal.
+Le Tribunal fédéral et les autres autorités sont tenus d’appliquer les lois fédérales et le droit international.[^art_190droit-1]
 
-#### Art. 191 Droit applicable
+[^art_190droit-1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
 
-Le Tribunal fédéral et les autres autorités sont tenus d’appliquer les lois fédérales et le droit international.
+#### Art. 191 Accès au Tribunal fédéral
+
+<sup>1</sup> La loi garantit l’accès au Tribunal fédéral.
+
+<sup>2</sup> Elle peut prévoir une valeur litigieuse minimale pour les contestations qui ne portent pas sur une question juridique de principe.
+
+<sup>3</sup> Elle peut exclure l’accès au Tribunal fédéral dans des domaines déterminés.
+
+<sup>4</sup> Elle peut prévoir une procédure simplifiée pour les recours manifestement infondés.
 
 #### Art. 191*a*[^art_191aautres-1] Autres autorités judiciaires de la Confédération
 
@@ -1799,6 +1823,16 @@ Le Tribunal fédéral et les autres autorités sont tenus d’appliquer les lois
 <sup>3</sup> La loi peut instituer d’autres autorités judiciaires de la Confédération.
 
 [^art_191aautres-1]: Accepté en votation populaire du 12 mars 2000, en vigueur pour l’al. 1 depuis le 1er avril 2003 et pour les al. 2 et 3 depuis le 1er sept. 2005 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002, AF du 2 mars 2005 – RO 2002 3148 3147, 2005 1475; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000, 2004 4481).
+
+#### Art. 191*b* Autorités judiciaires des cantons
+
+<sup>1</sup> Les cantons instituent des autorités judiciaires pour connaître des contestations de droit civil et de droit public ainsi que des affaires pénales.
+
+<sup>2</sup> Ils peuvent instituer des autorités judiciaires communes.
+
+#### Art. 191*c* Indépendance des autorités judiciaires
+
+Dans l’exercice de leurs compétences juridictionnelles, les autorités judiciaires sont indépendantes et ne sont soumises qu’à la loi.
 
 ## Titre 6: Révision de la Constitution et dispositions transitoires
 
@@ -1880,7 +1914,7 @@ Le trafic de transit des marchandises doit avoir été transféré de la route a
 - b. utiliser deux tiers au plus du produit de la redevance sur le trafic des poids lourds liée aux prestations ou à la consommation prévue à l’art. 85;
 - c. utiliser les fonds provenant de l’impôt sur les huiles minérales prévu à l’art. 86, al. 3, let. b, pour couvrir à raison de 25 % les coûts occasionnés par les lignes de base de la NLFA;
 - d. prélever des fonds sur le marché des capitaux, jusqu’à concurrence de 25 % au plus des coûts occasionnés par les projets de la NLFA, RAIL 2000 et le raccordement de la Suisse orientale et occidentale au réseau européen des trains à haute performance;
-- e. relever de 0,1 point tous les taux de l’impôt sur la valeur ajoutée (y compris le supplément) prévus à l’art. 196, ch. 14, et fixés à l’art. 130;
+- e. [^art_196dispositions-3] relever de 0,1 point les taux de la taxe sur la valeur ajoutée fixés à l’art. 130, al. 1 à 3;
 - f. faire appel aux possibilités d’un financement complémentaire privé ou réalisé grâce à des organisations internationales.
 
 <sup>3</sup> Le financement des grands projets ferroviaires mentionnés à l’al. 1 est assuré par un fonds juridiquement dépendant de la Confédération et doté d’une comptabilité propre. Les ressources provenant des redevances et impôts mentionnés à l’al. 2 sont comptabilisées dans le compte financier de la Confédération et versées au fonds durant la même année. La Confédération peut accorder des avances au fonds. L’Assemblée fédérale édicte le règlement du fonds sous la forme d’une ordonnance.
@@ -1905,7 +1939,7 @@ Jusqu’à l’adoption d’une législation, les cantons sont tenus à la recon
 
 7\. Disposition transitoire ad art. 103 (Politique structurelle)
 
-Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-3] dès l’entrée en vigueur de la Constitution, à subordonner à un besoin l’ouverture de nouveaux établissements dans un secteur déterminé de l’hôtellerie et de la restauration pour assurer l’existence de parties importantes de ce secteur.
+Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-4] dès l’entrée en vigueur de la Constitution, à subordonner à un besoin l’ouverture de nouveaux établissements dans un secteur déterminé de l’hôtellerie et de la restauration pour assurer l’existence de parties importantes de ce secteur.
 
 8\. Disposition transitoire ad art. 106 (Jeux de hasard)
 
@@ -1924,7 +1958,7 @@ Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-3] 
 
 <sup>1</sup> Le Conseil fédéral règle les modalités jusqu’à l’entrée en vigueur de la nouvelle législation fédérale.
 
-<sup>2</sup> Le jour de la fête nationale n’est pas compté au nombre des jours fériés fixés à l’art. 18, al. 2, de la loi du 13 mars 1964 sur le travail[^art_196dispositions-4].
+<sup>2</sup> Le jour de la fête nationale n’est pas compté au nombre des jours fériés fixés à l’art. 18, al. 2, de la loi du 13 mars 1964 sur le travail[^art_196dispositions-5].
 
 10\. Disposition transitoire ad art. 112 (Assurance-vieillesse, survivants et <br>invalidité)
 
@@ -1934,7 +1968,7 @@ Tant que l’assurance-vieillesse, survivants et invalidité fédérale ne couvr
 
 Les assurés qui font partie de la génération d’entrée et qui, pour cette raison, ne disposent pas d’un temps de cotisation complet doivent recevoir, en fonction de leur revenu, la protection minimale accordée par la loi après une période dont la durée varie entre dix et vingt ans à compter de l’entrée en vigueur de la loi.
 
-12\. Disposition transitoire ad art. 126[^art_196dispositions-5] (Gestion des finances)
+12\. Disposition transitoire ad art. 126[^art_196dispositions-6] (Gestion des finances)
 
 <sup>1</sup> Les excédents de dépenses enregistrés dans le compte financier de la Confédération sont réduits par des économies jusqu’à ce que l’équilibre des comptes soit pour l’essentiel atteint.
 
@@ -1959,72 +1993,13 @@ Les assurés qui font partie de la génération d’entrée et qui, pour cette r
 
 <sup>10</sup> La présente disposition transitoire reste en vigueur jusqu’à ce qu’elle soit remplacée par des mesures de droit constitutionnel visant à limiter le déficit et l’endettement.
 
-13\. Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
+13.[^art_196dispositions-7] Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
 
-L’impôt fédéral direct peut être prélevé jusqu’à la fin de 2006.
+L’impôt fédéral direct peut être prélevé jusqu’à la fin de 2020.
 
-14\. Disposition transitoire ad art. 130 (Taxe sur la valeur ajoutée)
+14.[^art_196dispositions-8] Disposition transitoire ad art. 130 (Durée du prélèvement de l’impôt)
 
-<sup>1</sup> Jusqu’à l’entrée en vigueur d’une loi sur la taxe sur la valeur ajoutée, le Conseil fédéral édicte des dispositions d’exécution. Les principes suivants sont applicables:
-
-- a. Sont imposables:
-  - 1. les livraisons de biens et les prestations de services qu’une entreprise effectue à titre onéreux sur le territoire suisse (y compris la livraison à soi-même);
-  - 2. l’importation de biens.
-- b. Ne sont pas imposables et ne donnent pas droit à la déduction de l’impôt préalable:
-  - 1. les prestations effectuées par la Poste Suisse dans le cadre des services réservés, à l’exception du transport de personnes;
-  - 2. les prestations dans le domaine de la santé;
-  - 3. les prestations dans le domaine de l’assistance sociale et de la sécurité sociale;
-  - 4. les prestations de services dans le domaine de l’éducation, de l’enseignement, de la protection de l’enfance et de la jeunesse;
-  - 5. les prestations de services culturels;
-  - 6. les opérations d’assurances;
-  - 7. les opérations dans le domaine du marché monétaire et du marché des capitaux, à l’exception de la gestion de fortune et du recouvrement de créances;
-  - 8. le transfert, la location sur une certaine durée et l’affermage de biens-fonds;
-  - 9. les paris, loteries et autres jeux de hasard;
-  - 10. les prestations de services que des organismes sans but lucratif fournissent à leurs membres, moyennant une cotisation fixée statutairement;
-  - 11. les livraisons de timbres officiels suisses utilisés comme tels.
-- En vue de sauvegarder la neutralité concurrentielle ou de simplifier la perception de l’impôt, l’imposition volontaire des transactions mentionnées ci-dessus peut être autorisée et le droit de déduire l’impôt préalable, accordé.
-- c. Sont exonérées de l’impôt et donnent droit à la déduction de l’impôt préalable:
-  - 1. l’exportation de biens et les prestations de services effectuées à l’étranger;
-  - 2. les prestations de services liées à l’exportation et au transit de biens.
-- d. Ne sont pas assujettis à l’impôt grevant les transactions effectuées sur le territoire suisse:
-  - 1. les entreprises dont le chiffre d’affaires annuel imposable n’excède pas 75 000 francs;
-  - 2. les entreprises dont le chiffre d’affaires annuel imposable n’excède pas 250 000 francs, à la condition qu’après déduction de l’impôt préalable, le montant d’impôt restant ne dépasse pas régulièrement 4000 francs par année;
-  - 3. les agriculteurs, sylviculteurs et horticulteurs livrant exclusivement des produits provenant de leur propre exploitation, ainsi que les marchands de bétail;
-  - 4. les artistes-peintres et les sculpteurs, pour les œuvres d’art qu’ils ont créées personnellement.
-- En vue de sauvegarder la neutralité concurrentielle ou de simplifier la perception de l’impôt, l’assujettissement volontaire des entreprises et des personnes mentionnées ci-dessus peut être autorisé et le droit de déduire l’impôt préalable, accordé.
-- e. L’impôt s’élève:
-  - 1. à 2 % sur la livraison et l’importation des biens suivants, qui peuvent être définis de manière plus précise par le Conseil fédéral:
-    - – eau amenée par des conduites;
-    - – denrées alimentaires solides et liquides, à l’exclusion des boissons alcooliques;
-    - – bétail, volailles, poissons;
-    - – céréales;
-    - – semences, tubercules et oignons à planter, plantes vivantes, boutures, greffons, ainsi que fleurs coupées et rameaux, également en bouquets, couronnes et arrangements analogues;
-    - – médicaments;
-    - – fourrages, acides destinés à l’ensilage, litières, engrais et préparations pour la protection des plantes;
-    - – journaux, revues et livres, ainsi que d’autres imprimés dans la mesure définie par le Conseil fédéral;
-  - 2. à 2 % sur les prestations des organismes de radio et de télévision, lorsqu’elles n’ont pas de caractère commercial;
-  - 3. à 6,5 % sur les livraisons et l’importation d’autres biens, ainsi que sur les autres prestations soumises à l’impôt.
-- f. L’impôt se calcule sur la contre-prestation et, lorsqu’il n’y a pas de contre-prestation ou qu’il s’agit d’une importation, sur la valeur du bien ou de la prestation de service.
-- g. Est redevable de l’impôt:
-  - 1. le contribuable qui effectue une transaction imposable;
-  - 2. le destinataire de prestations de services en provenance de l’étranger, pour autant que leur coût soit supérieur à 10 000 francs par an;
-  - 3. celui qui, important un bien, est assujetti aux droits de douane ou tenu de faire une déclaration en douane.
-- h. Le contribuable doit l’impôt sur son chiffre d’affaires imposable; s’il destine les biens qui lui ont été livrés et les prestations de service qui lui ont été fournies à des transactions imposables en Suisse ou à l’étranger, il peut déduire dans son décompte à titre d’impôt préalable:
-  - 1. l’impôt que lui ont transféré d’autres contribuables;
-  - 2. l’impôt payé lors de l’importation de biens ou pour l’acquisition de prestations de services en provenance de l’étranger;
-  - 3. 2 % du prix des produits naturels qu’il a acquis auprès d’entreprises qui, en vertu de la let. d, ch. 3, ne sont pas assujetties à l’impôt.
-- Les dépenses n’ayant pas de caractère commercial ne donnent pas droit à la déduction de l’impôt préalable.
-- i. La période de décompte de l’impôt et de la déduction de l’impôt préalable s’étend, en règle générale, au trimestre civil.
-- k. Des règles dérogatoires peuvent être édictées pour l’imposition au titre de l’impôt sur le chiffre d’affaires de l’or frappé en pièces de monnaie, de l’or fin, ainsi que des biens déjà grevés d’une charge fiscale spéciale.
-- l. Des simplifications peuvent être ordonnées si elles n’affectent de façon notable ni les recettes fiscales, ni les conditions de concurrence et si elles n’entraînent pas une complication excessive des décomptes d’autres contribuables.
-- m. La soustraction d’impôt et la mise en péril de l’impôt sont punies par analogie avec les autres dispositions pénales fiscales de la Confédération.
-- n. La réglementation spéciale relative à la punissabilité des entreprises, prévue à l’art. 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_196dispositions-6], peut s’appliquer aussi au cas où une amende supérieure à 5000 francs entre en ligne de compte.
-
-<sup>2</sup> Pour les cinq premières années consécutives à l’introduction de la taxe sur la valeur ajoutée, 5 % annuels du produit de cette taxe sont affectés à la réduction des primes de l’assurance-maladie en faveur des classes de revenus inférieures. L’Assemblée fédérale décide du mode d’utilisation ultérieure de cette part de la taxe sur la valeur ajoutée.
-
-<sup>3</sup> La Confédération peut, par voie législative, fixer un taux inférieur de la taxe sur la valeur ajoutée pour les prestations touristiques fournies sur le territoire suisse, pour autant qu’elles soient consommées dans une large mesure par des étrangers et pour autant que la situation concurrentielle l’exige[^art_196dispositions-7].
-
-<sup>4</sup> La taxe sur la valeur ajoutée peut être perçue jusqu’à la fin de 2006.
+La taxe sur la valeur ajoutée peut être perçue jusqu’à la fin de 2020.
 
 15\. Disposition transitoire ad art. 131 (Impôt sur la bière)
 
@@ -2032,15 +2007,16 @@ L’impôt sur la bière sera prélevé selon le droit en vigueur jusqu’à l�
 
 16\. Disposition transitoire ad art. 132 (Part du produit de l’impôt anticipé versée aux cantons)
 
-Jusqu’à la nouvelle réglementation de la péréquation financière entre les cantons, la part du produit de l’impôt anticipé versée aux cantons est de 12 %. Si le taux de l’impôt anticipé dépasse 30 pour cent, la part des cantons est de 10 %.
+Jusqu’à la nouvelle réglementation de la péréquation financière entre les cantons, la part du produit de l’impôt anticipé versée aux cantons est de 12 %. Si le taux de l’impôt anticipé dépasse 30 %, la part des cantons est de 10 %.
 
 [^art_196dispositions-1]: Accepté en votation populaire du 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002 – RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_196dispositions-2]: RS 741.01
-[^art_196dispositions-3]: Lire: «Les cantons peuvent continuer pendant dix ans *au plus*, dès l’entrée en vigueur ...», conformément aux versions allemande et italienne, qui ont la teneur suivante: «Die Kantone können während *längstens* zehn Jahren ab Inkrafttreten ...»; «Per *non oltre* dieci anni dall’entrata in vigore ...».
-[^art_196dispositions-4]: RS 822.11
-[^art_196dispositions-5]: Il s’agit de l’art. 126, dans la teneur du 18 avril 1999.
-[^art_196dispositions-6]: RS 313.0
-[^art_196dispositions-7]: Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 2 de la loi du 2 sept. 1999 sur la TVA (RS 641.20) qui fixe, pour les prestations du secteur de l’hébergement, ce taux spécial à 3,6 % jusqu’au 31 déc. 2006.
+[^art_196dispositions-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
+[^art_196dispositions-4]: Lire: «Les cantons peuvent continuer pendant dix ans *au plus*, dès l’entrée en vigueur ...», conformément aux versions allemande et italienne, qui ont la teneur suivante: «Die Kantone können während *längstens* zehn Jahren ab Inkrafttreten ...»; «Per *non oltre* dieci anni dall’entrata in vigore ...».
+[^art_196dispositions-5]: RS 822.11
+[^art_196dispositions-6]: Il s’agit de l’art. 126, dans la teneur du 18 avril 1999.
+[^art_196dispositions-7]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
+[^art_196dispositions-8]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
 
 #### Art. 197[^art_197dispositions-1] Dispositions transitoires après acceptation de la Constitution <br>du 18 avril 1999
 
@@ -2064,7 +2040,7 @@ Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-4]
 [^art_197dispositions-3]: Accepté en votation populaire du 27 nov. 2005 (AF du 17 juin 2005, ACF du 19 janv. 2006 – RO 2006 89; FF 2003 6327, 2004 4629, 2005 3823, 2006 1037). Les ch. 2 à 6 sont réservés pour les disp. trans. concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), acceptées par le peuple et les cantons le 28 nov. 2004.
 [^art_197dispositions-4]: AF du 18 avril 1999 (RO 1999 2555; FF 1999 7145)
 
-### Dispositions finales de l’arrêté fédéral du 18 décembre 1998
+#### Dispositions finales de l’arrêté fédéral du 18 décembre 1998
 
 II
 
@@ -2125,12 +2101,17 @@ Acceptation par le peuple 51
 Accès
 
 - – à une activité économique lucrative <br>privée 27
+- – au Tribunal fédéral 191
+- – aux données relatives à son ascendance 119
+- – garantie de l’- au juge 29*a*
 
 Accession à la propriété, encouragement <br>de l’ 108
 
 Accessoires d’armes 107
 
 Accident 41
+
+- – assurance-accident 117
 
 Accusation 32
 
@@ -2236,7 +2217,7 @@ Arbitraire, interdiction de l’ 9
 
 Argovie 1
 
-Armée 58, 59, 60, 173, 185
+Armée 58, 59, 60, 173
 
 Armes 107
 
@@ -2308,10 +2289,11 @@ Autorité
 - – civile 58
 - – collégiale, principe de 177
 - – étrangère 56
-- – fédérale 143–191
+- – fédérale 143–191*b*
 - – indépendante pour les plaintes relatives aux programmes 93
 - – judiciaire de la Confédération 191*a*
-- – suprême 148
+- – judiciaire des cantons 191*c*
+- – suprême 148, 174, 188
 
 Avantages, fiscaux 129
 
@@ -2395,6 +2377,7 @@ Canton de domicile 115
 
 Cantons
 
+- – autorités judiciaires 191*c*
 - – Confédération 1
 - – droit d’initiative 160
 - – en général (Préambule)
@@ -2830,8 +2813,8 @@ Double imposition, par les cantons 127
 
 Droit
 
-- – applicable par le Tribunal fédéral 191
-- – civil 122
+- – applicable par le Tribunal fédéral 190
+- – civil 122, 191*b*
 - – d’être entendu 29
 - – d’obtenir des renseignements, pour les commissions 153
 - – de cité 37, 38
@@ -2842,6 +2825,7 @@ Droit
 - – de procédure civile 122
 - – de procédure pénale 123
 - – de proposition 160
+- – public 191*a*, 191*b*
 - – de recours à l’intérieur de l’administration 177
 - – de timbre 132, 134
 - – de vote au niveau cantonal et <br>communal 39
@@ -2851,8 +2835,8 @@ Droit
 - – du peuple 2
 - – en général 5
 - – et devoirs des Suisses et Suissesses de l’étranger 40
-- – fédéral
-- – international 5, 139, 139*a*, 141*a* 191, 193, 194, 139 ancien
+- – fédéral 189
+- – international 5, 139, 139*a*, 141*a*, 190, 193, 194, 139 ancien
 - – pénal 123
 - – politiques 34, 37, 39, 136, 164, 189
 - – régaliens des cantons 94
@@ -3136,7 +3120,6 @@ Formation
   - – en matière de radio et télévision 93
   - – politique 54, 137
 - – professionnelle 63
-- – statistique 65
 - – universitaire 95, 196 ch. 5
 
 Formations cantonales 58, 60
@@ -3155,9 +3138,11 @@ Gains de loterie 106, 132, 196 ch. 8
 
 Gamètes 119
 
-Garantie accordée aux constitutions cantonales par la Confédération 51, 172
+Garantie
 
-Garantie de la propriété 26
+- – accordée aux constitutions cantonales par la Confédération 51, 172
+- – de l’accès au juge 29*a*
+- – de la propriété 26
 
 Garanties
 
@@ -3208,7 +3193,7 @@ Handicapés 8, 108
 Harmonisation
 
 - – des impôts directs 129
-- – de l'instruction publique 62
+- – de l’instruction publique 62
 - – fiscale 129
 - – registres officiels 65
 
@@ -3274,7 +3259,7 @@ Indépendance
 
 - – de la radio et de la télévision 93
 - – de la Suisse (Préambule), 2, 54, 173, 185
-- – des autorités judiciaires 30
+- – des autorités judiciaires 30, 191*c*
 - – des cantons 3, 43, 47
 
 Inégalités 8
@@ -3385,14 +3370,14 @@ Jugement
 
 Jura 1
 
-Juridiction constitutionnelle
+Juridiction
 
 - – compétence du Tribunal fédéral 189
-- – pas pour les lois fédérales 191
+- – fédérale 191*a*
 
 Jurisprudence
 
-- – en matière de droit civil 122
+- – en matière de droit civil 122, 191*b*
 - – en matière de droit pénal 123
 - – du Tribunal fédéral 188, 189
 
@@ -3411,7 +3396,7 @@ Langues
 - – liberté de la langue 18
 - – minorités linguistiques 70
 - – nationales 4
-- – officielles 70, 188
+- – officielles 70
 
 Légalité de la privation de liberté 31
 
@@ -3466,7 +3451,7 @@ Loi
 - – contenu 164
 - – égalité 8
 - – fédérale 164, 165
-  - – applicabilité 191
+  - – applicabilité 190
   - – déclarée urgente 140, 141, 165
   - – formes 163, 164
   - – référendum facultatif 141, 141*a*
@@ -3502,12 +3487,12 @@ Majorités
 - – lors de votations populaires 142
 - – lors de votes aux chambres 159
 
-Maladie
+Maladie 41
 
-- – assurance-maladie 118
+- – assurance-maladie 117
 - – buts sociaux 41
 - – mentale 136
-- – protection contre la 119
+- – protection contre la 118
 
 Mammifères sauvages 79
 
@@ -3715,7 +3700,7 @@ Part des cantons
 - – au produit de l’impôt anticipé 196 ch. 16
 - – au produit de l’impôt fédéral direct 128
 
-Répartition des tâches entre la Confédération et les cantons 3, 54–125
+Répartition des tâches entre la <br>Confédération et les cantons 3, 54–125
 
 Participation
 
@@ -4320,7 +4305,7 @@ Traitement, cruel, inhumain ou dégradant 10, 25
 
 Traités internationaux
 
-- – applicabilité 191
+- – applicabilité 190
 - – compétence de l’Assemblée fédérale 166
 - – compétence du Conseil fédéral 184
 - – consultation 147
@@ -4359,8 +4344,10 @@ Tribunal
 
 Tribunal fédéral
 
-- – en général 188–191
+- – en général 188–191*c*
 - – en instance unique 32
+
+Tribunal pénal 191*a*
 
 Tribunaux d’exception 30
 
@@ -4445,7 +4432,7 @@ Votations populaires
 
 - – fédérales 136
 - – référendum facultatif 141, 141*a*, 142
-- – référendum obligatoire 140, 141*a*, 142
+- <br>– référendum obligatoire 140, 141*a*, 142
 - – sur des initiatives 138, 139, 139*a*, 139*b*, 139 ancien
 - – sur des lois fédérales déclarées <br>urgentes 165
 
