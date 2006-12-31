@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20060401/de"
-version_date: "2006-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 28. März 2006)
+vom 30. März 1911 (Stand am 4. Juli 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -25,10 +25,10 @@ nach Einsicht in die Botschaften des Bundesrates vom 3. März 1905 und <br>1. Ju
 
 beschliesst:
 
-Das Obligationenrecht
-
 [^preface-1]: ¶ AS 27 317 und BS 2 199
 [^preamble-1]: BBl 1905 II 1, 1909 III 725, 1911 I 845
+
+## Das Obligationenrecht
 
 ## Erste Abteilung: Allgemeine Bestimmungen
 
@@ -1400,12 +1400,13 @@ Mit dem Hauptanspruche verjähren die aus ihm entspringenden Zinse und andere Ne
 
 ###### Art. 134
 
-<sup>1</sup> Die Verjährung beginnt nicht und steht stille, falls sie begonnen hat:
+<sup>1</sup> Die Verjährung beginnt nicht und steht still, falls sie begonnen hat:
 
 - 1. [^art_134-1] für Forderungen der Kinder gegen die Eltern während der Dauer der elterlichen Sorge;
 - 2. für Forderungen der Mündel gegen den Vormund und die vormundschaftlichen Behörden während der Dauer der Vormundschaft;
 - 3. für Forderungen der Ehegatten gegeneinander während der Dauer der Ehe;
-- 4. [^art_134-2] für Forderungen der Arbeitnehmer, die mit dem Arbeitgeber in Hausgemeinschaft leben, gegen diesen während der Dauer des Arbeitsverhältnisses;
+- 3bis. [^art_134-2] für Forderungen von eingetragenen Partnerinnen oder Partnern gegeneinander, während der Dauer ihrer eingetragenen Partnerschaft;
+- 4. [^art_134-3] für Forderungen der Arbeitnehmer, die mit dem Arbeitgeber in Hausgemeinschaft leben, gegen diesen während der Dauer des Arbeitsverhältnisses;
 - 5. solange dem Schuldner an der Forderung eine Nutzniessung zusteht;
 - 6. solange eine Forderung vor einem schweizerischen Gerichte nicht geltend gemacht werden kann.
 
@@ -1414,7 +1415,8 @@ Mit dem Hauptanspruche verjähren die aus ihm entspringenden Zinse und andere Ne
 <sup>3</sup> Vorbehalten bleiben die besondern Vorschriften des Schuldbetreibungs- und Konkursrechtes.
 
 [^art_134-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
-[^art_134-2]: Fassung gemäss Ziff. II Art. 1 Ziff. 5 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+[^art_134-2]: Eingefügt durch Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
+[^art_134-3]: Fassung gemäss Ziff. II Art. 1 Ziff. 5 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
 ##### IV. Unterbrechung der Verjährung
 
@@ -3192,11 +3194,17 @@ Der Mieter einer beweglichen Sache, die seinem privaten Gebrauch dient und vom V
 
 <sup>2</sup> Kann der Ehegatte diese Zustimmung nicht einholen oder wird sie ihm ohne triftigen Grund verweigert, so kann er den Richter anrufen.
 
+<sup>3</sup> Die gleiche Regelung gilt bei eingetragenen Partnerschaften sinngemäss.[^art_266m-1]
+
+[^art_266m-1]: Eingefügt durch Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
+
 ###### b. Kündigung durch den Vermieter
 
-###### Art. 266*n*
+###### Art. 266*n*[^art_266n-1]
 
-Die Kündigung durch den Vermieter sowie die Ansetzung einer Zahlungsfrist mit Kündigungsandrohung (Art. 257*d*) sind dem Mieter und seinem Ehegatten separat zuzustellen.
+Die Kündigung durch den Vermieter sowie die Ansetzung einer Zahlungsfrist mit Kündigungsandrohung (Art. 257*d*) sind dem Mieter und seinem Ehegatten, seiner eingetragenen Partnerin oder seinem eingetragenen Partner separat zuzustellen.
+
+[^art_266n-1]: Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 ###### 3. Nichtigkeit der Kündigung
 
@@ -3479,6 +3487,10 @@ Legt der Erstreckungsentscheid oder die Erstreckungsvereinbarung nichts anderes 
 <sup>1</sup> Dient die gemietete Sache als Wohnung der Familie, so kann auch der Ehegatte des Mieters die Kündigung anfechten, die Erstreckung des Mietverhältnisses verlangen oder die übrigen Rechte ausüben, die dem Mieter bei Kündigung zustehen.
 
 <sup>2</sup> Vereinbarungen über die Erstreckung sind nur gültig, wenn sie mit beiden Ehegatten abgeschlossen werden.
+
+<sup>3</sup> Die gleiche Regelung gilt bei eingetragenen Partnerschaften sinngemäss.[^art_273a-1]
+
+[^art_273a-1]: Eingefügt durch Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 ##### E. Untermiete
 
@@ -3966,7 +3978,7 @@ Haben mehrere eine Sache gemeinschaftlich entlehnt, so haften sie solidarisch.
 
 ##### C. Beendigung
 
-###### I. Bei bestimmtem Gebrauch
+###### I. Bei <br>bestimmtem Gebrauch
 
 ###### Art. 309
 
@@ -4542,9 +4554,9 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 
 <sup>4</sup> Arbeitnehmer, die das 50. Altersjahr überschritten haben, dürfen höchstens die Freizügigkeitsleistung, auf die sie im 50. Altersjahr Anspruch gehabt hätten, oder die Hälfte der Freizügigkeitsleistung im Zeitpunkt der Verpfändung als Pfand einsetzen.
 
-<sup>5</sup> Ist der Arbeitnehmer verheiratet, so ist die Verpfändung nur zulässig, wenn sein Ehegatte schriftlich zustimmt. Kann er die Zustimmung nicht einholen oder wird sie ihm verweigert, so kann er das Gericht anrufen.
+<sup>5</sup> Ist der Arbeitnehmer verheiratet, so ist die Verpfändung nur zulässig, wenn sein Ehegatte schriftlich zustimmt. Kann er die Zustimmung nicht einholen oder wird sie ihm verweigert, so kann er das Gericht anrufen. Die gleiche Regelung gilt bei eingetragenen Partnerschaften.[^art_331d-2]
 
-<sup>6</sup> Wird das Pfand vor dem Vorsorgefall oder vor der Barauszahlung verwertet, so finden die Artikel 30*d*–30*f* und 83*a* des Bundesgesetzes vom 25. Juni 1982[^art_331d-2] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge Anwendung.
+<sup>6</sup> Wird das Pfand vor dem Vorsorgefall oder vor der Barauszahlung verwertet, so finden die Artikel 30*d*–30*f* und 83*a* des Bundesgesetzes vom 25. Juni 1982[^art_331d-3] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge Anwendung.
 
 <sup>7</sup> Der Bundesrat bestimmt:
 
@@ -4552,7 +4564,8 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 - b. welche Voraussetzungen bei der Verpfändung von Anteilscheinen einer Wohnbaugenossenschaft oder ähnlicher Beteiligungen zu erfüllen sind.
 
 [^art_331d-1]: Eingefügt durch Ziff. II des BG vom 17. Dez. 1993 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Jan. 1995 (AS 1994 2372 2378; BBl 1992 VI 237).
-[^art_331d-2]: SR 831.40
+[^art_331d-2]: Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
+[^art_331d-3]: SR 831.40
 
 ###### 2. Vorbezug
 
@@ -4566,19 +4579,20 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 
 <sup>4</sup> Mit dem Bezug wird gleichzeitig der Anspruch auf Vorsorgeleistungen entsprechend den jeweiligen Vorsorgereglementen und den technischen Grundlagen der Vorsorgeeinrichtung gekürzt. Um eine Einbusse des Vorsorgeschutzes durch eine Leistungskürzung bei Tod oder Invalidität zu vermeiden, bietet die Vorsorgeeinrichtung eine Zusatzversicherung an oder vermittelt eine solche.
 
-<sup>5</sup> Ist der Arbeitnehmer verheiratet, so ist der Bezug nur zulässig, wenn sein Ehegatte schriftlich zustimmt. Kann er die Zustimmung nicht einholen oder wird sie ihm verweigert, so kann er das Gericht anrufen.
+<sup>5</sup> Ist der Arbeitnehmer verheiratet, so ist der Bezug nur zulässig, wenn sein Ehegatte schriftlich zustimmt. Kann er die Zustimmung nicht einholen oder wird sie ihm verweigert, so kann er das Gericht anrufen. Die gleiche Regelung gilt bei eingetragenen Partnerschaften.[^art_331e-2]
 
-<sup>6</sup> Werden Ehegatten vor Eintritt eines Vorsorgefalls geschieden, so gilt der Vorbezug als Freizügigkeitsleistung und wird nach den Artikeln 122, 123 und 141 des Zivilgesetzbuches[^art_331e-2] sowie Artikel 22 des Freizügigkeitsgesetzes vom 17. Dezember 1993[^art_331e-3] geteilt.[^art_331e-4]
+<sup>6</sup> Werden Ehegatten vor Eintritt eines Vorsorgefalls geschieden, so gilt der Vorbezug als Freizügigkeitsleistung und wird nach den Artikeln 122, 123 und 141 des Zivilgesetzbuches[^art_331e-3] sowie Artikel 22 des Freizügigkeitsgesetzes vom 17. Dezember 1993[^art_331e-4] geteilt. Die gleiche Regelung gilt bei gerichtlicher Auflösung einer eingetragenen Partnerschaft.[^art_331e-5]
 
 <sup>7</sup> Wird durch den Vorbezug oder die Verpfändung die Liquidität der Vorsorgeeinrichtung in Frage gestellt, so kann diese die Erledigung der entsprechenden Gesuche aufschieben. Sie legt in ihrem Reglement eine Prioritätenordnung für das Aufschieben dieser Vorbezüge beziehungsweise Verpfändungen fest. Der Bundesrat regelt die Einzelheiten.
 
-<sup>8</sup> Im Übrigen gelten die Artikel 30*d*–30*f* und 83*a* des Bundesgesetzes vom 25. Juni 1982[^art_331e-5] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
+<sup>8</sup> Im Übrigen gelten die Artikel 30*d*–30*f* und 83*a* des Bundesgesetzes vom 25. Juni 1982[^art_331e-6] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
 
 [^art_331e-1]: Eingefügt durch Ziff. II des BG vom 17. Dez. 1993 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Jan. 1995 (AS 1994 2372 2378; BBl 1992 VI 237).
-[^art_331e-2]: SR 210
-[^art_331e-3]: SR 831.42
-[^art_331e-4]: Fassung gemäss Anhang Ziff. 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
-[^art_331e-5]: SR 831.40
+[^art_331e-2]: Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
+[^art_331e-3]: SR 210
+[^art_331e-4]: SR 831.42
+[^art_331e-5]: Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
+[^art_331e-6]: SR 831.40
 
 ###### 3. Einschränkungen während einer Unterdeckung der Vorsorgeeinrichtung
 
@@ -4907,7 +4921,9 @@ Wird der Arbeitgeber zahlungsunfähig, so kann der Arbeitnehmer das Arbeitsverh�
 
 <sup>1</sup> Mit dem Tod des Arbeitnehmers erlischt das Arbeitsverhältnis.
 
-<sup>2</sup> Der Arbeitgeber hat jedoch den Lohn für einen weiteren Monat und nach fünfjähriger Dienstdauer für zwei weitere Monate, gerechnet vom Todestag an, zu entrichten, sofern der Arbeitnehmer den Ehegatten oder minderjährige Kinder oder bei Fehlen dieser Erben andere Personen hinterlässt, denen gegenüber er eine Unterstützungspflicht erfüllt hat.
+<sup>2</sup> Der Arbeitgeber hat jedoch den Lohn für einen weiteren Monat und nach fünfjähriger Dienstdauer für zwei weitere Monate, gerechnet vom Todestag an, zu entrichten, sofern der Arbeitnehmer den Ehegatten, die eingetragene Partnerin, den eingetragenen Partner oder minderjährige Kinder oder bei Fehlen dieser Erben andere Personen hinterlässt, denen gegenüber er eine Unterstützungspflicht erfüllt hat.[^art_338-1]
+
+[^art_338-1]: Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 ###### 2. Tod des <br>Arbeitgebers
 
@@ -4947,7 +4963,9 @@ Wird der Arbeitgeber zahlungsunfähig, so kann der Arbeitnehmer das Arbeitsverh�
 
 <sup>1</sup> Endigt das Arbeitsverhältnis eines mindestens 50 Jahre alten Arbeitnehmers nach 20 oder mehr Dienstjahren, so hat ihm der Arbeitgeber eine Abgangsentschädigung auszurichten.
 
-<sup>2</sup> Stirbt der Arbeitnehmer während des Arbeitsverhältnisses, so ist die Entschädigung dem überlebenden Ehegatten oder den minderjährigen Kindern oder bei Fehlen dieser Erben anderen Personen auszurichten, denen gegenüber er eine Unterstützungspflicht erfüllt hat.
+<sup>2</sup> Stirbt der Arbeitnehmer während des Arbeitsverhältnisses, so ist die Entschädigung dem überlebenden Ehegatten, der eingetragenen Partnerin, dem eingetragenen Partner oder den minderjährigen Kindern oder bei Fehlen dieser Erben anderen Personen auszurichten, denen gegenüber er eine Unterstützungspflicht erfüllt hat.[^art_339b-1]
+
+[^art_339b-1]: Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 ###### b. Höhe und <br>Fälligkeit
 
@@ -5265,7 +5283,7 @@ Durch den Lehrvertrag verpflichten sich der Arbeitgeber, die lernende Person fü
 
 Durch den Heimarbeitsvertrag verpflichtet sich der Heimarbeitnehmer[^art_351-1], in seiner Wohnung oder in einem andern, von ihm bestimmten Arbeitsraum allein oder mit Familienangehörigen Arbeiten im Lohn für den Arbeitgeber auszuführen.
 
-[^art_351-1]: Ausdruck gemäss Art. 21 Ziff. 1 des Heimarbeitsgesetzes vom 20. März 1981, in Kraft seit 1. April 1983 (SR 822.31). Diese Änderung ist in den Art. 351-354 und 362 Abs. 1 berücksichtigt.
+[^art_351-1]: Ausdruck gemäss Art. 21 Ziff. 1 des Heimarbeitsgesetzes vom 20. März 1981, in Kraft seit 1. April 1983 (SR 822.31). Diese Änd. ist in den Art. 351-354 und 362 Abs. 1 berücksichtigt.
 
 ###### 2. Bekanntgabe der Arbeitsbedingungen
 
@@ -5519,7 +5537,7 @@ Den Arbeitgeber- und den Arbeitnehmerverbänden steht ein Anspruch auf gerichtli
 Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, so stellt er dem zuständigen Bundesamt[^art_360f-2] ein Exemplar zu.
 
 [^art_360f-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
-[^art_360f-2]: Gegenwärtig Staatssekretariat für Wirtschaft (seco)
+[^art_360f-2]: Gegenwärtig Staatssekretariat für Wirtschaft (SECO).
 
 #### Vierter Abschnitt: Zwingende Vorschriften
 
@@ -7092,7 +7110,7 @@ Haben mehrere eine Sache, deren Rechtsverhältnisse streitig oder unklar sind, z
 
 ### Zwanzigster Titel:[^zwanzigster_titel_die_bürgschaft-1] Die Bürgschaft
 
-[^zwanzigster_titel_die_bürgschaft-1]: Fassung gemäss Ziff. I des BG vom 10. Dez. 1941, in Kraft seit 1. Juli 1942 (AS 58 279 290 644; BBl 1939 II 841). Die Ueb zu diesem Tit. siehe am Schluss des OR.
+[^zwanzigster_titel_die_bürgschaft-1]: Fassung gemäss Ziff. I des BG vom 10. Dez. 1941, in Kraft seit 1. Juli 1942 (AS 58 279 290 644; BBl 1939 II 841). Die UeB zu diesem Tit. siehe am Schluss des OR.
 
 #### A. Voraussetzungen
 
@@ -7136,10 +7154,10 @@ Haben mehrere eine Sache, deren Rechtsverhältnisse streitig oder unklar sind, z
 
 <sup>3</sup> Für nachträgliche Abänderungen einer Bürgschaft ist die Zustimmung des andern Ehegatten nur erforderlich, wenn der Haftungsbetrag erhöht oder eine einfache Bürgschaft in eine Solidarbürgschaft umgewandelt werden soll, oder wenn die Änderung eine erhebliche Verminderung der Sicherheiten bedeutet.
 
-<sup>4</sup> …[^art_494-2]
+<sup>4</sup> Die gleiche Regelung gilt bei eingetragenen Partnerschaften sinngemäss.[^art_494-2]
 
 [^art_494-1]: Aufgehoben durch Ziff. I des BG vom 17. Juni 2005 (Bürgschaften. Zustimmung des Ehegatten), mit Wirkung seit 1. Dez. 2005 (AS 2005 5097 5098; BBl 2004 4955 4965).
-[^art_494-2]: Aufgehoben durch Ziff. II 2 des BG vom 5. Okt. 1984 über die Änderung des ZGB (AS 1986 122; BBl 1979 II 1191).
+[^art_494-2]: Aufgehoben durch Ziff. II 2 des BG vom 5. Okt. 1984 über die Änderung des ZGB (AS 1986 122; BBl 1979 II 1191). Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 #### B. Inhalt
 
@@ -8835,7 +8853,7 @@ Der Verwaltungsrat gibt in einem schriftlichen Bericht Rechenschaft über:
 
 [^art_652g-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### i. Eintragung in das Handelsregister; Nichtigkeit vorher ausgegebener Aktien
+###### i. Eintragung in das Handelsregister; Nichtigkeit vorher ausgegebener <br>Aktien
 
 ###### Art. 652*h*[^art_652h-1]
 
@@ -9069,7 +9087,7 @@ Die Statuten können den Partizipanten einen Anspruch auf einen Vertreter im Ver
 
 <sup>4</sup> Sofern die Statuten nichts anderes bestimmen, dürfen die Vorrechte und die statutarischen Mitwirkungsrechte von Partizipanten nur mit Zustimmung einer besonderen Versammlung der betroffenen Partizipanten und der Generalversammlung der Aktionäre beschränkt oder aufgehoben werden.
 
-[^art_656f-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745)
+[^art_656f-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
 ###### b. Bezugsrechte
 
@@ -9081,7 +9099,7 @@ Die Statuten können den Partizipanten einen Anspruch auf einen Vertreter im Ver
 
 <sup>3</sup> Wird das Partizipationskapital oder das Aktienkapital allein oder verhältnismässig stärker als das andere erhöht, so sind die Bezugsrechte so zuzuteilen, dass Aktionäre und Partizipanten am gesamten Kapital gleich wie bis anhin beteiligt bleiben können.
 
-[^art_656g-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745)
+[^art_656g-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
 ##### M. Genussscheine
 
@@ -9222,7 +9240,7 @@ Die Anteile am Gewinn und am Liquidationsergebnis sind, sofern die Statuten nich
 
 [^art_663a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### IV. Anhang
+###### IV. Anhang <br>1. Im <br>Allgemeinen
 
 ###### Art. 663*b*[^art_663b-1]
 
@@ -9243,7 +9261,47 @@ Der Anhang enthält:
 
 [^art_663b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### V. Beteiligungsverhältnisse <br>bei Publikumsgesellschaften
+###### 2. Zusätzliche <br>Angaben bei <br>Gesellschaften <br>mit kotierten <br>Aktien <br>a. Vergütungen
+
+###### Art. 663*b*bis[^art_663bbis-1]
+
+<sup>1</sup> Gesellschaften, deren Aktien an einer Börse kotiert sind, haben im Anhang zur Bilanz anzugeben:
+
+- 1. alle Vergütungen, die sie direkt oder indirekt an gegenwärtige Mitglieder des Verwaltungsrates ausgerichtet haben;
+- 2. alle Vergütungen, die sie direkt oder indirekt an Personen ausgerichtet haben, die vom Verwaltungsrat ganz oder zum Teil mit der Geschäftsführung betraut sind (Geschäftsleitung);
+- 3. alle Vergütungen, die sie direkt oder indirekt an gegenwärtige Mitglieder des Beirates ausgerichtet haben;
+- 4. Vergütungen, die sie direkt oder indirekt an frühere Mitglieder des Verwaltungsrates, der Geschäftsleitung und des Beirates ausgerichtet haben, sofern sie in einem Zusammenhang mit der früheren Tätigkeit als Organ der Gesellschaft stehen oder nicht marktüblich sind;
+- 5. nicht marktübliche Vergütungen, die sie direkt oder indirekt an Personen ausgerichtet haben, die den in den Ziffern 1–4 genannten Personen nahe stehen.
+
+<sup>2</sup> Als Vergütungen gelten insbesondere:
+
+- 1. Honorare, Löhne, Bonifikationen und Gutschriften;
+- 2. Tantiemen, Beteiligungen am Umsatz und andere Beteiligungen am Geschäftsergebnis;
+- 3. Sachleistungen;
+- 4. die Zuteilung von Beteiligungen, Wandel- und Optionsrechten;
+- 5. Abgangsentschädigungen;
+- 6. Bürgschaften, Garantieverpflichtungen, Pfandbestellungen zugunsten Dritter und andere Sicherheiten;
+- 7. der Verzicht auf Forderungen;
+- 8. Aufwendungen, die Ansprüche auf Vorsorgeleistungen begründen oder erhöhen;
+- 9. sämtliche Leistungen für zusätzliche Arbeiten.
+
+<sup>3</sup> Im Anhang zur Bilanz sind zudem anzugeben:
+
+- 1. alle Darlehen und Kredite, die den gegenwärtigen Mitgliedern des Verwaltungsrates, der Geschäftsleitung und des Beirates gewährt wurden und noch ausstehen;
+- 2. Darlehen und Kredite, die zu nicht marktüblichen Bedingungen an frühere Mitglieder des Verwaltungsrates, der Geschäftsleitung und des Beirates gewährt wurden und noch ausstehen;
+- 3. Darlehen und Kredite, die zu nicht marktüblichen Bedingungen an Personen, die den in den Ziffern 1 und 2 genannten Personen nahe stehen, gewährt wurden und noch ausstehen.
+
+<sup>4</sup> Die Angaben zu Vergütungen und Krediten müssen umfassen:
+
+- 1. den Gesamtbetrag für den Verwaltungsrat und den auf jedes Mitglied entfallenden Betrag unter Nennung des Namens und der Funktion des betreffenden Mitglieds;
+- 2. den Gesamtbetrag für die Geschäftsleitung und den höchsten auf ein Mitglied entfallenden Betrag unter Nennung des Namens und der Funktion des betreffenden Mitglieds;
+- 3. den Gesamtbetrag für den Beirat und den auf jedes Mitglied entfallenden Betrag unter Nennung des Namens und der Funktion des betreffenden Mitglieds.
+
+<sup>5</sup> Vergütungen und Kredite an nahe stehende Personen sind gesondert auszuweisen. Die Namen der nahe stehenden Personen müssen nicht angegeben werden. Im Übrigen finden die Vorschriften über die Angaben zu Vergütungen und Krediten an Mitglieder des Verwaltungsrates, der Geschäftsleitung und des Beirates entsprechende Anwendung.
+
+[^art_663bbis-1]: Eingefügt durch Ziff. I des BG vom 7. Okt. 2005 (Transparenz betreffend Vergütungen an Mitglieder des Verwaltungsrates und der Geschäftsleitung), in Kraft seit 1. Jan. 2007 (AS 2006 2629 2632; BBl 2004 4471).
+
+###### b. Beteiligungen
 
 ###### Art. 663*c*[^art_663c-1]
 
@@ -9251,10 +9309,13 @@ Der Anhang enthält:
 
 <sup>2</sup> Als bedeutende Aktionäre gelten Aktionäre und stimmrechtsverbundene Aktionärsgruppen, deren Beteiligung 5 Prozent aller Stimmrechte übersteigt. Enthalten die Statuten eine tiefere prozentmässige Begrenzung der Namenaktien (Art. 685*d* Abs. 1), so gilt für die Bekanntgabepflicht diese Grenze.
 
+<sup>3</sup> Anzugeben sind weiter die Beteiligungen an der Gesellschaft sowie die Wandel- und Optionsrechte jedes gegenwärtigen Mitglieds des Verwaltungsrates, der Geschäftsleitung und des Beirates mit Einschluss der Beteiligungen der ihm nahe stehenden Personen unter Nennung des Namens und der Funktion des betreffenden Mitglieds.[^art_663c-3]
+
 [^art_663c-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 [^art_663c-2]: Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+[^art_663c-3]: Eingefügt durch Ziff. I des BG vom 7. Okt. 2005 (Transparenz betreffend Vergütungen an Mitglieder des Verwaltungsrates und der Geschäftsleitung), in Kraft seit 1. Jan. 2007 (AS 2006 2629 2632; BBl 2004 4471).
 
-###### VI. Jahresbericht
+###### V. Jahresbericht
 
 ###### Art. 663*d*[^art_663d-1]
 
@@ -9264,9 +9325,7 @@ Der Anhang enthält:
 
 [^art_663d-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### VII. Konzernrechnung
-
-###### 1. Pflicht zur <br>Erstellung
+###### VI. Konzernrechnung <br>1. Pflicht zur Erstellung
 
 ###### Art. 663*e*[^art_663e-1]
 
@@ -9307,7 +9366,7 @@ Der Anhang enthält:
 
 [^art_663g-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1993 (AS 1992 733 786; BBl 1983 II 745).
 
-###### VIII. Schutz <br>und Anpassung
+###### VII. Schutz und Anpassung
 
 ###### Art. 663*h*[^art_663h-1]
 
@@ -9317,9 +9376,7 @@ Der Anhang enthält:
 
 [^art_663h-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### IX. Bewertung
-
-###### 1. Gründungs-, Kapitalerhöhungs- und <br>Organisationskosten
+###### VIII. Bewertung <br>1. Gründungs-, Kapitalerhöhungs- und Organisationskosten
 
 ###### Art. 664[^art_664-1]
 
@@ -10829,7 +10886,7 @@ Alle mit der Prüfung der Jahres- und Konzernrechnung, der Gründung, der Kapita
 
 <sup>2</sup> Verzichtet die Konkursverwaltung auf die Geltendmachung dieser Ansprüche, so ist hierzu jeder Aktionär oder Gläubiger berechtigt. Das Ergebnis wird vorab zur Deckung der Forderungen der klagenden Gläubiger gemäss den Bestimmungen des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_757-2] verwendet. Am Überschuss nehmen die klagenden Aktionäre im Ausmass ihrer Beteiligung an der Gesellschaft teil; der Rest fällt in die Konkursmasse.
 
-<sup>3</sup> Vorbehalten bleibt die Abtretung von Ansprüchen der Gesellschaft gemäss Artikel 260 des Schuldbetreibungs- und Konkursgesetzes.
+<sup>3</sup> Vorbehalten bleibt die Abtretung von Ansprüchen der Gesellschaft gemäss Artikel 260 des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889.
 
 [^art_757-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 [^art_757-2]: SR 281.1
@@ -15069,7 +15126,7 @@ Beschlüsse im Sinne der Artikel 1180 und 1181, die das Gesetz oder vertragliche
 
 <sup>2</sup> Die erschwerenden Bestimmungen der Anleihensbedingungen über das Zustandekommen der Beschlüsse der Gläubigerversammlung bleiben vorbehalten.
 
-## Übergangsbestimmungen des Bundesgesetzes <br>vom 30. März 1911
+##### Übergangsbestimmungen des Bundesgesetzes <br>vom 30. März 1911
 
 I. Der Schlusstitel des Zivilgesetzbuches[^übergangsbestimmungen_des_bundesgesetzes-1] wird abgeändert wie folgt:
 
@@ -15079,25 +15136,24 @@ Die Artikel 60 und 61 werden zu Artikel 58 und 59.
 
 Artikel 62 wird zu Artikel 60 und erhält folgende Fassung:
 
-…[^übergangsbestimmungen_des_bundesgesetzes-2]
+…
 
 Artikel 63 Absätze 1 und 2 werden zu Artikel 61.
 
 II. Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
 
-Der Bundesrat ist beauftragt, auf Grundlage der Bestimmungen des Bundesgesetzes vom 17. Juni 1874[^übergangsbestimmungen_des_bundesgesetzes-3] betreffend die Volksabstimmung über Bundesgesetze und Bundesbeschlüsse die Bekanntmachung dieses Gesetzes zu veranstalten.
+Der Bundesrat ist beauftragt, auf Grundlage der Bestimmungen des Bundesgesetzes vom 17. Juni 1874[^übergangsbestimmungen_des_bundesgesetzes-2] betreffend die Volksabstimmung über Bundesgesetze und Bundesbeschlüsse die Bekanntmachung dieses Gesetzes zu veranstalten.
 
-[^übergangsbestimmungen_des_bundesgesetzes-1]: SR 210
-[^übergangsbestimmungen_des_bundesgesetzes-2]: Text der Änderungen siehe im ZGB.
-[^übergangsbestimmungen_des_bundesgesetzes-3]: [BS 1 173; AS 1962 789 Art. 11 Abs. 3, 1978 712 Art. 89 Bst. b]
+[^übergangsbestimmungen_des_bundesgesetzes-1]: SR 210. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[^übergangsbestimmungen_des_bundesgesetzes-2]: [BS 1 173; AS 1962 789 Art. 11 Abs. 3, 1978 712 Art. 89 Bst. b]
 
-## Schlussbestimmungen der Änderung <br>vom 23. März 1962[^schlussbestimmungen_der_änderung_vom_23_-1]
+##### Schlussbestimmungen der Änderung <br>vom 23. März 1962[^schlussbestimmungen_der_änderung_vom_23_-1]
 
 [^schlussbestimmungen_der_änderung_vom_23_-1]: Eingefügt durch Ziff. II des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
 
-### A. Konkursprivileg
+###### A. Konkursprivileg
 
-#### Art. 1
+###### Art. 1
 
 Artikel 219 des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_1-1] erhält folgenden Zusatz:
 
@@ -15108,9 +15164,9 @@ Dritte Klasse:[^art_1-2]
 [^art_1-1]: SR 281.1
 [^art_1-2]: Dieser Abschn. hat heute eine neue Fassung.
 
-### B. Unlauterer Wettbewerb
+###### B. Unlauterer Wettbewerb
 
-#### Art. 2
+###### Art. 2
 
 Die Artikel 1 und 13 des Bundesgesetzes vom 30. September 1943[^art_2-1] über den unlauteren Wettbewerb werden wie folgt ergänzt (bei Art. 1: Bst. *i* und *k*, bei Art. 13: Bst. *h* und *i*):
 
@@ -15118,31 +15174,31 @@ Die Artikel 1 und 13 des Bundesgesetzes vom 30. September 1943[^art_2-1] über d
 
 [^art_2-1]: [BS 2 951; AS 1978 2057, 1988 223 Art. 28]
 
-### C. Übergangsrecht
+###### C. Übergangsrecht
 
-#### Art. 3
+###### Art. 3
 
 <sup>1</sup> Die Artikel 226*f*, 226*g*, 226*h*, 226*i* und 226*k* finden auch auf Abzahlungsverträge Anwendung, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen worden sind.
 
 <sup>2</sup> Auf Vorauszahlungsverträge, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen wurden, findet nur Artikel 226*k* Anwendung. Solche Verträge sind indessen innert Jahresfrist den Bestimmungen des Artikels 227*b* anzupassen, widrigenfalls sie dahinfallen und dem Käufer sein gesamtes Guthaben mit allen ihm gutgeschriebenen Zinsen und Vergünstigungen auszuzahlen ist.
 
-### D. Inkrafttreten
+###### D. Inkrafttreten
 
-#### Art. 4
+###### Art. 4
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-## Schlussbestimmungen zum Achten Titel <br>und zum Achten Titelbis[^schlussbestimmungen_zum_achten_titel_und-1]
+##### Schlussbestimmungen zum Achten Titel <br>und zum Achten Titelbis[^schlussbestimmungen_zum_achten_titel_und-1]
 
 [^schlussbestimmungen_zum_achten_titel_und-1]: Eingefügt durch Ziff. II des BG vom 15. Dez. 1989, in Kraft seit 1. Juli 1990 (AS 1990 802 834; BBl 1985 I 1389).
 
-### Art. 1
+###### Art. 1
 
 Der Bundesbeschluss vom 30. Juni 1972[^art_1-3] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
 
 [^art_1-3]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
 
-### Art. 2
+###### Art. 2
 
 Das Bundesgesetz vom 4. Oktober 1985[^art_2-2] über die landwirtschaftliche Pacht wird wie folgt geändert:
 
@@ -15166,7 +15222,7 @@ Art. 22a[^art_2-4]
 [^art_2-3]: Dieser Tit. hat heute eine neue Fassung.
 [^art_2-4]: Dieser Art. hat heute eine neue Fassung.
 
-### Art. 3
+###### Art. 3
 
 Das Schuldbetreibungs- und Konkursgesetz vom 11. April 1889[^art_3-1] wird wie folgt geändert:
 
@@ -15189,9 +15245,9 @@ Art. 283 Abs. 1
 [^art_3-1]: SR 281.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 [^art_3-2]: Dieser Art. hat heute eine neue Fassung.
 
-### Art. 4
+###### Art. 4
 
-Das Strafgesetzbuch vom 21. Dezember 1937[^art_4-1] wird wie folgt <br>geändert:
+Das Strafgesetzbuch[^art_4-1] wird wie folgt geändert:
 
 Art. 325bis
 
@@ -15208,27 +15264,27 @@ Art. 326bis
 [^art_4-1]: SR 311.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 [^art_4-2]: Dieser Art. hat heute eine neue Fassung.
 
-### Art. 5
+###### Art. 5
 
 <sup>1</sup> Die Vorschriften über den Kündigungsschutz bei Miete und Pacht von Wohn- und Geschäftsräumen sind auf alle Miet- und Pachtverhältnisse anwendbar, die nach dem Inkrafttreten dieses Gesetzes gekündigt werden.
 
 <sup>2</sup> Wurde jedoch ein Miet- oder Pachtverhältnis vor dem Inkrafttreten dieses Gesetzes, aber mit Wirkung auf einen Zeitpunkt danach gekündigt, so beginnen die Fristen für die Anfechtung der Kündigung und das Erstreckungsbegehren (Art. 273) mit dem Inkrafttreten des Gesetzes.
 
-### Art. 6
+###### Art. 6
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-## Schluss- und Übergangsbestimmungen zum X. Titel[^schluss_und_übergangsbestimmungen_zum_x_-1]
+##### Schluss- und Übergangsbestimmungen zum X. Titel[^schluss_und_übergangsbestimmungen_zum_x_-1]
 
 [^schluss_und_übergangsbestimmungen_zum_x_-1]: Eingefügt durch Ziff. II des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465 1507; BBl 1967 II 241).
 
-### Änderung <br>des OR
+###### Änderung <br>des OR
 
-#### Art. 1
+###### Art. 1
 
-Das Obligationenrecht vom 30. März 1911[^art_1-4] wird wie folgt geändert:
+Das Obligationenrecht[^art_1-4] wird wie folgt geändert:
 
 1\. Art. 34 Abs. 1
 
@@ -15280,11 +15336,11 @@ Das Obligationenrecht vom 30. März 1911[^art_1-4] wird wie folgt geändert:
 
 [^art_1-4]: SR 220. Die hiernach aufgeführten Änd. sind eingefügt in diesem BG.
 
-### Änderung <br>des ZGB
+###### Änderung <br>des ZGB
 
-#### Art. 2
+###### Art. 2
 
-Das Zivilgesetzbuch (ZGB)[^art_2-5] wird wie folgt geändert:
+Das Zivilgesetzbuch[^art_2-5] wird wie folgt geändert:
 
 1\. Art. 89bis, Randtit. und Abs. 1, 3, 4[^art_2-6]
 
@@ -15297,9 +15353,9 @@ Das Zivilgesetzbuch (ZGB)[^art_2-5] wird wie folgt geändert:
 [^art_2-5]: SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 [^art_2-6]: Dieser Abs. ist heute aufgehoben.
 
-### Änderung des Versicherungsvertragsgesetzes
+###### Änderung des Versicherungsvertragsgesetzes
 
-#### Art. 3
+###### Art. 3
 
 Das Versicherungsvertragsgesetz vom 2. April 1908[^art_3-3] wird wie folgt geändert:
 
@@ -15309,9 +15365,9 @@ Art. 87
 
 [^art_3-3]: SR 221.229.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
-### Änderung des Landwirtschaftsgesetzes
+###### Änderung des Landwirtschaftsgesetzes
 
-#### Art. 4
+###### Art. 4
 
 Das Landwirtschaftsgesetz vom 3. Oktober 1951[^art_4-3] wird wie folgt geändert:
 
@@ -15321,9 +15377,9 @@ Art. 100 Abs. 1
 
 [^art_4-3]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1571 2080 Anhang Ziff. 11 3033 Art. 92 Ziff. 4, 1994 28, 1995 1469 Art. 59 Ziff. 3 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2, 2783, 1997 1187 1190, 1998 1822. AS 1998 3033 Anhang Bst. c]
 
-### Änderung des Arbeitsgesetzes
+###### Änderung des Arbeitsgesetzes
 
-#### Art. 5
+###### Art. 5
 
 Das Arbeitsgesetz vom 13. März 1964[^art_5-1] wird wie folgt geändert:
 
@@ -15341,9 +15397,9 @@ Art. 49 Abs. 3
 
 [^art_5-1]: SR 822.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
-### Aufhebung <br>eidgenössischer Vorschriften
+###### Aufhebung <br>eidgenössischer Vorschriften
 
-#### Art. 6
+###### Art. 6
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
@@ -15372,9 +15428,9 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 [^art_6-10]: [AS 1965 321 428, 1968 86, 1972 1681, 1975 1078 Ziff. III, 1977 2249 Ziff. I 331. AS 1979 1687 Art. 75]
 [^art_6-11]: SR 822.11
 
-### Anpassung altrechtlicher Verhältnisse
+###### Anpassung altrechtlicher Verhältnisse
 
-#### Art. 7
+###### Art. 7
 
 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden Arbeitsverträge (Einzelarbeitsverträge, Normalarbeitsverträge und Gesamtarbeitsverträge) sind innert der Frist von einem Jahr seinen Vorschriften anzupassen; nach Ablauf dieser Frist sind seine Vorschriften auf alle Arbeitsverträge anwendbar.
 
@@ -15383,19 +15439,19 @@ Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden Arbeitsverträge
 [^art_7-1]: . Jan. 1972
 [^art_7-2]: Fassung gemäss Ziff. I des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1977 (AS 1976 1972 1974; BBl 1976 I 1269).
 
-### Inkrafttreten <br>des Gesetzes
+###### Inkrafttreten <br>des Gesetzes
 
-#### Art. 8
+###### Art. 8
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-## Schlussbestimmungen zum vierten Abschnitt <br>des XIII. Titels[^schlussbestimmungen_zum_vierten_abschnit-1]
+##### Schlussbestimmungen zum vierten Abschnitt <br>des XIII. Titels[^schlussbestimmungen_zum_vierten_abschnit-1]
 
 [^schlussbestimmungen_zum_vierten_abschnit-1]: Eingefügt durch Ziff. II des BG vom 4. Febr. 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 802 808; BBl 1947 III 661).
 
-### A. Übergangsrecht
+###### A. Übergangsrecht
 
-#### Art. 1
+###### Art. 1
 
 <sup>1</sup> Auf die beim Inkrafttreten des neuen Rechts bereits bestehenden Agenturverträge finden die Artikel 418*d* Absatz 1, 418*f* Absatz 1, 418*k* Absatz 2, 418*o*, 418*p*, 418*r* und 418*s* sofort Anwendung.
 
@@ -15403,9 +15459,9 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 <sup>3</sup> Auf die beim Inkrafttreten des neuen Rechts bestehenden Agenturverträge von Agenten, die als solche bloss im Nebenberuf tätig sind, finden die Vorschriften dieses Abschnittes mangels gegenteiliger Abrede nach Ablauf von zwei Jahren ebenfalls Anwendung.
 
-### B. Konkursprivileg
+###### B. Konkursprivileg
 
-#### Art. 2
+###### Art. 2
 
 Der Artikel 219 des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_2-7] erhält folgenden Zusatz:
 
@@ -15416,13 +15472,13 @@ Dritte Klasse:[^art_2-8]
 [^art_2-7]: SR 281.1
 [^art_2-8]: Dieser Abschn. hat heute eine neue Fassung.
 
-### C. Inkrafttreten
+###### C. Inkrafttreten
 
-#### Art. 3
+###### Art. 3
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-## Übergangsbestimmungen zum XX. Titel[^übergangsbestimmungen_zum_xx_titel-1]
+##### Übergangsbestimmungen zum XX. Titel[^übergangsbestimmungen_zum_xx_titel-1]
 
 [^übergangsbestimmungen_zum_xx_titel-1]: Eingefügt durch Ziff. II des BG vom 10. Dez. 1941, in Kraft seit 1. Juli 1942 (AS 58 279 290 644; BBl 1939 II 841).
 
@@ -15443,23 +15499,23 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 [^übergangsbestimmungen_zum_xx_titel-2]: SR 631.0. Heute: Zollgesetz (ZG).
 
-## Schluss- und Übergangsbestimmungen <br>zu den Titeln XXIV–XXXIII[^schluss_und_übergangsbestimmungen_zu_den-1]
+##### Schluss- und Übergangsbestimmungen <br>zu den Titeln XXIV–XXXIII[^schluss_und_übergangsbestimmungen_zu_den-1]
 
 [^schluss_und_übergangsbestimmungen_zu_den-1]: Eingefügt durch das BG vom 18. Dez. 1936 (AS 53 185; BBl 1928 I 205, 1932 I 217).
 
-### A. Anwendbarkeit des Schlusstitels
+###### A. Anwendbarkeit des Schlusstitels
 
-#### Art. 1
+###### Art. 1
 
 Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-5] finden auch Anwendung auf dieses Gesetz.
 
 [^art_1-5]: SR 210
 
-### B. Anpassung <br>alter Gesellschaften an das neue Recht
+###### B. Anpassung <br>alter Gesellschaften an das neue Recht
 
-#### I. Im <br>Allgemeinen
+###### I. Im <br>Allgemeinen
 
-##### Art. 2
+###### Art. 2
 
 <sup>1</sup> Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften, die im Zeitpunkte des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind, jedoch den gesetzlichen Vorschriften nicht entsprechen, haben binnen einer Frist von fünf Jahren ihre Statuten den neuen Bestimmungen anzupassen.
 
@@ -15469,37 +15525,37 @@ Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-5] finden auch A
 
 <sup>4</sup> Für Versicherungs- und Kreditgenossenschaften kann der Bundesrat im einzelnen Fall die Anwendbarkeit des alten Rechts verlängern. Der Antrag hierzu muss vor Ablauf von drei Jahren seit Inkrafttreten des Gesetzes gestellt werden.
 
-#### II. Wohlfahrtsfonds
+###### II. Wohlfahrtsfonds
 
-##### Art. 3
+###### Art. 3
 
 Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften vor dem Inkrafttreten dieses Gesetzes Vermögensteile zur Gründung und Unterstützung von Wohlfahrtseinrichtungen für Angestellte und Arbeiter sowie für Genossenschafter erkennbar gewidmet, so haben sie diese Fonds binnen fünf Jahren den Bestimmungen der Artikel 673[^art_3-4] und 862 anzupassen.
 
 [^art_3-4]: Dieser Art. hat heute eine neue Fassung.
 
-##### Art. 4[^art_4-4]
+###### Art. 4[^art_4-4]
 
 [^art_4-4]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
-### C. Bilanzvorschriften
+###### C. Bilanzvorschriften
 
-#### I. Vorbehalt ausserordentlicher Verhältnisse
+###### I. Vorbehalt ausserordentlicher Verhältnisse
 
-##### Art. 5
+###### Art. 5
 
 <sup>1</sup> Der Bundesrat ist berechtigt, wenn ausserordentliche wirtschaftliche Verhältnisse es erfordern, Bestimmungen zu erlassen, die den Bilanzpflichtigen Abweichungen von den in diesem Gesetz aufgestellten Bilanzierungsvorschriften gestatten. Ein solcher Beschluss des Bundesrates ist zu veröffentlichen.
 
 <sup>2</sup> Wenn bei der Aufstellung einer Bilanz ein solcher Bundesratsbeschluss zur Anwendung gekommen ist, ist dies in der Bilanz zu vermerken.
 
-### II. ...
+###### II. ...
 
-#### Art. 6[^art_6-12]
+###### Art. 6[^art_6-12]
 
-[^art_6-12]: Gegenstandslos
+[^art_6-12]: Gegenstandslos.
 
-### D. Haftungsverhältnisse der <br>Genossenschafter
+###### D. Haftungsverhältnisse der <br>Genossenschafter
 
-#### Art. 7
+###### Art. 7
 
 <sup>1</sup> Durch Veränderungen, die nach den Vorschriften dieses Gesetzes in den Haftungsverhältnissen der Genossenschafter eintreten, werden die Rechte der im Zeitpunkte des Inkrafttretens vorhandenen Gläubiger nicht beeinträchtigt.
 
@@ -15509,25 +15565,25 @@ Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften v
 
 [^art_7-3]: AS 27 317
 
-### E. Geschäftsfirmen
+###### E. Geschäftsfirmen
 
-#### Art. 8
+###### Art. 8
 
 <sup>1</sup> Die beim Inkrafttreten dieses Gesetzes bestehenden Firmen, die dessen Vorschriften nicht entsprechen, dürfen während zwei Jahren von diesem Zeitpunkte an unverändert fortbestehen.
 
 <sup>2</sup> Bei irgendwelcher Änderung vor Ablauf dieser Frist sind sie jedoch mit gegenwärtigem Gesetze in Einklang zu bringen.
 
-### F. Früher ausgegebene Wertpapiere
+###### F. Früher ausgegebene Wertpapiere
 
-#### I. Namenpapiere
+###### I. Namenpapiere
 
-##### Art. 9
+###### Art. 9
 
 Die vor dem Inkrafttreten dieses Gesetzes als Namenpapiere ausgestellten Sparkassen- und Depositenhefte, Spareinlage- und Depositenscheine unterstehen den Vorschriften von Artikel 977 über Kraftloserklärung von Schuldurkunden auch dann, wenn der Schuldner in der Urkunde sich nicht ausdrücklich vorbehalten hat, ohne Vorweisung der Schuldurkunde und ohne Kraftloserklärung zu leisten.
 
-#### II. Aktien
+###### II. Aktien
 
-##### 1. Nennwert
+###### 1. Nennwert
 
 ###### Art. 10
 
@@ -15536,7 +15592,7 @@ Aktien, die vor dem Inkrafttreten des Gesetzes ausgegeben worden sind, können
 - 1. einen Nennwert unter 100 Franken beibehalten;
 - 2. innerhalb dreier Jahre seit dem Inkrafttreten des Gesetzes bei einer Herabsetzung des Grundkapitals auf einen Nennwert unter 100 Franken gebracht werden.
 
-##### 2. Nicht voll einbezahlte <br>Inhaberaktien
+###### 2. Nicht voll einbezahlte <br>Inhaberaktien
 
 ###### Art. 11
 
@@ -15544,51 +15600,51 @@ Aktien, die vor dem Inkrafttreten des Gesetzes ausgegeben worden sind, können
 
 <sup>2</sup> Das Rechtsverhältnis der Zeichner und Erwerber dieser Aktien richtet sich nach dem bisherigen Rechte.
 
-#### III. Wechsel und Checks
+###### III. Wechsel und Checks
 
-##### Art. 12
+###### Art. 12
 
 Vor dem Inkrafttreten dieses Gesetzes ausgestellte Wechsel und Checks unterstehen in allen Beziehungen dem bisherigen Rechte.
 
-### G. Gläubigergemeinschaft
+###### G. Gläubigergemeinschaft
 
-#### Art. 13
+###### Art. 13
 
 Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar 1918[^art_13-2] betreffend die Gläubigergemeinschaft bei Anleihensobligationen und der ergänzenden Bundesratsbeschlüsse[^art_13-3] angewendet worden sind, gelten diese Vorschriften auch fernerhin.
 
 [^art_13-2]: [AS 34 231, 35 297, 36 623 893]
 [^art_13-3]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
 
-### H. ...
+###### H. ...
 
-#### Art. 14[^art_14-3]
+###### Art. 14[^art_14-3]
 
 [^art_14-3]: Aufgehoben durch Ziff. I Bst. *c* des Anhangs zum IPRG vom 18. Dez. 1987 (SR 291).
 
-### J. Abänderung des Schuldbetreibungs- und Konkursgesetzes
+###### J. Abänderung des Schuldbetreibungs- und Konkursgesetzes
 
-#### Art. 15
+###### Art. 15
 
-Das Schuldbetreibungs- und Konkursgesetz[^art_15-1] wird abgeändert wie folgt:
+Das Schuldbetreibungs- und Konkursgesetz vom 11. April 1889[^art_15-1] wird abgeändert wie folgt:
 
 …[^art_15-2]
 
 [^art_15-1]: SR 281.1
-[^art_15-2]: Es handelt sich um die Änderungen der Art. 39 Abs. 1 und 2, 47 Abs. 3, 68*a*, 178 Abs. 2 Ziff. 2, 182 Ziff. 4, 183 und 219 Abs. 4 Zweite Klasse Bst. e. Sie wurden eingefügt im genannten BG. Art. 39 Abs. 1, 47, 68*a,* 182 Ziff. 4 und 219 Abs. 4 Zweite Klasse sind inzwischen aufgehoben oder haben eine neue Fassung*.*
+[^art_15-2]: Es handelt sich um die Änd. der Art. 39 Abs. 1 und 2, 47 Abs. 3, 68*a*, 178 Abs. 2 Ziff. 2, 182 Ziff. 4, 183 und 219 Abs. 4 Zweite Klasse Bst. e. Sie wurden eingefügt im genannten BG. Art. 39 Abs. 1, 47, 68*a,* 182 Ziff. 4 und 219 Abs. 4 Zweite Klasse sind inzwischen aufgehoben oder haben eine neue Fassung*.*
 
-### K. Verhältnis zum Bankengesetz
+###### K. Verhältnis zum Bankengesetz
 
-#### I. Allgemeiner Vorbehalt
+###### I. Allgemeiner Vorbehalt
 
-##### Art. 16
+###### Art. 16
 
 Die Vorschriften des Bankengesetzes vom 8. November 1934[^art_16-1] bleiben vorbehalten.
 
 [^art_16-1]: SR 952.0
 
-#### II. Abänderung einzelner <br>Vorschriften
+###### II. Abänderung einzelner <br>Vorschriften
 
-##### Art. 17
+###### Art. 17
 
 Das Bankengesetz vom 8. November 1934[^art_17-1] wird abgeändert wie folgt:
 
@@ -15597,17 +15653,17 @@ Das Bankengesetz vom 8. November 1934[^art_17-1] wird abgeändert wie folgt:
 [^art_17-1]: SR 952.0
 [^art_17-2]: Es handelt sich um die Art. 11 Abs. 2, 13 Abs. 2, 14 Abs. 4 und 39. Sie wurden eingefügt im genannten BG. Art. 14 ist inzwischen aufgehoben und Art. 39 hat eine neue Fassung*.*
 
-### L. Aufhebung von Bundeszivilrecht
+###### L. Aufhebung von Bundeszivilrecht
 
-#### Art. 18
+###### Art. 18
 
 Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zivilrechtlichen Bestimmungen des Bundes, insbesondere die dritte Abteilung des Obligationenrechts, betitelt: «Die Handelsgesellschaften, Wertpapiere und Geschäftsfirmen» (BG vom 14. Juni 1881[^art_18-1] über das Obligationenrecht, Art. 552–715 und 720–880), aufgehoben.
 
 [^art_18-1]: [AS 5 635, 11 490; BS 2 784 Art. 103 Abs. 1. BS 2 3 SchlT Art. 60 Abs. 2]
 
-### M. Inkrafttreten dieses Gesetzes
+###### M. Inkrafttreten dieses Gesetzes
 
-#### Art. 19
+###### Art. 19
 
 <sup>1</sup> Dieses Gesetz tritt mit dem 1. Juli 1937 in Kraft.
 
@@ -15617,23 +15673,23 @@ Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zi
 
 [^art_19-1]: Dieser Abschnitt ist in der Fassung des BG vom 1. April 1949 in Kraft gesetzt worden. Für den Text in der ursprünglichen Fassung siehe AS 53 185.
 
-## Schlussbestimmungen zum Sechsundzwanzigsten Titel[^schlussbestimmungen_zum_sechsundzwanzigs-1]
+##### Schlussbestimmungen zum Sechsundzwanzigsten Titel[^schlussbestimmungen_zum_sechsundzwanzigs-1]
 
 [^schlussbestimmungen_zum_sechsundzwanzigs-1]: Eingefügt durch Ziff. III des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-### A. Schlusstitel des Zivilgesetzbuches
+###### A. Schlusstitel des Zivilgesetzbuches
 
-#### Art. 1
+###### Art. 1
 
 Der Schlusstitel des Zivilgesetzbuches[^art_1-6] gilt für dieses Gesetz.
 
 [^art_1-6]: SR 210
 
-### B. Anpassung an das neue Recht
+###### B. Anpassung an das neue Recht
 
-#### I. Im Allgemeinen
+###### I. Im Allgemeinen
 
-##### Art. 2
+###### Art. 2
 
 <sup>1</sup> Aktiengesellschaften und Kommanditaktiengesellschaften, die im Zeitpunkt des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind, jedoch den neuen gesetzlichen Vorschriften nicht entsprechen, müssen innert fünf Jahren ihre Statuten den neuen Bestimmungen anpassen.
 
@@ -15641,9 +15697,9 @@ Der Schlusstitel des Zivilgesetzbuches[^art_1-6] gilt für dieses Gesetz.
 
 <sup>3</sup> Andere statutarische Bestimmungen, die mit dem neuen Recht unvereinbar sind, bleiben bis zur Anpassung, längstens aber noch fünf Jahre, in Kraft.
 
-#### II. Einzelne <br>Bestimmungen
+###### II. Einzelne <br>Bestimmungen
 
-##### 1. Partizipations- und Genussscheine
+###### 1. Partizipations- und Genussscheine
 
 ###### Art. 3
 
@@ -15655,29 +15711,29 @@ Eintragungen in das Handelsregister veranlassen und die Titel, die sich im Umlau
 
 <sup>3</sup> Für andere als in Absatz 1 genannte Titel gelten die neuen Vorschriften über die Genussscheine, auch wenn sie als Partizipationsscheine bezeichnet sind. Innert fünf Jahren müssen sie nach dem neuen Recht bezeichnet werden und dürfen keinen Nennwert mehr angeben. Die Statuten sind entsprechend abzuändern. Vorbehalten bleibt die Umwandlung in Partizipationsscheine.
 
-##### 2. Ablehnung von Namenaktionären
+###### 2. Ablehnung von Namenaktionären
 
 ###### Art. 4
 
 In Ergänzung zu Artikel 685*d* Absatz 1 kann die Gesellschaft, aufgrund statutarischer Bestimmung, Personen als Erwerber börsenkotierter Namenaktien ablehnen, soweit und solange deren Anerkennung die Gesellschaft daran hindern könnte, durch Bundesgesetze geforderte Nachweise über die Zusammensetzung des Kreises der Aktionäre zu erbringen.
 
-##### 3. Stimmrechtsaktien
+###### 3. Stimmrechtsaktien
 
 ###### Art. 5
 
 Gesellschaften, die in Anwendung von Artikel 10 der Schluss- und Übergangsbestimmungen des Bundesgesetzes vom 18. Dezember 1936 über die Revision der Titel 24–33 des Obligationenrechtes[^art_5-2] Stimmrechtsaktien mit einem Nennwert von unter zehn Franken beibehalten haben, sowie Gesellschaften, bei denen der Nennwert der grösseren Aktien mehr als das Zehnfache des Nennwertes der kleineren Aktien beträgt, müssen ihre Statuten dem Artikel 693 Absatz 2 zweiter Satz nicht anpassen. Sie dürfen jedoch keine neuen Aktien mehr ausgeben, deren Nennwert mehr als das Zehnfache des Nennwertes der kleineren Aktien oder weniger als zehn Prozent des Nennwertes der grösseren Aktien beträgt.
 
-[^art_5-2]: Siehe hiervor
+[^art_5-2]: Siehe hiervor.
 
-##### 4. Qualifizierte Mehrheiten
+###### 4. Qualifizierte Mehrheiten
 
 ###### Art. 6
 
 Hat eine Gesellschaft durch blosse Wiedergabe von Bestimmungen des bisherigen Rechts für bestimmte Beschlüsse Vorschriften über qualifizierte Mehrheiten in die Statuten übernommen, so kann binnen eines Jahres seit dem Inkrafttreten dieses Gesetzes mit absoluter Mehrheit aller an einer Generalversammlung vertretenen Aktienstimmen die Anpassung an das neue Recht beschlossen werden.
 
-### C. Änderung von Bundesgesetzen
+###### C. Änderung von Bundesgesetzen
 
-#### Art. 7
+###### Art. 7
 
 Es werden geändert:
 
@@ -15715,13 +15771,13 @@ Art. 14 Abs. 1 Bst. a und b[^art_7-9]
 
 …
 
-2\. Bundesgesetz vom 13. Oktober 1965[^art_7-10] <br>über die Verrechnungssteuer
+2\. Bundesgesetz vom 13. Oktober 1965[^art_7-10] über die <br>Verrechnungssteuer
 
 Art. 4 Abs. 1 Bst. b
 
 …
 
-3\. Versicherungsaufsichtsgesetz[^art_7-11]
+3\. Versicherungsaufsichtsgesetz vom 23. Juni 1978[^art_7-11]
 
 Art. 21 Abs. 2–4[^art_7-12]
 
@@ -15738,23 +15794,23 @@ Art. 42 Abs. 1 Bst. a[^art_7-13]
 [^art_7-8]: Dieser Abs. hat heute eine neue Fassung.
 [^art_7-9]: Diese Bst. sind heute aufgehoben.
 [^art_7-10]: SR 642.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-[^art_7-11]: SR 961.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+[^art_7-11]: [AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363 Anhang Ziff. 2, 1993 3204, 1995 1328 Anhang Ziff. 2 3517 Ziff. I 12 5679, 2000 2355 Anhang Ziff. 28, 2003 232, 2004 1677 Anhang Ziff. 4 2617 Anhang Ziff. 12. AS 2005 5269 Anhang Ziff. I 3]
 [^art_7-12]: Abs. 4 hat heute eine neue Fassung.
 [^art_7-13]: Dieser Bst. hat heute eine neue Fassung.
 
-### D. Referendum
+###### D. Referendum
 
-#### Art. 8
+###### Art. 8
 
 Dieses Gesetz untersteht dem fakultativen Referendum.
 
-### E. Inkrafttreten
+###### E. Inkrafttreten
 
-#### Art. 9
+###### Art. 9
 
 Der Bundesrat bestimmt das Inkrafttreten.
 
-## Schlussbestimmungen zum zweiten Abschnitt <br>des XXXIV. Titels[^schlussbestimmungen_zum_zweiten_abschnit-1]
+##### Schlussbestimmungen zum zweiten Abschnitt <br>des XXXIV. Titels[^schlussbestimmungen_zum_zweiten_abschnit-1]
 
 [^schlussbestimmungen_zum_zweiten_abschnit-1]: Eingefügt durch Ziff. II des BG vom 1. April 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 791 801; BBl 1947 III 869).
 
@@ -15771,39 +15827,7 @@ Der Bundesrat bestimmt das Inkrafttreten.
 
 Inhaltsverzeichnis
 
-E. Rechte an Erfindungen und Designs Art. 332
-
 [^schlussbestimmungen_zum_zweiten_abschnit-2]: Dieser Art. hat heute eine neue Fassung.
 [^schlussbestimmungen_zum_zweiten_abschnit-3]: [BS 10 454; AS 1949 I 791 Ziff. II 2, II 1665, 1950 II 963, 1953 509. AS 1955 1107 Art. 80 Bst. *c*]
 [^schlussbestimmungen_zum_zweiten_abschnit-4]: Für den Text dieser Bestimmungen siehe AS 1949 I 791.
 [^schlussbestimmungen_zum_zweiten_abschnit-5]: [AS 34 231, 35 297, 36 623 893]
-
-### *I. Ausstellung und Form des gezogenen Wechsels*
-
-### *II. Indossament*
-
-### *III. Annahme*
-
-### *IV. Wechselbürgschaft*
-
-### *V. Verfall*
-
-### *VI. Zahlung*
-
-### *VII. Rückgriff mangels Annahme und mangels Zahlung*
-
-### *VIII. Übergang der Deckung*
-
-IX. Ehreneintritt
-
-### *X. Ausfertigung mehrerer Stücke eines Wechsels (Duplikate),* <br>*Wechselabschriften (Wechselkopien)*
-
-### *XI. Änderungen des Wechsels*
-
-### *XII. Verjährung*
-
-### *XIII. Kraftloserklärung*
-
-### *XIV. Allgemeine Vorschriften*
-
-### *XV. Geltungsbereich der Gesetze*
