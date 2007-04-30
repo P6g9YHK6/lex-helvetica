@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070501/fr"
+version_date: "2007-05-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 13 juin 2006)
+du 10 décembre 1907 (Etat le 1er mai 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1177,7 +1177,7 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 - 7. le contrôle (art. 53),
 - 8. les conflits d’intérêts (art. 53*a*),
 - 9. la liquidation partielle ou totale (art. 53*b* à 53*d*),
-- 10. la résiliation de contrats (art. 53*e*),
+- 10. [^art_89bis-9] la résiliation de contrats (art. 53*e* et 53*f*),
 - 11. le fonds de garantie (art. 56, al. 1, let. c, al. 2 à 5, art. 56*a*, 57 et 59),
 - 12. la surveillance (art. 61, 62 et 64),
 - 13. les émoluments (art. 63*a*),
@@ -1190,7 +1190,7 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 - 20. les dispositions pénales (art. 75 à 79),
 - 21. le rachat (art. 79*b*),
 - 22. le salaire et le revenu assurable (art. 79*c*),
-- 23. l’information des assurés (art. 86*b*).[^art_89bis-9]
+- 23. l’information des assurés (art. 86*b*).[^art_89bis-10]
 
 [^art_89bis-1]: Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958 (RO 1958 389 392; FF 1956 II 845).
 [^art_89bis-2]: RS 220
@@ -1200,7 +1200,8 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 [^art_89bis-6]: RS 831.40
 [^art_89bis-7]: L’art. 13*a* entrera en vigueur en même temps qu’une 11e révision de l’AVS.
 [^art_89bis-8]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635 4638; FF 2003 5835).
-[^art_89bis-9]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RS 831.40). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avril 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677 1700; FF 2000 2495).
+[^art_89bis-9]: Nouvelle teneur selon le ch. II de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803 1805; FF 2005 5571 5583).
+[^art_89bis-10]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RS 831.40). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avril 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677 1700; FF 2000 2495).
 
 ## Livre deuxième: Droit de la famille
 

@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070501/it"
+version_date: "2007-05-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 13 giugno 2006)
+del 10 dicembre 1907 (Stato 1° maggio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1183,7 +1183,7 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 - 7. il controllo (art. 53),
 - 8. i conflitti di interesse (art. 53*a*),
 - 9. la liquidazione parziale o totale (art. 53*b*–53*d*),
-- 10. lo scioglimento dei contratti (art. 53*e*),
+- 10. [^art_89bis-8] lo scioglimento dei contratti (art. 53*e* e 53*f*),
 - 11. il fondo di garanzia (art. 56 cpv. 1 lett. c e cpv. 2–5, 56*a*, 57 e 59),
 - 12. la vigilanza (art. 61, 62 e 64),
 - 13. gli emolumenti (art. 63a),
@@ -1196,7 +1196,7 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 - 20. le disposizioni penali (art. 75–79),
 - 21. il riscatto (art. 79*b*),
 - 22. il salario assicurabile e il reddito assicurabile (art. 79*c*),
-- 23. l’informazione degli assicurati (art. 86*b*).[^art_89bis-8]
+- 23. l’informazione degli assicurati (art. 86*b*).[^art_89bis-9]
 
 [^art_89bis-1]: Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393 395).
 [^art_89bis-2]: RS 220
@@ -1205,7 +1205,8 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 [^art_89bis-5]: RS 831.40
 [^art_89bis-6]: L’art. 13*a* entrerà in vigore con una 11<sup>a</sup> revisione dell’AVS.
 [^art_89bis-7]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635 4638; FF 2003 5557).
-[^art_89bis-8]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.40). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677 1699; FF 2000 2431).
+[^art_89bis-8]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell'istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803 1805; FF 2005 5283 5295).
+[^art_89bis-9]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.40). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677 1699; FF 2000 2431).
 
 ## Libro secondo: Del diritto di famiglia
 
@@ -4912,7 +4913,7 @@ I negozi giuridici conclusi per il tutelato senza il consenso richiesto dalla le
 
 <sup>3</sup> Queste disposizioni richiedono per la loro validità l’approvazione della Confederazione.[^art_425-1]
 
-[^art_425-1]: Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
+[^art_425-1]: Espr. modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
 
 ##### Capo quarto: Della responsabilità degli organi di tutela
 
@@ -10326,7 +10327,7 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 
 <sup>2</sup> I Cantoni possono prescrivere delle norme speciali per l’iscrizione di quei diritti immobiliari che rimangono soggetti al diritto cantonale; esse richiedono per la loro validità l’approvazione della Confederazione[^art_949-1].
 
-[^art_949-1]: Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
+[^art_949-1]: Espr. modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
 
 ###### b. Tenuta <br>informatizzata <br>del registro <br>fondiario
 
@@ -10500,7 +10501,7 @@ Un’annotazione non impedisce l’iscrizione di un diritto di grado posteriore.
 <sup>2</sup> Queste disposizioni richiedono per la loro validità l’approvazione della Confederazione[^art_962-2].
 
 [^art_962-1]: Nel testo tedesco «können vorschreiben, dass anzumerken sind» e in quello francese «peuvent prescrire la mention», ossia «possono prescrivere la menzione».
-[^art_962-2]: Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
+[^art_962-2]: Espr. modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
 
 ###### III. Condizioni dell’iscrizione
 
@@ -11376,7 +11377,7 @@ Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codi
 
 <sup>2</sup> Tuttavia questo può essere introdotto anche prima con l’autorizzazione della Confederazione[^art_40-2], in quanto esistano registri d’estimo sufficienti.
 
-[^art_40-2]: Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
+[^art_40-2]: Espr. modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
 
 ###### c. Epoca <br>dell’esecuzione
 
