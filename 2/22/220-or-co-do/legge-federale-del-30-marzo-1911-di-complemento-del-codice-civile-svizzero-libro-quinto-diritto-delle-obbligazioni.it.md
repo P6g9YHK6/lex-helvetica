@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20070101/it"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20070501/it"
+version_date: "2007-05-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -19,7 +19,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 4 luglio 2006)
+del 30 marzo 1911 (Stato 1° maggio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -15511,11 +15511,12 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 - 5. l’articolo 505 capoverso 2 non è applicabile che ai fallimenti dichiarati e alle moratorie concesse tre mesi almeno dopo l’attuazione della legge;
 - 6. il termine indicato nell’articolo 509 capoverso 3 decorre solo dall’attuazione della legge.
 
-3 Sono riservati gli articoli 67 a 71 della legge federale del 1° ottobre 1925[^disposizioni_transitorie_del_titolo_xx-2] sulle dogane.
+3 Sono riservati gli articoli 77–80 della legge del 18 marzo 2005[^disposizioni_transitorie_del_titolo_xx-2] sulle dogane.[^disposizioni_transitorie_del_titolo_xx-3]
 
 4 Il Consiglio federale fissa il giorno in cui la presente legge entra in vigore.
 
 [^disposizioni_transitorie_del_titolo_xx-2]: RS 631.0
+[^disposizioni_transitorie_del_titolo_xx-3]: Nuovo testo giusta il n. 2 dell'all. alla L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.0).
 
 ##### Disposizioni finali e transitorie dei titoli XXIV a XXXIII[^disposizioni_finali_e_transitorie_dei_ti-1]
 
