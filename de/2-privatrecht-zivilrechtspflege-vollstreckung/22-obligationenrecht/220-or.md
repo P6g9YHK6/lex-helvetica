@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20070101/de"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20070501/de"
+version_date: "2007-05-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 4. Juli 2006)
+vom 30. März 1911 (Stand am 1. Mai 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -15493,11 +15493,12 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 - 5. Die Bestimmung des Artikels 505 Absatz 2 findet nur Anwendung auf Konkurse, die mindestens drei Monate nach Inkrafttreten des Gesetzes eröffnet, sowie auf Nachlassstundungen, die mindestens drei Monate nach Inkrafttreten des Gesetzes bewilligt worden sind.
 - 6. Die in Artikel 509 Absatz 3 genannte Frist beginnt für altrechtliche Bürgschaften erst mit dem Inkrafttreten des Gesetzes zu laufen.
 
-3 Die Vorschriften der Artikel 67–71 des Bundesgesetzes vom 1. Oktober 1925[^übergangsbestimmungen_zum_xx_titel-2] über das Zollwesen bleiben vorbehalten.
+3 Die Vorschriften der Artikel 77–80 des Zollgesetzes vom 18. März 2005[^übergangsbestimmungen_zum_xx_titel-2] bleiben vorbehalten.[^übergangsbestimmungen_zum_xx_titel-3]
 
 4 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-[^übergangsbestimmungen_zum_xx_titel-2]: SR 631.0. Heute: Zollgesetz (ZG).
+[^übergangsbestimmungen_zum_xx_titel-2]: SR 631.0
+[^übergangsbestimmungen_zum_xx_titel-3]: Fassung gemäss Anhang Ziff. 2 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (SR 631.0).
 
 ##### Schluss- und Übergangsbestimmungen <br>zu den Titeln XXIV–XXXIII[^schluss_und_übergangsbestimmungen_zu_den-1]
 

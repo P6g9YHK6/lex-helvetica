@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20070501/fr"
+version_date: "2007-05-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 4 juillet 2006)
+du 30 mars 1911 (Etat le 1er mai 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -5802,7 +5802,7 @@ Si le prix n’a pas été fixé d’avance, ou s’il ne l’a été qu’appro
 
 ###### Art. 377
 
-Tant que l’ouvrage n est pas termine, le maître peut toujours se départir du contrat, en payant le travail fait et en indemnisant complètement l’entrepreneur.
+Tant que l’ouvrage n’est pas terminé, le maître peut toujours se départir du contrat, en payant le travail fait et en indemnisant complètement l’entrepreneur.
 
 ##### IV. Impossibilité d’exécuter <br>imputable au maître
 
@@ -9312,7 +9312,7 @@ L’annexe contient les informations suivantes:
 
 <sup>5</sup> Les indemnités et les crédits perçus par les proches doivent être indiqués séparément. Il n’y a pas lieu de mentionner le nom de ces personnes. Pour le reste, les dispositions régissant les informations à fournir sur les indemnités et les crédits accordés aux membres du conseil d’administration, de la direction et du conseil consultatif sont applicables par analogie.
 
-[^art_663bbis-1]: Introduit par le le ch. I de la LF du 7 oct. 2005 (Transparence des indemnités versées aux membres du conseil d’administration et de la direction), en vigueur depuis le 1er janv. 2007 (RO 2006 2629 2632; FF 2004 4223).
+[^art_663bbis-1]: Introduit par le ch. I de la LF du 7 oct. 2005 (Transparence des indemnités versées aux membres du conseil d’administration et de la direction), en vigueur depuis le 1er janv. 2007 (RO 2006 2629 2632; FF 2004 4223).
 
 ###### b. Participations
 
@@ -9326,7 +9326,7 @@ L’annexe contient les informations suivantes:
 
 [^art_663c-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 [^art_663c-2]: Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
-[^art_663c-3]: Introduit par le le ch. I de la LF du 7 oct. 2005 (Transparence des indemnités versées aux membres du conseil d’administration et de la direction), en vigueur depuis le 1er janv. 2007 (RO 2006 2629 2632; FF 2004 4223).
+[^art_663c-3]: Introduit par le ch. I de la LF du 7 oct. 2005 (Transparence des indemnités versées aux membres du conseil d’administration et de la direction), en vigueur depuis le 1er janv. 2007 (RO 2006 2629 2632; FF 2004 4223).
 
 ###### V. Rapport <br>annuel
 
@@ -10722,7 +10722,7 @@ Sauf le cas de faillite ou de décision judiciaire, la dissolution est inscrite 
 
 La société dissoute entre en liquidation, sauf en cas de fusion, de division ou de transfert de son patrimoine à une corporation de droit public.
 
-[^art_738-1]: Nouvelle teneur selon le le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301).
+[^art_738-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301).
 
 ##### B. Dissolution avec liquidation
 
@@ -10828,7 +10828,7 @@ Les livres de la société dissoute sont conservés pendant dix ans en un lieu s
 
 ###### Art. 748 à 750[^art_748-1]
 
-[^art_748-1]: Abrogés par le le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
+[^art_748-1]: Abrogés par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
 
 ###### II. Reprise par une corporation de droit public
 
@@ -11032,7 +11032,7 @@ Les décisions de l’assemblée générale concernant la transformation du but 
 
 <sup>3</sup> …[^art_770-1]
 
-[^art_770-1]: Abrogé par le le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
+[^art_770-1]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
 
 #### E. Dénonciation
 
@@ -11596,7 +11596,7 @@ Les règles de la société anonyme s’appliquent par analogie à la nomination
 
 ##### Art. 824 à 826[^art_824-1]
 
-[^art_824-1]: Abrogés par le le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
+[^art_824-1]: Abrogés par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
 
 ##### Art. 827
 
@@ -15512,11 +15512,12 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 - 5. l’art. 505, al. 2, n’est applicable qu’aux faillites et sursis concordataires prononcés trois mois au moins après l’entrée en vigueur de la loi;
 - 6. le délai indiqué à l’art. 509, al. 3, ne court que du jour de l’entrée en vigueur de la loi.
 
-3 Sont réservés les art. 67 à 71 de la loi fédérale du 1er octobre 1925 sur les douanes[^dispositions_transitoires_du_titre_vingt-2].
+3 Les art. 77 à 80 de la loi du 18 mars 2005 sur les douanes[^dispositions_transitoires_du_titre_vingt-2] sont réservées.[^dispositions_transitoires_du_titre_vingt-3]
 
 4 Le Conseil fédéral fixe la date d’entrée en vigueur de la présente loi.
 
 [^dispositions_transitoires_du_titre_vingt-2]: RS 631.0
+[^dispositions_transitoires_du_titre_vingt-3]: Nouvelle teneur selon l’annexe ch. 2 de la loi du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 ##### Dispositions finales et transitoires des titres <br>vingt-quatrième à trente-troisième[^dispositions_finales_et_transitoires_des-1]
 
