@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070501/it"
-version_date: "2007-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070701/it"
+version_date: "2007-07-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° maggio 2007)
+del 10 dicembre 1907 (Stato 23 gennaio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -284,7 +284,9 @@ La dimora in un luogo allo scopo di frequentarvi le scuole e il collocamento in 
 
 [^art_28-1]: Nuovo testo giusta il n. I del LF del 16 dic. 1983, in vigore dal 1° lug. 1985 (RU 1984 778 782; FF 1982 II 628).
 
-###### 2. Azioni
+##### 2. Azioni
+
+###### a. In genere
 
 ###### Art. 28*a*[^art_28a-1]
 
@@ -300,11 +302,28 @@ La dimora in un luogo allo scopo di frequentarvi le scuole e il collocamento in 
 
 [^art_28a-1]: Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° lug. 1985 (RU 1984 778 782; FF 1982 II 628).
 
-###### 3. ...
+###### b. Violenza, minacce o insidie
 
-###### Art. 28*b*
+###### Art. 28*b*[^art_28b-1]
 
-###### 4. Provvedimenti cautelari
+<sup>1</sup> Per proteggersi da violenze, minacce o insidie, l’attore può chiedere al giudice di vietare all’autore della lesione in particolare di:
+
+- 1. avvicinarglisi o accedere a un perimetro determinato attorno alla sua abitazione;
+- 2. trattenersi in determinati luoghi, in particolare vie, piazze o quartieri;
+- 3. mettersi in contatto con lui, in particolare per telefono, per scritto o per via elettronica, o importunarlo in altro modo.
+
+<sup>2</sup> Inoltre, se vive con l’autore della lesione nella stessa abitazione, l’attore può chiedere al giudice di farlo allontanare dall’abitazione per un periodo determinato. Questo periodo può essere prolungato una volta per motivi gravi.
+
+<sup>3</sup> Il giudice può, per quanto appaia giustificato considerate tutte le circostanze:
+
+- 1. obbligare l’attore a versare un’indennità adeguata all’autore della lesione per l’uso esclusivo dell’abitazione; o
+- 2. con il consenso del locatore, trasferire al solo attore i diritti e gli obblighi derivanti dal contratto di locazione.
+
+<sup>4</sup> I Cantoni designano un servizio che può decidere l’allontanamento immediato dell’autore della lesione dall’abitazione comune in caso di crisi e disciplinano la procedura.
+
+[^art_28b-1]: Introdotto dal n. I della LF del 16 dic. 1983 (RU 1984 778; FF 1982 II 628). Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro (RS 272). Nuovo testo giusta il n. I della LF del 23 giu. 2006 (Protezione della personalità in caso di violenza, minacce o insidie), in vigore dal 1° lug. 2007 (RU 2007 137 139; FF 2005 6127 6151).
+
+##### 3. Provvedimenti cautelari
 
 ###### a. Condizioni
 
@@ -327,11 +346,13 @@ La dimora in un luogo allo scopo di frequentarvi le scuole e il collocamento in 
 
 <sup>1</sup> Il giudice offre alla controparte l’occasione di esprimersi.
 
-<sup>2</sup> Se l’imminenza del pericolo rende impossibile sentire la controparte, il giudice può ordinare provvedimenti provvisori sulla base della sola istanza, eccetto che l’instante ne abbia manifestamente ritardato la presentazione.
+<sup>2</sup> Se l’imminenza del pericolo rende impossibile sentire la controparte, il giudice può ordinare provvedimenti provvisori sulla base della sola istanza, eccetto che l’instante ne abbia manifestamente ritardato la presentazione. Questa limitazione non si applica ai provvedimenti provvisori di protezione contro violenze, minacce o insidie.[^art_28d-2]
 
-<sup>3</sup> Il giudice può obbligare l’instante a prestare garanzie se il provvedimento cautelare può causare un danno alla controparte.
+<sup>3</sup> Il giudice può obbligare l’instante a prestare garanzie se il provvedimento cautelare può causare un danno alla controparte, tranne che per i provvedimenti cautelari ordinati in caso di violenze, minacce o insidie.[^art_28d-3]
 
 [^art_28d-1]: Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° lug. 1985 (RU 1984 778 782; FF 1982 II 628).
+[^art_28d-2]: Per. introdotto dal n. I della LF del 23 giu. 2006 (Protezione della personalità in caso di violenza, minacce o insidie), in vigore dal 1° lug. 2007 (RU 2007 137 139; FF 2005 6127 6151).
+[^art_28d-3]: Nuovo testo giusta il n. I della LF del 23 giu. 2006 (Protezione della personalità in caso di violenza, minacce o insidie), in vigore dal 1° lug. 2007 (RU 2007 137 139; FF 2005 6127 6151).
 
 ###### c. Esecuzione
 
@@ -356,7 +377,7 @@ La dimora in un luogo allo scopo di frequentarvi le scuole e il collocamento in 
 [^art_28f-1]: Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° lug. 1985 (RU 1984 778 782; FF 1982 II 628).
 [^art_28f-2]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
 
-###### 5. Diritto di <br>risposta
+###### 4. Diritto di <br>risposta
 
 ###### a. Principio
 
@@ -429,7 +450,7 @@ La dimora in un luogo allo scopo di frequentarvi le scuole e il collocamento in 
 
 ###### Art. 30
 
-<sup>1</sup> Il governo del Cantone di domicilio può, per motivi gravi concedere a una persona il cambiamento del proprio nome.[^art_30-1]
+<sup>1</sup> Il governo del Cantone di domicilio può, per motivi gravi, concedere ad una persona il cambiamento del proprio nome.[^art_30-1]
 
 <sup>2</sup> L’istanza degli sposi di portare il cognome della sposa a contare dalla celebrazione del matrimonio dev’essere accolta se giustificata da motivi degni di rispetto.[^art_30-2]
 
@@ -1205,7 +1226,7 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 [^art_89bis-5]: RS 831.40
 [^art_89bis-6]: L’art. 13*a* entrerà in vigore con una 11<sup>a</sup> revisione dell’AVS.
 [^art_89bis-7]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635 4638; FF 2003 5557).
-[^art_89bis-8]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell'istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803 1805; FF 2005 5283 5295).
+[^art_89bis-8]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803 1805; FF 2005 5283 5295).
 [^art_89bis-9]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.40). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677 1699; FF 2000 2431).
 
 ## Libro secondo: Del diritto di famiglia
@@ -1825,7 +1846,7 @@ La convenzione o la sentenza che fissa contributi di mantenimento deve menzionar
 
 ###### Art. 150 a 158
 
-*Abrogati*
+Abrogati
 
 #### Titolo quinto[^titolo_quinto_degli_effetti_del_matrimon-1]: Degli effetti del matrimonio in generale
 
@@ -1956,7 +1977,9 @@ I Cantoni provvedono affinché, in caso di difficoltà matrimoniali, i coniugi p
 
 <sup>2</sup> Il giudice richiama i coniugi ai loro doveri e cerca di conciliarli; con il loro consenso, può far capo a periti o indirizzarli a un consultorio matrimoniale o familiare.
 
-<sup>3</sup> Se necessario, il giudice, ad istanza di un coniuge, prende le misure previste dalla legge.
+<sup>3</sup> Se necessario, il giudice, ad istanza di un coniuge, prende le misure previste dalla legge. La disposizione relativa alla protezione della personalità in caso di violenze, minacce o insidie è applicabile per analogia.[^art_172-1]
+
+[^art_172-1]: Per. introdotto dal n. I della LF del 23 giu. 2006 (Protezione della personalità in caso di violenza, minacce o insidie), in vigore dal 1° lug. 2007 (RU 2007 137 139; FF 2005 6127 6151).
 
 ###### 2. Durante la convivenza
 
@@ -2929,7 +2952,7 @@ La procedura di accertamento o di contestazione della filiazione è stabilita da
 
 ##### Capo quarto[^capo_quarto_dell_adozione-1]: Dell’adozione[^capo_quarto_dell_adozione-2]
 
-[^capo_quarto_dell_adozione-1]: Primitivo capo terzo
+[^capo_quarto_dell_adozione-1]: Originario capo terzo
 [^capo_quarto_dell_adozione-2]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
 ###### A. Adozione di minori <br>I. Condizioni <br>generali
@@ -5271,7 +5294,7 @@ Il coniuge superstite o il partner registrato superstite riceve:[^art_462-2]
 
 ###### Art. 465[^art_465-1]
 
-[^art_465-1]: Abrogato dal n. I 3 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Vedi nondimeno l’art. 12a del tit. fin.
+[^art_465-1]: Abrogato dal n. I 3 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Vedi nondimeno l’art. 12*a* del tit. fin.
 
 ##### D. Enti pubblici
 
@@ -6741,7 +6764,7 @@ Se ad un erede è attribuito un bene ereditario gravato di pegno per debiti del 
 
 I fondi sono imputati agli eredi per il valore venale che hanno al momento della divisione.
 
-[^art_617-1]: Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RS .211.412.11).
+[^art_617-1]: Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RS 211.412.11).
 
 ###### b. Procedura di stima
 
@@ -6759,7 +6782,7 @@ I fondi sono imputati agli eredi per il valore venale che hanno al momento della
 
 La ripresa e l’imputazione di aziende e fondi agricoli sono rette dalla legge federale del 4 ottobre 1991[^art_619-2] sul diritto fondiario rurale.
 
-[^art_619-1]: Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RS .211.412.11).
+[^art_619-1]: Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RS 211.412.11).
 [^art_619-2]: RS 211.412.11
 
 ###### Art. 620[^art_620-1]
@@ -9405,7 +9428,7 @@ Per le conseguenze dell’alienazione e del frazionamento dello stabile valgono 
 
 <sup>2</sup> Il capitale della rendita fondiaria che grava un fondo non agricolo non può superare i tre quinti della media tra il valore di reddito non agricolo e il valore del suolo e degli edifici; i valori determinanti sono stimati secondo una procedura ufficiale retta dalla legislazione cantonale
 
-[^art_848-1]: Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RS .211.412.11).
+[^art_848-1]: Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RS 211.412.11).
 
 ###### III. Responsabilità dello Stato
 
@@ -11594,7 +11617,7 @@ Il Codice federale delle obbligazioni del 14 giugno 1881[^art_60-4].
 
 ## Testo delle disposizioni previgenti del titolo sesto[^testo_delle_disposizioni_previgenti_del_-1]
 
-[^testo_delle_disposizioni_previgenti_del_-1]: CS 2 3. Tuttora applicabile come diritto transitorio in quanto previsto dagli art. 9a e segg. del titolo finale (revisione del diritto matrimoniale, del 5 ott. 1984).
+[^testo_delle_disposizioni_previgenti_del_-1]: CS 2 3. Tuttora applicabile come diritto transitorio in quanto previsto dagli art. 9*a* e segg. del titolo finale (revisione del diritto matrimoniale, del 5 ott. 1984).
 
 ### Titolo sesto: Del regime dei beni fra i coniugi
 

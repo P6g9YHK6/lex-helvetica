@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070501/fr"
-version_date: "2007-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070701/fr"
+version_date: "2007-07-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er mai 2007)
+du 10 décembre 1907 (Etat le 1er juillet 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -280,6 +280,8 @@ Le séjour dans une localité en vue d’y fréquenter les écoles, ou le fait d
 
 ###### 2. Actions
 
+###### a. En général
+
 ###### Art. 28*a*[^art_28a-1]
 
 <sup>1</sup> Le demandeur peut requérir le juge:
@@ -294,11 +296,28 @@ Le séjour dans une localité en vue d’y fréquenter les écoles, ou le fait d
 
 [^art_28a-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1985 (RO 1984 778 782; FF 1982 II 661).
 
-###### 3. ...
+###### b*.* Violence, menaces ou harcèlement
 
-###### Art. 28*b*
+###### 1 En cas de violence, de menaces ou de harcèlement, le demandeur peut requérir le juge d’interdire à l’auteur de l’atteinte, en particulier:
 
-###### 4. Mesures <br>provisionnelles
+###### Art. 28*b*[^art_28b-1]
+
+- 1. de l’approcher ou d’accéder à un périmètre déterminé autour de son logement;
+- 2. de fréquenter certains lieux, notamment des rues, places ou quartiers;
+- 3. de prendre contact avec lui, notamment par téléphone, par écrit ou par voie électronique, ou de lui causer d’autres dérangements.
+
+<sup>2</sup> En outre, si le demandeur vit dans le même logement que l’auteur de l’atteinte, il peut demander au juge de le faire expulser pour une période déterminée. Ce délai peut être prolongé une fois pour de justes motifs.
+
+<sup>3</sup> Le juge peut, pour autant que la décision paraisse équitable au vu des circonstances:
+
+- 1. astreindre le demandeur à verser à l’auteur de l’atteinte une indemnité appropriée pour l’utilisation exclusive du logement;
+- 2. avec l’accord du bailleur, attribuer au seul demandeur les droits et les obligations qui résultent du contrat de bail.
+
+<sup>4</sup> Les cantons désignent un service qui peut prononcer l’expulsion immédiate du logement commun en cas de crise, et règlent la procédure.
+
+[^art_28b-1]: Introduit par le ch. I de la LF du 16 déc. 1983 (RO 1984 778 782; FF 1982 II 661). Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).Nouvelle teneur selon le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1er juillet 2007 (RO 2007 137 139; FF 2005 6437 6461).
+
+###### 3. Mesures <br>provisionnelles
 
 ###### a. Conditions
 
@@ -321,11 +340,13 @@ Le séjour dans une localité en vue d’y fréquenter les écoles, ou le fait d
 
 <sup>1</sup> Le juge donne à la partie adverse l’occasion d’être entendue.
 
-<sup>2</sup> Si l’imminence du danger ne permet plus d’entendre la partie adverse le juge peut ordonner des mesures d’urgence sur simple présentation de la requête, à moins que le requérant n’ait manifestement tardé à agir.
+<sup>2</sup> Si l’imminence du danger ne permet plus d’entendre la partie adverse le juge peut ordonner des mesures d’urgence sur simple présentation de la requête, à moins que le requérant n’ait manifestement tardé à agir. Cette restriction ne s’applique pas aux mesures d’urgence prises dans un but de protection contre la violence, les menaces ou le harcèlement.[^art_28d-2]
 
-<sup>3</sup> Le juge peut astreindre le requérant à fournir des sûretés si les mesures sont de nature à causer un préjudice à la partie adverse.
+<sup>3</sup> Le juge peut astreindre le requérant à fournir des sûretés si les mesures sont de nature à causer un préjudice à la partie adverse, sauf lorsqu’il s’agit de mesures ordonnées en cas de violence, de menaces ou de harcèlement.[^art_28d-3]
 
 [^art_28d-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1985 (RO 1984 778 782; FF 1982 II 661).
+[^art_28d-2]: Phrase introduite par le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1er juillet 2007 (RO 2007 137 139; FF 2005 6437 6461).
+[^art_28d-3]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1er juillet 2007 (RO 2007 137 139; FF 2005 6437 6461).
 
 ###### c. Exécution
 
@@ -350,7 +371,7 @@ Le séjour dans une localité en vue d’y fréquenter les écoles, ou le fait d
 [^art_28f-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1985 (RO 1984 778 782; FF 1982 II 661).
 [^art_28f-2]: Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
-###### 5. Droit de <br>réponse
+###### 4. Droit de <br>réponse
 
 ###### a. Principe
 
@@ -585,8 +606,8 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 
 [^art_43a-1]: Introduit par le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
 [^art_43a-2]: RS 143.1
-[^art_43a-3]: RS 311.0. Actuellement "art. 349".
-[^art_43a-4]: RS 311.0. Actuellement "art. 365".
+[^art_43a-3]: RS 311.0. Actuellement «art. 349».
+[^art_43a-4]: RS 311.0. Actuellement «art. 365».
 [^art_43a-5]: Office fédéral de la police
 
 ##### B. Organisation
@@ -1951,7 +1972,9 @@ Les cantons veillent à ce que les conjoints puissent dans les difficultés de l
 
 <sup>2</sup> Le juge rappelle les époux à leurs devoirs et tente de les concilier; il peut requérir, avec leur accord, le concours de personnes qualifiées ou leur conseiller de s’adresser à un office de consultation conjugale ou familiale.
 
-<sup>3</sup> Au besoin, le juge prend, à la requête d’un époux, les mesures prévues par la loi.
+<sup>3</sup> Au besoin, le juge prend, à la requête d’un époux, les mesures prévues par la loi. La disposition relative à la protection de la personnalité en cas de violence, de menaces ou de harcèlement est applicable par analogie.[^art_172-1]
+
+[^art_172-1]: Phrase introduite par le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1er juillet 2007 (RO 2007 137 139; FF 2005 6437 6461).
 
 ###### 2. Pendant la <br>vie commune
 
@@ -7822,7 +7845,9 @@ L’expropriation du terrain situé autour de sources qui dépendent d’un serv
 
 <sup>1</sup> Outre la délimitation des étages ou parties d’étages, l’acte constitutif doit indiquer, en pour-cent ou en pour-mille de la valeur du bien-fonds ou du droit de superficie, la part que représente chaque étage ou partie d’étage.
 
-<sup>2</sup> Les parts ne peuvent être modifiées qu’avec le consentement de toutes les personnes directement intéressées et l’approbation de l’assemblée des copropriétaires; toutefois, chaque copropriétaire peut demander une rectification si sa part a été, par erreur, fixée inexactement ou devient inexacte par suite de modifications apportées au bâtiment ou à ses entours.
+<sup>2</sup> Les parts ne peuvent être modifiées qu’avec le consentement de toutes les personnes directement intéressées et l’approbation de l’assemblée des copropriétaires; toutefois, chaque copropriétaire peut deman
+
+der une rectification si sa part a été, par erreur, fixée inexactement ou devient inexacte par suite de modifications apportées au bâtiment ou à ses entours.
 
 ###### III. Fin
 
