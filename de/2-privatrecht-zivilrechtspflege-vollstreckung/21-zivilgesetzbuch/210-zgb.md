@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070501/de"
-version_date: "2007-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070701/de"
+version_date: "2007-07-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 1. Mai 2007)
+vom 10. Dezember 1907 (Stand am 1. Juli 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -285,7 +285,9 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 [^art_28-1]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
 
-###### 2. Klage
+##### 2. Klage
+
+###### a. Im <br>Allgemeinen
 
 ###### Art. 28*a*[^art_28a-1]
 
@@ -301,13 +303,28 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 [^art_28a-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
 
-###### 3. ...
+###### b. Gewalt, Drohungen oder Nachstellungen
 
 ###### Art. 28*b*[^art_28b-1]
 
-[^art_28b-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983 (AS 1984 778; BBl 1982 II 636). Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
+<sup>1</sup> Zum Schutz gegen Gewalt, Drohungen oder Nachstellungen kann die klagende Person dem Gericht beantragen, der verletzenden Person insbesondere zu verbieten:
 
-###### 4. Vorsorgliche Massnahmen
+- 1. sich ihr anzunähern oder sich in einem bestimmten Umkreis ihrer Wohnung aufzuhalten;
+- 2. sich an bestimmten Orten, namentlich bestimmten Strassen, Plätzen oder Quartieren, aufzuhalten;
+- 3. mit ihr Kontakt aufzunehmen, namentlich auf telefonischem, schriftlichem oder elektronischem Weg, oder sie in anderer Weise zu belästigen.
+
+<sup>2</sup> Lebt die klagende Person mit der verletzenden Person in einer Wohnung zusammen, so kann sie dem Gericht zudem beantragen, die verletzende Person für eine bestimmte Zeit aus der Wohnung auszuweisen. Aus wichtigen Gründen kann diese Frist einmal verlängert werden.
+
+<sup>3</sup> Das Gericht kann, sofern dies nach den gesamten Umständen als gerechtfertigt erscheint, der klagenden Person:
+
+- 1. für die ausschliessliche Benützung der Wohnung eine angemessene Entschädigung der verletzenden Person auferlegen; oder
+- 2. mit Zustimmung des Vermieters die Rechte und Pflichten aus einem Mietvertrag allein übertragen.
+
+<sup>4</sup> Die Kantone bezeichnen eine Stelle, die im Krisenfall die sofortige Ausweisung der verletzenden Person aus der gemeinsamen Wohnung verfügen kann, und regeln das Verfahren.
+
+[^art_28b-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983 (AS 1984 778; BBl 1982 II 636). Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272). Fassung gemäss Ziff. I des BG vom 23. Juni 2006 (Schutz der Persönlichkeit gegen Gewalt, Drohungen oder Nachstellungen), in Kraft seit 1. Juli 2007 (AS 2007 137 139; BBl 2005 6871 6897).
+
+##### 3. Vorsorgliche Massnahmen
 
 ###### a. Voraussetzungen
 
@@ -330,11 +347,13 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>1</sup> Das Gericht gibt dem Gesuchsgegner Gelegenheit, sich zu äussern.
 
-<sup>2</sup> Ist es jedoch wegen dringender Gefahr nicht mehr möglich, den Gesuchsgegner vorgängig anzuhören, so kann das Gericht schon auf Einreichung des Gesuchs hin Massnahmen vorläufig anordnen, es sei denn, der Gesuchsteller habe sein Gesuch offensichtlich hinausgezögert.
+<sup>2</sup> Ist es jedoch wegen dringender Gefahr nicht mehr möglich, den Gesuchsgegner vorgängig anzuhören, so kann das Gericht schon auf Einreichung des Gesuchs hin Massnahmen vorläufig anordnen, es sei denn, der Gesuchsteller habe sein Gesuch offensichtlich hinausgezögert. Diese Einschränkung gilt nicht bei vorläufigen Massnahmen zum Schutz gegen Gewalt, Drohungen oder Nachstellungen.[^art_28d-2]
 
-<sup>3</sup> Kann eine vorsorgliche Massnahme dem Gesuchsgegner schaden, so kann das Gericht vom Gesuchsteller eine Sicherheitsleistung verlangen.
+<sup>3</sup> Kann eine vorsorgliche Massnahme dem Gesuchsgegner schaden, so kann das Gericht vom Gesuchsteller eine Sicherheitsleistung verlangen; dies gilt nicht für vorsorgliche Massnahmen zum Schutz gegen Gewalt, Drohungen oder Nachstellungen.[^art_28d-3]
 
 [^art_28d-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
+[^art_28d-2]: Zweiter Satz eingefügt durch Ziff. I des BG vom 23. Juni 2006 (Schutz der Persönlichkeit gegen Gewalt, Drohungen oder Nachstellungen), in Kraft seit 1. Juli 2007 (AS 2007 137 139; BBl 2005 6871 6897).
+[^art_28d-3]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006 (Schutz der Persönlichkeit gegen Gewalt, Drohungen oder Nachstellungen), in Kraft seit 1. Juli 2007 (AS 2007 137 139; BBl 2005 6871 6897).
 
 ###### c. Vollstreckung
 
@@ -359,7 +378,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 [^art_28f-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
 [^art_28f-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
-###### 5. Recht auf <br>Gegendarstellung
+###### 4. Recht auf <br>Gegendarstellung
 
 ###### a. Grundsatz
 
@@ -1208,7 +1227,7 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 [^art_89bis-6]: SR 831.40
 [^art_89bis-7]: Art. 13*a* tritt mit einer 11. AHV-Revision in Kraft.
 [^art_89bis-8]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4635 4638; BBl 2003 6399).
-[^art_89bis-9]: Fassung gemäss Ziff. II des BG vom 20. Dez. 2006 (Wechsel der Vorsorgeeinrichtung), in Kraft seit 1. Mai 2007 (AS 2007 1803 1805; BBl 2005 5941; BBl 2005 5953).
+[^art_89bis-9]: Fassung gemäss Ziff. II des BG vom 20. Dez. 2006 (Wechsel der Vorsorgeeinrichtung), in Kraft seit 1. Mai 2007 (AS 2007 1803 1805; BBl 2005 5941 5953).
 [^art_89bis-10]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (SR 831.40). Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10-12, 14 (mit Ausnahme von Art. 66 Abs. 4), 15, 17-20 und 23 in Kraft seit 1. April 2004, Ziff. 3-5, 8, 9, 13, 14 (Art. 66 Abs. 4) und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 (AS 2004 1677 1700; BBl 2000 2637).
 
 ## Zweiter Teil: Das Familienrecht
@@ -1829,7 +1848,7 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 ###### Art. 150–158
 
-*Aufgehoben*
+Aufgehoben
 
 #### Fünfter Titel:[^fünfter_titel_die_wirkungen_der_ehe_im_a-1] Die Wirkungen der Ehe im Allgemeinen
 
@@ -1960,7 +1979,9 @@ Die Kantone sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten gemein
 
 <sup>2</sup> Das Gericht mahnt die Ehegatten an ihre Pflichten und versucht, sie zu versöhnen; es kann mit ihrem Einverständnis Sachverständige beiziehen oder sie an eine Ehe- oder Familienberatungsstelle weisen.
 
-<sup>3</sup> Wenn nötig, trifft das Gericht auf Begehren eines Ehegatten die vom Gesetz vorgesehenen Massnahmen.
+<sup>3</sup> Wenn nötig, trifft das Gericht auf Begehren eines Ehegatten die vom Gesetz vorgesehenen Massnahmen. Die Bestimmung über den Schutz der Persönlichkeit gegen Gewalt, Drohungen oder Nachstellungen ist sinngemäss anwendbar.[^art_172-1]
+
+[^art_172-1]: Zweiter Satz eingefügt durch Ziff. I des BG vom 23. Juni 2006 (Schutz der Persönlichkeit gegen Gewalt, Drohungen oder Nachstellungen), in Kraft seit 1. Juli 2007 (AS 2007 137 139; BBl 2005 6871 6897).
 
 ###### 2. Während des <br>Zusammenlebens
 
@@ -3309,7 +3330,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 <sup>1</sup> Das Kind kann gegen den Vater oder die Mutter oder gegen beide klagen auf Leistung des Unterhalts für die Zukunft und für ein Jahr vor Klageerhebung.
 
-2—3 ...[^art_279-2]
+2–3 ...[^art_279-2]
 
 [^art_279-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 [^art_279-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
@@ -5260,11 +5281,11 @@ Mit dem Stamm der Grosseltern hört die Erbberechtigung der Verwandten auf.
 
 [^art_462-1]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
-##### C. ...
-
 ###### Art. 463–464[^art_463-1]
 
 [^art_463-1]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191)
+
+##### C. ...
 
 ###### Art. 465[^art_465-1]
 
@@ -10641,7 +10662,7 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 ###### Art. 975
 
-<sup>1</sup> Ist der Eintrag eines dinglichen Rechtes ungerechtfertigt, oder ein richtiger Eintrag in ungerechtfertigter Weise gelöscht oder verändert worden, so kann jedermann, der dadurch in seinen dinglichen Rechten verletzt ist, auf Löschung oder Abänderung des Eintrages klagen.
+<sup>1</sup> Ist der Eintrag eines dinglichen Rechtes ungerechtfertigt oder ein richtiger Eintrag in ungerechtfertigter Weise gelöscht oder verändert worden, so kann jedermann, der dadurch in seinen dinglichen Rechten verletzt ist, auf Löschung oder Abänderung des Eintrages klagen.
 
 <sup>2</sup> Vorbehalten bleiben die von gutgläubigen Dritten durch Eintragung erworbenen dinglichen Rechte und die Ansprüche auf Schadenersatz.
 
@@ -11117,7 +11138,7 @@ Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober
 
 ###### Art. 16
 
-<sup>1</sup> Eine vor dem Inkrafttreten dieses Gesetzes erfolgte Errichtung oder Aufhebung einer Verfügung von Todes wegen kann, wenn sie nach dem Recht, das zur Zeit ihrer Errichtung gegolten hat, von einem verfügungsfähigen Erblasser errichtet worden ist, nicht deshalb angefochten werden, weil der Erblasser nach dem Inkrafttreten des neuen Rechtes gestorben ist und nach dessen Bestimmungen nicht verfügungsfähig gewesen wäre.
+  - 1 Eine vor dem Inkrafttreten dieses Gesetzes erfolgte Errichtung oder Aufhebung einer Verfügung von Todes wegen kann, wenn sie nach dem Recht, das zur Zeit ihrer Errichtung gegolten hat, von einem verfügungsfähigen Erblasser errichtet worden ist, nicht deshalb angefochten werden, weil der Erblasser nach dem Inkrafttreten des neuen Rechtes gestorben ist und nach dessen Bestimmungen nicht verfügungsfähig gewesen wäre.
 
 <sup>2</sup> Eine letztwillige Verfügung kann wegen eines Formmangels nicht angefochten werden, wenn die Formvorschriften beobachtet sind, die zur Zeit der Errichtung oder des Todes gegolten haben.
 
