@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070701/de"
-version_date: "2007-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20071201/de"
+version_date: "2007-12-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 1. Juli 2007)
+vom 10. Dezember 1907 (Stand am 1. Dezember 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -68,7 +68,7 @@ beschliesst:
 
 Wo das Gesetz das Gericht auf sein Ermessen oder auf die Würdigung der Umstände oder auf wichtige Gründe verweist, hat es seine Entscheidung nach Recht und Billigkeit zu treffen.
 
-##### C. Verhältnis <br>zu den <br>Kantonen
+#### C. Verhältnis <br>zu den <br>Kantonen
 
 ##### I. Kantonales <br>Zivilrecht und Ortsübung
 
@@ -848,7 +848,7 @@ Vereine, denen die Persönlichkeit nicht zukommt, oder die sie noch nicht erlang
 
 ###### Art. 64
 
-<sup>1</sup> Die Versammlung der Mitglieder bildet das oberste Organ des Vereins.
+<sup>1</sup> Die Versammlung der Mitglieder bildet das oberste Organ des <br>Vereins.
 
 <sup>2</sup> Sie wird vom Vorstand einberufen.
 
@@ -1200,11 +1200,12 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 - 3. die Begünstigten bei Hinterlassenenleistungen (Art. 20*a*),
 - 4. [^art_89bis-8] die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2–4),
 - 5. die Verjährung von Ansprüchen und die Aufbewahrung von Vorsorgeunterlagen (Art. 41),
+- 5*a*. [^art_89bis-9] die Verwendung, Bearbeitung und Bekanntgabe der Versichertennummer der Alters- und Hinterlassenenversicherung (Art. 48 Abs. 4, Art. 85*a* Bst. f und Art. 86*a* Abs. 2 Bst. bbis),
 - 6. die Verantwortlichkeit (Art. 52),
 - 7. die Kontrolle (Art. 53),
 - 8. die Interessenkonflikte (Art. 53*a*),
 - 9. die Teil- oder Gesamtliquidation (Art. 53*b*–53*d*),
-- 10. [^art_89bis-9] die Auflösung von Verträgen (Art. 53*e* und 53*f*),
+- 10. [^art_89bis-10] die Auflösung von Verträgen (Art. 53*e* und 53*f*),
 - 11. den Sicherheitsfonds (Art. 56 Abs. 1 Bst. c und Abs. 2–5, Art. 56*a*, 57 und 59),
 - 12. die Aufsicht (Art. 61, 62 und 64),
 - 13. die Gebühren (Art. 63*a*),
@@ -1217,7 +1218,7 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 - 20. die Strafbestimmungen (Art. 75–79),
 - 21. den Einkauf (Art. 79*b*),
 - 22. den versicherbaren Lohn und das versicherbare Einkommen (Art. 79*c*),
-- 23. die Information der Versicherten (Art. 86*b*).[^art_89bis-10]
+- 23. die Information der Versicherten (Art. 86*b*).[^art_89bis-11]
 
 [^art_89bis-1]: Eingefügt durch Ziff. II des BG vom 21. März 1958, in Kraft seit 1. Juli 1958 (AS 1958 379 381; BBl 1956 II 825).
 [^art_89bis-2]: SR 220
@@ -1227,8 +1228,9 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 [^art_89bis-6]: SR 831.40
 [^art_89bis-7]: Art. 13*a* tritt mit einer 11. AHV-Revision in Kraft.
 [^art_89bis-8]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4635 4638; BBl 2003 6399).
-[^art_89bis-9]: Fassung gemäss Ziff. II des BG vom 20. Dez. 2006 (Wechsel der Vorsorgeeinrichtung), in Kraft seit 1. Mai 2007 (AS 2007 1803 1805; BBl 2005 5941 5953).
-[^art_89bis-10]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (SR 831.40). Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10-12, 14 (mit Ausnahme von Art. 66 Abs. 4), 15, 17-20 und 23 in Kraft seit 1. April 2004, Ziff. 3-5, 8, 9, 13, 14 (Art. 66 Abs. 4) und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 (AS 2004 1677 1700; BBl 2000 2637).
+[^art_89bis-9]: Eingefügt durch Anhang Ziff. 1 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259 5263; BBl 2006 501).
+[^art_89bis-10]: Fassung gemäss Ziff. II des BG vom 20. Dez. 2006 (Wechsel der Vorsorgeeinrichtung), in Kraft seit 1. Mai 2007 (AS 2007 1803 1805; BBl 2005 5941 5953).
+[^art_89bis-11]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (SR 831.40). Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10-12, 14 (mit Ausnahme von Art. 66 Abs. 4), 15, 17-20 und 23 in Kraft seit 1. April 2004, Ziff. 3-5, 8, 9, 13, 14 (Art. 66 Abs. 4) und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 (AS 2004 1677 1700; BBl 2000 2637).
 
 ## Zweiter Teil: Das Familienrecht
 
@@ -12348,5 +12350,3 @@ Die Einkünfte und der Erwerb gehören dem Ehegatten, von dessen Vermögen oder 
 <sup>3</sup> Die Veröffentlichung der Eheverträge hat nur anzugeben, welchen Güterstand die Ehegatten gewählt haben.
 
 Inhaltsverzeichnis
-
-Erster Abschnitt: Die Grunddienstbarkeiten

@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070701/it"
-version_date: "2007-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20071201/it"
+version_date: "2007-12-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 23 gennaio 2007)
+del 10 dicembre 1907 (Stato 1° dicembre 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -252,7 +252,7 @@ Gli atti di chi è incapace di discernimento non producono alcun effetto giuridi
 
 <sup>2</sup> Il domicilio dei tutelati è nella sede dell’autorità tutoria.
 
-[^art_25-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_25-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### d. Dimora in uno stabilimento
 
@@ -457,7 +457,7 @@ La dimora in un luogo allo scopo di frequentarvi le scuole e il collocamento in 
 <sup>3</sup> Chi da tale cambiamento fosse pregiudicato nei suoi diritti può contestarlo davanti al giudice, entro un anno da quando ne ebbe conoscenza.
 
 [^art_30-1]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
-[^art_30-2]: Abrogato dal n. I 2 della LF del 25 giu. 1976 (RU 1977 237; FF 1974 II 1). Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_30-2]: Abrogato dal n. I 2 della LF del 25 giu. 1976 (RU 1977 237; FF 1974 II 1). Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ##### C. Principio e fine della <br>personalità
 
@@ -675,7 +675,7 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 
 <sup>2</sup> Il Cantone risponde del danno; esso può esercitare regresso verso le persone che hanno causato il danno intenzionalmente o per grave negligenza.
 
-<sup>3</sup> Alle persone impiegate dalla Confederazione si applica la legge del 14 marzo 1958 sulla responsabilità[^art_46-1].
+<sup>3</sup> Alle persone impiegate dalla Confederazione si applica la legge del 14 marzo 1958[^art_46-1] sulla responsabilità.
 
 [^art_46-1]: RS 170.32
 
@@ -1200,11 +1200,12 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 - 3. i beneficiari di prestazioni per i superstiti (art. 20*a*),
 - 4. [^art_89bis-7] l’adeguamento delle prestazioni regolamentari all’evoluzione dei prezzi (art. 36 cpv. 2–4),
 - 5. la prescrizione dei diritti e la conservazione di documenti (art. 41),
+- 5*a*. [^art_89bis-8] l’utilizzazione, il trattamento e la comunicazione del numero d’assicurato dell’assicurazione vecchiaia e superstiti (art. 48 cpv. 4, 85*a* lett. f e 86*a* cpv. 2 lett. bbis),
 - 6. la responsabilità (art. 52),
 - 7. il controllo (art. 53),
 - 8. i conflitti di interesse (art. 53*a*),
 - 9. la liquidazione parziale o totale (art. 53*b*–53*d*),
-- 10. [^art_89bis-8] lo scioglimento dei contratti (art. 53*e* e 53*f*),
+- 10. [^art_89bis-9] lo scioglimento dei contratti (art. 53*e* e 53*f*),
 - 11. il fondo di garanzia (art. 56 cpv. 1 lett. c e cpv. 2–5, 56*a*, 57 e 59),
 - 12. la vigilanza (art. 61, 62 e 64),
 - 13. gli emolumenti (art. 63a),
@@ -1217,7 +1218,7 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 - 20. le disposizioni penali (art. 75–79),
 - 21. il riscatto (art. 79*b*),
 - 22. il salario assicurabile e il reddito assicurabile (art. 79*c*),
-- 23. l’informazione degli assicurati (art. 86*b*).[^art_89bis-9]
+- 23. l’informazione degli assicurati (art. 86*b*).[^art_89bis-10]
 
 [^art_89bis-1]: Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393 395).
 [^art_89bis-2]: RS 220
@@ -1226,8 +1227,9 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 [^art_89bis-5]: RS 831.40
 [^art_89bis-6]: L’art. 13*a* entrerà in vigore con una 11<sup>a</sup> revisione dell’AVS.
 [^art_89bis-7]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635 4638; FF 2003 5557).
-[^art_89bis-8]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803 1805; FF 2005 5283 5295).
-[^art_89bis-9]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.40). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677 1699; FF 2000 2431).
+[^art_89bis-8]: Introdotto dal n.1 dell'all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
+[^art_89bis-9]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803 1805; FF 2005 5283 5295).
+[^art_89bis-10]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.40). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677 1699; FF 2000 2431).
 
 ## Libro secondo: Del diritto di famiglia
 
@@ -1850,7 +1852,7 @@ Abrogati
 
 #### Titolo quinto[^titolo_quinto_degli_effetti_del_matrimon-1]: Degli effetti del matrimonio in generale
 
-[^titolo_quinto_degli_effetti_del_matrimon-1]: Nuovo testo del titolo quinto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119). Vedi anche gli art. 8–8*b* del titolo finale, qui di seguito.
+[^titolo_quinto_degli_effetti_del_matrimon-1]: Nuovo testo del titolo quinto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119). Vedi anche gli art. 8–8*b* del titolo finale, qui di seguito.
 
 ##### A. Unione coniugale; diritti doveri dei <br>coniugi
 
@@ -2053,7 +2055,7 @@ Se un coniuge non adempie il suo obbligo di mantenimento, il giudice può ordina
 
 #### Titolo sesto[^titolo_sesto_del_regime_dei_beni_fra_i_c-1]: Del regime dei beni fra i coniugi
 
-[^titolo_sesto_del_regime_dei_beni_fra_i_c-1]: Nuovo testo del titolo sesto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119). Vedi anche gli art. 9–11*a* del titolo finale, qui di seguito.
+[^titolo_sesto_del_regime_dei_beni_fra_i_c-1]: Nuovo testo del titolo sesto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119). Vedi anche gli art. 9–11*a* del titolo finale, qui di seguito.
 
 ##### Capo primo: Disposizioni generali
 
@@ -3197,7 +3199,7 @@ L’azione deve essere proposta entro sei mesi dal momento in cui fu conosciuto 
 <sup>2</sup> Se i genitori non sono uniti in matrimonio, il figlio assume il cognome della madre ma, se costei porta un doppio cognome in seguito a un matrimonio precedente, soltanto il primo cognome.[^art_270-2]
 
 [^art_270-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
-[^art_270-2]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_270-2]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### B. Cittadinanza
 
@@ -5217,7 +5219,7 @@ L’esame e l’approvazione della relazione finale e del conto di chiusura da p
 
 #### Titolo tredicesimo: Degli eredi legittimi[^titolo_tredicesimo_degli_eredi_legittimi-1]
 
-[^titolo_tredicesimo_degli_eredi_legittimi-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^titolo_tredicesimo_degli_eredi_legittimi-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ##### Art. 456[^art_456-1]
 
@@ -5267,7 +5269,7 @@ L’esame e l’approvazione della relazione finale e del conto di chiusura da p
 
 Il diritto di successione dei parenti cessa con la stirpe degli avi.
 
-[^art_460-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_460-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### Art. 461[^art_461-1]
 
@@ -5283,7 +5285,7 @@ Il coniuge superstite o il partner registrato superstite riceve:[^art_462-2]
 - 2. in concorso con eredi della stirpe dei genitori, tre quarti della successione;
 - 3. se non vi sono né discendenti né eredi della stirpe dei genitori, l’intera successione.
 
-[^art_462-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_462-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 [^art_462-2]: Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
 ##### C. Figlio <br>adottivo
@@ -5302,7 +5304,7 @@ Il coniuge superstite o il partner registrato superstite riceve:[^art_462-2]
 
 Se il defunto non lascia eredi, la successione è devoluta al Cantone in cui egli ha avuto l’ultimo domicilio od al Comune designato dal diritto di questo Cantone.
 
-[^art_466-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_466-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 #### Titolo quattordicesimo: Delle disposizioni a causa di morte
 
@@ -5354,7 +5356,7 @@ La porzione legittima è:
 - 2. della metà per ciascuno dei genitori;
 - 3. [^art_471-2] della metà per il coniuge superstite o il partner registrato superstite.
 
-[^art_471-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_471-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 [^art_471-2]: Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
 ###### III. Riserva del diritto cantonale
@@ -5375,7 +5377,7 @@ La porzione legittima è:
 
 [^art_473-1]: Nuovo testo giusta il n. I della LF del 5 ott. 2001, in vigore dal 1° mar. 2002 (RU 2002 269 270; FF 2001 985 1764 1855).
 [^art_473-2]: Nuovo testo giusta il n. I della LF del 5 ott. 2001, in vigore dal 1° mar. 2002 (RU 2002 269 270; FF 2001 985 1764 1855).
-[^art_473-3]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_473-3]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### V. Computo della porzione disponibile
 
@@ -6719,7 +6721,7 @@ Gli eredi, che al tempo dell’aperta successione ricevevano il loro manteniment
 
 <sup>4</sup> Il presente articolo si applica per analogia ai partner registrati.[^art_612a-2]
 
-[^art_612a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. l; FF 1979 II 1119).
+[^art_612a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. l; FF 1979 II 1119).
 [^art_612a-2]: Introdotto dal n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
 ###### D. Oggetti <br>particolari
@@ -6793,7 +6795,7 @@ La ripresa e l’imputazione di aziende e fondi agricoli sono rette dalla legge 
 
 ###### Art. 621 a 625[^art_621-1]
 
-[^art_621-1]: Abrogati dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale (RS 211.412.11)
+[^art_621-1]: Abrogati dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale (RS 211.412.11).
 
 ###### A. Obbligo di collazione
 
@@ -6875,7 +6877,7 @@ I consueti regali d’occasione non devono essere conferiti.
 
 <sup>2</sup> Se tali contratti sono stipulati da uno degli eredi con un terzo, essi non danno a questo il diritto d’intervenire nella divisione, ma solo di pretendere la parte che nella divisione sarà attribuita al cedente.
 
-[^art_635-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. l; FF 1979 II 1119).
+[^art_635-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. l; FF 1979 II 1119).
 
 ###### III. Convenzioni circa eredità non devolute
 
@@ -7322,7 +7324,7 @@ Per il computo dei termini, per l’interruzione e la sospensione della prescriz
 
 <sup>3</sup> Le modificazioni della proprietà fondiaria derivanti per legge dalla comunione dei beni o dal suo scioglimento sono iscritte nel registro fondiario su notificazione di un coniuge.[^art_665-1]
 
-[^art_665-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_665-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### C. Perdita
 
@@ -10845,7 +10847,7 @@ Gli effetti del matrimonio in generale sono retti dalla legge nuova dopo l’ent
 
 La donna maritatasi sotto la legge anteriore può, entro un anno dall’entrata in vigore della nuova legge, dichiarare all’ufficiale di stato civile di voler anteporre al cognome coniugale quello che portava prima del matrimonio.
 
-[^art_8a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1 FF 1979 II 1119).
+[^art_8a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
 
 ###### 3. Cittadinanza
 
@@ -10853,7 +10855,7 @@ La donna maritatasi sotto la legge anteriore può, entro un anno dall’entrata 
 
 La svizzera maritatasi sotto la legge anteriore può entro un anno dall’entrata in vigore della legge nuova, dichiarare all’autorità competente del suo vecchio Cantone d’origine di voler riprendere la cittadinanza che aveva da nubile.
 
-[^art_8b-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1 FF 1979 II 1119).
+[^art_8b-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
 
 ##### II. Regime dei beni nei <br>matrimoni celebrati prima del 1° gennaio 1912
 
@@ -10861,7 +10863,7 @@ La svizzera maritatasi sotto la legge anteriore può entro un anno dall’entrat
 
 Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono retti dalle disposizioni del presente codice sull’applicazione del vecchio e del nuovo diritto, entrate in vigore a quella data.[^art_9-2]
 
-[^art_9-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_9-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 [^art_9-2]: Per l’applicazione del diritto transitorio vedi anche le previgenti disposizioni del titolo sesto, alla fine del Codice civile.
 
 ##### II.bis Regime dei beni nei <br>matrimoni celebrati dopo il 1o gennaio 1912
@@ -10874,7 +10876,7 @@ Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono
 
 <sup>2</sup> Gli effetti patrimoniali dei matrimoni sciolti prima dell’entrata in vigore della legge federale del 5 ottobre 1984 sono retti dalla legge anteriore.
 
-[^art_9a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1 FF 1979 II 1119).
+[^art_9a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
 
 ###### 2. Passaggio dall’unione dei beni alla <br>partecipazione agli acquisti
 
@@ -10888,7 +10890,7 @@ Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono
 
 <sup>3</sup> La moglie ricupera la proprietà dei suoi apporti passati in proprietà del marito o ha un credito compensativo corrispondente.
 
-[^art_9b-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1 FF 1979 II 1119).
+[^art_9b-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
 
 ###### b. Privilegio
 
@@ -10896,7 +10898,7 @@ Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono
 
 Le disposizioni della legge anteriore sui crediti della moglie per gli apporti che più non si rinvenissero in caso di fallimento del marito o di pignoramento dei beni del medesimo rimangono applicabili per dieci anni dopo l’entrata in vigore della legge nuova.
 
-[^art_9c-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1 FF 1979 II 1119).
+[^art_9c-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
 
 ###### c. Liquidazione del regime dei beni sotto la legge nuova
 
@@ -10908,7 +10910,7 @@ Le disposizioni della legge anteriore sui crediti della moglie per gli apporti c
 
 <sup>3</sup> Se il regime dei beni è sciolto in seguito all’accoglimento di un’azione proposta prima dell’entrata in vigore della legge nuova, la liquidazione si fa secondo la legge anteriore.
 
-[^art_9d-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1 FF 1979 II 1119).
+[^art_9d-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
 
 ###### 3. Mantenimento dell’unione dei beni
 
@@ -10920,7 +10922,7 @@ Le disposizioni della legge anteriore sui crediti della moglie per gli apporti c
 
 <sup>3</sup> I beni riservati dei coniugi sono sottoposti alle nuove norme sulla separazione dei beni.
 
-[^art_9e-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1 FF 1979 II 1119).
+[^art_9e-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
 
 ###### 4. Mantenimento della separazione dei beni legale o giudiziale
 
@@ -10928,7 +10930,7 @@ Le disposizioni della legge anteriore sui crediti della moglie per gli apporti c
 
 I coniugi che vivevano nel regime della separazione dei beni legale o giudiziale sotto la legge anteriore sottostanno alle nuove norme sulla separazione dei beni.
 
-[^art_9f-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_9f-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### 5. Convenzioni matrimoniali
 
@@ -10942,7 +10944,7 @@ I coniugi che vivevano nel regime della separazione dei beni legale o giudiziale
 
 <sup>3</sup> Le convenzioni che modificano la partecipazione all’aumento o alle diminuzioni nel regime dell’unione dei beni non devono pregiudicare i diritti alla legittima dei figli non comuni e dei loro discendenti.
 
-[^art_10-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_10-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### b. Efficacia verso i terzi
 
@@ -10952,7 +10954,7 @@ I coniugi che vivevano nel regime della separazione dei beni legale o giudiziale
 
 <sup>2</sup> Se la convenzione matrimoniale non è giuridicamente efficace verso i terzi, rispetto a loro valgono le nuove norme sulla partecipazione agli acquisti.
 
-[^art_10a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_10a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### c. Sottoposizione alla legge nuova
 
@@ -10962,7 +10964,7 @@ I coniugi che vivevano nel regime della separazione dei beni legale o giudiziale
 
 <sup>2</sup> In tal caso, la partecipazione convenzionale all’aumento vale per la somma totale degli aumenti della sostanza d’ambo i coniugi, salvo che si sia altrimenti stabilito per convenzione matrimoniale.
 
-[^art_10b-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_10b-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### d. Separazione convenzionale dei beni secondo la legge anteriore
 
@@ -10970,7 +10972,7 @@ I coniugi che vivevano nel regime della separazione dei beni legale o giudiziale
 
 I coniugi che avevano adottato la separazione dei beni sotto la legge anteriore sono sottoposti alle nuove norme sulla separazione dei beni.
 
-[^art_10c-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_10c-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### e. Convenzioni matrimoniali concluse in vista dell’entrata in vigore della legge nuova
 
@@ -10978,7 +10980,7 @@ I coniugi che avevano adottato la separazione dei beni sotto la legge anteriore 
 
 Le convenzioni matrimoniali concluse prima dell’entrata in vigore della legge federale del 5 ottobre 1984 ma efficaci soltanto sotto la legge nuova non sottostanno all’approvazione dell’autorità tutoria.
 
-[^art_10d-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_10d-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### f. Registro dei beni matrimoniali
 
@@ -10988,7 +10990,7 @@ Le convenzioni matrimoniali concluse prima dell’entrata in vigore della legge 
 
 <sup>2</sup> Il diritto di consultare il registro rimane garantito.
 
-[^art_10e-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_10e-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### 6. Estinzione di debiti in caso di liquidazione del regime dei beni
 
@@ -10996,7 +10998,7 @@ Le convenzioni matrimoniali concluse prima dell’entrata in vigore della legge 
 
 Il coniuge che, in una liquidazione connessa con l’entrata in vigore della legge nuova, deve pagare debiti pecuniari o restituire cose può, qualora dovesse per ciò incorrere in serie difficoltà, chiedere dilazioni; se le circostanze lo giustificano, dovrà fornire garanzie.
 
-[^art_11-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_11-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### 7. Protezione dei creditori
 
@@ -11004,7 +11006,7 @@ Il coniuge che, in una liquidazione connessa con l’entrata in vigore della leg
 
 Le norme sulla protezione dei creditori in caso di modificazione del regime dei beni s’applicano, quanto alla responsabilità, anche alle modificazioni determinate dall’entrata in vigore della legge federale del 5 ottobre 1984.
 
-[^art_11a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122; RS 210.1 art. 1; FF 1979 II 1119).
+[^art_11a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ##### III. Filiazione in genere
 
