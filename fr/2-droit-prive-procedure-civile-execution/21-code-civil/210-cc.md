@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070701/fr"
-version_date: "2007-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20071201/fr"
+version_date: "2007-12-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er juillet 2007)
+du 10 décembre 1907 (Etat le 1er décembre 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -248,7 +248,7 @@ Les actes de celui qui est incapable de discernement n’ont pas d’effet jurid
 
 <sup>2</sup> Le domicile des personnes sous tutelle est au siège de l’autorité tutélaire.
 
-[^art_25-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_25-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### d. Séjour <br>dans des <br>établissements
 
@@ -298,9 +298,9 @@ Le séjour dans une localité en vue d’y fréquenter les écoles, ou le fait d
 
 ###### b*.* Violence, menaces ou harcèlement
 
-###### 1 En cas de violence, de menaces ou de harcèlement, le demandeur peut requérir le juge d’interdire à l’auteur de l’atteinte, en particulier:
-
 ###### Art. 28*b*[^art_28b-1]
+
+<sup>1</sup> En cas de violence, de menaces ou de harcèlement, le demandeur peut requérir le juge d’interdire à l’auteur de l’atteinte, en particulier:
 
 - 1. de l’approcher ou d’accéder à un périmètre déterminé autour de son logement;
 - 2. de fréquenter certains lieux, notamment des rues, places ou quartiers;
@@ -451,7 +451,7 @@ Le séjour dans une localité en vue d’y fréquenter les écoles, ou le fait d
 <sup>3</sup> Toute personne lésée par un changement de nom peut l’attaquer en justice dans l’année à compter du jour où elle en a eu connaissance.
 
 [^art_30-1]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-[^art_30-2]: Abrogé par le ch. I 2 de la LF du 25 juin 1976 (RO 1977 237; FF 1974 II 1). Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_30-2]: Abrogé par le ch. I 2 de la LF du 25 juin 1976 (RO 1977 237; FF 1974 II 1). Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ##### C. Commencement et fin de <br>la personnalité
 
@@ -1194,11 +1194,12 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 - 3. les bénéficiaires de prestations de survivants (art. 20*a*),
 - 4. [^art_89bis-8] l’adaptation à l’évolution des prix des prestations réglementaires (art. 36, al. 2 à 4),
 - 5. la prescription des droits et la conservation des pièces (art. 41),
+- 5*a*. [^art_89bis-9] l’utilisation, le traitement et la communication du numéro d’assuré AVS (art. 48, al. 4, 85*a*, let. f, et 86*a*, al. 2, let. bbis),
 - 6. la responsabilité (art. 52),
 - 7. le contrôle (art. 53),
 - 8. les conflits d’intérêts (art. 53*a*),
 - 9. la liquidation partielle ou totale (art. 53*b* à 53*d*),
-- 10. [^art_89bis-9] la résiliation de contrats (art. 53*e* et 53*f*),
+- 10. [^art_89bis-10] la résiliation de contrats (art. 53*e* et 53*f*),
 - 11. le fonds de garantie (art. 56, al. 1, let. c, al. 2 à 5, art. 56*a*, 57 et 59),
 - 12. la surveillance (art. 61, 62 et 64),
 - 13. les émoluments (art. 63*a*),
@@ -1211,7 +1212,7 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 - 20. les dispositions pénales (art. 75 à 79),
 - 21. le rachat (art. 79*b*),
 - 22. le salaire et le revenu assurable (art. 79*c*),
-- 23. l’information des assurés (art. 86*b*).[^art_89bis-10]
+- 23. l’information des assurés (art. 86*b*).[^art_89bis-11]
 
 [^art_89bis-1]: Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958 (RO 1958 389 392; FF 1956 II 845).
 [^art_89bis-2]: RS 220
@@ -1221,8 +1222,9 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 [^art_89bis-6]: RS 831.40
 [^art_89bis-7]: L’art. 13*a* entrera en vigueur en même temps qu’une 11e révision de l’AVS.
 [^art_89bis-8]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635 4638; FF 2003 5835).
-[^art_89bis-9]: Nouvelle teneur selon le ch. II de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803 1805; FF 2005 5571 5583).
-[^art_89bis-10]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RS 831.40). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avril 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677 1700; FF 2000 2495).
+[^art_89bis-9]: Introduit par le ch. 1 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro d'assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+[^art_89bis-10]: Nouvelle teneur selon le ch. II de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803 1805; FF 2005 5571 5583).
+[^art_89bis-11]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RS 831.40). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avril 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677 1700; FF 2000 2495).
 
 ## Livre deuxième: Droit de la famille
 
@@ -1845,7 +1847,7 @@ Abrogés
 
 #### Titre cinquième:[^titre_cinquième_des_effets_généraux_du_m-1] Des effets généraux du mariage
 
-[^titre_cinquième_des_effets_généraux_du_m-1]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179). Voir aussi les art. 8 à 8*b* tit. fin., ci-après.
+[^titre_cinquième_des_effets_généraux_du_m-1]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179). Voir aussi les art. 8 à 8*b* tit. fin., ci-après.
 
 ##### A. Union <br>conjugale; <br>droits et devoirs <br>des époux
 
@@ -2048,7 +2050,7 @@ Lorsqu’un époux ne satisfait pas à son devoir d’entretien, le juge peut pr
 
 #### Titre sixième:[^titre_sixième_du_régime_matrimonial-1] Du régime matrimonial
 
-[^titre_sixième_du_régime_matrimonial-1]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179). Voir aussi les art. 9 à 11*a* tit. fin., ci-après.
+[^titre_sixième_du_régime_matrimonial-1]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179). Voir aussi les art. 9 à 11*a* tit. fin., ci-après.
 
 ##### Chapitre premier: Dispositions générales
 
@@ -3193,7 +3195,7 @@ L’action doit être intentée dans les six mois à compter du jour où le moti
 <sup>2</sup> L’enfant dont la mère n’est pas mariée avec le père acquiert le nom de la mère ou, lorsque celle-ci porte un double nom à la suite d’un mariage conclu antérieurement, le premier de ces deux noms.[^art_270-2]
 
 [^art_270-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-[^art_270-2]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_270-2]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### B. Droit de cité <br>cantonal <br>et communal
 
@@ -3339,7 +3341,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 [^art_280-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
-###### III. Mesure <br>provisoires
+###### III. Mesures <br>provisoires
 
 ###### 1. En général
 
@@ -5260,7 +5262,7 @@ Ce rapport et le compte final sont examinés et approuvés par les autorités de
 
 Parmi les parents, les derniers héritiers sont les grands-parents et leur postérité.
 
-[^art_460-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_460-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### Art. 461[^art_461-1]
 
@@ -5276,7 +5278,7 @@ Le conjoint ou le partenaire enregistré survivant a droit:[^art_462-2]
 - 2. en concours avec le père, la mère ou leur postérité, aux trois quarts;
 - 3. à défaut du père, de la mère ou de leur postérité, à la succession tout entière.
 
-[^art_462-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_462-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 [^art_462-2]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 ###### Art. 463 et 464[^art_463-1]
@@ -5295,7 +5297,7 @@ Le conjoint ou le partenaire enregistré survivant a droit:[^art_462-2]
 
 A défaut d’héritiers, la succession est dévolue au canton du dernier domicile du défunt ou à la commune désignée par la législation de ce canton.
 
-[^art_466-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_466-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 #### Titre quatorzième: Des dispositions pour cause de mort
 
@@ -5347,7 +5349,7 @@ La réserve est:
 - 2. pour le père ou la mère, de la moitié;
 - 3. [^art_471-2] Pour le conjoint ou le partenaire enregistré survivant, de la moitié.
 
-[^art_471-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_471-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 [^art_471-2]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 ###### III. ...
@@ -5368,7 +5370,7 @@ La réserve est:
 
 [^art_473-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 269 270; FF 2001 1057 1901 1999).
 [^art_473-2]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 269 270; FF 2001 1057 1901 1999).
-[^art_473-3]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_473-3]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### V. Calcul de la quotité <br>disponible
 
@@ -6713,7 +6715,7 @@ Les héritiers qui, à l’époque du décès, étaient logés et nourris dans l
 
 <sup>4</sup> Le présent article s’applique par analogie aux partenaires enregistrés.[^art_612a-2]
 
-[^art_612a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_612a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 [^art_612a-2]: Introduit par le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 ###### D. Règles <br>relatives à <br>certains objets
@@ -6869,7 +6871,7 @@ Les présents d’usage ne sont pas sujets au rapport.
 
 <sup>2</sup> Les conventions passées entre l’un des cohéritiers et un tiers ne donnent à celui-ci aucun droit d’intervenir dans le partage; le tiers ne peut prétendre qu’à la part attribuée à son cédant.
 
-[^art_635-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_635-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### III. Pactes sur successions non ouvertes
 
@@ -7316,7 +7318,7 @@ Les règles admises pour la prescription des créances s’appliquent à la comp
 
 <sup>3</sup> Les mutations qui résultent par l’effet de la loi d’une communauté de biens ou de sa dissolution sont inscrites au registre foncier à la réquisition d’un des époux.[^art_665-1]
 
-[^art_665-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_665-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### C. Perte de la propriété <br>foncière
 
@@ -10835,7 +10837,7 @@ Les effets généraux du mariage, sont régis par le nouveau droit, dès l’ent
 
 Dans le délai d’une année à compter de l’entrée en vigueur de la loi nouvelle, la femme qui s’est mariée sous l’ancien droit peut déclarer à l’officier de l’état civil vouloir faire précéder le nom de famille du nom qu’elle portait avant le mariage.
 
-[^art_8a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_8a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### 3. Droit de cité
 
@@ -10843,7 +10845,7 @@ Dans le délai d’une année à compter de l’entrée en vigueur de la loi nou
 
 Dans le délai d’une année à compter de l’entrée en vigueur de la loi nouvelle, la femme suisse qui s’est mariée sous l’ancien droit peut déclarer à l’autorité compétente de son ancien canton d’origine vouloir reprendre le droit de cité qu’elle possédait lorsqu’elle était célibataire.
 
-[^art_8b-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_8b-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ##### II. Régime <br>matrimonial des époux mariés avant le <br>1er janvier 1912
 
@@ -10851,7 +10853,7 @@ Dans le délai d’une année à compter de l’entrée en vigueur de la loi nou
 
 Les effets pécuniaires des mariages célébrés avant le 1er janvier 1912 sont régis par les dispositions du code civil, entré en vigueur à cette date sur l’application du droit ancien et du droit nouveau.
 
-[^art_9-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_9-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ##### IIbis. Régime matrimonial des époux mariés après le <br>1er janvier 1912
 
@@ -10863,7 +10865,7 @@ Les effets pécuniaires des mariages célébrés avant le 1er janvier 1912 sont 
 
 <sup>2</sup> Les effets pécuniaires des mariages qui ont été dissous avant l’entrée en vigueur de la loi fédérale du 5 octobre 1984 restent soumis à l’ancien droit.
 
-[^art_9a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_9a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### 2. Passage de l’union des biens au régime de la participation aux acquêts
 
@@ -10877,7 +10879,7 @@ Les effets pécuniaires des mariages célébrés avant le 1er janvier 1912 sont 
 
 <sup>3</sup> La femme reprend la propriété de ses apports passés dans la propriété du mari ou, à défaut, exerce la récompense correspondante.
 
-[^art_9b-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_9b-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### b. Privilèges
 
@@ -10885,7 +10887,7 @@ Les effets pécuniaires des mariages célébrés avant le 1er janvier 1912 sont 
 
 Les dispositions de l’ancienne loi sur la créance de la femme du chef de ses apports non représentés dans l’exécution forcée contre le mari demeurent applicables pendant dix ans dès l’entrée en vigueur de la loi nouvelle.
 
-[^art_9c-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_9c-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### c. Liquidation du régime sous l’empire de la loi nouvelle
 
@@ -10897,7 +10899,7 @@ Les dispositions de l’ancienne loi sur la créance de la femme du chef de ses 
 
 <sup>3</sup> Si un régime matrimonial est dissous par suite de l’admission d’une demande formée avant l’entrée en vigueur de la loi nouvelle, la liquidation a aussi lieu conformément à la loi ancienne.
 
-[^art_9d-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_9d-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### 3. Maintien de l’union des biens
 
@@ -10909,7 +10911,7 @@ Les dispositions de l’ancienne loi sur la créance de la femme du chef de ses 
 
 <sup>3</sup> Les biens réservés des époux sont désormais soumis aux dispositions sur la séparation de biens de la loi nouvelle.
 
-[^art_9e-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_9e-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### 4. Maintien de la séparation de <br>biens légale <br>ou judiciaire
 
@@ -10917,7 +10919,7 @@ Les dispositions de l’ancienne loi sur la créance de la femme du chef de ses 
 
 Les époux qui étaient placés sous le régime de la séparation de biens légale ou judiciaire sont désormais soumis aux dispositions nouvelles sur la séparation de biens.
 
-[^art_9f-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_9f-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### 5. Contrats <br>de mariage
 
@@ -10931,7 +10933,7 @@ Les époux qui étaient placés sous le régime de la séparation de biens léga
 
 <sup>3</sup> Les conventions modifiant la répartition du bénéfice ou du déficit dans le régime de l’union des biens ne peuvent porter atteinte à la réserve des enfants non communs et de leurs descendants.
 
-[^art_10-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_10-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### b. Effets à l’égard des tiers
 
@@ -10941,7 +10943,7 @@ Les époux qui étaient placés sous le régime de la séparation de biens léga
 
 <sup>2</sup> Si le contrat de mariage ne produisait pas d’effets à l’égard des tiers, les époux sont désormais soumis dans leurs rapports avec eux au régime de la participation aux acquêts.
 
-[^art_10a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_10a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### c. Soumission au droit nouveau
 
@@ -10951,7 +10953,7 @@ Les époux qui étaient placés sous le régime de la séparation de biens léga
 
 <sup>2</sup> Dans ce cas, la répartition conventionnelle du bénéfice s’applique désormais à la somme des bénéfices des deux époux, sauf convention contraire dans un contrat de mariage.
 
-[^art_10b-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_10b-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### d. Séparation de biens conventionnelle de l’ancien droit
 
@@ -10959,7 +10961,7 @@ Les époux qui étaient placés sous le régime de la séparation de biens léga
 
 Les époux qui avaient adopté par contrat de mariage le régime de la séparation de biens sont désormais soumis au régime de la séparation de la loi nouvelle.
 
-[^art_10c-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_10c-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### e. Contrats de mariage conclus <br>en vue de <br>l’entrée en vigueur de la <br>loi nouvelle
 
@@ -10967,7 +10969,7 @@ Les époux qui avaient adopté par contrat de mariage le régime de la séparati
 
 Les contrats de mariage conclus avant l’entrée en vigueur de la loi fédérale du 5 octobre 1984 et qui ne doivent produire effet que sous le nouveau droit ne sont pas soumis à l’approbation de l’autorité tutélaire.
 
-[^art_10d-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_10d-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### f. Registre des régimes <br>matrimoniaux
 
@@ -10977,7 +10979,7 @@ Les contrats de mariage conclus avant l’entrée en vigueur de la loi fédéral
 
 <sup>2</sup> Le droit de consulter le registre demeure garanti.
 
-[^art_10e-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_10e-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### 6. Règlement des dettes en cas de liquidation <br>matrimoniale
 
@@ -10985,7 +10987,7 @@ Les contrats de mariage conclus avant l’entrée en vigueur de la loi fédéral
 
 Lorsque, dans une liquidation matrimoniale consécutive à l’entrée en vigueur de la loi nouvelle, le règlement d’une dette ou la restitution d’une chose exposent l’époux débiteur à des difficultés graves, celui-ci peut solliciter des délais de paiement, à charge de fournir des sûretés si les circonstances le justifient.
 
-[^art_11-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_11-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ###### 7. Protection des créanciers
 
@@ -10993,7 +10995,7 @@ Lorsque, dans une liquidation matrimoniale consécutive à l’entrée en vigueu
 
 Les dispositions relatives au changement de régime matrimonial sont applicables, pour la protection des créanciers, aux modifications déterminées par l’entrée en vigueur de la loi fédérale du 5 octobre 1984.
 
-[^art_11a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_11a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 
 ##### III. La filiation <br>en général
 
