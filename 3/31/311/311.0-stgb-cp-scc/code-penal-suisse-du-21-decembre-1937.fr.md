@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20080101/fr"
+version_date: "2008-01-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er juin 2008)
+du 21 décembre 1937 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2348,7 +2348,7 @@ sera, sur plainte, puni d’une peine pécuniaire de 180 jours-amende au plus[^a
 
 2\. L’inculpé n’encourra aucune peine s’il prouve que les allégations qu’il a articulées ou propagées sont conformes à la vérité ou qu’il avait des raisons sérieuses de les tenir de bonne foi pour vraies.
 
-3\. L’inculpé ne sera pas admis à faire ces preuves et il sera punissable si ses allégations ont été articulées ou propagées sans égard à l’intérêt public ou sans autre motif suffisant, principalement dans le dessein de dire du mal d’autrui, notamment lorsqu’elles ont trait à la vie privée ou à la vie de famille.
+3\. L’inculpé ne sera pas admis à faire ces preuves et il sera punissable si ses allégations ont été articulées ou propagées sans égard à l’intérêt public ou sans autre motif suffisant, principalement dans le dessein de dire du mal d’autrui, notamment lorsqu’elles on trait à la vie privée ou à la vie de famille.
 
 4\. Si l’auteur reconnaît la fausseté de ses allégations et les rétracte, le juge pourra atténuer la peine ou exempter le délinquant de toute peine.
 
@@ -2554,7 +2554,7 @@ Celui qui, en usant de violence envers une personne ou en la menaçant d’un do
 
 <sup>4</sup> Est également punissable celui qui commet l’infraction à l’étranger. Les art. 5 et 6 sont applicables.
 
-[^art_182-1]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 24 mars 2006 portant approbation et mise en oeuvre du Protocole facultatif du 25 mai 2000 se rapportant à la Convention relative aux droits de l’enfant, concernant la vente d’enfants, la prostitution des enfants et la pornographie mettant en scène des enfants, en vigueur depuis le 1er déc. 2006 (RO 2006 5437 5440; FF 2005 2639).
+[^art_182-1]: Abrogé par le ch. I de la LF du 9 oct. 1981 (RO 1982 1530; FF 1980 I 1216). Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 24 mars 2006 portant approbation et mise en oeuvre du Protocole facultatif du 25 mai 2000 se rapportant à la Convention relative aux droits de l’enfant, concernant la vente d’enfants, la prostitution des enfants et la pornographie mettant en scène des enfants, en vigueur depuis le 1er déc. 2006 (RO 2006 5437 5440; FF 2005 2639).
 
 #### Séquestration <br>et enlèvement
 
@@ -2638,9 +2638,9 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 4\. La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire si l’auteur a agi en admettant par erreur que sa victime était âgée de 16 ans au moins alors qu’en usant des précautions voulues il aurait pu éviter l’erreur.
 
-5\. …[^art_187-2]
+5\. ...[^art_187-2]
 
-6\. …[^art_187-3]
+6\. ...[^art_187-3]
 
 [^art_187-1]: Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 [^art_187-2]: Abrogé par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320)
@@ -4283,7 +4283,7 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 ##### Art. 322octies
 
-1\. …[^art_322octies-1]
+1\. ...[^art_322octies-1]
 
 2\. Ne constituent pas des avantages indus les avantages autorisés par le règlement de service et ceux qui, de faible importance, sont conformes aux usages sociaux.
 
@@ -4680,7 +4680,7 @@ Chaque canton désigne une autorité judiciaire unique appelée à approuver les
 - b. Ministère public de la Confédération;
 - c. Autorité centrale en matière d’enlèvement international d’enfants;
 - d. [^art_349-4] Office fédéral des migrations;
-- e. …[^art_349-5]
+- e. ...[^art_349-5]
 - f. Direction générale des douanes;
 - g. autorités de justice militaire;
 - h. autorités cantonales de police et autres autorités cantonales civiles.
@@ -4702,7 +4702,7 @@ Chaque canton désigne une autorité judiciaire unique appelée à approuver les
 - b. désigne les autorités qui peuvent introduire des données personnelles en ligne, celles qui peuvent les consulter en ligne et celles auxquelles des données peuvent être communiquées cas par cas;
 - c. règle les droits de procédure des personnes concernées, notamment la consultation de leurs données ainsi que leur rectification, leur archivage et leur destruction.
 
-[^art_349-1]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
+[^art_349-1]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. FF 2005 6885 annexe ch. I]. Voir maintenant la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
 [^art_349-2]: Introduite par le ch. II de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
 [^art_349-3]: RS 120
 [^art_349-4]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1er janv. 2005 (RO 2004 4655).
@@ -4767,7 +4767,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 - a. autorités énumérées à l’al. 2;
 - b. Ministère public de la Confédération;
 - c. Office fédéral des migrations[^art_354-1];
-- d. …[^art_354-2]
+- d. ...[^art_354-2]
 - 4 Le Conseil fédéral:
 - a. règle les modalités, notamment la responsabilité en matière de traitement des données, les catégories de données saisies, la durée de conservation de ces données et la collaboration avec les cantons;
 - b. désigne les autorités qui peuvent introduire et consulter les données personnelles en ligne et les autorités auxquelles des données peuvent être communiquées cas par cas;
@@ -4827,9 +4827,9 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 [^art_355-1]: RS 360
 [^art_355-2]: RS 120
 
-##### e. Coopération avec Europol.
+###### e. Coopération avec Europol.
 
-###### Echange de données
+##### Echange de données
 
 ###### Art. 355*a*[^art_355a-1]
 
@@ -4842,7 +4842,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 [^art_355a-1]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Confédération suisse et l’Office européen de police, en vigueur depuis le 1er avril 2006 (RO 2006 1017 1018; FF 2005 895).
 [^art_355a-2]: RS 0.360.268.2
 
-###### Extension du mandat
+##### Extension du mandat
 
 ###### Art. 355*b*[^art_355b-1]
 
@@ -4850,86 +4850,6 @@ Le Conseil fédéral est autorisé à convenir avec Europol d’une modification
 
 [^art_355b-1]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Confédération suisse et l’Office européen de police, en vigueur depuis le 1er avril 2006 (RO 2006 1017 1018; FF 2005 895).
 [^art_355b-2]: RS 0.360.268.2
-
-##### f. Coopération dans le cadre des accords d’association à Schengen.
-
-###### Droit applicable.
-
-###### Art. 355*c*[^art_355c-1]
-
-Les organes de police fédéraux et cantonaux appliquent les dispositions des accords d’association à Schengen[^art_355c-2] en conformité avec la législation nationale.
-
-[^art_355c-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RS 362).
-[^art_355c-2]: Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la création de droits et d’obligations entre ces Etats dans le domaine de la coopération Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.360.598.1).
-
-###### Partie nationale <br>du Système d’information Schengen.
-
-###### Art. 355*d*[^art_355d-1]
-
-<sup>1</sup> L’Office fédéral de la police crée et exploite, en collaboration avec d’autres autorités fédérales et cantonales, la partie nationale du Système d’information Schengen (N-SIS). Le N-SIS est un système automatisé de traitement des données dans lequel sont enregistrés les signalements internationaux; il contient des données relatives aux personnes, aux véhicules et aux autres objets recherchés.
-
-<sup>2</sup> Les services fédéraux et cantonaux utilisent le N-SIS dans l’accomplissement des tâches légales suivantes:
-
-- a. arrestation de personnes ou, si une arrestation n’est pas possible, recherche de leur lieu de séjour aux fins d’une enquête pénale, de l’exécution d’une peine ou d’une mesure ou encore d’une extradition;
-- b. prononcé et contrôle d’interdictions et de restrictions d’entrée à l’encontre de personnes non ressortissantes d’un Etat lié par un des accords d’association à Schengen[^art_355d-2];
-- c. recherche du lieu de séjour de personnes disparues;
-- d. internement et mise en détention de personnes afin d’assurer leur propre protection ou de faire appliquer des mesures tutélaires, des mesures privatives de liberté ou des mesures visant à la prévention de menaces;
-- e. recherche du domicile ou du lieu de séjour de témoins, de prévenus, d’inculpés ou de personnes condamnées dans le cadre ou au terme d’une procédure pénale;
-- f. surveillance discrète ou contrôle ciblé de personnes et de véhicules en vue d’une poursuite pénale ou pour prévenir les risques pour la sécurité publique;
-- g. recherche de véhicules et d’objets perdus ou volés.
-
-<sup>3</sup> Afin d’accomplir les tâches définies à l’al. 2, les services suivants peuvent annoncer des signalements en vue de leur enregistrement dans le N-SIS:
-
-- a. Office fédéral de la police;
-- b. Ministère public de la Confédération;
-- c. Office fédéral de la justice;
-- d. autorités cantonales de police et de poursuite pénale;
-- e. autorités d’exécution des peines;
-- f. autorités de justice militaire;
-- g. Office fédéral des migrations;
-- h. représentations suisses à l’étranger;
-- i. autorités cantonales et communales de police des étrangers;
-- j. autres autorités cantonales désignées par une ordonnance du Conseil fédéral qui accomplissent les tâches définies à l’al. 2, let. c et d.
-
-<sup>4</sup> Les services suivants peuvent consulter en ligne les données figurant dans le N-SIS pour l’accomplissement des tâches définies à l’al. 2:
-
-- a. Office fédéral de la police, Ministère public de la Confédération, Office fédéral de la justice, autorités cantonales de police et de poursuite pénale, autorités douanières et de police des frontières;
-- b. Office fédéral des migrations, représentations suisses à l’étranger, et autorités cantonales et communales de police des étrangers, pour autant que ces données leur soient nécessaires pour contrôler les signalements conformément à l’al. 2, let. b.
-
-<sup>5</sup> La consultation des données du N-SIS peut s’effectuer par le biais d’une interface commune à d’autres systèmes d’information de police, pour autant que les utilisateurs y soient dûment habilités.
-
-<sup>6</sup> Des données contenues dans le RIPOL et dans le Registre central des étrangers (RCE) peuvent, si nécessaire, être transférées dans le N-SIS par une procédure automatisée.
-
-<sup>7</sup> Le Conseil fédéral se fonde sur les accords d’association à Schengen pour régler les points suivants:
-
-- a. l’autorisation d’accès concernant le traitement des différentes catégories de données;
-- b. la durée de conservation des données, la sécurité des données et la collaboration avec d’autres autorités fédérales et les cantons;
-- c. les autorités énumérées à l’al. 3 qui sont autorisées à saisir des catégories de données directement dans le NSIS;
-- d. les autorités et les catégories de tiers auxquelles des données peuvent être communiquées dans des cas d’espèce;
-- e. les droits des personnes concernées, notamment en matière de renseignements et de consultation, de rectification et de destruction de leurs données;
-- f. le devoir d’informer après coup les personnes concernées de la destruction de leur signalement dans le N-SIS conformément à l’al. 3:
-  - 1. lorsque la saisie du signalement dans le N-SIS n’était pas reconnaissable pour ces personnes,
-  - 2. lorsqu’aucun intérêt prépondérant de la poursuite pénale ou de tiers ne s’y oppose, et
-  - 3. lorsqu’il n’en résulte pas un surcroît de travail disproportionné;
-- g. la responsabilité des organes fédéraux et cantonaux chargés de la protection des données.
-
-<sup>8</sup> S’agissant des droits visés à l’al. 7, let. e et f, l’art. 18 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_355d-3] et l’art. 14 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^art_355d-4] sont réservés.
-
-[^art_355d-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RS 362).
-[^art_355d-2]: Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la création de droits et d’obligations entre ces Etats dans le domaine de la coopération Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.360.598.1).
-[^art_355d-3]: RS 120
-[^art_355d-4]: RS 360
-
-###### Bureau SIRENE
-
-###### Art. 355*e*[^art_355e-1]
-
-<sup>1</sup> L’Office fédéral de la police gère un service centralisé (bureau SIRENE[^art_355e-2]) responsable du N-SIS.
-
-<sup>2</sup> Le bureau SIRENE est l’autorité de contact, de coordination et de consultation pour l’échange d’informations en relation avec les signalements figurant dans le SIS. Il contrôle l’admissibilité formelle des signalements nationaux et étrangers dans le SIS.
-
-[^art_355e-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RS 362).
-[^art_355e-2]: Supplementary Information REquest at the National Entry (supplément d’information requis à l’entrée nationale).
 
 #### 2. Entraide <br>judiciaire.
 
@@ -5040,7 +4960,7 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - j. travaux statistiques au sens de la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^art_365-4];
 - k. prise et levée de mesures tutélaires ou de mesures de privation de liberté à des fins d’assistance.
 
-[^art_365-1]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
+[^art_365-1]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. FF 2005 6885 annexe ch. I]. Voir maintenant la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
 [^art_365-2]: RS 142.31
 [^art_365-3]: RS 741.01
 [^art_365-4]: RS 431.01
@@ -5088,7 +5008,7 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - c. l’Office fédéral de la police, dans le cadre des enquêtes de police judiciaire;
 - d. le Groupe du personnel de l’armée;
 - e. [^art_367-1] l’Office fédéral des migrations;
-- f. …[^art_367-2]
+- f. ...[^art_367-2]
 - g. les autorités cantonales de la police des étrangers;
 - h. les autorités cantonales chargées de la circulation routière;
 - i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-3];
