@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20070501/de"
-version_date: "2007-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20080101/de"
+version_date: "2008-01-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Mai 2007)
+vom 30. März 1911 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1853,11 +1853,11 @@ Wo das Gesetz für die Übertragung von Forderungen besondere Bestimmungen aufst
 
 <sup>3</sup> Im übrigen hat diese Schuldübernahme die gleiche Wirkung wie die Übernahme einer einzelnen Schuld.
 
-<sup>4</sup> Die Übernahme des Vermögens oder des Geschäftes von Handelsgesellschaften, Genossenschaften, Vereinen, Stiftungen und Einzelfirmen, die im Handelsregister eingetragen sind, richtet sich nach den Vorschriften des Fusionsgesetzes vom 3. Oktober 2003[^art_181-2].[^art_181-3]
+<sup>4</sup> Die Übernahme des Vermögens oder des Geschäfts von Handelsgesellschaften, Genossenschaften, Vereinen, Stiftungen und Einzelunternehmen, die im Handelsregister eingetragen sind, richtet sich nach den Vorschriften des Fusionsgesetzes vom 3. Oktober 2003[^art_181-2].[^art_181-3]
 
 [^art_181-1]: Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
 [^art_181-2]: SR 221.301
-[^art_181-3]: Eingefügt durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
+[^art_181-3]: Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003 (SR 221.301). Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ##### VI. ...
 
@@ -2010,7 +2010,7 @@ Sofern nicht etwas anderes vereinbart worden oder üblich ist, trägt der Verkä
 
 <sup>3</sup> In diesem Falle muss er den Kaufgegenstand, soweit er nicht entwehrt worden ist, nebst dem inzwischen bezogenen Nutzen dem Verkäufer zurückgeben.
 
-###### c. Bei Kultur-gütern
+###### c. Bei Kulturgütern
 
 ###### Art. 196*a*[^art_196a-1]
 
@@ -2493,9 +2493,9 @@ Bei einem überjährigen oder auf unbestimmte Zeit abgeschlossenen Vertrag ist d
 
 ###### Art. 227*i*[^art_227i-1]
 
-Die Artikel 227*a*–227*h* finden keine Anwendung, wenn der Käufer als Firma oder als Zeichnungsberechtigter einer Einzelfirma oder einer Handelsgesellschaft im Handelsregister eingetragen ist oder wenn sich der Kauf auf Gegenstände bezieht, die nach ihrer Beschaffenheit vorwiegend für einen Gewerbebetrieb oder vorwiegend für berufliche Zwecke bestimmt sind.
+Die Artikel 227*a*–227*h* finden keine Anwendung, wenn der Käufer als Einzelunternehmen oder als Zeichnungsberechtigter eines Einzelunternehmens oder einer Handelsgesellschaft im Handelsregister eingetragen ist oder wenn sich der Kauf auf Gegenstände bezieht, die nach ihrer Beschaffenheit vorwiegend für einen Gewerbebetrieb oder vorwiegend für berufliche Zwecke bestimmt sind.
 
-[^art_227i-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
+[^art_227i-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### 6. Anwendung <br>des Konsumkreditgesetzes
 
@@ -2610,9 +2610,7 @@ Wird die eingetauschte Sache entwehrt oder wegen ihrer Mängel zurückgegeben, s
 
 <sup>3</sup> Die Erfüllung einer sittlichen Pflicht wird nicht als Schenkung behandelt.
 
-#### B. Persönliche
-
-#### Fähigkeit
+#### B. Persönliche <br>Fähigkeit
 
 ##### I. Des Schenkers
 
@@ -2650,7 +2648,7 @@ Wird die eingetauschte Sache entwehrt oder wegen ihrer Mängel zurückgegeben, s
 
 <sup>1</sup> Das Schenkungsversprechen bedarf zu seiner Gültigkeit der schriftlichen Form.
 
-<sup>2</sup> Sind Grundstücke oder dingliche Rechte an solchen Gegen stand der Schenkung, so ist zu ihrer Gültigkeit die öffentliche Beurkundung erforderlich.
+<sup>2</sup> Sind Grundstücke oder dingliche Rechte an solchen Gegenstand der Schenkung, so ist zu ihrer Gültigkeit die öffentliche Beurkundung erforderlich.
 
 <sup>3</sup> Ist das Schenkungsversprechen vollzogen, so wird das Verhältnis als Schenkung von Hand zu Hand beurteilt.
 
@@ -4542,7 +4540,9 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 
 [^art_331c-1]: Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (SR 831.42).
 
-###### V. Wohneigentumsförderung <br>1. Verpfändung
+###### V. Wohneigentumsförderung
+
+###### 1. Verpfändung
 
 ###### Art. 331*d*[^art_331d-1]
 
@@ -4592,7 +4592,7 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 [^art_331e-3]: SR 210
 [^art_331e-4]: SR 831.42
 [^art_331e-5]: Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
-[^art_331e-6]: SR 831.40
+[^art_331e-6]: SR 831.40. Heute: Art. 30*d*, 30*e*, 30*g* und 83*a.*
 
 ###### 3. Einschränkungen während einer Unterdeckung der Vorsorgeeinrichtung
 
@@ -4987,7 +4987,7 @@ Wird der Arbeitgeber zahlungsunfähig, so kann der Arbeitnehmer das Arbeitsverh�
 
 <sup>2</sup> Der Arbeitgeber hat auch insoweit keine Entschädigung zu leisten, als er dem Arbeitnehmer künftige Vorsorgeleistungen verbindlich zusichert oder durch einen Dritten zusichern lässt.
 
-[^art_339d-1]: Fassung gemäss Ziff. 2 des Anhangs zum BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985 (SR 831.40, 831.401 Art. 1 Abs. 1).
+[^art_339d-1]: Fassung gemäss Ziff. 2 des Anhangs zum BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985 (SR 831.40, [Art. 1 Abs. 1 der V vom 29. Juni 1983 über die Inkraftsetzung und Einführung des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge; AS 1983 827; AS 2007 4477 Ziff. I 94]).
 
 ###### VII. Konkurrenzverbot
 
@@ -5639,7 +5639,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 349*c*: | Absatz 1 (Lohn bei Verhinderung an der Reisetätigkeit) |
 | Artikel 349*e*: | Absatz 1 (Retentionsrecht des Handelsreisenden |
 | Artikel 350*a*: | Absatz 1 (Provision bei Beendigung des Arbeitsverhältnisses) |
-| Artikel 352*a*: | Absatz 3 (Haftung des Heimarbeiters) |
+| Artikel 352*a*: | Absatz 3 (Haftung des Heimarbeitnehmers) |
 | Artikel 353: | (Abnahme des Arbeitserzeugnisses) |
 | Artikel 353*a*: | (Ausrichtung des Lohnes) |
 | Artikel 353*b*: | Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).[^art_362-8] |
@@ -7299,7 +7299,9 @@ Der Bürge kann vom Hauptschuldner Sicherstellung und, wenn die Hauptschuld fäl
 - 2. wenn der Hauptschuldner in Verzug kommt oder durch Verlegung seines Wohnsitzes in einen andern Staat seine rechtliche Verfolgung erheblich erschwert;
 - 3. wenn durch Verschlimmerung der Vermögensverhältnisse des Hauptschuldners, durch Entwertung von Sicherheiten oder durch Verschulden des Hauptschuldners die Gefahr für den Bürgen erheblich grösser geworden ist, als sie bei der Eingehung der Bürgschaft war.
 
-###### b. Das Rückgriffsrecht <br>des Bürgen. <br>aa. Im <br>Allgemeinen
+###### b. Das Rückgriffsrecht <br>des Bürgen.
+
+###### aa. Im <br>Allgemeinen
 
 ###### Art. 507
 
@@ -7793,18 +7795,13 @@ Betreibt eine solche Gesellschaft kein nach kaufmännischer Art geführtes Gewer
 
 ##### C. Registereintrag
 
-###### I. Ort und Inhalt
+###### I. Ort der Eintragung
 
-###### Art. 554
+###### Art. 554[^art_554-1]
 
-<sup>1</sup> Die Gesellschaft ist in das Handelsregister des Ortes einzutragen, an dem sie ihren Sitz hat.
+Die Gesellschaft ist ins Handelsregister des Ortes einzutragen, an dem sie ihren Sitz hat.
 
-<sup>2</sup> Die Eintragung muss enthalten:
-
-- 1. den Namen, den Wohnort und die Staatsangehörigkeit jedes Gesellschafters;
-- 2. die Firma der Gesellschaft und den Ort, an dem sie ihren Sitz hat;
-- 3. den Zeitpunkt, mit dem die Gesellschaft ihren Anfang nimmt;
-- 4. die Angaben über eine allfällige Beschränkung der Befugnis zur Vertretung der Gesellschaft.
+[^art_554-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### II. Vertretung
 
@@ -7894,7 +7891,7 @@ Enthält das Handelsregister keine entgegenstehenden Eintragungen, so sind gutgl
 
 <sup>1</sup> Die Vertretungsbefugnis kann einem Gesellschafter aus wichtigen Gründen entzogen werden.
 
-<sup>2</sup> Macht ein Gesellschafter solche Gründe glaubhaft, so kann auf seinen Antrag der Richter, wenn Gefahr im Verzug liegt, die Vertretungsbefugnis vorläufig entziehen. Diese richterliche Vefügung ist im Handelsregister einzutragen.
+<sup>2</sup> Macht ein Gesellschafter solche Gründe glaubhaft, so kann auf seinen Antrag der Richter, wenn Gefahr im Verzug liegt, die Vertretungsbefugnis vorläufig entziehen. Diese richterliche Verfügung ist im Handelsregister einzutragen.
 
 ###### IV. Prokura und Handlungsvollmacht
 
@@ -8158,21 +8155,18 @@ Betreibt eine solche Gesellschaft kein nach kaufmännischer Art geführtes Gewer
 
 ##### C. Registereintrag
 
-###### I. Ort und Inhalt
+###### I. Ort der Eintragung und Sacheinlagen
 
 ###### Art. 596
 
-<sup>1</sup> Die Gesellschaft ist in das Handelsregister des Ortes einzutragen, an dem sie ihren Sitz hat.
+<sup>1</sup> Die Gesellschaft ist ins Handelsregister des Ortes einzutragen, an dem sie ihren Sitz hat.[^art_596-1]
 
-<sup>2</sup> Die Eintragung muss enthalten:
-
-- 1. den Namen, den Wohnort und die Staatsangehörigkeit jedes Gesellschafters, für juristische Personen und Handelsgesellschaften die Firma und den Sitz;
-- 2. den Betrag der Kommanditsumme jedes Kommanditärs;
-- 3. die Firma der Gesellschaft und den Ort, an dem sie ihren Sitz hat;
-- 4. den Zeitpunkt, mit dem die Gesellschaft ihren Anfang nimmt;
-- 5. die Angaben über eine allfällige Beschränkung der Befugnis zur Vertretung der Gesellschaft durch die unbeschränkt haftenden Gesellschafter.
+<sup>2</sup> …[^art_596-2]
 
 <sup>3</sup> Soll die Kommanditsumme nicht oder nur teilweise in bar entrichtet werden, so ist die Sacheinlage in der Anmeldung ausdrücklich und mit bestimmtem Wertansatz zu bezeichnen und in das Handelsregister einzutragen.
+
+[^art_596-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_596-2]: Aufgehoben durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### II. Formelle <br>Erfordernisse
 
@@ -8417,15 +8411,13 @@ Das Aktienkapital muss mindestens 100 000 Franken betragen.
 
 [^art_624-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
 
-##### D. Zahl <br>der Mitglieder
+##### D. Aktionäre
 
-###### Art. 625
+###### Art. 625[^art_625-1]
 
-<sup>1</sup> Bei der Gründung muss die Gesellschaft mindestens so viele Aktionäre zählen, als für die Bildung des Verwaltungsrates und der Revisionsstelle[^art_625-1] nach Vorschrift der Statuten notwendig sind, wenigstens aber drei.
+Eine Aktiengesellschaft kann durch eine oder mehrere natürliche oder juristische Personen oder andere Handelsgesellschaften gegründet werden.
 
-<sup>2</sup> Sinkt in der Folge die Zahl der Aktionäre unter diese Mindestzahl, oder fehlt es der Gesellschaft an den vorgeschriebenen Organen, so kann der Richter auf Begehren eines Aktionärs oder eines Gläubigers die Auflösung verfügen, sofern die Gesellschaft nicht binnen angemessener Frist den gesetzmässigen Zustand wieder herstellt. Nach Anhebung der Klage kann der Richter auf Antrag einer Partei vorsorgliche Massnahmen anordnen.
-
-[^art_625-1]: Ausdruck gemäss Ziff. II 2 des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745). Diese Änderung ist im ganzen Erlass berücksichtigt.
+[^art_625-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ##### E. Statuten
 
@@ -8475,15 +8467,16 @@ Zu ihrer Verbindlichkeit bedürfen der Aufnahme in die Statuten Bestimmungen üb
 
 <sup>1</sup> Leistet ein Aktionär eine Sacheinlage, so müssen die Statuten den Gegenstand und dessen Bewertung sowie den Namen des Einlegers und die ihm zukommenden Aktien angeben.[^art_628-1]
 
-<sup>2</sup> Übernimmt die Gesellschaft von Aktionären oder Dritten Vermögenswerte oder beabsichtigt sie solche Sachübernahmen, so müssen die Statuten den Gegenstand, den Namen des Veräusserers und die Gegenleistung der Gesellschaft angeben.[^art_628-2]
+<sup>2</sup> Übernimmt die Gesellschaft von Aktionären oder einer diesen nahe stehenden Person Vermögenswerte oder beabsichtigt sie solche Sachübernahmen, so müssen die Statuten den Gegenstand, den Namen des Veräusserers und die Gegenleistung der Gesellschaft angeben.[^art_628-2]
 
 <sup>3</sup> Werden bei der Gründung zugunsten der Gründer oder anderer Personen besondere Vorteile ausbedungen, so sind die begünstigten Personen in den Statuten mit Namen aufzuführen, und es ist der gewährte Vorteil nach Inhalt und Wert genau zu bezeichnen.
 
-<sup>4</sup> Die Generalversammlung kann nach zehn Jahren Bestimmungen der Statuten über Sacheinlagen oder Sachübernahmen aufheben.[^art_628-3]
+<sup>4</sup> Die Generalversammlung kann nach zehn Jahren Bestimmungen der Statuten über Sacheinlagen oder Sachübernahmen aufheben. Bestimmungen über Sachübernahmen können auch aufgehoben werden, wenn die Gesellschaft endgültig auf die Sachübernahme verzichtet.[^art_628-3][^art_628-4]
 
 [^art_628-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
-[^art_628-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
-[^art_628-3]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_628-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_628-3]: Zweiter Satz eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_628-4]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
 ##### F. Gründung
 
@@ -8518,11 +8511,18 @@ Die Zeichnung bedarf zu ihrer Gültigkeit:
 
 ###### Art. 631[^art_631-1]
 
-<sup>1</sup> Im Errichtungsakt muss die Urkundsperson die Belege über die Gründung einzeln nennen und bestätigen, dass sie den Gründern vorgelegen haben.
+<sup>1</sup> Im Errichtungsakt muss die Urkundsperson die Belege über die Gründung einzeln nennen und bestätigen, dass sie ihr und den Gründern vorgelegen haben.
 
-<sup>2</sup> Dem Errichtungsakt sind die Statuten, der Gründungsbericht, die Prüfungsbestätigung, die Sacheinlageverträge und die bereits vorliegenden Sachübernahmeverträge beizulegen.
+<sup>2</sup> Dem Errichtungsakt sind folgende Unterlagen beizulegen:
 
-[^art_631-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+- 1. die Statuten;
+- 2. der Gründungsbericht;
+- 3. die Prüfungsbestätigung;
+- 4. die Bestätigung über die Hinterlegung von Einlagen in Geld;
+- 5. die Sacheinlageverträge;
+- 6. bereits vorliegende Sachübernahmeverträge.
+
+[^art_631-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### III. Einlagen
 
@@ -8589,65 +8589,39 @@ Die Gründer geben in einem schriftlichen Bericht Rechenschaft über:
 
 ###### Art. 635*a*[^art_635a-1]
 
-Ein Revisor prüft den Gründungsbericht und bestätigt schriftlich, dass dieser vollständig und richtig ist.
+Ein zugelassener Revisor prüft den Gründungsbericht und bestätigt schriftlich, dass dieser vollständig und richtig ist.
 
-[^art_635a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786, BBl 1983 II 745).
+[^art_635a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745). Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### Art. 636–639[^art_636-1]
 
 [^art_636-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
 
-##### G. Eintragung <br>in das Handelsregister
+##### G. Eintragung ins Handelsregister
 
-###### I. Anmeldung
+###### I. Gesellschaft
 
-###### Art. 640
+###### Art. 640[^art_640-1]
 
-<sup>1</sup> Die Gesellschaft ist in das Handelsregister des Ortes einzutragen, an dem sie ihren Sitz hat.
+Die Gesellschaft ist ins Handelsregister des Ortes einzutragen, an dem sie ihren Sitz hat.
 
-<sup>2</sup> Die Anmeldung muss vom Verwaltungsrat beim Handelsregisteramt unterzeichnet oder schriftlich mit beglaubigten Unterschriften eingereicht werden.
+[^art_640-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-<sup>3</sup> Der Anmeldung sind beizufügen:
-
-- 1. eine beglaubigte Ausfertigung der Statuten;
-- 2. der Errichtungsakt mit den Beilagen;
-- 3. der Ausweis über die Wahl der Mitglieder des Verwaltungsrates und der Revisionsstelle, unter Angabe des Wohnsitzes oder Sitzes, bei den Mitgliedern des Verwaltungsrates überdies der Staatsangehörigkeit.[^art_640-1]
-
-<sup>4</sup> Die mit der Ausübung der Vertretung beauftragten Personen sind anzumelden. Wenn sie durch den Verwaltungsrat bestellt sind, ist das Protokoll im Original oder in beglaubigter Abschrift beizulegen.
-
-[^art_640-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
-
-###### II. Inhalt <br>der Eintragung
+###### II. Zweigniederlassungen
 
 ###### Art. 641[^art_641-1]
 
-In das Handelsregister sind einzutragen:
+Zweigniederlassungen sind ins Handelsregister des Ortes einzutragen, an dem sie sich befinden.
 
-- 1. das Datum der Statuten;
-- 2. die Firma und der Sitz der Gesellschaft;
-- 3. der Zweck und, wenn die Statuten hierüber eine Bestimmung enthalten, die Dauer der Gesellschaft;
-- 4. die Höhe des Aktienkapitals und der darauf geleisteten Einlagen;
-- 5. Anzahl, Nennwert und Art der Aktien, Beschränkungen der Übertragbarkeit sowie Vorrechte einzelner Kategorien;
-- 6. der Gegenstand der Sacheinlage und die dafür ausgegebenen Aktien, der Gegenstand der Sachübernahme und die Gegenleistung der Gesellschaft sowie Inhalt und Wert der besonderen Vorteile;
-- 7. die Anzahl der Genussscheine mit Angabe des Inhalts der damit verbundenen Rechte;
-- 8. die Art der Ausübung der Vertretung;
-- 9. die Namen der Mitglieder des Verwaltungsrates und der zur Vertretung befugten Personen unter Angabe von Wohnsitz und Staatsangehörigkeit;
-- 10. der Name oder die Firma der Revisoren, unter Angabe des Wohnsitzes, des Sitzes oder einer im Handelsregister eingetragenen Zweigniederlassung;
-- 11. die Art und Weise, wie die von der Gesellschaft ausgehenden Bekanntmachungen erfolgen und, wenn die Statuten hierüber eine Bestimmung enthalten, wie der Verwaltungsrat den Aktionären seine Erklärungen kundgibt.
+[^art_641-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-[^art_641-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### III. Sacheinlagen, Sachübernahmen, besondere Vorteile
 
-###### III. Zweigniederlassungen
+###### Art. 642[^art_642-1]
 
-###### Art. 642
+Der Gegenstand von Sacheinlagen und die dafür ausgegebenen Aktien, der Gegenstand von Sachübernahmen und die Gegenleistung der Gesellschaft sowie Inhalt und Wert besonderer Vorteile müssen ins Handelsregister eingetragen werden.
 
-<sup>1</sup> Zweigniederlassungen sind unter Bezugnahme auf die Eintragung der Hauptniederlassung in das Handelsregister des Ortes einzutragen, an dem sie sich befinden.
-
-<sup>2</sup> Die Anmeldung ist von den mit der Vertretung betrauten Mitgliedern des Verwaltungsrates einzureichen.
-
-<sup>3</sup> …[^art_642-1]
-
-[^art_642-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
+[^art_642-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ##### H. Erwerb der Persönlichkeit
 
@@ -8659,9 +8633,11 @@ In das Handelsregister sind einzutragen:
 
 <sup>2</sup> Das Recht der Persönlichkeit wird durch die Eintragung auch dann erworben, wenn die Voraussetzungen der Eintragung tatsächlich nicht vorhanden waren.
 
-<sup>3</sup> Sind jedoch bei der Gründung gesetzliche oder statutarische Vorschriften missachtet und dadurch die Interessen von Gläubigern oder Aktionären in erheblichem Masse gefährdet oder verletzt worden, so kann der Richter auf Begehren solcher Gläubiger oder Aktionäre die Auflösung der Gesellschaft verfügen. Nach Anhebung der Klage kann der Richter auf Antrag einer Partei vorsorgliche Massnahmen anordnen.
+<sup>3</sup> Sind jedoch bei der Gründung gesetzliche oder statutarische Vorschriften missachtet und dadurch die Interessen von Gläubigern oder Aktionären in erheblichem Masse gefährdet oder verletzt worden, so kann der Richter auf Begehren solcher Gläubiger oder Aktionäre die Auflösung der Gesellschaft verfügen. …[^art_643-1]
 
 <sup>4</sup> Das Klagerecht erlischt, wenn die Klage nicht spätestens drei Monate nach der Veröffentlichung im Schweizerischen Handelsamtsblatt angehoben wird.
+
+[^art_643-1]: Zweiter Satz aufgehoben durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### II. Vor der <br>Eintragung ausgegebene Aktien
 
@@ -8685,15 +8661,11 @@ In das Handelsregister sind einzutragen:
 
 ##### J. Statutenänderung
 
-###### Art. 647
+###### Art. 647[^art_647-1]
 
-<sup>1</sup> Jeder Beschluss der Generalversammlung oder des Verwaltungsrates über eine Änderung der Statuten muss öffentlich beurkundet werden.[^art_647-1]
+Jeder Beschluss der Generalversammlung oder des Verwaltungsrates über eine Änderung der Statuten muss öffentlich beurkundet und ins Handelsregister eingetragen werden.
 
-<sup>2</sup> Der Beschluss muss vom Verwaltungsrat beim Handelsregisteramt angemeldet und auf Grund der entsprechenden Ausweise in das Handelsregister eingetragen werden.
-
-<sup>3</sup> Er wird auch Dritten gegenüber unmittelbar mit der Eintragung in das Handelsregister wirksam.
-
-[^art_647-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786: BBl 1983 II 745).
+[^art_647-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### Art. 648–649[^art_648-1]
 
@@ -8781,7 +8753,10 @@ In das Handelsregister sind einzutragen:
 
 <sup>2</sup> Öffentlich ist jede Einladung zur Zeichnung, die sich nicht an einen begrenzten Kreis von Personen richtet.
 
+<sup>3</sup> Bei Gesellschaften, die über keine Revisionsstelle verfügen, muss der Verwaltungsrat durch einen zugelassenen Revisor einen Revisionsbericht erstellen lassen und über das Ergebnis der Revision im Emissionsprospekt Aufschluss geben.[^art_652a-2]
+
 [^art_652a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_652a-2]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### c. Bezugsrecht
 
@@ -8809,9 +8784,10 @@ Soweit das Gesetz nichts anderes vorschreibt, sind die Einlagen nach den Bestimm
 
 <sup>1</sup> Das Aktienkapital kann auch durch Umwandlung von frei verwendbarem Eigenkapital erhöht werden.
 
-<sup>2</sup> Die Deckung des Erhöhungsbetrages wird mit der Jahresrechnung in der von den Aktionären genehmigten Fassung oder, wenn der Bilanzstichtag mehr als sechs Monate zurückliegt, mit einem geprüften Zwischenabschluss nachgewiesen.
+<sup>2</sup> Die Deckung des Erhöhungsbetrags ist mit der Jahresrechnung in der von den Aktionären genehmigten Fassung und dem Revisionsbericht eines zugelassenen Revisors nachzuweisen. Liegt der Bilanzstichtag mehr als sechs Monate zurück, so ist ein geprüfter Zwischenabschluss erforderlich.[^art_652d-2]
 
 [^art_652d-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_652d-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### f. Kapitalerhöhungsbericht
 
@@ -8831,11 +8807,12 @@ Der Verwaltungsrat gibt in einem schriftlichen Bericht Rechenschaft über:
 
 ###### Art. 652*f*[^art_652f-1]
 
-<sup>1</sup> Die Revisionsstelle prüft den Kapitalerhöhungsbericht und bestätigt schriftlich, dass dieser vollständig und richtig ist.
+<sup>1</sup> Ein zugelassener Revisor prüft den Kapitalerhöhungsbericht und bestätigt schriftlich, dass dieser vollständig und richtig ist.[^art_652f-2]
 
 <sup>2</sup> Keine Prüfungsbestätigung ist erforderlich, wenn die Einlage auf das neue Aktienkapital in Geld erfolgt, das Aktienkapital nicht zur Vornahme einer Sachübernahme erhöht wird und die Bezugsrechte nicht eingeschränkt oder aufgehoben werden.
 
 [^art_652f-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_652f-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### h. Statutenänderung und Feststellungen
 
@@ -8953,11 +8930,12 @@ Der Verwaltungsrat gibt in einem schriftlichen Bericht Rechenschaft über:
 
 ###### Art. 653*f*[^art_653f-1]
 
-<sup>1</sup> Ein besonders befähigter Revisor prüft nach Abschluss jedes Geschäftsjahres, auf Verlangen des Verwaltungsrates schon vorher, ob die Ausgabe der neuen Aktien dem Gesetz, den Statuten und, wenn ein solcher erforderlich ist, dem Emissionsprospekt entsprochen hat.
+<sup>1</sup> Ein zugelassener Revisionsexperte prüft nach Abschluss jedes Geschäftsjahres, auf Verlangen des Verwaltungsrats schon vorher, ob die Ausgabe der neuen Aktien dem Gesetz, den Statuten und, wenn ein solcher erforderlich ist, dem Emissionsprospekt entsprochen hat.[^art_653f-2]
 
 <sup>2</sup> Er bestätigt dies schriftlich.
 
 [^art_653f-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_653f-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### c. Anpassung <br>der Statuten
 
@@ -8981,11 +8959,11 @@ Der Verwaltungsrat meldet dem Handelsregister spätestens drei Monate nach Absch
 
 ###### Art. 653*i*[^art_653i-1]
 
-<sup>1</sup> Sind die Wandel- oder die Optionsrechte erloschen und wird dies von einem besonders befähigten Revisor in einem schriftlichen Bericht bestätigt, so hebt der Verwaltungsrat die Statutenbestimmungen über die bedingte Kapitalerhöhung auf.
+<sup>1</sup> Sind die Wandel- oder die Optionsrechte erloschen und wird dies von einem zugelassenen Revisionsexperten in einem schriftlichen Prüfungsbericht bestätigt, so hebt der Verwaltungsrat die Statutenbestimmungen über die bedingte Kapitalerhöhung auf.
 
-<sup>2</sup> In der öffentlichen Urkunde stellt die Urkundsperson fest, dass der Bericht des Revisors die verlangten Angaben enthält.
+<sup>2</sup> In der öffentlichen Urkunde stellt die Urkundsperson fest, dass der Prüfungsbericht die verlangten Angaben enthält.
 
-[^art_653i-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_653i-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745). Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### III. Vorzugsaktien
 
@@ -9257,11 +9235,18 @@ Der Anhang enthält:
 - 9. Angaben über Gegenstand und Betrag von Aufwertungen;
 - 10. Angaben über Erwerb, Veräusserung und Anzahl der von der Gesellschaft gehaltenen eigenen Aktien, einschliesslich ihrer Aktien, die eine andere Gesellschaft hält, an der sie mehrheitlich beteiligt ist; anzugeben sind ebenfalls die Bedingungen, zu denen die Gesellschaft die eigenen Aktien erworben oder veräussert hat;
 - 11. den Betrag der genehmigten und der bedingten Kapitalerhöhung;
-- 12. die anderen vom Gesetz vorgeschriebenen Angaben.
+- 12. [^art_663b-2] Angaben über die Durchführung einer Risikobeurteilung;
+- 13. [^art_663b-3] allenfalls die Gründe, die zum vorzeitigen Rücktritt der Revisionsstelle geführt haben;
+- 14. [^art_663b-4] die anderen vom Gesetz vorgeschriebenen Angaben.
 
 [^art_663b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_663b-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_663b-3]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_663b-4]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-###### 2. Zusätzliche <br>Angaben bei <br>Gesellschaften <br>mit kotierten <br>Aktien <br>a. Vergütungen
+###### 2. Zusätzliche <br>Angaben bei <br>Gesellschaften <br>mit kotierten <br>Aktien
+
+###### a. Vergütungen
 
 ###### Art. 663*b*bis[^art_663bbis-1]
 
@@ -9325,7 +9310,9 @@ Der Anhang enthält:
 
 [^art_663d-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### VI. Konzernrechnung <br>1. Pflicht zur Erstellung
+###### VI. Konzernrechnung
+
+###### 1. Pflicht zur Erstellung
 
 ###### Art. 663*e*[^art_663e-1]
 
@@ -9335,16 +9322,19 @@ Der Anhang enthält:
 
 - 1. Bilanzsumme von 10 Millionen Franken;
 - 2. Umsatzerlös von 20 Millionen Franken;
-- 3. 200 Arbeitnehmer im Jahresdurchschnitt.
+- 3. [^art_663e-2] 200 Vollzeitstellen im Jahresdurchschnitt.
 
 <sup>3</sup> Eine Konzernrechnung ist dennoch zu erstellen wenn:
 
-- 1. die Gesellschaft Anleihensobligationen ausstehend hat;
-- 2. die Aktien der Gesellschaft an der Börse kotiert sind;
+- 1. [^art_663e-3] die Gesellschaft Beteiligungspapiere an einer Börse kotiert hat;
+- 2. [^art_663e-4] die Gesellschaft Anleihensobligationen ausstehend hat;
 - 3. Aktionäre, die zusammen mindestens 10 Prozent des Aktienkapitals vertreten, es verlangen;
 - 4. dies für eine möglichst zuverlässige Beurteilung der Vermögens und Ertragslage der Gesellschaft notwendig ist.
 
 [^art_663e-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1993 (AS 1992 733 786; BBl 1983 II 745).
+[^art_663e-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_663e-3]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_663e-4]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### 2. Zwischengesellschaften
 
@@ -9376,7 +9366,9 @@ Der Anhang enthält:
 
 [^art_663h-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### VIII. Bewertung <br>1. Gründungs-, Kapitalerhöhungs- und Organisationskosten
+###### VIII. Bewertung
+
+###### 1. Gründungs-, Kapitalerhöhungs- und Organisationskosten
 
 ###### Art. 664[^art_664-1]
 
@@ -9448,11 +9440,12 @@ Das Anlagevermögen darf höchstens zu den Anschaffungs- oder den Herstellungsko
 
 ###### Art. 670[^art_670-1]
 
-<sup>1</sup> Ist die Hälfte des Aktienkapitals und der gesetzlichen Reserven infolge eines Bilanzverlustes nicht mehr gedeckt, so dürfen zur Beseitigung der Unterbilanz Grundstücke oder Beteiligungen, deren wirklicher Wert über die Anschaffungs- oder Herstellungskosten gestiegen ist, bis höchstens zu diesem Wert aufgewertet werden. Der Aufwendungsbetrag ist gesondert als Aufwertungsreserve auszuweisen.
+<sup>1</sup> Ist die Hälfte des Aktienkapitals und der gesetzlichen Reserven infolge eines Bilanzverlustes nicht mehr gedeckt, so dürfen zur Beseitigung der Unterbilanz Grundstücke oder Beteiligungen, deren wirklicher Wert über die Anschaffungs- oder Herstellungskosten gestiegen ist, bis höchstens zu diesem Wert aufgewertet werden. Der Aufwertungsbetrag ist gesondert als Aufwertungsreserve auszuweisen.
 
-<sup>2</sup> Die Aufwertung ist nur zulässig, wenn die Revisionsstelle zuhanden der Generalversammlung schriftlich bestätigt, dass die gesetzlichen Bestimmungen eingehalten sind.
+<sup>2</sup> Die Aufwertung ist nur zulässig, wenn ein zugelassener Revisor zuhanden der Generalversammlung schriftlich bestätigt, dass die gesetzlichen Bestimmungen eingehalten sind.[^art_670-2]
 
 [^art_670-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_670-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ##### C. Reserven
 
@@ -9916,7 +9909,9 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 <sup>1</sup> Bei Beschlüssen über die Entlastung des Verwaltungsrates haben Personen, die in irgendeiner Weise an der Geschäftsführung teilgenommen haben, kein Stimmrecht.
 
-<sup>2</sup> Dieses Verbot bezieht sich nicht auf die Mitglieder der Revisionsstelle.
+<sup>2</sup> …[^art_695-1]
+
+[^art_695-1]: Aufgehoben durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### IV. Kontrollrechte der <br>Aktionäre
 
@@ -10066,15 +10061,16 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 ###### Art. 699
 
-<sup>1</sup> Die Generalversammlung wird durch den Verwaltungsrat, nötigenfalls durch die Revisionsstelle einberufen. Das Einberufungsrecht steht auch den Liquidatoren und den Vertretern der Anleihensgläubiger zu.
+<sup>1</sup> Die Generalversammlung wird durch den Verwaltungsrat, nötigenfalls durch die Revisionsstelle[^art_699-1] einberufen. Das Einberufungsrecht steht auch den Liquidatoren und den Vertretern der Anleihensgläubiger zu.
 
 <sup>2</sup> Die ordentliche Versammlung findet alljährlich innerhalb sechs Monaten nach Schluss des Geschäftsjahres statt, ausserordentliche Versammlungen werden je nach Bedürfnis einberufen.
 
-<sup>3</sup> Die Einberufung einer Generalversammlung kann auch von einem oder mehreren Aktionären, die zusammen mindestens 10 Prozent des Aktienkapitals vertreten, verlangt werden. Aktionäre, die Aktien im Nennwerte von 1 Million Franken vertreten, können die Traktandierung eines Verhandlungsgegenstandes verlangen. Einberufung und Traktandierung werden schriftlich unter Angabe des Verhandlungsgegenstandes und der Anträge anbegehrt.[^art_699-1]
+<sup>3</sup> Die Einberufung einer Generalversammlung kann auch von einem oder mehreren Aktionären, die zusammen mindestens 10 Prozent des Aktienkapitals vertreten, verlangt werden. Aktionäre, die Aktien im Nennwerte von 1 Million Franken vertreten, können die Traktandierung eines Verhandlungsgegenstandes verlangen. Einberufung und Traktandierung werden schriftlich unter Angabe des Verhandlungsgegenstandes und der Anträge anbegehrt.[^art_699-2]
 
 <sup>4</sup> Entspricht der Verwaltungsrat diesem Begehren nicht binnen angemessener Frist, so hat der Richter auf Antrag der Gesuchsteller die Einberufung anzuordnen.
 
-[^art_699-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_699-1]: Ausdruck gemäss Ziff. II 2 des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745). Diese Änderung ist im ganzen Erlass berücksichtigt.
+[^art_699-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
 ###### 2. Form
 
@@ -10084,11 +10080,12 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 <sup>2</sup> In der Einberufung sind die Verhandlungsgegenstände sowie die Anträge des Verwaltungsrates und der Aktionäre bekanntzugeben, welche die Durchführung einer Generalversammlung oder die Traktandierung eines Verhandlungsgegenstandes verlangt haben.
 
-<sup>3</sup> Über Anträge zu nicht gehörig angekündigten Verhandlungsgegenständen können keine Beschlüsse gefasst werden; ausgenommen sind Anträge auf Einberufung einer ausserordentlichen Generalversammlung oder auf Durchführung einer Sonderprüfung.
+<sup>3</sup> Über Anträge zu nicht gehörig angekündigten Verhandlungsgegenständen können keine Beschlüsse gefasst werden; ausgenommen sind Anträge auf Einberufung einer ausserordentlichen Generalversammlung, auf Durchführung einer Sonderprüfung und auf Wahl einer Revisionsstelle infolge eines Begehrens eines Aktionärs.[^art_700-2]
 
 <sup>4</sup> Zur Stellung von Anträgen im Rahmen der Verhandlungsgegenstände und zu Verhandlungen ohne Beschlussfassung bedarf es keiner vorgängigen Ankündigung.
 
 [^art_700-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_700-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### 3. Universalversammlung
 
@@ -10115,7 +10112,15 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 [^art_702-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991. in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### IV. Beschlussfassung und Wahlen
+###### IV. Teilnahme der Mitglieder des Verwaltungsrates
+
+###### Art. 702*a*[^art_702a-1]
+
+Die Mitglieder des Verwaltungsrates sind berechtigt, an der Generalversammlung teilzunehmen. Sie können Anträge stellen.
+
+[^art_702a-1]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+
+###### V. Beschlussfassung und Wahlen
 
 ###### 1. Im <br>Allgemeinen
 
@@ -10136,16 +10141,16 @@ Die Generalversammlung fasst ihre Beschlüsse und vollzieht ihre Wahlen, soweit 
 - 5. die Kapitalerhöhung aus Eigenkapital, gegen Sacheinlage oder zwecks Sachübernahme und die Gewährung von besonderen Vorteilen;
 - 6. die Einschränkung oder Aufhebung des Bezugsrechtes;
 - 7. die Verlegung des Sitzes der Gesellschaft;
-- 8. ...[^art_704-2]
+- 8. [^art_704-2] die Auflösung der Gesellschaft.
 
 <sup>2</sup> Statutenbestimmungen, die für die Fassung bestimmter Beschlüsse grössere Mehrheiten als die vom Gesetz vorgeschriebenen festlegen, können nur mit dem vorgesehenen Mehr eingeführt werden.
 
 <sup>3</sup> Namenaktionäre, die einem Beschluss über die Zweckänderung oder die Einführung von Stimmrechtsaktien nicht zugestimmt haben, sind während sechs Monaten nach dessen Veröffentlichung im Schweizerischen Handelsamtsblatt an statutarische Beschränkungen der Übertragbarkeit der Aktien nicht gebunden.
 
 [^art_704-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991. in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
-[^art_704-2]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
+[^art_704-2]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003 (SR 221.301). Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-###### V. Abberufung des Verwaltungsrates und der Revisionsstelle
+###### VI. Abberufung des Verwaltungsrates und der Revisionsstelle
 
 ###### Art. 705
 
@@ -10153,7 +10158,7 @@ Die Generalversammlung fasst ihre Beschlüsse und vollzieht ihre Wahlen, soweit 
 
 <sup>2</sup> Entschädigungsansprüche der Abberufenen bleiben vorbehalten.
 
-###### VI. Anfechtung von Generalversammlungsbeschlüssen
+###### VII. Anfechtung von Generalversammlungsbeschlüssen
 
 ###### 1. Legitimation und Gründe
 
@@ -10187,7 +10192,7 @@ Die Generalversammlung fasst ihre Beschlüsse und vollzieht ihre Wahlen, soweit 
 
 [^art_706a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### VII. Nichtigkeit
+###### VIII. Nichtigkeit
 
 ###### Art. 706*b*[^art_706b-1]
 
@@ -10209,27 +10214,20 @@ Nichtig sind insbesondere Beschlüsse der Generalversammlung, die:
 
 ###### Art. 707
 
-<sup>1</sup> Der Verwaltungsrat der Gesellschaft besteht aus einem oder mehreren Mitgliedern, die Aktionäre sein müssen.
+<sup>1</sup> Der Verwaltungsrat der Gesellschaft besteht aus einem oder mehreren Mitgliedern.[^art_707-1]
 
-<sup>2</sup> Werden andere Personen gewählt, so können sie ihr Amt erst antreten nachdem sie Aktionäre geworden sind.
+<sup>2</sup> …[^art_707-2]
 
 <sup>3</sup> Ist an der Gesellschaft eine juristische Person oder eine Handelsgesellschaft beteiligt, so ist sie als solche nicht als Mitglied des Verwaltungsrates wählbar; dagegen können an ihrer Stelle ihre Vertreter gewählt werden.
 
-###### 2. Nationalität und Wohnsitz
+[^art_707-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_707-2]: Aufgehoben durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### Art. 708[^art_708-1]
 
-<sup>1</sup> Die Mitglieder des Verwaltungsrates müssen mehrheitlich Personen sein, die in der Schweiz wohnhaft sind und das Schweizer Bürgerrecht besitzen. Der Bundesrat kann für Gesellschaften, deren Zweck hauptsächlich in der Beteiligung an anderen Unternehmen besteht (Holdinggesellschaften), Ausnahmen von dieser Regel bewilligen, wenn die Mehrheit dieser Unternehmen sich im Ausland befindet.
+[^art_708-1]: Aufgehoben durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-<sup>2</sup> Wenigstens ein zur Vertretung der Gesellschaft befugtes Mitglied des Verwaltungsrates muss in der Schweiz wohnhaft sein.
-
-<sup>3</sup> Ist mit der Verwaltung eine einzige Person betraut, so muss sie in der Schweiz wohnhaft sein und das Schweizer Bürgerrecht besitzen.
-
-<sup>4</sup> Sind diese Vorschriften nicht mehr erfüllt, so hat der Handelsregisterführer der Gesellschaft eine Frist zur Wiederherstellung des gesetzmässigen Zustandes zu setzen und nach fruchtlosem Ablauf die Gesellschaft von Amtes wegen als aufgelöst zu erklären.
-
-[^art_708-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
-
-###### 3. Vertretung von Aktionärskategorien und <br>-gruppen
+###### 2. Vertretung von Aktionärskategorien und <br>-gruppen
 
 ###### Art. 709[^art_709-1]
 
@@ -10239,7 +10237,7 @@ Nichtig sind insbesondere Beschlüsse der Generalversammlung, die:
 
 [^art_709-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### 4. Amtsdauer
+###### 3. Amtsdauer
 
 ###### Art. 710[^art_710-1]
 
@@ -10249,15 +10247,9 @@ Nichtig sind insbesondere Beschlüsse der Generalversammlung, die:
 
 [^art_710-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### 5. Ausscheiden aus dem <br>Verwaltungsrat
-
 ###### Art. 711[^art_711-1]
 
-<sup>1</sup> Die Gesellschaft meldet das Ausscheiden eines Mitgliedes des Verwaltungsrates ohne Verzug beim Handelsregister zur Eintragung an.
-
-<sup>2</sup> Erfolgt diese Anmeldung nicht innert 30 Tagen, so kann der Ausgeschiedene die Löschung selbst anmelden.
-
-[^art_711-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_711-1]: Aufgehoben durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### II. Organisation
 
@@ -10382,7 +10374,10 @@ Jedes Mitglied des Verwaltungsrates kann unter Angabe der Gründe vom Präsident
 
 <sup>3</sup> Mindestens ein Mitglied des Verwaltungsrates muss zur Vertretung befugt sein.
 
+<sup>4</sup> Die Gesellschaft muss durch eine Person vertreten werden können, die Wohnsitz in der Schweiz hat. Dieses Erfordernis kann durch ein Mitglied des Verwaltungsrates oder einen Direktor erfüllt werden.[^art_718-2]
+
 [^art_718-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_718-2]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### 2. Umfang und Beschränkung
 
@@ -10394,19 +10389,27 @@ Jedes Mitglied des Verwaltungsrates kann unter Angabe der Gründe vom Präsident
 
 [^art_718a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786, BBl 1983 II 745).
 
-###### 3. Zeichnung
+###### 3. Verträge zwischen der Gesellschaft und <br>ihrem Vertreter
+
+###### Art. 718*b*[^art_718b-1]
+
+Wird die Gesellschaft beim Abschluss eines Vertrages durch diejenige Person vertreten, mit der sie den Vertrag abschliesst, so muss der Vertrag schriftlich abgefasst werden. Dieses Erfordernis gilt nicht für Verträge des laufenden Geschäfts, bei denen die Leistung der Gesellschaft den Wert von 1000 Franken nicht übersteigt.
+
+[^art_718b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733, BBl 1983 II 745). Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+
+###### 4. Zeichnung
 
 ###### Art. 719
 
 Die zur Vertretung der Gesellschaft befugten Personen haben in der Weise zu zeichnen, dass sie der Firma der Gesellschaft ihre Unterschrift beifügen.
 
-###### 4. Eintragung
+###### 5. Eintragung
 
 ###### Art. 720
 
 Die zur Vertretung der Gesellschaft befugten Personen sind vom Verwaltungsrat zur Eintragung in das Handelsregister anzumelden, unter Vorlegung einer beglaubigten Abschrift des Beschlusses. Sie haben ihre Unterschrift beim Handelsregisteramt zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
 
-###### 5. Prokuristen und Bevollmächtigte
+###### 6. Prokuristen und Bevollmächtigte
 
 ###### Art. 721[^art_721-1]
 
@@ -10414,7 +10417,7 @@ Der Verwaltungsrat kann Prokuristen und andere Bevollmächtigte ernennen.
 
 [^art_721-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### VI. Organhaftung
+###### VI. Haftung der Organe
 
 ###### Art. 722[^art_722-1]
 
@@ -10434,9 +10437,13 @@ Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen, die eine zu
 
 <sup>1</sup> Zeigt die letzte Jahresbilanz, dass die Hälfte des Aktienkapitals und der gesetzlichen Reserven nicht mehr gedeckt ist, so beruft der Verwaltungsrat unverzüglich eine Generalversammlung ein und beantragt ihr Sanierungsmassnahmen.
 
-<sup>2</sup> Wenn begründete Besorgnis einer Überschuldung besteht, muss eine Zwischenbilanz erstellt und diese der Revisionsstelle zur Prüfung vorgelegt werden. Ergibt sich aus der Zwischenbilanz, dass die Forderungen der Gesellschaftsgläubiger weder zu Fortführungs- noch zu Veräusserungswerten gedeckt sind, so hat der Verwaltungsrat den Richter zu benachrichtigen, sofern nicht Gesellschaftsgläubiger im Ausmass dieser Unterdeckung im Rang hinter alle anderen Gesellschaftsgläubiger zurücktreten.
+<sup>2</sup> Wenn begründete Besorgnis einer Überschuldung besteht, muss eine Zwischenbilanz erstellt und diese einem zugelassenen Revisor zur Prüfung vorgelegt werden.[^art_725-2] Ergibt sich aus der Zwischenbilanz, dass die Forderungen der Gesellschaftsgläubiger weder zu Fortführungs- noch zu Veräusserungswerten gedeckt sind, so hat der Verwaltungsrat den Richter zu benachrichtigen, sofern nicht Gesellschaftsgläubiger im Ausmass dieser Unterdeckung im Rang hinter alle anderen Gesellschaftsgläubiger zurücktreten.
+
+<sup>3</sup> Verfügt die Gesellschaft über keine Revisionsstelle, so obliegen dem zugelassenen Revisor die Anzeigepflichten der eingeschränkt prüfenden Revisionsstelle.[^art_725-3]
 
 [^art_725-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_725-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_725-3]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### 2. Eröffnung oder Aufschub des Konkurses
 
@@ -10460,182 +10467,257 @@ Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen, die eine zu
 
 <sup>3</sup> Entschädigungsansprüche der Abberufenen oder in ihren Funktionen Eingestellten bleiben vorbehalten.
 
-##### C. Die Revisionsstelle[^c_die_revisionsstelle-1]
+##### C.[^c_revisionsstelle-1] Revisionsstelle
 
-[^c_die_revisionsstelle-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^c_revisionsstelle-1]: Fassung gemäss Ziff. I 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-###### I. Wahl
+###### I. Revisionspflicht
 
-###### 1. Im <br>Allgemeinen
+###### 1. Ordentliche Revision
 
-###### Art. 727[^art_727-1]
+###### Art. 727
 
-<sup>1</sup> Die Generalversammlung wählt einen oder mehrere Revisoren als Revisionsstelle. Sie kann Ersatzleute bezeichnen.
+<sup>1</sup> Folgende Gesellschaften müssen ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung durch eine Revisionsstelle ordentlich prüfen lassen:
 
-<sup>2</sup> Wenigstens ein Revisor muss in der Schweiz seinen Wohnsitz, seinen Sitz oder eine eingetragene Zweigniederlassung haben.
+- 1. Publikumsgesellschaften; als solche gelten Gesellschaften, die:
+  - a. Beteiligungspapiere an einer Börse kotiert haben,
+  - b. Anleihensobligationen ausstehend haben,
+  - c. mindestens 20 Prozent der Aktiven oder des Umsatzes zur Konzernrechnung einer Gesellschaft nach Buchstabe a oder b beitragen;
+- 2. Gesellschaften, die zwei der nachstehenden Grössen in zwei aufeinander folgenden Geschäftsjahren überschreiten:
+  - a. Bilanzsumme von 10 Millionen Franken,
+  - b. Umsatzerlös von 20 Millionen Franken,
+  - c. 50 Vollzeitstellen im Jahresdurchschnitt;
+- 3. Gesellschaften, die zur Erstellung einer Konzernrechnung verpflichtet sind.
 
-[^art_727-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+<sup>2</sup> Eine ordentliche Revision muss auch dann vorgenommen werden, wenn Aktionäre, die zusammen mindestens 10 Prozent des Aktienkapitals vertreten, dies verlangen.
 
-###### 2. Befähigung
+<sup>3</sup> Verlangt das Gesetz keine ordentliche Revision der Jahresrechnung, so können die Statuten vorsehen oder kann die Generalversammlung beschliessen, dass die Jahresrechnung ordentlich geprüft wird.
 
-###### a. Im <br>Allgemeinen
+###### 2. Eingeschränkte Revision
 
-###### Art. 727*a*[^art_727a-1]
+###### Art. 727*a*
 
-Die Revisoren müssen befähigt sein, ihre Aufgabe bei der zu prüfenden Gesellschaft zu erfüllen.
+<sup>1</sup> Sind die Voraussetzungen für eine ordentliche Revision nicht gegeben, so muss die Gesellschaft ihre Jahresrechnung durch eine Revisionsstelle eingeschränkt prüfen lassen.
 
-[^art_727a-1]: Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+<sup>2</sup> Mit der Zustimmung sämtlicher Aktionäre kann auf die eingeschränkte Revision verzichtet werden, wenn die Gesellschaft nicht mehr als zehn Vollzeitstellen im Jahresdurchschnitt hat.
 
-###### b. Besondere <br>Befähigung
+<sup>3</sup> Der Verwaltungsrat kann die Aktionäre schriftlich um Zustimmung ersuchen. Er kann für die Beantwortung eine Frist von mindestens 20 Tagen ansetzen und darauf hinweisen, dass das Ausbleiben einer Antwort als Zustimmung gilt.
 
-###### Art. 727*b*[^art_727b-1]
+<sup>4</sup> Haben die Aktionäre auf eine eingeschränkte Revision verzichtet, so gilt dieser Verzicht auch für die nachfolgenden Jahre. Jeder Aktionär hat jedoch das Recht, spätestens zehn Tage vor der Generalversammlung eine eingeschränkte Revision zu verlangen. Die Generalversammlung muss diesfalls die Revisionsstelle wählen.
 
-<sup>1</sup> Die Revisoren müssen besondere fachliche Voraussetzungen erfüllen, wenn
+<sup>5</sup> Soweit erforderlich passt der Verwaltungsrat die Statuten an und meldet dem Handelsregister die Löschung oder die Eintragung der Revisionsstelle an.
 
-- 1. die Gesellschaft Anleihensobligationen ausstehend hat;
-- 2. die Aktien der Gesellschaft an der Börse kotiert sind oder[^art_727b-2]
-- 3. zwei der nachstehenden Grössen in zwei aufeinander folgenden Geschäftsjahren überschritten werden:
-  - a. Bilanzsumme von 20 Millionen Franken,
-  - b. Umsatzerlös von 40 Millionen Franken,
-  - c. 200 Arbeitnehmer im Jahresdurchschnitt.
+###### II. Anforderungen an die Revisionsstelle
 
-<sup>2</sup> Der Bundesrat umschreibt die fachlichen Anforderungen an die besonders befähigten Revisoren.
+###### 1. Bei ordentlicher Revision
 
-[^art_727b-1]: Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
-[^art_727b-2]: Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+###### Art. 727*b*
 
-###### 3. Unabhängigkeit
+<sup>1</sup> Publikumsgesellschaften müssen als Revisionsstelle ein staatlich beaufsichtigtes Revisionsunternehmen nach den Vorschriften des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^art_727b-1] bezeichnen. Sie müssen Prüfungen, die nach den gesetzlichen Vorschriften durch einen zugelassenen Revisor oder einen zugelassenen Revisionsexperten vorzunehmen sind, ebenfalls von einem staatlich beaufsichtigten Revisionsunternehmen durchführen lassen.
 
-###### Art. 727*c*[^art_727c-1]
+<sup>2</sup> Die übrigen Gesellschaften, die zur ordentlichen Revision verpflichtet sind, müssen als Revisionsstelle einen zugelassenen Revisionsexperten nach den Vorschriften des Revisionsaufsichtsgesetzes vom 16. Dezember 2005 bezeichnen. Sie müssen Prüfungen, die nach den gesetzlichen Vorschriften durch einen zugelassenen Revisor vorzunehmen sind, ebenfalls von einem zugelassenen Revisionsexperten durchführen lassen.
 
-<sup>1</sup> Die Revisoren müssen vom Verwaltungsrat und von einem Aktionär, der über die Stimmenmehrheit verfügt, unabhängig sein. Insbesondere dürfen sie weder Arbeitnehmer der zu prüfenden Gesellschaft sein noch Arbeiten für diese ausführen, die mit dem Prüfungsauftrag unvereinbar sind. Sie dürfen keine besonderen Vorteile annehmen.[^art_727c-2]
+[^art_727b-1]: SR 221.302
 
-<sup>2</sup> Sie müssen auch von Gesellschaften, die dem gleichen Konzern angehören, unabhängig sein, sofern ein Aktionär oder ein Gläubiger dies verlangt.
+###### 2. Bei eingeschränkter Revision
 
-[^art_727c-1]: Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
-[^art_727c-2]: Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
+###### Art. 727*c*
 
-###### 4. Wahl einer Handelsgesellschaft oder <br>Genossenschaft
+Die Gesellschaften, die zur eingeschränkten Revision verpflichtet sind, müssen als Revisionsstelle einen zugelassenen Revisor nach den Vorschriften des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^art_727c-1] bezeichnen.
 
-###### Art. 727*d*[^art_727d-1]
+[^art_727c-1]: SR 221.302
 
-<sup>1</sup> In die Revisionsstelle können auch Handelsgesellschaften oder Genossenschaften gewählt werden.
+###### III. Ordentliche Revision
 
-<sup>2</sup> Die Handelsgesellschaft oder die Genossenschaft sorgt dafür, dass Personen die Prüfung leiten, welche die Anforderungen an die Befähigung erfüllen.
+###### 1. Unabhängigkeit der <br>Revisionsstelle
 
-<sup>3</sup> Das Erfordernis der Unabhängigkeit gilt sowohl für die Handelsgesellschaft oder die Genossenschaft als auch für alle Personen, welche die Prüfung durchführen.
+###### Art. 728
 
-[^art_727d-1]: Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+<sup>1</sup> Die Revisionsstelle muss unabhängig sein und sich ihr Prüfungsurteil objektiv bilden. Die Unabhängigkeit darf weder tatsächlich noch dem Anschein nach beeinträchtigt sein.
 
-###### II. Amtsdauer, Rücktritt, <br>Abberufung und Löschung im Handelsregister
+<sup>2</sup> Mit der Unabhängigkeit nicht vereinbar ist insbesondere:
 
-###### Art. 727*e*[^art_727e-1]
+- 1. die Mitgliedschaft im Verwaltungsrat, eine andere Entscheidfunktion in der Gesellschaft oder ein arbeitsrechtliches Verhältnis zu ihr;
+- 2. eine direkte oder bedeutende indirekte Beteiligung am Aktienkapital oder eine wesentliche Forderung oder Schuld gegenüber der Gesellschaft;
+- 3. eine enge Beziehung des leitenden Prüfers zu einem Mitglied des Verwaltungsrats, zu einer anderen Person mit Entscheidfunktion oder zu einem bedeutenden Aktionär;
+- 4. das Mitwirken bei der Buchführung sowie das Erbringen anderer Dienstleistungen, durch die das Risiko entsteht, als Revisionsstelle eigene Arbeiten überprüfen zu müssen;
+- 5. die Übernahme eines Auftrags, der zur wirtschaftlichen Abhängigkeit führt;
+- 6. der Abschluss eines Vertrags zu nicht marktkonformen Bedingungen oder eines Vertrags, der ein Interesse der Revisionsstelle am Prüfergebnis begründet;
+- 7. die Annahme von wertvollen Geschenken oder von besonderen Vorteilen.
 
-<sup>1</sup> Die Amtsdauer beträgt höchstens drei Jahre; sie endet mit der Generalversammlung, welcher der letzte Bericht zu erstatten ist. Wiederwahl ist möglich.
+<sup>3</sup> Die Bestimmungen über die Unabhängigkeit gelten für alle an der Revision beteiligten Personen. Ist die Revisionsstelle eine Personengesellschaft oder eine juristische Person, so gelten die Bestimmungen über die Unabhängigkeit auch für die Mitglieder des obersten Leitungs- oder Verwaltungsorgans und für andere Personen mit Entscheidfunktion.
 
-<sup>2</sup> Tritt ein Revisor zurück, so gibt er dem Verwaltungsrat die Gründe an; dieser teilt sie der nächsten Generalversammlung mit.
+<sup>4</sup> Arbeitnehmer der Revisionsstelle, die nicht an der Revision beteiligt sind, dürfen in der zu prüfenden Gesellschaft weder Mitglied des Verwaltungsrates sein noch eine andere Entscheidfunktion ausüben.
 
-<sup>3</sup> Die Generalversammlung kann einen Revisor jederzeit abberufen. Ausserdem kann ein Aktionär oder ein Gläubiger durch Klage gegen die Gesellschaft die Abberufung eines Revisors verlangen, der die Voraussetzungen für das Amt nicht erfüllt.
+<sup>5</sup> Die Unabhängigkeit ist auch dann nicht gegeben, wenn Personen die Unabhängigkeitsvoraussetzungen nicht erfüllen, die der Revisionsstelle, den an der Revision beteiligten Personen, den Mitgliedern des obersten Leitungs- oder Verwaltungsorgans oder anderen Personen mit Entscheidfunktion nahe stehen.
 
-<sup>4</sup> Der Verwaltungsrat meldet die Beendigung des Amtes ohne Verzug beim Handelsregister an. Erfolgt diese Anmeldung nicht innert 30 Tagen, so kann der Ausgeschiedene die Löschung selbst anmelden.
+<sup>6</sup> Die Bestimmungen über die Unabhängigkeit erfassen auch Gesellschaften, die mit der zu prüfenden Gesellschaft oder der Revisionsstelle unter einheitlicher Leitung stehen.
 
-[^art_727e-1]: Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### 2. Aufgaben der Revisionsstelle
 
-###### III. Einsetzung durch den <br>Richter
+###### a. Gegenstand und Umfang der Prüfung
 
-###### Art. 727*f*[^art_727f-1]
+###### Art. 728*a*
 
-<sup>1</sup> Erhält der Handelsregisterführer davon Kenntnis, dass der Gesellschaft die Revisionsstelle fehlt, so setzt er ihr eine Frist zur Wiederherstellung des gesetzmässigen Zustandes.
+<sup>1</sup> Die Revisionsstelle prüft, ob:
 
-<sup>2</sup> Nach unbenütztem Ablauf der Frist ernennt der Richter auf Antrag des Handelsregisterführers die Revisionsstelle für ein Geschäftsjahr. Er bestimmt den Revisor nach seinem Ermessen.
+- 1. die Jahresrechnung und gegebenenfalls die Konzernrechnung den gesetzlichen Vorschriften, den Statuten und dem gewählten Regelwerk entsprechen;
+- 2. der Antrag des Verwaltungsrats an die Generalversammlung über die Verwendung des Bilanzgewinnes den gesetzlichen Vorschriften und den Statuten entspricht;
+- 3. ein internes Kontrollsystem existiert.
 
-<sup>3</sup> Tritt dieser zurück, so teilt er es dem Richter mit.
+<sup>2</sup> Die Revisionsstelle berücksichtigt bei der Durchführung und bei der Festlegung des Umfangs der Prüfung das interne Kontrollsystem.
 
-<sup>4</sup> Liegen wichtige Gründe vor, so kann die Gesellschaft vom Richter die Abberufung des von ihm ernannten Revisors verlangen.
+<sup>3</sup> Die Geschäftsführung des Verwaltungsrats ist nicht Gegenstand der Prüfung durch die Revisionsstelle.
 
-[^art_727f-1]: Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### b. Revisionsbericht
 
-###### IV. Aufgaben
+###### Art. 728*b*
 
-###### 1. Prüfung
+<sup>1</sup> Die Revisionsstelle erstattet dem Verwaltungsrat einen umfassenden Bericht mit Feststellungen über die Rechnungslegung, das interne Kontrollsystem sowie die Durchführung und das Ergebnis der Revision.
 
-###### Art. 728[^art_728-1]
+<sup>2</sup> Die Revisionsstelle erstattet der Generalversammlung schriftlich einen zusammenfassenden Bericht über das Ergebnis der Revision. Dieser Bericht enthält:
 
-<sup>1</sup> Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnung sowie der Antrag über die Verwendung des Bilanzgewinnes Gesetz und Statuten entsprechen.
+- 1. eine Stellungnahme zum Ergebnis der Prüfung;
+- 2. Angaben zur Unabhängigkeit;
+- 3. Angaben zu der Person, welche die Revision geleitet hat, und zu deren fachlicher Befähigung;
+- 4. eine Empfehlung, ob die Jahresrechnung und die Konzernrechnung mit oder ohne Einschränkung zu genehmigen oder zurückzuweisen ist.
 
-<sup>2</sup> Der Verwaltungsrat übergibt der Revisionsstelle alle erforderlichen Unterlagen und erteilt ihr die benötigten Auskünfte, auf Verlangen auch schriftlich.
+<sup>3</sup> Beide Berichte müssen von der Person unterzeichnet werden, die die Revision geleitet hat.
 
-[^art_728-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+###### c. Anzeigepflichten
 
-###### 2. Berichterstattung
+###### Art. 728*c*
 
-###### Art. 729[^art_729-1]
+<sup>1</sup> Stellt die Revisionsstelle Verstösse gegen das Gesetz, die Statuten oder das Organisationsreglement fest, so meldet sie dies schriftlich dem Verwaltungsrat.
 
-<sup>1</sup> Die Revisionsstelle berichtet der Generalversammlung schriftlich über das Ergebnis ihrer Prüfung. Sie empfiehlt Abnahme, mit oder ohne Einschränkung, oder Rückweisung der Jahresrechnung.
+<sup>2</sup> Zudem informiert sie die Generalversammlung über Verstösse gegen das Gesetz oder die Statuten, wenn:
 
-<sup>2</sup> Der Bericht nennt die Personen, welche die Revision geleitet haben, und bestätigt, dass die Anforderungen an Befähigung und Unabhängigkeit erfüllt sind.
+- 1. diese wesentlich sind; oder
+- 2. der Verwaltungsrat auf Grund der schriftlichen Meldung der Revisionsstelle keine angemessenen Massnahmen ergreift.
 
-[^art_729-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+<sup>3</sup> Ist die Gesellschaft offensichtlich überschuldet und unterlässt der Verwaltungsrat die Anzeige, so benachrichtigt die Revisionsstelle das Gericht.
 
-###### 3. Erläuterungsbericht
+###### IV. Eingeschränkte Revision (Review)
 
-###### Art. 729*a*[^art_729a-1]
+###### 1. Unabhängigkeit der <br>Revisionsstelle
 
-Bei Gesellschaften, die von besonders befähigten Revisoren geprüft werden müssen, erstellt die Revisionsstelle zuhanden des Verwaltungsrates einen Bericht, worin sie die Durchführung und das Ergebnis ihrer Prüfung erläutert.
+###### Art. 729
 
-[^art_729a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+<sup>1</sup> Die Revisionsstelle muss unabhängig sein und sich ihr Prüfungsurteil objektiv bilden. Die Unabhängigkeit darf weder tatsächlich noch dem Anschein nach beeinträchtigt sein.
 
-###### 4. Anzeigepflichten
+<sup>2</sup> Das Mitwirken bei der Buchführung und das Erbringen anderer Dienstleistungen für die zu prüfende Gesellschaft sind zulässig. Sofern das Risiko der Überprüfung eigener Arbeiten entsteht, muss durch geeignete organisatorische und personelle Massnahmen eine verlässliche Prüfung sichergestellt werden.
 
-###### Art. 729*b*[^art_729b-1]
+###### 2. Aufgaben der Revisionsstelle
 
-<sup>1</sup> Stellt die Revisionsstelle bei der Durchführung ihrer Prüfung Verstösse gegen Gesetz oder Statuten fest, so meldet sie dies schriftlich dem Verwaltungsrat in wichtigen Fällen auch der Generalversammlung.
+###### a. Gegenstand und Umfang der Prüfung
 
-<sup>2</sup> Bei offensichtlicher Überschuldung benachrichtigt die Revisionsstelle den Richter, wenn der Verwaltungsrat die Anzeige unterlässt.
+###### Art. 729*a*
 
-[^art_729b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+<sup>1</sup> Die Revisionsstelle prüft, ob Sachverhalte vorliegen, aus denen zu schliessen ist, dass:
 
-###### 5. Voraussetzungen für die <br>Beschlussfassung der Generalversammlung
+- 1. die Jahresrechnung nicht den gesetzlichen Vorschriften und den Statuten entspricht;
+- 2. der Antrag des Verwaltungsrats an die Generalversammlung über die Verwendung des Bilanzgewinnes nicht den gesetzlichen Vorschriften und den Statuten entspricht.
 
-###### Art. 729*c*[^art_729c-1]
+<sup>2</sup> Die Prüfung beschränkt sich auf Befragungen, analytische Prüfungshandlungen und angemessene Detailprüfungen.
 
-<sup>1</sup> Die Generalversammlung darf die Jahresrechnung nur dann abnehmen und über die Verwendung des Bilanzgewinnes beschliessen, wenn ein Revisionsbericht vorliegt und ein Revisor anwesend ist.
+<sup>3</sup> Die Geschäftsführung des Verwaltungsrats ist nicht Gegenstand der Prüfung durch die Revisionsstelle.
 
-<sup>2</sup> Liegt kein Revisionsbericht vor, so sind diese Beschlüsse nichtig; ist kein Revisor anwesend, so sind sie anfechtbar.
+###### b. Revisionsbericht
 
-<sup>3</sup> Auf die Anwesenheit eines Revisors kann die Generalversammlung durch einstimmigen Beschluss verzichten.
+###### Art. 729*b*
 
-[^art_729c-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+<sup>1</sup> Die Revisionsstelle erstattet der Generalversammlung schriftlich einen zusammenfassenden Bericht über das Ergebnis der Revision. Dieser Bericht enthält:
 
-###### 6. Wahrung der Geschäftsgeheimnisse; Verschwiegenheit
+- 1. einen Hinweis auf die eingeschränkte Natur der Revision;
+- 2. eine Stellungnahme zum Ergebnis der Prüfung;
+- 3. Angaben zur Unabhängigkeit und gegebenenfalls zum Mitwirken bei der Buchführung und zu anderen Dienstleistungen, die für die zu prüfende Gesellschaft erbracht wurden;
+- 4. Angaben zur Person, welche die Revision geleitet hat, und zu deren fachlicher Befähigung.
 
-###### Art. 730[^art_730-1]
+<sup>2</sup> Der Bericht muss von der Person unterzeichnet werden, die die Revision geleitet hat.
 
-<sup>1</sup> Die Revisoren wahren bei der Berichterstattung und Auskunftserteilung die Geschäftsgeheimnisse der Gesellschaft.
+###### c. Anzeigepflicht
 
-<sup>2</sup> Den Revisoren ist untersagt, von den Wahrnehmungen, die sie bei der Ausführung ihres Auftrages gemacht haben, einzelnen Aktionären oder Dritten Kenntnis zu geben. Vorbehalten bleibt die Auskunftspflicht gegenüber einem Sonderprüfer.
+###### Art. 729*c*
 
-[^art_730-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+Ist die Gesellschaft offensichtlich überschuldet und unterlässt der Verwaltungsrat die Anzeige, so benachrichtigt die Revisionsstelle das Gericht.
 
-###### V. Besondere Bestimmungen
+###### V. Gemeinsame Bestimmungen
 
-###### Art. 731[^art_731-1]
+###### 1. Wahl der Revisionsstelle
 
-<sup>1</sup> Die Statuten und die Generalversammlung können die Organisation der Revisionsstelle eingehender regeln und deren Aufgaben erweitern. Sie dürfen jedoch der Revisionsstelle weder Aufgaben des Verwaltungsrates zuteilen, noch solche, die ihre Unabhängigkeit beeinträchtigen.
+###### Art. 730
 
-<sup>2</sup> Die Generalversammlung kann zur Prüfung der Geschäftsführung oder einzelner ihrer Teile Sachverständige ernennen.
+<sup>1</sup> Die Generalversammlung wählt die Revisionsstelle.
 
-[^art_731-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+<sup>2</sup> Als Revisionsstelle können eine oder mehrere natürliche oder juristische Personen oder Personengesellschaften gewählt werden.
 
-###### VI. Prüfung <br>der Konzernrechnung
+<sup>3</sup> Finanzkontrollen der öffentlichen Hand oder deren Mitarbeiter können als Revisionsstelle gewählt werden, wenn sie die Anforderungen dieses Gesetzes erfüllen. Die Vorschriften über die Unabhängigkeit gelten sinngemäss.
 
-###### Art. 731*a*[^art_731a-1]
+<sup>4</sup> Wenigstens ein Mitglied der Revisionsstelle muss seinen Wohnsitz, seinen Sitz oder eine eingetragene Zweigniederlassung in der Schweiz haben.
 
-<sup>1</sup> Hat die Gesellschaft eine Konzernrechnung zu erstellen, so prüft ein besonders befähigter Revisor, ob die Rechnung mit dem Gesetz und den Konsolidierungsregeln übereinstimmt.
+###### 2. Amtsdauer der Revisionsstelle
 
-<sup>2</sup> Für den Konzernprüfer gelten die Bestimmungen über die Unabhängigkeit und die Aufgaben der Revisionsstelle sinngemäss, ausgenommen die Bestimmung über die Anzeigepflicht im Falle offensichtlicher Überschuldung.
+###### Art. 730*a*
 
-[^art_731a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+<sup>1</sup> Die Revisionsstelle wird für ein bis drei Geschäftsjahre gewählt. Ihr Amt endet mit der Abnahme der letzten Jahresrechnung. Eine Wiederwahl ist möglich.
+
+<sup>2</sup> Bei der ordentlichen Revision darf die Person, die die Revision leitet, das Mandat längstens während sieben Jahren ausführen. Sie darf das gleiche Mandat erst nach einem Unterbruch von drei Jahren wieder aufnehmen.
+
+<sup>3</sup> Tritt eine Revisionsstelle zurück, so hat sie den Verwaltungsrat über die Gründe zu informieren; dieser teilt sie der nächsten Generalversammlung mit.
+
+<sup>4</sup> Die Generalversammlung kann die Revisionsstelle jederzeit mit sofortiger Wirkung abberufen.
+
+###### 3. Auskunft und Geheimhaltung
+
+###### Art. 730*b*
+
+<sup>1</sup> Der Verwaltungsrat übergibt der Revisionsstelle alle Unterlagen und erteilt ihr die Auskünfte, die sie für die Erfüllung ihrer Aufgaben benötigt, auf Verlangen auch schriftlich.
+
+<sup>2</sup> Die Revisionsstelle wahrt das Geheimnis über ihre Feststellungen, soweit sie nicht von Gesetzes wegen zur Bekanntgabe verpflichtet ist. Sie wahrt bei der Berichterstattung, bei der Erstattung von Anzeigen und bei der Auskunftserteilung an die Generalversammlung die Geschäftsgeheimnisse der Gesellschaft.
+
+###### 4. Dokumentation und Aufbewahrung
+
+###### Art. 730*c*
+
+<sup>1</sup> Die Revisionsstelle muss sämtliche Revisionsdienstleistungen dokumentieren und Revisionsberichte sowie alle wesentlichen Unterlagen mindestens während zehn Jahren aufbewahren. Elektronische Daten müssen während der gleichen Zeitperiode wieder lesbar gemacht werden können.
+
+<sup>2</sup> Die Unterlagen müssen es ermöglichen, die Einhaltung der gesetzlichen Vorschriften in effizienter Weise zu prüfen.
+
+###### 5. Abnahme der Rechnung und Gewinnverwendung
+
+###### Art. 731
+
+<sup>1</sup> Bei Gesellschaften, die verpflichtet sind, ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung durch eine Revisionsstelle prüfen zu lassen, muss der Revisionsbericht vorliegen, bevor die Generalversammlung die Jahresrechnung und die Konzernrechnung genehmigt und über die Verwendung des Bilanzgewinns beschliesst.
+
+<sup>2</sup> Wird eine ordentliche Revision durchgeführt, so muss die Revisionsstelle an der Generalversammlung anwesend sein. Die Generalversammlung kann durch einstimmigen Beschluss auf die Anwesenheit der Revisionsstelle verzichten.
+
+<sup>3</sup> Liegt der erforderliche Revisionsbericht nicht vor, so sind die Beschlüsse zur Genehmigung der Jahresrechnung und der Konzernrechnung sowie zur Verwendung des Bilanzgewinnes nichtig. Werden die Bestimmungen über die Anwesenheit der Revisionsstelle missachtet, so sind diese Beschlüsse anfechtbar.
+
+###### 6. Besondere Bestimmungen
+
+###### Art. 731*a*
+
+<sup>1</sup> Die Statuten und die Generalversammlung können die Organisation der Revisionsstelle eingehender regeln und deren Aufgaben erweitern.
+
+<sup>2</sup> Der Revisionsstelle dürfen weder Aufgaben des Verwaltungsrates, noch Aufgaben, die ihre Unabhängigkeit beeinträchtigen, zugeteilt werden.
+
+<sup>3</sup> Die Generalversammlung kann zur Prüfung der Geschäftsführung oder einzelner Teile Sachverständige ernennen.
+
+##### D.[^d_mängel_in_der_organisation_der_gesells-1] Mängel in der Organisation der Gesellschaft
+
+[^d_mängel_in_der_organisation_der_gesells-1]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+
+###### Art. 731*b*
+
+<sup>1</sup> Fehlt der Gesellschaft eines der vorgeschriebenen Organe oder ist eines dieser Organe nicht rechtmässig zusammengesetzt, so kann ein Aktionär, ein Gläubiger oder der Handelsregisterführer dem Richter beantragen, die erforderlichen Massnahmen zu ergreifen. Der Richter kann insbesondere:
+
+- 1. der Gesellschaft unter Androhung ihrer Auflösung eine Frist ansetzen, binnen derer der rechtmässige Zustand wieder herzustellen ist;
+- 2. das fehlende Organ oder einen Sachwalter ernennen;
+- 3. die Gesellschaft auflösen und ihre Liquidation nach den Vorschriften über den Konkurs anordnen.
+
+<sup>2</sup> Ernennt der Richter das fehlende Organ oder einen Sachwalter, so bestimmt er die Dauer, für die die Ernennung gültig ist. Er verpflichtet die Gesellschaft, die Kosten zu tragen und den ernannten Personen einen Vorschuss zu leisten.
+
+<sup>3</sup> Liegt ein wichtiger Grund vor, so kann die Gesellschaft vom Richter die Abberufung von Personen verlangen, die dieser eingesetzt hat.
 
 #### Vierter Abschnitt: Herabsetzung des Aktienkapitals
 
@@ -10645,30 +10727,43 @@ Bei Gesellschaften, die von besonders befähigten Revisoren geprüft werden müs
 
 <sup>1</sup> Beabsichtigt eine Aktiengesellschaft, ihr Aktienkapital herabzusetzen, ohne es gleichzeitig bis zur bisherigen Höhe durch neues, voll einzubezahlendes Kapital zu ersetzen, so hat die Generalversammlung eine entsprechende Änderung der Statuten zu beschliessen.
 
-<sup>2</sup> Dieser Beschluss darf nur gefasst werden, wenn durch einen besonderen Revisionsbericht festgestellt ist, dass die Forderungen der Gläubiger trotz der Herabsetzung des Aktienkapitals voll gedeckt sind. Der Revisionsbericht muss von einem besonders befähigten Revisor erstattet werden. Dieser muss an der Generalversammlung, die den Beschluss fasst, anwesend sein.[^art_732-1]
+<sup>2</sup> Sie darf einen solchen Beschluss nur fassen, wenn ein zugelassener Revisionsexperte in einem Prüfungsbericht bestätigt, dass die Forderungen der Gläubiger trotz der Herabsetzung des Aktienkapitals voll gedeckt sind. Der Revisionsexperte muss an der Generalversammlung anwesend sein.[^art_732-1]
 
-<sup>3</sup> Im Beschluss ist das Ergebnis des Revisionsberichtes festzustellen und anzugeben, in welcher Art und Weise die Kapitalherabsetzung durchgeführt werden soll.
+<sup>3</sup> Im Beschluss ist das Ergebnis des Prüfungsberichts festzustellen und anzugeben, in welcher Art und Weise die Kapitalherabsetzung durchgeführt werden soll.[^art_732-2]
 
 <sup>4</sup> Ein aus der Kapitalherabsetzung allfällig sich ergebender Buchgewinn ist ausschliesslich zu Abschreibungen zu verwenden.
 
-<sup>5</sup> In keinem Fall darf das Aktienkapital unter 100 000 Franken herabgesetzt werden.[^art_732-2]
+<sup>5</sup> Das Aktienkapital darf nur unter 100 000 Franken herabgesetzt werden, sofern es gleichzeitig durch neues, voll einzubezahlendes Kapital in der Höhe von mindestens 100 000 Franken ersetzt wird.[^art_732-3]
 
-[^art_732-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
-[^art_732-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_732-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_732-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_732-3]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-##### B. Aufforderung an die Gläubiger
+##### B. Vernichtung von Aktien im Fall einer Sanierung
+
+###### Art. 732*a*[^art_732a-1]
+
+<sup>1</sup> Wird das Aktienkapital zum Zwecke der Sanierung auf null herabgesetzt und anschliessend wieder erhöht, so gehen die bisherigen Mitgliedschaftsrechte der Aktionäre mit der Herabsetzung unter. Ausgegebene Aktien müssen vernichtet werden.
+
+<sup>2</sup> Bei der Wiedererhöhung des Aktienkapitals steht den bisherigen Aktionären ein Bezugsrecht zu, das ihnen nicht entzogen werden kann.
+
+[^art_732a-1]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+
+##### C. Aufforderung an die Gläubiger
 
 ###### Art. 733
 
 Hat die Generalversammlung die Herabsetzung des Aktienkapitals beschlossen, so veröffentlicht der Verwaltungsrat den Beschluss dreimal im Schweizerischen Handelsamtsblatt und überdies in der in den Statuten vorgesehenen Form und gibt den Gläubigern bekannt, dass sie binnen zwei Monaten, von der dritten Bekanntmachung im Schweizerischen Handelsamtsblatt an gerechnet, unter Anmeldung ihrer Forderungen Befriedigung oder Sicherstellung verlangen können.
 
-##### C. Durchführung der Herabsetzung
+##### D. Durchführung der Herabsetzung
 
 ###### Art. 734
 
-Die Herabsetzung des Aktienkapitals darf erst nach Ablauf der den Gläubigern gesetzten Frist und nach Befriedigung oder Sicherstellung der angemeldeten Gläubiger durchgeführt und erst in das Handelsregister eingetragen werden, wenn durch öffentliche Urkunde festgestellt ist, dass die Vorschriften dieses Abschnittes erfüllt sind. Der Urkunde ist der besondere Revisionsbericht beizulegen.
+Die Herabsetzung des Aktienkapitals darf erst nach Ablauf der den Gläubigern gesetzten Frist und nach Befriedigung oder Sicherstellung der angemeldeten Gläubiger durchgeführt und erst in das Handelsregister eingetragen werden, wenn durch öffentliche Urkunde festgestellt ist, dass die Vorschriften dieses Abschnittes erfüllt sind. Der Urkunde ist der Prüfungsbericht beizulegen.[^art_734-1]
 
-##### D. Herabsetzung im Fall einer <br>Unterbilanz
+[^art_734-1]: Fassung zweiter Satz gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+
+##### E. Herabsetzung im Fall einer Unterbilanz
 
 ###### Art. 735
 
@@ -10728,13 +10823,13 @@ Die aufgelöste Gesellschaft tritt in Liquidation, unter Vorbehalt der Fälle de
 
 <sup>2</sup> Die Liquidatoren sind vom Verwaltungsrat zur Eintragung in das Handelsregister anzumelden, auch wenn die Liquidation vom Verwaltungsrat besorgt wird.
 
-<sup>3</sup> Wenigstens einer der Liquidatoren muss in der Schweiz wohnhaft und zur Vertretung berechtigt sein. Ist kein zur Vertretung berechtigter Liquidator in der Schweiz wohnhaft, so ernennt der Richter auf Antrag eines Aktionärs oder eines Gläubigers einen Liquidator, der dieses Erfordernis erfüllt.[^art_740-1]
+<sup>3</sup> Wenigstens einer der Liquidatoren muss in der Schweiz wohnhaft und zur Vertretung berechtigt sein.[^art_740-1]
 
 <sup>4</sup> Wird die Gesellschaft durch richterliches Urteil aufgelöst, so bestimmt der Richter die Liquidatoren.[^art_740-2]
 
 <sup>5</sup> Im Falle des Konkurses besorgt die Konkursverwaltung die Liquidation nach den Vorschriften des Konkursrechtes. Die Organe der Gesellschaft behalten die Vertretungsbefugnis nur, soweit eine Vertretung durch sie noch notwendig ist.
 
-[^art_740-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_740-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 [^art_740-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
 ###### 2. Abberufung
@@ -10789,10 +10884,10 @@ Die aufgelöste Gesellschaft tritt in Liquidation, unter Vorbehalt der Fälle de
 
 <sup>2</sup> Die Verteilung darf frühestens nach Ablauf eines Jahres vollzogen werden, von dem Tage an gerechnet, an dem der Schuldenruf zum dritten Mal ergangen ist.
 
-<sup>3</sup> Eine Verteilung darf bereits nach Ablauf von drei Monaten erfolgen, wenn ein besonders befähigter Revisor bestätigt, dass die Schulden getilgt sind und nach den Umständen angenommen werden kann, dass keine Interessen Dritter gefährdet werden.[^art_745-2]
+<sup>3</sup> Eine Verteilung darf bereits nach Ablauf von drei Monaten erfolgen, wenn ein zugelassener Revisionsexperte bestätigt, dass die Schulden getilgt sind und nach den Umständen angenommen werden kann, dass keine Interessen Dritter gefährdet werden.[^art_745-2]
 
 [^art_745-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
-[^art_745-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_745-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### IV. Löschung im Handelsregister
 
@@ -10808,9 +10903,9 @@ Die Geschäftsbücher der aufgelösten Gesellschaft sind während zehn Jahren an
 
 ##### C. Auflösung ohne Liquidation
 
-###### I. ...
+##### I. ...
 
-###### Art. 748─750[^art_748-1]
+###### Art. 748–750[^art_748-1]
 
 [^art_748-1]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
@@ -10862,9 +10957,12 @@ Gründer, Mitglieder des Verwaltungsrates und alle Personen, die bei der Gründu
 
 ###### Art. 755[^art_755-1]
 
-Alle mit der Prüfung der Jahres- und Konzernrechnung, der Gründung, der Kapitalerhöhung oder Kapitalherabsetzung befassten Personen sind sowohl der Gesellschaft als auch den einzelnen Aktionären und Gesellschaftsgläubigern für den Schaden verantwortlich, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen.
+<sup>1</sup> Alle mit der Prüfung der Jahres- und Konzernrechnung, der Gründung, der Kapitalerhöhung oder Kapitalherabsetzung befassten Personen sind sowohl der Gesellschaft als auch den einzelnen Aktionären und Gesellschaftsgläubigern für den Schaden verantwortlich, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen.
+
+<sup>2</sup> Wurde die Prüfung von einer Finanzkontrolle der öffentlichen Hand oder von einem ihrer Mitarbeiter durchgeführt, so haftet das betreffende Gemeinwesen. Der Rückgriff auf die an der Prüfung beteiligten Personen richtet sich nach dem öffentlichen Recht.[^art_755-2]
 
 [^art_755-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_755-2]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ##### B. Schaden der Gesellschaft
 
@@ -10968,9 +11066,11 @@ Alle mit der Prüfung der Jahres- und Konzernrechnung, der Gründung, der Kapita
 
 <sup>1</sup> Die unbeschränkt haftenden Mitglieder bilden die Verwaltung der Kommanditaktiengesellschaft. Ihnen steht die Geschäftsführung und die Vertretung zu. Sie sind in den Statuten zu nennen.
 
-<sup>2</sup> Die Namen der Mitglieder der Verwaltung sind unter Angabe des Wohnortes und der Staatsangehörigkeit in das Handelsregister einzutragen.
+<sup>2</sup> Der Name, der Wohnsitz, der Heimatort und die Funktion der Mitglieder der Verwaltung sowie der zur Vertretung befugten Personen sind ins Handelsregister einzutragen.[^art_765-1]
 
 <sup>3</sup> Für Änderungen im Bestande der unbeschränkt haftenden Mitglieder bedarf es der Zustimmung der bisherigen Mitglieder und der Änderung der Statuten.
+
+[^art_765-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ##### II. Zustimmung zu Generalversammlungsbeschlüssen
 
@@ -11026,7 +11126,9 @@ Beschlüsse der Generalversammlung über Umwandlung des Gesellschaftszweckes, Er
 
 <sup>2</sup> Macht einer von mehreren unbeschränkt haftenden Gesellschaftern von seinem Kündigungsrechte Gebrauch, so wird die Gesellschaft, sofern die Statuten es nicht anders bestimmen, von den übrigen fortgesetzt.
 
-### Achtundzwanzigster Titel: <br>Die Gesellschaft mit beschränkter Haftung
+### Achtundzwanzigster Titel:[^achtundzwanzigster_titel_die_gesellschaf-1] <br>Die Gesellschaft mit beschränkter Haftung
+
+[^achtundzwanzigster_titel_die_gesellschaf-1]: Fassung gemäss Ziff. I 2 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 #### Erster Abschnitt: Allgemeine Bestimmungen
 
@@ -11034,35 +11136,37 @@ Beschlüsse der Generalversammlung über Umwandlung des Gesellschaftszweckes, Er
 
 ###### Art. 772
 
-<sup>1</sup> Die Gesellschaft mit beschränkter Haftung ist eine Gesellschaft, in der sich zwei oder mehrere Personen oder Handelsgesellschaften mit eigener Firma und einem zum voraus bestimmten Kapital (Stammkapital) vereinigen.
+<sup>1</sup> Die Gesellschaft mit beschränkter Haftung ist eine personenbezogene Kapitalgesellschaft, an der eine oder mehrere Personen oder Handelsgesellschaften beteiligt sind. Ihr Stammkapital ist in den Statuten festgelegt. Für ihre Verbindlichkeiten haftet nur das Gesellschaftsvermögen.
 
-<sup>2</sup> Jeder Gesellschafter ist, ohne dass seine Beteiligung als Aktie behandelt wird, mit einer Einlage (Stammeinlage) am Stammkapital beteiligt. Er haftet über seine Stammeinlage hinaus für die Verbindlichkeiten der Gesellschaft in den vom Gesetz bestimmten Fällen bis höchstens zum Betrage des eingetragenen Stammkapitals. Im Übrigen ist er zu andern als den statutarischen Leistungen nicht verpflichtet.
-
-<sup>3</sup> Die Gesellschaft kann zum Betrieb eines Handels-, eines Fabrikations- oder eines andern nach kaufmännischer Art geführten Gewerbes oder zu andern wirtschaftlichen Zwecken gegründet werden.
+<sup>2</sup> Die Gesellschafter sind mindestens mit je einem Stammanteil am Stammkapital beteiligt. Die Statuten können für sie Nachschuss- und Nebenleistungspflichten vorsehen.
 
 ##### B. Stammkapital
 
 ###### Art. 773
 
-Das Stammkapital darf nicht weniger als 20 000 Franken und nicht mehr als 2 Millionen Franken betragen.
+Das Stammkapital muss mindestens 20 000 Franken betragen.
 
-##### C. Stammeinlage
+##### C. Stammanteile
 
 ###### Art. 774
 
-<sup>1</sup> Der Betrag der Stammeinlagen der einzelnen Gesellschafter kann verschieden sein, muss aber auf mindestens 1000 Franken oder ein Vielfaches von 1000 Franken lauten.
+<sup>1</sup> Der Nennwert der Stammanteile muss mindestens 100 Franken betragen. Im Falle einer Sanierung kann er bis auf einen Franken herabgesetzt werden.
 
-<sup>2</sup> Jeder Gesellschafter kann nur eine Stammeinlage besitzen. Er muss bei der Gründung mindestens 50 vom Hundert seiner Einlage einzahlen oder durch Sacheinlagen decken.
+<sup>2</sup> Die Stammanteile müssen mindestens zum Nennwert ausgegeben werden.
 
-##### D. Zahl der Mitglieder
+##### D. Genussscheine
+
+###### Art. 774*a*
+
+Die Statuten können die Schaffung von Genussscheinen vorsehen; die Vorschriften des Aktienrechts sind entsprechend anwendbar.
+
+##### E. Gesellschafter
 
 ###### Art. 775
 
-<sup>1</sup> Zur Gründung gehören mindestens zwei Gesellschafter.
+Eine Gesellschaft mit beschränkter Haftung kann durch eine oder mehrere natürliche oder juristische Personen oder andere Handelsgesellschaften gegründet werden.
 
-<sup>2</sup> Sinkt in der Folge die Zahl der Mitglieder auf eines oder fehlt es der Gesellschaft an den notwendigen Organen, so kann der Richter auf Begehren eines Gesellschafters oder eines Gläubigers die Auflösung verfügen, sofern die Gesellschaft nicht binnen angemessener Frist den gesetzmässigen Zustand wiederherstellt. Nach Anbringung der Klage kann der Richter auf Antrag einer Partei vorsorgliche Massnahmen anordnen.
-
-##### E. Statuten
+##### F. Statuten
 
 ###### I. Gesetzlich vorgeschriebener Inhalt
 
@@ -11071,520 +11175,838 @@ Das Stammkapital darf nicht weniger als 20 000 Franken und nicht mehr als 2 Mill
 Die Statuten müssen Bestimmungen enthalten über:
 
 - 1. die Firma und den Sitz der Gesellschaft;
-- 2. den Gegenstand des Unternehmens;
-- 3. die Höhe des Stammkapitals und den Betrag der Stammeinlage jedes Gesellschafters;
+- 2. den Zweck der Gesellschaft;
+- 3. die Höhe des Stammkapitals sowie die Anzahl und den Nennwert der Stammanteile;
 - 4. die Form der von der Gesellschaft ausgehenden Bekanntmachungen.
 
-###### II. Weitere <br>Bestimmungen
+###### II. Bedingt notwendiger Inhalt
 
-###### 1. Im <br>Allgemeinen
+###### Art. 776*a*
+
+<sup>1</sup> Zu ihrer Verbindlichkeit bedürfen der Aufnahme in die Statuten Bestimmungen über:
+
+- 1. die Begründung und die Ausgestaltung von Nachschuss- und Nebenleistungspflichten;
+- 2. die Begründung und die Ausgestaltung von Vorhand-, Vorkaufs- oder Kaufsrechten der Gesellschafter oder der Gesellschaft an den Stammanteilen;
+- 3. Konkurrenzverbote der Gesellschafter;
+- 4. Konventionalstrafen zur Sicherung der Erfüllung gesetzlicher oder statutarischer Pflichten;
+- 5. Vorrechte, die mit einzelnen Kategorien von Stammanteilen verbunden sind (Vorzugsstammanteile);
+- 6. Vetorechte von Gesellschaftern betreffend Beschlüsse der Gesellschafterversammlung;
+- 7. die Beschränkung des Stimmrechts und des Rechts der Gesellschafter, sich vertreten zu lassen;
+- 8. Genussscheine;
+- 9. statutarische Reserven;
+- 10. Befugnisse der Gesellschafterversammlung, die dieser über die gesetzlichen Zuständigkeiten hinaus zugewiesen werden;
+- 11. die Genehmigung bestimmter Entscheide der Geschäftsführer durch die Gesellschafterversammlung;
+- 12. das Erfordernis der Zustimmung der Gesellschafterversammlung zur Bezeichnung von natürlichen Personen, die für Gesellschafter, die juristische Personen oder Handelsgesellschaften sind, das Recht zur Geschäftsführung ausüben;
+- 13. die Befugnis der Geschäftsführer, Direktoren, Prokuristen sowie Handlungsbevollmächtigte zu ernennen;
+- 14. die Ausrichtung von Tantiemen an die Geschäftsführer;
+- 15. die Zusicherung von Bauzinsen;
+- 16. die Organisation und die Aufgaben der Revisionsstelle, sofern dabei über die gesetzlichen Vorschriften hinausgegangen wird;
+- 17. die Gewährung eines statutarischen Austrittsrechts, die Bedingungen für dessen Ausübung und die auszurichtende Abfindung;
+- 18. besondere Gründe für den Ausschluss von Gesellschaftern aus der Gesellschaft;
+- 19. andere als die gesetzlichen Auflösungsgründe.
+
+<sup>2</sup> Zu ihrer Verbindlichkeit bedürfen ebenfalls der Aufnahme in die Statuten von den gesetzlichen Vorschriften abweichende Regelungen:
+
+- 1. der Beschlussfassung über die nachträgliche Schaffung von neuen Vorzugsstammanteilen;
+- 2. der Übertragung von Stammanteilen;
+- 3. der Einberufung der Gesellschafterversammlung;
+- 4. der Bemessung des Stimmrechts der Gesellschafter;
+- 5. der Beschlussfassung in der Gesellschafterversammlung;
+- 6. der Beschlussfassung der Geschäftsführer;
+- 7. der Geschäftsführung und der Vertretung;
+- 8. zu den Konkurrenzverboten der Geschäftsführer.
+
+##### G. Gründung
+
+###### I. Errichtungsakt
 
 ###### Art. 777
 
-Zu ihrer Verbindlichkeit bedürfen der Aufnahme in die Statuten:
+<sup>1</sup> Die Gesellschaft wird errichtet, indem die Gründer in öffentlicher Urkunde erklären, eine Gesellschaft mit beschränkter Haftung zu gründen, darin die Statuten festlegen und die Organe bestellen.
 
-- 1. die Erhöhung des gesetzlichen Mindestbetrages der auf jede Stammeinlage zu leistenden Einzahlung, von den gesetzlichen Vorschriften abweichende Bestimmungen über die Leistung dieser Einlage sowie Konventionalstrafen bei nicht rechtzeitiger Erfüllung der Einzahlungspflicht;
-- 2. die Begründung der Nachschusspflicht der Gesellschafter sowie der Pflicht zu weiteren Leistungen über die Stammeinlage hinaus, wobei für die nähere Umschreibung dieser Leistungen auf ein Reglement verwiesen werden kann;
-- 3. die Ersetzung der Beschlussfassung in der Gesellschafterversammlung durch schriftliche Abstimmung sowie besondere Vorschriften über die Einberufung dieser Versammlung und die Aufforderung zur schriftlichen Abstimmung;
-- 4. von den gesetzlichen Bestimmungen abweichende Vorschriften über die Bemessung des Stimmrechtes und über die Beschlussfassung der Gesellschafterversammlung;
-- 5. die Ausdehnung des Konkurrenzverbotes auf alle Gesellschafter;
-- 6. von den gesetzlichen Vorschriften abweichende Bestimmungen über die Bestellung von Prokuristen und von Handlungsbevollmächtigten zum Betrieb des ganzen Gewerbes sowie über die Überwachung der Geschäftsführung, insbesondere durch Einsetzung einer besonderen Kontrollstelle;
-- 7. das Verbot oder eine über die gesetzlichen Bestimmungen hinausgehende Beschränkung der Abtretung von Gesellschaftsanteilen;
-- 8. eine von den gesetzlichen Vorschriften abweichende Verteilung des Reingewinnes und das Versprechen von Bauzinsen;
-- 9. die Gewährung eines Austrittsrechtes und die Bedingungen für dessen Ausübung;
-- 10. die Begrenzung der Dauer des Unternehmens;
-- 11. Bestimmungen über andere als die gesetzlichen Auflösungsgründe.
+<sup>2</sup> In diesem Errichtungsakt zeichnen die Gründer die Stammanteile und stellen fest, dass:
 
-###### 2. Im besonderen Sacheinlagen und Übernahme <br>von Vermögenswerten
+- 1. sämtliche Stammanteile gültig gezeichnet sind;
+- 2. die Einlagen dem gesamten Ausgabebetrag entsprechen;
+- 3. die gesetzlichen und statutarischen Anforderungen an die Leistung der Einlagen erfüllt sind;
+- 4. sie die statutarischen Nachschuss- oder Nebenleistungspflichten übernehmen.
+
+###### II. Zeichnung der Stammanteile
+
+###### Art. 777*a*
+
+<sup>1</sup> Die Zeichnung der Stammanteile bedarf zu ihrer Gültigkeit der Angabe von Anzahl, Nennwert und Ausgabebetrag sowie gegebenenfalls der Kategorie der Stammanteile.
+
+<sup>2</sup> In der Urkunde über die Zeichnung muss hingewiesen werden auf statutarische Bestimmungen über:
+
+- 1. Nachschusspflichten;
+- 2. Nebenleistungspflichten;
+- 3. Konkurrenzverbote für die Gesellschafter;
+- 4. Vorhand-, Vorkaufs- und Kaufsrechte der Gesellschafter oder der Gesellschaft;
+- 5. Konventionalstrafen.
+
+###### III. Belege
+
+###### Art. 777*b*
+
+<sup>1</sup> Im Errichtungsakt muss die Urkundsperson die Belege über die Gründung einzeln nennen und bestätigen, dass sie ihr und den Gründern vorgelegen haben.
+
+<sup>2</sup> Dem Errichtungsakt sind folgende Unterlagen beizulegen:
+
+- 1. die Statuten;
+- 2. der Gründungsbericht;
+- 3. die Prüfungsbestätigung;
+- 4. die Bestätigung über die Hinterlegung von Einlagen in Geld;
+- 5. die Sacheinlageverträge;
+- 6. bereits vorliegende Sachübernahmeverträge.
+
+###### IV. Einlagen
+
+###### Art. 777*c*
+
+<sup>1</sup> Bei der Gründung muss für jeden Stammanteil eine dem Ausgabebetrag entsprechende Einlage vollständig geleistet werden.
+
+<sup>2</sup> Im Übrigen sind die Vorschriften des Aktienrechts entsprechend anwendbar für:
+
+- 1. die Angabe der Sacheinlagen, der Sachübernahmen und der besonderen Vorteile in den Statuten;
+- 2. die Eintragung von Sacheinlagen, Sachübernahmen und von besonderen Vorteilen ins Handelsregister;
+- 3. die Leistung und die Prüfung der Einlagen.
+
+##### H. Eintragung ins Handelsregister
+
+###### I. Gesellschaft
 
 ###### Art. 778
 
-<sup>1</sup> Leistet ein Gesellschafter seine Einlage nicht durch Einzahlung, so haben die Statuten über den Gegenstand seiner Sacheinlage, ihre Bewertung und Anrechnung sowie die Person des Sacheinlegers und den Betrag des ihm dafür zukommenden Stammanteils Aufschluss zu geben.
+Die Gesellschaft ist ins Handelsregister des Ortes einzutragen, an dem sie ihren Sitz hat.
 
-<sup>2</sup> Soll die Gesellschaft von Gesellschaftern oder von Dritten Vermögenswerte übernehmen, so ist in den Statuten der zu übernehmende Vermögenswert, der Name des Veräusserers und die Gegenleistung der Gesellschaft anzugeben.
+###### II. Zweigniederlassungen
 
-##### F. Gründung
+###### Art. 778*a*
+
+Zweigniederlassungen sind ins Handelsregister des Ortes einzutragen, an dem sie sich befinden.
+
+##### J. Erwerb der Persönlichkeit
+
+###### I. Zeitpunkt; mangelnde Voraussetzungen
 
 ###### Art. 779
 
-<sup>1</sup> Die Gesellschaft wird in der Weise errichtet, dass sämtliche Gründer in öffentlicher und von ihnen unterzeichneter Urkunde eine Gesellschaft mit beschränkter Haftung zu gründen erklären und deren Statuten festsetzen.
+<sup>1</sup> Die Gesellschaft erlangt das Recht der Persönlichkeit durch die Eintragung ins Handelsregister.
 
-<sup>2</sup> In dieser Urkunde haben die Gründer zu bestätigen:
+<sup>2</sup> Sie erlangt das Recht der Persönlichkeit auch dann, wenn die Voraussetzungen für die Eintragung tatsächlich nicht erfüllt sind.
 
-- 1. dass sie sämtliche Stammeinlagen übernommen haben;
-- 2. dass der gesetzliche oder ein statutarisch festgesetzter höherer Betrag auf jede Stammeinlage zur freien Verfügung der Gesellschaft einbezahlt oder durch in den Statuten bestimmte Sacheinlagen gedeckt ist;
-- 3. dass die Einlage- oder Übernahmeverträge vorgelegt worden sind.
+<sup>3</sup> Waren bei der Gründung gesetzliche oder statutarische Voraussetzungen nicht erfüllt und sind dadurch die Interessen von Gläubigern oder Gesellschaftern in erheblichem Masse gefährdet oder verletzt worden, so kann das Gericht auf Begehren einer dieser Personen die Auflösung der Gesellschaft verfügen.
 
-<sup>3</sup> In der Urkunde sind ausserdem die Belege einzeln zu nennen, die der Bestätigung zugrunde liegen. Die Urkundsperson hat gleichzeitig zu erklären, dass diese Belege ihr und den Gründern vorgelegen haben.
+<sup>4</sup> Das Klagerecht erlischt drei Monate nach der Veröffentlichung der Gründung der Gesellschaft im Schweizerischen Handelsamtsblatt.
 
-<sup>4</sup> Sacheinlagen gelten als Deckung nur dann, wenn die Gesellschaft mit ihrer Eintragung in das Handelsregister sofort als Eigentümerin unmittelbar darüber verfügen kann oder einen bedingungslosen Anspruch auf Eintragung in das Grundbuch erhält.
+###### II. Vor der Eintragung eingegangene Verpflichtungen
 
-##### G. Eintragung <br>in das Handelsregister
+###### Art. 779*a*
 
-###### I. Anmeldung
+<sup>1</sup> Personen, die vor der Eintragung ins Handelsregister im Namen der Gesellschaft handeln, haften dafür persönlich und solidarisch.
+
+<sup>2</sup> Übernimmt die Gesellschaft innerhalb von drei Monaten nach ihrer Eintragung Verpflichtungen, die ausdrücklich in ihrem Namen eingegangen werden, so werden die Handelnden befreit, und es haftet nur die Gesellschaft.
+
+##### K. Statutenänderung
 
 ###### Art. 780
 
-<sup>1</sup> Die Gesellschaft ist in das Handelsregister des Ortes einzutragen, an dem sie ihren Sitz hat.
+Jeder Beschluss der Gesellschafterversammlung über eine Änderung der Statuten muss öffentlich beurkundet und ins Handelsregister eingetragen werden.
 
-<sup>2</sup> Die Anmeldung muss von sämtlichen Geschäftsführern beim Handelsregisteramt unterzeichnet oder schriftlich mit beglaubigten Unterschriften eingereicht werden.
-
-<sup>3</sup> Sie muss enthalten:
-
-- 1. die Namen aller Gesellschafter, unter Angabe des Wohnortes und der Staatsangehörigkeit;
-- 2. den Betrag der Stammeinlagen der einzelnen Gesellschafter und der darauf gemachten Leistungen;
-- 3. die Namen der Geschäftsführer, seien es Gesellschafter oder Dritte;
-- 4. die Angaben über die Art, wie die Vertretung ausgeübt wird.
-
-<sup>4</sup> Der Anmeldung sind eine beglaubigte Ausfertigung der Statuten und der Errichtungsakt beizufügen. Überdies haben die Anmeldenden sich darüber auszuweisen, dass alle Stammeinlagen übernommen, dass der gesetzliche oder ein statutarisch festgesetzter höherer Betrag auf jede Stammeinlage einbezahlt oder durch die in den Statuten bestimmten Sacheinlagen gedeckt ist und dass die Einzahlungen und die Sacheinlagen zur freien Verfügung der Gesellschaft stehen.
-
-###### II. Inhalt <br>der Eintragung
+##### L. Erhöhung des Stammkapitals
 
 ###### Art. 781
 
-In das Handelsregister sind einzutragen:
+<sup>1</sup> Die Gesellschafterversammlung kann die Erhöhung des Stammkapitals beschliessen.
 
-- 1. das Datum der Statuten;
-- 2. die Firma und der Sitz der Gesellschaft;
-- 3. der Gegenstand und, wenn die Statuten darüber eine Bestimmung enthalten, die Dauer des Unternehmens;
-- 4. der Name, der Wohnort und die Staatsangehörigkeit jedes Gesellschafters, für juristische Personen und Handelsgesellschaften die Firma und der Sitz;
-- 5. die Höhe des Stammkapitals und der Stammeinlagen der einzelnen Gesellschafter;
-- 6. der Gegenstand und die Anrechnung der Sacheinlagen und der übernommenen Vermögenswerte;
-- 7. die Namen der Geschäftsführer unter Angabe des Wohnortes und der Staatsangehörigkeit;
-- 8. die Art der Ausübung der Vertretung;
-- 9. die Art und Weise, wie die von der Gesellschaft ausgehenden Bekanntmachungen erfolgen.
+<sup>2</sup> Die Ausführung des Beschlusses obliegt den Geschäftsführern.
 
-###### III. Zweigniederlassungen
+<sup>3</sup> Die Zeichnung und die Einlagen richten sich nach den Vorschriften über die Gründung. Für den Zeichnungsschein sind zudem die Vorschriften über die Erhöhung des Aktienkapitals entsprechend anwendbar. Ein öffentliches Angebot zur Zeichnung der Stammanteile ist ausgeschlossen.
+
+<sup>4</sup> Die Erhöhung des Stammkapitals muss innerhalb von drei Monaten nach dem Beschluss der Gesellschafterversammlung beim Handelsregister zur Eintragung angemeldet werden; sonst fällt der Beschluss dahin.
+
+<sup>5</sup> Im Übrigen sind die Vorschriften des Aktienrechts über die ordentliche Kapitalerhöhung entsprechend anwendbar für:
+
+- 1. die Form und den Inhalt des Beschlusses der Gesellschafterversammlung;
+- 2. das Bezugsrecht der Gesellschafter;
+- 3. die Erhöhung des Stammkapitals aus Eigenkapital;
+- 4. den Kapitalerhöhungsbericht und die Prüfungsbestätigung;
+- 5. die Statutenänderung und die Feststellungen der Geschäftsführer;
+- 6. die Eintragung der Erhöhung des Stammkapitals ins Handelsregister und die Nichtigkeit vorher ausgegebener Urkunden.
+
+##### M. Herabsetzung des Stammkapitals
 
 ###### Art. 782
 
-<sup>1</sup> Zweigniederlassungen sind unter Bezugnahme auf die Eintragung der Hauptniederlassung in das Handelsregister des Ortes einzutragen, an dem sie sich befinden.
+<sup>1</sup> Die Gesellschafterversammlung kann die Herabsetzung des Stammkapitals beschliessen.
 
-<sup>2</sup> Die Anmeldung ist von sämtlichen Geschäftsführern einzureichen.
+<sup>2</sup> Das Stammkapital darf in keinem Fall unter 20 000 Franken herabgesetzt werden.
 
-<sup>3</sup> …[^art_782-1]
+<sup>3</sup> Zur Beseitigung einer durch Verluste entstandenen Unterbilanz darf das Stammkapital nur herabgesetzt werden, wenn die Gesellschafter die in den Statuten vorgesehenen Nachschüsse voll geleistet haben.
 
-[^art_782-1]: Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
+<sup>4</sup> Im Übrigen sind die Vorschriften über die Herabsetzung des Aktienkapitals entsprechend anwendbar.
 
-##### H. Erwerb der Persönlichkeit
+##### N. Erwerb <br>eigener Stammanteile
 
 ###### Art. 783
 
-<sup>1</sup> Die Gesellschaft erlangt das Recht der Persönlichkeit erst durch die Eintragung in das Handelsregister.
+<sup>1</sup> Die Gesellschaft darf eigene Stammanteile nur dann erwerben, wenn frei verwendbares Eigenkapital in der Höhe der dafür nötigen Mittel vorhanden ist und der gesamte Nennwert dieser Stammanteile zehn Prozent des Stammkapitals nicht übersteigt.
 
-<sup>2</sup> Ist vor der Eintragung im Namen der Gesellschaft gehandelt worden, so haften die Handelnden persönlich und solidarisch.
+<sup>2</sup> Werden im Zusammenhang mit einer Übertragbarkeitsbeschränkung, einem Austritt oder einem Ausschluss Stammanteile erworben, so beträgt die Höchstgrenze 35 Prozent. Die über 10 Prozent des Stammkapitals hinaus erworbenen eigenen Stammanteile sind innerhalb von zwei Jahren zu veräussern oder durch Kapitalherabsetzung zu vernichten.
 
-<sup>3</sup> Wurden solche Verpflichtungen ausdrücklich im Namen der zu bildenden Gesellschaft eingegangen und innerhalb einer Frist von drei Monaten nach der Eintragung in das Handelsregister von der Gesellschaft übernommen, so werden die Handelnden befreit, und es haftet nur die Gesellschaft.
+<sup>3</sup> Ist mit den Stammanteilen, die erworben werden sollen, eine Nachschusspflicht oder eine Nebenleistungspflicht verbunden, so muss diese vor deren Erwerb aufgehoben werden.
 
-##### J. Statutenänderung
+<sup>4</sup> Im Übrigen sind für den Erwerb eigener Stammanteile durch die Gesellschaft die Vorschriften über eigene Aktien entsprechend anwendbar.
 
-###### I. Beschluss
+### Zweiter Abschnitt: Rechte und Pflichten der Gesellschafter
+
+#### A. Stammanteile
+
+##### I. Urkunde
 
 ###### Art. 784
 
-<sup>1</sup> Die Statuten können durch Gesellschaftsbeschluss mit öffentlicher Urkunde abgeändert werden.
+<sup>1</sup> Wird über Stammanteile eine Urkunde ausgestellt, so kann diese nur als Beweisurkunde oder Namenpapier errichtet werden.
 
-<sup>2</sup> Die Abänderung bedarf, wenn die Statuten nichts anderes vorschreiben, der Zustimmung einer Mehrheit von drei Vierteilen sämtlicher Mitglieder, die mindestens drei Vierteile des Stammkapitals vertreten.
+<sup>2</sup> In die Urkunde müssen dieselben Hinweise auf statutarische Rechte und Pflichten aufgenommen werden wie in die Urkunde über die Zeichnung der Stammanteile.
 
-<sup>3</sup> Gesellschaftsbeschlüsse, mit denen eine Vermehrung der Leistungen oder eine Ausdehnung der Haftung der Gesellschafter verbunden ist, können nur mit Zustimmung aller Gesellschafter gefasst werden.
-
-###### II. Eintragung
-
-###### Art. 785
-
-<sup>1</sup> Jede Statutenänderung muss in gleicher Weise wie die ursprünglichen Statuten beim Handelsregisteramt angemeldet und eingetragen werden.
-
-<sup>2</sup> Der Beschluss wird auch Dritten gegenüber unmittelbar mit der Eintragung in das Handelsregister wirksam.
-
-###### III. Erhöhung des Stammkapitals
-
-###### 1. Form
-
-###### Art. 786
-
-<sup>1</sup> Die Gesellschaft kann unter Beobachtung der für die Gründung geltenden Vorschriften das Stammkapital erhöhen. Insbesondere sind die Bestimmungen über die Sacheinlagen und die Übernahme von Vermögenswerten anwendbar.
-
-<sup>2</sup> An der Erhöhung des Stammkapitals können sich auch neue Gesellschafter beteiligen.
-
-###### 2. Bezugsrecht der Gesellschafter
-
-###### Art. 787
-
-Jeder Gesellschafter ist berechtigt, eine seinem bisherigen Anteil entsprechende Erhöhung seiner Einlage zu beanspruchen, soweit nicht die Statuten oder der Beschluss über die Erhöhung des Stammkapitals etwas anderes bestimmen.
-
-###### IV. Herabsetzung des Stammkapitals
-
-###### Art. 788
-
-<sup>1</sup> Das Stammkapital darf nicht unter 20 000 Franken und die einzelne Stammeinlage nicht unter 1000 Franken herabgesetzt werden.
-
-<sup>2</sup> Im übrigen finden die Bestimmungen über die Herabsetzung des Grundkapitals von Aktiengesellschaften entsprechende Anwendung. Die Aufforderung an die Gläubiger und die Befriedigung oder Sicherstellung der angemeldeten Forderungen hat auch dann stattzufinden, wenn eine durch Verluste entstandene Unterbilanz durch Abschreibung beseitigt werden soll.
-
-#### Zweiter Abschnitt: Rechte und Pflichten der Gesellschafter
-
-##### A. Gesellschaftsanteile
-
-###### I. Im <br>Allgemeinen
-
-###### Art. 789
-
-<sup>1</sup> Die Stammeinlage eines jeden Gesellschafters bestimmt seinen Gesellschaftsanteil.
-
-<sup>2</sup> Dieser ist, auch unter den Gesellschaftern selbst, nur nach Massgabe der folgenden Vorschriften veräusserlich und vererblich.
-
-<sup>3</sup> Wird über den Gesellschaftsanteil eine Urkunde ausgestellt, so kann sie nicht als Wertpapier, sondern nur als Beweisurkunde errichtet werden.
-
-<sup>4</sup> Eine Urkunde kann nur über den ganzen Anteil ausgestellt werden.
-
-###### II. Anteilbuch. Liste
-
-###### Art. 790
-
-<sup>1</sup> Über alle Stammeinlagen ist ein Anteilbuch zu führen, aus dem die Namen der Gesellschafter, der Betrag der einzelnen Stammeinlagen und die darauf erfolgten Leistungen sowie jeder Übergang eines Gesellschaftsanteils und jede sonstige Änderung dieser Tatsachen ersichtlich sein müssen.
-
-<sup>2</sup> Zu Beginn jedes Kalenderjahres ist dem Handelsregisteramt eine von den Geschäftsführern unterzeichnete Liste der Namen der Gesellschafter, der Stammeinlagen und der darauf erfolgten Leistungen einzureichen oder die Mitteilung zu machen, dass seit der Einreichung der letzten Liste keine Änderung vorgekommen ist.
-
-<sup>3</sup> Die dem Handelsregisteramt eingereichten Listen sind öffentlich.
-
-<sup>4</sup> Die Geschäftsführer haften für einen durch mangelhafte Führung des Anteilbuches und der Listen oder durch unrichtige Angaben verursachten Schaden persönlich und solidarisch.
-
-###### III. Übertragung
+##### II. Übertragung
 
 ###### 1. Abtretung
 
+###### a. Form
+
+###### Art. 785
+
+<sup>1</sup> Die Abtretung von Stammanteilen sowie die Verpflichtung zur Abtretung bedürfen der schriftlichen Form.
+
+<sup>2</sup> In den Abtretungsvertrag müssen dieselben Hinweise auf statutarische Rechte und Pflichten aufgenommen werden wie in die Urkunde über die Zeichnung der Stammanteile.
+
+###### b. Zustimmungserfordernisse
+
+###### Art. 786
+
+<sup>1</sup> Die Abtretung von Stammanteilen bedarf der Zustimmung der Gesellschafterversammlung. Die Gesellschafterversammlung kann die Zustimmung ohne Angabe von Gründen verweigern.
+
+<sup>2</sup> Von dieser Regelung können die Statuten abweichen, indem sie:
+
+- 1. auf das Erfordernis der Zustimmung zur Abtretung verzichten;
+- 2. die Gründe festlegen, die die Verweigerung der Zustimmung zur Abtretung rechtfertigen;
+- 3. vorsehen, dass die Zustimmung zur Abtretung verweigert werden kann, wenn die Gesellschaft dem Veräusserer die Übernahme der Stammanteile zum wirklichen Wert anbietet;
+- 4. die Abtretung ausschliessen;
+- 5. vorsehen, dass die Zustimmung zur Abtretung verweigert werden kann, wenn die Erfüllung statutarischer Nachschuss- oder Nebenleistungspflichten zweifelhaft ist und eine von der Gesellschaft geforderte Sicherheit nicht geleistet wird.
+
+<sup>3</sup> Schliessen die Statuten die Abtretung aus oder verweigert die Gesellschafterversammlung die Zustimmung zur Abtretung, so bleibt das Recht auf Austritt aus wichtigem Grund vorbehalten.
+
+###### c. Rechtsübergang
+
+###### Art. 787
+
+<sup>1</sup> Ist für die Abtretung von Stammanteilen die Zustimmung der Gesellschafterversammlung erforderlich, so wird die Abtretung erst mit dieser Zustimmung rechtswirksam.
+
+<sup>2</sup> Lehnt die Gesellschafterversammlung das Gesuch um Zustimmung zur Abtretung nicht innerhalb von sechs Monaten nach Eingang ab, so gilt die Zustimmung als erteilt.
+
+###### 2. Besondere Erwerbsarten
+
+###### Art. 788
+
+<sup>1</sup> Werden Stammanteile durch Erbgang, Erbteilung, eheliches Güterrecht oder Zwangsvollstreckung erworben, so gehen alle Rechte und Pflichten, die damit verbunden sind, ohne Zustimmung der Gesellschafterversammlung auf die erwerbende Person über.
+
+<sup>2</sup> Für die Ausübung des Stimmrechts und der damit zusammenhängenden Rechte bedarf die erwerbende Person jedoch der Anerkennung der Gesellschafterversammlung als stimmberechtigter Gesellschafter.
+
+<sup>3</sup> Die Gesellschafterversammlung kann ihr die Anerkennung nur verweigern, wenn ihr die Gesellschaft die Übernahme der Stammanteile zum wirklichen Wert im Zeitpunkt des Gesuches anbietet. Das Angebot kann auf eigene Rechnung oder auf Rechnung anderer Gesellschafter oder Dritter erfolgen. Lehnt die erwerbende Person das Angebot nicht innerhalb eines Monates nach Kenntnis des wirklichen Wertes ab, so gilt es als angenommen.
+
+<sup>4</sup> Lehnt die Gesellschafterversammlung das Gesuch um Anerkennung nicht innerhalb von sechs Monaten ab Eingang ab, so gilt die Anerkennung als erteilt.
+
+<sup>5</sup> Die Statuten können auf das Erfordernis der Anerkennung verzichten.
+
+###### 3. Bestimmung des wirklichen Werts
+
+###### Art. 789
+
+<sup>1</sup> Stellen das Gesetz oder die Statuten auf den wirklichen Wert der Stammanteile ab, so können die Parteien verlangen, dass dieser vom Gericht bestimmt wird.
+
+<sup>2</sup> Das Gericht verteilt die Kosten des Verfahrens und der Bewertung nach seinem Ermessen.
+
+###### 4. Nutzniessung
+
+###### Art. 789*a*
+
+<sup>1</sup> Für die Bestellung einer Nutzniessung an einem Stammanteil sind die Vorschriften über die Übertragung der Stammanteile entsprechend anwendbar.
+
+<sup>2</sup> Schliessen die Statuten die Abtretung aus, so ist auch die Bestellung einer Nutzniessung an den Stammanteilen ausgeschlossen.
+
+###### 5. Pfandrecht
+
+###### Art. 789*b*
+
+<sup>1</sup> Die Statuten können vorsehen, dass die Bestellung eines Pfandrechts an Stammanteilen der Zustimmung der Gesellschafterversammlung bedarf. Diese darf die Zustimmung nur verweigern, wenn ein wichtiger Grund vorliegt.
+
+<sup>2</sup> Schliessen die Statuten die Abtretung aus, so ist auch die Bestellung eines Pfandrechts an den Stammanteilen ausgeschlossen.
+
+##### III. Anteilbuch
+
+###### Art. 790
+
+<sup>1</sup> Die Gesellschaft führt über die Stammanteile ein Anteilbuch.
+
+<sup>2</sup> In das Anteilbuch sind einzutragen:
+
+- 1. die Gesellschafter mit Namen und Adresse;
+- 2. die Anzahl, der Nennwert sowie allenfalls die Kategorien der Stammanteile jedes Gesellschafters;
+- 3. die Nutzniesser mit Namen und Adresse;
+- 4. die Pfandgläubiger mit Namen und Adresse.
+
+<sup>3</sup> Gesellschafter, die nicht zur Ausübung des Stimmrechts und der damit zusammenhängenden Rechte befugt sind, müssen als Gesellschafter ohne Stimmrecht bezeichnet werden.
+
+<sup>4</sup> Den Gesellschaftern steht das Recht zu, in das Anteilbuch Einsicht zu nehmen.
+
+##### IV. Eintragung ins Handelsregister
+
 ###### Art. 791
 
-<sup>1</sup> Die Abtretung eines Gesellschaftsanteiles ist der Gesellschaft gegenüber nur dann wirksam, wenn sie ihr mitgeteilt und in das Anteilbuch eingetragen worden ist.
+<sup>1</sup> Die Gesellschafter sind mit Name, Wohnsitz und Heimatort sowie mit der Anzahl und dem Nennwert ihrer Stammanteile ins Handelsregister einzutragen.
 
-<sup>2</sup> Die Eintragung ist nur zulässig, wenn drei Vierteile sämtlicher Gesellschafter, die zugleich mindestens drei Vierteile des Stammkapitals vertreten, zugestimmt haben.
+<sup>2</sup> Die Gesellschaft muss die Eintragung anmelden.
 
-<sup>3</sup> Die Abtretung eines Gesellschaftsanteiles kann in den Statuten von weiteren Bedingungen abhängig gemacht oder gänzlich ausgeschlossen werden.
-
-<sup>4</sup> Die Abtretung eines Gesellschaftsanteiles sowie die Verpflichtung zur Abtretung bedürfen zu ihrer Gültigkeit der öffentlichen Beurkundung.
-
-###### 2. Erbgang. Eheliches Güterrecht
+##### V. Gemeinschaftliches Eigentum
 
 ###### Art. 792
 
-<sup>1</sup> Die Erwerbung eines Gesellschaftsanteiles infolge Erbganges oder ehelichen Güterrechts bedarf der Zustimmung der anderen Gesellschafter nur, wenn die Statuten dies vorschreiben.
+Steht ein Stammanteil mehreren Berechtigten ungeteilt zu, so:
 
-<sup>2</sup> Auch wenn die Statuten eine solche Zustimmung verlangen, kann die Eintragung nur dann verweigert werden, wenn der Anteil durch einen von der Gesellschaft bezeichneten Erwerber zu seinem wirklichen Wert übernommen wird.
+- 1. haben diese gemeinsam eine Person zu bezeichnen, die sie vertritt; sie können die Rechte aus dem Stammanteil nur durch diese Person ausüben;
+- 2. haften diese für Nachschusspflichten und Nebenleistungspflichten solidarisch.
 
-###### IV. Zwangsvollstreckung
+#### B. Leistung der Einlagen
 
-###### 1. Kündigung und Auflösung der Gesellschaft
+##### Art. 793
 
-###### Art. 793
+<sup>1</sup> Die Gesellschafter sind zur Leistung einer dem Ausgabebetrag ihrer Stammanteile entsprechenden Einlage verpflichtet.
 
-<sup>1</sup> Ist ein Gesellschafter in Konkurs geraten, so kann die Konkursverwaltung unter Beobachtung einer sechsmonatigen Kündigungsfrist die Auflösung der Gesellschaft verlangen. Das gleiche Recht steht dem Gläubiger eines Gesellschafters zu, der dessen Gesellschaftsanteil gepfändet hat.
+<sup>2</sup> Die Einlagen dürfen nicht zurückerstattet werden.
 
-<sup>2</sup> Führt eine solche Kündigung zur Auflösung und Liquidation der Gesellschaft, so haben die Liquidatoren den auf den betriebenen Gesellschafter entfallenden Liquidationsanteil an die Konkursverwaltung oder an das Betreibungsamt auszuhändigen.
+#### C. Haftung der Gesellschafter
 
-###### 2. Abwendung der Auflösung
+##### Art. 794
 
-###### Art. 794
+Für die Verbindlichkeiten der Gesellschaft haftet nur das Gesellschaftsvermögen.
 
-<sup>1</sup> Die Gesellschaft muss nicht aufgelöst und nicht liquidiert werden, wenn vor der Eintragung der Auflösung:
+#### D. Nachschüsse und Nebenleistungen
 
-- 1. die Konkursmasse oder der betreibende Gläubiger durch die Gesellschaft oder durch die übrigen Gesellschafter befriedigt wird, oder
-- 2. alle nicht betriebenen Gesellschafter sich damit einverstanden erklären, dass der Anteil durch die Konkursverwaltung oder durch das Betreibungsamt versteigert wird und der Ersteigerer mit allen Rechten und Pflichten eines nachträglich hinzutretenden Gesellschafters in die Gesellschaft aufgenommen wird, oder
-- 3. der Anteil des betriebenen Gesellschafters mit Zustimmung sämtlicher Gesellschafter von einem andern Gesellschafter oder von einem der Gesellschaft beitretenden Dritten übernommen wird, wobei auch das Einverständnis der Konkursverwaltung oder des Betreibungsamtes erforderlich ist, oder
-- 4. die Mehrheit der Gesellschafter, die zugleich die Mehrheit des Stammkapitals vertritt, die Ausschliessung des betriebenen Gesellschafters und dessen Abfindung mit dem wirklichen Werte seiner Stammeinlage beschliesst, wobei die Vorschriften über die Herabsetzung des Stammkapitals zu beobachten sind, wenn und soweit infolge der Leistung der Abfindung der Nennwert des Stammkapitals herabgesetzt werden muss.
+##### I. Nachschüsse
 
-<sup>2</sup> Der Übernahmebetrag oder die Abfindung sind an die Konkursverwaltung oder an das Betreibungsamt auszuhändigen.
-
-###### V. Teilung
+###### 1. Grundsatz und Betrag
 
 ###### Art. 795
 
-Die Teilung eines Gesellschaftsanteiles und die Veräusserung eines Teiles eines solchen sind statthaft, wenn die Statuten dies nicht ausschliessen und die Teile nicht unter 1000 Franken sinken. Sie bedürfen zu ihrer Gültigkeit der gleichen Zustimmung und Eintragung wie die Abtretung des ganzen Anteiles.
+<sup>1</sup> Die Statuten können die Gesellschafter zur Leistung von Nachschüssen verpflichten.
 
-###### VI. Erwerb durch einen Mitgesellschafter
+<sup>2</sup> Sehen die Statuten eine Nachschusspflicht vor, so müssen sie den Betrag der mit einem Stammanteil verbundenen Nachschusspflicht festlegen. Dieser darf das Doppelte des Nennwertes des Stammanteils nicht übersteigen.
+
+<sup>3</sup> Die Gesellschafter haften nur für die mit den eigenen Stammanteilen verbundenen Nachschüsse.
+
+###### 2. Einforderung
+
+###### Art. 795*a*
+
+<sup>1</sup> Die Nachschüsse werden durch die Geschäftsführer eingefordert.
+
+<sup>2</sup> Sie dürfen nur eingefordert werden, wenn:
+
+- 1. die Summe von Stammkapital und gesetzlichen Reserven nicht mehr gedeckt ist;
+- 2. die Gesellschaft ihre Geschäfte ohne diese zusätzlichen Mittel nicht ordnungsgemäss weiterführen kann;
+- 3. die Gesellschaft aus in den Statuten umschriebenen Gründen Eigenkapital benötigt.
+
+<sup>3</sup> Mit Eintritt des Konkurses werden ausstehende Nachschüsse fällig.
+
+###### 3. Rückzahlung
+
+###### Art. 795*b*
+
+Geleistete Nachschüsse dürfen nur dann ganz oder teilweise zurückbezahlt werden, wenn der Betrag durch frei verwendbares Eigenkapital gedeckt ist und ein zugelassener Revisionsexperte dies schriftlich bestätigt.
+
+###### 4. Herabsetzung
+
+###### Art. 795*c*
+
+<sup>1</sup> Eine statutarische Nachschusspflicht darf nur dann herabgesetzt oder aufgehoben werden, wenn das Stammkapital und die gesetzlichen Reserven voll gedeckt sind.
+
+<sup>2</sup> Die Vorschriften über die Herabsetzung des Stammkapitals sind entsprechend anwendbar.
+
+###### 5. Fortdauer
+
+###### Art. 795*d*
+
+<sup>1</sup> Für Gesellschafter, die aus der Gesellschaft ausscheiden, besteht die Nachschusspflicht unter Vorbehalt der nachfolgenden Einschränkungen während dreier Jahre weiter. Der Zeitpunkt des Ausscheidens bestimmt sich nach der Eintragung ins Handelsregister.
+
+<sup>2</sup> Ausgeschiedene Gesellschafter müssen Nachschüsse nur leisten, wenn die Gesellschaft in Konkurs fällt.
+
+<sup>3</sup> Ihre Nachschusspflicht entfällt, soweit sie von einem Rechtsnachfolger erfüllt wurde.
+
+<sup>4</sup> Die Nachschusspflicht ausgeschiedener Gesellschafter darf nicht erhöht werden.
+
+##### II. Nebenleistungen
 
 ###### Art. 796
 
-<sup>1</sup> Die Vorschriften über die Übertragung eines Gesellschaftsanteiles gelten auch für die Erwerbung durch einen Gesellschafter.
+<sup>1</sup> Die Statuten können die Gesellschafter zu Nebenleistungen verpflichten.
 
-<sup>2</sup> Erwirbt ein Gesellschafter den Anteil eines andern ganz oder zum Teil, so erhöht sich seine Stammeinlage um den entsprechenden Nennwert.
+<sup>2</sup> Sie können nur Nebenleistungspflichten vorsehen, die dem Zweck der Gesellschaft, der Erhaltung ihrer Selbstständigkeit oder der Wahrung der Zusammensetzung des Kreises der Gesellschafter dienen.
 
-###### VII. Anteile mehrerer
+<sup>3</sup> Gegenstand und Umfang wie auch andere nach den Umständen wesentliche Punkte einer mit einem Stammanteil verbundenen Nebenleistungspflicht müssen in den Statuten bestimmt werden. Für die nähere Umschreibung kann auf ein Reglement der Gesellschafterversammlung verwiesen werden.
+
+<sup>4</sup> Statutarische Verpflichtungen zur Zahlung von Geld oder zur Leistung anderer Vermögenswerte unterstehen den Bestimmungen über Nachschüsse, wenn keine angemessene Gegenleistung vorgesehen wird und die Einforderung der Deckung des Eigenkapitalbedarfs der Gesellschaft dient.
+
+##### III. Nachträgliche Einführung
 
 ###### Art. 797
 
-<sup>1</sup> Steht ein Gesellschaftsanteil mehreren Gesellschaftern ungeteilt zu, so haben sie einen gemeinsamen Vertreter zu bestellen.
+Die nachträgliche Einführung oder Erweiterung statutarischer Nachschuss- oder Nebenleistungspflichten bedarf der Zustimmung aller davon betroffenen Gesellschafter.
 
-<sup>2</sup> Solange eine Auseinandersetzung über den Gesellschaftsanteil unter ihnen nicht stattgefunden hat, haften sie der Gesellschaft für die Leistungen auf den Gesellschaftsanteil solidarisch.
+#### E. Dividenden, Zinse, <br>Tantiemen
 
-##### B. Einzahlung
-
-###### I. Pflicht und Art
+##### I. Dividenden
 
 ###### Art. 798
 
-<sup>1</sup> Die Stammeinlagen sind von den Gesellschaftern nach Verhältnis ihrer Nominalbeträge einzuzahlen, wenn die Statuten es nicht anders bestimmen. Vorbehalten bleiben die Vorschriften über die Sacheinlagen.
+<sup>1</sup> Dividenden dürfen nur aus dem Bilanzgewinn und aus hierfür gebildeten Reserven ausgerichtet werden.
 
-<sup>2</sup> Die Stammeinlagen können den Gesellschaftern weder erlassen noch gestundet werden, ausser im Falle einer Herabsetzung des Stammkapitals.
+<sup>2</sup> Die Dividende darf erst festgesetzt werden, nachdem die dem Gesetz und den Statuten entsprechenden Zuweisungen an die gesetzlichen und statutarischen Reserven abgezogen worden sind.
 
-###### II. Verzug
+<sup>3</sup> Die Dividenden sind im Verhältnis des Nennwerts der Stammanteile festzusetzen; wurden Nachschüsse geleistet, so ist deren Betrag für die Bemessung der Dividenden dem Nennwert zuzurechnen; die Statuten können eine abweichende Regelung vorsehen.
 
-###### 1. Verzugszinse. Ausschluss
+##### II. Zinsen
 
-###### Art. 799
+###### Art. 798*a*
 
-<sup>1</sup> Ein Gesellschafter, der den geforderten Betrag nicht innert der angesetzten Frist einzahlt, hat Verzugszinse und eine allfällig in den Statuten vorgesehene Konventionalstrafe zu zahlen.
+<sup>1</sup> Für das Stammkapital und geleistete Nachschüsse dürfen keine Zinsen bezahlt werden.
 
-<sup>2</sup> Wenn trotz zweimaliger Aufforderung durch eingeschriebenen Brief ein Gesellschafter die Zahlung binnen einer auf mindestens einen Monat anzusetzenden Nachfrist nicht leistet, so kann er ausgeschlossen werden. Der Ausgeschlossene bleibt für den nicht einbezahlten Betrag haftbar.
+<sup>2</sup> Die Ausrichtung von Bauzinsen ist zulässig. Die Vorschrift des Aktienrechts über Bauzinse ist entsprechend anwendbar
 
-###### 2. Verwertung des Anteiles
+##### III. Tantiemen
 
-###### Art. 800
+###### Art. 798*b*
 
-<sup>1</sup> Die Gesellschaft kann den Anteil eines derart ausgeschlossenen Gesellschafters auf dem Wege der öffentlichen Versteigerung verwerten, sofern nicht ein anderer Gesellschafter den Anteil zum wirklichen Wert übernimmt. Eine andere Verwertung ist nur mit Zustimmung aller Gesellschafter mit Inbegriff des Ausgeschlossenen zulässig.
+Die Statuten können die Ausrichtung von Tantiemen an Geschäftsführer vorsehen. Die Vorschriften des Aktienrechts über Tantiemen sind entsprechend anwendbar.
 
-<sup>2</sup> Bleibt nach Deckung der fehlenden Einzahlung ein Überschuss, so fällt er dem Ausgeschlossenen zu.
+#### F. Vorzugsstammanteile
 
-###### 3. Haftung für den Ausfall
+##### Art. 799
 
-###### Art. 801
+Für Vorzugsstammanteile sind die Vorschriften des Aktienrechts über Vorzugsaktien entsprechend anwendbar.
 
-<sup>1</sup> Ergibt sich bei der Verwertung des Anteiles des ausgeschlossenen Gesellschafters ein Ausfall, so haften für diesen gegenüber der Gesellschaft nach dem Ausgeschlossenen alle seine Rechtsvorgänger, die in den letzten fünf Jahren vor der Eintragung des Ausgeschlossenen, jedoch nicht weiter zurück als zehn Jahre vor dem Ausschluss, im Anteilbuch eingetragen waren.
+#### G. Rückerstattung von Leistungen
 
-<sup>2</sup> Die Haftung besteht in der Reihenfolge der Eintragungen mit Rückgriff gegenüber den Vorgängern. Der Vorgänger kann belangt werden, wenn sein Nachmann nicht innert Monatsfrist nach der Aufforderung bezahlt hat.
+##### Art. 800
 
-##### C. Haftung der Gesellschafter
+Für die Rückerstattung von Leistungen der Gesellschaft an Gesellschafter, Geschäftsführer sowie diesen nahe stehende Personen sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
-###### Art. 802
+#### H. Geschäftsbericht, <br>Reserven und Offenlegung
 
-<sup>1</sup> Die Gesellschafter haften nach den für die Kollektivgesellschaft geltenden Vorschriften für alle Verbindlichkeiten der Gesellschaft solidarisch, jedoch nur bis zu der Höhe des eingetragenen Stammkapitals.
+##### Art. 801
 
-<sup>2</sup> Sie werden von dieser Haftung in dem Masse befreit, als dieses Stammkapital einbezahlt worden ist. Diese Befreiung tritt nicht ein, wenn das Stammkapital durch Rückleistungen oder durch den ungerechtfertigten Bezug von Gewinnbeträgen oder von Zinsen, ausgenommen Bauzinse, vermindert worden ist.
+Für den Geschäftsbericht, für die Reserven sowie für die Offenlegung der Jahresrechnung und der Konzernrechnung sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
-<sup>3</sup> Sie sind unter sich nach Massgabe ihrer Stammeinlage zum Rückgriff berechtigt.
+#### J. Zustellung <br>des Geschäftsberichts
 
-<sup>4</sup> Wird die Gesellschaft aufgelöst, so haben die Liquidatoren oder die Konkursverwaltung die Haftungssummen der Gesellschafter festzustellen und einzufordern.
+##### Art. 801*a*
 
-##### D. Nachschüsse
+<sup>1</sup> Der Geschäftsbericht und der Revisionsbericht sind den Gesellschaftern spätestens zusammen mit der Einladung zur ordentlichen Gesellschafterversammlung zuzustellen.
 
-###### Art. 803
+<sup>2</sup> Die Gesellschafter können verlangen, dass ihnen nach der Gesellschafterversammlung die von ihr genehmigte Fassung des Geschäftsberichts zugestellt wird.
 
-<sup>1</sup> Die Statuten können die Gesellschafter über die Stammeinlagen hinaus zu Nachschüssen verpflichten. Diese dürfen nur zur Deckung von Bilanzverlusten verwendet werden und stehen nicht unter den Vorschriften über das Stammkapital.
+#### K. Auskunfts- und Einsichtsrecht
 
-<sup>2</sup> Die Bestimmungen der Statuten über die Nachschusspflicht sind nur gültig, wenn sie die Höhe, welche die Nachschüsse insgesamt erreichen dürfen, mit einem bestimmten Betrag oder im Verhältnis zum Stammkapital begrenzen.
+##### Art. 802
 
-<sup>3</sup> Die Nachschüsse werden durch Gesellschaftsbeschluss in bestimmter Höhe eingefordert und sind, sofern es nicht anders geordnet ist, von den Gesellschaftern im Verhältnis ihrer Stammeinlagen zu entrichten.
+<sup>1</sup> Jeder Gesellschafter kann von den Geschäftsführern Auskunft über alle Angelegenheiten der Gesellschaft verlangen.
 
-<sup>4</sup> Für die Erfüllung der Nachschusspflicht kommen die Bestimmungen über den Verzug bei der Einzahlung der Einlagen und die Verwertung des Anteils zur Anwendung; dagegen besteht keine Haftung der Rechtsvorgänger des Ausgeschlossenen für den Nachschuss.
+<sup>2</sup> Hat die Gesellschaft keine Revisionsstelle, so kann jeder Gesellschafter in die Bücher und Akten uneingeschränkt Einsicht nehmen. Hat sie eine Revisionsstelle, so besteht ein Recht zur Einsichtnahme nur, soweit ein berechtigtes Interesse glaubhaft gemacht wird.
 
-##### E. Anspruch auf Gewinnanteil
+<sup>3</sup> Besteht Gefahr, dass der Gesellschafter die erlangten Kenntnisse zum Schaden der Gesellschaft für gesellschaftsfremde Zwecke verwendet, so können die Geschäftsführer die Auskunft und die Einsichtnahme im erforderlichen Umfang verweigern; auf Antrag des Gesellschafters entscheidet die Gesellschafterversammlung.
 
-###### I. Im <br>Allgemeinen
+<sup>4</sup> Verweigert die Gesellschafterversammlung die Auskunft oder die Einsicht ungerechtfertigterweise, so ordnet sie das Gericht auf Antrag des Gesellschafters an.
+
+#### L. Treuepflicht und Konkurrenzverbot
+
+##### Art. 803
+
+<sup>1</sup> Die Gesellschafter sind zur Wahrung des Geschäftsgeheimnisses verpflichtet.
+
+<sup>2</sup> Sie müssen alles unterlassen, was die Interessen der Gesellschaft beeinträchtigt. Insbesondere dürfen sie nicht Geschäfte betreiben, die ihnen zum besonderen Vorteil gereichen und durch die der Zweck der Gesellschaft beeinträchtigt würde. Die Statuten können vorsehen, dass die Gesellschafter konkurrenzierende Tätigkeiten unterlassen müssen.
+
+<sup>3</sup> Die Gesellschafter dürfen Tätigkeiten ausüben, die gegen die Treuepflicht oder ein allfälliges Konkurrenzverbot verstossen, sofern alle übrigen Gesellschafter schriftlich zustimmen. Die Statuten können vorsehen, dass stattdessen die Zustimmung der Gesellschafterversammlung erforderlich ist.
+
+<sup>4</sup> Die besonderen Vorschriften über das Konkurrenzverbot von Geschäftsführern bleiben vorbehalten.
+
+### Dritter Abschnitt: Organisation der Gesellschaft
+
+#### A. Gesellschafterversammlung
+
+##### I. Aufgaben
 
 ###### Art. 804
 
-<sup>1</sup> Die Gesellschafter haben im Verhältnis der auf ihre Anteile einbezahlten Beträge Anspruch auf den nach der Jahresbilanz sich ergebenden Reingewinn unter Vorbehalt anderer statutarischer Anordnungen.
+<sup>1</sup> Oberstes Organ der Gesellschaft ist die Gesellschafterversammlung.
 
-<sup>2</sup> Zinse dürfen für das Stammkapital nicht bezahlt werden; dagegen dürfen nach den für die Aktiengesellschaft geltenden Bestimmungen Bauzinse ausgerichtet werden.
+<sup>2</sup> Der Gesellschafterversammlung stehen folgende unübertragbare Befugnisse zu:
 
-###### II. Bilanzvorschriften und Reservefonds
+- 1. die Änderung der Statuten;
+- 2. die Bestellung und die Abberufung von Geschäftsführern;
+- 3. die Bestellung und die Abberufung der Mitglieder der Revisionsstelle und des Konzernrechnungsprüfers;
+- 4. die Genehmigung des Jahresberichtes und der Konzernrechnung;
+- 5. die Genehmigung der Jahresrechnung sowie die Beschlussfassung über die Verwendung des Bilanzgewinnes, insbesondere die Festsetzung der Dividende und der Tantieme;
+- 6. die Festsetzung der Entschädigung der Geschäftsführer;
+- 7. die Entlastung der Geschäftsführer;
+- 8. die Zustimmung zur Abtretung von Stammanteilen beziehungsweise die Anerkennung als stimmberechtigter Gesellschafter;
+- 9. die Zustimmung zur Bestellung eines Pfandrechts an Stammanteilen, falls die Statuten dies vorsehen;
+- 10. die Beschlussfassung über die Ausübung statutarischer Vorhand-, Vorkaufs- oder Kaufsrechte;
+- 11. die Ermächtigung der Geschäftsführer zum Erwerb eigener Stammanteile durch die Gesellschaft oder die Genehmigung eines solchen Erwerbs;
+- 12. die nähere Regelung von Nebenleistungspflichten in einem Reglement, falls die Statuten auf ein Reglement verweisen;
+- 13. die Zustimmung zu Tätigkeiten der Geschäftsführer und der Gesellschafter, die gegen die Treuepflicht oder das Konkurrenzverbot verstossen, sofern die Statuten auf das Erfordernis der Zustimmung aller Gesellschafter verzichten;
+- 14. die Beschlussfassung darüber, ob dem Gericht beantragt werden soll, ein Gesellschafter aus wichtigem Grund auszuschliessen;
+- 15. der Ausschluss eines Gesellschafters aus in den Statuten vorgesehenen Gründen;
+- 16. die Auflösung der Gesellschaft;
+- 17. die Genehmigung von Geschäften der Geschäftsführer, für die die Statuten die Zustimmung der Gesellschafterversammlung fordern;
+- 18. die Beschlussfassung über die Gegenstände, die das Gesetz oder die Statuten der Gesellschafterversammlung vorbehalten oder die ihr die Geschäftsführer vorlegen.
+
+<sup>3</sup> Die Gesellschafterversammlung ernennt die Direktoren, die Prokuristen sowie die Handlungsbevollmächtigten. Die Statuten können diese Befugnis auch den Geschäftsführern einräumen.
+
+##### II. Einberufung und Durchführung
 
 ###### Art. 805
 
-Die für die Aktiengesellschaft geltenden Bestimmungen über die Bilanz und die Reservefonds finden auch auf die Gesellschaft mit beschränkter Haftung Anwendung.
+<sup>1</sup> Die Gesellschafterversammlung wird von den Geschäftsführern, nötigenfalls durch die Revisionsstelle, einberufen. Das Einberufungsrecht steht auch den Liquidatoren zu.
 
-###### III. Rückerstattung bezogener Gewinnanteile
+<sup>2</sup> Die ordentliche Versammlung findet alljährlich innerhalb von sechs Monaten nach Schluss des Geschäftsjahres statt. Ausserordentliche Versammlungen werden nach Massgabe der Statuten und bei Bedarf einberufen.
+
+<sup>3</sup> Die Gesellschafterversammlung ist spätestens 20 Tage vor dem Versammlungstag einzuberufen. Die Statuten können diese Frist verlängern oder bis auf zehn Tage verkürzen. Die Möglichkeit einer Universalversammlung bleibt vorbehalten.
+
+<sup>4</sup> Beschlüsse können auch schriftlich gefasst werden, sofern nicht ein Gesellschafter die mündliche Beratung verlangt.
+
+<sup>5</sup> Im Übrigen sind die Vorschriften des Aktienrechts entsprechend anwendbar für:
+
+- 1. die Einberufung;
+- 2. das Einberufungs- und Antragsrecht der Gesellschafter;
+- 3. die Verhandlungsgegenstände;
+- 4. die Anträge;
+- 5. die Universalversammlung;
+- 6. die vorbereitenden Massnahmen;
+- 7. das Protokoll;
+- 8. die Vertretung der Gesellschafter;
+- 9. die unbefugte Teilnahme.
+
+##### III. Stimmrecht
+
+###### 1. Bemessung
 
 ###### Art. 806
 
-<sup>1</sup> Der Gesellschafter oder Geschäftsführer, der ungerechtfertigterweise Gewinnbeträge bezogen hat, ist zur Rückerstattung verpflichtet.
+<sup>1</sup> Das Stimmrecht der Gesellschafter bemisst sich nach dem Nennwert ihrer Stammanteile. Die Gesellschafter haben je mindestens eine Stimme. Die Statuten können die Stimmenzahl der Besitzer mehrerer Stammanteile beschränken.
 
-<sup>2</sup> War der Gesellschafter oder der Geschäftsführer im guten Glauben, so besteht eine Pflicht zur Rückerstattung nur insoweit, als dies zur Befriedigung der Gesellschaftsgläubiger erforderlich ist.
+<sup>2</sup> Die Statuten können das Stimmrecht unabhängig vom Nennwert so festsetzen, dass auf jeden Stammanteil eine Stimme entfällt. In diesem Fall müssen die Stammanteile mit dem tiefsten Nennwert mindestens einen Zehntel des Nennwerts der übrigen Stammanteile aufweisen.
 
-<sup>3</sup> Der Anspruch auf Rückerstattung verjährt in fünf Jahren, bei gutgläubigem Bezug in zwei Jahren, vom Empfange der Zahlung an gerechnet.
+<sup>3</sup> Die Bemessung des Stimmrechts nach der Zahl der Stammanteile ist nicht anwendbar für:
 
-##### F. Erwerbung oder Pfandnahme eigener Anteile
+- 1. die Wahl der Mitglieder der Revisionsstelle;
+- 2. die Ernennung von Sachverständigen zur Prüfung der Geschäftsführung oder einzelner Teile davon;
+- 3. die Beschlussfassung über die Anhebung einer Verantwortlichkeitsklage.
+
+###### 2. Ausschliessung vom Stimmrecht
+
+###### Art. 806*a*
+
+<sup>1</sup> Bei Beschlüssen über die Entlastung der Geschäftsführer haben Personen, die in irgendeiner Weise an der Geschäftsführung teilgenommen haben, kein Stimmrecht.
+
+<sup>2</sup> Bei Beschlüssen über den Erwerb eigener Stammanteile durch die Gesellschaft hat der Gesellschafter, der die Stammanteile abtritt, kein Stimmrecht.
+
+<sup>3</sup> Bei Beschlüssen über die Zustimmung zu Tätigkeiten der Gesellschafter, die gegen die Treuepflicht oder das Konkurrenzverbot verstossen, hat die betroffene Person kein Stimmrecht.
+
+###### 3. Nutzniessung
+
+###### Art. 806*b*
+
+Im Falle der Nutzniessung an einem Stammanteil stehen das Stimmrecht und die damit zusammenhängenden Rechte dem Nutzniesser zu. Dieser wird dem Eigentümer ersatzpflichtig, wenn er bei der Ausübung seiner Rechte nicht in billiger Weise auf dessen Interessen Rücksicht nimmt.
+
+##### IV. Vetorecht
 
 ###### Art. 807
 
-<sup>1</sup> Solange die Stammeinlagen nicht voll einbezahlt sind, darf die Gesellschaft eigene Gesellschaftsanteile weder erwerben noch zu Pfand nehmen, es sei denn zur Befriedigung von Forderungen, die nicht aus der Beteiligung am Stammkapital selbst herrühren.
+<sup>1</sup> Die Statuten können Gesellschaftern ein Vetorecht gegen bestimmte Beschlüsse der Gesellschafterversammlung einräumen. Sie müssen die Beschlüsse umschreiben, für die das Vetorecht gilt.
 
-<sup>2</sup> Sind die Stammeinlagen voll einbezahlt, so darf die Gesellschaft eigene Gesellschaftsanteile erwerben, jedoch nur aus dem über das Stammkapital hinaus vorhandenen Gesellschaftsvermögen.
+<sup>2</sup> Die nachträgliche Einführung eines Vetorechts bedarf der Zustimmung aller Gesellschafter.
 
-#### Dritter Abschnitt: Organisation der Gesellschaft
+<sup>3</sup> Das Vetorecht kann nicht übertragen werden.
 
-##### A. Gesellschafterversammlung
+##### V. Beschlussfassung
 
-###### I. Gesellschaftsbeschlüsse
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 808
 
-<sup>1</sup> Oberstes Organ der Gesellschaft ist die Gesellschafterversammlung.
+Die Gesellschafterversammlung fasst ihre Beschlüsse und vollzieht ihre Wahlen mit der absoluten Mehrheit der vertretenen Stimmen, soweit das Gesetz oder die Statuten es nicht anders bestimmen.
 
-<sup>2</sup> Die Statuten können an Stelle der Beschlussfassung in der Versammlung für alle oder für einzelne Gegenstände die schriftliche Abstimmung anordnen.
+###### 2. Stichentscheid
 
-<sup>3</sup> Die Gesellschaftsbeschlüsse werden, wenn das Gesetz oder die Statuten es nicht anders vorschreiben, mit der absoluten Mehrheit der abgegebenen Stimmen gefasst. Tritt an Stelle der Versammlung die schriftliche Abstimmung, so wird die Mehrheit nach der Gesamtzahl der den Gesellschaftern zustehenden Stimmen berechnet.
+###### Art. 808*a*
 
-<sup>4</sup> Wenn es die Statuten nicht anders ordnen, bemisst sich das Stimmrecht jedes Gesellschafters nach der Höhe seiner Stammeinlage, wobei auf 1000 Franken eine Stimme entfällt. Durch die Statuten darf indessen das Stimmrecht nicht entzogen werden.
+Der Vorsitzende der Gesellschafterversammlung hat den Stichentscheid. Die Statuten können eine andere Regelung vorsehen.
 
-<sup>5</sup> Ein Gesellschafter darf sein Stimmrecht nicht ausüben, wenn über seine Entlastung abgestimmt wird.
+###### 3. Wichtige Beschlüsse
 
-<sup>6</sup> Die Anfechtung der Gesellschaftsbeschlüsse richtet sich nach den für die Aktiengesellschaft aufgestellten Vorschriften.
+###### Art. 808*b*
 
-###### II. Einberufung
+<sup>1</sup> Ein Beschluss der Gesellschafterversammlung, der mindestens zwei Drittel der vertretenen Stimmen sowie die absolute Mehrheit des gesamten Stammkapitals auf sich vereinigt, mit dem ein ausübbares Stimmrecht verbunden ist, ist erforderlich für:
+
+- 1. die Änderung des Gesellschaftszweckes;
+- 2. die Einführung von stimmrechtsprivilegierten Stammanteilen;
+- 3. die Erschwerung, den Ausschluss oder die Erleichterung der Übertragbarkeit der Stammanteile;
+- 4. die Zustimmung zur Abtretung von Stammanteilen beziehungsweise die Anerkennung als stimmberechtigter Gesellschafter;
+- 5. die Erhöhung des Stammkapitals;
+- 6. die Einschränkung oder Aufhebung des Bezugsrechtes;
+- 7. die Zustimmung zu Tätigkeiten der Geschäftsführer sowie der Gesellschafter, die gegen die Treuepflicht oder das Konkurrenzverbot verstossen;
+- 8. den Antrag an das Gericht, einen Gesellschafter aus wichtigem Grund auszuschliessen;
+- 9. den Ausschluss eines Gesellschafters aus in den Statuten vorgesehenen Gründen;
+- 10. die Verlegung des Sitzes der Gesellschaft;
+- 11. die Auflösung der Gesellschaft.
+
+<sup>2</sup> Statutenbestimmungen, die für die Fassung bestimmter Beschlüsse grössere Mehrheiten als die vom Gesetz vorgeschriebenen festlegen, können nur mit dem vorgesehenen Mehr eingeführt werden.
+
+##### VI. Anfechtung von Beschlüssen der Gesellschafterversammlung
+
+###### Art. 808*c*
+
+Für die Anfechtung der Beschlüsse der Gesellschafterversammlung sind die Vorschriften des Aktienrechts entsprechend anwendbar.
+
+#### B. Geschäftsführung und Vertretung
+
+##### I. Bezeichnung der Geschäftsführer und Organisation
 
 ###### Art. 809
 
-<sup>1</sup> Eine Gesellschafterversammlung wird durch die Geschäftsführung alljährlich innerhalb sechs Monaten nach Schluss des Geschäftsjahres einberufen, im Übrigen nach Massgabe der Statuten und so oft es im Interesse der Gesellschaft als erforderlich erscheint.
+<sup>1</sup> Alle Gesellschafter üben die Geschäftsführung gemeinsam aus. Die Statuten können die Geschäftsführung abweichend regeln.
 
-<sup>2</sup> Die Einberufung einer Gesellschafterversammlung kann auch von einem oder mehreren Gesellschaftern, die zusammen mindestens den zehnten Teil des Stammkapitals vertreten, schriftlich unter Angabe des Zweckes verlangt werden.
+<sup>2</sup> Als Geschäftsführer können nur natürliche Personen eingesetzt werden. Ist an der Gesellschaft eine juristische Person oder eine Handelsgesellschaft beteiligt, so bezeichnet sie gegebenenfalls eine natürliche Person, die diese Funktion an ihrer Stelle ausübt. Die Statuten können dafür die Zustimmung der Gesellschafterversammlung verlangen.
 
-<sup>3</sup> Entspricht die Geschäftsführung diesem Begehren nicht binnen angemessener Frist, so hat der Richter auf Antrag der Gesuchsteller die Einberufung anzuordnen.
+<sup>3</sup> Hat die Gesellschaft mehrere Geschäftsführer, so muss die Gesellschafterversammlung den Vorsitz regeln.
 
-<sup>4</sup> Die Einberufung der Versammlung sowie die Aufforderung zur schriftlichen Abstimmung erfolgt in der durch die Statuten bestimmten Form, in Ermangelung einer solchen Bestimmung durch eingeschriebenen Brief, unter Angabe der Verhandlungsgegenstände und unter Beobachtung einer Frist von mindestens fünf Tagen vor der Versammlung.
+<sup>4</sup> Hat die Gesellschaft mehrere Geschäftsführer, so entscheiden diese mit der Mehrheit der abgegebenen Stimmen. Der Vorsitzende hat den Stichentscheid. Die Statuten können eine andere Regelung der Beschlussfassung durch die Geschäftsführer vorsehen.
 
-<sup>5</sup> Sämtliche Gesellschafter können, falls kein Widerspruch erhoben wird, eine Gesellschafterversammlung ohne Einhaltung der für die Einberufung vorgeschriebenen Formvorschriften abhalten. In dieser Versammlung kann über alle in den Geschäftskreis der Gesellschafterversammlung fallenden Gegenstände gültig verhandelt und Beschluss gefasst werden, solange sämtliche Gesellschafter anwesend sind.
-
-###### III. Befugnisse
+##### II. Aufgaben der Geschäftsführer
 
 ###### Art. 810
 
-<sup>1</sup> Der Gesellschafterversammlung stehen folgende unübertragbare Befugnisse zu:
+<sup>1</sup> Die Geschäftsführer sind zuständig in allen Angelegenheiten, die nicht nach Gesetz oder Statuten der Gesellschafterversammlung zugewiesen sind.
 
-- 1. die Festsetzung und die Änderung der Statuten;
-- 2. die Bestellung und die Abberufung von Geschäftsführern;
-- 3. die Bestellung der Kontrollstelle, unter Vorbehalt der durch die Statuten den nicht geschäftsführenden Gesellschaftern zugewiesenen Kontrollrechte;
-- 4. die Abnahme der Gewinn- und Verlustrechnung und der Bilanz, sowie die Beschlussfassung über die Verwendung des Reingewinnes;
-- 5. die Entlastung der Geschäftsführer;
-- 6. die Teilung von Gesellschaftsanteilen;
-- 7. die Einforderung der in den Statuten vorgesehenen Nachschüsse;
-- 8. die Geltendmachung von Schadenersatzansprüchen, die der Gesellschaft aus der Gründung oder aus der Geschäftsführung gegen die Organe oder gegen einzelne Gesellschafter zustehen.
+<sup>2</sup> Unter Vorbehalt der nachfolgenden Bestimmungen haben die Geschäftsführer folgende unübertragbare und unentziehbare Aufgaben:
 
-<sup>2</sup> Soweit die Statuten nicht abweichende Bestimmungen treffen, ist die Gesellschafterversammlung auch zuständig zur Einforderung von Einzahlungen auf die Stammeinlagen sowie zur Bestellung von Prokuristen und von Handlungsbevollmächtigten zum Betriebe des ganzen Gewerbes.
+- 1. die Oberleitung der Gesellschaft und die Erteilung der nötigen Weisungen;
+- 2. die Festlegung der Organisation im Rahmen von Gesetz und Statuten;
+- 3. die Ausgestaltung des Rechnungswesens und der Finanzkontrolle sowie der Finanzplanung, sofern diese für die Führung der Gesellschaft notwendig ist;
+- 4. die Aufsicht über die Personen, denen Teile der Geschäftsführung übertragen sind, namentlich im Hinblick auf die Befolgung der Gesetze, Statuten, Reglemente und Weisungen;
+- 5. die Erstellung des Geschäftsberichtes (Jahresrechnung, Jahresbericht und gegebenenfalls Konzernrechnung);
+- 6. die Vorbereitung der Gesellschafterversammlung sowie die Ausführung ihrer Beschlüsse;
+- 7. die Benachrichtigung des Gerichts im Falle der Überschuldung.
 
-##### B. Geschäftsführung und <br>Vertretung
+<sup>3</sup> Wer den Vorsitz der Geschäftsführung innehat, beziehungsweise der einzige Geschäftsführer hat folgende Aufgaben:
 
-###### I. Durch die <br>Gesellschafter
+- 1. die Einberufung und Leitung der Gesellschafterversammlung;
+- 2. Bekanntmachungen gegenüber den Gesellschaftern;
+- 3. die Sicherstellung der erforderlichen Anmeldungen beim Handelsregister.
+
+##### III. Genehmigung durch die Gesellschafterversammlung
 
 ###### Art. 811
 
-<sup>1</sup> Alle Gesellschafter sind zur gemeinsamen Geschäftsführung und Vertretung berechtigt und verpflichtet, sofern nicht etwas anderes bestimmt wird.
+<sup>1</sup> Die Statuten können vorsehen, dass die Geschäftsführer der Gesellschafterversammlung:
 
-<sup>2</sup> Durch die Statuten oder durch Gesellschaftsbeschluss kann die Geschäftsführung und Vertretung der Gesellschaft einem oder mehreren Gesellschaftern übertragen werden.
+- 1. bestimmte Entscheide zur Genehmigung vorlegen müssen;
+- 2. einzelne Fragen zur Genehmigung vorlegen können.
 
-<sup>3</sup> Gesellschafter, die erst nach der Gründung hinzutreten, haben das Recht und die Pflicht zur Geschäftsführung und Vertretung nur dann, wenn sie ihnen durch besondern Gesellschaftsbeschluss übertragen werden.
+<sup>2</sup> Die Genehmigung der Gesellschafterversammlung schränkt die Haftung der Geschäftsführer nicht ein.
 
-###### II. Durch <br>andere Personen
+##### IV. Sorgfalts- und Treuepflicht; Konkurrenzverbot
 
 ###### Art. 812
 
-<sup>1</sup> Durch die Statuten oder durch Gesellschaftsbeschluss kann die Geschäftsführung und Vertretung auch Personen übertragen werden, die nicht Gesellschafter sind.
+<sup>1</sup> Die Geschäftsführer sowie Dritte, die mit der Geschäftsführung befasst sind, müssen ihre Aufgabe mit aller Sorgfalt erfüllen und die Interessen der Gesellschaft in guten Treuen wahren.
 
-<sup>2</sup> Für ihre Befugnisse und ihre Verantwortlichkeit gelten die für die geschäftsführenden Gesellschafter aufgestellten Vorschriften.
+<sup>2</sup> Sie unterstehen der gleichen Treuepflicht wie die Gesellschafter.
 
-###### III. Wohnsitz der Geschäftsführer
+<sup>3</sup> Sie dürfen keine konkurrenzierenden Tätigkeiten ausüben, es sei denn, die Statuten sehen etwas anderes vor oder alle übrigen Gesellschafter stimmen der Tätigkeit schriftlich zu. Die Statuten können vorsehen, dass stattdessen die Zustimmung durch die Gesellschafterversammlung erforderlich ist.
+
+##### V. Gleichbehandlung
 
 ###### Art. 813
 
-<sup>1</sup> Wenigstens einer der Geschäftsführer muss in der Schweiz wohnhaft sein.
+Die Geschäftsführer sowie Dritte, die mit der Geschäftsführung befasst sind, haben die Gesellschafter unter gleichen Voraussetzungen gleich zu behandeln.
 
-<sup>2</sup> Ist diese Vorschrift nicht mehr erfüllt, so hat der Handelsregisterführer der Gesellschaft eine Frist zur Wiederherstellung des gesetzmässigen Zustandes zu setzen und nach fruchtlosem Ablauf die Gesellschaft von Amtes wegen als aufgelöst zu erklären.
-
-###### IV. Umfang, <br>Beschränkung und Entziehung
+##### VI. Vertretung
 
 ###### Art. 814
 
-<sup>1</sup> Für den Umfang und die Beschränkung der Vertretungsbefugnis der Geschäftsführer gelten die Bestimmungen des Aktienrechts.
+<sup>1</sup> Jeder Geschäftsführer ist zur Vertretung der Gesellschaft berechtigt.
 
-<sup>2</sup> Die Entziehung der Geschäftsführung und Vertretung richtet sich unter den Gesellschaftern nach den für die Kollektivgesellschaft geltenden Vorschriften.
+<sup>2</sup> Die Statuten können die Vertretung abweichend regeln, jedoch muss mindestens ein Geschäftsführer zur Vertretung befugt sein. Für Einzelheiten können die Statuten auf ein Reglement verweisen.
 
-<sup>3</sup> Einem Geschäftsführer, der nicht Gesellschafter ist, kann die Geschäftsführung und Vertretung durch Gesellschaftsbeschluss jederzeit entzogen werden. Entschädigungsansprüche der Abberufenen bleiben vorbehalten.
+<sup>3</sup> Die Gesellschaft muss durch eine Person vertreten werden können, die Wohnsitz in der Schweiz hat. Dieses Erfordernis kann durch einen Geschäftsführer oder einen Direktor erfüllt werden.
 
-<sup>4</sup> Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen, die eine zur Geschäftsführung oder zur Vertretung befugte Person in Ausübung ihrer geschäftlichen Verrichtungen begeht.
+<sup>4</sup> Für den Umfang und die Beschränkung der Vertretungsbefugnis sowie für Verträge zwischen der Gesellschaft und der Person, die sie vertritt, sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
-###### V. Zeichnung. Eintragung
+<sup>5</sup> Die zur Vertretung der Gesellschaft befugten Personen haben in der Weise zu zeichnen, dass sie der Firma der Gesellschaft ihre Unterschrift beifügen.
+
+<sup>6</sup> Sie müssen ins Handelsregister eingetragen werden. Sie haben ihre Unterschrift beim Handelsregisteramt zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
+
+##### VII. Abberufung von Geschäftsführern; Entziehung der Vertretungsbefugnis
 
 ###### Art. 815
 
-<sup>1</sup> Die Geschäftsführer haben in der Weise zu zeichnen, dass sie der Firma der Gesellschaft ihre Unterschrift beifügen. Sie haben mit der Anmeldung ihre Unterschrift beim Handelsregisteramt zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen, gegebenenfalls unter Vorlegung einer beglaubigten Abschrift des Gesellschaftsbeschlusses.
+<sup>1</sup> Die Gesellschafterversammlung kann von ihr gewählte Geschäftsführer jederzeit abberufen.
 
-<sup>2</sup> Gehören der Gesellschaft zur Vertretung ermächtigte Handelsgesellschaften oder Genossenschaften an, so sind im Handelsregister die natürlichen Personen einzutragen, denen die Vertretungsbefugnis für die Gesellschaft mit beschränkter Haftung zustehen soll.
+<sup>2</sup> Jeder Gesellschafter kann dem Gericht beantragen, einem Geschäftsführer die Geschäftsführungs- und Vertretungsbefugnis zu entziehen oder zu beschränken, wenn ein wichtiger Grund vorliegt, namentlich wenn die betreffende Person ihre Pflichten grob verletzt oder die Fähigkeit zu einer guten Geschäftsführung verloren hat.
 
-###### VI. Prokura und Handlungsvollmacht
+<sup>3</sup> Die Geschäftsführer können Direktoren, Prokuristen oder Handlungsbevollmächtigte jederzeit in ihrer Funktion einstellen.
+
+<sup>4</sup> Sind diese Personen durch die Gesellschafterversammlung eingesetzt worden, so ist unverzüglich eine Gesellschafterversammlung einzuberufen.
+
+<sup>5</sup> Entschädigungsansprüche der abberufenen oder in ihren Funktionen eingestellten Personen bleiben vorbehalten.
+
+##### VIII. Nichtigkeit von Beschlüssen
 
 ###### Art. 816
 
-Die Prokura sowie eine Handlungsvollmacht zum Betriebe des ganzen Gewerbes können, soweit die Statuten nichts anderes bestimmen, nur durch Gesellschaftsbeschluss bestellt werden; dagegen ist jeder Geschäftsführer zum Widerruf der Prokura und einer solchen Handlungsvollmacht berechtigt.
+Für die Beschlüsse der Geschäftsführer gelten sinngemäss die gleichen Nichtigkeitsgründe wie für die Beschlüsse der Generalversammlung der Aktiengesellschaft.
 
-###### VII. Anzeigepflicht bei <br>Kapitalverlust und bei Überschuldung
+##### IX. Haftung
 
 ###### Art. 817
 
-<sup>1</sup> Ist das Stammkapital nicht mehr zur Hälfte gedeckt oder liegt eine Überschuldung vor, so finden die Vorschriften des Aktienrechts entsprechende Anwendung.
+Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen, die eine zur Geschäftsführung oder zur Vertretung befugte Person in Ausübung ihrer geschäftlichen Verrichtungen begeht.
 
-<sup>2</sup> Besteht eine Nachschusspflicht, so muss im Falle der Überschuldung der Richter erst benachrichtigt werden, wenn der durch die Bilanz ausgewiesene Verlust nicht innert drei Monaten durch die Gesellschafter gedeckt wird.
+#### C. Revisionsstelle
 
-###### VIII. Konkurrenzverbot
+##### Art. 818
 
-###### Art. 818
+<sup>1</sup> Für die Revisionsstelle sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
-<sup>1</sup> Ohne Zustimmung der übrigen Gesellschafter darf ein geschäftsführender Gesellschafter in dem Geschäftszweige der Gesellschaft weder für eigene noch für fremde Rechnung Geschäfte machen, noch an einer andern Unternehmung als unbeschränkt haftender Gesellschafter, als Kommanditär oder als Mitglied einer Gesellschaft mit beschränkter Haftung teilnehmen.
+<sup>2</sup> Ein Gesellschafter, der einer Nachschusspflicht unterliegt, kann eine ordentliche Revision der Jahresrechnung verlangen.
 
-<sup>2</sup> Durch die Statuten kann dieses Verbot auf alle Gesellschafter ausgedehnt werden.
+#### D. Mängel in der Organisation der Gesellschaft
 
-##### C. Kontrolle
+##### Art. 819
 
-###### Art. 819
+Bei Mängeln in der Organisation der Gesellschaft sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
-<sup>1</sup> Steht die Geschäftsführung nicht allen Gesellschaftern zu, so haben die nicht geschäftsführenden Gesellschafter die Befugnis der Kontrolle gleich den nicht geschäftsführenden Mitgliedern einer einfachen Gesellschaft.
+#### E. Kapitalverlust und Überschuldung
 
-<sup>2</sup> Die Statuten können statt dieser Kontrolle eine besondere Kontrollstelle vorsehen, der auch die Prüfung der ordnungsmässigen Führung des Anteilbuches obliegt. Für ihre Zusammensetzung und ihre Aufgaben gelten die Vorschriften des Aktienrechts. Ist eine besondere Kontrollstelle eingesetzt, so stehen jedem Gesellschafter die gleichen Kontrollrechte zu wie dem Aktionär.
+##### Art. 820
 
-#### Vierter Abschnitt: Auflösung und Ausscheiden
+<sup>1</sup> Für die Anzeigepflichten bei Kapitalverlust und Überschuldung der Gesellschaft sowie für die Eröffnung und den Aufschub des Konkurses sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
-##### A. Auflösungsgründe
+<sup>2</sup> Das Gericht kann den Konkurs auf Antrag der Geschäftsführer oder eines Gläubigers aufschieben, namentlich wenn ausstehende Nachschüsse unverzüglich einbezahlt werden und Aussicht auf Sanierung besteht.
 
-###### Art. 820
+### Vierter Abschnitt: Auflösung und Ausscheiden
 
-Die Gesellschaft mit beschränkter Haftung wird aufgelöst:
+#### A. Auflösung
 
-- 1. nach Massgabe der Statuten;
-- 2. durch einen öffentlich beurkundeten Gesellschaftsbeschluss, bei dem die Mehrheit, wenn es in den Statuten nicht anders bestimmt ist, drei Vierteile sämtlicher Mitglieder betragen muss, die mindestens drei Vierteile des Stammkapitals vertreten;
-- 3. durch die Eröffnung des Konkurses;
-- 4. durch Urteil des Richters, wenn ein Gesellschafter aus einem wichtigen Grunde die Auflösung verlangt;
-- 5. in den übrigen vom Gesetze vorgesehenen Fällen.
-
-##### B. Anmeldung beim Handelsregister
+##### I. Gründe
 
 ###### Art. 821
 
-Erfolgt die Auflösung nicht durch Konkurs, so ist sie von den Geschäftsführern zur Eintragung in das Handelsregister anzumelden.
+<sup>1</sup> Die Gesellschaft mit beschränkter Haftung wird aufgelöst:
 
-##### C. Austritt und Ausschliessung durch den <br>Richter
+- 1. wenn ein in den Statuten vorgesehener Auflösungsgrund eintritt;
+- 2. wenn die Gesellschafterversammlung dies beschliesst;
+- 3. wenn der Konkurs eröffnet wird;
+- 4. in den übrigen vom Gesetz vorgesehenen Fällen.
+
+<sup>2</sup> Beschliesst die Gesellschafterversammlung die Auflösung, so bedarf der Beschluss der öffentlichen Beurkundung.
+
+<sup>3</sup> Jeder Gesellschafter kann beim Gericht die Auflösung der Gesellschaft aus wichtigem Grund verlangen. Das Gericht kann statt auf Auflösung auf eine andere sachgemässe und den Beteiligten zumutbare Lösung erkennen, so insbesondere auf die Abfindung des klagenden Gesellschafters zum wirklichen Wert seiner Stammanteile.
+
+##### II. Folgen
+
+###### Art. 821*a*
+
+<sup>1</sup> Für die Folgen der Auflösung sind die Vorschriften des Aktienrechts entsprechend anwendbar.
+
+<sup>2</sup> Die Auflösung einer Gesellschaft muss ins Handelsregister eingetragen werden. Die Auflösung durch Urteil ist vom Gericht dem Handelsregister unverzüglich zu melden. Die Auflösung aus anderen Gründen muss die Gesellschaft beim Handelsregister anmelden.
+
+#### B. Ausscheiden von Gesellschaftern
+
+##### I. Austritt
 
 ###### Art. 822
 
-<sup>1</sup> Die Statuten können den Gesellschaftern ein Recht auf Austritt einräumen und dieses von bestimmten Bedingungen abhängig machen.
+<sup>1</sup> Ein Gesellschafter kann aus wichtigem Grund beim Gericht auf Bewilligung des Austritts klagen.
 
-<sup>2</sup> Jeder Gesellschafter kann aus wichtigen Gründen beim Richter auf Bewilligung des Austritts oder auf Auflösung der Gesellschaft klagen.
+<sup>2</sup> Die Statuten können den Gesellschaftern ein Recht auf Austritt einräumen und dieses von bestimmten Bedingungen abhängig machen.
 
-<sup>3</sup> Die Gesellschaft kann aus wichtigen Gründen beim Richter die Ausschliessung eines Gesellschafters beantragen, wenn die Mehrheit der Gesellschafter, die zugleich die Mehrheit des Stammkapitals vertreten, dieser Massnahme zustimmt.
+##### II. Anschlussaustritt
 
-<sup>4</sup> Austritt und Ausschliessung werden nur unter Beobachtung der Vorschriften über die Herabsetzung des Stammkapitals wirksam, sofern nicht der ausscheidende Gesellschafter aus weiterem, über das Stammkapital hinaus vorhandenem Vermögen abgefunden oder sein Anteil nach den Vorschriften über den Verzug bei der Einzahlungpflicht verwertet oder von einem andern Gesellschafter übernommen wird.
+###### Art. 822*a*
 
-##### D. Liquidation
+<sup>1</sup> Reicht ein Gesellschafter eine Klage auf Austritt aus wichtigem Grund ein oder erklärt ein Gesellschafter seinen Austritt gestützt auf ein statutarisches Austrittsrecht, so müssen die Geschäftsführer unverzüglich die übrigen Gesellschafter informieren.
+
+<sup>2</sup> Falls andere Gesellschafter innerhalb von drei Monaten nach Zugang dieser Mitteilung auf Austritt aus wichtigem Grund klagen oder ein statutarisches Austrittsrecht ausüben, sind alle austretenden Gesellschafter im Verhältnis des Nennwerts ihrer Stammanteile gleich zu behandeln. Wurden Nachschüsse geleistet, so ist deren Betrag dem Nennwert zuzurechnen.
+
+##### III. Ausschluss
 
 ###### Art. 823
 
-Für die Bestellung und Abberufung von Liquidatoren, für die Durchführung der Liquidation, die Löschung der Gesellschaft im Handelsregister und die Aufbewahrung der Geschäftsbücher gelten die Bestimmungen des Aktienrechts.
+<sup>1</sup> Liegt ein wichtiger Grund vor, so kann die Gesellschaft beim Gericht auf Ausschluss eines Gesellschafters klagen.
+
+<sup>2</sup> Die Statuten können vorsehen, dass die Gesellschafterversammlung Gesellschafter aus der Gesellschaft ausschliessen darf, wenn bestimmte Gründe vorliegen.
+
+<sup>3</sup> Die Vorschriften über den Anschlussaustritt sind nicht anwendbar.
+
+##### IV. Vorsorgliche Massnahme
+
+###### Art. 824
+
+In einem Verfahren betreffend das Ausscheiden eines Gesellschafters kann das Gericht auf Antrag einer Partei bestimmen, dass einzelne oder alle mitgliedschaftlichen Rechte und Pflichten der betroffenen Person ruhen.
+
+##### V. Abfindung
+
+###### 1. Anspruch und Höhe
+
+###### Art. 825
+
+<sup>1</sup> Scheidet ein Gesellschafter aus der Gesellschaft aus, so hat er Anspruch auf eine Abfindung, die dem wirklichen Wert seiner Stammanteile entspricht.
+
+<sup>2</sup> Für das Ausscheiden auf Grund eines statutarischen Austrittsrechts können die Statuten die Abfindung abweichend festlegen.
+
+###### 2. Auszahlung
+
+###### Art. 825*a*
+
+<sup>1</sup> Die Abfindung wird mit dem Ausscheiden fällig, soweit die Gesellschaft:
+
+- 1. über verwendbares Eigenkapital verfügt;
+- 2. die Stammanteile der ausscheidenden Person veräussern kann;
+- 3. ihr Stammkapital unter Beachtung der entsprechenden Vorschriften herabsetzen darf.
+
+<sup>2</sup> Ein zugelassener Revisionsexperte muss die Höhe des verwendbaren Eigenkapitals feststellen. Reicht dieses zur Auszahlung der Abfindung nicht aus, so muss er zudem zur Frage Stellung nehmen, wie weit das Stammkapital herabgesetzt werden könnte.
+
+<sup>3</sup> Für den nicht ausbezahlten Teil der Abfindung hat der ausgeschiedene Gesellschafter eine unverzinsliche nachrangige Forderung. Diese wird fällig, soweit im jährlichen Geschäftsbericht verwendbares Eigenkapital festgestellt wird.
+
+<sup>4</sup> Solange die Abfindung nicht vollständig ausbezahlt ist, kann der ausgeschiedene Gesellschafter verlangen, dass die Gesellschaft eine Revisionsstelle bezeichnet und die Jahresrechnung ordentlich revidieren lässt.
+
+#### C. Liquidation
+
+##### Art. 826
+
+<sup>1</sup> Jeder Gesellschafter hat Anspruch auf einen Anteil am Liquidationsergebnis, der dem Verhältnis der Nennwerte seiner Stammanteile zum Stammkapital entspricht. Wurden Nachschüsse geleistet und nicht zurückbezahlt, so ist deren Betrag den Stammanteilen der betreffenden Gesellschafter und dem Stammkapital zuzurechnen. Die Statuten können eine abweichende Regelung vorsehen.
+
+<sup>2</sup> Für die Auflösung der Gesellschaft mit Liquidation sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
 #### Fünfter Abschnitt: Verantwortlichkeit
 
-##### Art. 824─826[^art_824-1]
-
-[^art_824-1]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
-
 ##### Art. 827
 
-Für die Verantwortlichkeit der bei der Gesellschaftsgründung beteiligten und der mit der Geschäftsführung und der Kontrolle betrauten Personen sowie der Liquidatoren gelten die Bestimmungen des Aktienrechts.
+Für die Verantwortlichkeit der Personen, die bei der Gründung mitwirken oder mit der Geschäftsführung, der Revision oder der Liquidation befasst sind, sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
 ### Neunundzwanzigster Titel: Die Genossenschaft
 
@@ -11620,7 +12042,9 @@ Die Genossenschaft entsteht nach Aufstellung der Statuten und deren Genehmigung 
 
 <sup>1</sup> Bei der Gründung einer Genossenschaft müssen mindestens sieben Mitglieder beteiligt sein.
 
-<sup>2</sup> Sinkt in der Folge die Zahl der Genossenschafter unter diese Mindestzahl oder fehlt es der Genossenschaft an den notwendigen Organen, so kann der Richter auf Begehren eines Genossenschafters oder eines Gläubigers die Auflösung verfügen, sofern die Genossenschaft nicht binnen angemessener Frist den gesetzmässigen Zustand wiederherstellt. Nach Anbringung der Klage kann der Richter auf Antrag einer Partei vorsorgliche Massnahmen anordnen.
+<sup>2</sup> Sinkt in der Folge die Zahl der Genossenschafter unter diese Mindestzahl, so sind die Vorschriften des Aktienrechts über Mängel in der Organisation der Gesellschaft entsprechend anwendbar.[^art_831-1]
+
+[^art_831-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### II. Statuten
 
@@ -11633,8 +12057,10 @@ Die Statuten müssen Bestimmungen enthalten über:
 - 1. den Namen (die Firma) und den Sitz der Genossenschaft;
 - 2. den Zweck der Genossenschaft;
 - 3. eine allfällige Verpflichtung der Genossenschafter zu Geld- oder andern Leistungen sowie deren Art und Höhe;
-- 4. die Organe für die Verwaltung und für die Kontrolle und die Art der Ausübung der Vertretung;
+- 4. [^art_832-1] die Organe für die Verwaltung und für die Revision und die Art der Ausübung der Vertretung;
 - 5. die Form der von der Genossenschaft ausgehenden Bekanntmachungen.
+
+[^art_832-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### 2. Weitere <br>Bestimmungen
 
@@ -11663,41 +12089,31 @@ Zu ihrer Verbindlichkeit bedürfen der Aufnahme in die Statuten:
 
 <sup>4</sup> Bis zur Eintragung der Genossenschaft in das Handelsregister kann die Mitgliedschaft nur durch Unterzeichnung der Statuten begründet werden.
 
-###### IV. Eintragung in das Handelsregister
+###### IV. Eintragung ins Handelsregister
 
-###### 1. Anmeldung
+###### 1. Gesellschaft
 
-###### Art. 835
+###### Art. 835[^art_835-1]
 
-<sup>1</sup> Die Genossenschaft ist in das Handelsregister des Ortes einzutragen, an dem sie ihren Sitz hat.
+Die Gesellschaft ist ins Handelsregister des Ortes einzutragen, an dem sie ihren Sitz hat.
 
-<sup>2</sup> In der Anmeldung sind die Mitglieder der Verwaltung und die mit der Ausübung der Vertretung beauftragten Personen unter Angabe des Wohnortes und der Staatsangehörigkeit zu bezeichnen.
+[^art_835-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-<sup>3</sup> Die Anmeldung muss von mindestens zwei Mitgliedern der Verwaltung beim Handelsregisteramt unterzeichnet oder schriftlich mit beglaubigten Unterschriften eingereicht werden.
+###### 2. Zweigniederlassungen
 
-<sup>4</sup> Der Anmeldung sind die Statuten in der Urschrift oder in einer beglaubigten Ausfertigung, der Bericht über allfällige Sacheinlagen und zu übernehmende Vermögenswerte und, wenn es sich um eine Genossenschaft mit unbeschränkter oder beschränkter persönlicher Haftbarkeit oder mit Nachschusspflicht der Genossenschafter handelt, ein Verzeichnis der Genossenschafter beizulegen.
+###### Art. 836[^art_836-1]
 
-###### 2. Eintragung und Veröffentlichung
+Zweigniederlassungen sind ins Handelsregister des Ortes einzutragen, an dem sie sich befinden.
 
-###### Art. 836
+[^art_836-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-<sup>1</sup> In das Handelsregister sind ausser dem Datum und den vom Gesetze vorgeschriebenen Bestimmungen der Statuten die Namen der mit der Verwaltung und Vertretung beauftragten Personen, unter Angabe des Wohnortes und der Staatsangehörigkeit, einzutragen.
+###### 3. Verzeichnis der Genossenschafter
 
-<sup>2</sup> Zur Veröffentlichung gelangen ein Auszug, der über Firma, Sitz, Zweck, Haftungsverhältnisse und Art und Weise der Bekanntmachungen Aufschluss gibt, sowie alle eingetragenen Angaben über die Vertretung der Genossenschaft.
+###### Art. 837[^art_837-1]
 
-<sup>3</sup> Das Verzeichnis der Genossenschafter, das von Genossenschaften mit persönlicher Haftung oder Nachschusspflicht dem Handelsregisteramt einzureichen ist, steht jedermann zur Einsicht offen, wird aber nicht veröffentlicht.
+Genossenschaften, deren Statuten eine persönliche Haftung oder Nachschusspflicht vorsehen, müssen dem Handelsregisteramt ein Verzeichnis der Genossenschafter einreichen. Dieses wird nicht ins Handelsregister eingetragen, steht jedoch zur Einsicht offen.
 
-###### 3. Zweigniederlassungen
-
-###### Art. 837
-
-<sup>1</sup> Zweigniederlassungen sind unter Bezugnahme auf die Eintragung der Hauptniederlassung in das Handelsregister des Ortes einzutragen, an dem sie sich befinden.
-
-<sup>2</sup> Die Anmeldung ist von den mit der Vertretung betrauten Mitgliedern der Verwaltung einzureichen.
-
-<sup>3</sup> …[^art_837-1]
-
-[^art_837-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
+[^art_837-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### V. Erwerb der Persönlichkeit
 
@@ -11881,13 +12297,15 @@ Die Rechte, die den Genossenschaftern in den Angelegenheiten der Genossenschaft,
 
 ###### Art. 857
 
-<sup>1</sup> Die Genossenschafter können die Kontrollstelle auf zweifelhafte Ansätze aufmerksam machen und die erforderlichen Aufschlüsse verlangen.
+<sup>1</sup> Die Genossenschafter können die Revisionsstelle auf zweifelhafte Ansätze aufmerksam machen und die erforderlichen Aufschlüsse verlangen.[^art_857-1]
 
 <sup>2</sup> Eine Einsichtnahme in die Geschäftsbücher und Korrespondenzen ist nur mit ausdrücklicher Ermächtigung der Generalversammlung oder durch Beschluss der Verwaltung und unter Wahrung des Geschäftsgeheimnisses gestattet.
 
 <sup>3</sup> Der Richter kann verfügen, dass die Genossenschaft dem Genossenschafter über bestimmte, für die Ausübung des Kontrollrechts erhebliche Tatsachen durch beglaubigte Abschrift aus ihren Geschäftsbüchern oder von Korrespondenzen Auskunft zu erteilen hat. Durch diese Verfügung dürfen die Interessen der Genossenschaft nicht gefährdet werden.
 
 <sup>4</sup> Das Kontrollrecht der Genossenschafter kann weder durch die Statuten noch durch Beschlüsse eines Genossenschaftsorgans aufgehoben oder beschränkt werden.
+
+[^art_857-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### III. Allfällige Rechte auf den Reinertrag
 
@@ -12118,10 +12536,12 @@ Bestimmungen der Statuten, welche die Haftung auf bestimmte Zeit oder auf besond
 <sup>2</sup> Ihr stehen folgende unübertragbare Befugnisse zu:
 
 - 1. die Festsetzung und Änderung der Statuten;
-- 2. die Wahl der Verwaltung und der Kontrollstelle;
+- 2. [^art_879-1] Wahl der Verwaltung und der Revisionsstelle;
 - 3. die Abnahme der Betriebsrechnung und der Bilanz und gegebenenfalls die Beschlussfassung über die Verteilung des Reinertrages;
 - 4. die Entlastung der Verwaltung;
 - 5. die Beschlussfassung über die Gegenstände, die der Generalversammlung durch das Gesetz oder die Statuten vorbehalten sind.
+
+[^art_879-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### II. Urabstimmung
 
@@ -12135,11 +12555,13 @@ Bei Genossenschaften, die mehr als 300 Mitglieder zählen oder bei denen die Meh
 
 ###### Art. 881
 
-<sup>1</sup> Die Generalversammlung wird durch die Verwaltung oder ein anderes nach den Statuten dazu befugtes Organ, nötigenfalls durch die Kontrollstelle einberufen. Das Einberufungsrecht steht auch den Liquidatoren und den Vertretern der Anleihensgläubiger zu.
+<sup>1</sup> Die Generalversammlung wird durch die Verwaltung oder ein anderes nach den Statuten dazu befugtes Organ, nötigenfalls durch die Revisionsstelle einberufen.[^art_881-1] Das Einberufungsrecht steht auch den Liquidatoren und den Vertretern der Anleihensgläubiger zu.
 
 <sup>2</sup> Die Generalversammlung muss einberufen werden, wenn wenigstens der zehnte Teil der Genossenschafter oder, bei Genossenschaften von weniger als 30 Mitgliedern, mindestens drei Genossenschafter die Einberufung verlangen.
 
 <sup>3</sup> Entspricht die Verwaltung diesem Begehren nicht binnen angemessener Frist, so hat der Richter auf Antrag der Gesuchsteller die Einberufung anzuordnen.
+
+[^art_881-1]: Fassung erster Satz gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### 2. Form
 
@@ -12187,7 +12609,9 @@ Jeder Genossenschafter hat in der Generalversammlung oder in der Urabstimmung ei
 
 <sup>1</sup> Bei Beschlüssen über die Entlastung der Verwaltung haben Personen, die in irgendeiner Weise an der Geschäftsführung teilgenommen haben, kein Stimmrecht.
 
-<sup>2</sup> Dieses Verbot bezieht sich nicht auf die Mitglieder der Kontrollstelle.
+<sup>2</sup> …[^art_887-1]
+
+[^art_887-1]: Aufgehoben durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### VII. Beschlussfassung
 
@@ -12211,15 +12635,17 @@ Jeder Genossenschafter hat in der Generalversammlung oder in der Urabstimmung ei
 
 <sup>3</sup> Der Austritt darf in diesem Falle nicht von der Leistung einer Auslösungssumme abhängig gemacht werden.
 
-###### VIII. Abberufung der Verwaltung und Kontrollstelle
+###### VIII. Abberufung der Verwaltung und der Revisionsstelle
 
 ###### Art. 890
 
-<sup>1</sup> Die Generalversammlung ist berechtigt, die Mitglieder der Verwaltung und der Kontrollstelle sowie andere von ihr gewählte Bevollmächtigte und Beauftragte abzuberufen.
+<sup>1</sup> Die Generalversammlung ist berechtigt, die Mitglieder der Verwaltung und der Revisionsstelle sowie andere von ihr gewählte Bevollmächtigte und Beauftragte abzuberufen.[^art_890-1]
 
 <sup>2</sup> Auf den Antrag von wenigstens einem Zehntel der Genossenschafter kann der Richter die Abberufung verfügen, wenn wichtige Gründe vorliegen, insbesondere wenn die Abberufenen die ihnen obliegenden Pflichten vernachlässigt haben oder zu erfüllen ausserstande waren. Er hat in einem solchen Falle, soweit notwendig, eine Neuwahl durch die zuständigen Genossenschaftsorgane zu verfügen und für die Zwischenzeit die geeigneten Anordnungen zu treffen.
 
 <sup>3</sup> Entschädigungsansprüche der Abberufenen bleiben vorbehalten.
+
+[^art_890-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### IX. Anfechtung der Generalversammlungsbeschlüsse
 
@@ -12265,13 +12691,11 @@ Jeder Genossenschafter hat in der Generalversammlung oder in der Urabstimmung ei
 
 <sup>2</sup> Ist an der Genossenschaft eine juristische Person oder eine Handelsgesellschaft beteiligt, so ist sie als solche nicht als Mitglied der Verwaltung wählbar; dagegen können an ihrer Stelle ihre Vertreter gewählt werden.
 
-###### 2. Nationalität und Wohnsitz
+###### 2. …
 
-###### Art. 895
+###### Art. 895[^art_895-1]
 
-<sup>1</sup> Die Mehrheit der Mitglieder der Verwaltung muss aus Schweizerbürgern bestehen, die in der Schweiz wohnhaft sind. Mindestens einer von ihnen muss zur Vertretung der Genossenschaft berechtigt sein.
-
-<sup>2</sup> Sind diese Vorschriften nicht mehr erfüllt, so hat der Handelsregisterführer der Genossenschaft eine Frist zur Wiederherstellung des gesetzmässigen Zustandes zu setzen und nach fruchtlosem Ablauf die Genossenschaft von Amtes wegen als aufgelöst zu erklären.
+[^art_895-1]: Aufgehoben durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### II. Amtsdauer
 
@@ -12289,11 +12713,15 @@ Die Statuten können einen Teil der Pflichten und Befugnisse der Verwaltung eine
 
 ###### IV. Geschäftsführung und Vertretung
 
-###### 1. Übertragung
+###### 1. Im <br>Allgemeinen
 
-###### Art. 898
+###### Art. 898[^art_898-1]
 
-Die Statuten können die Generalversammlung oder die Verwaltung ermächtigen, die Geschäftsführung oder einzelne Zweige derselben und die Vertretung an eine oder mehrere Personen, Geschäftsführer oder Direktoren zu übertragen, die nicht Mitglieder der Genossenschaft zu sein brauchen.
+<sup>1</sup> Die Statuten können die Generalversammlung oder die Verwaltung ermächtigen, die Geschäftsführung oder einzelne Zweige derselben und die Vertretung an eine oder mehrere Personen, Geschäftsführer oder Direktoren zu übertragen, die nicht Mitglieder der Genossenschaft zu sein brauchen.
+
+<sup>2</sup> Die Genossenschaft muss durch eine Person vertreten werden können, die Wohnsitz in der Schweiz hat. Dieses Erfordernis kann durch ein Mitglied der Verwaltung, einen Geschäftsführer oder einen Direktor erfüllt werden.
+
+[^art_898-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### 2. Umfang und Beschränkung
 
@@ -12305,13 +12733,21 @@ Die Statuten können die Generalversammlung oder die Verwaltung ermächtigen, di
 
 <sup>3</sup> Die Genossenschaft haftet für den Schaden aus unerlaubten Handlungen, die eine zur Geschäftsführung oder zur Vertretung befugte Person in Ausübung ihrer geschäftlichen Verrichtungen begeht.
 
-###### 3. Zeichnung
+###### 3. Verträge zwischen der Genossenschaft und ihrem Vertreter
+
+###### Art. 899*a*[^art_899a-1]
+
+Wird die Genossenschaft beim Abschluss eines Vertrages durch diejenige Person vertreten, mit der sie den Vertrag abschliesst, so muss der Vertrag schriftlich abgefasst werden. Dieses Erfordernis gilt nicht für Verträge des laufenden Geschäfts, bei denen die Leistung der Gesellschaft den Wert von 1000 Franken nicht übersteigt.
+
+[^art_899a-1]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+
+###### 4. Zeichnung
 
 ###### Art. 900
 
 Die zur Vertretung der Genossenschaft befugten Personen haben in der Weise zu zeichnen, dass sie der Firma der Genossenschaft ihre Unterschrift beifügen.
 
-###### 4. Eintragung
+###### 5. Eintragung
 
 ###### Art. 901
 
@@ -12330,7 +12766,9 @@ Die zur Vertretung der Genossenschaft befugten Personen sind von der Verwaltung 
 - 1. die Geschäfte der Generalversammlung vorzubereiten und deren Beschlüsse auszuführen;
 - 2. die mit der Geschäftsführung und Vertretung Beauftragten im Hinblick auf die Beobachtung der Gesetze, der Statuten und allfälliger Reglemente zu überwachen und sich über den Geschäftsgang regelmässig unterrichten zu lassen.
 
-<sup>3</sup> Die Verwaltung ist dafür verantwortlich, dass ihre Protokolle und diejenigen der Generalversammlung, die notwendigen Geschäftsbücher sowie das Genossenschafterverzeichnis regelmässig geführt werden, dass die Betriebsrechnung und die Jahresbilanz nach den gesetzlichen Vorschriften aufgestellt und der Kontrollstelle zur Prüfung unterbreitet und die vorgeschriebenen Anzeigen an das Handelsregisteramt über Eintritt und Austritt der Genossenschafter gemacht werden.
+<sup>3</sup> Die Verwaltung ist dafür verantwortlich, dass ihre Protokolle und diejenigen der Generalversammlung, die notwendigen Geschäftsbücher sowie das Genossenschafterverzeichnis regelmässig geführt werden, dass die Betriebsrechnung und die Jahresbilanz nach den gesetzlichen Vorschriften aufgestellt und der Revisionsstelle zur Prüfung unterbreitet und die vorgeschriebenen Anzeigen an das Handelsregisteramt über Eintritt und Austritt der Genossenschafter gemacht werden.[^art_902-1]
+
+[^art_902-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### 2. Anzeigepflicht bei Überschuldung <br>und bei Kapitalverlust
 
@@ -12368,57 +12806,45 @@ Die zur Vertretung der Genossenschaft befugten Personen sind von der Verwaltung 
 
 <sup>3</sup> Entschädigungsansprüche der Abberufenen oder in ihren Funktionen Eingestellten bleiben vorbehalten.
 
-##### C. Kontrollstelle
+##### C. Revisionsstelle
 
-###### I. Wahl
+###### I. Im <br>Allgemeinen
 
-###### Art. 906
+###### Art. 906[^art_906-1]
 
-<sup>1</sup> Die Genossenschaft hat ihre Geschäftsführung und ihre Bilanz für jedes Geschäftsjahr durch eine Kontrollstelle prüfen zu lassen.
+<sup>1</sup> Für die Revisionsstelle sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
-<sup>2</sup> Als Kontrollstelle hat die Generalversammlung für die Dauer mindestens eines Jahres einen oder mehrere Revisoren zu wählen. Sie kann auch Ersatzmänner bezeichnen.
+<sup>2</sup> Eine ordentliche Revision der Jahresrechnung durch eine Revisionsstelle können verlangen:
 
-<sup>3</sup> Die Revisoren und Ersatzmänner brauchen nicht Mitglieder der Genossenschaft zu sein.
+- 1. 10 Prozent der Genossenschafter;
+- 2. Genossenschafter, die zusammen mindestens 10 Prozent des Anteilscheinkapitals vertreten;
+- 3. Genossenschafter, die einer persönlichen Haftung oder einer Nachschusspflicht unterliegen.
 
-<sup>4</sup> Als Kontrollstelle können auch Behörden oder juristische Personen, wie Treuhandgesellschaften oder Revisionsverbände, bezeichnet werden.
+[^art_906-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-###### II. Tätigkeit der Kontrollstelle
+###### II. Prüfung des Genossenschafterverzeichnisses
 
-###### 1. Prüfungspflicht
+###### Art. 907[^art_907-1]
 
-###### Art. 907
+Bei Genossenschaften mit persönlicher Haftung oder Nachschusspflicht der Genossenschafter hat die Revisionsstelle festzustellen, ob das Genossenschafterverzeichnis[^art_907-2] korrekt geführt wird. Verfügt die Genossenschaft über keine Revisionsstelle, so muss die Verwaltung das Genossenschafterverzeichnis[^art_907-3] durch einen zugelassenen Revisor prüfen lassen.
 
-<sup>1</sup> Die Revisoren haben insbesondere zu prüfen, ob sich die Betriebsrechnung und die Bilanz in Übereinstimmung mit den Büchern befinden, ob diese ordnungsmässig geführt sind und ob die Darstellung des Geschäftsergebnisses und der Vermögenslage nach den massgebenden Vorschriften sachlich richtig ist. Bei Genossenschaften mit persönlicher Haftung oder Nachschusspflicht der Genossenschafter haben sie auch zu prüfen, ob das Genossenschafterverzeichnis regelrecht geführt wird.
+[^art_907-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_907-2]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+[^art_907-3]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
 
-<sup>2</sup> Zu diesem Zwecke hat die Verwaltung den Revisoren die Bücher und Belege vorzulegen und auf Verlangen über das Inventar und die Grundsätze, nach denen es aufgestellt ist, sowie über einzelne bestimmte Gegenstände Aufschluss zu erteilen.
+##### D. Mängel in der Organisation
 
-###### 2. Berichterstattung
+###### Art. 908[^art_908-1]
 
-###### Art. 908
+Bei Mängeln in der Organisation der Genossenschaft sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
-<sup>1</sup> Die Revisoren haben der Generalversammlung einen schriftlichen Bericht mit Antrag vorzulegen.
-
-<sup>2</sup> Ohne Vorlegung eines solchen Berichtes kann die Generalversammlung über die Betriebsrechnung und die Bilanz nicht Beschluss fassen.
-
-<sup>3</sup> Die Revisoren haben die bei der Ausführung ihres Auftrages wahrgenommenen Mängel der Geschäftsführung oder die Verletzung gesetzlicher oder statutarischer Vorschriften dem Organe, das dem Verantwortlichen unmittelbar übergeordnet ist, und in wichtigen Fällen auch der Generalversammlung mitzuteilen.
-
-<sup>4</sup> Die Kontrollstelle ist gehalten, der ordentlichen Generalversammlung beizuwohnen.
-
-###### 3. Pflicht zur Verschwiegenheit
-
-###### Art. 909
-
-Den Revisoren ist untersagt, von den bei der Ausführung ihres Auftrages gemachten Wahrnehmungen einzelnen Genossenschaftern oder Dritten Kenntnis zu geben.
-
-###### 4. Besondere Vorschriften
-
-###### Art. 910
-
-<sup>1</sup> Die Statuten und die Generalversammlung können über die Organisation der Kontrollstelle weitergehende Bestimmungen treffen, ihre Befugnisse und Pflichten ausdehnen und insbesondere die Vornahme von Zwischenrevisionen vorsehen.
-
-<sup>2</sup> Die Statuten können neben der ordentlichen Kontrolle die periodische Revision der gesamten Geschäftsführung durch Revisionsverbände anordnen oder eine solche durch besondere Revisoren vorsehen.
+[^art_908-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 #### Sechster Abschnitt: Auflösung der Genossenschaft
+
+##### Art. 909 und 910[^art_909-1]
+
+[^art_909-1]: Aufgehoben durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ##### A. Auflösungsgründe
 
@@ -12437,7 +12863,7 @@ Die Genossenschaft wird aufgelöst:
 
 Erfolgt die Auflösung der Genossenschaft nicht durch Konkurs, so ist sie von der Verwaltung zur Eintragung in das Handelsregister anzumelden.
 
-###### C. Liquidation, Verteilung des Vermögens
+##### C. Liquidation, Verteilung des Vermögens
 
 ###### Art. 913
 
@@ -12469,11 +12895,13 @@ Erfolgt die Auflösung der Genossenschaft nicht durch Konkurs, so ist sie von de
 
 #### Siebenter Abschnitt: Verantwortlichkeit
 
-##### A. Haftung <br>gegenüber der Genossenschaft
+##### A. Haftung gegenüber der Genossenschaft
 
-###### Art. 916
+###### Art. 916[^art_916-1]
 
-Alle mit der Verwaltung, Geschäftsführung oder Kontrolle betrauten Personen sowie die Liquidatoren sind der Genossenschaft für den Schaden verantwortlich, den sie ihr durch absichtliche oder fahrlässige Verletzung der ihnen obliegenden Pflichten verursachen.
+Alle mit der Verwaltung, Geschäftsführung, Revision oder Liquidation befassten Personen sind der Genossenschaft für den Schaden verantwortlich, den sie ihr durch absichtliche oder fahrlässige Verletzung der ihnen obliegenden Pflichten verursachen.
+
+[^art_916-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ##### B. Haftung <br>gegenüber Genossenschaft, Genossenschaftern und Gläubigern
 
@@ -12549,11 +12977,14 @@ Der Eintritt in einen Genossenschaftsverband darf für die Mitglieder der eintre
 
 ##### Art. 926
 
-<sup>1</sup> Bei Genossenschaften, an denen Körperschaften des öffentlichen Rechts, wie Bund, Kanton, Bezirk oder Gemeinde, ein öffentliches Interesse besitzen, kann der Körperschaft in den Statuten der Genossenschaft das Recht eingeräumt werden, Vertreter in die Verwaltung und in die Kontrollstelle abzuordnen.
+<sup>1</sup> Bei Genossenschaften, an denen Körperschaften des öffentlichen Rechts, wie Bund, Kanton, Bezirk oder Gemeinde, ein öffentliches Interesse besitzen, kann der Körperschaft in den Statuten der Genossenschaft das Recht eingeräumt werden, Vertreter in die Verwaltung oder in die Revisionsstelle abzuordnen.[^art_926-1]
 
 <sup>2</sup> Die von einer Körperschaft des öffentlichen Rechts abgeordneten Mitglieder haben die gleichen Rechte und Pflichten wie die von der Genossenschaft gewählten.
 
-<sup>3</sup> Die Abberufung der von einer Körperschaft des öffentlichen Rechts abgeordneten Mitglieder der Verwaltung und Kontrollstelle steht nur der Körperschaft selbst zu. Diese haftet gegenüber der Genossenschaft, den Genossenschaftern und den Gläubiger für diese Mitglieder, unter Vorbehalt des Rückgriffs nach dem Rechte des Bundes und der Kantone.
+<sup>3</sup> Die Abberufung der von einer Körperschaft des öffentlichen Rechts abgeordneten Mitglieder der Verwaltung und der Revisionsstelle steht nur der Körperschaft selbst zu.[^art_926-2] Diese haftet gegenüber der Genossenschaft, den Genossenschaftern und den Gläubiger für diese Mitglieder, unter Vorbehalt des Rückgriffs nach dem Rechte des Bundes und der Kantone.
+
+[^art_926-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_926-2]: Fassung erster Satz gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ## Vierte Abteilung:[^vierte_abteilung_handelsregister_geschäf-1] <br>Handelsregister, Geschäftsfirmen und kaufmännische Buchführung
 
@@ -12571,7 +13002,7 @@ Der Eintritt in einen Genossenschaftsverband darf für die Mitglieder der eintre
 
 <sup>2</sup> Es steht den Kantonen frei, das Handelsregister bezirksweise zu führen.
 
-<sup>3</sup> Die Kantone haben die Amtsstellen, denen die Führung des Handelsregisters obliegt, und eine kantonale Aufsichtsbehörde zu bestimmen
+<sup>3</sup> Die Kantone haben die Amtsstellen, denen die Führung des Handelsregisters obliegt, und eine kantonale Aufsichtsbehörde zu bestimmen.
 
 ##### II. Haftbarkeit
 
@@ -12583,15 +13014,17 @@ Der Eintritt in einen Genossenschaftsverband darf für die Mitglieder der eintre
 
 <sup>3</sup> Wird der Schaden durch die haftbaren Beamten nicht gedeckt, so hat der Kanton den Ausfall zu tragen.
 
-##### III. Verordnung des Bundesrates
+##### III. Verordnung
 
 ###### 1. Im <br>Allgemeinen
 
 ###### Art. 929
 
-<sup>1</sup> Der Bundesrat erlässt die Vorschriften über die Einrichtung, die Führung und die Beaufsichtigung des Handelsregisters, über das Verfahren, die Gebühren und die Beschwerdeführung.
+<sup>1</sup> Der Bundesrat erlässt die Vorschriften über die Einrichtung, die Führung und die Beaufsichtigung des Handelsregisters sowie über das Verfahren, die Anmeldung zur Eintragung, die einzureichenden Belege und deren Prüfung, den Inhalt der Eintragungen, die Gebühren und die Beschwerdeführung.[^art_929-1]
 
 <sup>2</sup> Die Gebühren sollen der wirtschaftlichen Bedeutung des Unternehmens angepasst sein.
+
+[^art_929-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### 2. Bei Führung <br>des Handelsregisters mittels <br>Informatik
 
@@ -12625,7 +13058,17 @@ Das Handelsregister mit Einschluss der Anmeldungen und der Belege ist öffentlic
 
 #### B. Eintragungen
 
-##### I. Beginn der Wirksamkeit
+##### I. Anmeldung
+
+###### Art. 931*a*[^art_931a-1]
+
+<sup>1</sup> Bei juristischen Personen obliegt die Anmeldung zur Eintragung ins Handelsregister dem obersten Leitungs- oder Verwaltungsorgan. Spezialgesetzliche Vorschriften betreffend öffentlich-rechtliche Körperschaften und Anstalten bleiben vorbehalten.
+
+<sup>2</sup> Die Anmeldung muss von zwei Mitgliedern des obersten Leitungs- oder Verwaltungsorgans oder von einem Mitglied mit Einzelzeichnungsberechtigung unterzeichnet werden. Die Anmeldung ist beim Handelsregisteramt zu unterzeichnen oder mit den beglaubigten Unterschriften einzureichen.
+
+[^art_931a-1]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+
+##### II. Beginn der Wirksamkeit
 
 ###### Art. 932
 
@@ -12635,7 +13078,7 @@ Das Handelsregister mit Einschluss der Anmeldungen und der Belege ist öffentlic
 
 <sup>3</sup> Vorbehalten bleiben die besonderen gesetzlichen Vorschriften, nach denen unmittelbar mit der Eintragung auch Dritten gegenüber Rechtswirkungen verbunden sind oder Fristen zu laufen beginnen.
 
-##### II. Wirkungen
+##### III. Wirkungen
 
 ###### Art. 933
 
@@ -12643,15 +13086,17 @@ Das Handelsregister mit Einschluss der Anmeldungen und der Belege ist öffentlic
 
 <sup>2</sup> Wurde eine Tatsache, deren Eintragung vorgeschrieben ist, nicht eingetragen, so kann sie einem Dritten nur entgegengehalten werden, wenn bewiesen wird, dass sie diesem bekannt war.
 
-##### III. Eintragung einer Firma
+##### IV. Eintragung ins Handelsregister
 
 ###### 1. Recht und Pflicht
 
-###### Art. 934
+###### Art. 934[^art_934-1]
 
-<sup>1</sup> Wer ein Handels-, Fabrikations- oder ein anderes nach kaufmännischer Art geführtes Gewerbe betreibt, ist verpflichtet, seine Firma am Orte der Hauptniederlassung in das Handelsregister eintragen zu lassen.
+<sup>1</sup> Wer ein Handels-, Fabrikations- oder ein anderes nach kaufmännischer Art geführtes Gewerbe betreibt, ist verpflichtet, dieses am Ort der Hauptniederlassung ins Handelsregister eintragen zu lassen.
 
-<sup>2</sup> Wer unter einer Firma ein Geschäft betreibt, das nicht eintragspflichtig ist, hat das Recht, sie am Orte der Hauptniederlassung in das Handelsregister eintragen zu lassen.
+<sup>2</sup> Wer unter einer Firma ein Gewerbe betreibt, das nicht eingetragen werden muss, hat das Recht, dieses am Ort der Hauptniederlassung ins Handelsregister eintragen zu lassen.
+
+[^art_934-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### 2. Zweigniederlassungen
 
@@ -12667,31 +13112,60 @@ Das Handelsregister mit Einschluss der Anmeldungen und der Belege ist öffentlic
 
 Der Bundesrat erlässt die näheren Vorschriften über die Pflicht zur Eintragung in das Handelsregister.
 
-###### Identifikationsnummer
+###### 4. Identifikationsnummer
 
 ###### Art. 936*a*[^art_936a-1]
 
-<sup>1</sup> Die im Handelsregister eingetragenen Einzelfirmen, Kollektiv- und Kommanditgesellschaften, Kapitalgesellschaften, Genossenschaften, Vereine, Stiftungen und Institute des öffentlichen Rechts erhalten eine Identifikationsnummer.
+<sup>1</sup> Die im Handelsregister eingetragenen Einzelunternehmen, Kollektiv- und Kommanditgesellschaften, Kapitalgesellschaften, Genossenschaften, Vereine, Stiftungen und Institute des öffentlichen Rechts erhalten eine Identifikationsnummer.[^art_936a-2]
 
 <sup>2</sup> Die Identifikationsnummer bleibt während des Bestehens des Rechtsträgers unverändert, so insbesondere auch bei der Sitzverlegung, der Umwandlung und der Änderung des Namens oder der Firma.
 
 <sup>3</sup> Der Bundesrat erlässt Ausführungsvorschriften. Er kann vorsehen, dass die Identifikationsnummer nebst der Firma auf Briefen, Bestellscheinen und Rechnungen anzugeben ist.
 
 [^art_936a-1]: Eingefügt durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
+[^art_936a-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-##### IV. Änderungen
+##### V. Änderungen
 
 ###### Art. 937
 
 Ist eine Tatsache im Handelsregister eingetragen, so muss auch jede Änderung dieser Tatsache eingetragen werden.
 
-##### V. Löschung
+##### VI. Löschung
 
-###### Art. 938
+###### 1. Pflicht zur Löschung
 
-Wenn das Geschäft, dessen Firma eingetragen ist, zu bestehen aufhört oder auf eine andere Person übergeht, so sind die bisherigen Inhaber oder deren Erben verpflichtet, die Firma löschen zu lassen.
+###### Art. 938[^art_938-1]
 
-##### VI. Konkurs von Handelsgesellschaften und Genossenschaften
+Wenn ein im Handelsregister eingetragenes Gewerbe zu bestehen aufhört oder auf eine andere Person übergeht, so sind die bisherigen Inhaber oder deren Erben verpflichtet, die Eintragung löschen zu lassen.
+
+[^art_938-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+
+###### 2. Löschung von Amtes wegen
+
+###### Art. 938*a*[^art_938a-1]
+
+<sup>1</sup> Weist eine Gesellschaft keine Geschäftstätigkeit mehr auf und hat sie keine verwertbaren Aktiven mehr, so kann sie der Handelsregisterführer nach dreimaligem ergebnislosem Rechnungsruf im Handelsregister löschen.
+
+<sup>2</sup> Macht ein Gesellschafter beziehungsweise ein Aktionär oder Genossenschafter oder ein Gläubiger ein Interesse an der Aufrechterhaltung der Eintragung geltend, so entscheidet der Richter.
+
+<sup>3</sup> Der Bundesrat regelt die Einzelheiten.
+
+[^art_938a-1]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+
+###### 3. Organe und Vertretungsbefugnisse
+
+###### Art. 938*b*[^art_938b-1]
+
+<sup>1</sup> Scheiden im Handelsregister als Organ eingetragene Personen aus ihrem Amt aus, so muss die betroffene juristische Person unverzüglich deren Löschung verlangen.
+
+<sup>2</sup> Die ausgeschiedenen Personen können ihre Löschung auch selbst anmelden. Der Registerführer teilt der juristischen Person die Löschung unverzüglich mit.
+
+<sup>3</sup> Diese Vorschriften sind für die Löschung eingetragener Zeichnungsberechtigter ebenfalls anwendbar.
+
+[^art_938b-1]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+
+##### VII. Konkurs von Handelsgesellschaften und Genossenschaften
 
 ###### Art. 939
 
@@ -12701,7 +13175,7 @@ Wenn das Geschäft, dessen Firma eingetragen ist, zu bestehen aufhört oder auf 
 
 <sup>3</sup> Nach Schluss des Konkursverfahrens ist auf die amtliche Mitteilung des Schlusserkenntnisses hin die Gesellschaft oder Genossenschaft im Handelsregister zu löschen.
 
-##### VII. Pflichten des Registerführers
+##### VIII. Pflichten des Registerführers
 
 ###### 1. Prüfungspflicht
 
@@ -12717,15 +13191,19 @@ Wenn das Geschäft, dessen Firma eingetragen ist, zu bestehen aufhört oder auf 
 
 Der Registerführer hat die Beteiligten zur Erfüllung der Anmeldungspflicht anzuhalten und nötigenfalls die vorgeschriebenen Eintragungen von Amtes wegen vorzunehmen.
 
-###### 3. Mitteilung <br>von Mängeln an die Aufsichtsbehörde
+###### 3. Überweisung an den Richter oder an die Aufsichtsbehörde
 
 ###### Art. 941*a*[^art_941a-1]
 
-Der Registerführer teilt der Aufsichtsbehörde Mängel in der gesetzlich zwingend vorgeschriebenen Organisation der Stiftung mit.
+<sup>1</sup> Bei Mängeln in der gesetzlich zwingend vorgeschriebenen Organisation der Gesellschaft stellt der Registerführer dem Richter den Antrag, die erforderlichen Massnahmen zu ergreifen.
 
-[^art_941a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+<sup>2</sup> Bei Mängeln in der gesetzlich zwingend vorgeschriebenen Organisation der Stiftung stellt der Registerführer der Aufsichtsbehörde den Antrag, die erforderlichen Massnahmen zu ergreifen.
 
-##### VIII. Nichtbefolgung der Vorschriften
+<sup>3</sup> Sind die zwingenden Vorschriften über die Revisionsstelle im Verein verletzt, so stellt der Registerführer dem Richter den Antrag, die erforderlichen Massnahmen zu ergreifen.
+
+[^art_941a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191). Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+
+##### IX. Nichtbefolgung der Vorschriften
 
 ###### 1. Haftung für Schaden
 
@@ -12737,7 +13215,7 @@ Wer zur Anmeldung einer Eintragung in das Handelsregister verpflichtet ist und d
 
 ###### Art. 943
 
-<sup>1</sup> Wenn das Gesetz die Beteiligung zur Anmeldung einer Eintragung verpflichtet, hat die Registerbehörde von Amtes wegen gegen die Fehlbaren mit Ordnungsbussen im Betrage von 10 bis 500 Franken einzuschreiten.
+<sup>1</sup> Wenn das Gesetz die Beteiligten zur Anmeldung einer Eintragung verpflichtet, hat die Registerbehörde von Amtes wegen gegen die Fehlbaren mit Ordnungsbussen im Betrage von 10 bis 500 Franken einzuschreiten.
 
 <sup>2</sup> Die nämliche Busse ist gegen die Mitglieder der Verwaltung einer Aktiengesellschaft auszusprechen, die der Aufforderung zur Auflegung der Gewinn- und Verlustrechnung und der Bilanz beim Handelsregisteramt nicht nachkommen.
 
@@ -12753,7 +13231,7 @@ Wer zur Anmeldung einer Eintragung in das Handelsregister verpflichtet ist und d
 
 <sup>2</sup> Der Bundesrat kann Vorschriften darüber erlassen, in welchem Umfange nationale und territoriale Bezeichnungen bei der Bildung von Firmen verwendet werden dürfen.
 
-##### II. Einzelfirmen
+##### II. Einzelunternehmen
 
 ###### 1. Wesentlicher Inhalt
 
@@ -12771,11 +13249,14 @@ Wer zur Anmeldung einer Eintragung in das Handelsregister verpflichtet ist und d
 
 ###### Art. 946
 
-<sup>1</sup> Eine im Handelsregister eingetragene Einzelfirma darf von keinem andern Geschäftsinhaber an demselben Orte verwendet werden, selbst dann nicht, wenn er den gleichen Vor- und Familiennamen hat, mit dem die ältere Firma gebildet worden ist.
+<sup>1</sup> Eine im Handelsregister eingetragene Einzelfirma[^art_946-1] darf von keinem andern Geschäftsinhaber an demselben Orte verwendet werden, selbst dann nicht, wenn er den gleichen Vor- und Familiennamen hat, mit dem die ältere Firma gebildet worden ist.
 
 <sup>2</sup> Der neue Geschäftsinhaber hat in einem solchen Falle seinem Namen in der Firma einen Zusatz beizufügen, durch den diese deutlich von der älteren Firma unterschieden wird.
 
-<sup>3</sup> Gegenüber einer an einem andern Orte eingetragenen Einzelfirma bleiben die Ansprüche aus unlauterem Wettbewerb vorbehalten.
+<sup>3</sup> Gegenüber einer an einem andern Orte eingetragenen Einzelfirma[^art_946-2] bleiben die Ansprüche aus unlauterem Wettbewerb vorbehalten.
+
+[^art_946-1]: Heute: Firma.
+[^art_946-2]: Heute: Firma.
 
 ##### III. Gesellschaftsfirmen
 
@@ -12797,33 +13278,31 @@ Wer zur Anmeldung einer Eintragung in das Handelsregister verpflichtet ist und d
 
 ###### Art. 948
 
-<sup>1</sup> Wenn eine Person, deren Familienname in der Firma einer Kollektivgesellschaft Kommanditgesellschaft oder Kommanditaktiengesellschaft enthalten ist, aus der Gesellschaft ausscheidet, so darf auch mit Einwilligung dieser Person oder ihrer Erben ihr Name in der Gesellschaftsfirma nicht beibehalten werden.
+<sup>1</sup> Wenn eine Person, deren Familienname in der Firma einer Kollektivgesellschaft, Kommanditgesellschaft oder Kommanditaktiengesellschaft enthalten ist, aus der Gesellschaft ausscheidet, so darf auch mit Einwilligung dieser Person oder ihrer Erben ihr Name in der Gesellschaftsfirma nicht beibehalten werden.
 
 <sup>2</sup> Ausnahmen können bewilligt werden, wenn das Gesellschaftsverhältnis durch eine verwandtschaftliche Beziehung ausgedrückt ist, solange wenigstens unter zwei unbeschränkt haftenden Gesellschaftern noch eine Verwandtschaft oder Schwägerschaft besteht und einer von ihnen den in der Firma enthaltenen Familiennamen trägt.
 
-###### 2. Gesellschaft mit beschränkter Haftung
+###### Art. 949[^art_949-1]
 
-###### Art. 949
+[^art_949-1]: Aufgehoben durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-<sup>1</sup> Gesellschaften mit beschränkter Haftung können unter Wahrung der allgemeinen Grundsätze der Firmenbildung ihre Firma frei wählen.
+###### 2. Aktiengesellschaft, Gesellschaft mit beschränkter Haftung und Genossenschaft
 
-<sup>2</sup> In allen Fällen muss der Firma die Bezeichnung als Gesellschaft mit beschränkter Haftung beigefügt werden.
+###### Art. 950[^art_950-1]
 
-###### 3. Aktiengesellschaft und <br>Genossenschaft
+Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften können unter Wahrung der allgemeinen Grundsätze der Firmenbildung ihre Firma frei wählen. In der Firma muss die Rechtsform angegeben werden.
 
-###### Art. 950
+[^art_950-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-<sup>1</sup> Aktiengesellschaften und Genossenschaften können unter Wahrung der allgemeinen Grundsätze der Firmenbildung ihre Firma frei wählen.
+###### 3. Ausschliesslichkeit der eingetragenen Firma
 
-<sup>2</sup> Unter den gleichen Voraussetzungen dürfen sie auch Personennamen in die Firma aufnehmen, müssen ihr aber in solchen Fällen die Bezeichnung als Aktiengesellschaft oder Genossenschaft beifügen. Wird diese Bezeichnung den Personennamen vorangestellt, so darf sie nicht abgekürzt werden.
+###### Art. 951[^art_951-1]
 
-###### 4. Ausschliesslichkeit der <br>eingetragenen Firma
+<sup>1</sup> Die Vorschriften über die Ausschliesslichkeit der eingetragenen Firma von Einzelunternehmen gelten auch für die Firma der Kollektivgesellschaft, der Kommanditgesellschaft und der Kommanditaktiengesellschaft.
 
-###### Art. 951
+<sup>2</sup> Die Firmen der Aktiengesellschaften, der Gesellschaften mit beschränkter Haftung und der Genossenschaften müssen sich von allen in der Schweiz bereits eingetragenen Firmen von Gesellschaften in einer dieser Rechtsformen deutlich unterscheiden.
 
-<sup>1</sup> Die Vorschriften über die Ausschliesslichkeit der eingetragenen Einzelfirma gelten auch für die Firma der Kollektivgesellschaft, der Kommanditgesellschaft, der Kommanditaktiengesellschaft und, sofern deren Firma Personennamen enthält, für die Gesellschaft mit beschränkter Haftung.
-
-<sup>2</sup> Die Firmen der Aktiengesellschaften und Genossenschaften sowie die bei der Gesellschaft mit beschränkter Haftung ohne Personennamen gebildeten Firmen müssen sich von jeder in der Schweiz bereits eingetragenen Firma deutlich unterscheiden.
+[^art_951-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ##### IV. Zweigniederlassungen
 
@@ -12847,13 +13326,23 @@ Wer zur Anmeldung einer Eintragung in das Handelsregister verpflichtet ist und d
 
 Die bisherige Firma kann beibehalten werden, wenn der darin enthaltene Name des Geschäftsinhabers oder eines Gesellschafters von Gesetzes wegen oder durch die zuständige Behörde geändert worden ist.
 
-#### B. Überwachung
+#### B. Firmen- und Namensgebrauchspflicht
+
+##### Art. 954*a*[^art_954a-1]
+
+<sup>1</sup> In der Korrespondenz, auf Bestellscheinen und Rechnungen sowie in Bekanntmachungen muss die im Handelsregister eingetragene Firma oder der im Handelsregister eingetragene Name vollständig und unverändert angegeben werden.
+
+<sup>2</sup> Zusätzlich können Kurzbezeichnungen, Logos, Geschäftsbezeichnungen, Enseignes und ähnliche Angaben verwendet werden.
+
+[^art_954a-1]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+
+#### C. Überwachung
 
 ##### Art. 955
 
 Der Registerführer ist von Amtes wegen verpflichtet, die Beteiligten zur Beobachtung der Bestimmungen über die Firmenbildung anzuhalten.
 
-#### C. Schutz <br>der Firma
+#### D. Schutz <br>der Firma
 
 ##### Art. 956
 
@@ -15015,9 +15504,11 @@ Der Bundesrat erlässt die Vorschriften über die Einberufung der Gläubigervers
 
 ###### c. Status <br>und Bilanz
 
-###### Art. 1175
+###### Art. 1175[^art_1175-1]
 
-Ein Antrag auf Ergreifung der in Artikel 1170 genannten Massnahmen darf vom Schuldner nur eingebracht und von der Gläubigerversammlung nur in Beratung gezogen werden auf Grund eines auf den Tag der Gläubigerversammlung aufgestellten Status oder einer ordnungsgemäss errichteten und gegebenenfalls von der Kontrollstelle als richtig bescheinigten Bilanz, die auf einen höchstens sechs Monate zurückliegenden Zeitpunkt abgeschlossen ist.
+Ein Antrag auf Ergreifung der in Artikel 1170 genannten Massnahmen darf vom Schuldner nur eingebracht und von der Gläubigerversammlung nur in Beratung gezogen werden auf Grund eines auf den Tag der Gläubigerversammlung aufgestellten Status oder einer ordnungsgemäss errichteten und gegebenenfalls von der Revisionsstelle als richtig bescheinigten Bilanz, die auf einen höchstens sechs Monate zurückliegenden Zeitpunkt abgeschlossen ist.
+
+[^art_1175-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### 3. Genehmigung
 
@@ -15178,15 +15669,109 @@ Die Artikel 1 und 13 des Bundesgesetzes vom 30. September 1943[^art_2-1] über d
 
 ###### Art. 3
 
-<sup>1</sup> Die Artikel 226*f*, 226*g*, 226*h*, 226*i* und 226*k* finden auch auf Abzahlungsverträge Anwendung, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen worden sind.
+<sup>1</sup> Die Artikel 226*f*, 226*g*, 226*h*, 226*i* und 226*k*[^art_3-1] finden auch auf Abzahlungsverträge Anwendung, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen worden sind.
 
 <sup>2</sup> Auf Vorauszahlungsverträge, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen wurden, findet nur Artikel 226*k* Anwendung. Solche Verträge sind indessen innert Jahresfrist den Bestimmungen des Artikels 227*b* anzupassen, widrigenfalls sie dahinfallen und dem Käufer sein gesamtes Guthaben mit allen ihm gutgeschriebenen Zinsen und Vergünstigungen auszuzahlen ist.
+
+[^art_3-1]: Diese Art. sind heute aufgehoben.
 
 ###### D. Inkrafttreten
 
 ###### Art. 4
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
+
+##### Übergangsbestimmungen der Änderung <br>vom 16. Dezember 2005[^übergangsbestimmungen_der_änderung_vom_1-1]
+
+[^übergangsbestimmungen_der_änderung_vom_1-1]: Eingefügt durch Ziff. III des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+
+###### A. Allgemeine Regel
+
+###### Art. 1
+
+<sup>1</sup> Der Schlusstitel des Zivilgesetzbuches gilt für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
+
+<sup>2</sup> Die Bestimmungen des neuen Gesetzes werden mit seinem Inkrafttreten auf bestehende Gesellschaften anwendbar.
+
+###### B. Anpassungsfrist
+
+###### Art. 2
+
+<sup>1</sup> Gesellschaften mit beschränkter Haftung, die im Zeitpunkt des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind, jedoch den neuen Vorschriften nicht entsprechen, müssen innerhalb von zwei Jahren ihre Statuten und Reglemente den neuen Bestimmungen anpassen.
+
+<sup>2</sup> Bestimmungen der Statuten und Reglemente, die mit dem neuen Recht nicht vereinbar sind, bleiben bis zur Anpassung, längstens aber noch zwei Jahre, in Kraft.
+
+<sup>3</sup> Für Gesellschaften mit beschränkter Haftung, die im Zeitpunkt des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind, finden die Artikel 808*a* und 809 Absatz 4 zweiter Satz erst nach Ablauf der Frist zur Anpassung der Statuten Anwendung.
+
+<sup>4</sup> Aktiengesellschaften und Genossenschaften, die im Zeitpunkt des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind und deren Firma den neuen gesetzlichen Vorschriften nicht entspricht, müssen ihre Firma innerhalb von zwei Jahren den neuen Bestimmungen anpassen. Nach Ablauf dieser Frist ergänzt das Handelsregisteramt die Firma von Amtes wegen.
+
+###### C. Leistung der Einlagen
+
+###### Art. 3
+
+<sup>1</sup> Wurden in Gesellschaften mit beschränkter Haftung, die im Zeitpunkt des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind, keine dem Ausgabebetrag aller Stammanteile entsprechenden Einlagen geleistet, so müssen diese innerhalb von zwei Jahren erbracht werden.
+
+<sup>2</sup> Bis zur vollständigen Leistung der Einlagen in der Höhe des Stammkapitals haften die Gesellschafter nach Artikel 802 des Obligationenrechts in der Fassung vom 18. Dezember 1936[^art_3-2].
+
+[^art_3-2]: AS 53 185
+
+###### D. Partizipationsscheine und Genussscheine
+
+###### Art. 4
+
+<sup>1</sup> Anteile an Gesellschaften mit beschränkter Haftung, die einen Nennwert aufweisen und in den Passiven der Bilanz ausgewiesen werden, die aber kein Stimmrecht vermitteln (Partizipationsscheine), gelten nach Ablauf von zwei Jahren als Stammanteile mit gleichen Vermögensrechten, wenn sie nicht innerhalb dieser Frist durch Kapitalherabsetzung vernichtet werden. Werden die Anteile vernichtet, so muss den bisherigen Partizipanten eine Abfindung in der Höhe des wirklichen Werts ausgerichtet werden.
+
+<sup>2</sup> Die erforderlichen Beschlüsse der Gesellschafterversammlung können mit der absoluten Mehrheit der vertretenen Stimmen gefasst werden, auch wenn die Statuten etwas anderes vorsehen.
+
+<sup>3</sup> Für Anteile an Gesellschaften mit beschränkter Haftung, die nicht in den Passiven der Bilanz ausgewiesen werden, finden nach dem Inkrafttreten dieses Gesetzes die Vorschriften über die Genussscheine Anwendung, dies auch dann, wenn sie als Partizipationsscheine bezeichnet sind. Sie dürfen keinen Nennwert angeben und müssen als Genussscheine bezeichnet werden. Die Bezeichnung der Titel und die Statuten sind innerhalb von zwei Jahren anzupassen.
+
+###### E. Eigene Stammanteile
+
+###### Art. 5
+
+Haben Gesellschaften mit beschränkter Haftung vor dem Inkrafttreten dieses Gesetzes eigene Stammanteile erworben, so müssen sie diese, soweit sie 10 Prozent des Stammkapitals übersteigen, innerhalb von zwei Jahren veräussern oder durch Kapitalherabsetzung vernichten.
+
+###### F. Nachschusspflicht
+
+###### Art. 6
+
+<sup>1</sup> Statutarische Verpflichtungen zur Leistung von Nachschüssen, die vor dem Inkrafttreten dieses Gesetzes begründet wurden und die das Doppelte des Nennwerts der Stammanteile übersteigen, bleiben rechtsgültig und können nur im Verfahren nach Artikel 795*c* herabgesetzt werden.
+
+<sup>2</sup> Im Übrigen finden nach dem Inkrafttreten dieses Gesetzes die neuen Vorschriften Anwendung, so namentlich für die Einforderung der Nachschüsse.
+
+###### G. Revisionsstelle
+
+###### Art. 7
+
+Die Bestimmungen dieses Gesetzes zur Revisionsstelle gelten vom ersten Geschäftsjahr an, das mit dem Inkrafttreten dieses Gesetzes oder danach beginnt.
+
+###### H. Stimmrecht
+
+###### Art. 8
+
+<sup>1</sup> Gesellschaften mit beschränkter Haftung, die das Stimmrecht vor dem Inkrafttreten dieses Gesetzes unabhängig vom Nennwert der Stammanteile festgelegt haben, müssen die entsprechenden Bestimmungen nicht an die Anforderungen von Artikel 806 anpassen.
+
+<sup>2</sup> Bei der Ausgabe neuer Stammanteile muss Artikel 806 Absatz 2 zweiter Satz in jedem Fall beachtet werden.
+
+###### J. Anpassung statutarischer Mehrheitserfordernisse
+
+###### Art. 9
+
+Hat eine Gesellschaft mit beschränkter Haftung durch blosse Wiedergabe von Bestimmungen des alten Rechts Vorschriften in die Statuten aufgenommen, die für die Beschlussfassung der Gesellschafterversammlung qualifizierte Mehrheiten vorsehen, so kann die Gesellschafterversammlung innerhalb von zwei Jahren mit der absoluten Mehrheit der vertretenen Stimmen die Anpassung dieser Bestimmungen an das neue Recht beschliessen.
+
+###### K. Vernichtung von Aktien und Stammanteilen im Fall einer Sanierung
+
+###### Art. 10
+
+Wurde das Aktienkapital oder das Stammkapital vor dem Inkrafttreten dieses Gesetzes zum Zwecke der Sanierung auf null herabgesetzt und anschliessend wieder erhöht, so gehen die Mitgliedschaftsrechte der früheren Aktionäre oder Gesellschafter mit dem Inkrafttreten unter.
+
+###### L. Ausschliesslichkeit eingetragener Firmen
+
+###### Art. 11
+
+Die Ausschliesslichkeit von Firmen, die vor dem Inkrafttreten dieses Gesetzes im Handelsregister eingetragen wurden, beurteilt sich nach Artikel 951 des Obligationenrechts in der Fassung vom 18. Dezember 1936[^art_11-1].
+
+[^art_11-1]: AS 53 185
 
 ##### Schlussbestimmungen zum Achten Titel <br>und zum Achten Titelbis[^schlussbestimmungen_zum_achten_titel_und-1]
 
@@ -15224,9 +15809,9 @@ Art. 22a[^art_2-4]
 
 ###### Art. 3
 
-Das Schuldbetreibungs- und Konkursgesetz vom 11. April 1889[^art_3-1] wird wie folgt geändert:
+Das Schuldbetreibungs- und Konkursgesetz vom 11. April 1889[^art_3-3] wird wie folgt geändert:
 
-Art. 23 Abs. 1 Ziff. 2[^art_3-2]
+Art. 23 Abs. 1 Ziff. 2[^art_3-4]
 
 Aufgehoben
 
@@ -15242,8 +15827,8 @@ Art. 283 Abs. 1
 
 …
 
-[^art_3-1]: SR 281.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-[^art_3-2]: Dieser Art. hat heute eine neue Fassung.
+[^art_3-3]: SR 281.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+[^art_3-4]: Dieser Art. hat heute eine neue Fassung.
 
 ###### Art. 4
 
@@ -15357,13 +15942,13 @@ Das Zivilgesetzbuch[^art_2-5] wird wie folgt geändert:
 
 ###### Art. 3
 
-Das Versicherungsvertragsgesetz vom 2. April 1908[^art_3-3] wird wie folgt geändert:
+Das Versicherungsvertragsgesetz vom 2. April 1908[^art_3-5] wird wie folgt geändert:
 
 Art. 87
 
 …
 
-[^art_3-3]: SR 221.229.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+[^art_3-5]: SR 221.229.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
 ###### Änderung des Landwirtschaftsgesetzes
 
@@ -15434,7 +16019,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden Arbeitsverträge (Einzelarbeitsverträge, Normalarbeitsverträge und Gesamtarbeitsverträge) sind innert der Frist von einem Jahr seinen Vorschriften anzupassen; nach Ablauf dieser Frist sind seine Vorschriften auf alle Arbeitsverträge anwendbar.
 
-<sup>2</sup> Die im Zeitpunkt des Inkrafttretens[^art_7-1] bestehenden Personalfürsorgeeinrichtungen haben bis spätestens zum 1. Januar 1977 ihre Statuten oder Reglemente unter Beachtung der für die Änderung geltenden Formvorschriften den Artikeln 331 *a*, 331 *b* und 331*c* anzupassen; ab 1. Januar 1977 sind diese Bestimmungen auf alle Personalfürsorgeeinrichtungen anwendbar.[^art_7-2]
+<sup>2</sup> Die im Zeitpunkt des Inkrafttretens[^art_7-1] bestehenden Personalfürsorgeeinrichtungen haben bis spätestens zum 1. Januar 1977 ihre Statuten oder Reglemente unter Beachtung der für die Änderung geltenden Formvorschriften den Artikeln 331*a*, 331*b* und 331*c* anzupassen; ab 1. Januar 1977 sind diese Bestimmungen auf alle Personalfürsorgeeinrichtungen anwendbar.[^art_7-2]
 
 [^art_7-1]: . Jan. 1972
 [^art_7-2]: Fassung gemäss Ziff. I des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1977 (AS 1976 1972 1974; BBl 1976 I 1269).
@@ -15489,7 +16074,7 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 - 1. Nicht anwendbar sind die neuen Artikel 492 Absatz 3, 496 Absatz 2, 497 Absätze 3 und 4, 499, 500, 501 Absatz 4, 507 Absätze 4 und 6, 511 Absatz 1.
 - 2. Die Vorschriften der neuen Artikel 493 über die Form und 494 über das Erfordernis der Zustimmung des Ehegatten sind auf altrechtliche Bürgschaften nur anwendbar, soweit sie sich auf nachträgliche Änderungen der Bürgschaft beziehen.
 - 3. Artikel 496 Absatz 1 gilt mit der Massgabe, dass der Bürge nicht nur vor dem Hauptschuldner und vor Verwertung der Grundpfänder, sondern auch vor Verwertung der übrigen Pfandrechte belangt werden kann, sofern der Hauptschuldner mit seiner Leistung im Rückstand und erfolglos gemahnt worden oder seine Zahlungsunfähigkeit offenkundig ist.
-- 4. Für die Mitteilung des Rückstandes gemäss Artikel 505 Absatz I wird dem Gläubiger eine Frist von sechs Monaten nach Eintritt des Rückstandes, mindestens aber eine solche von drei Monaten seit dem Inkrafttreten des Gesetzes gewährt.
+- 4. Für die Mitteilung des Rückstandes gemäss Artikel 505 Absatz 1 wird dem Gläubiger eine Frist von sechs Monaten nach Eintritt des Rückstandes, mindestens aber eine solche von drei Monaten seit dem Inkrafttreten des Gesetzes gewährt.
 - 5. Die Bestimmung des Artikels 505 Absatz 2 findet nur Anwendung auf Konkurse, die mindestens drei Monate nach Inkrafttreten des Gesetzes eröffnet, sowie auf Nachlassstundungen, die mindestens drei Monate nach Inkrafttreten des Gesetzes bewilligt worden sind.
 - 6. Die in Artikel 509 Absatz 3 genannte Frist beginnt für altrechtliche Bürgschaften erst mit dem Inkrafttreten des Gesetzes zu laufen.
 
@@ -15530,9 +16115,10 @@ Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-5] finden auch A
 
 ###### Art. 3
 
-Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften vor dem Inkrafttreten dieses Gesetzes Vermögensteile zur Gründung und Unterstützung von Wohlfahrtseinrichtungen für Angestellte und Arbeiter sowie für Genossenschafter erkennbar gewidmet, so haben sie diese Fonds binnen fünf Jahren den Bestimmungen der Artikel 673[^art_3-4] und 862 anzupassen.
+Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften vor dem Inkrafttreten dieses Gesetzes Vermögensteile zur Gründung und Unterstützung von Wohlfahrtseinrichtungen für Angestellte und Arbeiter sowie für Genossenschafter erkennbar gewidmet, so haben sie diese Fonds binnen fünf Jahren den Bestimmungen der Artikel 673[^art_3-6] und 862[^art_3-7] anzupassen.
 
-[^art_3-4]: Dieser Art. hat heute eine neue Fassung.
+[^art_3-6]: Dieser Art. hat heute eine neue Fassung.
+[^art_3-7]: Dieser Art. hat heute eine neue Fassung.
 
 ###### Art. 4[^art_4-4]
 
@@ -15793,7 +16379,7 @@ Art. 42 Abs. 1 Bst. a[^art_7-13]
 [^art_7-6]: Dieser Bst. ist heute aufgehoben.
 [^art_7-7]: Dieser Bst. ist heute aufgehoben.
 [^art_7-8]: Dieser Abs. hat heute eine neue Fassung.
-[^art_7-9]: Diese Bst. sind heute aufgehoben.
+[^art_7-9]: Diese Bst. haben heute eine neue Fassung.
 [^art_7-10]: SR 642.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 [^art_7-11]: [AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363 Anhang Ziff. 2, 1993 3204, 1995 1328 Anhang Ziff. 2 3517 Ziff. I 12 5679, 2000 2355 Anhang Ziff. 28, 2003 232, 2004 1677 Anhang Ziff. 4 2617 Anhang Ziff. 12. AS 2005 5269 Anhang Ziff. I 3]
 [^art_7-12]: Abs. 4 hat heute eine neue Fassung.
