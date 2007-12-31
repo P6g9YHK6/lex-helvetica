@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20080101/fr"
+version_date: "2008-01-01"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 8 août 2006)
+du 18 avril 1999 (Etat le 1er janvier 2008)
 
 ## Préambule
 
@@ -68,6 +68,12 @@ Les langues nationales sont l’allemand, le français, l’italien et le romanc
 <sup>3</sup> Les organes de l’Etat et les particuliers doivent agir de manière conforme aux règles de la bonne foi.
 
 <sup>4</sup> La Confédération et les cantons respectent le droit international.
+
+### Art. 5*a*[^art_5asubsidiarit-1] Subsidiarité
+
+L’attribution et l’accomplissement des tâches étatiques se fondent sur le principe de subsidiarité.
+
+[^art_5asubsidiarit-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 ### Art. 6 Responsabilité individuelle et sociale
 
@@ -347,11 +353,27 @@ Toute personne a droit à ce que sa cause soit jugée par une autorité judiciai
 
 <sup>1</sup> La Confédération accomplit les tâches que lui attribue la Constitution.
 
-<sup>2</sup> Elle assume les tâches qui doivent être réglées de manière uniforme.
+<sup>2</sup> …[^art_42t-1]
+
+[^art_42t-1]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 43 Tâches des cantons
 
 Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leurs compétences.
+
+##### Art. 43*a*[^art_43aprincipes-1] Principes applicables lors de l’attribution et <br>de l’accomplissement des tâches étatiques
+
+<sup>1</sup> La Confédération n’assume que les tâches qui excèdent les possibilités des cantons ou qui nécessitent une réglementation uniforme par la Confédération.
+
+<sup>2</sup> Toute collectivité bénéficiant d’une prestation de l’Etat prend en charge les coûts de cette prestation.
+
+<sup>3</sup> Toute collectivité qui prend en charge les coûts d’une prestation de l’Etat décide de cette prestation.
+
+<sup>4</sup> Les prestations de base doivent être accessibles à tous dans une mesure comparable.
+
+<sup>5</sup> Les tâches de l’Etat doivent être accomplies de manière rationnelle et adéquate.
+
+[^art_43aprincipes-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 #### Section 2: Collaboration entre la Confédération et les cantons
 
@@ -373,13 +395,20 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>1</sup> Les cantons mettent en œuvre le droit fédéral conformément à la Constitution et à la loi.
 
-<sup>2</sup> La Confédération laisse aux cantons une marge de manœuvre aussi large que possible et tient compte de leurs particularités.
+<sup>2</sup> La Confédération et les cantons peuvent convenir d’objectifs que les cantons réalisent lors de la mise en œuvre du droit fédéral; à cette fin, ils mettent en place des programmes soutenus financièrement par la Confédération.[^art_46mise-1]
 
-<sup>3</sup> La Confédération tient compte de la charge financière qu’entraîne la mise en œuvre du droit fédéral; elle laisse aux cantons des sources de financement suffisantes et opère une péréquation financière équitable.
+<sup>3</sup> La Confédération laisse aux cantons une marge de manœuvre aussi large que possible en tenant compte de leurs particularités.[^art_46mise-2]
+
+[^art_46mise-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_46mise-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 47 Autonomie des cantons
 
-La Confédération respecte l’autonomie des cantons.
+<sup>1</sup> La Confédération respecte l’autonomie des cantons.
+
+<sup>2</sup> Elle laisse aux cantons suffisamment de tâches propres et respecte leur autonomie d’organisation. Elle leur laisse des sources de financement suffisantes et contribue à ce qu’ils disposent des moyens financiers nécessaires pour accomplir leurs tâches.[^art_47autonomie-1]
+
+[^art_47autonomie-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 48 Conventions intercantonales
 
@@ -388,6 +417,16 @@ La Confédération respecte l’autonomie des cantons.
 <sup>2</sup> La Confédération peut y participer dans les limites de ses compétences.
 
 <sup>3</sup> Les conventions intercantonales ne doivent être contraires ni au droit et aux intérêts de la Confédération, ni au droit des autres cantons. Elles doivent être portées à la connaissance de la Confédération.
+
+<sup>4</sup> Les cantons peuvent, par une convention, habiliter un organe intercantonal à édicter pour sa mise en œuvre des dispositions contenant des règles de droit, à condition que cette convention:
+
+- a. soit adoptée selon la procédure applicable aux lois;
+- b. fixe les grandes lignes de ces dispositions.[^art_48conventions-1]
+
+<sup>5</sup> Les cantons respectent le droit intercantonal.[^art_48conventions-2]
+
+[^art_48conventions-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_48conventions-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 48*a*[^art_48ad-1] Déclaration de force obligatoire générale et <br>obligation d’adhérer à des conventions
 
@@ -405,12 +444,11 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>2</sup> La déclaration de force obligatoire générale prend la forme d’un arrêté fédéral.
 
-<sup>3</sup> La loi fixe les conditions requises pour la déclaration de force obligatoire générale et l’obligation d’adhérer à des conventions et règle la procédure.[^art_48ad-4]
+<sup>3</sup> La loi définit les conditions requises pour la déclaration de force obligatoire générale et l’obligation d’adhérer à des conventions et arrête la procédure.
 
-[^art_48ad-1]: Accepté en votation populaire du 28 nov. 2004 (AF du 3 oct. 2003, ACF du 26 janv. 2005 – FF 2002 2155, 2003 6035, 2005 883). Cet art., à l’exception des al. 1 let. b et c et 3, n’est pas encore en vigueur.
+[^art_48ad-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 [^art_48ad-2]: Acceptée en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 [^art_48ad-3]: Acceptée en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_48ad-4]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 49 Primauté et respect du droit fédéral
 
@@ -494,7 +532,9 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>2</sup> L’armée contribue à prévenir la guerre et à maintenir la paix; elle assure la défense du pays et de sa population. Elle apporte son soutien aux autorités civiles lorsqu’elles doivent faire face à une grave menace pesant sur la sécurité intérieure ou à d’autres situations d’exception. La loi peut prévoir d’autres tâches.
 
-<sup>3</sup> La mise sur pied de l’armée relève de la compétence de la Confédération. Les cantons peuvent engager leurs formations pour maintenir l’ordre public sur leur territoire lorsque les moyens dont disposent les autorités civiles ne suffisent plus à écarter une grave menace pesant sur la sécurité intérieure.
+<sup>3</sup> La mise sur pied de l’armée relève de la compétence de la Confédération.[^art_58arm-1]
+
+[^art_58arm-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 59 Service militaire et service de remplacement
 
@@ -512,9 +552,11 @@ La Confédération respecte l’autonomie des cantons.
 
 <sup>1</sup> La législation militaire ainsi que l’organisation, l’instruction et l’équipement de l’armée relèvent de la compétence de la Confédération.
 
-<sup>2</sup> La création de formations cantonales, la nomination et la promotion des officiers de ces formations ainsi que la fourniture d’une partie de l’habillement et de l’équipement relèvent de la compétence des cantons dans les limites fixées par le droit fédéral.
+<sup>2</sup> …[^art_60organisation-1]
 
 <sup>3</sup> La Confédération peut reprendre les installations militaires des cantons moyennant une juste indemnité.
+
+[^art_60organisation-1]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 61 Protection civile
 
@@ -540,25 +582,26 @@ La Confédération respecte l’autonomie des cantons.
 
 [^art_61aespace-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
-##### Art. 62 Instruction publique
+##### Art. 62 Instruction publique[^art_62instruction-1]*
 
 <sup>1</sup> L’instruction publique est du ressort des cantons.
 
-<sup>2</sup> Les cantons pourvoient à un enseignement de base suffisant ouvert à tous les enfants. Cet enseignement est obligatoire et placé sous la direction ou la surveillance des autorités publiques. Il est gratuit dans les écoles publiques.[^art_62instruction-1]
+<sup>2</sup> Les cantons pourvoient à un enseignement de base suffisant ouvert à tous les enfants. Cet enseignement est obligatoire et placé sous la direction ou la surveillance des autorités publiques. Il est gratuit dans les écoles publiques.[^art_62instruction-2]
 
-<sup>3</sup> …[^art_62instruction-2]
+<sup>3</sup> Les cantons pourvoient à une formation spéciale suffisante pour les enfants et adolescents handicapés, au plus tard jusqu’à leur 20e anniversaire.[^art_62instruction-3]
 
-<sup>4</sup> Si les efforts de coordination n’aboutissent pas à une harmonisation de l’instruction publique concernant la scolarité obligatoire, l’âge de l’entrée à l’école, la durée et les objectifs des niveaux d’enseignement et le passage de l’un à l’autre, ainsi que la reconnaissance des diplômes, la Confédération légifère dans la mesure nécessaire.[^art_62instruction-3]
+<sup>4</sup> Si les efforts de coordination n’aboutissent pas à une harmonisation de l’instruction publique concernant la scolarité obligatoire, l’âge de l’entrée à l’école, la durée et les objectifs des niveaux d’enseignement et le passage de l’un à l’autre, ainsi que la reconnaissance des diplômes, la Confédération légifère dans la mesure nécessaire.[^art_62instruction-4]
 
-<sup>5</sup> La Confédération règle le début de l’année scolaire.[^art_62instruction-4]
+<sup>5</sup> La Confédération règle le début de l’année scolaire.[^art_62instruction-5]
 
-<sup>6</sup> Les cantons sont associés à la préparation des actes de la Confédération qui affectent leurs compétences; leur avis revêt un poids particulier.[^art_62instruction-5]
+<sup>6</sup> Les cantons sont associés à la préparation des actes de la Confédération qui affectent leurs compétences; leur avis revêt un poids particulier.[^art_62instruction-6]
 
-[^art_62instruction-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_62instruction-2]: Cet al. introduit par la modification du 3. oct. 2003 (FF 2003 6035, 2005 883) n’est pas encore en vigueur.
-[^art_62instruction-3]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_62instruction-1]: * avec disposition transitoire
+[^art_62instruction-2]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_62instruction-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 [^art_62instruction-4]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 [^art_62instruction-5]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_62instruction-6]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 63[^art_63formation-1] Formation professionnelle
 
@@ -694,6 +737,16 @@ La Confédération et les cantons œuvrent à l’établissement d’un équilib
 
 <sup>3</sup> Dans l’accomplissement de leurs tâches, la Confédération et les cantons prennent en considération les impératifs de l’aménagement du territoire.
 
+##### Art. 75*a*[^art_75amensuration-1] Mensuration
+
+<sup>1</sup> La mensuration nationale relève de la compétence de la Confédération.
+
+<sup>2</sup> La Confédération légifère sur la mensuration officielle.
+
+<sup>3</sup> Elle peut légiférer sur l’harmonisation des informations foncières officielles.
+
+[^art_75amensuration-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+
 ##### Art. 76 Eaux
 
 <sup>1</sup> Dans les limites de ses compétences, la Confédération pourvoit à l’utilisation rationnelle des ressources en eau, à leur protection et à la lutte contre l’action dommageable de l’eau.
@@ -761,13 +814,17 @@ La Confédération peut, dans l’intérêt du pays ou d’une grande partie de 
 
 <sup>3</sup> L’utilisation des routes publiques est exempte de taxe. L’Assemblée fédérale peut autoriser des exceptions.
 
-##### Art. 83 Routes nationales
+##### Art. 83 Routes nationales[^art_83routes-1]*
 
 <sup>1</sup> La Confédération assure la création d’un réseau de routes nationales et veille à ce que ces routes soient utilisables.
 
-<sup>2</sup> Les cantons construisent et entretiennent les routes nationales conformément aux dispositions fédérales et sous la haute surveillance de la Confédération.
+<sup>2</sup> La Confédération construit, entretient et exploite les routes nationales. Elle en supporte les coûts. Elle peut confier ces tâches en partie ou en totalité à des organismes publics, privés ou mixtes.[^art_83routes-2]
 
-<sup>3</sup> Le coût des routes nationales est à la charge de la Confédération et des cantons. La participation de chaque canton est calculée en fonction de la charge que ces routes représentent pour lui, de l’intérêt qu’il en retire et de sa capacité financière.
+<sup>3</sup> …[^art_83routes-3]
+
+[^art_83routes-1]: * avec disposition transitoire
+[^art_83routes-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_83routes-3]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 84 Transit alpin[^art_84transit-1]*
 
@@ -796,13 +853,20 @@ La Confédération peut, dans l’intérêt du pays ou d’une grande partie de 
 <sup>3</sup> Elle affecte la moitié du produit net de l’impôt à la consommation sur les carburants et le produit net de la redevance pour l’utilisation des routes nationales au financement des tâches et des dépenses suivantes, qui sont liées à la circulation routière:
 
 - a. construction, entretien et exploitation des routes nationales;
-- b. mesures destinées à promouvoir le trafic combiné et le transport de véhicules routiers accompagnés ou à séparer le trafic ferroviaire du trafic routier;
-- c. contributions pour la construction des routes principales;
+- b. [^art_86imp-1] mesures destinées à promouvoir le trafic combiné et le transport de véhicules routiers accompagnés;
+- bbis[^art_86imp-2]. mesures destinées à améliorer les infrastructures de transport dans les villes et les agglomérations;
+- c. [^art_86imp-3] contributions destinées aux routes principales;
 - d. contributions pour la construction d’ouvrages de protection contre les sinistres dus aux éléments naturels et pour les mesures de protection de l’environnement et du paysage que la circulation routière rend nécessaires;
-- e. participation générale au financement, par les cantons, des routes ouvertes à la circulation des véhicules à moteur et à la péréquation financière dans le domaine des routes;
-- f. contributions aux cantons dépourvus de routes nationales et aux cantons dotés de routes alpines qui servent au trafic international.
+- e. [^art_86imp-4] participation générale au financement, par les cantons, des routes ouvertes à la circulation des véhicules à moteur;
+- f. [^art_86imp-5] contributions aux cantons dépourvus de routes nationales.
 
 <sup>4</sup> Si ces moyens ne suffisent pas, la Confédération prélève un supplément sur l’impôt à la consommation.
+
+[^art_86imp-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_86imp-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_86imp-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_86imp-4]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_86imp-5]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 87 Transports[^art_87transports-1]*
 
@@ -1035,13 +1099,14 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 <sup>4</sup> En collaboration avec les cantons, elle encourage la prévoyance individuelle, notamment par des mesures fiscales et par une politique facilitant l’accession à la propriété.
 
-##### Art. 112 Assurance-vieillesse, survivants et invalidité*
+##### Art. 112 Assurance-vieillesse, survivants et invalidité
 
 <sup>1</sup> La Confédération légifère sur l’assurance-vieillesse, survivants et invalidité.
 
 <sup>2</sup> Ce faisant, elle respecte les principes suivants:
 
 - a. l’assurance est obligatoire;
+- abis. [^art_112assurance-1] elle accorde des prestations en espèces et en nature;
 - b. les rentes doivent couvrir les besoins vitaux de manière appropriée;
 - c. la rente maximale ne dépasse pas le double de la rente minimale;
 - d. les rentes sont adaptées au moins à l’évolution des prix.
@@ -1049,13 +1114,45 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 <sup>3</sup> L’assurance est financée:
 
 - a. par les cotisations des assurés; lorsque l’assuré est salarié, l’employeur prend à sa charge la moitié du montant de la cotisation;
-- b. par des aides financières de la Confédération et, si la loi le prévoit, par celles des cantons.
+- b. [^art_112assurance-2] par des prestations de la Confédération.
 
-<sup>4</sup> Ensemble, les aides de la Confédération et des cantons n’excèdent pas la moitié des dépenses.
+<sup>4</sup> Les prestations de la Confédération n’excèdent pas la moitié des dépenses.[^art_112assurance-3]
 
 <sup>5</sup> Les prestations de la Confédération sont financées prioritairement par le produit net de l’impôt sur le tabac, de l’impôt sur les boissons distillées et de l’impôt sur les recettes des maisons de jeu.
 
-<sup>6</sup> La Confédération encourage l’intégration des personnes handicapées et soutient les efforts entrepris en faveur des personnes âgées, des survivants et des invalides. Elle peut utiliser à cette fin les ressources financières de l’assurance-vieillesse, survivants et invalidité.
+<sup>6</sup> …[^art_112assurance-4]
+
+[^art_112assurance-1]: Acceptée en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_112assurance-2]: Acceptée en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_112assurance-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_112assurance-4]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+
+##### Art. 112*a*[^art_112aprestations-1] Prestations complémentaires
+
+<sup>1</sup> La Confédération et les cantons versent des prestations complémentaires si l’assurance-vieillesse, survivants et invalidité ne couvre pas les besoins vitaux.
+
+<sup>2</sup> La loi fixe le montant des prestations complémentaires et définit les tâches et les compétences de la Confédération et des cantons.
+
+[^art_112aprestations-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+
+##### Art. 112*b*[^art_112bencouragement-1] Encouragement de l’intégration des invalides[^art_112bencouragement-2]*
+
+<sup>1</sup> La Confédération encourage l’intégration des invalides par des prestations en espèces et en nature. Elle peut utiliser à cette fin les ressources financières de l’assurance-invalidité.
+
+<sup>2</sup> Les cantons encouragent l’intégration des invalides, notamment par des contributions destinées à la construction et à l’exploitation d’institutions visant à leur procurer un logement et un travail.
+
+<sup>3</sup> La loi fixe les objectifs, les principes et les critères d’intégration des invalides.
+
+[^art_112bencouragement-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_112bencouragement-2]: * avec disposition transitoire
+
+##### Art. 112*c*[^art_112caide-1] Aide aux personnes âgées et aux personnes handicapées*
+
+<sup>1</sup> Les cantons pourvoient à l’aide à domicile et aux soins à domicile en faveur des personnes âgées et des personnes handicapées.
+
+<sup>2</sup> La Confédération soutient les efforts déployés à l’échelle nationale en faveur des personnes âgées et des personnes handicapées. Elle peut utiliser à cette fin les ressources financières de l’assurance-vieillesse, survivants et invalidité.
+
+[^art_112caide-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 113 Prévoyance professionnelle[^art_113pr-1]*
 
@@ -1177,13 +1274,14 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 
 <sup>2</sup> L’organisation judiciaire et l’administration de la justice ainsi que l’exécution des peines et des mesures en matière de droit pénal sont du ressort des cantons, sauf disposition contraire de la loi.
 
-<sup>3</sup> La Confédération peut octroyer aux cantons des contributions:
+<sup>3</sup> La Confédération peut légiférer sur l’exécution des peines et des mesures. Elle peut octroyer aux cantons des contributions:
 
 - a. pour la construction d’établissements;
 - b. pour l’amélioration de l’exécution des peines et des mesures;
-- c. pour le soutien des institutions où sont exécutées les mesures éducatives destinées aux enfants, aux adolescents ou aux jeunes adultes.
+- c. pour le soutien des institutions où sont exécutées les mesures éducatives destinées aux enfants, aux adolescents ou aux jeunes adultes.[^art_123droit-2]
 
 [^art_123droit-1]: Accepté en votation populaire du 12 mars 2000 et en vigueur depuis le 1er avril 2003 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002 – RO 2002 3148 3147; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
+[^art_123droit-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 123*a*[^art_123a-1]
 
@@ -1205,7 +1303,7 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 ### Chapitre 3: Régime des finances
 
-#### Art. 126[^art_126gestion-1] Gestion des finances
+#### Art. 126[^art_126gestion-1] Gestion des finances[^art_126gestion-2]*
 
 <sup>1</sup> La Confédération équilibre à terme ses dépenses et ses recettes.
 
@@ -1218,6 +1316,7 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 <sup>5</sup> La loi règle les modalités.
 
 [^art_126gestion-1]: Accepté en votation populaire du 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002 – RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
+[^art_126gestion-2]: * avec disposition transitoire
 
 #### Art. 127 Principes régissant l’imposition
 
@@ -1239,11 +1338,12 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>3</sup> Les effets de la progression à froid frappant le revenu des personnes physiques sont compensés périodiquement.
 
-<sup>4</sup> Les cantons effectuent la taxation et la perception. Trois dixièmes du produit brut de l’impôt leur sont attribués; un sixième au moins de ces montants est affecté à la péréquation financière intercantonale.
+<sup>4</sup> Les cantons effectuent la taxation et la perception. Au moins 17 % du produit brut de l’impôt leur sont attribués. Cette part peut être réduite jusqu’à 15 % pour autant que les effets de la péréquation financière l’exigent.[^art_128imp-4]
 
 [^art_128imp-1]: * avec disposition transitoire
-[^art_128imp-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
+[^art_128imp-2]: Acceptée en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
 [^art_128imp-3]: Abrogée en votation populaire du 28 nov. 2004, avec effet au 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
+[^art_128imp-4]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 #### Art. 129 Harmonisation fiscale
 
@@ -1282,13 +1382,13 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>3</sup> Un dixième du produit net de l’impôt sur les boissons distillées est versé aux cantons. Ils utilisent ces fonds pour combattre les causes et les effets de l’abus de substances engendrant la dépendance.
 
-#### Art. 132 Droit de timbre et impôt anticipé[^art_132droit-1]*
+#### Art. 132 Droit de timbre et impôt anticipé
 
 <sup>1</sup> La Confédération peut percevoir des droits de timbre sur les papiers-valeurs, sur les quittances de primes d’assurance et sur d’autres titres concernant des opérations commerciales; les titres concernant des opérations immobilières et hypothécaires sont exonérés du droit de timbre.
 
-<sup>2</sup> La Confédération peut percevoir un impôt anticipé sur les revenus des capitaux mobiliers, sur les gains de loterie et sur les prestations d’assurance.
+<sup>2</sup> La Confédération peut percevoir un impôt anticipé sur les revenus des capitaux mobiliers, sur les gains de loterie et sur les prestations d’assurance. Dix pour cent du produit de l’impôt anticipé est attribué aux cantons.[^art_132droit-1]
 
-[^art_132droit-1]: * avec disposition transitoire
+[^art_132droit-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 #### Art. 133 Droits de douane
 
@@ -1298,11 +1398,21 @@ La législation sur les droits de douane et sur les autres redevances perçues �
 
 Les objets que la législation fédérale soumet à la taxe sur la valeur ajoutée, à des impôts à la consommation spéciaux, au droit de timbre ou à l’impôt anticipé ou qu’elle déclare exonérés ne peuvent être soumis par les cantons et les communes à un impôt du même genre.
 
-#### Art. 135 Péréquation financière
+#### Art. 135[^art_135p-1] Péréquation financière et compensation des charges
 
-<sup>1</sup> La Confédération encourage la péréquation financière entre les cantons.
+<sup>1</sup> La Confédération légifère sur une péréquation financière et une compensation des charges appropriées entre la Confédération et les cantons d’une part, et entre les cantons d’autre part.
 
-<sup>2</sup> Lorsqu’elle octroie des subventions, elle prend en considération la capacité financière des cantons et la situation particulière des régions de montagne.
+<sup>2</sup> La péréquation financière et la compensation des charges ont notamment pour but:
+
+- a. de réduire les disparités entre cantons en ce qui concerne la capacité financière;
+- b. de garantir aux cantons une dotation minimale en ressources financières;
+- c. de compenser les charges excessives des cantons dues à des facteurs géo-topographiques ou socio-démographiques;
+- d. de favoriser une collaboration intercantonale assortie d’une compensation des charges;
+- e. de maintenir la compétitivité fiscale des cantons à l’échelle nationale et internationale.
+
+<sup>3</sup> La péréquation des ressources est financée par les cantons à fort potentiel de ressources et par la Confédération. Les prestations des cantons à fort potentiel de ressources équivalent au minimum à deux tiers et au maximum à 80 % de la part de la Confédération.
+
+[^art_135p-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 ## Titre 4: Peuple et cantons
 
@@ -1960,15 +2070,13 @@ Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-4] 
 
 <sup>2</sup> Le jour de la fête nationale n’est pas compté au nombre des jours fériés fixés à l’art. 18, al. 2, de la loi du 13 mars 1964 sur le travail[^art_196dispositions-5].
 
-10\. Disposition transitoire ad art. 112 (Assurance-vieillesse, survivants et <br>invalidité)
-
-Tant que l’assurance-vieillesse, survivants et invalidité fédérale ne couvre pas les besoins vitaux, la Confédération verse aux cantons des aides destinées à financer des prestations complémentaires.
+10 ...[^art_196dispositions-6]
 
 11\. Disposition transitoire ad art. 113 (Prévoyance professionnelle)
 
 Les assurés qui font partie de la génération d’entrée et qui, pour cette raison, ne disposent pas d’un temps de cotisation complet doivent recevoir, en fonction de leur revenu, la protection minimale accordée par la loi après une période dont la durée varie entre dix et vingt ans à compter de l’entrée en vigueur de la loi.
 
-12\. Disposition transitoire ad art. 126[^art_196dispositions-6] (Gestion des finances)
+12\. Disposition transitoire ad art. 126[^art_196dispositions-7] (Gestion des finances)
 
 <sup>1</sup> Les excédents de dépenses enregistrés dans le compte financier de la Confédération sont réduits par des économies jusqu’à ce que l’équilibre des comptes soit pour l’essentiel atteint.
 
@@ -1993,11 +2101,11 @@ Les assurés qui font partie de la génération d’entrée et qui, pour cette r
 
 <sup>10</sup> La présente disposition transitoire reste en vigueur jusqu’à ce qu’elle soit remplacée par des mesures de droit constitutionnel visant à limiter le déficit et l’endettement.
 
-13.[^art_196dispositions-7] Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
+13.[^art_196dispositions-8] Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
 
 L’impôt fédéral direct peut être prélevé jusqu’à la fin de 2020.
 
-14.[^art_196dispositions-8] Disposition transitoire ad art. 130 (Durée du prélèvement de l’impôt)
+14.[^art_196dispositions-9] Disposition transitoire ad art. 130 (Durée du prélèvement de l’impôt)
 
 La taxe sur la valeur ajoutée peut être perçue jusqu’à la fin de 2020.
 
@@ -2005,18 +2113,18 @@ La taxe sur la valeur ajoutée peut être perçue jusqu’à la fin de 2020.
 
 L’impôt sur la bière sera prélevé selon le droit en vigueur jusqu’à l’adoption d’une nouvelle loi fédérale.
 
-16\. Disposition transitoire ad art. 132 (Part du produit de l’impôt anticipé versée aux cantons)
-
-Jusqu’à la nouvelle réglementation de la péréquation financière entre les cantons, la part du produit de l’impôt anticipé versée aux cantons est de 12 %. Si le taux de l’impôt anticipé dépasse 30 %, la part des cantons est de 10 %.
+16 ...[^art_196dispositions-10]
 
 [^art_196dispositions-1]: Accepté en votation populaire du 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002 – RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_196dispositions-2]: RS 741.01
 [^art_196dispositions-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
 [^art_196dispositions-4]: Lire: «Les cantons peuvent continuer pendant dix ans *au plus*, dès l’entrée en vigueur ...», conformément aux versions allemande et italienne, qui ont la teneur suivante: «Die Kantone können während *längstens* zehn Jahren ab Inkrafttreten ...»; «Per *non oltre* dieci anni dall’entrata in vigore ...».
 [^art_196dispositions-5]: RS 822.11
-[^art_196dispositions-6]: Il s’agit de l’art. 126, dans la teneur du 18 avril 1999.
-[^art_196dispositions-7]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
+[^art_196dispositions-6]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_196dispositions-7]: Il s’agit de l’art. 126, dans la teneur du 18 avril 1999.
 [^art_196dispositions-8]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
+[^art_196dispositions-9]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
+[^art_196dispositions-10]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 #### Art. 197[^art_197dispositions-1] Dispositions transitoires après acceptation de la Constitution <br>du 18 avril 1999
 
@@ -2026,19 +2134,45 @@ Jusqu’à la nouvelle réglementation de la péréquation financière entre les
 
 <sup>2</sup> Le Conseil fédéral est autorisé à adresser au Secrétaire général de l’ONU une demande d’admission de la Suisse et une déclaration d’acceptation des obligations de la Charte des Nations Unies[^art_197dispositions-2].
 
-7.[^art_197dispositions-3] Disposition transitoire ad art. 120 (Génie génétique dans le domaine <br>non humain)
+2.[^art_197dispositions-3] Disposition transitoire ad art. 62 (Instruction publique)
+
+Dès l’entrée en vigueur de l’arrêté fédéral du 3 octobre 2003 concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons[^art_197dispositions-4], les cantons assument les prestations actuelles de l’assurance-invalidité en matière de formation scolaire spéciale (y compris l’éducation pédago-thérapeutique précoce selon l’art. 19 de la LF du 19 juin 1959 sur l’assurance-invalidité[^art_197dispositions-5]) jusqu’à ce qu’ils disposent de leur propre stratégie en faveur de la formation scolaire spéciale, qui doit être approuvée, mais au minimum pendant trois ans.
+
+3.[^art_197dispositions-6] Disposition transitoire ad art. 83 (Routes nationales)
+
+Les cantons achèvent le réseau des routes nationales classées dans l’arrêté fédéral du 21 juin 1960 sur le réseau des routes nationales[^art_197dispositions-7] (état à l’entrée en vigueur de l’AF du 3 oct. 2003 concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons[^art_197dispositions-8]) selon les directives de la Confédération et sous sa haute surveillance. Les coûts sont à la charge de la Confédération et des cantons. La part des cantons au financement des travaux dépend de la charge due aux routes nationales, de l’utilité qu’elles présentent pour eux et de la capacité de financement des cantons.
+
+4.[^art_197dispositions-9] Disposition transitoire ad art. 112b (Encouragement de l’intégration des invalides)
+
+Dès l’entrée en vigueur de l’arrêté fédéral du 3 octobre 2003 concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons[^art_197dispositions-10], les cantons assument les prestations actuelles de l’assurance-invalidité en matière d’institutions, d’ateliers et de homes jusqu’à ce qu’ils disposent de leur propre stratégie approuvée en faveur des invalides, stratégie comportant aussi l’octroi de contributions cantonales aux frais de construction et d’exploitation d’institutions accueillant des résidents hors canton, mais au minimum pendant trois ans.
+
+5.[^art_197dispositions-11] Disposition transitoire ad art. 112c (Aides aux personnes âgées et aux personnes handicapées)
+
+Les cantons continuent de verser aux organisations d’aide et de soins à domicile les prestations destinées aux personnes âgées et aux personnes handicapées qui leur sont actuellement allouées en vertu de l’art. 101bis de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_197dispositions-12], jusqu’à ce qu’ils aient eux-mêmes mis en vigueur une réglementation en la matière.
+
+7.[^art_197dispositions-13] Disposition transitoire ad art. 120 (Génie génétique dans le domaine <br>non humain)
 
 L’agriculture suisse n’utilise pas d’organismes génétiquement modifiés durant les cinq ans qui suivent l’adoption de la présente disposition constitutionnelle. Ne pourront en particulier être importés ni mis en circulation:
 
 - a. les plantes, les parties de plantes et les semences génétiquement modifiées qui peuvent se reproduire et sont destinées à être utilisées dans l’environnement à des fins agricoles, horticoles ou forestières;
 - b. les animaux génétiquement modifiés destinés à la production d’aliments et d’autres produits agricoles.
 
-Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-4]
+Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-14]
 
 [^art_197dispositions-1]: Accepté en votation populaire du 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002 – RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_197dispositions-2]: RS 0.120
-[^art_197dispositions-3]: Accepté en votation populaire du 27 nov. 2005 (AF du 17 juin 2005, ACF du 19 janv. 2006 – RO 2006 89; FF 2003 6327, 2004 4629, 2005 3823, 2006 1037). Les ch. 2 à 6 sont réservés pour les disp. trans. concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), acceptées par le peuple et les cantons le 28 nov. 2004.
-[^art_197dispositions-4]: AF du 18 avril 1999 (RO 1999 2555; FF 1999 7145)
+[^art_197dispositions-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 gen. 2005 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_197dispositions-4]: RO 2007 5765
+[^art_197dispositions-5]: RS 831.20
+[^art_197dispositions-6]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 gen. 2005 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_197dispositions-7]: RS 725.113.11
+[^art_197dispositions-8]: RO 2007 5765
+[^art_197dispositions-9]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 gen. 2005 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_197dispositions-10]: RO 2007 5765
+[^art_197dispositions-11]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 gen. 2005 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_197dispositions-12]: RS 831.10
+[^art_197dispositions-13]: Accepté en votation populaire du 27 nov. 2005 (AF du 17 juin 2005, ACF du 19 janv. 2006 – RO 2006 89; FF 2003 6327, 2004 4629, 2005 3823, 2006 1037). Les ch. 2 à 6 sont réservés pour les disp. trans. concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), acceptées par le peuple et les cantons le 28 nov. 2004.
+[^art_197dispositions-14]: AF du 18 avril 1999 (RO 1999 2555; FF 1999 7145)
 
 #### Dispositions finales de l’arrêté fédéral du 18 décembre 1998
 
@@ -2166,7 +2300,9 @@ Aide (voir aussi Assistance)
 - – aux victimes 124
 - – d’autres cantons 52
 - – dans des situations de détresse 12
+- – aux personnes âgées et aux personnes handicapées 112*c*
 - – sociale en faveur des chômeurs 114
+- – à la formation 66
 
 Alcool 105
 
@@ -2262,6 +2398,7 @@ Assurance
   - – réduction des primes 196 ch. 14
 - – maternité 116
 - – obligatoire 112, 113, 116, 117, 196 ch. 11
+- – prestations complémentaires 112*a*
 - – privée 98
 - – sociale 40
 - – survivants 112, 130, 196 ch. 10
@@ -2503,7 +2640,10 @@ Communes 50
 
 Communication 92–93
 
-Compensation de la perte du revenu 114
+Compensation
+
+- – de la perte du revenu 114
+- – des charges 135
 
 Compétence
 
@@ -2682,6 +2822,7 @@ Déclaration
 
 - – d’urgence des lois fédérales 159, 165
 - – sur les denrées alimentaires 104
+- – de force obligatoire générale 48*a*
 
 Déclarations du Conseil fédéral 157
 
@@ -3120,6 +3261,7 @@ Formation
   - – en matière de radio et télévision 93
   - – politique 54, 137
 - – professionnelle 63
+- – spéciale pour les enfants et adolescents handicapés 62
 - – universitaire 95, 196 ch. 5
 
 Formations cantonales 58, 60
@@ -3188,7 +3330,7 @@ Habillement dans l’armée 60
 
 Handicap 8
 
-Handicapés 8, 108
+Handicapés 8, 108, 112*c*
 
 Harmonisation
 
@@ -3308,7 +3450,7 @@ Instruction publique 62
 
 Intégration 41
 
-Intégration des personnes handicapées 112
+Intégration des invalides, 112*b*
 
 Intégrité 10, 11, 124
 
@@ -3327,7 +3469,7 @@ Intermédiaire de la Confédération 56
 
 Internement à vie 123*a*
 
-Invalides, intégration des 112
+Invalides, intégration des, 112*b*
 
 Invalidité 41
 
@@ -3534,6 +3676,8 @@ Membre de l’Assemblée fédérale, droit de soumettre une initiative ou une pr
 
 Menace 58, 102
 
+Mensuration 75*a*
+
 Mesures
 
 - – d’entraide 103
@@ -3611,7 +3755,10 @@ NLFA 196 ch. 3
 
 O
 
-Obligations des cantons, dispositions fondamentales relatives aux 164
+Obligations
+
+- – des cantons, dispositions fondamentales relatives aux 164
+- – d’adhérer à des conventions 48*a*
 
 Obwald 1
 
@@ -3700,8 +3847,6 @@ Part des cantons
 - – au produit de l’impôt anticipé 196 ch. 16
 - – au produit de l’impôt fédéral direct 128
 
-Répartition des tâches entre la <br>Confédération et les cantons 3, 54–125
-
 Participation
 
 - – des cantons au processus de décision sur le plan fédéral 45
@@ -3759,9 +3904,10 @@ Personne en quête d’un logement 41
 
 Personnes
 
-- – âgées 108
+- – âgées 108, 112*c*
 - – dans le besoin 108, 115
 - – exerçant une activité indépendante 113
+- – handicapées 112*c*
 - – nouvellement établies 39
 
 Perte
@@ -3833,7 +3979,7 @@ Presse 17, 93
 
 Prestations
 
-- – complémentaires 196 ch. 10
+- – complémentaires 112*a*, 196 ch. 10
 - – d’assurance, imposition des 132
 - – de l’assurance-maternité 116
 - – touristiques 196 ch. 14
@@ -4073,6 +4219,8 @@ Rente
 
 Rentes 112, 196 ch. 10
 
+Répartition des tâches entre la <br>Confédération et les cantons 3, 54–125
+
 Représentation de la Suisse à l’étranger 184
 
 Réseau
@@ -4226,7 +4374,7 @@ Stérilité 119
 
 Stupéfiants 118
 
-Subsidiarité 3, 42
+Subsidiarité 5*a*
 
 Subventions 159
 
@@ -4255,6 +4403,7 @@ Tâches
 
 - – de l’Etat 35
 - – d’intérêt régional 48
+- – étatiques 5*a*, 43*a*
 
 Tâches de l’administration 178
 
