@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20071201/it"
-version_date: "2007-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20080101/it"
+version_date: "2008-01-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° dicembre 2007)
+del 10 dicembre 1907 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -593,7 +593,7 @@ L’istanza cade se, entro il termine indicato, la persona sparita od assente si
 
 Le autorità dello stato civile rettificano d’ufficio errori che dipendono da sbaglio o disattenzione manifesti.
 
-##### V. Protezione e divulgazione dei dati
+###### V. Protezione e divulgazione dei dati
 
 ###### Art. 43*a*[^art_43a-1]
 
@@ -607,13 +607,14 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 
 - 1. le autorità di rilascio ai sensi della legge federale del 22 giugno 2001[^art_43a-2] sui documenti d’identità dei cittadini svizzeri;
 - 2. il servizio federale competente per la gestione del sistema di ricerca informatizzato di polizia di cui all’articolo 351bis del Codice penale[^art_43a-3] e i servizi di filtraggio dei corpi di polizia cantonali e comunali collegati a tale sistema;
-- 3. il servizio federale competente per la gestione del casellario giudiziale informatizzato di cui all’articolo 359 del Codice penale;
-- 4. il servizio federale competente per la ricerca di persone scomparse[^art_43a-4].
+- 3. il servizio federale competente per la gestione del casellario giudiziale informatizzato di cui all’articolo 359[^art_43a-4] del Codice penale;
+- 4. il servizio federale competente per la ricerca di persone scomparse[^art_43a-5].
 
 [^art_43a-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
 [^art_43a-2]: RS 143.1
-[^art_43a-3]: RS 311.0
-[^art_43a-4]: Attualmente l’Ufficio federale di polizia.
+[^art_43a-3]: RS 311.0. Vedi ora l’art. 349.
+[^art_43a-4]: Vedi ora l’art. 365.
+[^art_43a-5]: Attualmente l’Ufficio federale di polizia.
 
 ##### B. Organizzazione
 
@@ -650,7 +651,7 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 
 [^art_45-1]: Nuovo testo giusta il n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
 
-##### I*a*. Banca dati centrale
+###### I*a*. Banca dati centrale
 
 ###### Art. 45*a*[^art_45a-1]
 
@@ -675,7 +676,7 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 
 <sup>2</sup> Il Cantone risponde del danno; esso può esercitare regresso verso le persone che hanno causato il danno intenzionalmente o per grave negligenza.
 
-<sup>3</sup> Alle persone impiegate dalla Confederazione si applica la legge del 14 marzo 1958[^art_46-1] sulla responsabilità.
+<sup>3</sup> Alle persone impiegate dalla Confederazione si applica la legge del 14 marzo 1958 sulla responsabilità[^art_46-1].
 
 [^art_46-1]: RS 170.32
 
@@ -697,11 +698,12 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione.
 
-<sup>2</sup> Esso disciplina in particolare:
+<sup>2</sup> Esso disciplina in particolare
 
-- 1. i registri da tenere e i dati da registrare;
-- 2. la tenuta dei registri;
-- 3. la vigilanza.
+- 1. i registri da tenere e i dati da regsitrare;
+- 2. l’utilizzazione del numero di assicurato conformemente all’articolo 50*c* della legge federale del 20 dicembre 1946[^art_48-1] <br>sull’assicurazione per la vecchiaia e per i superstiti (LAVS) ai fini dello scambio elettronico di dati tra i registri ufficiali di persone;
+- 3. la tenuta dei registri;
+- 4. la vigilanza*.*[^art_48-2]
 
 <sup>3</sup> Per garantire un’esecuzione tecnicamente corretta il Consiglio federale può stabilire esigenze minime per la formazione e il perfezionamento delle persone operanti nell’ambito dello stato civile, nonché per il tasso d’occupazione degli ufficiali dello stato civile.
 
@@ -711,9 +713,11 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 
 - 1. alla notificazione di fatti dello stato civile;
 - 2. al rilascio di dichiarazioni concernenti lo stato civile;
-- 3. alla notificazione di comunicazioni e al rilascio di estratti dei registri.[^art_48-1]
+- 3. alla notificazione di comunicazioni e al rilascio di estratti dei registri.[^art_48-3]
 
-[^art_48-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
+[^art_48-1]: RS 831.10
+[^art_48-2]: Nuovo testo giusta il n. 2 dell’all. alla L del 23 giu. 2006 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RS 431.02).
+[^art_48-3]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
 
 ###### II. Diritto <br>cantonale
 
@@ -767,11 +771,13 @@ Le persone giuridiche hanno l’esercizio dei diritti civili tosto che siano cos
 
 <sup>3</sup> Le persone che agiscono sono inoltre responsabili personalmente per la loro colpa.
 
-##### D. Domicilio
+##### D. Sede
 
-###### Art. 56
+###### Art. 56[^art_56-1]
 
-Il domicilio delle persone giuridiche, salvo diversa disposizione degli statuti, è nel luogo dove si tiene la loro amministrazione.
+La sede delle persone giuridiche, salvo diversa disposizione degli statuti, è nel luogo dove si tiene la loro amministrazione.
+
+[^art_56-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ##### E. Cessazione della personalità
 
@@ -822,9 +828,14 @@ La procedura di liquidazione del patrimonio di una persona giuridica avviene con
 
 <sup>1</sup> Approvati gli statuti e costituita la direzione, l’associazione è autorizzata a farsi iscrivere nel registro di commercio.
 
-<sup>2</sup> L’iscrizione è obbligatoria se per conseguire il suo fine l’associazione esercita uno stabilimento d’indole commerciale.
+<sup>2</sup> L’iscrizione è obbligatoria se l’associazione:
+
+- 1. per conseguire il suo fine esercita uno stabilimento d’indole commerciale;
+- 2. sottostà all’obbligo di revisione.[^art_61-1]
 
 <sup>3</sup> Per ottenere l’iscrizione devono essere deposti gli statuti ed indicati i membri della direzione.
+
+[^art_61-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### III. Associazioni senza personalità
 
@@ -892,9 +903,54 @@ Nelle risoluzioni sociali concernenti un interesse privato od una controversia g
 
 ###### II. Direzione
 
+###### 1. Diritti e doveri in generale
+
 ###### Art. 69
 
 La direzione ha il diritto e il dovere di curare gli interessi dell’associazione e di rappresentarla secondo le facoltà concesse dagli statuti.
+
+###### 2. Contabilità
+
+###### Art. 69*a*[^art_69a-1]
+
+La direzione tiene la contabilità delle entrate e delle uscite nonché dello stato patrimoniale dell’associazione. Se l’associazione è obbligata a farsi iscrivere nel registro di commercio, si applicano le disposizioni del Codice delle obbligazioni[^art_69a-2] sulla contabilità commerciale.
+
+[^art_69a-1]: Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_69a-2]: RS 220
+
+###### III. Ufficio di revisione
+
+###### Art. 69*b*[^art_69b-1]
+
+<sup>1</sup> L’associazione deve far verificare la sua contabilità mediante revisione ordinaria, effettuata da un ufficio di revisione, se due dei valori seguenti sono oltrepassati per due esercizi consecutivi:
+
+- 1. somma di bilancio di 10 milioni di franchi;
+- 2. cifra d’affari di 20 milioni di franchi;
+- 3. 50 posti di lavoro a tempo pieno in media annua.
+
+<sup>2</sup> L’associazione deve far verificare la sua contabilità mediante revisione limitata, effettuata da un ufficio di revisione, se un socio personalmente responsabile o tenuto ad eseguire versamenti suppletivi lo chiede.
+
+<sup>3</sup> Le disposizioni del Codice delle obbligazioni[^art_69b-2] sull’ufficio di revisione nell’ambito della società anonima si applicano per analogia.
+
+<sup>4</sup> Negli altri casi, gli statuti e l’assemblea sociale[^art_69b-3] possono disciplinare liberamente la revisione.
+
+[^art_69b-1]: Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_69b-2]: RS 220
+[^art_69b-3]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL; RS 171.10).
+
+###### IV. Lacune nel- <br>l’organizzazione
+
+###### Art. 69*c*[^art_69c-1]
+
+<sup>1</sup> Se l’associazione è priva di uno degli organi prescritti, un socio o un creditore può chiedere al giudice di prendere le misure necessarie.
+
+<sup>2</sup> Il giudice può segnatamente assegnare all’associazione un termine per ripristinare la situazione legale e, se necessario, nominare un commissario.
+
+<sup>3</sup> L’associazione si assume le spese di queste misure. Il giudice può obbligarla a versare un anticipo alle persone nominate.
+
+<sup>4</sup> L’associazione può, per gravi motivi, chiedere al giudice la revoca di persone da lui nominate.
+
+[^art_69c-1]: Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ##### C. Diritti e <br>doveri dei soci
 
@@ -946,7 +1002,7 @@ A nessun socio può essere imposto un cambiamento del fine sociale.
 
 Ogni socio ha, per legge, il diritto di contestare davanti al giudice le risoluzioni contrarie alla legge od agli statuti ch’egli non abbia consentite, entro un mese da quando ne ha avuto conoscenza.
 
-###### Cbis. Responsa- <br>bilità
+##### Cbis. Responsabilità
 
 ###### Art. 75*a*[^art_75a-1]
 
@@ -1017,47 +1073,62 @@ La fondazione può essere contestata dagli eredi o creditori del fondatore al pa
 
 ###### Art. 83[^art_83-1]
 
-<sup>1</sup> Gli organi della fondazione e il modo di amministrarla sono determinati dall’atto di fondazione.
+Gli organi della fondazione ed il modo di amministrarla sono determinati dall’atto di fondazione.
 
-<sup>2</sup> Se l’organizzazione prevista non è sufficiente, se la fondazione è priva di uno degli organi prescritti o se uno di tali organi non è composto regolarmente, l’autorità di vigilanza prende le misure necessarie. Può segnatamente:
+[^art_83-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-- 1. assegnare alla fondazione un termine per regolarizzare la situazione;
-- 2. nominare l’organo mancante o un commissario.
-
-<sup>3</sup> Se non è possibile organizzare la fondazione conformemente al suo fine, l’autorità di vigilanza ne devolve il patrimonio a un’altra fondazione avente uno scopo quanto possibile affine.
-
-<sup>4</sup> La fondazione si assume le spese di queste misure.
-
-[^art_83-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
-
-###### II. Ufficio <br>di revisione
-
-###### 1. Designazione
+###### II. Contabilità
 
 ###### Art. 83a[^art_83a-1]
 
-<sup>1</sup> L’organo superiore della fondazione designa un ufficio di revisione.
+<sup>1</sup> L’organo superiore della fondazione tiene i libri di commercio della fondazione conformemente alle disposizioni del Codice delle obbligazioni[^art_83a-2] sulla contabilità commerciale.
 
-<sup>2</sup> Le persone incaricate della revisione devono essere indipendenti dalla fondazione. Non possono in particolare:
+<sup>2</sup> Se per conseguire il suo fine la fondazione esercita uno stabilimento d’indole commerciale, si applicano per analogia le disposizioni del Codice delle obbligazioni sul rendiconto e la pubblicazione del conto annuale della società anonima.
 
-- 1. far parte di un altro organo della fondazione;
-- 2. essere vincolate alla fondazione da un rapporto di lavoro;
-- 3. avere stretti legami di parentela con membri di organi della fondazione;
-- 4. essere destinatari della fondazione.
+[^art_83a-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni) (RU 2005 4545; FF 2003 7053 7093). Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_83a-2]: RS 220
 
-<sup>3</sup> Il Consiglio federale può stabilire quando la fondazione deve eccezionalmente far capo a un revisore particolarmente qualificato.
+###### III. Ufficio di revisione
 
-<sup>4</sup> L’autorità di vigilanza può esonerare la fondazione dall’obbligo di designare un ufficio di revisione. Il Consiglio federale ne stabilisce le condizioni.
-
-[^art_83a-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
-
-###### 2. Attribuzioni
+###### 1. Obbligo <br>di revisione <br>e diritto <br>applicabile
 
 ###### Art. 83*b*[^art_83b-1]
 
-L’ufficio di revisione verifica ogni anno la contabilità e la situazione patrimoniale della fondazione e redige una relazione a destinazione dell’organo superiore della stessa.
+<sup>1</sup> L’organo superiore della fondazione designa un ufficio di revisione.
 
-[^art_83b-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+<sup>2</sup> L’autorità di vigilanza può liberare la fondazione dall’obbligo di designare un ufficio di revisione. Il Consiglio federale ne definisce le condizioni.
+
+<sup>3</sup> Salvo disposizioni particolari vigenti per le fondazioni, si applicano per analogia le disposizioni del Codice delle obbligazioni[^art_83b-2] sull’ufficio di revisione nell’ambito della società anonima.
+
+<sup>4</sup> Se la fondazione è tenuta a far effettuare una revisione limitata, l’autorità di vigilanza può imporle di procedere a una revisione ordinaria se necessario per valutarne affidabilmente la situazione patrimoniale e reddituale.
+
+[^art_83b-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni (RU 2005 4545; FF 2003 7053 7093). Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_83b-2]: RS 220
+
+###### 2. Rapporto con l’autorità di vigilanza
+
+###### Art. 83*c*[^art_83c-1]
+
+L’ufficio di revisione trasmette all’autorità di vigilanza una copia della relazione di revisione e di tutte le comunicazioni importanti destinate alla fondazione.
+
+[^art_83c-1]: Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+
+###### IV. Lacune nel- <br>l’organizzazione
+
+###### Art. 83*d*[^art_83d-1]
+
+<sup>1</sup> Se l’organizzazione prevista non è sufficiente, se la fondazione è priva di uno degli organi prescritti o se uno di tali organi non è composto conformemente alle prescrizioni, l’autorità di vigilanza prende le misure necessarie. Essa può in particolare:
+
+- 1. assegnare alla fondazione un termine per ripristinare la situazione legale; o
+- 2. nominare l’organo mancante o un commissario.
+
+<sup>2</sup> Se non è possibile organizzare la fondazione conformemente al suo fine, l’autorità di vigilanza ne devolve il patrimonio a un’altra fondazione avente uno scopo quanto possibile affine.
+
+<sup>3</sup> La fondazione si assume le spese di queste misure. L’autorità di vigilanza può obbligarla a versare un anticipo alle persone nominate.
+
+<sup>4</sup> La fondazione può, per gravi motivi, chiedere all’autorità di vigilanza la revoca di persone da essa nominate.
+
+[^art_83d-1]: Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ##### C. Vigilanza
 
@@ -1085,15 +1156,9 @@ L’ufficio di revisione verifica ogni anno la contabilità e la situazione patr
 
 [^art_84a-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 
-##### Cter. Contabilità
-
 ###### Art. 84*b*[^art_84b-1]
 
-<sup>1</sup> La fondazione tiene una contabilità. Le disposizioni del Codice delle obbligazioni concernenti la contabilità commerciale sono applicabili per analogia.
-
-<sup>2</sup> Se la fondazione esercita un’impresa in forma commerciale, le disposizioni del diritto della società anonima concernenti l’allestimento e la pubblicazione del conto annuale sono applicabili per analogia.
-
-[^art_84b-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
+[^art_84b-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni (RU 2005 4545; FF 2003 7053 7093). Abrogato dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effeto dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ##### D. Modificazione
 
@@ -1227,7 +1292,7 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 [^art_89bis-5]: RS 831.40
 [^art_89bis-6]: L’art. 13*a* entrerà in vigore con una 11<sup>a</sup> revisione dell’AVS.
 [^art_89bis-7]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635 4638; FF 2003 5557).
-[^art_89bis-8]: Introdotto dal n.1 dell'all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
+[^art_89bis-8]: Introdotto dal n.1 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 [^art_89bis-9]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803 1805; FF 2005 5283 5295).
 [^art_89bis-10]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.40). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677 1699; FF 2000 2431).
 
@@ -1313,6 +1378,16 @@ Chi vuol contrarre un nuovo matrimonio deve fornire la prova che il suo matrimon
 
 <sup>3</sup> La cerimonia religiosa non può avvenire prima della celebrazione del matrimonio civile.
 
+###### Abis. Elusione <br>del diritto <br>in materia <br>di stranieri
+
+###### Art. 97*a*[^art_97a-1]
+
+<sup>1</sup> L’ufficiale dello stato civile si rifiuta di procedere se il fidanzato o la fidanzata manifestamente non intende creare l’unione coniugale bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri.
+
+<sup>2</sup> Egli sente i fidanzati e può sollecitare informazioni da altre autorità o terzi.
+
+[^art_97a-1]: Introdotto dal n. II 4 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RS 142.20).
+
 ###### B. Procedura preparatoria
 
 ###### I. Domanda
@@ -1393,9 +1468,11 @@ Il matrimonio celebrato da un ufficiale dello stato civile può essere annullato
 
 - 1. al momento della celebrazione uno degli sposi era già coniugato e il precedente matrimonio non era stato sciolto per divorzio o morte del coniuge;
 - 2. al momento della celebrazione uno degli sposi non era capace di discernimento e da allora non ha riacquistato la capacità di discernimento;
-- 3. [^art_105-1] la celebrazione era vietata per parentela.
+- 3. [^art_105-1] la celebrazione era vietata per parentela;
+- 4. [^art_105-2] uno degli sposi non intendeva creare l’unione coniugale bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri.
 
 [^art_105-1]: Nuovo testo giusta il n. 8 dell’all. alla LF del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2006 (RS 211.231).
+[^art_105-2]: Introdotto dal n. II 4 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RS 142.20).
 
 ###### II. Azione
 
@@ -1435,6 +1512,10 @@ Un coniuge può domandare la nullità del matrimonio se:
 <sup>1</sup> La nullità del matrimonio produce effetti soltanto dopo essere stata pronunciata dal giudice; fino alla sentenza il matrimonio produce tutti gli effetti di un matrimonio valido, eccetto i diritti di successione che il coniuge superstite perde in ogni caso.
 
 <sup>2</sup> Le disposizioni relative al divorzio si applicano per analogia agli effetti della sentenza di nullità sui coniugi e sui figli.
+
+<sup>3</sup> La presunzione di paternità del marito decade se il matrimonio è dichiarato nullo perché contratto allo scopo di eludere le prescrizioni relative all’ammissione e al soggiorno degli stranieri.[^art_109-1]
+
+[^art_109-1]: Introdotto dal n. II 4 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RS 142.20).
 
 ###### E. Competenza <br>e procedura
 
@@ -2957,7 +3038,9 @@ La procedura di accertamento o di contestazione della filiazione è stabilita da
 [^capo_quarto_dell_adozione-1]: Originario capo terzo
 [^capo_quarto_dell_adozione-2]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
-###### A. Adozione di minori <br>I. Condizioni <br>generali
+###### A. Adozione di minori
+
+###### I. Condizioni <br>generali
 
 ###### Art. 264[^art_264-1]
 
@@ -3490,7 +3573,7 @@ Se i genitori trascurano ostinatamente il loro obbligo di mantenimento o se vi �
 
 [^art_293-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
-###### I. Genitori <br>affilianti
+###### H. Genitori <br>affilianti
 
 ###### Art. 294[^art_294-1]
 
@@ -4441,7 +4524,7 @@ Sono ineleggibili:
 - 3. le persone che hanno una seria collisione d’interesse od inimicizia col tutelato;
 - 4. i membri delle autorità di tutela competenti, in quanto si possano trovare altre persone idonee.
 
-[^art_384-1]: La privazione dei diritti civici è ora abolita (abrogazione degli art. 52, 76, 171 e 284 CP – RS 311.0 – e degli art. 28 cpv. 2 per. 2 nel testo del 13 giu. 1927 – CS 3 371 - 29 cpv. 2 per. 2 nel testo del 13 giu. 1941 - CS 3 371 –, 39 e 57, nel testo del 13 giu. 1941, CPM – RS 321.0). Gli effetti di tale privazione, pronunciata secondo il diritto penale ordinario in sentenze anteriori al 1° lug. 1971, non sono per altro cessati quanto all’eleggibilità a un pubblico ufficio (RS 311.0 in fine, disp. fin. mod. 18 mar. 1971 n. III 3 cma 3) e, del pari, per gli effetti di tale privazione pronunciata secondo il diritto penale militare in sentenze anteriori al 1° feb. 1975 (RS 321.0 in fine, disp. fin. mod. 4 ott. 1974 n. II 2).
+[^art_384-1]: La privazione dei diritti civici è ora abolita (abrogazione degli art. 52, 76, 171 e 284 CP – RS 311.0 – e degli art. 28 cpv. 2 per. 2 nel testo del 13 giu. 1927 – CS 3 371 - 29 cpv. 2 per. 2 nel testo del 13 giu. 1941 – CS 3 371 –, 39 e 57, nel testo del 13 giu. 1941, CPM – RS 321.0). Gli effetti di tale privazione, pronunciata secondo il diritto penale ordinario in sentenze anteriori al 1° lug. 1971, non sono per altro cessati quanto all’eleggibilità a un pubblico ufficio (RS 311.0 in fine, disp. fin. mod. 18 mar. 1971 n. III 3 cma 3) e, del pari, per gli effetti di tale privazione pronunciata secondo il diritto penale militare in sentenze anteriori al 1° feb. 1975 (RS 321.0 in fine, disp. fin. mod. 4 ott. 1974 n. II 2).
 
 ###### B. Procedura per la nomina
 
@@ -4532,8 +4615,10 @@ L’autorità tutoria prende gli opportuni provvedimenti ogni qualvolta una sost
 - 1. di prolungata assenza di una persona d’ignota dimora;
 - 2. di incapacità di una persona a provvedere da sé medesima all’amministrazione della propria sostanza od a scegliersi un rappresentante, quando non sia il caso di costituire la tutela;
 - 3. di incertezza circa gli eredi chiamati ad una successione, o di salvaguardia degli interessi di un infante concepito;
-- 4. di mancanza degli organi necessari di una corporazione o fondazione, quando non sia altrimenti provveduto all’amministrazione;
+- 4. ...[^art_393-1]
 - 5. di pubbliche collette per fine di beneficenza o di pubblica utilità, in quanto non sia provveduto all’amministrazione ed applicazione del denaro raccolto.
+
+[^art_393-1]: Abrogato dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### 2. Ad istanza dell’interessato
 
@@ -6795,7 +6880,7 @@ La ripresa e l’imputazione di aziende e fondi agricoli sono rette dalla legge 
 
 ###### Art. 621 a 625[^art_621-1]
 
-[^art_621-1]: Abrogati dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale (RS 211.412.11).
+[^art_621-1]: Abrogati dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale (RS 211.412.11)
 
 ###### A. Obbligo di collazione
 
@@ -6933,7 +7018,7 @@ L’azione di rescissione del contratto di divisione è soggetta alle norme dell
 
 ##### A. Caratteri della proprietà
 
-##### I. In generale
+###### I. In generale
 
 ###### Art. 641
 
@@ -9930,11 +10015,15 @@ Il pegno posteriore di un credito richiede per la sua validità l’avviso scrit
 
 <sup>2</sup> Se però tali redditi accessori risultano da titoli speciali si ritengono compresi nel pegno in quanto siano formalmente impegnati essi medesimi e salvo patto contrario.
 
-###### II. Rappresentanza delle azioni impegnate
+###### II. Rappresentanza di azioni e di quote sociali di una società a garanzia limitata costituite in <br>pegno
 
 ###### Art. 905
 
-Nelle assemblee generali, le azioni costituite in pegno sono rappresentate dall’azionista e non dal creditore pignoratizio.
+<sup>1</sup> Nelle assemblee generali, le azioni costituite in pegno sono rappresentate dall’azionista e non dal creditore pignoratizio.
+
+<sup>2</sup> Nelle assemblee dei soci, le quote sociali di una società a garanzia limitata costituite in pegno sono rappresentate dal socio e non dal creditore pignoratizio.[^art_905-1]
+
+[^art_905-1]: Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### III. Amministrazione e <br>riscossione
 
@@ -10370,6 +10459,8 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 - 6. la protezione dei dati;
 - 7. la conservazione dei dati a lungo termine e la loro archiviazione.
 
+<sup>3</sup> Il Dipartimento federale di giustizia e polizia e il Dipartimento federale della difesa, della protezione della popolazione e dello sport definiscono modelli di dati e interfaccia uniformi per il registro fondiario e per la misurazione catastale.
+
 [^art_949a-1]: Introdotto giusta il n. I della LF del 4 ott. 1991 (RU 1993 1404 1409; FF 1988 III 821). Nuovo testo giusta il n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RS 943.03).
 
 ###### 5. Mappa <br>catastale
@@ -10701,13 +10792,13 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 <sup>3</sup> La correzione di meri errori di scritturazione si fa d’officio, a norma di analogo regolamento da emanarsi dal Consiglio federale.
 
-## Titolo finale: <br>Dell’entrata in vigore e dell’applicazione del Codice civile
+#### Titolo finale: <br>Dell’entrata in vigore e dell’applicazione del Codice civile
 
-### Capo primo: <br>Dell’applicazione del vecchio e del nuovo diritto
+##### Capo primo: <br>Dell’applicazione del vecchio e del nuovo diritto
 
-#### A. Disposizioni generali
+###### A. Disposizioni generali
 
-##### I. Regola della non retroattività
+###### I. Regola della non retroattività
 
 ###### Art. 1
 
@@ -10717,7 +10808,7 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 <sup>3</sup> Invece i fatti compiutisi posteriormente sono regolati dal diritto nuovo, salve le eccezioni previste dalla legge.
 
-##### II. Retroattività
+###### II. Retroattività
 
 ###### 1. Ordine <br>pubblico e buoni costumi
 
@@ -10739,9 +10830,9 @@ I rapporti giuridici, il cui oggetto è regolato dalla legge indipendentemente d
 
 I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al momento dell’entrata in vigore di questo codice non derivava ancora un diritto acquisito, sono da questo momento regolati nei loro effetti giuridici dalla legge nuova.
 
-#### B. Diritto delle persone
+###### B. Diritto delle persone
 
-##### I. Esercizio dei diritti civili
+###### I. Esercizio dei diritti civili
 
 ###### Art. 5
 
@@ -10749,7 +10840,7 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 
 <sup>2</sup> Tuttavia se al momento dell’entrata in vigore della legge nuova qualcuno avesse l’esercizio dei diritti civili secondo la legge anteriore, ma non secondo la legge nuova, egli sarà riconosciuto capace anche posteriormente.
 
-##### II. Scomparsa
+###### II. Scomparsa
 
 ###### Art. 6
 
@@ -10759,7 +10850,7 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 
 <sup>3</sup> Le procedure in corso al momento dell’entrata in vigore del Codice civile saranno ricominciate secondo le disposizioni della legge nuova, tenuto calcolo del tempo già trascorso, oppure, a richiesta degli interessati, saranno proseguite secondo la legge anteriore, osservati i termini della medesima.
 
-##### II*a*. Banca dati centrale dello stato civile
+###### II*a*. Banca dati centrale dello stato civile
 
 ###### Art. 6*a*[^art_6a-1]
 
@@ -10769,7 +10860,9 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 
 [^art_6a-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
 
-##### III. Persone giuridiche
+###### III. Persone giuridiche
+
+###### 1. In genere
 
 ###### Art. 6*b*[^art_6b-1]
 
@@ -10781,9 +10874,18 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 
 [^art_6b-1]: Originario art. 7 e art. 6*a*.
 
-#### C. Diritto di famiglia
+###### 2. Contabilità <br>e ufficio di revisione
 
-##### I. Celebrazione del matrimonio
+###### Art. 6*c*[^art_6c-1]
+
+Le disposizioni della modifica del 16 dicembre 2005[^art_6c-2] concernenti la contabilità e l’ufficio di revisione si applicano dal primo esercizio che comincia con l’entrata in vigore della presente legge o successivamente.
+
+[^art_6c-1]: Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_6c-2]: RU 2007 4791; FF 2002 2841, 2004 3545
+
+###### C. Diritto di famiglia
+
+###### I. Celebrazione del matrimonio
 
 ###### Art. 7[^art_7-2]
 
@@ -10794,7 +10896,7 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 [^art_7-2]: Introdotto dal n. 4 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227 1307; FF 1991 III 1).
 [^art_7-3]: RU 1999 1118; FF 1996 I 1
 
-##### Ibis. Divorzio
+###### Ibis. Divorzio
 
 ###### 1. Principio
 
@@ -10831,7 +10933,7 @@ Nei processi di divorzio pendenti al momento dell’entrata in vigore della modi
 [^art_7c-1]: Nuovo testo giusta il n. I della LF del 19 dic. 2003 (Termine di separazione nel diritto del divorzio), in vigore dal 1° giu. 2004 (RU 2004 2161 2162; FF 2003 7101 5066).
 [^art_7c-2]: RU 2004 2161
 
-##### Iter. Effetti del matrimonio in generale
+###### Iter. Effetti del matrimonio in generale
 
 ###### 1. Principio
 
@@ -10857,7 +10959,7 @@ La svizzera maritatasi sotto la legge anteriore può entro un anno dall’entrat
 
 [^art_8b-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
 
-##### II. Regime dei beni nei <br>matrimoni celebrati prima del 1° gennaio 1912
+###### II. Regime dei beni nei <br>matrimoni celebrati prima del 1° gennaio 1912
 
 ###### Art. 9[^art_9-1]
 
@@ -10866,7 +10968,7 @@ Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono
 [^art_9-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 [^art_9-2]: Per l’applicazione del diritto transitorio vedi anche le previgenti disposizioni del titolo sesto, alla fine del Codice civile.
 
-##### II.bis Regime dei beni nei <br>matrimoni celebrati dopo il 1o gennaio 1912
+###### II.bis Regime dei beni nei <br>matrimoni celebrati dopo il 1o gennaio 1912
 
 ###### 1. In genere
 
@@ -11008,7 +11110,7 @@ Le norme sulla protezione dei creditori in caso di modificazione del regime dei 
 
 [^art_11a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
-##### III. Filiazione in genere
+###### III. Filiazione in genere
 
 ###### Art. 12[^art_12-1]
 
@@ -11076,7 +11178,7 @@ Le disposizioni della legge nuova sulla contestazione del riconoscimento dopo il
 
 [^art_12d-1]: Introdotto dal n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
-##### IV. Azione di paternità
+###### IV. Azione di paternità
 
 ###### 1. Azioni <br>pendenti
 
@@ -11098,23 +11200,23 @@ Le disposizioni della legge nuova sulla contestazione del riconoscimento dopo il
 
 [^art_13a-1]: Introdotto dal n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
-#### IVbis. Termine per l’accertamento e la <br>contestazione del rapporto di <br>filiazione
+###### IVbis. Termine per l’accertamento e la <br>contestazione del rapporto di <br>filiazione
 
-##### Art. 13*b*[^art_13b-1]
+###### Art. 13*b*[^art_13b-1]
 
 Chi raggiunge la maggiore età in virtù dell’entrata in vigore della legge federale del 7 ottobre 1994 può in ogni caso proporre ancora entro un anno azione di accertamento o contestazione del rapporto di filiazione.
 
 [^art_13b-1]: Introdotto dal n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126 1132; FF 1993 I 921).
 
-#### IVter. Alimenti
+###### IVter. Alimenti
 
-##### Art. 13*c*[^art_13c-1]
+###### Art. 13*c*[^art_13c-1]
 
 Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7 ottobre 1994 fino al raggiungimento della maggiore età vanno versati fino al compimento dei 20 anni.
 
 [^art_13c-1]: Introdotto dal n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126 1132; FF 1993 I 921).
 
-##### V. Tutela
+###### V. Tutela
 
 ###### Art. 14
 
@@ -11124,7 +11226,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 <sup>3</sup> Le tutele incominciate secondo il diritto anteriore, non ammesse dal nuovo codice, devono essere sciolte, ma sussistono sino alla dichiarazione di scioglimento.
 
-##### VI. Privazione della libertà a scopo <br>d’assistenza
+###### VI. Privazione della libertà a scopo <br>d’assistenza
 
 ###### Art. 14*a*[^art_14a-1]
 
@@ -11134,9 +11236,9 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 [^art_14a-1]: Introdotto dal n. II della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 3l 35; FF 1977 III 1).
 
-#### D. Diritto <br>successorio
+###### D. Diritto <br>successorio
 
-##### I. Eredi e <br>devoluzione
+###### I. Eredi e <br>devoluzione
 
 ###### Art. 15
 
@@ -11144,7 +11246,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 <sup>2</sup> Questa disposizione si riferisce tanto agli eredi quanto alla devoluzione dell’eredità.
 
-##### II. Disposizioni a causa di morte
+###### II. Disposizioni a causa di morte
 
 ###### Art. 16
 
@@ -11154,9 +11256,9 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 <sup>3</sup> Quando il disponente sia morto dopo l’entrata in vigore di questo codice, l’azione di riduzione per sorpasso della porzione disponibile e quella di nullità circa il modo di disporre, sono regolate dal nuovo codice, per tutte le disposizioni a causa di morte.
 
-#### E. Diritti reali
+###### E. Diritti reali
 
-##### I. In genere
+###### I. In genere
 
 ###### Art. 17
 
@@ -11166,7 +11268,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 <sup>3</sup> Se questi diritti non potessero essere costituiti secondo il nuovo codice, rimangono sottoposti alla legge anteriore.
 
-##### II. Azione per l’iscrizione nel registro
+###### II. Azione per l’iscrizione nel registro
 
 ###### Art. 18
 
@@ -11176,7 +11278,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 <sup>3</sup> L’estensione di un diritto reale costituito mediante atto giuridico, prima dell’entrata in vigore di questo codice, è mantenuta anche sotto l’impero della legge nuova, in quanto non sia incompatibile con la stessa.
 
-##### III. Prescrizione acquisitiva
+###### III. Prescrizione acquisitiva
 
 ###### Art. 19
 
@@ -11184,7 +11286,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 <sup>2</sup> Se però una prescrizione acquisitiva, ammessa anche dalla nuova legge, era già cominciata sotto la legge anteriore, il tempo trascorso fino all’entrata in vigore di questo codice è computato proporzionalmente nel termine della legge nuova.
 
-##### IV. Diritti di proprietà speciali
+###### IV. Diritti di proprietà speciali
 
 ###### 1. Alberi <br>nell’altrui fondo
 
@@ -11224,13 +11326,13 @@ Per assoggettare alla nuova legge la proprietà per piani trasformata e iscriver
 
 [^art_20quater-1]: Introdotto dal n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009 1022; FF 1962 1809).
 
-##### V. Servitù
+###### V. Servitù
 
 ###### Art. 21
 
 Le servitù costituite prima dell’entrata in vigore di questo codice rimangono in vigore senza iscrizione anche dopo l’introduzione del registro fondiario, ma finché non sono iscritte non sono opponibili ai terzi di buona fede.
 
-##### VI. Pegno <br>immobiliare
+###### VI. Pegno <br>immobiliare
 
 ###### 1. Riconoscimento dei titoli preesistenti
 
@@ -11338,7 +11440,7 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 [^art_33-1]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
 
-##### VII. Pegno <br>mobiliare
+###### VII. Pegno <br>mobiliare
 
 ###### 1. Formalità
 
@@ -11356,7 +11458,7 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 <sup>2</sup> Il patto di decadenza del pegno a favore del creditore, stipulato prima dell’entrata in vigore del nuovo codice diventa inefficace a partire da questo momento.
 
-##### VIII. Diritto di ritenzione
+###### VIII. Diritto di ritenzione
 
 ###### Art. 36
 
@@ -11366,13 +11468,13 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 <sup>3</sup> Gli effetti dei diritti di ritenzione già costituiti sono soggetti alle disposizioni della legge nuova.
 
-##### IX. Possesso
+###### IX. Possesso
 
 ###### Art. 37
 
 Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codice.
 
-##### X. Registro fondiario
+###### X. Registro fondiario
 
 ###### 1. Impianto del registro
 
@@ -11382,17 +11484,15 @@ Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codi
 
 <sup>2</sup> In quanto sarà possibile gli impianti dei registri analoghi e le misurazioni già esistenti saranno conservati come parti integranti del nuovo ordinamento.
 
-###### 2. Misurazione
+###### 2. Misurazione <br>ufficiale <br>a. Finanziamento
 
-###### a. Spese
+###### Art. 39[^art_39-2]
 
-###### Art. 39
+<sup>1</sup> La Confederazione e i Cantoni finanziano congiuntamente la misurazione ufficiale.
 
-<sup>1</sup> Le spese della misurazione saranno sopportate principalmente dalla Confederazione.
+<sup>2</sup> L’Assemblea federale disciplina i dettagli in un’ordinanza. Quest’ultima rappresenta la base per i contributi globali fissati in accordi di programma.
 
-<sup>2</sup> Questa disposizione è applicabile a tutte le misurazioni fatte dal principio del 1907.
-
-<sup>3</sup> Le ulteriori norme circa il riparto delle spese saranno definitivamente fissate dall’Assemblea federale.
+[^art_39-2]: Nuovo testo giusta il n. II 1 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 
 ###### b. Relazione col registro fondiario
 
@@ -11474,9 +11574,9 @@ Le disposizioni di questo codice sui diritti reali sono applicabili in generale 
 
 <sup>3</sup> Per contro, fin che non sia introdotto il registro fondiario od un altro organo di pubblicità parificato al medesimo, non possono verificarsi gli effetti derivanti dal registro a favore dei terzi di buona fede.
 
-#### F. Prescrizione
+###### F. Prescrizione
 
-##### Art. 49
+###### Art. 49
 
 <sup>1</sup> Ove questo codice stabilisca dei termini di prescrizione di cinque o più anni, si computa anche il termine decorso di una prescrizione già cominciata anteriormente all’entrata in vigore del medesimo, ma in tal caso, perché la prescrizione si compia, è necessario il decorso di almeno due anni da quel momento.
 
@@ -11484,23 +11584,23 @@ Le disposizioni di questo codice sui diritti reali sono applicabili in generale 
 
 <sup>3</sup> Del resto la prescrizione è regolata a partire da questo punto dalle disposizioni della legge nuova.
 
-#### G. Forme dei contratti
+###### G. Forme dei contratti
 
-##### Art. 50
+###### Art. 50
 
 I contratti conchiusi prima dell’entrata in vigore di questo codice rimangono validi anche se la loro forma non corrisponde alle prescrizioni della legge nuova.
 
-### Capo secondo: Disposizioni introduttive e transitorie
+##### Capo secondo: Disposizioni introduttive e transitorie
 
-#### A. Abrogazione del diritto civile cantonale
+###### A. Abrogazione del diritto civile cantonale
 
-##### Art. 51
+###### Art. 51
 
 Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di diritto civile dei Cantoni, salvo diversa disposizione del diritto federale.
 
-#### B. Leggi cantonali complementari
+###### B. Leggi cantonali complementari
 
-##### I. Diritti e doveri dei Cantoni
+###### I. Diritti e doveri dei Cantoni
 
 ###### Art. 52
 
@@ -11516,7 +11616,7 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 [^art_52-2]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
 [^art_52-3]: Introdotto dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
 
-##### II. Disposizioni della Confederazione in luogo dei Cantoni
+###### II. Disposizioni della Confederazione in luogo dei Cantoni
 
 ###### Art. 53
 
@@ -11524,9 +11624,9 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 
 <sup>2</sup> Se un Cantone non fa uso delle facoltà di emanare disposizioni complementari in una materia nella quale non sono necessarie si applicheranno semplicemente le disposizioni di questo codice.
 
-#### C. Designazione delle autorità competenti
+###### C. Designazione delle autorità competenti
 
-##### Art. 54
+###### Art. 54
 
 <sup>1</sup> Dove questo codice parla di un’autorità competente, i Cantoni stabiliscono quale essa sia fra le autorità costituite o da costituirsi.
 
@@ -11534,33 +11634,33 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 
 <sup>3</sup> La procedura avanti l’autorità competente è stabilita dai Cantoni.
 
-#### D. Atti pubblici
+###### D. Atti pubblici
 
-##### Art. 55
+###### Art. 55
 
 <sup>1</sup> I Cantoni possono stabilire per il loro territorio le norme relative alla celebrazione degli atti pubblici.
 
 <sup>2</sup> Stabiliscono pure le norme relative alla celebrazione degli atti pubblici in lingua straniera.
 
-#### E. Concessioni idrauliche
+###### E. Concessioni idrauliche
 
-##### Art. 56[^art_56-1]
+###### Art. 56[^art_56-2]
 
 Fino all’emanazione di una legge federale sulle concessioni di diritti d’acqua vale la disposizione seguente:
 
 Le concessioni di acque pubbliche, in quanto siano date per almeno trent’anni od a tempo indeterminato e non costituiscano una servitù a favore di un dato fondo dominante, possono essere intavolate nel registro fondiario come diritti reali per sé stanti e permanenti.
 
-[^art_56-1]: Vedi ora l’art. 59 della LF del 22 dic. 1916 sulla utilizzazione delle forze idriche (RS 721.80).
+[^art_56-2]: Vedi ora l’art. 59 della LF del 22 dic. 1916 sulla utilizzazione delle forze idriche (RS 721.80).
 
-#### F. a H. ...
+###### F. a H. ...
 
-##### Art. 57[^art_57-3]
+###### Art. 57[^art_57-3]
 
 [^art_57-3]: Abrogato dall’art. 53 cpv. 1 lett. b della LF dell’8 nov. 1934 su le banche e le casse di risparmio (RS 952.0).
 
-#### J. Modificazioni della legge <br>sull’esecuzione e sul fallimento
+###### J. Modificazioni della legge <br>sull’esecuzione e sul fallimento
 
-##### Art. 58[^art_58-1]
+###### Art. 58[^art_58-1]
 
 La legge federale dell’11 aprile 1889[^art_58-2] sulla esecuzione e sul fallimento rimarrà modificata come segue dall’entrata in vigore del presente codice:
 
@@ -11570,9 +11670,9 @@ La legge federale dell’11 aprile 1889[^art_58-2] sulla esecuzione e sul fallim
 [^art_58-2]: RS 281.1
 [^art_58-3]: Testo inserito nella L menzionata. Per il testo degli art. 132bis, 141 cpv. 3 e 258 cpv. 4 vedi RU 24 233 tit. fin. art. 60.
 
-#### K. Applicazione del diritto <br>svizzero e <br>straniero
+###### K. Applicazione del diritto <br>svizzero e <br>straniero
 
-##### Art. 59[^art_59-1]
+###### Art. 59[^art_59-1]
 
 <sup>1</sup> La legge federale del 25 giugno 1891[^art_59-2] sui rapporti di diritto civile dei domiciliati e dei dimoranti rimane in vigore per ciò che riguarda i rapporti giuridici degli svizzeri all’estero e degli stranieri nella Svizzera e per i casi di conflitto di leggi cantonali.
 
@@ -11586,9 +11686,9 @@ La legge federale dell’11 aprile 1889[^art_58-2] sulla esecuzione e sul fallim
 [^art_59-2]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1. RU 1988 1776 all. n. I lett. a]. Vedi ora la LF del 18 dic. 1987 sul diritto internazionale privato (RS 291).
 [^art_59-3]: Abrogato dal n. I 2 della LF del 5 ott. 1984 (RU 1986 122; FF 1979 II 1119).
 
-#### L. Abrogazione di leggi federali
+###### L. Abrogazione di leggi federali
 
-##### Art. 60[^art_60-1]
+###### Art. 60[^art_60-1]
 
 <sup>1</sup> Colla entrata in vigore di questa legge rimangono abrogate le disposizioni di diritto civile federale incompatibili colla medesima.
 
@@ -11607,31 +11707,31 @@ Il Codice federale delle obbligazioni del 14 giugno 1881[^art_60-4].
 [^art_60-3]: [RU 5 556]
 [^art_60-4]: [RU 5 577, 11 490; RS 221.229.1 art. 103 cpv. 1]
 
-#### M. Disposizioni finali
+###### M. Disposizioni finali
 
-##### Art. 61[^art_61-1]
+###### Art. 61[^art_61-2]
 
 <sup>1</sup> La presente legge entrerà in vigore col 1° gennaio 1912.
 
 <sup>2</sup> Il Consiglio federale potrà, con l’autorizzazione dell’Assemblea federale, anticipare l’entrata in vigore di singole disposizioni.
 
-[^art_61-1]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. del CO, in vigore dal 1° gen. 1912 (RS 220).
+[^art_61-2]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. del CO, in vigore dal 1° gen. 1912 (RS 220).
 
-## Testo delle disposizioni previgenti del titolo sesto[^testo_delle_disposizioni_previgenti_del_-1]
+### Testo delle disposizioni previgenti del titolo sesto[^testo_delle_disposizioni_previgenti_del_-1]
 
 [^testo_delle_disposizioni_previgenti_del_-1]: CS 2 3. Tuttora applicabile come diritto transitorio in quanto previsto dagli art. 9*a* e segg. del titolo finale (revisione del diritto matrimoniale, del 5 ott. 1984).
 
-### Titolo sesto: Del regime dei beni fra i coniugi
+#### Titolo sesto: Del regime dei beni fra i coniugi
 
-#### Capo primo: Disposizioni generali
+##### Capo primo: Disposizioni generali
 
-##### A. Regime <br>comune
+###### A. Regime <br>comune
 
 ###### Art. 178
 
 I coniugi sono sottoposti al regime dell’unione dei beni in quanto non abbiano altrimenti disposto per convenzione matrimoniale o non sia loro applicato il regime eccezionale.
 
-##### B. Regime <br>convenzionale
+###### B. Regime <br>convenzionale
 
 ###### I. Scelta del regime
 
@@ -11661,7 +11761,7 @@ I coniugi sono sottoposti al regime dell’unione dei beni in quanto non abbiano
 
 <sup>3</sup> La convenzione matrimoniale diventa opponibile ai terzi secondo le prescrizioni relative al registro dei beni matrimoniali.
 
-##### C. Regime <br>eccezionale
+###### C. Regime <br>eccezionale
 
 ###### I. Separazione legale
 
@@ -11719,7 +11819,7 @@ Il giudice ordina la separazione dei beni ad istanza di un creditore ove questi 
 
 <sup>3</sup> Il ripristino è comunicato d’officio, per la sua iscrizione, al registro dei beni matrimoniali.
 
-##### D. Cambiamento di regime
+###### D. Cambiamento di regime
 
 ###### I. Garanzie dei creditori
 
@@ -11741,7 +11841,7 @@ Il giudice ordina la separazione dei beni ad istanza di un creditore ove questi 
 
 <sup>3</sup> Il marito è obbligato, a richiesta della moglie, a fornire garanzia per i beni di questa che rimangono a sua disposizione durante la liquidazione.
 
-##### E. Beni riservati
+###### E. Beni riservati
 
 ###### I. Costituzione
 
@@ -11777,9 +11877,9 @@ Sono beni riservati per legge:
 
 Se un coniuge afferma che un oggetto è bene riservato deve fornirne la prova.
 
-#### Capo secondo: Dell’unione dei beni
+##### Capo secondo: Dell’unione dei beni
 
-##### A. Proprietà
+###### A. Proprietà
 
 ###### I. Sostanza <br>coniugale
 
@@ -11831,7 +11931,7 @@ Se un coniuge afferma che un oggetto è bene riservato deve fornirne la prova.
 
 Insieme con la stima, ed entro il termine di sei mesi dall’apporto della moglie, può essere convenuto, con le norme stabilite per le convenzioni matrimoniali, che il marito diventi proprietario dell’apporto medesimo e che il credito della moglie per il valore di stima rimanga invariato.
 
-##### B. Amministrazione, godimento e disposizione
+###### B. Amministrazione, godimento e disposizione
 
 ###### I. Amministrazione
 
@@ -11879,7 +11979,7 @@ La moglie dispone della sostanza coniugale nella misura in cui rappresenta l’u
 
 <sup>2</sup> Se il marito lo rifiuta, la moglie può ricorrere all’autorità tutoria.
 
-##### C. Garanzia degli apporti della moglie
+###### C. Garanzia degli apporti della moglie
 
 ###### Art. 205
 
@@ -11891,7 +11991,7 @@ La moglie dispone della sostanza coniugale nella misura in cui rappresenta l’u
 
 [^art_205-1]: RS 281.1
 
-##### D. Responsabilità
+###### D. Responsabilità
 
 ###### I. Del marito
 
@@ -11931,7 +12031,7 @@ Il marito è responsabile:
 
 <sup>2</sup> È riservata in ogni caso l’azione di indebito arricchimento.
 
-##### E. Compensi
+###### E. Compensi
 
 ###### I. Scadenza
 
@@ -11963,7 +12063,7 @@ Il marito è responsabile:
 
 [^art_211-1]: RS 281.1
 
-##### F. Scioglimento della unione dei beni
+###### F. Scioglimento della unione dei beni
 
 ###### I. Premorienza della moglie
 
@@ -11989,9 +12089,9 @@ Morendo il marito, la moglie ricupera i beni da lei apportati che si rinvenisser
 
 <sup>3</sup> Le convenzioni matrimoniali possono stabilire un altro modo di ripartire gli aumenti e le diminuzioni.
 
-#### Capo terzo: Della comunione di beni
+##### Capo terzo: Della comunione di beni
 
-##### A. Comunione universale
+###### A. Comunione universale
 
 ###### I. Beni <br>matrimoniali
 
@@ -12139,7 +12239,7 @@ Durante la comunione le procedure di esecuzione per debiti a carico dei beni com
 
 Il coniuge superstite può domandare che nella divisione i beni da esso apportati nella comunione gli sieno attribuiti imputandoli alla sua quota.
 
-##### B. Comunione prorogata
+###### B. Comunione prorogata
 
 ###### I. Condizioni
 
@@ -12222,7 +12322,7 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>3</sup> La liquidazione non può essere fatta intempestivamente.
 
-##### C. Comunione limitata
+###### C. Comunione limitata
 
 ###### I. Con separazione di beni
 
@@ -12262,9 +12362,9 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>3</sup> Le convenzioni matrimoniali possono stabilire un altro modo di ripartire gli aumenti e le diminuzioni.
 
-#### Capo quarto: Della separazione dei beni
+##### Capo quarto: Della separazione dei beni
 
-##### A. In genere
+###### A. In genere
 
 ###### Art. 241
 
@@ -12272,7 +12372,7 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>2</sup> Se è stabilita per convenzione matrimoniale, si riferisce pure all’intiera sostanza in quanto il contratto medesimo non contenga speciali eccezioni.
 
-##### B. Proprietà, amministrazione e godimento
+###### B. Proprietà, amministrazione e godimento
 
 ###### Art. 242
 
@@ -12282,7 +12382,7 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>3</sup> La rinuncia della moglie al diritto di riprendere in ogni tempo l’amministrazione della sua sostanza è nulla.
 
-##### C. Responsabilità pei debiti
+###### C. Responsabilità pei debiti
 
 ###### I. In genere
 
@@ -12302,13 +12402,13 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>2</sup> Sono riservate le disposizioni circa la dote.
 
-##### D. Rendite e guadagni
+###### D. Rendite e guadagni
 
 ###### Art. 245
 
 Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui lavoro provengono.
 
-##### E. Contribuzioni della moglie alle spese comuni
+###### E. Contribuzioni della moglie alle spese comuni
 
 ###### Art. 246
 
@@ -12318,7 +12418,7 @@ Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui la
 
 <sup>3</sup> Il marito non è tenuto a restituire i contributi della moglie.
 
-##### F. Dote
+###### F. Dote
 
 ###### Art. 247
 
@@ -12326,9 +12426,9 @@ Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui la
 
 <sup>2</sup> I beni così conferiti al marito soggiacciono alle norme dell’unione dei beni, salva convenzione contraria.
 
-#### Capo quinto: Del registro dei beni matrimoniali
+##### Capo quinto: Del registro dei beni matrimoniali
 
-##### A. Effetti
+###### A. Effetti
 
 ###### Art. 248
 
@@ -12336,7 +12436,7 @@ Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui la
 
 <sup>2</sup> Gli eredi del coniuge defunto non sono considerati come terzi.
 
-##### B. Iscrizione
+###### B. Iscrizione
 
 ###### I. Oggetto
 
@@ -12356,7 +12456,7 @@ Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui la
 
 <sup>3</sup> L’iscrizione nel registro del domicilio precedente perde i suoi effetti col decorso di tre mesi dal trasferimento del domicilio.
 
-##### C. Tenuta dei registri
+###### C. Tenuta dei registri
 
 ###### Art. 251
 
