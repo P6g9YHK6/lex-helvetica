@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20070501/it"
-version_date: "2007-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20080101/it"
+version_date: "2008-01-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -19,7 +19,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° maggio 2007)
+del 30 marzo 1911 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1640,7 +1640,7 @@ La condizione diretta allo scopo di promuovere un atto od una omissione illecita
 
 <sup>3</sup> Se fu pattuita una pena di recesso, colui che la diede può recedere dal contratto perdendo il denaro dato e colui che la ricevette restituendo il doppio.
 
-##### B. Trattenuta sulla mercede
+##### B. ...
 
 ###### Art. 159[^art_159-1]
 
@@ -1858,11 +1858,11 @@ Rimangono riservate le speciali disposizioni che la legge stabilisce per la tras
 
 <sup>3</sup> Questa assunzione di debiti ha del resto gli stessi effetti come quella di un singolo debito.
 
-<sup>4</sup> L’assunzione di un patrimonio o di un’azienda di società commerciali, società cooperative, associazioni, fondazioni o ditte individuali iscritte nel registro di commercio è disciplinata dalle disposizioni della legge del 3 ottobre 2003[^art_181-2] sulla fusione.[^art_181-3]
+<sup>4</sup> L’assunzione del patrimonio o dell’azienda di società commerciali, società cooperative, associazioni, fondazioni o imprese individuali iscritte nel registro di commercio è retta dalle disposizioni della legge del 3 ottobre 2003[^art_181-2] sulla fusione.[^art_181-3]
 
 [^art_181-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301).
 [^art_181-2]: RS 221.301
-[^art_181-3]: Introdotto dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301).
+[^art_181-3]: Introdotto dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione (RS 221.301). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### VI. ...
 
@@ -2501,11 +2501,11 @@ Se il contratto è conchiuso per più di un anno o per un tempo indeterminato, i
 
 ###### Art. 227*i*[^art_227i-1]
 
-Gli articoli 227*a* e 227*h* non si applicano se il compratore è iscritto nel registro di commercio come ditta o come persona autorizzata a firmare per una ditta individuale o una società commerciale, oppure se la vendita concerne una cosa che, per la sua natura, sia destinata soprattutto a un’impresa artigianale o industriale o a un uso professionale.
+Gli articoli 227*a*–227*h* non si applicano se il compratore è iscritto nel registro di commercio come impresa individuale o come persona autorizzata a firmare per un’impresa individuale o per una società commerciale, oppure se la vendita concerne una cosa che, per sua natura, è destinata soprattutto a un’impresa artigianale o industriale oppure a un uso professionale.
 
-[^art_227i-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085 1094).
+[^art_227i-1]: Introdotto dal n. I della LF del 23 mar. 1962 (RU 1962 1085). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-###### 6. Applicazione della legge sul <br>credito al <br>consumo
+###### 6. Applicazione della legge sul credito al consumo
 
 ###### Art. 228[^art_228-1]
 
@@ -4598,7 +4598,7 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 [^art_331e-3]: RS 210
 [^art_331e-4]: RS 831.42
 [^art_331e-5]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
-[^art_331e-6]: RS 831.40
+[^art_331e-6]: RS 831.40. Vedi ora l’art. 30*d*, 30*e**,* 30*g* e 83*a*.
 
 ###### 3. Restrizioni in caso di copertura insufficiente dell’istituto di previdenza
 
@@ -4610,7 +4610,7 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 [^art_331f-1]: Introdotto dal n. 2 dell’all. della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635 4638; FF 2003 5557).
 
-###### E. Diritti sulle invenzioni e sui design
+##### E. Diritti sulle invenzioni e sui design
 
 ###### Art. 332[^art_332-1]
 
@@ -4624,17 +4624,13 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 [^art_332-1]: Nuovo testo giusta il n. II 1 dell’all. alla L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 (RS 232.12).
 
-###### II. ...
-
 ###### Art. 332*a*[^art_332a-1]
-
-…
 
 [^art_332a-1]: Abrogato dal n. II 1 dell’all. alla L del 5 ott. 2001 sul design (RS 232.12).
 
 ##### F. Trasferimento del rapporto di lavoro
 
-##### 1. Effetti
+###### 1. Effetti
 
 ###### Art. 333
 
@@ -5481,7 +5477,9 @@ Il diritto imperativo federale e cantonale prevale sul contratto collettivo; non
 
 <sup>2</sup> Il contratto normale di lavoro può stabilire che clausole deroganti a singole sue disposizioni sono valide soltanto nella forma scritta.
 
-###### IV. Salari minimi <br>1. Condizioni
+###### IV. Salari minimi
+
+###### 1. Condizioni
 
 ###### Art. 360*a*[^art_360a-1]
 
@@ -5661,17 +5659,17 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 [^art_362-6]: Ora: del datore di lavoro.
 [^art_362-7]: Nuovo testo giusta il n. I del DF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472 1479; FF 1984 II 494).
 
-#### Titolo undecimo: Del contratto di appalto
+### Titolo undecimo: Del contratto di appalto
 
-##### A. Definizione
+#### A. Definizione
 
-###### Art. 363
+##### Art. 363
 
 L’appalto è un contratto per cui l’appaltatore si obbliga a compiere un’opera e il committente a pagare una mercede.
 
-##### B. Effetti
+#### B. Effetti
 
-###### I. Obblighi <br>dell’appaltatore
+##### I. Obblighi <br>dell’appaltatore
 
 ###### 1. In genere
 
@@ -5702,7 +5700,7 @@ L’appalto è un contratto per cui l’appaltatore si obbliga a compiere un’o
 
 <sup>1</sup> Ove l’appaltatore non cominci l’opera in tempo debito, o la differisca oltre il convenuto, o l’abbia senza del committente ritardata di tanto da far prevedere che non sarà compiuta in tempo debito, il committente può senza attendere il termine di consegna, recedere dal contratto.
 
-<sup>2</sup> Se durante l’esecuzione dell’opera sia prevedibile con certezza, che per colpa dell’appaltatore essa sarà per riescire difettosa, o non conforme al contratto, il committente può fissargli o fargli fissare un congruo termine per rimediarvi, sotto comminatoria che diversamente sarà affidata ad un terzo la riparazione o la continuazione dell’opera a rischio e spese dell’appaltatore.
+<sup>2</sup> Se durante l’esecuzione dell’opera sia prevedibile con certezza, che per colpa dell’appaltatore essa sarà per riuscire difettosa, o non conforme al contratto, il committente può fissargli o fargli fissare un congruo termine per rimediarvi, sotto comminatoria che diversamente sarà affidata ad un terzo la riparazione o la continuazione dell’opera a rischio e spese dell’appaltatore.
 
 ###### 4. Garanzia <br>pei difetti
 
@@ -5748,7 +5746,7 @@ Il committente non può far valere i diritti accordatigli in caso di opera difet
 
 <sup>2</sup> Però l’azione del committente d’una costruzione immobiliare per difetti dell’opera si prescrive col decorso di cinque anni dalla consegna tanto contro l’appaltatore, quanto contro l’architetto o l’ingegnere, che prestarono lavoro nell’esecuzione dell’opera.
 
-###### II. Obblighi del committente
+##### II. Obblighi del committente
 
 ###### 1. Scadenza della mercede
 
@@ -5776,9 +5774,9 @@ Il committente non può far valere i diritti accordatigli in caso di opera difet
 
 Se la mercede non fu fissata preventivamente, o lo fu solo in via approssimativa, deve essere determinata secondo il valore del lavoro e le spese dell’appaltatore.
 
-##### C. Fine del <br>contratto
+#### C. Fine del <br>contratto
 
-###### I. Recesso per sorpasso del preventivo
+##### I. Recesso per sorpasso del preventivo
 
 ###### Art. 375
 
@@ -5786,7 +5784,7 @@ Se la mercede non fu fissata preventivamente, o lo fu solo in via approssimativa
 
 <sup>2</sup> Ove si tratti di costruzioni sul suolo del committente, questi può chiedere una proporzionata diminuzione della pattuita mercede, o, quando l’opera non sia ancora compiuta, toglierne all’appaltatore la continuazione e recedere dal contratto mediante equa indennità per lavori già eseguiti.
 
-###### II. Perdita <br>dell’opera
+##### II. Perdita <br>dell’opera
 
 ###### Art. 376
 
@@ -5796,13 +5794,13 @@ Se la mercede non fu fissata preventivamente, o lo fu solo in via approssimativa
 
 <sup>3</sup> Se l’opera è perita per un difetto della materia fornita dal committente o del terreno da lui destinato alla costruzione o pel modo di esecuzione da esso prescritto, l’appaltatore, che abbia in tempo debito avvisato il committente del pericolo, può pretendere il pagamento del lavoro già fatto e il rimborso delle spese non comprese nella mercede e, quando siavi colpa del committente, anche il risarcimento dei danni.
 
-###### III. Recesso del committente contro indennità
+##### III. Recesso del committente contro indennità
 
 ###### Art. 377
 
 Finché l’opera non sia compiuta, il committente può sempre recedere dal contratto tenendo indenne l’appaltatore del lavoro già fatto e d’ogni danno.
 
-###### IV. Impossibilità della esecuzione per fatti del committente
+##### IV. Impossibilità della esecuzione per fatti del committente
 
 ###### Art. 378
 
@@ -5810,7 +5808,7 @@ Finché l’opera non sia compiuta, il committente può sempre recedere dal cont
 
 <sup>2</sup> Qualora l’impossibilità dell’esecuzione sia imputabile al committente, l’appaltatore ha inoltre diritto al risarcimento dei danni.
 
-###### V. Morte od incapacità dell’appaltatore
+##### V. Morte od incapacità dell’appaltatore
 
 ###### Art. 379
 
@@ -6026,7 +6024,7 @@ Se il mandato concerne affari che il mandatario tratta in forza di nomina offici
 
 ###### Art. 401
 
-<sup>1</sup> I crediti, che il mandatario abbia acquistato verso i terzi in nome <br>proprio per conto del mandante, passano al mandante stesso tostoché questi abbia dal canto suo adempiuto a tutte le obbligazioni derivanti dal mandato.
+<sup>1</sup> I crediti, che il mandatario abbia acquistato verso i terzi in nome proprio per conto del mandante, passano al mandante stesso tostoché questi abbia dal canto suo adempiuto a tutte le obbligazioni derivanti dal mandato.
 
 <sup>2</sup> Ciò vale anche di fronte alla massa, se il mandatario sia caduto in fallimento.
 
@@ -6855,9 +6853,9 @@ Lo spedizioniere, che ricorre ad una pubblica impresa di trasporto per eseguire 
 
 <sup>2</sup> L’agente di negozio però non può firmare cambiali, contrarre mutui o stare in giudizio, ove non gli sia stata conferita siffatta speciale facoltà.
 
-##### C. Facoltà dei commessi <br>viaggiatori
+#### C. ...
 
-###### Art. 463[^art_463-1]
+##### Art. 463[^art_463-1]
 
 [^art_463-1]: Abrogato dal n. II art. 6 n. l della LF del 25 giu. 1971 (in fine al presente Codice, disp. fin. e trans. tit. X).
 
@@ -6975,7 +6973,7 @@ Se l’assegnato rifiuta il pagamento richiestogli dall’assegnatario, gli dich
 
 ###### Art. 476
 
-<sup>1</sup> Il depositario non può restituire la cosa depositata prima della <br>scadenza del termine stabilito, se non quando, per impreviste circostanze, egli non sia più in grado di custodirla ulteriormente con sicurezza o senza suo pregiudizio.
+<sup>1</sup> Il depositario non può restituire la cosa depositata prima della scadenza del termine stabilito, se non quando, per impreviste circostanze, egli non sia più in grado di custodirla ulteriormente con sicurezza o senza suo pregiudizio.
 
 <sup>2</sup> Quando non sia fissato alcun termine, il depositario può sempre restituire la cosa.
 
@@ -7135,7 +7133,7 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 
 <sup>1</sup> La fideiussione richiede per la sua validità la dichiarazione scritta del fideiussore e l’indicazione numerica, nell’atto stesso, dell’importo massimo della somma garantita.
 
-<sup>2</sup> Quando il fideiussore è una persona fisica, la dichiarazione di fideiussione richiede inoltre l’atto pubblico secondo le norme stabilite nel luogo dove essa è fatta. Se tuttavia la somma garantita non supera i duemila franchi, basta che l’indicazione numerica dell’importo della fideiussione e, se è il caso, quella del suo carattere solidale siano, <br>nell’atto stesso, scritte di propria mano del fideiussore.
+<sup>2</sup> Quando il fideiussore è una persona fisica, la dichiarazione di fideiussione richiede inoltre l’atto pubblico secondo le norme stabilite nel luogo dove essa è fatta. Se tuttavia la somma garantita non supera i duemila franchi, basta che l’indicazione numerica dell’importo della fideiussione e, se è il caso, quella del suo carattere solidale siano, nell’atto stesso, scritte di propria mano del fideiussore.
 
 <sup>3</sup> Per la fideiussione, verso la Confederazione o i suoi istituti di diritto pubblico o verso un Cantone, di obbligazioni di diritto pubblico, come dazi, imposte e altre tasse, o di prezzi di trasporto, bastano in ogni caso la dichiarazione scritta del fideiussore e l’indicazione numerica, nell’atto stesso, dell’importo massimo della somma garantita.
 
@@ -7638,7 +7636,7 @@ Nessun socio può fare per proprio conto affari, che possano frustrare o pregiud
 
 ###### Art. 538
 
-<sup>1</sup> Ogni socio deve usare negli affari della società quella deligenza e quella cura, che suole adoperare nei propri.
+<sup>1</sup> Ogni socio deve usare negli affari della società quella diligenza e quella cura, che suole adoperare nei propri.
 
 <sup>2</sup> Egli è responsabile verso gli altri soci dei danni cagionati per sua colpa, senza che possa compensarli cogli utili procacciati alla società mediante la sua diligenza in altri casi.
 
@@ -7744,7 +7742,7 @@ Nessun socio può fare per proprio conto affari, che possano frustrare o pregiud
 
 ##### III. Liquidazione
 
-###### 1. Dei <br>confermenti
+###### 1. Dei <br>conferimenti
 
 ###### Art. 548
 
@@ -7800,18 +7798,13 @@ Se siffatta società non esercita un’impresa in forma commerciale, essa esiste
 
 ##### C. Iscrizione nel registro di <br>commercio
 
-###### I. Luogo e <br>contenuto
+###### I. Luogo
 
-###### Art. 554
+###### Art. 554[^art_554-1]
 
-<sup>1</sup> La società dev’essere iscritta nel registro di commercio del luogo in cui ha la sua sede.
+La società dev’essere iscritta nel registro di commercio del luogo in cui ha sede.
 
-<sup>2</sup> L’iscrizione deve contenere:
-
-- 1. il nome, il domicilio e la cittadinanza di ciascun socio;
-- 2. la ditta sociale e il luogo in cui la società ha la sua sede;
-- 3. il tempo in cui la società comincia;
-- 4. la menzione d’ogni disposizione che limitasse la facoltà di rappresentare la società.
+[^art_554-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### II. Rappresentanza
 
@@ -8165,21 +8158,18 @@ Se siffatta società non esercita un’impresa in forma commerciale, essa esiste
 
 ##### C. Iscrizione <br>nel registro di <br>commercio
 
-###### I. Luogo e <br>contenuto
+###### I. Luogo e conferimenti in natura
 
 ###### Art. 596
 
-<sup>1</sup> La società dev’essere iscritta nel registro di commercio del luogo in cui ha la sua sede.
+<sup>1</sup> La società dev’essere iscritta nel registro di commercio del luogo in cui ha sede.[^art_596-1]
 
-<sup>2</sup> L’iscrizione deve contenere:
-
-- 1. il nome, il domicilio e la cittadinanza di ciascun socio o se il socio è una persona giuridica o una società commerciale, la sua ditta e la sua sede;
-- 2. l’ammontare del capitale accomandato di ogni accomandante;
-- 3. la ditta sociale ed il luogo in cui la società ha la sua sede;
-- 4. il tempo in cui la società comincia;
-- 5. la menzione d’ogni disposizione che limitasse la facoltà dei soci illimitatamente responsabili di rappresentare la società.
+<sup>2</sup> …[^art_596-2]
 
 <sup>3</sup> Ove il capitale accomandato non consista o consista solo parzialmente in contanti, il conferimento in natura ed il valore che gli è attribuito devono essere espressamente notificati all’ufficio del registro di commercio e menzionati nell’iscrizione.
+
+[^art_596-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_596-2]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### II. Requisiti formali
 
@@ -8423,15 +8413,13 @@ Il capitale azionario non può essere inferiore a 100 000 franchi.
 
 [^art_624-1]: Abrogati dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
 
-##### D. Numero degli azionisti
+##### D. Azionisti
 
-###### Art. 625
+###### Art. 625[^art_625-1]
 
-<sup>1</sup> All’atto della costituzione della società, il numero degli azionisti deve raggiungere almeno quello necessario alla composizione del consiglio d’amministrazione[^art_625-1] e dell’ufficio di revisione in conformità dello statuto, esso non può, in nessun caso, essere inferiore a tre.
+Una società anonima può essere costituita da una o più persone fisiche o giuridiche o da altre società commerciali.
 
-<sup>2</sup> Quando in seguito il numero degli azionisti scenda sotto questo minimo o la società manchi degli organi prescritti, il giudice può, ad istanza d’un azionista o d’un creditore, pronunciare lo scioglimento della società, a meno che questa entro un congruo termine si ponga in consonanza alla legge. Qualora sia proposta l’azione, il giudice può, ad istanza d’una parte, ordinare misure provvisionali.
-
-[^art_625-1]: Nuovo termine giusta il n. II 3 della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713). Di detta modifica è tenuto conto in tutto il presente testo.
+[^art_625-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ##### E. Statuto
 
@@ -8481,15 +8469,16 @@ Non obbligano, se non sono contenute nello statuto, le disposizioni riguardanti:
 
 <sup>1</sup> Qualora un azionista conferisca una quota in natura, lo statuto deve indicare l’oggetto e la stima di questo conferimento come pure il nome del conferente e le azioni che gli sono attribuite.[^art_628-1]
 
-<sup>2</sup> Qualora la società assuma o si proponga di assumere beni da azionisti o da terzi, lo statuto deve indicare l’oggetto di questa assunzione, il nome dell’alienante e la controprestazione della società.[^art_628-2]
+<sup>2</sup> Qualora la società assuma o si proponga di assumere beni da azionisti o da una persona loro vicina, lo statuto deve indicare l’oggetto di questa assunzione, il nome dell’alienante e la controprestazione della società.[^art_628-2]
 
 <sup>3</sup> Qualora, al momento della costituzione della società, siano pattuiti speciali vantaggi a favore dei promotori o d’altre persone, lo statuto deve indicare i nomi dei beneficiari e, in modo preciso, il contenuto ed il valore di siffatti vantaggi.
 
-<sup>4</sup> L’assemblea generale può decidere, dopo dieci anni, di abrogare le disposizioni statutarie concernenti i conferimenti in natura o le assunzioni di beni.[^art_628-3]
+<sup>4</sup> L’assemblea generale può decidere, dopo dieci anni, di abrogare le disposizioni statutarie concernenti i conferimenti in natura o le assunzioni di beni. Le disposizioni statutarie concernenti le assunzioni di beni possono inoltre essere abrogate se la società rinuncia definitivamente a tali assunzioni.[^art_628-3][^art_628-4]
 
 [^art_628-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_628-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_628-3]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_628-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_628-3]: Per. introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_628-4]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
 ##### F. Costituzione
 
@@ -8524,11 +8513,18 @@ Per essere valida, la sottoscrizione deve contenere:
 
 ###### Art. 631[^art_631-1]
 
-<sup>1</sup> Il pubblico ufficiale menziona nell’atto costitutivo i singoli documenti giustificativi e attesta che essi sono stati esibiti ai promotori.
+<sup>1</sup> Il pubblico ufficiale menziona nell’atto costitutivo i singoli documenti giustificativi e attesta che sono stati esibiti a lui e ai promotori.
 
-<sup>2</sup> All’atto costitutivo devono essere acclusi lo statuto, la relazione sulla costituzione, l’attestazione di verifica, i contratti riguardanti i conferimenti in natura e i contratti esistenti di assunzione di beni.
+<sup>2</sup> All’atto costitutivo devono essere acclusi:
 
-[^art_631-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+- 1. lo statuto;
+- 2. la relazione sulla costituzione;
+- 3. l’attestazione di verifica;
+- 4. l’attestazione di deposito dei conferimenti in denaro;
+- 5. i contratti riguardanti i conferimenti in natura;
+- 6. i contratti esistenti di assunzione di beni.
+
+[^art_631-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### III. Conferimenti
 
@@ -8595,65 +8591,39 @@ I promotori danno in una relazione scritta ragguagli su:
 
 ###### Art. 635*a*[^art_635a-1]
 
-Un revisore verifica la relazione sulla costituzione e attesta per scritto che è completa e conforme alla realtà.
+Un revisore abilitato verifica la relazione sulla costituzione e attesta per scritto che è completa e conforme alla realtà.
 
-[^art_635a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_635a-1]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### Art. 636 a 639[^art_636-1]
 
 [^art_636-1]: Abrogati dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
 
-##### G. Iscrizione nel registro di <br>commercio
+##### G. Iscrizione <br>nel registro di <br>commercio
 
-###### I. <br>Notificazione
+###### I. Società
 
-###### Art. 640
+###### Art. 640[^art_640-1]
 
-<sup>1</sup> La società dev’essere iscritta nel registro di commercio del luogo in cui ha la sua sede.
+La società dev’essere iscritta nel registro di commercio del luogo in cui ha sede
 
-<sup>2</sup> La notificazione per l’iscrizione dev’essere firmata dagli amministratori davanti all’ufficio del registro di commercio o prodotta per iscritto con le firme autenticate.
+[^art_640-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-<sup>3</sup> Alla notificazione si devono unire:
-
-- 1. una copia autentica dello statuto;
-- 2. l’atto costitutivo e i suoi allegati;
-- 3. la prova che sono stati nominati gli amministratori e i membri dell’ufficio di revisione, con l’indicazione del domicilio o della sede e, per gli amministratori, della cittadinanza.[^art_640-1]
-
-<sup>4</sup> Le persone incaricate di rappresentare la società devono essere notificate. Se esse sono state designate dal consiglio d’amministrazione, alla notificazione sarà unito l’originale o la copia autentica del processo verbale.
-
-[^art_640-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-
-###### II. Contenuto dell’iscrizione
+###### II. Succursali
 
 ###### Art. 641[^art_641-1]
 
-Vanno iscritte nel registro di commercio le seguenti indicazioni:
+Le succursali devono essere iscritte nel registro di commercio del luogo in cui si trovano.
 
-- 1. la data dello statuto;
-- 2. la ditta e la sede della società;
-- 3. lo scopo e, quando lo statuto contenga disposizioni su di essa, la durata della società;
-- 4. l’ammontare del capitale azionario e dei conferimenti effettuati;
-- 5. il numero, il valore nominale e la specie delle azioni, le limitazioni della trasferibilità, come pure i privilegi accordati a determinate categorie;
-- 6. l’oggetto del conferimento in natura e le azioni emesse quale corrispettivo, l’oggetto dell’assunzione di beni e la controprestazione della società, come pure il contenuto e il valore dei vantaggi speciali;
-- 7. il numero dei buoni di godimento con l’indicazione del contenuto dei diritti ad essi inerenti;
-- 8. il modo nel quale la società si fa rappresentare;
-- 9. i nomi degli amministratori e delle persone autorizzate a rappresentare la società, con l’indicazione del domicilio e della cittadinanza;
-- 10. il nome o la ditta dei revisori, con l’indicazione del domicilio, della sede o di una succursale iscritta nel registro di commercio;
-- 11. la forma nella quale devono essere fatte le pubblicazioni sociali, come pure quella che fosse prescritta dallo statuto per le comunicazioni del consiglio d’amministrazione agli azionisti.
+[^art_641-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-[^art_641-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### III. Conferimenti in natura, assunzione di beni e vantaggi speciali
 
-###### III. Succursali
+###### Art. 642[^art_642-1]
 
-###### Art. 642
+L’oggetto dei conferimenti in natura e le azioni emesse quale corrispettivo, l’oggetto dell’assunzione di beni e la controprestazione della società, come pure il contenuto e il valore dei vantaggi speciali devono essere iscritti nel registro di commercio.
 
-<sup>1</sup> Le succursali devono essere iscritte nel registro di commercio del luogo dove si trovano, con richiamo all’iscrizione della sede principale.
-
-<sup>2</sup> La notificazione per l’iscrizione dev’essere fatta dagli amministratori incaricati di rappresentare la società.
-
-<sup>3</sup> …[^art_642-1]
-
-[^art_642-1]: Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro (RS 272).
+[^art_642-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ##### H. Acquisto <br>della personalità
 
@@ -8665,9 +8635,11 @@ Vanno iscritte nel registro di commercio le seguenti indicazioni:
 
 <sup>2</sup> La società acquista la personalità con l’iscrizione, anche se non si verificano le condizioni di questa.
 
-<sup>3</sup> Tuttavia, se, all’atto della costituzione, furono violate disposizioni legali o statutarie sì da porre in grave pericolo o da ledere gravemente gli interessi di creditori o di azionisti, il giudice può, ad istanza d’uno di questi creditori o azionisti, pronunciare lo scioglimento della società. Qualora sia proposta l’azione, il giudice può, ad istanza d’una parte, ordinare misure provvisionali.
+<sup>3</sup> Tuttavia, se, all’atto della costituzione, furono violate disposizioni legali o statutarie sì da porre in grave pericolo o da ledere gravemente gli interessi di creditori o di azionisti, il giudice può, ad istanza d’uno di questi creditori o azionisti, pronunciare lo scioglimento della società. ...[^art_643-1]
 
 <sup>4</sup> L’azione si estingue se non è proposta al più tardi entro tre mesi dalla pubblicazione nel *Foglio ufficiale svizzero di commercio.*
+
+[^art_643-1]: Per. abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### II. Azioni <br>emesse prima della <br>iscrizione
 
@@ -8691,15 +8663,11 @@ Vanno iscritte nel registro di commercio le seguenti indicazioni:
 
 ##### J. Modificazione dello statuto
 
-###### Art. 647
+###### Art. 647[^art_647-1]
 
-<sup>1</sup> Ogni deliberazione dell’assemblea generale o del consiglio d’amministrazione che modifichi lo statuto deve risultare da un atto pubblico.[^art_647-1]
+Ogni deliberazione dell’assemblea generale o del consiglio d’amministrazione che modifichi lo statuto deve risultare da un atto pubblico ed essere iscritta nel registro di commercio.
 
-<sup>2</sup> La deliberazione dev’essere notificata dal consiglio d’amministrazione all’ufficio del registro di commercio; questo deve iscriverla sulla base dei documenti giustificativi che in tal caso entrano in linea di conto.
-
-<sup>3</sup> La deliberazione ha effetto, anche in confronto dei terzi, già con la sua iscrizione nel registro di commercio.
-
-[^art_647-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_647-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### Art. 648 e 649[^art_648-1]
 
@@ -8787,7 +8755,10 @@ Vanno iscritte nel registro di commercio le seguenti indicazioni:
 
 <sup>2</sup> È pubblica ogni offerta di sottoscrizione non rivolta a una cerchia limitata di persone.
 
+<sup>3</sup> Il consiglio d’amministrazione delle società che non dispongono di un ufficio di revisione fa allestire una relazione di revisione da un revisore abilitato e rende conto del risultato della revisione nel prospetto d’emissione.[^art_652a-2]
+
 [^art_652a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_652a-2]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### c. Diritto <br>d’opzione
 
@@ -8815,9 +8786,10 @@ Salvo disposizione contraria della legge, i conferimenti sono effettuati secondo
 
 <sup>1</sup> Il capitale azionario può essere aumentato anche mediante conversione di capitale proprio liberamente disponibile.
 
-<sup>2</sup> La prova della copertura dell’ammontare dell’aumento è addotta con il conto annuale nella versione approvata dagli azionisti o, se questo conto risale a più di sei mesi, con un bilancio intermedio verificato.
+<sup>2</sup> La prova della copertura dell’ammontare dell’aumento è addotta con il conto annuale nella versione approvata dagli azionisti e con la relazione di revisione di un revisore abilitato. Se questo conto risale a più di sei mesi, è necessario un bilancio intermedio verificato.[^art_652d-2]
 
 [^art_652d-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_652d-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### f. Relazione <br>sull’aumento <br>del capitale
 
@@ -8837,11 +8809,12 @@ Il consiglio d’amministrazione dà in una relazione scritta ragguagli su:
 
 ###### Art. 652*f*[^art_652f-1]
 
-<sup>1</sup> L’ufficio di revisione verifica la relazione sull’aumento del capitale e attesta per scritto che è completa e conforme alla realtà.
+<sup>1</sup> Un revisore abilitato verifica la relazione sull’aumento del capitale e attesta per scritto che è completa e conforme alla realtà.[^art_652f-2]
 
 <sup>2</sup> L’attestazione di verifica non è necessaria se i conferimenti relativi al nuovo capitale azionario sono effettuati in denaro, il capitale azionario non è aumentato al fine di procedere ad un’assunzione di beni e i diritti d’opzione non sono limitati o soppressi.
 
 [^art_652f-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_652f-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### h. Modificazione dello statuto <br>e accertamenti
 
@@ -8959,11 +8932,12 @@ Il consiglio d’amministrazione dà in una relazione scritta ragguagli su:
 
 ###### Art. 653*f*[^art_653f-1]
 
-<sup>1</sup> Alla fine di ogni esercizio, o anteriormente se il consiglio d’amministrazione lo richiede, un revisore particolarmente qualificato verifica se l’emissione delle nuove azioni sia avvenuta conformemente alla legge, allo statuto e, qualora fosse necessario, al prospetto d’emissione.
+<sup>1</sup> Alla fine di ogni esercizio, o anteriormente se il consiglio d’amministrazione lo chiede, un perito revisore abilitato verifica se l’emissione delle nuove azioni sia avvenuta conformemente alla legge, allo statuto e, qualora fosse necessario, al prospetto d’emissione.[^art_653f-2]
 
 <sup>2</sup> Egli attesta per scritto tale conformità.
 
 [^art_653f-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_653f-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### c. Adeguamento dello statuto
 
@@ -8987,11 +8961,11 @@ Entro tre mesi dalla chiusura dell’esercizio, il consiglio d’amministrazione
 
 ###### Art. 653*i*[^art_653i-1]
 
-<sup>1</sup> Dopo che un revisore particolarmente qualificato abbia accertato per scritto l’estinzione dei diritti di conversione o d’opzione, il consiglio d’amministrazione abroga le disposizioni statutarie sull’aumento condizionale del capitale.
+<sup>1</sup> Dopo che un perito revisore abilitato abbia accertato per scritto l’estinzione dei diritti di conversione o d’opzione, il consiglio d’amministrazione abroga le disposizioni statutarie sull’aumento condizionale del capitale.
 
-<sup>2</sup> Il pubblico ufficiale accerta nell’atto pubblico che la relazione del revisore contiene le indicazioni richieste.
+<sup>2</sup> Il pubblico ufficiale accerta nell’atto pubblico che la relazione di revisione contiene le indicazioni richieste.
 
-[^art_653i-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_653i-1]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### III. Azioni <br>privilegiate
 
@@ -9250,7 +9224,9 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 [^art_663a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### IV. Allegato <br>1. In generale
+###### IV. Allegato
+
+###### 1. In generale
 
 ###### Art. 663*b*[^art_663b-1]
 
@@ -9267,11 +9243,18 @@ L’allegato contiene:
 - 9. indicazioni sull’oggetto e sull’ammontare delle rivalutazioni;
 - 10. indicazioni sull’acquisto, sull’alienazione e sul numero delle azioni proprie in possesso della società, ivi comprese quelle possedute da una società in cui essa ha una partecipazione maggioritaria; da indicare sono altresì le condizioni a cui la società ha acquistato o alienato le proprie azioni;
 - 11. l’ammontare dell’aumento autorizzato e dell’aumento condizionale del capitale;
-- 12. le altre indicazioni prescritte dalla legge.
+- 12. [^art_663b-2] indicazioni sull’esecuzione di una valutazione dei rischi;
+- 13. [^art_663b-3] se del caso, i motivi delle dimissioni anticipate dell’ufficio di revisione;
+- 14. [^art_663b-4] le altre indicazioni prescritte dalla legge.
 
 [^art_663b-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_663b-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_663b-3]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_663b-4]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-###### 2. Indicazioni supplementari <br>per le società <br>con azioni quotate <br>in borsa <br>a. Retribuzioni
+###### 2. Indicazioni supplementari <br>per le società <br>con azioni quotate <br>in borsa
+
+###### a. Retribuzioni
 
 ###### Art. 663*b*bis[^art_663bbis-1]
 
@@ -9335,7 +9318,9 @@ L’allegato contiene:
 
 [^art_663d-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### VI. Conto di gruppo <br>1. Allestimento obbligatorio
+###### VI. Conto di gruppo
+
+###### 1. Allestimento obbligatorio
 
 ###### Art. 663*e*[^art_663e-1]
 
@@ -9345,16 +9330,19 @@ L’allegato contiene:
 
 - 1. bilancio complessivo di 10 milioni di franchi;
 - 2. cifra d’affari di 20 milioni di franchi;
-- 3. media annua di 200 dipendenti.
+- 3. [^art_663e-2] media annua di 200 posti a tempo pieno.
 
 <sup>3</sup> Il conto di gruppo dev’essere tuttavia allestito qualora:
 
-- 1. la società sia debitrice di un prestito in obbligazioni;
-- 2. le azioni della società siano quotate in borsa;
+- 1. [^art_663e-3] titoli di partecipazione della società siano quotati in borsa;
+- 2. [^art_663e-4] la società sia debitrice di un prestito in obbligazioni;
 - 3. azionisti che rappresentino insieme almeno il 10 per cento del capitale azionario lo richiedano;
 - 4. sia necessario per rilevare il più esattamente possibile lo stato del patrimonio e i risultati d’esercizio della società.
 
 [^art_663e-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1993 (RU 1992 733 784; FF 1983 II 713).
+[^art_663e-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_663e-3]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_663e-4]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### 2. Società <br>intermedie
 
@@ -9386,7 +9374,9 @@ L’allegato contiene:
 
 [^art_663h-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### VIII. Valuta- <br>zione <br>1. Spese di costituzione, d’aumento <br>del capitale e d’organiz-zazione
+###### VIII. Valuta- <br>zione
+
+###### 1. Spese di costituzione, d’aumento <br>del capitale e d’organiz-zazione
 
 ###### Art. 664[^art_664-1]
 
@@ -9436,8 +9426,6 @@ L’attivo fisso non può essere valutato con un importo superiore al prezzo d�
 
 [^art_667-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### 5. ...
-
 ###### Art. 668[^art_668-1]
 
 [^art_668-1]: Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
@@ -9462,9 +9450,10 @@ L’attivo fisso non può essere valutato con un importo superiore al prezzo d�
 
 <sup>1</sup> Se la metà del capitale azionario e delle riserve legali non è più coperta in seguito ad una perdita risultante dal bilancio, i fondi o le partecipazioni il cui valore reale ecceda il prezzo d’acquisto o di costo possono essere rivalutati fino a concorrenza di tale valore, allo scopo di equilibrare il bilancio deficitario. L’ammontare della rivalutazione deve figurare separatamente nel bilancio come riserva di rivalutazione.
 
-<sup>2</sup> La rivalutazione può aver luogo solo se l’ufficio di revisione attesti per scritto, a destinazione dell’assemblea generale, che sono adempiute le condizioni legali.
+<sup>2</sup> La rivalutazione può aver luogo solo se un revisore abilitato attesti per scritto, a destinazione dell’assemblea generale, che sono adempiute le condizioni legali.[^art_670-2]
 
 [^art_670-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_670-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ##### C. Riserve
 
@@ -9616,9 +9605,11 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 <sup>1</sup> L’azionista, che non ha versato a tempo debito il prezzo di emissione delle sue azioni, è tenuto al pagamento degli interessi moratori.
 
-<sup>2</sup> Il consiglio d’amministrazione può, inoltre, dichiarare l’azionista moroso decaduto sia dai diritti come sottoscrittore, sta dal diritto di ripetere i parziali versamenti già fatti, ed emettere nuove azioni in luogo di quelle così annullate. Qualora i titoli già emessi per le azioni annullate non siano restituiti, l’annullamento deve essere pubblicato nel *Foglio ufficiale svizzero di commercio* ed inoltre nella forma prescritta dallo statuto.
+<sup>2</sup> Il consiglio d’amministrazione[^art_681-1] può, inoltre, dichiarare l’azionista moroso decaduto sia dai diritti come sottoscrittore, sia dal diritto di ripetere i parziali versamenti già fatti, ed emettere nuove azioni in luogo di quelle così annullate. Qualora i titoli già emessi per le azioni annullate non siano restituiti, l’annullamento deve essere pubblicato nel *Foglio ufficiale svizzero di commercio* ed inoltre nella forma prescritta dallo statuto.
 
 <sup>3</sup> Lo statuto può anche comminare una pena convenzionale all’azionista moroso.
+
+[^art_681-1]: Nuovo termine giusta il n. II 1 della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713). Di detta modifica è tenuto conto in tutto il presente testo.
 
 ###### 2. Diffida <br>al pagamento
 
@@ -9929,7 +9920,9 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 <sup>1</sup> Le persone che hanno in qualsiasi modo partecipato alla gestione degli affari non possono dare il voto nelle deliberazioni riguardanti il discarico al consiglio d’amministrazione.
 
-<sup>2</sup> Questo divieto non si applica ai revisori.
+<sup>2</sup> …[^art_695-1]
+
+[^art_695-1]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### IV. Diritti di controllo degli azionisti
 
@@ -10062,16 +10055,17 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 <sup>1</sup> L’assemblea generale degli azionisti costituisce l’organo supremo della società anonima.
 
-<sup>2</sup> All’assemblea generale spettano i poteri inalienabili seguenti:
+<sup>2</sup> All’assemblea generale spettano i poteri intrasmissibili seguenti:[^art_698-1]
 
 - 1. l’approvazione e la modificazione dello statuto;
 - 2. la nomina degli amministratori e dei membri dell’ufficio di revisione;
 - 3. l’approvazione del rapporto annuale e del conto di gruppo;
 - 4. l’approvazione del conto annuale, come pure la deliberazione sull’impiego dell’utile risultante dal bilancio, in modo particolare la determinazione del dividendo e della partecipazione agli utili;
 - 5. il discarico agli amministratori;
-- 6. le deliberazioni sopra le materie ad essa riservate dalla legge o dallo statuto.[^art_698-1]
+- 6. le deliberazioni sopra le materie ad essa riservate dalla legge o dallo statuto.[^art_698-2]
 
-[^art_698-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_698-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_698-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
 ###### II. Convocazione e iscrizione all’ordine del giorno
 
@@ -10097,11 +10091,12 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 <sup>2</sup> Sono indicati nella convocazione gli oggetti all’ordine del giorno, come pure le proposte del consiglio d’amministrazione e degli azionisti che hanno chiesto la convocazione dell’assemblea generale o l’iscrizione di un oggetto all’ordine del giorno.
 
-<sup>3</sup> Nessuna deliberazione può essere presa su oggetti che non siano stati debitamente iscritti all’ordine del giorno; sono eccettuate le proposte di convocare un’assemblea generale straordinaria o di istituire una verifica speciale.
+<sup>3</sup> Nessuna deliberazione può essere presa su oggetti che non siano stati debitamente iscritti all’ordine del giorno; sono eccettuate le proposte di convocare un’assemblea generale straordinaria, di procedere a una verifica speciale e di designare un ufficio di revisione in seguito a una richiesta di un azionista.[^art_700-2]
 
 <sup>4</sup> Non occorre comunicare anticipatamente le proposte che entrano nell’ambito degli oggetti all’ordine del giorno né le discussioni non seguite da un voto.
 
 [^art_700-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_700-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### 3. Riunione di tutti gli azionisti
 
@@ -10128,7 +10123,15 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 [^art_702-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### IV. Deliberazioni e nomine
+###### IV. Partecipazione dei membri del consiglio d’amministra- <br>zione
+
+###### Art. 702*a*[^art_702a-1]
+
+I membri del consiglio d’amministrazione hanno diritto di partecipare all’assemblea generale. Possono presentare proposte.
+
+[^art_702a-1]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+
+###### V. Deliberazioni e nomine
 
 ###### 1. In genere
 
@@ -10149,16 +10152,16 @@ Salvo contraria disposizione della legge o dello statuto, l’assemblea generale
 - 5. l’aumento del capitale con capitale proprio, mediante conferimento in natura o per un’assunzione di beni, e la concessione di vantaggi speciali;
 - 6. la limitazione o soppressione del diritto d’opzione;
 - 7. il trasferimento della sede della società;
-- 8. ...[^art_704-2]
+- 8. [^art_704-2] lo scioglimento della società.
 
 <sup>2</sup> Le disposizioni statutarie che prevedono, per talune deliberazioni, una maggioranza superiore a quella prescritta dalla legge possono essere adottate soltanto alla maggioranza prevista.
 
 <sup>3</sup> I titolari di azioni nominative che non abbiano aderito ad una deliberazione concernente la modificazione dello scopo sociale o l’introduzione di azioni con diritto di voto privilegiato non sono vincolati, durante un periodo di sei mesi dalla pubblicazione di questa deliberazione nel «Foglio ufficiale svizzero di commercio», alle limitazioni statutarie della trasferibilità delle azioni.
 
 [^art_704-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_704-2]: Abrogato dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RS 221.301).
+[^art_704-2]: Abrogato dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione (RS 221.301). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-###### V. Revoca del consiglio d’amministrazione <br>e dell’ufficio <br>di revisione
+###### VI. Revoca del consiglio d’am- <br>ministrazione <br>e dell’ufficio di revisione
 
 ###### Art. 705
 
@@ -10166,9 +10169,9 @@ Salvo contraria disposizione della legge o dello statuto, l’assemblea generale
 
 <sup>2</sup> Rimangono riservate le azioni di risarcimento che spettassero alle persone revocate.
 
-###### VI. Diritto di contestare le <br>deliberazioni dell’assemblea generale
+###### VII. Diritto di <br>contestare le <br>deliberazioni dell’assemblea generale
 
-###### 1. <br>Legittimazione e motivi
+###### 1. Legittimazione e motivi
 
 ###### Art. 706
 
@@ -10200,7 +10203,7 @@ Salvo contraria disposizione della legge o dello statuto, l’assemblea generale
 
 [^art_706a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### VII. Nullità
+###### VIII. Nullità
 
 ###### Art. 706*b*[^art_706b-1]
 
@@ -10222,27 +10225,20 @@ Sono nulle in particolare le deliberazioni dell’assemblea generale che:
 
 ###### Art. 707
 
-<sup>1</sup> Il consiglio d’amministrazione della società si compone di uno o più membri che devono essere azionisti.
+<sup>1</sup> Il consiglio d’amministrazione della società si compone di uno o più membri.[^art_707-1]
 
-<sup>2</sup> Qualora siano nominate altre persone, esse non possono assumere il loro ufficio, se prima non abbiano acquistato la qualità di azionista.
+<sup>2</sup> …[^art_707-2]
 
 <sup>3</sup> Le persone giuridiche e le società commerciali non possono, anche se azionisti, essere membri del consiglio d’amministrazione, ma sono eleggibili, in luogo d’esse, i loro rappresentanti.
 
-###### 2. Cittadinanza <br>e domicilio
+[^art_707-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_707-2]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### Art. 708[^art_708-1]
 
-<sup>1</sup> I membri del consiglio d’amministrazione (amministratori) devono essere in maggioranza domiciliati in Svizzera e avere la cittadinanza svizzera. Il Consiglio federale può consentire eccezioni a questa norma a favore di società il cui scopo consista soprattutto nella partecipazione ad altre imprese (società holding), se la maggior parte di queste si trovano all’estero.
+[^art_708-1]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-<sup>2</sup> Almeno uno degli amministratori autorizzati a rappresentare la società dev’essere domiciliato in Svizzera.
-
-<sup>3</sup> Se l’amministrazione è affidata ad una sola persona, questa dev’essere domiciliata in Svizzera ed avere la cittadinanza svizzera.
-
-<sup>4</sup> Qualora queste norme non siano più osservate, l’ufficiale del registro di commercio assegna alla società un termine per ripristinare la situazione legale; trascorso infruttuosamente tale termine, l’ufficiale la dichiara sciolta d’ufficio.
-
-[^art_708-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-
-###### 3. Rappresentanza di <br>categorie e di gruppi di azionisti
+###### 2. Rappresentanza di categorie e di gruppi di azionisti
 
 ###### Art. 709[^art_709-1]
 
@@ -10252,7 +10248,7 @@ Sono nulle in particolare le deliberazioni dell’assemblea generale che:
 
 [^art_709-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### 4. Durata del mandato
+###### 3. Durata del mandato
 
 ###### Art. 710[^art_710-1]
 
@@ -10262,15 +10258,9 @@ Sono nulle in particolare le deliberazioni dell’assemblea generale che:
 
 [^art_710-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### 5. Uscita di un amministratore
-
 ###### Art. 711[^art_711-1]
 
-<sup>1</sup> La società notifica senza indugio al registro di commercio, perché vi sia iscritta, l’uscita di un amministratore.
-
-<sup>2</sup> Ove tale notificazione non sia fatta entro trenta giorni, l’amministratore uscente può chiedere direttamente la cancellazione.
-
-[^art_711-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_711-1]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### II. Organizzazione
 
@@ -10346,20 +10336,21 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 ###### Art. 716*a*[^art_716a-1]
 
-<sup>1</sup> Il consiglio d’amministrazione ha le attribuzioni inalienabili e irrevocabili seguenti:
+<sup>1</sup> Il consiglio d’amministrazione ha le attribuzioni intrasmissibili e inalienabili seguenti:[^art_716a-2]
 
 - 1. l’alta direzione della società e il potere di dare le istruzioni necessarie;
 - 2. la definizione dell’organizzazione;
 - 3. l’organizzazione della contabilità e del controllo finanziario, nonché l’allestimento del piano finanziario, per quanto necessario alla gestione della società;
 - 4. la nomina e la revoca delle persone incaricate della gestione e della rappresentanza;
 - 5. l’alta vigilanza sulle persone incaricate della gestione, in particolare per quanto concerne l’osservanza della legge, dello statuto, dei regolamenti e delle istruzioni;
-- 6. l’allestimento della relazione sulla gestione[^art_716a-2], la preparazione dell’assemblea generale e l’esecuzione delle sue deliberazioni;
+- 6. l’allestimento della relazione sulla gestione[^art_716a-3], la preparazione dell’assemblea generale e l’esecuzione delle sue deliberazioni;
 - 7. l’avviso al giudice in caso di eccedenza dei debiti.
 
 <sup>2</sup> Il consiglio d’amministrazione può attribuire la preparazione e l’esecuzione delle sue decisioni o la vigilanza su determinati affari a comitati di amministratori o a singoli amministratori. Provvede per un’adeguata informazione dei suoi membri.
 
 [^art_716a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_716a-2]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+[^art_716a-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_716a-3]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 
 ###### 3. Delega della gestione
 
@@ -10395,7 +10386,10 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 <sup>3</sup> Almeno un amministratore dev’essere autorizzato a rappresentare la società.
 
+<sup>4</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Tale requisito può essere adempito da un amministratore o da un direttore.[^art_718-2]
+
 [^art_718-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_718-2]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### 2. Estensione e limitazione
 
@@ -10407,19 +10401,27 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 [^art_718a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
-###### 3. Firma
+###### 3. Contratti tra la società e il suo rappresentante
+
+###### Art. 718*b*[^art_718b-1]
+
+Se all’atto della conclusione di un contratto la società è rappresentata dalla persona con cui conclude il contratto, questo dev’essere steso per scritto. Tale esigenza non si applica alle operazioni correnti per le quali la prestazione della società non supera 1000 franchi.
+
+[^art_718b-1]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+
+###### 4. Firma
 
 ###### Art. 719
 
 Le persone autorizzate a rappresentare la società firmano per essa, aggiungendo alla ditta sociale la propria firma.
 
-###### 4. Iscrizione
+###### 5. Iscrizione
 
 ###### Art. 720
 
 Il Consiglio d’amministrazione deve notificare per l’iscrizione all’ufficio del registro di commercio le persone autorizzate a rappresentare la società, producendo una copia autenticata della deliberazione che conferisce loro tale facoltà. Esse devono fare la loro firma davanti all’ufficio del registro di commercio o produrla autenticata.
 
-###### 5. Procuratori <br>e mandatari
+###### 6. Procuratori <br>e mandatari
 
 ###### Art. 721[^art_721-1]
 
@@ -10447,10 +10449,14 @@ La società risponde del danno che una persona, a cui è affidata la sua gestion
 
 <sup>1</sup> Se risulta dall’ultimo bilancio annuale che la metà del capitale azionario e delle riserve legali non è più coperta, il consiglio d’amministrazione convoca immediatamente l’assemblea generale e le propone misure di risanamento.
 
-<sup>2</sup> Se esiste fondato timore che la società abbia un’eccedenza di debiti, deve essere allestito un bilancio intermedio soggetto alla verifica dell’ufficio di revisione. Ove risulti da tale bilancio che i debiti sociali non sono coperti né stimando i beni secondo il valore d’esercizio, né stimandoli secondo il valore di alienazione, il consiglio d’amministrazione ne avvisa il giudice, salvo che creditori della società accettino, per questa insufficienza d’attivo, di essere relegati a un grado inferiore a quello di tutti gli altri creditori della società.[^art_725-2]
+<sup>2</sup> Se esiste fondato timore che la società abbia un’eccedenza di debiti, deve essere allestito un bilancio intermedio soggetto alla verifica di un revisore abilitato.[^art_725-2] Ove risulti da tale bilancio che i debiti sociali non sono coperti né stimando i beni secondo il valore d’esercizio, né stimandoli secondo il valore di alienazione, il consiglio d’amministrazione ne avvisa il giudice, salvo che creditori della società accettino, per questa insufficienza d’attivo, di essere relegati a un grado inferiore a quello di tutti gli altri creditori della società.[^art_725-3]
+
+<sup>3</sup> Se una società non dispone di un ufficio di revisione, gli avvisi obbligatori relativi alla verifica limitata incombono al revisore abilitato.[^art_725-4]
 
 [^art_725-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_725-2]: RU 1993 2766
+[^art_725-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_725-3]: RU 1993 2766
+[^art_725-4]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### 2. Dichiarazione o differimento del fallimento
 
@@ -10474,180 +10480,257 @@ La società risponde del danno che una persona, a cui è affidata la sua gestion
 
 <sup>3</sup> Rimangono riservate le azioni di risarcimento che spettassero alle persone revocate o sospese dal loro ufficio.
 
-##### C. L’ufficio di revisione
+##### C.[^c_l_ufficio_di_revisione-1] L’ufficio di revisione
 
-###### I. Nomina
+[^c_l_ufficio_di_revisione-1]: Nuovo testo giusta il n. I 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-###### 1. In genere
+###### I. Obbligo di revisione
 
-###### Art. 727[^art_727-1]
+###### 1. Revisione ordinaria
 
-<sup>1</sup> L’assemblea generale nomina uno o più revisori, che costituiscono l’ufficio di revisione. Essa può eleggere dei supplenti.
+###### Art. 727
 
-<sup>2</sup> Almeno un revisore deve avere in Svizzera il proprio domicilio, la propria sede o una succursale iscritta nel registro di commercio.
+<sup>1</sup> Le seguenti società fanno verificare mediante revisione ordinaria effettuata da un ufficio di revisione il loro conto annuale ed eventualmente il loro conto di gruppo:
 
-[^art_727-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+- 1. società con azioni quotate in borsa; sono considerate tali le società:
+  - a. i cui titoli di partecipazione sono quotati in borsa,
+  - b. che sono debitrici di un prestito in obbligazioni,
+  - c. che contribuiscono almeno per il 20 per cento degli attivi o della cifra d’affari al conto di gruppo di una società secondo la lettera a o b;
+- 2. società che oltrepassano, per due esercizi consecutivi, due dei valori seguenti:
+  - a. somma di bilancio di 10 milioni di franchi,
+  - b. cifra d’affari di 20 milioni di franchi,
+  - c. 50 posti di lavoro a tempo pieno in media annua;
+- 3. società obbligate ad allestire un conto di gruppo.
 
-###### 2. Requisiti
+<sup>2</sup> Si procede a una revisione ordinaria anche quando azionisti rappresentanti insieme almeno il 10 per cento del capitale azionario lo chiedono.
 
-###### a. In genere
+<sup>3</sup> Se la legge non la esige, la revisione ordinaria del conto annuale può essere prevista nello statuto o decisa dall’assemblea generale.
 
-###### Art. 727*a*[^art_727a-1]
+###### 2. Revisione limitata
 
-I revisori devono disporre dei requisiti necessari per poter adempiere le loro funzioni presso la società soggetta alla loro verifica.
+###### Art. 727*a*
 
-[^art_727a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+<sup>1</sup> Se non sono date le condizioni per una revisione ordinaria, la società fa verificare il conto annuale mediante revisione limitata effettuata da un ufficio di revisione.
 
-###### b. Revisori <br>qualificati
+<sup>2</sup> Con il consenso di tutti gli azionisti si può rinunciare alla revisione limitata se la società presenta una media annua di posti a tempo pieno non superiore a 10.
 
-###### Art. 727*b*[^art_727b-1]
+<sup>3</sup> Il consiglio d’amministrazione può chiedere agli azionisti di esprimere questo consenso per scritto. Può impartire loro un termine di almeno 20 giorni per rispondere e avvertirli che una mancata risposta sarà considerata consenso.
 
-<sup>1</sup> I revisori devono soddisfare a particolari requisiti professionali se:
+<sup>4</sup> La rinuncia degli azionisti alla revisione limitata vale anche per gli anni successivi. Ciascun azionista ha tuttavia il diritto di chiedere una revisione limitata il più tardi 10 giorni prima dell’assemblea generale. In tal caso l’assemblea generale designa un ufficio di revisione.
 
-- 1. la società è debitrice di un prestito in obbligazioni;
-- 2. le sue azioni sono quotate in borsa[^art_727b-2], o
-- 3. due dei dati seguenti sono stati superati durante due esercizi consecutivi:
-  - a. bilancio complessivo di 20 milioni di franchi,
-  - b. cifra d’affari di 40 milioni di franchi,
-  - c. media annua di 200 dipendenti.
+<sup>5</sup> Per quanto necessario, il consiglio d’amministrazione adegua lo statuto e comunica al registro di commercio la cancellazione o l’iscrizione dell’ufficio di revisione.
 
-<sup>2</sup> Il Consiglio federale fissa i requisiti professionali dei revisori particolarmente qualificati.
+###### II. Requisiti <br>per l’ufficio <br>di revisione
 
-[^art_727b-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_727b-2]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+###### 1. In caso di revisione ordinaria
 
-###### 3. Indipendenza
+###### Art. 727*b*
 
-###### Art. 727*c*[^art_727c-1]
+<sup>1</sup> Le società con azioni quotate in borsa designano quale ufficio di revisione un’impresa di revisione sotto sorveglianza statale secondo le disposizioni della legge del 16 dicembre 2005[^art_727b-1] sui revisori. Esse fanno eseguire parimenti da un’impresa di revisione sotto sorveglianza statale le verifiche cui deve procedere, secondo le disposizioni legali, un revisore abilitato o un perito revisore abilitato.
 
-<sup>1</sup> I revisori devono essere indipendenti dal consiglio d’amministrazione e dall’azionista che dispone della maggioranza dei voti. In particolare, non possono essere né dipendenti della società da verificare, né eseguire per essa lavori incompatibili con il mandato di verifica. Non possono inoltre accettare vantaggi particolari.[^art_727c-2]
+<sup>2</sup> Le altre società soggette alla revisione ordinaria designano quale ufficio di revisione un perito revisore abilitato secondo le disposizioni della legge del 16 dicembre 2005 sui revisori. Esse fanno eseguire parimenti da un perito revisore abilitato le verifiche cui deve procedere, secondo le disposizioni legali, un revisore abilitato.
 
-<sup>2</sup> Se un azionista o un creditore lo esige, essi devono altresì essere indipendenti dalle società che appartengono allo stesso gruppo.
+[^art_727b-1]: RS 221.302
 
-[^art_727c-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_727c-2]: Nuovo testo giusta il n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301).
+###### 2. In caso di revisione limitata
 
-###### 4. Nomina <br>di una società commerciale <br>o cooperativa
+###### Art. 727*c*
 
-###### Art. 727*d*[^art_727d-1]
+Le società soggette alla revisione limitata designano quale ufficio di revisione un revisore abilitato secondo le disposizioni della legge del 16 dicembre 2005[^art_727c-1] sui revisori.
 
-<sup>1</sup> Quale ufficio di revisione possono essere nominate anche società commerciali o cooperative.
+[^art_727c-1]: RS 221.302
 
-<sup>2</sup> Esse provvedono affinché le persone che dirigono la verifica adempiano i requisiti professionali prescritti.
+###### III. Revisione ordinaria
 
-<sup>3</sup> Il requisito dell’indipendenza vale sia per tali società sia per tutte le persone che procedono alla verifica.
+###### 1. Indipendenza dell’ufficio di revisione
 
-[^art_727d-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### Art. 728
 
-###### II. Durata del mandato, <br>dimissioni, revoca e cancellazione nel registro di <br>commercio
+<sup>1</sup> L’ufficio di revisione deve essere indipendente e deve formare il suo giudizio di verifica in maniera obiettiva. L’indipendenza non deve essere compromessa né di fatto né in apparenza.
 
-###### Art. 727*e*[^art_727e-1]
+<sup>2</sup> Sono incompatibili con l’indipendenza in particolare:
 
-<sup>1</sup> La durata del mandato è di tre anni al massimo; essa termina con l’assemblea generale a cui va presentata l’ultima relazione. È ammessa la rielezione.
+- 1. l’appartenenza al consiglio d’amministrazione, un’altra funzione decisionale in seno alla società o un rapporto di lavoro con essa;
+- 2. una partecipazione diretta oppure un’importante partecipazione indiretta al capitale azionario o un credito o debito sostanziale nei confronti della società;
+- 3. una relazione stretta del revisore dirigente con un membro del consiglio d’amministrazione, un’altra persona con funzione decisionale o un azionista importante;
+- 4. la partecipazione all’attività contabile e la prestazione di altri servizi che comportino il rischio di dover verificare propri lavori quale ufficio di revisione;
+- 5. l’assunzione di un mandato che comporti dipendenza economica;
+- 6. la conclusione di un contratto a condizioni non conformi al mercato o di un contratto che implichi un interesse dell’ufficio di revisione al risultato della verifica;
+- 7. l’accettazione di regali di valore o di vantaggi particolari.
 
-<sup>2</sup> Nel dare le proprie dimissioni, il revisore ne indica i motivi al consiglio d’amministrazione; questo li comunica all’assemblea generale successiva.
+<sup>3</sup> Le disposizioni concernenti l’indipendenza si applicano a tutte le persone partecipanti alla revisione. Se l’ufficio di revisione è una società di persone o una persona giuridica, le disposizioni concernenti l’indipendenza si applicano anche ai membri dell’organo superiore di direzione o amministrazione e ad altre persone con funzione decisionale.
 
-<sup>3</sup> L’assemblea generale può revocare un revisore in qualsiasi momento. Inoltre, un azionista o un creditore può chiedere, con domanda giudiziale diretta contro la società, la revoca di un revisore che non adempia le condizioni prescritte per le sue funzioni.
+<sup>4</sup> I dipendenti dell’ufficio di revisione che non partecipano alla revisione non possono né essere membri del consiglio d’amministrazione della società sottoposta a revisione né esercitare in essa un’altra funzione decisionale.
 
-<sup>4</sup> Il consiglio d’amministrazione notifica senza indugio al registro di commercio la fine del mandato. Ove tale notificazione non sia fatta entro trenta giorni, il revisore uscente può chiedere direttamente la cancellazione.
+<sup>5</sup> L’indipendenza non è data nemmeno se i requisiti di indipendenza non sono adempiuti da persone vicine all’ufficio di revisione, alle persone coinvolte nella revisione, ai membri dell’organo superiore di direzione o amministrazione o ad altre persone con funzione decisionale.
 
-[^art_727e-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+<sup>6</sup> Le disposizioni concernenti l’indipendenza si applicano altresì alle società poste sotto una direzione unica con la società da verificare o con l’ufficio di revisione.
 
-###### III. Designazione da parte del giudice
+###### 2. Attribuzioni dell’ufficio di revisione
 
-###### Art. 727*f*[^art_727f-1]
+###### a. Oggetto e portata della verifica
 
-<sup>1</sup> L’ufficiale del registro di commercio, se apprende che la società non dispone di un ufficio di revisione, le assegna un termine per ripristinare la situazione legale.
+###### Art. 728*a*
 
-<sup>2</sup> Trascorso infruttuosamente tale termine, il giudice nomina, su richiesta dell’ufficiale del registro di commercio, un ufficio di revisione per un esercizio. Egli decide secondo il proprio libero apprezzamento.
+<sup>1</sup> L’ufficio di revisione verifica se:
 
-<sup>3</sup> Se si dimette, il revisore così nominato ne informa il giudice.
+- 1. il conto annuale ed eventualmente il conto di gruppo siano conformi alle disposizioni legali, allo statuto e alla normativa tecnica prescelta;
+- 2. la proposta del consiglio d’amministrazione all’assemblea generale sull’impiego dell’utile risultante dal bilancio sia conforme alle disposizioni legali e allo statuto;
+- 3. esista un sistema di controllo interno.
 
-<sup>4</sup> In caso di gravi motivi, la società può chiedere al giudice la revoca del revisore da lui nominato.
+<sup>2</sup> Nell’eseguire la verifica e nel determinarne la portata l’ufficio di revisione tiene conto del sistema di controllo interno.
 
-[^art_727f-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+<sup>3</sup> La gestione del consiglio d’amministrazione non è oggetto della verifica da parte dell’ufficio di revisione.
 
-###### IV. Attribuzioni
+###### b. Relazione di revisione
 
-###### 1. Verifica
+###### Art. 728*b*
 
-###### Art. 728[^art_728-1]
+<sup>1</sup> L’ufficio di revisione presenta al consiglio d’amministrazione una relazione completa con le sue constatazioni circa il rendiconto e il sistema di controllo interno, nonché circa l’esecuzione e il risultato della revisione.
 
-<sup>1</sup> L’ufficio di revisione verifica se la contabilità, il conto annuale e la proposta concernente l’impiego dell’utile risultante dal bilancio siano conformi alla legge e allo statuto.
+<sup>2</sup> L’ufficio di revisione presenta all’assemblea generale una relazione riassuntiva scritta sul risultato della revisione. La relazione contiene:
 
-<sup>2</sup> Il consiglio d’amministrazione consegna all’ufficio di revisione tutti i documenti necessari e gli fornisce i ragguagli di cui abbia bisogno; se così richiesto, anche per scritto.
+- 1. un parere sul risultato della verifica;
+- 2. indicazioni sull’indipendenza;
+- 3. indicazioni sulla persona che ha diretto la revisione e sulle sue capacità professionali;
+- 4. una raccomandazione circa l’approvazione, con o senza riserve, del conto annuale e del conto di gruppo oppure circa il loro rinvio al consiglio d’amministrazione.
 
-[^art_728-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+<sup>3</sup> Le due relazioni devono essere firmate dalla persona che ha diretto la revisione.
 
-###### 2. Relazione
+###### c. Avvisi obbligatori
 
-###### Art. 729[^art_729-1]
+###### Art. 728*c*
 
-<sup>1</sup> L’ufficio di revisione riferisce per scritto all’assemblea generale sul risultato della sua verifica. Esso raccomanda, con o senza riserve, l’approvazione del conto annuale o il suo rinvio al consiglio d’amministrazione.
+<sup>1</sup> Se accerta violazioni della legge, dello statuto o del regolamento d’organizzazione, l’ufficio di revisione ne informa per scritto il consiglio d’amministrazione.
 
-<sup>2</sup> La relazione menziona il nome delle persone che hanno diretto la verifica e attesta che sono adempiuti i requisiti professionali e d’indipendenza.
+<sup>2</sup> L’ufficio di revisione informa inoltre l’assemblea generale su violazioni della legge o dello statuto se:
 
-[^art_729-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+- 1. si tratta di violazioni essenziali; o
+- 2. nonostante il suo avviso scritto, il consiglio d’amministrazione non adotta misure adeguate.
 
-###### 3. Relazione esplicativa
+<sup>3</sup> Se la società è manifestamente oberata di debiti, l’ufficio di revisione ne dà avviso al giudice qualora il consiglio d’amministrazione ometta di farlo.
 
-###### Art. 729*a*[^art_729a-1]
+###### IV. Revisione limitata <br>(review)
 
-L’ufficio di revisione delle società che devono essere verificate da revisori particolarmente qualificati allestisce una relazione destinata al consiglio d’amministrazione, nel quale commenta l’esecuzione e il risultato della verifica.
+###### 1. Indipendenza dell’ufficio di revisione
 
-[^art_729a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### Art. 729
 
-###### 4. Avvisi <br>obbligatori
+<sup>1</sup> L’ufficio di revisione deve essere indipendente e deve formare il suo giudizio di verifica in maniera obiettiva. L’indipendenza non deve essere compromessa né di fatto né in apparenza.
 
-###### Art. 729*b*[^art_729b-1]
+<sup>2</sup> L’ufficio di revisione può partecipare all’attività contabile e fornire altri servizi per la società da verificare. Se vi è il rischio di dover verificare propri lavori, esso adotta misure a livello organizzativo e di personale che garantiscano una verifica affidabile.
 
-<sup>1</sup> Se, nell’ambito della verifica, accerta violazioni della legge o dello statuto, l’ufficio di revisione ne informa per scritto il consiglio d’amministrazione e, nei casi gravi, anche l’assemblea generale.
+###### 2. Attribuzioni dell’ufficio di revisione
 
-<sup>2</sup> In caso di manifesta eccedenza dei debiti, esso ne dà avviso al giudice se il consiglio d’amministrazione omette di farlo.
+###### a. Oggetto e portata della verifica
 
-[^art_729b-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### Art. 729*a*
 
-###### 5. Condizioni relative alle <br>deliberazioni dell’assemblea generale
+<sup>1</sup> L’ufficio di revisione verifica se vi siano fatti dai quali si deve dedurre che:
 
-###### Art. 729*c*[^art_729c-1]
+- 1. il conto annuale non sia conforme alle disposizioni legali e allo statuto;
+- 2. la proposta del consiglio d’amministrazione all’assemblea generale sull’impiego dell’utile risultante dal bilancio non sia conforme alle disposizioni legali e allo statuto.
 
-<sup>1</sup> L’assemblea generale può approvare il conto annuale e deliberare sull’impiego dell’utile risultante dal bilancio solo se le sia sottoposta una relazione di verifica e sia presente un revisore.
+<sup>2</sup> La verifica si limita a interrogazioni, ad atti di verifica analitici e ad adeguate verifiche di dettaglio.
 
-<sup>2</sup> Ove non sia stata sottoposta alcuna relazione di verifica, le deliberazioni sopra menzionate sono nulle; ove nessun revisore sia stato presente, esse sono impugnabili.
+<sup>3</sup> La gestione del consiglio d’amministrazione non è oggetto della verifica da parte dell’ufficio di revisione.
 
-<sup>3</sup> Con deliberazione presa all’unanimità l’assemblea generale può rinunciare alla presenza di un revisore.
+###### b. Relazione di revisione
 
-[^art_729c-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### Art. 729*b*
 
-###### 6. Salvaguardia dei segreti <br>d’affari; discrezione
+<sup>1</sup> L’ufficio di revisione presenta all’assemblea generale una relazione riassuntiva scritta sul risultato della revisione. La relazione contiene:
 
-###### Art. 730[^art_730-1]
+- 1. un cenno alla natura limitata della revisione;
+- 2. un parere sul risultato della verifica;
+- 3. indicazioni sull’indipendenza e, se del caso, sulla partecipazione all’attività contabile e su altri servizi forniti per la società da verificare;
+- 4. indicazioni sulla persona che ha diretto la revisione e sulle sue capacità professionali.
 
-<sup>1</sup> Nell’allestire la loro relazione e nel fornire ragguagli, i revisori sono tenuti a salvaguardare i segreti d’affari della società.
+<sup>2</sup> La relazione deve essere firmata dalla persona che ha diretto la revisione.
 
-<sup>2</sup> È vietato ai revisori di comunicare a singoli azionisti o a terzi quanto abbiano accertato od appreso nell’esecuzione del loro mandato. È fatto salvo l’obbligo di ragguagliare un controllore speciale.
+###### c. Avvisi obbligatori
 
-[^art_730-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### Art. 729*c*
 
-###### V. Norme <br>speciali
+Se la società è manifestamente oberata di debiti, l’ufficio di revisione ne dà avviso al giudice qualora il consiglio d’amministrazione ometta di farlo.
 
-###### Art. 731[^art_731-1]
+###### V. Disposizioni comuni
 
-<sup>1</sup> Lo statuto e l’assemblea generale possono disciplinare in modo più dettagliato l’organizzazione dell’ufficio di revisione ed estenderne le attribuzioni. Essi non possono tuttavia affidargli attribuzioni che incombono al consiglio d’amministrazione o tali da compromettere l’indipendenza dell’ufficio di revisione.
+###### 1. Nomina dell’ufficio di revisione
 
-<sup>2</sup> L’assemblea generale può nominare periti per l’esame della gestione o di singole parti di essa.
+###### Art. 730
 
-[^art_731-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+<sup>1</sup> L’assemblea generale nomina l’ufficio di revisione.
 
-###### VI. Verifica del conto di gruppo
+<sup>2</sup> Quale ufficio di revisione possono essere nominate una o più persone fisiche o giuridiche o società di persone.
 
-###### Art. 731*a*[^art_731a-1]
+<sup>3</sup> Servizi pubblici di controllo delle finanze o loro collaboratori possono essere nominati quale ufficio di revisione se soddisfanno ai requisiti della presente legge. Le disposizioni sull’indipendenza dell’ufficio di revisione si applicano per analogia.
 
-<sup>1</sup> Ove la società debba allestire un conto di gruppo, un revisore particolarmente qualificato ne verifica la conformità con la legge e con le regole di consolidamento.
+<sup>4</sup> Almeno un membro dell’ufficio di revisione deve avere in Svizzera il proprio domicilio, la propria sede o una succursale iscritta nel registro di commercio.
 
-<sup>2</sup> Le disposizioni relative all’indipendenza e alle attribuzioni dell’ufficio di revisione si applicano per analogia ai revisori del conto di gruppo, salvo quella concernente l’avviso obbligatorio in caso di manifesta eccedenza dei debiti.
+###### 2. Durata del mandato dell’ufficio di revisione
 
-[^art_731a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+###### Art. 730*a*
+
+<sup>1</sup> L’ufficio di revisione è nominato per un periodo da uno a tre esercizi. Il suo mandato termina con l’approvazione dell’ultimo conto annuale. È ammessa la rielezione.
+
+<sup>2</sup> In caso di revisione ordinaria, la persona che dirige la revisione può esercitare il mandato per sette anni al massimo. Essa può riprendere il medesimo mandato solo dopo un intervallo di tre anni.
+
+<sup>3</sup> Nel dare le proprie dimissioni, l’ufficio di revisione ne indica i motivi al consiglio d’amministrazione; questo li comunica all’assemblea generale successiva.
+
+<sup>4</sup> L’assemblea generale può revocare l’ufficio di revisione in qualsiasi momento e con effetto immediato.
+
+###### 3. Ragguagli <br>e segreto
+
+###### Art. 730*b*
+
+<sup>1</sup> Il consiglio d’amministrazione consegna all’ufficio di revisione tutti i documenti e gli fornisce, su richiesta anche per scritto, i ragguagli di cui questo ha bisogno per adempiere i suoi compiti.
+
+<sup>2</sup> L’ufficio di revisione è tenuto a salvaguardare il segreto sulle sue constatazioni, sempre che la legge non lo obblighi a comunicarle. Nell’allestire la sua relazione, dare avvisi e fornire ragguagli all’assemblea generale, esso è tenuto a salvaguardare i segreti d’affari della società.
+
+###### 4. Documenta- <br>zione e conservazione
+
+###### Art. 730*c*
+
+<sup>1</sup> L’ufficio di revisione documenta tutti i servizi di revisione da esso effettuati e conserva per almeno 10 anni le relazioni di revisione e tutti i documenti essenziali. Durante lo stesso periodo, i dati elettronici devono poter essere resi nuovamente leggibili.
+
+<sup>2</sup> I documenti devono consentire di verificare in modo efficiente l’osservanza delle disposizioni legali.
+
+###### 5. Approvazione dei conti e impiego dell’utile
+
+###### Art. 731
+
+<sup>1</sup> Per le società obbligate a far verificare il conto annuale ed eventualmente il conto di gruppo da un ufficio di revisione, la relazione di revisione deve essere presentata prima che l’assemblea generale approvi il conto annuale e il conto di gruppo e decida sull’impiego dell’utile derivante dal bilancio.
+
+<sup>2</sup> In caso di revisione ordinaria, l’ufficio di revisione deve presenziare all’assemblea generale. Mediante decisione unanime, l’assemblea generale può rinunciare alla presenza dell’ufficio di revisione.
+
+<sup>3</sup> Se la necessaria relazione di revisione non è disponibile, le decisioni sull’approvazione del conto annuale e del conto di gruppo e sull’impiego dell’utile risultante dal bilancio sono nulle. Se le disposizioni concernenti la presenza dell’ufficio di revisione sono disattese, tali decisioni sono impugnabili.
+
+###### 6. Norme speciali
+
+###### Art. 731*a*
+
+<sup>1</sup> Lo statuto e l’assemblea generale possono disciplinare in modo più dettagliato l’organizzazione dell’ufficio di revisione ed estenderne le attribuzioni.
+
+<sup>2</sup> All’ufficio di revisione non possono essere affidate né attribuzioni che incombono al consiglio d’amministrazione né attribuzioni che ne compromettono l’indipendenza.
+
+<sup>3</sup> L’assemblea generale può nominare periti per l’esame della gestione o di singole parti di essa.
+
+##### D.[^d_lacune_nell_organizzazione_della_socie-1] Lacune nell’organizzazione della società
+
+[^d_lacune_nell_organizzazione_della_socie-1]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+
+###### Art. 731*b*
+
+<sup>1</sup> Se la società è priva di uno degli organi prescritti o uno di tali organi non è composto conformemente alle prescrizioni, un azionista, un creditore o l’ufficiale del registro di commercio può chiedere al giudice di prendere le misure necessarie. Il giudice può segnatamente:
+
+- 1. assegnare alla società, sotto comminatoria di scioglimento, un termine per ripristinare la situazione legale;
+- 2. nominare l’organo mancante o un commissario;
+- 3. pronunciare lo scioglimento della società e ordinarne la liquidazione secondo le prescrizioni applicabili al fallimento.
+
+<sup>2</sup> Se nomina l’organo mancante o un commissario, il giudice ne determina la durata del mandato. Obbliga la società a farsi carico delle spese e a versare un anticipo alle persone nominate.
+
+<sup>3</sup> In caso di gravi motivi, la società può chiedere al giudice la revoca di persone da lui nominate.
 
 #### Capo quarto: Riduzione del capitale azionario
 
@@ -10657,30 +10740,43 @@ L’ufficio di revisione delle società che devono essere verificate da revisori
 
 <sup>1</sup> Qualora una società anonima intenda ridurre il suo capitale azionario, senza sostituire nello stesso tempo l’ammontare della riduzione con capitale nuovo da versare interamente, l’assemblea generale deve modificare conformemente lo statuto.
 
-<sup>2</sup> Questa deliberazione può essere presa solo se è accertato da una speciale relazione di revisione che i debiti della società rimarranno interamente coperti nonostante la riduzione del capitale azionario. La relazione di revisione dev’essere allestita da un revisore particolarmente qualificato. Questi deve essere presente all’assemblea generale che prende la deliberazione.[^art_732-1]
+<sup>2</sup> L’assemblea generale può così deliberare solo se un perito revisore abilitato conferma in una relazione di verifica che i debiti della società rimarranno interamente coperti nonostante la riduzione del capitale azionario. Il perito revisore deve essere presente all’assemblea generale.[^art_732-1]
 
-<sup>3</sup> Nella deliberazione dev’essere riprodotto il risultato della relazione di revisione e indicato in che modo dev’essere eseguita la riduzione del capitale.
+<sup>3</sup> Nella deliberazione dev’essere riprodotto il risultato della relazione di verifica e indicato in che modo dev’essere eseguita la riduzione del capitale.[^art_732-2]
 
 <sup>4</sup> Il guadagno contabile che potesse risultare dalla riduzione del capitale, dovrà servire esclusivamente ad ammortamenti.
 
-<sup>5</sup> In nessun caso il capitale azionario può essere ridotto ad una somma inferiore a 100 000 franchi.[^art_732-2]
+<sup>5</sup> Il capitale azionario può essere ridotto a una somma inferiore a 100 000 franchi soltanto se è simultaneamente sostituito, sino a concorrenza di almeno 100 000 franchi, con capitale nuovo da versare interamente.[^art_732-3]
 
-[^art_732-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_732-2]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_732-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_732-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_732-3]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-##### B. Diffida ai creditori
+##### B. Soppressione delle azioni <br>in caso di <br>risanamento
+
+###### Art. 732*a*[^art_732a-1]
+
+<sup>1</sup> Se, a fini di risanamento, il capitale azionario è ridotto a zero e nuovamente aumentato, i diritti societari degli azionisti decadono all’atto della riduzione. Le azioni emesse devono essere soppresse.
+
+<sup>2</sup> All’atto dell’aumento del capitale azionario, gli azionisti hanno un diritto d’opzione di cui non possono essere privati.
+
+[^art_732a-1]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+
+##### C. Diffida ai creditori
 
 ###### Art. 733
 
 Deliberata che sia dall’assemblea generale la riduzione del capitale azionario, il consiglio d’amministrazione pubblica la deliberazione tre volte nel *Foglio ufficiale svizzero di commercio* ed altresì nella forma prevista dallo statuto, informando i creditori che, nei due mesi successivi alla terza pubblicazione nel *Foglio ufficiale svizzero di com**mer**cio,* essi potranno produrre i loro crediti ed esigere d’essere soddisfatti o garantiti.
 
-##### C. Attuazione della riduzione
+##### D. Attuazione della riduzione
 
 ###### Art. 734
 
-La riduzione del capitale azionario può essere attuata solo dopo che il termine assegnato ai creditori sia spirato e che i crediti notificati siano stati soddisfatti o garantiti; essa non può essere iscritta prima che sia accertato mediante atto pubblico che le norme del presente capo sono state osservate. All’atto pubblico dev’essere unita la relazione speciale di revisione.
+La riduzione del capitale azionario può essere attuata solo dopo che il termine assegnato ai creditori sia spirato e che i crediti notificati siano stati soddisfatti o garantiti; essa non può essere iscritta prima che sia accertato mediante atto pubblico che le norme del presente capo sono state osservate. All’atto pubblico dev’essere unita la relazione di verifica.[^art_734-1]
 
-##### D. Riduzione in caso di bilancio in disavanzo
+[^art_734-1]: Nuovo testo del per. giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+
+##### E. Riduzione in caso di bilancio in disavanzo
 
 ###### Art. 735
 
@@ -10740,13 +10836,13 @@ La società sciolta entra in liquidazione, tranne nei casi di fusione, di scissi
 
 <sup>2</sup> I liquidatori devono essere notificati dal consiglio d’amministrazione per l’iscrizione nel registro di commercio, anche se la liquidazione è curata dall’amministrazione.
 
-<sup>3</sup> Uno almeno dei liquidatori deve essere domiciliato in Svizzera ed avere la facoltà di rappresentare la società. Se nessuno dei liquidatori autorizzati a rappresentare la società è domiciliato in Svizzera, il giudice nomina, ad istanza di un azionista o di un creditore, un liquidatore che adempia questa condizione.[^art_740-1]
+<sup>3</sup> Uno almeno dei liquidatori deve essere domiciliato in Svizzera e avere la facoltà di rappresentare la società.[^art_740-1]
 
 <sup>4</sup> Se la società è sciolta per sentenza del giudice, questi nomina i liquidatori.[^art_740-2]
 
 <sup>5</sup> In caso di fallimento, la liquidazione spetta all’amministrazione di questo in conformità delle norme sul fallimento. Gli organi della società conservano la facoltà di rappresentarla solo in quanto una rappresentanza da parte loro sia ancora necessaria.
 
-[^art_740-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_740-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 [^art_740-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 
 ###### 2. Revoca
@@ -10801,10 +10897,10 @@ La società sciolta entra in liquidazione, tranne nei casi di fusione, di scissi
 
 <sup>2</sup> La ripartizione non può farsi prima che sia trascorso un anno dal giorno in cui la diffida ai creditori fu pubblicata per la terza volta.
 
-<sup>3</sup> Si può procedere alla ripartizione già dopo tre mesi qualora un revisore particolarmente qualificato confermi che i debiti sono estinti e dalle circostanze può essere dedotto che non è messo in pericolo alcun interesse di terzi.[^art_745-2]
+<sup>3</sup> Si può procedere alla ripartizione già dopo tre mesi qualora un perito revisore abilitato confermi che i debiti sono estinti e dalle circostanze può essere dedotto che non è messo in pericolo alcun interesse di terzi.[^art_745-2]
 
 [^art_745-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_745-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_745-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### IV. Cancellazione nel registro <br>di commercio
 
@@ -10874,9 +10970,12 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 
 ###### Art. 755[^art_755-1]
 
-Tutti coloro che si occupano della verifica del conto annuale o di gruppo, della costituzione, dell’aumento o della riduzione del capitale sono responsabili, sia verso la società sia verso i singoli azionisti e creditori della stessa, del danno loro cagionato mediante la violazione, intenzionale o dovuta a negligenza, dei doveri loro incombenti.
+<sup>1</sup> Tutti coloro che si occupano della verifica del conto annuale o di gruppo, della costituzione, dell’aumento o della riduzione del capitale sono responsabili, sia verso la società sia verso i singoli azionisti e creditori della stessa, del danno loro cagionato mediante la violazione, intenzionale o dovuta a negligenza, dei doveri loro incombenti.
+
+<sup>2</sup> Se la verifica è stata eseguita da un servizio pubblico di controllo delle finanze o da uno dei suoi membri, la responsabilità incombe all’ente pubblico preposto a tale servizio. Il regresso nei confronti delle persone che hanno partecipato alla verifica è retto dal diritto pubblico.[^art_755-2]
 
 [^art_755-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_755-2]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ##### B. Danno subito dalla società
 
@@ -10898,7 +10997,7 @@ Tutti coloro che si occupano della verifica del conto annuale o di gruppo, della
 
 <sup>2</sup> Se l’amministrazione del fallimento rinuncia a far valere tali pretese, ogni azionista o creditore della società è legittimato ad esercitarle. Il ricavo è destinato dapprima a coprire, secondo le disposizioni della legge federale dell’11 aprile 1889[^art_757-2] sull’esecuzione e sul fallimento, le pretese dei creditori che hanno agito in giudizio. All’eccedenza partecipano gli azionisti che hanno agito in giudizio nella misura della loro partecipazione alla società; il resto entra nella massa.
 
-<sup>3</sup> È fatta salva la cessione delle pretese della società, giusta l’articolo 260 della legge federale dell’11 aprile 1889 ull’esecuzione e sul fallimento.
+<sup>3</sup> È fatta salva la cessione delle pretese della società, giusta l’articolo 260 della legge federale dell’11 aprile 1889 sull’esecuzione e sul fallimento.
 
 [^art_757-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
 [^art_757-2]: RS 281.1
@@ -10980,9 +11079,11 @@ Tutti coloro che si occupano della verifica del conto annuale o di gruppo, della
 
 <sup>1</sup> I soci illimitatamente responsabili formano l’amministrazione della società in accomandita per azioni. Spettano loro la gestione e la rappresentanza della società. Lo statuto deve indicare i loro nomi.
 
-<sup>2</sup> I nomi, il domicilio e la cittadinanza dei membri dell’amministrazione (amministratori) devono essere iscritti nel registro di commercio.
+<sup>2</sup> Il nome, il domicilio, il luogo d’origine e la funzione dei membri dell’amministrazione (amministratori) e delle persone autorizzate a rappresentare la società devono essere iscritti nel registro di commercio.[^art_765-1]
 
 <sup>3</sup> Ogni cambiamento dei soci illimitatamente responsabili esige il consenso dei membri che rimangono a far parte dell’amministrazione ed una modificazione dello statuto.
+
+[^art_765-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ##### II. Annuenza a deliberazioni dell’assemblea generale
 
@@ -11038,7 +11139,9 @@ Le deliberazioni dell’assemblea generale riguardanti il cambiamento dello scop
 
 <sup>2</sup> Quando uno tra più soci illimitatamente responsabili dia disdetta, la società è continuata dagli altri, salvo disposizione contraria dello statuto.
 
-### Titolo ventesimottavo: Della società a garanzia limitata
+### Titolo ventesimottavo:[^titolo_ventesimottavo_della_società_a_ga-1] Della società a garanzia limitata
+
+[^titolo_ventesimottavo_della_società_a_ga-1]: Nuovo testo giusta il n. I 2 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 
 #### Capo primo: Disposizioni generali
 
@@ -11046,559 +11149,873 @@ Le deliberazioni dell’assemblea generale riguardanti il cambiamento dello scop
 
 ###### Art. 772
 
-<sup>1</sup> La società a garanzia limitata è quella nella quale due o più persone o società commerciali si riuniscono sotto una ditta propria, determinando anticipatamente il capitale sociale.
+<sup>1</sup> La società a garanzia limitata è una società di capitali di carattere personale cui partecipano una o più persone o società commerciali. Il capitale sociale è stabilito nello statuto. Per i debiti risponde soltanto il patrimonio sociale.
 
-<sup>2</sup> Ciascun socio partecipa al capitale sociale conferendo una quota (quota sociale), senza che questa possa considerarsi come una azione. Al di là della sua quota, il socio risponde delle obbligazioni della società, nei casi previsti dalla legge, fino al totale del capitale sociale iscritto. Nel rimanente è tenuto soltanto alle prestazioni statutarie.
-
-<sup>3</sup> La società può proporsi ogni fine economico, in particolar modo l’esercizio d’un commercio, di un’industria o d’altra impresa in forma commerciale.
+<sup>2</sup> Ciascun socio partecipa al capitale sociale con almeno una quota sociale. Lo statuto può obbligare i soci a effettuare versamenti suppletivi o a fornire prestazioni accessorie.
 
 ##### B. Capitale <br>sociale
 
 ###### Art. 773
 
-Il capitale sociale non può essere inferiore a ventimila franchi né superiore a due milioni di franchi.
+Il capitale sociale non può essere inferiore a 20 000 franchi.
 
-##### C. Quota sociale
+##### C. Quote sociali
 
 ###### Art. 774
 
-<sup>1</sup> Le quote dei singoli soci possono essere disuguali, ma il loro ammontare deve essere di mille franchi almeno o d’un multiplo di questa somma.
+<sup>1</sup> Il valore nominale delle quote sociali non può essere inferiore a 100 franchi. In occasione di un risanamento della società può essere ridotto fino a 1 franco.
 
-<sup>2</sup> Ogni socio può possedere soltanto una quota. Egli deve, al momento della costituzione della società, versare in denaro o conferire in natura almeno il cinquanta per cento della sua quota.
+<sup>2</sup> Le quote sociali devono essere emesse almeno al valore nominale.
 
-##### D. Numero <br>dei soci
+##### D. Buoni di <br>godimento
+
+###### Art. 774*a*
+
+Lo statuto può prevedere l’emissione di buoni di godimento; le disposizioni del diritto della società anonima si applicano per analogia.
+
+##### E. Soci
 
 ###### Art. 775
 
-<sup>1</sup> Per costituire la società occorrono almeno due soci.
+Una società a garanzia limitata può essere costituita da una o più persone fisiche o giuridiche o da altre società commerciali.
 
-<sup>2</sup> Quando in seguito il numero dei soci scenda ad uno o la società manchi degli organi necessari, il giudice può, ad istanza d’un socio o d’un creditore, pronunciare lo scioglimento della società, se questa entro un congruo termine non si pone in consonanza alla legge. Qualora sia proposta l’azione, il giudice può, ad istanza d’una parte, ordinare misure provvisionali.
-
-##### E. Statuto
+##### F. Statuto
 
 ###### I. Disposizioni richieste dalla legge
 
 ###### Art. 776
 
-Lo statuto deve contenere disposizioni sui punti seguenti:
+Lo statuto deve contenere disposizioni su:
 
 - 1. la ditta e la sede della società;
-- 2. l’oggetto dell’impresa;
-- 3. l’ammontare del capitale sociale e della quota d’ogni socio;
+- 2. lo scopo della società;
+- 3. l’importo del capitale sociale nonché il numero e il valore nominale delle quote sociali;
 - 4. la forma nella quale devono essere fatte le pubblicazioni sociali.
 
 ###### II. Altre <br>disposizioni
 
-###### 1. In genere
-
-###### Art. 777
+###### Art. 776*a*
 
 <sup>1</sup> Non vincolano, se non sono contenute nello statuto, le disposizioni riguardanti:
 
-- 1. l’aumento della somma minima da versare per legge su ogni quota sociale, le deroghe alle norme legali sul conferimento delle quote sociali, come pure le pene convenzionali per il caso di ritardo nei versamenti sulle quote stesse;
-- 2. l’obbligo dei soci di fare versamenti suppletivi od altre prestazioni che eccedano la loro quota sociale; lo statuto può rimandare ad un regolamento la più precisa definizione di siffatte prestazioni;
-- 3. la sostituzione del voto per corrispondenza alle deliberazioni nell’assemblea dei soci, come pure la convocazione di quest’assemblea e l’invito a pronunciarsi per corrispondenza;
-- 4. le deroghe alle norme legali sulla misura del diritto di voto di ogni socio e sulle deliberazioni dell’assemblea dei soci;
-- 5. l’estensione del divieto di concorrenza a tutti i soci;
-- 6. le deroghe alle norme legali sulla nomina d’un procuratore o d’un rappresentante preposto all’esercizio di tutto lo stabilimento, come pure il controllo della gestione, in ispecial modo mediante un apposito ufficio di revisione;
-- 7. il divieto della cessione delle quote sociali o una limitazione di essa eccedente le norme legali;
-- 8. le deroghe alle norme legali sulla ripartizione degli utili netti e l’attribuzione d’interessi per il periodo d’avviamento;
-- 9. la concessione d’un diritto d’uscita e le condizioni dell’esercizio di siffatto diritto;
-- 10. la limitazione della durata dell’impresa;
-- 11. le cause di scioglimento non previste dalla legge.
+- 1. l’introduzione dell’obbligo di effettuare versamenti suppletivi o di fornire prestazioni accessorie e le relative modalità;
+- 2. l’introduzione a favore dei soci o della società di diritti preferenziali, di prelazione o di compera sulle quote sociali e le relative modalità;
+- 3. il divieto di concorrenza imposto ai soci;
+- 4. le pene convenzionali volte ad assicurare l’adempimento di obblighi legali o statutari;
+- 5. i privilegi inerenti a determinate categorie di quote sociali (quote sociali privilegiate);
+- 6. il conferimento ai soci di diritti di veto concernenti le deliberazioni dell’assemblea dei soci;
+- 7. la limitazione del diritto di voto dei soci e del loro diritto di farsi rappresentare;
+- 8. i buoni di godimento;
+- 9. le riserve statutarie;
+- 10. l’attribuzione all’assemblea dei soci di competenze che vanno oltre quelle previste dalla legge;
+- 11. l’approvazione di determinate decisioni dei gerenti da parte dell’assemblea dei soci;
+- 12. l’obbligo di sottoporre all’approvazione dell’assemblea dei soci la designazione di persone fisiche che esercitino il diritto di gestione per conto di soci che sono persone giuridiche o società commerciali;
+- 13. la facoltà dei gerenti di nominare direttori, procuratori e mandatari;
+- 14. il versamento di tantièmes ai gerenti;
+- 15. l’attribuzione di interessi per il periodo di avviamento;
+- 16. l’organizzazione e le attribuzioni dell’ufficio di revisione, in quanto tali disposizioni eccedano l’ambito fissato dalla legge;
+- 17. il conferimento di un diritto statutario di recedere dalla società, le condizioni di esercizio di tale diritto e la relativa indennità;
+- 18. i motivi speciali di esclusione di un socio dalla società;
+- 19. le cause di scioglimento non previste dalla legge.
 
-###### 2. In special modo, conferimenti in natura ed assunzione <br>di beni
+<sup>2</sup> Non vincolano, se non sono contenute nello statuto, neppure le deroghe alle prescrizioni di legge riguardanti:
+
+- 1. le deliberazioni concernenti la creazione ulteriore di nuove quote sociali privilegiate;
+- 2. il trasferimento di quote sociali;
+- 3. la convocazione dell’assemblea dei soci;
+- 4. la determinazione del diritto di voto dei soci;
+- 5. le deliberazioni dell’assemblea dei soci;
+- 6. le deliberazioni dei gerenti;
+- 7. la gestione e la rappresentanza;
+- 8. il divieto di concorrenza imposto ai gerenti.
+
+##### G. Costituzione
+
+###### I. Atto <br>costitutivo
+
+###### Art. 777
+
+<sup>1</sup> La società è costituita con un atto pubblico nel quale i promotori dichiarano di costituire una società a garanzia limitata, ne stabiliscono lo statuto e ne designano gli organi.
+
+<sup>2</sup> In questo atto costitutivo i promotori sottoscrivono le quote sociali e accertano che:
+
+- 1. tutte le quote sociali sono state validamente sottoscritte;
+- 2. i conferimenti corrispondono al prezzo totale di emissione;
+- 3. i conferimenti sono stati effettuati conformemente a quanto richiesto dalla legge e dallo statuto;
+- 4. accettano l’obbligo statutario di effettuare versamenti suppletivi o di fornire prestazioni accessorie.
+
+###### II. Sottoscrizione delle quote <br>sociali
+
+1 Per essere valida, la sottoscrizione deve contenere l’indicazione del numero, del valore nominale, del prezzo di emissione e delle eventuali categorie delle quote sociali.
+
+- 2 L’atto di sottoscrizione deve rinviare alle disposizioni statutarie concernenti:
+- 1. l’obbligo di effettuare versamenti suppletivi;
+- 2. l’obbligo di fornire prestazioni accessorie;
+- 3. il divieto di concorrenza imposto ai soci;
+- 4. i diritti preferenziali, di prelazione e di compera dei soci o della società;
+- 5. le pene convenzionali.
+
+###### III. Documenti giustificativi
+
+###### Art. 777*b*
+
+<sup>1</sup> Il pubblico ufficiale menziona nell’atto costitutivo i singoli documenti giustificativi e attesta che sono stati esibiti a lui e ai promotori.
+
+<sup>2</sup> All’atto costitutivo devono essere acclusi:
+
+- 1. lo statuto;
+- 2. la relazione sulla costituzione;
+- 3. l’attestazione di verifica;
+- 4. l’attestazione di deposito dei conferimenti in denaro;
+- 5. i contratti riguardanti i conferimenti in natura;
+- 6. i contratti esistenti di assunzione di beni.
+
+###### IV. Conferimenti
+
+###### Art. 777*c*
+
+<sup>1</sup> All’atto della costituzione, per ogni quota sociale deve essere effettuato un conferimento corrispondente al prezzo di emissione.
+
+<sup>2</sup> Per il rimanente, le disposizioni del diritto della società anonima si applicano per analogia:
+
+- 1. all’indicazione nello statuto dei conferimenti in natura, dell’assunzione di beni e dei vantaggi speciali;
+- 2. all’iscrizione nel registro di commercio dei conferimenti in natura, dell’assunzione di beni e dei vantaggi speciali;
+- 3. alla prestazione e alla verifica dei conferimenti.
+
+##### H. Iscrizione <br>nel registro di commercio
+
+###### I. Società
 
 ###### Art. 778
 
-<sup>1</sup> Qualora un socio conferisca la propria quota in natura, lo statuto deve indicare l’oggetto di questo conferimento, la sua stima, il prezzo per il quale è accettato, come pure la persona del socio e l’ammontare della quota sociale che gli è stata assegnata come corrispettivo.
+La società deve essere iscritta nel registro di commercio del luogo in cui ha sede.
 
-<sup>2</sup> Qualora la società debba assumere beni da soci o da terzi, lo statuto deve designare questi beni, indicare il nome dell’alienante ed il compenso dovuto dalla società.
+###### II. Succursali
 
-##### F. Costituzione
+###### Art. 778*a*
+
+Le succursali devono essere iscritte nel registro di commercio del luogo in cui si trovano.
+
+##### J. Acquisto della personalità
+
+###### I. Momento; mancanza dei requisiti
 
 ###### Art. 779
 
-<sup>1</sup> La società è creata con un atto pubblico, sottoscritto da tutti i promotori, nel quale essi dichiarano di costituire una società a garanzia limitata ed approvano il suo statuto.
+<sup>1</sup> La società acquista la personalità giuridica con l’iscrizione nel registro di commercio.
 
-<sup>2</sup> Nell’atto pubblico i promotori devono accertare:
+<sup>2</sup> Acquista la personalità anche se le condizioni d’iscrizione non sono di fatto adempiute.
 
-- 1. ch’essi hanno assunto tutte le quote sociali;
-- 2. che su ogni quota il percento legale o il percento superiore determinato dallo statuto è stato versato, a libera disposizione della società, alla cassa di depositi designata dal Cantone[^art_779-1] o è coperto dai conferimenti in natura statutari;
-- 3. che le convenzioni riguardanti i conferimenti in natura o l’assunzione di beni sono state presentate.
+<sup>3</sup> Se gli interessi di creditori o di soci sono gravemente minacciati o lesi poiché all’atto della costituzione della società non sono state adempiute condizioni legali o statutarie, il giudice può, ad istanza di uno di loro, pronunciare lo scioglimento della società.
 
-<sup>3</sup> Devono inoltre essere menzionati nell’atto pubblico i singoli documenti su cui si fonda l’accertamento da parte dei promotori. Il pubblico ufficiale deve nello stesso tempo accertare che questi documenti sono stati prodotti a lui ed ai promotori.
+<sup>4</sup> L’azione si estingue se non è proposta entro tre mesi dalla pubblicazione della costituzione della società nel Foglio ufficiale svizzero di commercio.
 
-<sup>4</sup> I conferimenti in natura valgono come copertura solo qualora la società con la sua iscrizione nel registro di commercio possa disporne direttamente ed immediatamente come proprietaria od ottenga il diritto incondizionato di chiederne l’iscrizione nel registro fondiario.
+###### II. Impegni <br>contratti prima dell’iscrizione
 
-[^art_779-1]: Nei testi tedesco e francese la locuzione «alla cassa di depositi designata dal Cantone» manca.
+###### Art. 779*a*
 
-##### G. Iscrizione <br>nel registro di <br>commercio
+<sup>1</sup> Le persone che agiscono in nome della società prima della sua iscrizione nel registro di commercio ne rispondono personalmente e in solido.
 
-###### I. Notificazione
+<sup>2</sup> Se entro tre mesi dall’iscrizione la società assume impegni espressamente contratti in suo nome, le persone che li hanno contratti ne sono liberate e ne risponde soltanto la società.
+
+##### K. Modifica dello statuto
 
 ###### Art. 780
 
-<sup>1</sup> La società dev’essere iscritta nel registro di commercio del luogo in cui ha la sua sede.
+Ogni deliberazione dell’assemblea dei soci che modifichi lo statuto deve risultare da un atto pubblico ed essere iscritta nel registro di commercio.
 
-<sup>2</sup> La notificazione per l’iscrizione dev’essere firmata da tutti i gerenti davanti all’ufficio del registro di commercio o prodotta per iscritto con le firme autenticate.
-
-<sup>3</sup> La notificazione deve contenere:
-
-- 1. i nomi di tutti i soci, il loro domicilio e la loro cittadinanza;
-- 2. l’ammontare delle quote dei singoli soci e dei versamenti su di esse;
-- 3. i nomi dei gerenti;
-- 4. la menzione del modo nel quale la società si fa rappresentare.
-
-<sup>4</sup> Alle notificazioni si devono unire una copia autentica dello statuto e l’atto costitutivo. Inoltre i notificanti devono provare che tutte le quote sociali sono state assunte, che su ogni quota il percento legale o il percento superiore determinato dallo statuto è stato versato o e coperto dai conferimenti in natura statutari, e che i versamenti ed i conferimenti in natura si trovano a libera disposizione della società.
-
-###### II. Contenuto dell’iscrizione
+##### L. Aumento del capitale sociale
 
 ###### Art. 781
 
-Vanno iscritte nel registro di commercio le seguenti indicazioni:
+<sup>1</sup> L’assemblea dei soci può deliberare l’aumento del capitale sociale.
 
-- 1. la data dello statuto;
-- 2 la ditta e la sede della società;
-- 3. l’oggetto e, quando lo statuto contenga disposizioni su di essa, la durata dell’impresa;
-- 4. il nome, il domicilio e la cittadinanza d’ogni socio o, quando il socio sia una persona giuridica o una società commerciale, la sua ditta e la sua sede;
-- 5. l’ammontare del capitale sociale e della quota d’ogni socio;
-- 6. l’oggetto dei conferimenti in natura e dell’assunzione di beni ed il prezzo per il quale i beni conferiti od assunti sono stati accettati;
-- 7. i nomi dei gerenti, il loro domicilio e la loro cittadinanza;
-- 8. il modo nel quale la società si fa rappresentare;
-- 9. la forma nella quale devono essere fatte le pubblicazioni sociali.
+<sup>2</sup> L’aumento è eseguito dai gerenti.
 
-###### III. Succursali
+<sup>3</sup> La sottoscrizione delle quote sociali e i conferimenti sono retti dalle disposizioni concernenti la costituzione della società. Alla scheda di sottoscrizione si applicano inoltre per analogia le disposizioni del diritto della società anonima concernenti l’aumento del capitale azionario. L’offerta pubblica di sottoscrizione delle quote sociali è esclusa.
+
+<sup>4</sup> L’aumento del capitale sociale dev’essere notificato per l’iscrizione nel registro di commercio entro tre mesi dalla deliberazione dell’assemblea dei soci; in caso contrario la deliberazione decade.
+
+<sup>5</sup> Per il rimanente, le disposizioni del diritto della società anonima concernenti l’aumento ordinario del capitale azionario si applicano per analogia:
+
+- 1. alla forma e al contenuto della deliberazione dell’assemblea dei soci;
+- 2. al diritto di opzione dei soci;
+- 3. all’aumento del capitale sociale mediante capitale proprio;
+- 4. alla relazione sull’aumento del capitale e all’attestazione di verifica;
+- 5. alla modifica dello statuto e agli accertamenti dei gerenti;
+- 6. all’iscrizione dell’aumento del capitale sociale nel registro di commercio e alla nullità dei titoli emessi prima dell’iscrizione.
+
+##### M. Riduzione del capitale sociale
 
 ###### Art. 782
 
-<sup>1</sup> Le succursali devono essere iscritte nel registro di commercio del luogo dove si trovano, con richiamo all’iscrizione della sede principale.
+<sup>1</sup> L’assemblea dei soci può deliberare la riduzione del capitale sociale.
 
-<sup>2</sup> La notificazione per l’iscrizione dev’essere fatta da tutti i gerenti.
+<sup>2</sup> Il capitale sociale non può in nessun caso essere ridotto a una somma inferiore a 20 000 franchi.
 
-<sup>3</sup> …[^art_782-1]
+<sup>3</sup> Il capitale sociale può essere ridotto al fine di eliminare un’eccedenza passiva accertata nel bilancio e risultante da perdite soltanto se i soci hanno integralmente effettuato i versamenti suppletivi previsti nello statuto.
 
-[^art_782-1]: Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro (RS 272).
+<sup>4</sup> Per il rimanente, si applicano per analogia le disposizioni del diritto della società anonima concernenti la riduzione del capitale azionario.
 
-##### H. Acquisto <br>della personalità
+##### N. Acquisto di quote sociali proprie
 
 ###### Art. 783
 
-<sup>1</sup> La società acquista la personalità giuridica soltanto con la iscrizione nel registro di commercio.
+<sup>1</sup> La società può acquistare quote sociali proprie soltanto se possiede capitale proprio liberamente disponibile equivalente all’importo dei mezzi necessari per l’acquisto e se il valore nominale complessivo di tali quote non eccede il 10 per cento del capitale sociale.
 
-<sup>2</sup> Coloro che hanno agito in nome della società prima della sua iscrizione nel registro di commercio sono responsabili personalmente ed in solido.
+<sup>2</sup> Se sono acquistate quote sociali nell’ambito di una restrizione della trasferibilità o del recesso o dell’esclusione di un socio, il limite massimo è del 35 per cento. Nella misura in cui eccedono complessivamente il 10 per cento del capitale sociale, le quote sociali proprie devono, entro due anni, essere alienate o soppresse mediante una riduzione del capitale.
 
-<sup>3</sup> Se siffatte obbligazioni furono espressamente contratte in nome della società da costituire e se la società stessa le assume nel termine di tre mesi dall’iscrizione nel registro di commercio, coloro che le hanno contratte ne sono liberati e la sola società ne è responsabile.
+<sup>3</sup> Se alle quote sociali da acquistare è connesso un obbligo di effettuare versamenti suppletivi o di fornire prestazioni accessorie, tale obbligo deve essere soppresso prima dell’acquisto.
 
-##### J. Modificazione dello statuto
+<sup>4</sup> Per il rimanente, si applicano per analogia le disposizioni del diritto della società anonima concernenti l’acquisto di azioni proprie.
 
-###### I. Deliberazione
-
-###### Art. 784
-
-<sup>1</sup> Lo statuto può essere modificato mediante deliberazione della società, che deve risultare da un atto pubblico.
-
-<sup>2</sup> Qualora lo statuto non disponga diversamente, per ogni modificazione occorre una maggioranza favorevole di tre quarti di tutti i soci, la quale rappresenti in pari tempo i tre quarti almeno del capitale sociale.
-
-<sup>3</sup> Occorre sempre l’unanimità per le deliberazioni sociali che implicano un aumento delle prestazioni od un’estensione della responsabilità dei soci.
-
-###### II. Iscrizione
-
-###### Art. 785
-
-<sup>1</sup> Ogni modificazione dello statuto dev’essere, nello stesso modo che lo statuto primitivo, notificata all’ufficio del registro di commercio ed iscritta.
-
-<sup>2</sup> La deliberazione ha effetto, anche in confronto dei terzi, già con la sua iscrizione nel registro di commercio.
-
-###### III. Aumento del capitale sociale
-
-###### 1. Forma
-
-###### Art. 786
-
-<sup>1</sup> La società può, osservando le norme sulla costituzione, aumentare il capitale sociale. In ispecial modo sono applicabili le disposizioni sui conferimenti in natura e sull’assunzione di beni.
-
-<sup>2</sup> Anche nuovi soci possono partecipare all’aumento.
-
-###### 2. Diritto <br>d’opzione del socio
-
-###### Art. 787
-
-Ogni socio ha il diritto di partecipare all’aumento in misura proporzionata alla sua quota, se lo statuto o la deliberazione d’aumento del capitale sociale non disponga altrimenti.
-
-###### IV. Riduzione del capitale <br>sociale
-
-###### Art. 788
-
-<sup>1</sup> Il capitale sociale non può essere ridotto al di sotto di ventimila franchi, né il valore di ogni singola quota sociale al di sotto di mille franchi.
-
-<sup>2</sup> Si applicano del resto per analogia le disposizioni sulla riduzione del capitale sociale della società anonima. La diffida ai creditori ed il soddisfacimento o la garanzia dei crediti notificati non possono essere omessi anche ove un’eccedenza passiva risultante da perdite debba essere soppressa mediante ammortamento.
-
-#### Capo secondo: Diritti ed obblighi dei soci
+#### Capo secondo: Diritti e obblighi dei soci
 
 ##### A. Quote sociali
 
-###### I. In genere
+###### I. Titolo
 
-###### Art. 789
+###### Art. 784
 
-<sup>1</sup> Il capitale, che il socio deve conferire, determina la sua quota sociale.
+<sup>1</sup> Titoli relativi a quote sociali possono essere emessi soltanto come documenti probatori o come titoli nominativi.
 
-<sup>2</sup> Questa non si può cedere, né trasmettere per successione, neppure tra i soci, se non in conformità delle seguenti norme.
+<sup>2</sup> I titoli emessi devono rinviare agli stessi diritti e obblighi statutari cui rimanda l’atto di sottoscrizione delle quote sociali.
 
-<sup>3</sup> I documenti, che fossero emessi per le quote sociali, valgono soltanto come prova e non possono costituire titoli di credito.
-
-<sup>4</sup> Siffatti documenti non possono essere rilasciati se non per quote intiere.
-
-###### II. Libro delle quote. Elenco <br>dei soci
-
-###### Art. 790
-
-<sup>1</sup> La società deve tenere un libro delle quote, nel quale devono iscriversi il nome di ciascun socio, l’ammontare del suo conferimento e delle prestazioni eseguite su di esso, come pure tutti i trasferimenti delle quote ed ogni modificazione di questi dati.
-
-<sup>2</sup> Al principio di ogni anno civile un elenco dei nomi dei soci, delle quote sociali e delle prestazioni eseguite su di esse, sottoscritto dai gerenti, dev’essere consegnato all’ufficio del registro di commercio o a questo dev’essere comunicato che, posteriormente alla consegna dell’ultimo elenco, non è avvenuto cambiamento alcuno.
-
-<sup>3</sup> Gli elenchi consegnati all’ufficio del registro di commercio sono pubblici.
-
-<sup>4</sup> I gerenti sono responsabili personalmente ed in solido del danno cagionato da una difettosa tenuta del libro delle quote e degli elenchi o dall’iscrizione di dati inesatti.
-
-###### III. Trasferimento
+###### II. Trasferimento
 
 ###### 1. Cessione
 
+###### a. Forma
+
+###### Art. 785
+
+<sup>1</sup> La cessione di quote sociali e la promessa di stipulare tale cessione richiedono la forma scritta.
+
+<sup>2</sup> Il contratto di cessione deve rinviare agli stessi diritti e obblighi statutari cui rimanda l’atto di sottoscrizione delle quote sociali.
+
+###### b. Esigenze <br>in materia di <br>approvazione
+
+###### Art. 786
+
+<sup>1</sup> La cessione di quote sociali richiede l’approvazione dell’assemblea dei soci. Quest’ultima può rifiutare l’approvazione senza indicarne i motivi.
+
+<sup>2</sup> Lo statuto può derogare a quanto disposto nel capoverso 1:
+
+- 1. rinunciando all’esigenza dell’approvazione della cessione;
+- 2. stabilendo i motivi che giustificano il rifiuto dell’approvazione della cessione;
+- 3. prevedendo che l’assemblea dei soci può rifiutare l’approvazione se la società offre all’alienante di assumere le quote sociali al valore reale;
+- 4. escludendo la cessione di quote sociali;
+- 5. prevedendo che l’assemblea dei soci può rifiutare l’approvazione se è dubbio che un obbligo statutario di effettuare versamenti suppletivi o di fornire prestazioni accessorie sarà adempito e non sono state fornite le garanzie chieste dalla società.
+
+<sup>3</sup> Se lo statuto esclude la cessione di quote sociali o l’assemblea dei soci rifiuta l’approvazione, è fatto salvo il diritto di recedere dalla società per gravi motivi.
+
+###### c. Trasferimento dei diritti
+
+###### Art. 787
+
+<sup>1</sup> La cessione di quote sociali subordinata all’approvazione dell’assemblea dei soci è efficace soltanto dal momento in cui tale approvazione è accordata.
+
+<sup>2</sup> L’approvazione si considera accordata se l’assemblea dei soci non la rifiuta entro sei mesi dalla ricezione della relativa domanda.
+
+###### 2. Modi <br>di acquisto <br>particolari
+
+###### Art. 788
+
+<sup>1</sup> Se quote sociali sono acquistate per successione, divisione ereditaria, in virtù del regime matrimoniale dei beni o in un procedimento di esecuzione forzata, i diritti e gli obblighi connessi passano all’acquirente senza l’approvazione dell’assemblea dei soci.
+
+<sup>2</sup> L’acquirente può tuttavia esercitare il diritto di voto e i diritti ad esso connessi soltanto se è riconosciuto socio con diritto di voto dall’assemblea dei soci.
+
+<sup>3</sup> L’assemblea dei soci può negargli il riconoscimento soltanto se la società gli offre di assumere le quote sociali al valore reale al momento della domanda. La società può fare l’offerta per proprio conto o per conto di altri soci o di terzi. L’offerta si considera accettata se l’acquirente non la respinge entro un mese da quando ha avuto conoscenza del valore reale.
+
+<sup>4</sup> Il riconoscimento si considera accordato se l’assemblea dei soci non respinge la relativa domanda entro sei mesi.
+
+<sup>5</sup> Lo statuto può rinunciare all’esigenza del riconoscimento.
+
+###### 3. Determina- <br>zione del valore reale
+
+###### Art. 789
+
+<sup>1</sup> Se la legge o lo statuto fanno riferimento al valore reale delle quote sociali, le parti possono chiedere che il giudice determini tale valore.
+
+<sup>2</sup> Il giudice ripartisce le spese processuali e di stima secondo il suo apprezzamento.
+
+###### 4. Usufrutto
+
+###### Art. 789*a*
+
+<sup>1</sup> Le disposizioni concernenti il trasferimento di quote sociali si applicano per analogia alla costituzione di un usufrutto su una quota sociale.
+
+<sup>2</sup> Se lo statuto esclude la cessione delle quote sociali, è esclusa anche la costituzione di un usufrutto sulle medesime.
+
+###### 5. Diritto di <br>pegno
+
+###### Art. 789*b*
+
+<sup>1</sup> Lo statuto può prevedere che la costituzione di un diritto di pegno su quote sociali richieda l’approvazione dell’assemblea dei soci. Quest’ultima può negare l’approvazione soltanto per gravi motivi.
+
+<sup>2</sup> Se lo statuto esclude la cessione delle quote sociali, è esclusa anche la costituzione di diritti di pegno sulle medesime.
+
+###### III. Libro delle quote
+
+###### Art. 790
+
+<sup>1</sup> La società tiene un libro delle quote sociali.
+
+<sup>2</sup> Nel libro delle quote sono iscritti:
+
+- 1. il nome e l’indirizzo dei soci;
+- 2. il numero, il valore nominale e le eventuali categorie delle quote sociali di ciascun socio;
+- 3. il nome e l’indirizzo degli usufruttuari;
+- 4. il nome e l’indirizzo dei creditori pignoratizi.
+
+<sup>3</sup> I soci che non sono autorizzati a esercitare il diritto di voto e i diritti ad esso connessi devono essere designati soci senza diritto di voto.
+
+<sup>4</sup> Ciascun socio ha diritto di consultare il libro delle quote.
+
+###### IV. Iscrizione <br>nel registro di <br>commercio
+
 ###### Art. 791
 
-<sup>1</sup> La cessione d’una quota sociale ha effetto per la società solo quando sia stata notificata alla stessa ed iscritta nel libro delle quote.
+<sup>1</sup> I soci devono essere iscritti nel registro di commercio indicando il loro nome, domicilio e luogo d’origine, nonché il numero e il valore nominale delle loro quote sociali.
 
-<sup>2</sup> Questa iscrizione non può aver luogo se non col consenso dei tre quarti di tutti i soci, i quali rappresentino ad un tempo i tre quarti almeno del capitale sociale.
+<sup>2</sup> La notificazione per l’iscrizione è fatta dalla società.
 
-<sup>3</sup> Lo statuto può far dipendere da altre condizioni o vietare interamente la cessione delle quote sociali.
-
-<sup>4</sup> Per la validità della cessione d’una quota sociale e della promessa di stipulare siffatta cessione si richiede l’atto pubblico.
-
-###### 2. Successione. Regime <br>matrimoniale
+###### V. Proprietà collettiva
 
 ###### Art. 792
 
-<sup>1</sup> L’acquisto d’una quota sociale per successione o in forza del regime dei beni tra i coniugi richiede il consenso degli altri soci solo se lo statuto lo stabilisce.
+Se una quota sociale è indivisa tra più aventi diritto, questi:
 
-<sup>2</sup> Anche qualora lo statuto richieda siffatto consenso, l’iscrizione può essere rifiutata soltanto se la quota è assunta per il suo valore reale da un acquirente designato dalla società.
+- 1. devono designare di comune accordo una persona che li rappresenti, e possono esercitare i diritti connessi alla quota sociale soltanto per il tramite di tale persona;
+- 2. rispondono solidalmente degli obblighi di effettuare versamenti suppletivi e di fornire prestazioni accessorie.
 
-###### IV. Esecuzione forzata
-
-###### 1. Diffida e scioglimento <br>della società
+##### B. Prestazione dei conferimenti
 
 ###### Art. 793
 
-<sup>1</sup> Qualora un socio sia dichiarato in fallimento, l’amministrazione di questo può, previa diffida di sei mesi almeno, chiedere lo scioglimento della società. Lo stesso diritto spetta al creditore di un socio, quando abbia pignorato la quota sociale di quest’ultimo.
+<sup>1</sup> I soci devono effettuare un conferimento corrispondente al prezzo di emissione delle loro quote sociali.
 
-<sup>2</sup> Se a seguito di siffatta diffida la società è sciolta e liquidata, i liquidatori devono consegnare all’amministrazione del fallimento o all’ufficio d’esecuzione la parte che spetta nella liquidazione al socio escusso.
-
-###### 2. Modi d’evitare lo scioglimento
-
-###### Art. 794
-
-<sup>1</sup> Finché lo scioglimento non sia stato iscritto nel registro di commercio, gli effetti della diffida possono essere evitati:
-
-- 1. se la massa fallimentare o il creditore procedente è soddisfatto dalla società o da altri soci; oppure
-- 2. se tutti i soci non escussi si dichiarano d’accordo che la quota sia realizzata all’asta pubblica dall’amministrazione del fallimento o dall’ufficio d’esecuzione e che l’aggiudicatario entri nella società con tutti i diritti e gli obblighi d’un nuovo socio; oppure
-- 3. se, col consenso di tutti i soci come pure dell’amministrazione del fallimento o dell’ufficio d’esecuzione, la quota del socio escusso è assunta da un altro socio o da un terzo che entra nella società; oppure
-- 4. se la maggioranza dei soci, la quale rappresenti in pari tempo la maggioranza del capitale sociale, decide d’escludere il socio escusso e di tacitarlo col versamento del valore reale della sua quota, nel qual caso saranno osservate le norme sulla riduzione del capitale sociale se ed in quanto il valore nominale del capitale sociale debba essere ridotto in seguito a siffatta prestazione.
-
-<sup>2</sup> Il prezzo d’assunzione o la somma pagata a titolo di tacitazione deve essere consegnata all’amministrazione del fallimento o all’ufficio d’esecuzione.
-
-###### V. Divisione
-
-###### Art. 795
-
-Le quote sono divisibili e le frazioni di quota alienabili, salvo disposizione contraria dello statuto e purché l’ammontare d’ogni frazione non risulti inferiore a mille franchi. La divisione e l’alienazione delle frazioni richiedono per la loro validità lo stesso consenso e la stessa iscrizione che la cessione d’una quota intiera.
-
-###### VI. Acquisto <br>da parte di un consocio
-
-###### Art. 796
-
-<sup>1</sup> Le disposizioni che regolano il trasferimento d’una quota si applicano parimente all’acquisto di essa da parte d’un socio.
-
-<sup>2</sup> Qualora un socio acquisti la quota di un altro o una frazione della stessa, la sua quota si accresce del corrispondente valore nominale.
-
-###### VII. Quote <br>appartenenti <br>a più soci
-
-###### Art. 797
-
-<sup>1</sup> Qualora una quota sociale sia indivisa tra più soci, essi devono designare un rappresentante comune.
-
-<sup>2</sup> Essi sono responsabili solidalmente verso la società delle prestazioni dovute sulla quota, fino a liquidazione tra di loro dei rapporti di comunione sulla quota stessa.
-
-##### B. Versamenti
-
-###### I. Obbligo e modo di <br>eseguirli
-
-###### Art. 798
-
-<sup>1</sup> Salvo disposizione contraria dello statuto, i soci devono eseguire i versamenti sulle loro quote, in proporzione del valore nominale di esse. Rimangono riservate le prescrizioni riguardanti i conferimenti in natura.
-
-<sup>2</sup> L’obbligo d’eseguire i versamenti sulle quote non può far oggetto di remissione né di proroga, eccetto che sia ridotto il capitale sociale.
-
-###### II. Mora
-
-###### 1. Interessi <br>moratori. <br>Esclusione
-
-###### Art. 799
-
-<sup>1</sup> Il socio che non fa, entro il termine assegnato, il versamento richiestogli è tenuto al pagamento degli interessi moratori e della pena convenzionale che fosse comminata dallo statuto.
-
-<sup>2</sup> Qualora, nonostante due diffide fatte per lettera raccomandata, il socio non esegua il versamento entro il termine supplementare assegnatogli di almeno un mese, egli può essere escluso. Il socio escluso continua a rispondere della somma non versata.
-
-###### 2. Realizzazione della quota
-
-###### Art. 800
-
-<sup>1</sup> La società può realizzare all’asta pubblica la quota del socio siffattamente escluso, in quanto questa non sia assunta per il suo valore reale da un altro socio. Un altro modo di realizzazione è ammissibile solo col consenso di tutti i soci, compreso quello escluso.
-
-<sup>2</sup> Qualora il ricavo della realizzazione superi l’ammontare del versamento che dovevasi eseguire, l’eccedenza spetta al socio escluso.
-
-###### 3. Responsabilità per la perdita
-
-###### Art. 801
-
-<sup>1</sup> Qualora dalla realizzazione della quota del socio escluso risulti una perdita, ne rispondono verso la società, sussidiariamente per il socio escluso, tutti i predecessori di questo che furono iscritti nel libro delle quote durante i cinque anni anteriori alla sua iscrizione, purché non abbiano cessato d’essere soci più di dieci anni prima dell’esclusione.
-
-<sup>2</sup> Questa responsabilità nasce secondo l’ordine delle iscrizioni, con regresso verso i predecessori. Il pagamento può essere chiesto al predecessore, se il suo successore non ha pagato entro il termine di un mese dalla diffida.
+<sup>2</sup> I conferimenti non possono essere restituiti.
 
 ##### C. Responsabilità dei soci
 
+###### Art. 794
+
+Per i debiti della società risponde soltanto il patrimonio sociale.
+
+##### D. Versamenti suppletivi e <br>prestazioni <br>accessorie
+
+###### I. Versamenti suppletivi
+
+###### 1. Principio e importo
+
+###### Art. 795
+
+<sup>1</sup> Lo statuto può obbligare i soci a effettuare versamenti suppletivi.
+
+<sup>2</sup> Se prevede l’obbligo di effettuare versamenti suppletivi, lo statuto deve stabilire l’importo dei versamenti suppletivi connessi a una quota sociale. Tale importo non può superare il doppio del valore nominale della quota sociale.
+
+<sup>3</sup> I soci rispondono soltanto dei versamenti suppletivi connessi alle loro quote sociali.
+
+###### 2. Richiesta
+
+###### Art. 795*a*
+
+<sup>1</sup> I versamenti suppletivi sono ordinati dai gerenti.
+
+<sup>2</sup> Possono essere ordinati soltanto se:
+
+- 1. la somma del capitale sociale e delle riserve legali non è più coperta;
+- 2. senza questi mezzi supplementari la società non può continuare a gestire i suoi affari in modo diligente;
+- 3. la società necessita di capitale proprio per motivi previsti nello statuto.
+
+<sup>3</sup> La dichiarazione di fallimento rende esigibili i versamenti suppletivi non ancora effettuati.
+
+###### 3. Rimborso
+
+###### Art. 795*b*
+
+I versamenti suppletivi effettuati possono essere rimborsati, in tutto o in parte, soltanto se l’importo è coperto da capitale proprio liberamente disponibile e un perito revisore abilitato ne dà conferma per scritto.
+
+###### 4. Riduzione
+
+###### Art. 795*c*
+
+<sup>1</sup> Un obbligo statutario di effettuare versamenti suppletivi può essere ridotto o soppresso soltanto se il capitale sociale e le riserve legali sono interamente coperti.
+
+<sup>2</sup> Le disposizioni concernenti la riduzione del capitale sociale si applicano per analogia.
+
+###### 5. Durata
+
+###### Art. 795*d*
+
+<sup>1</sup> Fatte salve le restrizioni di cui ai capoversi seguenti, i soci che lasciano la società rimangono soggetti all’obbligo di effettuare versamenti suppletivi per tre anni. L’iscrizione nel registro di commercio determina il momento dell’uscita.
+
+<sup>2</sup> I soci che hanno lasciato la società devono effettuare versamenti suppletivi soltanto in caso di fallimento della società.
+
+<sup>3</sup> L’obbligo di effettuare versamenti suppletivi si estingue in quanto sia adempito da un avente causa.
+
+<sup>4</sup> L’obbligo di un ex socio di effettuare versamenti suppletivi non può essere reso più oneroso.
+
+###### II. Prestazioni accessorie
+
+###### Art. 796
+
+<sup>1</sup> Lo statuto può obbligare i soci a fornire prestazioni accessorie.
+
+<sup>2</sup> Può prevedere però soltanto obblighi di fornire prestazioni accessorie utili al conseguimento dello scopo sociale o volti a preservare l’indipendenza della società o la composizione della cerchia dei soci.
+
+<sup>3</sup> L’oggetto e l’estensione degli obblighi di fornire prestazioni accessorie connesse a una quota sociale, come pure gli altri elementi che risultino essenziali secondo le circostanze, devono essere determinati nello statuto. Quest’ultimo può prevedere che i dettagli siano disciplinati in un regolamento dell’assemblea dei soci.
+
+<sup>4</sup> Gli obblighi statutari di effettuare pagamenti in denaro o di fornire altre prestazioni di carattere patrimoniale sono retti dalle disposizioni concernenti i versamenti suppletivi se sono volti a soddisfare un fabbisogno di capitale proprio della società e non è prevista alcuna controprestazione adeguata.
+
+###### III. Introduzione susseguente
+
+###### Art. 797
+
+L’introduzione susseguente e l’estensione di obblighi statutari di effettuare versamenti suppletivi o di fornire prestazioni accessorie richiedono il consenso di tutti i soci interessati.
+
+##### E. Dividendi, interessi e <br>tantièmes
+
+###### I. Dividendi
+
+###### Art. 798
+
+<sup>1</sup> Possono essere prelevati dividendi soltanto sull’utile risultante dal bilancio e sulle riserve costituite a tal fine.
+
+<sup>2</sup> Il dividendo non può essere determinato prima che siano state assegnate alle riserve legali e statutarie le somme loro destinate dalla legge e dallo statuto.
+
+<sup>3</sup> I dividendi devono essere determinati in proporzione al valore nominale delle quote sociali; se sono stati effettuati versamenti suppletivi, il loro importo deve essere sommato al valore nominale delle quote sociali; lo statuto può prevedere un disciplinamento diverso.
+
+###### II. Interessi
+
+###### Art. 798*a*
+
+<sup>1</sup> Non possono essere pagati interessi a favore del capitale sociale e dei versamenti suppletivi effettuati.
+
+<sup>2</sup> È ammesso il versamento di interessi per il periodo di avviamento. La disposizione del diritto della società anonima concernente gli interessi per il periodo di avviamento si applica per analogia.
+
+###### III. Tantièmes
+
+###### Art. 798*b*
+
+Lo statuto può prevedere il versamento di tantièmes ai gerenti. Le disposizioni del diritto della società anonima concernenti i tantièmes si applicano per analogia.
+
+##### F. Quote sociali privilegiate
+
+###### Art. 799
+
+Le disposizioni del diritto della società anonima concernenti le azioni privilegiate si applicano per analogia alle quote sociali privilegiate.
+
+##### G. Restituzione di prestazioni
+
+###### Art. 800
+
+Le disposizioni del diritto della società anonima concernenti la restituzione di prestazioni si applicano per analogia alla restituzione di prestazioni che la società ha fornito ai soci, ai gerenti e a persone loro vicine.
+
+##### H. Relazione sulla gestione, riserve e <br>pubblicazione
+
+###### Art. 801
+
+Le disposizioni del diritto della società anonima concernenti la relazione sulla gestione, le riserve e la pubblicazione del conto annuale e del conto di gruppo si applicano per analogia.
+
+##### J. Consegna della relazione sulla gestione
+
+###### Art. 801*a*
+
+<sup>1</sup> La relazione sulla gestione e la relazione di revisione devono essere consegnate ai soci il più tardi unitamente alla convocazione all’assemblea ordinaria dei soci.
+
+<sup>2</sup> I soci possono esigere che la relazione sulla gestione sia loro riconsegnata nella versione approvata dall’assemblea.
+
+##### K. Diritto di <br>ottenere ragguagli e di consultare documenti
+
 ###### Art. 802
 
-<sup>1</sup> I soci sono solidalmente responsabili, come i soci in nome collettivo, di tutte le obbligazioni della società, ma solo fino all’ammontare del capitale sociale iscritto.
+<sup>1</sup> Ogni socio può esigere dai gerenti ragguagli su tutti gli affari della società.
 
-<sup>2</sup> Essi sono esonerati da tale responsabilità nella misura in cui detto capitale sociale fu versato. L’esonero non si verifica, se il capitale sociale fu diminuito per effetto di restituzione o d’un indebito prelevamento sia d’utili sia d’interessi, eccettoché d’interessi per il periodo d’avviamento.
+<sup>2</sup> Se la società non ha un ufficio di revisione, ogni socio può consultare libri e atti senza restrizioni. Se la società ha un ufficio di revisione, il diritto di consultazione è accordato soltanto in quanto sia reso verosimile un interesse legittimo.
 
-<sup>3</sup> I soci hanno tra loro un diritto di regresso in proporzione dell’ammontare delle loro quote.
+<sup>3</sup> Se vi è il rischio che il socio utilizzi le informazioni ottenute per scopi estranei alla società e a danno della stessa, i gerenti possono rifiutare, per quanto necessario, di fornire ragguagli o di autorizzare la consultazione; su richiesta del socio, decide l’assemblea dei soci.
 
-<sup>4</sup> Qualora la società sia sciolta, i liquidatori o l’amministrazione del fallimento devono determinare le somme, di cui i singoli soci sono responsabili, ed esigerne il versamento.
+<sup>4</sup> In caso di rifiuto ingiustificato dell’assemblea dei soci, il giudice ordina, ad istanza del socio, che i ragguagli siano forniti o la consultazione autorizzata.
 
-##### D. Versamenti suppletivi
+##### L. Obbligo di <br>fedeltà e divieto di concorrenza
 
 ###### Art. 803
 
-<sup>1</sup> Lo statuto può obbligare i soci a versamenti suppletivi eccedenti le quote sociali. Questi versamenti suppletivi non possono servire che a colmare perdite accertate dal bilancio e non soggiacciono alle norme sul capitale sociale.
+<sup>1</sup> I soci sono tenuti al segreto d’affari.
 
-<sup>2</sup> Le disposizioni statutarie sull’obbligo d’effettuare versamenti suppletivi sono valide soltanto se limitano l’ammontare complessivo di questi ad una somma determinata o proporzionata al capitale sociale.
+<sup>2</sup> Si astengono da tutto quanto pregiudichi gli interessi della società. Non possono segnatamente gestire affari che procurerebbero loro vantaggi particolari e pregiudicherebbero lo scopo della società. Lo statuto può prevedere che i soci devono astenersi da attività concorrenti.
 
-<sup>3</sup> I versamenti suppletivi sono ordinati con una deliberazione sociale, che ne determina l’importo; qualora non sia altrimenti disposto, essi devono essere eseguiti dai soci in proporzione delle loro quote sociali.
+<sup>3</sup> I soci possono esercitare attività che violano l’obbligo di fedeltà o un eventuale divieto di concorrenza in quanto tutti gli altri soci vi acconsentano per scritto. Lo statuto può prevedere che è sufficiente l’approvazione dell’assemblea dei soci.
 
-<sup>4</sup> All’adempimento dell’obbligo d’effettuare versamenti suppletivi s’applicano le norme riguardanti la mora nei versamenti sulle quote sociali e la realizzazione di queste; ma i predecessori del socio escluso non rispondono dei versamenti suppletivi.
-
-##### E. Diritto ad una quota degli utili
-
-###### I. In genere
-
-###### Art. 804
-
-<sup>1</sup> I soci hanno diritto agli utili netti, accertati dal bilancio annuale, in proporzione dell’ammontare versato sulle loro quote, qualora lo statuto non disponga diversamente.
-
-<sup>2</sup> Non possono essere distribuiti interessi a favore del capitale sociale, salvo per il periodo d’avviamento secondo le norme sulla società anonima.
-
-###### II. Bilancio e fondi di riserva
-
-###### Art. 805
-
-Le disposizioni sul bilancio e sui fondi di riserva della società anonima si applicano anche alla società a garanzia limitata.
-
-###### III. Restituzione di utili
-
-###### Art. 806
-
-<sup>1</sup> I soci od i gerenti, che hanno indebitamente riscosso utili, sono tenuti a restituirli.
-
-<sup>2</sup> Se il socio o il gerente era in buona fede, l’obbligo di restituire esiste solo nella misura necessaria per soddisfare i creditori della società.
-
-<sup>3</sup> L’azione di restituzione si prescrive in cinque anni o, se la riscossione è stata fatta in buona fede, in due anni dal ricevimento del pagamento.
-
-##### F. Acquisto di quote proprie. Pegno sulle <br>stesse
-
-###### Art. 807
-
-<sup>1</sup> Fintanto che le quote sociali non siano state interamente versate, la società non può né acquistarle né riceverle in pegno, a meno che ciò avvenga in soddisfacimento di propri crediti che non risultano dalla partecipazione al capitale sociale stesso.
-
-<sup>2</sup> La società può acquistare proprie quote interamente versate, ma solo con patrimonio eccedente il capitale sociale.
+<sup>4</sup> Sono fatte salve le disposizioni speciali concernenti il divieto di concorrenza imposto ai gerenti.
 
 #### Capo terzo: Organizzazione della società
 
 ##### A. Assemblea dei soci
 
-###### I. Deliberazioni sociali
+###### I. Attribuzioni
+
+###### Art. 804
+
+<sup>1</sup> L’assemblea dei soci è l’organo supremo della società.
+
+<sup>2</sup> All’assemblea dei soci spettano le attribuzioni intrasmissibili seguenti:
+
+- 1. la modifica dello statuto;
+- 2. la nomina e la revoca dei gerenti;
+- 3. la nomina e la revoca dei membri dell’ufficio di revisione e del revisore del conto di gruppo;
+- 4. l’approvazione del rapporto annuale e del conto di gruppo;
+- 5. l’approvazione del conto annuale e la deliberazione sull’impiego dell’utile risultante dal bilancio, in particolare la determinazione dei dividendi e dei tantièmes;
+- 6. la determinazione dell’indennità dei gerenti;
+- 7. il discarico ai gerenti;
+- 8. l’approvazione della cessione di quote sociali e il riconoscimento di un acquirente quale socio con diritto di voto;
+- 9. l’approvazione della costituzione di un diritto di pegno su quote sociali, se lo statuto lo prevede;
+- 10. la deliberazione sull’esercizio dei diritti statutari preferenziali, di prelazione o di compera;
+- 11. l’autorizzazione dell’acquisto di quote sociali proprie da parte della società e per il tramite dei gerenti o l’approvazione di un tale acquisto;
+- 12. il disciplinamento dettagliato in un regolamento dell’obbligo di fornire prestazioni accessorie, se lo statuto rinvia a un regolamento;
+- 13. l’approvazione delle attività dei gerenti e dei soci che violano l’obbligo di fedeltà o il divieto di concorrenza, in quanto lo statuto rinunci a esigere il consenso di tutti i soci;
+- 14. la decisione di chiedere al giudice l’esclusione di un socio per gravi motivi;
+- 15. l’esclusione di un socio per i motivi previsti nello statuto;
+- 16. lo scioglimento della società;
+- 17. l’approvazione delle operazioni dei gerenti per le quali lo statuto esige il suo consenso;
+- 18. le deliberazioni sugli oggetti che le sono riservati dalla legge o dallo statuto o che le sono sottoposti dai gerenti.
+
+<sup>3</sup> L’assemblea dei soci nomina i direttori, i procuratori e i mandatari. Lo statuto può conferire tale attribuzione anche ai gerenti.
+
+###### II. Convocazione e svolgimento
+
+###### Art. 805
+
+<sup>1</sup> L’assemblea dei soci è convocata dai gerenti e, quando occorra, dall’ufficio di revisione. Il diritto di convocazione spetta anche ai liquidatori.
+
+<sup>2</sup> L’assemblea ordinaria si svolge ogni anno, entro sei mesi dalla chiusura dell’esercizio annuale. Le assemblee straordinarie sono convocate in conformità dello statuto e ogniqualvolta sia necessario.
+
+<sup>3</sup> L’assemblea dei soci è convocata almeno 20 giorni prima di quello fissato per l’adunanza. Lo statuto può prorogare questo termine o abbreviarlo sino a 10 giorni. È fatta salva la possibilità di una riunione di tutti i soci.
+
+<sup>4</sup> Le deliberazioni dell’assemblea dei soci possono anche essere prese per scritto, sempreché un socio non chieda la discussione orale.
+
+<sup>5</sup> Per il rimanente, le disposizioni del diritto della società anonima concernenti l’assemblea generale si applicano per analogia:
+
+- 1. alla convocazione;
+- 2. al diritto di convocazione e di proposta dei soci;
+- 3. agli oggetti in deliberazione;
+- 4. alle proposte;
+- 5. alla riunione di tutti i soci;
+- 6. alle misure preparatorie;
+- 7. al processo verbale;
+- 8. alla rappresentanza dei soci;
+- 9. alla partecipazione abusiva.
+
+###### III. Diritto <br>di voto
+
+###### 1. Determina- <br>zione
+
+###### Art. 806
+
+<sup>1</sup> Il diritto di voto di ciascun socio si determina in base al valore nominale delle rispettive quote sociali. Ogni socio ha almeno un voto. Lo statuto può tuttavia limitare il numero dei voti spettanti ai possessori di più quote sociali.
+
+<sup>2</sup> Lo statuto può determinare il diritto di voto senza riguardo al valore nominale, in modo che ogni quota sociale dia diritto a un voto. In questo caso, le quote sociali con il valore nominale più basso devono avere un valore nominale almeno pari a un decimo di quello delle altre quote sociali.
+
+<sup>3</sup> La determinazione del diritto di voto secondo il numero delle quote sociali non vale per:
+
+- 1. la nomina dei membri dell’ufficio di revisione;
+- 2. la designazione di periti incaricati di verificare la gestione o parti di essa;
+- 3. la deliberazione sulla questione se debba essere promossa un’azione di responsabilità.
+
+###### 2. Esclusione dal diritto di voto
+
+###### Art. 806*a*
+
+<sup>1</sup> Nelle deliberazioni riguardanti il discarico ai gerenti, le persone che hanno in qualsiasi modo partecipato alla gestione non hanno diritto di voto.
+
+<sup>2</sup> Nelle deliberazioni riguardanti l’acquisto di quote sociali proprie da parte della società, il socio che cede le quote non ha diritto di voto.
+
+<sup>3</sup> Nelle deliberazioni riguardanti l’approvazione di attività dei soci che violano l’obbligo di fedeltà o il divieto di concorrenza, l’interessato non ha diritto di voto.
+
+###### 3. Usufrutto
+
+###### Art. 806*b*
+
+Se una quota sociale è gravata da usufrutto, il diritto di voto e i diritti ad esso connessi sono esercitati dall’usufruttuario. Questi è responsabile verso il proprietario se, esercitando i propri diritti, non tiene equamente conto degli interessi del medesimo.
+
+###### IV. Diritto di veto
+
+###### Art. 807
+
+<sup>1</sup> Lo statuto può conferire ai soci un diritto di veto contro determinate deliberazioni dell’assemblea dei soci. Deve definire le deliberazioni contro cui il diritto di veto può essere esercitato.
+
+<sup>2</sup> L’introduzione susseguente di un diritto di veto richiede il consenso di tutti i soci.
+
+<sup>3</sup> Il diritto di veto non è trasferibile.
+
+###### V. Deliberazioni
+
+###### 1. In genere
 
 ###### Art. 808
 
-<sup>1</sup> L’organo supremo della società è l’assemblea dei soci.
+Salvo diversa disposizione della legge o dello statuto, l’assemblea dei soci delibera e procede alle nomine di sua competenza a maggioranza assoluta dei voti rappresentati.
 
-<sup>2</sup> Lo statuto può disporre che le deliberazioni saranno prese, sempre o su determinati argomenti, con voto per corrispondenza anziché in assemblea.
+###### 2. Voto <br>preponderante
 
-<sup>3</sup> Salvo contraria disposizione della legge o dello statuto, le deliberazioni sociali si prendono a maggioranza assoluta dei voti emessi. In caso di voto per corrispondenza, la maggioranza si computa sul complesso dei voti che spettano ai soci.
+###### Art. 808*a*
 
-<sup>4</sup> Qualora lo statuto non disponga diversamente, il diritto di voto di ogni socio è proporzionale all’ammontare della sua quota; il socio ha tanti voti quante volte la somma di mille franchi è compresa nella sua quota. Lo statuto non può togliere il diritto di voto.
+Il presidente dell’assemblea dei soci ha voto preponderante. Lo statuto può disporre altrimenti.
 
-<sup>5</sup> Nessun socio può dare il voto nelle deliberazioni riguardanti il proprio discarico.
+###### 3. Deliberazioni importanti
 
-<sup>6</sup> Il diritto di contestare le deliberazioni sociali soggiace alle disposizioni riguardanti la società anonima.
+###### Art. 808*b*
 
-###### II. Convocazione
+<sup>1</sup> Una deliberazione dell’assemblea dei soci approvata da almeno due terzi dei voti rappresentati e dalla maggioranza assoluta del capitale sociale per il quale può essere esercitato il diritto di voto è necessaria per:
 
-###### Art. 809
+- 1. la modifica dello scopo sociale;
+- 2. l’introduzione di quote sociali con diritto di voto privilegiato;
+- 3. l’esclusione o l’agevolazione del trasferimento di quote sociali o l’inasprimento delle sue condizioni;
+- 4. l’approvazione della cessione di quote sociali e il riconoscimento di un acquirente quale socio con diritto di voto;
+- 5. l’aumento del capitale sociale;
+- 6. la limitazione o la soppressione del diritto di opzione;
+- 7. l’approvazione di attività dei gerenti e dei soci che violano l’obbligo di fedeltà o il divieto di concorrenza;
+- 8. la domanda giudiziale di escludere un socio per gravi motivi;
+- 9. l’esclusione di un socio per un motivo previsto nello statuto;
+- 10. il trasferimento della sede della società;
+- 11. lo scioglimento della società.
 
-<sup>1</sup> L’assemblea dei soci è convocata dai gerenti ogni anno, entro sei mesi dalla chiusura dell’esercizio annuale, inoltre in conformità dello statuto ed ogni qualvolta l’interesse della società lo richieda.
+<sup>2</sup> Le disposizioni statutarie che prevedono, per talune deliberazioni, una maggioranza superiore a quella prescritta dalla legge possono essere adottate soltanto alla maggioranza prevista.
 
-<sup>2</sup> Uno o più soci, che rappresentino insieme almeno il decimo del capitale sociale, possono chiedere per iscritto ai gerenti la convocazione dell’assemblea, indicandone lo scopo.
+###### VI. Diritto di contestare le <br>deliberazioni dell’assemblea dei soci
 
-<sup>3</sup> Qualora i gerenti non diano seguito entro un congruo termine a siffatta domanda, la convocazione sarà ordinata dal giudice ad istanza dei richiedenti.
+###### Art. 808*c*
 
-<sup>4</sup> La convocazione dell’assemblea generale e l’invito a pronunciarsi per corrispondenza devono farsi nella forma prescritta dallo statuto o, in mancanza di norme statutarie, cinque giorni almeno prima di quello fissato per l’adunanza, mediante lettera raccomandata, la quale indichi gli argomenti che saranno trattati.
-
-<sup>5</sup> I soci, purché tutti siano presenti e nessuno vi si opponga, possono tenere un’assemblea anche senza osservare le formalità prescritte per la convocazione. Finché tutti i soci sono presenti, siffatta assemblea può validamente trattare tutti gli argomenti di spettanza dell’assemblea dei soci e deliberare su di essi.
-
-###### III. Poteri
-
-###### Art. 810
-
-<sup>1</sup> Spettano all’assemblea dei soci, che non può alienarli, i seguenti poteri:
-
-- 1. l’approvazione e la modificazione dello statuto;
-- 2. la nomina e la revoca di gerenti;
-- 3. la nomina dell’ufficio di revisione, con riserva della facoltà di controllo attribuita dallo statuto ai soci che non sono gerenti;
-- 4. l’approvazione del conto dei profitti e delle perdite e del bilancio, come pure la determinazione dell’impiego degli utili netti;
-- 5. il discarico ai gerenti;
-- 6. la divisione di quote sociali;
-- 7. l’ordine di effettuare versamenti suppletivi;
-- 8. l’esercizio delle azioni di risarcimento che spettano alla società contro i suoi organi o contro singoli soci in dipendenza della costituzione o della gestione.
-
-<sup>2</sup> Qualora lo statuto non disponga diversamente, l’assemblea dei soci è competente anche per ordinare che siano eseguiti versamenti sulle quote sociali e per nominare procuratori e rappresentanti preposti all’esercizio di tutto lo stabilimento.
+Al diritto di contestare le deliberazioni dell’assemblea dei soci si applicano per analogia le disposizioni del diritto della società anonima.
 
 ##### B. Gestione e rappresentanza
 
-###### I. Da parte dei soci
+###### I. Designazione dei gerenti e <br>organizzazione
+
+###### Art. 809
+
+<sup>1</sup> I soci esercitano in comune la gestione della società. Lo statuto può disciplinare altrimenti la gestione.
+
+<sup>2</sup> Soltanto persone fisiche possono essere designate quali gerenti. La persona giuridica o la società commerciale che partecipa alla società designa se del caso una persona fisica incaricata di esercitare tale funzione in sua vece. Lo statuto può subordinare tale designazione all’approvazione dell’assemblea dei soci.
+
+<sup>3</sup> Se la società ha più gerenti, l’assemblea dei soci deve regolamentare la presidenza.
+
+<sup>4</sup> Se la società ha più gerenti, questi decidono a maggioranza dei voti emessi. Il presidente ha voto preponderante. Lo statuto può disciplinare altrimenti le deliberazioni dei gerenti.
+
+###### II. Attribuzioni dei gerenti
+
+###### Art. 810
+
+<sup>1</sup> I gerenti sono competenti per tutti gli affari che non siano attribuiti all’assemblea dei soci dalla legge o dallo statuto.
+
+<sup>2</sup> Fatte salve le disposizioni di cui agli articoli 811 e seguenti, i gerenti hanno le attribuzioni intrasmissibili e inalienabili seguenti:
+
+- 1. l’alta direzione della società e il potere di dare le istruzioni necessarie;
+- 2. la definizione dell’organizzazione della società, nei limiti previsti dalla legge e dallo statuto;
+- 3. l’organizzazione della contabilità e del controllo finanziario, nonché l’elaborazione del piano finanziario per quanto necessario alla gestione della società;
+- 4. la vigilanza sulle persone incaricate di parti della gestione, segnatamente per quanto concerne l’osservanza della legge, dello statuto, dei regolamenti e delle istruzioni;
+- 5. l’elaborazione della relazione sulla gestione (conto annuale, rapporto annuale e, se del caso, conto di gruppo);
+- 6. la preparazione dell’assemblea dei soci e l’esecuzione delle sue deliberazioni;
+- 7. l’avviso al giudice in caso di indebitamento eccessivo.
+
+<sup>3</sup> Il presidente dei gerenti o il gerente unico ha le attribuzioni seguenti:
+
+- 1. convocare e dirigere l’assemblea dei soci;
+- 2. provvedere per le comunicazioni ai soci;
+- 3. accertarsi che siano fatte le notificazioni necessarie all’ufficio del registro di commercio.
+
+###### III. <br>Approvazione dell’assemblea dei soci
 
 ###### Art. 811
 
-<sup>1</sup> Qualora non sia altrimenti disposto, tutti i soci hanno diritto alla gestione ed alla rappresentanza in comune della società e vi sono obbligati.
+<sup>1</sup> Lo statuto può prevedere che i gerenti:
 
-<sup>2</sup> Lo statuto o una deliberazione sociale può attribuire la gestione e la rappresentanza della società ad uno o più soci.
+- 1. devono sottoporre determinate decisioni all’approvazione dell’assemblea dei soci;
+- 2. possono sottoporre talune questioni all’approvazione dell’assemblea dei soci.
 
-<sup>3</sup> I soci che entrano nella società dopo la sua costituzione hanno il diritto e l’obbligo di gestione e di rappresentanza solo quando sono loro attribuiti da una speciale deliberazione sociale.
+<sup>2</sup> L’approvazione dell’assemblea dei soci non limita la responsabilità dei gerenti.
 
-###### II. Da parte di terzi
+###### IV. Obbligo di diligenza e di fedeltà; divieto di concorrenza
 
 ###### Art. 812
 
-<sup>1</sup> Lo statuto od una deliberazione sociale può attribuire la gestione e la rappresentanza anche a persone che non sono soci.
+<sup>1</sup> I gerenti e i terzi che si occupano della gestione sono tenuti a esercitare le loro attribuzioni con ogni diligenza e a salvaguardare secondo buona fede gli interessi della società.
 
-<sup>2</sup> I poteri e la responsabilità di queste persone soggiacciono alle norme dettate per i soci gerenti.
+<sup>2</sup> Soggiacciono allo stesso obbligo di fedeltà cui sono tenuti i soci.
 
-###### III. Domicilio <br>dei gerenti
+<sup>3</sup> Non possono esercitare attività concorrenti, salvo che lo statuto disponga altrimenti o che tutti gli altri soci vi acconsentano per scritto. Lo statuto può prevedere che è sufficiente l’approvazione dell’assemblea dei soci.
+
+###### V. Parità di <br>trattamento
 
 ###### Art. 813
 
-<sup>1</sup> Uno almeno dei gerenti dev’essere domiciliato nella Svizzera.
+I gerenti e i terzi che si occupano della gestione devono trattare allo stesso modo i soci che si trovano nella stessa situazione.
 
-<sup>2</sup> Qualora questa norma non sia più osservata, l’ufficiale del registro di commercio assegna alla società un termine entro il quale essa deve porsi in consonanza alla legge; se la società non vi provvede nel termine assegnatole, l’ufficiale la dichiara sciolta d’ufficio.
-
-###### IV. Estensione, limitazione e <br>revoca dei poteri
+###### VI. Rappresentanza
 
 ###### Art. 814
 
-<sup>1</sup> L’estensione e la limitazione della facoltà di rappresentanza, che spetta ai gerenti, soggiace alle norme dettate per la società anonima.
+<sup>1</sup> Ogni gerente ha il potere di rappresentare la società.
 
-<sup>2</sup> La revoca della facoltà di gestione e di rappresentanza soggiace, tra i soci, alle norme dettate per la società in nome collettivo.
+<sup>2</sup> Lo statuto può disciplinare altrimenti la rappresentanza, fermo restando che almeno un gerente deve essere autorizzato a rappresentare la società. Lo statuto può prevedere che i dettagli siano disciplinati in un regolamento.
 
-<sup>3</sup> Al gerente, che non è socio, la facoltà di gestione e di rappresentanza può essere revocata in ogni tempo mediante deliberazione sociale. Rimangono riservate le azioni di risarcimento che spettassero alla persona revocata.
+<sup>3</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Tale requisito può essere adempito da un gestore o da un direttore.
 
-<sup>4</sup> La società risponde del danno che una persona a cui è affidata la gestione o la rappresentanza di essa, ha cagionato con atti illeciti commessi nell’esercizio d’incombenze sociali.
+<sup>4</sup> Le disposizioni del diritto della società anonima si applicano per analogia all’estensione e alla limitazione del potere di rappresentanza e ai contratti conclusi tra la società e il suo rappresentante.
 
-###### V. Firma. <br>Iscrizione
+<sup>5</sup> Le persone autorizzate a rappresentare la società firmano per essa aggiungendo alla ditta sociale la propria firma.
+
+<sup>6</sup> Le persone autorizzate a rappresentare la società devono essere iscritte nel registro di commercio. Devono fare la loro firma davanti all’ufficio del registro di commercio o produrla autenticata.
+
+###### VII. Revoca di gerenti; revoca del potere di rappresentanza
 
 ###### Art. 815
 
-<sup>1</sup> I gerenti firmano per la società aggiungendo alla sua ditta la propria firma. Essi devono, all’atto della notificazione per l’iscrizione, fare la loro firma davanti all’ufficio del registro di commercio o produrla autenticata, prestando, quando occorra, una copia autenticata della deliberazione sociale.
+<sup>1</sup> L’assemblea dei soci può revocare in ogni tempo gerenti da essa nominati.
 
-<sup>2</sup> Se la società a garanzia limitata comprende società commerciali o cooperative autorizzate a rappresentarla, vanno iscritte nel registro di commercio le persone fisiche che devono avere la facoltà di rappresentare la società a garanzia limitata.
+<sup>2</sup> Ogni socio può chiedere al giudice di revocare o di limitare i poteri di gestione e di rappresentanza di un gerente se sussiste un grave motivo, segnatamente se il gerente ha violato gravemente i suoi obblighi o non è più in grado di ben amministrare.
 
-###### VI. Procura <br>e mandato <br>commerciale
+<sup>3</sup> I gerenti possono in ogni tempo sospendere dal loro ufficio direttori, procuratori e mandatari.
+
+<sup>4</sup> Se tali persone sono state nominate dall’assemblea dei soci, quest’ultima deve essere immediatamente convocata.
+
+<sup>5</sup> Rimangono salve le azioni di risarcimento delle persone revocate o sospese dal loro ufficio.
+
+###### VIII. Nullità delle decisioni
 
 ###### Art. 816
 
-La procura ed il mandato commerciale per l’esercizio di tutto lo stabilimento possono essere conferiti solo con deliberazione sociale, qualora lo statuto non disponga diversamente; invece, ciascun gerente può revocare la procura o siffatto mandato.
+I motivi di nullità delle deliberazioni dell’assemblea generale della società anonima si applicano per analogia alle decisioni dei gerenti.
 
-###### VII. Avviso <br>obbligatorio in caso di perdita del capitale <br>sociale e di insolvenza
+###### IX. Responsabilità
 
 ###### Art. 817
 
-<sup>1</sup> Se la metà del capitale sociale non è più coperta o la società è insolvente, si applicano per analogia le norme riguardanti la società anonima.
+La società risponde del danno che una persona cui è affidata la sua gestione o rappresentanza ha causato con atti illeciti commessi nell’esercizio di incombenze sociali.
 
-<sup>2</sup> Allorché i soci sono tenuti ad eseguire versamenti suppletivi, il giudice, in caso d’insolvenza della società, deve essere informato solo se i soci non sopperiscono entro tre mesi alla perdita accertata nel bilancio.
-
-###### VIII. Divieto di concorrenza
+##### C. Ufficio di revisione
 
 ###### Art. 818
 
-<sup>1</sup> Nel ramo di commercio della società, un socio gerente non può, senza il consenso degli altri soci, fare operazioni per conto proprio o per conto di un terzo, né prender parte ad un’altra impresa come socio illimitatamente responsabile o come accomandante o come socio di una società a garanzia limitata.
+<sup>1</sup> All’ufficio di revisione si applicano per analogia le disposizioni del diritto della società anonima.
 
-<sup>2</sup> Lo statuto può estendere questo divieto a tutti i soci.
+<sup>2</sup> Un socio soggetto all’obbligo di effettuare versamenti suppletivi può chiedere una revisione ordinaria del conto annuale.
 
-##### C. Controllo
+##### D. Lacune nell’organizza- <br>zione della <br>società
 
 ###### Art. 819
 
-<sup>1</sup> Se della gestione non sono incaricati tutti i soci, quelli di essi che ne sono esclusi hanno lo stesso diritto di controllo che spetta ai soci della società semplice i quali non hanno la facoltà d’amministrare.
+Le disposizioni del diritto della società anonima concernenti le lacune nell’organizzazione della società si applicano per analogia.
 
-<sup>2</sup> Invece di che, lo statuto può prevedere uno speciale ufficio di revisione, il quale dovrà sorvegliare anche la regolare tenuta del libro delle quote. Alla composizione ed alle attribuzioni di esso si applicano le norme riguardanti la società anonima. Qualora sia istituito uno speciale ufficio di revisione, spettano ai soci gli stessi diritti di controllo che agli azionisti.
-
-#### Capo quarto: Scioglimento della società ed uscita dei soci
-
-##### A. Cause di scioglimento
+##### E. Perdita di <br>capitale e <br>indebitamento <br>eccessivo
 
 ###### Art. 820
 
-La società a garanzia limitata si scioglie:
+<sup>1</sup> Le disposizioni del diritto della società anonima concernenti gli avvisi obbligatori in caso di perdita di capitale ed eccedenza dei debiti della società e la dichiarazione e il differimento del fallimento si applicano per analogia.
 
-- 1. in conformità dello statuto;
-- 2. per deliberazione sociale che risulti da atto pubblico e che abbia raccolto, salvo disposizione contraria dello statuto, il voto favorevole di tre quarti almeno dei soci rappresentanti i tre quarti almeno del capitale sociale;
-- 3. per la dichiarazione del suo fallimento;
-- 4. per sentenza del giudice, in caso di scioglimento per motivi gravi ad istanza d’un socio;
-- 5. per gli altri motivi previsti dalla legge.
+<sup>2</sup> Il giudice può differire il fallimento, ad istanza dei gerenti o di un creditore, segnatamente se i versamenti suppletivi non ancora eseguiti sono effettuati senza indugio e il risanamento appare probabile.
 
-##### B. Notificazione al registro <br>di commercio
+#### Capo quarto: Scioglimento e uscita
+
+##### A. Scioglimento
+
+###### I. Cause
 
 ###### Art. 821
 
-Lo scioglimento della società, eccetto che avvenga per il fallimento di questa, dev’essere notificato dai gerenti per l’iscrizione nel registro di commercio.
+<sup>1</sup> La società a garanzia limitata si scioglie:
 
-##### C. Recesso ed esclusione <br>pronunciata dal giudice
+- 1. se si realizza una delle cause di scioglimento previste nello statuto;
+- 2. se lo delibera l’assemblea dei soci;
+- 3. se è dichiarato il suo fallimento;
+- 4. per gli altri motivi previsti dalla legge.
+
+<sup>2</sup> Se l’assemblea dei soci delibera lo scioglimento della società, tale deliberazione deve risultare da un atto pubblico.
+
+<sup>3</sup> Ogni socio può, per gravi motivi, chiedere al giudice lo scioglimento della società. Il giudice può anche decidere un’altra soluzione adeguata e sopportabile per gli interessati, segnatamente il versamento al socio attore di un’indennità corrispondente al valore reale delle sue quote sociali.
+
+###### II. Conseguenze
+
+###### Art. 821*a*
+
+<sup>1</sup> Le disposizioni del diritto della società anonima concernenti le conseguenze dello scioglimento si applicano per analogia.
+
+<sup>2</sup> Lo scioglimento della società deve essere iscritto nel registro di commercio. Se la società è sciolta per sentenza del giudice, questi ne informa senza indugio l’ufficio del registro di commercio. Se è sciolta per altri motivi, la società notifica lo scioglimento all’ufficio del registro di commercio.
+
+##### B. Uscita di soci
+
+###### I. Recesso
 
 ###### Art. 822
 
-<sup>1</sup> Lo statuto può dare ai soci il diritto di recedere dalla società e farne dipendere l’esercizio da determinate condizioni.
+<sup>1</sup> Un socio può chiedere al giudice l’autorizzazione di recedere dalla società per gravi motivi.
 
-<sup>2</sup> Ogni socio può chiedere al giudice, per gravi motivi, l’autorizzazione di recedere dalla società ovvero lo scioglimento di questa.
+<sup>2</sup> Lo statuto può conferire ai soci il diritto di recedere dalla società e subordinarne l’esercizio a determinate condizioni.
 
-<sup>3</sup> La società può, per gravi motivi, chiedere al giudice l’esclusione d’un socio, qualora a questo provvedimento annuisca la maggioranza dei soci che rappresenti in pari tempo più della metà del capitale sociale.
+###### II. Recesso <br>adesivo
 
-<sup>4</sup> Il recesso e l’esclusione producono effetti solo se sono osservate le prescrizioni sulla riduzione del capitale sociale, a meno che il socio uscente sia tacitato mediante patrimonio eccedente il capitale sociale o che la sua quota sia realizzata in conformità delle norme sulla mora nei versamenti o sia assunta da un altro socio.
+###### Art. 822*a*
 
-##### D. Liquidazione
+<sup>1</sup> Se un socio propone un’azione di recesso per gravi motivi o dichiara di esercitare un diritto di recesso statutario, i gerenti ne informano senza indugio gli altri soci.
+
+<sup>2</sup> Se, entro tre mesi dalla ricezione di tale comunicazione, altri soci propongono un’azione di recesso per gravi motivi o esercitano un diritto di recesso statutario, tutti i soci recedenti devono essere trattati allo stesso modo, proporzionalmente al valore nominale delle loro quote sociali. Se sono stati effettuati versamenti suppletivi, il loro importo è sommato al valore nominale delle quote sociali.
+
+###### III. Esclusione
 
 ###### Art. 823
 
-Alla nomina e alla revoca di liquidatori, alla procedura di liquidazione, alla cancellazione della società nel registro di commercio ed alla conservazione dei libri si applicano le disposizioni sulla società anonima.
+<sup>1</sup> La società può, per gravi motivi, chiedere al giudice l’esclusione di un socio.
+
+<sup>2</sup> Lo statuto può prevedere che l’assemblea dei soci ha diritto di escludere un socio per determinati motivi.
+
+<sup>3</sup> Le disposizioni concernenti il recesso adesivo non sono applicabili in caso di esclusione.
+
+###### IV. Misure <br>provvisionali
+
+###### Art. 824
+
+Nel procedimento concernente l’uscita di un socio, il giudice può, ad istanza di una parte, decidere la sospensione di tutti o di taluni diritti e obblighi del socio interessato.
+
+###### V. Indennità
+
+###### 1. Diritto e <br>importo
+
+###### Art. 825
+
+<sup>1</sup> Il socio che lascia la società ha diritto a un’indennità corrispondente al valore reale delle sue quote sociali.
+
+<sup>2</sup> Per i casi di uscita fondati sull’esercizio di un diritto di recesso statutario, lo statuto può stabilire altrimenti l’indennità.
+
+###### 2. Versamento
+
+###### Art. 825*a*
+
+<sup>1</sup> L’indennità inerente all’uscita di un socio è esigibile in quanto la società:
+
+- 1. possieda capitale proprio disponibile;
+- 2. possa alienare le quote sociali del socio uscente;
+- 3. possa ridurre il suo capitale sociale nel rispetto delle pertinenti disposizioni.
+- 2 Un perito revisore abilitato accerta l’importo del capitale proprio disponibile. Se quest’ultimo non è sufficiente per indennizzare il socio uscente, il revisore si pronuncia inoltre sull’importo per cui è possibile una riduzione del capitale sociale.
+
+<sup>3</sup> L’ex socio ha un credito di grado posteriore e senza interessi sull’importo per il quale non è ancora stato indennizzato. Tale credito è esigibile in quanto dalla relazione annuale sulla gestione risulti che la società possiede capitale proprio disponibile.
+
+<sup>4</sup> Finché l’indennità non è interamente versata, l’ex socio può esigere che la società designi un ufficio di revisione e faccia sottoporre il conto annuale a revisione ordinaria.
+
+##### C. Liquidazione
+
+###### Art. 826
+
+<sup>1</sup> Ogni socio ha diritto a una quota dell’avanzo della liquidazione proporzionale al valore nominale delle sue quote sociali rispetto al capitale sociale. Se sono stati effettuati versamenti suppletivi che non sono stati restituiti, il loro importo deve essere sommato alle quote sociali dei soci interessati e al capitale sociale. Lo statuto può prevedere un disciplinamento diverso.
+
+<sup>2</sup> Le disposizioni del diritto della società anonima concernenti lo scioglimento della società seguito da liquidazione si applicano per analogia.
 
 #### Capo quinto: Responsabilità
 
-##### Art. 824 a 826[^art_824-1]
-
-[^art_824-1]: Abrogati dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RS 221.301).
-
 ##### Art. 827
 
-La responsabilità delle persone che hanno preso parte alla costituzione della società, di quelle incaricate della gestione e della revisione, e dei liquidatori è regolata dalle disposizioni sulla società anonima.
+Le disposizioni del diritto della società anonima concernenti la responsabilità delle persone che cooperano alla costituzione della società o si occupano della gestione, della revisione o della liquidazione si applicano per analogia.
 
 ### Titolo ventesimonono: Della società cooperativa
 
@@ -11634,7 +12051,9 @@ La società cooperativa esiste, dopo che lo statuto è stato compilato ed approv
 
 <sup>1</sup> Alla costituzione di una società cooperativa devono partecipare almeno sette membri.
 
-<sup>2</sup> Quando in seguito il numero dei soci scenda sotto questo minimo o la società manchi degli organi necessari, il giudice può, ad istanza di un socio o di un creditore, pronunciare lo scioglimento della società, a meno che questa entro un congruo termine si ponga in consonanza alla legge. Qualora sia proposta l’azione, il giudice può, ad istanza di una parte, ordinare misure provvisionali.
+<sup>2</sup> Quando in seguito il numero dei soci scenda sotto questo minimo, si applicano per analogia le disposizioni del diritto della società anonima concernenti le lacune nell’organizzazione della società.[^art_831-1]
+
+[^art_831-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### II. Statuto
 
@@ -11679,39 +12098,29 @@ Non obbligano, se non sono contenute nello statuto, le disposizioni riguardanti:
 
 ###### IV. Iscrizione <br>nel registro di <br>commercio
 
-###### 1. Notificazione
+###### 1. Società
 
-###### Art. 835
+###### Art. 835[^art_835-1]
 
-<sup>1</sup> La società cooperativa dev’essere iscritta nel registro di commercio del luogo in cui ha la sua sede.
+La società dev’essere iscritta nel registro di commercio del luogo in cui ha sede.
 
-<sup>2</sup> La notificazione per l’iscrizione indicherà i nomi degli amministratori e delle persone incaricate di rappresentare la società, il loro domicilio e la loro cittadinanza.
+[^art_835-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-<sup>3</sup> La notificazione dev’essere firmata da almeno due amministratori davanti all’ufficio del registro di commercio o prodotta per iscritto con le firme autenticate.
+###### 2. Succursali
 
-<sup>4</sup> Alla notificazione si devono unire l’originale od una copia autenticata dello statuto, la relazione sui conferimenti in natura e sull’assunzione di beni e, se si tratta d’una società cooperativa i cui soci sono personalmente responsabili in modo limitato o illimitato o sono tenuti a versamenti suppletivi, l’elenco dei soci.
+###### Art. 836[^art_836-1]
 
-###### 2. Iscrizione e pubblicazione
+Le succursali devono essere iscritte nel registro di commercio del luogo in cui si trovano.
 
-###### Art. 836
+[^art_836-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-<sup>1</sup> Nel registro di commercio vanno iscritti, oltre la data dello statuto e le disposizioni statutarie richieste dalla legge, i nomi delle persone incaricate dell’amministrazione e della rappresentanza con l’indicazione del loro domicilio e della loro cittadinanza.
+###### 3. Elenco <br>dei soci
 
-<sup>2</sup> Sarà pubblicato un estratto, il quale ragguaglierà della ditta, della sede, dello scopo della società, della responsabilità dei soci, della forma delle pubblicazioni sociali; saranno pure pubblicati tutti i dati iscritti riguardanti la rappresentanza della società.
+###### Art. 837[^art_837-1]
 
-<sup>3</sup> Chiunque può consultare l’elenco dei soci, che dev’essere consegnato all’ufficio del registro di commercio dalle società cooperative, i cui soci sono personalmente responsabili o sono tenuti a versamenti suppletivi; tale elenco non è tuttavia pubblicato.
+Le società cooperative i cui soci sono personalmente responsabili o tenuti a effettuare versamenti suppletivi devono consegnare un elenco dei soci all’ufficio del registro di commercio. Tale elenco non è iscritto nel registro di commercio, ma può essere consultato da chiunque.
 
-###### 3. Succursali
-
-###### Art. 837
-
-<sup>1</sup> Le succursali devono essere iscritte nel registro di commercio del luogo dove si trovano, con richiamo all’iscrizione della sede principale.
-
-<sup>2</sup> La notificazione per l’iscrizione dev’essere fatta dagli amministratori incaricati di rappresentare la società.
-
-<sup>3</sup> …[^art_837-1]
-
-[^art_837-1]: Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro (RS 272).
+[^art_837-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### V. Acquisto <br>della personalità
 
@@ -11947,9 +12356,7 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 <sup>3</sup> Se ai certificati di quota è attribuita una parte dell’avanzo netto superiore al tasso usuale dell’interesse per i prestiti a lunga scadenza senza speciali garanzie, deve parimente essere versato al fondo di riserva un decimo di detta eccedenza.
 
-###### 5. Fondi di
-
-###### previdenza
+###### 5. Fondi di previdenza
 
 ###### Art. 862
 
@@ -11964,7 +12371,7 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 ###### Art. 863
 
-<sup>1</sup> Sopra l’avanza netto destinato alla distribuzione dovranno eseguirsi in primo luogo i prelevamenti legali e statutari per i fondi di riserva e d’altro genere.
+<sup>1</sup> Sopra l’avanzo netto destinato alla distribuzione dovranno eseguirsi in primo luogo i prelevamenti legali e statutari per i fondi di riserva e d’altro genere.
 
 <sup>2</sup> L’assemblea generale può prelevare anche a titolo di riserva somme non previste né dalla legge né dallo statuto o che eccedano le esigenze della legge e dello statuto, quando ciò sembri opportuno per assicurare la durevole prosperità dell’impresa.
 
@@ -12136,13 +12543,16 @@ Non sono valide le disposizioni statutarie che limitano la responsabilità ad un
 
 <sup>1</sup> L’assemblea generale dei soci costituisce l’organo supremo della società cooperativa.
 
-<sup>2</sup> Spettano all’assemblea generale, che non può alienarli, i seguenti poteri:
+<sup>2</sup> L’assemblea generale ha i poteri intrasmissibili seguenti:[^art_879-1]
 
 - 1. l’approvazione e la modificazione dello statuto;
-- 2. la nomina dell’amministrazione o dell’ufficio di revisione;
+- 2. [^art_879-2] la nomina dell’amministrazione e dell’ufficio di revisione;
 - 3. l’approvazione del conto d’esercizio e del bilancio e, ove sia il caso, la deliberazione sulla ripartizione dell’avanzo netto;
 - 4. il discarico all’amministrazione;
 - 5. le deliberazioni sopra le materie ad essa riservate dalla legge o dallo statuto.
+
+[^art_879-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^art_879-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### II. Voto per <br>corrispondenza
 
@@ -12208,7 +12618,9 @@ Nell’assemblea generale o nella votazione per corrispondenza ogni socio ha un 
 
 <sup>1</sup> Le persone che hanno in qualsiasi modo partecipato alla gestione degli affari non possono dare il voto nelle deliberazioni di discarico all’amministrazione.
 
-<sup>2</sup> Questo divieto non si applica ai revisori.
+<sup>2</sup> …[^art_887-1]
+
+[^art_887-1]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### VII. Deliberazioni
 
@@ -12286,13 +12698,11 @@ Nell’assemblea generale o nella votazione per corrispondenza ogni socio ha un 
 
 <sup>2</sup> Le persone giuridiche e le società commerciali non possono, anche se soci, essere amministratori, ma sono eleggibili, in luogo d’esse, i loro rappresentanti.
 
-###### 2. Cittadinanza <br>e domicilio
+###### 2. ...
 
-###### Art. 895
+###### Art. 895[^art_895-1]
 
-<sup>1</sup> Gli amministratori devono essere in maggioranza cittadini svizzeri domiciliati nella Svizzera. Di questi amministratori uno almeno dev’essere autorizzato a rappresentare la società.
-
-<sup>2</sup> Qualora queste norme non siano più osservate, l’ufficiale del registro di commercio assegna alla società un termine, entro il quale essa deve porsi in consonanza alla legge; se la società non vi provvede nel termine assegnatole, l’ufficiale del registro di commercio la dichiara sciolta d’ufficio.
+[^art_895-1]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### II. Durata delle funzioni
 
@@ -12310,11 +12720,15 @@ Lo statuto può delegare una parte dei doveri e dei poteri dell’amministrazion
 
 ###### IV. Gestione e rappresentanza
 
-###### 1. Delega
+###### 1. In genere
 
-###### Art. 898
+###### Art. 898[^art_898-1]
 
-Lo statuto può autorizzare l’assemblea generale o l’amministrazione a delegare la gestione o parte di essa e la rappresentanza della società ad una o più persone, gerenti o direttori, anche non soci.
+<sup>1</sup> Lo statuto può autorizzare l’assemblea generale o l’amministrazione a delegare la gestione o parte di essa e la rappresentanza della società a uno o più gerenti, direttori od altre persone, anche non soci.
+
+<sup>2</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Tale requisito può essere adempito da un amministratore, da un gerente o da un direttore.
+
+[^art_898-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### 2. Estensione e limitazione
 
@@ -12326,13 +12740,21 @@ Lo statuto può autorizzare l’assemblea generale o l’amministrazione a deleg
 
 <sup>3</sup> La società risponde del danno che una persona, a cui è affidata la gestione o la rappresentanza di essa, ha cagionato con atti illeciti commessi nell’esercizio d’incombenze sociali.
 
-###### 3. Firma
+###### 3. Contratti tra la società e il suo rappresentante
+
+###### Art. 899*a*[^art_899a-1]
+
+Se all’atto della conclusione di un contratto la società è rappresentata dalla persona con cui conclude il contratto, questo dev’essere steso per scritto. Tale esigenza non si applica alle operazioni correnti per le quali la prestazione della società non supera 1000 franchi.
+
+[^art_899a-1]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+
+###### 4. Firma
 
 ###### Art. 900
 
 Le persone autorizzate a rappresentare la società cooperativa firmano per essa aggiungendo alla ditta sociale la propria firma.
 
-###### 4. Iscrizione
+###### 5. Iscrizione
 
 ###### Art. 901
 
@@ -12351,7 +12773,9 @@ L’amministrazione deve notificare per l’iscrizione all’ufficio del registr
 - 1. di preparare gli affari che saranno trattati dall’assemblea generale e d’eseguire le deliberazioni della medesima;
 - 2. di vigilare sulle persone incaricate della gestione e della rappresentanza affinché esse rispettino la legge, lo statuto e, ove esistano regolamenti, questi ultimi, e di farsi ragguagliare regolarmente dell’andamento degli affari.
 
-<sup>3</sup> L’amministrazione risponde della regolare tenuta dei suoi processi verbali, di quelli dell’assemblea generale, dei libri necessari e dell’elenco dei soci; essa risponde inoltre dell’allestimento del conto d’esercizio e del bilancio annuale in conformità delle norme legali e della sua consegna per esame all’ufficio di revisione, come pure delle prescritte notificazioni all’ufficio del registro di commercio concernenti l’ammissione e l’uscita dei soci.
+<sup>3</sup> L’amministrazione risponde della regolare tenuta dei suoi processi verbali, di quelli dell’assemblea generale, dei libri necessari e dell’elenco dei soci; essa risponde inoltre dell’allestimento del conto d’esercizio e del bilancio annuale in conformità delle norme legali e della loro consegna per esame all’ufficio di revisione, come pure delle prescritte notificazioni all’ufficio del registro di commercio concernenti l’ammissione e l’uscita dei soci.[^art_902-1]
+
+[^art_902-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### 2. Avviso <br>obbligatorio in caso <br>di insolvenza <br>e di perdita di capitale sociale
 
@@ -12389,57 +12813,43 @@ L’amministrazione deve notificare per l’iscrizione all’ufficio del registr
 
 <sup>3</sup> Rimangono riservate le azioni di risarcimento che spettassero alle persone revocate o sospese dal loro ufficio.
 
-##### C. Ufficio <br>di revisione
+##### C. Ufficio di revisione
 
-###### I. Nomina
+###### I. In genere
 
-###### Art. 906
+###### Art. 906[^art_906-1]
 
-<sup>1</sup> La società cooperativa deve far verificare da un ufficio di revisione la gestione ed il bilancio d’ogni esercizio annuale.
+<sup>1</sup> All’ufficio di revisione si applicano per analogia le disposizioni del diritto della società anonima.
 
-<sup>2</sup> L’assemblea generale deve nominare, per la durata di almeno un anno, uno o più revisori, che costituiscono l’ufficio di revisione. Essa può anche eleggere dei supplenti.
+<sup>2</sup> Possono chiedere una revisione ordinaria del conto annuale da parte di un ufficio di revisione:
 
-<sup>3</sup> I revisori e i loro supplenti possono non essere soci.
+- 1. il 10 per cento dei soci;
+- 2. soci che rappresentano insieme almeno il 10 per cento del capitale sociale;
+- 3. soci personalmente responsabili o tenuti ad eseguire versamenti suppletivi.
 
-<sup>4</sup> Anche persone giuridiche, come società fiduciarie o sindacati di revisione, possono essere designate quale ufficio di revisione.
+[^art_906-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-###### II. Doveri
+###### II. Verifica dell’elenco dei soci
 
-###### 1. Obbligo <br>di verifica
+###### Art. 907[^art_907-1]
 
-###### Art. 907
+Qualora i soci siano personalmente responsabili o tenuti ad eseguire versamenti suppletivi, l’ufficio di revisione verifica se l’elenco dei soci è tenuto correttamente. Se la società cooperativa non dispone di un ufficio di revisione, l’amministrazione fa verificare l’elenco dei soci da un revisore abilitato.
 
-<sup>1</sup> I revisori devono in ispecial modo verificare se il conto d’esercizio ed il bilancio corrispondono ai libri, se questi sono regolarmente tenuti e se i risultati dell’esercizio e lo stato patrimoniale esposti dall’amministrazione si giustificano oggettivamente secondo le norme applicabili. Qualora i soci siano personalmente responsabili o tenuti ad eseguire versamenti suppletivi, i revisori devono inoltre verificare se l’elenco dei soci è regolarmente tenuto.
+[^art_907-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-<sup>2</sup> A tal uopo l’amministrazione deve presentare ai revisori i libri ed i documenti giustificativi e, se richiestane, dare loro schiarimenti sull’inventario e sui criteri che servirono ad allestirlo, nonché su singoli punti determinati.
+##### D. Lacune nell’organizzazione
 
-###### 2. Relazione
+###### Art. 908[^art_908-1]
 
-###### Art. 908
+In caso di lacune nell’organizzazione della società cooperativa, si applicano per analogia le disposizioni del diritto della società anonima.
 
-<sup>1</sup> I revisori devono fare all’assemblea generale una relazione scritto e delle proposte.
-
-<sup>2</sup> L’assemblea generale non può pronunciarsi sul conto d’esercizio e sul bilancio, se tale relazione non le è stata presentata.
-
-<sup>3</sup> I revisori, che nell’adempimento del loro mandato scoprano irregolarità nella gestione o violazioni delle disposizioni legali o statutarie, devono darne notizia all’organo da cui dipende direttamente la persona responsabile e, in casi gravi, anche all’assemblea generale.
-
-<sup>4</sup> L’ufficio di revisione deve assistere all’assemblea generale ordinaria.
-
-###### 3. Segreto
-
-###### Art. 909
-
-Ai revisori è vietato di comunicare a singoli soci o a terzi ciò di cui sono venuti a cognizione nell’adempimento del loro mandato.
-
-###### 4. Norme <br>speciali
-
-###### Art. 910
-
-<sup>1</sup> Lo statuto e l’assemblea generale possono stabilire disposizioni completive sull’organizzazione dell’ufficio di revisione, estenderne i poteri e i doveri e specialmente ordinare verifiche intermedie.
-
-<sup>2</sup> Accanto alla revisione ordinaria lo statuto può ordinare la verifica periodica di tutta la gestione da parte di un sindacato di revisione o prevedere una siffatta verifica da parte di revisori speciali.
+[^art_908-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 #### Capo sesto: Scioglimento della società
+
+##### Art. 909 e 910[^art_909-1]
+
+[^art_909-1]: Abrogati dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ##### A. Cause di scioglimento
 
@@ -12490,11 +12900,13 @@ Lo scioglimento della società, eccetto che avvenga per fallimento, dev’essere
 
 #### Capo settimo: Responsabilità
 
-##### A. Verso la <br>società
+##### A. Verso la società
 
-###### Art. 916
+###### Art. 916[^art_916-1]
 
-Tutte le persone incaricate dell’amministrazione, della gestione e della revisione, come pure i liquidatori sono responsabili verso la società cooperativa del danno ad essa cagionato mediante la violazione, intenzionale o dovuta a negligenza, dei loro doveri.
+Tutte le persone incaricate dell’amministrazione, della gestione, della revisione o della liquidazione sono responsabili verso la società cooperativa del danno ad essa cagionato mediante la violazione, intenzionale o dovuta a negligenza, dei loro doveri.
+
+[^art_916-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ##### B. Verso la <br>società, i soci <br>e i creditori
 
@@ -12570,11 +12982,13 @@ L’ingresso d’una società cooperativa in una federazione non può avere per 
 
 ##### Art. 926
 
-<sup>1</sup> Nelle società cooperative, nelle quali una corporazione di diritto pubblico, come la Confederazione, un Cantone, un Distretto o un Comune, ha un interesse pubblico, lo statuto può concedere alla corporazione il diritto di delegare una o più persone a rappresentarla negli organi d’amministrazione e di revisione.
+<sup>1</sup> Nelle società cooperative, nelle quali una corporazione di diritto pubblico, come la Confederazione, un Cantone, un Distretto o un Comune, ha un interesse pubblico, lo statuto può concedere alla corporazione il diritto di delegare una o più persone a rappresentarla negli organi d’amministrazione e nell’ufficio di revisione.[^art_926-1]
 
 <sup>2</sup> Gli amministratori ed i revisori designati dalla corporazione di diritto pubblico hanno gli stessi diritti e gli stessi doveri di quelli nominati dalla società.
 
 <sup>3</sup> Il diritto di revocare gli amministratori ed i revisori designati dalla corporazione di diritto pubblico spetta soltanto a quest’ultima, la quale risponde, per siffatti amministratori e revisori, verso la società, i soci ed i creditori, salvo il regresso secondo il diritto federale o cantonale.
+
+[^art_926-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ## Parte quarta: <br>Del registro di commercio, delle ditte commerciali <br>e della contabilità commerciale[^parte_quarta_del_registro_di_commercio_d-1]
 
@@ -12610,9 +13024,11 @@ L’ingresso d’una società cooperativa in una federazione non può avere per 
 
 ###### Art. 929
 
-<sup>1</sup> Il Consiglio federale determina per via d’ordinanza l’organizzazione, la tenuta e la sorveglianza del registro di commercio, la procedura, le tasse e le vie di ricorso.
+<sup>1</sup> Il Consiglio federale emana disposizioni concernenti l’organizzazione, la tenuta e la sorveglianza del registro di commercio, la procedura, le notificazioni per l’iscrizione, i documenti giustificativi da produrre e l’esame degli stessi, il contenuto dell’iscrizione, le tasse e le vie di ricorso.[^art_929-1]
 
 <sup>2</sup> Le tasse devono essere proporzionate all’importanza economica dell’impresa.
+
+[^art_929-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### 2.Tenuta informatizzata <br>del registro <br>di commercio
 
@@ -12646,7 +13062,17 @@ Il registro di commercio è pubblico; lo stesso dicasi delle notificazioni e dei
 
 #### B. Iscrizioni
 
-##### I. Inizio degli <br>effetti
+##### I. Notificazione
+
+###### Art. 931*a*[^art_931a-1]
+
+<sup>1</sup> Per quanto concerne le persone giuridiche, le notificazioni per l’iscrizione nel registro di commercio sono fatte dall’organo superiore di direzione o di amministrazione. Sono salve le disposizioni speciali concernenti gli enti e gli stabilimenti di diritto pubblico.
+
+<sup>2</sup> Le notificazioni devono essere firmate da due membri dell’organo superiore di direzione o di amministrazione o da un membro autorizzato a rappresentare la persona giuridica con firma individuale. Devono essere firmate presso l’ufficio del registro di commercio o prodotte per scritto con le firme autenticate.
+
+[^art_931a-1]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+
+##### II. Inizio degli effetti
 
 ###### Art. 932
 
@@ -12656,7 +13082,7 @@ Il registro di commercio è pubblico; lo stesso dicasi delle notificazioni e dei
 
 <sup>3</sup> Rimangono riservate le speciali norme legali, che attribuiscono effetti immediati, anche per i terzi, all’iscrizione o che fanno decorrere un termine da questa.
 
-##### II. Effetti
+##### III. Effetti
 
 ###### Art. 933
 
@@ -12664,15 +13090,17 @@ Il registro di commercio è pubblico; lo stesso dicasi delle notificazioni e dei
 
 <sup>2</sup> Qualora una circostanza di fatto, della quale è prescritta l’iscrizione, non sia stata iscritta, essa può essere opposta al terzo solo qualora sia provato che questi ne aveva conoscenza.
 
-##### III. Iscrizione delle ditte
+##### IV. Iscrizione <br>nel registro di commercio
 
 ###### 1. Diritto <br>e obbligo
 
-###### Art. 934
+###### Art. 934[^art_934-1]
 
-<sup>1</sup> Chiunque esercita un commercio, un’industria od altra impresa in forma commerciale è tenuto a far iscrivere la propria ditta nel registro di commercio del luogo in cui trovasi la sede principale dell’impresa.
+<sup>1</sup> Chiunque esercita un commercio, un’industria o altra impresa in forma commerciale è tenuto a chiederne l’iscrizione nel registro di commercio del luogo in cui si trova la sede principale dell’impresa.
 
-<sup>2</sup> Chiunque esercita un’azienda sotto una ditta può, anche se non vi è tenuto, farla nondimeno iscrivere nel registro di commercio del luogo ove essa ha la sede principale.
+<sup>2</sup> Chiunque esercita un’impresa sotto una ditta può, anche se non vi è tenuto, chiederne nondimeno l’iscrizione nel registro di commercio del luogo in cui essa ha la sede principale.
+
+[^art_934-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### 2. Succursali
 
@@ -12688,31 +13116,60 @@ Il registro di commercio è pubblico; lo stesso dicasi delle notificazioni e dei
 
 Il Consiglio federale emana le norme particolareggiate riguardanti l’obbligo di farsi iscrivere nel registro di commercio.
 
-###### Numero di <br>identificazione
+###### 4. Numero di <br>identificazione
 
 ###### Art. 936*a*[^art_936a-1]
 
-<sup>1</sup> Alle ditte individuali, alle società in nome collettivo, alle società in accomandita, alle società di capitali, alle società cooperative, alle associazioni, alle fondazioni e agli istituti di diritto pubblico iscritti nel registro di commercio è assegnato un numero di identificazione.
+<sup>1</sup> Alle imprese individuali, alle società in nome collettivo, alle società in accomandita, alle società di capitali, alle società cooperative, alle associazioni, alle fondazioni e agli istituti di diritto pubblico iscritti nel registro di commercio è assegnato un numero di identificazione.[^art_936a-2]
 
 <sup>2</sup> Il numero di identificazione permane invariato nel corso dell’intera esistenza del soggetto giuridico, anche in caso di trasferimento della sede o di trasformazione o di cambiamento del nome o della ditta.
 
 <sup>3</sup> Il Consiglio federale emana le disposizioni esecutive. Può prevedere che il numero di identificazione figuri, con la ditta, sulle lettere, i bollettini d’ordinazione e le fatture.
 
 [^art_936a-1]: Introdotto dal n. 2dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RS 221.301).
+[^art_936a-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-##### IV. Modificazioni
+##### V. Modificazioni
 
 ###### Art. 937
 
 Ogni modificazione dei fatti iscritti nel registro di commercio deve pure essere iscritta.
 
-##### V. Cancellazione
+##### VI. Cancella- <br>zione
 
-###### Art. 938
+###### 1. Obbligo di cancellazione
 
-Qualora un’azienda, la cui ditta è iscritta, cessi di esistere o sia continuata da un terzo, i precedenti titolari della medesima o i loro eredi devono far cancellare l’iscrizione.
+###### Art. 938[^art_938-1]
 
-##### VI. Fallimento <br>di società <br>commerciali e di società <br>cooperative
+Qualora un’impresa iscritta nel registro di commercio cessi di esistere o sia continuata da un terzo, i precedenti titolari o i loro eredi devono far cancellare l’iscrizione.
+
+[^art_938-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+
+###### 2. Cancellazione d’ufficio
+
+###### Art. 938*a*[^art_938a-1]
+
+<sup>1</sup> Se una società non esercita più alcuna attività e non ha più attivi realizzabili, l’ufficiale del registro di commercio può cancellarla dal registro di commercio dopo tre grida successive rimaste infruttuose.
+
+<sup>2</sup> Se un socio, un azionista o un creditore fa valere un interesse al mantenimento dell’iscrizione, decide il giudice.
+
+<sup>3</sup> Il Consiglio federale disciplina i dettagli.
+
+[^art_938a-1]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+
+###### 3. Organi <br>e poteri di <br>rappresentanza
+
+###### Art. 938*b*[^art_938b-1]
+
+<sup>1</sup> Se persone iscritte nel registro di commercio in qualità di organo cessano le loro funzioni, la persona giuridica interessata ne chiede immediatamente la cancellazione.
+
+<sup>2</sup> La cancellazione può essere chiesta anche dalle persone che cessano le loro funzioni. L’ufficiale del registro di commercio notifica immediatamente la cancellazione alla persona giuridica.
+
+<sup>3</sup> Queste disposizioni si applicano anche alla cancellazione di persone iscritte nel registro come persone autorizzate a firmare.
+
+[^art_938b-1]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+
+##### VII. Fallimento di società com- <br>merciali e di società cooperative
 
 ###### Art. 939
 
@@ -12722,9 +13179,9 @@ Qualora un’azienda, la cui ditta è iscritta, cessi di esistere o sia continua
 
 <sup>3</sup> Chiusa la procedura di fallimento, la società è cancellata nel registro di commercio sulla base della comunicazione ufficiale della chiusura.
 
-##### VII. Doveri <br>dell’ufficiale <br>del registro
+##### VIII. Doveri dell’ufficiale <br>del registro <br>di commercio
 
-###### 1. Verificazione
+###### 1. Verifica
 
 ###### Art. 940
 
@@ -12738,15 +13195,19 @@ Qualora un’azienda, la cui ditta è iscritta, cessi di esistere o sia continua
 
 L’ufficiale del registro deve invitare gli interessati a fare le notificazioni obbligatorie ed, occorrendo, procedere d’ufficio alle iscrizioni prescritte.
 
-###### 3. Comunica- <br>zione di lacune all’autorità <br>di vigilanza
+###### 3. Richiesta al giudice o all’autorità di vigilanza
 
 ###### Art. 941*a*[^art_941a-1]
 
-Se una fondazione presenta lacune nell’organizzazione imperativamente prescritta dalla legge, l’ufficiale del registro lo comunica all’autorità di vigilanza.
+<sup>1</sup> Se una società presenta lacune nell’organizzazione imperativamente prescritta dalla legge, l’ufficiale del registro chiede al giudice di prendere le misure necessarie.
 
-[^art_941a-1]: Introdotto dal n. 1 dell’all. alla LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549 ; FF 2003 7053 7093).
+<sup>2</sup> Se una fondazione presenta lacune nell’organizzazione imperativamente prescritta dalla legge, l’ufficiale del registro chiede all’autorità di vigilanza di prendere le misure necessarie.
 
-##### VIII. Inosservanza delle <br>norme
+<sup>3</sup> Se in un’associazione sono violate le disposizioni imperative concernenti l’ufficio di revisione, l’ufficiale del registro chiede al giudice di prendere le misure necessarie.
+
+[^art_941a-1]: Introdotto dal n. 1 dell’all. alla LF dell’8 ott. 2004 (diritto delle fondazioni) (RU 2005 4545; FF 2003 7053 7093). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+
+##### IX. Inosservanza delle norme
 
 ###### 1. Responsabilità per il danno
 
@@ -12774,7 +13235,7 @@ Chiunque è tenuto a fare una notificazione per l’iscrizione nel registro di c
 
 <sup>2</sup> Il Consiglio federale può determinare, per via d’ordinanza, in quale misura è lecito includere nelle ditte designazioni nazionali e territoriali.
 
-##### II. Ditte <br>individuali
+##### II. Imprese <br>individuali
 
 ###### 1. Contenuto <br>essenziale
 
@@ -12788,7 +13249,7 @@ Chiunque è tenuto a fare una notificazione per l’iscrizione nel registro di c
 
 [^art_945-1]: Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
 
-###### 2. Diritto <br>esclusivo d’usare della ditta iscritta
+###### 2. Diritto esclusivo di usare la ditta iscritta
 
 ###### Art. 946
 
@@ -12822,29 +13283,27 @@ Chiunque è tenuto a fare una notificazione per l’iscrizione nel registro di c
 
 <sup>2</sup> Possono essere consentite eccezioni, qualora il rapporto sociale sia espresso mediante una relazione di parentela, purché almeno due soci illimitatamente responsabili siano consanguinei o affini ed uno di essi abbia il cognome che fa parte della ditta.
 
-###### 2. Società a <br>garanzia limitata
+###### Art. 949[^art_949-1]
 
-###### Art. 949
+[^art_949-1]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-<sup>1</sup> Le società a garanzia limitata possono scegliere liberamente la loro ditta, purché siano osservate le norme generali sulla formazione delle ditte.
+###### 2. Società anonime, società a garanzia limi- <br>tata e società <br>cooperative
 
-<sup>2</sup> In ogni caso, dev’essere aggiunta alla ditta la qualifica di società a garanzia limitata.
+###### Art. 950[^art_950-1]
 
-###### 3. Società <br>anonime e società <br>cooperative
+Le società anonime, le società a garanzia limitata e le società cooperative possono scegliere liberamente la loro ditta, purché siano osservate le norme generali sulla formazione delle ditte. Nella ditta dev’essere indicata la forma giuridica.
 
-###### Art. 950
+[^art_950-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-<sup>1</sup> Le società anonime e le società cooperative possono scegliere liberamente la loro ditta, purché siano osservate le norme generali sulla formazione delle ditte.
+###### 3. Diritto esclusivo di usare la ditta iscritta
 
-<sup>2</sup> Con questa stessa riserva, la loro ditta può contenere anche i nomi di persone, purché sia aggiunta la qualifica di società anonima o di società cooperativa. La qualifica non dovrà essere abbreviata, qualora preceda i nomi delle persone.
+###### Art. 951[^art_951-1]
 
-###### 4. Diritto <br>esclusivo d’usare della ditta iscritta
+<sup>1</sup> Le disposizioni sul diritto esclusivo di valersi della ditta di imprese individuali iscritta nel registro di commercio si applicano anche alla ditta della società in nome collettivo, della società in accomandita e della società in accomandita per azioni.
 
-###### Art. 951
+<sup>2</sup> Le ditte delle società anonime, delle società a garanzia limitata e delle società cooperative devono distinguersi chiaramente da ogni ditta, già iscritta in Svizzera, di società che rivestono una di queste forme giuridiche.
 
-<sup>1</sup> Le disposizioni sul diritto esclusivo di valersi della ditta individuale iscritta valgono anche per quella della società in nome collettivo, della società in accomandita e della società in accomandita per azioni, come pure per quella della società a garanzia limitata, qualora la stessa contenga nomi di persone.
-
-<sup>2</sup> Le ditte delle società anonime e delle società cooperative, come pure quelle delle società a garanzia limitata che non contengono nomi di persone devono distinguersi chiaramente da ogni ditta già iscritta nella Svizzera.
+[^art_951-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ##### IV. Succursali
 
@@ -12868,13 +13327,23 @@ Chiunque è tenuto a fare una notificazione per l’iscrizione nel registro di c
 
 La ditta precedente può essere conservata se il nome, in essa contenuto, del titolare o di un socio è stato cambiato per legge o per decisione dell’autorità competente.
 
-#### B. Sorveglianza
+#### B. Obbligo di usare la ditta o il nome
+
+##### Art. 954*a*[^art_954a-1]
+
+<sup>1</sup> La corrispondenza, i talloncini di ordinazione, le fatture e le comunicazioni della società devono indicare, in modo completo e senza modifiche, la ditta o il nome iscritti nel registro di commercio.
+
+<sup>2</sup> È ammesso l’uso complementare di abbreviazioni, simboli, nomi commerciali, insegne o indicazioni analoghe.
+
+[^art_954a-1]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+
+#### C. Sorveglianza
 
 ##### Art. 955
 
 L’ufficiale del registro deve vegliare d’ufficio a che gli interessati osservino le disposizioni sulla formazione delle ditte.
 
-#### C. Protezione della ditta
+#### D. Protezione della ditta
 
 ##### Art. 956
 
@@ -12928,9 +13397,9 @@ Il conto d’esercizio ed il bilancio annuale devono essere allestiti secondo i 
 
 <sup>3</sup> Rimangono riservate le norme contrarie sull’allestimento dei bilanci delle società anonime, delle società in accomandita per azioni, delle società a garanzia limitata, delle società mutue d’assicurazione e delle società cooperative di credito.
 
-#### III. Firma
+##### III. Firma
 
-##### Art. 961[^art_961-1]
+###### Art. 961[^art_961-1]
 
 Il conto d’esercizio e il bilancio devono essere sottoscritti dal titolare della ditta o, dato il caso, da tutti i soci personalmente responsabili; nelle società anonime o in accomandita per azioni o a garanzia limitata o cooperative, essi devono essere sottoscritti dalle persone cui è affidata la gestione.
 
@@ -14097,7 +14566,7 @@ Qualora siano resi verosimili il possesso e lo smarrimento della cambiale, il gi
 
 <sup>1</sup> Il pagamento della cambiale che scade in domenica o altro giorno riconosciuto dallo Stato come festivo[^art_1081-1] non si può chiedere che il primo giorno feriale successivo. Ugualmente tutti gli altri atti relativi alla cambiale, e in particolare la presentazione per l’accettazione e il protesto, non possono essere fatti che in giorno feriale.
 
-<sup>2</sup> Se uno di questi atti deve essere fatto entro un termine il cui ultimo giorno è una domenica o un altro giorno riconosciuto dallo Stato come festivo[^art_1081-2] , il termine è prorogato fino al primo giorno feriale successivo. I giorni festivi intermedi sono compresi nel computo del termine.
+<sup>2</sup> Se uno di questi atti deve essere fatto entro un termine il cui ultimo giorno è una domenica o un altro giorno riconosciuto dallo Stato come festivo[^art_1081-2], il termine è prorogato fino al primo giorno feriale successivo. I giorni festivi intermedi sono compresi nel computo del termine.
 
 [^art_1081-1]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
 [^art_1081-2]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
@@ -14907,7 +15376,7 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 
 ##### C. Assemblea degli <br>obbligazionisti
 
-###### 1. In genere
+###### I. In genere
 
 ###### Art. 1164
 
@@ -15037,9 +15506,11 @@ Il Consiglio federale emana norme su la convocazione dell’assemblea degli obbl
 
 ###### c. Conto di <br>situazione <br>e bilancio
 
-###### Art. 1175
+###### Art. 1175[^art_1175-1]
 
-Una proposta relativa ai provvedimenti previsti nell’articolo 1170 non può essere presentata dal debitore né formare argomento di deliberazione nell’assemblea degli obbligazionisti, se non sulla base d’un conto di situazione al dì dell’assemblea o di un bilancio regolarmente allestito per una data non anteriore a sei mesi e, qualora esista un organo di revisione, accertato conforme dallo stesso.
+Una proposta relativa ai provvedimenti previsti nell’articolo 1170 non può essere presentata dal debitore né formare argomento di deliberazione nell’assemblea degli obbligazionisti, se non sulla base d’un conto di situazione il giorno dell’assemblea o sulla base di un bilancio regolarmente allestito per una data non anteriore a sei mesi e, qualora esista un ufficio di revisione, accertato conforme dallo stesso.
+
+[^art_1175-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
 ###### 3. Approvazione
 
@@ -15189,15 +15660,109 @@ Negli articoli 1 e 13 della legge federale del 30 settembre 1943[^art_2-1] sulla
 
 ###### Art. 3
 
-<sup>1</sup> Gli articoli 226*f* e 226*k* sono applicabili alle vendite a pagamento rateale conchiuse prima dell’entrata in vigore della presente legge.
+<sup>1</sup> Gli articoli 226*f* a 226*k*[^art_3-1] sono applicabili alle vendite a pagamento rateale conchiuse prima dell’entrata in vigore della presente legge.
 
 <sup>2</sup> Per le vendite a rate anticipate conchiuse prima dell’entrata in vigore della presente legge è applicabile soltanto l’articolo 226*k*. Tuttavia, questi contratti vanno posti in consonanza con l’articolo 227*b* entro un anno dall’entrata in vigore della legge, altrimenti decadono e tutto l’avere del compratore, compresi gli interessi e i vantaggi, gli dev’essere rimesso.
+
+[^art_3-1]: Questi art. sono ora abrogati.
 
 ###### D. Entrata <br>in vigore
 
 ###### Art. 4
 
 Il Consiglio federale stabilisce il giorno in cui la presente legge entra in vigore.
+
+##### Disposizioni transitorie della modifica del 16 dicembre 2005[^disposizioni_transitorie_della_modifica_-1]
+
+[^disposizioni_transitorie_della_modifica_-1]: Introdotte dal n. III della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+
+###### A. Regola <br>generale
+
+###### Art. 1
+
+<sup>1</sup> Il titolo finale del Codice civile si applica alla presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
+
+<sup>2</sup> Dall’entrata in vigore della nuova legge, le disposizioni della stessa si applicano anche alle società già esistenti.
+
+###### B. Termine di adeguamento
+
+###### Art. 2
+
+<sup>1</sup> Le società a garanzia limitata che, al momento dell’entrata in vigore della presente legge, sono iscritte nel registro di commercio ma non sono conformi alle nuove disposizioni devono adeguare il loro statuto e i loro regolamenti entro due anni.
+
+<sup>2</sup> Le disposizioni statutarie e regolamentari non conformi al nuovo diritto restano in vigore sino al loro adeguamento, ma al massimo per due anni.
+
+<sup>3</sup> Gli articoli 808*a* e 809 capoverso 4, secondo periodo, si applicano alle società a garanzia limitata iscritte nel registro di commercio al momento dell’entrata in vigore della presente legge soltanto dopo la scadenza del termine di adeguamento dello statuto.
+
+<sup>4</sup> Le società anonime e le società cooperative iscritte nel registro di commercio al momento dell’entrata in vigore della presente legge e la cui ditta non è conforme alle nuove disposizioni, devono adeguare la loro ditta entro due anni. Trascorso tale termine, l’ufficiale del registro di commercio completa d’ufficio la ditta.
+
+###### C. Prestazione dei conferimenti
+
+###### Art. 3
+
+<sup>1</sup> Nelle società a garanzia limitata iscritte nel registro di commercio al momento dell’entrata in vigore della presente legge, i conferimenti che non sono stati eseguiti sino a concorrenza del prezzo di emissione dell’insieme delle quote sociali devono essere effettuati entro due anni.
+
+<sup>2</sup> I soci rispondono conformemente all’articolo 802 del Codice delle obbligazioni nella versione del 18 dicembre 1936[^art_3-2] sino alla prestazione integrale dei conferimenti a concorrenza dell’importo del capitale sociale.
+
+[^art_3-2]: RU 53 189
+
+###### D. Buoni di <br>partecipazione <br>e buoni di <br>godimento
+
+###### Art. 4
+
+<sup>1</sup> Dopo due anni, le quote di società a garanzia limitata che hanno un valore nominale e figurano nel passivo del bilancio ma non conferiscono alcun diritto di voto (buoni di partecipazione) sono considerate quote sociali con identici diritti patrimoniali se non sono soppresse entro tale termine mediante una riduzione del capitale sociale. Se le quote sono soppresse, i partecipanti devono essere indennizzati sino a concorrenza del valore reale delle loro quote.
+
+<sup>2</sup> Le necessarie deliberazioni dell’assemblea dei soci possono essere prese a maggioranza assoluta dei voti rappresentati anche se lo statuto prevede altrimenti.
+
+<sup>3</sup> Dopo l’entrata in vigore della presente legge, le disposizioni relative ai buoni di godimento si applicano alle quote delle società a garanzia limitata che non figurano nel passivo del bilancio, anche se designate buoni di partecipazione. Tali quote non possono avere alcun valore nominale e devono essere designate buoni di godimento. La designazione dei titoli e lo statuto devono essere adeguati entro due anni.
+
+###### E. Quote sociali proprie
+
+###### Art. 5
+
+Le società a garanzia limitata che hanno acquistato quote sociali proprie prima dell’entrata in vigore della presente legge devono, entro due anni, alienarle o sopprimerle mediante una riduzione del capitale sociale, sempreché il loro valore nominale complessivo ecceda il 10 per cento del capitale sociale.
+
+###### F. Obbligo <br>di effettuare <br>versamenti <br>suppletivi
+
+###### Art. 6
+
+<sup>1</sup> Gli obblighi statutari di effettuare versamenti suppletivi previsti prima dell’entrata in vigore della presente legge e che eccedono il doppio del valore nominale della quota sociale cui sono connessi restano validi e possono essere ridotti soltanto in applicazione della procedura prescritta nell’articolo 795*c*.
+
+<sup>2</sup> Per il rimanente, le nuove disposizioni si applicano dall’entrata in vigore della presente legge, segnatamente per quanto concerne la richiesta di versamenti suppletivi.
+
+###### G. Ufficio di <br>revisione
+
+###### Art. 7
+
+Le disposizioni della presente legge concernenti l’ufficio di revisione si applicano dal primo esercizio che comincia con l’entrata in vigore della presente legge o successivamente.
+
+###### H. Diritto di voto
+
+###### Art. 8
+
+<sup>1</sup> Le società a garanzia limitata che, prima dell’entrata in vigore della presente legge, hanno determinato il diritto di voto indipendentemente dal valore nominale delle quote sociali non sono tenute ad adeguare le relative disposizioni alle esigenze di cui all’articolo 806.
+
+<sup>2</sup> In caso di emissione di nuove quote sociali, l’articolo 806 capoverso 2, secondo periodo, deve sempre essere rispettato.
+
+###### J. Adeguamento delle <br>maggioranze richieste dallo statuto
+
+###### Art. 9
+
+Se una società a garanzia limitata ha semplicemente riprodotto nello statuto disposizioni del diritto previgente che prevedono maggioranze qualificate per le deliberazioni dell’assemblea dei soci, questa può, entro due anni, decidere a maggioranza assoluta dei voti rappresentati di adeguare tali disposizioni al nuovo diritto.
+
+###### K. Soppressione di azioni e di quote sociali in caso di <br>risanamento
+
+###### Art. 10
+
+Se, prima dell’entrata in vigore della presente legge, il capitale azionario o il capitale sociale è stato ridotto a zero e nuovamente aumentato a fini di risanamento, i diritti societari degli azionisti o dei soci precedenti decadono al momento dell’entrata in vigore della presente legge.
+
+###### L. Diritto esclusivo di usare le ditte iscritte
+
+###### Art. 11
+
+Il diritto esclusivo di valersi delle ditte iscritte nel registro di commercio prima dell’entrata in vigore della presente legge è retto dall’articolo 951 del Codice delle obbligazioni nella versione del 18 dicembre 1936[^art_11-1].
+
+[^art_11-1]: RU 53 189
 
 ##### Disposizioni finali dei titoli ottavo e ottavobis[^disposizioni_finali_dei_titoli_ottavo_e_-1]
 
@@ -15239,9 +15804,9 @@ Art. 25b
 
 ###### Art. 3
 
-La legge federale sull’esecuzione e sul fallimento[^art_3-1] è modificata come segue:
+La legge federale sull’esecuzione e sul fallimento[^art_3-3] è modificata come segue:
 
-Art. 23 cpv. 1 n. 2[^art_3-2]
+Art. 23 cpv. 1 n. 2[^art_3-4]
 
 Abrogato
 
@@ -15257,8 +15822,8 @@ Art. 283 cpv. 1
 
 …
 
-[^art_3-1]: RS 281.1. Le modifiche qui appresso sono inserite nella L menzionata.
-[^art_3-2]: Questo art. ha ora un nuovo testo.
+[^art_3-3]: RS 281.1. Le modifiche qui appresso sono inserite nella L menzionata.
+[^art_3-4]: Questo art. ha ora un nuovo testo.
 
 ###### Art. 4
 
@@ -15375,13 +15940,13 @@ Il Codice civile svizzero[^art_2-5] è modificato come segue:
 
 ###### Art. 3
 
-La legge federale del 2 aprile 1908[^art_3-3] sul contratto d’assicurazione è modificata come segue:
+La legge federale del 2 aprile 1908[^art_3-5] sul contratto d’assicurazione è modificata come segue:
 
 Articolo 87:
 
 …
 
-[^art_3-3]: RS 221.229.1. La modifica qui appresso è inserita nella L menzionata.
+[^art_3-5]: RS 221.229.1. La modifica qui appresso è inserita nella L menzionata.
 
 ###### Modificazione della legge <br>sull’agricoltura
 
@@ -15516,7 +16081,7 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 4 Il Consiglio federale fissa il giorno in cui la presente legge entra in vigore.
 
 [^disposizioni_transitorie_del_titolo_xx-2]: RS 631.0
-[^disposizioni_transitorie_del_titolo_xx-3]: Nuovo testo giusta il n. 2 dell'all. alla L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.0).
+[^disposizioni_transitorie_del_titolo_xx-3]: Nuovo testo giusta il n. 2 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.0).
 
 ##### Disposizioni finali e transitorie dei titoli XXIV a XXXIII[^disposizioni_finali_e_transitorie_dei_ti-1]
 
@@ -15548,10 +16113,11 @@ Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 190
 
 ###### Art. 3
 
-Le società anonime, le società in accomandita per azioni e le società cooperative che abbiano, prima dell’attuazione di questa legge, destinato in modo manifesto beni a creare e sostenere istituzioni di beneficenza[^art_3-4] a favore d’impiegati, di operai o, nel caso della cooperativa, anche di soci, devono, entro cinque anni, porre questi fondi in consonanza alle norme degli articoli 673[^art_3-5] e 862.
+Le società anonime, le società in accomandita per azioni e le società cooperative che abbiano, prima dell’attuazione di questa legge, destinato in modo manifesto beni a creare e sostenere istituzioni di beneficenza[^art_3-6] a favore d’impiegati, di operai o, nel caso della cooperativa, anche di soci, devono, entro cinque anni, porre questi fondi in consonanza alle norme degli articoli 673[^art_3-7] e 862[^art_3-8].
 
-[^art_3-4]: Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393).
-[^art_3-5]: Questo art. ha ora un nuovo testo.
+[^art_3-6]: Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393).
+[^art_3-7]: Questo art. ha ora un nuovo testo.
+[^art_3-8]: Questo art. ha ora un nuovo testo.
 
 ###### Art. 4[^art_4-4]
 
@@ -15635,7 +16201,7 @@ Le disposizioni dell’ordinanza del 20 febbraio 1918[^art_13-2] concernente la 
 [^art_13-2]: [RU 34 249, 35 396, 36 599 933. CS 2 193 in fine, disp. fin. cap. II tit. XXXIV n. 4]
 [^art_13-3]: [RU 51 779, 53 459, 57 1595, 58 978, 62 1105, 63 1348]
 
-###### H. Trasferimento di sede di società estere
+###### H. ...
 
 ###### Art. 14[^art_14-3]
 
@@ -15785,7 +16351,7 @@ Art. 11 lett. b[^art_7-7]
 
 …
 
-Art. 14 cpv. 1 lett. a[^art_7-9] e b
+Art. 14 cpv. 1 lett. a e b[^art_7-9]
 
 …
 
@@ -15810,7 +16376,7 @@ Art. 42 cpv. 1 lett. a[^art_7-13]
 [^art_7-6]: Questa disposizione è ora abrogata.
 [^art_7-7]: Questa disposizione è ora abrogata.
 [^art_7-8]: Questa disposizione ha ora un nuovo testo.
-[^art_7-9]: Questa disposizione è ora abrogata.
+[^art_7-9]: Questa disposizione ha ora un nuovo testo.
 [^art_7-10]: RS 642.21. La modifica qui appresso è inserita nella L menzionata.
 [^art_7-11]: [RU 1978 1837, 1988 414, 1992 288 all. n. 66 2363 all. n. 2, 1993 3204, 1995 1328 all. n. 2 3517 I 12 5679, 2000 2355 all n. 28, 2003 232, 2004 1677 all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3].
 [^art_7-12]: Cpv. 4 ha ora un nuovo testo.

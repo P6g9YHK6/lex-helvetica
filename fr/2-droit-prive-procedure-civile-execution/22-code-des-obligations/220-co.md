@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20070501/fr"
-version_date: "2007-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20080101/fr"
+version_date: "2008-01-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er mai 2007)
+du 30 mars 1911 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2503,9 +2503,9 @@ Lorsque le contrat est conclu pour plus d’une année ou pour une durée indét
 
 ###### Art. 227*i*[^art_227i-1]
 
-Les art. 227*a* à 227*h* sont inapplicables lorsque l’acheteur est inscrit au registre du commerce comme raison sociale ou comme personne autorisée à signer pour une raison individuelle ou une société commerciale ou lorsque la vente se rapporte à des objets qui, par leur nature, sont destinés surtout à une entreprise artisanale ou industrielle ou à un usage professionnel.
+Les art. 227*a* à 227*h* ne sont pas applicables lorsque l’acheteur est inscrit au registre du commerce comme entreprise individuelle ou comme personne autorisée à signer pour une entreprise individuelle ou une société commerciale ou lorsque la vente se rapporte à des objets qui, par leur nature, sont destinés surtout à une entreprise artisanale ou industrielle ou à un usage professionnel.
 
-[^art_227i-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
+[^art_227i-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537). Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### 6. Application de la loi fédérale sur le crédit à la consommation
 
@@ -4601,7 +4601,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 [^art_331e-3]: RS 210
 [^art_331e-4]: RS 831.42
 [^art_331e-5]: Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
-[^art_331e-6]: RS 831.40
+[^art_331e-6]: RS 831.40. Actuellement «art. 30*d,* 30*e,* 30*g* et 83*a*».
 
 ###### 3. Limitations en cas de découvert de l’institution de prévoyance
 
@@ -4631,7 +4631,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 [^art_332a-1]: Abrogé par le ch. II 1 de l’annexe à la loi du 5 oct. 2001 sur les designs (RS 232.12).
 
-##### F. Transfert des rapports de <br>travail
+###### F. Transfert des rapports de travail
 
 ###### 1. Effets
 
@@ -7798,20 +7798,15 @@ La dissolution de la société ne modifie pas les engagements contractés envers
 
 Si la société n’exploite pas une industrie en la forme commerciale, elle n’existe comme société en nom collectif que du moment où elle se fait inscrire sur le registre du commerce.
 
-##### C. Inscription sur le registre <br>du commerce
+##### C. Inscription <br>au registre du commerce
 
-###### I. Lieu et objet
+###### I. Lieu
 
-###### Art. 554
+###### Art. 554[^art_554-1]
 
-<sup>1</sup> L’inscription s’opère sur le registre du lieu où la société a son siège.
+La société doit être inscrite au registre du commerce du lieu où elle a son siège.
 
-<sup>2</sup> Elle doit mentionner:
-
-- 1. le nom, le domicile et la nationalité de chaque associé;
-- 2. la raison sociale et le lieu où la société a son siège;
-- 3. le moment où commence la société;
-- 4. les dispositions qui restreindraient le droit de représenter la société.
+[^art_554-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### II. Représentation
 
@@ -8163,23 +8158,20 @@ L’interruption de la prescription envers la société qui a continué d’exis
 
 Si la société n’exploite pas une industrie en la forme commerciale, elle n’existe comme société en commandite que si elle se fait inscrire sur le registre du commerce.
 
-##### C. Inscription sur le registre <br>du commerce
+##### C. Inscription <br>au registre <br>du commerce
 
-###### I. Lieu et objet
+###### I. Lieu et apports en nature
 
 ###### Art. 596
 
-<sup>1</sup> L’inscription s’opère sur le registre du lieu où la société a son siège.
+<sup>1</sup> La société doit être inscrite au registre du commerce du lieu où elle a son siège.[^art_596-1]
 
-<sup>2</sup> Elle doit mentionner:
-
-- 1. le nom, le domicile et la nationalité de chaque associé ou, s’il s’agit de personnes morales et de sociétés commerciales, la raison sociale et le siège;
-- 2. le montant de la commandite de chaque commanditaire;
-- 3. la raison sociale et le lieu où la société a son siège;
-- 4. le moment où commence la société;
-- 5. les dispositions qui restreindraient le droit des associés indéfiniment responsables de représenter la société.
+<sup>2</sup> …[^art_596-2]
 
 <sup>3</sup> Si la commandite n’est pas ou n’est que partiellement versée en argent comptant, l’apport en nature et la valeur qui lui est attribuée sont expressément déclarés et inscrits sur le registre du commerce.
+
+[^art_596-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_596-2]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### II. Formes <br>à observer
 
@@ -8424,16 +8416,13 @@ Le capital-actions ne peut être inférieur à 100 000 francs.
 
 [^art_624-1]: Abrogés par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757).
 
-##### D. Nombre des actionnaires
+##### D. Actionnaires
 
-###### Art. 625
+###### Art. 625[^art_625-1]
 
-<sup>1</sup> La société comptera, lors de sa fondation, au moins autant d’actionnaires qu’il est nécessaire pour constituer le conseil d’administration[^art_625-1] et la révision[^art_625-2] conformément aux statuts; leur nombre ne peut être inférieur à trois.
+Une société anonyme peut être fondée par une ou plusieurs personnes physiques ou morales ou par d’autres sociétés commerciales.
 
-<sup>2</sup> Lorsque le nombre des actionnaires tombe au-dessous de ce chiffre ou que la société ne possède pas les organes prescrits, le juge peut, à la requête d’un actionnaire ou d’un créancier, prononcer la dissolution, à moins que la société ne rétablisse la situation légale dans un délai convenable. Lorsque l’action est introduite, le juge peut, à la requête d’une partie, ordonner des mesures provisionnelles.
-
-[^art_625-1]: Nouveau terme selon le ch. II 3 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757). Il a été tenu compte de cette modification dans tout le présent texte.
-[^art_625-2]: Nouveau terme selon le ch. II 2 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_625-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ##### E. Statuts
 
@@ -8483,15 +8472,16 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 <sup>1</sup> Si un actionnaire fait un apport en nature, les statuts doivent indiquer l’objet et l’estimation de cet apport, le nom de l’apporteur et les actions qui lui reviennent.[^art_628-1]
 
-<sup>2</sup> Si la société reprend des biens ou envisage la reprise de biens d’un actionnaire ou d’un tiers, les statuts doivent indiquer l’objet de la reprise, le nom de l’aliénateur et la contre-prestation de la société.[^art_628-2]
+<sup>2</sup> Si la société reprend des biens ou envisage la reprise de biens d’un actionnaire ou d’une personne qui lui est proche, les statuts doivent indiquer l’objet de la reprise, le nom de l’aliénateur et la contre-prestation de la société.[^art_628-2]
 
 <sup>3</sup> Si, lors de la constitution de la société, des avantages sont stipulés en faveur des fondateurs ou d’autres personnes, les statuts doivent indiquer le nom des bénéficiaires et déterminer exactement l’étendue et la valeur de ces avantages.
 
-<sup>4</sup> L’assemblée générale peut décider, après dix ans, d’abroger les dispositions statutaires sur les apports en nature ou les reprises de biens.[^art_628-3]
+<sup>4</sup> L’assemblée générale peut décider, après dix ans, d’abroger les dispositions statutaires sur les apports en nature ou les reprises de biens. Les dispositions statutaires sur les reprises de biens peuvent également être abrogées lorsque la société renonce définitivement à opérer de telles reprises.[^art_628-3][^art_628-4]
 
 [^art_628-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-[^art_628-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-[^art_628-3]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_628-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_628-3]: Phrase introduite par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_628-4]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
 ##### F. Fondation
 
@@ -8526,11 +8516,18 @@ Pour être valable, la souscription requiert:
 
 ###### Art. 631[^art_631-1]
 
-<sup>1</sup> L’officier public mentionne dans l’acte constitutif chacune des pièces justificatives et atteste qu’elles ont été soumises aux fondateurs.
+<sup>1</sup> L’officier public mentionne dans l’acte constitutif chacune des pièces justificatives et atteste qu’elles lui ont été soumises, ainsi qu’aux fondateurs.
 
-<sup>2</sup> Les statuts, le rapport de fondation, l’attestation de vérification, les contrats relatifs aux apports en nature et les contrats de reprises de biens existants sont annexés à l’acte constitutif.
+<sup>2</sup> Doivent être annexés à l’acte constitutif:
 
-[^art_631-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+- 1. les statuts;
+- 2. le rapport de fondation;
+- 3. l’attestation de vérification;
+- 4. l’attestation de dépôt des apports en espèces;
+- 5. les contrats relatifs aux apports en nature;
+- 6. les contrats de reprises de biens existants.
+
+[^art_631-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### III. Apports
 
@@ -8597,9 +8594,9 @@ Les fondateurs rendent compte dans un rapport écrit:
 
 ###### Art. 635*a*[^art_635a-1]
 
-Un réviseur vérifie le rapport de fondation et atteste par écrit qu’il est complet et exact.
+Un réviseur agréé vérifie le rapport de fondation et atteste par écrit qu’il est complet et exact.
 
-[^art_635a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_635a-1]: Introduit par le ch. I de la LF du 4 oct. 1991(RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### Art. 636 à 639[^art_636-1]
 
@@ -8607,56 +8604,29 @@ Un réviseur vérifie le rapport de fondation et atteste par écrit qu’il est 
 
 ##### G. Inscription <br>au registre <br>du commerce
 
-###### I. Réquisition
+###### I. Société
 
-###### Art. 640
+###### Art. 640[^art_640-1]
 
-<sup>1</sup> La société est inscrite au registre du commerce du lieu où elle a son siège.[^art_640-1]
+La société doit être inscrite au registre du commerce du lieu où elle a son siège.
 
-<sup>2</sup> La demande d’inscription est signée par les membres du conseil d’administration en présence du fonctionnaire préposé au registre ou lui est remise par écrit et revêtue des signatures dûment légalisées.
+[^art_640-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
-<sup>3</sup> Sont annexés à la demande d’inscription:
-
-- 1. un exemplaire des statuts certifié conforme;
-- 2. l’acte constitutif avec ses annexes;
-- 3. le document qui constate la nomination des membres du conseil d’administration et de l’organe de révision, et indique leur domicile ou leur siège et, pour les premiers, leur nationalité.[^art_640-2]
-
-<sup>4</sup> Le nom de personnes chargées de représenter la société est communiqué au préposé. Lorsqu’elles ont été désignées par le conseil d’administration, le procès-verbal des délibérations est produit dans son texte original ou en copie certifiée conforme.
-
-[^art_640-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-[^art_640-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-
-###### II. Objet <br>de l’inscription
+###### II. Succursales
 
 ###### Art. 641[^art_641-1]
 
-Sont inscrits au registre du commerce:
+Les succursales doivent être inscrites au registre du commerce du lieu où elles sont situées.
 
-- 1. la date des statuts;
-- 2. la raison sociale et le siège de la société;
-- 3. le but de la société, ainsi que sa durée si les statuts contiennent des dispositions sur ce point;
-- 4. le montant du capital-actions et des apports effectués;
-- 5. le nombre, la valeur nominale et l’espèce des actions, les restrictions de la transmissibilité ainsi que les privilèges attachés à certaines catégories d’entre elles;
-- 6. l’objet de l’apport en nature et les actions émises en échange, l’objet de la reprise de biens et la contre-prestation de la société, ainsi que le contenu et la valeur des avantages particuliers;
-- 7. le nombre des bons de jouissance avec l’indication du contenu des droits qui leur sont attachés;
-- 8. le mode de représentation de la société;
-- 9. le nom des membres du conseil d’administration et des personnes autorisées à représenter la société, avec l’indication de leur domicile et de leur nationalité;
-- 10. le nom ou la raison sociale des réviseurs avec l’indication de leur domicile, de leur siège ou d’une succursale inscrite au registre du commerce;
-- 11. la forme à observer pour les publications de la société, ainsi que pour les communications des membres du conseil d’administration aux actionnaires si les statuts prévoient une forme spéciale.
+[^art_641-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
-[^art_641-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### III. Apports en nature, reprises de biens et avantages particuliers
 
-###### III. Succursales
+###### Art. 642[^art_642-1]
 
-###### Art. 642
+L’objet des apports en nature et les actions émises en échange, l’objet de la reprise de biens et la contre-prestation de la société ainsi que le contenu et la valeur des avantages particuliers doivent être inscrits au registre du commerce.
 
-<sup>1</sup> Les succursales sont inscrites sur le registre du commerce du lieu où elles ont leur siège, avec référence à l’inscription de l’établissement principal.
-
-<sup>2</sup> La demande d’inscription est faite par les membres du conseil d’administration chargés de représenter la société
-
-<sup>3</sup> …[^art_642-1]
-
-[^art_642-1]: Abrogé par le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+[^art_642-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ##### H. Acquisition de la personnalité
 
@@ -8668,9 +8638,11 @@ Sont inscrits au registre du commerce:
 
 <sup>2</sup> La personnalité est acquise de par l’inscription, même si les conditions de celle-ci n’étaient pas remplies.
 
-<sup>3</sup> Toutefois, lorsque les intérêts de créanciers ou d’actionnaires sont gravement menacés ou compromis par le fait que des dispositions légales ou statutaires ont été violées lors de la fondation, le juge peut, à la requête d’un de ces créanciers ou actionnaires, prononcer la dissolution de la société. Lorsque l’action est introduite, le juge peut aussi, à la requête d’une partie, ordonner des mesures provisionnelles.
+<sup>3</sup> Toutefois, lorsque les intérêts de créanciers ou d’actionnaires sont gravement menacés ou compromis par le fait que des dispositions légales ou statutaires ont été violées lors de la fondation, le juge peut, à la requête d’un de ces créanciers ou actionnaires, prononcer la dissolution de la société. ...[^art_643-1]
 
 <sup>4</sup> L’action s’éteint si elle n’est pas introduite au plus tard trois mois dès la publication dans la *Feuille officielle suisse du commerce.*
+
+[^art_643-1]: Phrase abrogée par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet audepuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### II. Actions <br>émises avant l’inscription
 
@@ -8694,15 +8666,11 @@ Sont inscrits au registre du commerce:
 
 ##### J. Modification des statuts
 
-###### Art. 647
+###### Art. 647[^art_647-1]
 
-<sup>1</sup> Toute décision de l’assemblée générale ou du conseil d’administration qui modifie les statuts doit faire l’objet d’un acte authentique.[^art_647-1]
+Toute décision de l’assemblée générale ou du conseil d’administration modifiant les statuts doit faire l’objet d’un acte authentique et être inscrite au registre du commerce.
 
-<sup>2</sup> La décision est communiquée par le conseil d’administration au bureau du registre du commerce pour être inscrite sur la foi des pièces correspondantes.
-
-<sup>3</sup> L’inscription est immédiatement suivie d’effet, même à l’égard des tiers.
-
-[^art_647-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_647-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### Art. 648 et 649[^art_648-1]
 
@@ -8790,7 +8758,10 @@ Sont inscrits au registre du commerce:
 
 <sup>2</sup> Est public tout appel de souscriptions qui ne s’adresse pas à un cercle limité de personnes.
 
+<sup>3</sup> Si la société ne dispose pas d’un organe de révision, le conseil d’administration fait établir un rapport de révision par un réviseur agréé et rend compte du résultat de la révision dans le prospectus d’émission.[^art_652a-2]
+
 [^art_652a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_652a-2]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### c. Droit de souscription <br>préférentiel
 
@@ -8818,9 +8789,10 @@ Sauf disposition contraire de la loi, les règles sur la fondation s’appliquen
 
 <sup>1</sup> Le capital-actions peut aussi être augmenté par la conversion de fonds propres dont la société peut librement disposer.
 
-<sup>2</sup> La preuve que le montant de l’augmentation est couvert est apportée au moyen des comptes annuels, dans la version approuvée par les actionnaires, ou, si la date de clôture de ceux-ci est antérieure à six mois, au moyen d’un bilan intermédiaire vérifié.
+<sup>2</sup> La preuve que le montant de l’augmentation est couvert est apportée au moyen des comptes annuels, dans la version approuvée par les actionnaires, et du rapport de révision établi par un réviseur agréé. Si la date de clôture des comptes est antérieure à six mois, un bilan intermédiaire vérifié est nécessaire.[^art_652d-2]
 
 [^art_652d-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_652d-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### f. Rapport <br>d’augmentation
 
@@ -8829,7 +8801,7 @@ Sauf disposition contraire de la loi, les règles sur la fondation s’appliquen
 Le conseil d’administration rend compte dans un rapport écrit:
 
 - 1. de la nature et de l’état des apports en nature ou des reprises de biens et du bien-fondé de leur évaluation;
-- 2. de l’existence de la dette et de la réalisation des conditions nécessaires a sa compensation;
+- 2. de l’existence de la dette et de la réalisation des conditions nécessaires à sa compensation;
 - 3. de la libre disponibilité des fonds propres convertis;
 - 4. de l’application de la décision de l’assemblée générale, en particulier quant à la limitation ou à la suppression du droit de souscription préférentiel et quant au sort des droits de souscription préférentiels non exercés ou supprimés;
 - 5. des motifs et du bien-fondé des avantages particuliers accordés à certains actionnaires ou à d’autres personnes.
@@ -8840,11 +8812,12 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 ###### Art. 652*f*[^art_652f-1]
 
-<sup>1</sup> L’organe de révision vérifie le rapport d’augmentation et atteste par écrit qu’il est complet et exact.
+<sup>1</sup> Un réviseur agréé vérifie le rapport d’augmentation et atteste par écrit qu’il est complet et exact.[^art_652f-2]
 
 <sup>2</sup> Il n’est pas nécessaire d’établir d’attestation de vérification lorsque l’apport au nouveau capital-actions est fourni en espèces, que le capital-actions n’est pas augmenté en vue d’une reprise de biens et que les droits de souscription préférentiels ne sont ni limités ni supprimés.
 
 [^art_652f-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_652f-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### h. Modification des statuts <br>et constatations
 
@@ -8962,11 +8935,12 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 ###### Art. 653*f*[^art_653f-1]
 
-<sup>1</sup> A la fin de chaque exercice ou plus tôt si le conseil d’administration le requiert, un réviseur particulièrement qualifié vérifie si les actions nouvelles ont été émises conformément à la loi, aux statuts et, le cas échéant, au prospectus d’émission.
+<sup>1</sup> A la fin de chaque exercice ou plus tôt si le conseil d’administration le requiert, un expert-réviseur agréé vérifie si les actions nouvelles ont été émises conformément à la loi, aux statuts et, le cas échéant, au prospectus d’émission.[^art_653f-2]
 
 <sup>2</sup> Il l’atteste par écrit.
 
 [^art_653f-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_653f-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### c. Adaptation des statuts
 
@@ -8990,11 +8964,11 @@ Dans les trois mois qui suivent la clôture de l’exercice, le conseil d’admi
 
 ###### Art. 653*i*[^art_653i-1]
 
-<sup>1</sup> Après qu’un réviseur particulièrement qualifié a constaté par écrit l’extinction des droits de conversion ou d’option, les dispositions statutaires relatives à l’augmentation conditionnelle du capital doivent être supprimées par le conseil d’administration.
+<sup>1</sup> Après qu’un expert-réviseur agréé a constaté, dans un rapport de révision, l’extinction des droits de conversion ou d’option, les dispositions statutaires relatives à l’augmentation conditionnelle du capital doivent être supprimées par le conseil d’administration.
 
-<sup>2</sup> L’officier public constate dans l’acte authentique que le rapport du réviseur contient les indications exigées.
+<sup>2</sup> L’officier public constate dans l’acte authentique que le rapport de révision contient les indications exigées.
 
-[^art_653i-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_653i-1]: Introduit par le ch. I de la LF du 4 oct. 1991(RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### III. Actions privilégiées
 
@@ -9020,7 +8994,7 @@ Dans les trois mois qui suivent la clôture de l’exercice, le conseil d’admi
 
 <sup>2</sup> Les avantages peuvent s’étendre notamment aux dividendes, avec ou sans droit aux dividendes supplémentaires, à la part de liquidation et au droit préférentiel de souscription en cas d’émissions futures.
 
-##### L. Bons <br>e participation
+##### L. Bons <br>de participation
 
 ###### I. Définition; <br>dispositions applicables
 
@@ -9186,7 +9160,7 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 Sauf disposition contraire des statuts, les parts de bénéfice et de liquidation sont calculées en proportion des versements opérés au capital-actions.
 
-##### B. Rapport <br>annuel
+##### B. Rapport de gestion
 
 ###### I. En général
 
@@ -9268,9 +9242,14 @@ L’annexe contient les informations suivantes:
 - 9. des indications sur l’objet et le montant des réévaluations;
 - 10. des indications sur l’acquisition, l’aliénation et le nombre des actions propres que détient la société, y compris de celles qui sont détenues par une autre société dans laquelle la première a une participation majoritaire; sont également mentionnées les conditions auxquelles la société a acquis ou aliéné ses propres actions;
 - 11. le montant de l’augmentation autorisée et de l’augmentation conditionnelle du capital;
-- 12. les autres indications prévues par la loi.
+- 12. [^art_663b-2] des indications sur la réalisation d’une évaluation du risque;
+- 13. [^art_663b-3] le cas échéant, les motifs qui ont conduit à la démission de l’organe de révision;
+- 14. [^art_663b-4] les autres indications prévues par la loi.
 
 [^art_663b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_663b-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_663b-3]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_663b-4]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### 2. Indications supplémentaires <br>pour les sociétés <br>dont les actions sont cotées en bourse
 
@@ -9346,20 +9325,25 @@ L’annexe contient les informations suivantes:
 
 <sup>1</sup> La société qui, par la détention de la majorité des voix ou d’une autre manière, réunit avec elle sous une direction unique une ou plusieurs sociétés (groupe de sociétés) doit établir des comptes annuels consolidés (comptes de groupe).
 
-<sup>2</sup> La société est libérée de l’obligation de dresser un compte consolidé si, pendant deux exercices consécutifs, deux des grandeurs suivantes ne sont pas dépassées par la société mère et ses filiales:
+<sup>2</sup> La société est libérée de l’obligation de dresser des comptes de groupe si, au cours de deux exercices successifs, deux des valeurs suivantes ne sont pas dépassées par la société mère et ses filiales:[^art_663e-2]
 
 - 1. total du bilan de 10 millions de francs;
 - 2. chiffre d’affaires de 20 millions de francs;
-- 3. moyenne annuelle de 200 travailleurs.
+- 3. [^art_663e-3] 200 emplois à plein temps en moyenne annuelle.
 
-<sup>3</sup> Le compte de groupe reste cependant obligatoire si:
+<sup>3</sup> Les comptes de groupe restent cependant obligatoires si:[^art_663e-4]
 
-- 1. la société est débitrice d’un emprunt par obligations;
-- 2. les actions de la société sont cotées en bourse;
+- 1. [^art_663e-5] la société a des titres de participations cotés en bourse;
+- 2. [^art_663e-6] la société est débitrice d’un emprunt par obligations;
 - 3. des actionnaires qui représentent 10 % au moins du capital-actions l’exigent ou si
 - 4. cela est nécessaire pour révéler aussi exactement que possible l’état du patrimoine et les résultats de la société.
 
 [^art_663e-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1993 (RO 1992 733 785; FF 1983 II 757).
+[^art_663e-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_663e-3]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_663e-4]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_663e-5]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_663e-6]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### 2. Filiale mère
 
@@ -9467,9 +9451,10 @@ L’actif immobilisé peut être évalué au plus à son prix d’acquisition ou
 
 <sup>1</sup> Si la moitié du capital-actions et des réserves légales n’est plus couverte par suite d’une perte résultant du bilan, les immeubles ou les participations dont la valeur réelle dépasse le prix d’acquisition ou le coût de revient peuvent être réévalués au plus jusqu’à concurrence de cette valeur afin d’équilibrer le bilan déficitaire. Le montant de la réévaluation doit figurer séparément au bilan comme réserve de réévaluation.
 
-<sup>2</sup> La réévaluation ne peut intervenir que si l’organe de révision atteste par écrit à l’intention de l’assemblée générale que les conditions légales sont remplies.
+<sup>2</sup> La réévaluation ne peut intervenir que si un réviseur agréé atteste par écrit à l’intention de l’assemblée générale que les conditions légales sont remplies.[^art_670-2]
 
 [^art_670-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_670-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ##### C. Réserves
 
@@ -9621,9 +9606,11 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 <sup>1</sup> Les actionnaires qui ne libèrent pas leurs actions en temps utile doivent des intérêts moratoires.
 
-<sup>2</sup> Le conseil d’administration peut déclarer en outre qu’ils sont déchus des droits résultant de leur souscription et que leurs versements sont acquis à la société, et émettre des actions nouvelles en lieu et place de celles qui ont été ainsi annulées. Si les titres déjà émis ne sont pas restitués, l’annulation sera publiée dans la *Feuille offi**cielle suisse du commerce* et, au surplus, en la forme prévue par les statuts.
+<sup>2</sup> Le conseil d’administration[^art_681-1] peut déclarer en outre qu’ils sont déchus des droits résultant de leur souscription et que leurs versements sont acquis à la société, et émettre des actions nouvelles en lieu et place de celles qui ont été ainsi annulées. Si les titres déjà émis ne sont pas restitués, l’annulation sera publiée dans la *Feuille offi**cielle suisse du commerce* et, au surplus, en la forme prévue par les statuts.
 
 <sup>3</sup> Les statuts peuvent aussi frapper d’une peine conventionnelle les actionnaires en demeure.
+
+[^art_681-1]: Nouveau terme selon le ch. II 3 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757). Il a été tenu compte de cette modification dans tout le présent texte.
 
 ###### 2. Appels <br>de versements
 
@@ -9933,7 +9920,9 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 <sup>1</sup> Les personnes qui ont coopéré d’une manière quelconque à la gestion des affaires sociales ne peuvent prendre part aux décisions qui donnent ou refusent décharge au conseil d’administration.
 
-<sup>2</sup> Cette défense ne s’applique pas aux réviseurs.
+<sup>2</sup> …[^art_695-1]
+
+[^art_695-1]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### IV. Droits de contrôle <br>des actionnaires
 
@@ -10066,16 +10055,17 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 <sup>1</sup> L’assemblée générale des actionnaires est le pouvoir suprême de la société.
 
-<sup>2</sup> Elle a le droit inaliénable:
+<sup>2</sup> Elle a le droit intransmissible:[^art_698-1]
 
 - 1. d’adopter et de modifier les statuts;
 - 2. de nommer les membres du conseil d’administration et de l’organe de révision;
 - 3. d’approuver le rapport annuel et les comptes de groupe;
 - 4. d’approuver les comptes annuels et de déterminer l’emploi du bénéfice résultant du bilan, en particulier de fixer le dividende et les tantièmes;
 - 5. de donner décharge aux membres du conseil d’administration;
-- 6. de prendre toutes les décisions qui lui sont réservées par la loi ou les statuts.[^art_698-1]
+- 6. de prendre toutes les décisions qui lui sont réservées par la loi ou les statuts.[^art_698-2]
 
-[^art_698-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_698-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_698-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
 ###### II. Convocation et inscription <br>à l’ordre du jour
 
@@ -10083,15 +10073,16 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 ###### Art. 699
 
-<sup>1</sup> L’assemblée générale est convoquée par le conseil d’administration et, au besoin, par les réviseurs. Les liquidateurs et les représentants des obligataires ont également le droit de la convoquer.
+<sup>1</sup> L’assemblée générale est convoquée par le conseil d’administration et, au besoin, par les réviseurs[^art_699-1]. Les liquidateurs et les représentants des obligataires ont également le droit de la convoquer.
 
 <sup>2</sup> L’assemblée générale ordinaire a lieu chaque année dans les six mois qui suivent la clôture de l’exercice; des assemblées générales extraordinaires sont convoquées aussi souvent qu’il est nécessaire.
 
-<sup>3</sup> Un ou plusieurs actionnaires représentant ensemble 10 % au moins du capital-actions peuvent aussi requérir la convocation de l’assemblée générale. Des actionnaires qui représentent des actions totalisant une valeur nominale de 1 million de francs peuvent requérir l’inscription d’un objet à l’ordre du jour. La convocation et l’inscription d’un objet à l’ordre du jour doivent être requises par écrit en indiquant les objets de discussion et les propositions.[^art_699-1]
+<sup>3</sup> Un ou plusieurs actionnaires représentant ensemble 10 % au moins du capital-actions peuvent aussi requérir la convocation de l’assemblée générale. Des actionnaires qui représentent des actions totalisant une valeur nominale de 1 million de francs peuvent requérir l’inscription d’un objet à l’ordre du jour. La convocation et l’inscription d’un objet à l’ordre du jour doivent être requises par écrit en indiquant les objets de discussion et les propositions.[^art_699-2]
 
 <sup>4</sup> Si le conseil d’administration ne donne pas suite à cette requête dans un délai convenable, la convocation est ordonnée par le juge, à la demande des requérants.
 
-[^art_699-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_699-1]: Nouveau terme selon le ch. II 3 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_699-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
 ###### 2. Mode <br>de convocation
 
@@ -10101,11 +10092,12 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 <sup>2</sup> Sont mentionnés dans la convocation de l’assemblée générale les objets portés à l’ordre du jour, ainsi que les propositions du conseil d’administration et des actionnaires qui ont demandé la convocation de l’assemblée ou l’inscription d’un objet à l’ordre du jour.
 
-<sup>3</sup> Aucune décision ne peut être prise sur des objets qui n’ont pas été dûment portés à l’ordre du jour, à l’exception des propositions de convoquer une assemblée générale extraordinaire ou d’instituer un contrôle spécial.
+<sup>3</sup> Aucune décision ne peut être prise sur des objets qui n’ont pas été dûment portés à l’ordre du jour, à l’exception des propositions déposées par un actionnaire dans le but de convoquer une assemblée générale extraordinaire, d’instituer un contrôle spécial ou d’élire un organe de révision.[^art_700-2]
 
 <sup>4</sup> Il n’est pas nécessaire d’annoncer à l’avance les propositions entrant dans le cadre des objets portés à l’ordre du jour ni les délibérations qui ne doivent pas être suivies d’un vote.
 
 [^art_700-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_700-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### 3. Réunion <br>de tous <br>les actionnaires
 
@@ -10132,7 +10124,15 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 [^art_702-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### IV. Décisions <br>et élections
+###### IV. Participation des membres du conseil <br>d’administration
+
+###### Art. 702*a*[^art_702a-1]
+
+Les membres du conseil d’administration ont le droit de prendre part à l’assemblée générale. Ils peuvent faire des propositions.
+
+[^art_702a-1]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+###### V. Décisions <br>et élections
 
 ###### 1. En général
 
@@ -10153,16 +10153,16 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 - 5. l’augmentation du capital-actions au moyen des fonds propres, contre apport en nature ou en vue d’une reprise de biens et l’octroi d’avantages particuliers;
 - 6. la limitation ou la suppression du droit de souscription préférentiel;
 - 7. le transfert du siège de la société;
-- 8. ...[^art_704-2]
+- 8. [^art_704-2] la dissolution de la société.
 
 <sup>2</sup> Les dispositions statutaires qui prévoient pour la prise de certaines décisions une plus forte majorité que celle prévue par la loi ne peuvent être adoptées qu’à la majorité prévue.
 
 <sup>3</sup> Les titulaires d’actions nominatives qui n’ont pas adhéré à une décision ayant pour objet la transformation du but social ou l’introduction d’actions à droit de vote privilégié ne sont pas liés par les restrictions statutaires de la transmissibilité des actions pendant un délai de six mois à compter de la publication de cette décision dans la *Feuille officielle suisse du commerce.*
 
 [^art_704-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-[^art_704-2]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
+[^art_704-2]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion (RS 221.301). Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
-###### V. Droit de <br>révoquer les membres du conseil <br>d’administration et de l’organe <br>de révision
+###### VI. Droit de révoquer le <br>conseil d’administration et l’organe de révision
 
 ###### Art. 705
 
@@ -10170,7 +10170,7 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 
 <sup>2</sup> Demeure réservée l’action en dommages-intérêts des personnes révoquées.
 
-###### VI. Droit <br>d’attaquer les décisions de <br>l’assemblée générale
+###### VII. Droit d’attaquer les décisions de l’assemblée générale
 
 ###### 1. Qualité pour agir et motifs
 
@@ -10204,7 +10204,7 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 
 [^art_706a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### VII. Nullité
+###### VIII. Nullité
 
 ###### Art. 706*b*[^art_706b-1]
 
@@ -10226,27 +10226,20 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 ###### Art. 707
 
-<sup>1</sup> Le conseil d’administration de la société se compose d’un ou de plusieurs membres, qui doivent être actionnaires.
+<sup>1</sup> Le conseil d’administration de la société se compose d’un ou de plusieurs membres.[^art_707-1]
 
-<sup>2</sup> Si d’autres personnes y sont appelées, elles ne peuvent entrer en fonctions qu’après être devenues actionnaires.
+<sup>2</sup> …[^art_707-2]
 
 <sup>3</sup> Lorsqu’une personne morale ou une société commerciale est membre de la société, elle ne peut avoir la qualité de membre du conseil d’administration, mais ses représentants sont éligibles en son lieu et place.
 
-###### 2. Nationalité <br>et domicile
+[^art_707-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_707-2]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### Art. 708[^art_708-1]
 
-<sup>1</sup> La majorité des membres du conseil d’administration doivent être de nationalité suisse et avoir leur domicile en Suisse. Le Conseil fédéral peut toutefois déroger à cette règle en faveur des sociétés dont l’activité principale consiste à prendre des participations dans d’autres entreprises (sociétés holding), si la plupart de ces entreprises sont à l’étranger.
+[^art_708-1]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
-<sup>2</sup> L’un au moins des membres du conseil d’administration qui ont qualité pour représenter la société doit être domicilié en Suisse.
-
-<sup>3</sup> Lorsqu’une seule personne est chargée de l’administration, elle doit être de nationalité suisse et avoir son domicile en Suisse.
-
-<sup>4</sup> Lorsque ces règles ne sont plus observées, le préposé au registre du commerce impartit à la société un délai pour régulariser sa situation; si elle ne respecte pas ce délai, elle est déclarée dissoute d’office.
-
-[^art_708-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-
-###### 3. Représentation de <br>catégories et de groupes d’actionnaires
+###### 2. Représentation de catégories et de groupes d’actionnaires
 
 ###### Art. 709[^art_709-1]
 
@@ -10256,7 +10249,7 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 [^art_709-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### 4. Durée des fonctions
+###### 3. Durée des fonctions
 
 ###### Art. 710[^art_710-1]
 
@@ -10266,15 +10259,9 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 [^art_710-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### 5. Radiation <br>d’un membre <br>du conseil <br>d’administration
-
 ###### Art. 711[^art_711-1]
 
-<sup>1</sup> La société requiert sans retard du préposé au registre du commerce la radiation d’un membre du conseil d’administration.
-
-<sup>2</sup> Si cette réquisition n’intervient pas dans les 30 jours, le membre du conseil d’administration sortant peut demander lui-même sa radiation.
-
-[^art_711-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_711-1]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### II. Organisation
 
@@ -10399,7 +10386,10 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 
 <sup>3</sup> Un membre du conseil d’administration au moins doit avoir qualité pour représenter la société.
 
+<sup>4</sup> La société doit pouvoir être représentée par une personne domiciliée en Suisse. Un membre du conseil d’administration ou un directeur doit satisfaire à cette exigence.[^art_718-2]
+
 [^art_718-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_718-2]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### 2. Etendue <br>et limitation
 
@@ -10411,19 +10401,27 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 
 [^art_718a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### 3. Signature
+###### 3. Contrat entre la société et son représentant
+
+###### Art. 718*b*[^art_718b-1]
+
+Si la société est représentée par la personne avec laquelle elle conclut un contrat, celui-ci doit être passé en la forme écrite. Cette exigence ne s’applique pas aux opérations courantes pour lesquelles la prestation de la société ne dépasse pas 1000 francs.
+
+[^art_718b-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+###### 4. Signature
 
 ###### Art. 719
 
 Les personnes autorisées à représenter la société signent en ajoutant leur signature personnelle à la raison sociale.
 
-###### 4. Inscription
+###### 5. Inscription
 
 ###### Art. 720
 
 Le conseil d’administration est tenu de communiquer au préposé au registre du commerce, en vue de leur inscription, les noms des personnes qui ont le droit de représenter la société, en produisant la copie certifiée conforme du document qui leur confère ce droit. Elles apposent leur signature en présence du fonctionnaire préposé au registre ou la lui remettent dûment légalisée.
 
-###### 5. Fondés <br>de procuration <br>et mandataires commerciaux
+###### 6. Fondés <br>de procuration <br>et mandataires commerciaux
 
 ###### Art. 721[^art_721-1]
 
@@ -10451,9 +10449,13 @@ La société répond des actes illicites commis dans la gestion de ses affaires 
 
 <sup>1</sup> S’il ressort du dernier bilan annuel que la moitié du capital-actions et des réserves légales n’est plus couverte, le conseil d’administration convoque immédiatement une assemblée générale et lui propose des mesures d’assainissement.
 
-<sup>2</sup> S’il existe des raisons sérieuses d’admettre que la société est surendettée, un bilan intermédiaire est dressé et soumis à la vérification de l’organe de révision. S’il résulte de ce bilan que les dettes sociales ne sont couvertes ni lorsque les biens sont estimés à leur valeur d’exploitation, ni lorsqu’ils le sont à leur valeur de liquidation, le conseil d’administration en avise le juge, à moins que des créanciers de la société n’acceptent que leur créance soit placée à un rang inférieur à celui de toutes les autres créances de la société dans la mesure de cette insuffisance de l’actif.
+<sup>2</sup> S’il existe des raisons sérieuses d’admettre que la société est surendettée, un bilan intermédiaire est dressé et soumis à la vérification d’un réviseur agréé.[^art_725-2] S’il résulte de ce bilan que les dettes sociales ne sont couvertes ni lorsque les biens sont estimés à leur valeur d’exploitation, ni lorsqu’ils le sont à leur valeur de liquidation, le conseil d’administration en avise le juge, à moins que des créanciers de la société n’acceptent que leur créance soit placée à un rang inférieur à celui de toutes les autres créances de la société dans la mesure de cette insuffisance de l’actif.
+
+<sup>3</sup> Si la société ne dispose pas d’un organe de révision, il appartient au réviseur agréé de procéder aux avis obligatoires qui incombent à l’organe de révision chargé du contrôle restreint.[^art_725-3]
 
 [^art_725-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_725-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_725-3]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### 2. Ouverture <br>ou ajournement de la faillite
 
@@ -10477,181 +10479,258 @@ La société répond des actes illicites commis dans la gestion de ses affaires 
 
 <sup>3</sup> Demeure réservée l’action en dommages-intérêts des personnes révoquées ou suspendues dans l’exercice de leurs fonctions.
 
-##### C. Organe de révision[^c_organe_de_révision-1]
+##### C.[^c_organe_de_révision-1] Organe de révision
 
-[^c_organe_de_révision-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^c_organe_de_révision-1]: Nouvelle teneur selon le ch. I 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
-###### I. Election
+###### I. Obligation <br>de révision
 
-###### 1. En général
+###### 1. Contrôle <br>ordinaire
 
-###### Art. 727[^art_727-1]
+###### Art. 727
 
-<sup>1</sup> L’assemblée générale élit un ou plusieurs réviseurs. Elle peut désigner des suppléants.
+<sup>1</sup> Les sociétés suivantes sont tenues de soumettre leurs comptes annuels et, le cas échéant, leurs comptes de groupe au contrôle ordinaire d’un organe de révision:
 
-<sup>2</sup> L’un au moins des réviseurs doit avoir en Suisse son domicile, son siège ou une succursale inscrite au registre du commerce.
+- 1. les sociétés ouvertes au public, soit les sociétés:
+  - a. qui ont des titres de participation cotés en bourse,
+  - b. qui sont débitrices d’un emprunt par obligations,
+  - c. dont les actifs ou le chiffre d’affaires représentent 20 % au moins des actifs ou du chiffre d’affaires des comptes de groupe d’une société au sens des let. a et b;
+- 2. les sociétés qui, au cours de deux exercices successifs, dépassent deux des valeurs suivantes:
+  - a. total du bilan: 10 millions de francs,
+  - b. chiffre d’affaires: 20 millions de francs,
+  - c. effectif: 50 emplois à plein temps en moyenne annuelle;
+- 3. les sociétés qui ont l’obligation d’établir des comptes de groupe.
 
-[^art_727-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+<sup>2</sup> Un contrôle ordinaire des comptes est également requis lorsque des actionnaires représentant ensemble au moins 10 % du capital-actions l’exigent.
 
-###### 2. Qualifications
+<sup>3</sup> Lorsque la loi n’exige pas un contrôle ordinaire des comptes annuels, ce contrôle peut être prévu par les statuts ou décidé par l’assemblée générale.
 
-###### a. En général
+###### 2. Contrôle restreint
 
-###### Art. 727*a*[^art_727a-1]
+###### Art. 727*a*
 
-Les réviseurs doivent avoir les qualifications nécessaires à l’accomplissement de leur tâche auprès de la société soumise à révision.
+<sup>1</sup> Lorsque les conditions d’un contrôle ordinaire ne sont pas remplies, la société soumet ses comptes annuels au contrôle restreint d’un organe de révision.
 
-[^art_727a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+<sup>2</sup> Moyennant le consentement de l’ensemble des actionnaires, la société peut renoncer au contrôle restreint lorsque son effectif ne dépasse pas dix emplois à plein temps en moyenne annuelle.
 
-###### b. Qualifications particulières
+<sup>3</sup> Le conseil d’administration peut requérir par écrit le consentement des actionnaires. Il peut fixer un délai de réponse de 20 jours au moins et leur indiquer qu’un défaut de réponse équivaut à un consentement.
 
-###### Art. 727*b*[^art_727b-1]
+<sup>4</sup> Lorsque les actionnaires ont renoncé au contrôle restreint, cette renonciation est également valable les années qui suivent. Chaque actionnaire a toutefois le droit d’exiger un contrôle restreint au plus tard dix jours avant l’assemblée générale. Celle-ci doit alors élire l’organe de révision.
 
-<sup>1</sup> Les réviseurs doivent posséder des qualifications professionnelles particulières lorsque:
+<sup>5</sup> Au besoin, le conseil d’administration procède à l’adaptation des statuts et requiert que l’organe de révision soit radié du registre du commerce.
 
-- 1. la société est débitrice d’un emprunt par obligations;
-- 2. les actions de la société sont cotées en bourse, ou négociées avant bourse, ou
-- 3. deux des grandeurs suivantes sont dépassées pendant deux exercices consécutifs:
-  - a. total du bilan de 20 millions de francs;
-  - b. chiffre d’affaires de 40 millions de francs;
-  - c. moyenne annuelle de 200 travailleurs.
+###### II. Exigences auxquelles les organes de révision doivent satisfaire
 
-<sup>2</sup> Le Conseil fédéral définit les qualifications exigées des réviseurs.
+###### 1. Pour un contrôle <br>ordinaire
 
-[^art_727b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### Art. 727*b*
 
-###### 3. Indépendance
+<sup>1</sup> Les sociétés ouvertes au public désignent comme organe de révision une entreprise de révision soumise à la surveillance de l’Etat conformément à la loi du 16 décembre 2005 sur la surveillance de la révision[^art_727b-1]. Elles doivent également charger une entreprise de révision soumise à la surveillance de l’Etat de réaliser les contrôles qui, selon la loi, doivent être effectués par un réviseur agréé ou par un expert-réviseur agréé.
 
-###### Art. 727*c*[^art_727c-1]
+<sup>2</sup> Les autres sociétés tenues à un contrôle ordinaire désignent comme organe de révision un expert-réviseur agréé au sens de la loi du 16 décembre 2005 sur la surveillance de la révision. Elles doivent également charger un expert-réviseur agréé de réaliser les contrôles qui, selon la loi, doivent être effectués par un réviseur agréé.
 
-<sup>1</sup> Les réviseurs doivent être indépendants du conseil d’administration et d’un éventuel actionnaire disposant de la majorité des voix. Ils ne peuvent en particulier être au service de la société soumise à révision ni exécuter pour elle des travaux incompatibles avec leur mandat de vérification. Ils ne peuvent pas accepter des avantages particuliers.[^art_727c-2]
+[^art_727b-1]: RS 221.302
 
-<sup>2</sup> Ils doivent aussi être indépendants des sociétés qui appartiennent au même groupe de sociétés, si un actionnaire ou un créancier l’exige.
+###### 2. Pour un contrôle <br>restreint
 
-[^art_727c-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-[^art_727c-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301).
+###### Art. 727*c*
 
-###### 4. Election <br>d’une société commerciale <br>ou coopérative
+Les sociétés tenues à un contrôle restreint désignent comme organe de révision un réviseur agréé au sens de la loi du 16 décembre 2005 sur la surveillance de la révision[^art_727c-1].
 
-###### Art. 727*d*[^art_727d-1]
+[^art_727c-1]: RS 221.302
 
-<sup>1</sup> Les sociétés commerciales ou coopératives sont aussi éligibles à l’organe de révision.
+###### III. Contrôle ordinaire
 
-<sup>2</sup> Elles veillent à ce que les personnes qui dirigent la vérification remplissent les exigences de qualification.
+###### 1. Indépendance de l’organe de révision
 
-<sup>3</sup> L’exigence d’indépendance vaut aussi bien pour elles-mêmes que pour toutes les personnes qui procèdent à la vérification.
+###### Art. 728
 
-[^art_727d-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+<sup>1</sup> L’organe de révision doit être indépendant et former son appréciation en toute objectivité. Son indépendance ne doit être ni restreinte dans les faits, ni en apparence.
 
-###### II. Durée de fonction, <br>démission, révocation et radiation du registre du <br>commerce
+<sup>2</sup> L’indépendance de l’organe de révision est, en particulier, incompatible avec:
 
-###### Art. 727*e*[^art_727e-1]
+- 1. l’appartenance au conseil d’administration, d’autres fonctions décisionnelles au sein de la société ou des rapports de travail avec elle;
+- 2. une participation directe ou une participation indirecte importante au capital-actions ou encore une dette ou une créance importantes à l’égard de la société;
+- 3. une relation étroite entre la personne qui dirige la révision et l’un des membres du conseil d’administration, une autre personne ayant des fonctions décisionnelles ou un actionnaire important;
+- 4. la collaboration à la tenue de la comptabilité ainsi que la fourniture d’autres prestations qui entraînent le risque de devoir contrôler son propre travail en tant qu’organe de révision;
+- 5. l’acceptation d’un mandat qui entraîne une dépendance économique;
+- 6. la conclusion d’un contrat à des conditions non conformes aux règles du marché ou d’un contrat par lequel l’organe de révision acquiert un intérêt au résultat du contrôle;
+- 7. l’acceptation de cadeaux de valeur ou d’avantages particuliers.
 
-<sup>1</sup> La durée de fonction est de trois ans au plus; elle prend fin lors de l’assemblée générale à laquelle le dernier rapport doit être soumis. La réélection est possible.
+<sup>3</sup> Les dispositions relatives à l’indépendance s’appliquent à toutes les personnes participant à la révision. Si l’organe de révision est une société de personnes ou une personne morale, ces dispositions s’appliquent également aux membres de l’organe supérieur de direction ou d’administration et aux autres personnes qui exercent des fonctions décisionnelles.
 
-<sup>2</sup> Lorsqu’un réviseur démissionne, il indique ses motifs au conseil d’administration, qui les communique à la prochaine assemblée générale.
+<sup>4</sup> Aucun employé de l’organe de révision ne participant pas à la révision ne peut être membre du conseil d’administration de la société soumise au contrôle, ni exercer au sein de celle-ci d’autres fonctions décisionnelles.
 
-<sup>3</sup> L’assemblée générale peut révoquer un réviseur en tout temps. En outre, un actionnaire ou un créancier peut, par une action contre la société, demander la révocation d’un réviseur qui ne remplit pas les conditions requises pour cette fonction.
+<sup>5</sup> L’indépendance n’est pas garantie non plus lorsque des personnes proches de l’organe de révision, de personnes participant à la révision, de membres de l’organe supérieur de direction ou d’administration ou d’autres personnes qui exercent des fonctions décisionnelles ne remplissent pas les exigences relatives à l’indépendance.
 
-<sup>4</sup> Le conseil d’administration requiert sans retard du préposé au registre du commerce l’inscription de la cessation de la fonction du réviseur. Si cette inscription n’est pas faite dans les trente jours, le réviseur sortant peut requérir lui-même sa radiation.
+<sup>6</sup> Les dispositions relatives à l’indépendance s’étendent également aux sociétés qui sont réunies sous une direction unique avec la société soumise au contrôle ou l’organe de révision.
 
-[^art_727e-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 2. Attributions de l’organe de révision
 
-###### III. Désignation par le juge
+###### a. Objet et étendue du contrôle
 
-###### Art. 727*f*[^art_727f-1]
+###### Art. 728*a*
 
-<sup>1</sup> Lorsque le préposé au registre du commerce apprend que la société n’a pas d’organe de révision, il lui impartit un délai pour régulariser sa situation.
+<sup>1</sup> L’organe de révision vérifie:
 
-<sup>2</sup> Passé ce délai, le juge désigne, à la requête du préposé au registre du commerce, un organe de révision pour l’exercice annuel. Il choisit librement le réviseur.
+- 1. si les comptes annuels et, le cas échéant, les comptes de groupe sont conformes aux dispositions légales, aux statuts et au cadre de référence choisi;
+- 2. si la proposition du conseil d’administration à l’assemblée générale concernant l’emploi du bénéfice est conforme aux dispositions légales et aux statuts;
+- 3. s’il existe un système de contrôle interne.
 
-<sup>3</sup> Si ce réviseur démissionne, il communique sa décision au juge.
+<sup>2</sup> L’organe de révision tient compte du système de contrôle interne lors de l’exécution du contrôle et de la détermination de son étendue.
 
-<sup>4</sup> Pour de justes motifs, la société peut demander au juge la révocation du réviseur qu’il a nommé.
+<sup>3</sup> La manière dont le conseil d’administration dirige la société n’est pas soumise au contrôle de l’organe de révision.
 
-[^art_727f-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### b. Rapport de révision
 
-###### IV. Attributions
+###### Art. 728*b*
 
-###### 1. Vérification
+<sup>1</sup> L’organe de révision établit à l’intention du conseil d’administration un rapport détaillé contenant des constatations relatives à l’établissement des comptes, au système de contrôle interne ainsi qu’à l’exécution et au résultat du contrôle.
 
-###### Art. 728[^art_728-1]
+<sup>2</sup> L’organe de révision établit à l’intention de l’assemblée générale un rapport écrit qui résume le résultat de la révision. Ce rapport contient:
 
-<sup>1</sup> L’organe de révision vérifie si la comptabilité, les comptes annuels et la proposition concernant l’emploi du bénéfice résultant du bilan sont conformes à la loi et aux statuts.
+- 1. un avis sur le résultat du contrôle;
+- 2. des indications attestant de l’indépendance de l’organe de révision;
+- 3. des indications sur la personne qui a dirigé la révision et sur ses qualifications professionnelles;
+- 4. une recommandation d’approuver, avec ou sans réserve, les comptes annuels et les comptes de groupe, ou de les refuser.
+- 3 Les deux rapports doivent être signés par la personne qui a dirigé la révision.
 
-<sup>2</sup> Le conseil d’administration remet à l’organe de révision tous les documents nécessaires; il lui communique les renseignements dont il a besoin, par écrit s’il le demande.
+###### c. Avis <br>obligatoires
 
-[^art_728-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### Art. 728*c*
 
-###### 2. Rapport
+<sup>1</sup> Si l’organe de révision constate des violations de la loi, des statuts ou du règlement d’organisation, il en avertit par écrit le conseil d’administration.
 
-###### Art. 729[^art_729-1]
+<sup>2</sup> L’organe de révision informe également l’assemblée générale lorsqu’il constate une violation de la loi ou des statuts:
 
-<sup>1</sup> L’organe de révision présente à l’assemblée générale un rapport écrit sur le résultat de sa vérification. Il recommande l’approbation des comptes annuels avec ou sans réserves, ou leur renvoi au conseil d’administration.
+- 1. [^art_728c-1] si celle-ci est grave; ou
+- 2. si le conseil d’administration omet de prendre des mesures adéquates après un avertissement écrit de l’organe de révision.
 
-<sup>2</sup> Le rapport mentionne le nom des personnes qui ont dirigé la révision et atteste que les exigences de qualification et d’indépendance sont remplies.
+<sup>3</sup> Si la société est manifestement surendettée et que le conseil d’administration omet d’en aviser le juge, l’organe de révision avertit ce dernier.[^art_728c-2]
 
-[^art_729-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_728c-1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
+[^art_728c-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
 
-###### 3. Rapport <br>explicatif
+###### IV. Contrôle restreint <br>(review)
 
-###### Art. 729*a*[^art_729a-1]
+###### 1. Indépendance de l’organe de révision
 
-Pour les sociétés soumises à la vérification de réviseurs particulièrement qualifiés, l’organe de révision présente au conseil d’administration un rapport, dans lequel il commente l’exécution et le résultat de sa vérification.
+###### Art. 729
 
-[^art_729a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+<sup>1</sup> L’organe de révision doit être indépendant et former son appréciation en toute objectivité. Son indépendance ne doit être restreinte ni dans les faits, ni en apparence.
 
-###### 4. Avis <br>obligatoires
+<sup>2</sup> La collaboration à la tenue de la comptabilité ainsi que la fourniture d’autres prestations à la société soumise au contrôle sont autorisées. Si le risque existe de devoir contrôler son propre travail, un contrôle sûr doit être garanti par la mise en place de mesures appropriées sur le plan de l’organisation et du personnel.
 
-###### Art. 729*b*[^art_729b-1]
+###### 2. Attributions de l’organe <br>de révision
 
-<sup>1</sup> Si, au cours de sa vérification, l’organe de révision constate des violations de la loi ou des statuts, il en avertit par écrit le conseil d’administration et dans les cas graves également l’assemblée générale.
+###### a. Objet et étendue du contrôle
 
-<sup>2</sup> En cas de surendettement manifeste, il avise le juge si le conseil d’administration omet de le faire.
+###### Art. 729*a*
 
-[^art_729b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+<sup>1</sup> L’organe de révision vérifie s’il existe des faits dont il résulte:
 
-###### 5. Conditions relatives aux décisions de <br>l’assemblée générale
+- 1. que les comptes annuels ne sont pas conformes aux dispositions légales et aux statuts;
+- 2. que la proposition du conseil d’administration à l’assemblée générale concernant l’emploi du bénéfice n’est pas conforme aux dispositions légales et aux statuts.
 
-###### Art. 729*c*[^art_729c-1]
+<sup>2</sup> Le contrôle se limite à des auditions, à des opérations de contrôle analytiques et à des vérifications détaillées appropriées.
 
-<sup>1</sup> L’assemblée générale ne peut approuver les comptes annuels ni décider de l’emploi du bénéfice résultant du bilan que si un rapport de révision lui est soumis et si un réviseur est présent.
+<sup>3</sup> La manière dont le conseil d’administration dirige la société n’est pas soumise au contrôle de l’organe de révision.
 
-<sup>2</sup> Les décisions visées à l’al. 1 sont nulles si aucun rapport n’est présenté et annulables si aucun réviseur n’est présent.
+###### b. Rapport <br>de révision
 
-<sup>3</sup> L’assemblée générale peut renoncer à la présence d’un réviseur par une décision prise à l’unanimité.
+###### Art. 729*b*
 
-[^art_729c-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+<sup>1</sup> L’organe de révision établit à l’intention de l’assemblée générale un rapport écrit qui résume le résultat de la révision. Ce rapport contient:
 
-###### 6. Sauvegarde du secret des <br>affaires; discrétion
+- 1. une mention du caractère restreint du contrôle;
+- 2. un avis sur le résultat de la révision;
+- 3. des indications attestant de l’indépendance de l’organe de révision et, le cas échéant, de la collaboration à la tenue de la comptabilité ainsi que de la fourniture d’autres prestations à la société soumise au contrôle;
+- 4. des indications sur la personne qui a dirigé la révision et sur ses qualifications professionnelles.
+- 2 Le rapport doit être signé par la personne qui a dirigé la révision.
 
-###### Art. 730[^art_730-1]
+###### c. Avis <br>obligatoires
 
-<sup>1</sup> En établissant leur rapport et en donnant des renseignements, les réviseurs veillent à sauvegarder le secret des affaires de la société.
+###### Art. 729*c*
 
-<sup>2</sup> Il est interdit aux réviseurs de communiquer à des actionnaires individuellement ou à des tiers les constatations qu’ils ont faites dans l’exécution de leur mandat. L’obligation de renseigner un contrôleur spécial est réservée.
+Si la société est manifestement surendettée et que le conseil d’administration omet d’en aviser le juge, l’organe de révision avertit ce dernier.
 
-[^art_730-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### V. Dispositions communes
 
-###### V. Dispositions particulières
+###### 1. Election de l’organe de révision
 
-###### Art. 731[^art_731-1]
+###### Art. 730
 
-<sup>1</sup> Les statuts et l’assemblée générale peuvent régler l’organisation de l’organe de révision de manière plus détaillée et étendre ses attributions. Ils ne peuvent toutefois confier à cet organe des attributions du conseil d’administration ou des attributions qui compromettraient son indépendance.
+<sup>1</sup> L’assemblée générale élit l’organe de révision.
 
-<sup>2</sup> L’assemblée générale peut charger des experts de vérifier tout ou partie de la gestion.
+<sup>2</sup> Sont éligibles comme organe de révision une ou plusieurs personnes physiques ou morales ainsi que les sociétés de personnes.
 
-[^art_731-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+<sup>3</sup> Les contrôles des finances des pouvoirs publics ou leurs collaborateurs sont éligibles comme organe de révision s’ils remplissent les conditions requises par la présente loi. Les dispositions relatives à l’indépendance sont applicables par analogie.
 
-###### VI. Vérification des comptes <br>de groupe
+<sup>4</sup> Au moins un membre de l’organe de révision doit avoir en Suisse son domicile, son siège ou une succursale inscrite au registre du commerce.
 
-###### Art. 731*a*[^art_731a-1]
+###### 2. Durée <br>de fonction <br>de l’organe <br>de révision
 
-<sup>1</sup> Si la société doit établir des comptes de groupe, un réviseur particulièrement qualifié vérifie s’ils sont conformes à la loi et aux règles de consolidation.
+###### Art. 730*a*
 
-<sup>2</sup> Les dispositions relatives à l’indépendance et aux attributions de l’organe de révision s’appliquent par analogie aux réviseurs des comptes de groupe, sauf en ce qui concerne l’avis obligatoire en cas de surendettement manifeste.
+<sup>1</sup> L’organe de révision est élu pour une durée de un à trois exercices comptables. Son mandat prend fin avec l’approbation des derniers comptes annuels. Il peut être reconduit dans ses fonctions.
 
-[^art_731a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+<sup>2</sup> En matière de contrôle ordinaire, la personne qui dirige la révision peut exercer ce mandat pendant sept ans au plus. Elle ne peut reprendre le même mandat qu’après une interruption de trois ans.
+
+<sup>3</sup> Lorsqu’un organe de révision démissionne, il en indique les motifs au conseil d’administration; ce dernier les communique à la prochaine assemblée générale.
+
+<sup>4</sup> L’assemblée générale peut, en tout temps, révoquer l’organe de révision avec effet immédiat.
+
+###### 3. Information <br>et maintien <br>du secret
+
+###### Art. 730*b*
+
+<sup>1</sup> Le conseil d’administration remet tous les documents à l’organe de révision et lui communique tous les renseignements dont il a besoin pour s’acquitter de ses tâches; sur demande, il lui transmet ces renseignements par écrit.
+
+<sup>2</sup> L’organe de révision garde le secret sur ses constatations, à moins que la loi ne l’oblige à les révéler. Il garantit le secret des affaires de la société lorsqu’il établit son rapport, lorsqu’il procède aux avis obligatoires et lorsqu’il fournit des renseignements lors de l’assemblée générale.
+
+###### 4. Documentation et conservation des pièces
+
+###### Art. 730*c*
+
+<sup>1</sup> L’organe de révision consigne par écrit toutes les prestations qu’il fournit en matière de révision; il doit, en outre, conserver les rapports de révision et toutes les pièces importantes pendant dix ans. Les données enregistrées sur un support informatique doivent être accessibles pendant une période de même durée.
+
+<sup>2</sup> Les pièces doivent permettre de contrôler efficacement le respect des dispositions légales.
+
+###### 5. Approbation des comptes et emploi du bénéfice
+
+###### Art. 731
+
+<sup>1</sup> Pour les sociétés ayant l’obligation de faire contrôler leurs comptes annuels et, le cas échéant, leurs comptes de groupe par un organe de révision, le rapport de révision doit être disponible avant que l’assemblée générale approuve les comptes annuels et les comptes de groupe et se prononce sur l’emploi du bénéfice.
+
+<sup>2</sup> En cas de contrôle ordinaire, l’organe de révision doit être présent à l’assemblée générale. Celle-ci peut renoncer à la présence de l’organe de révision par une décision prise à l’unanimité.
+
+<sup>3</sup> Si le rapport de révision n’a pas été présenté, les décisions d’approbation des comptes annuels et des comptes de groupe ainsi que la décision concernant l’emploi du bénéfice sont nulles. Si les dispositions concernant la présence de l’organe de révision ne sont pas respectées, ces décisions sont annulables.
+
+###### 6. Dispositions spéciales
+
+###### Art. 731*a*
+
+<sup>1</sup> Les statuts et l’assemblée générale peuvent régler plus en détails l’organisation de l’organe de révision et étendre ses attributions.
+
+<sup>2</sup> L’organe de révision ne peut être chargé d’attributions incombant au conseil d’administration ni de tâches qui compromettraient son indépendance.
+
+<sup>3</sup> L’assemblée générale peut nommer des experts pour contrôler l’ensemble ou une partie de la gestion.
+
+##### D.[^d_carences_dans_l_organisation_de_la_soc-1] Carences dans l’organisation de la société
+
+[^d_carences_dans_l_organisation_de_la_soc-1]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+###### Art. 731*b*
+
+<sup>1</sup> Lorsque la société ne possède pas tous les organes prescrits ou qu’un de ces organes n’est pas composé conformément aux prescriptions, un actionnaire, un créancier ou le préposé au registre du commerce peut requérir du juge qu’il prenne les mesures nécessaires. Le juge peut notamment:
+
+- 1. fixer un délai à la société pour rétablir la situation légale, sous peine de dissolution;
+- 2. nommer l’organe qui fait défaut ou un commissaire;
+- 3. prononcer la dissolution de la société et ordonner sa liquidation selon les dispositions applicables à la faillite.
+
+<sup>2</sup> Si le juge nomme l’organe qui fait défaut ou un commissaire, il détermine la durée pour laquelle la nomination est valable. Il astreint la société à supporter les frais et à verser une provision aux personnes nommées.
+
+<sup>3</sup> La société peut, pour de justes motifs, demander au juge la révocation de personnes qu’il a nommées.
 
 #### Chapitre IV: Réduction du capital-actions
 
@@ -10661,30 +10740,43 @@ Pour les sociétés soumises à la vérification de réviseurs particulièrement
 
 <sup>1</sup> Lorsqu’une société se propose de réduire son capital-actions sans remplacer simultanément le montant de la réduction par du capital-actions nouveau à verser entièrement, l’assemblée générale doit modifier les statuts.
 
-<sup>2</sup> L’assemblée générale ne peut décider la réduction du capital-actions que si un rapport de révision spécial constate que les créances sont entièrement couvertes par le capital-actions réduit. Le rapport de révision doit être établi par un réviseur particulièrement qualifié. Celui-ci doit être présent à l’assemblée générale qui prend la décision.[^art_732-1]
+<sup>2</sup> L’assemblée générale ne peut prendre une telle décision que si un expert-réviseur agréé confirme dans un rapport de révision que les créances sont entièrement couvertes par le capital-actions réduit. L’expert-réviseur doit être présent à l’assemblée générale.[^art_732-1]
 
-<sup>3</sup> La décision constate le résultat du rapport de révision et indique de quelle façon doit être effectuée la réduction du capital-actions.
+<sup>3</sup> La décision constate le résultat du rapport de révision et indique de quelle façon doit être effectuée la réduction du capital-actions.[^art_732-2]
 
 <sup>4</sup> Tout gain comptable qui pourrait résulter de la réduction du capital-actions devra être affecté exclusivement aux amortissements.
 
-<sup>5</sup> Le capital-actions ne peut en aucun cas être ramené à une somme inférieure à 100 000 francs.[^art_732-2]
+<sup>5</sup> Le capital-actions ne peut être réduit à un montant inférieur à 100 000 francs que s’il est simultanément remplacé par un capital nouveau de 100 000 francs au moins, qui doit être entièrement libéré.[^art_732-3]
 
-[^art_732-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-[^art_732-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_732-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_732-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_732-3]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
-##### B. Avis aux créanciers
+##### B. Destruction des actions en cas d’assainissement
+
+###### Art. 732*a*[^art_732a-1]
+
+<sup>1</sup> Lorsque, à des fins d’assainissement, le capital-actions est réduit à zéro puis augmenté à nouveau, les droits d’associé sont supprimés par la réduction du capital-actions. Les actions émises doivent être détruites.
+
+<sup>2</sup> Dans le cadre de l’augmentation du capital-actions, les actionnaires ont un droit de souscription préférentiel qui ne peut pas leur être retiré.
+
+[^art_732a-1]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+##### C. Avis aux créanciers
 
 ###### Art. 733
 
 Lorsque l’assemblée générale a décidé de réduire le capital-actions, le conseil d’administration publie la décision trois fois dans la *Feuille officielle suisse du com**merce* et, au surplus, en la forme prévue par les statuts et elle avise les créanciers que, dans les deux mois qui suivront la troisième publication dans la *Feuille offi**cielle suisse du commerce,* ils pourront produire leurs créances et exiger d’être désintéressés ou garantis.
 
-##### C. Opération <br>de réduction
+##### D. Opération <br>de réduction
 
 ###### Art. 734
 
-La réduction du capital-actions ne peut être opérée qu’après que le délai imparti aux créanciers est expiré et que les créanciers annoncés ont été désintéressés ou garantis, et ne peut être inscrite qu’après qu’il a été constaté par un acte authentique que les prescriptions du présent chapitre ont été observées. Le rapport spécial de révision sera annexé à l’acte authentique.
+La réduction du capital-actions ne peut être opérée qu’après que le délai imparti aux créanciers est expiré et que les créanciers annoncés ont été désintéressés ou garantis, et ne peut être inscrite qu’après qu’il a été constaté par un acte authentique que les prescriptions du présent chapitre ont été observées. Le rapport de révision est annexé à l’acte authentique.[^art_734-1]
 
-##### D. Réduction <br>en cas de bilan déficitaire
+[^art_734-1]: Nouvelle teneur de la phrase selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+##### E. Réduction <br>en cas de bilan déficitaire
 
 ###### Art. 735
 
@@ -10744,13 +10836,13 @@ La société dissoute entre en liquidation, sauf en cas de fusion, de division o
 
 <sup>2</sup> Les liquidateurs sont inscrits sur le registre du commerce, par les soins du conseil d’administration, même si ce dernier est chargé de la liquidation.
 
-<sup>3</sup> L’un au moins des liquidateurs doit être domicilié en Suisse et avoir qualité pour représenter la société. Si aucun des liquidateurs qualifiés pour représenter la société n’est domicilié en Suisse, le juge nomme, à la requête d’un actionnaire ou d’un créancier, un liquidateur remplissant cette condition.[^art_740-1]
+<sup>3</sup> L’un des liquidateurs au moins doit être domicilié en Suisse et avoir qualité pour représenter la société.[^art_740-1]
 
 <sup>4</sup> Si la société est dissoute par une décision judiciaire, le juge nomme les liquidateurs.[^art_740-2]
 
 <sup>5</sup> En cas de faillite, la liquidation se fait par l’administration de la masse, en conformité des règles de la faillite. Les organes de la société ne conservent le pouvoir de la représenter que dans la mesure où leur intervention est encore nécessaire.
 
-[^art_740-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_740-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 [^art_740-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
 ###### 2. Révocation
@@ -10805,10 +10897,10 @@ La société dissoute entre en liquidation, sauf en cas de fusion, de division o
 
 <sup>2</sup> Cette répartition ne peut se faire qu’après l’expiration d’une année dès le jour où l’appel aux créanciers a été publié pour la troisième fois.
 
-<sup>3</sup> Une répartition peut avoir lieu après un délai de trois mois si un réviseur particulièrement qualifié atteste que les dettes sont éteintes et qu’on peut inférer des circonstances qu’aucun intérêt de tiers n’est mis en péril.[^art_745-2]
+<sup>3</sup> Une répartition peut avoir lieu après un délai de trois mois si un expert-réviseur agréé atteste que les dettes sont éteintes et que les circonstances permettent de déduire qu’aucun intérêt de tiers n’est mis en péril.[^art_745-2]
 
 [^art_745-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-[^art_745-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_745-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### IV. Radiation <br>au registre <br>du commerce
 
@@ -10878,9 +10970,12 @@ Les fondateurs, les membres du conseil d’administration et toutes les personne
 
 ###### Art. 755[^art_755-1]
 
-Toutes les personnes qui s’occupent de la vérification des comptes annuels et des comptes de groupe, de la fondation ainsi que de l’augmentation ou de la réduction du capital-actions répondent à l’égard de la société, de même qu’envers chaque actionnaire ou créancier social, du dommage qu’elles leur causent en manquant intentionnellement ou par négligence à leurs devoirs.
+<sup>1</sup> Toutes les personnes qui s’occupent de la vérification des comptes annuels et des comptes de groupe, de la fondation ainsi que de l’augmentation ou de la réduction du capital-actions répondent à l’égard de la société, de même qu’envers chaque actionnaire ou créancier social, du dommage qu’elles leur causent en manquant intentionnellement ou par négligence à leurs devoirs.
+
+<sup>2</sup> Si la vérification a été effectuée par un contrôle des finances des pouvoirs publics ou par un collaborateur de ceux-ci, la responsabilité en incombe à la collectivité publique concernée. La collectivité publique peut recourir contre les personnes ayant participé à la vérification selon les règles du droit public.[^art_755-2]
 
 [^art_755-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_755-2]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ##### B. Dommage subi par la <br>société
 
@@ -10984,9 +11079,11 @@ Toutes les personnes qui s’occupent de la vérification des comptes annuels et
 
 <sup>1</sup> Les associés indéfiniment responsables forment l’administration de la société. Ils ont le pouvoir de l’administrer et de la représenter. Leurs noms sont indiqués dans les statuts.
 
-<sup>2</sup> Le nom, le domicile et la nationalité des administrateurs sont inscrits sur le registre du commerce.
+<sup>2</sup> Le nom, le domicile, le lieu d’origine et la fonction des administrateurs et des personnes autorisées à représenter la société doivent être inscrits au registre du commerce.[^art_765-1]
 
 <sup>3</sup> Aucune mutation ne peut être opérée parmi les associés indéfiniment responsables sans le consentement des autres administrateurs et une modification des statuts.
+
+[^art_765-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ##### II. Adhésion <br>à des décisions de l’assemblée générale
 
@@ -11042,565 +11139,887 @@ Les décisions de l’assemblée générale concernant la transformation du but 
 
 <sup>2</sup> Lorsqu’un des associés indéfiniment responsables fait usage de ce droit, les autres continuent la société, à moins que les statuts n’en disposent autrement.
 
-### Titre vingt-huitième: De la société à responsabilité limitée
+### Titre vingt-huitième[^titre_vingt_huitièmede_la_société_à_resp-1] <br>De la société à responsabilité limitée
 
-#### Chapitre premier: Dispositions générales
+[^titre_vingt_huitièmede_la_société_à_resp-1]: Nouvelle teneur selon le ch. I 2 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745). Voir aussi les disp. fin. de cette mod., à la fin du présent code.
+
+#### Chapitre premier Dispositions générales
 
 ##### A. Définition
 
 ###### Art. 772
 
-<sup>1</sup> La société à responsabilité limitée est celle que forment deux ou plusieurs personnes ou sociétés commerciales sous une raison sociale et dont le capital est déterminé à l’avance (capital social).
+<sup>1</sup> La société à responsabilité limitée est une société de capitaux à caractère personnel que forment une ou plusieurs personnes ou sociétés commerciales. Son capital social est fixé dans les statuts. Ses dettes ne sont garanties que par l’actif social.
 
-<sup>2</sup> Tout associé participe au capital social sans que sa part (part sociale) ait le caractère d’une action. Il répond des engagements de la société même au-delà de sa part sociale, mais au plus à concurrence du capital social inscrit, dans les cas déterminés par la loi. Au surplus, il ne peut être tenu à d’autres prestations que celles qui sont prévues par les statuts.
-
-<sup>3</sup> La société peut être fondée pour faire le commerce, exploiter une fabrique ou exercer en la forme commerciale quelque autre industrie, ou encore pour atteindre d’autres buts économiques.
+<sup>2</sup> Chaque associé détient au moins une part sociale du capital. Les statuts peuvent prévoir l’obligation, pour les associés, d’effectuer des versements supplémentaires ou de fournir des prestations accessoires.
 
 ##### B. Capital social
 
 ###### Art. 773
 
-Le capital social ne peut être inférieur à 20 000 francs ni excéder 2 millions de francs.
+Le capital social ne peut être inférieur à 20 000 francs.
 
-##### C. Part sociale
+##### C. Parts sociales
 
 ###### Art. 774
 
-<sup>1</sup> Le montant des parts des divers associés peut être diffèrent, mais il doit être de 1000 francs au moins ou d’un multiple de 1000 francs.
+<sup>1</sup> La valeur nominale des parts sociales ne peut être inférieure à 100 francs. Lors d’un assainissement de la société, elle ne peut être réduite à un montant inférieur à 1 franc.
 
-<sup>2</sup> Un associé ne peut posséder plus d’une part. L’associé doit, lors de la fondation de la société, libérer sa part de 50 % au moins par des versements en argent ou par des apports en nature.
+<sup>2</sup> Les parts sociales doivent être émises à leur valeur nominale au moins.
 
-##### D. Nombre <br>des associés
+##### D. Bons de jouissance
+
+###### Art. 774*a*
+
+Les statuts peuvent prévoir l’émission de bons de jouissance; le droit de la société anonyme est applicable par analogie.
+
+##### E. Associés
 
 ###### Art. 775
 
-<sup>1</sup> La société comptera, lors de sa fondation, au moins deux associés.
+Une société à responsabilité limitée peut être fondée par une ou plusieurs personnes physiques ou morales ou par d’autres sociétés commerciales.
 
-<sup>2</sup> Lorsque, dans la suite, il n’en reste plus qu’un ou que la société ne possède plus les organes nécessaires à son fonctionnement, le juge peut, à la requête d’un associé ou d’un créancier, prononcer la dissolution si la société ne rétablit pas la situation légale dans le délai convenable. Lorsque l’action est introduite, le juge peut aussi, à la requête d’une partie, ordonner des mesures provisionnelles.
+##### F. Statuts
 
-##### E. Statuts
-
-###### I. Clauses <br>nécessaires
+###### I. Dispositions nécessaires
 
 ###### Art. 776
 
-Les statuts doivent contenir des dispositions sur les points suivants:
+Les statuts doivent contenir des dispositions sur:
 
 - 1. la raison sociale et le siège de la société;
-- 2. l’objet de l’entreprise;
-- 3. le montant du capital social, ainsi que de la part de chaque associé;
+- 2. le but de la société;
+- 3. le montant du capital social ainsi que le nombre et la valeur nominale des parts sociales;
 - 4. la forme à observer pour les publications de la société.
 
-###### II. Autres <br>clauses
+###### II. Autres dispositions
 
-###### 1. En général
+###### Art. 776*a*
+
+<sup>1</sup> Ne sont valables qu’à la condition de figurer dans les statuts les dispositions concernant:
+
+- 1. le principe et les modalités d’une obligation d’effectuer des versements supplémentaires ou de fournir des prestations accessoires;
+- 2. le principe et les modalités de droits de préférence, de préemption ou d’emption des associés ou de la société sur les parts sociales;
+- 3. la prohibition pour les associés de faire concurrence;
+- 4. l’institution de peines conventionnelles assurant l’exécution d’obligations légales ou statutaires;
+- 5. les privilèges attachés à certaines catégories de parts sociales (parts sociales privilégiées);
+- 6. l’institution, en faveur des associés, d’un droit de veto sur les décisions de l’assemblée des associés;
+- 7. les restrictions du droit de vote des associés et de leur droit de se faire représenter;
+- 8. les bons de jouissance;
+- 9. les réserves statutaires;
+- 10. l’attribution de compétences à l’assemblée des associés, si ces compétences vont au-delà de celles prévues par la loi;
+- 11. l’approbation de certaines décisions des gérants par l’assemblée des associés;
+- 12. la nécessité de faire approuver par l’assemblée des associés la désignation de personnes physiques qui exercent le droit à la gestion des affaires pour le compte d’associés qui sont des personnes morales ou des sociétés commerciales;
+- 13. le droit accordé aux gérants de nommer des directeurs, des fondés de procuration et des mandataires commerciaux;
+- 14. le versement de tantièmes aux gérants;
+- 15. l’octroi d’intérêts intercalaires;
+- 16. l’organisation et les attributions de l’organe de révision, si ces dispositions vont au-delà des termes de la loi;
+- 17. l’institution d’un droit statutaire de sortir de la société, les conditions d’exercice de ce droit et l’indemnisation y relative;
+- 18. les causes spéciales d’exclusion d’un associé;
+- 19. d’autres causes de dissolution que celles qui sont prévues par la loi.
+
+<sup>2</sup> Ne sont valables qu’à la condition de figurer dans les statuts les dérogations aux dispositions légales concernant:
+
+- 1. la prise des décisions concernant la création ultérieure de nouvelles parts sociales privilégiées;
+- 2. le transfert de parts sociales;
+- 3. la convocation de l’assemblée des associés;
+- 4. la détermination du droit de vote des associés;
+- 5. la prise de décision lors de l’assemblée des associés;
+- 6. la prise de décision par les gérants;
+- 7. la gestion et la représentation;
+- 8. la prohibition pour les gérants de faire concurrence.
+
+##### G. Fondation
+
+###### I. Acte <br>constitutif
 
 ###### Art. 777
 
-Ne sont valables qu’à la condition de figurer dans les statuts les dispositions concernant:
+<sup>1</sup> La société est constituée par un acte passé en la forme authentique dans lequel les fondateurs déclarent fonder une société à responsabilité limitée, arrêtent le texte des statuts et désignent les organes.
 
-- 1. la fixation d’un montant supérieur au minimum légal pour la libération des parts sociales, les dérogations aux prescriptions de la loi concernant cette libération, ainsi que la peine conventionnelle due pour retard apporté à la libération;
-- 2. l’obligation, pour les associés, de faire, au-delà de leur part sociale, des versements supplémentaires ou d’autres prestations, les précisions concernant ces dernières pouvant être contenues dans un règlement;
-- 3. l’institution du vote par correspondance, ainsi que des dispositions spéciales sur la convocation de l’assemblée des associés et l’invitation à voter par correspondance;
-- 4. les dérogations aux prescriptions légales sur la détermination du droit de vote de chaque associé dans les assemblées des associés et sur les conditions de validité des décisions de ces dernières;
-- 5. l’extension de la prohibition de concurrence à tous les associés;
-- 6. les dérogations aux prescriptions légales relatives à la désignation de fondés de procuration et de mandataires commerciaux pour toutes les affaires de l’entreprise, de même qu’à la surveillance de la gestion, en particulier par l’institution d’un organe de contrôle spécial;
-- 7. l’interdiction de céder des parts sociales ou le fait de soumettre cette cession à des conditions plus rigoureuses que celles de la loi;
-- 8. les dérogations aux prescriptions légales sur la répartition du bénéfice net et la promesse d’intérêts intercalaires;
-- 9. le droit de sortir de la société et les conditions mises à l’exercice de ce droit;
-- 10. la durée de la société;
-- 11. d’autres causes de dissolution que celles qui sont prévues par la loi.
+<sup>2</sup> Dans cet acte, les fondateurs souscrivent les parts sociales et constatent:
 
-###### 2. En particulier apports en nature et reprises de biens
+- 1. que toutes les parts sociales ont été valablement souscrites;
+- 2. que les apports correspondent au prix total d’émission;
+- 3. que les apports ont été effectués conformément aux exigences légales et statutaires;
+- 4. qu’ils acceptent l’obligation statutaire d’effectuer des versements supplémentaires ou de fournir des prestations accessoires.
+
+###### II. Souscription des parts sociales
+
+###### Art. 777*a*
+
+<sup>1</sup> Pour être valable, la souscription des parts sociales requiert l’indication du nombre, de la valeur nominale et du prix d’émission des parts sociales, ainsi que, le cas échéant, l’indication de leur catégorie.
+
+<sup>2</sup> L’acte de souscription doit renvoyer aux dispositions statutaires concernant:
+
+- 1. l’obligation d’effectuer des versements supplémentaires;
+- 2. l’obligation de fournir des prestations accessoires;
+- 3. la prohibition pour les associés de faire concurrence;
+- 4. les droits de préférence, de préemption et d’emption des associés ou de la société;
+- 5. les peines conventionnelles.
+
+###### III. Pièces justificatives
+
+###### Art. 777*b*
+
+<sup>1</sup> L’officier public mentionne dans l’acte constitutif chacune des pièces justificatives et atteste qu’elles lui ont été soumises, ainsi qu’aux fondateurs.
+
+<sup>2</sup> Doivent être annexés à l’acte constitutif:
+
+- 1. les statuts;
+- 2. le rapport de fondation;
+- 3. l’attestation de vérification;
+- 4. l’attestation de dépôt des apports en espèces;
+- 5. les contrats relatifs aux apports en nature;
+- 6. les contrats de reprises de biens existants.
+
+###### IV. Apports
+
+###### Art. 777*c*
+
+<sup>1</sup> Lors de la fondation de la société, un apport correspondant au prix d’émission doit être libéré pour chaque part sociale.
+
+<sup>2</sup> Pour le surplus, le droit de la société anonyme s’applique par analogie à:
+
+- 1. l’indication des apports en nature, des reprises de biens et des avantages particuliers dans les statuts;
+- 2. l’inscription au registre du commerce des apports en nature, des reprises de biens et des avantages particuliers;
+- 3. la libération et la vérification des apports.
+
+##### H. Inscription <br>au registre <br>du commerce
+
+###### I. Société
 
 ###### Art. 778
 
-<sup>1</sup> Si la part d’un associé consiste dans un apport en nature, les statuts indiquent l’objet de l’apport, sa valeur et le prix pour lequel il a été accepté, ainsi que le nom de l’associé et le montant de la part sociale qui lui revient en échange.
+La société doit être inscrite au registre du commerce du lieu où elle a son siège.
 
-<sup>2</sup> Si la société doit reprendre des biens de l’associé ou de tiers, les statuts indiquent la valeur de ces biens, le nom du cédant et la prestation effectuée par la société.
+###### II. Succursales
 
-##### F. Fondation
+###### Art. 778*a*
+
+Les succursales doivent être inscrites au registre du commerce du lieu où elles sont situées.
+
+##### J. Acquisition de la personnalité
+
+###### I. Moment; conditions légales non remplies
 
 ###### Art. 779
 
-<sup>1</sup> La société est créée par un acte passé en la forme authentique et signé par tous les fondateurs, où ceux-ci déclarent constituer une société à responsabilité limitée et arrêtent le texte des statuts.
+<sup>1</sup> La société acquiert la personnalité par son inscription au registre du commerce.
 
-<sup>2</sup> Les fondateurs doivent confirmer dans cet acte:
+<sup>2</sup> Elle acquiert la personnalité même si les conditions d’inscription ne sont pas remplies.
 
-- 1. qu’ils ont pris eux-mêmes toutes les parts sociales;
-- 2. que le montant légal ou un montant supérieur fixé par les statuts pour les versements en argent à opérer sur chaque part sociale a été mis à la libre disposition de la société ou est couvert par les apports statutaires en nature;
-- 3. que les conventions relatives aux apports en nature ou aux reprises ont été présentées.
+<sup>3</sup> Lorsque les intérêts de créanciers ou d’associés sont gravement menacés ou compromis par le fait que des conditions légales ou statutaires n’ont pas été remplies lors de la fondation, le juge peut, à la requête d’un de ces créanciers ou associés, prononcer la dissolution de la société.
 
-<sup>3</sup> L’acte devra mentionner en outre les pièces sur lesquelles se fonde la confirmation. L’officier public qui a dressé l’acte attestera en même temps que ces pièces lui ont été soumises, ainsi qu’aux fondateurs.
+<sup>4</sup> L’action s’éteint si elle n’est pas introduite dans les trois mois qui suivent la publication de la fondation de la société dans la Feuille officielle suisse du commerce.
 
-<sup>4</sup> Les apports en nature ne valent comme couverture que si la société, dès son inscription sur le registre du commerce, peut en disposer directement comme propriétaire ou a le droit d’en requérir l’inscription sans condition sur le registre foncier.
+###### II. Actes <br>accomplis avant l’inscription
 
-##### G. Inscription sur le registre <br>du commerce
+###### Art. 779*a*
 
-###### I. Demande d’inscription
+<sup>1</sup> Les personnes qui agissent au nom de la société avant l’inscription de cette dernière au registre du commerce en sont personnellement et solidairement responsables.
+
+<sup>2</sup> Les personnes qui contractent expressément des obligations au nom de la société en sont libérées si cette dernière reprend les obligations dans les trois mois à compter de son inscription au registre du commerce; dans ce cas, la société demeure seule engagée.
+
+##### K. Modification des statuts
 
 ###### Art. 780
 
-<sup>1</sup> La société est inscrite sur le registre du commerce du lieu où elle a son siège.
+Toute décision de l’assemblée des associés qui modifie les statuts doit faire l’objet d’un acte authentique et être inscrite au registre du commerce.
 
-<sup>2</sup> La demande d’inscription est signée par tous les gérants devant le fonctionnaire préposé au registre ou est remise au bureau par écrit et revêtue des signatures dûment légalisées.
-
-<sup>3</sup> Elle indique:
-
-- 1. les noms de tous les associés, leur domicile, ainsi que leur nationalité;
-- 2. le montant de la part de chaque associé et les prestations faites sur chaque part;
-- 3. les noms des gérants;
-- 4. le mode de représentation de la société.
-
-<sup>4</sup> Une expédition certifiée conforme des statuts et l’acte constitutif sont joints à la demande. En outre les requérants doivent prouver que toutes les parts sociales ont été souscrites, que le montant légal ou un montant supérieur fixé par les statuts pour les versements à opérer sur chaque part sociale a été payé ou est couvert par les apports statutaires en nature, et que les versements et les apports sont à la libre disposition de la société.
-
-###### II. Objet de <br>l’inscription
+##### L. Augmentation du capital social
 
 ###### Art. 781
 
-Sont inscrits sur le registre du commerce:
+<sup>1</sup> L’assemblée des associés peut décider d’augmenter le capital social.
 
-- 1. la date des statuts;
-- 2. la raison sociale et le siège de la société;
-- 3. l’objet de l’entreprise, ainsi que la durée de la société si les statuts contiennent des dispositions sur ce point;
-- 4. le nom, le domicile et la nationalité de chaque associé ou, s’il s’agit de personnes morales et de sociétés commerciales, la raison sociale et le siège;
-- 5. le montant du capital social et des parts de chaque associé;
-- 6. l’objet et le prix des apports en nature et des reprises de biens;
-- 7. les noms des gérants, avec l’indication de leur domicile et de leur nationalité;
-- 8. le mode de représentation de la société;
-- 9. la forme à observer pour les publications de la société.
+<sup>2</sup> L’exécution de la décision incombe aux gérants.
 
-###### III. Succursales
+<sup>3</sup> La souscription des parts sociales et la libération des apports sont régies par les dispositions applicables à la fondation de la société. En outre, les dispositions du droit de la société anonyme concernant l’augmentation du capital-actions s’appliquent par analogie au bulletin de souscription. Une offre publique en souscription des parts sociales est exclue.
+
+<sup>4</sup> L’inscription de l’augmentation du capital social au registre du commerce doit être requise dans les trois mois qui suivent la décision de l’assemblée des associés; à défaut, la décision est caduque.
+
+<sup>5</sup> Pour le surplus, les dispositions du droit de la société anonyme relatives à l’augmentation ordinaire du capital-actions s’appliquent par analogie:
+
+- 1. à la forme et au contenu de la décision de l’assemblée des associés;
+- 2. au droit de souscription préférentiel des associés;
+- 3. à l’augmentation du capital social par des fonds propres;
+- 4. au rapport d’augmentation et à l’attestation de vérification;
+- 5. à la modification des statuts et aux constatations des gérants;
+- 6. à l’inscription de l’augmentation du capital social au registre du commerce et à la nullité des titres émis avant l’inscription.
+
+##### M. Réduction du capital social
 
 ###### Art. 782
 
-<sup>1</sup> Les succursales sont inscrites sur le registre du commerce du lieu où elles ont leur siège, avec référence à l’inscription de l’établissement principal.
+<sup>1</sup> L’assemblée des associés peut décider de réduire le capital social.
 
-<sup>2</sup> La demande d’inscription est signée par tous les gérants.
+<sup>2</sup> Le capital social ne peut en aucun cas être réduit à un montant inférieur à 20 000 francs.
 
-<sup>3</sup> …[^art_782-1]
+<sup>3</sup> Le capital social ne peut être réduit dans le but de supprimer un excédent passif constaté au bilan et résultant de pertes que si les associés se sont entièrement acquittés de leur obligation statutaire d’effectuer des versements supplémentaires.
 
-[^art_782-1]: Abrogé par le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+<sup>4</sup> Pour le surplus, les dispositions du droit de la société anonyme concernant la réduction du capital-actions sont applicables par analogie.
 
-##### H. Acquisition de la personnalité
+##### N. Acquisition par la société de parts sociales propres
 
 ###### Art. 783
 
-<sup>1</sup> La société n’acquiert la personnalité que par son inscription sur le registre du commerce.
+<sup>1</sup> La société ne peut acquérir de parts sociales propres que si elle dispose librement d’une part de ses fonds propres équivalant au montant de la dépense nécessaire et si la valeur nominale de l’ensemble de ces parts sociales ne dépasse pas 10 % du capital social.
 
-<sup>2</sup> Les actes faits au nom de la société avant l’inscription entraînent la responsabilité personnelle et solidaire de leurs auteurs.
+<sup>2</sup> Lorsque des parts sociales sont acquises à la suite d’une restriction du transfert, ou de la sortie ou de l’exclusion d’un associé, cette limite s’élève à 35 % au plus. Lorsque la société détient plus de 10 % de son capital social, elle doit ramener cette part à 10 % en aliénant ses parts sociales propres ou en les supprimant par une réduction de capital dans les deux ans.
 
-<sup>3</sup> Toutefois, lorsque des obligations expressément contractées au nom de la future société ont été assumées par elle dans les trois mois à dater de son inscription, les personnes qui les ont contractées en sont libérées, et la société demeure seule engagée.
+<sup>3</sup> Lorsqu’une part sociale liée à une obligation d’effectuer des versements supplémentaires ou de fournir des prestations accessoires est liée à une part sociale qui doit être acquise, cette obligation doit être supprimée avant l’acquisition.
 
-##### J. Modification des statuts
+<sup>4</sup> Pour le surplus, les dispositions du droit de la société anonyme concernant l’acquisition d’actions propres par la société sont applicables par analogie.
 
-###### I. Décisions
-
-###### Art. 784
-
-<sup>1</sup> Toute décision de l’assemblée générale qui modifie les statuts doit être l’objet d’un acte authentique.
-
-<sup>2</sup> Sauf disposition contraire des statuts, toute modification exige l’adhésion des trois quarts des associés, qui représenteront en même temps les trois quarts au moins du capital social.
-
-<sup>3</sup> Toutefois, l’assentiment unanime des associés est nécessaire pour que leurs prestations puissent être augmentées ou leur responsabilité étendue.
-
-###### II. Inscription sur le registre <br>du commerce
-
-###### Art. 785
-
-<sup>1</sup> Toute modification des statuts doit être, de la même manière que les statuts originaires, communiquée au Bureau du registre du commerce et inscrite.
-
-<sup>2</sup> Elle ne produit d’effet que dès son inscription.
-
-###### III. Augmentation du capital social
-
-###### 1. Forme
-
-###### Art. 786
-
-<sup>1</sup> La société peut, en observant les règles prescrites pour la fondation, augmenter son capital social. Sont applicables en particulier les dispositions concernant les apports en nature et les reprises de biens.
-
-<sup>2</sup> Des tiers peuvent aussi participer à l’augmentation du capital.
-
-###### 2. Droit <br>préférentiel de l’associé
-
-###### Art. 787
-
-Sauf disposition contraire des statuts ou de la décision portant augmentation du capital, chaque associé a le droit de réclamer une augmentation proportionnée à sa part sociale.
-
-###### IV. Réduction <br>du capital social
-
-###### Art. 788
-
-<sup>1</sup> Le capital social ne peut être réduit à moins de 20 000 francs, ni la valeur de chacune des parts sociales à moins de 1000 francs.
-
-<sup>2</sup> Les règles concernant la réduction du capital d’une société anonyme s’appliquent d’ailleurs par analogie à la société à responsabilité limitée. Toutefois les créanciers doivent être avisés, et les créances produites doivent être payées ou garanties même lorsqu’un excédent passif constaté au bilan et résultant de pertes doit être supprimé par amortissement.
-
-#### Chapitre II: Droits et obligations des associés
+#### Chapitre II Droits et obligations des associés
 
 ##### A. Parts sociales
 
-###### I. En général
+###### I. Titre
 
-###### Art. 789
+###### Art. 784
 
-<sup>1</sup> L’apport à effectuer par chaque associé détermine sa part sociale.
+<sup>1</sup> Si des parts sociales sont constatées par un titre, celui-ci ne constitue qu’un titre de preuve ou un papier-valeur nominatif.
 
-<sup>2</sup> Celle-ci ne peut être aliénée par acte entre vifs ou par disposition pour cause de mort, même entre associés, qu’en conformité des règles suivantes.
+<sup>2</sup> Le titre constatant les parts sociales doit contenir les mêmes renvois aux droits et obligations statutaires que l’acte de souscription des parts sociales.
 
-<sup>3</sup> Si la part sociale est constatée par un titre, celui-ci n’a pas le caractère d’un papier-valeur et ne constitue qu’une preuve.
-
-<sup>4</sup> Une part sociale ne peut être constatée par un titre que pour le tout.
-
-###### II. Registre <br>des parts <br>sociales. Liste des associés
-
-###### Art. 790
-
-<sup>1</sup> Toutes les parts sociales sont consignées sur un registre. Celui-ci mentionne le nom des associés, la valeur des apports et les prestations de chaque associé, ainsi que tout transfert des parts sociales et toute modification de ces faits.
-
-<sup>2</sup> Au début de chaque année civile, une liste indiquant les noms des associés, les apports et les prestations, signée par les gérants, est remise au Bureau du registre du commerce, à moins que les gérants ne déclarent qu’aucun changement n’est intervenu depuis le dépôt de la dernière liste.
-
-<sup>3</sup> Les listes déposées sont publiques.
-
-<sup>4</sup> Les gérants répondent personnellement et solidairement de tout dommage causé par la tenue défectueuse du registre des parts sociales et des listes, ainsi que par les mentions inexactes.
-
-###### III. Transfert
+###### II. Transfert
 
 ###### 1. Cession
 
+###### a. Forme
+
+###### Art. 785
+
+<sup>1</sup> La cession de parts sociales et l’obligation de céder des parts sociales doivent revêtir la forme écrite.
+
+<sup>2</sup> Le contrat de cession doit contenir les mêmes renvois aux droits et obligations statutaires que l’acte de souscription des parts sociales.
+
+###### b. Exigences relatives à l’approbation
+
+###### Art. 786
+
+<sup>1</sup> La cession de parts sociales requiert l’approbation de l’assemblée des associés. Cette dernière peut refuser son approbation sans en indiquer les motifs.
+
+<sup>2</sup> Les statuts peuvent déroger à cette réglementation:
+
+- 1. en renonçant à exiger l’approbation de la cession;
+- 2. en déterminant les motifs pour lesquels l’approbation de la cession peut être refusée;
+- 3. en prévoyant que l’approbation peut être refusée si la société propose à l’aliénateur de lui reprendre ses parts sociales à leur valeur réelle;
+- 4. en excluant la cession de parts sociales;
+- 5. en prévoyant que l’approbation peut être refusée lorsque l’exécution d’une obligation d’effectuer des versements supplémentaires ou de fournir des prestations accessoires est douteuse et que les sûretés exigées par la société n’ont pas été fournies.
+
+<sup>3</sup> Lorsque les statuts excluent la cession de parts sociales ou que l’assemblée des associés refuse de l’approuver, le droit de sortir de la société pour de justes motifs est réservé.
+
+###### c. Moment du transfert
+
+###### Art. 787
+
+<sup>1</sup> Lorsque l’assemblée des associés doit approuver la cession de parts sociales, celle-ci ne déploie ses effets qu’une fois l’approbation donnée.
+
+<sup>2</sup> L’approbation est réputée accordée si l’assemblée des associés ne la refuse pas dans les six mois qui suivent la réception de la requête.
+
+###### 2. Modes particuliers d’acquisition
+
+###### Art. 788
+
+<sup>1</sup> Lorsque des parts sociales sont acquises par succession, par partage successoral, en vertu du régime matrimonial ou dans une procédure d’exécution forcée, l’ensemble des droits et obligations qui y sont attachés passent à l’acquéreur sans l’approbation de l’assemblée des associés.
+
+<sup>2</sup> Pour pouvoir exercer son droit de vote et les droits qui y sont attachés, l’acquéreur doit toutefois être reconnu en tant qu’associé avec droit de vote par l’assemblée des associés.
+
+<sup>3</sup> L’assemblée des associés ne peut lui refuser la reconnaissance que si la société lui propose de lui reprendre ses parts sociales à leur valeur réelle au moment de la requête. L’offre peut être faite pour le propre compte de la société, pour le compte d’autres associés ou pour celui de tiers. Si l’acquéreur ne rejette pas l’offre de reprise de la société dans le délai d’un mois après qu’il a eu connaissance de la valeur réelle, l’offre est réputée acceptée.
+
+<sup>4</sup> La reconnaissance est réputée accordée si l’assemblée des associés ne la refuse pas dans les six mois suivant le dépôt de la demande.
+
+<sup>5</sup> Les statuts peuvent renoncer à l’exigence de la reconnaissance.
+
+###### 3. Détermination de la valeur réelle
+
+###### Art. 789
+
+<sup>1</sup> Lorsque la loi ou les statuts se réfèrent à la valeur réelle des parts sociales, les parties peuvent requérir du juge qu’il détermine cette dernière.
+
+<sup>2</sup> Le juge répartit les frais de la procédure et de l’estimation selon son pouvoir d’appréciation.
+
+###### 4. Usufruit
+
+###### Art. 789*a*
+
+<sup>1</sup> Les dispositions concernant le transfert de parts sociales s’appliquent par analogie à la constitution d’un usufruit sur une part sociale.
+
+<sup>2</sup> Lorsque les statuts excluent la cession de parts sociales, la constitution d’un usufruit sur une part sociale est également exclue.
+
+###### 5. Droit de gage
+
+###### Art. 789*b*
+
+<sup>1</sup> Les statuts peuvent prévoir que la constitution d’un droit de gage sur une part sociale requiert l’approbation de l’assemblée des associés. Celle-ci ne peut refuser son approbation que pour de justes motifs.
+
+<sup>2</sup> Lorsque les statuts excluent la cession de parts sociales, la constitution d’un droit de gage sur une part sociale est également exclue.
+
+###### III. Registre des parts sociales
+
+###### Art. 790
+
+<sup>1</sup> La société tient un registre des parts sociales.
+
+<sup>2</sup> Le registre des parts sociales doit mentionner:
+
+- 1. le nom et l’adresse des associés;
+- 2. le nombre, la valeur nominale et les éventuelles catégories des parts sociales détenues par chaque associé;
+- 3. le nom et l’adresse des usufruitiers;
+- 4. le nom et l’adresse des créanciers gagistes.
+
+<sup>3</sup> Les associés qui ne sont pas autorisés à exercer le droit de vote et les droits qui y sont attachés sont désignés comme étant des associés sans droit de vote.
+
+<sup>4</sup> Chaque associé a le droit de consulter le registre des parts sociales.
+
+###### IV. Inscription au registre du commerce
+
 ###### Art. 791
 
-<sup>1</sup> La cession d’une part sociale n’a d’effet à l’égard de la société que si elle a été notifiée à cette dernière et inscrite sur le registre des parts sociales.
+<sup>1</sup> Les associés doivent être inscrits au registre du commerce, avec indication de leur nom, de leur domicile et de leur lieu d’origine ainsi que du nombre et de la valeur nominale des parts sociales qu’ils détiennent.
 
-<sup>2</sup> Cette inscription ne peut avoir lieu qu’avec le consentement des trois quarts des associés et lorsque ceux-ci représentent en même temps les trois quarts au moins du capital social.
+<sup>2</sup> La réquisition d’inscription incombe à la société.
 
-<sup>3</sup> Les statuts peuvent subordonner à d’autres conditions ou totalement interdire la cession de parts sociales.
-
-<sup>4</sup> La cession et la promesse de cession d’une part sociale ne seront valables que si elles sont constatées par acte authentique.
-
-###### 2. Succession. Régime <br>matrimonial
+###### V. Propriété de plusieurs ayants droit
 
 ###### Art. 792
 
-<sup>1</sup> L’acquisition d’une part sociale par voie de succession ou en vertu du régime matrimonial n’est subordonnée au consentement des autres associés que si les statuts le prévoient.
+Lorsqu’une part sociale est la propriété de plusieurs ayants droit, ceux-ci:
 
-<sup>2</sup> Même lorsque les statuts prévoient ce consentement, l’inscription ne peut être refusée que si la part sociale est reprise à sa valeur réelle par un acquéreur que désigne la société.
+- 1. désignent en commun une personne pour les représenter; ils ne peuvent exercer les droits attachés à cette part sociale que par l’intermédiaire de cette personne;
+- 2. sont solidairement tenus d’effectuer les versements supplémentaires et de fournir les prestations accessoires.
 
-###### IV. Exécution forcée
-
-###### 1. Dénonciation et liquidation <br>de la société
+##### B. Apports à libérer
 
 ###### Art. 793
 
-<sup>1</sup> En cas de faillite d’un associé, l’administration de la faillite peut, après un avertissement donné au moins six mois à l’avance, demander la dissolution de la société. Le même droit appartient au créancier qui a fait saisir la part d’un associé.
+<sup>1</sup> Les associés doivent libérer un apport correspondant au prix d’émission de leurs parts sociales.
 
-<sup>2</sup> Lorsque la dénonciation a entraîné la dissolution et la liquidation de la société, les liquidateurs doivent remettre à l’administration de la faillite ou à l’office des poursuites la part de liquidation revenant à l’associé poursuivi.
+<sup>2</sup> Les apports libérés ne peuvent pas être restitués.
 
-###### 2. Moyens <br>d’éviter la dissolution
+##### C. Responsabilité des associés
 
 ###### Art. 794
 
-<sup>1</sup> La dénonciation n’entraîne pas la dissolution et la liquidation dans les cas suivants, s’ils se produisent avant l’inscription de la dissolution:
+Les dettes de la société ne sont garanties que par l’actif social.
 
-- 1. la masse en faillite ou le créancier poursuivant a été désintéressé par la société ou par les autres associés;
-- 2. tous les associés non poursuivis se déclarent d’accord que la part soit mise aux enchères par l’administration de la faillite ou l’office des poursuites et que l’adjudicataire soit admis dans la société avec tous les droits et obligations d’un nouvel associé;
-- 3. la part de l’associé poursuivi est reprise, avec le consentement de tous les associés, de l’administration de la faillite ou de l’office des poursuites, par un autre associé ou un tiers;
-- 4. la majorité des associés, représentant la majorité du capital social, décide d’exclure l’associé poursuivi et de liquider ses droits en lui attribuant la valeur réelle de sa part, tout en observant les dispositions sur la réduction du capital social si et dans la mesure où la valeur nominale du capital social doit être réduite à la suite de cette prestation.
+##### D. Versements supplémentaires et prestations accessoires
 
-<sup>2</sup> Le montant de la reprise et la somme par laquelle les droits de l’associé exclu ont été liquidés doivent être remis à l’administration de la faillite ou à l’office des poursuites.
+###### I. Versements supplémentaires
 
-###### V. Division
+###### 1. Principe et montant
 
 ###### Art. 795
 
-La division d’une part et l’aliénation d’une fraction de part sont permises lorsque les statuts ne l’interdisent point et que les fractions ne sont pas inférieures à 1000 francs. Ces opérations doivent, pour être valables, recueillir le même assentiment et être l’objet de la même inscription que la cession d’une part entière.
+<sup>1</sup> Les statuts peuvent obliger les associés à effectuer des versements supplémentaires.
 
-###### VI. Acquisition par un coassocié
+<sup>2</sup> Lorsque les statuts prévoient une obligation d’effectuer des versements supplémentaires, ils fixent le montant des versements supplémentaires afférents à une part sociale. Ce montant ne peut dépasser le double de la valeur nominale de cette part sociale.
+
+<sup>3</sup> Les associés sont tenus uniquement à l’exécution des versements supplémentaires afférents à leurs parts sociales.
+
+###### 2. Exigibilité
+
+###### Art. 795*a*
+
+<sup>1</sup> Les versements supplémentaires sont requis par les gérants.
+
+<sup>2</sup> Ils ne sont exigibles que lorsque:
+
+- 1. la somme du capital social et des réserves légales n’est plus couverte;
+- 2. la société ne peut continuer à gérer ses affaires de manière diligente sans ces moyens additionnels;
+- 3. la société a besoin de fonds propres pour un motif prévu par les statuts.
+
+<sup>3</sup> L’ouverture de la faillite rend exigibles les versements supplémentaires encore dus.
+
+###### 3. Restitution
+
+###### Art. 795*b*
+
+Les versements supplémentaires effectués ne peuvent être restitués, en tout ou en partie, qu’au moyen de fonds propres dont la société peut librement disposer; un expert-réviseur agréé doit l’attester par écrit.
+
+###### 4. Réduction
+
+###### Art. 795*c*
+
+<sup>1</sup> Une obligation statutaire d’effectuer des versements supplémentaires ne peut être réduite ou supprimée que si le capital social et les réserves légales sont entièrement couverts.
+
+<sup>2</sup> Les dispositions concernant la réduction du capital social sont applicables par analogie.
+
+###### 5. Maintien
+
+###### Art. 795*d*
+
+<sup>1</sup> Sous réserve des restrictions qui suivent, l’obligation des associés qui quittent la société d’effectuer des versements supplémentaires subsiste durant trois ans. L’inscription au registre du commerce détermine le moment de la sortie.
+
+<sup>2</sup> Les associés qui ont quitté la société ne sont tenus d’effectuer des versements supplémentaires qu’en cas de faillite de la société.
+
+<sup>3</sup> L’obligation d’effectuer des versements supplémentaires s’éteint dans la mesure où elle a été remplie par les acquéreurs subséquents des parts sociales.
+
+<sup>4</sup> L’obligation d’un associé qui a quitté la société d’effectuer des versements supplémentaires ne peut être étendue.
+
+###### II. Prestations accessoires
 
 ###### Art. 796
 
-<sup>1</sup> Les dispositions qui régissent le transfert d’une part sociale s’appliquent aussi à l’acquisition par un associé.
+<sup>1</sup> Les statuts peuvent obliger les associés à fournir des prestations accessoires.
 
-<sup>2</sup> La part d’un associé qui acquiert la totalité ou une fraction de la part d’un autre associé est augmentée de la valeur nominale correspondante.
+<sup>2</sup> Ils ne peuvent prévoir que des obligations de fournir des prestations accessoires qui servent le but de la société ou qui visent à assurer le maintien de son indépendance ou le maintien de la composition du cercle des associés.
 
-###### VII. Parts <br>indivises entre plusieurs associés
+<sup>3</sup> L’objet et l’étendue des obligations d’effectuer des prestations accessoires afférentes à une part sociale ainsi que les autres éléments qui, selon les circonstances, s’avèrent essentiels doivent être déterminés par les statuts. Ceux-ci peuvent renvoyer à un règlement de l’assemblée des associés pour les détails.
+
+<sup>4</sup> L’obligation statutaire d’effectuer un paiement en espèces ou de fournir une autre prestation de nature patrimoniale est régie par les dispositions relatives à l’obligation d’effectuer des versements supplémentaires lorsqu’aucune contre-prestation équitable n’est prévue et que la prestation sert à couvrir un besoin de la société en fonds propres.
+
+###### III. Introduction subséquente
 
 ###### Art. 797
 
-<sup>1</sup> Lorsqu’une part sociale est indivise entre plusieurs associés, ceux-ci doivent désigner un représentant commun.
+L’introduction subséquente et l’extension des obligations statutaires d’effectuer des versements supplémentaires ou de fournir des prestations accessoires requièrent l’approbation de l’ensemble des associés concernés.
 
-<sup>2</sup> Tant que cette part n’est pas divisée, ils sont tenus solidairement envers la société des prestations y afférentes.
+##### E. Dividendes, intérêts et tantièmes
 
-##### B. Versements
-
-###### I. Obligation <br>et mode de les opérer
+###### I. Dividendes
 
 ###### Art. 798
 
-<sup>1</sup> Sauf disposition contraire des statuts, l’associé se libère en argent proportionnellement à la valeur nominale de sa part. Demeurent réservées les prescriptions relatives aux apports en nature.
+<sup>1</sup> Des dividendes ne peuvent être prélevés que sur le bénéfice résultant du bilan et sur les réserves constituées à cet effet.
 
-<sup>2</sup> L’obligation de libérer les parts sociales ne peut être l’objet d’une remise ou d’une prorogation qu’en cas de réduction du capital social.
+<sup>2</sup> Les dividendes ne peuvent être fixés qu’après que les affectations aux réserves légales et statutaires ont été opérées conformément à la loi et aux statuts.
 
-###### II. Demeure
+<sup>3</sup> Les dividendes sont fixés proportionnellement à la valeur nominale des parts sociales; lorsque des versements supplémentaires ont été effectués, leur montant est ajouté à la valeur nominale des parts sociales pour fixer les dividendes; les statuts peuvent prévoir un autre mode de détermination des dividendes.
 
-###### 1. Intérêts <br>moratoires. Exclusion
+###### II. Intérêts
+
+###### Art. 798*a*
+
+<sup>1</sup> Il ne peut être versé d’intérêts sur le capital social et les versements supplémentaires effectués.
+
+<sup>2</sup> Le versement d’intérêts intercalaires est admissible. La disposition du droit de la société anonyme concernant les intérêts intercalaires est applicable par analogie.
+
+###### III. Tantièmes
+
+###### Art. 798*b*
+
+Les statuts peuvent prévoir l’attribution de tantièmes aux gérants. Les dispositions du droit de la société anonyme concernant les tantièmes sont applicables par analogie.
+
+##### F. Parts sociales privilégiées
 
 ###### Art. 799
 
-<sup>1</sup> L’associé qui ne verse pas dans le délai fixé le montant qui lui est réclamé doit des intérêts moratoires; il est passible, en outre, de la peine conventionnelle dont les statuts frappent l’associé en demeure.
+Les dispositions du droit de la société anonyme concernant les actions privilégiées s’appliquent par analogie aux parts sociales privilégiées.
 
-<sup>2</sup> Si, malgré une double sommation faite par lettre recommandée, le paiement n’a pas lieu dans un délai à fixer et qui ne sera pas inférieur à un mois, l’associé en demeure peut être exclu de la société. L’associé exclu continue à répondre des versements dus.
-
-###### 2. Réalisation <br>de la part sociale
+##### G. Restitution de prestations
 
 ###### Art. 800
 
-<sup>1</sup> La société peut vendre aux enchères publiques la part du membre exclu, à moins qu’elle ne soit reprise à sa valeur réelle par un autre associé. Un autre mode de réalisation n’est admissible que de l’assentiment de tous les associés, y compris celui qui a été exclu.
+Les dispositions du droit de la société anonyme concernant la restitution de prestations s’appliquent par analogie à la restitution de prestations de la société aux associés, aux gérants et aux personnes qui leur sont proches.
 
-<sup>2</sup> Si le montant réalisé est supérieur au versement dû, l’excédent revient à l’associé exclu.
-
-###### 3. Responsabilité pour le <br>découvert
+##### H. Rapport de gestion, réserves et publication
 
 ###### Art. 801
 
-<sup>1</sup> Lorsque la réalisation de la part de l’associé exclu laisse un découvert, tous ses prédécesseurs qui ont été inscrits sur le registre des parts sociales dans les cinq années antérieures à sa propre inscription en sont subsidiairement responsables envers la société, à moins qu’ils n’aient cessé d’être associés plus de dix ans avant l’exclusion.
+Les dispositions du droit de la société anonyme concernant le rapport de gestion, les réserves ainsi que la publication des comptes annuels et des comptes de groupe sont applicables par analogie.
 
-<sup>2</sup> Cette responsabilité est réglée selon l’ordre des inscriptions, avec droit de recours contre les associés qui précédent. L’un de ceux-ci peut être recherché dès l’instant où l’associé ultérieurement inscrit n’a pas payé dans le mois à compter de la sommation à lui faite.
+##### J. Remise du rapport de gestion
 
-##### C. Responsabilité des <br>associés
+###### Art. 801*a*
+
+<sup>1</sup> Le rapport de gestion et le rapport de révision doivent être remis aux associés au plus tard lors de la convocation à l’assemblée ordinaire des associés.
+
+<sup>2</sup> Les associés peuvent se faire remettre le rapport de gestion après l’assemblée des associés dans la forme approuvée par cette dernière.
+
+##### K. Droit aux renseignements et à la consultation
 
 ###### Art. 802
 
-<sup>1</sup> Les associés sont tenus solidairement, comme des associés en nom collectif, de toutes les obligations de la société, mais jusqu’à concurrence seulement du montant du capital social inscrit.
+<sup>1</sup> Chaque associé peut exiger des gérants des renseignements sur toutes les affaires de la société.
 
-<sup>2</sup> Ils sont exonérés de cette responsabilité dans la mesure où le capital social a été versé. Cette exonération n’a pas lieu si le capital social a été réduit par des restitutions, par la perception indue de bénéfices ou d’intérêts, à moins que ce ne soient des intérêts intercalaires.
+<sup>2</sup> Lorsqu’une société n’a pas d’organe de révision, chaque associé peut consulter les livres et les dossiers sans restrictions. Lorsqu’elle a un organe de révision, le droit de consulter les livres et les dossiers n’est accordé que dans la mesure où un intérêt légitime est rendu vraisemblable.
 
-<sup>3</sup> Les associés ont les uns contre les autres un droit de recours proportionné au montant de leurs parts sociales.
+<sup>3</sup> S’il existe un risque que l’associé utilise les informations obtenues pour des buts étrangers à la société et au préjudice de cette dernière, les gérants peuvent lui refuser le renseignement ou la consultation dans la mesure nécessaire; sur requête de l’associé, l’assemblée des associés décide.
 
-<sup>4</sup> Lorsque la société est dissoute, les liquidateurs ou l’administration de la faillite doivent déterminer les sommes dont sont tenus les divers associés et en exiger le versement.
+<sup>4</sup> Si l’assemblée des associés refuse indûment le renseignement ou la consultation, le juge statue sur requête de l’associé.
 
-##### D. Versements supplémentaires
+##### L. Devoir de fidélité et interdiction de faire concurrence
 
 ###### Art. 803
 
-<sup>1</sup> Les statuts peuvent obliger les associés à opérer, au-delà de leurs parts sociales, des versements supplémentaires. Ceux-ci ne doivent être affectés qu’à éteindre les pertes ressortant du bilan et ils ne sont pas soumis aux règles concernant le capital social.
+<sup>1</sup> Les associés sont tenus à la sauvegarde du secret des affaires.
 
-<sup>2</sup> Les dispositions des statuts qui exigent ces versements supplémentaires ne sont valables que si elles limitent l’ensemble de ces versements à un montant déterminé ou proportionné au capital social.
+<sup>2</sup> Ils s’abstiennent de tout ce qui porte préjudice aux intérêts de la société. Ils ne peuvent en particulier gérer des affaires qui leur procureraient un avantage particulier et qui seraient préjudiciables au but de la société. Les statuts peuvent prévoir que les associés doivent s’abstenir de faire concurrence à la société.
 
-<sup>3</sup> Une décision de la société ordonne les versements supplémentaires et ci détermine le montant, qui, sauf disposition contraire, sera proportionné aux parts sociales.
+<sup>3</sup> Un associé peut, moyennant l’approbation écrite de tous les autres associés, exercer des activités qui violent le devoir de fidélité ou une éventuelle interdiction de faire concurrence. Les statuts peuvent prévoir, à la place, que l’approbation de l’assemblée des associés est nécessaire.
 
-<sup>4</sup> Les règles concernant la demeure en matière de versement des apports et la réalisation des parts sociales s’appliquent à ces prestations supplémentaires; si un associé est exclu, ceux qui le précèdent ne répondent pas du montant dû à titre de versement supplémentaire.
+<sup>4</sup> Les dispositions particulières relatives à l’interdiction pour les gérants de faire concurrence sont réservées.
 
-##### E. Droit aux <br>bénéfices
-
-###### I. En général
-
-###### Art. 804
-
-<sup>1</sup> Sauf disposition contraire des statuts, les associés ont droit au bénéfice net qui résulte du bilan annuel, et cela proportionnellement à ce qu’ils ont versé sur leurs parts.
-
-<sup>2</sup> Il ne peut pas être versé d’intérêts sur le capital social; cependant, des intérêts intercalaires peuvent être payés d’après les règles prévues pour la société anonyme.
-
-###### II. Bilan et fonds de réserve
-
-###### Art. 805
-
-Les règles de la société anonyme en matière de bilan et de fonds de réserve s’appliquent à la société à responsabilité limitée.
-
-###### III. Restitution de parts <br>de bénéfice
-
-###### Art. 806
-
-<sup>1</sup> L’associé ou le gérant qui a perçu indûment des bénéfices doit les restituer à la société.
-
-<sup>2</sup> Si l’associé ou le gérant était de bonne foi, la restitution ne peut être réclamée que dans la mesure où elle est nécessaire pour désintéresser les créanciers de la société.
-
-<sup>3</sup> L’action en restitution se prescrit par cinq ans ou, si la perception a eu lieu de bonne foi, par deux ans dès la réception du paiement.
-
-##### F. Acquisition ou nantissement de parts sociales par la société
-
-###### Art. 807
-
-<sup>1</sup> Aussi longtemps que les parts sociales ne sont pas entièrement libérées, la société ne peut ni les acquérir ni les recevoir en nantissement, si ce n’est en paiement de créances qui ne résultent pas de la participation consentie par l’associé.
-
-<sup>2</sup> Elle peut acquérir des parts entièrement libérées, mais seulement par un prélèvement d’actifs excédant le capital social.
-
-#### Chapitre III: Organisation de la société
+#### Chapitre III Organisation de la société
 
 ##### A. Assemblée des associés
 
-###### I. Décisions <br>de la société
+###### I. Attributions
+
+###### Art. 804
+
+<sup>1</sup> L’assemblée des associés est l’organe suprême de la société.
+
+<sup>2</sup> Elle a le droit intransmissible:
+
+- 1. de modifier les statuts;
+- 2. de nommer et de révoquer les gérants;
+- 3. de nommer et de révoquer les membres de l’organe de révision et le réviseur des comptes de groupe;
+- 4. d’approuver le rapport annuel et les comptes de groupe;
+- 5. d’approuver les comptes annuels et de déterminer l’emploi du bénéfice résultant du bilan, en particulier de fixer les dividendes et les tantièmes;
+- 6. de déterminer l’indemnité des gérants;
+- 7. de donner décharge aux gérants;
+- 8. d’approuver la cession de parts sociales ou de reconnaître un acquéreur en tant qu’associé ayant le droit de vote;
+- 9. d’approuver la constitution d’un droit de gage sur des parts sociales, lorsque les statuts le prévoient;
+- 10. de décider de l’exercice des droits statutaires de préférence, de préemption ou d’emption;
+- 11. d’autoriser les gérants à acquérir pour la société des parts sociales propres, ou d’approuver une telle acquisition;
+- 12. d’adopter un règlement relatif à l’obligation de fournir des prestations accessoires, lorsque les statuts y renvoient;
+- 13. d’approuver les activités des gérants et des associés qui sont contraires au devoir de fidélité ou à l’interdiction de faire concurrence, pour autant que les statuts renoncent à l’exigence de l’approbation de tous les associés;
+- 14. de décider de requérir du juge l’exclusion d’un associé pour de justes motifs;
+- 15. d’exclure un associé pour un motif prévu par les statuts;
+- 16. de dissoudre la société;
+- 17. d’approuver les opérations des gérants que les statuts soumettent à son approbation;
+- 18. de prendre les décisions sur les objets que la loi ou les statuts lui réservent ou que les gérants lui soumettent.
+
+<sup>3</sup> L’assemblée des associés nomme les directeurs, les fondés de procuration et les mandataires commerciaux. Les statuts peuvent aussi conférer ce droit aux gérants.
+
+###### II. Convocation et tenue
+
+###### Art. 805
+
+<sup>1</sup> L’assemblée des associés est convoquée par les gérants et, au besoin, par l’organe de révision. Les liquidateurs ont également le droit de la convoquer.
+
+<sup>2</sup> L’assemblée ordinaire des associés a lieu chaque année dans les six mois qui suivent la clôture de l’exercice annuel. Les assemblées extraordinaires des associés sont convoquées conformément aux statuts et aussi souvent qu’il est nécessaire.
+
+<sup>3</sup> L’assemblée des associés est convoquée 20 jours au moins avant la date de la réunion. Les statuts peuvent prolonger ce délai ou le réduire à un minimum de dix jours. La possibilité de tenir une assemblée universelle est réservée.
+
+<sup>4</sup> Les décisions de l’assemblée des associés peuvent aussi être prises par écrit, à moins qu’une discussion ne soit requise par un associé.
+
+<sup>5</sup> Pour le surplus, les dispositions du droit de la société anonyme relatives à l’assemblée générale s’appliquent par analogie en ce qui concerne:
+
+- 1. la convocation;
+- 2. le droit de convocation et de proposition des associés;
+- 3. l’objet des délibérations;
+- 4. les propositions;
+- 5. l’assemblée universelle;
+- 6. les mesures préparatoires;
+- 7. le procès-verbal;
+- 8. la représentation des associés;
+- 9. la participation sans droit.
+
+###### III. Droit de vote
+
+###### 1. Détermination
+
+###### Art. 806
+
+<sup>1</sup> Le droit de vote de chaque associé se détermine en fonction de la valeur nominale des parts sociales qu’il détient. Chaque associé a droit à une voix au moins. Les statuts peuvent toutefois limiter le nombre de voix des titulaires de plusieurs parts sociales.
+
+<sup>2</sup> Les statuts peuvent déterminer le droit de vote indépendamment de la valeur nominale, de telle sorte que chaque part sociale donne droit à une voix. Dans ce cas, les parts sociales dont la valeur nominale est la plus basse doivent avoir une valeur nominale qui correspond au moins à un dixième de celle des autres parts sociales.
+
+<sup>3</sup> La détermination du droit de vote proportionnellement au nombre de parts sociales ne s’applique pas lorsqu’il s’agit:
+
+- 1. de désigner les membres de l’organe de révision;
+- 2. de désigner les experts chargés de vérifier tout ou partie de la gestion;
+- 3. de décider l’ouverture d’une action en responsabilité.
+
+###### 2. Interdiction <br>de voter
+
+###### Art. 806*a*
+
+<sup>1</sup> Les personnes qui ont coopéré d’une manière quelconque à la gestion des affaires ne peuvent prendre part aux décisions qui donnent décharge aux gérants.
+
+<sup>2</sup> Lorsque la société est appelée à décider de l’acquisition de parts sociales propres, l’associé qui cède les parts sociales en question ne peut prendre part à la décision.
+
+<sup>3</sup> Les associés qui souhaitent exercer des activités qui sont contraires au devoir de fidélité ou à l’interdiction de faire concurrence ne peuvent prendre part à la décision concernant ces activités.
+
+###### 3. Usufruit
+
+###### Art. 806*b*
+
+Lorsqu’une part sociale est remise en usufruit, l’usufruitier exerce le droit de vote et les droits qui y sont attachés. Celui-ci est responsable envers le propriétaire s’il ne prend pas les intérêts de ce dernier en équitable considération dans l’exercice de ses droits.
+
+###### IV. Droit de veto
+
+###### Art. 807
+
+<sup>1</sup> Les statuts peuvent prévoir l’institution, en faveur des associés, d’un droit de veto contre certaines décisions de l’assemblée des associés. Ils doivent définir les décisions contre lesquelles le droit de veto peut être exercé.
+
+<sup>2</sup> L’introduction subséquente d’un droit de veto requiert l’approbation de tous les associés.
+
+<sup>3</sup> Le droit de veto est incessible.
+
+###### V. Décisions
+
+###### 1. En général
 
 ###### Art. 808
 
-<sup>1</sup> L’assemblée des associés est le pouvoir suprême de la société.
+Si la loi ou les statuts n’en disposent pas autrement, l’assemblée des associés prend ses décisions et procède aux élections à la majorité absolue des voix représentées.
 
-<sup>2</sup> Les statuts peuvent substituer au vote en assemblée des associés une votation par correspondance pour tout ou partie des décisions à prendre par la société.
+###### 2. Voix <br>prépondérante
 
-<sup>3</sup> Sauf disposition contraire de la loi ou des statuts, les décisions sont prises à la majorité absolue des voix émises. Lorsque la votation a lieu par correspondance, la majorité se calcule sur l’ensemble des voix appartenant aux associés.
+###### Art. 808*a*
 
-<sup>4</sup> Sauf disposition contraire des statuts, les associés exercent leur droit de vote proportionnellement à la valeur de leur part, chaque montant de 1000 francs donnant droit à une voix. Toutefois, le droit de vote ne peut être retiré par les statuts.
+Le président de l’assemblée des associés a voix prépondérante. Les statuts peuvent prévoir une autre réglementation.
 
-<sup>5</sup> Aucun associé ne peut exercer son droit de vote dans les décisions relatives à sa décharge.
+###### 3. Décisions importantes
 
-<sup>6</sup> Le droit d’attaquer des décisions de la société est soumis aux règles prescrites pour la société anonyme.
+###### Art. 808*b*
 
-###### II. Convocation
+<sup>1</sup> Une décision de l’assemblée des associés recueillant au moins les deux tiers des voix représentées et la majorité absolue du capital social pour lequel le droit de vote peut être exercé est nécessaire pour:
+
+- 1. modifier le but social;
+- 2. introduire des parts sociales à droit de vote privilégié;
+- 3. rendre plus difficile, exclure ou faciliter le transfert de parts sociales;
+- 4. approuver la cession de parts sociales ou reconnaître un acquéreur en tant qu’associé ayant le droit de vote;
+- 5. augmenter le capital social;
+- 6. limiter ou supprimer le droit de souscription préférentiel;
+- 7. approuver les activités des gérants et des associés qui violent le devoir de fidélité ou la prohibition de faire concurrence;
+- 8. décider de requérir du juge l’exclusion d’un associé pour de justes motifs;
+- 9. exclure un associé pour un motif prévu par les statuts;
+- 10. transférer le siège de la société;
+- 11. dissoudre la société.
+
+<sup>2</sup> Les dispositions statutaires qui prévoient pour certaines décisions une plus forte majorité que celle prévue par la loi ne peuvent être adoptées qu’à la majorité prévue.
+
+###### VI. Contestation des décisions de l’assemblée des associés
+
+###### Art. 808*c*
+
+Les dispositions du droit de la société anonyme concernant la contestation des décisions de l’assemblée générale s’appliquent par analogie à la contestation des décisions de l’assemblée des associés.
+
+##### B. Gestion et représentation
+
+###### I. Désignation des gérants et organisation
 
 ###### Art. 809
 
-<sup>1</sup> Une assemblée des associés est convoquée par les gérants chaque année dans les six mois qui suivent la clôture de l’exercice annuel, en outre conformément aux statuts et enfin aussi souvent que l’intérêt de la société l’exige.
+<sup>1</sup> Les associés exercent collectivement la gestion de la société. Les statuts peuvent régler la gestion de manière différente.
 
-<sup>2</sup> Un ou plusieurs associés représentant le dixième au moins du capital social peuvent aussi requérir la convocation de l’assemblée, en indiquant le but poursuivi.
+<sup>2</sup> Seules des personnes physiques peuvent être désignées comme gérants. Lorsqu’une personne morale ou une société commerciale a la qualité d’associé, elle désigne le cas échéant une personne physique qui exerce cette fonction à sa place. Dans ce cas, les statuts peuvent prévoir que l’approbation de l’assemblée des associés est nécessaire.
 
-<sup>3</sup> Si les gérants ne donnent pas suite à cette requête dans un délai convenable, la convocation est ordonnée par le juge, à la demande des requérants.
+<sup>3</sup> Si la société a plusieurs gérants, l’assemblée des associés règle la présidence.
 
-<sup>4</sup> La convocation de l’assemblée, de même que l’invitation à voter par correspondance, ont lieu, avec indication de l’ordre du jour, au moins cinq jours à l’avance, en la forme prévue dans les statuts ou, si les statuts ne disposent rien à cet égard, par lettre recommandée.
+<sup>4</sup> Si la société a plusieurs gérants, ceux-ci prennent leurs décisions à la majorité des voix émises. Le président a voix prépondérante. Les statuts peuvent prévoir une réglementation différente.
 
-<sup>5</sup> Tous les associés peuvent, s’il n’y a pas d’opposition, tenir une assemblée des associés sans observer les formes prévues pour sa convocation. Aussi longtemps qu’ils sont présents, cette assemblée a le droit de délibérer et de statuer valablement sur les objets qui sont du ressort de l’assemblée des associés.
-
-###### III. Pouvoirs
+###### II. Attributions des gérants
 
 ###### Art. 810
 
-<sup>1</sup> L’assemblée des associés a le droit inaliénable:
+<sup>1</sup> Les gérants sont compétents pour toutes les affaires qui ne sont pas attribuées à l’assemblée des associés par la loi ou les statuts.
 
-- 1. d’adopter et de modifier les statuts;
-- 2. de désigner des gérants et de les révoquer;
-- 3. de désigner les contrôleurs, sous réserve des droits accordés aux associés non gérants en matière de contrôle;
-- 4. d’approuver le compte de profits et pertes, ainsi que le bilan et de déterminer l’emploi du bénéfice net;
-- 5. de donner décharge aux gérants;
-- 6. de diviser des parts sociales;
-- 7. d’appeler les versements supplémentaires prévus par les statuts;
-- 8. d’intenter contre les organes sociaux ou contre des associés individuellement les actions de la société pour des dommages résultant de sa fondation où de la gestion.
+<sup>2</sup> Sous réserve des dispositions qui suivent, ils ont les attributions intransmissibles et inaliénables suivantes:
 
-<sup>2</sup> Rentrent aussi dans les pouvoirs de l’assemblée des associés, sauf disposition contraire des statuts, les appels de versements sur les parts sociales, de même que la désignation de fondés de procuration et de mandataires commerciaux pour toutes les affaires de l’entreprise.
+- 1. exercer la haute direction de la société et établir les instructions nécessaires;
+- 2. décider de l’organisation de la société dans le cadre de la loi et des statuts;
+- 3. fixer les principes de la comptabilité et du contrôle financier ainsi que le plan financier, pour autant que celui-ci soit nécessaire à la gestion de la société;
+- 4. exercer la surveillance sur les personnes chargées de parties de la gestion pour s’assurer notamment qu’elles observent la loi, les statuts, les règlements et les instructions données;
+- 5. établir le rapport de gestion (comptes annuels, rapport annuel et, le cas échéant, comptes de groupe);
+- 6. préparer l’assemblée des associés et exécuter ses décisions;
+- 7. informer le juge en cas de surendettement.
 
-##### B. Gestion <br>et représentation
+<sup>3</sup> Le président des gérants ou le gérant unique a les attributions suivantes:
 
-###### I. Par les <br>associés
+- 1. convoquer et diriger l’assemblée des associés;
+- 2. faire toutes les communications aux associés;
+- 3. s’assurer du dépôt des réquisitions nécessaires à l’office du registre du commerce.
+
+###### III. Approbation de l’assemblée des associés
 
 ###### Art. 811
 
-<sup>1</sup> Tous les associés peuvent et doivent, s’il n’en est pas disposé autrement, exercer collectivement la gestion et la représentation de la société.
+<sup>1</sup> Les statuts peuvent prévoir que les gérants:
 
-<sup>2</sup> Ces fonctions peuvent être attribuées à un ou plusieurs associés par les statuts ou par une décision de la société.
+- 1. doivent soumettre certaines décisions à l’approbation de l’assemblée des associés;
+- 2. peuvent soumettre certaines questions à l’approbation de l’assemblée des associés.
 
-<sup>3</sup> Les associés qui entrent dans la société après sa fondation n’ont le droit et l’obligation de gérer et de représenter la société que s’ils leur ont été dévolus par une décision spéciale de la société.
+<sup>2</sup> L’approbation de l’assemblée des associés ne restreint pas la responsabilité des gérants.
 
-###### II. Par des tiers
+###### IV. Devoirs de diligence et de fidélité; prohibition de faire concurrence
 
 ###### Art. 812
 
-<sup>1</sup> Les statuts ou une décision de la société peuvent aussi conférer la gestion et la représentation à des tiers.
+<sup>1</sup> Les gérants ainsi que les tiers chargés de la gestion exercent leurs attributions avec toute la diligence nécessaire et veillent fidèlement aux intérêts de la société.
 
-<sup>2</sup> Les pouvoirs et la responsabilité de ces personnes sont soumis aux règles prescrites pour les associés gérants.
+<sup>2</sup> Ils sont tenus au même devoir de fidélité que les associés.
 
-###### III. Domicile <br>des gérants
+<sup>3</sup> Ils ne peuvent faire concurrence à la société, à moins que les statuts n’en disposent autrement ou que tous les autres associés donnent leur approbation par écrit. Les statuts peuvent toutefois prévoir que seule l’approbation de l’assemblée des associés est nécessaire.
+
+###### V. Egalité de traitement
 
 ###### Art. 813
 
-<sup>1</sup> L’un au moins des gérants doit avoir son domicile en Suisse.
+Les gérants ainsi que les tiers chargés de la gestion traitent de la même manière les associés qui se trouvent dans la même situation.
 
-<sup>2</sup> Lorsque cette règle n’est plus observée, le préposé au registre du commerce impartit à la société un délai pour rétablir la situation légale; si elle ne régularise pas sa situation avant l’expiration du délai, elle est d’office déclarée dissoute.
-
-###### IV. Pouvoirs. Leur restriction et leur retrait
+###### VI. Représentation
 
 ###### Art. 814
 
-<sup>1</sup> Les gérants sont soumis aux règles de la société anonyme pour ce qui concerne l’étendue et les restrictions du droit de représentation.
+<sup>1</sup> Chaque gérant a le pouvoir de représenter la société.
 
-<sup>2</sup> Le retrait du pouvoir de gérer et de représenter a lieu, entre associés, de la même manière que dans la société en nom collectif.
+<sup>2</sup> Les statuts peuvent régler la représentation de manière différente, mais un gérant au moins doit avoir qualité pour représenter la société. Les statuts peuvent renvoyer à un règlement pour les détails.
 
-<sup>3</sup> Les pouvoirs du tiers gérant peuvent être retirés en tout temps par une décision de la société. L’action en dommages-intérêts demeure réservée.
+<sup>3</sup> La société doit pouvoir être représentée par une personne domiciliée en Suisse. Un gérant ou un directeur doit satisfaire à cette exigence.
 
-<sup>4</sup> La société répond des actes illicites commis dans la gestion des affaires sociales par une personne autorisée à la gérer ou à la représenter.
+<sup>4</sup> Le droit de la société anonyme s’applique par analogie à l’étendue et à la limitation des pouvoirs de représentation ainsi qu’aux contrats conclus entre la société et son représentant.
 
-###### V. Signature. Inscription
+<sup>5</sup> Les personnes autorisées à représenter la société signent en ajoutant leur signature personnelle à la raison sociale.
+
+<sup>6</sup> Elles doivent être inscrites au registre du commerce. Elles apposent leur signature à l’office du registre du commerce ou la lui remettent dûment légalisée.
+
+###### VII. Révocation de gérants; retrait des pouvoirs de représentation
 
 ###### Art. 815
 
-<sup>1</sup> Les gérants signent pour la société en ajoutant leur signature personnelle à la raison sociale. Ils apposent leur signature devant le fonctionnaire préposé au registre du commerce ou la lui remettent dûment légalisée, en produisant, le cas échéant, la copie certifiée conforme de la décision de la société.
+<sup>1</sup> L’assemblée des associés peut révoquer à tout moment un gérant qu’elle a nommé.
 
-<sup>2</sup> Si la société à responsabilité limitée comprend des sociétés commerciales ou des sociétés coopératives qui ont le droit de la représenter, tous les gérants de la société à responsabilité limitée sont inscrits sur le registre du commerce.
+<sup>2</sup> Chaque associé peut demander au juge de retirer ou de limiter les pouvoirs de gestion et de représentation d’un gérant pour de justes motifs, en particulier si le gérant a gravement manqué à ses devoirs ou s’il est devenu incapable de bien gérer la société.
 
-###### VI. Fondés <br>de procuration <br>et mandataires commerciaux
+<sup>3</sup> Les gérants peuvent à tout moment suspendre de ses fonctions un directeur, un fondé de procuration ou un mandataire commercial.
+
+<sup>4</sup> Si la personne suspendue de ses fonctions a été désignée par l’assemblée des associés, celle-ci est convoquée immédiatement.
+
+<sup>5</sup> L’action en dommages-intérêts de la personne révoquée ou suspendue de ses fonctions est réservée.
+
+###### VIII. Nullité des décisions
 
 ###### Art. 816
 
-Des fondés de procuration et des mandataires commerciaux pour toutes les affaires de l’entreprise ne peuvent être désignés, sauf disposition contraire des statuts, que par une décision de la société; en revanche, chaque gérant est autorisé à les révoquer.
+Les motifs de nullité des décisions de l’assemblée générale de la société anonyme s’appliquent par analogie aux décisions des gérants.
 
-###### VII. Avis <br>obligatoire en cas de diminution du capital social et d’insolvabilité
+###### IX. Responsabilité
 
 ###### Art. 817
 
-<sup>1</sup> Les règles de la société anonyme s’appliquent par analogie lorsque la moitié du capital social n’est plus couverte ou que la société est insolvable.
+La société répond des dommages résultant des actes illicites commis dans la gestion de ses affaires par une personne autorisée à la gérer ou à la représenter.
 
-<sup>2</sup> Lorsque les associés sont tenus d’opérer des versements supplémentaires et que la société est insolvable, le juge ne doit être informé que si la perte constatée par le bilan n’est pas couverte dans les trois mois.
-
-###### VIII. Prohibition de faire <br>concurrence
+##### C. Organe <br>de révision
 
 ###### Art. 818
 
-<sup>1</sup> Aucun associé gérant ne peut, dans la branche exploitée par la société et sans le consentement des autres associés, faire des opérations pour son compte personnel ou pour le compte d’un tiers ni s’intéresser à une autre entreprise à titre d’associé indéfiniment responsable ou de commanditaire, ni faire partie d’une société à responsabilité limitée.
+<sup>1</sup> Les dispositions du droit de la société anonyme concernant l’organe de révision sont applicables par analogie.
 
-<sup>2</sup> Les statuts peuvent étendre cette prohibition à tous les associés.
+<sup>2</sup> Un associé soumis à l’obligation d’effectuer des versements supplémentaires peut requérir un contrôle ordinaire des comptes annuels.
 
-##### C. Contrôle
+##### D. Carences dans l’organisation de la société
 
 ###### Art. 819
 
-<sup>1</sup> Si le pouvoir de gérer la société n’appartient pas à tous les associés, les associés non gérants ont le même droit de contrôle que les membres de la société simple qui n’ont pas la gestion.
+Les dispositions du droit de la société anonyme concernant les carences dans l’organisation de la société s’appliquent par analogie à la société à responsabilité limitée.
 
-<sup>2</sup> Les statuts peuvent substituer à ce contrôle un organe spécial, qui devra contrôler aussi la tenue du registre des parts sociales. La composition et la mission de cet organe sont régies par les dispositions sur le contrôle de la société anonyme. Chaque associé a les mêmes droits de contrôle que l’actionnaire.
-
-#### Chapitre IV: Dissolution et sortie
-
-##### A. Causes <br>de dissolution
+##### E. Perte de capital et surendettement
 
 ###### Art. 820
 
-La société est dissoute:
+<sup>1</sup> Les dispositions du droit de la société anonyme concernant l’avis obligatoire en cas de perte de capital et de surendettement de la société ainsi qu’en matière d’ouverture et d’ajournement de la faillite sont applicables par analogie.
 
-- 1. en conformité des statuts;
-- 2. par une décision en la forme authentique qui ne peut être prise, si les statuts n’en disposent autrement, qu’à la majorité des trois quarts des associés représentant au moins les trois quarts du capital social;
-- 3. par l’ouverture de la faillite;
-- 4. par un jugement, lorsqu’un associé demande la dissolution pour de justes motifs;
-- 5. pour les autres motifs prévus par la loi.
+<sup>2</sup> Le juge peut ajourner la faillite à la requête des gérants ou d’un créancier, notamment si les versements supplémentaires encore dus sont opérés sans délai et si l’assainissement de la société paraît possible.
 
-##### B. Inscription sur le registre <br>du commerce
+#### Chapitre IV Dissolution et départ
+
+##### A. Dissolution
+
+###### I. Causes
 
 ###### Art. 821
 
-La dissolution qui n’a pas pour cause la faillite est inscrite sur le registre du commerce à la diligence des gérants.
+<sup>1</sup> La société à responsabilité limitée est dissoute:
 
-##### C. Droit de <br>sortie. Exclusion par le juge
+- 1. si une des causes de dissolution prévues dans les statuts se produit;
+- 2. si l’assemblée des associés le décide;
+- 3. si la faillite de la société est ouverte;
+- 4. pour les autres motifs prévus par la loi.
+
+<sup>2</sup> Si l’assemblée des associés décide la dissolution de la société, sa décision doit faire l’objet d’un acte authentique.
+
+<sup>3</sup> Chaque associé peut requérir du juge la dissolution de la société pour de justes motifs. Le juge peut adopter une autre solution, adaptée aux circonstances et acceptable pour les intéressés, notamment l’indemnisation de l’associé demandeur pour ses parts sociales à leur valeur réelle.
+
+###### II. Conséquences
+
+###### Art. 821*a*
+
+<sup>1</sup> Les dispositions du droit de la société anonyme concernant les conséquences de la dissolution s’appliquent par analogie à la société à responsabilité limitée.
+
+<sup>2</sup> La dissolution d’une société doit être inscrite au registre du commerce. Lorsqu’une société est dissoute en vertu d’un jugement, le juge en avise sans délai l’office du registre du commerce. Lorsqu’une société est dissoute pour d’autres motifs, elle requiert son inscription au registre du commerce.
+
+##### B. Départ d’associés
+
+###### I. Sortie
 
 ###### Art. 822
 
-<sup>1</sup> Les statuts peuvent conférer aux associés le droit de sortir de la société et en subordonner l’exercice à des conditions déterminées.
+<sup>1</sup> Un associé peut requérir du juge l’autorisation de sortir de la société pour de justes motifs.
 
-<sup>2</sup> Tout associé peut demander au juge, pour de justes motifs, l’autorisation de sortir de la société ou la dissolution de celle-ci.
+<sup>2</sup> Les statuts peuvent conférer aux associés le droit de sortir de la société et en subordonner l’exercice à des conditions déterminées.
 
-<sup>3</sup> La société peut, pour de justes motifs, demander au juge l’exclusion d’un associé, si la demande recueille l’adhésion de la majorité des associés représentant la majeure partie du capital social.
+###### II. Sortie conjointe
 
-<sup>4</sup> La sortie et l’exclusion n’ont d’effet que si les règles concernant la réduction du capital social sont observées, à moins que l’associé sortant ne soit désintéressé par prélèvement d’actifs excédant le capital social ou que sa part ne soit réalisée conformément aux prescriptions sur la demeure en matière de versements ou reprise par un autre associé.
+###### Art. 822*a*
 
-##### D. Liquidation
+<sup>1</sup> Lorsqu’un associé ouvre une action tendant à la sortie de la société pour de justes motifs ou qu’il déclare exercer un droit statutaire de sortie, les gérants en informent sans délai les autres associés.
+
+<sup>2</sup> Lorsque, dans le délai de trois mois à compter de la réception de cette communication, d’autres associés ouvrent leur propre action tendant à la sortie de la société pour de justes motifs ou exercent un droit statutaire de sortie, tous les associés sortants doivent être traités de la même façon, proportionnellement à la valeur nominale de leurs parts sociales. Lorsque des versements supplémentaires ont été effectués, leur montant s’ajoute à la valeur nominale des parts sociales.
+
+###### III. Exclusion
 
 ###### Art. 823
 
-Les règles de la société anonyme s’appliquent par analogie à la nomination et à la révocation des liquidateurs, à la procédure de liquidation, à la radiation de la société au registre du commerce et à la conservation des livres.
+<sup>1</sup> La société peut requérir du juge l’exclusion d’un associé pour de justes motifs.
 
-#### Chapitre V: Responsabilité
+<sup>2</sup> Les statuts peuvent prévoir que l’assemblée des associés a le droit d’exclure un associé pour des motifs déterminés.
 
-##### Art. 824 à 826[^art_824-1]
+<sup>3</sup> Les dispositions concernant la sortie conjointe ne sont pas applicables en cas d’exclusion.
 
-[^art_824-1]: Abrogés par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
+###### IV. Mesures provisionnelles
+
+###### Art. 824
+
+Dans une procédure relative au départ d’un associé, le juge peut, sur requête d’une partie, décider que tout ou partie des droits et obligations de l’associé concerné sont suspendus.
+
+###### V. Indemnisation
+
+###### 1. Droit et montant
+
+###### Art. 825
+
+<sup>1</sup> Lorsqu’un associé quitte la société, il a droit à une indemnisation correspondant à la valeur réelle de ses parts sociales.
+
+<sup>2</sup> Dans les cas de départs fondés sur l’exercice d’un droit de sortie prévu par les statuts, ceux-ci peuvent fixer l’indemnisation de manière différente.
+
+###### 2. Versement
+
+###### Art. 825*a*
+
+<sup>1</sup> L’indemnité liée au départ d’un associé est exigible dans la mesure où la société:
+
+- 1. dispose de fonds propres disponibles;
+- 2. peut aliéner les parts sociales de l’associé qui quitte la société;
+- 3. peut réduire son capital social dans le respect des dispositions en la matière.
+
+<sup>2</sup> Un expert-réviseur agréé constate le montant des fonds propres disponibles. Lorsque ces fonds ne suffisent pas à indemniser l’associé qui quitte la société, il prend en outre position sur le montant possible de la réduction du capital social.
+
+<sup>3</sup> L’associé qui a quitté la société dispose d’une créance de rang inférieur, qui ne porte pas d’intérêts, sur le montant pour lequel il n’a pas encore été indemnisé. Cette créance est exigible dans la mesure où il ressort du rapport de gestion annuel que la société dispose de fonds propres disponibles.
+
+<sup>4</sup> Aussi longtemps que l’indemnité de l’associé qui a quitté la société n’est pas entièrement versée, celui-ci peut exiger que la société désigne un organe de révision et fasse procéder à un contrôle ordinaire des comptes annuels.
+
+##### C. Liquidation
+
+###### Art. 826
+
+<sup>1</sup> Chaque associé a droit à une part du produit de la liquidation qui soit proportionnelle à la valeur nominale de ses parts sociales. Lorsque des versements supplémentaires ont été effectués, leur montant doit être ajouté à la valeur nominale des parts sociales; les statuts peuvent régler l’affectation du produit de la liquidation de manière différente.
+
+<sup>2</sup> Les dispositions du droit de la société anonyme concernant la dissolution de la société avec liquidation s’appliquent par analogie à la société à responsabilité limitée.
+
+#### Chapitre V Responsabilité
 
 ##### Art. 827
 
-La responsabilité des personnes qui ont coopéré à la fondation de la société, des gérants, des contrôleurs et des liquidateurs est soumise aux règles prescrites pour la société anonyme.
+Les dispositions du droit de la société anonyme concernant la responsabilité des personnes qui ont coopéré à la fondation de la société ou qui s’occupent de la gestion, de la révision ou de la liquidation de la société s’appliquent par analogie à la société à responsabilité limitée.
 
 ### Titre vingt-neuvième: De la société coopérative
 
@@ -11636,7 +12055,9 @@ La société coopérative n’existe que si, après la rédaction des statuts et
 
 <sup>1</sup> Sept membres au moins doivent prendre part à la constitution d’une société coopérative.
 
-<sup>2</sup> Lorsque le nombre des associés tombe au-dessous de ce chiffre ou que la société ne possède pas les organes nécessaires à son fonctionnement, le juge peut, à la requête d’un associé ou d’un créancier, prononcer la dissolution si la société ne rétablit pas la situation légale dans un délai convenable. Lorsque l’action est introduite, le juge peut aussi, à la requête d’une partie, ordonner des mesures provisionnelles.
+<sup>2</sup> Lorsque ce nombre est inférieur, les dispositions du droit de la société anonyme concernant les carences dans l’organisation de la société sont applicables par analogie.[^art_831-1]
+
+[^art_831-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### II. Statuts
 
@@ -11649,8 +12070,10 @@ Les statuts doivent contenir des dispositions concernant:
 - 1. la raison sociale et le siège de la société;
 - 2. le but de la société;
 - 3. les prestations en argent ou en autres biens dont pourraient être tenus les sociétaires, ainsi que la nature et la valeur de ces prestations;
-- 4. les organes chargés de l’administration et du contrôle, ainsi que le mode de représentation de la société;
+- 4. [^art_832-1] les organes chargés de l’administration et de la révision, ainsi que le mode de représentation de la société;
 - 5. la forme à observer pour les publications de la société.
+
+[^art_832-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### 2. Autres clauses
 
@@ -11679,41 +12102,31 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 <sup>4</sup> Jusqu’à l’inscription de la société sur le registre du commerce, la qualité d’associé ne peut s’acquérir que par la signature des statuts.
 
-###### IV. Inscription sur le registre <br>du commerce
+###### IV. Inscription au registre <br>du commerce
 
-###### 1. Demande d’inscription
+###### 1. Société
 
-###### Art. 835
+###### Art. 835[^art_835-1]
 
-<sup>1</sup> la société est inscrite sur le registre du commerce du lieu où elle a son siège.
+La société doit être inscrite au registre du commerce du lieu où elle a son siège.
 
-<sup>2</sup> La demande d’inscription indique les noms des administrateurs et des représentants de la société, ainsi que leur domicile et leur nationalité.
+[^art_835-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
-<sup>3</sup> Elle est signée d’au moins deux administrateurs, en présence du fonctionnaire préposé au registre, ou lui est remise par écrit et revêtue des signatures dûment légalisées.
+###### 2. Succursales
 
-<sup>4</sup> A la demande d’inscription sont joints les statuts, en original ou en copie certifiée conforme, l’exposé des fondateurs sur les apports en nature et les biens à reprendre, de même qu’une liste des sociétaires si leur responsabilité est illimitée ou restreinte ou s’il est prévu que des versements supplémentaires peuvent être exigés.
+###### Art. 836[^art_836-1]
 
-###### 2. Inscription <br>et publication
+Les succursales doivent être inscrites au registre du commerce du lieu où elles sont situées.
 
-###### Art. 836
+[^art_836-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
-<sup>1</sup> L’inscription sur le registre du commerce comprend, outre la date et les clauses statutaires qui doivent y figurer aux termes de la loi, les noms des personnes chargées de l’administration de la société et de sa représentation, leur domicile, ainsi que leur nationalité.
+###### 3. Liste des associés
 
-<sup>2</sup> Un extrait est publié, qui est destiné à renseigner sur la raison sociale, le siège, le but, la responsabilité et la forme à observer pour les communications de la société; il contient en outre toutes les indications du registre relatives à la représentation de la société.
+###### Art. 837[^art_837-1]
 
-<sup>3</sup> La liste des associés déposée au Bureau du registre du commerce par les sociétés coopératives dont les membres sont personnellement responsables ou tenus à des versements supplémentaires peut être consultée par chacun, mais n’est pas publiée.
+Une liste des associés doit être déposée à l’office du registre du commerce par les sociétés coopératives dont les membres sont personnellement responsables ou tenus d’effectuer des versements supplémentaires. Elle n’est pas inscrite au registre du commerce, mais peut être consultée par chacun.
 
-###### 3. Succursales
-
-###### Art. 837
-
-<sup>1</sup> Les succursales sont inscrites sur le registre du commerce du lieu où elles ont leur siège, avec référence à l’inscription de l’établissement principal.
-
-<sup>2</sup> La demande d’inscription est faite par les administrateurs chargés de représenter la société.
-
-<sup>3</sup> …[^art_837-1]
-
-[^art_837-1]: Abrogé par le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+[^art_837-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### V. Acquisition de la <br>personnalité
 
@@ -11897,13 +12310,15 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 ###### Art. 857
 
-<sup>1</sup> Les associés peuvent signaler les évaluations douteuses aux contrôleurs et demander les explications nécessaires.
+<sup>1</sup> Les associés peuvent signaler les évaluations douteuses à l’organe de révision et demander les explications nécessaires.[^art_857-1]
 
 <sup>2</sup> Ils ne peuvent consulter les livres et la correspondance qu’en vertu d’une autorisation expresse de l’assemblée générale ou d’une décision de l’administration, et à la condition que le secret des affaires ne soit pas compromis.
 
 <sup>3</sup> Le juge peut obliger la société à renseigner ses membres, par des extraits certifiés conformes de ses livres ou de sa correspondance, sur des faits précis qui sont importants pour l’exercice du droit de contrôle. De telles communications ne doivent pas compromettre les intérêts de la société.
 
 <sup>4</sup> Le droit de contrôle des associés ne peut être supprimé ou restreint ni par les statuts, ni par une décision d’un organe social.
+
+[^art_857-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### III. Droit éventuel à l’excédent
 
@@ -12137,13 +12552,16 @@ Ne sont pas valables les dispositions statutaires qui limitent la responsabilit�
 
 <sup>1</sup> L’assemblée générale des associés est le pouvoir suprême de la société.
 
-<sup>2</sup> Elle a le droit inaliénable:
+<sup>2</sup> Elle a le droit intransmissible:[^art_879-1]
 
 - 1. d’adopter et de modifier les statuts;
-- 2. de nommer les administrateurs et les contrôleurs;
+- 2. [^art_879-2] de nommer l’administration et l’organe de révision;
 - 3. d’approuver le compte d’exploitation et le bilan, de même que, le cas échéant, de statuer sur la répartition de l’excédent actif;
 - 4. de donner décharge aux administrateurs;
 - 5. de prendre toutes les décisions qui lui sont réservées par la loi ou les statuts.
+
+[^art_879-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_879-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### II. Votation par correspondance
 
@@ -12157,11 +12575,13 @@ Les sociétés de plus de trois cents membres, de même que celles où la majori
 
 ###### Art. 881
 
-<sup>1</sup> L’assemblée générale est convoquée par l’administration ou par tout autre organe social auquel les statuts confèrent ce droit et, au besoin, par les contrôleurs. Les liquidateurs et les représentants des obligataires ont également le droit de la convoquer.
+<sup>1</sup> L’assemblée générale est convoquée par l’administration ou par tout autre organe auquel les statuts confèrent ce droit et, au besoin, par l’organe de révision.[^art_881-1] Les liquidateurs et les représentants des obligataires ont également le droit de la convoquer.
 
 <sup>2</sup> Elle doit être convoquée lorsque la demande en est faite par le dixième au moins des associés ou, si le nombre de ces derniers est inférieur à trente, par au moins trois d’entre eux.
 
 <sup>3</sup> Si l’administration ne donne pas suite à cette requête dans un délai convenable, la convocation est ordonnée par le juge, à la demande des requérants.
+
+[^art_881-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### 2. Mode de <br>convocation
 
@@ -12209,7 +12629,9 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>1</sup> Les personnes qui ont coopéré d’une manière quelconque à la gestion des affaires sociales ne peuvent prendre part aux décisions qui donnent ou refusent décharge à l’administration.
 
-<sup>2</sup> Cette défense ne s’applique pas aux contrôleurs.
+<sup>2</sup> …[^art_887-1]
+
+[^art_887-1]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### VII. Décisions
 
@@ -12223,7 +12645,7 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 [^art_888-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301).
 
-###### 2. Extension des obligations <br>imposées aux <br>associées
+###### 2. Extension des obligations <br>imposées aux <br>associés
 
 ###### Art. 889
 
@@ -12233,15 +12655,17 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>3</sup> L’exercice du droit de sortie ne peut être subordonné, dans ce cas, au paiement d’une indemnité.
 
-###### VIII. Droit de révoquer les <br>administrateurs et contrôleurs
+###### VIII. Révocation de l’administration et de l’organe de révision
 
 ###### Art. 890
 
-<sup>1</sup> L’assemblée générale peut révoquer les administrateurs et les contrôleurs, ainsi que tous fondés de procuration et mandataires nommés par elle.
+<sup>1</sup> L’assemblée générale peut révoquer les membres de l’administration et de l’organe de révision, ainsi que les fondés de procuration et mandataires nommés par elle.[^art_890-1]
 
 <sup>2</sup> Le juge peut les révoquer pour de justes motifs, à la requête d’au moins un dixième des associés, en particulier s’ils ont négligé leurs devoirs ou sont incapables de les remplir. Il charge, au besoin, les organes compétents de la société de remplacer les personnes révoquées et prescrit toutes mesures utiles pour la période intermédiaire.
 
 <sup>3</sup> Demeure réservée l’action en dommages-intérêts des personnes révoquées.
+
+[^art_890-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### IX. Droit <br>d’attaquer les décisions de l’assemblée générale
 
@@ -12287,13 +12711,11 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>2</sup> Les personnes morales et les sociétés commerciales ne peuvent être nommées comme telles; leurs représentants sont toutefois éligibles à leur place.
 
-###### 2. Nationalité <br>et domicile
+###### 2. ...
 
-###### Art. 895
+###### Art. 895[^art_895-1]
 
-<sup>1</sup> Les administrateurs doivent dans leur majorité être de nationalité suisse et avoir leur domicile en Suisse. L’un au moins des administrateurs suisses domiciliés en Suisse doit avoir qualité pour représenter la société.
-
-<sup>2</sup> Lorsque ces règles ne sont plus observées dans une société, le préposé au registre du commerce impartit un délai à celle-ci pour rétablir la situation légale; si elle ne régularise pas sa situation avant l’expiration du délai, elle est d’office déclarée dissoute.
+[^art_895-1]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### II. Durée des fonctions
 
@@ -12309,13 +12731,17 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 Les statuts peuvent conférer une partie des obligations et des pouvoirs de l’administration à un ou plusieurs comités élus par elle.
 
-###### IV. Gestion <br>et représentation
+###### IV. Gestion et représentation
 
-###### 1. Transfert
+###### 1. En général
 
-###### Art. 898
+###### Art. 898[^art_898-1]
 
-Les statuts peuvent autoriser l’assemblée générale ou l’administration à confier tout ou partie de la gestion et la représentation à un ou plusieurs gérants ou directeurs qui n’ont pas nécessairement la qualité d’associés.
+<sup>1</sup> Les statuts peuvent autoriser l’assemblée générale ou l’administration à confier tout ou partie de la gestion ainsi que la représentation à un ou plusieurs gérants, directeurs ou autres personnes, lesquels n’ont pas nécessairement la qualité d’associés.
+
+<sup>2</sup> La société coopérative doit pouvoir être représentée par une personne domiciliée en Suisse. Un administrateur, un gérant ou un directeur doit satisfaire à cette exigence.
+
+[^art_898-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### 2. Etendue <br>et limitation <br>des pouvoirs
 
@@ -12327,13 +12753,21 @@ Les statuts peuvent autoriser l’assemblée générale ou l’administration à
 
 <sup>3</sup> La société répond des actes illicites commis dans la gestion des affaires sociales par une personne autorisée à la gérer ou à la représenter.
 
-###### 3. Signature
+###### 3. Contrat entre la société et son représentant
+
+###### Art. 899*a*[^art_899a-1]
+
+Si la société est représentée par la personne avec laquelle elle conclut un contrat, celui-ci doit être passé en la forme écrite. Cette exigence ne s’applique pas aux opérations courantes pour lesquelles la prestation de la société ne dépasse pas 1000 francs.
+
+[^art_899a-1]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+###### 4. Signature
 
 ###### Art. 900
 
 Les personnes autorisées à représenter la société signent en ajoutant leur signature à la raison sociale.
 
-###### 4. Inscription
+###### 5. Inscription
 
 ###### Art. 901
 
@@ -12352,7 +12786,9 @@ L’administration est tenue de communiquer au préposé au registre du commerce
 - 1. de préparer les délibérations de l’assemblée générale et d’exécuter les décisions de celle-ci;
 - 2. de surveiller les personnes chargées de la gestion et de la représentation, afin d’assurer à l’entreprise une activité conforme à la loi, aux statuts et aux règlements, et de se faire renseigner régulièrement sur la marche des affaires.
 
-<sup>3</sup> L’administration est responsable de la tenue régulière des procès-verbaux du conseil et de l’assemblée générale, ainsi que des livres nécessaires et de la liste des associés; elle répond en outre de l’établissement du compte d’exploitation et du bilan annuel et de la remise de ces pièces à l’examen des contrôleurs conformément aux prescriptions de la loi, ainsi que des communications pour le registre du commerce dans les cas d’admission et de sortie d’associés.
+<sup>3</sup> L’administration est responsable de la tenue régulière des procès-verbaux du conseil et de l’assemblée générale, ainsi que des livres nécessaires et de la liste des associés; elle répond en outre de l’établissement du compte d’exploitation et du bilan annuel et de la remise de ces pièces à l’examen de l’organe de révision conformément à la loi, ainsi que de la communication à l’office du registre du commerce de l’admission et de la sortie d’associés.[^art_902-1]
+
+[^art_902-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### 2. Avis obligatoire en cas <br>d’insolvabilité <br>ou de diminution du capital
 
@@ -12390,57 +12826,43 @@ L’administration est tenue de communiquer au préposé au registre du commerce
 
 <sup>3</sup> Demeure réservée l’action en dommages-intérêts des personnes révoquées ou suspendues dans l’exercice de leurs fonctions.
 
-##### C. Contrôle
+##### C. Organe de révision
 
-###### I. Sa nomination
+###### I. En général
 
-###### Art. 906
+###### Art. 906[^art_906-1]
 
-<sup>1</sup> La société doit soumettre la gestion et le bilan de chaque exercice à la vérification d’un organe de contrôle.
+<sup>1</sup> Les dispositions du droit de la société anonyme concernant l’organe de révision sont applicables par analogie.
 
-<sup>2</sup> L’assemblée générale élit, pour la durée d’un an au moins, un ou plusieurs contrôleurs. Elle peut désigner des suppléants.
+<sup>2</sup> Peuvent exiger un contrôle ordinaire des comptes annuels par un organe de révision:
 
-<sup>3</sup> Les contrôleurs et leurs suppléants ne sont pas nécessairement des associés.
+- 1. 10 % des associés;
+- 2. les associés qui, ensemble, représentent au moins 10 % du capital social;
+- 3. les associés responsables individuellement ou tenus d’effectuer des versements supplémentaires.
 
-<sup>4</sup> Des autorités ou des personnes morales, telles qu’une société fiduciaire ou un syndicat de revision, peuvent être chargées du contrôle.
+[^art_906-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
-###### II. Ses <br>attributions
+###### II. Contrôle <br>de la liste <br>des associés
 
-###### 1. Obligation de vérifier la <br>comptabilité
+###### Art. 907[^art_907-1]
 
-###### Art. 907
+Si les associés d’une société sont individuellement responsables ou sont tenus d’effectuer des versements supplémentaires, l’organe de révision contrôle que la liste des associés est tenue à jour correctement. Si la société n’a pas d’organe de révision, l’administration fait contrôler la liste des associés par un réviseur agréé.
 
-<sup>1</sup> Les contrôleurs recherchent notamment si le compte d’exploitation et le bilan sont conformes aux livres, si ces derniers sont tenus avec exactitude, de même que si l’exposé des résultats de l’exploitation et de la situation financière est conforme aux prescriptions en vigueur. Si les associés sont individuellement responsables ou tenus d’opérer des versements supplémentaires, les contrôleurs doivent également s’assurer que la liste des associés est correctement tenue.
+[^art_907-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
-<sup>2</sup> L’administration leur remet, pour l’accomplissement de cette tâche, les livres et toutes pièces justificatives; elle les renseigne, à leur requête, sur l’inventaire et les règles selon lesquelles celui-ci est établi, ainsi que sur des affaires déterminées.
+##### D. Carences <br>dans l’organisation de la société
 
-###### 2. Rapport
+###### Art. 908[^art_908-1]
 
-###### Art. 908
+Les dispositions du droit de la société anonyme concernant les carences dans l’organisation de la société s’appliquent par analogie à la société coopérative.
 
-<sup>1</sup> Les contrôleurs soumettent à l’assemblée générale un rapport écrit avec des propositions.
-
-<sup>2</sup> L’assemblée générale ne peut se prononcer ni sur le compte d’exploitation ni sur le bilan si ce rapport ne lui a pas été soumis.
-
-<sup>3</sup> Les irrégularités et les violations de prescriptions légales ou statutaires que les contrôleurs constatent dans l’accomplissement de leur mandat sont portées par eux à la connaissance de celui des organes sociaux à qui la personne responsable est directement subordonnée; dans les cas importants, ils doivent également les signaler à l’assemblée générale.
-
-<sup>4</sup> L’office de contrôle est tenu d’assister à l’assemblée générale ordinaire.
-
-###### 3. Discrétion <br>à observer
-
-###### Art. 909
-
-Il est interdit aux contrôleurs de communiquer aux associés individuellement ou à des tiers les constatations qu’ils ont faites dans l’exécution de leur mandat.
-
-###### 4. Prescriptions particulières
-
-###### Art. 910
-
-<sup>1</sup> Les statuts ou l’assemblée générale peuvent donner au contrôle une organisation plus complète, étendre les pouvoirs et les obligations des contrôleurs et prescrire en particulier des vérifications intérimaires.
-
-<sup>2</sup> Ils peuvent prévoir, outre les opérations ordinaires de contrôle, la vérification périodique de toute la gestion par des syndicats de revision ou une revision par des experts spéciaux.
+[^art_908-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 #### Chapitre VI: Dissolution de la société
+
+##### Art. 909 et 910[^art_909-1]
+
+[^art_909-1]: Abrogés par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ##### A. Causes de dissolution
 
@@ -12493,9 +12915,11 @@ Sauf le cas de faillite, la dissolution de la société est communiquée au Bure
 
 ##### A. Envers <br>la société
 
-###### Art. 916
+###### Art. 916[^art_916-1]
 
-Toutes les personnes chargées de l’administration, de la gestion ou du contrôle, ainsi que les liquidateurs, répondent envers la société du préjudice qu’elles lui causent en manquant intentionnellement ou par négligence à leurs devoirs.
+Toutes les personnes chargées de l’administration, de la gestion, de la révision ou de la liquidation répondent envers la société du préjudice qu’elles lui causent en manquant intentionnellement ou par négligence à leurs devoirs.
+
+[^art_916-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ##### B. Envers <br>la société, <br>les associés <br>et les créanciers
 
@@ -12571,11 +12995,14 @@ Les membres de la société qui entre dans une fédération ne peuvent être ast
 
 ##### Art. 926
 
-<sup>1</sup> Lorsqu’une corporation de droit public telle que la Confédération, un canton, un district ou une commune a un intérêt public dans une société coopérative, les statuts de celle-ci peuvent lui conférer le droit de déléguer des représentants dans les organes de l’administration et du contrôle.
+<sup>1</sup> Lorsqu’une corporation de droit public telle que la Confédération, un canton, un district ou une commune a un intérêt public dans une société coopérative, les statuts de celle-ci peuvent lui conférer le droit de déléguer des représentants dans l’organe d’administration ou l’organe de révision.[^art_926-1]
 
 <sup>2</sup> Les délégués d’une corporation de droit public ont les mêmes droits et obligations que ceux de la société.
 
-<sup>3</sup> Les administrateurs et contrôleurs délégués par une corporation de droit public ne peuvent être révoqués que par elle. La corporation répond pour ses délégués envers la société, les associés et les créanciers, sous réserve de recours selon le droit applicable de la Confédération ou du canton.
+<sup>3</sup> Les membres de l’organe d’administration et de révision délégués par une corporation de droit public ne peuvent être révoqués que par elle.[^art_926-2] La corporation répond pour ses délégués envers la société, les associés et les créanciers, sous réserve de recours selon le droit applicable de la Confédération ou du canton.
+
+[^art_926-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_926-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ## Quatrième partie: <br>Du registre du commerce, des raisons de commerce <br>et de la comptabilité commerciale[^quatrième_partie_du_registre_du_commerce-1]
 
@@ -12605,15 +13032,19 @@ Les membres de la société qui entre dans une fédération ne peuvent être ast
 
 <sup>3</sup> Les cantons sont tenus subsidiairement du dommage non réparé par les fonctionnaires responsables.
 
-##### III. Ordonnances 1. En général
+##### III. Ordonnances
+
+###### 1. En général
 
 ###### Art. 929
 
-<sup>1</sup> Le Conseil fédéral prend les ordonnances relatives à l’organisation, à la tenue et à la surveillance du registre du commerce, à la procédure, aux émoluments, ainsi qu’aux voies de recours.
+<sup>1</sup> Le Conseil fédéral édicte des dispositions concernant l’organisation, la tenue et la surveillance du registre du commerce, ainsi que la procédure, la réquisition d’inscription, les pièces justificatives et leur examen, le contenu de l’inscription, les émoluments et les voies de recours.[^art_929-1]
 
 <sup>2</sup> Les émoluments doivent être proportionnés à l’importance économique de l’entreprise.
 
-##### 2. Tenue informatisée du <br>registre du <br>commerce
+[^art_929-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+###### 2. Tenue informatisée du registre du commerce
 
 ###### Art. 929*a*[^art_929a-1]
 
@@ -12645,7 +13076,17 @@ Le registre du commerce est public; la publicité s’applique aux demandes d’
 
 #### B. Inscriptions
 
-##### I. Début <br>des effets
+##### I. Réquisition
+
+###### Art. 931*a*[^art_931a-1]
+
+<sup>1</sup> Toute réquisition d’inscription au registre du commerce concernant une personne morale incombe à l’organe supérieur de gestion ou d’administration. Les dispositions particulières concernant les corporations et établissements de droit public sont réservées.
+
+<sup>2</sup> La réquisition doit être signée par deux membres de l’organe supérieur de gestion ou d’administration ou par un membre autorisé à représenter la personne morale par sa signature individuelle. Elle doit être signée à l’office du registre du commerce ou être déposée munie des signatures dûment légalisées.
+
+[^art_931a-1]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+##### II. Début des effets
 
 ###### Art. 932
 
@@ -12655,7 +13096,7 @@ Le registre du commerce est public; la publicité s’applique aux demandes d’
 
 <sup>3</sup> Demeurent réservées les dispositions spéciales de la loi aux termes desquelles l’inscription est immédiatement suivie d’effet à l’égard des tiers ou marque le point de départ d’un délai.
 
-##### II. Effets
+##### III. Effets
 
 ###### Art. 933
 
@@ -12663,15 +13104,17 @@ Le registre du commerce est public; la publicité s’applique aux demandes d’
 
 <sup>2</sup> Lorsqu’un fait dont l’inscription est requise n’a pas été inscrit, il ne peut être opposé aux tiers que s’il est établi que ces derniers en ont eu connaissance.
 
-##### III. Inscription des raisons <br>de commerce
+##### IV. Inscription au registre <br>du commerce
 
-###### 1. Droit et <br>obligation
+###### 1. Droit et obligation
 
-###### Art. 934
+###### Art. 934[^art_934-1]
 
-<sup>1</sup> Celui qui fait le commerce, exploite une fabrique ou exerce en la forme commerciale quelque autre industrie est tenu de requérir l’inscription de sa raison de commerce sur le registre du lieu où il a son principal établissement.
+<sup>1</sup> Celui qui fait le commerce, exploite une fabrique ou exerce en la forme commerciale quelque autre industrie est tenu d’en requérir l’inscription au registre du commerce du lieu où il a son principal établissement.
 
-<sup>2</sup> Celui qui, sous une raison de commerce, exploite une affaire sans être astreint à l’inscription est néanmoins autorisé à requérir cette inscription sur le registre du lieu de son principal établissement.
+<sup>2</sup> Celui qui, sous une raison de commerce, exploite une industrie sans être astreint à l’inscription est néanmoins autorisé à requérir celle-ci au registre du commerce du lieu de son principal établissement.
+
+[^art_934-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### 2. Succursales
 
@@ -12687,7 +13130,7 @@ Le registre du commerce est public; la publicité s’applique aux demandes d’
 
 Le Conseil fédéral édicte les prescriptions particulières concernant l’inscription obligatoire sur le registre du commerce.
 
-###### Numéro <br>d’identification
+###### 4. Numéro <br>d’identification
 
 ###### Art. 936*a*[^art_936a-1]
 
@@ -12699,19 +13142,47 @@ Le Conseil fédéral édicte les prescriptions particulières concernant l’ins
 
 [^art_936a-1]: Introduit par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301).
 
-##### IV. Modifications
+##### V. Modifications
 
 ###### Art. 937
 
 Toute modification de faits inscrits sur le registre du commerce doit également être inscrite.
 
-##### V. Radiation
+##### VI. Radiation
 
-###### Art. 938
+###### 1. Devoir de requérir la radiation
 
-Lorsqu’une maison dont la raison de commerce est inscrite cesse d’exister ou est cédée à un tiers, la radiation dans le registre doit être requise par les anciens chefs de la maison ou par leurs héritiers.
+###### Art. 938[^art_938-1]
 
-##### VI. Faillite de sociétés <br>commerciales et <br>de sociétés <br>coopératives
+Lorsqu’une industrie inscrite dans le registre du commerce cesse d’exister ou est cédée à un tiers, sa radiation du registre du commerce doit être requise par les anciens titulaires ou leurs héritiers.
+
+[^art_938-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+###### 2. Radiation d’office
+
+###### Art. 938*a*[^art_938a-1]
+
+<sup>1</sup> Lorsqu’une société n’exerce plus d’activités et n’a plus d’actifs réalisables, le préposé au registre du commerce peut la radier du registre du commerce après une triple sommation publique demeurée sans résultat.
+
+<sup>2</sup> Lorsqu’un associé ou un actionnaire, ou encore un créancier, fait valoir un intérêt au maintien de l’inscription, le juge tranche.
+
+<sup>3</sup> Le Conseil fédéral règle les modalités.
+
+[^art_938a-1]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+###### 3. Organes et pouvoirs de représentation
+
+###### Art. 938*b*[^art_938b-1]
+
+<sup>1</sup> Lorsque des personnes inscrites au registre du commerce en tant qu’organe cessent l’exercice de leurs fonctions, la personne morale concernée requiert sans retard leur radiation.
+
+<sup>2</sup> Les personnes qui quittent leurs fonctions peuvent aussi requérir elles-mêmes leur radiation. Le préposé au registre du commerce communique sans retard la radiation à la personne morale.
+
+<sup>3</sup> Ces dispositions sont également applicables à la radiation des pouvoirs de représentation.
+
+[^art_938b-1]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+##### VII. Faillite de sociétés <br>commerciales et <br>de sociétés <br>coopératives
 
 ###### Art. 939
 
@@ -12721,7 +13192,7 @@ Lorsqu’une maison dont la raison de commerce est inscrite cesse d’exister ou
 
 <sup>3</sup> Après la clôture de la procédure de faillite, la société est radiée au registre, au vu de la communication officielle de la déclaration de faillite.
 
-##### VII. Obligations du préposé <br>au registre
+##### VIII. Obligations du préposé <br>au registre du commerce
 
 ###### 1. Contrôle
 
@@ -12737,15 +13208,19 @@ Lorsqu’une maison dont la raison de commerce est inscrite cesse d’exister ou
 
 Le préposé au registre du commerce doit inviter les intéressés à requérir les inscriptions obligatoires et, au besoin, y procéder d’office.
 
-###### 3. Information <br>de l’autorité de surveillance
+###### 3. Requête <br>au juge ou à l’autorité de surveillance
 
 ###### Art. 941*a*[^art_941a-1]
 
-Le préposé au registre du commerce informe l’autorité de surveillance de tout manquement aux exigences légales portant sur l’organisation des fondations.
+<sup>1</sup> En cas de carences dans l’organisation impérativement prescrite par la loi d’une société, le préposé au registre du commerce requiert du juge qu’il prenne les mesures nécessaires.
 
-[^art_941a-1]: Introduit par le ch. 1 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+<sup>2</sup> En cas de carences dans l’organisation impérativement prescrite par la loi d’une fondation, le préposé au registre du commerce requiert de l’autorité de surveillance qu’elle prenne les mesures nécessaires.
 
-##### VIII. Inobservation des <br>prescriptions
+<sup>3</sup> Si les prescriptions impératives concernant l’organe de révision d’une association ne sont pas respectées, le préposé au registre du commerce requiert du juge qu’il prenne les mesures nécessaires.
+
+[^art_941a-1]: Introduit par le ch. 1 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations) (RO 2005 4545; FF 2003 7425 7463). Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+##### IX. Inobservation des <br>prescriptions
 
 ###### 1. Responsabilité pour le <br>dommage
 
@@ -12773,9 +13248,9 @@ Celui qui, intentionnellement ou par négligence, ne procède pas à une inscrip
 
 <sup>2</sup> Le Conseil fédéral peut déterminer, par une ordonnance, dans quelle mesure il est permis de faire entrer des désignations de caractère national ou territorial dans les raisons de commerce.
 
-##### II. Raisons <br>individuelles
+##### II. Entreprises individuelles
 
-###### 1. Eléments <br>essentiels
+###### 1. Eléments essentiels
 
 ###### Art. 945
 
@@ -12791,11 +13266,14 @@ Celui qui, intentionnellement ou par négligence, ne procède pas à une inscrip
 
 ###### Art. 946
 
-<sup>1</sup> Lorsqu’une raison individuelle est inscrite sur le registre du commerce, un autre chef de maison ne peut en user dans la même localité, encore que ses nom et prénoms soient identiques avec ceux qui figurent dans la raison inscrite.
+<sup>1</sup> Lorsqu’une raison individuelle[^art_946-1] est inscrite sur le registre du commerce, un autre chef de maison ne peut en user dans la même localité, encore que ses nom et prénoms soient identiques avec ceux qui figurent dans la raison inscrite.
 
 <sup>2</sup> En pareil cas, il est tenu d’apporter à son nom une adjonction qui distingue nettement sa raison de commerce de la raison déjà inscrite.
 
-<sup>3</sup> Demeurent réservés, à l’égard d’une raison individuelle inscrite dans un autre lieu, les droits dérivant des dispositions relatives à la concurrence déloyale.
+<sup>3</sup> Demeurent réservés, à l’égard d’une raison individuelle[^art_946-2] inscrite dans un autre lieu, les droits dérivant des dispositions relatives à la concurrence déloyale.
+
+[^art_946-1]: Actuellement: entreprise individuelle
+[^art_946-2]: Actuellement: entreprise individuelle
 
 ##### III. Raisons <br>sociales
 
@@ -12821,29 +13299,27 @@ Celui qui, intentionnellement ou par négligence, ne procède pas à une inscrip
 
 <sup>2</sup> Des exceptions peuvent être autorisées dans les cas où l’existence d’une société est exprimée par un rapport de parenté, aussi longtemps au moins qu’une parenté ou alliance existe encore entre deux associés indéfiniment responsables et que l’un d’eux porte le nom de famille figurant dans la raison de commerce.
 
-###### 2. Société <br>à responsabilité limitée
+###### Art. 949[^art_949-1]
 
-###### Art. 949
+[^art_949-1]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
-<sup>1</sup> La société à responsabilité limitée peut, sous réserve des dispositions générales sur la formation des raisons de commerce, former librement sa raison de commerce.
+###### 2. Société anonyme, société à responsabilité limitée et société coopérative
 
-<sup>2</sup> Celle-ci comprend, dans tous les cas, la désignation de société à responsabilité limitée.
+###### Art. 950[^art_950-1]
 
-###### 3. Sociétés <br>anonymes et coopératives
+La société anonyme, la société à responsabilité limitée et la société coopérative peuvent, sous réserve des dispositions générales sur la formation des raisons de commerce, former librement leur raison de commerce. Celle-ci doit en désigner la forme juridique.
 
-###### Art. 950
+[^art_950-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
-<sup>1</sup> La société anonyme et la société coopérative peuvent, sous réserve des dispositions générales sur la formation des raisons de commerce, former librement leur raison sociale.
+###### 3. Droit exclusif à la raison de commerce inscrite
 
-<sup>2</sup> Elles sont autorisées, sous cette même réserve, à y faire figurer des noms de personnes, mais en y ajoutant la désignation de société anonyme ou de société coopérative. Si cette désignation précède un nom de personne, elle doit être exprimée en toutes lettres.
+###### Art. 951[^art_951-1]
 
-###### 4. Droit exclusif à la raison <br>inscrite
+<sup>1</sup> Les dispositions concernant le droit exclusif à la raison de commerce de l’entreprise individuelle s’appliquent également à la raison d’une société en nom collectif, d’une société en commandite ou d’une société en commandite par actions.
 
-###### Art. 951
+<sup>2</sup> La raison de commerce de la société anonyme, de la société à responsabilité limitée et de la société coopérative doit se distinguer nettement de toute autre raison d’une société revêtant l’une de ces formes déjà inscrite en Suisse.
 
-<sup>1</sup> Les règles concernant le droit exclusif à la raison individuelle s’appliquent également à la raison d’une société en nom collectif, en commandite ou en commandite par actions ou d’une société à responsabilité limitée dont la raison renfermerait un ou plusieurs noms.
-
-<sup>2</sup> Lorsque la raison de la société anonyme, de la société coopérative ou de la société à responsabilité limitée ne contient pas de nom, elle doit se distinguer nettement de toute autre raison déjà inscrite en Suisse.
+[^art_951-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ##### IV. Succursales
 
@@ -12867,13 +13343,23 @@ Celui qui, intentionnellement ou par négligence, ne procède pas à une inscrip
 
 L’ancienne raison de commerce peut être maintenue si le nom du titulaire ou d’un associé y figurant a été changé de par la loi ou par décision de l’autorité compétente.
 
-#### B. Contrôle <br>officiel
+#### B. Obligation d’utiliser la raison de commerce et le nom
+
+##### Art. 954*a*[^art_954a-1]
+
+<sup>1</sup> La raison de commerce ou le nom inscrits au registre du commerce doivent figurer de manière complète et inchangée dans la correspondance, les bulletins de commande, les factures et les communications de la société.
+
+<sup>2</sup> L’utilisation complémentaire d’abréviations, de logos, de noms commerciaux, d’enseignes ou d’indications analogues est admissible.
+
+[^art_954a-1]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+#### C. Contrôle <br>officiel
 
 ##### Art. 955
 
 Le préposé au registre du commerce doit inviter d’office les intéressés à se conformer aux dispositions concernant la formation des raisons de commerce.
 
-#### C. Protection <br>des raisons <br>de commerce
+#### D. Protection <br>des raisons <br>de commerce
 
 ##### Art. 956
 
@@ -15040,9 +15526,11 @@ Le Conseil fédéral édicte des règles pour la convocation de l’assemblée d
 
 ###### c. Etat de <br>situation et bilan
 
-###### Art. 1175
+###### Art. 1175[^art_1175-1]
 
-Des propositions visant les mesures prévues à l’art. 1170 ne peuvent être faites par le débiteur et discutées par l’assemblée des créanciers que sur la base d’un état de situation au jour de sa réunion ou d’un bilan remontant à six mois au plus, régulièrement dressé et certifié exact par les contrôleurs, s’il y en a.
+Des propositions visant les mesures prévues à l’art. 1170 ne peuvent être faites par le débiteur et discutées par l’assemblée des créanciers que sur la base d’un état de situation au jour de sa réunion ou d’un bilan remontant à six mois au plus, régulièrement dressé et certifié exact par l’organe de révision, s’il y en a un.
+
+[^art_1175-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### 3. Approbation
 
@@ -15195,15 +15683,109 @@ Les art. 1 et 13 de la loi fédérale du 30 septembre 1943 sur la concurrence d�
 
 ###### Art. 3
 
-<sup>1</sup> Les art. 226*f*, 226*g*, 226*h*, 226*i* et 226*k* sont également applicables aux ventes par acomptes conclues avant l’entrée en vigueur de la présente loi.
+<sup>1</sup> Les art. 226*f*, 226*g*, 226*h*, 226*i* et 226*k*[^art_3-1] sont également applicables aux ventes par acomptes conclues avant l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> L’art. 226*k* est seul applicable aux ventes avec paiements préalables conclues avant l’entrée en vigueur de la présente loi. Ces contrats doivent toutefois être adaptés dans le délai d’une année à l’art. 227*b*, à défaut de quoi ils sont caducs, l’avoir intégral de l’acheteur, intérêts et bonifications compris, devant lui être remis.
+
+[^art_3-1]: Ces art. sont actuellement abrogés.
 
 ###### D. Entrée <br>en vigueur
 
 ###### Art. 4
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
+
+##### Dispositions transitoires de la modification <br>du 16 décembre 2005[^dispositions_transitoires_de_la_modifica-1]
+
+[^dispositions_transitoires_de_la_modifica-1]: Introduites par le ch. III de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+###### A. Règle générale
+
+###### Art. 1
+
+<sup>1</sup> Le titre final du code civil est applicable à la présente loi dans la mesure où les dispositions suivantes n’en disposent pas autrement.
+
+<sup>2</sup> Les dispositions de la nouvelle loi s’appliquent aux sociétés existantes dès leur entrée en vigueur.
+
+###### B. Délai d’adaptation
+
+###### Art. 2
+
+<sup>1</sup> Les sociétés à responsabilité limitée qui, à l’entrée en vigueur de la présente loi, sont inscrites au registre du commerce mais qui ne sont pas conformes aux nouvelles dispositions sont tenues d’adapter leurs statuts et leurs règlements dans un délai de deux ans.
+
+<sup>2</sup> Les dispositions statutaires et réglementaires qui ne sont pas conformes à la nouvelle réglementation restent en vigueur jusqu’à leur adaptation mais au plus pendant deux ans.
+
+<sup>3</sup> Les art. 808*a* et 809, al. 4, 2e phrase, ne s’appliquent aux sociétés à responsabilité limitée qui, à l’entrée en vigueur de la présente loi sont inscrites au registre du commerce, qu’à l’expiration du délai dont elles disposent pour adapter leurs statuts.
+
+<sup>4</sup> Les sociétés anonymes et les sociétés coopératives qui, à l’entrée en vigueur de la présente loi, sont inscrites au registre du commerce et dont la raison de commerce n’est pas conforme aux nouvelles dispositions légales doivent adapter leur raison de commerce dans les deux ans. A l’expiration de ce délai, le préposé au registre du commerce complète d’office la raison de commerce.
+
+###### C. Libération des apports
+
+###### Art. 3
+
+<sup>1</sup> Lorsque, dans des sociétés à responsabilité limitée qui, à l’entrée en vigueur de la présente loi, sont inscrites au registre du commerce, les apports n’ont pas été libérés au prix d’émission de l’ensemble des parts sociales, la libération doit être effectuée dans les deux ans.
+
+<sup>2</sup> Les associés répondent de toutes les obligations de la société, conformément à l’art. 802 du code des obligations dans sa teneur du 18 décembre 1936[^art_3-2], aussi longtemps que les apports n’ont pas été intégralement libérés jusqu’à concurrence du montant du capital social.
+
+[^art_3-2]: RO 53 185
+
+###### D. Bons de participation et bons de <br>jouissance
+
+###### Art. 4
+
+<sup>1</sup> Les parts de sociétés à responsabilité limitée qui ont une valeur nominale et figurent au passif du bilan mais ne confèrent pas le droit de vote (bons de participation) sont considérées, après deux ans, comme des parts sociales avec des droits patrimoniaux identiques, si elles ne sont pas supprimées par une réduction du capital social dans ce délai. Si les parts sont supprimées, les participants doivent être indemnisés à leur valeur réelle.
+
+<sup>2</sup> Les décisions que l’assemblée des associés doit prendre à cet effet peuvent, malgré l’existence de dispositions statutaires contraires, être prises à la majorité absolue des voix représentées.
+
+<sup>3</sup> Après l’entrée en vigueur de la présente loi, les dispositions relatives aux bons de jouissance s’appliquent aux parts de sociétés à responsabilité limitée qui ne figurent pas au passif du bilan, même si ces parts sont qualifiées de bons de participation. Ces parts ne peuvent pas avoir de valeur nominale et doivent être qualifiées de bons de jouissance. La qualification des titres et les statuts doivent être adaptés dans les deux ans.
+
+###### E. Parts sociales propres
+
+###### Art. 5
+
+Si, avant l’entrée en vigueur de la présente loi, des sociétés à responsabilité limitée ont acquis des parts sociales propres, elles doivent les aliéner ou les supprimer par une réduction du capital social dans les deux ans, pour autant que leur valeur nominale dépasse 10 % du capital social.
+
+###### F. Obligation d’effectuer des versements supplémentaires
+
+###### Art. 6
+
+<sup>1</sup> Les obligations statutaires d’effectuer des versements supplémentaires qui sont prévues avant l’entrée en vigueur de la présente loi et qui dépassent le double de la valeur nominale de la part sociale à laquelle elles sont attachées restent valables et ne peuvent être réduites qu’en application de la procédure fixée à l’art. 795*c*.
+
+<sup>2</sup> Pour le surplus, la nouvelle réglementation s’applique dès l’entrée en vigueur de la présente loi, notamment en ce qui concerne l’exigibilité des versements supplémentaires.
+
+###### G. Organe <br>de révision
+
+###### Art. 7
+
+Les dispositions de la présente loi concernant l’organe de révision sont applicables dès l’exercice qui commence avec l’entrée en vigueur de la présente loi ou qui la suit.
+
+###### H. Droit de vote
+
+###### Art. 8
+
+<sup>1</sup> Les sociétés à responsabilité limitée qui, avant l’entrée en vigueur de la présente loi, ont déterminé le droit de vote indépendamment de la valeur nominale des parts sociales ne sont pas tenues d’adapter les dispositions correspondantes aux exigences fixées à l’art. 806.
+
+<sup>2</sup> Lorsque de nouvelles parts sociales sont émises, l’art. 806, al. 2, 2e phrase, doit être respecté dans tous les cas.
+
+###### J. Adaptation des exigences statutaires <br>de majorité
+
+###### Art. 9
+
+Lorsqu’une société à responsabilité limitée n’a fait que reproduire dans ses statuts les dispositions de l’ancien droit qui prévoient des majorités qualifiées pour les décisions de l’assemblée des associés, celle-ci peut, dans les deux ans, décider à la majorité absolue des voix représentées d’adapter ces dispositions statutaires à la nouvelle réglementation.
+
+###### K. Destruction d’actions et de parts sociales en cas d’assainissement
+
+###### Art. 10
+
+Lorsque, avant l’entrée en vigueur de la présente loi, le capital-actions ou le capital social a été réduit à zéro, puis immédiatement augmenté, à des fins d’assainissement, les droits d’associé des anciens actionnaires ou associés disparaissent à l’entrée en vigueur de la présente loi.
+
+###### L. Droit exclusif aux raisons de commerce inscrites
+
+###### Art. 11
+
+Le droit exclusif aux raisons de commerce qui ont été inscrites au registre du commerce avant l’entrée en vigueur de la présente loi est régi par l’art. 951 du code des obligations dans sa teneur du 18 décembre 1936[^art_11-1].
+
+[^art_11-1]: RO 53 185
 
 ##### Dispositions finales des titres huitième et huitièmebis[^dispositions_finales_des_titres_huitième-1]
 
@@ -15244,13 +15826,13 @@ Art. 25b
 
 ###### Art. 3
 
-La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_3-1] est modifiée comme il suit:
+La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_3-3] est modifiée comme il suit:
 
-Art. 23[^art_3-2], al. 1, ch. 2
+Art. 23[^art_3-4], al. 1, ch. 2
 
 Abrogé
 
-Titre neuvième[^art_3-3]:
+Titre neuvième[^art_3-5]:
 
 …
 
@@ -15262,9 +15844,9 @@ Art. 283, al. 1
 
 …
 
-[^art_3-1]: RS 281.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[^art_3-2]: Cet art. a actuellement une nouvelle teneur.
-[^art_3-3]: Ce titre a actuellement une nouvelle teneur.
+[^art_3-3]: RS 281.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[^art_3-4]: Cet art. a actuellement une nouvelle teneur.
+[^art_3-5]: Ce titre a actuellement une nouvelle teneur.
 
 ###### Art. 4
 
@@ -15378,13 +15960,13 @@ Le code civil[^art_2-4] est modifié comme il suit:
 
 ###### Art. 3
 
-La loi fédérale du 2 avril 1908 sur le contrat d’assurance[^art_3-4] est modifiée comme il suit:
+La loi fédérale du 2 avril 1908 sur le contrat d’assurance[^art_3-6] est modifiée comme il suit:
 
 Art. 87
 
 …
 
-[^art_3-4]: RS 221.229.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[^art_3-6]: RS 221.229.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 ###### Modification <br>de la loi sur l’agriculture
 
@@ -15549,10 +16131,11 @@ Les dispositions du titre final du code civil[^art_1-5] sont applicables aux mat
 
 ###### Art. 3
 
-Si des sociétés anonymes, sociétés en commandite par actions et sociétés coopératives ont, avant l’entrée en vigueur de la présente loi, affecté des biens d’une façon reconnaissable à la création et au soutien d’oeuvres de bienfaisance[^art_3-5] au profit d’employés, d’ouvriers ou de sociétaires, elles sont tenues d’adapter ces fonds dans le délai de cinq ans aux dispositions des art. 673[^art_3-6] et 862.
+Si des sociétés anonymes, sociétés en commandite par actions et sociétés coopératives ont, avant l’entrée en vigueur de la présente loi, affecté des biens d’une façon reconnaissable à la création et au soutien d’oeuvres de bienfaisance[^art_3-7] au profit d’employés, d’ouvriers ou de sociétaires, elles sont tenues d’adapter ces fonds dans le délai de cinq ans aux dispositions des art. 673[^art_3-8] et 862[^art_3-9].
 
-[^art_3-5]: Actuellement «de prévoyance» (LF du 21 mars 1958 – RO 1958 389).
-[^art_3-6]: Cet article a actuellement une nouvelle teneur.
+[^art_3-7]: Actuellement «de prévoyance» (LF du 21 mars 1958 – RO 1958 389).
+[^art_3-8]: Cet article a actuellement une nouvelle teneur.
+[^art_3-9]: Cet article a actuellement une nouvelle teneur.
 
 ###### Art. 4[^art_4-4]
 
@@ -15826,7 +16409,7 @@ Art. 42, al. 1, let. a
 [^art_7-6]: Cette disposition est abrogée.
 [^art_7-7]: Cette disposition est abrogée.
 [^art_7-8]: Cette disposition a actuellement une nouvelle teneur.
-[^art_7-9]: Ces dispositions sont abrogées.
+[^art_7-9]: Ces dispositions ont actuellement une nouvelle teneur.
 [^art_7-10]: RS 642.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
 [^art_7-11]: [RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 2363 annexe ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe ch. 28, 29, 2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269 annexe ch. I 3]. Voir actuellement la loi du 17 déc. 2004 (RS 961.01).
 
