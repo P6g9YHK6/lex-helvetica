@@ -3,19 +3,17 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20071201/de"
-version_date: "2007-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20080101/de"
+version_date: "2008-01-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
 source_format: "doc"
 ---
 
-[^preface-1]¶
-
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 1. Dezember 2007)
+vom 10. Dezember 1907 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -23,7 +21,6 @@ gestützt auf Artikel 64 der Bundesverfassung[^preamble-1],[^preamble-2] <br>nac
 
 beschliesst:
 
-[^preface-1]: ¶ AS 24 233, 27 207 und BS 2 3
 [^preamble-1]: [BS 1 3]. Dieser Bestimmung entspricht Artikel 122 der Bundesverfassung vom 18. April 1999 (SR 101).
 [^preamble-2]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
 [^preamble-3]: BBl 1904 IV 1, 1907 VI 367
@@ -254,7 +251,7 @@ Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen d
 
 <sup>2</sup> Bevormundete Personen haben ihren Wohnsitz am Sitz der Vormundschaftsbehörde.
 
-[^art_25-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_25-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 [^art_25-2]: Ausdruck gemäss Ziff. I 1 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 ###### d. Aufenthalt <br>in Anstalten
@@ -458,7 +455,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 <sup>3</sup> Wer durch Namensänderung verletzt wird, kann sie binnen Jahresfrist, nachdem er von ihr Kenntnis erlangt hat, gerichtlich anfechten.
 
 [^art_30-1]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_30-2]: Aufgehoben durch Ziff. I 2 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1). Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_30-2]: Aufgehoben durch Ziff. I 2 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1). Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ##### C. Anfang <br>und Ende der <br>Persönlichkeit
 
@@ -608,13 +605,14 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 - 1. die ausstellenden Behörden nach dem Bundesgesetz vom 22. Juni 2001[^art_43a-2] über die Ausweise für Schweizer Staatsangehörige;
 - 2. die für die Führung des automatisierten Fahndungssystems nach Artikel 351bis des Strafgesetzbuches[^art_43a-3] zuständige Stelle des Bundes und die Filtrierstellen der im Fahndungssystem ausschreibenden kantonalen und städtischen Polizeikorps;
-- 3. die für die Führung des automatisierten Strafregisters nach Artikel 359 des Strafgesetzbuches zuständige Stelle des Bundes;
-- 4. die für die Nachforschungen nach vermissten Personen zuständige Stelle des Bundes[^art_43a-4].
+- 3. die für die Führung des automatisierten Strafregisters nach Artikel 359[^art_43a-4] des Strafgesetzbuches zuständige Stelle des Bundes;
+- 4. die für die Nachforschungen nach vermissten Personen zuständige Stelle des Bundes[^art_43a-5].
 
 [^art_43a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
 [^art_43a-2]: SR 143.1
-[^art_43a-3]: SR 311.0
-[^art_43a-4]: Zurzeit das Bundesamt für Polizei
+[^art_43a-3]: SR 311.0. Heute: Art. 349.
+[^art_43a-4]: Heute: Art. 365.
+[^art_43a-5]: Zurzeit das Bundesamt für Polizei
 
 ##### B. Organisation
 
@@ -701,8 +699,9 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 <sup>2</sup> Er regelt namentlich:
 
 - 1. die zu führenden Register und die einzutragenden Angaben;
-- 2. die Registerführung;
-- 3. die Aufsicht.
+- 2. die Verwendung der Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^art_48-1] über die Alters- und Hinterlassenenversicherung zum Zweck des elektronischen Datenaustauschs zwischen amtlichen Personenregistern;
+- 3. die Registerführung;
+- 4. die Aufsicht.[^art_48-2]
 
 <sup>3</sup> Zur Sicherstellung eines fachlich zuverlässigen Vollzugs kann der Bundesrat Mindestanforderungen an die Aus- und Weiterbildung der im Zivilstandswesen tätigen Personen sowie an den Beschäftigungsgrad der Zivilstandsbeamtinnen und Zivilstandsbeamten erlassen.
 
@@ -712,9 +711,11 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 - 1. Zivilstandsfälle zu melden;
 - 2. Erklärungen zum Personenstand abzugeben;
-- 3. Mitteilungen und Registerauszüge zuzustellen.[^art_48-1]
+- 3. Mitteilungen und Registerauszüge zuzustellen.[^art_48-3]
 
-[^art_48-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
+[^art_48-1]: SR 831.10; AS 2006 5259 (BBl 2006 5777)
+[^art_48-2]: Fassung gemäss Anhang Ziff. 2 des Registerharmonisierungsgesetzes vom 23. Juni 2006, in Kraft seit 1. Jan. 2008 (SR 431.02).
+[^art_48-3]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
 
 ###### II. Kantonales <br>Recht
 
@@ -768,11 +769,13 @@ Die juristischen Personen sind handlungsfähig, sobald die nach Gesetz und Statu
 
 <sup>3</sup> Für ihr Verschulden sind die handelnden Personen ausserdem persönlich verantwortlich.
 
-##### D. Wohnsitz
+##### D. Sitz
 
-###### Art. 56
+###### Art. 56[^art_56-1]
 
-Der Wohnsitz der juristischen Personen befindet sich, wenn ihre Statuten es nicht anders bestimmen, an dem Orte, wo ihre Verwaltung geführt wird.
+Der Sitz der juristischen Personen befindet sich, wenn ihre Statuten es nicht anders bestimmen, an dem Orte, wo ihre Verwaltung geführt wird.
+
+[^art_56-1]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ##### E. Aufhebung
 
@@ -816,15 +819,20 @@ Das Verfahren bei der Liquidation des Vermögens der juristischen Personen richt
 
 <sup>2</sup> Die Statuten müssen in schriftlicher Form errichtet sein und über den Zweck des Vereins, seine Mittel und seine Organisation Aufschluss geben.
 
-###### II. Eintragung
+###### II. Eintragung ins Handelsregister
 
 ###### Art. 61
 
 <sup>1</sup> Sind die Vereinsstatuten angenommen und ist der Vorstand bestellt, so ist der Verein befugt, sich in das Handelsregister eintragen zu lassen.
 
-<sup>2</sup> Betreibt der Verein für seinen Zweck ein nach kaufmännischer Art geführtes Gewerbe, so ist er zur Eintragung verpflichtet.
+<sup>2</sup> Der Verein ist zur Eintragung verpflichtet, wenn er:
+
+- 1. für seinen Zweck ein nach kaufmännischer Art geführtes Gewerbe betreibt;
+- 2. revisionspflichtig ist.[^art_61-1]
 
 <sup>3</sup> Der Anmeldung sind die Statuten und das Verzeichnis der Vorstandsmitglieder beizufügen.
+
+[^art_61-1]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### III. Vereine <br>ohne Persönlichkeit
 
@@ -848,7 +856,7 @@ Vereine, denen die Persönlichkeit nicht zukommt, oder die sie noch nicht erlang
 
 ###### Art. 64
 
-<sup>1</sup> Die Versammlung der Mitglieder bildet das oberste Organ des <br>Vereins.
+<sup>1</sup> Die Versammlung der Mitglieder bildet das oberste Organ des Vereins.
 
 <sup>2</sup> Sie wird vom Vorstand einberufen.
 
@@ -892,9 +900,54 @@ Jedes Mitglied ist von Gesetzes wegen vom Stimmrechte ausgeschlossen bei der Bes
 
 ###### II. Vorstand
 
+###### 1. Rechte und Pflichten im Allgemeinen
+
 ###### Art. 69
 
 Der Vorstand hat das Recht und die Pflicht, nach den Befugnissen, die die Statuten ihm einräumen, die Angelegenheiten des Vereins zu besorgen und den Verein zu vertreten.
+
+###### 2. Buchführung
+
+###### Art. 69*a*[^art_69a-1]
+
+Der Vorstand führt Buch über die Einnahmen und Ausgaben sowie über die Vermögenslage des Vereins. Ist der Verein zur Eintragung in das Handelsregister verpflichtet, so finden die Vorschriften des Obligationenrechts[^art_69a-2] über die kaufmännische Buchführung Anwendung.
+
+[^art_69a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_69a-2]: SR 220
+
+###### III. Revisionsstelle
+
+###### Art. 69*b*[^art_69b-1]
+
+<sup>1</sup> Der Verein muss seine Buchführung durch eine Revisionsstelle ordentlich prüfen lassen, wenn zwei der nachstehenden Grössen in zwei aufeinander folgenden Geschäftsjahren überschritten werden:
+
+- 1. Bilanzsumme von 10 Millionen Franken;
+- 2. Umsatzerlös von 20 Millionen Franken;
+- 3. 50 Vollzeitstellen im Jahresdurchschnitt.
+
+<sup>2</sup> Der Verein muss seine Buchführung durch eine Revisionsstelle eingeschränkt prüfen lassen, wenn ein Vereinsmitglied, das einer persönlichen Haftung oder einer Nachschusspflicht unterliegt, dies verlangt.
+
+<sup>3</sup> Die Vorschriften des Obligationenrechts[^art_69b-2] über die Revisionsstelle bei Aktiengesellschaften sind entsprechend anwendbar.
+
+<sup>4</sup> In den übrigen Fällen sind die Statuten und die Vereinsversammlung[^art_69b-3] in der Ordnung der Revision frei.
+
+[^art_69b-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_69b-2]: SR 220
+[^art_69b-3]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+
+###### IV. Mängel in der Organisation
+
+###### Art. 69*c*[^art_69c-1]
+
+<sup>1</sup> Fehlt dem Verein eines der vorgeschriebenen Organe, so kann ein Mitglied oder ein Gläubiger dem Gericht beantragen, die erforderlichen Massnahmen zu ergreifen.
+
+<sup>2</sup> Das Gericht kann dem Verein insbesondere eine Frist zur Wiederherstellung des rechtmässigen Zustandes ansetzen und, wenn nötig, einen Sachwalter ernennen.
+
+<sup>3</sup> Der Verein trägt die Kosten der Massnahmen. Das Gericht kann den Verein verpflichten, den ernannten Personen einen Vorschuss zu leisten.
+
+<sup>4</sup> Liegt ein wichtiger Grund vor, so kann der Verein vom Gericht die Abberufung von Personen verlangen, die dieses eingesetzt hat.
+
+[^art_69c-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ##### C. Mitgliedschaft
 
@@ -1017,47 +1070,62 @@ Eine Stiftung kann von den Erben oder den Gläubigern des Stifters gleich einer 
 
 ###### Art. 83[^art_83-1]
 
-<sup>1</sup> Die Organe der Stiftung und die Art der Verwaltung werden durch die Stiftungsurkunde festgestellt.
+Die Organe der Stiftung und die Art der Verwaltung werden durch die Stiftungsurkunde festgestellt.
 
-<sup>2</sup> Ist die vorgesehene Organisation nicht genügend, fehlt der Stiftung eines der vorgeschriebenen Organe oder ist eines dieser Organe nicht rechtmässig zusammengesetzt, so ergreift die Aufsichtsbehörde die erforderlichen Massnahmen. Sie kann insbesondere:
+[^art_83-1]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-- 1. der Stiftung eine Frist zur Herstellung des rechtmässigen Zustandes setzen;
-- 2. das fehlende Organ oder einen Sachwalter ernennen.
-
-<sup>3</sup> Kann eine zweckdienliche Organisation der Stiftung nicht gewährleistet werden, so wendet die Aufsichtsbehörde das Vermögen einer anderen Stiftung mit möglichst gleichartigem Zweck zu.
-
-<sup>4</sup> Die Stiftung trägt die Kosten der Massnahmen.
-
-[^art_83-1]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
-
-###### II. Revisionsstelle
-
-###### 1. Bezeichnung
+###### II. Buchführung
 
 ###### Art. 83*a*[^art_83a-1]
 
-<sup>1</sup> Das oberste Stiftungsorgan bezeichnet eine Revisionsstelle.
+<sup>1</sup> Das oberste Stiftungsorgan führt die Geschäftsbücher der Stiftung nach den Vorschriften des Obligationenrechts[^art_83a-2] über die kaufmännische Buchführung.
 
-<sup>2</sup> Die mit der Revision beauftragten Personen müssen von der Stiftung unabhängig sein. Sie dürfen insbesondere nicht:
+<sup>2</sup> Betreibt die Stiftung für ihren Zweck ein nach kaufmännischer Art geführtes Gewerbe, so sind die Vorschriften des Obligationenrechts über die Rechnungslegung und die Offenlegung der Jahresrechnung für Aktiengesellschaften entsprechend anwendbar.
 
-- 1. einem anderen Stiftungsorgan angehören;
-- 2. in einem Arbeitsverhältnis zur Stiftung stehen;
-- 3. enge verwandtschaftliche Beziehungen zu Mitgliedern von Stiftungsorganen haben;
-- 4. Destinatäre der Stiftung sein.
+[^art_83a-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_83a-2]: SR 220
 
-<sup>3</sup> Der Bundesrat kann bestimmen, unter welchen Voraussetzungen die Stiftung ausnahmsweise einen besonders befähigten Revisor beiziehen muss.
+###### III. Revisionsstelle
 
-<sup>4</sup> Die Aufsichtsbehörde kann eine Stiftung von der Pflicht befreien, eine Revisionsstelle zu bezeichnen. Der Bundesrat legt die Voraussetzungen der Befreiung fest.
-
-[^art_83a-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
-
-###### 2. Tätigkeit
+###### 1. Revisionspflicht und anwendbares Recht
 
 ###### Art. 83*b*[^art_83b-1]
 
-Die Revisionsstelle prüft jährlich die Rechnungsführung und die Vermögenslage der Stiftung und erstellt einen Bericht zuhanden des obersten Stiftungsorgans.
+<sup>1</sup> Das oberste Stiftungsorgan bezeichnet eine Revisionsstelle.
 
-[^art_83b-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+<sup>2</sup> Die Aufsichtsbehörde kann eine Stiftung von der Pflicht befreien, eine Revisionsstelle zu bezeichnen. Der Bundesrat legt die Voraussetzungen der Befreiung fest.
+
+<sup>3</sup> Soweit für Stiftungen keine besonderen Vorschriften bestehen, sind die Vorschriften des Obligationenrechts[^art_83b-2] über die Revisionsstelle bei Aktiengesellschaften entsprechend anwendbar.
+
+<sup>4</sup> Ist die Stiftung zu einer eingeschränkten Revision verpflichtet, so kann die Aufsichtsbehörde eine ordentliche Revision verlangen, wenn dies für die zuverlässige Beurteilung der Vermögens- und Ertragslage der Stiftung notwendig ist.
+
+[^art_83b-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_83b-2]: SR 220
+
+###### 2. Verhältnis zur Aufsichtsbehörde
+
+###### Art. 83*c*[^art_83c-1]
+
+Die Revisionsstelle übermittelt der Aufsichtsbehörde eine Kopie des Revisionsberichts sowie aller wichtigen Mitteilungen an die Stiftung.
+
+[^art_83c-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+
+###### IV. Mängel in der Organisation
+
+###### Art. 83*d*[^art_83d-1]
+
+<sup>1</sup> Ist die vorgesehene Organisation nicht genügend, fehlt der Stiftung eines der vorgeschriebenen Organe oder ist eines dieser Organe nicht rechtmässig zusammengesetzt, so muss die Aufsichtsbehörde die erforderlichen Massnahmen ergreifen. Sie kann insbesondere:
+
+- 1. der Stiftung eine Frist ansetzen, binnen derer der rechtmässige Zustand wieder herzustellen ist; oder
+- 2. das fehlende Organ oder einen Sachwalter ernennen.
+
+<sup>2</sup> Kann eine zweckdienliche Organisation nicht gewährleistet werden, so hat die Aufsichtsbehörde das Vermögen einer anderen Stiftung mit möglichst gleichartigem Zweck zuzuwenden.
+
+<sup>3</sup> Die Stiftung trägt die Kosten der Massnahmen. Die Aufsichtsbehörde kann die Stiftung verpflichten, den ernannten Personen einen Vorschuss zu leisten.
+
+<sup>4</sup> Liegt ein wichtiger Grund vor, so kann die Stiftung von der Aufsichtsbehörde die Abberufung von Personen verlangen, die diese eingesetzt hat.
+
+[^art_83d-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ##### C. Aufsicht
 
@@ -1085,15 +1153,9 @@ Die Revisionsstelle prüft jährlich die Rechnungsführung und die Vermögenslag
 
 [^art_84a-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
 
-##### Cter. Buch-führung
-
 ###### Art. 84*b*[^art_84b-1]
 
-<sup>1</sup> Die Stiftung ist zur Buchführung verpflichtet. Die Bestimmungen des Obligationenrechts über die kaufmännische Buchführung sind sinngemäss anwendbar.
-
-<sup>2</sup> Betreibt die Stiftung ein nach kaufmännischer Art geführtes Gewerbe, so sind für die Rechnungslegung und für die Offenlegung der Jahresrechnung die Bestimmungen des Aktienrechts sinngemäss anwendbar.
-
-[^art_84b-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+[^art_84b-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Aufgehoben durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ##### D. Umwandlung <br>der Stiftung
 
@@ -1314,6 +1376,16 @@ Wer eine neue Ehe eingehen will, hat den Nachweis zu erbringen, dass die früher
 
 <sup>3</sup> Eine religiöse Eheschliessung darf vor der Ziviltrauung nicht durchgeführt werden.
 
+###### Abis. Umgehung <br>des Ausländerrechts
+
+###### Art. 97*a*[^art_97a-1]
+
+<sup>1</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte tritt auf das Gesuch nicht ein, wenn die Braut oder der Bräutigam offensichtlich keine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern umgehen will.
+
+<sup>2</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte hört die Brautleute an und kann bei anderen Behörden oder bei Drittpersonen Auskünfte einholen.
+
+[^art_97a-1]: Eingefügt durch Anhang Ziff. II 4 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer, in Kraft seit 1. Jan. 2008 (SR 142.20).
+
 ###### B. Vorbereitungsverfahren
 
 ###### I. Gesuch
@@ -1394,10 +1466,12 @@ Ein Ungültigkeitsgrund liegt vor, wenn:
 
 - 1. zur Zeit der Eheschliessung einer der Ehegatten[^art_105-1] bereits verheiratet ist und die frühere Ehe nicht durch Scheidung oder Tod des Partners aufgelöst worden ist;
 - 2. zur Zeit der Eheschliessung einer der Ehegatten nicht urteilsfähig ist und seither nicht wieder urteilsfähig geworden ist;
-- 3. [^art_105-2] die Eheschliessung infolge Verwandtschaft unter den Ehegatten verboten ist.
+- 3. [^art_105-2] die Eheschliessung infolge Verwandtschaft unter den Ehegatten verboten ist;
+- 4. [^art_105-3] einer der Ehegatten nicht eine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern umgehen will.
 
 [^art_105-1]: Es handelt sich um einen feststehenden Rechtsbegriff, der sich auf Personen beider Geschlechter bezieht (im Gegensatz zu den Ausdrücken «Ehemann» und «Ehefrau»).
 [^art_105-2]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2006 (SR 211.231).
+[^art_105-3]: Eingefügt durch Anhang Ziff. II 4 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer, in Kraft seit 1. Jan. 2008 (SR 142.20).
 
 ###### II. Klage
 
@@ -1437,6 +1511,10 @@ Ein Ehegatte kann verlangen, dass die Ehe für ungültig erklärt wird, wenn er:
 <sup>1</sup> Die Ungültigkeit einer Ehe wird erst wirksam, nachdem das Gericht die Ungültigerklärung ausgesprochen hat; bis zum Urteil hat die Ehe mit Ausnahme der erbrechtlichen Ansprüche, die der überlebende Ehegatte in jedem Fall verliert, alle Wirkungen einer gültigen Ehe.
 
 <sup>2</sup> Für die Wirkungen der gerichtlichen Ungültigerklärung auf die Ehegatten und die Kinder gelten sinngemäss die Bestimmungen über die Scheidung.
+
+<sup>3</sup> Die Vaterschaftsvermutung des Ehemannes entfällt, wenn die Ehe für ungültig erklärt worden ist, weil sie dazu diente, die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern zu umgehen.[^art_109-1]
+
+[^art_109-1]: Eingefügt durch Anhang Ziff. II 4 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer, in Kraft seit 1. Jan. 2008 (SR 142.20).
 
 ###### E. Zuständigkeit und Verfahren
 
@@ -1520,7 +1598,7 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 <sup>1</sup> Mit der Trennung tritt von Gesetzes wegen Gütertrennung ein.
 
-<sup>2</sup> Im übrigen finden die Bestimmungen über Massnahmen zum Schutz der ehelichen Gemeinschaft sinngemäss Anwendung.
+<sup>2</sup> Im Übrigen finden die Bestimmungen über Massnahmen zum Schutz der ehelichen Gemeinschaft sinngemäss Anwendung.
 
 ##### Dritter Abschnitt: Die Scheidungsfolgen
 
@@ -1665,7 +1743,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>1</sup> Vernachlässigt die verpflichtete Person die Erfüllung der Unterhaltspflicht, so kann das Gericht ihre Schuldner anweisen, die Zahlungen ganz oder teilweise an die berechtigte Person zu leisten.
 
-<sup>2</sup> Vernachlässigt die verpflichtete Person beharrlich die Erfüllung der Unterhaltspflicht oder ist anzunehmen, dass sie Anstalten zur Flucht trifft oder ihr Vermögen verschleudert oder beiseiteschafft, so kann sie verpflichtet werden, für die künftigen Unterhaltsbeiträge angemessene Sicherheit zu leisten.
+<sup>2</sup> Vernachlässigt die verpflichtete Person beharrlich die Erfüllung der Unterhaltspflicht oder ist anzunehmen, dass sie Anstalten zur Flucht trifft oder ihr Vermögen verschleudert oder beiseite schafft, so kann sie verpflichtet werden, für die künftigen Unterhaltsbeiträge angemessene Sicherheit zu leisten.
 
 ###### F. Kinder
 
@@ -1854,7 +1932,7 @@ Aufgehoben
 
 #### Fünfter Titel:[^fünfter_titel_die_wirkungen_der_ehe_im_a-1] Die Wirkungen der Ehe im Allgemeinen
 
-[^fünfter_titel_die_wirkungen_der_ehe_im_a-1]: Fassung des fünften Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 8–8*b* des SchlT hiernach.
+[^fünfter_titel_die_wirkungen_der_ehe_im_a-1]: Fassung des fünften Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 8–8*b* des SchlT hiernach.
 
 ##### A. Eheliche <br>Gemeinschaft; Rechte und <br>Pflichten der <br>Ehegatten
 
@@ -2057,7 +2135,7 @@ Erfüllt ein Ehegatte seine Unterhaltspflicht gegenüber der Familie nicht, so k
 
 #### Sechster Titel:[^sechster_titel_das_güterrecht_der_ehegat-1] Das Güterrecht der Ehegatten
 
-[^sechster_titel_das_güterrecht_der_ehegat-1]: Fassung des sechsten Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 9–11*a* des SchlT hiernach.
+[^sechster_titel_das_güterrecht_der_ehegat-1]: Fassung des sechsten Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 9–11*a* des SchlT hiernach.
 
 ##### Erster Abschnitt: Allgemeine Vorschriften
 
@@ -3202,7 +3280,7 @@ Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in
 <sup>2</sup> Sind sie nicht miteinander verheiratet, so erhält das Kind den Namen der Mutter, oder, wenn diese infolge früherer Eheschliessung einen Doppelnamen führt, den ersten Namen.[^art_270-2]
 
 [^art_270-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
-[^art_270-2]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_270-2]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### B. Heimat
 
@@ -4530,8 +4608,10 @@ Fehlt einem Vermögen die nötige Verwaltung, so hat die Vormundschaftsbehörde 
 - 1. bei längerer Abwesenheit einer Person mit unbekanntem Aufenthalt;
 - 2. bei Unfähigkeit einer Person, die Verwaltung ihres Vermögens selbst zu besorgen oder einen Vertreter zu bestellen, falls nicht die Vormundschaft anzuordnen ist;
 - 3. bei Ungewissheit der Erbfolge und zur Wahrung der Interessen des Kindes vor der Geburt;
-- 4. bei einer Körperschaft oder Stiftung, solange die erforderlichen Organe mangeln und nicht auf andere Weise für die Verwaltung gesorgt ist;
+- 4. ...[^art_393-1]
 - 5. bei öffentlicher Sammlung von Geldern für wohltätige und andere dem öffentlichen Wohle dienende Zwecke, solange für die Verwaltung oder Verwendung nicht gesorgt ist.
+
+[^art_393-1]: Aufgehoben durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### 2. Auf eigenes <br>Begehren
 
@@ -5265,7 +5345,7 @@ Der Schlussbericht und die Schlussrechnung werden durch die vormundschaftlichen 
 
 Mit dem Stamm der Grosseltern hört die Erbberechtigung der Verwandten auf.
 
-[^art_460-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_460-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### Art. 461[^art_461-1]
 
@@ -5299,7 +5379,7 @@ Mit dem Stamm der Grosseltern hört die Erbberechtigung der Verwandten auf.
 
 Hinterlässt der Erblasser keine Erben, so fällt die Erbschaft an den Kanton, in dem der Erblasser den letzten Wohnsitz gehabt hat, oder an die Gemeinde, die von der Gesetzgebung dieses Kantons als berechtigt bezeichnet wird.
 
-[^art_466-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_466-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 #### Vierzehnter Titel: Die Verfügungen von Todes wegen
 
@@ -5351,7 +5431,7 @@ Der Pflichtteil beträgt:
 - 2. für jedes der Eltern die Hälfte;
 - 3. [^art_471-2] für den überlebenden Ehegatten, die eingetragene Partnerin oder den eingetragenen Partner die Hälfte.
 
-[^art_471-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_471-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 [^art_471-2]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 ###### III. ...
@@ -5372,7 +5452,7 @@ Der Pflichtteil beträgt:
 
 [^art_473-1]: Fassung gemäss Ziff. I des ZGB vom 5. Okt 2001, in Kraft seit 1. März 2002 (AS 2002 269 270; BBl 2001 1121 2011 2111).
 [^art_473-2]: Fassung gemäss Ziff. I des ZGB vom 5. Okt 2001, in Kraft seit 1. März 2002 (AS 2002 269 270; BBl 2001 1121 2011 2111).
-[^art_473-3]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_473-3]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### V. Berechnung des verfügbaren Teils
 
@@ -6720,7 +6800,7 @@ Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterha
 
 <sup>4</sup> Die gleiche Regelung gilt bei eingetragener Partnerschaft sinngemäss.[^art_612a-2]
 
-[^art_612a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_612a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 [^art_612a-2]: Eingefügt durch Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
 ###### D. Besondere Gegenstände
@@ -6846,7 +6926,7 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 <sup>2</sup> Kindern, die noch in der Ausbildung stehen oder die gebrechlich sind, ist bei der Teilung ein angemessener Vorausbezug einzuräumen.[^art_631-1]
 
-[^art_631-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_631-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### E. Gelegenheitsgeschenke
 
@@ -6878,7 +6958,7 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 <sup>2</sup> Werden sie von einem Erben mit einem Dritten abgeschlossen, so geben sie diesem kein Recht auf Mitwirkung bei der Teilung, sondern nur einen Anspruch auf den Anteil, der dem Erben aus der Teilung zugewiesen wird.
 
-[^art_635-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_635-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### III. Verträge vor dem Erbgang
 
@@ -7325,7 +7405,7 @@ Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitz
 
 <sup>3</sup> Änderungen am Grundeigentum, die von Gesetzes wegen durch Gütergemeinschaft oder deren Auflösung eintreten, werden auf Anmeldung eines Ehegatten hin im Grundbuch eingetragen.[^art_665-1]
 
-[^art_665-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_665-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### C. Verlust
 
@@ -9925,11 +10005,15 @@ Ein nachgehendes Forderungspfandrecht ist nur gültig, wenn der vorgehende Pfand
 
 <sup>2</sup> Bestehen jedoch besondere Papiere für solche Nebenrechte, so gelten diese, wenn es nicht anders vereinbart ist, insoweit für mitverpfändet, als das Pfandrecht an ihnen formrichtig bestellt ist.
 
-###### II. Vertretung <br>verpfändeter <br>Aktien
+###### II. Vertretung verpfändeter Aktien und Stammanteile von Gesellschaften mit beschränkter <br>Haftung
 
 ###### Art. 905
 
-Verpfändete Aktien werden in der Generalversammlung durch die Aktionäre und nicht durch die Pfandgläubiger vertreten.
+<sup>1</sup> Verpfändete Aktien werden in der Generalversammlung durch die Aktionäre und nicht durch die Pfandgläubiger vertreten.
+
+<sup>2</sup> Verpfändete Stammanteile einer Gesellschaft mit beschränkter Haftung werden in der Gesellschafterversammlung durch die Gesellschafter und nicht durch die Pfandgläubiger vertreten.[^art_905-1]
+
+[^art_905-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 ###### III. Verwaltung und Abzahlung
 
@@ -10762,7 +10846,9 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 [^art_6a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
 
-##### III. Juristische <br>Personen
+##### III. Juristische Personen
+
+###### 1. Im <br>Allgemeinen
 
 ###### Art. 6*b*[^art_6b-1]
 
@@ -10773,6 +10859,15 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 <sup>3</sup> Der Inhalt der Persönlichkeit bestimmt sich für alle juristischen Personen, sobald dieses Gesetz in Kraft getreten ist, nach dem neuen Recht.
 
 [^art_6b-1]: Ursprünglich Art. 6a. Vorher Art. 7.
+
+###### 2. Buchführung und Revisionsstelle
+
+###### Art. 6*c*[^art_6c-1]
+
+Die Bestimmungen der Änderung vom 16. Dezember 2005[^art_6c-2] betreffend die Buchführung und die Revisionsstelle gelten vom ersten Geschäftsjahr an, das mit dem Inkrafttreten dieses Gesetzes oder danach beginnt.
+
+[^art_6c-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+[^art_6c-2]: AS 2007 4791; BBl 2002 3148, 2004 3969
 
 #### C. Familienrecht
 
@@ -10840,7 +10935,7 @@ Für die Wirkungen der Ehe im Allgemeinen gilt das neue Recht, sobald das Bundes
 
 Die Frau, die sich unter dem bisherigen Recht verheiratet hat, kann binnen Jahresfrist seit Inkrafttreten des neuen Rechts gegenüber dem Zivilstandsbeamten erklären, sie stelle den Namen, den sie vor der Heirat trug, dem Familiennamen voran.
 
-[^art_8a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_8a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### 3. Bürgerrecht
 
@@ -10848,7 +10943,7 @@ Die Frau, die sich unter dem bisherigen Recht verheiratet hat, kann binnen Jahre
 
 Die Schweizerin, die sich unter dem bisherigen Recht verheiratet hat, kann binnen Jahresfrist seit Inkrafttreten des neuen Rechts gegenüber der zuständigen Behörde ihres ehemaligen Heimatkantons erklären, sie nehme das Bürgerrecht, das sie als ledig hatte, wieder an.
 
-[^art_8b-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_8b-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ##### II. Güterrecht <br>der vor <br>1. Januar 1912 geschlossenen Ehen
 
@@ -10856,7 +10951,7 @@ Die Schweizerin, die sich unter dem bisherigen Recht verheiratet hat, kann binne
 
 Für die güterrechtlichen Wirkungen der Ehen, die vor dem 1. Januar 1912 geschlossen worden sind, gelten die an diesem Tag in Kraft getretenen Bestimmungen des Zivilgesetzbuches über die Anwendung bisherigen und neuen Rechts.
 
-[^art_9-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_9-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ##### IIbis. Güterrecht der nach <br>1. Januar 1912 <br>geschlossenen Ehen
 
@@ -10868,7 +10963,7 @@ Für die güterrechtlichen Wirkungen der Ehen, die vor dem 1. Januar 1912 geschl
 
 <sup>2</sup> Für die güterrechtlichen Wirkungen der Ehen, die vor Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984 aufgelöst worden sind, gilt das bisherige Recht.
 
-[^art_9a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_9a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### 2. Wechsel <br>von der Güterverbindung zur Errungenschaftsbeteiligung
 
@@ -10882,7 +10977,7 @@ Für die güterrechtlichen Wirkungen der Ehen, die vor dem 1. Januar 1912 geschl
 
 <sup>3</sup> Die Frau nimmt ihr eingebrachtes Gut, das ins Eigentum des Mannes übergegangen ist, in ihr Eigentum zurück oder macht hierfür eine Ersatzforderung geltend.
 
-[^art_9b-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_9b-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### b. Vorrecht
 
@@ -10890,7 +10985,7 @@ Für die güterrechtlichen Wirkungen der Ehen, die vor dem 1. Januar 1912 geschl
 
 Die bisherigen Bestimmungen über die Ersatzforderungen der Ehefrau für das eingebrachte und nicht mehr vorhandene Frauengut bei Konkurs und Pfändung von Vermögenswerten des Ehemannes bleiben nach Inkrafttreten des neuen Rechts noch zehn Jahre anwendbar.
 
-[^art_9c-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_9c-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### c. Güterrechtliche Auseinandersetzung unter dem neuen Recht
 
@@ -10902,7 +10997,7 @@ Die bisherigen Bestimmungen über die Ersatzforderungen der Ehefrau für das ein
 
 <sup>3</sup> Wird der Güterstand aufgelöst, weil eine vor dem Inkrafttreten des neuen Rechts erhobene Klage gutgeheissen worden ist, so richtet sich die güterrechtliche Auseinandersetzung nach dem bisherigen Recht.
 
-[^art_9d-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_9d-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### 3. Beibehaltung <br>der Güterverbindung
 
@@ -10914,7 +11009,7 @@ Die bisherigen Bestimmungen über die Ersatzforderungen der Ehefrau für das ein
 
 <sup>3</sup> Für das Sondergut der Ehegatten gelten inskünftig die neuen Vorschriften über die Gütertrennung.
 
-[^art_9e-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_9e-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### 4. Beibehaltung <br>der gesetzlichen <br>oder gerichtlichen Gütertrennung
 
@@ -10922,7 +11017,7 @@ Die bisherigen Bestimmungen über die Ersatzforderungen der Ehefrau für das ein
 
 Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetreten, so gelten für die Ehegatten die neuen Bestimmungen über die Gütertrennung.
 
-[^art_9f-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_9f-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### 5. Ehevertrag
 
@@ -10936,7 +11031,7 @@ Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetrete
 
 <sup>3</sup> Vereinbarungen über die Vor- und Rückschlagsbeteiligung bei der Güterverbindung dürfen die Pflichtteilsansprüche der nichtgemeinsamen Kinder und deren Nachkommen nicht beeinträchtigen.
 
-[^art_10-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_10-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### b. Rechtskraft gegenüber <br>Dritten
 
@@ -10946,7 +11041,7 @@ Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetrete
 
 <sup>2</sup> Hat der Ehevertrag keine Rechtskraft gegenüber Dritten, so gelten im Verhältnis zu ihnen fortan die Bestimmungen über die Errungenschaftsbeteiligung.
 
-[^art_10a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_10a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### c. Unterstellung unter das neue <br>Recht
 
@@ -10956,7 +11051,7 @@ Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetrete
 
 <sup>2</sup> In diesem Falle gilt die vertragliche Beteiligung am Vorschlag inskünftig für die Gesamtsumme des Vorschlages beider Ehegatten, sofern nicht durch Ehevertrag etwas anderes vereinbart wird.
 
-[^art_10b-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_10b-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### d. Vertragliche Gütertrennung <br>nach bisherigem Recht
 
@@ -10964,7 +11059,7 @@ Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetrete
 
 Haben die Ehegatten unter dem bisherigen Recht Gütertrennung vereinbart, so gelten für sie inskünftig die neuen Bestimmungen über die Gütertrennung.
 
-[^art_10c-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_10c-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### e. Im Hinblick auf das Inkrafttreten des <br>neuen Rechts abgeschlossene Eheverträge
 
@@ -10972,7 +11067,7 @@ Haben die Ehegatten unter dem bisherigen Recht Gütertrennung vereinbart, so gel
 
 Eheverträge, die vor dem Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984 geschlossen werden, aber erst unter dem neuen Recht ihre Wirkungen entfalten sollen, bedürfen nicht der Genehmigung der Vormundschaftsbehörde.
 
-[^art_10d-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_10d-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### f. Güterrechtsregister
 
@@ -10982,7 +11077,7 @@ Eheverträge, die vor dem Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984 g
 
 <sup>2</sup> Das Recht, ins Register Einsicht zu nehmen, bleibt gewahrt.
 
-[^art_10e-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_10e-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### 6. Tilgung von Schulden bei der güterrechtlichen Auseinandersetzung
 
@@ -10990,7 +11085,7 @@ Eheverträge, die vor dem Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984 g
 
 Bereitet bei einer güterrechtlichen Auseinandersetzung im Zusammenhang mit dem Inkrafttreten des neuen Rechts die Zahlung von Geldschulden oder die Erstattung geschuldeter Sachen dem verpflichteten Ehegatten ernstliche Schwierigkeiten, so kann er verlangen, dass ihm Zahlungsfristen eingeräumt werden; die Forderung ist sicherzustellen, wenn es die Umstände rechtfertigen.
 
-[^art_11-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_11-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ###### 7. Schutz <br>der Gläubiger
 
@@ -10998,7 +11093,7 @@ Bereitet bei einer güterrechtlichen Auseinandersetzung im Zusammenhang mit dem 
 
 Ändert sich das eheliche Güterrecht mit dem Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984, so gelten für die Haftung die Bestimmungen über den Schutz der Gläubiger bei Änderung des Güterstandes.
 
-[^art_11a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+[^art_11a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 
 ##### III. Das Kindesverhältnis im <br>Allgemeinen
 
@@ -11140,7 +11235,7 @@ Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober
 
 ###### Art. 16
 
-  - 1 Eine vor dem Inkrafttreten dieses Gesetzes erfolgte Errichtung oder Aufhebung einer Verfügung von Todes wegen kann, wenn sie nach dem Recht, das zur Zeit ihrer Errichtung gegolten hat, von einem verfügungsfähigen Erblasser errichtet worden ist, nicht deshalb angefochten werden, weil der Erblasser nach dem Inkrafttreten des neuen Rechtes gestorben ist und nach dessen Bestimmungen nicht verfügungsfähig gewesen wäre.
+<sup>1</sup> Eine vor dem Inkrafttreten dieses Gesetzes erfolgte Errichtung oder Aufhebung einer Verfügung von Todes wegen kann, wenn sie nach dem Recht, das zur Zeit ihrer Errichtung gegolten hat, von einem verfügungsfähigen Erblasser errichtet worden ist, nicht deshalb angefochten werden, weil der Erblasser nach dem Inkrafttreten des neuen Rechtes gestorben ist und nach dessen Bestimmungen nicht verfügungsfähig gewesen wäre.
 
 <sup>2</sup> Eine letztwillige Verfügung kann wegen eines Formmangels nicht angefochten werden, wenn die Formvorschriften beobachtet sind, die zur Zeit der Errichtung oder des Todes gegolten haben.
 
@@ -11372,17 +11467,18 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 <sup>2</sup> Die bereits vorhandenen grundbuchlichen Einrichtungen und Vermessungswerke sollen, soweit möglich, als Bestandteile der neuen Grundbuchordnung beibehalten werden.
 
-###### 2. Vermessung
+###### 2. Amtliche Vermessung <br>a. Finanzierung
 
-###### a. Kosten
+###### Art. 39[^art_39-2]
 
-###### Art. 39
+<sup>1</sup> Bund und Kantone finanzieren die amtliche Vermessung gemeinsam.
 
-<sup>1</sup> Die Kosten der Vermessung sind in der Hauptsache vom Bunde zu tragen.
+<sup>2</sup> Die Bundesversammlung regelt die Einzelheiten in einer Verordnung. Diese bildet die Grundlage für die in Programmvereinbarungen festgelegten Globalbeiträge des Bundes.
 
-<sup>2</sup> Diese Bestimmung findet auf alle Vermessungen mit Beginn des Jahres 1907 Anwendung.
+<sup>3</sup> Kosten von Vermessungen, die nach der Fassung dieses Artikels vom 10. Dezember 1907[^art_39-3] bewilligt wurden, werden nach bisherigem Recht getragen.
 
-<sup>3</sup> Die nähere Ordnung der Kostentragung wird endgültig durch die Bundesversammlung aufgestellt.
+[^art_39-2]: Fassung gemäss Ziff. II 1 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+[^art_39-3]: BS 2 3
 
 ###### b. Verhältnis <br>zum Grundbuch
 
@@ -11532,13 +11628,13 @@ Mit dem Inkrafttreten dieses Gesetzes sind die zivilrechtlichen Bestimmungen der
 
 #### E. Wasserrechtsverleihungen
 
-##### Art. 56[^art_56-1]
+##### Art. 56[^art_56-2]
 
 Bis zum Erlass einer bundesrechtlichen Ordnung gilt für die Wasserrechtsverleihungen folgende Bestimmung:
 
 Die Wasserrechtsverleihungen an öffentlichen Gewässern können, sobald sie auf wenigstens 30 Jahre oder auf unbestimmte Zeit ausgestellt und nicht als Dienstbarkeit mit einem herrschenden Grundstück verbunden sind, als selbständige und dauernde Rechte in das Grundbuch aufgenommen werden.
 
-[^art_56-1]: Siehe heute Art. 59 des BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
+[^art_56-2]: Siehe heute Art. 59 des BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
 
 #### F.–H.
 
@@ -11592,13 +11688,13 @@ Das Bundesgesetz vom 11. April 1889[^art_58-2] über Schuldbetreibung und Konkur
 
 #### M. Schlussbestimmung
 
-##### Art. 61[^art_61-1]
+##### Art. 61[^art_61-2]
 
 <sup>1</sup> Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
 
 <sup>2</sup> Der Bundesrat ist unter Zustimmung der Bundesversammlung befugt, einzelne Bestimmungen schon früher in Kraft zu setzen.
 
-[^art_61-1]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (SR 220).
+[^art_61-2]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (SR 220).
 
 ## Wortlaut der früheren Bestimmungen[^wortlaut_der_früheren_bestimmungen_des_s-1] des sechsten Titels
 
@@ -12350,3 +12446,17 @@ Die Einkünfte und der Erwerb gehören dem Ehegatten, von dessen Vermögen oder 
 <sup>3</sup> Die Veröffentlichung der Eheverträge hat nur anzugeben, welchen Güterstand die Ehegatten gewählt haben.
 
 Inhaltsverzeichnis
+
+D. Schulden zwischen Ehegatten Art. 235
+
+E. Ersatzverfügung Art. 487
+
+G. Stiftungen Art. 493
+
+I.bis Landwirtschaftliches Inventar Art. 613a
+
+C. Kauf auf Rückkauf Art. 914
+
+D. Ordnung des Gewerbes Art. 915
+
+C. Sicherung der Ehefrau Art. 205

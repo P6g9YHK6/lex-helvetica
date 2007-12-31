@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20071201/fr"
-version_date: "2007-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20080101/fr"
+version_date: "2008-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er décembre 2007)
+du 10 décembre 1907 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -695,8 +695,11 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 <sup>2</sup> Il fixe notamment les règles applicables:
 
 - 1. aux registres à tenir et aux données à enregistrer;
-- 2. à la tenue des registres;
-- 3. à la surveillance.
+- 2. à l’utilisation du numéro d’assuré au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_48-1] pour permettre l’échange électronique de données entre les registres officiels de personnes;
+
+3\. à la tenue des registres;
+
+4\. à la surveillance.[^art_48-2]
 
 <sup>3</sup> Afin d’assurer une exacte exécution des tâches, le Conseil fédéral peut fixer des exigences minimales quant à la formation et au perfectionnement des personnes qui travaillent dans le domaine de l’état civil et quant au degré d’occupation des officiers de l’état civil.
 
@@ -706,9 +709,11 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 
 - 1. l’annonce des faits relevant de l’état civil;
 - 2. les déclarations concernant l’état civil;
-- 3. les communications et l’établissement d’extraits des registres.[^art_48-1]
+- 3. les communications et l’établissement d’extraits des registres.[^art_48-3]
 
-[^art_48-1]: Introduit par le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
+[^art_48-1]: RS 831.10; FF 2006 5505
+[^art_48-2]: Nouvelle teneur selon le ch. 2 de l'annexe à la loi du 23 juin 2006 sur l'harmonisation de registres, en vigueur depuis le 1er janv. 2008 (RS 431.02).
+[^art_48-3]: Introduit par le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
 
 ###### II. Droit cantonal
 
@@ -764,9 +769,11 @@ Les personnes morales ont l’exercice des droits civils dès qu’elles possèd
 
 ##### D. Siège
 
-###### Art. 56
+###### Art. 56[^art_56-1]
 
-Le domicile des personnes morales est, sauf disposition contraire des statuts, au siège de leur administration.
+Le siège des personnes morales est, sauf disposition contraire des statuts, au siège de leur administration.
+
+[^art_56-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ##### E. Suppression <br>de la <br>personnalité
 
@@ -810,15 +817,20 @@ Les biens des personnes morales sont liquidés en conformité des règles applic
 
 <sup>2</sup> Les statuts sont rédigés par écrit et contiennent les dispositions nécessaires sur le but, les ressources et l’organisation de l’association.
 
-###### II. Inscription
+###### II. Inscription <br>au registre du commerce
 
 ###### Art. 61
 
 <sup>1</sup> L’association dont les statuts ont été adoptés et qui a constitué sa direction peut se faire inscrire au registre du commerce.
 
-<sup>2</sup> Est tenue de se faire inscrire toute association qui, pour atteindre son but, exerce une industrie en la forme commerciale.
+<sup>2</sup> Est tenue de s’inscrire toute association:
+
+- 1. qui, pour atteindre son but, exerce une industrie en la forme commerciale;
+- 2. qui est soumise à l’obligation de faire réviser ses comptes.[^art_61-1]
 
 <sup>3</sup> Les statuts et l’état des membres de la direction sont joints à la demande d’inscription.
+
+[^art_61-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### III. Associations sans personnalité
 
@@ -886,9 +898,53 @@ Tout sociétaire est de par la loi privé de son droit de vote dans les décisio
 
 ###### II. Direction
 
+###### 1. Droits et devoirs en général
+
 ###### Art. 69
 
 La direction a le droit et le devoir de gérer les affaires de l’association et de la représenter en conformité des statuts.
+
+###### 2. Comptabilité
+
+###### Art. 69*a*[^art_69a-1]
+
+La direction tient un livre des recettes et des dépenses ainsi que de la situation financière de l’association. Si l’association est tenue de s’inscrire au registre du commerce, les dispositions du code des obligations[^art_69a-2] relatives à la comptabilité commerciale sont applicables.
+
+[^art_69a-1]: Introduit par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_69a-2]: RS 220
+
+###### III. Organe de révision
+
+###### Art. 69*b*[^art_69b-1]
+
+<sup>1</sup> L’association doit soumettre sa comptabilité au contrôle ordinaire d’un organe de révision si, au cours de deux exercices successifs, deux des valeurs suivantes sont dépassées:
+
+- 1. total du bilan: 10 millions de francs;
+- 2. chiffre d’affaires: 20 millions de francs;
+- 3. effectif: 50 emplois à plein temps en moyenne annuelle.
+
+<sup>2</sup> L’association doit soumettre sa comptabilité au contrôle restreint d’un organe de révision, si un membre de l’association responsable individuellement ou tenu d’effectuer des versements supplémentaires l’exige.
+
+<sup>3</sup> Les dispositions du code des obligations[^art_69b-2] concernant l’organe de révision de la société anonyme sont applicables par analogie.
+
+<sup>4</sup> Dans les autres cas, les statuts et l’assemblée générale peuvent organiser le contrôle librement.
+
+[^art_69b-1]: Introduit par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_69b-2]: RS 220
+
+###### IV. Carences dans <br>l’organisation de l’association
+
+###### Art. 69*c*[^art_69c-1]
+
+<sup>1</sup> Lorsque l’association ne possède pas l’un des organes prescrits, un membre ou un créancier peut requérir du juge qu’il prenne les mesures nécessaires.
+
+<sup>2</sup> Le juge peut notamment fixer à l’association un délai pour régulariser sa situation; si nécessaire, il nomme un commissaire.
+
+<sup>3</sup> L’association supporte les frais de ces mesures. Le juge peut astreindre l’association à verser une provision à la personne nommée.
+
+<sup>4</sup> Pour de justes motifs, l’association peut demander au juge de révoquer une personne qu’il a nommée.
+
+[^art_69c-1]: Introduit par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ##### C. Sociétaires
 
@@ -1005,53 +1061,68 @@ La fondation a pour objet l’affectation de biens en faveur d’un but spécial
 
 La fondation peut être attaquée, comme une donation, par les héritiers ou par les créanciers du fondateur.
 
+Art. 83[^art_82-1]
+
+[^art_82-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
 ##### B. Organisation
 
 ###### I. En général
 
-###### Art. 83[^art_83-1]
+L’acte de fondation indique les organes de celle-ci et son mode d’administration.
 
-<sup>1</sup> L’acte de fondation indique les organes de celle-ci et le mode d’administration.
-
-<sup>2</sup> Lorsque l’organisation prévue par l’acte de fondation n’est pas suffisante, que la fondation ne possède pas les organes prescrits ou qu’un de ces organes n’est pas composé conformément aux prescriptions, l’autorité de surveillance prend les mesures nécessaires. Elle peut notamment:
-
-- 1. fixer un délai à la fondation pour se conformer aux dispositions légales;
-- 2. nommer l’organe qui fait défaut ou un commissaire.
-
-<sup>3</sup> Lorsque la fondation ne peut être organisée conformément à son but, l’autorité de surveillance remet les biens à une autre fondation dont le but se rapproche autant que possible de celui qui avait été prévu.
-
-<sup>4</sup> La fondation supporte les frais de ces mesures.
-
-[^art_83-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
-
-###### II. Organe de révision
-
-###### 1. Désignation
+###### II. Comptabilité
 
 ###### Art. 83*a*[^art_83a-1]
 
-<sup>1</sup> L’organe suprême de la fondation désigne un organe de révision.
+<sup>1</sup> L’organe suprême de la fondation tient les livres selon les dispositions du code des obligations[^art_83a-2] relatives à la comptabilité commerciale.
 
-<sup>2</sup> Les personnes mandatées pour la révision doivent être indépendantes de la fondation. Elles ne peuvent en particulier:
+<sup>2</sup> Si la fondation, pour atteindre son but, exploite une entreprise en la forme commerciale, les dispositions du code des obligations régissant l’établissement et la publication des comptes annuels pour les sociétés anonymes sont applicables par analogie.
 
-- 1. appartenir à un autre organe de la fondation;
-- 2. être liées à la fondation par des rapports de travail;
-- 3. avoir des liens de parenté étroits avec des membres des organes de la fondation;
-- 4. être bénéficiaires de la fondation.
+[^art_83a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations)(RO 2005 4545; FF 2003 7425 7463). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_83a-2]: RS 220
 
-<sup>3</sup> Le Conseil fédéral peut déterminer à quelles conditions la fondation doit exceptionnellement faire appel à un réviseur particulièrement qualifié.
+###### III. Organe de révision
 
-<sup>4</sup> L’autorité de surveillance peut dispenser la fondation de l’obligation de désigner un organe de révision. Le Conseil fédéral fixe les conditions de la dispense.
-
-[^art_83a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
-
-###### 2. Attributions
+###### 1. Obligation de révision et droit applicable
 
 ###### Art. 83*b*[^art_83b-1]
 
-L’organe de révision vérifie annuellement la comptabilité et la situation patrimoniale de la fondation et établit un rapport à l’attention de l’organe suprême de celle-ci.
+<sup>1</sup> L’organe suprême de la fondation désigne un organe de révision.
 
-[^art_83b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+<sup>2</sup> L’autorité de surveillance peut dispenser la fondation de l’obligation de désigner un organe de révision. Le Conseil fédéral définit les conditions de la dispense.
+
+<sup>3</sup> A défaut de dispositions spéciales applicables aux fondations, les dispositions du code des obligations[^art_83b-2] concernant l’organe de révision de la société anonyme sont applicables par analogie.
+
+<sup>4</sup> Lorsque la fondation est tenue à un contrôle restreint, l’autorité de surveillance peut exiger un contrôle ordinaire, si cela est nécessaire pour révéler l’état du patrimoine et les résultats de la fondation.
+
+[^art_83b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations)(RO 2005 4545; FF 2003 7425 7463). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_83b-2]: RS 220
+
+###### 2. Rapports avec l’autorité de surveillance
+
+###### Art. 83*c*[^art_83c-1]
+
+L’organe de révision transmet à l’autorité de surveillance une copie du rapport de révision ainsi que de l’ensemble des communications importantes adressées à la fondation.
+
+[^art_83c-1]: Introduit par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+
+###### IV. Carences dans l’organisation de la fondation
+
+###### Art. 83*d*[^art_83d-1]
+
+<sup>1</sup> Lorsque l’organisation prévue par l’acte de fondation n’est pas suffisante, que la fondation ne possède pas tous les organes prescrits ou qu’un de ces organes n’est pas composé conformément aux prescriptions, l’autorité de surveillance prend les mesures nécessaires. Elle peut notamment:
+
+- 1. fixer un délai à la fondation pour régulariser sa situation;
+- 2. nommer l’organe qui fait défaut ou un commissaire.
+
+<sup>2</sup> Lorsque la fondation ne peut être organisée conformément à son but, l’autorité de surveillance remet les biens à une autre fondation dont le but est aussi proche que possible de celui qui avait été prévu.
+
+<sup>3</sup> La fondation supporte les frais de ces mesures. L’autorité de surveillance peut l’astreindre à verser une provision à la personne nommée.
+
+<sup>4</sup> Pour de justes motifs, la fondation peut demander à l’autorité de surveillance de révoquer une personne qu’elle a nommée.
+
+[^art_83d-1]: Introduit par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ##### C. Surveillance
 
@@ -1079,15 +1150,9 @@ L’organe de révision vérifie annuellement la comptabilité et la situation p
 
 [^art_84a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
-##### Cter. Comptabilité
-
 ###### Art. 84*b*[^art_84b-1]
 
-<sup>1</sup> La fondation doit tenir une comptabilité. Les dispositions du code des obligations relatives à la comptabilité commerciale sont applicables par analogie.
-
-<sup>2</sup> Lorsque la fondation exploite une industrie en la forme commerciale, les dispositions du droit de la société anonyme relatives à l’établissement des comptes et à leur publication sont applicables par analogie.
-
-[^art_84b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+[^art_84b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations) (RO 2005 4545; FF 2003 7425 7463).Abrogé par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ##### D. Modification
 
@@ -1222,7 +1287,7 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 [^art_89bis-6]: RS 831.40
 [^art_89bis-7]: L’art. 13*a* entrera en vigueur en même temps qu’une 11e révision de l’AVS.
 [^art_89bis-8]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635 4638; FF 2003 5835).
-[^art_89bis-9]: Introduit par le ch. 1 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro d'assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+[^art_89bis-9]: Introduit par le ch. 1 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 [^art_89bis-10]: Nouvelle teneur selon le ch. II de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803 1805; FF 2005 5571 5583).
 [^art_89bis-11]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RS 831.40). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avril 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677 1700; FF 2000 2495).
 
@@ -1308,6 +1373,16 @@ Toute personne qui veut se remarier doit établir que son précédent mariage a 
 
 <sup>3</sup> Le mariage religieux ne peut précéder le mariage civil.
 
+###### Abis. Abus lié <br>à la législation <br>sur les étrangers
+
+###### Art. 97*a*[^art_97a-1]
+
+<sup>1</sup> L’officier de l’état civil refuse son concours lorsque l’un des fiancés ne veut manifestement pas fonder une communauté conjugale mais éluder les dispositions sur l’admission et le séjour des étrangers.
+
+<sup>2</sup> L’officier de l’état civil entend les fiancés; il peut requérir des renseignements auprès d’autres autorités ou de tiers.
+
+[^art_97a-1]: Introduit par le ch. II 4 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1er janv. 2008 (RS 142.20).
+
 ###### B. Procédure préparatoire
 
 ###### I. Demande
@@ -1388,9 +1463,11 @@ Le mariage doit être annulé:
 
 - 1. lorsqu’un des époux était déjà marié au moment de la célébration et que le précédent mariage n’a pas été dissous par le divorce ou par le décès de son conjoint;
 - 2. lorsqu’un des époux était incapable de discernement au moment de la célébration et qu’il n’a pas recouvré la capacité de discernement depuis lors;
-- 3. [^art_105-1] lorsque le mariage était prohibé en raison de la nature d’un lien de parenté.
+- 3. [^art_105-1] lorsque le mariage était prohibé en raison de la nature d’un lien de parenté;
+- 4. [^art_105-2] lorsque l’un des époux ne veut pas fonder une communauté conjugale mais éluder les dispositions sur l’admission et le séjour des étrangers.
 
 [^art_105-1]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2006 (RS 211.231).
+[^art_105-2]: Introduit par le ch. II 4 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1er janv. 2008 (RS 142.20).
 
 ###### II. Action
 
@@ -1430,6 +1507,10 @@ Un époux peut demander l’annulation du mariage:
 <sup>1</sup> L’annulation du mariage ne produit ses effets qu’après avoir été déclarée par le juge; jusqu’au jugement, le mariage a tous les effets d’un mariage valable, à l’exception des droits successoraux du conjoint survivant.
 
 <sup>2</sup> Les dispositions relatives au divorce s’appliquent par analogie aux effets du jugement d’annulation en ce qui concerne les époux et les enfants.
+
+<sup>3</sup> La présomption de paternité du mari cesse lorsque le mariage est annulé du fait qu’il a été contracté pour éluder les dispositions sur l’admission et le séjour des étrangers.[^art_109-1]
+
+[^art_109-1]: Introduit par le ch. II 4 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1er janv. 2008 (RS 142.20).
 
 ###### E. Compétence et procédure
 
@@ -4526,8 +4607,10 @@ L’autorité tutélaire est tenue de pourvoir à la gestion des biens dont le s
 - 1. lorsqu’un individu est absent depuis longtemps et que sa résidence est inconnue;
 - 2. lorsqu’un individu est incapable de gérer lui-même ses biens ou de choisir un mandataire, sans qu’il y ait lieu cependant de lui nommer un tuteur;
 - 3. lorsque des droits de succession sont incertains ou qu’il importe de sauvegarder les intérêts d’un enfant conçu;
-- 4. lorsque l’organisation d’une corporation ou d’une fondation n’est pas complète et qu’il n’est pas pourvu d’une autre manière à son administration;
+- 4. ...[^art_393-1]
 - 5. lorsqu’il n’est pas pourvu à la gestion ou à l’emploi de fonds recueillis publiquement pour une œuvre de bienfaisance ou d’utilité générale.
+
+[^art_393-1]: Abrogé par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### 2. Curatelle <br>volontaire
 
@@ -6693,7 +6776,7 @@ Les héritiers qui, à l’époque du décès, étaient logés et nourris dans l
 
 <sup>3</sup> Les héritiers conviennent de l’attribution des lots; sinon, les lots sont tirés au sort.
 
-###### III. Attribution et vente de certains biens héréditaires
+###### III. Attribution et vente de certains biens <br>héréditaires
 
 ###### Art. 612
 
@@ -7847,9 +7930,7 @@ L’expropriation du terrain situé autour de sources qui dépendent d’un serv
 
 <sup>1</sup> Outre la délimitation des étages ou parties d’étages, l’acte constitutif doit indiquer, en pour-cent ou en pour-mille de la valeur du bien-fonds ou du droit de superficie, la part que représente chaque étage ou partie d’étage.
 
-<sup>2</sup> Les parts ne peuvent être modifiées qu’avec le consentement de toutes les personnes directement intéressées et l’approbation de l’assemblée des copropriétaires; toutefois, chaque copropriétaire peut deman
-
-der une rectification si sa part a été, par erreur, fixée inexactement ou devient inexacte par suite de modifications apportées au bâtiment ou à ses entours.
+<sup>2</sup> Les parts ne peuvent être modifiées qu’avec le consentement de toutes les personnes directement intéressées et l’approbation de l’assemblée des copropriétaires; toutefois, chaque copropriétaire peut demander une rectification si sa part a été, par erreur, fixée inexactement ou devient inexacte par suite de modifications apportées au bâtiment ou à ses entours.
 
 ###### III. Fin
 
@@ -9922,11 +10003,15 @@ L’engagement subséquent d’une créance déjà grevée d’un droit de gage 
 
 <sup>2</sup> Lorsque ces prestations accessoires sont représentées par des titres particuliers, elles ne sont comprises dans le gage, sauf stipulation contraire, que si elles ont été engagées elles-mêmes conformément à la loi.
 
-###### II. Représentation d’actions engagées
+###### II. Représentation d’actions et de parts sociales d’une société à responsabilité limitée données en gage
 
 ###### Art. 905
 
-Les actions données en gage sont représentées dans l’assemblée générale de la société par l’actionnaire lui-même et non par le créancier gagiste.
+<sup>1</sup> Les actions données en gage sont représentées dans l’assemblée générale de la société par l’actionnaire lui-même et non par le créancier gagiste.
+
+<sup>2</sup> Les parts sociales d’une société à responsabilité limitée données en gage sont représentées dans l’assemblée des associés par l’associé lui-même et non par le créancier gagiste.[^art_905-1]
+
+[^art_905-1]: Introduit par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
 ###### III. Administration et remboursement
 
@@ -10761,6 +10846,8 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 
 ##### III. Personnes morales
 
+###### 1. En général
+
 ###### Art. 6*b*[^art_6b-1]
 
 <sup>1</sup> Les sociétés organisées corporativement et les établissements ou les fondations qui ont acquis la personnalité en vertu de la loi ancienne la conservent sous l’empire du présent code, même s’ils ne pouvaient l’acquérir à teneur de ses dispositions.
@@ -10770,6 +10857,15 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 <sup>3</sup> L’étendue de la personnalité est déterminée dans tous les cas par la loi nouvelle, aussitôt après l’entrée en vigueur du présent code.
 
 [^art_6b-1]: Anciennement art. 7, puis 6*a*.
+
+###### 2. Comptabilité et organe de révision
+
+###### Art. 6*c*[^art_6c-1]
+
+Les dispositions de la modification du 16 décembre 2005[^art_6c-2] concernant la comptabilité et l’organe de révision sont applicables dès l’exercice qui commence avec l’entrée en vigueur de la présente loi ou qui la suit.
+
+[^art_6c-1]: Introduit par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_6c-2]: RO 2007 4791; FF 2002 2949, 2004 3745
 
 #### C. Droit de la famille
 
@@ -11369,17 +11465,18 @@ La possession est régie par le présent code dès l’entrée en vigueur de cel
 
 <sup>2</sup> Les registres et les plans cadastraux existants seront conservés dans la mesure du possible comme parties intégrantes du nouveau registre foncier.
 
-###### 2. Mensuration
+###### 2. Mensuration officielle <br>a. Financement
 
-###### a. Frais
+###### Art. 39[^art_39-2]
 
-###### Art. 39
+<sup>1</sup> La Confédération et les cantons assument en commun le financement de la mensuration officielle.
 
-<sup>1</sup> Les frais de la mensuration du sol sont supportés en majeure partie par la Confédération.
+<sup>2</sup> L’Assemblée fédérale règle les modalités dans une ordonnance. Celle-ci sert de base aux contributions globales de la Confédération fixées dans les conventions-programmes.
 
-<sup>2</sup> Cette disposition s’applique à tous les travaux de mensuration exécutés depuis le 1er janvier 1907.
+<sup>3</sup> Les frais des travaux de mensuration qui ont été approuvés en vertu de la version du 10 décembre 1907[^art_39-3] du présent article sont pris en charge conformément à l’ancien droit.
 
-<sup>3</sup> La répartition des frais sera réglée définitivement par l’Assemblée fédérale.
+[^art_39-2]: Nouvelle teneur selon le ch. II 1 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartititon des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+[^art_39-3]: RS 2 3
 
 ###### b. Introduction du registre <br>foncier avant la mensuration
 
@@ -11531,13 +11628,13 @@ Sauf disposition contraire du droit fédéral, toutes les lois civiles des canto
 
 #### E. Concessions hydrauliques
 
-##### Art. 56[^art_56-1]
+##### Art. 56[^art_56-2]
 
 Les règles suivantes sont applicables en matière de concessions hydrauliques, jusqu’à ce que la Confédération ait légiféré dans ce domaine:
 
 Les concessions octroyées sur des eaux publiques pour trente ans au moins ou pour une durée indéterminée, sans être constituées en servitudes au profit d’un fonds, peuvent être immatriculées au registre foncier à titre de droits distincts et permanents.
 
-[^art_56-1]: Voir actuellement l’art. 59 de la LF du 22 déc. 1916 sur l’utilisation des forces hydrauliques (RS 721.80).
+[^art_56-2]: Voir actuellement l’art. 59 de la LF du 22 déc. 1916 sur l’utilisation des forces hydrauliques (RS 721.80).
 
 #### F. à H. ...
 
@@ -11597,13 +11694,13 @@ La loi fédérale du 22 juin 1881[^art_60-4] sur la capacité civile; <br>Le cod
 
 #### M. Dispositions finales
 
-##### Art. 61[^art_61-1]
+##### Art. 61[^art_61-2]
 
 <sup>1</sup> Le code civil entrera en vigueur le 1er janvier 1912.
 
 <sup>2</sup> Le Conseil fédéral peut, avec l’autorisation de l’Assemblée fédérale, mettre en vigueur avant cette date l’une ou l’autre des dispositions du présent code.
 
-[^art_61-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RS 220).
+[^art_61-2]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RS 220).
 
 ## Teneur des anciennes dispositions du titre sixième[^teneur_des_anciennes_dispositions_du_tit-1]
 
