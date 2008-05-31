@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20080101/it"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20080601/it"
+version_date: "2008-06-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 1° gennaio 2008)
+del 21 dicembre 1937 (Stato 1° giugno 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -722,8 +722,9 @@ Se l’autore è stato così duramente colpito dalle conseguenze dirette del suo
 
 ##### Art. 61
 
-<sup>1</sup> Se l’autore non aveva ancora compiuto i venticinque anni al momento del fatto ed è seriamente turbato nello sviluppo della sua personalità, il giudice può ordinarne il collocamento in un’istituzione per giovani adulti qualora: a. l’autore abbia commesso un crimine o delitto in connessione con lo sviluppo turbato della sua personalità, e
+<sup>1</sup> Se l’autore non aveva ancora compiuto i venticinque anni al momento del fatto ed è seriamente turbato nello sviluppo della sua personalità, il giudice può ordinarne il collocamento in un’istituzione per giovani adulti qualora:
 
+- a. l’autore abbia commesso un crimine o delitto in connessione con lo sviluppo turbato della sua personalità, e
 - b. vi sia da attendersi che in tal modo si potrà evitare il rischio che l’autore commetta nuovi reati in connessione con lo sviluppo turbato della sua personalità.
 
 <sup>2</sup> Le istituzioni per giovani adulti sono separate dagli altri stabilimenti e dalle altre istituzioni previste dal presente Codice.
@@ -760,8 +761,7 @@ Se l’autore è stato così duramente colpito dalle conseguenze dirette del suo
 <sup>1</sup> Se, durante il periodo di prova, il liberato condizionalmente commette un reato mostrando così che permane il rischio cui doveva ovviare la misura, il giudice competente per giudicare il nuovo reato può, dopo aver sentito l’autorità d’esecuzione:
 
 - a. ordinare il ripristino dell’esecuzione;
-- b. sopprimere la misura e, sempreché ne siano adempiute le condizioni, ordinare una nuova misura; o
-- c. sopprimere la misura e, sempreché ne siano adempiute le condizioni, ordinare l’esecuzione di una pena detentiva.
+- b. sopprimere la misura e, sempreché ne siano adempiute le condizioni, ordinare una nuova misura; o c. sopprimere la misura e, sempreché ne siano adempiute le condizioni, ordinare l’esecuzione di una pena detentiva.
 
 <sup>2</sup> Se, in base al nuovo reato, risultano adempiute le condizioni per l’inflizione di una pena detentiva senza condizionale e questa pena viene ad aggiungersi a quella sospesa a favore della misura, il giudice fissa una pena unica in applicazione dell’articolo 49.
 
@@ -816,13 +816,12 @@ Se l’autore è stato così duramente colpito dalle conseguenze dirette del suo
 
 <sup>2</sup> Se l’autore ha commesso un reato ai sensi dell’articolo 64 capoverso 1, l’autorità competente decide fondandosi sulla perizia di un esperto indipendente e dopo aver sentito una commissione composta di rappresentanti delle autorità preposte al procedimento penale, delle autorità d’esecuzione nonché della psichiatria. L’esperto e i rappresentanti della psichiatria non devono aver curato né assistito in altro modo l’autore.
 
-### 3. Trattamento ambulatoriale. Condizioni e esecuzione
+### 3. Trattamento ambulatoriale. Condizioni e
 
 #### Art. 63
 
-<sup>1</sup> Se l’autore è affetto da una grave turba psichica, è tossicomane o altrimenti affetto da dipendenza, il giudice può, invece del trattamento stazionario, ordinare un trattamento ambulatoriale qualora:
+<sup>1</sup> Se l’autore è affetto da una grave turba psichica, è tossicomane o altrimenti affetto da dipendenza, il giudice può, invece del trattamento stazionario, ordinare un trattamento ambulatoriale qualora: a. l’autore abbia commesso un reato in connessione con questo suo stato, e
 
-- a. l’autore abbia commesso un reato in connessione con questo suo stato, e
 - b. vi sia da attendersi che in tal modo si potrà ovviare al rischio che l’autore commetta nuovi reati in connessione con il suo stato.
 
 <sup>2</sup> Per consentire il trattamento ambulatoriale e tener conto del genere di trattamento, il giudice può sospendere l’esecuzione di una pena detentiva senza condizionale e pronunciata contemporaneamente, di una pena detentiva dichiarata esecutiva in seguito a revoca nonché di una pena residua divenuta esecutiva in seguito a ripristino dell’esecuzione. Per la durata del trattamento può ordinare un’assistenza riabilitativa e impartire norme di condotta.
@@ -1041,7 +1040,7 @@ La dignità umana del detenuto o collocato dev’essere rispettata. I diritti di
 
 #### Art. 75
 
-<sup>1</sup> L’esecuzione della pena deve promuovere il comportamento sociale del detenuto, in particolare la sua capacità a vivere esente da pena. Essa deve corrispondere per quanto possibile alle condizioni generali di vita, garantire assistenza al detenuto, ovviare alle conseguenze nocive della privazione della libertà e tenere conto adeguatamente della protezione della collettività, del personale incaricato dell’esecuzione e degli atri detenuti.
+<sup>1</sup> L’esecuzione della pena deve promuovere il comportamento sociale del detenuto, in particolare la sua capacità a vivere esente da pena. Essa deve corrispondere per quanto possibile alle condizioni generali di vita, garantire assistenza al detenuto, ovviare alle conseguenze nocive della privazione della libertà e tenere conto adeguatamente della protezione della collettività, del personale incaricato dell’esecuzione e degli altri detenuti.
 
 <sup>2</sup> Se vi è da attendersi che l’autore sarà condannato a una pena detentiva senza condizionale, gli si può concedere di iniziare a scontarla anticipatamente.
 
@@ -1272,15 +1271,14 @@ Se il liberato condizionalmente ha superato con successo il periodo di prova, la
 <sup>2</sup> Le sanzioni disciplinari sono:
 
 - a. l’ammonizione;
-- b. la revoca temporanea o limitazione del diritto di disporre di mezzi finanziari, dell’occupazione del tempo libero o dei contatti con l’esterno; c.[^art_91-1] la multa;
+- b. la revoca temporanea o limitazione del diritto di disporre di mezzi finanziari, dell’occupazione del tempo libero o dei contatti con l’esterno;
+- c.[^art_91-1] la multa;
 - d.[^art_91-2] l’arresto quale ulteriore restrizione alla libertà.
 
 <sup>3</sup> Per l’esecuzione delle pene e delle misure i Cantoni emanano disposizioni disciplinari. Tali disposizioni definiscono gli elementi costitutivi delle infrazioni disciplinari, determinano le sanzioni disciplinari e la loro commisurazione e disciplinano la procedura.
 
 [^art_91-1]: Introdotta dal n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539 3544; FF 2005 4197). 
 [^art_91-2]: Originaria lett. c. 
-
-#### Interruzione dell’esecuzione
 
 ##### Art. 92
 
@@ -1314,9 +1312,8 @@ Le norme di condotta che il giudice o l’autorità preposta all’esecuzione de
 
 <sup>3</sup> Se il condannato si sottrae all’assistenza riabilitativa o disattende le norme di condotta o se esse si rivelano inattuabili o non più necessarie, l’autorità competente ne riferisce al giudice o alle autorità preposte all’esecuzione delle pene.
 
-<sup>4</sup> Il giudice o l’autorità preposta all’esecuzione delle pene può, nei casi previsti dal capoverso 3:
+<sup>4</sup> Il giudice o l’autorità preposta all’esecuzione delle pene può, nei casi previsti dal capoverso 3: a. prorogare della metà la durata del periodo di prova;
 
-- a. prorogare della metà la durata del periodo di prova;
 - b. por fine all’assistenza riabilitativa o riorganizzarla;
 - c. modificare o abrogare le norme di condotta o impartirne di nuove.
 
@@ -1485,8 +1482,6 @@ Le disposizioni della parte prima del presente Codice si applicano anche alle co
 
 [^art_108-1]: Per ragioni di tecnica legislativa, l’art. é privo di contenuto. Testo rettificato dalla Commissione di redazione dell’Ass. fed. (art. 58 cpv. 1 LParl – RS 171.10). 
 
-### Prescrizione
-
 #### Art. 109
 
 L’azione penale e la pena si prescrivono in tre anni.
@@ -1603,7 +1598,7 @@ Chiunque per negligenza cagiona la morte di alcuno è punito con una pena detent
 
 <sup>5</sup> Qualsiasi interruzione della gravidanza dev’essere annunciata a fini statistici all’autorità sanitaria competente, nel rispetto tuttavia dell’anonimato della donna interessata e del segreto medico.
 
-[^art_119-1]: Nuovo testo giusta il n. I della LF del 23 mar. 2001(Interruzione della gravidanza), in vigore dal 1° ott. 2002 (RU 2002 2989 2991; FF 1998 2381 4285). 
+[^art_119-1]: Nuovo testo giusta il n. I della LF del 23 mar. 2001 (Interruzione della gravidanza), in vigore dal 1° ott. 2002 (RU 2002 2989 2991; FF 1998 2381 4285). 
 
 #### Contravvenzioni commesse dal medico
 
@@ -1622,7 +1617,7 @@ Chiunque per negligenza cagiona la morte di alcuno è punito con una pena detent
 
 <sup>2</sup> È punito con la medesima pena pure il medico che omette di annunciare all’autorità sanitaria competente l’interruzione della gravidanza, secondo l’articolo 119 capoverso 5.
 
-[^art_120-1]: Nuovo testo giusta il n. I della LF del 23 mar. 2001(Interruzione della gravidanza), in vigore dal 1° ott. 2002 (RU 2002 2989 2991; FF 1998 2381 4285). 
+[^art_120-1]: Nuovo testo giusta il n. I della LF del 23 mar. 2001 (Interruzione della gravidanza), in vigore dal 1° ott. 2002 (RU 2002 2989 2991; FF 1998 2381 4285). 
 [^art_120-2]: Nuova espr. giusta il n. II 1 cpv. 5 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). Di detta modifica é stato tenuto conto in tutto il presente Libro. 
 
 ##### Art. 121[^art_121-1]
@@ -2381,8 +2376,7 @@ chiunque conserva o rende accessibile a un terzo una presa d’immagini, che sa 
 
 <sup>1</sup> Non è punibile né secondo l’articolo 179<sup>bis</sup> capoverso 1 né secondo l’articolo 179<sup>ter</sup> capoverso 1 chiunque, come interlocutore o abbonato al collegamento utilizzato:
 
-- a. registra conversazioni telefoniche con servizi d’assistenza, di salvataggio o di sicurezza;
-- b. registra, in ambito di relazioni commerciali, conversazioni telefoniche vertenti su ordinazioni, su mandati, su prenotazioni o su analoghe operazioni preliminari.
+- a. registra conversazioni telefoniche con servizi d’assistenza, di salvataggio o di sicurezza; b. registra, in ambito di relazioni commerciali, conversazioni telefoniche vertenti su ordinazioni, su mandati, su prenotazioni o su analoghe operazioni preliminari.
 
 <sup>2</sup> All’utilizzazione ulteriore delle registrazioni conformemente al capoverso 1 sono applicabili per analogia gli articoli 179<sup>bis</sup> capoversi 2 e 3 e 179<sup>ter</sup> capoverso 2.
 
@@ -2464,7 +2458,7 @@ Chiunque, usando violenza o minaccia di grave danno contro una persona, o intral
 
 <sup>4</sup> È punibile anche chi commette il reato all’estero. Gli articoli 5 e 6 sono applicabili.
 
-[^art_182-1]: Abrogato dal n. I della LF del 9 ott. 1981 (RU 1982 1530; FF 1980 I 1032). Nuovo testo giusta l’art. 2 n. 1 del DF del 24 mar. 2006 che approva e traspone nel diritto svizzero il Prot. facoltativo del 25 mag. 2000 alla Convenzione sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia, in vigore dal 1° dic. 2006 (RU 2006 5437 5440; FF 2005 2513). 
+[^art_182-1]: Nuovo testo giusta l’art. 2 n. 1 del DF del 24 mar. 2006 che approva e traspone nel diritto svizzero il Prot. facoltativo del 25 mag. 2000 alla Convenzione sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia, in vigore dal 1° dic. 2006 (RU 2006 5437 5440; FF 2005 2513). 
 
 ### Sequestro di persona e rapimento
 
@@ -2540,9 +2534,9 @@ coinvolge una tale persona in un atto sessuale, è punito con una pena detentiva
 
 <sup>4.</sup> La pena è una pena detentiva sino a tre anni o una pena pecuniaria se il colpevole ha agito ritenendo erroneamente che la vittima avesse almeno sedici anni, benché usando la dovuta cautela gli fosse possibile evitare l’errore.
 
-<sup>5.</sup> ...[^art_187-2]
+<sup>5.</sup> …[^art_187-2]
 
-6\.  ...[^art_187-3]
+6\.  …[^art_187-3]
 
 [^art_187-1]: Nuovo testo giusta il n. 18 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231). 
 [^art_187-2]: Abrogato dal n. I della LF del 21 mar. 1997 (RU 1997 1626; FF 1996 IV 1135 1139).
@@ -4139,7 +4133,7 @@ chiunque in qualità di membro di un’autorità giudiziaria o di un’altra aut
 
 #### Art. 322<sup>octies</sup>
 
-<sup>1.</sup> ...[^art_322-7]
+<sup>1.</sup> …[^art_322-7]
 
 2\.  Non sono indebiti i vantaggi ammessi dalle norme in materia di rapporti di servizio e quelli di lieve entità, usuali nelle relazioni sociali.
 
@@ -4332,8 +4326,9 @@ Chiunque non dà l’avviso prescritto dall’articolo 720 capoverso 2, 720a e 7
 
 <sup>5</sup> Se un’altra legge federale commina la multa per un crimine o un delitto, è applicabile l’articolo 34. Le norme di commisurazione deroganti all’articolo 34 non sono applicabili. È fatto salvo l’articolo 8 della legge federale del 22 marzo 1974 sul diritto penale amministrativo. Se è inferiore a 1 080 000 franchi, l’importo massimo della multa comminata decade. Se è comminata una multa di almeno 1 080 000 franchi, tale importo minimo è mantenuto. In questo caso, il numero massimo delle aliquote giornaliere risulta dall’importo massimo della multa diviso per 3000.
 
-<sup>6</sup> Nelle altre leggi federali, fintanto che non siano formalmente adeguate al nuovo diritto, vale quanto segue: a. i termini di prescrizione dell’azione penale per i crimini e i delitti sono aumentati della metà e quelli per le contravvenzioni aumentati del doppio;
+<sup>6</sup> Nelle altre leggi federali, fintanto che non siano formalmente adeguate al nuovo diritto, vale quanto segue:
 
+- a. i termini di prescrizione dell’azione penale per i crimini e i delitti sono aumentati della metà e quelli per le contravvenzioni aumentati del doppio;
 - b. i termini di prescrizione dell’azione penale per le contravvenzioni, se superiori a un anno, sono raddoppiati;
 - c. le norme sull’interruzione e la sospensione della prescrizione dell’azione penale sono abrogate. È fatto salvo l’articolo 11 capoverso 3 della legge federale del 22 marzo 1974 sul diritto penale amministrativo;
 - d. l’azione penale non si prescrive più se prima della scadenza del termine di prescrizione è pronunciata una sentenza in prima istanza;
@@ -4518,7 +4513,8 @@ Ciascun Cantone designa un’autorità giudiziaria unica per approvare le misure
 
 - a. arresto di persone o ricerca della loro dimora nell’ambito di un’inchiesta penale o dell’esecuzione di una pena o di una misura;
 - b. internamento di persone in caso di misure tutorie o di privazione della libertà a fini assistenziali;
-- c. ricerca della dimora delle persone scomparse; d. controllo delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931[^art_349-1] concernente la dimora e il domicilio degli stranieri;
+- c. ricerca della dimora delle persone scomparse;
+- d. controllo delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931[^art_349-1] concernente la dimora e il domicilio degli stranieri;
 - e. comunicazione di disconoscimenti di licenze di condurre straniere;
 - f. ricerca della dimora dei conducenti dei veicoli a motore senza protezione assicurativa;
 - g. ricerca di veicoli e oggetti perduti o rubati;
@@ -4538,8 +4534,7 @@ Nell’ambito previsto dal capoverso 1, le autorità seguenti possono diffondere
 <sup>3</sup> Le autorità seguenti possono ottenere dati dal RIPOL per lo svolgimento dei compiti secondo il capoverso 1:
 
 - a. autorità elencate nel capoverso 2;
-- b. uffici di confine;
-- c. Servizio dei ricorsi del Dipartimento federale di giustizia e polizia;
+- b. uffici di confine; c. Servizio dei ricorsi del Dipartimento federale di giustizia e polizia;
 - d. rappresentanze svizzere all’estero;
 - e. organi d’INTERPOL;
 - f. uffici della circolazione stradale;
@@ -4615,7 +4610,7 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 - a. alle autorità di cui al capoverso 2;
 - b. al Ministero pubblico della Confederazione;
 - c.[^art_354-1] all’Ufficio federale della migrazione;
-- d. ...[^art_354-2]
+- d. …[^art_354-2]
 
 <sup>4</sup> Il Consiglio federale:
 
@@ -4642,7 +4637,8 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 
 - a. le generalità delle persone i cui dati sono trattati dall’Ufficio federale di polizia;
 - b. la designazione dei servizi dell’Ufficio federale di polizia nei quali sono trattati dati relativi a una data persona;
-- c. la designazione dei sistemi d’informazione dell’Ufficio federale di polizia nei quali una data persona è registrata, ad eccezione dei sistemi previsti dall’articolo 11 della legge federale del 7 ottobre 1994[^art_355-1] sugli Uffici centrali di polizia giudiziaria della Confederazione; d. i dati necessari alla localizzazione e alla regolare gestione dei fascicoli o delle iscrizioni elettroniche nonché al controllo delle pratiche.
+- c. la designazione dei sistemi d’informazione dell’Ufficio federale di polizia nei quali una data persona è registrata, ad eccezione dei sistemi previsti dall’articolo 11 della legge federale del 7 ottobre 1994[^art_355-1] sugli Uffici centrali di polizia giudiziaria della Confederazione;
+- d. i dati necessari alla localizzazione e alla regolare gestione dei fascicoli o delle iscrizioni elettroniche nonché al controllo delle pratiche.
 
 <sup>3</sup> Per adempiere lo scopo enunciato nel capoverso 1 lettera b, il sistema contiene inoltre, separatamente rispetto ai dati di cui al capoverso 2, dati relativi agli ambiti seguenti:
 
@@ -4666,8 +4662,7 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 
 <sup>8</sup> Il Consiglio federale fissa le modalità, segnatamente:
 
-- a. la responsabilità del trattamento dei dati, il genere dei dati raccolti e la loro durata di conservazione;
-- b. i servizi dell’Ufficio federale di polizia autorizzati a introdurre e consultare direttamente dati personali nel sistema nonché le autorità cui possono essere di caso in caso comunicati dati personali;
+- a. la responsabilità del trattamento dei dati, il genere dei dati raccolti e la loro durata di conservazione; b. i servizi dell’Ufficio federale di polizia autorizzati a introdurre e consultare direttamente dati personali nel sistema nonché le autorità cui possono essere di caso in caso comunicati dati personali;
 - c. il diritto d’accesso, in particolare ai dati secondo i capoversi 2 lettere b e c, 3 e 4;
 - d.  i diritti delle persone interessate, in particolare per quanto riguarda l’informazione nonché la rettifica, l’archiviazione e la distruzione dei dati.
 
@@ -4697,6 +4692,83 @@ Il Consiglio federale è autorizzato a convenire con Europol modifiche del campo
 
 [^art_355b-1]: Introdotto dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero l’Acc. tra la Confederazione Svizzera e l’Ufficio europeo di polizia, in vigore dal 1° apr. 2006 (RU 2006 1017 1018; FF 2005 859). 
 [^art_355b-2]: RS 0.360.268.2
+
+#### f. Cooperazione nell’ambito degli accordi di associazione alla normativa di Schengen. Competenza
+
+##### Art. 355c[^art_355c-1]
+
+Gli organi di polizia federali e cantonali eseguono le disposizioni contenute negli accordi di associazione alla normativa di Schengen[^art_355c-2] attenendosi alla legislazione nazionale.
+
+[^art_355c-1]: Introdotto dall’art. 3 n. 4 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, in vigore dal 1° giu. 2008 (RS 362). 
+[^art_355c-2]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.360.268.1); Acc. del 20 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca riguardante la costituzione di diritti e di doveri tra i due Stati in vista della cooperazione Schengen (RS 0.360.314.1); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.360.598.1). 
+
+##### Parte nazionale del Sistema d’informazione Schengen
+
+###### Art. 355d[^art_355d-1]
+
+<sup>1</sup> L’Ufficio federale di polizia istituisce e gestisce la parte nazionale del Sistema d’informazione Schengen (N-SIS) avvalendosi della collaborazione di altre autorità federali e cantonali. Il N-SIS è un sistema informatizzato di elaborazione dei dati per memorizzare segnalazioni internazionali, che raccoglie dati relativi a persone, veicoli e altri oggetti ricercati.
+
+<sup>2</sup> Il N-SIS è uno strumento a disposizione di uffici federali e cantonali per adempiere i seguenti compiti legali:
+
+- a. arrestare una persona o, se ciò non è possibile, individuarne la dimora per avviare un’istruzione penale, eseguire una pena oppure una misura o procedere all’estradizione;
+- b. ordinare e controllare divieti e restrizioni di entrata nei confronti di persone che non sono cittadini di uno Stato vincolato da un accordo di associazione alla normativa di Schengen[^art_355d-2];
+- c. individuare la dimora di persone scomparse; d. trattenere e prendere in custodia una persona per garantirne l’incolumità, per applicarle misure tutorie, ricoverarla a scopo di assistenza o per prevenire minacce;
+- e. individuare il domicilio o la dimora di testimoni nonché di persone accusate, imputate o condannate nell’ambito o a conclusione di un procedimento penale;
+- f. procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli per avviare un procedimento penale o prevenire minacce per la pubblica sicurezza;
+- g. ricercare veicoli e altri oggetti perduti o rubati.
+
+<sup>3</sup> I seguenti uffici possono comunicare segnalazioni da inserire nel N-SIS per svolgere i compiti di cui al capoverso 2:
+
+- a. Ufficio federale di polizia;
+- b. Ministero pubblico della Confederazione;
+- c. Ufficio federale di giustizia;
+- d. autorità di polizia e di perseguimento penale dei Cantoni;
+- e. autorità preposte all’esecuzione delle pene;
+- f. autorità della giustizia militare;
+- g. Ufficio federale della migrazione;
+- h. rappresentanze svizzere all’estero;
+- i. autorità cantonali e comunali competenti in materia di stranieri;
+- j. altre autorità cantonali designate per ordinanza dal Consiglio federale e incaricate di svolgere i compiti di cui al capoverso 2 lettere c e d.
+
+<sup>4</sup> I seguenti uffici possono richiamare dati dal N-SIS, mediante procedura informatizzata, per svolgere i compiti di cui al capoverso 2:
+
+- a. Ufficio federale di polizia, Ministero pubblico della Confederazione, Ufficio federale di giustizia, autorità di polizia e di perseguimento penale dei Cantoni nonché autorità doganali e di confine;
+- b. Ufficio federale della migrazione, rappresentanze svizzere all’estero nonché autorità cantonali e comunali competenti in materia di stranieri, nella misura in cui necessitano di tali dati per controllare le segnalazioni di cui al capoverso 2 lettera b.
+
+<sup>5</sup> I dati del N-SIS possono essere richiamati tramite un’interfaccia in comune utilizzando altri sistemi d’informazione della polizia, nella misura in cui gli utenti dispongano delle autorizzazioni del caso.
+
+<sup>6</sup> Per quanto necessario, i dati contenuti in RIPOL e nel registro centrale degli stranieri (RCS) possono essere trasferiti nel N-SIS per via informatizzata.
+
+<sup>7</sup> Basandosi sugli accordi di associazione alla normativa di Schengen, il Consiglio federale disciplina:
+
+- a. il diritto d’accesso per il trattamento delle varie categorie di dati;
+- b. la durata di conservazione dei dati, la sicurezza dei dati e la collaborazione con altre autorità federali e i Cantoni;
+- c. quali autorità di cui al capoverso 3 sono autorizzate a inserire direttamente nel N-SIS determinate categorie di dati;
+- d. a quali autorità e terzi cui possono, in casi specifici, essere comunicati dati;
+- e. i diritti delle persone interessate, in particolare quello di ottenere informazioni nonché di poter consultare, far rettificare o distruggere i dati che le riguardano;
+- f. l’obbligo di comunicare a posteriori alle persone interessate che le segnalazioni nel N-SIS giusta il capoverso 3 sono state distrutte, se:
+- 1. tali persone non hanno potuto rendersi conto dell’inserimento delle segnalazioni nel N-SIS;
+- 2. non vi si oppongono interessi preponderanti inerenti al procedimento penale o di terzi; e
+- 3. la comunicazione a posteriori non richiede mezzi sproporzionati;
+- g. la responsabilità degli organi federali e cantonali in materia di protezione dei dati.
+
+<sup>8</sup> Per quanto attiene ai diritti di cui al capoverso 7 lettere e ed f, sono fatti salvi l’articolo 18 della legge federale del 21 marzo 1997[^art_355d-3] sulle misure per la salvaguardia della sicurezza interna e l’articolo 14 della legge federale del 7 ottobre 1994[^art_355d-4] sugli Uffici centrali di polizia giudiziaria della Confederazione.
+
+[^art_355d-1]: Introdotto dall’art. 3 n. 4 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, in vigore dal 1° giu. 2008 (RS 362). 
+[^art_355d-2]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.360.268.1); Acc. del 20 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca riguardante la costituzione di diritti e di doveri tra i due Stati in vista della cooperazione Schengen (RS 0.360.314.1); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.360.598.1). 
+[^art_355d-3]: RS 120
+[^art_355d-4]: RS 360
+
+##### Ufficio SIRENE
+
+###### Art. 355e[^art_355e-1]
+
+<sup>1</sup> Presso l’Ufficio federale di polizia è istituito un servizio centrale (ufficio SIRENE[^art_355e-2]) responsabile del N-SIS.
+
+<sup>2</sup> L’ufficio SIRENE è il centro di contatto, di coordinamento e di consultazione per lo scambio di informazioni relative alle segnalazioni inserite nel SIS. L’ufficio esamina l’ammissibilità formale delle segnalazioni nazionali e estere presenti nel SIS.
+
+[^art_355e-1]: Introdotto dall’art. 3 n. 4 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, in vigore dal 1° giu. 2008 (RS 362). 
+[^art_355e-2]: Supplementary Information REquest at the National Entry (richieste di informazioni supplementari presso il servizio nazionale). 
 
 ### 2. Assistenza fra le autorità. Obbligo nei confronti della Confederazione e tra i Cantoni
 
@@ -4805,7 +4877,7 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_365-4] sulla statistica federale;
 - k. pronuncia o revoca di misure tutorie o di misure di privazione della libertà a fini assistenziali.
 
-[^art_365-1]: [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197  all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007 359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri (RS 142.20). 
+[^art_365-1]: [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197  all. n. 3 3459 all. n. 1 4745 all. n. 1, 
 [^art_365-2]: RS 142.31
 [^art_365-3]: RS 741.01
 [^art_365-4]: RS 431.01
@@ -4853,7 +4925,7 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - c. Ufficio federale di polizia nell’ambito di indagini della polizia giudiziaria;
 - d. Gruppo del personale dell’esercito;
 - e.[^art_367-1] Ufficio federale della migrazione;
-- f. ...[^art_367-2]
+- f. …[^art_367-2]
 - g. autorità cantonali di polizia degli stranieri;
 - h. autorità cantonali competenti in materia di circolazione stradale;
 - i. autorità federali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997[^art_367-3] sulle misure per la salvaguardia della sicurezza interna;
@@ -6183,6 +6255,14 @@ Scambio di dati Art. 355a
 
 Estensione del mandato Art. 355b
 
+- f. Cooperazione nell’ambito degli accordi di associazione alla normativa di Schengen.
+
+Competenza Art. 355c
+
+Parte nazionale del Sistema d’informazione Schengen Art. 355d
+
+Ufficio SIRENE Art. 355e
+
 - 2. Assistenza fra le autorità.
 
 Obbligo nei confronti della Confederazione e tra i Cantoni Art. 356
@@ -6228,8 +6308,9 @@ Estratti del casellario rilasciati a privati Art. 371
 
 Esecuzione Art. 373
 
-Diritto di disposizione Art. 374 3. Lavoro di pubblica utilità Art. 375
+Diritto di disposizione Art. 374
 
+- 3. Lavoro di pubblica utilità Art. 375
 - 4. Assistenza riabilitativa Art. 376
 - 5. Penitenziari e istituzioni.
 

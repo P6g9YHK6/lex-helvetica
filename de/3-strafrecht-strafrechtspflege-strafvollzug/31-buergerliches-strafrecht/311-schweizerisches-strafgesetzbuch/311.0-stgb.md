@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20080101/de"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20080601/de"
+version_date: "2008-06-01"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937 (Stand am 1. Januar 2008)
+vom 21. Dezember 1937 (Stand am 1. Juni 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1273,7 +1273,12 @@ Hat sich der bedingt Entlassene bis zum Ablauf der Probezeit bewährt, so ist er
 - c.[^art_91-1] die Busse; sowie
 - d.[^art_91-2] der Arrest als eine zusätzliche Freiheitsbeschränkung.
 
-<sup>3</sup> Die Kantone erlassen für den Straf- und Massnahmenvollzug ein Disziplinarrecht. Dieses umschreibt die Disziplinartatbestände, bestimmt die Sanktionen und deren Zumessung und regelt das Verfahren.
+<sup>3</sup> Die Kantone erlassen für den Straf- und Massnahmenvollzug ein
+
+| Disziplinarrecht. | Dieses | umschreibt | die | Disziplinartatbestände, |
+|---|---|---|---|---|
+
+bestimmt die Sanktionen und deren Zumessung und regelt das Verfahren.
 
 [^art_91-1]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689). 
 [^art_91-2]: Ursprünglich Bst. c. 
@@ -2457,11 +2462,11 @@ Wer jemanden durch Gewalt oder Androhung ernstlicher Nachteile oder durch andere
 
 <sup>2</sup> Handelt es sich beim Opfer um eine unmündige Person oder handelt der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe nicht unter einem Jahr.
 
-<sup>3</sup> In jedem Fall ist auch ist auch eine Geldstrafe auszusprechen.
+<sup>3</sup> In jedem Fall ist auch eine Geldstrafe auszusprechen.
 
 <sup>4</sup> Strafbar ist auch der Täter, der die Tat im Ausland verübt. Die Artikel 5 und 6 sind anwendbar.
 
-[^art_182-1]: Aufgehoben durch Ziff. I des BG vom 9. Okt. 1981 (AS 1982 1530; BBl 1980 I 1241). Fassung gemäss Art. 2 Ziff. 1 des BB vom 24. März 2006 über die Genehmigung und die Umsetzung des Fakultativprotokolls vom 25. Mai 2000 zum Übereink. über die Rechte des Kindes, betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie, in Kraft seit 1. Dez. 2006 (AS 2006 5437 5440; BBl 2005 2807). 
+[^art_182-1]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 24. März 2006 über die Genehmigung und die Umsetzung des Fakultativprotokolls vom 25. Mai 2000 zum Übereink. über die Rechte des Kindes, betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie, in Kraft seit 1. Dez. 2006 (AS 2006 5437 5440; BBl 2005 2807). 
 
 #### Freiheitsberaubung und Entführung
 
@@ -2545,9 +2550,9 @@ wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 <sup>4.</sup> Handelte der Täter in der irrigen Vorstellung, das Kind sei mindestens 16 Jahre alt, hätte er jedoch bei pflichtgemässer Vorsicht den Irrtum vermeiden können, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
-<sup>5.</sup> ...[^art_187-2]
+<sup>5.</sup> …[^art_187-2]
 
-6\.  ...[^art_187-3]
+6\.  …[^art_187-3]
 
 [^art_187-1]: Fassung gemäss Anhang Ziff. 18 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231). 
 [^art_187-2]: Aufgehoben durch Ziff. I des BG vom 21. März 1997 (AS 1997 1626; BBl 1996 IV 1318 1322). 
@@ -4125,7 +4130,7 @@ wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 ##### Art. 322<sup>octies</sup>
 
-<sup>1.</sup> ...[^art_322-7]
+<sup>1.</sup> …[^art_322-7]
 
 2\.  Keine nicht gebührenden Vorteile sind dienstrechtlich erlaubte sowie geringfügige, sozial übliche Vorteile.
 
@@ -4512,7 +4517,7 @@ Jeder Kanton bezeichnet eine einzige richterliche Behörde zur Genehmigung der �
 - b. die Bundesanwaltschaft;
 - c. die Zentralbehörde zur Behandlung internationaler Kindesentführungen;
 - d. das Bundesamt für Migration[^art_349-4];
-- e. ...[^art_349-5]
+- e. …[^art_349-5]
 - f. die Oberzolldirektion;
 - g. die Militärjustizbehörden;
 - h. die Zivil- und Polizeibehörden der Kantone.
@@ -4599,7 +4604,7 @@ Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 - a. den Behörden nach Absatz 2;
 - b. der Bundesanwaltschaft;
 - c. dem Bundesamt für Migration[^art_354-1];
-- d. ...[^art_354-2]
+- d. …[^art_354-2]
 
 <sup>4</sup> Der Bundesrat:
 
@@ -4626,7 +4631,7 @@ Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 
 - a. die Personalien der Personen, über welche das Bundesamt für Polizei Daten bearbeitet;
 - b. die Bezeichnung der Dienststellen des Bundesamtes für Polizei, in welchen über eine bestimmte Person Daten bearbeitet werden; c. die Bezeichnung der Informationssysteme des Bundesamtes für Polizei, in welchen eine bestimmte Person verzeichnet ist, mit Ausnahme von Systemen nach Artikel 11 des Bundesgesetzes vom 7. Oktober 1994[^art_355-1] über kriminalpolizeiliche Zentralstellen des Bundes;
-- d. Daten, welche für die Lokalisierung und die ordnungsgemässe Verwaltung der Dossiers oder der elektronischen Einträge so- wie für die Kontrolle der Geschäfte erforderlich sind.
+- d. Daten, welche für die Lokalisierung und die ordnungsgemässe Verwaltung der Dossiers oder der elektronischen Einträge sowie für die Kontrolle der Geschäfte erforderlich sind.
 
 <sup>3</sup> Zur Erfüllung des in Absatz 1 Buchstabe b genannten Bearbeitungszweckes enthält das System, getrennt von den in Absatz 2 genannten Daten, ausserdem Falldaten aus den Bereichen:
 
@@ -4682,6 +4687,85 @@ Der Bundesrat wird ermächtigt, mit Europol im Rahmen von Artikel 3 Absatz 3 des
 [^art_355b-1]: Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006 (AS 2006 1017 1018; BBl 2005 983). 
 [^art_355b-2]: SR 0.360.268.2
 
+##### f. Zusammenarbeit im Rahmen der Schengen- Assoziierungs-
+
+###### abkommen. Zuständigkeit
+
+###### Art. 355c[^art_355c-1]
+
+Die Polizeiorgane des Bundes und der Kantone vollziehen die Bestimmungen der Schengen-Assoziierungsabkommen[^art_355c-2] nach Massgabe des innerstaatlichen Rechts.
+
+[^art_355c-1]: Eingefügt durch Art. 3 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 1. Juni 2008 (SR 362)  
+[^art_355c-2]: Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit (SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1). 
+
+###### Nationaler Teil des Schengener Informationssystems
+
+###### Art. 355d[^art_355d-1]
+
+<sup>1</sup> Das Bundesamt für Polizei errichtet und betreibt unter Mitwirkung anderer Behörden des Bundes und der Kantone den nationalen Teil des Schengener Informationssystems (N-SIS). Der N-SIS ist ein automatisiertes Datenverarbeitungssystem zur Speicherung internationaler Ausschreibungen und enthält Daten bezüglich gesuchter Personen, Fahrzeuge und weiterer Sachen.
+
+<sup>2</sup> Der N-SIS dient der Unterstützung von Stellen des Bundes und der Kantone bei der Erfüllung folgender gesetzlicher Aufgaben:
+
+- a. Verhaftung von Personen oder, falls eine Verhaftung nicht möglich ist, Ermittlung ihres Aufenthaltes zu Zwecken der Strafuntersuchung, des Straf- und Massnahmenvollzugs oder der Auslieferung;
+- b. Anordnung und Kontrolle von Einreisesperren und Einreisebeschränkungen gegenüber Personen, die nicht Angehörige eines Staates sind, der durch eines der Schengen-Assoziierungsabkommen[^art_355d-2] gebunden ist;
+- c. Ermittlung des Aufenthaltes vermisster Personen;
+- d. Anhaltung und Gewahrsamsnahme von Personen im Interesse ihres eigenen Schutzes oder zwecks vormundschaftlicher Massnahmen, fürsorgerischen Freiheitsentzugs sowie zur Gefahrenabwehr;
+- e. Ermittlung des Wohnsitzes oder Aufenthaltes von Zeugen sowie von Angeklagten, Beschuldigten oder Verurteilten im Rahmen eines Strafverfahrens oder im Anschluss an ein solches;
+- f. verdeckte Registrierung oder gezielte Kontrolle von Personen und Fahrzeugen zur Strafverfolgung oder zur Abwehr von Gefahren für die öffentliche Sicherheit;
+- g. Fahndung nach abhanden gekommenen Fahrzeugen und weiteren Sachen.
+
+<sup>3</sup> Folgende Stellen können zur Erfüllung der Aufgaben nach Absatz 2 Ausschreibungen für die Eingabe in den N-SIS melden:
+
+- a. das Bundesamt für Polizei;
+- b. die Bundesanwaltschaft;
+- c. das Bundesamt für Justiz;
+- d. die Polizei- und Strafverfolgungsbehörden der Kantone;
+- e. die Strafvollzugsbehörden;
+- f. die Militärjustizbehörden;
+- g. das Bundesamt für Migration; h. die schweizerischen Vertretungen im Ausland;
+- i. die Fremdenpolizeibehörden der Kantone und Gemeinden;
+- j. andere vom Bundesrat durch Verordnung bezeichnete kantonale Behörden, die Aufgaben nach Absatz 2 Buchstaben c und d wahrnehmen.
+
+<sup>4</sup> Daten aus dem N-SIS können für die Erfüllung der Aufgaben nach Absatz 2 folgenden Stellen durch ein automatisiertes Abrufverfahren bekannt gegeben werden:
+
+- a. dem Bundesamt für Polizei, der Bundesanwaltschaft, dem Bundesamt für Justiz, den Polizei- und Strafverfolgungsbehörden der Kantone sowie den Zoll- und Grenzbehörden;
+- b. dem Bundesamt für Migration, den schweizerischen Vertretungen im Ausland sowie den Fremdenpolizeibehörden der Kantone und Gemeinden, soweit diese Behörden die Daten zur Kontrolle der Ausschreibungen nach Absatz 2 Buchstabe b benötigen.
+
+<sup>5</sup> Die Abfrage von Daten des N-SIS kann über eine gemeinsame Schnittstelle auf andere polizeiliche Informationssysteme erfolgen, soweit die Benützer die entsprechenden Berechtigungen haben.
+
+<sup>6</sup> Daten aus dem RIPOL und aus dem Zentralen Ausländerregister (ZAR) dürfen, soweit erforderlich, in einem automatisierten Verfahren in den N-SIS überführt werden.
+
+<sup>7</sup> Der Bundesrat regelt gestützt auf die Schengen-Assoziierungsabkommen:
+
+- a. die Zugriffsberechtigung für die Bearbeitung der verschiedenen Datenkategorien;
+- b. die Aufbewahrungsdauer der Daten, die Datensicherheit und die Zusammenarbeit mit anderen Bundesbehörden und den Kantonen;
+- c. welche Behörden nach Absatz 3 welche Datenkategorien direkt in den N-SIS eingeben dürfen;
+- d. welchen Behörden und welchen Dritten Daten im Einzelfall bekannt gegeben werden können;
+- e. die Rechte der betroffenen Personen, insbesondere auf Auskunftserteilung, Einsichtnahme, Berichtigung und Vernichtung ihrer Daten;
+- f. die Pflicht, betroffene Personen über die Vernichtung von Ausschreibungen im N-SIS nach Absatz 3 nachträglich zu informieren, wenn:
+- 1. die Aufnahme der Ausschreibung in den N-SIS für diese Personen nicht erkennbar war,
+- 2. nicht überwiegende Interessen der Strafverfolgung oder Dritter entgegenstehen, und
+- 3. die nachträgliche Mitteilung nicht mit einem unverhältnismässigen Aufwand verbunden ist;
+- g. die Verantwortung der Organe des Bundes und der Kantone für den Datenschutz.
+
+<sup>8</sup> Betreffend die Rechte nach Absatz 7 Buchstaben e und f bleiben Artikel 18 des Bundesgesetzes vom 21. März 1997[^art_355d-3] über Massnahmen zur Wahrung der inneren Sicherheit und Artikel 14 des Bundesgesetzes vom 7. Oktober 1994[^art_355d-4] über kriminalpolizeiliche Zentralstellen des Bundes vorbehalten.
+
+[^art_355d-1]: Eingefügt durch Art. 3 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 1. Juni 2008 (SR 362)  
+[^art_355d-2]: Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit (SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1). 
+[^art_355d-3]: SR 120
+[^art_355d-4]: SR 360
+
+###### SIRENE-Büro
+
+###### Art. 355e[^art_355e-1]
+
+<sup>1</sup> Das Bundesamt für Polizei führt eine zentrale Stelle (SIRENE- Büro[^art_355e-2]), die für den N-SIS zuständig ist.
+
+<sup>2</sup> Das SIRENE-Büro ist Anlauf-, Koordinations- und Konsultationsstelle für den Informationsaustausch im Zusammenhang mit den Ausschreibungen im SIS. Es überprüft die formelle Zulässigkeit der in- und ausländischen Ausschreibungen im SIS.
+
+[^art_355e-1]: Eingefügt durch Art. 3 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 1. Juni 2008 (SR 362)  
+[^art_355e-2]: Supplementary Information REquest at the National Entry (Anträge auf Zusatzinformationen bei der nationalen Eingangsstelle). 
+
 #### 2. Rechtshilfe. Verpflichtung gegenüber dem Bund und unter den Kantonen
 
 ##### Art. 356
@@ -4728,7 +4812,12 @@ Der Bundesrat wird ermächtigt, mit Europol im Rahmen von Artikel 3 Absatz 3 des
 
 <sup>4</sup> Zeugen und Sachverständige sind verpflichtet, der Vorladung in einen andern Kanton Folge zu leisten.
 
-<sup>5</sup> An Personen, die in einem andern Kanton wohnen, können Entscheide und Urteile sowie Strafbefehle und Strafmandate nach den Bestimmungen über Gerichtsurkunden in den gestützt auf Artikel 11 des Postgesetzes vom 30. April 1997[^art_359-1] erlassenen Allgemeinen Geschäftsbedingungen der Schweizerischen Post zur Briefpost[^art_359-2] zugestellt werden, auch wenn eine ausdrückliche Annahmeerklärung des Angeschuldigten nötig ist, um das Strafverfahren ohne dessen Einvernahme oder ohne gerichtliche Beurteilung abzuschliessen. Die Unterzeichnung der an den Absender zurückgehenden Empfangsbestätigung gilt nicht als Annahmeerklärung des Angeschuldigten.
+<sup>5</sup> An Personen, die in einem andern Kanton wohnen, können Entscheide und Urteile sowie Strafbefehle und Strafmandate nach den Bestimmungen über Gerichtsurkunden in den gestützt auf Artikel 11 des
+
+| Postgesetzes | vom | 30. April | 1997[^art_359-1] | erlassenen | Allgemeinen |
+|---|---|---|---|---|---|
+
+Geschäftsbedingungen der Schweizerischen Post zur Briefpost[^art_359-2] zugestellt werden, auch wenn eine ausdrückliche Annahmeerklärung des Angeschuldigten nötig ist, um das Strafverfahren ohne dessen Einvernahme oder ohne gerichtliche Beurteilung abzuschliessen. Die Unterzeichnung der an den Absender zurückgehenden Empfangsbestätigung gilt nicht als Annahmeerklärung des Angeschuldigten.
 
 [^art_359-1]: SR 783.0
 [^art_359-2]: Nicht publiziert; zu beziehen bei der Schweizerischen Post.
@@ -4781,7 +4870,7 @@ Ist an einem Unmündigen eine strafbare Handlung begangen worden, so sind die zu
 - b. internationale Rechtshilfe- und Auslieferungsverfahren;
 - c. Straf- und Massnahmenvollzug;
 - d. zivile und militärische Sicherheitsprüfungen;
-- e. Verhängung und Aufhebung von Fernhaltemassnahmen gegenüber Ausländern nach dem Bundesgesetz vom 26. März 1931[^art_365-1] über Aufenthalt und Niederlassung der Ausländer so- wie der übrigen Ausweisungen und Landesverweisungen;
+- e. Verhängung und Aufhebung von Fernhaltemassnahmen gegenüber Ausländern nach dem Bundesgesetz vom 26. März 1931[^art_365-1] über Aufenthalt und Niederlassung der Ausländer sowie der übrigen Ausweisungen und Landesverweisungen;
 - f. Prüfung der Asylwürdigkeit nach dem Asylgesetz vom 26. Juni 1998[^art_365-2];
 - g. Einbürgerungsverfahren;
 - h. Erteilung und Entzug von Führer- oder Lernfahrausweisen nach dem Strassenverkehrsgesetz vom 19. Dezember 1958[^art_365-3];
@@ -4804,7 +4893,8 @@ Ist an einem Unmündigen eine strafbare Handlung begangen worden, so sind die zu
 
 - a. die Urteile wegen Verbrechen und Vergehen, sofern eine Strafe oder Massnahme ausgesprochen worden ist;
 - b. die Urteile wegen der durch Verordnung des Bundesrates zu bezeichnenden Übertretungen dieses oder eines anderen Bundesgesetzes;
-- c. die aus dem Ausland eingehenden Mitteilungen über dort erfolgte, nach diesem Gesetz vormerkungspflichtige Urteile; d. die Tatsachen, die eine Änderung erfolgter Eintragungen herbeiführen.
+- c. die aus dem Ausland eingehenden Mitteilungen über dort erfolgte, nach diesem Gesetz vormerkungspflichtige Urteile;
+- d. die Tatsachen, die eine Änderung erfolgter Eintragungen herbeiführen.
 
 <sup>3</sup> Verurteilungen von Jugendlichen sind nur aufzunehmen, wenn diese verurteilt worden sind:
 
@@ -4824,8 +4914,7 @@ Ist an einem Unmündigen eine strafbare Handlung begangen worden, so sind die zu
 <sup>1</sup> Folgende Behörden bearbeiten im Register Personendaten über Verurteilungen (Art. 366 Abs. 2):
 
 - a. das Bundesamt für Justiz;
-- b. die Strafjustizbehörden;
-- c. die Militärjustizbehörden;
+- b. die Strafjustizbehörden; c. die Militärjustizbehörden;
 - d. die Strafvollzugsbehörden;
 - e. die Koordinationsstellen der Kantone.
 
@@ -4836,7 +4925,7 @@ Ist an einem Unmündigen eine strafbare Handlung begangen worden, so sind die zu
 - c. das Bundesamt für Polizei im Rahmen von gerichtspolizeilichen Ermittlungsverfahren;
 - d. der Führungsstab der Armee[^art_367-1];
 - e.[^art_367-2]  das Bundesamt für Migration;
-- f. ...[^art_367-3]
+- f. …[^art_367-3]
 - g. die kantonalen Fremdenpolizeibehörden;
 - h. die für den Strassenverkehr zuständigen Behörden der Kantone;
 - i. die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsüberprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 1997[^art_367-4] über Massnahmen zur Wahrung der inneren Sicherheit;
@@ -4928,20 +5017,17 @@ Die zuständige Bundesbehörde kann die Eintragungen im Register dem Heimatstaat
 
 ##### Art. 371
 
-<sup>1</sup> Jede Person kann beim schweizerischen Zentralstrafregister einen sie betreffenden schriftlichen Auszug aus dem Strafregister anfordern. In diesem erscheinen Urteile wegen Verbrechen und Vergehen; Urteile wegen Übertretungen erscheinen nur im Auszug, wenn ein Berufsverbot nach Artikel 67 verhängt wurde.[^art_371-1]
+<sup>1</sup> Jede Person kann beim schweizerischen Zentralstrafregister einen sie betreffenden schriftlichen Auszug aus dem Strafregister anfordern. In diesem erscheinen Urteile wegen Verbrechen und Vergehen; Urteile wegen Übertretungen erscheinen nur im Auszug, wenn ein Berufsverbot nach Artikel 67 verhängt wurde.<sup>330</sup>
 
 <sup>2</sup> Urteile betreffend Jugendliche erscheinen im Strafregisterauszug nur, wenn diese als Erwachsene wegen weiterer Taten verurteilt wurden, die in den Strafregisterauszug aufzunehmen sind.
 
 <sup>3</sup> Ein Urteil, das eine Strafe enthält, wird nicht mehr in den Strafregisterauszug aufgenommen, wenn zwei Drittel der für die Entfernung nach Artikel 369 massgebenden Dauer abgelaufen sind.
 
-<sup>3bis</sup> Ein Urteil, das eine bedingte oder teilbedingte Strafe enthält, erscheint nicht mehr im Strafregisterauszug, wenn der Verurteilte sich bis zum Ablauf der Probezeit bewährt hat.[^art_371-2]
+<sup>3bis</sup> Ein Urteil, das eine bedingte oder teilbedingte Strafe enthält, erscheint nicht mehr im Strafregisterauszug, wenn der Verurteilte sich bis zum Ablauf der Probezeit bewährt hat.<sup>331</sup>
 
 <sup>4</sup> Ein Urteil, das neben einer Strafe eine Massnahme oder eine Massnahme allein enthält, wird nicht mehr in den Strafregisterauszug aufgenommen, wenn die Hälfte der für die Entfernung nach Artikel 369 massgebenden Dauer abgelaufen ist.
 
 <sup>5</sup> Nach Ablauf der Frist nach den Absätzen 3 und 4 bleibt das Urteil im Strafregisterauszug, wenn dieser noch ein Urteil enthält, bei dem diese Frist noch nicht abgelaufen ist.
-
-[^art_371-1]: Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689). 
-[^art_371-2]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689). 
 
 ### Siebenter Titel: Straf- und Massnahmenvollzug, Bewährungshilfe, Anstalten und Einrichtungen 
 
@@ -4953,9 +5039,7 @@ Die zuständige Bundesbehörde kann die Eintragungen im Register dem Heimatstaat
 
 <sup>2</sup> Den Urteilen sind die von Polizeibehörden und andern zuständigen Behörden erlassenen Strafentscheide und die Beschlüsse der Einstellungsbehörden gleichgestellt.
 
-<sup>3</sup> Die Kantone gewährleisten einen einheitlichen Vollzug strafrechtlicher Sanktionen.[^art_372-1]
-
-[^art_372-1]: Eingefügt durch Ziff. II 2 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029). 
+<sup>3</sup> Die Kantone gewährleisten einen einheitlichen Vollzug strafrechtlicher Sanktionen.<sup>332</sup>
 
 #### 2. Geldstrafen, Bussen, Kosten und Einziehun-
 
@@ -5039,9 +5123,8 @@ Die auf Grund des Strafrechts des Bundes oder der Kantone ergangenen rechtskräf
 
 <sup>1</sup> Die Kosten des Straf- und Massnahmenvollzugs tragen die Kantone.
 
-<sup>2</sup> Der Verurteilte wird in angemessener Weise an den Kosten des Vollzugs beteiligt:
+<sup>2</sup> Der Verurteilte wird in angemessener Weise an den Kosten des Vollzugs beteiligt: a. durch deren Verrechnung mit seiner Arbeitsleistung im Straf- oder Massnahmenvollzug;
 
-- a. durch deren Verrechnung mit seiner Arbeitsleistung im Straf- oder Massnahmenvollzug;
 - b. nach Massgabe seines Einkommens und Vermögens, wenn er eine ihm zugewiesene Arbeit verweigert, obwohl sie den Vorgaben der Artikel 81 oder 90 Absatz 3 genügt; oder
 - c. durch Abzug eines Teils des Einkommens, das er auf Grund einer Tätigkeit im Rahmen der Halbgefangenschaft, des Arbeitsexternats oder des Wohn- und Arbeitsexternats erzielt.
 
@@ -5108,13 +5191,12 @@ Die Kantone haben gegenüber Urteilen, die auf Grund dieses oder eines andern Bu
 
 [^art_386-1]: In Kraft seit 1. Jan. 2006 gemäss V vom 2. Dez. 2005 (AS 2005 5723)
 
-#### 2. Ergänzende Bestimmungen des Bundesrates
+#### 2. Ergänzende Bestimmungen
 
 ##### Art. 387
 
-<sup>1</sup> Der Bundesrat ist befugt, nach Anhörung der Kantone Bestimmungen zu erlassen über:
+<sup>1</sup> Der Bundesrat ist befugt, nach Anhörung der Kantone Bestimmungen zu erlassen über: a. den Vollzug von Gesamtstrafen, Zusatzstrafen und mehreren gleichzeitig vollziehbaren Einzelstrafen und Massnahmen;
 
-- a. den Vollzug von Gesamtstrafen, Zusatzstrafen und mehreren gleichzeitig vollziehbaren Einzelstrafen und Massnahmen;
 - b. die Übernahme des Vollzugs von Strafen und Massnahmen durch einen anderen Kanton;
 - c. den Vollzug von Strafen und Massnahmen an kranken, gebrechlichen und betagten Personen;
 - d. den Vollzug von Strafen und Massnahmen an Frauen nach Artikel 80;
@@ -5160,13 +5242,17 @@ Die Kantone haben gegenüber Urteilen, die auf Grund dieses oder eines andern Bu
 
 <sup>3</sup> Erfordert das neue Recht für eine Tat, die nach dem bisherigen Recht nur auf Antrag strafbar war, die Verfolgung von Amtes wegen, so wird die vor Inkrafttreten des neuen Rechts begangene Tat nur auf Antrag bestraft.
 
-###### Art. 391
+#### 4. Kantonale Einführungsbestimmungen
 
-<sup>4.</sup> Kantonale Die Kantone teilen dem Bund die nötigen Einführungsbestimmungen Einführungszum Schweizerischen Strafgesetzbuch mit. bestimmungen
+##### Art. 391
 
-###### Art. 392
+Die Kantone teilen dem Bund die nötigen Einführungsbestimmungen zum Schweizerischen Strafgesetzbuch mit.
 
-<sup>5.</sup> Inkrafttreten Dieses Gesetz tritt am 1. Januar 1942 in Kraft. dieses Gesetzes
+#### 5. Inkrafttreten dieses Gesetzes
+
+##### Art. 392
+
+Dieses Gesetz tritt am 1. Januar 1942 in Kraft.
 
 #### Schlussbestimmungen der Änderung vom 18. März 1971[^schlussbestimmungen_der_änderung_vom_18_-1]
 
@@ -6167,6 +6253,14 @@ Datensaustausch Art. 355a
 
 Mandatserweiterung Art. 355b
 
+- f. Zusammenarbeit im Rahmen der Schengen-Assoziierungsabkommen
+
+Zuständigkeit Art. 355c
+
+Nationaler Teil des Schengener Informationssystems Art. 355d
+
+SIRENE-Büro Art. 355e
+
 - 2. Rechtshilfe.
 
 Verpflichtung gegenüber dem Bund und unter den Kantonen Art. 356
@@ -6175,7 +6269,9 @@ Verfahren Art. 357
 
 Unentgeltlichkeit Art. 358
 
-Amtshandlungen in andern Kantonen Art. 359 Nacheile Art. 360
+Amtshandlungen in andern Kantonen Art. 359
+
+Nacheile Art. 360
 
 Anstände zwischen Kantonen Art. 361
 
