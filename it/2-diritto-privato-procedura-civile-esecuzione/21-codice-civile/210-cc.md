@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20080101/it"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20080701/it"
+version_date: "2008-07-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° gennaio 2008)
+del 10 dicembre 1907 (Stato 1° luglio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -152,7 +152,7 @@ Chi è maggiorenne e capace di discernimento ha l’esercizio dei diritti civili
 
 [^art_14-1]: Nuovo testo giusta il n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126 1132; FF 1993 I 921).
 
-###### c. ...
+###### c. …
 
 ###### Art. 15[^art_15-1]
 
@@ -1079,7 +1079,7 @@ Gli organi della fondazione ed il modo di amministrarla sono determinati dall’
 
 ###### II. Contabilità
 
-###### Art. 83a[^art_83a-1]
+###### Art. 83*a*[^art_83a-1]
 
 <sup>1</sup> L’organo superiore della fondazione tiene i libri di commercio della fondazione conformemente alle disposizioni del Codice delle obbligazioni[^art_83a-2] sulla contabilità commerciale.
 
@@ -1290,7 +1290,7 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 [^art_89bis-3]: Nuovo testo giusta il n. II art. 2 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RS 220 in fine, disp. fin. e trans. tit. X).
 [^art_89bis-4]: Abrogato dal n. III della LF del 21 giu. 1996 (RU 1996 3067; FF 1996 I 493 509).
 [^art_89bis-5]: RS 831.40
-[^art_89bis-6]: L’art. 13*a* entrerà in vigore con una 11<sup>a</sup> revisione dell’AVS.
+[^art_89bis-6]: L’art. 13*a* entrerà in vigore con una 11a revisione dell’AVS.
 [^art_89bis-7]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635 4638; FF 2003 5557).
 [^art_89bis-8]: Introdotto dal n.1 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 [^art_89bis-9]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803 1805; FF 2005 5283 5295).
@@ -2194,7 +2194,7 @@ La convenzione matrimoniale si fa per atto pubblico firmato dalle persone contra
 
 <sup>3</sup> L’istanza di separazione dei beni per durevole incapacità di discernimento può essere proposta anche dal rappresentante legale del coniuge incapace.
 
-###### 2. ...
+###### 2. …
 
 ###### Art. 186[^art_186-1]
 
@@ -2256,7 +2256,7 @@ In caso di separazione dei beni, la liquidazione fra i coniugi è retta dalle no
 
 <sup>2</sup> Se tali beni sono passati in proprietà di uno dei coniugi, questi è tenuto al pagamento dei debiti, ma può limitare questa responsabilità in quanto provi che i beni ricevuti non bastano per il pagamento integrale.
 
-###### E. ...
+###### E. …
 
 ###### Art. 194[^art_194-1]
 
@@ -2811,7 +2811,7 @@ Se un bene è in comproprietà, il coniuge che provi d’avere un interesse prep
 
 ###### B. Accertamento e contestazione della filiazione
 
-###### I. ...
+###### I. …
 
 ###### Art. 253[^art_253-1]
 
@@ -4615,7 +4615,7 @@ L’autorità tutoria prende gli opportuni provvedimenti ogni qualvolta una sost
 - 1. di prolungata assenza di una persona d’ignota dimora;
 - 2. di incapacità di una persona a provvedere da sé medesima all’amministrazione della propria sostanza od a scegliersi un rappresentante, quando non sia il caso di costituire la tutela;
 - 3. di incertezza circa gli eredi chiamati ad una successione, o di salvaguardia degli interessi di un infante concepito;
-- 4. ...[^art_393-1]
+- 4. …[^art_393-1]
 - 5. di pubbliche collette per fine di beneficenza o di pubblica utilità, in quanto non sia provveduto all’amministrazione ed applicazione del denaro raccolto.
 
 [^art_393-1]: Abrogato dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
@@ -4976,7 +4976,7 @@ Il consenso dell’autorità tutoria è necessario per gli atti seguenti:
 - 10. per fare dichiarazioni d’insolvenza;
 - 11. per concludere contratti di assicurazione sulla vita del tutelato;
 - 12. per concludere contratti di tirocinio professionale del tutelato;
-- 13. ...[^art_421-1]
+- 13. …[^art_421-1]
 - 14. per il cambiamento di domicilio del tutelato.
 
 [^art_421-1]: Abrogato dal n. II della LF del 6 ott. 1978 (RU 1980 31; FF 1977 III 1).
@@ -4992,7 +4992,7 @@ Il consenso dell’autorità di vigilanza, previa decisione dell’autorità tut
 - 3. l’acquisto o la liquidazione di un negozio e l’entrata in una società con responsabilità personale illimitata o con considerevole partecipazione di capitale;
 - 4. i contratti di vitalizio e di rendita vitalizia;
 - 5. l’accettazione o la rinuncia di un’eredità e la stipulazione di contratti successori;
-- 6. ...[^art_422-1]
+- 6. …[^art_422-1]
 - 7. i contratti fra il tutelato e il suo tutore.
 
 [^art_422-1]: Abrogati dal n. I 4 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1).
@@ -5444,7 +5444,7 @@ La porzione legittima è:
 [^art_471-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 [^art_471-2]: Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
-###### III. Riserva del diritto cantonale
+###### III. ...
 
 ###### Art. 472[^art_472-1]
 
@@ -6314,7 +6314,7 @@ L’apposizione dei sigilli può essere ordinata nei casi previsti dal diritto c
 
 <sup>3</sup> Per gli eredi istituiti, gli effetti dell’acquisto risalgono al momento dell’apertura della successione, e gli eredi legittimi sono tenuti a consegnar loro l’eredità secondo le regole del possesso.
 
-###### II. Usufruttuari
+###### II. …
 
 ###### Art. 561[^art_561-1]
 
@@ -6844,6 +6844,10 @@ Se ad un erede è attribuito un bene ereditario gravato di pegno per debiti del 
 ###### Art. 616[^art_616-1]
 
 [^art_616-1]: Abrogato dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale (RS 211.412.11).
+
+###### IV. Fondi
+
+###### 1. Ripresa
 
 ###### a. Valore <br>d’imputazione
 
@@ -8451,7 +8455,7 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 <sup>2</sup> Per l’acquisto dell’usufrutto su cose mobili e fondi e per l’iscrizione valgono, salvo disposizione contraria, le prescrizioni circa la proprietà.
 
-###### 2. ...
+###### 2. …
 
 ###### Art. 747[^art_747-1]
 
@@ -10463,15 +10467,16 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 
 [^art_949a-1]: Introdotto giusta il n. I della LF del 4 ott. 1991 (RU 1993 1404 1409; FF 1988 III 821). Nuovo testo giusta il n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RS 943.03).
 
-###### 5. Mappa <br>catastale
+###### 5. Misurazione <br>ufficiale
 
-###### Art. 950
+###### Art. 950[^art_950-1]
 
-<sup>1</sup> L’iscrizione[^art_950-1] e la descrizione dei singoli fondi nel registro ha luogo secondo una mappa che di regola è fondata sopra una misurazione officiale.
+<sup>1</sup> L’iscrizione e la descrizione dei singoli fondi nel registro fondiario ha luogo sulla base della misurazione ufficiale, segnatamente sulla base di un piano per il registro fondiario.
 
-<sup>2</sup> Il Consiglio federale stabilisce i principi secondo il quali i rilievi devono essere fatti.
+<sup>2</sup> La legge del 5 ottobre 2007[^art_950-2] sulla geoinformazione disciplina i requisiti qualitativi e tecnici della misurazione ufficiale.
 
-[^art_950-1]: Nel testo tedesco «Aufnahme» e in quello francese «immatriculation», ossia «intavolazione».
+[^art_950-1]: Nuovo testo giusta il n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, in vigore dal 1° lug. 2008 (RS 510.62).
+[^art_950-2]: RS 510.62
 
 ###### II. Tenuta del registro
 
@@ -10792,13 +10797,13 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 <sup>3</sup> La correzione di meri errori di scritturazione si fa d’officio, a norma di analogo regolamento da emanarsi dal Consiglio federale.
 
-#### Titolo finale: <br>Dell’entrata in vigore e dell’applicazione del Codice civile
+## Titolo finale: <br>Dell’entrata in vigore e dell’applicazione del Codice civile
 
-##### Capo primo: <br>Dell’applicazione del vecchio e del nuovo diritto
+### Capo primo: <br>Dell’applicazione del vecchio e del nuovo diritto
 
-###### A. Disposizioni generali
+#### A. Disposizioni generali
 
-###### I. Regola della non retroattività
+##### I. Regola della non retroattività
 
 ###### Art. 1
 
@@ -10808,7 +10813,7 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 <sup>3</sup> Invece i fatti compiutisi posteriormente sono regolati dal diritto nuovo, salve le eccezioni previste dalla legge.
 
-###### II. Retroattività
+##### II. Retroattività
 
 ###### 1. Ordine <br>pubblico e buoni costumi
 
@@ -10830,9 +10835,9 @@ I rapporti giuridici, il cui oggetto è regolato dalla legge indipendentemente d
 
 I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al momento dell’entrata in vigore di questo codice non derivava ancora un diritto acquisito, sono da questo momento regolati nei loro effetti giuridici dalla legge nuova.
 
-###### B. Diritto delle persone
+#### B. Diritto delle persone
 
-###### I. Esercizio dei diritti civili
+##### I. Esercizio dei diritti civili
 
 ###### Art. 5
 
@@ -10840,7 +10845,7 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 
 <sup>2</sup> Tuttavia se al momento dell’entrata in vigore della legge nuova qualcuno avesse l’esercizio dei diritti civili secondo la legge anteriore, ma non secondo la legge nuova, egli sarà riconosciuto capace anche posteriormente.
 
-###### II. Scomparsa
+##### II. Scomparsa
 
 ###### Art. 6
 
@@ -10850,7 +10855,7 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 
 <sup>3</sup> Le procedure in corso al momento dell’entrata in vigore del Codice civile saranno ricominciate secondo le disposizioni della legge nuova, tenuto calcolo del tempo già trascorso, oppure, a richiesta degli interessati, saranno proseguite secondo la legge anteriore, osservati i termini della medesima.
 
-###### II*a*. Banca dati centrale dello stato civile
+##### II*a*. Banca dati centrale dello stato civile
 
 ###### Art. 6*a*[^art_6a-1]
 
@@ -10860,9 +10865,9 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 
 [^art_6a-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
 
-###### III. Persone giuridiche
+##### III. Persone giuridiche
 
-###### 1. In genere
+##### 1. In genere
 
 ###### Art. 6*b*[^art_6b-1]
 
@@ -10883,9 +10888,9 @@ Le disposizioni della modifica del 16 dicembre 2005[^art_6c-2] concernenti la co
 [^art_6c-1]: Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 [^art_6c-2]: RU 2007 4791; FF 2002 2841, 2004 3545
 
-###### C. Diritto di famiglia
+#### C. Diritto di famiglia
 
-###### I. Celebrazione del matrimonio
+##### I. Celebrazione del matrimonio
 
 ###### Art. 7[^art_7-2]
 
@@ -10896,7 +10901,7 @@ Le disposizioni della modifica del 16 dicembre 2005[^art_6c-2] concernenti la co
 [^art_7-2]: Introdotto dal n. 4 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227 1307; FF 1991 III 1).
 [^art_7-3]: RU 1999 1118; FF 1996 I 1
 
-###### Ibis. Divorzio
+##### Ibis. Divorzio
 
 ###### 1. Principio
 
@@ -10933,7 +10938,7 @@ Nei processi di divorzio pendenti al momento dell’entrata in vigore della modi
 [^art_7c-1]: Nuovo testo giusta il n. I della LF del 19 dic. 2003 (Termine di separazione nel diritto del divorzio), in vigore dal 1° giu. 2004 (RU 2004 2161 2162; FF 2003 7101 5066).
 [^art_7c-2]: RU 2004 2161
 
-###### Iter. Effetti del matrimonio in generale
+##### Iter. Effetti del matrimonio in generale
 
 ###### 1. Principio
 
@@ -10959,7 +10964,7 @@ La svizzera maritatasi sotto la legge anteriore può entro un anno dall’entrat
 
 [^art_8b-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
 
-###### II. Regime dei beni nei <br>matrimoni celebrati prima del 1° gennaio 1912
+##### II. Regime dei beni nei <br>matrimoni celebrati prima del 1° gennaio 1912
 
 ###### Art. 9[^art_9-1]
 
@@ -10968,7 +10973,7 @@ Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono
 [^art_9-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 [^art_9-2]: Per l’applicazione del diritto transitorio vedi anche le previgenti disposizioni del titolo sesto, alla fine del Codice civile.
 
-###### II.bis Regime dei beni nei <br>matrimoni celebrati dopo il 1o gennaio 1912
+##### II.bis Regime dei beni nei <br>matrimoni celebrati dopo il 1o gennaio 1912
 
 ###### 1. In genere
 
@@ -11110,7 +11115,7 @@ Le norme sulla protezione dei creditori in caso di modificazione del regime dei 
 
 [^art_11a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
-###### III. Filiazione in genere
+##### III. Filiazione in genere
 
 ###### Art. 12[^art_12-1]
 
@@ -11122,7 +11127,7 @@ Le norme sulla protezione dei creditori in caso di modificazione del regime dei 
 
 [^art_12-1]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
-###### IIIbis. Adozione
+##### IIIbis. Adozione
 
 ###### 1. Mantenimento del diritto <br>anteriore
 
@@ -11170,7 +11175,7 @@ Le norme sulla protezione dei creditori in caso di modificazione del regime dei 
 
 [^art_12cbis-1]: Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
 
-###### IIIter. Contestazione della legittimazione
+##### IIIter. Contestazione della legittimazione
 
 ###### Art. 12*d*[^art_12d-1]
 
@@ -11178,7 +11183,7 @@ Le disposizioni della legge nuova sulla contestazione del riconoscimento dopo il
 
 [^art_12d-1]: Introdotto dal n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
-###### IV. Azione di paternità
+##### IV. Azione di paternità
 
 ###### 1. Azioni <br>pendenti
 
@@ -11200,7 +11205,7 @@ Le disposizioni della legge nuova sulla contestazione del riconoscimento dopo il
 
 [^art_13a-1]: Introdotto dal n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237 264; FF 1974 II 1).
 
-###### IVbis. Termine per l’accertamento e la <br>contestazione del rapporto di <br>filiazione
+##### IVbis. Termine per l’accertamento e la <br>contestazione del rapporto di <br>filiazione
 
 ###### Art. 13*b*[^art_13b-1]
 
@@ -11208,7 +11213,7 @@ Chi raggiunge la maggiore età in virtù dell’entrata in vigore della legge fe
 
 [^art_13b-1]: Introdotto dal n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126 1132; FF 1993 I 921).
 
-###### IVter. Alimenti
+##### IVter. Alimenti
 
 ###### Art. 13*c*[^art_13c-1]
 
@@ -11216,7 +11221,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 [^art_13c-1]: Introdotto dal n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126 1132; FF 1993 I 921).
 
-###### V. Tutela
+##### V. Tutela
 
 ###### Art. 14
 
@@ -11226,7 +11231,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 <sup>3</sup> Le tutele incominciate secondo il diritto anteriore, non ammesse dal nuovo codice, devono essere sciolte, ma sussistono sino alla dichiarazione di scioglimento.
 
-###### VI. Privazione della libertà a scopo <br>d’assistenza
+##### VI. Privazione della libertà a scopo <br>d’assistenza
 
 ###### Art. 14*a*[^art_14a-1]
 
@@ -11236,9 +11241,9 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 [^art_14a-1]: Introdotto dal n. II della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 3l 35; FF 1977 III 1).
 
-###### D. Diritto <br>successorio
+#### D. Diritto <br>successorio
 
-###### I. Eredi e <br>devoluzione
+##### I. Eredi e <br>devoluzione
 
 ###### Art. 15
 
@@ -11246,7 +11251,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 <sup>2</sup> Questa disposizione si riferisce tanto agli eredi quanto alla devoluzione dell’eredità.
 
-###### II. Disposizioni a causa di morte
+##### II. Disposizioni a causa di morte
 
 ###### Art. 16
 
@@ -11256,9 +11261,9 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 <sup>3</sup> Quando il disponente sia morto dopo l’entrata in vigore di questo codice, l’azione di riduzione per sorpasso della porzione disponibile e quella di nullità circa il modo di disporre, sono regolate dal nuovo codice, per tutte le disposizioni a causa di morte.
 
-###### E. Diritti reali
+#### E. Diritti reali
 
-###### I. In genere
+##### I. In genere
 
 ###### Art. 17
 
@@ -11268,7 +11273,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 <sup>3</sup> Se questi diritti non potessero essere costituiti secondo il nuovo codice, rimangono sottoposti alla legge anteriore.
 
-###### II. Azione per l’iscrizione nel registro
+##### II. Azione per l’iscrizione nel registro
 
 ###### Art. 18
 
@@ -11278,7 +11283,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 <sup>3</sup> L’estensione di un diritto reale costituito mediante atto giuridico, prima dell’entrata in vigore di questo codice, è mantenuta anche sotto l’impero della legge nuova, in quanto non sia incompatibile con la stessa.
 
-###### III. Prescrizione acquisitiva
+##### III. Prescrizione acquisitiva
 
 ###### Art. 19
 
@@ -11286,7 +11291,7 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 <sup>2</sup> Se però una prescrizione acquisitiva, ammessa anche dalla nuova legge, era già cominciata sotto la legge anteriore, il tempo trascorso fino all’entrata in vigore di questo codice è computato proporzionalmente nel termine della legge nuova.
 
-###### IV. Diritti di proprietà speciali
+##### IV. Diritti di proprietà speciali
 
 ###### 1. Alberi <br>nell’altrui fondo
 
@@ -11326,13 +11331,13 @@ Per assoggettare alla nuova legge la proprietà per piani trasformata e iscriver
 
 [^art_20quater-1]: Introdotto dal n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009 1022; FF 1962 1809).
 
-###### V. Servitù
+##### V. Servitù
 
 ###### Art. 21
 
 Le servitù costituite prima dell’entrata in vigore di questo codice rimangono in vigore senza iscrizione anche dopo l’introduzione del registro fondiario, ma finché non sono iscritte non sono opponibili ai terzi di buona fede.
 
-###### VI. Pegno <br>immobiliare
+##### VI. Pegno <br>immobiliare
 
 ###### 1. Riconoscimento dei titoli preesistenti
 
@@ -11440,7 +11445,7 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 [^art_33-1]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
 
-###### VII. Pegno <br>mobiliare
+##### VII. Pegno <br>mobiliare
 
 ###### 1. Formalità
 
@@ -11458,7 +11463,7 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 <sup>2</sup> Il patto di decadenza del pegno a favore del creditore, stipulato prima dell’entrata in vigore del nuovo codice diventa inefficace a partire da questo momento.
 
-###### VIII. Diritto di ritenzione
+##### VIII. Diritto di ritenzione
 
 ###### Art. 36
 
@@ -11468,31 +11473,30 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 <sup>3</sup> Gli effetti dei diritti di ritenzione già costituiti sono soggetti alle disposizioni della legge nuova.
 
-###### IX. Possesso
+##### IX. Possesso
 
 ###### Art. 37
 
 Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codice.
 
-###### X. Registro fondiario
+##### X. Registro fondiario
 
 ###### 1. Impianto del registro
 
 ###### Art. 38
 
-<sup>1</sup> Il Consiglio federale stabilirà, d’accordo coi Cantoni, il piano generale per l’impianto del registro fondiario e per la misurazione dei terreni.
+<sup>1</sup> Il Consiglio federale stabilisce, sentito il parere dei Cantoni, il calendario d’introduzione del registro fondiario. Può delegare tale competenza al dipartimento o all’ufficio competente.[^art_38-2]
 
-<sup>2</sup> In quanto sarà possibile gli impianti dei registri analoghi e le misurazioni già esistenti saranno conservati come parti integranti del nuovo ordinamento.
+<sup>2</sup> …[^art_38-3]
 
-###### 2. Misurazione <br>ufficiale <br>a. Finanziamento
+[^art_38-2]: Nuovo testo giusta il n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, in vigore dal 1° lug. 2008 (RS 510.62).
+[^art_38-3]: Abrogato dal n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, con effetto dal 1° lug. 2008 (RS 510.62).
+
+###### 2. Misurazione <br>ufficiale <br>a. …
 
 ###### Art. 39[^art_39-2]
 
-<sup>1</sup> La Confederazione e i Cantoni finanziano congiuntamente la misurazione ufficiale.
-
-<sup>2</sup> L’Assemblea federale disciplina i dettagli in un’ordinanza. Quest’ultima rappresenta la base per i contributi globali fissati in accordi di programma.
-
-[^art_39-2]: Nuovo testo giusta il n. II 1 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+[^art_39-2]: Abrogato dal n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, con effetto dal 1° lug. 2008 (RS 510.62).
 
 ###### b. Relazione col registro fondiario
 
@@ -11508,17 +11512,15 @@ Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codi
 
 ###### Art. 41
 
-<sup>1</sup> Circa l’epoca della esecuzione della misura, si avrà conveniente riguardo alle condizioni dei Cantoni ed all’interesse delle loro diverse regioni.
+<sup>1</sup> …[^art_41-1]
 
 <sup>2</sup> La misurazione e l’introduzione del registro fondiario possono avvenire successivamente per i singoli distretti di un medesimo Cantone.
 
-###### d. Modo della misurazione
+[^art_41-1]: Abrogato dal n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, con effetto dal 1° lug. 2008 (RS 510.62).
 
-###### Art. 42
+###### Art. 42[^art_42-1]
 
-<sup>1</sup> Il Consiglio federale stabilirà, sentito il parere dei Cantoni, le norme della misurazione per le diverse regioni.
-
-<sup>2</sup> A riguardo dei territori per i quali l’esatta misura geometrica può essere omessa, come boschi e pascoli di considerevole estensione, si procederà ad un rilievo più sommario.
+[^art_42-1]: Abrogato dal n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, con effetto dal 1° lug. 2008 (RS 510.62).
 
 ###### 3. Iscrizione dei diritti reali
 
@@ -11574,9 +11576,9 @@ Le disposizioni di questo codice sui diritti reali sono applicabili in generale 
 
 <sup>3</sup> Per contro, fin che non sia introdotto il registro fondiario od un altro organo di pubblicità parificato al medesimo, non possono verificarsi gli effetti derivanti dal registro a favore dei terzi di buona fede.
 
-###### F. Prescrizione
+#### F. Prescrizione
 
-###### Art. 49
+##### Art. 49
 
 <sup>1</sup> Ove questo codice stabilisca dei termini di prescrizione di cinque o più anni, si computa anche il termine decorso di una prescrizione già cominciata anteriormente all’entrata in vigore del medesimo, ma in tal caso, perché la prescrizione si compia, è necessario il decorso di almeno due anni da quel momento.
 
@@ -11584,23 +11586,23 @@ Le disposizioni di questo codice sui diritti reali sono applicabili in generale 
 
 <sup>3</sup> Del resto la prescrizione è regolata a partire da questo punto dalle disposizioni della legge nuova.
 
-###### G. Forme dei contratti
+#### G. Forme dei contratti
 
-###### Art. 50
+##### Art. 50
 
 I contratti conchiusi prima dell’entrata in vigore di questo codice rimangono validi anche se la loro forma non corrisponde alle prescrizioni della legge nuova.
 
-##### Capo secondo: Disposizioni introduttive e transitorie
+### Capo secondo: Disposizioni introduttive e transitorie
 
-###### A. Abrogazione del diritto civile cantonale
+#### A. Abrogazione del diritto civile cantonale
 
-###### Art. 51
+##### Art. 51
 
 Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di diritto civile dei Cantoni, salvo diversa disposizione del diritto federale.
 
-###### B. Leggi cantonali complementari
+#### B. Leggi cantonali complementari
 
-###### I. Diritti e doveri dei Cantoni
+##### I. Diritti e doveri dei Cantoni
 
 ###### Art. 52
 
@@ -11616,7 +11618,7 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 [^art_52-2]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
 [^art_52-3]: Introdotto dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369; FF 1988 II 1149).
 
-###### II. Disposizioni della Confederazione in luogo dei Cantoni
+##### II. Disposizioni della Confederazione in luogo dei Cantoni
 
 ###### Art. 53
 
@@ -11624,9 +11626,9 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 
 <sup>2</sup> Se un Cantone non fa uso delle facoltà di emanare disposizioni complementari in una materia nella quale non sono necessarie si applicheranno semplicemente le disposizioni di questo codice.
 
-###### C. Designazione delle autorità competenti
+#### C. Designazione delle autorità competenti
 
-###### Art. 54
+##### Art. 54
 
 <sup>1</sup> Dove questo codice parla di un’autorità competente, i Cantoni stabiliscono quale essa sia fra le autorità costituite o da costituirsi.
 
@@ -11634,17 +11636,17 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 
 <sup>3</sup> La procedura avanti l’autorità competente è stabilita dai Cantoni.
 
-###### D. Atti pubblici
+#### D. Atti pubblici
 
-###### Art. 55
+##### Art. 55
 
 <sup>1</sup> I Cantoni possono stabilire per il loro territorio le norme relative alla celebrazione degli atti pubblici.
 
 <sup>2</sup> Stabiliscono pure le norme relative alla celebrazione degli atti pubblici in lingua straniera.
 
-###### E. Concessioni idrauliche
+#### E. Concessioni idrauliche
 
-###### Art. 56[^art_56-2]
+##### Art. 56[^art_56-2]
 
 Fino all’emanazione di una legge federale sulle concessioni di diritti d’acqua vale la disposizione seguente:
 
@@ -11652,15 +11654,15 @@ Le concessioni di acque pubbliche, in quanto siano date per almeno trent’anni 
 
 [^art_56-2]: Vedi ora l’art. 59 della LF del 22 dic. 1916 sulla utilizzazione delle forze idriche (RS 721.80).
 
-###### F. a H. ...
+#### F. a H. …
 
-###### Art. 57[^art_57-3]
+##### Art. 57[^art_57-3]
 
 [^art_57-3]: Abrogato dall’art. 53 cpv. 1 lett. b della LF dell’8 nov. 1934 su le banche e le casse di risparmio (RS 952.0).
 
-###### J. Modificazioni della legge <br>sull’esecuzione e sul fallimento
+#### J. Modificazioni della legge <br>sull’esecuzione e sul fallimento
 
-###### Art. 58[^art_58-1]
+##### Art. 58[^art_58-1]
 
 La legge federale dell’11 aprile 1889[^art_58-2] sulla esecuzione e sul fallimento rimarrà modificata come segue dall’entrata in vigore del presente codice:
 
@@ -11670,9 +11672,9 @@ La legge federale dell’11 aprile 1889[^art_58-2] sulla esecuzione e sul fallim
 [^art_58-2]: RS 281.1
 [^art_58-3]: Testo inserito nella L menzionata. Per il testo degli art. 132bis, 141 cpv. 3 e 258 cpv. 4 vedi RU 24 233 tit. fin. art. 60.
 
-###### K. Applicazione del diritto <br>svizzero e <br>straniero
+#### K. Applicazione del diritto <br>svizzero e <br>straniero
 
-###### Art. 59[^art_59-1]
+##### Art. 59[^art_59-1]
 
 <sup>1</sup> La legge federale del 25 giugno 1891[^art_59-2] sui rapporti di diritto civile dei domiciliati e dei dimoranti rimane in vigore per ciò che riguarda i rapporti giuridici degli svizzeri all’estero e degli stranieri nella Svizzera e per i casi di conflitto di leggi cantonali.
 
@@ -11686,9 +11688,9 @@ La legge federale dell’11 aprile 1889[^art_58-2] sulla esecuzione e sul fallim
 [^art_59-2]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1. RU 1988 1776 all. n. I lett. a]. Vedi ora la LF del 18 dic. 1987 sul diritto internazionale privato (RS 291).
 [^art_59-3]: Abrogato dal n. I 2 della LF del 5 ott. 1984 (RU 1986 122; FF 1979 II 1119).
 
-###### L. Abrogazione di leggi federali
+#### L. Abrogazione di leggi federali
 
-###### Art. 60[^art_60-1]
+##### Art. 60[^art_60-1]
 
 <sup>1</sup> Colla entrata in vigore di questa legge rimangono abrogate le disposizioni di diritto civile federale incompatibili colla medesima.
 
@@ -11707,9 +11709,9 @@ Il Codice federale delle obbligazioni del 14 giugno 1881[^art_60-4].
 [^art_60-3]: [RU 5 556]
 [^art_60-4]: [RU 5 577, 11 490; RS 221.229.1 art. 103 cpv. 1]
 
-###### M. Disposizioni finali
+#### M. Disposizioni finali
 
-###### Art. 61[^art_61-2]
+##### Art. 61[^art_61-2]
 
 <sup>1</sup> La presente legge entrerà in vigore col 1° gennaio 1912.
 
@@ -11717,21 +11719,21 @@ Il Codice federale delle obbligazioni del 14 giugno 1881[^art_60-4].
 
 [^art_61-2]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. del CO, in vigore dal 1° gen. 1912 (RS 220).
 
-### Testo delle disposizioni previgenti del titolo sesto[^testo_delle_disposizioni_previgenti_del_-1]
+## Testo delle disposizioni previgenti del titolo sesto[^testo_delle_disposizioni_previgenti_del_-1]
 
 [^testo_delle_disposizioni_previgenti_del_-1]: CS 2 3. Tuttora applicabile come diritto transitorio in quanto previsto dagli art. 9*a* e segg. del titolo finale (revisione del diritto matrimoniale, del 5 ott. 1984).
 
-#### Titolo sesto: Del regime dei beni fra i coniugi
+### Titolo sesto: Del regime dei beni fra i coniugi
 
-##### Capo primo: Disposizioni generali
+#### Capo primo: Disposizioni generali
 
-###### A. Regime <br>comune
+##### A. Regime <br>comune
 
 ###### Art. 178
 
 I coniugi sono sottoposti al regime dell’unione dei beni in quanto non abbiano altrimenti disposto per convenzione matrimoniale o non sia loro applicato il regime eccezionale.
 
-###### B. Regime <br>convenzionale
+##### B. Regime <br>convenzionale
 
 ###### I. Scelta del regime
 
@@ -11761,7 +11763,7 @@ I coniugi sono sottoposti al regime dell’unione dei beni in quanto non abbiano
 
 <sup>3</sup> La convenzione matrimoniale diventa opponibile ai terzi secondo le prescrizioni relative al registro dei beni matrimoniali.
 
-###### C. Regime <br>eccezionale
+##### C. Regime <br>eccezionale
 
 ###### I. Separazione legale
 
@@ -11819,7 +11821,7 @@ Il giudice ordina la separazione dei beni ad istanza di un creditore ove questi 
 
 <sup>3</sup> Il ripristino è comunicato d’officio, per la sua iscrizione, al registro dei beni matrimoniali.
 
-###### D. Cambiamento di regime
+##### D. Cambiamento di regime
 
 ###### I. Garanzie dei creditori
 
@@ -11841,7 +11843,7 @@ Il giudice ordina la separazione dei beni ad istanza di un creditore ove questi 
 
 <sup>3</sup> Il marito è obbligato, a richiesta della moglie, a fornire garanzia per i beni di questa che rimangono a sua disposizione durante la liquidazione.
 
-###### E. Beni riservati
+##### E. Beni riservati
 
 ###### I. Costituzione
 
@@ -11877,9 +11879,9 @@ Sono beni riservati per legge:
 
 Se un coniuge afferma che un oggetto è bene riservato deve fornirne la prova.
 
-##### Capo secondo: Dell’unione dei beni
+#### Capo secondo: Dell’unione dei beni
 
-###### A. Proprietà
+##### A. Proprietà
 
 ###### I. Sostanza <br>coniugale
 
@@ -11931,7 +11933,7 @@ Se un coniuge afferma che un oggetto è bene riservato deve fornirne la prova.
 
 Insieme con la stima, ed entro il termine di sei mesi dall’apporto della moglie, può essere convenuto, con le norme stabilite per le convenzioni matrimoniali, che il marito diventi proprietario dell’apporto medesimo e che il credito della moglie per il valore di stima rimanga invariato.
 
-###### B. Amministrazione, godimento e disposizione
+##### B. Amministrazione, godimento e disposizione
 
 ###### I. Amministrazione
 
@@ -11979,7 +11981,7 @@ La moglie dispone della sostanza coniugale nella misura in cui rappresenta l’u
 
 <sup>2</sup> Se il marito lo rifiuta, la moglie può ricorrere all’autorità tutoria.
 
-###### C. Garanzia degli apporti della moglie
+##### C. Garanzia degli apporti della moglie
 
 ###### Art. 205
 
@@ -11991,7 +11993,7 @@ La moglie dispone della sostanza coniugale nella misura in cui rappresenta l’u
 
 [^art_205-1]: RS 281.1
 
-###### D. Responsabilità
+##### D. Responsabilità
 
 ###### I. Del marito
 
@@ -12031,7 +12033,7 @@ Il marito è responsabile:
 
 <sup>2</sup> È riservata in ogni caso l’azione di indebito arricchimento.
 
-###### E. Compensi
+##### E. Compensi
 
 ###### I. Scadenza
 
@@ -12063,7 +12065,7 @@ Il marito è responsabile:
 
 [^art_211-1]: RS 281.1
 
-###### F. Scioglimento della unione dei beni
+##### F. Scioglimento della unione dei beni
 
 ###### I. Premorienza della moglie
 
@@ -12089,9 +12091,9 @@ Morendo il marito, la moglie ricupera i beni da lei apportati che si rinvenisser
 
 <sup>3</sup> Le convenzioni matrimoniali possono stabilire un altro modo di ripartire gli aumenti e le diminuzioni.
 
-##### Capo terzo: Della comunione di beni
+#### Capo terzo: Della comunione di beni
 
-###### A. Comunione universale
+##### A. Comunione universale
 
 ###### I. Beni <br>matrimoniali
 
@@ -12239,7 +12241,7 @@ Durante la comunione le procedure di esecuzione per debiti a carico dei beni com
 
 Il coniuge superstite può domandare che nella divisione i beni da esso apportati nella comunione gli sieno attribuiti imputandoli alla sua quota.
 
-###### B. Comunione prorogata
+##### B. Comunione prorogata
 
 ###### I. Condizioni
 
@@ -12322,7 +12324,7 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>3</sup> La liquidazione non può essere fatta intempestivamente.
 
-###### C. Comunione limitata
+##### C. Comunione limitata
 
 ###### I. Con separazione di beni
 
@@ -12362,9 +12364,9 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>3</sup> Le convenzioni matrimoniali possono stabilire un altro modo di ripartire gli aumenti e le diminuzioni.
 
-##### Capo quarto: Della separazione dei beni
+#### Capo quarto: Della separazione dei beni
 
-###### A. In genere
+##### A. In genere
 
 ###### Art. 241
 
@@ -12372,7 +12374,7 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>2</sup> Se è stabilita per convenzione matrimoniale, si riferisce pure all’intiera sostanza in quanto il contratto medesimo non contenga speciali eccezioni.
 
-###### B. Proprietà, amministrazione e godimento
+##### B. Proprietà, amministrazione e godimento
 
 ###### Art. 242
 
@@ -12382,7 +12384,7 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>3</sup> La rinuncia della moglie al diritto di riprendere in ogni tempo l’amministrazione della sua sostanza è nulla.
 
-###### C. Responsabilità pei debiti
+##### C. Responsabilità pei debiti
 
 ###### I. In genere
 
@@ -12402,13 +12404,13 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>2</sup> Sono riservate le disposizioni circa la dote.
 
-###### D. Rendite e guadagni
+##### D. Rendite e guadagni
 
 ###### Art. 245
 
 Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui lavoro provengono.
 
-###### E. Contribuzioni della moglie alle spese comuni
+##### E. Contribuzioni della moglie alle spese comuni
 
 ###### Art. 246
 
@@ -12418,7 +12420,7 @@ Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui la
 
 <sup>3</sup> Il marito non è tenuto a restituire i contributi della moglie.
 
-###### F. Dote
+##### F. Dote
 
 ###### Art. 247
 
@@ -12426,9 +12428,9 @@ Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui la
 
 <sup>2</sup> I beni così conferiti al marito soggiacciono alle norme dell’unione dei beni, salva convenzione contraria.
 
-##### Capo quinto: Del registro dei beni matrimoniali
+#### Capo quinto: Del registro dei beni matrimoniali
 
-###### A. Effetti
+##### A. Effetti
 
 ###### Art. 248
 
@@ -12436,7 +12438,7 @@ Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui la
 
 <sup>2</sup> Gli eredi del coniuge defunto non sono considerati come terzi.
 
-###### B. Iscrizione
+##### B. Iscrizione
 
 ###### I. Oggetto
 
@@ -12456,7 +12458,7 @@ Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui la
 
 <sup>3</sup> L’iscrizione nel registro del domicilio precedente perde i suoi effetti col decorso di tre mesi dal trasferimento del domicilio.
 
-###### C. Tenuta dei registri
+##### C. Tenuta dei registri
 
 ###### Art. 251
 
