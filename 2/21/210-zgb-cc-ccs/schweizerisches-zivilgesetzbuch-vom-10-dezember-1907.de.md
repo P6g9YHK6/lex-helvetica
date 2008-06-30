@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20080101/de"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20080701/de"
+version_date: "2008-07-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 1. Januar 2008)
+vom 10. Dezember 1907 (Stand am 1. Juli 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -153,7 +153,7 @@ Mündig ist, wer das 18. Lebensjahr vollendet hat.
 
 [^art_14-1]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169).
 
-###### c. ...
+###### c. …
 
 ###### Art. 15[^art_15-1]
 
@@ -282,7 +282,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 [^art_28-1]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
 
-##### 2. Klage
+###### 2. Klage
 
 ###### a. Im <br>Allgemeinen
 
@@ -321,7 +321,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 [^art_28b-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983 (AS 1984 778; BBl 1982 II 636). Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272). Fassung gemäss Ziff. I des BG vom 23. Juni 2006 (Schutz der Persönlichkeit gegen Gewalt, Drohungen oder Nachstellungen), in Kraft seit 1. Juli 2007 (AS 2007 137 139; BBl 2005 6871 6897).
 
-##### 3. Vorsorgliche Massnahmen
+###### 3. Vorsorgliche Massnahmen
 
 ###### a. Voraussetzungen
 
@@ -543,7 +543,7 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 ###### Art. 39
 
-<sup>1</sup> Zur Beurkundung des Personenstandes werden elektronische Regis-ter geführt.[^art_39-1]
+<sup>1</sup> Zur Beurkundung des Personenstandes werden elektronische Register geführt.[^art_39-1]
 
 <sup>2</sup> Zum Personenstand gehören insbesondere:
 
@@ -2193,7 +2193,7 @@ Der Ehevertrag muss öffentlich beurkundet und von den vertragschliessenden Pers
 
 <sup>3</sup> Ist ein Ehegatte dauernd urteilsunfähig, so kann sein gesetzlicher Vertreter auch aus diesem Grund die Anordnung der Gütertrennung verlangen.
 
-###### 2. ...
+###### 2. …
 
 ###### Art. 186[^art_186-1]
 
@@ -2255,7 +2255,7 @@ Tritt Gütertrennung ein, so gelten für die güterrechtliche Auseinandersetzung
 
 <sup>2</sup> Ist ein solches Vermögen auf einen Ehegatten übergegangen, so hat er die Schulden zu bezahlen, kann sich aber von dieser Haftung so weit befreien, als er nachweist, dass das empfangene Vermögen hiezu nicht ausreicht.
 
-###### E. ...
+###### E. …
 
 ###### Art. 194[^art_194-1]
 
@@ -2810,7 +2810,7 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 ###### B. Feststellung <br>und Anfechtung <br>des Kindesverhältnisses
 
-###### I. ...
+###### I. …
 
 ###### Art. 253[^art_253-1]
 
@@ -3410,7 +3410,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 <sup>1</sup> Das Kind kann gegen den Vater oder die Mutter oder gegen beide klagen auf Leistung des Unterhalts für die Zukunft und für ein Jahr vor Klageerhebung.
 
-2–3 ...[^art_279-2]
+2–3 …[^art_279-2]
 
 [^art_279-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 [^art_279-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
@@ -4608,7 +4608,7 @@ Fehlt einem Vermögen die nötige Verwaltung, so hat die Vormundschaftsbehörde 
 - 1. bei längerer Abwesenheit einer Person mit unbekanntem Aufenthalt;
 - 2. bei Unfähigkeit einer Person, die Verwaltung ihres Vermögens selbst zu besorgen oder einen Vertreter zu bestellen, falls nicht die Vormundschaft anzuordnen ist;
 - 3. bei Ungewissheit der Erbfolge und zur Wahrung der Interessen des Kindes vor der Geburt;
-- 4. ...[^art_393-1]
+- 4. …[^art_393-1]
 - 5. bei öffentlicher Sammlung von Geldern für wohltätige und andere dem öffentlichen Wohle dienende Zwecke, solange für die Verwaltung oder Verwendung nicht gesorgt ist.
 
 [^art_393-1]: Aufgehoben durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
@@ -4969,7 +4969,7 @@ Die Zustimmung der Vormundschaftsbehörde wird für folgende Fälle gefordert:
 - 10. Erklärung der Zahlungsunfähigkeit;
 - 11. Versicherungsverträge auf das Leben des Bevormundeten;
 - 12. Verträge über die berufliche Ausbildung des Bevormundeten;
-- 13. ...[^art_421-1]
+- 13. …[^art_421-1]
 - 14. Verlegung des Wohnsitzes des Bevormundeten.
 
 [^art_421-1]: Aufgehoben durch Ziff. II des BG vom 6. Okt. 1978 (AS 1980 31; BBl 1977 III 1).
@@ -4985,7 +4985,7 @@ Die Zustimmung der Aufsichtsbehörde wird, nachdem die Beschlussfassung der Vorm
 - 3. Übernahme oder Liquidation eines Geschäftes, Eintritt in eine Gesellschaft mit persönlicher Haftung oder erheblicher Kapitalbeteiligung;
 - 4. Leibgedings-, Leibrenten- und Verpfründungsverträge;
 - 5. Annahme oder Ausschlagung einer Erbschaft und Abschluss eines Erbvertrages;
-- 6. ...[^art_422-2]
+- 6. …[^art_422-2]
 - 7. Verträge zwischen Mündel und Vormund.
 
 [^art_422-1]: Fassung gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
@@ -5367,7 +5367,7 @@ Mit dem Stamm der Grosseltern hört die Erbberechtigung der Verwandten auf.
 
 [^art_463-1]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191)
 
-##### C. ...
+##### C. …
 
 ###### Art. 465[^art_465-1]
 
@@ -5434,7 +5434,7 @@ Der Pflichtteil beträgt:
 [^art_471-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
 [^art_471-2]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231).
 
-###### III. ...
+###### III. …
 
 ###### Art. 472[^art_472-1]
 
@@ -6308,7 +6308,7 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 <sup>3</sup> Der Erwerb der eingesetzten Erben wird auf den Zeitpunkt der Eröffnung des Erbganges zurückbezogen, und es haben die gesetzlichen Erben ihnen die Erbschaft nach den Besitzesregeln herauszugeben.
 
-###### II. ...
+###### II. …
 
 ###### Art. 561[^art_561-1]
 
@@ -7349,7 +7349,7 @@ Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewer
 
 <sup>3</sup> Die Zugehörigkeit eines Grundstücks zu einem solchen Gebiet ist in geeigneter Weise den Beteiligten mitzuteilen und im Grundbuch anzumerken.
 
-[^art_660a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_660a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
 ###### c. Neufestsetzung <br>der Grenze
 
@@ -7359,7 +7359,7 @@ Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewer
 
 <sup>2</sup> Ein Mehr- oder Minderwert ist auszugleichen.
 
-[^art_660b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_660b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
 ###### 5. Ersitzung
 
@@ -7439,7 +7439,7 @@ Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitz
 
 <sup>3</sup> Die Vermutung gilt nicht für die vom Kanton bezeichneten Gebiete mit Bodenverschiebungen.[^art_668-1]
 
-[^art_668-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_668-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
 ###### 2. Abgrenzungspflicht
 
@@ -7562,7 +7562,7 @@ Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreite
 
 <sup>3</sup> Gesetzliche Vorkaufsrechte können weder vererbt noch abgetreten werden. Sie gehen den vertraglichen Vorkaufsrechten vor.
 
-[^art_681-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_681-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
 ###### 2. Ausübung
 
@@ -7574,7 +7574,7 @@ Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreite
 
 <sup>3</sup> Der Vorkaufsberechtigte kann seinen Anspruch innerhalb dieser Fristen gegenüber jedem Eigentümer des Grundstücks geltend machen.
 
-[^art_681a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_681a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
 ###### 3. Abänderung, <br>Verzicht
 
@@ -7584,7 +7584,7 @@ Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreite
 
 <sup>2</sup> Nach Eintritt des Vorkaufsfalls kann der Berechtigte schriftlich auf die Ausübung eines gesetzlichen Vorkaufsrechts verzichten.
 
-[^art_681b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_681b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
 ###### 4. Im Miteigentums- und im Baurechtsverhältnis
 
@@ -7594,11 +7594,11 @@ Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreite
 
 <sup>2</sup> Ein Vorkaufsrecht gegenüber jedem Erwerber haben auch der Eigentümer eines Grundstückes, das mit einem selbständigen und dauernden Baurecht belastet ist, an diesem Recht und der Inhaber dieses Rechts am belasteten Grundstück, soweit dieses durch die Ausübung seines Rechtes in Anspruch genommen wird.
 
-3...[^art_682-3]
+3…[^art_682-3]
 
 [^art_682-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
-[^art_682-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-[^art_682-3]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953).
+[^art_682-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_682-3]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953).
 
 ###### 5. Vorkaufsrecht an landwirtschaftlichen <br>Gewerben und Grundstücken
 
@@ -7611,7 +7611,7 @@ Für die Vorkaufsrechte an landwirtschaftlichen Gewerben und Grundstücken gilt 
 
 ###### Art. 683[^art_683-1]
 
-[^art_683-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953).
+[^art_683-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953).
 
 ###### III. Nachbarrecht
 
@@ -7792,7 +7792,7 @@ Dem Bunde, den Kantonen und den Gemeinden bleibt es vorbehalten, Beschränkungen
 <sup>3</sup> Die kantonale Gesetzgebung kann die Durchführung solcher Bodenverbesserungen noch weiter erleichtern und die entsprechenden Vorschriften auf Baugebiete und Gebiete mit dauernden Bodenverschiebungen anwendbar erklären.[^art_703-2]
 
 [^art_703-1]: Fassung gemäss Art. 121 des Landwirtschaftsgesetzes, in Kraft seit 1. Jan. 1954 [AS 1953 1073].
-[^art_703-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_703-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
 ###### C. Rechte <br>an Quellen <br>und Brunnen
 
@@ -8447,7 +8447,7 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 <sup>2</sup> Für den Erwerb bei beweglichen Sachen und bei Grundstücken sowie für die Eintragung gelten, soweit es nicht anders geordnet ist, die Bestimmungen über das Eigentum.
 
-###### 2. ...
+###### 2. …
 
 ###### Art. 747[^art_747-1]
 
@@ -9589,7 +9589,7 @@ Schuldbrief und Gült dürfen weder Bedingung noch Gegenleistung enthalten.
 
 <sup>3</sup> Sie dürfen dem Gläubiger oder seinem Beauftragten nur mit ausdrücklicher Einwilligung des Schuldners und des Eigentümers des belasteten Grundstückes ausgehändigt werden.
 
-[^art_857-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_857-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
 ###### c. Form des <br>Pfandtitels
 
@@ -10449,13 +10449,16 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 [^art_949a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953). Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
 
-###### 5. Grundbuchpläne
+###### 5. Amtliche <br>Vermessung
 
-###### Art. 950
+###### Art. 950[^art_950-1]
 
-<sup>1</sup> Die Aufnahme und Beschreibung der einzelnen Grundstücke im Grundbuch erfolgt auf Grund eines Planes, der in der Regel auf einer amtlichen Vermessung beruht.
+<sup>1</sup> Die Aufnahme und Beschreibung der einzelnen Grundstücke im Grundbuch erfolgt auf der Grundlage der amtlichen Vermessung, namentlich eines Plans für das Grundbuch.
 
-<sup>2</sup> Der Bundesrat bestimmt, nach welchen Grundsätzen die Pläne anzulegen sind.
+<sup>2</sup> Das Geoinformationsgesetz vom 5. Oktober 2007[^art_950-2] regelt die qualitativen und technischen Anforderungen an die amtliche Vermessung.
+
+[^art_950-1]: Fassung gemäss Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, in Kraft seit 1. Juli 2008 (SR 510.62).
+[^art_950-2]: SR 510.62
 
 ###### II. Grundbuchführung
 
@@ -11463,22 +11466,20 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 ###### Art. 38
 
-<sup>1</sup> Der Bundesrat wird nach Verständigung mit den Kantonen den allgemeinen Plan über die Anlegung des Grundbuches und die Vermessung festsetzen.
+<sup>1</sup> Der Bundesrat legt nach Anhörung der Kantone die Einführungsplanung für das Grundbuch fest. Er kann diese Zuständigkeit an das zuständige Departement oder Amt übertragen.[^art_38-2]
 
-<sup>2</sup> Die bereits vorhandenen grundbuchlichen Einrichtungen und Vermessungswerke sollen, soweit möglich, als Bestandteile der neuen Grundbuchordnung beibehalten werden.
+<sup>2</sup> …[^art_38-3]
 
-###### 2. Amtliche Vermessung <br>a. Finanzierung
+[^art_38-2]: Fassung gemäss Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, in Kraft seit 1. Juli 2008 (SR 510.62).
+[^art_38-3]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (SR 510.62).
+
+###### 2. Amtliche Vermessung <br>a. …
 
 ###### Art. 39[^art_39-2]
 
-<sup>1</sup> Bund und Kantone finanzieren die amtliche Vermessung gemeinsam.
+…
 
-<sup>2</sup> Die Bundesversammlung regelt die Einzelheiten in einer Verordnung. Diese bildet die Grundlage für die in Programmvereinbarungen festgelegten Globalbeiträge des Bundes.
-
-<sup>3</sup> Kosten von Vermessungen, die nach der Fassung dieses Artikels vom 10. Dezember 1907[^art_39-3] bewilligt wurden, werden nach bisherigem Recht getragen.
-
-[^art_39-2]: Fassung gemäss Ziff. II 1 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-[^art_39-3]: BS 2 3
+[^art_39-2]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (SR 510.62)
 
 ###### b. Verhältnis <br>zum Grundbuch
 
@@ -11492,17 +11493,15 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 ###### Art. 41
 
-<sup>1</sup> In Bezug auf die Zeit der Vermessung ist auf die Verhältnisse der Kantone und auf das Interesse der verschiedenen Gebiete angemessene Rücksicht zu nehmen.
+<sup>1</sup> …[^art_41-1]
 
 <sup>2</sup> Die Vermessung und die Einführung des Grundbuches kann für die einzelnen Bezirke eines Kantons nacheinander erfolgen.
 
-###### d. Art der <br>Vermessung
+[^art_41-1]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Oktober 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (SR 510.62).
 
-###### Art. 42
+###### Art. 42[^art_42-1]
 
-<sup>1</sup> Der Bundesrat hat die Art der Vermessung nach Anhörung der Kantone für die einzelnen Gebiete festzustellen.
-
-<sup>2</sup> Über Gebiete, für die eine genauere Vermessung nicht erforderlich ist, wie Wälder und Weiden von beträchtlicher Ausdehnung, soll eine vereinfachte Planaufnahme angeordnet werden.
+[^art_42-1]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Oktober 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (SR 510.62).
 
 ###### 3. Eintragung <br>der dinglichen Rechte
 
@@ -12453,7 +12452,7 @@ E. Ersatzverfügung Art. 487
 
 G. Stiftungen Art. 493
 
-I.bis Landwirtschaftliches Inventar Art. 613a
+Art. 616
 
 C. Kauf auf Rückkauf Art. 914
 

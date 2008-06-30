@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20080101/fr"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20080701/fr"
+version_date: "2008-07-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er janvier 2008)
+du 10 décembre 1907 (Etat le 1er juillet 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -152,7 +152,7 @@ La majorité est fixée à 18 ans révolus.
 
 [^art_14-1]: Nouvelle teneur selon le ch. I 1de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 1126 1132; FF 1993 I 1093).
 
-###### c. ...
+###### c. …
 
 ###### Art. 15[^art_15-1]
 
@@ -712,7 +712,7 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 - 3. les communications et l’établissement d’extraits des registres.[^art_48-3]
 
 [^art_48-1]: RS 831.10; FF 2006 5505
-[^art_48-2]: Nouvelle teneur selon le ch. 2 de l'annexe à la loi du 23 juin 2006 sur l'harmonisation de registres, en vigueur depuis le 1er janv. 2008 (RS 431.02).
+[^art_48-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 23 juin 2006 sur l’harmonisation de registres, en vigueur depuis le 1er janv. 2008 (RS 431.02).
 [^art_48-3]: Introduit par le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
 
 ###### II. Droit cantonal
@@ -2189,7 +2189,7 @@ Le contrat de mariage est reçu en la forme authentique et il est signé par les
 
 <sup>3</sup> Lorsqu’un époux est incapable de discernement de manière durable, son représentant légal peut demander que la séparation de biens soit prononcée pour ce motif également.
 
-###### 2. ...
+###### 2. …
 
 ###### Art. 186[^art_186-1]
 
@@ -2251,7 +2251,7 @@ Les époux procèdent à la liquidation consécutive à la séparation de biens 
 
 <sup>2</sup> L’époux auquel ces biens ont passé est personnellement tenu de payer lesdits créanciers, mais il peut se libérer de sa responsabilité dans la mesure où il établit que les biens reçus ne suffisent pas.
 
-###### E. ...
+###### E. …
 
 ###### Art. 194[^art_194-1]
 
@@ -2806,7 +2806,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 ###### B. Constatation et contestation de la filiation
 
-###### I. ...
+###### I. …
 
 ###### Art. 253[^art_253-1]
 
@@ -3405,7 +3405,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>1</sup> L’enfant peut agir contre son père et sa mère, ou contre les deux ensemble, afin de leur réclamer l’entretien pour l’avenir et pour l’année qui précède l’ouverture de l’action.
 
-<sup>2</sup> et 3 ...[^art_279-2]
+<sup>2</sup> et 3 …[^art_279-2]
 
 [^art_279-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 [^art_279-2]: Abrogés par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
@@ -4607,7 +4607,7 @@ L’autorité tutélaire est tenue de pourvoir à la gestion des biens dont le s
 - 1. lorsqu’un individu est absent depuis longtemps et que sa résidence est inconnue;
 - 2. lorsqu’un individu est incapable de gérer lui-même ses biens ou de choisir un mandataire, sans qu’il y ait lieu cependant de lui nommer un tuteur;
 - 3. lorsque des droits de succession sont incertains ou qu’il importe de sauvegarder les intérêts d’un enfant conçu;
-- 4. ...[^art_393-1]
+- 4. …[^art_393-1]
 - 5. lorsqu’il n’est pas pourvu à la gestion ou à l’emploi de fonds recueillis publiquement pour une œuvre de bienfaisance ou d’utilité générale.
 
 [^art_393-1]: Abrogé par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
@@ -4968,7 +4968,7 @@ Le consentement de l’autorité tutélaire est nécessaire:
 - 10. pour faire une déclaration d’insolvabilité;
 - 11. pour contracter une assurance sur la vie du pupille;
 - 12. pour passer un contrat d’apprentissage;
-- 13. ...[^art_421-1]
+- 13. …[^art_421-1]
 - 14. pour constituer un nouveau domicile au pupille.
 
 [^art_421-1]: Abrogé par le ch. II de la LF du 6 oct. 1978 (RO 1980 31; FF 1977 III 1).
@@ -4984,7 +4984,7 @@ Le consentement de l’autorité de surveillance, après décision préalable de
 - 3. pour acquérir ou liquider une entreprise et pour entrer dans une société engageant la responsabilité personnelle du pupille ou un capital important;
 - 4. pour passer des contrats dont l’objet est une pension, une rente viagère ou l’entretien viager;
 - 5. pour accepter ou répudier une hérédité et pour conclure un pacte successoral;
-- 6. ...[^art_422-1]
+- 6. …[^art_422-1]
 - 7. pour valider les contrats passés entre tuteur et pupille.
 
 [^art_422-1]: Abrogé par le ch. I 4 de la LF du 26 juin 1998 (RO 1999 1118; FF 1996 I 1).
@@ -5368,7 +5368,7 @@ Le conjoint ou le partenaire enregistré survivant a droit:[^art_462-2]
 
 [^art_463-1]: Abrogés par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122; FF 1979 II 1179).
 
-##### C. ...
+##### C. …
 
 ###### Art. 465[^art_465-1]
 
@@ -5435,7 +5435,7 @@ La réserve est:
 [^art_471-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
 [^art_471-2]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
-###### III. ...
+###### III. …
 
 ###### Art. 472[^art_472-1]
 
@@ -6306,7 +6306,7 @@ Les scellés sont apposés dans les cas prévus par la législation cantonale.
 
 <sup>3</sup> L’effet de l’acquisition par les héritiers institués remonte au jour du décès du disposant et les héritiers légaux sont tenus de leur rendre la succession selon les règles applicables au possesseur.
 
-###### II ...
+###### II …
 
 ###### Art. 561[^art_561-1]
 
@@ -8443,7 +8443,7 @@ Les droits de passage, tels que le passage à pied ou à char, ou en saison mort
 
 <sup>2</sup> Les règles concernant la propriété sont applicables, sauf dispositions contraires, à l’acquisition de l’usufruit tant mobilier qu’immobilier et à l’inscription.
 
-###### 2. ...
+###### 2. …
 
 ###### Art. 747[^art_747-1]
 
@@ -10449,13 +10449,16 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 [^art_949a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404 1409; FF 1988 III 889). Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 
-###### 5. Plan
+###### 5. Mensuration officielle
 
-###### Art. 950
+###### Art. 950[^art_950-1]
 
-<sup>1</sup> L’immatriculation et la description de chaque immeuble au registre foncier s’opèrent d’après un plan dressé, dans la règle, sur la base d’une mensuration officielle.
+<sup>1</sup> L’immatriculation et la description de chaque immeuble dans le registre foncier s’effectuent sur la base de la mensuration officielle, notamment d’un plan du registre foncier.
 
-<sup>2</sup> Le Conseil fédéral décide d’après quels principes le levé de ces plans aura lieu.
+<sup>2</sup> La loi fédérale du 5 octobre 2007 sur la géoinformation[^art_950-2] fixe les exigences qualitatives et techniques applicables à la mensuration officielle.
+
+[^art_950-1]: Nouvelle teneur selon le ch. II de l’annexe à la loi du 5 oct. 2007 sur la géoinformation, en vigueur depuis le 1er juillet 2008 (RS 510.62).
+[^art_950-2]: RS 510.62
 
 ###### II. Tenue du registre foncier
 
@@ -11461,22 +11464,18 @@ La possession est régie par le présent code dès l’entrée en vigueur de cel
 
 ###### Art. 38
 
-<sup>1</sup> Le Conseil fédéral, après entente avec les cantons, dresse un plan général pour l’établissement du registre foncier et la mensuration du sol.
+<sup>1</sup> Le Conseil fédéral fixe le calendrier de l’introduction du registre foncier après consultation des cantons. Il peut déléguer cette compétence au département ou à l’office compétent.[^art_38-2]
 
-<sup>2</sup> Les registres et les plans cadastraux existants seront conservés dans la mesure du possible comme parties intégrantes du nouveau registre foncier.
+<sup>2</sup> …[^art_38-3]
 
-###### 2. Mensuration officielle <br>a. Financement
+[^art_38-2]: Nouvelle teneur selon le ch. II de l’annexe à la loi du 5 oct. 2007 sur la géoinformation, en vigueur depuis le 1er juillet 2008 (RS 510.62).
+[^art_38-3]: Abrogé par le ch. II de l’annexe à la loi du 5 oct. 2007 sur la géoinformation, avec effet au 1er juillet 2008 (RS 510.62).
+
+###### 2. Mensuration officielle <br>a. …
 
 ###### Art. 39[^art_39-2]
 
-<sup>1</sup> La Confédération et les cantons assument en commun le financement de la mensuration officielle.
-
-<sup>2</sup> L’Assemblée fédérale règle les modalités dans une ordonnance. Celle-ci sert de base aux contributions globales de la Confédération fixées dans les conventions-programmes.
-
-<sup>3</sup> Les frais des travaux de mensuration qui ont été approuvés en vertu de la version du 10 décembre 1907[^art_39-3] du présent article sont pris en charge conformément à l’ancien droit.
-
-[^art_39-2]: Nouvelle teneur selon le ch. II 1 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartititon des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-[^art_39-3]: RS 2 3
+[^art_39-2]: Abrogé par le ch. II de l’annexe à la loi du 5 oct. 2007 sur la géoinformation, avec effet au 1er juillet 2008 (RS 510.62).
 
 ###### b. Introduction du registre <br>foncier avant la mensuration
 
@@ -11492,17 +11491,15 @@ La possession est régie par le présent code dès l’entrée en vigueur de cel
 
 ###### Art. 41
 
-<sup>1</sup> Le temps consacré à la mensuration du sol sera déterminé en tenant équitablement compte des conditions spéciales dans lesquelles se trouvent les cantons et des intérêts des diverses régions.
+<sup>1</sup> …[^art_41-1]
 
 <sup>2</sup> La mensuration du sol et l’introduction du registre foncier pourront avoir lieu successivement dans les différentes parties du canton.
 
-###### d. Mode de la mensuration
+[^art_41-1]: Abrogé par le ch. II de l’annexe à la loi du 5 oct. 2007 sur la géoinformation, avec effet au 1er juillet 2008 (RS 510.62).
 
-###### Art. 42
+###### Art. 42[^art_42-1]
 
-<sup>1</sup> Le Conseil fédéral, après entente avec les cantons, arrête le mode de la mensuration pour les diverses espèces de terrains.
-
-<sup>2</sup> Un levé de plans sommaire peut être déclaré suffisant s’il s’agit de terrains pour lesquels une mensuration plus exacte n’est pas jugée nécessaire (forêts et pâturages d’une étendue considérable).
+[^art_42-1]: Abrogé par le ch. II de l’annexe à la loi du 5 oct. 2007 sur la géoinformation, avec effet au 1er juillet 2008 (RS 510.62).
 
 ###### 3. Inscription des droits réels
 
@@ -11636,7 +11633,7 @@ Les concessions octroyées sur des eaux publiques pour trente ans au moins ou po
 
 [^art_56-2]: Voir actuellement l’art. 59 de la LF du 22 déc. 1916 sur l’utilisation des forces hydrauliques (RS 721.80).
 
-#### F. à H. ...
+#### F. à H. …
 
 ##### Art. 57[^art_57-2]
 
