@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20080601/fr"
-version_date: "2008-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20080801/fr"
+version_date: "2008-08-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er juin 2008)
+du 21 décembre 1937 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -694,9 +694,13 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 
 <sup>4</sup> Si l’auteur a commis une infraction au sens de l’art. 64, al. 1, l’expertise doit être réalisée par un expert qui n’a pas traité l’auteur ni ne s’en est occupé d’une quelconque manière.
 
+<sup>4bis</sup> Si l’internement à vie au sens de l’art. 64, al. 1bis, est envisagé, le juge prend sa décision en se fondant sur les expertises réalisées par au moins deux experts indépendants l’un de l’autre et expérimentés qui n’ont pas traité l’auteur ni ne s’en sont occupés d’une quelconque manière.[^art_56-1]
+
 <sup>5</sup> En règle générale, le juge n’ordonne une mesure que si un établissement approprié est à disposition.
 
 <sup>6</sup> Une mesure dont les conditions ne sont plus remplies doit être levée.
+
+[^art_56-1]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964; FF 2006 869).
 
 ###### Concours entre plusieurs <br>mesures
 
@@ -915,21 +919,29 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 - a. en raison des caractéristiques de la personnalité de l’auteur, des circonstances dans lesquelles il a commis l’infraction et de son vécu, il est sérieusement à craindre qu’il ne commette d’autres infractions du même genre, ou
 - b. en raison d’un grave trouble mental chronique ou récurrent en relation avec l’infraction, il est sérieusement à craindre que l’auteur ne commette d’autres infractions du même genre et que la mesure prévue à l’art. 59 semble vouée à l’échec.
 
-<sup>2</sup> L’exécution d’une peine privative de liberté précède l’internement. Les dispositions relatives à la libération conditionnelle de la peine privative de liberté (art. 86 à 88) ne sont pas applicables.[^art_64-2]
+<sup>1bis</sup> Le juge ordonne l’internement à vie si l’auteur a commis un assassinat, un meurtre, une lésion corporelle grave, un viol, un brigandage, une contrainte sexuelle, une séquestration, un enlèvement ou une prise d’otage, s’il s’est livré à la traite d’êtres humains, a participé à un génocide ou a commis une infraction contre le droit des gens en cas de conflit armé au sens des art. 108 à 113 du code pénal militaire du 21 mars 2003[^art_64-2] et que les conditions suivantes sont remplies:
 
-<sup>3</sup> Si, pendant l’exécution de la peine privative de liberté, il est à prévoir que l’auteur se conduira correctement en liberté, le juge fixe la libération conditionnelle de la peine privative de liberté au plus tôt au jour où l’auteur a exécuté deux tiers de sa peine privative de liberté ou quinze ans en cas de condamnation à vie. Le juge qui a prononcé l’internement est compétent. Au demeurant, l’art. 64*a* est applicable.[^art_64-3]
+- a. en commettant le crime, l’auteur a porté ou voulu porter une atteinte particulièrement grave à l’intégrité physique, psychique ou sexuelle d’autrui;
+- b. il est hautement probable que l’auteur commette à nouveau un de ces crimes;
+- c. l’auteur est qualifié de durablement non amendable, dans la mesure où la thérapie semble, à longue échéance, vouée à l’échec.[^art_64-3]
+
+<sup>2</sup> L’exécution d’une peine privative de liberté précède l’internement. Les dispositions relatives à la libération conditionnelle de la peine privative de liberté (art. 86 à 88) ne sont pas applicables.[^art_64-4]
+
+<sup>3</sup> Si, pendant l’exécution de la peine privative de liberté, il est à prévoir que l’auteur se conduira correctement en liberté, le juge fixe la libération conditionnelle de la peine privative de liberté au plus tôt au jour où l’auteur a exécuté deux tiers de sa peine privative de liberté ou quinze ans en cas de condamnation à vie. Le juge qui a prononcé l’internement est compétent. Au demeurant, l’art. 64*a* est applicable.[^art_64-5]
 
 <sup>4</sup> L’internement est exécuté dans un établissement d’exécution des mesures ou dans un établissement prévu à l’art. 76, al. 2. La sécurité publique doit être garantie. L’auteur est soumis, si besoin est, à une prise en charge psychiatrique.
 
 [^art_64-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
-[^art_64-2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
-[^art_64-3]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
+[^art_64-2]: RS 321.0
+[^art_64-3]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964; FF 2006 869).
+[^art_64-4]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
+[^art_64-5]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
 
 ###### Levée et <br>libération
 
 ###### Art. 64*a*
 
-<sup>1</sup> L’auteur est libéré conditionnellement dès qu’il est à prévoir qu’il se conduira correctement en liberté. Le délai d’épreuve est de deux à cinq ans. Une assistance de probation peut être ordonnée et des règles de conduite peuvent lui être imposées pour la durée de la mise à l’épreuve.
+<sup>1</sup> L’auteur est libéré conditionnellement de l’internement au sens de l’art. 64, al. 1, dès qu’il est à prévoir qu’il se conduira correctement en liberté.[^art_64a-1] Le délai d’épreuve est de deux à cinq ans. Une assistance de probation peut être ordonnée et des règles de conduite peuvent lui être imposées pour la durée de la mise à l’épreuve.
 
 <sup>2</sup> Si, à l’expiration du délai d’épreuve, la poursuite de l’assistance de probation ou des règles de conduite paraît nécessaire pour prévenir d’autres infractions prévues à l’art. 64, al. 1, le juge peut prolonger le délai d’épreuve de deux à cinq ans à chaque fois, à la requête de l’autorité d’exécution.
 
@@ -938,6 +950,8 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 <sup>4</sup> L’art. 95, al. 3 à 5, est applicable si la personne libérée conditionnellement se soustrait à l’assistance de probation ou viole les règles de conduite.
 
 <sup>5</sup> La personne libérée conditionnellement est libérée définitivement si elle a subi la mise à l’épreuve avec succès.
+
+[^art_64a-1]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964; FF 2006 869).
 
 ###### Examen de la <br>libération
 
@@ -958,15 +972,34 @@ d. l’audition de l’auteur.
 
 [^art_64b-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
 
+###### Examen de la libération de l’internement à vie et libération conditionnelle
+
+###### Art. 64*c*[^art_64c-1]
+
+<sup>1</sup> En cas d’internement à vie au sens de l’art. 64, al. 1bis, l’autorité compétente examine, d’office ou sur demande, si de nouvelles connaissances scientifiques pourraient permettre de traiter l’auteur de manière qu’il ne représente plus de danger pour la collectivité. Elle prend sa décision en se fondant sur le rapport de la commission fédérale chargée de juger les possibilités de traiter les personnes internées à vie.
+
+<sup>2</sup> Si l’autorité compétente conclut que l’auteur peut être traité, elle lui propose un traitement. Celui-ci a lieu dans un établissement fermé. Les dispositions sur l’exécution de l’internement à vie sont applicables jusqu’à la levée de la mesure d’internement à vie au sens de l’al. 3.
+
+<sup>3</sup> Lorsque le traitement a permis de diminuer notablement la dangerosité de l’auteur et peut être encore réduite au point qu’il ne présente plus de danger pour la collectivité, le juge lève l’internement à vie et ordonne une mesure thérapeutique institutionnelle au sens des art. 59 à 61 dans un établissement fermé.
+
+<sup>4</sup> Le juge peut libérer conditionnellement de l’internement à vie l’auteur, qui, à cause de son âge, d’une maladie grave ou pour une autre raison, ne représente plus de danger pour la collectivité. La libération conditionnelle est régie par l’art. 64*a*.
+
+<sup>5</sup> Le juge qui a ordonné l’internement à vie est compétent pour la levée de l’internement à vie et pour la libération conditionnelle. Il prend sa décision en se fondant sur les expertises réalisées par au moins deux experts indépendants l’un de l’autre et expérimentés qui n’ont pas traité l’auteur ni ne s’en sont occupés d’une quelconque manière.
+
+<sup>6</sup> Les al. 1 et 2 sont également applicables pendant l’exécution de la peine privative de liberté qui précède l’internement à vie. La levée de l’internement à vie en vertu de l’al. 3 a lieu au plus tôt lorsque l’auteur a purgé deux tiers de sa peine ou 15 ans de la peine en cas de condamnation à vie.
+
+[^art_64c-1]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964; FF 2006 869).
+
 ###### 5. Changement de sanction
 
 ###### Art. 65
 
-<sup>1</sup> Si, avant ou pendant l’exécution d’une peine privative de liberté ou d’un internement, le condamné réunit les conditions d’une mesure thérapeutique institutionnelle prévues aux art. 59 à 61, le juge peut ordonner cette mesure ultérieurement. Le juge compétent est celui qui a prononcé la peine ou ordonné l’internement. L’exécution du solde de la peine est suspendue.
+<sup>1</sup> Si, avant ou pendant l’exécution d’une peine privative de liberté ou d’un internement au sens de l’art. 64, al. 1, le condamné réunit les conditions d’une mesure thérapeutique institutionnelle prévues aux art. 59 à 61, le juge peut ordonner cette mesure ultérieurement.[^art_65-1] Le juge compétent est celui qui a prononcé la peine ou ordonné l’internement. L’exécution du solde de la peine est suspendue.
 
-<sup>2</sup> Si, pendant l’exécution de la peine privative de liberté, des faits ou des moyens de preuve nouveaux permettent d’établir qu’un condamné remplit les conditions de l’internement et que ces conditions étaient déjà remplies au moment du jugement sans que le juge ait pu en avoir connaissance, le juge peut ordonner l’internement ultérieurement. La compétence et la procédure sont déterminées par les règles sur la révision.[^art_65-1]
+<sup>2</sup> Si, pendant l’exécution de la peine privative de liberté, des faits ou des moyens de preuve nouveaux permettent d’établir qu’un condamné remplit les conditions de l’internement et que ces conditions étaient déjà remplies au moment du jugement sans que le juge ait pu en avoir connaissance, le juge peut ordonner l’internement ultérieurement. La compétence et la procédure sont déterminées par les règles sur la révision.[^art_65-2]
 
-[^art_65-1]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
+[^art_65-1]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964; FF 2006 869).
+[^art_65-2]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
 
 ##### Section 2 Autres mesures
 
@@ -1224,9 +1257,12 @@ Le détenu doit, autant que possible, pouvoir acquérir une formation et un perf
 
 <sup>6</sup> Des congés d’une longueur appropriée sont accordés au détenu pour lui permettre d’entretenir des relations avec le monde extérieur, de préparer sa libération ou pour des motifs particuliers, pour autant que son comportement pendant l’exécution de la peine ne s’y oppose pas et qu’il n’y ait pas lieu de craindre qu’il ne s’enfuie ou ne commette d’autres infractions.
 
-<sup>7</sup> Sont réservés l’art. 36 de la Convention de Vienne du 24 avril 1963 sur les relations consulaires[^art_84-1] et les autres règles du droit international public liant la Suisse en matière de visite et de correspondance.
+<sup>6bis</sup> Aucun congé ou autre allégement dans l’exécution n’est accordé aux personnes internées à vie pendant l’exécution de la peine qui précède l’internement.[^art_84-1]
 
-[^art_84-1]: RS 0.191.02
+<sup>7</sup> Sont réservés l’art. 36 de la Convention de Vienne du 24 avril 1963 sur les relations consulaires[^art_84-2] et les autres règles du droit international public liant la Suisse en matière de visite et de correspondance.
+
+[^art_84-1]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964; FF 2006 869).
+[^art_84-2]: RS 0.191.02
 
 ###### Contrôles et inspections
 
@@ -1306,10 +1342,13 @@ Si la mise à l’épreuve est subie avec succès, la libération est définitiv
 
 <sup>4bis</sup> L’art. 75*a* est applicable par analogie au placement dans un établissement ouvert et à l’octroi d’allégements dans l’exécution.[^art_90-2]
 
+<sup>4ter</sup> Aucun congé ou autre allégement dans l’exécution n’est accordé durant l’internement à vie.[^art_90-3]
+
 <sup>5</sup> L’art. 85 sur les contrôles et les inspections est applicable par analogie.
 
 [^art_90-1]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
 [^art_90-2]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
+[^art_90-3]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964; FF 2006 869).
 
 ##### 4. Dispositions communes.
 
@@ -2048,7 +2087,7 @@ sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus
 
 ###### Art. 151
 
-Celui qui, sans dessein d’enrichissement, aura astucieusement induit en erreur une personne par des affirmations fallacieuses ou par la dissimulation de faits vrais ou l’aura astucieusement confortée dans son erreur et l’aura ainsi déterminée à des actes préjudiciables à ses intérêts pécuniaires ou à ceux d’un tiers sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+Celui qui, sans dessein d’enrichissement, aura astucieusement induit en erreur une personne par des affirmations fallacieuses ou par la dissimulation de faits vrais ou l’aura astucieusement confortée dans son <br> <br>erreur et l’aura ainsi déterminée à des actes préjudiciables à ses intérêts pécuniaires ou à ceux d’un tiers sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 ##### Faux renseignements sur des entreprises commerciales
 
@@ -4385,7 +4424,7 @@ sera, sur plainte du locataire, puni d’une amende.
 
 ##### Art. 326ter[^art_326ter-1]
 
-Celui qui, pour désigner une succursale ou un sujet inscrits au registre du commerce, utilise une dénomination non conforme à cette inscription et de nature à enduire en erreur,
+Celui qui, pour désigner une succursale ou un sujet inscrits au registre du commerce, utilise une dénomination non conforme à cette inscription et de nature à induire en erreur,
 
 celui qui, pour désigner une succursale ou un sujet non inscrits au registre du commerce, utilise une dénomination trompeuse,
 
@@ -5301,6 +5340,21 @@ Une fois passée en force, toute décision rendue en vertu des législations pé
 
 <sup>3</sup> Les cantons édictent des dispositions afin de préciser les modalités de la participation du condamné aux frais.
 
+## Titre 7*a*[^titre_7aresponsabilité_en_cas_de_levée_d-1] <br>Responsabilité en cas de levée de l’internement à vie
+
+[^titre_7aresponsabilité_en_cas_de_levée_d-1]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964; FF 2006 869).
+
+### Art. 380*a*
+
+<sup>1</sup> Lorsqu’une autorité décide de lever l’internement à vie ordonné contre une personne ou de mettre en liberté conditionnelle une personne internée à vie et que cette personne commet à nouveau l’un des crimes visés à l’art. 64, al. 1bis, la collectivité publique dont relève l’autorité répond du dommage qui en résulte.
+
+<sup>2</sup> Les dispositions du code des obligations[^art_380a-1] sur les actes illicites s’appliquent au recours contre l’auteur du crime ainsi qu’à la prescription de l’action en dommages-intérêts ou en réparation du tort moral.
+
+<sup>3</sup> L’action récursoire contre les membres de l’autorité est régie par le droit cantonal ou par la loi du 14 mars 1958 sur la responsabilité[^art_380a-2].
+
+[^art_380a-1]: RS 220
+[^art_380a-2]: RS 170.32
+
 ### Titre 8 Grâce, amnistie, révision
 
 #### 1. Grâce.
@@ -5376,6 +5430,8 @@ Les cantons sont tenus de prévoir un recours en révision en faveur du condamn�
 - d. l’exécution, dans les conditions visées à l’art. 80, des peines et des mesures prononcées à l’encontre de femmes;
 - e. la rémunération du travail du détenu visée à l’art. 83.
 
+<sup>1bis</sup> Le Conseil fédéral édicte les dispositions relatives à la commission chargée de juger les possibilités de traiter les personnes internées à vie (art. 64*c*, al. 1), notamment la nomination des membres et leur rémunération, ainsi que la procédure et l’organisation.[^art_387-1]
+
 <sup>2</sup> Le Conseil fédéral peut édicter des dispositions spéciales sur la séparation des établissements du canton du Tessin sur proposition de l’autorité cantonale compétente.
 
 <sup>3</sup> Il peut prévoir que des données éliminées du casier judiciaire peuvent être conservées à des fins de recherche si la protection de la personnalité est garantie et que les principes de la protection des données sont respectés.
@@ -5386,6 +5442,8 @@ Les cantons sont tenus de prévoir un recours en révision en faveur du condamn�
 - b. prévoir ou autoriser la délégation de l’exécution des peines privatives de liberté à des établissements gérés par des exploitants privés qui satisfont aux exigences du présent code en matière d’exécution des peines (art. 74 à 85, 91 et 92); ces établissements sont placés sous la surveillance des cantons.
 
 <sup>5</sup> Les dispositions d’exécution cantonales relatives à l’expérimentation de nouvelles sanctions et de nouvelles formes d’exécution des peines et des mesures et à l’exécution des peines dans des établissements gérés par des exploitants privés (al. 4) ne sont valables que si elles ont été approuvées par la Confédération.
+
+[^art_387-1]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964; FF 2006 869).
 
 #### 3. Dispositions transitoires <br>générales.
 
