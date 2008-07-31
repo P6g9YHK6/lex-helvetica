@@ -3,21 +3,17 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20080101/de"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20080801/de"
+version_date: "2008-08-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
 source_format: "doc"
 ---
 
-[^preface-1]¶
-
-<br> <br>
-
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Januar 2008)
+vom 30. März 1911 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -25,8 +21,7 @@ nach Einsicht in die Botschaften des Bundesrates vom 3. März 1905 und <br>1. Ju
 
 beschliesst:
 
-[^preface-1]: ¶ AS 27 317 und BS 2 199
-[^preamble-1]: BBl 1905 II 1, 1909 III 725, 1911 I 845
+[^preamble-1]: ? BBl 1905 II 1, 1909 III 725, 1911 I 845
 
 ## Das Obligationenrecht
 
@@ -48,7 +43,7 @@ beschliesst:
 
 <sup>2</sup> Sie kann eine ausdrückliche oder stillschweigende sein.
 
-###### 2. Betreffende Nebenpunkte
+###### 2. Betreffend Nebenpunkte
 
 ###### Art. 2
 
@@ -584,7 +579,7 @@ Der Kunde hat kein Widerrufsrecht, wenn er:
 
 Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdigung der besonderen Umstände dem Verletzten oder den Angehörigen des Getöteten eine angemessene Geldsumme als Genugtuung zusprechen.
 
-###### 2. ...
+###### 2. …
 
 ###### Art. 48[^art_48-1]
 
@@ -1635,7 +1630,7 @@ Wird eine Bedingung in der Absicht beigefügt, eine widerrechtliche oder unsittl
 
 <sup>3</sup> Ist ein Reugeld verabredet worden, so kann der Geber gegen Zurücklassung des bezahlten und der Empfänger gegen Erstattung des doppelten Betrages von dem Vertrage zurücktreten.
 
-##### B. ...
+##### B. …
 
 ###### Art. 159[^art_159-1]
 
@@ -1859,13 +1854,13 @@ Wo das Gesetz für die Übertragung von Forderungen besondere Bestimmungen aufst
 [^art_181-2]: SR 221.301
 [^art_181-3]: Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003 (SR 221.301). Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-##### VI. ...
+##### VI. …
 
 ###### Art. 182[^art_182-1]
 
 [^art_182-1]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
-##### VII. Erbteilung und Grundstückkauf
+##### VII. Erbteilung und Grundstück-kauf
 
 ###### Art. 183
 
@@ -3392,7 +3387,7 @@ Der bestehende Mietvertrag gilt unverändert weiter:
   - 2. seine Forderung oder Klage zurückgezogen oder erheblich eingeschränkt hat;
   - 3. auf die Anrufung des Richters verzichtet hat;
   - 4. mit dem Mieter einen Vergleich geschlossen oder sich sonstwie geeinigt hat;
-- f. wegen Änderungen in der familiären Situation des Mieter aus denen dem Vermieter keine wesentlichen Nachteile entstehen.
+- f. wegen Änderungen in der familiären Situation des Mieters, aus denen dem Vermieter keine wesentlichen Nachteile entstehen.
 
 <sup>2</sup> Absatz 1 Buchstabe e ist auch anwendbar, wenn der Mieter durch Schriftstücke nachweisen kann, dass er sich mit dem Vermieter ausserhalb eines Schlichtungs- oder Gerichtsverfahrens über eine Forderung aus dem Mietverhältnis geeinigt hat.
 
@@ -3530,7 +3525,7 @@ Die Kantone bezeichnen die zuständigen Behörden und regeln das Verfahren.
 
 <sup>3</sup> Die Kantone können die paritätischen Organe, die in Rahmenmietverträgen oder ähnlichen Abkommen vorgesehen sind, als Schlichtungsbehörden bezeichnen.
 
-##### C. ...
+##### C. …
 
 ###### Art. 274*b*
 
@@ -5617,7 +5612,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 330*a*: | (Zeugnis) |
 | Artikel 331: | Absätze 3 und 4 (Beitragsleistung und Auskunftspflicht bei Personalfürsorge) |
 | Artikel 331*a*: | (Beginn und Ende des Vorsorgeschutzes)[^art_362-5] |
-| ...[^art_362-6] |  |
+| …[^art_362-6] |  |
 | Artikel 332: | Absatz 4 (Vergütung bei Erfindungen) |
 | Artikel 333: | Absatz 3 (Haftung bei Übergang des Arbeitsverhältnisses) |
 | Artikel 336: | Absatz 2 (Missbräuchliche Kündigung durch den Arbeitgeber) |
@@ -6223,7 +6218,7 @@ Wird der Betrag der Vergütung nicht festgesetzt, so gilt, wo eine Taxe besteht,
 
 Ist der Mäkler in einer Weise, die dem Vertrage widerspricht, für den andern tätig gewesen, oder hat er sich in einem Falle, wo es wider Treu und Glauben geht, auch von diesem Lohn versprechen lassen, so kann er von seinem Auftraggeber weder Lohn noch Ersatz für Aufwendungen beanspruchen.
 
-###### IV. ...
+###### IV. …
 
 ###### Art. 416[^art_416-1]
 
@@ -6848,7 +6843,7 @@ Der Spediteur, der sich zur Ausführung des Vertrages einer öffentlichen Transp
 
 <sup>2</sup> Jedoch ist der Handlungsbevollmächtigte zum Eingehen von Wechselverbindlichkeiten, zur Aufnahme von Darlehen und zur Prozessführung nur ermächtigt, wenn ihm eine solche Befugnis ausdrücklich erteilt worden ist.
 
-#### C. ...
+#### C. …
 
 ##### Art. 463[^art_463-1]
 
@@ -8407,7 +8402,7 @@ Das Aktienkapital muss mindestens 100 000 Franken betragen.
 
 <sup>1</sup> Die Aktien dürfen nur zum Nennwert oder zu einem diesen übersteigenden Betrage ausgegeben werden. Vorbehalten bleibt die Ausgabe neuer Aktien, die an Stelle ausgefallener Aktien treten.
 
-2–3 ...[^art_624-1]
+2–3 …[^art_624-1]
 
 [^art_624-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
 
@@ -9013,7 +9008,7 @@ Der Verwaltungsrat meldet dem Handelsregister spätestens drei Monate nach Absch
 
 <sup>3</sup> In den Bestimmungen über die Einschränkungen des Erwerbs eigener Aktien, die allgemeine Reserve, die Einleitung einer Sonderprüfung gegen den Willen der Generalversammlung und über die Meldepflicht bei Kapitalverlust ist das Partizipationskapital dem Aktienkapital zuzuzählen.
 
-<sup>4</sup> Eine genehmigte oder eine bedingte Erhöhung des Aktien- und des Partizipationskapitals darf insgesamt die Hälfte der Summe die bisherigen Aktien- und Partizipationskapitals nicht übersteigen.
+<sup>4</sup> Eine genehmigte oder eine bedingte Erhöhung des Aktien- und des Partizipationskapitals darf insgesamt die Hälfte der Summe des bisherigen Aktien- und Partizipationskapitals nicht übersteigen.
 
 <sup>5</sup> Partizipationskapital kann im Verfahren der genehmigten oder bedingten Kapitalerhöhung geschaffen werden.
 
@@ -10173,7 +10168,7 @@ Die Generalversammlung fasst ihre Beschlüsse und vollzieht ihre Wahlen, soweit 
 - 3. eine durch den Gesellschaftszweck nicht gerechtfertigte Ungleichbehandlung oder Benachteiligung der Aktionäre bewirken;
 - 4. die Gewinnstrebigkeit der Gesellschaft ohne Zustimmung sämtlicher Aktionäre aufheben.[^art_706-1]
 
-3–4 ...[^art_706-2]
+3–4 …[^art_706-2]
 
 <sup>5</sup> Das Urteil, das einen Beschluss der Generalversammlung aufhebt, wirkt für und gegen alle Aktionäre.
 
@@ -10903,7 +10898,7 @@ Die Geschäftsbücher der aufgelösten Gesellschaft sind während zehn Jahren an
 
 ##### C. Auflösung ohne Liquidation
 
-##### I. ...
+##### I. …
 
 ###### Art. 748–750[^art_748-1]
 
@@ -12357,7 +12352,7 @@ Die Rechte, die den Genossenschaftern in den Angelegenheiten der Genossenschaft,
 
 <sup>1</sup> Die Statuten können insbesondere auch Fonds zur Gründung und Unterstützung von Wohlfahrtseinrichtungen für Angestellte und Arbeiter des Unternehmens sowie für Genossenschafter vorsehen.
 
-2–4 ...[^art_862-1]
+2–4 …[^art_862-1]
 
 [^art_862-1]: Aufgehoben durch Ziff. I Buchst. *b* des BG vom 21. März 1958 (AS 1958 379; BBl 1956 II 825).
 
@@ -12471,9 +12466,10 @@ Bestimmungen der Statuten, welche die Haftung auf bestimmte Zeit oder auf besond
 
 <sup>3</sup> Die vorläufige Feststellung der Verpflichtungen der Genossenschafter und die Verteilungsliste können nach den Vorschriften des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_873-1] durch Beschwerde angefochten werden.
 
-<sup>4</sup> Das Verfahren wird durch eine Verordnung des Bundesgerichts geregelt.
+<sup>4</sup> Das Verfahren wird durch eine Verordnung des Bundesrates geregelt.[^art_873-2]
 
 [^art_873-1]: SR 281.1
+[^art_873-2]: Fassung gemäss Ziff. II 10 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
 ###### f. Änderung <br>der Haftungsbestimmungen
 
@@ -12877,7 +12873,7 @@ Erfolgt die Auflösung der Genossenschaft nicht durch Konkurs, so ist sie von de
 
 <sup>5</sup> Der Entscheid hierüber steht, wenn die Statuten es nicht anders ordnen, der Generalversammlung zu.
 
-##### D. ...
+##### D. …
 
 ###### Art. 914[^art_914-1]
 
@@ -13665,7 +13661,7 @@ Wer sich durch Verträge verpflichten kann, ist wechselfähig.
 
 ##### B. Gezogener Wechsel
 
-##### I. Ausstellung und Form des gezogenen Wechsels
+I. Ausstellung und Form des gezogenen Wechsels
 
 ###### 1. Erfordernisse
 
@@ -13754,7 +13750,7 @@ Wer auf einem Wechsel seine Unterschrift als Vertreter eines anderen setzt, ohne
 
 Wenn ein Wechsel, der bei der Begebung unvollständig war, den getroffenen Vereinbarungen zuwider ausgefüllt worden ist, so kann die Nichteinhaltung dieser Vereinbarungen dem Inhaber nicht entgegengesetzt werden, es sei denn, dass er den Wechsel in bösem Glauben erworben hat oder ihm beim Erwerb eine grobe Fahrlässigkeit zur Last fällt.
 
-##### II. Indossament
+II. Indossament
 
 ###### 1. Übertragbarkeit
 
@@ -13846,7 +13842,7 @@ Wer aus dem Wechsel in Anspruch genommen wird, kann dem Inhaber keine Einwendung
 
 <sup>2</sup> Bis zum Beweis des Gegenteils wird vermutet, dass ein nicht datiertes Indossament vor Ablauf der für die Erhebung des Protestes bestimmten Frist auf den Wechsel gesetzt worden ist.
 
-##### III. Annahme
+III. Annahme
 
 ###### 1. Recht zur Vorlegung
 
@@ -13926,7 +13922,7 @@ Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Hä
 
 <sup>2</sup> Hat der Bezogene jedoch dem Inhaber oder einer Person, deren Unterschrift sich auf dem Wechsel befindet, die Annahme schriftlich mitgeteilt, so haftet er diesen nach dem Inhalt seiner Annahmeerklärung.
 
-##### IV. Wechselbürgschaft
+IV. Wechselbürgschaft
 
 ###### 1. Wechselbürgen
 
@@ -13958,7 +13954,7 @@ Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Hä
 
 <sup>3</sup> Der Wechselbürge, der den Wechsel bezahlt, erwirbt die Rechte aus dem Wechsel gegen denjenigen, für den er sich verbürgt hat, und gegen alle, die diesem wechselmässig haften.
 
-##### V. Verfall
+V. Verfall
 
 ###### 1. Im <br>Allgemeinen
 
@@ -14010,7 +14006,7 @@ Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Hä
 
 <sup>4</sup> Die Vorschriften dieses Artikels finden keine Anwendung wenn sich aus einem Vermerk im Wechsel oder sonst aus dessen Inhalt ergibt, dass etwas anderes beabsichtigt war.
 
-##### VI. Zahlung
+VI. Zahlung
 
 ###### 1. Vorlegung <br>zur Zahlung
 
@@ -14060,7 +14056,7 @@ Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Hä
 
 Wird der Wechsel nicht innerhalb der im Artikel 1028 bestimmten Frist zur Zahlung vorgelegt, so kann der Schuldner die Wechselsumme bei der zuständigen Behörde auf Gefahr und Kosten des Inhabers hinterlegen.
 
-##### VII. Rückgriff mangels Annahme und mangels Zahlung
+VII. Rückgriff mangels Annahme und mangels Zahlung
 
 ###### 1. Rückgriff <br>des Inhabers
 
@@ -14294,7 +14290,7 @@ verliert der Inhaber seine Rechte gegen die Indossanten, den Aussteller und alle
 
 <sup>3</sup> Ein solcher Anspruch besteht dagegen nicht gegen die Indossanten, deren wechselmässige Verbindlichkeit erloschen ist.
 
-##### VIII. Übergang der Deckung
+VIII. Übergang der Deckung
 
 ###### Art. 1053
 
@@ -14304,7 +14300,7 @@ verliert der Inhaber seine Rechte gegen die Indossanten, den Aussteller und alle
 
 <sup>3</sup> Der Bezogene darf, sobald der Konkurs veröffentlicht oder ihm die Abtretung angezeigt ist, nur an den gehörig ausgewiesenen Inhaber gegen Rückgabe des Wechsels Zahlung leisten.
 
-##### IX. Ehreneintritt
+IX. Ehreneintritt
 
 ###### 1. Allgemeine Vorschriften
 
@@ -14388,7 +14384,7 @@ Weist der Inhaber die Ehrenzahlung zurück, so verliert er den Rückgriff gegen 
 
 <sup>3</sup> Sind mehrere Ehrenzahlungen angeboten, so gebührt derjenigen der Vorzug, durch welche die meisten Wechselverpflichteten frei werden. Wer entgegen dieser Vorschrift in Kenntnis der Sachlage zu Ehren zahlt, verliert den Rückgriff gegen diejenigen, die sonst frei geworden wären.
 
-##### X. Ausfertigung mehrerer Stücke eines Wechsels <br>(Duplikate), Wechselabschriften (Wechselkopien)
+X. Ausfertigung mehrerer Stücke eines Wechsels <br>(Duplikate), Wechselabschriften (Wechselkopien)
 
 ###### 1. Ausfertigungen
 
@@ -14443,7 +14439,7 @@ Weist der Inhaber die Ehrenzahlung zurück, so verliert er den Rückgriff gegen 
 
 <sup>3</sup> Enthält die Urschrift nach dem letzten, vor Anfertigung der Abschrift daraufgesetzten Indossament den Vermerk «von hier ab gelten Indossamente nur noch auf der Abschrift» oder einen gleichbedeutenden Vermerk, so ist ein später auf die Urschrift gesetztes Indossament nichtig.
 
-##### XI. Änderungen des Wechsels
+XI. Änderungen des Wechsels
 
 ###### Art. 1068
 
@@ -14477,7 +14473,7 @@ Die Verjährung wird durch Anhebung der Klage, durch Einreichung des Betreibungs
 
 <sup>2</sup> Mit der Unterbrechung der Verjährung beginnt eine neue Verjährungsfrist von gleicher Dauer zu laufen.
 
-##### XIII. Kraftloserklärung
+XIII. Kraftloserklärung
 
 ###### 1. Vorsorgliche Massnahmen
 
@@ -14557,7 +14553,7 @@ Erachtet der Richter die Darstellung des Gesuchstellers über den frühern Besit
 
 <sup>2</sup> Die Sicherheit haftet dem gutgläubigen Erwerber des Wechsels. Sie wird frei, wenn der Wechsel kraftlos erklärt wird oder die Ansprüche aus ihm sonst erlöschen.
 
-##### XIV. Allgemeine Vorschriften
+XIV. Allgemeine Vorschriften
 
 ###### 1. Fristbestimmungen
 
@@ -14603,7 +14599,7 @@ Weder gesetzliche noch richterliche Respekttage werden anerkannt.
 
 <sup>3</sup> Die Unterschrift des Blinden muss beglaubigt sein.
 
-##### XV. Geltungsbereich der Gesetze
+XV. Geltungsbereich der Gesetze
 
 ###### 1. Wechselfähigkeit
 
@@ -14685,7 +14681,7 @@ Das Recht des Zahlungsortes bestimmt die Massnahmen, die bei Verlust oder Diebst
 
 Der eigene Wechsel enthält:
 
-- 1. die Bezeichnung als Wechsel im Texte der Urkunde, und zwar in der Sprache, in der sie ausgestellt ist:
+- 1. die Bezeichnung als Wechsel im Texte der Urkunde, und zwar in der Sprache, in der sie ausgestellt ist;
 - 2. das unbedingte Versprechen, eine bestimmte Geldsumme zu zahlen;
 - 3. die Angabe der Verfallzeit;
 - 4. die Angabe des Zahlungsortes;
@@ -14840,7 +14836,7 @@ Ein Indossament auf einem Inhabercheck macht den Indossanten nach den Vorschrift
 
 ###### Art. 1112
 
-Ist der Check einem früheren Inhaber irgendwie abhanden gekommen, so ist der Inhaber, in dessen Hände der Check gelangt ist – sei es, dass es sich um einen Inhabercheck handelt, sei es, dass es sich um einen durch Indossament übertragbaren Check handelt und der Inhaber sein Recht gemäss Artikel 1110 nachweist –, zur Herausgabe des Checks nur verpflichtet, wenn er ihm in bösem Glauben erworben hat oder ihm beim Erwerb eine grobe Fahrlässigkeit zur Last fällt.
+Ist der Check einem früheren Inhaber irgendwie abhanden gekommen, so ist der Inhaber, in dessen Hände der Check gelangt ist – sei es, dass es sich um einen Inhabercheck handelt, sei es, dass es sich um einen durch Indossament übertragbaren Check handelt und der Inhaber sein Recht gemäss Artikel 1110 nachweist –, zur Herausgabe des Checks nur verpflichtet, wenn er ihn in bösem Glauben erworben hat oder ihm beim Erwerb eine grobe Fahrlässigkeit zur Last fällt.
 
 ###### 6. Rechte aus dem Nachindossament
 
@@ -15650,7 +15646,7 @@ Artikel 219 des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_1
 
 Dritte Klasse:[^art_1-2]
 
-*d.* ...
+*d.* …
 
 [^art_1-1]: SR 281.1
 [^art_1-2]: Dieser Abschn. hat heute eine neue Fassung.
@@ -15847,7 +15843,7 @@ Art. 326bis
 …
 
 [^art_4-1]: SR 311.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-[^art_4-2]: Dieser Art. hat heute eine neue Fassung.
+[^art_4-2]: Dieser Art. ist heute aufgehoben.
 
 ###### Art. 5
 
@@ -15999,7 +15995,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 - 9. Artikel 19 des Bundesgesetzes vom 28. September 1956[^art_6-8] über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen,
 - 10. Artikel 49 des Zivilschutzgesetzes[^art_6-9],
 - 11. Artikel 20 Absatz 2 und 59 des Bundesgesetzes vom 20. September 1963[^art_6-10] über die Berufsbildung,
-- 12. Artikel 64 und 72 Absatz 2 Buchstabe *a* des Arbeitsgesetzes vom 13. März 1964[^art_6-11].
+- 12. Artikel 64[^art_6-11] und 72 Absatz 2 Buchstabe *a* des Arbeitsgesetzes vom 13. März 1964[^art_6-12].
 
 [^art_6-1]: [BS 8 281; AS 1959 858, 1964 965 Ziff. I-III, 1968 64, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184 Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511. AS 1995 1328 Anhang Ziff. 1]
 [^art_6-2]: SR 821.41
@@ -16011,13 +16007,14 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 [^art_6-8]: SR 221.215.311
 [^art_6-9]: [AS 1962 1089, 1964 487 Art. 22 Abs. 2 Bst. b, 1968 1025 Art. 35, 1969 310 Ziff. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 Anhang Ziff. 7, 1992 288 Anhang Ziff. 22, 1993 2043 Anhang Ziff. 3, 1994 2626 Art. 71]
 [^art_6-10]: [AS 1965 321 428, 1968 86, 1972 1681, 1975 1078 Ziff. III, 1977 2249 Ziff. I 331. AS 1979 1687 Art. 75]
-[^art_6-11]: SR 822.11
+[^art_6-11]: Dieser Art. ist heute aufgehoben.
+[^art_6-12]: SR 822.11
 
 ###### Anpassung altrechtlicher Verhältnisse
 
 ###### Art. 7
 
-Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden Arbeitsverträge (Einzelarbeitsverträge, Normalarbeitsverträge und Gesamtarbeitsverträge) sind innert der Frist von einem Jahr seinen Vorschriften anzupassen; nach Ablauf dieser Frist sind seine Vorschriften auf alle Arbeitsverträge anwendbar.
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden Arbeitsverträge (Einzelarbeitsverträge, Normalarbeitsverträge und Gesamtarbeitsverträge) sind innert der Frist von einem Jahr seinen Vorschriften anzupassen; nach Ablauf dieser Frist sind seine Vorschriften auf alle Arbeitsverträge anwendbar.
 
 <sup>2</sup> Die im Zeitpunkt des Inkrafttretens[^art_7-1] bestehenden Personalfürsorgeeinrichtungen haben bis spätestens zum 1. Januar 1977 ihre Statuten oder Reglemente unter Beachtung der für die Änderung geltenden Formvorschriften den Artikeln 331*a*, 331*b* und 331*c* anzupassen; ab 1. Januar 1977 sind diese Bestimmungen auf alle Personalfürsorgeeinrichtungen anwendbar.[^art_7-2]
 
@@ -16052,7 +16049,7 @@ Der Artikel 219 des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^a
 
 Dritte Klasse:[^art_2-8]
 
-*c.* ...
+*c.* …
 
 [^art_2-7]: SR 281.1
 [^art_2-8]: Dieser Abschn. hat heute eine neue Fassung.
@@ -16134,11 +16131,11 @@ Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften v
 
 <sup>2</sup> Wenn bei der Aufstellung einer Bilanz ein solcher Bundesratsbeschluss zur Anwendung gekommen ist, ist dies in der Bilanz zu vermerken.
 
-###### II. ...
+###### II. …
 
-###### Art. 6[^art_6-12]
+###### Art. 6[^art_6-13]
 
-[^art_6-12]: Gegenstandslos.
+[^art_6-13]: Gegenstandslos.
 
 ###### D. Haftungsverhältnisse der <br>Genossenschafter
 
@@ -16202,7 +16199,7 @@ Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar 1918[^art_1
 [^art_13-2]: [AS 34 231, 35 297, 36 623 893]
 [^art_13-3]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
 
-###### H. ...
+###### H. …
 
 ###### Art. 14[^art_14-3]
 
@@ -16274,7 +16271,7 @@ Der Schlusstitel des Zivilgesetzbuches[^art_1-6] gilt für dieses Gesetz.
 
 ###### B. Anpassung an das neue Recht
 
-###### I. Im Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 2
 
@@ -16401,10 +16398,10 @@ Der Bundesrat bestimmt das Inkrafttreten.
 
 [^schlussbestimmungen_zum_zweiten_abschnit-1]: Eingefügt durch Ziff. II des BG vom 1. April 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 791 801; BBl 1947 III 869).
 
-- 1. In Artikel 657 des Obligationenrechts wird Absatz 3 gestrichen; als letzter Absatz wird beigefügt.[^schlussbestimmungen_zum_zweiten_abschnit-2]
-- .. .
+- 1. In Artikel 657 des Obligationenrechts wird Absatz 3 gestrichen; als letzter Absatz wird beigefügt:[^schlussbestimmungen_zum_zweiten_abschnit-2]
+- …
 - 2. Die Artikel 71 Absatz 1, 72 Absatz 1 und 73 des Bundesgesetzes vom 28. September 1944[^schlussbestimmungen_zum_zweiten_abschnit-3] über rechtliche Schutzmassnahmen für die Hotel- und die Stickereiindustrie werden aufgehoben und durch folgende Bestimmungen ersetzt:
-- .. .[^schlussbestimmungen_zum_zweiten_abschnit-4]
+- …[^schlussbestimmungen_zum_zweiten_abschnit-4]
 - 3. Die unter dem bisherigen Recht gefassten Gemeinschaftsbeschlüsse behalten ihre Gültigkeit unter dem neuen Recht.
 - Für Beschlüsse, die nach Inkrafttreten dieses Gesetzes gefasst werden, sind die Vorschriften des neuen Rechts massgebend.
 - Sind indessen einem Schuldner schon unter dem bisherigen Recht durch Gläubigergemeinschaftsbeschlüsse Erleichterungen gewährt worden, die den in Artikel 1170 vorgesehenen gleich oder entsprechend sind, so müssen sie bei der Anwendung dieser Vorschrift angemessen berücksichtigt werden.
