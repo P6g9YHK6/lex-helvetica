@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20080101/it"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20080801/it"
+version_date: "2008-08-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -19,7 +19,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° gennaio 2008)
+del 30 marzo 1911 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1640,7 +1640,7 @@ La condizione diretta allo scopo di promuovere un atto od una omissione illecita
 
 <sup>3</sup> Se fu pattuita una pena di recesso, colui che la diede può recedere dal contratto perdendo il denaro dato e colui che la ricevette restituendo il doppio.
 
-##### B. ...
+##### B. …
 
 ###### Art. 159[^art_159-1]
 
@@ -1864,7 +1864,7 @@ Rimangono riservate le speciali disposizioni che la legge stabilisce per la tras
 [^art_181-2]: RS 221.301
 [^art_181-3]: Introdotto dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione (RS 221.301). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 
-###### VI. ...
+###### VI. …
 
 ###### Art. 182[^art_182-1]
 
@@ -2357,7 +2357,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ##### C. Vendite a rate
 
-###### I. ...
+###### I. …
 
 ###### Art. 226*a* a 226*d*[^art_226a-1]
 
@@ -3536,7 +3536,7 @@ I Cantoni designano le autorità competenti e stabiliscono la procedura.
 
 <sup>3</sup> I Cantoni possono designare come autorità di conciliazione gli organi paritetici previsti in contratti-quadro di locazione o in convenzioni analoghe.
 
-##### C. ...
+##### C. …
 
 ###### Art. 274*b*
 
@@ -5562,7 +5562,7 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 329*d* | capoversi 2 e 3 (salario relativo alle vacanze); |
 | articolo 331 | capoversi 1 e 2 (devoluzioni a scopo di previdenza a favore del personale); |
 | articolo 331*b* | (cessione e costituzione in pegno di crediti in <br>prestazioni di previdenza); |
-| ...[^art_361-1] |  |
+| …[^art_361-1] |  |
 | articolo 334 | capoverso 3 (disdetta del rapporto di lavoro dilunga durata); |
 | articolo 335 | (disdetta del rapporto di lavoro); |
 | articolo 336 | capoverso 1 (disdetta abusiva); |
@@ -5576,7 +5576,7 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 339*a* | (obbligo di restituzione); |
 | articolo 340*b* | capoversi 1 e 2 (effetti della contravvenzione al divieto di concorrenza); |
 | articolo 342 | capoverso 2 (effetti di diritto civile del diritto <br>pubblico); |
-| ...[^art_361-2] |  |
+| …[^art_361-2] |  |
 | articolo 346 | (disdetta anticipata del rapporto di tirocinio); |
 | articolo 349*c* | capoverso 3 (impedimento di viaggiare); |
 | articolo 350 | (caso speciale di disdetta); |
@@ -5622,7 +5622,7 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 330*a* | (attestato); |
 | articolo 331 | capoversi 3 e 4 (contributi e obbligo di informazione nel campo della previdenza a favore del personale); |
 | articolo 331*a* | (inizio e fine della previdenza);[^art_362-4] |
-| ...[^art_362-5] |  |
+| …[^art_362-5] |  |
 | articolo 332 | capoverso 4 (compenso in caso d’invenzione); |
 | articolo 333 | capoverso 3 (responsabilità in caso di trasferimento del rapporto di lavoro); |
 | articolo 336 | capoverso 2 (disdetta abusiva da parte del datore di lavoro); |
@@ -6228,7 +6228,7 @@ Se l’importo della mercede non è determinato, questa è dovuta secondo la tar
 
 Ove il mediatore, contrariamente ai patti, avesse agito anche nell’interesse dell’altra parte, o contrariamente alle norme della buona fede si fosse fatto promettere anche dalla medesima una ricompensa, egli non potrà pretendere dal suo mandante né la mercede né il rimborso delle spese.
 
-###### IV. ...
+###### IV. …
 
 ###### Art. 416[^art_416-1]
 
@@ -6853,7 +6853,7 @@ Lo spedizioniere, che ricorre ad una pubblica impresa di trasporto per eseguire 
 
 <sup>2</sup> L’agente di negozio però non può firmare cambiali, contrarre mutui o stare in giudizio, ove non gli sia stata conferita siffatta speciale facoltà.
 
-#### C. ...
+#### C. …
 
 ##### Art. 463[^art_463-1]
 
@@ -8635,7 +8635,7 @@ L’oggetto dei conferimenti in natura e le azioni emesse quale corrispettivo, l
 
 <sup>2</sup> La società acquista la personalità con l’iscrizione, anche se non si verificano le condizioni di questa.
 
-<sup>3</sup> Tuttavia, se, all’atto della costituzione, furono violate disposizioni legali o statutarie sì da porre in grave pericolo o da ledere gravemente gli interessi di creditori o di azionisti, il giudice può, ad istanza d’uno di questi creditori o azionisti, pronunciare lo scioglimento della società. ...[^art_643-1]
+<sup>3</sup> Tuttavia, se, all’atto della costituzione, furono violate disposizioni legali o statutarie sì da porre in grave pericolo o da ledere gravemente gli interessi di creditori o di azionisti, il giudice può, ad istanza d’uno di questi creditori o azionisti, pronunciare lo scioglimento della società. …[^art_643-1]
 
 <sup>4</sup> L’azione si estingue se non è proposta al più tardi entro tre mesi dalla pubblicazione nel *Foglio ufficiale svizzero di commercio.*
 
@@ -10184,7 +10184,7 @@ Salvo contraria disposizione della legge o dello statuto, l’assemblea generale
 - 3. provocano per gli azionisti un’ineguaglianza di trattamento o un pregiudizio non giustificati dallo scopo della società;
 - 4. sopprimono lo scopo lucrativo della società senza il consenso di tutti gli azionisti.[^art_706-1]
 
-<sup>3</sup> e 4 ...[^art_706-2]
+<sup>3</sup> e 4 …[^art_706-2]
 
 <sup>5</sup> L’annullamento per sentenza delle deliberazioni ha effetto per tutti gli azionisti.
 
@@ -10916,7 +10916,7 @@ I libri della società disciolta saranno conservati, per la durata di dieci anni
 
 ##### C. Scioglimento senza <br>liquidazione
 
-###### I. ...
+###### I. …
 
 ###### Art. 748 a 750[^art_748-1]
 
@@ -11246,7 +11246,9 @@ Lo statuto deve contenere disposizioni su:
 
 ###### II. Sottoscrizione delle quote <br>sociali
 
-1 Per essere valida, la sottoscrizione deve contenere l’indicazione del numero, del valore nominale, del prezzo di emissione e delle eventuali categorie delle quote sociali.
+###### Art. 777*a*
+
+<sup>1</sup> Per essere valida, la sottoscrizione deve contenere l’indicazione del numero, del valore nominale, del prezzo di emissione e delle eventuali categorie delle quote sociali.
 
 - 2 L’atto di sottoscrizione deve rinviare alle disposizioni statutarie concernenti:
 - 1. l’obbligo di effettuare versamenti suppletivi;
@@ -12362,7 +12364,7 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 <sup>1</sup> Lo statuto può in ispecie prevedere la costituzione di fondi destinati a creare ed a sostenere istituzioni di previdenza[^art_862-1] a favore d’impiegati e d’operai dell’impresa o di soci.
 
-<sup>2</sup> a 4 ...[^art_862-2]
+<sup>2</sup> a 4 …[^art_862-2]
 
 [^art_862-1]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393 395).
 [^art_862-2]: Abrogati dal n. I lett. b della LF del 21 mar. 1958 (RU 1958 393).
@@ -12481,9 +12483,10 @@ Non sono valide le disposizioni statutarie che limitano la responsabilità ad un
 
 <sup>3</sup> Contro la determinazione provvisoria degli obblighi dei soci e contro lo stato di ripartizione è ammesso il reclamo in conformità delle disposizioni della legge federale dell’11 aprile 1889[^art_873-1] sulla esecuzione e sul fallimento.
 
-<sup>4</sup> La procedura sarà stabilita da un’ordinanza del Tribunale federale.
+<sup>4</sup> La procedura sarà stabilita da un’ordinanza del Consiglio federale.[^art_873-2]
 
 [^art_873-1]: RS 281.1
+[^art_873-2]: Nuovo testo giusta il n. II 10 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 
 ###### f. Modificazione delle <br>disposizioni sulla <br>responsabilità
 
@@ -12698,7 +12701,7 @@ Nell’assemblea generale o nella votazione per corrispondenza ogni socio ha un 
 
 <sup>2</sup> Le persone giuridiche e le società commerciali non possono, anche se soci, essere amministratori, ma sono eleggibili, in luogo d’esse, i loro rappresentanti.
 
-###### 2. ...
+###### 2. …
 
 ###### Art. 895[^art_895-1]
 
@@ -12882,7 +12885,7 @@ Lo scioglimento della società, eccetto che avvenga per fallimento, dev’essere
 
 <sup>5</sup> Qualora lo statuto non disponga diversamente, la destinazione è deliberata dall’assemblea generale.
 
-##### D. ...
+##### D. …
 
 ###### Art. 914[^art_914-1]
 
@@ -14081,7 +14084,7 @@ Il portatore può esercitare il regresso contro i giranti, il traente e gli altr
 - 2. in caso di fallimento del trattario, abbia o non abbia accettato; di cessazione dei pagamenti, ancorché non constatata con sentenza; di esecuzione infruttuosa sui suoi beni;
 - 3. in caso di fallimento del traente di una cambiale non accettabile.
 
-[^art_1033-1]: Nel testo tedesco, questo articolo ha due capoversi. Il contenuto del secondo abbraccia il disposto incominciante con la locuzione «anche prima della scadenza...».
+[^art_1033-1]: Nel testo tedesco, questo articolo ha due capoversi. Il contenuto del secondo abbraccia il disposto incominciante con la locuzione «anche prima della scadenza…».
 
 ###### 2. Protesto
 
@@ -15623,7 +15626,7 @@ Contro le deliberazioni previste negli articoli 1180 e 1181 ogni obbligazionista
 
 I. Il titolo finale del Codice civile svizzero del 10 dicembre 1907[^disposizioni_transitorie_della_legge_fed-1] è modificato come segue:
 
-Gli articoli 58 e 59 sono abrogati. <br>Gli articoli 60 e 61 diventano gli articoli 58 e 59. <br>L’articolo 62 diventa articolo 60 e riceve la seguente redazione: <br>...[^disposizioni_transitorie_della_legge_fed-2] <br>L’articolo 63 capoversi 1 e 2 diventa articolo 61.
+Gli articoli 58 e 59 sono abrogati. <br>Gli articoli 60 e 61 diventano gli articoli 58 e 59. <br>L’articolo 62 diventa articolo 60 e riceve la seguente redazione: <br>…[^disposizioni_transitorie_della_legge_fed-2] <br>L’articolo 63 capoversi 1 e 2 diventa articolo 61.
 
 II. La presente legge entrerà in vigore col 1° gennaio 1912. Conforme alla legge federale del 17 giugno 1874[^disposizioni_transitorie_della_legge_fed-3] concernente le votazioni popolari su leggi e risoluzioni federali, il Consiglio federale è incaricato di pubblicare la presente legge.
 
@@ -15643,7 +15646,7 @@ Nell’articolo 219 della legge federale dell’11 aprile 1889[^art_1-1] sulla e
 
 Terza classe[^art_1-2]
 
-*d.* *...*
+*d.* *…*
 
 [^art_1-1]: RS 281.1
 [^art_1-2]: Questa sezione ha ora un nuovo testo.
@@ -15833,7 +15836,7 @@ Art. 325bis
 
 …
 
-Art. 326, marginale[^art_4-2]
+Art. 326[^art_4-2], marginale
 
 …
 
@@ -15842,7 +15845,7 @@ Art. 326bis
 …
 
 [^art_4-1]: RS 311.0. Le modifiche qui appresso sono inserite nel Codice menzionato.
-[^art_4-2]: Questo tit. ha ora un nuvo testo.
+[^art_4-2]: Questo art. è ora abrogato.
 
 ###### Art. 5
 
@@ -15997,7 +16000,7 @@ All’entrata in vigore della presente legge sono abrogati:
 - 9. l’articolo 19 della legge federale del 28 settembre 1956[^art_6-8] concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro;
 - 10. l’articolo 49 della legge federale del 23 marzo 1962[^art_6-9] sulla protezione civile;
 - 11. gli articoli 20 capoverso 2 e 59 della legge federale del 20 settembre 1963[^art_6-10] sulla formazione professionale;
-- 12. gli articoli 64 e 72 capoverso 2 lettera a della legge federale del 13 marzo 1964[^art_6-11] sul lavoro nell’industria, nell’artigianato e nel commercio (Legge sul lavoro).
+- 12. gli articoli 64[^art_6-11] e 72 capoverso 2 lettera a della legge federale del 13 marzo 1964[^art_6-12] sul lavoro nell’industria, nell’artigianato e nel commercio (Legge sul lavoro).
 
 [^art_6-1]: [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1977 2249 n. I 611, 1978 1837 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091, 1991 362 n. II 412, 1992 288 all. n. 37, 1995 511. RU 1995 1328 all. n. 1]
 [^art_6-2]: RS 821.41
@@ -16009,7 +16012,8 @@ All’entrata in vigore della presente legge sono abrogati:
 [^art_6-8]: RS 221.215.311
 [^art_6-9]: [RU 1962 1131, 1964 486 art. 22 cpv. 2 lett. b, 1968 83 981 art. 35, 1969 319 n. III, 1971 751, 1978 50 266 484, 1985 1649, 1990 1882 app. n. 7, 1992 288 all. n. 22, 1993 3043 all. n. 3. RU 1994 2626 art. 71].
 [^art_6-10]: [RU 1965 321, 1968 89, 1972 1885, 1975 1078 n. III; RU 1977 2249 n. I 331. RU 1979 1687 art. 75]
-[^art_6-11]: RS 822.11
+[^art_6-11]: Questo art. ha ora un nuovo testo.
+[^art_6-12]: RS 822.11
 
 ###### Adattamento di rapporti giuridici sorti sotto il <br>diritto anteriore
 
@@ -16050,7 +16054,7 @@ L’articolo 219 della legge federale dell’11 aprile 1889[^art_2-8] sulla esec
 
 Terza classe[^art_2-9]
 
-*c*. ...
+*c*. …
 
 [^art_2-8]: RS 281.1
 [^art_2-9]: Questa sezione ha ora un nuovo testo..
@@ -16135,9 +16139,9 @@ Le società anonime, le società in accomandita per azioni e le società coopera
 
 ###### II. Perdite anteriori sulle valute estere
 
-###### Art. 6[^art_6-12]
+###### Art. 6[^art_6-13]
 
-[^art_6-12]: Privo d’oggetto.
+[^art_6-13]: Privo d’oggetto.
 
 ###### D. <br>Responsabilità dei soci delle società <br>cooperative
 
@@ -16201,7 +16205,7 @@ Le disposizioni dell’ordinanza del 20 febbraio 1918[^art_13-2] concernente la 
 [^art_13-2]: [RU 34 249, 35 396, 36 599 933. CS 2 193 in fine, disp. fin. cap. II tit. XXXIV n. 4]
 [^art_13-3]: [RU 51 779, 53 459, 57 1595, 58 978, 62 1105, 63 1348]
 
-###### H. ...
+###### H. …
 
 ###### Art. 14[^art_14-3]
 
@@ -16398,9 +16402,9 @@ Il Consiglio federale determina l’entrata in vigore.
 
 [^disposizioni_finali_del_capo_secondo_del-1]: Introdotte dal n. II della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 822 832).
 
-1\. L’articolo 657 capoverso 3[^disposizioni_finali_del_capo_secondo_del-2] del Codice delle obbligazioni è soppresso; come ultimo capoverso è aggiunta la disposizione seguente: ...[^disposizioni_finali_del_capo_secondo_del-3]
+1\. L’articolo 657 capoverso 3[^disposizioni_finali_del_capo_secondo_del-2] del Codice delle obbligazioni è soppresso; come ultimo capoverso è aggiunta la disposizione seguente: …[^disposizioni_finali_del_capo_secondo_del-3]
 
-2\. Gli articoli 71 capoverso 1, 72 capoverso 1, e 73 della legge del 28 settembre 1944[^disposizioni_finali_del_capo_secondo_del-4] che istituisce misure giuridiche a favore dell’industria degli alberghi e di quella dei ricami sono abrogati e sostituiti dalle disposizioni seguenti: <br>...[^disposizioni_finali_del_capo_secondo_del-5]
+2\. Gli articoli 71 capoverso 1, 72 capoverso 1, e 73 della legge del 28 settembre 1944[^disposizioni_finali_del_capo_secondo_del-4] che istituisce misure giuridiche a favore dell’industria degli alberghi e di quella dei ricami sono abrogati e sostituiti dalle disposizioni seguenti: <br>…[^disposizioni_finali_del_capo_secondo_del-5]
 
 3\. Le decisioni della comunione votata durante il periodo di validità del precedente diritto rimangono valide con la introduzione delle nuove disposizioni legislative. <br>Le decisioni votate dopo l’entrata in vigore della presente legge sono soggette alle prescrizioni del nuovo diritto. <br>Tuttavia, allorché un debitore avrà già fruito, in virtù di decisioni della comunione prese durante il periodo di validità del precedente diritto, di agevolezze eguali o corrispondenti a quelle che prevede l’articolo 1170, ne sarà tenuto equamente conto nell’applicazione di questa disposizione. <br>Inoltre, sono applicabili le disposizioni finali e transitorie della legge federale del 18 dicembre 1936 che riforma i titoli XXIV a XXXIII del Codice delle obbligazioni.
 

@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20080101/fr"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20080801/fr"
+version_date: "2008-08-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er janvier 2008)
+du 30 mars 1911 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -584,7 +584,7 @@ L’acquéreur ne peut invoquer son droit de révocation:
 
 Le juge peut, en tenant compte de circonstances particulières, allouer à la victime de lésions corporelles ou, en cas de mort d’homme, à la famille une indemnité équitable à titre de réparation morale.
 
-###### 2. ...
+###### 2. …
 
 ###### Art. 48[^art_48-1]
 
@@ -599,7 +599,7 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 <sup>2</sup> Le juge peut substituer ou ajouter à l’allocation de cette indemnité un autre mode de réparation.
 
 [^art_49-1]: Nouvelle teneur selon le ch. II 1 de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1985 (RO 1984 778 782; FF 1982 II 661).
-[^art_49-2]: Dans le texte allemand «... und diese nicht anders wiedergutgemacht worden ist» et dans le texte italien «... e questa non sia stata riparata in altro modo...» (... et que le préjudice subi n’ait pas été réparé autrement...).
+[^art_49-2]: Dans le texte allemand «… und diese nicht anders wiedergutgemacht worden ist» et dans le texte italien «… e questa non sia stata riparata in altro modo...» (… et que le préjudice subi n’ait pas été réparé autrement …).
 
 ###### VI. Responsabilité plurale
 
@@ -1643,7 +1643,7 @@ Lorsque la condition stipulée a pour objet de provoquer soit un acte, soit une 
 
 <sup>3</sup> Lorsqu’un dédit a été stipulé, chacun des contractants est censé pouvoir se départir du contrat, celui qui a versé la somme en l’abandonnant, celui qui l’a reçue en la restituant au double.
 
-##### B. ...
+##### B. …
 
 ###### Art. 159[^art_159-1]
 
@@ -1867,7 +1867,7 @@ Sont réservées les règles spéciales auxquelles la loi soumet la cession de c
 [^art_181-2]: RS 221.301
 [^art_181-3]: Introduit par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301).
 
-##### VI. ...
+##### VI. …
 
 ###### Art. 182[^art_182-1]
 
@@ -2360,7 +2360,7 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 ##### C. Vente à <br>tempérament
 
-###### I. ...
+###### I. …
 
 ###### Art. 226*a* à 226*d*[^art_226a-1]
 
@@ -3541,7 +3541,7 @@ Les cantons désignent les autorités compétentes et règlent la procédure.
 
 <sup>3</sup> Les cantons peuvent désigner comme autorité de conciliation les organes paritaires prévus dans des contrats-cadres ou dans des conventions semblables.
 
-##### C. ...
+##### C. …
 
 ###### Art. 274*b*
 
@@ -4998,7 +4998,7 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 <sup>2</sup> L’employeur est également libéré de l’obligation de verser une indemnité de départ dans la mesure où il s’engage à payer dans le futur des prestations de prévoyance au travailleur ou les lui fait assurer par un tiers.
 
-[^art_339d-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RS 831.40, 831.401 art. 1er al. 1).
+[^art_339d-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RS 831.40, 831.401 art. 1 al. 1).
 
 ###### VII. Prohibition de faire <br>concurrence
 
@@ -5061,17 +5061,16 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 ###### Art. 343
 
-<sup>1</sup> …[^art_343-1]
+<sup>1</sup> …
 
-<sup>2</sup> Les cantons sont tenus de soumettre à une procédure simple et rapide tous les litiges résultant du contrat de travail dont la valeur litigieuse ne dépasse pas 30 000 francs; le montant de la demande détermine la valeur litigieuse, sans égard aux conclusions reconventionnelles.[^art_343-2]
+<sup>2</sup> Les cantons sont tenus de soumettre à une procédure simple et rapide tous les litiges résultant du contrat de travail dont la valeur litigieuse ne dépasse pas 30 000 francs; le montant de la demande détermine la valeur litigieuse, sans égard aux conclusions reconventionnelles.[^art_343-1]
 
 <sup>3</sup> Dans les litiges au sens de l’alinéa précédent, les parties n’ont à supporter ni émoluments ni frais judiciaires; toutefois, le juge peut infliger une amende à la partie téméraire et mettre à sa charge tout ou partie des émoluments et frais judiciaires.
 
-<sup>4</sup> Dans ces litiges, le juge établit d’office les faits et apprécie librement les preuves.[^art_343-3]
+<sup>4</sup> Dans ces litiges, le juge établit d’office les faits et apprécie librement les preuves.[^art_343-2]
 
-[^art_343-1]: Abrogé par le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-[^art_343-2]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er juin 2001 (RO 2001 1048 1049; FF 2000 3261 4497).
-[^art_343-3]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
+[^art_343-1]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er juin 2001 (RO 2001 1048 1049; FF 2000 3261 4497).
+[^art_343-2]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
 #### Chapitre II: <br>Des contrats individuels de travail de caractère spécial
 
@@ -5565,7 +5564,7 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 329*d,* | al. 2 et 3 (salaire afférent aux vacances); |
 | art. 331, | al. 1 et 2 (prestations pour la prévoyance en faveur du <br>personnel); |
 | art. 331*b* | (cession et mise en gage de créances en prestations de prévoyance);[^art_361-1] |
-| ...[^art_361-2] |  |
+| … |  |
 | art. 334, | al. 3 (résiliation en cas de contrat de longue durée); |
 | art. 335 | (résiliation du contrat); |
 | art. 336, | al. 1 (résiliation abusive); |
@@ -5579,18 +5578,16 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 339*a* | (restitution); |
 | art. 340*b,* | al. 1 et 2 (conséquences des contraventions à la prohibition de faire concurrence); |
 | art. 342, | al. 2 (effets de droit civil du droit public); |
-| ...[^art_361-3] |  |
+| … |  |
 | art. 346 | (résiliation anticipée du contrat d’apprentis sage); |
 | art. 349*c,* | al. 3 (empêchement de voyager); |
 | art. 350 | (cas spécial de résiliation); |
-| art. 350*a,* | al. 2 (restitution).[^art_361-4] |
+| art. 350*a,* | al. 2 (restitution).[^art_361-2] |
 
 <sup>2</sup> Les accords et les dispositions de contrats-types de travail et de conventions collectives qui dérogent aux dispositions susdites au détriment de l’employeur ou du travailleur, sont nuls.
 
 [^art_361-1]: Introduit par le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RS 831.42).
-[^art_361-2]: Abrogé par le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage (RS 831.42).
-[^art_361-3]: Abrogé par le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-[^art_361-4]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
+[^art_361-2]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
 ##### B. Dispositions auxquelles <br>il ne peut pas être dérogé <br>au détriment du travailleur
 
@@ -5626,7 +5623,7 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 330*a* | (certificat); |
 | art. 331, | al. 3 et 4 (contributions et renseignements en matière de prévoyance en faveur du personnel); |
 | art. 331*a* | (début et fin de la prévoyance);[^art_362-5] |
-| ...[^art_362-6] |  |
+| … |  |
 | art. 332, | al. 4 (rétribution en cas d’invention); |
 | art. 333, | al. 3 (responsabilité en cas de transfert des rapports de travail); |
 | art. 336, | al. 2 (résiliation abusive de la part de l’employeur); |
@@ -5641,7 +5638,7 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 340*a*, | al. 1 (limitations de la prohibition de faire concurrence); |
 | art. 340*c* | (fin de la prohibition de faire concurrence); |
 | art. 341, | al. 1 (impossibilité de renoncer); |
-| art. 345*a* | (obligations du maître d’apprentissage[^art_362-7]); |
+| art. 345*a* | (obligations du maître d’apprentissage[^art_362-6]); |
 | art. 346*a* | (certificat d’apprentissage); |
 | art. 349*a*, | al. 1 (salaire du voyageur de commerce); |
 | art. 349*b*, | al. 3 (paiement de la provision); |
@@ -5651,7 +5648,7 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 352*a*, | al. 3 (responsabilité du travailleur à domicile); |
 | art. 353 | (acceptation du produit du travail); |
 | art. 353*a* | (paiement du salaire); |
-| art. 353*b*, | al. 1 (paiement du salaire en cas d’empêchement de <br>travailler).[^art_362-8] |
+| art. 353*b*, | al. 1 (paiement du salaire en cas d’empêchement de <br>travailler).[^art_362-7] |
 
 <sup>2</sup> Les accords et les dispositions de contrats-types de travail et de conventions collectives qui dérogent aux dispositions susdites au détriment du travailleur, sont nuls.
 
@@ -5660,9 +5657,8 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 [^art_362-3]: Introduit par l’art. 13 de la loi du 6 oct. 1989 sur les activités de jeunesse, en vigueur depuis le 1er janv. 1991 (RS 446.1).
 [^art_362-4]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
 [^art_362-5]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RS 831.42).
-[^art_362-6]: Abrogé par le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage (RS 831.42).
-[^art_362-7]: Actuellement: de l’employeur.
-[^art_362-8]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
+[^art_362-6]: Actuellement: de l’employeur.
+[^art_362-7]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
 ### Titre onzième: Du contrat d’entreprise
 
@@ -6232,7 +6228,7 @@ La rémunération qui n’est pas déterminée s’acquitte, s’il existe un ta
 
 Le courtier perd son droit au salaire et au remboursement de ses dépenses, s’il agit dans l’intérêt du tiers contractant au mépris de ses obligations, ou s’il se fait promettre par lui une rémunération dans des circonstances où les règles de la bonne foi s’y opposaient.
 
-###### IV. ...
+###### IV. …
 
 ###### Art. 416[^art_416-1]
 
@@ -6272,9 +6268,7 @@ Les cantons peuvent soumettre à des prescriptions spéciales les agents de chan
 
 <sup>1</sup> Le chapitre relatif au courtage est applicable à titre supplétif aux agents négociateurs, le titre concernant la commission l’est aux agents stipulateurs.
 
-<sup>2</sup> …[^art_418b-1]
-
-[^art_418b-1]: Abrogé par le ch. I let. b de l’annexe à la LF du 18 déc. 1987 sur le droit international privé (RS 291).
+<sup>2</sup> …
 
 ##### B. Obligations de l’agent
 
@@ -6540,7 +6534,7 @@ Si les actes du gérant ont été ratifiés par le maître, les règles du manda
 
 <sup>2</sup> Sinon, il répond du préjudice causé par sa négligence.
 
-<sup>3</sup> Lorsqu’il y a lieu de craindre que les marchandises expédiées en commission pour être vendues ne se détériorent promptement, le commissionnaire a le droit et même, si l’intérêt du commettant l’exige, l’obligation de les faire vendre avec l’assistance de l’autorité compétente du lieu où elles se trouvent.
+<sup>3</sup> Lorsqu’il y a lieu de craindre que les marchandises expédiées en commission pour être vendues ne se détériorent promptement, le comissionnaire a le droit et même, si l’intérêt du commettant l’exige, l’obligation de les faire vendre avec l’assistance de l’autorité compétente du lieu où elles se trouvent.
 
 ###### 3. Prix fixé par le commettant
 
@@ -6857,7 +6851,7 @@ Le commissionnaire-expéditeur qui utilise une entreprise publique de transport 
 
 <sup>2</sup> Toutefois le mandataire commercial ne peut souscrire des engagements de change, emprunter ni plaider, si ce n’est en vertu de pouvoirs exprès.
 
-#### C. ...
+#### C. …
 
 ##### Art. 463[^art_463-1]
 
@@ -8412,7 +8406,7 @@ Le capital-actions ne peut être inférieur à 100 000 francs.
 
 <sup>1</sup> Les actions ne peuvent être émises qu’au pair ou à un cours supérieur. Demeure réservée l’émission de nouvelles actions destinées à remplacer celles qui ont été annulées.
 
-<sup>2</sup> et 3 ...[^art_624-1]
+<sup>2</sup> et 3 …[^art_624-1]
 
 [^art_624-1]: Abrogés par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757).
 
@@ -8638,7 +8632,7 @@ L’objet des apports en nature et les actions émises en échange, l’objet de
 
 <sup>2</sup> La personnalité est acquise de par l’inscription, même si les conditions de celle-ci n’étaient pas remplies.
 
-<sup>3</sup> Toutefois, lorsque les intérêts de créanciers ou d’actionnaires sont gravement menacés ou compromis par le fait que des dispositions légales ou statutaires ont été violées lors de la fondation, le juge peut, à la requête d’un de ces créanciers ou actionnaires, prononcer la dissolution de la société. ...[^art_643-1]
+<sup>3</sup> Toutefois, lorsque les intérêts de créanciers ou d’actionnaires sont gravement menacés ou compromis par le fait que des dispositions légales ou statutaires ont été violées lors de la fondation, le juge peut, à la requête d’un de ces créanciers ou actionnaires, prononcer la dissolution de la société. …[^art_643-1]
 
 <sup>4</sup> L’action s’éteint si elle n’est pas introduite au plus tard trois mois dès la publication dans la *Feuille officielle suisse du commerce.*
 
@@ -10185,7 +10179,7 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 - 3. entraînent pour les actionnaires une inégalité de traitement ou un préjudice non justifiés par le but de la société;
 - 4. suppriment le but lucratif de la société sans l’accord de tous les actionnaires.[^art_706-1]
 
-<sup>3</sup> et 4 ...[^art_706-2]
+<sup>3</sup> et 4 …[^art_706-2]
 
 <sup>5</sup> Le jugement qui annule une décision de l’assemblée générale est opposable à tous les actionnaires, et chacun d’eux peut s’en prévaloir.
 
@@ -10916,7 +10910,7 @@ Les livres de la société dissoute sont conservés pendant dix ans en un lieu s
 
 ##### C. Dissolution sans liquidation
 
-###### I. ...
+###### I. …
 
 ###### Art. 748 à 750[^art_748-1]
 
@@ -12370,7 +12364,7 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 <sup>1</sup> Les statuts peuvent notamment prévoir la constitution de fonds destinés soit à créer et à soutenir des institutions[^art_862-1] de prévoyance[^art_862-2] au profit d’employés et d’ouvriers de l’entreprise, soit à favoriser des associés.
 
-<sup>2</sup> à 4 ...[^art_862-3]
+<sup>2</sup> à 4 …[^art_862-3]
 
 [^art_862-1]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958 (RO 1958 389 392; FF 1956 II 845).
 [^art_862-2]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958 (RO 1958 389 392; FF 1956 II 845).
@@ -12490,9 +12484,10 @@ Ne sont pas valables les dispositions statutaires qui limitent la responsabilit�
 
 <sup>3</sup> Le règlement provisoire des obligations incombant aux associés et l’établissement du tableau de distribution peuvent être l’objet d’une plainte conformément aux dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_873-1].
 
-<sup>4</sup> Une ordonnance du Tribunal fédéral déterminera la procédure à suivre.
+<sup>4</sup> Une ordonnance du Conseil fédéral déterminera la procédure à suivre.[^art_873-2]
 
 [^art_873-1]: RS 281.1
+[^art_873-2]: Nouvelle teneur selon le ch. II 10 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 
 ###### f. Modification du régime de la responsabilité
 
@@ -12711,7 +12706,7 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>2</sup> Les personnes morales et les sociétés commerciales ne peuvent être nommées comme telles; leurs représentants sont toutefois éligibles à leur place.
 
-###### 2. ...
+###### 2. …
 
 ###### Art. 895[^art_895-1]
 
@@ -12895,7 +12890,7 @@ Sauf le cas de faillite, la dissolution de la société est communiquée au Bure
 
 <sup>5</sup> Si les statuts n’en disposent autrement, l’affectation est du ressort de l’assemblée générale.
 
-##### D. ...
+##### D. …
 
 ###### Art. 914[^art_914-1]
 
@@ -13266,14 +13261,11 @@ Celui qui, intentionnellement ou par négligence, ne procède pas à une inscrip
 
 ###### Art. 946
 
-<sup>1</sup> Lorsqu’une raison individuelle[^art_946-1] est inscrite sur le registre du commerce, un autre chef de maison ne peut en user dans la même localité, encore que ses nom et prénoms soient identiques avec ceux qui figurent dans la raison inscrite.
+<sup>1</sup> Lorsqu’une raison individuelle est inscrite sur le registre du commerce, un autre chef de maison ne peut en user dans la même localité, encore que ses nom et prénoms soient identiques avec ceux qui figurent dans la raison inscrite.
 
 <sup>2</sup> En pareil cas, il est tenu d’apporter à son nom une adjonction qui distingue nettement sa raison de commerce de la raison déjà inscrite.
 
-<sup>3</sup> Demeurent réservés, à l’égard d’une raison individuelle[^art_946-2] inscrite dans un autre lieu, les droits dérivant des dispositions relatives à la concurrence déloyale.
-
-[^art_946-1]: Actuellement: entreprise individuelle
-[^art_946-2]: Actuellement: entreprise individuelle
+<sup>3</sup> Demeurent réservés, à l’égard d’une raison individuelle inscrite dans un autre lieu, les droits dérivant des dispositions relatives à la concurrence déloyale.
 
 ##### III. Raisons <br>sociales
 
@@ -15641,7 +15633,7 @@ Tout obligataire qui n’a pas adhéré aux décisions visées par les art. 1180
 
 ##### Dispositions transitoires de la loi fédérale du 30 mars 1911
 
-I. Le titre final du code civil[^dispositions_transitoires_de_la_loi_fédé-1] reçoit les modifications suivantes: <br>les art. 58 et 59 de ce titre sont abrogés. <br>les art. 60 et 61 deviennent les art. 58 et 59. <br>l’art. 62 devient l’art. 60; il est modifié comme il suit: <br>...
+I. Le titre final du code civil[^dispositions_transitoires_de_la_loi_fédé-1] reçoit les modifications suivantes: <br>les art. 58 et 59 de ce titre sont abrogés. <br>les art. 60 et 61 deviennent les art. 58 et 59. <br>l’art. 62 devient l’art. 60; il est modifié comme il suit: <br>…
 
 l’art. 63, al. 1 et 2 devient l’art. 61.
 
@@ -15664,7 +15656,7 @@ L’art. 219[^art_1-1] de la loi fédérale du 11 avril 1889 sur la poursuite po
 
 «Troisième classe,
 
-d. ...
+d. …
 
 [^art_1-1]: Cet art. a été partiellement modifié.
 [^art_1-2]: RS 281.1
@@ -15865,7 +15857,7 @@ Art. 326bis
 …
 
 [^art_4-1]: RS 311.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
-[^art_4-2]: Cet art. a actuellement une nouvelle teneur.
+[^art_4-2]: Cet art. est abrogé.
 
 ###### Art. 5
 
@@ -16029,7 +16021,7 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 [^art_6-8]: RS 221.215.311
 [^art_6-9]: [RO 1962 1127, 1964 423 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]
 [^art_6-10]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RO 1979 1687 art. 75]
-[^art_6-11]: RS 822.11
+[^art_6-11]: RS 822.11. L'art. 64 a actuellement une nouvelle teneur.
 
 ###### Adaptation <br>des rapports juridiques nés sous l’empire <br>de l’ancien droit
 
@@ -16068,7 +16060,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 L’art. 219[^art_2-6] de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_2-7] est complété par la disposition suivante:
 
-«Troisième classe, <br>c. ...
+«Troisième classe, <br>c. …
 
 [^art_2-6]: Cet art. a été partiellement modifié.
 [^art_2-7]: RS 281.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
@@ -16151,7 +16143,7 @@ Si des sociétés anonymes, sociétés en commandite par actions et sociétés c
 
 <sup>2</sup> Lorsqu’une telle décision a été appliquée pour l’établissement d’un bilan, il en est fait mention dans ce dernier.
 
-###### II. ...
+###### II. …
 
 ###### Art. 6[^art_6-12]
 
@@ -16219,7 +16211,7 @@ Les dispositions de l’ordonnance du 20 février 1918[^art_13-2] sur la communa
 [^art_13-2]: [RO 34 231, 35 301, 36 637 913]
 [^art_13-3]: [RO 51 684, 53 454, 57 1549, 58 936, 62 1072, 63 1343]
 
-###### H. ...
+###### H. …
 
 ###### Art. 14[^art_14-3]
 
@@ -16430,9 +16422,9 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 [^dispositions_finales_du_chapitre_ii_du_t-1]: Introduites par le ch. II de la LF du 1er avril 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820 830; FF 1947 III 905).
 
 - 1. L’art. 657, al. 3[^dispositions_finales_du_chapitre_ii_du_t-2], du code des obligations est supprimé; un dernier alinéa de la teneur suivante est ajouté à cet article:
-- .. .
+- …
 - 2. Les art. 71, al. 1, 72, al. 1 et 73, de la loi fédérale du 28 septembre 1944 instituant des mesures juridiques en faveur de l’industrie hôtelière et de la broderie[^dispositions_finales_du_chapitre_ii_du_t-3] sont abrogés et remplacés par les dispositions suivantes:
-- .. .[^dispositions_finales_du_chapitre_ii_du_t-4]
+- …[^dispositions_finales_du_chapitre_ii_du_t-4]
 - 3. Les décisions de la communauté votées sous le régime de l’ancien droit demeurent valables sous celui du nouveau droit.
 - Les décisions votées après l’entrée en vigueur de la présente loi sont soumises aux prescriptions du nouveau droit.
 - Toutefois, lorsqu’un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l’ancien droit, de facilités égales ou correspondantes à celles que prévoit l’art. 1170, il en sera tenu équitablement compte lors de l’application de cette disposition.
