@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20080801/fr"
-version_date: "2008-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20081001/fr"
+version_date: "2008-10-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er août 2008)
+du 21 décembre 1937 (Etat le 1er octobre 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2197,13 +2197,16 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 sera puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^art_161-1]
 
-3\. Sont considérés comme faits, au sens des ch. 1 et 2, l’émission imminente de nouveaux droits de participation, un regroupement d’entreprises ou tout fait analogue d’importance comparable.
+3\. ...[^art_161-2]
 
-4\. Lorsque le regroupement de deux sociétés anonymes est envisagé, les ch. 1 à 3 s’appliquent aux deux sociétés.
+4.[^art_161-3] Lorsque le regroupement de deux sociétés anonymes est envisagé, les ch. 1 et 2 s’appliquent aux deux sociétés.
 
-5\. Les ch. 1 à 4 sont applicables par analogie lorsque l’exploitation de la connaissance d’un fait confidentiel porte sur des parts sociales, autres titres, effets comptables ou options correspondantes d’une société coopérative ou d’une société étrangère.
+5.[^art_161-4] Les ch. 1, 2 et 4 sont applicables par analogie lorsque l’exploitation de la connaissance d’un fait confidentiel porte sur des parts sociales, autres titres, effets comptables ou options correspondantes d’une société coopérative ou d’une société étrangère.
 
 [^art_161-1]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
+[^art_161-2]: Abrogé par le ch. I de la LF du 20 mars 2008, avec effet au 1er oct. 2008 (RO 2008 4501 4502; FF 2007 413).
+[^art_161-3]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 4501 4502; FF 2007 413).
+[^art_161-4]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 4501 4502; FF 2007 413).
 
 ##### Manipulation <br>de cours
 
@@ -4370,10 +4373,11 @@ Seront punis de l’amende:
 
 4\. Celui qui, en qualité de créancier gagiste, détient des biens appartenant à un failli et qui ne les aura pas remis aux liquidateurs à l’expiration du délai légal (art. 324, al. 2, LP);
 
-5\. Le tiers qui aura contrevenu à son obligation de renseigner et de remettre les objets conformément aux art. 57*a*, al 1, 91, al. 4, 163, al. 2, 222, al. 4, et 345, al. 1, de la LP.
+5\. Le tiers qui aura contrevenu à son obligation de renseigner et de remettre les objets conformément aux art. 57*a*, al 1, 91, al. 4, 163, al. 2, 222, al. 4, et 345, al. 1,[^art_324-3] de la LP.
 
 [^art_324-1]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
 [^art_324-2]: RS 281.1
+[^art_324-3]: Actuellement «art. 341 al. 1».
 
 #### Inobservation <br>des prescriptions légales sur la comptabilité
 
