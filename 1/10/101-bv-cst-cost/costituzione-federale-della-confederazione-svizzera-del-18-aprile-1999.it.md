@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20080101/it"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20081130/it"
+version_date: "2008-11-30"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 1° gennaio 2008)
+del 18 aprile 1999 (Stato 30 novembre 2008)
 
 ## Preambolo
 
@@ -33,7 +33,7 @@ Consci che libero è soltanto chi usa della sua libertà e che la forza di un po
 
 *si sono dati la presente Costituzione*[^preambolo-1]*:*
 
-[^preambolo-1]: Accettata nella votazione popolare del 18 aprile 1999 (DF del 18 dic. 1998, DCF dell’11 ago. 1999 – RU 1999 2556; FF 1997 I 1, 1999 151 4968).
+[^preambolo-1]: Accettata nella votazione popolare del 18 apr. 1999 (DF del 18 dic. 1998, DCF dell’11 ago. 1999 – RU 1999 2556; FF 1997 I 1, 1999 151 4968).
 
 ## Titolo primo: Disposizioni generali
 
@@ -1293,6 +1293,12 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 
 [^art_123a-1]: Accettato nella votazione popolare dell’8 feb. 2004 (DF del 20 giu. 2003, DCF del 21 apr. 2004 – RU 2004 2341; FF 2000 2947, 2001 3063, 2003 3833, 2004 1935).
 
+##### Art. 123*b*[^art_123bimprescrittibilit-1] Imprescrittibilità dell’azione penale e della pena per <br>gli autori di reati sessuali o di pornografia commessi su <br>fanciulli impuberi
+
+L’azione penale e la pena per i reati sessuali o di pornografia commessi su fanciulli impuberi sono imprescrittibili.
+
+[^art_123bimprescrittibilit-1]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 13 nov. 2008 (DF del 13 giu. 2008, DCF del 23 gen. 2009 – RU 2009 471; FF 2006 3529, 2007 4931, 2008 4577, 2009 483).
+
 ##### Art. 124 Aiuto alle vittime di reati
 
 La Confederazione e i Cantoni provvedono affinché chi sia stato leso nella sua integrità fisica, psichica o sessuale in seguito a un reato riceva aiuto, nonché un’equa indennità qualora gliene siano derivate difficoltà economiche.
@@ -2121,7 +2127,7 @@ Fino all’emanazione della nuova legge federale, l’imposta sulla birra è ris
 [^art_196disposizioni-3]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057 1058; FF 2003 1361, 2004 1175, 2005 849).
 [^art_196disposizioni-4]: RS 822.11
 [^art_196disposizioni-5]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765 5771; FF 2002 2065, 2003 5745, 2005 849).
-[^art_196disposizioni-6]: Trattasi dell’ art. 126 nel testo del 18 apr. 1999.
+[^art_196disposizioni-6]: Trattasi dell’art. 126 nel testo del 18 apr. 1999.
 [^art_196disposizioni-7]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057 1058; FF 2003 1361, 2004 1175, 2005 849).
 [^art_196disposizioni-8]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057 1058; FF 2003 1361, 2004 1175, 2005 849).
 [^art_196disposizioni-9]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765 5771; FF 2002 2065, 2003 5745, 2005 849).
@@ -3119,6 +3125,7 @@ Famiglia 8, 14, 41, 108, 116
 
 Fanciulli
 
+- – impuberi 123*b*
 - – misure educative 123
 - – naturalizzazione dei fanciulli apolidi 38
 - – obiettivi sociali 41
@@ -3302,6 +3309,11 @@ Imposte
 - – indirette 85, 86, 106, 130–132, 196 n. 14 e15
 - – princìpi 127
 - – regime fiscale 127
+
+Imprescrittibilità
+
+- – dell’azione penale 123b
+- – della penale 123*b*
 
 Imprese dominanti sul mercato 96
 
@@ -3822,6 +3834,8 @@ Popolo svizzero (Preambolo), 1
 
 Popolo, approvazione del 51
 
+Pornografia 123*b*
+
 Posizione sociale 8
 
 Poste 92
@@ -4016,6 +4030,8 @@ Realizzazione
 
 - – di opere pubbliche 81
 - – delle strade nazionali 83
+
+Reati sessuali 123*b*
 
 Reclamo contro i trattati intercantonali 172, 186
 

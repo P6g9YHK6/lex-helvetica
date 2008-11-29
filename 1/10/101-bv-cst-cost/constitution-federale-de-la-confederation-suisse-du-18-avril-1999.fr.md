@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20080101/fr"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20081130/fr"
+version_date: "2008-11-30"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 1er janvier 2008)
+du 18 avril 1999 (Etat le 30 novembre 2008)
 
 ## Préambule
 
@@ -1293,6 +1293,12 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 
 [^art_123a-1]: Accepté en votation populaire du 8 fév. 2004 (AF du 20 juin 2003, ACF du 21 avril 2004 – RO 2004 2341; FF 2000 3124, 2001 3265, 2003 3979, 2004 2045).
 
+##### Art. 123*b*[^art_123bimprescriptibilit-1] Imprescriptibilité de l’action pénale et de la peine <br>pour les auteurs d’actes d’ordre sexuel ou pornographique <br>sur des enfants impubères
+
+L’action pénale et la peine pour un acte punissable d’ordre sexuel ou pornographique sur un enfant impubère sont imprescriptibles.
+
+[^art_123bimprescriptibilit-1]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 30 nov. 2008 (AF du 13 juin 2008, ACF du 23 janv. 2009 – RO 2009 471; FF 2006 3529, 2007 5099, 2008 4749, 2009 499).
+
 ##### Art. 124 Aide aux victimes
 
 La Confédération et les cantons veillent à ce que les victimes d’une infraction portant atteinte à leur intégrité physique, psychique ou sexuelle bénéficient d’une aide et reçoivent une juste indemnité si elles connaissent des difficultés matérielles en raison de l’infraction.
@@ -1652,7 +1658,7 @@ Les séances des conseils sont publiques. La loi peut prévoir des exceptions.
 <sup>3</sup> Doivent cependant être adoptés à la majorité des membres de chaque conseil:
 
 - a. la déclaration d’urgence des lois fédérales;
-- b. les dispositions relatives aux subventions, ainsi que les crédits d’engagement et les plafonds de dépenses, s’ils entraînent de nouvelles dépenses uniques de plus de 20 millions de francs ou de nouvelles dépenses périodiques de plus de 2 millions de francs.
+- b. les dispositions relatives aux subventions, ainsi que les crédits d’engagement et les plafonds de dépenses, s’ils entraînent de nouvelles dépenses uniques de plus de 20 millions de francs ou de nouvelles dépenses périodiques de plus de 2 millions de francs;
 - c. [^art_159quorum-1] l’augmentation des dépenses totales en cas de besoins financiers exceptionnels aux termes de l’art. 126, al. 3.
 
 <sup>4</sup> L’Assemblée fédérale peut adapter les montants visés à l’al. 3, let. b, au renchérissement par une ordonnance.[^art_159quorum-2]
@@ -1996,7 +2002,7 @@ Le trafic de transit des marchandises doit avoir été transféré de la route a
 |  | – est supérieur à 12 t et inférieur ou égal à 18 t | 2000 |  |
 |  | – est supérieur à 18 t et inférieur ou égal à 26 t | 3000 |  |
 |  | – est supérieur à 26 t | 4000 |  |
-|  | b. | pour les remorques dont le tonnage | 650 |
+|  | b. | pour les remorques dont le tonnage |  |
 |  | – est supérieur à 3,5 t et inférieur ou égal à 8 t | 650 |  |
 |  | – est supérieur à 8 t et inférieur ou égal à 10 t | 1500 |  |
 |  | – est supérieur à 10 t | 2000 |  |
@@ -3057,6 +3063,7 @@ Energie nucléaire 90, 196 ch. 4
 
 Enfant
 
+- – acte sur un enfant impubère 123*b*
 - – activités extra-scolaires 67
 - – buts sociaux 41
 - – enseignement de base 62
@@ -3392,6 +3399,8 @@ Impôts
 - – principes généraux 127
 
 Impôts à la consommation <br>131, 134
+
+Imprescriptibilité 123*b*
 
 Incompatibilités 144
 
@@ -3960,6 +3969,8 @@ Population
 
 - – protection de la 57, 58
 - – statistique 65
+
+Pornographie enfantine 123*b*
 
 Praticabilité des routes nationales 83
 
@@ -4581,7 +4592,7 @@ Votations populaires
 
 - – fédérales 136
 - – référendum facultatif 141, 141*a*, 142
-- <br>– référendum obligatoire 140, 141*a*, 142
+- – référendum obligatoire 140, 141*a*, 142
 - – sur des initiatives 138, 139, 139*a*, 139*b*, 139 ancien
 - – sur des lois fédérales déclarées <br>urgentes 165
 
