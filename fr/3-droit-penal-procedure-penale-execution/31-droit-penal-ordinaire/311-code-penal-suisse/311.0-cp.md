@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20081001/fr"
-version_date: "2008-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20081205/fr"
+version_date: "2008-12-05"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er octobre 2008)
+du 21 décembre 1937 (Etat le 5 décembre 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -4702,54 +4702,11 @@ Chaque canton désigne une autorité judiciaire unique appelée à approuver les
 
 #### 1. Entraide en matière de <br>police.
 
-##### a. Système de recherche <br>informatisé de police (RIPOL)
+##### a. ...
 
-###### Art. 349
+###### Art. 349[^art_349-1]
 
-<sup>1</sup> La Confédération gère, en coopération avec les cantons, un système de recherche informatisé de personnes et d’objets (RIPOL) afin d’assister les autorités fédérales et cantonales dans l’accomplissement des tâches légales suivantes:
-
-- a. arrestation de personnes ou recherche de leur lieu de séjour dans le cadre d’une enquête pénale ou de l’exécution d’une peine ou d’une mesure;
-- b. internement dans le cadre de l’exécution d’une mesure tutélaire ou privative de liberté à des fins d’assistance;
-- c. recherche du lieu de séjour de personnes disparues;
-- d. contrôle des mesures d’éloignement prises à l’égard d’étrangers en vertu de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^art_349-1];
-- e. diffusion des interdictions d’utiliser un permis de conduire étranger non valable en Suisse;
-- f. recherche du lieu de séjour de conducteurs de véhicules à moteur non couverts par une assurance RC;
-- g. recherche de véhicules et d’objets perdus ou volés;
-- h. [^art_349-2] annonce de personnes frappées d’une interdiction de se rendre dans un pays donné au sens de l’art. 24*c* de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_349-3].
-
-<sup>2</sup> Dans le cadre de l’al. 1, les autorités suivantes peuvent diffuser des signalements par le RIPOL:
-
-- a. Office fédéral de la police;
-- b. Ministère public de la Confédération;
-- c. Autorité centrale en matière d’enlèvement international d’enfants;
-- d. [^art_349-4] Office fédéral des migrations;
-- e. …[^art_349-5]
-- f. Direction générale des douanes;
-- g. autorités de justice militaire;
-- h. autorités cantonales de police et autres autorités cantonales civiles.
-
-<sup>3</sup> Les autorités suivantes peuvent obtenir des données du RIPOL pour l’accomplissement des tâches mentionnées à l’al. 1:
-
-- a. autorités mentionnées à l’al. 2;
-- b. postes frontières;
-- c. service des recours du Département fédéral de justice et police;
-- d. représentations suisses à l’étranger;
-- e. organes d’INTERPOL;
-- f. offices de circulation routière;
-- g. autorités cantonales de police des étrangers;
-- h. autres autorités judiciaires et administratives.
-
-<sup>4</sup> Le Conseil fédéral:
-
-- a. règle les modalités, notamment la responsabilité en matière de traitement des données, les catégories de données saisies, la durée de conservation de ces données et la collaboration avec les cantons;
-- b. désigne les autorités qui peuvent introduire des données personnelles en ligne, celles qui peuvent les consulter en ligne et celles auxquelles des données peuvent être communiquées cas par cas;
-- c. règle les droits de procédure des personnes concernées, notamment la consultation de leurs données ainsi que leur rectification, leur archivage et leur destruction.
-
-[^art_349-1]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
-[^art_349-2]: Introduite par le ch. II de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
-[^art_349-3]: RS 120
-[^art_349-4]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1er janv. 2005 (RO 2004 4655).
-[^art_349-5]: Abrogé par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005 (RO 2004 4655).
+[^art_349-1]: Abrogé par le ch. 5 de l'annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RS 361).
 
 ##### b. Collaboration avec <br>INTERPOL.
 
@@ -4805,70 +4762,25 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 - c. postes frontière;
 - d. autorités de police des cantons.
 
-<sup>3</sup> Les données visées à l’al. 1 peuvent être communiquées aux autorités suivantes:
+<sup>3</sup> Les données personnelles se rapportant aux données signalétiques visées à l’al. 1 sont traitées dans des systèmes d’information séparés, à savoir les systèmes régis par la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^art_354-1], la loi fédérale du 26 juin 1998 sur l’asile[^art_354-2] et la loi fédérale du 16 décembre 2005 sur les étrangers[^art_354-3]. Le système d’information fondé sur les profils d’ADN est régi par la loi fédérale du 20 juin 2003 sur les profils d’ADN[^art_354-4].[^art_354-5]
 
-- a. autorités énumérées à l’al. 2;
-- b. Ministère public de la Confédération;
-- c. Office fédéral des migrations[^art_354-1];
-- d. …[^art_354-2]
-- 4 Le Conseil fédéral:
+<sup>4</sup> Le Conseil fédéral:
+
 - a. règle les modalités, notamment la responsabilité en matière de traitement des données, les catégories de données saisies, la durée de conservation de ces données et la collaboration avec les cantons;
 - b. désigne les autorités qui peuvent introduire et consulter les données personnelles en ligne et les autorités auxquelles des données peuvent être communiquées cas par cas;
 - c. règle les droits de procédure des personnes concernées, notamment la consultation de leurs données ainsi que leur rectification, leur archivage et leur destruction.
 
-[^art_354-1]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^art_354-2]: La désignation de l’unité administrative a été supprimée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_354-1]: RS 361
+[^art_354-2]: RS 142.31
+[^art_354-3]: RS 142.20
+[^art_354-4]: RS 363
+[^art_354-5]: Nouvelle teneur selon le ch. 5 de l'annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
 
-##### d. Système informatisé de gestion et d’indexation de dossiers et de personnes de l’Office fédéral de la police
+##### d. ...
 
-###### Art. 355
+###### Art. 355[^art_355-1]
 
-<sup>1</sup> L’Office fédéral de la police gère un système informatisé de gestion et d’indexation de dossiers et de personnes (IPAS). Le système IPAS peut contenir des données sensibles et des profils de la personnalité. Les données de ce système ne peuvent être traitées que dans les buts suivants:
-
-- a. constater si l’Office fédéral de la police traite des données se rapportant à une personne déterminée;
-- b. traiter des données concernant les affaires de l’Office fédéral de la police;
-- c. organiser le déroulement des travaux de manière efficace et rationnelle;
-- d. gérer le suivi des dossiers;
-- e. établir des statistiques.
-
-<sup>2</sup> En vue de poursuivre les buts énoncés à l’al. 1, let. a, c et d, le système IPAS contient les données suivantes:
-
-- a. identité des personnes dont l’Office fédéral de la police traite des données;
-- b. désignation des services de l’Office fédéral de la police dans lesquels une personne déterminée est répertoriée;
-- c. désignation des systèmes d’information de l’Office fédéral de la police dans lesquels une personne déterminée est répertoriée, à l’exception des systèmes visés à l’art. 11 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^art_355-1];
-- d. données nécessaires à la localisation et à la gestion correcte des dossiers et des entrées électroniques ainsi qu’au suivi des dossiers.
-
-<sup>3</sup> En vue de poursuivre le but énoncé à l’al. 1, let. b, le système contient en outre, séparément des données mentionnées à l’al. 2, des données relatives aux affaires relevant des domaines suivants:
-
-- a. entraide internationale;
-- b. extradition;
-- c. service d’identification;
-- d. police administrative relevant de la compétence de l’Office fédéral de la police;
-- e. Interpol.
-
-<sup>4</sup> Le système contient en outre des documents relatifs à des personnes sur support papier ou stockés électroniquement sous forme d’images et d’entrées électroniques, à l’exception des documents et des entrées relatives aux affaires traitées par les Offices centraux de police criminelle.
-
-<sup>5</sup> Outre l’Office fédéral de la police, l’autorité fédérale compétente pour le traitement des données d’identification peut traiter les données contenues dans le système IPAS.
-
-<sup>6</sup> Les autorités ci-après peuvent consulter en ligne les données du système IPAS mentionnées à l’al. 2, let. a, b et c:
-
-- a. Ministère public de la Confédération lors de l’exécution d’enquêtes de police judiciaire;
-- b. autorités fédérales qui remplissent les tâches visées à l’art. 2, al. 3, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_355-2];
-- c. autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visées à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure.
-
-<sup>7</sup> Les autorités fédérales chargées de remplir des tâches relevant des douanes et de la police des frontières peuvent interroger le système en ligne afin de savoir si une personne est enregistrée auprès des Offices centraux ou du service Interpol de l’Office fédéral de la police.
-
-<sup>8</sup> Le Conseil fédéral fixe les modalités, notamment en ce qui concerne:
-
-- a. la responsabilité en matière de traitement des données, les catégories de données saisies et la durée de conservation de ces données;
-- b. les services de l’Office fédéral de la police qui peuvent introduire et consulter les données personnelles en ligne et les autorités auxquelles des données personnelles peuvent être communiquées cas par cas;
-- c. l’autorisation d’accès aux données, en particulier à celles mentionnées aux al. 2, let. b et c, 3 et 4;
-- d. les droits des personnes concernées, notamment la consultation de leurs données ainsi que leur rectification, leur archivage et leur destruction.
-
-<sup>9</sup> L’application de l’art. 14 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération est réservée pour ce qui est du droit à l’information.
-
-[^art_355-1]: RS 360
-[^art_355-2]: RS 120
+[^art_355-1]: Abrogé par le ch. 5 de l'annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RS 361).
 
 ##### e. Coopération avec Europol.
 
@@ -4905,63 +4817,9 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 [^art_355c-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RS 362).
 [^art_355c-2]: Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la création de droits et d’obligations entre ces Etats dans le domaine de la coopération Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.360.598.1).
 
-###### Partie nationale <br>du Système d’information Schengen.
-
 ###### Art. 355*d*[^art_355d-1]
 
-<sup>1</sup> L’Office fédéral de la police crée et exploite, en collaboration avec d’autres autorités fédérales et cantonales, la partie nationale du Système d’information Schengen (N-SIS). Le N-SIS est un système automatisé de traitement des données dans lequel sont enregistrés les signalements internationaux; il contient des données relatives aux personnes, aux véhicules et aux autres objets recherchés.
-
-<sup>2</sup> Les services fédéraux et cantonaux utilisent le N-SIS dans l’accomplissement des tâches légales suivantes:
-
-- a. arrestation de personnes ou, si une arrestation n’est pas possible, recherche de leur lieu de séjour aux fins d’une enquête pénale, de l’exécution d’une peine ou d’une mesure ou encore d’une extradition;
-- b. prononcé et contrôle d’interdictions et de restrictions d’entrée à l’encontre de personnes non ressortissantes d’un Etat lié par un des accords d’association à Schengen[^art_355d-2];
-- c. recherche du lieu de séjour de personnes disparues;
-- d. internement et mise en détention de personnes afin d’assurer leur propre protection ou de faire appliquer des mesures tutélaires, des mesures privatives de liberté ou des mesures visant à la prévention de menaces;
-- e. recherche du domicile ou du lieu de séjour de témoins, de prévenus, d’inculpés ou de personnes condamnées dans le cadre ou au terme d’une procédure pénale;
-- f. surveillance discrète ou contrôle ciblé de personnes et de véhicules en vue d’une poursuite pénale ou pour prévenir les risques pour la sécurité publique;
-- g. recherche de véhicules et d’objets perdus ou volés.
-
-<sup>3</sup> Afin d’accomplir les tâches définies à l’al. 2, les services suivants peuvent annoncer des signalements en vue de leur enregistrement dans le N-SIS:
-
-- a. Office fédéral de la police;
-- b. Ministère public de la Confédération;
-- c. Office fédéral de la justice;
-- d. autorités cantonales de police et de poursuite pénale;
-- e. autorités d’exécution des peines;
-- f. autorités de justice militaire;
-- g. Office fédéral des migrations;
-- h. représentations suisses à l’étranger;
-- i. autorités cantonales et communales de police des étrangers;
-- j. autres autorités cantonales désignées par une ordonnance du Conseil fédéral qui accomplissent les tâches définies à l’al. 2, let. c et d.
-
-<sup>4</sup> Les services suivants peuvent consulter en ligne les données figurant dans le N-SIS pour l’accomplissement des tâches définies à l’al. 2:
-
-- a. Office fédéral de la police, Ministère public de la Confédération, Office fédéral de la justice, autorités cantonales de police et de poursuite pénale, autorités douanières et de police des frontières;
-- b. Office fédéral des migrations, représentations suisses à l’étranger, et autorités cantonales et communales de police des étrangers, pour autant que ces données leur soient nécessaires pour contrôler les signalements conformément à l’al. 2, let. b.
-
-<sup>5</sup> La consultation des données du N-SIS peut s’effectuer par le biais d’une interface commune à d’autres systèmes d’information de police, pour autant que les utilisateurs y soient dûment habilités.
-
-<sup>6</sup> Des données contenues dans le RIPOL et dans le Registre central des étrangers (RCE) peuvent, si nécessaire, être transférées dans le N-SIS par une procédure automatisée.
-
-<sup>7</sup> Le Conseil fédéral se fonde sur les accords d’association à Schengen pour régler les points suivants:
-
-- a. l’autorisation d’accès concernant le traitement des différentes catégories de données;
-- b. la durée de conservation des données, la sécurité des données et la collaboration avec d’autres autorités fédérales et les cantons;
-- c. les autorités énumérées à l’al. 3 qui sont autorisées à saisir des catégories de données directement dans le NSIS;
-- d. les autorités et les catégories de tiers auxquelles des données peuvent être communiquées dans des cas d’espèce;
-- e. les droits des personnes concernées, notamment en matière de renseignements et de consultation, de rectification et de destruction de leurs données;
-- f. le devoir d’informer après coup les personnes concernées de la destruction de leur signalement dans le N-SIS conformément à l’al. 3:
-  - 1. lorsque la saisie du signalement dans le N-SIS n’était pas reconnaissable pour ces personnes,
-  - 2. lorsqu’aucun intérêt prépondérant de la poursuite pénale ou de tiers ne s’y oppose, et
-  - 3. lorsqu’il n’en résulte pas un surcroît de travail disproportionné;
-- g. la responsabilité des organes fédéraux et cantonaux chargés de la protection des données.
-
-<sup>8</sup> S’agissant des droits visés à l’al. 7, let. e et f, l’art. 18 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_355d-3] et l’art. 14 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^art_355d-4] sont réservés.
-
-[^art_355d-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RS 362).
-[^art_355d-2]: Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la création de droits et d’obligations entre ces Etats dans le domaine de la coopération Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.360.598.1).
-[^art_355d-3]: RS 120
-[^art_355d-4]: RS 360
+[^art_355d-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin (RS 362). Abrogé par le ch. II de l'annexe 2 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RS 361).
 
 ###### Bureau SIRENE
 
