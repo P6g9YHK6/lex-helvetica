@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20080701/fr"
-version_date: "2008-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20081205/fr"
+version_date: "2008-12-05"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er juillet 2008)
+du 10 décembre 1907 (Etat le 5 décembre 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -600,15 +600,16 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 <sup>4</sup> Les autorités suivantes peuvent accéder en ligne aux données nécessaires à la vérification de l’identité d’une personne:
 
 - 1. les autorités d’établissement au sens de la loi fédérale du 22 juin 2001 sur les documents d’identité des ressortissants suisses[^art_43a-2];
-- 2. le service fédéral qui gère le système de recherche informatisé de police prévu à l’art. 351bis du code pénal[^art_43a-3] et les services de filtrage des corps de police cantonaux et municipaux raccordés à ce système de recherche;
-- 3. le service fédéral qui tient le casier judiciaire informatisé prévu à l’art. 359 du code pénal[^art_43a-4];
-- 4. le service fédéral chargé de la recherche de personnes disparues[^art_43a-5].
+- 2. [^art_43a-3] le service fédéral qui gère le système de recherche informatisé de police prévu à l’art. 15 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^art_43a-4] et les services de filtrage des corps de police cantonaux et municipaux raccordés à ce système de recherche;
+- 3. le service fédéral qui tient le casier judiciaire informatisé prévu à l’art. 359 du code pénal[^art_43a-5];
+- 4. le service fédéral chargé de la recherche de personnes disparues[^art_43a-6].
 
 [^art_43a-1]: Introduit par le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
 [^art_43a-2]: RS 143.1
-[^art_43a-3]: RS 311.0. Actuellement «art. 349».
-[^art_43a-4]: RS 311.0. Actuellement «art. 365».
-[^art_43a-5]: Office fédéral de la police
+[^art_43a-3]: Nouvelle teneur selon le ch. 4 de l'annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
+[^art_43a-4]: RS 361
+[^art_43a-5]: RS 311.0. Actuellement «art. 365».
+[^art_43a-6]: Office fédéral de la police
 
 ##### B. Organisation
 

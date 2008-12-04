@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20081001/it"
-version_date: "2008-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20081205/it"
+version_date: "2008-12-05"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 1° ottobre 2008)
+del 21 dicembre 1937 (Stato 5  dicembre 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -4563,53 +4563,11 @@ Ciascun Cantone designa un’autorità giudiziaria unica per approvare le misure
 
 ### 1. Assistenza in materia di polizia
 
-#### a. Sistema di ricerca informatizzato di polizia (RIPOL)
+#### a. ...
 
-##### Art. 349
+##### Art. 349[^art_349-1]
 
-<sup>1</sup> La Confederazione gestisce, insieme ai Cantoni, un sistema di ricerca informatizzato di persone e oggetti (RIPOL), allo scopo di assistere le autorità federali e cantonali nell’adempimento dei compiti legali seguenti:
-
-- a. arresto di persone o ricerca della loro dimora nell’ambito di un’inchiesta penale o dell’esecuzione di una pena o di una misura;
-- b. internamento di persone in caso di misure tutorie o di privazione della libertà a fini assistenziali;
-- c. ricerca della dimora delle persone scomparse;
-- d. controllo delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931[^art_349-1] concernente la dimora e il domicilio degli stranieri;
-- e. comunicazione di disconoscimenti di licenze di condurre straniere;
-- f. ricerca della dimora dei conducenti dei veicoli a motore senza protezione assicurativa;
-- g. ricerca di veicoli e oggetti perduti o rubati;
-- h.[^art_349-2] comunicazione di persone nei confronti delle quali è stato pronunciato un divieto di recarsi in Paese determinato ai sensi dell’articolo 24c della legge federale del 21 marzo 1997[^art_349-3] sulle misure per la salvaguardia della sicurezza interna.
-
-Nell’ambito previsto dal capoverso 1, le autorità seguenti possono diffondere segnalazioni tramite il RIPOL:
-
-- a. Ufficio federale di polizia;
-- b. Ministero pubblico della Confederazione;
-- c. Ufficio centrale per la repressione del rapimento internazionale dei minori;
-- d.[^art_349-4] Ufficio federale della migrazione;
-- e. ...[^art_349-5]
-- f. Direzione generale delle dogane;
-- g. autorità della giustizia militare;
-- h. autorità cantonali di polizia e altre autorità cantonali civili.
-
-<sup>3</sup> Le autorità seguenti possono ottenere dati dal RIPOL per lo svolgimento dei compiti secondo il capoverso 1:
-
-- a. autorità elencate nel capoverso 2;
-- b. uffici di confine; c. Servizio dei ricorsi del Dipartimento federale di giustizia e polizia;
-- d. rappresentanze svizzere all’estero;
-- e. organi d’INTERPOL;
-- f. uffici della circolazione stradale;
-- g. autorità cantonali di polizia degli stranieri;
-- h. altre autorità giudiziarie e amministrative.
-
-<sup>4</sup> Il Consiglio federale:
-
-- a. disciplina le modalità, segnatamente la responsabilità del trattamento dei dati, il genere dei dati raccolti e la durata di conservazione dei dati e la collaborazione con i Cantoni;
-- b. designa le autorità che possono introdurre direttamente dati nel RIPOL, quelle che possono consultarlo direttamente e quelle cui i dati possono essere di caso in caso comunicati;
-- c. disciplina i diritti procedurali delle persone interessate, in particolare la consultazione dei dati nonché la loro rettifica, archiviazione e distruzione.
-
-[^art_349-1]: [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197  all. n. 3 3459 all. n. 1 4745 all. n. 1,  
-[^art_349-2]: Introdotta dal n. II della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703 3709; FF 2005 5009). 
-[^art_349-3]: RS 120
-[^art_349-4]: Nuovo testo giusta il n. I 3 dell’O del 3 nov. 2004 concernente l’adeguamento delle disposizioni legali in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 1° gen. 2005 (RU 2004 4655). 
-[^art_349-5]: Abrogata dal n. I 3 dell’O del 3 nov. 2004 concernente l’adeguamento delle disposizioni legali in seguito alla fusione degli uffici federali IMES e UFR, con effetto dal 1° gen. 2005 (RU 2004 4655). 
+[^art_349-1]: Abrogato dal n. 5 dell'all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RS 361). 
 
 #### b. Collaborazione con INTERPOL Competenza
 
@@ -4663,12 +4621,7 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 - c. i posti di confine;
 - d. le autorità cantonali di polizia.
 
-<sup>3</sup> I dati di cui al capoverso 1 possono essere comunicati:
-
-- a. alle autorità di cui al capoverso 2;
-- b. al Ministero pubblico della Confederazione;
-- c.[^art_354-1] all’Ufficio federale della migrazione;
-- d. …[^art_354-2]
+<sup>3</sup> I dati personali inerenti ai dati segnaletici secondo il capoverso 1 sono trattati in sistemi d’informazione separati, disciplinati dalla legge federale del 13 giugno 2008[^art_354-1] sui sistemi d’informazione di polizia della Confederazione, dalla legge federale del 26 giugno 1998[^art_354-2] sull’asilo e dalla legge federale del 16 dicembre 2005[^art_354-3] sugli stranieri. Il sistema d’informazione basato sui profili del DNA è disciplinato dalla legge del 20 giugno 2003[^art_354-4] sui profili del DNA.[^art_354-5]
 
 <sup>4</sup> Il Consiglio federale:
 
@@ -4676,58 +4629,17 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 - b. designa le autorità che mediante procedura di richiamo possono immettere direttamente dati personali nel sistema, quelle che possono consultarli direttamente e quelle cui i dati personali possono essere comunicati nel singolo caso;
 - c. disciplina i diritti procedurali delle persone interessate, segnatamente la consultazione, la rettifica, l’archiviazione e la distruzione dei dati che le concernono.
 
-[^art_354-1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).  
-[^art_354-2]: La designazione dell’unità amministrativa è stata soppressa in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). 
+[^art_354-1]: RS 361
+[^art_354-2]: RS 142.31
+[^art_354-3]: RS 142.20
+[^art_354-4]: RS 363
+[^art_354-5]: Nuovo testo giusta il n. 5 dell'all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RS 361). 
 
-#### d. Sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli in seno all’Ufficio federale di polizia
+#### d. ...
 
-##### Art. 355
+##### Art. 355[^art_355-1]
 
-<sup>1</sup> L’Ufficio federale di polizia gestisce un sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli (IPAS). Il sistema può contenere dati personali e profili della personalità degni di particolare protezione. I dati dell’IPAS possono essere trattati soltanto allo scopo di:
-
-- a. accertare se l’Ufficio federale di polizia tratta dati relativi a una data persona;
-- b. trattare dati concernenti gli affari dell’Ufficio federale di polizia;
-- c. organizzare in modo razionale ed efficace lo svolgimento dei lavori;
-- d. tenere il controllo dello svolgimento delle pratiche;
-- e. allestire statistiche.
-
-<sup>2</sup> Per adempiere gli scopi enunciati nel capoverso 1 lettere a, c e d, il sistema IPAS contiene:
-
-- a. le generalità delle persone i cui dati sono trattati dall’Ufficio federale di polizia;
-- b. la designazione dei servizi dell’Ufficio federale di polizia nei quali sono trattati dati relativi a una data persona;
-- c. la designazione dei sistemi d’informazione dell’Ufficio federale di polizia nei quali una data persona è registrata, ad eccezione dei sistemi previsti dall’articolo 11 della legge federale del 7 ottobre 1994[^art_355-1] sugli Uffici centrali di polizia giudiziaria della Confederazione;
-- d. i dati necessari alla localizzazione e alla regolare gestione dei fascicoli o delle iscrizioni elettroniche nonché al controllo delle pratiche.
-
-<sup>3</sup> Per adempiere lo scopo enunciato nel capoverso 1 lettera b, il sistema contiene inoltre, separatamente rispetto ai dati di cui al capoverso 2, dati relativi agli ambiti seguenti:
-
-- a. assistenza giudiziaria internazionale;
-- b. estradizione;
-- c. servizio d’identificazione;
-- d. polizia amministrativa di competenza dell’Ufficio federale di polizia;
-- e. Interpol.
-
-<sup>4</sup> Il sistema contiene inoltre documenti relativi a persone, su supporto cartaceo o sotto forma di immagini registrate elettronicamente, e iscrizioni su supporto elettronico, ad eccezione di documenti e iscrizioni relative a casi degli Uffici centrali di polizia giudiziaria.
-
-<sup>5</sup> Oltre all’Ufficio federale di polizia, è autorizzata a trattare dati dell’IPAS l’autorità federale competente per il trattamento di dati del servizio d’identificazione.
-
-<sup>6</sup> Le autorità seguenti possono accedere ai dati dell’IPAS ai sensi del capoverso 2 lettere a, b e c mediante procedura di richiamo:
-
-- a. il Ministero pubblico della Confederazione, per l’attuazione di inchieste di polizia giudiziaria;
-- b. l’autorità federale che assume i compiti ai sensi dell’articolo 2 capoverso 3 della legge federale del 21 marzo 1997[^art_355-2] sulle misure per la salvaguardia della sicurezza interna;
-- c. l’autorità federale che attua i controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna.
-
-<sup>7</sup> Le autorità federali preposte a compiti doganali e di polizia di confine possono chiedere, mediante procedura di richiamo, se una persona è registrata presso gli uffici centrali o il servizio Interpol dell’Ufficio federale di polizia.
-
-<sup>8</sup> Il Consiglio federale fissa le modalità, segnatamente:
-
-- a. la responsabilità del trattamento dei dati, il genere dei dati raccolti e la loro durata di conservazione; b. i servizi dell’Ufficio federale di polizia autorizzati a introdurre e consultare direttamente dati personali nel sistema nonché le autorità cui possono essere di caso in caso comunicati dati personali;
-- c. il diritto d’accesso, in particolare ai dati secondo i capoversi 2 lettere b e c, 3 e 4;
-- d.  i diritti delle persone interessate, in particolare per quanto riguarda l’informazione nonché la rettifica, l’archiviazione e la distruzione dei dati.
-
-<sup>9</sup> Per quanto riguarda il diritto d’informazione, rimane salva l’applicazione dell’articolo 14 della legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione.
-
-[^art_355-1]: RS 360
-[^art_355-2]: RS 120
+[^art_355-1]: Abrogato dal n. 5 dell'all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RS 361). 
 
 #### e. Cooperazione con Europol Scambio di dati
 
@@ -4770,7 +4682,8 @@ Gli organi di polizia federali e cantonali eseguono le disposizioni contenute ne
 
 - a. arrestare una persona o, se ciò non è possibile, individuarne la dimora per avviare un’istruzione penale, eseguire una pena oppure una misura o procedere all’estradizione;
 - b. ordinare e controllare divieti e restrizioni di entrata nei confronti di persone che non sono cittadini di uno Stato vincolato da un accordo di associazione alla normativa di Schengen[^art_355d-2];
-- c. individuare la dimora di persone scomparse; d. trattenere e prendere in custodia una persona per garantirne l’incolumità, per applicarle misure tutorie, ricoverarla a scopo di assistenza o per prevenire minacce;
+- c. individuare la dimora di persone scomparse;
+- d. trattenere e prendere in custodia una persona per garantirne l’incolumità, per applicarle misure tutorie, ricoverarla a scopo di assistenza o per prevenire minacce;
 - e. individuare il domicilio o la dimora di testimoni nonché di persone accusate, imputate o condannate nell’ambito o a conclusione di un procedimento penale;
 - f. procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli per avviare un procedimento penale o prevenire minacce per la pubblica sicurezza;
 - g. ricercare veicoli e altri oggetti perduti o rubati.
@@ -4807,8 +4720,7 @@ Gli organi di polizia federali e cantonali eseguono le disposizioni contenute ne
 - f. l’obbligo di comunicare a posteriori alle persone interessate che le segnalazioni nel N-SIS giusta il capoverso 3 sono state distrutte, se:
 - 1. tali persone non hanno potuto rendersi conto dell’inserimento delle segnalazioni nel N-SIS;
 - 2. non vi si oppongono interessi preponderanti inerenti al procedimento penale o di terzi; e
-- 3. la comunicazione a posteriori non richiede mezzi sproporzionati;
-- g. la responsabilità degli organi federali e cantonali in materia di protezione dei dati.
+- 3. la comunicazione a posteriori non richiede mezzi sproporzionati; g. la responsabilità degli organi federali e cantonali in materia di protezione dei dati.
 
 <sup>8</sup> Per quanto attiene ai diritti di cui al capoverso 7 lettere e ed f, sono fatti salvi l’articolo 18 della legge federale del 21 marzo 1997[^art_355d-3] sulle misure per la salvaguardia della sicurezza interna e l’articolo 14 della legge federale del 7 ottobre 1994[^art_355d-4] sugli Uffici centrali di polizia giudiziaria della Confederazione.
 
@@ -4932,8 +4844,7 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - g. procedura di naturalizzazione;
 - h. rilascio e revoca di licenze di condurre o per allievo conducente ai sensi della legge federale del 19 dicembre 1958[^art_365-3] sulla circolazione stradale;
 - i. esecuzione della protezione consolare;
-- j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_365-4] sulla statistica federale;
-- k. pronuncia o revoca di misure tutorie o di misure di privazione della libertà a fini assistenziali.
+- j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_365-4] sulla statistica federale; k. pronuncia o revoca di misure tutorie o di misure di privazione della libertà a fini assistenziali.
 
 [^art_365-1]: [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197  all. n. 3 3459 all. n. 1 4745 all. n. 1, 
 [^art_365-2]: RS 142.31
@@ -5000,8 +4911,7 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - a. la responsabilità del trattamento dei dati;
 - b. il genere dei dati raccolti e la loro durata di conservazione;
 - c. la collaborazione con le autorità interessate;
-- d. i compiti dei servizi di coordinamento;
-- e. il diritto d’informazione e gli altri diritti procedurali a tutela delle persone interessate;
+- d. i compiti dei servizi di coordinamento; e. il diritto d’informazione e gli altri diritti procedurali a tutela delle persone interessate;
 - f. la sicurezza dei dati;
 - g. le autorità che possono notificare per scritto dati personali, quelle che possono introdurre dati nel registro, quelle che possono consultarlo e quelle cui i dati personali possono essere di caso in caso comunicati;
 - h. la trasmissione elettronica dei dati all’Ufficio federale di statistica.
@@ -5012,7 +4922,7 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 [^art_367-4]: Introdotta dal n. II della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4843 4854; FF 2001 5451). 
 [^art_367-5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). 
 
-### Comunicazione dei fatti che
+### Comunicazione dei fatti che devono essere iscritti
 
 #### Art. 368
 
@@ -5153,8 +5063,7 @@ Le decisioni passate in giudicato e pronunciate in applicazione del diritto pena
 
 - a. donne;
 - b. detenuti di determinate classi d’età;
-- c. detenuti che devono espiare pene di assai lunga o assai breve durata;
-- d. detenuti che abbisognano di cure o trattamento intensivi o che ricevono una formazione o un perfezionamento professionali.
+- c. detenuti che devono espiare pene di assai lunga o assai breve durata; d. detenuti che abbisognano di cure o trattamento intensivi o che ricevono una formazione o un perfezionamento professionali.
 
 <sup>3</sup> I Cantoni istituiscono e gestiscono altresì le istituzioni previste dal presente Codice per l’esecuzione delle misure.
 
@@ -5192,9 +5101,9 @@ Le decisioni passate in giudicato e pronunciate in applicazione del diritto pena
 
 <sup>3</sup> I Cantoni emanano disposizioni dettagliate sulla partecipazione alle spese da parte dei condannati.
 
-## Titolo settimo a:[^titolo_settimo_a_352-1]
+## Titolo settimo a:[^titolo_settimo_a_350-1]
 
-[^titolo_settimo_a_352-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961 2964; FF 2006 807). 
+[^titolo_settimo_a_350-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961 2964; FF 2006 807). 
 
 ## Responsabilità in caso di soppressione dell’internamento a vita 
 
@@ -5270,7 +5179,7 @@ I Cantoni devono prevedere la revisione del processo a favore del condannato con
 
 [^art_386-1]: In vigore dal 1° gen. 2006 giusta l’O del 2 dic. 2005 (RU 2005 5723).
 
-### 2. Disposizioni completive del Consiglio federale
+### 2. Disposizioni completive del
 
 #### Art. 387
 
@@ -6316,7 +6225,7 @@ Protezione della sfera segreta personale Art. 348
 ## Titolo quarto: Dell’assistenza fra le autorità
 
 - 1. Assistenza in materia di polizia
-- a. Sistema di ricerca informatizzato di polizia (RIPOL) Art. 349
+- a. Abrogato Art. 349
 - b. Collaborazione con INTERPOL Art. 350
 
 Competenza Art. 350 Compiti Art. 351
@@ -6326,7 +6235,7 @@ Protezione dei dati Art. 352
 Aiuti finanziari e indennità Art. 353
 
 - c. Collaborazione a scopo d’identificazione di persone Art. 354
-- d. Sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli in seno all’Ufficio federale di polizia Art. 355
+- d. Abrogato Art. 355
 - e. Cooperazione con Europol
 
 Scambio di dati Art. 355a

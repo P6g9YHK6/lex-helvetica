@@ -3,19 +3,17 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20080701/it"
-version_date: "2008-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20081205/it"
+version_date: "2008-12-05"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
 source_format: "doc"
 ---
 
-<br> <br>
-
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° luglio 2008)
+del 10 dicembre 1907 (Stato 5 dicembre 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -23,7 +21,7 @@ visto l’articolo 64 della Costituzione federale[^preamble-1];[^preamble-2] <br
 
 decreta:
 
-[^preamble-1]: RU 24 233, 27 263 e CS 2 3 ? [CS 1 3]. A questa disposizione corrisponde ora l’art. 122 della Cost. federale del 18 apr. 1999 (RS 101).
+[^preamble-1]: [CS 1 3]. A questa disposizione corrisponde ora l’art. 122 della Cost. federale del 18 apr. 1999 (RS 101).
 [^preamble-2]: Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RS 272).
 
 ## Codice civile svizzero
@@ -606,15 +604,16 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 <sup>4</sup> Hanno accesso mediante procedura di richiamo ai dati necessari alla verifica dell’identità di una persona:
 
 - 1. le autorità di rilascio ai sensi della legge federale del 22 giugno 2001[^art_43a-2] sui documenti d’identità dei cittadini svizzeri;
-- 2. il servizio federale competente per la gestione del sistema di ricerca informatizzato di polizia di cui all’articolo 351bis del Codice penale[^art_43a-3] e i servizi di filtraggio dei corpi di polizia cantonali e comunali collegati a tale sistema;
-- 3. il servizio federale competente per la gestione del casellario giudiziale informatizzato di cui all’articolo 359[^art_43a-4] del Codice penale;
-- 4. il servizio federale competente per la ricerca di persone scomparse[^art_43a-5].
+- 2. [^art_43a-3] il servizio federale competente per la gestione del sistema di ricerca informatizzato di polizia di cui all’articolo 15 della legge federale del 13 giugno 2008[^art_43a-4] sui sistemi d’informazione di polizia della Confederazione e i servizi di filtraggio dei corpi di polizia cantonali e comunali collegati a tale sistema;
+- 3. il servizio federale competente per la gestione del casellario giudiziale informatizzato di cui all’articolo 359[^art_43a-5] del Codice penale;
+- 4. il servizio federale competente per la ricerca di persone scomparse[^art_43a-6].
 
 [^art_43a-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911 2914; FF 2001 1417).
 [^art_43a-2]: RS 143.1
-[^art_43a-3]: RS 311.0. Vedi ora l’art. 349.
-[^art_43a-4]: Vedi ora l’art. 365.
-[^art_43a-5]: Attualmente l’Ufficio federale di polizia.
+[^art_43a-3]: Nuovo testo giusta il n. 4 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RS 361).
+[^art_43a-4]: RS 361
+[^art_43a-5]: Vedi ora l’art. 365.
+[^art_43a-6]: Attualmente l’Ufficio federale di polizia.
 
 ##### B. Organizzazione
 
@@ -5087,14 +5086,15 @@ Il tutore ed i membri delle autorità di tutela devono, nell’adempimento del l
 
 ###### A. Minorenni
 
-###### Art. 431[^art_431-1]
+###### Art. 431
 
-<sup>1</sup> La tutela di un minorenne cessa con l’età maggiore o con l’emancipazione.
+<sup>1</sup> La tutela di un minorenne cessa con la maggiore età[^art_431-1].[^art_431-2]
 
-<sup>2</sup> …[^art_431-2]
+<sup>2</sup> …[^art_431-3]
 
 [^art_431-1]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-[^art_431-2]: Abrogato dal n. I 1 della LF del 7 ott. 1994 (RU 1995 1126; FF 1993 I 921).
+[^art_431-2]: Nuovo testo giusta il n. 4 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227 1307; FF 1991 III 1).
+[^art_431-3]: Abrogato dal n. I 1 della LF del 7 ott. 1994 (RU 1995 1126; FF 1993 I 921).
 
 ###### B. Condannati
 
