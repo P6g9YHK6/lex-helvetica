@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20081205/de"
-version_date: "2008-12-05"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20090101/de"
+version_date: "2009-01-01"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937 (Stand am 5. Dezember 2008)
+vom 21. Dezember 1937 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -3380,7 +3380,7 @@ wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 <sup>3</sup> Die Vorschriften über die Verfolgungsermächtigung nach Artikel 366 Absatz 2 Buchstabe b[^art_264-4], den Artikeln 14 und 15 des Verantwortlichkeitsgesetzes vom 14. März 1958[^art_264-5], sowie den Artikeln 1 und 4 des Garantiegesetzes vom 26. März 1934[^art_264-6] sind für den Tatbestand des Völkermordes nicht anwendbar.
 
-[^art_264-1]: Aufgehoben durch Art. 37 des Tierschutzgesetzes vom 9. März 1978 (SR 455). Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 15. Dez. 2000 (AS 2000 2725 2729; BBl 1999 5327). 
+[^art_264-1]: Aufgehoben durch Art. 37 des Tierschutzgesetzes vom 9. März 1978 [AS 1981 562]. Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 15. Dez. 2000 (AS 2000 2725 2729; BBl 1999 5327). 
 [^art_264-2]: Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). 
 [^art_264-3]: Heute: Art. 7 Abs. 4 und 5.
 [^art_264-4]: Heute: nach Art. 347 Abs. 2 Bst. b.
@@ -3404,7 +3404,7 @@ schweizerisches Gebiet von der Eidgenossenschaft oder Gebiet von einem Kanton ab
 wird mit Freiheitsstrafe nicht unter einem Jahr[^art_265-3] bestraft.
 
 [^art_265-1]: SR 101
-[^art_265-2]: SR 131.211/.235
+[^art_265-2]: SR 131.211/131.235
 [^art_265-3]: Ausdruck gemäss Ziff. II 1 Abs. 11 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch berücksichtigt. 
 
 ##### Angriffe auf die Unabhängigkeit der Eidgenossenschaft
@@ -3540,7 +3540,7 @@ Wer eine Handlung vornimmt, die darauf gerichtet ist, die verfassungsmässige Or
 
 [^art_275-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249). 
 [^art_275-2]: SR 101
-[^art_275-3]: SR 131.211/.235
+[^art_275-3]: SR 131.211/131.235
 
 ##### Staatsgefährliche Propaganda
 
@@ -4611,14 +4611,15 @@ Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 
 ##### Art. 355a[^art_355a-1]
 
-<sup>1</sup> Das Bundesamt für Polizei kann dem Europäischen Polizeiamt (Europol) Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, weitergeben.
+<sup>1</sup> Das Bundesamt für Polizei (fedpol) und der Dienst für Analyse und Prävention (DAP) können dem Europäischen Polizeiamt (Europol) Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, weitergeben.[^art_355a-2]
 
-<sup>2</sup> Für die Weitergabe dieser Daten gelten insbesondere die Voraussetzungen nach den Artikeln 3 und 10–13 des Abkommens vom 24. September 2004[^art_355a-2] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt.
+<sup>2</sup> Für die Weitergabe dieser Daten gelten insbesondere die Voraussetzungen nach den Artikeln 3 und 10–13 des Abkommens vom 24. September 2004[^art_355a-3] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt.
 
 <sup>3</sup> Gleichzeitig mit der Weitergabe von Daten unterrichtet das Bundesamt für Polizei Europol über die Zweckbestimmung der Daten sowie über alle Beschränkungen hinsichtlich ihrer Bearbeitung, die ihm selbst nach Massgabe der eidgenössischen oder der kantonalen Gesetzgebung auferlegt sind.
 
 [^art_355a-1]: Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006 (AS 2006 1017 1018; BBl 2005 983). 
-[^art_355a-2]: SR 0.360.268.2
+[^art_355a-2]: Fassung gemäss Ziff. I 3 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261). 
+[^art_355a-3]: SR 0.360.268.2
 
 ##### Mandatserweiterung
 
@@ -5074,9 +5075,9 @@ Die auf Grund des Strafrechts des Bundes oder der Kantone ergangenen rechtskräf
 
 <sup>3</sup> Die Kantone erlassen nähere Vorschriften über die Kostenbeteiligung der Verurteilten.
 
-### 7a. Titel:[^7a_titel_347-1]
+### 7a. Titel:[^7a_titel_348-1]
 
-[^7a_titel_347-1]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Lebenslängliche Verwahrung extrem gefährlicher Straftäter), in Kraft seit 1. Aug. 2008 (AS 2008 2961 2964; BBl 2006 889). 
+[^7a_titel_348-1]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Lebenslängliche Verwahrung extrem gefährlicher Straftäter), in Kraft seit 1. Aug. 2008 (AS 2008 2961 2964; BBl 2006 889). 
 
 #### Haftung bei Aufhebung der lebenslänglichen Verwahrung
 

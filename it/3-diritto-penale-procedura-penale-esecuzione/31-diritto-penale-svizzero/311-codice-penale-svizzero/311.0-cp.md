@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20081205/it"
-version_date: "2008-12-05"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20090101/it"
+version_date: "2009-01-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 5  dicembre 2008)
+del 21 dicembre 1937 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -3401,7 +3401,7 @@ chiunque profana o pubblicamente insulta un cadavere umano,
 
 <sup>3</sup> L’articolo 366 capoverso 2 lettera b[^art_264-4], le disposizioni riguardanti il permesso al procedimento penale di cui agli articoli 14 e 15 della legge del 14 marzo 1958[^art_264-5] sulla responsabilità nonché gli articoli 1 e 4 della legge federale del 26 marzo 1934[^art_264-6] sulle garanzie non sono applicabili in caso di genocidio.
 
-[^art_264-1]: Abrogato dall’art. 37 della LF del 9 mar. 1978 sulla protezione degli animali (RS 455). Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 15 dic. 2000 (RU 2000 2725 2729; FF 1999 4611). 
+[^art_264-1]: Abrogato dall’art. 37 della LF del 9 mar. 1978 sulla protezione degli animali [RU 1981 562]. Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 15 dic. 2000 (RU 2000 2725 2729; FF 1999 4611). 
 [^art_264-2]: Nuovo testo di parte del per. giusta il n. II 1 cpv. 16 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). 
 [^art_264-3]: Ora: l’art. 7 cpv. 4 e 5
 [^art_264-4]: Ora: l’art. 347 cpv. 2 lett. b
@@ -4567,7 +4567,7 @@ Ciascun Cantone designa un’autorità giudiziaria unica per approvare le misure
 
 ##### Art. 349[^art_349-1]
 
-[^art_349-1]: Abrogato dal n. 5 dell'all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RS 361). 
+[^art_349-1]: Abrogato dal n. 5 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RS 361). 
 
 #### b. Collaborazione con INTERPOL Competenza
 
@@ -4633,26 +4633,27 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 [^art_354-2]: RS 142.31
 [^art_354-3]: RS 142.20
 [^art_354-4]: RS 363
-[^art_354-5]: Nuovo testo giusta il n. 5 dell'all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RS 361). 
+[^art_354-5]: Nuovo testo giusta il n. 5 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RS 361). 
 
 #### d. ...
 
 ##### Art. 355[^art_355-1]
 
-[^art_355-1]: Abrogato dal n. 5 dell'all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RS 361). 
+[^art_355-1]: Abrogato dal n. 5 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RS 361). 
 
-#### e. Cooperazione con Europol Scambio di dati
+#### e. Cooperazione con Europol
 
 ##### Art. 355a [^art_355a-1]
 
-<sup>1</sup> L’Ufficio federale di polizia può trasmettere all’Ufficio europeo di polizia (Europol) dati personali, inclusi quelli degni di particolare protezione e profili della personalità.
+<sup>1</sup> L’Ufficio federale di polizia (fedpol) e il Servizio di analisi e prevenzione (SAP) possono trasmettere all’Ufficio europeo di polizia (Europol) dati personali, inclusi quelli degni di particolare protezione e profili della personalità.[^art_355a-2]
 
-<sup>2</sup> La trasmissione di questi dati sottostà segnatamente alle condizioni indicate negli articoli 3 e 10–13 dell’Accordo del 24 settembre 2004[^art_355a-2] tra la Confederazione Svizzera e l’Ufficio europeo di polizia.
+<sup>2</sup> La trasmissione di questi dati sottostà segnatamente alle condizioni indicate negli articoli 3 e 10–13 dell’Accordo del 24 settembre 2004[^art_355a-3] tra la Confederazione Svizzera e l’Ufficio europeo di polizia.
 
 <sup>3</sup> Contemporaneamente alla trasmissione dei dati, l’Ufficio federale di polizia informa Europol sullo scopo a cui i dati sono destinati, come pure su tutte le altre restrizioni concernenti il loro trattamento cui esso stesso sottostà in conformità della legislazione federale o cantonale.
 
 [^art_355a-1]: Introdotto dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero l’Acc. tra la Confederazione Svizzera e l’Ufficio europeo di polizia, in vigore dal 1° apr. 2006 (RU 2006 1017 1018; FF 2005 859). 
-[^art_355a-2]: RS 0.360.268.2
+[^art_355a-2]: Nuovo testo giusta il n. I 3 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). 
+[^art_355a-3]: RS 0.360.268.2
 
 ##### Estensione del mandato
 
@@ -4663,7 +4664,7 @@ Il Consiglio federale è autorizzato a convenire con Europol modifiche del campo
 [^art_355b-1]: Introdotto dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero l’Acc. tra la Confederazione Svizzera e l’Ufficio europeo di polizia, in vigore dal 1° apr. 2006 (RU 2006 1017 1018; FF 2005 859). 
 [^art_355b-2]: RS 0.360.268.2
 
-#### f. Cooperazione nell’ambito degli accordi di associazione alla normativa di Schengen. Competenza
+#### f. Cooperazione nell’ambito degli accordi
 
 ##### Art. 355c[^art_355c-1]
 
@@ -4716,11 +4717,11 @@ Gli organi di polizia federali e cantonali eseguono le disposizioni contenute ne
 - b. la durata di conservazione dei dati, la sicurezza dei dati e la collaborazione con altre autorità federali e i Cantoni;
 - c. quali autorità di cui al capoverso 3 sono autorizzate a inserire direttamente nel N-SIS determinate categorie di dati;
 - d. a quali autorità e terzi cui possono, in casi specifici, essere comunicati dati;
-- e. i diritti delle persone interessate, in particolare quello di ottenere informazioni nonché di poter consultare, far rettificare o distruggere i dati che le riguardano;
-- f. l’obbligo di comunicare a posteriori alle persone interessate che le segnalazioni nel N-SIS giusta il capoverso 3 sono state distrutte, se:
+- e. i diritti delle persone interessate, in particolare quello di ottenere informazioni nonché di poter consultare, far rettificare o distruggere i dati che le riguardano; f. l’obbligo di comunicare a posteriori alle persone interessate che le segnalazioni nel N-SIS giusta il capoverso 3 sono state distrutte, se:
 - 1. tali persone non hanno potuto rendersi conto dell’inserimento delle segnalazioni nel N-SIS;
 - 2. non vi si oppongono interessi preponderanti inerenti al procedimento penale o di terzi; e
-- 3. la comunicazione a posteriori non richiede mezzi sproporzionati; g. la responsabilità degli organi federali e cantonali in materia di protezione dei dati.
+- 3. la comunicazione a posteriori non richiede mezzi sproporzionati;
+- g. la responsabilità degli organi federali e cantonali in materia di protezione dei dati.
 
 <sup>8</sup> Per quanto attiene ai diritti di cui al capoverso 7 lettere e ed f, sono fatti salvi l’articolo 18 della legge federale del 21 marzo 1997[^art_355d-3] sulle misure per la salvaguardia della sicurezza interna e l’articolo 14 della legge federale del 7 ottobre 1994[^art_355d-4] sugli Uffici centrali di polizia giudiziaria della Confederazione.
 
@@ -4839,17 +4840,14 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - b. procedure internazionali in materia d’assistenza giudiziaria e d’estradizione;
 - c. esecuzione delle pene e delle misure;
 - d. controlli di sicurezza civili e militari;
-- e. pronuncia e revoca delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931[^art_365-1] concernente la dimora e il domicilio degli stranieri nonché delle altre misure d’espulsione e d’allontanamento dal territorio svizzero;
-- f. esame della dignità ad ottenere asilo ai sensi della legge del 26 giugno 1998[^art_365-2] sull’asilo;
+- e. pronuncia e revoca delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931<sup>325</sup> concernente la dimora e il domicilio degli stranieri nonché delle altre misure d’espulsione e d’allontanamento dal territorio svizzero;
+- f. esame della dignità ad ottenere asilo ai sensi della legge del 26 giugno 1998<sup>326</sup> sull’asilo;
 - g. procedura di naturalizzazione;
-- h. rilascio e revoca di licenze di condurre o per allievo conducente ai sensi della legge federale del 19 dicembre 1958[^art_365-3] sulla circolazione stradale;
-- i. esecuzione della protezione consolare;
-- j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_365-4] sulla statistica federale; k. pronuncia o revoca di misure tutorie o di misure di privazione della libertà a fini assistenziali.
+- h. rilascio e revoca di licenze di condurre o per allievo conducente ai sensi della legge federale del 19 dicembre 1958<sup>327</sup> sulla circolazione stradale; i. esecuzione della protezione consolare;
+- j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_365-1] sulla statistica federale;
+- k. pronuncia o revoca di misure tutorie o di misure di privazione della libertà a fini assistenziali.
 
-[^art_365-1]: [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197  all. n. 3 3459 all. n. 1 4745 all. n. 1, 
-[^art_365-2]: RS 142.31
-[^art_365-3]: RS 741.01
-[^art_365-4]: RS 431.01
+[^art_365-1]: RS 431.01
 
 ### Contenuto
 
@@ -4911,7 +4909,8 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - a. la responsabilità del trattamento dei dati;
 - b. il genere dei dati raccolti e la loro durata di conservazione;
 - c. la collaborazione con le autorità interessate;
-- d. i compiti dei servizi di coordinamento; e. il diritto d’informazione e gli altri diritti procedurali a tutela delle persone interessate;
+- d. i compiti dei servizi di coordinamento;
+- e. il diritto d’informazione e gli altri diritti procedurali a tutela delle persone interessate;
 - f. la sicurezza dei dati;
 - g. le autorità che possono notificare per scritto dati personali, quelle che possono introdurre dati nel registro, quelle che possono consultarlo e quelle cui i dati personali possono essere di caso in caso comunicati;
 - h. la trasmissione elettronica dei dati all’Ufficio federale di statistica.
@@ -4985,20 +4984,17 @@ L’autorità federale competente può comunicare le iscrizioni nel casellario a
 
 #### Art. 371
 
-<sup>1</sup> Ognuno può chiedere al Casellario giudiziale centrale svizzero un estratto scritto delle iscrizioni che lo concernono. Nell’estratto figurano le sentenze pronunciate per crimini e delitti; le condanne per contravvenzioni vi figurano soltanto se è stata pronunciata un’interdizione dall’esercizio di una professione secondo l’articolo 67.[^art_371-1]
+<sup>1</sup> Ognuno può chiedere al Casellario giudiziale centrale svizzero un estratto scritto delle iscrizioni che lo concernono. Nell’estratto figurano le sentenze pronunciate per crimini e delitti; le condanne per contravvenzioni vi figurano soltanto se è stata pronunciata un’interdizione dall’esercizio di una professione secondo l’articolo 67.<sup>346</sup>
 
 <sup>2</sup> Le sentenze pronunciate per reati commessi nell’adolescenza sono riportate nell’estratto soltanto se vi figurano anche altri reati per i quali l’interessato è stato condannato in età adulta.
 
 <sup>3</sup> Le sentenze che contengono una pena non vengono riportate nell’estratto se sono trascorsi due terzi della durata determinante per l’eliminazione secondo l’articolo 369.
 
-<sup>3bis</sup> Le sentenze che contengono una pena con la condizionale, totale o parziale, non vengono riportate nell’estratto se il condannato ha superato con successo il periodo di prova.[^art_371-2]
+<sup>3bis</sup> Le sentenze che contengono una pena con la condizionale, totale o parziale, non vengono riportate nell’estratto se il condannato ha superato con successo il periodo di prova.<sup>347</sup>
 
 <sup>4</sup> Le condanne a una pena cumulata con una misura o a una misura soltanto non vengono riportate nell’estratto se è trascorsa la metà della durata determinante per l’eliminazione secondo l’articolo 369.
 
 <sup>5</sup> Scaduto il termine di cui ai capoversi 3 e 4, la sentenza viene riportata nell’estratto se quest’ultimo contiene anche una sentenza per la quale il termine non è ancora scaduto.
-
-[^art_371-1]: Nuovo testo giusta il n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539 3544; FF 2005 4197). 
-[^art_371-2]: Introdotto dal n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539 3544; FF 2005 4197). 
 
 ## Titolo settimo: Dell’esecuzione delle pene e delle misure, dell’assistenza riabilitativa, dei penitenziari e delle istituzioni 
 
@@ -5010,9 +5006,7 @@ L’autorità federale competente può comunicare le iscrizioni nel casellario a
 
 <sup>2</sup> Sono parificate alle sentenze le decisioni in materia penale delle autorità di polizia o di altre autorità competenti ed i decreti delle autorità di accusa.
 
-<sup>3</sup> I Cantoni garantiscono un’esecuzione uniforme delle sanzioni penali.[^art_372-1]
-
-[^art_372-1]: Introdotto dal n. II 2 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
+<sup>3</sup> I Cantoni garantiscono un’esecuzione uniforme delle sanzioni penali.<sup>348</sup>
 
 ### 2. Pene pecuniarie, multe, spese e confische. Esecuzione
 
@@ -5063,7 +5057,8 @@ Le decisioni passate in giudicato e pronunciate in applicazione del diritto pena
 
 - a. donne;
 - b. detenuti di determinate classi d’età;
-- c. detenuti che devono espiare pene di assai lunga o assai breve durata; d. detenuti che abbisognano di cure o trattamento intensivi o che ricevono una formazione o un perfezionamento professionali.
+- c. detenuti che devono espiare pene di assai lunga o assai breve durata;
+- d. detenuti che abbisognano di cure o trattamento intensivi o che ricevono una formazione o un perfezionamento professionali.
 
 <sup>3</sup> I Cantoni istituiscono e gestiscono altresì le istituzioni previste dal presente Codice per l’esecuzione delle misure.
 
@@ -5101,9 +5096,9 @@ Le decisioni passate in giudicato e pronunciate in applicazione del diritto pena
 
 <sup>3</sup> I Cantoni emanano disposizioni dettagliate sulla partecipazione alle spese da parte dei condannati.
 
-## Titolo settimo a:[^titolo_settimo_a_350-1]
+## Titolo settimo a:[^titolo_settimo_a_351-1]
 
-[^titolo_settimo_a_350-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961 2964; FF 2006 807). 
+[^titolo_settimo_a_351-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961 2964; FF 2006 807). 
 
 ## Responsabilità in caso di soppressione dell’internamento a vita 
 
@@ -5179,7 +5174,7 @@ I Cantoni devono prevedere la revisione del processo a favore del condannato con
 
 [^art_386-1]: In vigore dal 1° gen. 2006 giusta l’O del 2 dic. 2005 (RU 2005 5723).
 
-### 2. Disposizioni completive del
+### 2. Disposizioni completive del Consiglio federale
 
 #### Art. 387
 
@@ -5236,11 +5231,13 @@ I Cantoni devono prevedere la revisione del processo a favore del condannato con
 
 <sup>3</sup> Se il nuovo diritto prevede il perseguimento d’ufficio di un reato che secondo il diritto anteriore era perseguibile solo a querela di parte, il fatto commesso prima dell’entrata in vigore del nuovo diritto è punito solo a querela di parte.
 
-### 4. Disposizioni cantonali d’applicazione
+### 4. Disposizioni cantonali
 
 #### Art. 391
 
 I Cantoni comunicano alla Confederazione le necessarie disposizioni di applicazione del presente Codice.
+
+### 5. Entrata in vigore
 
 #### Art. 392
 
@@ -5264,8 +5261,7 @@ Il presente Codice entra in vigore il 1° gennaio 1942.
 
 <sup>1</sup> Le disposizioni del nuovo diritto in materia di misure (art. 56–65) e di esecuzione delle misure (art. 90) si applicano anche quando il fatto è stato commesso o l’autore condannato prima dell’entrata in vigore del nuovo diritto. Tuttavia:
 
-- a. il giudice può ordinare l’internamento a posteriori secondo l’articolo 65 capoverso 2 soltanto se l’internamento avrebbe potuto essere ordinato anche sulla base degli articoli 42 o 43 numero 1 secondo comma del diritto anteriore;
-- b. il collocamento di giovani adulti in una casa d’educazione al lavoro (art. 100<sup>bis</sup> nel tenore del 18 mar. 1971[^disposizioni_finali_della_modifica_del_1-8]) e le misure pronunciate nei loro confronti (art. 61) non possono protrarsi al di là dei quattro anni.
+- a. il giudice può ordinare l’internamento a posteriori secondo l’articolo 65 capoverso 2 soltanto se l’internamento avrebbe potuto essere ordinato anche sulla base degli articoli 42 o 43 numero 1 secondo comma del diritto anteriore; b. il collocamento di giovani adulti in una casa d’educazione al lavoro (art. 100<sup>bis</sup> nel tenore del 18 mar. 1971[^disposizioni_finali_della_modifica_del_1-8]) e le misure pronunciate nei loro confronti (art. 61) non possono protrarsi al di là dei quattro anni.
 
 <sup>2</sup> Al più tardi dodici mesi dopo l’entrata in vigore del nuovo diritto, il giudice esamina se le persone internate secondo gli articoli 42 o 43 numero 1 secondo comma del diritto anteriore adempiono le condizioni per essere sottoposte a una misura terapeutica (art. 59–61 o 63). Se tali condizioni sono realizzate, il giudice ordina la misura pertinente; in caso contrario l’internamento prosegue secondo il nuovo diritto.
 

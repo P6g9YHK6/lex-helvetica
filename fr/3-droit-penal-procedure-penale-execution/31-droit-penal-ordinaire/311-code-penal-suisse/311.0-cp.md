@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20081205/fr"
-version_date: "2008-12-05"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20090101/fr"
+version_date: "2009-01-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 5 décembre 2008)
+du 21 décembre 1937 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -3516,7 +3516,7 @@ Sera puni d’une peine privative de liberté à vie ou d’une peine privative 
 
 <sup>3</sup> Les dispositions relatives à l’autorisation de poursuivre qui figurent à l’art. 366, al. 2, let. b,[^art_264-4] aux art. 14 et 15 de la loi du 14 mars 1958 sur la responsabilité[^art_264-5] et aux art. 1 et 4 de la loi du 26 mars 1934 sur les garanties politiques[^art_264-6] ne sont pas applicables au génocide.
 
-[^art_264-1]: Abrogé par l’art. 37 de la LF du 9 mars 1978 sur la protection des animaux (RS 455). Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725 2729; FF 1999 4911).
+[^art_264-1]: Abrogé par l’art. 37 de la LF du 9 mars 1978 sur la protection des animaux [RO 1981 562]. Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725 2729; FF 1999 4911).
 [^art_264-2]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
 [^art_264-3]: Actuellement «art. 7 al. 4 et 5».
 [^art_264-4]: Actuellement «art. 347 al. 2 let. b».
@@ -4706,7 +4706,7 @@ Chaque canton désigne une autorité judiciaire unique appelée à approuver les
 
 ###### Art. 349[^art_349-1]
 
-[^art_349-1]: Abrogé par le ch. 5 de l'annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RS 361).
+[^art_349-1]: Abrogé par le ch. 5 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RS 361).
 
 ##### b. Collaboration avec <br>INTERPOL.
 
@@ -4774,13 +4774,13 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 [^art_354-2]: RS 142.31
 [^art_354-3]: RS 142.20
 [^art_354-4]: RS 363
-[^art_354-5]: Nouvelle teneur selon le ch. 5 de l'annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
+[^art_354-5]: Nouvelle teneur selon le ch. 5 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
 
 ##### d. ...
 
 ###### Art. 355[^art_355-1]
 
-[^art_355-1]: Abrogé par le ch. 5 de l'annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RS 361).
+[^art_355-1]: Abrogé par le ch. 5 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RS 361).
 
 ##### e. Coopération avec Europol.
 
@@ -4788,14 +4788,15 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 ###### Art. 355*a*[^art_355a-1]
 
-<sup>1</sup> L’Office fédéral de la police peut transmettre des données personnelles à l’Office européen de police (Europol), y compris des données sensibles et des profils de la personnalité.
+<sup>1</sup> L’Office fédéral de la police (fedpol) et le Service d’analyse et de prévention (SAP) peuvent transmettre des données personnelles à l’Office européen de police (Europol), y compris des données sensibles et des profils de la personnalité.[^art_355a-2]
 
-<sup>2</sup> La transmission de ces données est soumise notamment aux conditions prévues aux art. 3 et 10 à 13 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^art_355a-2].
+<sup>2</sup> La transmission de ces données est soumise notamment aux conditions prévues aux art. 3 et 10 à 13 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^art_355a-3].
 
 <sup>3</sup> Lorsqu’il transmet des données à Europol, l’Office fédéral de la police lui notifie leur finalité ainsi que toute restriction de traitement à laquelle il est lui-même soumis par le droit fédéral ou le droit cantonal.
 
 [^art_355a-1]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Confédération suisse et l’Office européen de police, en vigueur depuis le 1er avril 2006 (RO 2006 1017 1018; FF 2005 895).
-[^art_355a-2]: RS 0.360.268.2
+[^art_355a-2]: Nouvelle teneur selon le ch. I 3 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_355a-3]: RS 0.360.268.2
 
 ###### Extension du mandat
 
@@ -4819,7 +4820,7 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 
 ###### Art. 355*d*[^art_355d-1]
 
-[^art_355d-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin (RS 362). Abrogé par le ch. II de l'annexe 2 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RS 361).
+[^art_355d-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin (RS 362). Abrogé par le ch. II de l’annexe 2 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RS 361).
 
 ###### Bureau SIRENE
 
