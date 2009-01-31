@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20090101/fr"
-version_date: "2009-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20090201/fr"
+version_date: "2009-02-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er janvier 2009)
+du 21 décembre 1937 (Etat le 1er février 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2087,7 +2087,7 @@ sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus
 
 ###### Art. 151
 
-Celui qui, sans dessein d’enrichissement, aura astucieusement induit en erreur une personne par des affirmations fallacieuses ou par la dissimulation de faits vrais ou l’aura astucieusement confortée dans son <br> <br>erreur et l’aura ainsi déterminée à des actes préjudiciables à ses intérêts pécuniaires ou à ceux d’un tiers sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+Celui qui, sans dessein d’enrichissement, aura astucieusement induit en erreur une personne par des affirmations fallacieuses ou par la dissimulation de faits vrais ou l’aura astucieusement confortée dans son erreur et l’aura ainsi déterminée à des actes préjudiciables à ses intérêts pécuniaires ou à ceux d’un tiers sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 ##### Faux renseignements sur des entreprises commerciales
 
@@ -2117,7 +2117,9 @@ Abrogé
 
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, pour autant que l’infraction ne tombe pas sous le coup d’une disposition prévoyant une peine plus sévère.
 
-2\. Si l’auteur fait métier de tels actes, la peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire, pour autant que l’infraction ne tombe pas sous le coup d’une disposition prévoyant une peine plus sévère.
+2.[^art_155-1] Si l’auteur fait métier de tels actes, la peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire, pour autant que l’infraction ne tombe pas sous le coup d’une disposition prévoyant une peine plus sévère.
+
+[^art_155-1]: Nouvelle teneur selon le ch. I 1 de la LF du 3 oct. 2008 sur la mise en oeuvre des recommandations révisées du Groupe d'action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
 
 ##### Extorsion et chantage
 
@@ -2350,7 +2352,7 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 #### 4. Dispositions générales.
 
-##### ...
+##### …
 
 ###### Art. 172[^art_172-1]
 
@@ -4031,11 +4033,11 @@ Le cas est grave, notamment lorsque le délinquant:
 
 <sup>1</sup> Celui qui, dans l’exercice de sa profession, aura accepté, gardé en dépôt ou aidé à placer ou à transférer des valeurs patrimoniales appartenant à un tiers et qui aura omis de vérifier l’identité de l’ayant droit économique avec la vigilance que requièrent les circonstances, sera puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^art_305ter-2]
 
-<sup>2</sup> Les personnes visées par l’al. 1 ont le droit de communiquer aux autorités suisses de poursuite pénale et aux autorités fédérales désignées par la loi les indices fondant le soupçon que des valeurs patrimoniales proviennent d’un crime.[^art_305ter-3]
+<sup>2</sup> Les personnes visées à l’al. 1 ont le droit de communiquer au Bureau de communication en matière de blanchiment d’argent de l’Office fédéral de la police les indices fondant le soupçon que des valeurs patrimoniales proviennent d’un crime.[^art_305ter-3]
 
 [^art_305ter-1]: Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er août 1990 (RO 1990 1077 1078; FF 1989 II 961).
 [^art_305ter-2]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-[^art_305ter-3]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er août 1994 (RO 1994 1614 1618; FF 1993 III 269).
+[^art_305ter-3]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1994 1614; FF 1993 III 269). Nouvelle teneur selon le ch. I 1 de la LF du 3 oct. 2008 sur la mise en oeuvre des recommandations révisées du Groupe d'action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
 
 #### Fausse <br>déclaration <br>d’une partie <br>en justice
 
@@ -4406,7 +4408,7 @@ sera, sur plainte du locataire, puni d’une amende.
 
 #### Personnes morales, sociétés commerciales et entreprises <br>individuelles
 
-##### 1. ...
+##### 1. …
 
 ###### Art. 326[^art_326-1]
 
@@ -4702,7 +4704,7 @@ Chaque canton désigne une autorité judiciaire unique appelée à approuver les
 
 #### 1. Entraide en matière de <br>police.
 
-##### a. ...
+##### a. …
 
 ###### Art. 349[^art_349-1]
 
@@ -4776,7 +4778,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 [^art_354-4]: RS 363
 [^art_354-5]: Nouvelle teneur selon le ch. 5 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
 
-##### d. ...
+##### d. …
 
 ###### Art. 355[^art_355-1]
 
@@ -4795,7 +4797,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 <sup>3</sup> Lorsqu’il transmet des données à Europol, l’Office fédéral de la police lui notifie leur finalité ainsi que toute restriction de traitement à laquelle il est lui-même soumis par le droit fédéral ou le droit cantonal.
 
 [^art_355a-1]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Confédération suisse et l’Office européen de police, en vigueur depuis le 1er avril 2006 (RO 2006 1017 1018; FF 2005 895).
-[^art_355a-2]: Nouvelle teneur selon le ch. I 3 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_355a-2]: Nouvelle teneur selon le ch. I 3 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 [^art_355a-3]: RS 0.360.268.2
 
 ###### Extension du mandat
