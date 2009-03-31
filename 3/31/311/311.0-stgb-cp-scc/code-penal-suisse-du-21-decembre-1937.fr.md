@@ -3,19 +3,17 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20090201/fr"
-version_date: "2009-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20090401/fr"
+version_date: "2009-04-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
 source_format: "doc"
 ---
 
-[^preface-1]¶
-
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er février 2009)
+du 21 décembre 1937 (Etat le 1er avril 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -23,7 +21,6 @@ vu l’art. 64bis de la constitution[^preamble-1],[^preamble-2] <br>vu le messag
 
 arrête:
 
-[^preface-1]: ¶ RO 54 781, 57 1364 et RS 3 193
 [^preamble-1]: [RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 123 de la Constitution du 18 avril 1999 (RS 101).
 [^preamble-2]: Nouvelle teneur selon le ch. I 2 de la LF du 8 oct. 1999 sur l’abolition des Assises fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
 [^preamble-3]: FF 1918 IV 1
@@ -2119,7 +2116,7 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 2.[^art_155-1] Si l’auteur fait métier de tels actes, la peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire, pour autant que l’infraction ne tombe pas sous le coup d’une disposition prévoyant une peine plus sévère.
 
-[^art_155-1]: Nouvelle teneur selon le ch. I 1 de la LF du 3 oct. 2008 sur la mise en oeuvre des recommandations révisées du Groupe d'action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+[^art_155-1]: Nouvelle teneur selon le ch. I 1 de la LF du 3 oct. 2008 sur la mise en oeuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
 
 ##### Extorsion et chantage
 
@@ -2199,7 +2196,7 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 sera puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^art_161-1]
 
-3\. ...[^art_161-2]
+3\. …[^art_161-2]
 
 4.[^art_161-3] Lorsque le regroupement de deux sociétés anonymes est envisagé, les ch. 1 et 2 s’appliquent aux deux sociétés.
 
@@ -4037,7 +4034,7 @@ Le cas est grave, notamment lorsque le délinquant:
 
 [^art_305ter-1]: Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er août 1990 (RO 1990 1077 1078; FF 1989 II 961).
 [^art_305ter-2]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-[^art_305ter-3]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1994 1614; FF 1993 III 269). Nouvelle teneur selon le ch. I 1 de la LF du 3 oct. 2008 sur la mise en oeuvre des recommandations révisées du Groupe d'action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
+[^art_305ter-3]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1994 1614; FF 1993 III 269). Nouvelle teneur selon le ch. I 1 de la LF du 3 oct. 2008 sur la mise en oeuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361 367; FF 2007 5919).
 
 #### Fausse <br>déclaration <br>d’une partie <br>en justice
 
@@ -4930,24 +4927,30 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 
 <sup>1</sup> L’Office fédéral de la justice gère, en collaboration avec d’autres autorités fédérales et les cantons (art. 367, al. 1), un casier judiciaire informatisé contenant des données sensibles et des profils de la personnalité relatifs aux condamnations ainsi que des données sensibles et des profils de la personnalité relatifs aux demandes d’extrait du casier judiciaire déposées dans le cadre d’enquêtes pénales en cours. Ces deux types de données sont traités séparément dans le casier judiciaire informatisé.
 
-<sup>2</sup> Le casier sert les autorités fédérales et cantonales dans l’accomplissement des tâches suivantes:
+<sup>2</sup> Le casier sert aux autorités fédérales et cantonales à accomplir les tâches suivantes:[^art_365-1]
 
 - a. conduite de procédures pénales;
 - b. procédures internationales d’entraide judiciaire et d’extradition;
 - c. exécution des peines et des mesures;
 - d. contrôles de sécurité civils et militaires;
-- e. prise et levée de mesures d’éloignement contre des étrangers en vertu de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^art_365-1] et d’autres mesures d’expulsion administrative ou judiciaire;
-- f. appréciation de l’indignité du requérant d’asile en raison d’actes répréhensibles, au sens de la loi du 26 juin 1998 sur l’asile[^art_365-2];
+- e. prise et levée de mesures d’éloignement contre des étrangers en vertu de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^art_365-2] et d’autres mesures d’expulsion administrative ou judiciaire;
+- f. appréciation de l’indignité du requérant d’asile en raison d’actes répréhensibles, au sens de la loi du 26 juin 1998 sur l’asile[^art_365-3];
 - g. procédure de naturalisation;
-- h. délivrance et retrait du permis de conduire et du permis d’élève conducteur selon la loi fédérale du 19 décembre 1958 sur la circulation routière[^art_365-3];
+- h. délivrance et retrait du permis de conduire et du permis d’élève conducteur selon la loi fédérale du 19 décembre 1958 sur la circulation routière[^art_365-4];
 - i. mise en œuvre de la protection consulaire;
-- j. travaux statistiques au sens de la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^art_365-4];
-- k. prise et levée de mesures tutélaires ou de mesures de privation de liberté à des fins d’assistance.
+- j. travaux statistiques au sens de la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^art_365-5];
+- k. prise et levée de mesures tutélaires ou de mesures de privation de liberté à des fins d’assistance;
+- l. [^art_365-6] exclusion du service civil en vertu de la loi fédérale du 6 octobre 1995 sur le service civil[^art_365-7];
+- m. [^art_365-8] appréciation de l’aptitude à certaines affectations en vertu de la loi fédérale du 6 octobre 1995 sur le service civil.
 
-[^art_365-1]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
-[^art_365-2]: RS 142.31
-[^art_365-3]: RS 741.01
-[^art_365-4]: RS 431.01
+[^art_365-1]: Nouvelle teneur selon le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093 1100; FF 2008 2379).
+[^art_365-2]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
+[^art_365-3]: RS 142.31
+[^art_365-4]: RS 741.01
+[^art_365-5]: RS 431.01
+[^art_365-6]: Introduite par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093 1100; FF 2008 2379).
+[^art_365-7]: RS 824.0
+[^art_365-8]: Introduite par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093 1100; FF 2008 2379).
 
 #### Contenu
 
@@ -5002,6 +5005,8 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 
 <sup>4</sup> Les données personnelles concernant les demandes d’extrait du casier judiciaire déposées dans le cadre d’enquêtes pénales en cours ne peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e.
 
+<sup>4bis</sup> L’autorité visée à l’al. 2, let. j, peut demander par écrit, avec le consentement de la personne concernée, à consulter les données personnelles de celle-ci concernant des enquêtes pénales en cours afin d’accomplir la tâche visée à l’art. 365, al. 2, let. m.[^art_367-6]
+
 <sup>5</sup> Chaque canton désigne un service de coordination pour le traitement des données enregistrées dans le casier judiciaire.
 
 <sup>6</sup> Le Conseil fédéral fixe les modalités, notamment en ce qui concerne:
@@ -5020,6 +5025,7 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 [^art_367-3]: RS 120
 [^art_367-4]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
 [^art_367-5]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_367-6]: Introduit par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093 1100; FF 2008 2379).
 
 #### Communication de faits donnant lieu à une <br>inscription
 
