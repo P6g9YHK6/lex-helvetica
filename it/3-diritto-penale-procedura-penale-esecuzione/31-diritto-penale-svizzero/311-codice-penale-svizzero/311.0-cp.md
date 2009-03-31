@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20090201/it"
-version_date: "2009-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20090401/it"
+version_date: "2009-04-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 1° febbraio 2009)
+del 21 dicembre 1937 (Stato 1° aprile 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1205,7 +1205,7 @@ Al detenuto idoneo deve per quanto possibile essere data la possibilità di acqu
 
 <sup>6</sup> Al detenuto vanno concessi adeguati congedi per la cura delle relazioni con il mondo esterno, per la preparazione del ritorno alla vita libera o per ragioni particolari, sempreché il suo comportamento durante l’esecuzione della pena non vi si opponga e purché non vi sia il rischio che si dia alla fuga o non vi sia da attendersi che commetta nuovi reati.
 
-<sup>6bis</sup> Ai criminali internati a vita non sono concessi congedi o altre forme di regime penitenziario aperto durante l’esecuzione della pena che precede l’internamento a vita. [^art_84-1]
+<sup>6bis</sup> Ai criminali internati a vita non sono concessi congedi o altre forme di regime penitenziario aperto durante l’esecuzione della pena che precede l’internamento a vita.[^art_84-1]
 
 <sup>7</sup> Rimangono salvi l’articolo 36 della Convenzione di Vienna del 24 aprile 1963[^art_84-2] sulle relazioni consolari e le altre norme di diritto internazionale pubblico concernenti le visite e la corrispondenza, vincolanti per la Svizzera.
 
@@ -2130,11 +2130,11 @@ o in qualità di loro ausiliario, ottiene per sé o per altri un vantaggio patri
 
 è punito con una pena detentiva sino ad un anno o con una pena pecuniaria.[^art_161-1]
 
-3\. ...[^art_161-2]
+3\.  …[^art_161-2]
 
-4.[^art_161-3] Qualora sia previsto il raggruppamento di due società anonime, i numeri 1 e 2 si applicano alle due società.
+4.[^art_161-3]  Qualora sia previsto il raggruppamento di due società anonime, i numeri 1 e 2 si applicano alle due società.
 
-5.[^art_161-4] I numeri 1, 2 e 4 si applicano per analogia qualora lo sfruttamento della conoscenza di un fatto confidenziale concerna certificati di quota, altri titoli, effetti contabili o opzioni corrispondenti di una società cooperativa o di una società straniera.
+5.[^art_161-4]  I numeri 1, 2 e 4 si applicano per analogia qualora lo sfruttamento della conoscenza di un fatto confidenziale concerna certificati di quota, altri titoli, effetti contabili o opzioni corrispondenti di una società cooperativa o di una società straniera.
 
 [^art_161-1]: Nuovo testo di parte del per. giusta il n. II 1 cpv. 16 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). 
 [^art_161-2]: Abrogato dal n. I della LF del 20 mar. 2008, con effetto dal 1° ott. 2008 (RU 2008 4501 4502; FF 2007 407). 
@@ -3661,8 +3661,6 @@ Chiunque raccoglie, riempie o modifica sistematicamente schede per un’elezione
 
 [^art_282-2]: Introdotto dall’art. 88 n. 1 della LF del 17 dic. 1976 sui diritti politici, in vigore dal 1° lug. 1978 (RS 161.1). 
 
-### Violazione del segreto del voto
-
 #### Art. 283
 
 Chiunque con manovre illecite procura di conoscere il voto dato da singoli elettori, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
@@ -4652,62 +4650,9 @@ Gli organi di polizia federali e cantonali eseguono le disposizioni contenute ne
 [^art_355c-1]: Introdotto dall’art. 3 n. 4 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, in vigore dal 1° giu. 2008 (RS 362). 
 [^art_355c-2]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.360.268.1); Acc. del 20 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca riguardante la costituzione di diritti e di doveri tra i due Stati in vista della cooperazione Schengen (RS 0.360.314.1); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.360.598.1). 
 
-##### Parte nazionale del Sistema d’informazione Schengen
+##### Art. 355d[^art_355d-1]
 
-###### Art. 355d[^art_355d-1]
-
-<sup>1</sup> L’Ufficio federale di polizia istituisce e gestisce la parte nazionale del Sistema d’informazione Schengen (N-SIS) avvalendosi della collaborazione di altre autorità federali e cantonali. Il N-SIS è un sistema informatizzato di elaborazione dei dati per memorizzare segnalazioni internazionali, che raccoglie dati relativi a persone, veicoli e altri oggetti ricercati.
-
-<sup>2</sup> Il N-SIS è uno strumento a disposizione di uffici federali e cantonali per adempiere i seguenti compiti legali:
-
-- a. arrestare una persona o, se ciò non è possibile, individuarne la dimora per avviare un’istruzione penale, eseguire una pena oppure una misura o procedere all’estradizione;
-- b. ordinare e controllare divieti e restrizioni di entrata nei confronti di persone che non sono cittadini di uno Stato vincolato da un accordo di associazione alla normativa di Schengen[^art_355d-2];
-- c. individuare la dimora di persone scomparse;
-- d. trattenere e prendere in custodia una persona per garantirne l’incolumità, per applicarle misure tutorie, ricoverarla a scopo di assistenza o per prevenire minacce;
-- e. individuare il domicilio o la dimora di testimoni nonché di persone accusate, imputate o condannate nell’ambito o a conclusione di un procedimento penale;
-- f. procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli per avviare un procedimento penale o prevenire minacce per la pubblica sicurezza;
-- g. ricercare veicoli e altri oggetti perduti o rubati.
-
-<sup>3</sup> I seguenti uffici possono comunicare segnalazioni da inserire nel N-SIS per svolgere i compiti di cui al capoverso 2:
-
-- a. Ufficio federale di polizia;
-- b. Ministero pubblico della Confederazione;
-- c. Ufficio federale di giustizia; d. autorità di polizia e di perseguimento penale dei Cantoni;
-- e. autorità preposte all’esecuzione delle pene;
-- f. autorità della giustizia militare;
-- g. Ufficio federale della migrazione;
-- h. rappresentanze svizzere all’estero;
-- i. autorità cantonali e comunali competenti in materia di stranieri;
-- j. altre autorità cantonali designate per ordinanza dal Consiglio federale e incaricate di svolgere i compiti di cui al capoverso 2 lettere c e d.
-
-<sup>4</sup> I seguenti uffici possono richiamare dati dal N-SIS, mediante procedura informatizzata, per svolgere i compiti di cui al capoverso 2:
-
-- a. Ufficio federale di polizia, Ministero pubblico della Confederazione, Ufficio federale di giustizia, autorità di polizia e di perseguimento penale dei Cantoni nonché autorità doganali e di confine;
-- b. Ufficio federale della migrazione, rappresentanze svizzere all’estero nonché autorità cantonali e comunali competenti in materia di stranieri, nella misura in cui necessitano di tali dati per controllare le segnalazioni di cui al capoverso 2 lettera b.
-
-<sup>5</sup> I dati del N-SIS possono essere richiamati tramite un’interfaccia in comune utilizzando altri sistemi d’informazione della polizia, nella misura in cui gli utenti dispongano delle autorizzazioni del caso.
-
-<sup>6</sup> Per quanto necessario, i dati contenuti in RIPOL e nel registro centrale degli stranieri (RCS) possono essere trasferiti nel N-SIS per via informatizzata.
-
-<sup>7</sup> Basandosi sugli accordi di associazione alla normativa di Schengen, il Consiglio federale disciplina:
-
-- a. il diritto d’accesso per il trattamento delle varie categorie di dati;
-- b. la durata di conservazione dei dati, la sicurezza dei dati e la collaborazione con altre autorità federali e i Cantoni;
-- c. quali autorità di cui al capoverso 3 sono autorizzate a inserire direttamente nel N-SIS determinate categorie di dati;
-- d. a quali autorità e terzi cui possono, in casi specifici, essere comunicati dati;
-- e. i diritti delle persone interessate, in particolare quello di ottenere informazioni nonché di poter consultare, far rettificare o distruggere i dati che le riguardano;
-- f. l’obbligo di comunicare a posteriori alle persone interessate che le segnalazioni nel N-SIS giusta il capoverso 3 sono state distrutte, se:
-- 1. tali persone non hanno potuto rendersi conto dell’inserimento delle segnalazioni nel N-SIS;
-- 2. non vi si oppongono interessi preponderanti inerenti al procedimento penale o di terzi; e
-- 3. la comunicazione a posteriori non richiede mezzi sproporzionati;
-- g. la responsabilità degli organi federali e cantonali in materia di protezione dei dati.
-
-<sup>8</sup> Per quanto attiene ai diritti di cui al capoverso 7 lettere e ed f, sono fatti salvi l’articolo 18 della legge federale del 21 marzo 1997[^art_355d-3] sulle misure per la salvaguardia della sicurezza interna e l’articolo 14 della legge federale del 7 ottobre 1994[^art_355d-4] sugli Uffici centrali di polizia giudiziaria della Confederazione.
-
-[^art_355d-1]: Introdotto dall’art. 3 n. 4 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, in vigore dal 1° giu. 2008 (RS 362). 
-[^art_355d-2]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.360.268.1); Acc. del 20 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca riguardante la costituzione di diritti e di doveri tra i due Stati in vista della cooperazione Schengen (RS 0.360.314.1); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.360.598.1). 
-[^art_355d-3]: RS 120
-[^art_355d-4]: RS 360
+[^art_355d-1]: Introdotto dall’art. 3 n. 4 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino (RS 362). Abrogato dal n. II dell’all. 2 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RS 361). 
 
 ##### Ufficio SIRENE
 
@@ -4819,15 +4764,23 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - b. procedure internazionali in materia d’assistenza giudiziaria e d’estradizione;
 - c. esecuzione delle pene e delle misure;
 - d. controlli di sicurezza civili e militari;
-- e. pronuncia e revoca delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931<sup>326</sup> concernente la dimora e il domicilio degli stranieri nonché delle altre misure d’espulsione e d’allontanamento dal territorio svizzero;
-- f. esame della dignità ad ottenere asilo ai sensi della legge del 26 giugno 1998<sup>327</sup> sull’asilo;
+- e. pronuncia e revoca delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo 1931[^art_365-1] concernente la dimora e il domicilio degli stranieri nonché delle altre misure d’espulsione e d’allontanamento dal territorio svizzero;
+- f. esame della dignità ad ottenere asilo ai sensi della legge del 26 giugno 1998[^art_365-2] sull’asilo;
 - g. procedura di naturalizzazione;
-- h. rilascio e revoca di licenze di condurre o per allievo conducente ai sensi della legge federale del 19 dicembre 1958<sup>328</sup> sulla circolazione stradale;
+- h. rilascio e revoca di licenze di condurre o per allievo conducente ai sensi della legge federale del 19 dicembre 1958[^art_365-3] sulla circolazione stradale;
 - i. esecuzione della protezione consolare;
-- j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_365-1] sulla statistica federale;
-- k. pronuncia o revoca di misure tutorie o di misure di privazione della libertà a fini assistenziali.
+- j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_365-4] sulla statistica federale;
+- k. pronuncia o revoca di misure tutorie o di misure di privazione della libertà a fini assistenziali;
+- l.[^art_365-5] esclusione dal servizio civile ai sensi della legge del 6 ottobre 1995[^art_365-6] sul servizio civile;
+- m.[^art_365-7] valutazione dell’idoneità a determinati impieghi ai sensi della legge del 6 ottobre 1995 sul servizio civile.
 
-[^art_365-1]: RS 431.01
+[^art_365-1]: [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197  all. n. 3 3459 all. n. 1 4745 all. n. 1, 
+[^art_365-2]: RS 142.31
+[^art_365-3]: RS 741.01
+[^art_365-4]: RS 431.01
+[^art_365-5]: Introdotta dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093 1100; FF 2008 2255). 
+[^art_365-6]: RS 824.0
+[^art_365-7]: Introdotta dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093 1100; FF 2008 2255). 
 
 ### Contenuto
 
@@ -4857,16 +4810,16 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 
 #### Art. 367
 
-<sup>1</sup> Le autorità seguenti trattano nel casellario dati personali concernenti le condanne (art. 366 cpv. 2): a. Ufficio federale di giustizia;
+<sup>1</sup> Le autorità seguenti trattano nel casellario dati personali concernenti le condanne (art. 366 cpv. 2):
 
+- a. Ufficio federale di giustizia;
 - b. autorità della giustizia penale;
 - c. autorità della giustizia militare;
 - d. autorità preposte all’esecuzione penale;
 - e. servizi di coordinamento cantonali.
 
-<sup>2</sup> Le autorità seguenti possono, mediante procedura di richiamo, accedere ai dati personali concernenti le condanne (art. 366 cpv. 2):
+<sup>2</sup> Le autorità seguenti possono, mediante procedura di richiamo, accedere ai dati personali concernenti le condanne (art. 366 cpv. 2): a. autorità di cui al capoverso 1;
 
-- a. autorità di cui al capoverso 1;
 - b. Ministero pubblico della Confederazione;
 - c. Ufficio federale di polizia nell’ambito di indagini della polizia giudiziaria;
 - d. Gruppo del personale dell’esercito;
@@ -4880,6 +4833,8 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 <sup>3</sup> Qualora il numero delle domande d’informazione lo giustifichi e previa consultazione dell’Incaricato federale della protezione dei dati e della trasparenza[^art_367-5], il Consiglio federale può estendere il diritto d’accesso di cui al capoverso 2 ad altre autorità giudiziarie e amministrative della Confederazione e dei Cantoni sino all’entrata in vigore di una base legale in senso formale.
 
 <sup>4</sup> I dati personali concernenti richieste di estratti del casellario giudiziale registrate in relazione a procedimenti penali pendenti possono essere trattati soltanto dalle autorità di cui al capoverso 2 lettere a–e.
+
+<sup>4bis</sup> Per adempiere il compito secondo l’articolo 365 capoverso 2 lettera m, l’autorità di cui al capoverso 2 lettera j può, previa domanda scritta e con il consenso dell’interessato, consultare i dati personali concernenti procedimenti penali pendenti.[^art_367-6]
 
 <sup>5</sup> Ogni Cantone designa un servizio di coordinamento per il trattamento dei dati nel casellario.
 
@@ -4899,6 +4854,7 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 [^art_367-3]: RS 120
 [^art_367-4]: Introdotta dal n. II della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4843 4854; FF 2001 5451). 
 [^art_367-5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). 
+[^art_367-6]: Introdotto dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093 1100; FF 2008 2255). 
 
 ### Comunicazione dei fatti che devono essere iscritti
 
@@ -4921,9 +4877,8 @@ L’autorità federale competente può comunicare le iscrizioni nel casellario a
 
 <sup>3</sup> Le sentenze che contengono come pena principale una pena detentiva con la condizionale, una pena pecuniaria, un lavoro di pubblica utilità o una multa sono eliminate d’ufficio dopo dieci anni.
 
-<sup>4</sup> Le condanne a una pena cumulata con una misura stazionaria o a una misura stazionaria soltanto sono eliminate d’ufficio dopo:
+<sup>4</sup> Le condanne a una pena cumulata con una misura stazionaria o a una misura stazionaria soltanto sono eliminate d’ufficio dopo: a. quindici anni in caso di misure secondo gli articoli 59–61 e 64;
 
-- a. quindici anni in caso di misure secondo gli articoli 59–61 e 64;
 - b. dieci anni in caso di collocamento in un istituto chiuso ai sensi dell’articolo 15 capoverso 2 della legge federale del 20 giugno 2003[^art_369-3] sul diritto penale minorile.[^art_369-4]
 
 <sup>4bis</sup> Le condanne unicamente a un trattamento ambulatoriale ai sensi dell’articolo 63 sono eliminate d’ufficio dopo dieci anni.[^art_369-5]
@@ -4959,21 +4914,24 @@ L’autorità federale competente può comunicare le iscrizioni nel casellario a
 
 <sup>2</sup> Non si rilasciano copie.
 
-### Estratti del casellario rilasciati a privati
+### Estratti del casellario rilasciati a
 
 #### Art. 371
 
-<sup>1</sup> Ognuno può chiedere al Casellario giudiziale centrale svizzero un estratto scritto delle iscrizioni che lo concernono. Nell’estratto figurano le sentenze pronunciate per crimini e delitti; le condanne per contravvenzioni vi figurano soltanto se è stata pronunciata un’interdizione dall’esercizio di una professione secondo l’articolo 67.<sup>347</sup>
+<sup>1</sup> Ognuno può chiedere al Casellario giudiziale centrale svizzero un estratto scritto delle iscrizioni che lo concernono. Nell’estratto figurano le sentenze pronunciate per crimini e delitti; le condanne per contravvenzioni vi figurano soltanto se è stata pronunciata un’interdizione dall’esercizio di una professione secondo l’articolo 67.[^art_371-1]
 
 <sup>2</sup> Le sentenze pronunciate per reati commessi nell’adolescenza sono riportate nell’estratto soltanto se vi figurano anche altri reati per i quali l’interessato è stato condannato in età adulta.
 
 <sup>3</sup> Le sentenze che contengono una pena non vengono riportate nell’estratto se sono trascorsi due terzi della durata determinante per l’eliminazione secondo l’articolo 369.
 
-<sup>3bis</sup> Le sentenze che contengono una pena con la condizionale, totale o parziale, non vengono riportate nell’estratto se il condannato ha superato con successo il periodo di prova.<sup>348</sup>
+<sup>3bis</sup> Le sentenze che contengono una pena con la condizionale, totale o parziale, non vengono riportate nell’estratto se il condannato ha superato con successo il periodo di prova.[^art_371-2]
 
 <sup>4</sup> Le condanne a una pena cumulata con una misura o a una misura soltanto non vengono riportate nell’estratto se è trascorsa la metà della durata determinante per l’eliminazione secondo l’articolo 369.
 
 <sup>5</sup> Scaduto il termine di cui ai capoversi 3 e 4, la sentenza viene riportata nell’estratto se quest’ultimo contiene anche una sentenza per la quale il termine non è ancora scaduto.
+
+[^art_371-1]: Nuovo testo giusta il n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539 3544; FF 2005 4197). 
+[^art_371-2]: Introdotto dal n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539 3544; FF 2005 4197). 
 
 ## Titolo settimo: Dell’esecuzione delle pene e delle misure, dell’assistenza riabilitativa, dei penitenziari e delle istituzioni 
 
@@ -4985,7 +4943,9 @@ L’autorità federale competente può comunicare le iscrizioni nel casellario a
 
 <sup>2</sup> Sono parificate alle sentenze le decisioni in materia penale delle autorità di polizia o di altre autorità competenti ed i decreti delle autorità di accusa.
 
-<sup>3</sup> I Cantoni garantiscono un’esecuzione uniforme delle sanzioni penali.<sup>349</sup>
+<sup>3</sup> I Cantoni garantiscono un’esecuzione uniforme delle sanzioni penali.[^art_372-1]
+
+[^art_372-1]: Introdotto dal n. II 2 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349). 
 
 ### 2. Pene pecuniarie, multe, spese e confische. Esecuzione
 
@@ -5026,7 +4986,7 @@ Le decisioni passate in giudicato e pronunciate in applicazione del diritto pena
 
 <sup>2</sup> L’assistenza è prestata di regola dal Cantone di domicilio dell’assistito.
 
-### 5. Penitenziari e istituzioni. Obbligo dei Cantoni di istituirli e gestirli
+### 5. Penitenziari e istituzioni. Obbligo dei
 
 #### Art. 377
 
@@ -5069,14 +5029,14 @@ Le decisioni passate in giudicato e pronunciate in applicazione del diritto pena
 
 <sup>2</sup> Il condannato è tenuto a partecipare in modo adeguato alle spese di esecuzione:
 
-- a. mediante compensazione con il lavoro da lui prestato nell’ambito dell’esecuzione di pene e misure; b. proporzionalmente al suo reddito e alla sua sostanza se rifiuta di eseguire il lavoro che gli è assegnato, benché questo corrisponda alle esigenze dell’articolo 81 o 90 capoverso 3;
-- c. mediante deduzione di una quota del reddito realizzato per il tramite di un’attività nell’ambito della semiprigionia, del lavoro esterno o del lavoro e alloggio esterni.
+- a. mediante compensazione con il lavoro da lui prestato nell’ambito dell’esecuzione di pene e misure;
+- b. proporzionalmente al suo reddito e alla sua sostanza se rifiuta di eseguire il lavoro che gli è assegnato, benché questo corrisponda alle esigenze dell’articolo 81 o 90 capoverso 3; c. mediante deduzione di una quota del reddito realizzato per il tramite di un’attività nell’ambito della semiprigionia, del lavoro esterno o del lavoro e alloggio esterni.
 
 <sup>3</sup> I Cantoni emanano disposizioni dettagliate sulla partecipazione alle spese da parte dei condannati.
 
-## Titolo settimo a:[^titolo_settimo_a_352-1]
+## Titolo settimo a:[^titolo_settimo_a_353-1]
 
-[^titolo_settimo_a_352-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961 2964; FF 2006 807). 
+[^titolo_settimo_a_353-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961 2964; FF 2006 807). 
 
 ## Responsabilità in caso di soppressione dell’internamento a vita 
 
@@ -6224,7 +6184,7 @@ Estensione del mandato Art. 355b
 
 Competenza Art. 355c
 
-Parte nazionale del Sistema d’informazione Schengen Art. 355d
+Abrogato Art. 355d
 
 Ufficio SIRENE Art. 355e
 
