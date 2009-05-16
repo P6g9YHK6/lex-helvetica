@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20081130/de"
-version_date: "2008-11-30"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20090517/de"
+version_date: "2009-05-17"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 30. November 2008)
+vom 18. April 1999 (Stand am 17. Mai 2009)
 
 ## Präambel
 
@@ -1217,6 +1217,12 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 - b. die Bekämpfung übertragbarer, stark verbreiteter oder bösartiger Krankheiten von Menschen und Tieren;
 - c. den Schutz vor ionisierenden Strahlen.
 
+##### Art. 118*a*[^art_118a-1] Komplementärmedizin
+
+Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtigung der Komplementärmedizin.
+
+[^art_118a-1]: Angenommen in der Volksabstimmung vom 17. Mai 2009 (BB vom 3. Okt. 2008, BRB vom 21. Okt. 2009 – AS 2009 5325; BBl 2005 6001, 2006 7591, 2008 8229, 2009 7539).
+
 ##### Art. 119 Fortpflanzungsmedizin und Gentechnologie im Humanbereich
 
 <sup>1</sup> Der Mensch ist vor Missbräuchen der Fortpflanzungsmedizin und der Gentechnologie geschützt.
@@ -1337,7 +1343,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 - a. von höchstens 11,5 Prozent auf dem Einkommen der natürlichen Personen;
 - b. [^art_128direkte-1] von höchstens 8,5 Prozent auf dem Reinertrag der juristischen Personen;
-- c. ...[^art_128direkte-2]
+- c. …[^art_128direkte-2]
 
 <sup>2</sup> Der Bund nimmt bei der Festsetzung der Tarife auf die Belastung durch die direkten Steuern der Kantone und Gemeinden Rücksicht.
 
@@ -1466,7 +1472,7 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 <sup>5</sup> …
 
-<sup>6</sup> Volk und Stände stimmen gleichzeitig über die Initiative und den Gegenentwurf ab. ...
+<sup>6</sup> Volk und Stände stimmen gleichzeitig über die Initiative und den Gegenentwurf ab. …
 
 [^art_139-2]: Bis auf weiteres bleiben diese Bestimmungen in Kraft und damit die Initiative in der Form der allgemeinen Anregung möglich (siehe Ziff. II des BB vom 19. Juni 2003 – AS 2003 1953).
 
@@ -1629,8 +1635,8 @@ Die Bundesversammlung verfügt über Parlamentsdienste. Sie kann Dienststellen d
 <sup>3</sup> Das Gesetz sieht Bestimmungen vor, um sicherzustellen, dass bei Uneinigkeit der Räte Beschlüsse zu Stande kommen über:
 
 - a. die Gültigkeit oder Teilungültigkeit einer Volksinitiative;
-- b. ...
-- c. ...
+- b. …
+- c. …
 - d. den Voranschlag oder einen Nachtrag.[^art_156getrennte-1]
 
 [^art_156getrennte-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Bst. a und d in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Bst. b und c treten zu einem späteren Zeitpunkt in Kraft.
@@ -2075,7 +2081,7 @@ Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfass
 
 <sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964[^art_196-4] nicht angerechnet.
 
-10\. ...[^art_196-5]
+10\. …[^art_196-5]
 
 11\. Übergangsbestimmung zu Art. 113 (Berufliche Vorsorge)
 
@@ -2118,7 +2124,7 @@ Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2020 befristet.
 
 Die Biersteuer wird bis zum Erlass eines Bundesgesetzes nach dem bisherigen Recht erhoben.
 
-16\. ...[^art_196-9]
+16\. …[^art_196-9]
 
 [^art_196-1]: Angenommen in der Volksabstimmung vom 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
 [^art_196-2]: SR 741.01
@@ -2192,11 +2198,11 @@ Das Hausieren mit geistigen Getränken sowie ihr Verkauf im Umherziehen sind unt
 
 b. Art. 36quinquies Abs. 1 erster Satz, 2 zweiter–letzter Satz und 4 zweiter Satz[^schlussbestimmungen_des_bundesbeschlusse-3]
 
-1 Der Bund erhebt für die Benützung der Nationalstrassen erster und zweiter Klasse auf in- und ausländischen Motorfahrzeugen und Anhängern bis zu einem Gesamtgewicht von je 3,5 Tonnen eine jährliche Abgabe von 40 Franken. ...
+1 Der Bund erhebt für die Benützung der Nationalstrassen erster und zweiter Klasse auf in- und ausländischen Motorfahrzeugen und Anhängern bis zu einem Gesamtgewicht von je 3,5 Tonnen eine jährliche Abgabe von 40 Franken. …
 
-2 ... Der Bundesrat kann bestimmte Fahrzeuge von der Abgabe befreien und Sonderregelungen treffen, insbesondere für Fahrten im Grenzbereich. Dadurch dürfen im Ausland immatrikulierte Fahrzeuge nicht besser gestellt werden als schweizerische. Der Bundesrat kann für Übertretungen Bussen vorsehen. Die Kantone ziehen die Abgabe für die im Inland immatrikulierten Fahrzeuge ein und überwachen die Einhaltung der Vorschriften bei allen Fahrzeugen.
+2 … Der Bundesrat kann bestimmte Fahrzeuge von der Abgabe befreien und Sonderregelungen treffen, insbesondere für Fahrten im Grenzbereich. Dadurch dürfen im Ausland immatrikulierte Fahrzeuge nicht besser gestellt werden als schweizerische. Der Bundesrat kann für Übertretungen Bussen vorsehen. Die Kantone ziehen die Abgabe für die im Inland immatrikulierten Fahrzeuge ein und überwachen die Einhaltung der Vorschriften bei allen Fahrzeugen.
 
-4 ... Das Gesetz kann die Abgabe auf weitere Fahrzeugkategorien, die nicht der Schwerverkehrsabgabe unterstehen, ausdehnen.
+4 … Das Gesetz kann die Abgabe auf weitere Fahrzeugkategorien, die nicht der Schwerverkehrsabgabe unterstehen, ausdehnen.
 
 c. Art. 121bis Abs. 1, 2 und Abs. 3 erster und zweiter Satz[^schlussbestimmungen_des_bundesbeschlusse-4]
 
@@ -2208,7 +2214,7 @@ c. Art. 121bis Abs. 1, 2 und Abs. 3 erster und zweiter Satz[^schlussbestimmungen
 
 2 Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen fallen ausser Betracht.
 
-3 Werden sowohl das Volksbegehren als auch der Gegenentwurf angenommen, so entscheidet das Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage mehr Volks- und mehr Standesstimmen erzielt. ...
+3 Werden sowohl das Volksbegehren als auch der Gegenentwurf angenommen, so entscheidet das Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage mehr Volks- und mehr Standesstimmen erzielt. …
 
 III
 
@@ -3225,7 +3231,7 @@ Hauptstrassen 86
 
 Hauseigentum 108
 
-Hausieren mit geistigen Getränken Ziff II
+Hausieren mit geistigen Getränken Ziff. II
 
 Haushaltführung 126, 183, 196 Ziff. 12
 
@@ -3415,6 +3421,8 @@ Kompetenzen
 - – des Bundes 54–125
 - – der Kantone 3
 
+Komplementärmedizin 118*a*
+
 Konflikte, bewaffnete 61
 
 Konjunktur, Entwicklung der 100
@@ -3580,6 +3588,13 @@ Massnahmen, erzieherische 123
 Medien 93
 
 Medienfreiheit 17
+
+Medizin
+
+- – Fortpflanzungsmedizin 119
+- – Komplementärmedizin 118*a*
+- – Kranken- und Unfallversicherung 117
+- – Transplantationsmedizin 119*a*
 
 Mehrheiten
 

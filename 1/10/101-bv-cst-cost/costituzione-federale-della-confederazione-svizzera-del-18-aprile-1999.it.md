@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20081130/it"
-version_date: "2008-11-30"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20090517/it"
+version_date: "2009-05-17"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 30 novembre 2008)
+del 18 aprile 1999 (Stato 17 maggio 2009)
 
 ## Preambolo
 
@@ -1218,6 +1218,12 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 - b. la lotta contro malattie trasmissibili, fortemente diffuse o maligne dell’uomo e degli animali;
 - c. la protezione dalle radiazioni ionizzanti.
 
+##### Art. 118*a*[^art_118amedicina-1] Medicina complementare
+
+Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono alla considerazione della medicina complementare.
+
+[^art_118amedicina-1]: Accettato nella votazione popolare del 17 mag. 2009 (DF del 3 ott. 2008, DCF del 21 ott. 2009 – RU 2009 5325; FF 2005 5341, 2006 6953, 2008 7191, 2009 6571).
+
 ##### Art. 119 Medicina riproduttiva e ingegneria genetica in ambito umano
 
 <sup>1</sup> L’essere umano va protetto dagli abusi della medicina riproduttiva e dell’ingegneria genetica.
@@ -2073,7 +2079,7 @@ Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i
 
 <sup>1</sup> Sino all’entrata in vigore della nuova legislazione federale, il Consiglio federale disciplina i particolari.
 
-<sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi secondo l’articolo 18 capoverso 2 della legge del 13 marzo 1944[^art_196disposizioni-4] sul lavoro.
+<sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi secondo l’articolo 18 capoverso 2 della legge del 13 marzo 1964[^art_196disposizioni-4] sul lavoro.
 
 10\. ...[^art_196disposizioni-5]
 
@@ -3547,6 +3553,7 @@ Matrimonio 14, 38
 
 Medicina
 
+- – complementare 118a
 - – dei trapianti 119a
 - – riproduttiva 119
 
