@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20081130/fr"
-version_date: "2008-11-30"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20090517/fr"
+version_date: "2009-05-17"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 30 novembre 2008)
+du 18 avril 1999 (Etat le 17 mai 2009)
 
 ## Préambule
 
@@ -33,7 +33,7 @@ Sachant que seul est libre qui use de sa liberté et que la force de la communau
 
 Arrêtent la Constitution[^préambule-1] que voici:
 
-[^préambule-1]: Accepté en votation populaire du 18 avril 1999 (AF du 18 déc. 1998, ACF du 11 août 1999 – RO 1999 2556; FF 1997 I 1, 1999 176 5306).
+[^préambule-1]: Acceptée en votation populaire du 18 avril 1999 (AF du 18 déc. 1998, ACF du 11 août 1999 – RO 1999 2556; FF 1997 I 1, 1999 176 5306).
 
 ## Titre premier: Dispositions générales
 
@@ -1218,6 +1218,12 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 - b. la lutte contre les maladies transmissibles, les maladies très répandues et les maladies particulièrement dangereuses de l’être humain et des animaux;
 - c. la protection contre les rayons ionisants.
 
+##### Art. 118*a*[^art_118am-1] Médecines complémentaires
+
+La Confédération et les cantons pourvoient, dans les limites de leurs compétences respectives, à la prise en compte des médecines complémentaires.
+
+[^art_118am-1]: Accepté en votation populaire du 17 mai 2009 (AF du 3 oct. 2008, ACF du 21 oct. 2009 – RO 2009 5325; FF 2005 5631, 2006 7191, 2008 7469, 2009 6833).
+
 ##### Art. 119 Procréation médicalement assistée et génie génétique <br>dans le domaine humain
 
 <sup>1</sup> L’être humain doit être protégé contre les abus en matière de procréation médicalement assistée et de génie génétique.
@@ -1374,7 +1380,7 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 [^art_130taxe-3]: A partir du 1er janv. 2001, l’impôt sur les prestations du secteur de l’hébergement est de 3,6 % jusqu’au 31 déc. 2010 (art. 36 al. 2 la LF du 2 sept. 1999 régissant la taxe sur la valeur ajoutée - RS 641.20).
 [^art_130taxe-4]: Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 1 à 3 de la loi du 2 sept. 1999 sur la TVA (RS 641.20) qui fixe, avec effet au 1er janv. 2001, le taux ordinaire à 7,6 %, le taux réduit à 2,4 %.
 
-#### Art. 131 Impôts à la consommation spéciaux*
+#### Art. 131 Impôts à la consommation spéciaux[^art_131imp-1]*
 
 <sup>1</sup> La Confédération peut percevoir un impôt à la consommation spécial sur les marchandises suivantes:
 
@@ -1387,6 +1393,8 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 <sup>2</sup> Elle peut percevoir une surtaxe sur les carburants.
 
 <sup>3</sup> Un dixième du produit net de l’impôt sur les boissons distillées est versé aux cantons. Ils utilisent ces fonds pour combattre les causes et les effets de l’abus de substances engendrant la dépendance.
+
+[^art_131imp-1]: * avec disposition transitoire
 
 #### Art. 132 Droit de timbre et impôt anticipé
 
@@ -1664,7 +1672,7 @@ Les séances des conseils sont publiques. La loi peut prévoir des exceptions.
 <sup>4</sup> L’Assemblée fédérale peut adapter les montants visés à l’al. 3, let. b, au renchérissement par une ordonnance.[^art_159quorum-2]
 
 [^art_159quorum-1]: Acceptée en votation populaire du 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002 – RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
-[^art_159quorum-2]: Acceptée en votation populaire du 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002 – RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
+[^art_159quorum-2]: Accepté en votation populaire du 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002 – RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
 
 ##### Art. 160 Droit d’initiative et droit de proposition
 
@@ -2123,7 +2131,7 @@ L’impôt sur la bière sera prélevé selon le droit en vigueur jusqu’à l�
 
 [^art_196dispositions-1]: Accepté en votation populaire du 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002 – RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_196dispositions-2]: RS 741.01
-[^art_196dispositions-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
+[^art_196dispositions-3]: Acceptée en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
 [^art_196dispositions-4]: Lire: «Les cantons peuvent continuer pendant dix ans *au plus*, dès l’entrée en vigueur ...», conformément aux versions allemande et italienne, qui ont la teneur suivante: «Die Kantone können während *längstens* zehn Jahren ab Inkrafttreten ...»; «Per *non oltre* dieci anni dall’entrata in vigore ...».
 [^art_196dispositions-5]: RS 822.11
 [^art_196dispositions-6]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
@@ -2178,7 +2186,7 @@ Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-14]
 [^art_197dispositions-11]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 gen. 2005 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 [^art_197dispositions-12]: RS 831.10
 [^art_197dispositions-13]: Accepté en votation populaire du 27 nov. 2005 (AF du 17 juin 2005, ACF du 19 janv. 2006 – RO 2006 89; FF 2003 6327, 2004 4629, 2005 3823, 2006 1037). Les ch. 2 à 6 sont réservés pour les disp. trans. concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), acceptées par le peuple et les cantons le 28 nov. 2004.
-[^art_197dispositions-14]: AF du 18 avril 1999 (RO 1999 2555; FF 1999 7145)
+[^art_197dispositions-14]: AF du 28 sept. 1999 (RO 1999 2555; FF 1999 7145)
 
 #### Dispositions finales de l’arrêté fédéral du 18 décembre 1998
 
@@ -3677,7 +3685,9 @@ Maternité de substitution 119
 
 Matières auxiliaires 104
 
-Médecine de la transplantation 119a
+Médecine de la transplantation 119*a*
+
+Médecines complémentaires 118*a*
 
 Médias 93
 
