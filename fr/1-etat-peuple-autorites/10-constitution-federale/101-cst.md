@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20090517/fr"
-version_date: "2009-05-17"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20090927/fr"
+version_date: "2009-09-27"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 17 mai 2009)
+du 18 avril 1999 (Etat le 27 septembre 2009)
 
 ## Préambule
 
@@ -35,7 +35,7 @@ Arrêtent la Constitution[^préambule-1] que voici:
 
 [^préambule-1]: Acceptée en votation populaire du 18 avril 1999 (AF du 18 déc. 1998, ACF du 11 août 1999 – RO 1999 2556; FF 1997 I 1, 1999 176 5306).
 
-## Titre premier: Dispositions générales
+## Titre 1 Dispositions générales
 
 ### Art. 1 Confédération suisse
 
@@ -79,9 +79,9 @@ L’attribution et l’accomplissement des tâches étatiques se fondent sur le 
 
 Toute personne est responsable d’elle-même et contribue selon ses forces à l’accomplissement des tâches de l’Etat et de la société.
 
-## Titre 2: Droits fondamentaux, citoyenneté et buts sociaux
+## Titre 2 Droits fondamentaux, citoyenneté et buts sociaux
 
-### Chapitre premier: Droits fondamentaux
+### Chapitre 1 Droits fondamentaux
 
 #### Art. 7 Dignité humaine
 
@@ -291,7 +291,7 @@ Toute personne a droit à ce que sa cause soit jugée par une autorité judiciai
 
 <sup>4</sup> L’essence des droits fondamentaux est inviolable.
 
-### Chapitre 2: Nationalité, droits de cité et droits politiques
+### Chapitre 2 Nationalité, droits de cité et droits politiques
 
 #### Art. 37 Nationalité et droits de cité
 
@@ -323,7 +323,7 @@ Toute personne a droit à ce que sa cause soit jugée par une autorité judiciai
 
 <sup>2</sup> Elle légifère sur les droits et les devoirs des Suisses et des Suissesses de l’étranger, notamment sur l’exercice des droits politiques au niveau fédéral, l’accomplissement du service militaire et du service de remplacement, l’assistance des personnes dans le besoin et les assurances sociales.
 
-### Chapitre 3: Buts sociaux
+### Chapitre 3 Buts sociaux
 
 #### Art. 41
 
@@ -343,11 +343,11 @@ Toute personne a droit à ce que sa cause soit jugée par une autorité judiciai
 
 <sup>4</sup> Aucun droit subjectif à des prestations de l’Etat ne peut être déduit directement des buts sociaux.
 
-## Titre 3: Confédération, cantons et communes
+## Titre 3 Confédération, cantons et communes
 
-### Chapitre premier: Rapports entre la Confédération et les cantons
+### Chapitre 1 Rapports entre la Confédération et les cantons
 
-#### Section 1: Tâches de la Confédération et des cantons
+#### Section 1 Tâches de la Confédération et des cantons
 
 ##### Art. 42 Tâches de la Confédération
 
@@ -375,7 +375,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 [^art_43aprincipes-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
-#### Section 2: Collaboration entre la Confédération et les cantons
+#### Section 2 Collaboration entre la Confédération et les cantons
 
 ##### Art. 44 Principes
 
@@ -456,7 +456,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>2</sup> La Confédération veille à ce que les cantons respectent le droit fédéral.
 
-#### Section 3: Communes
+#### Section 3 Communes
 
 ##### Art. 50
 
@@ -466,7 +466,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> Ce faisant, elle prend en considération la situation particulière des villes, des agglomérations urbaines et des régions de montagne.
 
-#### Section 4: Garanties fédérales
+#### Section 4 Garanties fédérales
 
 ##### Art. 51 Constitutions cantonales
 
@@ -490,9 +490,9 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>4</sup> La rectification de frontières cantonales se fait par convention entre les cantons concernés.
 
-### Chapitre 2: Compétences
+### Chapitre 2 Compétences
 
-#### Section 1: Relations avec l’étranger
+#### Section 1 Relations avec l’étranger
 
 ##### Art. 54 Affaires étrangères
 
@@ -518,7 +518,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> Les cantons peuvent traiter directement avec les autorités étrangères de rang inférieur; dans les autres cas, les relations des cantons avec l’étranger ont lieu par l’intermédiaire de la Confédération.
 
-#### Section 2: Sécurité, défense nationale, protection civile
+#### Section 2 Sécurité, défense nationale, protection civile
 
 ##### Art. 57 Sécurité
 
@@ -570,7 +570,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>5</sup> Les personnes qui sont atteintes dans leur santé dans l’accomplissement du service de protection civile ont droit, pour elles-mêmes ou pour leurs proches, à une aide appropriée de la Confédération; si elles perdent la vie, leurs proches ont droit à une aide analogue.
 
-#### Section 3: Formation, recherche et culture
+#### Section 3 Formation, recherche et culture
 
 ##### Art. 61*a*[^art_61aespace-1] Espace suisse de formation
 
@@ -715,7 +715,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 [^art_72eglise-1]: Abrogé en votation populaire du 10 juin 2001 (AF du 15 déc. 2000, ACF du 22 août 2001 – RO 2001 2262; FF 2000 3719 5159 5681, 2001 4458).
 
-#### Section 4: Environnement et aménagement du territoire
+#### Section 4 Environnement et aménagement du territoire
 
 ##### Art. 73 Développement durable
 
@@ -800,7 +800,7 @@ La Confédération fixe les principes applicables à la pratique de la pêche et
 
 <sup>3</sup> L’exécution des dispositions fédérales incombe aux cantons dans la mesure où elle n’est pas réservée à la Confédération par la loi.
 
-#### Section 5: Travaux publics et transports
+#### Section 5 Travaux publics et transports
 
 ##### Art. 81 Travaux publics
 
@@ -828,7 +828,7 @@ La Confédération peut, dans l’intérêt du pays ou d’une grande partie de 
 
 ##### Art. 84 Transit alpin[^art_84transit-1]*
 
-<sup>1</sup> La Confédération protège les régions alpines contre les effets négatifs du trafic de transit. Elle limite les nuisances causées par le trafic de transit afin qu’elle ne portent pas atteinte aux être humains, aux animaux, aux plantes, ni à leurs espaces vitaux.
+<sup>1</sup> La Confédération protège les régions alpines contre les effets négatifs du trafic de transit. Elle limite les nuisances causées par le trafic de transit afin qu’elles ne portent pas atteinte aux êtres humains, aux animaux, aux plantes, ni à leurs espaces vitaux.
 
 <sup>2</sup> Le trafic de marchandises à travers la Suisse sur les axes alpins s’effectue par rail. Le Conseil fédéral prend les mesures nécessaires. Les dérogations ne sont accordées que si elles sont inévitables. Elles doivent être précisées dans une loi.
 
@@ -836,13 +836,15 @@ La Confédération peut, dans l’intérêt du pays ou d’une grande partie de 
 
 [^art_84transit-1]: * avec disposition transitoire
 
-##### Art. 85 Redevance sur la circulation des poids lourds*
+##### Art. 85 Redevance sur la circulation des poids lourds[^art_85redevance-1]*
 
 <sup>1</sup> La Confédération peut prélever sur la circulation des poids lourds une redevance proportionnelle aux prestations ou à la consommation si ce trafic entraîne pour la collectivité des coûts non couverts par d’autres prestations ou redevances.
 
 <sup>2</sup> Le produit net de la redevance sert à couvrir les frais liés à la circulation routière.
 
 <sup>3</sup> Les cantons reçoivent une part du produit net de cette redevance. Lors du calcul de ces parts, les conséquences particulières du prélèvement de la redevance pour les régions de montagne et les régions périphériques doivent être prises en considération.
+
+[^art_85redevance-1]: * avec disposition transitoire
 
 ##### Art. 86 Impôt à la consommation sur les carburants et autres redevances <br>sur la circulation
 
@@ -882,7 +884,7 @@ La législation sur le transport ferroviaire, les téléphériques, la navigatio
 
 <sup>3</sup> Dans l’accomplissement de ses tâches, elle prend en considération les réseaux de chemins et sentiers pédestres et remplace les chemins et sentiers qu’elle doit supprimer.
 
-#### Section 6: Energie et communications
+#### Section 6 Energie et communications
 
 ##### Art. 89 Politique énergétique
 
@@ -926,7 +928,7 @@ La législation sur l’énergie nucléaire relève de la compétence de la Conf
 
 <sup>5</sup> Les plaintes relatives aux programmes peuvent être soumises à une autorité indépendante.
 
-#### Section 7: Economie
+#### Section 7 Economie
 
 ##### Art. 94 Principes de l’ordre économique
 
@@ -1009,9 +1011,11 @@ La législation sur l’énergie nucléaire relève de la compétence de la Conf
 
 [^art_102approvisionnement-1]: * avec disposition transitoire
 
-##### Art. 103 Politique structurelle*
+##### Art. 103 Politique structurelle[^art_103politique-1]*
 
 La Confédération peut soutenir les régions économiquement menacées et promouvoir des branches économiques et des professions si les mesures d’entraide que l’on peut raisonnablement exiger d’elles ne suffisent pas à assurer leur existence. Elle peut, au besoin, déroger au principe de la liberté économique.
+
+[^art_103politique-1]: * avec disposition transitoire
 
 ##### Art. 104 Agriculture
 
@@ -1056,7 +1060,7 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 <sup>2</sup> Elle légifère sur la fabrication, l’acquisition, la distribution, l’importation, l’exportation et le transit de matériel de guerre.
 
-#### Section 8: Logement, travail, sécurité sociale et santé
+#### Section 8 Logement, travail, sécurité sociale et santé
 
 ##### Art. 108 Encouragement de la construction de logements et de l’accession <br>à la propriété
 
@@ -1146,13 +1150,14 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 [^art_112bencouragement-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 [^art_112bencouragement-2]: * avec disposition transitoire
 
-##### Art. 112*c*[^art_112caide-1] Aide aux personnes âgées et aux personnes handicapées*
+##### Art. 112*c*[^art_112caide-1] Aide aux personnes âgées et aux personnes handicapées[^art_112caide-2]*
 
 <sup>1</sup> Les cantons pourvoient à l’aide à domicile et aux soins à domicile en faveur des personnes âgées et des personnes handicapées.
 
 <sup>2</sup> La Confédération soutient les efforts déployés à l’échelle nationale en faveur des personnes âgées et des personnes handicapées. Elle peut utiliser à cette fin les ressources financières de l’assurance-vieillesse, survivants et invalidité.
 
 [^art_112caide-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_112caide-2]: * avec disposition transitoire
 
 ##### Art. 113 Prévoyance professionnelle[^art_113pr-1]*
 
@@ -1244,7 +1249,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 <sup>2</sup> Elle veille à une répartition équitable des organes.
 
-<sup>3</sup> Le don d’organes, de tissus et de cellules humaines est gratuit. Le commerce d’organes humains est interdit.
+<sup>3</sup> Le don d’organes, de tissus et de cellules humains est gratuit. Le commerce d’organes humains est interdit.
 
 [^art_119am-1]: Accepté en votation populaire du 7 fév. 1999 (AF du 26 juin 1998, ACF du 23 mars 1999 – RO 1999 1341; FF 1997 III 613, 1998 3059, 1999 2675 7967).
 
@@ -1256,7 +1261,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 [^art_120g-1]: * avec disposition transitoire
 
-#### Section 9: Séjour et établissement des étrangers
+#### Section 9 Séjour et établissement des étrangers
 
 ##### Art. 121
 
@@ -1264,7 +1269,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 <sup>2</sup> Les étrangers qui menacent la sécurité du pays peuvent être expulsés de Suisse.
 
-#### Section 10: Droit civil, droit pénal, métrologie
+#### Section 10 Droit civil, droit pénal, métrologie
 
 ##### Art. 122[^art_122droit-1] Droit civil
 
@@ -1313,7 +1318,7 @@ La Confédération et les cantons veillent à ce que les victimes d’une infrac
 
 La législation sur la métrologie relève de la compétence de la Confédération.
 
-### Chapitre 3: Régime des finances
+### Chapitre 3 Régime des finances
 
 #### Art. 126[^art_126gestion-1] Gestion des finances[^art_126gestion-2]*
 
@@ -1428,9 +1433,9 @@ Les objets que la législation fédérale soumet à la taxe sur la valeur ajout�
 
 [^art_135p-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
-## Titre 4: Peuple et cantons
+## Titre 4 Peuple et cantons
 
-### Chapitre premier: Dispositions générales
+### Chapitre 1 Dispositions générales
 
 #### Art. 136 Droits politiques
 
@@ -1442,7 +1447,7 @@ Les objets que la législation fédérale soumet à la taxe sur la valeur ajout�
 
 Les partis politiques contribuent à former l’opinion et la volonté populaires.
 
-### Chapitre 2: Initiative et référendum
+### Chapitre 2 Initiative et référendum
 
 #### Art. 138 Initiative populaire tendant à la révision totale de la Constitution
 
@@ -1452,19 +1457,9 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 [^art_138initiative-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
 
-#### Art. 139 (nouveau)[^art_139-1] Initiative populaire rédigée tendant à la révision <br> partielle de la Constitution
+#### Art. 139[^art_139initiative-1] Initiative populaire tendant à la révision partielle de la Constitution
 
-1 100 000 citoyens et citoyennes ayant le droit de vote peuvent, dans un délai de 18 mois à compter de la publication officielle de leur initiative, demander la révision partielle de la Constitution sous la forme d’un projet rédigé.
-
-<sup>2</sup> Lorsqu’une initiative populaire ne respecte pas le principe de l’unité de la forme, celui de l’unité de la matière ou les règles impératives du droit international, l’Assemblée fédérale la déclare totalement ou partiellement nulle.
-
-<sup>3</sup> L’initiative est soumise au vote du peuple et des cantons. L’Assemblée fédérale en recommande l’acceptation ou le rejet. Elle peut lui opposer un contre-projet.
-
-[^art_139-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
-
-#### Art. 139 (ancien)[^art_139-2] Initiative populaire tendant à la révision partielle de la <br> Constitution
-
-1 100 000 citoyens et citoyennes ayant le droit de vote peuvent demander la révision partielle de la Constitution.
+1 100 000 citoyens et citoyennes ayant le droit de vote peuvent, dans un délai de 18 mois à compter de la publication officielle de leur initiative, demander la révision partielle de la Constitution.
 
 <sup>2</sup> Les initiatives populaires tendant à la révision partielle de la Constitution peuvent revêtir la forme d’une proposition conçue en termes généraux ou celle d’un projet rédigé.
 
@@ -1472,25 +1467,24 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 <sup>4</sup> Si l’Assemblée fédérale approuve une initiative populaire conçue en termes généraux, elle élabore la révision partielle dans le sens de l’initiative et la soumet au vote du peuple et des cantons. Si elle rejette l’initiative, elle la soumet au vote du peuple, qui décide s’il faut lui donner suite. En cas d’acceptation par le peuple, l’Assemblée fédérale élabore le projet demandé par l’initiative.
 
-<sup>5</sup> …
+<sup>5</sup> Toute initiative revêtant la forme d’un projet rédigé est soumise au vote du peuple et des cantons. L’Assemblée fédérale en recommande l’acceptation ou le rejet. Elle peut lui opposer un contre-projet.
 
-<sup>6</sup> Le peuple et les cantons votent simultanément sur l’initiative et sur le contre-projet. ...
-
-[^art_139-2]: Ces dispositions restent pour l’instant applicables et l’initiative populaire conçue en termes généraux est encore possible (voir ch. II de l’AF du 19 juin 2003 – RO 2003 1953).
+[^art_139initiative-1]: Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
 
 #### Art. 139*a*[^art_139a-1]
 
-[^art_139a-1]: Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Cet article n’est pas encore en vigueur.
+[^art_139a-1]: Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogé en votation populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cet article, dans la teneur de l'AF du 4 oct. 2002, n’est jamais entré en vigueur.
 
 #### Art. 139*b*[^art_139bproc-1] Procédure applicable lors du vote sur une initiative et <br>son contre-projet
 
-<sup>1</sup> …
+<sup>1</sup> Les citoyens et citoyennes ayant le droit de vote se prononcent simultanément sur l’initiative et le contre-projet.[^art_139bproc-2]
 
 <sup>2</sup> Ils peuvent approuver les deux projets à la fois. Ils peuvent indiquer, en réponse à la question subsidiaire, le projet auquel ils donnent la préférence au cas où les deux seraient acceptés.
 
 <sup>3</sup> S’agissant des modifications constitutionnelles qui ont été approuvées, si, en réponse à la question subsidiaire, l’un des projets obtient la majorité des voix des votants, et l’autre la majorité des voix des cantons, le projet qui entre en vigueur est celui qui, en réponse à la question subsidiaire, a enregistré la plus forte somme des pourcentages des voix des votants et des voix des cantons.
 
-[^art_139bproc-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur pour les al. 2 et 3 depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525). L’al. 1 entre en vigueur à une date ultérieure.
+[^art_139bproc-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur pour les al. 2 et 3 depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525). L’al. 1, dans la teneur de l'AF du 4 oct. 2002, n'est jamais entré en vigueur.
+[^art_139bproc-2]: Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
 
 #### Art. 140 Référendum obligatoire
 
@@ -1503,8 +1497,12 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 <sup>2</sup> Sont soumis au vote du peuple:
 
 - a. les initiatives populaires tendant à la révision totale de la Constitution;
-- b. les initiatives populaires conçues en termes généraux qui tendent à la révision partielle de la Constitution et qui ont été rejetées par l’Assemblée fédérale;
+- abis. ...[^art_140r-1]
+- b. [^art_140r-2] les initiatives populaires conçues en termes généraux qui tendent à la révision partielle de la Constitution et qui ont été rejetées par l’Assemblée fédérale;
 - c. le principe d’une révision totale de la Constitution, en cas de désaccord entre les deux conseils.
+
+[^art_140r-1]: Acceptée en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogée en votation populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cette lettre, dans la teneur de l'AF du 4 oct. 2002, n’est jamais entrée en vigueur.
+[^art_140r-2]: Acceptée en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
 
 #### Art. 141 Référendum facultatif
 
@@ -1542,9 +1540,9 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 <sup>4</sup> Les cantons d’Obwald, de Nidwald, de Bâle-Ville, de Bâle-Campagne, d’Appen-zell Rhodes-Extérieures et d’Appenzell Rhodes-Intérieures comptent chacun pour une demi-voix.
 
-## Titre 5: Autorités fédérales
+## Titre 5 Autorités fédérales
 
-### Chapitre premier: Dispositions générales
+### Chapitre 1 Dispositions générales
 
 #### Art. 143 Eligibilité
 
@@ -1570,9 +1568,9 @@ La Confédération répond des dommages causés sans droit par ses organes dans 
 
 Les cantons, les partis politiques et les milieux intéressés sont invités à se prononcer sur les actes législatifs importants et sur les autres projets de grande portée lors des travaux préparatoires, ainsi que sur les traités internationaux importants.
 
-### Chapitre 2: Assemblée fédérale
+### Chapitre 2 Assemblée fédérale
 
-#### Section 1: Organisation
+#### Section 1 Organisation
 
 ##### Art. 148 Rôle de l’Assemblée fédérale et bicamérisme
 
@@ -1626,7 +1624,7 @@ Les membres de l’Assemblée fédérale peuvent former des groupes.
 
 L’Assemblée fédérale dispose des Services du parlement. Elle peut faire appel aux services de l’administration fédérale. La loi règle les modalités.
 
-#### Section 2: Procédure
+#### Section 2 Procédure
 
 ##### Art. 156 Délibérations séparées
 
@@ -1637,11 +1635,13 @@ L’Assemblée fédérale dispose des Services du parlement. Elle peut faire app
 <sup>3</sup> La loi prévoit de garantir, en cas de divergences entre les deux conseils, qu’un arrêté soit pris sur:
 
 - a. la validité ou la nullité partielle d’une initiative populaire;
-- b. ...
-- c. ...
-- d. le budget ou ses suppléments.[^art_156d-1]
+- b. [^art_156d-1] la mise en œuvre d’une initiative populaire conçue en termes généraux et approuvée par le peuple;
+- c. [^art_156d-2] la mise en œuvre d’un arrêté fédéral approuvé par le peuple et visant une révision totale de la Constitution;
+- d. le budget ou ses suppléments.[^art_156d-3]
 
-[^art_156d-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur pour les let. a et d depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525). Les let. b et c entrent en vigueur à une date ultérieure.
+[^art_156d-1]: Acceptée en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
+[^art_156d-2]: Acceptée en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
+[^art_156d-3]: Accepté en votation populaire du 9 fév. 2003, en vigueur pour les let. a et d depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949 1953; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
 
 ##### Art. 157 Délibérations communes
 
@@ -1692,7 +1692,7 @@ Les séances des conseils sont publiques. La loi peut prévoir des exceptions.
 
 <sup>2</sup> La loi peut prévoir d’autres formes d’immunité et les étendre à d’autres personnes.
 
-#### Section 3: Compétences
+#### Section 3 Compétences
 
 ##### Art. 163 Forme des actes édictés par l’Assemblée fédérale
 
@@ -1781,9 +1781,9 @@ L’Assemblée fédérale peut confier des mandats au Conseil fédéral. La loi 
 
 <sup>3</sup> La loi peut attribuer à l’Assemblée fédérale d’autres tâches et d’autres compétences.
 
-### Chapitre 3: Conseil fédéral et administration fédérale
+### Chapitre 3 Conseil fédéral et administration fédérale
 
-#### Section 1: Organisation et procédure
+#### Section 1 Organisation et procédure
 
 ##### Art. 174 Rôle du Conseil fédéral
 
@@ -1830,7 +1830,7 @@ Le Conseil fédéral est l’autorité directoriale et exécutive suprême de la
 
 La Chancellerie fédérale est l’état-major du Conseil fédéral. Elle est dirigée par le chancelier ou la chancelière de la Confédération.
 
-#### Section 2: Compétences
+#### Section 2 Compétences
 
 ##### Art. 180 Politique gouvernementale
 
@@ -1893,9 +1893,9 @@ Le Conseil fédéral soumet à l’Assemblée fédérale des projets relatifs au
 
 <sup>2</sup> La loi peut attribuer au Conseil fédéral d’autres tâches et d’autres compétences.
 
-### Chapitre 4:[^chapitre_4_tribunal_fédéral_et_autres_au-1] Tribunal fédéral et autres autorités judiciaires
+### Chapitre 4[^chapitre_4tribunal_fédéral_et_autres_aut-1] Tribunal fédéral et autres autorités judiciaires
 
-[^chapitre_4_tribunal_fédéral_et_autres_au-1]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005 – RO 2002 3148, 2006 1059; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
+[^chapitre_4tribunal_fédéral_et_autres_aut-1]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005 – RO 2002 3148, 2006 1059; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
 
 #### Art. 188 Rôle du Tribunal fédéral
 
@@ -1916,11 +1916,15 @@ Le Conseil fédéral soumet à l’Assemblée fédérale des projets relatifs au
 - e. de l’autonomie des communes et des autres garanties accordées par les cantons aux corporations de droit public;
 - f. des dispositions fédérales et cantonales sur les droits politiques.
 
+<sup>1bis</sup> …[^art_189comp-1]
+
 <sup>2</sup> Il connaît des différends entre la Confédération et les cantons ou entre les cantons.
 
 <sup>3</sup> La loi peut conférer d’autres compétences au Tribunal fédéral.
 
 <sup>4</sup> Les actes de l’Assemblée fédérale et du Conseil fédéral ne peuvent pas être portés devant le Tribunal fédéral. Les exceptions sont déterminées par la loi.
+
+[^art_189comp-1]: Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogé en votation populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cet alinéa, dans la teneur de l'AF du 4 oct. 2002, n’est jamais entré en vigueur.
 
 #### Art. 190 Droit applicable
 
@@ -1958,9 +1962,9 @@ Le Tribunal fédéral et les autres autorités sont tenus d’appliquer les lois
 
 Dans l’exercice de leurs compétences juridictionnelles, les autorités judiciaires sont indépendantes et ne sont soumises qu’à la loi.
 
-## Titre 6: Révision de la Constitution et dispositions transitoires
+## Titre 6 Révision de la Constitution et dispositions transitoires
 
-### Chapitre premier: Révision
+### Chapitre 1 Révision
 
 #### Art. 192 Principe
 
@@ -1990,7 +1994,7 @@ Dans l’exercice de leurs compétences juridictionnelles, les autorités judici
 
 La Constitution révisée totalement ou partiellement entre en vigueur dès que le peuple et les cantons l’ont acceptée.
 
-### Chapitre 2: Dispositions transitoires
+### Chapitre 2 Dispositions transitoires
 
 #### Art. 196 Dispositions transitoires selon l’arrêté fédéral du 18 décembre 1998 relatif à une mise à jour de la Constitution fédérale[^art_196dispositions-1]
 
@@ -2026,7 +2030,7 @@ Le trafic de transit des marchandises doit avoir été transféré de la route a
 
 <sup>7</sup> La perception de cette redevance peut être restreinte ou supprimée par une loi.
 
-<sup>8</sup> Le présent article a effet jusqu’à l’entrée en vigueur de la loi du 19 décembre 1997 relative à une redevance sur le trafic des poids lourds.
+<sup>8</sup> Le présent article a effet jusqu’à l’entrée en vigueur de la loi du 19 décembre 1997 relative à une redevance sur le trafic des poids lourds[^art_196dispositions-3].
 
 3\. Disposition transitoire ad art. 87 (Transports)
 
@@ -2038,7 +2042,7 @@ Le trafic de transit des marchandises doit avoir été transféré de la route a
 - b. utiliser deux tiers au plus du produit de la redevance sur le trafic des poids lourds liée aux prestations ou à la consommation prévue à l’art. 85;
 - c. utiliser les fonds provenant de l’impôt sur les huiles minérales prévu à l’art. 86, al. 3, let. b, pour couvrir à raison de 25 % les coûts occasionnés par les lignes de base de la NLFA;
 - d. prélever des fonds sur le marché des capitaux, jusqu’à concurrence de 25 % au plus des coûts occasionnés par les projets de la NLFA, RAIL 2000 et le raccordement de la Suisse orientale et occidentale au réseau européen des trains à haute performance;
-- e. [^art_196dispositions-3] relever de 0,1 point les taux de la taxe sur la valeur ajoutée fixés à l’art. 130, al. 1 à 3;
+- e. [^art_196dispositions-4] relever de 0,1 point les taux de la taxe sur la valeur ajoutée fixés à l’art. 130, al. 1 à 3;
 - f. faire appel aux possibilités d’un financement complémentaire privé ou réalisé grâce à des organisations internationales.
 
 <sup>3</sup> Le financement des grands projets ferroviaires mentionnés à l’al. 1 est assuré par un fonds juridiquement dépendant de la Confédération et doté d’une comptabilité propre. Les ressources provenant des redevances et impôts mentionnés à l’al. 2 sont comptabilisées dans le compte financier de la Confédération et versées au fonds durant la même année. La Confédération peut accorder des avances au fonds. L’Assemblée fédérale édicte le règlement du fonds sous la forme d’une ordonnance.
@@ -2063,11 +2067,11 @@ Jusqu’à l’adoption d’une législation, les cantons sont tenus à la recon
 
 7\. Disposition transitoire ad art. 103 (Politique structurelle)
 
-Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-4] dès l’entrée en vigueur de la Constitution, à subordonner à un besoin l’ouverture de nouveaux établissements dans un secteur déterminé de l’hôtellerie et de la restauration pour assurer l’existence de parties importantes de ce secteur.
+Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-5] dès l’entrée en vigueur de la Constitution, à subordonner à un besoin l’ouverture de nouveaux établissements dans un secteur déterminé de l’hôtellerie et de la restauration pour assurer l’existence de parties importantes de ce secteur.
 
 8\. Disposition transitoire ad art. 106 (Jeux de hasard)
 
-<sup>1</sup> L’art. 106 prendra effet à l’entrée en vigueur d’une nouvelle loi fédérale sur les jeux de hasard et les maisons de jeu.
+<sup>1</sup> L’art. 106 prendra effet à l’entrée en vigueur d’une nouvelle loi fédérale sur les jeux de hasard et les maisons de jeu[^art_196dispositions-6].
 
 <sup>2</sup> Jusqu’à cette date, les dispositions suivantes sont applicables:
 
@@ -2082,15 +2086,15 @@ Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-4] 
 
 <sup>1</sup> Le Conseil fédéral règle les modalités jusqu’à l’entrée en vigueur de la nouvelle législation fédérale.
 
-<sup>2</sup> Le jour de la fête nationale n’est pas compté au nombre des jours fériés fixés à l’art. 18, al. 2, de la loi du 13 mars 1964 sur le travail[^art_196dispositions-5].
+<sup>2</sup> Le jour de la fête nationale n’est pas compté au nombre des jours fériés fixés à l’art. 18, al. 2, de la loi du 13 mars 1964 sur le travail[^art_196dispositions-7].
 
-10 ...[^art_196dispositions-6]
+10 ...[^art_196dispositions-8]
 
 11\. Disposition transitoire ad art. 113 (Prévoyance professionnelle)
 
 Les assurés qui font partie de la génération d’entrée et qui, pour cette raison, ne disposent pas d’un temps de cotisation complet doivent recevoir, en fonction de leur revenu, la protection minimale accordée par la loi après une période dont la durée varie entre dix et vingt ans à compter de l’entrée en vigueur de la loi.
 
-12\. Disposition transitoire ad art. 126[^art_196dispositions-7] (Gestion des finances)
+12\. Disposition transitoire ad art. 126[^art_196dispositions-9] (Gestion des finances)
 
 <sup>1</sup> Les excédents de dépenses enregistrés dans le compte financier de la Confédération sont réduits par des économies jusqu’à ce que l’équilibre des comptes soit pour l’essentiel atteint.
 
@@ -2115,30 +2119,33 @@ Les assurés qui font partie de la génération d’entrée et qui, pour cette r
 
 <sup>10</sup> La présente disposition transitoire reste en vigueur jusqu’à ce qu’elle soit remplacée par des mesures de droit constitutionnel visant à limiter le déficit et l’endettement.
 
-13.[^art_196dispositions-8] Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
+13.[^art_196dispositions-10] Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
 
 L’impôt fédéral direct peut être prélevé jusqu’à la fin de 2020.
 
-14.[^art_196dispositions-9] Disposition transitoire ad art. 130 (Durée du prélèvement de l’impôt)
+14.[^art_196dispositions-11] Disposition transitoire ad art. 130 (Durée du prélèvement de l’impôt)
 
 La taxe sur la valeur ajoutée peut être perçue jusqu’à la fin de 2020.
 
 15\. Disposition transitoire ad art. 131 (Impôt sur la bière)
 
-L’impôt sur la bière sera prélevé selon le droit en vigueur jusqu’à l’adoption d’une nouvelle loi fédérale.
+L’impôt sur la bière sera prélevé selon le droit en vigueur jusqu’à l’adoption d’une nouvelle loi fédérale[^art_196dispositions-12].
 
-16 ...[^art_196dispositions-10]
+16 ...[^art_196dispositions-13]
 
 [^art_196dispositions-1]: Accepté en votation populaire du 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002 – RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_196dispositions-2]: RS 741.01
-[^art_196dispositions-3]: Acceptée en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
-[^art_196dispositions-4]: Lire: «Les cantons peuvent continuer pendant dix ans *au plus*, dès l’entrée en vigueur ...», conformément aux versions allemande et italienne, qui ont la teneur suivante: «Die Kantone können während *längstens* zehn Jahren ab Inkrafttreten ...»; «Per *non oltre* dieci anni dall’entrata in vigore ...».
-[^art_196dispositions-5]: RS 822.11
-[^art_196dispositions-6]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
-[^art_196dispositions-7]: Il s’agit de l’art. 126, dans la teneur du 18 avril 1999.
-[^art_196dispositions-8]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
-[^art_196dispositions-9]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
-[^art_196dispositions-10]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_196dispositions-3]: RS 641.81
+[^art_196dispositions-4]: Acceptée en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
+[^art_196dispositions-5]: Lire: «Les cantons peuvent continuer pendant dix ans *au plus*, dès l’entrée en vigueur ...», conformément aux versions allemande et italienne, qui ont la teneur suivante: «Die Kantone können während *längstens* zehn Jahren ab Inkrafttreten ...»; «Per *non oltre* dieci anni dall’entrata in vigore ...».
+[^art_196dispositions-6]: RS 935.52
+[^art_196dispositions-7]: RS 822.11
+[^art_196dispositions-8]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
+[^art_196dispositions-9]: Il s’agit de l’art. 126, dans la teneur du 18 avril 1999.
+[^art_196dispositions-10]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
+[^art_196dispositions-11]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057 1058; FF 2003 1388, 2004 1245, 2005 883).
+[^art_196dispositions-12]: RS 641.411
+[^art_196dispositions-13]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765 5771; FF 2002 2155, 2003 6035, 2005 883).
 
 #### Art. 197[^art_197dispositions-1] Dispositions transitoires après acceptation de la Constitution <br>du 18 avril 1999
 
@@ -2770,7 +2777,7 @@ Contournement, route de 84, 196 ch. 1
 
 Contrats-cadre de bail 109
 
-Contre-projet 139, 139*a*, 139*b*, 139 ancien
+Contre-projet 139, 139*b*
 
 Convention collective de travail 110
 
@@ -2991,7 +2998,7 @@ Droit
 - – en général 5
 - – et devoirs des Suisses et Suissesses de l’étranger 40
 - – fédéral 189
-- – international 5, 139, 139*a*, 141*a*, 190, 193, 194, 139 ancien
+- – international 5, 139, 141*a*, 190, 193, 194
 - – pénal 123
 - – politiques 34, 37, 39, 136, 164, 189
 - – régaliens des cantons 94
@@ -3436,13 +3443,13 @@ Initiative
 
 - – de membres de l’Assemblée fédérale, de groupes parlementaires, de commissions parlementaires ou de cantons 160
 - – du Conseil fédéral 181
-- – populaire 138, 139, 139*a*, 139*b*, 142, 139 ancien
+- – populaire 138, 139, 139*b*, 142
 - – privée 41
 
 Initiative populaire
 
-- – avec contre-projet 139, 139*a*, 139*b*
-- – en général 136, 138–139*a*, 142, 156, 173, 139 ancien
+- – avec contre-projet 139, 139*b*
+- – en général 136, 138–139, 142, 156, 173
 
 Innocence, présomption d’ 32
 
@@ -3490,7 +3497,7 @@ Invalides, intégration des, 112*b*
 
 Invalidité 41
 
-Invalidité d’une initiative 139, 139*a*, 156, 139 ancien
+Invalidité d’une initiative 139, 156
 
 Italien 4, 70
 
@@ -3638,8 +3645,8 @@ Maîtres d’ouvrage œuvrant à la construction de logements d’utilité publi
 Majorité
 
 - – 18 ans 136
-- – des cantons 139, 139*b*, 142, 139 ancien
-- – des votants 139, 139*a*, 139*b*, 142, 139 ancien
+- – des cantons 139, 139*b*, 142
+- – des votants 139, 139*b*, 142
 
 Majorités
 
@@ -4072,8 +4079,7 @@ Progression, à froid 128
 Projet
 
 - – du Conseil fédéral 181
-- – rédigé 139, 139 ancien
-- – initiative populaire générale 139*a*
+- – rédigé 139
 
 Prolongation du bail 109
 
@@ -4085,7 +4091,7 @@ Propos tenus devant les conseils 162
 
 Proposition
 
-- – conçue en termes généraux 139*a*, 140
+- – conçue en termes généraux 140
 - – droit de 160
 
 Propriété 26
@@ -4286,7 +4292,7 @@ Révision
 - – de la Constitution fédérale 140, 141*a*, 192–195
 - – des constitutions cantonales 51
 - – partielle de la Constitution fédérale
-  - – initiative tendant à la 139, 139*a*
+  - – initiative tendant à la 139
   - – procédure 194
   - – référendum obligatoire 140, 141*a*
 - – totale de la Constitution fédérale
@@ -4529,8 +4535,8 @@ U
 
 Unité
 
-- – de la forme 139, 139*a*, 194, 139 ancien
-- – de la matière 139, 139*a*, 194, 139 ancien
+- – de la forme 139, 194
+- – de la matière 139, 194
 - – en général (Préambule)
 - – réglementation uniforme 42
 
@@ -4595,7 +4601,7 @@ Votations
 - – fédérales 136
 - – référendum facultatif 141, 141*a*
 - – référendum obligatoire 140, 141*a*
-- – sur des initiatives 138, 139, 139*a*, 139*b*, 139 ancien
+- – sur des initiatives 138, 139, 139*b*
 - – sur des lois fédérales déclarées <br>urgentes 165
 
 Votations populaires
@@ -4603,7 +4609,7 @@ Votations populaires
 - – fédérales 136
 - – référendum facultatif 141, 141*a*, 142
 - – référendum obligatoire 140, 141*a*, 142
-- – sur des initiatives 138, 139, 139*a*, 139*b*, 139 ancien
+- – sur des initiatives 138, 139, 139*b*
 - – sur des lois fédérales déclarées <br>urgentes 165
 
 Vulgarisation, agricole 104

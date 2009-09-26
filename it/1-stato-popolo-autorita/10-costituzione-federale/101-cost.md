@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20090517/it"
-version_date: "2009-05-17"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20090927/it"
+version_date: "2009-09-27"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 17 maggio 2009)
+del 18 aprile 1999 (Stato 27 settembre 2009)
 
 ## Preambolo
 
@@ -838,13 +838,15 @@ Nell’interesse del Paese o di una sua gran parte, la Confederazione può reali
 
 [^art_84transito-1]: * Con disposizione transitoria.
 
-##### Art. 85 Tassa sul traffico pesante*
+##### Art. 85 Tassa sul traffico pesante[^art_85tassa-1]*
 
 <sup>1</sup> La Confederazione può riscuotere sul traffico pesante una tassa commisurata alle prestazioni o al consumo, per quanto tale traffico causi alla collettività costi che non possono essere coperti con altre prestazioni o tasse.
 
 <sup>2</sup> Il prodotto netto della tassa è impiegato per coprire le spese connesse al traffico stradale.
 
 <sup>3</sup> Una parte del prodotto netto è devoluta ai Cantoni. Per il calcolo delle quote cantonali si considerano le particolari ripercussioni della tassa nelle regioni di montagna e periferiche.
+
+[^art_85tassa-1]: * Con disposizione transitoria.
 
 ##### Art. 86 Imposta di consumo sui carburanti e altre tasse sul traffico
 
@@ -1011,9 +1013,11 @@ La legislazione nel campo dell’energia nucleare compete alla Confederazione.
 
 [^art_102approvvigionamento-1]: * Con disposizione transitoria.
 
-##### Art. 103 Politica strutturale*
+##### Art. 103 Politica strutturale[^art_103politica-1]*
 
 La Confederazione può sostenere le regioni del Paese economicamente minacciate nonché promuovere rami economici e professioni che, nonostante le misure di solidarietà che si possono ragionevolmente esigere da loro, non riescono ad assicurare la propria esistenza. Se necessario, può derogare al principio della libertà economica.
+
+[^art_103politica-1]: * Con disposizione transitoria.
 
 ##### Art. 104 Agricoltura
 
@@ -1148,15 +1152,16 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 [^art_112bpromozione-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765 5771; FF 2002 2065, 2003 5745, 2005 849).
 [^art_112bpromozione-2]: * Con disposizione transitoria.
 
-##### Art. 112*c*[^art_112caiuto-1] Aiuto agli anziani e ai disabili*
+##### Art. 112*c*[^art_112caiuto-1] Aiuto agli anziani e ai disabili[^art_112caiuto-2]*
 
 <sup>1</sup> I Cantoni provvedono all’aiuto e alle cure a domicilio per gli anziani e i disabili.
 
 <sup>2</sup> La Confederazione sostiene sforzi a livello nazionale a favore degli anziani e dei disabili. A questo scopo può utilizzare fondi dell’assicurazione vecchiaia, superstiti e invalidità.
 
 [^art_112caiuto-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765 5771; FF 2002 2065, 2003 5745, 2005 849).
+[^art_112caiuto-2]: * Con disposizione transitoria.
 
-##### Art. 113 Previdenza professionale*
+##### Art. 113 Previdenza professionale[^art_113previdenza-1]*
 
 <sup>1</sup> La Confederazione emana prescrizioni sulla previdenza professionale.
 
@@ -1171,6 +1176,8 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 <sup>3</sup> La previdenza professionale è finanziata con i contributi degli assicurati; almeno la metà dei contributi dei dipendenti è a carico del datore di lavoro.
 
 <sup>4</sup> Gli istituti di previdenza devono soddisfare alle esigenze minime prescritte dal diritto federale; per risolvere compiti speciali la Confederazione può prevedere misure a livello nazionale.
+
+[^art_113previdenza-1]: * Con disposizione transitoria.
 
 ##### Art. 114 Assicurazione contro la disoccupazione
 
@@ -1303,7 +1310,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 L’azione penale e la pena per i reati sessuali o di pornografia commessi su fanciulli impuberi sono imprescrittibili.
 
-[^art_123bimprescrittibilit-1]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 13 nov. 2008 (DF del 13 giu. 2008, DCF del 23 gen. 2009 – RU 2009 471; FF 2006 3529, 2007 4931, 2008 4577, 2009 483).
+[^art_123bimprescrittibilit-1]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008 (DF del 13 giu. 2008, DCF del 23 gen. 2009 – RU 2009 471; FF 2006 3529, 2007 4931, 2008 4577, 2009 483).
 
 ##### Art. 124 Aiuto alle vittime di reati
 
@@ -1450,46 +1457,36 @@ I partiti partecipano alla formazione dell’opinione e della volontà popolari.
 
 <sup>2</sup> Tale proposta va sottoposta al Popolo per approvazione.
 
-[^art_138iniziativa-1]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ag. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
+[^art_138iniziativa-1]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF del 4 ott. 2002, DCF del 25 mar. 2003, DF del 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
 
-#### Art. 139 (nuovo)[^art_139-1] Iniziativa popolare elaborata per la revisione parziale della Costituzione federale
+#### Art. 139[^art_139iniziativa-1] Iniziativa popolare per la revisione parziale <br>della Costituzione federale
 
-1 100 000 aventi diritto di voto possono chiedere la revisione parziale della Costituzione entro diciotto mesi dalla pubblicazione ufficiale della relativa iniziativa presentata in forma di progetto elaborato.
+1 100 000 aventi diritto di voto possono chiedere la revisione parziale della Costituzione entro diciotto mesi dalla pubblicazione ufficiale della relativa iniziativa.
 
-<sup>2</sup> Se l’iniziativa viola il principio dell’unità della forma o della materia o disposizioni cogenti del diritto internazionale, l’Assemblea federale la dichiara nulla in tutto o in parte.
-
-<sup>3</sup> L’iniziativa è sottoposta al voto del Popolo e dei Cantoni. L’Assemblea federale ne raccomanda l’accettazione o il rifiuto. Può contrapporle un controprogetto.
-
-[^art_139-1]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ag. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
-
-#### Art. 139 (vecchio)[^art_139-2] Iniziativa popolare per la revisione parziale della <br> Costituzione federale
-
-1 100 000 aventi diritto di voto possono chiedere la revisione parziale della Costituzione.
-
-<sup>2</sup> L’iniziativa popolare per la revisione parziale può essere formulata come proposta generica o progetto elaborato.
+<sup>2</sup> L’iniziativa popolare per la revisione parziale della Costituzione può essere formulata come proposta generica o progetto elaborato.
 
 <sup>3</sup> Se l’iniziativa viola il principio dell’unità della forma o della materia o disposizioni cogenti del diritto internazionale, l’Assemblea federale la dichiara nulla in tutto o in parte.
 
 <sup>4</sup> Se condivide un’iniziativa presentata in forma di proposta generica, l’Assemblea federale elabora la revisione parziale nel senso dell’iniziativa e la sottopone al voto del Popolo e dei Cantoni. Se respinge l’iniziativa, la sottopone al Popolo; il Popolo decide se darle seguito. Se il Popolo approva l’iniziativa, l’Assemblea federale elabora il progetto proposto nell’iniziativa.
 
-<sup>5</sup> …
+<sup>5</sup> L’iniziativa presentata in forma di progetto elaborato è sottoposta al voto del Popolo e dei Cantoni. L’Assemblea federale ne raccomanda l’accettazione o il rifiuto. Può contrapporle un controprogetto.
 
-<sup>6</sup> Popolo e Cantoni votano nel contempo sull’iniziativa e sul controprogetto. ...
-
-[^art_139-2]: Queste disposizioni restano per il momento applicabili e l’iniziativa presentata in forma di proposta generica è ancora possibile (vedi cifra II del DF 19 giu. 2003 – RU 2003 1953).
+[^art_139iniziativa-1]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
 
 #### Art. 139*a*[^art_139a-1]
 
-Art. 139b[^art_139a-2] Procedura in caso di votazione su un’iniziativa e sul relativo controprogetto
+[^art_139a-1]: Accettato nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogato nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questo art. non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
 
-<sup>1</sup> …
+#### Art. 139*b*[^art_139bprocedura-1] Procedura in caso di votazione su un’iniziativa e sul relativo <br>controprogetto
+
+<sup>1</sup> Gli aventi diritto di voto si pronunciano nel contempo sull’iniziativa e sul controprogetto.[^art_139bprocedura-2]
 
 <sup>2</sup> Possono approvare entrambi i testi. Nella domanda risolutiva possono indicare a quale dei due va la loro preferenza nel caso risultino entrambi accettati.
 
 <sup>3</sup> Per le modifiche costituzionali, se entrambi i testi risultano accettati e, nella domanda risolutiva, un testo ha ottenuto la maggioranza del Popolo e l’altro la maggioranza dei Cantoni, entra in vigore il testo che nella domanda risolutiva ha ottenuto complessivamente la percentuale più elevata di voti del Popolo e dei Cantoni.
 
-[^art_139a-1]: Accettato nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713). Questo articolo non è ancora in vigore.
-[^art_139a-2]: Accettato nella votazione popolare del 9 feb. 2003, in vigore per i cpv. 2 e 3 dal 1° ago 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401). Il cpv. 1 entra in vigore a data da stabilire.
+[^art_139bprocedura-1]: Accettato nella votazione popolare del 9 feb. 2003, in vigore per i cpv. 2 e 3 dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401). Il cpv. 1 non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
+[^art_139bprocedura-2]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
 
 #### Art. 140 Referendum obbligatorio
 
@@ -1502,8 +1499,12 @@ Art. 139b[^art_139a-2] Procedura in caso di votazione su un’iniziativa e sul r
 <sup>2</sup> Sottostanno al voto del Popolo:
 
 - a. le iniziative popolari per la revisione totale della Costituzione;
-- b. le iniziative popolari per la revisione parziale della Costituzione presentate in forma di proposta generica e respinte dall’Assemblea federale;
+- abis. ...[^art_140referendum-1]
+- b. [^art_140referendum-2] le iniziative popolari per la revisione parziale della Costituzione presentate in forma di proposta generica e respinte dall’Assemblea federale;
 - c. il principio di una revisione totale della Costituzione in caso di disaccordo fra le due Camere.
+
+[^art_140referendum-1]: Accettata nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogata nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questa lett. non è mai entrata in vigore nel testo del DF del 4 ott. 2002.
+[^art_140referendum-2]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
 
 #### Art. 141 Referendum facoltativo
 
@@ -1519,9 +1520,9 @@ Art. 139b[^art_139a-2] Procedura in caso di votazione su un’iniziativa e sul r
 
 <sup>2</sup> …[^art_141referendum-3]
 
-[^art_141referendum-1]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
-[^art_141referendum-2]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
-[^art_141referendum-3]: Abrogato nella votazione popolare del 9 feb. 2003, con effetto dal 1° ago 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713).
+[^art_141referendum-1]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
+[^art_141referendum-2]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
+[^art_141referendum-3]: Abrogato nella votazione popolare del 9 feb. 2003, con effetto dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713).
 
 #### Art. 141*a*[^art_141aattuazione-1] Attuazione dei trattati internazionali
 
@@ -1529,7 +1530,7 @@ Art. 139b[^art_139a-2] Procedura in caso di votazione su un’iniziativa e sul r
 
 <sup>2</sup> Se il decreto di approvazione di un trattato internazionale sottostà al referendum facoltativo, l’Assemblea federale può includere nel decreto le modifiche legislative necessarie per l’attuazione del trattato.
 
-[^art_141aattuazione-1]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713).
+[^art_141aattuazione-1]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713).
 
 #### Art. 142 Maggioranze richieste
 
@@ -1636,11 +1637,13 @@ L’Assemblea federale dispone di servizi parlamentari. Può far capo ai servizi
 <sup>3</sup> La legge prevede deroghe al fine di garantire che, in caso di disaccordo fra le due Camere, sia presa una decisione concernente:
 
 - a. la validità o la nullità parziale di un’iniziativa popolare;
-- b. ...
-- c. ...
-- d. il preventivo o un’aggiunta al medesimo.[^art_156deliberazione-1]
+- b. [^art_156deliberazione-1] la concretizzazione di un’iniziativa popolare presentata in forma di proposta generica e accettata dal Popolo;
+- c. [^art_156deliberazione-2] la concretizzazione di un decreto federale che dispone la revisione totale della Costituzione ed è stato accettato dal Popolo;
+- d. il preventivo o un’aggiunta al medesimo.[^art_156deliberazione-3]
 
-[^art_156deliberazione-1]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago 2003, in vigore per le lett. a e d dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401). Le lettere b e c entrano in vigore a data da stabilire.
+[^art_156deliberazione-1]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
+[^art_156deliberazione-2]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
+[^art_156deliberazione-3]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago 2003, in vigore per le lett. a e d dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
 
 ##### Art. 157 Deliberazione in comune
 
@@ -1915,11 +1918,15 @@ Il Consiglio federale sottopone all’Assemblea federale disegni di atti legisla
 - e. dell’autonomia comunale e di altre garanzie che i Cantoni conferiscono ad altri enti di diritto pubblico;
 - f. delle disposizioni federali e cantonali sui diritti politici.
 
+<sup>1bis</sup> …[^art_189competenze-1]
+
 <sup>2</sup> Il Tribunale federale giudica inoltre le controversie tra la Confederazione e i Cantoni e quelle tra Cantoni.
 
 <sup>3</sup> La legge può conferire altre competenze al Tribunale federale.
 
 <sup>4</sup> Gli atti dell’Assemblea federale e del Consiglio federale non possono essere impugnati presso il Tribunale federale. Le eccezioni sono stabilite dalla legge.
+
+[^art_189competenze-1]: Accettata nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogata nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questo cpv. non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
 
 #### Art. 190 Diritto determinante
 
@@ -2023,7 +2030,7 @@ Il trasferimento del trasporto merci di transito dalla strada alla ferrovia deve
 
 <sup>7</sup> In via legislativa si potrà rinunciare interamente o parzialmente alla tassa.
 
-<sup>8</sup> Il presente articolo ha effetto sino all’entrata in vigore della legge del 19 dicembre 1997 concernente una tassa sul traffico pesante commisurata alle prestazioni.
+<sup>8</sup> Il presente articolo ha effetto sino all’entrata in vigore della legge del 19 dicembre 1997[^art_196disposizioni-3] concernente una tassa sul traffico pesante commisurata alle prestazioni.
 
 3\. Disposizione transitoria dell’art. 87 (Ferrovie e altri mezzi di trasporto)
 
@@ -2035,7 +2042,7 @@ Il trasferimento del trasporto merci di transito dalla strada alla ferrovia deve
 - b. utilizzare al massimo due terzi del prodotto della tassa sul traffico pesante commisurata alle prestazioni o al consumo di cui all’articolo 85;
 - c. utilizzare fondi provenienti dall’imposta sugli oli minerali di cui all’articolo 86 capoverso 3 lettera b per coprire nella misura del 25 per cento le spese globali per le linee di base della NFTA;
 - d. prelevare fondi sul mercato dei capitali, ma al massimo fino a concorrenza del 25 per cento delle spese globali della NFTA, di Ferrovia 2000 e del raccordo della Svizzera orientale e occidentale alla rete ferroviaria europea ad alta velocità;
-- e. [^art_196disposizioni-3] aumentare di 0,1 punti percentuali le aliquote dell’imposta sul valore aggiunto stabilite nell’articolo 130 capoversi 1–3;
+- e. [^art_196disposizioni-4] aumentare di 0,1 punti percentuali le aliquote dell’imposta sul valore aggiunto stabilite nell’articolo 130 capoversi 1–3;
 - f. avvalersi di possibili sistemi di finanziamento comportanti un contributo complementare privato o realizzato grazie a organizzazioni internazionali.
 
 <sup>3</sup> Il finanziamento dei grandi progetti ferroviari conformemente al capoverso 1 è garantito da un fondo giuridicamente dipendente e dotato di contabilità propria. Gli introiti risultanti dalle tasse e imposte menzionate nel capoverso 2 sono contabilizzati nel conto finanziario della Confederazione e attribuiti al fondo nel medesimo anno. La Confederazione può concedere anticipi al fondo. L’Assemblea federale emana il regolamento del fondo per mezzo di un’ordinanza.
@@ -2064,7 +2071,7 @@ Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i
 
 8\. Disposizione transitoria dell’art. 106 (Giochi d’azzardo)
 
-<sup>1</sup> L’articolo 106 entra in vigore contemporaneamente alla nuova legge federale sui giochi d’azzardo e sulle case da gioco.
+<sup>1</sup> L’articolo 106 entra in vigore contemporaneamente alla nuova legge federale sui giochi d’azzardo[^art_196disposizioni-5] e sulle case da gioco.
 
 <sup>2</sup> Fino a tale momento si applicano le disposizioni qui appresso:
 
@@ -2079,15 +2086,15 @@ Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i
 
 <sup>1</sup> Sino all’entrata in vigore della nuova legislazione federale, il Consiglio federale disciplina i particolari.
 
-<sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi secondo l’articolo 18 capoverso 2 della legge del 13 marzo 1964[^art_196disposizioni-4] sul lavoro.
+<sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi secondo l’articolo 18 capoverso 2 della legge del 13 marzo 1964[^art_196disposizioni-6] sul lavoro.
 
-10\. ...[^art_196disposizioni-5]
+10\. ...[^art_196disposizioni-7]
 
 11\. Disposizione transitoria dell’art. 113 (Previdenza professionale)
 
 Gli assicurati che appartengono alla generazione d’entrata e che non dispongono pertanto di un periodo intero di contribuzione devono poter beneficiare della protezione minima prescritta dalla legge, a seconda dell’importo del loro reddito, entro 10–20 anni dall’entrata in vigore di quest’ultima.
 
-12\. Disposizione transitoria dell’art. 126[^art_196disposizioni-6] (Gestione finanziaria)
+12\. Disposizione transitoria dell’art. 126[^art_196disposizioni-8] (Gestione finanziaria)
 
 <sup>1</sup> Le maggiori uscite del conto finanziario della Confederazione sono ridotte mediante risparmi, finché non sia sostanzialmente raggiunto l’equilibrio dei conti.
 
@@ -2112,31 +2119,34 @@ Gli assicurati che appartengono alla generazione d’entrata e che non dispongon
 
 <sup>10</sup> La presente disposizione resta in vigore sino alla sua sostituzione tramite misure costituzionali volte a limitare il disavanzo e l’indebitamento.
 
-13.[^art_196disposizioni-7] Disposizione transitoria dell’art. 128 (Durata della riscossione dell’imposta)
+13.[^art_196disposizioni-9] Disposizione transitoria dell’art. 128 (Durata della riscossione dell’imposta)
 
 La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2020.
 
-14.[^art_196disposizioni-8] Disposizione transitoria dell’art. 130 (Durata della riscossione dell’imposta)
+14.[^art_196disposizioni-10] Disposizione transitoria dell’art. 130 (Durata della riscossione dell’imposta)
 
 La facoltà di riscuotere l’imposta sul valore aggiunto decade alla fine del 2020.
 
 15\. Disposizione transitoria dell’art. 131 (Imposta sulla birra)
 
-Fino all’emanazione della nuova legge federale, l’imposta sulla birra è riscossa secondo il diritto anteriore.
+Fino all’emanazione della nuova legge federale[^art_196disposizioni-11], l’imposta sulla birra è riscossa secondo il diritto anteriore.
 
 16\. Disposizione transitoria dell’art. 132 (Quota cantonale di partecipazione <br>all’imposta preventiva)
 
-…[^art_196disposizioni-9]
+…[^art_196disposizioni-12]
 
 [^art_196disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
 [^art_196disposizioni-2]: RS 741.01
-[^art_196disposizioni-3]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057 1058; FF 2003 1361, 2004 1175, 2005 849).
-[^art_196disposizioni-4]: RS 822.11
-[^art_196disposizioni-5]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765 5771; FF 2002 2065, 2003 5745, 2005 849).
-[^art_196disposizioni-6]: Trattasi dell’art. 126 nel testo del 18 apr. 1999.
-[^art_196disposizioni-7]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057 1058; FF 2003 1361, 2004 1175, 2005 849).
-[^art_196disposizioni-8]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057 1058; FF 2003 1361, 2004 1175, 2005 849).
-[^art_196disposizioni-9]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765 5771; FF 2002 2065, 2003 5745, 2005 849).
+[^art_196disposizioni-3]: RS 641.81
+[^art_196disposizioni-4]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057 1058; FF 2003 1361, 2004 1175, 2005 849).
+[^art_196disposizioni-5]: RS 935.52
+[^art_196disposizioni-6]: RS 822.11
+[^art_196disposizioni-7]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765 5771; FF 2002 2065, 2003 5745, 2005 849).
+[^art_196disposizioni-8]: Trattasi dell’art. 126 nel testo del 18 apr. 1999.
+[^art_196disposizioni-9]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057 1058; FF 2003 1361, 2004 1175, 2005 849).
+[^art_196disposizioni-10]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057 1058; FF 2003 1361, 2004 1175, 2005 849).
+[^art_196disposizioni-11]: RS 641.411
+[^art_196disposizioni-12]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765 5771; FF 2002 2065, 2003 5745, 2005 849).
 
 #### Art. 197[^art_197disposizioni-1] Disposizioni transitorie successive all’accettazione <br>della Costituzione federale del 18 aprile 1999
 
@@ -2184,7 +2194,7 @@ Data dell’entrata in vigore: 1° gennaio 2000[^art_197disposizioni-14]
 [^art_197disposizioni-11]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765 5771; FF 2002 2065, 2003 5745, 2005 849).
 [^art_197disposizioni-12]: RS 831.10
 [^art_197disposizioni-13]: Accettato nella votazione popolare del 27 nov. 2005 (DF del 17 giu. 2005, DCF del 19 gen. 2006 – RU 2006 89; FF 2003 6017, 2004 4365, 2005 3637, 2006 973). I n. 2 – 6 sono riservati per le disp. trans. della nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (NPC) accettati dal Popolo e dai Cantoni il 28 nov. 2004.
-[^art_197disposizioni-14]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784)
+[^art_197disposizioni-14]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784).
 
 ### Disposizioni finali del Decreto federale 18 dicembre 1998
 
@@ -2767,7 +2777,7 @@ Contratti
 
 Contributi d’investimento 104
 
-Controprogetto 139, 139*a*, 139*b*, 139 originario
+Controprogetto 139, 139*b*
 
 Controversie
 
@@ -2942,7 +2952,7 @@ Diritto
 - – di proposta 160
 - – di voto in materia cantonale e comunale 39
 - – in generale 5
-- – internazionale 5, 139, 139*a*, 141*a*, 190, 193, 194
+- – internazionale 5, 139, 141*a*, 190, 193, 194
 - – penale 123, 123*a*
 
 Diritto federale
@@ -3362,12 +3372,12 @@ Iniziativa
 - – da parte di membri del Parlamento, <br>gruppi, commissioni parlamentari e <br>Cantoni 160
 - – del Consiglio federale 181
 - – privata 41
-- – popolare 138, 139, 139*a*, 139*b*, 142, 139 originario
+- – popolare 138, 139, 139*b*, 142
 
 Iniziativa popolare
 
-- – con controprogetto 139, 139*a*, 139*b*
-- – in generale 136, 138–139*a*, 142, 156, 173, 139 originario
+- – con controprogetto 139, 139*b*
+- – in generale 136, 138–139, 142, 156, 173
 
 Innocenza, presunzione di 32
 
@@ -3518,8 +3528,8 @@ M
 
 Maggioranza
 
-- – dei Cantoni 139, 139*b*, 142, 139 originario
-- – richiesta 139, 139*a*, 139*b*, 142, 139 originario
+- – dei Cantoni 139, 139*b*, 142
+- – richiesta 139, 139*b*, 142
 
 Maggioranze
 
@@ -3639,7 +3649,7 @@ Nidvaldo 1
 
 Norme, di diritto 163, 164
 
-Nullità di un’iniziativa 139, 139*a*, 156, 139 originario
+Nullità di un’iniziativa 139, 156
 
 O
 
@@ -3933,8 +3943,7 @@ Professioni
 
 Progetto
 
-- – elaborato 139b
-- – iniziativa popolare generale 139*a*
+- – elaborato 139*b*
 
 Progressione a freddo 128
 
@@ -3949,7 +3958,7 @@ Proporzionalità, principio della 5, 36
 
 Proposta
 
-- – generica 139a, 140
+- – generica 140
 - – diritto di 160
 
 Proprietà 26
@@ -4095,7 +4104,7 @@ Revisione
 
 Revisione parziale della Costituzione <br>federale
 
-- – iniziativa sulla 139, 139a
+- – iniziativa sulla 139
 - – procedura 194
 - – referendum obbligatorio 140
 
@@ -4518,8 +4527,8 @@ Unificazione del diritto 141
 
 Unità
 
-- – della forma 139, 139*a*, 194, 139 originario
-- – della materia 139, 139*a*, 194, 139 originario
+- – della forma 139, 194
+- – della materia 139, 194
 - – disciplinamento unitario 42
 - – in generale (Preambolo)
 
@@ -4590,7 +4599,7 @@ Votazioni federali 136
 
 - – referendum facoltativo 141, 141*a*
 - – referendum obbligatorio 140, 141*a*
-- – su iniziative 138, 139, 139*a*, 139*b*, 139 originario
+- – su iniziative 138, 139, 139*b*
 - – su leggi dichiarate urgenti 165
 
 Voto
