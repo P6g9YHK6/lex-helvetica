@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20090517/de"
-version_date: "2009-05-17"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20090927/de"
+version_date: "2009-09-27"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 17. Mai 2009)
+vom 18. April 1999 (Stand am 27. September 2009)
 
 ## Präambel
 
@@ -828,7 +828,7 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 [^art_83nationalstrassen-2]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951).
 [^art_83nationalstrassen-3]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951).
 
-##### Art. 84 Alpenquerender Transitverkehr*
+##### Art. 84 Alpenquerender Transitverkehr[^art_84alpenquerender-1]*
 
 <sup>1</sup> Der Bund schützt das Alpengebiet vor den negativen Auswirkungen des Transitverkehrs. Er begrenzt die Belastungen durch den Transitverkehr auf ein Mass, das für Menschen, Tiere und Pflanzen sowie ihre Lebensräume nicht schädlich ist.
 
@@ -836,13 +836,17 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 <sup>3</sup> Die Transitstrassen-Kapazität im Alpengebiet darf nicht erhöht werden. Von dieser Beschränkung ausgenommen sind Umfahrungsstrassen, die Ortschaften vom Durchgangsverkehr entlasten.
 
-##### Art. 85 Schwerverkehrsabgabe*
+[^art_84alpenquerender-1]: * Mit Übergangsbestimmung.
+
+##### Art. 85 Schwerverkehrsabgabe[^art_85schwerverkehrsabgabe-1]*
 
 <sup>1</sup> Der Bund kann auf dem Schwerverkehr eine leistungs- oder verbrauchsabhängige Abgabe erheben, soweit der Schwerverkehr der Allgemeinheit Kosten verursacht, die nicht durch andere Leistungen oder Abgaben gedeckt sind.
 
 <sup>2</sup> Der Reinertrag der Abgabe wird zur Deckung von Kosten verwendet, die im Zusammenhang mit dem Strassenverkehr stehen.
 
 <sup>3</sup> Die Kantone werden am Reinertrag beteiligt. Bei der Bemessung der Anteile sind die besonderen Auswirkungen der Abgabe in Berg- und Randgebieten zu berücksichtigen.
+
+[^art_85schwerverkehrsabgabe-1]: * Mit Übergangsbestimmung.
 
 ##### Art. 86 Verbrauchssteuer auf Treibstoffen und übrige Verkehrsabgaben
 
@@ -1009,9 +1013,11 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 [^art_102landesversorgung-1]: * Mit Übergangsbestimmung.
 
-##### Art. 103 Strukturpolitik*
+##### Art. 103 Strukturpolitik[^art_103strukturpolitik-1]*
 
 Der Bund kann wirtschaftlich bedrohte Landesgegenden unterstützen sowie Wirtschaftszweige und Berufe fördern, wenn zumutbare Selbsthilfemassnahmen zur Sicherung ihrer Existenz nicht ausreichen. Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
+
+[^art_103strukturpolitik-1]: * Mit Übergangsbestimmung.
 
 ##### Art. 104 Landwirtschaft
 
@@ -1155,7 +1161,7 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 [^art_112cbetagten-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951).
 [^art_112cbetagten-2]: * Mit Übergangsbestimmung.
 
-##### Art. 113 Berufliche Vorsorge*
+##### Art. 113 Berufliche Vorsorge[^art_113berufliche-1]*
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die berufliche Vorsorge.
 
@@ -1170,6 +1176,8 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 <sup>3</sup> Die berufliche Vorsorge wird durch die Beiträge der Versicherten finanziert, wobei die Arbeitgeberinnen und Arbeitgeber mindestens die Hälfte der Beiträge ihrer Arbeitnehmerinnen und Arbeitnehmer bezahlen.
 
 <sup>4</sup> Vorsorgeeinrichtungen müssen den bundesrechtlichen Mindestanforderungen genügen; der Bund kann für die Lösung besonderer Aufgaben gesamtschweizerische Massnahmen vorsehen.
+
+[^art_113berufliche-1]: * Mit Übergangsbestimmung.
 
 ##### Art. 114 Arbeitslosenversicherung
 
@@ -1337,23 +1345,24 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>3</sup> Die interkantonale Doppelbesteuerung ist untersagt. Der Bund trifft die erforderlichen Massnahmen.
 
-#### Art. 128 Direkte Steuern*
+#### Art. 128 Direkte Steuern[^art_128direkte-1]*
 
 <sup>1</sup> Der Bund kann eine direkte Steuer erheben:
 
 - a. von höchstens 11,5 Prozent auf dem Einkommen der natürlichen Personen;
-- b. [^art_128direkte-1] von höchstens 8,5 Prozent auf dem Reinertrag der juristischen Personen;
-- c. …[^art_128direkte-2]
+- b. [^art_128direkte-2] von höchstens 8,5 Prozent auf dem Reinertrag der juristischen Personen;
+- c. …[^art_128direkte-3]
 
 <sup>2</sup> Der Bund nimmt bei der Festsetzung der Tarife auf die Belastung durch die direkten Steuern der Kantone und Gemeinden Rücksicht.
 
 <sup>3</sup> Bei der Steuer auf dem Einkommen der natürlichen Personen werden die Folgen der kalten Progression periodisch ausgeglichen.
 
-<sup>4</sup> Die Steuer wird von den Kantonen veranlagt und eingezogen. Vom Rohertrag der Steuer fallen ihnen mindestens 17 Prozent zu. Der Anteil kann bis auf 15 Prozent gesenkt werden, sofern die Auswirkungen des Finanzausgleichs dies erfordern.[^art_128direkte-3]
+<sup>4</sup> Die Steuer wird von den Kantonen veranlagt und eingezogen. Vom Rohertrag der Steuer fallen ihnen mindestens 17 Prozent zu. Der Anteil kann bis auf 15 Prozent gesenkt werden, sofern die Auswirkungen des Finanzausgleichs dies erfordern.[^art_128direkte-4]
 
-[^art_128direkte-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_128direkte-2]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_128direkte-3]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_128direkte-1]: * Mit Übergangsbestimmung.
+[^art_128direkte-2]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_128direkte-3]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_128direkte-4]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951).
 
 #### Art. 129 Steuerharmonisierung
 
@@ -1450,19 +1459,9 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 [^art_138volksinitiative-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
 
-#### Art. 139 (neu)[^art_139-1] Formulierte Volksinitiative auf Teilrevision der <br> Bundesverfassung
+#### Art. 139[^art_139volksinitiative-1] Volksinitiative auf Teilrevision der Bundesverfassung
 
-1 100 000 Stimmberechtigte können innert 18 Monaten seit der amtlichen Veröffentlichung ihrer Initiative in der Form eines ausgearbeiteten Entwurfs eine Teilrevision der Bundesverfassung verlangen.
-
-<sup>2</sup> Verletzt die Initiative die Einheit der Form, die Einheit der Materie oder zwingende Bestimmungen des Völkerrechts, so erklärt die Bundesversammlung sie für ganz oder teilweise ungültig.
-
-<sup>3</sup> Die Initiative wird Volk und Ständen zur Abstimmung unterbreitet. Die Bundesversammlung empfiehlt die Initiative zur Annahme oder zur Ablehnung. Sie kann der Initiative einen Gegenentwurf gegenüberstellen.
-
-[^art_139-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-
-#### Art. 139 (alt)[^art_139-2] Volksinitiative auf Teilrevision der Bundesverfassung
-
-1 100 000 Stimmberechtigte können eine Teilrevision der Bundesverfassung verlangen.
+1 100 000 Stimmberechtigte können innert 18 Monaten seit der amtlichen Veröffentlichung ihrer Initiative eine Teilrevision der Bundesverfassung verlangen.
 
 <sup>2</sup> Die Volksinitiative auf Teilrevision der Bundesverfassung kann die Form der allgemeinen Anregung oder des ausgearbeiteten Entwurfs haben.
 
@@ -1470,25 +1469,24 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 <sup>4</sup> Ist die Bundesversammlung mit einer Initiative in der Form der allgemeinen Anregung einverstanden, so arbeitet sie die Teilrevision im Sinn der Initiative aus und unterbreitet sie Volk und Ständen zur Abstimmung. Lehnt sie die Initiative ab, so unterbreitet sie diese dem Volk zur Abstimmung; das Volk entscheidet, ob der Initiative Folge zu geben ist. Stimmt es zu, so arbeitet die Bundesversammlung eine entsprechende Vorlage aus.
 
-<sup>5</sup> …
+<sup>5</sup> Eine Initiative in der Form des ausgearbeiteten Entwurfs wird Volk und Ständen zur Abstimmung unterbreitet. Die Bundesversammlung empfiehlt die Initiative zur Annahme oder zur Ablehnung. Sie kann der Initiative einen Gegenentwurf gegenüberstellen.
 
-<sup>6</sup> Volk und Stände stimmen gleichzeitig über die Initiative und den Gegenentwurf ab. …
-
-[^art_139-2]: Bis auf weiteres bleiben diese Bestimmungen in Kraft und damit die Initiative in der Form der allgemeinen Anregung möglich (siehe Ziff. II des BB vom 19. Juni 2003 – AS 2003 1953).
+[^art_139volksinitiative-1]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
 
 #### Art. 139*a*[^art_139a-1]
 
-[^art_139a-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Dieser Art. ist noch nicht in Kraft.
+[^art_139a-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Dieser Art. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
 
 #### Art. 139*b*[^art_139bverfahren-1] Verfahren bei Initiative und Gegenentwurf
 
-<sup>1</sup> …
+<sup>1</sup> Die Stimmberechtigten stimmen gleichzeitig über die Initiative und den Gegenentwurf ab.[^art_139bverfahren-2]
 
 <sup>2</sup> Sie können beiden Vorlagen zustimmen. In der Stichfrage können sie angeben, welcher Vorlage sie den Vorrang geben, falls beide angenommen werden.
 
 <sup>3</sup> Erzielt bei angenommenen Verfassungsänderungen in der Stichfrage die eine Vorlage mehr Volks- und die andere mehr Standesstimmen, so tritt die Vorlage in Kraft, bei welcher der prozentuale Anteil der Volksstimmen und der prozentuale Anteil der Standesstimmen in der Stichfrage die grössere Summe ergeben.
 
-[^art_139bverfahren-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Abs. 2 und 3 in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Abs. 1 tritt zu einem späteren Zeitpunkt in Kraft.
+[^art_139bverfahren-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Abs. 2 und 3 in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Abs. 1 in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
+[^art_139bverfahren-2]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
 
 #### Art. 140 Obligatorisches Referendum
 
@@ -1501,8 +1499,12 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 <sup>2</sup> Dem Volk werden zur Abstimmung unterbreitet:
 
 - a. die Volksinitiativen auf Totalrevision der Bundesverfassung;
-- b. die Volksinitiativen auf Teilrevision der Bundesverfassung in der Form der allgemeinen Anregung, die von der Bundesversammlung abgelehnt worden sind;
+- abis. …[^art_140obligatorisches-1]
+- b. [^art_140obligatorisches-2] die Volksinitiativen auf Teilrevision der Bundesverfassung in der Form der allgemeinen Anregung, die von der Bundesversammlung abgelehnt worden sind;
 - c. die Frage, ob eine Totalrevision der Bundesverfassung durchzuführen ist, bei Uneinigkeit der beiden Räte.
+
+[^art_140obligatorisches-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Dieser Bst. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
+[^art_140obligatorisches-2]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
 
 #### Art. 141 Fakultatives Referendum
 
@@ -1635,11 +1637,13 @@ Die Bundesversammlung verfügt über Parlamentsdienste. Sie kann Dienststellen d
 <sup>3</sup> Das Gesetz sieht Bestimmungen vor, um sicherzustellen, dass bei Uneinigkeit der Räte Beschlüsse zu Stande kommen über:
 
 - a. die Gültigkeit oder Teilungültigkeit einer Volksinitiative;
-- b. …
-- c. …
-- d. den Voranschlag oder einen Nachtrag.[^art_156getrennte-1]
+- b. [^art_156getrennte-1] die Umsetzung einer vom Volk angenommenen Volksinitiative in Form der allgemeinen Anregung;
+- c. [^art_156getrennte-2] die Umsetzung eines vom Volk gutgeheissenen Bundesbeschlusses zur Einleitung einer Totalrevision der Bundesverfassung;
+- d. den Voranschlag oder einen Nachtrag.[^art_156getrennte-3]
 
-[^art_156getrennte-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Bst. a und d in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Bst. b und c treten zu einem späteren Zeitpunkt in Kraft.
+[^art_156getrennte-1]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^art_156getrennte-2]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^art_156getrennte-3]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Bst. a und d in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
 
 ##### Art. 157 Gemeinsame Verhandlung
 
@@ -1914,11 +1918,15 @@ Der Bundesrat unterbreitet der Bundesversammlung Entwürfe zu ihren Erlassen.
 - e. der Gemeindeautonomie und anderer Garantien der Kantone zu Gunsten von öffentlich-rechtlichen Körperschaften;
 - f. von eidgenössischen und kantonalen Bestimmungen über die politischen Rechte.
 
+<sup>1bis</sup> …[^art_189zust-1]
+
 <sup>2</sup> Es beurteilt Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen.
 
 <sup>3</sup> Das Gesetz kann weitere Zuständigkeiten des Bundesgerichts begründen.
 
 <sup>4</sup> Akte der Bundesversammlung und des Bundesrates können beim Bundesgericht nicht angefochten werden. Ausnahmen bestimmt das Gesetz.
+
+[^art_189zust-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Dieser Abs. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
 
 #### Art. 190 Massgebendes Recht
 
@@ -2023,7 +2031,7 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 
 <sup>7</sup> Auf dem Weg der Gesetzgebung kann ganz oder teilweise auf diese Abgabe verzichtet werden.
 
-<sup>8</sup> Diese Bestimmung gilt bis zum Inkrafttreten des Schwerverkehrsabgabegesetzes vom 19. Dezember 1997.
+<sup>8</sup> Diese Bestimmung gilt bis zum Inkrafttreten des Schwerverkehrsabgabegesetzes vom 19. Dezember 1997[^art_196-3].
 
 3\. Übergangsbestimmung zu Art. 87 (Eisenbahnen und weitere Verkehrsträger)
 
@@ -2035,7 +2043,7 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 - b. höchstens zwei Drittel des Ertrags der leistungs- oder verbrauchsabhängigen Schwerverkehrsabgabe nach Artikel 85 verwenden;
 - c. Mineralölsteuermittel nach Artikel 86 Absatz 3 Buchstabe b verwenden, um 25 Prozent der Gesamtaufwendungen für die Basislinien der NEAT zu decken;
 - d. Mittel auf dem Kapitalmarkt aufnehmen, höchstens aber 25 Prozent der Gesamtaufwendungen für die NEAT, BAHN 2000 und den Anschluss der Ost- und Westschweiz an das europäische Eisenbahn-Hochleistungsnetz;
-- e. [^art_196-3] die in Artikel 130 Absätze 1–3 festgelegten Sätze der Mehrwertsteuer um 0,1 Prozentpunkt erhöhen;
+- e. [^art_196-4] die in Artikel 130 Absätze 1–3 festgelegten Sätze der Mehrwertsteuer um 0,1 Prozentpunkt erhöhen;
 - f. eine ergänzende Finanzierung durch Private oder durch internationale Organisationen vorsehen.
 
 <sup>3</sup> Die Finanzierung der Eisenbahngrossprojekte gemäss Absatz 1 erfolgt über einen rechtlich unselbständigen Fonds mit eigener Rechnung. Die Mittel aus den in Absatz 2 erwähnten Abgaben und Steuern werden über die Finanzrechnung des Bundes verbucht und im gleichen Jahr in den Fonds eingelegt. Der Bund kann dem Fonds Vorschüsse gewähren. Die Bundesversammlung erlässt das Fondsreglement in der Form einer Verordnung.
@@ -2064,7 +2072,7 @@ Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfass
 
 8\. Übergangsbestimmung zu Art. 106 (Glücksspiele)
 
-<sup>1</sup> Artikel 106 tritt mit dem Inkrafttreten eines neuen Bundesgesetzes über Glücksspiele und Spielbanken in Kraft.
+<sup>1</sup> Artikel 106 tritt mit dem Inkrafttreten eines neuen Bundesgesetzes über Glücksspiele und Spielbanken[^art_196-5] in Kraft.
 
 <sup>2</sup> Bis zu diesem Zeitpunkt gelten die nachfolgenden Bestimmungen:
 
@@ -2079,15 +2087,15 @@ Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfass
 
 <sup>1</sup> Bis zum Inkrafttreten der geänderten Bundesgesetzgebung regelt der Bundesrat die Einzelheiten.
 
-<sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964[^art_196-4] nicht angerechnet.
+<sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964[^art_196-6] nicht angerechnet.
 
-10\. …[^art_196-5]
+10\. …[^art_196-7]
 
 11\. Übergangsbestimmung zu Art. 113 (Berufliche Vorsorge)
 
 Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die volle Beitragszeit verfügen, sollen je nach Höhe ihres Einkommens innert 10 bis 20 Jahren nach Inkrafttreten des Gesetzes den gesetzlich vorgeschriebenen Mindestschutz erhalten.
 
-12\. Übergangsbestimmung zu Art. 126[^art_196-6] (Haushaltführung)
+12\. Übergangsbestimmung zu Art. 126[^art_196-8] (Haushaltführung)
 
 <sup>1</sup> Die Ausgabenüberschüsse in der Finanzrechnung des Bundes sind durch Einsparungen zu verringern, bis der Rechnungsausgleich im Wesentlichen erreicht ist.
 
@@ -2112,11 +2120,11 @@ Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die v
 
 <sup>10</sup> Diese Bestimmung gilt so lange, bis sie durch verfassungsrechtliche Massnahmen zur Defizit- und Verschuldensbegrenzung abgelöst wird.
 
-13.[^art_196-7] Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
+13.[^art_196-9] Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
 
 Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2020 befristet.
 
-14.[^art_196-8] Übergangsbestimmung zu Art. 130 (Dauer der Steuererhebung)
+14.[^art_196-10] Übergangsbestimmung zu Art. 130 (Dauer der Steuererhebung)
 
 Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2020 befristet.
 
@@ -2124,17 +2132,19 @@ Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2020 befristet.
 
 Die Biersteuer wird bis zum Erlass eines Bundesgesetzes nach dem bisherigen Recht erhoben.
 
-16\. …[^art_196-9]
+16\. …[^art_196-11]
 
 [^art_196-1]: Angenommen in der Volksabstimmung vom 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
 [^art_196-2]: SR 741.01
-[^art_196-3]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_196-4]: SR 822.11
-[^art_196-5]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951)
-[^art_196-6]: Es handelt sich um Art. 126 in der Fassung vom 18. April 1999.
-[^art_196-7]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_196-8]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_196-9]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951)
+[^art_196-3]: SR 641.81
+[^art_196-4]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_196-5]: SR 935.52
+[^art_196-6]: SR 822.11
+[^art_196-7]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951)
+[^art_196-8]: Es handelt sich um Art. 126 in der Fassung vom 18. April 1999.
+[^art_196-9]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_196-10]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_196-11]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951)
 
 #### Art. 197[^art_197-1] Übergangsbestimmungen nach Annahme der Bundesverfassung <br>vom 18. April 1999
 
@@ -2262,7 +2272,7 @@ Abstimmungen
 - – obligatorisches Referendum 140, 141*a*
 - – fakultatives Referendum 141, 141*a*
 - – über dringlich erklärte Bundesgesetze 165
-- – über Initiativen 138, 139, 139*a*, 139*b*
+- – über Initiativen 138, 139, 139*b*
 
 Adoption 38
 
@@ -2273,8 +2283,6 @@ Aktivdienst 173, 185
 Alkohol 105
 
 Alkoholkonsum 105
-
-Allgemeine Volksinitiative 139*a*
 
 Allgemeinverbindlicherklärung
 
@@ -2332,7 +2340,7 @@ Anlagen
 
 Anpassung von Revisionsvorlagen Ziff. III
 
-Anregung, allgemeine 139alt, 140
+Anregung, allgemeine 139, 140, 156 Abs. 3 Bst.b
 
 Ansprüche auf staatliche Leistung 41
 
@@ -2822,8 +2830,8 @@ Einhaltung des Bundesrechts 49, 186
 Einheit
 
 - – allgemein (Präambel)
-- – der Materie 139, 194, 139alt
-- – der Form 139, 194, 139alt
+- – der Materie 139, 194
+- – der Form 139, 194
 - – einheitliche Regelung 42
 
 Einkommen, bäuerliches 104
@@ -2884,7 +2892,7 @@ Entwicklung
 
 Entwurf
 
-- – ausgearbeiteter 139, 139alt
+- – ausgearbeiteter 139
 - – des Bundesrates 181
 
 Epidemien 118
@@ -3056,7 +3064,7 @@ Gebühren für die Strassenbenützung 82
 
 Gefährdung der Gesundheit 118
 
-Gegenentwurf 139–139*b*, 139alt, Ziff. II
+Gegenentwurf 139, 139*b*, Ziff. II
 
 Geheimhaltungspflichten gegenüber Kommissionen 169
 
@@ -3288,7 +3296,7 @@ Initiative
 
 - – der Ratsmitglieder, Fraktionen, Kommissionen und Kantone 160
 - – des Bundesrates 181
-- – des Volkes 138, 139, 139*a*, 139*b*, 142, 139alt
+- – des Volkes 138, 139, 139*b*, 142
 - – private 41
 
 Inkrafttreten
@@ -3681,7 +3689,7 @@ Nachhaltigkeit (Präambel), 2, 73
 
 Nationalbank 99
 
-Nationalrat,
+Nationalrat
 
 - – Amtsdauer 145
 - – Neuwahl bei Totalrevision der Verfassung 193
@@ -4159,7 +4167,7 @@ Ständerat
 - – Zusammensetzung und Wahl 150
 - – Zweikammersystem 148
 
-Ständemehr 139, 139*b*, 142, 139alt
+Ständemehr 139, 139*b*, 142
 
 Standesstimme 142
 
@@ -4252,7 +4260,7 @@ Tätigkeit staatliche 180
 
 Teilrevision der Bundesverfassung
 
-- – Initiative auf 139, 139*a*, 139alt
+- – Initiative auf 139
 - – obligatorisches Referendum 140, 141*a*
 - – Verfahren 194
 
@@ -4284,7 +4292,7 @@ Töten von Tieren 80
 
 Träger des gemeinnützigen Wohnungsbaus 108
 
-Trägerschaften, öffentliche, private , gemischte 83
+Trägerschaften, öffentliche, private, <br>gemischte 83
 
 Transitverkehr, alpenquerender 84, 196 Ziff. 1
 
@@ -4328,7 +4336,7 @@ Umfahrungsstrassen 84, 196 Ziff. 1
 Umsetzung
 
 - – des Bundesrechts 46, 156, 164
-- – einer Allgemeinen Volksinitiative 156
+- – von Volksentscheiden 156
 - – von völkerrechtlichen Verträgen 141*a*
 
 Umwelt
@@ -4355,7 +4363,7 @@ Unfallversicherung 117
 
 Unfruchtbarkeit 119
 
-Ungültigkeit einer Initiative 139, 139*a*, 156, 139alt
+Ungültigkeit einer Initiative 139, 156
 
 UNO Beitritt der Schweiz 197 Ziff. 1
 
@@ -4527,7 +4535,7 @@ Volk (Präambel)
 
 Volk und Stände 136–142
 
-Völkerrecht 5, 139, 139*a*, 141*a*, 191, 193, 194, 139alt
+Völkerrecht 5, 139, 141*a*, 191, 193, 194
 
 Volksabstimmungen
 
@@ -4535,14 +4543,14 @@ Volksabstimmungen
 - – fakultatives Referendum 141, 141*a,* 142
 - – obligatorisches Referendum 140, 141*a*, 142
 - – über dringlich erklärte Bundesgesetze 165
-- – über Initiativen 138, 139, 139*a*, 139*b,* 139alt
+- – über Initiativen 138, 139, 139*b*
 
 Volksinitiative
 
-- – allgemein 136, 138–139*a*, 142, 156, 173, 139alt
-- – mit Gegenentwurf 139–139*b*, Ziff. II
+- – allgemein 136, 138, 139, 142, 156, 173
+- – mit Gegenentwurf 139, 139*b*, Ziff. II
 
-Volksmehr 139–139*b*, 142, 139alt
+Volksmehr 139, 139*b*, 142
 
 Vollzug
 
