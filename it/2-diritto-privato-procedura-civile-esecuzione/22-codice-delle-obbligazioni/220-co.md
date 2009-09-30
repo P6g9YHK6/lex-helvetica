@@ -3,31 +3,25 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20080801/it"
-version_date: "2008-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20091001/it"
+version_date: "2009-10-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
 source_format: "doc"
 ---
 
-[^preface-1]¶
-
-<br> <br>
-
 # Legge federale <br>di complemento del Codice civile svizzero
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° agosto 2008)
+del 30 marzo 1911 (Stato 1° ottobre 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 
 visto i messaggi del Consiglio federale del 3 marzo 1905 e del 1° giugno 1909,
 
 decreta:
-
-[^preface-1]: ¶ RU 27 377 e CS 2 193
 
 ## Codice delle obbligazioni
 
@@ -1432,7 +1426,7 @@ Prescritto il credito principale, sono insieme prescritti gli interessi e le alt
 La prescrizione è interrotta:
 
 - 1. mediante riconoscimento del debito per parte del debitore, in ispecie mediante il pagamento di interessi o di acconti e la dazione di pegni o fideiussioni;
-- 2. mediante atti di esecuzione, azione od eccezione aventi un giudice od un arbitro, e così pure mediante insinuazione nel fallimento o citazione avanti l’ufficio di conciliazione.
+- 2. mediante atti di esecuzione, azione od eccezione avanti un giudice od un arbitro, e così pure mediante insinuazione nel fallimento o citazione avanti l’ufficio di conciliazione.
 
 ###### 2. Effetti della interruzione fra coobbligati
 
@@ -4370,7 +4364,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 
 [^art_328b-1]: Introdotto dal n. 2 dall’all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RS 235.1).
 [^art_328b-2]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC – RU 1974 1051].
-[^art_328b-3]: RS 291
+[^art_328b-3]: RS 235.1
 
 ###### VIII. Tempo <br>libero, vacanze, congedo per <br>attività giovanili <br>e congedo di <br>maternità
 
@@ -6919,7 +6913,11 @@ Se l’assegnato rifiuta il pagamento richiestogli dall’assegnatario, gli dich
 
 <sup>2</sup> In confronto dell’assegnato, l’assegno può essere revocato finché egli non abbia dichiarato all’assegnatario di accettarlo.
 
+<sup>2bis</sup> Se le regole di un sistema di pagamento non dispongono diversamente, l’assegno nel traffico scritturale dei pagamenti è irrevocabile non appena l’importo del trasferimento è stato addebitato sul conto dell’assegnante.[^art_470-1]
+
 <sup>3</sup> Colla dichiarazione di fallimento dell’assegnante si ritiene revocato l’assegno non ancora accettato.
+
+[^art_470-1]: Introdotto dal n. 3 dell'all alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° ott. 2009 (RS 951.7).
 
 #### D. Assegno nelle cartevalori
 
@@ -7460,7 +7458,7 @@ Per la validità del contratto di rendita vitalizia si richiede l’atto scritto
 
 <sup>2</sup> …[^art_519-1]
 
-[^art_519-1]: Abrogato dal n. 6 dell’all. alla LF del 16 dic. 1995 (RU 1995 1227 ; FF 1991 III 1).
+[^art_519-1]: Abrogato dal n. 6 dell’all. alla LF del 16 dic. 1995 (RU 1995 1227; FF 1991 III 1).
 
 ##### IV. Rendite <br>vitalizie secondo la legge sul <br>contratto di assicurazione
 
@@ -13669,7 +13667,7 @@ Rimangono riservate le norme speciali riguardanti la cartella ipotecaria al port
 
 ##### B. Della cambiale
 
-##### I. Della emissione e della forma della cambiale
+I. Della emissione e della forma della cambiale
 
 ###### 1. Requisiti
 
@@ -13758,7 +13756,7 @@ Chi appone la firma sulla cambiale quale rappresentante di una persona per la qu
 
 Se una cambiale, incompleta quando fu emessa, venga completata contrariamente agli accordi interceduti, l’inosservanza di tali accordi non può essere opposta al portatore, a meno che questi abbia acquistato la cambiale in mala fede, ovvero abbia commesso colpa grave acquistandola.
 
-##### II. Della girata
+II. Della girata
 
 ###### 1. Trasmissibilità
 
@@ -13850,7 +13848,7 @@ La persona contro la quale sia promossa azione cambiaria non può opporre al por
 
 <sup>2</sup> La girata senza data si presume, fino a prova contraria, fatta prima dello spirare del termine stabilito per levare protesto.
 
-##### III. Dell’accettazione
+III. Dell’accettazione
 
 ###### 1. Diritto di <br>presentazione
 
@@ -13930,7 +13928,7 @@ La cambiale può, dal portatore o da un semplice detentore, essere presentata pe
 
 <sup>2</sup> Nondimeno, se il trattario ha dato notizia dell’accettazione per iscritto al portatore o a un firmatario qualsiasi, è tenuto verso di essi nei termini dell’accettazione.
 
-##### IV. Dell’avallo
+IV. Dell’avallo
 
 ###### 1. Avallanti
 
@@ -13962,7 +13960,7 @@ La cambiale può, dal portatore o da un semplice detentore, essere presentata pe
 
 <sup>3</sup> L’avallante che paga la cambiale acquista i diritti ad essa inerenti contro l’avallato e contro coloro che sono obbligati cambiariamente verso quest’ultimo.
 
-##### V. Della scadenza
+V. Della scadenza
 
 ###### 1. In genere
 
@@ -14022,7 +14020,7 @@ a giorno fisso.
 
 <sup>4</sup> Queste disposizioni non si applicano se da clausola della cambiale o anche dalle sole enunciazioni del titolo risulti l’intenzione di adottare norme diverse.
 
-##### VI. Del pagamento
+VI. Del pagamento
 
 ###### 1. Presentazione per il pagamento
 
@@ -14072,7 +14070,7 @@ a giorno fisso.
 
 Se la cambiale non è presentata per il pagamento nel termine fissato dall’articolo 1028, qualsiasi debitore ha facoltà di depositare la somma presso l’autorità competente, a spese, rischio e pericolo del portatore del titolo.
 
-##### VII. Del regresso per mancata accettazione <br>o per mancato pagamento
+VII. Del regresso per mancata accettazione <br>o per mancato pagamento
 
 ###### 1. Regresso del portatore
 
@@ -14084,7 +14082,7 @@ Il portatore può esercitare il regresso contro i giranti, il traente e gli altr
 - 2. in caso di fallimento del trattario, abbia o non abbia accettato; di cessazione dei pagamenti, ancorché non constatata con sentenza; di esecuzione infruttuosa sui suoi beni;
 - 3. in caso di fallimento del traente di una cambiale non accettabile.
 
-[^art_1033-1]: Nel testo tedesco, questo articolo ha due capoversi. Il contenuto del secondo abbraccia il disposto incominciante con la locuzione «anche prima della scadenza…».
+[^art_1033-1]: Nel testo tedesco, questo articolo ha due capoversi. Il contenuto del secondo abbraccia il disposto incominciante con la locuzione «anche prima della scadenza …».
 
 ###### 2. Protesto
 
@@ -14296,7 +14294,7 @@ In caso di regresso dopo un’accettazione parziale, chi paga la somma per la qu
 
 <sup>3</sup> Siffatta azione non può per contro esercitarsi contro i giranti, la cui obbligazione cambiaria è estinta.
 
-##### VIII. Del trasferimento della provvista
+VIII. Del trasferimento della provvista
 
 ###### Art. 1053
 
@@ -14306,7 +14304,7 @@ In caso di regresso dopo un’accettazione parziale, chi paga la somma per la qu
 
 <sup>3</sup> Tosto che il fallimento sia stato pubblicato o la cessione sia stata notificata al trattario, questi può pagare soltanto al portatore debitamente legittimato, contro restituzione della cambiale.
 
-##### IX. Dell’intervento
+IX. Dell’intervento
 
 ###### 1. Disposizioni generali
 
@@ -14390,7 +14388,7 @@ Il portatore che rifiuta il pagamento per intervento perde il regresso contro co
 
 <sup>3</sup> Se più persone offrono il pagamento per intervento, è preferita quella il cui pagamento libera il maggior numero di obbligati. Chi scientemente interviene in contrasto con questa disposizione perde il regresso contro coloro che sarebbero stati liberati.
 
-##### X. Dei duplicati e delle copie
+X. Dei duplicati e delle copie
 
 ###### 1. Dei duplicati
 
@@ -14445,13 +14443,13 @@ Il portatore che rifiuta il pagamento per intervento perde il regresso contro co
 
 <sup>3</sup> Se l’originale dopo l’ultima girata apposta prima che la copia sia stata fatta, porti la clausola «da qui la girata non vale che sulla copia» od ogni altra formula equivalente, la girata fatta ulteriormente sull’originale è nulla.
 
-##### XI. Delle alterazioni
+XI. Delle alterazioni
 
 ###### Art. 1068
 
 In caso di alterazione del testo della cambiale chi ha firmato dopo l’alterazione risponde nei termini del testo alterato. Chi ha firmato prima risponde nei termini del testo originario.
 
-##### XII. Della prescrizione
+XII. Della prescrizione
 
 ###### 1. Termini
 
@@ -14479,7 +14477,7 @@ La prescrizione è interrotta mediante promovimento dell’azione, presentazione
 
 <sup>2</sup> Coll’interruzione incomincia a decorrere una nuova prescrizione di eguale durata.
 
-##### XIII. Dell’ammortamento
+XIII. Dell’ammortamento
 
 ###### 1. Misure <br>provvisionali
 
@@ -14559,7 +14557,7 @@ Qualora siano resi verosimili il possesso e lo smarrimento della cambiale, il gi
 
 <sup>2</sup> L’acquirente in buona fede della cambiale ha il diritto di essere soddisfatto sulla garanzia. Questa è svincolata quando la cambiale sia annullata o si estinguano altrimenti i diritti da essa derivanti.
 
-##### XIV. Disposizioni generali
+XIV. Disposizioni generali
 
 ###### 1. Termini
 
@@ -14606,7 +14604,7 @@ Non sono ammessi giorni di rispetto né legali né giudiziari.
 
 <sup>3</sup> La firma del cieco deve essere autenticata.
 
-##### XV. Del conflitto delle leggi
+XV. Del conflitto delle leggi
 
 ###### 1. Capacità di obbligarsi in via cambiaria
 

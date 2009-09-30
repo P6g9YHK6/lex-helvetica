@@ -3,21 +3,19 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20080801/fr"
-version_date: "2008-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20091001/fr"
+version_date: "2009-10-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
 source_format: "doc"
 ---
 
-[^preface-1]RO
-
 # Loi fédérale <br>complétant le Code civil suisse
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er août 2008)
+du 30 mars 1911 (Etat le 1er octobre 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -25,7 +23,6 @@ vu les messages du Conseil fédéral des 3 mars 1905 et 1er juin 1909[^preamble-
 
 arrête:
 
-[^preface-1]: R RO 27 321; RS 2 189
 [^preamble-1]: FF 1905 II 1, 1909 III 747, 1911 I 695
 
 ## Code des obligations
@@ -3545,7 +3542,7 @@ Les cantons désignent les autorités compétentes et règlent la procédure.
 
 ###### Art. 274*b*
 
-##### D. Tribunal arbitral
+##### D. Tribunal <br>arbitral
 
 ###### Art. 274*c*
 
@@ -6919,7 +6916,11 @@ Si l’assigné refuse le paiement que lui demande l’assignataire ou s’il d�
 
 <sup>2</sup> Il peut la révoquer, à l’égard de l’assigné, tant que celui-ci n’a pas notifié son acceptation à l’assignataire.
 
+<sup>2bis</sup> Si les règles d’un système de paiement n’en disposent pas autrement, l’assignation dans le trafic des paiements sans numéraire est irrévocable dès que le montant du virement est débité du compte de l’assignant.[^art_470-1]
+
 <sup>3</sup> La faillite de l’assignant emporte révocation de l’assignation qui n’est pas encore acceptée.
+
+[^art_470-1]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er oct. 2009 (RS 957.1).
 
 #### D. Assignation en matière de papiers-valeurs
 
@@ -8112,7 +8113,7 @@ Après la fin de la liquidation, les liquidateurs requièrent la radiation de la
 
 ###### Art. 591
 
-<sup>1</sup> Les actions qu’un créancier de la société peut faire valoir contre un associé en raison de dettes sociales se prescrivent par cinq ans dès la publication de sa sortie ou de la dissolution de la société dans la *Feuille officielle suisse du commerce,* à moins que la créance ne soit, de par sa nature, soumise à une prescription plus courte.
+<sup>1</sup> Les actions qu’un créancier de la société peut faire valoir contre un associé en raison de dettes sociales se prescrivent par cinq ans dès la publication de sa sortie ou de la dissolution de la société dans la *Feuille**officielle suisse du commerce,* à moins que la créance ne soit, de par sa nature, soumise à une prescription plus courte.
 
 <sup>2</sup> Si la créance n’est devenue exigible que postérieurement à la publication, le délai court dès l’exigibilité.
 
@@ -13620,7 +13621,7 @@ Si le juge estime dignes de foi les allégations du requérant au sujet de la po
 
 ###### Art. 984
 
-<sup>1</sup> La sommation de produire le titre est publiée trois fois dans la *Feuille officielle suisse du commerce*.
+<sup>1</sup> La sommation de produire le titre est publiée trois fois dans la *Feuille**officielle suisse du commerce*.
 
 <sup>2</sup> Le juge peut exceptionnellement prescrire telles autres mesures de publicité qui lui paraîtraient utiles.
 
@@ -13674,7 +13675,7 @@ Quiconque est capable de s’obliger par contrat peut s’obliger par lettre de 
 
 ##### B. De la lettre de change
 
-##### I. De la création et de la forme de la lettre de change
+I. De la création et de la forme de la lettre de change
 
 ###### 1. Enonciations
 
@@ -13763,7 +13764,7 @@ Quiconque appose sa signature sur une lettre de change, comme représentant d’
 
 Si une lettre de change, incomplète à l’émission, a été complétée contrairement aux accords intervenus, l’inobservation de ces accords ne peut pas être opposée au porteur, à moins qu’il n’ait acquis la lettre de change de mauvaise foi ou que, en l’acquérant, il n’ait commis une faute lourde.
 
-##### II. De l’endossement
+II. De l’endossement
 
 ###### 1. Transmissibilité
 
@@ -13855,7 +13856,7 @@ Les personnes actionnées en vertu de la lettre de change ne peuvent pas opposer
 
 <sup>2</sup> Sauf preuve contraire, l’endossement sans date est censé avoir été fait avant l’expiration du délai fixé pour dresser le protêt.
 
-##### III. De l’acceptation
+III. De l’acceptation
 
 ###### 1. Droit <br>de présentation
 
@@ -13935,7 +13936,7 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 <sup>2</sup> Toutefois, si le tiré a fait connaître son acceptation par écrit au porteur ou à un signataire quelconque, il est tenu envers ceux-ci dans les termes de son acceptation.
 
-##### IV. De l’aval
+IV. De l’aval
 
 ###### 1. Donneurs d’aval
 
@@ -13967,7 +13968,7 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 <sup>3</sup> Quand il paie la lettre de change, le donneur d’aval acquiert les droits résultant de la lettre de change contre le garanti et contre ceux qui sont tenus envers ce dernier en vertu de la lettre de change.
 
-##### V. De l’échéance
+V. De l’échéance
 
 ###### 1. En général
 
@@ -14019,7 +14020,7 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 <sup>4</sup> Ces règles ne sont pas applicables si une clause de la lettre de change, ou même les simples énonciations du titre, indiquent que l’intention a été d’adopter des règles différentes.
 
-##### VI. Du paiement
+VI. Du paiement
 
 ###### 1. Présentation au paiement
 
@@ -14069,7 +14070,7 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 A défaut de présentation de la lettre de change au paiement dans le délai fixé par l’art. 1028, tout débiteur a la faculté d’en remettre le montant en dépôt à l’autorité compétente, aux frais, risques et périls du porteur.
 
-##### VII. Des recours faute d’acceptation et faute de paiement
+VII. Des recours faute d’acceptation et faute de paiement
 
 ###### 1. Recours <br>du porteur
 
@@ -14299,7 +14300,7 @@ pour la présentation au paiement en cas de clause de retour sans frais, le port
 
 <sup>3</sup> Les endosseurs dont l’obligation est éteinte ne peuvent être l’objet de cette action.
 
-##### VIII. Du transfert de la provision
+VIII. Du transfert de la provision
 
 ###### Art. 1053
 
@@ -14309,7 +14310,7 @@ pour la présentation au paiement en cas de clause de retour sans frais, le port
 
 <sup>3</sup> Après publication de la faillite ou notification de la cession, le tiré ne peut payer qu’au porteur dûment légitimé, contre remise de la lettre de change.
 
-##### IX. De l’intervention
+IX. De l’intervention
 
 ###### 1. Dispositions générales
 
@@ -14393,7 +14394,7 @@ Le porteur qui refuse le paiement par intervention perd ses recours contre ceux 
 
 <sup>3</sup> En cas de concurrence pour le paiement par intervention, celui qui opère le plus de libération est préféré. Celui qui intervient, en connaissance de cause, contrairement à cette règle, perd ses recours contre ceux qui auraient été libérés.
 
-##### X. De la pluralité d’exemplaires (duplicata) et des copies
+X. De la pluralité d’exemplaires (duplicata) et des copies
 
 ###### 1. Pluralité d’exemplaires
 
@@ -14448,13 +14449,13 @@ Le porteur qui refuse le paiement par intervention perd ses recours contre ceux 
 
 <sup>3</sup> Si le titre original, après le dernier endossement survenu avant que la copie ne soit faite, porte la clause: «à partir d’ici l’endossement ne vaut que sur la copie» ou toute autre formule équivalente, un endossement signé ultérieurement sur l’original est nul.
 
-##### XI. Des altérations
+XI. Des altérations
 
 ###### Art. 1068
 
 En cas d’altération du texte d’une lettre de change, les signataires postérieurs à cette altération sont tenus dans les termes du texte altéré. Les signataires antérieurs le sont dans les termes du texte originaire.
 
-##### XII. De la prescription
+XII. De la prescription
 
 ###### 1. Délais
 
@@ -14482,7 +14483,7 @@ La prescription est interrompue par l’introduction d’une action en justice, 
 
 <sup>2</sup> Lorsque la prescription est interrompue, une nouvelle prescription de même durée commence à courir.
 
-##### XIII. De l’annulation
+XIII. De l’annulation
 
 ###### 1. Mesures <br>provisionnelles
 
@@ -14562,7 +14563,7 @@ Après ces justifications, le juge somme le détenteur inconnu de produire la le
 
 <sup>2</sup> Le montant de la sûreté garantit celui qui, de bonne foi, est devenu acquéreur de la lettre de change; il peut être retiré si le titre est annulé ou si les droits en dérivant sont éteints pour quelque autre cause.
 
-##### XIV. Dispositions générales
+XIV. Dispositions générales
 
 ###### 1. Délais
 
@@ -14609,7 +14610,7 @@ Aucun jour de grâce, ni légal ni judiciaire n’est admis.
 
 <sup>3</sup> La signature de l’aveugle doit être légalisée.
 
-##### XV. Du conflit des lois
+XV. Du conflit des lois
 
 ###### 1. Capacité <br>de s’obliger
 
@@ -16021,7 +16022,7 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 [^art_6-8]: RS 221.215.311
 [^art_6-9]: [RO 1962 1127, 1964 423 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]
 [^art_6-10]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RO 1979 1687 art. 75]
-[^art_6-11]: RS 822.11. L'art. 64 a actuellement une nouvelle teneur.
+[^art_6-11]: RS 822.11. L’art. 64 a actuellement une nouvelle teneur.
 
 ###### Adaptation <br>des rapports juridiques nés sous l’empire <br>de l’ancien droit
 
