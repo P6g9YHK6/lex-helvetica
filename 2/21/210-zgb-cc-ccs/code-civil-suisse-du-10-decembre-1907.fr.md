@@ -3,19 +3,17 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20081205/fr"
-version_date: "2008-12-05"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20100101/fr"
+version_date: "2010-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
 source_format: "doc"
 ---
 
-[^preface-1]¶
-
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 5 décembre 2008)
+du 10 décembre 1907 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -23,18 +21,15 @@ vu l’art. 64 de la constitution[^preamble-1];[^preamble-2] <br>vu le message d
 
 décrète:
 
-[^preface-1]: ¶ RO 24 245, 27 200 et RS 2 3
 [^preamble-1]: [RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 122 de la Constitution du 18 avril 1999 (RS 101)
 [^preamble-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
 [^preamble-3]: FF 1904 IV 1, 1907 VI 402
 
-## Code civil suisse
+## Titre préliminaire
 
-### Titre préliminaire
+### A. Application <br>de la loi
 
-#### A. Application <br>de la loi
-
-##### Art. 1
+#### Art. 1
 
 <sup>1</sup> La loi régit toutes les matières auxquelles se rapportent la lettre ou l’esprit de l’une de ses dispositions.
 
@@ -42,73 +37,73 @@ décrète:
 
 <sup>3</sup> Il s’inspire des solutions consacrées par la doctrine et la jurisprudence.
 
-#### B. Etendue des droits civils
+### B. Etendue des droits civils
 
-##### I. Devoirs <br>généraux
+#### I. Devoirs <br>généraux
 
-###### Art. 2
+##### Art. 2
 
 <sup>1</sup> Chacun est tenu d’exercer ses droits et d’exécuter ses obligations selon les règles de la bonne foi.
 
 <sup>2</sup> L’abus manifeste d’un droit n’est pas protégé par la loi.
 
-##### II. Bonne foi
+#### II. Bonne foi
 
-###### Art. 3
+##### Art. 3
 
 <sup>1</sup> La bonne foi est présumée, lorsque la loi en fait dépendre la naissance ou les effets d’un droit.
 
 <sup>2</sup> Nul ne peut invoquer sa bonne foi, si elle est incompatible avec l’attention que les circonstances permettaient d’exiger de lui.
 
-##### III. Pouvoir <br>d’appréciation <br>du juge
+#### III. Pouvoir <br>d’appréciation <br>du juge
 
-###### Art. 4
+##### Art. 4
 
 Le juge applique les règles du droit et de l’équité, lorsque la loi réserve son pouvoir d’appréciation ou qu’elle le charge de prononcer en tenant compte soit des circonstances, soit de justes motifs.
 
-#### C. Droit <br>fédéral et droit cantonal
+### C. Droit <br>fédéral et droit cantonal
 
-##### I. Droit civil et <br>usages locaux
+#### I. Droit civil et <br>usages locaux
 
-###### Art. 5
+##### Art. 5
 
 <sup>1</sup> Les cantons ont la faculté d’établir ou d’abroger des règles de droit civil dans les matières où leur compétence législative a été maintenue.
 
 <sup>2</sup> Le droit cantonal précédemment en vigueur est tenu pour l’expression de l’usage ou des usages locaux réservés par la loi, à moins que l’existence d’un usage contraire ne soit prouvée.
 
-##### II. Droit public <br>des cantons
+#### II. Droit public <br>des cantons
 
-###### Art. 6
+##### Art. 6
 
 <sup>1</sup> Les lois civiles de la Confédération laissent subsister les compétences des cantons en matière de droit public.
 
 <sup>2</sup> Les cantons peuvent, dans les limites de leur souveraineté, restreindre ou prohiber le commerce de certaines choses ou frapper de nullité les opérations qui s’y rapportent.
 
-#### D. Dispositions <br>générales du <br>droit des <br>obligations
+### D. Dispositions <br>générales du <br>droit des <br>obligations
 
-##### Art. 7
+#### Art. 7
 
 Les dispositions générales du droit des obligations relatives à la conclusion, aux effets et à l’extinction des contrats sont aussi applicables aux autres matières du droit civil.
 
-#### E. De la preuve
+### E. De la preuve
 
-##### I. Fardeau de <br>la preuve
+#### I. Fardeau de <br>la preuve
 
-###### Art. 8
+##### Art. 8
 
 Chaque partie doit, si la loi ne prescrit le contraire, prouver les faits qu’elle allègue pour en déduire son droit.
 
-##### II. Titres <br>publics
+#### II. Titres <br>publics
 
-###### Art. 9
+##### Art. 9
 
 <sup>1</sup> Les registres publics et les titres authentiques font foi des faits qu’ils constatent et dont l’inexactitude n’est pas prouvée.
 
 <sup>2</sup> La preuve que ces faits sont inexacts n’est soumise à aucune forme particulière.
 
-##### III. Règles de <br>procédure
+#### III. Règles de <br>procédure
 
-###### Art. 10
+##### Art. 10
 
 La loi cantonale ne peut faire dépendre de formes spéciales la preuve des droits et des obligations dont la validité n’est subordonnée à aucune forme par la législation fédérale.
 
@@ -315,7 +310,7 @@ Le séjour dans une localité en vue d’y fréquenter les écoles, ou le fait d
 
 <sup>4</sup> Les cantons désignent un service qui peut prononcer l’expulsion immédiate du logement commun en cas de crise, et règlent la procédure.
 
-[^art_28b-1]: Introduit par le ch. I de la LF du 16 déc. 1983 (RO 1984 778 782; FF 1982 II 661). Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).Nouvelle teneur selon le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1er juillet 2007 (RO 2007 137 139; FF 2005 6437 6461).
+[^art_28b-1]: Introduit par le ch. I de la LF du 16 déc. 1983 (RO 1984 778 782; FF 1982 II 661). Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272). Nouvelle teneur selon le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1er juillet 2007 (RO 2007 137 139; FF 2005 6437 6461).
 
 ###### 3. Mesures <br>provisionnelles
 
@@ -606,7 +601,7 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 
 [^art_43a-1]: Introduit par le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
 [^art_43a-2]: RS 143.1
-[^art_43a-3]: Nouvelle teneur selon le ch. 4 de l'annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
+[^art_43a-3]: Nouvelle teneur selon le ch. 4 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
 [^art_43a-4]: RS 361
 [^art_43a-5]: RS 311.0. Actuellement «art. 365».
 [^art_43a-6]: Office fédéral de la police
@@ -1080,7 +1075,7 @@ L’acte de fondation indique les organes de celle-ci et son mode d’administra
 
 <sup>2</sup> Si la fondation, pour atteindre son but, exploite une entreprise en la forme commerciale, les dispositions du code des obligations régissant l’établissement et la publication des comptes annuels pour les sociétés anonymes sont applicables par analogie.
 
-[^art_83a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations)(RO 2005 4545; FF 2003 7425 7463). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+[^art_83a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations) (RO 2005 4545; FF 2003 7425 7463). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 [^art_83a-2]: RS 220
 
 ###### III. Organe de révision
@@ -9979,6 +9974,11 @@ Est nulle toute clause qui autoriserait le créancier à s’approprier le gage 
 <sup>1</sup> L’engagement des titres au porteur s’opère par leur seule remise au créancier gagiste.
 
 <sup>2</sup> L’engagement d’autres papiers-valeurs ne peut avoir lieu que par la remise du titre muni d’un endossement ou d’une cession.
+
+<sup>3</sup> L’engagement des titres intermédiés est régi exclusivement par la loi du 3 octobre 2008 sur les titres intermédiés[^art_901-1].[^art_901-2]
+
+[^art_901-1]: RS 957.1
+[^art_901-2]: Introduit par le ch. 1 de l’annexe à la loi du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RS 957.1).
 
 ###### III. Titres <br>représentatifs de <br>marchandises et warrants
 
