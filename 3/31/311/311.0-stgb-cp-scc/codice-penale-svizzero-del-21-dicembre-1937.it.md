@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20090401/it"
-version_date: "2009-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20100101/it"
+version_date: "2010-01-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 1° aprile 2009)
+del 21 dicembre 1937 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -611,9 +611,9 @@ Se l’autore è stato così duramente colpito dalle conseguenze dirette del suo
 
 ### 3. Sospensione del procedimen-
 
-#### to. Coniuge o partner registrato quale vittima[^to_coniuge_o_partner_registrato_quale_vi-1]
+#### to. Coniuge, partner registrato o partner convivente quale vittima [^to_coniuge_partner_registrato_o_partner_-1]
 
-[^to_coniuge_o_partner_registrato_quale_vi-1]: Nuovo testo giusta l’art. 37 n. 1 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1°gen. 2007 (RS 211.231). 
+[^to_coniuge_partner_registrato_o_partner_-1]: Nuovo testo giusta l’art. 37 n. 1 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1°gen. 2007 (RS 211.231). 
 
 ##### Art. 55a[^art_55a-1]
 
@@ -656,7 +656,7 @@ Se l’autore è stato così duramente colpito dalle conseguenze dirette del suo
 
 <sup>4</sup> Se l’autore ha commesso un reato ai sensi dell’articolo 64 capoverso 1, la perizia dev’essere effettuata da un esperto che non abbia né curato né assistito in altro modo l’autore.
 
-<sup>4bis</sup> Se entra in linea di conto l’internamento a vita di cui all’articolo 64 capoverso 1<sup>bis</sup>, il giudice, per ordinarlo, si fonda sulle perizie di almeno due periti esperti e reciprocamente indipendenti che non hanno né curato né assistito in altro modo l’autore. [^art_56-1]
+<sup>4bis</sup> Se entra in linea di conto l’internamento a vita di cui all’articolo 64 capoverso 1<sup>bis</sup>, il giudice, per ordinarlo, si fonda sulle perizie di almeno due periti esperti e reciprocamente indipendenti che non hanno né curato né assistito in altro modo l’autore.[^art_56-1]
 
 <sup>5</sup> Di regola il giudice ordina una misura soltanto se è disponibile un’istituzione adeguata.
 
@@ -1594,7 +1594,7 @@ Chiunque, per motivi onorevoli, segnatamente per pietà, cagiona la morte di una
 
 ##### Art. 115
 
-Chiunque per motivi egoistici istiga alcuno al suicidio o gli presta aiuto è punito, se il suicidio è stato consumato o tentato, una pena detentiva sino a cinque anni o con una pena pecuniaria[^art_115-1].
+Chiunque per motivi egoistici istiga alcuno al suicidio o gli presta aiuto è punito, se il suicidio è stato consumato o tentato, con una pena detentiva sino a cinque anni o con una pena pecuniaria[^art_115-1].
 
 [^art_115-1]: Nuova espr. giusta il n. II 1 cpv. 3 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). Di detta modifica é stato tenuto conto in tutto il presente Libro. 
 
@@ -1718,7 +1718,7 @@ se egli è il partner eterosessuale o omosessuale della vittima, a condizione ch
 
 <sup>2</sup> Se la lesione è grave, il colpevole è perseguito d’ufficio.
 
-[^art_125-1]: Nuova espr. giusta il n. II 1 cpv. 2 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). Di detta modifica é stato tenuto conto in tutto il presente Libro 
+[^art_125-1]: Nuova espr. giusta il n. II 1 cpv. 2 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). Di detta modifica é stato tenuto conto in tutto il presente Libro. 
 
 #### Vie di fatto
 
@@ -3661,6 +3661,8 @@ Chiunque raccoglie, riempie o modifica sistematicamente schede per un’elezione
 
 [^art_282-2]: Introdotto dall’art. 88 n. 1 della LF del 17 dic. 1976 sui diritti politici, in vigore dal 1° lug. 1978 (RS 161.1). 
 
+### Violazione del segreto del voto
+
 #### Art. 283
 
 Chiunque con manovre illecite procura di conoscere il voto dato da singoli elettori, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
@@ -3675,23 +3677,34 @@ Chiunque con manovre illecite procura di conoscere il voto dato da singoli elett
 
 #### Art. 285
 
-1.[^art_285-1] Chiunque con violenza o minaccia impedisce ad una autorità, a un membro di un’autorità o ad un funzionario di compiere un atto che entra nelle loro attribuzioni, oppure li costringe ad un tale atto o mentre lo adempiono commette contro di loro vie di fatto, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+1.[^art_285-1] Chiunque con violenza o minaccia impedisce a un’autorità, a un membro di un’autorità o a un funzionario di compiere un atto che entra nelle loro attribuzioni, oppure li costringe a un tale atto o mentre lo adempiono commette contro di loro vie di fatto, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+
+Sono considerati funzionari anche gli impiegati di imprese ai sensi della legge federale del 20 dicembre 1957[^art_285-2] sulle ferrovie, della legge del 20 marzo 2009[^art_285-3] sul trasporto di viaggiatori, della legge del 19 dicembre 2008[^art_285-4] sul trasporto di merci e della legge federale del 18 febbraio 1878[^art_285-5] sulla polizia delle strade ferrate.
 
 <sup>2.</sup> Se il reato è commesso da un assembramento di persone, chiunque vi partecipa è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-I compartecipi che hanno commesso atti di violenza contro le persone o le cose, sono puniti con una pena detentiva sino a tre anni o con una pena pecuniaria non inferiore a 30 aliquote giornaliere.[^art_285-2]
+I compartecipi che hanno commesso atti di violenza contro le persone o le cose, sono puniti con una pena detentiva sino a tre anni o con una pena pecuniaria non inferiore a 30 aliquote giornaliere.[^art_285-6]
 
-[^art_285-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613). 
-[^art_285-2]: Nuovo testo di parte del per. giusta il n. II 1 cpv. 16 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). 
+[^art_285-1]: Nuovo testo giusta il n. II 5 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457). 
+[^art_285-2]: RS 742.101
+[^art_285-3]: RS 745.1
+[^art_285-4]: RS 742.41
+[^art_285-5]: RS 742.147.1. Il progetto di LF sugli organi di sicurezza delle imprese di trasporti pubblici è stato respinto in votazione finale il 20 mar. 2009; rettifica della Commissione di redazione dell’AF. 
+[^art_285-6]: Nuovo testo di parte del per. giusta il n. II 1 cpv. 16 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). 
 
 ### Impedimento di atti dell’autorità
 
 #### Art. 286[^art_286-1]
 
-Chiunque impedisce ad una autorità, a un membro di un’autorità o ad un funzionario di procedere ad un atto che entra nelle loro attribuzioni, è punito con una pena pecuniaria sino a 30 aliquote giornaliere.[^art_286-2]
+Chiunque impedisce a un’autorità, a un membro di un’autorità o a un funzionario di compiere un atto che entra nelle loro attribuzioni, è punito con una pena pecuniaria sino a 30 aliquote giornaliere.
 
-[^art_286-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613). 
-[^art_286-2]: Nuovo testo di parte del per. giusta il n. II 1 cpv. 16 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). 
+Sono considerati funzionari anche gli impiegati di imprese ai sensi della legge federale del 20 dicembre 1957[^art_286-2] sulle ferrovie, della legge del 20 marzo 2009[^art_286-3] sul trasporto di viaggiatori, della legge del 19 dicembre 2008[^art_286-4] sul trasporto di merci e della legge federale del 18 febbraio 1878[^art_286-5] sulla polizia delle strade ferrate.
+
+[^art_286-1]: Nuovo testo giusta il n. II 5 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457). 
+[^art_286-2]: RS 742.101
+[^art_286-3]: RS 745.1
+[^art_286-4]: RS 742.41
+[^art_286-5]: RS 742.147.1. Il progetto di LF sugli organi di sicurezza delle imprese di trasporti pubblici è stato respinto in votazione finale il 20 mar. 2009; rettifica della Commissione di redazione dell’AF. 
 
 ### Usurpazione di funzioni
 
@@ -3963,7 +3976,9 @@ per costringere con violenza o con minaccia di violenza i funzionari dello stabi
 
 per evadere violentemente,
 
-sono puniti con una pena detentiva sino a tre anni o con una pena pecuniaria non inferiore a 30 aliquote giornaliere.[^art_311-1] 2.  I compartecipi, che hanno commesso atti di violenza contro le persone o le cose, sono puniti con una pena detentiva sino a cinque anni o con una pena pecuniaria non inferiore a 90 aliquote giornaliere.[^art_311-2]
+sono puniti con una pena detentiva sino a tre anni o con una pena pecuniaria non inferiore a 30 aliquote giornaliere.[^art_311-1]
+
+2\.  I compartecipi, che hanno commesso atti di violenza contro le persone o le cose, sono puniti con una pena detentiva sino a cinque anni o con una pena pecuniaria non inferiore a 90 aliquote giornaliere.[^art_311-2]
 
 [^art_311-1]: Nuovo testo di parte del per. giusta il n. II 1 cpv. 16 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). 
 [^art_311-2]: Nuovo testo di parte del per. giusta il n. II 1 cpv. 16 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). 
@@ -3999,7 +4014,9 @@ I membri di un’autorità o i funzionari che, al fine di procurare a sè o ad a
 
 #### Art. 317[^art_317-1]
 
-<sup>1.</sup> I funzionari o i pubblici ufficiali che intenzionalmente formano un atto falso od alterano un atto vero, oppure abusano dell’altrui firma autentica o dell’altrui segno a mano autentico per formare un atto suppositizio, i funzionari o i pubblici ufficiali che intenzionalmente in un documento attestano in modo contrario alla verità un fatto d’importanza giuridica, in ispecie autenticano una firma falsa o una copia non conforme all’originale,
+<sup>1.</sup> I funzionari o i pubblici ufficiali che intenzionalmente formano un atto falso od alterano un atto vero, oppure abusano dell’altrui firma autentica o dell’altrui segno a mano autentico per formare un atto suppositizio,
+
+i funzionari o i pubblici ufficiali che intenzionalmente in un documento attestano in modo contrario alla verità un fatto d’importanza giuridica, in ispecie autenticano una firma falsa o una copia non conforme all’originale,
 
 sono puniti con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 
@@ -4009,7 +4026,7 @@ sono puniti con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 
 ### Atti non punibili
 
-#### Art. 317<sup>bis 256</sup>
+#### Art. 317<sup>bis 263</sup>
 
 <sup>1</sup> Non è punibile giusta gli articoli 251, 252, 255 e 317 colui che, con l’approvazione del giudice, allestisce, altera o utilizza, nel quadro di un’inchiesta mascherata, documenti atti a costituire o conservare la sua identità fittizia.
 
@@ -4019,9 +4036,7 @@ sono puniti con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 
 #### Art. 318
 
-<sup>1.</sup> I medici, i dentisti, i veterinari e le levatrici che intenzionalmente rilasciano un certificato contrario alla verità, il quale sia destinato ad essere prodotto all’autorità od a conseguire un indebito profitto o sia atto a ledere importanti e legittimi interessi di terzi, sono puniti con una pena detentiva sino a tre anni o con una pena pecuniaria.
-
-Se il colpevole aveva per tale atto domandato, accettato o si era fatto promettere una ricompensa speciale, la pena è una pena detentiva sino a tre anni o una pena pecuniaria.
+<sup>1.</sup> I medici, i dentisti, i veterinari e le levatrici che intenzionalmente rilasciano un certificato contrario alla verità, il quale sia destinato ad essere prodotto all’autorità od a conseguire un indebito profitto o sia atto a ledere importanti e legittimi interessi di terzi, sono puniti con una pena detentiva sino a tre anni o con una pena pecuniaria. Se il colpevole aveva per tale atto domandato, accettato o si era fatto promettere una ricompensa speciale, la pena è una pena detentiva sino a tre anni o una pena pecuniaria.
 
 <sup>2.</sup> La pena è della multa se il colpevole ha agito per negligenza.
 
@@ -4035,7 +4050,9 @@ Il funzionario che presta aiuto alla evasione di un arrestato, di un detenuto o 
 
 #### Art. 320
 
-<sup>1.</sup> Chiunque rivela un segreto, che gli è confidato nella sua qualità di membro di una autorità o di funzionario o di cui ha notizia per la sua carica o funzione, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. La rivelazione del segreto è punibile anche dopo la cessazione della carica o della funzione.
+<sup>1.</sup> Chiunque rivela un segreto, che gli è confidato nella sua qualità di membro di una autorità o di funzionario o di cui ha notizia per la sua carica o funzione, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+
+La rivelazione del segreto è punibile anche dopo la cessazione della carica o della funzione.
 
 <sup>2.</sup> La rivelazione fatta col consenso scritto dell’autorità superiore non è punibile.
 
@@ -4111,15 +4128,15 @@ La rivelazione del segreto è punibile anche dopo la cessazione dell’esercizio
 
 ### Mancata opposizione a una pubblicazione punibile
 
-#### Art. 322<sup>bis 263</sup>
+#### Art. 322<sup>bis 270</sup>
 
 Chiunque, in quanto responsabile giusta l’articolo 28 capoversi 2 e 3[^art_322-4], intenzionalmente non impedisce una pubblicazione con la quale è commesso un reato è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. Se ha agito per negligenza, la pena è la multa.
 
 [^art_322-4]: Nuova testo di parte del per. giusta il n. II 2 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). 
 
-## Titolo diciannovesimo:[^titolo_diciannovesimo_265-1]
+## Titolo diciannovesimo:[^titolo_diciannovesimo_272-1]
 
-[^titolo_diciannovesimo_265-1]: Introdotto dal n. I 1 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121 1125; FF 1999 4721). 
+[^titolo_diciannovesimo_272-1]: Introdotto dal n. I 1 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121 1125; FF 1999 4721). 
 
 ## Della corruzione
 
@@ -4176,9 +4193,9 @@ chiunque in qualità di membro di un’autorità giudiziaria o di un’altra aut
 
 [^art_322-7]: Abrogato dal n. II 2 della LF del 13 dic. 2002, con effetto dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). 
 
-## Titolo ventesimo:[^titolo_ventesimo_269-1]
+## Titolo ventesimo:[^titolo_ventesimo_276-1]
 
-[^titolo_ventesimo_269-1]: Originariamente tit. diciannovesimo.
+[^titolo_ventesimo_276-1]: Originariamente tit. diciannovesimo.
 
 ## Delle contravvenzioni a disposizioni del diritto federale
 
@@ -4206,8 +4223,7 @@ Sono puniti con la multa:
 Sono puniti con la multa:
 
 - 1. la persona adulta che, essendo convissuta col fallito, morto o latitante, non indica all’ufficio dei fallimenti tutti i beni del debitore e non li mette a disposizione di esso (art. 222 cpv. 2 LEF[^art_324-2]);
-- 2. chi non notifica i suoi debiti verso il fallito entro il termine per le notificazioni (art. 232 cpv. 2 n. 3 LEF);
-- 3. chi non mette a disposizione dell’ufficio dei fallimenti, entro il termine per le notificazioni, gli oggetti del fallito che egli detiene a titolo di pegno o per altro titolo (art. 232 cpv. 2 n. 4 LEF);
+- 2. chi non notifica i suoi debiti verso il fallito entro il termine per le notificazioni (art. 232 cpv. 2 n. 3 LEF); 3. chi non mette a disposizione dell’ufficio dei fallimenti, entro il termine per le notificazioni, gli oggetti del fallito che egli detiene a titolo di pegno o per altro titolo (art. 232 cpv. 2 n. 4 LEF);
 - 4. chi, scaduto il termine di realizzazione, non consegna ai liquidatori oggetti del fallito che detiene a titolo di creditore pignoratizio (art. 324 cpv. 2 LEF);
 - 5. il terzo che non ottempera al dovere di informare e di mettere a disposizione giusta gli articoli 57a capoverso 1, 91 capoverso 4, 163 capoverso 2, 222 capoverso 4 e 345 capoverso 1[^art_324-3] della legge federale sulla esecuzione e sul fallimento.
 
@@ -4227,11 +4243,13 @@ chiunque intenzionalmente o per negligenza non ottempera all’obbligo imposto d
 
 ### Infrazioni alle disposizioni sulla protezione dei conduttori di locali d’abitazione e commerciali
 
-#### Art. 325<sup>bis 277</sup>
+#### Art. 325<sup>bis 284</sup>
 
 Chiunque, minacciando svantaggi, segnatamente lo scioglimento successivo del rapporto di locazione, impedisce o tenta di impedire il conduttore a contestare pigioni od altre pretese del locatore,
 
-chiunque dà la disdetta al conduttore poiché questi tutela o intende tutelare i diritti spettantigli in virtù del Codice delle obbligazioni[^art_325-1], chiunque impone o tenta di imporre illecitamente pigioni o altre pretese dopo il fallimento di un esperimento di conciliazione o dopo una decisione giudiziale,
+chiunque dà la disdetta al conduttore poiché questi tutela o intende tutelare i diritti spettantigli in virtù del Codice delle obbligazioni[^art_325-1],
+
+chiunque impone o tenta di imporre illecitamente pigioni o altre pretese dopo il fallimento di un esperimento di conciliazione o dopo una decisione giudiziale,
 
 è punito, a querela del conduttore, con la multa.
 
@@ -4249,7 +4267,7 @@ chiunque dà la disdetta al conduttore poiché questi tutela o intende tutelare 
 
 ### 2. Nel caso dell’articolo 325bis
 
-#### Art. 326<sup>bis 281</sup>
+#### Art. 326<sup>bis 288</sup>
 
 <sup>1</sup> Se una delle infrazioni previste nell’articolo 325<sup>bis</sup> è commessa nella gestione degli affari di una persona giuridica, di una società in nome collettivo o in accomandita o di una ditta individuale[^art_326-2], o altrimenti nell’esercizio di incombenze d’affari o di servizio per terze persone, le disposizioni penali si applicano alle persone fisiche che l’hanno commessa.
 
@@ -4340,9 +4358,9 @@ Chiunque non dà l’avviso prescritto dall’articolo 720 capoverso 2, 720a e 7
 [^art_332-1]: Nuovo testo giusta il n. III della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463 466; FF 2002 3734 5207). 
 [^art_332-2]: RS 210
 
-## Libro terzo:[^libro_terzo_293-1]
+## Libro terzo:[^libro_terzo_300-1]
 
-[^libro_terzo_293-1]: Nuovo testo giusta il n. III della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). 
+[^libro_terzo_300-1]: Nuovo testo giusta il n. III della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3535; FF 1999 1669). 
 
 ## Dell’attuazione e dell’applicazione del Codice penale Titolo primo: Della relazione del presente Codice con altre leggi della Confederazione e con le leggi dei Cantoni 
 
@@ -4364,8 +4382,9 @@ Chiunque non dà l’avviso prescritto dall’articolo 720 capoverso 2, 720a e 7
 
 <sup>5</sup> Se un’altra legge federale commina la multa per un crimine o un delitto, è applicabile l’articolo 34. Le norme di commisurazione deroganti all’articolo 34 non sono applicabili. È fatto salvo l’articolo 8 della legge federale del 22 marzo 1974 sul diritto penale amministrativo. Se è inferiore a 1 080 000 franchi, l’importo massimo della multa comminata decade. Se è comminata una multa di almeno 1 080 000 franchi, tale importo minimo è mantenuto. In questo caso, il numero massimo delle aliquote giornaliere risulta dall’importo massimo della multa diviso per 3000.
 
-<sup>6</sup> Nelle altre leggi federali, fintanto che non siano formalmente adeguate al nuovo diritto, vale quanto segue: a. i termini di prescrizione dell’azione penale per i crimini e i delitti sono aumentati della metà e quelli per le contravvenzioni aumentati del doppio;
+<sup>6</sup> Nelle altre leggi federali, fintanto che non siano formalmente adeguate al nuovo diritto, vale quanto segue:
 
+- a. i termini di prescrizione dell’azione penale per i crimini e i delitti sono aumentati della metà e quelli per le contravvenzioni aumentati del doppio;
 - b. i termini di prescrizione dell’azione penale per le contravvenzioni, se superiori a un anno, sono raddoppiati;
 - c. le norme sull’interruzione e la sospensione della prescrizione dell’azione penale sono abrogate. È fatto salvo l’articolo 11 capoverso 3 della legge federale del 22 marzo 1974 sul diritto penale amministrativo;
 - d. l’azione penale non si prescrive più se prima della scadenza del termine di prescrizione è pronunciata una sentenza in prima istanza;
@@ -4400,15 +4419,14 @@ Se in una disposizione di diritto penale è fatto riferimento a norme modificate
 
 <sup>1.</sup> Sono sottoposti alla giurisdizione federale:
 
-- a. i reati previsti nei titoli primo e quarto e negli art. 140, 156, 189 e 190, in quanto diretti contro persone protette in virtù del diritto internazionale, contro membri dell’Assemblea federale, contro il procuratore generale della Confederazione o contro il suo sostituto;
-- b.  i reati previsti negli articoli 137–141, 144, 160 e 172<sup>ter</sup>, in quanto concernano locali, archivi e documenti di missioni diplomatiche e posti consolari;
+- a. i reati previsti nei titoli primo e quarto e negli art. 140, 156, 189 e 190, in quanto diretti contro persone protette in virtù del diritto internazionale, contro magistrati federali, contro membri dell’Assemblea federale, contro il procuratore generale della Confederazione o contro il suo sostituto;
+- b. i reati previsti negli articoli 137–141, 144, 160 e 172<sup>ter</sup>, in quanto concernano locali, archivi e documenti di missioni diplomatiche e posti consolari;
 - c. la presa d’ostaggio giusta l’articolo 185, se la coazione è diretta contro autorità federali o estere;
 - d.[^art_336-1] i crimini e i delitti previsti negli articoli 224–226<sup>ter</sup>;
 - e. i crimini e i delitti previsti nel titolo decimo e concernenti le monete, la cartamoneta o i biglietti di banca, come pure i valori di bollo ufficiali, le altre marche ufficiali della Confederazione e i pesi e le misure;
 - f. i crimini e i delitti previsti nel titolo undecimo, in quanto si tratti di documenti federali, eccettuate le licenze di condurre e i giustificativi del traffico dei pagamenti postali;
 - g. i reati previsti nell’articolo 260<sup>bis</sup> e nei titoli tredicesimo a quindicesimo e diciassettesimo, in quanto diretti contro la Confederazione o le sue autorità, contro la volontà popolare in elezioni, votazioni e domande di referendum o d’iniziativa federali o contro l’autorità o la giustizia federali; inoltre i crimini e i delitti previsti nel titolo sedicesimo e i reati commessi da un membro di un’autorità federale o da un funzionario federale, o diretti contro la Confederazione, previsti nei titoli diciottesimo e diciannovesimo; infine le contravvenzioni previste negli articoli 329–331;
-- h. i crimini e i delitti politici che sono causa o conseguenza di torbidi tali da rendere necessario un intervento federale arma-
-- to.
+- h. i crimini e i delitti politici che sono causa o conseguenza di torbidi tali da rendere necessario un intervento federale armato.
 
 <sup>2</sup> Sono inoltre sottoposti alla giurisdizione federale i reati previsti nel titolo dodicesimo<sup>bis</sup>.
 
@@ -4622,15 +4640,20 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 
 ##### Art. 355a [^art_355a-1]
 
-<sup>1</sup> L’Ufficio federale di polizia (fedpol) e il Servizio di analisi e prevenzione (SAP) possono trasmettere all’Ufficio europeo di polizia (Europol) dati personali, inclusi quelli degni di particolare protezione e profili della personalità.[^art_355a-2]
+<sup>1</sup> L’Ufficio federale di polizia (fedpol) e il Servizio delle attività
+
+| informative | della | Confederazione | (SIC) | possono | trasmettere |
+|---|---|---|---|---|---|
+
+all’Ufficio europeo di polizia (Europol) dati personali, inclusi quelli degni di particolare protezione e profili della personalità.[^art_355a-2]
 
 <sup>2</sup> La trasmissione di questi dati sottostà segnatamente alle condizioni indicate negli articoli 3 e 10–13 dell’Accordo del 24 settembre 2004[^art_355a-3] tra la Confederazione Svizzera e l’Ufficio europeo di polizia.
 
 <sup>3</sup> Contemporaneamente alla trasmissione dei dati, l’Ufficio federale di polizia informa Europol sullo scopo a cui i dati sono destinati, come pure su tutte le altre restrizioni concernenti il loro trattamento cui esso stesso sottostà in conformità della legislazione federale o cantonale.
 
 [^art_355a-1]: Introdotto dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero l’Acc. tra la Confederazione Svizzera e l’Ufficio europeo di polizia, in vigore dal 1° apr. 2006 (RU 2006 1017 1018; FF 2005 859). 
-[^art_355a-2]: Nuovo testo giusta il n. I 3 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). 
-[^art_355a-3]: RS 0.360.268.2
+[^art_355a-2]: Nuovo testo giusta il n. I 3 dell'O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921). 
+[^art_355a-3]: RS 0.362.2
 
 ##### Estensione del mandato
 
@@ -4639,7 +4662,7 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 Il Consiglio federale è autorizzato a convenire con Europol modifiche del campo d’applicazione del mandato nell’ambito dell’articolo 3 paragrafo 3 dell’Accordo del 24 settembre 2004[^art_355b-2] tra la Confederazione Svizzera e l’Ufficio europeo di polizia.
 
 [^art_355b-1]: Introdotto dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero l’Acc. tra la Confederazione Svizzera e l’Ufficio europeo di polizia, in vigore dal 1° apr. 2006 (RU 2006 1017 1018; FF 2005 859). 
-[^art_355b-2]: RS 0.360.268.2
+[^art_355b-2]: RS 0.362.2
 
 #### f. Cooperazione nell’ambito degli accordi
 
@@ -4648,7 +4671,7 @@ Il Consiglio federale è autorizzato a convenire con Europol modifiche del campo
 Gli organi di polizia federali e cantonali eseguono le disposizioni contenute negli accordi di associazione alla normativa di Schengen[^art_355c-2] attenendosi alla legislazione nazionale.
 
 [^art_355c-1]: Introdotto dall’art. 3 n. 4 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, in vigore dal 1° giu. 2008 (RS 362). 
-[^art_355c-2]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.360.268.1); Acc. del 20 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca riguardante la costituzione di diritti e di doveri tra i due Stati in vista della cooperazione Schengen (RS 0.360.314.1); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.360.598.1). 
+[^art_355c-2]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.31); Acc. del 20 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca riguardante la costituzione di diritti e di doveri tra i due Stati in vista della cooperazione Schengen (RS 0.362.33); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.362.32). 
 
 ##### Art. 355d[^art_355d-1]
 
@@ -4771,8 +4794,11 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - i. esecuzione della protezione consolare;
 - j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_365-4] sulla statistica federale;
 - k. pronuncia o revoca di misure tutorie o di misure di privazione della libertà a fini assistenziali;
-- l.[^art_365-5] esclusione dal servizio civile ai sensi della legge del 6 ottobre 1995[^art_365-6] sul servizio civile;
-- m.[^art_365-7] valutazione dell’idoneità a determinati impieghi ai sensi della legge del 6 ottobre 1995 sul servizio civile.
+- l.[^art_365-5] esclusione dal servizio civile ai sensi della legge del 6 ottobre 1995[^art_365-6] sul servizio civile; m.[^art_365-7] valutazione dell’idoneità a determinati impieghi ai sensi della legge del 6 ottobre 1995 sul servizio civile;
+- n.[^art_365-8] esame di una decisione di non reclutamento o di un’ammissione al reclutamento, di un’esclusione dall’esercito o di una riammissione nell’esercito oppure di una degradazione ai sensi della legge militare del 3 febbraio 1995[^art_365-9] (LM);
+- o.[^art_365-10] esame dell’idoneità a una promozione o a una nomina ai sensi della LM;
+- p.[^art_365-11] esame dei motivi d’impedimento per la cessione dell’arma personale ai sensi della LM;
+- q.[^art_365-12] esame di un’esclusione dal servizio di protezione civile ai sensi della legge federale del 4 ottobre 2002[^art_365-13] sulla protezione della popolazione e sulla protezione civile.
 
 [^art_365-1]: [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197  all. n. 3 3459 all. n. 1 4745 all. n. 1, 
 [^art_365-2]: RS 142.31
@@ -4781,6 +4807,12 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 [^art_365-5]: Introdotta dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093 1100; FF 2008 2255). 
 [^art_365-6]: RS 824.0
 [^art_365-7]: Introdotta dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093 1100; FF 2008 2255). 
+[^art_365-8]: Introdotta dal n. 1 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RS 510.91). 
+[^art_365-9]: RS 510.10
+[^art_365-10]: Introdotta dal n. 1 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RS 510.91). 
+[^art_365-11]: Introdotta dal n. 1 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RS 510.91). 
+[^art_365-12]: Introdotta dal n. 1 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RS 510.91). 
+[^art_365-13]: RS 520.1
 
 ### Contenuto
 
@@ -4818,8 +4850,9 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - d. autorità preposte all’esecuzione penale;
 - e. servizi di coordinamento cantonali.
 
-<sup>2</sup> Le autorità seguenti possono, mediante procedura di richiamo, accedere ai dati personali concernenti le condanne (art. 366 cpv. 2): a. autorità di cui al capoverso 1;
+<sup>2</sup> Le autorità seguenti possono, mediante procedura di richiamo, accedere ai dati personali concernenti le condanne (art. 366 cpv. 2):
 
+- a. autorità di cui al capoverso 1;
 - b. Ministero pubblico della Confederazione;
 - c. Ufficio federale di polizia nell’ambito di indagini della polizia giudiziaria;
 - d. Gruppo del personale dell’esercito;
@@ -4827,14 +4860,24 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - f. …[^art_367-2]
 - g. autorità cantonali di polizia degli stranieri;
 - h. autorità cantonali competenti in materia di circolazione stradale;
-- i. autorità federali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997[^art_367-3] sulle misure per la salvaguardia della sicurezza interna;
-- j.[^art_367-4] organo d’esecuzione del servizio civile.
+- i. autorità federali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997[^art_367-3] sulle misure per la salvaguardia della sicurezza interna; j.[^art_367-4] organo d’esecuzione del servizio civile;
+- k.[^art_367-5] organi cantonali competenti per le decisioni concernenti l’esclusione dal servizio di protezione civile.
 
-<sup>3</sup> Qualora il numero delle domande d’informazione lo giustifichi e previa consultazione dell’Incaricato federale della protezione dei dati e della trasparenza[^art_367-5], il Consiglio federale può estendere il diritto d’accesso di cui al capoverso 2 ad altre autorità giudiziarie e amministrative della Confederazione e dei Cantoni sino all’entrata in vigore di una base legale in senso formale.
+<sup>2bis</sup> L’organo della Confederazione competente per il casellario comunica senza indugio allo Stato maggiore di condotta dell’esercito, ai fini menzionati all’articolo 365 capoverso 2 lettere n–p:
+
+- a. le sentenze di condanna per un crimine o un delitto;
+- b. le misure privative della libertà;
+- c. le decisioni concernenti l’insuccesso del periodo di prova di persone soggette all’obbligo di leva e di militari.[^art_367-6]
+
+<sup>2ter</sup> Sono comunicate le generalità degli Svizzeri registrati secondo il capoverso 2<sup>bis</sup> che hanno compiuto i 17 anni di età. Se lo Stato maggiore di condotta dell’esercito constata che una persona di cui sono state comunicate le generalità è soggetta all’obbligo di leva o è un militare, l’organo competente per il casellario comunica anche i dati penali.[^art_367-7]
+
+<sup>2quater</sup> La comunicazione e la constatazione di cui al capoverso 2<sup>ter</sup> possono essere effettuate mediante un’interfaccia elettronica tra il PISA e il casellario.[^art_367-8]
+
+<sup>3</sup> Qualora il numero delle domande d’informazione lo giustifichi e previa consultazione dell’Incaricato federale della protezione dei dati e della trasparenza[^art_367-9], il Consiglio federale può estendere il diritto d’accesso di cui al capoverso 2 ad altre autorità giudiziarie e amministrative della Confederazione e dei Cantoni sino all’entrata in vigore di una base legale in senso formale.
 
 <sup>4</sup> I dati personali concernenti richieste di estratti del casellario giudiziale registrate in relazione a procedimenti penali pendenti possono essere trattati soltanto dalle autorità di cui al capoverso 2 lettere a–e.
 
-<sup>4bis</sup> Per adempiere il compito secondo l’articolo 365 capoverso 2 lettera m, l’autorità di cui al capoverso 2 lettera j può, previa domanda scritta e con il consenso dell’interessato, consultare i dati personali concernenti procedimenti penali pendenti.[^art_367-6]
+<sup>4bis</sup> Per adempiere il compito secondo l’articolo 365 capoverso 2 lettera m, l’autorità di cui al capoverso 2 lettera j può, previa domanda scritta e con il consenso dell’interessato, consultare i dati personali concernenti procedimenti penali pendenti.[^art_367-10]
 
 <sup>5</sup> Ogni Cantone designa un servizio di coordinamento per il trattamento dei dati nel casellario.
 
@@ -4853,8 +4896,12 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 [^art_367-2]: Abrogata dal n. I 3 dell’O del 3 nov. 2004 concernente l’adeguamento delle disposizioni legali in seguito alla fusione degli uffici federali IMES e UFR, con effetto dal 1° gen. 2005 (RU 2004 4655). 
 [^art_367-3]: RS 120
 [^art_367-4]: Introdotta dal n. II della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4843 4854; FF 2001 5451). 
-[^art_367-5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). 
-[^art_367-6]: Introdotto dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093 1100; FF 2008 2255). 
+[^art_367-5]: Introdotta dal n. 1 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RS 510.91). 
+[^art_367-6]: Introdotto dal n. 1 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RS 510.91). 
+[^art_367-7]: Introdotto dal n. 1 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RS 510.91). 
+[^art_367-8]: Introdotto dal n. 1 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RS 510.91). 
+[^art_367-9]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). 
+[^art_367-10]: Introdotto dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093 1100; FF 2008 2255). 
 
 ### Comunicazione dei fatti che devono essere iscritti
 
@@ -4877,8 +4924,9 @@ L’autorità federale competente può comunicare le iscrizioni nel casellario a
 
 <sup>3</sup> Le sentenze che contengono come pena principale una pena detentiva con la condizionale, una pena pecuniaria, un lavoro di pubblica utilità o una multa sono eliminate d’ufficio dopo dieci anni.
 
-<sup>4</sup> Le condanne a una pena cumulata con una misura stazionaria o a una misura stazionaria soltanto sono eliminate d’ufficio dopo: a. quindici anni in caso di misure secondo gli articoli 59–61 e 64;
+<sup>4</sup> Le condanne a una pena cumulata con una misura stazionaria o a una misura stazionaria soltanto sono eliminate d’ufficio dopo:
 
+- a. quindici anni in caso di misure secondo gli articoli 59–61 e 64;
 - b. dieci anni in caso di collocamento in un istituto chiuso ai sensi dell’articolo 15 capoverso 2 della legge federale del 20 giugno 2003[^art_369-3] sul diritto penale minorile.[^art_369-4]
 
 <sup>4bis</sup> Le condanne unicamente a un trattamento ambulatoriale ai sensi dell’articolo 63 sono eliminate d’ufficio dopo dieci anni.[^art_369-5]
@@ -4914,7 +4962,7 @@ L’autorità federale competente può comunicare le iscrizioni nel casellario a
 
 <sup>2</sup> Non si rilasciano copie.
 
-### Estratti del casellario rilasciati a
+### Estratti del casellario rilasciati a privati
 
 #### Art. 371
 
@@ -4986,7 +5034,7 @@ Le decisioni passate in giudicato e pronunciate in applicazione del diritto pena
 
 <sup>2</sup> L’assistenza è prestata di regola dal Cantone di domicilio dell’assistito.
 
-### 5. Penitenziari e istituzioni. Obbligo dei
+### 5. Penitenziari e istituzioni. Obbligo dei Cantoni di istituirli e gestirli
 
 #### Art. 377
 
@@ -5029,14 +5077,14 @@ Le decisioni passate in giudicato e pronunciate in applicazione del diritto pena
 
 <sup>2</sup> Il condannato è tenuto a partecipare in modo adeguato alle spese di esecuzione:
 
-- a. mediante compensazione con il lavoro da lui prestato nell’ambito dell’esecuzione di pene e misure;
-- b. proporzionalmente al suo reddito e alla sua sostanza se rifiuta di eseguire il lavoro che gli è assegnato, benché questo corrisponda alle esigenze dell’articolo 81 o 90 capoverso 3; c. mediante deduzione di una quota del reddito realizzato per il tramite di un’attività nell’ambito della semiprigionia, del lavoro esterno o del lavoro e alloggio esterni.
+- a. mediante compensazione con il lavoro da lui prestato nell’ambito dell’esecuzione di pene e misure; b. proporzionalmente al suo reddito e alla sua sostanza se rifiuta di eseguire il lavoro che gli è assegnato, benché questo corrisponda alle esigenze dell’articolo 81 o 90 capoverso 3;
+- c. mediante deduzione di una quota del reddito realizzato per il tramite di un’attività nell’ambito della semiprigionia, del lavoro esterno o del lavoro e alloggio esterni.
 
 <sup>3</sup> I Cantoni emanano disposizioni dettagliate sulla partecipazione alle spese da parte dei condannati.
 
-## Titolo settimo a:[^titolo_settimo_a_353-1]
+## Titolo settimo a:[^titolo_settimo_a_370-1]
 
-[^titolo_settimo_a_353-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961 2964; FF 2006 807). 
+[^titolo_settimo_a_370-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961 2964; FF 2006 807). 
 
 ## Responsabilità in caso di soppressione dell’internamento a vita 
 
@@ -5379,7 +5427,7 @@ Autore duramente colpito Art. 54
 - 2. Disposizioni comuni Art. 55
 - 3. Sospensione del procedimento.
 
-Coniuge o partner registrato quale vittima Art. 55a
+Coniuge, partner registrato o partner convivente quale vittima Art. 55a
 
 ## Capo secondo: Delle misure Sezione 1: Delle misure terapeutiche e dell’internamento 
 
