@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20091001/it"
-version_date: "2009-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20100101/it"
+version_date: "2010-01-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° ottobre 2009)
+del 30 marzo 1911 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -4844,7 +4844,7 @@ Per licenziamento collettivo si intendono le disdette date in un’azienda dal d
 
 [^art_336c-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472 1479; FF 1984 II 494).
 [^art_336c-2]: Nuovo testo giusta il n. 3 dell’all. alla LF del 6 ott. 1995 sul servizio civile sostitutivo, in vigore dal 1° ott. 1996 (RS 824.0).
-[^art_336c-3]: Rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
+[^art_336c-3]: Rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 
 ###### b. da parte del lavoratore
 
@@ -6917,7 +6917,7 @@ Se l’assegnato rifiuta il pagamento richiestogli dall’assegnatario, gli dich
 
 <sup>3</sup> Colla dichiarazione di fallimento dell’assegnante si ritiene revocato l’assegno non ancora accettato.
 
-[^art_470-1]: Introdotto dal n. 3 dell'all alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° ott. 2009 (RS 951.7).
+[^art_470-1]: Introdotto dal n. 3 dell'all alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° ott. 2009 (RS 957.1).
 
 #### D. Assegno nelle cartevalori
 
@@ -7458,7 +7458,7 @@ Per la validità del contratto di rendita vitalizia si richiede l’atto scritto
 
 <sup>2</sup> …[^art_519-1]
 
-[^art_519-1]: Abrogato dal n. 6 dell’all. alla LF del 16 dic. 1995 (RU 1995 1227; FF 1991 III 1).
+[^art_519-1]: Abrogato dal n. 6 dell’all. alla LF del 16 dic. 1995 (RU 1995 1227 ; FF 1991 III 1).
 
 ##### IV. Rendite <br>vitalizie secondo la legge sul <br>contratto di assicurazione
 
@@ -8381,17 +8381,19 @@ Il capitale azionario non può essere inferiore a 100 000 franchi.
 
 ###### Art. 622
 
-<sup>1</sup> Le azioni sono nominative o al portatore.
+<sup>1</sup> Le azioni sono nominative o al portatore. Le azioni emesse quali titoli contabili ai sensi della legge del 3 ottobre 2008[^art_622-1] sui titoli contabili prendono la forma, dal punto di vista del diritto della società anonima, di azioni nominative o di azioni al portatore.[^art_622-2]
 
 <sup>2</sup> Possono coesistere azioni delle due specie nella proporzione determinata dallo statuto.
 
 <sup>3</sup> Lo statuto può disporre che azioni nominative dovranno o potranno essere convertite nella forma al portatore o azioni al portatore nella forma nominativa.
 
-<sup>4</sup> Il valore nominale dell’azione non può essere inferiore a 1 centesimo.[^art_622-1]
+<sup>4</sup> Il valore nominale dell’azione non può essere inferiore a 1 centesimo.[^art_622-3]
 
 <sup>5</sup> I titoli delle azioni devono essere sottoscritti da almeno un amministratore. La società può stabilire che, anche ove si tratti d’azioni emesse in gran numero, una firma almeno sia autografa.
 
-[^art_622-1]: Nuovo testo giusta il n. I della LF del 15 dic. 2000, in vigore dal 1° mag. 2001 (RU 2001 1047; FF 2000 3765 n. 2.2.1 4798).
+[^art_622-1]: RS 957.1
+[^art_622-2]: Nuovo testo giusta il n. 3 dell'all alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RS 957.1).
+[^art_622-3]: Nuovo testo giusta il n. I della LF del 15 dic. 2000, in vigore dal 1° mag. 2001 (RU 2001 1047; FF 2000 3765 n. 2.2.1 4798).
 
 ###### II. Divisione <br>e riunione
 
@@ -8457,9 +8459,12 @@ Non obbligano, se non sono contenute nello statuto, le disposizioni riguardanti:
 - 10. la limitazione del diritto di voto degli azionisti e del loro diritto di farsi rappresentare;
 - 11. i casi, non previsti dalla legge, nei quali l’assemblea generale può deliberare solo a maggioranza qualificata;
 - 12. la facoltà di delegare la gestione a singoli membri del consiglio d’amministrazione o a terzi;
-- 13. l’organizzazione e le attribuzioni dell’ufficio di revisione eccedenti l’ambito fissato dalla legge.
+- 13. l’organizzazione e le attribuzioni dell’ufficio di revisione eccedenti l’ambito fissato dalla legge;
+- 14. [^art_627-2] la possibilità di convertire in una forma diversa azioni emesse sotto una forma determinata, nonché una ripartizione delle spese risultanti, sempre che diverga dalla normativa della legge del 3 ottobre 2008[^art_627-3] sui titoli contabili.
 
 [^art_627-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
+[^art_627-2]: Introdotto dal n. 3 dell'all alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RS 957.1).
+[^art_627-3]: RS 957.1
 
 ###### 2. In particolare, conferimenti in natura, <br>assunzione di beni, vantaggi speciali
 
@@ -9473,12 +9478,13 @@ L’attivo fisso non può essere valutato con un importo superiore al prezzo d�
 
 <sup>4</sup> Le disposizioni contenute nel capoverso 2 numero 3 e nel capoverso 3 non si applicano alle società il cui scopo consiste prevalentemente nella partecipazione ad altre imprese (società holding).
 
-<sup>5</sup> Salve le disposizioni del diritto pubblico, le imprese di trasporto concessionarie non sono soggette all’obbligo di costituire la riserva.
+<sup>5</sup> …[^art_671-2]
 
-<sup>6</sup> …[^art_671-2]
+<sup>6</sup> …[^art_671-3]
 
 [^art_671-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733 784; FF 1983 II 713).
-[^art_671-2]: Abrogato dal n. II 1 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 (RS 961.01).
+[^art_671-2]: Abrogato dal n. II 2 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
+[^art_671-3]: Abrogato dal n. II 1 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 (RS 961.01).
 
 ###### 2. Riserva per azioni proprie
 
@@ -13515,6 +13521,44 @@ Con la girata e la consegna del titolo girato, se questo è trasferibile, tutti 
 
 Rimangono riservate le norme particolari riguardanti le singole specie di titoli di credito, in ispecial modo la cambiale, l’assegno bancario ed i titoli di pegno.
 
+##### G. Custodia collettiva, <br>certificato globale e diritti valori
+
+###### I. Custodia collettiva di titoli di credito
+
+###### Art. 973*a*[^art_973a-1]
+
+<sup>1</sup> Il depositario è autorizzato a custodire, senza separarli, titoli di credito fungibili di più deponenti, salvo che un deponente esiga esplicitamente che i suoi titoli siano custoditi separatamente.
+
+<sup>2</sup> Se titoli di credito fungibili sono affidati a un depositario in custodia collettiva, con la fornitura al depositario il deponente diventa comproprietario per quote dei titoli di credito della stessa categoria appartenenti al portafoglio custodito collettivamente. Per stabilire la quota è determinante il valore nominale o, nel caso dei titoli di credito senza valore nominale, il loro numero.
+
+<sup>3</sup> Il deponente ha diritto, in ogni momento e indipendentemente dalla partecipazione o dal consenso degli altri deponenti, a farsi consegnare, nella misura della sua quota, titoli di credito appartenenti al portafoglio custodito collettivamente.
+
+[^art_973a-1]: Introdotto dal n. 3 dell'all alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RS 957.1).
+
+###### II. Certificato globale
+
+###### Art. 973*b*[^art_973b-1]
+
+<sup>1</sup> Il debitore può emettere certificati globali o sostituire con un certificato globale più titoli di credito fungibili affidati a un solo depositario, sempre che le condizioni d’emissione o gli statuti societari lo prevedano o i deponenti abbiano dato il loro consenso.
+
+<sup>2</sup> Il certificato globale è un titolo di credito della stessa categoria dei singoli diritti che esso rappresenta. Esso è comproprietà dei deponenti partecipanti, proporzionalmente alla loro partecipazione. Alla posizione giuridica e ai diritti dei comproprietari del certificato globale si applica per analogia l’articolo 973*a* capoverso 2.
+
+[^art_973b-1]: Introdotto dal n. 3 dell'all alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RS 957.1).
+
+###### III. Diritti valori
+
+###### Art. 973*c*[^art_973c-1]
+
+<sup>1</sup> Il debitore può emettere diritti con la stessa funzione di titoli di credito (diritti valori) o sostituire con diritti valori titoli di credito o certificati globali fungibili affidati a un solo depositario, sempre che le condizioni d’emissione o gli statuti societari lo prevedano o i deponenti abbiano dato il loro consenso.
+
+<sup>2</sup> Il debitore tiene un registro dei diritti valori che ha emesso, nel quale iscrive il numero e il taglio dei diritti valori emessi, nonché i creditori. Il registro non è pubblico.
+
+<sup>3</sup> I diritti valori sono costituiti con l’iscrizione nel registro e sono effettivi soltanto in conformità di tale iscrizione.
+
+<sup>4</sup> Il trasferimento di diritti valori necessita di una dichiarazione scritta di cessione. La loro costituzione in pegno sottostà alle disposizioni concernenti il diritto di pegno sui crediti.
+
+[^art_973c-1]: Introdotto dal n. 3 dell'all alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RS 957.1).
+
 #### Capo secondo: Dei titoli nominativi
 
 ##### A. Nozione
@@ -14082,7 +14126,7 @@ Il portatore può esercitare il regresso contro i giranti, il traente e gli altr
 - 2. in caso di fallimento del trattario, abbia o non abbia accettato; di cessazione dei pagamenti, ancorché non constatata con sentenza; di esecuzione infruttuosa sui suoi beni;
 - 3. in caso di fallimento del traente di una cambiale non accettabile.
 
-[^art_1033-1]: Nel testo tedesco, questo articolo ha due capoversi. Il contenuto del secondo abbraccia il disposto incominciante con la locuzione «anche prima della scadenza …».
+[^art_1033-1]: Nel testo tedesco, questo art. ha due capoversi. Il contenuto del secondo abbraccia il disposto incominciante con la locuzione «anche prima della scadenza…».
 
 ###### 2. Protesto
 

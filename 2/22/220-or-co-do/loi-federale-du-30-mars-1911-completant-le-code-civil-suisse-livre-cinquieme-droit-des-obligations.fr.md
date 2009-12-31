@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20091001/fr"
-version_date: "2009-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20100101/fr"
+version_date: "2010-01-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er octobre 2009)
+du 30 mars 1911 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -3542,7 +3542,7 @@ Les cantons désignent les autorités compétentes et règlent la procédure.
 
 ###### Art. 274*b*
 
-##### D. Tribunal <br>arbitral
+##### D. Tribunal arbitral
 
 ###### Art. 274*c*
 
@@ -4628,7 +4628,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 [^art_332a-1]: Abrogé par le ch. II 1 de l’annexe à la loi du 5 oct. 2001 sur les designs (RS 232.12).
 
-###### F. Transfert des rapports de travail
+###### F. Transfert des rapports de <br>travail
 
 ###### 1. Effets
 
@@ -8113,7 +8113,7 @@ Après la fin de la liquidation, les liquidateurs requièrent la radiation de la
 
 ###### Art. 591
 
-<sup>1</sup> Les actions qu’un créancier de la société peut faire valoir contre un associé en raison de dettes sociales se prescrivent par cinq ans dès la publication de sa sortie ou de la dissolution de la société dans la *Feuille**officielle suisse du commerce,* à moins que la créance ne soit, de par sa nature, soumise à une prescription plus courte.
+<sup>1</sup> Les actions qu’un créancier de la société peut faire valoir contre un associé en raison de dettes sociales se prescrivent par cinq ans dès la publication de sa sortie ou de la dissolution de la société dans la *Feuille officielle suisse du commerce,* à moins que la créance ne soit, de par sa nature, soumise à une prescription plus courte.
 
 <sup>2</sup> Si la créance n’est devenue exigible que postérieurement à la publication, le délai court dès l’exigibilité.
 
@@ -8380,18 +8380,20 @@ Le capital-actions ne peut être inférieur à 100 000 francs.
 
 ###### Art. 622
 
-<sup>1</sup> Les actions sont nominatives ou au porteur.
+<sup>1</sup> Les actions sont nominatives ou au porteur. De même, les actions émises sous forme de titres intermédiés au sens de la loi du 3 octobre 2008 sur les titres intermédiés[^art_622-1] sont nominatives ou au porteur.[^art_622-2]
 
 <sup>2</sup> Des actions de ces deux espèces peuvent exister les unes à côté des autres, dans la proportion fixée par les statuts.
 
 <sup>3</sup> Ils peuvent prévoir que des actions nominatives devront ou pourront être converties en actions au porteur, ou des actions au porteur en actions nominatives.
 
-<sup>4</sup> La valeur nominale de l’action ne peut être inférieure à 1 centime.[^art_622-1]
+<sup>4</sup> La valeur nominale de l’action ne peut être inférieure à 1 centime.[^art_622-3]
 
-<sup>5</sup> Les titres sont signés par un membre du conseil d’administration[^art_622-2] au moins. La société peut décider que même les actions émises en grand nombre doivent porter au moins une signature manuscrite.
+<sup>5</sup> Les titres sont signés par un membre du conseil d’administration[^art_622-4] au moins. La société peut décider que même les actions émises en grand nombre doivent porter au moins une signature manuscrite.
 
-[^art_622-1]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er mai 2001 (RO 2001 1047; FF 2000 3995 ch. 2.2.1 5091).
-[^art_622-2]: Nouveau terme selon le ch. II 4 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757). II a été tenu compte de cette modification dans tout le présent texte.
+[^art_622-1]: RS 957.1
+[^art_622-2]: Nouvelle teneur selon le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RS 957.1).
+[^art_622-3]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er mai 2001 (RO 2001 1047; FF 2000 3995 ch. 2.2.1 5091).
+[^art_622-4]: Nouveau terme selon le ch. II 4 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757). II a été tenu compte de cette modification dans tout le présent texte.
 
 ###### II. Division <br>et réunion
 
@@ -8457,9 +8459,12 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 - 10. les restrictions du droit de vote des actionnaires et de leur droit de se faire représenter;
 - 11. les cas non prévus par la loi dans lesquels l’assemblée générale ne peut statuer qu’à une majorité qualifiée;
 - 12. la faculté de déléguer la gestion à un ou plusieurs administrateurs ou à des tiers;
-- 13. l’organisation et les attributions de l’organe de révision, si ces dispositions vont au-delà des termes de la loi.
+- 13. l’organisation et les attributions de l’organe de révision, si ces dispositions vont au-delà des termes de la loi;
+- 14. [^art_627-2] la possibilité de convertir en une autre forme les actions émises sous une certaine forme ainsi que la répartition des frais qui résultent de cette conversion dans la mesure où ces règles dérogent à la loi du 3 octobre 2008 sur les titres intermédiés[^art_627-3].
 
 [^art_627-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^art_627-2]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RS 957.1).
+[^art_627-3]: RS 957.1
 
 ###### 2. Dispositions particulières <br>relatives aux <br>apports en nature, aux reprises de biens et aux avantages <br>particuliers
 
@@ -9471,12 +9476,13 @@ L’actif immobilisé peut être évalué au plus à son prix d’acquisition ou
 
 <sup>4</sup> Les dispositions de l’al. 2, ch. 3, et al. 3, ne sont pas applicables aux sociétés dont le but principal est de prendre des participations dans d’autres entreprises (sociétés holding).
 
-<sup>5</sup> Sous réserve des dispositions de droit public, les entreprises de transport concessionnaires ne sont pas tenues de constituer cette réserve.
+<sup>5</sup> …[^art_671-2]
 
-<sup>6</sup> …[^art_671-2]
+<sup>6</sup> …[^art_671-3]
 
 [^art_671-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-[^art_671-2]: Abrogé par le ch. II 1 de l’annexe à la loi du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RS 961.01).
+[^art_671-2]: Abrogé par le ch. II 2 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+[^art_671-3]: Abrogé par le ch. II 1 de l’annexe à la loi du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RS 961.01).
 
 ###### 2. Réserve pour actions propres
 
@@ -13523,6 +13529,44 @@ Les droits de l’endosseur sont, pour tous les papiers-valeurs transmissibles, 
 
 Demeurent réservées les règles spéciales concernant les divers papiers-valeurs, notamment les effets de change, les chèques et les titres de gage.
 
+##### G. Dépôt collectif, certificat global et droits-valeurs
+
+###### I. Dépôt collectif <br>de papiers-valeurs
+
+###### Art. 973*a*[^art_973a-1]
+
+<sup>1</sup> Le dépositaire est autorisé à conserver ensemble les papiers-valeurs fongibles de plusieurs déposants à moins qu’un déposant n’exige expressément la conservation séparée de ses titres.
+
+<sup>2</sup> Lorsqu’un déposant remet à un dépositaire des papiers-valeurs fongibles pour être conservés en dépôt collectif, il acquiert une part de copropriété sur l’ensemble des titres du même genre ainsi conservés. Sa quote-part est proportionnelle à la valeur nominale ou, à défaut, au nombre des titres déposés.
+
+<sup>3</sup> Le déposant peut, sans le concours ni le consentement des autres déposants, exiger en tout temps la remise de papiers-valeurs à charge du dépôt collectif à hauteur de sa quote-part.
+
+[^art_973a-1]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RS 957.1).
+
+###### II. Certificat global
+
+###### Art. 973*b*[^art_973b-1]
+
+<sup>1</sup> Le débiteur peut émettre des certificats globaux ou remplacer par un certificat global les papiers-valeurs fongibles conservés par un même dépositaire, pour autant que les conditions de l’émission ou ses statuts le prévoient ou que les déposants aient donné leur consentement.
+
+<sup>2</sup> Le certificat global est un papier-valeur de même espèce que les papiers-valeurs qu’il remplace. Il appartient en copropriété aux propriétaires des titres qu’il remplace à proportion de leurs quote-parts respectives. L’art. 973*a*, al. 2, est applicable par analogie aux droits des copropriétaires.
+
+[^art_973b-1]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RS 957.1).
+
+###### III. Droits-valeurs
+
+###### Art. 973*c*[^art_973c-1]
+
+<sup>1</sup> Le débiteur peut émettre des droits ayant la même fonction que des papiers-valeurs (droits-valeurs) ou remplacer par de tels droits des papiers-valeurs fongibles ou des certificats globaux conservés par un même dépositaire, pour autant que les conditions de l’émission ou les statuts de l’émetteur le prévoient ou que les déposants aient donné leur consentement.
+
+<sup>2</sup> Le débiteur inscrit dans un registre le nombre et la valeur nominale des droits-valeurs émis ainsi que leurs créanciers. Ce registre n’est pas public.
+
+<sup>3</sup> Les droits-valeurs sont créés par l’inscription dans le registre et n’existent que dans la mesure de cette inscription.
+
+<sup>4</sup> Le transfert des droits-valeurs exige une cession écrite. Leur nantissement est soumis aux règles relatives à l’engagement des créances.
+
+[^art_973c-1]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RS 957.1).
+
 #### Chapitre II: Des titres nominatifs
 
 ##### A. Définition
@@ -13621,7 +13665,7 @@ Si le juge estime dignes de foi les allégations du requérant au sujet de la po
 
 ###### Art. 984
 
-<sup>1</sup> La sommation de produire le titre est publiée trois fois dans la *Feuille**officielle suisse du commerce*.
+<sup>1</sup> La sommation de produire le titre est publiée trois fois dans la *Feuille officielle suisse du commerce*.
 
 <sup>2</sup> Le juge peut exceptionnellement prescrire telles autres mesures de publicité qui lui paraîtraient utiles.
 
