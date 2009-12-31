@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20091001/de"
-version_date: "2009-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20100101/de"
+version_date: "2010-01-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Oktober 2009)
+vom 30. März 1911 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -21,7 +21,7 @@ nach Einsicht in die Botschaften des Bundesrates vom 3. März 1905 und <br>1. Ju
 
 beschliesst:
 
-[^preamble-1]: BBl 1905 II 1, 1909 III 725, 1911 I 845
+[^preamble-1]: ? BBl 1905 II 1, 1909 III 725, 1911 I 845
 
 ## Das Obligationenrecht
 
@@ -2339,7 +2339,7 @@ Im Übrigen finden auf den Grundstückkauf die Bestimmungen über den Fahrniskau
 
 <sup>2</sup> Ebenso gilt der Kauf als genehmigt, wenn der Käufer den Preis ohne Vorbehalt ganz oder zum Teile bezahlt oder über die Sache in anderer Weise verfügt, als es zur Prüfung nötig ist.
 
-##### C. Teilzahlungsgeschäfte
+###### C. Teilzahlungsgeschäfte
 
 ###### I. …
 
@@ -8379,18 +8379,20 @@ Das Aktienkapital muss mindestens 100 000 Franken betragen.
 
 ###### Art. 622
 
-<sup>1</sup> Die Aktien lauten auf den Namen oder auf den Inhaber.
+<sup>1</sup> Die Aktien lauten auf den Namen oder auf den Inhaber. Als Bucheffekten im Sinne des Bucheffektengesetzes vom 3. Oktober 2008[^art_622-1] ausgegebene Aktien werden aktienrechtlich entweder als Namen- oder Inhaberaktien ausgestaltet.[^art_622-2]
 
 <sup>2</sup> Beide Arten von Aktien können in einem durch die Statuten bestimmten Verhältnis nebeneinander bestehen.
 
 <sup>3</sup> Die Statuten können bestimmen, dass Namenaktien später in Inhaberaktien oder Inhaberaktien in Namenaktien umgewandelt werden sollen oder dürfen.
 
-<sup>4</sup> Der Nennwert der Aktie muss mindestens 1 Rappen betragen.[^art_622-1]
+<sup>4</sup> Der Nennwert der Aktie muss mindestens 1 Rappen betragen.[^art_622-3]
 
-<sup>5</sup> Die Aktientitel müssen durch mindestens ein Mitglied des Verwaltungsrates[^art_622-2] unterschrieben sein. Die Gesellschaft kann bestimmen, dass auch auf Aktien, die in grosser Zahl ausgegeben werden, mindestens eine Unterschrift eigenhändig beigesetzt werden muss.
+<sup>5</sup> Die Aktientitel müssen durch mindestens ein Mitglied des Verwaltungsrates[^art_622-4] unterschrieben sein. Die Gesellschaft kann bestimmen, dass auch auf Aktien, die in grosser Zahl ausgegeben werden, mindestens eine Unterschrift eigenhändig beigesetzt werden muss.
 
-[^art_622-1]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Mai 2001 (AS 2001 1047; BBl 2000 4337 Ziff. 2.2.1 5501).
-[^art_622-2]: Ausdruck gemäss Ziff. II 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745). Diese Änderung ist im ganzen Erlass berücksichtigt.
+[^art_622-1]: SR 957.1
+[^art_622-2]: Fassung gemäss Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (SR 957.1).
+[^art_622-3]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Mai 2001 (AS 2001 1047; BBl 2000 4337 Ziff. 2.2.1 5501).
+[^art_622-4]: Ausdruck gemäss Ziff. II 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745). Diese Änderung ist im ganzen Erlass berücksichtigt.
 
 ###### II. Zerlegung und Zusammenlegung
 
@@ -8456,9 +8458,12 @@ Zu ihrer Verbindlichkeit bedürfen der Aufnahme in die Statuten Bestimmungen üb
 - 10. die Beschränkung des Stimmrechts und des Rechts der Aktionäre, sich vertreten zu lassen;
 - 11. die im Gesetz nicht vorgesehenen Fälle, in denen die Generalversammlung nur mit qualifizierter Mehrheit Beschluss fassen kann;
 - 12. die Ermächtigung zur Übertragung der Geschäftsführung auf einzelne Mitglieder des Verwaltungsrates oder Dritte;
-- 13. die Organisation und die Aufgaben der Revisionsstelle, sofern dabei über die gesetzlichen Vorschriften hinausgegangen wird.
+- 13. die Organisation und die Aufgaben der Revisionsstelle, sofern dabei über die gesetzlichen Vorschriften hinausgegangen wird;
+- 14. [^art_627-2] die Möglichkeit, in bestimmter Form ausgegebene Aktien in eine andere Form umzuwandeln, sowie eine Verteilung der dabei entstehenden Kosten, soweit sie von der Regelung des Bucheffektengesetzes vom 3. Oktober 2008[^art_627-3] abweicht.
 
 [^art_627-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_627-2]: Eingefügt durch Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (SR 957.1).
+[^art_627-3]: SR 957.1
 
 ###### 2. Im besonderen Sacheinlagen, Sachübernahmen, besondere Vorteile
 
@@ -9466,12 +9471,13 @@ Das Anlagevermögen darf höchstens zu den Anschaffungs- oder den Herstellungsko
 
 <sup>4</sup> Die Bestimmungen in Absatz 2 Ziffer 3 und Absatz 3 gelten nicht für Gesellschaften, deren Zweck hauptsächlich in der Beteiligung an anderen Unternehmen besteht (Holdinggesellschaften).
 
-<sup>5</sup> Konzessionierte Transportanstalten sind, unter Vorbehalt abweichender Bestimmungen des öffentlichen Rechts, von der Pflicht zur Bildung der Reserve befreit.
+<sup>5</sup> …[^art_671-2]
 
-<sup>6</sup> …[^art_671-2]
+<sup>6</sup> …[^art_671-3]
 
 [^art_671-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
-[^art_671-2]: Aufgehoben durch Anhang Ziff. II 1 des Versicherungsaufsichtsgesetzes vom 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006 (SR 961.01).
+[^art_671-2]: Aufgehoben durch Ziff. II 2 des BG vom 20. März 2009 über die Bahnreform 2, mit Wirkung seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+[^art_671-3]: Aufgehoben durch Anhang Ziff. II 1 des Versicherungsaufsichtsgesetzes vom 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006 (SR 961.01).
 
 ###### 2. Reserve für <br>eigene Aktien
 
@@ -13513,6 +13519,44 @@ Mit der Indossierung und der Übergabe der indossierten Urkunde gehen bei allen 
 
 Die besondern Vorschriften über die Wertpapiere, wie namentlich über den Wechsel, den Check und die Pfandtitel, bleiben vorbehalten.
 
+###### Art. 973*a*[^art_973a-1]
+
+G. Sammelverwahrung, Globalurkunde und <br>Wertrechte
+
+[^art_973a-1]: Eingefügt durch Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (SR 957.1).
+
+##### I. Sammelverwahrung von Wertpapieren
+
+1 Der Aufbewahrer ist befugt, vertretbare Wertpapiere mehrerer Hinterleger ungetrennt zu verwahren, es sei denn, ein Hinterleger verlangt ausdrücklich die gesonderte Verwahrung seiner Wertpapiere.
+
+2 Werden vertretbare Wertpapiere einem Aufbewahrer zur Sammelverwahrung anvertraut, so erwirbt der Hinterleger mit der Einlieferung beim Aufbewahrer Miteigentum nach Bruchteilen an den zum Sammelbestand gehörenden Wertpapieren gleicher Gattung. Für die Bestimmung des Bruchteils ist der Nennwert, bei Wertpapieren ohne Nennwert die Stückzahl massgebend.
+
+3 Der Hinterleger hat einen jederzeitigen, von der Mitwirkung oder Zustimmung der anderen Hinterleger unabhängigen Anspruch auf Herausgabe von Wertpapieren aus dem Sammelbestand im Umfang seines Bruchteils.
+
+##### II. Globalurkunde
+
+###### Art. 973*b*[^art_973b-1]
+
+<sup>1</sup> Der Schuldner kann Globalurkunden ausgeben oder mehrere vertretbare Wertpapiere, die einem einzigen Aufbewahrer anvertraut sind, durch eine Globalurkunde ersetzen, sofern die Ausgabebedingungen oder die Gesellschaftsstatuten dies vorsehen oder die Hinterleger dazu ihre Zustimmung erteilt haben.
+
+<sup>2</sup> Die Globalurkunde ist ein Wertpapier gleicher Art wie die durch sie verkörperten Einzelrechte. Sie steht im Miteigentum der daran beteiligten Hinterleger, und zwar im Verhältnis ihrer Beteiligung. Für die Stellung und die Rechte der Miteigentümer an der Globalurkunde gilt Artikel 973*a* Absatz 2 sinngemäss.
+
+[^art_973b-1]: Eingefügt durch Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (SR 957.1).
+
+##### III. Wertrechte
+
+###### Art. 973*c*[^art_973c-1]
+
+<sup>1</sup> Der Schuldner kann Rechte mit gleicher Funktion wie Wertpapiere (Wertrechte) ausgeben oder vertretbare Wertpapiere oder Globalurkunden, die einem einzigen Aufbewahrer anvertraut sind, durch Wertrechte ersetzen, sofern die Ausgabebedingungen oder die Gesellschaftsstatuten dies vorsehen oder die Hinterleger dazu ihre Zustimmung erteilt haben.
+
+<sup>2</sup> Der Schuldner führt über die von ihm ausgegebenen Wertrechte ein Buch, in das die Anzahl und Stückelung der ausgegebenen Wertrechte sowie die Gläubiger einzutragen sind. Das Buch ist nicht öffentlich.
+
+<sup>3</sup> Die Wertrechte entstehen mit Eintragung in das Buch und bestehen nur nach Massgabe dieser Eintragung.
+
+<sup>4</sup> Zur Übertragung von Wertrechten bedarf es einer schriftlichen Abtretungserklärung. Ihre Verpfändung richtet sich nach den Vorschriften über das Pfandrecht an Forderungen.
+
+[^art_973c-1]: Eingefügt durch Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (SR 957.1).
+
 #### Zweiter Abschnitt: Die Namenpapiere
 
 ##### A. Begriff
@@ -15593,7 +15637,7 @@ Beschlüsse im Sinne der Artikel 1180 und 1181, die das Gesetz oder vertragliche
 
 <sup>1</sup> Im Nachlassverfahren wird unter Vorbehalt der Vorschriften über die pfandversicherten Anleihen ein besonderer Beschluss der Anleihensgläubiger über die Stellungnahme zum Nachlassvertrag nicht gefasst, und es gelten für ihre Zustimmung ausschliesslich die Vorschriften des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_1184-1].
 
-über die Wirkungen des Nachlassverfahrens hinausgehende Einschränkung ihrer Gläubigerrechte stattfinden soll, die Bestimmungen über die Gläubigergemeinschaft zur Anwendung.
+<sup>2</sup> Auf die pfandversicherten Anleihensgläubiger kommen, soweit eine über die Wirkungen des Nachlassverfahrens hinausgehende Einschränkung ihrer Gläubigerrechte stattfinden soll, die Bestimmungen über die Gläubigergemeinschaft zur Anwendung.
 
 [^art_1184-1]: SR 281.1
 
