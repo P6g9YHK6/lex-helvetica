@@ -34,11 +34,11 @@ Laws are text that changes over time, and git is the best tool there is for text
 
 | Folder | Language | Acts | Since | Repository |
 |---|---|---|---|---|
-| [de/](de) | Deutsch | 5800+ | 1825 | [lex-helvetica-de](https://github.com/P6g9YHK6/lex-helvetica-de) |
+| [de/](de) | Deutsch | 5900+ | 1825 | [lex-helvetica-de](https://github.com/P6g9YHK6/lex-helvetica-de) |
 | [fr/](fr) | Français | 4900+ | 1828 | [lex-helvetica-fr](https://github.com/P6g9YHK6/lex-helvetica-fr) |
 | [it/](it) | Italiano | 4200+ | 1875 | [lex-helvetica-it](https://github.com/P6g9YHK6/lex-helvetica-it) |
-| [rm/](rm) | Rumantsch | 5 | 1996 | [lex-helvetica-rm](https://github.com/P6g9YHK6/lex-helvetica-rm) |
-| [en/](en) | English | 21 | 1994 | [lex-helvetica-en](https://github.com/P6g9YHK6/lex-helvetica-en) |
+| [rm/](rm) | Rumantsch | 7 | 1996 | [lex-helvetica-rm](https://github.com/P6g9YHK6/lex-helvetica-rm) |
+| [en/](en) | English | 22 | 1994 | [lex-helvetica-en](https://github.com/P6g9YHK6/lex-helvetica-en) |
 
 ## Quick start
 
