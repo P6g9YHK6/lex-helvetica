@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20090401/fr"
-version_date: "2009-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20100101/fr"
+version_date: "2010-01-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er avril 2009)
+du 21 décembre 1937 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -3421,9 +3421,7 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 ##### Art. 260quater[^art_260quater-1]
 
-Celui qui aura vendu, loué, donné ou laissé à la disposition d’un tiers une arme à feu, une arme prohibée par la loi, un élément essentiel d’arme, des accessoires d’armes, des munitions ou des éléments de
-
-munitions, ou en aura fait le courtage, alors qu’il savait ou devait présumer qu’ils serviraient à la commission d’un délit ou d’un crime, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire,[^art_260quater-2] pour autant qu’il ne remplisse pas les éléments constitutifs d’une infraction plus grave.
+Celui qui aura vendu, loué, donné ou laissé à la disposition d’un tiers une arme à feu, une arme prohibée par la loi, un élément essentiel d’arme, des accessoires d’armes, des munitions ou des éléments de munitions, ou en aura fait le courtage, alors qu’il savait ou devait présumer qu’ils serviraient à la commission d’un délit ou d’un crime, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire,[^art_260quater-2] pour autant qu’il ne remplisse pas les éléments constitutifs d’une infraction plus grave.
 
 [^art_260quater-1]: Introduit par l’art. 41 de la loi du 20 juin 1997 sur les armes, en vigueur depuis le 1er janv. 1999 (RS 514.54).
 [^art_260quater-2]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
@@ -3815,21 +3813,32 @@ Celui qui, par des procédés illicites, aura réussi à découvrir dans quel se
 
 1.[^art_285-1] Celui qui, en usant de violence ou de menace, aura empêché une autorité, un membre d’une autorité ou un fonctionnaire de faire un acte entrant dans ses fonctions, les aura contraints à faire un tel acte ou se sera livré à des voies de fait sur eux pendant qu’ils y procédaient, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
+Les personnes employées par des entreprises conformément à la loi fédérale du 20 décembre 1957 sur les chemins de fer[^art_285-2], à la loi du 20 mars 2009 sur le transport de voyageurs[^art_285-3], à la loi du 19 décembre 2008 sur le transport de marchandises[^art_285-4] ainsi qu’à la loi fédérale du 18 février 1878 concernant la police des chemins de fer[^art_285-5], sont également considérées comme des fonctionnaires.
+
 2\. Si l’infraction a été commise par une foule ameutée, tous ceux qui auront pris part à l’attroupement seront punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-Ceux d’entre eux qui auront commis des violences contre les personnes ou les propriétés seront punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins.[^art_285-2]
+Ceux d’entre eux qui auront commis des violences contre les personnes ou les propriétés seront punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins.[^art_285-6]
 
-[^art_285-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
-[^art_285-2]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
+[^art_285-1]: Nouvelle teneur selon le ch. II 5 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+[^art_285-2]: RS 742.101
+[^art_285-3]: RS 745.1
+[^art_285-4]: RS 742.41
+[^art_285-5]: RS 742.147.1; le projet de loi fédérale sur les organes de sécurité des entreprises de transports publics a été rejeté lors du vote final du 20 mars 2009; corrigé par la Commission de rédaction.
+[^art_285-6]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
 
-#### Opposition <br>aux actes <br>de l’autorité
+#### Empêchement d'accomplir un acte officiel
 
 ##### Art. 286[^art_286-1]
 
-Celui qui aura empêché une autorité, un membre d’une autorité ou un fonctionnaire de faire un acte entrant dans ses fonctions sera puni d’une peine pécuniaire de 30 jours-amende au plus.[^art_286-2]
+Celui qui aura empêché une autorité, un membre d’une autorité ou un fonctionnaire d’accomplir un acte entrant dans ses fonctions sera puni d’une peine pécuniaire de 30 jours-amende au plus.
 
-[^art_286-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
-[^art_286-2]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
+Les personnes employées par des entreprises conformément à la loi fédérale du 20 décembre 1957 sur les chemins de fer[^art_286-2], à la loi du 20 mars 2009 sur le transport de voyageurs[^art_286-3], à la loi du 19 décembre 2008 sur le transport de marchandises[^art_286-4] ainsi qu’à la loi fédérale du 18 février 1878 concernant la police des chemins de fer[^art_286-5], sont également considérées comme des fonctionnaires.
+
+[^art_286-1]: Nouvelle teneur selon le ch. II 5 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+[^art_286-2]: RS 742.101
+[^art_286-3]: RS 745.1
+[^art_286-4]: RS 742.41; FF 2009 225
+[^art_286-5]: RS 742.147.1; le projet de loi fédérale sur les organes de sécurité des entreprises de transports publics a été rejeté lors du vote final du 20 mars 2009; corrigé par la Commission de rédaction.
 
 #### Usurpation <br>de fonctions
 
@@ -4215,9 +4224,9 @@ La révélation demeure punissable alors même que le détenteur du secret n’e
 
 <sup>3</sup> La commission octroie l’autorisation dans les cas où:
 
-- a. La recherche ne peut être effectuée avec des données anonymes;
-- b. Il est impossible ou particulièrement difficile d’obtenir le consentement de l’intéressé;
-- c. Les intérêts de la recherche priment l’intérêt au maintien du secret.
+- a. la recherche ne peut être effectuée avec des données anonymes;
+- b. il est impossible ou particulièrement difficile d’obtenir le consentement de l’intéressé;
+- c. les intérêts de la recherche priment l’intérêt au maintien du secret.
 
 <sup>4</sup> La commission grève l’autorisation de charges afin de garantir la protection des données. Elle publie l’autorisation.
 
@@ -4787,15 +4796,15 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 ###### Art. 355*a*[^art_355a-1]
 
-<sup>1</sup> L’Office fédéral de la police (fedpol) et le Service d’analyse et de prévention (SAP) peuvent transmettre des données personnelles à l’Office européen de police (Europol), y compris des données sensibles et des profils de la personnalité.[^art_355a-2]
+<sup>1</sup> L’Office fédéral de la police (fedpol) et le Service de renseignement de la Confédération (SRC) peuvent transmettre des données personnelles à l’Office européen de police (Europol), y compris des données sensibles et des profils de la personnalité.[^art_355a-2]
 
 <sup>2</sup> La transmission de ces données est soumise notamment aux conditions prévues aux art. 3 et 10 à 13 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^art_355a-3].
 
 <sup>3</sup> Lorsqu’il transmet des données à Europol, l’Office fédéral de la police lui notifie leur finalité ainsi que toute restriction de traitement à laquelle il est lui-même soumis par le droit fédéral ou le droit cantonal.
 
 [^art_355a-1]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Confédération suisse et l’Office européen de police, en vigueur depuis le 1er avril 2006 (RO 2006 1017 1018; FF 2005 895).
-[^art_355a-2]: Nouvelle teneur selon le ch. I 3 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
-[^art_355a-3]: RS 0.360.268.2
+[^art_355a-2]: Nouvelle teneur selon le ch. I 3 de l’O du 4 déc. 2009 concernant l’adaptation de dispositions légales à la suite de la création du Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6921).
+[^art_355a-3]: RS 0.362.2
 
 ###### Extension du mandat
 
@@ -4804,7 +4813,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 Le Conseil fédéral est autorisé à convenir avec Europol d’une modification du champ d’application du mandat, dans le cadre de l’art. 3, par. 3, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^art_355b-2].
 
 [^art_355b-1]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Confédération suisse et l’Office européen de police, en vigueur depuis le 1er avril 2006 (RO 2006 1017 1018; FF 2005 895).
-[^art_355b-2]: RS 0.360.268.2
+[^art_355b-2]: RS 0.362.2
 
 ##### f. Coopération dans le cadre des accords d’association à Schengen.
 
@@ -4815,7 +4824,7 @@ Le Conseil fédéral est autorisé à convenir avec Europol d’une modification
 Les organes de police fédéraux et cantonaux appliquent les dispositions des accords d’association à Schengen[^art_355c-2] en conformité avec la législation nationale.
 
 [^art_355c-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RS 362).
-[^art_355c-2]: Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la création de droits et d’obligations entre ces Etats dans le domaine de la coopération Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.360.598.1).
+[^art_355c-2]: Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la création de droits et d’obligations entre ces Etats dans le domaine de la coopération Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32).
 
 ###### Art. 355*d*[^art_355d-1]
 
@@ -4941,7 +4950,11 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - j. travaux statistiques au sens de la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^art_365-5];
 - k. prise et levée de mesures tutélaires ou de mesures de privation de liberté à des fins d’assistance;
 - l. [^art_365-6] exclusion du service civil en vertu de la loi fédérale du 6 octobre 1995 sur le service civil[^art_365-7];
-- m. [^art_365-8] appréciation de l’aptitude à certaines affectations en vertu de la loi fédérale du 6 octobre 1995 sur le service civil.
+- m. [^art_365-8] appréciation de l’aptitude à certaines affectations en vertu de la loi fédérale du 6 octobre 1995 sur le service civil;
+- n. [^art_365-9] décision de non-recrutement ou d’admission au recrutement, décision d’exclusion de l’armée ou de réintégration dans l’armée et décision de dégradation au sens de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire (LAAM)[^art_365-10];
+- o. [^art_365-11] détermination de l’aptitude à une promotion ou à une nomination dans l’armée au sens de la LAAM;
+- p. [^art_365-12] examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM;
+- q. [^art_365-13] décision d’exclusion du service de protection civile au sens de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^art_365-14].
 
 [^art_365-1]: Nouvelle teneur selon le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093 1100; FF 2008 2379).
 [^art_365-2]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
@@ -4951,6 +4964,12 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 [^art_365-6]: Introduite par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093 1100; FF 2008 2379).
 [^art_365-7]: RS 824.0
 [^art_365-8]: Introduite par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093 1100; FF 2008 2379).
+[^art_365-9]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RS 510.91).
+[^art_365-10]: RS 510.10
+[^art_365-11]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RS 510.91).
+[^art_365-12]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RS 510.91).
+[^art_365-13]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RS 510.91).
+[^art_365-14]: RS 520.1
 
 #### Contenu
 
@@ -4999,13 +5018,24 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - g. les autorités cantonales de la police des étrangers;
 - h. les autorités cantonales chargées de la circulation routière;
 - i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-3];
-- j. [^art_367-4] l’organe d’exécution du service civil.
+- j. [^art_367-4] l’organe d’exécution du service civil;
+- k. [^art_367-5] les services cantonaux chargés de l’exclusion du service de protection civile.
 
-<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-5], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
+<sup>2bis</sup> Le service fédéral responsable du casier judiciaire communique immédiatement à l’Etat-major de conduite de l’armée, en vue de poursuivre les buts énoncés à l’art. 365, al. 2, let. n à p:
+
+- a. les condamnations pour crime ou délit;
+- b. les mesures entraînant une privation de liberté;
+- c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^art_367-6]
+
+<sup>2ter</sup> Il communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2bis. Si l’Etat-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service chargé du casier judiciaire transmet les données relatives aux peines prononcées.[^art_367-7]
+
+<sup>2quater</sup> La communication et le constat visés à l’al. 2ter peuvent être effectués par une interface entre le SIPA et le casier judiciaire.[^art_367-8]
+
+<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-9], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
 
 <sup>4</sup> Les données personnelles concernant les demandes d’extrait du casier judiciaire déposées dans le cadre d’enquêtes pénales en cours ne peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e.
 
-<sup>4bis</sup> L’autorité visée à l’al. 2, let. j, peut demander par écrit, avec le consentement de la personne concernée, à consulter les données personnelles de celle-ci concernant des enquêtes pénales en cours afin d’accomplir la tâche visée à l’art. 365, al. 2, let. m.[^art_367-6]
+<sup>4bis</sup> L’autorité visée à l’al. 2, let. j, peut demander par écrit, avec le consentement de la personne concernée, à consulter les données personnelles de celle-ci concernant des enquêtes pénales en cours afin d’accomplir la tâche visée à l’art. 365, al. 2, let. m.[^art_367-10]
 
 <sup>5</sup> Chaque canton désigne un service de coordination pour le traitement des données enregistrées dans le casier judiciaire.
 
@@ -5024,8 +5054,12 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 [^art_367-2]: Abrogé par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005 (RO 2004 4655).
 [^art_367-3]: RS 120
 [^art_367-4]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
-[^art_367-5]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^art_367-6]: Introduit par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093 1100; FF 2008 2379).
+[^art_367-5]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RS 510.91).
+[^art_367-6]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RS 510.91).
+[^art_367-7]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RS 510.91).
+[^art_367-8]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RS 510.91).
+[^art_367-9]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_367-10]: Introduit par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093 1100; FF 2008 2379).
 
 #### Communication de faits donnant lieu à une <br>inscription
 
@@ -5211,11 +5245,11 @@ Une fois passée en force, toute décision rendue en vertu des législations pé
 
 <sup>3</sup> Les cantons édictent des dispositions afin de préciser les modalités de la participation du condamné aux frais.
 
-## Titre 7*a*[^titre_7aresponsabilité_en_cas_de_levée_d-1] <br>Responsabilité en cas de levée de l’internement à vie
+### Titre 7*a*[^titre_7aresponsabilité_en_cas_de_levée_d-1] <br>Responsabilité en cas de levée de l’internement à vie
 
 [^titre_7aresponsabilité_en_cas_de_levée_d-1]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964; FF 2006 869).
 
-### Art. 380*a*
+#### Art. 380*a*
 
 <sup>1</sup> Lorsqu’une autorité décide de lever l’internement à vie ordonné contre une personne ou de mettre en liberté conditionnelle une personne internée à vie et que cette personne commet à nouveau l’un des crimes visés à l’art. 64, al. 1bis, la collectivité publique dont relève l’autorité répond du dommage qui en résulte.
 
