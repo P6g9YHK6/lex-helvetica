@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20100101/fr"
-version_date: "2010-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20100201/fr"
+version_date: "2010-02-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er janvier 2010)
+du 10 décembre 1907 (Etat le 1er février 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1524,13 +1524,13 @@ Les dispositions qui régissent la compétence et la procédure en cas de divorc
 
 ###### I. Accord <br>complet
 
-###### Art. 111
+###### Art. 111[^art_111-1]
 
-<sup>1</sup> Lorsque les époux demandent le divorce par une requête commune et produisent une convention complète sur les effets de leur divorce, accompagnée des documents nécessaires et de leurs conclusions communes relatives aux enfants, le juge les entend séparément et ensemble; il s’assure que c’est après mûre réflexion et de leur plein gré qu’ils ont déposé leur requête et conclu une convention susceptible d’être ratifiée.
+<sup>1</sup> Lorsque les époux demandent le divorce par une requête commune et produisent une convention complète sur les effets de leur divorce, accompagnée des documents nécessaires et de leurs conclusions communes relatives aux enfants, le juge les entend séparément et ensemble. L’audition peut avoir lieu en plusieurs séances.
 
-<sup>2</sup> Le juge prononce le divorce et ratifie la convention lorsque, après l’expiration d’un délai de réflexion de deux mois à compter de l’audition, les époux confirment par écrit leur volonté de divorcer et les termes de leur convention.
+<sup>2</sup> Le juge s’assure que les époux ont déposé leur requête en divorce et conclu leur convention après mûre réflexion et de leur plein gré et que la convention et les conclusions relatives aux enfants peuvent être ratifiées; il prononce alors le divorce.
 
-<sup>3</sup> Le tribunal peut ordonner une autre audition.
+[^art_111-1]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009 (Délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er fév. 2010 (RO 2010 281 282; FF 2008 1767 1783).
 
 ###### II. Accord partiel
 
