@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20101201/fr"
-version_date: "2010-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20110101/fr"
+version_date: "2011-01-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er décembre 2010)
+du 21 décembre 1937 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -649,7 +649,7 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 
 ###### Art. 55*a*[^art_55a-1]
 
-<sup>1</sup> En cas de lésions corporelles simples (art. 123, ch. 2, al. 3 à 5), de voies de fait réitérées (art. 126, al. 2, let. b, bbis et c), de menaces (art. 180, al. 2) ou de contrainte (art. 181), l’autorité chargée de l’administration de la justice pénale pourra suspendre provisoirement la procédure:[^art_55a-2]
+<sup>1</sup> En cas de lésions corporelles simples (art. 123, ch. 2, al. 3 à 5), de voies de fait réitérées (art. 126, al. 2, let. b, bbis et c), de menace (art. 180, al. 2) ou de contrainte (art. 181), le ministère public et les tribunaux peuvent suspendre la procédure:[^art_55a-2]
 
 - a. [^art_55a-3] si la victime est:
   - 1. le conjoint ou ex-conjoint de l’auteur et que l’atteinte a été commise durant le mariage ou dans l’année qui a suivi le divorce,
@@ -657,15 +657,18 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
   - 3. le partenaire ou ex-partenaire hétérosexuel ou homosexuel de l’auteur et que l’atteinte a été commise durant la période de ménage commun ou dans l’année qui a suivi la séparation, et
 - b. si la victime ou, lorsqu’elle n’a pas l’exercice des droits civils, son représentant légal le requiert ou donne son accord à la proposition de suspension.
 
-<sup>2</sup> La procédure sera reprise si la victime ou, lorsqu’elle n’a pas l’exercice des droits civils, son représentant légal révoque son accord, par écrit ou par oral, dans les six mois qui suivent la suspension provisoire.
+<sup>2</sup> La procédure est reprise si la victime ou, lorsqu’elle n’a pas l’exercice des droits civils, son représentant légal révoque son accord, par écrit ou par oral, dans les six mois qui suivent la suspension.[^art_55a-4]
 
-<sup>3</sup> En l’absence de révocation de l’accord, l’autorité chargée de l’administration de la justice pénale rendra une ordonnance de non-lieu définitive.
+<sup>3</sup> En l’absence de révocation de l’accord, le ministère public et les tribunaux ordonnent le classement de la procédure.[^art_55a-5]
 
-<sup>4</sup> L’ordonnance de non-lieu définitive rendue en dernière instance cantonale peut faire l’objet d’un pourvoi en nullité devant la Cour de cassation pénale du Tribunal fédéral. Le prévenu, l’accusateur public du canton et la victime ont qualité pour recourir.
+<sup>4</sup> *...*[^art_55a-6]
 
 [^art_55a-1]: Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avril 2004 (RO 2004 1403; FF 2003 1750 1779).
-[^art_55a-2]: Nouvelle teneur selon l’art. 37 ch. 1 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_55a-2]: Nouvelle teneur selon le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^art_55a-3]: Nouvelle teneur selon l’art. 37 ch. 1 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_55a-4]: Nouvelle teneur selon le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^art_55a-5]: Nouvelle teneur selon le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^art_55a-6]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 ##### Chapitre 2 Mesures
 
@@ -721,9 +724,11 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 
 ###### Art. 58
 
-<sup>1</sup> S’il est à prévoir que l’une des mesures prévues aux art. 59 à 61 ou 63 sera ordonnée, l’auteur peut être autorisé à en commencer l’exécution de manière anticipée.
+…[^art_58-1]
 
 <sup>2</sup> Les lieux d’exécution des mesures thérapeutiques visés aux art. 59 à 61 doivent être séparés des lieux d’exécution des peines.
+
+[^art_58-1]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 ###### 2. Mesures <br>thérapeutiques institutionnelles.
 
@@ -916,7 +921,7 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 - a. en raison des caractéristiques de la personnalité de l’auteur, des circonstances dans lesquelles il a commis l’infraction et de son vécu, il est sérieusement à craindre qu’il ne commette d’autres infractions du même genre, ou
 - b. en raison d’un grave trouble mental chronique ou récurrent en relation avec l’infraction, il est sérieusement à craindre que l’auteur ne commette d’autres infractions du même genre et que la mesure prévue à l’art. 59 semble vouée à l’échec.
 
-<sup>1bis</sup> Le juge ordonne l’internement à vie si l’auteur a commis un assassinat, un meurtre, une lésion corporelle grave, un viol, un brigandage, une contrainte sexuelle, une séquestration, un enlèvement ou une prise d’otage, s’il s’est livré à la traite d’êtres humains, a participé à un génocide ou a commis une infraction contre le droit des gens en cas de conflit armé au sens des art. 108 à 113 du code pénal militaire du 13 juin 1927[^art_64-2] et que les conditions suivantes sont remplies:
+<sup>1bis</sup> Le juge ordonne l’internement à vie si l’auteur a commis un assassinat, un meurtre, une lésion corporelle grave, un viol, un brigandage, une contrainte sexuelle, une séquestration, un enlèvement ou une prise d’otage, s’il s’est livré à la traite d’êtres humains, a participé à un génocide ou a commis un crime contre l’humanité ou un crime de guerre (titre 12ter) et que les conditions suivantes sont remplies:[^art_64-2]
 
 - a. en commettant le crime, l’auteur a porté ou voulu porter une atteinte particulièrement grave à l’intégrité physique, psychique ou sexuelle d’autrui;
 - b. il est hautement probable que l’auteur commette à nouveau un de ces crimes;
@@ -929,7 +934,7 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 <sup>4</sup> L’internement est exécuté dans un établissement d’exécution des mesures ou dans un établissement prévu à l’art. 76, al. 2. La sécurité publique doit être garantie. L’auteur est soumis, si besoin est, à une prise en charge psychiatrique.
 
 [^art_64-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^art_64-2]: RS 321.0
+[^art_64-2]: Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 portant modification de lois fédérales en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
 [^art_64-3]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
 [^art_64-4]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
 [^art_64-5]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
@@ -1123,7 +1128,7 @@ Le détenu et la personne exécutant une mesure ont droit au respect de leur dig
 
 <sup>1</sup> L’exécution de la peine privative de liberté doit améliorer le comportement social du détenu, en particulier son aptitude à vivre sans commettre d’infractions. Elle doit correspondre autant que possible à des conditions de vie ordinaires, assurer au détenu l’assistance nécessaire, combattre les effets nocifs de la privation de liberté et tenir compte de manière adéquate du besoin de protection de la collectivité, du personnel et des codétenus.
 
-<sup>2</sup> S’il est à prévoir qu’une peine privative de liberté ferme sera prononcée, l’auteur peut être autorisé à en commencer l’exécution de manière anticipée.
+<sup>2</sup> …[^art_75-1]
 
 <sup>3</sup> Le règlement de l’établissement prévoit qu’un plan d’exécution est établi avec le détenu. Le plan porte notamment sur l’assistance offerte, sur la possibilité de travailler et d’acquérir une formation ou un perfectionnement, sur la réparation du dommage, sur les relations avec le monde extérieur et sur la préparation de la libération.
 
@@ -1136,6 +1141,8 @@ Le détenu et la personne exécutant une mesure ont droit au respect de leur dig
 - a. si, pour une raison imputable à l’autorité d’exécution, cette peine n’a pas été exécutée avec l’autre peine;
 - b. si, à sa libération, le détenu pouvait de bonne foi partir de l’idée qu’il n’existait contre lui aucun autre jugement exécutoire prononçant une peine privative de liberté et
 - c. si l’exécution de ce jugement risque de mettre en cause sa réinsertion.
+
+[^art_75-1]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 ###### Mesures particulières de sécurité
 
@@ -1480,15 +1487,17 @@ La prescription court dès le jour où le jugement devient exécutoire. En cas d
 
 <sup>1</sup> Sont imprescriptibles:
 
-- a. les crimes qui visent à exterminer ou à opprimer un groupe de population en raison de sa nationalité, de sa race, de sa confession ou de son appartenance ethnique, sociale ou politique;
-- b. les crimes graves prévus par les Conventions de Genève du 12 août 1949[^art_101-1] et par les autres accords internationaux concernant la protection des victimes de la guerre auxquels la Suisse est partie, lorsque l’infraction présente une gravité particulière en raison des conditions dans lesquelles elle a été commise;
-- c. les crimes commis en vue d’exercer une contrainte ou une extorsion et qui mettent en danger ou menacent de mettre en danger la vie et l’intégrité corporelle d’un grand nombre de personnes, notamment par l’utilisation de moyens d’extermination massifs, par le déclenchement d’une catastrophe ou par une prise d’otage.
+- a. le génocide (art. 264);
+- b. les crimes contre l’humanité (art. 264*a*, al. 1 et 2);
+- c. les crimes de guerre (art. 264*c*, al. 1 à 3, 264*d*, al. 1 et 2, 264*e*, al. 1 et 2, 264*f*, 264*g*, al. 1 et 2, et 264*h*);
+- d. les crimes commis en vue d’exercer une contrainte ou une extorsion et qui mettent en danger ou menacent de mettre en danger la vie et l’intégrité corporelle d’un grand nombre de personnes, notamment par l’utilisation de moyens d’extermination massifs, par le déclenchement d’une catastrophe ou par une prise d’otage.[^art_101-1]
 
 <sup>2</sup> Le juge peut atténuer la peine dans le cas où l’action pénale est prescrite en vertu des art. 97 et 98.
 
-<sup>3</sup> Les al. 1 et 2 sont applicables si l’action pénale ou la peine n’était pas prescrite le 1er janvier 1983 en vertu du droit applicable jusqu’à cette date.
+<sup>3</sup> Les al. 1, let. a, c et d, et 2 sont applicables si l’action pénale ou la peine n’était pas prescrite le 1er janvier 1983 en vertu du droit applicable à cette date. L’al. 1, let. b, est applicable si l’action pénale ou la peine n’était pas prescrite à l’entrée en vigueur de la modification du 18 juin 2010 du présent code, en vertu du droit applicable à cette date.[^art_101-2]
 
-[^art_101-1]: RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
+[^art_101-1]: Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 portant modification de lois fédérales en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+[^art_101-2]: Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 portant modification de lois fédérales en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
 
 #### Titre 7 Responsabilité de l’entreprise
 
@@ -1512,17 +1521,11 @@ La prescription court dès le jour où le jugement devient exécutoire. En cas d
 [^art_102-1]: RS 241
 [^art_102-2]: Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 7 oct. 2005 portant approbation et mise en oeuvre de la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv., en vigueur depuis le 1er juillet 2006 (RO 2006 2371; FF 2004 6549).
 
-##### Procédure pénale
-
-###### Art. 102*a*
-
-<sup>1</sup> En cas de procédure pénale dirigée contre l’entreprise, cette dernière est représentée par une seule personne, qui doit être autorisée à représenter l’entreprise en matière civile sans aucune restriction. Si, au terme d’un délai raisonnable, l’entreprise n’a pas nommé un tel représentant, l’autorité d’instruction ou le juge désigne celle qui, parmi les personnes ayant la capacité de représenter l’entreprise sur le plan civil, représente cette dernière dans la procédure pénale.
-
-<sup>2</sup> La personne qui représente l’entreprise dans la procédure pénale possède les droits et les obligations d’un prévenu. Les autres représentants visés à l’al. 1 n’ont pas l’obligation de déposer en justice.
-
-<sup>3</sup> Si une enquête pénale est ouverte pour les mêmes faits ou pour des faits connexes à l’encontre de la personne qui représente l’entreprise dans la procédure pénale, l’entreprise désigne un autre représentant. Si nécessaire, l’autorité d’instruction ou le juge désigne un autre représentant au sens de l’al. 1 ou, à défaut, un tiers qualifié.
-
 ### Partie 2 Contraventions
+
+#### Art. 102*a*[^art_102a-1]
+
+[^art_102a-1]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 #### Définition
 
@@ -1540,11 +1543,13 @@ Les dispositions de la première partie du présent code s’appliquent aux cont
 
 ##### Art. 105
 
-<sup>1</sup> Les dispositions sur le sursis et le sursis partiel (art. 42 et 43) et celles sur la responsabilité de l’entreprise (art. 102 et 102*a*) ne sont pas applicables en cas de contravention.
+<sup>1</sup> Les dispositions sur le sursis et le sursis partiel (art. 42 et 43) et celles sur la responsabilité de l’entreprise (art. 102 et 102*a*[^art_105-1]) ne sont pas applicables en cas de contravention.
 
 <sup>2</sup> La tentative et la complicité ne sont punissables que dans les cas expressément prévus par la loi.
 
 <sup>3</sup> Les mesures entraînant une privation de liberté (art. 59 à 61 et 64), l’interdiction d’exercer une profession (art. 67) et la publication du jugement (art. 68) ne peuvent être ordonnées que dans les cas expressément prévus par la loi.
+
+[^art_105-1]: Cet article est abrogé. Voir actuellement l'art. 112 du CPP (RS 312.0).
 
 #### Amende
 
@@ -2203,7 +2208,7 @@ sera puni d’une peine privative de liberté d’un an au plus ou d’une peine
 5.[^art_161-4] Les ch. 1, 2 et 4 sont applicables par analogie lorsque l’exploitation de la connaissance d’un fait confidentiel porte sur des parts sociales, autres titres, effets comptables ou options correspondantes d’une société coopérative ou d’une société étrangère.
 
 [^art_161-1]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^art_161-2]: Abrogé par le ch. I de la LF du 20 mars 2008, avec effet au 1er oct. 2008 (RO 2008 4501 ; FF 2007 413).
+[^art_161-2]: Abrogé par le ch. I de la LF du 20 mars 2008, avec effet au 1er oct. 2008 (RO 2008 4501; FF 2007 413).
 [^art_161-3]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 4501; FF 2007 413).
 [^art_161-4]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 4501; FF 2007 413).
 
@@ -2346,10 +2351,6 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 <sup>2</sup> Lorsqu’un concordat judiciaire a été conclu, l’al. 1 n’est applicable que si le débiteur ou le tiers au sens des art. 163, ch. 2 et 164, ch. 2, a déployé des efforts particuliers d’ordre économique et a ainsi facilité son aboutissement.
 
 [^art_171bis-1]: RS 281.1
-
-#### 4. Dispositions générales.
-
-##### …
 
 ###### Art. 172[^art_172-1]
 
@@ -3183,7 +3184,7 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 <sup>1</sup> Celui qui, sans dessein de commettre un faux, aura reproduit ou imité des billets de banque de telle manière que ces reproductions ou imitations créent, pour des personnes ou des appareils, un risque de confusion avec les billets authentiques, notamment si la totalité, une face ou la plus grande partie d’une des faces d’un billet est reproduite ou imitée sur une matière et dans un format identiques ou similaires à ceux de l’original,
 
-celui qui, sans dessein de commettre un faux, aura fabriqué des objets dont la frappe, le poids ou les dimensions sont semblables à ceux des pièces de monnaie ayant cours légal ou qui possèdent les valeurs nominales ou d’autres caractéristiques d’une frappe officielle, de telle manière que ces objets créent, pour des personnes ou des appareils, un risque de confusion avec les pièces de monnaie ayant cours légal,
+celui qui, sans dessein de commettre un faux, aura fabriqué des objets dont la frappe, le poids ou les dimensions sont semblables à ceux des pièces de monnaie ayant cours légal ou qui possèdent les valeurs <br>nominales ou d’autres caractéristiques d’une frappe officielle, de telle manière que ces objets créent, pour des personnes ou des appareils, un risque de confusion avec les pièces de monnaie ayant cours légal,
 
 celui qui, sans dessein de commettre un faux, aura reproduit ou imité des timbres officiels de valeur de telle manière que ces reproductions ou imitations créent un risque de confusion avec les timbres authentiques,
 
@@ -3357,9 +3358,12 @@ Celui qui aura jeté l’alarme dans la population par la menace ou l’annonce 
 
 <sup>1</sup> Celui qui aura provoqué publiquement à un crime sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
+<sup>1bis</sup> La provocation publique au génocide (art. 264) est punissable même lorsqu’elle a lieu à l’étranger si tout ou partie du génocide devait être commis en Suisse.[^art_259-2]
+
 <sup>2</sup> Celui qui aura provoqué publiquement à un délit impliquant la violence contre autrui ou contre des biens, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 [^art_259-1]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530; FF 1980 I 1216).
+[^art_259-2]: Introduit par le ch. I 1 de la LF du 18 juin 2010 portant modification de lois fédérales en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
 
 #### Emeute
 
@@ -3373,30 +3377,25 @@ Celui qui aura jeté l’alarme dans la population par la menace ou l’annonce 
 
 ##### Art 260bis[^art_260bis-1]
 
-<sup>1</sup> Sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire celui qui aura pris, conformément à un plan, des dispositions concrètes d’ordre technique ou organisationnel, dont la nature et l’ampleur indiquent qu’il s’apprêtait à passer à l’exécution de l’un des actes suivants:
+<sup>1</sup> Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire quiconque prend, conformément à un plan, des dispositions concrètes d’ordre technique ou organisationnel, dont la nature et l’ampleur indiquent qu’il s’apprête à passer à l’exécution de l’un des actes suivants:
 
-Art. 111 Meurtre
-
-Art. 112 Assassinat
-
-Art. 122 Lésions corporelles graves
-
-Art. 140 Brigandage
-
-Art. 183 Séquestration et enlèvement
-
-Art. 185 Prise d’otage
-
-Art. 221 Incendie intentionnel
-
-Art. 264 Génocide.[^art_260bis-2]
+- a. meurtre (art. 111);
+- b. assassinat (art. 112);
+- c. lésions corporelles graves (art. 122);
+- d. brigandage (art. 140);
+- e. séquestration et enlèvement (art. 183);
+- f. prise d’otage (art. 185);
+- g. incendie intentionnel (art. 221);
+- h. génocide (art. 264);
+- i. crimes contre l’humanité (art. 264*a*);
+- j. crimes de guerre (art. 264*c* à 264*h).*[^art_260bis-2]
 
 <sup>2</sup> Celui qui, de son propre mouvement, aura renoncé à poursuivre jusqu’au bout son activité préparatoire, sera exempté de toute peine.
 
 <sup>3</sup> Est également punissable celui qui commet les actes préparatoires à l’étranger lorsque les infractions doivent être commises en Suisse. L’art. 3, al. 2, est applicable.[^art_260bis-3]
 
 [^art_260bis-1]: Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530; FF 1980 I 1216).
-[^art_260bis-2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725; FF 1999 4911).
+[^art_260bis-2]: Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 portant modification de lois fédérales en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
 [^art_260bis-3]: Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
 #### Organisation criminelle
@@ -3494,31 +3493,252 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 [^art_263-1]: Nouvelle teneur selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
-### Titre 12bis <br>Délits contre les intérêts de la communauté internationale[^titre_12bisdélits_contre_les_intérêts_de-1]
+### Titre 12bis[^titre_12bis_génocide_et_crimes_contre_l_-1] <br>Génocide et crimes contre l'humanité
 
-[^titre_12bisdélits_contre_les_intérêts_de-1]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725; FF 1999 4911).
+[^titre_12bis_génocide_et_crimes_contre_l_-1]: Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2725; FF 1999 4911). Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 portant modification de lois fédérales en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
 
 #### Génocide
 
-##### Art. 264[^art_264-1]
+##### Art. 264
 
-Sera puni d’une peine privative de liberté à vie ou d’une peine privative de liberté de dix ans au moins[^art_264-2] celui qui, dans le dessein de détruire, en tout ou en partie, un groupe national, racial, religieux ou ethnique:
+Est puni d’une peine privative de liberté à vie ou d’une peine privative de liberté de dix ans au moins quiconque, dans le dessein de détruire en tout ou en partie un groupe national, racial, religieux, ethnique, social ou politique, en tant que tel:
 
-- a. aura tué des membres du groupe ou aura fait subir une atteinte grave à leur intégrité physique ou mentale;
-- b. aura soumis les membres du groupe à des conditions d’existence devant entraîner sa destruction physique totale ou partielle;
-- c. aura ordonné ou pris des mesures visant à entraver les naissances au sein du groupe;
-- d. aura transféré ou fait transférer de force des enfants du groupe à un autre groupe.
+- a. tue des membres du groupe ou attente gravement à leur intégrité physique ou mentale;
+- b. soumet les membres du groupe à des conditions d’existence devant entraîner sa destruction totale ou partielle;
+- c. ordonne ou prend des mesures visant à entraver les naissances au sein du groupe;
+- d. transfère ou fait transférer de force des enfants du groupe à un autre groupe.
 
-<sup>2</sup> Est également punissable celui qui aura agi à l’étranger, s’il se trouve en Suisse et qu’il ne peut être extradé. L’art. 6bis, ch. 2,[^art_264-3] est applicable.
+#### Crimes contre l’humanité
 
-<sup>3</sup> Les dispositions relatives à l’autorisation de poursuivre qui figurent à l’art. 366, al. 2, let. b,[^art_264-4] aux art. 14 et 15 de la loi du 14 mars 1958 sur la responsabilité[^art_264-5] et aux art. 1 et 4 de la loi du 26 mars 1934 sur les garanties politiques[^art_264-6] ne sont pas applicables au génocide.
+##### Art. 264*a*
 
-[^art_264-1]: Abrogé par l’art. 37 de la LF du 9 mars 1978 sur la protection des animaux (RO 1981 562). Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 15 déc. 2000 (RO 2000 2725; FF 1999 4911).
-[^art_264-2]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^art_264-3]: Actuellement «art. 7 al. 4 et 5».
-[^art_264-4]: Actuellement «art. 347 al. 2 let. b».
-[^art_264-5]: RS 170.32
-[^art_264-6]: [RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe ch. I 414, 2003 2133 annexe ch. 3. RO 2003 3543 annexe ch. I 1]
+<sup>1</sup> Est puni d’une peine privative de liberté de cinq ans au moins quiconque, dans le cadre d’une attaque généralisée ou systématique lancée contre la population civile:
+
+##### a. Meurtre
+
+- a. tue intentionnellement une personne;
+
+##### b. Extermination
+
+- b. tue avec préméditation de nombreuses personnes ou impose à la population des conditions de vie propres à entraîner sa destruction, dans le dessein de la détruire en tout ou en partie;
+
+##### c. éduction en esclavage
+
+- c. dispose d’une personne en s’arrogeant sur elle un droit de propriété, notamment dans le contexte de la traite d’êtres humains, de l’exploitation sexuelle ou du travail forcé;
+
+##### d. Séquestration
+
+- d. inflige à une personne une grave privation de liberté en infraction aux règles fondamentales du droit international;
+
+##### e. Disparitions forcées
+
+- e. dans l’intention de soustraire une personne à la protection de la loi pendant une période prolongée:
+  - 1. la prive de liberté sur mandat ou avec l’assentiment d’un Etat ou d’une organisation politique, toute indication sur le sort qui lui est réservé ou sur l’endroit où elle se trouve étant ensuite refusée,
+  - 2. refuse toute indication sur le sort qui lui est réservé ou l’endroit où elle se trouve, sur mandat d’un Etat ou d’une organisation politique ou en enfreignant une obligation légale;
+
+##### f. Torture
+
+- f. inflige à une personne se trouvant sous sa garde ou sous son contrôle de grandes souffrances ou porte gravement atteinte à son intégrité corporelle ou à sa santé physique ou psychique;
+
+##### g. Atteinte au droit à l'autodétermination sexuelle
+
+- g. viole une personne de sexe féminin, la détient alors qu’elle a été mise enceinte contre sa volonté dans l’intention de modifier la composition ethnique d’une population, contraint une personne à subir un acte sexuel d’une gravité comparable, la contraint à se prostituer ou la stérilise de force;
+
+##### h. Déportation ou transfert forcé de population
+
+- h. déporte des personnes de la région où elles se trouvent légalement ou les transfère de force;
+
+##### i. Persécution et apartheid
+
+- i. porte gravement atteinte aux droits fondamentaux des membres d’un groupe de personnes en les privant ou en les dépouillant de ces droits pour des motifs politiques, raciaux, ethniques, religieux ou sociaux ou pour tout autre motif contraire au droit international, en relation avec un des actes visés aux titres 12bis et 12ter ou dans le but d’opprimer ou de dominer systématiquement un groupe racial;
+
+##### j. Autres actes humains
+
+- j. commet tout autre acte d’une gravité comparable à celle des crimes visés par le présent alinéa et inflige ainsi à une personne de grandes souffrances ou porte gravement atteinte à son intégrité corporelle ou à sa santé physique ou psychique.
+
+2 Si l’acte est particulièrement grave, notamment s’il touche un grand nombre de personnes ou que son auteur agit avec cruauté, le juge peut prononcer une peine privative de liberté à vie.
+
+3 Dans les cas de moindre gravité relevant de l’al. 1, let. c à j, le juge peut prononcer une peine privative de liberté d’un an au moins.
+
+#### Titre 12ter[^titre_12ter_crimes_de_guerre-1] Crimes de guerre
+
+[^titre_12ter_crimes_de_guerre-1]: Introduit par le ch. I 1 de la LF du 18 juin 2010 portant modification de lois fédérales en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+
+##### 1. Champ d'application
+
+###### Art. 264*b*
+
+Les art. 264*d* à 264*j* sont applicables dans le contexte d’un conflit armé international, y compris en situation d’occupation, et, si la nature de l’infraction ne l’exclut pas, dans le contexte d’un conflit armé non international.
+
+##### 2. Infractions graves aux conventions de Genève
+
+###### Art. 264*c*
+
+<sup>1</sup> Est puni d’une peine privative de liberté de cinq ans au moins quiconque commet, dans le contexte d’un conflit armé international, une infraction grave aux conventions de Genève du 12 août 1949[^art_264c-1], à savoir l’un des actes ci-après visant des personnes ou des biens protégés par une de ces conventions:
+
+- a. meurtre;
+- b. prise d’otages;
+- c. infliction à une personne de grandes souffrances ou d’une atteinte grave à son intégrité corporelle ou à sa santé physique ou psychique, notamment par la torture, un traitement inhumain ou des expériences biologiques;
+- d. destruction ou appropriation de biens non justifiée par des nécessités militaires et exécutée à grande échelle;
+- e. contrainte faite à une personne de servir dans les forces armées d’une puissance ennemie;
+- f. déportation, transfert ou détention illégaux de personnes;
+- g. déni d’un jugement régulier et impartial avant l’infliction ou l’exécution d’une peine lourde.
+
+<sup>2</sup> Les actes visés à l’al. 1 qui sont commis dans le contexte d’un conflit armé non international sont assimilés à des infractions graves au droit international humanitaire s’ils sont dirigés contre une personne ou un bien protégé par ce droit.
+
+<sup>3</sup> Si l’acte est particulièrement grave, notamment s’il touche un grand nombre de personnes ou que son auteur agit avec cruauté, le juge peut prononcer une peine privative de liberté à vie.
+
+<sup>4</sup> Dans les cas de moindre gravité relevant de l’al. 1, let. c à g, le juge peut prononcer une peine privative de liberté d’un an au moins.
+
+[^art_264c-1]: Conv. de Genève du 12 août 1949 pour l’amélioration du sort des blessés et des malades dans les forces armées en campagne (CG I), RS 0.518.12; conv. de Genève du 12 août 1949 pour l’amélioration du sort des blessés, des malades et des naufragés des forces armées sur mer (CG II), RS 0.518.23; conv. de Genève du 12 août 1949 relative au traitement des prisonniers de guerre (CG III), RS 0.518.42; conv. de Genève du 12 août 1949 relative à la protection des personnes civiles en temps de guerre (CG IV), RS 0.518.51.
+
+##### 3. Autres <br>crimes de guerre
+
+###### a. Attaque contre des civils ou des biens de caractère civil
+
+###### Art. 264*d*
+
+<sup>1</sup> Est puni d’une peine privative de liberté de trois ans au moins quiconque, dans le contexte d’un conflit armé, dirige une attaque contre:
+
+- a. la population civile en tant que telle ou des civils qui ne participent pas directement aux hostilités;
+- b. des personnes, des installations, du matériel ou des véhicules employés dans le cadre d’une mission d’aide humanitaire ou de maintien de la paix conforme à la Charte des Nations Unies du 26 juin 1945[^art_264d-1], lorsqu’ils sont protégés par le droit international humanitaire;
+- c. des biens de caractère civil, des zones d’habitation et des bâtiments non défendus ou des zones démilitarisées qui ne constituent pas des objectifs militaires;
+- d. des unités sanitaires, des bâtiments, du matériel ou des véhicules munis d’un signe distinctif prévu par le droit international humanitaire ou dont le caractère protégé est reconnaissable malgré l’absence de signe distinctif, des hôpitaux ou des lieux où des malades et des blessés sont rassemblés;
+- e. des biens culturels, les personnes chargées de les protéger ou les véhicules affectés à leur transport ou encore des bâtiments consacrés à la religion, à l’art, à l’enseignement, à la science ou à l’action caritative, lorsqu’ils sont protégés par le droit international humanitaire.
+
+<sup>2</sup> Dans les cas particulièrement graves d’attaques contre des personnes, le juge peut prononcer une peine privative de liberté à vie.
+
+<sup>3</sup> Dans les cas de moindre gravité, le juge peut prononcer une peine privative de liberté d’un an au moins.
+
+[^art_264d-1]: RS 0.120
+
+###### b. Traitement médical immotivé, atteinte au droit à l’autodétermination sexuelle ou à la dignité de la personne
+
+###### Art. 264*e*
+
+<sup>1</sup> Est puni d’une peine privative de liberté de trois ans au moins quiconque, dans le contexte d’un conflit armé:
+
+- a. porte gravement atteinte à l’intégrité corporelle ou à la santé physique ou psychique d’une personne protégée par le droit international humanitaire ou met cette personne gravement en danger en la soumettant à une procédure médicale qui n’est pas motivée par son état de santé et n’est pas conforme aux principes de la médecine généralement reconnus;
+- b. viole une personne de sexe féminin protégée par le droit international humanitaire, la détient alors qu’elle a été mise enceinte contre sa volonté dans l’intention de modifier la composition ethnique d’une population, contraint une personne protégée par le droit international humanitaire à subir un acte sexuel d’une gravité comparable, la contraint à se prostituer ou la stérilise de force;
+- c. porte gravement atteinte à la dignité d’une personne protégée par le droit international humanitaire en la traitant d’une manière humiliante ou dégradante.
+
+<sup>2</sup> Si l’acte est particulièrement grave, notamment s’il touche un grand nombre de personnes ou que son auteur agit avec cruauté, le juge peut prononcer une peine privative de liberté à vie.
+
+<sup>3</sup> Dans les cas de moindre gravité, le juge peut prononcer une peine privative de liberté d’un an au moins.
+
+###### c. . Recrutement <br>ou utilisation d’enfants soldats
+
+###### Art. 264*f*
+
+<sup>1</sup> Quiconque procède à la conscription ou à l’enrôlement d’enfants de moins de quinze ans dans les forces armées ou dans des groupes armés ou les fait participer à un conflit armé est puni d’une peine privative de liberté de trois ans au moins.
+
+<sup>2</sup> Si l’acte est particulièrement grave, notamment s’il touche un grand nombre d’enfants ou que son auteur agit avec cruauté, le juge peut prononcer une peine privative de liberté à vie.
+
+<sup>3</sup> Dans les cas de moindre gravité, le juge peut prononcer une peine privative de liberté d’un an au moins.
+
+###### d. Méthodes de guerre prohibées
+
+###### Art. 264*g*
+
+<sup>1</sup> Est puni d’une peine privative de liberté de trois ans au moins quiconque, dans le contexte d’un conflit armé:
+
+- a. lance une attaque dont il sait ou doit présumer qu’elle va causer, de manière disproportionnée par rapport à l’avantage militaire concret et direct attendu, des pertes en vies humaines dans la population civile, des blessures aux civils, des dommages aux biens de caractère civil ou des dommages étendus, durables et graves à l’environnement;
+- b. utilise une personne protégée par le droit international humanitaire comme bouclier pour influencer des opérations de combat;
+- c. à titre de méthode de guerre, se livre au pillage, s’approprie illicitement des biens de toute autre manière, détruit ou confisque sans nécessité des biens appartenant à l’ennemi, prive des civils de biens indispensables à leur survie ou empêche l’envoi de secours;
+- d. tue ou blesse un combattant adverse par traîtrise ou alors qu’il est hors de combat;
+- e. mutile le cadavre d’un combattant adverse;
+- f. ordonne, en vertu de son pouvoir de commandement, qu’il ne soit pas fait de quartier ou en menace l’ennemi;
+- g. abuse du pavillon parlementaire, du drapeau, de l’uniforme, des insignes militaires de l’ennemi ou de l’Organisation des Nations Unies, ou des signes distinctifs prévus par le droit international humanitaire;
+- h. en tant que membre d’une puissance occupante, transfère une partie de sa population civile dans la zone occupée ou transfère tout ou partie de la population de la zone occupée à l’intérieur ou à l’extérieur de celle-ci.
+
+<sup>2</sup> Si l’acte est particulièrement grave, notamment s’il touche un grand nombre de personnes ou que son auteur agit avec cruauté, le juge peut prononcer une peine privative de liberté à vie.
+
+<sup>3</sup> Dans les cas de moindre gravité, le juge peut prononcer une peine privative de liberté d’un an au moins.
+
+###### e. Utilisation d’armes <br>prohibées
+
+###### Art. 264*h*
+
+<sup>1</sup> Est puni d’une peine privative de liberté de trois ans au moins quiconque, dans le contexte d’un conflit armé:
+
+- a. utilise du poison ou des armes empoisonnées;
+- b. utilise des armes biologiques ou chimiques, y compris des gaz, matières ou liquides toxiques ou asphyxiants;
+- c. utilise des balles qui s’épanouissent ou s’aplatissent facilement dans le corps humain ou des balles qui explosent dans le corps humain;
+- d. utilise des armes dont l’effet principal est de blesser par des éclats qui ne sont pas localisables par rayons X dans le corps humain;
+- e. utilise des armes à laser dont l’effet principal est de provoquer la cécité permanente.
+
+<sup>2</sup> Si l’acte est particulièrement grave, le juge peut prononcer une peine privative de liberté à vie.
+
+##### 4. Rupture d’un armistice ou <br>de la paix. <br>Délit contre un <br>parlementaire. Retardement du rapatriement de prisonniers de guerre
+
+###### Art. 264*i*
+
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:
+
+- a. continue les hostilités après avoir eu officiellement connaissance de la conclusion d’un armistice ou de la paix ou enfreint les conditions d’un armistice de toute autre manière;
+- b. maltraite, injurie ou retient indûment un parlementaire ennemi ou une personne qui l’accompagne;
+- c. retarde d’une manière injustifiée le rapatriement de prisonniers de guerre après la fin des hostilités.
+
+##### 5. Autres infractions au droit international humanitaire
+
+###### Art. 264*j*
+
+Quiconque, dans le contexte d’un conflit armé, enfreint, d’une manière qui n’est pas réprimée par les art. 264*c* à 264*i*, une norme du droit international humanitaire dont la violation est punissable en vertu du droit international coutumier ou d’une convention internationale reconnue comme contraignante par la Suisse est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+
+#### Titre 12quater[^titre_12quater_dispositions_communes_aux-1] <br>Dispositions communes aux titres 12bis et 12ter
+
+[^titre_12quater_dispositions_communes_aux-1]: Introduit par le ch. I 1 de la LF du 18 juin 2010 portant modification de lois fédérales en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+
+##### Punissabilité <br>du supérieur
+
+###### Art. 264*k*
+
+<sup>1</sup> Le supérieur qui a connaissance du fait qu’un subordonné commet ou s’apprête à commettre un des actes visés aux titres 12bis et 12ter et qui ne prend pas les mesures appropriées pour l’en empêcher encourt la même peine que l’auteur. S’il agit par négligence, il est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+
+<sup>2</sup> Le supérieur qui a connaissance du fait qu’un subordonné a commis un des actes visés aux titres 12bis et 12ter et qui ne prend pas les mesures appropriées pour assurer la punition de l’auteur de cet acte est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+
+##### Actes commis sur ordre d’autrui
+
+###### Art. 264*l*
+
+Le subordonné qui commet un des actes visés aux titres 12bis et 12ter sur ordre d’un supérieur ou en obéissant à des instructions le liant d’une manière similaire est punissable s’il a conscience, au moment des faits, du caractère punissable de son acte.
+
+##### Actes commis <br>à l’étranger
+
+###### Art. 264*m*
+
+<sup>1</sup> Quiconque commet à l’étranger un des actes visés aux titres 12bis et 12ter ou à l’art. 264*k* est punissable s’il se trouve en Suisse et qu’il n’est pas extradé ni remis à un tribunal pénal international dont la compétence est reconnue par la Suisse.
+
+<sup>2</sup> Lorsque l’auteur n’est pas de nationalité suisse et que l’acte commis à l’étranger n’était pas dirigé contre un ressortissant suisse, les autorités peuvent suspendre la poursuite pénale ou y renoncer, sous réserve de la conservation des preuves, dans les cas suivants:
+
+- a. une autorité étrangère ou un tribunal pénal international dont la compétence est reconnue par la Suisse poursuit l’infraction et l’auteur est extradé ou remis à ce tribunal;
+- b. l’auteur ne se trouve plus en Suisse et n’y reviendra probablement pas.
+
+<sup>3</sup> L’art. 7, al. 4 et 5, est applicable, à moins que l’acquittement, la remise de peine ou la prescription de la peine à l’étranger n’aient eu pour but de protéger indûment l’auteur de toute peine.
+
+##### Exclusion de l’immunité <br>relative
+
+###### Art. 264*n*
+
+La poursuite des actes visés aux titres 12bis et 12ter et à l’art. 264*k* n’est subordonnée à aucune des autorisations prévues par les dispositions suivantes:
+
+- a. art. 7, al. 2, let. b, du code de procédure pénale[^art_264n-1];
+- b. art. 14 et 15 de la loi du 14 mars 1958 sur la responsabilité[^art_264n-2];
+- c. art. 17 de la loi du 13 décembre 2002 sur le Parlement[^art_264n-3];
+- d. art. 61a de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^art_264n-4];
+- e. art. 11 de la loi du 17 juin 2005 sur le Tribunal fédéral[^art_264n-5];
+- f. art. 12 de la loi 17 juin 2005 sur le Tribunal administratif fédéral[^art_264n-6];
+- g. art. 16 de la loi du 20 mars 2009 sur le Tribunal fédéral des brevets[^art_264n-7];
+- h. art. 50 de la loi du 19 mars 2010 sur l’organisation des autorités de poursuite pénale[^art_264n-8].
+
+[^art_264n-1]: RS 312.0
+[^art_264n-2]: RS 170.32
+[^art_264n-3]: RS 171.10
+[^art_264n-4]: RS 172.010
+[^art_264n-5]: RS 173.110
+[^art_264n-6]: RS 173.32
+[^art_264n-7]: RS 173.41
+[^art_264n-8]: RS 173.71
 
 ### Titre 13 <br>Crimes ou délits contre l’Etat et la défense nationale
 
@@ -3557,7 +3777,7 @@ sera puni d’une peine privative de liberté d’un an au moins.
 
 Dans les cas graves, le juge pourra prononcer une peine privative de liberté à vie.
 
-[^art_266-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
+[^art_266-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
 
 ##### Entreprises <br>et menées de l’étranger contre <br>la sécurité de <br>la Suisse
 
@@ -3680,7 +3900,7 @@ Dans les cas graves, le juge pourra prononcer une peine privative de liberté d�
 
 Celui qui aura commis un acte tendant à troubler ou à modifier d’une manière illicite l’ordre fondé sur la Constitution ou la Constitution d’un canton[^art_275-2], sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
-[^art_275-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
+[^art_275-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
 [^art_275-2]: RS 131.211/.235
 
 ##### Propagande <br>subversive
@@ -3689,7 +3909,7 @@ Celui qui aura commis un acte tendant à troubler ou à modifier d’une manièr
 
 Celui qui aura fait une propagande étrangère tendant à renverser par la violence l’ordre constitutionnel de la Confédération ou d’un canton sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-[^art_275bis-1]: Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
+[^art_275bis-1]: Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
 
 ##### Groupements <br>illicites
 
@@ -3703,7 +3923,7 @@ celui qui aura provoqué à la fondation d’un tel groupement ou se sera confor
 
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-[^art_275ter-1]: Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
+[^art_275ter-1]: Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
 
 #### 4. Atteintes <br>à la sécurité <br>militaire.
 
@@ -3837,7 +4057,7 @@ Les personnes employées par des entreprises conformément à la loi fédérale 
 [^art_286-1]: Nouvelle teneur selon le ch. II 5 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 [^art_286-2]: RS 742.101
 [^art_286-3]: RS 745.1
-[^art_286-4]: RS 742.41; FF 2009 225
+[^art_286-4]: RS 742.41
 [^art_286-5]: RS 742.147.1; le projet de loi fédérale sur les organes de sécurité des entreprises de transports publics a été rejeté lors du vote final du 20 mars 2009; corrigé par la Commission de rédaction.
 
 #### Usurpation <br>de fonctions
@@ -4557,168 +4777,31 @@ Lorsqu’une prescription du droit fédéral renvoie à une disposition modifié
 
 <sup>2</sup> Ils peuvent édicter des sanctions pour les infractions au droit administratif et au droit de procédure cantonaux.
 
-### Titre 2 Juridiction fédérale et juridiction cantonale
+### Titre 2[^titre_2-1] ...
 
-#### 1. Juridiction fédérale.
+[^titre_2-1]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
-##### Etendue
+### Titre 3[^titre_3-1] <br>...
 
-###### Art. 336
+[^titre_3-1]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
-<sup>1</sup> Sont soumis à la juridiction fédérale:
+#### Art. 336 à 338
 
-- a. les infractions prévues aux titres 1 et 4 ainsi qu’aux art. 140, 156, 189 et 190, en tant qu’elles ont été commises contre des personnes jouissant d’une protection spéciale en vertu du droit international, contre des magistrats fédéraux, contre des membres de l’Assemblée fédérale ou contre le procureur général de la Confédération ou son suppléant;
-- b. les infractions prévues aux art. 137 à 141, 144, 160 et 172ter, en tant qu’elles concernent les locaux, archives et documents des missions diplomatiques et postes consulaires;
-- c. la prise d’otage selon l’art. 185 destinée à contraindre des autorités fédérales ou étrangères;
-- d. [^art_336-1] les crimes ou délits prévus aux art. 224 à 226ter;
-- e. les crimes ou délits prévus au titre 10 et concernant les monnaies, le papier-monnaie ou les billets de banque, ainsi que les timbres officiels de valeur ou les autres marques officielles de la Confédération et les poids et mesures;
-- f. les crimes et délits visés au titre 11 en tant qu’il s’agit de titres fédéraux, les titres de transport et les justificatifs de paiements postaux étant toutefois exceptés;
-- g. les infractions prévues à l’art. 260bis ainsi qu’aux titres 13 à 15 et au titre 17 en tant qu’elles ont été commises contre la Confédération, les autorités fédérales, contre la volonté populaire dans les élections, votations, demandes de référendum et initiatives fédérales, ou contre l’autorité ou la justice fédérale; les crimes ou délits prévus au titre 16 et les infractions commises par un membre d’une autorité fédérale ou un fonctionnaire fédéral ou contre la Confédération suisse prévues aux titres 18 et 19; les contraventions prévues aux art. 329 à 331;
-- h. les crimes ou délits politiques qui sont la cause ou la suite de troubles par lesquels une intervention fédérale armée a été occasionnée.
+### Titre 4 Entraide en matière de police[^titre_4entraide_en_matière_de_police-1]
 
-<sup>2</sup> Sont également soumises à la juridiction fédérale les infractions prévues au titre 12bis.
+[^titre_4entraide_en_matière_de_police-1]: Nouvelle teneur selon le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
-<sup>3</sup> Les dispositions des lois fédérales spéciales concernant la compétence du Tribunal pénal fédéral sont réservées.
+#### Art. 339 à 348
 
-[^art_336-1]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 21 mars 2003 sur l’énergie nucléaire, en vigeur depuis le 1er fév. 2005 (RO 2004 4719; FF 2001 2529).
+#### 1. ...
 
-##### En matière de crime organisé, de financement du terrorisme et de criminalité économique
-
-###### Art. 337
-
-<sup>1</sup> Sont également soumis à la juridiction fédérale les infractions aux art. 260ter, 260quinquies, 305bis, 305ter et 322ter à 322septies ainsi que les crimes qui sont le fait d’une organisation criminelle au sens de l’art. 260ter:[^art_337-1]
-
-- a. si les actes punissables ont été commis pour une part prépondérante à l’étranger;
-- b. si les actes punissables ont été commis dans plusieurs cantons sans qu’il y ait de prédominance évidente dans l’un d’entre eux.
-
-<sup>2</sup> Pour les crimes prévus aux deuxième et onzième titres, le ministère public de la Confédération peut ouvrir une procédure d’investigation:
-
-- a. si les conditions prévues à l’al. 1 sont réalisées;
-- b. et si aucune autorité cantonale de poursuite pénale n’est saisie de l’affaire ou que l’autorité cantonale de poursuite pénale compétente sollicite du ministère public de la Confédération la reprise de la procédure.
-
-<sup>3</sup> L’ouverture de la procédure d’investigation prévue à l’al. 2 fonde la compétence fédérale.
-
-[^art_337-1]: Nouvelle teneur selon le ch. I 1 de la LF du 21 mars 2003 (Financement du terrorisme), en vigueur depuis le 1er oct. 2003 (RO 2003 3043; FF 2002 5014).
-
-#### 2. Juridiction cantonale
-
-##### Art. 338
-
-Les autorités cantonales poursuivront et jugeront, conformément aux dispositions de procédure des lois cantonales, les infractions prévues par le présent code qui ne sont pas soumises à la juridiction fédérale.
-
-### Titre 3 <br>Autorités cantonales: compétence à raison de la matière, compétence à raison du lieu, procédure
-
-#### 1. Compétence <br>à raison <br>de la matière
-
-##### Art. 339
-
-Les cantons désignent les autorités chargées de la poursuite et du jugement des infractions prévues au présent code et soumises à la juridiction cantonale.
-
-#### 2. Compétence à raison du lieu.
-
-##### For du lieu de commission de l’acte
-
-###### Art. 340
-
-<sup>1</sup> L’autorité compétente pour la poursuite et le jugement d’une infraction est celle du lieu où l’auteur a agi. Si le lieu où le résultat s’est produit ou devait se produire est seul situé en Suisse, l’autorité compétente est celle de ce lieu.
-
-<sup>2</sup> Si l’auteur a agi ou si le résultat s’est produit en différents lieux, l’autorité compétente est celle du lieu où la première instruction a été ouverte.
-
-##### For des <br>infractions commises par les médias
-
-###### Art. 341
-
-<sup>1</sup> Pour les infractions prévues à l’art. 28 commises en Suisse, la compétence appartient à l’autorité du lieu où l’entreprise de médias a son siège. Si l’auteur est connu et qu’il réside en Suisse, l’autorité du lieu où il réside est également compétente. Dans ce cas, l’infraction sera poursuivie au lieu où la première instruction a été ouverte. En cas d’infractions poursuivies sur plainte, l’ayant droit peut choisir entre les deux fors.
-
-<sup>2</sup> Si le for ne peut pas être déterminé selon l’al. 1, la compétence appartient à l’autorité du lieu où le produit a été diffusé. Si la diffusion a eu lieu en plusieurs endroits, l’infraction sera poursuivie au lieu où la première instruction a été ouverte.
-
-<sup>3</sup> S’il n’est pas possible de traduire l’inculpé devant la justice d’un des lieux ci-dessus, parce que le canton où il a sa résidence refuse la remise, l’autorité compétente est celle du lieu où l’inculpé a sa résidence.
-
-##### For des infractions commises <br>à l’étranger
-
-###### Art. 342
-
-<sup>1</sup> Si l’infraction a été commise à l’étranger, ou s’il n’est pas possible de déterminer en quel lieu elle a été commise, l’autorité compétente est celle du lieu où l’auteur de l’infraction a sa résidence. S’il n’a pas de résidence en Suisse, l’autorité compétente est celle de son lieu d’origine. S’il n’a en Suisse ni résidence ni lieu d’origine, l’autorité compétente est celle du lieu où il a été arrêté.
-
-<sup>2</sup> Si la compétence ne peut être fondée sur aucun de ces fors, l’autorité compétente est celle du canton qui a provoqué l’extradition. En pareil cas, le gouvernement du canton désigne l’autorité à laquelle appartient la compétence locale.
-
-##### For en cas de participation
-
-###### Art. 343
-
-<sup>1</sup> L’autorité compétente pour poursuivre et juger l’auteur principal est aussi compétente pour poursuivre et juger l’instigateur et le complice.
-
-<sup>2</sup> Si l’infraction a été commise par plusieurs coauteurs, l’autorité compétente est celle du lieu où la première instruction a été ouverte.
-
-##### For en cas de concours d’infractions
-
-###### Art. 344
-
-<sup>1</sup> Lorsqu’un inculpé est poursuivi pour plusieurs infractions commises en différents lieux, l’autorité du lieu où a été commise l’infraction punie de la peine la plus grave est aussi compétente pour la poursuite et le jugement des autres infractions. Si les différentes infractions sont punies de la même peine, l’autorité compétente est celle du lieu où la première instruction a été ouverte.
-
-<sup>2</sup> Lorsqu’un inculpé, contrairement aux règles sur le concours d’infractions (art. 49), a été condamné par plusieurs tribunaux à plusieurs peines privatives de liberté, le tribunal qui a prononcé la peine la plus grave fixe, à la requête du condamné, une peine d’ensemble.
-
-##### For en cas de confiscation indépendante
-
-###### Art. 344*a*[^art_344a-1]
-
-<sup>1</sup> Les confiscations indépendantes doivent être exécutées au lieu où se trouvent les objets ou les valeurs patrimoniales à confisquer.
-
-<sup>2</sup> Si les objets ou les valeurs patrimoniales à confisquer se trouvent dans plusieurs cantons et qu’elles sont en relation avec une même infraction ou un même auteur, l’autorité compétente est celle du lieu où la procédure de confiscation a été ouverte en premier lieu.
-
-[^art_344a-1]: Introduit par le ch. 1 de l’annexe à la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503; FF 2002 423).
-
-##### Contestations au sujet du for
-
-###### Art. 345
-
-S’il y a contestation sur l’attribution de la compétence entre les autorités de plusieurs cantons, le Tribunal pénal fédéral désignera le canton qui a le droit et le devoir de poursuivre et de juger.
-
-#### 3. Procédure.
-
-##### Procédure devant les autorités cantonales
-
-###### Art. 346
-
-<sup>1</sup> La procédure devant les autorités cantonales est fixée par les cantons.
-
-<sup>2</sup> Les dispositions du présent code et des autres lois fédérales sont réservées.
-
-##### Immunité parlementaire.
-
-###### Poursuite contre les membres des autorités supérieures
-
-###### Art. 347
-
-<sup>1</sup> Les dispositions de la loi du 14 mars 1958 sur la responsabilité[^art_347-1] et celles de la loi du 26 mars 1934 sur les garanties politiques[^art_347-2] sont réservées.
-
-<sup>2</sup> Les cantons conservent le droit d’édicter des dispositions:
-
-- a. supprimant ou restreignant la responsabilité pénale des membres des autorités législatives des cantons à raison des opinions manifestées au cours des débats de ces autorités;
-- b. subordonnant la poursuite pénale à l’autorisation préalable d’une autorité non judiciaire et attribuant le pouvoir de juger à une autorité spéciale, en ce qui concerne les crimes ou les délits commis dans l’exercice de leurs fonctions par les membres des autorités supérieures, exécutives ou judiciaires.
-
-[^art_347-1]: RS 170.32
-[^art_347-2]: [RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe ch. 1 414, 2003 2133 annexe ch. 3. RO 2003 3543 annexe ch. I 1]. Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
-
-###### Protection de la vie privée
-
-###### Art. 348
-
-Chaque canton désigne une autorité judiciaire unique appelée à approuver les mesures de surveillance conformément à l’art. 179octies.
-
-### Titre 4 Entraide
-
-#### 1. Entraide en matière de <br>police.
-
-##### a. …
-
-###### Art. 349[^art_349-1]
+##### Art. 349[^art_349-1]
 
 [^art_349-1]: Abrogé par le ch. 5 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
 
-##### b. Collaboration avec <br>INTERPOL.
+#### 2. Collaboration avec <br>INTERPOL.
 
-###### Compétence
+##### a. Compétence
 
 ###### Art. 350
 
@@ -4726,7 +4809,7 @@ Chaque canton désigne une autorité judiciaire unique appelée à approuver les
 
 <sup>2</sup> Il lui appartient de procéder à des échanges d’informations entre les autorités fédérales et cantonales de poursuite pénale d’une part et les bureaux centraux nationaux d’autres Etats et le Secrétariat général d’INTERPOL d’autre part.
 
-###### Attributions
+##### b. Tâches
 
 ###### Art. 351
 
@@ -4738,7 +4821,7 @@ Chaque canton désigne une autorité judiciaire unique appelée à approuver les
 
 <sup>4</sup> En vue de prévenir ou d’élucider des infractions, l’Office fédéral de la police peut recevoir des informations provenant de particuliers ou donner des informations à des particuliers, si cela est dans l’intérêt de la personne concernée et si celle-ci y a consenti ou que les circonstances permettent de présumer un tel consentement.
 
-###### Protection des données
+##### c. Protection des données
 
 ###### Art. 352
 
@@ -4751,15 +4834,15 @@ Chaque canton désigne une autorité judiciaire unique appelée à approuver les
 [^art_352-1]: RS 351.1
 [^art_352-2]: RS 235.1
 
-###### Aides financières et indemnités
+##### d. Aides financières et indemnités
 
 ###### Art. 353
 
 La Confédération peut accorder à INTERPOL des aides financières et des indemnités.
 
-##### c. Collaboration à des fins d’identification de personnes
+#### 3. Collaboration à des fins d’identification de personnes
 
-###### Art. 354
+##### Art. 354
 
 <sup>1</sup> Le département compétent enregistre et répertorie les données signalétiques relevées et transmises par des autorités cantonales, fédérales ou étrangères dans le cadre de poursuites pénales ou dans l’accomplissement d’autres tâches légales. Afin d’identifier une personne recherchée ou inconnue, il compare ces données entre elles.
 
@@ -4784,15 +4867,13 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 [^art_354-4]: RS 363
 [^art_354-5]: Nouvelle teneur selon le ch. 5 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
 
-##### d. …
+#### 4. ...
 
-###### Art. 355[^art_355-1]
+##### Art. 355[^art_355-1]
 
 [^art_355-1]: Abrogé par le ch. 5 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
 
-##### e. Coopération avec Europol.
-
-###### Echange de données
+##### 5. Collaboration avec Europol <br>a. Echange de données
 
 ###### Art. 355*a*[^art_355a-1]
 
@@ -4806,7 +4887,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 [^art_355a-2]: Nouvelle teneur selon le ch. I 3 de l’O du 4 déc. 2009 concernant l’adaptation de dispositions légales à la suite de la création du Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6921).
 [^art_355a-3]: RS 0.362.2
 
-###### Extension du mandat
+##### b. Extension du mandat
 
 ###### Art. 355*b*[^art_355b-1]
 
@@ -4815,7 +4896,7 @@ Le Conseil fédéral est autorisé à convenir avec Europol d’une modification
 [^art_355b-1]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Confédération suisse et l’Office européen de police, en vigueur depuis le 1er avril 2006 (RO 2006 1017; FF 2005 895).
 [^art_355b-2]: RS 0.362.2
 
-##### f. Coopération dans le cadre des accords d’association à Schengen.
+##### 5bis. Coopération dans le cadre des accords d’association à Schengen.
 
 ###### Droit applicable.
 
@@ -4823,14 +4904,16 @@ Le Conseil fédéral est autorisé à convenir avec Europol d’une modification
 
 Les organes de police fédéraux et cantonaux appliquent les dispositions des accords d’association à Schengen[^art_355c-2] en conformité avec la législation nationale.
 
-[^art_355c-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
+[^art_355c-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593).
 [^art_355c-2]: Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la création de droits et d’obligations entre ces Etats dans le domaine de la coopération Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32).
+
+###### 5ter ...
 
 ###### Art. 355*d*[^art_355d-1]
 
 [^art_355d-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin (RO 2008 447; FF 2004 5593). Abrogé par le ch. II de l’annexe 2 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
 
-###### Bureau SIRENE
+###### 5quater. Bureau SIRENE
 
 ###### Art. 355*e*[^art_355e-1]
 
@@ -4838,10 +4921,10 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 
 <sup>2</sup> Le bureau SIRENE est l’autorité de contact, de coordination et de consultation pour l’échange d’informations en relation avec les signalements figurant dans le SIS. Il contrôle l’admissibilité formelle des signalements nationaux et étrangers dans le SIS.
 
-[^art_355e-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
+[^art_355e-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593).
 [^art_355e-2]: Supplementary Information REquest at the National Entry (supplément d’information requis à l’entrée nationale).
 
-###### 1bis. Coopération <br>judiciaire dans <br>le cadre des accords d’association à Schengen: communication <br>de données personnelles
+###### 5quinquies. Coopération <br>judiciaire dans <br>le cadre des accords d’association à Schengen: communication <br>de données personnelles
 
 ###### a. A un Etat-tiers ou à un organisme international
 
@@ -4889,74 +4972,11 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 
 [^art_355g-1]: Introduit par le ch. 4 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
 
-#### 2. Entraide <br>judiciaire.
+###### Art. 356 à 361[^art_356-1]
 
-##### Obligations des cantons
+[^art_356-1]: Abrogés par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
-###### Art. 356
-
-<sup>1</sup> Dans toute cause entraînant application du présent code ou d’une autre loi fédérale, la Confédération et les cantons, de même que les cantons entre eux, sont tenus de se prêter assistance. En ces matières, les mandats d’arrêt ou d’amener sont exécutoires dans toute la Suisse.
-
-<sup>2</sup> Les cantons ne peuvent refuser la remise d’un inculpé ou d’un condamné que si la cause relève d’un crime ou délit politiques ou d’un crime ou délit commis par un média. Le canton qui refuse la remise procède au jugement.
-
-<sup>3</sup> Le canton requérant ne peut poursuivre la personne remise ni pour un crime ou délit politiques ni pour un crime ou délit commis par un média, ni pour une contravention de droit cantonal, à moins que la remise n’ait été accordée à raison d’une de ces infractions.
-
-##### Procédure
-
-###### Art. 357
-
-<sup>1</sup> En matière d’entraide, les relations s’établissent directement d’autorité à autorité.
-
-<sup>2</sup> Les mandats d’arrêt transmis au moyen de techniques de télécommunication doivent être confirmés sans délai par écrit.
-
-<sup>3</sup> Les fonctionnaires de la police sont tenus de prêter assistance même sans requête préalable.
-
-<sup>4</sup> Avant d’être remis au canton requérant, tout inculpé ou condamné sera entendu par l’autorité compétente.
-
-##### Gratuité
-
-###### Art. 358
-
-<sup>1</sup> L’entraide est gratuite. Toutefois le coût des rapports scientifiques ou techniques sera remboursé par l’autorité requérante.
-
-<sup>2</sup> L’art. 27bis, al. 1, de la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_358-1] demeure réservé.
-
-<sup>3</sup> La partie à la charge de laquelle les frais sont mis devra supporter, dans la même mesure, les frais d’entraide, même ceux que le canton requérant n’est pas tenu de rembourser.
-
-[^art_358-1]: RS 312.0
-
-##### Actes de procédure faits par un canton dans un autre canton
-
-###### Art. 359
-
-<sup>1</sup> Aucune autorité de poursuite, aucun tribunal n’est en droit de faire un acte de procédure sur le territoire d’un autre canton sans le consentement de l’autorité cantonale compétente. En cas d’urgence, il pourra être procédé à l’acte sans ce consentement, mais l’autorité compétente devra sur-le-champ être avertie et saisie d’un exposé des faits.
-
-<sup>2</sup> La procédure applicable est celle du canton dans lequel l’acte est fait.
-
-<sup>3</sup> Les personnes demeurant dans un autre canton peuvent être citées par la poste. Les témoins peuvent exiger une avance convenable des frais de voyage.
-
-<sup>4</sup> Les témoins et les experts cités dans un autre canton sont tenus d’y comparaître.
-
-<sup>5</sup> Les arrêts, jugements et autres décisions de condamnation rendus sans débats peuvent être notifiés aux personnes résidant dans un autre canton conformément aux dispositions sur les actes judiciaires contenues dans les conditions générales[^art_359-1] édictées par la Poste suisse pour le courrier en vertu de l’art. 11 de la loi du 30 avril 1997 sur la poste[^art_359-2], même si l’acceptation de l’inculpé est requise pour mettre fin à une procédure sans débats. L’accusé de réception destiné à l’expéditeur n’implique pas l’acceptation de la décision signifiée.
-
-[^art_359-1]: Non publiées; disponibles auprès de la Poste suisse.
-[^art_359-2]: RS 783.0
-
-##### Droit de suite
-
-###### Art. 360
-
-<sup>1</sup> Dans les cas d’urgence, les fonctionnaires de la police sont autorisés à suivre et à arrêter un inculpé ou un condamné sur le territoire d’un autre canton.
-
-<sup>2</sup> La personne arrêtée sera immédiatement conduite devant le plus voisin des fonctionnaires compétents pour décerner le mandat d’arrêt dans le canton où l’arrestation a eu lieu. Ce fonctionnaire entendra la personne arrêtée et prendra toutes mesures nécessaires.
-
-##### Contestations
-
-###### Art. 361
-
-Toute contestation entre la Confédération et un canton ou entre cantons concernant l’entraide judiciaire sera jugée par le Tribunal pénal fédéral. Jusqu’à la décision, les mesures de sécurité ordonnées seront maintenues.
-
-##### Avis concernant la pornographie
+##### 6. Avis concernant la pornographie
 
 ###### Art. 362
 
@@ -4964,13 +4984,11 @@ Lorsqu’une autorité d’instruction constate que des objets pornographiques (
 
 ### Titre 5 <br>Avis concernant des infractions commises contre <br>des mineurs
 
-#### Obligation d’aviser
+#### Art. 363[^art_363-1]
 
-##### Art. 363
+[^art_363-1]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
-Lorsque, au cours d’une poursuite pour infraction commise à l’encontre de mineurs, l’autorité compétente constate que d’autres mesures s’imposent, elle en avise immédiatement l’autorité tutélaire.
-
-#### Droit d’aviser
+#### ...
 
 ##### Art. 364
 
@@ -5032,22 +5050,23 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - c. les communications provenant de l’étranger qui concernent des jugements prononcés à l’étranger et donnent lieu à une inscription en vertu du présent code;
 - d. les faits qui entraînent une modification des inscriptions portées au casier.
 
-<sup>3</sup> Les condamnations de mineurs ne sont inscrites que si ceux-ci ont été condamnés:
+<sup>3</sup> Les jugements concernant les mineurs ne sont inscrits que si ceux-ci ont été sanctionnés en relation avec un crime ou un délit:
 
-- a. à une privation de liberté (art. 25 DPMin[^art_366-1]);
-- b. à un placement en établissement fermé (art. 15, al. 2, DPMin).[^art_366-2]
+- a. par une privation de liberté (art. 25 DPMin[^art_366-1]);
+- b. par un placement (art. 15 DPMin);
+- c. par un traitement ambulatoire (art. 14 DPMin).[^art_366-2]
 
 <sup>4</sup> Sont également mentionnées dans le casier judiciaire les personnes contre lesquelles une procédure pénale pour crime ou délit est pendante en Suisse.[^art_366-3]
 
 [^art_366-1]: RS 311.1
-[^art_366-2]: Introduit par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
+[^art_366-2]: Introduit par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, (RO 2006 3545; FF 1999 1787). Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^art_366-3]: Anciennement al. 3.
 
 #### Traitement et consultation des données
 
 ##### Art. 367
 
-<sup>1</sup> Les données personnelles relatives aux condamnations (art. 366, al. 2) sont traitées par les autorités suivantes:
+<sup>1</sup> Les données personnelles relatives aux jugements visés à l’art. 366, al. 1 à 3 sont traitées par les autorités suivantes:[^art_367-1]
 
 - a. l’Office fédéral de la justice;
 - b. les autorités de poursuite pénale;
@@ -5055,35 +5074,43 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - d. les autorités d’exécution des peines;
 - e les services de coordination des cantons.
 
-<sup>2</sup> Ces données peuvent être consultées en ligne par les autorités suivantes:
+<sup>2</sup> Les données personnelles relatives aux jugements visés à l’art. 366, al. 1, 2 et 3, let. a et b, peuvent être consultées en ligne par les autorités suivantes:[^art_367-2]
 
 - a. les autorités énumérées à l’al. 1;
 - b. le Ministère public de la Confédération;
 - c. l’Office fédéral de la police, dans le cadre des enquêtes de police judiciaire;
 - d. le Groupe du personnel de l’armée;
-- e. [^art_367-1] l’Office fédéral des migrations;
-- f. …[^art_367-2]
+- e. [^art_367-3] l’Office fédéral des migrations;
+- f. …[^art_367-4]
 - g. les autorités cantonales de la police des étrangers;
 - h. les autorités cantonales chargées de la circulation routière;
-- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-3];
-- j. [^art_367-4] l’organe d’exécution du service civil;
-- k. [^art_367-5] les services cantonaux chargés de l’exclusion du service de protection civile.
+- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-5];
+- j. [^art_367-6] l’organe d’exécution du service civil;
+- k. [^art_367-7] les services cantonaux chargés de l’exclusion du service de protection civile.
 
-<sup>2bis</sup> Le service fédéral responsable du casier judiciaire communique immédiatement à l’Etat-major de conduite de l’armée, en vue de poursuivre les buts énoncés à l’art. 365, al. 2, let. n à p:
+<sup>2bis</sup> Les données personnelles relatives aux jugements visés à l’art. 366, al. 3, let. c, peuvent aussi être consultées en ligne par les autorités suivantes:
+
+- a. l’Etat-major de conduite de l’armée, pour les décisions de non-recrutement ou d’admission au recrutement, les décisions d’exclusion de l’armée ou de réintégration dans l’armée et les décision de dégradation au sens de la LAAM[^art_367-8], pour l’examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM et pour détermination de l’aptitude à une promotion ou à une nomination dans l’armée au sens de la LAAM;
+- b. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-9];
+- c. les autorités de poursuite pénale, pour la conduite de procédures pénales (art. 365, al. 2, let. a);
+- d. les services de coordination des cantons et l’Office fédéral de la justice, pour l’accomplissement de leurs tâches légales dans le cadre de la tenue du registre;
+- e. les autorités d’exécution des peines, pour l’exécution des peines et des mesures (art. 365, al. 2, let. c).[^art_367-10]
+
+<sup>2ter</sup> Le service fédéral responsable du casier judiciaire communique immédiatement à l’Etat-major de conduite de l’armée, en vue de poursuivre les buts énoncés à l’art. 365, al. 2, let. n à p:
 
 - a. les condamnations pour crime ou délit;
 - b. les mesures entraînant une privation de liberté;
-- c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^art_367-6]
+- c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^art_367-11]
 
-<sup>2ter</sup> Il communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2bis. Si l’Etat-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service chargé du casier judiciaire transmet les données relatives aux peines prononcées.[^art_367-7]
+<sup>2quater</sup> Le service responsable du casier judiciaire communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2ter. Si l’Etat-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service responsable transmet les données relatives aux peines prononcées.[^art_367-12]
 
-<sup>2quater</sup> La communication et le constat visés à l’al. 2ter peuvent être effectués par une interface entre le SIPA et le casier judiciaire.[^art_367-8]
+<sup>2quinquies</sup> La communication et le constat visés à l’al. 2quater peuvent être effectués par une interface entre le SIPA et le casier judiciaire.[^art_367-13]
 
-<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-9], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
+<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-14], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
 
 <sup>4</sup> Les données personnelles concernant les demandes d’extrait du casier judiciaire déposées dans le cadre d’enquêtes pénales en cours ne peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e.
 
-<sup>4bis</sup> L’autorité visée à l’al. 2, let. j, peut demander par écrit, avec le consentement de la personne concernée, à consulter les données personnelles de celle-ci concernant des enquêtes pénales en cours afin d’accomplir la tâche visée à l’art. 365, al. 2, let. m.[^art_367-10]
+<sup>4bis</sup> L’autorité visée à l’al. 2, let. j, peut demander par écrit, avec le consentement de la personne concernée, à consulter les données personnelles de celle-ci concernant des enquêtes pénales en cours afin d’accomplir la tâche visée à l’art. 365, al. 2, let. m.[^art_367-15]
 
 <sup>5</sup> Chaque canton désigne un service de coordination pour le traitement des données enregistrées dans le casier judiciaire.
 
@@ -5098,16 +5125,21 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - g. les autorités qui peuvent communiquer des données personnelles par écrit, celles qui peuvent introduire des données dans le casier, celles qui peuvent consulter le casier et celles auxquelles des données personnelles peuvent être communiquées cas par cas;
 - h. la transmission électronique de données à l’Office fédéral de la statistique.
 
-[^art_367-1]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1er janv. 2005 (RO 2004 4655).
-[^art_367-2]: Abrogé par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005 (RO 2004 4655).
-[^art_367-3]: RS 120
-[^art_367-4]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-[^art_367-5]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
-[^art_367-6]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
-[^art_367-7]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
-[^art_367-8]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
-[^art_367-9]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^art_367-10]: Introduit par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093; FF 2008 2379).
+[^art_367-1]: Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^art_367-2]: Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^art_367-3]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1er janv. 2005 (RO 2004 4655).
+[^art_367-4]: Abrogé par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005 (RO 2004 4655).
+[^art_367-5]: RS 120
+[^art_367-6]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
+[^art_367-7]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
+[^art_367-8]: RS 510.10
+[^art_367-9]: RS 120
+[^art_367-10]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^art_367-11]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^art_367-12]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^art_367-13]: Introduit par le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^art_367-14]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_367-15]: Introduit par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093; FF 2008 2379).
 
 #### Communication de faits donnant lieu à une <br>inscription
 
@@ -5128,23 +5160,24 @@ L’autorité fédérale compétente peut communiquer à l’Etat dont le condam
 
 <sup>2</sup> Les délais fixés à l’al. 1 sont augmentés d’une fois la durée d’une peine privative de liberté déjà inscrite.
 
-<sup>3</sup> Les jugements qui prononcent une peine privative de liberté avec sursis, une peine pécuniaire, un travail d’intérêt général ou une amende comme peine principale sont éliminés d’office après dix ans.
+<sup>3</sup> Les jugements qui prononcent une peine privative de liberté avec sursis, une privation de liberté avec sursis, une peine pécuniaire, un travail d’intérêt général ou une amende comme peine principale sont éliminés d’office après dix ans.[^art_369-4]
 
 <sup>4</sup> Les jugements qui prononcent soit une mesure institutionnelle accompagnant une peine, soit exclusivement une mesure institutionnelle sont éliminés d’office:
 
 - a. après quinze ans en cas de mesure ordonnée en vertu des art. 59 à 61 et 64;
-- b. après dix ans en cas de placement en établissement fermé au sens de l’art. 15, al. 2, DPMin.[^art_369-4]
+- b. après dix ans en cas de placement en établissement fermé au sens de l’art. 15, al. 2, DPMin;
+- c. [^art_369-5] après sept ans en cas de placement en établissement ouvert ou chez des particuliers en vertu de l’art. 15, al. 1, DPMin.[^art_369-6]
 
-<sup>4bis</sup> Les jugements qui prononcent exclusivement un traitement ambulatoire au sens de l’art. 63 sont éliminés d’office après dix ans.[^art_369-5]
+<sup>4bis</sup> Les jugements qui prononcent exclusivement un traitement ambulatoire au sens de l’art. 63 sont éliminés d’office après dix ans. Les jugements qui prononcent un traitement ambulatoire au sens de l’art. 14 DPMin sont éliminés d’office après cinq ans, si les al. 1 à 4 ne s’appliquent pas au calcul du délai.[^art_369-7]
 
-<sup>4ter</sup> Les jugements qui prononcent exclusivement une mesure au sens des art. 66 à 67*b* ou 48, 50 et 50*a* du code pénal militaire du 13 juin 1927[^art_369-6], dans sa version du 21 mars 2003[^art_369-7] sont éliminés d’office après dix ans.[^art_369-8]
+<sup>4ter</sup> Les jugements qui prononcent exclusivement une mesure au sens des art. 66 à 67*b* ou 48, 50 et 50*a* du code pénal militaire du 13 juin 1927[^art_369-8], dans sa version du 21 mars 2003[^art_369-9] sont éliminés d’office après dix ans.[^art_369-10]
 
 <sup>5</sup> Les délais fixés à l’al. 4 sont augmentés de la durée du solde de la peine.
 
 <sup>6</sup> Le délai court:
 
 - a. à compter du jour où le jugement est exécutoire, pour les jugements visés aux al. 1, 3 et 4ter;
-- b. à compter du jour de la levée de la mesure ou de la libération définitive de la personne concernée, pour les jugements visés aux al. 4 et 4bis.[^art_369-9]
+- b. à compter du jour de la levée de la mesure ou de la libération définitive de la personne concernée, pour les jugements visés aux al. 4 et 4bis.[^art_369-11]
 
 <sup>7</sup> L’inscription ne doit pas pouvoir être reconstituée après son élimination. Le jugement éliminé ne peut plus être opposé à la personne concernée.
 
@@ -5153,12 +5186,14 @@ L’autorité fédérale compétente peut communiquer à l’Etat dont le condam
 [^art_369-1]: Nouvelle teneur selon l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
 [^art_369-2]: Introduite par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
 [^art_369-3]: RS 311.1
-[^art_369-4]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^art_369-5]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^art_369-6]: RS 321.0
-[^art_369-7]: RO 2006 3389
-[^art_369-8]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^art_369-9]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^art_369-4]: Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^art_369-5]: Introduite par le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^art_369-6]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
+[^art_369-7]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire (RO 2006 3539; FF 2005 4425). Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^art_369-8]: RS 321.0
+[^art_369-9]: RO 2006 3389
+[^art_369-10]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^art_369-11]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
 
 #### Droit de <br>consultation
 
@@ -5442,11 +5477,11 @@ Le présent code entre en vigueur le 1er janvier 1942.
 
 #### Dispositions finales de la modification du 18 mars 1971[^dispositions_finales_de_la_modification_-1]
 
-[^dispositions_finales_de_la_modification_-1]: LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777; FF 1965 I 569) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1er janv. 1974 (RO 1973 1840). Abrogées par le ch. IV de la LF du 13 déc. 2002, avec effet au 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^dispositions_finales_de_la_modification_-1]: LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777; FF 1965 I 569) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1er janv. 1974 (RO 1973 1840). Abrogées par le ch. IV de la LF du 13 déc. 2002, avec effet au 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
 
 #### Dispositions finales de la modification du <br>13 décembre 2002[^dispositions_finales_de_la_modification_-2]
 
-[^dispositions_finales_de_la_modification_-2]: RO 2006 3459 3535; FF 1999 1787
+[^dispositions_finales_de_la_modification_-2]: RO 2006 3459; FF 1999 1787
 
 1\. Exécution des peines
 
