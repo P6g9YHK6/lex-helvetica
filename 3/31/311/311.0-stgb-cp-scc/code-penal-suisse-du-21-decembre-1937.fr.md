@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20110101/fr"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20110701/fr"
+version_date: "2011-07-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er janvier 2011)
+du 21 décembre 1937 (Etat le 1er juillet 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -661,14 +661,14 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 
 <sup>3</sup> En l’absence de révocation de l’accord, le ministère public et les tribunaux ordonnent le classement de la procédure.[^art_55a-5]
 
-<sup>4</sup> *...*[^art_55a-6]
+<sup>4</sup> *…*[^art_55a-6]
 
 [^art_55a-1]: Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avril 2004 (RO 2004 1403; FF 2003 1750 1779).
-[^art_55a-2]: Nouvelle teneur selon le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^art_55a-2]: Nouvelle teneur selon le ch. II 8 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^art_55a-3]: Nouvelle teneur selon l’art. 37 ch. 1 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^art_55a-4]: Nouvelle teneur selon le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^art_55a-5]: Nouvelle teneur selon le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^art_55a-6]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^art_55a-4]: Nouvelle teneur selon le ch. II 8 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^art_55a-5]: Nouvelle teneur selon le ch. II 8 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^art_55a-6]: Abrogé par le ch. II 8 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 ##### Chapitre 2 Mesures
 
@@ -728,7 +728,7 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 
 <sup>2</sup> Les lieux d’exécution des mesures thérapeutiques visés aux art. 59 à 61 doivent être séparés des lieux d’exécution des peines.
 
-[^art_58-1]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^art_58-1]: Abrogé par le ch. II 8 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 ###### 2. Mesures <br>thérapeutiques institutionnelles.
 
@@ -1142,7 +1142,7 @@ Le détenu et la personne exécutant une mesure ont droit au respect de leur dig
 - b. si, à sa libération, le détenu pouvait de bonne foi partir de l’idée qu’il n’existait contre lui aucun autre jugement exécutoire prononçant une peine privative de liberté et
 - c. si l’exécution de ce jugement risque de mettre en cause sa réinsertion.
 
-[^art_75-1]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^art_75-1]: Abrogé par le ch. II 8 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 ###### Mesures particulières de sécurité
 
@@ -1525,7 +1525,7 @@ La prescription court dès le jour où le jugement devient exécutoire. En cas d
 
 #### Art. 102*a*[^art_102a-1]
 
-[^art_102a-1]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^art_102a-1]: Abrogé par le ch. II 8 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 #### Définition
 
@@ -1549,7 +1549,7 @@ Les dispositions de la première partie du présent code s’appliquent aux cont
 
 <sup>3</sup> Les mesures entraînant une privation de liberté (art. 59 à 61 et 64), l’interdiction d’exercer une profession (art. 67) et la publication du jugement (art. 68) ne peuvent être ordonnées que dans les cas expressément prévus par la loi.
 
-[^art_105-1]: Cet article est abrogé. Voir actuellement l'art. 112 du CPP (RS 312.0).
+[^art_105-1]: Cet article est abrogé. Voir actuellement l’art. 112 du CPP (RS 312.0).
 
 #### Amende
 
@@ -1797,7 +1797,7 @@ si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime pour 
 - bbis. [^art_126-1] contre son partenaire durant le partenariat enregistré ou dans l’année qui a suivi sa dissolution judiciaire;
 - c. contre son partenaire hétérosexuel ou homosexuel pour autant qu’ils fassent ménage commun pour une durée indéterminée et que les atteintes aient été commises durant cette période ou dans l’année qui a suivi la séparation.[^art_126-2]
 
-[^art_126-1]: Introduite par le ch. 18 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_126-1]: Introduite par le ch. 18 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^art_126-2]: Introduit par le ch. I de la LF du 23 juin 1989 (RO 1989 2449; FF 1985 II 1021). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avril 2004 (RO 2004 1403; FF 2003 1750 1779).
 
 #### 4. Mise en <br>danger de <br>la vie ou de <br>la santé <br>d’autrui.
@@ -1878,14 +1878,13 @@ Celui qui aura participé à une agression dirigée contre une ou plusieurs pers
 [^art_135-3]: Introduit par le ch. I de la LF du 5 oct. 2001 (Infractions contre l’intégrité sexuelle; interdiction de la possession d’objets ou de représentations relevant de la pornographie dure), en vigueur depuis le 1er avril 2002 (RO 2002 408; FF 2000 2769).
 [^art_135-4]: Nouvelles expressions selon le ch. II 1 al. 7 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette modification dans tout le présent Livre.
 
-##### Remettre à <br>des enfants <br>des substances nocives
+##### Remise à <br>des enfants <br>de substances pouvant mettre en danger leur santé
 
 ###### Art. 136[^art_136-1]
 
-Celui qui aura remis à un enfant de moins de seize ans, ou aura mis à sa disposition des boissons alcooliques ou d’autres substances en une quantité propre à mettre en danger la santé, ou des stupéfiants au sens de la loi fédérale du 3 octobre 1951 sur les stupéfiants[^art_136-2], sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+Quiconque aura remis à un enfant de moins de seize ans ou aura mis à sa disposition des boissons alcooliques ou d’autres substances dans des quantités pouvant mettre en danger sa santé sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-[^art_136-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^art_136-2]: RS 812.121
+[^art_136-1]: Nouvelle teneur selon le ch. II de la LF du 20 mars 2008, en vigueur depuis le 1er juillet 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
 
 ### Titre 2[^titre_2infractions_contre_le_patrimoine-1] Infractions contre le patrimoine
 
@@ -2685,7 +2684,7 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 6\. …[^art_187-3]
 
 [^art_187-1]: Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^art_187-2]: Abrogé par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320)
+[^art_187-2]: Abrogé par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320).
 [^art_187-3]: Introduit par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320). Abrogé par le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants) (RO 2002 2993; FF 2000 2769).
 
 ##### Actes d’ordre sexuel avec <br>des personnes dépendantes
@@ -3493,7 +3492,7 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 [^art_263-1]: Nouvelle teneur selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
-### Titre 12bis[^titre_12bis_génocide_et_crimes_contre_l_-1] <br>Génocide et crimes contre l'humanité
+### Titre 12bis[^titre_12bis_génocide_et_crimes_contre_l_-1] <br>Génocide et crimes contre l’humanité
 
 [^titre_12bis_génocide_et_crimes_contre_l_-1]: Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2725; FF 1999 4911). Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 portant modification de lois fédérales en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
 
@@ -3540,7 +3539,7 @@ Est puni d’une peine privative de liberté à vie ou d’une peine privative d
 
 - f. inflige à une personne se trouvant sous sa garde ou sous son contrôle de grandes souffrances ou porte gravement atteinte à son intégrité corporelle ou à sa santé physique ou psychique;
 
-##### g. Atteinte au droit à l'autodétermination sexuelle
+##### g. Atteinte au droit à l’autodétermination sexuelle
 
 - g. viole une personne de sexe féminin, la détient alors qu’elle a été mise enceinte contre sa volonté dans l’intention de modifier la composition ethnique d’une population, contraint une personne à subir un acte sexuel d’une gravité comparable, la contraint à se prostituer ou la stérilise de force;
 
@@ -3564,7 +3563,7 @@ Est puni d’une peine privative de liberté à vie ou d’une peine privative d
 
 [^titre_12ter_crimes_de_guerre-1]: Introduit par le ch. I 1 de la LF du 18 juin 2010 portant modification de lois fédérales en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
 
-##### 1. Champ d'application
+##### 1. Champ d’application
 
 ###### Art. 264*b*
 
@@ -4046,7 +4045,7 @@ Ceux d’entre eux qui auront commis des violences contre les personnes ou les p
 [^art_285-5]: RS 742.147.1; le projet de loi fédérale sur les organes de sécurité des entreprises de transports publics a été rejeté lors du vote final du 20 mars 2009; corrigé par la Commission de rédaction.
 [^art_285-6]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
-#### Empêchement d'accomplir un acte officiel
+#### Empêchement d’accomplir un acte officiel
 
 ##### Art. 286[^art_286-1]
 
@@ -4422,7 +4421,7 @@ La révélation demeure punissable alors même que la charge ou l’emploi a pri
 
 ##### Art. 321
 
-1\. Les ecclésiastiques, avocats, défenseurs en justice, notaires, contrôleurs astreints au secret professionnel en vertu du code des obligations[^art_321-1], médecins, dentistes, pharmaciens, sages-femmes, ainsi que leurs auxiliaires, qui auront révélé un secret à eux confié en vertu de leur profession ou dont ils avaient eu connaissance dans l’exercice de celle-ci, seront, sur plainte, punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+1\. Les ecclésiastiques, avocats, défenseurs en justice, notaires, conseils en brevets, contrôleurs astreints au secret professionnel en vertu du code des obligations[^art_321-1], médecins, dentistes, pharmaciens, sages-femmes, ainsi que leurs auxiliaires, qui auront révélé un secret à eux confié en vertu de leur profession ou dont ils avaient eu connaissance dans l’exercice de celle-ci, seront, sur plainte, punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^art_321-2]
 
 Seront punis de la même peine les étudiants qui auront révélé un secret dont ils avaient eu connaissance à l’occasion de leurs études.
 
@@ -4433,6 +4432,7 @@ La révélation demeure punissable alors même que le détenteur du secret n’e
 3\. Demeurent réservées les dispositions de la législation fédérale et cantonale statuant une obligation de renseigner une autorité ou de témoigner en justice.
 
 [^art_321-1]: RS 220
+[^art_321-2]: Nouvelle teneur selon le ch. 4 de l'annexe à la loi du 20 mars 2009 sur les conseils en brevets, en vigueur depuis le 1er juillet 2011 (RO 2011 2259; FF 2008 327).
 
 #### Secret <br>professionnel <br>en matière <br>de recherche médicale
 
@@ -4777,23 +4777,23 @@ Lorsqu’une prescription du droit fédéral renvoie à une disposition modifié
 
 <sup>2</sup> Ils peuvent édicter des sanctions pour les infractions au droit administratif et au droit de procédure cantonaux.
 
-### Titre 2[^titre_2-1] ...
+### Titre 2[^titre_2-1] …
 
-[^titre_2-1]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^titre_2-1]: Abrogé par le ch. II 8 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
-### Titre 3[^titre_3-1] <br>...
+### Titre 3[^titre_3-1] <br>…
 
-[^titre_3-1]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^titre_3-1]: Abrogé par le ch. II 8 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 #### Art. 336 à 338
 
 ### Titre 4 Entraide en matière de police[^titre_4entraide_en_matière_de_police-1]
 
-[^titre_4entraide_en_matière_de_police-1]: Nouvelle teneur selon le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^titre_4entraide_en_matière_de_police-1]: Nouvelle teneur selon le ch. II 8 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 #### Art. 339 à 348
 
-#### 1. ...
+#### 1. …
 
 ##### Art. 349[^art_349-1]
 
@@ -4867,7 +4867,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 [^art_354-4]: RS 363
 [^art_354-5]: Nouvelle teneur selon le ch. 5 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
 
-#### 4. ...
+#### 4. …
 
 ##### Art. 355[^art_355-1]
 
@@ -4907,7 +4907,7 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 [^art_355c-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593).
 [^art_355c-2]: Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la création de droits et d’obligations entre ces Etats dans le domaine de la coopération Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32).
 
-###### 5ter ...
+###### 5ter …
 
 ###### Art. 355*d*[^art_355d-1]
 
@@ -4951,7 +4951,7 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 - c. des garanties suffisantes permettent d’assurer un niveau de protection adéquat des données.
 
 [^art_355f-1]: Introduit par le ch. 4 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
-[^art_355f-2]: Les accords d’association à Schengen comprennent les accords suivants: a. Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); b. Ac. du 26 oct. 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs (RS 0.362.1); c. Ac. du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32); d. Ac. du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne (RS 0.362.33); e. Prot. du 28 fév. 2008 entre l’Union européenne, la Communauté européenne, la Suisse et la Principauté de Liechtenstein relatif à l’adhésion de la Principauté du Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311; non encore entré en vigueur).
+[^art_355f-2]: Les accords d’association à Schengen comprennent les accords suivants: a. Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); b. Ac. du 26 oct. 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs (RS 0.362.1); c. Ac. du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32); d. Ac. du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne (RS 0.362.33); e. Prot. du 28 fév. 2008 entre l’Union européenne, la Communauté européenne, la Suisse et la Principauté de Liechtenstein relatif à l’adhésion de la Principauté du Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311).
 
 ###### b. A une per- <br>sonne physique <br>ou morale
 
@@ -4974,7 +4974,7 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 
 ###### Art. 356 à 361[^art_356-1]
 
-[^art_356-1]: Abrogés par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^art_356-1]: Abrogés par le ch. II 8 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 ##### 6. Avis concernant la pornographie
 
@@ -4986,9 +4986,9 @@ Lorsqu’une autorité d’instruction constate que des objets pornographiques (
 
 #### Art. 363[^art_363-1]
 
-[^art_363-1]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^art_363-1]: Abrogé par le ch. II 8 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
-#### ...
+#### …
 
 ##### Art. 364
 
@@ -5050,23 +5050,22 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - c. les communications provenant de l’étranger qui concernent des jugements prononcés à l’étranger et donnent lieu à une inscription en vertu du présent code;
 - d. les faits qui entraînent une modification des inscriptions portées au casier.
 
-<sup>3</sup> Les jugements concernant les mineurs ne sont inscrits que si ceux-ci ont été sanctionnés en relation avec un crime ou un délit:
+<sup>3</sup> Les condamnations de mineurs ne sont inscrites que si ceux-ci ont été condamnés:
 
-- a. par une privation de liberté (art. 25 DPMin[^art_366-1]);
-- b. par un placement (art. 15 DPMin);
-- c. par un traitement ambulatoire (art. 14 DPMin).[^art_366-2]
+- a. à une privation de liberté (art. 25 DPMin[^art_366-1]);
+- b. à un placement en établissement fermé (art. 15, al. 2, DPMin).[^art_366-2]
 
 <sup>4</sup> Sont également mentionnées dans le casier judiciaire les personnes contre lesquelles une procédure pénale pour crime ou délit est pendante en Suisse.[^art_366-3]
 
 [^art_366-1]: RS 311.1
-[^art_366-2]: Introduit par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, (RO 2006 3545; FF 1999 1787). Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^art_366-2]: Introduit par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
 [^art_366-3]: Anciennement al. 3.
 
 #### Traitement et consultation des données
 
 ##### Art. 367
 
-<sup>1</sup> Les données personnelles relatives aux jugements visés à l’art. 366, al. 1 à 3 sont traitées par les autorités suivantes:[^art_367-1]
+<sup>1</sup> Les données personnelles relatives aux condamnations (art. 366, al. 2) sont traitées par les autorités suivantes:
 
 - a. l’Office fédéral de la justice;
 - b. les autorités de poursuite pénale;
@@ -5074,43 +5073,35 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - d. les autorités d’exécution des peines;
 - e les services de coordination des cantons.
 
-<sup>2</sup> Les données personnelles relatives aux jugements visés à l’art. 366, al. 1, 2 et 3, let. a et b, peuvent être consultées en ligne par les autorités suivantes:[^art_367-2]
+<sup>2</sup> Ces données peuvent être consultées en ligne par les autorités suivantes:
 
 - a. les autorités énumérées à l’al. 1;
 - b. le Ministère public de la Confédération;
 - c. l’Office fédéral de la police, dans le cadre des enquêtes de police judiciaire;
 - d. le Groupe du personnel de l’armée;
-- e. [^art_367-3] l’Office fédéral des migrations;
-- f. …[^art_367-4]
+- e. [^art_367-1] l’Office fédéral des migrations;
+- f. …[^art_367-2]
 - g. les autorités cantonales de la police des étrangers;
 - h. les autorités cantonales chargées de la circulation routière;
-- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-5];
-- j. [^art_367-6] l’organe d’exécution du service civil;
-- k. [^art_367-7] les services cantonaux chargés de l’exclusion du service de protection civile.
+- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-3];
+- j. [^art_367-4] l’organe d’exécution du service civil;
+- k. [^art_367-5] les services cantonaux chargés de l’exclusion du service de protection civile.
 
-<sup>2bis</sup> Les données personnelles relatives aux jugements visés à l’art. 366, al. 3, let. c, peuvent aussi être consultées en ligne par les autorités suivantes:
-
-- a. l’Etat-major de conduite de l’armée, pour les décisions de non-recrutement ou d’admission au recrutement, les décisions d’exclusion de l’armée ou de réintégration dans l’armée et les décision de dégradation au sens de la LAAM[^art_367-8], pour l’examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM et pour détermination de l’aptitude à une promotion ou à une nomination dans l’armée au sens de la LAAM;
-- b. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-9];
-- c. les autorités de poursuite pénale, pour la conduite de procédures pénales (art. 365, al. 2, let. a);
-- d. les services de coordination des cantons et l’Office fédéral de la justice, pour l’accomplissement de leurs tâches légales dans le cadre de la tenue du registre;
-- e. les autorités d’exécution des peines, pour l’exécution des peines et des mesures (art. 365, al. 2, let. c).[^art_367-10]
-
-<sup>2ter</sup> Le service fédéral responsable du casier judiciaire communique immédiatement à l’Etat-major de conduite de l’armée, en vue de poursuivre les buts énoncés à l’art. 365, al. 2, let. n à p:
+<sup>2bis</sup> Le service fédéral responsable du casier judiciaire communique immédiatement à l’Etat-major de conduite de l’armée, en vue de poursuivre les buts énoncés à l’art. 365, al. 2, let. n à p:
 
 - a. les condamnations pour crime ou délit;
 - b. les mesures entraînant une privation de liberté;
-- c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^art_367-11]
+- c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^art_367-6]
 
-<sup>2quater</sup> Le service responsable du casier judiciaire communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2ter. Si l’Etat-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service responsable transmet les données relatives aux peines prononcées.[^art_367-12]
+<sup>2ter</sup> Il communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2bis. Si l’Etat-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service chargé du casier judiciaire transmet les données relatives aux peines prononcées.[^art_367-7]
 
-<sup>2quinquies</sup> La communication et le constat visés à l’al. 2quater peuvent être effectués par une interface entre le SIPA et le casier judiciaire.[^art_367-13]
+<sup>2quater</sup> La communication et le constat visés à l’al. 2ter peuvent être effectués par une interface entre le SIPA et le casier judiciaire.[^art_367-8]
 
-<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-14], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
+<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-9], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
 
 <sup>4</sup> Les données personnelles concernant les demandes d’extrait du casier judiciaire déposées dans le cadre d’enquêtes pénales en cours ne peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e.
 
-<sup>4bis</sup> L’autorité visée à l’al. 2, let. j, peut demander par écrit, avec le consentement de la personne concernée, à consulter les données personnelles de celle-ci concernant des enquêtes pénales en cours afin d’accomplir la tâche visée à l’art. 365, al. 2, let. m.[^art_367-15]
+<sup>4bis</sup> L’autorité visée à l’al. 2, let. j, peut demander par écrit, avec le consentement de la personne concernée, à consulter les données personnelles de celle-ci concernant des enquêtes pénales en cours afin d’accomplir la tâche visée à l’art. 365, al. 2, let. m.[^art_367-10]
 
 <sup>5</sup> Chaque canton désigne un service de coordination pour le traitement des données enregistrées dans le casier judiciaire.
 
@@ -5125,21 +5116,16 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - g. les autorités qui peuvent communiquer des données personnelles par écrit, celles qui peuvent introduire des données dans le casier, celles qui peuvent consulter le casier et celles auxquelles des données personnelles peuvent être communiquées cas par cas;
 - h. la transmission électronique de données à l’Office fédéral de la statistique.
 
-[^art_367-1]: Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^art_367-2]: Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^art_367-3]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1er janv. 2005 (RO 2004 4655).
-[^art_367-4]: Abrogé par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005 (RO 2004 4655).
-[^art_367-5]: RS 120
-[^art_367-6]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-[^art_367-7]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
-[^art_367-8]: RS 510.10
-[^art_367-9]: RS 120
-[^art_367-10]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^art_367-11]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^art_367-12]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^art_367-13]: Introduit par le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^art_367-14]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^art_367-15]: Introduit par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093; FF 2008 2379).
+[^art_367-1]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1er janv. 2005 (RO 2004 4655).
+[^art_367-2]: Abrogé par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005 (RO 2004 4655).
+[^art_367-3]: RS 120
+[^art_367-4]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
+[^art_367-5]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
+[^art_367-6]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
+[^art_367-7]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
+[^art_367-8]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
+[^art_367-9]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_367-10]: Introduit par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093; FF 2008 2379).
 
 #### Communication de faits donnant lieu à une <br>inscription
 
@@ -5160,24 +5146,23 @@ L’autorité fédérale compétente peut communiquer à l’Etat dont le condam
 
 <sup>2</sup> Les délais fixés à l’al. 1 sont augmentés d’une fois la durée d’une peine privative de liberté déjà inscrite.
 
-<sup>3</sup> Les jugements qui prononcent une peine privative de liberté avec sursis, une privation de liberté avec sursis, une peine pécuniaire, un travail d’intérêt général ou une amende comme peine principale sont éliminés d’office après dix ans.[^art_369-4]
+<sup>3</sup> Les jugements qui prononcent une peine privative de liberté avec sursis, une peine pécuniaire, un travail d’intérêt général ou une amende comme peine principale sont éliminés d’office après dix ans.
 
 <sup>4</sup> Les jugements qui prononcent soit une mesure institutionnelle accompagnant une peine, soit exclusivement une mesure institutionnelle sont éliminés d’office:
 
 - a. après quinze ans en cas de mesure ordonnée en vertu des art. 59 à 61 et 64;
-- b. après dix ans en cas de placement en établissement fermé au sens de l’art. 15, al. 2, DPMin;
-- c. [^art_369-5] après sept ans en cas de placement en établissement ouvert ou chez des particuliers en vertu de l’art. 15, al. 1, DPMin.[^art_369-6]
+- b. après dix ans en cas de placement en établissement fermé au sens de l’art. 15, al. 2, DPMin.[^art_369-4]
 
-<sup>4bis</sup> Les jugements qui prononcent exclusivement un traitement ambulatoire au sens de l’art. 63 sont éliminés d’office après dix ans. Les jugements qui prononcent un traitement ambulatoire au sens de l’art. 14 DPMin sont éliminés d’office après cinq ans, si les al. 1 à 4 ne s’appliquent pas au calcul du délai.[^art_369-7]
+<sup>4bis</sup> Les jugements qui prononcent exclusivement un traitement ambulatoire au sens de l’art. 63 sont éliminés d’office après dix ans.[^art_369-5]
 
-<sup>4ter</sup> Les jugements qui prononcent exclusivement une mesure au sens des art. 66 à 67*b* ou 48, 50 et 50*a* du code pénal militaire du 13 juin 1927[^art_369-8], dans sa version du 21 mars 2003[^art_369-9] sont éliminés d’office après dix ans.[^art_369-10]
+<sup>4ter</sup> Les jugements qui prononcent exclusivement une mesure au sens des art. 66 à 67*b* ou 48, 50 et 50*a* du code pénal militaire du 13 juin 1927[^art_369-6], dans sa version du 21 mars 2003[^art_369-7] sont éliminés d’office après dix ans.[^art_369-8]
 
 <sup>5</sup> Les délais fixés à l’al. 4 sont augmentés de la durée du solde de la peine.
 
 <sup>6</sup> Le délai court:
 
 - a. à compter du jour où le jugement est exécutoire, pour les jugements visés aux al. 1, 3 et 4ter;
-- b. à compter du jour de la levée de la mesure ou de la libération définitive de la personne concernée, pour les jugements visés aux al. 4 et 4bis.[^art_369-11]
+- b. à compter du jour de la levée de la mesure ou de la libération définitive de la personne concernée, pour les jugements visés aux al. 4 et 4bis.[^art_369-9]
 
 <sup>7</sup> L’inscription ne doit pas pouvoir être reconstituée après son élimination. Le jugement éliminé ne peut plus être opposé à la personne concernée.
 
@@ -5186,14 +5171,12 @@ L’autorité fédérale compétente peut communiquer à l’Etat dont le condam
 [^art_369-1]: Nouvelle teneur selon l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
 [^art_369-2]: Introduite par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
 [^art_369-3]: RS 311.1
-[^art_369-4]: Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^art_369-5]: Introduite par le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^art_369-6]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
-[^art_369-7]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire (RO 2006 3539; FF 2005 4425). Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^art_369-8]: RS 321.0
-[^art_369-9]: RO 2006 3389
-[^art_369-10]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^art_369-11]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^art_369-4]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
+[^art_369-5]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^art_369-6]: RS 321.0
+[^art_369-7]: RO 2006 3389
+[^art_369-8]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^art_369-9]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
 
 #### Droit de <br>consultation
 
