@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20110701/it"
-version_date: "2011-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20111001/it"
+version_date: "2011-10-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 1° luglio 2011)
+del 21 dicembre 1937 (Stato 1° ottobre 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -932,7 +932,7 @@ Se l’autore è stato così duramente colpito dalle conseguenze dirette del suo
 
 ##### Art. 64c[^art_64c-1]
 
-<sup>1</sup> In caso di internamento a vita secondo l’articolo 64 capoverso 1<sup>bis</sup>, l’autorità competente esamina, d’ufficio o su richiesta, se vi sono nuove conoscenze scientifiche che permettano di prevedere che l’autore possa essere curato in modo da non costituire più un pericolo per la collettività. Essa decide fondandosi sul rapporto della commissione peritale federale incaricata di valutare l’idoneità alla terapia dei criminali  internati a vita.
+<sup>1</sup> In caso di internamento a vita secondo l’articolo 64 capoverso 1<sup>bis</sup>, l’autorità competente esamina, d’ufficio o su richiesta, se vi sono nuove conoscenze scientifiche che permettano di prevedere che l’autore possa essere curato in modo da non costituire più un pericolo per la collettività. Essa decide fondandosi sul rapporto della commissione peritale federale incaricata di valutare l’idoneità alla terapia dei criminali internati a vita.
 
 <sup>2</sup> Se conclude che l’autore può essere curato, l’autorità competente gli propone un trattamento. Tale trattamento si svolge in un’istituzione chiusa. Le disposizioni in materia di esecuzione dell’internamento a vita restano applicabili fino alla soppressione dell’internamento secondo il capoverso 3.
 
@@ -1486,7 +1486,7 @@ Sono contravvenzioni i reati cui è comminata la multa.
 
 Le disposizioni della parte prima del presente Codice si applicano anche alle contravvenzioni, con le modifiche qui appresso.
 
-### Inapplicabilità  o applicabilità condizionale
+### Inapplicabilità o applicabilità condizionale
 
 #### Art. 105
 
@@ -2559,7 +2559,7 @@ la salute della vittima è stata seriamente esposta a pericolo.
 
 4.[^art_185-2]  Se il colpevole desiste dalla coazione e lascia libera la vittima, la pena può essere attenuata (art. 48a).
 
-<sup>5.</sup> È punibile anche chi commette il reato all’estero, se è arrestato in Svizzera e non è estradato. L’articolo 3 capoverso 2 è applicabile.[^art_185-3]
+<sup>5.</sup> È punibile anche chi commette il reato all’estero, se è arrestato in Svizzera e non è estradato. L’articolo 7 capoversi 4 e 5 è applicabile.[^art_185-3]
 
 [^art_185-1]: Nuovo testo giusta il n. I della LF del 9 ott. 1981, in vigore dal 1° ott. 1982 (RU 1982 1530; FF 1980 I 1032). 
 [^art_185-2]: Nuovo testo giusta il n. II 2 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
@@ -3913,16 +3913,17 @@ Chiunque con manovre illecite procura di conoscere il voto dato da singoli elett
 
 1.[^art_285-1] Chiunque con violenza o minaccia impedisce a un’autorità, a un membro di un’autorità o a un funzionario di compiere un atto che entra nelle loro attribuzioni, oppure li costringe a un tale atto o mentre lo adempiono commette contro di loro vie di fatto, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-Sono considerati funzionari anche gli impiegati di imprese ai sensi della legge federale del 20 dicembre 1957[^art_285-2] sulle ferrovie, della legge del 20 marzo 2009[^art_285-3] sul trasporto di viaggiatori, della legge del 19 dicembre 2008[^art_285-4] sul trasporto di merci e della legge federale del 18 febbraio 1878[^art_285-5] sulla polizia delle strade ferrate.
+Sono considerati funzionari anche gli impiegati di imprese ai sensi della legge federale del 20 dicembre 1957[^art_285-2] sulle ferrovie, della legge del 20 marzo 2009[^art_285-3] sul trasporto di viaggiatori, della legge del 19 dicembre 2008[^art_285-4] sul trasporto di merci, come pure gli impiegati delle organizzazioni incaricate ai sensi della legge federale del 18 giugno 2010[^art_285-5] sugli organi di sicurezza delle imprese di trasporto pubblico e autorizzate dall’Ufficio federale dei trasporti.[^art_285-6]
 
-<sup>2.</sup> Se il reato è commesso da un assembramento di persone, chiunque vi partecipa è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. I compartecipi che hanno commesso atti di violenza contro le persone o le cose, sono puniti con una pena detentiva sino a tre anni o con una pena pecuniaria non inferiore a 30 aliquote giornaliere.[^art_285-6]
+2\.  Se il reato è commesso da un assembramento di persone, chiunque vi partecipa è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. I compartecipi che hanno commesso atti di violenza contro le persone o le cose, sono puniti con una pena detentiva sino a tre anni o con una pena pecuniaria non inferiore a 30 aliquote giornaliere.[^art_285-7]
 
 [^art_285-1]: Nuovo testo giusta il n. II 5 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2011 (RU 2009 5597 5629; FF 2183, 2007 2457). 
 [^art_285-2]: RS 742.101
 [^art_285-3]: RS 745.1
 [^art_285-4]: RS 742.41
-[^art_285-5]: RS 742.147.1. Il progetto di LF sugli organi di sicurezza delle imprese di trasporti pubblici è stato respinto in votazione finale il 20 mar. 2009; rettifica della Commissione di redazione dell’AF. 
-[^art_285-6]: Nuovo testo di parte del per. giusta il n. II 1 cpv. 16 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
+[^art_285-5]: RS 745.2
+[^art_285-6]: Nuovo testo giusta l’art. 11 cpv. 2 della LF del 18 giu. 2010 sugli organi di sicurezza delle imprese di trasporto pubblico, in vigore dal 1° ott. 2011 (RU 2011 3961; FF 2010 793 817). 
+[^art_285-7]: Nuovo testo di parte del per. giusta il n. II 1 cpv. 16 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 
 ### Impedimento di atti dell’autorità
 
@@ -3930,13 +3931,14 @@ Sono considerati funzionari anche gli impiegati di imprese ai sensi della legge 
 
 Chiunque impedisce a un’autorità, a un membro di un’autorità o a un funzionario di compiere un atto che entra nelle loro attribuzioni, è punito con una pena pecuniaria sino a 30 aliquote giornaliere.
 
-Sono considerati funzionari anche gli impiegati di imprese ai sensi della legge federale del 20 dicembre 1957[^art_286-2] sulle ferrovie, della legge del 20 marzo 2009[^art_286-3] sul trasporto di viaggiatori, della legge del 19 dicembre 2008[^art_286-4] sul trasporto di merci e della legge federale del 18 febbraio 1878[^art_286-5] sulla polizia delle strade ferrate.
+Sono considerati funzionari anche gli impiegati di imprese ai sensi della legge federale del 20 dicembre 1957[^art_286-2] sulle ferrovie, della legge del 20 marzo 2009[^art_286-3] sul trasporto di viaggiatori, della legge del 19 dicembre 2008[^art_286-4] sul trasporto di merci, come pure gli impiegati delle organizzazioni incaricate ai sensi della legge federale del 18 giugno 2010[^art_286-5] sugli organi di sicurezza delle imprese di trasporto pubblico e autorizzate dall’Ufficio federale dei trasporti.[^art_286-6]
 
 [^art_286-1]: Nuovo testo giusta il n. II 5 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457). 
 [^art_286-2]: RS 742.101
 [^art_286-3]: RS 745.1
 [^art_286-4]: RS 742.41
-[^art_286-5]: RS 742.147.1. Il progetto di LF sugli organi di sicurezza delle imprese di trasporti pubblici è stato respinto in votazione finale il 20 mar. 2009; rettifica della Commissione di redazione dell’AF. 
+[^art_286-5]: RS 745.2
+[^art_286-6]: Nuovo testo giusta l’art. 11 cpv. 2 della LF del 18 giu. 2010 sugli organi di sicurezza delle imprese di trasporto pubblico, in vigore dal 1° ott. 2011 (RU 2011 3961; FF 2010 793 817). 
 
 ### Usurpazione di funzioni
 
@@ -4254,7 +4256,7 @@ sono puniti con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 
 ### Atti non punibili
 
-#### Art. 317<sup>bis 277</sup>
+#### Art. 317<sup>bis 279</sup>
 
 <sup>1</sup> Non è punibile giusta gli articoli 251, 252, 255 e 317 colui che, con l’approvazione del giudice, allestisce, altera o utilizza, nel quadro di un’inchiesta mascherata, documenti atti a costituire o conservare la sua identità fittizia.
 
@@ -4290,7 +4292,7 @@ La rivelazione del segreto è punibile anche dopo la cessazione della carica o d
 
 #### Art. 321
 
-<sup>1.</sup> Gli ecclesiastici, gli avvocati, i difensori, i notai, i consulenti in brevetti, i revisori tenuti al segreto professionale in virtù del Codice delle obbligazioni[^art_321-1], i medici, i dentisti, i farmacisti, le levatrici, come pure gli ausiliari di questi professionisti, che rivelano segreti a loro confidati per ragione della loro professione o di cui hanno avuto notizia nell’esercizio della medesima sono puniti, a querela di parte, con una pena detentiva sino a tre anni o con una pena pecuniaria[^art_321-2].<sup>280</sup> Sono parimente puniti gli studenti che rivelano un segreto di cui hanno avuto notizia nel corso dei loro studi.
+<sup>1.</sup> Gli ecclesiastici, gli avvocati, i difensori, i notai, i consulenti in brevetti, i revisori tenuti al segreto professionale in virtù del Codice delle obbligazioni[^art_321-1], i medici, i dentisti, i farmacisti, le levatrici, come pure gli ausiliari di questi professionisti, che rivelano segreti a loro confidati per ragione della loro professione o di cui hanno avuto notizia nell’esercizio della medesima sono puniti, a querela di parte, con una pena detentiva sino a tre anni o con una pena pecuniaria[^art_321-2].<sup>282</sup> Sono parimente puniti gli studenti che rivelano un segreto di cui hanno avuto notizia nel corso dei loro studi.
 
 La rivelazione del segreto è punibile anche dopo la cessazione dell’esercizio della professione o dopo la fine degli studi.
 
@@ -4357,15 +4359,15 @@ La rivelazione del segreto è punibile anche dopo la cessazione dell’esercizio
 
 ### Mancata opposizione a una pubblicazione punibile
 
-#### Art. 322<sup>bis 286</sup>
+#### Art. 322<sup>bis 288</sup>
 
 Chiunque, in quanto responsabile giusta l’articolo 28 capoversi 2 e 3[^art_322-4], intenzionalmente non impedisce una pubblicazione con la quale è commesso un reato è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. Se ha agito per negligenza, la pena è la multa.
 
 [^art_322-4]: Nuova testo di parte del per. giusta il n. II 2 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 
-## Titolo diciannovesimo:[^titolo_diciannovesimo_288-1]
+## Titolo diciannovesimo:[^titolo_diciannovesimo_290-1]
 
-[^titolo_diciannovesimo_288-1]: Introdotto dal n. I 1 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121; FF 1999 4721). 
+[^titolo_diciannovesimo_290-1]: Introdotto dal n. I 1 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121; FF 1999 4721). 
 
 ## Della corruzione
 
@@ -4422,9 +4424,9 @@ chiunque in qualità di membro di un’autorità giudiziaria o di un’altra aut
 
 [^art_322-7]: Abrogato dal n. II 2 della LF del 13 dic. 2002, con effetto dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 
-## Titolo ventesimo:[^titolo_ventesimo_292-1]
+## Titolo ventesimo:[^titolo_ventesimo_294-1]
 
-[^titolo_ventesimo_292-1]: Originariamente tit. diciannovesimo.
+[^titolo_ventesimo_294-1]: Originariamente tit. diciannovesimo.
 
 ## Delle contravvenzioni a disposizioni del diritto federale
 
@@ -4473,7 +4475,7 @@ chiunque intenzionalmente o per negligenza non ottempera all’obbligo imposto d
 
 ### Infrazioni alle disposizioni sulla protezione dei conduttori di locali d’abitazione e commerciali
 
-#### Art. 325<sup>bis 300</sup>
+#### Art. 325<sup>bis 302</sup>
 
 Chiunque, minacciando svantaggi, segnatamente lo scioglimento successivo del rapporto di locazione, impedisce o tenta di impedire il conduttore a contestare pigioni od altre pretese del locatore,
 
@@ -4491,7 +4493,7 @@ chiunque impone o tenta di imporre illecitamente pigioni o altre pretese dopo il
 
 ### 2. Nel caso dell’articolo 325bis
 
-#### Art. 326<sup>bis 304</sup>
+#### Art. 326<sup>bis 306</sup>
 
 <sup>1</sup> Se una delle infrazioni previste nell’articolo 325<sup>bis</sup> è commessa nella gestione degli affari di una persona giuridica, di una società in nome collettivo o in accomandita o di una ditta individuale[^art_326-2], o altrimenti nell’esercizio di incombenze d’affari o di servizio per terze persone, le disposizioni penali si applicano alle persone fisiche che l’hanno commessa.
 
@@ -4582,9 +4584,9 @@ Chiunque non dà l’avviso prescritto dall’articolo 720 capoverso 2, 720a e 7
 [^art_332-1]: Nuovo testo giusta il n. III della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207). 
 [^art_332-2]: RS 210
 
-## Libro terzo:[^libro_terzo_316-1]
+## Libro terzo:[^libro_terzo_318-1]
 
-[^libro_terzo_316-1]: Nuovo testo giusta il n. III della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
+[^libro_terzo_318-1]: Nuovo testo giusta il n. III della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 
 ## Dell’attuazione e dell’applicazione del Codice penale Titolo primo: Della relazione del presente Codice con altre leggi della Confederazione e con le leggi dei Cantoni 
 
@@ -4633,15 +4635,15 @@ Se in una disposizione di diritto penale è fatto riferimento a norme modificate
 
 <sup>2</sup> Essi possono comminare sanzioni per le violazioni delle disposizioni cantonali in materia di amministrazione e di procedura.
 
-## Titolo secondo:[^titolo_secondo_318-1] …
+## Titolo secondo:[^titolo_secondo_320-1] …
 
-[^titolo_secondo_318-1]: Abrogato dal n. II 8 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
+[^titolo_secondo_320-1]: Abrogato dal n. II 8 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
 
 ### Art. 336 a 338
 
-## Titolo terzo:[^titolo_terzo_319-1]…
+## Titolo terzo:[^titolo_terzo_321-1]…
 
-[^titolo_terzo_319-1]: Abrogato dal n. II 8 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
+[^titolo_terzo_321-1]: Abrogato dal n. II 8 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
 
 ### Art. 339 a 348
 
@@ -4657,7 +4659,7 @@ Se in una disposizione di diritto penale è fatto riferimento a norme modificate
 
 ### 2. Collaborazione con INTERPOL
 
-#### a. Competenza322
+#### a. Competenza324
 
 ##### Art. 350
 
@@ -4860,7 +4862,7 @@ L’autorità istruttoria, se accerta che oggetti pornografici (art. 197 n. 3) s
 
 [^art_363-1]: Abrogato dal n. II 8 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
 
-### …353
+### …355
 
 #### Art. 364
 
@@ -5188,9 +5190,9 @@ Le decisioni passate in giudicato e pronunciate in applicazione del diritto pena
 
 <sup>3</sup> I Cantoni emanano disposizioni dettagliate sulla partecipazione alle spese da parte dei condannati.
 
-## Titolo settimo a:[^titolo_settimo_a_394-1]
+## Titolo settimo a:[^titolo_settimo_a_396-1]
 
-[^titolo_settimo_a_394-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961; FF 2006 807). 
+[^titolo_settimo_a_396-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961; FF 2006 807). 
 
 ## Responsabilità in caso di soppressione dell’internamento a vita 
 
