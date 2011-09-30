@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20110701/fr"
-version_date: "2011-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20111001/fr"
+version_date: "2011-10-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er juillet 2011)
+du 21 décembre 1937 (Etat le 1er octobre 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -4032,18 +4032,19 @@ Celui qui, par des procédés illicites, aura réussi à découvrir dans quel se
 
 1.[^art_285-1] Celui qui, en usant de violence ou de menace, aura empêché une autorité, un membre d’une autorité ou un fonctionnaire de faire un acte entrant dans ses fonctions, les aura contraints à faire un tel acte ou se sera livré à des voies de fait sur eux pendant qu’ils y procédaient, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-Les personnes employées par des entreprises conformément à la loi fédérale du 20 décembre 1957 sur les chemins de fer[^art_285-2], à la loi du 20 mars 2009 sur le transport de voyageurs[^art_285-3], à la loi du 19 décembre 2008 sur le transport de marchandises[^art_285-4] ainsi qu’à la loi fédérale du 18 février 1878 concernant la police des chemins de fer[^art_285-5], sont également considérées comme des fonctionnaires.
+Les employés des entreprises définies par la loi du 20 décembre 1957 sur les chemins de fer[^art_285-2], la loi du 20 mars 2009 sur le transport de voyageurs[^art_285-3] et la loi du 19 décembre 2008 sur le transport ferroviaire de marchandises[^art_285-4] ainsi que les employés des organisations mandatées conformément à la loi fédérale du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics[^art_285-5] et pourvues d’une autorisation de l’Office fédéral des transports sont également considérés comme des fonctionnaires.[^art_285-6]
 
 2\. Si l’infraction a été commise par une foule ameutée, tous ceux qui auront pris part à l’attroupement seront punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-Ceux d’entre eux qui auront commis des violences contre les personnes ou les propriétés seront punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins.[^art_285-6]
+Ceux d’entre eux qui auront commis des violences contre les personnes ou les propriétés seront punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins.[^art_285-7]
 
 [^art_285-1]: Nouvelle teneur selon le ch. II 5 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 [^art_285-2]: RS 742.101
 [^art_285-3]: RS 745.1
 [^art_285-4]: RS 742.41
-[^art_285-5]: RS 742.147.1; le projet de loi fédérale sur les organes de sécurité des entreprises de transports publics a été rejeté lors du vote final du 20 mars 2009; corrigé par la Commission de rédaction.
-[^art_285-6]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^art_285-5]: RS 745.2
+[^art_285-6]: Nouvelle teneur selon l’art. 11 al. 2 de la LF du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics, en vigueur depuis le 1er oct. 2011 (RO 2011 3961; FF 2010 821 845)
+[^art_285-7]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
 #### Empêchement d’accomplir un acte officiel
 
@@ -4051,13 +4052,14 @@ Ceux d’entre eux qui auront commis des violences contre les personnes ou les p
 
 Celui qui aura empêché une autorité, un membre d’une autorité ou un fonctionnaire d’accomplir un acte entrant dans ses fonctions sera puni d’une peine pécuniaire de 30 jours-amende au plus.
 
-Les personnes employées par des entreprises conformément à la loi fédérale du 20 décembre 1957 sur les chemins de fer[^art_286-2], à la loi du 20 mars 2009 sur le transport de voyageurs[^art_286-3], à la loi du 19 décembre 2008 sur le transport de marchandises[^art_286-4] ainsi qu’à la loi fédérale du 18 février 1878 concernant la police des chemins de fer[^art_286-5], sont également considérées comme des fonctionnaires.
+Les employés des entreprises définies par la loi du 20 décembre 1957 sur les chemins de fer[^art_286-2], la loi du 20 mars 2009 sur le transport de voyageurs[^art_286-3] et la loi du 19 décembre 2008 sur le transport ferroviaire de marchandises[^art_286-4] ainsi que les employés des organisations mandatées conformément à la loi fédérale du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics[^art_286-5] et pourvues d’une autorisation de l’Office fédéral des transports sont également considérés comme des fonctionnaires.[^art_286-6]
 
 [^art_286-1]: Nouvelle teneur selon le ch. II 5 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 [^art_286-2]: RS 742.101
 [^art_286-3]: RS 745.1
 [^art_286-4]: RS 742.41
-[^art_286-5]: RS 742.147.1; le projet de loi fédérale sur les organes de sécurité des entreprises de transports publics a été rejeté lors du vote final du 20 mars 2009; corrigé par la Commission de rédaction.
+[^art_286-5]: RS 745.2
+[^art_286-6]: Nouvelle teneur selon l’art. 11 al. 2 de la LF du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics, en vigueur depuis le 1er oct. 2011 (RO 2011 3961; FF 2010 821 845)
 
 #### Usurpation <br>de fonctions
 
@@ -4421,7 +4423,7 @@ La révélation demeure punissable alors même que la charge ou l’emploi a pri
 
 ##### Art. 321
 
-1\. Les ecclésiastiques, avocats, défenseurs en justice, notaires, conseils en brevets, contrôleurs astreints au secret professionnel en vertu du code des obligations[^art_321-1], médecins, dentistes, pharmaciens, sages-femmes, ainsi que leurs auxiliaires, qui auront révélé un secret à eux confié en vertu de leur profession ou dont ils avaient eu connaissance dans l’exercice de celle-ci, seront, sur plainte, punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^art_321-2]
+1\. Les ecclésiastiques, avocats, défenseurs en justice, notaires, conseils en brevets, contrôleurs astreints au secret professionnel en vertu du code des obligations[^art_321-1], médecins, dentistes, pharmaciens, <br> <br> <br> <br> <br> <br>sages-femmes, ainsi que leurs auxiliaires, qui auront révélé un secret à eux confié en vertu de leur profession ou dont ils avaient eu connaissance dans l’exercice de celle-ci, seront, sur plainte, punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^art_321-2]
 
 Seront punis de la même peine les étudiants qui auront révélé un secret dont ils avaient eu connaissance à l’occasion de leurs études.
 
@@ -4480,7 +4482,7 @@ La révélation demeure punissable alors même que le détenteur du secret n’e
 
 <sup>1</sup> Les entreprises de médias sont tenues d’indiquer immédiatement et par écrit à toute personne qui le demande l’adresse du siège de l’entreprise et l’identité du responsable de la publication (art. 28, al. 2 et 3).[^art_322-2]
 
-<sup>2</sup> Les journaux et les périodiques doivent en outre mentionner dans chaque édition l’adresse du siège de l’entreprise de médias, les participations importantes dans d’autres entreprises ainsi que le nom du rédacteur responsable. Lorsqu’un rédacteur n’est responsable que d’une partie du journal ou du périodique, il sera désigné comme rédacteur responsable de cette partie. Un rédacteur responsable sera désigné pour chaque partie du journal ou du périodique.
+<sup>2</sup> Les journaux et les périodiques doivent en outre mentionner dans chaque édition l’adresse du siège de l’entreprise de médias, les participations importantes dans d’autres entreprises ainsi que le nom du rédacteur responsable. Lorsqu’un rédacteur n’est responsable que <br> <br> <br>d’une partie du journal ou du périodique, il sera désigné comme rédacteur responsable de cette partie. Un rédacteur responsable sera désigné pour chaque partie du journal ou du périodique.
 
 <sup>3</sup> En cas de violation du présent article, le chef de l’entreprise sera puni de l’amende. La désignation d’une personne interposée comme responsable de la publication (art. 28, al. 2 et 3) est également punissable.[^art_322-3]
 
