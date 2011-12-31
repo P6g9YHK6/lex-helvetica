@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20110101/fr"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20120101/fr"
+version_date: "2012-01-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er janvier 2011)
+du 30 mars 1911 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -888,7 +888,7 @@ A défaut de terme stipulé ou résultant de la nature de l’affaire, l’oblig
 
 <sup>2</sup> Les conventions contraires demeurent réservées.
 
-[^art_78-1]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi – RS 173.110.3).
+[^art_78-1]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
 
 ###### III. Heures <br>consacrées aux affaires
 
@@ -2525,7 +2525,7 @@ Les dispositions suivantes de la loi du 23 mars 2001 sur le crédit à la consom
 
 [^art_228-1]: Nouvelle teneur selon le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
 [^art_228-2]: RS 221.214.1
-[^art_228-3]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RO 1974 1051).
+[^art_228-3]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 
 ##### D. Enchères
 
@@ -4790,7 +4790,7 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 
 [^art_336c-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472; FF 1984 II 574).
 [^art_336c-2]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
-[^art_336c-3]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RO 1974 1051).
+[^art_336c-3]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 [^art_336c-4]: Corrigé par la Commission de rédaction le 10 nov. 1988.
 
 ###### b. Par le <br>travailleur
@@ -7059,7 +7059,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>2</sup> Le cautionnement ne peut exister que sur une obligation valable. Une obligation future ou conditionnelle peut être garantie pour l’éventualité où elle sortirait effet.
 
-<sup>3</sup> Quiconque déclare garantir la dette résultant d’un contrat qui, par suite d erreur ou d’incapacité, n’oblige pas le débiteur, en répond aux conditions et d’après les principes applicables en matière de cautionnement s’il connaissait, au moment où il s’est engagé, le vice dont le contrat était entaché. La même règle s’applique à celui qui s’engage à garantir l’exécution d’une dette prescrite pour le débiteur.
+<sup>3</sup> Quiconque déclare garantir la dette résultant d’un contrat qui, par suite d’erreur ou d’incapacité, n’oblige pas le débiteur, en répond aux conditions et d’après les principes applicables en matière de cautionnement s’il connaissait, au moment où il s’est engagé, le vice dont le contrat était entaché. La même règle s’applique à celui qui s’engage à garantir l’exécution d’une dette prescrite pour le débiteur.
 
 <sup>4</sup> A moins que le contraire ne ressorte de la loi, la caution ne peut pas renoncer d’avance aux droits qui lui sont conférés dans le présent titre.
 
@@ -8299,7 +8299,7 @@ Les créanciers sociaux et la société ne jouissent, dans la faillite d’un co
 
 <sup>3</sup> La société anonyme peut être fondée aussi en vue de poursuivre un but qui n’est pas de nature économique.
 
-[^art_620-1]: Nouveau terme selon le ch. II 1 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_620-1]: Nouveau terme selon le ch. II 1 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757). Il a été tenu compte de cette mod. dans tout le présent texte.
 
 ##### B. Capital- <br>actions minimum
 
@@ -8328,7 +8328,7 @@ Le capital-actions ne peut être inférieur à 100 000 francs.
 [^art_622-1]: RS 957.1
 [^art_622-2]: Nouvelle teneur selon le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 [^art_622-3]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er mai 2001 (RO 2001 1047; FF 2000 3995 ch. 2.2.1 5091).
-[^art_622-4]: Nouveau terme selon le ch. II 4 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757). II a été tenu compte de cette modification dans tout le présent texte.
+[^art_622-4]: Nouveau terme selon le ch. II 4 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757). II a été tenu compte de cette mod. dans tout le présent texte.
 
 ###### II. Division <br>et réunion
 
@@ -9239,7 +9239,7 @@ L’annexe contient les informations suivantes:
 <sup>3</sup> Doivent également être indiquées les participations ainsi que les droits de conversion et d’option de chacun des membres du conseil d’administration, de la direction et du conseil consultatif y compris les participations des personnes qui leur sont proches, avec mention de leur nom et de leur fonction.[^art_663c-3]
 
 [^art_663c-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757).
-[^art_663c-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RO 1974 1051).
+[^art_663c-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 [^art_663c-3]: Introduit par le ch. I de la LF du 7 oct. 2005 (Transparence des indemnités versées aux membres du conseil d’administration et de la direction), en vigueur depuis le 1er janv. 2007 (RO 2006 2629; FF 2004 4223).
 
 ###### V. Rapport <br>annuel
@@ -9546,7 +9546,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 <sup>3</sup> Les statuts peuvent aussi frapper d’une peine conventionnelle les actionnaires en demeure.
 
-[^art_681-1]: Nouveau terme selon le ch. II 3 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_681-1]: Nouveau terme selon le ch. II 3 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757). Il a été tenu compte de cette mod. dans tout le présent texte.
 
 ###### 2. Appels <br>de versements
 
@@ -9651,7 +9651,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 <sup>3</sup> Si des actions nominatives cotées[^art_685d-2] en bourse ont été acquises par succession, partage successoral ou en vertu du régime matrimonial, l’acquéreur ne peut pas être refusé comme actionnaire.
 
 [^art_685d-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757).
-[^art_685d-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RO 1974 1051).
+[^art_685d-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 
 ###### b. Obligation d’annoncer
 
@@ -10019,7 +10019,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 <sup>4</sup> Si le conseil d’administration ne donne pas suite à cette requête dans un délai convenable, la convocation est ordonnée par le juge, à la demande des requérants.
 
-[^art_699-1]: Nouveau terme selon le ch. II 3 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_699-1]: Nouveau terme selon le ch. II 3 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757). Il a été tenu compte de cette mod. dans tout le présent texte.
 [^art_699-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757).
 
 ###### 2. Mode <br>de convocation
@@ -10289,7 +10289,7 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 <sup>2</sup> Le conseil d’administration peut répartir entre ses membres, pris individuellement ou groupés en comités, la charge de préparer et d’exécuter ses décisions ou de surveiller certaines affaires. Il veille à ce que ses membres soient convenablement informés.
 
 [^art_716a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757).
-[^art_716a-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RO 1974 1051).
+[^art_716a-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 
 ###### 3. Délégation <br>de la gestion
 
@@ -10434,15 +10434,17 @@ La société répond des actes illicites commis dans la gestion de ses affaires 
   - a. qui ont des titres de participation cotés en bourse,
   - b. qui sont débitrices d’un emprunt par obligations,
   - c. dont les actifs ou le chiffre d’affaires représentent 20 % au moins des actifs ou du chiffre d’affaires des comptes de groupe d’une société au sens des let. a et b;
-- 2. les sociétés qui, au cours de deux exercices successifs, dépassent deux des valeurs suivantes:
-  - a. total du bilan: 10 millions de francs,
-  - b. chiffre d’affaires: 20 millions de francs,
-  - c. effectif: 50 emplois à plein temps en moyenne annuelle;
+- 2. [^art_727-1] les sociétés qui, au cours de deux exercices successifs, dépassent deux des valeurs suivantes:
+  - a. total du bilan: 20 millions de francs,
+  - b. chiffre d’affaires: 40 millions de francs,
+  - c. effectif: 250 emplois à plein temps en moyenne annuelle;
 - 3. les sociétés qui ont l’obligation d’établir des comptes de groupe.
 
 <sup>2</sup> Un contrôle ordinaire des comptes est également requis lorsque des actionnaires représentant ensemble au moins 10 % du capital-actions l’exigent.
 
 <sup>3</sup> Lorsque la loi n’exige pas un contrôle ordinaire des comptes annuels, ce contrôle peut être prévu par les statuts ou décidé par l’assemblée générale.
+
+[^art_727-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Droit de la révision), en vigueur depuis le 1er janv. 2012 (RO 2011 5863; FF 2008 1407). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 
 ###### 2. Contrôle restreint
 
@@ -10547,8 +10549,8 @@ Les sociétés tenues à un contrôle restreint désignent comme organe de révi
 
 <sup>3</sup> Si la société est manifestement surendettée et que le conseil d’administration omet d’en aviser le juge, l’organe de révision avertit ce dernier.[^art_728c-2]
 
-[^art_728c-1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
-[^art_728c-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
+[^art_728c-1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^art_728c-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 
 ###### IV. Contrôle restreint <br>(review)
 
@@ -13635,11 +13637,13 @@ Si le juge estime dignes de foi les allégations du requérant au sujet de la po
 
 Ne peuvent être l’objet d’une demande d’annulation les billets de banque de même que les autres titres au porteur émis en nombre considérable pour une somme fixe, payables à vue et destinés à remplacer le numéraire.
 
-##### D. Cédules <br>hypothécaires et lettres de rente
+##### D. Cédule hypothécaire
 
-###### Art. 989
+###### Art. 989[^art_989-1]
 
-Demeurent réservées les dispositions spéciales relatives à la cédule hypothécaire et à la lettre de rente qui sont au porteur.
+Les dispositions spéciales relatives à la cédule hypothécaire au porteur sont réservées.
+
+[^art_989-1]: Nouvelle teneur selon le ch. II 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
 
 #### Chapitre IV: De la lettre de change et du billet à ordre
 
@@ -14551,8 +14555,8 @@ XIV. Dispositions générales
 
 <sup>2</sup> Lorsqu’un de ces actes doit être accompli dans un certain délai dont le dernier jour est un dimanche ou un autre jour reconnu férié[^art_1081-2] par l’Etat, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit l’expiration. Les jours fériés intermédiaires sont compris dans la computation du délai.
 
-[^art_1081-1]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi – RS 173.110.3).
-[^art_1081-2]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi – RS 173.110.3).
+[^art_1081-1]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
+[^art_1081-2]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
 
 ###### b. Calcul des délais
 
@@ -15070,7 +15074,7 @@ Dans le présent chapitre, le mot «banquier» comprend les raisons de commerce 
 
 <sup>2</sup> Lorsque le dernier jour du délai accordé par la loi pour l’accomplissement des actes relatifs au chèque et notamment pour la présentation ou pour l’établissement du protêt ou d’un acte équivalent, est un dimanche ou un autre jour reconnu férié[^art_1136-1] par l’Etat, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit l’expiration. Les jours fériés intermédiaires sont compris dans la computation du délai.
 
-[^art_1136-1]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi – RS 173.110.3).
+[^art_1136-1]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
 
 ###### b. Calcul <br>des délais
 
@@ -15620,12 +15624,12 @@ II. La présente loi entrera en vigueur le 1er janvier 1912.
 Le Conseil fédéral est chargé, conformément aux dispositions de la loi fédérale du 17 juin 1874 concernant les votations populaires sur les lois et arrêtés fédéraux[^dispositions_transitoires_de_la_loi_fédé-3], de publier la présente loi.
 
 [^dispositions_transitoires_de_la_loi_fédé-1]: RS 210
-[^dispositions_transitoires_de_la_loi_fédé-2]: Les modifications peuvent être consultées au RO 27 321.
+[^dispositions_transitoires_de_la_loi_fédé-2]: Les mod. peuvent être consultées au RO 27 321.
 [^dispositions_transitoires_de_la_loi_fédé-3]: [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
 
 ##### Dispositions finales de la modification du 23 mars 1962[^dispositions_finales_de_la_modification_-1]
 
-[^dispositions_finales_de_la_modification_-1]: Introduites par le ch. II de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537).
+[^dispositions_finales_de_la_modification_-1]: RO 1962 1082; FF 1960 I 537
 
 ###### A. Privilège <br>dans la faillite
 
@@ -15633,7 +15637,7 @@ Le Conseil fédéral est chargé, conformément aux dispositions de la loi féd�
 
 …[^art_1-1]
 
-[^art_1-1]: Les modifications peuvent être consultées au RO 1962 1082.
+[^art_1-1]: Les mod. peuvent être consultées au RO 1962 1082.
 
 ###### B. Concurrence déloyale
 
@@ -15641,7 +15645,7 @@ Le Conseil fédéral est chargé, conformément aux dispositions de la loi féd�
 
 …[^art_2-1]
 
-[^art_2-1]: Les modifications peuvent être consultées au RO 1962 1082.
+[^art_2-1]: Les mod. peuvent être consultées au RO 1962 1082.
 
 ###### C. Dispositions transitoires
 
@@ -15661,7 +15665,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 ##### Dispositions transitoires de la modification <br>du 16 décembre 2005[^dispositions_transitoires_de_la_modifica-1]
 
-[^dispositions_transitoires_de_la_modifica-1]: Introduites par le ch. III de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^dispositions_transitoires_de_la_modifica-1]: RO 2007 4791; FF 2002 2949, 2004 3745
 
 ###### A. Règle générale
 
@@ -15751,6 +15755,12 @@ Le droit exclusif aux raisons de commerce qui ont été inscrites au registre du
 
 [^art_11-1]: RO 53 185
 
+##### Disposition transitoire de la modification du 17 juin 2011[^disposition_transitoire_de_la_modificati-1]
+
+[^disposition_transitoire_de_la_modificati-1]: RO 2011 5863; FF 2008 1407
+
+La disposition de la présente modification est applicable dès l’exercice qui commence avec l’entrée en vigueur de la présente modification ou qui la suit.
+
 ##### Dispositions finales des titres huitième et huitièmebis[^dispositions_finales_des_titres_huitième-1]
 
 [^dispositions_finales_des_titres_huitième-1]: Introduites par le ch. II de la LF du 15 déc. 1989, en vigueur depuis le 1er juillet 1990 (RO 1990 802: FF 1985 I 1369).
@@ -15765,7 +15775,7 @@ L’arrêté fédéral du 30 juin 1972[^art_1-2] instituant des mesures contre l
 
 …[^art_2-2]
 
-[^art_2-2]: Les modifications peuvent être consultées au RO 1990 802.
+[^art_2-2]: Les mod. peuvent être consultées au RO 1990 802.
 
 ###### Art. 5
 
@@ -15789,7 +15799,7 @@ L’arrêté fédéral du 30 juin 1972[^art_1-2] instituant des mesures contre l
 
 …[^art_1-3]
 
-[^art_1-3]: Les modifications peuvent être consultées au RO 1971 1461.
+[^art_1-3]: Les mod. peuvent être consultées au RO 1971 1461.
 
 ###### Modification <br>du CC
 
@@ -15797,7 +15807,7 @@ L’arrêté fédéral du 30 juin 1972[^art_1-2] instituant des mesures contre l
 
 …[^art_2-3]
 
-[^art_2-3]: Les modifications peuvent être consultées au RO 1971 1461.
+[^art_2-3]: Les mod. peuvent être consultées au RO 1971 1461.
 
 ###### Modification de la loi sur le contrat d’assurance
 
@@ -15805,7 +15815,7 @@ L’arrêté fédéral du 30 juin 1972[^art_1-2] instituant des mesures contre l
 
 …[^art_3-3]
 
-[^art_3-3]: Les modifications peuvent être consultées au RO 1971 1461.
+[^art_3-3]: Les mod. peuvent être consultées au RO 1971 1461.
 
 ###### Modification <br>de la loi sur l’agriculture
 
@@ -15813,7 +15823,7 @@ L’arrêté fédéral du 30 juin 1972[^art_1-2] instituant des mesures contre l
 
 …[^art_4-1]
 
-[^art_4-1]: Les modifications peuvent être consultées au RO 1971 1461.
+[^art_4-1]: Les mod. peuvent être consultées au RO 1971 1461.
 
 ###### Modification <br>de la loi <br>sur le travail
 
@@ -15821,7 +15831,7 @@ L’arrêté fédéral du 30 juin 1972[^art_1-2] instituant des mesures contre l
 
 …[^art_5-1]
 
-[^art_5-1]: Les modifications peuvent être consultées au RO 1971 1461.
+[^art_5-1]: Les mod. peuvent être consultées au RO 1971 1461.
 
 ###### Abrogation <br>de dispositions de droit fédéral
 
@@ -15891,7 +15901,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 …[^art_2-4]
 
-[^art_2-4]: Les modifications peuvent être consultées au RO 1949 I 813.
+[^art_2-4]: Les mod. peuvent être consultées au RO 1949 I 813.
 
 ###### C. Entrée <br>en vigueur
 
@@ -15953,7 +15963,7 @@ Les dispositions du titre final du code civil[^art_1-4] sont applicables aux mat
 
 Si des sociétés anonymes, sociétés en commandite par actions et sociétés coopératives ont, avant l’entrée en vigueur de la présente loi, affecté des biens d’une façon reconnaissable à la création et au soutien d’oeuvres de bienfaisance[^art_3-4] au profit d’employés, d’ouvriers ou de sociétaires, elles sont tenues d’adapter ces fonds dans le délai de cinq ans aux dispositions des art. 673[^art_3-5] et 862[^art_3-6].
 
-[^art_3-4]: Actuellement «de prévoyance» (LF du 21 mars 1958 – RO 1958 389).
+[^art_3-4]: Actuellement «de prévoyance» (LF du 21 mars 1958; RO 1958 389).
 [^art_3-5]: Cet article a actuellement une nouvelle teneur.
 [^art_3-6]: Cet article a actuellement une nouvelle teneur.
 
@@ -16051,7 +16061,7 @@ Les dispositions de l’ordonnance du 20 février 1918[^art_13-2] sur la communa
 
 …[^art_15-1]
 
-[^art_15-1]: Les modifications peuvent être consultées au RO 53 185.
+[^art_15-1]: Les mod. peuvent être consultées au RO 53 185.
 
 ###### K. Rapport avec <br>la loi sur les banques
 
@@ -16069,7 +16079,7 @@ Demeurent réservées les prescriptions de la loi fédérale du 8 novembre 1934 
 
 …[^art_17-1]
 
-[^art_17-1]: Les modifications peuvent être consultées au RO 53 185.
+[^art_17-1]: Les mod. peuvent être consultées au RO 53 185.
 
 ###### L. Abrogation du droit civil fédéral
 
@@ -16153,7 +16163,7 @@ Si une société, en reproduisant simplement des dispositions de l’ancien droi
 
 …[^art_7-4]
 
-[^art_7-4]: Les modifications peuvent être consultées au RO 1992 733.
+[^art_7-4]: Les mod. peuvent être consultées au RO 1992 733.
 
 ###### D. Référendum
 
@@ -16182,5 +16192,5 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
 Table des matières
 
-[^dispositions_finales_du_chapitre_ii_du_t-2]: Les modifications peuvent être consultées au RO 1949 I 820 ch. II ch. 2.
+[^dispositions_finales_du_chapitre_ii_du_t-2]: Les mod. peuvent être consultées au RO 1949 I 820 ch. II ch. 2.
 [^dispositions_finales_du_chapitre_ii_du_t-3]: [RO 34 231, 35 301, 36 637 913]
