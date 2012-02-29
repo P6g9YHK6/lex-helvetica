@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20120101/fr"
-version_date: "2012-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20120301/fr"
+version_date: "2012-03-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er janvier 2012)
+du 30 mars 1911 (Etat le 1er mars 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -8651,7 +8651,11 @@ Toute décision de l’assemblée générale ou du conseil d’administration mo
 
 <sup>4</sup> Dans les limites de l’autorisation, le conseil d’administration peut procéder à des augmentations du capital-actions. Il édicte alors les dispositions nécessaires, à moins qu’elles ne figurent dans la décision de l’assemblée générale.
 
+<sup>5</sup> Les dispositions de la loi du 8 novembre 1934 sur les banques[^art_651-2] concernant le capital de réserve sont réservées.[^art_651-3]
+
 [^art_651-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757).
+[^art_651-2]: RS 952.0
+[^art_651-3]: Introduit par le ch. 1 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
 
 ###### b. Adaptation des statuts
 
@@ -8795,7 +8799,11 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 <sup>2</sup> Le capital-actions augmente de plein droit au moment et dans la mesure ou le droit de conversion ou d’option est exercé et que les obligations d’apport sont remplies par compensation ou en espèces.
 
+<sup>3</sup> Les dispositions de la loi du 8 novembre 1934 sur les banques[^art_653-2] concernant le capital convertible sont réservées.[^art_653-3]
+
 [^art_653-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757).
+[^art_653-2]: RS 952.0
+[^art_653-3]: Introduit par le ch. 1 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
 
 ###### 2. Limites
 
@@ -10087,18 +10095,20 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 - 1. la modification du but social;
 - 2. l’introduction d’actions à droit de vote privilégié;
 - 3. la restriction de la transmissibilité des actions nominatives;
-- 4. l’augmentation autorisée ou conditionnelle du capital-actions;
+- 4. [^art_704-2] l’augmentation autorisée ou conditionnelle du capital-actions ou la création de capital de réserve selon l’art. 12 de la loi du 8 novembre 1934 sur les banques[^art_704-3];
 - 5. l’augmentation du capital-actions au moyen des fonds propres, contre apport en nature ou en vue d’une reprise de biens et l’octroi d’avantages particuliers;
 - 6. la limitation ou la suppression du droit de souscription préférentiel;
 - 7. le transfert du siège de la société;
-- 8. [^art_704-2] la dissolution de la société.
+- 8. [^art_704-4] la dissolution de la société.
 
 <sup>2</sup> Les dispositions statutaires qui prévoient pour la prise de certaines décisions une plus forte majorité que celle prévue par la loi ne peuvent être adoptées qu’à la majorité prévue.
 
 <sup>3</sup> Les titulaires d’actions nominatives qui n’ont pas adhéré à une décision ayant pour objet la transformation du but social ou l’introduction d’actions à droit de vote privilégié ne sont pas liés par les restrictions statutaires de la transmissibilité des actions pendant un délai de six mois à compter de la publication de cette décision dans la *Feuille officielle suisse du commerce.*
 
 [^art_704-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733; FF 1983 II 757).
-[^art_704-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_704-2]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
+[^art_704-3]: RS 952.0
+[^art_704-4]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 
 ###### VI. Droit de révoquer le <br>conseil d’administration et l’organe de révision
 
