@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20110101/fr"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20120311/fr"
+version_date: "2012-03-11"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 1er janvier 2011)
+du 18 avril 1999 (Etat le 11 mars 2012))
 
 ## Préambule
 
@@ -21,19 +21,19 @@ Au nom de Dieu Tout-Puissant!
 
 Le peuple et les cantons suisses,
 
-Conscients de leur responsabilité envers la Création,
+conscients de leur responsabilité envers la Création,
 
-Résolus à renouveler leur alliance <br>pour renforcer la liberté, la démocratie, l’indépendance et la paix <br>dans un esprit de solidarité et d’ouverture au monde,
+résolus à renouveler leur alliance <br>pour renforcer la liberté, la démocratie, l’indépendance et la paix <br>dans un esprit de solidarité et d’ouverture au monde,
 
-Déterminés à vivre ensemble leurs diversités <br>dans le respect de l’autre et l’équité,
+déterminés à vivre ensemble leurs diversités <br>dans le respect de l’autre et l’équité,
 
-Conscients des acquis communs et de leur devoir d’assumer leurs responsabilités envers les générations futures,
+conscients des acquis communs et de leur devoir d’assumer leurs responsabilités envers les générations futures,
 
-Sachant que seul est libre qui use de sa liberté et que la force de la communauté <br>se mesure au bien-être du plus faible de ses membres,
+sachant que seul est libre qui use de sa liberté et que la force de la communauté <br>se mesure au bien-être du plus faible de ses membres,
 
-Arrêtent la Constitution[^préambule-1] que voici:
+arrêtent la Constitution[^préambule-1] que voici:
 
-[^préambule-1]: Acceptée en votation populaire du 18 avril 1999 (AF du 18 déc. 1998, ACF du 11 août 1999 – RO 1999 2556; FF 1997 I 1, 1999 176 5306).
+[^préambule-1]: Acceptée en votation populaire du 18 avril 1999, en vigueur depuis le 1er janv. 2000 (AF du 18 déc. 1998, ACF du 11 août 1999; RO 1999 2556; FF 1997 I 1, 1999 176 5306).
 
 ## Titre 1 Dispositions générales
 
@@ -73,7 +73,7 @@ Les langues nationales sont l’allemand, le français, l’italien et le romanc
 
 L’attribution et l’accomplissement des tâches étatiques se fondent sur le principe de subsidiarité.
 
-[^art_5asubsidiarit-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_5asubsidiarit-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 ### Art. 6 Responsabilité individuelle et sociale
 
@@ -233,7 +233,7 @@ La liberté de l’art est garantie.
 
 Toute personne a droit à ce que sa cause soit jugée par une autorité judiciaire. La Confédération et les cantons peuvent, par la loi, exclure l’accès au juge dans des cas exceptionnels.
 
-[^art_29agarantie-1]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005 – RO 2002 3148, 2006 1059; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
+[^art_29agarantie-1]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005; RO 2002 3148, 2006 1059; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
 
 #### Art. 30 Garanties de procédure judiciaire
 
@@ -355,7 +355,7 @@ Toute personne a droit à ce que sa cause soit jugée par une autorité judiciai
 
 <sup>2</sup> …[^art_42t-1]
 
-[^art_42t-1]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_42t-1]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 43 Tâches des cantons
 
@@ -373,7 +373,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>5</sup> Les tâches de l’Etat doivent être accomplies de manière rationnelle et adéquate.
 
-[^art_43aprincipes-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_43aprincipes-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 #### Section 2 Collaboration entre la Confédération et les cantons
 
@@ -399,8 +399,8 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> La Confédération laisse aux cantons une marge de manœuvre aussi large que possible en tenant compte de leurs particularités.[^art_46mise-2]
 
-[^art_46mise-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_46mise-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_46mise-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_46mise-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 47 Autonomie des cantons
 
@@ -408,7 +408,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>2</sup> Elle laisse aux cantons suffisamment de tâches propres et respecte leur autonomie d’organisation. Elle leur laisse des sources de financement suffisantes et contribue à ce qu’ils disposent des moyens financiers nécessaires pour accomplir leurs tâches.[^art_47autonomie-1]
 
-[^art_47autonomie-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_47autonomie-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 48 Conventions intercantonales
 
@@ -425,8 +425,8 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>5</sup> Les cantons respectent le droit intercantonal.[^art_48conventions-2]
 
-[^art_48conventions-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_48conventions-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_48conventions-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_48conventions-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 48*a*[^art_48ad-1] Déclaration de force obligatoire générale et <br>obligation d’adhérer à des conventions
 
@@ -446,9 +446,9 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> La loi définit les conditions requises pour la déclaration de force obligatoire générale et l’obligation d’adhérer à des conventions et arrête la procédure.
 
-[^art_48ad-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_48ad-2]: Acceptée en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_48ad-3]: Acceptée en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_48ad-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_48ad-2]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_48ad-3]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 49 Primauté et respect du droit fédéral
 
@@ -534,7 +534,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> La mise sur pied de l’armée relève de la compétence de la Confédération.[^art_58arm-1]
 
-[^art_58arm-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_58arm-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 59 Service militaire et service de remplacement
 
@@ -556,7 +556,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> La Confédération peut reprendre les installations militaires des cantons moyennant une juste indemnité.
 
-[^art_60organisation-1]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_60organisation-1]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 61 Protection civile
 
@@ -580,7 +580,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> Dans l’exécution de leurs tâches, ils s’emploient à ce que les filières de formation générale et les voies de formation professionnelle trouvent une reconnaissance sociale équivalente.
 
-[^art_61aespace-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_61aespace-1]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 62 Instruction publique[^art_62instruction-1]*
 
@@ -597,11 +597,11 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 <sup>6</sup> Les cantons sont associés à la préparation des actes de la Confédération qui affectent leurs compétences; leur avis revêt un poids particulier.[^art_62instruction-6]
 
 [^art_62instruction-1]: * avec disposition transitoire
-[^art_62instruction-2]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_62instruction-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_62instruction-4]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_62instruction-5]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_62instruction-6]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_62instruction-2]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_62instruction-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_62instruction-4]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_62instruction-5]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_62instruction-6]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 63[^art_63formation-1] Formation professionnelle
 
@@ -609,7 +609,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>2</sup> Elle encourage la diversité et la perméabilité de l’offre dans ce domaine.
 
-[^art_63formation-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_63formation-1]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 63*a*[^art_63ahautes-1] Hautes écoles
 
@@ -623,7 +623,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>5</sup> Si la Confédération et les cantons n’atteignent pas les objectifs communs par leurs efforts de coordination, la Confédération légifère sur les niveaux d’enseignement et sur le passage de l’un à l’autre, sur la formation continue et sur la reconnaissance des institutions et des diplômes. De plus, la Confédération peut lier le soutien aux hautes écoles à des principes de financement uniformes et le subordonner à la répartition des tâches entre les hautes écoles dans les domaines particulièrement onéreux.
 
-[^art_63ahautes-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_63ahautes-1]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 64 Recherche
 
@@ -633,8 +633,8 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> Elle peut gérer, créer ou reprendre des centres de recherche.
 
-[^art_64recherche-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_64recherche-2]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_64recherche-1]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_64recherche-2]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 64*a*[^art_64aformation-1] Formation continue
 
@@ -644,7 +644,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> La loi fixe les domaines et les critères.
 
-[^art_64aformation-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_64aformation-1]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 65 Statistique
 
@@ -652,7 +652,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>2</sup> Elle peut légiférer sur l’harmonisation et la tenue des registres officiels afin de rationaliser la collecte.
 
-[^art_65statistique-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_65statistique-1]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 66 Aides à la formation
 
@@ -660,7 +660,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>2</sup> En complément des mesures cantonales et dans le respect de l’autonomie cantonale en matière d’instruction publique, elle peut, par ailleurs, prendre elle-même des mesures destinées à promouvoir la formation.
 
-[^art_66aides-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_66aides-1]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 67 Encouragement des enfants et des jeunes[^art_67encouragement-1]
 
@@ -668,8 +668,8 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>2</sup> En complément des mesures cantonales, la Confédération peut favoriser les activités extra-scolaires des enfants et des jeunes.[^art_67encouragement-2]
 
-[^art_67encouragement-1]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
-[^art_67encouragement-2]: Accepté en votation populaire du 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006 – RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_67encouragement-1]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
+[^art_67encouragement-2]: Acceptée en votation populaire du 21 mai 2006, en vigueur depuis le 21 mai 2006 (AF du 16 déc. 2005, ACF du 27 juillet 2006; RO 2006 3033; FF 2005 5159 5225 6793, 2006 6391).
 
 ##### Art. 68 Sport
 
@@ -713,7 +713,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>3</sup> La construction de minarets est interdite.[^art_72eglise-1]
 
-[^art_72eglise-1]: Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 2009 (AF du 12 juin 2009, ACF du 5 mai 2010 – RO 2010 2161; FF 2008 6259 6923, 2009 3903, 2010 3117).
+[^art_72eglise-1]: Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 2009 (AF du 12 juin 2009, ACF du 5 mai 2010; RO 2010 2161; FF 2008 6259 6923, 2009 3903, 2010 3117).
 
 #### Section 4 Environnement et aménagement du territoire
 
@@ -745,7 +745,16 @@ La Confédération et les cantons œuvrent à l’établissement d’un équilib
 
 <sup>3</sup> Elle peut légiférer sur l’harmonisation des informations foncières officielles.
 
-[^art_75amensuration-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_75amensuration-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+
+##### Art. 75*b*[^art_75br-1] Résidences secondaires[^art_75br-2]*
+
+<sup>1</sup> Les résidences secondaires constituent au maximum 20 % du parc des logements et de la surface brute au sol habitable de chaque commune.
+
+<sup>2</sup> La loi oblige les communes à publier chaque année leur plan de quotas de résidences principales et l’état détaillé de son exécution.
+
+[^art_75br-1]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012 (AF du 17 juin 2011, ACF du 20 juin 2012 – RO 2012 3627; FF 2008 1003 7891, 2011 4473, 2012 6149).
+[^art_75br-2]: * avec disposition transitoire
 
 ##### Art. 76 Eaux
 
@@ -823,8 +832,8 @@ La Confédération peut, dans l’intérêt du pays ou d’une grande partie de 
 <sup>3</sup> …[^art_83routes-3]
 
 [^art_83routes-1]: * avec disposition transitoire
-[^art_83routes-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_83routes-3]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_83routes-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_83routes-3]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 84 Transit alpin[^art_84transit-1]*
 
@@ -856,7 +865,7 @@ La Confédération peut, dans l’intérêt du pays ou d’une grande partie de 
 
 - a. construction, entretien et exploitation des routes nationales;
 - b. [^art_86imp-2] mesures destinées à promouvoir le trafic combiné et le transport de véhicules routiers accompagnés;
-- bbis[^art_86imp-3]. mesures destinées à améliorer les infrastructures de transport dans les villes et les agglomérations;
+- bbis. [^art_86imp-3] mesures destinées à améliorer les infrastructures de transport dans les villes et les agglomérations;
 - c. [^art_86imp-4] contributions destinées aux routes principales;
 - d. contributions pour la construction d’ouvrages de protection contre les sinistres dus aux éléments naturels et pour les mesures de protection de l’environnement et du paysage que la circulation routière rend nécessaires;
 - e. [^art_86imp-5] participation générale au financement, par les cantons, des routes ouvertes à la circulation des véhicules à moteur;
@@ -870,14 +879,14 @@ La Confédération peut, dans l’intérêt du pays ou d’une grande partie de 
 
 <sup>4</sup> Si ces moyens ne suffisent pas au financement des tâches et des dépenses liées à la circulation routière et au trafic aérien, la Confédération prélève sur les carburants concernés un supplément sur l’impôt à la consommation.[^art_86imp-8]
 
-[^art_86imp-1]: Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 2009 (AF du 3 oct. 2008, ACF du 5 mai 2010 – RO 2010 2159; FF 2007 6023, 2008 7471, 2010 3117).
-[^art_86imp-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_86imp-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_86imp-4]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_86imp-5]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_86imp-6]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_86imp-7]: Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 2009 (AF du 3 oct. 2008, ACF du 5 mai 2010 – RO 2010 2159; FF 2007 6023, 2008 7471, 2010 3117).
-[^art_86imp-8]: Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 2009 (AF du 3 oct. 2008, ACF du 5 mai 2010 – RO 2010 2159; FF 2007 6023, 2008 7471, 2010 3117).
+[^art_86imp-1]: Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 2009 (AF du 3 oct. 2008, ACF du 5 mai 2010; RO 2010 2159; FF 2007 6023, 2008 7471, 2010 3117).
+[^art_86imp-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_86imp-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_86imp-4]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_86imp-5]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_86imp-6]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_86imp-7]: Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 2009 (AF du 3 oct. 2008, ACF du 5 mai 2010; RO 2010 2159; FF 2007 6023, 2008 7471, 2010 3117).
+[^art_86imp-8]: Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 2009 (AF du 3 oct. 2008, ACF du 5 mai 2010; RO 2010 2159; FF 2007 6023, 2008 7471, 2010 3117).
 
 ##### Art. 87 Transports[^art_87transports-1]*
 
@@ -1051,17 +1060,27 @@ La Confédération peut soutenir les régions économiquement menacées et promo
 
 La législation sur la fabrication, l’importation, la rectification et la vente de l’alcool obtenu par distillation relève de la compétence de la Confédération. Celle-ci tient compte en particulier des effets nocifs de la consommation d’alcool.
 
-##### Art. 106 Jeux de hasard[^art_106jeux-1]*
+##### Art. 106[^art_106jeux-1] Jeux d’argent
 
-<sup>1</sup> La législation sur les jeux de hasard et les loteries relève de la compétence de la Confédération.
+<sup>1</sup> La Confédération légifère sur les jeux d’argent en tenant compte des intérêts des cantons.
 
-<sup>2</sup> Une concession de la Confédération est nécessaire pour ouvrir et exploiter une maison de jeu. Lorsqu’elle octroie une concession, la Confédération prend en considération les réalités régionales et les dangers que présentent les jeux de hasard.
+<sup>2</sup> Une concession de la Confédération est nécessaire pour ouvrir et exploiter une maison de jeu. Lorsqu’elle octroie une concession, la Confédération prend en considération les réalités régionales. Elle prélève sur les recettes dégagées par l’exploitation des jeux un impôt qui ne doit pas dépasser 80 % du produit brut des jeux. Cet impôt est affecté à l’assurance-vieillesse, survivants et invalidité.
 
-<sup>3</sup> La Confédération prélève sur les recettes des maisons de jeu un impôt qui ne doit pas dépasser 80 pour cent du produit brut des jeux. Cet impôt est utilisé pour couvrir la contribution de la Confédération à l’assurance-vieillesse, survivants et invalidité.
+<sup>3</sup> L’autorisation et la surveillance des jeux d’argent suivants sont du ressort des cantons:
 
-<sup>4</sup> L’homologation des appareils à sous servant aux jeux d’adresse qui permettent de réaliser un gain est du ressort des cantons.
+- a. les jeux auxquels peuvent participer un nombre illimité de personnes en plusieurs endroits et dont le résultat est déterminé par un tirage au sort commun ou par un procédé analogue, à l’exception des systèmes de jackpot des maisons de jeu;
+- b. les paris sportifs;
+- c. les jeux d’adresse.
 
-[^art_106jeux-1]: * avec disposition transitoire
+<sup>4</sup> Les al. 2 et 3 s’appliquent aussi aux jeux d’argent exploités par le biais d’un réseau de communication électronique.
+
+<sup>5</sup> La Confédération et les cantons tiennent compte des dangers inhérents aux jeux d’argent. Ils prennent les dispositions législatives et les mesures de surveillance propres à assurer une protection adaptée aux spécificités des jeux ainsi qu’au lieu et au mode d’exploitation de l’offre.
+
+<sup>6</sup> Les cantons veillent à ce que les bénéfices nets des jeux visés à l’al. 3, let. a et b, soient intégralement affectés à des buts d’utilité publique, notamment dans les domaines culturel, social et sportif.
+
+<sup>7</sup> La Confédération et les cantons coordonnent leurs efforts dans l’accomplissement de leurs tâches. La loi institue à cet effet un organe commun composé à parts égales de membres des autorités d’exécution de la Confédération et de membres des autorités d’exécution des cantons.
+
+[^art_106jeux-1]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012 (AF du 29 sept. 2011, ACF du 20 juin 2012 – RO 2012 3629; FF 2009 6357, 2010 7255, 2012 6149).
 
 ##### Art. 107 Armes et matériel de guerre
 
@@ -1135,10 +1154,10 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 <sup>6</sup> …[^art_112assurance-4]
 
-[^art_112assurance-1]: Acceptée en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_112assurance-2]: Acceptée en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_112assurance-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_112assurance-4]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_112assurance-1]: Acceptée en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_112assurance-2]: Acceptée en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_112assurance-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_112assurance-4]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 112*a*[^art_112aprestations-1] Prestations complémentaires
 
@@ -1146,7 +1165,7 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 <sup>2</sup> La loi fixe le montant des prestations complémentaires et définit les tâches et les compétences de la Confédération et des cantons.
 
-[^art_112aprestations-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_112aprestations-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 112*b*[^art_112bencouragement-1] Encouragement de l’intégration des invalides[^art_112bencouragement-2]*
 
@@ -1156,7 +1175,7 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 <sup>3</sup> La loi fixe les objectifs, les principes et les critères d’intégration des invalides.
 
-[^art_112bencouragement-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_112bencouragement-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 [^art_112bencouragement-2]: * avec disposition transitoire
 
 ##### Art. 112*c*[^art_112caide-1] Aide aux personnes âgées et aux personnes handicapées[^art_112caide-2]*
@@ -1165,7 +1184,7 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 <sup>2</sup> La Confédération soutient les efforts déployés à l’échelle nationale en faveur des personnes âgées et des personnes handicapées. Elle peut utiliser à cette fin les ressources financières de l’assurance-vieillesse, survivants et invalidité.
 
-[^art_112caide-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_112caide-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 [^art_112caide-2]: * avec disposition transitoire
 
 ##### Art. 113 Prévoyance professionnelle[^art_113pr-1]*
@@ -1236,7 +1255,7 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 
 La Confédération et les cantons pourvoient, dans les limites de leurs compétences respectives, à la prise en compte des médecines complémentaires.
 
-[^art_118am-1]: Accepté en votation populaire du 17 mai 2009 (AF du 3 oct. 2008, ACF du 21 oct. 2009 – RO 2009 5325; FF 2005 5631, 2006 7191, 2008 7469, 2009 6833).
+[^art_118am-1]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 17 mai 2009 (AF du 3 oct. 2008, ACF du 21 oct. 2009; RO 2009 5325; FF 2005 5631, 2006 7191, 2008 7469, 2009 6833).
 
 ##### Art. 118*b*[^art_118brecherche-1] Recherche sur l’être humain
 
@@ -1249,7 +1268,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 - c. un projet de recherche ne peut être réalisé sur des personnes incapables de discernement que si des résultats équivalents ne peuvent être obtenus chez des personnes capables de discernement; lorsque le projet de recherche ne permet pas d’escompter un bénéfice direct pour les personnes incapables de discernement, les risques et les contraintes doivent être minimaux;
 - d. une expertise indépendante du projet de recherche doit avoir établi que la protection des personnes participant à ce projet est garantie.
 
-[^art_118brecherche-1]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 7 mars 2010 (AF du 25 sept. 2009, ACF du 15 avril 2010 – RO 2010 1569; FF 2007 6345, 2009 6005, 2010 2397).
+[^art_118brecherche-1]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 7 mars 2010 (AF du 25 sept. 2009, ACF du 15 avril 2010; RO 2010 1569; FF 2007 6345, 2009 6005, 2010 2397).
 
 ##### Art. 119 Procréation médicalement assistée et génie génétique <br>dans le domaine humain
 
@@ -1273,7 +1292,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 <sup>3</sup> Le don d’organes, de tissus et de cellules humains est gratuit. Le commerce d’organes humains est interdit.
 
-[^art_119am-1]: Accepté en votation populaire du 7 fév. 1999 (AF du 26 juin 1998, ACF du 23 mars 1999 – RO 1999 1341; FF 1997 III 613, 1998 3059, 1999 2675 7967).
+[^art_119am-1]: Accepté en votation populaire du 7 fév. 1999, en vigueur depuis le 1er janv. 2000 (AF du 26 juin 1998, ACF du 23 mars 1999; RO 1999 1341; FF 1997 III 613, 1998 3059, 1999 2675 7967).
 
 ##### Art. 120 Génie génétique dans le domaine non humain[^art_120g-1]*
 
@@ -1303,10 +1322,10 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 <sup>6</sup> Les étrangers qui contreviennent à l’interdiction d’entrer sur le territoire ou qui y entrent illégalement de quelque manière que ce soit sont punissables. Le législateur édicte les dispositions correspondantes.[^art_121-5]
 
 [^art_121-1]: * avec disposition transitoire
-[^art_121-2]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011 – RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
-[^art_121-3]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011 – RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
-[^art_121-4]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011 – RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
-[^art_121-5]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011 – RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
+[^art_121-2]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
+[^art_121-3]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
+[^art_121-4]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
+[^art_121-5]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
 
 #### Section 10 Droit civil, droit pénal, métrologie
 
@@ -1316,7 +1335,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 <sup>2</sup> L’organisation judiciaire et l’administration de la justice en matière de droit civil sont du ressort des cantons, sauf disposition contraire de la loi.
 
-[^art_122droit-1]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005 – RO 2002 3148, 2006 1059; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
+[^art_122droit-1]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005; RO 2002 3148, 2006 1059; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
 
 ##### Art. 123[^art_123droit-1] Droit pénal
 
@@ -1330,8 +1349,8 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 - b. pour l’amélioration de l’exécution des peines et des mesures;
 - c. pour le soutien des institutions où sont exécutées les mesures éducatives destinées aux enfants, aux adolescents ou aux jeunes adultes.[^art_123droit-2]
 
-[^art_123droit-1]: Accepté en votation populaire du 12 mars 2000 et en vigueur depuis le 1er avril 2003 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002 – RO 2002 3148; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
-[^art_123droit-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_123droit-1]: Accepté en votation populaire du 12 mars 2000 et en vigueur depuis le 1er avril 2003 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002; RO 2002 3148; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
+[^art_123droit-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 ##### Art. 123*a*[^art_123a-1]
 
@@ -1341,13 +1360,13 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 <sup>3</sup> Toute expertise concernant le délinquant est établie par au moins deux experts indépendants qui prennent en considération tous les éléments pertinents.
 
-[^art_123a-1]: Accepté en votation populaire du 8 fév. 2004 (AF du 20 juin 2003, ACF du 21 avril 2004 – RO 2004 2341; FF 2000 3124, 2001 3265, 2003 3979, 2004 2045).
+[^art_123a-1]: Accepté en votation populaire du 8 fév. 2004, en vigueur depuis le 8 fév. 2004 (AF du 20 juin 2003, ACF du 21 avril 2004; RO 2004 2341; FF 2000 3124, 2001 3265, 2003 3979, 2004 2045).
 
 ##### Art. 123*b*[^art_123bimprescriptibilit-1] Imprescriptibilité de l’action pénale et de la peine <br>pour les auteurs d’actes d’ordre sexuel ou pornographique <br>sur des enfants impubères
 
 L’action pénale et la peine pour un acte punissable d’ordre sexuel ou pornographique sur un enfant impubère sont imprescriptibles.
 
-[^art_123bimprescriptibilit-1]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 30 nov. 2008 (AF du 13 juin 2008, ACF du 23 janv. 2009 – RO 2009 471; FF 2006 3529, 2007 5099, 2008 4749, 2009 499).
+[^art_123bimprescriptibilit-1]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 30 nov. 2008 (AF du 13 juin 2008, ACF du 23 janv. 2009; RO 2009 471; FF 2006 3529, 2007 5099, 2008 4749, 2009 499).
 
 ##### Art. 124 Aide aux victimes
 
@@ -1359,7 +1378,7 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 ### Chapitre 3 Régime des finances
 
-#### Art. 126[^art_126gestion-1] Gestion des finances[^art_126gestion-2]*
+#### Art. 126[^art_126gestion-1] Gestion des finances
 
 <sup>1</sup> La Confédération équilibre à terme ses dépenses et ses recettes.
 
@@ -1371,8 +1390,7 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>5</sup> La loi règle les modalités.
 
-[^art_126gestion-1]: Accepté en votation populaire du 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002 – RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
-[^art_126gestion-2]: * avec disposition transitoire
+[^art_126gestion-1]: Accepté en votation populaire du 2 déc. 2001, en vigueur depuis le 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002; RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
 
 #### Art. 127 Principes régissant l’imposition
 
@@ -1386,8 +1404,8 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>1</sup> La Confédération peut percevoir des impôts directs:
 
-- a. d’un taux maximal de 11,5 pour cent sur les revenus des personnes physiques;
-- b. [^art_128imp-2] d’un taux maximal de 8,5 pour cent sur le bénéfice net des personnes morales;
+- a. d’un taux maximal de 11,5 % sur les revenus des personnes physiques;
+- b. [^art_128imp-2] d’un taux maximal de 8,5 % sur le bénéfice net des personnes morales;
 - c. ...[^art_128imp-3]
 
 <sup>2</sup> Lorsqu’elle fixe les tarifs, elle prend en considération la charge constituée par les impôts directs des cantons et des communes.
@@ -1397,9 +1415,9 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 <sup>4</sup> Les cantons effectuent la taxation et la perception. Au moins 17 % du produit brut de l’impôt leur sont attribués. Cette part peut être réduite jusqu’à 15 % pour autant que les effets de la péréquation financière l’exigent.[^art_128imp-4]
 
 [^art_128imp-1]: * avec disposition transitoire
-[^art_128imp-2]: Acceptée en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
-[^art_128imp-3]: Abrogée en votation populaire du 28 nov. 2004, avec effet au 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
-[^art_128imp-4]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_128imp-2]: Acceptée en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
+[^art_128imp-3]: Abrogée en votation populaire du 28 nov. 2004, avec effet au 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
+[^art_128imp-4]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 #### Art. 129 Harmonisation fiscale
 
@@ -1419,10 +1437,10 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 4 5 % du produit non affecté de la taxe sont employés à la réduction des primes de l’assurance-maladie en faveur des classes de revenus inférieures, à moins que la loi n’attribue ce montant à une autre utilisation en faveur de ces classes.
 
-[^art_130taxe-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
+[^art_130taxe-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
 [^art_130taxe-2]: * avec disposition transitoire
 [^art_130taxe-3]: A partir du 1er janv. 2011 et jusqu’au 31 déc. 2013, l’impôt grevant les prestations du secteur de l’hébergement est fixé à 3,8 % (art. 25 al. 4 la LF du 12 juin 2009 régissant la taxe sur la valeur ajoutée - RS 641.20).
-[^art_130taxe-4]: A partir du 1er janv. 2011 et jusqu'au 31 déc. 2017, le taux normal de la taxe sur la valeur ajoutée est fixé à 8 % et le taux réduit à 2,5 % (art. 25 al. 1 et 2 de la loi du 12 juin 2009 régissant la taxe sur la valeur ajoutée - RS 641.20).
+[^art_130taxe-4]: A partir du 1er janv. 2011 et jusqu’au 31 déc. 2017, le taux normal de la taxe sur la valeur ajoutée est fixé à 8 % et le taux réduit à 2,5 % (art. 25 al. 1 et 2 de la loi du 12 juin 2009 régissant la taxe sur la valeur ajoutée; RS 641.20).
 
 #### Art. 131 Impôts à la consommation spéciaux[^art_131imp-1]*
 
@@ -1446,7 +1464,7 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>2</sup> La Confédération peut percevoir un impôt anticipé sur les revenus des capitaux mobiliers, sur les gains de loterie et sur les prestations d’assurance. Dix pour cent du produit de l’impôt anticipé est attribué aux cantons.[^art_132droit-1]
 
-[^art_132droit-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_132droit-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 #### Art. 133 Droits de douane
 
@@ -1470,7 +1488,7 @@ Les objets que la législation fédérale soumet à la taxe sur la valeur ajout�
 
 <sup>3</sup> La péréquation des ressources est financée par les cantons à fort potentiel de ressources et par la Confédération. Les prestations des cantons à fort potentiel de ressources équivalent au minimum à deux tiers et au maximum à 80 % de la part de la Confédération.
 
-[^art_135p-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_135p-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 ## Titre 4 Peuple et cantons
 
@@ -1494,7 +1512,7 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 <sup>2</sup> Cette proposition est soumise au vote du peuple.
 
-[^art_138initiative-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+[^art_138initiative-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
 
 #### Art. 139[^art_139initiative-1] Initiative populaire tendant à la révision partielle de la Constitution
 
@@ -1508,11 +1526,11 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 <sup>5</sup> Toute initiative revêtant la forme d’un projet rédigé est soumise au vote du peuple et des cantons. L’Assemblée fédérale en recommande l’acceptation ou le rejet. Elle peut lui opposer un contre-projet.
 
-[^art_139initiative-1]: Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
+[^art_139initiative-1]: Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
 
 #### Art. 139*a*[^art_139a-1]
 
-[^art_139a-1]: Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogé en votation populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cet article, dans la teneur de l'AF du 4 oct. 2002, n’est jamais entré en vigueur.
+[^art_139a-1]: Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003; RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogé en votation populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cet art., dans la teneur de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
 
 #### Art. 139*b*[^art_139bproc-1] Procédure applicable lors du vote sur une initiative et <br>son contre-projet
 
@@ -1522,8 +1540,8 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 <sup>3</sup> S’agissant des modifications constitutionnelles qui ont été approuvées, si, en réponse à la question subsidiaire, l’un des projets obtient la majorité des voix des votants, et l’autre la majorité des voix des cantons, le projet qui entre en vigueur est celui qui, en réponse à la question subsidiaire, a enregistré la plus forte somme des pourcentages des voix des votants et des voix des cantons.
 
-[^art_139bproc-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur pour les al. 2 et 3 depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525). L’al. 1, dans la teneur de l'AF du 4 oct. 2002, n'est jamais entré en vigueur.
-[^art_139bproc-2]: Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
+[^art_139bproc-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur pour les al. 2 et 3 depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525). L’al. 1, dans la teneur de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
+[^art_139bproc-2]: Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
 
 #### Art. 140 Référendum obligatoire
 
@@ -1540,8 +1558,8 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 - b. [^art_140r-2] les initiatives populaires conçues en termes généraux qui tendent à la révision partielle de la Constitution et qui ont été rejetées par l’Assemblée fédérale;
 - c. le principe d’une révision totale de la Constitution, en cas de désaccord entre les deux conseils.
 
-[^art_140r-1]: Acceptée en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogée en votation populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cette lettre, dans la teneur de l'AF du 4 oct. 2002, n’est jamais entrée en vigueur.
-[^art_140r-2]: Acceptée en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
+[^art_140r-1]: Acceptée en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003; RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogée en votation populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cette let., dans la teneur de l’AF du 4 oct. 2002, n’est jamais entrée en vigueur.
+[^art_140r-2]: Acceptée en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
 
 #### Art. 141 Référendum facultatif
 
@@ -1551,15 +1569,15 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 - b. les lois fédérales déclarées urgentes dont la durée de validité dépasse un an;
 - c. les arrêtés fédéraux, dans la mesure où la Constitution ou la loi le prévoient;
 - d. les traités internationaux qui:
-  - 1. sont d’une durée indéterminée et ne sont pas dénonçables;
-  - 2. prévoient l’adhésion à une organisation internationale;
+  - 1. sont d’une durée indéterminée et ne sont pas dénonçables,
+  - 2. prévoient l’adhésion à une organisation internationale,
   - 3. [^art_141r-2] contiennent des dispositions importantes fixant des règles de droit ou dont la mise en œuvre exige l’adoption de lois fédérales.
 
 <sup>2</sup> …[^art_141r-3]
 
-[^art_141r-1]: Acceptée en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
-[^art_141r-2]: Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
-[^art_141r-3]: Abrogé en votation populaire du 9 fév. 2003, avec effet au 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+[^art_141r-1]: Acceptée en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+[^art_141r-2]: Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+[^art_141r-3]: Abrogé en votation populaire du 9 fév. 2003, avec effet au 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
 
 #### Art. 141*a*[^art_141amise-1] Mise en œuvre des traités internationaux
 
@@ -1567,7 +1585,7 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 <sup>2</sup> Lorsque l’arrêté portant approbation d’un traité international est sujet au référendum, l’Assemblée fédérale peut y intégrer les modifications de lois liées à la mise en œuvre du traité.
 
-[^art_141amise-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784).
+[^art_141amise-1]: Accepté en votation populaire du 9 fév. 2003, en vigueur depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784).
 
 #### Art. 142 Majorités requises
 
@@ -1631,7 +1649,7 @@ Les cantons, les partis politiques et les milieux intéressés sont invités à 
 
 <sup>1</sup> Le Conseil des Etats se compose de 46 députés des cantons.
 
-<sup>2</sup> Les cantons d’Obwald, de Nidwald, de Bâle-Ville, de Bâle-Campagne, d’Appen-zell Rhodes-Extérieures et d’Appenzell Rhodes-Intérieures élisent chacun un député; les autres cantons élisent chacun deux députés.
+<sup>2</sup> Les cantons d’Obwald, de Nidwald, de Bâle-Ville, de Bâle-Campagne, d’Appenzell Rhodes-Extérieures et d’Appenzell Rhodes-Intérieures élisent chacun un député; les autres cantons élisent chacun deux députés.
 
 <sup>3</sup> Les cantons édictent les règles applicables à l’élection de leurs députés au Conseil des Etats.
 
@@ -1678,9 +1696,9 @@ L’Assemblée fédérale dispose des Services du parlement. Elle peut faire app
 - c. [^art_156d-2] la mise en œuvre d’un arrêté fédéral approuvé par le peuple et visant une révision totale de la Constitution;
 - d. le budget ou ses suppléments.[^art_156d-3]
 
-[^art_156d-1]: Acceptée en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
-[^art_156d-2]: Acceptée en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
-[^art_156d-3]: Accepté en votation populaire du 9 fév. 2003, en vigueur pour les let. a et d depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
+[^art_156d-1]: Acceptée en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
+[^art_156d-2]: Acceptée en votation populaire du 27 sept. 2009, en vigueur depuis le 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889).
+[^art_156d-3]: Accepté en votation populaire du 9 fév. 2003, en vigueur pour les let. a et d depuis le 1er août 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003, AF du 19 juin 2003; RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784 3518 3525).
 
 ##### Art. 157 Délibérations communes
 
@@ -1710,8 +1728,8 @@ Les séances des conseils sont publiques. La loi peut prévoir des exceptions.
 
 <sup>4</sup> L’Assemblée fédérale peut adapter les montants visés à l’al. 3, let. b, au renchérissement par une ordonnance.[^art_159quorum-2]
 
-[^art_159quorum-1]: Acceptée en votation populaire du 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002 – RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
-[^art_159quorum-2]: Accepté en votation populaire du 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002 – RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
+[^art_159quorum-1]: Accepté en votation populaire du 2 déc. 2001, en vigueur depuis le 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002; RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
+[^art_159quorum-2]: Accepté en votation populaire du 2 déc. 2001, en vigueur depuis le 2 déc. 2001 (AF du 22 juin 2001, ACF du 4 fév. 2002; RO 2002 241; FF 2000 4295, 2001 2255 2741, 2002 1156).
 
 ##### Art. 160 Droit d’initiative et droit de proposition
 
@@ -1838,8 +1856,8 @@ Le Conseil fédéral est l’autorité directoriale et exécutive suprême de la
 
 <sup>4</sup> Les diverses régions et les communautés linguistiques doivent être équitablement représentées au Conseil fédéral.[^art_175composition-2]
 
-[^art_175composition-1]: Accepté en votation populaire du 7 fév. 1999 (AF du 9 oct. 1998, ACF du 2 mars 1999 – RO 1999 1239; FF 1993 IV 566, 1994 III 1358, 1998 4198, 1999 2278 7967).
-[^art_175composition-2]: Accepté en votation populaire du 7 fév. 1999 (AF du 9 oct. 1998, ACF du 2 mars 1999 – RO 1999 1239; FF 1993 IV 566, 1994 III 1358, 1998 4198, 1999 2278 7967).
+[^art_175composition-1]: Accepté en votation populaire du 7 fév. 1999, en vigueur depuis le 1er janv. 2000 (AF du 9 oct. 1998, ACF du 2 mars 1999; RO 1999 1239; FF 1993 IV 566, 1994 III 1358, 1998 4198, 1999 2278 7967).
+[^art_175composition-2]: Accepté en votation populaire du 7 fév. 1999, en vigueur depuis le 1er janv. 2000 (AF du 9 oct. 1998, ACF du 2 mars 1999; RO 1999 1239; FF 1993 IV 566, 1994 III 1358, 1998 4198, 1999 2278 7967).
 
 ##### Art. 176 Présidence
 
@@ -1934,7 +1952,7 @@ Le Conseil fédéral soumet à l’Assemblée fédérale des projets relatifs au
 
 ### Chapitre 4[^chapitre_4tribunal_fédéral_et_autres_aut-1] Tribunal fédéral et autres autorités judiciaires
 
-[^chapitre_4tribunal_fédéral_et_autres_aut-1]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005 – RO 2002 3148, 2006 1059; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
+[^chapitre_4tribunal_fédéral_et_autres_aut-1]: Accepté en votation populaire du 12 mars 2000, en vigueur depuis le 1er janv. 2007 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 8 mars 2005; RO 2002 3148, 2006 1059; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000).
 
 #### Art. 188 Rôle du Tribunal fédéral
 
@@ -1963,13 +1981,13 @@ Le Conseil fédéral soumet à l’Assemblée fédérale des projets relatifs au
 
 <sup>4</sup> Les actes de l’Assemblée fédérale et du Conseil fédéral ne peuvent pas être portés devant le Tribunal fédéral. Les exceptions sont déterminées par la loi.
 
-[^art_189comp-1]: Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003 – RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogé en votation populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009 – RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cet alinéa, dans la teneur de l'AF du 4 oct. 2002, n’est jamais entré en vigueur.
+[^art_189comp-1]: Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003; RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogé en votation populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cet al., dans la teneur de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
 
 #### Art. 190 Droit applicable
 
 Le Tribunal fédéral et les autres autorités sont tenus d’appliquer les lois fédérales et le droit international.[^art_190droit-1]
 
-[^art_190droit-1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
+[^art_190droit-1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 
 #### Art. 191 Accès au Tribunal fédéral
 
@@ -1989,7 +2007,7 @@ Le Tribunal fédéral et les autres autorités sont tenus d’appliquer les lois
 
 <sup>3</sup> La loi peut instituer d’autres autorités judiciaires de la Confédération.
 
-[^art_191aautres-1]: Accepté en votation populaire du 12 mars 2000, en vigueur pour l’al. 1 depuis le 1er avril 2003 et pour les al. 2 et 3 depuis le 1er sept. 2005 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002, AF du 2 mars 2005 – RO 2002 3148, 2005 1475; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000, 2004 4481).
+[^art_191aautres-1]: Accepté en votation populaire du 12 mars 2000, en vigueur pour l’al. 1 depuis le 1er avril 2003 et pour les al. 2 et 3 depuis le 1er sept. 2005 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002, AF du 2 mars 2005; RO 2002 3148, 2005 1475; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000, 2004 4481).
 
 #### Art. 191*b* Autorités judiciaires des cantons
 
@@ -2108,18 +2126,9 @@ Jusqu’à l’adoption d’une législation, les cantons sont tenus à la recon
 
 Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-5] dès l’entrée en vigueur de la Constitution, à subordonner à un besoin l’ouverture de nouveaux établissements dans un secteur déterminé de l’hôtellerie et de la restauration pour assurer l’existence de parties importantes de ce secteur.
 
-8\. Disposition transitoire ad art. 106 (Jeux de hasard)
+8\. Disposition transitoire ad art. 106 (Jeux de hasard)[^art_196dispositions-6]
 
-<sup>1</sup> L’art. 106 prendra effet à l’entrée en vigueur d’une nouvelle loi fédérale sur les jeux de hasard et les maisons de jeu[^art_196dispositions-6].
-
-<sup>2</sup> Jusqu’à cette date, les dispositions suivantes sont applicables:
-
-- a. Il est interdit d’ouvrir et d’exploiter des maisons de jeu.
-- b. Les gouvernements cantonaux peuvent, à certaines conditions dictées par l’intérêt public, autoriser les jeux d’agrément en usage dans les kursaals jusqu’au printemps 1925, en tant que l’autorité compétente estime ces jeux nécessaires au maintien ou au développement du tourisme et que leur organisation est assurée par une entreprise exploitant à cette fin un kursaal. Les cantons peuvent également interdire de tels jeux.
-- c. Une ordonnance du Conseil fédéral déterminera les conditions dictées par l’intérêt public. La mise ne devra pas dépasser 5 francs.
-- d. Les autorisations cantonales sont soumises à l’approbation du Conseil fédéral.
-- e. Le quart des recettes brutes des jeux sera versé à la Confédération, qui l’affectera, sans égard à ses propres prestations, aux victimes des dévastations naturelles, ainsi qu’à des œuvres d’utilité publique.
-- f. La Confédération peut aussi prendre les mesures nécessaires concernant les loteries.
+…
 
 9\. Disposition transitoire ad art. 110, al. 3 (Jour de la fête nationale)
 
@@ -2133,30 +2142,9 @@ Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-5] 
 
 Les assurés qui font partie de la génération d’entrée et qui, pour cette raison, ne disposent pas d’un temps de cotisation complet doivent recevoir, en fonction de leur revenu, la protection minimale accordée par la loi après une période dont la durée varie entre dix et vingt ans à compter de l’entrée en vigueur de la loi.
 
-12\. Disposition transitoire ad art. 126[^art_196dispositions-9] (Gestion des finances)
+12\. Disposition transitoire ad art. 126 (Gestion des finances)[^art_196dispositions-9]
 
-<sup>1</sup> Les excédents de dépenses enregistrés dans le compte financier de la Confédération sont réduits par des économies jusqu’à ce que l’équilibre des comptes soit pour l’essentiel atteint.
-
-<sup>2</sup> L’excédent de dépenses comptabilisé au terme de l’exercice 1999 ne doit pas dépasser 5 milliards de francs et au terme de l’exercice 2000, 2,5 milliards de francs; au terme de l’exercice 2001, il doit avoir été ramené à un montant n’excédant pas 2 % des recettes.
-
-<sup>3</sup> Si la situation économique l’exige, la majorité des membres des deux conseils peut, par une ordonnance, proroger les délais mentionnés à l’al. 2 de deux ans au plus.
-
-<sup>4</sup> L’Assemblée fédérale et le Conseil fédéral tiennent compte des objectifs mentionnés à l’al. 2 lors de l’établissement du budget et du plan financier pluriannuel, ainsi que lors de l’examen de tout projet impliquant des engagements financiers.
-
-<sup>5</sup> Le Conseil fédéral utilise les possibilités d’économies qui se présentent lors de l’application du budget. A cet effet, il peut bloquer des crédits d’engagements ou des crédits de paiement déjà autorisés. Les prétentions fondées sur des dispositions légales et, dans des cas d’espèce, les prestations formellement garanties sont réservées.
-
-<sup>6</sup> Si les objectifs mentionnés à l’al. 2 ne sont pas atteints, le Conseil fédéral fixe le montant supplémentaire qu’il s’agira d’économiser. A cet effet:
-
-- a. il décide des économies supplémentaires qui sont de son ressort;
-- b. il propose à l’Assemblée fédérale les modifications de lois nécessaires.
-
-<sup>7</sup> Le Conseil fédéral fixe le montant total des économies supplémentaires de sorte que les objectifs soient atteints au plus tard deux ans après l’expiration des délais fixés à l’al. 2. Les mesures d’économies s’appliquent tant aux prestations versées à des tiers qu’au domaine propre de la Confédération.
-
-<sup>8</sup> Les deux conseils se prononcent sur les propositions du Conseil fédéral durant la même session et font entrer en vigueur l’acte édicté en suivant la procédure prévue à l’art. 165 de la Constitution; ils sont liés par le montant des économies fixé par le Conseil fédéral en vertu de l’al. 6.
-
-<sup>9</sup> Si l’excédent de dépenses dépasse à nouveau 2 % des recettes, le montant excédentaire devra être ramené à ce taux au cours de l’exercice suivant. Si la conjoncture économique l’exige, l’Assemblée fédérale peut proroger le délai de deux ans au plus par le biais d’une ordonnance. Au reste, la procédure prévue aux al. 4 à 8 est applicable.
-
-<sup>10</sup> La présente disposition transitoire reste en vigueur jusqu’à ce qu’elle soit remplacée par des mesures de droit constitutionnel visant à limiter le déficit et l’endettement.
+…
 
 13.[^art_196dispositions-10] Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
 
@@ -2180,25 +2168,25 @@ L’impôt sur la bière sera prélevé selon le droit en vigueur jusqu’à l�
 
 16 ...[^art_196dispositions-19]
 
-[^art_196dispositions-1]: Accepté en votation populaire du 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002 – RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
+[^art_196dispositions-1]: Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002; RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_196dispositions-2]: RS 741.01
 [^art_196dispositions-3]: RS 641.81. La loi est entrée en vigueur le 1er fév. 2000.
-[^art_196dispositions-4]: Acceptée en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
+[^art_196dispositions-4]: Acceptée en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
 [^art_196dispositions-5]: Lire: «Les cantons peuvent continuer pendant dix ans *au plus*, dès l’entrée en vigueur ...», conformément aux versions allemande et italienne, qui ont la teneur suivante: «Die Kantone können während *längstens* zehn Jahren ab Inkrafttreten ...»; «Per *non oltre* dieci anni dall’entrata in vigore ...».
-[^art_196dispositions-6]: RS 935.52. La loi du 18 déc. 1998 est entrée en vigueur le 1er avril 2000.
+[^art_196dispositions-6]: L’art. 106 ayant une nouvelle teneur depuis le 11 mars 2012, la disp. trans. est sans objet.
 [^art_196dispositions-7]: RS 822.11
 [^art_196dispositions-8]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_196dispositions-9]: Il s’agit de l’art. 126, dans la teneur du 18 avril 1999.
-[^art_196dispositions-10]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
-[^art_196dispositions-11]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006 – RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
-[^art_196dispositions-12]: Accepté en votation populaire du 26 sept. 2009, en vigueur depuis le 1er janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010 – RO 2010 3821; FF 2005 4377, 2008 4745, 2009 3893 3899 3901 7889).
-[^art_196dispositions-13]: [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110]. Voir actuellement l'art. 25 al. 1 de la LF du 12 juin 2009 (RS 641.20).
-[^art_196dispositions-14]: Voir actuellement l'art. 25 al. 2 de la LF du 12 juin 2009 (RS 641.20).
-[^art_196dispositions-15]: Voir actuellement l'art. 25 al. 4 de la LF du 12 juin 2009 (RS 641.20).
-[^art_196dispositions-16]: Accepté en votation populaire du 26 sept. 2009, en vigueur depuis le 1er janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010 – RO 2010 3821; FF 2005 4377, 2008 4745, 2009 3893 3899 3901 7889).
-[^art_196dispositions-17]: Accepté en votation populaire du 26 sept. 2009, en vigueur depuis le 1er janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010 – RO 2010 3821; FF 2005 4377, 2008 4745, 2009 3893 3899 3901 7889).
-[^art_196dispositions-18]: RS 641.411. La loi du 6 oct. 2006 sur l'imposition de la bière est entrée en vigueur le 1er juillet 2007.
-[^art_196dispositions-19]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_196dispositions-9]: L’art. 126 ayant une nouvelle teneur depuis le 2 déc. 2001, la disp. trans. est sans objet.
+[^art_196dispositions-10]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
+[^art_196dispositions-11]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
+[^art_196dispositions-12]: Accepté en votation populaire du 26 sept. 2009, en vigueur depuis le 1er janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; RO 2010 3821; FF 2005 4377, 2008 4745, 2009 3893 3899 3901 7889).
+[^art_196dispositions-13]: [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110]. Voir actuellement l’art. 25 al. 1 de la LF du 12 juin 2009 (RS 641.20).
+[^art_196dispositions-14]: Voir actuellement l’art. 25 al. 2 de la LF du 12 juin 2009 (RS 641.20).
+[^art_196dispositions-15]: Voir actuellement l’art. 25 al. 4 de la LF du 12 juin 2009 (RS 641.20).
+[^art_196dispositions-16]: Accepté en votation populaire du 26 sept. 2009, en vigueur depuis le 1er janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; RO 2010 3821; FF 2005 4377, 2008 4745, 2009 3893 3899 3901 7889).
+[^art_196dispositions-17]: Accepté en votation populaire du 26 sept. 2009, en vigueur depuis le 1er janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; RO 2010 3821; FF 2005 4377, 2008 4745, 2009 3893 3899 3901 7889).
+[^art_196dispositions-18]: RS 641.411. La loi du 6 oct. 2006 sur l’imposition de la bière est entrée en vigueur le 1er juillet 2007.
+[^art_196dispositions-19]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 #### Art. 197[^art_197dispositions-1] Dispositions transitoires après acceptation de la Constitution <br>du 18 avril 1999
 
@@ -2235,23 +2223,30 @@ L’agriculture suisse n’utilise pas d’organismes génétiquement modifiés 
 
 Dans les cinq années qui suivent l’acceptation par le peuple et par les cantons de l’art. 121, al. 3 à 6, le législateur définit les faits constitutifs des infractions en vertu de l’art. 121, al. 3, il les complète et il édicte les dispositions pénales relatives à l’entrée illégale sur le territoire visée à l’art. 121, al. 6.
 
-Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-15]
+9.[^art_197dispositions-15] Dispositions transitoires ad art. 75b (Résidences secondaires)
 
-[^art_197dispositions-1]: Accepté en votation populaire du 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002 – RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
+<sup>1</sup> Le Conseil fédéral édicte par voie d’ordonnance les dispositions d’exécution nécessaires sur la construction, la vente et l’enregistrement au registre foncier si la législation correspondante n’est pas entrée en vigueur deux ans après l’acceptation de l’art. 75*b* par le peuple et les cantons.
+
+<sup>2</sup> Les permis de construire des résidences secondaires qui auront été délivrés entre le 1er janvier de l’année qui suivra l’acceptation de l’art. 75*b* par le peuple et les cantons et la date d’entrée en vigueur de ses dispositions d’exécution seront nuls.
+
+Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-16]
+
+[^art_197dispositions-1]: Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002; RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_197dispositions-2]: RS 0.120
-[^art_197dispositions-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_197dispositions-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 [^art_197dispositions-4]: RO 2007 5765
 [^art_197dispositions-5]: RS 831.20
-[^art_197dispositions-6]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_197dispositions-6]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 [^art_197dispositions-7]: RS 725.113.11
 [^art_197dispositions-8]: RO 2007 5765
-[^art_197dispositions-9]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_197dispositions-9]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 [^art_197dispositions-10]: RO 2007 5765
-[^art_197dispositions-11]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_197dispositions-11]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 [^art_197dispositions-12]: RS 831.10
-[^art_197dispositions-13]: Accepté en votation populaire du 27 nov. 2005 (AF du 17 juin 2005, ACF du 19 janv. 2006 – RO 2006 89; FF 2003 6327, 2004 4629, 2005 3823, 2006 1037).
-[^art_197dispositions-14]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011 – RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
-[^art_197dispositions-15]: AF du 28 sept. 1999 (RO 1999 2555; FF 1999 7145)
+[^art_197dispositions-13]: Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 27 nov. 2005 (AF du 17 juin 2005, ACF du 19 janv. 2006; RO 2006 89; FF 2003 6327, 2004 4629, 2005 3823, 2006 1037).
+[^art_197dispositions-14]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
+[^art_197dispositions-15]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012 (AF du 17 juin 2011, ACF du 20 juin 2012 – RO 2012 3627; FF 2008 1003 7891, 2011 4473, 2012 6149).
+[^art_197dispositions-16]: AF du 28 sept. 1999 (RO 1999 2555; FF 1999 7145)
 
 #### Dispositions finales de l’arrêté fédéral du 18 décembre 1998
 
@@ -2403,8 +2398,6 @@ Année scolaire 62
 
 Annulabilité des congés abusifs 109
 
-Appareils à sous 106
-
 Appareils, consommation d’énergie des 89
 
 Appenzell
@@ -2479,7 +2472,7 @@ Assurance
 - – obligatoire 112, 113, 116, 117
 - – privée 98
 - – sociale 40
-- – vieillesse, survivants et invalidité 112, 130
+- – vieillesse, survivants et invalidité 106, 112, 130
   - – financement de l'AI 196 ch. 14
   - – prestations complémentaires 112*a*
 
@@ -2500,7 +2493,11 @@ Autonomie
 - – des cantons 3, 43, 46, 47
 - – en matière d’instruction publique 62, 66
 
-Autorisation de naturalisation 38
+Autorisation
+
+- – de naturalisation 38
+
+– des jeux d’argent 106
 
 Autorité
 
@@ -2584,6 +2581,8 @@ Branches économiques 103, 196 ch. 7
 Budget 126, 167, 156, 183
 
 But 2
+
+Buts d’utilité publique 106
 
 Buts sociaux 41
 
@@ -2745,7 +2744,7 @@ Compte d’Etat 167, 183
 
 Conception des programmes 93
 
-Concession pour les salons de jeu 106, 196 ch. 8
+Concession pour les maisons de jeu 106
 
 Conciliation, procédure de
 
@@ -2959,8 +2958,6 @@ Détention 31
 Détention préventive 31
 
 Détournement d'avions, mesures de sûreté 86
-
-Dévastations naturelles 196 ch. 8
 
 Développement
 
@@ -3373,7 +3370,7 @@ Frontières cantonales, rectification des 53
 
 G
 
-Gains de loterie 106, 132, 196 ch. 8
+Gains de loterie 132
 
 Gamètes 119
 
@@ -3423,7 +3420,7 @@ Guerre, prévention de la 58
 
 H
 
-Habitation 41
+Habitation 41, 75*b*
 
 Handicap 8
 
@@ -3481,7 +3478,7 @@ Impôt
 - – sur la bière 131, 196 ch. 15
 - – sur le tabac et les boissons distillées 112, 131
 - – sur les automobiles 131
-- – sur les maisons de jeu 106, 112, 196 ch. 8
+- – sur les maisons de jeu 106, 112
 - – sur le revenu 128, 129, 196 ch. 13
 
 Impôts
@@ -3591,6 +3588,8 @@ Italien 4, 70
 
 J
 
+Jackpot 106
+
 Jeunes
 
 - – activité extra-scolaire 67
@@ -3600,8 +3599,7 @@ Jeunes
 
 Jeux
 
-- – d’agrément 196 ch. 8
-- – de hasard, développement du tourisme 106, 196 ch. 8
+- – d’argent, réseau de <br>communication électronique, développement du tourisme 106
 
 Jour férié 110, 196 ch. 9
 
@@ -3636,8 +3634,6 @@ Jurisprudence
 - – du Tribunal fédéral 188, 189
 
 K
-
-Kursaals 196 ch. 8
 
 L
 
@@ -3716,7 +3712,7 @@ Loi
 - – mise en œuvre 182
 - – urgente 165
 
-Loteries 106, 132, 196 ch. 8
+Loteries 132
 
 Loyer 109
 
@@ -3728,7 +3724,7 @@ Maintien de la paix 58
 
 Maintien de l’ordre public 52
 
-Maisons de jeu 106, 196 ch. 8
+Maisons de jeu 106
 
 Maîtres d’ouvrage œuvrant à la construction de logements d’utilité publique 108
 
@@ -3886,8 +3882,6 @@ Obwald 1
 
 Occupation du territoire 75, 104
 
-Œuvres d’utilité publique 196 ch. 8
-
 Oiseaux 79
 
 ONU Adhésion de la Suisse 197 ch. 1
@@ -3959,6 +3953,8 @@ Paix
 Paix du travail 28
 
 Papiers-valeurs 132
+
+Paris sportifs 106
 
 Part des cantons
 
@@ -4305,6 +4301,8 @@ Régions
 
 Registres, officiels 65
 
+Registre foncier 197 ch. 9 I
+
 Réintégration dans la nationalité suisse 38
 
 Relations
@@ -4350,6 +4348,8 @@ Réserves
 
 - – en or 99
 - – monétaires 99
+
+Résidences secondaires 75*b,* 197 ch. 9
 
 Respect
 
@@ -4491,7 +4491,7 @@ Souveraineté des cantons 3
 
 Sphère privée 13
 
-Sport 68
+Sport 68, 106
 
 Stabilisation de la conjoncture 100
 
@@ -4518,6 +4518,7 @@ Surveillance
 
 - – de l’administration fédérale 187
 - – des écoles 62
+- – des jeux d’argent 106
 
 Système
 
@@ -4566,8 +4567,6 @@ Tessin 1, 70
 Thurgovie 1
 
 Torture 10, 25
-
-Tourisme, développement par les jeux de hasard 196 ch. 8
 
 Trafic
 
@@ -4677,8 +4676,6 @@ Vente d’alcool 105
 
 Veuvage 41
 
-Victime de dévastations naturelles 196 ch. 8
-
 Vie
 
 - – familiale 13
@@ -4727,4 +4724,4 @@ Table des matières
 [^dispositions_finales_de_l_arrêté_fédéral-1]: [RS 1 3; RO 1949 1614 art. 2, 1951 603 art. 2, 1957 1041 art. 2, 1958 371 art. 2 798 art. 2 800 art. 2, 1959 234 art. 2 942 art. 2, 1961 486 art. 2, 1962 783 art. 2 1695 art. 2 1858, 1964 93 art. 2, 1966 1730 art. 2, 1969 1265 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1509 art. 2 1512 art. 2, 1973 429 art. 2 ch. I à IV 1051 art. 2 1455, 1974 721 art. 2 ch. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025, 1026 1648, 1987 282 art. 2 al. 2 1125, 1988 art. 1 al. 2, 1991 246 247 art. 1 al. 2 1122 1578, 1992 1579 art. 2 al. 2, 1993 3040 3041 art. 1 al. 2, 1994 258 263 265 267 ch. II 1096 1097 1099 1101 art. 1 al. 2, 1995 1455, 1996 1490 à 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
 [^dispositions_finales_de_l_arrêté_fédéral-2]: Art. 105
 [^dispositions_finales_de_l_arrêté_fédéral-3]: Art. 86 al. 2
-[^dispositions_finales_de_l_arrêté_fédéral-4]: Voir actuellement l'art. 139*b*.
+[^dispositions_finales_de_l_arrêté_fédéral-4]: Voir actuellement l’art. 139*b*.
