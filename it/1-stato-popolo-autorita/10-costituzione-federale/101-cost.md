@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20110101/it"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20120311/it"
+version_date: "2012-03-11"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 1° gennaio 2011)
+del 18 aprile 1999 (Stato 11 marzo 2012)
 
 ## Preambolo
 
@@ -749,6 +749,15 @@ La Confederazione e i Cantoni operano a favore di un rapporto durevolmente equil
 
 [^art_75amisurazione-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 
+##### Art. 75*b*[^art_75b-1] Abitazioni secondarie[^art_75b-2]*
+
+<sup>1</sup> La quota di abitazioni secondarie rispetto al totale delle unità abitative e della superficie lorda per piano utilizzata a scopo abitativo di un Comune non può eccedere il 20 per cento.
+
+<sup>2</sup> La legge obbliga i Comuni a pubblicare ogni anno il loro piano delle quote di abitazioni principali unitamente allo stato dettagliato della sua esecuzione.
+
+[^art_75b-1]: Accettato nella votazione popolare dell'11 mar. 2012, in vigore dall'11 mar. 2012 (DF del 17 giu. 2011, DCF del 20 giu. 2012 – RU 2012 3627; FF 2008 955 7597, 2011 4317, 2012 5909).
+[^art_75b-2]: * Con disposizione transitoria.
+
 ##### Art. 76 Acque
 
 <sup>1</sup> Nell’ambito delle sue competenze, la Confederazione provvede all’utilizzazione parsimoniosa e alla protezione delle risorse idriche nonché alla difesa dagli effetti dannosi delle acque.
@@ -858,7 +867,7 @@ Nell’interesse del Paese o di una sua gran parte, la Confederazione può reali
 
 - a. costruzione, manutenzione ed esercizio delle strade nazionali;
 - b. [^art_86imposta-2] provvedimenti volti a promuovere il traffico combinato e il trasporto di veicoli a motore accompagnati;
-- bbis. [^art_86imposta-3] provvedimenti volti a migliorare l’infrastruttura dei trasporti nelle città e negli agglomerati;
+- bbis. [^art_86imposta-3]provvedimenti volti a migliorare l’infrastruttura dei trasporti nelle città e negli agglomerati;
 - c. [^art_86imposta-4] contributi ai costi delle strade principali;
 - d. contributi a opere di protezione contro le forze della natura e a provvedimenti di protezione dell’ambiente e del paesaggio resi necessari dal traffico stradale;
 - e. [^art_86imposta-5] contributi generali alle spese cantonali per le strade aperte ai veicoli a motore;
@@ -1053,17 +1062,27 @@ La Confederazione può sostenere le regioni del Paese economicamente minacciate 
 
 La legislazione sulla fabbricazione, l’importazione, la rettificazione e la vendita di distillati compete alla Confederazione. La Confederazione tiene conto in particolare degli effetti nocivi del consumo di alcol.
 
-##### Art. 106 Giochi d’azzardo[^art_106giochi-1]*
+##### Art. 106[^art_106giochi-1] Giochi in denaro
 
-<sup>1</sup> La legislazione sui giochi d’azzardo e le lotterie compete alla Confederazione.
+<sup>1</sup> La Confederazione emana prescrizioni sui giochi in denaro; al riguardo tiene conto degli interessi dei Cantoni.
 
-<sup>2</sup> Per aprire e gestire un casinò occorre una concessione della Confederazione. Nel rilasciare la concessione la Confederazione tiene conto delle condizioni regionali e dei pericoli insiti nel gioco d’azzardo.
+<sup>2</sup> Per aprire e gestire una casa da gioco occorre una concessione della Confederazione. Nel rilasciare la concessione la Confederazione tiene conto delle condizioni regionali. Essa riscuote dalle case da gioco una tassa commisurata ai loro introiti; questa non può eccedere l’80 per cento del prodotto lordo dei giochi. La tassa è destinata all’assicurazione per la vecchiaia, i superstiti e l’invalidità.
 
-<sup>3</sup> La Confederazione riscuote dai casinò una tassa commisurata ai loro introiti; la tassa non può eccedere l’80 per cento degli introiti lordi provenienti dal gioco. Essa è impiegata per coprire il contributo federale all’assicurazione per la vecchiaia, i superstiti e l’invalidità.
+<sup>3</sup> I Cantoni sono competenti per l’autorizzazione e la sorveglianza:
 
-<sup>4</sup> L’ammissione degli apparecchi automatici per giochi di abilità con possibilità di vincita compete ai Cantoni.
+- a. dei giochi in denaro accessibili a un numero illimitato di persone in diversi luoghi e il cui risultato è determinato da un’estrazione a sorte comune o da un procedimento analogo, fatti salvi i sistemi di jackpot delle case da gioco;
+- b. delle scommesse sportive;
+- c. dei giochi di destrezza.
 
-[^art_106giochi-1]: * Con disposizione transitoria.
+<sup>4</sup> I capoversi 2 e 3 si applicano anche ai giochi in denaro offerti attraverso reti elettroniche di telecomunicazione.
+
+<sup>5</sup> La Confederazione e i Cantoni tengono conto dei pericoli insiti nei giochi in denaro. Adottano disposizioni legislative e misure di vigilanza atte a garantire una protezione commisurata alle specificità dei giochi, nonché al luogo e alla modalità di gestione dell’offerta.
+
+<sup>6</sup> I Cantoni assicurano che gli utili netti dei giochi di cui al capoverso 3 lettere a e b siano utilizzati integralmente per scopi d’utilità pubblica, segnatamente in ambito culturale, sociale e sportivo.
+
+<sup>7</sup> La Confederazione e i Cantoni si coordinano nell’adempimento dei rispettivi compiti. A tale scopo la legge istituisce un organo comune composto in parti uguali da membri delle autorità esecutive della Confederazione e dei Cantoni.
+
+[^art_106giochi-1]: Accettato nella votazione popolare dell'11 mar. 2012, in vigore dall'11 mar. 2012 (DF del 29 set. 2011, DCF del 20 giu. 2012 – RU 2012 3629; FF 2009 6125, 2010 7023, 2012 5909).
 
 ##### Art. 107 Armi e materiale bellico
 
@@ -1121,7 +1140,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 <sup>2</sup> In tale ambito si attiene ai principi seguenti:
 
 - a. l’assicurazione è obbligatoria;
-- abis. [^art_112assicurazione-1] versa prestazioni in denaro e in natura;
+- abis. [^art_112assicurazione-1]versa prestazioni in denaro e in natura;
 - b. le rendite devono coprire adeguatamente il fabbisogno vitale;
 - c. la rendita massima non può superare il doppio di quella minima;
 - d. le rendite vanno adattate almeno all’evoluzione dei prezzi.
@@ -1129,7 +1148,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 <sup>3</sup> L’assicurazione è finanziata:
 
 - a. con i contributi degli assicurati; la metà dei contributi dei dipendenti è a carico del datore di lavoro;
-- b. [^art_112assicurazione-2] con prestazioni finanziarie della Confederazione.
+- b. [^art_112assicurazione-2]con prestazioni finanziarie della Confederazione.
 
 <sup>4</sup> Le prestazioni della Confederazione assommano a non oltre la metà delle spese.[^art_112assicurazione-3]
 
@@ -1138,7 +1157,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 <sup>6</sup> …[^art_112assicurazione-4]
 
 [^art_112assicurazione-1]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_112assicurazione-2]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_112assicurazione-2]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 [^art_112assicurazione-3]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 [^art_112assicurazione-4]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 
@@ -1361,7 +1380,7 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 ### Capitolo 3: Ordinamento finanziario
 
-#### Art. 126[^art_126gestione-1] Gestione finanziaria[^art_126gestione-2]*
+#### Art. 126[^art_126gestione-1] Gestione finanziaria
 
 <sup>1</sup> La Confederazione equilibra a lungo termine le sue uscite ed entrate.
 
@@ -1374,7 +1393,6 @@ La legislazione sulla metrologia compete alla Confederazione.
 <sup>5</sup> La legge disciplina i particolari.
 
 [^art_126gestione-1]: Accettato nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
-[^art_126gestione-2]: * Con disposizione transitoria.
 
 #### Art. 127 Principi dell’imposizione fiscale
 
@@ -1399,8 +1417,8 @@ La legislazione sulla metrologia compete alla Confederazione.
 <sup>4</sup> I Cantoni provvedono all’imposizione e all’esazione. Ad essi spetta almeno il 17 per cento del gettito fiscale lordo. Questa quota può essere ridotta sino al 15 per cento qualora lo esigano gli effetti della perequazione finanziaria.[^art_128imposte-4]
 
 [^art_128imposte-1]: * Con disposizione transitoria.
-[^art_128imposte-2]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
-[^art_128imposte-3]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
+[^art_128imposte-2]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
+[^art_128imposte-3]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
 [^art_128imposte-4]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 
 #### Art. 129 Armonizzazione fiscale
@@ -1712,7 +1730,7 @@ Le sedute delle Camere sono pubbliche. La legge può prevedere eccezioni.
 
 <sup>4</sup> L’Assemblea federale può adeguare al rincaro mediante ordinanza gli importi di cui al capoverso 3 lettera b.[^art_159quorum-2]
 
-[^art_159quorum-1]: Accettato nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+[^art_159quorum-1]: Accettata nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
 [^art_159quorum-2]: Accettato nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
 
 ##### Art. 160 Diritto di iniziativa e di proposta
@@ -2108,18 +2126,9 @@ Fino all’emanazione della pertinente legislazione federale, i Cantoni sono ten
 
 Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i Cantoni possono mantenere i loro disciplinamenti che, per assicurare l’esistenza di parti significative di un determinato ramo dell’industria alberghiera e della ristorazione, subordinano alla prova del bisogno l’apertura di nuovi esercizi pubblici.
 
-8\. Disposizione transitoria dell’art. 106 (Giochi d’azzardo)
+8\. Disposizione transitoria dell’art. 106 (Giochi d’azzardo)[^art_196disposizioni-5]
 
-<sup>1</sup> L’articolo 106 entra in vigore contemporaneamente alla nuova legge federale sui giochi d’azzardo e sulle case da gioco[^art_196disposizioni-5].
-
-<sup>2</sup> Fino a tale momento si applicano le disposizioni qui appresso:
-
-- a. è vietato istituire ed esercitare case da gioco;
-- b. i Governi cantonali possono consentire, con le restrizioni richieste dal bene pubblico, i giochi di svago che si solevano fare nei «Kursaal» prima della primavera del 1925, purché l’esercizio di questi giochi, a giudizio dell’autorità che accorda il permesso, sembri necessario per mantenere o promuovere il turismo e sia attuato da un’impresa di «Kursaal» adatta a questo scopo. I Cantoni possono vietare anche i giochi di questo genere;
-- c. il Consiglio federale emana un’ordinanza sulle restrizioni richieste dal pubblico bene. La posta non può essere superiore a cinque franchi;
-- d. ogni permesso cantonale dev’essere approvato dal Consiglio federale;
-- e. un quarto delle entrate lorde dell’esercizio dei giochi è versato alla Confederazione, che devolverà questa quota alle vittime dei danni cagionati dai cataclismi e ad opere di previdenza sociale, senza computarla nelle sue proprie prestazioni;
-- f. la Confederazione può altresì stabilire convenienti misure sulle lotterie.
+…
 
 9\. Disposizione transitoria dell’art. 110 cpv. 3 (Festa nazionale)
 
@@ -2135,28 +2144,7 @@ Gli assicurati che appartengono alla generazione d’entrata e che non dispongon
 
 12\. Disposizione transitoria dell’art. 126[^art_196disposizioni-8] (Gestione finanziaria)
 
-<sup>1</sup> Le maggiori uscite del conto finanziario della Confederazione sono ridotte mediante risparmi, finché non sia sostanzialmente raggiunto l’equilibrio dei conti.
-
-<sup>2</sup> La maggiore uscita dell’esercizio 1999 non può superare i 5 miliardi di franchi e quella dell’esercizio 2000 i 2,5 miliardi di franchi; per l’esercizio 2001, essa non può superare il 2 per cento delle entrate.
-
-<sup>3</sup> Se la situazione economica lo esige, la maggioranza dei membri delle Camere può, mediante ordinanza, prorogare le scadenze di cui al capoverso 2, per una durata complessiva non superiore a due anni.
-
-<sup>4</sup> Nell’allestimento del preventivo e del piano finanziario pluriennale nonché <br>nell’esame di progetti aventi conseguenze di carattere finanziario, l’Assemblea federale e il Consiglio federale tengono conto degli obiettivi fissati nel capoverso 2.
-
-<sup>5</sup> Nell’attuare il preventivo, il Consiglio federale si avvale delle possibilità di risparmio a disposizione. A tale scopo, può congelare i crediti d’impegno e di pagamento già autorizzati. Sono fatte salve le pretese fondate su disposizioni legali e, nei casi specifici, le prestazioni garantite formalmente.
-
-<sup>6</sup> Se gli obiettivi fissati nel capoverso 2 non sono raggiunti, il Consiglio federale stabilisce l’importo supplementare che deve essere risparmiato. A tal fine:
-
-- a. decide i risparmi supplementari di sua competenza;
-- b. propone all’Assemblea federale le modifiche di leggi necessarie per la realizzazione di risparmi supplementari.
-
-<sup>7</sup> Il Consiglio federale fissa l’importo totale dei risparmi supplementari in modo che gli obiettivi siano raggiunti con un ritardo massimo di due anni. I risparmi si applicano tanto alle prestazioni in favore di terzi quanto al settore proprio della Confederazione.
-
-<sup>8</sup> Le Camere federali decidono in merito alle proposte del Consiglio federale durante la stessa sessione e pongono in vigore la loro decisione conformemente all’articolo 165 della Costituzione federale; esse sono vincolate dall’importo di risparmio fissato dal Consiglio federale conformemente al capoverso 6.
-
-<sup>9</sup> Se, nell’ambito di un esercizio ulteriore, l’eccedenza di uscite supera nuovamente del 2 per cento le entrate, l’importo eccedentario va ricondotto a questo tasso nel corso dell’esercizio successivo. Se la congiuntura economica lo richiede, l’Assemblea federale può, mediante ordinanza, prorogare il termine di due anni al massimo. Per il resto, si applica la procedura di cui ai capoversi 4–8.
-
-<sup>10</sup> La presente disposizione resta in vigore sino alla sua sostituzione tramite misure costituzionali volte a limitare il disavanzo e l’indebitamento.
+…
 
 13.[^art_196disposizioni-9] Disposizione transitoria dell’art. 128 (Durata della riscossione dell’imposta)
 
@@ -2178,18 +2166,16 @@ La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2020
 
 Fino all’emanazione della nuova legge federale[^art_196disposizioni-17], l’imposta sulla birra è riscossa secondo il diritto anteriore.
 
-16\. Disposizione transitoria dell’art. 132 (Quota cantonale di partecipazione <br>all’imposta preventiva)
-
-…[^art_196disposizioni-18]
+16 …[^art_196disposizioni-18]
 
 [^art_196disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
 [^art_196disposizioni-2]: RS 741.01
 [^art_196disposizioni-3]: RS 641.81
-[^art_196disposizioni-4]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
-[^art_196disposizioni-5]: RS 935.52. La L del 18 dic. 1998 è entrata in vigore il 1° apr. 2000.
+[^art_196disposizioni-4]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
+[^art_196disposizioni-5]: L’art. 106 ha un nuovo testo dall’11 mar. 2012, le disp. trans sono prive d’oggetto.
 [^art_196disposizioni-6]: RS 822.11
-[^art_196disposizioni-7]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_196disposizioni-8]: Trattasi dell’art. 126 nel testo del 18 apr. 1999.
+[^art_196disposizioni-7]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_196disposizioni-8]: L’art. 126 ha un nuovo testo dal 2 dic. 2001, le disp. trans sono prive d’oggetto.
 [^art_196disposizioni-9]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
 [^art_196disposizioni-10]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
 [^art_196disposizioni-11]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
@@ -2199,7 +2185,7 @@ Fino all’emanazione della nuova legge federale[^art_196disposizioni-17], l’i
 [^art_196disposizioni-15]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
 [^art_196disposizioni-16]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
 [^art_196disposizioni-17]: RS 641.411. La L del 6 ott. 2006 è entrata in vigore il 1° lug. 2007.
-[^art_196disposizioni-18]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_196disposizioni-18]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 
 #### Art. 197[^art_197disposizioni-1] Disposizioni transitorie successive all’accettazione <br>della Costituzione federale del 18 aprile 1999
 
@@ -2236,23 +2222,30 @@ Nei cinque anni seguenti l’accettazione della presente disposizione costituzio
 
 Entro cinque anni dall’accettazione dell’articolo 121 capoversi 3–6 da parte del Popolo e dei Cantoni, il legislatore definisce e completa le fattispecie di cui all’articolo 121 capoverso 3 ed emana le disposizioni penali relative all’entrata illegale di cui all’articolo 121 capoverso 6.
 
-Data dell’entrata in vigore: 1° gennaio 2000[^art_197disposizioni-15]
+9.[^art_197disposizioni-15] Disposizioni transitorie dell’art. 75b (Abitazioni secondarie)
+
+<sup>1</sup> Se la pertinente legislazione non entra in vigore entro due anni dall’accettazione dell’articolo 75*b*, il Consiglio federale emana mediante ordinanza le necessarie disposizioni d’esecuzione per la costruzione, la vendita e l’iscrizione nel registro fondiario.
+
+<sup>2</sup> I permessi di costruzione per residenze secondarie concessi tra il 1° gennaio dell’anno che segue l’accettazione dell’articolo 75*b* e l’entrata in vigore delle disposizioni d’esecuzione sono nulli.
+
+Data dell’entrata in vigore: 1° gennaio 2000[^art_197disposizioni-16]
 
 [^art_197disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
 [^art_197disposizioni-2]: RS 0.120
-[^art_197disposizioni-3]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_197disposizioni-3]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 [^art_197disposizioni-4]: RU 2007 5765
 [^art_197disposizioni-5]: RS 831.20
-[^art_197disposizioni-6]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_197disposizioni-6]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 [^art_197disposizioni-7]: RS 725.113.11
 [^art_197disposizioni-8]: RU 2007 5765
-[^art_197disposizioni-9]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_197disposizioni-9]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 [^art_197disposizioni-10]: RU 2007 5765
-[^art_197disposizioni-11]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_197disposizioni-11]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 [^art_197disposizioni-12]: RS 831.10
 [^art_197disposizioni-13]: Accettato nella votazione popolare del 27 nov. 2005 (DF del 17 giu. 2005, DCF del 19 gen. 2006 – RU 2006 89; FF 2003 6017, 2004 4365, 2005 3637, 2006 973).
 [^art_197disposizioni-14]: Accettato nella votazione popolare del 28 nov. 2010 ed in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^art_197disposizioni-15]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784).
+[^art_197disposizioni-15]: Accettato nella votazione popolare dell'11 mar. 2012, in vigore dall'11 mar. 2012 (DF del 17 giu. 2011, DCF del 20 giu. 2012 – RU 2012 3627; FF 2008 955 7597, 2011 4317, 2012 5909).
+[^art_197disposizioni-16]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784).
 
 ### Disposizioni finali del Decreto federale del 18 dicembre 1998
 
@@ -2305,6 +2298,8 @@ Le indicazioni sono solo informali e non sono giuridicamente vincolanti.
 A
 
 Abitazioni 41, 108–109
+
+Abitazioni secondarie *75b*
 
 Abrogazione della Costituzione federale del 29 maggio 1874 cifra II
 
@@ -2390,7 +2385,10 @@ Ambiente
 - – statistica 65
 - – utilizzazione di organismi geneticamente modificati 120, 197 n. 7
 
-Ambito non umano dell’ingegneria genetica 120, 197 n. 7
+Ambito
+
+- – non umano dell’ingegneria genetica 120, 197 n. 7
+- – sociale 106
 
 Amministrazione della giustizia in materia penale 123
 
@@ -2403,8 +2401,6 @@ Anno d’età 136
 Anno scolastico 62
 
 Anziani 108, 112c
-
-Apparecchi automatici per giochi di abilità 106
 
 Apparecchi, consumo energetico di 89
 
@@ -2460,7 +2456,7 @@ Assicurazione
 - – contro la disoccupazione 114
 - – contro le malattie 117, 130
 - – per la maternità 116
-- – vecchiaia, superstiti e invalidità 112 - 112c, 130, 196 n. 14
+- – vecchiaia, superstiti e invalidità 106, 112 - 112c, 130, 196 n. 14
 
 Assicurazioni 98
 
@@ -2642,7 +2638,9 @@ Carica, incompatibilità con una 144
 
 Cartelli 96
 
-Casinò 106, 112, 196 n. 8
+Casinò 112
+
+Casa da gioco 106
 
 Cassa di compensazione familiare 116
 
@@ -2752,7 +2750,7 @@ Comunità
 Concessione
 
 - – dei programmi 93
-- – per casinò 106, 196 n. 8
+- – per case da gioco 106
 
 Conciliazione, trattative di 28
 
@@ -2885,7 +2883,10 @@ Costituzione federale del 29 maggio 1874, abrogazione cifra II
 
 Costituzioni cantonali 51, 172, 186
 
-Costruzione d’abitazioni, promozione 108
+Costruzione d’abitazioni
+
+- – promozione 108
+- – permessi di 197 n. 9
 
 Costruzione di minareti 72
 
@@ -2897,7 +2898,7 @@ Creazione di occasioni di lavoro 100
 
 Criminale sessuomane o violento 123*a*
 
-Cultura 69
+Cultura 69, 106
 
 Cure 41
 
@@ -2907,7 +2908,6 @@ Danni
 
 - – all’ambiente 104
 - – alla salute 59, 61
-- – cagionati dai cataclismi 196 n. 8
 - – causati illecitamente dagli organi della Confederazione 146
 
 Dati
@@ -3159,7 +3159,6 @@ Esercizio
 - – della pesca e della caccia 79
 - – delle attività ufficiali 146
 - – delle strade nazionali 86
-- – di giochi 196 n. 8
 - – libero esercizio di un’attività economica privata 27
 
 Esigenze ecologiche 104
@@ -3189,6 +3188,8 @@ Estero 54–56, 166, 184
 Estinzione, protezione delle specie <br>minacciate di 78
 
 Estradizione 25
+
+Estrazione a sorte 106
 
 Età 8, 41
 
@@ -3291,15 +3292,17 @@ Generazioni future (Preambolo)
 
 Gestione
 
-- – finanziaria 126, 183, 196 n. 12
+- – delle case da gioco 106
+- – finanziaria 126, 183
 - – delle strade nazionali 83
 
 Ginevra 1
 
 Giochi
 
-- – d’azzardo 106, 196 n. 8
-- – di svago 196 n. 8
+- – di destrezza 106
+- – in denaro 106
+- – offerti attraverso reti elettroniche di telecomunicazione 106
 
 Giorno festivo 110, 196 n. 9
 
@@ -3391,7 +3394,7 @@ Imposte
 - – determinazione 128
 - – di consumo 131, 134
 - – dirette 128, 196 n. 13
-- – indirette 85, 86, 106, 130–132, 196 n. 14 e 15
+- – indirette 85, 86, 130–132, 196 n. 14 e 15
 - – princìpi 127
 - – regime fiscale 127
 
@@ -3509,9 +3512,9 @@ Istruzione
 
 Italiano 4, 70
 
-K
+J
 
-Kursaal 196 n. 8
+Jackpot 106
 
 L
 
@@ -3589,7 +3592,7 @@ Lingue
 
 Locazione, contratti quadro 109
 
-Lotterie 106, 196 n. 8
+Lotterie
 
 Lucerna 1
 
@@ -3757,7 +3760,6 @@ Operazioni fondiarie e ipotecarie, <br>tassazione 132
 
 Opere
 
-- – di previdenza sociale 196 n. 8
 - – di protezione contro le forze della natura 86
 - – idrauliche 76
 - – pubbliche 81
@@ -3869,6 +3871,10 @@ Perequazione finanziaria
 - – in generale 46, 128, 135, 196 n. 16
 - – nel settore stradale 86
 
+Pericoli
+
+- – dei giochi in denaro 106
+
 Periodo di contribuzione nella previdenza professionale 196 n. 11
 
 Persone abili al lavoro, obiettivi sociali 41
@@ -3892,7 +3898,10 @@ Pianificazione del territorio 75
 
 Pianificazioni dell’attività dello Stato 173
 
-Piano finanziario 183
+Piano
+
+- – delle quote di abitazioni 75b
+- – finanziario 183
 
 Pigioni 109
 
@@ -3951,7 +3960,10 @@ Premi
 
 Preminenza del diritto federale 49
 
-Prescrizioni in materia di ricerca sull’essere umano 118*a*
+Prescrizioni
+
+- – in materia di ricerca sull’essere umano 118*a*
+- *–* sui giochi in denaro 106
 
 Presidente della Confederazione 176
 
@@ -3983,7 +3995,6 @@ Previdenza
 - – istituto di 113
 - – pilastri 111–113
 - – professionale 111, 113, 196 n. 11
-- – sociale, opere 196 n. 8
 - – vecchiaia, superstiti e invalidità 111
 
 Prezzi, formazione dei 96
@@ -4091,6 +4102,10 @@ Quanto espresso nelle Camere 162
 
 Quorum 159
 
+Quota
+
+- – delle abitazioni secondarie 75b
+
 Quota cantonale
 
 - – del prodotto della tassa sul traffico <br>pesante 85, 196 n. 2
@@ -4151,6 +4166,8 @@ Regioni
 - – economicamente minacciate 103, 196 n. 7
 - – periferiche 85
 
+Registro fondiario 197 n. 9
+
 Registri ufficiali 65
 
 Reintegrazione della cittadinanza 38
@@ -4174,7 +4191,10 @@ Restrizione della proprietà 26
 
 Rete di strade nazionali 83
 
-Reti di percorsi pedonali 88
+Reti
+
+- – elettroniche di telecomunicazione, giochi 106
+- – di percorsi pedonali 88
 
 Rettificazione di distillati 105
 
@@ -4277,6 +4297,8 @@ Sciaffusa 1
 
 Sciopero 28
 
+Scommesse sportive 106
+
 Scopo 2
 
 Scuola 62
@@ -4374,6 +4396,8 @@ Soletta 1
 
 Solidarietà (Preambolo)
 
+Sorveglianza, sulle case da gioco 106
+
 Sostanze ausiliarie 104
 
 Sostegno
@@ -4409,7 +4433,7 @@ Spese
 - – per strade aperte a veicoli a motore 86
 - – per strade nazionali 83
 
-Sport 68
+Sport 68, 106
 
 Stabilizzazione congiunturale 100
 
@@ -4470,8 +4494,8 @@ Tassa
 - – d’esenzione al servizio militare o civile 59
 - – di bollo 132, 134
 - – per l’utilizzazione delle strade 82
-- – sui casinò 106, 112, 196 n. 8
 - – sul traffico pesante 85, 86, 196 n. 2 e 3
+- – sulle case da gioco 106
 - – sulle strade nazionali 86, cifra II
 
 Tasse su premi d’assicurazione 132
@@ -4571,7 +4595,6 @@ Tributi
 - – alternativa al servizio militare e al servizio sostitutivo (tassa d’esenzione) 59
 - – utilizzazione delle strade nazionali 86, <br>cifra II
 - – traffico pesante, 196 n. 2
-- – casinò 106
 - – imposte 127–134
 - – utilizzazione delle acque 76
 
@@ -4579,7 +4602,7 @@ Truppe, mobilitazione in casi urgenti 185
 
 Turgovia 1
 
-Turismo 196 n. 8
+Turismo
 
 Tutela
 
@@ -4615,6 +4638,7 @@ Unificazione del diritto 141
 
 Unità
 
+- – abitative *75b*
 - – della forma 139, 194
 - – della materia 139, 194
 - – disciplinamento unitario 42
@@ -4628,7 +4652,10 @@ Uscite
 - – in generale 126, 167
 - – maggioranza richiesta per 159
 
-Utilità pubblica, enti e organizzazioni <br>dedite alla costruzione d’abitazioni a scopi di 108
+Utilità pubblica,
+
+- – enti e organizzazioni <br>dedite alla costruzione d’abitazioni a scopi di 108
+- – utili netti dei giochi utilizzati per scopi di 106
 
 Utilizzazione delle strade 85, 86, 196 n. 2, cifra II
 
@@ -4667,7 +4694,7 @@ Vigilanza
 - – sull’amministrazione federale 187
 - – sulle scuole 62
 
-Vincite 106, 132
+Vincite 132
 
 Violazione dei diritti
 
@@ -4679,7 +4706,7 @@ Vita
 - – familiare 13
 - – privata 13
 
-Vittime dei danni cagionati dai cataclismi 196 n. 8
+Vittime
 
 Volontà, formazione della 34, 137
 

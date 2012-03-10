@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20110101/de"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20120311/de"
+version_date: "2012-03-11"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 1. Januar 2011)
+vom 18. April 1999 (Stand am 11. März 2012)
 
 ## Präambel
 
@@ -749,6 +749,15 @@ Bund und Kantone streben ein auf Dauer ausgewogenes Verhältnis zwischen der Nat
 
 [^art_75avermessung-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 
+##### Art. 75*b*[^art_75bzweitwohnungen-1] Zweitwohnungen[^art_75bzweitwohnungen-2]*
+
+<sup>1</sup> Der Anteil von Zweitwohnungen am Gesamtbestand der Wohneinheiten und der für Wohnzwecke genutzten Bruttogeschossfläche einer Gemeinde ist auf höchstens 20 Prozent beschränkt.
+
+<sup>2</sup> Das Gesetz verpflichtet die Gemeinden, ihren Erstwohnungsanteilplan und den detaillierten Stand seines Vollzugs alljährlich zu veröffentlichen.
+
+[^art_75bzweitwohnungen-1]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
+[^art_75bzweitwohnungen-2]: * Mit Übergangsbestimmung.
+
 ##### Art. 76 Wasser
 
 <sup>1</sup> Der Bund sorgt im Rahmen seiner Zuständigkeiten für die haushälterische Nutzung und den Schutz der Wasservorkommen sowie für die Abwehr schädigender Einwirkungen des Wassers.
@@ -1053,17 +1062,27 @@ Der Bund kann wirtschaftlich bedrohte Landesgegenden unterstützen sowie Wirtsch
 
 Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wasser ist Sache des Bundes. Der Bund trägt insbesondere den schädlichen Wirkungen des Alkoholkonsums Rechnung.
 
-##### Art. 106 Glücksspiele[^art_106gl-1]*
+##### Art. 106[^art_106geldspiele-1] Geldspiele
 
-<sup>1</sup> Die Gesetzgebung über Glücksspiele und Lotterien ist Sache des Bundes.
+<sup>1</sup> Der Bund erlässt Vorschriften über die Geldspiele; er trägt dabei den Interessen der Kantone Rechnung.
 
-<sup>2</sup> Für die Errichtung und den Betrieb von Spielbanken ist eine Konzession des Bundes erforderlich. Er berücksichtigt bei der Konzessionserteilung die regionalen Gegebenheiten und die Gefahren des Glücksspiels.
+<sup>2</sup> Für die Errichtung und den Betrieb von Spielbanken ist eine Konzession des Bundes erforderlich. Der Bund berücksichtigt bei der Konzessionserteilung die regionalen Gegebenheiten. Er erhebt eine ertragsabhängige Spielbankenabgabe; diese darf 80 Prozent der Bruttospielerträge nicht übersteigen. Diese Abgabe ist für die Alters-, Hinterlassenen- und Invalidenversicherung bestimmt.
 
-<sup>3</sup> Der Bund erhebt eine ertragsabhängige Spielbankenabgabe; diese darf 80 Prozent der Bruttospielerträge aus dem Betrieb der Spielbanken nicht übersteigen. Sie wird zur Deckung des Bundesbeitrags an die Alters, Hinterlassenen- und Invalidenversicherung verwendet.
+<sup>3</sup> Die Kantone sind zuständig für die Bewilligung und die Beaufsichtigung:
 
-<sup>4</sup> Für die Zulassung von Geschicklichkeitsspielautomaten mit Gewinnmöglichkeit sind die Kantone zuständig.
+- a. der Geldspiele, die einer unbegrenzten Zahl Personen offenstehen, an mehreren Orten angeboten werden und derselben Zufallsziehung oder einer ähnlichen Prozedur unterliegen; ausgenommen sind die Jackpotsysteme der Spielbanken;
+- b. der Sportwetten;
+- c. der Geschicklichkeitsspiele.
 
-[^art_106gl-1]: * Mit Übergangsbestimmung.
+<sup>4</sup> Die Absätze 2 und 3 finden auch auf die telekommunikationsgestützt durchgeführten Geldspiele Anwendung.
+
+<sup>5</sup> Bund und Kantone tragen den Gefahren der Geldspiele Rechnung. Sie stellen durch Gesetzgebung und Aufsichtsmassnahmen einen angemessenen Schutz sicher und berücksichtigen dabei die unterschiedlichen Merkmale der Spiele sowie Art und Ort des Spielangebots.
+
+<sup>6</sup> Die Kantone stellen sicher, dass die Reinerträge aus den Spielen gemäss Absatz 3 Buchstaben a und b vollumfänglich für gemeinnützige Zwecke, namentlich in den Bereichen Kultur, Soziales und Sport, verwendet werden.
+
+<sup>7</sup> Der Bund und die Kantone koordinieren sich bei der Erfüllung ihrer Aufgaben. Das Gesetz schafft zu diesem Zweck ein gemeinsames Organ, das hälftig aus Mitgliedern der Vollzugsorgane des Bundes und der Kantone zusammengesetzt ist.
+
+[^art_106geldspiele-1]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 29. Sept. 2011, BRB vom 20. Juni 2012 – AS 2012 3629; BBl 2009 7019, 2010 7961, 2012 6623).
 
 ##### Art. 107 Waffen und Kriegsmaterial
 
@@ -1361,7 +1380,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 ### 3. Kapitel: Finanzordnung
 
-#### Art. 126[^art_126haushaltf-1] Haushaltführung[^art_126haushaltf-2]*
+#### Art. 126[^art_126haushaltf-1] Haushaltführung
 
 <sup>1</sup> Der Bund hält seine Ausgaben und Einnahmen auf Dauer im Gleichgewicht.
 
@@ -1374,7 +1393,6 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 <sup>5</sup> Das Gesetz regelt die Einzelheiten.
 
 [^art_126haushaltf-1]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
-[^art_126haushaltf-2]: * Mit Übergangsbestimmung.
 
 #### Art. 127 Grundsätze der Besteuerung
 
@@ -1399,7 +1417,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 <sup>4</sup> Die Steuer wird von den Kantonen veranlagt und eingezogen. Vom Rohertrag der Steuer fallen ihnen mindestens 17 Prozent zu. Der Anteil kann bis auf 15 Prozent gesenkt werden, sofern die Auswirkungen des Finanzausgleichs dies erfordern.[^art_128direkte-4]
 
 [^art_128direkte-1]: * Mit Übergangsbestimmung.
-[^art_128direkte-2]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_128direkte-2]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
 [^art_128direkte-3]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
 [^art_128direkte-4]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 
@@ -1421,7 +1439,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 4 5 Prozent des nicht zweckgebundenen Ertrags werden für die Prämienverbilligung in der Krankenversicherung zu Gunsten unterer Einkommensschichten verwendet, sofern nicht durch Gesetz eine andere Verwendung zur Entlastung unterer Einkommensschichten festgelegt wird.
 
-[^art_130mehrwertsteuer-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_130mehrwertsteuer-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
 [^art_130mehrwertsteuer-2]: * Mit Übergangsbestimmung.
 [^art_130mehrwertsteuer-3]: Vom 1. Jan. 2011 bis zum 31. Dez. 2013 beträgt der Sondersatz für Beherbergungsleistungen 3,8 % (Art. 25 Abs. 4 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).
 [^art_130mehrwertsteuer-4]: Vom 1. Jan. 2011 bis zum 31. Dez. 2017 betragen die Mehrwertsteuersätze 8 % (Normalsatz) und 2,5 % (ermässigter Satz) (Art. 25 Abs. 1 und 2 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).
@@ -1553,8 +1571,8 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 - b. dringlich erklärte Bundesgesetze, deren Geltungsdauer ein Jahr übersteigt;
 - c. Bundesbeschlüsse, soweit Verfassung oder Gesetz dies vorsehen;
 - d. völkerrechtliche Verträge, die:
-  - 1. unbefristet und unkündbar sind;
-  - 2. den Beitritt zu einer internationalen Organisation vorsehen;
+  - 1. unbefristet und unkündbar sind,
+  - 2. den Beitritt zu einer internationalen Organisation vorsehen,
   - 3. [^art_141fakultatives-2] wichtige rechtsetzende Bestimmungen enthalten oder deren Umsetzung den Erlass von Bundesgesetzen erfordert.
 
 <sup>2</sup> …[^art_141fakultatives-3]
@@ -2109,18 +2127,9 @@ Bis zum Erlass einer Bundesgesetzgebung sind die Kantone zur gegenseitigen Anerk
 
 Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfassung bestehende Regelungen beibehalten, welche zur Sicherung der Existenz bedeutender Teile eines bestimmten Zweigs des Gastgewerbes die Eröffnung von Betrieben vom Bedürfnis abhängig machen.
 
-8\. Übergangsbestimmung zu Art. 106 (Glücksspiele)
+8\. Übergangsbestimmung zu Art. 106 (Glücksspiele)[^art_196-5]
 
-<sup>1</sup> Artikel 106 tritt mit dem Inkrafttreten eines neuen Bundesgesetzes über Glücksspiele und Spielbanken[^art_196-5] in Kraft.
-
-<sup>2</sup> Bis zu diesem Zeitpunkt gelten die nachfolgenden Bestimmungen:
-
-- a. Die Errichtung und der Betrieb von Spielbanken sind verboten.
-- b. Die Kantonsregierungen können unter den vom öffentlichen Wohl geforderten Beschränkungen den Betrieb der bis zum Frühjahr 1925 in den Kursälen üblich gewesenen Unterhaltungsspiele gestatten, sofern ein solcher Betrieb nach dem Ermessen der Bewilligungsbehörde zur Erhaltung oder zur Förderung des Fremdenverkehrs als notwendig erscheint und durch eine Kursaalunternehmung geschieht, welche diesem Zweck dient. Die Kantone können auch Spiele dieser Art verbieten.
-- c. Über die vom öffentlichen Wohl geforderten Beschränkungen wird der Bundesrat eine Verordnung erlassen. Der Einsatz darf 5 Franken nicht übersteigen.
-- d. Jede kantonale Bewilligung unterliegt der bundesrätlichen Genehmigung.
-- e. Ein Viertel der Roheinnahmen aus dem Spielbetrieb ist dem Bund abzuliefern, der diesen Anteil ohne Anrechnung auf seine eigenen Leistungen den Opfern von Elementarschäden sowie gemeinnützigen Fürsorgeeinrichtungen zuwenden soll.
-- f. Der Bund kann auch in Beziehung auf die Lotterien geeignete Massnahmen treffen.
+…
 
 9\. Übergangsbestimmung zu Art. 110 Abs. 3 (Bundesfeiertag)
 
@@ -2134,30 +2143,9 @@ Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfass
 
 Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die volle Beitragszeit verfügen, sollen je nach Höhe ihres Einkommens innert 10 bis 20 Jahren nach Inkrafttreten des Gesetzes den gesetzlich vorgeschriebenen Mindestschutz erhalten.
 
-12\. Übergangsbestimmung zu Art. 126[^art_196-8] (Haushaltführung)
+12\. Übergangsbestimmung zu Art. 126 (Haushaltführung)[^art_196-8]
 
-<sup>1</sup> Die Ausgabenüberschüsse in der Finanzrechnung des Bundes sind durch Einsparungen zu verringern, bis der Rechnungsausgleich im Wesentlichen erreicht ist.
-
-<sup>2</sup> Der Ausgabenüberschuss darf im Rechnungsjahr 1999 5 Milliarden Franken und im Rechnungsjahr 2000 2,5 Milliarden Franken nicht überschreiten; im Rechnungsjahr 2001 muss er auf höchstens 2 Prozent der Einnahmen abgebaut sein.
-
-<sup>3</sup> Wenn es die Wirtschaftslage erfordert, kann die Mehrheit der Mitglieder beider Räte die Fristen nach Absatz 2 durch eine Verordnung um insgesamt höchstens zwei Jahre erstrecken.
-
-<sup>4</sup> Bundesversammlung und Bundesrat berücksichtigen die Vorgaben nach Absatz 2 bei der Erstellung des Voranschlags und des mehrjährigen Finanzplans sowie bei der Behandlung aller Vorlagen mit finanziellen Auswirkungen.
-
-<sup>5</sup> Der Bundesrat nutzt beim Vollzug des Voranschlags die sich bietenden Sparmöglichkeiten. Dazu kann er bereits bewilligte Verpflichtungs- und Zahlungskredite sperren. Gesetzliche Ansprüche und im Einzelfall rechtskräftig zugesicherte Leistungen bleiben vorbehalten.
-
-<sup>6</sup> Werden die Vorgaben nach Absatz 2 verfehlt, so legt der Bundesrat fest, welcher Betrag zusätzlich eingespart werden muss. Zu diesem Zweck:
-
-- a. beschliesst er zusätzliche Einsparungen in seiner Zuständigkeit;
-- b. beantragt er der Bundesversammlung die für zusätzliche Einsparungen notwendigen Änderungen von Gesetzen.
-
-<sup>7</sup> Der Bundesrat bemisst den Gesamtbetrag der zusätzlichen Einsparungen so, dass die Vorgaben mit höchstens zweijähriger Verspätung erreicht werden können. Die Einsparungen sollen sowohl bei den Leistungen an Dritte als auch im bundeseigenen Bereich vorgenommen werden.
-
-<sup>8</sup> Die eidgenössischen Räte beschliessen über die Anträge des Bundesrates in derselben Session und setzen ihren Erlass nach Artikel 165 der Verfassung in Kraft; sie sind an den Betrag der Sparvorhaben des Bundesrates nach Absatz 6 gebunden.
-
-<sup>9</sup> Übersteigt der Ausgabenüberschuss in einem späteren Rechnungsjahr erneut 2 Prozent der Einnahmen, so ist er im jeweils folgenden Rechnungsjahr auf diesen Zielwert abzubauen. Wenn die Wirtschaftslage es erfordert, kann die Bundesversammlung die Frist durch eine Verordnung um höchstens zwei Jahre erstrecken. Im Übrigen richtet sich das Vorgehen nach den Absätzen 4–8.
-
-<sup>10</sup> Diese Bestimmung gilt so lange, bis sie durch verfassungsrechtliche Massnahmen zur Defizit- und Verschuldensbegrenzung abgelöst wird.
+…
 
 13.[^art_196-9] Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
 
@@ -2171,30 +2159,32 @@ Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2020 befristet.
 
 - a. um 0,4 Prozentpunkte den Normalsatz nach Artikel 36 Absatz 3 des Bundesgesetzes vom 2. September 1999[^art_196-12] über die Mehrwertsteuer (MWSTG);
 - b. um 0,1 Prozentpunkte den reduzierten Satz nach Artikel 36 Absatz 1 MWSTG;
-- c. um 0,2 Prozentpunkte den Sondersatz für Beherbergungsleistungen nach Artikel 36 Absatz 2 MWSTG.Error: Reference source not found
+- c. um 0,2 Prozentpunkte den Sondersatz für Beherbergungsleistungen nach Artikel 36 Absatz 2 MWSTG.[^art_196-13]
 
-<sup>3</sup> Der Ertrag aus der Anhebung nach Absatz 2 wird vollumfänglich dem Ausgleichsfonds der Invalidenversicherung zugewiesen.Error: Reference source not found
+<sup>3</sup> Der Ertrag aus der Anhebung nach Absatz 2 wird vollumfänglich dem Ausgleichsfonds der Invalidenversicherung zugewiesen.[^art_196-14]
 
 15\. Übergangsbestimmung zu Art. 131 (Biersteuer)
 
-Die Biersteuer wird bis zum Erlass eines Bundesgesetzes[^art_196-13] nach dem bisherigen Recht erhoben.
+Die Biersteuer wird bis zum Erlass eines Bundesgesetzes[^art_196-15] nach dem bisherigen Recht erhoben.
 
-16\. …[^art_196-14]
+16\. …[^art_196-16]
 
 [^art_196-1]: Angenommen in der Volksabstimmung vom 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
 [^art_196-2]: SR 741.01
 [^art_196-3]: SR 641.81
-[^art_196-4]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_196-5]: SR 935.52. Das BG vom 18. Dez. 1998 ist am 1. April 2000 in Kraft getreten.
+[^art_196-4]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_196-5]: Art. 106 hat ab dem 11. März 2012 eine neue Fassung.
 [^art_196-6]: SR 822.11
 [^art_196-7]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_196-8]: Es handelt sich um Art. 126 in der Fassung vom 18. April 1999.
-[^art_196-9]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_196-10]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_196-8]: Art. 126 hat ab dem 2. Dez. 2001 eine neue Fassung.
+[^art_196-9]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_196-10]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
 [^art_196-11]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
 [^art_196-12]: [AS 2000 1134 1300, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545 Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Den genannten Abs. 1–3 entsprechen heute Art. 25 Abs. 1, 2 und 4 des BG vom 12. Juni 2009 (SR 641.20).
-[^art_196-13]: SR 641.411. Das Biersteuergesetz vom 6. Okt. 2006 ist am 1. Juli 2007 in Kraft getreten.
-[^art_196-14]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_196-13]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
+[^art_196-14]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
+[^art_196-15]: SR 641.411. Das Biersteuergesetz vom 6. Okt. 2006 ist am 1. Juli 2007 in Kraft getreten.
+[^art_196-16]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 
 #### Art. 197[^art_197-1] Übergangsbestimmungen nach Annahme der Bundesverfassung <br>vom 18. April 1999
 
@@ -2231,7 +2221,13 @@ Die schweizerische Landwirtschaft bleibt für die Dauer von fünf Jahren nach An
 
 Der Gesetzgeber hat innert fünf Jahren seit Annahme von Artikel 121 Absätze 3–6 durch Volk und Stände die Tatbestände nach Artikel 121 Absatz 3 zu definieren und zu ergänzen und die Strafbestimmungen bezüglich illegaler Einreise nach Artikel 121 Absatz 6 zu erlassen.
 
-Datum des Inkrafttretens: 1. Januar 2000[^art_197-15]
+9.[^art_197-15] Übergangsbestimmungen zu Art. 75b (Zweitwohnungen)
+
+<sup>1</sup> Tritt die entsprechende Gesetzgebung nach Annahme von Artikel 75*b* nicht innerhalb von zwei Jahren in Kraft, so erlässt der Bundesrat die nötigen Ausführungsbestimmungen über Erstellung, Verkauf und Registrierung im Grundbuch durch Verordnung.
+
+<sup>2</sup> Baubewilligungen für Zweitwohnungen, die zwischen dem 1. Januar des auf die Annahme von Artikel 75*b* folgenden Jahres und dem Inkrafttreten der Ausführungsbestimmungen erteilt werden, sind nichtig.
+
+Datum des Inkrafttretens: 1. Januar 2000[^art_197-16]
 
 [^art_197-1]: Angenommen in der Volksabstimmung vom 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
 [^art_197-2]: SR 0.120
@@ -2247,7 +2243,8 @@ Datum des Inkrafttretens: 1. Januar 2000[^art_197-15]
 [^art_197-12]: SR 831.10
 [^art_197-13]: Angenommen in der Volksabstimmung vom 27. Nov. 2005 (BB vom 17. Juni 2005, BRB vom 19. Jan. 2006 – AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061).
 [^art_197-14]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^art_197-15]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
+[^art_197-15]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
+[^art_197-16]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
 
 #### Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 
@@ -2551,6 +2548,8 @@ Basel
 
 - – Landschaft 1
 - – Stadt 1
+
+Baubewilligung 197 Ziff. 9 II
 
 Bauernbetriebe 104
 
@@ -3140,6 +3139,8 @@ Geldleistungen 112
 
 Geldpolitik 99
 
+Geldspiele 106, 196 Ziff. 8
+
 Geldwesen 99, 100
 
 Geltungsdauer von Bundesgesetzen 140, 141
@@ -3196,7 +3197,7 @@ Geschäftsbericht des Bundesrats 187
 
 Geschäftsführung des Bundesrats 187
 
-Geschicklichkeitsspielautomaten 106
+Geschicklichkeitsspiele 106
 
 Geschlecht 8
 
@@ -3239,7 +3240,7 @@ Gleichberechtigung 8
 
 Gleichstellung 8
 
-Glücksspiele 106, 196 Ziff. 8
+Glücksspiele s. Geldspiele
 
 Gold 99
 
@@ -3250,6 +3251,8 @@ Graubünden 1, 70
 Grenzbereinigungen unter Kantonen 53
 
 Grundbesitz, bäuerlicher 104
+
+Grundbuch 197 Ziff. 9 I
 
 Grundlage, gesetzliche 5, 36
 
@@ -3399,6 +3402,8 @@ J
 
 Ja, doppeltes 139*b*, Ziff. II
 
+Jackpotsysteme 106
+
 Jagd 79
 
 Jugendliche
@@ -3420,13 +3425,13 @@ Kammern 148
 Kantone
 
 - – allgemein (Präambel)
-- – Eidgenossenschaft 1
-- – Souveränität 3
-- – Stellung 148
 - – Beteiligung am Vernehmlassungsverfahren 147
+- – Eidgenossenschaft 1
 - – fakultatives Referendum der 141
 - – Initiativrecht 160
 - – mehrsprachige 70
+- – Souveränität 3
+- – Stellung 148
 - – Verhältnis zum Bund 3, 42–53
 - – Vertretung im Nationalrat 149
 
@@ -3507,7 +3512,7 @@ Konsumenten, Konsumentinnen 97
 
 Konsumentenorganisationen 97
 
-Konzession für Spielbanken 106, 196 Ziff. 8
+Konzession für Spielbanken 106
 
 Koordination
 
@@ -3632,9 +3637,7 @@ Lieferung von Energie 91
 
 Lohn 8
 
-Lotteriegewinne 106, 132, 196 Ziff. 8
-
-Lotterien 106, 196 Ziff. 8
+Lotteriegewinne 132
 
 Luftfahrt 87
 
@@ -4175,13 +4178,15 @@ Sozialziele 41
 
 Spielbanken 106, 196 Ziff. 8
 
-Spielbankenabgabe 106, 112, 196 Ziff. 8
+Spielbankenabgabe 106, 112
 
 Sport 68
 
 Sportschule 68
 
 Sportunterricht 68
+
+Sportwetten 106
 
 Sprache
 
@@ -4703,6 +4708,8 @@ Wettbewerbsfähigkeit, steuerliche 135
 
 Wettbewerbspolitik 96
 
+Wetten 106
+
 Wiedereinbürgerung 38
 
 Wiederwahl
@@ -4776,7 +4783,7 @@ Zivilrecht 122
 
 Zivilschutz 61
 
-Zölle 133
+<br>Zölle 133
 
 Zug 1
 
@@ -4784,7 +4791,7 @@ Zugang
 
 - – zu privatwirtschaftlicher Erwerbstätigkeit 27
 
-<br>Zürich 1
+Zürich 1
 
 Zusammenarbeit
 
@@ -4812,6 +4819,8 @@ Zustimmung des Volkes 51
 Zweck 2
 
 Zweikammersystem 148
+
+Zweitwohnungen 75*b*, 197 Ziff. 9
 
 Inhaltsverzeichnis
 
