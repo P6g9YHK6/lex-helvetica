@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20120701/fr"
-version_date: "2012-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20120716/fr"
+version_date: "2012-07-16"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er juillet 2012)
+du 21 décembre 1937 (Etat le 16 juillet 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2846,7 +2846,7 @@ Lorsqu’une infraction prévue dans le présent titre aura été commise en com
 
 #### Art. 201 à 212[^art_201-1]
 
-[^art_201-1]: Ces dis. abrogées (à l’exception de l’art. 211) sont remplacées par les art. 195, 196, 197, 198, 199 (cf. commentaires au ch. 23 du message; FF 1985 II 1021). L’art. 211 est biffé sans être remplacé.
+[^art_201-1]: Ces disp. abrogées (à l’exception de l’art. 211) sont remplacées par les art. 195, 196, 197, 198, 199 (cf. commentaires au ch. 23 du message; FF 1985 II 1021). L’art. 211 est biffé sans être remplacé.
 
 #### Inceste
 
@@ -3595,7 +3595,7 @@ Les art. 264*d* à 264*j* sont applicables dans le contexte d’un conflit armé
 
 <sup>4</sup> Dans les cas de moindre gravité relevant de l’al. 1, let. c à g, le juge peut prononcer une peine privative de liberté d’un an au moins.
 
-[^art_264c-1]: Conv. de Genève du 12 août 1949 pour l’amélioration du sort des blessés et des malades dans les forces armées en campagne (CG I), RS 0.518.12; Conv. de Genève du 12 août 1949 pour l’amélioration du sort des blessés, des malades et des naufragés des forces armées sur mer (CG II), RS 0.518.23; Conv. de Genève du 12 août 1949 relative au traitement des prisonniers de guerre (CG III), RS 0.518.42; Conv. de Genève du 12 août 1949 relative à la protection des personnes civiles en temps de guerre (CG IV), RS 0.518.51.
+[^art_264c-1]: Conv. de Genève du 12 août 1949 pour l’amélioration du sort des blessés et des malades dans les forces armées en campagne (CG I), RS 0.518.12; Conv. de Genève du 12 août 1949 pour l’amélioration du sort des blessés, des malades et des naufragés des forces armées sur mer (CG II), RS 0.518.23; Conv. de Genève du 12 août 1949 relative au traitement des prisonniers de guerre (CG III), RS 0.518.42; Conv. de Genève du 12 août 1949 relative à la protection des personnes civiles en temps de guerre (CG IV),RS 0.518.51.
 
 ##### 3. Autres <br>crimes de guerre
 
@@ -4389,15 +4389,16 @@ seront punis d’une peine privative de liberté de cinq ans au plus ou d’une 
 
 [^art_317-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
 
-#### Actes <br>non punissables
+#### Actes non <br>punissables
 
 ##### Art. 317bis[^art_317bis-1]
 
-<sup>1</sup> Celui qui, avec l’autorisation d’un juge, fabrique, modifie ou utilise des titres dans le cadre d’une investigation secrète pour constituer ou assurer son identité d’emprunt n’est pas punissable en vertu des art. 251, 252, 255 et 317.
+<sup>1</sup> Celui qui, avec l’autorisation d’un juge, fabrique, modifie ou utilise des titres pour constituer ou assurer sa couverture dans le cadre d’une investigation secrète ou qui, avec l’autorisation du chef du Département fédéral de la défense, de la protection de la population et des sports (DDPS), en vertu de l’art. 14*c* de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sécurité intérieure (LMSI)[^art_317bis-2], fabrique, modifie ou utilise des titres pour constituer ou assurer son identité d’emprunt n’est pas punissable en vertu des art. 251, 252, 255 et 317.
 
-<sup>2</sup> Celui qui, avec l’autorisation d’un juge, fabrique ou modifie des titres pour une investigation secrète n’est pas punissable en vertu des art. 251, 252, 255 et 317.
+<sup>2</sup> Celui qui, autorisé à entreprendre une investigation secrète ou avec l’accord du chef du DDPS, fabrique ou modifie des titres selon l’art. 14*c* de la LMSI pour des identités d’emprunt n’est pas punissable en vertu des art. 251, 252, 255 et 317.
 
-[^art_317bis-1]: Introduit par l’art. 24 ch. 1 de la LF du 20 juin 2003 sur l’investigation secrète, en vigueur depuis le 1er janv. 2005 (RO 2004 1409; FF 1998 3689).
+[^art_317bis-1]: Introduit par l’art. 24 ch. 1 de la LF du 20 juin 2003 sur l’investigation secrète (RO 2004 1409; FF 1998 3689). Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juillet 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^art_317bis-2]: RS 120
 
 #### Faux certificat médical
 
