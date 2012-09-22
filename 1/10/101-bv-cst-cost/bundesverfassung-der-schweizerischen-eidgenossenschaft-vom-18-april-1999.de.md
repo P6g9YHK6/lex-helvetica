@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20120311/de"
-version_date: "2012-03-11"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20120923/de"
+version_date: "2012-09-23"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 11. März 2012)
+vom 18. April 1999 (Stand am 23. September 2012)
 
 ## Präambel
 
@@ -672,6 +672,16 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 [^art_67f-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 [^art_67f-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+
+##### Art. 67*a*[^art_67amusikalische-1] Musikalische Bildung
+
+<sup>1</sup> Bund und Kantone fördern die musikalische Bildung, insbesondere von Kindern und Jugendlichen.
+
+<sup>2</sup> Sie setzen sich im Rahmen ihrer Zuständigkeiten für einen hochwertigen Musikunterricht an Schulen ein. Erreichen die Kantone auf dem Koordinationsweg keine Harmonisierung der Ziele des Musikunterrichts an Schulen, so erlässt der Bund die notwendigen Vorschriften.
+
+<sup>3</sup> Der Bund legt unter Mitwirkung der Kantone Grundsätze fest für den Zugang der Jugend zum Musizieren und die Förderung musikalisch Begabter.
+
+[^art_67amusikalische-1]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 23. Sept. 2012 (BB vom 15. März 2012, BRB vom 29. Jan. 2013 – AS 2013 435; BBl 2009 613, 2010 1, 2012 3443 6899, 2013 1135).
 
 ##### Art. 68 Sport
 
@@ -2669,6 +2679,7 @@ Biersteuer 131, 196 Ziff. 15
 Bildung 41, 48*a*, 61*a*–68, 93
 
 - – Bildungsraum Schweiz 61*a*
+- – musikalische Bildung 67*a*
 - – Statistik 65
 
 Biologie
@@ -3411,6 +3422,7 @@ Jugendliche
 - – ausserschulische Arbeit 67
 - – behinderte 62
 - – erzieherische Massnahmen 123
+- – musikalische Bildung 67*a*
 - – Schutz 11
 - – Sozialziele 41
 
@@ -3468,11 +3480,12 @@ Kinder
 - – behinderte 62
 - – Einbürgerung staatenloser 38
 - – erzieherische Massnahmen 123
-- – Unverjährbarkeit pornografischer <br>Straftaten an Kindern 123*b*
 - – genetische Eigenschaften 119
 - – Grundschulunterricht 62
+- – musikalische Bildung 67*a*
 - – Schutz 11
 - – Sozialziele 41
+- – Unverjährbarkeit pornografischer <br>Straftaten an Kindern 123*b*
 
 Kino 71
 
@@ -3748,7 +3761,7 @@ Munition 107
 
 Münzen 99
 
-Musik 69
+Musik 67*a*, 69
 
 Mutterschaft 41
 
