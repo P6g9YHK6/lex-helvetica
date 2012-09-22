@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20120311/it"
-version_date: "2012-03-11"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20120923/it"
+version_date: "2012-09-23"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 11 marzo 2012)
+del 18 aprile 1999 (Stato 23 settembre 2012)
 
 ## Preambolo
 
@@ -672,6 +672,16 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 [^art_67promozione-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
 [^art_67promozione-2]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+
+##### Art. 67*a*[^art_67aformazione-1] Formazione musicale
+
+<sup>1</sup> La Confederazione e i Cantoni promuovono la formazione musicale, in particolare dell’infanzia e della gioventù.
+
+<sup>2</sup> Nei limiti delle loro competenze, la Confederazione e i Cantoni si impegnano a promuovere nelle scuole un’educazione musicale di qualità. Se gli sforzi di coordinamento dei Cantoni non sfociano in un’armonizzazione degli obiettivi dell’educazione musicale nelle scuole, la Confederazione emana le norme necessarie.
+
+<sup>3</sup> Con la collaborazione dei Cantoni, la Confederazione stabilisce i principi per l’accesso dei giovani alla pratica musicale e la promozione dei talenti musicali.
+
+[^art_67aformazione-1]: Accettato nella votazione popolare del 23 set. 2012 (DF del 15 mar. 2012, DCF del 29 gen. 2013 – RU 2013 435; FF 2009 419, 2010 1, 2012 3059 6177, 2013 1015).
 
 ##### Art. 68 Sport
 
@@ -2166,7 +2176,7 @@ La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2020
 
 Fino all’emanazione della nuova legge federale[^art_196disposizioni-17], l’imposta sulla birra è riscossa secondo il diritto anteriore.
 
-16 …[^art_196disposizioni-18]
+16\. …[^art_196disposizioni-18]
 
 [^art_196disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
 [^art_196disposizioni-2]: RS 741.01
@@ -3098,6 +3108,8 @@ Edifici, consumo di energia negli 89
 
 Educazione sportiva 68
 
+Educazione musicale 67*a*
+
 Effetti nocivi sull’uomo e sull’ambiente 74
 
 Effetto orizzontale dei diritti fondamentali 35
@@ -3253,6 +3265,7 @@ Formazione
 - – dei prezzi 96
 - – della volontà 34, 137
 - – delle opinioni 93, 137
+- – musicale 67*a*
 - – professionale 63
 - – spazio formativo svizzero 61a
 
@@ -3500,9 +3513,10 @@ Istruzione
 - – attestati di fine studi 95, 196 n. 5
 - – da parte di radio e televisione 93
 - – formazione professionale 63
-- – formazione artistica e musicale 69
-- – formazione agricola 104
 - – formazione accademica 95, 196 n. 5
+- – formazione agricola 104
+- – formazione artistica e musicale 69
+- – formazione musicale 67*a*
 - – militare 60
 - – obiettivi sociali 41
 - – educazione sportiva 68
@@ -3950,6 +3964,8 @@ Potere
 - – supremo 148
 
 Povertà nel mondo 54
+
+Pratica musicale 67*a*
 
 Precipitazioni atmosferiche 76
 
@@ -4486,6 +4502,8 @@ Svizzeri all’estero 40
 T
 
 Tabacco, imposta sul 112, 131
+
+Talenti musicali 67*a*
 
 Tariffe dei servizi postali e di telecomunicazione 92
 
