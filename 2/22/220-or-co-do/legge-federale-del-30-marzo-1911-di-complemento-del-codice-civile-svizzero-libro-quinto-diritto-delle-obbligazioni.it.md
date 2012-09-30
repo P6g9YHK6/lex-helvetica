@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20120301/it"
-version_date: "2012-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20121001/it"
+version_date: "2012-10-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° marzo 2012)
+del 30 marzo 1911 (Stato 1° ottobre 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -363,7 +363,7 @@ Le disposizioni relative all’errore sono applicabili per analogia, se nella co
 
 <sup>3</sup> Il mandante che ha fatto conoscere in termini espressi o con fatti concludenti le facoltà da lui conferite, non può opporre ai terzi di buona fede la revoca totale o parziale, ove non l’abbia loro parimente fatta conoscere.
 
-[^art_34-1]: Nuovo testo giusta il n. II art. 1 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (in fine al presente Codice, disp. fin. e trans. tit. X).
+[^art_34-1]: Nuovo testo giusta il n. II art. 1 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ###### b. Effetti <br>della morte, dell’incapacità ecc.
 
@@ -583,7 +583,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 ###### Art. 48[^art_48-1]
 
-[^art_48-1]: Abrogato dall’art. 21 cpv. 1 della LF del 30 set. 1943 sulla concorrenza sleale (CS 2 935).
+[^art_48-1]: Abrogato dall’art. 21 cpv. 1 della LF del 30 set. 1943 sulla concorrenza sleale, con effetto dal 1° marzo 1945 (CS 2 935).
 
 ###### 3. Lesione alla personalità
 
@@ -649,7 +649,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 <sup>2</sup> Il padrone ha diritto di regresso verso l’autore del danno, in quanto questi sia pure tenuto al risarcimento.
 
-[^art_55-1]: Nuovo testo giusta il n. II art. 1 n. 2 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (in fine al presente Codice, disp. fin. e trans. tit. X).
+[^art_55-1]: Nuovo testo giusta il n. II art. 1 n. 2 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ##### D. <br>Responsabilità per animali
 
@@ -663,7 +663,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 <sup>3</sup> …[^art_56-1]
 
-[^art_56-1]: Abrogato dall’art. 27 n. 3 della L del 20 giu. 1986 sulla caccia (RU 1988 506; FF 1983 II 1169).
+[^art_56-1]: Abrogato dall’art. 27 n. 3 della L del 20 giu. 1986 sulla caccia, con effetto dal 1° apr. 1988 (RU 1988 506; FF 1983 II 1169).
 
 ###### II. Diritto di <br>impadronirsi degli animali
 
@@ -1104,7 +1104,7 @@ Se l’adempimento della prestazione dovuta non può aver luogo né in confronto
 
 <sup>3</sup> Se però chi rinuncia si trovi al servizio dell’altra parte, o la responsabilità consegua dall’esercizio di una industria sottoposta a pubblica concessione, la rinuncia può farsi al più per la responsabilità derivante da colpa leggera.
 
-[^art_101-1]: Nuovo testo giusta il n. II art. 1 n. 3 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (in fine al presente Codice, disp. fin. e trans. tit. X).
+[^art_101-1]: Nuovo testo giusta il n. II art. 1 n. 3 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ##### B. Mora del <br>debitore
 
@@ -1359,7 +1359,7 @@ Si prescrivono col decorso di cinque anni le azioni:
 - 2. per somministrazioni di viveri, pensioni vittuarie e debiti di osteria;
 - 3. [^art_128-1] per lavori d’artigiani, vendita di merce al minuto, cura medica, funzioni d’avvocato, procuratore e notaio, rapporti di lavoro di lavoratori.
 
-[^art_128-1]: Nuovo testo giusta il n. II art. 1 n. 4 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (in fine al presente Codice, disp. fin. e trans. tit. X).
+[^art_128-1]: Nuovo testo giusta il n. II art. 1 n. 4 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ###### 3. Invariabilità dei termini
 
@@ -1419,7 +1419,7 @@ Prescritto il credito principale, sono insieme prescritti gli interessi e le alt
 
 [^art_134-1]: Nuovo testo giusta il n. 2 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
 [^art_134-2]: Introdotto dal n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^art_134-3]: Nuovo testo giusta il n. II art. 1 n. 5 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (in fine al presente Codice, disp. fin. e trans. tit. X).
+[^art_134-3]: Nuovo testo giusta il n. II art. 1 n. 5 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ##### IV. Interruzione della <br>prescrizione
 
@@ -1646,7 +1646,7 @@ La condizione diretta allo scopo di promuovere un atto od una omissione illecita
 
 ###### Art. 159[^art_159-1]
 
-[^art_159-1]: Abrogato dal n. II art. 6 n. 1 della LF del 25 giu. 1971 (in fine al presente Codice, disp. fin. e trans. tit. X).
+[^art_159-1]: Abrogato dal n. II art. 6 n. 1 della LF del 25 giu. 1971, con effetto dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ##### C. Pena <br>convenzionale
 
@@ -1678,7 +1678,7 @@ La condizione diretta allo scopo di promuovere un atto od una omissione illecita
 
 <sup>2</sup> …[^art_162-1]
 
-[^art_162-1]: Abrogato dal n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RU 2002 3846; FF 1999 2697).
+[^art_162-1]: Abrogato dal n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
 ###### II. Ammontare, nullità e <br>riduzione della pena
 
@@ -2356,7 +2356,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### Art. 226[^art_226-1]
 
-[^art_226-1]: Abrogato dal n. I della LF del 23 mar. 1962 (RU 1962 1085).
+[^art_226-1]: Abrogato dal n. I della LF del 23 mar. 1962, con effetto dal 1° gen. 1963 (RU 1962 1085).
 
 ##### C. Vendite a rate
 
@@ -2364,27 +2364,27 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### Art. 226*a* a 226*d*[^art_226a-1]
 
-[^art_226a-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085). Abrogati dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RU 2002 3846; FF 1999 2697).
+[^art_226a-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085). Abrogati dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
 ###### Art. 226*e*[^art_226e-1]
 
-[^art_226e-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085). Abrogato dal n. I della LF del 14 dic. 1990 (RU 1991 974; FF 1989 III 1121, 1990 I 103).
+[^art_226e-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085). Abrogato dal n. I della LF del 14 dic. 1990, con effetto dal 1° lug. 1991 (RU 1991 974; FF 1989 III 1121, 1990 I 103).
 
 ###### Art. 226*f* a 226*k*[^art_226f-1]
 
-[^art_226f-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085). Abrogati dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RU 2002 3846; FF 1999 2697).
+[^art_226f-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085). Abrogati dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
 ###### Art. 226*l*[^art_226l-1]
 
-[^art_226l-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085). Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro(RU 2000 2355; FF 1999 2427).
+[^art_226l-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085). Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### Art. 226*m*[^art_226m-1]
 
-[^art_226m-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice. Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 (RU 2002 3846; FF 1999 2697).
+[^art_226m-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice. Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
 ###### Art. 227[^art_227-1]
 
-[^art_227-1]: Abrogato dal n. I della LF del 23 mar. 1962 (RU 1962 1085).
+[^art_227-1]: Abrogato dal n. I della LF del 23 mar. 1962, con effetto dal 1° gen. 1963 (RU 1962 1085).
 
 ###### II. Vendita a rate anticipate
 
@@ -2407,7 +2407,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 - 9. il luogo e il giorno della firma del contratto.
 
 [^art_227a-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085).
-[^art_227a-2]: Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RU 2002 3846; FF 1999 2697).
+[^art_227a-2]: Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
 ###### 2. Diritti e <br>obblighi delle parti
 
@@ -2437,7 +2437,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 <sup>3</sup> Il compratore che ha acquistato più cose o si è riservato il diritto di scelta può, se le cose non costituiscono un complesso, chiedere che gli siano rimesse mediante consegne parziali. Qualora il prezzo di vendita non sia interamente pagato, il venditore può essere tenuto a eseguire consegne parziali soltanto se gli rimanga, come sicurezza, il 10 per cento del saldo.[^art_227c-3]
 
 [^art_227c-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085).
-[^art_227c-2]: Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo (RU 2002 3846; FF 1999 2697).
+[^art_227c-2]: Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 [^art_227c-3]: Nuovo testo giusta il n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
 ###### c. Pagamento <br>del prezzo
@@ -2553,7 +2553,7 @@ Sono applicabili alla vendita a rate anticipate le seguenti disposizioni della l
 
 <sup>2</sup> Ove queste non dispongano altrimenti, esso è liberato, quando segua un’offerta maggiore o quando la sua offerta non sia immediatamente accettata dopo le chiamate d’uso.
 
-###### 2. Nell’incanto
+###### 2. Nell’incanto dei fondi
 
 ###### Art. 232
 
@@ -3520,15 +3520,15 @@ Se la decisione di protrazione o le parti non dispongono altrimenti, il condutto
 
 <sup>2</sup> Le convenzioni contrarie sono nulle.
 
-#### Capo quarto:[^capo_quarto-1] ...
-
-[^capo_quarto-1]: Abrogato dal il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+#### Capo quarto: ...
 
 ### Titolo ottavobis:[^titolo_ottavobis_dell_affitto-1] Dell’affitto
 
 [^titolo_ottavobis_dell_affitto-1]: Introdotto dal n. I della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 (RU 1990 802; FF 1985 I 1202). Vedi anche le disp. fin. dei tit. VIII e VIIIbis art. 5, alla fine del presente Codice.
 
-#### Art. 274 a 274*g*
+#### Art. 274 a 274*g*[^art_274-1]
+
+[^art_274-1]: Abrogati dal il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 #### A. Definizione <br>e campo <br>d’applicazione
 
@@ -4264,7 +4264,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>3</sup> …[^art_327b-1]
 
-[^art_327b-1]: Abrogato dal n. 12 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni (RU 1982 1676 1724; FF 1976 III 155).
+[^art_327b-1]: Abrogato dal n. 12 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, con effetto dal 1° gen. 1984 (RU 1982 1676 1724; FF 1976 III 155).
 
 ###### c. Esigibilità
 
@@ -4334,7 +4334,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 <sup>3</sup> Per un anno incompleto di lavoro, le vacanze sono date proporzionalmente alla durata del rapporto di lavoro nell’anno considerato.
 
 [^art_329a-1]: Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° lug. 1984 (RU 1984 580; FF 1982 III 161).
-[^art_329a-2]: Abrogato dal n. I della LF del 16 dic. 1983 (RU 1984 580; FF 1982 III 161).
+[^art_329a-2]: Abrogato dal n. I della LF del 16 dic. 1983, con effetto dal 1° lug. 1984 (RU 1984 580; FF 1982 III 161).
 
 ###### b. Riduzione
 
@@ -4562,7 +4562,7 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 ###### Art. 332*a*[^art_332a-1]
 
-[^art_332a-1]: Abrogato dal n. II 1 dell’all. alla L del 5 ott. 2001 sul design (RU 2002 1456; FF 2000 2432).
+[^art_332a-1]: Abrogato dal n. II 1 dell’all. alla L del 5 ott. 2001 sul design, con effetto dal 1° lug. 2002 (RU 2002 1456; FF 2000 2432).
 
 ##### F. Trasferimento del rapporto di lavoro
 
@@ -4855,7 +4855,7 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 <sup>4</sup> …[^art_337d-2]
 
 [^art_337d-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472; FF 1984 II 494).
-[^art_337d-2]: Abrogato dal n. I della LF del 18 mar. 1988 (RU 1988 1472; FF 1984 494).
+[^art_337d-2]: Abrogato dal n. I della LF del 18 mar. 1988, con effetto dal 1° gen. 1989 (RU 1988 1472; FF 1984 494).
 
 ###### V. Morte del <br>datore di lavoro o del lavoratore
 
@@ -5508,8 +5508,8 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 
 <sup>2</sup> Sono nulli gli accordi e le clausole di contratti normali e contratti collettivi di lavoro deroganti alle disposizioni surriferite a svantaggio del datore di lavoro o del lavoratore.
 
-[^art_361-1]: Abrogato dal n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RU 1994 2386; FF 1992 III 477).
-[^art_361-2]: Rinvio stralciato giusta il n. 5 dell’all. della LF del 24 mar. 2000 sul foro (RU 2000 2355; FF 1999 2427).
+[^art_361-1]: Abrogato dal n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
+[^art_361-2]: Rinvio stralciato giusta il n. 5 dell’all. della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 [^art_361-3]: Nuovo testo giusta il n. I della LF del 18 mar 1988, in vigore dal 1° gen. 1989 (RU 1988 1472; FF 1984 II 494).
 
 ##### B. Disposizioni inderogabili a svantaggio del lavoratore
@@ -5579,7 +5579,7 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 [^art_362-2]: Nuovo testo giusta l’art. 13 della L del 6 ott. 1989 sulle attività giovanili, in vigore dal 1° gen. 1991 (RU 1990 2007; FF 1988 I 641).
 [^art_362-3]: Introdotto dal n. 1 dell’all. alla LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 [^art_362-4]: Nuovo testo giusta il n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
-[^art_362-5]: Abrogato dal n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RU 1994 2386; FF 1992 III 477).
+[^art_362-5]: Abrogato dal n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
 [^art_362-6]: Ora: del datore di lavoro.
 [^art_362-7]: Nuovo testo giusta il n. I del DF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472; FF 1984 II 494).
 
@@ -5605,7 +5605,7 @@ L’appalto è un contratto per cui l’appaltatore si obbliga a compiere un’o
 
 <sup>3</sup> Egli deve provvedere a sue spese, in difetto di conclusione[^art_364-2] od uso contrario, i mezzi, gli strumenti e gli utensili necessari all’esecuzione dell’opera.
 
-[^art_364-1]: Nuovo testo giusta il n. II art. 1 n. 6 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (in fine al presente Codice, disp. fin. e trans. tit. X).
+[^art_364-1]: Nuovo testo giusta il n. II art. 1 n. 6 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 [^art_364-2]: Nel testo tedesco «Verabredung» e in quello francese «convention» ossia «convenzione».
 
 ###### 2. Riguardo <br>alla materia
@@ -5926,7 +5926,7 @@ Se il mandato concerne affari che il mandatario tratta in forza di nomina offici
 
 <sup>3</sup> Egli è tenuto ad eseguire personalmente il mandato, a meno che la sostituzione di un terzo non sia consentita od imposta dalle circostanze o ammessa dall’uso.
 
-[^art_398-1]: Nuovo testo giusta il n. II art. 1 n. 7 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (in fine al presente Codice, disp. fin. e trans. tit. X).
+[^art_398-1]: Nuovo testo giusta il n. II art. 1 n. 7 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ###### b. In caso di subdelegazione
 
@@ -6158,7 +6158,7 @@ Ove il mediatore, contrariamente ai patti, avesse agito anche nell’interesse d
 
 ###### Art. 416[^art_416-1]
 
-[^art_416-1]: Abrogato dal n. 2 dell’all. della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1).
+[^art_416-1]: Abrogato dal n. 2 dell’all. della LF del 26 giu. 1998, con effetto dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
 
 ###### V. Riduzione
 
@@ -6166,7 +6166,7 @@ Ove il mediatore, contrariamente ai patti, avesse agito anche nell’interesse d
 
 Se per indicare l’occasione di conchiudere un contratto individuale di lavoro od una vendita di fondi o per la mediazione di un tale contratto fu stipulata una mercede eccessiva, il giudice può ad istanza del debitore ridurla nella giusta misura.
 
-[^art_417-1]: Nuovo testo giusta il n. II art. 1 n. 8 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (in fine del presente Codice, disp. fin. e trans. tit. X).
+[^art_417-1]: Nuovo testo giusta il n. II art. 1 n. 8 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ##### C. Riserva del diritto cantonale
 
@@ -6188,7 +6188,7 @@ Se per indicare l’occasione di conchiudere un contratto individuale di lavoro 
 
 <sup>2</sup> Salvo convenzione contraria stipulata per iscritto, le disposizioni del presente capo si applicano parimente alle persone che esercitano l’attività di agente solo accessoriamente. Le disposizioni relative allo star del credere, al divieto di concorrenza ed allo scioglimento del contratto per cause gravi non possono essere eluse a detrimento dell’agente.
 
-[^art_418a-1]: Nuovo testo giusta il n. II art. 1 n. 9 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (in fine al presente Codice, disp. fin. e trans. tit. X).
+[^art_418a-1]: Nuovo testo giusta il n. II art. 1 n. 9 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ###### II. Diritto <br>applicabile
 
@@ -6198,7 +6198,7 @@ Se per indicare l’occasione di conchiudere un contratto individuale di lavoro 
 
 <sup>2</sup> …[^art_418b-1]
 
-[^art_418b-1]: Abrogato dal n. I lett. b dell’all. alla LF del 18 dic. 1987 sul diritto privato internazionale (RU 1988 1776; FF 1983 I 239).
+[^art_418b-1]: Abrogato dal n. I lett. b dell’all. alla LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
 
 ##### B. Obblighi dell’agente
 
@@ -6713,7 +6713,9 @@ Il vetturale deve, non appena arrivare le merci, darne notizia al destinatario.
 
 <sup>2</sup> Sono eccettuate le clausole derogatorie dichiarate ammissibili nel presente titolo.
 
-<sup>3</sup> Sono riservate le disposizioni speciali sui contratti di trasporto con la posta, con le ferrovie e coi battelli a vapore.
+<sup>3</sup> Sono riservate le disposizioni speciali sui contratti di trasporto con i fornitori di servizi postali, con le ferrovie e con i battelli a vapore.[^art_455-1]
+
+[^art_455-1]: Nuovo testo giusta il n. II 2 dell’all. alla L del 7 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
 
 #### D. Cooperazione d’una pubblica impresa di <br>trasporto
 
@@ -6783,7 +6785,7 @@ Lo spedizioniere, che ricorre ad una pubblica impresa di trasporto per eseguire 
 
 ##### Art. 463[^art_463-1]
 
-[^art_463-1]: Abrogato dal n. II art. 6 n. l della LF del 25 giu. 1971 (in fine al presente Codice, disp. fin. e trans. tit. X).
+[^art_463-1]: Abrogato dal n. II art. 6 n. l della LF del 25 giu. 1971, con effetto dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 #### D. Divieto di concorrenza
 
@@ -7196,7 +7198,7 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 
 <sup>4</sup> Qualora il creditore ricusi indebitamente di compiere questi atti o si sia spogliato in mala fede o per negligenza grave dei mezzi di prova esistenti o dei pegni e altre garanzie di cui è responsabile, il fideiussore è liberato. Egli può ripetere quanto ha pagato ed esigere il risarcimento del maggior danno.
 
-[^art_503-1]: Nuovo testo giusta il n. II art. 1 n. 12 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (in fine al presente Codice, disp. fin. e trans. tit. X).
+[^art_503-1]: Nuovo testo giusta il n. II art. 1 n. 12 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ###### f. Obbligo del creditore di <br>ricevere il <br>pagamento
 
@@ -7390,7 +7392,7 @@ Per la validità del contratto di rendita vitalizia si richiede l’atto scritto
 
 <sup>2</sup> …[^art_519-1]
 
-[^art_519-1]: Abrogato dal n. 6 dell’all. alla LF del 16 dic. 1995 (RU 1995 1227 ; FF 1991 III 1).
+[^art_519-1]: Abrogato dal n. 6 dell’all. alla LF del 16 dic. 1995, con effetto dal 1° gen. 1997 (RU 1995 1227 ; FF 1991 III 1).
 
 ##### IV. Rendite <br>vitalizie secondo la legge sul <br>contratto di assicurazione
 
@@ -8343,7 +8345,7 @@ Il capitale azionario non può essere inferiore a 100 000 franchi.
 
 <sup>2</sup> e 3[^art_624-1]
 
-[^art_624-1]: Abrogati dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
+[^art_624-1]: Abrogati dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
 ##### D. Azionisti
 
@@ -8532,7 +8534,7 @@ Un revisore abilitato verifica la relazione sulla costituzione e attesta per scr
 
 ###### Art. 636 a 639[^art_636-1]
 
-[^art_636-1]: Abrogati dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
+[^art_636-1]: Abrogati dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
 ##### G. Iscrizione <br>nel registro di <br>commercio
 
@@ -8594,7 +8596,7 @@ L’oggetto dei conferimenti in natura e le azioni emesse quale corrispettivo, l
 
 ###### Art. 646[^art_646-1]
 
-[^art_646-1]: Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
+[^art_646-1]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
 ##### J. Modificazione dello statuto
 
@@ -8606,7 +8608,7 @@ Ogni deliberazione dell’assemblea generale o del consiglio d’amministrazione
 
 ###### Art. 648 e 649[^art_648-1]
 
-[^art_648-1]: Abrogati dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
+[^art_648-1]: Abrogati dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
 ##### K. Aumento del capitale <br>azionario
 
@@ -8924,7 +8926,7 @@ Entro tre mesi dalla chiusura dell’esercizio, il consiglio d’amministrazione
 
 ###### Art. 655[^art_655-1]
 
-[^art_655-1]: Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
+[^art_655-1]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
 ###### 2. Diritti inerenti alle azioni <br>privilegiate
 
@@ -9042,7 +9044,7 @@ Lo statuto può accordare ai partecipanti il diritto di avere un rappresentante 
 
 ###### Art. 658[^art_658-1]
 
-[^art_658-1]: Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
+[^art_658-1]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
 ##### N. Azioni <br>proprie
 
@@ -9371,7 +9373,7 @@ L’attivo fisso non può essere valutato con un importo superiore al prezzo d�
 
 ###### Art. 668[^art_668-1]
 
-[^art_668-1]: Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
+[^art_668-1]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
 ###### 5. Ammortamenti, correzioni di valore e <br>accantonamenti
 
@@ -10137,7 +10139,7 @@ Salvo contraria disposizione della legge o dello statuto, l’assemblea generale
 <sup>5</sup> L’annullamento per sentenza delle deliberazioni ha effetto per tutti gli azionisti.
 
 [^art_706-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^art_706-2]: Abrogati dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
+[^art_706-2]: Abrogati dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
 ###### 2. Procedura
 
@@ -10388,7 +10390,7 @@ La società risponde del danno che una persona, a cui è affidata la sua gestion
 
 ###### Art. 723 e 724[^art_723-1]
 
-[^art_723-1]: Abrogati dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
+[^art_723-1]: Abrogati dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
 ###### VII. Perdita di capitale ed <br>eccedenza dei debiti
 
@@ -10988,7 +10990,7 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 
 ##### Art. 761[^art_761-1]
 
-[^art_761-1]: Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro (RU 2000 2355; FF 1999 2427).
+[^art_761-1]: Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ##### Art. 762
 
@@ -12319,7 +12321,7 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 <sup>2</sup> a 4 …[^art_862-2]
 
 [^art_862-1]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393).
-[^art_862-2]: Abrogati dal n. I lett. b della LF del 21 mar. 1958 (RU 1958 393).
+[^art_862-2]: Abrogati dal n. I lett. b della LF del 21 mar. 1958, con effetto dal 1° lug. 1958 (RU 1958 393).
 
 ###### 6. Altre riserve
 
@@ -13202,7 +13204,7 @@ Chiunque è tenuto a fare una notificazione per l’iscrizione nel registro di c
 
 <sup>3</sup> Non sono permesse aggiunte che accennino ad un rapporto di società.
 
-[^art_945-1]: Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713).
+[^art_945-1]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
 ###### 2. Diritto esclusivo di usare la ditta iscritta
 
@@ -13385,7 +13387,7 @@ Il conto d’esercizio e il bilancio devono essere sottoscritti dal titolare del
 
 ##### Art. 964[^art_964-1]
 
-[^art_964-1]: Abrogato dal n. I delIa LF del 22 dic. 1999 (RU 2002 949; FF 1999 4457).
+[^art_964-1]: Abrogato dal n. I delIa LF del 22 dic. 1999, con effetto dal 1° giu. 2002 (RU 2002 949; FF 1999 4457).
 
 ##### A. Definizione del titolo di <br>credito
 
@@ -13577,7 +13579,7 @@ Qualora il debitore si sia riservato nel titolo nominativo il diritto di pagare 
 
 <sup>4</sup> Qualora l’istante abbia smarrito soltanto il foglio di cedole o il tallone di cui era munito il titolo principale, basterà, per giustificare l’istanza, la produzione di questo.
 
-[^art_981-1]: Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro (RU 2000 2355; FF 1999 2427).
+[^art_981-1]: Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### 2. Divieto di <br>pagamento
 
@@ -15934,7 +15936,7 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 ##### Disposizioni finali e transitorie dei titoli XXIV a XXXIII[^disposizioni_finali_e_transitorie_dei_ti-1]
 
-[^disposizioni_finali_e_transitorie_dei_ti-1]: Introdotte dalla LF del 18 dic. 1936 (RU 53 189; FF 1931 539, 1932 201).
+[^disposizioni_finali_e_transitorie_dei_ti-1]: Introdotte dalla LF del 18 dic. 1936, in vigore dal 1° lug. 1937 (RU 53 189; FF 1931 539, 1932 201).
 
 ###### A. Riferimento al titolo finale
 
@@ -16054,7 +16056,7 @@ Le disposizioni dell’ordinanza del 20 febbraio 1918[^art_13-2] concernente la 
 
 ###### Art. 14[^art_14-3]
 
-[^art_14-3]: Abrogato dal n. I lett. *c* dell’all. alla LF del 18 dic. 1987 sul diritto privato internazionale (RU 1988 1776; FF 1983 I 239).
+[^art_14-3]: Abrogato dal n. I lett. *c* dell’all. alla LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
 
 ###### J. Modificazioni della legge sulla esecuzione e sul fallimento
 

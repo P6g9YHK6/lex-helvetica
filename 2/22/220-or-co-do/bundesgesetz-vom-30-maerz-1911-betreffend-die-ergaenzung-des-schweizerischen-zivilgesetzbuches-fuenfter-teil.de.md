@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20120301/de"
-version_date: "2012-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20121001/de"
+version_date: "2012-10-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. März 2012)
+vom 30. März 1911 (Stand am 1. Oktober 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -363,7 +363,7 @@ Wird beim Vertragsabschluss Antrag oder Annahme durch einen Boten oder auf ander
 
 <sup>3</sup> Hat der Vertretene die Vollmacht ausdrücklich oder tatsächlich kundgegeben, so kann er deren gänzlichen oder teilweisen Widerruf gutgläubigen Dritten nur dann entgegensetzen, wenn er ihnen auch diesen Widerruf mitgeteilt hat.
 
-[^art_34-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und UeB des X. Tit.).
+[^art_34-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 ###### b. Einfluss von Tod, Handlungsunfähigkeit u.a.
 
@@ -583,7 +583,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 ###### Art. 48[^art_48-1]
 
-[^art_48-1]: Aufgehoben durch Art. 21 Abs. 1 des BG vom 30. Sept. 1943 über den unlauteren Wettbewerb [BS 2 951].
+[^art_48-1]: Aufgehoben durch Art. 21 Abs. 1 des BG vom 30. Sept. 1943 über den unlauteren Wettbewerb, mit Wirkung seit 1. März 1945 [BS 2 951].
 
 ###### 3. Bei Verletzung der <br>Persönlichkeit
 
@@ -649,7 +649,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 <sup>2</sup> Der Geschäftsherr kann auf denjenigen, der den Schaden gestiftet hat, insoweit Rückgriff nehmen, als dieser selbst schadenersatzpflichtig ist.
 
-[^art_55-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 2 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+[^art_55-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 2 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 ##### D. Haftung <br>für Tiere
 
@@ -663,7 +663,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 <sup>3</sup> …[^art_56-1]
 
-[^art_56-1]: Aufgehoben durch Art. 27 Ziff. 3 des Jagdgesetzes vom 20. Juni 1986 (AS 1988 506; BBl 1983 II 1197).
+[^art_56-1]: Aufgehoben durch Art. 27 Ziff. 3 des Jagdgesetzes vom 20. Juni 1986, mit Wirkung seit 1. April 1988 (AS 1988 506; BBl 1983 II 1197).
 
 ###### II. Pfändung <br>des Tieres
 
@@ -1355,7 +1355,7 @@ Mit Ablauf von fünf Jahren verjähren die Forderungen:
 - 2. aus Lieferung von Lebensmitteln, für Beköstigung und für Wirtsschulden;
 - 3. [^art_128-1] aus Handwerksarbeit, Kleinverkauf von Waren, ärztlicher Besorgung, Berufsarbeiten von Anwälten, Rechtsagenten, Prokuratoren und Notaren sowie aus dem Arbeitsverhältnis von Arbeitnehmern.
 
-[^art_128-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 4 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+[^art_128-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 4 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 ###### 3. Unabänderlichkeit der <br>Fristen
 
@@ -1415,7 +1415,7 @@ Mit dem Hauptanspruche verjähren die aus ihm entspringenden Zinse und andere Ne
 
 [^art_134-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
 [^art_134-2]: Eingefügt durch Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^art_134-3]: Fassung gemäss Ziff. II Art. 1 Ziff. 5 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+[^art_134-3]: Fassung gemäss Ziff. II Art. 1 Ziff. 5 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 ##### IV. Unterbrechung der Verjährung
 
@@ -1642,7 +1642,7 @@ Wird eine Bedingung in der Absicht beigefügt, eine widerrechtliche oder unsittl
 
 ###### Art. 159[^art_159-1]
 
-[^art_159-1]: Aufgehoben durch Ziff. II Art. 6 Ziff. 1 des BG vom 25. Juni 1971 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+[^art_159-1]: Aufgehoben durch Ziff. II Art. 6 Ziff. 1 des BG vom 25. Juni 1971, mit Wirkung seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 ##### C. Konventionalstrafe
 
@@ -1674,7 +1674,7 @@ Wird eine Bedingung in der Absicht beigefügt, eine widerrechtliche oder unsittl
 
 <sup>2</sup> …[^art_162-1]
 
-[^art_162-1]: Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit (AS 2002 3846; BBl 1999 3155).
+[^art_162-1]: Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
 
 ###### II. Höhe, <br>Ungültigkeit und Herabsetzung der Strafe
 
@@ -2354,31 +2354,31 @@ Im Übrigen finden auf den Grundstückkauf die Bestimmungen über den Fahrniskau
 
 ###### Art. 226[^art_226-1]
 
-[^art_226-1]: Aufgehoben durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523).
+[^art_226-1]: Aufgehoben durch Ziff. I des BG vom 23. März 1962, mit Wirkung seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
 
 ###### Art. 226*a*–226*d*[^art_226a-1]
 
-[^art_226a-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit (AS 2002 3846; BBl 1999 3155).
+[^art_226a-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
 
 ###### Art. 226*e*[^art_226e-1]
 
-[^art_226e-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990 (AS 1991 974; BBl 1989 III 1233, 1990 I 120).
+[^art_226e-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990, mit Wirkung seit 1. Juli 1991 (AS 1991 974; BBl 1989 III 1233, 1990 I 120).
 
 ###### Art. 226*f* –226*k*[^art_226f-1]
 
-[^art_226f-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit (AS 2002 3846; BBl 1999 3155).
+[^art_226f-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
 
 ###### Art. 226*l*[^art_226l-1]
 
-[^art_226l-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (AS 2000 2355; BBl 1999 2829).
+[^art_226l-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 ###### Art. 226*m*[^art_226m-1]
 
-[^art_226m-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit (AS 2002 3846; BBl 1999 3155).
+[^art_226m-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
 
 ###### Art. 227[^art_227-1]
 
-[^art_227-1]: Aufgehoben durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523).
+[^art_227-1]: Aufgehoben durch Ziff. I des BG vom 23. März 1962, mit Wirkung seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
 
 ###### II. Der Vorauszahlungsvertrag
 
@@ -2430,7 +2430,7 @@ Im Übrigen finden auf den Grundstückkauf die Bestimmungen über den Fahrniskau
 <sup>3</sup> Hat der Käufer mehrere Sachen gekauft oder sich das Recht zur Auswahl vorbehalten, so ist er befugt, die Ware in Teillieferungen abzurufen, es sei denn, es handle sich um eine Sachgesamtheit. Ist nicht der ganze Kaufpreis beglichen worden, so kann der Verkäufer nur dann zu Teillieferungen verpflichtet werden, wenn ihm 10 Prozent der Restforderung als Sicherheit verbleiben.[^art_227c-3]
 
 [^art_227c-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
-[^art_227c-2]: Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit (AS 2002 3846; BBl 1999 3155).
+[^art_227c-2]: Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
 [^art_227c-3]: Fassung gemäss Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
 
 ###### c. Zahlung des Kaufpreises
@@ -3515,15 +3515,15 @@ Legt der Erstreckungsentscheid oder die Erstreckungsvereinbarung nichts anderes 
 
 <sup>2</sup> Abweichende Vereinbarungen sind nichtig.
 
-#### Vierter Abschnitt:[^vierter_abschnitt-1] …
-
-[^vierter_abschnitt-1]: Aufgehoben durch Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+#### Vierter Abschnitt: …
 
 ### Achter Titelbis:[^achter_titelbis_die_pacht-1] Die Pacht
 
 [^achter_titelbis_die_pacht-1]: Eingefügt durch Ziff. I des BG vom 15. Dez. 1989, in Kraft seit 1. Juli 1990 (AS 1990 802; BBl 1985 I 1389). Siehe auch Art. 5 der SchlB zu den Tit. VIII und VIIIbis am Schluss des OR.
 
-#### Art. 274–274*g*
+#### Art. 274–274*g*[^art_274-1]
+
+[^art_274-1]: Aufgehoben durch Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 #### A. Begriff und Geltungsbereich
 
@@ -4192,7 +4192,7 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 <sup>3</sup> Werden die Versicherungsleistungen erst nach einer Wartezeit gewährt, so hat der Arbeitgeber für diese Zeit mindestens vier Fünftel des Lohnes zu entrichten.[^art_324b-1]
 
-[^art_324b-1]: Eingefügt durch Anhang Ziff. 12 des Unfallversicherungsgesetzes, in Kraft seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
+[^art_324b-1]: Eingefügt durch Anhang Ziff. 12 des Unfallversicherungsgesetzes vom 20. März 1981, in Kraft seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
 
 ###### IV. Abtretung und Verpfändung von Lohnforderungen
 
@@ -4259,7 +4259,7 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 <sup>3</sup> …[^art_327b-1]
 
-[^art_327b-1]: Aufgehoben durch Anhang Ziff. 12 des Unfallversicherungsgesetzes (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
+[^art_327b-1]: Aufgehoben durch Anhang Ziff. 12 des Unfallversicherungsgesetzes vom 20. März 1981, mit Wirkung seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
 
 ###### c. Fälligkeit
 
@@ -4329,7 +4329,7 @@ Der Arbeitgeber darf Daten über den Arbeitnehmer nur bearbeiten, soweit sie des
 <sup>3</sup> Für ein unvollständiges Dienstjahr sind Ferien entsprechend der Dauer des Arbeitsverhältnisses im betreffenden Dienstjahr zu gewähren.
 
 [^art_329a-1]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1984 (AS 1984 580; BBl 1982 III 201).
-[^art_329a-2]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 1983 (AS 1984 580; BBl 1982 III 201).
+[^art_329a-2]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 1983, mit Wirkung seit 1. Juli 1984 (AS 1984 580; BBl 1982 III 201).
 
 ###### b. Kürzung
 
@@ -4559,7 +4559,7 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 
 ###### Art. 332*a*[^art_332a-1]
 
-[^art_332a-1]: Aufgehoben durch Anhang Ziff. II 1 des Designgesetzes vom 5. Okt. 2001 (AS 2002 1456; BBl 2000 2729).
+[^art_332a-1]: Aufgehoben durch Anhang Ziff. II 1 des Designgesetzes vom 5. Okt. 2001, mit Wirkung seit 1. Juli 2002 (AS 2002 1456; BBl 2000 2729).
 
 ##### F. Übergang <br>des Arbeitsverhältnisses
 
@@ -4850,7 +4850,7 @@ Wird der Arbeitgeber zahlungsunfähig, so kann der Arbeitnehmer das Arbeitsverh�
 <sup>4</sup> …[^art_337d-2]
 
 [^art_337d-1]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472; BBl 1984 II 551). Im Gegensatz zum Entwurf des BR wurde von der BVers ein mit der ursprünglichen Fassung völlig identischer Text angenommen.
-[^art_337d-2]: Aufgehoben durch Ziff. I des BG vom 18. März 1988 (AS 1988 1472; BBl 1984 II 551).
+[^art_337d-2]: Aufgehoben durch Ziff. I des BG vom 18. März 1988, mit Wirkung seit 1. Jan. 1989 (AS 1988 1472; BBl 1984 II 551).
 
 ###### V. Tod des <br>Arbeitnehmers oder des Arbeitgebers
 
@@ -5210,7 +5210,7 @@ Durch den Lehrvertrag verpflichten sich der Arbeitgeber, die lernende Person fü
 
 Durch den Heimarbeitsvertrag verpflichtet sich der Heimarbeitnehmer[^art_351-1], in seiner Wohnung oder in einem andern, von ihm bestimmten Arbeitsraum allein oder mit Familienangehörigen Arbeiten im Lohn für den Arbeitgeber auszuführen.
 
-[^art_351-1]: Ausdruck gemäss Art. 21 Ziff. 1 des Heimarbeitsgesetzes vom 20. März 1981, in Kraft seit 1. April 1983 (AS 1983 108; BBl 1980 II 282). Diese Änd. ist in den Art. 351-354 und 362 Abs. 1 berücksichtigt.
+[^art_351-1]: Ausdruck gemäss Art. 21 Ziff. 1 des Heimarbeitsgesetzes vom 20. März 1981, in Kraft seit 1. April 1983 (AS 1983 108; BBl 1980 II 282). Diese Änd. ist in den Art. 351–354 und 362 Abs. 1 berücksichtigt.
 
 ###### 2. Bekanntgabe der Arbeitsbedingungen
 
@@ -5506,8 +5506,8 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 <sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitgebers oder des Arbeitnehmers abweichen, sind nichtig.
 
 [^art_361-1]: Eingefügt durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (AS 1994 2386; BBl 1992 III 533).
-[^art_361-2]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993 (AS 1994 2386; BBl 1992 III 533).
-[^art_361-3]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (AS 2000 2355; BBl 1999 2829).
+[^art_361-2]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, mit Wirkung seit 1. Jan. 1995 (AS 1994 2386; BBl 1992 III 533).
+[^art_361-3]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 [^art_361-4]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472; BBl 1984 II 551).
 
 ##### B. Unabänderlichkeit <br>zuungunsten des Arbeitnehmers
@@ -5578,7 +5578,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 [^art_362-3]: Eingefügt durch Art. 13 des JFG vom 6. Okt. 1989, in Kraft seit 1. Jan. 1991 (AS 1990 2007; BBl 1988 I 825).
 [^art_362-4]: Eingefügt durch Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
 [^art_362-5]: Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (AS 1994 2386; BBl 1992 III 533).
-[^art_362-6]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993 (AS 1994 2386; BBl 1992 III 533).
+[^art_362-6]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, mit Wirkung seit 1. Jan. 1995 (AS 1994 2386; BBl 1992 III 533).
 [^art_362-7]: Heute: des Arbeitgebers.
 [^art_362-8]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472; BBl 1984 II 551).
 
@@ -5604,7 +5604,7 @@ Durch den Werkvertrag verpflichtet sich der Unternehmer zur Herstellung eines We
 
 <sup>3</sup> Er hat in Ermangelung anderweitiger Verabredung oder Übung für die zur Ausführung des Werkes nötigen Hilfsmittel, Werkzeuge und Gerätschaften auf seine Kosten zu sorgen.
 
-[^art_364-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 6 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+[^art_364-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 6 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 ###### 2. Betreffend den Stoff
 
@@ -5924,7 +5924,7 @@ Als angenommen gilt ein nicht sofort abgelehnter Auftrag, wenn er sich auf die B
 
 <sup>3</sup> Er hat das Geschäft persönlich zu besorgen, ausgenommen, wenn er zur Übertragung an einen Dritten ermächtigt oder durch die Umstände genötigt ist, oder wenn eine Vertretung übungsgemäss als zulässig betrachtet wird.
 
-[^art_398-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 7 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+[^art_398-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 7 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 ###### b. Bei Übertragung der Besorgung auf einen Dritten
 
@@ -6156,7 +6156,7 @@ Ist der Mäkler in einer Weise, die dem Vertrage widerspricht, für den andern t
 
 ###### Art. 416[^art_416-1]
 
-[^art_416-1]: Aufgehoben durch Anhang Ziff. 2 des BG vom 26. Juni 1998 (AS 1999 1118; BBl 1996 I 1).
+[^art_416-1]: Aufgehoben durch Anhang Ziff. 2 des BG vom 26. Juni 1998, mit Wirkung seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
 
 ###### V. Herabsetzung
 
@@ -6164,7 +6164,7 @@ Ist der Mäkler in einer Weise, die dem Vertrage widerspricht, für den andern t
 
 Ist für den Nachweis der Gelegenheit zum Abschluss oder für die Vermittlung eines Einzelarbeitsvertrages oder eines Grundstückkaufes ein unverhältnismässig hoher Mäklerlohn vereinbart worden, so kann ihn der Richter auf Antrag des Schuldners auf einen angemessenen Betrag herabsetzen.
 
-[^art_417-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 8 bzw. 9 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+[^art_417-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 8 bzw. 9 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 ##### C. Vorbehalt kantonalen Rechtes
 
@@ -6186,7 +6186,7 @@ Es bleibt den Kantonen vorbehalten, über die Verrichtungen der Börsenmäkler, 
 
 <sup>2</sup> Auf Agenten, die als solche bloss im Nebenberuf tätig sind, finden die Vorschriften dieses Abschnittes insoweit Anwendung, als die Parteien nicht schriftlich etwas anderes vereinbart haben. Die Vorschriften über das Delcredere, das Konkurrenzverbot und die Auflösung des Vertrages aus wichtigen Gründen dürfen nicht zum Nachteil des Agenten wegbedungen werden.
 
-[^art_418a-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 8 bzw. 9 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+[^art_418a-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 8 bzw. 9 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 ###### II. Anwendbares Recht
 
@@ -6196,7 +6196,7 @@ Es bleibt den Kantonen vorbehalten, über die Verrichtungen der Börsenmäkler, 
 
 <sup>2</sup> …[^art_418b-1]
 
-[^art_418b-1]: Aufgehoben durch Ziff. I Bst. b des Anhangs zum BG vom 18. Dez. 1987 über das Internationale Privatrecht (AS 1988 1776; BBl 1983 I 263).
+[^art_418b-1]: Aufgehoben durch Ziff. I Bst. b des Anhangs zum BG vom 18. Dez. 1987 über das Internationale Privatrecht, mit Wirkung seit 1. Jan. 1989 (AS 1988 1776; BBl 1983 I 263).
 
 ##### B. Pflichten <br>des Agenten
 
@@ -6711,7 +6711,9 @@ Der Frachtführer hat sofort nach Ankunft des Gutes dem Empfänger Anzeige zu ma
 
 <sup>2</sup> Jedoch bleiben abweichende Vertragsbestimmungen, die in diesem Titel als zulässig vorgesehen sind, vorbehalten.
 
-<sup>3</sup> Die besonderen Vorschriften für die Frachtverträge der Post, der Eisenbahnen und Dampfschiffe bleiben vorbehalten.
+<sup>3</sup> Die besonderen Vorschriften für die Frachtverträge der Anbieterinnen von Postdiensten, der Eisenbahnen und Dampfschiffe bleiben vorbehalten.[^art_455-1]
+
+[^art_455-1]: Fassung gemäss Anhang Ziff. II 2 des Postgesetzes 17. Dez. 2010, in Kraft seit 1. Okt. 2012 (AS 2012 4993; BBl 2009 5181).
 
 #### D. Mitwirkung einer <br>öffentlichen Transportanstalt
 
@@ -6781,7 +6783,7 @@ Der Spediteur, der sich zur Ausführung des Vertrages einer öffentlichen Transp
 
 ##### Art. 463[^art_463-1]
 
-[^art_463-1]: Aufgehoben durch Ziff. II Art. 6 Ziff. 1 des BG vom 25. Juni 1971 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+[^art_463-1]: Aufgehoben durch Ziff. II Art. 6 Ziff. 1 des BG vom 25. Juni 1971, mit Wirkung seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 #### D. Konkurrenzverbot
 
@@ -6791,7 +6793,7 @@ Der Spediteur, der sich zur Ausführung des Vertrages einer öffentlichen Transp
 
 <sup>2</sup> Bei Übertretung dieser Vorschrift kann der Geschäftsherr Ersatz des verursachten Schadens fordern und die betreffenden Geschäfte auf eigene Rechnung übernehmen.
 
-[^art_464-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 10 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+[^art_464-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 10 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 #### E. Erlöschen <br>der Prokura und der andern Handlungsvollmachten
 
@@ -6801,7 +6803,7 @@ Der Spediteur, der sich zur Ausführung des Vertrages einer öffentlichen Transp
 
 <sup>2</sup> Der Tod des Geschäftsherrn oder der Eintritt seiner Handlungsunfähigkeit hat das Erlöschen der Prokura oder Handlungsvollmacht nicht zur Folge.
 
-[^art_465-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 11 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+[^art_465-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 11 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 ### Achtzehnter Titel: Die Anweisung
 
@@ -7198,7 +7200,7 @@ Haben mehrere eine Sache, deren Rechtsverhältnisse streitig oder unklar sind, z
 
 <sup>4</sup> Weigert sich der Gläubiger ungerechtfertigterweise, diese Handlungen vorzunehmen, oder hat er sich der vorhandenen Beweismittel oder der Pfänder und sonstigen Sicherheiten, für die er verantwortlich ist, böswillig oder grobfahrlässig entäussert, so wird der Bürge frei. Er kann das Geleistete zurückfordern und für den ihm darüber hinaus erwachsenen Schaden Ersatz verlangen.
 
-[^art_503-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 12 des BG vom 25. Juni 1971 in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+[^art_503-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 12 des BG vom 25. Juni 1971 in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 ###### f. Anspruch <br>auf Zahlungsannahme
 
@@ -7390,7 +7392,7 @@ Der Leibrentenvertrag bedarf zu seiner Gültigkeit der schriftlichen Form.
 
 <sup>2</sup> …[^art_519-1]
 
-[^art_519-1]: Aufgehoben durch Anhang Ziff. 6 des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1).
+[^art_519-1]: Aufgehoben durch Anhang Ziff. 6 des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 
 ##### IV. Leibrenten nach dem Gesetz über den <br>Versicherungsvertrag
 
@@ -8344,7 +8346,7 @@ Das Aktienkapital muss mindestens 100 000 Franken betragen.
 
 2–3 …[^art_624-1]
 
-[^art_624-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
+[^art_624-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
 ##### D. Aktionäre
 
@@ -8533,7 +8535,7 @@ Ein zugelassener Revisor prüft den Gründungsbericht und bestätigt schriftlich
 
 ###### Art. 636–639[^art_636-1]
 
-[^art_636-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
+[^art_636-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
 ##### G. Eintragung ins Handelsregister
 
@@ -8595,7 +8597,7 @@ Der Gegenstand von Sacheinlagen und die dafür ausgegebenen Aktien, der Gegensta
 
 ###### Art. 646[^art_646-1]
 
-[^art_646-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745)
+[^art_646-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
 ##### J. Statutenänderung
 
@@ -8607,7 +8609,7 @@ Jeder Beschluss der Generalversammlung oder des Verwaltungsrates über eine Änd
 
 ###### Art. 648–649[^art_648-1]
 
-[^art_648-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745)
+[^art_648-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
 ##### K. Erhöhung des Aktienkapitals
 
@@ -8925,7 +8927,7 @@ Der Verwaltungsrat meldet dem Handelsregister spätestens drei Monate nach Absch
 
 ###### Art. 655[^art_655-1]
 
-[^art_655-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
+[^art_655-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
 ###### 2. Stellung der Vorzugsaktien
 
@@ -9043,7 +9045,7 @@ Die Statuten können den Partizipanten einen Anspruch auf einen Vertreter im Ver
 
 ###### Art. 658[^art_658-1]
 
-[^art_658-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
+[^art_658-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
 ##### N. Eigene <br>Aktien
 
@@ -9366,7 +9368,7 @@ Das Anlagevermögen darf höchstens zu den Anschaffungs- oder den Herstellungsko
 
 ###### Art. 668[^art_668-1]
 
-[^art_668-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
+[^art_668-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
 ###### 5. Abschreibungen, Wertberichtigungen und Rückstellungen
 
@@ -10129,7 +10131,7 @@ Die Generalversammlung fasst ihre Beschlüsse und vollzieht ihre Wahlen, soweit 
 <sup>5</sup> Das Urteil, das einen Beschluss der Generalversammlung aufhebt, wirkt für und gegen alle Aktionäre.
 
 [^art_706-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-[^art_706-2]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
+[^art_706-2]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
 ###### 2. Verfahren
 
@@ -10379,7 +10381,7 @@ Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen, die eine zu
 
 ###### Art. 723–724[^art_723-1]
 
-[^art_723-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
+[^art_723-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
 ###### VII. Kapitalverlust und Überschuldung
 
@@ -10978,7 +10980,7 @@ Gründer, Mitglieder des Verwaltungsrates und alle Personen, die bei der Gründu
 
 ##### Art. 761[^art_761-1]
 
-[^art_761-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (AS 2000 2355; BBl 1999 2829).
+[^art_761-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 ##### Art. 762
 
@@ -12314,7 +12316,7 @@ Die Rechte, die den Genossenschaftern in den Angelegenheiten der Genossenschaft,
 
 2–4 …[^art_862-1]
 
-[^art_862-1]: Aufgehoben durch Ziff. I Buchst. *b* des BG vom 21. März 1958 (AS 1958 379; BBl 1956 II 825).
+[^art_862-1]: Aufgehoben durch Ziff. I Buchst. *b* des BG vom 21. März 1958, mit Wirkung seit 1. Juli 1958 (AS 1958 379; BBl 1956 II 825).
 
 ###### 6. Weitere <br>Reserveanlagen
 
@@ -13199,7 +13201,7 @@ Wer zur Anmeldung einer Eintragung in das Handelsregister verpflichtet ist und d
 
 <sup>3</sup> Der Firma darf kein Zusatz beigefügt werden, der ein Gesellschaftsverhältnis andeutet.
 
-[^art_945-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
+[^art_945-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
 ###### 2. Ausschliesslichkeit der <br>eingetragenen Firma
 
@@ -13385,7 +13387,7 @@ Betriebsrechnung und Bilanz sind vom Firmeninhaber, gegebenenfalls von sämtlich
 
 ##### Art. 964[^art_964-1]
 
-[^art_964-1]: Aufgehoben durch Ziff. I des BG vom 22. Dez. 1999 (AS 2002 949; BBl 1999 5149).
+[^art_964-1]: Aufgehoben durch Ziff. I des BG vom 22. Dez. 1999, mit Wirkung seit 1. Juni 2002 (AS 2002 949; BBl 1999 5149).
 
 ##### A. Begriff <br>des Wertpapiers
 
@@ -13577,7 +13579,7 @@ Hat sich der Schuldner im Namenpapier das Recht vorbehalten, jedem Inhaber der U
 
 <sup>4</sup> Ist dem Inhaber eines mit Couponsbogen oder Bezugsschein versehenen Papiers bloss der Couponsbogen oder Bezugsschein abhanden gekommen, so genügt zur Begründung des Begehrens die Vorzeigung des Haupttitels.
 
-[^art_981-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (AS 2000 2355; BBl 1999 2829).
+[^art_981-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 ###### 2. Zahlungsverbot
 
@@ -15927,7 +15929,7 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 ##### Schluss- und Übergangsbestimmungen <br>zu den Titeln XXIV–XXXIII[^schluss_und_übergangsbestimmungen_zu_den-1]
 
-[^schluss_und_übergangsbestimmungen_zu_den-1]: Eingefügt durch das BG vom 18. Dez. 1936 (AS 53 185; BBl 1928 I 205, 1932 I 217).
+[^schluss_und_übergangsbestimmungen_zu_den-1]: Eingefügt durch das BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217).
 
 ###### A. Anwendbarkeit des Schlusstitels
 
@@ -16046,7 +16048,7 @@ Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar 1918[^art_1
 
 ###### Art. 14[^art_14-3]
 
-[^art_14-3]: Aufgehoben durch Ziff. I Bst. *c* des Anhangs zum IPRG vom 18. Dez. 1987 (AS 1988 1776; BBl 1983 I 263).
+[^art_14-3]: Aufgehoben durch Ziff. I Bst. *c* des Anhangs zum IPRG vom 18. Dez. 1987, mit Wirkung seit 1. Jan. 1989 (AS 1988 1776; BBl 1983 I 263).
 
 ###### J. Abänderung des Schuldbetreibungs- und Konkursgesetzes
 
