@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20120716/fr"
-version_date: "2012-07-16"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20121001/fr"
+version_date: "2012-10-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 16 juillet 2012)
+du 21 décembre 1937 (Etat le 1er octobre 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2289,7 +2289,7 @@ sera, s’il a été déclaré en faillite ou si un acte de défaut de biens a �
 
 La plainte devra être portée dans les trois mois à partir du jour où l’acte de défaut de biens a été délivré.
 
-Le créancier qui aura entraîné le débiteur à contracter des dettes à la légère, à faire des dépenses exagérées, à se livrer à des spéculations hasardées, ou qui l’aura exploité usurairement n’aura pas le droit de porter plainte.
+Le créancier qui aura entraîné le débiteur à contracter des dettes à la légère, à faire des dépenses exagérées, à se livrer à des spéculations hasardeuses, ou qui l’aura exploité usurairement n’aura pas le droit de porter plainte.
 
 ##### Violation <br>de l’obligation <br>de tenir une comptabilité
 
@@ -3557,7 +3557,7 @@ Est puni d’une peine privative de liberté à vie ou d’une peine privative d
 
 - i. porte gravement atteinte aux droits fondamentaux des membres d’un groupe de personnes en les privant ou en les dépouillant de ces droits pour des motifs politiques, raciaux, ethniques, religieux ou sociaux ou pour tout autre motif contraire au droit international, en relation avec un des actes visés aux titres 12bis et 12ter ou dans le but d’opprimer ou de dominer systématiquement un groupe racial;
 
-##### j. Autres actes humains
+##### j. Autres actes inhumains
 
 - j. commet tout autre acte d’une gravité comparable à celle des crimes visés par le présent alinéa et inflige ainsi à une personne de grandes souffrances ou porte gravement atteinte à son intégrité corporelle ou à sa santé physique ou psychique.
 
@@ -4441,7 +4441,7 @@ La révélation demeure punissable alors même que le détenteur du secret n’e
 3\. Demeurent réservées les dispositions de la législation fédérale et cantonale statuant une obligation de renseigner une autorité ou de témoigner en justice.
 
 [^art_321-1]: RS 220
-[^art_321-2]: Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 20 mars 2009 sur les conseils en brevets, en vigueur depuis le 1er juillet 2011 (RO 2011 2259; FF 2008 327).
+[^art_321-2]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 20 mars 2009 sur les conseils en brevets, en vigueur depuis le 1er juillet 2011 (RO 2011 2259; FF 2008 327).
 
 #### Secret <br>professionnel <br>en matière <br>de recherche médicale
 
@@ -5106,11 +5106,15 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 
 <sup>2quater</sup> La communication et le constat visés à l’al. 2ter peuvent être effectués par une interface entre le SIPA et le casier judiciaire.[^art_367-8]
 
-<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-9], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
+<sup>2quinquies</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles relatives à des condamnations afin d’examiner la réputation d’une personne avant de lui attribuer ou de lui retirer un certificat de cadre «Jeunesse et sport».[^art_367-9]
+
+<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-10], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
 
 <sup>4</sup> Les données personnelles concernant les demandes d’extrait du casier judiciaire déposées dans le cadre d’enquêtes pénales en cours ne peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e.
 
-<sup>4bis</sup> L’autorité visée à l’al. 2, let. j, peut demander par écrit, avec le consentement de la personne concernée, à consulter les données personnelles de celle-ci concernant des enquêtes pénales en cours afin d’accomplir la tâche visée à l’art. 365, al. 2, let. m.[^art_367-10]
+<sup>4bis</sup> L’autorité visée à l’al. 2, let. j, peut demander par écrit, avec le consentement de la personne concernée, à consulter les données personnelles de celle-ci concernant des enquêtes pénales en cours afin d’accomplir la tâche visée à l’art. 365, al. 2, let. m.[^art_367-11]
+
+<sup>4ter</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles concernant des enquêtes pénales en cours afin d’examiner la réputation d’une personne avant de lui attribuer un certificat de cadre «Jeunesse et sport» ou de le suspendre.[^art_367-12]
 
 <sup>5</sup> Chaque canton désigne un service de coordination pour le traitement des données enregistrées dans le casier judiciaire.
 
@@ -5133,8 +5137,10 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 [^art_367-6]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
 [^art_367-7]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
 [^art_367-8]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
-[^art_367-9]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^art_367-10]: Introduit par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093; FF 2008 2379).
+[^art_367-9]: Introduit par l’art. 34 ch. 1 d’annexe à la LF du 17 juin 2011, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
+[^art_367-10]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_367-11]: Introduit par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093; FF 2008 2379).
+[^art_367-12]: Introduit par l’art. 34 ch. 1 de l’annexe à la LF du 17 juin 2011, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
 
 #### Communication de faits donnant lieu à une <br>inscription
 
