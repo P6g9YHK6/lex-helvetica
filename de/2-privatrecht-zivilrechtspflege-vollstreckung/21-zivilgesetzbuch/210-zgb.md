@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20120101/de"
-version_date: "2012-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20130101/de"
+version_date: "2013-01-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 1. Januar 2012)
+vom 10. Dezember 1907 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -137,37 +137,43 @@ Wer handlungsfähig ist, hat die Fähigkeit, durch seine Handlungen Rechte und P
 
 ###### a. Im <br>Allgemeinen
 
-###### Art. 13
+###### Art. 13[^art_13-1]
 
-Die Handlungsfähigkeit besitzt, wer mündig und urteilsfähig ist.
+Die Handlungsfähigkeit besitzt, wer volljährig und urteilsfähig ist.
 
-###### b. Mündigkeit
+[^art_13-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+###### b. Volljährigkeit
 
 ###### Art. 14[^art_14-1]
 
-Mündig ist, wer das 18. Lebensjahr vollendet hat.
+Volljährig ist, wer das 18. Lebensjahr zurückgelegt hat.
 
-[^art_14-1]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
+[^art_14-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### c. …
 
 ###### Art. 15[^art_15-1]
 
-[^art_15-1]: Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 1126; BBl 1993 I 1169).
+[^art_15-1]: Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994, mit Wirkung seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
 
 ###### d. Urteilsfähigkeit
 
-###### Art. 16
+###### Art. 16[^art_16-1]
 
-Urteilsfähig im Sinne dieses Gesetzes ist ein jeder, dem nicht wegen seines Kindesalters oder infolge von Geisteskrankheit, Geistesschwäche, Trunkenheit oder ähnlichen Zuständen die Fähigkeit mangelt, vernunftgemäss zu handeln.
+Urteilsfähig im Sinne dieses Gesetzes ist jede Person, der nicht wegen ihres Kindesalters, infolge geistiger Behinderung, psychischer Störung, Rausch oder ähnlicher Zustände die Fähigkeit mangelt, vernunftgemäss zu handeln.
+
+[^art_16-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### III. Handlungsunfähigkeit
 
 ###### 1. Im <br>Allgemeinen
 
-###### Art. 17
+###### Art. 17[^art_17-1]
 
-Handlungsunfähig sind die Personen, die nicht urteilsfähig, oder die unmündig oder entmündigt sind.
+Handlungsunfähig sind urteilsunfähige Personen, Minderjährige sowie Personen unter umfassender Beistandschaft.
+
+[^art_17-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### 2. Fehlen der <br>Urteilsfähigkeit
 
@@ -175,15 +181,58 @@ Handlungsunfähig sind die Personen, die nicht urteilsfähig, oder die unmündig
 
 Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen durch seine Handlungen keine rechtliche Wirkung herbeizuführen.
 
-###### 3. Urteilsfähige Unmündige oder Entmündigte
+###### 3. Urteilsfähige handlungsunfähige Personen
+
+###### a. Grundsatz
 
 ###### Art. 19
 
-<sup>1</sup> Urteilsfähige unmündige oder entmündigte Personen können sich nur mit Zustimmung ihrer gesetzlichen Vertreter durch ihre Handlungen verpflichten.
+<sup>1</sup> Urteilsfähige handlungsunfähige Personen können nur mit Zustimmung ihres gesetzlichen Vertreters Verpflichtungen eingehen oder Rechte aufgeben.[^art_19-1]
 
-<sup>2</sup> Ohne diese Zustimmung vermögen sie Vorteile zu erlangen, die unentgeltlich sind, und Rechte auszuüben, die ihnen um ihrer Persönlichkeit willen zustehen.
+<sup>2</sup> Ohne diese Zustimmung vermögen sie Vorteile zu erlangen, die unentgeltlich sind, sowie geringfügige Angelegenheiten des täglichen Lebens zu besorgen.[^art_19-2]
 
 <sup>3</sup> Sie werden aus unerlaubten Handlungen schadenersatzpflichtig.
+
+[^art_19-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_19-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+###### b. Zustimmung des gesetzlichen Vertreters
+
+###### Art. 19*a*[^art_19a-1]
+
+<sup>1</sup> Sofern das Gesetz nichts anderes bestimmt, kann der gesetzliche Vertreter die Zustimmung ausdrücklich oder stillschweigend im Voraus geben oder das Geschäft nachträglich genehmigen.
+
+<sup>2</sup> Der andere Teil wird frei, wenn die Genehmigung nicht innerhalb einer angemessenen Frist erfolgt, die er selber ansetzt oder durch das Gericht ansetzen lässt.
+
+[^art_19a-1]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+###### c. Fehlen der Zustimmung
+
+###### Art. 19*b*[^art_19b-1]
+
+<sup>1</sup> Erfolgt die Genehmigung des gesetzlichen Vertreters nicht, so kann jeder Teil die vollzogenen Leistungen zurückfordern. Die handlungsunfähige Person haftet jedoch nur insoweit, als die Leistung in ihrem Nutzen verwendet worden ist oder als sie zur Zeit der Rückforderung noch bereichert ist oder sich böswillig der Bereicherung entäussert hat.
+
+<sup>2</sup> Hat die handlungsunfähige Person den andern Teil zur irrtümlichen Annahme ihrer Handlungsfähigkeit verleitet, so ist sie ihm für den verursachten Schaden verantwortlich.
+
+[^art_19b-1]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+###### 4. Höchstpersönliche Rechte
+
+###### Art. 19*c*[^art_19c-1]
+
+<sup>1</sup> Urteilsfähige handlungsunfähige Personen üben die Rechte, die ihnen um ihrer Persönlichkeit willen zustehen, selbstständig aus; vorbehalten bleiben Fälle, in welchen das Gesetz die Zustimmung des gesetzlichen Vertreters vorsieht.
+
+<sup>2</sup> Für urteilsunfähige Personen handelt der gesetzliche Vertreter, sofern nicht ein Recht so eng mit der Persönlichkeit verbunden ist, dass jede Vertretung ausgeschlossen ist.
+
+[^art_19c-1]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+###### IIIbis. Einschränkung der Handlungsfähigkeit
+
+###### Art. 19*d*[^art_19d-1]
+
+Die Handlungsfähigkeit kann durch eine Massnahme des Erwachsenenschutzes eingeschränkt werden.
+
+[^art_19d-1]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### IV. Verwandtschaft und <br>Schwägerschaft
 
@@ -225,11 +274,13 @@ Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen d
 
 ###### Art. 23
 
-<sup>1</sup> Der Wohnsitz einer Person befindet sich an dem Orte, wo sie sich mit der Absicht dauernden Verbleibens aufhält.
+<sup>1</sup> Der Wohnsitz einer Person befindet sich an dem Orte, wo sie sich mit der Absicht dauernden Verbleibens aufhält; der Aufenthalt zum Zweck der Ausbildung oder die Unterbringung einer Person in einer Erziehungs- oder Pflegeeinrichtung, einem Spital oder einer Strafanstalt begründet für sich allein keinen Wohnsitz.[^art_23-1]
 
 <sup>2</sup> Niemand kann an mehreren Orten zugleich seinen Wohnsitz haben.
 
 <sup>3</sup> Die geschäftliche Niederlassung wird von dieser Bestimmung nicht betroffen.
+
+[^art_23-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### b. Wechsel im Wohnsitz oder <br>Aufenthalt
 
@@ -239,22 +290,25 @@ Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen d
 
 <sup>2</sup> Ist ein früher begründeter Wohnsitz nicht nachweisbar oder ist ein im Ausland begründeter Wohnsitz aufgegeben und in der Schweiz kein neuer begründet worden, so gilt der Aufenthaltsort als Wohnsitz.
 
-###### c. Wohnsitz <br>nicht selbständiger Personen
+###### c. Wohnsitz Minderjähriger
 
 ###### Art. 25[^art_25-1]
 
 <sup>1</sup> Als Wohnsitz des Kindes unter elterlicher Sorge[^art_25-2] gilt der Wohnsitz der Eltern oder, wenn die Eltern keinen gemeinsamen Wohnsitz haben, der Wohnsitz des Elternteils, unter dessen Obhut das Kind steht; in den übrigen Fällen gilt sein Aufenthaltsort als Wohnsitz.
 
-<sup>2</sup> Bevormundete Personen haben ihren Wohnsitz am Sitz der Vormundschaftsbehörde.
+<sup>2</sup> Bevormundete Kinder haben ihren Wohnsitz am Sitz der Kindesschutzbehörde.[^art_25-3]
 
 [^art_25-1]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 [^art_25-2]: Ausdruck gemäss Ziff. I 1 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^art_25-3]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
-###### d. Aufenthalt <br>in Anstalten
+###### d. Wohnsitz Volljähriger <br>unter umfassender Beistandschaft
 
-###### Art. 26
+###### Art. 26[^art_26-1]
 
-Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Unterbringung einer Person in einer Erziehungs, Versorgungs, Heil- oder Strafanstalt begründen keinen Wohnsitz.
+Volljährige unter umfassender Beistandschaft haben ihren Wohnsitz am Sitz der Erwachsenenschutzbehörde.
+
+[^art_26-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ##### B. Schutz der <br>Persönlichkeit
 
@@ -376,7 +430,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 <sup>3</sup> und 4 …[^art_28l-3]
 
 [^art_28l-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778; BBl 1982 II 636).
-[^art_28l-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (AS 2000 2355; BBl 1999 2829).
+[^art_28l-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 [^art_28l-3]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 ###### III. Recht <br>auf den Namen
@@ -391,16 +445,26 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 ###### 2. Namensänderung
 
+###### a. Im Allgemeinen
+
 ###### Art. 30
 
-<sup>1</sup> Die Regierung des Wohnsitzkantons kann einer Person die Änderung des Namens bewilligen, wenn wichtige Gründe vorliegen.[^art_30-1]
+<sup>1</sup> Die Regierung des Wohnsitzkantons kann einer Person die Änderung des Namens bewilligen, wenn achtenswerte Gründe vorliegen.[^art_30-1]
 
-<sup>2</sup> Das Gesuch der Brautleute, von der Trauung an den Namen der Ehefrau als Familiennamen zu führen, ist zu bewilligen, wenn achtenswerte Gründe vorliegen.[^art_30-2]
+<sup>2</sup> …[^art_30-2]
 
 <sup>3</sup> Wer durch Namensänderung verletzt wird, kann sie binnen Jahresfrist, nachdem er von ihr Kenntnis erlangt hat, gerichtlich anfechten.
 
-[^art_30-1]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^art_30-2]: Aufgehoben durch Ziff. I 2 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1). Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^art_30-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^art_30-2]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), mit Wirkung seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+
+###### b. Bei Tod eines Ehegatten
+
+###### Art. 30*a*[^art_30a-1]
+
+Stirbt ein Ehegatte, so kann der andere, wenn er bei der Eheschliessung seinen Namen geändert hat, jederzeit gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass er wieder seinen Ledignamen tragen will.
+
+[^art_30a-1]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
 
 ##### C. Anfang <br>und Ende der <br>Persönlichkeit
 
@@ -448,7 +512,7 @@ Der Tod einer Person kann, auch wenn niemand die Leiche gesehen hat, als erwiese
 
 <sup>2</sup> …[^art_35-1]
 
-[^art_35-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (AS 2000 2355; BBl 1999 2829).
+[^art_35-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 ###### 2. Verfahren
 
@@ -478,7 +542,7 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 [^art_38-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
 
-#### Zweiter Abschnitt:[^zweiter_abschnitt_die_beurkundung_des_pe-1] Die Beurkundung des Personenstandes
+#### Zweiter Abschnitt:[^zweiter_abschnitt_die_beurkundung_des_pe-1] <br>Die Beurkundung des Personenstandes
 
 [^zweiter_abschnitt_die_beurkundung_des_pe-1]: Fassung gemäss Ziff. I 1 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
 
@@ -493,12 +557,13 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 <sup>2</sup> Zum Personenstand gehören insbesondere:
 
 - 1. die eine Person unmittelbar betreffenden Zivilstandstatsachen wie die Geburt, die Heirat, der Tod;
-- 2. die personen- und familienrechtliche Stellung einer Person wie die Mündigkeit, die Abstammung, die Ehe;
+- 2. [^art_39-2] die personen- und familienrechtliche Stellung einer Person wie die Volljährigkeit, die Abstammung, die Ehe;
 - 3. die Namen;
 - 4. die Kantons- und Gemeindebürgerrechte;
 - 5. die Staatsangehörigkeit.
 
 [^art_39-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
+[^art_39-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### II. Meldepflicht
 
@@ -856,9 +921,9 @@ Der Vorstand hat das Recht und die Pflicht, nach den Befugnissen, die die Statut
 
 ###### Art. 69*a*[^art_69a-1]
 
-Der Vorstand führt Buch über die Einnahmen und Ausgaben sowie über die Vermögenslage des Vereins. Ist der Verein zur Eintragung in das Handelsregister verpflichtet, so finden die Vorschriften des Obligationenrechts[^art_69a-2] über die kaufmännische Buchführung Anwendung.
+Der Vorstand führt die Geschäftsbücher des Vereins. Die Vorschriften des Obligationenrechts[^art_69a-2] über die kaufmännische Buchführung und Rechnungslegung gelten sinngemäss.
 
-[^art_69a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^art_69a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), (AS 2007 4791; BBl 2002 3148, 2004 3969). Fassung gemäss Anhang Ziff. 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 [^art_69a-2]: SR 220
 
 ###### III. Revisionsstelle
@@ -1024,11 +1089,9 @@ Die Organe der Stiftung und die Art der Verwaltung werden durch die Stiftungsurk
 
 ###### Art. 83*a*[^art_83a-1]
 
-<sup>1</sup> Das oberste Stiftungsorgan führt die Geschäftsbücher der Stiftung nach den Vorschriften des Obligationenrechts[^art_83a-2] über die kaufmännische Buchführung.
+Das oberste Stiftungsorgan führt die Geschäftsbücher der Stiftung. Die Vorschriften des Obligationenrechts[^art_83a-2] über die kaufmännische Buchführung und Rechnungslegung gelten sinngemäss.
 
-<sup>2</sup> Betreibt die Stiftung für ihren Zweck ein nach kaufmännischer Art geführtes Gewerbe, so sind die Vorschriften des Obligationenrechts über die Rechnungslegung und die Offenlegung der Jahresrechnung für Aktiengesellschaften entsprechend anwendbar.
-
-[^art_83a-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^art_83a-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Fassung gemäss Anhang Ziff. 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 [^art_83a-2]: SR 220
 
 ###### III. Revisionsstelle
@@ -1189,36 +1252,36 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 
 ##### G. Personalfürsorgestiftungen
 
-###### Art. 89bis[^art_89bis-1]
+###### Art. 89*a*[^art_89a-1]
 
-<sup>1</sup> Für Personalfürsorgeeinrichtungen, die gemäss Artikel 331 des Obligationenrechts[^art_89bis-2] in Form der Stiftung errichtet worden sind, gelten überdies noch folgende Bestimmungen.[^art_89bis-3]
+<sup>1</sup> Für Personalfürsorgeeinrichtungen, die gemäss Artikel 331 des Obligationenrechts[^art_89a-2] in Form der Stiftung errichtet worden sind, gelten überdies noch folgende Bestimmungen.[^art_89a-3]
 
 <sup>2</sup> Die Stiftungsorgane haben den Begünstigten über die Organisation, die Tätigkeit und die Vermögenslage der Stiftung den erforderlichen Aufschluss zu erteilen.
 
-<sup>3</sup> Leisten die Arbeitnehmer Beiträge an die Stiftung, so sind sie an der Verwaltung wenigstens nach Massgabe dieser Beiträge zu beteiligen; soweit möglich haben die Arbeitnehmer ihre Vertretung aus dem Personal des Arbeitgebers zu wählen.[^art_89bis-4]
+<sup>3</sup> Leisten die Arbeitnehmer Beiträge an die Stiftung, so sind sie an der Verwaltung wenigstens nach Massgabe dieser Beiträge zu beteiligen; soweit möglich haben die Arbeitnehmer ihre Vertretung aus dem Personal des Arbeitgebers zu wählen.[^art_89a-4]
 
-<sup>4</sup> …[^art_89bis-5]
+<sup>4</sup> …[^art_89a-5]
 
 <sup>5</sup> Die Begünstigten können auf Ausrichtung von Leistungen der Stiftung klagen, wenn sie Beiträge an diese entrichtet haben oder wenn ihnen nach den Stiftungsbestimmungen ein Rechtsanspruch auf Leistungen zusteht.
 
-<sup>6</sup> Für Personalfürsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, gelten überdies die folgenden Bestimmungen des Bundesgesetzes vom 25. Juni 1982[^art_89bis-6] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge über:
+<sup>6</sup> Für Personalfürsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, gelten überdies die folgenden Bestimmungen des Bundesgesetzes vom 25. Juni 1982[^art_89a-6] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge über:
 
-- 1. [^art_89bis-7] die Definition und Grundsätze der beruflichen Vorsorge sowie des versicherbaren Lohnes oder des versicherbaren Einkommens (Art. 1, 33*a* und 33*b*),
-- 2. die zusätzlichen Einkäufe für den Vorbezug der Altersleistung (Art. 13*a* Abs. 8[^art_89bis-8]),
+- 1. [^art_89a-7] die Definition und Grundsätze der beruflichen Vorsorge sowie des versicherbaren Lohnes oder des versicherbaren Einkommens (Art. 1, 33*a* und 33*b*),
+- 2. [^art_89a-8] die zusätzlichen Einkäufe für den Vorbezug der Altersleistung (Art. 13*a* Abs. 8),
 - 3. die Begünstigten bei Hinterlassenenleistungen (Art. 20*a*),
-- 3*a*. [^art_89bis-9] die provisorische Weiterversicherung und Aufrechterhaltung des Leistungsanspruchs bei Herabsetzung oder Aufhebung der Rente der Invalidenversicherung (Art. 26*a*),
-- 4. [^art_89bis-10] die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2–4),
+- 3*a*. [^art_89a-9] die provisorische Weiterversicherung und Aufrechterhaltung des Leistungsanspruchs bei Herabsetzung oder Aufhebung der Rente der Invalidenversicherung (Art. 26*a*),
+- 4. [^art_89a-10] die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2–4),
 - 5. die Verjährung von Ansprüchen und die Aufbewahrung von Vorsorgeunterlagen (Art. 41),
-- 5*a*. [^art_89bis-11] die Verwendung, Bearbeitung und Bekanntgabe der Versichertennummer der Alters- und Hinterlassenenversicherung (Art. 48 Abs. 4, Art. 85*a* Bst. f und Art. 86*a* Abs. 2 Bst. bbis),
+- 5*a*. [^art_89a-11] die Verwendung, Bearbeitung und Bekanntgabe der Versichertennummer der Alters- und Hinterlassenenversicherung (Art. 48 Abs. 4, Art. 85*a* Bst. f und Art. 86*a* Abs. 2 Bst. bbis),
 - 6. die Verantwortlichkeit (Art. 52),
-- 7. [^art_89bis-12] die Zulassung und die Aufgaben der Kontrollorgane <br>(Art. 52*a*–52*e*),
-- 8. [^art_89bis-13] die Integrität und Loyalität der Verantwortlichen, die Rechtsgeschäfte mit Nahestehenden und die Interessenkonflikte <br>(Art. 51*b*, 51*c* und 53*a*),
+- 7. [^art_89a-12] die Zulassung und die Aufgaben der Kontrollorgane (Art. 52*a*–52*e*),
+- 8. [^art_89a-13] die Integrität und Loyalität der Verantwortlichen, die Rechtsgeschäfte mit Nahestehenden und die Interessenkonflikte (Art. 51*b*, 51*c* und 53*a*),
 - 9. die Teil- oder Gesamtliquidation (Art. 53*b*–53*d*),
-- 10. [^art_89bis-14] die Auflösung von Verträgen (Art. 53*e* und 53*f*),
+- 10. [^art_89a-14] die Auflösung von Verträgen (Art. 53*e* und 53*f*),
 - 11. den Sicherheitsfonds (Art. 56 Abs. 1 Bst. c und Abs. 2–5, Art. 56*a*, 57 und 59),
-- 12. [^art_89bis-15] die Aufsicht und die Oberaufsicht (Art. 61–62*a* und 64–64*c*),
-- 13. …[^art_89bis-16]
-- 14. [^art_89bis-17] die finanzielle Sicherheit (Art. 65 Abs. 1, 3 und 4, Art. 66 Abs. 4, Art. 67 und Art. 72*a*–72*g*),
+- 12. [^art_89a-15] die Aufsicht und die Oberaufsicht (Art. 61–62*a* und 64–64*c*),
+- 13. …[^art_89a-16]
+- 14. [^art_89a-17] die finanzielle Sicherheit (Art. 65 Abs. 1, 3 und 4, Art. 66 Abs. 4, Art. 67 und Art. 72*a*–72*g*),
 - 15. die Transparenz (Art. 65*a*),
 - 16. die Rückstellungen (Art. 65*b*),
 - 17. die Versicherungsverträge zwischen Vorsorgeeinrichtungen und Versicherungseinrichtungen (Art. 68 Abs. 3 und 4),
@@ -1227,26 +1290,49 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 - 20. die Strafbestimmungen (Art. 75–79),
 - 21. den Einkauf (Art. 79*b*),
 - 22. den versicherbaren Lohn und das versicherbare Einkommen (Art. 79*c*),
-- 23. die Information der Versicherten (Art. 86*b*).[^art_89bis-18]
+- 23. die Information der Versicherten (Art. 86*b*).[^art_89a-18]
 
-[^art_89bis-1]: Eingefügt durch Ziff. II des BG vom 21. März 1958, in Kraft seit 1. Juli 1958 (AS 1958 379; BBl 1956 II 825).
-[^art_89bis-2]: SR 220
-[^art_89bis-3]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^art_89bis-4]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^art_89bis-5]: Aufgehoben durch Ziff. III des BG vom 21. Juni 1996 (AS 1996 3067; BBl 1996 I 564 580).
-[^art_89bis-6]: SR 831.40
-[^art_89bis-7]: Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Massnahmen zur Erleichterung der Arbeitsmarktbeteiligung älterer Arbeitnehmender), in Kraft seit 1. Jan. 2011 (AS 2010 4427; BBl 2007 5669).
-[^art_89bis-8]: Art. 13*a* tritt mit einer 11. AHV-Revision in Kraft.
-[^art_89bis-9]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmepaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
-[^art_89bis-10]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4635; BBl 2003 6399).
-[^art_89bis-11]: Eingefügt durch Anhang Ziff. 1 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^art_89bis-12]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^art_89bis-13]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^art_89bis-14]: Fassung gemäss Ziff. II des BG vom 20. Dez. 2006 (Wechsel der Vorsorgeeinrichtung), in Kraft seit 1. Mai 2007 (AS 2007 1803; BBl 2005 5941 5953).
-[^art_89bis-15]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^art_89bis-16]: Aufgehoben durch Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), mit Wirkung seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^art_89bis-17]: Fassung gemäss Ziff. II 1 des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385; BBl 2008 8411).
-[^art_89bis-18]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (AS 1983 797; BBl 1976 I 149). Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10-12, 14 (mit Ausnahme von Art. 66 Abs. 4), 15, 17–20 und 23 in Kraft seit 1. April 2004, Ziff. 3–5, 8, 9, 13, 14 (Art. 66 Abs. 4) und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 (AS 2004 1677; BBl 2000 2637).
+[^art_89a-1]: Ursprünglich Art. 89bis. Eingefügt durch Ziff. II des BG vom 21. März 1958, in Kraft seit 1. Juli 1958 (AS 1958 379; BBl 1956 II 825).
+[^art_89a-2]: SR 220
+[^art_89a-3]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^art_89a-4]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^art_89a-5]: Aufgehoben durch Ziff. III des BG vom 21. Juni 1996, mit Wirkung seit 1. Jan. 1997 (AS 1996 3067; BBl 1996 I 564 580).
+[^art_89a-6]: SR 831.40
+[^art_89a-7]: Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Massnahmen zur Erleichterung der Arbeitsmarktbeteiligung älterer Arbeitnehmender), in Kraft seit 1. Jan. 2011 (AS 2010 4427; BBl 2007 5669).
+[^art_89a-8]: Ziff. 2 ist infolge Scheiterns der 11. AHV-Revision vom 3. Okt. 2003 (BBl 2004 3943) gegenstandslos.
+[^art_89a-9]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmepaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
+[^art_89a-10]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4635; BBl 2003 6399).
+[^art_89a-11]: Eingefügt durch Anhang Ziff. 1 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^art_89a-12]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
+[^art_89a-13]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
+[^art_89a-14]: Fassung gemäss Ziff. II des BG vom 20. Dez. 2006 (Wechsel der Vorsorgeeinrichtung), in Kraft seit 1. Mai 2007 (AS 2007 1803; BBl 2005 5941 5953).
+[^art_89a-15]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
+[^art_89a-16]: Aufgehoben durch Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), mit Wirkung seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
+[^art_89a-17]: Fassung gemäss Ziff. II 1 des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385; BBl 2008 8411).
+[^art_89a-18]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (AS 1983 797; BBl 1976 I 149). Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10–12, 14 (mit Ausnahme von Art. 66 Abs. 4), 15, 17–20 und 23 in Kraft seit 1. April 2004, Ziff. 3–5, 8, 9, 13, 14 (Art. 66 Abs. 4) und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 (AS 2004 1677; BBl 2000 2637).
+
+### Zweiter Titelbis:[^zweiter_titelbis_die_sammelvermögen-1][^zweiter_titelbis_die_sammelvermögen-2] Die Sammelvermögen
+
+[^zweiter_titelbis_die_sammelvermögen-1]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+[^zweiter_titelbis_die_sammelvermögen-2]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+#### A. Fehlende Verwaltung
+
+##### Art. 89*b*
+
+<sup>1</sup> Ist bei öffentlicher Sammlung für gemeinnützige Zwecke nicht für die Verwaltung oder Verwendung des Sammelvermögens gesorgt, so ordnet die zuständige Behörde das Erforderliche an.
+
+<sup>2</sup> Sie kann für das Sammelvermögen einen Sachwalter oder eine Sachwalterin ernennen oder es einem Verein oder einer Stiftung mit möglichst gleichartigem Zweck zuwenden.
+
+<sup>3</sup> Auf die Sachwalterschaft sind die Vorschriften über die Beistandschaften im Erwachsenenschutz sinngemäss anwendbar.
+
+#### B. Zuständigkeit
+
+##### Art. 89*c*
+
+<sup>1</sup> Zuständig ist der Kanton, in dem das Sammelvermögen in seinem Hauptbestandteil verwaltet worden ist.
+
+<sup>2</sup> Sofern der Kanton nichts anderes bestimmt, ist die Behörde zuständig, die die Stiftungen beaufsichtigt.
 
 ## Zweiter Teil: Das Familienrecht
 
@@ -1264,9 +1350,11 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 
 <sup>1</sup> Das Verlöbnis wird durch das Eheversprechen begründet.
 
-<sup>2</sup> Unmündige oder Entmündigte werden ohne Zustimmung des gesetzlichen Vertreters durch ihre Verlobung nicht verpflichtet.
+<sup>2</sup> Minderjährige werden ohne Zustimmung des gesetzlichen Vertreters durch ihre Verlobung nicht verpflichtet.[^art_90-1]
 
 <sup>3</sup> Aus dem Verlöbnis entsteht kein klagbarer Anspruch auf Eingehung der Ehe.
+
+[^art_90-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### B. Auflösung <br>des Verlöbnisses
 
@@ -1298,7 +1386,9 @@ Die Ansprüche aus dem Verlöbnis verjähren mit Ablauf eines Jahres nach der Au
 
 <sup>1</sup> Um die Ehe eingehen zu können, müssen die Brautleute das 18. Altersjahr zurückgelegt haben und urteilsfähig sein.
 
-<sup>2</sup> Die entmündigte Person braucht die Zustimmung des gesetzlichen Vertreters. Sie kann gegen die Verweigerung dieser Zustimmung das Gericht anrufen.
+<sup>2</sup> …[^art_94-1]
+
+[^art_94-1]: Aufgehoben durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), mit Wirkung seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### B. Ehehindernisse
 
@@ -1398,11 +1488,13 @@ Wer eine neue Ehe eingehen will, hat den Nachweis zu erbringen, dass die früher
 
 ###### Art. 102
 
-<sup>1</sup> Die Trauung ist öffentlich und findet in Anwesenheit von zwei mündigen und urteilsfähigen Zeuginnen oder Zeugen statt.
+<sup>1</sup> Die Trauung ist öffentlich und findet in Anwesenheit von zwei volljährigen und urteilsfähigen Zeuginnen oder Zeugen statt.[^art_102-1]
 
 <sup>2</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte richtet an die Braut und an den Bräutigam einzeln die Frage, ob sie miteinander die Ehe eingehen wollen.
 
 <sup>3</sup> Bejahen die Verlobten die Frage, wird die Ehe durch ihre beidseitige Zustimmung als geschlossen erklärt.
+
+[^art_102-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### D. Ausführungsbestimmungen
 
@@ -1562,13 +1654,13 @@ Vor Ablauf der zweijährigen Frist kann ein Ehegatte die Scheidung verlangen, we
 
 ##### Dritter Abschnitt: Die Scheidungsfolgen
 
-###### A. Stellung <br>geschiedener <br>Ehegatten
+###### A. Name
 
-###### Art. 119
+###### Art. 119[^art_119-1]
 
-<sup>1</sup> Der Ehegatte, der seinen Namen geändert hat, behält den bei der Heirat erworbenen Familiennamen, sofern er nicht binnen einem Jahr, nachdem das Urteil rechtskräftig geworden ist, gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklärt, dass er den angestammten Namen oder den Namen, den er vor der Heirat trug, wieder führen will.
+Der Ehegatte, der seinen Namen bei der Eheschliessung geändert hat, behält diesen Namen nach der Scheidung; er kann aber jederzeit gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass er wieder seinen Ledignamen tragen will.
 
-<sup>2</sup> Das Kantons- und Gemeindebürgerrecht wird von der Scheidung nicht berührt.
+[^art_119-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
 
 ###### B. Güterrecht <br>und Erbrecht
 
@@ -1691,11 +1783,13 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 ###### Art. 131
 
-<sup>1</sup> Erfüllt die verpflichtete Person die Unterhaltspflicht nicht, so hat die Vormundschaftsbehörde oder eine andere vom kantonalen Recht bezeichnete Stelle der berechtigten Person auf Gesuch hin bei der Vollstreckung des Unterhaltsanspruchs in geeigneter Weise und in der Regel unentgeltlich zu helfen.
+<sup>1</sup> Erfüllt die verpflichtete Person die Unterhaltspflicht nicht, so hat die Kindesschutzbehörde[^art_131-1] oder eine andere vom kantonalen Recht bezeichnete Stelle der berechtigten Person auf Gesuch hin bei der Vollstreckung des Unterhaltsanspruchs in geeigneter Weise und in der Regel unentgeltlich zu helfen.
 
 <sup>2</sup> Dem öffentlichen Recht bleibt vorbehalten, die Ausrichtung von Vorschüssen zu regeln, wenn die verpflichtete Person ihrer Unterhaltspflicht nicht nachkommt.
 
 <sup>3</sup> Soweit das Gemeinwesen für den Unterhalt der berechtigten Person aufkommt, geht der Unterhaltsanspruch mit allen Rechten auf das Gemeinwesen über.
+
+[^art_131-1]: Ausdruck gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 ###### 2. Anweisungen <br>an die Schuldner und Sicherstellung
 
@@ -1711,25 +1805,29 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 ###### Art. 133
 
-<sup>1</sup> Das Gericht teilt die elterliche Sorge einem Elternteil zu und regelt nach den Bestimmungen über die Wirkungen des Kindesverhältnisses den Anspruch auf persönlichen Verkehr und den Unterhaltsbeitrag des andern Elternteils. Der Unterhaltsbeitrag kann über die Mündigkeit hinaus festgelegt werden.
+<sup>1</sup> Das Gericht teilt die elterliche Sorge einem Elternteil zu und regelt nach den Bestimmungen über die Wirkungen des Kindesverhältnisses den Anspruch auf persönlichen Verkehr und den Unterhaltsbeitrag des andern Elternteils. Der Unterhaltsbeitrag kann über den Eintritt der Volljährigkeit hinaus festgelegt werden.[^art_133-1]
 
 <sup>2</sup> Für die Zuteilung der elterlichen Sorge und die Regelung des persönlichen Verkehrs sind alle für das Kindeswohl wichtigen Umstände massgebend; auf einen gemeinsamen Antrag der Eltern und, soweit tunlich, auf die Meinung des Kindes ist Rücksicht zu nehmen.
 
 <sup>3</sup> Haben die Eltern sich in einer genehmigungsfähigen Vereinbarung über ihre Anteile an der Betreuung des Kindes und die Verteilung der Unterhaltskosten verständigt, so belässt das Gericht auf gemeinsamen Antrag beiden Eltern die elterliche Sorge, sofern dies mit dem Kindeswohl vereinbar ist.
 
+[^art_133-1]: Fassung des zweiten Satzes gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
 ###### II. Veränderung <br>der Verhältnisse
 
 ###### Art. 134
 
-<sup>1</sup> Auf Begehren eines Elternteils, des Kindes oder der Vormundschaftsbehörde ist die Zuteilung der elterlichen Sorge neu zu regeln, wenn dies wegen wesentlicher Veränderung der Verhältnisse zum Wohl des Kindes geboten ist.
+<sup>1</sup> Auf Begehren eines Elternteils, des Kindes oder der Kindesschutzbehörde ist die Zuteilung der elterlichen Sorge neu zu regeln, wenn dies wegen wesentlicher Veränderung der Verhältnisse zum Wohl des Kindes geboten ist.
 
 <sup>2</sup> Die Voraussetzungen für eine Änderung des Unterhaltsbeitrages oder des Anspruchs auf persönlichen Verkehr richten sich nach den Bestimmungen über die Wirkungen des Kindesverhältnisses.
 
-<sup>3</sup> Sind sich die Eltern einig oder ist ein Elternteil verstorben, so ist die Vormundschaftsbehörde für die Neuregelung der elterlichen Sorge und die Genehmigung eines Unterhaltsvertrages zuständig. In den übrigen Fällen entscheidet das für die Abänderung des Scheidungsurteils zuständige Gericht.
+<sup>3</sup> Sind sich die Eltern einig oder ist ein Elternteil verstorben, so ist die Kindesschutzbehörde für die Neuregelung der elterlichen Sorge und die Genehmigung eines Unterhaltsvertrages zuständig. In den übrigen Fällen entscheidet das für die Abänderung des Scheidungsurteils zuständige Gericht.
 
-<sup>4</sup> Hat das Gericht über die Änderung der elterlichen Sorge oder des Unterhaltsbeitrages für das unmündige Kind zu befinden, so regelt es nötigenfalls auch den persönlichen Verkehr neu; in den andern Fällen entscheidet die Vormundschaftsbehörde über die Änderung des persönlichen Verkehrs.
+<sup>4</sup> Hat das Gericht über die Änderung der elterlichen Sorge oder des Unterhaltsbeitrages für das minderjährige Kind zu befinden, so regelt es nötigenfalls auch den persönlichen Verkehr neu; in den andern Fällen entscheidet die Kindesschutzbehörde über die Änderung des persönlichen Verkehrs.[^art_134-1]
 
-##### Vierter Abschnitt:
+[^art_134-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+##### Vierter Abschnitt: …
 
 ###### Art. 135–149[^art_135-1]
 
@@ -1753,21 +1851,25 @@ Aufgehoben
 
 <sup>3</sup> Sie schulden einander Treue und Beistand.
 
-##### B. Familienname
+##### B. Name
 
-###### Art. 160
+###### Art. 160[^art_160-1]
 
-<sup>1</sup> Der Name des Ehemannes ist der Familienname der Ehegatten.
+<sup>1</sup> Jeder Ehegatte behält seinen Namen.
 
-<sup>2</sup> Die Braut kann jedoch gegenüber dem Zivilstandsbeamten erklären, sie wolle ihren bisherigen Namen dem Familiennamen voranstellen.
+<sup>2</sup> Die Brautleute können aber gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass sie den Ledignamen der Braut oder des Bräutigams als gemeinsamen Familiennamen tragen wollen.
 
-<sup>3</sup> Trägt sie bereits einen solchen Doppelnamen, so kann sie lediglich den ersten Namen voranstellen.
+<sup>3</sup> Behalten die Brautleute ihren Namen, so bestimmen sie, welchen ihrer Ledignamen ihre Kinder tragen sollen. In begründeten Fällen kann die Zivilstandsbeamtin oder der Zivilstandsbeamte die Brautleute von dieser Pflicht befreien.
 
-##### C. Kantons- <br>und Gemeindebürgerrecht
+[^art_160-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
 
-###### Art. 161
+##### C. Bürgerrecht
 
-Die Ehefrau erhält das Kantons- und Gemeindebürgerrecht des Ehemannes, ohne das Kantons- und Gemeindebürgerrecht zu verlieren, das sie als ledig hatte.
+###### Art. 161[^art_161-1]
+
+Jeder Ehegatte behält sein Kantons- und Gemeindebürgerrecht.
+
+[^art_161-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
 
 ##### D. Eheliche <br>Wohnung
 
@@ -1914,7 +2016,9 @@ Ein Ehegatte ist berechtigt, den gemeinsamen Haushalt für solange aufzuheben, a
 
 <sup>2</sup> Diese Begehren kann ein Ehegatte auch stellen, wenn das Zusammenleben unmöglich ist, namentlich weil der andere es grundlos ablehnt.
 
-<sup>3</sup> Haben die Ehegatten unmündige Kinder, so trifft das Gericht nach den Bestimmungen über die Wirkungen des Kindesverhältnisses die nötigen Massnahmen.
+<sup>3</sup> Haben die Ehegatten minderjährige Kinder, so trifft das Gericht nach den Bestimmungen über die Wirkungen des Kindesverhältnisses die nötigen Massnahmen.[^art_176-1]
+
+[^art_176-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### 4. Anweisungen <br>an die Schuldner
 
@@ -1936,7 +2040,7 @@ Erfüllt ein Ehegatte seine Unterhaltspflicht gegenüber der Familie nicht, so k
 
 ###### Art. 179[^art_179-1]
 
-<sup>1</sup> Verändern sich die Verhältnisse, so passt das Gericht auf Begehren eines Ehegatten die Massnahmen an oder hebt sie auf, wenn ihr Grund weggefallen ist; in Bezug auf den persönlichen Verkehr und die Kindesschutzmassnahmen bleibt die Zuständigkeit der vormundschaftlichen Behörden vorbehalten.
+<sup>1</sup> Verändern sich die Verhältnisse, so passt das Gericht auf Begehren eines Ehegatten die Massnahmen an oder hebt sie auf, wenn ihr Grund weggefallen ist; in Bezug auf den persönlichen Verkehr und die Kindesschutzmassnahmen bleibt die Zuständigkeit der Kindesschutzbehörde vorbehalten.
 
 <sup>2</sup> Nehmen die Ehegatten das Zusammenleben wieder auf, so fallen die für das Getrenntleben angeordneten Massnahmen mit Ausnahme der Gütertrennung und der Kindesschutzmassnahmen dahin.
 
@@ -1950,7 +2054,7 @@ Erfüllt ein Ehegatte seine Unterhaltspflicht gegenüber der Familie nicht, so k
 
 ###### Art. 180[^art_180-1]
 
-[^art_180-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (AS 2000 2355; BBl 1999 2829).
+[^art_180-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 ###### A. Ordentlicher <br>Güterstand
 
@@ -1974,7 +2078,9 @@ Die Ehegatten unterstehen den Vorschriften über die Errungenschaftsbeteiligung,
 
 <sup>1</sup> Wer einen Ehevertrag schliessen will, muss urteilsfähig sein.
 
-<sup>2</sup> Unmündige oder Entmündigte brauchen die Zustimmung ihres gesetzlichen Vertreters.
+<sup>2</sup> Minderjährige sowie volljährige Personen unter einer Beistandschaft, die den Abschluss eines Ehevertrags umfasst, bedürfen der Zustimmung ihres gesetzlichen Vertreters.[^art_183-1]
+
+[^art_183-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### III. Form <br>des Vertrages
 
@@ -2006,7 +2112,7 @@ Der Ehevertrag muss öffentlich beurkundet und von den vertragschliessenden Pers
 
 ###### Art. 186[^art_186-1]
 
-[^art_186-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (AS 2000 2355; BBl 1999 2829).
+[^art_186-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 ###### 3. Aufhebung
 
@@ -2040,7 +2146,7 @@ Ist ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld betriebe
 
 <sup>2</sup> …[^art_190-1]
 
-[^art_190-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (AS 2000 2355; BBl 1999 2829).
+[^art_190-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 ###### 3. Aufhebung
 
@@ -2068,7 +2174,7 @@ Tritt Gütertrennung ein, so gelten für die güterrechtliche Auseinandersetzung
 
 ###### Art. 194[^art_194-1]
 
-[^art_194-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (AS 2000 2355; BBl 1999 2829).
+[^art_194-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 ###### F. Verwaltung <br>des Vermögens <br>eines Ehegatten durch den <br>andern
 
@@ -2625,7 +2731,7 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 ###### Art. 253[^art_253-1]
 
-[^art_253-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (AS 2000 2355; BBl 1999 2829).
+[^art_253-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 ##### Zweiter Abschnitt: Die Vaterschaft des Ehemannes[^zweiter_abschnitt_die_vaterschaft_des_eh-1]
 
@@ -2656,15 +2762,16 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 <sup>1</sup> Die Vermutung der Vaterschaft kann beim Gericht angefochten werden:
 
 - 1. vom Ehemann;
-- 2. vom Kind, wenn während seiner Unmündigkeit der gemeinsame Haushalt der Ehegatten aufgehört hat.
+- 2. [^art_256-2] vom Kind, wenn während seiner Minderjährigkeit der gemeinsame Haushalt der Ehegatten aufgehört hat.
 
 <sup>2</sup> Die Klage des Ehemannes richtet sich gegen das Kind und die Mutter, die Klage des Kindes gegen den Ehemann und die Mutter.
 
-<sup>3</sup> Der Ehemann hat keine Klage, wenn er der Zeugung durch einen Dritten zugestimmt hat. Für das Anfechtungsrecht des Kindes bleibt das Fortpflanzungsmedizingesetz vom 18. Dezember 1998[^art_256-2] vorbehalten.[^art_256-3]
+<sup>3</sup> Der Ehemann hat keine Klage, wenn er der Zeugung durch einen Dritten zugestimmt hat. Für das Anfechtungsrecht des Kindes bleibt das Fortpflanzungsmedizingesetz vom 18. Dezember 1998[^art_256-3] vorbehalten.[^art_256-4]
 
 [^art_256-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^art_256-2]: SR 810.11
-[^art_256-3]: Fassung gemäss Art. 39 des Fortpflanzungsmedizingesetzes vom 18. Dez. 1998, in Kraft seit 1. Jan. 2001 (AS 2000 3055; BBl 1996 III 205).
+[^art_256-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_256-3]: SR 810.11
+[^art_256-4]: Fassung gemäss Art. 39 des Fortpflanzungsmedizingesetzes vom 18. Dez. 1998, in Kraft seit 1. Jan. 2001 (AS 2000 3055; BBl 1996 III 205).
 
 ###### II. Klagegrund
 
@@ -2695,11 +2802,12 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 <sup>1</sup> Der Ehemann hat die Klage binnen Jahresfrist einzureichen, seitdem er die Geburt und die Tatsache erfahren hat, dass er nicht der Vater ist oder dass ein Dritter der Mutter um die Zeit der Empfängnis beigewohnt hat, in jedem Fall aber vor Ablauf von fünf Jahren seit der Geburt.
 
-<sup>2</sup> Die Klage des Kindes ist spätestens ein Jahr nach Erreichen des Mündigkeitsalters zu erheben.
+<sup>2</sup> Die Klage des Kindes ist spätestens ein Jahr nach Erreichen der Volljährigkeit zu erheben.[^art_256c-2]
 
 <sup>3</sup> Nach Ablauf der Frist wird eine Anfechtung zugelassen, wenn die Verspätung mit wichtigen Gründen entschuldigt wird.
 
 [^art_256c-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_256c-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### C. Zusammentreffen zweier <br>Vermutungen
 
@@ -2733,13 +2841,14 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 <sup>2</sup> Die Anerkennung kann angefochten werden:
 
 - 1. von der Mutter;
-- 2. vom Kind, oder nach seinem Tode von den Nachkommen, wenn während seiner Unmündigkeit der gemeinsame Haushalt der Ehegatten aufgehört hat oder die Anerkennung erst nach Vollendung seines zwölften Altersjahres ausgesprochen worden ist;
+- 2. [^art_259-2] vom Kind, oder nach seinem Tode von den Nachkommen, wenn während seiner Minderjährigkeit der gemeinsame Haushalt der Ehegatten aufgehört hat oder die Anerkennung erst nach Vollendung seines zwölften Altersjahres ausgesprochen worden ist;
 - 3. von der Heimat- oder Wohnsitzgemeinde des Ehemannes;
 - 4. vom Ehemann.
 
 <sup>3</sup> Die Vorschriften über die Anfechtung der Anerkennung finden entsprechende Anwendung.
 
 [^art_259-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_259-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ##### Dritter Abschnitt: Anerkennung und Vaterschaftsurteil[^dritter_abschnitt_anerkennung_und_vaters-1]
 
@@ -2753,11 +2862,12 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 <sup>1</sup> Besteht das Kindesverhältnis nur zur Mutter, so kann der Vater das Kind anerkennen.
 
-<sup>2</sup> Ist der Anerkennende unmündig oder entmündigt, so ist die Zustimmung seiner Eltern oder seines Vormundes notwendig.
+<sup>2</sup> Ist der Anerkennende minderjährig, steht er unter umfassender Beistandschaft oder hat die Erwachsenenschutzbehörde eine entsprechende Anordnung getroffen, so ist die Zustimmung seines gesetzlichen Vertreters notwendig.[^art_260-2]
 
 <sup>3</sup> Die Anerkennung erfolgt durch Erklärung vor dem Zivilstandsbeamten oder durch letztwillige Verfügung oder, wenn eine Klage auf Feststellung der Vaterschaft hängig ist, vor dem Gericht.
 
 [^art_260-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_260-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### II. Anfechtung
 
@@ -2789,11 +2899,12 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 <sup>1</sup> Die Klage ist binnen Jahresfrist einzureichen, seitdem der Kläger von der Anerkennung und von der Tatsache Kenntnis erhielt, dass der Anerkennende nicht der Vater ist oder dass ein Dritter der Mutter um die Zeit der Empfängnis beigewohnt hat, oder seitdem er den Irrtum entdeckte oder seitdem die Drohung wegfiel, in jedem Fall aber vor Ablauf von fünf Jahren seit der Anerkennung.
 
-<sup>2</sup> Die Klage des Kindes kann in jedem Fall bis zum Ablauf eines Jahres seit Erreichen des Mündigkeitsalters erhoben werden.
+<sup>2</sup> Die Klage des Kindes kann in jedem Fall bis zum Ablauf eines Jahres nach Erreichen der Volljährigkeit erhoben werden.[^art_260c-2]
 
 <sup>3</sup> Nach Ablauf der Frist wird eine Anfechtung zugelassen, wenn die Verspätung mit wichtigen Gründen entschuldigt wird.
 
 [^art_260c-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_260c-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### B. Vaterschaftsklage
 
@@ -2828,19 +2939,20 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 <sup>1</sup> Die Klage kann vor oder nach der Niederkunft angebracht werden, ist aber einzureichen:
 
 - 1. von der Mutter vor Ablauf eines Jahres seit der Geburt;
-- 2. vom Kind vor Ablauf eines Jahres seit Erreichen des Mündigkeitsalters.
+- 2. [^art_263-2] vom Kind vor Ablauf eines Jahres nach Erreichen der Volljährigkeit.
 
 <sup>2</sup> Besteht schon ein Kindesverhältnis zu einem andern Mann, so kann die Klage in jedem Fall innerhalb eines Jahres seit dem Tag, da es beseitigt ist, angebracht werden.
 
 <sup>3</sup> Nach Ablauf der Frist wird eine Klage zugelassen, wenn die Verspätung mit wichtigen Gründen entschuldigt wird.
 
 [^art_263-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_263-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ##### Vierter Abschnitt[^vierter_abschnitt_die_adoption-1]: Die Adoption
 
 [^vierter_abschnitt_die_adoption-1]: Ursprünglich Dritter Abschnitt.
 
-###### A. Adoption <br>Unmündiger
+###### A. Adoption Minderjähriger
 
 ###### I. Allgemeine <br>Voraussetzungen
 
@@ -2881,7 +2993,7 @@ Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während w
 
 <sup>2</sup> Ist das Kind urteilsfähig, so ist zur Adoption seine Zustimmung notwendig.
 
-<sup>3</sup> Ist es bevormundet, so kann, auch wenn es urteilsfähig ist, die Adoption nur mit Zustimmung der vormundschaftlichen Aufsichtsbehörde erfolgen.
+<sup>3</sup> Ist es bevormundet, so kann, auch wenn es urteilsfähig ist, die Adoption nur mit Zustimmung der Kindesschutzbehörde erfolgen.
 
 [^art_265-1]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
 
@@ -2893,7 +3005,7 @@ Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während w
 
 <sup>1</sup> Die Adoption bedarf der Zustimmung des Vaters und der Mutter des Kindes.
 
-<sup>2</sup> Die Zustimmung ist bei der Vormundschaftsbehörde am Wohnsitz oder Aufenthaltsort der Eltern oder des Kindes mündlich oder schriftlich zu erklären und im Protokoll vorzumerken.
+<sup>2</sup> Die Zustimmung ist bei der Kindesschutzbehörde am Wohnsitz oder Aufenthaltsort der Eltern oder des Kindes mündlich oder schriftlich zu erklären und im Protokoll vorzumerken.
 
 <sup>3</sup> Sie ist gültig, selbst wenn die künftigen Adoptiveltern nicht genannt oder noch nicht bestimmt sind.
 
@@ -2928,7 +3040,7 @@ Von der Zustimmung eines Elternteils kann abgesehen werden,
 
 ###### Art. 265*d*[^art_265d-1]
 
-<sup>1</sup> Wird das Kind zum Zwecke späterer Adoption untergebracht und fehlt die Zustimmung eines Elternteils, so entscheidet die Vormundschaftsbehörde am Wohnsitz des Kindes, auf Gesuch einer Vermittlungsstelle oder der Adoptiveltern und in der Regel vor Beginn der Unterbringung, ob von dieser Zustimmung abzusehen sei.
+<sup>1</sup> Wird das Kind zum Zwecke späterer Adoption untergebracht und fehlt die Zustimmung eines Elternteils, so entscheidet die Kindesschutzbehörde am Wohnsitz des Kindes, auf Gesuch einer Vermittlungsstelle oder der Adoptiveltern und in der Regel vor Beginn der Unterbringung, ob von dieser Zustimmung abzusehen sei.
 
 <sup>2</sup> In den andern Fällen ist hierüber anlässlich der Adoption zu entscheiden.
 
@@ -2936,21 +3048,24 @@ Von der Zustimmung eines Elternteils kann abgesehen werden,
 
 [^art_265d-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
 
-###### B. Adoption <br>Mündiger und <br>Entmündigter
+###### B. Adoption <br>einer volljährigen Person
 
 ###### Art. 266[^art_266-1]
 
-<sup>1</sup> Fehlen Nachkommen, so darf eine mündige oder entmündigte Person adoptiert werden,
+<sup>1</sup> Fehlen Nachkommen, so darf eine volljährige Person adoptiert werden:[^art_266-2]
 
 - 1. wenn sie infolge körperlicher oder geistiger Gebrechen dauernd hilfsbedürftig ist und die Adoptiveltern ihr während wenigstens fünf Jahren Pflege erwiesen haben,
-- 2. wenn ihr während ihrer Unmündigkeit die Adoptiveltern wenigstens fünf Jahre lang Pflege und Erziehung erwiesen haben,
+- 2. [^art_266-3] wenn ihr während ihrer Minderjährigkeit die Adoptiveltern wenigstens fünf Jahre lang Pflege und Erziehung erwiesen haben,
 - 3. wenn andere wichtige Gründe vorliegen und die zu adoptierende Person während wenigstens fünf Jahren mit den Adoptiveltern in Hausgemeinschaft gelebt hat.
 
 <sup>2</sup> Eine verheiratete Person kann nur mit Zustimmung ihres Ehegatten adoptiert werden.
 
-<sup>3</sup> Im übrigen finden die Bestimmungen über die Adoption Unmündiger entsprechende Anwendung.
+<sup>3</sup> Im Übrigen sind die Bestimmungen über die Adoption Minderjähriger sinngemäss anwendbar.[^art_266-4]
 
 [^art_266-1]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^art_266-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_266-3]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_266-4]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### C. Wirkung
 
@@ -2966,13 +3081,15 @@ Von der Zustimmung eines Elternteils kann abgesehen werden,
 
 [^art_267-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
-###### II. Heimat
+###### II. Bürgerrecht
 
 ###### Art. 267*a*[^art_267a-1]
 
-Das unmündige Kind erhält anstelle seines bisherigen das Kantons- und Gemeindebürgerrecht der Adoptiveltern.
+<sup>1</sup> Das minderjährige Kind erhält anstelle seines bisherigen Kantons- und Gemeindebürgerrechts dasjenige des Adoptivelternteils, dessen Namen es trägt.
 
-[^art_267a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+<sup>2</sup> Adoptiert ein Ehegatte das minderjährige Kind des andern, so hat dieses das Kantons- und Gemeindebürgerrecht des Elternteils, dessen Namen es trägt.
+
+[^art_267a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
 
 ###### D. Verfahren
 
@@ -2984,9 +3101,10 @@ Das unmündige Kind erhält anstelle seines bisherigen das Kantons- und Gemeinde
 
 <sup>2</sup> Ist das Adoptionsgesuch eingereicht, so hindert Tod oder Eintritt der Urteilsunfähigkeit des Adoptierenden die Adoption nicht, sofern deren Voraussetzungen im Übrigen nicht berührt werden.
 
-<sup>3</sup> Wird das Kind nach Einreichung des Gesuches mündig, so bleiben die Bestimmungen über die Adoption Unmündiger anwendbar, wenn deren Voraussetzungen vorher erfüllt waren.
+<sup>3</sup> Wird das Kind nach Einreichung des Gesuches volljährig, so bleiben die Bestimmungen über die Adoption Minderjähriger anwendbar, wenn deren Voraussetzungen vorher erfüllt waren.[^art_268-2]
 
 [^art_268-1]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^art_268-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### II. Untersuchung
 
@@ -3058,14 +3176,15 @@ Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in
 
 <sup>1</sup> Der Bund übt die Aufsicht über die Vermittlung von Kindern zur Adoption aus.
 
-<sup>2</sup> Wer diese Vermittlung berufsmässig oder im Zusammenhang mit seinem Beruf betreibt, bedarf einer Bewilligung; die Vermittlung durch vormundschaftliche Organe bleibt vorbehalten.
+<sup>2</sup> Wer diese Vermittlung berufsmässig oder im Zusammenhang mit seinem Beruf betreibt, bedarf einer Bewilligung; die Vermittlung durch die Kindesschutzbehörde bleibt vorbehalten.[^art_269c-2]
 
 <sup>3</sup> Der Bundesrat erlässt die Ausführungsbestimmungen und regelt die Mitwirkung der für die Aufnahme von Kindern zum Zweck späterer Adoption zuständigen kantonalen Behörde bei der Abklärung der Bewilligungsvoraussetzungen und bei der Aufsicht.
 
-<sup>4</sup> …[^art_269c-2]
+<sup>4</sup> …[^art_269c-3]
 
 [^art_269c-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (AS 2002 3988; BBl 1999 5795).
-[^art_269c-2]: Aufgehoben durch Anhang Ziff. 15 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^art_269c-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_269c-3]: Aufgehoben durch Anhang Ziff. 15 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 #### Achter Titel: Die Wirkungen des Kindesverhältnisses[^achter_titel_die_wirkungen_des_kindesver-1]
 
@@ -3075,28 +3194,50 @@ Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in
 
 [^erster_abschnitt_die_gemeinschaft_der_el-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
-###### A. Familienname
+###### A. Name
+
+###### I. Kind verheirateter Eltern
 
 ###### Art. 270[^art_270-1]
 
-<sup>1</sup> Sind die Eltern miteinander verheiratet, so erhält das Kind ihren Familiennamen.
+<sup>1</sup> Sind die Eltern miteinander verheiratet und tragen sie verschiedene Namen, so erhält das Kind denjenigen ihrer Ledignamen, den sie bei der Eheschliessung zum Namen ihrer gemeinsamen Kinder bestimmt haben.
 
-<sup>2</sup> Sind sie nicht miteinander verheiratet, so erhält das Kind den Namen der Mutter, oder, wenn diese infolge früherer Eheschliessung einen Doppelnamen führt, den ersten Namen.[^art_270-2]
+<sup>2</sup> Die Eltern können innerhalb eines Jahres seit der Geburt des ersten Kindes gemeinsam verlangen, dass das Kind den Ledignamen des andern Elternteils trägt.
 
-[^art_270-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^art_270-2]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+<sup>3</sup> Tragen die Eltern einen gemeinsamen Familiennamen, so erhält das Kind diesen Namen.
 
-###### B. Heimat
+[^art_270-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+
+###### II. Kind unverheirateter Eltern
+
+###### Art. 270*a*[^art_270a-1]
+
+<sup>1</sup> Sind die Eltern nicht miteinander verheiratet, so erhält das Kind den Ledignamen der Mutter.
+
+<sup>2</sup> Überträgt die Kindesschutzbehörde beiden Eltern die elterliche Sorge, so können diese innerhalb eines Jahres gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass das Kind den Ledignamen des Vaters tragen soll.[^art_270a-2]
+
+<sup>3</sup> Die gleiche Erklärung kann der Vater abgeben, wenn er alleiniger Inhaber der elterlichen Sorge wird.
+
+[^art_270a-1]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^art_270a-2]: AS 2012 3227
+
+###### III. Zustimmung des Kindes
+
+###### Art. 270*b*[^art_270b-1]
+
+Hat das Kind das zwölfte Altersjahr vollendet, so kann sein Name nur geändert werden, wenn es zustimmt.
+
+[^art_270b-1]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+
+###### B. Bürgerrecht
 
 ###### Art. 271[^art_271-1]
 
-<sup>1</sup> Sind die Eltern miteinander verheiratet, so erhält das Kind das Kantons- und Gemeindebürgerrecht des Vaters.
+<sup>1</sup> Das Kind erhält das Kantons- und Gemeindebürgerrecht des Elternteils, dessen Namen es trägt.
 
-<sup>2</sup> Sind sie nicht miteinander verheiratet, so erhält das Kind das Kantons- und Gemeindebürgerrecht der Mutter.
+<sup>2</sup> Erwirbt das Kind während der Minderjährigkeit den Namen des anderen Elternteils, so erhält es dessen Kantons- und Gemeindebürgerrecht anstelle des bisherigen.
 
-<sup>3</sup> Erwirbt das Kind unverheirateter Eltern durch Namensänderung den Familiennamen des Vaters, weil es unter seiner elterlichen Sorge aufwächst, so erhält es das Kantons- und Gemeindebürgerrecht des Vaters.
-
-[^art_271-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_271-1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
 
 ###### C. Beistand <br>und Gemeinschaft
 
@@ -3114,13 +3255,14 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ###### Art. 273[^art_273-1]
 
-<sup>1</sup> Eltern, denen die elterliche Sorge oder Obhut nicht zusteht, und das unmündige Kind haben gegenseitig Anspruch auf angemessenen persönlichen Verkehr.
+<sup>1</sup> Eltern, denen die elterliche Sorge oder Obhut nicht zusteht, und das minderjährige Kind haben gegenseitig Anspruch auf angemessenen persönlichen Verkehr.[^art_273-2]
 
-<sup>2</sup> Die Vormundschaftsbehörde kann Eltern, Pflegeeltern oder das Kind ermahnen und ihnen Weisungen erteilen, wenn sich die Ausübung oder Nichtausübung des persönlichen Verkehrs für das Kind nachteilig auswirkt oder wenn eine Ermahnung oder eine Weisung aus anderen Gründen geboten ist.
+<sup>2</sup> Die Kindesschutzbehörde kann Eltern, Pflegeeltern oder das Kind ermahnen und ihnen Weisungen erteilen, wenn sich die Ausübung oder Nichtausübung des persönlichen Verkehrs für das Kind nachteilig auswirkt oder wenn eine Ermahnung oder eine Weisung aus anderen Gründen geboten ist.
 
 <sup>3</sup> Der Vater oder die Mutter können verlangen, dass ihr Anspruch auf persönlichen Verkehr geregelt wird.
 
 [^art_273-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^art_273-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### 2. Schranken
 
@@ -3149,7 +3291,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ###### Art. 275[^art_275-1]
 
-<sup>1</sup> Für Anordnungen über den persönlichen Verkehr ist die Vormundschaftsbehörde am Wohnsitz des Kindes zuständig und, sofern sie Kindesschutzmassnahmen getroffen hat oder trifft, diejenige an seinem Aufenthaltsort.
+<sup>1</sup> Für Anordnungen über den persönlichen Verkehr ist die Kindesschutzbehörde am Wohnsitz des Kindes zuständig und, sofern sie Kindesschutzmassnahmen getroffen hat oder trifft, diejenige an seinem Aufenthaltsort.
 
 <sup>2</sup> Teilt das Gericht nach den Bestimmungen über die Ehescheidung und den Schutz der ehelichen Gemeinschaft die elterliche Sorge oder die Obhut zu, oder hat es über die Änderung dieser Zuteilung oder des Unterhaltsbeitrages zu befinden, so regelt es auch den persönlichen Verkehr.
 
@@ -3189,12 +3331,13 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ###### Art. 277[^art_277-1]
 
-<sup>1</sup> Die Unterhaltspflicht der Eltern dauert bis zur Mündigkeit des Kindes.
+<sup>1</sup> Die Unterhaltspflicht der Eltern dauert bis zur Volljährigkeit des Kindes.[^art_277-2]
 
-<sup>2</sup> Hat es dann noch keine angemessene Ausbildung, so haben die Eltern, soweit es ihnen nach den gesamten Umständen zugemutet werden darf, für seinen Unterhalt aufzukommen, bis eine entsprechende Ausbildung ordentlicherweise abgeschlossen werden kann.[^art_277-2]
+<sup>2</sup> Hat es dann noch keine angemessene Ausbildung, so haben die Eltern, soweit es ihnen nach den gesamten Umständen zugemutet werden darf, für seinen Unterhalt aufzukommen, bis eine entsprechende Ausbildung ordentlicherweise abgeschlossen werden kann.[^art_277-3]
 
 [^art_277-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^art_277-2]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
+[^art_277-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_277-3]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
 
 ###### C. Verheiratete <br>Eltern
 
@@ -3217,7 +3360,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 2–3 …[^art_279-2]
 
 [^art_279-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^art_279-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (AS 2000 2355; BBl 1999 2829).
+[^art_279-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 ###### II. und III. …
 
@@ -3260,9 +3403,9 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ###### Art. 287[^art_287-1]
 
-<sup>1</sup> Unterhaltsverträge werden für das Kind erst mit der Genehmigung durch die Vormundschaftsbehörde verbindlich.
+<sup>1</sup> Unterhaltsverträge werden für das Kind erst mit der Genehmigung durch die Kindesschutzbehörde verbindlich.
 
-<sup>2</sup> Vertraglich festgelegte Unterhaltsbeiträge können geändert werden, soweit dies nicht mit Genehmigung der vormundschaftlichen Aufsichtsbehörde ausgeschlossen worden ist.
+<sup>2</sup> Vertraglich festgelegte Unterhaltsbeiträge können geändert werden, soweit dies nicht mit Genehmigung der Kindesschutzbehörde ausgeschlossen worden ist.
 
 <sup>3</sup> Wird der Vertrag in einem gerichtlichen Verfahren geschlossen, so ist für die Genehmigung das Gericht zuständig.
 
@@ -3276,7 +3419,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 <sup>2</sup> Die Vereinbarung wird für das Kind erst verbindlich:
 
-- 1. wenn die vormundschaftliche Aufsichtsbehörde, oder bei Abschluss in einem gerichtlichen Verfahren, das Gericht die Genehmigung erteilt hat, und
+- 1. wenn die Kindesschutzbehörde, oder bei Abschluss in einem gerichtlichen Verfahren, das Gericht die Genehmigung erteilt hat, und
 - 2. wenn die Abfindungssumme an die dabei bezeichnete Stelle entrichtet worden ist.
 
 [^art_288-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
@@ -3287,12 +3430,12 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ###### Art. 289[^art_289-1]
 
-<sup>1</sup> Der Anspruch auf Unterhaltsbeiträge steht dem Kind zu und wird, solange das Kind unmündig ist, durch Leistung an dessen gesetzlichen Vertreter oder den Inhaber der Obhut erfüllt.[^art_289-2]
+<sup>1</sup> Der Anspruch auf Unterhaltsbeiträge steht dem Kind zu und wird, solange das Kind minderjährig ist, durch Leistung an dessen gesetzlichen Vertreter oder den Inhaber der Obhut erfüllt.[^art_289-2]
 
 <sup>2</sup> Kommt jedoch das Gemeinwesen für den Unterhalt auf, so geht der Unterhaltsanspruch mit allen Rechten auf das Gemeinwesen über.
 
 [^art_289-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^art_289-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^art_289-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### II. Vollstreckung
 
@@ -3300,7 +3443,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ###### Art. 290[^art_290-1]
 
-Erfüllt der Vater oder die Mutter die Unterhaltspflicht nicht, so hat die Vormundschaftsbehörde oder eine andere vom kantonalen Recht bezeichnete Stelle auf Gesuch dem anderen Elternteil bei der Vollstreckung des Unterhaltsanspruches in geeigneter Weise und unentgeltlich zu helfen.
+Erfüllt der Vater oder die Mutter die Unterhaltspflicht nicht, so hat die Kindesschutzbehörde oder eine andere vom kantonalen Recht bezeichnete Stelle auf Gesuch dem anderen Elternteil bei der Vollstreckung des Unterhaltsanspruches in geeigneter Weise und unentgeltlich zu helfen.
 
 [^art_290-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
@@ -3367,11 +3510,11 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 ###### Art. 296[^art_296-1]
 
-<sup>1</sup> Die Kinder stehen, solange sie unmündig sind, unter elterlicher Sorge.
+<sup>1</sup> Die Kinder stehen, solange sie minderjährig sind, unter elterlicher Sorge.
 
-<sup>2</sup> Unmündigen und Entmündigten steht keine elterliche Sorge zu.
+<sup>2</sup> Eltern, die minderjährig sind oder unter umfassender Beistandschaft stehen, haben keine elterliche Sorge.
 
-[^art_296-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^art_296-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### II. Verheiratete <br>Eltern
 
@@ -3393,19 +3536,27 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 <sup>1</sup> Sind die Eltern nicht verheiratet, so steht die elterliche Sorge der Mutter zu.
 
-<sup>2</sup> Ist die Mutter unmündig, entmündigt oder gestorben oder ist ihr die elterliche Sorge entzogen, so überträgt die Vormundschaftbehörde die elterliche Sorge dem Vater oder bestellt dem Kind einen Vormund, je nachdem, was das Wohl des Kindes erfordert.
+<sup>2</sup> Ist die Mutter minderjährig oder gestorben, ist ihr die elterliche Sorge entzogen oder steht sie unter umfassender Beistandschaft, so überträgt die Kindesschutzbehörde die elterliche Sorge dem Vater oder bestellt dem Kind einen Vormund, je nachdem, was das Wohl des Kindes erfordert.[^art_298-2]
+
+<sup>3</sup> Auf gemeinsamen Antrag der Eltern kann die Kindesschutzbehörde die elterliche Sorge von einem Elternteil auf den anderen übertragen.[^art_298-3]
 
 [^art_298-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^art_298-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_298-3]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### 2. Gemeinsame <br>elterliche Sorge
 
 ###### Art. 298*a*[^art_298a-1]
 
-<sup>1</sup> Haben die Eltern sich in einer genehmigungsfähigen Vereinbarung über ihre Anteile an der Betreuung des Kindes und die Verteilung der Unterhaltskosten verständigt, so überträgt ihnen die Vormundschaftsbehörde auf gemeinsamen Antrag die elterliche Sorge, sofern dies mit dem Kindeswohl vereinbar ist.
+<sup>1</sup> Haben die Eltern sich in einer genehmigungsfähigen Vereinbarung über ihre Anteile an der Betreuung des Kindes und die Verteilung der Unterhaltskosten verständigt, so überträgt ihnen die Kindesschutzbehörde auf gemeinsamen Antrag die elterliche Sorge, sofern dies mit dem Kindeswohl vereinbar ist.
 
-<sup>2</sup> Auf Begehren eines Elternteils, des Kindes oder der Vormundschaftsbehörde ist die Zuteilung der elterlichen Sorge durch die vormundschaftliche Aufsichtsbehörde neu zu regeln, wenn dies wegen wesentlicher Veränderung der Verhältnisse zum Wohl des Kindes geboten ist.
+<sup>2</sup> Auf Begehren eines Elternteils oder des Kindes oder von Amtes wegen regelt die Kindesschutzbehörde die Zuteilung neu, wenn dies wegen wesentlicher Veränderung der Verhältnisse zum Wohl des Kindes geboten ist.[^art_298a-2]
+
+<sup>3</sup> Stirbt ein Elternteil und ist die elterliche Sorge gemeinsam ausgeübt worden, so steht sie dem überlebenden Elternteil zu.[^art_298a-3]
 
 [^art_298a-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^art_298a-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_298a-3]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### IV. Stiefeltern
 
@@ -3477,21 +3628,23 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>2</sup> Sind beide Eltern Inhaber der elterlichen Sorge, so dürfen gutgläubige Drittpersonen voraussetzen, dass jeder Elternteil im Einvernehmen mit dem andern handelt.[^art_304-3]
 
-<sup>3</sup> Die Bestimmungen über die Vertretung des Bevormundeten finden entsprechende Anwendung mit Ausschluss der Vorschriften über die Mitwirkung der vormundschaftlichen Behörden.
+<sup>3</sup> Die Eltern dürfen in Vertretung des Kindes keine Bürgschaften eingehen, keine Stiftungen errichten und keine Schenkungen vornehmen, mit Ausnahme der üblichen Gelegenheitsgeschenke.[^art_304-4]
 
 [^art_304-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^art_304-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
 [^art_304-3]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^art_304-4]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
-###### b. Handlungsfähigkeit des Kindes
+###### b. Rechtsstellung des Kindes
 
 ###### Art. 305[^art_305-1]
 
-<sup>1</sup> Das Kind hat unter der elterlichen Sorge die gleiche beschränkte Handlungsfähigkeit wie eine bevormundete Person.
+<sup>1</sup> Das urteilsfähige Kind unter elterlicher Sorge kann im Rahmen des Personenrechts durch eigenes Handeln Rechte und Pflichten begründen und höchstpersönliche Rechte ausüben.[^art_305-2]
 
 <sup>2</sup> Für Verpflichtungen des Kindes haftet sein Vermögen ohne Rücksicht auf die elterlichen Vermögensrechte.
 
 [^art_305-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_305-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### 2. Innerhalb der Gemeinschaft
 
@@ -3499,10 +3652,14 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>1</sup> Urteilsfähige Kinder, die unter elterlicher Sorge stehen, können mit Zustimmung der Eltern für die Gemeinschaft handeln, verpflichten damit aber nicht sich selbst, sondern die Eltern.[^art_306-2]
 
-<sup>2</sup> Haben die Eltern in einer Angelegenheit Interessen, die denen des Kindes widersprechen, so finden die Bestimmungen über die Vertretungsbeistandschaft Anwendung.
+<sup>2</sup> Sind die Eltern am Handeln verhindert oder haben sie in einer Angelegenheit Interessen, die denen des Kindes widersprechen, so ernennt die Kindesschutzbehörde einen Beistand oder regelt diese Angelegenheit selber.[^art_306-3]
+
+<sup>3</sup> Bei Interessenkollision entfallen von Gesetzes wegen die Befugnisse der Eltern in der entsprechenden Angelegenheit.[^art_306-4]
 
 [^art_306-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^art_306-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^art_306-3]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_306-4]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### C. Kindesschutz
 
@@ -3510,9 +3667,9 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ###### Art. 307[^art_307-1]
 
-<sup>1</sup> Ist das Wohl des Kindes gefährdet und sorgen die Eltern nicht von sich aus für Abhilfe oder sind sie dazu ausserstande, so trifft die Vormundschaftsbehörde die geeigneten Massnahmen zum Schutz des Kindes.
+<sup>1</sup> Ist das Wohl des Kindes gefährdet und sorgen die Eltern nicht von sich aus für Abhilfe oder sind sie dazu ausserstande, so trifft die Kindesschutzbehörde die geeigneten Massnahmen zum Schutz des Kindes.
 
-<sup>2</sup> Die Vormundschaftsbehörde ist dazu auch gegenüber Kindern verpflichtet, die bei Pflegeeltern untergebracht sind oder sonst ausserhalb der häuslichen Gemeinschaft der Eltern leben.
+<sup>2</sup> Die Kindesschutzbehörde ist dazu auch gegenüber Kindern verpflichtet, die bei Pflegeeltern untergebracht sind oder sonst ausserhalb der häuslichen Gemeinschaft der Eltern leben.
 
 <sup>3</sup> Sie kann insbesondere die Eltern, die Pflegeeltern oder das Kind ermahnen, ihnen bestimmte Weisungen für die Pflege, Erziehung oder Ausbildung erteilen und eine geeignete Person oder Stelle bestimmen, der Einblick und Auskunft zu geben ist.
 
@@ -3524,7 +3681,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ###### Art. 308[^art_308-1]
 
-<sup>1</sup> Erfordern es die Verhältnisse, so ernennt die Vormundschaftsbehörde dem Kind einen Beistand, der die Eltern in ihrer Sorge um das Kind mit Rat und Tat unterstützt.
+<sup>1</sup> Erfordern es die Verhältnisse, so ernennt die Kindesschutzbehörde dem Kind einen Beistand, der die Eltern in ihrer Sorge um das Kind mit Rat und Tat unterstützt.
 
 <sup>2</sup> Sie kann dem Beistand besondere Befugnisse übertragen, namentlich die Vertretung des Kindes bei der Wahrung seines Unterhaltsanspruches und anderer Rechte und die Überwachung des persönlichen Verkehrs.
 
@@ -3536,11 +3693,11 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ###### Art. 309[^art_309-1]
 
-<sup>1</sup> Sobald eine unverheiratete Frau während der Schwangerschaft die Vormundschaftsbehörde darum ersucht oder diese von der Niederkunft Kenntnis erhält, wird dem Kind ein Beistand ernannt, der für die Feststellung des Kindesverhältnisses zum Vater zu sorgen und die Mutter in der nach den Umständen gebotenen Weise zu beraten und zu betreuen hat.
+<sup>1</sup> Sobald eine unverheiratete Frau während der Schwangerschaft die Kindesschutzbehörde darum ersucht oder diese von der Niederkunft Kenntnis erhält, wird dem Kind ein Beistand ernannt, der für die Feststellung des Kindesverhältnisses zum Vater zu sorgen und die Mutter in der nach den Umständen gebotenen Weise zu beraten und zu betreuen hat.
 
-<sup>2</sup> Die gleiche Anordnung trifft die Vormundschaftsbehörde, wenn ein Kindesverhältnis infolge Anfechtung beseitigt worden ist.
+<sup>2</sup> Die gleiche Anordnung trifft die Kindesschutzbehörde, wenn ein Kindesverhältnis infolge Anfechtung beseitigt worden ist.
 
-<sup>3</sup> Ist das Kindesverhältnis festgestellt oder die Vaterschaftsklage binnen zwei Jahren seit der Geburt nicht erhoben worden, so hat die Vormundschaftsbehörde auf Antrag des Beistandes darüber zu entscheiden, ob die Beistandschaft aufzuheben oder andere Kindesschutzmassnahmen anzuordnen seien.
+<sup>3</sup> Ist das Kindesverhältnis festgestellt oder die Vaterschaftsklage binnen zwei Jahren seit der Geburt nicht erhoben worden, so hat die Kindesschutzbehörde auf Antrag des Beistandes darüber zu entscheiden, ob die Beistandschaft aufzuheben oder andere Kindesschutzmassnahmen anzuordnen seien.
 
 [^art_309-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
@@ -3548,21 +3705,21 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ###### Art. 310[^art_310-1]
 
-<sup>1</sup> Kann der Gefährdung des Kindes nicht anders begegnet werden, so hat die Vormundschaftsbehörde es den Eltern oder, wenn es sich bei Dritten befindet, diesen wegzunehmen und in angemessener Weise unterzubringen.
+<sup>1</sup> Kann der Gefährdung des Kindes nicht anders begegnet werden, so hat die Kindesschutzbehörde es den Eltern oder, wenn es sich bei Dritten befindet, diesen wegzunehmen und in angemessener Weise unterzubringen.
 
-<sup>2</sup> Die gleiche Anordnung trifft die Vormundschaftsbehörde auf Begehren der Eltern oder des Kindes, wenn das Verhältnis so schwer gestört ist, dass das Verbleiben des Kindes im gemeinsamen Haushalt unzumutbar geworden ist und nach den Umständen nicht anders geholfen werden kann.
+<sup>2</sup> Die gleiche Anordnung trifft die Kindesschutzbehörde auf Begehren der Eltern oder des Kindes, wenn das Verhältnis so schwer gestört ist, dass das Verbleiben des Kindes im gemeinsamen Haushalt unzumutbar geworden ist und nach den Umständen nicht anders geholfen werden kann.
 
-<sup>3</sup> Hat ein Kind längere Zeit bei Pflegeeltern gelebt, so kann die Vormundschaftsbehörde den Eltern seine Rücknahme untersagen, wenn diese die Entwicklung des Kindes ernstlich zu gefährden droht.
+<sup>3</sup> Hat ein Kind längere Zeit bei Pflegeeltern gelebt, so kann die Kindesschutzbehörde den Eltern seine Rücknahme untersagen, wenn diese die Entwicklung des Kindes ernstlich zu gefährden droht.
 
 [^art_310-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
-###### IV. Entziehung <br>der elterlichen <br>Sorge
+###### IV. Entziehung der elterlichen Sorge
 
-###### 1. durch die vormundschaftliche <br>Aufsichtsbehörde
+###### 1. Von Amtes wegen
 
 ###### Art. 311[^art_311-1]
 
-<sup>1</sup> Sind andere Kindesschutzmassnahmen erfolglos geblieben oder erscheinen sie von vornherein als ungenügend, so entzieht die vormundschaftliche Aufsichtsbehörde die elterliche Sorge:
+<sup>1</sup> Sind andere Kindesschutzmassnahmen erfolglos geblieben oder erscheinen sie von vornherein als ungenügend, so entzieht die Kindesschutzbehörde die elterliche Sorge:[^art_311-2]
 
 - 1. Wenn die Eltern wegen Unerfahrenheit, Krankheit, Gebrechen, Ortsabwesenheit oder ähnlichen Gründen ausserstande sind, die elterliche Sorge pflichtgemäss auszuüben;
 - 2. wenn die Eltern sich um das Kind nicht ernstlich gekümmert oder ihre Pflichten gegenüber dem Kinde gröblich verletzt haben.
@@ -3572,17 +3729,19 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 <sup>3</sup> Die Entziehung ist, wenn nicht ausdrücklich das Gegenteil angeordnet wird, gegenüber allen, auch den später geborenen Kindern wirksam.
 
 [^art_311-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_311-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
-###### 2. durch die <br>Vormundschaftsbehörde
+###### 2. Mit Einverständnis der Eltern
 
 ###### Art. 312[^art_312-1]
 
-Die Vormundschaftsbehörde entzieht die elterliche Sorge:
+Die Kindesschutzbehörde entzieht die elterliche Sorge:[^art_312-2]
 
 - 1. wenn die Eltern aus wichtigen Gründen darum nachsuchen;
 - 2. wenn sie in eine künftige Adoption des Kindes durch ungenannte Dritte eingewilligt haben.
 
 [^art_312-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_312-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### V. Änderung <br>der Verhältnisse
 
@@ -3600,25 +3759,50 @@ Die Vormundschaftsbehörde entzieht die elterliche Sorge:
 
 ###### Art. 314[^art_314-1]
 
-Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender Vorschriften:
+<sup>1</sup> Die Bestimmungen über das Verfahren vor der Erwachsenenschutzbehörde sind sinngemäss anwendbar.
 
-- 1. [^art_314-2]Vor dem Erlass von Kindesschutzmassnahmen ist das Kind in geeigneter Weise durch die vormundschaftliche Behörde oder durch eine beauftragte Drittperson persönlich anzuhören, soweit nicht sein Alter oder andere wichtige Gründe dagegen sprechen.
-- 2. Hat eine Beschwerde gegen eine Kindesschutzmassnahme aufschiebende Wirkung, so kann ihr diese von der anordnenden oder von der Beschwerdeinstanz entzogen werden.
+<sup>2</sup> Die Kindesschutzbehörde kann in geeigneten Fällen die Eltern zu einem Mediationsversuch auffordern.
 
-[^art_314-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^art_314-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+<sup>3</sup> Errichtet die Kindesschutzbehörde eine Beistandschaft, so hält sie im Entscheiddispositiv die Aufgaben des Beistandes und allfällige Beschränkungen der elterlichen Sorge fest.
 
-###### 2. Bei fürsorgerischer Freiheitsentziehung
+[^art_314-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+###### 2. Anhörung <br>des Kindes
 
 ###### Art. 314*a*[^art_314a-1]
 
-<sup>1</sup> Wird das Kind von einer Behörde in einer Anstalt untergebracht, so gelten die Vorschriften über die gerichtliche Beurteilung und das Verfahren bei fürsorgerischer Freiheitsentziehung gegenüber mündigen oder entmündigten Personen sinngemäss.
+<sup>1</sup> Das Kind wird durch die Kindesschutzbehörde oder durch eine beauftragte Drittperson in geeigneter Weise persönlich angehört, soweit nicht sein Alter oder andere wichtige Gründe dagegen sprechen.
 
-<sup>2</sup> Hat das Kind das 16. Altersjahr noch nicht zurückgelegt, so kann es nicht selber gerichtliche Beurteilung verlangen.
+<sup>2</sup> Im Protokoll der Anhörung werden nur die für den Entscheid wesentlichen Ergebnisse festgehalten. Die Eltern werden über diese Ergebnisse informiert.
 
-<sup>3</sup> Für die Fälle, in denen Gefahr im Verzuge liegt oder das Kind psychisch krank ist, können die Kantone die Zuständigkeit zur Unterbringung in einer Anstalt ausser der Vormundschaftsbehörde auch andern geeigneten Stellen einräumen.
+<sup>3</sup> Das urteilsfähige Kind kann die Verweigerung der Anhörung mit Beschwerde anfechten.
 
-[^art_314a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978. in Kraft seit 1. Jan. 1981 (AS 1980 31; BBl 1977 III 1).
+[^art_314a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978 (AS 1980 31; BBl 1977 III 1). Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+###### 3. Vertretung <br>des Kindes
+
+###### Art. 314*a*bis[^art_314abis-1]
+
+<sup>1</sup> Die Kindesschutzbehörde ordnet wenn nötig die Vertretung des Kindes an und bezeichnet als Beistand eine in fürsorgerischen und rechtlichen Fragen erfahrene Person.
+
+<sup>2</sup> Die Kindesschutzbehörde prüft die Anordnung der Vertretung insbesondere, wenn:
+
+- 1. die Unterbringung des Kindes Gegenstand des Verfahrens ist;
+- 2. die Beteiligten bezüglich der Regelung der elterlichen Sorge oder bezüglich wichtiger Fragen des persönlichen Verkehrs unterschiedliche Anträge stellen.
+
+<sup>3</sup> Der Beistand des Kindes kann Anträge stellen und Rechtsmittel einlegen.
+
+[^art_314abis-1]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+###### 4. Unterbringung in einer geschlossenen Einrichtung oder psychiatrischen Klinik
+
+###### Art. 314*b*[^art_314b-1]
+
+<sup>1</sup> Muss das Kind in einer geschlossenen Einrichtung oder in einer psychiatrischen Klinik untergebracht werden, so sind die Bestimmungen des Erwachsenenschutzes über die fürsorgerische Unterbringung sinngemäss anwendbar.
+
+<sup>2</sup> Ist das Kind urteilsfähig, so kann es selber das Gericht anrufen.
+
+[^art_314b-1]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### VII. Zuständigkeit
 
@@ -3626,13 +3810,14 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 
 ###### Art. 315[^art_315-1]
 
-<sup>1</sup> Die Kindesschutzmassnahmen werden von den vormundschaftlichen Behörden am Wohnsitz des Kindes angeordnet.
+<sup>1</sup> Die Kindesschutzmassnahmen werden von der Kindesschutzbehörde am Wohnsitz des Kindes angeordnet.[^art_315-2]
 
 <sup>2</sup> Lebt das Kind bei Pflegeeltern oder sonst ausserhalb der häuslichen Gemeinschaft der Eltern oder liegt Gefahr im Verzug, so sind auch die Behörden am Ort zuständig, wo sich das Kind aufhält.
 
 <sup>3</sup> Trifft die Behörde am Aufenthaltsort eine Kindesschutzmassnahme, so benachrichtigt sie die Wohnsitzbehörde.
 
 [^art_315-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_315-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### 2. In eherechtlichen Verfahren
 
@@ -3640,16 +3825,18 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 
 ###### Art. 315*a*[^art_315a-1]
 
-<sup>1</sup> Hat das Gericht nach den Bestimmungen über die Ehescheidung oder den Schutz der ehelichen Gemeinschaft die Beziehungen der Eltern zu den Kindern zu gestalten, so trifft es auch die nötigen Kindesschutzmassnahmen und betraut die vormundschaftlichen Behörden mit dem Vollzug.
+<sup>1</sup> Hat das Gericht, das für die Ehescheidung oder den Schutz der ehelichen Gemeinschaft zuständig ist, die Beziehungen der Eltern zu den Kindern zu gestalten, so trifft es auch die nötigen Kindesschutzmassnahmen und betraut die Kindesschutzbehörde mit dem Vollzug.[^art_315a-2]
 
 <sup>2</sup> Bestehende Kindesschutzmassnahmen können auch vom Gericht den neuen Verhältnissen angepasst werden.
 
-<sup>3</sup> Die vormundschaftlichen Behörden bleiben jedoch befugt:
+<sup>3</sup> Die Kindesschutzbehörde bleibt jedoch befugt:[^art_315a-3]
 
 - 1. ein vor dem gerichtlichen Verfahren eingeleitetes Kindesschutzverfahren weiterzuführen;
 - 2. die zum Schutz des Kindes sofort notwendigen Massnahmen anzuordnen, wenn sie das Gericht voraussichtlich nicht rechtzeitig treffen kann.
 
 [^art_315a-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1). Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^art_315a-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_315a-3]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### b. Abänderung <br>gerichtlicher <br>Anordnungen
 
@@ -3661,15 +3848,16 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 - 2. im Verfahren zur Abänderung des Scheidungsurteils gemäss den Vorschriften über die Ehescheidung;
 - 3. im Verfahren zur Änderung von Eheschutzmassnahmen; die Vorschriften über die Ehescheidung sind sinngemäss anwendbar.
 
-<sup>2</sup> In den übrigen Fällen sind die vormundschaftlichen Behörden zuständig.
+<sup>2</sup> In den übrigen Fällen ist die Kindesschutzbehörde zuständig.[^art_315b-2]
 
 [^art_315b-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^art_315b-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### VIII. Pflegekinderaufsicht
 
 ###### Art. 316[^art_316-1]
 
-<sup>1</sup> Wer Pflegekinder aufnimmt, bedarf einer Bewilligung der Vormundschaftsbehörde oder einer andern vom kantonalen Recht bezeichneten Stelle seines Wohnsitzes und steht unter deren Aufsicht.
+<sup>1</sup> Wer Pflegekinder aufnimmt, bedarf einer Bewilligung der Kindesschutzbehörde oder einer andern vom kantonalen Recht bezeichneten Stelle seines Wohnsitzes und steht unter deren Aufsicht.
 
 <sup>1bis</sup> Wird ein Pflegekind zum Zweck der späteren Adoption aufgenommen, so ist eine einzige kantonale Behörde zuständig.[^art_316-2]
 
@@ -3696,11 +3884,13 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 <sup>1</sup> Die Eltern haben, solange ihnen die elterliche Sorge zusteht, das Recht und die Pflicht, das Kindesvermögen zu verwalten.
 
-<sup>2</sup> Steht die elterliche Sorge nur einem Elternteil zu, so hat dieser der Vormundschaftsbehörde ein Inventar über das Kindesvermögen einzureichen.
+<sup>2</sup> Stirbt ein Elternteil, so hat der überlebende Elternteil der Kindesschutzbehörde ein Inventar über das Kindesvermögen einzureichen.[^art_318-2]
 
-<sup>3</sup> Erachtet es die Vormundschaftsbehörde nach Art und Grösse des Kindesvermögens und nach den persönlichen Verhältnissen der Eltern für angezeigt, so ordnet sie die periodische Rechnungsstellung und Berichterstattung an.
+<sup>3</sup> Erachtet es die Kindesschutzbehörde nach Art und Grösse des Kindesvermögens und nach den persönlichen Verhältnissen der Eltern für angezeigt, so ordnet sie die Inventaraufnahme oder die periodische Rechnungsstellung und Berichterstattung an.[^art_318-3]
 
 [^art_318-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_318-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_318-3]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### B. Verwendung <br>der Erträge
 
@@ -3718,7 +3908,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 <sup>1</sup> Abfindungen, Schadenersatz und ähnliche Leistungen dürfen in Teilbeträgen entsprechend den laufenden Bedürfnissen für den Unterhalt des Kindes verbraucht werden.
 
-<sup>2</sup> Erweist es sich für die Bestreitung der Kosten des Unterhalts, der Erziehung oder der Ausbildung als notwendig, so kann die Vormundschaftsbehörde den Eltern gestatten, auch das übrige Kindesvermögen in bestimmten Beträgen anzugreifen.
+<sup>2</sup> Erweist es sich für die Bestreitung der Kosten des Unterhalts, der Erziehung oder der Ausbildung als notwendig, so kann die Kindesschutzbehörde den Eltern gestatten, auch das übrige Kindesvermögen in bestimmten Beträgen anzugreifen.
 
 [^art_320-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
@@ -3740,7 +3930,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 <sup>1</sup> Durch Verfügung von Todes wegen kann auch der Pflichtteil des Kindes von der elterlichen Verwaltung ausgenommen werden.
 
-<sup>2</sup> Überträgt der Erblasser die Verwaltung einem Dritten, so kann die Vormundschaftsbehörde diesen zur periodischen Rechnungsstellung und Berichterstattung anhalten.
+<sup>2</sup> Überträgt der Erblasser die Verwaltung einem Dritten, so kann die Kindesschutzbehörde diesen zur periodischen Rechnungsstellung und Berichterstattung anhalten.
 
 [^art_322-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
@@ -3760,7 +3950,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 ###### Art. 324[^art_324-1]
 
-<sup>1</sup> Ist die sorgfältige Verwaltung nicht hinreichend gewährleistet, so trifft die Vormundschaftsbehörde die geeigneten Massnahmen zum Schutz des Kindesvermögens.
+<sup>1</sup> Ist die sorgfältige Verwaltung nicht hinreichend gewährleistet, so trifft die Kindesschutzbehörde die geeigneten Massnahmen zum Schutz des Kindesvermögens.
 
 <sup>2</sup> Sie kann namentlich Weisungen für die Verwaltung erteilen und, wenn die periodische Rechnungsstellung und Berichterstattung nicht ausreichen, die Hinterlegung oder Sicherheitsleistung anordnen.
 
@@ -3772,11 +3962,11 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 ###### Art. 325[^art_325-1]
 
-<sup>1</sup> Kann der Gefährdung des Kindesvermögens auf andere Weise nicht begegnet werden, so überträgt die Vormundschaftsbehörde die Verwaltung einem Beistand.
+<sup>1</sup> Kann der Gefährdung des Kindesvermögens auf andere Weise nicht begegnet werden, so überträgt die Kindesschutzbehörde die Verwaltung einem Beistand.
 
-<sup>2</sup> Die Vormundschaftsbehörde trifft die gleiche Anordnung, wenn Kindesvermögen, das nicht von den Eltern verwaltet wird, gefährdet ist.
+<sup>2</sup> Die Kindesschutzbehörde trifft die gleiche Anordnung, wenn Kindesvermögen, das nicht von den Eltern verwaltet wird, gefährdet ist.
 
-<sup>3</sup> Ist zu befürchten, dass die Erträge oder die für den Verbrauch bestimmten oder freigegebenen Beträge des Kindesvermögens nicht bestimmungsgemäss verwendet werden, so kann die Vormundschaftsbehörde auch deren Verwaltung einem Beistand übertragen.
+<sup>3</sup> Ist zu befürchten, dass die Erträge oder die für den Verbrauch bestimmten oder freigegebenen Beträge des Kindesvermögens nicht bestimmungsgemäss verwendet werden, so kann die Kindesschutzbehörde auch deren Verwaltung einem Beistand übertragen.
 
 [^art_325-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
@@ -3786,9 +3976,9 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 ###### Art. 326[^art_326-1]
 
-Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermögen aufgrund einer Abrechnung an das mündige Kind oder an den Vormund oder Beistand des Kindes herauszugeben.
+Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermögen aufgrund einer Abrechnung dem volljährigen Kind oder seinem gesetzlichen Vertreter herauszugeben.
 
-[^art_326-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^art_326-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### II. Verantwortlichkeit
 
@@ -3801,6 +3991,34 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 <sup>3</sup> Für die Beträge, die sie befugtermassen für das Kind oder den Haushalt verwendet haben, schulden sie keinen Ersatz.
 
 [^art_327-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+
+##### Fünfter Abschnitt:[^fünfter_abschnitt_minderjährige_unter_vo-1] Minderjährige unter Vormundschaft
+
+[^fünfter_abschnitt_minderjährige_unter_vo-1]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+###### A. Grundsatz
+
+###### Art. 327*a*
+
+Steht ein Kind nicht unter elterlicher Sorge, so ernennt ihm die Kindesschutzbehörde einen Vormund.
+
+###### B. Rechtsstellung
+
+###### I. Des Kindes
+
+###### Art. 327*b*
+
+Das Kind unter Vormundschaft hat die gleiche Rechtsstellung wie das Kind unter elterlicher Sorge.
+
+###### II. Des Vormunds
+
+###### Art. 327*c*
+
+<sup>1</sup> Dem Vormund stehen die gleichen Rechte zu wie den Eltern.
+
+<sup>2</sup> Die Bestimmungen des Erwachsenenschutzes, namentlich über die Ernennung des Beistands, die Führung der Beistandschaft und die Mitwirkung der Erwachsenenschutzbehörde, sind sinngemäss anwendbar.
+
+<sup>3</sup> Muss das Kind in einer geschlossenen Einrichtung oder in einer psychiatrischen Klinik untergebracht werden, so sind die Bestimmungen des Erwachsenenschutzes über die fürsorgerische Unterbringung sinngemäss anwendbar.
 
 #### Neunter Titel: Die Familiengemeinschaft
 
@@ -3867,11 +4085,14 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 ###### Art. 333
 
-<sup>1</sup> Verursacht ein unmündiger oder entmündigter, ein geistesschwacher oder geisteskranker Hausgenosse einen Schaden, so ist das Familienhaupt dafür haftbar, insofern es nicht darzutun vermag, dass es das übliche und durch die Umstände gebotene Mass von Sorgfalt in der Beaufsichtigung beobachtet hat.
+<sup>1</sup> Verursacht ein Hausgenosse, der minderjährig oder geistig behindert ist, unter umfassender Beistandschaft steht oder an einer psychischen Störung leidet, einen Schaden, so ist das Familienhaupt dafür haftbar, insofern es nicht darzutun vermag, dass es das übliche und durch die Umstände gebotene Mass von Sorgfalt in der Beaufsichtigung beobachtet hat.[^art_333-1]
 
-<sup>2</sup> Das Familienhaupt ist verpflichtet, dafür zu sorgen, dass aus dem Zustande eines geisteskranken oder geistesschwachen Hausgenossen weder für diesen selbst noch für andere Gefahr oder Schaden erwächst.
+<sup>2</sup> Das Familienhaupt ist verpflichtet, dafür zu sorgen, dass aus dem Zustand eines Hausgenossen mit einer geistigen Behinderung oder einer psychischen Störung weder für diesen selbst noch für andere Gefahr oder Schaden erwächst.[^art_333-2]
 
 <sup>3</sup> Nötigenfalls soll es bei der zuständigen Behörde zwecks Anordnung der erforderlichen Vorkehrungen Anzeige machen.
+
+[^art_333-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_333-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### III. Forderung <br>der Kinder und Grosskinder
 
@@ -3879,11 +4100,12 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 ###### Art. 334[^art_334-1]
 
-<sup>1</sup> Mündige Kinder oder Grosskinder, die ihren Eltern oder Grosseltern in gemeinsamem Haushalt ihre Arbeit oder ihre Einkünfte zugewendet haben, können hiefür eine angemessene Entschädigung verlangen.
+<sup>1</sup> Volljährige Kinder oder Grosskinder, die ihren Eltern oder Grosseltern in gemeinsamem Haushalt ihre Arbeit oder ihre Einkünfte zugewendet haben, können hierfür eine angemessene Entschädigung verlangen.[^art_334-2]
 
 <sup>2</sup> Im Streitfalle entscheidet das Gericht über die Höhe der Entschädigung, ihre Sicherung und die Art und Weise der Bezahlung.
 
 [^art_334-1]: Fassung gemäss Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
+[^art_334-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### 2. Geltendmachung
 
@@ -4035,1030 +4257,1138 @@ Die Aufhebung der Gemeinderschaft erfolgt:
 
 ###### Art. 349–358[^art_349-1]
 
-[^art_349-1]: Aufgehoben durch Ziff. I 4 des BG vom 26. Juni 1998 (AS 1999 1118; BBl 1996 I 1).
+[^art_349-1]: Aufgehoben durch Ziff. I 4 des BG vom 26. Juni 1998, mit Wirkung seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
 
-### Dritte Abteilung: Die Vormundschaft
+### Dritte Abteilung:[^dritte_abteilung_der_erwachsenenschutz-1] Der Erwachsenenschutz
 
-#### Zehnter Titel: Die allgemeine Ordnung der Vormundschaft
+[^dritte_abteilung_der_erwachsenenschutz-1]: Fassung gemäss Ziff. I 1 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
-##### Erster Abschnitt: Die vormundschaftlichen Organe
+#### Zehnter Titel: <br>Die eigene Vorsorge und Massnahmen von Gesetzes wegen
+
+##### Erster Abschnitt: Die eigene Vorsorge
+
+##### Erster Unterabschnitt: Der Vorsorgeauftrag
 
 ###### Art. 359[^art_359-1]
 
-[^art_359-1]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
+[^art_359-1]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
 
-###### A. Im <br>Allgemeinen
+###### A. Grundsatz
 
 ###### Art. 360
 
-Vormundschaftliche Organe sind: die vormundschaftlichen Behörden, der Vormund und der Beistand.
+<sup>1</sup> Eine handlungsfähige Person kann eine natürliche oder juristische Person beauftragen, im Fall ihrer Urteilsunfähigkeit die Personensorge oder die Vermögenssorge zu übernehmen oder sie im Rechtsverkehr zu vertreten.
 
-###### B. Vormundschaftliche <br>Behörden
+<sup>2</sup> Sie muss die Aufgaben, die sie der beauftragten Person übertragen will, umschreiben und kann Weisungen für die Erfüllung der Aufgaben erteilen.
 
-###### I. Staatliche <br>Organe
+<sup>3</sup> Sie kann für den Fall, dass die beauftragte Person für die Aufgaben nicht geeignet ist, den Auftrag nicht annimmt oder ihn kündigt, Ersatzverfügungen treffen.
+
+###### B. Errichtung und Widerruf
+
+###### I. Errichtung
 
 ###### Art. 361
 
-<sup>1</sup> Vormundschaftliche Behörden sind: die Vormundschaftsbehörde und die Aufsichtsbehörde.
+<sup>1</sup> Der Vorsorgeauftrag ist eigenhändig zu errichten oder öffentlich zu beurkunden.
 
-<sup>2</sup> Die Kantone bestimmen diese Behörden und ordnen, wo zwei Instanzen der Aufsichtsbehörde vorgesehen sind, die Zuständigkeit dieser Instanzen.
+<sup>2</sup> Der eigenhändige Vorsorgeauftrag ist von der auftraggebenden Person von Anfang bis Ende von Hand niederzuschreiben, zu datieren und zu unterzeichnen.
 
-###### II. Familienvormundschaft
+<sup>3</sup> Das Zivilstandsamt trägt auf Antrag die Tatsache, dass eine Person einen Vorsorgeauftrag errichtet hat, und den Hinterlegungsort in die zentrale Datenbank ein. Der Bundesrat erlässt die nötigen Bestimmungen, namentlich über den Zugang zu den Daten.
 
-###### 1. Zulässigkeit und Bedeutung
+###### II. Widerruf
 
 ###### Art. 362
 
-<sup>1</sup> Eine Familienvormundschaft kann ausnahmsweise für die Fälle gestattet werden, wo die Interessen des Bevormundeten wegen Fortführung eines Gewerbes, einer Gesellschaft u. dgl. es rechtfertigen.
+<sup>1</sup> Die auftraggebende Person kann ihren Vorsorgeauftrag jederzeit in einer der Formen widerrufen, die für die Errichtung vorgeschrieben sind.
 
-<sup>2</sup> Sie besteht darin, dass die Befugnisse und Pflichten und die Verantwortlichkeit der Vormundschaftsbehörde auf einen Familienrat übertragen werden.
+<sup>2</sup> Sie kann den Vorsorgeauftrag auch dadurch widerrufen, dass sie die Urkunde vernichtet.
 
-###### 2. Anordnung
+<sup>3</sup> Errichtet sie einen neuen Vorsorgeauftrag, ohne einen früheren ausdrücklich aufzuheben, so tritt der neue Vorsorgeauftrag an die Stelle des früheren, sofern er nicht zweifellos eine blosse Ergänzung darstellt.
+
+###### C. Feststellung der Wirksamkeit und Annahme
 
 ###### Art. 363
 
-Die Familienvormundschaft wird auf Antrag von zwei nahen handlungsfähigen Verwandten[^art_363-1] oder auf Antrag eines nahen Verwandten[^art_363-2] und des Ehegatten des Bevormundeten durch Beschluss der Aufsichtsbehörde angeordnet.
+<sup>1</sup> Erfährt die Erwachsenenschutzbehörde, dass eine Person urteilsunfähig geworden ist, und ist ihr nicht bekannt, ob ein Vorsorgeauftrag vorliegt, so erkundigt sie sich beim Zivilstandsamt.
 
-[^art_363-1]: Im französischen Text «parents ou alliés» (Verwandten oder Verschwägerten).
-[^art_363-2]: Im französischen Text «parents ou alliés» (Verwandten oder Verschwägerten).
+<sup>2</sup> Liegt ein Vorsorgeauftrag vor, so prüft die Erwachsenenschutzbehörde, ob:
 
-###### 3. Familienrat
+- 1. dieser gültig errichtet worden ist;
+- 2. die Voraussetzungen für seine Wirksamkeit eingetreten sind;
+- 3. die beauftragte Person für ihre Aufgaben geeignet ist; und
+- 4. weitere Massnahmen des Erwachsenenschutzes erforderlich sind.
+
+<sup>3</sup> Nimmt die beauftragte Person den Vorsorgeauftrag an, so weist die Behörde sie auf ihre Pflichten nach den Bestimmungen des Obligationenrechts[^art_363-1] über den Auftrag hin und händigt ihr eine Urkunde aus, die ihre Befugnisse wiedergibt.
+
+[^art_363-1]: SR 220
+
+###### D. Auslegung und Ergänzung
 
 ###### Art. 364
 
-<sup>1</sup> Der Familienrat wird von der Aufsichtsbehörde aus wenigstens drei zur Besorgung einer Vormundschaft geeigneten Verwandten[^art_364-1] des Bevormundeten auf je vier Jahre zusammengesetzt.
+Die beauftragte Person kann die Erwachsenenschutzbehörde um Auslegung des Vorsorgeauftrags und dessen Ergänzung in Nebenpunkten ersuchen.
 
-<sup>2</sup> Der Ehegatte des Bevormundeten kann dem Familienrat angehören.
-
-[^art_364-1]: Im französischen Text «parents ou alliés» (Verwandten oder Verschwägerten).
-
-###### 4. Sicherheitsleistung
+###### E. Erfüllung
 
 ###### Art. 365
 
-<sup>1</sup> Die Mitglieder des Familienrates haben für die richtige Erfüllung ihrer Pflichten Sicherheit zu leisten.
+<sup>1</sup> Die beauftragte Person vertritt im Rahmen des Vorsorgeauftrags die auftraggebende Person und nimmt ihre Aufgaben nach den Bestimmungen des Obligationenrechts[^art_365-1] über den Auftrag sorgfältig wahr.
 
-<sup>2</sup> Ohne diese Sicherstellung darf eine Familienvormundschaft nicht angeordnet werden.
+<sup>2</sup> Müssen Geschäfte besorgt werden, die vom Vorsorgeauftrag nicht erfasst sind, oder hat die beauftragte Person in einer Angelegenheit Interessen, die denen der betroffenen Person widersprechen, so benachrichtigt die beauftragte Person unverzüglich die Erwachsenenschutzbehörde.
 
-###### 5. Aufhebung
+<sup>3</sup> Bei Interessenkollision entfallen von Gesetzes wegen die Befugnisse der beauftragten Person.
+
+[^art_365-1]: SR 220
+
+###### F. Entschädigung und Spesen
 
 ###### Art. 366
 
-Die Aufsichtsbehörde kann die Familienvormundschaft jederzeit aufheben, wenn der Familienrat seine Pflicht nicht erfüllt oder wenn die Interessen des Bevormundeten es erfordern.
+<sup>1</sup> Enthält der Vorsorgeauftrag keine Anordnung über die Entschädigung der beauftragten Person, so legt die Erwachsenenschutzbehörde eine angemessene Entschädigung fest, wenn dies mit Rücksicht auf den Umfang der Aufgaben als gerechtfertigt erscheint oder wenn die Leistungen der beauftragten Person üblicherweise entgeltlich sind.
 
-###### C. Vormund <br>und Beistand
+<sup>2</sup> Die Entschädigung und die notwendigen Spesen werden der auftraggebenden Person belastet.
+
+###### G. Kündigung
 
 ###### Art. 367
 
-<sup>1</sup> Der Vormund hat die gesamten persönlichen und vermögensrechtlichen Interessen des unmündigen oder entmündigten Bevormundeten zu wahren und ist dessen Vertreter.
+<sup>1</sup> Die beauftragte Person kann den Vorsorgeauftrag jederzeit mit einer zweimonatigen Kündigungsfrist durch schriftliche Mitteilung an die Erwachsenenschutzbehörde kündigen.
 
-<sup>2</sup> Der Beistand ist für einzelne Geschäfte eingesetzt oder mit Vermögensverwaltung betraut.
+<sup>2</sup> Aus wichtigen Gründen kann sie den Auftrag fristlos kündigen.
 
-<sup>3</sup> Für den Beistand gelten, soweit keine besonderen Vorschriften aufgestellt sind, die Bestimmungen dieses Gesetzes über den Vormund.
-
-##### Zweiter Abschnitt: Die Bevormundungsfälle
-
-###### A. Unmündigkeit
+###### H. Einschreiten der Erwachsenenschutzbehörde
 
 ###### Art. 368
 
-<sup>1</sup> Unter Vormundschaft gehört jede unmündige Person, die sich nicht unter der elterlichen Sorge befindet.
+<sup>1</sup> Sind die Interessen der auftraggebenden Person gefährdet oder nicht mehr gewahrt, so trifft die Erwachsenenschutzbehörde von Amtes wegen oder auf Antrag einer nahestehenden Person die erforderlichen Massnahmen.
 
-<sup>2</sup> Die Zivilstandsbeamten, Verwaltungsbehörden und Gerichte haben der zuständigen Behörde Anzeige zu machen, sobald sie in ihrer Amtstätigkeit von dem Eintritt eines solchen Bevormundungsfalles Kenntnis erhalten.
+<sup>2</sup> Sie kann insbesondere der beauftragten Person Weisungen erteilen, diese zur Einreichung eines Inventars, zur periodischen Rechnungsablage und zur Berichterstattung verpflichten oder ihr die Befugnisse teilweise oder ganz entziehen.
 
-###### B. Unfähigkeit Mündiger
-
-###### I. Geisteskrankheit und Geistesschwäche
+###### I. Wiedererlangen der Urteilsfähigkeit
 
 ###### Art. 369
 
-<sup>1</sup> Unter Vormundschaft gehört jede mündige Person, die infolge von Geisteskrankheit oder Geistesschwäche ihre Angelegenheiten nicht zu besorgen vermag, zu ihrem Schutze dauernd des Beistandes und der Fürsorge bedarf oder die Sicherheit anderer gefährdet.
+<sup>1</sup> Wird die auftraggebende Person wieder urteilsfähig, so verliert der Vorsorgeauftrag seine Wirksamkeit von Gesetzes wegen.
 
-<sup>2</sup> Die Verwaltungsbehörden und Gerichte haben der zuständigen Behörde Anzeige zu machen, sobald sie in ihrer Amtstätigkeit von dem Eintritt eines solchen Bevormundungsfalles Kenntnis erhalten.
+<sup>2</sup> Werden dadurch die Interessen der auftraggebenden Person gefährdet, so ist die beauftragte Person verpflichtet, so lange für die Fortführung der ihr übertragenen Aufgaben zu sorgen, bis die auftraggebende Person ihre Interessen selber wahren kann.
 
-###### II. Verschwendung, Trunksucht, lasterhafter Lebenswandel, Misswirtschaft
+<sup>3</sup> Aus Geschäften, welche die beauftragte Person vornimmt, bevor sie vom Erlöschen ihres Auftrags erfährt, wird die auftraggebende Person verpflichtet, wie wenn der Auftrag noch bestehen würde.
+
+##### Zweiter Unterabschnitt: Die Patientenverfügung
+
+###### A. Grundsatz
 
 ###### Art. 370
 
-Unter Vormundschaft gehört jede mündige Person, die durch Verschwendung, Trunksucht, lasterhaften Lebenswandel oder durch die Art und Weise ihrer Vermögensverwaltung sich oder ihre Familie der Gefahr eines Notstandes oder der Verarmung aussetzt, zu ihrem Schutze dauernd des Beistandes und der Fürsorge bedarf oder die Sicherheit anderer gefährdet.
+<sup>1</sup> Eine urteilsfähige Person kann in einer Patientenverfügung festlegen, welchen medizinischen Massnahmen sie im Fall ihrer Urteilsunfähigkeit zustimmt oder nicht zustimmt.
 
-###### III. Freiheitsstrafe
+<sup>2</sup> Sie kann auch eine natürliche Person bezeichnen, die im Fall ihrer Urteilsunfähigkeit mit der behandelnden Ärztin oder dem behandelnden Arzt die medizinischen Massnahmen besprechen und in ihrem Namen entscheiden soll. Sie kann dieser Person Weisungen erteilen.
+
+<sup>3</sup> Sie kann für den Fall, dass die bezeichnete Person für die Aufgaben nicht geeignet ist, den Auftrag nicht annimmt oder ihn kündigt, Ersatzverfügungen treffen.
+
+###### B. Errichtung und Widerruf
 
 ###### Art. 371
 
-<sup>1</sup> Unter Vormundschaft gehört jede mündige Person, die zu einer Freiheitsstrafe von einem Jahr oder darüber verurteilt worden ist.
+<sup>1</sup> Die Patientenverfügung ist schriftlich zu errichten, zu datieren und zu unterzeichnen.
 
-<sup>2</sup> Die Strafvollzugsbehörde hat, sobald ein solcher Verurteilter seine Strafe antritt, der zuständigen Behörde Mitteilung zu machen.
+<sup>2</sup> Wer eine Patientenverfügung errichtet hat, kann diese Tatsache und den Hinterlegungsort auf der Versichertenkarte eintragen lassen. Der Bundesrat erlässt die nötigen Bestimmungen, namentlich über den Zugang zu den Daten.
 
-###### IV. Eigenes <br>Begehren
+<sup>3</sup> Die Bestimmung über den Widerruf des Vorsorgeauftrags ist sinngemäss anwendbar.
+
+###### C. Eintritt der Urteilsunfähigkeit
 
 ###### Art. 372
 
-Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn sie dartut, dass sie infolge von Altersschwäche oder andern Gebrechen oder von Unerfahrenheit ihre Angelegenheiten nicht gehörig zu besorgen vermag.
+<sup>1</sup> Ist die Patientin oder der Patient urteilsunfähig und ist nicht bekannt, ob eine Patientenverfügung vorliegt, so klärt die behandelnde Ärztin oder der behandelnde Arzt dies anhand der Versichertenkarte ab. Vorbehalten bleiben dringliche Fälle.
 
-###### C. Verfahren
+<sup>2</sup> Die Ärztin oder der Arzt entspricht der Patientenverfügung, ausser wenn diese gegen gesetzliche Vorschriften verstösst oder wenn begründete Zweifel bestehen, dass sie auf freiem Willen beruht oder noch dem mutmasslichen Willen der Patientin oder des Patienten entspricht.
 
-###### I. Im <br>Allgemeinen
+<sup>3</sup> Die Ärztin oder der Arzt hält im Patientendossier fest, aus welchen Gründen der Patientenverfügung nicht entsprochen wird.
+
+###### D. Einschreiten der Erwachsenenschutzbehörde
 
 ###### Art. 373
 
-<sup>1</sup> Die Kantone bestimmen die für die Entmündigung zuständigen Behörden und das Verfahren.
+<sup>1</sup> Jede der Patientin oder dem Patienten nahestehende Person kann schriftlich die Erwachsenenschutzbehörde anrufen und geltend machen, dass:
 
-<sup>2</sup> Die Weiterziehung an das Bundesgericht bleibt vorbehalten.
+- 1. der Patientenverfügung nicht entsprochen wird;
+- 2. die Interessen der urteilsunfähigen Person gefährdet oder nicht mehr gewahrt sind;
+- 3. die Patientenverfügung nicht auf freiem Willen beruht.
 
-###### II. Anhörung <br>und Begutachtung
+<sup>2</sup> Die Bestimmung über das Einschreiten der Erwachsenenschutzbehörde beim Vorsorgeauftrag ist sinngemäss anwendbar.
+
+##### Zweiter Abschnitt: <br>Massnahmen von Gesetzes wegen für urteilsunfähige Personen
+
+##### Erster Unterabschnitt: <br>Vertretung durch den Ehegatten, die eingetragene <br>Partnerin oder den eingetragenen Partner
+
+###### A. Voraussetzungen und Umfang des Vertretungs-rechts
 
 ###### Art. 374
 
-<sup>1</sup> Wegen Verschwendung, Trunksucht, lasterhaften Lebenswandels oder der Art und Weise ihrer Vermögensverwaltung darf eine Person nicht entmündigt werden, ohne dass sie vorher angehört worden ist.
+<sup>1</sup> Wer als Ehegatte, eingetragene Partnerin oder eingetragener Partner mit einer Person, die urteilsunfähig wird, einen gemeinsamen Haushalt führt oder ihr regelmässig und persönlich Beistand leistet, hat von Gesetzes wegen ein Vertretungsrecht, wenn weder ein Vorsorgeauftrag noch eine entsprechende Beistandschaft besteht.
 
-<sup>2</sup> Die Entmündigung wegen Geisteskrankheit oder Geistesschwäche darf nur nach Einholung des Gutachtens von Sachverständigen erfolgen, das sich auch über die Zulässigkeit einer vorgängigen Anhörung des zu Entmündigenden auszusprechen hat.
+<sup>2</sup> Das Vertretungsrecht umfasst:
 
-###### III. Veröffentlichung
+- 1. alle Rechtshandlungen, die zur Deckung des Unterhaltsbedarfs üblicherweise erforderlich sind;
+- 2. die ordentliche Verwaltung des Einkommens und der übrigen Vermögenswerte; und
+- 3. nötigenfalls die Befugnis, die Post zu öffnen und zu erledigen.
+
+<sup>3</sup> Für Rechtshandlungen im Rahmen der ausserordentlichen Vermögensverwaltung muss der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner die Zustimmung der Erwachsenenschutzbehörde einholen.
+
+###### B. Ausübung <br>des Vertretungsrechts
 
 ###### Art. 375
 
-<sup>1</sup> Ist ein Mündiger bevormundet, so muss die Bevormundung, sobald sie rechtskräftig geworden ist, wenigstens einmal in einem amtlichen Blatte seines Wohnsitzes und seiner Heimat veröffentlicht werden.
+Auf die Ausübung des Vertretungsrechts sind die Bestimmungen des Obligationenrechts[^art_375-1] über den Auftrag sinngemäss anwendbar.
 
-<sup>2</sup> Mit Zustimmung der Aufsichtsbehörde kann auf eine Veröffentlichung verzichtet werden, wenn die Handlungsunfähigkeit für Dritte offenkundig ist oder der Geisteskranke, Geistesschwache oder Trunksüchtige in einer Anstalt untergebracht ist; die Bevormundung ist aber dem Betreibungsamt mitzuteilen.[^art_375-1]
+[^art_375-1]: SR 220
 
-<sup>3</sup> Vor der Veröffentlichung kann die Bevormundung gutgläubigen Dritten nicht entgegengehalten werden.
-
-[^art_375-1]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-
-##### Dritter Abschnitt: Die Zuständigkeit
-
-###### A. Bevormundung am Wohnsitze
+###### C. Einschreiten der Erwachsenenschutzbehörde
 
 ###### Art. 376
 
-<sup>1</sup> Die Bevormundung erfolgt am Wohnsitze der zu bevormundenden Person.
+<sup>1</sup> Bestehen Zweifel, ob die Voraussetzungen für eine Vertretung erfüllt sind, so entscheidet die Erwachsenenschutzbehörde über das Vertretungsrecht und händigt gegebenenfalls dem Ehegatten, der eingetragenen Partnerin oder dem eingetragenen Partner eine Urkunde aus, welche die Befugnisse wiedergibt.
 
-<sup>2</sup> Die Kantone sind berechtigt, für ihre im Kanton wohnenden Bürger die vormundschaftlichen Behörden der Heimat als zuständig zu erklären, insofern auch die Armenunterstützung ganz oder teilweise der Heimatgemeinde obliegt.
+<sup>2</sup> Sind die Interessen der urteilsunfähigen Person gefährdet oder nicht mehr gewahrt, so entzieht die Erwachsenenschutzbehörde dem Ehegatten, der eingetragenen Partnerin oder dem eingetragenen Partner auf Antrag einer nahestehenden Person oder von Amtes wegen die Vertretungsbefugnisse teilweise oder ganz oder errichtet eine Beistandschaft.
 
-###### B. Wechsel <br>des Wohnsitzes
+##### Zweiter Unterabschnitt: <br>Vertretung bei medizinischen Massnahmen
+
+###### A. Behandlungs-plan
 
 ###### Art. 377
 
-<sup>1</sup> Ein Wechsel des Wohnsitzes kann nur mit Zustimmung der Vormundschaftsbehörde stattfinden.
+<sup>1</sup> Hat sich eine urteilsunfähige Person zur Behandlung nicht in einer Patientenverfügung geäussert, so plant die behandelnde Ärztin oder der behandelnde Arzt unter Beizug der zur Vertretung bei medizinischen Massnahmen berechtigten Person die erforderliche Behandlung.
 
-<sup>2</sup> Ist er erfolgt, so geht die Vormundschaft auf die Behörde des neuen Wohnsitzes über.
+<sup>2</sup> Die Ärztin oder der Arzt informiert die vertretungsberechtigte Person über alle Umstände, die im Hinblick auf die vorgesehenen medizinischen Massnahmen wesentlich sind, insbesondere über deren Gründe, Zweck, Art, Modalitäten, Risiken, Nebenwirkungen und Kosten, über Folgen eines Unterlassens der Behandlung sowie über allfällige alternative Behandlungsmöglichkeiten.
 
-<sup>3</sup> Die Bevormundung ist in diesem Falle am neuen Wohnsitze zu veröffentlichen.
+<sup>3</sup> Soweit möglich wird auch die urteilsunfähige Person in die Entscheidfindung einbezogen.
 
-###### C. Rechte des Heimatkantons
+<sup>4</sup> Der Behandlungsplan wird der laufenden Entwicklung angepasst.
+
+###### B. Vertretungsberechtigte Person
 
 ###### Art. 378
 
-<sup>1</sup> Die Vormundschaftsbehörde der Heimat ist befugt, die Bevormundung von Angehörigen, die in einem andern Kanton ihren Wohnsitz haben, bei der Wohnsitzbehörde zu beantragen.
+<sup>1</sup> Die folgenden Personen sind der Reihe nach berechtigt, die urteilsunfähige Person zu vertreten und den vorgesehenen ambulanten oder stationären Massnahmen die Zustimmung zu erteilen oder zu verweigern:
 
-<sup>2</sup> Sie kann zur Wahrung der Interessen eines Angehörigen, der in einem andern Kanton bevormundet werden sollte oder bevormundet ist, bei der zuständigen Behörde Beschwerde führen.
+- 1. die in einer Patientenverfügung oder in einem Vorsorgeauftrag bezeichnete Person;
+- 2. der Beistand oder die Beiständin mit einem Vertretungsrecht bei medizinischen Massnahmen;
+- 3. wer als Ehegatte, eingetragene Partnerin oder eingetragener Partner einen gemeinsamen Haushalt mit der urteilsunfähigen Person führt oder ihr regelmässig und persönlich Beistand leistet;
+- 4. die Person, die mit der urteilsunfähigen Person einen gemeinsamen Haushalt führt und ihr regelmässig und persönlich Beistand leistet;
+- 5. die Nachkommen, wenn sie der urteilsunfähigen Person regelmässig und persönlich Beistand leisten;
+- 6. die Eltern, wenn sie der urteilsunfähigen Person regelmässig und persönlich Beistand leisten;
+- 7. die Geschwister, wenn sie der urteilsunfähigen Person regelmässig und persönlich Beistand leisten.
 
-<sup>3</sup> Wenn über die religiöse Erziehung eines bevormundeten Unmündigen eine Verfügung zu treffen ist, so hat die Behörde des Wohnsitzes die Weisung der heimatlichen Vormundschaftsbehörde einzuholen und zu befolgen.
+<sup>2</sup> Sind mehrere Personen vertretungsberechtigt, so dürfen die gutgläubige Ärztin oder der gutgläubige Arzt voraussetzen, dass jede im Einverständnis mit den anderen handelt.
 
-##### Vierter Abschnitt: Die Bestellung des Vormundes
+<sup>3</sup> Fehlen in einer Patientenverfügung Weisungen, so entscheidet die vertretungsberechtigte Person nach dem mutmasslichen Willen und den Interessen der urteilsunfähigen Person.
 
-###### A. Voraussetzungen
-
-###### I. Im <br>Allgemeinen
+###### C. Dringliche Fälle
 
 ###### Art. 379
 
-<sup>1</sup> Als Vormund hat die Vormundschaftsbehörde eine mündige Person zu wählen, die zu diesem Amte geeignet erscheint.
+In dringlichen Fällen ergreift die Ärztin oder der Arzt medizinische Massnahmen nach dem mutmasslichen Willen und den Interessen der urteilsunfähigen Person.
 
-<sup>2</sup> Bei besondern Umständen können mehrere Personen gewählt werden, die das Amt gemeinsam oder auf Grund einer amtlichen Ausscheidung der Befugnisse führen.
-
-<sup>3</sup> Die gemeinsame Führung einer Vormundschaft kann jedoch mehreren Personen nur mit ihrem Einverständnis übertragen werden.
-
-###### II. Vorrecht der Verwandten und des Ehegatten
+###### D. Behandlung einer psychischen Störung
 
 ###### Art. 380
 
-Sprechen keine wichtigen Gründe dagegen, so hat die Behörde einem tauglichen nahen Verwandten[^art_380-1] oder dem Ehegatten des zu Bevormundenden bei der Wahl den Vorzug zu geben, unter Berücksichtigung der persönlichen Verhältnisse und der Nähe des Wohnsitzes.
+Die Behandlung einer psychischen Störung einer urteilsunfähigen Person in einer psychiatrischen Klinik richtet sich nach den Bestimmungen über die fürsorgerische Unterbringung.
 
-[^art_380-1]: Im französischen Text «parents ou alliés» (Verwandten oder Verschwägerten).
-
-###### III. Wünsche des Bevormundeten und der Eltern
+###### E. Einschreiten der Erwachsenenschutzbehörde
 
 ###### Art. 381
 
-Hat die zu bevormundende Person oder deren Vater oder Mutter jemand als den Vormund ihres Vertrauens bezeichnet, so soll dieser Bezeichnung, wenn nicht wichtige Gründe dagegen sprechen, Folge geleistet werden.
+<sup>1</sup> Die Erwachsenenschutzbehörde errichtet eine Vertretungsbeistandschaft, wenn keine vertretungsberechtigte Person vorhanden ist oder das Vertretungsrecht ausüben will.
 
-###### IV. Allgemeine Pflicht zur <br>Übernahme
+<sup>2</sup> Sie bestimmt die vertretungsberechtigte Person oder errichtet eine Vertretungsbeistandschaft, wenn:
+
+- 1. unklar ist, wer vertretungsberechtigt ist;
+- 2. die vertretungsberechtigten Personen unterschiedliche Auffassungen haben; oder
+- 3. die Interessen der urteilsunfähigen Person gefährdet oder nicht mehr gewahrt sind.
+
+<sup>3</sup> Sie handelt auf Antrag der Ärztin oder des Arztes oder einer anderen nahestehenden Person oder von Amtes wegen.
+
+##### Dritter Unterabschnitt: <br>Aufenthalt in Wohn- oder Pflegeeinrichtungen
+
+###### A. Betreuungsvertrag
 
 ###### Art. 382
 
-<sup>1</sup> Zur Übernahme des Amtes sind verpflichtet die Verwandten und der Ehegatte der zu bevormundenden Person sowie alle Personen, die im Vormundschaftskreis wohnen.[^art_382-1]
+<sup>1</sup> Wird eine urteilsunfähige Person für längere Dauer in einer Wohn- oder Pflegeeinrichtung betreut, so muss schriftlich in einem Betreuungsvertrag festgelegt werden, welche Leistungen die Einrichtung erbringt und welches Entgelt dafür geschuldet ist.
 
-<sup>2</sup> Die Pflicht zur Übernahme des Amtes besteht nicht, wenn der Vormund durch den Familienrat ernannt wird.
+<sup>2</sup> Bei der Festlegung der von der Einrichtung zu erbringenden Leistungen werden die Wünsche der betroffenen Person so weit wie möglich berücksichtigt.
 
-[^art_382-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+<sup>3</sup> Die Zuständigkeit für die Vertretung der urteilsunfähigen Person beim Abschluss, bei der Änderung oder bei der Aufhebung des Betreuungsvertrags richtet sich sinngemäss nach den Bestimmungen über die Vertretung bei medizinischen Massnahmen.
 
-###### V. Ablehnungsgründe
+###### B. Einschränkung der Bewegungsfreiheit
+
+###### I. Voraussetzungen
 
 ###### Art. 383
 
-Die Übernahme des Amtes können ablehnen:
+<sup>1</sup> Die Wohn- oder Pflegeeinrichtung darf die Bewegungsfreiheit der urteilsunfähigen Person nur einschränken, wenn weniger einschneidende Massnahmen nicht ausreichen oder von vornherein als ungenügend erscheinen und die Massnahme dazu dient:
 
-- 1. wer das 60. Altersjahr zurückgelegt hat;
-- 2. wer wegen körperlicher Gebrechen das Amt nur mit Mühe führen könnte;
-- 3. wer über mehr als vier Kinder die elterliche Sorge ausübt;
-- 4. wer bereits eine besonders zeitraubende oder zwei andere Vormundschaften besorgt;
-- 5. die Mitglieder des Bundesrates, der Kanzler der Eidgenossenschaft und die Mitglieder des Bundesgerichtes;
-- 6. die von den Kantonen bezeichneten Beamten und Mitglieder kantonaler Behörden.
+- 1. eine ernsthafte Gefahr für das Leben oder die körperliche Integrität der betroffenen Person oder Dritter abzuwenden; oder
+- 2. eine schwerwiegende Störung des Gemeinschaftslebens zu beseitigen.
 
-###### VI. Ausschliessungsgründe
+<sup>2</sup> Vor der Einschränkung der Bewegungsfreiheit wird der betroffenen Person erklärt, was geschieht, warum die Massnahme angeordnet wurde, wie lange diese voraussichtlich dauert und wer sich während dieser Zeit um sie kümmert. Vorbehalten bleiben Notfallsituationen.
+
+<sup>3</sup> Die Einschränkung der Bewegungsfreiheit wird so bald wie möglich wieder aufgehoben und auf jeden Fall regelmässig auf ihre Berechtigung hin überprüft.
+
+###### II. Protokollierung und Information
 
 ###### Art. 384
 
-Zu dem Amte sind nicht wählbar:
+<sup>1</sup> Über jede Massnahme zur Einschränkung der Bewegungsfreiheit wird Protokoll geführt. Dieses enthält insbesondere den Namen der anordnenden Person, den Zweck, die Art und die Dauer der Massnahme.
 
-- 1. wer selbst bevormundet ist;
-- 2. wer nicht im Besitz der bürgerlichen Ehren und Rechte[^art_384-1] steht, oder einen unehrenhaften Lebenswandel führt;
-- 3. wer Interessen hat, die in erheblicher Weise denjenigen der zu bevormundenden Person widerstreiten, oder wer mit ihr verfeindet ist;
-- 4. die Mitglieder der beteiligten vormundschaftlichen Behörden, solange andere taugliche Personen vorhanden sind.
+<sup>2</sup> Die zur Vertretung bei medizinischen Massnahmen berechtigte Person wird über die Massnahme zur Einschränkung der Bewegungsfreiheit informiert und kann das Protokoll jederzeit einsehen.
 
-[^art_384-1]: Die Einstellung in der bürgerlichen Ehrenfähigkeit infolge eines strafgerichtlichen Urteils ist abgeschafft (siehe AS 1971 777; BBl 1965 I 561 und AS 1974 55; BBl 1974 I 1457).
+<sup>3</sup> Ein Einsichtsrecht steht auch den Personen zu, welche die Wohn- oder Pflegeeinrichtung beaufsichtigen.
 
-###### B. Ordnung <br>der Wahl
-
-###### I. Ernennung <br>des Vormundes
+###### III. Einschreiten der Erwachsenenschutzbehörde
 
 ###### Art. 385
 
-<sup>1</sup> Die Vormundschaftsbehörde hat mit aller Beförderung den Vormund zu bestellen.
+<sup>1</sup> Die betroffene oder eine ihr nahestehende Person kann gegen eine Massnahme zur Einschränkung der Bewegungsfreiheit jederzeit schriftlich die Erwachsenenschutzbehörde am Sitz der Einrichtung anrufen.
 
-<sup>2</sup> Das Entmündigungsverfahren kann nötigenfalls schon eingeleitet werden, bevor der zu Bevormundende das Mündigkeitsalter erreicht hat.
+<sup>2</sup> Stellt die Erwachsenenschutzbehörde fest, dass die Massnahme nicht den gesetzlichen Vorgaben entspricht, so ändert sie die Massnahme, hebt sie auf oder ordnet eine behördliche Massnahme des Erwachsenenschutzes an. Nötigenfalls benachrichtigt sie die Aufsichtsbehörde der Einrichtung.
 
-<sup>3</sup> Wenn mündige Kinder entmündigt werden, so tritt an Stelle der Vormundschaft in der Regel die elterliche Sorge.
+<sup>3</sup> Jedes Begehren um Beurteilung durch die Erwachsenenschutzbehörde wird dieser unverzüglich weitergeleitet.
 
-###### II. Vorläufige <br>Fürsorge
+###### C. Schutz der Persönlichkeit
 
 ###### Art. 386
 
-<sup>1</sup> Wird es vor der Wahl notwendig, vormundschaftliche Geschäfte zu besorgen, so trifft die Vormundschaftsbehörde von sich aus die erforderlichen Massregeln.
+<sup>1</sup> Die Wohn- oder Pflegeeinrichtung schützt die Persönlichkeit der urteilsunfähigen Person und fördert so weit wie möglich Kontakte zu Personen ausserhalb der Einrichtung.
 
-<sup>2</sup> Sie kann insbesondere die vorläufige Entziehung der Handlungsfähigkeit aussprechen und eine Vertretung anordnen.
+<sup>2</sup> Kümmert sich niemand von ausserhalb der Einrichtung um die betroffene Person, so benachrichtigt die Wohn- oder Pflegeeinrichtung die Erwachsenenschutzbehörde.
 
-<sup>3</sup> Eine solche Massregel ist zu veröffentlichen.
+<sup>3</sup> Die freie Arztwahl ist gewährleistet, soweit nicht wichtige Gründe dagegen sprechen.
 
-###### III. Mitteilung und Veröffentlichung
+###### D. Aufsicht über Wohn- und Pflegeeinrichtungen
 
 ###### Art. 387
 
-<sup>1</sup> Dem Gewählten wird unverzüglich seine Ernennung schriftlich mitgeteilt.
+Die Kantone unterstellen Wohn- und Pflegeeinrichtungen, in denen urteilsunfähige Personen betreut werden, einer Aufsicht, soweit nicht durch bundesrechtliche Vorschriften bereits eine Aufsicht gewährleistet ist.
 
-<sup>2</sup> Zugleich wird die Wahl im Falle der Auskündung der Bevormundung in einem amtlichen Blatte des Wohnsitzes und der Heimat veröffentlicht.
+#### Elfter Titel: Die behördlichen Massnahmen
 
-###### IV. Ablehnung und Anfechtung
+##### Erster Abschnitt: Allgemeine Grundsätze
 
-###### 1. Geltendmachung
+###### A. Zweck
 
 ###### Art. 388
 
-<sup>1</sup> Der Gewählte kann binnen zehn Tagen nach Mitteilung der Wahl einen Ablehnungsgrund geltend machen.
+<sup>1</sup> Die behördlichen Massnahmen des Erwachsenenschutzes stellen das Wohl und den Schutz hilfsbedürftiger Personen sicher.
 
-<sup>2</sup> Ausserdem kann jedermann, der ein Interesse hat, die Wahl binnen zehn Tagen, nachdem er von ihr Kenntnis erhalten hat, als gesetzwidrig anfechten.
+<sup>2</sup> Sie sollen die Selbstbestimmung der betroffenen Person so weit wie möglich erhalten und fördern.
 
-<sup>3</sup> Wird von der Vormundschaftsbehörde die Ablehnung oder Anfechtung als begründet anerkannt, so trifft sie eine neue Wahl, andernfalls unterbreitet sie die Angelegenheit mit ihrem Berichte der Aufsichtsbehörde zur Entscheidung.
-
-###### 2. Vorläufige <br>Pflicht des <br>Gewählten
+###### B. Subsidiarität und Verhältnismässigkeit
 
 ###### Art. 389
 
-Der Gewählte ist trotz der Ablehnung oder Anfechtung bei seiner Verantwortlichkeit verpflichtet, die Vormundschaft zu führen, bis er des Amtes enthoben wird.
+<sup>1</sup> Die Erwachsenenschutzbehörde ordnet eine Massnahme an, wenn:
 
-###### 3. Entscheidung
+- 1. die Unterstützung der hilfsbedürftigen Person durch die Familie, andere nahestehende Personen oder private oder öffentliche Dienste nicht ausreicht oder von vornherein als ungenügend erscheint;
+- 2. bei Urteilsunfähigkeit der hilfsbedürftigen Person keine oder keine ausreichende eigene Vorsorge getroffen worden ist und die Massnahmen von Gesetzes wegen nicht genügen.
 
-###### Art. 390
+<sup>2</sup> Jede behördliche Massnahme muss erforderlich und geeignet sein.
 
-<sup>1</sup> Von der Entscheidung macht die Aufsichtsbehörde sowohl dem Gewählten als der Vormundschaftsbehörde Anzeige.
+##### Zweiter Abschnitt: Die Beistandschaften
 
-<sup>2</sup> Wird der Gewählte entlassen, so trifft die Vormundschaftsbehörde unverweilt eine neue Wahl.
-
-###### V. Übergabe <br>des Amtes
-
-###### Art. 391
-
-Ist die Wahl endgültig getroffen, so erfolgt die Übergabe des Amtes an den Vormund durch die Vormundschaftsbehörde.
-
-##### Fünfter Abschnitt: Die Beistandschaft
-
-###### A. Fälle der <br>Beistandschaft
-
-###### I. Vertretung
-
-###### Art. 392
-
-Auf Ansuchen eines Beteiligten oder von Amtes wegen ernennt die Vormundschaftsbehörde einen Beistand da, wo das Gesetz es besonders vorsieht, sowie in folgenden Fällen:
-
-- 1. wenn eine mündige Person in einer dringenden Angelegenheit infolge von Krankheit, Abwesenheit od. dgl. weder selbst zu handeln, noch einen Vertreter zu bezeichnen vermag;
-- 2. wenn der gesetzliche Vertreter einer unmündigen oder entmündigten Person in einer Angelegenheit Interessen hat, die denen des Vertretenen widersprechen;
-- 3. wenn der gesetzliche Vertreter an der Vertretung verhindert ist.
-
-###### II. Vermögensverwaltung
-
-###### 1. Kraft Gesetzes
-
-###### Art. 393
-
-Fehlt einem Vermögen die nötige Verwaltung, so hat die Vormundschaftsbehörde das Erforderliche anzuordnen und namentlich in folgenden Fällen einen Beistand zu ernennen:
-
-- 1. bei längerer Abwesenheit einer Person mit unbekanntem Aufenthalt;
-- 2. bei Unfähigkeit einer Person, die Verwaltung ihres Vermögens selbst zu besorgen oder einen Vertreter zu bestellen, falls nicht die Vormundschaft anzuordnen ist;
-- 3. bei Ungewissheit der Erbfolge und zur Wahrung der Interessen des Kindes vor der Geburt;
-- 4. …[^art_393-1]
-- 5. bei öffentlicher Sammlung von Geldern für wohltätige und andere dem öffentlichen Wohle dienende Zwecke, solange für die Verwaltung oder Verwendung nicht gesorgt ist.
-
-[^art_393-1]: Aufgehoben durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-
-###### 2. Auf eigenes <br>Begehren
-
-###### Art. 394
-
-Einer mündigen Person kann auf ihr Begehren ein Beistand gegeben werden, wenn die Voraussetzungen der Bevormundung auf eigenes Begehren vorliegen.
-
-###### III. Beschränkung der Handlungsfähigkeit
-
-###### Art. 395
-
-<sup>1</sup> Wenn für die Entmündigung einer Person kein genügender Grund vorliegt, gleichwohl aber zu ihrem Schutze eine Beschränkung der Handlungsfähigkeit als notwendig erscheint, so kann ihr ein Beirat gegeben werden, dessen Mitwirkung für folgende Fälle erforderlich ist:
-
-- 1. Prozessführung und Abschluss von Vergleichen;
-- 2. Kauf, Verkauf, Verpfändung und andere dingliche Belastung von Grundstücken;
-- 3. Kauf, Verkauf und Verpfändung von Wertpapieren;
-- 4. Bauten, die über die gewöhnlichen Verwaltungshandlungen hinausgehen;
-- 5. Gewährung und Aufnahme von Darlehen;
-- 6. Entgegennahme von Kapitalzahlungen;
-- 7. Schenkungen;
-- 8. Eingehung wechselrechtlicher Verbindlichkeiten;
-- 9. Eingehung von Bürgschaften.
-
-<sup>2</sup> Unter den gleichen Voraussetzungen kann die Verwaltung des Vermögens dem Schutzbedürftigen entzogen werden, während er über die Erträgnisse die freie Verfügung behält.
-
-###### B. Zuständigkeit
-
-###### Art. 396
-
-<sup>1</sup> Die Vertretung durch einen Beistand wird für die der Beistandschaft bedürftige Person von der Vormundschaftsbehörde ihres Wohnsitzes angeordnet.
-
-<sup>2</sup> Die Anordnung einer Vermögensverwaltung erfolgt durch die Vormundschaftsbehörde des Ortes, wo das Vermögen in seinem Hauptbestandteil verwaltet worden oder der zu vertretenden Person zugefallen ist.
-
-<sup>3</sup> Der Heimatgemeinde stehen zur Wahrung der Interessen ihrer Angehörigen die gleichen Befugnisse zu wie bei der Vormundschaft.
-
-###### C. Bestellung <br>des Beistandes
-
-###### Art. 397
-
-<sup>1</sup> Für das Verfahren gelten die gleichen Vorschriften wie bei der Bevormundung.
-
-<sup>2</sup> Die Ernennung wird nur veröffentlicht, wenn es der Vormundschaftsbehörde als zweckmässig erscheint.
-
-<sup>3</sup> Wird die Ernennung nicht veröffentlicht, so wird sie dem Betreibungsamt am jeweiligen Wohnsitz der betroffenen Person mitgeteilt, sofern dies nicht als unzweckmässig erscheint.[^art_397-1]
-
-[^art_397-1]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-
-##### Sechster Abschnitt: <br>Die fürsorgerische Freiheitsentziehung[^sechster_abschnitt_die_fürsorgerische_fr-1]
-
-[^sechster_abschnitt_die_fürsorgerische_fr-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31; BBl 1977 III 1).
+##### Erster Unterabschnitt: Allgemeine Bestimmungen
 
 ###### A. Voraussetzungen
 
-###### Art. 397*a*[^art_397a-1]
+###### Art. 390
 
-<sup>1</sup> Eine mündige oder entmündigte Person darf wegen Geisteskrankheit, Geistesschwäche, Trunksucht, anderen Suchterkrankungen oder schwerer Verwahrlosung in einer geeigneten Anstalt untergebracht oder zurückbehalten werden, wenn ihr die nötige persönliche Fürsorge nicht anders erwiesen werden kann.
+<sup>1</sup> Die Erwachsenenschutzbehörde errichtet eine Beistandschaft, wenn eine volljährige Person:
 
-<sup>2</sup> Dabei ist auch die Belastung zu berücksichtigen, welche die Person für ihre Umgebung bedeutet.
+- 1. wegen einer geistigen Behinderung, einer psychischen Störung oder eines ähnlichen in der Person liegenden Schwächezustands ihre Angelegenheiten nur teilweise oder gar nicht besorgen kann;
+- 2. wegen vorübergehender Urteilsunfähigkeit oder Abwesenheit in Angelegenheiten, die erledigt werden müssen, weder selber handeln kann noch eine zur Stellvertretung berechtigte Person bezeichnet hat.
 
-<sup>3</sup> Die betroffene Person muss entlassen werden, sobald ihr Zustand es erlaubt.
+<sup>2</sup> Die Belastung und der Schutz von Angehörigen und Dritten sind zu berücksichtigen.
 
-[^art_397a-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31; BBl 1977 III 1).
+<sup>3</sup> Die Beistandschaft wird auf Antrag der betroffenen oder einer nahestehenden Person oder von Amtes wegen errichtet.
 
-###### B. Zuständigkeit
+###### B. Aufgabenbereiche
 
-###### Art. 397*b*[^art_397b-1]
+###### Art. 391
 
-<sup>1</sup> Zuständig für den Entscheid ist eine vormundschaftliche Behörde am Wohnsitz oder, wenn Gefahr im Verzuge liegt, eine vormundschaftliche Behörde am Aufenthaltsort der betroffenen Person.
+<sup>1</sup> Die Erwachsenenschutzbehörde umschreibt die Aufgabenbereiche der Beistandschaft entsprechend den Bedürfnissen der betroffenen Person.
 
-<sup>2</sup> Für die Fälle, in denen Gefahr im Verzuge liegt oder die Person psychisch krank ist, können die Kantone diese Zuständigkeit ausserdem andern geeigneten Stellen einräumen.
+<sup>2</sup> Die Aufgabenbereiche betreffen die Personensorge, die Vermögenssorge oder den Rechtsverkehr.
 
-<sup>3</sup> Hat eine vormundschaftliche Behörde die Unterbringung oder Zurückbehaltung angeordnet, so befindet sie auch über die Entlassung; in den andern Fällen entscheidet darüber die Anstalt.
+<sup>3</sup> Ohne Zustimmung der betroffenen Person darf der Beistand oder die Beiständin nur dann deren Post öffnen oder deren Wohnräume betreten, wenn die Erwachsenenschutzbehörde die Befugnis dazu ausdrücklich erteilt hat.
 
-[^art_397b-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31; BBl 1977 III 1).
+###### C. Verzicht auf eine Beistandschaft
 
-###### C. Mitteilungspflicht
+###### Art. 392
 
-###### Art. 397*c*[^art_397c-1]
+Erscheint die Errichtung einer Beistandschaft wegen des Umfangs der Aufgaben als offensichtlich unverhältnismässig, so kann die Erwachsenenschutzbehörde:
 
-Die vormundschaftliche Behörde am Aufenthaltsort und die andern vom kantonalen Recht bezeichneten Stellen benachrichtigen die vormundschaftliche Behörde am Wohnsitz, wenn sie eine entmündigte Person in einer Anstalt unterbringen oder zurückbehalten oder wenn sie für eine mündige Person weitere vormundschaftliche Massnahmen als notwendig erachten.
+- 1. von sich aus das Erforderliche vorkehren, namentlich die Zustimmung zu einem Rechtsgeschäft erteilen;
+- 2. einer Drittperson für einzelne Aufgaben einen Auftrag erteilen; oder
+- 3. eine geeignete Person oder Stelle bezeichnen, der für bestimmte Bereiche Einblick und Auskunft zu geben sind.
 
-[^art_397c-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31; BBl 1977 III 1).
+##### Zweiter Unterabschnitt: Die Arten von Beistandschaften
 
-###### D. Gerichtliche <br>Beurteilung
+###### A. Begleitbeistandschaft
 
-###### Art. 397*d*[^art_397d-1]
+###### Art. 393
 
-<sup>1</sup> Die betroffene oder eine ihr nahe stehende Person kann gegen den Entscheid innert zehn Tagen nach der Mitteilung schriftlich das Gericht anrufen.
+<sup>1</sup> Eine Begleitbeistandschaft wird mit Zustimmung der hilfsbedürftigen Person errichtet, wenn diese für die Erledigung bestimmter Angelegenheiten begleitende Unterstützung braucht.
 
-<sup>2</sup> Dieses Recht besteht auch bei Abweisung eines Entlassungsgesuches.
+<sup>2</sup> Die Begleitbeistandschaft schränkt die Handlungsfähigkeit der betroffenen Person nicht ein.
 
-[^art_397d-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31; BBl 1977 III 1).
+###### B. Vertretungsbeistandschaft
 
-###### E. Verfahren <br>in den <br>Kantonen
+###### I. Im Allgemeinen
 
-###### I. Im <br>Allgemeinen
+###### Art. 394
 
-###### Art. 397*e*[^art_397e-1]
+<sup>1</sup> Eine Vertretungsbeistandschaft wird errichtet, wenn die hilfsbedürftige Person bestimmte Angelegenheiten nicht erledigen kann und deshalb vertreten werden muss.
 
-Das Verfahren wird durch das kantonale Recht geordnet mit folgenden Vorbehalten:
+<sup>2</sup> Die Erwachsenenschutzbehörde kann die Handlungsfähigkeit der betroffenen Person entsprechend einschränken.
 
-- 1. Bei jedem Entscheid muss die betroffene Person über die Gründe der Anordnung unterrichtet und schriftlich darauf aufmerksam gemacht werden, dass sie das Gericht anrufen kann.
-- 2. Jeder, der in eine Anstalt eintritt, muss sofort schriftlich darüber unterrichtet werden, dass er bei Zurückbehaltung oder bei Abweisung eines Entlassungsgesuches das Gericht anrufen kann.
-- 3. Ein Begehren um gerichtliche Beurteilung ist unverzüglich an das zuständige Gericht weiterzuleiten.
-- 4. Die Stelle, welche die Einweisung angeordnet hat, oder das Gericht kann dem Begehren um gerichtliche Beurteilung aufschiebende Wirkung erteilen.
-- 5. Bei psychisch Kranken darf nur unter Beizug von Sachverständigen entschieden werden; ist dies in einem gerichtlichen Verfahren bereits einmal erfolgt, so können obere Gerichte darauf verzichten.
+<sup>3</sup> Auch wenn die Handlungsfähigkeit nicht eingeschränkt ist, muss die betroffene Person sich die Handlungen des Beistands oder der Beiständin anrechnen oder gefallen lassen.
 
-[^art_397e-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31; BBl 1977 III 1).
+###### II. Vermögensverwaltung
 
-###### II. Vor Gericht
+###### Art. 395
 
-###### Art. 397*f*[^art_397f-1]
+<sup>1</sup> Errichtet die Erwachsenenschutzbehörde eine Vertretungsbeistandschaft für die Vermögensverwaltung, so bestimmt sie die Vermögenswerte, die vom Beistand oder von der Beiständin verwaltet werden sollen. Sie kann Teile des Einkommens oder das gesamte Einkommen, Teile des Vermögens oder das gesamte Vermögen oder das gesamte Einkommen und Vermögen unter die Verwaltung stellen.
 
-<sup>1</sup> Das Gericht entscheidet in einem einfachen und raschen Verfahren.
+<sup>2</sup> Die Verwaltungsbefugnisse umfassen auch die Ersparnisse aus dem verwalteten Einkommen oder die Erträge des verwalteten Vermögens, wenn die Erwachsenenschutzbehörde nichts anderes verfügt.
 
-<sup>2</sup> Es bestellt der betroffenen Person wenn nötig einen Rechtsbeistand.
+<sup>3</sup> Ohne die Handlungsfähigkeit der betroffenen Person einzuschränken, kann ihr die Erwachsenenschutzbehörde den Zugriff auf einzelne Vermögenswerte entziehen.
 
-<sup>3</sup> Das Gericht erster Instanz muss diese Person mündlich einvernehmen.
+<sup>4</sup> Untersagt die Erwachsenenschutzbehörde der betroffenen Person, über ein Grundstück zu verfügen, so lässt sie dies im Grundbuch anmerken.
 
-[^art_397f-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31; BBl 1977 III 1).
+###### C. Mitwirkungsbeistandschaft
 
-#### Elfter Titel: Die Führung der Vormundschaft
+###### Art. 396
 
-##### Erster Abschnitt: Das Amt des Vormundes
+<sup>1</sup> Eine Mitwirkungsbeistandschaft wird errichtet, wenn bestimmte Handlungen der hilfsbedürftigen Person zu deren Schutz der Zustimmung des Beistands oder der Beiständin bedürfen.
 
-###### A. Übernahme <br>des Amtes
+<sup>2</sup> Die Handlungsfähigkeit der betroffenen Person wird von Gesetzes wegen entsprechend eingeschränkt.
 
-###### I. Inventaraufnahme
+###### D. Kombination von Beistandschaften
+
+###### Art. 397
+
+Die Begleit-, die Vertretungs- und die Mitwirkungsbeistandschaft können miteinander kombiniert werden
+
+###### E. Umfassende Beistandschaft
 
 ###### Art. 398
 
-<sup>1</sup> Bei Übernahme der Vormundschaft ist über das zu verwaltende Vermögen durch den Vormund und einen Vertreter der Vormundschaftsbehörde ein Inventar aufzunehmen.
+<sup>1</sup> Eine umfassende Beistandschaft wird errichtet, wenn eine Person, namentlich wegen dauernder Urteilsunfähigkeit, besonders hilfsbedürftig ist.
 
-<sup>2</sup> Ist der Bevormundete urteilsfähig, so wird er, soweit tunlich, zur Inventaraufnahme zugezogen.
+<sup>2</sup> Sie bezieht sich auf alle Angelegenheiten der Personensorge, der Vermögenssorge und des Rechtsverkehrs.
 
-<sup>3</sup> Wo die Umstände es rechtfertigen, kann die Aufsichtsbehörde auf Antrag des Vormundes und der Vormundschaftsbehörde die Aufnahme eines öffentlichen Inventars anordnen, das für die Gläubiger die gleiche Wirkung hat wie das öffentliche Inventar des Erbrechts.
+<sup>3</sup> Die Handlungsfähigkeit der betroffenen Person entfällt von Gesetzes wegen.
 
-###### II. Verwahrung von Wertsachen
+##### Dritter Unterabschnitt: Ende der Beistandschaft
 
 ###### Art. 399
 
-Wertschriften, Kostbarkeiten, wichtige Dokumente u. dgl. sind, soweit es die Verwaltung des Mündelvermögens gestattet, unter Aufsicht der Vormundschaftsbehörde an sicherem Orte aufzubewahren.
+<sup>1</sup> Die Beistandschaft endet von Gesetzes wegen mit dem Tod der betroffenen Person.
 
-###### III. Veräusserung von <br>beweglichen <br>Sachen
+<sup>2</sup> Die Erwachsenenschutzbehörde hebt eine Beistandschaft auf Antrag der betroffenen oder einer nahestehenden Person oder von Amtes wegen auf, sobald für die Fortdauer kein Grund mehr besteht.
+
+##### Vierter Unterabschnitt: Der Beistand oder die Beiständin
+
+###### A. Ernennung
+
+###### I. Allgemeine Voraussetzungen
 
 ###### Art. 400
 
-<sup>1</sup> Andere bewegliche Gegenstände sind, soweit es die Interessen des Bevormundeten erheischen, nach Weisung der Vormundschaftsbehörde öffentlich zu versteigern oder aus freier Hand zu veräussern.
+<sup>1</sup> Die Erwachsenenschutzbehörde ernennt als Beistand oder Beiständin eine natürliche Person, die für die vorgesehenen Aufgaben persönlich und fachlich geeignet ist, die dafür erforderliche Zeit einsetzen kann und die Aufgaben selber wahrnimmt. Bei besonderen Umständen können mehrere Personen ernannt werden.
 
-<sup>2</sup> Gegenstände, die für die Familie oder den Bevormundeten persönlich einen besondern Wert haben, sollen wenn immer möglich nicht veräussert werden.
+<sup>2</sup> Die ernannte Person ist verpflichtet, die Beistandschaft zu übernehmen, wenn nicht wichtige Gründe dagegen sprechen.
 
-###### IV. Anlage <br>von Barschaft
+<sup>3</sup> Die Erwachsenenschutzbehörde sorgt dafür, dass der Beistand oder die Beiständin die erforderliche Instruktion, Beratung und Unterstützung erhält.
 
-###### 1. Pflicht <br>zur Anlage
+###### II. Wünsche der betroffenen Person oder ihr nahestehender Personen
 
 ###### Art. 401
 
-<sup>1</sup> Bares Geld hat der Vormund, soweit er dessen nicht für den Bevormundeten bedarf, beförderlich in einer von der Vormundschaftsbehörde oder durch kantonale Verordnung hiefür bezeichneten Kasse oder in Werttiteln, die von der Vormundschaftsbehörde nach Prüfung ihrer Sicherheit genehmigt werden, zinstragend anzulegen.
+<sup>1</sup> Schlägt die betroffene Person eine Vertrauensperson als Beistand oder Beiständin vor, so entspricht die Erwachsenenschutzbehörde ihrem Wunsch, wenn die vorgeschlagene Person für die Beistandschaft geeignet und zu deren Übernahme bereit ist.
 
-<sup>2</sup> Unterlässt der Vormund diese Anlage länger als einen Monat, so wird er selbst zinspflichtig.
+<sup>2</sup> Sie berücksichtigt, soweit tunlich, Wünsche der Angehörigen oder anderer nahestehender Personen.
 
-###### 2. Umwandlung von Kapitalanlagen
+<sup>3</sup> Lehnt die betroffene Person eine bestimmte Person als Beistand oder Beiständin ab, so entspricht die Erwachsenenschutzbehörde, soweit tunlich, diesem Wunsch.
+
+###### III. Übertragung des Amtes auf mehrere Personen
 
 ###### Art. 402
 
-<sup>1</sup> Kapitalanlagen, die nicht genügende Sicherheit bieten, sind durch sichere Anlagen zu ersetzen.
+<sup>1</sup> Überträgt die Erwachsenenschutzbehörde eine Beistandschaft mehreren Personen, so legt sie fest, ob das Amt gemeinsam ausgeübt wird oder wer für welche Aufgaben zuständig ist.
 
-<sup>2</sup> Die Umwandlung soll aber nicht zur Unzeit, sondern unter Wahrung der Interessen des Bevormundeten vorgenommen werden.
+<sup>2</sup> Die gemeinsame Führung einer Beistandschaft wird mehreren Personen nur mit ihrem Einverständnis übertragen.
 
-###### V. Geschäft <br>und Gewerbe
+###### B. Verhinderung und Interessenkollision
 
 ###### Art. 403
 
-Findet sich in dem Vermögen ein Geschäft, ein Gewerbe od. dgl., so hat die Vormundschaftsbehörde die nötigen Weisungen zur Liquidation oder zur Weiterführung zu erteilen.
+<sup>1</sup> Ist der Beistand oder die Beiständin am Handeln verhindert oder widersprechen die Interessen des Beistands oder der Beiständin in einer Angelegenheit denjenigen der betroffenen Person, so ernennt die Erwachsenenschutzbehörde einen Ersatzbeistand oder eine Ersatzbeiständin oder regelt diese Angelegenheit selber.
 
-###### VI. Grundstücke
+<sup>2</sup> Bei Interessenkollision entfallen von Gesetzes wegen die Befugnisse des Beistands oder der Beiständin in der entsprechenden Angelegenheit.
+
+###### C. Entschädigung und Spesen
 
 ###### Art. 404
 
-<sup>1</sup> Die Veräusserung von Grundstücken erfolgt nach Weisung der Vormundschaftsbehörde und ist nur in den Fällen zu gestatten, wo die Interessen des Bevormundeten es erfordern.
+<sup>1</sup> Der Beistand oder die Beiständin hat Anspruch auf eine angemessene Entschädigung und auf Ersatz der notwendigen Spesen aus dem Vermögen der betroffenen Person. Bei einem Berufsbeistand oder einer Berufsbeiständin fallen die Entschädigung und der Spesenersatz an den Arbeitgeber.
 
-<sup>2</sup> Die Veräusserung erfolgt durch öffentliche Versteigerung, unter Vorbehalt der Genehmigung des Zuschlags durch die Vormundschaftsbehörde, die beförderlich darüber zu entscheiden hat.
+<sup>2</sup> Die Erwachsenenschutzbehörde legt die Höhe der Entschädigung fest. Sie berücksichtigt dabei insbesondere den Umfang und die Komplexität der dem Beistand oder der Beiständin übertragenen Aufgaben.
 
-<sup>3</sup> Ausnahmsweise kann mit Genehmigung der Aufsichtsbehörde der Verkauf aus freier Hand stattfinden.
+<sup>3</sup> Die Kantone erlassen Ausführungsbestimmungen und regeln die Entschädigung und den Spesenersatz, wenn diese nicht aus dem Vermögen der betroffenen Person bezahlt werden können.
 
-###### B. Fürsorge <br>und Vertretung
+##### Fünfter Unterabschnitt: Die Führung der Beistandschaft
 
-###### I. Fürsorge <br>für die Person
-
-###### 1. Bei Unmündigkeit
-
-###### a. Im <br>Allgemeinen
+###### A. Übernahme des Amtes
 
 ###### Art. 405
 
-<sup>1</sup> Ist der Bevormundete unmündig, so hat der Vormund die Pflicht, für dessen Unterhalt und Erziehung das Angemessene anzuordnen.
+<sup>1</sup> Der Beistand oder die Beiständin verschafft sich die zur Erfüllung der Aufgaben nötigen Kenntnisse und nimmt persönlich mit der betroffenen Person Kontakt auf.
 
-<sup>2</sup> Zu diesem Zwecke stehen ihm die gleichen Rechte zu wie den Eltern, unter Vorbehalt der Mitwirkung der vormundschaftlichen Behörden.
+<sup>2</sup> Umfasst die Beistandschaft die Vermögensverwaltung, so nimmt der Beistand oder die Beiständin in Zusammenarbeit mit der Erwachsenenschutzbehörde unverzüglich ein Inventar der zu verwaltenden Vermögenswerte auf.
 
-###### b. Bei fürsorgerischer Freiheitsentziehung
+<sup>3</sup> Wenn die Umstände es rechtfertigen, kann die Erwachsenenschutzbehörde die Aufnahme eines öffentlichen Inventars anordnen. Dieses hat für die Gläubiger die gleiche Wirkung wie das öffentliche Inventar des Erbrechts.
 
-###### Art. 405*a*[^art_405a-1]
+<sup>4</sup> Dritte sind verpflichtet, alle für die Aufnahme des Inventars erforderlichen Auskünfte zu erteilen.
 
-<sup>1</sup> Über die Unterbringung des Unmündigen in einer Anstalt entscheidet auf Antrag des Vormundes die Vormundschaftsbehörde oder, wenn Gefahr im Verzuge liegt, auch der Vormund.
+###### B. Verhältnis <br>zur betroffenen Person
 
-<sup>2</sup> Im übrigen gelten die Vorschriften über die Zuständigkeit, die gerichtliche Beurteilung und das Verfahren bei fürsorgerischer Freiheitsentziehung gegenüber mündigen oder entmündigten Personen sinngemäss.
+###### Art. 406
 
-<sup>3</sup> Hat das Kind das 16. Altersjahr noch nicht zurückgelegt, so kann es nicht selber gerichtliche Beurteilung verlangen.
+<sup>1</sup> Der Beistand oder die Beiständin erfüllt die Aufgaben im Interesse der betroffenen Person, nimmt, soweit tunlich, auf deren Meinung Rücksicht und achtet deren Willen, das Leben entsprechend ihren Fähigkeiten nach eigenen Wünschen und Vorstellungen zu gestalten.
 
-[^art_405a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31; BBl 1977 III 1).
+<sup>2</sup> Der Beistand oder die Beiständin strebt danach, ein Vertrauensverhältnis mit der betroffenen Person aufzubauen und den Schwächezustand zu lindern oder eine Verschlimmerung zu verhüten.
 
-###### 2. Bei <br>Entmündigung
-
-###### Art. 406[^art_406-1]
-
-<sup>1</sup> Steht der Bevormundete im Mündigkeitsalter, so erstreckt sich die Fürsorge auf den Schutz und Beistand in allen persönlichen Angelegenheiten.
-
-<sup>2</sup> Liegt Gefahr im Verzuge, so kann der Vormund nach den Bestimmungen über die fürsorgerische Freiheitsentziehung die Unterbringung oder Zurückbehaltung in einer Anstalt anordnen.
-
-[^art_406-1]: Fassung gemäss Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31; BBl 1977 III 1).
-
-###### II. Vertretung
-
-###### 1. Im <br>Allgemeinen
+###### C. Eigenes Handeln der betroffenen Person
 
 ###### Art. 407
 
-Der Vormund vertritt den Bevormundeten in allen rechtlichen Angelegenheiten, unter Vorbehalt der Mitwirkung der vormundschaftlichen Behörden.
+Die urteilsfähige betroffene Person kann, auch wenn ihr die Handlungsfähigkeit entzogen worden ist, im Rahmen des Personenrechts durch eigenes Handeln Rechte und Pflichten begründen und höchstpersönliche Rechte ausüben.
 
-###### 2. Verbotene <br>Geschäfte
+###### D. Vermögensverwaltung
+
+###### I. Aufgaben
 
 ###### Art. 408
 
-Zu Lasten des Bevormundeten dürfen keine Bürgschaften eingegangen, keine erheblichen Schenkungen vorgenommen und keine Stiftungen errichtet werden.
+<sup>1</sup> Der Beistand oder die Beiständin verwaltet die Vermögenswerte sorgfältig und nimmt alle Rechtsgeschäfte vor, die mit der Verwaltung zusammenhängen.
 
-###### 3. Mitwirkung <br>des Bevormundeten
+<sup>2</sup> Insbesondere kann der Beistand oder die Beiständin:
+
+- 1. mit befreiender Wirkung die von Dritten geschuldete Leistung für die betroffene Person entgegennehmen;
+- 2. soweit angezeigt Schulden bezahlen;
+- 3. die betroffene Person nötigenfalls für die laufenden Bedürfnisse vertreten.
+
+<sup>3</sup> Der Bundesrat erlässt Bestimmungen über die Anlage und die Aufbewahrung des Vermögens.
+
+###### II. Beträge zur freien Verfügung
 
 ###### Art. 409
 
-<sup>1</sup> Ist der Bevormundete urteilsfähig und wenigstens 16 Jahre alt, so hat ihn der Vormund bei wichtigen Angelegenheiten, soweit tunlich, vor der Entscheidung um seine Ansicht zu befragen.
+Der Beistand oder die Beiständin stellt der betroffenen Person aus deren Vermögen angemessene Beträge zur freien Verfügung.
 
-<sup>2</sup> Die Zustimmung des Bevormundeten befreit den Vormund nicht von seiner Verantwortlichkeit.
-
-###### 4. Eigenes <br>Handeln
-
-###### a. Zustimmung <br>des Vormundes
+###### III. Rechnung
 
 ###### Art. 410
 
-<sup>1</sup> Ist der Bevormundete urteilsfähig, so kann er Verpflichtungen eingehen oder Rechte aufgeben, sobald der Vormund ausdrücklich oder stillschweigend zum voraus seine Zustimmung gegeben hat oder nachträglich das Geschäft genehmigt.
+<sup>1</sup> Der Beistand oder die Beiständin führt Rechnung und legt sie der Erwachsenenschutzbehörde in den von ihr angesetzten Zeitabständen, mindestens aber alle zwei Jahre, zur Genehmigung vor.
 
-<sup>2</sup> Der andere Teil wird frei, wenn die Genehmigung nicht innerhalb einer angemessenen Frist erfolgt, die er selber ansetzt oder durch das Gericht ansetzen lässt.
+<sup>2</sup> Der Beistand oder die Beiständin erläutert der betroffenen Person die Rechnung und gibt ihr auf Verlangen eine Kopie.
 
-###### b. Mangel der <br>Zustimmung
+###### E. Berichterstattung
 
 ###### Art. 411
 
-<sup>1</sup> Erfolgt die Genehmigung des Vormundes nicht, so kann jeder Teil die vollzogenen Leistungen zurückfordern, der Bevormundete haftet jedoch nur insoweit, als die Leistung in seinem Nutzen verwendet wurde, oder als er zur Zeit der Rückforderung noch bereichert ist oder sich böswillig der Bereicherung entäussert hat.
+<sup>1</sup> Der Beistand oder die Beiständin erstattet der Erwachsenenschutzbehörde so oft wie nötig, mindestens aber alle zwei Jahre, einen Bericht über die Lage der betroffenen Person und die Ausübung der Beistandschaft.
 
-<sup>2</sup> Hat der Bevormundete den andern Teil zu der irrtümlichen Annahme seiner Handlungsfähigkeit verleitet, so ist er ihm für den verursachten Schaden verantwortlich.
+<sup>2</sup> Der Beistand oder die Beiständin zieht bei der Erstellung des Berichts die betroffene Person, soweit tunlich, bei und gibt ihr auf Verlangen eine Kopie.
 
-###### 5. Beruf oder <br>Gewerbe
+###### F. Besondere Geschäfte
 
 ###### Art. 412
 
-Der Bevormundete, dem die Vormundschaftsbehörde den selbständigen Betrieb eines Berufes oder Gewerbes ausdrücklich oder stillschweigend gestattet, kann alle Geschäfte vornehmen, die zu dem regelmässigen Betriebe gehören, und haftet hieraus mit seinem ganzen Vermögen.
+<sup>1</sup> Der Beistand oder die Beiständin darf in Vertretung der betroffenen Person keine Bürgschaften eingehen, keine Stiftungen errichten und keine Schenkungen vornehmen, mit Ausnahme der üblichen Gelegenheitsgeschenke.
 
-###### C. Vermögensverwaltung
+<sup>2</sup> Vermögenswerte, die für die betroffene Person oder für ihre Familie einen besonderen Wert haben, werden wenn immer möglich nicht veräussert.
 
-###### I. Pflicht zur <br>Verwaltung <br>und Rechnungsführung
+###### G. Sorgfalts- und Verschwiegenheitspflicht
 
 ###### Art. 413
 
-<sup>1</sup> Der Vormund hat das Vermögen des Bevormundeten sorgfältig zu verwalten.
+<sup>1</sup> Der Beistand oder die Beiständin hat bei der Erfüllung der Aufgaben die gleiche Sorgfaltspflicht wie eine beauftragte Person nach den Bestimmungen des Obligationenrechts[^art_413-1].
 
-<sup>2</sup> Er hat über die Verwaltung Rechnung zu führen und diese der Vormundschaftsbehörde in den von ihr angesetzten Perioden, mindestens aber alle zwei Jahre, zur Prüfung vorzulegen.
+<sup>2</sup> Der Beistand oder die Beiständin ist zur Verschwiegenheit verpflichtet, soweit nicht überwiegende Interessen entgegenstehen.
 
-<sup>3</sup> Ist der Bevormundete urteilsfähig und wenigstens 16 Jahre alt, so soll er, soweit tunlich, zur Rechnungsablegung zugezogen werden.
+<sup>3</sup> Dritte sind über die Beistandschaft zu orientieren, soweit dies zur gehörigen Erfüllung der Aufgaben des Beistands oder der Beiständin erforderlich ist.
 
-###### II. Freies <br>Vermögen
+[^art_413-1]: SR 220
+
+###### H. Änderung der Verhältnisse
 
 ###### Art. 414
 
-Was einem Bevormundeten zur freien Verwendung zugewiesen wird, oder was er mit Einwilligung des Vormundes durch eigene Arbeit erwirbt, kann er frei verwalten.
+Der Beistand oder die Beiständin informiert die Erwachsenenschutzbehörde unverzüglich über Umstände, die eine Änderung der Massnahme erfordern oder eine Aufhebung der Beistandschaft ermöglichen.
 
-###### D. Amtsdauer
+##### Sechster Unterabschnitt: <br>Die Mitwirkung der Erwachsenenschutzbehörde
+
+###### A. Prüfung der Rechnung und des Berichts
 
 ###### Art. 415
 
-<sup>1</sup> Die Vormundschaft wird in der Regel auf zwei Jahre übertragen.
+<sup>1</sup> Die Erwachsenenschutzbehörde prüft die Rechnung und erteilt oder verweigert die Genehmigung; wenn nötig, verlangt sie eine Berichtigung.
 
-<sup>2</sup> Nach Ablauf der Amtsdauer kann der Vormund je auf weitere zwei Jahre mit einfacher Bestätigung im Amte bleiben.
+<sup>2</sup> Sie prüft den Bericht und verlangt, wenn nötig, dessen Ergänzung.
 
-<sup>3</sup> Nach Ablauf von vier Jahren ist er befugt, die Weiterführung der Vormundschaft abzulehnen.
+<sup>3</sup> Sie trifft nötigenfalls Massnahmen, die zur Wahrung der Interessen der betroffenen Person angezeigt sind.
 
-###### E. Entschädigung des <br>Vormundes
+###### B. Zustimmungsbedürftige Geschäfte
+
+###### I. Von Gesetzes wegen
 
 ###### Art. 416
 
-Der Vormund hat Anspruch auf eine Entschädigung, die aus dem Vermögen des Bevormundeten entrichtet und von der Vormundschaftsbehörde für jede Rechnungsperiode nach der Mühe, die die Verwaltung verursacht, und nach dem Ertrage des Vermögens festgesetzt wird.
+<sup>1</sup> Für folgende Geschäfte, die der Beistand oder die Beiständin in Vertretung der betroffenen Person vornimmt, ist die Zustimmung der Erwachsenenschutzbehörde erforderlich:
 
-##### Zweiter Abschnitt: Das Amt des Beistandes
+- 1. Liquidation des Haushalts, Kündigung des Vertrags über Räumlichkeiten, in denen die betroffene Person wohnt;
+- 2. Dauerverträge über die Unterbringung der betroffenen Person;
+- 3. Annahme oder Ausschlagung einer Erbschaft, wenn dafür eine ausdrückliche Erklärung erforderlich ist, sowie Erbverträge und Erbteilungsverträge;
+- 4. Erwerb, Veräusserung, Verpfändung und andere dingliche Belastung von Grundstücken sowie Erstellen von Bauten, das über ordentliche Verwaltungshandlungen hinausgeht;
+- 5. Erwerb, Veräusserung und Verpfändung anderer Vermögenswerte sowie Errichtung einer Nutzniessung daran, wenn diese Geschäfte nicht unter die Führung der ordentlichen Verwaltung und Bewirtschaftung fallen;
+- 6. Aufnahme und Gewährung von erheblichen Darlehen, Eingehung von wechselrechtlichen Verbindlichkeiten;
+- 7. Leibrenten- und Verpfründungsverträge sowie Lebensversicherungen, soweit diese nicht im Rahmen der beruflichen Vorsorge mit einem Arbeitsvertrag zusammenhängen;
+- 8. Übernahme oder Liquidation eines Geschäfts, Eintritt in eine Gesellschaft mit persönlicher Haftung oder erheblicher Kapitalbeteiligung;
+- 9. Erklärung der Zahlungsunfähigkeit, Prozessführung, Abschluss eines Vergleichs, eines Schiedsvertrags oder eines Nachlassvertrags, unter Vorbehalt vorläufiger Massnahmen des Beistands oder der Beiständin in dringenden Fällen.
 
-###### A. Stellung <br>des Beistandes
+<sup>2</sup> Die Zustimmung der Erwachsenenschutzbehörde ist nicht erforderlich, wenn die urteilsfähige betroffene Person ihr Einverständnis erteilt und ihre Handlungsfähigkeit durch die Beistandschaft nicht eingeschränkt ist.
+
+<sup>3</sup> Immer der Zustimmung der Erwachsenenschutzbehörde bedürfen Verträge zwischen dem Beistand oder der Beiständin und der betroffenen Person, ausser diese erteilt einen unentgeltlichen Auftrag.
+
+###### II. Auf Anordnung
 
 ###### Art. 417
 
-<sup>1</sup> Die Beistandschaft hat unter Vorbehalt der Bestimmungen über die Mitwirkung eines Beirates auf die Handlungsfähigkeit der verbeiständeten Person keinen Einfluss.
+Die Erwachsenenschutzbehörde kann aus wichtigen Gründen anordnen, dass ihr weitere Geschäfte zur Zustimmung unterbreitet werden.
 
-<sup>2</sup> Die Amtsdauer und die Entschädigung werden von der Vormundschaftsbehörde festgestellt.
-
-###### B. Inhalt der Beistandschaft
-
-###### I. Für ein <br>einzelnes Geschäft
+###### III. Fehlen der Zustimmung
 
 ###### Art. 418
 
-Wird dem Beistand die Besorgung einer einzelnen Angelegenheit übertragen, so hat er die Anweisungen der Vormundschaftsbehörde genau zu beobachten.
+Ist ein Geschäft ohne die erforderliche Zustimmung der Erwachsenenschutzbehörde abgeschlossen worden, so hat es für die betroffene Person nur die Wirkung, die nach der Bestimmung des Personenrechts über das Fehlen der Zustimmung des gesetzlichen Vertreters vorgesehen ist.
 
-###### II. Für Vermögensverwaltung
+##### Siebter Unterabschnitt: <br>Einschreiten der Erwachsenenschutzbehörde
 
 ###### Art. 419
 
-<sup>1</sup> Wird dem Beistand die Verwaltung oder Überwachung eines Vermögens übertragen, so hat er sich auf die Verwaltung und die Fürsorge für die Erhaltung des Vermögens zu beschränken.
+Gegen Handlungen oder Unterlassungen des Beistands oder der Beiständin sowie einer Drittperson oder Stelle, der die Erwachsenenschutzbehörde einen Auftrag erteilt hat, kann die betroffene oder eine ihr nahestehende Person und jede Person, die ein rechtlich geschütztes Interesse hat, die Erwachsenenschutzbehörde anrufen.
 
-<sup>2</sup> Verfügungen, die darüber hinausgehen, darf er nur auf Grund besonderer Ermächtigung vornehmen, die ihm der Vertretene selbst oder, wenn dieser hiezu nicht fähig ist, die Vormundschaftsbehörde erteilt.
-
-##### Dritter Abschnitt: <br>Die Mitwirkung der vormundschaftlichen Behörden
-
-###### A. Beschwerden
+##### Achter Unterabschnitt: <br>Besondere Bestimmungen für Angehörige
 
 ###### Art. 420
 
-<sup>1</sup> Gegen die Handlungen des Vormundes kann der Bevormundete, der urteilsfähig ist, sowie jedermann, der ein Interesse hat, bei der Vormundschaftsbehörde Beschwerde führen.
+Werden der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner, die Eltern, ein Nachkomme, ein Geschwister, die faktische Lebenspartnerin oder der faktische Lebenspartner der betroffenen Person als Beistand oder Beiständin eingesetzt, so kann die Erwachsenenschutzbehörde sie von der Inventarpflicht, der Pflicht zur periodischen Berichterstattung und Rechnungsablage und der Pflicht, für bestimmte Geschäfte die Zustimmung einzuholen, ganz oder teilweise entbinden, wenn die Umstände es rechtfertigen.
 
-<sup>2</sup> Gegen die Beschlüsse der Vormundschaftsbehörde kann binnen zehn Tagen nach deren Mitteilung bei der Aufsichtsbehörde Beschwerde geführt werden.
+##### Neunter Unterabschnitt: <br>Das Ende des Amtes des Beistands oder der Beiständin
 
-###### B. Zustimmung
-
-###### I. Der Vormundschaftsbehörde
+###### A. Von Gesetzes wegen
 
 ###### Art. 421
 
-Die Zustimmung der Vormundschaftsbehörde wird für folgende Fälle gefordert:
+Das Amt des Beistands oder der Beiständin endet von Gesetzes wegen:
 
-- 1. Kauf, Verkauf, Verpfändung und andere dingliche Belastung von Grundstücken;
-- 2. Kauf, Verkauf und Verpfändung anderer Vermögenswerte, sobald diese Geschäfte nicht unter die Führung der gewöhnlichen Verwaltung und Bewirtschaftung fallen;
-- 3. Bauten, die über die gewöhnlichen Verwaltungshandlungen hinausgehen;
-- 4. Gewährung und Aufnahme von Darlehen;
-- 5. Eingehung wechselrechtlicher Verbindlichkeiten;
-- 6. Pachtverträge, sobald sie auf ein Jahr oder länger, und Mietverträge über Räumlichkeiten, sobald sie auf wenigstens drei Jahre abgeschlossen werden;
-- 7. Ermächtigung des Bevormundeten zum selbständigen Betrieb eines Berufes oder Gewerbes;
-- 8. Prozessführung, Abschluss eines Vergleichs, eines Schiedsvertrages oder eines Nachlassvertrages, unter Vorbehalt der vorläufigen Verfügungen des Vormundes in dringenden Fällen;
-- 9. Eheverträge und Erbteilungsverträge;
-- 10. Erklärung der Zahlungsunfähigkeit;
-- 11. Versicherungsverträge auf das Leben des Bevormundeten;
-- 12. Verträge über die berufliche Ausbildung des Bevormundeten;
-- 13. …[^art_421-1]
-- 14. Verlegung des Wohnsitzes des Bevormundeten.
+- 1. mit Ablauf einer von der Erwachsenenschutzbehörde festgelegten Amtsdauer, sofern keine Bestätigung im Amt erfolgt;
+- 2. mit dem Ende der Beistandschaft;
+- 3. mit dem Ende des Arbeitsverhältnisses als Berufsbeistand oder Berufsbeiständin;
+- 4. im Zeitpunkt, in dem der Beistand oder die Beiständin verbeiständet oder urteilsunfähig wird oder stirbt.
 
-[^art_421-1]: Aufgehoben durch Ziff. II des BG vom 6. Okt. 1978 (AS 1980 31; BBl 1977 III 1).
+###### B. Entlassung
 
-###### II. Der Aufsichtsbehörde
+###### I. Auf Begehren des Beistands oder der Beiständin
 
 ###### Art. 422
 
-Die Zustimmung der Aufsichtsbehörde wird, nachdem die Beschlussfassung der Vormundschaftsbehörde vorausgegangen ist, für folgende Fälle gefordert:
+<sup>1</sup> Der Beistand oder die Beiständin hat frühestens nach vier Jahren Amtsdauer Anspruch auf Entlassung.
 
-- 1. [^art_422-1] Adoption eines Bevormundeten oder durch einen Bevormundeten;
-- 2. Erwerb eines Bürgerrechts oder Verzicht auf ein solches;
-- 3. Übernahme oder Liquidation eines Geschäftes, Eintritt in eine Gesellschaft mit persönlicher Haftung oder erheblicher Kapitalbeteiligung;
-- 4. Leibgedings-, Leibrenten- und Verpfründungsverträge;
-- 5. Annahme oder Ausschlagung einer Erbschaft und Abschluss eines Erbvertrages;
-- 6. …[^art_422-2]
-- 7. Verträge zwischen Mündel und Vormund.
+<sup>2</sup> Vorher kann der Beistand oder die Beiständin die Entlassung aus wichtigen Gründen verlangen.
 
-[^art_422-1]: Fassung gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^art_422-2]: Aufgehoben durch Ziff. I 4 des BG vom 26. Juni 1998 (AS 1999 1118; BBl 1996 I 1).
-
-###### C. Prüfung <br>von Berichten <br>und Rechnungen
+###### II. Übrige Fälle
 
 ###### Art. 423
 
-<sup>1</sup> Die Vormundschaftsbehörde prüft die periodischen Berichte und Rechnungen des Vormundes und verlangt, wo es ihr notwendig erscheint, deren Ergänzung und Berichtigung.
+<sup>1</sup> Die Erwachsenenschutzbehörde entlässt den Beistand oder die Beiständin, wenn:
 
-<sup>2</sup> Sie erteilt oder verweigert die Genehmigung der Berichte und Rechnungen und trifft nötigenfalls die für die Wahrung der Interessen des Mündels angezeigten Massregeln.
+- 1. die Eignung für die Aufgaben nicht mehr besteht;
+- 2. ein anderer wichtiger Grund für die Entlassung vorliegt.
 
-<sup>3</sup> Die Kantone können der Aufsichtsbehörde eine Nachprüfung und die Genehmigung übertragen.
+<sup>2</sup> Die Entlassung kann von der betroffenen oder einer ihr nahestehenden Person beantragt werden.
 
-###### D. Bedeutung <br>der Zustimmung
+###### C. Weiterführung der Geschäfte
 
 ###### Art. 424
 
-Ist ein Geschäft ohne die vom Gesetze verlangte Zustimmung der zuständigen vormundschaftlichen Behörde für den Bevormundeten abgeschlossen worden, so hat es für ihn nur die Wirkung eines ohne Zustimmung seines Vertreters von ihm selbst abgeschlossenen Geschäftes.
+Der Beistand oder die Beiständin ist verpflichtet, nicht aufschiebbare Geschäfte weiterzuführen, bis der Nachfolger oder die Nachfolgerin das Amt übernimmt, sofern die Erwachsenenschutzbehörde nichts anderes anordnet. Diese Bestimmung gilt nicht für den Berufsbeistand oder die Berufsbeiständin.
 
-###### E. Kantonale <br>Verordnungen
+###### D. Schlussbericht und Schlussrechnung
 
 ###### Art. 425
 
-<sup>1</sup> Die Kantone haben die Mitwirkung der Behörden auf dem Wege der Verordnung näher zu regeln.
+<sup>1</sup> Endet das Amt, so erstattet der Beistand oder die Beiständin der Erwachsenenschutzbehörde den Schlussbericht und reicht gegebenenfalls die Schlussrechnung ein. Die Erwachsenenschutzbehörde kann den Berufsbeistand oder die Berufsbeiständin von dieser Pflicht entbinden, wenn das Arbeitsverhältnis endet.
 
-<sup>2</sup> Sie haben namentlich Bestimmungen aufzustellen über die Anlage und Verwahrung des Mündelvermögens sowie die Art der Rechnungsführung und Rechnungsstellung und der Berichterstattung.
+<sup>2</sup> Die Erwachsenenschutzbehörde prüft und genehmigt den Schlussbericht und die Schlussrechnung auf die gleiche Weise wie die periodischen Berichte und Rechnungen.
 
-<sup>3</sup> Diese Erlasse bedürfen zu ihrer Gültigkeit der Genehmigung des Bundes[^art_425-1].
+<sup>3</sup> Sie stellt den Schlussbericht und die Schlussrechnung der betroffenen Person oder deren Erben und gegebenenfalls der neuen Beiständin oder dem neuen Beistand zu und weist diese Personen gleichzeitig auf die Bestimmungen über die Verantwortlichkeit hin.
 
-[^art_425-1]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333). Diese Änderung ist im ganzen Erlass berücksichtigt.
+<sup>4</sup> Sie teilt ihnen zudem mit, ob sie den Beistand oder die Beiständin entlastet oder die Genehmigung des Schlussberichts oder der Schlussrechnung verweigert hat.
 
-##### Vierter Abschnitt: <br>Die Verantwortlichkeit der vormundschaftlichen Organe
+##### Dritter Abschnitt: Die fürsorgerische Unterbringung
 
-###### A. Im <br>Allgemeinen
+###### A. Die Massnahmen
 
-###### I. Vormund <br>und Behörden
+###### I. Unterbringung zur Behandlung oder Betreuung
 
 ###### Art. 426
 
-Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der Ausübung ihres Amtes die Regeln einer sorgfältigen Verwaltung zu beobachten und haften für den Schaden, den sie absichtlich oder fahrlässig verschulden.
+<sup>1</sup> Eine Person, die an einer psychischen Störung oder an geistiger Behinderung leidet oder schwer verwahrlost ist, darf in einer geeigneten Einrichtung untergebracht werden, wenn die nötige Behandlung oder Betreuung nicht anders erfolgen kann.
 
-###### II. Gemeinden, <br>Kreise <br>und Kanton
+<sup>2</sup> Die Belastung und der Schutz von Angehörigen und Dritten sind zu berücksichtigen.
+
+<sup>3</sup> Die betroffene Person wird entlassen, sobald die Voraussetzungen für die Unterbringung nicht mehr erfüllt sind.
+
+<sup>4</sup> Die betroffene oder eine ihr nahestehende Person kann jederzeit um Entlassung ersuchen. Über dieses Gesuch ist ohne Verzug zu entscheiden.
+
+###### II. Zurückbehaltung freiwillig Eingetretener
 
 ###### Art. 427
 
-<sup>1</sup> Wird der Schaden durch den Vormund oder die Mitglieder der vormundschaftlichen Behörden nicht gedeckt, so haftet für den Ausfall der Kanton.
+<sup>1</sup> Will eine Person, die an einer psychischen Störung leidet und freiwillig in eine Einrichtung eingetreten ist, diese wieder verlassen, so kann sie von der ärztlichen Leitung der Einrichtung für höchstens drei Tage zurückbehalten werden, wenn sie:
 
-<sup>2</sup> Es bleibt jedoch den Kantonen vorbehalten, hinter dem Vormund und der Vormundschaftsbehörde vorerst die beteiligten Gemeinden oder Kreise haften zu lassen.
+- 1. sich selbst an Leib und Leben gefährdet; oder
+- 2. das Leben oder die körperliche Integrität Dritter ernsthaft gefährdet.
 
-###### B. Voraussetzung
+<sup>2</sup> Nach Ablauf der Frist kann die betroffene Person die Einrichtung verlassen, wenn nicht ein vollstreckbarer Unterbringungsentscheid vorliegt.
 
-###### I. Betreffend <br>die Mitglieder <br>einer Behörde
+<sup>3</sup> Die betroffene Person wird schriftlich darauf aufmerksam gemacht, dass sie das Gericht anrufen kann.
+
+###### B. Zuständigkeit für die Unterbringung und die Entlassung
+
+###### I. Erwachsenenschutzbehörde
 
 ###### Art. 428
 
-<sup>1</sup> Wird die vormundschaftliche Behörde aus der Führung der Vormundschaft verantwortlich, so ist ein jedes Mitglied haftbar soweit es nicht nachweisen kann, dass ihm kein Verschulden zur Last fällt.
+<sup>1</sup> Für die Anordnung der Unterbringung und die Entlassung ist die Erwachsenenschutzbehörde zuständig.
 
-<sup>2</sup> Jedes der haftbaren Mitglieder trägt den Schaden für seinen Anteil.
+<sup>2</sup> Sie kann im Einzelfall die Zuständigkeit für die Entlassung der Einrichtung übertragen.
 
-###### II. Im Verhältnis der Organe <br>untereinander
+###### II. Ärztinnen <br>und Ärzte
+
+###### 1. Zuständigkeit
 
 ###### Art. 429
 
-<sup>1</sup> Sind der Vormund und die Mitglieder der Vormundschaftsbehörde zugleich haftbar, so haften letztere nur für das, was vom Vormund nicht erhältlich ist.
+<sup>1</sup> Die Kantone können Ärzte und Ärztinnen bezeichnen, die neben der Erwachsenenschutzbehörde eine Unterbringung während einer vom kantonalen Recht festgelegten Dauer anordnen dürfen. Die Dauer darf höchstens sechs Wochen betragen.
 
-<sup>2</sup> Sind die Mitglieder der Aufsichtsbehörde und diejenigen der Vormundschaftsbehörde zugleich haftbar, so haften die erstern nur für das, was von den letztern nicht erhältlich ist.
+<sup>2</sup> Die ärztliche Unterbringung fällt spätestens nach Ablauf der festgelegten Dauer dahin, sofern nicht ein vollstreckbarer Unterbringungsentscheid der Erwachsenenschutzbehörde vorliegt.
 
-<sup>3</sup> Aus Arglist haften alle verantwortlichen Personen unmittelbar und solidarisch.
+<sup>3</sup> Über die Entlassung entscheidet die Einrichtung.
 
-###### C. Fürsorgerische Freiheitsentziehung
-
-###### Art. 429*a*[^art_429a-1]
-
-<sup>1</sup> Wer durch eine widerrechtliche Freiheitsentziehung verletzt wird, hat Anspruch auf Schadenersatz und, wo die Schwere der Verletzung es rechtfertigt, auf Genugtuung.
-
-<sup>2</sup> Haftbar ist der Kanton unter Vorbehalt des Rückgriffs gegen die Personen, welche die Verletzung absichtlich oder grobfahrlässig verursacht haben.
-
-[^art_429a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31; BBl 1977 III 1).
-
-###### D. Geltendmachung
+###### 2. Verfahren
 
 ###### Art. 430
 
-<sup>1</sup> Über die Verantwortlichkeitsklage gegen den Vormund und die Mitglieder der vormundschaftlichen Behörden sowie gegen die Gemeinden oder Kreise und den Kanton entscheidet das Gericht.
+<sup>1</sup> Die Ärztin oder der Arzt untersucht persönlich die betroffene Person und hört sie an.
 
-<sup>2</sup> Die Klage aus der Verantwortlichkeit darf nicht von der vorgängigen Prüfung durch eine Verwaltungsbehörde abhängig gemacht werden.
+<sup>2</sup> Der Unterbringungsentscheid enthält mindestens folgende Angaben:
 
-#### Zwölfter Titel: Das Ende der Vormundschaft
+- 1. Ort und Datum der Untersuchung;
+- 2. Name der Ärztin oder des Arztes;
+- 3. Befund, Gründe und Zweck der Unterbringung;
+- 4. die Rechtsmittelbelehrung.
 
-##### Erster Abschnitt: Das Ende der Bevormundung
+<sup>3</sup> Das Rechtsmittel hat keine aufschiebende Wirkung, sofern die Ärztin oder der Arzt oder das zuständige Gericht nichts anderes verfügt.
 
-###### A. Bei <br>Unmündigen
+<sup>4</sup> Ein Exemplar des Unterbringungsentscheids wird der betroffenen Person ausgehändigt; ein weiteres Exemplar wird der Einrichtung bei der Aufnahme der betroffenen Person vorgelegt.
+
+<sup>5</sup> Die Ärztin oder der Arzt informiert, sofern möglich, eine der betroffenen Person nahestehende Person schriftlich über die Unterbringung und die Befugnis, das Gericht anzurufen.
+
+###### C. Periodische Überprüfung
 
 ###### Art. 431
 
-<sup>1</sup> Die Vormundschaft über eine unmündige Person hört mit dem Zeitpunkt auf, da die Mündigkeit eintritt.
+<sup>1</sup> Die Erwachsenenschutzbehörde überprüft spätestens sechs Monate nach Beginn der Unterbringung, ob die Voraussetzungen noch erfüllt sind und ob die Einrichtung weiterhin geeignet ist.
 
-<sup>2</sup> …[^art_431-1]
+<sup>2</sup> Sie führt innerhalb von weiteren sechs Monaten eine zweite Überprüfung durch. Anschliessend führt sie die Überprüfung so oft wie nötig, mindestens aber jährlich durch.
 
-[^art_431-1]: Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 1126; BBl 1993 I 1169).
-
-###### B. Bei <br>Verurteilten
+###### D. Vertrauensperson
 
 ###### Art. 432
 
-<sup>1</sup> Die Vormundschaft über eine zu Freiheitsstrafe verurteilte Person hört auf mit der Beendigung der Haft.
+Jede Person, die in einer Einrichtung untergebracht wird, kann eine Person ihres Vertrauens beiziehen, die sie während des Aufenthalts und bis zum Abschluss aller damit zusammenhängenden Verfahren unterstützt.
 
-<sup>2</sup> Die zeitweilige oder bedingte Entlassung hebt die Vormundschaft nicht auf.
+###### E. Medizinische Massnahmen bei einer psychischen Störung
 
-###### C. Bei andern <br>Bevormundeten
-
-###### I. Voraussetzung der Aufhebung
+###### I. Behandlungsplan
 
 ###### Art. 433
 
-<sup>1</sup> Die Vormundschaft über andere Personen endigt mit der Aufhebung durch die zuständige Behörde.
+<sup>1</sup> Wird eine Person zur Behandlung einer psychischen Störung in einer Einrichtung untergebracht, so erstellt die behandelnde Ärztin oder der behandelnde Arzt unter Beizug der betroffenen Person und gegebenenfalls ihrer Vertrauensperson einen schriftlichen Behandlungsplan.
 
-<sup>2</sup> Die Behörde ist zu dieser Aufhebung verpflichtet, sobald ein Grund zur Bevormundung nicht mehr besteht.
+<sup>2</sup> Die Ärztin oder der Arzt informiert die betroffene Person und deren Vertrauensperson über alle Umstände, die im Hinblick auf die in Aussicht genommenen medizinischen Massnahmen wesentlich sind, insbesondere über deren Gründe, Zweck, Art, Modalitäten, Risiken und Nebenwirkungen, über Folgen eines Unterlassens der Behandlung sowie über allfällige alternative Behandlungsmöglichkeiten.
 
-<sup>3</sup> Der Bevormundete sowie jedermann, der ein Interesse hat, kann die Aufhebung der Vormundschaft beantragen.
+<sup>3</sup> Der Behandlungsplan wird der betroffenen Person zur Zustimmung unterbreitet. Bei einer urteilsunfähigen Person ist eine allfällige Patientenverfügung zu berücksichtigen.
 
-###### II. Verfahren
+<sup>4</sup> Der Behandlungsplan wird der laufenden Entwicklung angepasst.
 
-###### 1. Im <br>Allgemeinen
+###### II. Behandlung ohne Zustimmung
 
 ###### Art. 434
 
-<sup>1</sup> Die Ordnung des Verfahrens erfolgt durch die Kantone.
+<sup>1</sup> Fehlt die Zustimmung der betroffenen Person, so kann die Chefärztin oder der Chefarzt der Abteilung die im Behandlungsplan vorgesehenen medizinischen Massnahmen schriftlich anordnen, wenn:
 
-<sup>2</sup> Die Weiterziehung an das Bundesgericht bleibt vorbehalten.
+- 1. ohne Behandlung der betroffenen Person ein ernsthafter gesundheitlicher Schaden droht oder das Leben oder die körperliche Integrität Dritter ernsthaft gefährdet ist;
+- 2. die betroffene Person bezüglich ihrer Behandlungsbedürftigkeit urteilsunfähig ist; und
+- 3. keine angemessene Massnahme zur Verfügung steht, die weniger einschneidend ist.
 
-###### 2. Veröffentlichung
+<sup>2</sup> Die Anordnung wird der betroffenen Person und ihrer Vertrauensperson verbunden mit einer Rechtsmittelbelehrung schriftlich mitgeteilt.
+
+###### III. Notfälle
 
 ###### Art. 435
 
-<sup>1</sup> Wurde die Entmündigung veröffentlicht, so ist auch die Aufhebung zu veröffentlichen.
+<sup>1</sup> In einer Notfallsituation können die zum Schutz der betroffenen Person oder Dritter unerlässlichen medizinischen Massnahmen sofort ergriffen werden.
 
-<sup>2</sup> Die Wiedererlangung der Handlungsfähigkeit hängt von der Veröffentlichung nicht ab.
+<sup>2</sup> Ist der Einrichtung bekannt, wie die Person behandelt werden will, so wird deren Wille berücksichtigt.
 
-<sup>3</sup> Wurde die Entmündigung dem Betreibungsamt mitgeteilt, so ist auch die Aufhebung oder die Übertragung an einen neuen Wohnort mitzuteilen.[^art_435-1]
-
-[^art_435-1]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-
-###### 3. Bei Geisteskrankheit
+###### IV. Austrittsgespräch
 
 ###### Art. 436
 
-Die Aufhebung einer wegen Geisteskrankheit oder Geistesschwäche angeordneten Vormundschaft darf nur erfolgen, nachdem das Gutachten von Sachverständigen eingeholt und festgestellt ist, dass der Bevormundungsgrund nicht mehr besteht.
+<sup>1</sup> Besteht eine Rückfallgefahr, so versucht die behandelnde Ärztin oder der behandelnde Arzt mit der betroffenen Person vor deren Entlassung Behandlungsgrundsätze für den Fall einer erneuten Unterbringung in der Einrichtung zu vereinbaren.
 
-###### 4. Bei Verschwendung, Trunksucht, <br>lasterhaftem <br>Lebenswandel, Misswirtschaft
+<sup>2</sup> Das Austrittsgespräch ist zu dokumentieren.
+
+###### V. Kantonales Recht
 
 ###### Art. 437
 
-Die Aufhebung einer wegen Verschwendung, Trunksucht, lasterhaften Lebenswandels oder wegen der Art und Weise der Vermögensverwaltung angeordneten Vormundschaft darf der Bevormundete nur dann beantragen, wenn er seit mindestens einem Jahre mit Hinsicht auf den Bevormundungsgrund nicht mehr Anlass zu Beschwerden gegeben hat.
+<sup>1</sup> Die Kantone regeln die Nachbetreuung.
 
-###### 5. Bei eigenem <br>Begehren
+<sup>2</sup> Sie können ambulante Massnahmen vorsehen.
+
+###### F. Massnahmen zur Einschränkung der Bewegungsfreiheit
 
 ###### Art. 438
 
-Die Aufhebung einer auf eigenes Begehren des Bevormundeten angeordneten Vormundschaft darf nur erfolgen, wenn der Grund des Begehrens dahingefallen ist.
+Auf Massnahmen, die die Bewegungsfreiheit der betroffenen Personen in der Einrichtung einschränken, sind die Bestimmungen über die Einschränkung der Bewegungsfreiheit in Wohn- oder Pflegeeinrichtungen sinngemäss anwendbar. Vorbehalten bleibt die Anrufung des Gerichts.
 
-###### D. Im Falle <br>der Beistandschaft
-
-###### I. Im <br>Allgemeinen
+###### G. Anrufung <br>des Gerichts
 
 ###### Art. 439
 
-<sup>1</sup> Die Vertretung durch den Beistand hört auf mit der Erledigung der Angelegenheit, für die er bestellt worden ist.
+<sup>1</sup> Die betroffene oder eine ihr nahestehende Person kann in folgenden Fällen schriftlich das zuständige Gericht anrufen:
 
-<sup>2</sup> Die Vermögensverwaltung hört auf, sobald der Grund, aus dem sie angeordnet wurde, weggefallen und der Beistand entlassen ist.
+- 1. bei ärztlich angeordneter Unterbringung;
+- 2. bei Zurückbehaltung durch die Einrichtung;
+- 3. bei Abweisung eines Entlassungsgesuchs durch die Einrichtung;
+- 4. bei Behandlung einer psychischen Störung ohne Zustimmung;
+- 5. bei Massnahmen zur Einschränkung der Bewegungsfreiheit.
 
-<sup>3</sup> Die Beistandschaft des Beirates endigt mit der Aufhebung durch die zuständige Behörde nach den Vorschriften über die Aufhebung der Vormundschaft.
+<sup>2</sup> Die Frist zur Anrufung des Gerichts beträgt zehn Tage seit Mitteilung des Entscheids. Bei Massnahmen zur Einschränkung der Bewegungsfreiheit kann das Gericht jederzeit angerufen werden.
 
-###### II. Veröffentlichung und <br>Mitteilung
+<sup>3</sup> Das Verfahren richtet sich sinngemäss nach den Bestimmungen über das Verfahren vor der gerichtlichen Beschwerdeinstanz.
+
+<sup>4</sup> Jedes Begehren um gerichtliche Beurteilung ist unverzüglich an das zuständige Gericht weiterzuleiten.
+
+#### Zwölfter Titel: Organisation
+
+##### Erster Abschnitt: Behörden und örtliche Zuständigkeit
+
+###### A. Erwachsenenschutzbehörde
 
 ###### Art. 440
 
-<sup>1</sup> Das Aufhören der Beistandschaft ist in einem amtlichen Blatt zu veröffentlichen, wenn deren Anordnung veröffentlicht wurde oder die Vormundschaftsbehörde es sonst für angezeigt erachtet.
+<sup>1</sup> Die Erwachsenenschutzbehörde ist eine Fachbehörde. Sie wird von den Kantonen bestimmt.
 
-<sup>2</sup> Das Aufhören der Beistandschaft oder der Wechsel des Wohnsitzes der verbeiständeten Person ist dem Betreibungsamt mitzuteilen, wenn die Ernennung des Beistandes mitgeteilt wurde.[^art_440-1]
+<sup>2</sup> Sie fällt ihre Entscheide mit mindestens drei Mitgliedern. Die Kantone können für bestimmte Geschäfte Ausnahmen vorsehen.
 
-[^art_440-1]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+<sup>3</sup> Sie hat auch die Aufgaben der Kindesschutzbehörde.
 
-##### Zweiter Abschnitt: <br>Das Ende des vormundschaftlichen Amtes
-
-###### A. Handlungsunfähigkeit, Tod
+###### B. Aufsichtsbehörde
 
 ###### Art. 441
 
-Das Amt des Vormundes hört mit dem Zeitpunkt auf, da er handlungsunfähig wird oder stirbt.
+<sup>1</sup> Die Kantone bestimmen die Aufsichtsbehörden.
 
-###### B. Entlassung, Nichtwiederwahl
+<sup>2</sup> Der Bundesrat kann Bestimmungen über die Aufsicht erlassen.
 
-###### I. Ablauf der <br>Amtsdauer
+###### C. Örtliche Zuständigkeit
 
 ###### Art. 442
 
-Das Amt des Vormundes hört auf mit Ablauf der Zeit, für die er bestellt worden ist, sofern er nicht bestätigt wird.
+<sup>1</sup> Zuständig ist die Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person. Ist ein Verfahren rechtshängig, so bleibt die Zuständigkeit bis zu dessen Abschluss auf jeden Fall erhalten.
 
-###### II. Eintritt von Ausschliessungs- oder <br>Ablehnungsgründen
+<sup>2</sup> Ist Gefahr im Verzug, so ist auch die Behörde am Ort zuständig, wo sich die betroffene Person aufhält. Trifft diese Behörde eine Massnahme, so benachrichtigt sie die Wohnsitzbehörde.
+
+<sup>3</sup> Für eine Beistandschaft wegen Abwesenheit ist auch die Behörde des Ortes zuständig, wo das Vermögen in seinem Hauptbestandteil verwaltet worden oder der betroffenen Person zugefallen ist.
+
+<sup>4</sup> Die Kantone sind berechtigt, für ihre Bürgerinnen und Bürger, die Wohnsitz im Kanton haben, statt der Wohnsitzbehörde die Behörde des Heimatortes zuständig zu erklären, sofern auch die Unterstützung bedürftiger Personen ganz oder teilweise der Heimatgemeinde obliegt.
+
+<sup>5</sup> Wechselt eine Person, für die eine Massnahme besteht, ihren Wohnsitz, so übernimmt die Behörde am neuen Ort die Massnahme ohne Verzug, sofern keine wichtigen Gründe dagegen sprechen.
+
+##### Zweiter Abschnitt: Verfahren
+
+##### Erster Unterabschnitt: <br>Vor der Erwachsenenschutzbehörde
+
+###### A. Melderechte und -pflichten
 
 ###### Art. 443
 
-<sup>1</sup> Tritt während der Vormundschaft ein Ausschliessungsgrund ein, so hat der Vormund das Amt niederzulegen.
+<sup>1</sup> Jede Person kann der Erwachsenenschutzbehörde Meldung erstatten, wenn eine Person hilfsbedürftig erscheint. Vorbehalten bleiben die Bestimmungen über das Berufsgeheimnis.
 
-<sup>2</sup> Tritt ein Ablehnungsgrund ein, so kann der Vormund in der Regel die Entlassung vor Ablauf der Amtsdauer nicht verlangen.
+<sup>2</sup> Wer in amtlicher Tätigkeit von einer solchen Person erfährt, ist meldepflichtig. Die Kantone können weitere Meldepflichten vorsehen.
 
-###### III. Pflicht zur <br>Weiterführung
+###### B. Prüfung der Zuständigkeit
 
 ###### Art. 444
 
-Der Vormund ist verpflichtet, die notwendigen Geschäfte der Vormundschaft weiter zu führen, bis sein Nachfolger das Amt übernommen hat.
+<sup>1</sup> Die Erwachsenenschutzbehörde prüft ihre Zuständigkeit von Amtes wegen.
 
-###### C. Amtsenthebung
+<sup>2</sup> Hält sie sich nicht für zuständig, so überweist sie die Sache unverzüglich der Behörde, die sie als zuständig erachtet.
 
-###### I. Gründe
+<sup>3</sup> Zweifelt sie an ihrer Zuständigkeit, so pflegt sie einen Meinungsaustausch mit der Behörde, deren Zuständigkeit in Frage kommt.
+
+<sup>4</sup> Kann im Meinungsaustausch keine Einigung erzielt werden, so unterbreitet die zuerst befasste Behörde die Frage ihrer Zuständigkeit der gerichtlichen Beschwerdeinstanz.
+
+###### C. Vorsorgliche Massnahmen
 
 ###### Art. 445
 
-<sup>1</sup> Macht sich der Vormund einer groben Nachlässigkeit oder eines Missbrauchs seiner amtlichen Befugnisse schuldig, begeht er eine Handlung, die ihn der Vertrauensstellung unwürdig erscheinen lässt, oder wird er zahlungsunfähig, so ist er von der Vormundschaftsbehörde seines Amtes zu entheben.
+<sup>1</sup> Die Erwachsenenschutzbehörde trifft auf Antrag einer am Verfahren beteiligten Person oder von Amtes wegen alle für die Dauer des Verfahrens notwendigen vorsorglichen Massnahmen. Sie kann insbesondere eine Massnahme des Erwachsenenschutzes vorsorglich anordnen.
 
-<sup>2</sup> Genügt er seinen vormundschaftlichen Pflichten nicht, so kann ihn die Vormundschaftsbehörde, auch wenn ihn kein Verschulden trifft, aus dem Amte entlassen, sobald die Interessen des Bevormundeten gefährdet sind.
+<sup>2</sup> Bei besonderer Dringlichkeit kann sie vorsorgliche Massnahmen sofort ohne Anhörung der am Verfahren beteiligten Personen treffen. Gleichzeitig gibt sie diesen Gelegenheit zur Stellungnahme; anschliessend entscheidet sie neu.
 
-###### II. Verfahren
+<sup>3</sup> Gegen Entscheide über vorsorgliche Massnahmen kann innert zehn Tagen nach deren Mitteilung Beschwerde erhoben werden.
 
-###### 1. Auf Antrag <br>und von Amtes wegen
+###### D. Verfahrensgrundsätze
 
 ###### Art. 446
 
-<sup>1</sup> Die Amtsenthebung kann sowohl von dem Bevormundeten, der urteilsfähig ist, als auch von jedermann, der ein Interesse hat, beantragt werden.
+<sup>1</sup> Die Erwachsenenschutzbehörde erforscht den Sachverhalt von Amtes wegen.
 
-<sup>2</sup> Wird der Vormundschaftsbehörde auf anderem Wege ein Enthebungsgrund bekannt, so hat sie von Amtes wegen zur Enthebung zu schreiten.
+<sup>2</sup> Sie zieht die erforderlichen Erkundigungen ein und erhebt die notwendigen Beweise. Sie kann eine geeignete Person oder Stelle mit Abklärungen beauftragen. Nötigenfalls ordnet sie das Gutachten einer sachverständigen Person an.
 
-###### 2. Untersuchung und Bestrafung
+<sup>3</sup> Sie ist nicht an die Anträge der am Verfahren beteiligten Personen gebunden.
+
+<sup>4</sup> Sie wendet das Recht von Amtes wegen an.
+
+###### E. Anhörung
 
 ###### Art. 447
 
-<sup>1</sup> Vor der Enthebung hat die Vormundschaftsbehörde die Umstände des Falles zu untersuchen und den Vormund anzuhören.
+<sup>1</sup> Die betroffene Person wird persönlich angehört, soweit dies nicht als unverhältnismässig erscheint.
 
-<sup>2</sup> Bei geringen Unregelmässigkeiten kann die Enthebung bloss angedroht und dem Vormund eine Busse bis auf 100 Franken auferlegt werden.
+<sup>2</sup> Im Fall einer fürsorgerischen Unterbringung hört die Erwachsenenschutzbehörde die betroffene Person in der Regel als Kollegium an.
 
-###### 3. Vorläufige <br>Massregeln
+###### F. Mitwirkungspflichten und Amtshilfe
 
 ###### Art. 448
 
-Ist Gefahr im Verzuge, so kann die Vormundschaftsbehörde den Vormund vorläufig im Amte einstellen und nötigenfalls seine Verhaftung und die Beschlagnahme seines Vermögens veranlassen.
+<sup>1</sup> Die am Verfahren beteiligten Personen und Dritte sind zur Mitwirkung bei der Abklärung des Sachverhalts verpflichtet. Die Erwachsenenschutzbehörde trifft die zur Wahrung schutzwürdiger Interessen erforderlichen Anordnungen. Nötigenfalls ordnet sie die zwangsweise Durchsetzung der Mitwirkungspflicht an.
 
-###### 4. Weitere <br>Massregeln
+<sup>2</sup> Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker und Hebammen sowie ihre Hilfspersonen sind nur dann zur Mitwirkung verpflichtet, wenn die geheimnisberechtigte Person sie dazu ermächtigt hat oder die vorgesetzte Stelle sie auf Gesuch der Erwachsenenschutzbehörde vom Berufsgeheimnis entbunden hat.
+
+<sup>3</sup> Nicht zur Mitwirkung verpflichtet sind Geistliche, Rechtsanwältinnen und Rechtsanwälte, Verteidigerinnen und Verteidiger, Mediatorinnen und Mediatoren sowie ehemalige Beiständinnen und Beistände, die für das Verfahren ernannt wurden.
+
+<sup>4</sup> Verwaltungsbehörden und Gerichte geben die notwendigen Akten heraus, erstatten Bericht und erteilen Auskünfte, soweit nicht schutzwürdige Interessen entgegenstehen.
+
+###### G. Begutachtung in einer <br>Einrichtung
 
 ###### Art. 449
 
-Neben der Amtsenthebung und der Verhängung von Strafen hat die Vormundschaftsbehörde die zur Sicherung des Bevormundeten nötigen Massregeln zu treffen.
+<sup>1</sup> Ist eine psychiatrische Begutachtung unerlässlich und kann diese nicht ambulant durchgeführt werden, so weist die Erwachsenenschutzbehörde die betroffene Person zur Begutachtung in eine geeignete Einrichtung ein.
 
-###### 5. Beschwerde
+<sup>2</sup> Die Bestimmungen über das Verfahren bei fürsorgerischer Unterbringung sind sinngemäss anwendbar.
+
+###### H. Anordnung einer Vertretung
+
+###### Art. 449*a*
+
+Die Erwachsenenschutzbehörde ordnet wenn nötig die Vertretung der betroffenen Person an und bezeichnet als Beistand oder Beiständin eine in fürsorgerischen und rechtlichen Fragen erfahrene Person.
+
+###### I. Akteneinsicht
+
+###### Art. 449*b*
+
+<sup>1</sup> Die am Verfahren beteiligten Personen haben Anspruch auf Akteneinsicht, soweit nicht überwiegende Interessen entgegenstehen.
+
+<sup>2</sup> Wird einer am Verfahren beteiligten Person die Einsichtnahme in ein Aktenstück verweigert, so wird auf dieses nur abgestellt, wenn ihr die Behörde von seinem für die Sache wesentlichen Inhalt mündlich oder schriftlich Kenntnis gegeben hat.
+
+###### J. Mitteilungspflicht
+
+###### Art. 449*c*
+
+Die Erwachsenenschutzbehörde macht dem Zivilstandsamt Mitteilung, wenn:
+
+- 1. sie eine Person wegen dauernder Urteilsunfähigkeit unter umfassende Beistandschaft stellt;
+- 2. für eine dauernd urteilsunfähige Person ein Vorsorgeauftrag wirksam wird.
+
+##### Zweiter Unterabschnitt: <br>Vor der gerichtlichen Beschwerdeinstanz
+
+###### A. Beschwerdeobjekt und Beschwerdebefugnis
 
 ###### Art. 450
 
-Gegen die Verfügungen der Vormundschaftsbehörde kann die Entscheidung der Aufsichtsbehörde angerufen werden.
+<sup>1</sup> Gegen Entscheide der Erwachsenenschutzbehörde kann Beschwerde beim zuständigen Gericht erhoben werden.
 
-##### Dritter Abschnitt: Die Folgen der Beendigung
+<sup>2</sup> Zur Beschwerde befugt sind:
 
-###### A. Schlussrechnung und <br>Vermögensübergabe
+- 1. die am Verfahren beteiligten Personen;
+- 2. die der betroffenen Person nahestehenden Personen;
+- 3. Personen, die ein rechtlich geschütztes Interesse an der Aufhebung oder Änderung des angefochtenen Entscheids haben.
+
+<sup>3</sup> Die Beschwerde ist beim Gericht schriftlich und begründet einzureichen.
+
+###### B. Beschwerdegründe
+
+###### Art. 450*a*
+
+<sup>1</sup> Mit der Beschwerde kann gerügt werden:
+
+- 1. Rechtsverletzung;
+- 2. unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts;
+- 3. Unangemessenheit.
+
+<sup>2</sup> Ferner kann wegen Rechtsverweigerung und Rechtsverzögerung Beschwerde geführt werden.
+
+###### C. Beschwerdefrist
+
+###### Art. 450*b*
+
+<sup>1</sup> Die Beschwerdefrist beträgt dreissig Tage seit Mitteilung des Entscheids. Diese Frist gilt auch für beschwerdeberechtigte Personen, denen der Entscheid nicht mitgeteilt werden muss.
+
+<sup>2</sup> Bei einem Entscheid auf dem Gebiet der fürsorgerischen Unterbringung beträgt die Beschwerdefrist zehn Tage seit Mitteilung des Entscheids.
+
+<sup>3</sup> Wegen Rechtsverweigerung und Rechtsverzögerung kann jederzeit Beschwerde geführt werden.
+
+###### D. Aufschiebende Wirkung
+
+###### Art. 450*c*
+
+Die Beschwerde hat aufschiebende Wirkung, sofern die Erwachsenenschutzbehörde oder die gerichtliche Beschwerdeinstanz nichts anderes verfügt.
+
+###### E. Vernehmlassung der Vorinstanz und Wiedererwägung
+
+###### Art. 450*d*
+
+<sup>1</sup> Die gerichtliche Beschwerdeinstanz gibt der Erwachsenenschutzbehörde Gelegenheit zur Vernehmlassung.
+
+<sup>2</sup> Statt eine Vernehmlassung einzureichen, kann die Erwachsenenschutzbehörde den Entscheid in Wiedererwägung ziehen.
+
+###### F. Besondere Bestimmungen bei fürsorgerischer Unterbringung
+
+###### Art. 450*e*
+
+<sup>1</sup> Die Beschwerde gegen einen Entscheid auf dem Gebiet der fürsorgerischen Unterbringung muss nicht begründet werden.
+
+<sup>2</sup> Die Beschwerde hat keine aufschiebende Wirkung, sofern die Erwachsenenschutzbehörde oder die gerichtliche Beschwerdeinstanz nichts anderes verfügt.
+
+<sup>3</sup> Bei psychischen Störungen muss gestützt auf das Gutachten einer sachverständigen Person entschieden werden.
+
+<sup>4</sup> Die gerichtliche Beschwerdeinstanz hört die betroffene Person in der Regel als Kollegium an. Sie ordnet wenn nötig deren Vertretung an und bezeichnet als Beistand oder Beiständin eine in fürsorgerischen und rechtlichen Fragen erfahrene Person.
+
+<sup>5</sup> Sie entscheidet in der Regel innert fünf Arbeitstagen seit Eingang der Beschwerde.
+
+##### Dritter Unterabschnitt: Gemeinsame Bestimmung
+
+###### Art. 450*f*
+
+Im Übrigen sind die Bestimmungen der Zivilprozessordnung sinngemäss anwendbar, soweit die Kantone nichts anderes bestimmen.
+
+##### Vierter Unterabschnitt: Vollstreckung
+
+###### Art. 450*g*
+
+<sup>1</sup> Die Erwachsenenschutzbehörde vollstreckt die Entscheide auf Antrag oder von Amtes wegen.
+
+<sup>2</sup> Hat die Erwachsenenschutzbehörde oder die gerichtliche Beschwerdeinstanz im Entscheid bereits Vollstreckungsmassnahmen angeordnet, so kann dieser direkt vollstreckt werden.
+
+<sup>3</sup> Die mit der Vollstreckung betraute Person kann nötigenfalls polizeiliche Hilfe beanspruchen. Unmittelbare Zwangsmassnahmen sind in der Regel vorgängig anzudrohen.
+
+##### Dritter Abschnitt: <br>Verhältnis zu Dritten und Zusammenarbeitspflicht
+
+###### A. Verschwiegenheitspflicht und Auskunft
 
 ###### Art. 451
 
-Geht das vormundschaftliche Amt zu Ende, so hat der Vormund der Vormundschaftsbehörde einen Schlussbericht zu erstatten und eine Schlussrechnung einzureichen sowie das Vermögen zur Übergabe an den Bevormundeten, an dessen Erben oder an den Amtsnachfolger bereit zu halten.
+<sup>1</sup> Die Erwachsenenschutzbehörde ist zur Verschwiegenheit verpflichtet, soweit nicht überwiegende Interessen entgegenstehen.
 
-###### B. Prüfung des Schlussberichtes und der Schlussrechnung
+<sup>2</sup> Wer ein Interesse glaubhaft macht, kann von der Erwachsenenschutzbehörde Auskunft über das Vorliegen und die Wirkungen einer Massnahme des Erwachsenenschutzes verlangen.
+
+###### B. Wirkung der Massnahmen gegenüber Dritten
 
 ###### Art. 452
 
-Der Schlussbericht und die Schlussrechnung werden durch die vormundschaftlichen Behörden in gleicher Weise geprüft und genehmigt wie die periodische Berichterstattung und Rechnungsstellung.
+<sup>1</sup> Eine Massnahme des Erwachsenenschutzes kann Dritten, auch wenn sie gutgläubig sind, entgegengehalten werden.
 
-###### C. Entlassung des Vormundes
+<sup>2</sup> Schränkt die Beistandschaft die Handlungsfähigkeit der betroffenen Person ein, so ist den Schuldnern mitzuteilen, dass ihre Leistung nur befreiende Wirkung hat, wenn sie diese dem Beistand oder der Beiständin erbringen. Vorher kann die Beistandschaft gutgläubigen Schuldnern nicht entgegengehalten werden.
+
+<sup>3</sup> Hat eine Person, für die eine Massnahme des Erwachsenenschutzes besteht, andere zur irrtümlichen Annahme ihrer Handlungsfähigkeit verleitet, so ist sie ihnen für den dadurch verursachten Schaden verantwortlich.
+
+###### C. Zusammenarbeitspflicht
 
 ###### Art. 453
 
-<sup>1</sup> Sind der Schlussbericht und die Schlussrechnung genehmigt und das Mündelvermögen dem Bevormundeten, dessen Erben oder dem Amtsnachfolger zur Verfügung gestellt, so spricht die Vormundschaftsbehörde die Entlassung des Vormundes aus.
+<sup>1</sup> Besteht die ernsthafte Gefahr, dass eine hilfsbedürftige Person sich selbst gefährdet oder ein Verbrechen oder Vergehen begeht, mit dem sie jemanden körperlich, seelisch oder materiell schwer schädigt, so arbeiten die Erwachsenenschutzbehörde, die betroffenen Stellen und die Polizei zusammen.
 
-<sup>2</sup> Die Schlussrechnung ist dem Bevormundeten, dessen Erben oder dem neuen Vormunde zuzustellen unter Hinweis auf die Bestimmungen über die Geltendmachung der Verantwortlichkeit.
+<sup>2</sup> Personen, die dem Amts- oder Berufsgeheimnis unterstehen, sind in einem solchen Fall berechtigt, der Erwachsenenschutzbehörde Mitteilung zu machen.
 
-<sup>3</sup> Gleichzeitig ist ihnen von der Entlassung des Vormundes oder von der Verweigerung der Genehmigung der Schlussrechnung Mitteilung zu machen.
+##### Vierter Abschnitt: Verantwortlichkeit
 
-###### D. Geltendmachung der <br>Verantwortlichkeit
-
-###### I. Ordentliche <br>Verjährung
+###### A. Grundsatz
 
 ###### Art. 454
 
-<sup>1</sup> Die Verantwortlichkeitsklage gegenüber dem Vormund und den unmittelbar haftbaren Mitgliedern der vormundschaftlichen Behörden verjährt mit Ablauf eines Jahres nach Zustellung der Schlussrechnung.
+<sup>1</sup> Wer im Rahmen der behördlichen Massnahmen des Erwachsenenschutzes durch widerrechtliches Handeln oder Unterlassen verletzt wird, hat Anspruch auf Schadenersatz und, sofern die Schwere der Verletzung es rechtfertigt, auf Genugtuung.
 
-<sup>2</sup> Gegenüber den Mitgliedern der vormundschaftlichen Behörden, die nicht unmittelbar haftbar sind, sowie gegenüber den Gemeinden oder Kreisen und dem Kanton verjährt die Klage mit Ablauf eines Jahres, nachdem sie erhoben werden konnte.
+<sup>2</sup> Der gleiche Anspruch besteht, wenn sich die Erwachsenenschutzbehörde oder die Aufsichtsbehörde in den anderen Bereichen des Erwachsenenschutzes widerrechtlich verhalten hat.
 
-<sup>3</sup> Die Verjährung der Klage gegen die Mitglieder der vormundschaftlichen Behörden, gegen die Gemeinden oder Kreise oder den Kanton beginnt in keinem Falle vor dem Aufhören der Vormundschaft.
+<sup>3</sup> Haftbar ist der Kanton; gegen die Person, die den Schaden verursacht hat, steht der geschädigten Person kein Ersatzanspruch zu.
 
-###### II. Ausserordentliche <br>Verjährung
+<sup>4</sup> Für den Rückgriff des Kantons auf die Person, die den Schaden verursacht hat, ist das kantonale Recht massgebend.
+
+###### B. Verjährung
 
 ###### Art. 455
 
-<sup>1</sup> Liegt ein Rechnungsfehler vor oder konnte ein Verantwortlichkeitsgrund und erst nach Beginn der ordentlichen Verjährungsfrist entdeckt werden, so verjährt die Verantwortlichkeitsklage mit Ablauf eines Jahres, nachdem der Fehler oder der Verantwortlichkeitsgrund entdeckt worden ist, in jedem Falle aber mit Ablauf von zehn Jahren seit Beginn der ordentlichen Verjährungsfrist.
+<sup>1</sup> Der Anspruch auf Schadenersatz oder Genugtuung verjährt ein Jahr nach dem Tag, an dem die geschädigte Person Kenntnis vom Schaden erhalten hat, jedenfalls aber zehn Jahre nach dem Tag der schädigenden Handlung.
 
-<sup>2</sup> Wird die Verantwortlichkeitsklage aus einer strafbaren Handlung hergeleitet, so kann sie auch nach Ablauf dieser Fristen noch so lange geltend gemacht werden, als die Strafklage nicht verjährt ist.
+<sup>2</sup> Wird der Anspruch aus einer strafbaren Handlung hergeleitet, für die das Strafrecht eine längere Verjährungsfrist vorschreibt, so gilt diese Frist.
+
+<sup>3</sup> Beruht die Verletzung auf der Anordnung oder Durchführung einer Dauermassnahme, so beginnt die Verjährung des Anspruchs gegenüber dem Kanton nicht vor dem Wegfall der Dauermassnahme oder ihrer Weiterführung durch einen anderen Kanton.
+
+###### C. Haftung nach Auftragsrecht
+
+###### Art. 456
+
+Die Haftung der vorsorgebeauftragten Person sowie diejenige des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners einer urteilsunfähigen Person oder des Vertreters oder der Vertreterin bei medizinischen Massnahmen, soweit es sich nicht um den Beistand oder die Beiständin handelt, richtet sich nach den Bestimmungen des Obligationenrechts[^art_456-1] über den Auftrag.
+
+[^art_456-1]: SR 220
 
 ## Dritter Teil: Das Erbrecht
 
 ### Erste Abteilung: Die Erben
 
 #### Dreizehnter Titel: Die gesetzlichen Erben
-
-##### Art. 456[^art_456-1]
-
-[^art_456-1]: Aufgehoben durch Anhang Ziff. 4 des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1).
 
 ##### A. Verwandte <br>Erben
 
@@ -5108,7 +5438,7 @@ Mit dem Stamm der Grosseltern hört die Erbberechtigung der Verwandten auf.
 
 ###### Art. 461[^art_461-1]
 
-[^art_461-1]: Aufgehoben durch Ziff. I 2 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1).
+[^art_461-1]: Aufgehoben durch Ziff. I 2 des BG vom 25. Juni 1976, mit Wirkung seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
 ##### B. Überlebende <br>Ehegatten und überlebende <br>eingetragene <br>Partnerinnen <br>oder Partner
 
@@ -5124,13 +5454,13 @@ Mit dem Stamm der Grosseltern hört die Erbberechtigung der Verwandten auf.
 
 ###### Art. 463–464[^art_463-1]
 
-[^art_463-1]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191)
+[^art_463-1]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1988 (AS 1986 122; BBl 1979 II 1191).
 
 ##### C. …
 
 ###### Art. 465[^art_465-1]
 
-[^art_465-1]: Aufgehoben durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Siehe jedoch Art. 12a SchlT hiernach.
+[^art_465-1]: Aufgehoben durch Ziff. I 3 des BG vom 30. Juni 1972, mit Wirkung seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200). Siehe jedoch Art. 12a SchlT hiernach.
 
 ##### D. Gemeinwesen
 
@@ -5152,9 +5482,13 @@ Wer urteilsfähig ist und das 18. Altersjahr zurückgelegt hat, ist befugt, unte
 
 ###### B. Erbvertrag
 
-###### Art. 468
+###### Art. 468[^art_468-1]
 
-Zur Abschliessung eines Erbvertrages bedarf der Erblasser der Mündigkeit.
+<sup>1</sup> Wer urteilsfähig ist und das 18. Altersjahr zurückgelegt hat, kann als Erblasser einen Erbvertrag abschliessen.
+
+<sup>2</sup> Personen unter einer Beistandschaft, die den Abschluss eines Erbvertrags umfasst, bedürfen der Zustimmung ihres gesetzlichen Vertreters.
+
+[^art_468-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### C. Mangelhafter Wille
 
@@ -5197,7 +5531,7 @@ Der Pflichtteil beträgt:
 
 ###### Art. 472[^art_472-1]
 
-[^art_472-1]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191).
+[^art_472-1]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1988 (AS 1986 122; BBl 1979 II 1191).
 
 ###### IV. Begünstigung des Ehegatten
 
@@ -5395,6 +5729,16 @@ Der Erblasser kann in seiner Verfügung eine oder mehrere Personen bezeichnen, d
 <sup>2</sup> Erlebt er diesen Zeitpunkt nicht, so verbleibt die Erbschaft, wenn der Erblasser nicht anders verfügt hat, dem Vorerben.
 
 <sup>3</sup> Erlebt der Vorerbe den Tod des Erblassers nicht, oder ist er erbunwürdig, oder schlägt er die Erbschaft aus, so fällt sie an den Nacherben.
+
+###### V. Urteilsunfähige Nachkommen
+
+###### Art. 492*a*[^art_492a-1]
+
+<sup>1</sup> Ist ein Nachkomme dauernd urteilsunfähig und hinterlässt er weder Nachkommen noch einen Ehegatten, so kann der Erblasser eine Nacherbeneinsetzung auf den Überrest anordnen.
+
+<sup>2</sup> Die Nacherbeneinsetzung fällt von Gesetzes wegen dahin, wenn der Nachkomme wider Erwarten urteilsfähig wird.
+
+[^art_492a-1]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### G. Stiftungen
 
@@ -5762,9 +6106,11 @@ Hat der Erblasser seine Erbschaft mit Nutzniessungsansprüchen und Renten derart
 
 ###### 6. Bei Nacherbeneinsetzung
 
-###### Art. 531
+###### Art. 531[^art_531-1]
 
-Eine Nacherbeneinsetzung ist gegenüber einem pflichtteilsberechtigten Erben im Umfange des Pflichtteils ungültig.
+Eine Nacherbeneinsetzung ist gegenüber einem pflichtteilsberechtigten Erben im Umfang des Pflichtteils ungültig; vorbehalten bleibt die Bestimmung über urteilsunfähige Nachkommen.
+
+[^art_531-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### III. Durchführung
 
@@ -5832,7 +6178,7 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 <sup>2</sup> …[^art_538-1]
 
-[^art_538-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (AS 2000 2355; BBl 1999 2829).
+[^art_538-1]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 ##### C. Voraussetzungen auf Seite des Erben
 
@@ -5893,7 +6239,12 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 <sup>1</sup> Das Kind ist vom Zeitpunkt der Empfängnis an unter dem Vorbehalt erbfähig, dass es lebendig geboren wird.
 
-<sup>2</sup> Wird es tot geboren, so fällt es für den Erbgang ausser Betracht.
+<sup>1bis</sup> Erfordert es die Wahrung seiner Interessen, so errichtet die Kindesschutzbehörde eine Beistandschaft.[^art_544-1]
+
+<sup>2</sup> Wird das Kind tot geboren, so fällt es für den Erbgang ausser Betracht.[^art_544-2]
+
+[^art_544-1]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_544-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### 4. Nacherben
 
@@ -5968,7 +6319,7 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 <sup>3</sup> …[^art_551-2]
 
 [^art_551-1]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^art_551-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (AS 2000 2355; BBl 1999 2829).
+[^art_551-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 ###### B. Siegelung <br>der Erbschaft
 
@@ -5980,15 +6331,18 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 ###### Art. 553
 
-<sup>1</sup> Die Aufnahme eines Inventars wird angeordnet:
+<sup>1</sup> Die Aufnahme eines Inventars wird angeordnet, wenn:
 
-- 1. wenn ein Erbe zu bevormunden ist oder unter Vormundschaft steht;
-- 2. wenn ein Erbe dauernd und ohne Vertretung abwesend ist;
-- 3. wenn einer der Erben sie verlangt.
+- 1. ein minderjähriger Erbe unter Vormundschaft steht oder zu stellen ist;
+- 2. ein Erbe dauernd und ohne Vertretung abwesend ist;
+- 3. einer der Erben oder die Erwachsenenschutzbehörde es verlangt;
+- 4. ein volljähriger Erbe unter umfassender Beistandschaft steht oder unter sie zu stellen ist.[^art_553-1]
 
 <sup>2</sup> Sie erfolgt nach den Vorschriften des kantonalen Rechtes und ist in der Regel binnen zwei Monaten seit dem Tode des Erblassers durchzuführen.
 
 <sup>3</sup> Die Aufnahme eines Inventars kann durch die kantonale Gesetzgebung für weitere Fälle vorgeschrieben werden.
+
+[^art_553-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### D. Erbschaftsverwaltung
 
@@ -6005,7 +6359,9 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 <sup>2</sup> Hat der Erblasser einen Willensvollstrecker bezeichnet, so ist diesem die Verwaltung zu übergeben.
 
-<sup>3</sup> Stirbt eine bevormundete Person, so liegt, wenn keine andere Anordnung getroffen wird, die Erbschaftsverwaltung dem Vormunde ob.
+<sup>3</sup> Stand die verstorbene Person unter einer Beistandschaft, welche die Vermögensverwaltung umfasst, so obliegt dem Beistand auch die Erbschaftsverwaltung, sofern nichts anderes angeordnet wird.[^art_554-1]
+
+[^art_554-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### II. Bei unbekannten Erben
 
@@ -6071,7 +6427,7 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 ###### Art. 561[^art_561-1]
 
-[^art_561-1]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191).
+[^art_561-1]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1988 (AS 1986 122; BBl 1979 II 1191).
 
 ###### III. Vermächtnisnehmer
 
@@ -6305,7 +6661,7 @@ Schlägt ein Vermächtnisnehmer das Vermächtnis aus, so fällt es zugunsten des
 
 ###### Art. 587
 
-<sup>1</sup> Nach Abschluss des Inventars wird jeder Erbe aufgefordert, sich <br>binnen Monatsfrist über den Erwerb der Erbschaft zu erklären.
+<sup>1</sup> Nach Abschluss des Inventars wird jeder Erbe aufgefordert, sich binnen Monatsfrist über den Erwerb der Erbschaft zu erklären.
 
 <sup>2</sup> Wo die Umstände es rechtfertigen, kann die zuständige Behörde zur Einholung von Schätzungen, zur Erledigung von streitigen Ansprüchen u. dgl. eine weitere Frist einräumen.
 
@@ -6598,7 +6954,7 @@ Erhält ein Erbe bei der Teilung eine Erbschaftssache, die für Schulden des Erb
 
 ###### Art. 616[^art_616-1]
 
-[^art_616-1]: Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche Bodenrecht (AS 1993 1410; BBl 1988 III 953).
+[^art_616-1]: Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche Bodenrecht, mit Wirkung seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
 
 ###### IV. Grundstücke
 
@@ -6621,7 +6977,7 @@ Grundstücke sind den Erben zum Verkehrswert anzurechnen, der ihnen im Zeitpunkt
 <sup>2</sup> …[^art_618-2]
 
 [^art_618-1]: Fassung gemäss Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^art_618-2]: Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
+[^art_618-2]: Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972, mit Wirkung seit 15. Febr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
 
 ###### V. Landwirtschaftliche <br>Gewerbe und Grundstücke
 
@@ -6636,7 +6992,7 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 ###### Art. 620–625[^art_620-1]
 
-[^art_620-1]: Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche Bodenrecht (AS 1993 1410; BBl 1988 III 953).
+[^art_620-1]: Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche Bodenrecht, mit Wirkung seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
 
 ###### A. Ausgleichungspflicht <br>der Erben
 
@@ -6700,7 +7056,7 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 ###### Art. 633[^art_633-1]
 
-[^art_633-1]: Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
+[^art_633-1]: Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972, mit Wirkung seit 15. Febr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
 
 ###### A. Abschluss <br>des Vertrages
 
@@ -7057,7 +7413,7 @@ Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewer
 <sup>2</sup> Grundstücke im Sinne dieses Gesetzes sind:
 
 - 1. die Liegenschaften;
-- 2. die in das Grundbuch aufgenommenen selbständigen <br>und dauernden Rechte;
+- 2. die in das Grundbuch aufgenommenen selbständigen und dauernden Rechte;
 - 3. die Bergwerke;
 - 4. die Miteigentumsanteile an Grundstücken.
 
@@ -7069,7 +7425,7 @@ Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewer
 [^art_655-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
 [^art_655-2]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 
-###### II. Unselbststän-diges Eigentum
+###### II. Unselbstständiges Eigentum
 
 ###### Art. 655*a*[^art_655a-1]
 
@@ -7103,7 +7459,7 @@ Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewer
 
 ###### Art. 658
 
-<sup>1</sup> Die Aneignung eines im Grundbuch eingetragenen Grundstückes kann nur stattfinden, wenn dieses nach Ausweis des Grundbuches <br>herrenlos ist.
+<sup>1</sup> Die Aneignung eines im Grundbuch eingetragenen Grundstückes kann nur stattfinden, wenn dieses nach Ausweis des Grundbuches herrenlos ist.
 
 <sup>2</sup> Die Aneignung von Land, das nicht im Grundbuch aufgenommen ist, steht unter den Bestimmungen über die herrenlosen Sachen.
 
@@ -7201,9 +7557,7 @@ Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitz
 
 <sup>1</sup> Das Grundeigentum geht unter mit der Löschung des Eintrages sowie mit dem vollständigen Untergang des Grundstückes.
 
-<sup>2</sup> Der Zeitpunkt, auf den im Falle der Enteignung der Verlust eintritt, wird durch das Enteignungsrecht des Bundes und der Kantone bestimmt.[^art_666-1]
-
-[^art_666-1]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+<sup>2</sup> Der Zeitpunkt, auf den im Falle der Enteignung der Verlust eintritt, wird durch das Enteignungsrecht des Bundes und der Kantone bestimmt.
 
 ###### D. Richterliche Massnahmen
 
@@ -7431,7 +7785,7 @@ Fügt ein Grundeigentümer bei rechtmässiger Bewirtschaftung seines Grundstück
 
 [^art_682-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
 [^art_682-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^art_682-3]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953).
+[^art_682-3]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), mit Wirkung seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 
 ###### 5. Vorkaufsrecht an landwirtschaftlichen <br>Gewerben und Grundstücken
 
@@ -7444,7 +7798,7 @@ Für die Vorkaufsrechte an landwirtschaftlichen Gewerben und Grundstücken gilt 
 
 ###### Art. 683[^art_683-1]
 
-[^art_683-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953).
+[^art_683-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), mit Wirkung seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 
 ###### III. Nachbarrecht
 
@@ -7826,7 +8180,7 @@ Eigentümer von Trinkwasserversorgungen können auf dem Wege der Enteignung die 
 - 1. die Auslagen für den laufenden Unterhalt, für Reparaturen und Erneuerungen der gemeinschaftlichen Teile des Grundstückes und Gebäudes sowie der gemeinschaftlichen Anlagen und Einrichtungen;
 - 2. die Kosten der Verwaltungstätigkeit einschliesslich der Entschädigung des Verwalters;
 - 3. die den Stockwerkeigentümern insgesamt auferlegten öffentlich-rechtlichen Beiträge und Steuern;
-- 4. die Zins- und Amortisationszahlungen an Pfandgläubiger, <br>denen die Liegenschaft haftet oder denen sich die Stockwerkeigentümer solidarisch verpflichtet haben.
+- 4. die Zins- und Amortisationszahlungen an Pfandgläubiger, denen die Liegenschaft haftet oder denen sich die Stockwerkeigentümer solidarisch verpflichtet haben.
 
 <sup>3</sup> Dienen bestimmte gemeinschaftliche Bauteile, Anlagen oder Einrichtungen einzelnen Stockwerkeinheiten nicht oder nur in ganz geringem Masse, so ist dies bei der Verteilung der Kosten zu berücksichtigen.
 
@@ -8317,7 +8671,7 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 ###### Art. 747[^art_747-1]
 
-[^art_747-1]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191).
+[^art_747-1]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1988 (AS 1986 122; BBl 1979 II 1191).
 
 ###### III. Untergang
 
@@ -8806,7 +9160,7 @@ Für die Entstehung der öffentlich-rechtlichen Grundlasten und deren Wirkung ge
 
 ###### Art. 787
 
-Der Gläubiger kann die Ablösung der Grundlast verlangen nach Abrede und ferner:[^art_787-1]
+<sup>1</sup> Der Gläubiger kann die Ablösung der Grundlast verlangen nach Abrede und ferner:[^art_787-1]
 
 - 1. [^art_787-2] wenn das belastete Grundstück geteilt wird und er die Verlegung der Schuld auf die Teilstücke nicht akzeptiert;
 - 2. wenn der Eigentümer den Wert des Grundstückes vermindert und zum Ersatz dafür keine andern Sicherheiten bietet;
@@ -9306,7 +9660,7 @@ Die Übertragung der Forderung, für die eine Grundpfandverschreibung errichtet 
 
 [^art_836-1]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 
-###### II. Des Bundesprivatrechts
+###### II. Des Bundes- <br>privatrechts
 
 ###### 1. Fälle
 
@@ -9909,7 +10263,7 @@ Der gewerbsmässige Kauf auf Rückkauf wird dem Versatzpfande gleichgestellt.
 
 <sup>2</sup> …[^art_915-1]
 
-[^art_915-1]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
+[^art_915-1]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
 
 ##### Vierter Abschnitt: Die Pfandbriefe
 
@@ -10175,7 +10529,7 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 <sup>3</sup> …[^art_944-1]
 
-[^art_944-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953).
+[^art_944-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), mit Wirkung seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 
 ###### 3. Bücher
 
@@ -10840,9 +11194,9 @@ Für die Wirkungen der Ehe im Allgemeinen gilt das neue Recht, sobald das Bundes
 
 ###### Art. 8*a*[^art_8a-1]
 
-Die Frau, die sich unter dem bisherigen Recht verheiratet hat, kann binnen Jahresfrist seit Inkrafttreten des neuen Rechts gegenüber dem Zivilstandsbeamten erklären, sie stelle den Namen, den sie vor der Heirat trug, dem Familiennamen voran.
+Der Ehegatte, der vor dem Inkrafttreten der Änderung vom 30. September 2011 dieses Gesetzes seinen Namen bei der Eheschliessung geändert hat, kann jederzeit gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass er wieder seinen Ledignamen tragen will.
 
-[^art_8a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^art_8a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
 
 ###### 3. Bürgerrecht
 
@@ -11074,13 +11428,13 @@ Für die Anfechtung einer unter dem bisherigen Recht erfolgten Ehelicherklärung
 
 ###### 1. Hängige <br>Klagen
 
-###### Art. 13[^art_13-1]
+###### Art. 13[^art_13-2]
 
 <sup>1</sup> Eine beim Inkrafttreten des neuen Rechts hängige Klage wird nach dem neuen Recht beurteilt.
 
 <sup>2</sup> Die Wirkungen bis zum Inkrafttreten des neuen Rechts bestimmen sich nach dem bisherigen Recht.
 
-[^art_13-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_13-2]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
 ###### 2. Neue <br>Klagen
 
@@ -11108,25 +11462,48 @@ Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober
 
 [^art_13c-1]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
 
-##### V. Vormundschaft
+##### IVquater. Name des Kindes
 
-###### Art. 14
+###### Art. 13*d*[^art_13d-1]
 
-<sup>1</sup> Die Vormundschaft steht, sobald dieses Gesetz in Kraft getreten ist, unter den Bestimmungen des neuen Rechtes.
+<sup>1</sup> Führen die Eltern nach Inkrafttreten der Änderung vom 30. September 2011 dieses Gesetzes aufgrund einer Erklärung nach Artikel 8*a* dieses Titels keinen gemeinsamen Familiennamen mehr, so können sie binnen Jahresfrist seit Inkrafttreten des neuen Rechts erklären, dass das Kind den Ledignamen des Elternteils erhält, der diese Erklärung abgegeben hat.
 
-<sup>2</sup> Eine vor diesem Zeitpunkt eingetretene Bevormundung bleibt bestehen, ist aber durch die vormundschaftlichen Behörden mit dem neuen Recht in Einklang zu bringen.
+<sup>2</sup> Wurde die elterliche Sorge über ein Kind nicht miteinander verheirateter Eltern beiden Eltern oder dem Vater allein vor Inkrafttreten der Änderung vom 30. September 2011 dieses Gesetzes übertragen, so kann die in Artikel 270*a* Absätze 2 und 3 vorgesehene Erklärung binnen Jahresfrist seit Inkrafttreten des neuen Rechts abgegeben werden.
 
-<sup>3</sup> Bevormundungen, die nach bisherigem Recht eingetreten sind, nach dem neuen Recht aber nicht zulässig sein würden, sind aufzuheben, bleiben aber bis zum Zeitpunkte der Aufhebung in Kraft.
+<sup>3</sup> Die Zustimmung des Kindes ist gestützt auf Artikel 270*b* vorbehalten.
 
-##### VI. Fürsorgerische Freiheitsentziehung
+[^art_13d-1]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+
+##### V. Erwachsenenschutz
+
+###### 1. Bestehende Massnahmen
+
+###### Art. 14[^art_14-2]
+
+<sup>1</sup> Für den Erwachsenenschutz gilt das neue Recht, sobald die Änderung vom 19. Dezember 2008[^art_14-3] in Kraft getreten ist.
+
+<sup>2</sup> Personen, die nach bisherigem Recht entmündigt worden sind, stehen mit dem Inkrafttreten des neuen Rechts unter umfassender Beistandschaft. Die Erwachsenenschutzbehörde nimmt von Amtes wegen so bald wie möglich die erforderlichen Anpassungen an das neue Recht vor. So lange die Behörde im Fall erstreckter elterlicher Sorge nicht anders entschieden hat, sind die Eltern von der Inventarpflicht, der Pflicht zur periodischen Berichterstattung und Rechnungsablage und der Pflicht, für bestimmte Geschäfte die Zustimmung einzuholen, befreit.
+
+<sup>3</sup> Die übrigen nach bisherigem Recht angeordneten Massnahmen fallen spätestens drei Jahre nach dem Inkrafttreten der Änderung vom 19. Dezember 2008 dahin, sofern die Erwachsenenschutzbehörde sie nicht in eine Massnahme des neuen Rechts überführt hat.
+
+<sup>4</sup> Hat ein Arzt gestützt auf Artikel 397*b* Absatz 2 in der Fassung vom 1. Januar 1981[^art_14-4] für eine psychisch kranke Person eine unbefristete fürsorgerische Freiheitsentziehung angeordnet, so bleibt diese Massnahme bestehen. Die Einrichtung teilt der Erwachsenenschutzbehörde spätestens sechs Monate nach dem Inkrafttreten des neuen Rechts mit, ob sie die Voraussetzungen der Unterbringung weiterhin für erfüllt erachtet. Die Erwachsenenschutzbehörde nimmt nach den Bestimmungen über die periodische Überprüfung die erforderlichen Abklärungen vor und bestätigt gegebenenfalls den Unterbringungsentscheid.
+
+[^art_14-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_14-3]: AS 2011 725
+[^art_14-4]: AS 1980 31
+
+###### 2. Hängige Verfahren
 
 ###### Art. 14*a*[^art_14a-1]
 
-<sup>1</sup> Sobald die Gesetzesänderung vom 6. Oktober 1978 in Kraft ist, steht die fürsorgerische Freiheitsentziehung unter dem neuen Recht.
+<sup>1</sup> Hängige Verfahren werden mit dem Inkrafttreten der Änderung vom 19. Dezember 2008[^art_14a-2] von der neu zuständigen Behörde weitergeführt.
 
-<sup>2</sup> Wer sich zu diesem Zeitpunkt in einer Anstalt befindet, ist binnen eines Monats über sein Recht, den Richter anzurufen, zu unterrichten.
+<sup>2</sup> Das neue Verfahrensrecht findet Anwendung.
 
-[^art_14a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31; BBl 1977 III 1).
+<sup>3</sup> Die Behörde entscheidet darüber, ob und wieweit das bisherige Verfahren ergänzt werden muss.
+
+[^art_14a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978 (AS 1980 31; BBl 1977 III 1). Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_14a-2]: AS 2011 725
 
 #### D. Erbrecht
 
@@ -11321,7 +11698,7 @@ Die Kündbarkeit der Pfandforderungen und die Übertragung der Pfandtitel werden
 
 <sup>3</sup> …[^art_33-1]
 
-[^art_33-1]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
+[^art_33-1]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
 
 ###### 10. Fortdauer <br>des bisherigen Rechts für bisherige <br>Pfandarten
 
@@ -11393,11 +11770,11 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 ###### 2. Amtliche Vermessung <br>a. …
 
-###### Art. 39[^art_39-2]
+###### Art. 39[^art_39-3]
 
 …
 
-[^art_39-2]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817)
+[^art_39-3]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817)
 
 ###### b. Verhältnis <br>zum Grundbuch
 
@@ -11514,13 +11891,13 @@ Mit dem Inkrafttreten dieses Gesetzes sind die zivilrechtlichen Bestimmungen der
 
 <sup>2</sup> Soweit das neue Recht zu seiner Ausführung notwendig der Ergänzung durch kantonale Anordnungen bedarf, sind die Kantone verpflichtet, solche aufzustellen, und können sie vorläufig auf dem Verordnungswege erlassen.[^art_52-1]
 
-<sup>3</sup> Die kantonalen Anordnungen zum Verwandtschafts-, Vormundschafts- und Registerrecht sowie über die Errichtung öffentlicher Urkunden bedürfen der Genehmigung des Bundes.[^art_52-2]
+<sup>3</sup> Die kantonalen Anordnungen zum Registerrecht bedürfen der Genehmigung des Bundes.[^art_52-2]
 
-<sup>4</sup> Kantonale Anordnungen zu den übrigen Bestimmungen des Zivilgesetzbuches bedürfen nur dann einer Genehmigung, wenn sie im Anschluss an eine Änderung des Bundesrechts erlassen werden.[^art_52-3]
+<sup>4</sup> Die übrigen kantonalen Anordnungen sind dem Bundesamt für Justiz zur Kenntnis zu bringen.[^art_52-3]
 
 [^art_52-1]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^art_52-2]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^art_52-3]: Eingefügt durch Ziff. II 21 des BG vom 15. Dez 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^art_52-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_52-3]: Eingefügt durch Ziff. II 21 des BG vom 15. Dez 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333). Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ##### II. Ersatzverordnungen <br>des Bundes
 
@@ -11582,7 +11959,7 @@ Die Wasserrechtsverleihungen an öffentlichen Gewässern können, sobald sie auf
 
 ##### Art. 57[^art_57-2]
 
-[^art_57-2]: Aufgehoben durch Art. 53 Abs. 1 Bst. b des BG vom 8. Nov. 1934 über die Banken und Sparkassen (AS 51 117; BBl 1934 I 171).
+[^art_57-2]: Aufgehoben durch Art. 53 Abs. 1 Bst. b des BG vom 8. Nov. 1934 über die Banken und Sparkassen, mit Wirkung seit 1. März 1935 (AS 51 117; BBl 1934 I 171).
 
 #### J. Schuldbetreibung <br>und Konkurs
 
@@ -11610,7 +11987,7 @@ Das Bundesgesetz vom 11. April 1889[^art_58-2] über Schuldbetreibung und Konkur
 
 [^art_59-1]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725, 1911 I 845).
 [^art_59-2]: [BS 2 737; AS 1972 2819 II 1, 1977 237 II 1, 1986 122 II 1. AS 1988 1776 Anhang Ziff. I Bst. a]. Siehe heute das IPRG vom 18. Dez. 1987 (SR 291).
-[^art_59-3]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191).
+[^art_59-3]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1988 (AS 1986 122; BBl 1979 II 1191).
 
 #### L. Aufhebung <br>von Bundeszivilrecht
 
@@ -12391,12 +12768,8 @@ Inhaltsverzeichnis
 
 E. Ersatzverfügung Art. 487
 
-G. Stiftungen Art. 493
-
 Art. 616
 
 C. Kauf auf Rückkauf Art. 914
 
 D. Ordnung des Gewerbes Art. 915
-
-C. Sicherung der Ehefrau Art. 205
