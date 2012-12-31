@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20120101/it"
-version_date: "2012-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20130101/it"
+version_date: "2013-01-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,11 +13,11 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° gennaio 2012)
+del 10 dicembre 1907 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 64 della Costituzione federale[^preamble-1];[^preamble-2] <br>visto il messaggio del Consiglio federale del 28 maggio 1904,
+visto l’articolo 64 della Costituzione federale[^preamble-1] (Cost.);[^preamble-2] <br>visto il messaggio del Consiglio federale del 28 maggio 1904,
 
 decreta:
 
@@ -142,29 +142,33 @@ Chi è maggiorenne e capace di discernimento ha l’esercizio dei diritti civili
 
 ###### Art. 14[^art_14-1]
 
-È maggiorenne chi ha compiuto gli anni diciotto.
+È maggiorenne chi ha compiuto gli anni 18.
 
-[^art_14-1]: Nuovo testo giusta il n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921).
+[^art_14-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### c. …
 
 ###### Art. 15[^art_15-1]
 
-[^art_15-1]: Abrogato dal n. I 1 della LF del 7 ott. 1994 (RU 1995 1126; FF 1993 I 921).
+[^art_15-1]: Abrogato dal n. I 1 della LF del 7 ott. 1994, con effetto dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921).
 
-###### d. Discernimento
+###### d. Capacità di discernimento
 
-###### Art. 16
+###### Art. 16[^art_16-1]
 
-È capace di discernimento, nel senso di questa legge, qualunque persona che non sia priva della facoltà di agire ragionevolmente per effetto della sua età infantile o di infermità o debolezza mentale, di ebbrezza o di uno stato consimile.
+È capace di discernimento, nel senso di questa legge, qualunque persona che non sia priva della capacità di agire ragionevolmente per effetto della sua età infantile o di disabilità mentale, turba psichica, ebbrezza o stato consimile.
 
-###### III. Incapacità civile
+[^art_16-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+
+###### III. Incapacità d’agire
 
 ###### 1. In genere
 
-###### Art. 17
+###### Art. 17[^art_17-1]
 
-Le persone incapaci di discernimento, i minorenni e gli interdetti sono privati dell’esercizio dei diritti civili.
+Le persone incapaci di discernimento, i minorenni e le persone sotto curatela generale non hanno l’esercizio dei diritti civili.
+
+[^art_17-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### 2. Mancanza di discernimento
 
@@ -172,17 +176,59 @@ Le persone incapaci di discernimento, i minorenni e gli interdetti sono privati 
 
 Gli atti di chi è incapace di discernimento non producono alcun effetto giuridico, riservate le eccezioni stabilite dalla legge.
 
-###### 3. Minorenni od interdetti capaci di discernimento
+###### 3. Persone capaci di discernimento ma incapaci di agire
+
+###### a. Principio
 
 ###### Art. 19
 
-<sup>1</sup> I minorenni e gli interdetti capaci di discernimento non possono obbligarsi coi loro atti senza il consenso del loro legale rappresentante.
+<sup>1</sup> Le persone capaci di discernimento che non hanno l’esercizio dei diritti civili non possono assumere obbligazioni o rinunciare a diritti senza il consenso del loro rappresentante legale.[^art_19-1]
 
-<sup>2</sup> Senza questo consenso possono conseguire vantaggi gratuiti ed esercitare i diritti inerenti alla loro personalità.
+<sup>2</sup> Senza tale consenso possono conseguire vantaggi gratuiti e provvedere a piccole incombenze della vita quotidiana.[^art_19-2]
 
-<sup>3</sup> Essi sono tenuti a risarcire i danni cagionati con atti illeciti.[^art_19-1]
+<sup>3</sup> Essi sono tenuti a risarcire i danni cagionati con atti illeciti.[^art_19-3]
 
-[^art_19-1]: Nuovo testo giusta il n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^art_19-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_19-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_19-3]: Nuovo testo giusta il n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+
+###### b. Consenso del rappresentante legale
+
+###### Art. 19*a*[^art_19a-1]
+
+<sup>1</sup> Salvo che la legge disponga altrimenti, il consenso del rappresentante legale può essere espresso o tacito oppure consistere in una ratifica a posteriori.
+
+<sup>2</sup> L’altra parte è liberata se la ratifica non interviene entro un congruo termine che può fissare essa stessa o far fissare dal giudice.
+
+[^art_19a-1]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+
+###### c. Difetto <br>di ratifica
+
+###### Art. 19*b*[^art_19b-1]
+
+<sup>1</sup> In difetto di ratifica ad opera del rappresentante legale, ciascuna parte può ripetere le prestazioni che ha fatto. Tuttavia la persona che non ha l’esercizio dei diritti civili risponde soltanto dell’utile che la prestazione le ha procurato o di quanto si trovi ancora arricchita al momento della ripetizione o si sia spossessata in mala fede.
+
+<sup>2</sup> Se la persona che non ha l’esercizio dei diritti civili ha indotto l’altra parte a credere erroneamente il contrario, essa risponde del danno che le ha cagionato in tal modo.
+
+[^art_19b-1]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+
+###### 4. Diritti strettamente personali
+
+###### Art. 19*c*[^art_19c-1]
+
+<sup>1</sup> Le persone capaci di discernimento che non hanno l’esercizio dei diritti civili esercitano in piena autonomia i diritti strettamente personali; sono fatti salvi i casi nei quali la legge prevede il consenso del rappresentante legale.
+
+<sup>2</sup> Il rappresentante legale agisce in nome delle persone incapaci di discernimento, sempre che un diritto non sia tanto strettamente connesso con la personalità da escludere ogni rappresentanza.
+
+[^art_19c-1]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+
+###### IIIbis. Limitazione dell’esercizio dei diritti civili
+
+###### Art. 19*d*[^art_19d-1]
+
+L’esercizio dei diritti civili può essere limitato da una misura di protezione degli adulti.
+
+[^art_19d-1]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### IV. Parentela e affinità
 
@@ -224,11 +270,13 @@ Gli atti di chi è incapace di discernimento non producono alcun effetto giuridi
 
 ###### Art. 23
 
-<sup>1</sup> Il domicilio di una persona è nel luogo dove essa dimora con l’intenzione di stabilirvisi durevolmente.
+<sup>1</sup> Il domicilio di una persona è nel luogo dove essa dimora con l’intenzione di stabilirvisi durevolmente; la dimora a scopo di formazione o il collocamento di una persona in un istituto di educazione o di cura, in un ospedale o in un penitenziario non costituisce di per sé domicilio.[^art_23-1]
 
 <sup>2</sup> Nessuno può avere contemporaneamente il suo domicilio in più luoghi.
 
 <sup>3</sup> Questa disposizione non si applica al domicilio d’affari.
+
+[^art_23-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### b. Cambiamento di domicilio o dimora
 
@@ -238,23 +286,24 @@ Gli atti di chi è incapace di discernimento non producono alcun effetto giuridi
 
 <sup>2</sup> Si considera come domicilio di una persona il luogo dove dimora, quando non possa essere provato un domicilio precedente o quando essa abbia abbandonato il suo domicilio all’estero senza averne stabilito un altro nella Svizzera.
 
-###### c. Domicilio <br>di persone <br>dipendenti
+###### c. Domicilio <br>dei minorenni
 
 ###### Art. 25[^art_25-1]
 
 <sup>1</sup> Il domicilio del figlio sotto l’autorità parentale è quello dei genitori o, se i genitori non hanno un domicilio comune, quello del genitore che ne ha la custodia; negli altri casi, è determinante il luogo di dimora.
 
-<sup>2</sup> Il domicilio dei tutelati è nella sede dell’autorità tutoria.
+<sup>2</sup> Il domicilio dei minorenni sotto tutela è nella sede dell’autorità di protezione dei minori.[^art_25-2]
 
 [^art_25-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^art_25-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
-###### d. Dimora in uno stabilimento
+###### d. Domicilio <br>dei maggiorenni sotto curatela generale
 
-###### Art. 26
+###### Art. 26[^art_26-1]
 
-La dimora in un luogo allo scopo di frequentarvi le scuole e il collocamento in un istituto di educazione, in un ospizio od asilo, in una casa di salute, di pena o correzione, non costituiscono domicilio.[^art_26-1]
+Il domicilio dei maggiorenni sotto curatela generale è nella sede dell’autorità di protezione degli adulti.
 
-[^art_26-1]: Nuovo testo giusta il n. I del LF del 16 dic. 1983, in vigore dal 1° lug. 1985 (RU 1984 778; FF 1982 II 628).
+[^art_26-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ##### B. Protezione della personalità
 
@@ -375,10 +424,10 @@ La dimora in un luogo allo scopo di frequentarvi le scuole e il collocamento in 
 
 <sup>2</sup> …[^art_28l-2]
 
-<sup>3</sup> e 4[^art_28l-3]
+<sup>3</sup> e 4 ...[^art_28l-3]
 
 [^art_28l-1]: Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° lug. 1985 (RU 1984 778; FF 1982 II 628).
-[^art_28l-2]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355; FF 1999 2427).
+[^art_28l-2]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 [^art_28l-3]: Abrogati dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 ###### III. Diritto a nome
@@ -391,18 +440,28 @@ La dimora in un luogo allo scopo di frequentarvi le scuole e il collocamento in 
 
 <sup>2</sup> Ove alcuno subisca pregiudizio per il fatto che altri usurpi il proprio nome, può chiedere in giudizio la cessazione dell’usurpazione stessa. In caso di colpa può chiedere il risarcimento del danno, e quando la natura dell’offesa lo giustifichi, il pagamento di una somma a titolo di riparazione morale.
 
-###### 2. Cambiamento del nome
+###### 2. <br>Cambiamento <br>del nome
+
+###### a. In genere
 
 ###### Art. 30
 
-<sup>1</sup> Il governo del Cantone di domicilio può, per motivi gravi, concedere ad una persona il cambiamento del proprio nome.[^art_30-1]
+<sup>1</sup> Il governo del Cantone di domicilio può, per motivi degni di rispetto, autorizzare una persona a cambiare nome.[^art_30-1]
 
-<sup>2</sup> L’istanza degli sposi di portare il cognome della sposa a contare dalla celebrazione del matrimonio dev’essere accolta se giustificata da motivi degni di rispetto.[^art_30-2]
+<sup>2</sup> …[^art_30-2]
 
 <sup>3</sup> Chi da tale cambiamento fosse pregiudicato nei suoi diritti può contestarlo davanti al giudice, entro un anno da quando ne ebbe conoscenza.
 
-[^art_30-1]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^art_30-2]: Abrogato dal n. I 2 della LF del 25 giu. 1976 (RU 1977 237; FF 1974 II 1). Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+[^art_30-1]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^art_30-2]: Abrogato dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza), con effetto dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+
+###### b. In caso di <br>morte di un coniuge
+
+###### Art. 30*a*[^art_30a-1]
+
+In caso di morte di un coniuge, il coniuge superstite, se ha cambiato cognome in occasione del matrimonio, può dichiarare in ogni tempo all’ufficiale dello stato civile di voler riprendere il proprio cognome da celibe o nubile.
+
+[^art_30a-1]: Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
 
 ##### C. Principio e fine della <br>personalità
 
@@ -450,7 +509,7 @@ La morte di una persona può reputarsi provata ancorché nessuno ne abbia veduto
 
 <sup>2</sup> …[^art_35-1]
 
-[^art_35-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355; FF 1999 2427).
+[^art_35-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### 2. Procedura
 
@@ -859,9 +918,9 @@ La direzione ha il diritto e il dovere di curare gli interessi dell’associazio
 
 ###### Art. 69*a*[^art_69a-1]
 
-La direzione tiene la contabilità delle entrate e delle uscite nonché dello stato patrimoniale dell’associazione. Se l’associazione è obbligata a farsi iscrivere nel registro di commercio, si applicano le disposizioni del Codice delle obbligazioni[^art_69a-2] sulla contabilità commerciale.
+La direzione tiene i libri di commercio dell’associazione. Le disposizioni del Codice delle obbligazioni[^art_69a-2] concernenti la contabilità commerciale e la presentazione dei conti si applicano per analogia.
 
-[^art_69a-1]: Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^art_69a-1]: Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali (RU 2007 4791; FF 2002 2841, 2004 3545). Nuovo testo giusta il n. 1 dell’all. alla LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 [^art_69a-2]: RS 220
 
 ###### III. Ufficio di revisione
@@ -1027,11 +1086,9 @@ Gli organi della fondazione ed il modo di amministrarla sono determinati dall’
 
 ###### Art. 83*a*[^art_83a-1]
 
-<sup>1</sup> L’organo superiore della fondazione tiene i libri di commercio della fondazione conformemente alle disposizioni del Codice delle obbligazioni[^art_83a-2] sulla contabilità commerciale.
+L’organo superiore della fondazione tiene i libri di commercio della fondazione. Le disposizioni del Codice delle obbligazioni[^art_83a-2] concernenti la contabilità commerciale e la presentazione dei conti si applicano per analogia.
 
-<sup>2</sup> Se per conseguire il suo fine la fondazione esercita uno stabilimento d’indole commerciale, si applicano per analogia le disposizioni del Codice delle obbligazioni sul rendiconto e la pubblicazione del conto annuale della società anonima.
-
-[^art_83a-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni) (RU 2005 4545; FF 2003 7053 7093). Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^art_83a-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni) (RU 2005 4545; FF 2003 7053 7093). Nuovo testo giusta il n. 1 dell’all. alla LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 [^art_83a-2]: RS 220
 
 ###### III. Ufficio di revisione
@@ -1192,36 +1249,36 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 
 ##### G. Fondazioni di previdenza a favore del <br>personale
 
-###### Art. 89bis[^art_89bis-1]
+###### Art. 89*a*[^art_89a-1]
 
-<sup>1</sup> Per le istituzioni di previdenza a favore del personale, costituite in forma di fondazioni in virtù dell’articolo 331 del Codice delle obbligazioni[^art_89bis-2] si applicano inoltre le disposizioni seguenti.[^art_89bis-3]
+<sup>1</sup> Per le istituzioni di previdenza a favore del personale, costituite in forma di fondazioni in virtù dell’articolo 331 del Codice delle obbligazioni[^art_89a-2] si applicano inoltre le disposizioni seguenti.[^art_89a-3]
 
 <sup>2</sup> Gli organi della fondazione devono dare ai beneficiari tutte le informazioni necessarie su l’ordinamento, l’attività e lo stato finanziario della fondazione.
 
 <sup>3</sup> I lavoratori che pagano contributi alla fondazione partecipano all’amministrazione almeno in ragione dei medesimi. Essi eleggono tra sé, a misura del possibile, i loro rappresentanti.
 
-<sup>4</sup> …[^art_89bis-4]
+<sup>4</sup> …[^art_89a-4]
 
 <sup>5</sup> I beneficiari possono esigere giudizialmente prestazioni della fondazione, se hanno pagato contributi oppure se un tale diritto è loro conferito nell’ordinamento della medesima.
 
-<sup>6</sup> Per le fondazioni di previdenza a favore del personale che operano nel campo della previdenza professionale per la vecchiaia, i superstiti e l’invalidità vigono inoltre le seguenti disposizioni della legge federale del 25 giugno 1982[^art_89bis-5] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità concernenti:
+<sup>6</sup> Per le fondazioni di previdenza a favore del personale che operano nel campo della previdenza professionale per la vecchiaia, i superstiti e l’invalidità vigono inoltre le seguenti disposizioni della legge federale del 25 giugno 1982[^art_89a-5] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità concernenti:
 
-- 1. [^art_89bis-6] la definizione e i principi della previdenza professionale e del salario o reddito assicurabile (art. 1, 33*a* e 33*b*),
-- 2. gli acquisti supplementari per il prelievo anticipato della prestazione di vecchiaia (art. 13*a* cpv. 8[^art_89bis-7]),
+- 1. [^art_89a-6] la definizione e i principi della previdenza professionale e del salario o reddito assicurabile (art. 1, 33*a* e 33*b*),
+- 2. gli acquisti supplementari per il prelievo anticipato della prestazione di vecchiaia (art. 13*a* cpv. 8[^art_89a-7]),
 - 3. i beneficiari di prestazioni per i superstiti (art. 20*a*),
-- 3*a*. [^art_89bis-8] la proroga provvisoria del rapporto di assicurazione e il mantenimento del diritto alle prestazioni in caso di riduzione o soppressione della rendita dell’assicurazione per l’invalidità (art. 26*a*),
-- 4. [^art_89bis-9] l’adeguamento delle prestazioni regolamentari all’evoluzione dei prezzi (art. 36 cpv. 2–4),
+- 3*a*. [^art_89a-8] la proroga provvisoria del rapporto di assicurazione e il mantenimento del diritto alle prestazioni in caso di riduzione o soppressione della rendita dell’assicurazione per l’invalidità (art. 26*a*),
+- 4. [^art_89a-9] l’adeguamento delle prestazioni regolamentari all’evoluzione dei prezzi (art. 36 cpv. 2–4),
 - 5. la prescrizione dei diritti e la conservazione di documenti (art. 41),
-- 5*a*. [^art_89bis-10] l’utilizzazione, il trattamento e la comunicazione del numero d’assicurato dell’assicurazione vecchiaia e superstiti (art. 48 cpv. 4, 85*a* lett. f e 86*a* cpv. 2 lett. bbis),
+- 5*a*. [^art_89a-10] l’utilizzazione, il trattamento e la comunicazione del numero d’assicurato dell’assicurazione vecchiaia e superstiti (art. 48 cpv. 4, 85*a* lett. f e 86*a* cpv. 2 lett. bbis),
 - 6. la responsabilità (art. 52),
-- 7. [^art_89bis-11] l’abilitazione e i compiti degli organi di controllo (art. 52*a*–52*e*),
-- 8. [^art_89bis-12] l’integrità e la lealtà dei responsabili, i negozi giuridici con persone vicine e i conflitti d’interesse (art. 51*b*, 51*c* e 53*a*),
+- 7. [^art_89a-11] l’abilitazione e i compiti degli organi di controllo (art. 52*a*–52*e*),
+- 8. [^art_89a-12] l’integrità e la lealtà dei responsabili, i negozi giuridici con persone vicine e i conflitti d’interesse (art. 51*b*, 51*c* e 53*a*),
 - 9. la liquidazione parziale o totale (art. 53*b*–53*d*),
-- 10. [^art_89bis-13] lo scioglimento dei contratti (art. 53*e* e 53*f*),
+- 10. [^art_89a-13] lo scioglimento dei contratti (art. 53*e* e 53*f*),
 - 11. il fondo di garanzia (art. 56 cpv. 1 lett. c e cpv. 2–5, 56*a*, 57 e 59),
-- 12. [^art_89bis-14] la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*c*),
-- 13. ...[^art_89bis-15]
-- 14. [^art_89bis-16] la sicurezza finanziaria (art. 65 cpv. 1, 3 e 4, 66 cpv. 4, 67 <br>e 72*a*–72*g*),
+- 12. [^art_89a-14] la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*c*),
+- 13. ...[^art_89a-15]
+- 14. [^art_89a-16] la sicurezza finanziaria (art. 65 cpv. 1, 3 e 4, 66 cpv. 4, 67 <br>e 72*a*–72*g*),
 - 15. la trasparenza (art. 65*a*),
 - 16. le riserve (art. 65*b*),
 - 17. i contratti assicurativi tra istituti di previdenza e istituti d’assicurazione (art. 68 cpv. 3 e 4),
@@ -1230,25 +1287,47 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 - 20. le disposizioni penali (art. 75–79),
 - 21. il riscatto (art. 79*b*),
 - 22. il salario assicurabile e il reddito assicurabile (art. 79*c*),
-- 23. l’informazione degli assicurati (art. 86*b*).[^art_89bis-17]
+- 23. l’informazione degli assicurati (art. 86*b*).[^art_89a-17]
 
-[^art_89bis-1]: Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393).
-[^art_89bis-2]: RS 220
-[^art_89bis-3]: Nuovo testo giusta il n. II art. 2 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
-[^art_89bis-4]: Abrogato dal n. III della LF del 21 giu. 1996 (RU 1996 3067; FF 1996 I 493 509).
-[^art_89bis-5]: RS 831.40
-[^art_89bis-6]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427; FF 2007 5199).
-[^art_89bis-7]: L’art. 13*a* entrerà in vigore con una 11a revisione dell’AVS.
-[^art_89bis-8]: Introdotta dal n. 2 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^art_89bis-9]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
-[^art_89bis-10]: Introdotto dal n.1 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^art_89bis-11]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^art_89bis-12]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^art_89bis-13]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
-[^art_89bis-14]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^art_89bis-15]: Abrogato dal n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^art_89bis-16]: Nuovo testo giusta il n. II 1 della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^art_89bis-17]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RU 1983 797; FF 1976 I 113). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2431).
+[^art_89a-1]: Originario art. 89bis. Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393).
+[^art_89a-2]: RS 220
+[^art_89a-3]: Nuovo testo giusta il n. II art. 2 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
+[^art_89a-4]: Abrogato dal n. III della LF del 21 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 3067; FF 1996 I 493 509).
+[^art_89a-5]: RS 831.40
+[^art_89a-6]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427; FF 2007 5199).
+[^art_89a-7]: L’art. 13*a* è privo d’oggetto in seguito al rigetto dell’ 11a revisione dell’AVS del 3 ott. 2003 (FF 2004 3529).
+[^art_89a-8]: Introdotta dal n. 2 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^art_89a-9]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^art_89a-10]: Introdotto dal n.1 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^art_89a-11]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^art_89a-12]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^art_89a-13]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
+[^art_89a-14]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^art_89a-15]: Abrogato dal n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^art_89a-16]: Nuovo testo giusta il n. II 1 della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^art_89a-17]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RU 1983 797; FF 1976 I 113). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2431).
+
+### Titolo secondobis:[^titolo_secondobis_delle_collette_pubblic-1] Delle collette pubbliche
+
+[^titolo_secondobis_delle_collette_pubblic-1]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL; RS 171.10). Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+
+#### A. Difetto di amministrazione
+
+##### Art. 89*b*
+
+<sup>1</sup> Qualora non sia provveduto all’amministrazione o all’utilizzazione di beni raccolti mediante collette pubbliche per scopi di utilità pubblica, l’autorità competente ordina i provvedimenti necessari.
+
+<sup>2</sup> Essa può nominare un commissario o devolvere i beni a un’associazione o fondazione avente uno scopo quanto possibile affine a quello per il quale sono stati raccolti.
+
+<sup>3</sup> Le disposizioni sulla protezione degli adulti relative alle curatele si applicano per analogia al commissario.
+
+#### B. Competenza
+
+##### Art. 89*c*
+
+<sup>1</sup> È competente il Cantone nel quale è stata amministrata la maggior parte dei beni raccolti.
+
+<sup>2</sup> Salvo che il Cantone disponga altrimenti, è competente l’autorità incaricata di vigilare sulle fondazioni.
 
 ## Libro secondo: Del diritto di famiglia
 
@@ -1266,9 +1345,11 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 
 <sup>1</sup> Il fidanzamento è costituito dalla promessa nuziale.
 
-<sup>2</sup> I minorenni e gli interdetti non sono vincolati da una promessa nuziale fatta senza il consenso del loro rappresentante legale.
+<sup>2</sup> I minorenni non sono vincolati da una promessa nuziale fatta senza il consenso del loro rappresentante legale.[^art_90-1]
 
 <sup>3</sup> Il fidanzamento non dà azione per la celebrazione del matrimonio.
+
+[^art_90-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### B. Scioglimento del fidanzamento
 
@@ -1300,7 +1381,9 @@ Le azioni derivanti dal fidanzamento si prescrivono in un anno dalla rottura del
 
 <sup>1</sup> Per contrarre matrimonio, gli sposi devono aver compiuto il diciottesimo anno d’età ed essere capaci di discernimento.
 
-<sup>2</sup> Gli interdetti non possono contrarre matrimonio senza il consenso del rappresentante legale. Contro il diniego del consenso è dato il ricorso al giudice.
+<sup>2</sup> …[^art_94-1]
+
+[^art_94-1]: Abrogato dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### B. Impedimenti al matrimonio
 
@@ -1563,13 +1646,13 @@ Un coniuge può domandare il divorzio prima della scadenza del termine di due an
 
 ##### Capo terzo: Degli effetti del divorzio
 
-###### A. Situazione <br>dei coniugi <br>divorziati
+###### A. Cognome
 
-###### Art. 119
+###### Art. 119[^art_119-1]
 
-<sup>1</sup> Il coniuge che ha cambiato cognome conserva il cognome coniugale acquisito in occasione del matrimonio a meno che, entro un anno dal giudicato della sentenza, non dichiari all’ufficiale dello stato civile di volere riprendere il cognome originario o il cognome che portava prima del matrimonio.
+Il coniuge che ha cambiato cognome in occasione del matrimonio conserva il nuovo cognome anche dopo il divorzio; può tuttavia dichiarare in ogni tempo all’ufficiale dello stato civile di voler riprendere il proprio cognome da celibe o nubile.
 
-<sup>2</sup> Il divorzio non ha effetti sul diritto d’attinenza cantonale e comunale.
+[^art_119-1]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
 
 ###### B. Regime <br>matrimoniale e diritto successorio
 
@@ -1692,11 +1775,13 @@ Il giudice può decidere che il contributo di mantenimento sia aumentato o ridot
 
 ###### Art. 131
 
-<sup>1</sup> Se l’obbligo di mantenimento non è adempiuto, l’autorità tutoria o un altro servizio designato dal diritto cantonale aiuta in maniera adeguata e di regola gratuitamente l’avente diritto che ne faccia richiesta a ottenere l’esecuzione del contributo di mantenimento.
+<sup>1</sup> Se l’obbligo di mantenimento non è adempiuto, l’autorità di protezione dei minori[^art_131-1] o un altro servizio designato dal diritto cantonale aiuta in maniera adeguata e di regola gratuitamente l’avente diritto che ne faccia richiesta a ottenere l’esecuzione del contributo di mantenimento.
 
 <sup>2</sup> È fatta salva la competenza del diritto pubblico di disciplinare l’erogazione di anticipi allorché l’obbligato non adempia l’obbligo di mantenimento.
 
 <sup>3</sup> La pretesa di mantenimento passa, con i diritti ad essa connessi, all’ente pubblico nella misura in cui quest’ultimo assuma il mantenimento dell’avente diritto.
+
+[^art_131-1]: Nuova espr. giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391). Di detta mod. é tenuto conto in tutto il presente testo.
 
 ###### 2. Avvisi ai debitori e <br>garanzia
 
@@ -1722,15 +1807,15 @@ Il giudice può decidere che il contributo di mantenimento sia aumentato o ridot
 
 ###### Art. 134
 
-<sup>1</sup> A istanza di un genitore, del figlio o dell’autorità tutoria, il giudice modifica l’attribuzione dell’autorità parentale se fatti nuovi importanti lo esigono per il bene del figlio.
+<sup>1</sup> A istanza di un genitore, del figlio o dell’autorità di protezione dei minori, il giudice modifica l’attribuzione dell’autorità parentale se fatti nuovi importanti lo esigono per il bene del figlio.
 
 <sup>2</sup> Le condizioni per la modifica del contributo di mantenimento o del diritto alle relazioni personali sono rette dalle disposizioni sugli effetti della filiazione.
 
-<sup>3</sup> Se i genitori sono d’accordo oppure se uno di loro è deceduto, l’autorità tutoria è competente per un nuovo disciplinamento dell’autorità parentale e per l’approvazione di un contratto di mantenimento. Negli altri casi decide il giudice competente per la modifica della sentenza di divorzio.
+<sup>3</sup> Se i genitori sono d’accordo oppure se uno di loro è deceduto, l’autorità di protezione dei minori è competente per un nuovo disciplinamento dell’autorità parentale e per l’approvazione di un contratto di mantenimento. Negli altri casi decide il giudice competente per la modifica della sentenza di divorzio.
 
-<sup>4</sup> Se deve decidere sulla modifica dell’autorità parentale o del contributo di mantenimento di un figlio minorenne, il giudice modifica se del caso anche le relazioni personali; negli altri casi l’autorità tutoria decide della modifica delle relazioni personali.
+<sup>4</sup> Se deve decidere sulla modifica dell’autorità parentale o del contributo di mantenimento di un figlio minorenne, il giudice modifica se del caso anche le relazioni personali; negli altri casi l’autorità di protezione dei minori decide della modifica delle relazioni personali.
 
-##### …
+##### Capo quarto: …
 
 ###### Art. 135 a 149[^art_135-1]
 
@@ -1756,19 +1841,23 @@ Abrogati
 
 ##### B. Cognome
 
-###### Art. 160
+###### Art. 160[^art_160-1]
 
-<sup>1</sup> Il cognome coniugale è quello del marito.
+<sup>1</sup> Ciascun coniuge conserva il proprio cognome.
 
-<sup>2</sup> La sposa può tuttavia dichiarare all’ufficiale di stato civile di voler mantenere il proprio cognome, anteponendolo a quello coniugale.
+<sup>2</sup> Gli sposi possono tuttavia dichiarare all’ufficiale dello stato civile di voler assumere un cognome coniugale; possono scegliere tra il cognome da nubile o celibe della sposa o dello sposo.
 
-<sup>3</sup> Se già porta un siffatto doppio cognome, può anteporre soltanto il primo cognome.
+<sup>3</sup> Se mantengono ciascuno il proprio cognome, gli sposi determinano il cognome dei figli, scegliendolo tra i loro cognomi da celibe o nubile. In casi motivati, l’ufficiale dello stato civile può liberarli da quest’obbligo.
+
+[^art_160-1]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
 
 ##### C. Cittadinanza
 
-###### Art. 161
+###### Art. 161[^art_161-1]
 
-La moglie acquista la cittadinanza cantonale e l’attinenza comunale del marito senza perdere quella che aveva da nubile.
+Ciascun coniuge conserva la propria cittadinanza cantonale e attinenza comunale.
+
+[^art_161-1]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
 
 ##### D. Abitazione coniugale
 
@@ -1937,11 +2026,12 @@ Se un coniuge non adempie il suo obbligo di mantenimento, il giudice può ordina
 
 ###### Art. 179[^art_179-1]
 
-<sup>1</sup> Il giudice, ad istanza di un coniuge, adatta le misure alle nuove circostanze e se non sono più giustificate le revoca; per quanto concerne le relazioni personali e le misure di protezione del figlio, è fatta salva la competenza delle autorità di tutela.
+<sup>1</sup> Il giudice, ad istanza di un coniuge, adatta le misure alle nuove circostanze e se non sono più giustificate le revoca; per quanto concerne le relazioni personali e le misure di protezione del figlio, è fatta salva la competenza delle autorità di protezione dei minori[^art_179-2].
 
 <sup>2</sup> Se i coniugi tornano a convivere, le misure ordinate per la vita separata decadono, eccetto la separazione dei beni e le misure di protezione del figlio.
 
 [^art_179-1]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^art_179-2]: Nuova espr. giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 #### Titolo sesto[^titolo_sesto_del_regime_dei_beni_fra_i_c-1]: Del regime dei beni fra i coniugi
 
@@ -1951,7 +2041,7 @@ Se un coniuge non adempie il suo obbligo di mantenimento, il giudice può ordina
 
 ###### Art. 180[^art_180-1]
 
-[^art_180-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355; FF 1999 2427).
+[^art_180-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### A. Regime <br>ordinario
 
@@ -1975,7 +2065,9 @@ I coniugi sono sottoposti al regime della partecipazione agli acquisti in quanto
 
 <sup>1</sup> Chi intende stipulare una convenzione matrimoniale dev’essere capace di discernimento.
 
-<sup>2</sup> I minorenni e gli interdetti abbisognano del consenso del loro rappresentante legale.
+<sup>2</sup> I minorenni e i maggiorenni sotto curatela comprendente la stipulazione di una convenzione matrimoniale abbisognano del consenso del loro rappresentante legale.[^art_183-1]
+
+[^art_183-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### III. Forma
 
@@ -2007,9 +2099,7 @@ La convenzione matrimoniale si fa per atto pubblico firmato dalle persone contra
 
 ###### Art. 186[^art_186-1]
 
-…
-
-[^art_186-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355; FF 1999 2427).
+[^art_186-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### 3. Revoca
 
@@ -2043,7 +2133,7 @@ Se i coniugi vivono in comunione di beni ed uno di loro sia escusso per un propr
 
 <sup>2</sup> …[^art_190-1]
 
-[^art_190-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355; FF 1999 2427).
+[^art_190-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### 3. Cessazione
 
@@ -2071,9 +2161,7 @@ In caso di separazione dei beni, la liquidazione fra i coniugi è retta dalle no
 
 ###### Art. 194[^art_194-1]
 
-…
-
-[^art_194-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355; FF 1999 2427).
+[^art_194-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### F. Amministrazione della <br>sostanza di un coniuge da parte dell’altro
 
@@ -2628,17 +2716,13 @@ Se un bene è in comproprietà, il coniuge che provi d’avere un interesse prep
 
 ###### B. …
 
-###### Art. 253[^art_253-1]
-
-[^art_253-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355; FF 1999 2427).
-
 ##### Capo secondo: Della paternità del marito[^capo_secondo_della_paternità_del_marito-1]
 
 [^capo_secondo_della_paternità_del_marito-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### Art. 254[^art_254-1]
+###### Art. 253[^art_253-1]
 
-[^art_254-1]: Abrogato dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_253-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### A. Presunzione
 
@@ -2758,11 +2842,12 @@ Se un bene è in comproprietà, il coniuge che provi d’avere un interesse prep
 
 <sup>1</sup> Se il rapporto di filiazione esiste soltanto nei confronti della madre, il padre può riconoscere il figlio.
 
-<sup>2</sup> Se l’autore del riconoscimento è minorenne o interdetto, è necessario il consenso dei genitori o del tutore.
+<sup>2</sup> Se l’autore del riconoscimento è minorenne o sotto curatela generale o se l’autorità di protezione degli adulti l’ha ordinato, occorre il consenso del rappresentante legale.[^art_260-2]
 
 <sup>3</sup> Il riconoscimento avviene mediante dichiarazione davanti all’ufficiale di stato civile o per testamento o, se è pendente un’azione <br>d’accertamento della paternità, davanti al giudice.
 
 [^art_260-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_260-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### II. Contestazione
 
@@ -2846,9 +2931,9 @@ Se un bene è in comproprietà, il coniuge che provi d’avere un interesse prep
 [^capo_quarto_dell_adozione-1]: Originario capo terzo.
 [^capo_quarto_dell_adozione-2]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### A. Adozione di minori
+###### A. Adozione <br>di minorenni
 
-###### I. Condizioni <br>generali
+###### I. Condizioni generali
 
 ###### Art. 264[^art_264-1]
 
@@ -2887,9 +2972,10 @@ Il minorenne può essere adottato quando i futuri genitori adottivi gli abbiano 
 
 <sup>2</sup> Se è capace di discernimento, il suo consenso è necessario perché possa essere adottato.
 
-<sup>3</sup> Se è sotto tutela, è necessario il consenso dell’autorità di vigilanza sulle tutele, quand’anche sia capace di discernimento.
+<sup>3</sup> Se è sotto tutela, è necessario il consenso dell’autorità di protezione dei minori[^art_265-2], quand’anche sia capace di discernimento.
 
 [^art_265-1]: Nuovo testo giusta il n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^art_265-2]: Nuova espr. giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391). Di detta mod. é tenuto conto in tutto il presente testo.
 
 ###### V. Consenso dei genitori del sangue
 
@@ -2899,7 +2985,7 @@ Il minorenne può essere adottato quando i futuri genitori adottivi gli abbiano 
 
 <sup>1</sup> Per l’adozione è richiesto il consenso del padre e della madre <br>dell’adottando.
 
-<sup>2</sup> Il consenso dev’essere dato, oralmente o per scritto, all’autorità tutoria del domicilio o della dimora dei genitori o dell’adottando e registrato a verbale.
+<sup>2</sup> Il consenso dev’essere dato, oralmente o per scritto, all’autorità di protezione dei minori del domicilio o della dimora dei genitori o dell’adottando e registrato a verbale.
 
 <sup>3</sup> È valido anche ove non indicasse i futuri genitori adottivi o questi non fossero ancora designati.
 
@@ -2934,7 +3020,7 @@ Si può prescindere dal consenso di un genitore:
 
 ###### Art. 265*d*[^art_265d-1]
 
-<sup>1</sup> Se il genitore del figlio collocato in vista di un’adozione non dà il consenso, l’autorità tutoria del domicilio del figlio decide, a richiesta di un ufficio per il collocamento o dei genitori adottivi e, di regola, prima del collocamento, se si possa prescindere da tale consenso.
+<sup>1</sup> Se il genitore del figlio collocato in vista di un’adozione non dà il consenso, l’autorità di protezione dei minori del domicilio del figlio decide, a richiesta di un ufficio per il collocamento o dei genitori adottivi e, di regola, prima del collocamento, se si possa prescindere da tale consenso.
 
 <sup>2</sup> Negli altri casi, la decisione è presa al momento dell’adozione.
 
@@ -2942,11 +3028,11 @@ Si può prescindere dal consenso di un genitore:
 
 [^art_265d-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
 
-###### B. Adozione di maggiorenni e interdetti
+###### B. Adozione di maggiorenni
 
 ###### Art. 266[^art_266-1]
 
-<sup>1</sup> Ove manchino discendenti, una persona maggiorenne o interdetta può essere adottata:
+<sup>1</sup> Ove manchino discendenti, una persona maggiorenne può essere adottata:[^art_266-2]
 
 - 1. se è durevolmente bisognosa di aiuto, per infermità mentale o fisica, ed i genitori adottivi le hanno prodigato cure durante almeno cinque anni;
 - 2. se durante la sua minore età, i genitori adottivi, per almeno cinque anni, le hanno prodigato cure e provveduto alla sua educazione;
@@ -2954,9 +3040,11 @@ Si può prescindere dal consenso di un genitore:
 
 <sup>2</sup> Un coniuge non può essere adottato senza il consenso dell’altro.
 
-<sup>3</sup> Per altro si applicano analogicamente le norme sull’adozione dei minorenni.
+<sup>3</sup> Per altro si applicano per analogia le disposizioni sull’adozione dei minorenni.[^art_266-3]
 
 [^art_266-1]: Nuovo testo giusta il n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^art_266-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_266-3]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### C. Effetti
 
@@ -2976,9 +3064,11 @@ Si può prescindere dal consenso di un genitore:
 
 ###### Art. 267*a*[^art_267a-1]
 
-Il figlio minorenne acquista la cittadinanza cantonale e l’attinenza comunale dei genitori adottivi in luogo e vece di quella anteriore.
+<sup>1</sup> Il figlio minorenne acquista la cittadinanza cantonale e l’attinenza comunale del genitore adottivo di cui porta il cognome, in luogo e vece di quelle anteriori.
 
-[^art_267a-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+<sup>2</sup> Il figlio minorenne di un coniuge, se adottato dall’altro coniuge, ha la cittadinanza cantonale e l’attinenza comunale del genitore di cui porta il cognome.
+
+[^art_267a-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
 
 ###### D. Procedura
 
@@ -3064,14 +3154,15 @@ L’azione deve essere proposta entro sei mesi dal momento in cui fu conosciuto 
 
 <sup>1</sup> La Confederazione esercita la vigilanza sul collocamento degli adottandi.
 
-<sup>2</sup> Chi si occupa di questi collocamenti a titolo professionale o in relazione alla sua professione deve avere un’autorizzazione; è fatto salvo il collocamento tramite gli organi di tutela.
+<sup>2</sup> Chi si occupa di questi collocamenti a titolo professionale o in relazione alla sua professione deve avere un’autorizzazione; è fatto salvo il collocamento da parte dell’autorità di protezione dei minori.[^art_269c-2]
 
 <sup>3</sup> Il Consiglio federale emana le norme esecutive e disciplina il concorso dell’autorità cantonale competente in materia di collocamento in vista d’adozione, nell’accertamento delle condizioni per l’autorizzazione e nella vigilanza.
 
-<sup>4</sup> …[^art_269c-2]
+<sup>4</sup> …[^art_269c-3]
 
 [^art_269c-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (FF 1971 II 85). Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RU 2002 3988; FF 1999 4799).
-[^art_269c-2]: Abrogato dal n. 15 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^art_269c-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_269c-3]: Abrogato dal n. 15 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
 #### Titolo ottavo: Degli effetti della filiazione[^titolo_ottavo_degli_effetti_della_filiaz-1]
 
@@ -3083,26 +3174,48 @@ L’azione deve essere proposta entro sei mesi dal momento in cui fu conosciuto 
 
 ###### A. Cognome
 
+###### I. Figlio di geni-tori coniugati
+
 ###### Art. 270[^art_270-1]
 
-<sup>1</sup> Se i genitori sono uniti in matrimonio, il figlio ne assume il cognome.
+<sup>1</sup> Se i genitori sono uniti in matrimonio e portano cognomi diversi, il figlio ne assume il cognome da celibe o nubile da essi scelto per i figli comuni in occasione del matrimonio.
 
-<sup>2</sup> Se i genitori non sono uniti in matrimonio, il figlio assume il cognome della madre ma, se costei porta un doppio cognome in seguito a un matrimonio precedente, soltanto il primo cognome.[^art_270-2]
+<sup>2</sup> Entro un anno dalla nascita del primo figlio, i genitori possono chiedere congiuntamente che il figlio porti il cognome da celibe o nubile dell’altro genitore.
 
-[^art_270-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^art_270-2]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
+<sup>3</sup> Se i genitori portano un cognome coniugale, il figlio assume tale cognome.
+
+[^art_270-1]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+
+###### II. Figlio di genitori non coniugati
+
+###### Art. 270*a*[^art_270a-1]
+
+<sup>1</sup> Se i genitori non sono uniti in matrimonio, il figlio assume il cognome da nubile della madre.
+
+<sup>2</sup> Se l’autorità di protezione dei minori attribuisce loro l’autorità parentale in comune, i genitori possono, entro un anno, dichiarare all’ufficiale dello stato civile che il figlio porterà il cognome da celibe del padre.[^art_270a-2]
+
+<sup>3</sup> Se è il solo detentore dell’autorità parentale, il padre può fare la stessa dichiarazione.
+
+[^art_270a-1]: Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^art_270a-2]: RU 2012 3227
+
+###### III. Consenso <br>del figlio
+
+###### Art. 270*b*[^art_270b-1]
+
+Il cognome del figlio che ha compiuto il dodicesimo anno di età può essere cambiato soltanto con il suo consenso.
+
+[^art_270b-1]: Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
 
 ###### B. Cittadinanza
 
 ###### Art. 271[^art_271-1]
 
-<sup>1</sup> Se i genitori sono uniti in matrimonio, il figlio segue la cittadinanza cantonale e l’attinenza comunale del padre.
+<sup>1</sup> Il figlio acquista la cittadinanza cantonale e l’attinenza comunale del genitore di cui porta il cognome.
 
-<sup>2</sup> Se i genitori non sono uniti in matrimonio, il figlio segue la cittadinanza cantonale e l’attinenza comunale della madre.
+<sup>2</sup> Se assume il cognome dell’altro genitore, il figlio minorenne ne acquista anche la cittadinanza cantonale e l’attinenza comunale, in luogo e vece di quelle anteriori.
 
-<sup>3</sup> Tuttavia, il figlio di genitori non coniugati che, essendo allevato sotto l’autorità del padre, ottiene di assumerne il cognome, ne segue anche la cittadinanza cantonale e l’attinenza comunale.
-
-[^art_271-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_271-1]: Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
 
 ###### C. Doveri vicendevoli
 
@@ -3122,7 +3235,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 <sup>1</sup> I genitori che non sono detentori dell’autorità parentale o della custodia nonché il figlio minorenne hanno reciprocamente il diritto di conservare le relazioni personali indicate dalle circostanze.
 
-<sup>2</sup> Se l’esercizio o il mancato esercizio delle relazioni personali è pregiudizievole al figlio, oppure altri motivi lo esigono, l’autorità tutoria può richiamare ai loro doveri i genitori, gli affilianti o il figlio e dare loro istruzioni.
+<sup>2</sup> Se l’esercizio o il mancato esercizio delle relazioni personali è pregiudizievole al figlio, oppure altri motivi lo esigono, l’autorità di protezione dei minori può richiamare ai loro doveri i genitori, gli affilianti o il figlio e dare loro istruzioni.
 
 <sup>3</sup> Il padre o la madre può esigere che il suo diritto all’esercizio delle relazioni personali sia regolato.
 
@@ -3154,7 +3267,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 ###### Art. 275[^art_275-1]
 
-<sup>1</sup> L’autorità tutoria del domicilio del figlio è competente per le misure in merito alle relazioni personali; è pure competente l’autorità tutoria del luogo di dimora del figlio se quest’ultima ha già preso o prende misure a protezione del figlio.
+<sup>1</sup> L’autorità di protezione dei minori del domicilio del figlio è competente per le misure in merito alle relazioni personali; è pure competente l’autorità di protezione dei minori del luogo di dimora del figlio se quest’ultima ha già preso o prende misure a protezione del figlio.
 
 <sup>2</sup> Il giudice è competente a disciplinare le relazioni personali allorché attribuisce l’autorità parentale o la custodia secondo le disposizioni sul divorzio e a tutela dell’unione coniugale, oppure se modifica tale attribuzione o il contributo di mantenimento.
 
@@ -3219,10 +3332,10 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 <sup>1</sup> Il figlio può proporre azione contro il padre o la madre o contro ambedue per chiedere il mantenimento futuro e quello per l’anno precedente l’azione.
 
-<sup>2</sup> e 3 …[^art_279-2]
+<sup>2</sup> e 3[^art_279-2]
 
 [^art_279-1]: Nuovo testo il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^art_279-2]: Abrogati dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355; FF 1999 2427).
+[^art_279-2]: Abrogati dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### II e III …
 
@@ -3265,9 +3378,9 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 ###### Art. 287[^art_287-1]
 
-<sup>1</sup> I contratti circa l’obbligo di mantenimento vincolano il figlio soltanto se approvati dall’autorità tutoria.
+<sup>1</sup> I contratti circa l’obbligo di mantenimento vincolano il figlio soltanto se approvati dall’autorità di protezione dei minori.
 
-<sup>2</sup> I contributi per il mantenimento contrattualmente stabiliti possono essere modificati, salvo stipulazione contraria approvata dall’autorità di vigilanza sulle tutele.
+<sup>2</sup> I contributi per il mantenimento contrattualmente stabiliti possono essere modificati, salvo stipulazione contraria approvata dall’autorità di protezione dei minori.
 
 <sup>3</sup> Se il contratto è concluso in una procedura giudiziaria, l’approvazione è di competenza del giudice.
 
@@ -3281,7 +3394,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 <sup>2</sup> Tale convenzione vincola il figlio soltanto se:
 
-- 1. sia stata approvata dall’autorità di vigilanza sulle tutele, o dal giudice se conclusa in una procedura giudiziaria, e
+- 1. sia stata approvata dell’autorità di protezione dei minori, o dal giudice se conclusa in una procedura giudiziaria, e
 - 2. la somma a titolo di tacitazione sia stata pagata all’ufficio designato.
 
 [^art_288-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
@@ -3305,7 +3418,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 ###### Art. 290[^art_290-1]
 
-Se il padre o la madre non adempie l’obbligo di mantenimento, l’autorità tutoria o un altro ufficio designato dal diritto cantonale deve, ad istanza dell’altro genitore, prestare un aiuto appropriato e gratuito per l’esecuzione della pretesa di mantenimento.
+Se il padre o la madre non adempie l’obbligo di mantenimento, l’autorità di protezione dei minori o un altro ufficio designato dal diritto cantonale deve, ad istanza dell’altro genitore, prestare un aiuto appropriato e gratuito per l’esecuzione della pretesa di mantenimento.
 
 [^art_290-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
@@ -3374,9 +3487,10 @@ Se i genitori trascurano ostinatamente il loro obbligo di mantenimento o se vi �
 
 <sup>1</sup> Il figlio è soggetto, finché minorenne, all’autorità parentale.
 
-<sup>2</sup> I minorenni e gli interdetti non hanno autorità parentale.
+<sup>2</sup> I genitori minorenni o sotto curatela generale non hanno autorità parentale.[^art_296-2]
 
 [^art_296-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_296-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### II. Genitori <br>coniugati
 
@@ -3399,19 +3513,27 @@ Se i genitori trascurano ostinatamente il loro obbligo di mantenimento o se vi �
 
 <sup>1</sup> Se i genitori non sono uniti in matrimonio, l’autorità parentale spetta alla madre.
 
-<sup>2</sup> Se la madre è minorenne, interdetta, deceduta o privata dell’autorità parentale, l’autorità tutoria nomina un tutore al figlio o trasferisce al padre l’autorità parentale, secondo quanto richiesto dal bene del figlio.
+<sup>2</sup> Se la madre è minorenne o deceduta, privata dell’autorità parentale o sotto curatela generale, l’autorità di protezione dei minori trasferisce al padre l’autorità parentale oppure nomina un tutore al figlio, secondo quanto richiesto dal bene del figlio.[^art_298-2]
+
+<sup>3</sup> A richiesta congiunta dei genitori, l’autorità di protezione dei minori può trasferire l’autorità parentale da un genitore all’altro.[^art_298-3]
 
 [^art_298-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_298-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_298-3]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### 2. Autorità <br>parentale in <br>comune
 
 ###### Art. 298*a*[^art_298a-1]
 
-<sup>1</sup> A richiesta congiunta dei genitori, l’autorità tutoria attribuisce loro l’autorità parentale in comune, a condizione che ciò sia compatibile con il bene del figlio e che essi le sottopongano per approvazione una convenzione che determini la loro partecipazione alle cure del figlio e la ripartizione delle spese di mantenimento.
+<sup>1</sup> A richiesta congiunta dei genitori, l’autorità di protezione dei minori attribuisce loro l’autorità parentale in comune, a condizione che ciò sia compatibile con il bene del figlio e che essi le sottopongano per approvazione una convenzione che determini la loro partecipazione alle cure del figlio e la ripartizione delle spese di mantenimento.
 
-<sup>2</sup> A richiesta di un genitore, del figlio o dell’autorità tutoria, l’autorità di vigilanza sulle tutele modifica l’attribuzione dell’autorità parentale ove lo esiga, per il bene del figlio, un sostanziale cambiamento delle circostanze.
+<sup>2</sup> A richiesta di un genitore o del figlio o d’ufficio, l’autorità di protezione dei minori modifica l’attribuzione dell’autorità parentale ove lo esiga il bene del figlio a causa di un sostanziale cambiamento delle circostanze.[^art_298a-2]
+
+<sup>3</sup> Se era esercitata congiuntamente, alla morte di un genitore l’autorità parentale compete al genitore superstite.[^art_298a-3]
 
 [^art_298a-1]: Introdotto dal n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^art_298a-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_298a-3]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### IV. Patrigno e matrigna
 
@@ -3483,20 +3605,22 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 <sup>2</sup> Se ambedue i genitori sono detentori dell’autorità parentale, i terzi di buona fede possono presumere che ciascun genitore agisca con il consenso dell’altro.[^art_304-2]
 
-<sup>3</sup> Le disposizioni relative alla rappresentanza del tutelato sono applicabili per analogia, eccettuate quelle relative al concorso delle autorità tutorie.
+<sup>3</sup> I genitori non possono, in rappresentanza del figlio, contrarre fideiussioni, costituire fondazioni né fare donazioni, fatti salvi i regali d’uso.[^art_304-3]
 
 [^art_304-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 [^art_304-2]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^art_304-3]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
-###### b. Capacità del figlio
+###### b. Stato giuridico del figlio
 
 ###### Art. 305[^art_305-1]
 
-<sup>1</sup> Il figlio sotto l’autorità parentale ha la capacità limitata di una persona sotto tutela.
+<sup>1</sup> Il figlio capace di discernimento e sotto autorità parentale può, nei limiti posti dal diritto delle persone, acquistare diritti e contrarre obbligazioni con atti propri, nonché esercitare diritti strettamente personali.[^art_305-2]
 
 <sup>2</sup> La sostanza del figlio risponde per le costui obbligazioni senza riguardo ai diritti dei genitori sulla medesima.
 
 [^art_305-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_305-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### 2. Nei rapporti interni della comunione
 
@@ -3504,9 +3628,13 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 <sup>1</sup> Il figlio sotto l’autorità parentale e capace di discernimento può agire per la comunione domestica col consenso dei genitori, e in tal caso non obbliga se stesso, ma i genitori.
 
-<sup>2</sup> Quando in un determinato affare i genitori abbiano interessi in collisione con quelli del figlio, s’applicano le disposizioni sulla curatela di rappresentanza.
+<sup>2</sup> Se i genitori sono impediti di agire o i loro interessi in un affare sono in collisione con quelli del figlio, l’autorità di protezione dei minori nomina un curatore o provvede essa stessa all’affare.[^art_306-2]
+
+<sup>3</sup> In caso di collisione di interessi, i poteri dei genitori decadono per legge nell’affare di cui si tratta.[^art_306-3]
 
 [^art_306-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_306-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_306-3]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### C. Protezione del figlio
 
@@ -3514,11 +3642,11 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 ###### Art. 307[^art_307-1]
 
-<sup>1</sup> Se il bene del figlio è minacciato e i genitori non vi rimediano o non sono in grado di rimediarvi, l’autorità tutoria ordina le misure opportune per la protezione del figlio.
+<sup>1</sup> Se il bene del figlio è minacciato e i genitori non vi rimediano o non sono in grado di rimediarvi, l’autorità di protezione dei minori ordina le misure opportune per la protezione del figlio.
 
-<sup>2</sup> L’autorità tutoria vi è parimenti tenuta riguardo ai figli collocati presso genitori affilianti o viventi altrimenti fuori della comunione domestica dei genitori.
+<sup>2</sup> L’autorità di protezione dei minori vi è parimenti tenuta riguardo ai figli collocati presso genitori affilianti o viventi altrimenti fuori della comunione domestica dei genitori.
 
-<sup>3</sup> L’autorità tutoria può segnatamente ammonire i genitori, gli affilianti od il figlio, impartire loro istruzioni per la cura, l’educazione o l’istruzione e designare una persona o un ufficio idoneo che abbia diritto di controllo e informazione.
+<sup>3</sup> L’autorità di protezione dei minori può segnatamente ammonire i genitori, gli affilianti od il figlio, impartire loro istruzioni per la cura, l’educazione o l’istruzione e designare una persona o un ufficio idoneo che abbia diritto di controllo e informazione.
 
 [^art_307-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
@@ -3528,9 +3656,9 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 ###### Art. 308[^art_308-1]
 
-<sup>1</sup> Se le circostanze lo richiedono, l’autorità tutoria nomina al figlio un curatore, perché consigli ed aiuti i genitori nella cura del figlio.
+<sup>1</sup> Se le circostanze lo richiedono, l’autorità di protezione dei minori nomina al figlio un curatore, perché consigli ed aiuti i genitori nella cura del figlio.
 
-<sup>2</sup> L’autorità tutoria può conferire al curatore speciali poteri, segnatamente la rappresentanza del figlio per salvaguardarne il diritto al mantenimento o diritti d’altra natura e la vigilanza delle relazioni personali.
+<sup>2</sup> L’autorità di protezione dei minori può conferire al curatore speciali poteri, segnatamente la rappresentanza del figlio per salvaguardarne il diritto al mantenimento o diritti d’altra natura e la vigilanza delle relazioni personali.
 
 <sup>3</sup> L’autorità parentale può essere corrispondentemente limitata.
 
@@ -3540,11 +3668,11 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 ###### Art. 309[^art_309-1]
 
-<sup>1</sup> L’autorità tutoria, a richiesta della nubile gravida o tosto che sia informata del parto, nomina al nascituro o all’infante un curatore che provveda all’accertamento della filiazione paterna e consigli e assista la madre nel modo richiesto dalle circostanze.
+<sup>1</sup> L’autorità di protezione dei minori, a richiesta della nubile gravida o tosto che sia informata del parto, nomina al nascituro o all’infante un curatore che provveda all’accertamento della filiazione paterna e consigli e assista la madre nel modo richiesto dalle circostanze.
 
-<sup>2</sup> L’autorità tutoria prende la stessa misura qualora la filiazione sia stata tolta per contestazione.
+<sup>2</sup> L’autorità di protezione dei minori prende la stessa misura qualora la filiazione sia stata tolta per contestazione.
 
-<sup>3</sup> Se la filiazione è stata accertata o se l’azione di paternità non è stata promossa entro due anni dalla nascita, l’autorità tutoria, su proposta del curatore, decide se si debba por fine alla curatela o ordinare altre misure per la protezione del figlio.
+<sup>3</sup> Se la filiazione è stata accertata o se l’azione di paternità non è stata promossa entro due anni dalla nascita, l’autorità di protezione dei minori, su proposta del curatore, decide se si debba por fine alla curatela o ordinare altre misure per la protezione del figlio.
 
 [^art_309-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
@@ -3552,21 +3680,21 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 ###### Art. 310[^art_310-1]
 
-<sup>1</sup> Quando il figlio non possa essere altrimenti sottratto al pericolo, l’autorità tutoria deve toglierlo alla custodia dei genitori, o dei terzi presso cui egli si trova, e ricoverarlo convenientemente.
+<sup>1</sup> Quando il figlio non possa essere altrimenti sottratto al pericolo, l’autorità di protezione dei minori deve toglierlo alla custodia dei genitori, o dei terzi presso cui egli si trova, e ricoverarlo convenientemente.
 
-<sup>2</sup> L’autorità tutoria, ad istanza dei genitori o del figlio, prende la stessa misura nel caso in cui le relazioni siano così gravemente turbate che non si possa più esigere ragionevolmente la convivenza ulteriore e, secondo le circostanze, non si possa rimediare altrimenti.
+<sup>2</sup> L’autorità di protezione dei minori, ad istanza dei genitori o del figlio, prende la stessa misura nel caso in cui le relazioni siano così gravemente turbate che non si possa più esigere ragionevolmente la convivenza ulteriore e, secondo le circostanze, non si possa rimediare altrimenti.
 
-<sup>3</sup> L’autorità tutoria può vietare ai genitori di riprendere il figlio vissuto per lungo tempo presso genitori affilianti qualora il suo sviluppo possa esserne seriamente pregiudicato.
+<sup>3</sup> L’autorità di protezione dei minori può vietare ai genitori di riprendere il figlio vissuto per lungo tempo presso genitori affilianti qualora il suo sviluppo possa esserne seriamente pregiudicato.
 
 [^art_310-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### IV. Privazione dell’autorità parentale
+###### IV. Privazione dell’autorità <br>parentale
 
-###### 1. Da parte <br>dell’autorità <br>di vigilanza <br>sulle tutele
+###### 1. D’ufficio
 
 ###### Art. 311[^art_311-1]
 
-<sup>1</sup> Se altre misure per la protezione del figlio sono rimaste infruttuose o sembrano a priori insufficienti, l’autorità di vigilanza sulle tutele priva i genitori della loro autorità:
+<sup>1</sup> Se altre misure per la protezione del figlio sono rimaste infruttuose o appaiono a priori insufficienti, l’autorità di protezione dei minori priva i genitori dell’autorità parentale:[^art_311-2]
 
 - 1. quando per inesperienza, malattia, infermità, assenza o analoghi motivi non sono in grado di esercitarla debitamente;
 - 2. quando non si sono curati seriamente del figlio o hanno violato gravemente i loro doveri nei suoi confronti.
@@ -3576,17 +3704,19 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 <sup>3</sup> Salvo esplicita disposizione contraria, la privazione dell’autorità parentale vale anche riguardo ai figli nascituri.
 
 [^art_311-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_311-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
-###### 2. Da parte <br>dell’autorità tutoria
+###### 2. Col consenso dei genitori
 
 ###### Art. 312[^art_312-1]
 
-L’autorità tutoria priva i genitori della loro autorità:
+L’autorità di protezione dei minori priva i genitori dell’autorità parentale:[^art_312-2]
 
 - 1. quando ne facciano richiesta per motivi gravi;
 - 2. quando abbiano dato il consenso ad un’adozione futura del figlio da parte di terzi non designati.
 
 [^art_312-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_312-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### V. Modificazione delle <br>circostanze
 
@@ -3605,25 +3735,49 @@ L’autorità tutoria priva i genitori della loro autorità:
 
 ###### Art. 314[^art_314-1]
 
-La procedura è stabilita dal diritto cantonale, riservate le seguenti norme:
+<sup>1</sup> Le disposizioni sulla procedura davanti all’autorità di protezione degli adulti si applicano per analogia.
 
-- 1. [^art_314-2] prima di ordinare una misura a protezione del figlio, l’autorità tutoria o il terzo incaricato lo sentono personalmente e in modo appropriato, a meno che la sua età o altri motivi gravi vi si oppongano;
-- 2. l’autorità disponente o di ricorso può togliere l’effetto sospensivo al ricorso contro una misura ordinata per proteggere il figlio.
+<sup>2</sup> Nei casi idonei l’autorità di protezione dei minori può ingiungere ai genitori di tentare una mediazione.
 
-[^art_314-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^art_314-2]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+<sup>3</sup> Se istituisce una curatela, l’autorità di protezione dei minori stabilisce nel dispositivo della decisione i compiti del curatore e le eventuali restrizioni dell’autorità parentale.
 
-###### 2. In caso di privazione della libertà a scopo d’assistenza
+[^art_314-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+
+###### 2. Audizione <br>del figlio
 
 ###### Art. 314*a*[^art_314a-1]
 
-<sup>1</sup> Se il figlio è collocato in uno stabilimento da un’autorità, si applicano per analogia le disposizioni sulla decisione giudiziaria e sulla procedura in caso di privazione della libertà a scopo d’assistenza riguardo a persone maggiorenni o interdette.
+<sup>1</sup> Il figlio è sentito personalmente e in maniera adeguata dall’autorità di protezione dei minori o da un terzo incaricato, eccetto che la sua età o altri motivi gravi vi si oppongano.
 
-<sup>2</sup> Il figlio che non abbia ancora compiuto i sedici anni non può chiedere lui stesso la decisione giudiziaria.
+<sup>2</sup> Nel verbale dell’audizione sono registrate soltanto le risultanze essenziali per la decisione. I genitori vengono informati su tali risultanze.
 
-<sup>3</sup> In caso di pericolo nel ritardo o di malattia psichica del figlio, i Cantoni possono attribuire la competenza ad ordinare il collocamento, oltre che all’autorità tutoria, anche ad altri uffici idonei.
+<sup>3</sup> Il figlio capace di discernimento può interporre reclamo contro la negata audizione.
 
-[^art_314a-1]: Introdotto dal n. II della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 31; FF 1977 III 1).
+[^art_314a-1]: Introdotto dal n. II della LF del 6 ott. 1978 (RU 1980 31; FF 1977 III 1). Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+
+###### 3. Rappresentanza <br>del figlio
+
+###### Art. 314*a*bis[^art_314abis-1]
+
+<sup>1</sup> Se necessario, l’autorità di protezione dei minori ordina che il figlio sia rappresentato da un curatore, esperto in questioni assistenziali e giuridiche.
+
+<sup>2</sup> L’autorità di protezione dei minori esamina se occorra disporre una rappresentanza in particolare nei seguenti casi:
+
+- 1. il procedimento concerne il ricovero del figlio;
+- 2. gli interessati propongono conclusioni differenti in merito all’autorità parentale o a questioni importanti concernenti le relazioni personali.
+- 3 Il curatore del figlio può proporre conclusioni e presentare impugnazioni.
+
+[^art_314abis-1]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+
+###### 4. Ricovero in un istituto chiuso o in una clinica psichiatrica
+
+###### Art. 314*b*[^art_314b-1]
+
+<sup>1</sup> Nel caso in cui il figlio debba essere ricoverato in un istituto chiuso o in una clinica psichiatrica, si applicano per analogia le disposizioni sulla protezione degli adulti relative al ricovero a scopo di assistenza.
+
+<sup>2</sup> Se è capace di discernimento, il figlio può adire da sé il giudice.
+
+[^art_314b-1]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### VII. Competenza
 
@@ -3631,13 +3785,14 @@ La procedura è stabilita dal diritto cantonale, riservate le seguenti norme:
 
 ###### Art. 315[^art_315-1]
 
-<sup>1</sup> Le misure per la protezione del figlio sono ordinate dalle autorità tutorie del domicilio del figlio.
+<sup>1</sup> Le misure per la protezione del figlio sono ordinate dall’autorità di protezione dei minori del domicilio del figlio.[^art_315-2]
 
 <sup>2</sup> Se il figlio vive presso genitori affilianti o altrimenti fuori dalla comunione domestica dei genitori, ovvero se vi è pericolo nel ritardo, sono pure competenti le autorità del luogo di dimora del figlio.
 
 <sup>3</sup> L’autorità del luogo di dimora che ordina una misura per la protezione del figlio ne informa l’autorità del domicilio.
 
 [^art_315-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_315-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### 2. Nella procedura matrimoniale
 
@@ -3645,20 +3800,22 @@ La procedura è stabilita dal diritto cantonale, riservate le seguenti norme:
 
 ###### Art. 315*a*[^art_315a-1]
 
-<sup>1</sup> Il giudice chiamato a decidere sulle relazioni personali dei genitori con i figli, secondo le disposizioni sul divorzio o a tutela dell’unione coniugale, prende anche le misure necessarie per proteggere il figlio e ne affida l’esecuzione alle autorità di tutela.
+<sup>1</sup> Se è chiamato a decidere sulle relazioni personali dei genitori con i figli, il giudice competente per il divorzio o la tutela dell’unione coniugale prende anche le misure necessarie per proteggere il figlio e ne affida l’esecuzione all’autorità di protezione dei minori.[^art_315a-2]
 
 <sup>2</sup> Il giudice può anche adeguare alle nuove circostanze le misure di protezione del figlio che sono già state prese.
 
-<sup>3</sup> Le autorità di tutela restano tuttavia competenti a:
+<sup>3</sup> Spetta tuttavia all’autorità di protezione dei minori:[^art_315a-3]
 
 - 1. continuare una procedura di protezione del figlio introdotta prima della procedura giudiziaria;
 - 2. ordinare le misure immediatamente necessarie alla protezione del figlio, quando sia prevedibile che il giudice non possa prenderle tempestivamente.
 
 [^art_315a-1]: Introdotto dal n. I 1 della LF del 25 giu. 1976 (RU 1977 237; FF 1974 II 1). Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^art_315a-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_315a-3]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### b. Modifica <br>di misure <br>giudiziarie
 
-###### Art. 315b[^art_315b-1]
+###### Art. 315*b*[^art_315b-1]
 
 <sup>1</sup> Il giudice è competente a modificare le misure giudiziarie relative all’attribuzione e alla protezione del figlio:
 
@@ -3666,15 +3823,16 @@ La procedura è stabilita dal diritto cantonale, riservate le seguenti norme:
 - 2. nella procedura di modifica della sentenza di divorzio, secondo le norme disciplinanti il divorzio;
 - 3. nella procedura di modifica delle misure a tutela dell’unione coniugale; le disposizioni sul divorzio sono applicabili per analogia.
 
-<sup>2</sup> Negli altri casi sono competenti le autorità di tutela.
+<sup>2</sup> Negli altri casi è competente l’autorità di protezione dei minori.[^art_315b-2]
 
 [^art_315b-1]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^art_315b-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### VIII. Vigilanza sugli affiliati
 
 ###### Art. 316[^art_316-1]
 
-<sup>1</sup> L’affiliante abbisogna di un’autorizzazione dell’autorità tutoria o di un altro ufficio del suo domicilio designato dal diritto cantonale e soggiace alla loro vigilanza.
+<sup>1</sup> L’affiliante abbisogna di un’autorizzazione dell’autorità di protezione dei minori o di un altro ufficio del suo domicilio designato dal diritto cantonale e soggiace alla loro vigilanza.
 
 <sup>1bis</sup> Se un affiliando viene accolto a scopo di futura adozione, è competente un’unica autorità cantonale.[^art_316-2]
 
@@ -3701,11 +3859,13 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 <sup>1</sup> I genitori hanno il diritto e il dovere di amministrare la sostanza del figlio finché è soggetto alla loro autorità.
 
-<sup>2</sup> Se l’autorità parentale spetta a un solo genitore, questi deve consegnare all’autorità tutoria un inventario della sostanza del figlio.
+<sup>2</sup> Se muore uno dei genitori, il genitore superstite deve consegnare all’autorità di protezione dei minori un inventario della sostanza del figlio.[^art_318-2]
 
-<sup>3</sup> L’autorità tutoria, se lo ritiene opportuno visti il genere e l’importanza della sostanza del figlio e le condizioni personali dei genitori, ordina la consegna periodica di rendiconti e rapporti.
+<sup>3</sup> L’autorità di protezione dei minori, se lo ritiene opportuno visti il genere e l’importanza della sostanza del figlio e le condizioni personali dei genitori, ordina la compilazione di un inventario o la consegna periodica di conti e rapporti.[^art_318-3]
 
 [^art_318-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_318-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_318-3]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### B. Impiego dei redditi
 
@@ -3723,7 +3883,7 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 <sup>1</sup> Versamenti a tacitazione, risarcimenti e analoghe prestazioni possono essere adoperati per il mantenimento del figlio, in rate corrispondenti ai bisogni correnti.
 
-<sup>2</sup> Se necessario per provvedere alle spese di mantenimento, educazione o istruzione, l’autorità tutoria può permettere ai genitori di attingere in misura determinata anche alla rimanente sostanza del figlio.
+<sup>2</sup> Se necessario per provvedere alle spese di mantenimento, educazione o istruzione, l’autorità di protezione dei minori può permettere ai genitori di attingere in misura determinata anche alla rimanente sostanza del figlio.
 
 [^art_320-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
@@ -3745,7 +3905,7 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 <sup>1</sup> Per disposizione a causa di morte, anche la porzione legittima del figlio può essere esclusa dall’amministrazione parentale.
 
-<sup>2</sup> Se il disponente affida l’amministrazione a un terzo, l’autorità tutoria può esigere rendiconti e rapporti periodici.
+<sup>2</sup> Se il disponente affida l’amministrazione a un terzo, l’autorità di protezione dei minori può esigere rendiconti e rapporti periodici.
 
 [^art_322-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
@@ -3765,7 +3925,7 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 ###### Art. 324[^art_324-1]
 
-<sup>1</sup> Se la diligente amministrazione non è sufficientemente garantita, l’autorità tutoria ordina le misure opportune per la protezione della sostanza del figlio.
+<sup>1</sup> Se la diligente amministrazione non è sufficientemente garantita, l’autorità di protezione dei minori ordina le misure opportune per la protezione della sostanza del figlio.
 
 <sup>2</sup> Essa può segnatamente dare istruzioni per l’amministrazione e, se i rapporti e i rendiconti periodici non bastano, ordinare il deposito o la prestazione di garanzie.
 
@@ -3777,23 +3937,23 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 ###### Art. 325[^art_325-1]
 
-<sup>1</sup> Quando la sostanza del figlio non possa essere altrimenti sottratta al pericolo, l’autorità tutoria ne affida l’amministrazione a un curatore.
+<sup>1</sup> Quando la sostanza del figlio non possa essere altrimenti sottratta al pericolo, l’autorità di protezione dei minori ne affida l’amministrazione a un curatore.
 
-<sup>2</sup> L’autorità tutoria prende la stessa misura anche in caso di pericolo per la sostanza del figlio non amministrata dai genitori.
+<sup>2</sup> L’autorità di protezione dei minori prende la stessa misura anche in caso di pericolo per la sostanza del figlio non amministrata dai genitori.
 
-<sup>3</sup> Se v’è da temere che i redditi o le parti della sostanza del figlio destinate all’uso o liberate non saranno impiegate conformemente alla destinazione, l’autorità tutoria può parimenti affidarne l’amministrazione a un curatore.
+<sup>3</sup> Se v’è da temere che i redditi o le parti della sostanza del figlio destinate all’uso o liberate non saranno impiegate conformemente alla destinazione, l’autorità di protezione dei minori può parimenti affidarne l’amministrazione a un curatore.
 
 [^art_325-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### F. Fine dell’amministrazione
+###### F. Fine dell’am- <br>ministrazione
 
 ###### I. Restituzione
 
 ###### Art. 326[^art_326-1]
 
-Cessando l’autorità o l’amministrazione parentale, i genitori devono consegnare la sostanza al figlio divenuto maggiorenne od al suo tutore o curatore sulla scorta di un rendiconto.
+Cessando l’autorità o l’amministrazione parentale, i genitori devono consegnare la sostanza al figlio divenuto maggiorenne o al suo rappresentante legale sulla scorta di un rendiconto.
 
-[^art_326-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_326-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### II. Responsabilità
 
@@ -3806,6 +3966,34 @@ Cessando l’autorità o l’amministrazione parentale, i genitori devono conseg
 <sup>3</sup> Non devono alcun risarcimento per ciò che avessero consumato per il figlio o l’economia domestica nei limiti dei loro diritti.
 
 [^art_327-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+
+#### Capo quinto:[^capo_quinto_dei_minorenni_sotto_tutela-1] Dei minorenni sotto tutela
+
+[^capo_quinto_dei_minorenni_sotto_tutela-1]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+
+##### A. Principio
+
+###### Art. 327*a*
+
+L’autorità di protezione dei minori nomina un tutore al minorenne che non è sotto autorità parentale.
+
+##### B. Stato <br>giuridico
+
+###### I. Del minorenne
+
+###### Art. 327*b*
+
+Il minorenne sotto tutela ha lo stesso stato giuridico del minorenne sotto autorità parentale.
+
+###### II. Del tutore
+
+###### Art. 327*c*
+
+<sup>1</sup> Al tutore competono gli stessi diritti dei genitori.
+
+<sup>2</sup> Sono applicabili per analogia le disposizioni sulla protezione degli adulti, segnatamente quelle relative alla nomina del curatore, all’esercizio della curatela e al concorso dell’autorità di protezione degli adulti.
+
+<sup>3</sup> Se il minorenne deve essere ricoverato in un istituto chiuso o in una clinica psichiatrica, sono applicabili per analogia le disposizioni sulla protezione degli adulti relative al ricovero a scopo di assistenza.
 
 #### Titolo nono: Della comunione di famiglia
 
@@ -3872,11 +4060,14 @@ Cessando l’autorità o l’amministrazione parentale, i genitori devono conseg
 
 ###### Art. 333
 
-<sup>1</sup> Il capo di famiglia è responsabile del danno cagionato da un membro minorenne od interdetto, infermo o debole di mente, in quanto non possa dimostrare avere egli adoperato nella vigilanza la diligenza ordinaria e quale era richiesta dalle circostanze.
+<sup>1</sup> Il capo di famiglia è responsabile del danno cagionato da un membro della comunione minorenne o affetto da disabilità mentale o turba psichica o sotto curatela generale, in quanto non possa dimostrare di avere adoperato nella vigilanza la diligenza ordinaria e richiesta dalle circostanze.[^art_333-1]
 
-<sup>2</sup> Il capo di famiglia deve vegliare a che un membro della famiglia infermo o debole di mente non abbia ad esporre sé stesso od altri a pericolo o danno.
+<sup>2</sup> Il capo di famiglia deve provvedere affinché un membro della comunione affetto da disabilità mentale o da turba psichica non esponga sé stesso o altri a pericolo o danno.[^art_333-2]
 
 <sup>3</sup> Ove occorra, si rivolgerà all’autorità competente per i provvedimenti necessari.
+
+[^art_333-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_333-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### III. Credito dei figli e degli <br>abiatici
 
@@ -4040,1027 +4231,1132 @@ L’indivisione si scioglie:
 
 ###### Art. 349 a 358[^art_349-1]
 
-[^art_349-1]: Abrogati dal n. I 4 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1).
+[^art_349-1]: Abrogati dal n. I 4 della LF del 26 giu. 1998, con effetto dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
 
-### Parte terza: Della tutela
+## Parte terza:[^parte_terza_della_protezione_degli_adult-1] Della protezione degli adulti
 
-#### Titolo decimo: Dell’organizzazione generale della tutela
+[^parte_terza_della_protezione_degli_adult-1]: Nuovo testo giusta il n. I 1 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
-##### Capo primo: Degli organi della tutela
+### Titolo decimo: <br>Delle misure precauzionali personali e delle misure applicabili per legge
+
+#### Capo primo: Delle misure precauzionali personali
+
+##### Sezione prima: Del mandato precauzionale
 
 ###### Art. 359[^art_359-1]
 
-[^art_359-1]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
+[^art_359-1]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 
-###### A. In genere
+###### A. Principio
 
 ###### Art. 360
 
-Gli organi della tutela sono le autorità di tutela, il tutore e il curatore.
+<sup>1</sup> Chi ha l’esercizio dei diritti civili può incaricare una persona fisica o giuridica di provvedere alla cura della propria persona o dei propri interessi patrimoniali o di rappresentarlo nelle relazioni giuridiche, nel caso in cui divenga incapace di discernimento.
 
-###### B. Autorità di tutela
+<sup>2</sup> Egli definisce i compiti attribuiti al mandatario e può impartire istruzioni sull’adempimento degli stessi.
 
-###### I. Autorità <br>cantonali
+<sup>3</sup> Può prendere disposizioni alternative per il caso in cui il mandatario non sia idoneo a svolgere il compito, non accetti il mandato o lo disdica.
+
+###### B. Costituzione <br>e revoca
+
+###### I. Costituzione
 
 ###### Art. 361
 
-<sup>1</sup> Le autorità di tutela sono l’autorità tutoria e l’autorità di vigilanza.
+<sup>1</sup> Il mandato precauzionale è costituito per atto olografo o per atto pubblico.
 
-<sup>2</sup> I Cantoni designano queste autorità e, quando siano istituite due istanze per l’autorità di vigilanza, ne regolano le rispettive competenze.
+<sup>2</sup> Dall’inizio alla fine il mandato olografo è redatto, datato e firmato a mano dal mandante.
 
-###### II. Tutela di famiglia
+<sup>3</sup> Su domanda, l’ufficio dello stato civile iscrive nella banca dati centrale la costituzione del mandato e il luogo in cui lo stesso è depositato. Il Consiglio federale emana le disposizioni necessarie, segnatamente sull’accesso ai dati.
 
-###### 1. Ammissibilità e condizioni
+###### II. Revoca
 
 ###### Art. 362
 
-<sup>1</sup> Eccezionalmente può essere costituita una tutela di famiglia, quando ciò sia richiesto dagli interessi del tutelato per la continuazione di un’industria, di una società o d’altro simile negozio.
+<sup>1</sup> Il mandante può revocare il mandato precauzionale in ogni tempo rispettando una delle forme prescritte per la sua costituzione.
 
-<sup>2</sup> Le facoltà, i doveri e le responsabilità dell’autorità tutoria sono in tal caso trasferiti ad un consiglio di famiglia.
+<sup>2</sup> Egli può revocare il mandato anche distruggendo il documento.
 
-###### 2. Ordinamento
+<sup>3</sup> Un nuovo mandato sostituisce il precedente, anche senza revoca espressa, eccetto che se ne riveli un indubbio complemento.
+
+###### C. Convalida <br>e accettazione
 
 ###### Art. 363
 
-La tutela di famiglia è costituita per decreto dell’autorità di vigilanza ad istanza di due prossimi parenti[^art_363-1] capaci o di un prossimo parente[^art_363-2] e del coniuge del tutelato.
+<sup>1</sup> Quando apprende che una persona è divenuta incapace di discernimento e ignora se sussiste un mandato precauzionale, l’autorità di protezione degli adulti si informa presso l’ufficio dello stato civile.
 
-[^art_363-1]: Nel testo francese: «parents ou alliés» (parenti o affini).
-[^art_363-2]: Nel testo francese: «parents ou alliés» (parenti o affini).
+<sup>2</sup> Qualora il mandato sussista, l’autorità di protezione degli adulti verifica se:
 
-###### 3. Consiglio di famiglia
+- 1. è stato validamente costituito;
+- 2. ne sono adempiute le condizioni per l’efficacia;
+- 3. il mandatario è idoneo ai suoi compiti; e
+- 4. sono necessarie ulteriori misure di protezione degli adulti.
+
+<sup>3</sup> Se il mandatario accetta il mandato, l’autorità lo rende attento agli obblighi derivanti dalle disposizioni del Codice delle obbligazioni[^art_363-1] sul mandato e gli consegna un documento che attesta i poteri conferitigli.
+
+[^art_363-1]: RS 220
+
+###### D. Interpretazione e completamento
 
 ###### Art. 364
 
-<sup>1</sup> Il consiglio di famiglia è nominato ogni quattro anni dalla autorità di vigilanza ed è composto di almeno tre parenti[^art_364-1] del tutelato, eleggibili come tutori.
+Il mandatario può chiedere all’autorità di protezione degli adulti di interpretare il mandato e di completarlo per quanto concerne punti secondari.
 
-<sup>2</sup> Il coniuge del tutelato può far parte del consiglio di famiglia.
-
-[^art_364-1]: Nel testo francese: «parents ou alliés» (parenti o affini).
-
-###### 4. Garanzie
+###### E. Adempimento
 
 ###### Art. 365
 
-<sup>1</sup> I membri del consiglio di famiglia devono prestare garanzia per l’esatto adempimento dei loro doveri.
+<sup>1</sup> Il mandatario rappresenta il mandante nei limiti del mandato conferitogli e adempie i suoi compiti con diligenza e conformemente alle disposizioni del Codice delle obbligazioni[^art_365-1] sul mandato.
 
-<sup>2</sup> Senza questa garanzia, il consiglio di famiglia non può essere costituito.
+<sup>2</sup> Se devono essere compiuti atti o negozi non contemplati dal mandato o se in un determinato affare gli interessi del mandatario sono in collisione con quelli del mandante, il mandatario ne informa senza indugio l’autorità di protezione degli adulti.
 
-###### 5. Rimozione
+<sup>3</sup> In caso di collisione di interessi, i poteri del mandatario decadono per legge.
+
+[^art_365-1]: RS 220
+
+###### F. Compenso <br>e spese
 
 ###### Art. 366
 
-L’autorità di vigilanza può in ogni tempo far cessare la tutela di famiglia, se il consiglio di famiglia non adempie ai suoi doveri o se gli interessi del tutelato lo esigono.
+<sup>1</sup> Qualora il mandato precauzionale non contenga disposizioni sul compenso del mandatario, l’autorità di protezione degli adulti stabilisce un compenso adeguato, se ciò appare giustificato dall’estensione dei compiti o se le prestazioni del mandatario sono abitualmente fornite a titolo oneroso.
 
-###### C. Tutore e <br>curatore
+<sup>2</sup> Il compenso e le spese necessarie sono a carico del mandante.
+
+###### G. Disdetta
 
 ###### Art. 367
 
-<sup>1</sup> Il tutore deve prendersi cura di tutti gli interessi personali e patrimoniali del minorenne o dell’interdetto ed è il suo rappresentante.
+<sup>1</sup> Il mandatario può disdire il mandato precauzionale in ogni tempo mediante comunicazione scritta all’autorità di protezione degli adulti e preavviso di due mesi.
 
-<sup>2</sup> Il curatore è designato per determinati affari o per amministrare una sostanza.
+<sup>2</sup> Per motivi gravi il mandatario può disdire il mandato senza preavviso.
 
-<sup>3</sup> Le disposizioni di questo codice circa il tutore valgono anche per il curatore, ove non siano stabilite speciali disposizioni.
-
-##### Capo secondo: Dei casi di tutela
-
-###### A. Minor età
+###### H. Intervento dell’autorità <br>di protezione <br>degli adulti
 
 ###### Art. 368
 
-<sup>1</sup> È sottoposto a tutela ogni minorenne che non si trovi sotto la potestà parentale.[^art_368-1]
+<sup>1</sup> Se gli interessi del mandante sono esposti a pericolo o non sono più salvaguardati, l’autorità di protezione degli adulti prende le misure necessarie, d’ufficio o su domanda di una persona vicina al mandante.
 
-<sup>2</sup> Gli ufficiali di stato civile e le autorità giudiziarie ed amministrative che nell’esercizio delle loro funzioni vengono a conoscenza di un caso di tutela di questo genere, devono tosto notificarlo alle autorità competenti.
+<sup>2</sup> Essa può in particolare impartire istruzioni al mandatario, obbligarlo a compilare un inventario, a presentare periodicamente i conti e a fare rapporto oppure può privarlo in tutto o in parte dei poteri.
 
-[^art_368-1]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-
-###### B. Maggiorenni incapaci
-
-###### I. Infermità e debolezza <br>mentale
+###### I. Ricupero <br>della capacità di discernimento
 
 ###### Art. 369
 
-<sup>1</sup> È soggetta a tutela ogni persona maggiorenne che per causa di infermità o debolezza di mente non può provvedere ai propri interessi, richiede durevole protezione od assistenza, o mette in pericolo l’altrui sicurezza.
+<sup>1</sup> Se il mandante ricupera la capacità di discernimento, il mandato precauzionale si estingue per legge.
 
-<sup>2</sup> Le autorità amministrative e giudiziarie che nell’esercizio delle loro funzioni vengono a conoscenza di un caso di tutela di questa natura devono notificarlo alle autorità competenti.
+<sup>2</sup> Se l’estinzione del mandato espone a pericolo gli interessi del mandante, il mandatario continua a svolgere i compiti assegnatigli fino a quando il mandante può salvaguardare da sé i propri interessi.
 
-###### II. Prodigalità, alcoolismo, scostumatezza, cattiva <br>amministrazione
+<sup>3</sup> Il mandante permane obbligato dagli atti e negozi che il mandatario compie prima di apprendere l’estinzione del mandato.
+
+##### Sezione seconda: Delle direttive del paziente
+
+###### A. Principio
 
 ###### Art. 370
 
-È soggetta a tutela ogni persona maggiorenne, che per prodigalità, abuso di bevande spiritose, scostumatezza o per il modo della propria amministrazione espone sé medesima o la sua famiglia al pericolo di cadere nel bisogno o nell’indigenza, o richiede durevole assistenza e protezione o mette in pericolo l’altrui sicurezza.
+<sup>1</sup> Chi è capace di discernimento può, in direttive vincolanti, designare i provvedimenti medici ai quali accetta o rifiuta di essere sottoposto nel caso in cui divenga incapace di discernimento.
 
-###### III. Pena <br>privativa della libertà
+<sup>2</sup> Egli può anche designare una persona fisica che discuta i provvedimenti medici con il medico curante e decida in suo nome nel caso in cui divenga incapace di discernimento. Può impartire istruzioni alla persona designata.
+
+<sup>3</sup> Può prendere disposizioni alternative per il caso in cui la persona designata non sia idonea a svolgere il compito, non accetti il mandato o lo disdica.
+
+###### B. Costituzione <br>e revoca
 
 ###### Art. 371
 
-<sup>1</sup> È soggetta a tutela ogni persona maggiorenne condannata ad una pena privativa della libertà per un anno o più.
+<sup>1</sup> Le direttive del paziente sono costituite in forma scritta, nonché datate e firmate.
 
-<sup>2</sup> L’autorità che ordina l’esecuzione della pena deve notificare il caso all’autorità competente tostoché l’esecuzione sia cominciata.
+<sup>2</sup> L’autore delle direttive può farne registrare la costituzione sulla tessera di assicurato con la menzione del luogo dove sono depositate. Il Consiglio federale emana le disposizioni necessarie, segnatamente sull’accesso ai dati.
 
-###### IV. Tutela <br>volontaria
+<sup>3</sup> La disposizione sulla revoca del mandato precauzionale si applica per analogia.
+
+###### C. Verificarsi dell’incapacità di discernimento
 
 ###### Art. 372
 
-Ad una persona maggiorenne può essere nominato un tutore a sua istanza ove dimostri che non può debitamente provvedere ai propri interessi per causa di debolezza senile, acciacchi od inesperienza.
+<sup>1</sup> Se il paziente è incapace di discernimento e non è noto se sussistono sue direttive, il medico curante si informa consultando la tessera di assicurato. Sono fatte salve le situazioni d’urgenza.
 
-###### C. Procedura
+<sup>2</sup> Il medico ottempera alle direttive del paziente, salvo che violino le prescrizioni legali o sussistano dubbi fondati che esse esprimano la volontà libera o presumibile del paziente.
 
-###### I. In genere
+<sup>3</sup> Il medico iscrive nel fascicolo del paziente le ragioni per le quali non ha ottemperato alle direttive di costui.
+
+###### D. Intervento dell’autorità <br>di protezione degli adulti
 
 ###### Art. 373
 
-<sup>1</sup> I Cantoni designano le autorità competenti e stabiliscono la procedura d’interdizione.
+<sup>1</sup> Ognuna delle persone vicine al paziente può adire per scritto l’autorità di protezione degli adulti facendo valere che:
 
-<sup>2</sup> È riservato il ricorso al Tribunale federale.
+- 1. non è stato ottemperato alle direttive del paziente;
+- 2. gli interessi del paziente incapace di discernimento sono esposti a pericolo o non sono più salvaguardati;
+- 3. le direttive del paziente non esprimono la sua libera volontà.
 
-###### II. Audizione dell’interdicendo e perizia
+<sup>2</sup> La disposizione sull’intervento dell’autorità di protezione degli adulti in caso di mandato precauzionale si applica per analogia.
+
+#### Capo secondo: <br>Delle misure applicabili per legge alle persone incapaci <br>di discernimento
+
+##### Sezione prima: <br>Della rappresentanza da parte del coniuge o del partner <br>registrato
+
+###### A. Condizioni <br>ed estensione <br>del diritto di rappresentanza
 
 ###### Art. 374
 
-<sup>1</sup> Una persona non può esser interdetta per prodigalità, abuso di bevande spiritose, scostumatezza o per il modo della propria amministrazione, senza essere sentita.
+<sup>1</sup> Il coniuge o partner registrato che vive in comunione domestica con una persona che diviene incapace di discernimento o le presta di persona regolare assistenza ha per legge un diritto di rappresentanza se non sussiste un mandato precauzionale né una corrispondente curatela.
 
-<sup>2</sup> L’interdizione per infermità o debolezza di mente non può essere decretata se non dietro relazione di periti, i quali dovranno pronunciarsi anche sulla convenienza di udire prima l’interdicendo.
+<sup>2</sup> Il diritto di rappresentanza comprende:
 
-###### III. Pubblicazione
+- 1. tutti gli atti giuridici abitualmente necessari al mantenimento;
+- 2. l’amministrazione ordinaria del reddito e dei rimanenti beni; e
+- 3. se necessario, il potere di aprire e sbrigare la corrispondenza.
+
+<sup>3</sup> Per gli atti giuridici inerenti all’amministrazione straordinaria dei beni il coniuge o il partner registrato deve ottenere il consenso dell’autorità di protezione degli adulti.
+
+###### B. Esercizio <br>del diritto di rappresentanza
 
 ###### Art. 375
 
-<sup>1</sup> I L’interdizione, tosto che sia diventata definitiva, deve essere pubblicata almeno una volta in un foglio officiale del luogo di domicilio e del luogo di attinenza dell’interdetto.
+Le disposizioni del Codice delle obbligazioni[^art_375-1] sul mandato si applicano per analogia all’esercizio del diritto di rappresentanza.
 
-<sup>2</sup> Con il consenso dell’autorità di vigilanza, si può prescindere dalla pubblicazione se l’incapacità civile è palese, oppure se l’infermo o debole di mente o l’alcolizzato è ricoverato in una casa di cura; tuttavia, l’interdizione deve essere comunicata all’ufficio d’esecuzione.[^art_375-1]
+[^art_375-1]: RS 220
 
-<sup>3</sup> Prima della pubblicazione l’interdizione non è opponibile ai terzi di buona fede.
-
-[^art_375-1]: Nuovo testo giusta il n. 4 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-
-##### Capo terzo: Della competenza
-
-###### A. Foro del domicilio
+###### C. Intervento dell’autorità <br>di protezione degli adulti
 
 ###### Art. 376
 
-<sup>1</sup> La tutela è costituita al domicilio del tutelato.
+<sup>1</sup> Se sussistono dubbi sull’adempimento delle condizioni per la rappresentanza, l’autorità di protezione degli adulti pronuncia in merito e, se del caso, consegna al coniuge o al partner registrato un documento che ne attesta i poteri.
 
-<sup>2</sup> I Cantoni possono dichiarare competenti le autorità di tutela del luogo di attinenza per i loro cittadini domiciliati nel Cantone in quanto l’obbligo dell’assistenza incomba tutto o in parte al Comune di attinenza.
+<sup>2</sup> Se gli interessi della persona incapace di discernimento sono esposti a pericolo o non sono più salvaguardati, l’autorità di protezione degli adulti, su domanda di una persona vicina o d’ufficio, revoca in tutto o in parte i poteri di rappresentanza del coniuge o del partner registrato oppure istituisce una curatela.
 
-###### B. Cambiamento di domicilio
+##### Sezione seconda: <br>Della rappresentanza in caso di provvedimenti medici
+
+###### A. Piano terapeutico
 
 ###### Art. 377
 
-<sup>1</sup> Il cambiamento di domicilio può solo aver luogo col consenso <br>dell’autorità tutoria.
+<sup>1</sup> Se una persona incapace di discernimento deve ricevere un trattamento medico sul quale non si è pronunciata in direttive vincolanti, il medico curante definisce il trattamento necessario in collaborazione con la persona che ha diritto di rappresentarla in caso di provvedimenti medici.
 
-<sup>2</sup> Quando siasi verificato, la tutela passa all’autorità del nuovo domicilio.
+<sup>2</sup> Il medico informa la persona con diritto di rappresentanza su tutte le circostanze essenziali riguardo ai provvedimenti medici previsti, in particolare sui motivi, l’obiettivo, il genere, le modalità, i rischi, gli effetti secondari e i costi dei provvedimenti, sulle conseguenze di un mancato trattamento nonché su eventuali trattamenti alternativi.
 
-<sup>3</sup> In questo caso la tutela dev’essere pubblicata al nuovo domicilio.
+<sup>3</sup> Per quanto possibile, la persona incapace di discernimento è coinvolta nel processo decisionale.
 
-###### C. Diritti del Cantone di <br>attinenza
+<sup>4</sup> Il piano terapeutico è adeguato in funzione degli sviluppi della situazione.
+
+###### B. Persone <br>con diritto di rappresentanza
 
 ###### Art. 378
 
-<sup>1</sup> L’autorità tutoria del luogo di attinenza può chiedere all’autorità di domicilio che siano posti sotto tutela dei propri attinenti domiciliati in un altro Cantone.
+<sup>1</sup> Le seguenti persone hanno diritto, nell’ordine, di rappresentare la persona incapace di discernimento e di dare o rifiutare il consenso per i provvedimenti ambulatoriali o stazionari previsti:
 
-<sup>2</sup> Essa ha diritto di ricorrere all’autorità competente a salvaguardia degli interessi di un suo attinente che è, o dovrebbe essere, posto sotto tutela in un altro Cantone.
+- 1. la persona designata nelle direttive del paziente o nel mandato precauzionale;
+- 2. il curatore con diritto di rappresentanza in caso di provvedimenti medici;
+- 3. il coniuge o partner registrato che vive in comunione domestica con la persona incapace di discernimento o le presta di persona regolare assistenza;
+- 4. la persona che vive in comunione domestica con la persona incapace di discernimento e le presta di persona regolare assistenza;
+- 5. i discendenti, se prestano di persona regolare assistenza alla persona incapace di discernimento;
+- 6. i genitori, se prestano di persona regolare assistenza alla persona incapace di discernimento;
+- 7. i fratelli e le sorelle, se prestano di persona regolare assistenza alla persona incapace di discernimento.
 
-<sup>3</sup> Dovendosi prendere una decisione circa la educazione religiosa di un minorenne sotto tutela, l’autorità del domicilio deve chiedere e seguire le istruzioni dell’autorità tutoria del luogo di attinenza.
+<sup>2</sup> Se più persone hanno diritto di rappresentanza, il medico di buona fede può presumere che ciascuna agisca di comune accordo con le altre.
 
-##### Capo quarto: Della nomina del tutore
+<sup>3</sup> Se mancano istruzioni nelle direttive del paziente, la persona con diritto di rappresentanza decide secondo la volontà presumibile e conformemente agli interessi della persona incapace di discernimento.
 
-###### A. Condizioni
-
-###### I. In genere
+###### C. Situazioni d’urgenza
 
 ###### Art. 379
 
-<sup>1</sup> L’autorità tutoria deve nominare a tutore una persona maggiorenne idonea all’ufficio.
+Nelle situazioni d’urgenza il medico prende provvedimenti medici conformi alla volontà presumibile e agli interessi della persona incapace di discernimento.
 
-<sup>2</sup> In circostanze particolari si possono nominare più tutori, i quali debbano gerire l’ufficio in comune o secondo una ripartizione delle mansioni stabilita dall’autorità.
-
-<sup>3</sup> La gestione in comune di una tutela non può essere affidata a più persone senza il loro consenso.
-
-###### II. Preferenza dei parenti e del coniuge
+###### D. Trattamento di una turba psichica
 
 ###### Art. 380
 
-Se non esistono gravi motivi in contrario, nella nomina del tutore, l’autorità tutoria deve dare la preferenza ad un prossimo parente[^art_380-1] idoneo, od al coniuge della persona da sottoporsi a tutela, avuto riguardo alle circostanze personali ed alla vicinanza del domicilio.
+Il trattamento in una clinica psichiatrica della turba psichica di una persona incapace di discernimento è retto dalle disposizioni sul ricovero a scopo di assistenza.
 
-[^art_380-1]: Nel testo francese: «parentes ou alliés» (parenti o affini).
-
-###### III. Designazione del tutelato o dei genitori
+###### E. Intervento dell’autorità <br>di protezione degli adulti
 
 ###### Art. 381
 
-Se il tutelato, il di lui padre o la di lui madre designano come tutore una persona di loro fiducia, tale indicazione dev’essere seguita, a meno che gravi motivi non vi si oppongano.
+<sup>1</sup> L’autorità di protezione degli adulti istituisce una curatela di rappresentanza se non vi è una persona con diritto di rappresentanza o se la stessa non vuole esercitare il suo diritto.
 
-###### IV. Obbligo di accettazione
+<sup>2</sup> L’autorità di protezione degli adulti designa la persona con diritto di rappresentanza o istituisce una curatela di rappresentanza se:
+
+- 1. è incerto a chi spetti la rappresentanza;
+- 2. i pareri delle persone con diritto di rappresentanza divergono; o
+- 3. gli interessi della persona incapace di discernimento sono esposti a pericolo o non sono più salvaguardati.
+
+<sup>3</sup> L’autorità di protezione degli adulti interviene su domanda del medico, di un’altra persona vicina o d’ufficio.
+
+##### Sezione terza: <br>Del soggiorno in un istituto di accoglienza o di cura
+
+###### A. Contratto d’assistenza
 
 ###### Art. 382
 
-<sup>1</sup> Sono obbligati ad accettare l’ufficio di tutore i parenti e il coniuge del tutelando, nonché tutte le persone abitanti nella giurisdizione in cui la tutela è costituita.[^art_382-1]
+<sup>1</sup> Se per un lungo periodo una persona incapace di discernimento riceve assistenza in un istituto di accoglienza o di cura, un contratto di assistenza scritto deve stabilire quali siano le prestazioni fornite dall’istituto e quale ne sia il prezzo.
 
-<sup>2</sup> Il tutore nominato dal consiglio di famiglia non è tenuto all’accettazione.
+<sup>2</sup> Per la determinazione delle prestazioni fornite dall’istituto si considerano per quanto possibile i desideri dell’interessato.
 
-[^art_382-1]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+<sup>3</sup> Il potere di rappresentare la persona incapace di discernimento per la conclusione, la modifica e la risoluzione del contratto di assistenza è retto per analogia dalle disposizioni sulla rappresentanza in caso di provvedimenti medici.
 
-###### V. Cause di dispensa
-
-###### Art. 383
-
-Possono dispensarsi di assumere l’ufficio:
-
-- 1. chi ha compito il sessantesimo anno di età;
-- 2. chi per infermità fisiche non potrebbe gerire l’ufficio senza difficoltà;
-- 3. [^art_383-1] chi esercita l’autorità parentale su più di quattro figli;
-- 4. chi gerisce già due tutele, od anche una sola che prenda molto tempo;
-- 5. i membri del Consiglio federale, il cancelliere della Confederazione ed i membri del Tribunale federale;
-- 6. i funzionari ed i membri delle autorità cantonali designati dai Cantoni.
-
-[^art_383-1]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-
-###### VI. Cause di esclusione
-
-###### Art. 384
-
-Sono ineleggibili:
-
-- 1. le persone che sono esse medesime sotto tutela;
-- 2. le persone private dei diritti civici[^art_384-1] o che tengono una condotta disonorevole;
-- 3. le persone che hanno una seria collisione d’interesse od inimicizia col tutelato;
-- 4. i membri delle autorità di tutela competenti, in quanto si possano trovare altre persone idonee.
-
-[^art_384-1]: La privazione dei diritti civici pronunciata secondo il diritto penale è abolita (vedi RU 1971 777; FF 1965 I 474 e RU 1975 55; FF 1974 I 1385).
-
-###### B. Procedura per la nomina
-
-###### I. Nomina del tutore
-
-###### Art. 385
-
-<sup>1</sup> L’autorità tutoria è obbligata a nominare con ogni sollecitudine il tutore.
-
-<sup>2</sup> La procedura d’interdizione può, occorrendo, essere promossa già prima che l’interdicendo abbia raggiunta l’età maggiore.
-
-<sup>3</sup> L’interdetto che ha padre o madre è posto di regola sotto l’autorità parentale anziché sotto tutela.[^art_385-1]
-
-[^art_385-1]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-
-###### II. Misure <br>preventive
-
-###### Art. 386
-
-<sup>1</sup> Quando già prima della nomina occorra provvedere a qualche interesse di tutela, l’autorità tutoria prende d’officio le necessarie misure.
-
-<sup>2</sup> In ispecie essa può, già prima dell’interdizione, sospendere provvisoriamente l’esercizio dei diritti civili e nominare all’interdicendo un rappresentante.
-
-<sup>3</sup> Tale provvedimento sarà pubblicato.
-
-###### III. Comunicazione e <br>pubblicazione
-
-###### Art. 387
-
-<sup>1</sup> La nomina viene tosto comunicata per iscritto al tutore designato.
-
-<sup>2</sup> Pronunciata l’interdizione, la nomina del tutore è pubblicata con l’interdizione stessa in un foglio officiale del luogo di domicilio e del luogo d’attinenza.
-
-###### IV. Dispensa e contestazione
-
-###### 1. Procedura
-
-###### Art. 388
-
-<sup>1</sup> L’eletto ha un termine di dieci giorni, dalla comunicazione della nomina, per far valere i suoi motivi di dispensa.
-
-<sup>2</sup> La nomina può inoltre essere contestata da ciascun interessato per titolo d’illegalità, entro dieci giorni dal momento in cui ne ebbe notizia.
-
-<sup>3</sup> Se l’autorità tutoria riconosce fondato il motivo di dispensa o la contestazione, procede ad una nuova nomina; in caso diverso essa sottopone la cosa, con una propria relazione, alla decisione dell’autorità di vigilanza.
-
-###### 2. Obblighi provvisori <br>dell’eletto
-
-###### Art. 389
-
-Malgrado il titolo di dispensa o la contestazione, l’eletto è tenuto, sotto sua responsabilità, a gerire la tutela fino a che ne sia esonerato.
-
-###### 3. Decisione
-
-###### Art. 390
-
-<sup>1</sup> La decisione dell’autorità di vigilanza è notificata tanto all’autorità tutoria che all’eletto.
-
-<sup>2</sup> In caso di annullazione della nomina, l’autorità tutoria procede senza indugio ad una nuova nomina.
-
-###### V. Entrata in funzione
-
-###### Art. 391
-
-Il tutore viene investito delle sue funzioni a cura dell’autorità tutoria, appena diventata definitiva la nomina.
-
-##### Capo quinto: Della nomina di un curatore
-
-###### A. Casi
-
-###### I. Rappresentanza personale
-
-###### Art. 392
-
-L’autorità tutoria, ad istanza di un interessato o d’officio, nomina un curatore nei casi specialmente previsti dalla legge ed inoltre:
-
-- 1. quando un maggiorenne, per malattia, assenza od altro simile impedimento, non sia in grado di agire esso medesimo o di scegliersi un rappresentante per provvedere a qualche caso urgente;
-- 2. quando in un determinato affare il rappresentante ordinario di un minorenne o di un interdetto abbia interessi propri in collisione con quelli della persona rappresentata;
-- 3. quando il rappresentante legale sia impedito di agire.
-
-###### II. Amministrazione di una sostanza
-
-###### 1. Per legge
-
-###### Art. 393
-
-L’autorità tutoria prende gli opportuni provvedimenti ogni qualvolta una sostanza rimanga priva della necessaria amministrazione ed in ispecie nomina un curatore nei casi seguenti:
-
-- 1. di prolungata assenza di una persona d’ignota dimora;
-- 2. di incapacità di una persona a provvedere da sé medesima all’amministrazione della propria sostanza od a scegliersi un rappresentante, quando non sia il caso di costituire la tutela;
-- 3. di incertezza circa gli eredi chiamati ad una successione, o di salvaguardia degli interessi di un infante concepito;
-- 4. …[^art_393-1]
-- 5. di pubbliche collette per fine di beneficenza o di pubblica utilità, in quanto non sia provveduto all’amministrazione ed applicazione del denaro raccolto.
-
-[^art_393-1]: Abrogato dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-
-###### 2. Ad istanza dell’interessato
-
-###### Art. 394
-
-Ad un maggiorenne può esser nominato un curatore a sua istanza, quando esistano le condizioni per la sua tutela volontaria.
-
-###### III. Inabilitazione
-
-###### Art. 395
-
-<sup>1</sup> Quando non concorrano motivi sufficienti per l’interdizione di una persona, ma una limitazione dell’esercizio dei suoi diritti civili appaia nondimeno necessaria a suo vantaggio, le può essere nominato un assistente, il cui consenso diventa necessario:
-
-- 1. per stare in causa e per transigere;
-- 2. per comperare e vendere beni immobili e per costituire diritti di pegno od oneri reali sui medesimi; 3. per comperare e vendere delle cartevalori o darle in pegno;
-- 4. per fare costruzioni eccedendo i limiti dell’amministrazione ordinaria;
-- 5. per dare o prendere denaro a mutuo;
-- 6. per incassare capitali;
-- 7. per fare donazioni;
-- 8. per obbligarsi in via cambiaria;
-- 9. per assumere fideiussioni.
-
-<sup>2</sup> Nelle medesime circostanze la persona di cui si tratta può essere privata dell’amministrazione della sostanza, rimanendole la libera disposizione delle sue rendite.
-
-###### B. Competenza
-
-###### Art. 396
-
-<sup>1</sup> La nomina del curatore per la rappresentanza personale è fatta <br>dall’autorità tutoria del domicilio della persona che ne abbisogna.
-
-<sup>2</sup> La nomina del curatore per l’amministrazione di una sostanza è fatta dall’autorità tutoria del luogo dove era amministrata la maggior parte dei beni o dove i beni sono pervenuti alla persona rappresentata.
-
-<sup>3</sup> Al Comune d’attinenza spettano, a salvaguardia degli interessi dei suoi attinenti, le stesse facoltà che in materia di tutela.
-
-###### C. Nomina del curatore
-
-###### Art. 397
-
-<sup>1</sup> Per la procedura valgono le disposizioni sulla tutela.
-
-<sup>2</sup> La nomina è pubblicata solo se l’autorità tutoria lo reputa opportuno.
-
-<sup>3</sup> Se la nomina non è pubblicata, essa viene comunicata all’ufficio d’esecuzione del domicilio attuale della persona di cui si tratta, sempreché tale misura non appaia inopportuna.[^art_397-1]
-
-[^art_397-1]: Introdotto dal n. 4 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-
-##### Capo sesto: <br>Della privazione della libertà a scopo d’assistenza[^capo_sesto_della_privazione_della_libert-1]
-
-[^capo_sesto_della_privazione_della_libert-1]: Introdotto dal n. I della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 31; FF 1977 III 1).
-
-###### A. Condizioni
-
-###### Art. 397*a*[^art_397a-1]
-
-<sup>1</sup> Una persona maggiorenne o interdetta può essere collocata o trattenuta in uno stabilimento appropriato allorquando, per infermità mentale, debolezza mentale, alcoolismo o altra tossicomania o grave stato d’abbandono, l’assistenza personale necessaria non le possa essere data altrimenti.
-
-<sup>2</sup> Ciò facendo va tenuto conto anche dell’aggravio che tale persona causa a chi le è vicino.
-
-<sup>3</sup> La persona interessata deve essere rilasciata non appena lo permetta il suo stato.
-
-[^art_397a-1]: Introdotto dal n. I della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 31; FF 1977 III 1).
-
-###### B. Competenza
-
-###### Art. 397*b*[^art_397b-1]
-
-<sup>1</sup> La decisione è presa dall’autorità tutoria del domicilio o, se vi è pericolo nel ritardo, del luogo di dimora della persona interessata.
-
-<sup>2</sup> In caso di pericolo nel ritardo o di malati psichici, i Cantoni possono inoltre attribuire tale competenza ad altri uffici idonei.
-
-<sup>3</sup> Se il collocamento o il trattenimento nello stabilimento è stato ordinato da un’autorità tutoria, questa è pure competente a decidere del rilascio; negli altri casi la decisione sul rilascio spetta allo stabilimento.
-
-[^art_397b-1]: Introdotto dal n. I della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 31; FF 1977 III 1).
-
-###### C. Obbligo <br>d’informare
-
-###### Art. 397*c*[^art_397c-1]
-
-L’autorità tutoria del luogo di dimora e gli altri uffici designati dal diritto cantonale informano l’autorità tutoria del domicilio quando collocano o trattengono in uno stabilimento una persona interdetta oppure quando ritengono che altre misure tutorie siano necessarie nei confronti di una persona maggiorenne.
-
-[^art_397c-1]: Introdotto dal n. I della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 31; FF 1977 III 1).
-
-###### D. Decisione giudiziaria
-
-###### Art. 397*d*[^art_397d-1]
-
-<sup>1</sup> La persona interessata oppure una persona a lei prossima può adire per scritto il giudice, entro dieci giorni dalla notificazione della decisione.
-
-<sup>2</sup> Questo diritto è dato anche in caso di rigetto della domanda di rilascio.
-
-[^art_397d-1]: Introdotto dal n. I della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 31; FF 1977 III 1).
-
-###### E. Procedura nei Cantoni
-
-###### I. In generale
-
-###### Art. 397*e*[^art_397e-1]
-
-La procedura è regolata dal diritto cantonale, con le seguenti riserve:
-
-- 1. in occasione di ogni decisione, la persona interessata deve essere informata dei motivi della misura ordinata nei suoi confronti e resa attenta per scritto sul diritto di adire il giudice;
-- 2. ogni persona che entra in uno stabilimento deve subito essere informata per scritto del diritto di adire il giudice contro il suo trattenimento o contro il rigetto di una domanda di rilascio;
-- 3. la domanda di decisione giudiziaria deve essere immediatamente trasmessa al giudice competente; 4. l’autorità che ha ordinato il collocamento o il giudice può accordare l’effetto sospensivo alla domanda di decisione giudiziaria;
-- 5. una decisione relativa a malati psichici può essere presa soltanto con la collaborazione di periti; se tale collaborazione è già stata prestata in una precedente procedura giudiziaria, i tribunali superiori possono rinunciarvi.
-
-[^art_397e-1]: Introdotto dal n. I della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 31; FF 1977 III 1).
-
-###### II. Davanti al giudice
-
-###### Art. 397*f*[^art_397f-1]
-
-<sup>1</sup> Il giudice decide con procedura semplice e rapida.
-
-<sup>2</sup> Se necessario, il giudice accorda un patrocinatore alla persona interessata.
-
-<sup>3</sup> La persona interessata deve essere interrogata oralmente dal giudice di prima istanza.
-
-[^art_397f-1]: Introdotto dal n. I della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 31; FF 1977 III 1).
-
-#### Titolo undecimo: Dell’amministrazione della tutela
-
-##### Capo primo: Delle funzioni del tutore
-
-###### A. Assunzione dell’ufficio
-
-###### I. Inventario
-
-###### Art. 398
-
-<sup>1</sup> Il tutore, assumendo la tutela, procede in concorso con un membro dell’autorità tutoria alla compilazione di un inventario della sostanza da amministrarsi.
-
-<sup>2</sup> Il tutelato capace di discernimento dev’essere, ove sia possibile, chiamato ad assistere alla compilazione dell’inventario.
-
-<sup>3</sup> Quando le circostanze lo consiglino, l’autorità di vigilanza può, ad istanza del tutore e dell’autorità tutoria, ordinare l’inventario pubblico, il quale ha verso i creditori gli effetti derivanti dal beneficio d’inventario in materia di successione.
-
-###### II. Custodia dei valori
-
-###### Art. 399
-
-I titoli, gli oggetti preziosi, i documenti importanti e simili cose, devono, in quanto l’amministrazione dei beni lo consenta, essere deposti in luogo sicuro, sotto sorveglianza dell’autorità tutoria.
-
-###### III. Alienazione di cose mobili
-
-###### Art. 400
-
-<sup>1</sup> Quando l’interesse del tutelato lo richieda, le altre cose mobili sono vendute agli incanti pubblici od alienate a trattative private secondo le istruzioni dell’autorità tutoria.
-
-<sup>2</sup> Non devono essere alienati, per quanto possibile, gli oggetti che hanno uno speciale valore per il tutelato personalmente o per la sua famiglia.
-
-###### IV. Impiego di denaro
-
-###### 1. Obbligo
-
-###### Art. 401
-
-<sup>1</sup> Il denaro contante, di cui il tutore non avesse bisogno per il tutelato, dev’essere sollecitamente collocato ad interesse presso una cassa a ciò specialmente designata dall’autorità tutoria, o da un regolamento cantonale, oppure in titoli approvati da essa autorità previo esame della loro sicurezza.
-
-<sup>2</sup> Quando il tutore ritardi per oltre un mese l’impiego del denaro, gli interessi decorrono a suo carico.
-
-###### 2. Mutazione d’impiego
-
-###### Art. 402
-
-<sup>1</sup> I capitali il cui impiego non sembri abbastanza sicuro devono essere impiegati altrimenti.
-
-<sup>2</sup> La conversione non deve però avvenire intempestivamente, bensì avendo riguardo agli interessi del tutelato.
-
-###### V. Commerci, industrie
-
-###### Art. 403
-
-L’autorità tutoria impartisce le necessarie istruzioni per la liquidazione o per la continuazione di un commercio, di un’azienda industriale o simili che si trovassero nella sostanza.
-
-###### VI. Fondi
-
-###### Art. 404
-
-<sup>1</sup> I fondi non possono essere alienati se non nel caso che gli interessi del tutelato lo esigano e secondo le istruzioni dell’autorità tutoria.
-
-<sup>2</sup> La vendita ha luogo agli incanti pubblici e l’aggiudicazione dev’essere approvata dall’autorità tutoria, la quale deciderà sollecitamente.
-
-<sup>3</sup> Eccezionalmente la vendita può essere fatta a trattative private, con l’autorizzazione dell’autorità di vigilanza.[^art_404-1]
-
-[^art_404-1]: Nuovo testo giusta il n. II della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 31 375; FF 1977 III 1).
-
-###### B. Cura e <br>rappresentanza
-
-###### I. Cura per <br>la persona
-
-###### 1. Minorenne
-
-###### a. In genere
-
-###### Art. 405
-
-<sup>1</sup> Se il tutelato è minorenne, il tutore ha il dovere di prendere le disposizioni più indicate per il suo mantenimento e per la sua educazione.
-
-<sup>2</sup> A questo fine egli esercita gli stessi diritti dei genitori, riservate le attribuzioni delle autorità di tutela.
-
-###### b. In caso di privazione della libertà a scopo d’assistenza
-
-###### Art. 405*a*[^art_405a-1]
-
-<sup>1</sup> Il collocamento del minorenne in uno stabilimento è deciso dall’autorità tutoria su proposta del tutore o, se vi è pericolo nel ritardo, dal tutore stesso.
-
-<sup>2</sup> Le disposizioni sulla competenza, la decisione giudiziaria e la procedura in caso di privazione della libertà a scopo d’assistenza riguardo a persone maggiorenni o interdette s’applicano per analogia.
-
-<sup>3</sup> Il tutelato che non abbia ancora compiuto i sedici anni non può chiedere lui stesso la decisione giudiziaria.
-
-[^art_405a-1]: Introdotto dal n. II della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 31; FF 1977 III 1).
-
-###### 2. Interdetto
-
-###### Art. 406[^art_406-1]
-
-<sup>1</sup> Se il tutelato è maggiorenne, l’ufficio del tutore consiste nel proteggerlo ed assisterlo in tutti i suoi interessi personali.
-
-<sup>2</sup> Se vi è pericolo nel ritardo, il tutore può farlo collocare o trattenere in uno stabilimento secondo le disposizioni sulla privazione della libertà a scopo d’assistenza.
-
-[^art_406-1]: Nuovo testo giusta il n. II della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 31; FF 1977 III 1).
-
-###### II. Rappresentanza
-
-###### 1. In genere
-
-###### Art. 407
-
-Il tutore rappresenta il tutelato in tutti i suoi atti civili, riservate le attribuzioni delle autorità di tutela.
-
-###### 2. Atti vietati
-
-###### Art. 408
-
-Non si possono fare fideiussioni o considerevoli donazioni, od erigere fondazioni a carico della sostanza del tutelato.
-
-###### 3. Concorso del tutelato
-
-###### Art. 409
-
-<sup>1</sup> Se il tutelato è capace di discernimento ed ha compito gli anni sedici, il tutore deve, in quanto sia possibile, chiedere il suo avviso prima di prendere una decisione sugli affari importanti.
-
-<sup>2</sup> Il consenso del tutelato non libera il tutore dalla sua responsabilità.
-
-###### 4. Atti del <br>tutelato
-
-###### a. Consenso <br>del tutore
-
-###### Art. 410
-
-<sup>1</sup> Il tutelato capace di discernimento può assumere un’obbligazione o rinunciare ad un diritto, in quanto il tutore abbia dato in modo espresso o tacito il suo consenso preventivo o ratifichi posteriormente l’atto.
-
-<sup>2</sup> L’altro contraente cessa d’essere obbligato ove la ratifica non segua entro un congruo termine, che può fissare egli stesso o far fissare dal giudice.
-
-###### b. Difetto di ratifica
-
-###### Art. 411
-
-<sup>1</sup> In difetto di ratifica da parte del tutore, ognuna delle parti può ripetere la prestazione già fatta; ma il tutelato risponde solo dell’utile che la prestazione gli ha procurato o di quanto al momento della ripetizione trovisi ancora arricchito o siasi spossessato in mala fede.
-
-<sup>2</sup> Il tutelato che ha indotto in errore l’altro contraente col farsi credere capace di contrattare deve risarcirgli il danno che gliene fosse derivato.
-
-###### 5. Professione o mestiere
-
-###### Art. 412
-
-Il tutelato, a cui l’autorità tutoria avesse espressamente o tacitamente consentito l’esercizio indipendente di una professione o di un mestiere, può fare tutti gli atti inerenti al loro regolare esercizio e ne risponde con tutta la sua sostanza in confronto ai terzi.
-
-###### C. Amministrazione dei beni
-
-###### I. Obbligo di amministrare e tenere i conti
-
-###### Art. 413
-
-<sup>1</sup> Il tutore deve amministrare diligentemente la sostanza del tutelato.
-
-<sup>2</sup> Egli deve tenere la contabilità dell’amministrazione e rendere conto all’autorità tutoria alle epoche da essa fissate ed almeno ogni due anni.
-
-<sup>3</sup> Il tutelato che ha compito gli anni sedici dev’essere presente, ove sia possibile, alla resa dei conti.
-
-###### II. Beni liberi
-
-###### Art. 414
-
-Il tutelato può liberamente amministrare ciò che fu messo a sua libera disposizione e ciò che, consenziente il tutore, guadagna con il proprio lavoro.
-
-###### D. Durata in carica
-
-###### Art. 415
-
-<sup>1</sup> Il tutore è di regola nominato per due anni.
-
-<sup>2</sup> Decorso il termine per il quale è nominato, il tutore può rimanere in carica con semplice conferma di due in due anni.
-
-<sup>3</sup> Dopo quattro anni può farsi dispensare dall’ufficio.
-
-###### E. Mercede
-
-###### Art. 416
-
-Il tutore ha diritto ad una mercede a carico del tutelato, l’importo della quale viene fissato dall’autorità tutoria per ogni periodo amministrativo, e commisurato alle cure occasionate dall’amministrazione ed alle rendite della sostanza.
-
-##### Capo secondo: Delle funzioni del curatore
-
-###### A. In genere
-
-###### Art. 417
-
-<sup>1</sup> La curatela non influisce sulla capacità civile del curatelato, riservate le disposizioni sull’inabilitazione.
-
-<sup>2</sup> La durata in carica e la mercede sono fissate dall’autorità tutoria.
-
-###### B. Doveri
-
-###### I. Per singoli affari
-
-###### Art. 418
-
-Il curatore nominato per singoli affari deve uniformarsi esattamente alle istruzioni dell’autorità tutoria.
-
-###### II. Per amministrazioni <br>patrimoniali
-
-###### Art. 419
-
-<sup>1</sup> Il curatore nominato per amministrare o sorvegliare una sostanza deve limitarsi agli atti necessari alla sua conservazione.
-
-<sup>2</sup> Non può fare atti eccedenti questi limiti senza speciale autorizzazione del rappresentato stesso o, se questo non è capace di darla, senza quella dell’autorità tutoria.
-
-##### Capo terzo: Delle attribuzioni delle autorità di tutela
-
-###### A. Ricorso
-
-###### Art. 420
-
-<sup>1</sup> Il tutelato stesso, se è capace di discernimento, ed ogni interessato possono ricorrere all’autorità tutoria contro gli atti del tutore.
-
-<sup>2</sup> Contro le decisioni dell’autorità tutoria è dato ricorso all’autorità di vigilanza entro dieci giorni dalla loro comunicazione.
-
-###### B. Autorizzazione
-
-###### I. Da parte <br>dell’autorità tutoria
-
-###### Art. 421
-
-Il consenso dell’autorità tutoria è necessario per gli atti seguenti:
-
-- 1. per comperare e vendere immobili e per costituire pegni od oneri reali sui medesimi;
-- 2. per comperare, vendere e dare in pegno altri beni, in quanto questi atti non entrino nell’amministrazione e gestione ordinarie;
-- 3. per fare costruzioni eccedendo i limiti dell’amministrazione ordinaria;
-- 4. per prendere e dare denaro a mutuo;
-- 5. per obbligarsi in via cambiaria;
-- 6. per concludere contratti di affitto per un anno o più, o di pigione per tre anni o più;
-- 7. per autorizzare il tutelato all’esercizio indipendente di una professione o di un mestiere;
-- 8. per stare in causa, stipulare transazioni, compromessi o concordati, riservate le disposizioni provvisorie del tutore nei casi urgenti;
-- 39. per concludere convenzioni matrimoniali e di divisione d’eredità;
-- 10. per fare dichiarazioni d’insolvenza;
-- 11. per concludere contratti di assicurazione sulla vita del tutelato;
-- 12. per concludere contratti di tirocinio professionale del tutelato;
-- 13. …[^art_421-1]
-- 14. per il cambiamento di domicilio del tutelato.
-
-[^art_421-1]: Abrogato dal n. II della LF del 6 ott. 1978 (RU 1980 31; FF 1977 III 1).
-
-###### II. Da parte dell’autorità di vigilanza
-
-###### Art. 422
-
-Il consenso dell’autorità di vigilanza, previa decisione dell’autorità tutoria, è richiesto per gli atti seguenti:
-
-- 1. l’adozione di un tutelato o l’adozione da parte di un tutelato;
-- 2. l’acquisto o la rinuncia di una cittadinanza;
-- 3. l’acquisto o la liquidazione di un negozio e l’entrata in una società con responsabilità personale illimitata o con considerevole partecipazione di capitale;
-- 4. i contratti di vitalizio e di rendita vitalizia;
-- 5. l’accettazione o la rinuncia di un’eredità e la stipulazione di contratti successori;
-- 6. …[^art_422-1]
-- 7. i contratti fra il tutelato e il suo tutore.
-
-[^art_422-1]: Abrogati dal n. I 4 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1).
-
-###### C. Esame delle relazioni e dei conti
-
-###### Art. 423
-
-<sup>1</sup> L’autorità tutoria deve esaminare le relazioni ed i conti periodici del tutore e richiederne, ove sia necessario, la completazione e la correzione.
-
-<sup>2</sup> Essa accorda o nega l’approvazione alle relazioni ed ai conti del tutore e prende ove occorra le misure necessarie per garantire i beni del tutelato.
-
-<sup>3</sup> I Cantoni possono incaricare l’autorità di vigilanza di un nuovo esame e dell’approvazione.
-
-###### D. Difetto di autorizzazione
-
-###### Art. 424
-
-I negozi giuridici conclusi per il tutelato senza il consenso richiesto dalla legge da parte delle autorità di tutela competenti, hanno per il tutelato soltanto il valore di atti stipulati da lui medesimo senza il consenso del suo rappresentante.
-
-###### E. Riserva di prescrizioni cantonali
-
-###### Art. 425
-
-<sup>1</sup> I Cantoni sono autorizzati ad emanare ulteriori disposizioni regolamentari sulle attribuzioni delle autorità di tutela.
-
-<sup>2</sup> In particolare essi emaneranno disposizioni sull’impiego e la custodia delle sostanze dei tutelati nonché sul modo della contabilità, delle relazioni e dei resoconti di tutela.
-
-<sup>3</sup> Queste disposizioni richiedono per la loro validità l’approvazione della Confederazione[^art_425-1].
-
-[^art_425-1]: Nuova espr. giusta il n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149). Di detta modifica è stato tenuto conto in tutto il presente testo.
-
-##### Capo quarto: Della responsabilità degli organi di tutela
-
-###### A. In genere
-
-###### I. Tutore e <br>autorità
-
-###### Art. 426
-
-Il tutore ed i membri delle autorità di tutela devono, nell’adempimento del loro officio, osservare le norme di una diligente amministrazione e sono responsabili per i danni cagionati volontariamente o per negligenza.
-
-###### II. Comuni, circondari e Cantone
-
-###### Art. 427
-
-<sup>1</sup> Quando il danno non sia integralmente risarcito dal tutore e dai membri delle autorità di tutela, il Cantone è responsabile sussidiariamente per l’ammanco.
-
-<sup>2</sup> È riservato ai Cantoni il diritto di prescrivere che la responsabilità sussidiaria per i tutori e per le autorità tutorie sia imposta in primo luogo ai Comuni od ai circondari.
-
-###### B. Condizioni
-
-###### I. Circa i membri di un’autorità
-
-###### Art. 428
-
-<sup>1</sup> Nel caso che un’autorità di tutela risulti responsabile per la gestione della tutela, ciascun membro risponde in quanto non possa provare che non gli incombe alcuna colpa.
-
-<sup>2</sup> I membri responsabili sono tenuti ciascuno per la sua parte.
-
-###### II. Nei rapporti fra le diverse autorità
-
-###### Art. 429
-
-<sup>1</sup> Se il tutore ed i membri dell’autorità tutoria sono insieme responsabili, questi ultimi rispondono solo per ciò che non si può ricuperare dal primo.
-
-<sup>2</sup> Se i membri dell’autorità tutoria e quelli dell’autorità di vigilanza sono insieme responsabili, questi ultimi rispondono solo per ciò che non si può ricuperare dai primi.
-
-<sup>3</sup> In caso di dolo, tutte le persone responsabili sono tenute direttamente e solidalmente.
-
-###### C. Privazione della libertà a scopo <br>d’assistenza
-
-###### Art. 429*a*[^art_429a-1]
-
-<sup>1</sup> Ogni persona lesa da una privazione illegale della libertà ha diritto al risarcimento del danno e, se giustificata dalla gravità del pregiudizio, a un’indennità di riparazione morale.
-
-<sup>2</sup> Il Cantone è responsabile, con riserva del regresso contro le persone che hanno cagionato il danno intenzionalmente o per negligenza grave.
-
-[^art_429a-1]: Introdotto dal n. II della LF del 6 ott. 1978, in vigore dal 1° gen. 1981(RU 1980 31; FF 1977 III 1).
-
-###### D. Azione
-
-###### Art. 430
-
-<sup>1</sup> Le azioni di responsabilità contro il tutore, i membri delle autorità di tutela, il Comune, il circondario e il Cantone sono di competenza del giudice.
-
-<sup>2</sup> L’azione di responsabilità non può essere subordinata all’esame preventivo di un’autorità amministrativa.
-
-#### Titolo dodicesimo: Della fine della tutela
-
-##### Capo primo: Della cessazione dello stato di tutela
-
-###### A. Minorenni
-
-###### Art. 431
-
-<sup>1</sup> La tutela di un minorenne cessa con la maggiore età[^art_431-1].[^art_431-2]
-
-<sup>2</sup> …[^art_431-3]
-
-[^art_431-1]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-[^art_431-2]: Nuovo testo giusta il n. 4 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-[^art_431-3]: Abrogato dal n. I 1 della LF del 7 ott. 1994 (RU 1995 1126; FF 1993 I 921).
-
-###### B. Condannati
-
-###### Art. 432
-
-<sup>1</sup> La tutela di una persona condannata ad una pena privativa della libertà cessa con la fine della detenzione.
-
-<sup>2</sup> La liberazione temporanea o condizionale non toglie la tutela.
-
-###### C. Interdetti
+###### B. Restrizione della libertà di movimento
 
 ###### I. Condizioni
 
-###### Art. 433
+###### Art. 383
 
-<sup>1</sup> In caso di interdizione, la tutela cessa con la revoca da parte dell’autorità competente.
+<sup>1</sup> L’istituto di accoglienza o di cura può restringere la libertà di movimento soltanto se misure meno incisive sono o appaiono a priori insufficienti e se la misura serve a:
 
-<sup>2</sup> L’autorità è obbligata ad ordinare la revoca tosto che la causa di tutela sia scomparsa.
+- 1. evitare di esporre a grave pericolo la vita o l’integrità fisica dell’interessato o di terzi; oppure a
+- 2. eliminare un grave disturbo alla convivenza in seno all’istituto.
 
-<sup>3</sup> La revoca può essere proposta dall’interdetto medesimo e da ogni altro interessato.
+<sup>2</sup> All’interessato è spiegato cosa stia per accadere, perché sia stata ordinata la misura e quale ne sia la presumibile durata; gli è pure indicato chi si prenderà cura di lui durante questo periodo. Sono fatte salve le situazioni d’urgenza.
 
-###### II. Procedura
+<sup>3</sup> La restrizione della libertà di movimento è soppressa non appena possibile e in ogni caso la sua legittimità è riesaminata a intervalli regolari.
 
-###### 1. In genere
+###### II. Verbalizzazione e <br>informazione
 
-###### Art. 434
+###### Art. 384
 
-<sup>1</sup> La procedura è stabilita dai Cantoni.
+<sup>1</sup> È steso verbale riguardo a ciascuna misura restrittiva della libertà di movimento. Il verbale contiene in particolare il nome di chi ha ordinato la misura, nonché lo scopo, il genere e la durata della stessa.
 
-<sup>2</sup> È riservato il ricorso al Tribunale federale.
+<sup>2</sup> La persona con diritto di rappresentanza in caso di provvedimenti medici è informata sulla misura restrittiva della libertà di movimento e può consultare il verbale in ogni tempo.
 
-###### 2. Pubblicazione
+<sup>3</sup> Il diritto di consultare il verbale spetta anche alle persone preposte alla vigilanza sull’istituto di accoglienza o di cura.
 
-###### Art. 435
+###### III. Intervento dell’autorità <br>di protezione degli adulti
 
-<sup>1</sup> Se l’interdizione era stata pubblicata, si deve pubblicare anche la revoca.
+###### Art. 385
 
-<sup>2</sup> Il riacquisto dell’esercizio dei diritti civili del tutelato non dipende dalla pubblicazione.
+<sup>1</sup> Contro una misura restrittiva della libertà di movimento l’interessato o una persona a lui vicina può adire per scritto in ogni tempo l’autorità di protezione degli adulti del luogo in cui ha sede l’istituto.
 
-<sup>3</sup> Se l’interdizione fu comunicata all’ufficio d’esecuzione, si devono comunicare anche la revoca e il trasferimento a un nuovo domicilio.[^art_435-1]
+<sup>2</sup> Se constata che la misura restrittiva non soddisfa le condizioni legali, l’autorità di protezione degli adulti la modifica o la revoca oppure ordina una misura ufficiale di protezione degli adulti. Se necessario informa l’autorità preposta alla vigilanza sull’istituto.
 
-[^art_435-1]: Introdotto dal n. 4 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+<sup>3</sup> Ogni domanda che solleciti una decisione dell’autorità di protezione degli adulti deve esserle trasmessa senza indugio.
 
-###### 3. Infermità mentale
+###### C. Protezione della personalità
 
-###### Art. 436
+###### Art. 386
 
-La revoca della tutela, decretata per causa di infermità o debolezza di mente, può essere pronunciata solo dietro relazione di periti e quando sia stabilito che la causa d’interdizione più non esiste.
+<sup>1</sup> L’istituto di accoglienza o di cura protegge la personalità della persona incapace di discernimento e ne incoraggia per quanto possibile i contatti con persone fuori dell’istituto.
 
-###### 4. Prodigalità, alcoolismo, scostumatezza e cattiva <br>amministrazione
+<sup>2</sup> Se nessuno fuori dell’istituto si cura dell’interessato, l’istituto informa l’autorità di protezione degli adulti.
 
-###### Art. 437
+<sup>3</sup> La libera scelta del medico è garantita, eccetto che motivi gravi vi si oppongano.
 
-La revoca della tutela pronunciata per prodigalità, abuso di bevande spiritose, scostumatezza o per il modo della propria amministrazione, può essere domandata dal tutelato solo quando da almeno un anno egli non abbia dato motivo di lagnanza in relazione alla causa per cui fu interdetto.
+###### D. Vigilanza sugli istituti <br>di accoglienza <br>e di cura
 
-###### 5. Tutela <br>volontaria
+###### Art. 387
 
-###### Art. 438
+I Cantoni vigilano sugli istituti di accoglienza e di cura che assistono persone incapaci di discernimento, sempre che la vigilanza già non sia assicurata da altre prescrizioni del diritto federale.
 
-La revoca della tutela pronunciata ad istanza del tutelato può solo avvenire quando ne sia cessata la causa.
+### Titolo undicesimo: Delle misure ufficiali
 
-###### D. Curatela
+#### Capo primo: Principi generali
+
+##### A. Scopo
+
+###### Art. 388
+
+<sup>1</sup> Le misure ufficiali di protezione degli adulti salvaguardano il benessere delle persone bisognose di aiuto e ne assicurano la protezione.
+
+<sup>2</sup> Per quanto possibile conservano e promuovono l’autodeterminazione dell’interessato.
+
+##### B. Sussidiarietà <br>e proporzionalità
+
+###### Art. 389
+
+<sup>1</sup> L’autorità di protezione degli adulti ordina una misura se:
+
+- 1. il sostegno fornito dalla famiglia, da altre persone vicine alla persona bisognosa di aiuto o da servizi privati o pubblici è o appare a priori insufficiente;
+- 2. la persona bisognosa di aiuto è incapace di discernimento, non aveva adottato misure precauzionali personali, o non ne aveva adottate di sufficienti, e le misure applicabili per legge sono insufficienti.
+
+<sup>2</sup> Ogni misura ufficiale deve essere necessaria e idonea.
+
+#### Capo secondo: Delle curatele
+
+##### Sezione prima: Disposizioni generali
+
+###### A. Condizioni
+
+###### Art. 390
+
+<sup>1</sup> L’autorità di protezione degli adulti istituisce una curatela se una persona maggiorenne:
+
+- 1. non è in grado di provvedere ai propri interessi, o lo è solo in parte, a causa di una disabilità mentale, di una turba psichica o di un analogo stato di debolezza inerente alla sua persona;
+- 2. a causa di un’incapacità di discernimento temporanea o di assenza, non è in grado di agire lei stessa e non ha designato un rappresentante per provvedere ad affari che occorre sbrigare.
+
+<sup>2</sup> L’onere che sopportano i congiunti e i terzi e la loro protezione devono essere considerati.
+
+<sup>3</sup> La curatela è istituita su domanda dell’interessato, di una persona a lui vicina o d’ufficio.
+
+###### B. Sfere <br>di compiti
+
+###### Art. 391
+
+<sup>1</sup> L’autorità di protezione degli adulti definisce le sfere di compiti della curatela secondo i bisogni dell’interessato.
+
+<sup>2</sup> Le sfere di compiti riguardano la cura della persona, quella degli interessi patrimoniali o le relazioni giuridiche.
+
+<sup>3</sup> Il curatore può aprire la corrispondenza o accedere all’abitazione dell’interessato senza il suo consenso soltanto se l’autorità di protezione degli adulti gliene ha espressamente conferito il potere.
+
+###### C. Rinuncia a una curatela
+
+###### Art. 392
+
+Se l’istituzione di una curatela appare manifestamente sproporzionata rispetto all’estensione dei compiti, l’autorità di protezione degli adulti può:
+
+- 1. provvedere di moto proprio a quanto necessario, segnatamente dando il consenso a un negozio giuridico;
+- 2. conferire a un terzo l’incarico di provvedere a singoli compiti; oppure
+- 3. designare una persona o un servizio idonei con diritto di controllo e informazione in determinati ambiti.
+
+##### Sezione seconda: Dei generi di curatela
+
+###### A. Amministrazione di sostegno
+
+###### Art. 393
+
+<sup>1</sup> Se la persona bisognosa di aiuto necessita di un sostegno per provvedere a determinati affari, con il suo consenso è istituita un’amministrazione di sostegno.
+
+<sup>2</sup> L’amministrazione di sostegno non limita l’esercizio dei diritti civili dell’interessato.
+
+###### B. Curatela di rappresentanza
 
 ###### I. In genere
 
-###### Art. 439
+###### Art. 394
 
-<sup>1</sup> La rappresentanza a mezzo di un curatore cessa con il compimento dell’affare per il quale fu ordinata.
+<sup>1</sup> Se la persona bisognosa di aiuto non può provvedere a determinati affari e deve pertanto essere rappresentata, è istituita una curatela di rappresentanza.
 
-<sup>2</sup> L’amministrazione della sostanza cessa dal momento in cui è cessata la causa per cui fu ordinata e il curatore è dimesso dall’ufficio.
+<sup>2</sup> L’autorità di protezione degli adulti può limitare di conseguenza l’esercizio dei diritti civili dell’interessato.
 
-<sup>3</sup> L’inabilitazione cessa mediante la revoca da parte dell’autorità competente, secondo le norme relative alla cessazione della tutela.
+<sup>3</sup> Anche se non sono posti limiti al suo esercizio dei diritti civili, l’interessato è obbligato dagli atti del curatore.
 
-###### II. Pubblicazione e comunicazione
+###### II. Amministrazione dei beni
 
-###### Art. 440
+###### Art. 395
 
-<sup>1</sup> La cessazione dell’ufficio di curatore sarà pubblicata in un foglio officiale, se fu pubblicata la nomina o se l’autorità tutoria lo reputi altrimenti opportuno.
+<sup>1</sup> Se istituisce una curatela di rappresentanza per l’amministrazione dei beni, l’autorità di protezione degli adulti designa i beni che devono essere amministrati dal curatore. Può porre sotto amministrazione del curatore determinati elementi del reddito o del patrimonio, l’intero reddito o l’intero patrimonio o l’insieme di reddito e patrimonio.
 
-<sup>2</sup> Se fu pubblicata la nomina, la cessazione della curatela e il cambiamento di domicilio del curatelato devono essere comunicati all’ufficio d’esecuzione.[^art_440-1]
+<sup>2</sup> Salvo che l’autorità di protezione degli adulti disponga altrimenti, i poteri d’amministrazione del curatore si estendono anche ai risparmi realizzati sul reddito o alle rendite maturate sul patrimonio.
 
-[^art_440-1]: Introdotto dal n. 4 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+<sup>3</sup> L’autorità di protezione degli adulti può privare l’interessato dell’accesso a dati beni senza limitarne l’esercizio dei diritti civili.
 
-##### Capo secondo: Della fine dell’ufficio di tutore
+<sup>4</sup> Se vieta all’interessato di disporre di un fondo, ne ordina la menzione nel registro fondiario.
 
-###### A. Perdita della capacità, decesso
+###### C. Curatela di cooperazione
 
-###### Art. 441
+###### Art. 396
 
-L’ufficio del tutore cessa con la sua morte o con la perdita dell’esercizio dei diritti civili.
+<sup>1</sup> Una curatela di cooperazione è istituita se occorre che il curatore acconsenta a determinati atti della persona bisognosa d’aiuto, per proteggerla.
+
+<sup>2</sup> L’esercizio dei diritti civili dell’interessato è limitato di conseguenza per legge.
+
+###### D. Combinazione di curatele
+
+###### Art. 397
+
+L’amministrazione di sostegno e le curatele di rappresentanza e di cooperazione possono essere combinate.
+
+###### E. Curatela <br>generale
+
+###### Art. 398
+
+<sup>1</sup> Una curatela generale è istituita se una persona ha un particolare bisogno d’aiuto, segnatamente a causa di durevole incapacità di discernimento.
+
+<sup>2</sup> La curatela generale comprende tutto quanto concerne la cura della persona e degli interessi patrimoniali e le relazioni giuridiche.
+
+<sup>3</sup> L’interessato è privato per legge dell’esercizio dei diritti civili.
+
+##### Sezione terza: Della fine della curatela
+
+###### Art. 399
+
+<sup>1</sup> La curatela prende fine per legge con la morte dell’interessato.
+
+<sup>2</sup> Appena non vi sia più motivo di mantenerla, l’autorità di protezione degli adulti revoca la curatela su domanda dell’interessato, di una persona a lui vicina o d’ufficio.
+
+##### Sezione quarta: Del curatore
+
+###### A. Nomina
+
+###### I. Condizioni <br>generali
+
+###### Art. 400
+
+<sup>1</sup> L’autorità di protezione degli adulti nomina quale curatore una persona fisica che sia idonea, dal profilo personale e delle competenze, ad adempiere i compiti previsti, disponga del tempo necessario e svolga personalmente i suoi compiti. In circostanze particolari possono essere nominati più curatori.
+
+<sup>2</sup> La persona nominata deve investirsi della curatela, salvo che motivi gravi vi si oppongano.
+
+<sup>3</sup> L’autorità di protezione degli adulti si adopera affinché siano forniti al curatore l’istruzione, la consulenza e il sostegno necessari.
+
+###### II. Desideri dell’interessato <br>o delle persone <br>a lui vicine
+
+###### Art. 401
+
+<sup>1</sup> Quando l’interessato propone quale curatore una persona di sua fiducia, l’autorità di protezione degli adulti vi acconsente se la persona proposta è idonea e disposta a investirsi della curatela.
+
+<sup>2</sup> Per quanto possibile, l’autorità tiene conto dei desideri dei congiunti o di altre persone vicine all’interessato.
+
+<sup>3</sup> Se l’interessato non gradisce quale curatore una data persona, per quanto possibile l’autorità gli dà soddisfazione.
+
+###### III. Conferimento dell’ufficio a più persone
+
+###### Art. 402
+
+<sup>1</sup> Quando conferisce la curatela a più persone, l’autorità di protezione degli adulti stabilisce se l’ufficio va esercitato congiuntamente o ne ripartisce i compiti fra i singoli curatori.
+
+<sup>2</sup> L’esercizio congiunto di una curatela è disposto soltanto con l’accordo delle persone alle quali essa è conferita.
+
+###### B. Impedimento e collisione di interessi
+
+###### Art. 403
+
+<sup>1</sup> Quando il curatore è impedito di agire o i suoi interessi in un affare sono in collisione con quelli dell’interessato, l’autorità di protezione degli adulti nomina un sostituto o provvede essa stessa all’affare.
+
+<sup>2</sup> In caso di collisione di interessi, i poteri del curatore decadono per legge nell’affare di cui si tratta.
+
+###### C. Compenso <br>e spese
+
+###### Art. 404
+
+<sup>1</sup> Il curatore ha diritto a un compenso adeguato e al rimborso delle spese necessarie, pagati con i beni dell’interessato. In caso di curatore professionale i relativi importi sono corrisposti al datore di lavoro.
+
+<sup>2</sup> L’autorità di protezione degli adulti stabilisce l’importo del compenso. A tal fine tiene conto in particolare dell’estensione e della complessità dei compiti conferiti al curatore.
+
+<sup>3</sup> I Cantoni emanano le disposizioni d’esecuzione e disciplinano il compenso e il rimborso delle spese per i casi in cui gli stessi non possano essere pagati con i beni dell’interessato.
+
+##### Sezione quinta: Dell’esercizio della curatela
+
+###### A. Assunzione dell’ufficio
+
+###### Art. 405
+
+<sup>1</sup> Il curatore acquisisce le informazioni necessarie all’adempimento dei suoi compiti e prende contatto di persona con l’interessato.
+
+<sup>2</sup> Quando la curatela comprende l’amministrazione dei beni, il curatore, in collaborazione con l’autorità di protezione degli adulti, compila senza indugio l’inventario dei beni da amministrare.
+
+<sup>3</sup> Se le circostanze lo giustificano, l’autorità di protezione degli adulti può ordinare la compilazione di un inventario pubblico. Per i creditori questo inventario ha gli stessi effetti del beneficio d’inventario in materia di successione.
+
+<sup>4</sup> I terzi devono fornire tutte le informazioni necessarie alla compilazione dell’inventario.
+
+###### B. Relazione con l’interessato
+
+###### Art. 406
+
+<sup>1</sup> Il curatore adempie i suoi compiti nell’interesse dell’assistito, tiene per quanto possibile conto delle opinioni di costui e ne rispetta la volontà di organizzare la propria vita corrispondentemente alle proprie capacità e secondo i propri desideri e le proprie idee.
+
+<sup>2</sup> Il curatore si adopera per instaurare una relazione di fiducia con l’interessato, per attenuarne lo stato di debolezza o per prevenire un peggioramento.
+
+###### C. Atti autonomi dell’interessato
+
+###### Art. 407
+
+Anche se privato dell’esercizio dei diritti civili, l’interessato capace di discernimento può, nei limiti posti dal diritto delle persone, acquistare diritti e contrarre obbligazioni con atti propri, nonché esercitare diritti strettamente personali.
+
+###### D. Amministrazione dei beni
+
+###### I. Compiti
+
+###### Art. 408
+
+<sup>1</sup> Il curatore amministra i beni con diligenza e procede a tutti i negozi giuridici connessi con l’amministrazione.
+
+<sup>2</sup> Il curatore può in particolare:
+
+- 1. accettare con effetto liberatorio per i terzi le prestazioni che gli stessi devono all’interessato;
+- 2. per quanto opportuno, pagare debiti;
+- 3. se necessario, rappresentare l’interessato per i bisogni correnti.
+
+<sup>3</sup> Il Consiglio federale emana disposizioni sull’investimento e la custodia dei beni.
+
+###### II. Importi <br>a libera <br>disposizione
+
+###### Art. 409
+
+Il curatore mette a libera disposizione dell’interessato importi adeguati prelevati dai beni di costui.
+
+###### III. Contabilità
+
+###### Art. 410
+
+<sup>1</sup> Il curatore tiene la contabilità e la presenta per approvazione all’autorità di protezione degli adulti alle scadenze da essa fissate, ma almeno ogni due anni.
+
+<sup>2</sup> Il curatore spiega la contabilità all’interessato e su richiesta gliene fornisce una copia.
+
+###### E. Rapporto
+
+###### Art. 411
+
+<sup>1</sup> Ogniqualvolta sia necessario, ma almeno ogni due anni, il curatore rimette all’autorità di protezione degli adulti un rapporto sulla situazione dell’interessato e sull’esercizio della curatela.
+
+<sup>2</sup> Per quanto possibile, il curatore coinvolge l’interessato nell’allestimento del rapporto e su richiesta gliene fornisce una copia.
+
+###### F. Negozi particolari
+
+###### Art. 412
+
+<sup>1</sup> In rappresentanza dell’interessato, il curatore non può contrarre fideiussioni, costituire fondazioni né fare donazioni, fatti salvi i regali d’uso.
+
+<sup>2</sup> Gli elementi del patrimonio che hanno un valore particolare per l’interessato o la sua famiglia non possono, per quanto possibile, essere alienati.
+
+###### G. Obbligo <br>di diligenza <br>e di discrezione
+
+###### Art. 413
+
+<sup>1</sup> Il curatore adempie i suoi compiti con la stessa diligenza cui è tenuto il mandatario secondo le disposizioni del Codice delle obbligazioni[^art_413-1].
+
+<sup>2</sup> Il curatore è tenuto alla discrezione, eccetto che interessi preponderanti vi si oppongano.
+
+<sup>3</sup> I terzi sono informati sulla curatela per quanto sia necessario al debito adempimento dei compiti del curatore.
+
+[^art_413-1]: RS 220
+
+###### H. Modificazione delle circostanze
+
+###### Art. 414
+
+Il curatore informa senza indugio l’autorità di protezione degli adulti sulle circostanze che richiedono una modifica della misura o consentono la revoca della curatela.
+
+##### Sezione sesta: <br>Del concorso dell’autorità di protezione degli adulti
+
+###### A. Esame della contabilità e <br>del rapporto
+
+###### Art. 415
+
+<sup>1</sup> L’autorità di protezione degli adulti verifica la contabilità, approvandola o rifiutandola; se necessario ne chiede la rettifica.
+
+<sup>2</sup> Essa esamina il rapporto e, se necessario, chiede che sia completato.
+
+<sup>3</sup> Se del caso, adotta misure adeguate per salvaguardare gli interessi dell’interessato.
+
+###### B. Atti e negozi sottoposti a consenso
+
+###### I. Per legge
+
+###### Art. 416
+
+<sup>1</sup> Il curatore abbisogna del consenso dell’autorità di protezione degli adulti per compiere in rappresentanza dell’interessato gli atti e negozi seguenti:
+
+- 1. liquidazione dell’economia domestica, disdetta del contratto per l’abitazione nella quale vive l’interessato;
+- 2. contratti di lunga durata per il ricovero dell’interessato;
+- 3. accettazione o rinuncia a un’eredità, se a tal fine è necessaria una dichiarazione espressa, nonché contratti successori e convenzioni di divisione ereditaria;
+- 4. acquisto e alienazione di fondi, costituzione di pegno o di altri oneri reali sugli stessi, nonché costruzioni che eccedono i limiti dell’amministrazione ordinaria;
+- 5. acquisto, alienazione e costituzione in pegno di altri beni, nonché costituzione di un usufrutto sugli stessi, sempre che questi negozi non rientrino nell’amministrazione e gestione ordinarie;
+- 6. accensione o concessione di mutui considerevoli e stipulazione di obbligazioni cambiarie;
+- 7. contratti di rendita vitalizia e di vitalizio, nonché assicurazioni sulla vita, sempre che essi non siano connessi con un contratto di lavoro nell’ambito della previdenza professionale;
+- 8. assunzione o liquidazione di un’impresa, ingresso in una società con responsabilità personale o con considerevole partecipazione di capitale;
+- 9. dichiarazioni d’insolvenza, il piatire, stipulazione di una transazione, di un compromesso o di un concordato, fatti salvi i provvedimenti provvisori adottati dal curatore in casi urgenti.
+
+<sup>2</sup> Se l’interessato capace di discernimento dà il suo assenso e se la curatela non ne limita l’esercizio dei diritti civili, non occorre il consenso dell’autorità di protezione degli adulti.
+
+<sup>3</sup> Il consenso dell’autorità di protezione degli adulti è sempre necessario per i contratti stipulati tra il curatore e l’interessato, salvo che questi conferisca un mandato gratuito.
+
+###### II. Su ordine dell’autorità
+
+###### Art. 417
+
+Per motivi gravi l’autorità di protezione degli adulti può ordinare che siano subordinati al suo consenso altri atti e negozi.
+
+###### III. Mancanza del consenso
+
+###### Art. 418
+
+L’atto o negozio compiuto senza il necessario consenso dell’autorità di protezione degli adulti ha per l’interessato soltanto gli effetti previsti dalle disposizioni del diritto delle persone allorquando manca il consenso del rappresentante legale.
+
+##### Sezione settima: <br>Dell’intervento dell’autorità di protezione degli adulti
+
+###### Art. 419
+
+Gli atti o le omissioni del curatore o di un terzo o servizio al quale l’autorità di protezione degli adulti ha conferito un incarico possono essere contestati davanti all’autorità di protezione degli adulti dall’interessato o da una persona a lui vicina, nonché da qualsivoglia persona che vi abbia un interesse giuridicamente protetto.
+
+##### Sezione ottava: <br>Delle disposizioni particolari per i congiunti
+
+###### Art. 420
+
+Se le circostanze lo giustificano, l’autorità di protezione degli adulti può dispensare in tutto o in parte il coniuge, il partner registrato, i genitori, un discendente, un fratello o una sorella oppure il convivente di fatto dell’interessato, qualora siano nominati curatori, dagli obblighi di compilare un inventario, di presentare periodicamente un rapporto e i conti e di ottenere il consenso per determinati atti o negozi.
+
+##### Sezione nona: Della fine dell’ufficio di curatore
+
+###### A. Per legge
+
+###### Art. 421
+
+L’ufficio di curatore termina per legge:
+
+- 1. alla scadenza della durata stabilita dall’autorità di protezione degli adulti, salvo riconferma;
+- 2. con la fine della curatela;
+- 3. con la fine del rapporto di lavoro quale curatore professionale;
+- 4. quando il curatore è sottoposto a curatela, diviene incapace di discernimento o muore.
 
 ###### B. Dimissione
 
-###### I. Decorso del periodo di <br>nomina
+###### I. Su richiesta del curatore
+
+###### Art. 422
+
+<sup>1</sup> Il curatore ha diritto di essere dimesso dalle sue funzioni se ha esercitato il suo ufficio per almeno quattro anni.
+
+<sup>2</sup> Per motivi gravi può chiedere di essere dimesso prima.
+
+###### II. Altri casi
+
+###### Art. 423
+
+<sup>1</sup> L’autorità di protezione degli adulti dimette il curatore se:
+
+- 1. non è più idoneo ai compiti conferitigli;
+- 2. sussiste un altro motivo grave.
+
+<sup>2</sup> La dimissione può essere chiesta dall’interessato o da una persona a lui vicina.
+
+###### C. Atti e negozi indifferibili
+
+###### Art. 424
+
+Salvo che l’autorità di protezione degli adulti disponga altrimenti, il curatore compie gli atti e negozi indifferibili finché non subentri il suo successore. La presente disposizione non si applica al curatore professionale.
+
+###### D. Rapporto <br>e conto finali
+
+###### Art. 425
+
+<sup>1</sup> Alla fine del suo ufficio il curatore rimette all’autorità di protezione degli adulti un rapporto finale e, se del caso, consegna il conto finale. L’autorità di protezione degli adulti può dispensare da questo obbligo il curatore professionale giunto al termine del rapporto di lavoro.
+
+<sup>2</sup> L’autorità di protezione degli adulti esamina e approva il rapporto e il conto finali come fa con i rapporti e i conti periodici.
+
+<sup>3</sup> Essa notifica il rapporto e il conto finali all’interessato o ai suoi eredi e, se del caso, al nuovo curatore, facendo loro presenti le disposizioni sulla responsabilità.
+
+<sup>4</sup> Comunica loro altresì se ha dimesso il curatore o rifiutato l’approvazione del rapporto o del conto finali.
+
+#### Capo terzo: Del ricovero a scopo di assistenza
+
+##### A. Misure
+
+###### I. Ricovero a scopo di cura <br>o di assistenza
+
+###### Art. 426
+
+<sup>1</sup> Una persona che soffre di una turba psichica o di una disabilità mentale o versa in un grave stato di abbandono può essere ricoverata in un istituto idoneo se le cure o l’assistenza necessarie non possono esserle prestate altrimenti.
+
+<sup>2</sup> L’onere che sopportano i congiunti e i terzi e la loro protezione devono essere considerati.
+
+<sup>3</sup> L’interessato è dimesso non appena le condizioni per il ricovero non siano più adempiute.
+
+<sup>4</sup> L’interessato o una persona a lui vicina può chiedere la dimissione in ogni tempo. La decisione su questa richiesta è presa senza indugio.
+
+###### II. Permanenza coatta di persone ricoverate volontariamente
+
+###### Art. 427
+
+<sup>1</sup> Chi soffre di una turba psichica e vuole lasciare un istituto nel quale è entrato volontariamente può esservi trattenuto fino a un massimo di tre giorni dalla direzione medica dell’istituto se:
+
+- 1. espone a pericolo la propria integrità fisica o la propria vita; o
+- 2. espone a serio pericolo la vita o l’integrità fisica altrui.
+
+<sup>2</sup> Salvo che sussista una decisione di ricovero esecutiva, alla scadenza del termine l’interessato può lasciare l’istituto.
+
+<sup>3</sup> L’interessato è reso attento per scritto al suo diritto di adire il giudice.
+
+##### B. Competenza per il ricovero <br>e la dimissione
+
+###### I. Autorità <br>di protezione degli adulti
+
+###### Art. 428
+
+<sup>1</sup> L’autorità di protezione degli adulti è competente per ordinare il ricovero e la dimissione.
+
+<sup>2</sup> In singoli casi può delegare all’istituto la competenza in materia di dimissione.
+
+###### II. Medici
+
+###### 1. Competenza
+
+###### Art. 429
+
+<sup>1</sup> I Cantoni possono designare medici abilitati a ordinare, in aggiunta all’autorità di protezione degli adulti, un ricovero per una durata stabilita dal diritto cantonale. Questa durata non può eccedere le sei settimane.
+
+<sup>2</sup> Il ricovero ordinato dal medico termina al più tardi alla scadenza della durata stabilita, sempre che non sussista una decisione di ricovero esecutiva dell’autorità di protezione degli adulti.
+
+<sup>3</sup> L’istituto decide sulla dimissione.
+
+###### 2. Procedura
+
+###### Art. 430
+
+<sup>1</sup> Il medico in persona esamina l’interessato e lo sente.
+
+<sup>2</sup> La decisione di ricovero contiene almeno le seguenti indicazioni:
+
+- 1. il luogo e la data dell’esame;
+- 2. il nome del medico;
+- 3. la diagnosi, i motivi e l’obiettivo del ricovero;
+- 4. l’indicazione dei mezzi d’impugnazione.
+
+<sup>3</sup> Salvo che il medico o il giudice competente decida altrimenti, l’impugnazione non ha effetto sospensivo.
+
+<sup>4</sup> All’interessato è consegnato un esemplare della decisione di ricovero; un altro esemplare è esibito all’istituto al momento dell’ammissione dell’interessato.
+
+<sup>5</sup> Per quanto possibile, il medico informa per scritto una persona vicina all’interessato sul ricovero e sul diritto di adire il giudice.
+
+##### C. Verifica <br>periodica
+
+###### Art. 431
+
+<sup>1</sup> Al più tardi sei mesi dopo l’inizio del ricovero, l’autorità di protezione degli adulti accerta se le condizioni dello stesso sono ancora adempiute e se l’istituto è ancora idoneo.
+
+<sup>2</sup> Nel corso dei sei mesi seguenti effettua una seconda verifica. In seguito procede alla verifica quando sia necessario, ma almeno una volta all’anno.
+
+##### D. Persona <br>di fiducia
+
+###### Art. 432
+
+Chi è ricoverato in un istituto può designare una persona di fiducia che l’assista durante il soggiorno e fino al termine di tutte le procedure connesse.
+
+##### E. Provvedi-menti medici in caso di turba psichica
+
+###### I. Piano <br>terapeutico
+
+###### Art. 433
+
+<sup>1</sup> Se una persona è ricoverata in un istituto per il trattamento di una turba psichica, il medico curante allestisce per scritto un piano terapeutico in collaborazione con lei e se del caso con la persona di fiducia.
+
+<sup>2</sup> Il medico informa l’interessato e la persona di fiducia su tutte le circostanze essenziali riguardo ai provvedimenti medici prospettati, in particolare sui motivi, l’obiettivo, il genere, le modalità, i rischi e gli effetti secondari dei provvedimenti, sulle conseguenze di un mancato trattamento nonché su eventuali trattamenti alternativi.
+
+<sup>3</sup> Il piano terapeutico è sottoposto per consenso all’interessato. Se l’interessato è incapace di discernimento, vanno considerate le sue eventuali direttive di paziente.
+
+<sup>4</sup> Il piano terapeutico è adeguato in funzione degli sviluppi della situazione.
+
+###### II. Trattamento in assenza di consenso
+
+###### Art. 434
+
+<sup>1</sup> In assenza del consenso dell’interessato, il medico capo del reparto può ordinare per scritto i provvedimenti medici previsti nel piano terapeutico se:
+
+- 1. l’omissione del trattamento espone a serio danno la salute dell’interessato o espone a serio pericolo la vita o l’integrità fisica di terzi;
+- 2. l’interessato è incapace di discernimento riguardo alla necessità del trattamento; e
+- 3. non vi è un altro provvedimento adeguato che sia meno incisivo.
+
+<sup>2</sup> La decisione è comunicata per scritto all’interessato e alla persona di fiducia con l’indicazione dei mezzi d’impugnazione.
+
+###### III. Situazioni <br>d’urgenza
+
+###### Art. 435
+
+<sup>1</sup> In una situazione d’urgenza possono essere immediatamente presi i provvedimenti medici indispensabili per proteggere l’interessato o i terzi.
+
+<sup>2</sup> Se all’istituto è noto come la persona voglia essere curata, ne va tenuto conto.
+
+###### IV. Colloquio <br>d’uscita
+
+###### Art. 436
+
+<sup>1</sup> Se vi è pericolo di ricaduta, prima di dimettere l’interessato il medico curante tenta di concordare con lui le linee fondamentali del trattamento per l’eventualità di un nuovo ricovero nell’istituto.
+
+<sup>2</sup> Il colloquio d’uscita va documentato.
+
+###### V. Diritto <br>cantonale
+
+###### Art. 437
+
+<sup>1</sup> I Cantoni disciplinano l’assistenza e le cure successive al ricovero.
+
+<sup>2</sup> Possono prevedere misure ambulatoriali.
+
+##### F. Misure restrittive <br>della libertà <br>di movimento
+
+###### Art. 438
+
+Alle misure restrittive della libertà di movimento in seno all’istituto si applicano per analogia le disposizioni sulla restrizione della libertà di movimento negli istituti di accoglienza o di cura. È fatto salvo il ricorso al giudice.
+
+##### G. Ricorso <br>al giudice
+
+###### Art. 439
+
+<sup>1</sup> L’interessato o una persona a lui vicina può, per scritto, adire il giudice competente nei seguenti casi:
+
+- 1. ricovero ordinato dal medico;
+- 2. permanenza coatta disposta dall’istituto;
+- 3. rifiuto della richiesta di dimissione da parte dell’istituto;
+- 4. trattamento di una turba psichica in assenza di consenso;
+- 5. misure restrittive della libertà di movimento.
+
+<sup>2</sup> Il termine per adire il giudice è di dieci giorni dalla comunicazione della decisione. Per le misure restrittive della libertà di movimento, il giudice può essere adito in ogni tempo.
+
+<sup>3</sup> La procedura è retta per analogia dalle disposizioni sulla procedura dinanzi all’autorità giudiziaria di reclamo.
+
+<sup>4</sup> Ogni domanda che sollecita una decisione giudiziaria è trasmessa senza indugio al giudice competente.
+
+### Titolo dodicesimo: Dell’organizzazione
+
+#### Capo primo: Delle autorità e della competenza per territorio
+
+##### A. Autorità <br>di protezione <br>degli adulti
+
+###### Art. 440
+
+<sup>1</sup> L’autorità di protezione degli adulti è un’autorità specializzata. Essa è designata dai Cantoni.
+
+<sup>2</sup> L’autorità di protezione degli adulti decide in collegio di almeno tre membri. I Cantoni possono prevedere eccezioni per determinati casi.
+
+<sup>3</sup> L’autorità di protezione degli adulti è anche investita dei compiti dell’autorità di protezione dei minori.
+
+##### B. Autorità <br>di vigilanza
+
+###### Art. 441
+
+<sup>1</sup> I Cantoni designano le autorità di vigilanza.
+
+<sup>2</sup> Il Consiglio federale può emanare disposizioni sulla vigilanza.
+
+##### C. Competenza per territorio
 
 ###### Art. 442
 
-Il tutore cessa dal suo ufficio, se non è rieletto, dal momento in cui è decorso il periodo della sua nomina.
+<sup>1</sup> È competente l’autorità di protezione degli adulti del domicilio dell’interessato. Se è pendente un procedimento, la competenza permane in ogni caso fino alla chiusura dello stesso.
 
-###### II. Causa di esclusione o dispensa
+<sup>2</sup> Se vi è pericolo nel ritardo, è pure competente l’autorità del luogo di dimora dell’interessato. Se prende una misura, essa ne informa l’autorità del domicilio.
+
+<sup>3</sup> Riguardo a una curatela istituita a causa d’assenza dell’interessato è pure competente l’autorità del luogo dove la maggior parte dei beni era amministrata o è pervenuta all’interessato.
+
+<sup>4</sup> I Cantoni hanno diritto di disporre che, riguardo ai loro propri cittadini domiciliati nel Cantone, sia competente l’autorità del luogo di origine invece di quella del domicilio, sempre che l’assistenza degli indigenti spetti in tutto o in parte al Comune di origine.
+
+<sup>5</sup> Se una persona sottoposta a una misura cambia domicilio, l’autorità del nuovo luogo di domicilio si investe senza indugio della misura, salvo che motivi gravi vi si oppongano.
+
+#### Capo secondo: Della procedura
+
+##### Sezione prima: <br>Davanti all’autorità di protezione degli adulti
+
+###### A. Diritti e obblighi di avviso
 
 ###### Art. 443
 
-<sup>1</sup> Se una causa d’esclusione si verifica durante la tutela, il tutore deve dimettersi dall’ufficio.
+<sup>1</sup> Quando una persona pare bisognosa d’aiuto, chiunque può avvisarne l’autorità di protezione degli adulti. Sono fatte salve le disposizioni sul segreto professionale.
 
-<sup>2</sup> Se si verifica una causa di dispensa, egli di regola non può chiedere la sua dimissione prima della fine del periodo.
+<sup>2</sup> Chiunque, nello svolgimento di un’attività ufficiale, apprende che una persona versa in tali condizioni è tenuto ad avvisarne l’autorità di protezione degli adulti. I Cantoni possono prevedere ulteriori obblighi di avviso.
 
-###### III. Continuazione della <br>gestione
+###### B. Esame della competenza
 
 ###### Art. 444
 
-Il tutore ha il dovere di continuare gli atti necessari dell’amministrazione della tutela fino a che il suo successore non abbia assunto l’ufficio.
+<sup>1</sup> L’autorità di protezione degli adulti esamina d’ufficio la propria competenza.
 
-###### C. Rimozione
+<sup>2</sup> Se non si ritiene competente, essa rimette senza indugio il caso all’autorità che considera competente.
 
-###### I. Casi
+<sup>3</sup> Se dubita di essere competente, procede a uno scambio di opinioni con l’autorità che potrebbe esserlo.
+
+<sup>4</sup> Se lo scambio di opinioni non consente di addivenire a un’intesa, l’autorità preventivamente adita sottopone la questione della propria competenza all’autorità giudiziaria di reclamo.
+
+###### C. Provvedi- <br>menti cautelari
 
 ###### Art. 445
 
-<sup>1</sup> L’autorità tutoria rimuove dal suo ufficio il tutore che si rende colpevole di una grave negligenza o di un abuso delle sue attribuzioni o commette un’azione tale da dimostrarlo indegno della fiducia in lui riposta, od è diventato insolvente.
+<sup>1</sup> L’autorità di protezione degli adulti prende, ad istanza di una persona che partecipa al procedimento o d’ufficio, tutti i provvedimenti cautelari necessari per la durata del procedimento. Può in particolare ordinare a titolo cautelare una misura di protezione degli adulti.
 
-<sup>2</sup> Ove il tutore si riveli inidoneo ad adempiere i suoi doveri, anche senza che vi sia colpa da sua parte, l’autorità tutoria può rimuoverlo se gli interessi del tutelato sono esposti a pericolo.
+<sup>2</sup> In caso di particolare urgenza, l’autorità di protezione degli adulti può immediatamente prendere provvedimenti cautelari senza sentire le persone che partecipano al procedimento. Nel contempo dà loro l’opportunità di presentare osservazioni; in seguito prende una nuova decisione.
 
-###### II. Procedura
+<sup>3</sup> Le decisioni in materia di provvedimenti cautelari possono essere impugnate con reclamo entro dieci giorni dalla loro comunicazione.
 
-###### 1. Dietro istanza o d’ufficio
+###### D. Principi <br>procedurali
 
 ###### Art. 446
 
-<sup>1</sup> La rimozione può essere proposta dal tutelato capace di discernimento e da ogni altro interessato.
+<sup>1</sup> L’autorità di protezione degli adulti esamina d’ufficio i fatti.
 
-<sup>2</sup> Quando l’autorità tutoria venga per altra via a conoscenza di una causa di rimozione, deve procedere d’ufficio.
+<sup>2</sup> Essa raccoglie le informazioni occorrenti e assume le prove necessarie. Può incaricare degli accertamenti una persona o un servizio idonei. Se necessario ordina che uno specialista effettui una perizia.
 
-###### 2. Inchiesta e pene disciplinari
+<sup>3</sup> L’autorità di protezione degli adulti non è vincolata dalle conclusioni delle persone che partecipano al procedimento.
+
+<sup>4</sup> Applica d’ufficio il diritto.
+
+###### E. Audizione
 
 ###### Art. 447
 
-<sup>1</sup> Prima di pronunciare la rimozione, l’autorità tutoria deve appurare le circostanze con un’inchiesta e sentire il tutore.
+<sup>1</sup> L’interessato è sentito personalmente, sempre che ciò non appaia sproporzionato.
 
-<sup>2</sup> Nei casi meno gravi, l’autorità tutoria può limitarsi a comminare la rimozione e può infliggere al tutore una multa fino a cento franchi.
+<sup>2</sup> Di regola, in caso di ricovero a scopo di assistenza l’autorità di protezione degli adulti sente collegialmente l’interessato.
 
-###### 3. Misure <br>provvisionali
+###### F. Obbligo di collaborare <br>e assistenza amministrativa
 
 ###### Art. 448
 
-Ove siavi pericolo nel ritardo, l’autorità tutoria può sospendere provvisoriamente il tutore e, ove occorra, provocare il suo arresto ed il sequestro dei suoi beni.
+<sup>1</sup> Le persone che partecipano al procedimento e i terzi sono tenuti a collaborare all’accertamento dei fatti. L’autorità di protezione degli adulti prende le disposizioni necessarie per la salvaguardia di interessi degni di protezione. Se necessario, ordina l’esecuzione coattiva dell’obbligo di collaborare.
 
-###### 4. Ulteriori <br>disposizioni
+<sup>2</sup> I medici, i dentisti, i farmacisti, le levatrici e i loro ausiliari sono tenuti a collaborare soltanto se sono stati autorizzati a farlo dal titolare del segreto o se, su richiesta dell’autorità di protezione degli adulti, l’organo loro preposto li ha liberati dal segreto professionale.
+
+<sup>3</sup> Non sono tenuti a collaborare gli ecclesiastici, gli avvocati, i difensori e i mediatori, nonché gli ex curatori che avevano patrocinato l’interessato nel procedimento.
+
+<sup>4</sup> Le autorità amministrative e giudiziarie consegnano gli atti necessari, fanno rapporto e forniscono informazioni, sempre che non vi si oppongano interessi degni di protezione.
+
+###### G. Ricovero <br>per perizia
 
 ###### Art. 449
 
-Oltre la rimozione o le pene disciplinari, l’autorità tutoria ordina le necessarie misure a salvaguardia degli interessi del tutelato.
+<sup>1</sup> Se è indispensabile una perizia psichiatrica che non può essere eseguita ambulatorialmente, per effettuarla l’autorità di protezione degli adulti ricovera l’interessato in un istituto adeguato.
 
-###### 5. Ricorso
+<sup>2</sup> Le disposizioni sulla procedura in caso di ricovero a scopo di assistenza si applicano per analogia.
+
+###### H. Designazione di un rappresentante
+
+###### Art. 449*a*
+
+Se necessario, l’autorità di protezione degli adulti ordina che l’interessato sia rappresentato da un curatore, esperto in questioni assistenziali e giuridiche.
+
+###### I. Consultazione degli atti
+
+###### Art. 449*b*
+
+<sup>1</sup> Le persone che partecipano al procedimento hanno diritto di consultare gli atti, salvo che interessi preponderanti vi si oppongano.
+
+<sup>2</sup> L’atto la cui consultazione è stata negata a una persona che partecipa al procedimento può essere utilizzato soltanto qualora l’autorità gliene abbia comunicato oralmente o per scritto il contenuto essenziale per il caso.
+
+###### J. Obbligo di comunicazione
+
+###### Art. 449*c*
+
+L’autorità di protezione degli adulti comunica all’ufficio dello stato civile se:
+
+- 1. sottopone una persona a curatela generale a causa di durevole incapacità di discernimento;
+- 2. per una persona durevolmente incapace di discernimento prende effetto un mandato precauzionale.
+
+##### Sezione seconda: <br>Davanti all’autorità giudiziaria di reclamo
+
+###### A. Oggetto <br>del reclamo e legittimazione attiva
 
 ###### Art. 450
 
-Contro le decisioni dell’autorità tutoria si può ricorrere alla autorità di vigilanza.
+<sup>1</sup> Le decisioni dell’autorità di protezione degli adulti possono essere impugnate con reclamo davanti al giudice competente.
 
-##### Capo terzo: Effetti della fine della tutela
+<sup>2</sup> Sono legittimate al reclamo:
 
-###### A. Conti di <br>chiusura e <br>consegna dei beni
+- 1. le persone che partecipano al procedimento;
+- 2. le persone vicine all’interessato;
+- 3. le persone che hanno un interesse giuridicamente protetto all’annullamento o alla modifica della decisione impugnata.
+
+<sup>3</sup> Il reclamo va presentato al giudice per scritto e motivato.
+
+###### B. Motivi <br>di reclamo
+
+###### Art. 450*a*
+
+<sup>1</sup> Il reclamante può censurare:
+
+- 1. la violazione del diritto;
+- 2. l’accertamento inesatto o incompleto di fatti giuridicamente rilevanti;
+- 3. l’inadeguatezza.
+
+<sup>2</sup> Può essere interposto reclamo anche per denegata o ritardata giustizia.
+
+###### C. Termine <br>di reclamo
+
+###### Art. 450*b*
+
+<sup>1</sup> Il termine di reclamo è di trenta giorni dalla comunicazione della decisione. Lo stesso termine si applica anche alle persone legittimate al reclamo alle quali la decisione non deve essere comunicata.
+
+<sup>2</sup> In materia di ricovero a scopo di assistenza il termine di reclamo è di dieci giorni dalla comunicazione della decisione.
+
+<sup>3</sup> Il reclamo per denegata o ritardata giustizia può essere interposto in ogni tempo.
+
+###### D. Effetto <br>sospensivo
+
+###### Art. 450*c*
+
+Il reclamo ha effetto sospensivo, salvo che l’autorità di protezione degli adulti o l’autorità giudiziaria di reclamo disponga altrimenti.
+
+###### E. Osservazioni dell’autorità inferiore e riesame
+
+###### Art. 450*d*
+
+<sup>1</sup> L’autorità giudiziaria di reclamo dà all’autorità di protezione degli adulti l’opportunità di presentare le proprie osservazioni.
+
+<sup>2</sup> Invece di presentare le proprie osservazioni, l’autorità di protezione degli adulti può riesaminare la decisione impugnata.
+
+###### F. Disposizioni particolari per il ricovero a scopo di assistenza
+
+###### Art. 450*e*
+
+<sup>1</sup> Il reclamo contro una decisione in materia di ricovero a scopo di assistenza non deve essere motivato.
+
+<sup>2</sup> Il reclamo non ha effetto sospensivo, salvo che l’autorità di protezione degli adulti o l’autorità giudiziaria di reclamo disponga altrimenti.
+
+<sup>3</sup> In caso di turbe psichiche la decisione è presa sulla base della perizia di uno specialista.
+
+<sup>4</sup> Di regola, l’autorità giudiziaria di reclamo sente collegialmente l’interessato. Se necessario, ordina che l’interessato sia rappresentato da un curatore, esperto in questioni assistenziali e giuridiche.
+
+<sup>5</sup> Di regola, l’autorità giudiziaria di reclamo decide entro cinque giorni feriali dal ricevimento del reclamo.
+
+##### Sezione terza: Disposizione comune
+
+###### Art. 450*f*
+
+Per il resto si applicano per analogia le disposizioni del diritto processuale civile, salvo che il diritto cantonale disponga altrimenti.
+
+##### Sezione quarta: Dell’esecuzione
+
+###### Art. 450*g*
+
+<sup>1</sup> L’autorità di protezione degli adulti esegue le decisioni su domanda o d’ufficio.
+
+<sup>2</sup> Se l’autorità di protezione degli adulti o l’autorità giudiziaria di reclamo ha già ordinato misure di esecuzione nella decisione, la stessa può essere eseguita direttamente.
+
+<sup>3</sup> Se necessario, la persona incaricata dell’esecuzione può chiedere l’intervento della polizia. Di regola, le misure coercitive dirette vanno previamente comminate.
+
+#### Capo terzo: <br>Dei rapporti con i terzi e dell’obbligo di collaborazione
+
+##### A. Obbligo <br>di discrezione <br>e informazione
 
 ###### Art. 451
 
-Il tutore che cessa dalle sue funzioni deve rimettere all’autorità tutoria una relazione finale con un conto di chiusura e tenere la sostanza a disposizione, per la consegna al tutelato, ai di lui eredi od al successore in carica.
+<sup>1</sup> L’autorità di protezione degli adulti è tenuta alla discrezione, salvo che interessi preponderanti vi si oppongano.
 
-###### B. Approvazione della relazione finale e del conto di chiusura
+<sup>2</sup> Chi rende verosimile un interesse può chiedere all’autorità di protezione degli adulti se sussiste una misura di protezione degli adulti e quali ne siano gli effetti.
+
+##### B. Effetto <br>delle misure <br>nei confronti <br>dei terzi
 
 ###### Art. 452
 
-L’esame e l’approvazione della relazione finale e del conto di chiusura da parte delle autorità di tutela avvengono secondo le norme prescritte per le relazioni ed i resoconti periodici.
+<sup>1</sup> Le misure di protezione degli adulti sono opponibili anche ai terzi di buona fede.
 
-###### C. Congedo del tutore
+<sup>2</sup> Se la curatela limita l’esercizio dei diritti civili dell’interessato, ai debitori va comunicato che la loro prestazione ha effetto liberatorio soltanto se è fatta al curatore. Prima di tale comunicazione, la curatela non è opponibile ai debitori di buona fede.
+
+<sup>3</sup> Se una persona sottoposta a una misura di protezione degli adulti ha indotto altri a credere erroneamente che possiede l’esercizio dei diritti civili, essa risponde del danno che gli ha cagionato in tal modo.
+
+##### C. Obbligo di collaborazione
 
 ###### Art. 453
 
-<sup>1</sup> Quando sieno approvati la relazione finale ed il conto di chiusura ed i beni sieno posti a disposizione del tutelato o del successore in carica, l’autorità tutoria congeda il tutore dalla carica.
+<sup>1</sup> Se una persona bisognosa d’aiuto rischia seriamente di esporre sé stessa a pericolo o di commettere un crimine o un delitto cagionando ad altri un grave danno fisico, morale o materiale, l’autorità di protezione degli adulti, i servizi interessati e la polizia si prestano reciproca collaborazione.
 
-<sup>2</sup> Il conto di chiusura dev’essere notificato al tutelato, al di lui erede, od al nuovo tutore, richiamandogli le disposizioni circa l’azione di responsabilità.
+<sup>2</sup> In tal caso le persone tenute al segreto d’ufficio o al segreto professionale hanno diritto di informare l’autorità di protezione degli adulti.
 
-<sup>3</sup> Questi devono essere simultaneamente avvertiti del congedo del tutore o del rifiuto di approvazione del suo conto di chiusura.
+#### Capo quarto: Della responsabilità
 
-###### D. Azione di responsabilità
-
-###### I. Prescrizione ordinaria
+##### A. Principio
 
 ###### Art. 454
 
-<sup>1</sup> L’azione di responsabilità contro il tutore ed i membri direttamente responsabili delle autorità di tutela si prescrive in un anno dalla notificazione del conto di chiusura all’attore.
+<sup>1</sup> Chiunque è leso da atti od omissioni illeciti nell’ambito di una misura ufficiale di protezione degli adulti ha diritto al risarcimento del danno e, sempre che la gravità della lesione lo giustifichi, alla riparazione morale.
 
-<sup>2</sup> L’azione contro i membri delle autorità di tutela sussidiariamente responsabili, contro il Comune, il circondario e il Cantone, si prescrive in un anno dal momento in cui poteva essere proposta.
+<sup>2</sup> Lo stesso diritto sussiste allorquando l’autorità di protezione degli adulti o l’autorità di vigilanza ha agito illecitamente negli altri settori della protezione degli adulti.
 
-<sup>3</sup> La prescrizione dell’azione contro i membri delle autorità di tutela, il Comune, il circondario e il Cantone non comincia in alcun caso prima della cessazione della tutela.
+<sup>3</sup> Il Cantone è responsabile; la persona lesa non ha diritto al risarcimento nei confronti della persona che ha cagionato il danno.
 
-###### II. Prescrizione straordinaria
+<sup>4</sup> Il regresso del Cantone contro la persona che ha cagionato il danno è retto dal diritto cantonale.
+
+##### B. Prescrizione
 
 ###### Art. 455
 
-<sup>1</sup> Trattandosi di errore di conteggio o di una causa di responsabilità che poté essere scoperta solo dopo cominciato il termine ordinario della prescrizione, l’azione di responsabilità si prescrive in un anno dalla scoperta dell’errore o della causa di responsabilità ed in ogni caso in dieci anni dal principio del termine della prescrizione ordinaria.
+<sup>1</sup> Il diritto al risarcimento del danno o alla riparazione morale si prescrive in un anno dal giorno nel quale la persona lesa ha avuto conoscenza del danno, ma in ogni caso in dieci anni dal giorno nel quale il fatto dannoso è stato commesso.
 
-<sup>2</sup> Se l’azione civile deriva da un atto punibile, può essere fatta valere anche dopo la decorrenza di questo termine fino a che non sia prescritta l’azione penale.
+<sup>2</sup> Se il diritto al risarcimento del danno o alla riparazione morale deriva da un atto punibile a riguardo del quale il diritto penale prevede un termine di prescrizione più lungo, si applica questo termine.
+
+<sup>3</sup> Se la lesione risulta dall’emanazione o dall’esecuzione di una misura permanente, la prescrizione del diritto nei confronti del Cantone non comincia prima che la misura stessa decada o sia continuata da un altro Cantone.
+
+##### C. Responsa- <br>bilità secondo le norme sul mandato
+
+###### Art. 456
+
+La responsabilità del mandatario designato con mandato precauzionale, nonché quella del coniuge o del partner registrato di una persona incapace di discernimento ovvero quella del rappresentante in caso di provvedimenti medici è retta dalle disposizioni del Codice delle obbligazioni[^art_456-1] sul mandato, sempre che gli stessi non siano investiti di una curatela.
+
+[^art_456-1]: RS 220
 
 ## Libro terzo: Del diritto successorio
 
@@ -5069,10 +5365,6 @@ L’esame e l’approvazione della relazione finale e del conto di chiusura da p
 #### Titolo tredicesimo: Degli eredi legittimi[^titolo_tredicesimo_degli_eredi_legittimi-1]
 
 [^titolo_tredicesimo_degli_eredi_legittimi-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-
-##### Art. 456[^art_456-1]
-
-[^art_456-1]: Abrogato dal n. 4 dell’all. alla LF del 16 dic. 1995 (RU 1995 1227; FF 1991 III 1).
 
 ##### A. Eredi parenti
 
@@ -5122,7 +5414,7 @@ Il diritto di successione dei parenti cessa con la stirpe degli avi.
 
 ###### Art. 461[^art_461-1]
 
-[^art_461-1]: Abrogato dal n. I 2 della LF del 25 giu. 1976 (RU 1977 237; FF 1974 II 1).
+[^art_461-1]: Abrogato dal n. I 2 della LF del 25 giu. 1976, con effetto dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
 ##### B. Coniuge <br>superstite e <br>partner registrato superstite
 
@@ -5137,15 +5429,15 @@ Il coniuge superstite o il partner registrato superstite riceve:[^art_462-2]
 [^art_462-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 [^art_462-2]: Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
-##### C. Figlio <br>adottivo
+##### C. ...
 
 ###### Art. 463 e 464[^art_463-1]
 
-[^art_463-1]: Abrogati dal n. I 2 della LF del 5 ott. 1984 (RU 1986 122; FF 1979 II 1119).
+[^art_463-1]: Abrogati dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
 
 ###### Art. 465[^art_465-1]
 
-[^art_465-1]: Abrogato dal n. I 3 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Vedi nondimeno l’art. 12*a* del titolo finale.
+[^art_465-1]: Abrogato dal n. I 3 della LF del 30 giu. 1972, con effetto dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85). Vedi nondimeno l’art. 12*a* del titolo finale.
 
 ##### D. Enti pubblici
 
@@ -5167,9 +5459,13 @@ Chi è capace di discernimento ed ha compito gli anni diciotto può, nei limiti 
 
 ###### B. Per contratto successorio
 
-###### Art. 468
+###### Art. 468[^art_468-1]
 
-Per concludere un contratto successorio il disponente deve essere maggiorenne.
+<sup>1</sup> Chi è capace di discernimento ed ha compiuto gli anni diciotto può concludere un contratto successorio in qualità di disponente.
+
+<sup>2</sup> Le persone sotto curatela comprendente la conclusione di un contratto successorio abbisognano del consenso del rappresentante legale.
+
+[^art_468-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### C. Disposizioni nulle
 
@@ -5212,7 +5508,7 @@ La porzione legittima è:
 
 ###### Art. 472[^art_472-1]
 
-[^art_472-1]: Abrogato dal n. I 2 della LF del 5 ott. 1984 (RU 1986 122; FF 1979 II 1119).
+[^art_472-1]: Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
 
 ###### IV. Liberalità <br>al coniuge <br>superstite
 
@@ -5408,6 +5704,16 @@ Il disponente può designare una o più persone, a cui debbano essere devoluti l
 <sup>2</sup> Se egli premuore, la successione rimane all’istituito, salvo contraria disposizione del defunto.
 
 <sup>3</sup> Se l’istituito premuore al disponente, se si rende indegno, o se rinuncia all’eredità, il sostituito diventa erede diretto del disponente.
+
+###### V. Discendenti incapaci di discernimento
+
+###### Art. 492*a*[^art_492a-1]
+
+<sup>1</sup> Se un discendente durevolmente incapace di discernimento non lascia discendenti né coniuge, il disponente può prevedere la sostituzione fedecommissaria sulla rimanenza.
+
+<sup>2</sup> La sostituzione fedecommissaria si estingue per legge se il discendente, contro ogni aspettativa, diviene capace di discernimento.
+
+[^art_492a-1]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### G. Fondazioni
 
@@ -5771,11 +6077,13 @@ Le polizze d’assicurazione sulla vita del disponente, costituite a favore di u
 
 Ove il disponente abbia gravato la sua successione di usufrutti o di rendite in modo che il loro valore capitalizzato, secondo la durata presumibile, eccede la porzione disponibile, gli eredi possono chiedere una proporzionale riduzione delle disposizioni o di esserne liberati abbandonando la porzione disponibile ai beneficati.
 
-###### 6. Sostituzione di eredi
+###### 6. Sostituzione <br>di eredi
 
-###### Art. 531
+###### Art. 531[^art_531-1]
 
-La sostituzione fedecommissaria è nulla in confronto all’erede legittimo in quanto sia lesiva della legittima.
+La sostituzione fedecommissaria è nulla riguardo all’erede legittimario in quanto sia lesiva della legittima; è fatta salva la disposizione sui discendenti incapaci di discernimento.
+
+[^art_531-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### III. Ordine della riduzione
 
@@ -5843,7 +6151,7 @@ Il rinunciante che per effetto della riduzione sia obbligato a fare una restituz
 
 <sup>2</sup> …[^art_538-1]
 
-[^art_538-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355; FF 1999 2427).
+[^art_538-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ##### C. Erede
 
@@ -5904,7 +6212,12 @@ Il rinunciante che per effetto della riduzione sia obbligato a fare una restituz
 
 <sup>1</sup> L’infante è capace di succedere fin dal momento del concepimento, a condizione che nasca vivo.
 
-<sup>2</sup> Se nasce morto non è considerato erede.
+<sup>1bis</sup> Se necessario per la tutela degli interessi dell’infante concepito, l’autorità di protezione dei minori istituisce una curatela.[^art_544-1]
+
+<sup>2</sup> Se nasce morto, l’infante non è considerato erede.[^art_544-2]
+
+[^art_544-1]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_544-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### 4. Eredi sostituiti
 
@@ -5979,7 +6292,7 @@ Il rinunciante che per effetto della riduzione sia obbligato a fare una restituz
 <sup>3</sup> …[^art_551-2]
 
 [^art_551-1]: Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^art_551-2]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355; FF 1999 2427).
+[^art_551-2]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### B. Apposizione dei sigilli
 
@@ -5991,15 +6304,18 @@ L’apposizione dei sigilli può essere ordinata nei casi previsti dal diritto c
 
 ###### Art. 553
 
-<sup>1</sup> La confezione dell’inventario è ordinata:
+<sup>1</sup> La compilazione dell’inventario è ordinata se:
 
-- 1. quando un erede trovasi o debba essere posto sotto tutela;
-- 2. quando un erede è durevolmente assente senza rappresentante;
-- 3. se uno degli eredi la richiede.
+- 1. un erede minorenne è sotto tutela o deve esservi sottoposto;
+- 2. un erede è durevolmente assente senza rappresentante;
+- 3. uno degli eredi o l’autorità di protezione degli adulti la richiede;
+- 4. un erede maggiorenne è sotto curatela generale o deve esservi sottoposto.[^art_553-1]
 
 <sup>2</sup> Essa si eseguisce secondo le prescrizioni del diritto cantonale e deve esser compiuta, di regola, entro due mesi dalla morte del defunto.
 
 <sup>3</sup> La compilazione dell’inventario può essere prescritta dalla legislazione cantonale per altri casi.
+
+[^art_553-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### D. Nomina di amministratore
 
@@ -6016,7 +6332,9 @@ L’apposizione dei sigilli può essere ordinata nei casi previsti dal diritto c
 
 <sup>2</sup> Se il defunto ha nominato un esecutore testamentario l’amministrazione dell’eredità è affidata ad esso.
 
-<sup>3</sup> In caso di morte di una persona sotto tutela, il tutore assume l’amministrazione dell’eredità fino a che non sia altrimenti provveduto.
+<sup>3</sup> Se il defunto era sotto curatela comprendente l’amministrazione dei beni, il curatore assume anche l’amministrazione dell’eredità, salvo che sia disposto altrimenti.[^art_554-1]
+
+[^art_554-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### II. Eredi ignoti
 
@@ -6082,7 +6400,7 @@ L’apposizione dei sigilli può essere ordinata nei casi previsti dal diritto c
 
 ###### Art. 561[^art_561-1]
 
-[^art_561-1]: Abrogato dal n. I 2 della LF del 5 ott. 1984 (RU 1986 122; FF 1979 II 1119).
+[^art_561-1]: Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
 
 ###### III. Legatari
 
@@ -6609,7 +6927,7 @@ Se ad un erede è attribuito un bene ereditario gravato di pegno per debiti del 
 
 ###### Art. 616[^art_616-1]
 
-[^art_616-1]: Abrogato dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale (RU 1993 1410; FF 1988 III 821).
+[^art_616-1]: Abrogato dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, con effetto dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
 
 ###### IV. Fondi
 
@@ -6632,7 +6950,7 @@ I fondi sono imputati agli eredi per il valore venale che hanno al momento della
 <sup>2</sup> …[^art_618-2]
 
 [^art_618-1]: Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^art_618-2]: Abrogato dal n. I 1 della LF del 6 ott. 1972 (RU 1973 99; FF 1970 I 601, 1971 I 543).
+[^art_618-2]: Abrogato dal n. I 1 della LF del 6 ott. 1972, con effetto dal 15 feb. 1973 (RU 1973 99; FF 1970 I 601, 1971 I 543).
 
 ###### V. Aziende e fondi agricoli
 
@@ -6645,13 +6963,13 @@ La ripresa e l’imputazione di aziende e fondi agricoli sono rette dalla legge 
 
 ###### Art. 620[^art_620-1]
 
-[^art_620-1]: Abrogato dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale (RU 1993 1410; FF 1988 III 821).
+[^art_620-1]: Abrogato dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, con effetto dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
 
 ##### Capo terzo: Della collazione
 
 ###### Art. 621 a 625[^art_621-1]
 
-[^art_621-1]: Abrogati dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale (RU 1993 1410; FF 1988 III 821).
+[^art_621-1]: Abrogati dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, con effetto dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
 
 ###### A. Obbligo di collazione
 
@@ -6713,7 +7031,7 @@ I consueti regali d’occasione non devono essere conferiti.
 
 ###### Art. 633[^art_633-1]
 
-[^art_633-1]: Abrogato dal n. I 1 della LF del 6 ott. 1972 (RU 1973 99; FF 1970 I 601, 1971 I 543).
+[^art_633-1]: Abrogato dal n. I 1 della LF del 6 ott. 1972, con effetto dal 15 feb. 1973 (RU 1973 99; FF 1970 I 601, 1971 I 543).
 
 ###### A. Chiusura della divisione
 
@@ -7443,7 +7761,7 @@ Se, nell’ambito della gestione legittima di un fondo, segnatamente procedendo 
 
 [^art_682-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
 [^art_682-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
-[^art_682-3]: Abrogato dal n. I della LF del 4 ott. 1991 (RU 1993 1404; FF 1988 III 821).
+[^art_682-3]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
 
 ###### 5. Diritto di prelazione su aziende e fondi agricoli
 
@@ -7456,7 +7774,7 @@ I diritti di prelazione su aziende e fondi agricoli sono inoltre retti dalla leg
 
 ###### Art. 683[^art_683-1]
 
-[^art_683-1]: Abrogato dal n. I della LF del 4 ott. 1991 (RU 1993 1404; FF 1988 III 821).
+[^art_683-1]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
 
 ###### III. Rapporti di vicinato
 
@@ -8329,7 +8647,7 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 ###### Art. 747[^art_747-1]
 
-[^art_747-1]: Abrogato dal n. I 2 della LF del 5 ott. 1984 (RU 1986 122; FF 1979 II 1119).
+[^art_747-1]: Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
 
 ###### III. Cessazione
 
@@ -9322,24 +9640,25 @@ La cessione del credito ipotecario non richiede per la sua validità l’iscrizi
 
 <sup>3</sup> Sono fatte salve le normative cantonali più restrittive.
 
-Art. 837[^art_836-2]
-
 [^art_836-1]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^art_836-2]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 
 ###### II. Di diritto privato federale
 
 ###### 1. Casi
 
-1 Danno diritto di ottenere la costituzione di un’ipoteca legale:
+###### Art. 837[^art_837-1]
+
+<sup>1</sup> Danno diritto di ottenere la costituzione di un’ipoteca legale:
 
 - 1. il credito del venditore, sopra il fondo venduto;
 - 2. i crediti derivanti dalla divisione fra coeredi o membri di un’indivisione, sopra i fondi che spettavano alla comunione;
 - 3. i crediti di artigiani o imprenditori che avessero fornito materiali e lavoro, o lavoro soltanto, per una costruzione o per altre opere, per la demolizione delle stesse, il montaggio di impalcature, il consolidamento di scavi o lavori simili su un dato fondo, e ciò sopra il fondo stesso, se il debitore è il proprietario, un artigiano o un imprenditore, un conduttore, un affittuario o un altro titolare di diritti sul fondo.
 
-2 Qualora il debitore dei crediti degli artigiani o degli imprenditori sia un conduttore, un affittuario o un altro titolare di diritti sul fondo, il diritto di ottenere la costituzione di un’ipoteca legale sussiste soltanto se il proprietario del fondo ha acconsentito all’esecuzione dei lavori.
+<sup>2</sup> Qualora il debitore dei crediti degli artigiani o degli imprenditori sia un conduttore, un affittuario o un altro titolare di diritti sul fondo, il diritto di ottenere la costituzione di un’ipoteca legale sussiste soltanto se il proprietario del fondo ha acconsentito all’esecuzione dei lavori.
 
-3 Gli aventi diritto non possono rinunciare preventivamente ai diritti di ipoteca legale di cui al presente articolo.
+<sup>3</sup> Gli aventi diritto non possono rinunciare preventivamente ai diritti di ipoteca legale di cui al presente articolo.
+
+[^art_837-1]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 
 ###### 2. Venditori, coeredi, ecc.
 
@@ -9926,7 +10245,7 @@ La compera a patto di ricupera, professionalmente esercitata, è parificata al p
 
 <sup>2</sup> …[^art_915-1]
 
-[^art_915-1]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
+[^art_915-1]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 
 ##### Capo quarto: Delle obbligazioni fondiarie
 
@@ -9936,7 +10255,7 @@ La compera a patto di ricupera, professionalmente esercitata, è parificata al p
 
 ##### Art. 916 a 918[^art_916-1]
 
-[^art_916-1]: Abrogati dall’art. 52 cpv. 2 della L del 25 giu. 1930 sulle obbligazioni fondiarie (CS 2 732; BBl 1925 III 527, FF 1925 III 547).
+[^art_916-1]: Abrogati dall’art. 52 cpv. 2 della L del 25 giu. 1930 sulle obbligazioni fondiarie, con effetto dal 1° feb. 1931 (CS 2 732; BBl 1925 III 527, FF 1925 III 547).
 
 ##### A. Nozione e specie
 
@@ -10194,7 +10513,7 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 
 <sup>3</sup> …[^art_944-1]
 
-[^art_944-1]: Abrogato dal n. I della LF del 4 ott. 1991 (RU 1993 1404; FF 1988 III 821).
+[^art_944-1]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° gen. 1994 (RU 1993 1404; FF 1988 III 821).
 
 ###### 3. Registri
 
@@ -10855,9 +11174,9 @@ Gli effetti del matrimonio in generale sono retti dalla legge nuova dopo l’ent
 
 ###### Art. 8*a*[^art_8a-1]
 
-La donna maritatasi sotto la legge anteriore può, entro un anno <br>dall’entrata in vigore della nuova legge, dichiarare all’ufficiale di stato civile di voler anteporre al cognome coniugale quello che portava prima del matrimonio.
+Il coniuge che ha cambiato cognome in occasione del matrimonio prima dell’entrata in vigore della modifica del presente Codice del 30 settembre 2011 può in ogni tempo dichiarare all’ufficiale dello stato civile di voler riprendere il proprio cognome da celibe o nubile.
 
-[^art_8a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
+[^art_8a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984 (RU 1986 122 153 art. 1; FF 1979 II 1119). Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
 
 ###### 3. Cittadinanza
 
@@ -10865,7 +11184,7 @@ La donna maritatasi sotto la legge anteriore può, entro un anno <br>dall’entr
 
 La svizzera maritatasi sotto la legge anteriore può entro un anno <br>dall’entrata in vigore della legge nuova, dichiarare all’autorità competente del suo vecchio Cantone d’origine di voler riprendere la cittadinanza che aveva da nubile.
 
-[^art_8b-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
+[^art_8b-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ##### II. Regime dei beni nei <br>matrimoni celebrati prima del 1° gennaio 1912
 
@@ -10886,7 +11205,7 @@ Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono
 
 <sup>2</sup> Gli effetti patrimoniali dei matrimoni sciolti prima dell’entrata in vigore della legge federale del 5 ottobre 1984 sono retti dalla legge anteriore.
 
-[^art_9a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
+[^art_9a-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### 2. Passaggio dall’unione dei beni alla <br>partecipazione agli acquisti
 
@@ -10900,7 +11219,7 @@ Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono
 
 <sup>3</sup> La moglie ricupera la proprietà dei suoi apporti passati in proprietà del marito o ha un credito compensativo corrispondente.
 
-[^art_9b-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
+[^art_9b-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### b. Privilegio
 
@@ -10908,7 +11227,7 @@ Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio 1912 sono
 
 Le disposizioni della legge anteriore sui crediti della moglie per gli apporti che più non si rinvenissero in caso di fallimento del marito o di pignoramento dei beni del medesimo rimangono applicabili per dieci anni dopo l’entrata in vigore della legge nuova.
 
-[^art_9c-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
+[^art_9c-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### c. Liquidazione del regime dei beni sotto la legge nuova
 
@@ -10920,7 +11239,7 @@ Le disposizioni della legge anteriore sui crediti della moglie per gli apporti c
 
 <sup>3</sup> Se il regime dei beni è sciolto in seguito all’accoglimento di un’azione proposta prima dell’entrata in vigore della legge nuova, la liquidazione si fa secondo la legge anteriore.
 
-[^art_9d-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
+[^art_9d-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### 3. Mantenimento dell’unione dei beni
 
@@ -10932,7 +11251,7 @@ Le disposizioni della legge anteriore sui crediti della moglie per gli apporti c
 
 <sup>3</sup> I beni riservati dei coniugi sono sottoposti alle nuove norme sulla separazione dei beni.
 
-[^art_9e-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1 FF 1979 II 1119).
+[^art_9e-1]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
 ###### 4. Mantenimento della separazione dei beni legale o giudiziale
 
@@ -11124,25 +11443,48 @@ Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7
 
 [^art_13c-1]: Introdotto dal n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921).
 
-##### V. Tutela
+##### IVquater. Cognome <br>del figlio
 
-###### Art. 14
+###### Art. 13*d*[^art_13d-1]
 
-<sup>1</sup> La tutela è sottoposta alla legge nuova dal momento dell’entrata in vigore di questo codice.
+<sup>1</sup> Se dopo l’entrata in vigore della modifica del presente Codice del <br>30 settembre 2011 non portano più un cognome coniugale in virtù di una dichiarazione secondo l’articolo 8*a* del presente titolo, i genitori possono, entro un anno dall’entrata in vigore della legge nuova, dichiarare che il figlio assume il cognome da celibe o nubile del genitore che ha fatto la dichiarazione suddetta.
 
-<sup>2</sup> Le tutele già costituite prima di questo momento continuano a sussistere, ma devono essere messe in armonia col Codice civile a cura delle autorità di tutela.
+<sup>2</sup> Se l’autorità parentale su un figlio di genitori non uniti in matrimonio è stata attribuita in comune ai genitori o soltanto al padre prima dell’entrata in vigore della modifica del presente Codice del 30 settembre 2011, la dichiarazione di cui all’articolo 270*a* capoversi 2 e 3 può essere fatta entro un anno dall’entrata in vigore della legge nuova.
 
-<sup>3</sup> Le tutele incominciate secondo il diritto anteriore, non ammesse dal nuovo codice, devono essere sciolte, ma sussistono sino alla dichiarazione di scioglimento.
+<sup>3</sup> È fatto salvo il consenso del figlio secondo l’articolo 270*b*.
 
-##### VI. Privazione della libertà a scopo <br>d’assistenza
+[^art_13d-1]: Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+
+##### V. Protezione degli adulti
+
+###### 1. Misure sussistenti
+
+###### Art. 14[^art_14-2]
+
+<sup>1</sup> La protezione degli adulti è retta dal nuovo diritto non appena la modifica del 19 dicembre 2008[^art_14-3] entra in vigore.
+
+<sup>2</sup> Con l’entrata in vigore della legge nuova, le persone interdette secondo il diritto anteriore sono sottoposte a curatela generale. Non appena possibile, l’autorità di protezione degli adulti provvede d’ufficio ai necessari adeguamenti al nuovo diritto. In caso di autorità parentale protratta, i genitori sono dispensati dagli obblighi di compilare un inventario, di presentare periodicamente un rapporto e i conti e di ottenere il consenso per determinati atti o negozi, finché l’autorità di protezione degli adulti non decida altrimenti.
+
+<sup>3</sup> Le altre misure ordinate secondo il diritto anteriore decadono al più tardi tre anni dopo l’entrata in vigore della modifica del 19 dicembre 2008, eccetto che l’autorità di protezione degli adulti le abbia convertite in una misura prevista dal nuovo diritto.
+
+<sup>4</sup> Sono mantenute le misure di privazione della libertà a scopo d’assistenza che un medico ha ordinato per una durata illimitata, in virtù dell’articolo 397*b* capoverso 2 nel tenore del 1° gennaio 1981[^art_14-4], per una persona affetta da malattia psichica. Al più tardi sei mesi dopo l’entrata in vigore della legge nuova, l’istituto comunica all’autorità di protezione degli adulti se considera che permangono adempite le condizioni del ricovero. L’autorità di protezione degli adulti procede agli accertamenti necessari secondo le disposizioni sulla verifica periodica e, se del caso, conferma la decisione di ricovero.
+
+[^art_14-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_14-3]: RU 2011 725
+[^art_14-4]: RU 1980 31
+
+###### 2. Procedimenti pendenti
 
 ###### Art. 14*a*[^art_14a-1]
 
-<sup>1</sup> La privazione della libertà a scopo d’assistenza è sottoposta alla legge nuova dal momento dell’entrata in vigore della modificazione legislativa del 6 ottobre 1978.
+<sup>1</sup> Con l’entrata in vigore della modifica del 19 dicembre 2008[^art_14a-2], i procedimenti pendenti sono continuati dalla nuova autorità competente.
 
-<sup>2</sup> Chi in tale momento si trova in uno stabilimento deve essere informato, entro il termine di un mese, del diritto di adire il giudice.
+<sup>2</sup> Si applica il nuovo diritto di procedura.
 
-[^art_14a-1]: Introdotto dal n. II della LF del 6 ott. 1978, in vigore dal 1° gen. 1981 (RU 1980 3l; FF 1977 III 1).
+<sup>3</sup> L’autorità decide se e in quale misura il procedimento di cui si tratta debba essere completato.
+
+[^art_14a-1]: Introdotto dal n. II della LF del 6 ott. 1978 (RU 1980 3l; FF 1977 III 1). Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_14a-2]: RU 2011 725
 
 #### D. Diritto <br>successorio
 
@@ -11339,7 +11681,7 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 <sup>3</sup> …[^art_33-1]
 
-[^art_33-1]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
+[^art_33-1]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 
 ###### 10. Applicazione della legge anteriore alle forme di pegno da essa previste
 
@@ -11530,13 +11872,13 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 
 <sup>2</sup> In quanto tali disposizioni complementari siano richieste per l’esecuzione della nuova legge, i Cantoni sono obbligati ad emanarle, e possono farlo provvisoriamente in via di regolamento.[^art_52-1]
 
-<sup>3</sup> Le disposizioni di complemento dei Cantoni in materia di parentela, tutela e registri, nonché quelle sull’allestimento di atti pubblici sottostanno all’approvazione della Confederazione.[^art_52-2]
+<sup>3</sup> Le disposizioni di complemento dei Cantoni in materia di registri sottostanno all’approvazione della Confederazione.[^art_52-2]
 
-<sup>4</sup> Le disposizioni di complemento dei Cantoni relative alle altre disposizioni di questo codice sottostanno all’approvazione solo se sono state adottate in seguito ad una modificazione del diritto federale.[^art_52-3]
+<sup>4</sup> Le altre disposizioni di complemento dei Cantoni devono essere comunicate all’Ufficio federale di giustizia.[^art_52-3]
 
 [^art_52-1]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^art_52-2]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^art_52-3]: Introdotto dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^art_52-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_52-3]: Introdotto dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149). Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ##### II. Disposizioni della Confederazione in luogo dei Cantoni
 
@@ -11598,7 +11940,7 @@ Le concessioni di acque pubbliche, in quanto siano date per almeno trent’anni 
 
 ##### Art. 57[^art_57-3]
 
-[^art_57-3]: Abrogato dall’art. 53 cpv. 1 lett. b della LF dell’8 nov. 1934 su le banche e le casse di risparmio (RU 51 129 e CS 10 331).
+[^art_57-3]: Abrogato dall’art. 53 cpv. 1 lett. b della LF dell’8 nov. 1934 su le banche e le casse di risparmio, con effetto dal 1° mar. 1935 (RU 51 129 e CS 10 331).
 
 #### J. Modificazioni della legge <br>sull’esecuzione e sul fallimento
 
@@ -11626,7 +11968,7 @@ La legge federale dell’11 aprile 1889[^art_58-2] sulla esecuzione e sul fallim
 
 [^art_59-1]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193).
 [^art_59-2]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1. RU 1988 1776 all. n. I lett. a]. Vedi ora la LF del 18 dic. 1987 sul diritto internazionale privato (RS 291).
-[^art_59-3]: Abrogato dal n. I 2 della LF del 5 ott. 1984 (RU 1986 122; FF 1979 II 1119).
+[^art_59-3]: Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
 
 #### L. Abrogazione di leggi federali
 
