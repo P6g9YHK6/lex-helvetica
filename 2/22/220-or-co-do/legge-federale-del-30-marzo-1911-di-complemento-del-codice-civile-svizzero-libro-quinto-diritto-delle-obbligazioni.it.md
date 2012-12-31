@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20121001/it"
-version_date: "2012-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20130101/it"
+version_date: "2013-01-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° ottobre 2012)
+del 30 marzo 1911 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -369,11 +369,13 @@ Le disposizioni relative all’errore sono applicabili per analogia, se nella co
 
 ###### Art. 35
 
-<sup>1</sup> Il mandato conferito per negozio giuridico cessa, se non risulta il contrario dalla convenzione o dalla natura del negozio, con la morte, la scomparsa, la perdita della capacità civile, ed il fallimento del mandante o del mandatario.
+<sup>1</sup> Salvo che il contrario sia stato disposto o risulti dalla natura del negozio, il mandato conferito per negozio giuridico si estingue con la perdita della relativa capacità civile, il fallimento, la morte o la dichiarazione della scomparsa del mandante o del mandatario.[^art_35-1]
 
 <sup>2</sup> Lo stesso effetto ha lo scioglimento di una persona giuridica o di una società iscritta nel registro di commercio.
 
 <sup>3</sup> Restano salvi i reciproci diritti personali.
+
+[^art_35-1]: Nuovo testo giusta il n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### c. Restituzione del titolo del mandato
 
@@ -579,7 +581,7 @@ Il cliente non ha diritto di revoca se:
 
 Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto delle particolari circostanze, potrà attribuire al danneggiato o ai congiunti dell’ucciso un’equa indennità pecuniaria a titolo di riparazione.
 
-###### 2. ...
+###### 2. …
 
 ###### Art. 48[^art_48-1]
 
@@ -1406,10 +1408,10 @@ Prescritto il credito principale, sono insieme prescritti gli interessi e le alt
 <sup>1</sup> La prescrizione non comincia, o, se cominciata, resta sospesa:
 
 - 1. [^art_134-1] per i crediti dei figli contro i genitori durante l’esercizio dell’autorità parentale;
-- 2. per i crediti dei tutelati contro il tutore e le autorità di tutela durante la tutela;
+- 2. [^art_134-2] per i crediti della persona incapace di discernimento contro il mandatario designato con mandato precauzionale, finché lo stesso è efficace;
 - 3. per i crediti dei coniugi fra loro durante il matrimonio;
-- 3bis. [^art_134-2] per i crediti fra i partner durante l’unione domestica registrata;
-- 4. [^art_134-3] per i crediti contro il datore di lavoro dei lavoratori che vivono nella sua economia domestica, durante il tempo del rapporto di lavoro;
+- 3bis. [^art_134-3] per i crediti fra i partner durante l’unione domestica registrata;
+- 4. [^art_134-4] per i crediti contro il datore di lavoro dei lavoratori che vivono nella sua economia domestica, durante il tempo del rapporto di lavoro;
 - 5. finché il debitore abbia l’usufrutto del credito;
 - 6. finché sia impossibile di promuovere l’azione davanti un tribunale svizzero.
 
@@ -1418,8 +1420,9 @@ Prescritto il credito principale, sono insieme prescritti gli interessi e le alt
 <sup>3</sup> Sono riservate le disposizioni speciali delle leggi sull’esecuzione e sul fallimento.
 
 [^art_134-1]: Nuovo testo giusta il n. 2 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^art_134-2]: Introdotto dal n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^art_134-3]: Nuovo testo giusta il n. II art. 1 n. 5 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
+[^art_134-2]: Nuovo testo giusta il n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_134-3]: Introdotto dal n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^art_134-4]: Nuovo testo giusta il n. II art. 1 n. 5 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ##### IV. Interruzione della <br>prescrizione
 
@@ -1466,7 +1469,7 @@ La prescrizione è interrotta:
 
 [^art_138-1]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
-##### V. ...
+##### V. …
 
 ###### Art. 139[^art_139-1]
 
@@ -2151,18 +2154,26 @@ Il venditore che abbia intenzionalmente ingannato il compratore non può invocar
 
 ###### 9. Prescrizione
 
-###### Art. 210
+###### Art. 210[^art_210-1]
 
-<sup>1</sup> Le azioni di garanzia per difetti della cosa si prescrivono col decorso d’un anno dalla consegna della cosa al compratore, sebbene questi non ne abbia scoperto se non più tardi i difetti, a meno che il venditore abbia espressamente promesso la garanzia per un tempo più lungo.
+<sup>1</sup> Le azioni di garanzia per i difetti della cosa si prescrivono in due anni dalla consegna della cosa al compratore, quand’anche questi ne abbia scoperto i difetti soltanto più tardi, salvo che il venditore abbia promesso la garanzia per un tempo più lungo.
 
-<sup>1bis</sup> Per i beni culturali ai sensi dell’articolo 2 capoverso 1 della legge del 20 giugno 2003[^art_210-1] sul trasferimento dei beni culturali l’azione di garanzia si prescrive in un anno dopo che il compratore ha scoperto il vizio, ma in ogni caso in 30 anni dopo la conclusione del contratto.[^art_210-2]
+<sup>2</sup> Il termine è di cinque anni se i difetti di una cosa integrata in un’opera immobiliare conformemente all’uso cui è normalmente destinata hanno causato i difetti dell’opera.
 
-<sup>2</sup> Le eccezioni del compratore pei difetti della cosa continuano a sussistere quando, entro un anno dalla consegna, fu fatta al venditore la notificazione prescritta.
+<sup>3</sup> Per i beni culturali ai sensi dell’articolo 2 capoverso 1 della legge del 20 giugno 2003[^art_210-2] sul trasferimento dei beni culturali l’azione si prescrive in un anno dopo che il compratore ha scoperto il vizio, ma in ogni caso in 30 anni dopo la conclusione del contratto.
 
-<sup>3</sup> Il venditore non può invocare la prescrizione di un anno, ove sia provato che egli trasse deliberatamente in inganno il compratore.
+<sup>4</sup> Qualunque patto che riduca il termine di prescrizione è nullo se:
 
-[^art_210-1]: RS 444.1
-[^art_210-2]: Introdotto dall’art. 32 n. 2 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2004 2617; FF 2000 3765).
+- a. prevede un termine inferiore a due anni o, nel caso di cose usate, inferiore a un anno;
+- b. la cosa è destinata all’uso personale o familiare del compratore; e
+- c. il venditore agisce nell’ambito della sua attività professionale o commerciale.
+
+<sup>5</sup> Le eccezioni del compratore per i difetti della cosa continuano a sussistere se la notificazione prevista dalla legge è stata fatta al venditore entro il termine di prescrizione.
+
+<sup>6</sup> Il venditore non può invocare la prescrizione ove sia provato che ha intenzionalmente ingannato il compratore. La presente disposizione non si applica al termine di 30 anni di cui al capoverso 3.
+
+[^art_210-1]: Nuovo testo giusta il n. I della LF del 16 mar. 2012 (Prescrizione della garanzia per i difetti. Prolungamento e coordinamento), in vigore dal 1° gen. 2013 (RU 2012 5415; FF 2011 2629 3547).
+[^art_210-2]: RS 444.1
 
 ##### C. Obblighi del compratore
 
@@ -2356,7 +2367,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### Art. 226[^art_226-1]
 
-[^art_226-1]: Abrogato dal n. I della LF del 23 mar. 1962, con effetto dal 1° gen. 1963 (RU 1962 1085).
+[^art_226-1]: Abrogato dal n. I della LF del 23 mar. 1962, con effetto dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
 
 ##### C. Vendite a rate
 
@@ -2364,27 +2375,27 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### Art. 226*a* a 226*d*[^art_226a-1]
 
-[^art_226a-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085). Abrogati dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
+[^art_226a-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Abrogati dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
 ###### Art. 226*e*[^art_226e-1]
 
-[^art_226e-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085). Abrogato dal n. I della LF del 14 dic. 1990, con effetto dal 1° lug. 1991 (RU 1991 974; FF 1989 III 1121, 1990 I 103).
+[^art_226e-1]: Introdotto dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Abrogato dal n. I della LF del 14 dic. 1990, con effetto dal 1° lug. 1991 (RU 1991 974; FF 1989 III 1121, 1990 I 103).
 
 ###### Art. 226*f* a 226*k*[^art_226f-1]
 
-[^art_226f-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085). Abrogati dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
+[^art_226f-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Abrogati dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
 ###### Art. 226*l*[^art_226l-1]
 
-[^art_226l-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085). Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^art_226l-1]: Introdotto dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### Art. 226*m*[^art_226m-1]
 
-[^art_226m-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice. Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
+[^art_226m-1]: Introdotto dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice. Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
 ###### Art. 227[^art_227-1]
 
-[^art_227-1]: Abrogato dal n. I della LF del 23 mar. 1962, con effetto dal 1° gen. 1963 (RU 1962 1085).
+[^art_227-1]: Abrogato dal n. I della LF del 23 mar. 1962, con effetto dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
 
 ###### II. Vendita a rate anticipate
 
@@ -2406,7 +2417,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 - 8. il diritto del compratore di disdire il contratto, e la pena di recesso dovuta in tale caso;
 - 9. il luogo e il giorno della firma del contratto.
 
-[^art_227a-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085).
+[^art_227a-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
 [^art_227a-2]: Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
 ###### 2. Diritti e <br>obblighi delle parti
@@ -2421,7 +2432,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 <sup>3</sup> Se il compratore disdice il contratto giusta l’articolo 227*f*, il venditore perde ogni diritto nei suoi confronti.[^art_227b-4]
 
-[^art_227b-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085).
+[^art_227b-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
 [^art_227b-2]: RS 952.0
 [^art_227b-3]: Nei testi tedesco e francese il cpv. è cosi completato: «diese kann nicht im voraus erteilt werden», «ce consentement ne peut pas être donné d’avance».
 [^art_227b-4]: Nuovo testo giusta il n. 6 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
@@ -2436,7 +2447,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 <sup>3</sup> Il compratore che ha acquistato più cose o si è riservato il diritto di scelta può, se le cose non costituiscono un complesso, chiedere che gli siano rimesse mediante consegne parziali. Qualora il prezzo di vendita non sia interamente pagato, il venditore può essere tenuto a eseguire consegne parziali soltanto se gli rimanga, come sicurezza, il 10 per cento del saldo.[^art_227c-3]
 
-[^art_227c-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085).
+[^art_227c-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
 [^art_227c-2]: Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 [^art_227c-3]: Nuovo testo giusta il n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
@@ -2446,7 +2457,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 Se il contratto è conchiuso per più di un anno o per un tempo indeterminato, il prezzo di vendita dev’essere pagato all’atto della consegna della cosa; il compratore che chiede la consegna può tuttavia liberare, a favore del venditore, l’avere depositato, fino a un terzo del prezzo di vendita. Un’obbligazione siffatta non può essere stipulata al momento della conclusione del contratto.
 
-[^art_227d-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085).
+[^art_227d-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
 
 ###### d. Determinazione del prezzo
 
@@ -2458,7 +2469,7 @@ Se il contratto è conchiuso per più di un anno o per un tempo indeterminato, i
 
 <sup>3</sup> È nullo ogni patto in contrario, salvo che non sia più favorevole al compratore.
 
-[^art_227e-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085).
+[^art_227e-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
 
 ###### 3. Fine del <br>contratto
 
@@ -2472,7 +2483,7 @@ Se il contratto è conchiuso per più di un anno o per un tempo indeterminato, i
 
 <sup>3</sup> La pena di recesso non è dovuta quando il contratto sia disdetto per la morte o una durevole incapacità al guadagno del compratore, nel caso di perdita delle rate o se il venditore ricusi di sostituire al contratto una vendita a pagamento rateale secondo le condizioni usuali.
 
-[^art_227f-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085).
+[^art_227f-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
 
 ###### b. Durata del contratto
 
@@ -2482,7 +2493,7 @@ Se il contratto è conchiuso per più di un anno o per un tempo indeterminato, i
 
 <sup>2</sup> Se il contratto è conchiuso per più di un anno per un tempo indeterminato e il compratore non abbia chiesto la consegna della cosa entro otto anni, il venditore ne lo diffida e, decorsi invano tre mesi, riceve gli stessi diritti che gli spetterebbero nel caso di disdetta da parte del compratore.
 
-[^art_227g-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085).
+[^art_227g-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
 
 ###### 4. Mora del compratore
 
@@ -2496,7 +2507,7 @@ Se il contratto è conchiuso per più di un anno o per un tempo indeterminato, i
 
 <sup>4</sup> Quando la merce sia stata consegnata, ciascuna parte è tenuta a restituire le prestazioni ricevute. Il venditore ha inoltre diritto a un equo corrispettivo per l’uso della cosa e a un’indennità per il deperimento straordinario della stessa. Egli non può tuttavia pretendere più di quanto avrebbe ricevuto se il contratto fosse stato adempiuto per tempo.[^art_227h-3]
 
-[^art_227h-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085).
+[^art_227h-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
 [^art_227h-2]: Nuovo testo giusta il n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 [^art_227h-3]: Nuovo testo giusta il n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
@@ -2506,7 +2517,7 @@ Se il contratto è conchiuso per più di un anno o per un tempo indeterminato, i
 
 Gli articoli 227*a*–227*h* non si applicano se il compratore è iscritto nel registro di commercio come impresa individuale o come persona autorizzata a firmare per un’impresa individuale o per una società commerciale, oppure se la vendita concerne una cosa che, per sua natura, è destinata soprattutto a un’impresa artigianale o industriale oppure a un uso professionale.
 
-[^art_227i-1]: Introdotto dal n. I della LF del 23 mar. 1962 (RU 1962 1085). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^art_227i-1]: Introdotto dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 
 ###### 6. Applicazione della legge sul credito al consumo
 
@@ -2629,9 +2640,12 @@ Ove la cosa permutata venga evitta o restituita pei suoi difetti, la parte danne
 
 <sup>1</sup> Chi ha l’esercizio dei diritti civili può disporre dei propri beni a titolo di donazione, entro i limiti che gli sono imposti dal regime dei beni matrimoniali o dal diritto successorio.
 
-<sup>2</sup> I beni dell’incapace possono essere donati solamente sotto riserva della responsabilità del rappresentante legale, osservate le disposizioni del diritto tutorio.
+<sup>2</sup> I beni dell’incapace possono essere donati solamente per effettuare regali d’uso. È fatta salva la responsabilità del rappresentante legale.[^art_240-1]
 
-<sup>3</sup> La donazione può essere annullata ad istanza dell’autorità tutoria, quando il donatore sia stato interdetto per prodigalità e la procedura d’interdizione sia stata promossa entro un anno dal giorno della donazione.
+<sup>3</sup> …[^art_240-2]
+
+[^art_240-1]: Nuovo testo giusta il n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_240-2]: Abrogato dal n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ##### II. Del donatario
 
@@ -3520,7 +3534,7 @@ Se la decisione di protrazione o le parti non dispongono altrimenti, il condutto
 
 <sup>2</sup> Le convenzioni contrarie sono nulle.
 
-#### Capo quarto: ...
+#### Capo quarto: …
 
 ### Titolo ottavobis:[^titolo_ottavobis_dell_affitto-1] Dell’affitto
 
@@ -4097,7 +4111,9 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>2</sup> Il datore di lavoro deve fornire al lavoratore o, in sua vece, a un perito designato in comune oppure dal giudice, le occorrenti informazioni e permettere, in quanto necessario al controllo, l’esame dei libri aziendali.
 
-<sup>3</sup> Se è convenuta una partecipazione agli utili dell’azienda, il datore di lavoro deve consegnare al lavoratore che lo richieda anche una copia del conto dei profitti e delle perdite dell’esercizio annuale.
+<sup>3</sup> Se è convenuta una partecipazione agli utili dell’azienda, il datore di lavoro deve consegnare al lavoratore che lo richieda anche una copia del conto economico.[^art_322a-1]
+
+[^art_322a-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
 ###### 3. Provvigione
 
@@ -4352,7 +4368,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 [^art_329b-2]: Nuovo testo giusta l’art. 13 della L del 6 ott. 1989 sulle attività giovanili, in vigore dal 1° gen. 1991 (RU 1990 2007; FF 1988 I 641).
 [^art_329b-3]: RS 834.1
 [^art_329b-4]: Nuovo testo giusta il n. 1 dell’all. alla LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
-[^art_329b-5]: Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° gen. 1984 (RU 1984 580; FF 1982 III 161).
+[^art_329b-5]: Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° lug. 1984 (RU 1984 580; FF 1982 III 161).
 
 ###### c. Continuità <br>e data
 
@@ -5664,11 +5680,15 @@ Il committente non può far valere i diritti accordatigli in caso di opera difet
 
 ###### e. Prescrizione
 
-###### Art. 371
+###### Art. 371[^art_371-1]
 
-<sup>1</sup> Le azioni del committente per i difetti dell’opera si prescrivono come le corrispondenti azioni del compratore.
+<sup>1</sup> I diritti del committente per i difetti dell’opera si prescrivono in due anni dalla consegna della stessa. Il termine è tuttavia di cinque anni se i difetti di un’opera mobiliare integrata in un’opera immobiliare conformemente all’uso cui è normalmente destinata hanno causato i difetti dell’opera immobiliare.
 
-<sup>2</sup> Però l’azione del committente d’una costruzione immobiliare per difetti dell’opera si prescrive col decorso di cinque anni dalla consegna tanto contro l’appaltatore, quanto contro l’architetto o l’ingegnere, che prestarono lavoro nell’esecuzione dell’opera.
+<sup>2</sup> I diritti del committente per i difetti di un’opera immobiliare si prescrivono in cinque anni dalla consegna della stessa tanto contro l’appaltatore quanto contro l’architetto o l’ingegnere che hanno prestato lavoro nell’esecuzione dell’opera.
+
+<sup>3</sup> Per il resto si applicano per analogia le norme relative alla prescrizione dei corrispondenti diritti del compratore.
+
+[^art_371-1]: Nuovo testo giusta il n. I della LF del 16 mar. 2012 (Prescrizione della garanzia per i difetti. Prolungamento e coordinamento), in vigore dal 1° gen. 2013 (RU 2012 5415; FF 2011 2629 3547).
 
 ##### II. Obblighi del committente
 
@@ -5914,6 +5934,14 @@ Se il mandato concerne affari che il mandatario tratta in forza di nomina offici
 
 <sup>2</sup> Qualora il mandatario, da detti casi in fuori, siasi in pregiudizio del mandante allontanato dalle di lui istruzioni, il mandato si reputa eseguito allora soltanto che il mandatario assuma il pregiudizio che ne deriva.
 
+###### 1bis. Avviso
+
+###### Art. 397*a*[^art_397a-1]
+
+Se il mandante è presumibilmente affetto da durevole incapacità di discernimento, il mandatario ne avvisa l’autorità di protezione degli adulti del domicilio del mandante, a condizione che tale avviso appaia adeguato a tutelarne gli interessi.
+
+[^art_397a-1]: Introdotto dal n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+
 ###### 2. Responsabilità per fedele <br>esecuzione
 
 ###### a. In genere
@@ -5988,9 +6016,11 @@ Se il mandato concerne affari che il mandatario tratta in forza di nomina offici
 
 ###### Art. 405
 
-<sup>1</sup> Il mandato si estingue, salvo che risulti il contrario dalla convenzione o dalla natura dell’affare, con la morte, con la perdita della capacità civile o col fallimento, sia del mandante sia del mandatario.
+<sup>1</sup> Salvo che il contrario risulti dalla convenzione o dalla natura dell’affare, il mandato si estingue con la perdita della relativa capacità civile, il fallimento, la morte o la dichiarazione della scomparsa del mandante o del mandatario.[^art_405-1]
 
 <sup>2</sup> Qualora però la cessazione del mandato ponesse in pericolo gli interessi del mandante, il mandatario, il suo erede o il suo rappresentante sono tenuti a provvedere alla continuazione dell’affare medesimo, finché il mandante, il suo erede o il suo rappresentante si trovino in condizioni di provvedervi direttamente.
+
+[^art_405-1]: Nuovo testo giusta il n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### II. Effetti della cessazione
 
@@ -7090,7 +7120,7 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 <sup>4</sup> Il presente articolo si applica per analogia ai partner registrati.[^art_494-2]
 
 [^art_494-1]: Abrogato dal n. I della LF del 17 giu. 2005 (Fideiussione. Consenso del coniuge), con effetto dal 1° dic. 2005 (RU 2005 5097; FF 2004 4383 4393).
-[^art_494-2]: Abrogato dal n. II della LF del 5 ott. 1984 che modifica il CC (RU 1986 122; FF 1979 II 1119). Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^art_494-2]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
 #### B. Oggetto
 
@@ -7644,13 +7674,15 @@ Nessun socio può fare per proprio conto affari, che possano frustrare o pregiud
 
 - 1. pel conseguimento dello scopo per cui fu costituita o per la impossibilità di conseguirlo;
 - 2. per la morte di uno dei soci, a meno che non sia stato anteriormente convenuto che la società continui con gli eredi;
-- 3. per realizzazione a seguito di pignoramento di una quota sociale, o per fallimento od interdizione di un socio;
+- 3. [^art_545-1] per realizzazione a seguito di pignoramento di una quota sociale, o quando un socio fa fallimento o è sottoposto a curatela generale;
 - 4. per il consenso reciproco;
 - 5. per lo spirare del termine stabilito;
 - 6. per la disdetta da parte di un socio, se così fu convenuto nel contratto di società, o se la società fu conchiusa per un tempo indeterminato o per la vita di un socio;
 - 7. per sentenza del giudice, in caso di scioglimento per motivi gravi.
 
 <sup>2</sup> Per motivi gravi, lo scioglimento d’una società può domandarsi anche prima dello spirare del termine convenuto, e senza preavviso quando la società sia stipulata per un tempo indeterminato.
+
+[^art_545-1]: Nuovo testo giusta il n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### 2. Società a <br>tempo indeterminato
 
@@ -7762,15 +7794,17 @@ Delle disposizioni riguardanti la facoltà di rappresentare la società, possono
 
 <sup>2</sup> In mancanza di appositi patti, si applicano le disposizioni riguardanti la società semplice, salvo le modificazioni portate dagli articoli seguenti.
 
-##### B. Conto dei profitti e delle perdite
+##### B. Presentazione dei conti
 
 ###### Art. 558
 
-<sup>1</sup> Per ogni esercizio annuale e in conformità sia del conto dei profitti e delle perdite sia del bilancio, saranno determinati gli utili o le perdite e sarà calcolata la parte spettante ad ogni socio.
+<sup>1</sup> Per ogni esercizio e in conformità del conto annuale, saranno determinati gli utili o le perdite e sarà calcolata la parte spettante ad ogni socio.[^art_558-1]
 
 <sup>2</sup> Potrà abbuonarsi ad ogni socio in conformità del contratto l’interesse della sua quota nel patrimonio sociale, anche se essa fosse diminuita in conseguenza di perdite verificatesi nell’esercizio annuale. In mancanza di patto contrario, l’interesse sarà del quattro per cento.
 
 <sup>3</sup> L’onorario stabilito contrattualmente per il lavoro d’un socio è considerato come un debito sociale nella determinazione degli utili e delle perdite.
+
+[^art_558-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
 ##### C. Diritto agli utili, agli interessi ed all’onorario
 
@@ -7778,9 +7812,12 @@ Delle disposizioni riguardanti la facoltà di rappresentare la società, possono
 
 <sup>1</sup> Ogni socio ha diritto di ritirare dalla cassa sociale gli utili, gli interessi e l’onorario dell’esercizio annuale scaduto.
 
-<sup>2</sup> Gli interessi e l’onorario possono essere ritirati già durante l’esercizio annuale, in quanto il contratto lo preveda; gli utili, invece, solo dopo l’allestimento del bilancio.
+<sup>2</sup> Gli interessi e l’onorario possono essere ritirati già durante l’esercizio annuale, in quanto il contratto lo preveda; gli utili, invece, solo dopo l’approvazione della relazione sulla gestione.[^art_559-1]
 
-<sup>3</sup> In quanto un socio non ritiri gli utili, gli interessi e l’onorario ai quali ha diritto, la sua quota sarà, dopo l’allestimento del bilancio, accresciuta del loro importo, purché nessuno degli altri soci faccia opposizione.
+<sup>3</sup> In quanto un socio non ritiri gli utili, gli interessi e l’onorario ai quali ha diritto, la sua quota sarà, dopo l’approvazione della relazione sulla gestione, accresciuta del loro importo, purché nessuno degli altri soci faccia opposizione.[^art_559-2]
+
+[^art_559-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
+[^art_559-2]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
 ##### D. Perdite
 
@@ -8135,7 +8172,9 @@ L’amministrazione della società è affidata al socio od ai soci illimitatamen
 
 <sup>2</sup> Egli non può nemmeno opporsi ad un atto d’amministrazione della società, quando esso rientri nelle operazioni sociali ordinarie.
 
-<sup>3</sup> Egli ha il diritto di chiedere una copia del conto dei profitti e delle perdite e del bilancio e di verificarne o di farne verificare l’esattezza da un perito disinteressato, mediante l’esame dei libri e delle carte; in caso di contestazione, il perito è designato dal giudice.
+<sup>3</sup> Egli ha il diritto di chiedere una copia del conto economico e del bilancio e di verificarne o di farne verificare l’esattezza da un perito indipendente, mediante l’esame dei libri e dei documenti contabili; in caso di contestazione, il perito è designato dal giudice.[^art_600-1]
+
+[^art_600-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
 ##### D. Partecipazione agli utili ed alle perdite
 
@@ -8219,7 +8258,9 @@ L’accomandante, il cui nome faccia parte della ditta sociale è responsabile v
 
 <sup>1</sup> L’accomandante ha diritto al pagamento d’interessi e di utili solo in quanto non ne risulti una diminuzione del capitale accomandato.
 
-<sup>2</sup> Esso non è tuttavia tenuto a restituire gl’interessi e gli utili riscossi, se dal bilancio regolarmente allestito poteva in buona fede presumere che siffatta condizione si verificasse.
+<sup>2</sup> L’accomandante è tenuto a restituire gli interessi e gli utili indebitamente riscossi. Si applica inoltre l’articolo 64.[^art_611-1]
+
+[^art_611-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
 ###### VIII. Ingresso in una società
 
@@ -8281,7 +8322,9 @@ Nel fallimento dell’accomandante non spetta né ai creditori della società n�
 
 <sup>1</sup> Allo scioglimento ed alla liquidazione della società, come pure alla prescrizione delle azioni contro i soci, si applicano le disposizioni riguardanti la società in nome collettivo.
 
-<sup>2</sup> Qualora un accomandante sia dichiarato in fallimento o sia pignorata la quota che gli spetta nella liquidazione, si applicano per analogia le disposizioni riguardanti il socio della società in nome collettivo. Per contro la società non si scioglie per la morte né per l’interdizione dell’accomandante.
+<sup>2</sup> Qualora un accomandante sia dichiarato in fallimento o sia pignorata la quota che gli spetta nella liquidazione, si applicano per analogia le disposizioni riguardanti il socio della società in nome collettivo. Per contro la società non si scioglie per la morte dell’accomandante né se questi è sottoposto a curatela generale.[^art_619-1]
+
+[^art_619-1]: Nuovo testo del per. giusta il n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ### Titolo ventesimosesto: Della società anonima[^titolo_ventesimosesto_della_società_anon-1]
 
@@ -8343,7 +8386,7 @@ Il capitale azionario non può essere inferiore a 100 000 franchi.
 
 <sup>1</sup> Le azioni possono emettersi solo per il loro valore nominale o per somma superiore. Rimane riservata l’emissione di nuove azioni destinate a sostituire quelle annullate.
 
-<sup>2</sup> e 3[^art_624-1]
+<sup>2</sup> e 3 …[^art_624-1]
 
 [^art_624-1]: Abrogati dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
@@ -9102,104 +9145,27 @@ Lo statuto può accordare ai partecipanti il diritto di avere un rappresentante 
 
 Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo della liquidazione devono essere calcolate in proporzione dei versamenti eseguiti sul capitale azionario.
 
-##### B. Relazione sulla gestione
-
-###### I. In genere
-
-###### 1. Elementi <br>costitutivi
-
 ###### Art. 662[^art_662-1]
 
-<sup>1</sup> Il consiglio d’amministrazione allestisce per ogni esercizio una relazione sulla gestione, che si compone del conto annuale, del rapporto annuale e, in quanto la legge lo esiga, del conto di gruppo.
-
-<sup>2</sup> Il conto annuale si compone del conto economico, del bilancio e dell’allegato.
-
-[^art_662-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-
-###### 2. Rendiconto regolare
+[^art_662-1]: Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
 ###### Art. 662*a*[^art_662a-1]
 
-<sup>1</sup> Il conto annuale è allestito conformemente ai principi di un regolare rendiconto, in modo da mostrare con la maggior attendibilità possibile lo stato del patrimonio e i risultati d’esercizio della società. Esso contiene anche i dati dell’esercizio precedente.
-
-<sup>2</sup> Tra i principi di un regolare rendiconto figurano in particolare:
-
-- 1. la completezza del conto annuale;
-- 2. la chiarezza e l’essenzialità dei dati;
-- 3. la prudenza;
-- 4. la continuità dell’esercizio;
-- 5. la continuità nell’articolazione e nella valutazione;
-- 6. il divieto di compensare attivi e passivi, come pure ricavi e costi.[^art_662a-2]
-
-<sup>3</sup> In casi fondati, sono ammissibili deroghe ai principi della continuità dell’esercizio, della continuità nell’articolazione e nella valutazione, e del divieto della compensazione. Esse vanno illustrate nell’allegato.
-
-<sup>4</sup> Valgono inoltre le disposizioni sulla contabilità commerciale.
-
-[^art_662a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^art_662a-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
-
-###### II. Conto <br>economico; articolazione minima
+[^art_662a-1]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713). Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
 ###### Art. 663[^art_663-1]
 
-<sup>1</sup> Il conto economico comprende i ricavi e i costi d’esercizio, quelli estranei all’esercizio e quelli straordinari[^art_663-2].
+[^art_663-1]: Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
-<sup>2</sup> Nei ricavi vanno indicati separatamente il ricavo da forniture e prestazioni, il reddito finanziario, nonché l’utile risultante dall’alienazione di attivo fisso[^art_663-3].
+###### Art. 663*a* e 663*b*[^art_663a-1]
 
-<sup>3</sup> Nei costi[^art_663-4] vanno indicati separatamente le spese per materiali e merci, le spese per il personale, gli oneri finanziari e gli oneri per ammortamenti.
+[^art_663a-1]: Introdotti dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713). Abrogati dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
-<sup>4</sup> Il conto economico deve far apparire l’utile o la perdita dell’esercizio.
+##### B. Relazione sulla gestione
 
-[^art_663-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^art_663-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
-[^art_663-3]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
-[^art_663-4]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
+###### I. Indicazioni supplementari per le società con azioni quotate in borsa
 
-###### III. Bilancio; <br>articolazione <br>minima
-
-###### Art. 663*a*[^art_663a-1]
-
-<sup>1</sup> Il bilancio indica l’attivo circolante e l’attivo fisso, il capitale estraneo e il capitale proprio.
-
-<sup>2</sup> L’attivo circolante va suddiviso in liquidità, crediti risultanti da forniture e prestazioni, altri crediti e scorte; l’attivo fisso, in investimenti finanziari, impianti materiali e investimenti immateriali.
-
-<sup>3</sup> Il capitale estraneo va suddiviso in debiti per forniture e prestazioni, altri debiti a breve termine, debiti a lungo termine e accantonamenti; il capitale proprio, in capitale azionario, riserve legali e altre riserve, come pure nell’utile risultante dal bilancio.
-
-<sup>4</sup> Vanno parimenti indicati in modo separato il capitale azionario non versato, l’ammontare globale delle partecipazioni, dei crediti e dei debiti nei confronti di altre società del gruppo o di azionisti che detengono una partecipazione nella società, i ratei e risconti e la perdita risultante dal bilancio.
-
-[^art_663a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-
-###### IV. Allegato
-
-###### 1. In generale
-
-###### Art. 663*b*[^art_663b-1]
-
-L’allegato contiene:
-
-- 1. l’ammontare globale delle fideiussioni, degli impegni di garanzia e delle costituzioni di pegni a favore di terzi;
-- 2. l’ammontare globale degli attivi costituiti in pegno o ceduti per garantire impegni della società, come pure degli attivi che si trovano sotto riserva di proprietà;
-- 3. l’ammontare globale dei debiti leasing non iscritti nel bilancio;
-- 4. i valori dell’assicurazione contro l’incendio degli attivi fissi;
-- 5. i debiti nei confronti di istituzioni di previdenza;
-- 6. le somme, i saggi d’interesse e le scadenze delle obbligazioni di prestiti emesse dalla società;
-- 7. ogni partecipazione essenziale per l’apprezzamento dello stato patrimoniale e dei risultati d’esercizio della società;
-- 8. l’ammontare globale proveniente dallo scioglimento delle riserve di sostituzione e dalle altre riserve latenti, nella misura in cui eccede l’ammontare globale delle riserve dello stesso genere nuovamente costituite, se il risultato economico così ottenuto è presentato nella sua entità in modo più favorevole;
-- 9. indicazioni sull’oggetto e sull’ammontare delle rivalutazioni;
-- 10. indicazioni sull’acquisto, sull’alienazione e sul numero delle azioni proprie in possesso della società, ivi comprese quelle possedute da una società in cui essa ha una partecipazione maggioritaria; da indicare sono altresì le condizioni a cui la società ha acquistato o alienato le proprie azioni;
-- 11. l’ammontare dell’aumento autorizzato e dell’aumento condizionale del capitale;
-- 12. [^art_663b-2] indicazioni sull’esecuzione di una valutazione dei rischi;
-- 13. [^art_663b-3] se del caso, i motivi delle dimissioni anticipate dell’ufficio di revisione;
-- 14. [^art_663b-4] le altre indicazioni prescritte dalla legge.
-
-[^art_663b-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^art_663b-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^art_663b-3]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^art_663b-4]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-
-###### 2. Indicazioni supplementari <br>per le società <br>con azioni quotate <br>in borsa
-
-###### a. Retribuzioni
+###### 1. Retribuzioni
 
 ###### Art. 663*b*bis[^art_663bbis-1]
 
@@ -9239,7 +9205,7 @@ L’allegato contiene:
 
 [^art_663bbis-1]: Introdotto dal n. I della LF del 7 ott. 2005 (trasparenza delle retribuzioni corrisposte ai membri del consiglio d’amministrazione e della direzione), in vigore dal 1° gen. 2007 (RU 2006 2629; FF 2004 3995).
 
-###### b. Partecipazioni
+###### 2. Partecipazioni
 
 ###### Art. 663*c*[^art_663c-1]
 
@@ -9253,143 +9219,31 @@ L’allegato contiene:
 [^art_663c-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
 [^art_663c-3]: Introdotto dal n. I della LF del 7 ott. 2005 (trasparenza delle retribuzioni corrisposte ai membri del consiglio d’amministrazione e della direzione), in vigore dal 1° gen. 2007 (RU 2006 2629; FF 2004 3995).
 
-###### V. Rapporto annuale
+###### Art. 663*d a* 663*h*[^art_663d-1]
 
-###### Art. 663*d*[^art_663d-1]
+[^art_663d-1]: Introdotti dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713). Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
-<sup>1</sup> Il rapporto annuale espone l’andamento degli affari, come pure la situazione economica e finanziaria della società.
+###### Art. 664 e 665[^art_664-1]
 
-<sup>2</sup> Esso menziona gli aumenti del capitale intervenuti nell’esercizio e riproduce l’attestazione di verifica.
-
-[^art_663d-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-
-###### VI. Conto di gruppo
-
-###### 1. Allestimento obbligatorio
-
-###### Art. 663*e*[^art_663e-1]
-
-<sup>1</sup> La società che, attraverso una maggioranza di voti o in altra guisa, riunisce sotto una direzione unica una o più altre società (gruppo di società) deve allestire un conto consolidato annuale (conto di gruppo).
-
-<sup>2</sup> La società è liberata dall’obbligo di allestire il conto di gruppo qualora, per due esercizi consecutivi, insieme con le società ad essa affiliate, non oltrepassi due dei valori seguenti:
-
-- 1. bilancio complessivo di 10 milioni di franchi;
-- 2. cifra d’affari di 20 milioni di franchi;
-- 3. [^art_663e-2] media annua di 200 posti a tempo pieno.
-
-<sup>3</sup> Il conto di gruppo dev’essere tuttavia allestito qualora:
-
-- 1. [^art_663e-3] titoli di partecipazione della società siano quotati in borsa;
-- 2. [^art_663e-4] la società sia debitrice di un prestito in obbligazioni;
-- 3. azionisti che rappresentino insieme almeno il 10 per cento del capitale azionario lo richiedano;
-- 4. sia necessario per rilevare il più esattamente possibile lo stato del patrimonio e i risultati d’esercizio della società.
-
-[^art_663e-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1993 (RU 1992 733; FF 1983 II 713).
-[^art_663e-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^art_663e-3]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^art_663e-4]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-
-###### 2. Società <br>intermedie
-
-###### Art. 663*f*[^art_663f-1]
-
-<sup>1</sup> La società che sia compresa nel conto di gruppo della società preposta, allestito e verificato secondo le disposizioni svizzere o secondo disposizioni estere equivalenti, e che metta azionisti e creditori al corrente di questo conto di gruppo così come del proprio conto annuale, non è tenuta ad allestire un proprio conto di gruppo.
-
-<sup>2</sup> Essa è tuttavia tenuta ad allestirlo, qualora abbia l’obbligo di pubblicare il proprio conto annuale o azionisti rappresentanti insieme almeno il 10 per cento del capitale azionario lo richiedano.
-
-[^art_663f-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1993 (RU 1992 733; FF 1983 II 713).
-
-###### 3. Allestimento
-
-###### Art. 663*g*[^art_663g-1]
-
-<sup>1</sup> Il conto di gruppo è soggetto ai principi del rendiconto regolare.
-
-<sup>2</sup> Nell’allegato del conto di gruppo la società menziona le regole di consolidamento e le regole di valutazione. Ove se ne scosti, deve indicarlo nell’allegato e fornire in altro modo i dati necessari per conoscere lo stato del patrimonio e i risultati d’esercizio del gruppo.
-
-[^art_663g-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1993 (RU 1992 733 784; FF 1983 II 713).
-
-###### VII. Protezione e adeguamento
-
-###### Art. 663*h*[^art_663h-1]
-
-<sup>1</sup> Il conto annuale, il rapporto annuale e il conto di gruppo possono omettere le indicazioni suscettibili di comportare gravi pregiudizi per la società o per il gruppo. L’ufficio di revisione deve essere informato dei motivi.
-
-<sup>2</sup> Nel quadro dei principi del rendiconto regolare, il conto annuale può essere adeguato alle particolarità dell’impresa. Esso deve nondimeno avere il contenuto minimo prescritto dalla legge.
-
-[^art_663h-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-
-###### VIII. Valuta- <br>zione
-
-###### 1. Spese di costituzione, d’aumento <br>del capitale e d’organiz-zazione
-
-###### Art. 664[^art_664-1]
-
-Possono essere iscritte nel bilancio le spese di costituzione, d’aumento del capitale e d’organizzazione necessarie per la costituzione, l’ampliamento o la trasformazione dell’impresa. Esse vanno indicate separatamente e devono essere ammortizzate nel termine di cinque anni.
-
-[^art_664-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-
-###### 2. Attivi fissi
-
-###### a. In genere
-
-###### Art. 665[^art_665-1]
-
-L’attivo fisso non può essere valutato con un importo superiore al prezzo d’acquisto o di costo, da cui vanno dedotti gli ammortamenti necessari.
-
-[^art_665-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-
-###### b. Partecipazioni
+[^art_664-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713). Abrogati dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. (RU 2012 6679; FF 2008 1321).
 
 ###### Art. 665*a*[^art_665a-1]
 
-<sup>1</sup> Fanno parte dell’attivo fisso anche le partecipazioni e gli altri investimenti finanziari.
+[^art_665a-1]: Introdotto dal n. I della LF del 4 ott. 1991(RU 1992 733; FF 1983 II 713). Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
-<sup>2</sup> Per partecipazioni s’intendono quote del capitale di altre imprese, che sono possedute a titolo d’investimento durevole e che procurano un’influenza determinante.
+###### Art. 666 e 667[^art_666-1]
 
-<sup>3</sup> Quote rappresentanti almeno il 20 per cento dei diritti di voto sono considerate come partecipazioni.
-
-[^art_665a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-
-###### 3. Scorte
-
-###### Art. 666[^art_666-1]
-
-<sup>1</sup> Le materie gregge, i prodotti in corso di fabbricazione e quelli finiti, come pure le merci, non possono essere valutati con un importo superiore al loro prezzo d’acquisto o di costo.
-
-<sup>2</sup> Se tali prezzi sono superiori a quello corrente nel giorno determinante per il bilancio, va considerato quest’ultimo prezzo.
-
-[^art_666-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-
-###### 4. Titoli
-
-###### Art. 667[^art_667-1]
-
-<sup>1</sup> I titoli quotati in borsa non possono essere valutati con un importo superiore al loro corso medio durante l’ultimo mese che ha preceduto il giorno determinante per il bilancio.
-
-<sup>2</sup> I titoli non quotati in borsa non possono essere valutati con un importo superiore al loro prezzo d’acquisto, da cui vanno dedotte le correzioni di valore necessarie.
-
-[^art_667-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
+[^art_666-1]: Abrogati dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
 ###### Art. 668[^art_668-1]
 
 [^art_668-1]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
-###### 5. Ammortamenti, correzioni di valore e <br>accantonamenti
-
 ###### Art. 669[^art_669-1]
 
-<sup>1</sup> Nella misura in cui siano necessari conformemente ai principi generalmente ammessi nel commercio, devono essere effettuati ammortamenti, correzioni di valore e accantonamenti. Gli accantonamenti vanno costituiti, in particolare, per coprire impegni incerti e perdite probabili da affari in corso.
+[^art_669-1]: Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
-<sup>2</sup> Il consiglio d’amministrazione può procedere ad ammortamenti, correzioni di valore e accantonamenti supplementari, come pure rinunciare a sciogliere accantonamenti divenuti superflui, in quanto tali operazioni siano necessarie a fini di sostituzione.
-
-<sup>3</sup> Ulteriori riserve latenti sono ammissibili in quanto giustificate per garantire durevolmente la prosperità dell’impresa o la ripartizione di un dividendo quanto costante possibile, tenendo conto degli interessi degli azionisti.
-
-<sup>4</sup> La costituzione e lo scioglimento di riserve di sostituzione e di ulteriori riserve latenti devono essere comunicati in modo dettagliato all’ufficio di revisione.
-
-[^art_669-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-
-###### 6. Rivalutazione
+###### II. Valutazione e rivalutazione
 
 ###### Art. 670[^art_670-1]
 
@@ -9979,23 +9833,13 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 [^art_697g-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
-##### K. Pubblicazione del conto <br>annuale e del conto di gruppo
-
-###### Art. 697*h*[^art_697h-1]
-
-<sup>1</sup> Dopo essere stati approvati dall’assemblea generale, il conto annuale e il conto di gruppo, accompagnati dalle relazioni dei revisori, devono essere pubblicati nel «Foglio ufficiale svizzero di commercio» o trasmessi, in un esemplare e a sue spese, a chiunque ne faccia domanda nell’anno seguente l’approvazione, se:
-
-- 1. la società è debitrice di un prestito in obbligazioni;
-- 2. le azioni della società sono quotate in borsa.
-
-<sup>2</sup> Le altre società anonime devono autorizzare i creditori che dimostrino un interesse degno di protezione, a consultare il conto annuale, il conto di gruppo e le relazioni dei revisori. ...[^art_697h-2]
-
-[^art_697h-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^art_697h-2]: Per. abrogato dal n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-
 #### Capo terzo: Organizzazione della società anonima
 
 ##### A. L’assemblea generale
+
+###### Art. 697*h*[^art_697h-1]
+
+[^art_697h-1]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713). Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
 ###### I. Poteri
 
@@ -10007,13 +9851,14 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 - 1. l’approvazione e la modificazione dello statuto;
 - 2. la nomina degli amministratori e dei membri dell’ufficio di revisione;
-- 3. l’approvazione del rapporto annuale e del conto di gruppo;
+- 3. [^art_698-2] l’approvazione della relazione annuale e del conto di gruppo;
 - 4. l’approvazione del conto annuale, come pure la deliberazione sull’impiego dell’utile risultante dal bilancio, in modo particolare la determinazione del dividendo e della partecipazione agli utili;
 - 5. il discarico agli amministratori;
-- 6. le deliberazioni sopra le materie ad essa riservate dalla legge o dallo statuto.[^art_698-2]
+- 6. le deliberazioni sopra le materie ad essa riservate dalla legge o dallo statuto.[^art_698-3]
 
 [^art_698-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^art_698-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
+[^art_698-2]: Nuovo testo giusta il n. I 1 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
+[^art_698-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
 ###### II. Convocazione e iscrizione all’ordine del giorno
 
@@ -11569,11 +11414,13 @@ Le disposizioni del diritto della società anonima concernenti le azioni privile
 
 Le disposizioni del diritto della società anonima concernenti la restituzione di prestazioni si applicano per analogia alla restituzione di prestazioni che la società ha fornito ai soci, ai gerenti e a persone loro vicine.
 
-##### H. Relazione sulla gestione, riserve e <br>pubblicazione
+##### H. Riserve
 
-###### Art. 801
+###### Art. 801[^art_801-1]
 
-Le disposizioni del diritto della società anonima concernenti la relazione sulla gestione, le riserve e la pubblicazione del conto annuale e del conto di gruppo si applicano per analogia.
+Le disposizioni del diritto della società anonima concernenti le riserve si applicano per analogia.
+
+[^art_801-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
 ##### J. Consegna della relazione sulla gestione
 
@@ -11622,7 +11469,7 @@ Le disposizioni del diritto della società anonima concernenti la relazione sull
 - 1. la modifica dello statuto;
 - 2. la nomina e la revoca dei gerenti;
 - 3. la nomina e la revoca dei membri dell’ufficio di revisione e del revisore del conto di gruppo;
-- 4. l’approvazione del rapporto annuale e del conto di gruppo;
+- 4. [^art_804-1] l’approvazione della relazione annuale e del conto di gruppo;
 - 5. l’approvazione del conto annuale e la deliberazione sull’impiego dell’utile risultante dal bilancio, in particolare la determinazione dei dividendi e dei tantièmes;
 - 6. la determinazione dell’indennità dei gerenti;
 - 7. il discarico ai gerenti;
@@ -11639,6 +11486,8 @@ Le disposizioni del diritto della società anonima concernenti la relazione sull
 - 18. le deliberazioni sugli oggetti che le sono riservati dalla legge o dallo statuto o che le sono sottoposti dai gerenti.
 
 <sup>3</sup> L’assemblea dei soci nomina i direttori, i procuratori e i mandatari. Lo statuto può conferire tale attribuzione anche ai gerenti.
+
+[^art_804-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
 ###### II. Convocazione e svolgimento
 
@@ -12252,9 +12101,11 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 ###### Art. 856
 
-<sup>1</sup> Dieci giorni almeno prima dell’assemblea generale, convocata per approvare il conto d’esercizio ed il bilancio, o prima della votazione per corrispondenza su tale argomento, dovranno depositarsi, presso la sede sociale, in modo che possano esservi facilmente consultati dai soci, il conto d’esercizio ed il bilancio, come pure la relazione dei revisori.
+<sup>1</sup> Dieci giorni almeno prima dell’assemblea generale convocata per approvare la relazione annuale, il conto di gruppo e il conto annuale o prima della votazione per corrispondenza su tale argomento, questi documenti e la relazione di revisione devono essere depositati presso la sede sociale affinché possano esservi consultati dai soci.[^art_856-1]
 
 <sup>2</sup> Lo statuto può concedere ad ogni socio il diritto d’esigere, a spese della società una copia del conto d’esercizio e del bilancio.
+
+[^art_856-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
 ###### 2. Ragguagli
 
@@ -12268,15 +12119,13 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 <sup>4</sup> Il diritto di controllo dei soci non potrà essere tolto o menomato né dallo statuto né dalle deliberazioni d’un organo sociale.
 
-###### III. Eventuali diritti <br>sull’avanzo netto
+###### III. Eventuali diritti sull'avvanzo netto
 
-###### 1. Accertamento dell’avanzo netto
+###### 1. ...
 
-###### Art. 858
+###### Art. 858[^art_858-1]
 
-<sup>1</sup> Il calcolo dell’avanzo netto dell’esercizio si fa in base al bilancio annuale che dev’essere allestito secondo le disposizioni contenute nel titolo della contabilità commerciale.
-
-<sup>2</sup> Le società cooperative di credito e le società di mutua assicurazione al beneficio d’una concessione soggiacciono alle norme sul bilancio della società anonima.
+[^art_858-1]: Abrogato dal n. I 3 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
 ###### 2. Norme per la ripartizione
 
@@ -12320,8 +12169,8 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 <sup>2</sup> a 4 …[^art_862-2]
 
-[^art_862-1]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393).
-[^art_862-2]: Abrogati dal n. I lett. b della LF del 21 mar. 1958, con effetto dal 1° lug. 1958 (RU 1958 393).
+[^art_862-1]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393; FF 1958 266).
+[^art_862-2]: Abrogati dal n. I lett. b della LF del 21 mar. 1958, con effetto dal 1° lug. 1958 (RU 1958 393; FF 1958 266).
 
 ###### 6. Altre riserve
 
@@ -12333,9 +12182,9 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 <sup>3</sup> Essa può parimente prelevare sopra gli utili netti, anche quando ciò non sia previsto dallo statuto, somme per creare e sostenere istituzioni di previdenza[^art_863-1] a favore d’impiegati, d’operai o di soci ovvero destinate ad altri scopi di previdenza[^art_863-2]; questi prelevamenti soggiacciono alle norme riguardanti i fondi statutari di previdenza[^art_863-3].
 
-[^art_863-1]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393).
-[^art_863-2]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393).
-[^art_863-3]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393).
+[^art_863-1]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393; FF 1958 266).
+[^art_863-2]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393; FF 1958 266).
+[^art_863-3]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393; FF 1958 266).
 
 ###### IV. Diritti sul <br>patrimonio <br>sociale
 
@@ -12504,12 +12353,13 @@ Non sono valide le disposizioni statutarie che limitano la responsabilità ad un
 
 - 1. l’approvazione e la modificazione dello statuto;
 - 2. [^art_879-2] la nomina dell’amministrazione e dell’ufficio di revisione;
-- 3. l’approvazione del conto d’esercizio e del bilancio e, ove sia il caso, la deliberazione sulla ripartizione dell’avanzo netto;
+- 3. [^art_879-3] l’approvazione della relazione annuale e del conto di gruppo;
 - 4. il discarico all’amministrazione;
 - 5. le deliberazioni sopra le materie ad essa riservate dalla legge o dallo statuto.
 
 [^art_879-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 [^art_879-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^art_879-3]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 
 ###### II. Voto per <br>corrispondenza
 
@@ -12971,9 +12821,11 @@ L’ingresso d’una società cooperativa in una federazione non può avere per 
 
 <sup>1</sup> Gli ufficiali del registro di commercio e le autorità di vigilanza da cui dipendono direttamente sono personalmente responsabili di tutti i danni che essi o gli impiegati da loro nominati cagionano per propria colpa.
 
-<sup>2</sup> La responsabilità delle autorità di vigilanza è stabilita conformemente alle prescrizioni sulla responsabilità delle autorità di tutela.
+<sup>2</sup> …[^art_928-1]
 
 <sup>3</sup> Se il danno non è risarcito dai funzionari responsabili, il Cantone risponde sussidiariamente dell’ammanco.
+
+[^art_928-1]: Abrogato dal n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ##### III. Ordinanze
 
@@ -13308,74 +13160,486 @@ L’ufficiale del registro deve vegliare d’ufficio a che gli interessati osser
 
 <sup>2</sup> Chiunque risenta pregiudizio per l’indebito uso d’una ditta può procedere affinché cessi l’abuso e si faccia luogo, in caso di colpa, al risarcimento dei danni.
 
-### Titolo trentesimosecondo: Della contabilità commerciale
+### Titolo trentesimosecondo:[^titolo_trentesimosecondo_della_contabili-1] <br>Della contabilità commerciale e della presentazione <br>dei conti
 
-#### A. Obbligo di <br>tenere e conservare i libri di commercio
+[^titolo_trentesimosecondo_della_contabili-1]: Nuovo testo giusta il n. I 2 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
 
-##### Art. 957[^art_957-1]
+#### Capo primo: Disposizioni generali
 
-<sup>1</sup> Chi ha l’obbligo di far iscrivere la propria ditta nel registro di commercio deve tenere e conservare regolarmente i libri che sono richiesti dalla natura e dall’estensione della sua azienda e dai quali si possono rilevare lo stato patrimoniale di questa, i rapporti di debito e di credito derivanti dal corso degli affari e il risultato dei singoli esercizi annuali.
+##### A. Obbligo di tenere la contabilità e di presentare i conti
 
-<sup>2</sup> I libri, i documenti contabili e la corrispondenza d’affari possono essere tenuti e conservati per scritto, su supporto elettronico o in modo analogo, sempreché sia garantita la concordanza con i fatti aziendali cui si riferiscono.
+###### Art. 957
 
-<sup>3</sup> Il conto d’esercizio e il bilancio devono essere conservati per scritto e muniti di firma. Gli altri libri di commercio, i documenti contabili e la corrispondenza d’affari possono anche essere conservati su supporto elettronico o in modo analogo, sempreché possano essere resi leggibili in ogni momento.
+<sup>1</sup> Devono tenere la contabilità e presentare i conti conformemente alle disposizioni seguenti:
 
-<sup>4</sup> …[^art_957-2]
+- 1. le imprese individuali e le società di persone con una cifra d’affari di almeno 500 000 franchi nell’ultimo esercizio;
+- 2. le persone giuridiche.
 
-<sup>5</sup> Il Consiglio federale può precisare le condizioni.
+<sup>2</sup> Devono tenere soltanto la contabilità delle entrate e delle uscite e la contabilità del patrimonio:
 
-[^art_957-1]: Nuovo testo giusta il n. I delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002 (RU 2002 949; FF 1999 4457).
-[^art_957-2]: Abrogato dal n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+- 1. le imprese individuali e le società di persone con una cifra d’affari inferiore a 500 000 franchi nell’ultimo esercizio;
+- 2. le associazioni e le fondazioni che non hanno l’obbligo di farsi iscrivere nel registro di commercio;
+- 3. le fondazioni liberate dall’obbligo di designare un ufficio di revisione conformemente all’articolo 83*b* capoverso 2 CC[^art_957-1].
 
-#### B. Bilancio
+<sup>3</sup> Alle imprese di cui al capoverso 2 si applicano per analogia i principi della tenuta regolare dei conti.
 
-##### I. Obbligo <br>di allestimento
+[^art_957-1]: RS 210
+
+##### B. Contabilità
+
+###### Art. 957*a*
+
+<sup>1</sup> La contabilità costituisce la base della presentazione dei conti. Registra le operazioni e gli altri eventi necessari per esporre la situazione patrimoniale e finanziaria nonché i risultati d’esercizio dell’impresa (situazione economica).
+
+<sup>2</sup> La contabilità rispetta i principi della tenuta regolare dei conti. Vanno segnatamente rispettati i principi seguenti:
+
+- 1. la registrazione completa, fedele e sistematica delle operazioni e degli altri eventi;
+- 2. la prova documentata delle singole registrazioni contabili;
+- 3. la chiarezza;
+- 4. l’adeguatezza alla natura e alle dimensioni dell’impresa;
+- 5. la verificabilità.
+
+<sup>3</sup> Sono considerati documenti contabili i documenti scritti, redatti su supporto cartaceo, su supporto elettronico o in forma analoga, necessari per ricostruire un’operazione o un evento oggetto di una registrazione contabile.
+
+<sup>4</sup> La contabilità è tenuta in moneta svizzera o nella moneta più importante per l’attività dell’impresa.
+
+<sup>5</sup> La contabilità è tenuta in una delle lingue nazionali o in inglese. Può essere tenuta su supporto cartaceo, su supporto elettronico o in forma analoga.
+
+##### C. Presentazione dei conti
+
+###### I. Scopo e contenuto
 
 ###### Art. 958
 
-<sup>1</sup> Chi ha l’obbligo di tenere dei libri di commercio, deve allestire all’inizio dell’esercizio un inventario ed un bilancio, ed alla fine d’ogni esercizio annuale un inventario, un conto d’esercizio ed un bilancio.
+<sup>1</sup> I conti devono esporre la situazione economica dell’impresa in modo tale da consentire ai terzi di farsene un’opinione attendibile.
 
-<sup>2</sup> L’inventario, il conto d’esercizio ed il bilancio devono chiudersi entro il termine imposto dal regolare andamento dell’azienda.
+<sup>2</sup> I conti sono presentati nella relazione sulla gestione. Questa comprende il conto annuale (chiusura contabile singola), che si compone del bilancio, del conto economico e dell’allegato. Sono fatte salve le disposizioni concernenti le grandi imprese e i gruppi.
 
-##### II. Norme per l’allestimento
+<sup>3</sup> La relazione sulla gestione è allestita e sottoposta per approvazione all’organo o alle persone competenti entro sei mesi dalla fine dell’esercizio. È firmata dal presidente dell’organo superiore di direzione o di amministrazione e dalla persona cui compete l’allestimento dei conti in seno all’impresa.
 
-###### 1. Verità e <br>chiarezza del bilancio
+###### II. Fondamenti della presentazione dei conti
+
+###### 1. Principio della continuità di esercizio
+
+###### Art. 958*a*
+
+<sup>1</sup> L’allestimento dei conti si fonda sull’ipotesi che l’impresa continuerà le sue attività per un periodo prevedibile.
+
+<sup>2</sup> Se l’impresa intende cessare in tutto o in parte l’attività nei dodici mesi seguenti la data di chiusura del bilancio o prevede che non potrà evitarlo, i conti sono allestiti in base al valore di alienazione per le parti dell’impresa interessate. Sono inoltre costituiti accantonamenti per le spese connesse con la cessazione dell’attività.
+
+<sup>3</sup> Le deroghe al principio della continuità di esercizio sono indicate nell’allegato; è inoltre descritta la loro influenza sulla situazione economica dell’impresa.
+
+###### 2. Principi della correlazione temporale e della correlazione materiale
+
+###### Art. 958*b*
+
+<sup>1</sup> Costi e ricavi sono correlati sotto il profilo temporale e materiale.
+
+<sup>2</sup> Se l’importo netto dei ricavi da forniture e prestazioni o i ricavi finanziari non eccedono 100 000 franchi, si può derogare al principio della correlazione temporale, limitandosi a tenere la contabilità delle entrate e delle uscite.
+
+###### III. Principi della presentazione regolare dei conti
+
+###### Art. 958*c*
+
+<sup>1</sup> La presentazione dei conti è retta in particolare dai principi seguenti:
+
+- 1. la chiarezza e la comprensibilità;
+- 2. la completezza;
+- 3. l’affidabilità;
+- 4. l’essenzialità;
+- 5. la prudenza;
+- 6. la continuità nella presentazione e nei criteri di valutazione;
+- 7. il divieto di compensare attivi e passivi come pure costi e ricavi.
+
+<sup>2</sup> La situazione delle singole poste del bilancio e dell’allegato è documentata mediante un inventario o in altro modo.
+
+<sup>3</sup> La presentazione dei conti è adeguata alle particolarità dell’impresa e del ramo in cui essa opera, nel rispetto del contenuto minimo prescritto dalla legge.
+
+###### IV. Presentazione, moneta e lingua
+
+###### Art. 958*d*
+
+<sup>1</sup> Il bilancio e il conto economico possono essere presentati in forma di conto o in forma scalare. Non occorre esporre separatamente le poste senza alcun importo o con un importo irrilevante.
+
+<sup>2</sup> Nel conto annuale le cifre dell’esercizio precedente sono indicate accanto ai valori corrispondenti dell’esercizio in esame.
+
+<sup>3</sup> I conti sono redatti in moneta svizzera o nella moneta più importante per l’attività dell’impresa. Se sono redatti in una moneta estera, i valori sono indicati anche in moneta svizzera. I corsi di conversione applicati sono menzionati e se del caso commentati nell’allegato.
+
+<sup>4</sup> I conti sono redatti in una delle lingue nazionali o in inglese.
+
+##### D. Pubblicazione e consultazione
+
+###### Art. 958*e*
+
+<sup>1</sup> Dopo essere stati approvati dall’organo competente, il conto annuale e il conto di gruppo, accompagnati dalle relazioni di revisione, devono essere pubblicati nel Foglio ufficiale svizzero di commercio o trasmessi, in un esemplare e a sue spese, a chiunque ne faccia domanda nell’anno seguente l’approvazione se:
+
+- 1. l’impresa è debitrice di un prestito in obbligazioni; o
+- 2. titoli di partecipazione dell’impresa sono quotati in borsa.
+
+<sup>2</sup> Le altre imprese devono autorizzare i creditori che dimostrino un interesse degno di protezione a consultare la relazione sulla gestione e le relazioni di revisione. In caso di disaccordo, decide il giudice.
+
+##### E. Tenuta e conservazione dei libri
+
+###### Art. 958*f*
+
+<sup>1</sup> I libri di commercio, i documenti contabili, la relazione sulla gestione e la relazione di revisione sono conservati per dieci anni. Il termine di conservazione decorre dalla fine dell’esercizio.
+
+<sup>2</sup> La relazione sulla gestione e la relazione di revisione sono conservate su supporto cartaceo e munite di firma.
+
+<sup>3</sup> I libri e i documenti contabili possono essere conservati su supporto cartaceo, su supporto elettronico o in forma analoga, sempreché sia garantita la concordanza con le operazioni e gli altri eventi cui si riferiscono e possano essere resi leggibili in ogni momento.
+
+<sup>4</sup> Il Consiglio federale emana le disposizioni concernenti i libri da tenere, i principi applicabili alla loro tenuta e conservazione e i supporti d’informazione utilizzabili.
+
+#### Capo secondo: Conto annuale
+
+##### A. Bilancio
+
+###### I. Scopo del bilancio, requisiti per l’iscrizione a bilancio
 
 ###### Art. 959
 
-Il conto d’esercizio ed il bilancio annuale devono essere allestiti secondo i principi generalmente ammessi dalla pratica commerciale, in modo completo e chiaro, sì da mostrare agli interessati con la maggiore evidenza e verità la situazione economica dell’azienda.
+<sup>1</sup> Il bilancio espone la situazione patrimoniale e finanziaria dell’impresa alla data in cui è chiuso. È suddiviso in attivi e passivi.
 
-###### 2. Valutazioni
+<sup>2</sup> Negli attivi sono iscritti gli elementi patrimoniali di cui l’impresa può disporre in virtù di eventi passati, se è probabile che comportino un afflusso di mezzi e il loro valore può essere stimato in modo attendibile. Gli altri elementi patrimoniali non possono essere iscritti a bilancio.
+
+<sup>3</sup> Nell’attivo circolante sono iscritti le liquidità e gli altri attivi che saranno verosimilmente convertiti in liquidità entro un anno dalla data di chiusura del bilancio o nell’ambito del normale ciclo operativo dell’impresa o realizzati in altro modo. Gli altri attivi sono iscritti nell’attivo fisso.
+
+<sup>4</sup> Nei passivi sono iscritti il capitale di terzi e il capitale proprio.
+
+<sup>5</sup> I debiti sono iscritti nel capitale di terzi se risultano da eventi passati, è probabile che comportino un deflusso di mezzi e il loro importo può essere stimato in modo attendibile.
+
+<sup>6</sup> Nel capitale di terzi a breve termine sono iscritti i debiti che diverranno verosimilmente esigibili entro un anno dalla data di chiusura del bilancio o nell’ambito del normale ciclo operativo dell’impresa. Gli altri debiti sono iscritti nel capitale di terzi a lungo termine.
+
+<sup>7</sup> Il capitale proprio è esposto e articolato in funzione della forma giuridica dell’impresa.
+
+###### II. Articolazione minima
+
+###### Art. 959*a*
+
+<sup>1</sup> Negli attivi del bilancio devono figurare, in ordine di liquidità decrescente, separatamente e nella sequenza qui appresso, almeno le poste seguenti:
+
+- 1. attivo circolante:
+  - a. liquidità e attivi quotati in borsa detenuti a breve termine,
+  - b. crediti da forniture e prestazioni,
+  - c. altri crediti a breve termine,
+  - d. scorte e prestazioni di servizi non fatturate,
+  - e. ratei e risconti attivi;
+- 2. attivo fisso:
+  - a. immobilizzazioni finanziarie,
+  - b. partecipazioni,
+  - c. immobilizzazioni materiali,
+  - d. immobilizzazioni immateriali,
+  - e. capitale sociale o capitale della fondazione non versato.
+
+<sup>2</sup> Nei passivi del bilancio devono figurare, in ordine di esigibilità decrescente, separatamente e nella sequenza qui appresso, almeno le poste seguenti:
+
+- 1. capitale di terzi a breve termine:
+  - a. debiti per forniture e prestazioni,
+  - b. debiti onerosi a breve termine,
+  - c. altri debiti a breve termine,
+  - d. ratei e risconti passivi;
+- 2. capitale di terzi a lungo termine:
+  - a. debiti onerosi a lungo termine,
+  - b. altri debiti a lungo termine,
+  - c. accantonamenti e poste analoghe previste dalla legge;
+- 3. capitale proprio:
+  - a. capitale sociale o capitale della fondazione, se del caso suddiviso per categoria di diritti di partecipazione,
+  - b. riserva legale da capitale,
+  - c. riserva legale da utili,
+  - d. riserve facoltative da utili o perdite accumulate, queste ultime da iscriversi quale posta negativa,
+  - e. proprie quote del capitale, da iscriversi quale posta negativa.
+
+<sup>3</sup> Il bilancio o l’allegato devono contenere altre poste qualora ciò sia importante ai fini della valutazione della situazione patrimoniale o finanziaria da parte di terzi o usuale nel settore d’attività dell’impresa.
+
+<sup>4</sup> I crediti e i debiti nei confronti dei partecipanti diretti o indiretti, degli organi e delle imprese nelle quali è detenuta direttamente o indirettamente una partecipazione devono essere indicati separatamente nel bilancio o nell’allegato.
+
+##### B. Conto economico; articolazione minima
+
+###### Art. 959*b*
+
+<sup>1</sup> Il conto economico espone i risultati dell’impresa durante l’esercizio. Può essere compilato come conto economico della produzione o come conto economico della vendita.
+
+<sup>2</sup> Nel conto economico della produzione (metodo del costo complessivo) devono figurare, separatamente e nella sequenza qui appresso, almeno le poste seguenti:
+
+- 1. importo netto dei ricavi da forniture e prestazioni;
+- 2. variazione delle scorte di prodotti finiti e in corso di fabbricazione e delle prestazioni di servizi non fatturate;
+- 3. costi per il materiale;
+- 4. costi per il personale;
+- 5. altri costi d’esercizio;
+- 6. ammortamenti e rettifiche di valore sulle poste dell’attivo fisso;
+- 7. costi e ricavi finanziari;
+- 8. costi e ricavi estranei all’esercizio;
+- 9. costi e ricavi straordinari, unici o relativi ad altri periodi contabili;
+- 10. imposte dirette;
+- 11. utile o perdita annuale.
+
+<sup>3</sup> Nel conto economico della vendita (metodo del costo del venduto) devono figurare, separatamente e nella sequenza qui appresso, almeno le poste seguenti:
+
+- 1. importo netto dei ricavi da forniture e prestazioni;
+- 2. costi di acquisto o di produzione dei prodotti e delle prestazioni venduti;
+- 3. costi di amministrazione e di distribuzione;
+- 4. costi e ricavi finanziari;
+- 5. costi e ricavi estranei all’esercizio;
+- 6. costi e ricavi straordinari, unici o relativi ad altri periodi contabili;
+- 7. imposte dirette;
+- 8. utile o perdita annuale.
+
+<sup>4</sup> Se il conto economico è compilato secondo il metodo del costo del venduto, i costi per il personale e gli ammortamenti e le rettifiche di valore sulle poste dell’attivo fisso devono essere indicati separatamente nell’allegato.
+
+<sup>5</sup> Il conto economico o l’allegato devono contenere altre poste qualora ciò sia importante ai fini della valutazione dei risultati d’esercizio da parte di terzi o usuale nel settore d’attività dell’impresa.
+
+##### C. Allegato
+
+###### Art. 959*c*
+
+<sup>1</sup> L’allegato completa e illustra le altre parti del conto annuale. Contiene:
+
+- 1. informazioni sui principi applicati per l’allestimento del conto annuale, nella misura in cui non si tratti di principi prescritti dalla legge;
+- 2. informazioni, suddivisioni e spiegazioni inerenti a poste del bilancio e del conto economico;
+- 3. l’ammontare globale proveniente dallo scioglimento delle riserve di sostituzione e dalle altre riserve latenti, nella misura in cui eccede l’ammontare globale delle riserve dello stesso genere nuovamente costituite, se il risultato economico così ottenuto è presentato nella sua entità in modo più favorevole;
+- 4. le altre informazioni prescritte dalla legge.
+
+<sup>2</sup> L’allegato deve inoltre contenere le indicazioni seguenti, sempreché non risultino già dal bilancio o dal conto economico:
+
+- 1. la ditta commerciale o il nome, la forma giuridica e la sede dell’impresa;
+- 2. se del caso, una dichiarazione attestante che la media annua di posti di lavoro a tempo pieno non supera le 10, le 50 o le 250 unità;
+- 3. la ditta commerciale, la forma giuridica e la sede delle imprese nelle quali è detenuta una partecipazione diretta o un’importante partecipazione indiretta, nonché la quota del capitale e dei diritti di voto;
+- 4. il numero di quote sociali proprie detenute dall’impresa stessa e dalle imprese in cui questa ha una partecipazione;
+- 5. l’acquisto e l’alienazione di quote sociali proprie da parte dell’impresa, nonché le condizioni alle quali le stesse sono state acquistate o alienate;
+- 6. il saldo dei debiti derivanti da contratti di leasing analoghi alla vendita e da altri contratti di leasing, sempre che tali contratti non scadano o non possano essere disdetti entro dodici mesi dalla data di chiusura del bilancio;
+- 7. i debiti nei confronti di istituti di previdenza;
+- 8. l’importo totale delle garanzie costituite per i debiti di terzi;
+- 9. l’importo totale degli attivi utilizzati per garantire debiti dell’impresa, come pure degli attivi che si trovano sotto riserva di proprietà;
+- 10. gli impegni legali o effettivi, se è improbabile che comportino un deflusso di mezzi o il loro importo non può essere stimato in modo attendibile (impegni condizionali);
+- 11. il numero e il valore dei diritti di partecipazione o delle opzioni sugli stessi attribuiti ai membri degli organi di direzione o di amministrazione o ai lavoratori;
+- 12. spiegazioni inerenti a poste del conto economico straordinarie, uniche o relative ad altri periodi contabili;
+- 13. gli eventi importanti successivi alla data di chiusura del bilancio;
+- 14. in caso di dimissioni anticipate dell’ufficio di revisione, i motivi delle stesse.
+
+<sup>3</sup> Le imprese individuali e le società di persone possono rinunciare alla stesura dell’allegato se non sono tenute a presentare i conti conformemente alle disposizioni applicabili alle grandi imprese. Se le disposizioni concernenti l’articolazione minima del bilancio e del conto economico esigono che siano fornite informazioni supplementari e l’impresa non redige un allegato, tali informazioni devono figurare direttamente nel bilancio o nel conto economico.
+
+<sup>4</sup> Le imprese debitrici di prestiti in obbligazioni devono indicare l’importo, il tasso d’interesse, la scadenza e le altre condizioni di tali prestiti.
+
+##### D. Valutazione
+
+###### I. Principi
 
 ###### Art. 960
 
-<sup>1</sup> Le partite dell’inventario, del conto d’esercizio e del bilancio devono essere espresse in moneta svizzera.
+<sup>1</sup> Gli attivi e i debiti sono di norma valutati singolarmente, in quanto siano rilevanti e non siano abitualmente valutati per gruppi a causa della loro affinità.
 
-<sup>2</sup> Gli elementi dell’attivo non possono essere iscritti per un valore superiore a quello che rappresentano per l’azienda alla data del bilancio.
+<sup>2</sup> La valutazione dev’essere effettuata con prudenza, senza tuttavia compromettere l’attendibilità del giudizio sulla situazione economica dell’impresa.
 
-<sup>3</sup> Rimangono riservate le norme contrarie sull’allestimento dei bilanci delle società anonime, delle società in accomandita per azioni, delle società a garanzia limitata, delle società mutue d’assicurazione e delle società cooperative di credito.
+<sup>3</sup> Qualora sussistano indizi concreti che gli attivi siano sopravvalutati o che gli accantonamenti siano insufficienti, i valori devono essere verificati e, se del caso, adeguati.
 
-##### III. Firma
+###### II. Attivi
 
-###### Art. 961[^art_961-1]
+###### 1. In genere
 
-Il conto d’esercizio e il bilancio devono essere sottoscritti dal titolare della ditta o, dato il caso, da tutti i soci personalmente responsabili; nelle società anonime o in accomandita per azioni o a garanzia limitata o cooperative, essi devono essere sottoscritti dalle persone cui è affidata la gestione.
+###### Art. 960*a*
 
-[^art_961-1]: Nuovo testo giusta il n. I delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002 (RU 2002 949; FF 1999 4457).
+<sup>1</sup> Alla prima contabilizzazione gli attivi devono essere valutati al massimo al loro costo di acquisto o di produzione.
 
-#### C. Durata dell’obbligo di conservare
+<sup>2</sup> Nelle valutazioni successive il valore degli attivi non può essere superiore al loro costo di acquisto o di produzione. Sono fatte salve le disposizioni concernenti singole categorie di attivi.
 
-##### Art. 962[^art_962-1]
+<sup>3</sup> Le perdite di valore dovute all’utilizzazione o al tempo e quelle dovute ad altri fattori vanno contabilizzate procedendo rispettivamente ad ammortamenti e a rettifiche di valore. Gli ammortamenti e le rettifiche di valore devono essere effettuati in conformità ai principi generalmente ammessi nel commercio. Devono essere direttamente o indirettamente imputati agli attivi in questione, a carico del conto economico; non possono essere iscritti nei passivi.
 
-<sup>1</sup> I libri di commercio, i documenti contabili e la corrispondenza d’affari devono essere conservati per dieci anni.
+<sup>4</sup> Possono essere effettuati ammortamenti e rettifiche di valore supplementari a fini di sostituzione e per garantire durevolmente la prosperità dell’impresa. Per gli stessi motivi, l’impresa può rinunciare a sciogliere ammortamenti e rettifiche di valore che non sono più giustificati.
 
-<sup>2</sup> Il termine di conservazione decorre dalla fine dell’esercizio annuale nel quale sono state fatte le ultime iscrizioni, sono stati stesi i documenti contabili ed è stata ricevuta o spedita la corrispondenza d’affari.
+###### 2. Attivi con un prezzo di mercato rilevabile
 
-[^art_962-1]: Nuovo testo giusta il n. I delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002 (RU 2002 949; FF 1999 4457).
+###### Art. 960*b*
 
-##### Art. 963[^art_963-1]
+<sup>1</sup> Nelle valutazioni successive gli attivi quotati in borsa o con un altro prezzo di mercato rilevabile in un mercato attivo possono essere valutati al corso o al prezzo di mercato della data di chiusura del bilancio, anche se superiore al valore nominale o al costo di acquisto. L’impresa che fa uso di questo diritto deve valutare tutti gli attivi del bilancio con un prezzo di mercato rilevabile al corso o al prezzo di mercato della data di chiusura del bilancio. Questa scelta va segnalata nell’allegato. Il valore totale dei titoli quotati in borsa e quello degli altri attivi con un prezzo di mercato rilevabile devono essere indicati separatamente.
 
-[^art_963-1]: Abrogato dal n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+<sup>2</sup> Se gli attivi sono valutati al corso o al prezzo di mercato della data di chiusura del bilancio, può essere effettuata una rettifica di valore a carico del conto economico al fine di tenere conto delle fluttuazioni dei corsi. Siffatte rettifiche non sono tuttavia ammesse se ne risulta un valore inferiore tanto al costo di acquisto quanto al corso di borsa, ove quest’ultimo sia più basso del costo di acquisto. L’importo totale delle riserve di fluttuazione dev’essere indicato separatamente nel bilancio o nell’allegato.
+
+###### 3. Scorte e prestazioni di servizi non fatturate
+
+###### Art. 960*c*
+
+<sup>1</sup> Nelle valutazioni successive le scorte e le prestazioni di servizi non fatturate vanno contabilizzate al valore di alienazione se, tenuto conto dei costi che devono ancora essere sostenuti, alla data di chiusura del bilancio tale valore è inferiore al costo di acquisto o di produzione.
+
+<sup>2</sup> Sono considerati scorte le materie prime, i prodotti in corso di fabbricazione, i prodotti finiti e le merci.
+
+###### 4. Attivo fisso
+
+###### Art. 960*d*
+
+<sup>1</sup> Per attivo fisso s’intendono i valori acquistati in vista di un’utilizzazione o di una detenzione a lungo termine.
+
+<sup>2</sup> Per lungo termine s’intende un periodo superiore a dodici mesi.
+
+<sup>3</sup> Per partecipazioni s’intendono le quote del capitale di un’altra impresa che sono detenute a lungo termine e procurano un’influenza determinante. Quest’ultima è presunta se le quote rappresentano almeno il 20 per cento dei diritti di voto.
+
+###### III. Debiti
+
+###### Art. 960*e*
+
+<sup>1</sup> I debiti devono essere contabilizzati al loro valore nominale.
+
+<sup>2</sup> Se in considerazione di eventi passati v’è da attendersi che in esercizi futuri si verifichi un deflusso di mezzi, occorre costituire a carico del conto economico gli accantonamenti prevedibilmente necessari.
+
+<sup>3</sup> Possono inoltre essere costituiti accantonamenti segnatamente per:
+
+- 1. spese ricorrenti derivanti da impegni di garanzia;
+- 2. il risanamento di immobilizzazioni materiali;
+- 3. ristrutturazioni;
+- 4. misure volte a garantire durevolmente la prosperità dell’impresa.
+
+<sup>4</sup> Gli accantonamenti che non sono più giustificati non devono obbligatoriamente essere sciolti.
+
+#### Capo terzo: Presentazione dei conti delle grandi imprese
+
+##### A. Requisiti supplementari per la relazione sulla gestione
+
+###### Art. 961
+
+Le imprese soggette per legge alla revisione ordinaria devono:
+
+- 1. fornire indicazioni supplementari nell’allegato del conto annuale;
+- 2. integrare nel conto annuale un conto dei flussi di tesoreria;
+- 3. redigere una relazione annuale.
+
+##### B. Indicazioni supplementari nell’allegato del conto annuale
+
+###### Art. 961*a*
+
+Nell’allegato del conto annuale sono fornite indicazioni supplementari su:
+
+- 1. i debiti onerosi a lungo termine, suddivisi per scadenza da uno a cinque anni e oltre cinque anni;
+- 2. gli onorari corrisposti all’ufficio di revisione per i servizi di revisione e per gli altri servizi da esso forniti, indicando separatamente i rispettivi importi.
+
+##### C. Conto dei flussi di tesoreria
+
+###### Art. 961*b*
+
+Il conto dei flussi di tesoreria espone separatamente le variazioni di liquidità derivanti dall’attività di esercizio, dall’attività di investimento e dall’attività di finanziamento.
+
+##### D. Relazione annuale
+
+###### Art. 961*c*
+
+<sup>1</sup> La relazione annuale espone l’andamento degli affari e la situazione economica dell’impresa e, se del caso, del gruppo alla fine dell’esercizio, evidenziandone gli aspetti che non figurano nel conto annuale.
+
+<sup>2</sup> La relazione annuale fornisce segnatamente ragguagli su:
+
+- 1. la media annua di posti di lavoro a tempo pieno;
+- 2. l’esecuzione di una valutazione dei rischi;
+- 3. lo stato delle ordinazioni e dei mandati;
+- 4. le attività di ricerca e di sviluppo;
+- 5. gli eventi straordinari;
+- 6. le prospettive dell’impresa.
+
+<sup>3</sup> La relazione annuale non deve essere in contraddizione con l’esposizione della situazione economica dell’impresa offerta dal conto annuale.
+
+##### E. Agevolazioni in caso di conto di gruppo
+
+###### Art. 961*d*
+
+<sup>1</sup> L’impresa non è tenuta a fornire indicazioni supplementari nell’allegato né ad allestire un conto dei flussi di tesoreria e una relazione annuale se essa stessa o una persona giuridica da cui è controllata allestisce un conto di gruppo in base a una norma contabile riconosciuta.
+
+<sup>2</sup> Possono chiedere che i conti siano presentati conformemente alle disposizioni del presente capo:
+
+- 1. soci che rappresentino almeno il 10 per cento del capitale sociale;
+- 2. il 10 per cento dei membri della società cooperativa o il 20 per cento di quelli dell’associazione;
+- 3. qualsiasi socio o membro personalmente responsabile o tenuto a effettuare versamenti suppletivi.
+
+#### Capo quarto: <br>Chiusura contabile in base a una norma contabile riconosciuta
+
+##### A. In genere
+
+###### Art. 962
+
+<sup>1</sup> Sono tenute a effettuare la chiusura contabile in base a una norma contabile riconosciuta, in aggiunta al conto annuale secondo il presente titolo:
+
+- 1. le società i cui titoli sono quotati in borsa, se la borsa lo esige;
+- 2. le società cooperative con almeno 2000 membri;
+- 3. le fondazioni soggette per legge alla revisione ordinaria.
+
+<sup>2</sup> Possono chiedere che la chiusura contabile sia effettuata in base a una norma riconosciuta:
+
+- 1. soci che rappresentino almeno il 20 per cento del capitale sociale;
+- 2. il 10 per cento dei membri della società cooperativa o il 20 per cento di quelli dell’associazione;
+- 3. qualsiasi socio o membro personalmente responsabile o tenuto a effettuare versamenti suppletivi.
+
+<sup>3</sup> L’obbligo di effettuare la chiusura contabile in base a una norma contabile riconosciuta si estingue se viene allestito un conto di gruppo in base a una norma contabile riconosciuta.
+
+<sup>4</sup> La scelta della norma riconosciuta spetta all’organo superiore di direzione o di amministrazione, salvo che lo statuto, il contratto di società o l’atto di fondazione dispongano altrimenti o che tale scelta sia operata dall’organo supremo.
+
+##### B. Norme contabili riconosciute
+
+###### Art. 962*a*
+
+<sup>1</sup> Qualora la chiusura contabile sia effettuata in base a una norma contabile riconosciuta, va indicato nella stessa quale norma riconosciuta è stata applicata.
+
+<sup>2</sup> La norma riconosciuta scelta dall’impresa dev’essere applicata integralmente e per l’intera chiusura contabile.
+
+<sup>3</sup> Il rispetto della norma riconosciuta dev’essere verificato da un perito revisore abilitato. La chiusura contabile dev’essere sottoposta a revisione ordinaria.
+
+<sup>4</sup> Le chiusure contabili effettuate in base a una norma riconosciuta devono essere sottoposte all’organo supremo in occasione dell’approvazione del conto annuale, ma non devono essere formalmente approvate.
+
+<sup>5</sup> Il Consiglio federale designa le norme riconosciute. Può stabilire le condizioni cui sono subordinati la scelta di una norma o il passaggio da una norma all’altra.
+
+#### Capo quinto: Conto di gruppo
+
+##### A. Obbligo di allestimento
+
+###### Art. 963
+
+<sup>1</sup> La persona giuridica soggetta all’obbligo di presentare i conti che controlla una o più imprese soggette al medesimo obbligo deve includere nella relazione sulla gestione un conto annuale consolidato concernente l’insieme delle imprese controllate (conto di gruppo).
+
+<sup>2</sup> Una persona giuridica controlla un’altra impresa se:
+
+- 1. dispone direttamente o indirettamente della maggioranza dei voti nell’organo supremo;
+- 2. ha direttamente o indirettamente il diritto di nominare o di revocare la maggioranza dei membri dell’organo superiore di direzione o di amministrazione; o
+- 3. può esercitare un’influenza dominante in virtù dello statuto, dell’atto di fondazione, di un contratto o di strumenti analoghi.
+
+<sup>3</sup> La norma contabile riconosciuta di cui all’articolo 963*b* può definire la cerchia delle imprese da consolidare.
+
+<sup>4</sup> Le associazioni, le fondazioni e le società cooperative possono delegare l’obbligo di allestire il conto di gruppo a un’impresa controllata, purché quest’ultima, attraverso una maggioranza di voti o in altra guisa, riunisca sotto una direzione unica le altre imprese e comprovi di esercitare effettivamente tale controllo.
+
+##### B. Esonero dall’obbligo di allestimento
+
+###### Art. 963*a*
+
+<sup>1</sup> Una persona giuridica è esonerata dall’obbligo di allestire il conto di gruppo se:
+
+- 1. per due esercizi consecutivi, insieme con le imprese da essa controllate, non oltrepassa due dei valori seguenti:
+  - a. somma di bilancio di 20 milioni di franchi,
+  - b. cifra d’affari di 40 milioni di franchi,
+  - c. 250 posti di lavoro a tempo pieno in media annua;
+- 2. è controllata da un’impresa il cui conto di gruppo è stato allestito e sottoposto a revisione ordinaria secondo le disposizioni svizzere o secondo disposizioni estere equivalenti; o
+- 3. ha delegato l’obbligo di allestire il conto di gruppo a un’impresa controllata conformemente all’articolo 963 capoverso 4.
+
+<sup>2</sup> Il conto di gruppo dev’essere tuttavia allestito se:
+
+- 1. è necessario per garantire una valutazione il più possibile attendibile della situazione economica;
+- 2. soci che rappresentino almeno il 20 per cento del capitale sociale, il 10 per cento dei membri della società cooperativa o il 10 per cento di quelli dell’associazione lo richiedono;
+- 3. un socio o un membro di un’associazione personalmente responsabile o tenuto a effettuare versamenti suppletivi lo richiede;
+- 4. l’autorità di vigilanza sulle fondazioni lo richiede.
+
+<sup>3</sup> Se non allestisce il conto di gruppo per il sottogruppo in virtù del capoverso 1 numero 2, la persona giuridica deve comunicare il conto di gruppo della società madre conformemente alle disposizioni applicabili al proprio conto annuale.
+
+##### C. Norme contabili riconosciute
+
+###### Art. 963*b*
+
+<sup>1</sup> Il conto di gruppo delle seguenti imprese dev’essere allestito in base a una norma contabile riconosciuta:
+
+- 1. società i cui titoli sono quotati in borsa, se la borsa lo richiede;
+- 2. società cooperative con almeno 2000 soci;
+- 3. fondazioni soggette per legge a revisione ordinaria.
+
+<sup>2</sup> L’articolo 962*a* capoversi 13 e 5 si applica per analogia.
+
+<sup>3</sup> Il conto di gruppo delle altre imprese è soggetto ai principi della presentazione regolare dei conti. Nell’allegato del conto di gruppo l’impresa menziona le regole di valutazione. Ove se ne scosti, deve indicarlo nell’allegato e fornire in altro modo i dati necessari per conoscere lo stato del patrimonio, la situazione finanziaria e i risultati d’esercizio del gruppo.
+
+<sup>4</sup> Il conto di gruppo deve tuttavia essere allestito in base a una norma contabile riconosciuta se:
+
+- 1. soci che rappresentino almeno il 20 per cento del capitale sociale, il 10 per cento dei membri della società cooperativa o il 20 per cento di quelli dell’associazione lo richiedono;
+- 2. un socio o un membro di un’associazione personalmente responsabile o tenuto a effettuare versamenti suppletivi lo richiede; o
+- 3. l’autorità di vigilanza sulle fondazioni lo richiede.
 
 ## Parte quinta: Dei titoli di credito (cartevalori)[^parte_quinta_dei_titoli_di_credito_carte-1]
 
@@ -15623,7 +15887,7 @@ II. La presente legge entrerà in vigore col 1° gennaio 1912. Conforme alla leg
 
 ##### Disposizioni finali della modificazione del 23 marzo 1962[^disposizioni_finali_della_modificazione_-1]
 
-[^disposizioni_finali_della_modificazione_-1]: Introdotte dal n. II della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085).
+[^disposizioni_finali_della_modificazione_-1]: Introdotte dal n. II della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
 
 ###### A. Privilegio nel fallimento
 
@@ -15757,8 +16021,33 @@ Disposizione transitoria della modifica del 17 giugno 2011[^art_11-2]
 
 Le disposizioni della presente modifica si applicano a partire dal primo esercizio che comincia con l’entrata in vigore della presente legge o successivamente.
 
+Disposizione transitoria della modifica del <br>23 dicembre 2011[^art_11-3]
+
 [^art_11-1]: RU 53 189
 [^art_11-2]: RU 2011 5863; FF 2008 1321
+[^art_11-3]: RU 2012 6679; FF 2008 1321
+
+###### A. Regola generale
+
+###### Art. 1
+
+<sup>1</sup> Le disposizioni del titolo finale del Codice civile[^art_1-3] si applicano alla presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
+
+<sup>2</sup> Dall’entrata in vigore della modifica del 23 dicembre 2011, le disposizioni della stessa si applicano anche alle imprese già esistenti.
+
+[^art_1-3]: RS 210
+
+###### B. Contabilità commerciale e presentazione dei conti
+
+###### Art. 2
+
+<sup>1</sup> Le disposizioni del titolo trentesimosecondo si applicano per la prima volta all’esercizio che comincia due anni dopo l’entrata in vigore della presente modifica di legge.
+
+<sup>2</sup> Ai fini dell’applicazione delle disposizioni relative alla presentazione dei conti delle grandi imprese sono determinanti la somma di bilancio, la cifra d’affari e la media annua di posti di lavoro a tempo pieno nei due esercizi precedenti l’entrata in vigore della presente modifica di legge.
+
+<sup>3</sup> Le disposizioni relative al conto di gruppo si applicano per la prima volta all’esercizio che comincia tre anni dopo l’entrata in vigore della presente modifica di legge. Ai fini dell’esonero dall’obbligo di allestire il conto di gruppo sono determinanti i due esercizi precedenti.
+
+<sup>4</sup> All’atto della prima applicazione delle disposizioni relative alla presentazione dei conti, l’impresa può rinunciare a indicare le cifre degli esercizi precedenti. All’atto della seconda applicazione vanno indicate soltanto le cifre dell’esercizio precedente. Qualora indichi le cifre degli esercizi anteriori, l’impresa può derogare al principio della continuità nella presentazione e nell’articolazione. Tale scelta va segnalata nell’allegato.
 
 ##### Disposizioni finali dei titoli VIII e VIII[^disposizioni_finali_dei_titoli_viii_e_vi-1]
 
@@ -15766,9 +16055,9 @@ Le disposizioni della presente modifica si applicano a partire dal primo eserciz
 
 ###### Art. 1
 
-Il decreto federale del 30 giugno 1972[^art_1-3] concernente provvedimenti contro gli abusi in materia di locazione è abrogato.
+Il decreto federale del 30 giugno 1972[^art_1-4] concernente provvedimenti contro gli abusi in materia di locazione è abrogato.
 
-[^art_1-3]: [RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
+[^art_1-4]: [RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
 
 ###### Art. 2 a 4
 
@@ -15799,9 +16088,9 @@ La legge federale del 4 ottobre 1985[^art_2-3] sull’affitto agricolo è modifi
 
 ###### Art. 1
 
-…[^art_1-4]
+…[^art_1-5]
 
-[^art_1-4]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
+[^art_1-5]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
 
 ###### Modificazione del CC
 
@@ -15942,9 +16231,9 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 ###### Art. 1
 
-Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^art_1-5] valgono anche per la presente legge.
+Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^art_1-6] valgono anche per la presente legge.
 
-[^art_1-5]: RS 210
+[^art_1-6]: RS 210
 
 ###### B. Adattamento al nuovo diritto delle società <br>anteriori
 
@@ -15966,7 +16255,7 @@ Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 190
 
 Le società anonime, le società in accomandita per azioni e le società cooperative che abbiano, prima dell’attuazione di questa legge, destinato in modo manifesto beni a creare e sostenere istituzioni di beneficenza[^art_3-4] a favore d’impiegati, di operai o, nel caso della cooperativa, anche di soci, devono, entro cinque anni, porre questi fondi in consonanza alle norme degli articoli 673[^art_3-5] e 862[^art_3-6].
 
-[^art_3-4]: Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393).
+[^art_3-4]: Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393; FF 1958 266).
 [^art_3-5]: Questo art. ha ora un nuovo testo.
 [^art_3-6]: Questo art. ha ora un nuovo testo.
 
@@ -15984,7 +16273,7 @@ Le società anonime, le società in accomandita per azioni e le società coopera
 
 <sup>2</sup> Se nell’allestimento d’un bilancio fu applicata una siffatta decisione del Consiglio federale, deve esserne fatta menzione nel bilancio.
 
-###### II. ...
+###### II. …
 
 ###### Art. 6[^art_6-13]
 
@@ -16112,9 +16401,9 @@ Con l’attuazione della presente legge rimangono abrogate le disposizioni del d
 
 ###### Art. 1
 
-Il titolo finale del Codice civile[^art_1-6] è applicabile parimenti alla presente legge.
+Il titolo finale del Codice civile[^art_1-7] è applicabile parimenti alla presente legge.
 
-[^art_1-6]: RS 210
+[^art_1-7]: RS 210
 
 ###### B. Adeguamento alla nuova <br>disciplina legale
 
@@ -16186,7 +16475,7 @@ Il Consiglio federale determina l’entrata in vigore.
 
 [^disposizioni_finali_del_capo_secondo_del-1]: Introdotte dal n. II della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 822).
 
-1\. e 2. ...[^disposizioni_finali_del_capo_secondo_del-2]
+1\. e 2. …[^disposizioni_finali_del_capo_secondo_del-2]
 
 3\. Le decisioni della comunione votata durante il periodo di validità del precedente diritto rimangono valide con la introduzione delle nuove disposizioni legislative. <br>Le decisioni votate dopo l’entrata in vigore della presente legge sono soggette alle prescrizioni del nuovo diritto. <br>Tuttavia, allorché un debitore avrà già fruito, in virtù di decisioni della comunione prese durante il periodo di validità del precedente diritto, di agevolezze eguali o corrispondenti a quelle che prevede l’articolo 1170, ne sarà tenuto equamente conto nell’applicazione di questa disposizione. <br>Inoltre, sono applicabili le disposizioni finali e transitorie della legge federale del 18 dicembre 1936 che riforma i titoli XXIV a XXXIII del Codice delle obbligazioni.
 

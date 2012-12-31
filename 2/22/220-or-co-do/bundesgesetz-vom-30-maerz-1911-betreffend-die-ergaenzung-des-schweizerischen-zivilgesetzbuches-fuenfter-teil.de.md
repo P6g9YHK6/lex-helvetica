@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20121001/de"
-version_date: "2012-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20130101/de"
+version_date: "2013-01-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Oktober 2012)
+vom 30. März 1911 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -369,11 +369,13 @@ Wird beim Vertragsabschluss Antrag oder Annahme durch einen Boten oder auf ander
 
 ###### Art. 35
 
-<sup>1</sup> Die durch Rechtsgeschäft erteilte Ermächtigung erlischt, sofern nicht das Gegenteil vereinbart ist oder aus der Natur des Geschäftes hervorgeht, mit dem Tod, der Verschollenerklärung, dem Verluste der Handlungsfähigkeit oder dem Konkurs des Vollmachtgebers oder des Bevollmächtigten.
+<sup>1</sup> Die durch Rechtsgeschäft erteilte Ermächtigung erlischt, sofern nicht das Gegenteil bestimmt ist oder aus der Natur des Geschäfts hervorgeht, mit dem Verlust der entsprechenden Handlungsfähigkeit, dem Konkurs, dem Tod oder der Verschollenerklärung des Vollmachtgebers oder des Bevollmächtigten.[^art_35-1]
 
 <sup>2</sup> Die nämliche Wirkung hat die Auflösung einer juristischen Person oder einer in das Handelsregister eingetragenen Gesellschaft.
 
 <sup>3</sup> Die gegenseitigen persönlichen Ansprüche werden hievon nicht berührt.
+
+[^art_35-1]: Fassung gemäss Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### c. Rückgabe der Vollmachtsurkunde
 
@@ -1102,7 +1104,7 @@ Kann die Erfüllung der schuldigen Leistung aus einem andern in der Person des G
 
 <sup>3</sup> Steht aber der Verzichtende im Dienst des andern oder folgt die Verantwortlichkeit aus dem Betriebe eines obrigkeitlich konzessionierten Gewerbes, so darf die Haftung höchstens für leichtes Verschulden wegbedungen werden.
 
-[^art_101-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 3 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR. Schl- und Ueb des X. Tit.).
+[^art_101-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 3 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (am Schluss des OR. Schl- und UeB des X. Tit.).
 
 ##### B. Verzug <br>des Schuldners
 
@@ -1402,10 +1404,10 @@ Mit dem Hauptanspruche verjähren die aus ihm entspringenden Zinse und andere Ne
 <sup>1</sup> Die Verjährung beginnt nicht und steht still, falls sie begonnen hat:
 
 - 1. [^art_134-1] für Forderungen der Kinder gegen die Eltern während der Dauer der elterlichen Sorge;
-- 2. für Forderungen der Mündel gegen den Vormund und die vormundschaftlichen Behörden während der Dauer der Vormundschaft;
+- 2. [^art_134-2] für Forderungen der urteilsunfähigen Person gegen die vorsorgebeauftragte Person, solange der Vorsorgeauftrag wirksam ist;
 - 3. für Forderungen der Ehegatten gegeneinander während der Dauer der Ehe;
-- 3bis. [^art_134-2] für Forderungen von eingetragenen Partnerinnen oder Partnern gegeneinander, während der Dauer ihrer eingetragenen Partnerschaft;
-- 4. [^art_134-3] für Forderungen der Arbeitnehmer, die mit dem Arbeitgeber in Hausgemeinschaft leben, gegen diesen während der Dauer des Arbeitsverhältnisses;
+- 3bis. [^art_134-3] für Forderungen von eingetragenen Partnerinnen oder Partnern gegeneinander, während der Dauer ihrer eingetragenen Partnerschaft;
+- 4. [^art_134-4] für Forderungen der Arbeitnehmer, die mit dem Arbeitgeber in Hausgemeinschaft leben, gegen diesen während der Dauer des Arbeitsverhältnisses;
 - 5. solange dem Schuldner an der Forderung eine Nutzniessung zusteht;
 - 6. solange eine Forderung vor einem schweizerischen Gerichte nicht geltend gemacht werden kann.
 
@@ -1414,8 +1416,9 @@ Mit dem Hauptanspruche verjähren die aus ihm entspringenden Zinse und andere Ne
 <sup>3</sup> Vorbehalten bleiben die besondern Vorschriften des Schuldbetreibungs- und Konkursrechtes.
 
 [^art_134-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^art_134-2]: Eingefügt durch Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^art_134-3]: Fassung gemäss Ziff. II Art. 1 Ziff. 5 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
+[^art_134-2]: Fassung gemäss Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_134-3]: Eingefügt durch Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^art_134-4]: Fassung gemäss Ziff. II Art. 1 Ziff. 5 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 ##### IV. Unterbrechung der Verjährung
 
@@ -2147,18 +2150,26 @@ Bei absichtlicher Täuschung des Käufers durch den Verkäufer findet eine Besch
 
 ###### 9. Verjährung
 
-###### Art. 210
+###### Art. 210[^art_210-1]
 
-<sup>1</sup> Die Klagen auf Gewährleistung wegen Mängel der Sache verjähren mit Ablauf eines Jahres nach deren Ablieferung an den Käufer, selbst wenn dieser die Mängel erst später entdeckt, es sei denn, dass der Verkäufer eine Haftung auf längere Zeit übernommen hat.
+<sup>1</sup> Die Klagen auf Gewährleistung wegen Mängel der Sache verjähren mit Ablauf von zwei Jahren nach deren Ablieferung an den Käufer, selbst wenn dieser die Mängel erst später entdeckt, es sei denn, dass der Verkäufer eine Haftung auf längere Zeit übernommen hat.
 
-<sup>1bis</sup> Für Kulturgüter im Sinne von Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom 20. Juni 2003[^art_210-1] verjährt die Klage ein Jahr, nachdem der Käufer den Mangel entdeckt hat, in jedem Fall jedoch 30 Jahre nach dem Vertragsabschluss.[^art_210-2]
+<sup>2</sup> Die Frist beträgt fünf Jahre, soweit Mängel einer Sache, die bestimmungsgemäss in ein unbewegliches Werk integriert worden ist, die Mangelhaftigkeit des Werkes verursacht haben.
 
-<sup>2</sup> Die Einreden des Käufers wegen vorhandener Mängel bleiben bestehen, wenn innerhalb eines Jahres nach Ablieferung die vorgeschriebene Anzeige an den Verkäufer gemacht worden ist.
+<sup>3</sup> Für Kulturgüter im Sinne von Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom 20. Juni 2003[^art_210-2] verjährt die Klage ein Jahr, nachdem der Käufer den Mangel entdeckt hat, in jedem Fall jedoch 30 Jahre nach dem Vertragsabschluss.
 
-<sup>3</sup> Die mit Ablauf eines Jahres eintretende Verjährung kann der Verkäufer nicht geltend machen, wenn ihm eine absichtliche Täuschung des Käufers nachgewiesen wird.
+<sup>4</sup> Eine Vereinbarung über die Verkürzung der Verjährungsfrist ist ungültig, wenn:
 
-[^art_210-1]: SR 444.1
-[^art_210-2]: Eingefügt durch Art. 32 Ziff. 2 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (AS 2005 1869; BBl 2002 535).
+- a. sie die Verjährungsfrist auf weniger als zwei Jahre, bei gebrauchten Sachen auf weniger als ein Jahr verkürzt;
+- b. die Sache für den persönlichen oder familiären Gebrauch des Käufers bestimmt ist; und
+- c. der Verkäufer im Rahmen seiner beruflichen oder gewerblichen Tätigkeit handelt.
+
+<sup>5</sup> Die Einreden des Käufers wegen vorhandener Mängel bleiben bestehen, wenn innerhalb der Verjährungsfrist die vorgeschriebene Anzeige an den Verkäufer gemacht worden ist.
+
+<sup>6</sup> Der Verkäufer kann die Verjährung nicht geltend machen, wenn ihm eine absichtliche Täuschung des Käufers nachgewiesen wird. Dies gilt nicht für die 30-jährige Frist gemäss Absatz 3.
+
+[^art_210-1]: Fassung gemäss Ziff. I des BG vom 16. März 2012 (Verjährungsfristen der Gewährlei stungsansprüche. Verlängerung und Koordination), in Kraft seit 1. Jan. 2013 (AS 2012 5415; BBl 2011 2889 3903).
+[^art_210-2]: SR 444.1
 
 ##### C. Verpflichtungen des Käufers
 
@@ -2362,7 +2373,7 @@ Im Übrigen finden auf den Grundstückkauf die Bestimmungen über den Fahrniskau
 
 ###### Art. 226*e*[^art_226e-1]
 
-[^art_226e-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990, mit Wirkung seit 1. Juli 1991 (AS 1991 974; BBl 1989 III 1233, 1990 I 120).
+[^art_226e-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990 (AS 1991 974; BBl 1989 III 1233, 1990 I 120).
 
 ###### Art. 226*f* –226*k*[^art_226f-1]
 
@@ -2622,9 +2633,12 @@ Wird die eingetauschte Sache entwehrt oder wegen ihrer Mängel zurückgegeben, s
 
 <sup>1</sup> Wer handlungsfähig ist, kann über sein Vermögen schenkungsweise verfügen, soweit nicht das eheliche Güterrecht oder das Erbrecht ihm Schranken auferlegen.
 
-<sup>2</sup> Aus dem Vermögen eines Handlungsunfähigen kann eine Schenkung nur unter Vorbehalt der Verantwortlichkeit der gesetzlichen Vertreter, sowie unter Beobachtung der Vorschriften des Vormundschaftsrechtes gemacht werden.
+<sup>2</sup> Aus dem Vermögen eines Handlungsunfähigen dürfen nur übliche Gelegenheitsgeschenke ausgerichtet werden. Die Verantwortlichkeit des gesetzlichen Vertreters bleibt vorbehalten.[^art_240-1]
 
-<sup>3</sup> Eine Schenkung kann auf Klage der Vormundschaftsbehörde für ungültig erklärt werden, wenn der Schenker wegen Verschwendung entmündigt wird und das Entmündigungsverfahren gegen ihn innerhalb eines Jahres seit der Schenkung eröffnet worden ist.
+<sup>3</sup> …[^art_240-2]
+
+[^art_240-1]: Fassung gemäss Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_240-2]: Aufgehoben durch Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), mit Wirkung seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ##### II. Des <br>Beschenkten
 
@@ -3994,7 +4008,7 @@ Ein Darlehen, für dessen Rückzahlung weder ein bestimmter Termin noch eine Kü
 
 ### Zehnter Titel:[^zehnter_titel_der_arbeitsvertrag-1] Der Arbeitsvertrag
 
-[^zehnter_titel_der_arbeitsvertrag-1]: Fassung gemäss Ziff. I des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch Art. 7 Schl- und Ueb des X. Tit. am Schluss des OR.
+[^zehnter_titel_der_arbeitsvertrag-1]: Fassung gemäss Ziff. I des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch Art. 7 Schl- und UeB des X. Tit. am Schluss des OR.
 
 #### Erster Abschnitt: Der Einzelarbeitsvertrag
 
@@ -4092,7 +4106,9 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 <sup>2</sup> Der Arbeitgeber hat dem Arbeitnehmer oder an dessen Stelle einem gemeinsam bestimmten oder vom Richter bezeichneten Sachverständigen die nötigen Aufschlüsse zu geben und Einsicht in die Geschäftsbücher zu gewähren, soweit dies zur Nachprüfung erforderlich ist.
 
-<sup>3</sup> Ist ein Anteil am Gewinn des Unternehmens verabredet, so ist dem Arbeitnehmer überdies auf Verlangen eine Abschrift der Gewinn- und Verlustrechnung des Geschäftsjahres zu übergeben.
+<sup>3</sup> Ist ein Anteil am Gewinn des Unternehmens verabredet, so ist dem Arbeitnehmer überdies auf Verlangen eine Abschrift der Erfolgsrechnung zu übergeben.[^art_322a-1]
+
+[^art_322a-1]: Fassung gemäss Ziff. I 3 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 ###### 3. Provision
 
@@ -5662,11 +5678,15 @@ Die dem Besteller bei Mangelhaftigkeit des Werkes gegebenen Rechte fallen dahin,
 
 ###### e. Verjährung
 
-###### Art. 371
+###### Art. 371[^art_371-1]
 
-<sup>1</sup> Die Ansprüche des Bestellers wegen Mängel des Werkes verjähren gleich den entsprechenden Ansprüchen des Käufers.
+<sup>1</sup> Die Ansprüche des Bestellers wegen Mängel des Werkes verjähren mit Ablauf von zwei Jahren nach der Abnahme des Werkes. Soweit jedoch Mängel eines beweglichen Werkes, das bestimmungsgemäss in ein unbewegliches Werk integriert worden ist, die Mangelhaftigkeit des Werkes verursacht haben, beträgt die Verjährungsfrist fünf Jahre.
 
-<sup>2</sup> Der Anspruch des Bestellers eines unbeweglichen Bauwerkes wegen allfälliger Mängel des Werkes verjährt jedoch gegen den Unternehmer sowie gegen den Architekten oder Ingenieur, die zum Zwecke der Erstellung Dienste geleistet haben, mit Ablauf von fünf Jahren seit der Abnahme.
+<sup>2</sup> Die Ansprüche des Bestellers eines unbeweglichen Werkes wegen allfälliger Mängel des Werkes verjähren gegen den Unternehmer sowie gegen den Architekten oder den Ingenieur, die zum Zwecke der Erstellung Dienste geleistet haben, mit Ablauf von fünf Jahren seit der Abnahme des Werkes.
+
+<sup>3</sup> Im Übrigen kommen die Regeln für die Verjährung der entsprechenden Ansprüche des Käufers sinngemäss zur Anwendung.
+
+[^art_371-1]: Fassung gemäss Ziff. I des BG vom 16. März 2012 (Verjährungsfristen der Gewährlei stungsansprüche. Verlängerung und Koordination), in Kraft seit 1. Jan. 2013 (AS 2012 5415; BBl 2011 2889 3903).
 
 ##### II. Pflichten <br>des Bestellers
 
@@ -5912,6 +5932,14 @@ Als angenommen gilt ein nicht sofort abgelehnter Auftrag, wenn er sich auf die B
 
 <sup>2</sup> Ist der Beauftragte, ohne dass diese Voraussetzungen zutreffen, zum Nachteil des Auftraggebers von dessen Vorschriften abgewichen, so gilt der Auftrag nur dann als erfüllt, wenn der Beauftragte den daraus erwachsenen Nachteil auf sich nimmt.
 
+###### 1bis. Meldepflicht
+
+###### Art. 397*a*[^art_397a-1]
+
+Wird der Auftraggeber voraussichtlich dauernd urteilsunfähig, so muss der Beauftragte die Erwachsenenschutzbehörde am Wohnsitz des Auftraggebers benachrichtigen, wenn eine solche Meldung zur Interessenwahrung angezeigt erscheint.
+
+[^art_397a-1]: Eingefügt durch Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
 ###### 2. Haftung <br>für getreue <br>Ausführung
 
 ###### a. Im <br>Allgemeinen
@@ -5986,9 +6014,11 @@ Als angenommen gilt ein nicht sofort abgelehnter Auftrag, wenn er sich auf die B
 
 ###### Art. 405
 
-<sup>1</sup> Der Auftrag erlischt, sofern nicht das Gegenteil vereinbart ist oder aus der Natur des Geschäftes gefolgert werden muss, durch den Tod, durch eintretende Handlungsunfähigkeit und durch den Konkurs des Auftraggebers oder des Beauftragten.
+<sup>1</sup> Der Auftrag erlischt, sofern nicht das Gegenteil vereinbart ist oder aus der Natur des Geschäfts hervorgeht, mit dem Verlust der entsprechenden Handlungsfähigkeit, dem Konkurs, dem Tod oder der Verschollenerklärung des Auftraggebers oder des Beauftragten.[^art_405-1]
 
 <sup>2</sup> Falls jedoch das Erlöschen des Auftrages die Interessen des Auftraggebers gefährdet, so ist der Beauftragte, sein Erbe oder sein Vertreter verpflichtet, für die Fortführung des Geschäftes zu sorgen, bis der Auftraggeber, sein Erbe oder sein Vertreter in der Lage ist, es selbst zu tun.
+
+[^art_405-1]: Fassung gemäss Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### II. Wirkung <br>des Erlöschens
 
@@ -7644,13 +7674,15 @@ Kein Gesellschafter darf zu seinem besonderen Vorteile Geschäfte betreiben, dur
 
 - 1. wenn der Zweck, zu welchem sie abgeschlossen wurde, erreicht oder wenn dessen Erreichung unmöglich geworden ist;
 - 2. wenn ein Gesellschafter stirbt und für diesen Fall nicht schon vorher vereinbart worden ist, dass die Gesellschaft mit den Erben fortbestehen soll;
-- 3. wenn der Liquidationsanteil eines Gesellschafters zur Zwangsverwertung gelangt oder ein Gesellschafter in Konkurs fällt oder bevormundet wird;
+- 3. [^art_545-1] wenn der Liquidationsanteil eines Gesellschafters zur Zwangsverwertung gelangt oder ein Gesellschafter in Konkurs fällt oder unter umfassende Beistandschaft gestellt wird;
 - 4. durch gegenseitige Übereinkunft;
 - 5. durch Ablauf der Zeit, auf deren Dauer die Gesellschaft eingegangen worden ist;
 - 6. durch Kündigung von seiten eines Gesellschafters, wenn eine solche im Gesellschaftsvertrage vorbehalten oder wenn die Gesellschaft auf unbestimmte Dauer oder auf Lebenszeit eines Gesellschafters eingegangen worden ist;
 - 7. durch Urteil des Richters im Falle der Auflösung aus einem wichtigen Grund.
 
 <sup>2</sup> Aus wichtigen Gründen kann die Auflösung der Gesellschaft vor Ablauf der Vertragsdauer oder, wenn sie auf unbestimmte Dauer abgeschlossen worden ist, ohne vorherige Aufkündigung verlangt werden.
+
+[^art_545-1]: Fassung gemäss Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ###### 2. Gesellschaft auf unbestimmte Dauer
 
@@ -7708,7 +7740,7 @@ An den Verbindlichkeiten gegenüber Dritten wird durch die Auflösung der Gesell
 
 ## Dritte Abteilung:[^dritte_abteilung_die_handelsgesellschaft-1] <br>Die Handelsgesellschaften und die Genossenschaft
 
-[^dritte_abteilung_die_handelsgesellschaft-1]: Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Siehe die Schl- und Ueb zu den Tit. XXIV–XXXIII am Schluss des OR.
+[^dritte_abteilung_die_handelsgesellschaft-1]: Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Siehe die Schl- und UeB zu den Tit. XXIV–XXXIII am Schluss des OR.
 
 ### Vierundzwanzigster Titel: Die Kollektivgesellschaft
 
@@ -7762,15 +7794,17 @@ In das Handelsregister können nur solche Anordnungen über die Vertretung einge
 
 <sup>2</sup> Soweit keine Vereinbarung getroffen ist, kommen die Vorschriften über die einfache Gesellschaft zur Anwendung, jedoch mit den Abweichungen, die sich aus den nachfolgenden Bestimmungen ergeben.
 
-##### B. Gewinn- und Verlustrechnung
+##### B. Rechnungs-legung
 
 ###### Art. 558
 
-<sup>1</sup> Für jedes Geschäftsjahr sind auf Grund der Gewinn- und Verlustrechnung sowie der Bilanz der Gewinn oder Verlust zu ermitteln und der Anteil jedes Gesellschafters zu berechnen.
+<sup>1</sup> Für jedes Geschäftsjahr sind aufgrund der Jahresrechnung der Gewinn oder Verlust zu ermitteln und der Anteil jedes Gesellschafters zu berechnen.[^art_558-1]
 
 <sup>2</sup> Jedem Gesellschafter dürfen für seinen Kapitalanteil Zinse gemäss Vertrag gutgeschrieben werden, auch wenn durch den Verlust des Geschäftsjahres der Kapitalanteil vermindert ist. Mangels vertraglicher Abrede beträgt der Zinssatz vier vom Hundert.
 
 <sup>3</sup> Ein vertraglich festgesetztes Honorar für die Arbeit eines Gesellschafters wird bei der Ermittlung von Gewinn und Verlust als Gesellschaftsschuld behandelt.
+
+[^art_558-1]: Fassung gemäss Ziff. I 3 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 ##### C. Anspruch auf Gewinn, Zinse und Honorar
 
@@ -7778,9 +7812,12 @@ In das Handelsregister können nur solche Anordnungen über die Vertretung einge
 
 <sup>1</sup> Jeder Gesellschafter hat das Recht, aus der Gesellschaftskasse Gewinn, Zinse und Honorar des abgelaufenen Geschäftsjahres zu entnehmen.
 
-<sup>2</sup> Zinse und Honorare dürfen, soweit dies der Vertrag vorsieht, schon während des Geschäftsjahres, Gewinne dagegen erst nach Feststellung der Bilanz bezogen werden.
+<sup>2</sup> Zinse und Honorare dürfen, soweit dies der Vertrag vorsieht, schon während des Geschäftsjahres, Gewinne dagegen erst nach der Genehmigung des Geschäftsberichts bezogen werden.[^art_559-1]
 
-<sup>3</sup> Soweit ein Gesellschafter Gewinne, Zinse und Honorare nicht bezieht, werden sie nach Feststellung der Bilanz seinem Kapitalanteil zugeschrieben, sofern nicht einer der andern Gesellschafter dagegen Einwendungen erhebt.
+<sup>3</sup> Gewinne, Zinse und Honorare, die ein Gesellschafter nicht bezieht, werden nach der Genehmigung des Geschäftsberichts seinem Kapitalanteil zugeschrieben, sofern kein anderer Gesellschafter dagegen Einwendungen erhebt.[^art_559-2]
+
+[^art_559-1]: Fassung gemäss Ziff. I 3 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^art_559-2]: Fassung gemäss Ziff. I 3 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 ##### D. Verluste
 
@@ -8135,7 +8172,9 @@ Die Geschäftsführung der Gesellschaft wird durch den oder die unbeschränkt ha
 
 <sup>2</sup> Er ist auch nicht befugt, gegen die Vornahme einer Handlung der Geschäftsführung Widerspruch zu erheben, wenn diese Handlung zum gewöhnlichen Geschäftsbetrieb der Gesellschaft gehört.
 
-<sup>3</sup> Er ist berechtigt, eine Abschrift der Gewinn- und Verlustrechnung und der Bilanz zu verlangen und deren Richtigkeit unter Einsichtnahme in die Bücher und Papiere zu prüfen oder durch einen unbeteiligten Sachverständigen prüfen zu lassen; im Streitfalle bezeichnet der Richter den Sachverständigen.
+<sup>3</sup> Er ist berechtigt, eine Abschrift der Erfolgsrechnung und der Bilanz zu verlangen und deren Richtigkeit unter Einsichtnahme in die Geschäftsbücher und Buchungsbelege zu prüfen oder durch einen unabhängigen Sachverständigen prüfen zu lassen; im Streitfall bezeichnet das Gericht den Sachverständigen.[^art_600-1]
+
+[^art_600-1]: Fassung gemäss Ziff. I 3 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 ##### D. Gewinn- <br>und Verlustbeteiligung
 
@@ -8219,7 +8258,9 @@ Ist der Name des Kommanditärs in die Firma der Gesellschaft aufgenommen worden,
 
 <sup>1</sup> Auf Auszahlung von Zinsen und Gewinn hat der Kommanditär nur Anspruch, wenn und soweit die Kommanditsumme durch die Auszahlung nicht vermindert wird.
 
-<sup>2</sup> Der Kommanditär ist jedoch nicht verpflichtet, Zinse und Gewinn zurückzubezahlen, wenn er auf Grund der ordnungsmässigen Bilanz gutgläubig annehmen durfte, diese Bedingung sei erfüllt.
+<sup>2</sup> Der Kommanditär ist verpflichtet, unrechtmässig bezogene Zinsen und Gewinne zurückzubezahlen. Artikel 64 findet Anwendung.[^art_611-1]
+
+[^art_611-1]: Fassung gemäss Ziff. I 3 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 ###### VIII. Eintritt in eine Gesellschaft
 
@@ -8281,7 +8322,9 @@ Im Konkurse des Kommanditärs haben weder die Gesellschaftsgläubiger noch die G
 
 <sup>1</sup> Für die Auflösung und Liquidation der Gesellschaft und für die Verjährung der Forderungen gegen die Gesellschafter gelten die gleichen Bestimmungen wie bei der Kollektivgesellschaft.
 
-<sup>2</sup> Fällt ein Kommanditär in Konkurs oder wird sein Liquidationsanteil gepfändet, so sind die für den Kollektivgesellschafter geltenden Bestimmungen entsprechend anwendbar. Dagegen haben der Tod und die Entmündigung des Kommanditärs die Auflösung der Gesellschaft nicht zur Folge.
+<sup>2</sup> Fällt ein Kommanditär in Konkurs oder wird sein Liquidationsanteil gepfändet, so sind die für den Kollektivgesellschafter geltenden Bestimmungen entsprechend anwendbar. Dagegen haben der Tod und die Errichtung einer umfassenden Beistandschaft für den Kommanditär nicht die Auflösung der Gesellschaft zur Folge.[^art_619-1]
+
+[^art_619-1]: Fassung des zweiten Satzes gemäss Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ### Sechsundzwanzigster Titel:[^sechsundzwanzigster_titel_die_aktiengese-1] Die Aktiengesellschaft
 
@@ -9103,98 +9146,27 @@ Die Statuten können den Partizipanten einen Anspruch auf einen Vertreter im Ver
 
 Die Anteile am Gewinn und am Liquidationsergebnis sind, sofern die Statuten nicht etwas anderes vorsehen, im Verhältnis der auf das Aktienkapital einbezahlten Beträge zu berechnen.
 
-##### B. Geschäftsbericht
-
-###### I. Im <br>Allgemeinen
-
-###### 1. Inhalt
-
 ###### Art. 662[^art_662-1]
 
-<sup>1</sup> Der Verwaltungsrat erstellt für jedes Geschäftsjahr einen Geschäftsbericht, der sich aus der Jahresrechnung, dem Jahresbericht und einer Konzernrechnung zusammensetzt, soweit das Gesetz eine solche verlangt.
-
-<sup>2</sup> Die Jahresrechnung besteht aus der Erfolgsrechnung, der Bilanz und dem Anhang.
-
-[^art_662-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-
-###### 2. Ordnungsmässige <br>Rechnungslegung
+[^art_662-1]: Aufgehoben durch Ziff. I 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), mit Wirkung seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 ###### Art. 662*a*[^art_662a-1]
 
-<sup>1</sup> Die Jahresrechnung wird nach den Grundsätzen der ordnungsmässigen Rechnungslegung so aufgestellt, dass die Vermögens- und Ertragslage der Gesellschaft möglichst zuverlässig beurteilt werden kann. Sie enthält auch die Vorjahreszahlen.
-
-<sup>2</sup> Die ordnungsmässige Rechnungslegung erfolgt insbesondere nach den Grundsätzen der:
-
-- 1. Vollständigkeit der Jahresrechnung;
-- 2. Klarheit und Wesentlichkeit der Angaben;
-- 3. Vorsicht;
-- 4. Fortführung der Unternehmenstätigkeit;
-- 5. Stetigkeit in Darstellung und Bewertung;
-- 6. Unzulässigkeit der Verrechnung von Aktiven und Passiven sowie von Aufwand und Ertrag.
-
-<sup>3</sup> Abweichungen vom Grundsatz der Unternehmensfortführung, von der Stetigkeit der Darstellung und Bewertung und vom Verrechnungsverbot sind in begründeten Fällen zulässig. Sie sind im Anhang darzulegen.
-
-<sup>4</sup> Im Übrigen gelten die Bestimmungen über die kaufmännische Buchführung.
-
-[^art_662a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-
-###### II. Erfolgsrechnung; <br>Mindestgliederung
+[^art_662a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745). Aufgehoben durch Ziff. I 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), mit Wirkung seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 ###### Art. 663[^art_663-1]
 
-<sup>1</sup> Die Erfolgsrechnung weist betriebliche und betriebsfremde sowie ausserordentliche Erträge und Aufwendungen aus.
+[^art_663-1]: Aufgehoben durch Ziff. I 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), mit Wirkung seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
-<sup>2</sup> Unter Ertrag werden der Erlös aus Lieferungen und Leistungen, der Finanzertrag sowie die Gewinne aus Veräusserungen von Anlagevermögen gesondert ausgewiesen.
+###### Art. 663*a* und 663*b*[^art_663a-1]
 
-<sup>3</sup> Unter Aufwand werden Material- und Warenaufwand, Personalaufwand, Finanzaufwand sowie Aufwand für Abschreibungen gesondert ausgewiesen.
+[^art_663a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745). Aufgehoben durch Ziff. I 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), mit Wirkung seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
-<sup>4</sup> Die Erfolgsrechnung zeigt den Jahresgewinn oder den Jahresverlust.
+##### B. Geschäftsbericht
 
-[^art_663-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
+###### I. Zusätzliche Angaben bei Gesellschaften mit kotierten Aktien
 
-###### III. Bilanz; <br>Mindestgliederung
-
-###### Art. 663*a*[^art_663a-1]
-
-<sup>1</sup> Die Bilanz weist das Umlaufvermögen und das Anlagevermögen, das Fremdkapital und das Eigenkapital aus.
-
-<sup>2</sup> Das Umlaufvermögen wird in flüssige Mittel, Forderungen aus Lieferungen und Leistungen, andere Forderungen sowie Vorräte unterteilt, das Anlagevermögen in Finanzanlagen, Sachanlagen und immaterielle Anlagen.
-
-<sup>3</sup> Das Fremdkapital wird in Schulden aus Lieferungen und Leistungen, andere kurzfristige Verbindlichkeiten, langfristige Verbindlichkeiten und Rückstellungen unterteilt, das Eigenkapital in Aktienkapital, gesetzliche und andere Reserven sowie in einen Bilanzgewinn.
-
-<sup>4</sup> Gesondert angegeben werden auch das nicht einbezahlte Aktienkapital, die Gesamtbeträge der Beteiligungen, der Forderungen und der Verbindlichkeiten gegenüber anderen Gesellschaften des Konzerns oder Aktionären, die eine Beteiligung an der Gesellschaft halten, die Rechnungsabgrenzungsposten sowie ein Bilanzverlust.
-
-[^art_663a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-
-###### IV. Anhang <br>1. Im <br>Allgemeinen
-
-###### Art. 663*b*[^art_663b-1]
-
-Der Anhang enthält:
-
-- 1. den Gesamtbetrag der Bürgschaften, Garantieverpflichtungen und Pfandbestellungen zugunsten Dritter;
-- 2. den Gesamtbetrag der zur Sicherung eigener Verpflichtungen verpfändeten oder abgetretenen Aktiven sowie der Aktiven unter Eigentumsvorbehalt;
-- 3. den Gesamtbetrag der nichtbilanzierten Leasingverbindlichkeiten;
-- 4. die Brandversicherungswerte der Sachanlagen;
-- 5. Verbindlichkeiten gegenüber Vorsorgeeinrichtungen;
-- 6. die Beträge, Zinssätze und Fälligkeiten der von der Gesellschaft ausgegebenen Anleihensobligationen;
-- 7. jede Beteiligung, die für die Beurteilung der Vermögens- und Ertragslage der Gesellschaft wesentlich ist;
-- 8. den Gesamtbetrag der aufgelösten Wiederbeschaffungsreserven und der darüber hinausgehenden stillen Reserven, soweit dieser den Gesamtbetrag der neugebildeten derartigen Reserven übersteigt, wenn dadurch das erwirtschaftete Ergebnis wesentlich günstiger dargestellt wird;
-- 9. Angaben über Gegenstand und Betrag von Aufwertungen;
-- 10. Angaben über Erwerb, Veräusserung und Anzahl der von der Gesellschaft gehaltenen eigenen Aktien, einschliesslich ihrer Aktien, die eine andere Gesellschaft hält, an der sie mehrheitlich beteiligt ist; anzugeben sind ebenfalls die Bedingungen, zu denen die Gesellschaft die eigenen Aktien erworben oder veräussert hat;
-- 11. den Betrag der genehmigten und der bedingten Kapitalerhöhung;
-- 12. [^art_663b-2] Angaben über die Durchführung einer Risikobeurteilung;
-- 13. [^art_663b-3] allenfalls die Gründe, die zum vorzeitigen Rücktritt der Revisionsstelle geführt haben;
-- 14. [^art_663b-4] die anderen vom Gesetz vorgeschriebenen Angaben.
-
-[^art_663b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-[^art_663b-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^art_663b-3]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^art_663b-4]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-
-###### 2. Zusätzliche <br>Angaben bei <br>Gesellschaften <br>mit kotierten <br>Aktien
-
-###### a. Vergütungen
+###### 1. Vergütungen
 
 ###### Art. 663*b*bis[^art_663bbis-1]
 
@@ -9234,7 +9206,7 @@ Der Anhang enthält:
 
 [^art_663bbis-1]: Eingefügt durch Ziff. I des BG vom 7. Okt. 2005 (Transparenz betreffend Vergütungen an Mitglieder des Verwaltungsrates und der Geschäftsleitung), in Kraft seit 1. Jan. 2007 (AS 2006 2629; BBl 2004 4471).
 
-###### b. Beteiligungen
+###### 2. Beteiligungen
 
 ###### Art. 663*c*[^art_663c-1]
 
@@ -9248,143 +9220,31 @@ Der Anhang enthält:
 [^art_663c-2]: Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
 [^art_663c-3]: Eingefügt durch Ziff. I des BG vom 7. Okt. 2005 (Transparenz betreffend Vergütungen an Mitglieder des Verwaltungsrates und der Geschäftsleitung), in Kraft seit 1. Jan. 2007 (AS 2006 2629; BBl 2004 4471).
 
-###### V. Jahresbericht
+###### Art. 663*d–*663*h*[^art_663d-1]
 
-###### Art. 663*d*[^art_663d-1]
+[^art_663d-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745). Aufgehoben durch Ziff. I 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), mit Wirkung seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
-<sup>1</sup> Der Jahresbericht stellt den Geschäftsverlauf sowie die wirtschaftliche und finanzielle Lage der Gesellschaft dar.
+###### Art. 664 und 665[^art_664-1]
 
-<sup>2</sup> Er nennt die im Geschäftsjahr eingetretenen Kapitalerhöhungen und gibt die Prüfungsbestätigung wieder.
-
-[^art_663d-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-
-###### VI. Konzernrechnung
-
-###### 1. Pflicht zur Erstellung
-
-###### Art. 663*e*[^art_663e-1]
-
-<sup>1</sup> Fasst die Gesellschaft durch Stimmenmehrheit oder auf andere Weise eine oder mehrere Gesellschaften unter einheitlicher Leitung zusammen (Konzern), so erstellt sie eine konsolidierte Jahresrechnung (Konzernrechnung).
-
-<sup>2</sup> Die Gesellschaft ist von der Pflicht zur Erstellung einer Konzernrechnung befreit, wenn sie zusammen mit ihren Untergesellschaften zwei der nachstehenden Grössen in zwei aufeinander folgenden Geschäftsjahren nicht überschreitet:
-
-- 1. Bilanzsumme von 10 Millionen Franken;
-- 2. Umsatzerlös von 20 Millionen Franken;
-- 3. [^art_663e-2] 200 Vollzeitstellen im Jahresdurchschnitt.
-
-<sup>3</sup> Eine Konzernrechnung ist dennoch zu erstellen wenn:
-
-- 1. [^art_663e-3] die Gesellschaft Beteiligungspapiere an einer Börse kotiert hat;
-- 2. [^art_663e-4] die Gesellschaft Anleihensobligationen ausstehend hat;
-- 3. Aktionäre, die zusammen mindestens 10 Prozent des Aktienkapitals vertreten, es verlangen;
-- 4. dies für eine möglichst zuverlässige Beurteilung der Vermögens und Ertragslage der Gesellschaft notwendig ist.
-
-[^art_663e-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1993 (AS 1992 733; BBl 1983 II 745).
-[^art_663e-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^art_663e-3]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^art_663e-4]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-
-###### 2. Zwischengesellschaften
-
-###### Art. 663*f*[^art_663f-1]
-
-<sup>1</sup> Ist eine Gesellschaft in die Konzernrechnung einer Obergesellschaft einbezogen, die nach schweizerischen oder gleichwertigen ausländischen Vorschriften erstellt und geprüft worden ist, so muss sie keine besondere Konzernrechnung erstellen, wenn sie die Konzernrechnung der Obergesellschaft ihren Aktionären und Gläubigern wie die eigene Jahresrechnung bekanntmacht.
-
-<sup>2</sup> Sie ist jedoch verpflichtet, eine besondere Konzernrechnung zu erstellen, wenn sie ihre Jahresrechnung veröffentlichen muss oder wenn Aktionäre, die zusammen mindestens 10 Prozent des Aktienkapitals vertreten, es verlangen.
-
-[^art_663f-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1993 (AS 1992 733; BBl 1983 II 745).
-
-###### 3. Erstellung
-
-###### Art. 663*g*[^art_663g-1]
-
-<sup>1</sup> Die Konzernrechnung untersteht den Grundsätzen ordnungsmässiger Rechnungslegung.
-
-<sup>2</sup> Im Anhang zur Konzernrechnung nennt die Gesellschaft die Konsolidierungs- und Bewertungsregeln. Weicht sie davon ab, so weist sie im Anhang darauf hin und vermittelt in anderer Weise die für den Einblick in die Vermögens- und Ertragslage des Konzerns nötigen Angaben.
-
-[^art_663g-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1993 (AS 1992 733; BBl 1983 II 745).
-
-###### VII. Schutz und Anpassung
-
-###### Art. 663*h*[^art_663h-1]
-
-<sup>1</sup> In der Jahresrechnung, im Jahresbericht und in der Konzernrechnung kann auf Angaben verzichtet werden, welche der Gesellschaft oder dem Konzern erhebliche Nachteile bringen können. Die Revisionsstelle ist über die Gründe zu unterrichten.
-
-<sup>2</sup> Die Jahresrechnung kann im Rahmen der Grundsätze der ordnungsmässigen Rechnungslegung den Besonderheiten des Unternehmens angepasst werden. Sie hat jedoch den gesetzlich vorgeschriebenen Mindestinhalt aufzuweisen.
-
-[^art_663h-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-
-###### VIII. Bewertung
-
-###### 1. Gründungs-, Kapitalerhöhungs- und Organisationskosten
-
-###### Art. 664[^art_664-1]
-
-Gründungs-, Kapitalerhöhungs- und Organisationskosten, die aus der Errichtung, der Erweiterung oder der Umstellung des Geschäfts entstehen, dürfen bilanziert werden. Sie werden gesondert ausgewiesen und innerhalb von fünf Jahren abgeschrieben.
-
-[^art_664-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-
-###### 2. Anlagevermögen
-
-###### a. Im <br>Allgemeinen
-
-###### Art. 665[^art_665-1]
-
-Das Anlagevermögen darf höchstens zu den Anschaffungs- oder den Herstellungskosten bewertet werden, unter Abzug der notwendigen Abschreibungen.
-
-[^art_665-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-
-###### b. Beteiligungen
+[^art_664-1]: Aufgehoben durch Ziff. I 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), mit Wirkung seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 ###### Art. 665*a*[^art_665a-1]
 
-<sup>1</sup> Zum Anlagevermögen gehören auch Beteiligungen und andere Finanzanlagen.
+[^art_665a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745). Aufgehoben durch Ziff. I 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), mit Wirkung seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
-<sup>2</sup> Beteiligungen sind Anteile am Kapital anderer Unternehmen, die mit der Absicht dauernder Anlage gehalten werden und einen massgeblichen Einfluss vermitteln.
+###### Art. 666 und 667[^art_666-1]
 
-<sup>3</sup> Stimmberechtigte Anteile von mindestens 20 Prozent gelten als Beteiligung.
-
-[^art_665a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-
-###### 3. Vorräte
-
-###### Art. 666[^art_666-1]
-
-<sup>1</sup> Rohmaterialien, teilweise oder ganz fertig gestellte Erzeugnisse sowie Waren dürfen höchstens zu den Anschaffungs- oder den Herstellungskosten bewertet werden.
-
-<sup>2</sup> Sind die Kosten höher als der am Bilanzstichtag allgemein geltende Marktpreis, so ist dieser massgebend.
-
-[^art_666-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-
-###### 4. Wertschriften
-
-###### Art. 667[^art_667-1]
-
-<sup>1</sup> Wertschriften mit Kurswert dürfen höchstens zum Durchschnittskurs des letzten Monats vor dem Bilanzstichtag bewertet werden.
-
-<sup>2</sup> Wertschriften ohne Kurswert dürfen höchstens zu den Anschaffungskosten bewertet werden, unter Abzug der notwendigen Wertberichtigungen.
-
-[^art_667-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
+[^art_666-1]: Aufgehoben durch Ziff. I 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), mit Wirkung seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 ###### Art. 668[^art_668-1]
 
 [^art_668-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
-###### 5. Abschreibungen, Wertberichtigungen und Rückstellungen
-
 ###### Art. 669[^art_669-1]
 
-<sup>1</sup> Abschreibungen, Wertberichtigungen und Rückstellungen müssen vorgenommen werden, soweit sie nach allgemein anerkannten kaufmännischen Grundsätzen notwendig sind. Rückstellungen sind insbesondere zu bilden, um ungewisse Verpflichtungen und drohende Verluste aus schwebenden Geschäften zu decken.
+[^art_669-1]: Aufgehoben durch Ziff. I 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), mit Wirkung seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
-<sup>2</sup> Der Verwaltungsrat darf zu Wiederbeschaffungszwecken zusätzliche Abschreibungen, Wertberichtigungen und Rückstellungen vornehmen und davon absehen, überflüssig gewordene Rückstellungen aufzulösen.
-
-<sup>3</sup> Stille Reserven, die darüber hinausgehen, sind zulässig, soweit die Rücksicht auf das dauernde Gedeihen des Unternehmens oder auf die Ausrichtung einer möglichst gleichmässigen Dividende es unter Berücksichtigung der Interessen der Aktionäre rechtfertigt.
-
-<sup>4</sup> Bildung und Auflösung von Wiederbeschaffungsreserven und darüber hinausgehenden stillen Reserven sind der Revisionsstelle im einzelnen mitzuteilen.
-
-[^art_669-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-
-###### 6. Aufwertung
+###### II. Bewertung. <br>Aufwertung
 
 ###### Art. 670[^art_670-1]
 
@@ -9971,23 +9831,13 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 [^art_697g-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
-##### K. Offenlegung von Jahresrechnung und Konzernrechnung
-
-###### Art. 697*h*[^art_697h-1]
-
-<sup>1</sup> Jahresrechnung und Konzernrechnung sind nach der Abnahme durch die Generalversammlung mit den Revisionsberichten entweder im Schweizerischen Handelsamtsblatt zu veröffentlichen oder jeder Person, die es innerhalb eines Jahres seit Abnahme verlangt, auf deren Kosten in einer Ausfertigung zuzustellen, wenn
-
-- 1. die Gesellschaft Anleihensobligationen ausstehend hat;
-- 2. die Aktien der Gesellschaft an einer Börse kotiert sind.
-
-<sup>2</sup> Die übrigen Aktiengesellschaften müssen den Gläubigern, die ein schutzwürdiges Interesse nachweisen, Einsicht in die Jahresrechnung, die Konzernrechnung und die Revisionsberichte gewähren. …[^art_697h-2]
-
-[^art_697h-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-[^art_697h-2]: Zweiter Satz aufgehoben durch Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-
 #### Dritter Abschnitt: Organisation der Aktiengesellschaft
 
 ##### A. Die Generalversammlung
+
+###### Art. 697*h*[^art_697h-1]
+
+[^art_697h-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745). Aufgehoben durch Ziff. I 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), mit Wirkung seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 ###### I. Befugnisse
 
@@ -9999,12 +9849,13 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 - 1. die Festsetzung und Änderung der Statuten;
 - 2. die Wahl der Mitglieder des Verwaltungsrates und der Revisionsstelle;
-- 3. die Genehmigung des Jahresberichtes und der Konzernrechnung;
+- 3. [^art_698-1] die Genehmigung des Lageberichts und der Konzernrechnung;
 - 4. die Genehmigung der Jahresrechnung sowie die Beschlussfassung über die Verwendung des Bilanzgewinnes, insbesondere die Festsetzung der Dividende und der Tantieme;
 - 5. die Entlastung der Mitglieder des Verwaltungsrates;
-- 6. die Beschlussfassung über die Gegenstände, die der Generalversammlung durch das Gesetz oder die Statuten vorbehalten sind.[^art_698-1]
+- 6. die Beschlussfassung über die Gegenstände, die der Generalversammlung durch das Gesetz oder die Statuten vorbehalten sind.[^art_698-2]
 
-[^art_698-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
+[^art_698-1]: Fassung gemäss Ziff. I 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^art_698-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
 ###### II. Einberufung und Traktandierung
 
@@ -11560,11 +11411,13 @@ Für Vorzugsstammanteile sind die Vorschriften des Aktienrechts über Vorzugsakt
 
 Für die Rückerstattung von Leistungen der Gesellschaft an Gesellschafter, Geschäftsführer sowie diesen nahe stehende Personen sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
-#### H. Geschäftsbericht, <br>Reserven und Offenlegung
+#### H. Reserven
 
-##### Art. 801
+##### Art. 801[^art_801-1]
 
-Für den Geschäftsbericht, für die Reserven sowie für die Offenlegung der Jahresrechnung und der Konzernrechnung sind die Vorschriften des Aktienrechts entsprechend anwendbar.
+Für die Reserven sind die Vorschriften des Aktienrechts entsprechend anwendbar.
+
+[^art_801-1]: Fassung gemäss Ziff. I 3 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 #### J. Zustellung <br>des Geschäftsberichts
 
@@ -11613,7 +11466,7 @@ Für den Geschäftsbericht, für die Reserven sowie für die Offenlegung der Jah
 - 1. die Änderung der Statuten;
 - 2. die Bestellung und die Abberufung von Geschäftsführern;
 - 3. die Bestellung und die Abberufung der Mitglieder der Revisionsstelle und des Konzernrechnungsprüfers;
-- 4. die Genehmigung des Jahresberichtes und der Konzernrechnung;
+- 4. [^art_804-1] die Genehmigung des Lageberichts und der Konzernrechnung;
 - 5. die Genehmigung der Jahresrechnung sowie die Beschlussfassung über die Verwendung des Bilanzgewinnes, insbesondere die Festsetzung der Dividende und der Tantieme;
 - 6. die Festsetzung der Entschädigung der Geschäftsführer;
 - 7. die Entlastung der Geschäftsführer;
@@ -11630,6 +11483,8 @@ Für den Geschäftsbericht, für die Reserven sowie für die Offenlegung der Jah
 - 18. die Beschlussfassung über die Gegenstände, die das Gesetz oder die Statuten der Gesellschafterversammlung vorbehalten oder die ihr die Geschäftsführer vorlegen.
 
 <sup>3</sup> Die Gesellschafterversammlung ernennt die Direktoren, die Prokuristen sowie die Handlungsbevollmächtigten. Die Statuten können diese Befugnis auch den Geschäftsführern einräumen.
+
+[^art_804-1]: Fassung gemäss Ziff. I 3 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 ##### II. Einberufung und Durchführung
 
@@ -12246,9 +12101,11 @@ Die Rechte, die den Genossenschaftern in den Angelegenheiten der Genossenschaft,
 
 ###### Art. 856
 
-<sup>1</sup> Spätestens zehn Tage vor der Generalversammlung oder der Urabstimmung, die über die Abnahme der Betriebsrechnung und der Bilanz zu entscheiden hat, sind die Betriebsrechnung und die Bilanz mit dem Revisionsbericht zur Einsicht der Genossenschafter am Sitz der Genossenschaft aufzulegen.
+<sup>1</sup> Spätestens zehn Tage vor der Generalversammlung oder der Urabstimmung, die über die Genehmigung des Lageberichts, der Konzernrechnung und der Jahresrechnung zu entscheiden hat, sind diese mit dem Revisionsbericht zur Einsicht der Genossenschafter am Sitz der Genossenschaft aufzulegen.[^art_856-1]
 
 <sup>2</sup> Die Statuten können bestimmen, dass jeder Genossenschafter berechtigt ist, auf Kosten der Genossenschaft eine Abschrift der Betriebsrechnung und der Bilanz zu verlangen.
+
+[^art_856-1]: Fassung gemäss Ziff. I 3 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 ###### 2. Auskunfterteilung
 
@@ -12266,13 +12123,11 @@ Die Rechte, die den Genossenschaftern in den Angelegenheiten der Genossenschaft,
 
 ###### III. Allfällige Rechte auf den Reinertrag
 
-###### 1. Feststellung des Reinertrages
+###### 1. …
 
-###### Art. 858
+###### Art. 858[^art_858-1]
 
-<sup>1</sup> Die Berechnung des Reinertrages erfolgt auf Grund der Jahresbilanz, die nach den Vorschriften über die kaufmännische Buchführung zu erstellen ist.
-
-<sup>2</sup> Kreditgenossenschaften und konzessionierte Versicherungsgenossenschaften stehen unter den für die Aktiengesellschaft geltenden Bilanzvorschriften.
+[^art_858-1]: Aufgehoben durch Ziff. I 3 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), mit Wirkung seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 ###### 2. Verteilungsgrundsätze
 
@@ -12495,11 +12350,12 @@ Bestimmungen der Statuten, welche die Haftung auf bestimmte Zeit oder auf besond
 
 - 1. die Festsetzung und Änderung der Statuten;
 - 2. [^art_879-1] Wahl der Verwaltung und der Revisionsstelle;
-- 3. die Abnahme der Betriebsrechnung und der Bilanz und gegebenenfalls die Beschlussfassung über die Verteilung des Reinertrages;
+- 3. [^art_879-2] die Genehmigung des Lageberichts und der Konzernrechnung;
 - 4. die Entlastung der Verwaltung;
 - 5. die Beschlussfassung über die Gegenstände, die der Generalversammlung durch das Gesetz oder die Statuten vorbehalten sind.
 
 [^art_879-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^art_879-2]: Fassung gemäss Ziff. I 3 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
 ###### II. Urabstimmung
 
@@ -12968,9 +12824,11 @@ Der Eintritt in einen Genossenschaftsverband darf für die Mitglieder der eintre
 
 <sup>1</sup> Die Handelsregisterführer und die ihnen unmittelbar vorgesetzten Aufsichtsbehörden sind persönlich für allen Schaden haftbar, den sie selbst oder die von ihnen ernannten Angestellten durch ihr Verschulden verursachen.
 
-<sup>2</sup> Für die Haftbarkeit der Aufsichtsbehörden sind die Vorschriften massgebend, die über die Verantwortlichkeit der vormundschaftlichen Behörden aufgestellt sind.
+<sup>2</sup> …[^art_928-1]
 
 <sup>3</sup> Wird der Schaden durch die haftbaren Beamten nicht gedeckt, so hat der Kanton den Ausfall zu tragen.
+
+[^art_928-1]: Aufgehoben durch Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), mit Wirkung seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ##### III. Verordnung
 
@@ -13308,74 +13166,486 @@ Der Registerführer ist von Amtes wegen verpflichtet, die Beteiligten zur Beobac
 
 <sup>2</sup> Wer durch den unbefugten Gebrauch einer Firma beeinträchtigt wird, kann auf Unterlassung der weitern Führung der Firma und bei Verschulden auf Schadenersatz klagen.
 
-### Zweiunddreissigster Titel: <br>Die kaufmännische Buchführung
+### Zweiunddreissigster Titel:[^zweiunddreissigster_titel_kaufmännische_-1] <br>Kaufmännische Buchführung und Rechnungslegung
 
-#### A. Pflicht zur <br>Führung und <br>Aufbewahrung <br>der Geschäftsbücher
+[^zweiunddreissigster_titel_kaufmännische_-1]: Fassung gemäss Ziff. I 2 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589). Siehe auch die UeB dieser Änd. am Schluss des Textes.
 
-##### Art. 957[^art_957-1]
+#### Erster Abschnitt: Allgemeine Bestimmungen
 
-<sup>1</sup> Wer verpflichtet ist, seine Firma in das Handelsregister eintragen zu lassen, ist gehalten, diejenigen Bücher ordnungsgemäss zu führen und aufzubewahren, die nach Art und Umfang seines Geschäftes nötig sind, um die Vermögenslage des Geschäftes und die mit dem Geschäftsbetriebe zusammenhängenden Schuld- und Forderungsverhältnisse sowie die Ergebnisse der einzelnen Geschäftsjahre festzustellen.
+##### A. Pflicht zur Buchführung und Rechnungslegung
 
-<sup>2</sup> Die Bücher, die Buchungsbelege und die Geschäftskorrespondenz können schriftlich, elektronisch oder in vergleichbarer Weise geführt und aufbewahrt werden, soweit dadurch die Übereinstimmung mit den zu Grunde liegenden Geschäftsvorfällen gewährleistet ist.
+###### Art. 957
 
-<sup>3</sup> Betriebsrechnung und Bilanz sind schriftlich und unterzeichnet aufzubewahren. Die übrigen Geschäftsbücher, die Buchungsbelege und die Geschäftskorrespondenz können auch elektronisch oder in vergleichbarer Weise aufbewahrt werden, wenn sie jederzeit lesbar gemacht werden können.
+<sup>1</sup> Der Pflicht zur Buchführung und Rechnungslegung gemäss den nachfolgenden Bestimmungen unterliegen:
 
-<sup>4</sup> …[^art_957-2]
+- 1. Einzelunternehmen und Personengesellschaften, die einen Umsatzerlös von mindestens 500 000 Franken im letzten Geschäftsjahr erzielt haben;
+- 2. juristische Personen.
 
-<sup>5</sup> Der Bundesrat kann die Voraussetzungen näher umschreiben.
+<sup>2</sup> Lediglich über die Einnahmen und Ausgaben sowie über die Vermögenslage müssen Buch führen:
 
-[^art_957-1]: Fassung gemäss Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Juni 2002 (AS 2002 949; BBl 1999 5149).
-[^art_957-2]: Aufgehoben durch Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+- 1. Einzelunternehmen und Personengesellschaften mit weniger als 500 000 Franken Umsatzerlös im letzten Geschäftsjahr;
+- 2. diejenigen Vereine und Stiftungen, die nicht verpflichtet sind, sich ins Handelsregister eintragen zu lassen;
+- 3. Stiftungen, die nach Artikel 83*b* Absatz 2 ZGB[^art_957-1] von der Pflicht zur Bezeichnung einer Revisionsstelle befreit sind.
 
-#### B. Bilanzvorschriften
+<sup>3</sup> Für die Unternehmen nach Absatz 2 gelten die Grundsätze ordnungsmässiger Buchführung sinngemäss.
 
-##### I. Bilanzpflicht
+[^art_957-1]: SR 210
+
+##### B. Buchführung
+
+###### Art. 957*a*
+
+<sup>1</sup> Die Buchführung bildet die Grundlage der Rechnungslegung. Sie erfasst diejenigen Geschäftsvorfälle und Sachverhalte, die für die Darstellung der Vermögens-, Finanzierungs- und Ertragslage des Unternehmens (wirtschaftliche Lage) notwendig sind.
+
+<sup>2</sup> Sie folgt den Grundsätzen ordnungsmässiger Buchführung. Namentlich sind zu beachten:
+
+- 1. die vollständige, wahrheitsgetreue und systematische Erfassung der Geschäftsvorfälle und Sachverhalte;
+- 2. der Belegnachweis für die einzelnen Buchungsvorgänge;
+- 3. die Klarheit;
+- 4. die Zweckmässigkeit mit Blick auf die Art und Grösse des Unternehmens;
+- 5. die Nachprüfbarkeit.
+
+<sup>3</sup> Als Buchungsbeleg gelten alle schriftlichen Aufzeichnungen auf Papier oder in elektronischer oder vergleichbarer Form, die notwendig sind, um den einer Buchung zugrunde liegenden Geschäftsvorfall oder Sachverhalt nachvollziehen zu können.
+
+<sup>4</sup> Die Buchführung erfolgt in der Landeswährung oder in der für die Geschäftstätigkeit wesentlichen Währung.
+
+<sup>5</sup> Sie erfolgt in einer der Landessprachen oder in Englisch. Sie kann schriftlich, elektronisch oder in vergleichbarer Weise geführt werden.
+
+##### C. Rechnungslegung
+
+###### I. Zweck und Bestandteile
 
 ###### Art. 958
 
-<sup>1</sup> Wer zur Führung von Geschäftsbüchern verpflichtet ist, hat bei Eröffnung des Geschäftsbetriebes ein Inventar und eine Bilanz und auf Schluss eines jeden Geschäftsjahres ein Inventar, eine Betriebsrechnung und eine Bilanz aufzustellen.
+<sup>1</sup> Die Rechnungslegung soll die wirtschaftliche Lage des Unternehmens so darstellen, dass sich Dritte ein zuverlässiges Urteil bilden können.
 
-<sup>2</sup> Inventar, Betriebsrechnung und Bilanz sind innerhalb einer dem ordnungsmässigen Geschäftsgang entsprechenden Frist abzuschliessen.
+<sup>2</sup> Die Rechnungslegung erfolgt im Geschäftsbericht. Dieser enthält die Jahresrechnung (Einzelabschluss), die sich aus der Bilanz, der Erfolgsrechnung und dem Anhang zusammensetzt. Die Vorschriften für grössere Unternehmen und Konzerne bleiben vorbehalten.
 
-##### II. Bilanzgrundsätze
+<sup>3</sup> Der Geschäftsbericht muss innerhalb von sechs Monaten nach Ablauf des Geschäftsjahres erstellt und dem zuständigen Organ oder den zuständigen Personen zur Genehmigung vorgelegt werden. Er ist vom Vorsitzenden des obersten Leitungs- oder Verwaltungsorgans und der innerhalb des Unternehmens für die Rechnungslegung zuständigen Person zu unterzeichnen.
 
-###### 1. Bilanzwahrheit und -klarheit
+###### II. Grundlagen der Rechnungslegung
+
+###### 1. Annahme der Fortführung
+
+###### Art. 958*a*
+
+<sup>1</sup> Die Rechnungslegung beruht auf der Annahme, dass das Unternehmen auf absehbare Zeit fortgeführt wird.
+
+<sup>2</sup> Ist die Einstellung der Tätigkeit oder von Teilen davon in den nächsten zwölf Monaten ab Bilanzstichtag beabsichtigt oder voraussichtlich nicht abwendbar, so sind der Rechnungslegung für die betreffenden Unternehmensteile Veräusserungswerte zugrunde zu legen. Für die mit der Einstellung verbundenen Aufwendungen sind Rückstellungen zu bilden.
+
+<sup>3</sup> Abweichungen von der Annahme der Fortführung sind im Anhang zu vermerken; ihr Einfluss auf die wirtschaftliche Lage ist darzulegen.
+
+###### 2. Zeitliche und sachliche Abgrenzung
+
+###### Art. 958*b*
+
+<sup>1</sup> Aufwände und Erträge müssen voneinander in zeitlicher und sachlicher Hinsicht abgegrenzt werden.
+
+<sup>2</sup> Sofern die Nettoerlöse aus Lieferungen und Leistungen oder die Finanzerträge 100 000 Franken nicht überschreiten, kann auf die zeitliche Abgrenzung verzichtet und stattdessen auf Ausgaben und Einnahmen abgestellt werden.
+
+###### III. Grundsätze ordnungsmässiger Rechnungslegung
+
+###### Art. 958*c*
+
+<sup>1</sup> Für die Rechnungslegung sind insbesondere die folgenden Grundsätze massgebend:
+
+- 1. Sie muss klar und verständlich sein.
+- 2. Sie muss vollständig sein.
+- 3. Sie muss verlässlich sein.
+- 4. Sie muss das Wesentliche enthalten.
+- 5. Sie muss vorsichtig sein.
+- 6. Es sind bei der Darstellung und der Bewertung stets die gleichen Massstäbe zu verwenden.
+- 7. Aktiven und Passiven sowie Aufwand und Ertrag dürfen nicht miteinander verrechnet werden.
+
+<sup>2</sup> Der Bestand der einzelnen Positionen in der Bilanz und im Anhang ist durch ein Inventar oder auf andere Art nachzuweisen.
+
+<sup>3</sup> Die Rechnungslegung ist unter Wahrung des gesetzlichen Mindestinhalts den Besonderheiten des Unternehmens und der Branche anzupassen.
+
+###### IV. Darstellung, Währung und Sprache
+
+###### Art. 958*d*
+
+<sup>1</sup> Die Bilanz und die Erfolgsrechnung können in Konto- oder in Staffelform dargestellt werden. Positionen, die keinen oder nur einen unwesentlichen Wert aufweisen, brauchen nicht separat aufgeführt zu werden.
+
+<sup>2</sup> In der Jahresrechnung sind neben den Zahlen für das Geschäftsjahr die entsprechenden Werte des Vorjahres anzugeben.
+
+<sup>3</sup> Die Rechnungslegung erfolgt in der Landeswährung oder in der für die Geschäftstätigkeit wesentlichen Währung. Wird nicht die Landeswährung verwendet, so müssen die Werte zusätzlich in der Landeswährung angegeben werden. Die verwendeten Umrechnungskurse sind im Anhang offenzulegen und gegebenenfalls zu erläutern.
+
+<sup>4</sup> Die Rechnungslegung erfolgt in einer der Landessprachen oder in Englisch.
+
+##### D. Offenlegung und Einsichtnahme
+
+###### Art. 958*e*
+
+<sup>1</sup> Jahresrechnung und Konzernrechnung sind nach der Genehmigung durch das zuständige Organ mit den Revisionsberichten entweder im Schweizerischen Handelsamtsblatt zu veröffentlichen oder jeder Person, die es innerhalb eines Jahres nach der Genehmigung verlangt, auf deren Kosten in einer Ausfertigung zuzustellen, wenn das Unternehmen:
+
+- 1. Anleihensobligationen ausstehend hat; oder
+- 2. Beteiligungspapiere an einer Börse kotiert hat.
+
+<sup>2</sup> Die übrigen Unternehmen müssen den Gläubigern, die ein schutzwürdiges Interesse nachweisen, Einsicht in den Geschäftsbericht und in die Revisionsberichte gewähren. Im Streitfall entscheidet das Gericht.
+
+##### E. Führung und Aufbewahrung der Geschäftsbücher
+
+###### Art. 958*f*
+
+<sup>1</sup> Die Geschäftsbücher und die Buchungsbelege sowie der Geschäftsbericht und der Revisionsbericht sind während zehn Jahren aufzubewahren. Die Aufbewahrungsfrist beginnt mit dem Ablauf des Geschäftsjahres.
+
+<sup>2</sup> Der Geschäftsbericht und der Revisionsbericht sind schriftlich und unterzeichnet aufzubewahren.
+
+<sup>3</sup> Die Geschäftsbücher und die Buchungsbelege können auf Papier, elektronisch oder in vergleichbarer Weise aufbewahrt werden, soweit dadurch die Übereinstimmung mit den zugrunde liegenden Geschäftsvorfällen und Sachverhalten gewährleistet ist und wenn sie jederzeit wieder lesbar gemacht werden können.
+
+<sup>4</sup> Der Bundesrat erlässt die Vorschriften über die zu führenden Geschäftsbücher, die Grundsätze zu deren Führung und Aufbewahrung sowie über die verwendbaren Informationsträger.
+
+#### Zweiter Abschnitt: Jahresrechnung
+
+##### A. Bilanz
+
+###### I. Zweck der Bilanz, Bilanzierungspflicht und Bilanzierungsfähigkeit
 
 ###### Art. 959
 
-Betriebsrechnung und Jahresbilanz sind nach allgemein anerkannten kaufmännischen Grundsätzen vollständig, klar und übersichtlich aufzustellen, damit die Beteiligten einen möglichst sicheren Einblick in die wirtschaftliche Lage des Geschäftes erhalten.
+<sup>1</sup> Die Bilanz stellt die Vermögens- und Finanzierungslage des Unternehmens am Bilanzstichtag dar. Sie gliedert sich in Aktiven und Passiven.
 
-###### 2. Wertansätze
+<sup>2</sup> Als Aktiven müssen Vermögenswerte bilanziert werden, wenn aufgrund vergangener Ereignisse über sie verfügt werden kann, ein Mittelzufluss wahrscheinlich ist und ihr Wert verlässlich geschätzt werden kann. Andere Vermögenswerte dürfen nicht bilanziert werden.
+
+<sup>3</sup> Als Umlaufvermögen müssen die flüssigen Mittel bilanziert werden sowie andere Aktiven, die voraussichtlich innerhalb eines Jahres ab Bilanzstichtag oder innerhalb des normalen Geschäftszyklus zu flüssigen Mitteln werden oder anderweitig realisiert werden. Als Anlagevermögen müssen alle übrigen Aktiven bilanziert werden.
+
+<sup>4</sup> Als Passiven müssen das Fremd- und das Eigenkapital bilanziert werden.
+
+<sup>5</sup> Verbindlichkeiten müssen als Fremdkapital bilanziert werden, wenn sie durch vergangene Ereignisse bewirkt wurden, ein Mittelabfluss wahrscheinlich ist und ihre Höhe verlässlich geschätzt werden kann.
+
+<sup>6</sup> Als kurzfristig müssen die Verbindlichkeiten bilanziert werden, die voraussichtlich innerhalb eines Jahres ab Bilanzstichtag oder innerhalb des normalen Geschäftszyklus zur Zahlung fällig werden. Als langfristig müssen alle übrigen Verbindlichkeiten bilanziert werden.
+
+<sup>7</sup> Das Eigenkapital ist der Rechtsform entsprechend auszuweisen und zu gliedern.
+
+###### II. Mindestgliederung
+
+###### Art. 959*a*
+
+<sup>1</sup> Unter den Aktiven müssen ihrem Liquiditätsgrad entsprechend mindestens folgende Positionen einzeln und in der vorgegebenen Reihenfolge ausgewiesen werden:
+
+- 1. Umlaufvermögen:
+  - a. flüssige Mittel und kurzfristig gehaltene Aktiven mit Börsenkurs,
+  - b. Forderungen aus Lieferungen und Leistungen,
+  - c. übrige kurzfristige Forderungen,
+  - d. Vorräte und nicht fakturierte Dienstleistungen,
+  - e. aktive Rechnungsabgrenzungen;
+- 2. Anlagevermögen:
+  - a. Finanzanlagen,
+  - b. Beteiligungen,
+  - c. Sachanlagen,
+  - d. immaterielle Werte,
+  - e. nicht einbezahltes Grund-, Gesellschafter- oder Stiftungskapital.
+
+<sup>2</sup> Unter den Passiven müssen ihrer Fälligkeit entsprechend mindestens folgende Positionen einzeln und in der vorgegebenen Reihenfolge ausgewiesen werden:
+
+- 1. kurzfristiges Fremdkapital:
+  - a. Verbindlichkeiten aus Lieferungen und Leistungen,
+  - b. kurzfristige verzinsliche Verbindlichkeiten,
+  - c. übrige kurzfristige Verbindlichkeiten,
+  - d. passive Rechnungsabgrenzungen;
+- 2. langfristiges Fremdkapital:
+  - a. langfristige verzinsliche Verbindlichkeiten,
+  - b. übrige langfristige Verbindlichkeiten,
+  - c. Rückstellungen sowie vom Gesetz vorgesehene ähnliche Positionen;
+- 3. Eigenkapital:
+  - a. Grund-, Gesellschafter- oder Stiftungskapital, gegebenenfalls gesondert nach Beteiligungskategorien,
+  - b. gesetzliche Kapitalreserve,
+  - c. gesetzliche Gewinnreserve,
+  - d. freiwillige Gewinnreserven oder kumulierte Verluste als Minusposten,
+  - e. eigene Kapitalanteile als Minusposten.
+
+<sup>3</sup> Weitere Positionen müssen in der Bilanz oder im Anhang einzeln ausgewiesen werden, sofern dies für die Beurteilung der Vermögens- oder Finanzierungslage durch Dritte wesentlich oder aufgrund der Tätigkeit des Unternehmens üblich ist.
+
+<sup>4</sup> Forderungen und Verbindlichkeiten gegenüber direkt oder indirekt Beteiligten und Organen sowie gegenüber Unternehmen, an denen direkt oder indirekt eine Beteiligung besteht, müssen jeweils gesondert in der Bilanz oder im Anhang ausgewiesen werden.
+
+##### B. Erfolgsrechnung; Mindestgliederung
+
+###### Art. 959*b*
+
+<sup>1</sup> Die Erfolgsrechnung stellt die Ertragslage des Unternehmens während des Geschäftsjahres dar. Sie kann als Produktionserfolgsrechnung oder als Absatzerfolgsrechnung dargestellt werden.
+
+<sup>2</sup> In der Produktionserfolgsrechnung (Gesamtkostenverfahren) müssen mindestens folgende Positionen je einzeln und in der vorgegebenen Reihenfolge ausgewiesen werden:
+
+- 1. Nettoerlöse aus Lieferungen und Leistungen;
+- 2. Bestandesänderungen an unfertigen und fertigen Erzeugnissen sowie an nicht fakturierten Dienstleistungen;
+- 3. Materialaufwand;
+- 4. Personalaufwand;
+- 5. übriger betrieblicher Aufwand;
+- 6. Abschreibungen und Wertberichtigungen auf Positionen des Anlagevermögens;
+- 7. Finanzaufwand und Finanzertrag;
+- 8. betriebsfremder Aufwand und betriebsfremder Ertrag;
+- 9. ausserordentlicher, einmaliger oder periodenfremder Aufwand und Ertrag;
+- 10. direkte Steuern;
+- 11. Jahresgewinn oder Jahresverlust.
+
+<sup>3</sup> In der Absatzerfolgsrechnung (Umsatzkostenverfahren) müssen mindestens folgende Positionen je einzeln und in der vorgegebenen Reihenfolge ausgewiesen werden:
+
+- 1. Nettoerlöse aus Lieferungen und Leistungen;
+- 2. Anschaffungs- oder Herstellungskosten der verkauften Produkte und Leistungen;
+- 3. Verwaltungsaufwand und Vertriebsaufwand;
+- 4. Finanzaufwand und Finanzertrag;
+- 5. betriebsfremder Aufwand und betriebsfremder Ertrag;
+- 6. ausserordentlicher, einmaliger oder periodenfremder Aufwand und Ertrag;
+- 7. direkte Steuern;
+- 8. Jahresgewinn oder Jahresverlust.
+
+<sup>4</sup> Bei der Absatzerfolgsrechnung müssen im Anhang zudem der Personalaufwand sowie in einer Position Abschreibungen und Wertberichtigungen auf Positionen des Anlagevermögens ausgewiesen werden.
+
+<sup>5</sup> Weitere Positionen müssen in der Erfolgsrechnung oder im Anhang einzeln ausgewiesen werden, sofern dies für die Beurteilung der Ertragslage durch Dritte wesentlich oder aufgrund der Tätigkeit des Unternehmens üblich ist.
+
+##### C. Anhang
+
+###### Art. 959*c*
+
+<sup>1</sup> Der Anhang der Jahresrechnung ergänzt und erläutert die anderen Bestandteile der Jahresrechnung. Er enthält:
+
+- 1. Angaben über die in der Jahresrechnung angewandten Grundsätze, soweit diese nicht vom Gesetz vorgeschrieben sind;
+- 2. Angaben, Aufschlüsselungen und Erläuterungen zu Positionen der Bilanz und der Erfolgsrechnung;
+- 3. den Gesamtbetrag der aufgelösten Wiederbeschaffungsreserven und der darüber hinausgehenden stillen Reserven, soweit dieser den Gesamtbetrag der neugebildeten derartigen Reserven übersteigt, wenn dadurch das erwirtschaftete Ergebnis wesentlich günstiger dargestellt wird;
+- 4. weitere vom Gesetz verlangte Angaben.
+
+<sup>2</sup> Der Anhang muss weiter folgende Angaben enthalten, sofern diese nicht bereits aus der Bilanz oder der Erfolgsrechnung ersichtlich sind:
+
+- 1. Firma oder Name sowie Rechtsform und Sitz des Unternehmens;
+- 2. eine Erklärung darüber, ob die Anzahl Vollzeitstellen im Jahresdurchschnitt nicht über 10, über 50 beziehungsweise über 250 liegt;
+- 3. Firma, Rechtsform und Sitz der Unternehmen, an denen direkte oder wesentliche indirekte Beteiligungen bestehen, unter Angabe des Kapital- und des Stimmenanteils;
+- 4. Anzahl eigener Anteile, die das Unternehmen selbst und die Unternehmen, an denen es beteiligt ist, halten;
+- 5. Erwerb und Veräusserung eigener Anteile und die Bedingungen, zu denen sie erworben oder veräussert wurden;
+- 6. der Restbetrag der Verbindlichkeiten aus kaufvertragsähnlichen Leasinggeschäften und anderen Leasingverpflichtungen, sofern diese nicht innert zwölf Monaten ab Bilanzstichtag auslaufen oder gekündigt werden können;
+- 7. Verbindlichkeiten gegenüber Vorsorgeeinrichtungen;
+- 8. der Gesamtbetrag der für Verbindlichkeiten Dritter bestellten Sicherheiten;
+- 9. je der Gesamtbetrag der zur Sicherung eigener Verbindlichkeiten verwendeten Aktiven sowie der Aktiven unter Eigentumsvorbehalt;
+- 10. rechtliche oder tatsächliche Verpflichtungen, bei denen ein Mittelabfluss entweder als unwahrscheinlich erscheint oder in der Höhe nicht verlässlich geschätzt werden kann (Eventualverbindlichkeit);
+- 11. Anzahl und Wert von Beteiligungsrechten oder Optionen auf solche Rechte für alle Leitungs- und Verwaltungsorgane sowie für die Mitarbeitenden;
+- 12. Erläuterungen zu ausserordentlichen, einmaligen oder periodenfremden Positionen der Erfolgsrechnung;
+- 13. wesentliche Ereignisse nach dem Bilanzstichtag;
+- 14. bei einem vorzeitigen Rücktritt der Revisionsstelle: die Gründe, die dazu geführt haben.
+
+<sup>3</sup> Einzelunternehmen und Personengesellschaften können auf die Erstellung des Anhangs verzichten, wenn sie nicht zur Rechnungslegung nach den Vorschriften für grössere Unternehmen verpflichtet sind. Werden in den Vorschriften zur Mindestgliederung von Bilanz und Erfolgsrechnung zusätzliche Angaben gefordert und wird auf die Erstellung eines Anhangs verzichtet, so sind diese Angaben direkt in der Bilanz oder in der Erfolgsrechnung auszuweisen.
+
+<sup>4</sup> Unternehmen, die Anleihensobligationen ausstehend haben, müssen Angaben zu deren Beträgen, Zinssätzen, Fälligkeiten und zu den weiteren Konditionen machen.
+
+##### D. Bewertung
+
+###### I. Grundsätze
 
 ###### Art. 960
 
-<sup>1</sup> Inventar, Betriebsrechnung und Bilanz sind in Landeswährung aufzustellen.
+<sup>1</sup> Aktiven und Verbindlichkeiten werden in der Regel einzeln bewertet, sofern sie wesentlich sind und aufgrund ihrer Gleichartigkeit für die Bewertung nicht üblicherweise als Gruppe zusammengefasst werden.
 
-<sup>2</sup> Bei ihrer Errichtung sind alle Aktiven höchstens nach dem Werte anzusetzen, der ihnen im Zeitpunkt, auf welchen die Bilanz errichtet wird, für das Geschäft zukommt.
+<sup>2</sup> Die Bewertung muss vorsichtig erfolgen, darf aber die zuverlässige Beurteilung der wirtschaftlichen Lage des Unternehmens nicht verhindern.
 
-<sup>3</sup> Vorbehalten bleiben die abweichenden Bilanzvorschriften, die für Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter Haftung sowie Versicherungs- und Kreditgenossenschaften aufgestellt sind.
+<sup>3</sup> Bestehen konkrete Anzeichen für eine Überbewertung von Aktiven oder für zu geringe Rückstellungen, so sind die Werte zu überprüfen und gegebenenfalls anzupassen.
 
-##### III. Unterzeichnung
+###### II. Aktiven
 
-###### Art. 961[^art_961-1]
+###### 1. Im Allgemeinen
 
-Betriebsrechnung und Bilanz sind vom Firmeninhaber, gegebenenfalls von sämtlichen persönlich haftenden Gesellschaftern und, wenn es sich um eine Aktiengesellschaft, Kommanditaktiengesellschaft, Gesellschaft mit beschränkter Haftung oder Genossenschaft handelt, von den mit der Geschäftsführung betrauten Personen zu unterzeichnen.
+###### Art. 960*a*
 
-[^art_961-1]: Fassung gemäss Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Juni 2002 (AS 2002 949; BBl 1999 5149).
+<sup>1</sup> Bei ihrer Ersterfassung müssen die Aktiven höchstens zu den Anschaffungs- oder Herstellungskosten bewertet werden.
 
-#### C. Dauer der <br>Aufbewahrungspflicht
+<sup>2</sup> In der Folgebewertung dürfen Aktiven nicht höher bewertet werden als zu den Anschaffungs- oder Herstellungskosten. Vorbehalten bleiben Bestimmungen für einzelne Arten von Aktiven.
 
-##### Art. 962[^art_962-1]
+<sup>3</sup> Der nutzungs- und altersbedingte Wertverlust muss durch Abschreibungen, anderweitige Wertverluste müssen durch Wertberichtigungen berücksichtigt werden. Abschreibungen und Wertberichtigungen müssen nach den allgemein anerkannten kaufmännischen Grundsätzen vorgenommen werden. Sie sind direkt oder indirekt bei den betreffenden Aktiven zulasten der Erfolgsrechnung abzusetzen und dürfen nicht unter den Passiven ausgewiesen werden.
 
-<sup>1</sup> Die Geschäftsbücher, die Buchungsbelege und die Geschäftskorrespondenz sind während zehn Jahren aufzubewahren.
+<sup>4</sup> Zu Wiederbeschaffungszwecken sowie zur Sicherung des dauernden Gedeihens des Unternehmens dürfen zusätzliche Abschreibungen und Wertberichtigungen vorgenommen werden. Zu den gleichen Zwecken kann davon abgesehen werden, nicht mehr begründete Abschreibungen und Wertberichtigungen aufzulösen.
 
-<sup>2</sup> Die Aufbewahrungsfrist beginnt mit dem Ablauf des Geschäftsjahres, in dem die letzten Eintragungen vorgenommen wurden, die Buchungsbelege entstanden sind und die Geschäftskorrespondenz ein- oder ausgegangen ist.
+###### 2. Aktiven mit beobachtbaren Marktpreisen
 
-[^art_962-1]: Fassung gemäss Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Juni 2002 (AS 2002 949; BBl 1999 5149).
+###### Art. 960*b*
 
-##### Art. 963[^art_963-1]
+<sup>1</sup> In der Folgebewertung dürfen Aktiven mit Börsenkurs oder einem anderen beobachtbaren Marktpreis in einem aktiven Markt zum Kurs oder Marktpreis am Bilanzstichtag bewertet werden, auch wenn dieser über dem Nennwert oder dem Anschaffungswert liegt. Wer von diesem Recht Gebrauch macht, muss alle Aktiven der entsprechenden Positionen der Bilanz, die einen beobachtbaren Marktpreis aufweisen, zum Kurs oder Marktpreis am Bilanzstichtag bewerten. Im Anhang muss auf diese Bewertung hingewiesen werden. Der Gesamtwert der entsprechenden Aktiven muss für Wertschriften und übrige Aktiven mit beobachtbarem Marktpreis je gesondert offengelegt werden.
 
-[^art_963-1]: Aufgehoben durch Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+<sup>2</sup> Werden Aktiven zum Börsenkurs oder zum Marktpreis am Bilanzstichtag bewertet, so darf eine Wertberichtigung zulasten der Erfolgsrechnung gebildet werden, um Schwankungen im Kursverlauf Rechnung zu tragen. Solche Wertberichtigungen sind jedoch nicht zulässig, wenn dadurch sowohl der Anschaffungswert als auch der allenfalls tiefere Kurswert unterschritten würden. Der Betrag der Schwankungsreserven ist insgesamt in der Bilanz oder im Anhang gesondert auszuweisen.
+
+###### 3. Vorräte und nicht fakturierte Dienstleistungen
+
+###### Art. 960*c*
+
+<sup>1</sup> Liegt in der Folgebewertung von Vorräten und nicht fakturierten Dienstleistungen der Veräusserungswert unter Berücksichtigung noch anfallender Kosten am Bilanzstichtag unter den Anschaffungs- oder Herstellungskosten, so muss dieser Wert eingesetzt werden.
+
+<sup>2</sup> Als Vorräte gelten Rohmaterial, Erzeugnisse in Arbeit, fertige Erzeugnisse und Handelswaren.
+
+###### 4. Anlage-vermögen
+
+###### Art. 960*d*
+
+<sup>1</sup> Als Anlagevermögen gelten Werte, die in der Absicht langfristiger Nutzung oder langfristigen Haltens erworben werden.
+
+<sup>2</sup> Als langfristig gilt ein Zeitraum von mehr als zwölf Monaten.
+
+<sup>3</sup> Als Beteiligungen gelten Anteile am Kapital eines anderen Unternehmens, die langfristig gehalten werden und einen massgeblichen Einfluss vermitteln. Dieser wird vermutet, wenn die Anteile mindestens 20 Prozent der Stimmrechte gewähren.
+
+###### III. Verbindlichkeiten
+
+###### Art. 960*e*
+
+<sup>1</sup> Verbindlichkeiten müssen zum Nennwert eingesetzt werden.
+
+<sup>2</sup> Lassen vergangene Ereignisse einen Mittelabfluss in künftigen Geschäftsjahren erwarten, so müssen die voraussichtlich erforderlichen Rückstellungen zulasten der Erfolgsrechnung gebildet werden.
+
+<sup>3</sup> Rückstellungen dürfen zudem insbesondere gebildet werden für:
+
+- 1. regelmässig anfallende Aufwendungen aus Garantieverpflichtungen;
+- 2. Sanierungen von Sachanlagen;
+- 3. Restrukturierungen;
+- 4. die Sicherung des dauernden Gedeihens des Unternehmens.
+
+<sup>4</sup> Nicht mehr begründete Rückstellungen müssen nicht aufgelöst werden.
+
+#### Dritter Abschnitt: <br>Rechnungslegung für grössere Unternehmen
+
+##### A. Zusätzliche Anforderungen an den <br>Geschäftsbericht
+
+###### Art. 961
+
+Unternehmen, die von Gesetzes wegen zu einer ordentlichen Revision verpflichtet sind, müssen:
+
+- 1. zusätzliche Angaben im Anhang der Jahresrechnung machen;
+- 2. als Teil der Jahresrechnung eine Geldflussrechnung erstellen;
+- 3. einen Lagebericht verfassen.
+
+##### B. Zusätzliche Angaben im Anhang zur Jahresrechnung
+
+###### Art. 961*a*
+
+Im Anhang der Jahresrechnung müssen zusätzlich Angaben gemacht werden:
+
+- 1. zu den langfristigen verzinslichen Verbindlichkeiten, aufgeteilt nach Fälligkeit innerhalb von einem bis fünf Jahren und nach fünf Jahren;
+- 2. zum Honorar der Revisionsstelle je gesondert für Revisionsdienstleistungen und andere Dienstleistungen.
+
+##### C. Geldflussrechnung
+
+###### Art. 961*b*
+
+Die Geldflussrechnung stellt die Veränderung der flüssigen Mittel aus der Geschäftstätigkeit, der Investitionstätigkeit und der Finanzierungstätigkeit je gesondert dar.
+
+##### D. Lagebericht
+
+###### Art. 961*c*
+
+<sup>1</sup> Der Lagebericht stellt den Geschäftsverlauf und die wirtschaftliche Lage des Unternehmens sowie gegebenenfalls des Konzerns am Ende des Geschäftsjahres unter Gesichtspunkten dar, die in der Jahresrechnung nicht zum Ausdruck kommen.
+
+<sup>2</sup> Der Lagebericht muss namentlich Aufschluss geben über:
+
+- 1. die Anzahl Vollzeitstellen im Jahresdurchschnitt;
+- 2. die Durchführung einer Risikobeurteilung;
+- 3. die Bestellungs- und Auftragslage;
+- 4. die Forschungs- und Entwicklungstätigkeit;
+- 5. aussergewöhnliche Ereignisse;
+- 6. die Zukunftsaussichten.
+
+<sup>3</sup> Der Lagebericht darf der Darstellung der wirtschaftlichen Lage in der Jahresrechnung nicht widersprechen.
+
+##### E. Erleichterung infolge Konzernrechnung
+
+###### Art. 961*d*
+
+<sup>1</sup> Auf die zusätzlichen Angaben im Anhang zur Jahresrechnung, die Geldflussrechnung und den Lagebericht kann verzichtet werden, wenn das Unternehmen selbst oder eine juristische Person, die das Unternehmen kontrolliert, eine Konzernrechnung nach einem anerkannten Standard zur Rechnungslegung erstellt.
+
+<sup>2</sup> Es können eine Rechnungslegung nach den Vorschriften dieses Abschnitts verlangen:
+
+- 1. Gesellschafter, die mindestens 10 Prozent des Grundkapitals vertreten;
+- 2. 10 Prozent der Genossenschafter oder 20 Prozent der Vereinsmitglieder;
+- 3. jeder Gesellschafter oder jedes Mitglied, das einer persönlichen Haftung oder einer Nachschusspflicht unterliegt.
+
+#### Vierter Abschnitt: <br>Abschluss nach anerkanntem Standard zur Rechnungslegung
+
+##### A. Im Allgemeinen
+
+###### Art. 962
+
+<sup>1</sup> Es müssen zusätzlich zur Jahresrechnung nach diesem Titel einen Abschluss nach einem anerkannten Standard zur Rechnungslegung erstellen:
+
+- 1. Gesellschaften, deren Beteiligungspapiere an einer Börse kotiert sind, wenn die Börse dies verlangt;
+- 2. Genossenschaften mit mindestens 2000 Genossenschaftern;
+- 3. Stiftungen, die von Gesetzes wegen zu einer ordentlichen Revision verpflichtet sind.
+
+<sup>2</sup> Es können zudem einen Abschluss nach einem anerkannten Standard verlangen:
+
+- 1. Gesellschafter, die mindestens 20 Prozent des Grundkapitals vertreten;
+- 2. 10 Prozent der Genossenschafter oder 20 Prozent der Vereinsmitglieder;
+- 3. Gesellschafter oder Mitglieder, die einer persönlichen Haftung oder einer Nachschusspflicht unterliegen.
+
+<sup>3</sup> Die Pflicht zur Erstellung eines Abschlusses nach einem anerkannten Standard entfällt, wenn eine Konzernrechnung nach einem anerkannten Standard erstellt wird.
+
+<sup>4</sup> Das oberste Leitungs- oder Verwaltungsorgan ist für die Wahl des anerkannten Standards zuständig, sofern die Statuten, der Gesellschaftsvertrag oder die Stiftungsurkunde keine anderslautenden Vorgaben enthalten oder das oberste Organ den anerkannten Standard nicht festlegt.
+
+##### B. Anerkannte Standards zur Rechnungslegung
+
+###### Art. 962*a*
+
+<sup>1</sup> Wird ein Abschluss nach einem anerkannten Standard zur Rechnungslegung erstellt, so muss dieser im Abschluss angegeben werden.
+
+<sup>2</sup> Der gewählte anerkannte Standard muss in seiner Gesamtheit und für den ganzen Abschluss übernommen werden.
+
+<sup>3</sup> Die Einhaltung des anerkannten Standards muss durch einen zugelassenen Revisionsexperten geprüft werden. Es ist eine ordentliche Revision des Abschlusses durchzuführen.
+
+<sup>4</sup> Der Abschluss nach einem anerkannten Standard muss dem obersten Organ anlässlich der Genehmigung der Jahresrechnung vorgelegt werden, bedarf aber keiner Genehmigung.
+
+<sup>5</sup> Der Bundesrat bezeichnet die anerkannten Standards. Er kann die Voraussetzungen festlegen, die für die Wahl eines Standards oder den Wechsel von einem Standard zum andern erfüllt sein müssen.
+
+#### Fünfter Abschnitt: Konzernrechnung
+
+##### A. Pflicht zur Erstellung
+
+###### Art. 963
+
+<sup>1</sup> Kontrolliert eine rechnungslegungspflichtige juristische Person ein oder mehrere rechnungslegungspflichtige Unternehmen, so muss sie im Geschäftsbericht für die Gesamtheit der kontrollierten Unternehmen eine konsolidierte Jahresrechnung (Konzernrechnung) erstellen.
+
+<sup>2</sup> Eine juristische Person kontrolliert ein anderes Unternehmen, wenn sie:
+
+- 1. direkt oder indirekt über die Mehrheit der Stimmen im obersten Organ verfügt;
+- 2. direkt oder indirekt über das Recht verfügt, die Mehrheit der Mitglieder des obersten Leitungs- oder Verwaltungsorgans zu bestellen oder abzuberufen; oder
+- 3. aufgrund der Statuten, der Stiftungsurkunde, eines Vertrags oder vergleichbarer Instrumente einen beherrschenden Einfluss ausüben kann.
+
+<sup>3</sup> Ein nach Artikel 963*b* anerkannter Standard kann den Kreis der zu konsolidierenden Unternehmen definieren.
+
+<sup>4</sup> Vereine, Stiftungen und Genossenschaften können die Pflicht zur Erstellung einer Konzernrechnung an ein kontrolliertes Unternehmen übertragen, wenn das betreffende kontrollierte Unternehmen durch Stimmenmehrheit oder auf andere Weise sämtliche weiteren Unternehmen unter einheitlicher Leitung zusammenfasst und nachweist, dass es die Beherrschung tatsächlich ausübt.
+
+##### B. Befreiung <br>von der Pflicht zur Erstellung
+
+###### Art. 963*a*
+
+<sup>1</sup> Eine juristische Person ist von der Pflicht zur Erstellung einer Konzernrechnung befreit, wenn sie:
+
+- 1. zusammen mit den kontrollierten Unternehmen zwei der nachstehenden Grössen in zwei aufeinander folgenden Geschäftsjahren nicht überschreitet:
+  - a. Bilanzsumme von 20 Millionen Franken,
+  - b. Umsatzerlös von 40 Millionen Franken,
+  - c. 250 Vollzeitstellen im Jahresdurchschnitt;
+- 2. von einem Unternehmen kontrolliert wird, dessen Konzernrechnung nach schweizerischen oder gleichwertigen ausländischen Vorschriften erstellt und ordentlich geprüft worden ist; oder
+- 3. die Pflicht zur Erstellung einer Konzernrechnung an ein kontrolliertes Unternehmen nach Artikel 963 Absatz 4 übertragen hat.
+
+<sup>2</sup> Eine Konzernrechnung ist dennoch zu erstellen, wenn:
+
+- 1. dies für eine möglichst zuverlässige Beurteilung der wirtschaftlichen Lage notwendig ist;
+- 2. Gesellschafter, die mindestens 20 Prozent des Grundkapitals vertreten oder 10 Prozent der Genossenschafter oder 10 Prozent der Vereinsmitglieder dies verlangen;
+- 3. ein Gesellschafter oder ein Vereinsmitglied, der oder das einer persönlichen Haftung oder einer Nachschusspflicht unterliegt, dies verlangt; oder
+- 4. die Stiftungsaufsichtsbehörde dies verlangt.
+
+<sup>3</sup> Verzichtet eine juristische Person gemäss Absatz 1 Ziffer 2 auf die Erstellung der Konzernrechnung für den Unterkonzern, so muss sie die Konzernrechnung des Oberkonzerns nach den Vorschriften für die eigene Jahresrechnung bekannt machen.
+
+##### C. Anerkannte Standards <br>zur Rechnungslegung
+
+###### Art. 963*b*
+
+<sup>1</sup> Die Konzernrechnung folgender Unternehmen muss nach einem anerkannten Standard zur Rechnungslegung erstellt werden:
+
+- 1. Gesellschaften, deren Beteiligungspapiere an einer Börse kotiert sind, wenn die Börse dies verlangt;
+- 2. Genossenschaften mit mindestens 2000 Genossenschaftern;
+- 3. Stiftungen, die von Gesetzes wegen zu einer ordentlichen Revision verpflichtet sind.
+
+<sup>2</sup> Artikel 962*a* Absätze 1–3 und 5 ist sinngemäss anwendbar.
+
+<sup>3</sup> Die Konzernrechnung von übrigen Unternehmen untersteht den Grundsätzen ordnungsmässiger Rechnungslegung. Im Anhang zur Konzernrechnung nennt das Unternehmen die Bewertungsregeln. Weicht es davon ab, so weist es im Anhang darauf hin und vermittelt in anderer Weise die für den Einblick in die Vermögens-, Finanzierungs- und Ertragslage des Konzerns nötigen Angaben.
+
+<sup>4</sup> Eine Konzernrechnung ist dennoch nach einem anerkannten Standard zur Rechnungslegung zu erstellen, wenn:
+
+- 1. Gesellschafter, die mindestens 20 Prozent des Grundkapitals vertreten oder 10 Prozent der Genossenschafter oder 20 Prozent der Vereinsmitglieder dies verlangen;
+- 2. ein Gesellschafter oder ein Vereinsmitglied, der oder das einer persönlichen Haftung oder einer Nachschusspflicht unterliegt, dies verlangt; oder
+- 3. die Stiftungsaufsichtsbehörde dies verlangt.
 
 ## Fünfte Abteilung:[^fünfte_abteilung_die_wertpapiere-1] Die Wertpapiere
 
@@ -13641,7 +13911,7 @@ Bei Banknoten und andern in grösserer Anzahl ausgegebenen, auf Sicht zahlbaren 
 
 ###### Art. 989[^art_989-1]
 
-Vorbehalten bleiben die besonderen Bestimmungen über den Schuldbrief, der auf den Inhaber lautet.
+Vorbehalten bleiben die besondern Bestimmungen über den Schuldbrief, der auf den Inhaber lauten.
 
 [^art_989-1]: Fassung gemäss Ziff. II 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 
@@ -14547,7 +14817,7 @@ Erachtet der Richter die Darstellung des Gesuchstellers über den frühern Besit
 
 <sup>2</sup> Die Sicherheit haftet dem gutgläubigen Erwerber des Wechsels. Sie wird frei, wenn der Wechsel kraftlos erklärt wird oder die Ansprüche aus ihm sonst erlöschen.
 
-##### XIV. Allgemeine Vorschriften
+XIV. Allgemeine Vorschriften
 
 ###### 1. Fristbestimmungen
 
@@ -15756,15 +16026,41 @@ Die Ausschliesslichkeit von Firmen, die vor dem Inkrafttreten dieses Gesetzes im
 
 Die Bestimmung dieser Änderung gilt vom ersten Geschäftsjahr an, das mit dem Inkrafttreten dieser Änderung oder danach beginnt.
 
+##### Übergangsbestimmungen der Änderung <br>vom 23. Dezember 2011[^übergangsbestimmungen_der_änderung_vom_2-1]
+
+[^übergangsbestimmungen_der_änderung_vom_2-1]: AS 2012 6679; BBl 2008 1589
+
+###### A. Allgemeine Regel
+
+###### Art. 1
+
+<sup>1</sup> Die Bestimmungen des Schlusstitels des Zivilgesetzbuches[^art_1-2] gelten für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
+
+<sup>2</sup> Die Bestimmungen der Gesetzesänderung vom 23. Dezember 2011 werden mit ihrem Inkrafttreten auf bestehende Unternehmen anwendbar.
+
+[^art_1-2]: SR 210
+
+###### B. Kaufmännische Buchführung und Rechnungslegung
+
+###### Art. 2
+
+<sup>1</sup> Die Vorschriften des 32. Titels finden erstmals Anwendung für das Geschäftsjahr, das zwei Jahre nach Inkrafttreten dieser Gesetzesänderung beginnt.
+
+<sup>2</sup> Für die Anwendung der Bestimmungen zur Rechnungslegung von grösseren Unternehmen sind die Bilanzsumme, der Umsatzerlös und die Vollzeitstellen im Jahresdurchschnitt in den zwei vor dem Inkrafttreten dieser Gesetzesänderung vorangegangenen Geschäftsjahren massgebend.
+
+<sup>3</sup> Die Bestimmungen zur Konzernrechnung finden erstmals Anwendung auf das Geschäftsjahr, das drei Jahre nach Inkrafttreten dieser Gesetzesänderung beginnt. Für die Befreiung von der Pflicht zur Erstellung einer Konzernrechnung sind die zwei vorangehenden Geschäftsjahre massgebend.
+
+<sup>4</sup> Bei erstmaliger Anwendung der Vorschriften zur Rechnungslegung kann auf die Nennung der Zahlen der Vorjahre verzichtet werden. Bei der zweiten Anwendung müssen nur die Zahlen des Vorjahres angegeben werden. Werden Zahlen der vorgängigen Geschäftsjahre genannt, so kann auf die Stetigkeit der Darstellung und die Gliederung verzichtet werden. Im Anhang ist auf diesen Umstand hinzuweisen.
+
 ##### Schlussbestimmungen zum VIII. Titel <br>und zum VIIIbis. Titel[^schlussbestimmungen_zum_viii_titel_und_z-1]
 
 [^schlussbestimmungen_zum_viii_titel_und_z-1]: Eingefügt durch Ziff. II des BG vom 15. Dez. 1989, in Kraft seit 1. Juli 1990 (AS 1990 802; BBl 1985 I 1389).
 
 ###### Art. 1
 
-Der Bundesbeschluss vom 30. Juni 1972[^art_1-2] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
+Der Bundesbeschluss vom 30. Juni 1972[^art_1-3] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
 
-[^art_1-2]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
+[^art_1-3]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
 
 ###### Art. 2–4
 
@@ -15792,9 +16088,9 @@ Der Bundesbeschluss vom 30. Juni 1972[^art_1-2] über Massnahmen gegen Missbräu
 
 ###### Art. 1
 
-…[^art_1-3]
+…[^art_1-4]
 
-[^art_1-3]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
+[^art_1-4]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
 
 ###### Änderung <br>des ZGB
 
@@ -15935,9 +16231,9 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 ###### Art. 1
 
-Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-4] finden auch Anwendung auf dieses Gesetz.
+Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-5] finden auch Anwendung auf dieses Gesetz.
 
-[^art_1-4]: SR 210
+[^art_1-5]: SR 210
 
 ###### B. Anpassung <br>alter Gesellschaften an das neue Recht
 
@@ -16104,9 +16400,9 @@ Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zi
 
 ###### Art. 1
 
-Der Schlusstitel des Zivilgesetzbuches[^art_1-5] gilt für dieses Gesetz.
+Der Schlusstitel des Zivilgesetzbuches[^art_1-6] gilt für dieses Gesetz.
 
-[^art_1-5]: SR 210
+[^art_1-6]: SR 210
 
 ###### B. Anpassung an das neue Recht
 

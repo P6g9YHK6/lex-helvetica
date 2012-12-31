@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20121001/fr"
-version_date: "2012-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20130101/fr"
+version_date: "2013-01-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er octobre 2012)
+du 30 mars 1911 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -365,17 +365,19 @@ Les règles concernant l’erreur s’appliquent par analogie, lorsque la volont
 
 <sup>3</sup> Lorsque le représenté a fait connaître, soit en termes exprès, soit par ses actes, les pouvoirs qu’il a conférés, il ne peut en opposer aux tiers de bonne foi la révocation totale ou partielle que s’il a fait connaître également cette révocation.
 
-[^art_34-1]: Nouvelle teneur selon le ch. II art. 1 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. du tit. X à la fin du code.
+[^art_34-1]: Nouvelle teneur selon le ch. II art. 1 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972. Voir aussi les disp. fin. et trans. du tit. X à la fin du texte.
 
 ###### b. Effets du <br>décès, de <br>l’incapacité, etc.
 
 ###### Art. 35
 
-<sup>1</sup> Les pouvoirs découlant d’un acte juridique s’éteignent par la mort, la déclaration d’absence, la perte de l’exercice des droits civils et la faillite du représenté ou du représentant, à moins que le contraire n’ait été convenu ou ne résulte de la nature de l’affaire.
+<sup>1</sup> Les pouvoirs découlant d’un acte juridique s’éteignent par la perte de l’exercice des droits civils, par la faillite, par la mort ou par la déclaration d’absence, soit du représenté, soit du représentant, à moins que le contraire n’ait été ordonné ou ne résulte de la nature de l’affaire.[^art_35-1]
 
 <sup>2</sup> Il en est de même lorsqu’une personne morale cesse d’exister, ou lorsqu’une société inscrite au registre du commerce est dissoute.
 
 <sup>3</sup> Les droits personnels des parties l’une envers l’autre demeurent réservés.
+
+[^art_35-1]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ###### c. Restitution du titre constatant les pouvoirs
 
@@ -585,7 +587,7 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 ###### Art. 48[^art_48-1]
 
-[^art_48-1]: Abrogé par l’art. 21 al. 1 de la LF du 30 sept. 1943 sur la concurrence déloyale, avec effet au 1er mars 1945 (RS 2 945)
+[^art_48-1]: Abrogé par l’art. 21 al. 1 de la LF du 30 sept. 1943 sur la concurrence déloyale, avec effet au 1er mars 1945 (RS 2 945).
 
 ###### 3. Atteinte à la personnalité
 
@@ -652,7 +654,7 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 <sup>2</sup> L’employeur a son recours contre la personne qui a causé le préjudice, en tant qu’elle est responsable du dommage.
 
-[^art_55-1]: Nouvelle teneur selon le ch. II art. 1 ch. 2 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. du tit. X à la fin du code.
+[^art_55-1]: Nouvelle teneur selon le ch. II art. 1 ch. 2 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972. Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
 
 ##### D. Responsabilité du détenteur d’animaux
 
@@ -1106,7 +1108,7 @@ Le débiteur est autorisé à consigner ou à se départir du contrat, comme dan
 
 <sup>3</sup> Si le créancier est au service du débiteur, ou si la responsabilité résulte de l’exercice d’une industrie concédée par l’autorité, le débiteur ne peut s’exonérer conventionnellement que de la responsabilité découlant d’une faute légère.
 
-[^art_101-1]: Nouvelle teneur selon le ch. II art. 1 ch. 3 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. du tit. X à la fin du code.
+[^art_101-1]: Nouvelle teneur selon le ch. II art. 1 ch. 3 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972. Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
 
 ##### B. Demeure du débiteur
 
@@ -1363,7 +1365,7 @@ Se prescrivent par cinq ans:
 - 2. les actions pour fournitures de vivres, pension alimentaire et dépenses d’auberge;
 - 3. [^art_128-1] les actions des artisans, pour leur travail; des marchands en détail, pour leurs fournitures; des médecins et autres gens de l’art, pour leurs soins; des avocats, procureurs, agents de droit et notaires, pour leurs services professionnels; ainsi que celles des travailleurs, pour leurs services.
 
-[^art_128-1]: Nouvelle teneur selon le ch. II art. 1 ch. 4 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. du tit. X à la fin du code.
+[^art_128-1]: Nouvelle teneur selon le ch. II art. 1 ch. 4 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
 
 ###### 3. Délais <br>péremptoires
 
@@ -1410,10 +1412,10 @@ La prescription de la créance principale entraîne celle des intérêts et autr
 <sup>1</sup> La prescription ne court point et, si elle avait commencé à courir, elle est suspendue:
 
 - 1. [^art_134-1] à l’égard des créances des enfants contre leurs père et mère, tant que dure l’autorité parentale;
-- 2. à l’égard des créances du pupille contre son tuteur ou contre les autorités de tutelle, pendant la tutelle;
+- 2. [^art_134-2] à l’égard des créances de la personne incapable de discernement contre le mandataire pour cause d’inaptitude pendant la durée de validité du mandat;
 - 3. à l’égard des créances des époux l’un contre l’autre, pendant le mariage;
-- 3bis. [^art_134-2] A l’égard des créances des partenaires enregistrés l’un contre l’autre, pendant le partenariat;
-- 4. [^art_134-3] à l’égard des créances des travailleurs contre l’employeur, lorsqu’ils vivent dans son ménage, pendant la durée des rapports de travail;
+- 3bis. [^art_134-3] A l’égard des créances des partenaires enregistrés l’un contre l’autre, pendant le partenariat;
+- 4. [^art_134-4] à l’égard des créances des travailleurs contre l’employeur, lorsqu’ils vivent dans son ménage, pendant la durée des rapports de travail;
 - 5. tant que le débiteur est usufruitier de la créance;
 - 6. tant qu’il est impossible de faire valoir la créance devant un tribunal suisse.
 
@@ -1422,8 +1424,9 @@ La prescription de la créance principale entraîne celle des intérêts et autr
 <sup>3</sup> Sont réservées les dispositions spéciales de la loi sur la poursuite et la faillite.
 
 [^art_134-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-[^art_134-2]: Introduit par le ch. 11 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^art_134-3]: Nouvelle teneur selon le ch. II art. 1 ch. 5 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. du tit. X à la fin du code.
+[^art_134-2]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_134-3]: Introduit par le ch. 11 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_134-4]: Nouvelle teneur selon le ch. II art. 1 ch. 5 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
 
 ##### IV. Interruption
 
@@ -1650,7 +1653,7 @@ Lorsque la condition stipulée a pour objet de provoquer soit un acte, soit une 
 
 ###### Art. 159[^art_159-1]
 
-[^art_159-1]: Abrogé par le ch. II art. 6 ch. 1 de la LF du 25 juin 1971, avec effet au 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. du tit. X à la fin du code.
+[^art_159-1]: Abrogé par le ch. II art. 6 ch. 1 de la LF du 25 juin 1971, avec effet au 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
 
 ##### C. Clause pénale
 
@@ -2155,18 +2158,26 @@ Le vendeur qui a induit l’acheteur en erreur intentionnellement ne peut se pr�
 
 ###### 9. Prescription
 
-###### Art. 210
+###### Art. 210[^art_210-1]
 
-<sup>1</sup> Toute action en garantie pour les défauts de la chose se prescrit par un an dès la livraison faite à l’acheteur, même si ce dernier n’a découvert les défauts que plus tard; sauf le cas dans lequel le vendeur aurait promis sa garantie pour un délai plus long.
+<sup>1</sup> Toute action en garantie pour les défauts de la chose se prescrit par deux ans à compter de la livraison faite à l’acheteur, même si ce dernier n’a découvert les défauts que plus tard; sauf dans le cas où le vendeur aurait promis sa garantie pour un délai plus long.
 
-<sup>1bis</sup> Pour les biens culturels au sens de l’art. 2, al. 1, de la loi du 20 juin 2003 sur le transfert des biens culturels[^art_210-1], l’action se prescrit par un an à compter du moment où l’acheteur a découvert les défauts; elle se prescrit dans tous les cas par 30 ans à compter de la conclusion du contrat*.*[^art_210-2]
+<sup>2</sup> L’action se prescrit par cinq ans si les défauts de la chose intégrée dans un ouvrage immobilier conformément à l’usage auquel elle est normalement destinée sont à l’origine des défauts de l’ouvrage.
 
-<sup>2</sup> Les exceptions dérivant des défauts de la chose subsistent, lorsque l’avis prévu par la loi a été donné au vendeur dans l’année à compter de la livraison.
+<sup>3</sup> Pour les biens culturels au sens de l’art. 2, al. 1, de la loi du 20 juin 2003 sur le transfert des biens culturels[^art_210-2], l’action se prescrit par un an à compter du moment où l’acheteur a découvert les défauts; elle se prescrit dans tous les cas par 30 ans à compter de la conclusion du contrat.
 
-<sup>3</sup> Le vendeur ne peut invoquer la prescription d’un an, s’il est prouvé qu’il a induit l’acheteur en erreur intentionnellement.
+<sup>4</sup> Toute clause prévoyant une réduction du délai de prescription est nulle si les conditions suivantes sont remplies:
 
-[^art_210-1]: RS 444.1
-[^art_210-2]: Introduit par l’art. 32 ch. 2 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RO 2005 1869; FF 2002 505).
+- a. la clause prévoit un délai de prescription inférieur à deux ans ou, en cas de vente de choses d’occasion, inférieur à un an;
+- b. la chose est destinée à l’usage personnel ou familial de l’acheteur;
+- c. le vendeur agit dans le cadre d’une activité professionnelle ou commerciale.
+
+<sup>5</sup> Les exceptions dérivant des défauts de la chose subsistent lorsque l’avis prévu par la loi a été donné au vendeur dans le délai de prescription.
+
+<sup>6</sup> Le vendeur ne peut invoquer la prescription s’il est prouvé qu’il a induit l’acheteur en erreur intentionnellement. Cette dernière disposition ne s’applique pas au délai de 30 ans prévu à l’al. 3.
+
+[^art_210-1]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012 (Prescription de la garantie pour défauts. Prolongation et coordination), en vigueur depuis le 1er janv. 2013 (RO 2012 5415; FF 2011 2699 3655).
+[^art_210-2]: RS 444.1
 
 ##### C. Obligations de l’acheteur
 
@@ -2372,7 +2383,7 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 ###### Art. 226*e*[^art_226e-1]
 
-[^art_226e-1]: Introduit par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogé par le ch. I de la LF du 14 déc. 1990, avec effet au 1er juil. 1991 (RO 1991 974; FF 1989 III 1189, 1990 I 108).
+[^art_226e-1]: Introduit par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogé par le ch. I de la LF du 14 déc. 1990, avec effet au 1er juillet 1991 (RO 1991 974; FF 1989 III 1189, 1990 I 108).
 
 ###### Art. 226*f* à 226*k*[^art_226f-1]
 
@@ -2380,11 +2391,11 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 ###### Art. 226*l*[^art_226l-1]
 
-[^art_226l-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537). Abrogé par le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_226l-1]: Introduit par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogé par le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2000 (RO 2000 2355; FF 1999 2591).
 
 ###### Art. 226*m*[^art_226m-1]
 
-[^art_226m-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537). Abrogé par le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, avec effet au 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
+[^art_226m-1]: Introduit par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogé par le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, avec effet au 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
 
 ###### Art. 227[^art_227-1]
 
@@ -2509,7 +2520,7 @@ Lorsque le contrat est conclu pour plus d’une année ou pour une durée indét
 
 Les art. 227*a* à 227*h* ne sont pas applicables lorsque l’acheteur est inscrit au registre du commerce comme entreprise individuelle ou comme personne autorisée à signer pour une entreprise individuelle ou une société commerciale ou lorsque la vente se rapporte à des objets qui, par leur nature, sont destinés surtout à une entreprise artisanale ou industrielle ou à un usage professionnel.
 
-[^art_227i-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537). Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_227i-1]: Introduit par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 
 ###### 6. Application de la loi fédérale sur le crédit à la consommation
 
@@ -2633,9 +2644,12 @@ Le copermutant qui est évincé de la chose par lui reçue ou qui l’a rendue e
 
 <sup>1</sup> Toute personne ayant l’exercice des droits civils peut disposer de ses biens par donation, sauf les restrictions dérivant du régime matrimonial ou du droit des successions.
 
-<sup>2</sup> Les biens d’un incapable ne peuvent être donnés que sous réserve de la responsabilité de ses représentants légaux et en observant les règles prescrites en matière de tutelle.
+<sup>2</sup> Les biens d’un incapable ne peuvent être donnés que s’il s’agit de présents d’usage. La responsabilité du représentant légal est réservée.[^art_240-1]
 
-<sup>3</sup> Une donation peut être annulée à la demande de l’autorité tutélaire, lorsque le donateur est interdit pour cause de prodigalité et que la procédure d’interdiction a été commencée contre lui dans l’année qui a suivi la donation.
+<sup>3</sup> *…*[^art_240-2]
+
+[^art_240-1]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_240-2]: Abrogé par le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), avec effet au 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ##### II. De recevoir
 
@@ -2753,7 +2767,7 @@ Sauf disposition contraire, la donation qui a pour objet des prestations périod
 
 ### Titre huitième:[^titre_huitième_du_bail_à_loyer-1] Du bail à loyer
 
-[^titre_huitième_du_bail_à_loyer-1]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 1989, en vigueur depuis le 1er juil. 1990 (RO 1990 802; FF 1985 I 1369). Voir aussi les disp. fin. des tit. VIII et VIIIbis art. 5, à la fin du code.
+[^titre_huitième_du_bail_à_loyer-1]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 1989, en vigueur depuis le 1er juil. 1990 (RO 1990 802; FF 1985 I 1369). Voir aussi les disp. fin. des tit. VIII et VIIIbis art. 5, à la fin du texte.
 
 #### Chapitre premier: Dispositions générales
 
@@ -3530,7 +3544,7 @@ A défaut d’un jugement ou d’un accord contraires, le locataire peut résili
 
 ### Titre huitièmebis:[^titre_huitièmebis_du_bail_à_ferme-1] Du bail à ferme
 
-[^titre_huitièmebis_du_bail_à_ferme-1]: Introduit par le ch. I de la LF du 15 déc. 1989, en vigueur depuis le 1er juil. 1990 (RO 1990 802; FF 1985 I 1369). Voir aussi les disp. fin. des tit. VIII et VIIIbis art. 5, à la fin du code.
+[^titre_huitièmebis_du_bail_à_ferme-1]: Introduit par le ch. I de la LF du 15 déc. 1989, en vigueur depuis le 1er juil. 1990 (RO 1990 802; FF 1985 I 1369). Voir aussi les disp. fin. des tit. VIII et VIIIbis art. 5, à la fin du texte.
 
 #### Art. 274 à 274*g*[^art_274-1]
 
@@ -4005,7 +4019,7 @@ Si le contrat ne fixe ni terme de restitution ni délai d’avertissement, et n�
 
 ### Titre dixième: Du contrat de travail[^titre_dixième_du_contrat_de_travail-1]
 
-[^titre_dixième_du_contrat_de_travail-1]: Nouvelle teneur selon le ch. I de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. trans. et fin. du tit. X art. 7, à la fin du code.
+[^titre_dixième_du_contrat_de_travail-1]: Nouvelle teneur selon le ch. I de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. trans. et fin. du tit. X art. 7 à la fin du texte.
 
 #### Chapitre premier: Du contrat individuel de travail
 
@@ -4103,7 +4117,9 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 <sup>2</sup> L’employeur fournit les renseignements nécessaires au travailleur ou, à sa place, à un expert désigné en commun ou par le juge; il autorise le travailleur ou l’expert à consulter les livres de comptabilité dans la mesure où le contrôle l’exige.
 
-<sup>3</sup> Si une participation aux bénéfices de l’entreprise est convenue, une copie du compte de profits et pertes de l’exercice annuel est en outre remise au travailleur qui le demande.
+<sup>3</sup> Si une participation aux bénéfices de l’entreprise est convenue, une copie du compte de résultat est en outre remise au travailleur qui le demande.[^art_322a-1]
+
+[^art_322a-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### 3. Provision
 
@@ -4339,7 +4355,7 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 <sup>3</sup> Les vacances sont fixées proportionnellement à la durée des rapports de travail lorsque l’année de service n’est pas complète.
 
 [^art_329a-1]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1984 (RO 1984 580; FF 1982 III 177).
-[^art_329a-2]: Abrogé par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1984 (RO 1984 580; FF 1982 III 177).
+[^art_329a-2]: Abrogé par le ch. I de la LF du 16 déc. 1983, avec effet au 1er juil. 1984 (RO 1984 580; FF 1982 III 177).
 
 ###### b. Réduction
 
@@ -4791,7 +4807,7 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 [^art_336c-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472; FF 1984 II 574).
 [^art_336c-2]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
 [^art_336c-3]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-[^art_336c-4]: Corrigé par la Commission de rédaction le 10 nov. 1988.
+[^art_336c-4]: Rectifié par la Commission de rédaction le 10 nov. 1988.
 
 ###### b. Par le <br>travailleur
 
@@ -5436,7 +5452,7 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 <sup>6</sup> Lorsque cela est nécessaire à l’exécution de leurs enquêtes, les commissions tripartites qui en font la demande peuvent obtenir de l’Office fédéral de la statistique les données individuelles contenues dans des conventions collectives de travail d’entreprises.[^art_360b-2]
 
 [^art_360b-1]: Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RO 2003 1370; FF 1999 5440).
-[^art_360b-2]: Introduit par l’art. 2 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre du Prot. relatif à l’extension de l’Ac. entre la Suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avril 2006 (RO 2006 979; FF 2004 5523 6187).
+[^art_360b-2]: Introduit par l’art. 2 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avril 2006 (RO 2006 979; FF 2004 5523 6187).
 
 ###### 3. Secret de fonction
 
@@ -5492,7 +5508,7 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 329*d,* | al. 2 et 3 (salaire afférent aux vacances); |
 | art. 331, | al. 1 et 2 (prestations pour la prévoyance en faveur du <br>personnel); |
 | art. 331*b* | (cession et mise en gage de créances en prestations de prévoyance);[^art_361-1] |
-| … |  |
+| …[^art_361-2] |  |
 | art. 334, | al. 3 (résiliation en cas de contrat de longue durée); |
 | art. 335 | (résiliation du contrat); |
 | art. 336, | al. 1 (résiliation abusive); |
@@ -5506,16 +5522,18 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 339*a* | (restitution); |
 | art. 340*b,* | al. 1 et 2 (conséquences des contraventions à la prohibition de faire concurrence); |
 | art. 342, | al. 2 (effets de droit civil du droit public); |
-| … |  |
+| …[^art_361-3] |  |
 | art. 346 | (résiliation anticipée du contrat d’apprentis sage); |
 | art. 349*c,* | al. 3 (empêchement de voyager); |
 | art. 350 | (cas spécial de résiliation); |
-| art. 350*a,* | al. 2 (restitution).[^art_361-2] |
+| art. 350*a,* | al. 2 (restitution).[^art_361-4] |
 
 <sup>2</sup> Les accords et les dispositions de contrats-types de travail et de conventions collectives qui dérogent aux dispositions susdites au détriment de l’employeur ou du travailleur, sont nuls.
 
 [^art_361-1]: Introduit par le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
-[^art_361-2]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472; FF 1984 II 574).
+[^art_361-2]: Abrogé par le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, avec effet au 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
+[^art_361-3]: Abrogé par le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_361-4]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472; FF 1984 II 574).
 
 ##### B. Dispositions auxquelles <br>il ne peut pas être dérogé <br>au détriment du travailleur
 
@@ -5551,7 +5569,7 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 330*a* | (certificat); |
 | art. 331, | al. 3 et 4 (contributions et renseignements en matière de prévoyance en faveur du personnel); |
 | art. 331*a* | (début et fin de la prévoyance);[^art_362-5] |
-| … |  |
+| …[^art_362-6] |  |
 | art. 332, | al. 4 (rétribution en cas d’invention); |
 | art. 333, | al. 3 (responsabilité en cas de transfert des rapports de travail); |
 | art. 336, | al. 2 (résiliation abusive de la part de l’employeur); |
@@ -5566,7 +5584,7 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 340*a*, | al. 1 (limitations de la prohibition de faire concurrence); |
 | art. 340*c* | (fin de la prohibition de faire concurrence); |
 | art. 341, | al. 1 (impossibilité de renoncer); |
-| art. 345*a* | (obligations du maître d’apprentissage[^art_362-6]); |
+| art. 345*a* | (obligations du maître d’apprentissage[^art_362-7]); |
 | art. 346*a* | (certificat d’apprentissage); |
 | art. 349*a*, | al. 1 (salaire du voyageur de commerce); |
 | art. 349*b*, | al. 3 (paiement de la provision); |
@@ -5576,7 +5594,7 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 | art. 352*a*, | al. 3 (responsabilité du travailleur à domicile); |
 | art. 353 | (acceptation du produit du travail); |
 | art. 353*a* | (paiement du salaire); |
-| art. 353*b*, | al. 1 (paiement du salaire en cas d’empêchement de <br>travailler).[^art_362-7] |
+| art. 353*b*, | al. 1 (paiement du salaire en cas d’empêchement de <br>travailler).[^art_362-8] |
 
 <sup>2</sup> Les accords et les dispositions de contrats-types de travail et de conventions collectives qui dérogent aux dispositions susdites au détriment du travailleur, sont nuls.
 
@@ -5585,8 +5603,9 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 [^art_362-3]: Introduit par l’art. 13 de la LF du 6 oct. 1989 sur les activités de jeunesse, en vigueur depuis le 1er janv. 1991 (RO 1990 2007; FF 1988 I 777).
 [^art_362-4]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 [^art_362-5]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
-[^art_362-6]: Actuellement: de l’employeur.
-[^art_362-7]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472; FF 1984 II 574).
+[^art_362-6]: Abrogé par le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, avec effet au 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
+[^art_362-7]: Actuellement: de l’employeur.
+[^art_362-8]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472; FF 1984 II 574).
 
 ### Titre onzième: Du contrat d’entreprise
 
@@ -5610,7 +5629,7 @@ Le contrat d’entreprise est un contrat par lequel une des parties (l’entrepr
 
 <sup>3</sup> Sauf usage ou convention contraire, l’entrepreneur est tenu de se procurer à ses frais les moyens, engins et outils qu’exige l’exécution de l’ouvrage.
 
-[^art_364-1]: Nouvelle teneur selon le ch. II art. 1 ch. 6 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du code, disp. fin. et trans. tit. X).
+[^art_364-1]: Nouvelle teneur selon le ch. II art. 1 ch. 6 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
 
 ###### 2. Relativement à la matière fournie
 
@@ -5668,11 +5687,15 @@ Le maître ne peut invoquer les droits résultant pour lui des défauts de l’o
 
 ###### e. Prescription
 
-###### Art. 371
+###### Art. 371[^art_371-1]
 
-<sup>1</sup> Les droits du maître en raison des défauts de l’ouvrage se prescrivent suivant les mêmes règles que les droits correspondants de l’acheteur.
+<sup>1</sup> Les droits du maître en raison des défauts de l’ouvrage se prescrivent par deux ans à compter de la réception de l’ouvrage. Le délai est cependant de cinq ans si les défauts d’un ouvrage mobilier intégré dans un ouvrage immobilier conformément à l’usage auquel il est normalement destiné sont à l’origine des défauts de l’ouvrage.
 
-<sup>2</sup> Toutefois, l’action du maître en raison des défauts d’une construction immobilière se prescrit contre l’entrepreneur, de même que contre l’architecte ou l’ingénieur qui a collaboré à l’exécution de l’ouvrage, par cinq ans à compter de la réception.
+<sup>2</sup> Les droits du maître en raison des défauts d’un ouvrage immobilier envers l’entrepreneur et envers l’architecte ou l’ingénieur qui ont collaboré à l’exécution de l’ouvrage se prescrivent par cinq ans à compter de la réception de l’ouvrage.
+
+<sup>3</sup> Pour le reste, les règles relatives à la prescription des droits de l’acheteur sont applicables par analogie.
+
+[^art_371-1]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012 (Prescription de la garantie pour défauts. Prolongation et coordination), en vigueur depuis le 1er janv. 2013 (RO 2012 5415; FF 2011 2699 3655).
 
 ##### II. Obligations du maître
 
@@ -5918,6 +5941,14 @@ A moins d’un refus immédiat, le mandat est réputé accepté lorsqu’il se r
 
 <sup>2</sup> Lorsque, en dehors de ces cas, le mandataire enfreint au détriment du mandant les instructions qu’il en a reçues, le mandat n’est réputé accompli que si le mandataire prend le préjudice à sa charge.
 
+###### 1bis. Devoir d’information
+
+###### Art. 397*a*[^art_397a-1]
+
+Lorsque le mandant est frappé d’une incapacité de discernement probablement durable, le mandataire doit en informer l’autorité de protection de l’adulte du domicile du mandant pour autant que la démarche paraisse appropriée au regard de la sauvegarde de ses intérêts.
+
+[^art_397a-1]: Introduit par le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+
 ###### 2. Responsabilité pour une bonne et fidèle <br>exécution
 
 ###### a. En général
@@ -5930,7 +5961,7 @@ A moins d’un refus immédiat, le mandat est réputé accepté lorsqu’il se r
 
 <sup>3</sup> Il est tenu de l’exécuter personnellement, à moins qu’il ne soit autorisé à le transférer à un tiers, qu’il n’y soit contraint par les circonstances ou que l’usage ne permette une substitution de pouvoirs.
 
-[^art_398-1]: Nouvelle teneur selon le ch. II art. 1 ch. 7 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du code, disp. fin. et trans. tit. X).
+[^art_398-1]: Nouvelle teneur selon le ch. II art. 1 ch. 7 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
 
 ###### b. En cas de substitution
 
@@ -5992,9 +6023,11 @@ A moins d’un refus immédiat, le mandat est réputé accepté lorsqu’il se r
 
 ###### Art. 405
 
-<sup>1</sup> Le mandat finit par la mort, l’incapacité ou la faillite soit du mandant, soit du mandataire, à moins que le contraire n’ait été convenu ou ne résulte de la nature de l’affaire.
+<sup>1</sup> Le mandat finit par la perte de l’exercice des droits civils, par la faillite, par la mort ou par la déclaration d’absence soit du mandant, soit du mandataire, à moins que le contraire n’ait été convenu ou ne résulte de la nature de l’affaire.[^art_405-1]
 
 <sup>2</sup> Toutefois, si l’extinction du mandat met en péril les intérêts du mandant, le mandataire, ses héritiers ou son représentant sont tenus de continuer la gestion jusqu’à ce que le mandant, ses héritiers ou son représentant soient en mesure d’y pourvoir eux-mêmes.
+
+[^art_405-1]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ###### II. Effets de <br>l’extinction du <br>mandat
 
@@ -6170,7 +6203,7 @@ Le courtier perd son droit au salaire et au remboursement de ses dépenses, s’
 
 Lorsqu’un salaire excessif a été stipulé soit pour avoir indiqué une occasion de conclure un contrat individuel de travail ou une vente d’immeuble, soit pour avoir négocié l’un de ces contrats, il peut être, à la requête du débiteur, équitablement réduit par le juge.
 
-[^art_417-1]: Nouvelle teneur selon le ch. II art. 1 ch. 8 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du code, disp. fin. et trans. tit. X).
+[^art_417-1]: Nouvelle teneur selon le ch. II art. 1 ch. 8 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir à les disp. fin. et trans. tit. X à la fin du texte.
 
 ##### C. Droit cantonal réservé
 
@@ -6180,7 +6213,7 @@ Les cantons peuvent soumettre à des prescriptions spéciales les agents de chan
 
 #### Chapitre IV: Du contrat d’agence[^chapitre_iv_du_contrat_d_agence-1]
 
-[^chapitre_iv_du_contrat_d_agence-1]: Introduit par le ch. I de la LF du 4 fév. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 813). Voir disp. fin. tit. XIII.
+[^chapitre_iv_du_contrat_d_agence-1]: Introduit par le ch. I de la LF du 4 fév. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 813).
 
 ##### A. Règles <br>générales
 
@@ -6789,7 +6822,7 @@ Le commissionnaire-expéditeur qui utilise une entreprise publique de transport 
 
 ##### Art. 463[^art_463-1]
 
-[^art_463-1]: Abrogé par le ch. II art. 6 ch. 1 de la LF du 25 juin 1971, avec effet au 1er janv. 1972 (à la fin du code, disp. fin. et trans. tit. X).
+[^art_463-1]: Abrogé par le ch. II art. 6 ch. 1 de la LF du 25 juin 1971, avec effet au 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
 
 #### D. Prohibition <br>de faire concurrence
 
@@ -6807,7 +6840,7 @@ Le commissionnaire-expéditeur qui utilise une entreprise publique de transport 
 
 <sup>2</sup> La mort du chef de la maison ou la perte de l’exercice de ses droits civils n’entraîne la fin ni de la procuration, ni du mandat commercial.
 
-[^art_465-1]: Nouvelle teneur selon le ch. II art. 1 ch. 11 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du code, disp. fin. et trans. tit. X).
+[^art_465-1]: Nouvelle teneur selon le ch. II art. 1 ch. 11 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
 
 ### Titre dix-huitième: De l’assignation
 
@@ -6857,7 +6890,7 @@ Si l’assigné refuse le paiement que lui demande l’assignataire ou s’il d�
 
 <sup>3</sup> La faillite de l’assignant emporte révocation de l’assignation qui n’est pas encore acceptée.
 
-[^art_470-1]: Introduit par le ch. 3 de l’annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er oct. 2009 (RO 2009 3577; FF 2006 8817).
+[^art_470-1]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er oct. 2009 (RO 2009 3577; FF 2006 8817).
 
 #### D. Assignation en matière de papiers-valeurs
 
@@ -7049,7 +7082,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 ### Titre vingtième: Du cautionnement[^titre_vingtième_du_cautionnement-1]
 
-[^titre_vingtième_du_cautionnement-1]: Nouvelle teneur selon le ch. I de la LF du 10 déc. 1941, en vigueur depuis le 1er juil. 1942 (RO 58 279 290 646; FF 1939 II 857). Voir les disp. trans. de ce titre à la fin du CO.
+[^titre_vingtième_du_cautionnement-1]: Nouvelle teneur selon le ch. I de la LF du 10 déc. 1941, en vigueur depuis le 1er juil. 1942 (RO 58 279 290 646; FF 1939 II 857). Voir les disp. trans. de ce titre à la fin du texte.
 
 #### A. Conditions
 
@@ -7204,7 +7237,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>4</sup> Si le créancier refuse indûment de s’exécuter ou s’il s’est dessaisi de mauvaise foi ou par négligence grave des preuves existantes ou des gages et autres sûretés dont il est responsable, la caution est libérée. Elle peut exiger la restitution de ce qu’elle a payé et la réparation du dommage supplémentaire.
 
-[^art_503-1]: Nouvelle teneur selon le ch. II art. 1 ch. 12 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du code, disp. fin. et trans. tit. X).
+[^art_503-1]: Nouvelle teneur selon le ch. II art. 1 ch. 12 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
 
 ###### f. Droit <br>d’imposer le paiement
 
@@ -7646,13 +7679,15 @@ Aucun associé ne peut faire pour son compte personnel des affaires qui seraient
 
 - 1. par le fait que le but social est atteint ou que la réalisation en est devenue impossible;
 - 2. par la mort de l’un des associés, à moins qu’il n’ait été convenu antérieurement que la société continuerait avec ses héritiers;
-- 3. par le fait que la part de liquidation d’un associé est l’objet d’une exécution forcée, ou que l’un des associés tombe en faillite ou est frappé d’interdiction;
+- 3. [^art_545-1] par le fait que la part de liquidation d’un associé est l’objet d’une exécution forcée, ou que l’un des associés tombe en faillite ou est placé sous curatelle de portée générale;
 - 4. par la volonté unanime des associés;
 - 5. par l’expiration du temps pour lequel la société a été constituée;
 - 6. par la dénonciation du contrat par l’un des associés, si ce droit de dénonciation a été réservé dans les statuts, ou si la société a été formée soit pour une durée indéterminée, soit pour toute la vie de l’un des associés;
 - 7. par un jugement, dans les cas de dissolution pour cause de justes motifs.
 
 <sup>2</sup> La dissolution peut être demandée, pour de justes motifs, avant le terme fixé par le contrat ou, si la société a été formée pour une durée indéterminée, sans avertissement préalable.
+
+[^art_545-1]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ###### 2. Société de <br>durée indéterminée
 
@@ -7710,7 +7745,7 @@ La dissolution de la société ne modifie pas les engagements contractés envers
 
 ## Troisième partie: <br>Des sociétés commerciales et de la société coopérative[^troisième_partie_des_sociétés_commercial-1]
 
-[^troisième_partie_des_sociétés_commercial-1]: Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juil. 1937 (RO 53 185; FF 1928 I 233, 1932 I 217). Voir les disp. fin. et trans. des tit. XXIV à XXXIII, à la fin du CO.
+[^troisième_partie_des_sociétés_commercial-1]: Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juil. 1937 (RO 53 185; FF 1928 I 233, 1932 I 217). Voir les disp. fin. et trans. des tit. XXIV à XXXIII, à la fin du texte.
 
 ### Titre vingt-quatrième: De la société en nom collectif
 
@@ -7764,15 +7799,17 @@ Ne peuvent être inscrites sur le registre du commerce, en matière de droit de 
 
 <sup>2</sup> Si le contrat n’en dispose pas autrement, il y a lieu d’appliquer les règles de la société simple, sauf les modifications qui résultent des articles suivants.
 
-##### B. Compte de profits et pertes
+##### B. Présentation des comptes
 
 ###### Art. 558
 
-<sup>1</sup> A la fin de l’exercice, les bénéfices ou les pertes, ainsi que la part de chaque associé, seront déterminés sur la base du compte de profits et pertes et du bilan.
+<sup>1</sup> A la fin de l’exercice, les bénéfices ou les pertes ainsi que la part de chaque associé sont déterminés sur la base des comptes annuels.[^art_558-1]
 
 <sup>2</sup> L’intérêt d’une part de l’actif social peut être bonifié à l’associé, dans les conditions fixées par le contrat, même si elle a été diminuée par des pertes subies au cours de l’exercice. Si le contrat n’en dispose pas autrement, l’intérêt est de 4 %.
 
 <sup>3</sup> Lors du calcul des bénéfices et des pertes, les honoraires convenus pour le travail d’un associé sont assimilés à une dette de la société.
+
+[^art_558-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ##### C. Droit aux <br>bénéfices, <br>intérêts et honoraires
 
@@ -7780,9 +7817,12 @@ Ne peuvent être inscrites sur le registre du commerce, en matière de droit de 
 
 <sup>1</sup> Chaque associé a le droit de retirer de la caisse sociale les bénéfices, intérêts et honoraires afférents à l’exercice écoulé.
 
-<sup>2</sup> En tant que le contrat le prévoit, les intérêts et honoraires peuvent être perçus au cours de l’exercice; les bénéfices ne sont prélevés qu’après l’établissement du bilan.
+<sup>2</sup> Si le contrat le prévoit, les intérêts et honoraires peuvent être perçus au cours de l’exercice; les bénéfices ne sont perçus qu’après l’approbation du rapport de gestion.[^art_559-1]
 
-<sup>3</sup> Les bénéfices, intérêts et honoraires que l’associé n’a pas perçus sont, après l’établissement du bilan, ajoutés à sa part de l’actif social si aucun des autres associés ne s’y oppose.
+<sup>3</sup> Les bénéfices, intérêts et honoraires que l’associé n’a pas perçus sont ajoutés à sa part de l’actif social après l’approbation du rapport de gestion, si aucun des autres associés ne s’y oppose.[^art_559-2]
+
+[^art_559-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_559-2]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ##### D. Pertes
 
@@ -8137,7 +8177,9 @@ La société est gérée par l’associé ou les associés indéfiniment respons
 
 <sup>2</sup> Il ne peut non plus s’opposer aux actes de l’administration qui rentrent dans le cadre des opérations ordinaires de la société.
 
-<sup>3</sup> Il a le droit de réclamer une copie du compte de profits et pertes et du bilan, et d’en contrôler l’exactitude en consultant les livres et autres documents, ou de remettre ce contrôle aux soins d’un expert qui n’a pas d’intérêt dans la société; en cas de contestation, l’expert est désigné par le juge.
+<sup>3</sup> Il a le droit de réclamer une copie du compte de résultat et du bilan et d’en contrôler l’exactitude en consultant les livres et les pièces comptables, ou de remettre ce contrôle aux soins d’un expert indépendant; en cas de contestation, l’expert est désigné par le juge.[^art_600-1]
+
+[^art_600-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ##### D. Participation aux bénéfices <br>et aux pertes
 
@@ -8221,7 +8263,9 @@ Le commanditaire dont le nom figure dans la raison sociale est tenu envers les c
 
 <sup>1</sup> Le commanditaire ne peut toucher des intérêts ou bénéfices que dans la mesure où il n’en résulte pas une diminution de la commandite.
 
-<sup>2</sup> Le commanditaire n’est pas tenu de restituer les intérêts ou bénéfices s’il pouvait admettre de bonne foi, au vu du bilan régulier, que la condition précitée était remplie.
+<sup>2</sup> Le commanditaire qui a perçu indûment des intérêts ou bénéfices est tenu à restitution. L’art. 64 est applicable.[^art_611-1]
+
+[^art_611-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### VIII. Entrée dans une société
 
@@ -8283,7 +8327,9 @@ Les créanciers sociaux et la société ne jouissent, dans la faillite d’un co
 
 <sup>1</sup> Les dispositions régissant la société en nom collectif sont applicables à la dissolution et à la liquidation de la société en commandite, ainsi qu’à la prescription des actions contre les associés.
 
-<sup>2</sup> Si un commanditaire est déclaré en faillite ou si sa part dans la liquidation est saisie, les dispositions concernant les associés en nom collectif s’appliquent par analogie. Toutefois, la société n’est pas dissoute par la mort ou l’interdiction d’un commanditaire.
+<sup>2</sup> Si un commanditaire est déclaré en faillite ou si sa part dans la liquidation est saisie, les dispositions concernant les associés en nom collectif s’appliquent par analogie. Toutefois, la société n’est pas dissoute par la mort ou la mise sous curatelle de portée générale d’un commanditaire.[^art_619-1]
+
+[^art_619-1]: Nouvelle teneur de la phrase selon le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ### Titre vingt-sixième: De la société anonyme[^titre_vingt_sixième_de_la_société_anonym-1]
 
@@ -8328,7 +8374,7 @@ Le capital-actions ne peut être inférieur à 100 000 francs.
 <sup>5</sup> Les titres sont signés par un membre du conseil d’administration[^art_622-4] au moins. La société peut décider que même les actions émises en grand nombre doivent porter au moins une signature manuscrite.
 
 [^art_622-1]: RS 957.1
-[^art_622-2]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^art_622-2]: Nouvelle teneur selon le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 [^art_622-3]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er mai 2001 (RO 2001 1047; FF 2000 3995 ch. 2.2.1 5091).
 [^art_622-4]: Nouveau terme selon le ch. II 4 de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757). II a été tenu compte de cette mod. dans tout le texte.
 
@@ -8348,7 +8394,7 @@ Le capital-actions ne peut être inférieur à 100 000 francs.
 
 <sup>2</sup> et 3 …[^art_624-1]
 
-[^art_624-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_624-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
 
 ##### D. Actionnaires
 
@@ -8400,7 +8446,7 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 - 14. [^art_627-2] la possibilité de convertir en une autre forme les actions émises sous une certaine forme ainsi que la répartition des frais qui résultent de cette conversion dans la mesure où ces règles dérogent à la loi du 3 octobre 2008 sur les titres intermédiés[^art_627-3].
 
 [^art_627-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_627-2]: Introduit par le ch. 3 de l’annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^art_627-2]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 [^art_627-3]: RS 957.1
 
 ###### 2. Dispositions particulières <br>relatives aux <br>apports en nature, aux reprises de biens et aux avantages <br>particuliers
@@ -8537,7 +8583,7 @@ Un réviseur agréé vérifie le rapport de fondation et atteste par écrit qu�
 
 ###### Art. 636 à 639[^art_636-1]
 
-[^art_636-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_636-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
 
 ##### G. Inscription <br>au registre <br>du commerce
 
@@ -8599,7 +8645,7 @@ L’objet des apports en nature et les actions émises en échange, l’objet de
 
 ###### Art. 646[^art_646-1]
 
-[^art_646-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_646-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
 
 ##### J. Modification des statuts
 
@@ -8611,7 +8657,7 @@ Toute décision de l’assemblée générale ou du conseil d’administration mo
 
 ###### Art. 648 et 649[^art_648-1]
 
-[^art_648-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_648-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
 
 ##### K. Augmentation du capital- <br>actions
 
@@ -8929,7 +8975,7 @@ Dans les trois mois qui suivent la clôture de l’exercice, le conseil d’admi
 
 ###### Art. 655[^art_655-1]
 
-[^art_655-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_655-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
 
 ###### 2. Droits attachés aux actions privilégiées
 
@@ -9047,7 +9093,7 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 ###### Art. 658[^art_658-1]
 
-[^art_658-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_658-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
 
 ##### N. Acquisition par la société <br>de ses propres actions
 
@@ -9105,100 +9151,27 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 Sauf disposition contraire des statuts, les parts de bénéfice et de liquidation sont calculées en proportion des versements opérés au capital-actions.
 
-##### B. Rapport de gestion
-
-###### I. En général
-
-###### 1. Eléments constitutifs
-
 ###### Art. 662[^art_662-1]
 
-<sup>1</sup> Le conseil d’administration établit pour chaque exercice un rapport de gestion qui se compose des comptes annuels, du rapport annuel et, lorsque la loi le prescrit, des comptes du groupe.
-
-<sup>2</sup> Les comptes annuels se composent du compte de profits et pertes, du bilan et de l’annexe.
-
-[^art_662-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-
-###### 2. Etablissement régulier des comptes annuels
+[^art_662-1]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### Art. 662*a*[^art_662a-1]
 
-<sup>1</sup> Les comptes annuels sont dressés conformément aux principes régissant l’établissement régulier des comptes, de manière à donner un aperçu aussi sûr que possible du patrimoine et des résultats de la société. Ils contiennent les chiffres de l’exercice précédent.
-
-<sup>2</sup> L’établissement régulier des comptes est régi en particulier par les principes suivants:
-
-- 1. l’intégralité des comptes annuels;
-- 2. la clarté et le caractère essentiel des informations;
-- 3. la prudence;
-- 4. le principe de continuation de l’exploitation;
-- 5. la continuité dans la présentation et l’évaluation;
-- 6. l’interdiction de la compensation entre actifs et passifs, ainsi qu’entre charges et produits.
-
-<sup>3</sup> Des dérogations aux principes de la continuation de l’exploitation, de la continuité dans la présentation et l’évaluation et de l’interdiction de la compensation sont admissibles si elles sont fondées. Elles seront exposées dans l’annexe.
-
-<sup>4</sup> Les dispositions sur la comptabilité commerciale sont en outre applicables.
-
-[^art_662a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-
-###### II. Compte de profits et pertes; structure <br>minimale
+[^art_662a-1]: Introduit par le ch. I de la LF du 4 oct. 1991(RO 1992 733; FF 1983 II 757). Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### Art. 663[^art_663-1]
 
-<sup>1</sup> Dans le compte de profits et pertes figurent les produits et les charges d’exploitation, hors exploitation et exceptionnels.
+[^art_663-1]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
-<sup>2</sup> Les produits comprennent le chiffre d’affaires résultant des ventes et des prestations de services, les produits financiers et les bénéfices provenant de l’aliénation d’actifs immobilisés, présentés séparément.
+###### Art. 663*a* et 663*b*[^art_663a-1]
 
-<sup>3</sup> Les charges comprennent les charges de matières et de marchandises, les frais de personnel, les charges financières et les charges d’amortissement, présentées séparément.
+[^art_663a-1]: Introduits par le ch. I de la LF du 4 oct. 1991(RO 1992 733; FF 1983 II 757). Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
-<sup>4</sup> Le compte de profits et pertes fait ressortir le bénéfice ou le déficit de l’exercice.
+##### B. Rapport de gestion
 
-[^art_663-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+###### I. Indications supplémentaires pour les sociétés dont les actions sont cotées en bourse
 
-###### III. Bilan; <br>structure minimale
-
-###### Art. 663*a*[^art_663a-1]
-
-<sup>1</sup> Le bilan fait état de l’actif circulant et de l’actif immobilisé, des fonds étrangers et des fonds propres.
-
-<sup>2</sup> L’actif circulant se subdivise en liquidités, créances résultant de ventes et de prestations de services, autres créances et stocks; l’actif immobilisé, en immobilisations financières, corporelles et incorporelles.
-
-<sup>3</sup> Les fonds étrangers se subdivisent en dettes sur achats et prestations de services, autres dettes à court terme, dettes à long terme et provisions pour risques et charges; les fonds propres en capital-actions, réserves légales et autres réserves, et en bénéfice résultant du bilan.
-
-<sup>4</sup> Sont également indiqués séparément la part non libérée du capital-actions, le montant global des participations, des créances et des dettes envers d’autres sociétés du groupe ou envers les actionnaires qui détiennent une participation dans la société, les comptes de régularisation et le déficit résultant du bilan.
-
-[^art_663a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-
-###### IV. Annexe
-
-###### 1. En général
-
-###### Art. 663*b*[^art_663b-1]
-
-L’annexe contient les informations suivantes:
-
-- 1. le montant global des cautionnements, obligations de garantie et constitutions de gages en faveur de tiers;
-- 2. le montant global des actifs mis en gage ou cédés pour garantir des engagements de la société, ainsi que des actifs sous réserve de propriété;
-- 3. le montant global des dettes découlant de contrats de leasing non portées au bilan;
-- 4. les valeurs d’assurance-incendie des immobilisations corporelles;
-- 5. les dettes envers les institutions de prévoyance professionnelles;
-- 6. les montants, les taux d’intérêt et les échéances des emprunts obligataires émis par la société;
-- 7. toute participation essentielle à l’appréciation de l’état du patrimoine et des résultats de la société;
-- 8. le montant global provenant de la dissolution des réserves de remplacement et des réserves latentes supplémentaires dissoutes, dans la mesure où il dépasse le montant global des réserves du même genre nouvellement créées, si le résultat économique est ainsi présenté d’une façon sensiblement plus favorable;
-- 9. des indications sur l’objet et le montant des réévaluations;
-- 10. des indications sur l’acquisition, l’aliénation et le nombre des actions propres que détient la société, y compris de celles qui sont détenues par une autre société dans laquelle la première a une participation majoritaire; sont également mentionnées les conditions auxquelles la société a acquis ou aliéné ses propres actions;
-- 11. le montant de l’augmentation autorisée et de l’augmentation conditionnelle du capital;
-- 12. [^art_663b-2] des indications sur la réalisation d’une évaluation du risque;
-- 13. [^art_663b-3] le cas échéant, les motifs qui ont conduit à la démission de l’organe de révision;
-- 14. [^art_663b-4] les autres indications prévues par la loi.
-
-[^art_663b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_663b-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^art_663b-3]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^art_663b-4]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-###### 2. Indications supplémentaires <br>pour les sociétés <br>dont les actions sont cotées en bourse
-
-###### a. Indemnités
+###### 1. Indemnités
 
 ###### Art. 663*b*bis[^art_663bbis-1]
 
@@ -9252,145 +9225,31 @@ L’annexe contient les informations suivantes:
 [^art_663c-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 [^art_663c-3]: Introduit par le ch. I de la LF du 7 oct. 2005 (Transparence des indemnités versées aux membres du conseil d’administration et de la direction), en vigueur depuis le 1er janv. 2007 (RO 2006 2629; FF 2004 4223).
 
-###### V. Rapport <br>annuel
+###### Art. 663*d* à 663*h*[^art_663d-1]
 
-###### Art. 663*d*[^art_663d-1]
+[^art_663d-1]: Introduits par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
-<sup>1</sup> Le rapport annuel de gestion expose la marche des affaires ainsi que la situation économique et financière de la société.
+###### Art. 664 et 665[^art_664-1]
 
-<sup>2</sup> Il mentionne les augmentations de capital-actions de l’exercice et reproduit l’attestation de vérification.
-
-[^art_663d-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-
-###### VI. Comptes <br>de groupe
-
-###### 1. Etablissement obligatoire
-
-###### Art. 663*e*[^art_663e-1]
-
-<sup>1</sup> La société qui, par la détention de la majorité des voix ou d’une autre manière, réunit avec elle sous une direction unique une ou plusieurs sociétés (groupe de sociétés) doit établir des comptes annuels consolidés (comptes de groupe).
-
-<sup>2</sup> La société est libérée de l’obligation de dresser des comptes de groupe si, au cours de deux exercices successifs, deux des valeurs suivantes ne sont pas dépassées par la société mère et ses filiales:[^art_663e-2]
-
-- 1. total du bilan de 10 millions de francs;
-- 2. chiffre d’affaires de 20 millions de francs;
-- 3. [^art_663e-3] 200 emplois à plein temps en moyenne annuelle.
-
-<sup>3</sup> Les comptes de groupe restent cependant obligatoires si:[^art_663e-4]
-
-- 1. [^art_663e-5] la société a des titres de participations cotés en bourse;
-- 2. [^art_663e-6] la société est débitrice d’un emprunt par obligations;
-- 3. des actionnaires qui représentent 10 % au moins du capital-actions l’exigent ou si
-- 4. cela est nécessaire pour révéler aussi exactement que possible l’état du patrimoine et les résultats de la société.
-
-[^art_663e-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1993 (RO 1992 733; FF 1983 II 757).
-[^art_663e-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^art_663e-3]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^art_663e-4]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^art_663e-5]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^art_663e-6]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-###### 2. Filiale mère
-
-###### Art. 663*f*[^art_663f-1]
-
-<sup>1</sup> Toute société qui est comprise dans le compte consolidé d’une société mère, établi et vérifié selon les dispositions du droit suisse ou d’un droit étranger équivalent, et qui porte le compte consolidé à la connaissance des actionnaires et des créanciers comme ses propres comptes annuels, n’est pas tenue de dresser un compte de groupe particulier.
-
-<sup>2</sup> Elle est cependant tenue de dresser un compte de groupe particulier lorsqu’elle a l’obligation de publier ses comptes annuels ou que des actionnaires représentant 10 % au moins du capital-actions l’exigent.
-
-[^art_663f-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1993 (RO 1992 733; FF 1983 II 757).
-
-###### 3. Etablissement
-
-###### Art. 663*g*[^art_663g-1]
-
-<sup>1</sup> Les comptes de groupe sont soumis aux principes régissant l’établissement régulier des comptes annuels.
-
-<sup>2</sup> Dans l’annexe aux comptes de groupe, la société mentionne les règles de consolidation et les règles d’évaluation. Lorsqu’elle s’en écarte, elle l’indique dans l’annexe et fournit d’une autre manière les indications permettant de se rendre compte de l’état du patrimoine et des résultats du groupe.
-
-[^art_663g-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1993 (RO 1992 733; FF 1983 II 757).
-
-###### VII. Protection et adaptation
-
-###### Art. 663*h*[^art_663h-1]
-
-<sup>1</sup> Dans les comptes annuels, le rapport annuel et les comptes de groupe, on peut omettre les indications qui risquent de causer des préjudices importants à la société ou au groupe. L’organe de révision est informé des motifs de cette omission.
-
-<sup>2</sup> Les comptes annuels peuvent être adaptés aux particularités de l’entreprise dans les limites des principes régissant l’établissement régulier des comptes. Ils doivent toutefois avoir le contenu minimal prévu par la loi.
-
-[^art_663h-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-
-###### VIII. Evaluation
-
-###### 1. Frais de <br>fondation, <br>d’augmentation du capital et d’organi <br>sation
-
-###### Art. 664[^art_664-1]
-
-Les frais de fondation, d’augmentation du capital-actions et d’organisation qui sont nécessités par la constitution, l’extension ou la transformation de l’entreprise peuvent être portés au bilan. Ils doivent être indiqués séparément et amortis en cinq ans.
-
-[^art_664-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-
-###### 2. Actif <br>immobilisé
-
-###### a. En général
-
-###### Art. 665[^art_665-1]
-
-L’actif immobilisé peut être évalué au plus à son prix d’acquisition ou à son coût de revient, déduction faite des amortissements nécessaires.
-
-[^art_665-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-
-###### b. Participations
+[^art_664-1]: Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### Art. 665*a*[^art_665a-1]
 
-<sup>1</sup> Les participations et autres immobilisations financières font également partie de l’actif immobilisé.
+[^art_665a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
-<sup>2</sup> Les participations sont des parts du capital d’autres sociétés, qui sont détenues à titre de placement durable et qui permettent d’exercer une influence déterminante.
+###### Art. 666 et 667[^art_666-1]
 
-<sup>3</sup> Les parts donnant droit à 20 % des droits de vote au moins sont considérées comme participation.
-
-[^art_665a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-
-###### 3. Stocks
-
-###### Art. 666[^art_666-1]
-
-<sup>1</sup> Les matières premières, les produits en cours de fabrication et les produits finis ainsi que les marchandises peuvent être évalués au plus à leur prix d’acquisition ou à leur coût de revient.
-
-<sup>2</sup> Toutefois, si ces coûts sont supérieurs au prix généralement pratiqué sur le marché à la date du bilan, ce prix est déterminant.
-
-[^art_666-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-
-###### 4. Titres
-
-###### Art. 667[^art_667-1]
-
-<sup>1</sup> Les titres cotés en bourse peuvent être évalués au plus au cours moyen qu’ils ont enregistré le dernier mois précédant la date du bilan.
-
-<sup>2</sup> Les titres non cotés en bourse peuvent être évalués au plus à leur prix d’acquisition, déduction faite des corrections de valeur nécessaires.
-
-[^art_667-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_666-1]: Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### Art. 668[^art_668-1]
 
-[^art_668-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-
-###### 5. Amortissements, corrections de valeur <br>et provisions pour risques <br>et charges
+[^art_668-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
 
 ###### Art. 669[^art_669-1]
 
-<sup>1</sup> Des amortissements, corrections de valeur et provisions pour risques et charges sont effectués dans la mesure où ils sont nécessaires selon les principes généralement admis dans le commerce. Des provisions pour risques et charges sont notamment constituées pour couvrir les engagements incertains et les risques de pertes sur les affaires en cours.
+[^art_669-1]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
-<sup>2</sup> Le conseil d’administration peut à des fins de remplacement procéder à des amortissements, à des corrections de valeur et à la constitution de provisions pour risques et charges supplémentaires; il peut également renoncer à dissoudre des provisions pour risques et charges devenues superflues.
-
-<sup>3</sup> Des réserves latentes supplémentaires sont admissibles dans la mesure où elles sont justifiées pour assurer d’une manière durable la prospérité de l’entreprise ou la répartition d’un dividende aussi constant que possible compte tenu des intérêts des actionnaires.
-
-<sup>4</sup> La constitution et la dissolution de réserves de remplacement et de réserves latentes supplémentaires doivent être communiquées dans le détail à l’organe de révision.
-
-[^art_669-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-
-###### 6. Réévaluation
+###### II. Evaluation. Réévaluation
 
 ###### Art. 670[^art_670-1]
 
@@ -9979,23 +9838,13 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 [^art_697g-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
-##### K. Publication des comptes <br>annuels <br>et des comptes de groupe
-
-###### Art. 697*h*[^art_697h-1]
-
-<sup>1</sup> Après leur approbation par l’assemblée générale, les comptes annuels et les comptes de groupe, accompagnés des rapports des réviseurs, sont publiés dans la *Feuille officielle suisse du commerce* ou délivrés en un exemplaire et à ses frais à toute personne qui en fait la demande dans l’année qui suit l’approbation, si:
-
-- 1. la société est débitrice d’un emprunt par obligations;
-- 2. les actions de la société sont cotées en bourse.
-
-<sup>2</sup> Les autres sociétés anonymes autorisent les créanciers qui ont un intérêt digne de protection à consulter les comptes annuels, les comptes de groupe et les rapports des réviseurs. …[^art_697h-2]
-
-[^art_697h-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_697h-2]: Phrase abrogée par ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-
 #### Chapitre III: Organisation de la société
 
 ##### A. Assemblée générale
+
+###### Art. 697*h*[^art_697h-1]
+
+[^art_697h-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### I. Ses pouvoirs
 
@@ -10007,13 +9856,14 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 - 1. d’adopter et de modifier les statuts;
 - 2. de nommer les membres du conseil d’administration et de l’organe de révision;
-- 3. d’approuver le rapport annuel et les comptes de groupe;
+- 3. [^art_698-2] d’approuver le rapport annuel et les comptes consolidés;
 - 4. d’approuver les comptes annuels et de déterminer l’emploi du bénéfice résultant du bilan, en particulier de fixer le dividende et les tantièmes;
 - 5. de donner décharge aux membres du conseil d’administration;
-- 6. de prendre toutes les décisions qui lui sont réservées par la loi ou les statuts.[^art_698-2]
+- 6. de prendre toutes les décisions qui lui sont réservées par la loi ou les statuts.[^art_698-3]
 
 [^art_698-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^art_698-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_698-2]: Nouvelle teneur selon le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_698-3]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
 ###### II. Convocation et inscription <br>à l’ordre du jour
 
@@ -10140,7 +9990,7 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 <sup>5</sup> Le jugement qui annule une décision de l’assemblée générale est opposable à tous les actionnaires, et chacun d’eux peut s’en prévaloir.
 
 [^art_706-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_706-2]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733, FF 1983 II 757).
+[^art_706-2]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733, FF 1983 II 757).
 
 ###### 2. Procédure
 
@@ -10390,7 +10240,7 @@ La société répond des actes illicites commis dans la gestion de ses affaires 
 
 ###### Art. 723 et 724[^art_723-1]
 
-[^art_723-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_723-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
 
 ###### VII. Perte de capital et <br>surendettement
 
@@ -11570,11 +11420,13 @@ Les dispositions du droit de la société anonyme concernant les actions privil�
 
 Les dispositions du droit de la société anonyme concernant la restitution de prestations s’appliquent par analogie à la restitution de prestations de la société aux associés, aux gérants et aux personnes qui leur sont proches.
 
-##### H. Rapport de gestion, réserves et publication
+##### H. Réserves
 
-###### Art. 801
+###### Art. 801[^art_801-1]
 
-Les dispositions du droit de la société anonyme concernant le rapport de gestion, les réserves ainsi que la publication des comptes annuels et des comptes de groupe sont applicables par analogie.
+Les dispositions du droit de la société anonyme concernant les réserves sont applicables par analogie.
+
+[^art_801-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ##### J. Remise du rapport de gestion
 
@@ -11623,7 +11475,7 @@ Les dispositions du droit de la société anonyme concernant le rapport de gesti
 - 1. de modifier les statuts;
 - 2. de nommer et de révoquer les gérants;
 - 3. de nommer et de révoquer les membres de l’organe de révision et le réviseur des comptes de groupe;
-- 4. d’approuver le rapport annuel et les comptes de groupe;
+- 4. [^art_804-1] d’approuver le rapport annuel et les comptes consolidés;
 - 5. d’approuver les comptes annuels et de déterminer l’emploi du bénéfice résultant du bilan, en particulier de fixer les dividendes et les tantièmes;
 - 6. de déterminer l’indemnité des gérants;
 - 7. de donner décharge aux gérants;
@@ -11640,6 +11492,8 @@ Les dispositions du droit de la société anonyme concernant le rapport de gesti
 - 18. de prendre les décisions sur les objets que la loi ou les statuts lui réservent ou que les gérants lui soumettent.
 
 <sup>3</sup> L’assemblée des associés nomme les directeurs, les fondés de procuration et les mandataires commerciaux. Les statuts peuvent aussi conférer ce droit aux gérants.
+
+[^art_804-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### II. Convocation et tenue
 
@@ -12256,9 +12110,11 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 ###### Art. 856
 
-<sup>1</sup> Le compte d’exploitation et le bilan, de même que le rapport des contrôleurs, sont déposés au siège de la société, afin que les associés puissent les consulter; ce dépôt se fait dix jours au plus tard avant l’assemblée générale chargée d’approuver le compte d’exploitation et le bilan ou avant la votation par correspondance qui en tient lieu.
+<sup>1</sup> Le rapport annuel, les comptes consolidés et les comptes annuels ainsi que le rapport de révision sont déposés au siège de la société afin que les associés puissent les consulter; ce dépôt se fait dix jours au plus tard avant la tenue de l’assemblée générale chargée d’approuver le rapport annuel, les comptes consolidés et les comptes annuels ou avant le vote par correspondance qui en tient lieu.[^art_856-1]
 
 <sup>2</sup> Les statuts peuvent autoriser tout associé à se faire délivrer, aux frais de la société, une copie du compte d’exploitation et du bilan.
+
+[^art_856-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### 2. Renseignements
 
@@ -12276,13 +12132,11 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 ###### III. Droit éventuel à l’excédent
 
-###### 1. Calcul <br>de l’excédent
+###### 1. …
 
-###### Art. 858
+###### Art. 858[^art_858-1]
 
-<sup>1</sup> L’excédent actif de l’exploitation se calcule selon les données d’un bilan annuel, dressé en conformité des règles établies dans le titre de la comptabilité commerciale.
-
-<sup>2</sup> Les sociétés de crédit et les sociétés d’assurance concessionnaires sont soumises aux règles prescrites pour le bilan des sociétés anonymes.
+[^art_858-1]: Abrogé par le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### 2. Principes appliqués <br>à la répartition
 
@@ -12511,12 +12365,13 @@ Ne sont pas valables les dispositions statutaires qui limitent la responsabilit�
 
 - 1. d’adopter et de modifier les statuts;
 - 2. [^art_879-2] de nommer l’administration et l’organe de révision;
-- 3. d’approuver le compte d’exploitation et le bilan, de même que, le cas échéant, de statuer sur la répartition de l’excédent actif;
+- 3. [^art_879-3] d’approuver le rapport annuel et les comptes consolidés
 - 4. de donner décharge aux administrateurs;
 - 5. de prendre toutes les décisions qui lui sont réservées par la loi ou les statuts.
 
 [^art_879-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 [^art_879-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_879-3]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### II. Votation par correspondance
 
@@ -12665,8 +12520,6 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 <sup>1</sup> L’administration de la société se compose de trois personnes au moins, qui doivent être en majorité des associés.
 
 <sup>2</sup> Les personnes morales et les sociétés commerciales ne peuvent être nommées comme telles; leurs représentants sont toutefois éligibles à leur place.
-
-###### 2. …
 
 ###### Art. 895[^art_895-1]
 
@@ -12983,9 +12836,11 @@ Les membres de la société qui entre dans une fédération ne peuvent être ast
 
 <sup>1</sup> Les préposés au registre du commerce et les autorités de surveillance immédiate sont personnellement responsables du dommage causé par leur faute ou celle des employés nommés par eux.
 
-<sup>2</sup> La responsabilité des autorités de surveillance est réglée de la même manière que celle des autorités de tutelle.
+<sup>2</sup> …[^art_928-1]
 
 <sup>3</sup> Les cantons sont tenus subsidiairement du dommage non réparé par les fonctionnaires responsables.
+
+[^art_928-1]: Abrogé par le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), avec effet au 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ##### III. Ordonnances
 
@@ -13095,7 +12950,7 @@ Le Conseil fédéral édicte les prescriptions particulières concernant l’ins
 
 <sup>3</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il peut prévoir que le numéro d’identification des entreprises figure, avec la raison de commerce, sur les lettres, les notes de commande et les factures.
 
-[^art_936a-1]: Introduit par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion (RO 2004 2617; FF 2000 3995). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 juin 2010 sur le numéro d’identification des entreprises, en vigueur depuis le 1er janv. 2011 (RO 2010 4989; FF 2009 7093).
+[^art_936a-1]: Introduit par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion (RO 2004 2617; FF 2000 3995). Nouvelle teneur selon le ch. 1 de l'annexe à la LF du 18 juin 2010 sur le numéro d’identification des entreprises, en vigueur depuis le 1er janv. 2011 (RO 2010 4989; FF 2009 7093).
 [^art_936a-2]: RS 431.03
 
 ##### V. Modifications
@@ -13216,7 +13071,7 @@ Celui qui, intentionnellement ou par négligence, ne procède pas à une inscrip
 
 <sup>3</sup> La raison de commerce ne doit pas comprendre d’adjonction pouvant faire présumer l’existence d’une société.
 
-[^art_945-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_945-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
 
 ###### 2. Droit exclusif d’user de <br>la raison inscrite
 
@@ -13320,74 +13175,486 @@ Le préposé au registre du commerce doit inviter d’office les intéressés à
 
 <sup>2</sup> Celui qui subit un préjudice du fait de l’usage indu d’une raison de commerce peut demander au juge d’y mettre fin et, s’il y a faute, réclamer des dommages-intérêts.
 
-### Titre trente-deuxième: De la comptabilité commerciale
+### Titre trente-deuxième:[^titre_trente_deuxième_de_la_comptabilité-1] De la comptabilité commerciale et de la présentation <br>des comptes
 
-#### A. Obligation <br>de tenir et de conserver les livres
+[^titre_trente_deuxième_de_la_comptabilité-1]: Nouvelle teneur selon le ch. I 2 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407). Voir aussi les disp. trans. à la fin du texte.
 
-##### Art. 957[^art_957-1]
+#### Chapitre I Dispositions générales
 
-<sup>1</sup> Quiconque a l’obligation de faire inscrire sa raison de commerce au registre du commerce doit tenir et conserver, conformément aux principes de régularité, les livres exigés par la nature et l’étendue de ses affaires; ceux-ci refléteront à la fois la situation financière de l’entreprise, l’état des dettes et des créances se rattachant à l’exploitation, de même que le résultat des exercices annuels.
+##### A. Obligation <br>de tenir une comptabilité et de présenter <br>des comptes
 
-<sup>2</sup> Les livres, les pièces comptables et la correspondance peuvent être tenus et conservés par écrit, par un moyen électronique ou par un moyen comparable, pour autant que la conformité avec la transaction de base soit garantie.
+###### Art. 957
 
-<sup>3</sup> Le compte d’exploitation et le bilan doivent être conservés par écrit et signés. Les autres livres, les pièces comptables et la correspondance peuvent être conservés également par un moyen électronique ou par un moyen comparable, pour autant qu’ils puissent être rendus lisibles en tout temps.
+<sup>1</sup> Doivent tenir une comptabilité et présenter des comptes conformément au présent chapitre:
 
-<sup>4</sup> …[^art_957-2]
+- 1. les entreprises individuelles et les sociétés de personnes qui ont réalisé un chiffre d’affaires supérieur à 500 000 francs lors du dernier exercice;
+- 2. les personnes morales.
 
-<sup>5</sup> Le Conseil fédéral peut préciser les modalités.
+<sup>2</sup> Les entreprises suivantes ne tiennent qu’une comptabilité des recettes et des dépenses ainsi que du patrimoine:
 
-[^art_957-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er juin 2002 (RO 2002 949; FF 1999 4753).
-[^art_957-2]: Abrogé par ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+- 1. les entreprises individuelles et les sociétés de personnes qui ont réalisé un chiffre d’affaires inférieur à 500 000 francs lors du dernier exercice;
+- 2. les associations et les fondations qui n’ont pas l’obligation de requérir leur inscription au registre du commerce;
+- 3. les fondations dispensées de l’obligation de désigner un organe de révision en vertu de l’art. 83*b*, al. 2, CC[^art_957-1].
 
-#### B. Règles <br>concernant le bilan
+<sup>3</sup> Le principe de régularité de la comptabilité s’applique par analogie aux entreprises visées à l’al. 2.
 
-##### I. Obligation de dresser un bilan
+[^art_957-1]: RS 210
+
+##### B. Comptabilité
+
+###### Art. 957*a*
+
+<sup>1</sup> La comptabilité constitue la base de l’établissement des comptes. Elle enregistre les transactions et les autres faits nécessaires à la présentation du patrimoine, de la situation financière et des résultats de l’entreprise (situation économique).
+
+<sup>2</sup> La comptabilité est tenue conformément au principe de régularité, qui comprend notamment:
+
+- 1. l’enregistrement intégral, fidèle et systématique des transactions et des autres faits nécessaires au sens de l’al. 1;
+- 2. la justification de chaque enregistrement par une pièce comptable;
+- 3. la clarté;
+- 4. l’adaptation à la nature et à la taille de l’entreprise;
+- 5. la traçabilité des enregistrements comptables.
+
+<sup>3</sup> On entend par pièce comptable tout document écrit, établi sur support papier, sur support électronique ou sous toute forme équivalente, qui permet la vérification de la transaction ou du fait qui est l’objet de l’enregistrement.
+
+<sup>4</sup> La comptabilité est tenue dans la monnaie nationale ou dans la monnaie la plus importante au regard des activités de l’entreprise.
+
+<sup>5</sup> Elle est tenue dans l’une des langues nationales ou en anglais. Elle peut être établie sur support papier, sur support électronique ou sous toute forme équivalente.
+
+##### C. Présentation des comptes
+
+###### I. But et contenu
 
 ###### Art. 958
 
-<sup>1</sup> Toute personne astreinte à tenir des livres doit dresser un inventaire et un bilan au début de son entreprise, ainsi qu’un inventaire, un compte d’exploitation et un bilan à la fin de chaque exercice annuel.
+<sup>1</sup> Les comptes doivent présenter la situation économique de l’entreprise de façon qu’un tiers puisse s’en faire une opinion fondée.
 
-<sup>2</sup> L’inventaire, le compte d’exploitation et le bilan sont clos dans un délai répondant aux nécessités d’une marche régulière de l’entreprise.
+<sup>2</sup> Les comptes sont présentés dans le rapport de gestion. Ce dernier contient les comptes annuels individuels (comptes annuels) qui se composent du bilan, du compte de résultat et de l’annexe. Les dispositions applicables aux grandes entreprises et aux groupes sont réservées.
 
-##### II. Principes <br>à observer
+<sup>3</sup> Le rapport de gestion est établi et soumis dans les six mois qui suivent la fin de l’exercice à l’organe ou aux personnes qui ont la compétence de l’approuver. Il est signé par le président de l’organe supérieur de direction ou d’administration et par la personne qui répond de l’établissement des comptes au sein de l’entreprise.
 
-###### 1. Clarté et <br>sincérité du bilan
+###### II. Règles fondamentales de l’établissement des comptes
+
+###### 1. Principe de continuité de l’exploitation
+
+###### Art. 958*a*
+
+<sup>1</sup> Les comptes sont établis selon l’hypothèse que l’entreprise poursuivra ses activités dans un avenir prévisible.
+
+<sup>2</sup> Si la cessation de tout ou partie de l’activité de l’entreprise est envisagée ou paraît inévitable dans les douze mois qui suivent la date du bilan, les comptes sont dressés sur la base des valeurs de liquidation pour les parties concernées de l’entreprise. Des provisions sont constituées au titre des charges induites par la cessation ou la réduction de l’activité.
+
+<sup>3</sup> Les dérogations au principe de continuité de l’exploitation et leur influence sur la situation économique de l’entreprise sont commentées dans l’annexe aux comptes annuels.
+
+###### 2. Principes de <br>la délimitation périodique et <br>du rattachement <br>des charges <br>aux produits
+
+###### Art. 958*b*
+
+<sup>1</sup> Les charges et les produits sont présentés conformément aux principes de la délimitation périodique et du rattachement des charges aux produits.
+
+<sup>2</sup> Si les produits nets des ventes des biens et des prestations de services ou les produits financiers ne dépassent pas 100 000 francs, il est possible de déroger au principe de la délimitation périodique et d’établir une comptabilité de dépenses et de recettes.
+
+###### III. Principe de régularité
+
+###### Art. 958*c*
+
+<sup>1</sup> L’établissement régulier des comptes est régi en particulier par les principes suivants:
+
+- 1. la clarté et l’intelligibilité;
+- 2. l’intégralité;
+- 3. la fiabilité;
+- 4. l’importance relative;
+- 5. la prudence;
+- 6. la permanence de la présentation et des méthodes d’évaluation;
+- 7. l’interdiction de la compensation entre les actifs et les passifs et entre les charges et les produits.
+
+<sup>2</sup> Le montant de chaque poste présenté dans le bilan et dans l’annexe est justifié par un inventaire ou d’une autre manière.
+
+<sup>3</sup> La présentation des comptes est adaptée aux particularités de l’entreprise et de la branche, dans le respect du contenu minimal prévu par la loi.
+
+##### IV. Présentation, monnaie et langue
+
+###### Art. 958*d*
+
+<sup>1</sup> Le bilan et le compte de résultat peuvent être présentés sous forme de tableau ou de liste. Il n’y a pas lieu de présenter séparément les postes qui affichent un montant nul ou insignifiant.
+
+<sup>2</sup> Dans les comptes annuels, les chiffres de l’exercice précédent figurent en regard des valeurs de l’exercice sous revue.
+
+<sup>3</sup> Les comptes sont établis dans la monnaie nationale ou dans la monnaie la plus importante au regard des activités de l’entreprise. S’ils ne sont pas établis dans la monnaie nationale, les contre-valeurs en monnaie nationale doivent aussi être indiquées. Les cours de conversion utilisés sont mentionnés et éventuellement commentés dans l’annexe.
+
+<sup>4</sup> Les comptes sont établis dans une langue nationale ou en anglais.
+
+##### D. Publication et consultation
+
+###### Art. 958*e*
+
+<sup>1</sup> Les comptes annuels individuels et les comptes annuels consolidés accompagnés des rapports de révision sont publiés dans la Feuille officielle suisse du commerce ou délivrés à toute personne qui en fait la demande dans les douze mois qui suivent leur approbation, à ses frais, lorsque l’entreprise répond à l’une des conditions suivantes:
+
+- 1. elle est débitrice d’un emprunt par obligations;
+- 2. elle a des titres de participation cotés en bourse.
+
+<sup>2</sup> Les autres entreprises doivent reconnaître à tout créancier qui fait valoir un intérêt digne de protection le droit de consulter le rapport de gestion et les rapports de révision. En cas de litige, le juge tranche.
+
+##### E. Tenue et conservation <br>des livres
+
+###### Art. 958*f*
+
+<sup>1</sup> Les livres et les pièces comptables ainsi que le rapport de gestion et le rapport de révision sont conservés pendant dix ans. Ce délai court à partir de la fin de l’exercice.
+
+<sup>2</sup> Un exemplaire imprimé et signé du rapport de gestion et du rapport de révision sont conservés.
+
+<sup>3</sup> Les livres et les pièces comptables peuvent être conservés sur support papier, sur support électronique ou sous toute forme équivalente, pour autant que le lien avec les transactions et les autres faits sur lesquels ils portent soit garanti et que leur lecture reste possible en toutes circonstances.
+
+<sup>4</sup> Le Conseil fédéral édicte les dispositions relatives aux livres à tenir, aux principes régissant leur tenue et leur conservation et aux supports d’information pouvant être utilisés.
+
+#### Chapitre II Comptes annuels
+
+##### A. Bilan
+
+###### I. But du bilan, conditions pour la comptabilisation au bilan
 
 ###### Art. 959
 
-Le compte d’exploitation et le bilan annuel sont dressés conformément aux principes généralement admis dans le commerce; ils doivent être complets, clairs et faciles à consulter, afin que les intéressés puissent se rendre compte aussi exactement que possible de la situation économique de l’entreprise.
+<sup>1</sup> Le bilan reflète l’état du patrimoine et la situation financière de l’entreprise à la date du bilan. Il se compose de l’actif et du passif.
 
-###### 2. Evaluations
+<sup>2</sup> L’actif comprend les éléments du patrimoine dont l’entreprise peut disposer en raison d’événements passés, dont elle attend un flux d’avantages économiques et dont la valeur peut être estimée avec un degré de fiabilité suffisant. Aucun autre élément du patrimoine ne peut être porté au bilan.
+
+<sup>3</sup> L’actif circulant comprend la trésorerie et les actifs qui seront vraisemblablement réalisés au cours des douze mois suivant la date du bilan, dans le cycle normal des affaires ou d’une autre manière. Tous les autres actifs sont classés dans l’actif immobilisé.
+
+<sup>4</sup> Le passif comprend les capitaux étrangers et les capitaux propres.
+
+<sup>5</sup> Les capitaux étrangers comprennent les dettes qui résultent de faits passés, qui entraînent un flux probable d’avantages économiques à la charge de l’entreprise et dont la valeur peut être estimée avec un degré de fiabilité suffisant.
+
+<sup>6</sup> Les capitaux étrangers à court terme comprennent les dettes qui seront vraisemblablement exigibles dans les douze mois suivant la date du bilan ou dans le cycle normal des affaires. Toutes les autres dettes sont classées dans les capitaux étrangers à long terme.
+
+<sup>7</sup> Les capitaux propres sont présentés et structurés en fonction de la forme juridique de l’entreprise.
+
+###### II. Structure minimale
+
+###### Art. 959*a*
+
+<sup>1</sup> L’actif du bilan est présenté par ordre de liquidité décroissante; il comporte au moins les postes ci-après, indiqués séparément et selon la structure suivante:
+
+- 1. actif circulant:
+  - a. trésorerie et actifs cotés en bourse détenus à court terme,
+  - b. créances résultant de la vente de biens et de prestations de services,
+  - c. autres créances à court terme,
+  - d. stocks et prestations de services non facturées,
+  - e. actifs de régularisation;
+- 2. actif immobilisé:
+  - a. immobilisations financières,
+  - b. participations,
+  - c. immobilisations corporelles,
+  - d. immobilisations incorporelles,
+  - e. capital social ou capital de la fondation non libéré.
+
+<sup>2</sup> Le passif du bilan est présenté par ordre d’exigibilité croissante; il comporte au moins les postes ci-après, indiqués séparément et selon la structure suivante:
+
+- 1. capitaux étrangers à court terme:
+  - a. dettes résultant de l’achat de biens et de prestations de services,
+  - b. dettes à court terme portant intérêt,
+  - c. autres dettes à court terme,
+  - d. passifs de régularisation;
+- 2. capitaux étrangers à long terme:
+  - a. dettes à long terme portant intérêt,
+  - b. autres dettes à long terme,
+  - c. provisions et postes analogues prévus par la loi;
+- 3. capitaux propres:
+  - a. capital social ou capital de la fondation, le cas échéant ventilé par catégories de droits de participation,
+  - b. réserve légale issue du capital,
+  - c. réserve légale issue du bénéfice,
+  - d. réserves facultatives issues du bénéfice ou pertes cumulées, en diminution des capitaux propres,
+  - e. propres parts du capital, en diminution des capitaux propres.
+
+<sup>3</sup> Le bilan ou l’annexe font apparaître d’autres postes si ceux-ci sont importants pour l’évaluation du patrimoine ou de la situation financière par des tiers ou si cela répond aux usages dans le secteur d’activité de l’entreprise.
+
+<sup>4</sup> Les créances et les dettes envers les détenteurs de participations directes et indirectes, envers les organes et envers les sociétés dans lesquelles l’entreprise détient une participation directe ou indirecte sont présentées séparément dans le bilan ou dans l’annexe.
+
+##### B. Compte de résultat; structure minimale
+
+###### Art. 959*b*
+
+<sup>1</sup> Le compte de résultat reflète les résultats de l’entreprise durant l’exercice. Il peut être établi selon la méthode de l’affectation des charges par nature (compte de résultat par nature) ou selon la méthode de l’affectation des charges par fonction (compte de résultat par fonction).
+
+<sup>2</sup> Le compte de résultat par nature comporte au moins les postes ciaprès, indiqués séparément et selon la structure suivante:
+
+- 1. produits nets des ventes de biens et de prestations de services;
+- 2. variation des stocks de produits finis et semi-finis et variation des prestations de services non facturées;
+- 3. charges de matériel;
+- 4. charges de personnel;
+- 5. autres charges d’exploitation;
+- 6. amortissements et corrections de valeur sur les postes de l’actif immobilisé;
+- 7. charges et produits financiers;
+- 8. charges et produits hors exploitation;
+- 9. charges et produits exceptionnels, uniques ou hors période;
+- 10. impôts directs;
+- 11. bénéfice ou perte de l’exercice.
+
+<sup>3</sup> Le compte de résultat par fonction comporte au moins les postes ciaprès, indiqués séparément et selon la structure suivante:
+
+- 1. produits nets des ventes de biens et de prestations de services;
+- 2. coûts d’acquisition ou de production des biens et prestations de services vendus;
+- 3. charges d’administration et de distribution;
+- 4. charges et produits financiers;
+- 5. charges et produits hors exploitation;
+- 6. charges et produits exceptionnels, uniques ou hors période;
+- 7. impôts directs;
+- 8. bénéfice ou perte de l’exercice.
+
+<sup>4</sup> Lorsque le compte de résultat est établi selon la méthode de l’affectation des charges par fonction, les charges de personnel ainsi que les amortissements et corrections de valeur sur les postes de l’actif immobilisé doivent être indiqués séparément dans l’annexe.
+
+<sup>5</sup> Le compte de résultat ou l’annexe font apparaître d’autres postes si ceux-ci sont importants pour l’évaluation des résultats par des tiers ou si cela répond aux usages dans le secteur d’activité de l’entreprise.
+
+##### C. Annexe
+
+###### Art. 959*c*
+
+<sup>1</sup> L’annexe complète et commente les informations données dans les comptes annuels. Elle contient:
+
+- 1. des informations sur les principes comptables appliqués, lorsqu’ils ne sont pas prescrits par la loi;
+- 2. des informations, une structure détaillée et des commentaires concernant certains postes du bilan et du compte de résultat;
+- 3. le montant global provenant de la dissolution des réserves de remplacement et des réserves latentes supplémentaires dissoutes, dans la mesure où il dépasse le montant global des réserves similaires nouvellement créées, si la présentation du résultat économique s’en trouve sensiblement améliorée;
+- 4. les autres informations prescrites par la loi.
+
+<sup>2</sup> L’annexe comporte également les indications suivantes, à moins qu’elles ne ressortent directement du bilan ou du compte de résultat:
+
+- 1. la raison de commerce ou le nom, la forme juridique et le siège de l’entreprise;
+- 2. le cas échéant, une déclaration attestant que la moyenne annuelle des emplois à plein temps n’est pas supérieure, selon le cas, à 10, à 50 ou à 250;
+- 3. la raison de commerce, la forme juridique et le siège des entreprises dans lesquelles une participation directe ou une participation indirecte importante est détenue, ainsi que la part du capital et la part des droits de vote;
+- 4. le nombre de parts de son propre capital détenues par l’entreprise et par les entreprises dans lesquelles elle a des participations;
+- 5. l’acquisition et l’aliénation par l’entreprise de ses propres parts sociales et les conditions auxquelles elles ont été acquises ou aliénées;
+- 6. la valeur résiduelle des dettes découlant d’opérations de crédit-bail assimilables à des contrats de vente et des autres dettes résultant d’opérations de crédit-bail, dans la mesure où celles-ci n’échoient pas ni ne peuvent être dénoncées dans les douze mois qui suivent la date du bilan;
+- 7. les dettes envers des institutions de prévoyance;
+- 8. le montant total des sûretés constituées en faveur de tiers;
+- 9. le montant total des actifs engagés en garantie des dettes de l’entreprise et celui des actifs grevés d’une réserve de propriété;
+- 10. les obligations légales ou effectives pour lesquelles une perte d’avantages économiques apparaît improbable ou est d’une valeur qui ne peut être estimée avec un degré de fiabilité suffisant (engagement conditionnel);
+- 11. le nombre et la valeur des droits de participation ou des options sur de tels droits accordés aux membres de l’ensemble des organes de direction ou d’administration ainsi qu’aux collaborateurs;
+- 12. les explications relatives aux postes extraordinaires, uniques ou hors période du compte de résultat;
+- 13. les événements importants survenus après la date du bilan;
+- 14. en cas de démission de l’organe de révision avant le terme de son mandat, les raisons de ce retrait.
+
+<sup>3</sup> Les entreprises individuelles et les sociétés de personnes ne sont pas tenues d’établir une annexe si elles ne sont pas soumises aux dispositions régissant l’établissement des comptes des grandes entreprises. Si les dispositions sur la structure minimale du bilan et du compte de résultat requièrent des informations supplémentaires et que l’entreprise n’établit pas d’annexe, elle fournit directement les informations requises dans le bilan ou dans le compte de résultat.
+
+<sup>4</sup> Les entreprises débitrices d’emprunts par obligations indiquent séparément le montant, le taux d’intérêt, l’échéance et les autres conditions de chacun de ces emprunts.
+
+##### D. Evaluation
+
+###### I. Principes
 
 ###### Art. 960
 
-<sup>1</sup> Les articles de l’inventaire, du compte d’exploitation et du bilan sont exprimés en monnaie suisse.
+<sup>1</sup> En règle générale, les éléments de l’actif et les dettes sont évalués individuellement s’ils sont importants et qu’en raison de leur similitude, ils ne sont habituellement pas regroupés.
 
-<sup>2</sup> La valeur de tous les éléments de l’actif ne peut y figurer pour un chiffre dépassant celui qu’ils représentent pour l’entreprise à la date du bilan.
+<sup>2</sup> L’évaluation doit être prudente, mais ne doit pas empêcher une appréciation fiable de la situation économique de l’entreprise.
 
-<sup>3</sup> Demeurent réservées les dispositions contraires qui s’appliquent aux sociétés anonymes, aux sociétés en commandite par actions, aux sociétés à responsabilité limitée et aux sociétés coopératives d’assurance et de crédit.
+<sup>3</sup> Lorsque des indices concrets laissent supposer que des actifs sont surévalués ou que des provisions sont insuffisantes, les valeurs doivent être vérifiées et, le cas échéant, adaptées.
 
-##### III. Signature
+##### II. Actifs
 
-###### Art. 961[^art_961-1]
+###### 1. En général
 
-Le compte d’exploitation et le bilan sont signés par le chef d’entreprise ou, le cas échéant, par tous les associés personnellement responsables; s’il s’agit de sociétés anonymes, de sociétés en commandite par actions, de sociétés à responsabilité limitée ou de sociétés coopératives, ils sont signés par les personnes chargées de la gestion.
+###### Art. 960*a*
 
-[^art_961-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er juin 2002 (RO 2002 949; FF 1999 4753).
+<sup>1</sup> Lors de sa première comptabilisation, un actif est évalué au plus à son coût d’acquisition ou à son coût de revient.
 
-#### C. Durée de conservation
+<sup>2</sup> Lors des évaluations subséquentes, la valeur de l’actif ne peut être supérieure à son coût d’acquisition ou à son coût de revient. Les dispositions relatives à certaines catégories d’actifs sont réservées.
 
-##### Art. 962[^art_962-1]
+<sup>3</sup> Les pertes de valeur dues à l’utilisation de l’actif et au facteur temps sont comptabilisées par le biais des amortissements, celles dues à d’autres facteurs, par le biais de corrections de valeur. Les corrections de valeur et les amortissements sont calculés conformément aux principes généralement admis dans le commerce. Ils sont imputés directement ou indirectement sur l’actif visé, à charge du compte de résultat; leur comptabilisation au passif est prohibée.
 
-<sup>1</sup> Les livres, les pièces comptables et la correspondance doivent être conservés pendant dix ans.
+<sup>4</sup> Des amortissements et corrections de valeur supplémentaires peuvent être opérés à des fins de remplacement et pour assurer la prospérité de l’entreprise à long terme. L’entreprise peut, pour les mêmes motifs, renoncer à dissoudre des amortissements ou des corrections de valeur qui ne sont plus justifiés.
 
-<sup>2</sup> Le délai commence à courir à partir de la fin de l’exercice annuel au cours duquel les dernières inscriptions ont été faites, les pièces comptables établies et la correspondance reçue ou expédiée.
+###### 2. Actifs ayant un prix courant observable
 
-[^art_962-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er juin 2002 (RO 2002 949; FF 1999 4753).
+###### Art. 960*b*
 
-##### Art. 963[^art_963-1]
+<sup>1</sup> Lors des évaluations subséquentes, les actifs cotés en bourse ou ayant un autre prix courant observable sur un marché actif peuvent être évalués au cours du jour ou au prix courant à la date du bilan, même si ce cours est supérieur à la valeur nominale ou au coût d’acquisition. L’entreprise qui fait usage de ce droit évalue tous les actifs du même poste du bilan qui sont liés à un prix courant observable au cours du jour ou au prix courant à la date du bilan. Elle indique ce choix dans l’annexe. La valeur totale des actifs ayant un prix courant observable fait apparaître séparément la valeur des titres et celle des autres actifs.
 
-[^art_963-1]: Abrogé par ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+<sup>2</sup> Lorsque des actifs sont évalués au cours du jour ou au prix courant à la date du bilan, une correction de valeur peut être constituée à charge du compte de résultat afin de tenir compte de la fluctuation des cours. Ces corrections de valeur ne sont cependant pas autorisées si elles conduisent à la comptabilisation d’une valeur inférieure au coût d’acquisition ou, s’il est plus bas, au cours boursier. Le montant total des réserves de fluctuation doit apparaître séparément dans le bilan ou dans l’annexe.
+
+###### 3. Stocks et prestations de services non facturées
+
+###### Art. 960*c*
+
+<sup>1</sup> Lors des évaluations subséquentes, les stocks et les prestations de services non facturées sont comptabilisés à la valeur vénale diminuée des coûts résiduels prévisibles à la date du bilan si cette valeur est inférieure au coût d’acquisition ou au coût de revient.
+
+<sup>2</sup> Par stocks, on entend les matières premières, les produits en cours de fabrication, les produits finis et les marchandises.
+
+###### 4. Actif <br>immobilisé
+
+###### Art. 960*d*
+
+<sup>1</sup> L’actif immobilisé comprend les valeurs acquises en vue d’une utilisation ou d’une détention à long terme.
+
+<sup>2</sup> Par long terme, on entend une période de plus de douze mois.
+
+<sup>3</sup> Par participation, on entend les parts du capital d’une autre entreprise qui sont détenues à long terme et confèrent au détenteur une influence notable. L’influence est présumée notable lorsque les parts de capital détenues donnent droit à au moins 20 % des droits de vote.
+
+###### III. Dettes
+
+###### Art. 960*e*
+
+<sup>1</sup> Les dettes sont comptabilisées à leur valeur nominale.
+
+<sup>2</sup> Lorsque, en raison d’événements passés, il faut s’attendre à une perte d’avantages économiques pour l’entreprise lors d’exercices futurs, il y a lieu de constituer des provisions à charge du compte de résultat, à hauteur du montant vraisemblablement nécessaire.
+
+<sup>3</sup> En outre, des provisions peuvent être constituées notamment aux titres suivants:
+
+- 1. charges régulières découlant des obligations de garantie;
+- 2. remise en état des immobilisations corporelles;
+- 3. restructurations;
+- 4. mesures prises pour assurer la prospérité de l’entreprise à long terme.
+
+<sup>4</sup> Les provisions qui ne se justifient plus ne doivent pas obligatoirement être dissoutes.
+
+#### Chapitre III <br>Présentation des comptes des grandes entreprises
+
+##### A. Exigences supplémentaires concernant <br>le rapport de gestion
+
+###### Art. 961
+
+Les entreprises que la loi soumet au contrôle ordinaire ont les obligations suivantes:
+
+- 1. fournir des informations supplémentaires dans l’annexe aux comptes annuels;
+- 2. intégrer un tableau des flux de trésorerie dans leurs comptes annuels;
+- 3. rédiger un rapport annuel.
+
+##### B. Mentions supplémentaires dans l’annexe aux comptes annuels
+
+###### Art. 961*a*
+
+L’annexe aux comptes annuels fournit des informations supplémentaires sur les faits suivants:
+
+- 1. la ventilation des dettes à long terme portant intérêt, selon leur exigibilité, à savoir de un à cinq ans et plus de cinq ans;
+- 2. le montant des honoraires versés à l’organe de révision pour les prestations en matière de révision, d’une part, et pour les autres prestations de services, d’autre part.
+
+##### C. Tableau des flux de trésorerie
+
+###### Art. 961*b*
+
+Le tableau des flux de trésorerie présente séparément les flux de trésorerie liés aux activités d’exploitation, aux activités d’investissement et aux activités de financement.
+
+##### D. Rapport annuel
+
+###### Art. 961*c*
+
+<sup>1</sup> Le rapport annuel présente la marche des affaires et la situation économique de l’entreprise, le cas échéant de son groupe de sociétés, à la fin de l’exercice; il souligne les aspects qui n’apparaissent pas dans les comptes annuels.
+
+<sup>2</sup> Le rapport annuel précise en particulier les éléments suivants:
+
+- 1. la moyenne annuelle des emplois à plein temps;
+- 2. la réalisation d’une évaluation des risques;
+- 3. l’état des commandes et des mandats;
+- 4. les activités de recherche et développement;
+- 5. les événements exceptionnels;
+- 6. les perspectives de l’entreprise.
+
+<sup>3</sup> Le rapport annuel ne doit pas être en contradiction avec la situation économique présentée dans les comptes annuels.
+
+##### E. Simplification des comptes consolidés
+
+###### Art. 961*d*
+
+<sup>1</sup> L’entreprise peut renoncer aux mentions supplémentaires dans l’annexe aux comptes annuels, au tableau des flux de trésorerie et au rapport annuel lorsqu’elle-même ou une personne morale qui la contrôle établit des comptes consolidés conformément à une norme reconnue.
+
+<sup>2</sup> Les personnes suivantes peuvent exiger des comptes établis conformément au présent chapitre:
+
+- 1. les associés, s’ils représentent ensemble au moins 10 % du capital social;
+- 2. 10 % des membres de la société coopérative ou 20 % des membres de l’association;
+- 3. tout associé ou membre qui répond personnellement des dettes de l’entreprise ou est soumis à l’obligation de faire des versements supplémentaires.
+
+#### Chapitre IV <br>Etats financiers établis selon une norme comptable <br>reconnue
+
+##### A. En général
+
+###### Art. 962
+
+<sup>1</sup> En plus des comptes annuels qu’elles établissent conformément au présent titre, les entreprises suivantes sont tenues de dresser des états financiers selon une norme reconnue:
+
+- 1. les sociétés dont les titres sont cotés en bourse, lorsque la bourse l’exige;
+- 2. les sociétés coopératives, lorsqu’elles comptent au moins 2000 membres;
+- 3. les fondations, lorsque la loi les soumet au contrôle ordinaire.
+
+<sup>2</sup> Les personnes suivantes peuvent en outre exiger l’établissement d’états financiers selon une norme reconnue:
+
+- 1. les associés, s’ils représentent ensemble au moins 20 % du capital social;
+- 2. 10 % des membres de la société coopérative ou 20 % des membres de l’association;
+- 3. tout associé ou membre qui répond personnellement des dettes de l’entreprise ou est soumis à l’obligation de faire des versements supplémentaires.
+
+<sup>3</sup> L’obligation de dresser des états financiers selon une norme reconnue s’éteint lorsque l’entreprise présente des comptes consolidés établis selon une norme reconnue.
+
+<sup>4</sup> Le choix d’une norme reconnue incombe à l’organe supérieur de direction ou d’administration à moins que les statuts, le contrat de société ou l’acte de fondation n’en disposent autrement ou que l’organe suprême ne désigne lui-même une norme reconnue.
+
+##### B. Normes comptables reconnues
+
+###### Art. 962*a*
+
+<sup>1</sup> Si les états financiers sont dressés selon une norme comptable reconnue, ils indiquent laquelle.
+
+<sup>2</sup> La norme reconnue qui a été choisie est appliquée dans son intégralité et pour l’ensemble des états financiers.
+
+<sup>3</sup> Le respect de la norme reconnue est vérifié par un expert-réviseur agréé. Les états financiers sont soumis au contrôle ordinaire.
+
+<sup>4</sup> Les états financiers dressés selon une norme reconnue sont présentés à l’organe suprême lors de l’approbation des comptes annuels mais ne nécessitent aucune approbation.
+
+<sup>5</sup> Le Conseil fédéral désigne les normes reconnues. Il peut fixer les conditions à remplir pour choisir une norme ou pour en changer.
+
+#### Chapitre V Comptes consolidés
+
+##### A. Obligation
+
+###### Art. 963
+
+<sup>1</sup> Toute personne morale tenue d’établir des comptes qui contrôle une ou plusieurs entreprises tenues d’établir des comptes doit inclure dans son rapport de gestion des comptes annuels consolidés (comptes consolidés) portant sur l’ensemble des entreprises qu’elle contrôle.
+
+<sup>2</sup> Une personne morale est réputée contrôler une autre entreprise si elle satisfait à l’une des conditions suivantes:
+
+- 1. elle dispose directement ou indirectement de la majorité des voix au sein de l’organe suprême;
+- 2. elle dispose directement ou indirectement du droit de désigner ou de révoquer la majorité des membres de l’organe supérieur de direction ou d’administration;
+- 3. elle peut exercer une influence dominante en vertu des statuts, de l’acte de fondation, d’un contrat ou d’instruments analogues.
+
+<sup>3</sup> La norme comptable reconnue conformément à l’art. 963*b* peut déterminer les entreprises qui ont l’obligation d’établir des comptes consolidés.
+
+<sup>4</sup> Les associations, les fondations et les sociétés coopératives peuvent transférer l’obligation d’établir des comptes consolidés à une entreprise contrôlée si celle-ci réunit toutes les autres entreprises sous une direction unique par la détention d’une majorité des voix ou d’une autre manière et prouve qu’elle les contrôle effectivement.
+
+##### B. Libération
+
+###### Art. 963*a*
+
+<sup>1</sup> Une personne morale est libérée de l’obligation de dresser des comptes consolidés si elle satisfait à l’une des conditions suivantes:
+
+- 1. au cours de deux exercices successifs, la personne morale et les entreprises qu’elle contrôle ne dépassent pas ensemble deux des valeurs suivantes:
+  - a. total du bilan: 20 millions de francs,
+  - b. chiffre d’affaires: 40 millions de francs,
+  - c. effectif: 250 emplois à plein temps en moyenne annuelle;
+- 2. elle est contrôlée par une entreprise dont les comptes consolidés sont établis conformément au droit suisse ou à des dispositions équivalentes du droit étranger et sont soumis au contrôle ordinaire;
+- 3. elle a transféré l’obligation de dresser des comptes consolidés à une entreprise qu’elle contrôle au sens de l’art. 963, al. 4.
+
+<sup>2</sup> La personne morale reste néanmoins tenue d’établir des comptes consolidés si elle satisfait à l’une des conditions suivantes:
+
+- 1. cette opération est nécessaire pour garantir une appréciation fiable de sa situation économique;
+- 2. des associés représentant au moins 20 % du capital social, 10 % des membres de la société coopérative, 10 % des membres de l’association l’exigent;
+- 3. un associé ou un membre de l’association répondant personnellement des dettes de l’entreprise ou soumis à une obligation de faire des versements supplémentaires l’exige;
+- 4. l’autorité de surveillance de la fondation l’exige.
+
+<sup>3</sup> Lorsqu’une personne morale n’établit pas de comptes consolidés en vertu de l’al. 1, ch. 2, elle est tenue de communiquer les comptes consolidés de la société mère conformément aux dispositions applicables à ses propres comptes annuels.
+
+##### C. Normes comptables reconnues
+
+###### Art. 963*b*
+
+<sup>1</sup> Les comptes consolidés des entreprises suivantes sont établis selon une norme comptable reconnue:
+
+- 1. les sociétés dont les titres sont cotés en bourse, lorsque la bourse l’exige;
+- 2. les sociétés coopératives, lorsqu’elles comptent au moins 2000 membres;
+- 3. les fondations, lorsque la loi les soumet au contrôle ordinaire.
+
+<sup>2</sup> L’art. 962*a*, al. 1 à 3, et 5, est applicable par analogie.
+
+<sup>3</sup> Les comptes consolidés des autres entreprises sont soumis au principe de régularité. Dans l’annexe aux comptes consolidés, l’entreprise mentionne les règles d’évaluation appliquées. Lorsqu’elle s’en écarte, elle l’indique dans l’annexe et fournit d’une autre manière les indications rendant compte de l’état du patrimoine, de la situation financière et des résultats du groupe.
+
+<sup>4</sup> Dans les cas suivants, l’entreprise reste tenue d’établir des comptes consolidés selon une norme comptable reconnue:
+
+- 1. des associés représentant ensemble au moins 20 % du capital social, 10 % des membres de la société coopérative ou 20 % des membres de l’association l’exigent;
+- 2. un associé ou un membre de l’association qui répond personnellement des dettes de l’entreprise ou est soumis à une obligation de faire des versements supplémentaires l’exigent;
+- 3. l’autorité de surveillance de la fondation l’exige.
 
 ## Cinquième partie: Des papiers-valeurs[^cinquième_partie_des_papiers_valeurs-1]
 
@@ -13487,7 +13754,7 @@ Demeurent réservées les règles spéciales concernant les divers papiers-valeu
 
 <sup>3</sup> Le déposant peut, sans le concours ni le consentement des autres déposants, exiger en tout temps la remise de papiers-valeurs à charge du dépôt collectif à hauteur de sa quote-part.
 
-[^art_973a-1]: Introduit par le ch. 3 de l’annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^art_973a-1]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 
 ###### II. Certificat global
 
@@ -13497,7 +13764,7 @@ Demeurent réservées les règles spéciales concernant les divers papiers-valeu
 
 <sup>2</sup> Le certificat global est un papier-valeur de même espèce que les papiers-valeurs qu’il remplace. Il appartient en copropriété aux propriétaires des titres qu’il remplace à proportion de leurs quote-parts respectives. L’art. 973*a*, al. 2, est applicable par analogie aux droits des copropriétaires.
 
-[^art_973b-1]: Introduit par le ch. 3 de l’annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^art_973b-1]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 
 ###### III. Droits-valeurs
 
@@ -13511,7 +13778,7 @@ Demeurent réservées les règles spéciales concernant les divers papiers-valeu
 
 <sup>4</sup> Le transfert des droits-valeurs exige une cession écrite. Leur nantissement est soumis aux règles relatives à l’engagement des créances.
 
-[^art_973c-1]: Introduit par le ch. 3 de l’annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^art_973c-1]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 
 #### Chapitre II: Des titres nominatifs
 
@@ -15773,15 +16040,41 @@ Le droit exclusif aux raisons de commerce qui ont été inscrites au registre du
 
 La disposition de la présente modification est applicable dès l’exercice qui commence avec l’entrée en vigueur de la présente modification ou qui la suit.
 
+##### Dispositions transitoires de la modification du <br>23 décembre 2011[^dispositions_transitoires_de_la_modifica-2]
+
+[^dispositions_transitoires_de_la_modifica-2]: RO 2012 6679; FF 2008 1407
+
+###### A. Règle générale
+
+###### Art. 1
+
+<sup>1</sup> Le titre final du code civil[^art_1-2] est applicable à la présente loi, sous réserve des dispositions suivantes.
+
+<sup>2</sup> La modification du 23 décembre 2011 s’applique dès son entrée en vigueur à toutes les sociétés existantes.
+
+[^art_1-2]: RS 210
+
+###### B. Comptabilité commerciale et présentation des comptes
+
+###### Art. 2
+
+<sup>1</sup> Le titre trente-deuxième est applicable à compter de l’exercice qui commence deux ans après l’entrée en vigueur de la présente modification.
+
+<sup>2</sup> Le total du bilan, le chiffre d’affaires et la moyenne annuelle des emplois à plein temps des deux exercices qui précèdent l’entrée en vigueur de la présente modification sont déterminants pour l’application des dispositions concernant les comptes des grandes entreprises.
+
+<sup>3</sup> Les dispositions relatives aux comptes consolidés sont applicables à compter de l’exercice qui commence trois ans après l’entrée en vigueur de la présente modification. Les deux exercices précédents sont déterminants pour la libération de l’obligation d’établir des comptes consolidés.
+
+<sup>4</sup> Lors de la première application des dispositions relatives à la présentation des comptes, l’entreprise peut renoncer à mentionner les chiffres des exercices précédents. Ensuite, seuls les chiffres de l’exercice précédent doivent être mentionnés. Si les chiffres des exercices antérieurs sont mentionnés, l’entreprise peut déroger au principe de permanence de la présentation et à la structure des comptes. Ce choix doit être commenté dans l’annexe.
+
 ##### Dispositions finales des titres huitième et huitièmebis[^dispositions_finales_des_titres_huitième-1]
 
 [^dispositions_finales_des_titres_huitième-1]: Introduites par le ch. II de la LF du 15 déc. 1989, en vigueur depuis le 1er juil. 1990 (RO 1990 802: FF 1985 I 1369).
 
 ###### Art. 1
 
-L’arrêté fédéral du 30 juin 1972[^art_1-2] instituant des mesures contre les abus dans le secteur locatif est abrogé.
+L’arrêté fédéral du 30 juin 1972[^art_1-3] instituant des mesures contre les abus dans le secteur locatif est abrogé.
 
-[^art_1-2]: [RO 1972 1531, 1977 1269, 1982 1234, 1987 1189]
+[^art_1-3]: [RO 1972 1531, 1977 1269, 1982 1234, 1987 1189]
 
 ###### Art. 2 à 4
 
@@ -15809,9 +16102,9 @@ L’arrêté fédéral du 30 juin 1972[^art_1-2] instituant des mesures contre l
 
 ###### Art. 1
 
-…[^art_1-3]
+…[^art_1-4]
 
-[^art_1-3]: Les mod. peuvent être consultées au RO 1971 1461.
+[^art_1-4]: Les mod. peuvent être consultées au RO 1971 1461.
 
 ###### Modification <br>du CC
 
@@ -15945,15 +16238,15 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 ##### Dispositions finales et transitoires des titres <br>vingt-quatrième à trente-troisième[^dispositions_finales_et_transitoires_des-1]
 
-[^dispositions_finales_et_transitoires_des-1]: Introduites par la LF du 18 déc. 1936, en vigueur depuis le 1er juil. 1937 (RO 53 185; FF 1928 I 233, 1932 I 217).
+[^dispositions_finales_et_transitoires_des-1]: Introduites par la LF du 18 déc. 1936 (RO 53 185; FF 1928 I 233, 1932 I 217).
 
 ###### A. Application du titre final
 
 ###### Art. 1
 
-Les dispositions du titre final du code civil[^art_1-4] sont applicables aux matières régies par la présente loi.
+Les dispositions du titre final du code civil[^art_1-5] sont applicables aux matières régies par la présente loi.
 
-[^art_1-4]: RS 210
+[^art_1-5]: RS 210
 
 ###### B. Adaptation des sociétés <br>de l’ancien droit au nouveau régime légal
 
@@ -15992,8 +16285,6 @@ Si des sociétés anonymes, sociétés en commandite par actions et sociétés c
 <sup>1</sup> Lorsque des difficultés économiques extraordinaires l’exigent, le Conseil fédéral peut prescrire que les personnes et sociétés tenues de dresser un bilan auront le droit de déroger aux règles prévues par le présent code en matière de bilan. La décision doit être publiée.
 
 <sup>2</sup> Lorsqu’une telle décision a été appliquée pour l’établissement d’un bilan, il en est fait mention dans ce dernier.
-
-###### II. …
 
 ###### Art. 6[^art_6-12]
 
@@ -16111,7 +16402,7 @@ Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes
 
 <sup>3</sup> Le Conseil fédéral est chargé d’assurer l’exécution de la présente loi.
 
-[^art_19-1]: Ce chapitre a été mis en vigueur selon le texte du 1er avril 1949. Pour le texte primitif, voir RO 53 185.
+[^art_19-1]: Ce chapitre a été mis en vigueur selon le texte du 1er avril 1949 (RO 53 185).
 
 ##### Dispositions finales du titre vingt-sixième[^dispositions_finales_du_titre_vingt_sixi-1]
 
@@ -16121,9 +16412,9 @@ Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes
 
 ###### Art. 1
 
-Le titre final du code civil[^art_1-5] est applicable à la présente loi.
+Le titre final du code civil[^art_1-6] est applicable à la présente loi.
 
-[^art_1-5]: RS 210
+[^art_1-6]: RS 210
 
 ###### B. Adaptation <br>au nouveau régime légal
 
@@ -16193,8 +16484,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
 [^dispositions_finales_du_chapitre_ii_du_t-1]: Introduites par le ch. II de la LF du 1er avril 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820; FF 1947 III 905).
 
-- 1. et 2.
-- …[^dispositions_finales_du_chapitre_ii_du_t-2]
+- 1. et 2.[^dispositions_finales_du_chapitre_ii_du_t-2]
 - 3. Les décisions de la communauté votées sous le régime de l’ancien droit demeurent valables sous celui du nouveau droit.
 - Les décisions votées après l’entrée en vigueur de la présente loi sont soumises aux prescriptions du nouveau droit.
 - Toutefois, lorsqu’un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l’ancien droit, de facilités égales ou correspondantes à celles que prévoit l’art. 1170, il en sera tenu équitablement compte lors de l’application de cette disposition.
