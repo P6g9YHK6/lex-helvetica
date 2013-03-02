@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20120923/it"
-version_date: "2012-09-23"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20130303/it"
+version_date: "2013-03-03"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 23 settembre 2012)
+del 18 aprile 1999 (Stato 3 marzo 2013)
 
 ## Preambolo
 
@@ -233,7 +233,7 @@ La libertà dell’arte è garantita.
 
 Nelle controversie giuridiche ognuno ha diritto al giudizio da parte di un’autorità giudiziaria. In casi eccezionali, la Confederazione e i Cantoni possono escludere per legge la via giudiziaria.
 
-[^art_29agaranzia-1]: Accettato nella votazione popolare del 12 mar. 2000 ed in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^art_29agaranzia-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
 
 #### Art. 30 Procedura giudiziaria
 
@@ -449,8 +449,8 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 <sup>3</sup> La legge definisce le condizioni per il conferimento dell’obbligatorietà generale e per l’obbligo di partecipazione e disciplina la procedura.
 
 [^art_48aobbligatoriet-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_48aobbligatoriet-2]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
-[^art_48aobbligatoriet-3]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_48aobbligatoriet-2]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_48aobbligatoriet-3]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
 
 ##### Art. 49 Preminenza e rispetto del diritto federale
 
@@ -582,7 +582,7 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>3</sup> Nell’adempimento dei loro compiti, la Confederazione e i Cantoni s’impegnano altresì affinché le vie della formazione generale e quelle della formazione professionale trovino un riconoscimento equivalente nella società.
 
-[^art_61aspazio-1]: Accettato nella votazione popolare del 21 mag. 2006 (FF del 16 dic. 2005, Dec. presidenziale del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6457). * Con disposizione transitoria.
+[^art_61aspazio-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (FF del 16 dic. 2005, Dec. presidenziale del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6457). * Con disposizione transitoria.
 
 ##### Art. 62 Scuola*
 
@@ -598,11 +598,11 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>6</sup> È attribuita particolare importanza alla partecipazione dei Cantoni all’elaborazione degli atti legislativi federali che concernono le loro competenze.[^art_62scuola-5]
 
-[^art_62scuola-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_62scuola-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
 [^art_62scuola-2]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_62scuola-3]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
-[^art_62scuola-4]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
-[^art_62scuola-5]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_62scuola-3]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_62scuola-4]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_62scuola-5]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
 
 ##### Art. 63[^art_63formazione-1] Formazione professionale
 
@@ -610,7 +610,7 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>2</sup> In questo settore, promuove la diversità e la permeabilità dell’offerta.
 
-[^art_63formazione-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_63formazione-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
 
 ##### Art. 63*a*[^art_63ascuole-1] Scuole universitarie
 
@@ -624,7 +624,7 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>5</sup> Se la Confederazione e i Cantoni non raggiungono gli obiettivi comuni mediante il coordinamento, la Confederazione emana prescrizioni sulle fasi degli studi e sul passaggio dall’una all’altra fase, sul perfezionamento, nonché sul riconoscimento di istituti e diplomi. La Confederazione può inoltre vincolare il sostegno alle scuole universitarie a principi di finanziamento unitari e subordinarlo alla ripartizione dei compiti tra le scuole universitarie in settori con costi particolarmente onerosi.
 
-[^art_63ascuole-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_63ascuole-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
 
 ##### Art. 64 Ricerca
 
@@ -634,8 +634,8 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>3</sup> Può istituire, assumere in proprio o gestire centri di ricerca.
 
-[^art_64ricerca-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
-[^art_64ricerca-2]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_64ricerca-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_64ricerca-2]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
 
 ##### Art. 64*a*[^art_64aperfezionamento-1] Perfezionamento
 
@@ -645,7 +645,7 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>3</sup> La legge ne determina i settori e i criteri.
 
-[^art_64aperfezionamento-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_64aperfezionamento-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
 
 ##### Art. 65 Statistica
 
@@ -653,7 +653,7 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>2</sup> Può emanare prescrizioni sull’armonizzazione e la gestione di registri ufficiali per contenere quanto possibile l’onere dei rilevamenti.
 
-[^art_65statistica-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_65statistica-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
 
 ##### Art. 66 Sussidi all’istruzione[^art_66sussidi-1]
 
@@ -661,8 +661,8 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>2</sup> A complemento delle misure cantonali, nel rispetto dell’autonomia cantonale nel campo scolastico, può inoltre prendere propri provvedimenti per promuovere la formazione.
 
-[^art_66sussidi-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
-[^art_66sussidi-2]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_66sussidi-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_66sussidi-2]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
 
 ##### Art. 67 Promozione dell’infanzia e della gioventù[^art_67promozione-1]
 
@@ -670,8 +670,8 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>2</sup> A complemento delle misure cantonali, la Confederazione può sostenere l’attività extrascolastica di fanciulli e adolescenti.[^art_67promozione-2]
 
-[^art_67promozione-1]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
-[^art_67promozione-2]: Accettato nella votazione popolare del 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_67promozione-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_67promozione-2]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
 
 ##### Art. 67*a*[^art_67aformazione-1] Formazione musicale
 
@@ -681,7 +681,7 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>3</sup> Con la collaborazione dei Cantoni, la Confederazione stabilisce i principi per l’accesso dei giovani alla pratica musicale e la promozione dei talenti musicali.
 
-[^art_67aformazione-1]: Accettato nella votazione popolare del 23 set. 2012 (DF del 15 mar. 2012, DCF del 29 gen. 2013 – RU 2013 435; FF 2009 419, 2010 1, 2012 3059 6177, 2013 1015).
+[^art_67aformazione-1]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 23 set. 2012 (DF del 15 mar. 2012, DCF del 29 gen. 2013 – RU 2013 435; FF 2009 419, 2010 1, 2012 3059 6177, 2013 1015).
 
 ##### Art. 68 Sport
 
@@ -765,7 +765,7 @@ La Confederazione e i Cantoni operano a favore di un rapporto durevolmente equil
 
 <sup>2</sup> La legge obbliga i Comuni a pubblicare ogni anno il loro piano delle quote di abitazioni principali unitamente allo stato dettagliato della sua esecuzione.
 
-[^art_75b-1]: Accettato nella votazione popolare dell'11 mar. 2012, in vigore dall'11 mar. 2012 (DF del 17 giu. 2011, DCF del 20 giu. 2012 – RU 2012 3627; FF 2008 955 7597, 2011 4317, 2012 5909).
+[^art_75b-1]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dall’11 mar. 2012 (DF del 17 giu. 2011, DCF del 20 giu. 2012 – RU 2012 3627; FF 2008 955 7597, 2011 4317, 2012 5909).
 [^art_75b-2]: * Con disposizione transitoria.
 
 ##### Art. 76 Acque
@@ -976,7 +976,15 @@ La legislazione nel campo dell’energia nucleare compete alla Confederazione.
 
 <sup>2</sup> Provvede alla creazione di uno spazio economico svizzero non discriminante. Garantisce alle persone con formazione accademica o titolari di un diploma federale, cantonale o riconosciuto da un Cantone la possibilità di esercitare la professione in tutta la Svizzera.
 
+<sup>3</sup> Per tutelare l’economia, la proprietà privata e gli azionisti e per garantire una conduzione sostenibile delle imprese, la legge disciplina le società anonime svizzere quotate in borsa in Svizzera o all’estero secondo i seguenti principi:
+
+- a. l’assemblea generale vota annualmente l’importo globale delle retribuzioni (prestazioni in denaro e valore delle prestazioni in natura) del consiglio di amministrazione, della direzione e dell’organo consultivo. Elegge annualmente il presidente del consiglio di amministrazione, i singoli membri del consiglio di amministrazione e del comitato di retribuzione (Compensation Committee) e il rappresentante indipendente degli aventi diritto di voto. Le casse pensioni votano nell’interesse dei loro assicurati e rendono pubblico il loro voto. Gli azionisti possono votare elettronicamente a distanza; la rappresentanza del diritto di voto da parte degli organi e per i titoli in deposito è vietata;
+- b. i membri dei vari organi non ricevono liquidazioni, altre indennità, retribuzioni anticipate, premi per acquisizioni e vendite di ditte e contratti supplementari di consulenza o di lavoro da parte di società del gruppo. La direzione della società non può essere delegata a una persona giuridica;
+- c. gli statuti disciplinano l’ammontare dei crediti, dei prestiti e delle rendite ai membri degli organi, il piano economico, il piano di partecipazione e il numero di mandati esterni di questi ultimi, nonché la durata dei contratti di lavoro dei membri di direzione;
+- d. l’infrazione delle disposizioni di cui alle lettere a–c è punita con la pena detentiva fino a tre anni e con la pena pecuniaria fino a sei retribuzioni annuali.[^art_95attivit-2]
+
 [^art_95attivit-1]: * Con disposizione transitoria.
+[^art_95attivit-2]: Accettato nella votazione popolare del 3 mar. 2013, in vigore dal 3 mar. 2013 (DCF del 15 nov. 2012 e 30 apr. 2013 – RU 2013 1303; FF 2006 8055, 2008 2225, 2009 265, 2012 8099, 2013 2619).
 
 ##### Art. 96 Politica di concorrenza
 
@@ -1092,7 +1100,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 
 <sup>7</sup> La Confederazione e i Cantoni si coordinano nell’adempimento dei rispettivi compiti. A tale scopo la legge istituisce un organo comune composto in parti uguali da membri delle autorità esecutive della Confederazione e dei Cantoni.
 
-[^art_106giochi-1]: Accettato nella votazione popolare dell'11 mar. 2012, in vigore dall'11 mar. 2012 (DF del 29 set. 2011, DCF del 20 giu. 2012 – RU 2012 3629; FF 2009 6125, 2010 7023, 2012 5909).
+[^art_106giochi-1]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dall’11 mar. 2012 (DF del 29 set. 2011, DCF del 20 giu. 2012 – RU 2012 3629; FF 2009 6125, 2010 7023, 2012 5909).
 
 ##### Art. 107 Armi e materiale bellico
 
@@ -1267,7 +1275,7 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 
 Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono alla considerazione della medicina complementare.
 
-[^art_118amedicina-1]: Accettato nella votazione popolare del 17 mag. 2009 (DF del 3 ott. 2008, DCF del 21 ott. 2009 – RU 2009 5325; FF 2005 5341, 2006 6953, 2008 7191, 2009 6571).
+[^art_118amedicina-1]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 17 mag. 2009 (DF del 3 ott. 2008, DCF del 21 ott. 2009 – RU 2009 5325; FF 2005 5341, 2006 6953, 2008 7191, 2009 6571).
 
 ##### Art. 118*b*[^art_118bricerca-1] Ricerca sull’essere umano
 
@@ -1304,7 +1312,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 <sup>3</sup> La donazione di organi, tessuti e cellule umane è gratuita. Il commercio di organi umani è vietato.
 
-[^art_119amedicina-1]: Accettato nella votazione popolare del 7 feb. 1999 (DF del 26 giu. 1998, DCF del 23 mar. 1999 – RU 1999 1341; FF 1997 III 557, 1998 2741, 1999 2511 7589).
+[^art_119amedicina-1]: Accettato nella votazione popolare del 7 feb. 1999, in vigore dal 1° gen. 2000 (DF del 26 giu. 1998, DCF del 23 mar. 1999 – RU 1999 1341; FF 1997 III 557, 1998 2741, 1999 2511 7589).
 
 ##### Art. 120 Ingegneria genetica in ambito non umano[^art_120ingegneria-1]*
 
@@ -1334,10 +1342,10 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 <sup>6</sup> Chi trasgredisce il divieto d’entrata o entra in Svizzera in modo altrimenti illegale è punibile. Il legislatore emana le relative disposizioni.[^art_121-5]
 
 [^art_121-1]: * Con disposizione transitoria.
-[^art_121-2]: Accettato nella votazione popolare del 28 nov. 2010 ed in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^art_121-3]: Accettato nella votazione popolare del 28 nov. 2010 ed in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^art_121-4]: Accettato nella votazione popolare del 28 nov. 2010 ed in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^art_121-5]: Accettato nella votazione popolare del 28 nov. 2010 ed in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
+[^art_121-2]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
+[^art_121-3]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
+[^art_121-4]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
+[^art_121-5]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
 
 #### Sezione 10: Diritto civile, diritto penale, metrologia
 
@@ -1347,7 +1355,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 <sup>2</sup> L’organizzazione dei tribunali e l’amministrazione della giustizia in materia civile competono ai Cantoni, salvo diversa disposizione della legge.
 
-[^art_122diritto-1]: Accettato nella votazione popolare del 12 mar. 2000 ed in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^art_122diritto-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
 
 ##### Art. 123[^art_123diritto-1] Diritto penale
 
@@ -1361,7 +1369,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 - b. per migliorie nell’esecuzione delle pene e delle misure;
 - c. per istituzioni dove vengono eseguite misure educative nei confronti di fanciulli, adolescenti e giovani adulti.[^art_123diritto-2]
 
-[^art_123diritto-1]: Accettato nella votazione popolare del 12 mar. 2000 ed in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^art_123diritto-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
 [^art_123diritto-2]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 
 ##### Art. 123*a*[^art_123a-1]
@@ -1372,7 +1380,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 <sup>3</sup> Tutte le perizie necessarie al giudizio del criminale sessuomane o violento devono essere redatte da almeno due periti esperti reciprocamente indipendenti e tenendo conto di tutti gli elementi importanti per il giudizio.
 
-[^art_123a-1]: Accettato nella votazione popolare dell’8 feb. 2004 (DF del 20 giu. 2003, DCF del 21 apr. 2004 – RU 2004 2341; FF 2000 2947, 2001 3063, 2003 3833, 2004 1935).
+[^art_123a-1]: Accettato nella votazione popolare dell’8 feb. 2004, in vigore dall’8 feb. 2004 (DF del 20 giu. 2003, DCF del 21 apr. 2004 – RU 2004 2341; FF 2000 2947, 2001 3063, 2003 3833, 2004 1935).
 
 ##### Art. 123*b*[^art_123bimprescrittibilit-1] Imprescrittibilità dell’azione penale e della pena per <br>gli autori di reati sessuali o di pornografia commessi su <br>fanciulli impuberi
 
@@ -1402,7 +1410,7 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 <sup>5</sup> La legge disciplina i particolari.
 
-[^art_126gestione-1]: Accettato nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+[^art_126gestione-1]: Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
 
 #### Art. 127 Principi dell’imposizione fiscale
 
@@ -1451,8 +1459,8 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 [^art_130imposta-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
 [^art_130imposta-2]: * Con disposizione transitoria.
-[^art_130imposta-3]: Dal 1° gen. 2011 al 31 dic. 2013 l’ aliquota speciale per le prestazioni del settore alberghiero ammonta al 3,8 % (art. 25 cpv. 4 della legge del 12 giu. 2009 sull’IVA - RS 641.20).
-[^art_130imposta-4]: Dal 1° gen. 2011 al 31 dic. 2017 l’aliquota normale ammonta all' 8 % e l’aliquota ridotta al 2,5 % (art. 25 cpv. 1 e 2 della legge del 12 giu. 2009 sull'IVA - RS 641.20).
+[^art_130imposta-3]: Dal 1° gen. 2011 al 31 dic. 2017 l’ aliquota speciale per le prestazioni del settore alberghiero ammonta al 3,8 % (art. 25 cpv. 4 della legge del 12 giu. 2009 sull’IVA - RS 641.20).
+[^art_130imposta-4]: Dal 1° gen. 2011 al 31 dic. 2017 l’aliquota normale ammonta all’ 8 % e l’aliquota ridotta al 2,5 % (art. 25 cpv. 1 e 2 della legge del 12 giu. 2009 sull’IVA - RS 641.20).
 
 #### Art. 131 Imposte speciali di consumo[^art_131imposte-1]
 
@@ -1566,7 +1574,7 @@ I partiti partecipano alla formazione dell’opinione e della volontà popolari.
 <sup>2</sup> Sottostanno al voto del Popolo:
 
 - a. le iniziative popolari per la revisione totale della Costituzione;
-- abis. …[^art_140referendum-1]
+- abis. [^art_140referendum-1] …
 - b. [^art_140referendum-2] le iniziative popolari per la revisione parziale della Costituzione presentate in forma di proposta generica e respinte dall’Assemblea federale;
 - c. il principio di una revisione totale della Costituzione in caso di disaccordo fra le due Camere.
 
@@ -1740,8 +1748,8 @@ Le sedute delle Camere sono pubbliche. La legge può prevedere eccezioni.
 
 <sup>4</sup> L’Assemblea federale può adeguare al rincaro mediante ordinanza gli importi di cui al capoverso 3 lettera b.[^art_159quorum-2]
 
-[^art_159quorum-1]: Accettata nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
-[^art_159quorum-2]: Accettato nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+[^art_159quorum-1]: Accettata nella votazione popolare del 2 dic. 2001, in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+[^art_159quorum-2]: Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
 
 ##### Art. 160 Diritto di iniziativa e di proposta
 
@@ -1868,8 +1876,8 @@ Il Consiglio federale è la suprema autorità direttiva ed esecutiva della Confe
 
 <sup>4</sup> Le diverse regioni e le componenti linguistiche del Paese devono essere equamente rappresentate.[^art_175composizione-2]
 
-[^art_175composizione-1]: Accettato nella votazione popolare del 7 feb. 1999 (DF del 9 ott. 1998, DCF del 2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787, 1999 2144 7589).
-[^art_175composizione-2]: Accettato nella votazione popolare del 7 feb. 1999 (DF del 9 ott. 1998, DCF del 2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787, 1999 2144 7589).
+[^art_175composizione-1]: Accettato nella votazione popolare del 7 feb. 1999, in vigore dal 1° gen. 2000 (DF del 9 ott. 1998, DCF del 2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787, 1999 2144 7589).
+[^art_175composizione-2]: Accettato nella votazione popolare del 7 feb. 1999, in vigore dal 1° gen. 2000 (DF del 9 ott. 1998, DCF del 2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787, 1999 2144 7589).
 
 ##### Art. 176 Presidenza
 
@@ -1964,7 +1972,7 @@ Il Consiglio federale sottopone all’Assemblea federale disegni di atti legisla
 
 ### Capitolo 4:[^capitolo_4_tribunale_federale_e_altre_au-1] Tribunale federale e altre autorità giudiziarie
 
-[^capitolo_4_tribunale_federale_e_altre_au-1]: Accettato nella votazione popolare del 12 mar. 2000 ed in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^capitolo_4_tribunale_federale_e_altre_au-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
 
 #### Art. 188 Statuto del Tribunale federale
 
@@ -2136,9 +2144,7 @@ Fino all’emanazione della pertinente legislazione federale, i Cantoni sono ten
 
 Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i Cantoni possono mantenere i loro disciplinamenti che, per assicurare l’esistenza di parti significative di un determinato ramo dell’industria alberghiera e della ristorazione, subordinano alla prova del bisogno l’apertura di nuovi esercizi pubblici.
 
-8\. Disposizione transitoria dell’art. 106 (Giochi d’azzardo)[^art_196disposizioni-5]
-
-…
+8\. ...[^art_196disposizioni-5]
 
 9\. Disposizione transitoria dell’art. 110 cpv. 3 (Festa nazionale)
 
@@ -2152,9 +2158,7 @@ Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i
 
 Gli assicurati che appartengono alla generazione d’entrata e che non dispongono pertanto di un periodo intero di contribuzione devono poter beneficiare della protezione minima prescritta dalla legge, a seconda dell’importo del loro reddito, entro 10–20 anni dall’entrata in vigore di quest’ultima.
 
-12\. Disposizione transitoria dell’art. 126[^art_196disposizioni-8] (Gestione finanziaria)
-
-…
+12\. ...[^art_196disposizioni-8]
 
 13.[^art_196disposizioni-9] Disposizione transitoria dell’art. 128 (Durata della riscossione dell’imposta)
 
@@ -2178,20 +2182,20 @@ Fino all’emanazione della nuova legge federale[^art_196disposizioni-17], l’i
 
 16\. …[^art_196disposizioni-18]
 
-[^art_196disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
+[^art_196disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
 [^art_196disposizioni-2]: RS 741.01
 [^art_196disposizioni-3]: RS 641.81
-[^art_196disposizioni-4]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
+[^art_196disposizioni-4]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
 [^art_196disposizioni-5]: L’art. 106 ha un nuovo testo dall’11 mar. 2012, le disp. trans sono prive d’oggetto.
 [^art_196disposizioni-6]: RS 822.11
 [^art_196disposizioni-7]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_196disposizioni-8]: L’art. 126 ha un nuovo testo dal 2 dic. 2001, le disp. trans sono prive d’oggetto.
+[^art_196disposizioni-8]: L’art. 126 ha un nuovo testo dal 2 dic. 2001, le disp. trans. sono prive d’oggetto.
 [^art_196disposizioni-9]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
 [^art_196disposizioni-10]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
 [^art_196disposizioni-11]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
-[^art_196disposizioni-12]: [RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2, 2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637 all. n. II 5. RU 2009 5203 art. 110]. Vedi ora l' art. 25 cpv. 1 della LF del 12 giu. 2009 (RS 641.20)
-[^art_196disposizioni-13]: Vedi ora l' art. 25 cpv. 2 della LF del 12 giu. 2009 (RS 641.20)
-[^art_196disposizioni-14]: Vedi ora l' art. 25 cpv. 4 della LF del 12 giu. 2009 (RS 641.20)
+[^art_196disposizioni-12]: [RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2, 2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637 all. n. II 5. RU 2009 5203 art. 110]. Vedi ora l’ art. 25 cpv. 1 della LF del 12 giu. 2009 (RS 641.20)
+[^art_196disposizioni-13]: Vedi ora l’ art. 25 cpv. 2 della LF del 12 giu. 2009 (RS 641.20)
+[^art_196disposizioni-14]: Vedi ora l’ art. 25 cpv. 4 della LF del 12 giu. 2009 (RS 641.20)
 [^art_196disposizioni-15]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
 [^art_196disposizioni-16]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
 [^art_196disposizioni-17]: RS 641.411. La L del 6 ott. 2006 è entrata in vigore il 1° lug. 2007.
@@ -2238,9 +2242,13 @@ Entro cinque anni dall’accettazione dell’articolo 121 capoversi 3–6 da par
 
 <sup>2</sup> I permessi di costruzione per residenze secondarie concessi tra il 1° gennaio dell’anno che segue l’accettazione dell’articolo 75*b* e l’entrata in vigore delle disposizioni d’esecuzione sono nulli.
 
-Data dell’entrata in vigore: 1° gennaio 2000[^art_197disposizioni-16]
+10.[^art_197disposizioni-16] Disposizione transitoria dell’art. 95 cpv. 3
 
-[^art_197disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
+Entro un anno dall’accettazione dell’articolo 95 capoverso 3 da parte del Popolo e dei Cantoni, il Consiglio federale emana le disposizioni di esecuzione necessarie, che rimangono valide fino all’entrata in vigore delle disposizioni legali.
+
+Data dell’entrata in vigore: 1° gennaio 2000[^art_197disposizioni-17]
+
+[^art_197disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
 [^art_197disposizioni-2]: RS 0.120
 [^art_197disposizioni-3]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 [^art_197disposizioni-4]: RU 2007 5765
@@ -2252,10 +2260,11 @@ Data dell’entrata in vigore: 1° gennaio 2000[^art_197disposizioni-16]
 [^art_197disposizioni-10]: RU 2007 5765
 [^art_197disposizioni-11]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 [^art_197disposizioni-12]: RS 831.10
-[^art_197disposizioni-13]: Accettato nella votazione popolare del 27 nov. 2005 (DF del 17 giu. 2005, DCF del 19 gen. 2006 – RU 2006 89; FF 2003 6017, 2004 4365, 2005 3637, 2006 973).
-[^art_197disposizioni-14]: Accettato nella votazione popolare del 28 nov. 2010 ed in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^art_197disposizioni-15]: Accettato nella votazione popolare dell'11 mar. 2012, in vigore dall'11 mar. 2012 (DF del 17 giu. 2011, DCF del 20 giu. 2012 – RU 2012 3627; FF 2008 955 7597, 2011 4317, 2012 5909).
-[^art_197disposizioni-16]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784).
+[^art_197disposizioni-13]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005 (DF del 17 giu. 2005, DCF del 19 gen. 2006 – RU 2006 89; FF 2003 6017, 2004 4365, 2005 3637, 2006 973).
+[^art_197disposizioni-14]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
+[^art_197disposizioni-15]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dall’11 mar. 2012 (DF del 17 giu. 2011, DCF del 20 giu. 2012 – RU 2012 3627; FF 2008 955 7597, 2011 4317, 2012 5909).
+[^art_197disposizioni-16]: Accettato nella votazione popolare del 3 mar. 2013, in vigore dal 3 mar. 2013 (DCF del 15 nov. 2012 e 30 apr. 2013 – RU 2013 1303; FF 2006 8055, 2008 2225, 2009 265, 2012 8099, 2013 2619).
+[^art_197disposizioni-17]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784).
 
 ### Disposizioni finali del Decreto federale del 18 dicembre 1998
 
@@ -4212,6 +4221,8 @@ Reti
 - – elettroniche di telecomunicazione, giochi 106
 - – di percorsi pedonali 88
 
+Retribuzioni 95
+
 Rettificazione di distillati 105
 
 Rettifiche di confine tra Cantoni 53
@@ -4405,6 +4416,7 @@ Soggiorno 121
 
 Società
 
+- – anonime svizzere quotate in borsa 95
 - – in generale 6
 - – statistica 65
 

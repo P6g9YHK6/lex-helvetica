@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20120923/fr"
-version_date: "2012-09-23"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20130303/fr"
+version_date: "2013-03-03"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 23 septembre 2012))
+du 18 avril 1999 (Etat le 3 mars 2013))
 
 ## Préambule
 
@@ -974,7 +974,15 @@ La législation sur l’énergie nucléaire relève de la compétence de la Conf
 
 <sup>2</sup> Elle veille à créer un espace économique suisse unique. Elle garantit aux personnes qui justifient d’une formation universitaire ou d’une formation fédérale, cantonale ou reconnue par le canton la possibilité d’exercer leur profession dans toute la Suisse.
 
+<sup>3</sup> En vue de protéger l’économie, la propriété privée et les actionnaires et d’assurer une gestion d’entreprise durable, la loi oblige les sociétés anonymes suisses cotées en bourse en Suisse ou à l’étranger à respecter les principes suivants:
+
+- a. l’assemblée générale vote chaque année la somme globale des rémunérations (argent et valeur des prestations en nature) du conseil d’administration, de la direction et du comité consultatif. Elle désigne chaque année le président du conseil d’administration et, un par un, les membres du conseil d’administration et les membres du comité de rémunération ainsi que le représentant indépendant. Les caisses de pension votent dans l’intérêt de leurs assurés et communiquent ce qu’elles ont voté. Les actionnaires peuvent voter à distance par voie électronique; ils ne peuvent pas être représentés par un membre d’un organe de la société ou par un dépositaire;
+- b. les membres des organes ne reçoivent ni indemnité de départ ni autre indemnité, aucune rémunération anticipée ni prime pour des achats ou des ventes d’entreprises, et ne peuvent pas être liés par un autre contrat de conseil ou de travail à une société du groupe. La gestion de la société ne peut pas être déléguée à une personne morale;
+- c. les statuts règlent le montant des rentes, des crédits et des prêts octroyés aux membres des organes, les plans de bonus et de participation et le nombre de mandats externes de ces derniers, de même que la durée du contrat de travail des membres de la direction;
+- d. toute violation des dispositions prévues aux let. a à c sera sanctionnée d’une peine privative de liberté de trois ans au plus et d’une peine pécuniaire pouvant atteindre six rémunérations annuelles.[^art_95activit-2]
+
 [^art_95activit-1]: * avec disposition transitoire
+[^art_95activit-2]: Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 3 mars 2013 (ACF du 15 nov. 2012 et du 30 avril 2013 – RO 2013 1303; FF 2006 8319, 2008 2325, 2009 265, 2012 8503, 2013 2759).
 
 ##### Art. 96 Politique en matière de concurrence
 
@@ -1416,7 +1424,7 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 - a. d’un taux maximal de 11,5 % sur les revenus des personnes physiques;
 - b. [^art_128imp-2] d’un taux maximal de 8,5 % sur le bénéfice net des personnes morales;
-- c. ...[^art_128imp-3]
+- c. [^art_128imp-3] …
 
 <sup>2</sup> Lorsqu’elle fixe les tarifs, elle prend en considération la charge constituée par les impôts directs des cantons et des communes.
 
@@ -1449,8 +1457,8 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 [^art_130taxe-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
 [^art_130taxe-2]: * avec disposition transitoire
-[^art_130taxe-3]: A partir du 1er janv. 2011 et jusqu’au 31 déc. 2013, l’impôt grevant les prestations du secteur de l’hébergement est fixé à 3,8 % (art. 25 al. 4 la LF du 12 juin 2009 sur la TVA; RS 641.20).
-[^art_130taxe-4]: A partir du 1er janv. 2011 et jusqu’au 31 déc. 2017, le taux normal de la taxe sur la valeur ajoutée est fixé à 8 % et le taux réduit à 2,5 % (art. 25 al. 1 et 2 de la loi du 12 juin 2009 sur la TVA; RS 641.20).
+[^art_130taxe-3]: Du 1er janv. 2011 au 31 déc. 2017, l’impôt grevant les prestations du secteur de l’hébergement est fixé à 3,8 % (art. 25 al. 4 la LF du 12 juin 2009 sur la TVA; RS 641.20).
+[^art_130taxe-4]: Du 1er janv. 2011 au 31 déc. 2017, le taux normal de la taxe sur la valeur ajoutée est fixé à 8 % et le taux réduit à 2,5 % (art. 25 al. 1 et 2 de la LF du 12 juin 2009 sur la TVA; RS 641.20).
 
 #### Art. 131 Impôts à la consommation spéciaux[^art_131imp-1]*
 
@@ -1564,7 +1572,7 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 <sup>2</sup> Sont soumis au vote du peuple:
 
 - a. les initiatives populaires tendant à la révision totale de la Constitution;
-- abis. ...[^art_140r-1]
+- abis. [^art_140r-1] …
 - b. [^art_140r-2] les initiatives populaires conçues en termes généraux qui tendent à la révision partielle de la Constitution et qui ont été rejetées par l’Assemblée fédérale;
 - c. le principe d’une révision totale de la Constitution, en cas de désaccord entre les deux conseils.
 
@@ -2136,9 +2144,7 @@ Jusqu’à l’adoption d’une législation, les cantons sont tenus à la recon
 
 Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-5] dès l’entrée en vigueur de la Constitution, à subordonner à un besoin l’ouverture de nouveaux établissements dans un secteur déterminé de l’hôtellerie et de la restauration pour assurer l’existence de parties importantes de ce secteur.
 
-8\. Disposition transitoire ad art. 106 (Jeux de hasard)[^art_196dispositions-6]
-
-…
+8\. …[^art_196dispositions-6]
 
 9\. Disposition transitoire ad art. 110, al. 3 (Jour de la fête nationale)
 
@@ -2146,15 +2152,13 @@ Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-5] 
 
 <sup>2</sup> Le jour de la fête nationale n’est pas compté au nombre des jours fériés fixés à l’art. 18, al. 2, de la loi du 13 mars 1964 sur le travail[^art_196dispositions-7].
 
-10 ...[^art_196dispositions-8]
+10\. …[^art_196dispositions-8]
 
 11\. Disposition transitoire ad art. 113 (Prévoyance professionnelle)
 
 Les assurés qui font partie de la génération d’entrée et qui, pour cette raison, ne disposent pas d’un temps de cotisation complet doivent recevoir, en fonction de leur revenu, la protection minimale accordée par la loi après une période dont la durée varie entre dix et vingt ans à compter de l’entrée en vigueur de la loi.
 
-12\. Disposition transitoire ad art. 126 (Gestion des finances)[^art_196dispositions-9]
-
-…
+12\. …[^art_196dispositions-9]
 
 13.[^art_196dispositions-10] Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
 
@@ -2176,7 +2180,7 @@ L’impôt fédéral direct peut être prélevé jusqu’à la fin de 2020.
 
 L’impôt sur la bière sera prélevé selon le droit en vigueur jusqu’à l’adoption d’une nouvelle loi fédérale[^art_196dispositions-18].
 
-16 ...[^art_196dispositions-19]
+16\. …[^art_196dispositions-19]
 
 [^art_196dispositions-1]: Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002; RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_196dispositions-2]: RS 741.01
@@ -2239,7 +2243,11 @@ Dans les cinq années qui suivent l’acceptation par le peuple et par les canto
 
 <sup>2</sup> Les permis de construire des résidences secondaires qui auront été délivrés entre le 1er janvier de l’année qui suivra l’acceptation de l’art. 75*b* par le peuple et les cantons et la date d’entrée en vigueur de ses dispositions d’exécution seront nuls.
 
-Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-16]
+10.[^art_197dispositions-16] Disposition transitoire ad. art. 95, al. 3
+
+D’ici à l’entrée en vigueur des dispositions légales, le Conseil fédéral édictera, dans un délai d’une année après l’acceptation de l’art. 95, al. 3, par le peuple et les cantons, les dispositions d’exécution nécessaires.
+
+Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-17]
 
 [^art_197dispositions-1]: Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002; RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_197dispositions-2]: RS 0.120
@@ -2256,9 +2264,10 @@ Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-16]
 [^art_197dispositions-13]: Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 27 nov. 2005 (AF du 17 juin 2005, ACF du 19 janv. 2006; RO 2006 89; FF 2003 6327, 2004 4629, 2005 3823, 2006 1037).
 [^art_197dispositions-14]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
 [^art_197dispositions-15]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012 (AF du 17 juin 2011, ACF du 20 juin 2012 – RO 2012 3627; FF 2008 1003 7891, 2011 4473, 2012 6149).
-[^art_197dispositions-16]: AF du 28 sept. 1999 (RO 1999 2555; FF 1999 7145)
+[^art_197dispositions-16]: Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 3 mars 2013 (ACF du 15 nov. 2012 et du 30 avril 2013 – RO 2013 1303; FF 2006 8319, 2008 2325, 2009 265, 2012 8503, 2013 2759).
+[^art_197dispositions-17]: AF du 28 sept. 1999 (RO 1999 2555; FF 1999 7145)
 
-#### Dispositions finales de l’arrêté fédéral du 18 décembre 1998
+## Dispositions finales de l’arrêté fédéral du 18 décembre 1998
 
 II
 
@@ -2272,11 +2281,11 @@ Le colportage et les autres modes de vente ambulante des boissons spiritueuses s
 
 b. Art. 36quinquies, al. 1, 1re phrase, al. 2, phrases 2 à 5 et al. 4, 2e phrase[^dispositions_finales_de_l_arrêté_fédéral-3]
 
-1 La Confédération perçoit pour l’utilisation des routes nationales de première et de deuxième classe une redevance annuelle de 40 francs sur les véhicules automobiles et les remorques immatriculés en Suisse ou à l’étranger dont le poids total ne dépasse pas 3,5 t pour chacune de ces deux catégories de véhicules. ...
+1 La Confédération perçoit pour l’utilisation des routes nationales de première et de deuxième classe une redevance annuelle de 40 francs sur les véhicules automobiles et les remorques immatriculés en Suisse ou à l’étranger dont le poids total ne dépasse pas 3,5 t pour chacune de ces deux catégories de véhicules. …
 
-2 ... Le Conseil fédéral peut exempter certains véhicules de la redevance et établir, notamment pour les déplacements dans les zones frontalières, une réglementation particulière. Celle-ci ne devra pas privilégier les véhicules immatriculés à l’étranger au détriment des véhicules suisses. Le Conseil fédéral peut prévoir des amendes en cas d’infraction. Les cantons perçoivent la redevance pour les véhicules immatriculés en Suisse et contrôlent le respect des prescriptions par tous les véhicules.
+2 … Le Conseil fédéral peut exempter certains véhicules de la redevance et établir, notamment pour les déplacements dans les zones frontalières, une réglementation particulière. Celle-ci ne devra pas privilégier les véhicules immatriculés à l’étranger au détriment des véhicules suisses. Le Conseil fédéral peut prévoir des amendes en cas d’infraction. Les cantons perçoivent la redevance pour les véhicules immatriculés en Suisse et contrôlent le respect des prescriptions par tous les véhicules.
 
-4 ... La loi pourra aussi étendre la perception de la redevance à d’autres catégories de véhicules qui ne sont pas soumises à la redevance sur le trafic des poids lourds.
+4 … La loi pourra aussi étendre la perception de la redevance à d’autres catégories de véhicules qui ne sont pas soumises à la redevance sur le trafic des poids lourds.
 
 c. Art. 121bis, al. 1, 2 et 3, phrases 1 et 2[^dispositions_finales_de_l_arrêté_fédéral-4]
 
@@ -2288,7 +2297,7 @@ c. Art. 121bis, al. 1, 2 et 3, phrases 1 et 2[^dispositions_finales_de_l_arrêt�
 
 2 La majorité absolue est déterminée séparément pour chacune des questions. Les questions sans réponse ne sont pas prises en considération.
 
-3 Lorsque tant l’initiative populaire que le contre-projet sont acceptés, c’est le résultat donné par les réponses à la troisième question qui emporte la décision. Entre en vigueur le texte qui, à cette question, recueille le plus de voix d’électeurs et le plus de voix de cantons. ...
+3 Lorsque tant l’initiative populaire que le contre-projet sont acceptés, c’est le résultat donné par les réponses à la troisième question qui emporte la décision. Entre en vigueur le texte qui, à cette question, recueille le plus de voix d’électeurs et le plus de voix de cantons. …
 
 III
 
@@ -4325,6 +4334,8 @@ Relations
 - – entre la Confédération et les <br>cantons 44–49, 172, 186
 
 Religion 15
+
+Rémunération 95<sup>3</sup>, 197 ch. 10
 
 Remorques 196 ch. 2, ch. II
 
