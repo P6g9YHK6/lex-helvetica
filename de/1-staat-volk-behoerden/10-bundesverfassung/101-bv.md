@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20120923/de"
-version_date: "2012-09-23"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20130303/de"
+version_date: "2013-03-03"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 23. September 2012)
+vom 18. April 1999 (Stand am 3. März 2013)
 
 ## Präambel
 
@@ -447,8 +447,8 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 <sup>3</sup> Das Gesetz legt die Voraussetzungen für die Allgemeinverbindlicherklärung und für die Beteiligungsverpflichtung fest und regelt das Verfahren.
 
 [^art_48aallgemeinverbindlicherkl-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_48aallgemeinverbindlicherkl-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_48aallgemeinverbindlicherkl-3]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_48aallgemeinverbindlicherkl-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_48aallgemeinverbindlicherkl-3]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 49 Vorrang und Einhaltung des Bundesrechts
 
@@ -580,7 +580,7 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>3</sup> Sie setzen sich bei der Erfüllung ihrer Aufgaben[^art_61abildungsraum-2] dafür ein, dass allgemein bildende und berufsbezogene Bildungswege eine gleichwertige gesellschaftliche Anerkennung finden.
 
-[^art_61abildungsraum-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_61abildungsraum-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 [^art_61abildungsraum-2]: Berichtigt von der Redaktionskommission der BVers, Art. 58 Abs. 1 ParlG (SR 171.10).
 
 ##### Art. 62 Schulwesen[^art_62schulwesen-1]*
@@ -598,11 +598,11 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 <sup>6</sup> Bei der Vorbereitung von Erlassen des Bundes, welche die Zuständigkeit der Kantone betreffen, kommt der Mitwirkung der Kantone besonderes Gewicht zu.[^art_62schulwesen-6]
 
 [^art_62schulwesen-1]: * Mit Übergangsbestimmung.
-[^art_62schulwesen-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_62schulwesen-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 [^art_62schulwesen-3]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_62schulwesen-4]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_62schulwesen-5]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_62schulwesen-6]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_62schulwesen-4]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_62schulwesen-5]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_62schulwesen-6]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 63[^art_63berufsbildung-1] Berufsbildung
 
@@ -610,7 +610,7 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>2</sup> Er fördert ein breites und durchlässiges Angebot im Bereich der Berufsbildung.
 
-[^art_63berufsbildung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_63berufsbildung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 63*a*[^art_63ahochschulen-1] Hochschulen
 
@@ -624,7 +624,7 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>5</sup> Erreichen Bund und Kantone auf dem Weg der Koordination die gemeinsamen Ziele nicht, so erlässt der Bund Vorschriften über die Studienstufen und deren Übergänge, über die Weiterbildung und über die Anerkennung von Institutionen und Abschlüssen. Zudem kann der Bund die Unterstützung der Hochschulen an einheitliche Finanzierungsgrundsätze binden und von der Aufgabenteilung zwischen den Hochschulen in besonders kostenintensiven Bereichen abhängig machen.
 
-[^art_63ahochschulen-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_63ahochschulen-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 64 Forschung
 
@@ -634,8 +634,8 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>3</sup> Er kann Forschungsstätten errichten, übernehmen oder betreiben.
 
-[^art_64forschung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_64forschung-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_64forschung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_64forschung-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 64*a*[^art_64aweiterbildung-1] Weiterbildung
 
@@ -645,7 +645,7 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>3</sup> Das Gesetz legt die Bereiche und die Kriterien fest.
 
-[^art_64aweiterbildung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_64aweiterbildung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 65 Statistik
 
@@ -653,7 +653,7 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>2</sup> Er kann Vorschriften über die Harmonisierung und Führung amtlicher Register erlassen, um den Erhebungsaufwand möglichst gering zu halten.
 
-[^art_65statistik-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_65statistik-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 66 Ausbildungsbeiträge[^art_66ausbildungsbeitr-1]
 
@@ -661,8 +661,8 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>2</sup> Er kann zudem in Ergänzung zu den kantonalen Massnahmen und unter Wahrung der kantonalen Schulhoheit eigene Massnahmen zur Förderung der Ausbildung ergreifen.
 
-[^art_66ausbildungsbeitr-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_66ausbildungsbeitr-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_66ausbildungsbeitr-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_66ausbildungsbeitr-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 67 Förderung von Kindern und Jugendlichen[^art_67f-1]
 
@@ -670,8 +670,8 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>2</sup> Der Bund kann in Ergänzung zu kantonalen Massnahmen die ausserschulische Arbeit mit Kindern und Jugendlichen unterstützen.[^art_67f-2]
 
-[^art_67f-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_67f-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_67f-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_67f-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 ##### Art. 67*a*[^art_67amusikalische-1] Musikalische Bildung
 
@@ -976,7 +976,15 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>2</sup> Er sorgt für einen einheitlichen schweizerischen Wirtschaftsraum. Er gewährleistet, dass Personen mit einer wissenschaftlichen Ausbildung oder mit einem eidgenössischen, kantonalen oder kantonal anerkannten Ausbildungsabschluss ihren Beruf in der ganzen Schweiz ausüben können.
 
+<sup>3</sup> Zum Schutz der Volkswirtschaft, des Privateigentums und der Aktionärinnen und Aktionäre sowie im Sinne einer nachhaltigen Unternehmensführung regelt das Gesetz die im In- oder Ausland kotierten Schweizer Aktiengesellschaften nach folgenden Grundsätzen:
+
+- a. Die Generalversammlung stimmt jährlich über die Gesamtsumme aller Vergütungen (Geld und Wert der Sachleistungen) des Verwaltungsrates, der Geschäftsleitung und des Beirates ab. Sie wählt jährlich die Verwaltungsratspräsidentin oder den Verwaltungsratspräsidenten und einzeln die Mitglieder des Verwaltungsrates und des Vergütungsausschusses sowie die unabhängige Stimmrechtsvertreterin oder den unabhängigen Stimmrechtsvertreter. Die Pensionskassen stimmen im Interesse ihrer Versicherten ab und legen offen, wie sie gestimmt haben. Die Aktionärinnen und Aktionäre können elektronisch fernabstimmen; die Organ- und Depotstimmrechtsvertretung ist untersagt.
+- b. Die Organmitglieder erhalten keine Abgangs- oder andere Entschädigung, keine Vergütung im Voraus, keine Prämie für Firmenkäufe und -verkäufe und keinen zusätzlichen Berater- oder Arbeitsvertrag von einer anderen Gesellschaft der Gruppe. Die Führung der Gesellschaft kann nicht an eine juristische Person delegiert werden.
+- c. Die Statuten regeln die Höhe der Kredite, Darlehen und Renten an die Organmitglieder, deren Erfolgs- und Beteiligungspläne und deren Anzahl Mandate ausserhalb des Konzerns sowie die Dauer der Arbeitsverträge der Geschäftsleitungsmitglieder.
+- d. Widerhandlung gegen die Bestimmungen nach den Buchstaben a–c wird mit Freiheitsstrafe bis zu drei Jahren und Geldstrafe bis zu sechs Jahresvergütungen bestraft.[^art_95privatwirtschaftliche-2]
+
 [^art_95privatwirtschaftliche-1]: * Mit Übergangsbestimmung.
+[^art_95privatwirtschaftliche-2]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 - AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
 
 ##### Art. 96 Wettbewerbspolitik
 
@@ -1267,7 +1275,7 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 
 Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtigung der Komplementärmedizin.
 
-[^art_118akomplement-1]: Angenommen in der Volksabstimmung vom 17. Mai 2009 (BB vom 3. Okt. 2008, BRB vom 21. Okt. 2009 – AS 2009 5325; BBl 2005 6001, 2006 7591, 2008 8229, 2009 7539).
+[^art_118akomplement-1]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 17. Mai 2009 (BB vom 3. Okt. 2008, BRB vom 21. Okt. 2009 – AS 2009 5325; BBl 2005 6001, 2006 7591, 2008 8229, 2009 7539).
 
 ##### Art. 118*b*[^art_118bforschung-1] Forschung am Menschen
 
@@ -1304,7 +1312,7 @@ Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtig
 
 <sup>3</sup> Die Spende von menschlichen Organen, Geweben und Zellen ist unentgeltlich. Der Handel mit menschlichen Organen ist verboten.
 
-[^art_119atransplantationsmedizin-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (BB vom 26. Juni 1998, BRB vom 23. März 1999 – AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768).
+[^art_119atransplantationsmedizin-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 26. Juni 1998, BRB vom 23. März 1999 – AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768).
 
 ##### Art. 120 Gentechnologie im Ausserhumanbereich[^art_120gentechnologie-1]*
 
@@ -1372,7 +1380,7 @@ Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtig
 
 <sup>3</sup> Alle Gutachten zur Beurteilung der Sexual- und Gewaltstraftäter sind von mindestens zwei voneinander unabhängigen, erfahrenen Fachleuten unter Berücksichtigung aller für die Beurteilung wichtigen Grundlagen zu erstellen.
 
-[^art_123a-1]: Angenommen in der Volksabstimmung vom 8. Febr. 2004 (BB vom 20. Juni 2003, BRB vom 21. April 2004 – AS 2004 2341; BBl 2000 3336, 2001 3433, 2003 4434, 2004 2199).
+[^art_123a-1]: Angenommen in der Volksabstimmung vom 8. Febr. 2004, in Kraft seit 8. Febr. 2004 (BB vom 20. Juni 2003, BRB vom 21. April 2004 – AS 2004 2341; BBl 2000 3336, 2001 3433, 2003 4434, 2004 2199).
 
 ##### Art. 123*b*[^art_123bunverj-1] Unverjährbarkeit der Strafverfolgung und der Strafe bei sexuellen und bei pornografischen Straftaten an Kindern vor der Pubertät
 
@@ -1402,7 +1410,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>5</sup> Das Gesetz regelt die Einzelheiten.
 
-[^art_126haushaltf-1]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^art_126haushaltf-1]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
 
 #### Art. 127 Grundsätze der Besteuerung
 
@@ -1451,7 +1459,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 [^art_130mehrwertsteuer-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
 [^art_130mehrwertsteuer-2]: * Mit Übergangsbestimmung.
-[^art_130mehrwertsteuer-3]: Vom 1. Jan. 2011 bis zum 31. Dez. 2013 beträgt der Sondersatz für Beherbergungsleistungen 3,8 % (Art. 25 Abs. 4 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).
+[^art_130mehrwertsteuer-3]: Vom 1. Jan. 2011 bis zum 31. Dez. 2017 beträgt der Sondersatz für Beherbergungsleistungen 3,8 % (Art. 25 Abs. 4 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).
 [^art_130mehrwertsteuer-4]: Vom 1. Jan. 2011 bis zum 31. Dez. 2017 betragen die Mehrwertsteuersätze 8 % (Normalsatz) und 2,5 % (ermässigter Satz) (Art. 25 Abs. 1 und 2 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).
 
 #### Art. 131 Besondere Verbrauchssteuern[^art_131besondere-1]*
@@ -1740,8 +1748,8 @@ Die Sitzungen der Räte sind öffentlich. Das Gesetz kann Ausnahmen vorsehen.
 
 <sup>4</sup> Die Bundesversammlung kann die Beträge nach Absatz 3 Buchstabe b mit einer Verordnung der Teuerung anpassen.[^art_159verhandlungsf-2]
 
-[^art_159verhandlungsf-1]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
-[^art_159verhandlungsf-2]: Angenommen in der Volksabstimmung vom 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^art_159verhandlungsf-1]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^art_159verhandlungsf-2]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
 
 ##### Art. 160 Initiativrecht und Antragsrecht
 
@@ -1868,8 +1876,8 @@ Der Bundesrat ist die oberste leitende und vollziehende Behörde des Bundes.
 
 <sup>4</sup> Dabei ist darauf Rücksicht zu nehmen, dass die Landesgegenden und Sprachregionen angemessen vertreten sind.[^art_175zusammensetzung-2]
 
-[^art_175zusammensetzung-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
-[^art_175zusammensetzung-2]: Angenommen in der Volksabstimmung vom 7. Febr. 1999 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
+[^art_175zusammensetzung-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
+[^art_175zusammensetzung-2]: Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
 
 ##### Art. 176 Vorsitz
 
@@ -2137,9 +2145,7 @@ Bis zum Erlass einer Bundesgesetzgebung sind die Kantone zur gegenseitigen Anerk
 
 Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfassung bestehende Regelungen beibehalten, welche zur Sicherung der Existenz bedeutender Teile eines bestimmten Zweigs des Gastgewerbes die Eröffnung von Betrieben vom Bedürfnis abhängig machen.
 
-8\. Übergangsbestimmung zu Art. 106 (Glücksspiele)[^art_196-5]
-
-…
+8\. …[^art_196-5]
 
 9\. Übergangsbestimmung zu Art. 110 Abs. 3 (Bundesfeiertag)
 
@@ -2153,9 +2159,7 @@ Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfass
 
 Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die volle Beitragszeit verfügen, sollen je nach Höhe ihres Einkommens innert 10 bis 20 Jahren nach Inkrafttreten des Gesetzes den gesetzlich vorgeschriebenen Mindestschutz erhalten.
 
-12\. Übergangsbestimmung zu Art. 126 (Haushaltführung)[^art_196-8]
-
-…
+12\. …[^art_196-8]
 
 13.[^art_196-9] Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
 
@@ -2168,33 +2172,35 @@ Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2020 befristet.
 <sup>2</sup> Zur Sicherung der Finanzierung der Invalidenversicherung hebt der Bundesrat die Mehrwertsteuersätze vom 1. Januar 2011 bis 31. Dezember 2017 wie folgt an:
 
 - a. um 0,4 Prozentpunkte den Normalsatz nach Artikel 36 Absatz 3 des Bundesgesetzes vom 2. September 1999[^art_196-12] über die Mehrwertsteuer (MWSTG);
-- b. um 0,1 Prozentpunkte den reduzierten Satz nach Artikel 36 Absatz 1 MWSTG;
-- c. um 0,2 Prozentpunkte den Sondersatz für Beherbergungsleistungen nach Artikel 36 Absatz 2 MWSTG.[^art_196-13]
+- b. um 0,1 Prozentpunkte den reduzierten Satz nach Artikel 36 Absatz 1[^art_196-13] MWSTG;
+- c. um 0,2 Prozentpunkte den Sondersatz für Beherbergungsleistungen nach Artikel 36 Absatz 2[^art_196-14] MWSTG.[^art_196-15]
 
-<sup>3</sup> Der Ertrag aus der Anhebung nach Absatz 2 wird vollumfänglich dem Ausgleichsfonds der Invalidenversicherung zugewiesen.[^art_196-14]
+<sup>3</sup> Der Ertrag aus der Anhebung nach Absatz 2 wird vollumfänglich dem Ausgleichsfonds der Invalidenversicherung zugewiesen.[^art_196-16]
 
 15\. Übergangsbestimmung zu Art. 131 (Biersteuer)
 
-Die Biersteuer wird bis zum Erlass eines Bundesgesetzes[^art_196-15] nach dem bisherigen Recht erhoben.
+Die Biersteuer wird bis zum Erlass eines Bundesgesetzes[^art_196-17] nach dem bisherigen Recht erhoben.
 
-16\. …[^art_196-16]
+16\. …[^art_196-18]
 
-[^art_196-1]: Angenommen in der Volksabstimmung vom 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
+[^art_196-1]: Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
 [^art_196-2]: SR 741.01
 [^art_196-3]: SR 641.81
 [^art_196-4]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_196-5]: Art. 106 hat ab dem 11. März 2012 eine neue Fassung.
+[^art_196-5]: Art. 106 hat seit dem 11. März 2012 eine neue Fassung.
 [^art_196-6]: SR 822.11
 [^art_196-7]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_196-8]: Art. 126 hat ab dem 2. Dez. 2001 eine neue Fassung.
+[^art_196-8]: Art. 126 hat seit dem 2. Dez. 2001 eine neue Fassung.
 [^art_196-9]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
 [^art_196-10]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
 [^art_196-11]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
-[^art_196-12]: [AS 2000 1134 1300, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545 Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Den genannten Abs. 1–3 entsprechen heute Art. 25 Abs. 1, 2 und 4 des BG vom 12. Juni 2009 (SR 641.20).
-[^art_196-13]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
-[^art_196-14]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
-[^art_196-15]: SR 641.411. Das Biersteuergesetz vom 6. Okt. 2006 ist am 1. Juli 2007 in Kraft getreten.
-[^art_196-16]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_196-12]: [AS 2000 1134 1300, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545 Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe heute: Art. 25 Abs. 1 des BG vom 12. Juni 2009 (SR 641.20).
+[^art_196-13]: Siehe heute: Art. 25 Abs. 2 des BG vom 12. Juni 2009 (SR 641.20).
+[^art_196-14]: Siehe heute: Art. 25 Abs. 4 des BG vom 12. Juni 2009 (SR 641.20).
+[^art_196-15]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
+[^art_196-16]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
+[^art_196-17]: SR 641.411. Das Biersteuergesetz vom 6. Okt. 2006 ist am 1. Juli 2007 in Kraft getreten.
+[^art_196-18]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 
 #### Art. 197[^art_197-1] Übergangsbestimmungen nach Annahme der Bundesverfassung <br>vom 18. April 1999
 
@@ -2237,9 +2243,13 @@ Der Gesetzgeber hat innert fünf Jahren seit Annahme von Artikel 121 Absätze 3�
 
 <sup>2</sup> Baubewilligungen für Zweitwohnungen, die zwischen dem 1. Januar des auf die Annahme von Artikel 75*b* folgenden Jahres und dem Inkrafttreten der Ausführungsbestimmungen erteilt werden, sind nichtig.
 
-Datum des Inkrafttretens: 1. Januar 2000[^art_197-16]
+10.[^art_197-16] Übergangsbestimmung zu Art. 95 Abs. 3
 
-[^art_197-1]: Angenommen in der Volksabstimmung vom 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
+Bis zum Inkrafttreten der gesetzlichen Bestimmungen erlässt der Bundesrat innerhalb eines Jahres nach Annahme von Artikel 95 Absatz 3 durch Volk und Stände die erforderlichen Ausführungsbestimmungen.
+
+Datum des Inkrafttretens: 1. Januar 2000[^art_197-17]
+
+[^art_197-1]: Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
 [^art_197-2]: SR 0.120
 [^art_197-3]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^art_197-4]: AS 2007 5765
@@ -2251,10 +2261,11 @@ Datum des Inkrafttretens: 1. Januar 2000[^art_197-16]
 [^art_197-10]: AS 2007 5765
 [^art_197-11]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^art_197-12]: SR 831.10
-[^art_197-13]: Angenommen in der Volksabstimmung vom 27. Nov. 2005 (BB vom 17. Juni 2005, BRB vom 19. Jan. 2006 – AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061).
+[^art_197-13]: Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005 (BB vom 17. Juni 2005, BRB vom 19. Jan. 2006 – AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061).
 [^art_197-14]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
 [^art_197-15]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
-[^art_197-16]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
+[^art_197-16]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 - AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
+[^art_197-17]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
 
 #### Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 
@@ -3978,8 +3989,8 @@ Raumplanung 75
 Recht
 
 - – allgemein 5
-- – für das Bundesgericht massgebendes 191
-- – interkantonale 48
+- – für das Bundesgericht massgebendes 190
+- – interkantonales 48
 
 Rechte
 
@@ -4518,6 +4529,8 @@ Verfassungsgrundlage dringlich erklärter Bundesgesetze 165
 
 Vergünstigungen, steuerliche 129
 
+Vergütungen durch Aktiengesellschaften 953
+
 Verhältnismässigkeitsprinzip 5, 36
 
 Verhandlungen
@@ -4794,9 +4807,9 @@ Zivilprozessrecht 122
 
 Zivilrecht 122
 
-Zivilschutz 61
+<br>Zivilschutz 61
 
-<br>Zölle 133
+Zölle 133
 
 Zug 1
 
