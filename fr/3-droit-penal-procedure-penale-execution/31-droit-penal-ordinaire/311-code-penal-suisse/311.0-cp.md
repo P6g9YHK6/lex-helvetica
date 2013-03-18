@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20130101/fr"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20130319/fr"
+version_date: "2013-03-19"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er janvier 2013)
+du 21 décembre 1937 (Etat le 19 mars 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -5005,13 +5005,9 @@ Lorsqu’une autorité d’instruction constate que des objets pornographiques (
 
 ### Titre 5 <br>Avis concernant des infractions commises contre <br>des mineurs
 
-#### Obligation d’aviser
+#### Art. 363[^art_363-1]
 
-##### Art. 363[^art_363-1]
-
-Lorsque, au cours d’une poursuite pour infraction commise à l’encontre de mineurs, l’autorité compétente constate que d’autres mesures s’imposent, elle en avise immédiatement l’autorité de protection de l’enfant.
-
-[^art_363-1]: Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_363-1]: Abrogé par le ch. II 8 de l’annexe 1 CPC du 5 oct. 2007, avec effet au 1<sup>er</sup> janv. 2011 (RO 2010 1881; BBl 2006 1057). Rectifié par la Commission de rédaction de l’Ass. féd. le 20 fév. 2013 (RO 2013 845).
 
 #### Droit d’aviser
 
