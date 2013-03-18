@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20130101/de"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20130319/de"
+version_date: "2013-03-19"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937 (Stand am 1. Januar 2013)
+vom 21. Dezember 1937 (Stand am 19. März 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -4883,13 +4883,9 @@ Stellt eine Untersuchungsbehörde fest, dass pornografische Gegenstände (Art. 1
 
 ### Fünfter Titel: Mitteilung bei strafbaren Handlungen gegen Minderjährige 
 
-#### Mitteilungspflicht
+#### Art. 363[^art_363-1]
 
-##### Art. 363[^art_363-1]
-
-Stellt die zuständige Behörde bei der Verfolgung von strafbaren Handlungen gegenüber Minderjährigen fest, dass weitere Massnahmen erforderlich sind, so informiert sie sofort die Kindesschutzbehörde.
-
-[^art_363-1]: Fassung gemäss Anhang Ziff. 14 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001). 
+[^art_363-1]: Aufgehoben durch Anhang 1 Ziff. II 8 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085). Berichtigt durch die Redaktionskommission der BVers am 20. Febr. 2013 (AS 2013 845). 
 
 #### Mitteilungsrecht
 
@@ -4907,21 +4903,32 @@ Ist an einem Minderjährigen eine strafbare Handlung begangen worden, so sind di
 
 <sup>1</sup> Das Bundesamt für Justiz führt unter Mitwirkung anderer Bundesbehörden und der Kantone (Art. 367 Abs. 1) ein automatisiertes Strafregister über Verurteilungen und Gesuche um Strafregisterauszug im Rahmen von hängigen Strafverfahren, welches besonders schützenswerte Personendaten und Persönlichkeitsprofile enthält. Die Daten über Verurteilungen und jene über Gesuche um Strafregisterauszug im Rahmen von hängigen Strafverfahren werden im automatisierten Register getrennt bearbeitet.
 
-<sup>2</sup> Das Register dient der Unterstützung von Behörden des Bundes und der Kantone bei der Erfüllung folgender Aufgaben:
+<sup>2</sup> Das Register dient der Unterstützung von Behörden des Bundes und der Kantone bei der Erfüllung folgender Aufgaben: a. Durchführung von Strafverfahren;
 
-- a. Durchführung von Strafverfahren;
-- b. internationale Rechtshilfe- und Auslieferungsverfahren;
-- c. Straf- und Massnahmenvollzug;
-- d. zivile und militärische Sicherheitsprüfungen;
-- e. Verhängung und Aufhebung von Fernhaltemassnahmen gegenüber Ausländern nach dem Bundesgesetz vom 26. März 1931[^art_365-1] über Aufenthalt und Niederlassung der Ausländer sowie der übrigen Ausweisungen und Landesverweisungen;
-- f. Prüfung der Asylwürdigkeit nach dem Asylgesetz vom 26. Juni 1998[^art_365-2];
-- g. Einbürgerungsverfahren;
-- h. Erteilung und Entzug von Führer- oder Lernfahrausweisen nach dem Strassenverkehrsgesetz vom 19. Dezember 1958[^art_365-3];
-- i. Durchführung des konsularischen Schutzes;
-- j. statistische Bearbeitung nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^art_365-4];
-- k.[^art_365-5] Anordnung oder Aufhebung von Massnahmen des Kindes- oder Erwachsenenschutzes;
-- l.[^art_365-6] Ausschluss von der Zivildienstleistung nach dem Zivildienstgesetz vom 6. Oktober 1995[^art_365-7];
-- m.[^art_365-8] Beurteilung der Eignung für bestimmte Einsätze nach dem Zivildienstgesetz vom 6. Oktober 1995; n.[^art_365-9]  Prüfung einer Nichtrekrutierung oder Zulassung zur Rekrutierung, eines Ausschlusses aus der Armee oder Wiederzulassung zur Armee oder einer Degradation nach dem Militärgesetz vom 3. Februar 1995[^art_365-10] (MG);
+b. internationale Rechtshilfe- und Auslieferungsverfahren;
+
+c. Straf- und Massnahmenvollzug;
+
+d. zivile und militärische Sicherheitsprüfungen;
+
+e. Verhängung und Aufhebung von Fernhaltemassnahmen gegenüber Ausländern nach dem Bundesgesetz vom 26. März 1931[^art_365-1] über Aufenthalt und Niederlassung der Ausländer sowie der übrigen Ausweisungen und Landesverweisungen;
+
+f. Prüfung der Asylwürdigkeit nach dem Asylgesetz vom 26. Juni 1998[^art_365-2];
+
+g. Einbürgerungsverfahren;
+
+h. Erteilung und Entzug von Führer- oder Lernfahrausweisen nach dem Strassenverkehrsgesetz vom 19. Dezember 1958[^art_365-3];
+
+i. Durchführung des konsularischen Schutzes;
+
+j. statistische Bearbeitung nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^art_365-4];
+
+k.[^art_365-5] Anordnung oder Aufhebung von Massnahmen des Kindes- oder Erwachsenenschutzes;
+
+l.[^art_365-6] Ausschluss von der Zivildienstleistung nach dem Zivildienstgesetz vom 6. Oktober 1995[^art_365-7];
+
+m.[^art_365-8] Beurteilung der Eignung für bestimmte Einsätze nach dem Zivildienstgesetz vom 6. Oktober 1995; n.[^art_365-9]  Prüfung einer Nichtrekrutierung oder Zulassung zur Rekrutierung, eines Ausschlusses aus der Armee oder Wiederzulassung zur Armee oder einer Degradation nach dem Militärgesetz vom 3. Februar 1995[^art_365-10] (MG);
+
 - o.[^art_365-11]  Prüfung der Eignung für eine Beförderung oder Ernennung nach dem MG;
 - p.[^art_365-12]  Prüfung von Hinderungsgründen für die Überlassung der persönlichen Waffe nach dem MG;
 - q.[^art_365-13]  Prüfung eines Ausschlusses vom Schutzdienst nach dem Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002[^art_365-14].
@@ -6400,7 +6407,7 @@ Aufgehoben Art. 356–361
 
 ### Fünfter Titel: Mitteilung bei strafbaren Handlungen gegen Minderjährige 
 
-Mitteilungspflicht Art. 363
+Aufgehoben Art. 363
 
 Mitteilungsrecht Art. 364
 
