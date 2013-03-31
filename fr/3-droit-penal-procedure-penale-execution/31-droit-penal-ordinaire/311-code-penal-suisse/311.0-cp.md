@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20130319/fr"
-version_date: "2013-03-19"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20130401/fr"
+version_date: "2013-04-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 19 mars 2013)
+du 21 décembre 1937 (Etat le 1er avril 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -4442,7 +4442,7 @@ La révélation demeure punissable alors même que la charge ou l’emploi a pri
 
 ##### Art. 321
 
-1\. Les ecclésiastiques, avocats, défenseurs en justice, notaires, conseils en brevets, contrôleurs astreints au secret professionnel en vertu du code des obligations[^art_321-1], médecins, dentistes, pharmaciens, sages-femmes, ainsi que leurs auxiliaires, qui auront révélé un secret à eux confié en vertu de leur profession ou dont ils avaient eu connaissance dans l’exercice de celle-ci, seront, sur plainte, punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^art_321-2]
+1\. Les ecclésiastiques, avocats, défenseurs en justice, notaires, conseils en brevet, contrôleurs astreints au secret professionnel en vertu du code des obligations[^art_321-1], médecins, dentistes, chiropraticiens, pharmaciens, sages-femmes, psychologues, ainsi que leurs auxiliaires, qui auront révélé un secret à eux confié en vertu de leur profession ou dont ils avaient eu connaissance dans l’exercice de celle-ci, seront, sur plainte, punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^art_321-2]
 
 Seront punis de la même peine les étudiants qui auront révélé un secret dont ils avaient eu connaissance à l’occasion de leurs études.
 
@@ -4453,7 +4453,7 @@ La révélation demeure punissable alors même que le détenteur du secret n’e
 3\. Demeurent réservées les dispositions de la législation fédérale et cantonale statuant une obligation de renseigner une autorité ou de témoigner en justice.
 
 [^art_321-1]: RS 220
-[^art_321-2]: Nouvelle teneur selon le ch. 4 de l'annexe à la loi du 20 mars 2009 sur les conseils en brevets, en vigueur depuis le 1er juil. 2011 (RO 2011 2259; FF 2008 327).
+[^art_321-2]: Nouvelle teneur selon l’art. 48 ch. 1 de la LF du 18 mars 2011 sur les professions de la psychologie, en vigueur depuis le 1er avril 2013 (RO 2012 1929, 2013 915 975; FF 2009 6235).
 
 #### Secret <br>professionnel <br>en matière <br>de recherche médicale
 
