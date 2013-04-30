@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20130401/fr"
-version_date: "2013-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20130501/fr"
+version_date: "2013-05-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er avril 2013)
+du 21 décembre 1937 (Etat le 1er mai 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2200,44 +2200,13 @@ Si l’infraction préalable est poursuivie sur plainte, le recel ne sera poursu
 
 2\. Si l’auteur fait métier du recel, la peine sera une peine privative de liberté de dix ans au plus ou une peine pécuniaire de 90 jours-amende au moins.
 
-##### Exploitation <br>de la connaissance de faits confidentiels
+###### Art. 161[^art_161-1]
 
-###### Art. 161
-
-1\. Celui qui, en qualité de membre du conseil d’administration, de la direction, de l’organe de révision, ou en qualité de mandataire d’une société anonyme ou d’une société dominant cette société anonyme ou dépendant d’elle,
-
-en qualité de membre d’une autorité ou de fonctionnaire,
-
-ou en qualité d’auxiliaire de l’une de ces personnes,
-
-aura obtenu pour lui-même ou pour un tiers un avantage pécuniaire, soit en exploitant la connaissance qu’il a d’un fait confidentiel dont il est prévisible que la divulgation exerce une influence notable sur le cours d’actions, d’autres titres ou effets comptables correspondants de la société ou sur le cours d’options sur de tels titres, négociés en bourse ou avant bourse suisse, soit en portant un tel fait à la connaissance d’un tiers,
-
-sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
-
-2\. Celui à qui un tel fait est communiqué directement ou indirectement par l’une des personnes mentionnées au ch. 1 et qui, par l’exploitation de cette information, obtient pour lui-même ou pour un tiers un avantage pécuniaire,
-
-sera puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^art_161-1]
-
-3\. …[^art_161-2]
-
-4.[^art_161-3] Lorsque le regroupement de deux sociétés anonymes est envisagé, les ch. 1 et 2 s’appliquent aux deux sociétés.
-
-5.[^art_161-4] Les ch. 1, 2 et 4 sont applicables par analogie lorsque l’exploitation de la connaissance d’un fait confidentiel porte sur des parts sociales, autres titres, effets comptables ou options correspondantes d’une société coopérative ou d’une société étrangère.
-
-[^art_161-1]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^art_161-2]: Abrogé par le ch. I de la LF du 20 mars 2008, avec effet au 1er oct. 2008 (RO 2008 4501; FF 2007 413).
-[^art_161-3]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 4501; FF 2007 413).
-[^art_161-4]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 4501; FF 2007 413).
-
-##### Manipulation <br>de cours
+[^art_161-1]: Abrogé par le ch. II 3 de la LF du 28 sept. 2012, avec effet au 1<sup>er</sup> mai 2013 (RO 2013 1103; FF 2011 6329).
 
 ###### Art. 161bis[^art_161bis-1]
 
-Celui qui, dans le dessein d’influencer notablement le cours des valeurs mobilières traitées en bourse en Suisse pour se procurer ou procurer à un tiers un enrichissement illégitime, diffuse de mauvaise foi des informations trompeuses ou effectue des achats et des ventes sur de telles valeurs mobilières imputées directement ou indirectement à la même personne ou à des personnes liées dans ce but,
-
-sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
-
-[^art_161bis-1]: Introduit par l’art. 46 de la loi du 24 mars 1995 sur les bourses, en vigueur depuis le 1er fév. 1997 (RO 1997 68; FF 1993 I 1269).
+[^art_161bis-1]: Introduit par l’art. 46 de la loi du 24 mars 1995 sur les bourses (RO 1997 68; FF 1993 I 1269). Abrogé par le ch. II 3 de la LF du 28 sept. 2012, avec effet au 1<sup>er</sup> mai 2013 (RO 2013 1103; FF 2011 6329).
 
 #### 2. Violation du <br>secret de <br>fabrication ou <br>du secret commercial
 
