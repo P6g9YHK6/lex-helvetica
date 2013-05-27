@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20130101/fr"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20130528/fr"
+version_date: "2013-05-28"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er janvier 2013)
+du 30 mars 1911 (Etat le 28 mai 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -13610,9 +13610,11 @@ Le tableau des flux de trésorerie présente séparément les flux de trésoreri
 - 2. elle dispose directement ou indirectement du droit de désigner ou de révoquer la majorité des membres de l’organe supérieur de direction ou d’administration;
 - 3. elle peut exercer une influence dominante en vertu des statuts, de l’acte de fondation, d’un contrat ou d’instruments analogues.
 
-<sup>3</sup> La norme comptable reconnue conformément à l’art. 963*b* peut déterminer les entreprises qui ont l’obligation d’établir des comptes consolidés.
+<sup>3</sup> La norme comptable reconnue conformément à l’art. 963*b* peut déterminer les entreprises dont les comptes sont consolidés.[^art_963-1]
 
 <sup>4</sup> Les associations, les fondations et les sociétés coopératives peuvent transférer l’obligation d’établir des comptes consolidés à une entreprise contrôlée si celle-ci réunit toutes les autres entreprises sous une direction unique par la détention d’une majorité des voix ou d’une autre manière et prouve qu’elle les contrôle effectivement.
+
+[^art_963-1]: Erratum de la Commission de rédaction de l’Ass. féd. du 7 mai 2013, publié le 28 mai 2013 (RO 2013 1489).
 
 ##### B. Libération
 
@@ -13672,7 +13674,7 @@ Le tableau des flux de trésorerie présente séparément les flux de trésoreri
 
 ###### Art. 965
 
-Sont papiers-valeurs tous les titres auxquels un droit incorporé est incorporé d’une manière telle qu’il soit impossible de le faire valoir ou de le transférer indépendamment du titre.
+Sont papiers-valeurs tous les titres auxquels un droit est incorporé d’une manière telle qu’il soit impossible de le faire valoir ou de le transférer indépendamment du titre.
 
 ##### B. Obligations dérivant <br>du papier-valeur
 

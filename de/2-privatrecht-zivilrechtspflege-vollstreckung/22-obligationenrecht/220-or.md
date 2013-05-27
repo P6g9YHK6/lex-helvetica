@@ -5,6 +5,8 @@ short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20130101/de"
 version_date: "2013-01-01"
+stale: true
+current_version_date: "2013-05-28"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
