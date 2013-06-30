@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20130101/de"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20130701/de"
+version_date: "2013-07-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 1. Januar 2013)
+vom 10. Dezember 1907 (Stand am 1. Juli 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -611,19 +611,22 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 <sup>3</sup> Er bestimmt die Behörden ausserhalb des Zivilstandswesens, denen die zur Erfüllung ihrer gesetzlichen Aufgaben nötigen Daten regelmässig oder auf Anfrage bekannt gegeben werden. Vorbehalten bleiben die Vorschriften über die Bekanntgabe nach einem kantonalen Gesetz.
 
+<sup>3bis</sup> Die Zivilstandsbehörden sind verpflichtet, alle Straftaten, die sie bei ihrer amtlichen Tätigkeit feststellen, der zuständigen Behörde anzuzeigen.[^art_43a-2]
+
 <sup>4</sup> Auf Daten, die für die Überprüfung der Identität einer Person notwendig sind, haben im Abrufverfahren Zugriff:
 
-- 1. die ausstellenden Behörden nach dem Bundesgesetz vom 22. Juni 2001[^art_43a-2] über die Ausweise für Schweizer Staatsangehörige;
-- 2. [^art_43a-3] die für die Führung des automatisierten Polizeifahndungssystem nach Artikel 15 des Bundesgesetzes vom 13. Juni 2008[^art_43a-4] über die polizeilichen Informationssysteme des Bundes zuständige Stelle des Bundes und die Filtrierstellen der im Fahndungssystem ausschreibenden kantonalen und städtischen Polizeikorps;
-- 3. die für die Führung des automatisierten Strafregisters nach Artikel 359[^art_43a-5] des Strafgesetzbuches zuständige Stelle des Bundes;
-- 4. die für die Nachforschungen nach vermissten Personen zuständige Stelle des Bundes[^art_43a-6].
+- 1. die ausstellenden Behörden nach dem Bundesgesetz vom 22. Juni 2001[^art_43a-3] über die Ausweise für Schweizer Staatsangehörige;
+- 2. [^art_43a-4] die für die Führung des automatisierten Polizeifahndungssystem nach Artikel 15 des Bundesgesetzes vom 13. Juni 2008[^art_43a-5] über die polizeilichen Informationssysteme des Bundes zuständige Stelle des Bundes und die Filtrierstellen der im Fahndungssystem ausschreibenden kantonalen und städtischen Polizeikorps;
+- 3. die für die Führung des automatisierten Strafregisters nach Artikel 359[^art_43a-6] des Strafgesetzbuches zuständige Stelle des Bundes;
+- 4. die für die Nachforschungen nach vermissten Personen zuständige Stelle des Bundes[^art_43a-7].
 
 [^art_43a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
-[^art_43a-2]: SR 143.1
-[^art_43a-3]: Fassung gemäss Anhang 1 Ziff. 4 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
-[^art_43a-4]: SR 361
-[^art_43a-5]: Heute: Art. 365.
-[^art_43a-6]: Zurzeit das Bundesamt für Polizei
+[^art_43a-2]: Eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
+[^art_43a-3]: SR 143.1
+[^art_43a-4]: Fassung gemäss Anhang 1 Ziff. 4 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
+[^art_43a-5]: SR 361
+[^art_43a-6]: Heute: Art. 365.
+[^art_43a-7]: Zurzeit das Bundesamt für Polizei.
 
 ##### B. Organisation
 
@@ -1454,15 +1457,16 @@ Wer eine neue Ehe eingehen will, hat den Nachweis zu erbringen, dass die früher
 
 - 1. das Gesuch ordnungsgemäss eingereicht worden ist;
 - 2. die Identität der Verlobten feststeht; und
-- 3. die Ehevoraussetzungen erfüllt sind.
+- 3. [^art_99-1] die Ehevoraussetzungen erfüllt sind, insbesondere ob keine Umstände vorliegen, die erkennen lassen, dass das Gesuch offensichtlich nicht dem freien Willen der Verlobten entspricht.
 
 <sup>2</sup> Sind diese Anforderungen erfüllt, teilt es den Verlobten den Abschluss des Vorbereitungsverfahrens sowie die gesetzlichen Fristen für die Trauung mit.
 
 <sup>3</sup> Es legt im Einvernehmen mit den Verlobten im Rahmen der kantonalen Vorschriften den Zeitpunkt der Trauung fest oder stellt auf Antrag eine Ermächtigung zur Trauung in einem andern Zivilstandskreis aus.
 
-<sup>4</sup> Das Zivilstandsamt teilt der zuständigen Behörde die Identität von Verlobten mit, die ihren rechtmässigen Aufenthalt in der Schweiz nicht nachgewiesen haben.[^art_99-1]
+<sup>4</sup> Das Zivilstandsamt teilt der zuständigen Behörde die Identität von Verlobten mit, die ihren rechtmässigen Aufenthalt in der Schweiz nicht nachgewiesen haben.[^art_99-2]
 
-[^art_99-1]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Unterbindung von Ehen bei rechtswidrigem Aufenthalt), in Kraft seit 1. Jan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
+[^art_99-1]: Fassung gemäss Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
+[^art_99-2]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Unterbindung von Ehen bei rechtswidrigem Aufenthalt), in Kraft seit 1. Jan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
 
 ###### III. Fristen
 
@@ -1521,21 +1525,27 @@ Ein Ungültigkeitsgrund liegt vor, wenn:
 - 1. zur Zeit der Eheschliessung einer der Ehegatten[^art_105-1] bereits verheiratet ist und die frühere Ehe nicht durch Scheidung oder Tod des Partners aufgelöst worden ist;
 - 2. zur Zeit der Eheschliessung einer der Ehegatten nicht urteilsfähig ist und seither nicht wieder urteilsfähig geworden ist;
 - 3. [^art_105-2] die Eheschliessung infolge Verwandtschaft unter den Ehegatten verboten ist;
-- 4. [^art_105-3] einer der Ehegatten nicht eine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern umgehen will.
+- 4. [^art_105-3] einer der Ehegatten nicht eine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern umgehen will;
+- 5. [^art_105-4] ein Ehegatte die Ehe nicht aus freiem Willen geschlossen hat;
+- 6. [^art_105-5] einer der Ehegatten minderjährig ist, es sei denn, die Weiterführung der Ehe entspricht den überwiegenden Interessen dieses Ehegatten.
 
 [^art_105-1]: Es handelt sich um einen feststehenden Rechtsbegriff, der sich auf Personen beider Geschlechter bezieht (im Gegensatz zu den Ausdrücken «Ehemann» und «Ehefrau»).
 [^art_105-2]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5685; BBl 2003 1288).
 [^art_105-3]: Eingefügt durch Anhang Ziff. II 4 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
+[^art_105-4]: Eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
+[^art_105-5]: Eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
 
 ###### II. Klage
 
 ###### Art. 106
 
-<sup>1</sup> Die Klage ist von der zuständigen kantonalen Behörde am Wohnsitz der Ehegatten von Amtes wegen zu erheben; überdies kann jedermann klagen, der ein Interesse hat.
+<sup>1</sup> Die Klage ist von der zuständigen kantonalen Behörde am Wohnsitz der Ehegatten von Amtes wegen zu erheben; überdies kann jedermann klagen, der ein Interesse hat. Soweit dies mit ihren Aufgaben vereinbar ist, melden die Behörden des Bundes und der Kantone der für die Klage zuständigen Behörde, wenn sie Anlass zur Annahme haben, dass ein Ungültigkeitsgrund vorliegt.[^art_106-1]
 
 <sup>2</sup> Nach Auflösung der Ehe wird deren Ungültigkeit nicht mehr von Amtes wegen verfolgt; es kann aber jedermann, der ein Interesse hat, die Ungültigerklärung verlangen.
 
 <sup>3</sup> Die Klage kann jederzeit eingereicht werden.
+
+[^art_106-1]: Letzter Satz eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
 
 ###### C. Befristete <br>Ungültigkeit
 
@@ -1548,7 +1558,9 @@ Ein Ehegatte kann verlangen, dass die Ehe für ungültig erklärt wird, wenn er:
 - 1. bei der Trauung aus einem vorübergehenden Grund nicht urteilsfähig war;
 - 2. sich aus Irrtum hat trauen lassen, sei es, dass er die Ehe selbst oder die Trauung mit der betreffenden Person nicht gewollt hat;
 - 3. die Ehe geschlossen hat, weil er über wesentliche persönliche Eigenschaften des anderen absichtlich getäuscht worden ist;
-- 4. die Ehe geschlossen hat, weil er mit einer nahen und erheblichen Gefahr für das Leben, die Gesundheit oder die Ehre seiner selbst oder einer ihm nahe verbundenen Person bedroht wurde.
+- 4. [^art_107-1] …
+
+[^art_107-1]: Aufgehoben durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs heiraten, mit Wirkung seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
 
 ###### II. Klage
 
@@ -3683,7 +3695,9 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>1</sup> Erfordern es die Verhältnisse, so ernennt die Kindesschutzbehörde dem Kind einen Beistand, der die Eltern in ihrer Sorge um das Kind mit Rat und Tat unterstützt.
 
-<sup>2</sup> Sie kann dem Beistand besondere Befugnisse übertragen, namentlich die Vertretung des Kindes bei der Wahrung seines Unterhaltsanspruches und anderer Rechte und die Überwachung des persönlichen Verkehrs.
+<sup>2</sup> Sie kann dem Beistand besondere Befugnisse übertragen, namentlich die Vertretung des Kindes bei der Wahrung seines Unterhalts <br>
+
+anspruches und anderer Rechte und die Überwachung des persönlichen Verkehrs.
 
 <sup>3</sup> Die elterliche Sorge kann entsprechend beschränkt werden.
 
@@ -4679,7 +4693,7 @@ Erscheint die Errichtung einer Beistandschaft wegen des Umfangs der Aufgaben als
 
 ###### Art. 397
 
-Die Begleit-, die Vertretungs- und die Mitwirkungsbeistandschaft können miteinander kombiniert werden
+Die Begleit-, die Vertretungs- und die Mitwirkungsbeistandschaft können miteinander kombiniert werden.
 
 ###### E. Umfassende Beistandschaft
 

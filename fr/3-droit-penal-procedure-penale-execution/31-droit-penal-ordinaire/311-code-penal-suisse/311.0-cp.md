@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20130501/fr"
-version_date: "2013-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20130701/fr"
+version_date: "2013-07-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er mai 2013)
+du 21 décembre 1937 (Etat le 1er juillet 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2570,6 +2570,16 @@ Celui qui aura soustrait d’un fichier des données personnelles sensibles ou d
 
 Celui qui, en usant de violence envers une personne ou en la menaçant d’un dommage sérieux, ou en l’entravant de quelque autre manière dans sa liberté d’action, l’aura obligée à faire, à ne pas faire ou à laisser faire un acte sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
+#### Mariage forcé, partenariat forcé
+
+##### Art. 181*a*[^art_181a-1]
+
+<sup>1</sup> Quiconque, en usant de violence envers une personne ou en la menaçant d’un dommage sérieux ou en l’entravant de quelque autre manière dans sa liberté d’action, l’oblige à conclure un mariage ou un partenariat enregistré est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
+
+<sup>2</sup> Quiconque se trouve en Suisse et n’est pas extradé et commet l’infraction à l’étranger est punissable. L’art. 7, al. 4 et 5, est applicable.
+
+[^art_181a-1]: Introduit par le ch. I 6 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
+
 ##### Traite d’êtres humains
 
 ###### Art. 182[^art_182-1]
@@ -3635,7 +3645,7 @@ Les art. 264*d* à 264*j* sont applicables dans le contexte d’un conflit armé
 
 <sup>2</sup> Si l’acte est particulièrement grave, notamment s’il touche un grand nombre de personnes ou que son auteur agit avec cruauté, le juge peut prononcer une peine privative de liberté à vie.
 
-<sup>3</sup> Dans les cas de moindre gravité, le juge peut prononcer une peine privative de liberté d’un an au moins.
+Dans les cas de moindre gravité, le juge peut prononcer une peine privative de liberté d’un an au moins.
 
 ###### e. Utilisation d’armes <br>prohibées
 

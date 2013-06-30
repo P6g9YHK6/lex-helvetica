@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20130101/fr"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20130701/fr"
+version_date: "2013-07-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er janvier 2013)
+du 10 décembre 1907 (Etat le 1er juillet 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -165,7 +165,7 @@ Toute personne qui n’est pas privée de la faculté d’agir raisonnablement e
 
 ###### Art. 17[^art_17-1]
 
-Les personnes incapables de discernement, les mineurs et les personnes sous curatelle de portée général n’ont pas l’exercice des droits civils.
+Les personnes incapables de discernement, les mineurs et les personnes sous curatelle de portée générale n’ont pas l’exercice des droits civils.
 
 [^art_17-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
@@ -321,7 +321,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>2</sup> Une atteinte est illicite, à moins qu’elle ne soit justifiée par le consentement de la victime, par un intérêt prépondérant privé ou public, ou par la loi.
 
-[^art_28-1]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1985 (RO 1984 778; FF 1982 II 661).
+[^art_28-1]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
 
 ###### 2. Actions
 
@@ -339,7 +339,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>3</sup> Sont réservées les actions en dommages-intérêts et en réparation du tort moral, ainsi que la remise du gain selon les dispositions sur la gestion d’affaires.
 
-[^art_28a-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1985 (RO 1984 778; FF 1982 II 661).
+[^art_28a-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
 
 ###### b*.* Violence, menaces ou harcèlement
 
@@ -360,7 +360,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>4</sup> Les cantons désignent un service qui peut prononcer l’expulsion immédiate du logement commun en cas de crise, et règlent la procédure.
 
-[^art_28b-1]: Introduit par le ch. I de la LF du 16 déc. 1983 (RO 1984 778; FF 1982 II 661). Nouvelle teneur selon le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1er juillet 2007 (RO 2007 137; FF 2005 6437 6461).
+[^art_28b-1]: Introduit par le ch. I de la LF du 16 déc. 1983 (RO 1984 778; FF 1982 II 661). Nouvelle teneur selon le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1er juil. 2007 (RO 2007 137; FF 2005 6437 6461).
 
 ###### 3. …
 
@@ -378,7 +378,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>2</sup> Il n’y a pas de droit de réponse en cas de reproduction fidèle des débats publics d’une autorité auxquels la personne touchée a participé.
 
-[^art_28g-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1985 (RO 1984 778; FF 1982 II 661).
+[^art_28g-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
 
 ###### b. Forme <br>et contenu
 
@@ -388,7 +388,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>2</sup> La réponse peut être refusée si elle est manifestement inexacte ou si elle est contraire au droit ou aux mœurs.
 
-[^art_28h-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1985 (RO 1984 778; FF 1982 II 661).
+[^art_28h-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
 
 ###### c. Procédure
 
@@ -398,7 +398,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>2</sup> L’entreprise fait savoir sans délai à l’auteur quand elle diffusera la réponse ou pourquoi elle la refuse.
 
-[^art_28i-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1985 (RO 1984 778; FF 1982 II 661).
+[^art_28i-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
 
 ###### d. Modalités <br>de la diffusion
 
@@ -410,7 +410,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>3</sup> La diffusion de la réponse est gratuite.
 
-[^art_28k-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1985 (RO 1984 778; FF 1982 II 661).
+[^art_28k-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
 
 ###### e. Recours <br>au juge
 
@@ -422,7 +422,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>3</sup> et 4 …[^art_28l-3]
 
-[^art_28l-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1985 (RO 1984 778; FF 1982 II 661).
+[^art_28l-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
 [^art_28l-2]: Abrogé par le ch. 2 de l’annexe à la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 [^art_28l-3]: Abrogés par le ch. II 3 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
@@ -555,7 +555,7 @@ Si l’absent reparaît avant l’expiration du délai, si l’on a de ses nouve
 - 4. les droits de cité cantonal et communal;
 - 5. la nationalité.
 
-[^art_39-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911; FF 2001 1537).
+[^art_39-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
 
 ###### II. Obligation <br>de déclarer
 
@@ -567,7 +567,7 @@ Si l’absent reparaît avant l’expiration du délai, si l’on a de ses nouve
 
 <sup>3</sup> …[^art_40-1]
 
-[^art_40-1]: Abrogé par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), avec effet au 1er juillet 2004 (RO 2004 2911; FF 2001 1537).
+[^art_40-1]: Abrogé par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), avec effet au 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
 
 ###### III. Preuves de données non litigieuses
 
@@ -603,19 +603,22 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 
 <sup>3</sup> Il détermine les autorités externes à l’état civil auxquelles sont divulguées, régulièrement ou sur demande, les données indispensables à l’accomplissement de leurs tâches légales. Les dispositions de lois cantonales relatives à la divulgation de données sont réservées.
 
+<sup>3bis</sup> Les autorités de l’état civil sont tenues de dénoncer aux autorités compétentes les infractions pénales qu’elles constatent dans l’exercice de leurs fonctions.[^art_43a-2]
+
 <sup>4</sup> Les autorités suivantes peuvent accéder en ligne aux données nécessaires à la vérification de l’identité d’une personne:
 
-- 1. les autorités d’établissement au sens de la loi fédérale du 22 juin 2001 sur les documents d’identité des ressortissants suisses[^art_43a-2];
-- 2. [^art_43a-3] le service fédéral qui gère le système de recherche informatisé de police prévu à l’art. 15 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^art_43a-4] et les services de filtrage des corps de police cantonaux et municipaux raccordés à ce système de recherche;
-- 3. le service fédéral qui tient le casier judiciaire informatisé prévu à l’art. 359 du code pénal[^art_43a-5];
-- 4. le service fédéral chargé de la recherche de personnes disparues[^art_43a-6].
+- 1. les autorités d’établissement au sens de la loi fédérale du 22 juin 2001 sur les documents d’identité des ressortissants suisses[^art_43a-3];
+- 2. [^art_43a-4] le service fédéral qui gère le système de recherche informatisé de police prévu à l’art. 15 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^art_43a-5] et les services de filtrage des corps de police cantonaux et municipaux raccordés à ce système de recherche;
+- 3. le service fédéral qui tient le casier judiciaire informatisé prévu à l’art. 359 du code pénal[^art_43a-6];
+- 4. le service fédéral chargé de la recherche de personnes disparues[^art_43a-7].
 
-[^art_43a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911; FF 2001 1537).
-[^art_43a-2]: RS 143.1
-[^art_43a-3]: Nouvelle teneur selon le ch. 4 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
-[^art_43a-4]: RS 361
-[^art_43a-5]: RS 311.0. Actuellement «art. 365».
-[^art_43a-6]: Office fédéral de la police
+[^art_43a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
+[^art_43a-2]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 (RO 2013 1035; FF 2011 2045).
+[^art_43a-3]: RS 143.1
+[^art_43a-4]: Nouvelle teneur selon le ch. 4 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
+[^art_43a-5]: RS 361
+[^art_43a-6]: RS 311.0. Actuellement «art. 365».
+[^art_43a-7]: Office fédéral de la police
 
 ##### B. Organisation
 
@@ -650,7 +653,7 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 
 <sup>3</sup> La Confédération exerce la haute surveillance. Elle peut saisir les voies de droit cantonales contre les décisions des officiers de l’état civil et celles des autorités de surveillance.[^art_45-1]
 
-[^art_45-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911; FF 2001 1537).
+[^art_45-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
 
 ###### I*a*. Banque de données centrale
 
@@ -667,7 +670,7 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 - 3. les mesures organisationnelles et techniques nécessaires pour assurer la protection et la sécurité des données;
 - 4. l’archivage.
 
-[^art_45a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911; FF 2001 1537).
+[^art_45a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
 
 ###### II. Responsabilité
 
@@ -720,7 +723,7 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 
 [^art_48-1]: RS 831.10
 [^art_48-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 23 juin 2006 sur l’harmonisation de registres, en vigueur depuis le 1er janv. 2008 (RO 2006 4165; FF 2006 439).
-[^art_48-3]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911; FF 2001 1537).
+[^art_48-3]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
 
 ###### II. Droit cantonal
 
@@ -1285,7 +1288,7 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 - 22. le salaire et le revenu assurable (art. 79*c*),
 - 23. l’information des assurés (art. 86*b*).[^art_89a-18]
 
-[^art_89a-1]: Anciennement art. 89bis. Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958 (RO 1958 389; FF 1956 II 845).
+[^art_89a-1]: Anciennement art. 89bis. Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845).
 [^art_89a-2]: RS 220
 [^art_89a-3]: Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
 [^art_89a-4]: Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
@@ -1446,15 +1449,16 @@ Toute personne qui veut se remarier doit établir que son précédent mariage a 
 
 - 1. la demande a été déposée régulièrement;
 - 2. l’identité des fiancés est établie;
-- 3. les conditions du mariage sont remplies.
+- 3. les conditions du mariage sont remplies, notamment s’il n’existe aucun élément permettant de conclure que la demande n’est manifestement pas l’expression de la libre volonté des fiancés.[^art_99-1]
 
 <sup>2</sup> Lorsque ces exigences sont remplies, il communique aux fiancés la clôture de la procédure préparatoire ainsi que les délais légaux pour la célébration du mariage.
 
 <sup>3</sup> Dans le cadre du droit cantonal et d’entente avec les fiancés, il fixe le moment de la célébration du mariage ou, s’il en est requis, il délivre une autorisation de célébrer le mariage dans un autre arrondissement de l’état civil.
 
-<sup>4</sup> L’office de l’état civil communique à l’autorité compétente l’identité des fiancés qui n’ont pas établi la légalité de leur séjour en Suisse.[^art_99-1]
+<sup>4</sup> L’office de l’état civil communique à l’autorité compétente l’identité des fiancés qui n’ont pas établi la légalité de leur séjour en Suisse.[^art_99-2]
 
-[^art_99-1]: Introduit par le ch. I de la LF du 12 juin 2009 (Empêcher les mariages en cas de séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247 2261).
+[^art_99-1]: Nouvelle teneur selon le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 (RO 2013 1035; FF 2011 2045).
+[^art_99-2]: Introduit par le ch. I de la LF du 12 juin 2009 (Empêcher les mariages en cas de séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247 2261).
 
 ###### III. Délais
 
@@ -1511,20 +1515,26 @@ Le mariage doit être annulé:
 - 1. lorsqu’un des époux était déjà marié au moment de la célébration et que le précédent mariage n’a pas été dissous par le divorce ou par le décès de son conjoint;
 - 2. lorsqu’un des époux était incapable de discernement au moment de la célébration et qu’il n’a pas recouvré la capacité de discernement depuis lors;
 - 3. [^art_105-1] lorsque le mariage était prohibé en raison de la nature d’un lien de parenté;
-- 4. [^art_105-2] lorsque l’un des époux ne veut pas fonder une communauté conjugale mais éluder les dispositions sur l’admission et le séjour des étrangers.
+- 4. [^art_105-2] lorsque l’un des époux ne veut pas fonder une communauté conjugale mais éluder les dispositions sur l’admission et le séjour des étrangers;
+- 5. [^art_105-3] lorsque le mariage a été conclu en violation de la libre volonté d’un des époux;
+- 6. [^art_105-4] lorsque l’un des époux est mineur, à moins que son intérêt supérieur ne commande de maintenir le mariage.
 
 [^art_105-1]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2006 (RO 2005 5685; FF 2003 1192).
 [^art_105-2]: Introduit par le ch. II 4 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
+[^art_105-3]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 (RO 2013 1035; FF 2011 2045).
+[^art_105-4]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 (RO 2013 1035; FF 2011 2045).
 
 ###### II. Action
 
 ###### Art. 106
 
-<sup>1</sup> L’action est intentée d’office par l’autorité cantonale compétente du domicile des époux; elle peut l’être également par toute personne intéressée.
+<sup>1</sup> L’action est intentée d’office par l’autorité cantonale compétente du domicile des époux; elle peut l’être également par toute personne intéressée. Dans la mesure où cela est compatible avec leurs attributions, les autorités fédérales ou cantonales informent l’autorité compétente pour intenter action lorsqu’elles ont des raisons de croire qu’un mariage est entaché d’un vice entraînant la nullité.[^art_106-1]
 
 <sup>2</sup> L’annulation d’un mariage déjà dissous ne se poursuit pas d’office; elle peut néanmoins être demandée par toute personne intéressée.
 
 <sup>3</sup> L’action peut être intentée en tout temps.
+
+[^art_106-1]: Phrase introduite par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 (RO 2013 1035; FF 2011 2045).
 
 ###### C. Causes <br>relatives
 
@@ -1536,8 +1546,10 @@ Un époux peut demander l’annulation du mariage:
 
 - 1. lorsqu’il était incapable de discernement pour une cause passagère lors de la célébration;
 - 2. lorsqu’il a déclaré par erreur consentir à la célébration, soit qu’il n’ait pas voulu se marier, soit qu’il n’ait pas voulu épouser la personne qui est devenue son conjoint;
-- 3. lorsqu’il a contracté mariage en ayant été à dessein induit en erreur au sujet de qualités personnelles essentielles de son conjoint;
-- 4. lorsqu’il a contracté mariage sous la menace d’un danger grave et imminent pour sa vie, sa santé ou son honneur, ou ceux de l’un de ses proches.
+- 3. lorsqu’il a contracté mariage en ayant été à dessein induit en erreur au sujet de qualités personnelles essentielles de son conjoint.
+- 4. [^art_107-1] …
+
+[^art_107-1]: Abrogé par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, avec effet au 1<sup>er</sup> juil. 2013 (RO 2013 1035; FF 2011 2045).
 
 ###### II. Action
 
@@ -1957,7 +1969,7 @@ Les cantons veillent à ce que les conjoints puissent dans les difficultés de l
 
 <sup>3</sup> Au besoin, le juge prend, à la requête d’un époux, les mesures prévues par la loi. La disposition relative à la protection de la personnalité en cas de violence, de menaces ou de harcèlement est applicable par analogie.[^art_172-1]
 
-[^art_172-1]: Phrase introduite par le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1er juillet 2007 (RO 2007 137; FF 2005 6437 6461).
+[^art_172-1]: Phrase introduite par le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1er juil. 2007 (RO 2007 137; FF 2005 6437 6461).
 
 ###### 2. Pendant la <br>vie commune
 
@@ -8954,7 +8966,7 @@ L’usufruit des choses dont la jouissance consiste dans l’extraction de parti
 
 <sup>2</sup> Si les parties en conviennent, d’autres dispositions contractuelles peuvent être annotées au registre foncier.[^art_779b-2]
 
-[^art_779b-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779b-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
 [^art_779b-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
 
 ###### IV. Effets à l’expiration de la durée
@@ -8965,7 +8977,7 @@ L’usufruit des choses dont la jouissance consiste dans l’extraction de parti
 
 A l’expiration du droit de superficie, les constructions font retour au propriétaire du fonds et deviennent partie intégrante de ce fonds.
 
-[^art_779c-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779c-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
 
 ###### 2. Indemnité
 
@@ -8977,7 +8989,7 @@ A l’expiration du droit de superficie, les constructions font retour au propri
 
 <sup>3</sup> L’inscription doit se faire au plus tard trois mois après l’expiration du droit de superficie.
 
-[^art_779d-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779d-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
 
 ###### Art. 779*e*[^art_779e-1]
 
@@ -8991,7 +9003,7 @@ A l’expiration du droit de superficie, les constructions font retour au propri
 
 Si le superficiaire excède gravement son droit réel ou viole gravement des obligations contractuelles, le propriétaire peut provoquer le retour anticipé en demandant le transfert à son nom du droit de superficie avec tous les droits et charges qui y sont attachés.
 
-[^art_779f-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779f-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
 
 ###### 2. Exercice du droit de retour
 
@@ -9001,7 +9013,7 @@ Si le superficiaire excède gravement son droit réel ou viole gravement des obl
 
 <sup>2</sup> Le droit de superficie n’est transféré au propriétaire que si l’indemnité a été versée ou garantie.
 
-[^art_779g-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779g-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
 
 ###### 3. Autres cas d’application
 
@@ -9009,7 +9021,7 @@ Si le superficiaire excède gravement son droit réel ou viole gravement des obl
 
 Les dispositions concernant l’exercice du droit de retour s’appliquent à tout moyen que le propriétaire s’est réservé de mettre fin prématurément au droit de superficie ou d’en demander la rétrocession en cas de violation de ses obligations par le superficiaire.
 
-[^art_779h-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779h-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
 
 ###### VI. Garantie de la rente du droit de superficie
 
@@ -9021,7 +9033,7 @@ Les dispositions concernant l’exercice du droit de retour s’appliquent à to
 
 <sup>2</sup> Si la rente ne consiste pas en annuités égales, l’inscription de l’hypothèque légale peut être requise pour le montant qui, la rente étant uniformément répartie, représente trois annuités.
 
-[^art_779i-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779i-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
 
 ###### 2. Inscription
 
@@ -9031,7 +9043,7 @@ Les dispositions concernant l’exercice du droit de retour s’appliquent à to
 
 <sup>2</sup> Les dispositions relatives à la constitution de l’hypothèque des artisans et entrepreneurs s’appliquent par analogie.
 
-[^art_779k-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779k-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
 
 ###### VII. Durée <br>maximum
 
@@ -9041,7 +9053,7 @@ Les dispositions concernant l’exercice du droit de retour s’appliquent à to
 
 <sup>2</sup> Il peut en tout temps être prolongé, en la forme prescrite pour sa constitution, pour une nouvelle durée maximum de cent ans, mais tout engagement pris d’avance à ce sujet est nul.
 
-[^art_779l-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779l-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
 
 ###### D. Droit à une source sur fonds d’autrui
 
@@ -10579,7 +10591,7 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>2</sup> La loi fédérale du 5 octobre 2007 sur la géoinformation[^art_950-2] fixe les exigences qualitatives et techniques applicables à la mensuration officielle.
 
-[^art_950-1]: Nouvelle teneur selon le ch. II de l’annexe à la LF du 5 oct. 2007 sur la géoinformation, en vigueur depuis le 1er juillet 2008 (RO 2008 2793; FF 2006 7407).
+[^art_950-1]: Nouvelle teneur selon le ch. II de l’annexe à la LF du 5 oct. 2007 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2793; FF 2006 7407).
 [^art_950-2]: RS 510.62
 
 ###### II. Tenue du registre foncier
@@ -10944,17 +10956,20 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 <sup>2</sup> Demeurent réservés les droits acquis aux tiers de bonne foi par l’inscription, ainsi que tous dommages-intérêts.
 
-###### II. Extinction <br>du droit inscrit
+###### III. Radiation facilitée
+
+###### 1. D’inscriptions indubitablement sans valeur juridique
 
 ###### Art. 976[^art_976-1]
 
-<sup>1</sup> Lorsqu’une inscription a perdu toute valeur juridique, le propriétaire grevé peut en requérir la radiation; le conservateur du registre foncier peut aussi procéder d’office à la radiation.
+L’office du registre foncier peut radier une inscription d’office dans les cas suivants:
 
-<sup>2</sup> Si le conservateur du registre foncier fait droit à la demande ou procède d’office à la radiation, il en avise les intéressés.
+- 1. elle est limitée dans le temps et a perdu toute valeur juridique par suite de l’écoulement du délai;
+- 2. elle concerne un droit qui ne peut ni être cédé, ni passer aux héritiers d’un titulaire décédé;
+- 3. elle ne peut pas concerner le fonds en question, compte tenu de sa localisation;
+- 4. elle concerne un fonds qui a disparu.
 
-<sup>3</sup> Celui dont les droits sont lésés par la radiation peut ouvrir action en réinscription.
-
-[^art_976-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_976-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
 
 ###### 2. D’autres inscriptions
 
@@ -11066,7 +11081,7 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 
 <sup>2</sup> La Confédération prend en charge les frais d’investissement, jusqu’à concurrence de 5 millions de francs.
 
-[^art_6a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911; FF 2001 1537).
+[^art_6a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
 
 ##### III. Personnes morales
 
@@ -11727,14 +11742,14 @@ La possession est régie par le présent code dès l’entrée en vigueur de cel
 
 <sup>2</sup> …[^art_38-3]
 
-[^art_38-2]: Nouvelle teneur selon le ch. II de l’annexe à la LF du 5 oct. 2007 sur la géoinformation, en vigueur depuis le 1er juillet 2008 (RO 2008 2793; FF 2006 7407).
-[^art_38-3]: Abrogé par le ch. II de l’annexe à la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1er juillet 2008 (RO 2008 2793; FF 2006 7407).
+[^art_38-2]: Nouvelle teneur selon le ch. II de l’annexe à la LF du 5 oct. 2007 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2793; FF 2006 7407).
+[^art_38-3]: Abrogé par le ch. II de l’annexe à la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1er juil. 2008 (RO 2008 2793; FF 2006 7407).
 
 ###### 2. Mensuration officielle <br>a. …
 
 ###### Art. 39[^art_39-2]
 
-[^art_39-2]: Abrogé par le ch. II de l’annexe à la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1er juillet 2008 (RO 2008 2793; FF 2006 7407).
+[^art_39-2]: Abrogé par le ch. II de l’annexe à la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1er juil. 2008 (RO 2008 2793; FF 2006 7407).
 
 ###### b. Introduction du registre <br>foncier avant la mensuration
 
@@ -11752,11 +11767,11 @@ La possession est régie par le présent code dès l’entrée en vigueur de cel
 
 <sup>2</sup> La mensuration du sol et l’introduction du registre foncier pourront avoir lieu successivement dans les différentes parties du canton.
 
-[^art_41-1]: Abrogé par le ch. II de l’annexe à la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1er juillet 2008 (RO 2008 2793; FF 2006 7407).
+[^art_41-1]: Abrogé par le ch. II de l’annexe à la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1er juil. 2008 (RO 2008 2793; FF 2006 7407).
 
 ###### Art. 42[^art_42-1]
 
-[^art_42-1]: Abrogé par le ch. II de l’annexe à la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1er juillet 2008 (RO 2008 2793; FF 2006 7407).
+[^art_42-1]: Abrogé par le ch. II de l’annexe à la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1er juil. 2008 (RO 2008 2793; FF 2006 7407).
 
 ###### 3. Inscription des droits réels
 
