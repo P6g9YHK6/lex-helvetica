@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20130101/it"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20130701/it"
+version_date: "2013-07-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° gennaio 2013)
+del 10 dicembre 1907 (Stato 1° luglio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -607,19 +607,22 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 
 <sup>3</sup> Designa le autorità estranee allo stato civile cui sono divulgati, regolarmente o su richiesta, i dati necessari all’adempimento dei loro compiti legali. È fatta salva la divulgazione di dati in virtù di prescrizioni previste da una legge cantonale.
 
+<sup>3bis</sup> Le autorità dello stato civile sono tenute a denunciare alle autorità competenti i reati che hanno constatato nell’ambito della loro attività ufficiale.[^art_43a-2]
+
 <sup>4</sup> Hanno accesso mediante procedura di richiamo ai dati necessari alla verifica dell’identità di una persona:
 
-- 1. le autorità di rilascio ai sensi della legge federale del 22 giugno 2001[^art_43a-2] sui documenti d’identità dei cittadini svizzeri;
-- 2. [^art_43a-3] il servizio federale competente per la gestione del sistema di ricerca informatizzato di polizia di cui all’articolo 15 della legge federale del 13 giugno 2008[^art_43a-4] sui sistemi d’informazione di polizia della Confederazione e i servizi di filtraggio dei corpi di polizia cantonali e comunali collegati a tale sistema;
-- 3. il servizio federale competente per la gestione del casellario giudiziale informatizzato di cui all’articolo 359[^art_43a-5] del Codice penale;
-- 4. il servizio federale competente per la ricerca di persone scomparse[^art_43a-6].
+- 1. le autorità di rilascio ai sensi della legge federale del 22 giugno 2001[^art_43a-3] sui documenti d’identità dei cittadini svizzeri;
+- 2. [^art_43a-4] il servizio federale competente per la gestione del sistema di ricerca informatizzato di polizia di cui all’articolo 15 della legge federale del 13 giugno 2008[^art_43a-5] sui sistemi d’informazione di polizia della Confederazione e i servizi di filtraggio dei corpi di polizia cantonali e comunali collegati a tale sistema;
+- 3. il servizio federale competente per la gestione del casellario giudiziale informatizzato di cui all’articolo 359[^art_43a-6] del Codice penale;
+- 4. il servizio federale competente per la ricerca di persone scomparse[^art_43a-7].
 
 [^art_43a-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
-[^art_43a-2]: RS 143.1
-[^art_43a-3]: Nuovo testo giusta il n. 4 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
-[^art_43a-4]: RS 361
-[^art_43a-5]: Vedi ora l’art. 365.
-[^art_43a-6]: Attualmente l’Ufficio federale di polizia.
+[^art_43a-2]: Introdotto dal n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+[^art_43a-3]: RS 143.1
+[^art_43a-4]: Nuovo testo giusta il n. 4 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
+[^art_43a-5]: RS 361
+[^art_43a-6]: Vedi ora l’art. 365.
+[^art_43a-7]: Attualmente l’Ufficio federale di polizia.
 
 ##### B. Organizzazione
 
@@ -1277,7 +1280,7 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 - 10. [^art_89a-13] lo scioglimento dei contratti (art. 53*e* e 53*f*),
 - 11. il fondo di garanzia (art. 56 cpv. 1 lett. c e cpv. 2–5, 56*a*, 57 e 59),
 - 12. [^art_89a-14] la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*c*),
-- 13. ...[^art_89a-15]
+- 13. [^art_89a-15] ...
 - 14. [^art_89a-16] la sicurezza finanziaria (art. 65 cpv. 1, 3 e 4, 66 cpv. 4, 67 <br>e 72*a*–72*g*),
 - 15. la trasparenza (art. 65*a*),
 - 16. le riserve (art. 65*b*),
@@ -1449,15 +1452,16 @@ Chi vuol contrarre un nuovo matrimonio deve fornire la prova che il suo matrimon
 
 - 1. la domanda sia stata depositata regolarmente;
 - 2. l’identità dei fidanzati sia accertata;
-- 3. siano soddisfatti i requisiti del matrimonio.
+- 3. [^art_99-1] siano soddisfatti i requisiti del matrimonio, in particolare se non sussistano circostanze secondo cui la domanda manifestamente non corrisponde alla libera volontà dei fidanzati.
 
 <sup>2</sup> Se tale è il caso, l’ufficio dello stato civile comunica ai fidanzati la conclusione della procedura preparatoria nonché i termini legali per la celebrazione del matrimonio.
 
 <sup>3</sup> L’ufficio dello stato civile fissa d’intesa con i fidanzati, nel quadro delle disposizioni cantonali, il momento della celebrazione del matrimonio oppure, se ne è richiesto, autorizza la celebrazione in un altro circondario dello stato civile.
 
-<sup>4</sup> L’ufficio dello stato civile comunica all’autorità competente l’identità dei fidanzati che non hanno fornito la prova della legalità del loro soggiorno in Svizzera.[^art_99-1]
+<sup>4</sup> L’ufficio dello stato civile comunica all’autorità competente l’identità dei fidanzati che non hanno fornito la prova della legalità del loro soggiorno in Svizzera.[^art_99-2]
 
-[^art_99-1]: Introdotto dal n. I della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
+[^art_99-1]: Nuovo testo giusta il n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+[^art_99-2]: Introdotto dal n. I della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
 
 ###### III. Termini
 
@@ -1514,20 +1518,27 @@ Il matrimonio celebrato da un ufficiale dello stato civile può essere annullato
 - 1. al momento della celebrazione uno degli sposi era già coniugato e il precedente matrimonio non era stato sciolto per divorzio o morte del coniuge;
 - 2. al momento della celebrazione uno degli sposi non era capace di discernimento e da allora non ha riacquistato la capacità di discernimento;
 - 3. [^art_105-1] la celebrazione era vietata per parentela;
-- 4. [^art_105-2] uno degli sposi non intendeva creare l’unione coniugale bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri.
+- 4. [^art_105-2] uno degli sposi non intendeva creare l’unione coniugale bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri;
+- 5. [^art_105-3] uno degli sposi ha contratto matrimonio senza che ciò corrispondesse alla sua libera volontà;[^art_105-4]
+- 6. [^art_105-5] uno degli sposi è minorenne, salvo che interessi preponderanti dello stesso impongano il proseguimento del matrimonio.
 
 [^art_105-1]: Nuovo testo giusta il n. 8 dell’all. alla LF del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2006 (RU 2005 5685; FF 2003 1165).
 [^art_105-2]: Introdotto dal n. II 4 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+[^art_105-3]: Introdotto dal n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+[^art_105-4]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^art_105-5]: Introdotto dal n. I 3 della LF del 15 mag. 2013 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035 FF 2011 1987; FF 2011 1987).
 
 ###### II. Azione
 
 ###### Art. 106
 
-<sup>1</sup> L’azione è promossa d’ufficio dall’autorità cantonale competente al domicilio dei coniugi; la può inoltre proporre qualsiasi interessato.
+<sup>1</sup> L’azione è promossa d’ufficio dall’autorità cantonale competente al domicilio dei coniugi; la può inoltre proporre qualsiasi interessato. Compatibilmente con i loro compiti, le autorità della Confederazione e dei Cantoni che hanno motivo di ritenere nullo un matrimonio ne informano l’autorità competente per promuovere l’azione.[^art_106-1]
 
 <sup>2</sup> Dopo lo scioglimento del matrimonio l’azione di nullità non è più proponibile d’ufficio; ogni interessato può nondimeno proporla.
 
 <sup>3</sup> L’azione è proponibile in ogni tempo.
+
+[^art_106-1]: Per. introdotto dal n. I 3 della LF del 15 mag. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
 
 ###### C. Nullità <br>relativa
 
@@ -1540,7 +1551,9 @@ Un coniuge può domandare la nullità del matrimonio se:
 - 1. al momento della celebrazione del matrimonio era, per causa transitoria, incapace di discernimento;
 - 2. aveva dichiarato per errore di acconsentire alla celebrazione, sia che non intendesse sposarsi, sia che credesse di sposare un’altra persona;
 - 3. aveva contratto matrimonio perché intenzionalmente indotto in errore su qualità personali essenziali dell’altro;
-- 4. aveva contratto matrimonio sotto la minaccia di grave e imminente pericolo per la vita, la salute o l’onore propri o di una persona a lui strettamente legata.
+- 4. [^art_107-1] ...
+
+[^art_107-1]: Abrogato dal n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, con effetto dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
 
 ###### II. Azione
 
@@ -4233,13 +4246,13 @@ L’indivisione si scioglie:
 
 [^art_349-1]: Abrogati dal n. I 4 della LF del 26 giu. 1998, con effetto dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
 
-## Parte terza:[^parte_terza_della_protezione_degli_adult-1] Della protezione degli adulti
+### Parte terza:[^parte_terza_della_protezione_degli_adult-1] Della protezione degli adulti
 
 [^parte_terza_della_protezione_degli_adult-1]: Nuovo testo giusta il n. I 1 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
-### Titolo decimo: <br>Delle misure precauzionali personali e delle misure applicabili per legge
+#### Titolo decimo: <br>Delle misure precauzionali personali e delle misure applicabili per legge
 
-#### Capo primo: Delle misure precauzionali personali
+##### Capo primo: Delle misure precauzionali personali
 
 ##### Sezione prima: Del mandato precauzionale
 
@@ -4392,7 +4405,7 @@ Il mandatario può chiedere all’autorità di protezione degli adulti di interp
 
 <sup>2</sup> La disposizione sull’intervento dell’autorità di protezione degli adulti in caso di mandato precauzionale si applica per analogia.
 
-#### Capo secondo: <br>Delle misure applicabili per legge alle persone incapaci <br>di discernimento
+##### Capo secondo: <br>Delle misure applicabili per legge alle persone incapaci <br>di discernimento
 
 ##### Sezione prima: <br>Della rappresentanza da parte del coniuge o del partner <br>registrato
 
@@ -4547,11 +4560,11 @@ Il trattamento in una clinica psichiatrica della turba psichica di una persona i
 
 I Cantoni vigilano sugli istituti di accoglienza e di cura che assistono persone incapaci di discernimento, sempre che la vigilanza già non sia assicurata da altre prescrizioni del diritto federale.
 
-### Titolo undicesimo: Delle misure ufficiali
+#### Titolo undicesimo: Delle misure ufficiali
 
-#### Capo primo: Principi generali
+##### Capo primo: Principi generali
 
-##### A. Scopo
+###### A. Scopo
 
 ###### Art. 388
 
@@ -4559,7 +4572,7 @@ I Cantoni vigilano sugli istituti di accoglienza e di cura che assistono persone
 
 <sup>2</sup> Per quanto possibile conservano e promuovono l’autodeterminazione dell’interessato.
 
-##### B. Sussidiarietà <br>e proporzionalità
+###### B. Sussidiarietà <br>e proporzionalità
 
 ###### Art. 389
 
@@ -4570,7 +4583,7 @@ I Cantoni vigilano sugli istituti di accoglienza e di cura che assistono persone
 
 <sup>2</sup> Ogni misura ufficiale deve essere necessaria e idonea.
 
-#### Capo secondo: Delle curatele
+##### Capo secondo: Delle curatele
 
 ##### Sezione prima: Disposizioni generali
 
@@ -4925,9 +4938,9 @@ Salvo che l’autorità di protezione degli adulti disponga altrimenti, il curat
 
 <sup>4</sup> Comunica loro altresì se ha dimesso il curatore o rifiutato l’approvazione del rapporto o del conto finali.
 
-#### Capo terzo: Del ricovero a scopo di assistenza
+##### Capo terzo: Del ricovero a scopo di assistenza
 
-##### A. Misure
+###### A. Misure
 
 ###### I. Ricovero a scopo di cura <br>o di assistenza
 
@@ -4954,7 +4967,7 @@ Salvo che l’autorità di protezione degli adulti disponga altrimenti, il curat
 
 <sup>3</sup> L’interessato è reso attento per scritto al suo diritto di adire il giudice.
 
-##### B. Competenza per il ricovero <br>e la dimissione
+###### B. Competenza per il ricovero <br>e la dimissione
 
 ###### I. Autorità <br>di protezione degli adulti
 
@@ -4995,7 +5008,7 @@ Salvo che l’autorità di protezione degli adulti disponga altrimenti, il curat
 
 <sup>5</sup> Per quanto possibile, il medico informa per scritto una persona vicina all’interessato sul ricovero e sul diritto di adire il giudice.
 
-##### C. Verifica <br>periodica
+###### C. Verifica <br>periodica
 
 ###### Art. 431
 
@@ -5003,13 +5016,13 @@ Salvo che l’autorità di protezione degli adulti disponga altrimenti, il curat
 
 <sup>2</sup> Nel corso dei sei mesi seguenti effettua una seconda verifica. In seguito procede alla verifica quando sia necessario, ma almeno una volta all’anno.
 
-##### D. Persona <br>di fiducia
+###### D. Persona <br>di fiducia
 
 ###### Art. 432
 
 Chi è ricoverato in un istituto può designare una persona di fiducia che l’assista durante il soggiorno e fino al termine di tutte le procedure connesse.
 
-##### E. Provvedi-menti medici in caso di turba psichica
+###### E. Provvedi-menti medici in caso di turba psichica
 
 ###### I. Piano <br>terapeutico
 
@@ -5059,13 +5072,13 @@ Chi è ricoverato in un istituto può designare una persona di fiducia che l’a
 
 <sup>2</sup> Possono prevedere misure ambulatoriali.
 
-##### F. Misure restrittive <br>della libertà <br>di movimento
+###### F. Misure restrittive <br>della libertà <br>di movimento
 
 ###### Art. 438
 
 Alle misure restrittive della libertà di movimento in seno all’istituto si applicano per analogia le disposizioni sulla restrizione della libertà di movimento negli istituti di accoglienza o di cura. È fatto salvo il ricorso al giudice.
 
-##### G. Ricorso <br>al giudice
+###### G. Ricorso <br>al giudice
 
 ###### Art. 439
 
@@ -5083,11 +5096,11 @@ Alle misure restrittive della libertà di movimento in seno all’istituto si ap
 
 <sup>4</sup> Ogni domanda che sollecita una decisione giudiziaria è trasmessa senza indugio al giudice competente.
 
-### Titolo dodicesimo: Dell’organizzazione
+#### Titolo dodicesimo: Dell’organizzazione
 
-#### Capo primo: Delle autorità e della competenza per territorio
+##### Capo primo: Delle autorità e della competenza per territorio
 
-##### A. Autorità <br>di protezione <br>degli adulti
+###### A. Autorità <br>di protezione <br>degli adulti
 
 ###### Art. 440
 
@@ -5097,7 +5110,7 @@ Alle misure restrittive della libertà di movimento in seno all’istituto si ap
 
 <sup>3</sup> L’autorità di protezione degli adulti è anche investita dei compiti dell’autorità di protezione dei minori.
 
-##### B. Autorità <br>di vigilanza
+###### B. Autorità <br>di vigilanza
 
 ###### Art. 441
 
@@ -5105,7 +5118,7 @@ Alle misure restrittive della libertà di movimento in seno all’istituto si ap
 
 <sup>2</sup> Il Consiglio federale può emanare disposizioni sulla vigilanza.
 
-##### C. Competenza per territorio
+###### C. Competenza per territorio
 
 ###### Art. 442
 
@@ -5119,7 +5132,7 @@ Alle misure restrittive della libertà di movimento in seno all’istituto si ap
 
 <sup>5</sup> Se una persona sottoposta a una misura cambia domicilio, l’autorità del nuovo luogo di domicilio si investe senza indugio della misura, salvo che motivi gravi vi si oppongano.
 
-#### Capo secondo: Della procedura
+##### Capo secondo: Della procedura
 
 ##### Sezione prima: <br>Davanti all’autorità di protezione degli adulti
 
@@ -5298,9 +5311,9 @@ Per il resto si applicano per analogia le disposizioni del diritto processuale c
 
 <sup>3</sup> Se necessario, la persona incaricata dell’esecuzione può chiedere l’intervento della polizia. Di regola, le misure coercitive dirette vanno previamente comminate.
 
-#### Capo terzo: <br>Dei rapporti con i terzi e dell’obbligo di collaborazione
+##### Capo terzo: <br>Dei rapporti con i terzi e dell’obbligo di collaborazione
 
-##### A. Obbligo <br>di discrezione <br>e informazione
+###### A. Obbligo <br>di discrezione <br>e informazione
 
 ###### Art. 451
 
@@ -5308,7 +5321,7 @@ Per il resto si applicano per analogia le disposizioni del diritto processuale c
 
 <sup>2</sup> Chi rende verosimile un interesse può chiedere all’autorità di protezione degli adulti se sussiste una misura di protezione degli adulti e quali ne siano gli effetti.
 
-##### B. Effetto <br>delle misure <br>nei confronti <br>dei terzi
+###### B. Effetto <br>delle misure <br>nei confronti <br>dei terzi
 
 ###### Art. 452
 
@@ -5318,7 +5331,7 @@ Per il resto si applicano per analogia le disposizioni del diritto processuale c
 
 <sup>3</sup> Se una persona sottoposta a una misura di protezione degli adulti ha indotto altri a credere erroneamente che possiede l’esercizio dei diritti civili, essa risponde del danno che gli ha cagionato in tal modo.
 
-##### C. Obbligo di collaborazione
+###### C. Obbligo di collaborazione
 
 ###### Art. 453
 
@@ -5326,9 +5339,9 @@ Per il resto si applicano per analogia le disposizioni del diritto processuale c
 
 <sup>2</sup> In tal caso le persone tenute al segreto d’ufficio o al segreto professionale hanno diritto di informare l’autorità di protezione degli adulti.
 
-#### Capo quarto: Della responsabilità
+##### Capo quarto: Della responsabilità
 
-##### A. Principio
+###### A. Principio
 
 ###### Art. 454
 
@@ -5340,7 +5353,7 @@ Per il resto si applicano per analogia le disposizioni del diritto processuale c
 
 <sup>4</sup> Il regresso del Cantone contro la persona che ha cagionato il danno è retto dal diritto cantonale.
 
-##### B. Prescrizione
+###### B. Prescrizione
 
 ###### Art. 455
 
@@ -5350,7 +5363,7 @@ Per il resto si applicano per analogia le disposizioni del diritto processuale c
 
 <sup>3</sup> Se la lesione risulta dall’emanazione o dall’esecuzione di una misura permanente, la prescrizione del diritto nei confronti del Cantone non comincia prima che la misura stessa decada o sia continuata da un altro Cantone.
 
-##### C. Responsa- <br>bilità secondo le norme sul mandato
+###### C. Responsa- <br>bilità secondo le norme sul mandato
 
 ###### Art. 456
 
