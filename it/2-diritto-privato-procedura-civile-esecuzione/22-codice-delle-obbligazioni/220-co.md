@@ -3,10 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20130101/it"
-version_date: "2013-01-01"
-stale: true
-current_version_date: "2013-05-28"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20140101/it"
+version_date: "2014-01-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +15,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° gennaio 2013)
+del 30 marzo 1911 (Stato 1° gennaio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -41,7 +39,7 @@ decreta:
 
 ###### Art. 1
 
-<sup>1</sup> Il contratto non è perfetto se non quando i contraenti abbiano manifestato concordemente la loro reciproca volontà
+<sup>1</sup> Il contratto non è perfetto se non quando i contraenti abbiano manifestato concordemente la loro reciproca volontà.
 
 <sup>2</sup> Tale manifestazione può essere espressa o tacita.
 
@@ -79,7 +77,7 @@ decreta:
 
 ###### Art. 5
 
-<sup>1</sup> La proposta fatta a persona assente senza fissare un termine è obbligatoria pel proponente fino al momento in cui dovrebbe o giungergli una risposta spedita regolarmente ed in tempo debito.
+<sup>1</sup> La proposta fatta a persona assente senza fissare un termine è obbligatoria pel proponente fino al momento in cui dovrebbe giungergli una risposta spedita regolarmente ed in tempo debito.
 
 <sup>2</sup> Nel computo di questo momento il proponente può ritenere che la sua proposta sia giunta in tempo debito.
 
@@ -2027,7 +2025,7 @@ Salvo patto od uso contrario, le spese della consegna e particolarmente quelle d
 
 ###### Art. 196*a*[^art_196a-1]
 
-Per i beni culturali ai sensi dell’articolo 2 capoverso 1 della legge del 20 giugno 2003[^art_196a-2] sul trasferimento dei beni culturali l’azione di garanzia in caso di evizione si prescrive in un anno dopo che il compratore ha scoperto il vizio, ma in ogni caso in 30 anni dopo la conclusione del contratto
+Per i beni culturali ai sensi dell’articolo 2 capoverso 1 della legge del 20 giugno 2003[^art_196a-2] sul trasferimento dei beni culturali l’azione di garanzia in caso di evizione si prescrive in un anno dopo che il compratore ha scoperto il vizio, ma in ogni caso in 30 anni dopo la conclusione del contratto.
 
 [^art_196a-1]: Introdotto dall’art. 32 n. 2 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
 [^art_196a-2]: RS 444.1
@@ -4616,6 +4614,14 @@ trasferimento e dopo sino al momento in cui il rapporto di lavoro possa essere s
 
 [^art_333a-1]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1993 804; FF 1993 I 609).
 
+###### 3. Trasferimento dell’azienda in caso di insolvenza
+
+###### Art. 333*b*[^art_333b-1]
+
+Se l’azienda o una parte di essa è trasferita a un terzo nel corso di una moratoria concordataria a seguito di un fallimento o di un concordato con abbandono dell’attivo, il rapporto di lavoro passa con tutti i diritti e gli obblighi all’acquirente se tale trasferimento è stato concordato con l’acquirente e il lavoratore non vi si oppone. Per il resto si applicano per analogia gli articoli 333, eccettuato il capoverso 3, e 333*a*.
+
+[^art_333b-1]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+
 ##### G. Fine del rapporto di lavoro
 
 ###### I. Rapporto di lavoro di durata determinata
@@ -4696,9 +4702,10 @@ Per licenziamento collettivo si intendono le disdette date in un’azienda dal d
 
 <sup>1</sup> Le disposizioni relative al licenziamento collettivo si applicano anche ai rapporti di lavoro di durata determinata, qualora essi cessino prima del decorso della durata pattuita.
 
-<sup>2</sup> Esse non si applicano in caso di cessazione dell’attività dell’azienda a seguito di decisione giudiziaria.
+<sup>2</sup> Esse non si applicano in caso di cessazione dell’attività dell’azienda a seguito di decisione giudiziaria nonché in caso di licenziamenti collettivi a seguito di un fallimento o di un concordato con abbandono dell’attivo.[^art_335e-2]
 
 [^art_335e-1]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1993 804; FF 1993 I 609).
+[^art_335e-2]: Nuovo testo l’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
 
 ###### 3. Consultazione dei lavoratori
 
@@ -4732,6 +4739,57 @@ Per licenziamento collettivo si intendono le disdette date in un’azienda dal d
 <sup>4</sup> Se il rapporto di lavoro è stato disdetto nel quadro di un licenziamento collettivo, esso cessa 30 giorni dopo la notifica all’ufficio cantonale del lavoro del progetto di licenziamento collettivo, a meno che, secondo le disposizioni contrattuali o legali, la disdetta non abbia effetto a una data successiva.
 
 [^art_335g-1]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1993 804; FF 1993 I 609).
+
+###### 5. Piano sociale
+
+###### a. Definizione e principi
+
+###### Art. 335*h*[^art_335h-1]
+
+<sup>1</sup> Il piano sociale è un accordo nel quale il datore di lavoro e i lavoratori convengono le misure atte a evitare o ridurre i licenziamenti, nonché ad attenuarne le conseguenze.
+
+<sup>2</sup> Il piano sociale non deve compromettere la sopravvivenza dell’azienda.
+
+[^art_335h-1]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+
+###### b. Obbligo di negoziazione
+
+###### Art. 335*i*[^art_335i-1]
+
+<sup>1</sup> Il datore di lavoro è tenuto a condurre trattative con i lavoratori al fine di elaborare un piano sociale se:
+
+- a. occupa abitualmente almeno 250 lavoratori; e
+- b. intende licenziare almeno 30 lavoratori sull’arco di 30 giorni, per motivi non inerenti alla loro persona.
+
+<sup>2</sup> I licenziamenti differiti nel tempo, ma fondati sulla medesima decisione, sono sommati.
+
+<sup>3</sup> Il datore di lavoro intavola trattative:
+
+- a. se ha aderito a un contratto collettivo di lavoro, con le associazioni dei lavoratori che l’hanno firmato;
+- b. con i rappresentanti dei lavoratori; o
+- c. direttamente con i lavoratori, se questi non hanno rappresentanti.
+
+<sup>4</sup> Le associazioni dei lavoratori, i rappresentanti dei lavoratori o i lavoratori stessi possono far capo a periti durante le trattative. I periti sono tenuti al segreto nei confronti di persone estranee all’azienda.
+
+[^art_335i-1]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+
+###### c. Elaborazione da parte di un tribunale arbitrale
+
+###### Art. 335*j*[^art_335j-1]
+
+<sup>1</sup> Qualora le parti non riescano ad accordarsi su un piano sociale, si istituisce un tribunale arbitrale.
+
+<sup>2</sup> Il tribunale arbitrale stabilisce un piano sociale mediante lodo vincolante.
+
+[^art_335j-1]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+
+###### d. Durante un fallimento o una procedura concordataria
+
+###### Art. 335*k*[^art_335k-1]
+
+Le disposizioni sul piano sociale (art. 335*h*–335*j*) non si applicano ai licenziamenti collettivi operati durante un fallimento o una procedura concordataria conclusa con un concordato.
+
+[^art_335k-1]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
 
 ###### III. Protezione dalla disdetta
 
@@ -5507,6 +5565,8 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | …[^art_361-1] |  |
 | articolo 334 | capoverso 3 (disdetta del rapporto di lavoro dilunga durata); |
 | articolo 335 | (disdetta del rapporto di lavoro); |
+| articolo 335*i* | (obbligo di negoziazione) |
+| articolo 335*k*[^art_361-2] | (piano sociale durante un fallimento o una procedura concordataria) |
 | articolo 336 | capoverso 1 (disdetta abusiva); |
 | articolo 336*a* | (indennità in caso di disdetta abusiva); |
 | articolo 336*b* | (indennità, procedura); |
@@ -5518,17 +5578,18 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 339*a* | (obbligo di restituzione); |
 | articolo 340*b* | capoversi 1 e 2 (effetti della contravvenzione al divieto di concorrenza); |
 | articolo 342 | capoverso 2 (effetti di diritto civile del diritto <br>pubblico); |
-| …[^art_361-2] |  |
+| …[^art_361-3] |  |
 | articolo 346 | (disdetta anticipata del rapporto di tirocinio); |
 | articolo 349*c* | capoverso 3 (impedimento di viaggiare); |
 | articolo 350 | (caso speciale di disdetta); |
-| articolo 350*a* | capoverso 2 (obbligo di restituzione).[^art_361-3] |
+| articolo 350*a* | capoverso 2 (obbligo di restituzione).[^art_361-4] |
 
 <sup>2</sup> Sono nulli gli accordi e le clausole di contratti normali e contratti collettivi di lavoro deroganti alle disposizioni surriferite a svantaggio del datore di lavoro o del lavoratore.
 
 [^art_361-1]: Abrogato dal n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
-[^art_361-2]: Rinvio stralciato giusta il n. 5 dell’all. della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^art_361-3]: Nuovo testo giusta il n. I della LF del 18 mar 1988, in vigore dal 1° gen. 1989 (RU 1988 1472; FF 1984 II 494).
+[^art_361-2]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+[^art_361-3]: Rinvio stralciato giusta il n. 5 dell’all. della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^art_361-4]: Nuovo testo giusta il n. I della LF del 18 mar 1988, in vigore dal 1° gen. 1989 (RU 1988 1472; FF 1984 II 494).
 
 ##### B. Disposizioni inderogabili a svantaggio del lavoratore
 
@@ -5567,6 +5628,8 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | …[^art_362-5] |  |
 | articolo 332 | capoverso 4 (compenso in caso d’invenzione); |
 | articolo 333 | capoverso 3 (responsabilità in caso di trasferimento del rapporto di lavoro); |
+| articolo 335*i*[^art_362-6] | (obbligo di negoziazione) |
+| articolo 335*j*[^art_362-7] | (elaborazione del piano sociale da parte di un tribunale arbitrale) |
 | articolo 336 | capoverso 2 (disdetta abusiva da parte del datore di lavoro); |
 | articolo 336*c* | (disdetta in tempo inopportuno da parte del datore di lavoro); |
 | articolo 337*a* | (risoluzione immediata per insolvenza del datore di lavoro); |
@@ -5579,7 +5642,7 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 340*a* | capoverso 1 (limitazioni del divieto di concorrenza); |
 | articolo 340*c* | (cessazione del divieto di concorrenza); |
 | articolo 341 | capoverso 1 (irrinunciabilità); |
-| articolo 345*a* | (obblighi del maestro di tirocinio[^art_362-6]); |
+| articolo 345*a* | (obblighi del maestro di tirocinio[^art_362-8]); |
 | articolo 346*a* | (attestato di tirocinio); |
 | articolo 349*a* | capoverso 1 (salario del commesso viaggiatore); |
 | articolo 349*b* | capoverso 3 (pagamento della provvigione); |
@@ -5589,7 +5652,7 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 | articolo 352*a* | capoverso 3 (responsabilità del lavoratore a <br>domicilio); |
 | articolo 353 | (accettazione del prodotto del lavoro); |
 | articolo 353*a* | (pagamento del salario); |
-| articolo 353*b* | capoverso 1 (salario in caso di impedimento al <br>lavoro).[^art_362-7] |
+| articolo 353*b* | capoverso 1 (salario in caso di impedimento al <br>lavoro).[^art_362-9] |
 
 <sup>2</sup> Sono nulli gli accordi e le clausole di contratti normali e contratti collettivi di lavoro deroganti alle disposizioni surriferite a svantaggio del lavoratore.
 
@@ -5598,8 +5661,10 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 [^art_362-3]: Introdotto dal n. 1 dell’all. alla LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 [^art_362-4]: Nuovo testo giusta il n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
 [^art_362-5]: Abrogato dal n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
-[^art_362-6]: Ora: del datore di lavoro.
-[^art_362-7]: Nuovo testo giusta il n. I del DF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472; FF 1984 II 494).
+[^art_362-6]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+[^art_362-7]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+[^art_362-8]: Ora: del datore di lavoro.
+[^art_362-9]: Nuovo testo giusta il n. I del DF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472; FF 1984 II 494).
 
 ### Titolo undecimo: Del contratto di appalto
 
@@ -9385,9 +9450,10 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 <sup>1</sup> Nel fallimento della società gli amministratori devono restituire tutte le quote di utili ricevute nel corso dei tre anni che hanno preceduto la dichiarazione del fallimento, salvo che provino che le condizioni previste dalla legge e dallo statuto per la distribuzione di tali quote erano soddisfatte; in particolare deve essere provato che la distribuzione si basava su un bilancio allestito con prudenza.
 
-<sup>2</sup> Nel computo del termine non è compreso il periodo tra la dilazione e la dichiarazione del fallimento.
+<sup>2</sup> …[^art_679-2]
 
 [^art_679-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
+[^art_679-2]: Abrogato dall’all. alla LF del 21 giu. 2013, con effetto dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
 
 ##### F. Versamenti degli azionisti
 
