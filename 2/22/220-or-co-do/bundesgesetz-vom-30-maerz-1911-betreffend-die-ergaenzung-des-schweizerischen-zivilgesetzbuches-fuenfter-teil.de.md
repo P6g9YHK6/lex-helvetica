@@ -3,10 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20130101/de"
-version_date: "2013-01-01"
-stale: true
-current_version_date: "2013-05-28"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20140101/de"
+version_date: "2014-01-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +13,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Januar 2013)
+vom 30. März 1911 (Stand am 1. Januar 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2786,7 +2784,7 @@ Durch den Mietvertrag verpflichtet sich der Vermieter, dem Mieter eine Sache zum
 
 ###### Art. 253*b*
 
-<sup>1</sup> Die Bestimmungen über den Schutz vor missbräuchlichen Mietzinsen (Art. 269ff.) gelten sinngemäss für nichtlandwirtschaftliche Pacht- und andere Verträge, die im Wesentlichen die Überlassung von Wohn- oder Geschäftsräumen gegen Entgelt regeln.
+<sup>1</sup> Die Bestimmungen über den Schutz vor missbräuchlichen Mietzinsen (Art. 269 ff.) gelten sinngemäss für nichtlandwirtschaftliche Pacht- und andere Verträge, die im Wesentlichen die Überlassung von Wohn- oder Geschäftsräumen gegen Entgelt regeln.
 
 <sup>2</sup> Sie gelten nicht für die Miete von luxuriösen Wohnungen und Einfamilienhäusern mit sechs oder mehr Wohnräumen (ohne Anrechnung der Küche).
 
@@ -3047,7 +3045,7 @@ Das Verfahren richtet sich nach der ZPO[^art_259i-2].
 
 <sup>2</sup> Der neue Eigentümer kann jedoch:
 
-- a. bei Wohn- und Geschäftsräumen das Mietverhältnis mit der gesetzlichen Frist auf den nächsten gesetzlichen Termin kündigen wenn er einen dringenden Eigenbedarf für sich, nahe Verwandte oder Verschwägerte geltend macht;
+- a. bei Wohn- und Geschäftsräumen das Mietverhältnis mit der gesetzlichen Frist auf den nächsten gesetzlichen Termin kündigen, wenn er einen dringenden Eigenbedarf für sich, nahe Verwandte oder Verschwägerte geltend macht;
 - b. bei einer anderen Sache das Mietverhältnis mit der gesetzlichen Frist auf den nächsten gesetzlichen Termin kündigen, wenn der Vertrag keine frühere Auflösung ermöglicht.
 
 <sup>3</sup> Kündigt der neue Eigentümer früher, als es der Vertrag mit dem bisherigen Vermieter gestattet hätte, so haftet dieser dem Mieter für allen daraus entstehenden Schaden.
@@ -3315,7 +3313,7 @@ Die Vereinbarung, dass der Mietzins einem Index folgt, ist nur gültig, wenn der
 Die Vereinbarung, dass sich der Mietzins periodisch um einen bestimmten Betrag erhöht, ist nur gültig, wenn:
 
 - a. der Mietvertrag für mindestens drei Jahre abgeschlossen wird;
-- b. Der Mietzins höchstens einmal jährlich erhöht wird; und
+- b. der Mietzins höchstens einmal jährlich erhöht wird; und
 - c. der Betrag der Erhöhung in Franken festgelegt wird.
 
 ##### D. Mietzinserhöhungen und andere einseitige Vertragsänderungen durch den Vermieter
@@ -3845,7 +3843,7 @@ Stirbt der Pächter, so können sowohl seine Erben als auch der Verpächter mit 
 
 ##### Art. 299*c*
 
-Der Verpächter von Geschäftsräumen hat für einen verfallenen und einen laufenden Pachtzins das gleiche Retentionsrecht wie der Vermieter für Mietzinsforderungen (Art. 268ff.).
+Der Verpächter von Geschäftsräumen hat für einen verfallenen und einen laufenden Pachtzins das gleiche Retentionsrecht wie der Vermieter für Mietzinsforderungen (Art. 268 ff.).
 
 #### P. Kündigungsschutz bei der Pacht von Wohn- und <br>Geschäftsräumen
 
@@ -4357,7 +4355,7 @@ Der Arbeitgeber darf Daten über den Arbeitnehmer nur bearbeiten, soweit sie des
 
 <sup>2</sup> Beträgt die Verhinderung insgesamt nicht mehr als einen Monat im Dienstjahr und ist sie durch Gründe, die in der Person des Arbeitnehmers liegen, wie Krankheit, Unfall, Erfüllung gesetzlicher Pflichten, Ausübung eines öffentlichen Amtes oder Jugendurlaub, ohne Verschulden des Arbeitnehmers verursacht, so dürfen die Ferien vom Arbeitgeber nicht gekürzt werden.[^art_329b-2]
 
-<sup>3</sup> Die Ferien dürfen vom Arbeitgeber auch nicht gekürzt werden, wenn eine Arbeitnehmerin wegen Schwangerschaft bis zu zwei Monaten an der Arbeitsleistung verhindert ist oder weil sie die Mutterschaftsentschädigung im Sinne des Erwerbsersatzgesetzes vom 25. September 1952[^art_329b-3] (EOG) bezogen hat.[^art_329b-4]
+<sup>3</sup> Die Ferien dürfen vom Arbeitgeber auch nicht gekürzt werden, wenn eine Arbeitnehmerin wegen Schwangerschaft bis zu zwei Monate an der Arbeitsleistung verhindert ist oder weil sie die Mutterschaftsentschädigung im Sinne des Erwerbsersatzgesetzes vom 25. September 1952[^art_329b-3] (EOG) bezogen hat.[^art_329b-4]
 
 <sup>4</sup> Durch Normalarbeitsvertrag oder Gesamtarbeitsvertrag kann eine von den Absätzen 2 und 3 abweichende Regelung getroffen werden, wenn sie für den Arbeitnehmer im Ganzen mindestens gleichwertig ist.[^art_329b-5]
 
@@ -4611,6 +4609,14 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 
 [^art_333a-1]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994 (AS 1994 804; BBl 1993 I 805).
 
+###### 3. Betriebsübergang bei Insolvenz
+
+###### Art. 333*b*[^art_333b-1]
+
+Wird der Betrieb oder der Betriebsteil während einer Nachlassstundung, im Rahmen eines Konkurses oder eines Nachlassvertrages mit Vermögensabtretung übertragen, so geht das Arbeitsverhältnis mit allen Rechten und Pflichten auf den Erwerber über, wenn dies mit dem Erwerber so vereinbart wurde und der Arbeitnehmer den Übergang nicht ablehnt. Im Übrigen gelten die Artikel 333, ausgenommen dessen Absatz 3, und 333*a* sinngemäss.
+
+[^art_333b-1]: Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+
 ##### G. Beendigung des Arbeitsverhältnisses
 
 ###### I. Befristetes <br>Arbeitsverhältnis
@@ -4691,9 +4697,10 @@ Als Massenentlassung gelten Kündigungen, die der Arbeitgeber innert 30 Tagen in
 
 <sup>1</sup> Die Bestimmungen über die Massenentlassung gelten auch für befristete Arbeitsverhältnisse, wenn diese vor Ablauf der vereinbarten Dauer enden.
 
-<sup>2</sup> Sie gelten nicht für Betriebseinstellungen infolge gerichtlicher Entscheidungen.
+<sup>2</sup> Sie gelten nicht für Betriebseinstellungen infolge gerichtlicher Entscheide sowie bei Massenentlassung im Konkurs oder bei einem Nachlassvertrag mit Vermögensabtretung.[^art_335e-2]
 
 [^art_335e-1]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994 (AS 1994 804; BBl 1993 I 805).
+[^art_335e-2]: Fassung gemäss Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 
 ###### 3. Konsultation <br>der Arbeitnehmervertretung
 
@@ -4727,6 +4734,57 @@ Als Massenentlassung gelten Kündigungen, die der Arbeitgeber innert 30 Tagen in
 <sup>4</sup> Ist das Arbeitsverhältnis im Rahmen einer Massenentlassung gekündigt worden, so endet es 30 Tage nach der Anzeige der beabsichtigten Massenentlassung an das kantonale Arbeitsamt, ausser wenn die Kündigung nach den vertraglichen oder gesetzlichen Bestimmungen auf einen späteren Termin wirksam wird.
 
 [^art_335g-1]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994 (AS 1994 804; BBl 1993 I 805).
+
+###### 5. Sozialplan
+
+###### a. Begriff und Grundsätze
+
+###### Art. 335*h*[^art_335h-1]
+
+<sup>1</sup> Der Sozialplan ist eine Vereinbarung, in welcher der Arbeitgeber und die Arbeitnehmer die Massnahmen festlegen, mit denen Kündigungen vermieden, deren Zahl beschränkt sowie deren Folgen gemildert werden.
+
+<sup>2</sup> Er darf den Fortbestand des Betriebs nicht gefährden.
+
+[^art_335h-1]: Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+
+###### b.Verhandlungs-pflicht
+
+###### Art. 335*i*[^art_335i-1]
+
+<sup>1</sup> Der Arbeitgeber muss mit den Arbeitnehmern Verhandlungen mit dem Ziel führen, einen Sozialplan aufzustellen, wenn er:
+
+- a. üblicherweise mindestens 250 Arbeitnehmer beschäftigt; und
+- b. beabsichtigt, innert 30 Tagen mindestens 30 Arbeitnehmern aus Gründen zu kündigen, die in keinem Zusammenhang mit ihrer Person stehen.
+
+<sup>2</sup> Zeitlich verteilte Kündigungen, die auf dem gleichen betrieblichen Entscheid beruhen, werden zusammengezählt.
+
+<sup>3</sup> Der Arbeitgeber verhandelt:
+
+- a. mit den am Gesamtarbeitsvertrag beteiligten Arbeitnehmerverbänden, wenn er Partei dieses Gesamtarbeitsvertrags ist;
+- b. mit der Arbeitnehmervertretung; oder
+- c. direkt mit den Arbeitnehmern, wenn es keine Arbeitnehmervertretung gibt.
+
+<sup>4</sup> Die Arbeitnehmerverbände, die Arbeitnehmervertretung oder die Arbeitnehmer können zu den Verhandlungen Sachverständige heranziehen. Diese sind gegenüber betriebsfremden Personen zur Verschwiegenheit verpflichtet.
+
+[^art_335i-1]: Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+
+###### c. Aufstellung durch ein Schiedsgericht
+
+###### Art. 335*j*[^art_335j-1]
+
+<sup>1</sup> Können sich die Parteien nicht auf einen Sozialplan einigen, so muss ein Schiedsgericht bestellt werden.
+
+<sup>2</sup> Das Schiedsgericht stellt einen Sozialplan durch verbindlichen Schiedsspruch auf.
+
+[^art_335j-1]: Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+
+###### d. Während eines Konkurs- oder eines Nachlassverfahrens
+
+###### Art. 335*k*[^art_335k-1]
+
+Die Bestimmungen über den Sozialplan (Art. 335*h*–335*j*) gelten nicht bei Massenentlassungen, die während eines Konkurs- oder Nachlassverfahrens erfolgen, das mit einem Nachlassvertrag abgeschlossen wird.
+
+[^art_335k-1]: Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 
 ###### III. Kündigungsschutz
 
@@ -5504,6 +5562,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | …[^art_361-2] |  |
 | Artikel 334: | Absatz 3 (Kündigung beim langjährigen Arbeitsverhältnis) |
 | Artikel 335: | (Kündigung des Arbeitsverhältnisses) |
+| Artikel 335*k*: | (Sozialplan während eines Konkurs- oder eines Nachlassverfahrens)[^art_361-3] |
 | Artikel 336: | Absatz 1 (Missbräuchliche Kündigung) |
 | Artikel 336*a*: | (Entschädigung bei missbräuchlicher Kündigung) |
 | Artikel 336*b*: | (Geltendmachung der Entschädigung) |
@@ -5515,18 +5574,19 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 339*a*: | (Rückgabepflichten) |
 | Artikel 340*b*: | Absätze 1 und 2 (Folgen der Übertretung des Konkurrenzverbotes) |
 | Artikel 342: | Absatz 2 (Zivilrechtliche Wirkungen des <br>öffentlichen Rechts) |
-| …[^art_361-3] |  |
+| …[^art_361-4] |  |
 | Artikel 346: | (Vorzeitige Auflösung des Lehrvertrages) |
 | Artikel 349*c*: | Absatz 3 (Verhinderung an der Reisetätigkeit) |
 | Artikel 350: | (Besondere Kündigung) |
-| Artikel 350*a*: | Absatz 2 (Rückgabepflichten).[^art_361-4] |
+| Artikel 350*a*: | Absatz 2 (Rückgabepflichten).[^art_361-5] |
 
 <sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitgebers oder des Arbeitnehmers abweichen, sind nichtig.
 
 [^art_361-1]: Eingefügt durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (AS 1994 2386; BBl 1992 III 533).
 [^art_361-2]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, mit Wirkung seit 1. Jan. 1995 (AS 1994 2386; BBl 1992 III 533).
-[^art_361-3]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^art_361-4]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472; BBl 1984 II 551).
+[^art_361-3]: Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^art_361-4]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^art_361-5]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472; BBl 1984 II 551).
 
 ##### B. Unabänderlichkeit <br>zuungunsten des Arbeitnehmers
 
@@ -5544,13 +5604,13 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 324*a*: | Absätze 1 und 3 (Lohn bei Verhinderung des Arbeitnehmers) |
 | Artikel 324*b*: | (Lohn bei obligatorischer Versicherung des Arbeitnehmers) |
 | Artikel 326: | Absätze 1, 3 und 4 (Akkordlohnarbeit) |
-| Artikel 326*a*: | (Akkordlohn |
+| Artikel 326*a*: | (Akkordlohn) |
 | Artikel 327*a*: | Absatz 1 (Auslagenersatz im Allgemeinen) |
 | Artikel 327*b*: | Absatz 1 (Auslagenersatz bei Motorfahrzeug) |
 | Artikel 327*c*: | Absatz 2 (Vorschuss für Auslagen) |
 | Artikel 328: | (Schutz der Persönlichkeit des Arbeitnehmers im Allgemeinen) |
 | Artikel 328*a*: | (Schutz der Persönlichkeit bei Hausgemeinschaft) |
-| Artikel 328*b* | (Schutz der Persönlichkeit bei der Bearbeitung von Personendaten)[^art_362-2] |
+| Artikel 328*b*: | (Schutz der Persönlichkeit bei der Bearbeitung von Personendaten)[^art_362-2] |
 | Artikel 329: | Absätze 1, 2 und 3 (Freizeit) |
 | Artikel 329*a*: | Absätze 1 und 3 (Dauer der Ferien) |
 | Artikel 329*b*: | Absätze 2 und 3 (Kürzung der Ferien) |
@@ -5565,6 +5625,8 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | …[^art_362-6] |  |
 | Artikel 332: | Absatz 4 (Vergütung bei Erfindungen) |
 | Artikel 333: | Absatz 3 (Haftung bei Übergang des Arbeitsverhältnisses) |
+| Artikel 335*i*: | (Verhandlungspflicht zwecks Abschlusses eines <br>Sozialplans)[^art_362-7] |
+| Artikel 335*j*: | (Aufstellung des Sozialplans durch ein Schiedsgericht)[^art_362-8] |
 | Artikel 336: | Absatz 2 (Missbräuchliche Kündigung durch den Arbeitgeber) |
 | Artikel 336*c*: | (Kündigung zur Unzeit durch den Arbeitgeber) |
 | Artikel 337*a*: | (Fristlose Auflösung wegen Lohngefährdung) |
@@ -5577,17 +5639,17 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 340*a*: | Absatz 1 (Beschränkung des Konkurrenzverbotes) |
 | Artikel 340*c*: | (Wegfall des Konkurrenzverbotes) |
 | Artikel 341: | Absatz 1 (Unverzichtbarkeit) |
-| Artikel 345*a*: | (Pflichten des Lehrmeisters[^art_362-7]) |
+| Artikel 345*a*: | (Pflichten des Lehrmeisters[^art_362-9]) |
 | Artikel 346*a*: | (Lehrzeugnis) |
 | Artikel 349*a*: | Absatz 1 (Lohn des Handelsreisenden) |
 | Artikel 349*b*: | Absatz 3 (Ausrichtung der Provision) |
 | Artikel 349*c*: | Absatz 1 (Lohn bei Verhinderung an der Reisetätigkeit) |
-| Artikel 349*e*: | Absatz 1 (Retentionsrecht des Handelsreisenden |
+| Artikel 349*e*: | Absatz 1 (Retentionsrecht des Handelsreisenden) |
 | Artikel 350*a*: | Absatz 1 (Provision bei Beendigung des Arbeitsverhältnisses) |
 | Artikel 352*a*: | Absatz 3 (Haftung des Heimarbeitnehmers) |
 | Artikel 353: | (Abnahme des Arbeitserzeugnisses) |
 | Artikel 353*a*: | (Ausrichtung des Lohnes) |
-| Artikel 353*b*: | Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).[^art_362-8] |
+| Artikel 353*b*: | Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).[^art_362-10] |
 
 <sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitnehmers abweichen, sind nichtig.
 
@@ -5597,8 +5659,10 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 [^art_362-4]: Eingefügt durch Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
 [^art_362-5]: Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (AS 1994 2386; BBl 1992 III 533).
 [^art_362-6]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, mit Wirkung seit 1. Jan. 1995 (AS 1994 2386; BBl 1992 III 533).
-[^art_362-7]: Heute: des Arbeitgebers.
-[^art_362-8]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472; BBl 1984 II 551).
+[^art_362-7]: Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^art_362-8]: Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^art_362-9]: Heute: des Arbeitgebers.
+[^art_362-10]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472; BBl 1984 II 551).
 
 ### Elfter Titel: Der Werkvertrag
 
@@ -5684,7 +5748,7 @@ Die dem Besteller bei Mangelhaftigkeit des Werkes gegebenen Rechte fallen dahin,
 
 <sup>1</sup> Die Ansprüche des Bestellers wegen Mängel des Werkes verjähren mit Ablauf von zwei Jahren nach der Abnahme des Werkes. Soweit jedoch Mängel eines beweglichen Werkes, das bestimmungsgemäss in ein unbewegliches Werk integriert worden ist, die Mangelhaftigkeit des Werkes verursacht haben, beträgt die Verjährungsfrist fünf Jahre.
 
-<sup>2</sup> Die Ansprüche des Bestellers eines unbeweglichen Werkes wegen allfälliger Mängel des Werkes verjähren gegen den Unternehmer sowie gegen den Architekten oder den Ingenieur, die zum Zwecke der Erstellung Dienste geleistet haben, mit Ablauf von fünf Jahren seit der Abnahme des Werkes.
+<sup>2</sup> Die Ansprüche des Bestellers eines unbeweglichen Werkes wegen allfälliger Mängel des Werkes verjähren gegen den Unternehmer sowie gegen den Architekten oder den Ingenieur, die zum Zwecke der <br> <br> <br>Erstellung Dienste geleistet haben, mit Ablauf von fünf Jahren seit der Abnahme des Werkes.
 
 <sup>3</sup> Im Übrigen kommen die Regeln für die Verjährung der entsprechenden Ansprüche des Käufers sinngemäss zur Anwendung.
 
@@ -5972,7 +6036,7 @@ Wird der Auftraggeber voraussichtlich dauernd urteilsunfähig, so muss der Beauf
 
 <sup>1</sup> Der Beauftragte ist schuldig, auf Verlangen jederzeit über seine Geschäftsführung Rechenschaft abzulegen und alles, was ihm infolge derselben aus irgendeinem Grunde zugekommen ist, zu erstatten.
 
-<sup>2</sup> Gelder mit deren Ablieferung er sich im Rückstande befindet, hat er zu verzinsen.
+<sup>2</sup> Gelder, mit deren Ablieferung er sich im Rückstande befindet, hat er zu verzinsen.
 
 ###### 4. Übergang <br>der erworbenen Rechte
 
@@ -7232,7 +7296,7 @@ Haben mehrere eine Sache, deren Rechtsverhältnisse streitig oder unklar sind, z
 
 <sup>4</sup> Weigert sich der Gläubiger ungerechtfertigterweise, diese Handlungen vorzunehmen, oder hat er sich der vorhandenen Beweismittel oder der Pfänder und sonstigen Sicherheiten, für die er verantwortlich ist, böswillig oder grobfahrlässig entäussert, so wird der Bürge frei. Er kann das Geleistete zurückfordern und für den ihm darüber hinaus erwachsenen Schaden Ersatz verlangen.
 
-[^art_503-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 12 des BG vom 25. Juni 1971 in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
+[^art_503-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 12 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 ###### f. Anspruch <br>auf Zahlungsannahme
 
@@ -9386,9 +9450,10 @@ Gewinnanteile an Mitglieder des Verwaltungsrates dürfen nur dem Bilanzgewinn en
 
 <sup>1</sup> Im Konkurs der Gesellschaft müssen die Mitglieder des Verwaltungsrates alle Tantiemen, die sie in den letzten drei Jahren vor Konkurseröffnung erhalten haben, zurückerstatten, es sei denn, sie weisen nach, dass die Voraussetzungen zur Ausrichtung der Tantiemen nach Gesetz und Statuten erfüllt waren; dabei ist insbesondere nachzuweisen, dass die Ausrichtung aufgrund vorsichtiger Bilanzierung erfolgte.
 
-<sup>2</sup> Die Zeit zwischen Konkursaufschub und Konkurseröffnung zählt bei der Berechnung der Frist nicht mit.
+<sup>2</sup> …[^art_679-2]
 
 [^art_679-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
+[^art_679-2]: Aufgehoben durch Anhang des BG vom 21. Juni 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 
 ##### F. Leistungspflicht des <br>Aktionärs
 
@@ -11169,11 +11234,11 @@ Jeder Beschluss der Gesellschafterversammlung über eine Änderung der Statuten 
 
 <sup>4</sup> Im Übrigen sind für den Erwerb eigener Stammanteile durch die Gesellschaft die Vorschriften über eigene Aktien entsprechend anwendbar.
 
-### Zweiter Abschnitt: Rechte und Pflichten der Gesellschafter
+#### Zweiter Abschnitt: Rechte und Pflichten der Gesellschafter
 
-#### A. Stammanteile
+##### A. Stammanteile
 
-##### I. Urkunde
+###### I. Urkunde
 
 ###### Art. 784
 
@@ -11181,7 +11246,7 @@ Jeder Beschluss der Gesellschafterversammlung über eine Änderung der Statuten 
 
 <sup>2</sup> In die Urkunde müssen dieselben Hinweise auf statutarische Rechte und Pflichten aufgenommen werden wie in die Urkunde über die Zeichnung der Stammanteile.
 
-##### II. Übertragung
+###### II. Übertragung
 
 ###### 1. Abtretung
 
@@ -11255,7 +11320,7 @@ Jeder Beschluss der Gesellschafterversammlung über eine Änderung der Statuten 
 
 <sup>2</sup> Schliessen die Statuten die Abtretung aus, so ist auch die Bestellung eines Pfandrechts an den Stammanteilen ausgeschlossen.
 
-##### III. Anteilbuch
+###### III. Anteilbuch
 
 ###### Art. 790
 
@@ -11272,7 +11337,7 @@ Jeder Beschluss der Gesellschafterversammlung über eine Änderung der Statuten 
 
 <sup>4</sup> Den Gesellschaftern steht das Recht zu, in das Anteilbuch Einsicht zu nehmen.
 
-##### IV. Eintragung ins Handelsregister
+###### IV. Eintragung ins Handelsregister
 
 ###### Art. 791
 
@@ -11280,7 +11345,7 @@ Jeder Beschluss der Gesellschafterversammlung über eine Änderung der Statuten 
 
 <sup>2</sup> Die Gesellschaft muss die Eintragung anmelden.
 
-##### V. Gemeinschaftliches Eigentum
+###### V. Gemeinschaftliches Eigentum
 
 ###### Art. 792
 
@@ -11289,23 +11354,23 @@ Steht ein Stammanteil mehreren Berechtigten ungeteilt zu, so:
 - 1. haben diese gemeinsam eine Person zu bezeichnen, die sie vertritt; sie können die Rechte aus dem Stammanteil nur durch diese Person ausüben;
 - 2. haften diese für Nachschusspflichten und Nebenleistungspflichten solidarisch.
 
-#### B. Leistung der Einlagen
+##### B. Leistung der Einlagen
 
-##### Art. 793
+###### Art. 793
 
 <sup>1</sup> Die Gesellschafter sind zur Leistung einer dem Ausgabebetrag ihrer Stammanteile entsprechenden Einlage verpflichtet.
 
 <sup>2</sup> Die Einlagen dürfen nicht zurückerstattet werden.
 
-#### C. Haftung der Gesellschafter
+##### C. Haftung der Gesellschafter
 
-##### Art. 794
+###### Art. 794
 
 Für die Verbindlichkeiten der Gesellschaft haftet nur das Gesellschaftsvermögen.
 
-#### D. Nachschüsse und Nebenleistungen
+##### D. Nachschüsse und Nebenleistungen
 
-##### I. Nachschüsse
+###### I. Nachschüsse
 
 ###### 1. Grundsatz und Betrag
 
@@ -11357,7 +11422,7 @@ Geleistete Nachschüsse dürfen nur dann ganz oder teilweise zurückbezahlt werd
 
 <sup>4</sup> Die Nachschusspflicht ausgeschiedener Gesellschafter darf nicht erhöht werden.
 
-##### II. Nebenleistungen
+###### II. Nebenleistungen
 
 ###### Art. 796
 
@@ -11369,15 +11434,15 @@ Geleistete Nachschüsse dürfen nur dann ganz oder teilweise zurückbezahlt werd
 
 <sup>4</sup> Statutarische Verpflichtungen zur Zahlung von Geld oder zur Leistung anderer Vermögenswerte unterstehen den Bestimmungen über Nachschüsse, wenn keine angemessene Gegenleistung vorgesehen wird und die Einforderung der Deckung des Eigenkapitalbedarfs der Gesellschaft dient.
 
-##### III. Nachträgliche Einführung
+###### III. Nachträgliche Einführung
 
 ###### Art. 797
 
 Die nachträgliche Einführung oder Erweiterung statutarischer Nachschuss- oder Nebenleistungspflichten bedarf der Zustimmung aller davon betroffenen Gesellschafter.
 
-#### E. Dividenden, Zinse, <br>Tantiemen
+##### E. Dividenden, Zinse, <br>Tantiemen
 
-##### I. Dividenden
+###### I. Dividenden
 
 ###### Art. 798
 
@@ -11387,7 +11452,7 @@ Die nachträgliche Einführung oder Erweiterung statutarischer Nachschuss- oder 
 
 <sup>3</sup> Die Dividenden sind im Verhältnis des Nennwerts der Stammanteile festzusetzen; wurden Nachschüsse geleistet, so ist deren Betrag für die Bemessung der Dividenden dem Nennwert zuzurechnen; die Statuten können eine abweichende Regelung vorsehen.
 
-##### II. Zinsen
+###### II. Zinsen
 
 ###### Art. 798*a*
 
@@ -11395,43 +11460,43 @@ Die nachträgliche Einführung oder Erweiterung statutarischer Nachschuss- oder 
 
 <sup>2</sup> Die Ausrichtung von Bauzinsen ist zulässig. Die Vorschrift des Aktienrechts über Bauzinse ist entsprechend anwendbar
 
-##### III. Tantiemen
+###### III. Tantiemen
 
 ###### Art. 798*b*
 
 Die Statuten können die Ausrichtung von Tantiemen an Geschäftsführer vorsehen. Die Vorschriften des Aktienrechts über Tantiemen sind entsprechend anwendbar.
 
-#### F. Vorzugsstammanteile
+##### F. Vorzugsstammanteile
 
-##### Art. 799
+###### Art. 799
 
 Für Vorzugsstammanteile sind die Vorschriften des Aktienrechts über Vorzugsaktien entsprechend anwendbar.
 
-#### G. Rückerstattung von Leistungen
+##### G. Rückerstattung von Leistungen
 
-##### Art. 800
+###### Art. 800
 
 Für die Rückerstattung von Leistungen der Gesellschaft an Gesellschafter, Geschäftsführer sowie diesen nahe stehende Personen sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
-#### H. Reserven
+##### H. Reserven
 
-##### Art. 801[^art_801-1]
+###### Art. 801[^art_801-1]
 
 Für die Reserven sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
 [^art_801-1]: Fassung gemäss Ziff. I 3 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
-#### J. Zustellung <br>des Geschäftsberichts
+##### J. Zustellung <br>des Geschäftsberichts
 
-##### Art. 801*a*
+###### Art. 801*a*
 
 <sup>1</sup> Der Geschäftsbericht und der Revisionsbericht sind den Gesellschaftern spätestens zusammen mit der Einladung zur ordentlichen Gesellschafterversammlung zuzustellen.
 
 <sup>2</sup> Die Gesellschafter können verlangen, dass ihnen nach der Gesellschafterversammlung die von ihr genehmigte Fassung des Geschäftsberichts zugestellt wird.
 
-#### K. Auskunfts- und Einsichtsrecht
+##### K. Auskunfts- und Einsichtsrecht
 
-##### Art. 802
+###### Art. 802
 
 <sup>1</sup> Jeder Gesellschafter kann von den Geschäftsführern Auskunft über alle Angelegenheiten der Gesellschaft verlangen.
 
@@ -11441,9 +11506,9 @@ Für die Reserven sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
 <sup>4</sup> Verweigert die Gesellschafterversammlung die Auskunft oder die Einsicht ungerechtfertigterweise, so ordnet sie das Gericht auf Antrag des Gesellschafters an.
 
-#### L. Treuepflicht und Konkurrenzverbot
+##### L. Treuepflicht und Konkurrenzverbot
 
-##### Art. 803
+###### Art. 803
 
 <sup>1</sup> Die Gesellschafter sind zur Wahrung des Geschäftsgeheimnisses verpflichtet.
 
@@ -11453,11 +11518,11 @@ Für die Reserven sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
 <sup>4</sup> Die besonderen Vorschriften über das Konkurrenzverbot von Geschäftsführern bleiben vorbehalten.
 
-### Dritter Abschnitt: Organisation der Gesellschaft
+#### Dritter Abschnitt: Organisation der Gesellschaft
 
-#### A. Gesellschafterversammlung
+##### A. Gesellschafterversammlung
 
-##### I. Aufgaben
+###### I. Aufgaben
 
 ###### Art. 804
 
@@ -11488,7 +11553,7 @@ Für die Reserven sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
 [^art_804-1]: Fassung gemäss Ziff. I 3 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 
-##### II. Einberufung und Durchführung
+###### II. Einberufung und Durchführung
 
 ###### Art. 805
 
@@ -11512,7 +11577,7 @@ Für die Reserven sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 - 8. die Vertretung der Gesellschafter;
 - 9. die unbefugte Teilnahme.
 
-##### III. Stimmrecht
+###### III. Stimmrecht
 
 ###### 1. Bemessung
 
@@ -11544,7 +11609,7 @@ Für die Reserven sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
 Im Falle der Nutzniessung an einem Stammanteil stehen das Stimmrecht und die damit zusammenhängenden Rechte dem Nutzniesser zu. Dieser wird dem Eigentümer ersatzpflichtig, wenn er bei der Ausübung seiner Rechte nicht in billiger Weise auf dessen Interessen Rücksicht nimmt.
 
-##### IV. Vetorecht
+###### IV. Vetorecht
 
 ###### Art. 807
 
@@ -11554,7 +11619,7 @@ Im Falle der Nutzniessung an einem Stammanteil stehen das Stimmrecht und die dam
 
 <sup>3</sup> Das Vetorecht kann nicht übertragen werden.
 
-##### V. Beschlussfassung
+###### V. Beschlussfassung
 
 ###### 1. Im <br>Allgemeinen
 
@@ -11588,15 +11653,15 @@ Der Vorsitzende der Gesellschafterversammlung hat den Stichentscheid. Die Statut
 
 <sup>2</sup> Statutenbestimmungen, die für die Fassung bestimmter Beschlüsse grössere Mehrheiten als die vom Gesetz vorgeschriebenen festlegen, können nur mit dem vorgesehenen Mehr eingeführt werden.
 
-##### VI. Anfechtung von Beschlüssen der Gesellschafterversammlung
+###### VI. Anfechtung von Beschlüssen der Gesellschafterversammlung
 
 ###### Art. 808*c*
 
 Für die Anfechtung der Beschlüsse der Gesellschafterversammlung sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
-#### B. Geschäftsführung und Vertretung
+##### B. Geschäftsführung und Vertretung
 
-##### I. Bezeichnung der Geschäftsführer und Organisation
+###### I. Bezeichnung der Geschäftsführer und Organisation
 
 ###### Art. 809
 
@@ -11608,7 +11673,7 @@ Für die Anfechtung der Beschlüsse der Gesellschafterversammlung sind die Vorsc
 
 <sup>4</sup> Hat die Gesellschaft mehrere Geschäftsführer, so entscheiden diese mit der Mehrheit der abgegebenen Stimmen. Der Vorsitzende hat den Stichentscheid. Die Statuten können eine andere Regelung der Beschlussfassung durch die Geschäftsführer vorsehen.
 
-##### II. Aufgaben der Geschäftsführer
+###### II. Aufgaben der Geschäftsführer
 
 ###### Art. 810
 
@@ -11630,7 +11695,7 @@ Für die Anfechtung der Beschlüsse der Gesellschafterversammlung sind die Vorsc
 - 2. Bekanntmachungen gegenüber den Gesellschaftern;
 - 3. die Sicherstellung der erforderlichen Anmeldungen beim Handelsregister.
 
-##### III. Genehmigung durch die Gesellschafterversammlung
+###### III. Genehmigung durch die Gesellschafterversammlung
 
 ###### Art. 811
 
@@ -11641,7 +11706,7 @@ Für die Anfechtung der Beschlüsse der Gesellschafterversammlung sind die Vorsc
 
 <sup>2</sup> Die Genehmigung der Gesellschafterversammlung schränkt die Haftung der Geschäftsführer nicht ein.
 
-##### IV. Sorgfalts- und Treuepflicht; Konkurrenzverbot
+###### IV. Sorgfalts- und Treuepflicht; Konkurrenzverbot
 
 ###### Art. 812
 
@@ -11651,13 +11716,13 @@ Für die Anfechtung der Beschlüsse der Gesellschafterversammlung sind die Vorsc
 
 <sup>3</sup> Sie dürfen keine konkurrenzierenden Tätigkeiten ausüben, es sei denn, die Statuten sehen etwas anderes vor oder alle übrigen Gesellschafter stimmen der Tätigkeit schriftlich zu. Die Statuten können vorsehen, dass stattdessen die Zustimmung durch die Gesellschafterversammlung erforderlich ist.
 
-##### V. Gleichbehandlung
+###### V. Gleichbehandlung
 
 ###### Art. 813
 
 Die Geschäftsführer sowie Dritte, die mit der Geschäftsführung befasst sind, haben die Gesellschafter unter gleichen Voraussetzungen gleich zu behandeln.
 
-##### VI. Vertretung
+###### VI. Vertretung
 
 ###### Art. 814
 
@@ -11673,7 +11738,7 @@ Die Geschäftsführer sowie Dritte, die mit der Geschäftsführung befasst sind,
 
 <sup>6</sup> Sie müssen ins Handelsregister eingetragen werden. Sie haben ihre Unterschrift beim Handelsregisteramt zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
 
-##### VII. Abberufung von Geschäftsführern; Entziehung der Vertretungsbefugnis
+###### VII. Abberufung von Geschäftsführern; Entziehung der Vertretungsbefugnis
 
 ###### Art. 815
 
@@ -11687,45 +11752,45 @@ Die Geschäftsführer sowie Dritte, die mit der Geschäftsführung befasst sind,
 
 <sup>5</sup> Entschädigungsansprüche der abberufenen oder in ihren Funktionen eingestellten Personen bleiben vorbehalten.
 
-##### VIII. Nichtigkeit von Beschlüssen
+###### VIII. Nichtigkeit von Beschlüssen
 
 ###### Art. 816
 
 Für die Beschlüsse der Geschäftsführer gelten sinngemäss die gleichen Nichtigkeitsgründe wie für die Beschlüsse der Generalversammlung der Aktiengesellschaft.
 
-##### IX. Haftung
+###### IX. Haftung
 
 ###### Art. 817
 
 Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen, die eine zur Geschäftsführung oder zur Vertretung befugte Person in Ausübung ihrer geschäftlichen Verrichtungen begeht.
 
-#### C. Revisionsstelle
+##### C. Revisionsstelle
 
-##### Art. 818
+###### Art. 818
 
 <sup>1</sup> Für die Revisionsstelle sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
 <sup>2</sup> Ein Gesellschafter, der einer Nachschusspflicht unterliegt, kann eine ordentliche Revision der Jahresrechnung verlangen.
 
-#### D. Mängel in der Organisation der Gesellschaft
+##### D. Mängel in der Organisation der Gesellschaft
 
-##### Art. 819
+###### Art. 819
 
 Bei Mängeln in der Organisation der Gesellschaft sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
-#### E. Kapitalverlust und Überschuldung
+##### E. Kapitalverlust und Überschuldung
 
-##### Art. 820
+###### Art. 820
 
 <sup>1</sup> Für die Anzeigepflichten bei Kapitalverlust und Überschuldung der Gesellschaft sowie für die Eröffnung und den Aufschub des Konkurses sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
 <sup>2</sup> Das Gericht kann den Konkurs auf Antrag der Geschäftsführer oder eines Gläubigers aufschieben, namentlich wenn ausstehende Nachschüsse unverzüglich einbezahlt werden und Aussicht auf Sanierung besteht.
 
-### Vierter Abschnitt: Auflösung und Ausscheiden
+#### Vierter Abschnitt: Auflösung und Ausscheiden
 
-#### A. Auflösung
+##### A. Auflösung
 
-##### I. Gründe
+###### I. Gründe
 
 ###### Art. 821
 
@@ -11740,7 +11805,7 @@ Bei Mängeln in der Organisation der Gesellschaft sind die Vorschriften des Akti
 
 <sup>3</sup> Jeder Gesellschafter kann beim Gericht die Auflösung der Gesellschaft aus wichtigem Grund verlangen. Das Gericht kann statt auf Auflösung auf eine andere sachgemässe und den Beteiligten zumutbare Lösung erkennen, so insbesondere auf die Abfindung des klagenden Gesellschafters zum wirklichen Wert seiner Stammanteile.
 
-##### II. Folgen
+###### II. Folgen
 
 ###### Art. 821*a*
 
@@ -11748,9 +11813,9 @@ Bei Mängeln in der Organisation der Gesellschaft sind die Vorschriften des Akti
 
 <sup>2</sup> Die Auflösung einer Gesellschaft muss ins Handelsregister eingetragen werden. Die Auflösung durch Urteil ist vom Gericht dem Handelsregister unverzüglich zu melden. Die Auflösung aus anderen Gründen muss die Gesellschaft beim Handelsregister anmelden.
 
-#### B. Ausscheiden von Gesellschaftern
+##### B. Ausscheiden von Gesellschaftern
 
-##### I. Austritt
+###### I. Austritt
 
 ###### Art. 822
 
@@ -11758,7 +11823,7 @@ Bei Mängeln in der Organisation der Gesellschaft sind die Vorschriften des Akti
 
 <sup>2</sup> Die Statuten können den Gesellschaftern ein Recht auf Austritt einräumen und dieses von bestimmten Bedingungen abhängig machen.
 
-##### II. Anschlussaustritt
+###### II. Anschlussaustritt
 
 ###### Art. 822*a*
 
@@ -11766,7 +11831,7 @@ Bei Mängeln in der Organisation der Gesellschaft sind die Vorschriften des Akti
 
 <sup>2</sup> Falls andere Gesellschafter innerhalb von drei Monaten nach Zugang dieser Mitteilung auf Austritt aus wichtigem Grund klagen oder ein statutarisches Austrittsrecht ausüben, sind alle austretenden Gesellschafter im Verhältnis des Nennwerts ihrer Stammanteile gleich zu behandeln. Wurden Nachschüsse geleistet, so ist deren Betrag dem Nennwert zuzurechnen.
 
-##### III. Ausschluss
+###### III. Ausschluss
 
 ###### Art. 823
 
@@ -11776,13 +11841,13 @@ Bei Mängeln in der Organisation der Gesellschaft sind die Vorschriften des Akti
 
 <sup>3</sup> Die Vorschriften über den Anschlussaustritt sind nicht anwendbar.
 
-##### IV. Vorsorgliche Massnahme
+###### IV. Vorsorgliche Massnahme
 
 ###### Art. 824
 
 In einem Verfahren betreffend das Ausscheiden eines Gesellschafters kann das Gericht auf Antrag einer Partei bestimmen, dass einzelne oder alle mitgliedschaftlichen Rechte und Pflichten der betroffenen Person ruhen.
 
-##### V. Abfindung
+###### V. Abfindung
 
 ###### 1. Anspruch und Höhe
 
@@ -11808,9 +11873,9 @@ In einem Verfahren betreffend das Ausscheiden eines Gesellschafters kann das Ger
 
 <sup>4</sup> Solange die Abfindung nicht vollständig ausbezahlt ist, kann der ausgeschiedene Gesellschafter verlangen, dass die Gesellschaft eine Revisionsstelle bezeichnet und die Jahresrechnung ordentlich revidieren lässt.
 
-#### C. Liquidation
+##### C. Liquidation
 
-##### Art. 826
+###### Art. 826
 
 <sup>1</sup> Jeder Gesellschafter hat Anspruch auf einen Anteil am Liquidationsergebnis, der dem Verhältnis der Nennwerte seiner Stammanteile zum Stammkapital entspricht. Wurden Nachschüsse geleistet und nicht zurückbezahlt, so ist deren Betrag den Stammanteilen der betreffenden Gesellschafter und dem Stammkapital zuzurechnen. Die Statuten können eine abweichende Regelung vorsehen.
 
@@ -13913,7 +13978,7 @@ Bei Banknoten und andern in grösserer Anzahl ausgegebenen, auf Sicht zahlbaren 
 
 ###### Art. 989[^art_989-1]
 
-Vorbehalten bleiben die besondern Bestimmungen über den Schuldbrief, der auf den Inhaber lauten.
+Vorbehalten bleiben die besondern Bestimmungen über den Schuldbrief, der auf den Inhaber lautet.
 
 [^art_989-1]: Fassung gemäss Ziff. II 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 
@@ -15880,7 +15945,7 @@ Beschlüsse im Sinne der Artikel 1180 und 1181, die das Gesetz oder vertragliche
 
 <sup>2</sup> Die erschwerenden Bestimmungen der Anleihensbedingungen über das Zustandekommen der Beschlüsse der Gläubigerversammlung bleiben vorbehalten.
 
-##### Übergangsbestimmungen des Bundesgesetzes <br>vom 30. März 1911
+## Übergangsbestimmungen des Bundesgesetzes <br>vom 30. März 1911
 
 I. Der Schlusstitel des Zivilgesetzbuches[^übergangsbestimmungen_des_bundesgesetzes-1] wird abgeändert wie folgt:
 
@@ -15894,29 +15959,29 @@ Der Bundesrat ist beauftragt, auf Grundlage der Bestimmungen des Bundesgesetzes 
 [^übergangsbestimmungen_des_bundesgesetzes-2]: Die Änderungen können unter AS 27 317 konsultiert werden.
 [^übergangsbestimmungen_des_bundesgesetzes-3]: [BS 1 173; AS 1962 789 Art. 11 Abs. 3, 1978 712 Art. 89 Bst. b]
 
-##### Schlussbestimmungen der Änderung <br>vom 23. März 1962[^schlussbestimmungen_der_änderung_vom_23_-1]
+## Schlussbestimmungen der Änderung <br>vom 23. März 1962[^schlussbestimmungen_der_änderung_vom_23_-1]
 
 [^schlussbestimmungen_der_änderung_vom_23_-1]: Eingefügt durch Ziff. II des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
 
-###### A. Konkursprivileg
+### A. Konkursprivileg
 
-###### Art. 1
+#### Art. 1
 
 …[^art_1-1]
 
 [^art_1-1]: Die Änderungen können unter AS 1962 1047 konsultiert werden.
 
-###### B. Unlauterer Wettbewerb
+### B. Unlauterer Wettbewerb
 
-###### Art. 2
+#### Art. 2
 
 …[^art_2-1]
 
 [^art_2-1]: Die Änderungen können unter AS 1962 1047 konsultiert werden.
 
-###### C. Übergangsrecht
+### C. Übergangsrecht
 
-###### Art. 3
+#### Art. 3
 
 <sup>1</sup> Die Artikel 226*f*, 226*g*, 226*h*, 226*i* und 226*k*[^art_3-1] finden auch auf Abzahlungsverträge Anwendung, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen worden sind.
 
@@ -15924,27 +15989,27 @@ Der Bundesrat ist beauftragt, auf Grundlage der Bestimmungen des Bundesgesetzes 
 
 [^art_3-1]: Diese Art. sind heute aufgehoben.
 
-###### D. Inkrafttreten
+### D. Inkrafttreten
 
-###### Art. 4
+#### Art. 4
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-##### Übergangsbestimmungen der Änderung <br>vom 16. Dezember 2005[^übergangsbestimmungen_der_änderung_vom_1-1]
+## Übergangsbestimmungen der Änderung <br>vom 16. Dezember 2005[^übergangsbestimmungen_der_änderung_vom_1-1]
 
 [^übergangsbestimmungen_der_änderung_vom_1-1]: Eingefügt durch Ziff. III des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 
-###### A. Allgemeine Regel
+### A. Allgemeine Regel
 
-###### Art. 1
+#### Art. 1
 
 <sup>1</sup> Der Schlusstitel des Zivilgesetzbuches gilt für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
 
 <sup>2</sup> Die Bestimmungen des neuen Gesetzes werden mit seinem Inkrafttreten auf bestehende Gesellschaften anwendbar.
 
-###### B. Anpassungsfrist
+### B. Anpassungsfrist
 
-###### Art. 2
+#### Art. 2
 
 <sup>1</sup> Gesellschaften mit beschränkter Haftung, die im Zeitpunkt des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind, jedoch den neuen Vorschriften nicht entsprechen, müssen innerhalb von zwei Jahren ihre Statuten und Reglemente den neuen Bestimmungen anpassen.
 
@@ -15954,9 +16019,9 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 <sup>4</sup> Aktiengesellschaften und Genossenschaften, die im Zeitpunkt des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind und deren Firma den neuen gesetzlichen Vorschriften nicht entspricht, müssen ihre Firma innerhalb von zwei Jahren den neuen Bestimmungen anpassen. Nach Ablauf dieser Frist ergänzt das Handelsregisteramt die Firma von Amtes wegen.
 
-###### C. Leistung der Einlagen
+### C. Leistung der Einlagen
 
-###### Art. 3
+#### Art. 3
 
 <sup>1</sup> Wurden in Gesellschaften mit beschränkter Haftung, die im Zeitpunkt des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind, keine dem Ausgabebetrag aller Stammanteile entsprechenden Einlagen geleistet, so müssen diese innerhalb von zwei Jahren erbracht werden.
 
@@ -15964,9 +16029,9 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 [^art_3-2]: AS 53 185
 
-###### D. Partizipationsscheine und Genussscheine
+### D. Partizipationsscheine und Genussscheine
 
-###### Art. 4
+#### Art. 4
 
 <sup>1</sup> Anteile an Gesellschaften mit beschränkter Haftung, die einen Nennwert aufweisen und in den Passiven der Bilanz ausgewiesen werden, die aber kein Stimmrecht vermitteln (Partizipationsscheine), gelten nach Ablauf von zwei Jahren als Stammanteile mit gleichen Vermögensrechten, wenn sie nicht innerhalb dieser Frist durch Kapitalherabsetzung vernichtet werden. Werden die Anteile vernichtet, so muss den bisherigen Partizipanten eine Abfindung in der Höhe des wirklichen Werts ausgerichtet werden.
 
@@ -15974,67 +16039,67 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 <sup>3</sup> Für Anteile an Gesellschaften mit beschränkter Haftung, die nicht in den Passiven der Bilanz ausgewiesen werden, finden nach dem Inkrafttreten dieses Gesetzes die Vorschriften über die Genussscheine Anwendung, dies auch dann, wenn sie als Partizipationsscheine bezeichnet sind. Sie dürfen keinen Nennwert angeben und müssen als Genussscheine bezeichnet werden. Die Bezeichnung der Titel und die Statuten sind innerhalb von zwei Jahren anzupassen.
 
-###### E. Eigene Stammanteile
+### E. Eigene Stammanteile
 
-###### Art. 5
+#### Art. 5
 
 Haben Gesellschaften mit beschränkter Haftung vor dem Inkrafttreten dieses Gesetzes eigene Stammanteile erworben, so müssen sie diese, soweit sie 10 Prozent des Stammkapitals übersteigen, innerhalb von zwei Jahren veräussern oder durch Kapitalherabsetzung vernichten.
 
-###### F. Nachschusspflicht
+### F. Nachschusspflicht
 
-###### Art. 6
+#### Art. 6
 
 <sup>1</sup> Statutarische Verpflichtungen zur Leistung von Nachschüssen, die vor dem Inkrafttreten dieses Gesetzes begründet wurden und die das Doppelte des Nennwerts der Stammanteile übersteigen, bleiben rechtsgültig und können nur im Verfahren nach Artikel 795*c* herabgesetzt werden.
 
 <sup>2</sup> Im Übrigen finden nach dem Inkrafttreten dieses Gesetzes die neuen Vorschriften Anwendung, so namentlich für die Einforderung der Nachschüsse.
 
-###### G. Revisionsstelle
+### G. Revisionsstelle
 
-###### Art. 7
+#### Art. 7
 
 Die Bestimmungen dieses Gesetzes zur Revisionsstelle gelten vom ersten Geschäftsjahr an, das mit dem Inkrafttreten dieses Gesetzes oder danach beginnt.
 
-###### H. Stimmrecht
+### H. Stimmrecht
 
-###### Art. 8
+#### Art. 8
 
 <sup>1</sup> Gesellschaften mit beschränkter Haftung, die das Stimmrecht vor dem Inkrafttreten dieses Gesetzes unabhängig vom Nennwert der Stammanteile festgelegt haben, müssen die entsprechenden Bestimmungen nicht an die Anforderungen von Artikel 806 anpassen.
 
 <sup>2</sup> Bei der Ausgabe neuer Stammanteile muss Artikel 806 Absatz 2 zweiter Satz in jedem Fall beachtet werden.
 
-###### J. Anpassung statutarischer Mehrheitserfordernisse
+### J. Anpassung statutarischer Mehrheitserfordernisse
 
-###### Art. 9
+#### Art. 9
 
 Hat eine Gesellschaft mit beschränkter Haftung durch blosse Wiedergabe von Bestimmungen des alten Rechts Vorschriften in die Statuten aufgenommen, die für die Beschlussfassung der Gesellschafterversammlung qualifizierte Mehrheiten vorsehen, so kann die Gesellschafterversammlung innerhalb von zwei Jahren mit der absoluten Mehrheit der vertretenen Stimmen die Anpassung dieser Bestimmungen an das neue Recht beschliessen.
 
-###### K. Vernichtung von Aktien und Stammanteilen im Fall einer Sanierung
+### K. Vernichtung von Aktien und Stammanteilen im Fall einer Sanierung
 
-###### Art. 10
+#### Art. 10
 
 Wurde das Aktienkapital oder das Stammkapital vor dem Inkrafttreten dieses Gesetzes zum Zwecke der Sanierung auf null herabgesetzt und anschliessend wieder erhöht, so gehen die Mitgliedschaftsrechte der früheren Aktionäre oder Gesellschafter mit dem Inkrafttreten unter.
 
-###### L. Ausschliesslichkeit eingetragener Firmen
+### L. Ausschliesslichkeit eingetragener Firmen
 
-###### Art. 11
+#### Art. 11
 
 Die Ausschliesslichkeit von Firmen, die vor dem Inkrafttreten dieses Gesetzes im Handelsregister eingetragen wurden, beurteilt sich nach Artikel 951 des Obligationenrechts in der Fassung vom 18. Dezember 1936[^art_11-1].
 
 [^art_11-1]: AS 53 185
 
-##### Übergangsbestimmung zur Änderung vom 17. Juni 2011[^übergangsbestimmung_zur_änderung_vom_17_-1]
+## Übergangsbestimmung zur Änderung vom 17. Juni 2011[^übergangsbestimmung_zur_änderung_vom_17_-1]
 
 [^übergangsbestimmung_zur_änderung_vom_17_-1]: AS 2011 5863; BBl 2008 1589
 
 Die Bestimmung dieser Änderung gilt vom ersten Geschäftsjahr an, das mit dem Inkrafttreten dieser Änderung oder danach beginnt.
 
-##### Übergangsbestimmungen der Änderung <br>vom 23. Dezember 2011[^übergangsbestimmungen_der_änderung_vom_2-1]
+## Übergangsbestimmungen der Änderung <br>vom 23. Dezember 2011[^übergangsbestimmungen_der_änderung_vom_2-1]
 
 [^übergangsbestimmungen_der_änderung_vom_2-1]: AS 2012 6679; BBl 2008 1589
 
-###### A. Allgemeine Regel
+### A. Allgemeine Regel
 
-###### Art. 1
+#### Art. 1
 
 <sup>1</sup> Die Bestimmungen des Schlusstitels des Zivilgesetzbuches[^art_1-2] gelten für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
 
@@ -16042,9 +16107,9 @@ Die Bestimmung dieser Änderung gilt vom ersten Geschäftsjahr an, das mit dem I
 
 [^art_1-2]: SR 210
 
-###### B. Kaufmännische Buchführung und Rechnungslegung
+### B. Kaufmännische Buchführung und Rechnungslegung
 
-###### Art. 2
+#### Art. 2
 
 <sup>1</sup> Die Vorschriften des 32. Titels finden erstmals Anwendung für das Geschäftsjahr, das zwei Jahre nach Inkrafttreten dieser Gesetzesänderung beginnt.
 
@@ -16054,81 +16119,81 @@ Die Bestimmung dieser Änderung gilt vom ersten Geschäftsjahr an, das mit dem I
 
 <sup>4</sup> Bei erstmaliger Anwendung der Vorschriften zur Rechnungslegung kann auf die Nennung der Zahlen der Vorjahre verzichtet werden. Bei der zweiten Anwendung müssen nur die Zahlen des Vorjahres angegeben werden. Werden Zahlen der vorgängigen Geschäftsjahre genannt, so kann auf die Stetigkeit der Darstellung und die Gliederung verzichtet werden. Im Anhang ist auf diesen Umstand hinzuweisen.
 
-##### Schlussbestimmungen zum VIII. Titel <br>und zum VIIIbis. Titel[^schlussbestimmungen_zum_viii_titel_und_z-1]
+## Schlussbestimmungen zum VIII. Titel <br>und zum VIIIbis. Titel[^schlussbestimmungen_zum_viii_titel_und_z-1]
 
 [^schlussbestimmungen_zum_viii_titel_und_z-1]: Eingefügt durch Ziff. II des BG vom 15. Dez. 1989, in Kraft seit 1. Juli 1990 (AS 1990 802; BBl 1985 I 1389).
 
-###### Art. 1
+### Art. 1
 
 Der Bundesbeschluss vom 30. Juni 1972[^art_1-3] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
 
 [^art_1-3]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
 
-###### Art. 2–4
+### Art. 2–4
 
 …[^art_2-2]
 
 [^art_2-2]: Die Änderungen können unter AS 1990 802 konsultiert werden.
 
-###### Art. 5
+### Art. 5
 
 <sup>1</sup> Die Vorschriften über den Kündigungsschutz bei Miete und Pacht von Wohn- und Geschäftsräumen sind auf alle Miet- und Pachtverhältnisse anwendbar, die nach dem Inkrafttreten dieses Gesetzes gekündigt werden.
 
 <sup>2</sup> Wurde jedoch ein Miet- oder Pachtverhältnis vor dem Inkrafttreten dieses Gesetzes, aber mit Wirkung auf einen Zeitpunkt danach gekündigt, so beginnen die Fristen für die Anfechtung der Kündigung und das Erstreckungsbegehren (Art. 273) mit dem Inkrafttreten des Gesetzes.
 
-###### Art. 6
+### Art. 6
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-##### Schluss- und Übergangsbestimmungen zum X. Titel[^schluss_und_übergangsbestimmungen_zum_x_-1]
+## Schluss- und Übergangsbestimmungen zum X. Titel[^schluss_und_übergangsbestimmungen_zum_x_-1]
 
 [^schluss_und_übergangsbestimmungen_zum_x_-1]: Eingefügt durch Ziff. II des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
 
-###### Änderung <br>des OR
+### Änderung <br>des OR
 
-###### Art. 1
+#### Art. 1
 
 …[^art_1-4]
 
 [^art_1-4]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
 
-###### Änderung <br>des ZGB
+### Änderung <br>des ZGB
 
-###### Art. 2
+#### Art. 2
 
 …[^art_2-3]
 
 [^art_2-3]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
 
-###### Änderung des Versicherungsvertragsgesetzes
+### Änderung des Versicherungsvertragsgesetzes
 
-###### Art. 3
+#### Art. 3
 
 …[^art_3-3]
 
 [^art_3-3]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
 
-###### Änderung des Landwirtschaftsgesetzes
+### Änderung des Landwirtschaftsgesetzes
 
-###### Art. 4
+#### Art. 4
 
 …[^art_4-1]
 
 [^art_4-1]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
 
-###### Änderung des Arbeitsgesetzes
+### Änderung des Arbeitsgesetzes
 
-###### Art. 5
+#### Art. 5
 
 …[^art_5-1]
 
 [^art_5-1]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
 
-###### Aufhebung <br>eidgenössischer Vorschriften
+### Aufhebung <br>eidgenössischer Vorschriften
 
-###### Art. 6
+#### Art. 6
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
@@ -16158,9 +16223,9 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 [^art_6-11]: Dieser Art. ist heute aufgehoben.
 [^art_6-12]: SR 822.11
 
-###### Anpassung altrechtlicher Verhältnisse
+### Anpassung altrechtlicher Verhältnisse
 
-###### Art. 7
+#### Art. 7
 
 <sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden Arbeitsverträge (Einzelarbeitsverträge, Normalarbeitsverträge und Gesamtarbeitsverträge) sind innert der Frist von einem Jahr seinen Vorschriften anzupassen; nach Ablauf dieser Frist sind seine Vorschriften auf alle Arbeitsverträge anwendbar.
 
@@ -16169,19 +16234,19 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 [^art_7-1]: . Jan. 1972
 [^art_7-2]: Fassung gemäss Ziff. I des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1977 (AS 1976 1972 1974; BBl 1976 I 1269).
 
-###### Inkrafttreten <br>des Gesetzes
+### Inkrafttreten <br>des Gesetzes
 
-###### Art. 8
+#### Art. 8
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-##### Schlussbestimmungen zum vierten Abschnitt <br>des XIII. Titels[^schlussbestimmungen_zum_vierten_abschnit-1]
+## Schlussbestimmungen zum vierten Abschnitt <br>des XIII. Titels[^schlussbestimmungen_zum_vierten_abschnit-1]
 
 [^schlussbestimmungen_zum_vierten_abschnit-1]: Eingefügt durch Ziff. II des BG vom 4. Febr. 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 802; BBl 1947 III 661).
 
-###### A. Übergangsrecht
+### A. Übergangsrecht
 
-###### Art. 1
+#### Art. 1
 
 <sup>1</sup> Auf die beim Inkrafttreten des neuen Rechts bereits bestehenden Agenturverträge finden die Artikel 418*d* Absatz 1, 418*f* Absatz 1, 418*k* Absatz 2, 418*o*, 418*p*, 418*r* und 418*s* sofort Anwendung.
 
@@ -16189,21 +16254,21 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 <sup>3</sup> Auf die beim Inkrafttreten des neuen Rechts bestehenden Agenturverträge von Agenten, die als solche bloss im Nebenberuf tätig sind, finden die Vorschriften dieses Abschnittes mangels gegenteiliger Abrede nach Ablauf von zwei Jahren ebenfalls Anwendung.
 
-###### B. Konkursprivileg
+### B. Konkursprivileg
 
-###### Art. 2
+#### Art. 2
 
 …[^art_2-4]
 
 [^art_2-4]: Die Änderungen können unter AS 1949 I 802 konsultiert werden.
 
-###### C. Inkrafttreten
+### C. Inkrafttreten
 
-###### Art. 3
+#### Art. 3
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-##### Übergangsbestimmungen zum XX. Titel[^übergangsbestimmungen_zum_xx_titel-1]
+## Übergangsbestimmungen zum XX. Titel[^übergangsbestimmungen_zum_xx_titel-1]
 
 [^übergangsbestimmungen_zum_xx_titel-1]: Eingefügt durch Ziff. II des BG vom 10. Dez. 1941, in Kraft seit 1. Juli 1942 (AS 58 279 644; BBl 1939 II 841).
 
@@ -16225,23 +16290,23 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 [^übergangsbestimmungen_zum_xx_titel-2]: SR 631.0
 [^übergangsbestimmungen_zum_xx_titel-3]: Fassung gemäss Anhang Ziff. 2 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 
-##### Schluss- und Übergangsbestimmungen <br>zu den Titeln XXIV–XXXIII[^schluss_und_übergangsbestimmungen_zu_den-1]
+## Schluss- und Übergangsbestimmungen <br>zu den Titeln XXIV–XXXIII[^schluss_und_übergangsbestimmungen_zu_den-1]
 
 [^schluss_und_übergangsbestimmungen_zu_den-1]: Eingefügt durch das BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217).
 
-###### A. Anwendbarkeit des Schlusstitels
+### A. Anwendbarkeit des Schlusstitels
 
-###### Art. 1
+#### Art. 1
 
 Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-5] finden auch Anwendung auf dieses Gesetz.
 
 [^art_1-5]: SR 210
 
-###### B. Anpassung <br>alter Gesellschaften an das neue Recht
+### B. Anpassung <br>alter Gesellschaften an das neue Recht
 
-###### I. Im <br>Allgemeinen
+#### I. Im <br>Allgemeinen
 
-###### Art. 2
+##### Art. 2
 
 <sup>1</sup> Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften, die im Zeitpunkte des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind, jedoch den gesetzlichen Vorschriften nicht entsprechen, haben binnen einer Frist von fünf Jahren ihre Statuten den neuen Bestimmungen anzupassen.
 
@@ -16251,38 +16316,38 @@ Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-5] finden auch A
 
 <sup>4</sup> Für Versicherungs- und Kreditgenossenschaften kann der Bundesrat im einzelnen Fall die Anwendbarkeit des alten Rechts verlängern. Der Antrag hierzu muss vor Ablauf von drei Jahren seit Inkrafttreten des Gesetzes gestellt werden.
 
-###### II. Wohlfahrtsfonds
+#### II. Wohlfahrtsfonds
 
-###### Art. 3
+##### Art. 3
 
 Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften vor dem Inkrafttreten dieses Gesetzes Vermögensteile zur Gründung und Unterstützung von Wohlfahrtseinrichtungen für Angestellte und Arbeiter sowie für Genossenschafter erkennbar gewidmet, so haben sie diese Fonds binnen fünf Jahren den Bestimmungen der Artikel 673[^art_3-4] und 862[^art_3-5] anzupassen.
 
 [^art_3-4]: Dieser Art. hat heute eine neue Fassung.
 [^art_3-5]: Dieser Art. hat heute eine neue Fassung.
 
-###### Art. 4[^art_4-2]
+##### Art. 4[^art_4-2]
 
 [^art_4-2]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 
-###### C. Bilanzvorschriften
+### C. Bilanzvorschriften
 
-###### I. Vorbehalt ausserordentlicher Verhältnisse
+#### I. Vorbehalt ausserordentlicher Verhältnisse
 
-###### Art. 5
+##### Art. 5
 
 <sup>1</sup> Der Bundesrat ist berechtigt, wenn ausserordentliche wirtschaftliche Verhältnisse es erfordern, Bestimmungen zu erlassen, die den Bilanzpflichtigen Abweichungen von den in diesem Gesetz aufgestellten Bilanzierungsvorschriften gestatten. Ein solcher Beschluss des Bundesrates ist zu veröffentlichen.
 
 <sup>2</sup> Wenn bei der Aufstellung einer Bilanz ein solcher Bundesratsbeschluss zur Anwendung gekommen ist, ist dies in der Bilanz zu vermerken.
 
-###### II. …
+#### II. …
 
-###### Art. 6[^art_6-13]
+##### Art. 6[^art_6-13]
 
 [^art_6-13]: Gegenstandslos.
 
-###### D. Haftungsverhältnisse der <br>Genossenschafter
+### D. Haftungsverhältnisse der <br>Genossenschafter
 
-###### Art. 7
+#### Art. 7
 
 <sup>1</sup> Durch Veränderungen, die nach den Vorschriften dieses Gesetzes in den Haftungsverhältnissen der Genossenschafter eintreten, werden die Rechte der im Zeitpunkte des Inkrafttretens vorhandenen Gläubiger nicht beeinträchtigt.
 
@@ -16292,25 +16357,25 @@ Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften v
 
 [^art_7-3]: AS 27 317
 
-###### E. Geschäftsfirmen
+### E. Geschäftsfirmen
 
-###### Art. 8
+#### Art. 8
 
 <sup>1</sup> Die beim Inkrafttreten dieses Gesetzes bestehenden Firmen, die dessen Vorschriften nicht entsprechen, dürfen während zwei Jahren von diesem Zeitpunkte an unverändert fortbestehen.
 
 <sup>2</sup> Bei irgendwelcher Änderung vor Ablauf dieser Frist sind sie jedoch mit gegenwärtigem Gesetze in Einklang zu bringen.
 
-###### F. Früher ausgegebene Wertpapiere
+### F. Früher ausgegebene Wertpapiere
 
-###### I. Namenpapiere
+#### I. Namenpapiere
 
-###### Art. 9
+##### Art. 9
 
 Die vor dem Inkrafttreten dieses Gesetzes als Namenpapiere ausgestellten Sparkassen- und Depositenhefte, Spareinlage- und Depositenscheine unterstehen den Vorschriften von Artikel 977 über Kraftloserklärung von Schuldurkunden auch dann, wenn der Schuldner in der Urkunde sich nicht ausdrücklich vorbehalten hat, ohne Vorweisung der Schuldurkunde und ohne Kraftloserklärung zu leisten.
 
-###### II. Aktien
+#### II. Aktien
 
-###### 1. Nennwert
+##### 1. Nennwert
 
 ###### Art. 10
 
@@ -16319,7 +16384,7 @@ Aktien, die vor dem Inkrafttreten des Gesetzes ausgegeben worden sind, können
 - 1. einen Nennwert unter 100 Franken beibehalten;
 - 2. innerhalb dreier Jahre seit dem Inkrafttreten des Gesetzes bei einer Herabsetzung des Grundkapitals auf einen Nennwert unter 100 Franken gebracht werden.
 
-###### 2. Nicht voll einbezahlte <br>Inhaberaktien
+##### 2. Nicht voll einbezahlte <br>Inhaberaktien
 
 ###### Art. 11
 
@@ -16327,64 +16392,64 @@ Aktien, die vor dem Inkrafttreten des Gesetzes ausgegeben worden sind, können
 
 <sup>2</sup> Das Rechtsverhältnis der Zeichner und Erwerber dieser Aktien richtet sich nach dem bisherigen Rechte.
 
-###### III. Wechsel und Checks
+#### III. Wechsel und Checks
 
-###### Art. 12
+##### Art. 12
 
 Vor dem Inkrafttreten dieses Gesetzes ausgestellte Wechsel und Checks unterstehen in allen Beziehungen dem bisherigen Rechte.
 
-###### G. Gläubigergemeinschaft
+### G. Gläubigergemeinschaft
 
-###### Art. 13
+#### Art. 13
 
 Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar 1918[^art_13-2] betreffend die Gläubigergemeinschaft bei Anleihensobligationen und der ergänzenden Bundesratsbeschlüsse[^art_13-3] angewendet worden sind, gelten diese Vorschriften auch fernerhin.
 
 [^art_13-2]: [AS 34 231, 35 297, 36 623 893]
 [^art_13-3]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
 
-###### H. …
+### H. …
 
-###### Art. 14[^art_14-3]
+#### Art. 14[^art_14-3]
 
 [^art_14-3]: Aufgehoben durch Ziff. I Bst. *c* des Anhangs zum IPRG vom 18. Dez. 1987, mit Wirkung seit 1. Jan. 1989 (AS 1988 1776; BBl 1983 I 263).
 
-###### J. Abänderung des Schuldbetreibungs- und Konkursgesetzes
+### J. Abänderung des Schuldbetreibungs- und Konkursgesetzes
 
-###### Art. 15
+#### Art. 15
 
 …[^art_15-1]
 
 [^art_15-1]: Die Änderungen können unter AS 53 185 konsultiert werden.
 
-###### K. Verhältnis zum Bankengesetz
+### K. Verhältnis zum Bankengesetz
 
-###### I. Allgemeiner Vorbehalt
+#### I. Allgemeiner Vorbehalt
 
-###### Art. 16
+##### Art. 16
 
 Die Vorschriften des Bankengesetzes vom 8. November 1934[^art_16-1] bleiben vorbehalten.
 
 [^art_16-1]: SR 952.0
 
-###### II. Abänderung einzelner <br>Vorschriften
+#### II. Abänderung einzelner <br>Vorschriften
 
-###### Art. 17
+##### Art. 17
 
 …[^art_17-1]
 
 [^art_17-1]: Die Änderungen können unter AS 53 185 konsultiert werden.
 
-###### L. Aufhebung von Bundeszivilrecht
+### L. Aufhebung von Bundeszivilrecht
 
-###### Art. 18
+#### Art. 18
 
 Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zivilrechtlichen Bestimmungen des Bundes, insbesondere die dritte Abteilung des Obligationenrechts, betitelt: «Die Handelsgesellschaften, Wertpapiere und Geschäftsfirmen» (BG vom 14. Juni 1881[^art_18-1] über das Obligationenrecht, Art. 552–715 und 720–880), aufgehoben.
 
 [^art_18-1]: [AS 5 635, 11 490; BS 2 784 Art. 103 Abs. 1. BS 2 3 SchlT Art. 60 Abs. 2]
 
-###### M. Inkrafttreten dieses Gesetzes
+### M. Inkrafttreten dieses Gesetzes
 
-###### Art. 19
+#### Art. 19
 
 <sup>1</sup> Dieses Gesetz tritt mit dem 1. Juli 1937 in Kraft.
 
@@ -16394,23 +16459,23 @@ Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zi
 
 [^art_19-1]: Dieser Abschnitt ist in der Fassung des BG vom 1. April 1949 in Kraft gesetzt worden. Für den Text in der ursprünglichen Fassung siehe AS 53 185.
 
-##### Schlussbestimmungen zum XXVI. Titel[^schlussbestimmungen_zum_xxvi_titel-1]
+## Schlussbestimmungen zum XXVI. Titel[^schlussbestimmungen_zum_xxvi_titel-1]
 
 [^schlussbestimmungen_zum_xxvi_titel-1]: Eingefügt durch Ziff. III des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
-###### A. Schlusstitel des Zivilgesetzbuches
+### A. Schlusstitel des Zivilgesetzbuches
 
-###### Art. 1
+#### Art. 1
 
 Der Schlusstitel des Zivilgesetzbuches[^art_1-6] gilt für dieses Gesetz.
 
 [^art_1-6]: SR 210
 
-###### B. Anpassung an das neue Recht
+### B. Anpassung an das neue Recht
 
-###### I. Im <br>Allgemeinen
+#### I. Im <br>Allgemeinen
 
-###### Art. 2
+##### Art. 2
 
 <sup>1</sup> Aktiengesellschaften und Kommanditaktiengesellschaften, die im Zeitpunkt des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind, jedoch den neuen gesetzlichen Vorschriften nicht entsprechen, müssen innert fünf Jahren ihre Statuten den neuen Bestimmungen anpassen.
 
@@ -16418,9 +16483,9 @@ Der Schlusstitel des Zivilgesetzbuches[^art_1-6] gilt für dieses Gesetz.
 
 <sup>3</sup> Andere statutarische Bestimmungen, die mit dem neuen Recht unvereinbar sind, bleiben bis zur Anpassung, längstens aber noch fünf Jahre, in Kraft.
 
-###### II. Einzelne <br>Bestimmungen
+#### II. Einzelne <br>Bestimmungen
 
-###### 1. Partizipations- und Genussscheine
+##### 1. Partizipations- und Genussscheine
 
 ###### Art. 3
 
@@ -16432,13 +16497,13 @@ Eintragungen in das Handelsregister veranlassen und die Titel, die sich im Umlau
 
 <sup>3</sup> Für andere als in Absatz 1 genannte Titel gelten die neuen Vorschriften über die Genussscheine, auch wenn sie als Partizipationsscheine bezeichnet sind. Innert fünf Jahren müssen sie nach dem neuen Recht bezeichnet werden und dürfen keinen Nennwert mehr angeben. Die Statuten sind entsprechend abzuändern. Vorbehalten bleibt die Umwandlung in Partizipationsscheine.
 
-###### 2. Ablehnung von Namenaktionären
+##### 2. Ablehnung von Namenaktionären
 
 ###### Art. 4
 
 In Ergänzung zu Artikel 685*d* Absatz 1 kann die Gesellschaft, aufgrund statutarischer Bestimmung, Personen als Erwerber börsenkotierter Namenaktien ablehnen, soweit und solange deren Anerkennung die Gesellschaft daran hindern könnte, durch Bundesgesetze geforderte Nachweise über die Zusammensetzung des Kreises der Aktionäre zu erbringen.
 
-###### 3. Stimmrechtsaktien
+##### 3. Stimmrechtsaktien
 
 ###### Art. 5
 
@@ -16446,33 +16511,33 @@ Gesellschaften, die in Anwendung von Artikel 10 der Schluss- und Übergangsbesti
 
 [^art_5-2]: Siehe hiervor.
 
-###### 4. Qualifizierte Mehrheiten
+##### 4. Qualifizierte Mehrheiten
 
 ###### Art. 6
 
 Hat eine Gesellschaft durch blosse Wiedergabe von Bestimmungen des bisherigen Rechts für bestimmte Beschlüsse Vorschriften über qualifizierte Mehrheiten in die Statuten übernommen, so kann binnen eines Jahres seit dem Inkrafttreten dieses Gesetzes mit absoluter Mehrheit aller an einer Generalversammlung vertretenen Aktienstimmen die Anpassung an das neue Recht beschlossen werden.
 
-###### C. Änderung von Bundesgesetzen
+### C. Änderung von Bundesgesetzen
 
-###### Art. 7
+#### Art. 7
 
 …[^art_7-4]
 
 [^art_7-4]: Die Änderungen können unter AS 1992 733 konsultiert werden.
 
-###### D. Referendum
+### D. Referendum
 
-###### Art. 8
+#### Art. 8
 
 Dieses Gesetz untersteht dem fakultativen Referendum.
 
-###### E. Inkrafttreten
+### E. Inkrafttreten
 
-###### Art. 9
+#### Art. 9
 
 Der Bundesrat bestimmt das Inkrafttreten.
 
-##### Schlussbestimmungen zum zweiten Abschnitt <br>des XXXIV. Titels[^schlussbestimmungen_zum_zweiten_abschnit-1]
+## Schlussbestimmungen zum zweiten Abschnitt <br>des XXXIV. Titels[^schlussbestimmungen_zum_zweiten_abschnit-1]
 
 [^schlussbestimmungen_zum_zweiten_abschnit-1]: Eingefügt durch Ziff. II des BG vom 1. April 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 791; BBl 1947 III 869).
 

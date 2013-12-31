@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20130528/fr"
-version_date: "2013-05-28"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20140101/fr"
+version_date: "2014-01-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 28 mai 2013)
+du 30 mars 1911 (Etat le 1er janvier 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -696,7 +696,7 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 <sup>2</sup> Sont réservés les règlements de police concernant la protection des personnes et des propriétés.
 
-###### F. Responsabilité en matière de clé de signature
+##### F. Responsabilité en matière de clé de signature
 
 ###### Art. 59*a*[^art_59a-1]
 
@@ -4618,6 +4618,14 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 [^art_333a-1]: Introduit par le ch. I de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994 (RO 1994 804; FF 1993 I 757).
 
+###### 3. Transfert d’entreprise <br>pour cause d’insolvabilité
+
+###### Art. 333*b*[^art_333b-1]
+
+Lorsque l’entreprise ou une partie de celle-ci est transférée à un tiers durant un sursis concordataire dans le cadre d’une faillite ou dans celui d’un concordat par abandon d’actifs, les rapports de travail passent à l’acquéreur avec tous les droits et les obligations qui en découlent pour autant que ce transfert ait été convenu avec l’acquéreur et que le travailleur ne s’y oppose pas. Pour le reste, les art. 333, à l’exception de l’al. 3, et 333*a* sont applicables par analogie.
+
+[^art_333b-1]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+
 ##### G. Fin des <br>rapports de travail
 
 ###### I. Contrat de <br>durée déterminée
@@ -4698,9 +4706,10 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 
 <sup>1</sup> Les dispositions relatives au licenciement collectif s’appliquent également aux contrats de durée déterminée, lorsque les rapports de travail prennent fin avant l’expiration de la durée convenue.
 
-<sup>2</sup> Elles ne s’appliquent pas en cas de cessation d’activité de l’entreprise intervenue sur ordre du juge.
+<sup>2</sup> Elles ne s’appliquent pas en cas de cessation d’activité de l’entreprise intervenue sur ordre du juge ni en cas de licenciement collectif par suite de faillite ni en cas de concordat par abandon d’actifs.[^art_335e-2]
 
 [^art_335e-1]: Introduit par le ch. I de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994 (RO 1994 804; FF 1993 I 757).
+[^art_335e-2]: Nouvelle teneur selon l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 
 ###### 3. Consultation de la représentation des <br>travailleurs
 
@@ -4734,6 +4743,57 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 <sup>4</sup> Si le contrat de travail est résilié dans le cadre d’un licenciement collectif, les rapports de travail prennent fin 30 jours après la notification du projet de licenciement collectif à l’office cantonal du travail, à moins que, selon les dispositions contractuelles ou légales, le congé ne produise effet à un terme ultérieur.
 
 [^art_335g-1]: Introduit par le ch. I de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994 (RO 1994 804; FF 1993 I 757).
+
+###### 5. Plan social
+
+###### a. Définition et principes
+
+###### Art. 335*h*[^art_335h-1]
+
+<sup>1</sup> Le plan social est une convention par laquelle l’employeur et les travailleurs fixent les moyens d’éviter les licenciements, d’en limiter le nombre ou d’en atténuer les conséquences.
+
+<sup>2</sup> Il ne doit pas mettre en danger l’existence de l’entreprise.
+
+[^art_335h-1]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+
+###### b. Obligation <br>de négocier
+
+###### Art. 335*i*[^art_335i-1]
+
+<sup>1</sup> L’employeur est tenu de mener des négociations avec les travailleurs en vue d’établir un plan social lorsqu’il remplit les critères suivants:
+
+- a. il emploie habituellement au moins 250 travailleurs;
+- b. il entend résilier le contrat d’au moins 30 travailleurs dans un délai de 30 jours pour des motifs de gestion non inhérents à leur personne.
+
+<sup>2</sup> Les licenciements qui sont étalés dans le temps mais dictés par les mêmes motifs sont additionnés.
+
+<sup>3</sup> L’employeur négocie:
+
+- a. avec les associations de travailleurs liées par une convention collective de travail s’il est partie à cette convention;
+- b. avec la représentation des travailleurs;
+- c. directement avec les travailleurs, à défaut de représentation des travailleurs.
+
+<sup>4</sup> Les associations de travailleurs, les représentants des travailleurs ou les travailleurs peuvent se faire assister par des experts lors des négociations. Les experts sont tenus de garder le secret envers les personnes étrangères à l’entreprise.
+
+[^art_335i-1]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+
+###### c. Plan social établi par sentence arbitrale
+
+###### Art. 335*j*[^art_335j-1]
+
+<sup>1</sup> Si les parties ne parviennent pas à s’accorder sur un plan social, il y a lieu de saisir un tribunal arbitral.
+
+<sup>2</sup> Le tribunal arbitral arrête un plan social obligatoire.
+
+[^art_335j-1]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+
+###### d. Licenciement collectif pendant une procédure de faillite ou de concordat
+
+###### Art. 335*k*[^art_335k-1]
+
+Les dispositions relatives au plan social (art. 335*h* à 335*j*) ne s’appliquent pas en cas de licenciement collectif effectué pendant une procédure de faillite ou une procédure concordataire qui aboutit à la conclusion d’un concordat.
+
+[^art_335k-1]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 
 ###### III. Protection contre les congés
 
@@ -5499,41 +5559,43 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 
 <sup>1</sup> Il ne peut être dérogé aux dispositions ci-après par accord, contrat-type de travail ou convention collective, ni au détriment de l’employeur ni au détriment du travailleur:
 
-| art. 321*c,* | al. 1 (heures de travail supplémentaire); |
+| art. 321*c*, | al. 1 (heures de travail supplémentaire); |
 |---|---|
 | art. 323, | al. 4 (avances); |
-| art. 323*b,* | al. 2 (compensation avec des créances contre l’autre partie); |
+| art. 323*b*, | al. 2 (compensation avec des créances contre l’autre partie); |
 | art. 325, | al. 2 (cession et mise en gage de créances de salaire); |
 | art. 326, | al. 2 (fourniture de travail); |
-| art. 329*d,* | al. 2 et 3 (salaire afférent aux vacances); |
+| art. 329*d*, | al. 2 et 3 (salaire afférent aux vacances); |
 | art. 331, | al. 1 et 2 (prestations pour la prévoyance en faveur du <br>personnel); |
-| art. 331*b* | (cession et mise en gage de créances en prestations de prévoyance);[^art_361-1] |
+| art. 331*b*, | (cession et mise en gage de créances en prestations de prévoyance);[^art_361-1] |
 | …[^art_361-2] |  |
 | art. 334, | al. 3 (résiliation en cas de contrat de longue durée); |
-| art. 335 | (résiliation du contrat); |
+| art. 335, | (résiliation du contrat); |
+| art. 335*k*, | (plan social, licenciement collectif pendant une procédure de faillite ou de concordat);[^art_361-3] |
 | art. 336, | al. 1 (résiliation abusive); |
-| art. 336*a* | (indemnité en cas de résiliation abusive); |
-| art. 336*b* | (indemnité, procédure); |
-| art. 336*d* | (résiliation en temps inopportun par le travailleur); |
+| art. 336*a*, | (indemnité en cas de résiliation abusive); |
+| art. 336*b*, | (indemnité, procédure); |
+| art. 336*d*, | (résiliation en temps inopportun par le travailleur); |
 | art. 337, | al. 1 et 2 (résiliation immédiate pour justes motifs); |
-| art. 337*b,* | al. 1 (conséquences de la résiliation justifiée); |
-| art. 337*d* | (conséquences de la non-entrée en service ou de l’abandon injustifié de l’emploi); |
+| art. 337*b*, | al. 1 (conséquences de la résiliation justifiée); |
+| art. 337*d*, | (conséquences de la non-entrée en service ou de l’abandon injustifié de l’emploi); |
 | art. 339, | al. 1 (exigibilité des créances); |
-| art. 339*a* | (restitution); |
-| art. 340*b,* | al. 1 et 2 (conséquences des contraventions à la prohibition de faire concurrence); |
+| art. 339*a*, | (restitution); |
+| art. 340*b*, | al. 1 et 2 (conséquences des contraventions à la prohibition de faire concurrence); |
 | art. 342, | al. 2 (effets de droit civil du droit public); |
-| …[^art_361-3] |  |
-| art. 346 | (résiliation anticipée du contrat d’apprentis sage); |
-| art. 349*c,* | al. 3 (empêchement de voyager); |
-| art. 350 | (cas spécial de résiliation); |
-| art. 350*a,* | al. 2 (restitution).[^art_361-4] |
+| …[^art_361-4] |  |
+| art. 346, | (résiliation anticipée du contrat d’apprentis sage); |
+| art. 349*c*, | al. 3 (empêchement de voyager); |
+| art. 350, | (cas spécial de résiliation); |
+| art. 350*a*, | al. 2 (restitution).[^art_361-5] |
 
 <sup>2</sup> Les accords et les dispositions de contrats-types de travail et de conventions collectives qui dérogent aux dispositions susdites au détriment de l’employeur ou du travailleur, sont nuls.
 
 [^art_361-1]: Introduit par le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
 [^art_361-2]: Abrogé par le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, avec effet au 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
-[^art_361-3]: Abrogé par le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
-[^art_361-4]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472; FF 1984 II 574).
+[^art_361-3]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^art_361-4]: Abrogé par le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_361-5]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472; FF 1984 II 574).
 
 ##### B. Dispositions auxquelles <br>il ne peut pas être dérogé <br>au détriment du travailleur
 
@@ -5541,60 +5603,62 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 
 <sup>1</sup> Il ne peut pas être dérogé aux dispositions ci-après par accord, contrat-type de travail ou convention collective, au détriment de la travailleuse ou du travailleur:[^art_362-1]
 
-| art. 321*e* | (responsabilité du travailleur); |
+| art. 321*e*, | (responsabilité du travailleur); |
 |---|---|
-| art. 322*a,* | al. 2 et 3 (participation au résultat de l’exploitation); |
-| art. 322*b,* | al. 1 et 2 (naissance du droit à la provision); |
-| art. 322*c* | (décompte de la provision); |
-| art. 323*b,* | al. 1, 2e phrase (décompte de salaire); |
-| art. 324 | (salaire en cas de demeure de l’employeur); |
-| art. 324*a,* | al. 1 et 3 (salaire en cas d’empêchement du travailleur); |
-| art. 324*b* | (salaire en cas d’assurance obligatoire); |
-| art. 326 | al. 1, 3 et 4 (travail aux pièces ou à la tâche); |
-| art. 326*a* | (salaire pour travail aux pièces ou à la tâche); |
-| art. 327*a,* | al. 1 (remboursement des frais en général); |
-| art. 327*b,* | al. 1 (remboursement des frais en cas d’utilisation d’un véhicule à moteur); |
-| art. 327*c,* | al. 2 (avances pour les frais); |
-| art. 328 | (protection de la personne du travailleur en général); |
-| art. 328*a* | (protection de la personne du travailleur en cas de <br>communauté domestique); |
-| art. 328*b* | (Protection de la personnalité lors du traitement de <br>données personnelles);[^art_362-2] |
+| art. 322*a*, | al. 2 et 3 (participation au résultat de l’exploitation); |
+| art. 322*b*, | al. 1 et 2 (naissance du droit à la provision); |
+| art. 322*c*, | (décompte de la provision); |
+| art. 323*b*, | al. 1, 2e phrase (décompte de salaire); |
+| art. 324, | (salaire en cas de demeure de l’employeur); |
+| art. 324*a*, | al. 1 et 3 (salaire en cas d’empêchement du travailleur); |
+| art. 324*b*, | (salaire en cas d’assurance obligatoire); |
+| art. 326, | al. 1, 3 et 4 (travail aux pièces ou à la tâche); |
+| art. 326*a*, | (salaire pour travail aux pièces ou à la tâche); |
+| art. 327*a*, | al. 1 (remboursement des frais en général); |
+| art. 327*b*, | al. 1 (remboursement des frais en cas d’utilisation d’un véhicule à moteur); |
+| art. 327*c*, | al. 2 (avances pour les frais); |
+| art. 328, | (protection de la personne du travailleur en général); |
+| art. 328*a*, | (protection de la personne du travailleur en cas de <br>communauté domestique); |
+| art. 328*b*, | (Protection de la personnalité lors du traitement de <br>données personnelles);[^art_362-2] |
 | art. 329, | al. 1, 2 et 3 (congé); |
-| art. 329*a,* | al. 1 et 3 (durée des vacances); |
-| art. 329*b,* | al. 2 et 3 (réduction de la durée des vacances); |
-| art. 329*c* | (continuité et date des vacances); |
-| art. 329*d,* | al. 1 (salaire afférent aux vacances); |
-| art. 329*e,* | al. 1 et 3 (congé-jeunesse);[^art_362-3] |
-| art. 329*f* | (congé de maternité);[^art_362-4] |
+| art. 329*a*, | al. 1 et 3 (durée des vacances); |
+| art. 329*b*, | al. 2 et 3 (réduction de la durée des vacances); |
+| art. 329*c*, | (continuité et date des vacances); |
+| art. 329*d*, | al. 1 (salaire afférent aux vacances); |
+| art. 329*e*, | al. 1 et 3 (congé-jeunesse);[^art_362-3] |
+| art. 329*f*, | (congé de maternité);[^art_362-4] |
 | art. 330, | al. 1, 3 et 4 (sûreté); |
-| art. 330*a* | (certificat); |
+| art. 330*a*, | (certificat); |
 | art. 331, | al. 3 et 4 (contributions et renseignements en matière de prévoyance en faveur du personnel); |
-| art. 331*a* | (début et fin de la prévoyance);[^art_362-5] |
+| art. 331*a*, | (début et fin de la prévoyance);[^art_362-5] |
 | …[^art_362-6] |  |
 | art. 332, | al. 4 (rétribution en cas d’invention); |
 | art. 333, | al. 3 (responsabilité en cas de transfert des rapports de travail); |
+| art. 335*i*, | (obligation de négocier);[^art_362-7] |
+| art. 335*j*, | (plan social établi par sentence arbitrale);[^art_362-8] |
 | art. 336, | al. 2 (résiliation abusive de la part de l’employeur); |
-| art. 336*c* | (résiliation en temps inopportun par l’employeur); |
-| art. 337*a* | (résiliation immédiate pour cause d’insolvabilité de <br>l’employeur); |
+| art. 336*c*, | (résiliation en temps inopportun par l’employeur); |
+| art. 337*a,* | (résiliation immédiate pour cause d’insolvabilité de <br>l’employeur); |
 | art. 337*c*, | al. 1 (conséquences de la résiliation injustifiée); |
-| art. 338 | (décès du travailleur); |
-| art. 338*a* | (décès de l’employeur); |
-| art. 339*b* | (conditions pour l’indemnité de départ); |
-| art. 339*d* | (prestations de remplacement); |
+| art. 338, | (décès du travailleur); |
+| art. 338*a*, | (décès de l’employeur); |
+| art. 339*b*, | (conditions pour l’indemnité de départ); |
+| art. 339*d*, | (prestations de remplacement); |
 | art. 340, | al. 1 (conditions de la prohibition de faire concurrence); |
 | art. 340*a*, | al. 1 (limitations de la prohibition de faire concurrence); |
-| art. 340*c* | (fin de la prohibition de faire concurrence); |
+| art. 340*c*, | (fin de la prohibition de faire concurrence); |
 | art. 341, | al. 1 (impossibilité de renoncer); |
-| art. 345*a* | (obligations du maître d’apprentissage[^art_362-7]); |
-| art. 346*a* | (certificat d’apprentissage); |
+| art. 345*a*, | (obligations du maître d’apprentissage[^art_362-9]); |
+| art. 346*a,* | (certificat d’apprentissage); |
 | art. 349*a*, | al. 1 (salaire du voyageur de commerce); |
 | art. 349*b*, | al. 3 (paiement de la provision); |
 | art. 349*c*, | al. 1 (salaire en cas d’empêchement de voyager); |
 | art. 349*e*, | al. 1 (droit de rétention du voyageur de commerce); |
 | art. 350*a*, | al. 1 (provision à la fin des rapports de travail); |
 | art. 352*a*, | al. 3 (responsabilité du travailleur à domicile); |
-| art. 353 | (acceptation du produit du travail); |
-| art. 353*a* | (paiement du salaire); |
-| art. 353*b*, | al. 1 (paiement du salaire en cas d’empêchement de <br>travailler).[^art_362-8] |
+| art. 353, | (acceptation du produit du travail); |
+| art. 353*a*, | (paiement du salaire); |
+| art. 353*b*, | al. 1 (paiement du salaire en cas d’empêchement de <br>travailler).[^art_362-10] |
 
 <sup>2</sup> Les accords et les dispositions de contrats-types de travail et de conventions collectives qui dérogent aux dispositions susdites au détriment du travailleur, sont nuls.
 
@@ -5604,8 +5668,10 @@ Les cantons qui édictent un contrat-type de travail en application de l’art. 
 [^art_362-4]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 [^art_362-5]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
 [^art_362-6]: Abrogé par le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, avec effet au 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
-[^art_362-7]: Actuellement: de l’employeur.
-[^art_362-8]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472; FF 1984 II 574).
+[^art_362-7]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^art_362-8]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^art_362-9]: Actuellement: de l’employeur.
+[^art_362-10]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472; FF 1984 II 574).
 
 ### Titre onzième: Du contrat d’entreprise
 
@@ -9389,9 +9455,10 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 <sup>1</sup> En cas de faillite de la société, les membres du conseil d’administration doivent restituer les tantièmes qu’ils ont reçus au cours des trois ans précédant l’ouverture de la faillite, à moins qu’ils ne prouvent que les conditions posées par la loi et les statuts pour la distribution de tantièmes étaient remplies et en particulier que cette distribution était fondée sur un bilan établi avec prudence.
 
-<sup>2</sup> La période séparant l’ajournement et l’ouverture de la faillite n’est pas prise en considération dans le calcul du délai.
+<sup>2</sup> …[^art_679-2]
 
 [^art_679-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_679-2]: Abrogé par l’annexe à la LF du 21 juin 2013, avec effet au 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 
 ##### F. Versements des actionnaires
 
