@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20130303/fr"
-version_date: "2013-03-03"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20140209/fr"
+version_date: "2014-02-09"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 3 mars 2013))
+du 18 avril 1999 (Etat le 9 février 2014))
 
 ## Préambule
 
@@ -1322,7 +1322,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 #### Section 9 Séjour et établissement des étrangers
 
-##### Art. 121[^art_121-1]*
+##### Art. 121 Législation dans le domaine des étrangers et de l’asile[^art_121l-1]*[^art_121l-2]
 
 <sup>1</sup> La législation sur l’entrée en Suisse, la sortie, le séjour et l’établissement des étrangers et sur l’octroi de l’asile relève de la compétence de la Confédération.
 
@@ -1331,19 +1331,35 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 <sup>3</sup> Ils sont privés de leur titre de séjour, indépendamment de leur statut, et de tous leurs droits à séjourner en Suisse:
 
 - a. s’ils ont été condamnés par un jugement entré en force pour meurtre, viol, ou tout autre délit sexuel grave, pour un acte de violence d’une autre nature tel que le brigandage, la traite d’êtres humains, le trafic de drogue ou l’effraction; ou
-- b. s’ils ont perçu abusivement des prestations des assurances sociales ou de l’aide sociale.[^art_121-2]
+- b. s’ils ont perçu abusivement des prestations des assurances sociales ou de l’aide sociale.[^art_121l-3]
 
-<sup>4</sup> Le législateur précise les faits constitutifs des infractions visées à l’al. 3. Il peut les compléter par d’autres faits constitutifs.[^art_121-3]
+<sup>4</sup> Le législateur précise les faits constitutifs des infractions visées à l’al. 3. Il peut les compléter par d’autres faits constitutifs.[^art_121l-4]
 
-<sup>5</sup> Les étrangers qui, en vertu des al. 3 et 4, sont privés de leur titre de séjour et de tous leurs droits à séjourner en Suisse doivent être expulsés du pays par les autorités compétentes et frappés d’une interdiction d’entrer sur le territoire allant de 5 à 15 ans. En cas de récidive, l’interdiction d’entrer sur le territoire sera fixée à <br>20 ans.[^art_121-4]
+<sup>5</sup> Les étrangers qui, en vertu des al. 3 et 4, sont privés de leur titre de séjour et de tous leurs droits à séjourner en Suisse doivent être expulsés du pays par les autorités compétentes et frappés d’une interdiction d’entrer sur le territoire allant de 5 à 15 ans. En cas de récidive, l’interdiction d’entrer sur le territoire sera fixée à <br>20 ans.[^art_121l-5]
 
-<sup>6</sup> Les étrangers qui contreviennent à l’interdiction d’entrer sur le territoire ou qui y entrent illégalement de quelque manière que ce soit sont punissables. Le législateur édicte les dispositions correspondantes.[^art_121-5]
+<sup>6</sup> Les étrangers qui contreviennent à l’interdiction d’entrer sur le territoire ou qui y entrent illégalement de quelque manière que ce soit sont punissables. Le législateur édicte les dispositions correspondantes.[^art_121l-6]
 
-[^art_121-1]: * avec disposition transitoire
-[^art_121-2]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
-[^art_121-3]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
-[^art_121-4]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
-[^art_121-5]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
+[^art_121l-1]: * avec disposition transitoire
+[^art_121l-2]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 9 fév. 2014 (AF du 27 sept. 2013, ACF du 13 mai 2014; RO 2014 1391; FF 2011 5845, 2012 3611, 2013 279 6575, 2014 3957).
+[^art_121l-3]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
+[^art_121l-4]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
+[^art_121l-5]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
+[^art_121l-6]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
+
+##### Art. 121*a*[^art_121a-1] Gestion de l’immigration[^art_121a-2]*
+
+<sup>1</sup> La Suisse gère de manière autonome l’immigration des étrangers.
+
+<sup>2</sup> Le nombre des autorisations délivrées pour le séjour des étrangers en Suisse est limité par des plafonds et des contingents annuels. Les plafonds valent pour toutes les autorisations délivrées en vertu du droit des étrangers, domaine de l’asile inclus. Le droit au séjour durable, au regroupement familial et aux prestations sociales peut être limité.
+
+<sup>3</sup> Les plafonds et les contingents annuels pour les étrangers exerçant une activité lucrative doivent être fixés en fonction des intérêts économiques globaux de la Suisse et dans le respect du principe de la préférence nationale; ils doivent inclure les frontaliers. Les critères déterminants pour l’octroi d’autorisations de séjour sont en particulier la demande d’un employeur, la capacité d’intégration et une source de revenus suffisante et autonome.
+
+<sup>4</sup> Aucun traité international contraire au présent article ne sera conclu.
+
+<sup>5</sup> La loi règle les modalités.
+
+[^art_121a-1]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 9 fév. 2014 (AF du 27 sept. 2013, ACF du 13 mai 2014; RO 2014 1391; FF 2011 5845, 2012 3611, 2013 279 6575, 2014 3957).
+[^art_121a-2]: * avec disposition transitoire
 
 #### Section 10 Droit civil, droit pénal, métrologie
 
@@ -2247,7 +2263,13 @@ Dans les cinq années qui suivent l’acceptation par le peuple et par les canto
 
 D’ici à l’entrée en vigueur des dispositions légales, le Conseil fédéral édictera, dans un délai d’une année après l’acceptation de l’art. 95, al. 3, par le peuple et les cantons, les dispositions d’exécution nécessaires.
 
-Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-17]
+11.[^art_197dispositions-17] Disposition transitoire ad art. 121a (Gestion de l’immigration)
+
+<sup>1</sup> Les traités internationaux contraires à l’art. 121*a* doivent être renégociés et adaptés dans un délai de trois ans à compter de l’acceptation dudit article par le peuple et les cantons.
+
+<sup>2</sup> Si les lois d’application afférentes ne sont pas entrées en vigueur dans les trois ans à compter de l’acceptation de l’art. 121*a* par le peuple et les cantons, le Conseil fédéral édicte provisoirement les dispositions d’application nécessaires par voie d’ordonnance.
+
+Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-18]
 
 [^art_197dispositions-1]: Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002; RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_197dispositions-2]: RS 0.120
@@ -2265,7 +2287,8 @@ Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-17]
 [^art_197dispositions-14]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
 [^art_197dispositions-15]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012 (AF du 17 juin 2011, ACF du 20 juin 2012 – RO 2012 3627; FF 2008 1003 7891, 2011 4473, 2012 6149).
 [^art_197dispositions-16]: Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 3 mars 2013 (ACF du 15 nov. 2012 et du 30 avril 2013 – RO 2013 1303; FF 2006 8319, 2008 2325, 2009 265, 2012 8503, 2013 2759).
-[^art_197dispositions-17]: AF du 28 sept. 1999 (RO 1999 2555; FF 1999 7145)
+[^art_197dispositions-17]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 9 fév. 2014 (AF du 27 sept. 2013, ACF du 13 mai 2014; RO 2014 1391; FF 2011 5845, 2012 3611, 2013 279 6575, 2014 3957).
+[^art_197dispositions-18]: AF du 28 sept. 1999 (RO 1999 2555; FF 1999 7145)
 
 ## Dispositions finales de l’arrêté fédéral du 18 décembre 1998
 
@@ -2454,7 +2477,7 @@ Arrêté fédéral
 
 Art 69
 
-Asile 121
+Asile 121, 121*a*
 
 Assemblée fédérale
 
@@ -3257,11 +3280,11 @@ Etat-major du Conseil fédéral 179
 
 Etats (cantons) 136–142, 195
 
-Etranger 54–56, 166, 184
+Etranger 54 à 56, 166, 184
 
 Etrangères, affaires 54
 
-Etrangers 121
+Etrangers 121, 121*a*
 
 Etre humain
 
@@ -3477,6 +3500,8 @@ Huiles minérales
 - – utilisation du produit de l’impôt 196 ch. 3
 
 I
+
+Immogration 121*a*, 197 ch. 11
 
 Immunité 162
 
@@ -4459,7 +4484,7 @@ Sécurité
 - – sociale 41, 110–117
 - – technique dans le trafic aérien 86
 
-Séjour 121
+Séjour 121, 121*a*
 
 Sentiers pédestres 88
 

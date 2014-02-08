@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20130303/de"
-version_date: "2013-03-03"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20140209/de"
+version_date: "2014-02-09"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 3. März 2013)
+vom 18. April 1999 (Stand am 9. Februar 2014)
 
 ## Präambel
 
@@ -1324,7 +1324,7 @@ Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtig
 
 #### 9. Abschnitt: <br>Aufenthalt und Niederlassung von Ausländerinnen und Ausländern
 
-##### Art. 121[^art_121-1]*
+##### Art. 121 Gesetzgebung im Ausländer- und Asylbereich[^art_121gesetzgebung-1]*[^art_121gesetzgebung-2]
 
 <sup>1</sup> Die Gesetzgebung über die Ein- und Ausreise, den Aufenthalt und die Niederlassung von Ausländerinnen und Ausländern sowie über die Gewährung von Asyl ist Sache des Bundes.
 
@@ -1333,19 +1333,35 @@ Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtig
 <sup>3</sup> Sie verlieren unabhängig von ihrem ausländerrechtlichen Status ihr Aufenthaltsrecht sowie alle Rechtsansprüche auf Aufenthalt in der Schweiz, wenn sie:
 
 - a. wegen eines vorsätzlichen Tötungsdelikts, wegen einer Vergewaltigung oder eines anderen schweren Sexualdelikts, wegen eines anderen Gewaltdelikts wie Raub, wegen Menschenhandels, Drogenhandels oder eines Einbruchsdelikts rechtskräftig verurteilt worden sind; oder
-- b. missbräuchlich Leistungen der Sozialversicherungen oder der Sozialhilfe bezogen haben.[^art_121-2]
+- b. missbräuchlich Leistungen der Sozialversicherungen oder der Sozialhilfe bezogen haben.[^art_121gesetzgebung-3]
 
-<sup>4</sup> Der Gesetzgeber umschreibt die Tatbestände nach Absatz 3 näher. Er kann sie um weitere Tatbestände ergänzen.[^art_121-3]
+<sup>4</sup> Der Gesetzgeber umschreibt die Tatbestände nach Absatz 3 näher. Er kann sie um weitere Tatbestände ergänzen.[^art_121gesetzgebung-4]
 
-<sup>5</sup> Ausländerinnen und Ausländer, die nach den Absätzen 3 und 4 ihr Aufenthaltsrecht sowie alle Rechtsansprüche auf Aufenthalt in der Schweiz verlieren, sind von der zuständigen Behörde aus der Schweiz auszuweisen und mit einem Einreiseverbot von 5–15 Jahren zu belegen. Im Wiederholungsfall ist das Einreiseverbot auf 20 Jahre anzusetzen.[^art_121-4]
+<sup>5</sup> Ausländerinnen und Ausländer, die nach den Absätzen 3 und 4 ihr Aufenthaltsrecht sowie alle Rechtsansprüche auf Aufenthalt in der Schweiz verlieren, sind von der zuständigen Behörde aus der Schweiz auszuweisen und mit einem Einreiseverbot von 5–15 Jahren zu belegen. Im Wiederholungsfall ist das Einreiseverbot auf 20 Jahre anzusetzen.[^art_121gesetzgebung-5]
 
-<sup>6</sup> Wer das Einreiseverbot missachtet oder sonstwie illegal in die Schweiz einreist, macht sich strafbar. Der Gesetzgeber erlässt die entsprechenden Bestimmungen.[^art_121-5]
+<sup>6</sup> Wer das Einreiseverbot missachtet oder sonstwie illegal in die Schweiz einreist, macht sich strafbar. Der Gesetzgeber erlässt die entsprechenden Bestimmungen.[^art_121gesetzgebung-6]
 
-[^art_121-1]: * Mit Übergangsbestimmung.
-[^art_121-2]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^art_121-3]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^art_121-4]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^art_121-5]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^art_121gesetzgebung-1]: * Mit Übergangsbestimmung.
+[^art_121gesetzgebung-2]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
+[^art_121gesetzgebung-3]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^art_121gesetzgebung-4]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^art_121gesetzgebung-5]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^art_121gesetzgebung-6]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+
+##### Art. 121*a*[^art_121asteuerung-1] Steuerung der Zuwanderung[^art_121asteuerung-2]*
+
+<sup>1</sup> Die Schweiz steuert die Zuwanderung von Ausländerinnen und Ausländern eigenständig.
+
+<sup>2</sup> Die Zahl der Bewilligungen für den Aufenthalt von Ausländerinnen und Ausländern in der Schweiz wird durch jährliche Höchstzahlen und Kontingente begrenzt. Die Höchstzahlen gelten für sämtliche Bewilligungen des Ausländerrechts unter Einbezug des Asylwesens. Der Anspruch auf dauerhaften Aufenthalt, auf Familiennachzug und auf Sozialleistungen kann beschränkt werden.
+
+<sup>3</sup> Die jährlichen Höchstzahlen und Kontingente für erwerbstätige Ausländerinnen und Ausländer sind auf die gesamtwirtschaftlichen Interessen der Schweiz unter Berücksichtigung eines Vorranges für Schweizerinnen und Schweizer auszurichten; die Grenzgängerinnen und Grenzgänger sind einzubeziehen. Massgebende Kriterien für die Erteilung von Aufenthaltsbewilligungen sind insbesondere das Gesuch eines Arbeitgebers, die Integrationsfähigkeit und eine ausreichende, eigenständige Existenzgrundlage.
+
+<sup>4</sup> Es dürfen keine völkerrechtlichen Verträge abgeschlossen werden, die gegen diesen Artikel verstossen.
+
+<sup>5</sup> Das Gesetz regelt die Einzelheiten.
+
+[^art_121asteuerung-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
+[^art_121asteuerung-2]: * Mit Übergangsbestimmung.
 
 #### 10. Abschnitt: Zivilrecht, Strafrecht, Messwesen
 
@@ -1426,7 +1442,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 - a. von höchstens 11,5 Prozent auf dem Einkommen der natürlichen Personen;
 - b. [^art_128direkte-2] von höchstens 8,5 Prozent auf dem Reinertrag der juristischen Personen;
-- c. …[^art_128direkte-3]
+- c. [^art_128direkte-3] …
 
 <sup>2</sup> Der Bund nimmt bei der Festsetzung der Tarife auf die Belastung durch die direkten Steuern der Kantone und Gemeinden Rücksicht.
 
@@ -1574,7 +1590,7 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 <sup>2</sup> Dem Volk werden zur Abstimmung unterbreitet:
 
 - a. die Volksinitiativen auf Totalrevision der Bundesverfassung;
-- abis. …[^art_140obligatorisches-1]
+- abis. [^art_140obligatorisches-1] …
 - b. [^art_140obligatorisches-2] die Volksinitiativen auf Teilrevision der Bundesverfassung in der Form der allgemeinen Anregung, die von der Bundesversammlung abgelehnt worden sind;
 - c. die Frage, ob eine Totalrevision der Bundesverfassung durchzuführen ist, bei Uneinigkeit der beiden Räte.
 
@@ -2145,7 +2161,7 @@ Bis zum Erlass einer Bundesgesetzgebung sind die Kantone zur gegenseitigen Anerk
 
 Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfassung bestehende Regelungen beibehalten, welche zur Sicherung der Existenz bedeutender Teile eines bestimmten Zweigs des Gastgewerbes die Eröffnung von Betrieben vom Bedürfnis abhängig machen.
 
-8\. …[^art_196-5]
+8[^art_196-5] …
 
 9\. Übergangsbestimmung zu Art. 110 Abs. 3 (Bundesfeiertag)
 
@@ -2153,13 +2169,13 @@ Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfass
 
 <sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964[^art_196-6] nicht angerechnet.
 
-10\. …[^art_196-7]
+10.[^art_196-7] …
 
 11\. Übergangsbestimmung zu Art. 113 (Berufliche Vorsorge)
 
 Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die volle Beitragszeit verfügen, sollen je nach Höhe ihres Einkommens innert 10 bis 20 Jahren nach Inkrafttreten des Gesetzes den gesetzlich vorgeschriebenen Mindestschutz erhalten.
 
-12\. …[^art_196-8]
+12.[^art_196-8] …
 
 13.[^art_196-9] Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
 
@@ -2181,7 +2197,7 @@ Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2020 befristet.
 
 Die Biersteuer wird bis zum Erlass eines Bundesgesetzes[^art_196-17] nach dem bisherigen Recht erhoben.
 
-16\. …[^art_196-18]
+16.[^art_196-18] …
 
 [^art_196-1]: Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
 [^art_196-2]: SR 741.01
@@ -2247,7 +2263,13 @@ Der Gesetzgeber hat innert fünf Jahren seit Annahme von Artikel 121 Absätze 3�
 
 Bis zum Inkrafttreten der gesetzlichen Bestimmungen erlässt der Bundesrat innerhalb eines Jahres nach Annahme von Artikel 95 Absatz 3 durch Volk und Stände die erforderlichen Ausführungsbestimmungen.
 
-Datum des Inkrafttretens: 1. Januar 2000[^art_197-17]
+11.[^art_197-17] Übergangsbestimmung zu Art. 121a (Steuerung der Zuwanderung)
+
+<sup>1</sup> Völkerrechtliche Verträge, die Artikel 121*a* widersprechen, sind innerhalb von drei Jahren nach dessen Annahme durch Volk und Stände neu zu verhandeln und anzupassen.
+
+<sup>2</sup> Ist die Ausführungsgesetzgebung zu Artikel 121*a* drei Jahre nach dessen Annahme durch Volk und Stände noch nicht in Kraft getreten, so erlässt der Bundesrat auf diesen Zeitpunkt hin die Ausführungsbestimmungen vorübergehend auf dem Verordnungsweg.
+
+Datum des Inkrafttretens: 1. Januar 2000[^art_197-18]
 
 [^art_197-1]: Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
 [^art_197-2]: SR 0.120
@@ -2265,7 +2287,8 @@ Datum des Inkrafttretens: 1. Januar 2000[^art_197-17]
 [^art_197-14]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
 [^art_197-15]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
 [^art_197-16]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 - AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
-[^art_197-17]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
+[^art_197-17]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
+[^art_197-18]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
 
 #### Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 
@@ -2309,7 +2332,12 @@ IV
 
 2 Die Bundesversammlung bestimmt das Inkrafttreten.
 
-Sachverzeichnis
+[^schlussbestimmungen_des_bundesbeschlusse-1]: [BS 1 3; AS 1949 1511, 1951 606, 1957 1027, 1958 362 768 770, 1959 224 912, 1961 476, 1962 749 1637 1804, 1964 97, 1966 1672, 1969 1249, 1970 1649, 1971 325 905 907, 1972 1481 1484, 1973 429 1051 1455, 1974 721, 1975 1205, 1976 713 715 2003, 1977 807 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150, 151 658 659 1025 1026 1648, 1987 282 1125, 1988 352, 1991 246 247 1122, 1992 1578 1579, 1993 3040 3041, 1994 258 263 265 267 1096 1097 1099 1101, 1995 1455, 1996 1490 1491 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+[^schlussbestimmungen_des_bundesbeschlusse-2]: Art. 105
+[^schlussbestimmungen_des_bundesbeschlusse-3]: Art. 86 Abs. 2
+[^schlussbestimmungen_des_bundesbeschlusse-4]: Siehe heute: Art. 139*b*
+
+## Sachverzeichnis
 
 Die arabischen Zahlen beziehen sich auf die Artikelnummern, römische Ziffern auf die Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998.
 
@@ -2454,9 +2482,9 @@ Arten, bedrohte 78
 
 Artenvielfalt 79
 
-Asyl 121
+Asyl 121, 121*a*
 
-Aufenthalt 121
+Aufenthalt 121, 121*a*
 
 Aufgaben
 
@@ -2509,7 +2537,7 @@ Auskunftsrechte der Kommissionen 153
 
 Ausland 54–56, 166, 184
 
-Ausländer, Ausländerin 121
+Ausländer, Ausländerin 121, 121*a*
 
 Auslandschweizer, Auslandschweizerinnen 40
 
@@ -4807,9 +4835,9 @@ Zivilprozessrecht 122
 
 Zivilrecht 122
 
-<br>Zivilschutz 61
+Zivilschutz 61
 
-Zölle 133
+<br>Zölle 133
 
 Zug 1
 
@@ -4842,6 +4870,8 @@ Zuständigkeitskonflikte oberster Bundesbehörden 157, 173
 
 Zustimmung des Volkes 51
 
+Zuwanderung 121*a,* 197 Ziff. 11
+
 Zweck 2
 
 Zweikammersystem 148
@@ -4849,8 +4879,3 @@ Zweikammersystem 148
 Zweitwohnungen 75*b*, 197 Ziff. 9
 
 Inhaltsverzeichnis
-
-[^schlussbestimmungen_des_bundesbeschlusse-1]: [BS 1 3; AS 1949 1511, 1951 606, 1957 1027, 1958 362 768 770, 1959 224 912, 1961 476, 1962 749 1637 1804, 1964 97, 1966 1672, 1969 1249, 1970 1649, 1971 325 905 907, 1972 1481 1484, 1973 429 1051 1455, 1974 721, 1975 1205, 1976 713 715 2003, 1977 807 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150, 151 658 659 1025 1026 1648, 1987 282 1125, 1988 352, 1991 246 247 1122, 1992 1578 1579, 1993 3040 3041, 1994 258 263 265 267 1096 1097 1099 1101, 1995 1455, 1996 1490 1491 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^schlussbestimmungen_des_bundesbeschlusse-2]: Art. 105
-[^schlussbestimmungen_des_bundesbeschlusse-3]: Art. 86 Abs. 2
-[^schlussbestimmungen_des_bundesbeschlusse-4]: Siehe heute: Art. 139*b*

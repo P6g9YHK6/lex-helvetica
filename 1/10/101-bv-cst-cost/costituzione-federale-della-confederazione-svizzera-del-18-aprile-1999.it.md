@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20130303/it"
-version_date: "2013-03-03"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20140209/it"
+version_date: "2014-02-09"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 3 marzo 2013)
+del 18 aprile 1999 (Stato 9 febbraio 2014)
 
 ## Preambolo
 
@@ -1324,7 +1324,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 #### Sezione 9: Dimora e domicilio degli stranieri
 
-##### Art. 121[^art_121-1]*
+##### Art. 121 Legislazione sugli stranieri e sull’asilo[^art_121legislazione-1]*[^art_121legislazione-2]
 
 <sup>1</sup> La legislazione sull’entrata, l’uscita, la dimora e il domicilio degli stranieri nonché sulla concessione dell’asilo compete alla Confederazione.
 
@@ -1333,19 +1333,35 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 <sup>3</sup> A prescindere dallo statuto loro riconosciuto in base alla legislazione sugli stranieri, gli stranieri perdono il diritto di dimora in Svizzera e ogni diritto di soggiorno se:
 
 - a. sono stati condannati con sentenza passata in giudicato per omicidio intenzionale, violenza carnale o un altro grave reato sessuale, per un reato violento quale ad esempio la rapina, per tratta di esseri umani, traffico di stupefacenti o effrazione; o
-- b. hanno percepito abusivamente prestazioni delle assicurazioni sociali o dell’aiuto sociale.[^art_121-2]
+- b. hanno percepito abusivamente prestazioni delle assicurazioni sociali o dell’aiuto sociale.[^art_121legislazione-3]
 
-<sup>4</sup> Il legislatore definisce le fattispecie di cui al capoverso 3. Può aggiungervi altre fattispecie.[^art_121-3]
+<sup>4</sup> Il legislatore definisce le fattispecie di cui al capoverso 3. Può aggiungervi altre fattispecie.[^art_121legislazione-4]
 
-<sup>5</sup> L’autorità competente espelle gli stranieri che perdono il diritto di dimora e ogni diritto di soggiorno secondo i capoversi 3 e 4 e pronuncia nei loro confronti un divieto d’entrata di durata compresa tra 5 e 15 anni. In caso di recidiva, la durata del divieto d’entrata è di 20 anni.[^art_121-4]
+<sup>5</sup> L’autorità competente espelle gli stranieri che perdono il diritto di dimora e ogni diritto di soggiorno secondo i capoversi 3 e 4 e pronuncia nei loro confronti un divieto d’entrata di durata compresa tra 5 e 15 anni. In caso di recidiva, la durata del divieto d’entrata è di 20 anni.[^art_121legislazione-5]
 
-<sup>6</sup> Chi trasgredisce il divieto d’entrata o entra in Svizzera in modo altrimenti illegale è punibile. Il legislatore emana le relative disposizioni.[^art_121-5]
+<sup>6</sup> Chi trasgredisce il divieto d’entrata o entra in Svizzera in modo altrimenti illegale è punibile. Il legislatore emana le relative disposizioni.[^art_121legislazione-6]
 
-[^art_121-1]: * Con disposizione transitoria.
-[^art_121-2]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^art_121-3]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^art_121-4]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^art_121-5]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
+[^art_121legislazione-1]: * Con disposizione transitoria.
+[^art_121legislazione-2]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU 2014 1391; FF 2011 5663, 2012 3451, 2013 275 6303, 2014 3511).
+[^art_121legislazione-3]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
+[^art_121legislazione-4]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
+[^art_121legislazione-5]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
+[^art_121legislazione-6]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
+
+##### Art. 121*a*[^art_121aregolazione-1] Regolazione dell’immigrazione[^art_121aregolazione-2]
+
+<sup>1</sup> La Svizzera gestisce autonomamente l’immigrazione degli stranieri.
+
+<sup>2</sup> Il numero di permessi di dimora per stranieri in Svizzera è limitato da tetti massimi annuali e contingenti annuali. I tetti massimi valgono per tutti i permessi rilasciati in virtù del diritto degli stranieri, settore dell’asilo incluso. Il diritto al soggiorno duraturo, al ricongiungimento familiare e alle prestazioni sociali può essere limitato.
+
+<sup>3</sup> I tetti massimi annuali e i contingenti annuali per gli stranieri che esercitano un’attività lucrativa devono essere stabiliti in funzione degli interessi globali dell’economia svizzera e nel rispetto del principio di preferenza agli Svizzeri; essi devono comprendere anche i frontalieri. Criteri determinanti per il rilascio del permesso di dimora sono in particolare la domanda di un datore di lavoro, la capacità d’integrazione e una base esistenziale sufficiente e autonoma.
+
+<sup>4</sup> Non possono essere conclusi trattati internazionali che contraddicono al presente articolo.
+
+<sup>5</sup> La legge disciplina i particolari.
+
+[^art_121aregolazione-1]: * Con disposizione transitoria. ? Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU 2014 1391; FF 2011 5663, 2012 3451, 2013 275 6303, 2014 3511).
+[^art_121aregolazione-2]: ? Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
 
 #### Sezione 10: Diritto civile, diritto penale, metrologia
 
@@ -1355,7 +1371,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 <sup>2</sup> L’organizzazione dei tribunali e l’amministrazione della giustizia in materia civile competono ai Cantoni, salvo diversa disposizione della legge.
 
-[^art_122diritto-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^art_122diritto-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
 
 ##### Art. 123[^art_123diritto-1] Diritto penale
 
@@ -1369,7 +1385,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 - b. per migliorie nell’esecuzione delle pene e delle misure;
 - c. per istituzioni dove vengono eseguite misure educative nei confronti di fanciulli, adolescenti e giovani adulti.[^art_123diritto-2]
 
-[^art_123diritto-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^art_123diritto-1]: 
 [^art_123diritto-2]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 
 ##### Art. 123*a*[^art_123a-1]
@@ -2246,7 +2262,13 @@ Entro cinque anni dall’accettazione dell’articolo 121 capoversi 3–6 da par
 
 Entro un anno dall’accettazione dell’articolo 95 capoverso 3 da parte del Popolo e dei Cantoni, il Consiglio federale emana le disposizioni di esecuzione necessarie, che rimangono valide fino all’entrata in vigore delle disposizioni legali.
 
-Data dell’entrata in vigore: 1° gennaio 2000[^art_197disposizioni-17]
+11.[^art_197disposizioni-17] Disposizione transitoria dell’art. 121a (Regolazione dell’immigrazione)
+
+<sup>1</sup> I trattati internazionali che contraddicono all’articolo 121*a* devono essere rinegoziati e adeguati entro tre anni dall’accettazione di detto articolo da parte del Popolo e dei Cantoni.
+
+<sup>2</sup> Se la legislazione d’esecuzione relativa all’articolo 121*a* non è entrata in vigore entro tre anni dall’accettazione di detto articolo da parte del Popolo e dei Cantoni, il Consiglio federale emana provvisoriamente le disposizioni d’esecuzione in via d’ordinanza.
+
+Data dell’entrata in vigore: 1° gennaio 2000[^art_197disposizioni-18]
 
 [^art_197disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
 [^art_197disposizioni-2]: RS 0.120
@@ -2264,7 +2286,8 @@ Data dell’entrata in vigore: 1° gennaio 2000[^art_197disposizioni-17]
 [^art_197disposizioni-14]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
 [^art_197disposizioni-15]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dall’11 mar. 2012 (DF del 17 giu. 2011, DCF del 20 giu. 2012 – RU 2012 3627; FF 2008 955 7597, 2011 4317, 2012 5909).
 [^art_197disposizioni-16]: Accettato nella votazione popolare del 3 mar. 2013, in vigore dal 3 mar. 2013 (DCF del 15 nov. 2012 e 30 apr. 2013 – RU 2013 1303; FF 2006 8055, 2008 2225, 2009 265, 2012 8099, 2013 2619).
-[^art_197disposizioni-17]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784).
+[^art_197disposizioni-17]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU 2014 1391; FF 2011 5663, 2012 3451, 2013 275 6303, 2014 3511).
+[^art_197disposizioni-18]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784).
 
 ### Disposizioni finali del Decreto federale del 18 dicembre 1998
 
@@ -2457,7 +2480,7 @@ Armonizzazione
 
 Arte 69
 
-Asilo 121
+Asilo 121, 121*a*
 
 Assegni familiari 116
 
@@ -2782,7 +2805,7 @@ Concorrenza
 - – principio 94
 - – sleale 96, 97
 
-Condannati 121
+Condannati 121, 121*a*
 
 Condizioni quadro per l’economia privata 94
 
@@ -3373,6 +3396,8 @@ Gruppi parlamentari
 Guerra, prevenzione 58
 
 I
+
+Immigrazione 121*a*, 197 n.11
 
 Immunità 162
 
@@ -4412,7 +4437,7 @@ Situazioni
 - – di emergenza 61
 - – di penuria 102
 
-Soggiorno 121
+Soggiorno 121, 121*a*
 
 Società
 
@@ -4486,7 +4511,7 @@ Strade
 - – principali 86
 - – pubbliche 82
 
-Stranieri 121
+Stranieri 121, 121*a*
 
 Stupefacenti 118
 
