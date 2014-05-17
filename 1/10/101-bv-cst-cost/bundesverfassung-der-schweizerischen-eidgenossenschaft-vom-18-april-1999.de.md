@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20140209/de"
-version_date: "2014-02-09"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20140518/de"
+version_date: "2014-05-18"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 9. Februar 2014)
+vom 18. April 1999 (Stand am 18. Mai 2014)
 
 ## Präambel
 
@@ -1261,6 +1261,17 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 
 <sup>2</sup> Er kann die Kranken- und die Unfallversicherung allgemein oder für einzelne Bevölkerungsgruppen obligatorisch erklären.
 
+##### Art. 117*a*[^art_117amedizinische-1] Medizinische Grundversorgung
+
+<sup>1</sup> Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für eine ausreichende, allen zugängliche medizinische Grundversorgung von hoher Qualität. Sie anerkennen und fördern die Hausarztmedizin als einen wesentlichen Bestandteil dieser Grundversorgung.
+
+<sup>2</sup> Der Bund erlässt Vorschriften über:
+
+- a. die Aus- und Weiterbildung für Berufe der medizinischen Grundversorgung und über die Anforderungen zur Ausübung dieser Berufe;
+- b. die angemessene Abgeltung der Leistungen der Hausarztmedizin.
+
+[^art_117amedizinische-1]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 18. Mai 2014 (BB vom 19. Sept. 2013, BRB vom 18. Aug. 2014 – AS 2014 2769; BBl 2010 2939, 2011 7553, 2013 7347, 2014 6349).
+
 ##### Art. 118 Schutz der Gesundheit
 
 <sup>1</sup> Der Bund trifft im Rahmen seiner Zuständigkeiten Massnahmen zum Schutz der Gesundheit.
@@ -1403,6 +1414,12 @@ Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtig
 Die Verfolgung sexueller oder pornografischer Straftaten an Kindern vor der Pubertät und die Strafe für solche Taten sind unverjährbar.
 
 [^art_123bunverj-1]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 30. Nov. 2008 (BB vom 13. Juni 2008, BRB vom 23. Jan. 2009 – AS 2009 471; BBl 2006 3657, 2007 5369, 2008 5245, 2009 605).
+
+##### Art. 123*c*[^art_123cmassnahme-1] Massnahme nach Sexualdelikten an Kindern oder an <br>zum Widerstand unfähigen oder urteilsunfähigen Personen
+
+Personen, die verurteilt werden, weil sie die sexuelle Unversehrtheit eines Kindes oder einer abhängigen Person beeinträchtigt haben, verlieren endgültig das Recht, eine berufliche oder ehrenamtliche Tätigkeit mit Minderjährigen oder Abhängigen auszuüben.
+
+[^art_123cmassnahme-1]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 18. Mai 2014 (BRB vom 20. Febr. 2014 – AS 2014 2771; BBl 2009 7021, 2011 4435, 2012 8819, 2014 6349 1779).
 
 ##### Art. 124 Opferhilfe
 
@@ -2161,7 +2178,7 @@ Bis zum Erlass einer Bundesgesetzgebung sind die Kantone zur gegenseitigen Anerk
 
 Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfassung bestehende Regelungen beibehalten, welche zur Sicherung der Existenz bedeutender Teile eines bestimmten Zweigs des Gastgewerbes die Eröffnung von Betrieben vom Bedürfnis abhängig machen.
 
-8[^art_196-5] …
+8.[^art_196-5] …
 
 9\. Übergangsbestimmung zu Art. 110 Abs. 3 (Bundesfeiertag)
 
@@ -2290,7 +2307,7 @@ Datum des Inkrafttretens: 1. Januar 2000[^art_197-18]
 [^art_197-17]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
 [^art_197-18]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
 
-#### Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
+## Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 
 II
 
@@ -2654,7 +2671,7 @@ Berufe
 
 - – allgemein 95, 196 Ziff. 5
 - – Förderung der 103, 196 Ziff. 7
-- – Berufswahl 27
+- – Berufswahl 27, 123*c*
 
 Berufsbildung 63
 
@@ -3325,6 +3342,8 @@ Grundversorgung 43*a*
 
 – im Post- und Fernmeldewesen 92
 
+- – medizinische 117a
+
 Gültigkeit von Volksinitiativen 156, 173
 
 Güter, lebenswichtige 102, 196 Ziff. 6
@@ -3351,6 +3370,8 @@ Harmonisierung
 - – des Schulwesens 62
 
 Hauptstrassen 86
+
+Hausarztmedizin 117*a*
 
 Hauseigentum 108
 
@@ -3521,6 +3542,7 @@ Kinder
 - – erzieherische Massnahmen 123
 - – genetische Eigenschaften 119
 - – Grundschulunterricht 62
+- – Massnahme nach Sexualdelikten an Kindern 123*c*
 - – musikalische Bildung 67*a*
 - – Schutz 11
 - – Sozialziele 41
@@ -3720,6 +3742,7 @@ Medizin
 
 - – Forschung am Menschen 118*b*
 - – Fortpflanzungsmedizin 119
+- – medizinische Grundversorgung 117*a*
 - – Komplementärmedizin 118*a*
 - – Kranken- und Unfallversicherung 117
 - – Transplantationsmedizin 119*a*
@@ -3923,6 +3946,8 @@ Organismen 118, 120, 197 Ziff. 7
 Ortsbilder 78
 
 P
+
+Pädophile 123*c*
 
 Parlamentsdienste 155
 
@@ -4161,6 +4186,7 @@ Schutz
 - – der Arbeitnehmerinnen und Arbeitnehmer 110
 - – der Gesundheit 118
 - – der inländischen Wirtschaft 101
+- – der Kinder 11, 123*c*
 - – der Menschenwürde, der Persönlichkeit und der Familie 118*b*, 119
 - – der Tiere 80
 - – der Tier- und Pflanzenwelt 78
@@ -4202,7 +4228,7 @@ Selbstvorsorge 111
 
 Sessionen 151
 
-Sexual- und Gewaltstraftäter 123*a*
+Sexual- und Gewaltstraftäter 123*a–c*
 
 Sicherheit
 
@@ -4342,7 +4368,7 @@ Strafprozessrecht 123
 
 Strafrecht 123
 
-Straftaten an Kindern 123*b*
+Straftaten an Kindern 123*b,* 123*c*
 
 Straf- und Massnahmenvollzug 123, 123*a*
 
@@ -4522,7 +4548,10 @@ Uri 1
 
 Urteil 31
 
-Urteilsfähigkeit der Kinder und Jugendlichen 11
+Urteilsfähigkeit
+
+- – der Kinder und Jugendlichen 11
+- – Massnahme nach Sexualdelikten an urteilsunfähigen Personen 123*c*
 
 Urteilsverkündung 30
 
@@ -4829,7 +4858,7 @@ Zensur 17
 
 Zentralbank 99
 
-Zivilklage 30
+<br>Zivilklage 30
 
 Zivilprozessrecht 122
 
@@ -4837,7 +4866,7 @@ Zivilrecht 122
 
 Zivilschutz 61
 
-<br>Zölle 133
+Zölle 133
 
 Zug 1
 

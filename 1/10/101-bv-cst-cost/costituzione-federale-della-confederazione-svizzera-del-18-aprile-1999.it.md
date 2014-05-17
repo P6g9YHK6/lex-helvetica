@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20140209/it"
-version_date: "2014-02-09"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20140518/it"
+version_date: "2014-05-18"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 9 febbraio 2014)
+del 18 aprile 1999 (Stato 18 maggio 2014)
 
 ## Preambolo
 
@@ -1261,6 +1261,17 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 
 <sup>2</sup> Può dichiararne obbligatoria l’affiliazione, in generale o per singoli gruppi della popolazione.
 
+##### Art. 117*a*[^art_117acure-1] Cure mediche di base
+
+<sup>1</sup> Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono affinché tutti abbiano accesso a cure mediche di base sufficienti e di qualità. Entrambi riconoscono e promuovono la medicina di famiglia come componente fondamentale di tali cure.
+
+<sup>2</sup> La Confederazione emana prescrizioni concernenti:
+
+- a. la formazione e il perfezionamento per le professioni delle cure mediche di base, nonché i requisiti per l’esercizio delle stesse;
+- b. l’adeguata remunerazione delle prestazioni della medicina di famiglia.
+
+[^art_117acure-1]: Accettato nella votazione popolare del 18 mag. 2014, vigore il 18 mag. 2014 (DF del 19 set. 2013, DCF del 18 ago. 2014 – RU 2014 2769; FF 2010 2581, 2011 3995 6713, 2013 6299, 2014 5431).
+
 ##### Art. 118 Protezione della salute
 
 <sup>1</sup> Nell’ambito delle sue competenze la Confederazione prende provvedimenti a tutela della salute.
@@ -1403,6 +1414,12 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 L’azione penale e la pena per i reati sessuali o di pornografia commessi su fanciulli impuberi sono imprescrittibili.
 
 [^art_123bimprescrittibilit-1]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008 (DF del 13 giu. 2008, DCF del 23 gen. 2009 – RU 2009 471; FF 2006 3529, 2007 4931, 2008 4577, 2009 483).
+
+##### Art. 123*c*[^art_123cmisura-1] Misura conseguente ai reati sessuali commessi su fanciulli <br>o su persone inette a resistere o incapaci di discernimento
+
+Chi è condannato per aver leso l’integrità sessuale di un fanciullo o di una persona dipendente è definitivamente privato del diritto di esercitare un’attività professionale od onorifica a contatto con minorenni o persone dipendenti.
+
+[^art_123cmisura-1]: Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 18 mag. 2014 (DCF del 20 feb. 2014 – RU 2014 2771; FF 2009 6127, 2011 3995, 2012 7765, 2014 1611 5431).
 
 ##### Art. 124 Aiuto alle vittime di reati
 
@@ -2944,6 +2961,8 @@ Cultura 69, 106
 
 Cure 41
 
+- – mediche di base 117*a*
+
 D
 
 Danni
@@ -3254,11 +3273,11 @@ Famiglia 8, 14, 41, 108, 116
 
 Fanciulli
 
-- – impuberi 123*b*
 - – misure educative 123
 - – naturalizzazione dei fanciulli apolidi 38
 - – obiettivi sociali 41
 - – protezione 11
+- – reati sessuali commessi su 123*b,* 123*c*
 - – disabili, istruzione speciale 62
 
 Farina panificabile 196 n. 6
@@ -3445,10 +3464,7 @@ Imposte
 - – princìpi 127
 - – regime fiscale 127
 
-Imprescrittibilità
-
-- – dell’azione penale 123b
-- – della penale 123*b*
+Imprescrittibilità 123*b*
 
 Imprese dominanti sul mercato 96
 
@@ -3518,6 +3534,8 @@ Integrazione
 - – obiettivi sociali 41
 
 Integrità 10, 11, 124
+
+- – sessuale 123*c*
 
 Interdizione 136
 
@@ -3686,7 +3704,8 @@ Matrimonio 14, 38
 Medicina
 
 - – complementare 118*a*
-- – dei trapianti 119a
+- – dei trapianti 119*a*
+- – di famiglia 117*a*
 - – ricerca sull’essere umano 118*b*
 - – riproduttiva 119
 
@@ -3716,6 +3735,8 @@ Minacce 58, 102
 Minareti 72
 
 Minoranze linguistiche 70
+
+Minorenni 123*c*
 
 Misure
 
@@ -3903,6 +3924,8 @@ Patrimonio germinale
 
 Patriziati 37
 
+Pedofili 123*c*
+
 Pena di morte 10
 
 Percorsi pedonali 88
@@ -3925,12 +3948,13 @@ Pericoli
 
 Periodo di contribuzione nella previdenza professionale 196 n. 11
 
-Persone abili al lavoro, obiettivi sociali 41
+Persone
 
-Persone di cittadinanza svizzera
+– abili al lavoro, obiettivi sociali 41
 
-- – divieto d’espulsione 25
-- – servizio militare 59
+– di cittadinanza svizzera 25, 59
+
+- – dipendenti 123*c*
 
 Pesca 79
 
@@ -4012,6 +4036,9 @@ Preminenza del diritto federale 49
 
 Prescrizioni
 
+- – concernenti la formazione delle cure mediche di base 117*a*
+- – concernenti la remunerazione delle prestazioni della medicina di famiglia 117*a*
+- – concernenti le professioni delle cure mediche di base 117*a*
 - – in materia di ricerca sull’essere umano 118*a*
 - *–* sui giochi in denaro 106
 
@@ -4119,6 +4146,7 @@ Protezione
 - – dall’espulsione, dall’estradizione e dal rinvio forzato 25
 - – degli animali 80
 - – dei lavoratori e delle lavoratrici 110
+- – dei fanciulli 11, 123*b*, 123*c*
 - – del paesaggio 78, 86
 - – dell’ambiente, costi 74
 - – dell’economia indigena 101
@@ -4195,7 +4223,7 @@ Realizzazione
 - – di opere pubbliche 81
 - – delle strade nazionali 83
 
-Reati sessuali 123*b*
+Reati sessuali 123*b,* 123*c*
 
 Reclamo contro i trattati intercantonali 172, 186
 
