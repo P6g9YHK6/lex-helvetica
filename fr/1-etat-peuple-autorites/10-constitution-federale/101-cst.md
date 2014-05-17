@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20140209/fr"
-version_date: "2014-02-09"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20140518/fr"
+version_date: "2014-05-18"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 9 février 2014))
+du 18 avril 1999 (Etat le 18 mai 2014))
 
 ## Préambule
 
@@ -1259,6 +1259,17 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 
 <sup>2</sup> Elle peut déclarer l’assurance-maladie et l’assurance-accidents obligatoires, de manière générale ou pour certaines catégories de personnes.
 
+##### Art. 117*a*[^art_117asoins-1] Soins médicaux de base
+
+<sup>1</sup> Dans les limites de leurs compétences respectives, la Confédération et les cantons veillent à ce que chacun ait accès à des soins médicaux de base suffisants et de qualité. Ils reconnaissent la médecine de famille comme une composante essentielle des soins médicaux de base et l’encouragent.
+
+<sup>2</sup> La Confédération légifère:
+
+- a. sur la formation de base et la formation spécialisée dans le domaine des professions des soins médicaux de base et sur les conditions d’exercice de ces professions;
+- b. sur la rémunération appropriée des prestations de la médecine de famille.
+
+[^art_117asoins-1]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 18 mai 2014. (AF du 19 sept. 2013, ACF du 18 août 2014; RO 2014 2769; FF 2010 2679, 2011 4125 6953, 2013 6571, 2014 6121).
+
 ##### Art. 118 Protection de la santé
 
 <sup>1</sup> Dans les limites de ses compétences, la Confédération prend des mesures afin de protéger la santé.
@@ -1401,6 +1412,12 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 L’action pénale et la peine pour un acte punissable d’ordre sexuel ou pornographique sur un enfant impubère sont imprescriptibles.
 
 [^art_123bimprescriptibilit-1]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 30 nov. 2008 (AF du 13 juin 2008, ACF du 23 janv. 2009; RO 2009 471; FF 2006 3529, 2007 5099, 2008 4749, 2009 499).
+
+##### Art. 123*c*[^art_123cmesure-1] Mesure consécutive aux infractions sexuelles sur des enfants, <br>des personnes incapables de résistance ou de discernement
+
+Quiconque est condamné pour avoir porté atteinte à l’intégrité sexuelle d’un enfant ou d’une personne dépendante est définitivement privé du droit d’exercer une activité professionnelle ou bénévole en contact avec des mineurs ou des personnes dépendantes.
+
+[^art_123cmesure-1]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 18 mai 2014 (ACF du 20 fév. 2014; RO 2014 2771; FF 2009 6359, 2011 4125, 2012 8151, 2014 6121 1699).
 
 ##### Art. 124 Aide aux victimes
 
@@ -2506,7 +2523,7 @@ Assurance
 
 - – accidents 117
 - – chômage 114
-- – de la qualité dans l'espace suisse des hautes écoles 63*a*, 64
+- – de la qualité dans l’espace suisse des hautes écoles 63*a*, 64
 - – maladie
   - – en général 117
   - – réduction des primes 130
@@ -2515,10 +2532,10 @@ Assurance
 - – privée 98
 - – sociale 40
 - – vieillesse, survivants et invalidité 106, 112, 130
-  - – financement de l'AI 196 ch. 14
+  - – financement de l’AI 196 ch. 14
   - – prestations complémentaires 112*a*
 
-Attentats terroristes et détournement <br>d'avions, mesures de sûreté 86
+Attentats terroristes et détournement <br>d’avions, mesures de sûreté 86
 
 Audience 30
 
@@ -2608,7 +2625,7 @@ Bilan 126
 
 Billets de banque 99
 
-Biologie, recherche sur l'être humain 118*b*
+Biologie, recherche sur l’être humain 118*b*
 
 Boissons alcoolisées 105, 131, 196 ch. 15, ch. II
 
@@ -2668,7 +2685,7 @@ Capitaux, revenu des 132
 
 Carburants
 
-- – d'aviation 86
+- – d’aviation 86
 - – impôt à la consommation sur les - 86, 131
 - – transport par conduites 91
 
@@ -2742,7 +2759,7 @@ Colportage de boissons spiritueuses ch. II
 
 Combustibles, installations de transport par conduites de 91
 
-Commerce, interdiction du - de matériel germinal humain, d’embryons etd'organes 119, 119*a*
+Commerce, interdiction du - de matériel germinal humain, d’embryons et d’organes 119, 119*a*
 
 Commerce extérieur 100
 
@@ -2900,7 +2917,7 @@ Convocation aux sessions 151
 Coordination
 
 - – de la recherche 64
-- – dans l'espace suisse des hautes écoles 63*a*
+- – dans l’espace suisse des hautes écoles 63*a*
 
 Corporations 37
 
@@ -2965,7 +2982,7 @@ Délibérations
 - – des conseils 156, 157
 - – quorum des conseils 159
 
-Délinquant sexuel ou violent 123*a*
+Délinquant sexuel ou violent 123*a–c*
 
 Demi-canton 1, 142, 150
 
@@ -2999,7 +3016,7 @@ Détention 31
 
 Détention préventive 31
 
-Détournement d'avions, mesures de sûreté 86
+Détournement d’avions, mesures de sûreté 86
 
 Développement
 
@@ -3023,7 +3040,10 @@ Dimanche 110, 196 ch. 9
 
 Direction des écoles 62
 
-Discernement, capacité de 11
+Discernement
+
+- – capacité de 11
+- – mesures consécutives aux infractions sexuelles contre des personnes incapables des discernement 123*c*
 
 Discrimination 8
 
@@ -3066,7 +3086,7 @@ Dommages/Atteinte
 Don
 
 - – d’embryons 119
-- – d'organes, de tissu et de cellules humains 119*a*
+- – d’organes, de tissu et de cellules humains 119*a*
 
 Données
 
@@ -3174,7 +3194,7 @@ Encouragement
 
 - – de l’accession à la propriété 108
 - – de la construction de logements 108
-- – de l'intégration des invalides 112*b*, 197 ch. 4
+- – de l’intégration des invalides 112*b*, 197 ch. 4
 - – des enfants et des jeunes 67
 
 Endettement, frein à l’ 126
@@ -3189,7 +3209,9 @@ Enfant
 - – activités extra-scolaires 67
 - – buts sociaux 41
 - – enseignement de base 62
+- – interdiction d’exercer une activité <br>professionnelle ou bénévole avec des <br>enfants 123*c*
 - – mesures éducatives 123
+- – mesures consécutives aux infractions sexuelles 123*c*
 - – musique 67*a*
 - – naturalisation d’enfants apatrides 38
 - – protection 11
@@ -3596,7 +3618,7 @@ Institutions
 - – culturelles, convention intercantonale 48*a*
 - – des cantons 48
 - – de prévoyance 113
-- – d'intégration des personnes handicapées, convention intercantonale 48*a*
+- – d’intégration des personnes handicapées, convention intercantonale 48*a*
 
 Instruction publique 62, 197 ch. 2
 
@@ -3613,7 +3635,7 @@ Interdiction 136
 Interdiction
 
 - – de l’arbitraire 9
-- – d'entrée sur le territoire 121
+- – d’entrée sur le territoire 121
 - – des mandats impératifs 161
 
 Intérêt, public 5, 36
@@ -3828,8 +3850,9 @@ Matières auxiliaires 104
 Médecine
 
 - – médecine de pointe, convention <br>intercantonale 48*a*
-- – recherche sur l'être humain 118*b*
+- – recherche sur l’être humain 118*b*
 - – de la transplantation 119*a*
+- – soins médicaux de base 117*a*
 
 Médecines complémentaires 118*a*
 
@@ -4045,6 +4068,8 @@ Paysages 78
 
 Pêche 79
 
+Pédophilie 123*c*
+
 Peine
 
 - – cruelle, inhumaine ou dégradante 10, 25
@@ -4143,8 +4168,8 @@ Prestations
 - – complémentaires 112*a*
 - – d’assurance, imposition des 132
 - – de l’assurance-maternité 116
-- – de l'AVS en espèce et en nature 112, 112*b*
-- – du secteur de l'hébergement 196 ch. 14
+- – de l’AVS en espèce et en nature 112, 112*b*
+- – du secteur de l’hébergement 196 ch. 14
 
 Prévention de la guerre 58
 
@@ -4198,7 +4223,7 @@ Produits chimiques 104, 118
 
 Profession
 
-- – choix de la 27
+- – choix de la 27, 123*c*
 - – en général 95, 196 ch. 5
 - – promotion 103, 196 ch. 7
 
@@ -4206,7 +4231,7 @@ Programmes
 
 - – conception des 93
 - – plaintes relatives aux 93
-- – des cantons pour la mise en oeuvre du droit fédéral 46
+- – des cantons pour la mise en œuvre du droit fédéral 46
 
 Progression, à froid 128
 
@@ -4251,7 +4276,7 @@ Protection
 - – des personnes et des biens 61
 - – des travailleurs 110
 - – du patrimoine 78
-- – de l'environnement et du paysage 86
+- – de l’environnement et du paysage 86
 
 Publicité des débats 30
 
@@ -4289,7 +4314,7 @@ Recherche
 - – en matière de procréation médicalement assistée 119
 - – liberté de la science 20
 - – statistique 65
-- – sur l'être humain 118*b*
+- – sur l’être humain 118*b*
 
 Réclamation contre les conventions conclues par les cantons 172, 186
 
@@ -4317,7 +4342,7 @@ Redevances
 - – sur la circulation des poids lourds 85, 86, 196 ch. 2 et 3
 - – utilisation des ressources en eau 76
 
-Réduction des primes de l'assurance-maladie 130
+Réduction des primes de l’assurance-maladie 130
 
 Réélection
 
@@ -4525,6 +4550,7 @@ Société
 Soins 41
 
 - – à domicile 112*c*, 197 ch. 5
+- – médicaux de base 117*a*
 
 Sol 75
 
