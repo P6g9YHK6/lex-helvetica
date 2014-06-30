@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20140101/fr"
-version_date: "2014-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20140701/fr"
+version_date: "2014-07-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er janvier 2014)
+du 21 décembre 1937 (Etat le 1er juillet 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -81,10 +81,11 @@ Une peine ou une mesure ne peuvent être prononcées qu’en raison d’un acte 
 <sup>1</sup> Le présent code est applicable à quiconque se trouve en Suisse et n’est pas extradé, et a commis à l’étranger l’un des actes suivants:
 
 - a. [^art_5-1] traite d’être humains (art. 182), contrainte sexuelle (art. 189), viol (art. 190), acte d’ordre sexuel commis sur une personne incapable de discernement ou de résistance (art. 191) ou encouragement à la prostitution (art. 195), si la victime avait moins de 18 ans;
+- abis. [^art_5-2] actes d’ordre sexuel avec des personnes dépendantes (art. 188) et actes d’ordre sexuel avec des mineurs contre rémunération (art. 196);
 - b. acte d’ordre sexuel avec un enfant (art. 187), si la victime avait moins de 14 ans;
-- c. pornographie qualifiée (art. 197, ch. 3), si les objets ou les représentations avaient comme contenu des actes d’ordre sexuel avec des enfants.
+- c. [^art_5-3] pornographie qualifiée (art. 197, al. 3 et 4), si les objets ou les représentations avaient comme contenu des actes d’ordre sexuel avec des mineurs.
 
-<sup>2</sup> Sous réserve d’une violation grave des principes fondamentaux du droit constitutionnel et de la CEDH[^art_5-2], l’auteur ne peut plus être poursuivi en Suisse pour le même acte:
+<sup>2</sup> Sous réserve d’une violation grave des principes fondamentaux du droit constitutionnel et de la CEDH[^art_5-4], l’auteur ne peut plus être poursuivi en Suisse pour le même acte:
 
 - a. s’il a été acquitté à l’étranger par un jugement définitif;
 - b. s’il a subi la sanction prononcée contre lui à l’étranger, que celle-ci lui a été remise ou qu’elle est prescrite.
@@ -92,7 +93,9 @@ Une peine ou une mesure ne peuvent être prononcées qu’en raison d’un acte 
 <sup>3</sup> Si, en raison de cet acte, l’auteur a été condamné à l’étranger et qu’il n’y a subi qu’une partie de la peine prononcée contre lui, le juge impute cette partie sur la peine à prononcer. Il décide si la mesure ordonnée et partiellement exécutée à l’étranger doit être poursuivie ou imputée sur la peine prononcée en Suisse.
 
 [^art_5-1]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 24 mars 2006 (Prot. facultatif du 25 mai 2000 se rapportant à la Conv. relative aux droits de l’enfant, concernant la vente d’enfants, la prostitution des enfants et la pornographie mettant en scène des enfants), en vigueur depuis le 1er déc. 2006 (RO 2006 5437; FF 2005 2639).
-[^art_5-2]: RS 0.101
+[^art_5-2]: Introduite par le ch. I de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
+[^art_5-3]: Nouvelle teneur selon le ch. I de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
+[^art_5-4]: RS 0.101
 
 ###### Crimes ou délits commis à l’étranger, poursuivis en vertu d’un accord international
 
@@ -341,9 +344,9 @@ Les relations, qualités et circonstances personnelles particulières qui aggrav
 <sup>2</sup> L’al. 1 n’est pas applicable si le juge constate que:
 
 - a. le témoignage est nécessaire pour prévenir une atteinte imminente à la vie ou à l’intégrité corporelle d’une personne;
-- b. [^art_28a-1] à défaut du témoignage, un homicide au sens des art. 111 à 113 ou un autre crime réprimé par une peine privative de liberté de trois ans au moins ou encore un délit au sens des art. 187, 189 à 191, 197, ch. 3, 260ter, 260quinquies, 305bis, 305ter et 322ter à 322septies du présent code, et de l’art. 19, ch. 2, de la loi fédérale du 3 octobre 1951 sur les stupéfiants[^art_28a-2] ne peuvent être élucidés ou que la personne inculpée d’un tel acte ne peut être arrêtée.
+- b. [^art_28a-1] à défaut du témoignage, un homicide au sens des art. 111 à 113 ou un autre crime réprimé par une peine privative de liberté de trois ans au moins ou encore un délit au sens des art. 187, 189 à 191, 197, al. 4, 260ter, 260quinquies, 305bis, 305ter et 322ter à 322septies du présent code, et de l’art. 19, al. 2, de la loi fédérale du 3 octobre 1951 sur les stupéfiants[^art_28a-2] ne peuvent être élucidés ou que la personne inculpée d’un tel acte ne peut être arrêtée.
 
-[^art_28a-1]: Nouvelle teneur selon le ch. I 1 de la LF du 21 mars 2003 (Financement du terrorisme), en vigueur depuis le 1er oct. 2003 (RO 2003 3043; FF 2002 5014).
+[^art_28a-1]: Nouvelle teneur selon le ch. I de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
 [^art_28a-2]: RS 812.121
 
 ##### 7. Punissabilité des actes <br>commis dans un rapport de <br>représentation
@@ -629,7 +632,7 @@ Si la culpabilité de l’auteur et les conséquences de son acte sont peu impor
 
 Lorsque l’auteur a réparé le dommage ou accompli tous les efforts que l’on pouvait raisonnablement attendre de lui pour compenser le tort qu’il a causé, l’autorité compétente renonce à le poursuivre, à le renvoyer devant le juge ou à lui infliger une peine:
 
-- a. si les conditions du sursis à l’exécution de la peine sont remplies (art. 42) et
+- a. si les conditions du sursis à l’exécution de la peine sont remplies (art. 42); et
 - b. si l’intérêt public et l’intérêt du lésé à poursuivre l’auteur pénalement sont peu importants.
 
 ###### Atteinte subie par l’auteur à la suite de son acte
@@ -664,7 +667,7 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 
 <sup>3</sup> En l’absence de révocation de l’accord, le ministère public et les tribunaux ordonnent le classement de la procédure.[^art_55a-5]
 
-<sup>4</sup> *…*[^art_55a-6]
+<sup>4</sup> …[^art_55a-6]
 
 [^art_55a-1]: Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avril 2004 (RO 2004 1403; FF 2003 1750 1779).
 [^art_55a-2]: Nouvelle teneur selon le ch. II 8 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
@@ -1442,14 +1445,14 @@ Pendant la procédure pénale et pendant l’exécution de la peine, la personne
 - c. par dix ans si la peine maximale encourue est une peine privative de liberté de trois ans;
 - d. par sept ans si la peine maximale encourue est une autre peine.[^art_97-1]
 
-<sup>2</sup> En cas d’actes d’ordre sexuel avec des enfants (art. 187) et des mineurs dépendants (art. 188), et en cas d’infractions au sens des art. 111, 113, 122, 124, 182, 189 à 191 et 195 dirigées contre un enfant de moins de 16 ans, la prescription de l’action pénale court en tout cas jusqu’au jour où la victime a 25 ans.[^art_97-2]
+<sup>2</sup> En cas d’actes d’ordre sexuel avec des enfants (art. 187) et des personnes dépendantes (art. 188), et en cas d’infractions au sens des art. 111, 113, 122, 124, 182, 189 à 191, 195 et 197, al. 3, dirigées contre un enfant de moins de 16 ans, la prescription de l’action pénale court en tout cas jusqu’au jour où la victime a 25 ans.[^art_97-2]
 
 <sup>3</sup> La prescription ne court plus si, avant son échéance, un jugement de première instance a été rendu.
 
 <sup>4</sup> La prescription de l’action pénale en cas d’actes d’ordre sexuel avec des enfants (art. 187) et des mineurs dépendants (art. 188), et en cas d’infractions au sens des art. 111 à 113, 122, 182, 189 à 191 et 195 dirigées contre un enfant de moins de 16 ans commis avant l’entrée en vigueur de la modification du 5 octobre 2001[^art_97-3] est fixée selon les al. 1 à 3 si elle n’est pas encore échue à cette date.[^art_97-4]
 
 [^art_97-1]: Nouvelle teneur selon le ch. I l de la LF du 21 juin 2013 (Prorogation des délais de prescription), en vigueur depuis le 1er janv. 2014 (RO 2013 4417; FF 2012 8533)
-[^art_97-2]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2575; FF 2010 5125 5151).
+[^art_97-2]: Nouvelle teneur selon le ch. I de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
 [^art_97-3]: RO 2002 2993
 [^art_97-4]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 24 mars 2006 (Prot. facultatif du 25 mai 2000 se rapportant à la Conv. relative aux droits de l’enfant, concernant la vente d’enfants, la prostitution des enfants et la pornographie mettant en scène des enfants), en vigueur depuis le 1er déc. 2006 (RO 2006 5437; FF 2005 2639).
 
@@ -1775,7 +1778,7 @@ si l’auteur est le partenaire enregistré de la victime et que l’atteinte a 
 si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime pour autant qu’ils fassent ménage commun pour une durée indéterminée et que l’atteinte ait été commise durant cette période ou dans l’année qui a suivi la séparation.[^art_123-5]
 
 [^art_123-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^art_123-2]: Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^art_123-2]: Nouvelle teneur du par. selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 [^art_123-3]: Par. introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avril 2004 (RO 2004 1403; FF 2003 1750 1779).
 [^art_123-4]: Par. introduit par le ch. 18 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^art_123-5]: Anciennement par. 4. Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avril 2004 (RO 2004 1403; FF 2003 1750 1779).
@@ -2582,9 +2585,9 @@ Celui qui, en usant de violence envers une personne ou en la menaçant d’un do
 
 [^art_181a-1]: Introduit par le ch. I 6 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
 
-##### Traite d’êtres humains
+#### Traite d’êtres humains
 
-###### Art. 182[^art_182-1]
+##### Art. 182[^art_182-1]
 
 <sup>1</sup> Celui qui, en qualité d’offreur, d’intermédiaire ou d’acquéreur, se livre à la traite d’un être humain à des fins d’exploitation sexuelle, d’exploitation de son travail ou en vue du prélèvement d’un organe, est puni d’une peine privative de liberté ou d’une peine pécuniaire. Le fait de recruter une personne à ces fins est assimilé à la traite.
 
@@ -2766,46 +2769,50 @@ Celui qui, sachant qu’une personne est incapable de discernement ou de résist
 
 ##### Encouragement à la prostitution
 
-###### Art. 195
+###### Art. 195[^art_195-1]
 
-Celui qui aura poussé une personne mineure à la prostitution,
+Est puni d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire quiconque:
 
-celui qui, profitant d’un rapport de dépendance ou dans le but de tirer un avantage patrimonial, aura poussé autrui à se prostituer,
+- a. pousse un mineur à la prostitution ou favorise la prostitution de celui-ci dans le but d’en tirer un avantage patrimonial;
+- b. pousse autrui à se prostituer en profitant d’un rapport de dépendance ou dans le but d’en tirer un avantage patrimonial;
+- c. porte atteinte à la liberté d’action d’une personne qui se prostitue en la surveillant dans ses activités ou en lui en imposant l’endroit, l’heure, la fréquence ou d’autres conditions;
+- d. maintient une personne dans la prostitution.
 
-celui qui aura porté atteinte à la liberté d’action d’une personne s’adonnant à la prostitution en la surveillant dans ses activités ou en lui en imposant l’endroit, l’heure, la fréquence ou d’autres conditions,
+[^art_195-1]: Nouvelle teneur selon le ch. I de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
 
-celui qui aura maintenu une personne dans la prostitution,
-
-sera puni d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire.
+##### Actes d’ordre sexuel avec des mineurs contre rémunération
 
 ###### Art. 196[^art_196-1]
 
-[^art_196-1]: Abrogé par l’art. 2 ch. 1 de l’AF du 24 mars 2006 portant approbation et mise en œuvre du Prot. facultatif du 25 mai 2000 se rapportant à la Conv. relative aux droits de l’enfant, concernant la vente d’enfants, la prostitution des enfants et la pornographie mettant en scène des enfants, avec effet au 1er déc. 2006 (RO 2006 5437; FF 2005 2639).
+Quiconque, contre une rémunération ou une promesse de rémunération, commet un acte d’ordre sexuel avec un mineur ou l’entraîne à commettre un tel acte est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+
+[^art_196-1]: Nouvelle teneur selon le ch. I de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
 
 #### 4. Pornographie
 
-##### Art. 197
+##### Art. 197[^art_197-1]
 
-1\. Celui qui aura offert, montré, rendu accessibles à une personne de moins de 16 ans ou mis à sa disposition des écrits, enregistrements sonores ou visuels, images ou autres objets pornographiques ou des représentations pornographiques, ou les aura diffusés à la radio ou à la télévision, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+<sup>1</sup> Quiconque offre, montre, rend accessibles à une personne de moins de 16 ans ou met à sa disposition des écrits, enregistrements sonores ou visuels, images ou autres objets pornographiques ou des représentations pornographiques, ou les diffuse à la radio ou à la télévision, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-2\. Celui qui aura exposé ou montré en public des objets ou des représentations visés au ch. 1 ou les aura offerts à une personne qui n’en voulait pas, sera puni de l’amende.
+<sup>2</sup> Quiconque expose ou montre en public des objets ou des représentations visés à l’al. 1, ou les offre à une personne sans y avoir été invité, est puni de l’amende. Quiconque, lors d’expositions ou de représentations dans des locaux fermés, attire d’avance l’attention des spectateurs sur le caractère pornographique de celles-ci n’est pas punissable.
 
-Celui qui, lors d’expositions ou de représentations dans des locaux fermés, aura d’avance attiré l’attention des spectateurs sur le caractère pornographique de celles-ci ne sera pas punissable.
+<sup>3</sup> Quiconque recrute un mineur pour qu’il participe à une représentation pornographique ou favorise sa participation à une telle représentation est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 3\. Celui qui aura fabriqué, importé, pris en dépôt, mis en circulation, promu, exposé, offert, montré, rendu accessibles ou mis à la disposition des objets ou représentations visés au ch. 1, ayant comme contenu des actes d’ordre sexuel avec des enfants, des animaux, des excréments humains ou comprenant des actes de violence, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-Les objets seront confisqués.
+<sup>4</sup> Quiconque fabrique, importe, prend en dépôt, met en circulation, promeut, expose, offre, montre, rend accessible, met à disposition, acquiert, obtient par voie électronique ou d’une autre manière ou possède des objets ou représentations visés à l’al. 1, ayant comme contenu des actes d’ordre sexuel avec des animaux, des actes de violence entre adultes ou des actes d’ordre sexuel non effectifs avec des mineurs, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. Si les objets ou représentations ont pour contenu des actes d’ordre sexuel effectifs avec des mineurs, la sanction est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire.
 
-3bis.[^art_197-1] Celui qui aura acquis, obtenu par voie électronique ou d’une autre manière ou possédé des objets ou des représentations visés au ch. 1 qui ont comme contenu des actes d’ordre sexuel avec des enfants ou des animaux ou comprenant des actes de violence, sera puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^art_197-2]
+<sup>5</sup> Quiconque consomme ou, pour sa propre consommation, fabrique, importe, prend en dépôt, acquiert, obtient par voie électronique ou d’une autre manière ou possède des objets ou représentations visés à l’al. 1, ayant comme contenu des actes d’ordre sexuel avec des animaux, des actes de violence entre adultes ou des actes d’ordre sexuel non effectifs avec des mineurs, est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire. Si les objets ou représentations ont pour contenu des actes d’ordre sexuel effectifs avec des mineurs, la sanction est une peine privative de liberté de trois ans au plus ou une peine pécuniaire.
 
-Les objets seront confisqués.
+<sup>6</sup> En cas d’infraction au sens des al. 4 et 5, les objets sont confisqués.
 
-4\. Si l’auteur a agi dans un dessein de lucre, la peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
+<sup>7</sup> Si l’auteur agit dans un dessein d’enrichissement, le juge prononce une peine pécuniaire en plus de la peine privative de liberté.
 
-5\. Les objets ou représentations visés aux ch. 1 à 3 ne seront pas considérés comme pornographiques lorsqu’ils auront une valeur culturelle ou scientifique digne de protection.
+<sup>8</sup> N’est pas punissable le mineur âgé de 16 ans ou plus qui produit, possède ou consomme, avec le consentement d’un autre mineur âgé de 16 ans ou plus, des objets ou des représentations au sens de l’al. 1 qui les impliquent.
 
-[^art_197-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Infractions contre l’intégrité sexuelle; interdiction de la possession d’objets ou de représentations relevant de la pornographie dure), en vigueur depuis le 1er avril 2002 (RO 2002 408; FF 2000 2769).
-[^art_197-2]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459, 2007 4523; FF 1999 1787).
+<sup>9</sup> Les objets et représentations visés aux al. 1 à 5 qui présentent une valeur culturelle ou scientifique digne de protection ne sont pas de nature pornographique.
+
+[^art_197-1]: Nouvelle teneur selon le ch. I de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
 
 #### 5. Contraventions contre l’intégrité <br>sexuelle.
 
@@ -2899,9 +2906,9 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 ##### Art. 220[^art_220-1]
 
-Celui qui aura soustrait ou refusé de remettre un mineur au détenteur du droit de garde sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+Celui qui aura soustrait ou refusé de remettre un mineur au détenteur du droit de déterminer le lieu de résidence sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-[^art_220-1]: Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_220-1]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 
 ### Titre 7 Crimes ou délits créant un danger collectif
 
@@ -3620,7 +3627,7 @@ Les art. 264*d* à 264*j* sont applicables dans le contexte d’un conflit armé
 
 <sup>3</sup> Dans les cas de moindre gravité, le juge peut prononcer une peine privative de liberté d’un an au moins.
 
-##### c. . Recrutement <br>ou utilisation d’enfants soldats
+##### c. Recrutement <br>ou utilisation d’enfants soldats
 
 ###### Art. 264*f*
 
@@ -3719,7 +3726,7 @@ La poursuite des actes visés aux titres 12bis et 12ter et à l’art. 264*k* n�
 - a. art. 7, al. 2, let. b, du code de procédure pénale[^art_264n-1];
 - b. art. 14 et 15 de la loi du 14 mars 1958 sur la responsabilité[^art_264n-2];
 - c. art. 17 de la loi du 13 décembre 2002 sur le Parlement[^art_264n-3];
-- d. art. 61a de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^art_264n-4];
+- d. art. 61*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^art_264n-4];
 - e. art. 11 de la loi du 17 juin 2005 sur le Tribunal fédéral[^art_264n-5];
 - f. art. 12 de la loi 17 juin 2005 sur le Tribunal administratif fédéral[^art_264n-6];
 - g. art. 16 de la loi du 20 mars 2009 sur le Tribunal fédéral des brevets[^art_264n-7];
@@ -3795,9 +3802,9 @@ celui qui, en sa qualité de représentant de la Confédération, aura intention
 
 sera puni d’une peine privative de liberté d’un an au moins.
 
-2.[^art_267-2] Celui qui, intentionnellement, aura révélé ou rendu accessible au public un secret que l’intérêt de la Confédération commandait de garder, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
+2\. Celui qui, intentionnellement, aura révélé ou rendu accessible au public un secret que l’intérêt de la Confédération commandait de garder, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.[^art_267-2]
 
-3.[^art_267-3] La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire si le délinquant a agi par négligence.
+3\. La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire si le délinquant a agi par négligence.[^art_267-3]
 
 [^art_267-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852; FF 1996 IV 533).
 [^art_267-2]: Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852; FF 1996 IV 533).
@@ -4862,7 +4869,9 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 [^art_355-1]: Abrogé par le ch. 5 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
 
-##### 5. Collaboration avec Europol <br>a. Echange de données
+#### 5. Collaboration avec Europol
+
+##### a. Echange de données
 
 ###### Art. 355*a*[^art_355a-1]
 
@@ -4885,9 +4894,9 @@ Le Conseil fédéral est autorisé à convenir avec Europol d’une modification
 [^art_355b-1]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Suisse et l’Office européen de police, en vigueur depuis le 1er avril 2006 (RO 2006 1017; FF 2005 895).
 [^art_355b-2]: RS 0.362.2
 
-##### 5bis. Coopération dans le cadre des accords d’association à Schengen.
+#### 5bis. Coopération dans le cadre des accords d’association à Schengen.
 
-###### Droit applicable.
+##### Droit applicable.
 
 ###### Art. 355*c*[^art_355c-1]
 
@@ -4896,15 +4905,15 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 [^art_355c-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 (Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin), en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593).
 [^art_355c-2]: Ac. du 26 oct. 2004 entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avril 2005 entre la Suisse et le Danemark portant sur la création de droits et d’obligations entre ces Etats dans le domaine de la coopération Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Suisse, l’Islande et la Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32); Prot. du 28 fév. 2008 entre la Suisse, l’UE, la CE et le Liechtenstein sur l’adhésion du Liechtenstein à l’Ac. entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311).
 
-###### 5ter …
+#### 5ter …
 
-###### Art. 355*d*[^art_355d-1]
+##### Art. 355*d*[^art_355d-1]
 
 [^art_355d-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin (RO 2008 447; FF 2004 5593). Abrogé par le ch. II de l’annexe 2 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
 
-###### 5quater. Bureau SIRENE
+#### 5quater. Bureau SIRENE
 
-###### Art. 355*e*[^art_355e-1]
+##### Art. 355*e*[^art_355e-1]
 
 <sup>1</sup> L’Office fédéral de la police gère un service centralisé (bureau SIRENE[^art_355e-2]) responsable du N-SIS.
 
@@ -4913,9 +4922,9 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 [^art_355e-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593).
 [^art_355e-2]: *Supplementary Information Request at the National Entry* (Supplément d’information requis à l’entrée nationale).
 
-###### 5quinquies. Coopération <br>judiciaire dans <br>le cadre des accords d’association à Schengen: communication <br>de données personnelles
+#### 5quinquies. Coopération <br>judiciaire dans <br>le cadre des accords d’association à Schengen: communication <br>de données personnelles
 
-###### a. A un Etat-tiers ou à un organisme international
+##### a. A un Etat-tiers ou à un organisme international
 
 ###### Art. 355*f*[^art_355f-1]
 
@@ -4942,7 +4951,7 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 [^art_355f-1]: Introduit par le ch. 4 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
 [^art_355f-2]: Les Ac. d’association à Schengen comprennent les Ac. suivants: a. Ac. du 26 oct. 2004 entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); b. Ac. du 26 oct. 2004 sous forme d’échange de lettres entre le Conseil de l’UE et la Suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs (RS 0.362.1); c. Ac. du 17 déc. 2004 entre la Suisse, l’Islande et la Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32); d. Ac. du 28 avril 2005 entre la Suisse et le Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les disp. du Titre IV du Traité instituant la CE (RS 0.362.33); e. Prot. du 28 fév. 2008 entre l’UE, la CE, la Suisse et le Liechtenstein relatif à l’adhésion du Liechtenstein à l’Ac. entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311).
 
-###### b. A une per- <br>sonne physique <br>ou morale
+##### b. A une personne physique <br>ou morale
 
 ###### Art. 355*g*[^art_355g-1]
 
@@ -4959,17 +4968,19 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 
 <sup>2</sup> L’autorité compétente communique les données à la personne physique ou morale avec l’interdiction expresse de les utiliser à d’autres fins que celles qui ont été fixées par l’autorité.
 
-[^art_355g-1]: Introduit par le ch. 4 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+[^art_355g-1]: Introduit par le ch. 4 de la LF du 19 mars 2010 portant mise en œuvre de la Décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
 
 ###### Art. 356 à 361[^art_356-1]
 
 [^art_356-1]: Abrogés par le ch. II 8 de l’annexe 1 au CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
-##### 6. Avis concernant la pornographie
+#### 6. Avis <br>concernant la pornographie
 
-###### Art. 362
+##### Art. 362[^art_362-1]
 
 Lorsqu’une autorité d’instruction constate que des objets pornographiques (art. 197, ch. 3) ont été fabriqués sur le territoire d’un Etat étranger ou qu’ils ont été importés, elle en informe immédiatement le service central institué par la Confédération en vue de la répression de la pornographie.
+
+[^art_362-1]: Nouvelle teneur selon le ch. I de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
 
 ### Titre 5 <br>Avis concernant des infractions commises contre <br>des mineurs
 
@@ -5347,7 +5358,7 @@ Une fois passée en force, toute décision rendue en vertu des législations pé
 
 ### Titre 8 Grâce, amnistie, révision
 
-#### 1. Grâce.
+#### 1. Grâce
 
 ##### Compétence
 
