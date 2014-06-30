@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20140101/it"
-version_date: "2014-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20140701/it"
+version_date: "2014-07-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° gennaio 2014)
+del 30 marzo 1911 (Stato 1° luglio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -204,7 +204,7 @@ Il riconoscimento di un debito è valido quantunque non sia espressa la causa de
 
 ###### Art. 18
 
-<sup>1</sup> Per giudicare di un contratto, sia per la forma che per il contenuto, si deve indagare quale sia stata la vera e concorde volontà dei contraenti, anziché stare alla denominazione od alle parole inesatte adoperate, per errore, o allo scopo di nascondere la vera natura del contratto.
+<sup>1</sup> Per giudicare di un contratto, sia per la forma che per il contenuto, si deve indagare quale sia stata la vera e concorde volontà dei contraenti, anziché stare alla denominazione od alle parole inesatte adoperate per errore, o allo scopo di nascondere la vera natura del contratto.
 
 <sup>2</sup> Il debitore non può opporre la eccezione di simulazione al terzo che ha acquistato il credito sulla fede di un riconoscimento scritto.
 
@@ -2369,9 +2369,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 [^art_226-1]: Abrogato dal n. I della LF del 23 mar. 1962, con effetto dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
 
-##### C. Vendite a rate
-
-###### I. …
+##### C. ...
 
 ###### Art. 226*a* a 226*d*[^art_226a-1]
 
@@ -2397,142 +2395,13 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 [^art_227-1]: Abrogato dal n. I della LF del 23 mar. 1962, con effetto dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
 
-###### II. Vendita a rate anticipate
+###### Art. 227*a* a 227*i*[^art_227a-1]
 
-###### 1. Definizione, forma e <br>contenuto
-
-###### Art. 227*a*[^art_227a-1]
-
-<sup>1</sup> Nella vendita a rate anticipate, il compratore si obbliga a pagare al venditore, anticipatamente e a rate, il prezzo di vendita d’una cosa mobile e il venditore a consegnare la cosa al compratore dopo il detto pagamento.
-
-<sup>2</sup> Il contratto di vendita a rate anticipate richiede per la sua validità la forma scritta e deve menzionare:
-
-- 1. il nome e il domicilio delle parti;
-- 2. l’oggetto della vendita;
-- 3. il credito complessivo del venditore;
-- 4. il numero, l’ammontare e la scadenza delle rate, la durata del contratto;
-- 5. la banca autorizzata a ricevere i versamenti anticipati;
-- 6. l’interesse dovuto al compratore;
-- 7. [^art_227a-2] il diritto del compratore di dichiarare, entro sette giorni, che rinuncia a concludere il contratto;
-- 8. il diritto del compratore di disdire il contratto, e la pena di recesso dovuta in tale caso;
-- 9. il luogo e il giorno della firma del contratto.
-
-[^art_227a-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
-[^art_227a-2]: Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
-
-###### 2. Diritti e <br>obblighi delle parti
-
-###### a. Sicurezza delle rate <br>anticipate
-
-###### Art. 227*b*[^art_227b-1]
-
-<sup>1</sup> Se il contratto è conchiuso per più di un anno o per un tempo indeterminato, il compratore deve pagare le rate a una banca soggetta alla legge federale dell’8 novembre 1934[^art_227b-2] su le banche e le casse di risparmio. Questi pagamenti sono iscritti in un conto di risparmio o di deposito, intestato al compratore, e fruttano l’interesse usuale.
-
-<sup>2</sup> La banca deve tutelare gli interessi delle due parti. Ogni ritiro di denaro è subordinato al consenso di entrambe.[^art_227b-3]
-
-<sup>3</sup> Se il compratore disdice il contratto giusta l’articolo 227*f*, il venditore perde ogni diritto nei suoi confronti.[^art_227b-4]
-
-[^art_227b-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
-[^art_227b-2]: RS 952.0
-[^art_227b-3]: Nei testi tedesco e francese il cpv. è cosi completato: «diese kann nicht im voraus erteilt werden», «ce consentement ne peut pas être donné d’avance».
-[^art_227b-4]: Nuovo testo giusta il n. 6 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-
-###### b. Diritto del compratore di chiedere la <br>consegna
-
-###### Art. 227*c*[^art_227c-1]
-
-<sup>1</sup> Il compratore può chiedere, in ogni tempo, la consegna della cosa, pagando l’intero prezzo di vendita; se il venditore deve prima procurarsela, il compratore è tenuto a concedergli il termine usuale di consegna.
-
-<sup>2</sup> …[^art_227c-2]
-
-<sup>3</sup> Il compratore che ha acquistato più cose o si è riservato il diritto di scelta può, se le cose non costituiscono un complesso, chiedere che gli siano rimesse mediante consegne parziali. Qualora il prezzo di vendita non sia interamente pagato, il venditore può essere tenuto a eseguire consegne parziali soltanto se gli rimanga, come sicurezza, il 10 per cento del saldo.[^art_227c-3]
-
-[^art_227c-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
-[^art_227c-2]: Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
-[^art_227c-3]: Nuovo testo giusta il n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
-
-###### c. Pagamento <br>del prezzo
-
-###### Art. 227*d*[^art_227d-1]
-
-Se il contratto è conchiuso per più di un anno o per un tempo indeterminato, il prezzo di vendita dev’essere pagato all’atto della consegna della cosa; il compratore che chiede la consegna può tuttavia liberare, a favore del venditore, l’avere depositato, fino a un terzo del prezzo di vendita. Un’obbligazione siffatta non può essere stipulata al momento della conclusione del contratto.
-
-[^art_227d-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
-
-###### d. Determinazione del prezzo
-
-###### Art. 227*e*[^art_227e-1]
-
-<sup>1</sup> È nulla la riserva di un soprapprezzo, qualora il prezzo di vendita sia determinato al momento della conclusione del contratto.
-
-<sup>2</sup> Se il compratore si è obbligato ad acquistare a scelta, fino a un ammontare determinato, delle cose il cui prezzo non sia convenuto nel contratto, il venditore deve sottoporgli tutta la scelta al prezzo usuale di vendita a contanti.
-
-<sup>3</sup> È nullo ogni patto in contrario, salvo che non sia più favorevole al compratore.
-
-[^art_227e-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
-
-###### 3. Fine del <br>contratto
-
-###### a. Diritto <br>di disdetta
-
-###### Art. 227*f*[^art_227f-1]
-
-<sup>1</sup> Il compratore può disdire in ogni tempo il contratto conchiuso per più di un anno o per un tempo indeterminato, fino al momento in cui domanda la consegna della cosa.
-
-<sup>2</sup> La pena di recesso dovuta dal compratore non può superare il due e mezzo o il cinque per cento del credito complessivo del venditore, né cento o duecentocinquanta franchi, secondo che la disdetta sia data nel termine di un mese dalla conclusione del contratto o più tardi. Il compratore ha diritto al rimborso dei pagamenti rateali, con l’interesse al saggio bancario usuale, in quanto superino tale pena.
-
-<sup>3</sup> La pena di recesso non è dovuta quando il contratto sia disdetto per la morte o una durevole incapacità al guadagno del compratore, nel caso di perdita delle rate o se il venditore ricusi di sostituire al contratto una vendita a pagamento rateale secondo le condizioni usuali.
-
-[^art_227f-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
-
-###### b. Durata del contratto
-
-###### Art. 227*g*[^art_227g-1]
-
-<sup>1</sup> L’obbligo di pagare le rate cessa dopo cinque anni.
-
-<sup>2</sup> Se il contratto è conchiuso per più di un anno per un tempo indeterminato e il compratore non abbia chiesto la consegna della cosa entro otto anni, il venditore ne lo diffida e, decorsi invano tre mesi, riceve gli stessi diritti che gli spetterebbero nel caso di disdetta da parte del compratore.
-
-[^art_227g-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
-
-###### 4. Mora del compratore
-
-###### Art. 227*h*[^art_227h-1]
-
-<sup>1</sup> Se il compratore è in mora al pagamento di una o più rate, il venditore può chiedere soltanto le rate scadute; tuttavia, ove la mora concerna due rate ammontanti almeno a un decimo del credito complessivo o una rata pari almeno a un quarto dello stesso o l’ultima rata, il venditore ha, dopo un termine di diffida di un mese, il diritto di disdire il contratto.
-
-<sup>2</sup> Qualora receda da un contratto concluso per un tempo non superiore a un anno, il venditore può pretendere dal compratore soltanto un equo interesse del capitale e un’indennità per il deprezzamento della merce avvenuto dopo la conclusione del contratto. Un’eventuale pena convenzionale non può superare il 10 per cento del prezzo di vendita a contanti.[^art_227h-2]
-
-<sup>3</sup> Ove, trattandosi di un contratto conchiuso per più di un anno, il compratore abbia chiesto la consegna della cosa, il venditore ha diritto a un equo interesse per il capitale e a un’indennità per il deprezzamento subito dalla cosa nel frattempo. La pena convenzionale non può superare il dieci per cento del prezzo di vendita.
-
-<sup>4</sup> Quando la merce sia stata consegnata, ciascuna parte è tenuta a restituire le prestazioni ricevute. Il venditore ha inoltre diritto a un equo corrispettivo per l’uso della cosa e a un’indennità per il deperimento straordinario della stessa. Egli non può tuttavia pretendere più di quanto avrebbe ricevuto se il contratto fosse stato adempiuto per tempo.[^art_227h-3]
-
-[^art_227h-1]: Introdotto dal n. I della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
-[^art_227h-2]: Nuovo testo giusta il n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
-[^art_227h-3]: Nuovo testo giusta il n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
-
-###### 5. Campo <br>d’applicazione
-
-###### Art. 227*i*[^art_227i-1]
-
-Gli articoli 227*a*–227*h* non si applicano se il compratore è iscritto nel registro di commercio come impresa individuale o come persona autorizzata a firmare per un’impresa individuale o per una società commerciale, oppure se la vendita concerne una cosa che, per sua natura, è destinata soprattutto a un’impresa artigianale o industriale oppure a un uso professionale.
-
-[^art_227i-1]: Introdotto dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-
-###### 6. Applicazione della legge sul credito al consumo
+[^art_227a-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Abrogati dal n. I della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), con effetto dal 1° lug. 2014 (RU 2014 869; FF 2013 3959 5017).
 
 ###### Art. 228[^art_228-1]
 
-Sono applicabili alla vendita a rate anticipate le seguenti disposizioni della legge federale del 23 marzo 2001[^art_228-2] sul credito al consumo:
-
-- a. articolo 13 (consenso del rappresentante legale);
-- b. articolo 16 (diritto di revoca);
-- c. articolo 19 (eccezioni del consumatore);
-- d. articolo 20 (pagamento e garanzia a mezzo di cambiali);
-- e. articolo 21 (esecuzione viziata del contratto d’acquisto).
-
-[^art_228-1]: Nuovo testo giusta il n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
-[^art_228-2]: RS 221.214.1
+[^art_228-1]: Abrogato dal n. I della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), con effetto dal 1° lug. 2014 (RU 2014 869; FF 2013 3959 5017).
 
 ##### D. Incanto
 
@@ -6561,7 +6430,7 @@ Se la gestione fu in seguito ratificata dal padrone, si applicheranno le disposi
 
 <sup>2</sup> Mancando a tali obblighi, il commissionario è responsabile del danno derivato dalla sua negligenza.
 
-<sup>3</sup> Se vi ha pericolo che la merce spedita al commissionario per essere venduta deteriori rapidamente, il commissionario può, e, quando l’interesse del committente lo richieda, deve farla vedere coll’intervento dell’autorità competente del luogo in cui essa si trova.
+<sup>3</sup> Se vi ha pericolo che la merce spedita al commissionario per essere venduta deteriori rapidamente, il commissionario può, e, quando l’interesse del committente lo richieda, deve farla vendere coll’intervento dell’autorità competente del luogo in cui essa si trova.
 
 ###### 3. Prezzo fissato dal committente
 
@@ -9292,7 +9161,7 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 ###### Art. 664 e 665[^art_664-1]
 
-[^art_664-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713). Abrogati dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. (RU 2012 6679; FF 2008 1321).
+[^art_664-1]: Abrogati dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. (RU 2012 6679; FF 2008 1321).
 
 ###### Art. 665*a*[^art_665a-1]
 
@@ -15953,13 +15822,13 @@ II. La presente legge entrerà in vigore col 1° gennaio 1912. Conforme alla leg
 [^disposizioni_transitorie_della_legge_fed-2]: Le mod. possono essere consultate alla RU 27 377.
 [^disposizioni_transitorie_della_legge_fed-3]: [CS 1 168; RU 1962 848 art. 11 cpv. 3. RU 1978 688 art. 89 lett. b]
 
-##### Disposizioni finali della modificazione del 23 marzo 1962[^disposizioni_finali_della_modificazione_-1]
+## Disposizioni finali della modificazione del 23 marzo 1962[^disposizioni_finali_della_modificazione_-1]
 
 [^disposizioni_finali_della_modificazione_-1]: Introdotte dal n. II della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
 
-###### A. Privilegio nel fallimento
+### A. Privilegio nel fallimento
 
-###### Art. 1
+#### Art. 1
 
 Nell’articolo 219 della legge federale dell’11 aprile 1889[^art_1-1] sulla esecuzione e sul fallimento è aggiunta la disposizione seguente:
 
@@ -15968,9 +15837,9 @@ Nell’articolo 219 della legge federale dell’11 aprile 1889[^art_1-1] sulla e
 [^art_1-1]: RS 281.1
 [^art_1-2]: La mod. può essere consultata alla RU 1962 1085.
 
-###### B. Concorrenza sleale
+### B. Concorrenza sleale
 
-###### Art. 2
+#### Art. 2
 
 Negli articoli 1 e 13 della legge federale del 30 settembre 1943[^art_2-1] sulla concorrenza sleale, sono aggiunte le disposizioni seguenti (art. 1 lett. i e k; art. 13 lett. h e i):
 
@@ -15979,9 +15848,9 @@ Negli articoli 1 e 13 della legge federale del 30 settembre 1943[^art_2-1] sulla
 [^art_2-1]: [CS 2 935; RU 1970 308, 1978 2057. RU 1988 233 art. 28]
 [^art_2-2]: La mod. può essere consultata alla RU 1962 1085.
 
-###### C. Disposizioni transitorie
+### C. Disposizioni transitorie
 
-###### Art. 3
+#### Art. 3
 
 <sup>1</sup> Gli articoli 226*f* a 226*k*[^art_3-1] sono applicabili alle vendite a pagamento rateale conchiuse prima dell’entrata in vigore della presente legge.
 
@@ -15989,27 +15858,27 @@ Negli articoli 1 e 13 della legge federale del 30 settembre 1943[^art_2-1] sulla
 
 [^art_3-1]: Questi art. sono ora abrogati.
 
-###### D. Entrata <br>in vigore
+### D. Entrata <br>in vigore
 
-###### Art. 4
+#### Art. 4
 
 Il Consiglio federale stabilisce il giorno in cui la presente legge entra in vigore.
 
-##### Disposizioni transitorie della modifica del 16 dicembre 2005[^disposizioni_transitorie_della_modifica_-1]
+## Disposizioni transitorie della modifica del 16 dicembre 2005[^disposizioni_transitorie_della_modifica_-1]
 
 [^disposizioni_transitorie_della_modifica_-1]: Introdotte dal n. III della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 
-###### A. Regola <br>generale
+### A. Regola <br>generale
 
-###### Art. 1
+#### Art. 1
 
 <sup>1</sup> Il titolo finale del Codice civile si applica alla presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
 
 <sup>2</sup> Dall’entrata in vigore della nuova legge, le disposizioni della stessa si applicano anche alle società già esistenti.
 
-###### B. Termine di adeguamento
+### B. Termine di adeguamento
 
-###### Art. 2
+#### Art. 2
 
 <sup>1</sup> Le società a garanzia limitata che, al momento dell’entrata in vigore della presente legge, sono iscritte nel registro di commercio ma non sono conformi alle nuove disposizioni devono adeguare il loro statuto e i loro regolamenti entro due anni.
 
@@ -16019,9 +15888,9 @@ Il Consiglio federale stabilisce il giorno in cui la presente legge entra in vig
 
 <sup>4</sup> Le società anonime e le società cooperative iscritte nel registro di commercio al momento dell’entrata in vigore della presente legge e la cui ditta non è conforme alle nuove disposizioni, devono adeguare la loro ditta entro due anni. Trascorso tale termine, l’ufficiale del registro di commercio completa d’ufficio la ditta.
 
-###### C. Prestazione dei conferimenti
+### C. Prestazione dei conferimenti
 
-###### Art. 3
+#### Art. 3
 
 <sup>1</sup> Nelle società a garanzia limitata iscritte nel registro di commercio al momento dell’entrata in vigore della presente legge, i conferimenti che non sono stati eseguiti sino a concorrenza del prezzo di emissione dell’insieme delle quote sociali devono essere effettuati entro due anni.
 
@@ -16029,9 +15898,9 @@ Il Consiglio federale stabilisce il giorno in cui la presente legge entra in vig
 
 [^art_3-2]: RU 53 189
 
-###### D. Buoni di <br>partecipazione <br>e buoni di <br>godimento
+### D. Buoni di <br>partecipazione <br>e buoni di <br>godimento
 
-###### Art. 4
+#### Art. 4
 
 <sup>1</sup> Dopo due anni, le quote di società a garanzia limitata che hanno un valore nominale e figurano nel passivo del bilancio ma non conferiscono alcun diritto di voto (buoni di partecipazione) sono considerate quote sociali con identici diritti patrimoniali se non sono soppresse entro tale termine mediante una riduzione del capitale sociale. Se le quote sono soppresse, i partecipanti devono essere indennizzati sino a concorrenza del valore reale delle loro quote.
 
@@ -16039,65 +15908,67 @@ Il Consiglio federale stabilisce il giorno in cui la presente legge entra in vig
 
 <sup>3</sup> Dopo l’entrata in vigore della presente legge, le disposizioni relative ai buoni di godimento si applicano alle quote delle società a garanzia limitata che non figurano nel passivo del bilancio, anche se designate buoni di partecipazione. Tali quote non possono avere alcun valore nominale e devono essere designate buoni di godimento. La designazione dei titoli e lo statuto devono essere adeguati entro due anni.
 
-###### E. Quote sociali proprie
+### E. Quote sociali proprie
 
-###### Art. 5
+#### Art. 5
 
 Le società a garanzia limitata che hanno acquistato quote sociali proprie prima dell’entrata in vigore della presente legge devono, entro due anni, alienarle o sopprimerle mediante una riduzione del capitale sociale, sempreché il loro valore nominale complessivo ecceda il 10 per cento del capitale sociale.
 
-###### F. Obbligo <br>di effettuare <br>versamenti <br>suppletivi
+### F. Obbligo <br>di effettuare <br>versamenti <br>suppletivi
 
-###### Art. 6
+#### Art. 6
 
 <sup>1</sup> Gli obblighi statutari di effettuare versamenti suppletivi previsti prima dell’entrata in vigore della presente legge e che eccedono il doppio del valore nominale della quota sociale cui sono connessi restano validi e possono essere ridotti soltanto in applicazione della procedura prescritta nell’articolo 795*c*.
 
 <sup>2</sup> Per il rimanente, le nuove disposizioni si applicano dall’entrata in vigore della presente legge, segnatamente per quanto concerne la richiesta di versamenti suppletivi.
 
-###### G. Ufficio di <br>revisione
+### G. Ufficio di <br>revisione
 
-###### Art. 7
+#### Art. 7
 
 Le disposizioni della presente legge concernenti l’ufficio di revisione si applicano dal primo esercizio che comincia con l’entrata in vigore della presente legge o successivamente.
 
-###### H. Diritto di voto
+### H. Diritto di voto
 
-###### Art. 8
+#### Art. 8
 
 <sup>1</sup> Le società a garanzia limitata che, prima dell’entrata in vigore della presente legge, hanno determinato il diritto di voto indipendentemente dal valore nominale delle quote sociali non sono tenute ad adeguare le relative disposizioni alle esigenze di cui all’articolo 806.
 
 <sup>2</sup> In caso di emissione di nuove quote sociali, l’articolo 806 capoverso 2, secondo periodo, deve sempre essere rispettato.
 
-###### J. Adeguamento delle <br>maggioranze richieste dallo statuto
+### J. Adeguamento delle <br>maggioranze richieste dallo statuto
 
-###### Art. 9
+#### Art. 9
 
 Se una società a garanzia limitata ha semplicemente riprodotto nello statuto disposizioni del diritto previgente che prevedono maggioranze qualificate per le deliberazioni dell’assemblea dei soci, questa può, entro due anni, decidere a maggioranza assoluta dei voti rappresentati di adeguare tali disposizioni al nuovo diritto.
 
-###### K. Soppressione di azioni e di quote sociali in caso di <br>risanamento
+### K. Soppressione di azioni e di quote sociali in caso di <br>risanamento
 
-###### Art. 10
+#### Art. 10
 
 Se, prima dell’entrata in vigore della presente legge, il capitale azionario o il capitale sociale è stato ridotto a zero e nuovamente aumentato a fini di risanamento, i diritti societari degli azionisti o dei soci precedenti decadono al momento dell’entrata in vigore della presente legge.
 
-###### L. Diritto esclusivo di usare le ditte iscritte
+### L. Diritto esclusivo di usare le ditte iscritte
 
-###### Art. 11
+#### Art. 11
 
 Il diritto esclusivo di valersi delle ditte iscritte nel registro di commercio prima dell’entrata in vigore della presente legge è retto dall’articolo 951 del Codice delle obbligazioni nella versione del 18 dicembre 1936[^art_11-1].
 
-Disposizione transitoria della modifica del 17 giugno 2011[^art_11-2]
+[^art_11-1]: RU 53 189
+
+## Disposizione transitoria della modifica del 17 giugno 2011[^disposizione_transitoria_della_modifica_-1]
+
+[^disposizione_transitoria_della_modifica_-1]: RU 2011 5863; FF 2008 1321
 
 Le disposizioni della presente modifica si applicano a partire dal primo esercizio che comincia con l’entrata in vigore della presente legge o successivamente.
 
-Disposizione transitoria della modifica del <br>23 dicembre 2011[^art_11-3]
+## Disposizione transitoria della modifica del <br>23 dicembre 2011[^disposizione_transitoria_della_modifica_-2]
 
-[^art_11-1]: RU 53 189
-[^art_11-2]: RU 2011 5863; FF 2008 1321
-[^art_11-3]: RU 2012 6679; FF 2008 1321
+[^disposizione_transitoria_della_modifica_-2]: RU 2012 6679; FF 2008 1321
 
-###### A. Regola generale
+### A. Regola generale
 
-###### Art. 1
+#### Art. 1
 
 <sup>1</sup> Le disposizioni del titolo finale del Codice civile[^art_1-3] si applicano alla presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
 
@@ -16105,9 +15976,9 @@ Disposizione transitoria della modifica del <br>23 dicembre 2011[^art_11-3]
 
 [^art_1-3]: RS 210
 
-###### B. Contabilità commerciale e presentazione dei conti
+### B. Contabilità commerciale e presentazione dei conti
 
-###### Art. 2
+#### Art. 2
 
 <sup>1</sup> Le disposizioni del titolo trentesimosecondo si applicano per la prima volta all’esercizio che comincia due anni dopo l’entrata in vigore della presente modifica di legge.
 
@@ -16117,17 +15988,17 @@ Disposizione transitoria della modifica del <br>23 dicembre 2011[^art_11-3]
 
 <sup>4</sup> All’atto della prima applicazione delle disposizioni relative alla presentazione dei conti, l’impresa può rinunciare a indicare le cifre degli esercizi precedenti. All’atto della seconda applicazione vanno indicate soltanto le cifre dell’esercizio precedente. Qualora indichi le cifre degli esercizi anteriori, l’impresa può derogare al principio della continuità nella presentazione e nell’articolazione. Tale scelta va segnalata nell’allegato.
 
-##### Disposizioni finali dei titoli VIII e VIII[^disposizioni_finali_dei_titoli_viii_e_vi-1]
+## Disposizioni finali dei titoli VIII e VIII[^disposizioni_finali_dei_titoli_viii_e_vi-1]
 
 [^disposizioni_finali_dei_titoli_viii_e_vi-1]: Introdotte dal n. II della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 (RU 1990 802; FF 1985 I 1202).
 
-###### Art. 1
+### Art. 1
 
 Il decreto federale del 30 giugno 1972[^art_1-4] concernente provvedimenti contro gli abusi in materia di locazione è abrogato.
 
 [^art_1-4]: [RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
 
-###### Art. 2 a 4
+### Art. 2 a 4
 
 La legge federale del 4 ottobre 1985[^art_2-3] sull’affitto agricolo è modificata come segue:
 
@@ -16136,65 +16007,65 @@ La legge federale del 4 ottobre 1985[^art_2-3] sull’affitto agricolo è modifi
 [^art_2-3]: RS 221.213.2
 [^art_2-4]: Le mod. possono essere consultate alla RU 1990 802.
 
-###### Art. 5
+### Art. 5
 
 <sup>1</sup> Le disposizioni sulla protezione dalle disdette in materia di locazione e affitti di locali di abitazione e commerciali sono applicabili alle locazioni e agli affitti per i quali è data la disdetta dopo l’entrata in vigore della presente legge.
 
 <sup>2</sup> Se tuttavia la disdetta per una locazione o un affitto è stata data prima dell’entrata in vigore della presente legge ma con effetto posteriore all’entrata in vigore, i termini per contestarla e per presentare la richiesta di protrazione (art. 273) decorrono dall’entrata in vigore della legge.
 
-###### Art. 6
+### Art. 6
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-##### Disposizioni finali e transitorie del titolo X[^disposizioni_finali_e_transitorie_del_ti-1]
+## Disposizioni finali e transitorie del titolo X[^disposizioni_finali_e_transitorie_del_ti-1]
 
 [^disposizioni_finali_e_transitorie_del_ti-1]: Introdotte dal n. II della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
 
-###### Modificazione del CO
+### Modificazione del CO
 
-###### Art. 1
+#### Art. 1
 
 …[^art_1-5]
 
 [^art_1-5]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
 
-###### Modificazione del CC
+### Modificazione del CC
 
-###### Art. 2
+#### Art. 2
 
 …[^art_2-5]
 
 [^art_2-5]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
 
-###### Modificazione della legge sul contratto di <br>assicurazione
+### Modificazione della legge sul contratto di <br>assicurazione
 
-###### Art. 3
+#### Art. 3
 
 …[^art_3-3]
 
 [^art_3-3]: La mod. può essere consultata alla RU 1971 1461; FF 1968 II 177.
 
-###### Modificazione della legge <br>sull’agricoltura
+### Modificazione della legge <br>sull’agricoltura
 
-###### Art. 4
+#### Art. 4
 
 …[^art_4-1]
 
 [^art_4-1]: La mod. può essere consultata alla RU 1971 1461; FF 1968 II 177.
 
-###### Modificazione della legge sul lavoro
+### Modificazione della legge sul lavoro
 
-###### Art. 5
+#### Art. 5
 
 …[^art_5-1]
 
 [^art_5-1]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
 
-###### Abrogazione <br>di disposizioni <br>di diritto federale
+### Abrogazione <br>di disposizioni <br>di diritto federale
 
-###### Art. 6
+#### Art. 6
 
 All’entrata in vigore della presente legge sono abrogati:
 
@@ -16224,9 +16095,9 @@ All’entrata in vigore della presente legge sono abrogati:
 [^art_6-11]: Questo art. ha ora un nuovo testo.
 [^art_6-12]: RS 822.11
 
-###### Adattamento di rapporti giuridici sorti sotto il <br>diritto anteriore
+### Adattamento di rapporti giuridici sorti sotto il <br>diritto anteriore
 
-###### Art. 7
+#### Art. 7
 
 <sup>1</sup> I contratti di lavoro (contratti individuali, normali o collettivi di lavoro) già esistenti all’entrata in vigore della presente legge devono essere adattati alle sue disposizioni entro un anno; trascorso questo termine, la nuova legge si applica a tutti i contratti di lavoro.
 
@@ -16235,19 +16106,19 @@ All’entrata in vigore della presente legge sono abrogati:
 [^art_7-1]: ° gen. 1972.
 [^art_7-2]: Nuovo testo giusta il n. I della LF del 25 giu. 1976, in vigore dal 1° gen. 1977 (RU 1976 1972; FF 1976 I 1245).
 
-###### Entrata in vigore
+### Entrata in vigore
 
-###### Art. 8
+#### Art. 8
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-##### Disposizioni finali del capo quarto del titolo XIII[^disposizioni_finali_del_capo_quarto_del_-1]
+## Disposizioni finali del capo quarto del titolo XIII[^disposizioni_finali_del_capo_quarto_del_-1]
 
 [^disposizioni_finali_del_capo_quarto_del_-1]: Introdotte dal n. II della LF del 4 feb. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 815).
 
-###### A. Regime <br>transitorio
+### A. Regime <br>transitorio
 
-###### Art. 1
+#### Art. 1
 
 <sup>1</sup> Gli articoli 418*d* capoverso 1, 418*f* capoverso 1, 418*k* capoverso 2, 418*o*, 418*p*, 418*r* e 418*s*, si applicano immediatamente ai contratti di agenzia già conchiusi al momento dell’entrata in vigore della nuova legge.
 
@@ -16255,21 +16126,21 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 <sup>3</sup> Salvo convenzione contraria, le disposizioni del presente capo saranno parimente applicabili, trascorso il termine di due anni, ai contratti già conchiusi al momento dell’entrata in vigore della nuova legge da persone che esercitano l’attività di agente solo accessoriamente.
 
-###### B. Privilegio nel fallimento
+### B. Privilegio nel fallimento
 
-###### Art. 2
+#### Art. 2
 
 …[^art_2-6]
 
 [^art_2-6]: La mod. può essere consultata alla RU 1949 I 815.
 
-###### C. Attuazione
+### C. Attuazione
 
-###### Art. 3
+#### Art. 3
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-##### Disposizioni transitorie del titolo XX[^disposizioni_transitorie_del_titolo_xx-1]
+## Disposizioni transitorie del titolo XX[^disposizioni_transitorie_del_titolo_xx-1]
 
 [^disposizioni_transitorie_del_titolo_xx-1]: Introdotte dal n. II della LF del 10 dic. 1941, in vigore dal 1° lug. 1942 (RU 58 303; FF 1940 149).
 
@@ -16291,23 +16162,23 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 [^disposizioni_transitorie_del_titolo_xx-2]: RS 631.0
 [^disposizioni_transitorie_del_titolo_xx-3]: Nuovo testo giusta il n. 2 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
 
-##### Disposizioni finali e transitorie dei titoli XXIV a XXXIII[^disposizioni_finali_e_transitorie_dei_ti-1]
+## Disposizioni finali e transitorie dei titoli XXIV a XXXIII[^disposizioni_finali_e_transitorie_dei_ti-1]
 
 [^disposizioni_finali_e_transitorie_dei_ti-1]: Introdotte dalla LF del 18 dic. 1936, in vigore dal 1° lug. 1937 (RU 53 189; FF 1931 539, 1932 201).
 
-###### A. Riferimento al titolo finale
+### A. Riferimento al titolo finale
 
-###### Art. 1
+#### Art. 1
 
 Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^art_1-6] valgono anche per la presente legge.
 
 [^art_1-6]: RS 210
 
-###### B. Adattamento al nuovo diritto delle società <br>anteriori
+### B. Adattamento al nuovo diritto delle società <br>anteriori
 
-###### I. In genere
+#### I. In genere
 
-###### Art. 2
+##### Art. 2
 
 <sup>1</sup> Le società anonime, le società in accomandita per azioni e le società cooperative che sono iscritte nel registro di commercio al momento dell’attuazione della presente legge, ma non rispondono alle prescrizioni di questa, devono, entro il termine di cinque anni, porre il loro statuto in consonanza alle nuove disposizioni.
 
@@ -16317,9 +16188,9 @@ Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 190
 
 <sup>4</sup> Per le società mutue d’assicurazione e le società cooperative di credito, il Consiglio federale può, in singoli casi, prorogare l’applicazione del diritto anteriore. La domanda dev’essergli presentata entro tre anni dall’attuazione della legge.
 
-###### II. Fondi di <br>beneficenza
+#### II. Fondi di <br>beneficenza
 
-###### Art. 3
+##### Art. 3
 
 Le società anonime, le società in accomandita per azioni e le società cooperative che abbiano, prima dell’attuazione di questa legge, destinato in modo manifesto beni a creare e sostenere istituzioni di beneficenza[^art_3-4] a favore d’impiegati, di operai o, nel caso della cooperativa, anche di soci, devono, entro cinque anni, porre questi fondi in consonanza alle norme degli articoli 673[^art_3-5] e 862[^art_3-6].
 
@@ -16327,29 +16198,29 @@ Le società anonime, le società in accomandita per azioni e le società coopera
 [^art_3-5]: Questo art. ha ora un nuovo testo.
 [^art_3-6]: Questo art. ha ora un nuovo testo.
 
-###### Art. 4[^art_4-2]
+##### Art. 4[^art_4-2]
 
 [^art_4-2]: Abrogato dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 
-###### C. Norme <br>riguardanti <br>il bilancio
+### C. Norme <br>riguardanti <br>il bilancio
 
-###### I. Deroga in <br>caso di crisi <br>economica
+#### I. Deroga in <br>caso di crisi <br>economica
 
-###### Art. 5
+##### Art. 5
 
 <sup>1</sup> Quando difficoltà economiche straordinarie lo richiedano, il Consiglio federale ha la facoltà di emanare norme che consentano a chi è tenuto di allestire un bilancio di non seguire tutte le regole poste dalla presente legge. La decisione del Consiglio federale dev’essere pubblicata.
 
 <sup>2</sup> Se nell’allestimento d’un bilancio fu applicata una siffatta decisione del Consiglio federale, deve esserne fatta menzione nel bilancio.
 
-###### II. …
+#### II. …
 
-###### Art. 6[^art_6-13]
+##### Art. 6[^art_6-13]
 
 [^art_6-13]: Privo d’oggetto.
 
-###### D. <br>Responsabilità dei soci delle società <br>cooperative
+### D. <br>Responsabilità dei soci delle società <br>cooperative
 
-###### Art. 7
+#### Art. 7
 
 <sup>1</sup> Le modificazioni che la presente legge arreca alla responsabilità dei soci delle società cooperative non menomano i diritti dei creditori esistenti al momento della sua attuazione.
 
@@ -16359,25 +16230,25 @@ Le società anonime, le società in accomandita per azioni e le società coopera
 
 [^art_7-3]: RU 27 377
 
-###### E. Ditte
+### E. Ditte
 
-###### Art. 8
+#### Art. 8
 
 <sup>1</sup> Le ditte esistenti al momento dell’attuazione della presente legge, che non fossero conformi alle sue disposizioni, possono continuare a sussistere invariate per due anni.
 
 <sup>2</sup> In caso di qualsiasi modificazione prima che sia trascorso questo termine, esse devono tuttavia essere poste in consonanza alla legge nuova.
 
-###### F. Titoli di <br>credito anteriormente emessi
+### F. Titoli di <br>credito anteriormente emessi
 
-###### I. Titoli <br>nominativi
+#### I. Titoli <br>nominativi
 
-###### Art. 9
+##### Art. 9
 
 I libretti di cassa di risparmio e di deposito, i buoni di risparmio e di deposito emessi come titoli nominativi prima della attuazione delle presente legge sono sottoposti alle norme dell’articolo 977 sull’ammortamento anche quando il debitore non si era espressamente riservato nel titolo il diritto di pagare validamente senza presentazione del medesimo e senza ammortamento.
 
-###### II. Azioni
+#### II. Azioni
 
-###### 1. Valore <br>nominale
+##### 1. Valore <br>nominale
 
 ###### Art. 10
 
@@ -16386,7 +16257,7 @@ Il valore nominale d’azioni emesse prima dell’attuazione della presente legg
 - 1. mantenuto, anche se inferiori a cento franchi;
 - 2. diminuito a meno di cento franchi, purché ciò avvenga entro il termine di tre anni dall’attuazione della presente legge ed in occasione di una riduzione del capitale sociale.
 
-###### 2. Azioni al portatore non <br>interamente <br>liberate
+##### 2. Azioni al portatore non <br>interamente <br>liberate
 
 ###### Art. 11
 
@@ -16394,64 +16265,64 @@ Il valore nominale d’azioni emesse prima dell’attuazione della presente legg
 
 <sup>2</sup> I diritti e le obbligazioni dei loro sottoscrittori e dei loro acquirenti sono regolati dal diritto anteriore.
 
-###### III. Cambiali ed assegni bancari
+#### III. Cambiali ed assegni bancari
 
-###### Art. 12
+##### Art. 12
 
 Le cambiali e gli assegni bancari emessi prima dell’attuazione della presente legge soggiacciono interamente al diritto anteriore.
 
-###### G. Comunione dei creditori
+### G. Comunione dei creditori
 
-###### Art. 13
+#### Art. 13
 
 Le disposizioni dell’ordinanza del 20 febbraio 1918[^art_13-2] concernente la comunione dei creditori nei prestiti in obbligazioni e dei decreti completivi del Consiglio federale[^art_13-3] rimangono in vigore per i casi ai quali esse furono applicate.
 
 [^art_13-2]: [RU 34 249, 35 396, 36 599 933. CS 2 193 in fine, disp. fin. cap. II tit. XXXIV n. 4]
 [^art_13-3]: [RU 51 779, 53 459, 57 1595, 58 978, 62 1105, 63 1348]
 
-###### H. …
+### H. …
 
-###### Art. 14[^art_14-3]
+#### Art. 14[^art_14-3]
 
 [^art_14-3]: Abrogato dal n. I lett. *c* dell’all. alla LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
 
-###### J. Modificazioni della legge sulla esecuzione e sul fallimento
+### J. Modificazioni della legge sulla esecuzione e sul fallimento
 
-###### Art. 15
+#### Art. 15
 
 …[^art_15-1]
 
 [^art_15-1]: Le mod. possono essere consultate alla RU 53 189.
 
-###### K. Rapporto <br>con la legge <br>su le banche
+### K. Rapporto <br>con la legge <br>su le banche
 
-###### I. Riserva <br>generale
+#### I. Riserva <br>generale
 
-###### Art. 16
+##### Art. 16
 
 Rimangono riservate le norme della legge federale dell’8 novembre 1934[^art_16-1] su le banche e le casse di risparmio.
 
 [^art_16-1]: RS 952.0
 
-###### II. <br>Modificazione di alcune norme
+#### II. <br>Modificazione di alcune norme
 
-###### Art. 17
+##### Art. 17
 
 …[^art_17-1]
 
 [^art_17-1]: Le mod. possono essere consultate alla RU 53 189.
 
-###### L. Abrogazione di diritto civile federale
+### L. Abrogazione di diritto civile federale
 
-###### Art. 18
+#### Art. 18
 
 Con l’attuazione della presente legge rimangono abrogate le disposizioni del diritto civile federale incompatibili con essa, in ispecie la parte terza del Codice federale delle obbligazioni del 14 giugno 1881[^art_18-1], intitolata: «Delle società di commercio, delle cartevalori e delle ditte commerciali (art. 552 a 715 e 720 a 880).
 
 [^art_18-1]: [RU 5 577, 11 490; CS 2 770 art. 103 cpv. 1. CS 2 3 tit. fin. art. 60 cpv. 2]
 
-###### M. Attuazioni della presente legge
+### M. Attuazioni della presente legge
 
-###### Art. 19
+#### Art. 19
 
 <sup>1</sup> La presente legge sarà attuata il 1° luglio 1937.
 
@@ -16461,23 +16332,23 @@ Con l’attuazione della presente legge rimangono abrogate le disposizioni del d
 
 [^art_19-1]: Questo capo è stato messo in vigore nel testo del 1° apr. 1949. Per il testo primitivo vedi RU 53 189.
 
-##### Disposizioni finali del titolo XXVI[^disposizioni_finali_del_titolo_xxvi-1]
+## Disposizioni finali del titolo XXVI[^disposizioni_finali_del_titolo_xxvi-1]
 
 [^disposizioni_finali_del_titolo_xxvi-1]: Introdotte dal n. III della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
-###### A. Titolo finale del Codice civile
+### A. Titolo finale del Codice civile
 
-###### Art. 1
+#### Art. 1
 
 Il titolo finale del Codice civile[^art_1-7] è applicabile parimenti alla presente legge.
 
 [^art_1-7]: RS 210
 
-###### B. Adeguamento alla nuova <br>disciplina legale
+### B. Adeguamento alla nuova <br>disciplina legale
 
-###### I. In genere
+#### I. In genere
 
-###### Art. 2
+##### Art. 2
 
 <sup>1</sup> Le società anonime e le società in accomandita per azioni che alla data dell’entrata in vigore della presente legge sono iscritte nel registro di commercio, ma non sono conformi alle nuove disposizioni legali, sono tenute ad adeguare, entro cinque anni, il loro statuto alle nuove norme.
 
@@ -16485,9 +16356,9 @@ Il titolo finale del Codice civile[^art_1-7] è applicabile parimenti alla prese
 
 <sup>3</sup> Le altre disposizioni statutarie incompatibili con la nuova disciplina legale rimangono in vigore fino al loro adeguamento, ma non oltre un periodo superiore a cinque anni.
 
-###### II. Disposizioni particolari
+#### II. Disposizioni particolari
 
-###### 1. Buoni di <br>partecipazione <br>e di godimento
+##### 1. Buoni di <br>partecipazione <br>e di godimento
 
 ###### Art. 3
 
@@ -16497,13 +16368,13 @@ Il titolo finale del Codice civile[^art_1-7] è applicabile parimenti alla prese
 
 <sup>3</sup> I titoli diversi da quelli menzionati nel capoverso 1 soggiacciono alle nuove disposizioni sui buoni di godimento anche laddove siano designati come buoni di partecipazione. Entro cinque anni, essi devono essere designati conformemente al nuovo diritto e non devono più indicare un valore nominale. Lo statuto va modificato in modo corrispondente. Rimane salva la conversione in buoni di partecipazione.
 
-###### 2. Rifiuto <br>dell’acquirente di azioni nominative
+##### 2. Rifiuto <br>dell’acquirente di azioni nominative
 
 ###### Art. 4
 
 In complemento all’articolo 685*d* capoverso 1, la società può, in virtù di una disposizione statutaria, rifiutare l’acquirente di azioni nominative quotate in borsa, in quanto e finché il riconoscimento potrebbe impedire alla società di fornire la prova richiesta dalla legislazione federale in materia di composizione della cerchia degli azionisti.
 
-###### 3. Azioni con diritto di voto privilegiato
+##### 3. Azioni con diritto di voto privilegiato
 
 ###### Art. 5
 
@@ -16511,15 +16382,15 @@ Le società che, in applicazione dell’articolo 10 delle disposizioni finali e 
 
 [^art_5-2]: Vedi qui avanti.
 
-###### 4. Maggioranze qualificate
+##### 4. Maggioranze qualificate
 
 ###### Art. 6
 
 Qualora una società abbia ripreso nello statuto, riproducendo semplicemente disposizioni del diritto previgente, disposizioni che richiedono, per determinate deliberazioni, una maggioranza qualificata, essa può, entro un anno dall’entrata in vigore della presente legge, decidere, con maggioranza assoluta dei voti rappresentati nell’assemblea generale, di adattare le predette disposizioni al nuovo diritto.
 
-###### C. <br>Modificazione di leggi federali
+### C. <br>Modificazione di leggi federali
 
-###### Art. 7
+#### Art. 7
 
 Sono modificate:
 
@@ -16527,19 +16398,19 @@ Sono modificate:
 
 [^art_7-4]: Le mod. possono essere consultate alla RU 1992 733.
 
-###### D. Referendum
+### D. Referendum
 
-###### Art. 8
+#### Art. 8
 
 La presente legge sottostà al referendum facoltativo.
 
-###### E. Entrata <br>in vigore
+### E. Entrata <br>in vigore
 
-###### Art. 9
+#### Art. 9
 
 Il Consiglio federale determina l’entrata in vigore.
 
-##### Disposizioni finali del capo secondo del titolo XXXIV[^disposizioni_finali_del_capo_secondo_del-1]
+## Disposizioni finali del capo secondo del titolo XXXIV[^disposizioni_finali_del_capo_secondo_del-1]
 
 [^disposizioni_finali_del_capo_secondo_del-1]: Introdotte dal n. II della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 822).
 
