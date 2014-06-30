@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20140101/de"
-version_date: "2014-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20140701/de"
+version_date: "2014-07-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Januar 2014)
+vom 30. März 1911 (Stand am 1. Juli 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2359,13 +2359,11 @@ Im Übrigen finden auf den Grundstückkauf die Bestimmungen über den Fahrniskau
 
 <sup>2</sup> Ebenso gilt der Kauf als genehmigt, wenn der Käufer den Preis ohne Vorbehalt ganz oder zum Teile bezahlt oder über die Sache in anderer Weise verfügt, als es zur Prüfung nötig ist.
 
-###### C. Teilzahlungsgeschäfte
-
-###### I. …
-
 ###### Art. 226[^art_226-1]
 
 [^art_226-1]: Aufgehoben durch Ziff. I des BG vom 23. März 1962, mit Wirkung seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
+
+##### C. …
 
 ###### Art. 226*a*–226*d*[^art_226a-1]
 
@@ -2391,141 +2389,13 @@ Im Übrigen finden auf den Grundstückkauf die Bestimmungen über den Fahrniskau
 
 [^art_227-1]: Aufgehoben durch Ziff. I des BG vom 23. März 1962, mit Wirkung seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
 
-###### II. Der Vorauszahlungsvertrag
+###### Art. 227*a–*227*i*[^art_227a-1]
 
-###### 1. Begriff, Form und Inhalt
-
-###### Art. 227*a*[^art_227a-1]
-
-<sup>1</sup> Beim Kauf mit ratenweiser Vorauszahlung verpflichtet sich der Käufer, den Kaufpreis für eine bewegliche Sache zum voraus in Teilzahlungen zu entrichten, und der Verkäufer, die Sache dem Käufer nach der Zahlung des Kaufpreises zu übergeben.
-
-<sup>2</sup> Der Vorauszahlungsvertrag ist nur gültig, wenn er in schriftlicher Form abgeschlossen wird und folgende Angaben enthält:
-
-- 1. den Namen und den Wohnsitz der Parteien;
-- 2. den Gegenstand des Kaufes;
-- 3. die Gesamtforderung des Verkäufers;
-- 4. die Zahl, die Höhe und die Fälligkeit der Vorauszahlungen sowie die Vertragsdauer;
-- 5. die zur Entgegennahme der Vorauszahlungen befugte Bank;
-- 6. den dem Käufer geschuldeten Zins;
-- 7. [^art_227a-2] das Recht des Käufers, innert sieben Tagen den Verzicht auf den Vertragsabschluss zu erklären;
-- 8. das Recht des Käufers, den Vertrag zu kündigen, sowie das dabei zu zahlende Reugeld;
-- 9. den Ort und das Datum der Vertragsunterzeichnung.
-
-[^art_227a-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
-[^art_227a-2]: Fassung gemäss Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
-
-###### 2. Rechte und Pflichten der <br>Parteien
-
-###### a. Sicherung <br>der Vorauszahlungen
-
-###### Art. 227*b*[^art_227b-1]
-
-<sup>1</sup> Bei einem überjährigen oder auf unbestimmte Zeit abgeschlossenen Vertrag hat der Käufer die Vorauszahlungen an eine dem Bankengesetz vom 8. November 1934[^art_227b-2] unterstellte Bank zu leisten. Sie sind einem auf seinen Namen lautenden Spar-, Depositen- oder Einlagekonto gutzuschreiben und in der üblichen Höhe zu verzinsen.
-
-<sup>2</sup> Die Bank hat die Interessen beider Parteien zu wahren. Auszahlungen bedürfen der Zustimmung der Vertragsparteien; diese kann nicht im Voraus erteilt werden.
-
-<sup>3</sup> Der Verkäufer verliert bei einer Kündigung des Vertrages durch den Käufer gemäss Artikel 227*f* alle Ansprüche diesem gegenüber.[^art_227b-3]
-
-[^art_227b-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
-[^art_227b-2]: SR 952.0
-[^art_227b-3]: Fassung gemäss Anhang Ziff. 6 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-
-###### b. Bezugsrecht des Käufers
-
-###### Art. 227*c*[^art_227c-1]
-
-<sup>1</sup> Der Käufer ist berechtigt, jederzeit gegen Zahlung des ganzen Kaufpreises die Übergabe der Kaufsache zu verlangen; er hat dabei dem Verkäufer die üblichen Lieferfristen einzuräumen, wenn dieser die Kaufsache erst beschaffen muss.
-
-<sup>2</sup> …[^art_227c-2]
-
-<sup>3</sup> Hat der Käufer mehrere Sachen gekauft oder sich das Recht zur Auswahl vorbehalten, so ist er befugt, die Ware in Teillieferungen abzurufen, es sei denn, es handle sich um eine Sachgesamtheit. Ist nicht der ganze Kaufpreis beglichen worden, so kann der Verkäufer nur dann zu Teillieferungen verpflichtet werden, wenn ihm 10 Prozent der Restforderung als Sicherheit verbleiben.[^art_227c-3]
-
-[^art_227c-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
-[^art_227c-2]: Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
-[^art_227c-3]: Fassung gemäss Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
-
-###### c. Zahlung des Kaufpreises
-
-###### Art. 227*d*[^art_227d-1]
-
-Bei einem überjährigen oder auf unbestimmte Zeit abgeschlossenen Vertrag ist der Kaufpreis bei der Übergabe der Kaufsache zu begleichen, doch kann der Käufer schon beim Abruf der Ware dem Verkäufer aus seinem Guthaben Beträge bis zu einem Drittel des Kaufpreises freigeben. Eine Verpflichtung hierzu darf nicht beim Vertragsabschluss ausbedungen werden.
-
-[^art_227d-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
-
-###### d. Preisbestimmung
-
-###### Art. 227*e*[^art_227e-1]
-
-<sup>1</sup> Wird der Kaufpreis bei Vertragsabschluss bestimmt, so ist der Vorbehalt einer Nachforderung ungültig.
-
-<sup>2</sup> Ist der Käufer verpflichtet, für einen Höchstbetrag Ware nach seiner Wahl zu beziehen, deren Preis nicht schon im Vertrag bestimmt wurde, so ist ihm die gesamte Auswahl zu den üblichen Barkaufpreisen anzubieten.
-
-<sup>3</sup> Abweichende Vereinbarungen sind nur wirksam, sofern sie sich für den Käufer als günstig erweisen.
-
-[^art_227e-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
-
-###### 3. Beendigung des Vertrages
-
-###### a. Kündigungsrecht
-
-###### Art. 227*f*[^art_227f-1]
-
-<sup>1</sup> Einen überjährigen oder auf unbestimmte Zeit abgeschlossenen Vertrag kann der Käufer bis zum Abruf der Ware jederzeit kündigen.
-
-<sup>2</sup> Ein vom Käufer dabei zu zahlendes Reugeld darf 21/2 bzw. 5 Prozent der Gesamtforderung des Verkäufers nicht übersteigen und höchstens 100 bzw. 250 Franken betragen, je nachdem, ob die Kündigung innert Monatsfrist seit Vertragsabschluss oder später erfolgt. Anderseits hat der Käufer Anspruch auf Rückgabe der vorausbezahlten Beträge samt den üblichen Bankzinsen, soweit sie das Reugeld übersteigen.
-
-<sup>3</sup> Wird ein Vertrag wegen des Todes oder der dauernden Erwerbsunfähigkeit des Käufers oder wegen des Verlustes der Vorauszahlungen gekündigt oder weil der Verkäufer sich weigert, den Vertrag zu handelsüblichen Bedingungen durch einen Abzahlungsvertrag zu ersetzen, so kann kein Reugeld verlangt werden.
-
-[^art_227f-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
-
-###### b. Vertragsdauer
-
-###### Art. 227*g*[^art_227g-1]
-
-<sup>1</sup> Die Pflicht zur Leistung von Vorauszahlungen endigt nach fünf Jahren.
-
-<sup>2</sup> Hat der Käufer bei einem überjährigen oder auf unbestimmte Zeit abgeschlossenen Vertrag die Kaufsache nach acht Jahren nicht abgerufen, so erlangt der Verkäufer nach unbenütztem Ablauf einer Mahnfrist von drei Monaten die gleichen Ansprüche wie bei einer Kündigung des Käufers.
-
-[^art_227g-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
-
-###### 4. Verzug <br>des Käufers
-
-###### Art. 227*h*[^art_227h-1]
-
-<sup>1</sup> Beim Verzug des Käufers mit einer oder mehreren Vorauszahlungen kann der Verkäufer lediglich die fälligen Raten fordern; sind jedoch zwei Vorauszahlungen, die zusammen mindestens einen Zehntel der Gesamtforderung ausmachen, oder ist eine einzige Vorauszahlung, die mindestens einen Viertel der Gesamtforderung ausmacht, oder ist die letzte Vorauszahlung verfallen, so ist er überdies befugt, nach unbenütztem Ablauf einer Mahnfrist von einem Monat vom Vertrag zurückzutreten.
-
-<sup>2</sup> Tritt der Verkäufer von einem Vertrag zurück, dessen Dauer höchstens ein Jahr beträgt, so kann er vom Käufer nur einen angemessenen Kapitalzins sowie Ersatz für eine seit Vertragsabschluss eingetretene Wertverminderung der Kaufsache beanspruchen. Eine allfällige Konventionalstrafe darf 10 Prozent des Barkaufpreises nicht übersteigen.[^art_227h-2]
-
-<sup>3</sup> Hat der Käufer bei einem überjährigen Vertrag die Kaufsache abgerufen, so kann der Verkäufer einen angemessenen Kapitalzins sowie Ersatz für eine seit dem Abruf eingetretene Wertverminderung verlangen. Eine allfällige Konventionalstrafe darf 10 Prozent des Kaufpreises nicht übersteigen.
-
-<sup>4</sup> Ist jedoch die Kaufsache schon geliefert worden, so ist jeder Teil verpflichtet, die empfangenen Leistungen zurückzuerstatten. Der Verkäufer hat überdies Anspruch auf einen angemessenen Mietzins und eine Entschädigung für ausserordentliche Abnützung der Sache. Er kann jedoch nicht mehr fordern, als er bei der rechtzeitigen Erfüllung des Vertrages erhielte.[^art_227h-3]
-
-[^art_227h-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
-[^art_227h-2]: Fassung gemäss Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
-[^art_227h-3]: Fassung gemäss Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
-
-###### 5. Geltungsbereich
-
-###### Art. 227*i*[^art_227i-1]
-
-Die Artikel 227*a*–227*h* finden keine Anwendung, wenn der Käufer als Einzelunternehmen oder als Zeichnungsberechtigter eines Einzelunternehmens oder einer Handelsgesellschaft im Handelsregister eingetragen ist oder wenn sich der Kauf auf Gegenstände bezieht, die nach ihrer Beschaffenheit vorwiegend für einen Gewerbebetrieb oder vorwiegend für berufliche Zwecke bestimmt sind.
-
-[^art_227i-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-
-###### 6. Anwendung <br>des Konsumkreditgesetzes
+[^art_227a-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Ziff. I des BG vom 13. Dez. 2013 (Aufhebung der Bestimmungen zum Vorauszahlungsvertrag), mit Wirkung seit 1. Juli 2014 (AS 2014 869; BBl 2013 4631 5793).
 
 ###### Art. 228[^art_228-1]
 
-Folgende für den Konsumkreditvertrag geltenden Bestimmungen des Bundesgesetzes vom 23. März 2001[^art_228-2] über den Konsumkredit gelten auch für den Vorauszahlungsvertrag:
-
-- a. Artikel 13 (Zustimmung des gesetzlichen Vertreters);
-- b. Artikel 16 (Widerrufsrecht);
-- c. Artikel 19 (Einreden);
-- d. Artikel 20 (Zahlung und Sicherheit in Form von Wechseln);
-- e. Artikel 21 (Mangelhafte Erfüllung des Erwerbsvertrags).
-
-[^art_228-1]: Fassung gemäss Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
-[^art_228-2]: SR 221.214.1
+[^art_228-1]: Aufgehoben durch Ziff. I des BG vom 13. Dez. 2013 (Aufhebung der Bestimmungen zum Vorauszahlungsvertrag), mit Wirkung seit 1. Juli 2014 (AS 2014 869; BBl 2013 4631 5793).
 
 ##### D. Versteigerung
 
@@ -5748,7 +5618,7 @@ Die dem Besteller bei Mangelhaftigkeit des Werkes gegebenen Rechte fallen dahin,
 
 <sup>1</sup> Die Ansprüche des Bestellers wegen Mängel des Werkes verjähren mit Ablauf von zwei Jahren nach der Abnahme des Werkes. Soweit jedoch Mängel eines beweglichen Werkes, das bestimmungsgemäss in ein unbewegliches Werk integriert worden ist, die Mangelhaftigkeit des Werkes verursacht haben, beträgt die Verjährungsfrist fünf Jahre.
 
-<sup>2</sup> Die Ansprüche des Bestellers eines unbeweglichen Werkes wegen allfälliger Mängel des Werkes verjähren gegen den Unternehmer sowie gegen den Architekten oder den Ingenieur, die zum Zwecke der <br> <br> <br>Erstellung Dienste geleistet haben, mit Ablauf von fünf Jahren seit der Abnahme des Werkes.
+<sup>2</sup> Die Ansprüche des Bestellers eines unbeweglichen Werkes wegen allfälliger Mängel des Werkes verjähren gegen den Unternehmer sowie gegen den Architekten oder den Ingenieur, die zum Zwecke der Erstellung Dienste geleistet haben, mit Ablauf von fünf Jahren seit der Abnahme des Werkes.
 
 <sup>3</sup> Im Übrigen kommen die Regeln für die Verjährung der entsprechenden Ansprüche des Käufers sinngemäss zur Anwendung.
 

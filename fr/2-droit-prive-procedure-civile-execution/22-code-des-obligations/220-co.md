@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20140101/fr"
-version_date: "2014-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20140701/fr"
+version_date: "2014-07-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er janvier 2014)
+du 30 mars 1911 (Etat le 1er juillet 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2373,9 +2373,7 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 [^art_226-1]: Abrogé par le ch. I de la LF du 23 mars 1962, avec effet au 1er janv. 1963 (RO 1962 1082; FF 1960 I 537).
 
-##### C. Vente à <br>tempérament
-
-###### I. …
+##### C. …
 
 ###### Art. 226*a* à 226*d*[^art_226a-1]
 
@@ -2383,7 +2381,7 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 ###### Art. 226*e*[^art_226e-1]
 
-[^art_226e-1]: Introduit par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogé par le ch. I de la LF du 14 déc. 1990, avec effet au 1er juillet 1991 (RO 1991 974; FF 1989 III 1189, 1990 I 108).
+[^art_226e-1]: Introduit par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogé par le ch. I de la LF du 14 déc. 1990, avec effet au 1er juil. 1991 (RO 1991 974; FF 1989 III 1189, 1990 I 108).
 
 ###### Art. 226*f* à 226*k*[^art_226f-1]
 
@@ -2401,142 +2399,13 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 [^art_227-1]: Abrogé par le ch. I de la LF du 23 mars 1962, avec effet au 1er janv. 1963 (RO 1962 1082; FF 1960 I 537).
 
-###### II. La vente avec paiements <br>préalables
+###### Art. 227*a* à 227*i*[^art_227a-1]
 
-###### 1. Définition; forme et contenu du contrat
-
-###### Art. 227*a*[^art_227a-1]
-
-<sup>1</sup> Dans la vente avec paiements préalables, l’acheteur s’oblige à acquitter d’avance par acomptes le prix de vente d’une chose mobilière et le vendeur à remettre la chose à l’acheteur après paiement de ce prix.
-
-<sup>2</sup> Le contrat de vente avec paiements préalables n’est valable que s’il est conclu par écrit et contient les indications suivantes:
-
-- 1. le nom et le domicile des parties;
-- 2. l’objet de la vente;
-- 3. la créance globale du vendeur;
-- 4. le nombre, le montant et l’échéance des paiements préalables, ainsi que la durée du contrat;
-- 5. la banque habilitée à recevoir les paiements préalables;
-- 6. l’intérêt dû à l’acheteur;
-- 7. [^art_227a-2] le droit de l’acheteur de déclarer au vendeur, dans le délai de sept jours, qu’il renonce à la conclusion du contrat;
-- 8. le droit de dénonciation de l’acheteur, ainsi que le dédit à payer de ce fait;
-- 9. le lieu et la date de la signature du contrat.
-
-[^art_227a-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537).
-[^art_227a-2]: Nouvelle teneur selon le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
-
-###### 2. Droits et <br>obligations des parties
-
-###### a. Sûreté des paiements <br>préalables
-
-###### Art. 227*b*[^art_227b-1]
-
-<sup>1</sup> Lorsque le contrat est conclu pour plus d’une année ou pour une durée indéterminée, l’acheteur doit effectuer les paiements préalables à une banque mentionnée dans le contrat et soumise à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^art_227b-2]. Ces paiements sont portés sur un compte d’épargne ou de dépôt établi à son nom et produisant l’intérêt usuel.
-
-<sup>2</sup> La banque doit sauvegarder les intérêts des deux parties. Des retraits d’argent sont subordonnés au consentement des parties; ce consentement ne peut pas être donné d’avance.
-
-<sup>3</sup> Si l’acheteur dénonce le contrat en application de l’art. 227*f*, le vendeur perd tous ses droits envers lui.[^art_227b-3]
-
-[^art_227b-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537).
-[^art_227b-2]: RS 952.0
-[^art_227b-3]: Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-
-###### b. Droit de l’acheteur <br>d’exiger la livraison
-
-###### Art. 227*c*[^art_227c-1]
-
-<sup>1</sup> L’acheteur peut en tout temps exiger la livraison de la chose contre paiement du prix de vente entier; il doit toutefois accorder au vendeur les délais de livraison usuels si celui-ci doit d’abord se procurer la chose.
-
-<sup>2</sup> …[^art_227c-2]
-
-<sup>3</sup> Lorsque l’acheteur a acquis plusieurs choses ou s’est réservé le droit de choisir, il peut se les faire remettre par livraisons partielles, à moins que la chose ne forme un ensemble. Lorsque le prix de vente n’est pas entièrement versé, le vendeur ne peut être tenu à des livraisons partielles que s’il lui reste à titre de sûreté 10 % du solde de la créance.[^art_227c-3]
-
-[^art_227c-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537).
-[^art_227c-2]: Abrogé par le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, avec effet au 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
-[^art_227c-3]: Nouvelle teneur selon le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
-
-###### c. Paiement du prix
-
-###### Art. 227*d*[^art_227d-1]
-
-Lorsque le contrat est conclu pour plus d’une année ou pour une durée indéterminée, le prix de vente doit être acquitté lors de la livraison de la chose. L’acheteur peut cependant déjà libérer en faveur du vendeur son avoir jusqu’à concurrence du tiers du prix de vente au moment où il se fait livrer la chose. Un engagement en ce sens ne peut pas être stipulé lors de la conclusion du contrat.
-
-[^art_227d-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537).
-
-###### d. Fixation du prix
-
-###### Art. 227*e*[^art_227e-1]
-
-<sup>1</sup> Si le prix de vente est fixé lors de la conclusion du contrat, toute clause prévoyant un supplément de prix est nulle.
-
-<sup>2</sup> Lorsque l’acheteur s’est engagé à acquérir à son choix, jusqu’à concurrence d’un montant déterminé, des choses dont le prix n’est pas déjà fixé dans le contrat, le vendeur doit lui soumettre le choix complet aux prix usuels dans la vente au comptant.
-
-<sup>3</sup> Les conventions contraires n’ont effet qu’en tant qu’elles sont plus favorables à l’acheteur.
-
-[^art_227e-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537).
-
-###### 3. Fin du contrat
-
-###### a. Droit de <br>dénonciation
-
-###### Art. 227*f*[^art_227f-1]
-
-<sup>1</sup> Jusqu’au moment où il se fait livrer la chose, l’acheteur peut en tout temps dénoncer le contrat dont la durée dépasse une année ou est indéterminée.
-
-<sup>2</sup> Le dédit à payer par l’acheteur qui dénonce le contrat ne peut pas dépasser 2,5 % ou 5 % de la créance globale du vendeur, ni excéder 100 francs ou 250 francs, suivant que la dénonciation intervient dans le délai d’un mois dès la conclusion du contrat ou plus tard. D’autre part, l’acheteur a droit au remboursement de ses paiements préalables, avec intérêt au taux bancaire usuel, dans la mesure où ils excèdent le montant du dédit.
-
-<sup>3</sup> Aucun dédit ne peut être exigé si le contrat est dénoncé parce que l’acheteur est décédé ou est devenu durablement incapable de gagner, que les paiements préalables sont perdus ou encore que le vendeur refuse de remplacer le contrat par une vente par acomptes aux conditions usuelles.
-
-[^art_227f-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537).
-
-###### b. Durée du <br>contrat
-
-###### Art. 227*g*[^art_227g-1]
-
-<sup>1</sup> L’obligation d’effectuer des paiements préalables prend fin après cinq ans.
-
-<sup>2</sup> Lorsque dans le cas d’un contrat conclu pour plus d’une année ou pour une durée indéterminée, l’acheteur n’a pas réclamé la chose après huit ans, le vendeur a, après l’expiration d’un délai de trois mois, les mêmes droits que si l’acheteur avait dénoncé le contrat.
-
-[^art_227g-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537).
-
-###### 4. Demeure de l’acheteur
-
-###### Art. 227*h*[^art_227h-1]
-
-<sup>1</sup> Lorsque l’acheteur est en demeure pour un ou plusieurs paiements préalables, le vendeur ne peut exiger que les paiements échus; toutefois, lorsque deux paiements représentant ensemble au moins le dixième de la créance globale ou un seul paiement préalable représentant au moins le quart de cette créance ou encore le dernier paiement sont échus, le vendeur est en outre en droit de résilier le contrat après l’expiration d’un délai d’un mois.
-
-<sup>2</sup> Le vendeur qui résilie un contrat conclu pour une année au plus ne peut exiger de l’acheteur qu’un intérêt équitable sur le capital et une indemnité pour la moins-value subie par la chose depuis la conclusion du contrat. Si une peine conventionnelle a été prévue, elle ne peut dépasser 10 % du prix de vente au comptant.[^art_227h-2]
-
-<sup>3</sup> Si, dans le cas d’un contrat conclu pour plus d’une année, l’acheteur a demandé la livraison de la chose, le vendeur peut exiger un intérêt équitable sur le capital et une indemnité pour la moins-value subie entre-temps par la chose. Si une peine conventionnelle a été prévue, elle ne peut pas excéder 10 % du prix de vente.
-
-<sup>4</sup> Si la chose a déjà été livrée, les parties sont tenues de restituer les prestations qu’elles se sont faites. Le vendeur peut en outre réclamer un loyer équitable et une indemnité pour la détérioration de la chose. Il ne peut cependant exiger plus que ce qu’il aurait obtenu si le contrat avait été exécuté à temps.[^art_227h-3]
-
-[^art_227h-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082; FF 1960 I 537).
-[^art_227h-2]: Nouvelle teneur selon le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
-[^art_227h-3]: Nouvelle teneur selon le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
-
-###### 5. Champ <br>d’application
-
-###### Art. 227*i*[^art_227i-1]
-
-Les art. 227*a* à 227*h* ne sont pas applicables lorsque l’acheteur est inscrit au registre du commerce comme entreprise individuelle ou comme personne autorisée à signer pour une entreprise individuelle ou une société commerciale ou lorsque la vente se rapporte à des objets qui, par leur nature, sont destinés surtout à une entreprise artisanale ou industrielle ou à un usage professionnel.
-
-[^art_227i-1]: Introduit par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-###### 6. Application de la loi fédérale sur le crédit à la consommation
+[^art_227a-1]: Introduits par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogés par le ch. I de la LF du 13 déc. 2013 (Abrogation des dispositions sur la vente avec paiements préalables), avec effet au 1er juil. 2014 (RO 2014 869; FF 2013 4139 5221).
 
 ###### Art. 228[^art_228-1]
 
-Les dispositions suivantes de la loi du 23 mars 2001 sur le crédit à la consommation[^art_228-2] sont applicables à la vente avec paiements préalables:
-
-- a. art. 13 (Consentement du représentant légal)[^art_228-3];
-- b. art. 16 (Droit de révocation);
-- c. art. 19 (Exceptions du consommateur);
-- d. art. 20 (Paiement et garantie sous forme de lettres de change);
-- e. art. 21 (Exécution défectueuse du contrat d’acquisition).
-
-[^art_228-1]: Nouvelle teneur selon le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
-[^art_228-2]: RS 221.214.1
-[^art_228-3]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+[^art_228-1]: Abrogé par le ch. I de la LF du 13 déc. 2013 (Abrogation des dispositions sur la vente avec paiements préalables), avec effet au 1er juil. 2014 (RO 2014 869; FF 2013 4139 5221).
 
 ##### D. Enchères
 
@@ -7341,7 +7210,7 @@ La caution peut requérir des sûretés du débiteur et, si la dette est exigibl
 
 ###### Art. 507
 
-<sup>1</sup> La caution est subrogée aux droits du créancier à concurrence de ce qu’elle lui a pavé. Elle peut les exercer dès l’exigibilité de la dette.
+<sup>1</sup> La caution est subrogée aux droits du créancier à concurrence de ce qu’elle lui a payé. Elle peut les exercer dès l’exigibilité de la dette.
 
 <sup>2</sup> Sauf convention contraire, elle n’acquiert cependant les droits de gage et autres sûretés garantissant la créance que s’ils existaient au moment du cautionnement ou ont été constitués dans la suite par le débiteur spécialement pour cette créance. Si la caution, s’étant acquittée partiellement, n’est subrogée qu’à une partie d’un droit de gage, la partie restant au créancier est de rang préférable à celle de la caution.
 
@@ -8911,7 +8780,7 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 <sup>1</sup> L’assemblée générale peut décider une augmentation conditionnelle de son capital en accordant dans ses statuts le droit d’acquérir des actions nouvelles (droit de conversion ou d’option) aux créanciers de nouvelles obligations d’emprunt ou d’obligations semblables contre la société ou les sociétés membres de son groupe ainsi qu’aux travailleurs.
 
-<sup>2</sup> Le capital-actions augmente de plein droit au moment et dans la mesure ou le droit de conversion ou d’option est exercé et que les obligations d’apport sont remplies par compensation ou en espèces.
+<sup>2</sup> Le capital-actions augmente de plein droit au moment et dans la mesure où le droit de conversion ou d’option est exercé et que les obligations d’apport sont remplies par compensation ou en espèces.
 
 <sup>3</sup> Les dispositions de la loi du 8 novembre 1934 sur les banques[^art_653-2] concernant le capital convertible sont réservées.[^art_653-3]
 
