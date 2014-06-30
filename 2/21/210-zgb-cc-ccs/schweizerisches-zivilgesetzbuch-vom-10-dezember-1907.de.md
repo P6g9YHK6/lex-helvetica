@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20130701/de"
-version_date: "2013-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20140701/de"
+version_date: "2014-07-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 1. Juli 2013)
+vom 10. Dezember 1907 (Stand am 1. Juli 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -370,6 +370,8 @@ Volljährige unter umfassender Beistandschaft haben ihren Wohnsitz am Sitz der E
 <sup>4</sup> Die Kantone bezeichnen eine Stelle, die im Krisenfall die sofortige Ausweisung der verletzenden Person aus der gemeinsamen Wohnung verfügen kann, und regeln das Verfahren.
 
 [^art_28b-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983 (AS 1984 778; BBl 1982 II 636). Fassung gemäss Ziff. I des BG vom 23. Juni 2006 (Schutz der Persönlichkeit gegen Gewalt, Drohungen oder Nachstellungen), in Kraft seit 1. Juli 2007 (AS 2007 137; BBl 2005 6871 6897).
+
+###### 3. …
 
 ###### Art. 28*c–*28*f*[^art_28c-1]
 
@@ -1295,7 +1297,7 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 - 22. den versicherbaren Lohn und das versicherbare Einkommen (Art. 79*c*),
 - 23. die Information der Versicherten (Art. 86*b*).[^art_89a-18]
 
-[^art_89a-1]: Ursprünglich Art. 89bis. Eingefügt durch Ziff. II des BG vom 21. März 1958, in Kraft seit 1. Juli 1958 (AS 1958 379; BBl 1956 II 825).
+[^art_89a-1]: Eingefügt durch Ziff. II des BG vom 21. März 1958, in Kraft seit 1. Juli 1958 (AS 1958 379; BBl 1956 II 825). Bis zum Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht) am 1. Jan. 2013 (AS 2011 725): Art. 89<sup>bis</sup>*.*
 [^art_89a-2]: SR 220
 [^art_89a-3]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
 [^art_89a-4]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
@@ -1815,15 +1817,20 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 ###### I. Elternrechte <br>und -pflichten
 
-###### Art. 133
+###### Art. 133[^art_133-1]
 
-<sup>1</sup> Das Gericht teilt die elterliche Sorge einem Elternteil zu und regelt nach den Bestimmungen über die Wirkungen des Kindesverhältnisses den Anspruch auf persönlichen Verkehr und den Unterhaltsbeitrag des andern Elternteils. Der Unterhaltsbeitrag kann über den Eintritt der Volljährigkeit hinaus festgelegt werden.[^art_133-1]
+<sup>1</sup> Das Gericht regelt die Elternrechte und -pflichten nach den Bestimmungen über die Wirkungen des Kindesverhältnisses. Insbesondere regelt es:
 
-<sup>2</sup> Für die Zuteilung der elterlichen Sorge und die Regelung des persönlichen Verkehrs sind alle für das Kindeswohl wichtigen Umstände massgebend; auf einen gemeinsamen Antrag der Eltern und, soweit tunlich, auf die Meinung des Kindes ist Rücksicht zu nehmen.
+- 1. die elterliche Sorge;
+- 2. die Obhut;
+- 3. den persönlichen Verkehr (Art. 273) oder die Betreuungsanteile; und
+- 4. den Unterhaltsbeitrag.
 
-<sup>3</sup> Haben die Eltern sich in einer genehmigungsfähigen Vereinbarung über ihre Anteile an der Betreuung des Kindes und die Verteilung der Unterhaltskosten verständigt, so belässt das Gericht auf gemeinsamen Antrag beiden Eltern die elterliche Sorge, sofern dies mit dem Kindeswohl vereinbar ist.
+<sup>2</sup> Es beachtet alle für das Kindeswohl wichtigen Umstände. Es berücksichtigt einen gemeinsamen Antrag der Eltern und, soweit tunlich, die Meinung des Kindes.
 
-[^art_133-1]: Fassung des zweiten Satzes gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+<sup>3</sup> Es kann den Unterhaltsbeitrag über den Eintritt der Volljährigkeit hinaus festlegen.
+
+[^art_133-1]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 
 ###### II. Veränderung <br>der Verhältnisse
 
@@ -1831,13 +1838,15 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>1</sup> Auf Begehren eines Elternteils, des Kindes oder der Kindesschutzbehörde ist die Zuteilung der elterlichen Sorge neu zu regeln, wenn dies wegen wesentlicher Veränderung der Verhältnisse zum Wohl des Kindes geboten ist.
 
-<sup>2</sup> Die Voraussetzungen für eine Änderung des Unterhaltsbeitrages oder des Anspruchs auf persönlichen Verkehr richten sich nach den Bestimmungen über die Wirkungen des Kindesverhältnisses.
+<sup>2</sup> Die Voraussetzungen für eine Änderung der übrigen Elternrechte und -pflichten richten sich nach den Bestimmungen über die Wirkungen des Kindesverhältnisses.[^art_134-1]
 
-<sup>3</sup> Sind sich die Eltern einig oder ist ein Elternteil verstorben, so ist die Kindesschutzbehörde für die Neuregelung der elterlichen Sorge und die Genehmigung eines Unterhaltsvertrages zuständig. In den übrigen Fällen entscheidet das für die Abänderung des Scheidungsurteils zuständige Gericht.
+<sup>3</sup> Sind sich die Eltern einig, so ist die Kindesschutzbehörde für die Neuregelung der elterlichen Sorge, der Obhut und die Genehmigung eines Unterhaltsvertrages zuständig. In den übrigen Fällen entscheidet das für die Abänderung des Scheidungsurteils zuständige Gericht.[^art_134-2]
 
-<sup>4</sup> Hat das Gericht über die Änderung der elterlichen Sorge oder des Unterhaltsbeitrages für das minderjährige Kind zu befinden, so regelt es nötigenfalls auch den persönlichen Verkehr neu; in den andern Fällen entscheidet die Kindesschutzbehörde über die Änderung des persönlichen Verkehrs.[^art_134-1]
+<sup>4</sup> Hat das Gericht über die Änderung der elterlichen Sorge, der Obhut oder des Unterhaltsbeitrages für das minderjährige Kind zu befinden, so regelt es nötigenfalls auch den persönlichen Verkehr oder die Betreuungsanteile neu; in den andern Fällen entscheidet die Kindesschutzbehörde über die Änderung des persönlichen Verkehrs oder der Betreuungsanteile.[^art_134-3]
 
-[^art_134-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_134-1]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^art_134-2]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^art_134-3]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 
 ##### Vierter Abschnitt: …
 
@@ -2048,15 +2057,16 @@ Erfüllt ein Ehegatte seine Unterhaltspflicht gegenüber der Familie nicht, so k
 
 <sup>3</sup> Untersagt es einem Ehegatten, über ein Grundstück zu verfügen, lässt es dies von Amtes wegen im Grundbuch anmerken.
 
-###### 6. Veränderung <br>der Verhältnisse
+###### 6. Änderung der Verhältnisse
 
 ###### Art. 179[^art_179-1]
 
-<sup>1</sup> Verändern sich die Verhältnisse, so passt das Gericht auf Begehren eines Ehegatten die Massnahmen an oder hebt sie auf, wenn ihr Grund weggefallen ist; in Bezug auf den persönlichen Verkehr und die Kindesschutzmassnahmen bleibt die Zuständigkeit der Kindesschutzbehörde vorbehalten.
+<sup>1</sup> Ändern sich die Verhältnisse, so passt das Gericht auf Begehren eines Ehegatten die Massnahmen an oder hebt sie auf, wenn ihr Grund weggefallen ist. Die Bestimmungen über die Änderung der Verhältnisse bei Scheidung gelten sinngemäss.[^art_179-2]
 
 <sup>2</sup> Nehmen die Ehegatten das Zusammenleben wieder auf, so fallen die für das Getrenntleben angeordneten Massnahmen mit Ausnahme der Gütertrennung und der Kindesschutzmassnahmen dahin.
 
 [^art_179-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^art_179-2]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 
 #### Sechster Titel:[^sechster_titel_das_güterrecht_der_ehegat-1] Das Güterrecht der Ehegatten
 
@@ -2150,7 +2160,7 @@ Wird über einen Ehegatten, der in Gütergemeinschaft lebt, der Konkurs eröffne
 
 Ist ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld betrieben und sein Anteil am Gesamtgut gepfändet worden, so kann die Aufsichtsbehörde in Betreibungssachen beim Gericht die Anordnung der Gütertrennung verlangen.
 
-###### Begehren
+###### b. Begehren
 
 ###### Art. 190
 
@@ -3224,14 +3234,15 @@ Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in
 
 ###### Art. 270*a*[^art_270a-1]
 
-<sup>1</sup> Sind die Eltern nicht miteinander verheiratet, so erhält das Kind den Ledignamen der Mutter.
+<sup>1</sup> Steht die elterliche Sorge einem Elternteil zu, so erhält das Kind dessen Ledignamen. Steht die elterliche Sorge den Eltern gemeinsam zu, so bestimmen sie, welchen ihrer Ledignamen ihre Kinder tragen sollen.
 
-<sup>2</sup> Überträgt die Kindesschutzbehörde beiden Eltern die elterliche Sorge, so können diese innerhalb eines Jahres gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass das Kind den Ledignamen des Vaters tragen soll.[^art_270a-2]
+<sup>2</sup> Wird die gemeinsame elterliche Sorge nach der Geburt des ersten Kindes begründet, so können die Eltern innerhalb eines Jahres seit deren Begründung gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass das Kind den Ledignamen des anderen Elternteils trägt. Diese Erklärung gilt für alle gemeinsamen Kinder, unabhängig von der Zuteilung der elterlichen Sorge.
 
-<sup>3</sup> Die gleiche Erklärung kann der Vater abgeben, wenn er alleiniger Inhaber der elterlichen Sorge wird.
+<sup>3</sup> Steht die elterliche Sorge keinem Elternteil zu, so erhält das Kind den Ledignamen der Mutter.
 
-[^art_270a-1]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^art_270a-2]: AS 2012 3227
+<sup>4</sup> Änderungen bei der Zuteilung der elterlichen Sorge bleiben ohne Auswirkungen auf den Namen. Vorbehalten bleiben die Bestimmungen über die Namensänderung.
+
+[^art_270a-1]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht) (AS 2012 2569; BBl 2009 7573 7581). Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 
 ###### III. Zustimmung des Kindes
 
@@ -3305,11 +3316,12 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 <sup>1</sup> Für Anordnungen über den persönlichen Verkehr ist die Kindesschutzbehörde am Wohnsitz des Kindes zuständig und, sofern sie Kindesschutzmassnahmen getroffen hat oder trifft, diejenige an seinem Aufenthaltsort.
 
-<sup>2</sup> Teilt das Gericht nach den Bestimmungen über die Ehescheidung und den Schutz der ehelichen Gemeinschaft die elterliche Sorge oder die Obhut zu, oder hat es über die Änderung dieser Zuteilung oder des Unterhaltsbeitrages zu befinden, so regelt es auch den persönlichen Verkehr.
+<sup>2</sup> Regelt das Gericht nach den Bestimmungen über die Ehescheidung und den Schutz der ehelichen Gemeinschaft die elterliche Sorge, die Obhut oder den Unterhaltsbeitrag, so regelt es auch den persönlichen Verkehr.[^art_275-2]
 
 <sup>3</sup> Bestehen noch keine Anordnungen über den Anspruch von Vater und Mutter, so kann der persönliche Verkehr nicht gegen den Willen der Person ausgeübt werden, welcher die elterliche Sorge oder Obhut zusteht.
 
 [^art_275-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^art_275-2]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 
 ###### E. Information <br>und Auskunft
 
@@ -3516,61 +3528,94 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 [^dritter_abschnitt_die_elterliche_sorge-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1). Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
 
-###### A. Voraussetzungen
-
-###### I. Im <br>Allgemeinen
+###### A. Grundsätze
 
 ###### Art. 296[^art_296-1]
 
-<sup>1</sup> Die Kinder stehen, solange sie minderjährig sind, unter elterlicher Sorge.
+<sup>1</sup> Die elterliche Sorge dient dem Wohl des Kindes.
 
-<sup>2</sup> Eltern, die minderjährig sind oder unter umfassender Beistandschaft stehen, haben keine elterliche Sorge.
+<sup>2</sup> Die Kinder stehen, solange sie minderjährig sind, unter der gemeinsamen elterlichen Sorge von Vater und Mutter.
 
-[^art_296-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+<sup>3</sup> Minderjährigen Eltern sowie Eltern unter umfassender Beistandschaft steht keine elterliche Sorge zu. Werden die Eltern volljährig, so kommt ihnen die elterliche Sorge zu. Wird die umfassende Beistandschaft aufgehoben, so entscheidet die Kindesschutzbehörde entsprechend dem Kindeswohl über die Zuteilung der elterlichen Sorge.
 
-###### II. Verheiratete <br>Eltern
+[^art_296-1]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+
+###### Abis. Tod eines Elternteils
 
 ###### Art. 297[^art_297-1]
 
-<sup>1</sup> Während der Ehe üben die Eltern die elterliche Sorge gemeinsam aus.
+<sup>1</sup> Üben die Eltern die elterliche Sorge gemeinsam aus und stirbt ein Elternteil, so steht die elterliche Sorge dem überlebenden Elternteil zu.
 
-<sup>2</sup> Wird der gemeinsame Haushalt aufgehoben oder die Ehe getrennt, so kann das Gericht die elterliche Sorge einem Ehegatten allein zuteilen.
+<sup>2</sup> Stirbt der Elternteil, dem die elterliche Sorge allein zustand, so überträgt die Kindesschutzbehörde die elterliche Sorge auf den überlebenden Elternteil oder bestellt dem Kind einen Vormund, je nachdem, was zur Wahrung des Kindeswohls besser geeignet ist.
 
-<sup>3</sup> Nach dem Tode eines Ehegatten steht die elterliche Sorge dem überlebenden Ehegatten zu; bei Scheidung entscheidet das Gericht nach den Bestimmungen über die Ehescheidung.
+[^art_297-1]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 
-[^art_297-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-
-###### III. Unverheiratete Eltern
-
-###### 1. Im <br>Allgemeinen
+###### Ater. Scheidung und andere eherechtliche Verfahren
 
 ###### Art. 298[^art_298-1]
 
-<sup>1</sup> Sind die Eltern nicht verheiratet, so steht die elterliche Sorge der Mutter zu.
+<sup>1</sup> In einem Scheidungs- oder Eheschutzverfahren überträgt das Gericht einem Elternteil die alleinige elterliche Sorge, wenn dies zur Wahrung des Kindeswohls nötig ist.
 
-<sup>2</sup> Ist die Mutter minderjährig oder gestorben, ist ihr die elterliche Sorge entzogen oder steht sie unter umfassender Beistandschaft, so überträgt die Kindesschutzbehörde die elterliche Sorge dem Vater oder bestellt dem Kind einen Vormund, je nachdem, was das Wohl des Kindes erfordert.[^art_298-2]
+<sup>2</sup> Es kann sich auch auf eine Regelung der Obhut, des persönlichen Verkehrs oder der Betreuungsanteile beschränken, wenn keine Aussicht besteht, dass sich die Eltern diesbezüglich einigen.
 
-<sup>3</sup> Auf gemeinsamen Antrag der Eltern kann die Kindesschutzbehörde die elterliche Sorge von einem Elternteil auf den anderen übertragen.[^art_298-3]
+<sup>3</sup> Es fordert die Kindesschutzbehörde auf, dem Kind einen Vormund zu bestellen, wenn weder die Mutter noch der Vater für die Übernahme der elterlichen Sorge in Frage kommt.
 
-[^art_298-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^art_298-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^art_298-3]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_298-1]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 
-###### 2. Gemeinsame <br>elterliche Sorge
+###### Aquater. Anerkennung und Vaterschaftsurteil
+
+###### I. Gemeinsame Erklärung der Eltern
 
 ###### Art. 298*a*[^art_298a-1]
 
-<sup>1</sup> Haben die Eltern sich in einer genehmigungsfähigen Vereinbarung über ihre Anteile an der Betreuung des Kindes und die Verteilung der Unterhaltskosten verständigt, so überträgt ihnen die Kindesschutzbehörde auf gemeinsamen Antrag die elterliche Sorge, sofern dies mit dem Kindeswohl vereinbar ist.
+<sup>1</sup> Sind die Eltern nicht miteinander verheiratet und anerkennt der Vater das Kind oder wird das Kindesverhältnis durch Urteil festgestellt und die gemeinsame elterliche Sorge nicht bereits im Zeitpunkt des Urteils verfügt, so kommt die gemeinsame elterliche Sorge aufgrund einer gemeinsamen Erklärung der Eltern zustande.
 
-<sup>2</sup> Auf Begehren eines Elternteils oder des Kindes oder von Amtes wegen regelt die Kindesschutzbehörde die Zuteilung neu, wenn dies wegen wesentlicher Veränderung der Verhältnisse zum Wohl des Kindes geboten ist.[^art_298a-2]
+<sup>2</sup> In der Erklärung bestätigen die Eltern, dass sie:
 
-<sup>3</sup> Stirbt ein Elternteil und ist die elterliche Sorge gemeinsam ausgeübt worden, so steht sie dem überlebenden Elternteil zu.[^art_298a-3]
+- 1. bereit sind, gemeinsam die Verantwortung für das Kind zu übernehmen; und
+- 2. sich über die Obhut und den persönlichen Verkehr oder die Betreuungsanteile sowie über den Unterhaltsbeitrag für das Kind verständigt haben.
 
-[^art_298a-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^art_298a-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^art_298a-3]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+<sup>3</sup> Vor der Abgabe der Erklärung können sich die Eltern von der Kindesschutzbehörde beraten lassen.
 
-###### IV. Stiefeltern
+<sup>4</sup> Geben die Eltern die Erklärung zusammen mit der Anerkennung ab, so richten sie sie an das Zivilstandsamt. Eine spätere Erklärung haben sie an die Kindesschutzbehörde am Wohnsitz des Kindes zu richten.
+
+<sup>5</sup> Bis die Erklärung vorliegt, steht die elterliche Sorge allein der Mutter zu.
+
+[^art_298a-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998 (AS 1999 1118; BBl 1996 I 1). Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+
+###### II. Entscheid der Kindesschutzbehörde
+
+###### Art. 298*b*[^art_298b-1]
+
+<sup>1</sup> Weigert sich ein Elternteil, die Erklärung über die gemeinsame elterliche Sorge abzugeben, so kann der andere Elternteil die Kindesschutzbehörde am Wohnsitz des Kindes anrufen.
+
+<sup>2</sup> Die Kindesschutzbehörde verfügt die gemeinsame elterliche Sorge, sofern nicht zur Wahrung des Kindeswohls an der alleinigen elterlichen Sorge der Mutter festzuhalten oder die alleinige elterliche Sorge dem Vater zu übertragen ist.
+
+<sup>3</sup> Zusammen mit dem Entscheid über die elterliche Sorge regelt die Kindesschutzbehörde die übrigen strittigen Punkte. Vorbehalten bleibt die Klage auf Leistung des Unterhalts.
+
+<sup>4</sup> Ist die Mutter minderjährig oder steht sie unter umfassender Beistandschaft, so weist die Kindesschutzbehörde die elterliche Sorge dem Vater zu oder bestellt dem Kind einen Vormund, je nachdem, was zur Wahrung des Kindeswohls besser geeignet ist.
+
+[^art_298b-1]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+
+###### III. Vaterschaftsklage
+
+###### Art. 298*c*[^art_298c-1]
+
+Heisst das Gericht eine Vaterschaftsklage gut, so verfügt es die gemeinsame elterliche Sorge, sofern nicht zur Wahrung des Kindeswohls an der alleinigen elterlichen Sorge der Mutter festzuhalten oder die alleinige elterliche Sorge dem Vater zu übertragen ist.
+
+[^art_298c-1]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+
+###### IV. Veränderung der Verhältnisse
+
+###### Art. 298*d*[^art_298d-1]
+
+<sup>1</sup> Auf Begehren eines Elternteils, des Kindes oder von Amtes wegen regelt die Kindesschutzbehörde die Zuteilung der elterlichen Sorge neu, wenn dies wegen wesentlicher Änderung der Verhältnisse zur Wahrung des Kindeswohls nötig ist.
+
+<sup>2</sup> Sie kann sich auf die Regelung der Obhut, des persönlichen Verkehrs oder der Betreuungsanteile beschränken.
+
+[^art_298d-1]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+
+###### Aquinquies. Stiefeltern
 
 ###### Art. 299[^art_299-1]
 
@@ -3578,7 +3623,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 [^art_299-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
-###### V. Pflegeeltern
+###### Asexies. Pflegeeltern
 
 ###### Art. 300[^art_300-1]
 
@@ -3596,6 +3641,11 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 <sup>1</sup> Die Eltern leiten im Blick auf das Wohl des Kindes seine Pflege und Erziehung und treffen unter Vorbehalt seiner eigenen Handlungsfähigkeit die nötigen Entscheidungen.
 
+<sup>1bis</sup> Der Elternteil, der das Kind betreut, kann allein entscheiden, wenn:
+
+- 1. die Angelegenheit alltäglich oder dringlich ist;
+- 2. der andere Elternteil nicht mit vernünftigem Aufwand zu erreichen ist.[^art_301-2]
+
 <sup>2</sup> Das Kind schuldet den Eltern Gehorsam; die Eltern gewähren dem Kind die seiner Reife entsprechende Freiheit der Lebensgestaltung und nehmen in wichtigen Angelegenheiten, soweit tunlich, auf seine Meinung Rücksicht.
 
 <sup>3</sup> Das Kind darf ohne Einwilligung der Eltern die häusliche Gemeinschaft nicht verlassen; es darf ihnen auch nicht widerrechtlich entzogen werden.
@@ -3603,8 +3653,28 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 <sup>4</sup> Die Eltern geben dem Kind den Vornamen.
 
 [^art_301-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_301-2]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 
-###### II. Erziehung
+###### II. Bestimmung des Aufenthaltsortes
+
+###### Art. 301*a*[^art_301a-1]
+
+<sup>1</sup> Die elterliche Sorge schliesst das Recht ein, den Aufenthaltsort des Kindes zu bestimmen.
+
+<sup>2</sup> Üben die Eltern die elterliche Sorge gemeinsam aus und will ein Elternteil den Aufenthaltsort des Kindes wechseln, so bedarf dies der Zustimmung des andern Elternteils oder der Entscheidung des Gerichts oder der Kindesschutzbehörde, wenn:
+
+- a. der neue Aufenthaltsort im Ausland liegt; oder
+- b. der Wechsel des Aufenthaltsortes erhebliche Auswirkungen auf die Ausübung der elterlichen Sorge und den persönlichen Verkehr durch den andern Elternteil hat.
+
+<sup>3</sup> Übt ein Elternteil die elterliche Sorge allein aus und will er den Aufenthaltsort des Kindes wechseln, so muss er den anderen Elternteil rechtzeitig darüber informieren.
+
+<sup>4</sup> Dieselbe Informationspflicht hat ein Elternteil, der seinen eigenen Wohnsitz wechseln will.
+
+<sup>5</sup> Soweit dies erforderlich ist, verständigen sich die Eltern unter Wahrung des Kindeswohls über eine Anpassung der Regelung der elterlichen Sorge, der Obhut, des persönlichen Verkehrs und des Unterhaltsbeitrages. Können sie sich nicht einigen, entscheidet das Gericht oder die Kindesschutzbehörde.
+
+[^art_301a-1]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+
+###### III. Erziehung
 
 ###### Art. 302[^art_302-1]
 
@@ -3616,7 +3686,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 [^art_302-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
-###### III. Religiöse <br>Erziehung
+###### IV. Religiöse <br>Erziehung
 
 ###### Art. 303[^art_303-1]
 
@@ -3628,11 +3698,11 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 [^art_303-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
-###### IV. Vertretung
+###### V. Vertretung
 
-###### 1. Dritten <br>gegenüber
+###### 1. Dritten gegenüber
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 304[^art_304-1]
 
@@ -3689,33 +3759,22 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ###### II. Beistandschaft
 
-###### 1. Im <br>Allgemeinen
-
 ###### Art. 308[^art_308-1]
 
 <sup>1</sup> Erfordern es die Verhältnisse, so ernennt die Kindesschutzbehörde dem Kind einen Beistand, der die Eltern in ihrer Sorge um das Kind mit Rat und Tat unterstützt.
 
-<sup>2</sup> Sie kann dem Beistand besondere Befugnisse übertragen, namentlich die Vertretung des Kindes bei der Wahrung seines Unterhalts <br>
-
-anspruches und anderer Rechte und die Überwachung des persönlichen Verkehrs.
+<sup>2</sup> Sie kann dem Beistand besondere Befugnisse übertragen, namentlich die Vertretung des Kindes bei der Feststellung der Vaterschaft, bei der Wahrung seines Unterhaltsanspruches und anderer Rechte und die Überwachung des persönlichen Verkehrs.[^art_308-2]
 
 <sup>3</sup> Die elterliche Sorge kann entsprechend beschränkt werden.
 
 [^art_308-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-
-###### 2. Feststellung <br>der Vaterschaft
+[^art_308-2]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 
 ###### Art. 309[^art_309-1]
 
-<sup>1</sup> Sobald eine unverheiratete Frau während der Schwangerschaft die Kindesschutzbehörde darum ersucht oder diese von der Niederkunft Kenntnis erhält, wird dem Kind ein Beistand ernannt, der für die Feststellung des Kindesverhältnisses zum Vater zu sorgen und die Mutter in der nach den Umständen gebotenen Weise zu beraten und zu betreuen hat.
+[^art_309-1]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), mit Wirkung seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 
-<sup>2</sup> Die gleiche Anordnung trifft die Kindesschutzbehörde, wenn ein Kindesverhältnis infolge Anfechtung beseitigt worden ist.
-
-<sup>3</sup> Ist das Kindesverhältnis festgestellt oder die Vaterschaftsklage binnen zwei Jahren seit der Geburt nicht erhoben worden, so hat die Kindesschutzbehörde auf Antrag des Beistandes darüber zu entscheiden, ob die Beistandschaft aufzuheben oder andere Kindesschutzmassnahmen anzuordnen seien.
-
-[^art_309-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-
-###### III. Aufhebung <br>der elterlichen <br>Obhut
+###### III. Aufhebung des Aufenthaltsbestimmungsrechts
 
 ###### Art. 310[^art_310-1]
 
@@ -3735,7 +3794,7 @@ anspruches und anderer Rechte und die Überwachung des persönlichen Verkehrs.
 
 <sup>1</sup> Sind andere Kindesschutzmassnahmen erfolglos geblieben oder erscheinen sie von vornherein als ungenügend, so entzieht die Kindesschutzbehörde die elterliche Sorge:[^art_311-2]
 
-- 1. Wenn die Eltern wegen Unerfahrenheit, Krankheit, Gebrechen, Ortsabwesenheit oder ähnlichen Gründen ausserstande sind, die elterliche Sorge pflichtgemäss auszuüben;
+- 1. [^art_311-3] wenn die Eltern wegen Unerfahrenheit, Krankheit, Gebrechen, Abwesenheit, Gewalttätigkeit oder ähnlichen Gründen ausserstande sind, die elterliche Sorge pflichtgemäss auszuüben;
 - 2. wenn die Eltern sich um das Kind nicht ernstlich gekümmert oder ihre Pflichten gegenüber dem Kinde gröblich verletzt haben.
 
 <sup>2</sup> Wird beiden Eltern die Sorge entzogen, so erhalten die Kinder einen Vormund.
@@ -3744,6 +3803,7 @@ anspruches und anderer Rechte und die Überwachung des persönlichen Verkehrs.
 
 [^art_311-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^art_311-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_311-3]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 
 ###### 2. Mit Einverständnis der Eltern
 
@@ -4468,7 +4528,7 @@ Auf die Ausübung des Vertretungsrechts sind die Bestimmungen des Obligationenre
 
 ##### Zweiter Unterabschnitt: <br>Vertretung bei medizinischen Massnahmen
 
-###### A. Behandlungs-plan
+###### A. Behandlungsplan
 
 ###### Art. 377
 
@@ -7146,7 +7206,7 @@ Die Anfechtung des Teilungsvertrages erfolgt nach den Vorschriften über die Anf
 
 ##### A. Inhalt des <br>Eigentums
 
-##### I. Im <br>Allgemeinen
+###### I. Im <br>Allgemeinen
 
 ###### Art. 641
 
@@ -9674,7 +9734,7 @@ Die Übertragung der Forderung, für die eine Grundpfandverschreibung errichtet 
 
 [^art_836-1]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 
-###### II. Des Bundes- <br>privatrechts
+###### II. Des Bundesprivatrechts
 
 ###### 1. Fälle
 
@@ -9798,7 +9858,7 @@ Die Schuldbriefforderung und das Pfandrecht bestehen dem Eintrag gemäss für je
 
 ###### Art. 849
 
-<sup>1</sup> Der Schuldner kann nur Einreden geltend machen, die sich aus dem Eintrag im Grundbuch ergeben, ihm persönlich gegen den ihn belangenden Gläubiger zustehen oder aus dem Pfandtitel beim Papierschuldbrief hervorgehen.
+<sup>1</sup> Der Schuldner kann nur Einreden geltend machen, die sich aus dem Eintrag im Grundbuch ergeben, ihm persönlich gegen den ihn belangenden Gläubiger zustehen oder aus dem Pfandtitel beim Papier-Schuldbrief hervorgehen.
 
 <sup>2</sup> Vereinbarungen, die Nebenbestimmungen zur Schuldbriefforderung enthalten, können einem gutgläubigen Erwerber des Schuldbriefs nur entgegengehalten werden, wenn sie sich aus dem Grundbuch und beim Papier-Schuldbrief zudem aus dem Titel ergeben.
 
@@ -11380,7 +11440,13 @@ Bereitet bei einer güterrechtlichen Auseinandersetzung im Zusammenhang mit dem 
 
 <sup>3</sup> Eine unter dem bisherigen Recht durch behördliche Verfügung erfolgte Übertragung oder Entziehung der elterlichen Gewalt bleibt auch nach Inkrafttreten des neuen Rechts wirksam.
 
+<sup>4</sup> Steht bei Inkrafttreten der Änderung vom 21. Juni 2013 die elterliche Sorge nur einem Elternteil zu, so kann sich der andere Elternteil binnen Jahresfrist nach Inkrafttreten dieser Änderung mit dem Antrag auf Verfügung der gemeinsamen elterlichen Sorge an die zuständige Behörde wenden. Artikel 298*b* findet sinngemäss Anwendung.[^art_12-2]
+
+<sup>5</sup> Der Elternteil, dem bei einer Scheidung die elterliche Sorge entzogen wurde, kann sich nur dann allein an das zuständige Gericht wenden, wenn die Scheidung im Zeitpunkt des Inkrafttretens der Änderung vom 21. Juni 2013 weniger als fünf Jahre zurückliegt.[^art_12-3]
+
 [^art_12-1]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_12-2]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^art_12-3]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 
 ##### IIIbis. Adoption
 
@@ -11782,7 +11848,9 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 [^art_38-2]: Fassung gemäss Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817).
 [^art_38-3]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817).
 
-###### 2. Amtliche Vermessung <br>a. …
+###### 2. Amtliche Vermessung
+
+###### a. …
 
 ###### Art. 39[^art_39-3]
 
@@ -11901,17 +11969,18 @@ Mit dem Inkrafttreten dieses Gesetzes sind die zivilrechtlichen Bestimmungen der
 
 ###### Art. 52
 
-<sup>1</sup> Die Kantone treffen die zur Ergänzung dieses Gesetzes vorgesehenen Anordnungen, wie namentlich in Bezug auf die Zuständigkeit der Behörden und die Einrichtung der Zivilstands, Vormundschafts- und Grundbuchämter.
+<sup>1</sup> Die Kantone treffen die zur Ergänzung dieses Gesetzes vorgesehenen Anordnungen, wie namentlich in Bezug auf die Zuständigkeit der Behörden und die Einrichtung der Zivilstands, Vormundschafts-[^art_52-1] und Grundbuchämter.
 
-<sup>2</sup> Soweit das neue Recht zu seiner Ausführung notwendig der Ergänzung durch kantonale Anordnungen bedarf, sind die Kantone verpflichtet, solche aufzustellen, und können sie vorläufig auf dem Verordnungswege erlassen.[^art_52-1]
+<sup>2</sup> Soweit das neue Recht zu seiner Ausführung notwendig der Ergänzung durch kantonale Anordnungen bedarf, sind die Kantone verpflichtet, solche aufzustellen, und können sie vorläufig auf dem Verordnungswege erlassen.[^art_52-2]
 
-<sup>3</sup> Die kantonalen Anordnungen zum Registerrecht bedürfen der Genehmigung des Bundes.[^art_52-2]
+<sup>3</sup> Die kantonalen Anordnungen zum Registerrecht bedürfen der Genehmigung des Bundes.[^art_52-3]
 
-<sup>4</sup> Die übrigen kantonalen Anordnungen sind dem Bundesamt für Justiz zur Kenntnis zu bringen.[^art_52-3]
+<sup>4</sup> Die übrigen kantonalen Anordnungen sind dem Bundesamt für Justiz zur Kenntnis zu bringen.[^art_52-4]
 
-[^art_52-1]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^art_52-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^art_52-3]: Eingefügt durch Ziff. II 21 des BG vom 15. Dez 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333). Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_52-1]: Heute: Erwachsenenschutzbehörden (siehe Art. 440).
+[^art_52-2]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^art_52-3]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_52-4]: Eingefügt durch Ziff. II 21 des BG vom 15. Dez 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333). Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 ##### II. Ersatzverordnungen <br>des Bundes
 
@@ -12780,10 +12849,4 @@ Die Einkünfte und der Erwerb gehören dem Ehegatten, von dessen Vermögen oder 
 
 Inhaltsverzeichnis
 
-E. Ersatzverfügung Art. 487
-
 Art. 616
-
-C. Kauf auf Rückkauf Art. 914
-
-D. Ordnung des Gewerbes Art. 915

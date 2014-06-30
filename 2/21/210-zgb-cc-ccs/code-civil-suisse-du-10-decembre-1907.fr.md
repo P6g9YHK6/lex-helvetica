@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20130701/fr"
-version_date: "2013-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20140701/fr"
+version_date: "2014-07-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er juillet 2013)
+du 10 décembre 1907 (Etat le 1er juillet 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -286,12 +286,13 @@ L’exercice des droits civils peut être restreint par une mesure de protection
 
 ###### Art. 25[^art_25-1]
 
-<sup>1</sup> L’enfant sous autorité parentale partage le domicile de ses père et mère ou, en l’absence de domicile commun des père et mère, le domicile de celui de ses parents qui a le droit de garde; subsidiairement, son domicile est déterminé par le lieu de sa résidence.
+<sup>1</sup> L’enfant sous autorité parentale partage le domicile de ses père et mère ou, en l’absence de domicile commun des père et mère, le domicile de celui de ses parents qui détient la garde; subsidiairement, son domicile est déterminé par le lieu de sa résidence.[^art_25-2]
 
-<sup>2</sup> Le domicile de l’enfant sous tutelle est au siège de l’autorité de protection de l’enfant.[^art_25-2]
+<sup>2</sup> Le domicile de l’enfant sous tutelle est au siège de l’autorité de protection de l’enfant.[^art_25-3]
 
 [^art_25-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
-[^art_25-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_25-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_25-3]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ###### d. Domicile des majeurs sous curatelle de portée générale
 
@@ -1071,15 +1072,15 @@ La fondation a pour objet l’affectation de biens en faveur d’un but spécial
 
 La fondation peut être attaquée, comme une donation, par les héritiers ou par les créanciers du fondateur.
 
-*Art. 83*[^art_82-1]
-
-[^art_82-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
 ##### B. Organisation
 
 ###### I. En général
 
+###### Art. 83[^art_83-1]
+
 L’acte de fondation indique les organes de celle-ci et son mode d’administration.
+
+[^art_83-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 
 ###### II. Tenue des comptes
 
@@ -1311,15 +1312,15 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 
 [^titre_deuxièmebis_des_fonds_recueillis-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635). Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 
-Art. 89b
-
 #### A. Défaut d’administration
 
-1 Lorsqu’il n’est pas pourvu à la gestion ou à l’emploi de fonds recueillis publiquement dans un but d’utilité publique, l’autorité compétente prend les mesures nécessaires.
+##### Art. 89*b*
 
-2 Elle peut charger un commissaire de l’administration des fonds recueillis ou les transmettre à une association ou à une fondation dont les buts se rapprochent autant que possible de ceux dans lesquels ils ont été recueillis.
+<sup>1</sup> Lorsqu’il n’est pas pourvu à la gestion ou à l’emploi de fonds recueillis publiquement dans un but d’utilité publique, l’autorité compétente prend les mesures nécessaires.
 
-3 Les dispositions sur la protection de l’adulte régissant les curatelles s’appliquent par analogie au commissaire.
+<sup>2</sup> Elle peut charger un commissaire de l’administration des fonds recueillis ou les transmettre à une association ou à une fondation dont les buts se rapprochent autant que possible de ceux dans lesquels ils ont été recueillis.
+
+<sup>3</sup> Les dispositions sur la protection de l’adulte régissant les curatelles s’appliquent par analogie au commissaire.
 
 #### B. Autorité compétente
 
@@ -1800,17 +1801,24 @@ Le juge peut décider que la contribution d’entretien sera augmentée ou rédu
 
 <sup>2</sup> Lorsque le débiteur persiste à négliger son obligation d’entretien ou qu’il y a lieu d’admettre qu’il se prépare à fuir, qu’il dilapide sa fortune ou la fait disparaître, le juge peut l’astreindre à fournir des sûretés appropriées pour les contributions d’entretien futures.
 
-###### F. Sort des <br>enfants
+###### F. Sort des enfants
 
-###### I. Droits et <br>devoirs des père et mère
+###### I. Droits et devoirs des père et mère
 
-###### Art. 133
+###### Art. 133[^art_133-1]
 
-<sup>1</sup> Le juge attribue l’autorité parentale à l’un des parents et fixe, d’après les dispositions régissant les effets de la filiation, les relations personnelles entre l’enfant et l’autre parent ainsi que la contribution d’entretien due par ce dernier. La contribution d’entretien peut être fixée pour une période allant au-delà de l’accès à la majorité.
+<sup>1</sup> Le juge règle les droits et les devoirs des père et mère conformément aux dispositions régissant les effets de la filiation. Cette réglementation porte notamment sur:
 
-<sup>2</sup> Lorsqu’il attribue l’autorité parentale et règle les relations personnelles, le juge tient compte de toutes les circonstances importantes pour le bien de l’enfant; il prend en considération une éventuelle requête commune des parents et, autant que possible, l’avis de l’enfant.
+- 1. l’autorité parentale;
+- 2. la garde de l’enfant;
+- 3. les relations personnelles (art. 273) ou la participation de chaque parent à la prise en charge de l’enfant;
+- 4. la contribution d’entretien.
 
-<sup>3</sup> Sur requête conjointe des père et mère, le juge maintient l’exercice en commun de l’autorité parentale, pour autant que cela soit compatible avec le bien de l’enfant et que les parents soumettent à sa ratification une convention qui détermine leur participation à la prise en charge de l’enfant et la répartition des frais d’entretien de celui-ci.
+<sup>2</sup> Le juge tient compte de toutes les circonstances importantes pour le bien de l’enfant; il prend en considération une éventuelle requête commune des parents et, autant que possible, l’avis de l’enfant.
+
+<sup>3</sup> Il peut fixer la contribution d’entretien pour une période allant audelà de l’accès à la majorité.
+
+[^art_133-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 
 ###### II. Faits <br>nouveaux
 
@@ -1818,13 +1826,15 @@ Le juge peut décider que la contribution d’entretien sera augmentée ou rédu
 
 <sup>1</sup> A la requête du père ou de la mère, de l’enfant ou de l’autorité de protection de l’enfant, l’attribution de l’autorité parentale doit être modifiée lorsque des faits nouveaux importants l’exigent pour le bien de l’enfant.
 
-<sup>2</sup> Les conditions se rapportant à la modification de la contribution d’entretien ou aux relations personnelles sont définies par les dispositions relatives aux effets de la filiation.
+<sup>2</sup> Les conditions se rapportant à la modification des autres droits et devoirs des père et mère sont définies par les dispositions relatives aux effets de la filiation.[^art_134-1]
 
-<sup>3</sup> En cas d’accord entre les père et mère ou au décès de l’un d’eux, l’autorité de protection de l’enfant est compétente pour modifier l’attribution de l’autorité parentale et pour ratifier la convention qui détermine la répartition des frais d’entretien de l’enfant. Dans les autres cas, la décision appartient au juge compétent pour modifier le jugement de divorce.
+<sup>3</sup> En cas d’accord entre les père et mère, l’autorité de protection de l’enfant est compétente pour modifier l’attribution de l’autorité parentale et de la garde ainsi que pour ratifier la convention relative à l’entretien de l’enfant. Dans les autres cas, la décision appartient au juge compétent pour modifier le jugement de divorce.[^art_134-2]
 
-<sup>4</sup> Lorsqu’il statue sur la modification de l’autorité parentale ou de la contribution d’entretien d’un enfant mineur, le juge modifie au besoin la manière dont les relations personnelles ont été réglées; dans les autres cas, l’autorité de protection de l’enfant est compétente en la matière.[^art_134-1]
+<sup>4</sup> Lorsqu’il statue sur la modification de l’autorité parentale, de la garde ou de la contribution d’entretien d’un enfant mineur, le juge modifie au besoin la manière dont les relations personnelles ou la participation de chaque parent à sa prise en charge ont été réglées; dans les autres cas, l’autorité de protection de l’enfant est compétente en la matière.[^art_134-3]
 
-[^art_134-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_134-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_134-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_134-3]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 
 ###### Art. 135 à 149[^art_135-1]
 
@@ -2035,11 +2045,12 @@ Lorsqu’un époux ne satisfait pas à son devoir d’entretien, le juge peut pr
 
 ###### Art. 179[^art_179-1]
 
-<sup>1</sup> A la requête d’un époux, le juge ordonne les modifications commandées par les faits nouveaux et rapporte les mesures prises lorsque les causes qui les ont déterminées n’existent plus; en ce qui concerne les relations personnelles avec l’enfant et les mesures de protection de l’enfant, la compétence des autorités de protection de l’enfant est réservée.
+<sup>1</sup> A la requête d’un époux, le juge ordonne les modifications commandées par les faits nouvaux et lève les mesures prises lorsque les causes qui les ont déterminées n’existent plus. Les dispositions relatives à la modification des droits et devoirs parentaux en cas de divorce sont applicables par analogie.[^art_179-2]
 
 <sup>2</sup> Lorsque les époux reprennent la vie commune, les mesures ordonnées en vue de la vie séparée sont caduques, à l’exception de la séparation de biens et des mesures de protection de l’enfant.
 
 [^art_179-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_179-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 
 #### Titre sixième:[^titre_sixième_du_régime_matrimonial-1] Du régime matrimonial
 
@@ -3195,18 +3206,19 @@ L’action doit être intentée dans les six mois à compter du jour où le moti
 
 [^art_270-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
 
-###### II. Enfant de parents non mariés
+###### II. Enfant dont la mère n’est pas mariée avec le père
 
 ###### Art. 270*a*[^art_270a-1]
 
-<sup>1</sup> L’enfant dont la mère n’est pas mariée avec le père acquiert le nom de célibataire de la mère.
+<sup>1</sup> Lorsque l’autorité parentale est exercée de manière exclusive par l’un des parents, l’enfant acquiert le nom de célibataire de celui-ci. Lorsque l’autorité parentale est exercée de manière conjointe, les parents choisissent lequel de leurs deux noms de célibataire leurs enfants porteront.
 
-<sup>2</sup> Lorsque l’autorité de protection de l’enfant attribue l’autorité parentale conjointement aux deux parents, ces derniers peuvent, dans le délai d’une année, déclarer à l’officier de l’état civil que l’enfant portera le nom de célibataire du père.[^art_270a-2]
+<sup>2</sup> Lorsque l’autorité parentale conjointe a été instituée après la naissance du premier enfant, les parents peuvent, dans le délai d’une année à partir de son institution, déclarer à l’officier de l’état civil que l’enfant porte le nom de célibataire de l’autre parent. Cette déclaration vaut pour tous les enfants communs, indépendamment de l’attribution de l’autorité parentale.
 
-<sup>3</sup> Le père peut faire la même déclaration s’il est le seul détenteur de l’autorité parentale.
+<sup>3</sup> Si aucun des parents n’exerce l’autorité parentale, l’enfant acquiert le nom de célibataire de la mère.
 
-[^art_270a-1]: Introduit par le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
-[^art_270a-2]: RO 2012 3227
+<sup>4</sup> Les changements d’attribution de l’autorité parentale n’ont pas d’effet sur le nom. Les dispositions relatives au changement de nom sont réservées.
+
+[^art_270a-1]: Introduit par le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité; RO 2012 2569; FF 2009 6843 6851). Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 
 ###### III. Consentement de l’enfant
 
@@ -3278,11 +3290,12 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>1</sup> L’autorité de protection de l’enfant du domicile de l’enfant est compétente pour prendre les mesures nécessaires concernant les relations personnelles; la même compétence appartient en outre à l’autorité de <br>protection de l’enfant du lieu de séjour de l’enfant si celle-ci a pris des mesures de protection en sa faveur ou qu’elle se prépare à en prendre.
 
-<sup>2</sup> Le juge est compétent pour régler les relations personnelles lorsqu’il attribue l’autorité parentale ou la garde selon les dispositions régissant le divorce et la protection de l’union conjugale, ou qu’il modifie cette attribution ou la contribution d’entretien.
+<sup>2</sup> Le juge qui statue sur l’autorité parentale, la garde et la contribution d’entretien selon les dispositions régissant le divorce et la protection de l’union conjugale règle également les relations personnelles.[^art_275-2]
 
 <sup>3</sup> Si des mesures concernant le droit du père et de la mère n’ont pas encore été prises, les relations personnelles ne peuvent être entretenues contre la volonté de la personne qui a l’autorité parentale ou à qui la garde de l’enfant est confiée.
 
 [^art_275-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_275-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 
 ###### E. Information et renseignements
 
@@ -3488,63 +3501,94 @@ Lorsque les père et mère persistent à négliger leur obligation d’entretien
 
 [^chapitre_iii_de_l_autorité_parentale-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 
-###### A. Conditions
-
-###### I. En général
+###### A. En général
 
 ###### Art. 296[^art_296-1]
 
-<sup>1</sup> L’enfant est soumis, pendant sa minorité, à l’autorité parentale.
+<sup>1</sup> L’autorité parentale sert le bien de l’enfant.
 
-<sup>2</sup> Les parents mineurs ou sous curatelle de portée générale n’ont pas l’autorité parentale.[^art_296-2]
+<sup>2</sup> L’enfant est soumis, pendant sa minorité, à l’autorité parentale conjointe de ses père et mère.
 
-[^art_296-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_296-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+<sup>3</sup> Les parents mineurs ou sous curatelle de portée générale n’ont pas l’autorité parentale. Celle-ci revient aux parents lorsqu’ils deviennent majeurs. Lorsque la curatelle de portée générale est levée, l’autorité de protection de l’enfant statue sur l’attribution de l’autorité parentale selon le bien de l’enfant.
 
-###### II. Parents <br>mariés
+[^art_296-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+
+###### Abis. Décès <br>d’un parent
 
 ###### Art. 297[^art_297-1]
 
-<sup>1</sup> Pendant le mariage, les père et mère exercent l’autorité parentale en commun.
+<sup>1</sup> En cas de décès de l’un des détenteurs de l’autorité parentale conjointe, l’autorité parentale revient au survivant.
 
-<sup>2</sup> Lorsque la vie commune est suspendue ou que les époux sont séparés de corps, le juge peut confier l’autorité parentale à un seul des époux.
+<sup>2</sup> En cas de décès du parent qui a l’exercice exclusif de l’autorité parentale, l’autorité de protection de l’enfant attribue l’autorité parentale au parent survivant ou nomme un tuteur selon le bien de l’enfant.
 
-<sup>3</sup> A la mort de l’un des époux, l’autorité parentale appartient au survivant; en cas de divorce, le juge l’attribue selon les dispositions applicables en la matière.[^art_297-2]
+[^art_297-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 
-[^art_297-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_297-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-
-###### III. Parents <br>non mariés
-
-###### 1. En général
+###### Ater. Divorce et autres procédures matrimoniales
 
 ###### Art. 298[^art_298-1]
 
-<sup>1</sup> Si la mère n’est pas mariée avec le père, l’autorité parentale appartient à la mère.
+<sup>1</sup> Dans le cadre d’une procédure de divorce ou d’une procédure de protection de l’union conjugale, le juge confie à l’un des parents l’autorité parentale exclusive si le bien de l’enfant le commande.
 
-<sup>2</sup> Si la mère est mineure ou qu’elle est décédée, si elle s’est vu retirer l’autorité parentale ou si elle est sous curatelle de portée générale, l’autorité de protection de l’enfant transfère l’autorité parentale au père ou nomme un tuteur, selon ce que le bien de l’enfant commande.[^art_298-2]
+<sup>2</sup> Lorsqu’aucun accord entre les parents ne semble envisageable sur ce point, le juge peut aussi se limiter à statuer sur la garde de l’enfant ainsi que sur les relations personnelles ou la participation de chaque parent à sa prise en charge*.*
 
-<sup>3</sup> Sur requête conjointe des père et mère, l’autorité de protection de l’enfant peut transférer l’autorité parentale d’un parent à l’autre.[^art_298-3]
+<sup>3</sup> Il invite l’autorité de protection de l’enfant à nommer un tuteur si aucun des deux parents n’est apte à assumer l’exercice de l’autorité parentale.
 
-[^art_298-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_298-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_298-3]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_298-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 
-###### 2. Autorité <br>parentale conjointe
+###### Aquater. Reconnaissance et jugement de paternité
+
+###### I. Déclaration commune des parents
 
 ###### Art. 298*a*[^art_298a-1]
 
-<sup>1</sup> Sur requête conjointe des père et mère, l’autorité de protection de l’enfant attribue l’autorité parentale conjointement aux deux parents, pour autant que cela soit compatible avec le bien de l’enfant et qu’ils soumettent à sa ratification une convention qui détermine leur participation à la prise en charge de l’enfant et la répartition des frais d’entretien de celui-ci.
+<sup>1</sup> Si la mère n’est pas mariée avec le père et que le père reconnaît l’enfant, ou si le lien de filiation est constaté par décision de justice et que l’autorité parentale conjointe n’est pas encore instituée au moment de la décision de justice, les parents obtiennent l’autorité parentale conjointe sur la base d’une déclaration commune.
 
-<sup>2</sup> A la requête du père ou de la mère, de l’enfant ou d’office, l’autorité de protection de l’enfant modifie l’attribution de l’autorité parentale lorsque des faits nouveaux importants l’exigent pour le bien de l’enfant.[^art_298a-2]
+<sup>2</sup> Les parents confirment dans la déclaration commune:
 
-<sup>3</sup> A la mort de l’un des parents, l’autorité parentale appartient au survivant si les père et mère ont exercé l’autorité parentale en commun.[^art_298a-3]
+- 1. qu’ils sont disposés à assumer conjointement la responsabilité de l’enfant;
+- 2. qu’ils se sont entendus sur la garde de l’enfant, sur les relations personnelles ou la participation de chaque parent à sa prise en charge ainsi que sur la contribution d’entretien.
 
-[^art_298a-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-[^art_298a-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_298a-3]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+<sup>3</sup> Avant de déposer leur déclaration, les parents peuvent demander conseil à l’autorité de protection de l’enfant.
 
-###### IV. Beaux- <br>parents
+<sup>4</sup> Si les parents déposent leur déclaration en même temps que la reconnaissance de l’enfant, la déclaration est reçue par l’officier de l’état civil. S’ils la déposent plus tard, elle est reçue par l’autorité de protection de l’enfant du lieu de domicile de l’enfant.
+
+<sup>5</sup> Jusqu’au dépôt de la déclaration, l’enfant est soumis à l’autorité parentale exclusive de la mère.
+
+[^art_298a-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998 (RO 1999 1118; FF 1996 I 1). Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+
+###### II. Décision de l’autorité de protection de l’enfant
+
+###### Art. 298*b*[^art_298b-1]
+
+<sup>1</sup> Lorsqu’un parent refuse de déposer une déclaration commune, l’autre parent peut s’adresser à l’autorité de protection de l’enfant du lieu de domicile de l’enfant.
+
+<sup>2</sup> L’autorité de protection de l’enfant institue l’autorité parentale conjointe à moins que le bien de l’enfant ne commande que la mère reste seule détentrice de l’autorité parentale ou que cette dernière soit attribuée exclusivement au père.
+
+<sup>3</sup> Lorsqu’elle statue sur l’autorité parentale, l’autorité de protection de l’enfant règle également les autres points litigieux. L’action alimentaire est réservée.
+
+<sup>4</sup> Si la mère est mineure ou sous curatelle de portée générale, l’autorité de protection de l’enfant attribue l’autorité parentale au père ou nomme un tuteur selon le bien de l’enfant.
+
+[^art_298b-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+
+###### III. Action en paternité
+
+###### Art. 298*c*[^art_298c-1]
+
+Lorsqu’un jugement constatant la paternité a été rendu, le juge prononce l’autorité parentale conjointe à moins que le bien de l’enfant ne commande que la mère reste seule détentrice de l’autorité parentale ou que celle-ci soit attribuée exclusivement au père.
+
+[^art_298c-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+
+###### IV. Faits nouveaux
+
+###### Art. 298*d*[^art_298d-1]
+
+<sup>1</sup> A la requête de l’un des parents ou de l’enfant ou encore d’office, l’autorité de protection de l’enfant modifie l’attribution de l’autorité parentale lorsque des faits nouveaux importants le commandent pour le bien de l’enfant.
+
+<sup>2</sup> Elle peut aussi se limiter à statuer sur la garde de l’enfant, les relations personnelles ou la participation de chaque parent à sa prise en charge.
+
+[^art_298d-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+
+###### Aquinquies. Beaux-parents
 
 ###### Art. 299[^art_299-1]
 
@@ -3552,7 +3596,7 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 [^art_299-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 
-###### V. Parents <br>nourriciers
+###### Asexies. Parents nourriciers
 
 ###### Art. 300[^art_300-1]
 
@@ -3570,6 +3614,11 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>1</sup> Les père et mère déterminent les soins à donner à l’enfant, dirigent son éducation en vue de son bien et prennent les décisions nécessaires, sous réserve de sa propre capacité.
 
+<sup>1bis</sup> Le parent qui a la charge de l’enfant peut prendre seul:
+
+- 1. les décisions courantes ou urgentes;
+- 2. d’autres décisions, si l’autre parent ne peut être atteint moyennant un effort raisonnable.[^art_301-2]
+
 <sup>2</sup> L’enfant doit obéissance à ses père et mère, qui lui accordent la liberté d’organiser sa vie selon son degré de maturité et tiennent compte autant que possible de son avis pour les affaires importantes.
 
 <sup>3</sup> L’enfant ne peut quitter la communauté domestique sans l’assentiment de ses père et mère; il ne peut pas non plus leur être enlevé sans cause légitime.
@@ -3577,8 +3626,28 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 <sup>4</sup> Les père et mère choisissent le prénom de l’enfant.
 
 [^art_301-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_301-2]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 
-###### II. Education
+###### II. Détermination du lieu de résidence
+
+###### Art. 301*a*[^art_301a-1]
+
+<sup>1</sup> L’autorité parentale inclut le droit de déterminer le lieu de résidence de l’enfant.
+
+<sup>2</sup> Un parent exerçant conjointement l’autorité parentale ne peut modifier le lieu de résidence de l’enfant qu’avec l’accord de l’autre parent ou sur décision du juge ou de l’autorité de protection de l’enfant dans les cas suivants:
+
+- a. le nouveau lieu de résidence se trouve à l’étranger;
+- b. le déménagement a des conséquences importantes pour l’exercice de l’autorité parentale par l’autre parent et pour les relations personnelles.
+
+<sup>3</sup> Un parent exerçant seul l’autorité parentale qui souhaite modifier le lieu de résidence de l’enfant doit informer en temps utile l’autre parent.
+
+<sup>4</sup> Un parent qui souhaite modifier son propre lieu de résidence a le même devoir d’information.
+
+<sup>5</sup> Si besoin est, les parents s’entendent, dans le respect du bien de l’enfant, pour adapter le régime de l’autorité parentale, la garde, les relations personnelles et la contribution d’entretien. S’ils ne peuvent pas s’entendre, la décision appartient au juge ou à l’autorité de protection de l’enfant.
+
+[^art_301a-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+
+###### III. Education
 
 ###### Art. 302[^art_302-1]
 
@@ -3590,7 +3659,7 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 [^art_302-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 
-###### III. Education <br>religieuse
+###### IV. Education religieuse
 
 ###### Art. 303[^art_303-1]
 
@@ -3602,9 +3671,9 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 [^art_303-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 
-###### IV. Représentation
+###### V. Représentation
 
-###### 1. A l’égard <br>des tiers
+###### 1. A l’égard <br>de tiers
 
 ###### a. En général
 
@@ -3661,31 +3730,23 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 ###### II. Curatelle
 
-###### 1. En général
-
 ###### Art. 308[^art_308-1]
 
-<sup>1</sup> Lorsque les circonstances l’exigent, l’autorité de protection de l’enfant nomme à l’enfant un curateur qui assiste les père et mère de ses conseils et de son appui dans le soin de l’enfant.
+<sup>1</sup> Lorsque les circonstances l’exigent, l’autorité de protection de l’enfant nomme un curateur qui assiste les père et mère de ses conseils et de son appui dans la prise en charge de l’enfant.[^art_308-2]
 
-<sup>2</sup> Elle peut conférer au curateur certains pouvoirs tels que celui de représenter l’enfant pour faire valoir sa créance alimentaire et d’autres droits, ainsi que la surveillance des relations personnelles.
+<sup>2</sup> Elle peut conférer au curateur certains pouvoirs tels que celui de représenter l’enfant pour établir sa filiation paternelle et pour faire valoir sa créance alimentaire et d’autres droits, ainsi que la surveillance des relations personnelles.[^art_308-3]
 
 <sup>3</sup> L’autorité parentale peut être limitée en conséquence.
 
 [^art_308-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-
-###### 2. Constatation de la paternité
+[^art_308-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_308-3]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 
 ###### Art. 309[^art_309-1]
 
-<sup>1</sup> Dès qu’une femme enceinte non mariée en fait la demande à l’autorité de protection de l’enfant ou que celle-ci a été informée de l’accouchement, elle nomme un curateur chargé d’établir la filiation paternelle, de conseiller et d’assister la mère d’une façon appropriée.
+[^art_309-1]: Abrogé par le ch. I de la LF du 21 juin 2013 (Autorité parentale), avec effet au 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 
-<sup>2</sup> Elle prend la même mesure lorsque la filiation a été écartée à la suite d’une contestation.
-
-<sup>3</sup> Si la filiation est établie, ou si l’action en paternité n’a pas été intentée dans les deux ans qui suivent la naissance, l’autorité de protection de l’enfant décide, sur proposition du curateur, s’il y a lieu de lever la curatelle ou de prendre d’autres mesures pour protéger l’enfant.
-
-[^art_309-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-
-###### III. Retrait du <br>droit de garde <br>des père et mère
+###### III. Retrait du droit de déterminer le lieu de résidence
 
 ###### Art. 310[^art_310-1]
 
@@ -3705,7 +3766,7 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>1</sup> Si d’autres mesures de protection de l’enfant sont demeurées sans résultat ou paraissent d’emblée insuffisantes, l’autorité de protection de l’enfant prononce le retrait de l’autorité parentale:[^art_311-2]
 
-- 1. lorsque, pour cause d’inexpérience, de maladie, d’infirmité, d’absence ou d’autres motifs analogues, les père et mère ne sont pas en mesure d’exercer correctement l’autorité parentale;
+- 1. [^art_311-3] lorsque, pour cause d’inexpérience, de maladie, d’infirmité, d’absence, de violence ou d’autres motifs analogues, les père et mère ne sont pas en mesure d’exercer correctement l’autorité parentale;
 - 2. lorsque les père et mère ne se sont pas souciés sérieusement de l’enfant ou qu’ils ont manqué gravement à leurs devoirs envers lui.
 
 <sup>2</sup> Si le père et la mère sont déchus de l’autorité parentale, un tuteur est nommé à l’enfant.
@@ -3714,6 +3775,7 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 [^art_311-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 [^art_311-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_311-3]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 
 ###### 2. Avec le consentement des parents
 
@@ -3976,17 +4038,17 @@ Dès que l’autorité parentale ou l’administration des père et mère prend 
 
 [^art_327-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 
-#### Chapitre V:[^chapitre_v_des_mineurs_sous_tutelle-1] Des mineurs sous tutelle
+##### Chapitre V:[^chapitre_v_des_mineurs_sous_tutelle-1] Des mineurs sous tutelle
 
 [^chapitre_v_des_mineurs_sous_tutelle-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
-##### A. Principe
+###### A. Principe
 
 ###### Art. 327*a*
 
 L’autorité de protection de l’enfant nomme un tuteur lorsque l’enfant n’est pas soumis à l’autorité parentale.
 
-##### B. Statut juridique
+###### B. Statut juridique
 
 ###### I. De l’enfant
 
@@ -4400,7 +4462,7 @@ Le mandataire peut demander à l’autorité de protection de l’adulte d’int
 
 <sup>2</sup> La disposition régissant l’intervention de l’autorité de protection de l’adulte dans le cadre du mandat pour cause d’inaptitude s’applique par analogie aux directives anticipées.
 
-#### Chapitre II: <br>Des mesures appliquées de plein droit aux personnes <br>incapables de discernement
+##### Chapitre II: <br>Des mesures appliquées de plein droit aux personnes <br>incapables de discernement
 
 ##### Sous-chapitre premier: <br>De la représentation par le conjoint ou par le partenaire enregistré
 
@@ -4555,11 +4617,11 @@ Le traitement des troubles psychiques d’une personne incapable de discernement
 
 Les cantons assujettissent les institutions qui accueillent des personnes incapables de discernement à une surveillance, à moins que celle-ci ne soit déjà prescrite par une réglementation fédérale.
 
-### Titre onzième: Des mesures prises par l’autorité
+#### Titre onzième: Des mesures prises par l’autorité
 
-#### Chapitre premier: Des principes généraux
+##### Chapitre premier: Des principes généraux
 
-##### A. But
+###### A. But
 
 ###### Art. 388
 
@@ -4567,7 +4629,7 @@ Les cantons assujettissent les institutions qui accueillent des personnes incapa
 
 <sup>2</sup> Elles préservent et favorisent autant que possible leur autonomie.
 
-##### B. Subsidiarité et proportionnalité
+###### B. Subsidiarité et proportionnalité
 
 ###### Art. 389
 
@@ -4578,7 +4640,7 @@ Les cantons assujettissent les institutions qui accueillent des personnes incapa
 
 <sup>2</sup> Une mesure de protection de l’adulte n’est ordonnée par l’autorité que si elle est nécessaire et appropriée.
 
-#### Chapitre II: Des curatelles
+##### Chapitre II: Des curatelles
 
 ##### Sous-chapitre premier: Dispositions générales
 
@@ -4933,9 +4995,9 @@ Le curateur est tenu d’assurer la gestion des affaires dont le traitement ne p
 
 <sup>4</sup> En outre, elle leur communique la décision qui libère le curateur de ses fonctions ou celle qui refuse l’approbation du rapport final ou des comptes finaux.
 
-#### Chapitre III: Du placement à des fins d’assistance
+##### Chapitre III: Du placement à des fins d’assistance
 
-##### A. Mesures
+###### A. Mesures
 
 ###### I. Placement à des fins d’assistance ou de traitement
 
@@ -4962,7 +5024,7 @@ Le curateur est tenu d’assurer la gestion des affaires dont le traitement ne p
 
 <sup>3</sup> La personne concernée est informée par écrit de son droit d’en appeler au juge.
 
-##### B. Compétence en matière de placement et de libération
+###### B. Compétence en matière de placement et de libération
 
 ###### I. Autorité de protection de l’adulte
 
@@ -5003,7 +5065,7 @@ Le curateur est tenu d’assurer la gestion des affaires dont le traitement ne p
 
 <sup>5</sup> Dans la mesure du possible, le médecin communique par écrit la décision de placer la personne dans une institution à l’un de ses proches et l’informe de la possibilité de recourir contre cette décision.
 
-##### C. Examen périodique
+###### C. Examen périodique
 
 ###### Art. 431
 
@@ -5011,13 +5073,13 @@ Le curateur est tenu d’assurer la gestion des affaires dont le traitement ne p
 
 <sup>2</sup> Elle effectue un deuxième examen au cours des six mois qui suivent. Par la suite, elle effectue l’examen aussi souvent que nécessaire, mais au moins une fois par an.
 
-##### D. Personne de confiance
+###### D. Personne de confiance
 
 ###### Art. 432
 
 Toute personne placée dans une institution a le droit de faire appel à une personne de son choix qui l’assistera pendant la durée de son séjour et jusqu’au terme des procédures en rapport avec celui-ci.
 
-##### E. Soins médicaux en cas de troubles psychiques
+###### E. Soins médicaux en cas de troubles psychiques
 
 ###### I. Plan de traitement
 
@@ -5067,13 +5129,13 @@ Toute personne placée dans une institution a le droit de faire appel à une per
 
 <sup>2</sup> Il peut prévoir des mesures ambulatoires.
 
-##### F. Mesures limitant la liberté de mouvement
+###### F. Mesures limitant la liberté de mouvement
 
 ###### Art. 438
 
 Les règles sur les mesures limitant la liberté de mouvement d’une personne résidant dans une institution s’appliquent par analogie aux mesures limitant la liberté de mouvement de la personne placée dans une institution à des fins d’assistance. La possibilité d’en appeler au juge est réservée.
 
-##### G. Appel au juge
+###### G. Appel au juge
 
 ###### Art. 439
 
@@ -5091,11 +5153,11 @@ Les règles sur les mesures limitant la liberté de mouvement d’une personne r
 
 <sup>4</sup> Toute requête d’un contrôle judiciaire doit être transmise immédiatement au juge compétent.
 
-### Titre douzième: <br>De l’organisation de la protection de l’adulte
+#### Titre douzième: <br>De l’organisation de la protection de l’adulte
 
-#### Chapitre premier: <br>Des autorités et de la compétence à raison du lieu
+##### Chapitre premier: <br>Des autorités et de la compétence à raison du lieu
 
-##### A. Autorité de protection de l’adulte
+###### A. Autorité de protection de l’adulte
 
 ###### Art. 440
 
@@ -5105,7 +5167,7 @@ Les règles sur les mesures limitant la liberté de mouvement d’une personne r
 
 <sup>3</sup> Elle fait également office d’autorité de protection de l’enfant.
 
-##### B. Autorité de surveillance
+###### B. Autorité de surveillance
 
 ###### Art. 441
 
@@ -5113,7 +5175,7 @@ Les règles sur les mesures limitant la liberté de mouvement d’une personne r
 
 <sup>2</sup> Le Conseil fédéral peut édicter des dispositions en matière de surveillance.
 
-##### C. Compétence <br>à raison du lieu
+###### C. Compétence <br>à raison du lieu
 
 ###### Art. 442
 
@@ -5127,7 +5189,7 @@ Les règles sur les mesures limitant la liberté de mouvement d’une personne r
 
 <sup>5</sup> Si une personne faisant l’objet d’une mesure de protection change de domicile, la compétence est transférée immédiatement à l’autorité de protection de l’adulte du nouveau lieu de domicile, à moins qu’un juste motif ne s’y oppose.
 
-#### Chapitre II: Procédure
+##### Chapitre II: Procédure
 
 ##### Sous-chapitre I: Devant l’autorité de protection de l’adulte
 
@@ -5306,9 +5368,9 @@ En outre, si les cantons n’en disposent pas autrement, les dispositions de la 
 
 <sup>3</sup> La personne chargée de l’exécution peut, en cas de nécessité, demander le concours de la police. Les mesures de contrainte directes doivent, en règle générale, faire l’objet d’un avertissement.
 
-#### Chapitre III: <br>Du rapport à l’égard des tiers et de l’obligation <br>de collaborer
+##### Chapitre III: <br>Du rapport à l’égard des tiers et de l’obligation <br>de collaborer
 
-##### A. Secret et information
+###### A. Secret et information
 
 ###### Art. 451
 
@@ -5316,7 +5378,7 @@ En outre, si les cantons n’en disposent pas autrement, les dispositions de la 
 
 <sup>2</sup> Toute personne dont l’intérêt est rendu vraisemblable peut exiger de l’autorité de protection de l’adulte qu’elle lui indique si une personne déterminée fait l’objet d’une mesure de protection et quels en sont les effets.
 
-##### B. Effet des mesures à l’égard des tiers
+###### B. Effet des mesures à l’égard des tiers
 
 ###### Art. 452
 
@@ -5326,7 +5388,7 @@ En outre, si les cantons n’en disposent pas autrement, les dispositions de la 
 
 <sup>3</sup> La personne faisant l’objet d’une mesure de protection de l’adulte qui s’est faussement donnée pour capable répond envers les tiers du dommage qu’elle leur a causé.
 
-##### C. Obligation de collaborer
+###### C. Obligation de collaborer
 
 ###### Art. 453
 
@@ -5334,9 +5396,9 @@ En outre, si les cantons n’en disposent pas autrement, les dispositions de la 
 
 <sup>2</sup> Dans un tel cas, les personnes liées par le secret de fonction ou le secret professionnel sont autorisées à communiquer les informations nécessaires à l’autorité de protection de l’adulte.
 
-#### Chapitre IV: De la responsabilité
+##### Chapitre IV: De la responsabilité
 
-##### A. Principe
+###### A. Principe
 
 ###### Art. 454
 
@@ -5348,7 +5410,7 @@ En outre, si les cantons n’en disposent pas autrement, les dispositions de la 
 
 <sup>4</sup> L’action récursoire contre l’auteur du dommage est régie par le droit cantonal.
 
-##### B. Prescription
+###### B. Prescription
 
 ###### Art. 455
 
@@ -5358,7 +5420,7 @@ En outre, si les cantons n’en disposent pas autrement, les dispositions de la 
 
 <sup>3</sup> Lorsque la personne a été lésée du fait qu’une mesure à caractère durable a été ordonnée ou exécutée, la prescription de l’action contre le canton ne court pas avant que la mesure n’ait pris fin ou qu’elle n’ait été transférée à un autre canton.
 
-##### C. Responsabilité selon les règles du mandat
+###### C. Responsabilité selon les règles du mandat
 
 ###### Art. 456
 
@@ -11343,7 +11405,14 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 
 <sup>3</sup> Le transfert ou le retrait de l’autorité parentale résultant d’une décision prise par l’autorité selon le droit précédemment en vigueur demeure en force après l’entrée en vigueur de la présente loi.
 
+<sup>4</sup> Si l’autorité parentale n’appartient qu’à l’un des parents lors de l’entrée en vigueur de la modification du 21 juin 2013, l’autre parent peut, dans le délai d’une année à compter de l’entrée en vigueur du nouveau droit, s’adresser à l’autorité compétente pour lui demander de prononcer l’autorité parentale conjointe. L’art. 298*b* est applicable par analogie.[^art_12-2]
+
+<sup>5</sup> Le parent auquel l’autorité parentale a été retirée lors d’un divorce ne peut s’adresser seul au tribunal compétent que si le divorce a été prononcé dans les cinq ans précédant l’entrée en vigueur de la modification du 21 juin 2013.[^art_12-3][^art_12-4]
+
 [^art_12-1]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_12-2]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_12-3]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^art_12-4]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 
 ##### IIIbis. Adoption
 
@@ -11745,7 +11814,9 @@ La possession est régie par le présent code dès l’entrée en vigueur de cel
 [^art_38-2]: Nouvelle teneur selon le ch. II de l’annexe à la LF du 5 oct. 2007 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2793; FF 2006 7407).
 [^art_38-3]: Abrogé par le ch. II de l’annexe à la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1er juil. 2008 (RO 2008 2793; FF 2006 7407).
 
-###### 2. Mensuration officielle <br>a. …
+###### 2. Mensuration officielle
+
+###### a. …
 
 ###### Art. 39[^art_39-2]
 
@@ -11862,17 +11933,18 @@ Sauf disposition contraire du droit fédéral, toutes les lois civiles des canto
 
 ###### Art. 52
 
-<sup>1</sup> Les cantons établissent les règles complémentaires prévues pour l’application du code civil, notamment en ce qui concerne les compétences des autorités et l’organisation des offices de l’état civil, des tutelles et du registre foncier.
+<sup>1</sup> Les cantons établissent les règles complémentaires prévues pour l’application du code civil, notamment en ce qui concerne les compétences des autorités et l’organisation des offices de l’état civil, des tutelles[^art_52-1] et du registre foncier.
 
-<sup>2</sup> Ils sont tenus de les établir, et ils peuvent le faire, à titre provisoire, dans des ordonnances d’exécution toutes les fois que les règles complémentaires du droit cantonal sont nécessaires pour l’application du code civil.[^art_52-1]
+<sup>2</sup> Ils sont tenus de les établir, et ils peuvent le faire, à titre provisoire, dans des ordonnances d’exécution toutes les fois que les règles complémentaires du droit cantonal sont nécessaires pour l’application du code civil.[^art_52-2]
 
-<sup>3</sup> Les règles cantonales portant sur le droit des registres sont soumises à l’approbation de la Confédération.[^art_52-2]
+<sup>3</sup> Les règles cantonales portant sur le droit des registres sont soumises à l’approbation de la Confédération.[^art_52-3]
 
-<sup>4</sup> Les autres règles cantonales doivent être portées à la connaissance de l’Office fédéral de la justice.[^art_52-3]
+<sup>4</sup> Les autres règles cantonales doivent être portées à la connaissance de l’Office fédéral de la justice.[^art_52-4]
 
-[^art_52-1]: Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^art_52-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_52-3]: Introduit par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293). Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_52-1]: Actuellement «les autorités de protection de l’adulte» (voir art. 440).
+[^art_52-2]: Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^art_52-3]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_52-4]: Introduit par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293). Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ##### II. Règles <br>établies par le pouvoir fédéral <br>à défaut <br>des cantons
 
@@ -11897,9 +11969,9 @@ Sauf disposition contraire du droit fédéral, toutes les lois civiles des canto
 
 #### D. Forme authentique
 
-#### I. En général
+##### I. En général
 
-##### Art. 55
+###### Art. 55
 
 <sup>1</sup> Les cantons déterminent pour leur territoire les modalités de la forme authentique.
 
@@ -12039,7 +12111,7 @@ Les époux sont placés sous le régime de l’union des biens, à moins qu’il
 
 <sup>3</sup> Elles deviennent opposables aux tiers en conformité des dispositions relatives au registre des régimes matrimoniaux.
 
-[^art_181-1]: Actuellement : autorité de protection de l’adulte.
+[^art_181-1]: Actuellement «autorité de protection de l’adulte».
 
 ##### C. Régime extraordinaire
 
@@ -12259,7 +12331,7 @@ La femme peut disposer des biens matrimoniaux dans la mesure où elle a qualité
 
 <sup>2</sup> Si ce consentement lui est refusé, elle peut recourir à l’autorité tutélaire[^art_204-1].
 
-[^art_204-1]: Actuellement : autorité de protection de l’adulte.
+[^art_204-1]: Actuellement «autorité de protection de l’adulte».
 
 ##### C. Garantie des apports de la femme
 
@@ -12301,7 +12373,7 @@ Le mari est tenu:
 
 <sup>2</sup> La femme n’est tenue des dettes contractées par le mari ou par elle pour l’entretien du ménage commun, qu’en cas d’insolvabilité du mari.
 
-[^art_207-1]: Actuellement : autorité de protection de l’adulte.
+[^art_207-1]: Actuellement «autorité de protection de l’adulte».
 
 ###### 2. Sur ses biens réservés
 
@@ -12417,7 +12489,7 @@ Au décès du mari, la femme reprend ses apports et peut se faire indemniser par
 
 <sup>2</sup> Si ce consentement lui est refusé, il peut recourir à l’autorité tutélaire[^art_218-1].
 
-[^art_218-1]: Actuellement : autorité de protection de l’adulte.
+[^art_218-1]: Actuellement «autorité de protection de l’adulte».
 
 ###### III. Dettes
 
@@ -12449,7 +12521,7 @@ Le mari est tenu personnellement et sur les biens communs:
 
 <sup>3</sup> Elle n’est pas tenue personnellement des autres dettes de la communauté.
 
-[^art_220-2]: Actuellement : autorité de protection de l’adulte.
+[^art_220-2]: Actuellement «autorité de protection de l’adulte».
 
 ###### b. Sur la valeur de ses biens <br>réservés
 
@@ -12539,7 +12611,7 @@ Le conjoint survivant peut demander que les biens entrés de son chef dans la co
 
 <sup>3</sup> En cas de prolongation, l’exercice des droits successoraux est suspendu jusqu’à la dissolution de la communauté.
 
-[^art_229-1]: Actuellement : autorité de protection de l’enfant.
+[^art_229-1]: Actuellement «autorité de protection de l’enfant».
 
 ###### II. Biens de <br>communauté
 

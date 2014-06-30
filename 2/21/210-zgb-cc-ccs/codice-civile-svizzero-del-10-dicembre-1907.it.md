@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20130701/it"
-version_date: "2013-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20140701/it"
+version_date: "2014-07-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° luglio 2013)
+del 10 dicembre 1907 (Stato 1° luglio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1808,13 +1808,20 @@ Il giudice può decidere che il contributo di mantenimento sia aumentato o ridot
 
 ###### I. Diritti e doveri dei genitori
 
-###### Art. 133
+###### Art. 133[^art_133-1]
 
-<sup>1</sup> Il giudice attribuisce l’autorità parentale a uno dei genitori e disciplina, secondo le disposizioni che reggono gli effetti della filiazione, il diritto alle relazioni personali nonché il contributo di mantenimento dell’altro genitore. Il contributo di mantenimento può essere stabilito anche per un periodo che va oltre la maggiore età dei figli.
+<sup>1</sup> Il giudice disciplina i diritti e i doveri dei genitori secondo le disposizioni che reggono gli effetti della filiazione. In particolare disciplina:
 
-<sup>2</sup> Per l’attribuzione dell’autorità parentale e per la regolamentazione delle relazioni personali, il giudice tiene conto di tutte le circostanze importanti per il bene del figlio; prende in considerazione una richiesta comune dei genitori e, nella misura del possibile, il parere del figlio.
+- 1. l’autorità parentale;
+- 2. la custodia;
+- 3. le relazioni personali (art. 273) o la partecipazione di ciascun genitore alla cura del figlio; e
+- 4. il contributo di mantenimento.
 
-<sup>3</sup> A istanza comune dei genitori, il giudice dispone la prosecuzione dell’esercizio in comune dell’autorità parentale, purché ciò sia compatibile con il bene del figlio e i genitori gli sottopongano per omologazione una convenzione che stabilisca la loro partecipazione alla cura del figlio e fissi la ripartizione delle spese del suo mantenimento.
+<sup>2</sup> Il giudice tiene conto di tutte le circostanze importanti per il bene del figlio. Prende in considerazione l’istanza comune dei genitori e, per quanto possibile, il parere del figlio.
+
+<sup>3</sup> Può stabilire il contributo di mantenimento anche per un periodo che va oltre la maggiore età del figlio.
+
+[^art_133-1]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
 ###### II. Modificazione delle <br>circostanze
 
@@ -1822,11 +1829,15 @@ Il giudice può decidere che il contributo di mantenimento sia aumentato o ridot
 
 <sup>1</sup> A istanza di un genitore, del figlio o dell’autorità di protezione dei minori, il giudice modifica l’attribuzione dell’autorità parentale se fatti nuovi importanti lo esigono per il bene del figlio.
 
-<sup>2</sup> Le condizioni per la modifica del contributo di mantenimento o del diritto alle relazioni personali sono rette dalle disposizioni sugli effetti della filiazione.
+<sup>2</sup> Le condizioni per la modifica degli altri diritti e doveri dei genitori sono rette dalle disposizioni sugli effetti della filiazione.[^art_134-1]
 
-<sup>3</sup> Se i genitori sono d’accordo oppure se uno di loro è deceduto, l’autorità di protezione dei minori è competente per un nuovo disciplinamento dell’autorità parentale e per l’approvazione di un contratto di mantenimento. Negli altri casi decide il giudice competente per la modifica della sentenza di divorzio.
+<sup>3</sup> Se i genitori hanno raggiunto un accordo, l’autorità di protezione dei minori è competente per un nuovo disciplinamento dell’autorità parentale e della custodia nonché per l’approvazione di un contratto di mantenimento. Negli altri casi decide il giudice cui compete la modifica della sentenza di divorzio.[^art_134-2]
 
-<sup>4</sup> Se deve decidere sulla modifica dell’autorità parentale o del contributo di mantenimento di un figlio minorenne, il giudice modifica se del caso anche le relazioni personali; negli altri casi l’autorità di protezione dei minori decide della modifica delle relazioni personali.
+<sup>4</sup> Se deve decidere sulla modifica dell’autorità parentale, della custodia o del contributo di mantenimento di un figlio minorenne, il giudice modifica se del caso anche le relazioni personali o la partecipazione di ciascun genitore alla cura del figlio; negli altri casi l’autorità di protezione dei minori decide circa la modifica delle relazioni personali o della partecipazione alla cura del figlio.[^art_134-3]
+
+[^art_134-1]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^art_134-2]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^art_134-3]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
 ##### Capo quarto: …
 
@@ -2039,12 +2050,12 @@ Se un coniuge non adempie il suo obbligo di mantenimento, il giudice può ordina
 
 ###### Art. 179[^art_179-1]
 
-<sup>1</sup> Il giudice, ad istanza di un coniuge, adatta le misure alle nuove circostanze e se non sono più giustificate le revoca; per quanto concerne le relazioni personali e le misure di protezione del figlio, è fatta salva la competenza delle autorità di protezione dei minori[^art_179-2].
+<sup>1</sup> Il giudice, ad istanza di un coniuge, adatta le misure alle nuove circostanze e se non sono più giustificate le revoca. Le disposizioni sulla modificazione delle circostanze in caso di divorzio si applicano per analogia.[^art_179-2]
 
 <sup>2</sup> Se i coniugi tornano a convivere, le misure ordinate per la vita separata decadono, eccetto la separazione dei beni e le misure di protezione del figlio.
 
 [^art_179-1]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^art_179-2]: Nuova espr. giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_179-2]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
 #### Titolo sesto[^titolo_sesto_del_regime_dei_beni_fra_i_c-1]: Del regime dei beni fra i coniugi
 
@@ -3203,14 +3214,15 @@ L’azione deve essere proposta entro sei mesi dal momento in cui fu conosciuto 
 
 ###### Art. 270*a*[^art_270a-1]
 
-<sup>1</sup> Se i genitori non sono uniti in matrimonio, il figlio assume il cognome da nubile della madre.
+<sup>1</sup> Se l’autorità parentale spetta a un solo genitore, il figlio ne assume il cognome da nubile o da celibe. Se l’autorità parentale è esercitata congiuntamente, i genitori stabiliscono se il figlio porterà il cognome da nubile della madre o il cognome da celibe del padre.
 
-<sup>2</sup> Se l’autorità di protezione dei minori attribuisce loro l’autorità parentale in comune, i genitori possono, entro un anno, dichiarare all’ufficiale dello stato civile che il figlio porterà il cognome da celibe del padre.[^art_270a-2]
+<sup>2</sup> Se l’autorità parentale congiunta è istituita dopo la nascita del primo figlio, entro un anno dalla sua istituzione i genitori possono dichiarare all’ufficiale dello stato civile che il figlio porterà il cognome da nubile o da celibe dell’altro genitore. La dichiarazione vale per tutti i figli comuni, a prescindere dall’attribuzione dell’autorità parentale.
 
-<sup>3</sup> Se è il solo detentore dell’autorità parentale, il padre può fare la stessa dichiarazione.
+<sup>3</sup> Se l’autorità parentale non spetta ad alcuno dei genitori, il figlio assume il cognome da nubile della madre.
 
-[^art_270a-1]: Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-[^art_270a-2]: RU 2012 3227
+<sup>4</sup> Le modifiche dell’attribuzione dell’autorità parentale non hanno ripercussioni sul cognome. Sono fatte salve le disposizioni sul cambiamento del nome.
+
+[^art_270a-1]: Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza) (RU 2012 2569; FF 2009 6577 6585). Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
 ###### III. Consenso <br>del figlio
 
@@ -3282,11 +3294,12 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 <sup>1</sup> L’autorità di protezione dei minori del domicilio del figlio è competente per le misure in merito alle relazioni personali; è pure competente l’autorità di protezione dei minori del luogo di dimora del figlio se quest’ultima ha già preso o prende misure a protezione del figlio.
 
-<sup>2</sup> Il giudice è competente a disciplinare le relazioni personali allorché attribuisce l’autorità parentale o la custodia secondo le disposizioni sul divorzio e a tutela dell’unione coniugale, oppure se modifica tale attribuzione o il contributo di mantenimento.
+<sup>2</sup> Se decide in merito all’autorità parentale, alla custodia o al contributo di mantenimento secondo le disposizioni sul divorzio e a tutela dell’unione coniugale, il giudice disciplina anche le relazioni personali.[^art_275-2]
 
 <sup>3</sup> Se non sono state ancora prese misure circa il diritto del padre e della madre, le relazioni personali non possono essere esercitate contro la volontà della persona cui compete l’autorità parentale o la custodia.
 
 [^art_275-1]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^art_275-2]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
 ###### E. Informazione e schiarimenti
 
@@ -3492,63 +3505,94 @@ Se i genitori trascurano ostinatamente il loro obbligo di mantenimento o se vi �
 
 [^capo_terzo_dell_autorità_parentale-1]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### A. Condizioni
-
-###### I. In genere
+###### A. Principi
 
 ###### Art. 296[^art_296-1]
 
-<sup>1</sup> Il figlio è soggetto, finché minorenne, all’autorità parentale.
+<sup>1</sup> L’autorità parentale è volta a garantire il bene del figlio.
 
-<sup>2</sup> I genitori minorenni o sotto curatela generale non hanno autorità parentale.[^art_296-2]
+<sup>2</sup> Finché minorenni, i figli sono soggetti all’autorità parentale congiunta del padre e della madre.
 
-[^art_296-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^art_296-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+<sup>3</sup> I genitori minorenni o sotto curatela generale non hanno autorità parentale. Raggiunta la maggiore età, ottengono l’autorità parentale. Se viene revocata la curatela generale, l’autorità di protezione dei minori decide in merito all’attribuzione dell’autorità parentale conformemente al bene del figlio.
 
-###### II. Genitori <br>coniugati
+[^art_296-1]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+
+###### Abis. Morte di un genitore
 
 ###### Art. 297[^art_297-1]
 
-<sup>1</sup> Durante il matrimonio i genitori esercitano insieme l’autorità parentale.
+<sup>1</sup> Se era esercitata congiuntamente, alla morte di un genitore l’autorità parentale spetta al genitore superstite.
 
-<sup>2</sup> In caso di sospensione della comunione domestica o di separazione dei coniugi, il giudice può attribuire l’autorità parentale a uno solo di essi.
+<sup>2</sup> Se muore il genitore che deteneva l’autorità parentale esclusiva, l’autorità di protezione dei minori trasferisce l’autorità parentale al genitore superstite oppure nomina un tutore, scegliendo la soluzione più adatta a tutelare il bene del figlio.
 
-<sup>3</sup> Dopo la morte di uno dei coniugi, l’autorità parentale compete al superstite; in caso di divorzio, il giudice l’attribuisce secondo le disposizioni sul divorzio.[^art_297-2]
+[^art_297-1]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
-[^art_297-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^art_297-2]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-
-###### III. Genitori non coniugati
-
-###### 1. In genere
+###### Ater. Divorzio e altre procedure matrimoniali
 
 ###### Art. 298[^art_298-1]
 
-<sup>1</sup> Se i genitori non sono uniti in matrimonio, l’autorità parentale spetta alla madre.
+<sup>1</sup> Nell’ambito di una procedura di divorzio o di una procedura a tutela dell’unione coniugale il giudice attribuisce l’autorità parentale esclusiva a uno dei genitori se è necessario per tutelare il bene del figlio.
 
-<sup>2</sup> Se la madre è minorenne o deceduta, privata dell’autorità parentale o sotto curatela generale, l’autorità di protezione dei minori trasferisce al padre l’autorità parentale oppure nomina un tutore al figlio, secondo quanto richiesto dal bene del figlio.[^art_298-2]
+<sup>2</sup> Può anche limitarsi a disciplinare la custodia, le relazioni personali o la partecipazione di ciascun genitore alla cura del figlio, se non vi sono prospettive di un accordo in merito tra i genitori.
 
-<sup>3</sup> A richiesta congiunta dei genitori, l’autorità di protezione dei minori può trasferire l’autorità parentale da un genitore all’altro.[^art_298-3]
+<sup>3</sup> Invita l’autorità di protezione dei minori a nominare un tutore se né la madre né il padre sono idonei ad assumere l’autorità parentale.
 
-[^art_298-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^art_298-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^art_298-3]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_298-1]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
-###### 2. Autorità <br>parentale in <br>comune
+###### Aquater. Riconoscimento e sentenza di paternità
+
+###### I. Dichiarazione comune dei genitori
 
 ###### Art. 298*a*[^art_298a-1]
 
-<sup>1</sup> A richiesta congiunta dei genitori, l’autorità di protezione dei minori attribuisce loro l’autorità parentale in comune, a condizione che ciò sia compatibile con il bene del figlio e che essi le sottopongano per approvazione una convenzione che determini la loro partecipazione alle cure del figlio e la ripartizione delle spese di mantenimento.
+<sup>1</sup> Se i genitori non sono uniti in matrimonio e il padre riconosce il figlio o se il rapporto di filiazione è stabilito per sentenza e al momento della pronuncia l’autorità parentale congiunta non è stata ancora disposta, l’autorità parentale congiunta viene istituita sulla base di una dichiarazione comune dei genitori.
 
-<sup>2</sup> A richiesta di un genitore o del figlio o d’ufficio, l’autorità di protezione dei minori modifica l’attribuzione dell’autorità parentale ove lo esiga il bene del figlio a causa di un sostanziale cambiamento delle circostanze.[^art_298a-2]
+<sup>2</sup> In tale dichiarazione i genitori confermano di:
 
-<sup>3</sup> Se era esercitata congiuntamente, alla morte di un genitore l’autorità parentale compete al genitore superstite.[^art_298a-3]
+- 1. essere disposti ad assumersi congiuntamente la responsabilità del figlio; e
+- 2. essersi accordati in merito alla custodia, alle relazioni personali o alla partecipazione alla cura del figlio e al suo contributo di mantenimento.
 
-[^art_298a-1]: Introdotto dal n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^art_298a-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^art_298a-3]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+<sup>3</sup> Prima di rilasciare la dichiarazione, i genitori possono valersi della consulenza dell’autorità di protezione dei minori.
 
-###### IV. Patrigno e matrigna
+<sup>4</sup> La dichiarazione va indirizzata all’ufficio dello stato civile se i genitori la rilasciano contestualmente al riconoscimento del figlio. Se la rilasciano successivamente, la indirizzano all’autorità di protezione dei minori del domicilio del figlio.
+
+<sup>5</sup> Fintanto che non sia stata presentata la dichiarazione, l’autorità parentale spetta esclusivamente alla madre.
+
+[^art_298a-1]: Introdotto dal n. I 4 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+
+###### II. Decisione dell’autorità di protezione dei minori
+
+###### Art. 298*b*[^art_298b-1]
+
+<sup>1</sup> Se uno dei genitori si rifiuta di rilasciare la dichiarazione comune, l’altro può rivolgersi all’autorità di protezione dei minori del domicilio del figlio.
+
+<sup>2</sup> L’autorità di protezione dei minori dispone l’autorità parentale congiunta sempreché, per tutelare il bene del figlio, non si imponga di mantenere l’autorità parentale esclusiva della madre o di trasferirla al padre.
+
+<sup>3</sup> Contestualmente alla decisione sull’autorità parentale, l’autorità di protezione dei minori disciplina anche le altre questioni litigiose. È fatta salva l’azione di mantenimento.
+
+<sup>4</sup> Se la madre è minorenne o sotto curatela generale, l’autorità di protezione dei minori trasferisce l’autorità parentale al padre o nomina un tutore, scegliendo la soluzione più adatta a tutelare il bene del figlio.
+
+[^art_298b-1]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+
+###### III. Azione di paternità
+
+###### Art. 298*c*[^art_298c-1]
+
+Se accoglie un’azione di paternità, il giudice dispone l’autorità parentale congiunta sempreché, per tutelare il bene del figlio, non si imponga di mantenere l’autorità parentale esclusiva della madre o di trasferirla al padre.
+
+[^art_298c-1]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+
+###### IV. Modificazione delle circostanze
+
+###### Art. 298*d*[^art_298d-1]
+
+<sup>1</sup> A istanza di un genitore, del figlio o d’ufficio, l’autorità di protezione dei minori modifica l’attribuzione dell’autorità parentale se fatti nuovi importanti lo esigono per tutelare il bene del figlio.
+
+<sup>2</sup> Può anche limitarsi a disciplinare la custodia, le relazioni personali o la partecipazione di ciascun genitore alla cura del figlio.
+
+[^art_298d-1]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+
+###### Aquinquies. Patrigno e matrigna
 
 ###### Art. 299[^art_299-1]
 
@@ -3556,7 +3600,7 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 [^art_299-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### V. Genitori affilianti
+###### Asexies. Genitori affilianti
 
 ###### Art. 300[^art_300-1]
 
@@ -3574,6 +3618,11 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 <sup>1</sup> I genitori, in considerazione del bene del figlio, ne dirigono le cure e l’educazione e, riservata la sua capacità, prendono le decisioni necessarie.
 
+<sup>1bis</sup> Il genitore che ha la cura del figlio può decidere autonomamente se:
+
+- 1. si tratta di affari quotidiani o urgenti;
+- 2. il dispendio richiesto per raggiungere l’altro genitore non risulta ragionevole.[^art_301-2]
+
 <sup>2</sup> Il figlio deve obbedienza ai genitori; i genitori consentono al figlio, corrispondentemente alla sua maturità, di organizzare liberamente la sua vita e, in affari importanti, tengono quanto possibile conto della sua opinione.
 
 <sup>3</sup> Il figlio non può abbandonare la comunione domestica senza il consenso dei genitori; non può nemmeno esser loro tolto senza causa legittima.
@@ -3581,8 +3630,28 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 <sup>4</sup> I genitori scelgono il prenome del figlio.
 
 [^art_301-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_301-2]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
-###### II. Educazione
+###### II. Determinazione del luogo di dimora
+
+###### Art. 301*a*[^art_301a-1]
+
+<sup>1</sup> L’autorità parentale include il diritto di determinare il luogo di dimora del figlio.
+
+<sup>2</sup> Se i genitori esercitano l’autorità parentale congiuntamente, un genitore può modificare il luogo di dimora del figlio soltanto con il consenso dell’altro genitore oppure per decisione del giudice o dell’autorità di protezione dei minori, qualora:
+
+- a. il nuovo luogo di dimora si trovi all’estero; o
+- b. la modifica del luogo di dimora abbia ripercussioni rilevanti sull’esercizio dell’autorità parentale da parte dell’altro genitore e sulle relazioni personali.
+
+<sup>3</sup> Il genitore che detiene l’autorità parentale esclusiva informa tempestivamente l’altro genitore se intende modificare il luogo di dimora del figlio.
+
+<sup>4</sup> Il genitore che intende cambiare il proprio domicilio ha lo stesso obbligo di informazione.
+
+<sup>5</sup> Se necessario, i genitori si accordano, conformemente al bene del figlio, in merito a una modifica dell’autorità parentale, della custodia, delle relazioni personali e del contributo di mantenimento. Se non raggiungono un accordo, decide il giudice o l’autorità di protezione dei minori.
+
+[^art_301a-1]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+
+###### III. Educazione
 
 ###### Art. 302[^art_302-1]
 
@@ -3594,7 +3663,7 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 [^art_302-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### III. Educazione religiosa
+###### IV. Educazione religiosa
 
 ###### Art. 303[^art_303-1]
 
@@ -3606,7 +3675,7 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 [^art_303-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### IV. Rappresentanza
+###### V. Rappresentanza
 
 ###### 1. Verso i terzi
 
@@ -3665,31 +3734,22 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 ###### II. Curatela
 
-###### 1. In genere
-
 ###### Art. 308[^art_308-1]
 
 <sup>1</sup> Se le circostanze lo richiedono, l’autorità di protezione dei minori nomina al figlio un curatore, perché consigli ed aiuti i genitori nella cura del figlio.
 
-<sup>2</sup> L’autorità di protezione dei minori può conferire al curatore speciali poteri, segnatamente la rappresentanza del figlio per salvaguardarne il diritto al mantenimento o diritti d’altra natura e la vigilanza delle relazioni personali.
+<sup>2</sup> L’autorità di protezione dei minori può conferire al curatore speciali poteri, segnatamente la rappresentanza del figlio per l’accertamento della paternità, per salvaguardarne il diritto al mantenimento o diritti d’altra natura e la vigilanza delle relazioni personali.[^art_308-2]
 
 <sup>3</sup> L’autorità parentale può essere corrispondentemente limitata.
 
 [^art_308-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-
-###### 2. Accertamento della paternità
+[^art_308-2]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
 ###### Art. 309[^art_309-1]
 
-<sup>1</sup> L’autorità di protezione dei minori, a richiesta della nubile gravida o tosto che sia informata del parto, nomina al nascituro o all’infante un curatore che provveda all’accertamento della filiazione paterna e consigli e assista la madre nel modo richiesto dalle circostanze.
+[^art_309-1]: Abrogato dal n. I della LF del 21 giu. 2013 (Autorità parentale), con effetto dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
-<sup>2</sup> L’autorità di protezione dei minori prende la stessa misura qualora la filiazione sia stata tolta per contestazione.
-
-<sup>3</sup> Se la filiazione è stata accertata o se l’azione di paternità non è stata promossa entro due anni dalla nascita, l’autorità di protezione dei minori, su proposta del curatore, decide se si debba por fine alla curatela o ordinare altre misure per la protezione del figlio.
-
-[^art_309-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-
-###### III. Privazione della custodia parentale
+###### III. Privazione del diritto di determinare il luogo di dimora
 
 ###### Art. 310[^art_310-1]
 
@@ -3707,9 +3767,9 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 ###### Art. 311[^art_311-1]
 
-<sup>1</sup> Se altre misure per la protezione del figlio sono rimaste infruttuose o appaiono a priori insufficienti, l’autorità di protezione dei minori priva i genitori dell’autorità parentale:[^art_311-2]
+<sup>1</sup> Se altre misure per la protezione del figlio sono rimaste infruttuose o sembrano a priori insufficienti, l’autorità di protezione dei minori priva i genitori dell’autorità parentale:[^art_311-2]
 
-- 1. quando per inesperienza, malattia, infermità, assenza o analoghi motivi non sono in grado di esercitarla debitamente;
+- 1. [^art_311-3] quando per inesperienza, malattia, infermità, assenza, violenza o analoghi motivi non sono in grado di esercitarla debitamente;
 - 2. quando non si sono curati seriamente del figlio o hanno violato gravemente i loro doveri nei suoi confronti.
 
 <sup>2</sup> Quando l’autorità parentale sia tolta ad entrambi i genitori, si procede alla nomina di un tutore.
@@ -3717,7 +3777,8 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 <sup>3</sup> Salvo esplicita disposizione contraria, la privazione dell’autorità parentale vale anche riguardo ai figli nascituri.
 
 [^art_311-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^art_311-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_311-2]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^art_311-3]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
 ###### 2. Col consenso dei genitori
 
@@ -3980,17 +4041,17 @@ Cessando l’autorità o l’amministrazione parentale, i genitori devono conseg
 
 [^art_327-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-#### Capo quinto:[^capo_quinto_dei_minorenni_sotto_tutela-1] Dei minorenni sotto tutela
+##### Capo quinto:[^capo_quinto_dei_minorenni_sotto_tutela-1] Dei minorenni sotto tutela
 
 [^capo_quinto_dei_minorenni_sotto_tutela-1]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
-##### A. Principio
+###### A. Principio
 
 ###### Art. 327*a*
 
 L’autorità di protezione dei minori nomina un tutore al minorenne che non è sotto autorità parentale.
 
-##### B. Stato <br>giuridico
+###### B. Stato <br>giuridico
 
 ###### I. Del minorenne
 
@@ -11360,7 +11421,13 @@ Le norme sulla protezione dei creditori in caso di modificazione del regime dei 
 
 <sup>3</sup> Il trasferimento o la privazione dell’autorità parentale deciso dall’autorità secondo la legge anteriore rimane efficace anche dopo l’entrata in vigore della legge nuova.
 
+<sup>4</sup> Se all’entrata in vigore della modifica del 21 giugno 2013 l’autorità parentale spetta a un solo genitore, l’altro genitore può, entro un anno dall’entrata in vigore del nuovo diritto, chiedere all’autorità competente di disporre l’autorità parentale congiunta. L’articolo 298*b* si applica per analogia.[^art_12-2]
+
+<sup>5</sup> Il genitore che in occasione del divorzio è stato privato dell’autorità parentale può rivolgersi individualmente al giudice competente soltanto se il divorzio non risale a più di cinque anni dall’entrata in vigore della modifica del 21 giugno 2013.[^art_12-3]
+
 [^art_12-1]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_12-2]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^art_12-3]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
 ##### IIIbis. Adozione
 
@@ -11678,7 +11745,7 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 [^art_30-3]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 
-###### 8. ...
+###### 8. …
 
 ###### Art. 31 e 32[^art_31-1]
 
@@ -11764,7 +11831,9 @@ Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codi
 [^art_38-2]: Nuovo testo giusta il n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
 [^art_38-3]: Abrogato dal n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, con effetto dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
 
-###### 2. Misurazione <br>ufficiale <br>a. …
+###### 2. Misurazione <br>ufficiale
+
+###### a. …
 
 ###### Art. 39[^art_39-2]
 
@@ -11881,17 +11950,18 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 
 ###### Art. 52
 
-<sup>1</sup> I Cantoni emanano le disposizioni di complemento di questo codice, in ispecie a riguardo della competenza delle autorità, dell’organizzazione degli uffici di stato civile, di tutela e di registro fondiario.
+<sup>1</sup> I Cantoni emanano le disposizioni di complemento di questo codice, in ispecie a riguardo della competenza delle autorità, dell’organizzazione degli uffici di stato civile, di tutela[^art_52-1] e di registro fondiario.
 
-<sup>2</sup> In quanto tali disposizioni complementari siano richieste per l’esecuzione della nuova legge, i Cantoni sono obbligati ad emanarle, e possono farlo provvisoriamente in via di regolamento.[^art_52-1]
+<sup>2</sup> In quanto tali disposizioni complementari siano richieste per l’esecuzione della nuova legge, i Cantoni sono obbligati ad emanarle, e possono farlo provvisoriamente in via di regolamento.[^art_52-2]
 
-<sup>3</sup> Le disposizioni di complemento dei Cantoni in materia di registri sottostanno all’approvazione della Confederazione.[^art_52-2]
+<sup>3</sup> Le disposizioni di complemento dei Cantoni in materia di registri sottostanno all’approvazione della Confederazione.[^art_52-3]
 
-<sup>4</sup> Le altre disposizioni di complemento dei Cantoni devono essere comunicate all’Ufficio federale di giustizia.[^art_52-3]
+<sup>4</sup> Le altre disposizioni di complemento dei Cantoni devono essere comunicate all’Ufficio federale di giustizia.[^art_52-4]
 
-[^art_52-1]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^art_52-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^art_52-3]: Introdotto dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149). Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_52-1]: Ora: le autorità di vigilanza (vedi art. 440).
+[^art_52-2]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^art_52-3]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_52-4]: Introdotto dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149). Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ##### II. Disposizioni della Confederazione in luogo dei Cantoni
 
@@ -11916,9 +11986,9 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 
 #### D. Atti pubblici
 
-#### I. In genere
+##### I. In genere
 
-##### Art. 55
+###### Art. 55
 
 <sup>1</sup> I Cantoni possono stabilire per il loro territorio le norme relative alla celebrazione degli atti pubblici.
 
