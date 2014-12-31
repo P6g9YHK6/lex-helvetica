@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20140701/fr"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20150101/fr"
+version_date: "2015-01-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er juillet 2014)
+du 21 décembre 1937 (Etat le 1er janvier 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -257,9 +257,11 @@ Quiconque commet un acte punissable pour préserver d’un danger imminent et im
 
 <sup>2</sup> Le juge atténue la peine si, au moment d’agir, l’auteur ne possédait que partiellement la faculté d’apprécier le caractère illicite de son acte ou de se déterminer d’après cette appréciation.
 
-<sup>3</sup> Les mesures prévues aux art. 59 à 61, 63, 64, 67 et 67*b* peuvent cependant être ordonnées.
+<sup>3</sup> Les mesures prévues aux art. 59 à 61, 63, 64, 67, 67*b* et 67*e* peuvent cependant être ordonnées.[^art_19-1]
 
 <sup>4</sup> Si l’auteur pouvait éviter l’irresponsabilité ou la responsabilité restreinte et prévoir l’acte commis en cet état, les al. 1 à 3 ne sont pas applicables.
+
+[^art_19-1]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
 
 ###### Doute sur la responsabilité <br>de l’auteur
 
@@ -1023,33 +1025,114 @@ d. l’audition de l’auteur.
 
 <sup>3</sup> S’il commet l’infraction dans les deux ans à partir du jour où il a fourni les sûretés, celles-ci sont acquises à l’Etat. En cas contraire, elles sont rendues à l’ayant droit.
 
-###### 2. Interdiction d’exercer une profession
+###### 2. Interdiction d’exercer une activité, interdiction de <br>contact et interdiction géographique.
 
-###### Art. 67
+###### a. Interdiction d’exercer une activité, conditions
 
-<sup>1</sup> Si l’auteur a commis un crime ou un délit dans l’exercice d’une profession, d’une industrie ou d’un commerce et qu’il a été condamné pour cette infraction à une peine privative de liberté de plus de six mois ou à une peine pécuniaire de plus de 180 jours-amende, le juge peut lui interdire totalement ou partiellement l’exercice de cette activité ou d’activités comparables pour une durée de six mois à cinq ans s’il y a lieu de craindre de nouveaux abus.
+###### Art. 67[^art_67-1]
 
-<sup>2</sup> L’interdiction d’exercer une profession défend à l’auteur d’exercer cette activité de manière indépendante, en tant qu’organe d’une personne morale ou d’une société commerciale ou au titre de mandataire ou de représentant d’un tiers. Si le danger existe que l’auteur abuse de son activité professionnelle pour commettre des infractions alors qu’il agit selon les directives et sous le contrôle d’un supérieur, l’exercice de cette activité lui est entièrement interdite.
+<sup>1</sup> Si l’auteur a commis un crime ou un délit dans l’exercice d’une activité professionnelle ou d’une activité non professionnelle organisée et qu’il a été condamné pour cette infraction à une peine privative de liberté de plus de six mois ou à une peine pécuniaire de plus de 180 jours-amende, le juge peut lui interdire totalement ou partiellement l’exercice de cette activité ou d’activités comparables pour une durée de six mois à cinq ans, s’il y a lieu de craindre qu’il commette un nouveau crime ou délit dans l’exercice de cette activité.
 
-###### Exécution
+<sup>2</sup> Si l’auteur a commis un crime ou un délit contre un mineur ou une autre personne particulièrement vulnérable et qu’il y a lieu de craindre qu’il commette un nouvel acte de même genre dans l’exercice d’une activité professionnelle ou d’une activité non professionnelle organisée impliquant des contacts réguliers avec des mineurs ou d’autres personnes particulièrement vulnérables, le juge peut lui interdire l’exercice de cette activité pour une durée de un à dix ans.
 
-###### Art. 67*a*
+<sup>3</sup> Si l’auteur a été condamné pour un des actes suivants à une peine privative de liberté de plus de six mois, à une peine pécuniaire de plus de 180 jours-amende ou à une des mesures prévues aux art. 59 à 61 et 64, le juge lui interdit l’exercice de toute activité professionnelle et de toute activité non professionnelle organisée impliquant des contacts réguliers avec des mineurs pour une durée de dix ans:
 
-<sup>1</sup> L’interdiction d’exercer une profession a effet à partir du jour où le jugement qui la prononce entre en force. La durée de l’exécution d’une peine privative de liberté ou d’une mesure entraînant une privation de liberté (art. 59 à 61 et 64) n’est pas imputée sur celle de l’interdiction.
+- a. traite d’êtres humains (art. 182), contrainte sexuelle (art. 189), viol (art. 190), actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance (art. 191), actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues (art. 192), abus de la détresse (art. 193) et encouragement à la prostitution (art. 195), si la victime était mineure;
+- b. actes d’ordre sexuel avec des enfants (art. 187) ou des personnes dépendantes (art. 188);
+- c. pornographie qualifiée (art. 197, ch. 3), si les objets ou représentations avaient comme contenu des actes d’ordre sexuel avec des enfants.
 
-<sup>2</sup> Si l’auteur n’a pas subi la mise à l’épreuve avec succès et si la peine prononcée avec sursis est exécutée ou que la réintégration dans une peine ou une mesure est ordonnée, la durée de l’interdiction d’exercer une profession court dès le jour où l’auteur est libéré conditionnellement ou définitivement ou dès le jour où la sanction est remise ou levée.
+<sup>4</sup> Si l’auteur a été condamné à une peine privative de liberté de plus de six mois, à une peine pécuniaire de plus de 180 jours-amende ou à une des mesures prévues aux art. 59 à 61 et 64 pour un des actes suivants commis sur un adulte particulièrement vulnérable, le juge lui interdit l’exercice de toute activité professionnelle et de toute activité non professionnelle organisée impliquant des contacts réguliers avec des adultes particulièrement vulnérables pour une durée de dix ans: traite d’êtres humains (art. 182), contrainte sexuelle (art. 189), viol (art. 190), actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance (art. 191), actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues (art. 192), abus de la détresse (art. 193) et encouragement à la prostitution (art. 195).
 
-<sup>3</sup> Si l’auteur a subi la mise à l’épreuve avec succès, l’autorité compétente se prononce sur la levée de l’interdiction d’exercer une profession ou sur la limitation de sa durée ou de son contenu.
+<sup>5</sup> Si, dans le cadre d’une même procédure, l’auteur a été condamné à une peine ou à une mesure pour plusieurs infractions, le juge détermine la part de la peine ou la mesure qui correspond à une infraction donnant lieu à une interdiction d’exercer une activité. Il ordonne une interdiction au sens des al. 1, 2, 3 ou 4 en fonction de cette part, de la mesure ordonnée et de l’infraction commise. Les parts de peine qui correspondent à plusieurs infractions entrant en ligne de compte pour une interdiction donnée s’additionnent. Le juge peut ordonner plusieurs interdictions d’exercer une activité.
 
-<sup>4</sup> Lorsque l’interdiction d’exercer une profession a duré deux ans ou plus, l’auteur peut demander à l’autorité compétente la levée de cette interdiction ou la limitation de sa durée ou de son contenu.
+<sup>6</sup> Le juge peut prononcer à vie une interdiction au sens des al. 2, 3 ou 4 s’il est à prévoir qu’une durée de dix ans ne suffira pas pour garantir que l’auteur ne représente plus de danger. A la demande des autorités d’exécution, il peut prolonger de cinq ans en cinq ans au plus une interdiction prononcée en vertu des al. 2, 3 ou 4 lorsque cette prolongation est nécessaire pour empêcher l’auteur de commettre un nouveau crime ou délit de même genre que celui qui a donné lieu à l’interdiction.
 
-<sup>5</sup> S’il n’y a pas lieu de craindre que l’auteur commette de nouveaux abus et s’il a réparé le dommage qu’il a causé autant qu’on pouvait l’attendre de lui, l’autorité compétente lève l’interdiction d’exercer une profession dans les cas prévus aux al. 3 et 4.
+<sup>7</sup> Le juge peut ordonner une assistance de probation pour la durée de l’interdiction. Il l’ordonne dans tous les cas si l’interdiction a été prononcée pour un acte visé à l’al. 3 ou 4.
+
+[^art_67-1]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+
+###### Contenu et étendue
+
+###### Art. 67*a*[^art_67a-1]
+
+<sup>1</sup> Sont des activités professionnelles au sens de l’art. 67 les activités déployées dans l’exercice à titre principal ou accessoire d’une profession, d’une industrie ou d’un commerce. Sont des activités non professionnelles organisées les activités exercées dans le cadre d’une association ou d’une autre organisation et ne servant pas, ou pas en premier lieu, des fins lucratives.
+
+<sup>2</sup> L’interdiction d’exercer une activité au sens de l’art. 67 consiste à interdire à l’auteur d’exercer une activité de manière indépendante, en tant qu’organe d’une personne morale ou d’une société commerciale ou au titre de mandataire ou de représentant d’un tiers ou de la faire exercer par une personne liée par ses instructions.
+
+<sup>3</sup> S’il y a lieu de craindre que l’auteur commette des infractions dans l’exercice de son activité alors même qu’il agit selon les instructions et sous le contrôle d’un supérieur ou d’un surveillant, le juge lui interdit totalement l’exercice de cette activité.
+
+<sup>4</sup> Dans les cas visés à l’art. 67, al. 3 et 4, l’activité est toujours totalement interdite.
+
+[^art_67a-1]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+
+###### b. Interdiction <br>de contact et interdiction géographique
+
+###### Art. 67*b*[^art_67b-1]
+
+<sup>1</sup> Si l’auteur a commis un crime ou un délit contre une ou plusieurs personnes déterminées ou contre les membres d’un groupe déterminé, le juge peut ordonner une interdiction de contact ou une interdiction géographique d’une durée de cinq ans au plus, s’il y a lieu de craindre qu’il commette un nouveau crime ou délit en cas de contact avec ces personnes.
+
+<sup>2</sup> Par l’interdiction de contact ou l’interdiction géographique, il peut interdire à l’auteur:
+
+- a. de prendre contact, directement ou par l’intermédiaire d’un tiers, avec une ou plusieurs personnes déterminées ou des membres d’un groupe déterminé, notamment par téléphone, par écrit ou par voie électronique, de les employer, de les héberger, de les former, de les surveiller, de leur prodiguer des soins ou de les fréquenter de toute autre manière;
+- b. d’approcher une personne déterminée ou d’accéder à un périmètre déterminé autour de son logement;
+- c. de fréquenter certains lieux, notamment des rues, des places ou des quartiers déterminés.
+
+<sup>3</sup> L’autorité compétente peut ordonner l’utilisation d’un appareil technique fixé à l’auteur pour l’exécution de l’interdiction. Cet appareil peut notamment servir à localiser l’auteur.
+
+<sup>4</sup> Le juge peut ordonner une assistance de probation pour la durée de l’interdiction.
+
+<sup>5</sup> Il peut prolonger l’interdiction de cinq ans en cinq ans au plus à la demande des autorités d’exécution, lorsque cette prolongation est nécessaire pour empêcher l’auteur de commettre un nouveau crime ou délit contre un mineur ou une autre personne particulièrement vulnérable.
+
+[^art_67b-1]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+
+###### c. Dispositions communes
+
+###### Exécution de l’interdiction
+
+###### Art. 67*c*[^art_67c-1]
+
+<sup>1</sup> L’interdiction prononcée a effet à partir du jour où le jugement entre en force.
+
+<sup>2</sup> La durée de l’exécution d’une peine privative de liberté ou d’une mesure entraînant une privation de liberté (art. 59 à 61 et 64) n’est pas imputée sur celle de l’interdiction.
+
+<sup>3</sup> Si l’auteur n’a pas subi la mise à l’épreuve avec succès et que la peine prononcée avec sursis est exécutée ou que la réintégration dans l’exécution d’une peine ou une mesure est ordonnée, la durée de l’interdiction court dès le jour où l’auteur est libéré conditionnellement ou définitivement ou dès le jour où la sanction est remise ou levée.
+
+<sup>4</sup> Si l’auteur a subi la mise à l’épreuve avec succès, l’autorité compétente se prononce sur la levée de l’interdiction au sens de l’art. 67, al. 1, ou de l’art. 67*b* ou sur la limitation de sa durée ou de son contenu.
+
+<sup>5</sup> L’auteur peut demander à l’autorité compétente de lever l’interdiction ou d’en limiter la durée ou le contenu:
+
+- a. pour les interdictions au sens des art. 67, al. 1, et 67*b*: après une période d’exécution d’au moins deux ans;
+- b. pour les interdictions de durée limitée au sens de l’art. 67, al. 2: après la moitié de la durée de l’interdiction, mais après une période d’exécution d’au moins trois ans;
+- c. pour les interdictions de durée limitée au sens de l’art. 67, al. 3 et 4: après une période d’exécution d’au moins cinq ans;
+- d. pour les interdictions à vie au sens de l’art. 67, al. 2 à 4: après une période d’exécution d’au moins dix ans.
+
+<sup>6</sup> S’il n’y a plus lieu de craindre que l’auteur commette un nouveau crime ou délit dans l’exercice de l’activité concernée ou en cas de contact avec des personnes déterminées ou des membres d’un groupe déterminé et s’il a réparé le dommage qu’il a causé autant qu’on pouvait l’attendre de lui, l’autorité compétente lève l’interdiction dans les cas prévus aux al. 4 et 5.
+
+<sup>7</sup> Si le condamné enfreint une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique, s’il se soustrait à l’assistance de probation dont est assortie l’interdiction ou encore si l’assistance de probation ne peut pas être exécutée ou n’est plus nécessaire, l’autorité compétente présente un rapport au juge ou à l’autorité d’exécution. Le juge ou l’autorité d’exécution peut lever l’assistance de probation ou en ordonner une nouvelle.
+
+<sup>8</sup> Si le condamné se soustrait à l’assistance de probation durant le délai d’épreuve, l’art. 95, al. 4 et 5, est applicable.
+
+<sup>9</sup> Si le condamné enfreint une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique durant le délai d’épreuve, l’art. 294 et les dispositions sur la révocation du sursis ou du sursis partiel et sur la réintégration dans l’exécution de la peine ou de la mesure sont applicables.
+
+[^art_67c-1]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+
+###### Modification d’une interdiction ou prononcé ultérieur d’une interdiction
+
+###### Art. 67*d*[^art_67d-1]
+
+<sup>1</sup> S’il s’avère, pendant l’exécution d’une interdiction d’exercer une activité, d’une interdiction de contact ou d’une interdiction géographique, que l’auteur réunit les conditions d’une extension de l’interdiction ou d’une interdiction supplémentaire de ce type, le juge peut, ultérieurement, étendre l’interdiction ou en ordonner une nouvelle à la demande des autorités d’exécution.
+
+<sup>2</sup> S’il s’avère, pendant l’exécution d’une peine privative de liberté ou d’une mesure entraînant une privation de liberté, que l’auteur réunit les conditions d’une interdiction au sens de l’art. 67, al. 1 ou 2, ou de l’art. 67*b*, le juge peut, ultérieurement, ordonner cette interdiction à la demande des autorités d’exécution.
+
+[^art_67d-1]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
 
 ###### 3. Interdiction <br>de conduire
 
-###### Art. 67*b*
+###### Art. 67*e*[^art_67e-1]
 
 Si l’auteur a utilisé un véhicule automobile pour commettre un crime ou un délit, le juge peut ordonner conjointement à une peine ou à une mesure prévue aux art. 59 à 64 le retrait du permis d’élève conducteur ou du permis de conduire pour une durée d’un mois à cinq ans s’il y a lieu de craindre de nouveaux abus.
+
+[^art_67e-1]: Anciennement art. 67*b*.
 
 ###### 4. Publication du jugement
 
@@ -1410,11 +1493,11 @@ Les règles de conduite que le juge ou l’autorité d’exécution peuvent impo
 
 ###### Art. 95
 
-<sup>1</sup> Avant de statuer sur l’assistance de probation ou les règles de conduite, le juge et l’autorité d’exécution peuvent demander un rapport à l’autorité chargée de l’assistance de probation ou du contrôle des règles de conduite. La personne concernée peut prendre position sur ce rapport. Les avis divergents doivent y être mentionnés.
+<sup>1</sup> Avant de statuer sur l’assistance de probation ou les règles de conduite, le juge et l’autorité d’exécution peuvent demander un rapport à l’autorité chargée de l’assistance de probation, du contrôle des règles de conduite ou de l’exécution de l’interdiction d’exercer une activité, de l’interdiction de contact ou de l’interdiction géographique.[^art_95-1] La personne concernée peut prendre position sur ce rapport. Les avis divergents doivent y être mentionnés.
 
 <sup>2</sup> Le jugement ou la décision doit fixer et motiver les dispositions sur l’assistance de probation et les règles de conduite.
 
-<sup>3</sup> Si le condamné se soustrait à l’assistance de probation, s’il viole les règles de conduite ou si l’assistance de probation ou les règles de conduite ne peuvent plus être exécutées ou ne sont plus nécessaires, l’autorité compétente présente un rapport au juge ou à l’autorité d’exécution.
+<sup>3</sup> Si le condamné se soustrait à l’assistance de probation, s’il viole les règles de conduite ou si l’assistance de probation ou les règles de conduite ne peuvent pas être exécutées ou ne sont plus nécessaires, l’autorité compétente présente un rapport au juge ou à l’autorité d’exécution.[^art_95-2]
 
 <sup>4</sup> Dans les cas prévus à l’al. 3, le juge ou l’autorité d’exécution peut:
 
@@ -1423,6 +1506,9 @@ Les règles de conduite que le juge ou l’autorité d’exécution peuvent impo
 - c. modifier les règles de conduite, les révoquer ou en imposer de nouvelles.
 
 <sup>5</sup> Dans les cas prévus à l’al. 3, le juge peut aussi révoquer le sursis ou ordonner la réintégration dans l’exécution de la peine ou de la mesure s’il est sérieusement à craindre que le condamné ne commette de nouvelles infractions.
+
+[^art_95-1]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^art_95-2]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
 
 ##### Assistance <br>sociale
 
@@ -1560,9 +1646,10 @@ Les dispositions de la première partie du présent code s’appliquent aux cont
 
 <sup>2</sup> La tentative et la complicité ne sont punissables que dans les cas expressément prévus par la loi.
 
-<sup>3</sup> Les mesures entraînant une privation de liberté (art. 59 à 61 et 64), l’interdiction d’exercer une profession (art. 67) et la publication du jugement (art. 68) ne peuvent être ordonnées que dans les cas expressément prévus par la loi.
+<sup>3</sup> Les mesures entraînant une privation de liberté (art. 59 à 61 et 64), l’interdiction d’exercer une activité (art. 67), l’interdiction de contact et l’interdiction géographique (art. 67*b*) ainsi que la publication du jugement (art. 68) ne peuvent être ordonnées que dans les cas expressément prévus par la loi.[^art_105-2]
 
-[^art_105-1]: Cet article est abrogé. Voir actuellement l’art. 112 du CPP (RS 312.0).
+[^art_105-1]: Art. abrogé. Voir actuellement l’art. 112 du CPP (RS 312.0).
+[^art_105-2]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
 
 #### Amende
 
@@ -2677,7 +2764,7 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 2\. L’acte n’est pas punissable si la différence d’âge entre les participants ne dépasse pas trois ans.
 
-3.[^art_187-1] Si, au moment de l’acte, l’auteur avait moins de 20 ans et en cas de circonstances particulières ou si la victime a contracté mariage ou conclu un partenariat enregistré avec l’auteur, l’autorité compétente pourra renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui infliger une peine.
+3.[^art_187-1] Si, au moment de l’acte ou du premier acte commis, l’auteur avait moins de 20 ans et en cas de circonstances particulières ou si la victime a contracté mariage ou conclu un partenariat enregistré avec l’auteur, l’autorité compétente peut renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui infliger une peine.
 
 4\. La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire si l’auteur a agi en admettant par erreur que sa victime était âgée de 16 ans au moins alors qu’en usant des précautions voulues il aurait pu éviter l’erreur.
 
@@ -2685,7 +2772,7 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 6\. …[^art_187-3]
 
-[^art_187-1]: Nouvelle teneur selon le ch. 18 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_187-1]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
 [^art_187-2]: Abrogé par le ch. I de la LF du 21 mars 1997, avec effet au 1er sept. 1997 (RO 1997 1626; FF 1996 IV 1315 1320)
 [^art_187-3]: Introduit par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320). Abrogé par le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants), avec effet au 1er oct. 2002 (RO 2002 2993; FF 2000 2769).
 
@@ -4111,19 +4198,27 @@ Celui qui ne se sera pas conformé à une décision à lui signifiée, sous la m
 
 [^art_293-1]: Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998 (RO 1998 852; FF 1996 IV 533).
 
-#### Infraction à l’interdiction d’exercer une profession
+#### Infraction à l’interdiction d’exercer une activité, à l’interdiction <br>de contact ou à l’interdiction géographique
 
-##### Art. 294
+##### Art. 294[^art_294-1]
 
-Celui qui, au mépris de l’interdiction prononcée contre lui par jugement pénal, aura exercé une profession, une industrie ou un commerce sera puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^art_294-1]
+<sup>1</sup> Quiconque exerce une activité au mépris de l’interdiction prononcée contre lui en vertu de l’art. 67 du présent code, de l’art. 50 du code pénal militaire du 13 juin 1927 (CPM)[^art_294-2] ou de l’art. 16*a* DPMin[^art_294-3] est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
 
-[^art_294-1]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 17 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+<sup>2</sup> Quiconque prend contact avec une ou plusieurs personnes déterminées ou des membres d’un groupe déterminé ou les approche ou fréquente certains lieux au mépris de l’interdiction prononcée contre lui en vertu de l’art. 67*b* du présent code, de l’art. 50*b* CPM ou de l’art. 16*a* DPMin est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
+
+[^art_294-1]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^art_294-2]: RS 321.0
+[^art_294-3]: RS 311.1
+
+#### Non-respect <br>de l’assistance de probation <br>ou des règles <br>de conduite
+
+##### Art. 295[^art_295-1]
+
+Quiconque se soustrait à l’assistance de probation ordonnée par le juge ou l’autorité d’exécution ou viole les règles de conduite imposées par le juge ou l’autorité d’exécution est puni de l’amende.
+
+[^art_295-1]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
 
 ### Titre 16 <br>Crimes ou délits de nature à compromettre les relations avec l’étranger
-
-#### Art. 295[^art_295-1]
-
-[^art_295-1]: Abrogé par le ch. II 3 de la LF du 13 déc. 2002, avec effet au 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
 #### Outrages aux <br>Etats étrangers
 
@@ -5053,17 +5148,21 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - c. les communications provenant de l’étranger qui concernent des jugements prononcés à l’étranger et donnent lieu à une inscription en vertu du présent code;
 - d. les faits qui entraînent une modification des inscriptions portées au casier.
 
-<sup>3</sup> Les jugements concernant les mineurs ne sont inscrits que si ceux-ci ont été sanctionnés en relation avec un crime ou un délit:
+<sup>3</sup> Les jugements concernant les mineurs ayant commis un crime ou un délit sont inscrits dans le casier judiciaire lorsqu’une des peines ou mesures suivantes a été prononcée:
 
-- a. par une privation de liberté (art. 25 DPMin[^art_366-1]);
-- b. par un placement (art. 15 DPMin);
-- c. par un traitement ambulatoire (art. 14 DPMin).[^art_366-2]
+- a. une privation de liberté (art. 25 DPMin[^art_366-1]);
+- b. un placement (art. 15 DPMin);
+- c. un traitement ambulatoire (art. 14 DPMin);
+- d. une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique (art. 16*a* DPMin).[^art_366-2]
 
-<sup>4</sup> Sont également mentionnées dans le casier judiciaire les personnes contre lesquelles une procédure pénale pour crime ou délit est pendante en Suisse.[^art_366-3]
+<sup>3bis</sup> Les jugements concernant les mineurs ayant commis une contravention sont inscrits dans le casier judiciaire lorsqu’une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique (art. 16*a* DPMin) a été prononcée.[^art_366-3]
+
+<sup>4</sup> Sont également mentionnées dans le casier judiciaire les personnes contre lesquelles une procédure pénale pour crime ou délit est pendante en Suisse.[^art_366-4]
 
 [^art_366-1]: RS 311.1
-[^art_366-2]: Introduit par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, (RO 2006 3545; FF 1999 1787). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
-[^art_366-3]: Anciennement al. 3.
+[^art_366-2]: Introduit par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003 (RO 2006 3545; FF 1999 1787). Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^art_366-3]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^art_366-4]: Anciennement al. 3.
 
 #### Traitement et consultation des données
 
@@ -5083,42 +5182,42 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - b. le Ministère public de la Confédération;
 - c. l’Office fédéral de la police, dans le cadre des enquêtes de police judiciaire;
 - d. le Groupe du personnel de l’armée;
-- e. [^art_367-3] l’Office fédéral des migrations;
-- f. [^art_367-4] …
+- e. [^art_367-3] le Secrétariat d’Etat aux migrations[^art_367-4];
+- f. [^art_367-5] …
 - g. les autorités cantonales de la police des étrangers;
 - h. les autorités cantonales chargées de la circulation routière;
-- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-5];
-- j. [^art_367-6] l’organe d’exécution du service civil;
-- k. [^art_367-7] les services cantonaux chargés de l’exclusion du service de protection civile;
-- l. [^art_367-8] le Service de protection des témoins, en vertu de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^art_367-9], pour l’exécution de ses tâches.
+- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-6];
+- j. [^art_367-7] l’organe d’exécution du service civil;
+- k. [^art_367-8] les services cantonaux chargés de l’exclusion du service de protection civile;
+- l. [^art_367-9] le Service de protection des témoins, en vertu de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^art_367-10], pour l’exécution de ses tâches.
 
 <sup>2bis</sup> Les données personnelles relatives aux jugements visés à l’art. 366, al. 3, let. c, peuvent aussi être consultées en ligne par les autorités suivantes:
 
-- a. l’Etat-major de conduite de l’armée, pour les décisions de non-recrutement ou d’admission au recrutement, les décisions d’exclusion de l’armée ou de réintégration dans l’armée et les décision de dégradation au sens de la LAAM[^art_367-10], pour l’examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM et pour détermination de l’aptitude à une promotion ou à une nomination dans l’armée au sens de la LAAM;
-- b. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-11];
+- a. l’Etat-major de conduite de l’armée, pour les décisions de non-recrutement ou d’admission au recrutement, les décisions d’exclusion de l’armée ou de réintégration dans l’armée et les décision de dégradation au sens de la LAAM[^art_367-11], pour l’examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM et pour détermination de l’aptitude à une promotion ou à une nomination dans l’armée au sens de la LAAM;
+- b. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-12];
 - c. les autorités de poursuite pénale, pour la conduite de procédures pénales (art. 365, al. 2, let. a);
 - d. les services de coordination des cantons et l’Office fédéral de la justice, pour l’accomplissement de leurs tâches légales dans le cadre de la tenue du registre;
-- e. les autorités d’exécution des peines, pour l’exécution des peines et des mesures (art. 365, al. 2, let. c).[^art_367-12]
+- e. les autorités d’exécution des peines, pour l’exécution des peines et des mesures (art. 365, al. 2, let. c).[^art_367-13]
 
 <sup>2ter</sup> Le service fédéral responsable du casier judiciaire communique immédiatement à l’Etat-major de conduite de l’armée, en vue de poursuivre les buts énoncés à l’art. 365, al. 2, let. n à p:
 
 - a. les condamnations pour crime ou délit;
 - b. les mesures entraînant une privation de liberté;
-- c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^art_367-13]
+- c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^art_367-14]
 
-<sup>2quater</sup> Le service responsable du casier judiciaire communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2ter. Si l’Etat-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service responsable transmet les données relatives aux peines prononcées.[^art_367-14]
+<sup>2quater</sup> Le service responsable du casier judiciaire communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2ter. Si l’Etat-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service responsable transmet les données relatives aux peines prononcées.[^art_367-15]
 
-<sup>2quinquies</sup> La communication et le constat visés à l’al. 2quater peuvent être effectués par une interface entre le SIPA et le casier judiciaire.[^art_367-15]
+<sup>2quinquies</sup> La communication et le constat visés à l’al. 2quater peuvent être effectués par une interface entre le SIPA et le casier judiciaire.[^art_367-16]
 
-<sup>2sexies</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles relatives à des condamnations afin d’examiner la réputation d’une personne avant de lui attribuer ou de lui retirer un certificat de cadre «Jeunesse et sport».[^art_367-16]
+<sup>2sexies</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles relatives à des condamnations afin d’examiner la réputation d’une personne avant de lui attribuer ou de lui retirer un certificat de cadre «Jeunesse et sport».[^art_367-17]
 
-<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-17], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
+<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-18], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
 
-<sup>4</sup> Les données personnelles concernant les demandes d’extrait du casier judiciaire déposées dans le cadre d’enquêtes pénales en cours ne peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e et l.[^art_367-18]
+<sup>4</sup> Les données personnelles concernant les demandes d’extrait du casier judiciaire déposées dans le cadre d’enquêtes pénales en cours ne peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e et l.[^art_367-19]
 
-<sup>4bis</sup> L’autorité visée à l’al. 2, let. j, peut demander par écrit, avec le consentement de la personne concernée, à consulter les données personnelles de celle-ci concernant des enquêtes pénales en cours afin d’accomplir la tâche visée à l’art. 365, al. 2, let. m.[^art_367-19]
+<sup>4bis</sup> L’autorité visée à l’al. 2, let. j, peut demander par écrit, avec le consentement de la personne concernée, à consulter les données personnelles de celle-ci concernant des enquêtes pénales en cours afin d’accomplir la tâche visée à l’art. 365, al. 2, let. m.[^art_367-20]
 
-<sup>4ter</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles concernant des enquêtes pénales en cours afin d’examiner la réputation d’une personne avant de lui attribuer un certificat de cadre «Jeunesse et sport» ou de le suspendre.[^art_367-20]
+<sup>4ter</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles concernant des enquêtes pénales en cours afin d’examiner la réputation d’une personne avant de lui attribuer un certificat de cadre «Jeunesse et sport» ou de le suspendre.[^art_367-21]
 
 <sup>5</sup> Chaque canton désigne un service de coordination pour le traitement des données enregistrées dans le casier judiciaire.
 
@@ -5136,23 +5235,24 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 [^art_367-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
 [^art_367-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
 [^art_367-3]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de disp. légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1er janv. 2005 (RO 2004 4655).
-[^art_367-4]: Abrogée par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de disp. légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005 (RO 2004 4655).
-[^art_367-5]: RS 120
-[^art_367-6]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-[^art_367-7]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
-[^art_367-8]: Introduite par le ch. 3 de l’annexe à la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1).
-[^art_367-9]: RS 312.2
-[^art_367-10]: RS 510.10
-[^art_367-11]: RS 120
-[^art_367-12]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
+[^art_367-4]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_367-5]: Abrogée par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de disp. légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005 (RO 2004 4655).
+[^art_367-6]: RS 120
+[^art_367-7]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
+[^art_367-8]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
+[^art_367-9]: Introduite par le ch. 3 de l’annexe à la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1).
+[^art_367-10]: RS 312.2
+[^art_367-11]: RS 510.10
+[^art_367-12]: RS 120
 [^art_367-13]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
 [^art_367-14]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
-[^art_367-15]: Introduit par le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^art_367-16]: Introduit par les art. 34 ch. 1 et 36 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
-[^art_367-17]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^art_367-18]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1).
-[^art_367-19]: Introduit par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093; FF 2008 2379).
-[^art_367-20]: Introduit par l’art. 34 ch. 1 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
+[^art_367-15]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
+[^art_367-16]: Introduit par le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^art_367-17]: Introduit par les art. 34 ch. 1 et 36 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
+[^art_367-18]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^art_367-19]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1).
+[^art_367-20]: Introduit par le ch. II 1 de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093; FF 2008 2379).
+[^art_367-21]: Introduit par l’art. 34 ch. 1 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
 
 #### Communication de faits donnant lieu à une <br>inscription
 
@@ -5183,14 +5283,14 @@ L’autorité fédérale compétente peut communiquer à l’Etat dont le condam
 
 <sup>4bis</sup> Les jugements qui prononcent exclusivement un traitement ambulatoire au sens de l’art. 63 sont éliminés d’office après dix ans. Les jugements qui prononcent un traitement ambulatoire au sens de l’art. 14 DPMin sont éliminés d’office après cinq ans, si les al. 1 à 4 ne s’appliquent pas au calcul du délai.[^art_369-7]
 
-<sup>4ter</sup> Les jugements qui prononcent exclusivement une mesure au sens des art. 66 à 67*b* ou 48, 50 et 50*a* du code pénal militaire du 13 juin 1927[^art_369-8], dans sa version du 21 mars 2003[^art_369-9] sont éliminés d’office après dix ans.[^art_369-10]
+<sup>4ter</sup> Les jugements qui prononcent exclusivement une mesure au sens des art. 66, al. 1, 67, al. 1, et 67*e* du présent code ou 48, 50, al. 1, et 50*e* CPM[^art_369-8] sont éliminés d’office après dix ans.[^art_369-9]
 
 <sup>5</sup> Les délais fixés à l’al. 4 sont augmentés de la durée du solde de la peine.
 
 <sup>6</sup> Le délai court:
 
 - a. à compter du jour où le jugement est exécutoire, pour les jugements visés aux al. 1, 3 et 4ter;
-- b. à compter du jour de la levée de la mesure ou de la libération définitive de la personne concernée, pour les jugements visés aux al. 4 et 4bis.[^art_369-11]
+- b. à compter du jour de la levée de la mesure ou de la libération définitive de la personne concernée, pour les jugements visés aux al. 4 et 4bis.[^art_369-10]
 
 <sup>7</sup> L’inscription ne doit pas pouvoir être reconstituée après son élimination. Le jugement éliminé ne peut plus être opposé à la personne concernée.
 
@@ -5202,11 +5302,20 @@ L’autorité fédérale compétente peut communiquer à l’Etat dont le condam
 [^art_369-4]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
 [^art_369-5]: Introduite par le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
 [^art_369-6]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
-[^art_369-7]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire (RO 2006 3539; FF 2005 4425). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
+[^art_369-7]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire, RO 2006 3539; FF 2005 4425). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
 [^art_369-8]: RS 321.0
-[^art_369-9]: RO 2006 3389
-[^art_369-10]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^art_369-11]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^art_369-9]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire, RO 2006 3539; FF 2005 4425). Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^art_369-10]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+
+#### Elimination <br>des jugements prononçant <br>une interdiction d’exercer <br>une activité, <br>une interdiction de contact ou une interdiction géographique
+
+##### Art. 369*a*[^art_369a-1]
+
+Les jugements dans lesquels est prononcée une interdiction au sens des art. 67, al. 2, 3 ou 4, et 67*b* du présent code, des art. 50, al. 2, 3 ou 4, et 50*b* CPM[^art_369a-2] ou de l’art. 16*a* DPMin[^art_369a-3] sont éliminés dix ans après la fin de l’interdiction. Si les délais visés à l’art. 369 sont plus longs, ils sont appliqués.
+
+[^art_369a-1]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^art_369a-2]: RS 321.0
+[^art_369a-3]: RS 311.1
 
 #### Droit de <br>consultation
 
@@ -5216,24 +5325,49 @@ L’autorité fédérale compétente peut communiquer à l’Etat dont le condam
 
 <sup>2</sup> Aucune copie ne peut être délivrée.
 
-#### Extraits du casier judiciaire <br>destinés à des particuliers
+#### Extrait du casier judiciaire <br>destiné à des particuliers
 
 ##### Art. 371
 
-<sup>1</sup> Toute personne peut demander au casier judiciaire central suisse un extrait écrit de son propre casier judiciaire. Y sont mentionnés les jugements pour crime et pour délit, ainsi que les jugements pour contravention dans la mesure où une interdiction d’exercer une profession (art. 67) a été prononcée.[^art_371-1]
+<sup>1</sup> Toute personne peut demander au casier judiciaire central suisse un extrait de son casier judiciaire. Y sont mentionnés les jugements pour crime et pour délit, ainsi que les jugements pour contravention dans lesquels est prononcée une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique au sens de l’art. 67 ou 67*b* du présent code, de l’art. 50 ou 50*b* CPM[^art_371-1] ou de l’art. 16*a* DPMin[^art_371-2].[^art_371-3]
 
 <sup>2</sup> Les jugements concernant les mineurs sont mentionnés dans l’extrait du casier judiciaire uniquement si le mineur a été condamné comme adulte en raison d’autres infractions qui doivent y figurer.
 
 <sup>3</sup> Le jugement qui prononce une peine ne figure plus sur l’extrait du casier judiciaire lorsque les deux tiers de la durée déterminante pour l’élimination de l’inscription en vertu de l’art. 369 sont écoulés.
 
-<sup>3bis</sup> Un jugement qui prononce une peine avec sursis ou sursis partiel n’apparaît plus dans l’extrait du casier judiciaire lorsque le condamné a subi la mise à l’épreuve avec succès.[^art_371-2]
+<sup>3bis</sup> Un jugement qui prononce une peine avec sursis ou sursis partiel n’apparaît plus dans l’extrait du casier judiciaire lorsque le condamné a subi la mise à l’épreuve avec succès.[^art_371-4]
 
 <sup>4</sup> Le jugement qui prononce soit une mesure accompagnant une peine soit une mesure exclusivement ne figure plus sur l’extrait du casier judiciaire lorsque la moitié de la durée déterminante pour l’élimination de l’inscription en vertu de l’art. 369 est écoulée.
 
 <sup>5</sup> Après l’expiration des délais visés aux al. 3 et 4, le jugement reste mentionné sur l’extrait du casier judiciaire si cet extrait contient un autre jugement pour lequel ce délai n’est pas encore expiré.
 
-[^art_371-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^art_371-2]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^art_371-1]: RS 321.0
+[^art_371-2]: RS 311.1
+[^art_371-3]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^art_371-4]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+
+#### Extrait spécial du casier judiciaire <br>destiné à des particuliers
+
+##### Art. 371*a*[^art_371a-1]
+
+<sup>1</sup> Toute personne qui postule à une activité professionnelle ou à une activité non professionnelle organisée impliquant des contacts réguliers avec des mineurs ou d’autres personnes particulièrement vulnérables ou qui exerce une telle activité peut demander un extrait spécial de son casier judiciaire.
+
+<sup>2</sup> Le requérant doit joindre à sa demande une confirmation écrite de l’employeur ou de l’organisation qui exige la production d’un extrait spécial du casier judiciaire, confirmation attestant:
+
+- a. qu’il postule à une activité au sens de l’al. 1 ou l’exerce;
+- b. qu’il doit produire l’extrait spécial pour exercer ou poursuivre l’activité concernée.
+
+<sup>3</sup> Sont mentionnés dans l’extrait spécial:
+
+- a. les jugements dans lesquels est prononcée une interdiction d’exercer une activité au sens de l’art. 67, al. 2, 3 ou 4, du présent code ou de l’art. 50, al. 2, 3 ou 4, CPM[^art_371a-2];
+- b. les jugements dans lesquels est prononcée une interdiction de contact ou une interdiction géographique au sens de l’art. 67*b* du présent code ou de l’art. 50*b* CPM, visant à protéger les mineurs et les autres personnes particulièrement vulnérables;
+- c. les jugements à l’encontre de mineurs dans lesquels est prononcée une interdiction d’exercer une activité au sens de l’art. 16*a*, al. 1, DPMin[^art_371a-3] ou une interdiction de contact ou une interdiction géographique au sens de l’art. 16*a*, al. 2, DPMin, visant à protéger les mineurs et les autres personnes particulièrement vulnérables.
+
+<sup>4</sup> Un jugement dans lequel est prononcée une interdiction au sens de l’al. 3 figure dans l’extrait spécial aussi longtemps que l’interdiction a effet.
+
+[^art_371a-1]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^art_371a-2]: RS 321.0
+[^art_371a-3]: RS 311.1
 
 ### Titre 7 <br>Exécution des peines et des mesures, assistance <br>de probation, établissements
 
