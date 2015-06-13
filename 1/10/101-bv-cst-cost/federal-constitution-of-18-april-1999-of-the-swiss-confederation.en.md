@@ -3,8 +3,8 @@ sr: "101"
 title: "Federal Constitution of 18 April 1999 of the Swiss Confederation"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20140518/en"
-version_date: "2014-05-18"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20150614/en"
+version_date: "2015-06-14"
 type: "Federal decree subject to mandatory referendum"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -15,7 +15,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 # Federal Constitution of the Swiss Confederation 
 
-of 18 April 1999 (Status as of 18 May 2014) Please note: this translation does not yet include the amendments of 14.06.2015 Please note: this translation does not yet include the amendments of 01.01.2016
+of 18 April 1999 (Status as of 14 June 2015) Please note: this translation does not yet include the amendments of 01.01.2016
 
 ## Preamble
 
@@ -245,7 +245,7 @@ In a legal dispute, every person has the right to have their case determined by 
 
 ### Art. 31 Deprivation of liberty
 
-<sup>1</sup> No person may be deprived of their liberty other than in the circumstances and in the manner provided for by statutory law.
+<sup>1</sup> No person may be deprived of their liberty other than in the circumstances and in the manner provided for by the law.
 
 <sup>2</sup> Any person deprived of their liberty has the right to be notified without delay and in a language they can understand of the reasons for their detention and of their rights. They must be given the opportunity to exercise their rights, in particular, the right to have their next-of-kin informed.
 
@@ -283,7 +283,7 @@ In a legal dispute, every person has the right to have their case determined by 
 
 ### Art. 36 Restrictions on fundamental rights
 
-<sup>1</sup> Restrictions on fundamental rights must have a legal basis. Significant restrictions must have their basis in statutory law. The foregoing does not apply in cases of serious and immediate danger where no other course of action is possible.
+<sup>1</sup> Restrictions on fundamental rights must have a legal basis. Significant restrictions must have their basis in a federal act. The foregoing does not apply in cases of serious and immediate danger where no other course of action is possible.
 
 <sup>2</sup> Restrictions on fundamental rights must be justified in the public interest or for the protection of the fundamental rights of others.
 
@@ -1042,9 +1042,9 @@ The Confederation may support regions of the country that are under economic thr
 
 <sup>3</sup> The Confederation shall organise measures in such a manner that the agricultural sector fulfils its multi-functional duties. It has in particular the following powers and duties:
 
-- a. supplementing revenues from agriculture by means of direct subsidies in order to achieve of fair and adequate remuneration for the services provided, subject to proof of compliance with ecological requirements. b. encouraging by means of economically advantageous incentives methods of production that are specifically near-natural and respectful of both the environment and livestock.
-- c. legislating on declarations of origin, quality, production methods and processing procedures for foodstuffs.
-- d. protecting the environment against the detrimental effects of the excessive use of fertilisers, chemicals and other auxiliary agents.
+- a. supplementing revenues from agriculture by means of direct subsidies in order to achieve of fair and adequate remuneration for the services provided, subject to proof of compliance with ecological requirements.
+- b. encouraging by means of economically advantageous incentives methods of production that are specifically near-natural and respectful of both the environment and livestock.
+- c. legislating on declarations of origin, quality, production methods and processing procedures for foodstuffs. d. protecting the environment against the detrimental effects of the excessive use of fertilisers, chemicals and other auxiliary agents.
 - e. at its discretion, encouraging agricultural research, counselling and education and subsidise investments.
 - f. at its discretion, legislating on the consolidation of agricultural property holdings.
 
@@ -1104,8 +1104,7 @@ The legislation on the manufacture, import, rectification and sale of alcohol ob
 
 <sup>1</sup> The Confederation may legislate on:
 
-- a. employee protection;
-- b. relations between employer and employee, and in particular on common regulations on operational and professional matters;
+- a. employee protection; b. relations between employer and employee, and in particular on common regulations on operational and professional matters;
 - c. recruitment services;
 - d. the declaration of collective employment agreements to be generally applicable.
 
@@ -1131,7 +1130,7 @@ The legislation on the manufacture, import, rectification and sale of alcohol ob
 
 - a. the insurance is compulsory.
 
-a<sup>bis</sup>.<sup>49</sup> it provides cash and non-cash benefits.
+a<sup>bis</sup>.[^art_112-1] it provides cash and non-cash benefits.
 
 - b. pensions must be sufficient to cover basic living expenses adequately.
 - c. the maximum pension must not be more than twice the minimum pension.
@@ -1140,17 +1139,18 @@ a<sup>bis</sup>.<sup>49</sup> it provides cash and non-cash benefits.
 <sup>3</sup> The insurance is funded:
 
 - a. through contributions from those insured, whereby employers must pay one half of the contributions payable by their employees;
-- b.[^art_112-1] through subsidies from the Confederation.
+- b.[^art_112-2] through subsidies from the Confederation.
 
-<sup>4</sup> The subsidies from the Confederation may not exceed one half of the disbursements made under the scheme.[^art_112-2].
+<sup>4</sup> The subsidies from the Confederation may not exceed one half of the disbursements made under the scheme.[^art_112-3].
 
 <sup>5</sup> The subsidies from the Confederation shall in the first place be funded from the net proceeds of the tax on tobacco, the tax on distilled spirits and the tax on the revenues from gaming houses.
 
-<sup>6</sup> ...[^art_112-3].
+<sup>6</sup> ...[^art_112-4].
 
-[^art_112-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct. 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_112-1]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct. 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951). 
 [^art_112-2]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct. 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951). 
-[^art_112-3]: Repealed by the popular vote on 28 Nov 2004, with effect from 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_112-3]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct. 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_112-4]: Repealed by the popular vote on 28 Nov 2004, with effect from 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007 – AS 2007 5765 5771; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ### Art. 112a[^art_112a-1] Supplementary benefits
 
@@ -1280,11 +1280,13 @@ The Confederation and the Cantons shall within the scope of their powers ensure 
 
 - a. all forms of cloning and interference with the genetic material of human reproductive cells and embryos are unlawful.
 - b. non-human reproductive and genetic material may neither be introduced into nor combined with human reproductive material.
-- c. the procedure for medically-assisted reproduction may be used only if infertility or the risk of transmitting a serious illness cannot otherwise be overcome, but not in order to conceive a child with specific characteristics or to further research; the fertilisation of human egg cells outside a woman’s body is permitted only under the conditions laid down by the law; no more human egg cells may be developed into embryos outside a woman’s body than are capable of being immediately implanted into her.
+- c.[^art_119-1] the procedures for medically-assisted reproduction may be used only if infertility or the risk of transmitting a serious illness cannot otherwise be overcome, but not in order to conceive a child with specific characteristics or to further research; the fertilisation of human egg cells outside a woman’s body is permitted only under the conditions laid down by the law; no more human egg cells may be developed into embryos outside a woman’s body than are required for medically-assisted reproduction.
 - d. the donation of embryos and all forms of surrogate motherhood are unlawful.
 - e. the trade in human reproductive material and in products obtained from embryos is prohibited.
 - f. the genetic material of a person may be analysed, registered or made public only with the consent of the person concerned or if the law so provides.
 - g. every person shall have access to data relating to their ancestry.
+
+[^art_119-1]: Adopted by the popular vote on 14 June 2015, in force since 14 June 2015 (Federal Decree of 12 Dec. 2014, Federal Council Decree of 21 Aug. 2015 – AS 2015 2887; BBl 2013 5853, 2014 9675, 2015 6313). 
 
 ### Art. 119a [^art_119a-1] Transplant medicine
 
@@ -1294,7 +1296,7 @@ The Confederation and the Cantons shall within the scope of their powers ensure 
 
 <sup>3</sup> Any donation of human organs, tissue and cells must be free of charge. The trade in human organs is prohibited.
 
-[^art_119a-1]: Adopted by the popular vote on 7 Feb. 1999 (Federal Decree of 26 June 1998, Federal Council Decree of 23 March 1999 – AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768). * With transitional provision * With transitional provision. 
+[^art_119a-1]: Adopted by the popular vote on 7 Feb. 1999 (Federal Decree of 26 June 1998, Federal Council Decree of 23 March 1999 – AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768). * With transitional provision 
 
 ### Art. 120 Non-human gene technology*
 
@@ -1418,7 +1420,7 @@ The Confederation is responsible for legislation on weights and measures.
 
 ### Art. 127 Principles of taxation
 
-<sup>1</sup> The main structural features of any tax, in particular those liable to pay tax, the object of the tax and its assessment, are regulated by statutory law.
+<sup>1</sup> The main structural features of any tax, in particular those liable to pay tax, the object of the tax and its assessment, are regulated by law.
 
 <sup>2</sup> Provided the nature of the tax permits it, the principles of universality and uniformity of taxation as well as the principle of taxation according to ability to pay are applied.
 
@@ -1524,11 +1526,11 @@ The political parties shall contribute to forming the opinion and will of the Pe
 
 ## Chapter 2:  Initiative and Referendum
 
-### Art. 138 Popular initiative requesting the complete revision of the Federal
+### Art. 138 Popular initiative requesting the total revision of the Federal Consti-
 
-Constitution
+tution
 
-<sup>1</sup> Any 100,000 persons eligible to vote may within 18 months of the official publication of their initiative propose a complete revision of the Federal Constitution.[^art_138-1]
+<sup>1</sup> Any 100,000 persons eligible to vote may within 18 months of the official publication of their initiative propose a total revision of the Federal Constitution.[^art_138-1]
 
 <sup>2</sup> This proposal must be submitted to a vote of the People.
 
@@ -1548,11 +1550,11 @@ tution in specific terms
 
 <sup>5</sup> An initiative in the form of a specific draft shall be submitted to the vote of the People and the Cantons. The Federal Assembly shall recommend whether the initiative should be adopted or rejected. It may submit a counter-proposal to the initiative.
 
-[^art_139-1]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009  (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
+[^art_139-1]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
 
 ### Art. 139a [^art_139a-1]
 
-[^art_139a-1]: Adopted by the popular vote on 9 Feb. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009  (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This article in its version in the Federal Decree of 4 Oct. 2002 never came into force. 
+[^art_139a-1]: Adopted by the popular vote on 9 Feb. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This article in its version in the Federal Decree of 4 Oct. 2002 never came into force. 
 
 ### Art. 139b [^art_139b-1] Procedure applicable to an initiative and counter-proposal
 
@@ -1563,7 +1565,7 @@ tution in specific terms
 <sup>3</sup> If in response to the third question one proposal to amend the Constitution receives more votes from the People and the other more votes from the Cantons, the proposal that comes into force is that which achieves the higher sum if the percentage of votes of the People and the percentage of votes of the Cantons in the third question are added together.
 
 [^art_139b-1]: Adopted by the popular vote on 9 Feb. 2003, para. 2 und 3 in force since 1 Aug. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003, Federal Decree of 19 June 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Para. 1 in its version in the Federal Decree of 4 Oct. 2002 never came into force. 
-[^art_139b-2]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009  (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
+[^art_139b-2]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
 
 ### Art. 140 Mandatory referendum
 
@@ -1575,15 +1577,15 @@ tution in specific terms
 
 <sup>2</sup> The following are submitted to a vote of the People:
 
-- a. popular initiatives for a complete revision of the Federal Constitution;
+- a. popular initiatives for a total revision of the Federal Constitution;
 
 a<sup>bis</sup>. …[^art_140-1]
 
 - b.[^art_140-2] popular initiatives for a partial revision of the Federal Constitution in the form of a general proposal that have been rejected by the Federal Assembly;
-- c. the question of whether a complete revision of the Federal Constitution should be carried out, in the event that there is disagreement between the two Councils.
+- c. the question of whether a total revision of the Federal Constitution should be carried out, in the event that there is disagreement between the two Councils.
 
-[^art_140-1]: Adopted by the popular vote on 9 Feb. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009  (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This let. in its version of Federal Decree of 4 Oct. 2002 never came into force. 
-[^art_140-2]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009  (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
+[^art_140-1]: Adopted by the popular vote on 9 Feb. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This let. in its version of Federal Decree of 4 Oct. 2002 never came into force. 
+[^art_140-2]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
 
 ### Art. 141 Optional referendum
 
@@ -1593,13 +1595,11 @@ a<sup>bis</sup>. …[^art_140-1]
 - b. emergency federal acts whose term of validity exceeds one year;
 - c. federal decrees, provided the Constitution or an act so requires;
 - d. international treaties that: 1. are of unlimited duration and may not be terminated;
-- 2. provide for accession to an international organisation; 3.[^art_141-2] contain important legislative provisions or whose implementation requires the enactment of federal legislation.
-
-<sup>2</sup> …[^art_141-3]
+- 2. provide for accession to an international organisation;
+- 3.[^art_141-2] contain important legislative provisions or whose implementation requires the enactment of federal legislation.
 
 [^art_141-1]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003, Federal Decree of 19 June 2003 –AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
 [^art_141-2]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003, Federal Decree of 19 June 2003 –AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
-[^art_141-3]: Repealed by the popular vote on 9 Feb. 2003, with effect from 1 Aug. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25. March 2003, Federal Decree of 19 June 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
 
 ### Art. 141a [^art_141a-1] Implementation of international treaties
 
@@ -1714,8 +1714,8 @@ The Federal Assembly has parliamentary services at its disposal. It may call on 
 - c.[^art_156-2] the implementation of a Federal Decree initiating a total revision of the Federal Constitution that has been approved by the People;
 - d. the budget or any amendment to it.[^art_156-3]
 
-[^art_156-1]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009  (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
-[^art_156-2]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009  (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
+[^art_156-1]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
+[^art_156-2]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
 [^art_156-3]: Adopted by the popular vote on 9 Feb. 2003, lets. a and d in force since 1 Aug. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003, Federal Decree of 19 June 2003 – AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Letters b and c come into force at a later date. 
 
 ### Art. 157 Joint proceedings
@@ -1742,12 +1742,11 @@ Meetings of the Councils are held in public. The law may provide for exceptions.
 
 - a. a declaration that a federal act is urgent;
 - b. provisions on subsidies, guarantee credits or spending ceilings that involve new non-recurrent expenditure of more than 20 million francs or new recurrent expenditure of more than 2 million francs;
-- c.[^art_159-1] an increase in overall expenditure in the case of extraordinary financial requirements in terms of Article 126 paragraph 3.
+- c.<sup>96</sup> an increase in overall expenditure in the case of extraordinary financial requirements in terms of Article 126 paragraph 3.
 
-<sup>4</sup> The Federal Assembly may, by ordinance, adjust subsidies made in terms of paragraph 3 letter b in line with inflation.[^art_159-2]
+<sup>4</sup> The Federal Assembly may, by ordinance, adjust subsidies made in terms of paragraph 3 letter b in line with inflation.[^art_159-1]
 
 [^art_159-1]: Adopted by the popular vote on 2 Dec. 2001 (Federal Decree of 22 June 2001, Federal Council Decree of 4 Feb. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209). 
-[^art_159-2]: Adopted by the popular vote on 2 Dec. 2001 (Federal Decree of 22 June 2001, Federal Council Decree of 4 Feb. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209). 
 
 ### Art. 160 Right to submit initiatives and motions
 
@@ -1959,16 +1958,15 @@ The Federal Council submits drafts of Federal Assembly legislation to the Federa
 
 <sup>1</sup> The Federal Council also has the following duties and powers:
 
-- a. supervising the Federal Administration and the other bodies entrusted with federal duties.
-- b. reporting regularly to the Federal Assembly on the conduct of its business as well as on the situation in Switzerland.
+- a. supervising the Federal Administration and the other bodies entrusted with federal duties. b. reporting regularly to the Federal Assembly on the conduct of its business as well as on the situation in Switzerland.
 - c. making appointments that do not fall within the remit of other authorities.
 - d. dealing with appeals, where the law so provides.
 
 <sup>2</sup> Other duties and powers may be delegated by law to the Federal Council.
 
-## Chapter 4:[^chapter_4_99_federal_supreme_court_and_o-1] Federal Supreme Court and other Judicial Authorities
+## Chapter 4:[^chapter_4_100_federal_supreme_court_and_-1]  Federal Supreme Court and other Judicial Authorities
 
-[^chapter_4_99_federal_supreme_court_and_o-1]: Adopted by the popular vote on 12 March 2000, in force since 1 Jan. 2007 (Federal Decree of 8 Oct. 1999, Federal Council Decree of 17 May 2000, Federal Decree of 8 March 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202). 
+[^chapter_4_100_federal_supreme_court_and_-1]: Adopted by the popular vote on 12 March 2000, in force since 1 Jan. 2007 (Federal Decree of 8 Oct. 1999, Federal Council Decree of 17 May 2000, Federal Decree of 8 March 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202). 
 
 ### Art. 188 Status
 
@@ -1997,7 +1995,7 @@ The Federal Council submits drafts of Federal Assembly legislation to the Federa
 
 <sup>4</sup> Acts of the Federal Assembly or the Federal Council may not be challenged in the Federal Supreme Court. Exceptions may be provided for by law.
 
-[^art_189-1]: Adopted by the popular vote on 9 Feb. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009  (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This para. in its version of Federal Decree of 4 Oct. 2002 never came into force. 
+[^art_189-1]: Adopted by the popular vote on 9 Feb. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This paragraph in its version of Federal Decree of 4 Oct. 2002 never came into force. 
 
 ### Art. 190 Applicable law
 
@@ -2671,7 +2669,7 @@ Political parties ..............................................................
 
 ## Chapter 2: Initiative and Referendum
 
-Popular initiative requesting the complete revision of the Federal Constitution ................................................................... Art. 138
+Popular initiative requesting the total revision of the Federal Constitution ......................................................................... Art. 138
 
 Popular initiative requesting a partial revision of the Federal Constitution in specific terms ............................................. Art. 139
 

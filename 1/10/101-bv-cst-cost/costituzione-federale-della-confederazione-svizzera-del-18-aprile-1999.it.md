@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20140518/it"
-version_date: "2014-05-18"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20150614/it"
+version_date: "2015-06-14"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 18 maggio 2014)
+del 18 aprile 1999 (Stato 14 giugno 2015)
 
 ## Preambolo
 
@@ -1270,7 +1270,7 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 - a. la formazione e il perfezionamento per le professioni delle cure mediche di base, nonché i requisiti per l’esercizio delle stesse;
 - b. l’adeguata remunerazione delle prestazioni della medicina di famiglia.
 
-[^art_117acure-1]: Accettato nella votazione popolare del 18 mag. 2014, vigore il 18 mag. 2014 (DF del 19 set. 2013, DCF del 18 ago. 2014 – RU 2014 2769; FF 2010 2581, 2011 3995 6713, 2013 6299, 2014 5431).
+[^art_117acure-1]: Accettato nella votazione popolare del 18 mag. 2014, in vigore il 18 mag. 2014 (DF del 19 set. 2013, DCF del 18 ago. 2014 – RU 2014 2769; FF 2010 2581, 2011 6713, 2013 6299, 2014 5431).
 
 ##### Art. 118 Protezione della salute
 
@@ -1309,11 +1309,13 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 - a. tutti i tipi di clonazione e gli interventi nel patrimonio genetico di cellule germinali e embrioni umani sono inammissibili;
 - b. il patrimonio germinale e genetico non umano non può essere trasferito nel patrimonio genetico umano né fuso con quest’ultimo;
-- c. le tecniche di procreazione assistita possono essere applicate solo quando non vi sono altri modi per curare l’infecondità o per ovviare al pericolo di trasmissione di malattie gravi, non però per preformare determinati caratteri nel nascituro o a fini di ricerca; la fecondazione di oociti umani fuori del corpo della donna è permessa solo alle condizioni stabilite dalla legge; fuori del corpo della donna possono essere sviluppati in embrioni solo tanti oociti umani quanti se ne possono trapiantare immediatamente;
+- c. [^art_119medicina-1] le tecniche di procreazione assistita possono essere applicate solo quando non vi sono altri modi per curare l’infecondità o per ovviare al pericolo di trasmissione di malattie gravi, non però per preformare determinati caratteri nel nascituro o a fini di ricerca; la fecondazione di oociti umani fuori del corpo della donna è permessa solo alle condizioni stabilite dalla legge; fuori del corpo della donna può essere sviluppato in embrioni soltanto il numero di oociti umani necessario ai fini della procreazione assistita;
 - d. la donazione di embrioni e ogni altra forma di maternità sostitutiva sono inammissibili;
 - e. non può essere fatto commercio di patrimonio germinale umano né di prodotti da embrioni;
 - f. il patrimonio genetico di una persona può essere analizzato, registrato o rivelato soltanto con il suo consenso o in base a una prescrizione legale;
 - g. ognuno ha accesso ai suoi dati genetici.
+
+[^art_119medicina-1]: Accettato nella votazione popolare del 14 giu. 2015, in vigore dal 14 giu. 2015 (DF del 12 dic. 2014, DCF del 21 ago. 2015 – RU 2015 2887; FF 2013 5041, 2014 8363, 2015 5163).
 
 ##### Art. 119*a*[^art_119amedicina-1] Medicina dei trapianti
 
@@ -1359,7 +1361,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 [^art_121legislazione-5]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
 [^art_121legislazione-6]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
 
-##### Art. 121*a*[^art_121aregolazione-1] Regolazione dell’immigrazione[^art_121aregolazione-2]
+##### Art. 121*a*[^art_121aregolazione-1] Regolazione dell’immigrazione[^art_121aregolazione-2]*
 
 <sup>1</sup> La Svizzera gestisce autonomamente l’immigrazione degli stranieri.
 
@@ -1372,7 +1374,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 <sup>5</sup> La legge disciplina i particolari.
 
 [^art_121aregolazione-1]: * Con disposizione transitoria. ? Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU 2014 1391; FF 2011 5663, 2012 3451, 2013 275 6303, 2014 3511).
-[^art_121aregolazione-2]: ? Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^art_121aregolazione-2]: * Con disposizione transitoria.
 
 #### Sezione 10: Diritto civile, diritto penale, metrologia
 
@@ -1382,7 +1384,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 <sup>2</sup> L’organizzazione dei tribunali e l’amministrazione della giustizia in materia civile competono ai Cantoni, salvo diversa disposizione della legge.
 
-[^art_122diritto-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^art_122diritto-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
 
 ##### Art. 123[^art_123diritto-1] Diritto penale
 
@@ -1396,7 +1398,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 - b. per migliorie nell’esecuzione delle pene e delle misure;
 - c. per istituzioni dove vengono eseguite misure educative nei confronti di fanciulli, adolescenti e giovani adulti.[^art_123diritto-2]
 
-[^art_123diritto-1]: 
+[^art_123diritto-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
 [^art_123diritto-2]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 
 ##### Art. 123*a*[^art_123a-1]
@@ -1459,7 +1461,7 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 - a. sul reddito delle persone fisiche, con un’aliquota massima dell’11,5 per cento;
 - b. [^art_128imposte-2] sul reddito netto delle persone giuridiche, con un’aliquota massima dell’8,5 per cento.
-- c. …[^art_128imposte-3]
+- c. [^art_128imposte-3] …
 
 <sup>2</sup> Nella determinazione delle aliquote la Confederazione prende in considerazione l’onere causato dalle imposte dirette cantonali e comunali.
 
@@ -1492,8 +1494,8 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 [^art_130imposta-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
 [^art_130imposta-2]: * Con disposizione transitoria.
-[^art_130imposta-3]: Dal 1° gen. 2011 al 31 dic. 2017 l’ aliquota speciale per le prestazioni del settore alberghiero ammonta al 3,8 % (art. 25 cpv. 4 della legge del 12 giu. 2009 sull’IVA - RS 641.20).
-[^art_130imposta-4]: Dal 1° gen. 2011 al 31 dic. 2017 l’aliquota normale ammonta all’ 8 % e l’aliquota ridotta al 2,5 % (art. 25 cpv. 1 e 2 della legge del 12 giu. 2009 sull’IVA - RS 641.20).
+[^art_130imposta-3]: Dal 1° gen. 2011 al 31 dic. 2017 l’aliquota speciale per le prestazioni del settore alberghiero ammonta al 3,8 % (art. 25 cpv. 4 della legge del 12 giu. 2009 sull’IVA - RS 641.20).
+[^art_130imposta-4]: Dal 1° gen. 2011 al 31 dic. 2017 l’aliquota normale ammonta all’8 % e l’aliquota ridotta al 2,5 % (art. 25 cpv. 1 e 2 della legge del 12 giu. 2009 sull’IVA - RS 641.20).
 
 #### Art. 131 Imposte speciali di consumo[^art_131imposte-1]
 
@@ -2116,17 +2118,17 @@ Il trasferimento del trasporto merci di transito dalla strada alla ferrovia deve
 
 <sup>2</sup> La tassa ammonta a:
 
-|  | a. | per gli autocarri e i veicoli articolati: | Fr. |
-|---|---|---|---|
-|  | – di oltre 3,5 fino a 12 tonnellate | 650 |  |
-|  | – di oltre 12 fino a 18 tonnellate | 2000 |  |
-|  | – di oltre 18 fino a 26 tonnellate | 3000 |  |
-|  | – di oltre 26 tonnellate | 4000 |  |
-|  | b. | per i rimorchi: |  |
-|  | – di oltre 3,5 fino a 8 tonnellate | 650 |  |
-|  | – di oltre 8 fino a 10 tonnellate | 1500 |  |
-|  | – di oltre 10 tonnellate | 2000 |  |
-|  | c. | per gli autobus: | 650 |
+| a. | per gli autocarri e i veicoli articolati: | Fr. |
+|---|---|---|
+|  | – di oltre 3,5 fino a 12 tonnellate | 650 |
+|  | – di oltre 12 fino a 18 tonnellate | 2000 |
+|  | – di oltre 18 fino a 26 tonnellate | 3000 |
+|  | – di oltre 26 tonnellate | 4000 |
+| b. | per i rimorchi: |  |
+|  | – di oltre 3,5 fino a 8 tonnellate | 650 |
+|  | – di oltre 8 fino a 10 tonnellate | 1500 |
+|  | – di oltre 10 tonnellate | 2000 |
+| c. | per gli autobus: | 650 |
 
 <sup>3</sup> L’ammontare della tassa può essere adattato mediante legge federale, sempreché i costi del traffico stradale lo giustifichino.
 
@@ -2226,9 +2228,9 @@ Fino all’emanazione della nuova legge federale[^art_196disposizioni-17], l’i
 [^art_196disposizioni-9]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
 [^art_196disposizioni-10]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
 [^art_196disposizioni-11]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
-[^art_196disposizioni-12]: [RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2, 2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637 all. n. II 5. RU 2009 5203 art. 110]. Vedi ora l’ art. 25 cpv. 1 della LF del 12 giu. 2009 (RS 641.20)
-[^art_196disposizioni-13]: Vedi ora l’ art. 25 cpv. 2 della LF del 12 giu. 2009 (RS 641.20)
-[^art_196disposizioni-14]: Vedi ora l’ art. 25 cpv. 4 della LF del 12 giu. 2009 (RS 641.20)
+[^art_196disposizioni-12]: [RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2, 2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637 all. n. II 5. RU 2009 5203 art. 110]. Vedi ora l’art. 25 cpv. 1 della LF del 12 giu. 2009 (RS 641.20)
+[^art_196disposizioni-13]: Vedi ora l’art. 25 cpv. 2 della LF del 12 giu. 2009 (RS 641.20)
+[^art_196disposizioni-14]: Vedi ora l’art. 25 cpv. 4 della LF del 12 giu. 2009 (RS 641.20)
 [^art_196disposizioni-15]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
 [^art_196disposizioni-16]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
 [^art_196disposizioni-17]: RS 641.411. La L del 6 ott. 2006 è entrata in vigore il 1° lug. 2007.
