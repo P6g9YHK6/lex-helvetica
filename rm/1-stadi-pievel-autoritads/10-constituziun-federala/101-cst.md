@@ -3,8 +3,8 @@ sr: "101"
 title: "Constituziun federala da la Confederaziun svizra dals 18 d'avrigl 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20140518/rm"
-version_date: "2014-05-18"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20150614/rm"
+version_date: "2015-06-14"
 type: "Conclus federal ch'è suttamess al referendum obligatoric"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -285,7 +285,7 @@ En cas da dispitas giuridicas ha mintga persuna il dretg da vegnir giuditgada tr
 
 <sup>1</sup> Restricziuns dals dretgs fundamentals dovran ina basa legala. Restricziuns engrevgiantas ston esser previsas en la lescha sezza. Exceptads èn cas d’in privel serius, direct che n’è betg d’evitar en autra maniera.
 
-<sup>2</sup> Restricziuns da dretgs fundamentals ston esser giustifitgads tras in interess public u tras la protecziun da dretgs fundamentals da terzas persunas.
+<sup>2</sup> Restricziuns da dretgs fundamentals ston esser giustifitgadas tras in interess public u tras la protecziun da dretgs fundamentals da terzas persunas.
 
 <sup>3</sup> Restricziuns da dretgs fundamentals ston esser en proporziun.
 

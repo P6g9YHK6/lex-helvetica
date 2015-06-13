@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20140518/fr"
-version_date: "2014-05-18"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20150614/fr"
+version_date: "2015-06-14"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 18 mai 2014))
+du 18 avril 1999 (Etat le 14 juin 2015))
 
 ## Préambule
 
@@ -1307,11 +1307,13 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 - a. toute forme de clonage et toute intervention dans le patrimoine génétique de gamètes et d’embryons humains sont interdites;
 - b. le patrimoine génétique et germinal non humain ne peut être ni transféré dans le patrimoine germinal humain ni fusionné avec celui-ci;
-- c. le recours aux méthodes de procréation médicalement assistée n’est autorisé que lorsque la stérilité ou le danger de transmission d’une grave maladie ne peuvent être écartés d’une autre manière, et non pour développer chez l’enfant certaines qualités ou pour faire de la recherche; la fécondation d’ovules humains hors du corps de la femme n’est autorisée qu’aux conditions prévues par la loi; ne peuvent être développés hors du corps de la femme jusqu’au stade d’embryon que le nombre d’ovules humains pouvant être immédiatement implantés;
+- c. [^art_119procr-1] le recours aux méthodes de procréation médicalement assistée n’est autorisé que lorsque la stérilité ou le danger de transmission d’une grave maladie ne peuvent être écartés d’une autre manière, et non pour développer chez l’enfant certaines qualités ou pour faire de la recherche; la fécondation d’ovules humains hors du corps de la femme n’est autorisée qu’aux conditions prévues par la loi; ne peuvent être développés hors du corps de la femme jusqu’au stade d’embryon que le nombre d’ovules humains nécessaire à la procréation médicalement assistée.
 - d. le don d’embryons et toutes les formes de maternité de substitution sont interdits;
 - e. il ne peut être fait commerce du matériel germinal humain ni des produits résultant d’embryons;
 - f. le patrimoine génétique d’une personne ne peut être analysé, enregistré et communiqué qu’avec le consentement de celle-ci ou en vertu d’une loi;
 - g. toute personne a accès aux données relatives à son ascendance.
+
+[^art_119procr-1]: Accepté en votation populaire du 14 juin 2015, en vigueur depuis le 14 juin 2015 (AF du 12 déc. 2014, ACF du 21 août 2015; RO 2015 2887; FF 2013 5253, 2014 9451, 2015 5777).
 
 ##### Art. 119*a*[^art_119am-1] Médecine de la transplantation
 
@@ -2530,10 +2532,13 @@ Assurance
 - – maternité 116
 - – obligatoire 112, 113, 116, 117
 - – privée 98
-- – sociale 40
 - – vieillesse, survivants et invalidité 106, 112, 130
   - – financement de l’AI 196 ch. 14
   - – prestations complémentaires 112*a*
+
+Assurance sociale 111ss
+
+- – des Suisses de l’étranger 40
 
 Attentats terroristes et détournement <br>d’avions, mesures de sûreté 86
 
