@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20140701/it"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20150701/it"
+version_date: "2015-07-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° luglio 2014)
+del 30 marzo 1911 (Stato 1° luglio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1693,11 +1693,11 @@ La condizione diretta allo scopo di promuovere un atto od una omissione illecita
 
 <sup>3</sup> Il giudice deve ridurre secondo il suo prudente criterio le pene convenzionali eccessive.
 
-#### Titolo quinto: <br>Della cessione di crediti e dell’assunzione di debiti
+### Titolo quinto: <br>Della cessione di crediti e dell’assunzione di debiti
 
-##### A. Cessione <br>di crediti
+#### A. Cessione <br>di crediti
 
-###### I. Requisiti
+##### I. Requisiti
 
 ###### 1. Cessione <br>volontaria
 
@@ -1723,7 +1723,7 @@ La condizione diretta allo scopo di promuovere un atto od una omissione illecita
 
 La trasmissione del credito ordinata da legge o sentenza giudiziale è efficace in confronto dei terzi anche senza alcuna forma speciale e senza che vi concorra la volontà del creditore originario.
 
-###### II. Effetti della cessione
+##### II. Effetti della cessione
 
 ###### 1. Posizione <br>del debitore
 
@@ -1787,15 +1787,15 @@ Quando il creditore abbia ceduto il suo credito in pagamento d’un debito, senz
 
 <sup>2</sup> Se la trasmissione di un credito ha luogo per disposizione di legge, il creditore originario non è responsabile né della sussistenza del credito né della solvenza del debitore.
 
-###### III. Disposizioni speciali
+##### III. Disposizioni speciali
 
 ###### Art. 174
 
 Rimangono riservate le speciali disposizioni che la legge stabilisce per la trasmissione di crediti.
 
-##### B. Assunzione <br>di debito
+#### B. Assunzione <br>di debito
 
-###### I. Debitore ed assuntore
+##### I. Debitore ed assuntore
 
 ###### Art. 175
 
@@ -1805,7 +1805,7 @@ Rimangono riservate le speciali disposizioni che la legge stabilisce per la tras
 
 <sup>3</sup> Se non avviene la liberazione del precedente debitore, questi può chiedere garanzia dal nuovo debitore.
 
-###### II. Contratto <br>col creditore
+##### II. Contratto <br>col creditore
 
 ###### 1. Proposta ed accettazione
 
@@ -1825,7 +1825,7 @@ Rimangono riservate le speciali disposizioni che la legge stabilisce per la tras
 
 <sup>2</sup> Se prima dell’accettazione del creditore è stipulata una nuova assunzione del debito ed anche dal nuovo assuntore è fatta la proposta al creditore, l’assuntore precedente è liberato.
 
-###### III. Effetti del cambiamento <br>del debitore
+##### III. Effetti del cambiamento <br>del debitore
 
 ###### 1. Diritti <br>accessori
 
@@ -1845,7 +1845,7 @@ Rimangono riservate le speciali disposizioni che la legge stabilisce per la tras
 
 <sup>3</sup> L’assuntore non può far valere contro il creditore le eccezioni che gli competono contro il debitore a dipendenza del rapporto giuridico su cui si fonda l’assunzione del debito.
 
-###### IV. <br>Annullazione del <br>contratto
+##### IV. <br>Annullazione del <br>contratto
 
 ###### Art. 180
 
@@ -1853,7 +1853,7 @@ Rimangono riservate le speciali disposizioni che la legge stabilisce per la tras
 
 <sup>2</sup> Il creditore può inoltre pretendere dall’assuntore il risarcimento del danno derivante dalla perdita di precedenti garanzie o simili cause, ove l’assuntore non possa dimostrare che nessuna colpa è a lui imputabile per la mancata assunzione del debito e pel danno del creditore.
 
-###### V. Assunzione <br>di un patrimonio o di una azienda
+##### V. Assunzione <br>di un patrimonio o di una azienda
 
 ###### Art. 181
 
@@ -1869,13 +1869,13 @@ Rimangono riservate le speciali disposizioni che la legge stabilisce per la tras
 [^art_181-2]: RS 221.301
 [^art_181-3]: Introdotto dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione (RU 2004 2617; FF 2000 3765). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 
-###### VI. …
+##### VI. …
 
 ###### Art. 182[^art_182-1]
 
 [^art_182-1]: Abrogato dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 
-###### VII. Divisione ereditaria: vendita di fondi
+##### VII. Divisione ereditaria: vendita di fondi
 
 ###### Art. 183
 
@@ -8366,18 +8366,19 @@ Non obbligano, se non sono contenute nello statuto, le disposizioni riguardanti:
 - 4. la limitazione della durata della società;
 - 5. le pene convenzionali per il caso in cui i conferimenti non siano effettuati tempestivamente;
 - 6. l’aumento autorizzato e condizionale del capitale;
-- 7. l’ammissione della conversione di azioni nominative nella forma al portatore e di azioni al portatore nella forma nominativa;
+- 7. [^art_627-2] ...
 - 8. la limitazione della facoltà di trasferire le azioni nominative;
 - 9. i privilegi inerenti a determinate categorie di azioni, come pure i buoni di partecipazione, i buoni di godimento e la concessione di vantaggi speciali;
 - 10. la limitazione del diritto di voto degli azionisti e del loro diritto di farsi rappresentare;
 - 11. i casi, non previsti dalla legge, nei quali l’assemblea generale può deliberare solo a maggioranza qualificata;
 - 12. la facoltà di delegare la gestione a singoli membri del consiglio d’amministrazione o a terzi;
 - 13. l’organizzazione e le attribuzioni dell’ufficio di revisione eccedenti l’ambito fissato dalla legge;
-- 14. [^art_627-2] la possibilità di convertire in una forma diversa azioni emesse sotto una forma determinata, nonché una ripartizione delle spese risultanti, sempre che diverga dalla normativa della legge del 3 ottobre 2008[^art_627-3] sui titoli contabili.
+- 14. [^art_627-3] la possibilità di convertire in una forma diversa azioni emesse sotto una forma determinata, nonché una ripartizione delle spese risultanti, sempre che diverga dalla normativa della legge del 3 ottobre 2008[^art_627-4] sui titoli contabili.
 
 [^art_627-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^art_627-2]: Introdotto dal n. 3 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-[^art_627-3]: RS 957.1
+[^art_627-2]: Abrogato dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, con effetto dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
+[^art_627-3]: Introdotto dal n. 3 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^art_627-4]: RS 957.1
 
 ###### 2. In particolare, conferimenti in natura, <br>assunzione di beni, vantaggi speciali
 
@@ -9490,7 +9491,7 @@ Se la società non rifiuta il riconoscimento entro 20 giorni, l’acquirente è 
 
 ###### Art. 686[^art_686-1]
 
-<sup>1</sup> La società tiene un libro delle azioni, che indica il nome e l’indirizzo dei proprietari e degli usufruttuari delle azioni nominative.
+<sup>1</sup> La società tiene un libro delle azioni, che indica il nome e l’indirizzo dei proprietari e degli usufruttuari delle azioni nominative. Lo tiene in modo che sia possibile accedervi in ogni momento in Svizzera.[^art_686-2]
 
 <sup>2</sup> L’iscrizione nel libro delle azioni ha luogo soltanto ove sia provato l’acquisto in proprietà dell’azione o la costituzione di un usufrutto su di essa.
 
@@ -9498,7 +9499,11 @@ Se la società non rifiuta il riconoscimento entro 20 giorni, l’acquirente è 
 
 <sup>4</sup> Nei confronti della società si considera azionista o usufruttuario soltanto chi è iscritto nel libro delle azioni.
 
+<sup>5</sup> I documenti giustificativi su cui si fonda l’iscrizione devono essere conservati per dieci anni dopo la cancellazione del proprietario o dell’usufruttuario dal libro delle azioni.[^art_686-3]
+
 [^art_686-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
+[^art_686-2]: Per. introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
+[^art_686-3]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
 
 ###### b. Cancellazione
 
@@ -9770,13 +9775,92 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 [^art_697g-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
-#### Capo terzo: Organizzazione della società anonima
-
-##### A. L’assemblea generale
-
 ###### Art. 697*h*[^art_697h-1]
 
 [^art_697h-1]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713). Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
+
+###### Art. 697*i*[^art_697i-1]
+
+K. Obbligo di annunciare dell’azionista
+
+[^art_697i-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+
+###### I. Annuncio dell’acquisto <br>di azioni al portatore
+
+1 Chi acquista azioni al portatore di una società le cui azioni non sono quotate in borsa deve annunciare entro un mese alla società tale acquisto, il proprio nome e cognome o la ditta, nonché il proprio indirizzo.
+
+2 L’azionista deve provare di essere in possesso dell’azione al portatore e identificarsi come segue:
+
+- a. se è una persona fisica: mediante un documento d’identità ufficiale provvisto di fotografia, segnatamente mediante l’originale o la copia del passaporto, della carta d’identità o della licenza di condurre;
+- b. se è una persona giuridica svizzera: mediante un estratto del registro di commercio;
+- c. se è una persona giuridica straniera: mediante un estratto attuale autenticato del registro di commercio estero o mediante un documento equivalente.
+
+3 L’azionista deve annunciare alla società ogni modifica del proprio nome e cognome o della ditta, nonché del proprio indirizzo.
+
+4 L’obbligo di annunciare non sussiste se le azioni al portatore rivestono la forma di azioni emesse quali titoli contabili ai sensi della legge del 3 ottobre 2008[^i_annuncio_dell_acquisto_di_azioni_al_po-1] sui titoli contabili. La società designa l’ente di custodia presso il quale le azioni al portatore sono depositate o nel cui registro principale sono iscritte; tale ente di custodia deve essere in Svizzera.
+
+[^i_annuncio_dell_acquisto_di_azioni_al_po-1]: RS 957.1
+
+###### II. Annuncio dell’avente economicamente diritto alle azioni
+
+###### Art. 697*j*[^art_697j-1]
+
+<sup>1</sup> Chi, da solo o d’intesa con terzi, acquista azioni di una società le cui azioni non sono quotate in borsa, ottenendo in tal modo una partecipazione che raggiunge o supera il limite del 25 per cento del capitale azionario o dei voti, deve annunciare entro un mese alla società il nome, il cognome e l’indirizzo della persona fisica per la quale, in definitiva, agisce (avente economicamente diritto).
+
+<sup>2</sup> L’azionista deve annunciare alla società ogni modifica del nome, del cognome o dell’indirizzo dell’avente economicamente diritto.
+
+<sup>3</sup> L’obbligo di annunciare non sussiste se le azioni rivestono la forma di azioni emesse quali titoli contabili ai sensi della legge del 3 ottobre 2008[^art_697j-2] sui titoli contabili. La società designa l’ente di custodia presso il quale le azioni sono depositate o nel cui registro principale sono iscritte; tale ente di custodia deve essere in Svizzera.
+
+[^art_697j-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^art_697j-2]: RS 957.1
+
+###### III. Annuncio a <br>un intermediario finanziario e obbligo di informare dell’intermediario finanziario
+
+###### Art. 697*k*[^art_697k-1]
+
+<sup>1</sup> L’assemblea generale può prevedere che gli annunci di cui agli articoli 697*i* e 697*j* concernenti le azioni al portatore non siano fatti alla società, ma a un intermediario finanziario ai sensi della legge del 10 ottobre 1997[^art_697k-2] sul riciclaggio di denaro.
+
+<sup>2</sup> Il consiglio d’amministrazione designa l’intermediario finanziario e ne comunica l’identità agli azionisti.
+
+<sup>3</sup> L’intermediario finanziario deve informare in ogni momento la società sulle azioni al portatore per le quali è stato fatto l’annuncio prescritto e di cui è stato provato il possesso.
+
+[^art_697k-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
+[^art_697k-2]: RS 955.0
+
+###### IV. Elenco
+
+###### Art. 697*l*[^art_697l-1]
+
+<sup>1</sup> La società tiene un elenco dei titolari di azioni al portatore e degli aventi economicamente diritto annunciati alla società.
+
+<sup>2</sup> L’elenco menziona il nome e il cognome o la ditta, nonché l’indirizzo dei titolari di azioni al portatore e degli aventi economicamente diritto. Esso indica altresì la cittadinanza e la data di nascita dei titolari di azioni al portatore.
+
+<sup>3</sup> I documenti giustificativi su cui si fonda un annuncio di cui agli articoli 697*i* e 697*j* devono essere conservati per dieci anni dopo la cancellazione della persona dall’elenco
+
+<sup>4</sup> Se la società ha designato un intermediario finanziario conformemente all’articolo 697*k*, incombe a questi la responsabilità di tenere l’elenco e di conservare i documenti giustificativi.
+
+<sup>5</sup> L’elenco deve essere tenuto in modo che sia possibile accedervi in ogni momento in Svizzera.
+
+[^art_697l-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
+
+###### V. Inosservanza degli obblighi di annunciare
+
+###### Art. 697*m*[^art_697m-1]
+
+<sup>1</sup> I diritti sociali inerenti alle azioni il cui acquisto è soggetto agli obblighi di annunciare sono sospesi fintanto che l’azionista non abbia ottemperato a tali obblighi.
+
+<sup>2</sup> L’azionista può far valere i diritti patrimoniali inerenti a tali azioni soltanto se ha ottemperato agli obblighi di annunciare.
+
+<sup>3</sup> Se l’azionista non ottempera agli obblighi di annunciare entro un mese dall’acquisto dell’azione, i suoi diritti patrimoniali decadono. Se vi ottempera in un secondo tempo, può far valere i diritti patrimoniali sorti a decorrere da tale data.[^art_697m-2]
+
+<sup>4</sup> Il consiglio d’amministrazione provvede affinché nessun azionista eserciti i propri diritti in violazione degli obblighi di annunciare.
+
+[^art_697m-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
+[^art_697m-2]: Vedi anche la disp. trans. della mod del 12 dic. 2014 alla fine del presente testo.
+
+#### Capo terzo: Organizzazione della società anonima
+
+##### A. L’assemblea generale
 
 ###### I. Poteri
 
@@ -9892,6 +9976,14 @@ Salvo contraria disposizione della legge o dello statuto, l’assemblea generale
 [^art_704-2]: Nuovo testo giusta il n. 1 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 [^art_704-3]: RS 952.0
 [^art_704-4]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+
+###### 3. Conversione <br>di azioni al portatore in <br>azioni <br>nominative
+
+###### Art. 704*a*[^art_704a-1]
+
+La deliberazione dell’assemblea generale di convertire le azioni al portatore in azioni nominative può essere presa a maggioranza dei voti emessi. Lo statuto non può stabilire condizioni che rendano più difficile la conversione.
+
+[^art_704a-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
 
 ###### VI. Revoca del consiglio d’am-ministrazione <br>e dell’ufficio di revisione
 
@@ -10119,10 +10211,10 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 <sup>3</sup> Almeno un amministratore dev’essere autorizzato a rappresentare la società.
 
-<sup>4</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Tale requisito può essere adempito da un amministratore o da un direttore.[^art_718-2]
+<sup>4</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Questa persona deve essere un membro del consiglio d’amministrazione o un direttore. Essa deve avere accesso al libro delle azioni e all’elenco di cui all’articolo 697*l*, sempre che l’elenco non sia tenuto da un intermediario finanziario.[^art_718-2]
 
 [^art_718-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^art_718-2]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^art_718-2]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali (RU 2007 4791; FF 2002 2841, 2004 3545). Nuovo testo giusta il n. I 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
 
 ###### 2. Estensione e limitazione
 
@@ -10643,11 +10735,15 @@ La società sciolta entra in liquidazione, tranne nei casi di fusione, di scissi
 
 Terminata la liquidazione, i liquidatori devono notificare all’ufficio del registro di commercio l’estinzione della ditta.
 
-###### V. Conservazione dei libri
+###### V. Conservazione del libro delle azioni, dei libri della società e dell’elenco
 
-###### Art. 747
+###### Art. 747[^art_747-1]
 
-I libri della società disciolta saranno conservati, per la durata di dieci anni, in un luogo sicuro designato dai liquidatori o, in mancanza d’accordo tra di essi, dall’ufficio del registro di commercio.
+<sup>1</sup> Il libro delle azioni, i libri della società e l’elenco di cui all’articolo 697*l*, nonché i documenti giustificativi su cui si fonda, devono essere conservati in un luogo sicuro per dieci anni a contare dalla cancellazione della società. Tale luogo è designato dai liquidatori o, in mancanza d’accordo tra di essi, dall’ufficio del registro di commercio.
+
+<sup>2</sup> Il libro delle azioni e l’elenco devono essere tenuti in modo che sia possibile accedervi in ogni momento in Svizzera.
+
+[^art_747-1]: Nuovo testo giusta il n. I 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
 
 ##### C. Scioglimento senza <br>liquidazione
 
@@ -11197,7 +11293,7 @@ Ogni deliberazione dell’assemblea dei soci che modifichi lo statuto deve risul
 
 ###### Art. 790
 
-<sup>1</sup> La società tiene un libro delle quote sociali.
+<sup>1</sup> La società tiene un libro delle quote sociali. Lo tiene in modo che sia possibile accedervi in ogni momento in Svizzera.[^art_790-1]
 
 <sup>2</sup> Nel libro delle quote sono iscritti:
 
@@ -11209,6 +11305,23 @@ Ogni deliberazione dell’assemblea dei soci che modifichi lo statuto deve risul
 <sup>3</sup> I soci che non sono autorizzati a esercitare il diritto di voto e i diritti ad esso connessi devono essere designati soci senza diritto di voto.
 
 <sup>4</sup> Ciascun socio ha diritto di consultare il libro delle quote.
+
+<sup>5</sup> I documenti giustificativi su cui si fonda l’iscrizione devono essere conservati per dieci anni a contare dalla cancellazione della persona dal libro delle quote.[^art_790-2]
+
+[^art_790-1]: Per. introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
+[^art_790-2]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
+
+###### IIIbis. Annuncio dell’avente economicamente diritto alle quote sociali
+
+###### Art. 790*a*[^art_790a-1]
+
+<sup>1</sup> Chi, da solo o d’intesa con terzi, acquista quote sociali ottenendo in tal modo una partecipazione che raggiunge o supera il limite del 25 per cento del capitale sociale o dei voti deve annunciare entro un mese alla società il nome, il cognome e l’indirizzo della persona fisica per la quale, in definitiva, agisce (avente economicamente diritto).
+
+<sup>2</sup> Il socio deve annunciare alla società ogni modifica del nome, del cognome o dell’indirizzo dell’avente economicamente diritto.
+
+<sup>3</sup> Le disposizioni del diritto della società anonima riguardanti l’elenco degli aventi economicamente diritto (art. 697*l*) e le conseguenze dell’inosservanza degli obblighi di annunciare (art. 697*m*) sono applicabili per analogia.
+
+[^art_790a-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
 
 ###### IV. Iscrizione <br>nel registro di <br>commercio
 
@@ -11603,13 +11716,15 @@ I gerenti e i terzi che si occupano della gestione devono trattare allo stesso m
 
 <sup>2</sup> Lo statuto può disciplinare altrimenti la rappresentanza, fermo restando che almeno un gerente deve essere autorizzato a rappresentare la società. Lo statuto può prevedere che i dettagli siano disciplinati in un regolamento.
 
-<sup>3</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Tale requisito può essere adempito da un gestore o da un direttore.
+<sup>3</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Questa persona deve essere un gestore o un direttore. Essa deve avere accesso al libro delle azioni e all’elenco degli aventi economicamente diritto di cui all’articolo 697*l*.[^art_814-1]
 
 <sup>4</sup> Le disposizioni del diritto della società anonima si applicano per analogia all’estensione e alla limitazione del potere di rappresentanza e ai contratti conclusi tra la società e il suo rappresentante.
 
 <sup>5</sup> Le persone autorizzate a rappresentare la società firmano per essa aggiungendo alla ditta sociale la propria firma.
 
 <sup>6</sup> Le persone autorizzate a rappresentare la società devono essere iscritte nel registro di commercio. Devono fare la loro firma davanti all’ufficio del registro di commercio o produrla autenticata.
+
+[^art_814-1]: Nuovo testo giusta il n. I 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
 
 ###### VII. Revoca di gerenti; revoca del potere di rappresentanza
 
@@ -11856,13 +11971,15 @@ Le succursali devono essere iscritte nel registro di commercio del luogo in cui 
 
 [^art_836-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 
-###### 3. Elenco <br>dei soci
+###### 3. Elenco dei soci
 
 ###### Art. 837[^art_837-1]
 
-Le società cooperative i cui soci sono personalmente responsabili o tenuti a effettuare versamenti suppletivi devono consegnare un elenco dei soci all’ufficio del registro di commercio. Tale elenco non è iscritto nel registro di commercio, ma può essere consultato da chiunque.
+<sup>1</sup> La società cooperativa tiene un elenco in cui sono iscritti il nome e il cognome o la ditta nonché l’indirizzo di ogni socio. Tiene l’elenco in modo che sia possibile accedervi in ogni momento in Svizzera.
 
-[^art_837-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+<sup>2</sup> I documenti giustificativi su cui si fonda l’iscrizione devono essere conservati per dieci anni a contare dalla cancellazione del socio dall’elenco.
+
+[^art_837-1]: Nuovo testo giusta il n. I 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
 
 ###### V. Acquisto <br>della personalità
 
@@ -12470,9 +12587,10 @@ Lo statuto può delegare una parte dei doveri e dei poteri dell’amministrazion
 
 <sup>1</sup> Lo statuto può autorizzare l’assemblea generale o l’amministrazione a delegare la gestione o parte di essa e la rappresentanza della società a uno o più gerenti, direttori od altre persone, anche non soci.
 
-<sup>2</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Tale requisito può essere adempito da un amministratore, da un gerente o da un direttore.
+<sup>2</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Questa persona deve essere un amministratore, un gestore o un direttore. Essa deve avere accesso all’elenco dei soci di cui all’articolo 837.[^art_898-2]
 
 [^art_898-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^art_898-2]: Nuovo testo giusta il n. I 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
 
 ###### 2. Estensione e limitazione
 
@@ -14259,7 +14377,7 @@ VI. Del pagamento
 
 Se la cambiale non è presentata per il pagamento nel termine fissato dall’articolo 1028, qualsiasi debitore ha facoltà di depositare la somma presso l’autorità competente, a spese, rischio e pericolo del portatore del titolo.
 
-VII. Del regresso per mancata accettazione <br>o per mancato pagamento
+VII. Del regresso per mancata accettazione o per mancato <br>pagamento
 
 ###### 1. Regresso del portatore
 
@@ -15810,7 +15928,7 @@ Contro le deliberazioni previste negli articoli 1180 e 1181 ogni obbligazionista
 
 <sup>2</sup> Sono riservate le disposizioni delle condizioni del prestito che possono assoggettare a requisiti più rigorosi le deliberazioni dell’assemblea degli obbligazionisti.
 
-##### Disposizioni transitorie della legge federale <br>del 30 marzo 1911
+## Disposizioni transitorie della legge federale <br>del 30 marzo 1911
 
 I. Il titolo finale del Codice civile svizzero del 10 dicembre 1907[^disposizioni_transitorie_della_legge_fed-1] è modificato come segue:
 
@@ -15988,15 +16106,45 @@ Le disposizioni della presente modifica si applicano a partire dal primo eserciz
 
 <sup>4</sup> All’atto della prima applicazione delle disposizioni relative alla presentazione dei conti, l’impresa può rinunciare a indicare le cifre degli esercizi precedenti. All’atto della seconda applicazione vanno indicate soltanto le cifre dell’esercizio precedente. Qualora indichi le cifre degli esercizi anteriori, l’impresa può derogare al principio della continuità nella presentazione e nell’articolazione. Tale scelta va segnalata nell’allegato.
 
-## Disposizioni finali dei titoli VIII e VIII[^disposizioni_finali_dei_titoli_viii_e_vi-1]
+## Disposizioni transitorie della modifica del <br>12 dicembre 2014[^disposizioni_transitorie_della_modifica_-2]
+
+[^disposizioni_transitorie_della_modifica_-2]: RU 2015 1389; FF 2011 563
+
+### A. Regola <br>generale
+
+#### Art. 1
+
+<sup>1</sup> Gli articoli 1–4 del titolo finale del Codice civile[^art_1-4] si applicano alla presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
+
+<sup>2</sup> Dall’entrata in vigore della modifica del 12 dicembre 2014, le disposizioni della stessa si applicano anche alle società già esistenti.
+
+[^art_1-4]: RS 210
+
+### B. Adeguamento <br>di statuti e regolamenti
+
+#### Art. 2
+
+<sup>1</sup> Le società che, al momento dell’entrata in vigore della modifica del 12 dicembre 2014, sono iscritte nel registro di commercio ma non sono conformi alle nuove disposizioni devono adeguare il loro statuto e i loro regolamenti entro due anni.
+
+<sup>2</sup> Le disposizioni statutarie e regolamentari non conformi al nuovo diritto restano in vigore sino al loro adeguamento, ma al massimo per due anni.
+
+### C. Obblighi di annunciare
+
+#### Art. 3
+
+<sup>1</sup> Le persone che all’entrata in vigore della modifica del 12 dicembre 2014 già detengono azioni al portatore devono ottemperare agli obblighi di annunciare previsti dagli articoli 697*i* e 697*j* per l’acquisto di azioni.
+
+<sup>2</sup> Il termine di decadenza dei diritti patrimoniali (art. 697*m* cpv. 3) scade in questo caso sei mesi dopo l’entrata in vigore della modifica del 12 dicembre 2014.
+
+## Disposizioni finali dei titoli VIII e VIIIbis[^disposizioni_finali_dei_titoli_viii_e_vi-1]
 
 [^disposizioni_finali_dei_titoli_viii_e_vi-1]: Introdotte dal n. II della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 (RU 1990 802; FF 1985 I 1202).
 
 ### Art. 1
 
-Il decreto federale del 30 giugno 1972[^art_1-4] concernente provvedimenti contro gli abusi in materia di locazione è abrogato.
+Il decreto federale del 30 giugno 1972[^art_1-5] concernente provvedimenti contro gli abusi in materia di locazione è abrogato.
 
-[^art_1-4]: [RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
+[^art_1-5]: [RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
 
 ### Art. 2 a 4
 
@@ -16027,9 +16175,9 @@ La legge federale del 4 ottobre 1985[^art_2-3] sull’affitto agricolo è modifi
 
 #### Art. 1
 
-…[^art_1-5]
+…[^art_1-6]
 
-[^art_1-5]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
+[^art_1-6]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
 
 ### Modificazione del CC
 
@@ -16170,9 +16318,9 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 #### Art. 1
 
-Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^art_1-6] valgono anche per la presente legge.
+Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^art_1-7] valgono anche per la presente legge.
 
-[^art_1-6]: RS 210
+[^art_1-7]: RS 210
 
 ### B. Adattamento al nuovo diritto delle società <br>anteriori
 
@@ -16330,7 +16478,7 @@ Con l’attuazione della presente legge rimangono abrogate le disposizioni del d
 
 <sup>3</sup> Il Consiglio federale è incaricato d’eseguire la presente legge.
 
-[^art_19-1]: Questo capo è stato messo in vigore nel testo del 1° apr. 1949. Per il testo primitivo vedi RU 53 189.
+[^art_19-1]: Questo capo è stato messo in vigore nel testo del 1° apr. 1949. Per il testo originario vedi RU 53 189.
 
 ## Disposizioni finali del titolo XXVI[^disposizioni_finali_del_titolo_xxvi-1]
 
@@ -16340,9 +16488,9 @@ Con l’attuazione della presente legge rimangono abrogate le disposizioni del d
 
 #### Art. 1
 
-Il titolo finale del Codice civile[^art_1-7] è applicabile parimenti alla presente legge.
+Il titolo finale del Codice civile[^art_1-8] è applicabile parimenti alla presente legge.
 
-[^art_1-7]: RS 210
+[^art_1-8]: RS 210
 
 ### B. Adeguamento alla nuova <br>disciplina legale
 

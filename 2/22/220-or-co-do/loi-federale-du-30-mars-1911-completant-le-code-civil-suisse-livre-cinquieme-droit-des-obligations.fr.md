@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20140701/fr"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20150701/fr"
+version_date: "2015-07-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er juillet 2014)
+du 30 mars 1911 (Etat le 1er juillet 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1414,7 +1414,7 @@ La prescription de la créance principale entraîne celle des intérêts et autr
 - 1. [^art_134-1] à l’égard des créances des enfants contre leurs père et mère, tant que dure l’autorité parentale;
 - 2. [^art_134-2] à l’égard des créances de la personne incapable de discernement contre le mandataire pour cause d’inaptitude pendant la durée de validité du mandat;
 - 3. à l’égard des créances des époux l’un contre l’autre, pendant le mariage;
-- 3bis. [^art_134-3] A l’égard des créances des partenaires enregistrés l’un contre l’autre, pendant le partenariat;
+- 3bis. [^art_134-3] à l’égard des créances des partenaires enregistrés l’un contre l’autre, pendant le partenariat;
 - 4. [^art_134-4] à l’égard des créances des travailleurs contre l’employeur, lorsqu’ils vivent dans son ménage, pendant la durée des rapports de travail;
 - 5. tant que le débiteur est usufruitier de la créance;
 - 6. tant qu’il est impossible de faire valoir la créance devant un tribunal suisse.
@@ -8371,18 +8371,19 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 - 4. la durée de la société;
 - 5. les peines conventionnelles en cas de retard dans le versement des apports;
 - 6. l’augmentation autorisée et conditionnelle du capital;
-- 7. la faculté de convertir des actions nominatives en actions au porteur et inversement;
+- 7. [^art_627-2] …
 - 8. les restrictions de la transmissibilité des actions nominatives;
 - 9. les privilèges attachés à certaines catégories d’actions, ainsi que les bons de participation, les bons de jouissance et les avantages particuliers;
 - 10. les restrictions du droit de vote des actionnaires et de leur droit de se faire représenter;
 - 11. les cas non prévus par la loi dans lesquels l’assemblée générale ne peut statuer qu’à une majorité qualifiée;
 - 12. la faculté de déléguer la gestion à un ou plusieurs administrateurs ou à des tiers;
 - 13. l’organisation et les attributions de l’organe de révision, si ces dispositions vont au-delà des termes de la loi;
-- 14. [^art_627-2] la possibilité de convertir en une autre forme les actions émises sous une certaine forme ainsi que la répartition des frais qui résultent de cette conversion dans la mesure où ces règles dérogent à la loi du 3 octobre 2008 sur les titres intermédiés[^art_627-3].
+- 14. [^art_627-3] la possibilité de convertir en une autre forme les actions émises sous une certaine forme ainsi que la répartition des frais qui résultent de cette conversion dans la mesure où ces règles dérogent à la loi du 3 octobre 2008 sur les titres intermédiés[^art_627-4].
 
 [^art_627-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_627-2]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
-[^art_627-3]: RS 957.1
+[^art_627-2]: Abrogé par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, avec effet au 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_627-3]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^art_627-4]: RS 957.1
 
 ###### 2. Dispositions particulières <br>relatives aux <br>apports en nature, aux reprises de biens et aux avantages <br>particuliers
 
@@ -9146,7 +9147,7 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 [^art_663bbis-1]: Introduit par le ch. I de la LF du 7 oct. 2005 (Transparence des indemnités versées aux membres du conseil d’administration et de la direction), en vigueur depuis le 1er janv. 2007 (RO 2006 2629; FF 2004 4223).
 
-###### b. Participations
+###### 2. Participations
 
 ###### Art. 663*c*[^art_663c-1]
 
@@ -9494,7 +9495,7 @@ Si la société ne refuse pas la reconnaissance de l’acquéreur dans les 20 jo
 
 ###### Art. 686[^art_686-1]
 
-<sup>1</sup> La société tient un registre des actions, qui mentionne le nom et l’adresse des propriétaires et des usufruitiers d’actions nominatives.
+<sup>1</sup> La société tient un registre des actions, qui mentionne le nom et l’adresse des propriétaires et des usufruitiers d’actions nominatives. Elle tient ce registre de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.[^art_686-2]
 
 <sup>2</sup> L’inscription au registre des actions n’a lieu qu’au vu d’une pièce établissant l’acquisition du titre en propriété ou la constitution d’un usufruit.
 
@@ -9502,7 +9503,11 @@ Si la société ne refuse pas la reconnaissance de l’acquéreur dans les 20 jo
 
 <sup>4</sup> Est considéré comme actionnaire ou usufruitier à l’égard de la société celui qui est inscrit au registre des actions.
 
+<sup>5</sup> Les pièces justificatives de l’inscription doivent être conservées pendant dix ans après la radiation du propriétaire ou de l’usufruitier du registre des actions.[^art_686-3]
+
 [^art_686-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_686-2]: Phrase introduite par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_686-3]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### b. Radiation
 
@@ -9774,13 +9779,90 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 [^art_697g-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
-#### Chapitre III: Organisation de la société
-
-##### A. Assemblée générale
-
 ###### Art. 697*h*[^art_697h-1]
 
 [^art_697h-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+
+##### K. Obligation d’annoncer de l’actionnaire
+
+###### I. Annonce de l’acquisition d’actions au porteur
+
+###### Art. 697*i*[^art_697i-1]
+
+<sup>1</sup> Quiconque acquiert des actions au porteur d’une société dont les titres ne sont pas cotés en bourse est tenu d’annoncer cette acquisition, soit son prénom et son nom soit sa raison sociale, ainsi que son adresse dans un délai d’un mois à la société.
+
+<sup>2</sup> L’actionnaire doit établir qu’il est le détenteur de l’action au porteur et s’identifier:
+
+- a. en tant que personne physique au moyen d’une pièce de légitimation officielle comportant une photographie, notamment au moyen de son passeport, de sa carte d’identité ou de son permis de conduire (original ou copie de l’un de ces documents);
+- b. en tant que personne morale suisse au moyen d’un extrait du registre du commerce;
+- c. en tant que personne morale étrangère au moyen d’un extrait actuel et attesté conforme du registre du commerce étranger ou au moyen d’un document de même valeur.
+
+<sup>3</sup> L’actionnaire est tenu de communiquer à la société toute modification soit de son prénom et de son nom soit de sa raison sociale, ainsi que de son adresse.
+
+<sup>4</sup> L’acquisition d’actions au porteur émises sous forme de titres intermédiés au sens de la loi du 3 octobre 2008 sur les titres intermédiés[^art_697i-2] n’est pas soumise à l’obligation d’annoncer. La société désigne le dépositaire auprès duquel les actions au porteur sont déposées ou inscrites au registre principal; ce dépositaire doit être en Suisse.
+
+[^art_697i-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_697i-2]: RS 957.1
+
+###### II. Annonce de l’ayant droit économique <br>des actions
+
+###### Art. 697*j*[^art_697j-1]
+
+<sup>1</sup> Quiconque acquiert, seul ou de concert avec un tiers, des actions d’une société dont les titres ne sont pas cotés en bourse et dont la participation, à la suite de cette opération, atteint ou dépasse le seuil de 25 % du capital-actions ou des voix, est tenu d’annoncer dans un délai d’un mois à la société le prénom, le nom et l’adresse de la personne physique pour le compte de laquelle il agit en dernier lieu (ayant droit économique).
+
+<sup>2</sup> L’actionnaire est tenu de communiquer à la société toute modification du prénom, du nom ou de l’adresse de l’ayant droit économique.
+
+<sup>3</sup> L’acquisition d’actions émises sous forme de titres intermédiés au sens de la loi du 3 octobre 2008 sur les titres intermédiés[^art_697j-2] n’est pas soumise à l’obligation d’annoncer. La société désigne le dépositaire auprès duquel les actions sont déposées ou inscrites au registre principal; ce dépositaire doit être en Suisse.
+
+[^art_697j-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_697j-2]: RS 957.1
+
+###### III. Annonce <br>auprès d’un intermédiaire financier et obligation de renseigner incombant à <br>ce dernier
+
+###### Art. 697*k*[^art_697k-1]
+
+<sup>1</sup> L’assemblée générale peut prévoir que les annonces visées aux art. 697*i* et 697*j* concernant les actions au porteur sont effectuées non pas à la société, mais à un intermédiaire financier au sens de la loi du 10 octobre 1997 sur le blanchiment d’argent[^art_697k-2].
+
+<sup>2</sup> Le conseil d’administration désigne l’intermédiaire financier et communique son identité aux actionnaires.
+
+<sup>3</sup> L’intermédiaire financier doit renseigner en tout temps la société sur les actions au porteur pour lesquelles les annonces prescrites ont été effectuées et la détention a été établie.
+
+[^art_697k-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_697k-2]: RS 955.0
+
+###### IV. Liste
+
+###### Art. 697*l*[^art_697l-1]
+
+<sup>1</sup> La société tient une liste des détenteurs d’actions au porteur et des ayants droit économiques annoncés à la société.
+
+<sup>2</sup> Cette liste mentionne soit le prénom et le nom soit la raison sociale ainsi que l’adresse des détenteurs d’actions au porteur et des ayants droit économiques. Elle mentionne la nationalité et la date de naissance des détenteurs d’actions au porteur.
+
+<sup>3</sup> Les pièces justificatives de l’annonce au sens des art. 697*i* et 697*j* doivent être conservées pendant dix ans après la radiation de la personne de la liste.
+
+<sup>4</sup> Si la société a désigné un intermédiaire financier conformément à l’art. 697*k*, c’est à lui qu’incombe l’obligation de tenir la liste et de conserver les pièces justificatives de l’annonce.
+
+<sup>5</sup> La liste doit être tenue de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.
+
+[^art_697l-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+
+###### V. Non-respect <br>des obligations d’annoncer
+
+###### Art. 697*m*[^art_697m-1]
+
+<sup>1</sup> L’actionnaire ne peut pas exercer les droits sociaux liés aux actions dont l’acquisition est soumise aux obligations d’annoncer tant qu’il ne s’est pas conformé à ces dernières.
+
+<sup>2</sup> Il ne peut faire valoir les droits patrimoniaux liés à ses actions qu’une fois qu’il s’est conformé à ses obligations d’annoncer.
+
+<sup>3</sup> Si l’actionnaire omet de se conformer à ses obligations d’annoncer dans un délai d’un mois à compter de l’acquisition de l’action, ses droits patrimoniaux s’éteignent. S’il répare cette omission à une date ultérieure, il peut faire valoir les droits patrimoniaux qui naissent à compter de cette date.
+
+<sup>4</sup> Le conseil d’administration s’assure qu’aucun actionnaire n’exerce ses droits en violation de ses obligations d’annoncer.
+
+[^art_697m-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+
+#### Chapitre III: Organisation de la société
+
+##### A. Assemblée générale
 
 ###### I. Ses pouvoirs
 
@@ -9897,6 +9979,14 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 [^art_704-2]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
 [^art_704-3]: RS 952.0
 [^art_704-4]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+###### 3. Conversion d’actions au porteur en actions nominatives
+
+###### Art. 704*a*[^art_704a-1]
+
+L’assemblée générale peut décider, à la majorité des voix exprimées, de convertir des actions au porteur en actions nominatives. Les statuts ne doivent pas durcir les conditions de la conversion.
+
+[^art_704a-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### VI. Droit de révoquer le <br>conseil d’administration et l’organe de révision
 
@@ -10123,10 +10213,10 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 
 <sup>3</sup> Un membre du conseil d’administration au moins doit avoir qualité pour représenter la société.
 
-<sup>4</sup> La société doit pouvoir être représentée par une personne domiciliée en Suisse. Un membre du conseil d’administration ou un directeur doit satisfaire à cette exigence.[^art_718-2]
+<sup>4</sup> La société doit pouvoir être représentée par une personne domiciliée en Suisse. Cette personne doit être un membre du conseil d’administration ou un directeur. Elle doit avoir accès au registre des actions et à la liste visée à l’art. 697*l* à moins que cette liste ne soit tenue par un intermédiaire financier.[^art_718-2]
 
 [^art_718-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_718-2]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_718-2]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce) (RO 2007 4791; FF 2002 2949, 2004 3745). Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### 2. Etendue <br>et limitation
 
@@ -10647,11 +10737,15 @@ La société dissoute entre en liquidation, sauf en cas de fusion, de division o
 
 Après la fin de la liquidation, les liquidateurs sont tenus d’aviser le préposé au registre du commerce que la raison sociale est éteinte.
 
-###### V. Conservation des livres <br>de la société
+###### V. Conservation du registre des actions, des livres de la société et <br>de la liste
 
-###### Art. 747
+###### Art. 747[^art_747-1]
 
-Les livres de la société dissoute sont conservés pendant dix ans en un lieu sûr, désigné par les liquidateurs ou, si ces derniers ne peuvent s’entendre, par le préposé au registre du commerce.
+<sup>1</sup> Le registre des actions, les livres de la société, la liste visée à l’art. 697*l* et les pièces justificatives qui la concernent, doivent être conservés pendant dix ans après la radiation de la société en un lieu sûr. Celui-ci est désigné par les liquidateurs ou, si ces derniers ne peuvent s’entendre, par l’office du registre du commerce.
+
+<sup>2</sup> Le registre des actions et la liste doivent être conservés de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.
+
+[^art_747-1]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ##### C. Dissolution sans liquidation
 
@@ -10881,7 +10975,7 @@ Les décisions de l’assemblée générale concernant la transformation du but 
 
 ### Titre vingt-huitième[^titre_vingt_huitièmede_la_société_à_resp-1] <br>De la société à responsabilité limitée
 
-[^titre_vingt_huitièmede_la_société_à_resp-1]: Nouvelle teneur selon le ch. I 2 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745). Voir aussi les disp. fin. de cette mod., à la fin du code.
+[^titre_vingt_huitièmede_la_société_à_resp-1]: Nouvelle teneur selon le ch. I 2 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745). Voir aussi les disp. fin. de cette mod. à la fin du code.
 
 #### Chapitre premier Dispositions générales
 
@@ -11202,7 +11296,7 @@ Toute décision de l’assemblée des associés qui modifie les statuts doit fai
 
 ###### Art. 790
 
-<sup>1</sup> La société tient un registre des parts sociales.
+<sup>1</sup> La société tient un registre des parts sociales. Elle tient ce registre de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.[^art_790-1]
 
 <sup>2</sup> Le registre des parts sociales doit mentionner:
 
@@ -11214,6 +11308,23 @@ Toute décision de l’assemblée des associés qui modifie les statuts doit fai
 <sup>3</sup> Les associés qui ne sont pas autorisés à exercer le droit de vote et les droits qui y sont attachés sont désignés comme étant des associés sans droit de vote.
 
 <sup>4</sup> Chaque associé a le droit de consulter le registre des parts sociales.
+
+<sup>5</sup> Les pièces justificatives de l’inscription doivent être conservées pendant dix ans après la radiation de la personne concernée du registre des parts sociales.[^art_790-2]
+
+[^art_790-1]: Phrase introduite par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_790-2]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+
+###### IIIbis. Annonce <br>de l’ayant droit économique <br>des parts sociales
+
+###### Art. 790*a*[^art_790a-1]
+
+<sup>1</sup> Quiconque acquiert seul ou de concert avec un tiers des parts sociales et dont la participation, à la suite de cette opération, atteint ou dépasse le seuil de 25 % du capital social ou des voix, est tenu d’annoncer dans un délai d’un mois à la société le prénom, le nom et l’adresse de la personne physique pour le compte de laquelle il agit en dernier lieu (ayant droit économique).
+
+<sup>2</sup> L’associé est tenu de communiquer à la société toute modification du prénom, du nom ou de l’adresse de l’ayant droit économique.
+
+<sup>3</sup> Les dispositions du droit de la société anonyme relatives à la liste des ayants droit économiques (art. 697*l*) et aux conséquences du non-respect des obligations d’annoncer (art. 697*m*) sont applicables par analogie.
+
+[^art_790a-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### IV. Inscription au registre du commerce
 
@@ -11608,13 +11719,15 @@ Les gérants ainsi que les tiers chargés de la gestion traitent de la même man
 
 <sup>2</sup> Les statuts peuvent régler la représentation de manière différente, mais un gérant au moins doit avoir qualité pour représenter la société. Les statuts peuvent renvoyer à un règlement pour les détails.
 
-<sup>3</sup> La société doit pouvoir être représentée par une personne domiciliée en Suisse. Un gérant ou un directeur doit satisfaire à cette exigence.
+<sup>3</sup> La société doit pouvoir être représentée par une personne domiciliée en Suisse. Cette personne doit être un gérant ou un directeur. Elle doit avoir accès au registre des parts sociales et à la liste des ayants droit économiques selon l’art. 697*l*.[^art_814-1]
 
 <sup>4</sup> Le droit de la société anonyme s’applique par analogie à l’étendue et à la limitation des pouvoirs de représentation ainsi qu’aux contrats conclus entre la société et son représentant.
 
 <sup>5</sup> Les personnes autorisées à représenter la société signent en ajoutant leur signature personnelle à la raison sociale.
 
 <sup>6</sup> Elles doivent être inscrites au registre du commerce. Elles apposent leur signature à l’office du registre du commerce ou la lui remettent dûment légalisée.
+
+[^art_814-1]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### VII. Révocation de gérants; retrait des pouvoirs de représentation
 
@@ -11868,9 +11981,11 @@ Les succursales doivent être inscrites au registre du commerce du lieu où elle
 
 ###### Art. 837[^art_837-1]
 
-Une liste des associés doit être déposée à l’office du registre du commerce par les sociétés coopératives dont les membres sont personnellement responsables ou tenus d’effectuer des versements supplémentaires. Elle n’est pas inscrite au registre du commerce, mais peut être consultée par chacun.
+<sup>1</sup> La société coopérative tient une liste des associés où sont mentionnés soit le prénom et le nom, soit la raison sociale ainsi que l’adresse de chaque associé. Elle tient cette liste de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.
 
-[^art_837-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+<sup>2</sup> Les pièces justificatives de l’inscription doivent être conservées pendant dix ans après la radiation de l’associé concerné de la liste.
+
+[^art_837-1]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### V. Acquisition de la <br>personnalité
 
@@ -12483,9 +12598,10 @@ Les statuts peuvent conférer une partie des obligations et des pouvoirs de l’
 
 <sup>1</sup> Les statuts peuvent autoriser l’assemblée générale ou l’administration à confier tout ou partie de la gestion ainsi que la représentation à un ou plusieurs gérants, directeurs ou autres personnes, lesquels n’ont pas nécessairement la qualité d’associés.
 
-<sup>2</sup> La société coopérative doit pouvoir être représentée par une personne domiciliée en Suisse. Un administrateur, un gérant ou un directeur doit satisfaire à cette exigence.
+<sup>2</sup> La société coopérative doit pouvoir être représentée par une personne domiciliée en Suisse. Cette personne doit être un administrateur, un gérant ou un directeur. Elle doit avoir accès à la liste des associés selon l’art. 837.[^art_898-2]
 
 [^art_898-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_898-2]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### 2. Etendue <br>et limitation <br>des pouvoirs
 
@@ -15830,7 +15946,7 @@ Tout obligataire qui n’a pas adhéré aux décisions visées par les art. 1180
 
 <sup>2</sup> Sont réservées les dispositions des conditions de l’emprunt qui rendent les décisions de l’assemblée des créanciers plus difficiles à obtenir.
 
-##### Dispositions transitoires de la loi fédérale du 30 mars 1911
+## Dispositions transitoires de la loi fédérale du 30 mars 1911
 
 I. Le titre final du code civil[^dispositions_transitoires_de_la_loi_fédé-1] reçoit les modifications suivantes:
 
@@ -15844,29 +15960,29 @@ Le Conseil fédéral est chargé, conformément aux dispositions de la loi féd�
 [^dispositions_transitoires_de_la_loi_fédé-2]: Les mod. peuvent être consultées au RO 27 321.
 [^dispositions_transitoires_de_la_loi_fédé-3]: [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
 
-##### Dispositions finales de la modification du 23 mars 1962[^dispositions_finales_de_la_modification_-1]
+## Dispositions finales de la modification du 23 mars 1962[^dispositions_finales_de_la_modification_-1]
 
 [^dispositions_finales_de_la_modification_-1]: RO 1962 1082; FF 1960 I 537
 
-###### A. Privilège <br>dans la faillite
+### A. Privilège <br>dans la faillite
 
-###### Art. 1
+#### Art. 1
 
 …[^art_1-1]
 
 [^art_1-1]: Les mod. peuvent être consultées au RO 1962 1082.
 
-###### B. Concurrence déloyale
+### B. Concurrence déloyale
 
-###### Art. 2
+#### Art. 2
 
 …[^art_2-1]
 
 [^art_2-1]: Les mod. peuvent être consultées au RO 1962 1082.
 
-###### C. Dispositions transitoires
+### C. Dispositions transitoires
 
-###### Art. 3
+#### Art. 3
 
 <sup>1</sup> Les art. 226*f*, 226*g*, 226*h*, 226*i* et 226*k*[^art_3-1] sont également applicables aux ventes par acomptes conclues avant l’entrée en vigueur de la présente loi.
 
@@ -15874,27 +15990,27 @@ Le Conseil fédéral est chargé, conformément aux dispositions de la loi féd�
 
 [^art_3-1]: Ces articles sont actuellement abrogés.
 
-###### D. Entrée <br>en vigueur
+### D. Entrée <br>en vigueur
 
-###### Art. 4
+#### Art. 4
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-##### Dispositions transitoires de la modification <br>du 16 décembre 2005[^dispositions_transitoires_de_la_modifica-1]
+## Dispositions transitoires de la modification <br>du 16 décembre 2005[^dispositions_transitoires_de_la_modifica-1]
 
 [^dispositions_transitoires_de_la_modifica-1]: RO 2007 4791; FF 2002 2949, 2004 3745
 
-###### A. Règle générale
+### A. Règle générale
 
-###### Art. 1
+#### Art. 1
 
 <sup>1</sup> Le titre final du code civil est applicable à la présente loi dans la mesure où les dispositions suivantes n’en disposent pas autrement.
 
 <sup>2</sup> Les dispositions de la nouvelle loi s’appliquent aux sociétés existantes dès leur entrée en vigueur.
 
-###### B. Délai d’adaptation
+### B. Délai d’adaptation
 
-###### Art. 2
+#### Art. 2
 
 <sup>1</sup> Les sociétés à responsabilité limitée qui, à l’entrée en vigueur de la présente loi, sont inscrites au registre du commerce mais qui ne sont pas conformes aux nouvelles dispositions sont tenues d’adapter leurs statuts et leurs règlements dans un délai de deux ans.
 
@@ -15904,9 +16020,9 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 <sup>4</sup> Les sociétés anonymes et les sociétés coopératives qui, à l’entrée en vigueur de la présente loi, sont inscrites au registre du commerce et dont la raison de commerce n’est pas conforme aux nouvelles dispositions légales doivent adapter leur raison de commerce dans les deux ans. A l’expiration de ce délai, le préposé au registre du commerce complète d’office la raison de commerce.
 
-###### C. Libération des apports
+### C. Libération des apports
 
-###### Art. 3
+#### Art. 3
 
 <sup>1</sup> Lorsque, dans des sociétés à responsabilité limitée qui, à l’entrée en vigueur de la présente loi, sont inscrites au registre du commerce, les apports n’ont pas été libérés au prix d’émission de l’ensemble des parts sociales, la libération doit être effectuée dans les deux ans.
 
@@ -15914,9 +16030,9 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 [^art_3-2]: RO 53 185
 
-###### D. Bons de participation et bons de <br>jouissance
+### D. Bons de participation et bons de <br>jouissance
 
-###### Art. 4
+#### Art. 4
 
 <sup>1</sup> Les parts de sociétés à responsabilité limitée qui ont une valeur nominale et figurent au passif du bilan mais ne confèrent pas le droit de vote (bons de participation) sont considérées, après deux ans, comme des parts sociales avec des droits patrimoniaux identiques, si elles ne sont pas supprimées par une réduction du capital social dans ce délai. Si les parts sont supprimées, les participants doivent être indemnisés à leur valeur réelle.
 
@@ -15924,67 +16040,67 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 <sup>3</sup> Après l’entrée en vigueur de la présente loi, les dispositions relatives aux bons de jouissance s’appliquent aux parts de sociétés à responsabilité limitée qui ne figurent pas au passif du bilan, même si ces parts sont qualifiées de bons de participation. Ces parts ne peuvent pas avoir de valeur nominale et doivent être qualifiées de bons de jouissance. La qualification des titres et les statuts doivent être adaptés dans les deux ans.
 
-###### E. Parts sociales propres
+### E. Parts sociales propres
 
-###### Art. 5
+#### Art. 5
 
 Si, avant l’entrée en vigueur de la présente loi, des sociétés à responsabilité limitée ont acquis des parts sociales propres, elles doivent les aliéner ou les supprimer par une réduction du capital social dans les deux ans, pour autant que leur valeur nominale dépasse 10 % du capital social.
 
-###### F. Obligation d’effectuer des versements supplémentaires
+### F. Obligation d’effectuer des versements supplémentaires
 
-###### Art. 6
+#### Art. 6
 
 <sup>1</sup> Les obligations statutaires d’effectuer des versements supplémentaires qui sont prévues avant l’entrée en vigueur de la présente loi et qui dépassent le double de la valeur nominale de la part sociale à laquelle elles sont attachées restent valables et ne peuvent être réduites qu’en application de la procédure fixée à l’art. 795*c*.
 
 <sup>2</sup> Pour le surplus, la nouvelle réglementation s’applique dès l’entrée en vigueur de la présente loi, notamment en ce qui concerne l’exigibilité des versements supplémentaires.
 
-###### G. Organe <br>de révision
+### G. Organe <br>de révision
 
-###### Art. 7
+#### Art. 7
 
 Les dispositions de la présente loi concernant l’organe de révision sont applicables dès l’exercice qui commence avec l’entrée en vigueur de la présente loi ou qui la suit.
 
-###### H. Droit de vote
+### H. Droit de vote
 
-###### Art. 8
+#### Art. 8
 
 <sup>1</sup> Les sociétés à responsabilité limitée qui, avant l’entrée en vigueur de la présente loi, ont déterminé le droit de vote indépendamment de la valeur nominale des parts sociales ne sont pas tenues d’adapter les dispositions correspondantes aux exigences fixées à l’art. 806.
 
 <sup>2</sup> Lorsque de nouvelles parts sociales sont émises, l’art. 806, al. 2, 2e phrase, doit être respecté dans tous les cas.
 
-###### J. Adaptation des exigences statutaires <br>de majorité
+### J. Adaptation des exigences statutaires <br>de majorité
 
-###### Art. 9
+#### Art. 9
 
 Lorsqu’une société à responsabilité limitée n’a fait que reproduire dans ses statuts les dispositions de l’ancien droit qui prévoient des majorités qualifiées pour les décisions de l’assemblée des associés, celle-ci peut, dans les deux ans, décider à la majorité absolue des voix représentées d’adapter ces dispositions statutaires à la nouvelle réglementation.
 
-###### K. Destruction d’actions et de parts sociales en cas d’assainissement
+### K. Destruction d’actions et de parts sociales en cas d’assainissement
 
-###### Art. 10
+#### Art. 10
 
 Lorsque, avant l’entrée en vigueur de la présente loi, le capital-actions ou le capital social a été réduit à zéro, puis immédiatement augmenté, à des fins d’assainissement, les droits d’associé des anciens actionnaires ou associés disparaissent à l’entrée en vigueur de la présente loi.
 
-###### L. Droit exclusif aux raisons de commerce inscrites
+### L. Droit exclusif aux raisons de commerce inscrites
 
-###### Art. 11
+#### Art. 11
 
 Le droit exclusif aux raisons de commerce qui ont été inscrites au registre du commerce avant l’entrée en vigueur de la présente loi est régi par l’art. 951 du code des obligations dans sa teneur du 18 décembre 1936[^art_11-1].
 
 [^art_11-1]: RO 53 185
 
-##### Disposition transitoire de la modification du 17 juin 2011[^disposition_transitoire_de_la_modificati-1]
+## Disposition transitoire de la modification du 17 juin 2011[^disposition_transitoire_de_la_modificati-1]
 
 [^disposition_transitoire_de_la_modificati-1]: RO 2011 5863; FF 2008 1407
 
 La disposition de la présente modification est applicable dès l’exercice qui commence avec l’entrée en vigueur de la présente modification ou qui la suit.
 
-##### Dispositions transitoires de la modification du <br>23 décembre 2011[^dispositions_transitoires_de_la_modifica-2]
+## Dispositions transitoires de la modification du <br>23 décembre 2011[^dispositions_transitoires_de_la_modifica-2]
 
 [^dispositions_transitoires_de_la_modifica-2]: RO 2012 6679; FF 2008 1407
 
-###### A. Règle générale
+### A. Règle générale
 
-###### Art. 1
+#### Art. 1
 
 <sup>1</sup> Le titre final du code civil[^art_1-2] est applicable à la présente loi, sous réserve des dispositions suivantes.
 
@@ -15992,9 +16108,9 @@ La disposition de la présente modification est applicable dès l’exercice qui
 
 [^art_1-2]: RS 210
 
-###### B. Comptabilité commerciale et présentation des comptes
+### B. Comptabilité commerciale et présentation des comptes
 
-###### Art. 2
+#### Art. 2
 
 <sup>1</sup> Le titre trente-deuxième est applicable à compter de l’exercice qui commence deux ans après l’entrée en vigueur de la présente modification.
 
@@ -16004,81 +16120,111 @@ La disposition de la présente modification est applicable dès l’exercice qui
 
 <sup>4</sup> Lors de la première application des dispositions relatives à la présentation des comptes, l’entreprise peut renoncer à mentionner les chiffres des exercices précédents. Ensuite, seuls les chiffres de l’exercice précédent doivent être mentionnés. Si les chiffres des exercices antérieurs sont mentionnés, l’entreprise peut déroger au principe de permanence de la présentation et à la structure des comptes. Ce choix doit être commenté dans l’annexe.
 
-##### Dispositions finales des titres huitième et huitièmebis[^dispositions_finales_des_titres_huitième-1]
+## Dispositions transitoires de la modification du 12 décembre 2014[^dispositions_transitoires_de_la_modifica-3]
+
+[^dispositions_transitoires_de_la_modifica-3]: RO 2015 1389; FF 2014 585
+
+### A. Règle générale
+
+#### Art. 1
+
+<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^art_1-3] sont applicables à la présente loi, sous réserve des dispositions suivantes.
+
+<sup>2</sup> Les dispositions de la modification du 12 décembre 2014 s’appliquent dès son entrée en vigueur à toutes les sociétés existantes.
+
+[^art_1-3]: RS 210
+
+### B. Adaptation <br>des statuts et des règlements
+
+#### Art. 2
+
+<sup>1</sup> Les sociétés qui, à l’entrée en vigueur de la modification du 12 décembre 2014, sont inscrites au registre du commerce mais ne sont pas conformes aux nouvelles dispositions, sont tenues d’adapter leurs statuts et leurs règlements dans un délai de deux ans.
+
+<sup>2</sup> Les dispositions statutaires et réglementaires qui ne sont pas conformes à la nouvelle réglementation restent en vigueur jusqu’à leur adaptation mais au plus pendant deux ans.
+
+### C. Obligations d’annoncer
+
+#### Art. 3
+
+<sup>1</sup> Les personnes qui détiennent des actions au porteur à l’entrée en vigueur de la modification du 12 décembre 2014 doivent se conformer aux obligations d’annoncer prévues aux art. 697*i* et 697*j* pour l’acquisition.
+
+<sup>2</sup> Le délai relatif à l’extinction des droits patrimoniaux (art. 697*m*, al. 3) expire six mois après l’entrée en vigueur de la modification du 12 décembre 2014.
+
+## Dispositions finales des titres huitième et huitièmebis[^dispositions_finales_des_titres_huitième-1]
 
 [^dispositions_finales_des_titres_huitième-1]: Introduites par le ch. II de la LF du 15 déc. 1989, en vigueur depuis le 1er juil. 1990 (RO 1990 802: FF 1985 I 1369).
 
-###### Art. 1
+### Art. 1
 
-L’arrêté fédéral du 30 juin 1972[^art_1-3] instituant des mesures contre les abus dans le secteur locatif est abrogé.
+L’arrêté fédéral du 30 juin 1972[^art_1-4] instituant des mesures contre les abus dans le secteur locatif est abrogé.
 
-[^art_1-3]: [RO 1972 1531, 1977 1269, 1982 1234, 1987 1189]
+[^art_1-4]: [RO 1972 1531, 1977 1269, 1982 1234, 1987 1189]
 
-###### Art. 2 à 4
+### Art. 2 à 4
 
 …[^art_2-2]
 
 [^art_2-2]: Les mod. peuvent être consultées au RO 1990 802.
 
-###### Art. 5
+### Art. 5
 
 <sup>1</sup> Les dispositions sur la protection contre le congé en matière de baux à loyer et de baux à ferme portant sur des habitations ou des locaux commerciaux s’appliquent à tous les baux à loyer et à ferme pour lesquels le congé est donné après l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> Lorsqu’un bail à loyer ou à ferme a été résilié avant l’entrée en vigueur de la présente loi et que le congé ne produit effet qu’après cette date, les délais pour contester le congé et pour demander une prolongation du bail (art. 273) ne commencent à courir qu’au moment de l’entrée en vigueur de la présente loi.
 
-###### Art. 6
+### Art. 6
 
 <sup>1</sup> La présente loi est sujette au référendum facultatif.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-##### Dispositions finales et transitoires du titre dixième[^dispositions_finales_et_transitoires_du_-1]
+## Dispositions finales et transitoires du titre dixième[^dispositions_finales_et_transitoires_du_-1]
 
 [^dispositions_finales_et_transitoires_du_-1]: Introduites par le ch. II de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
 
-###### Modification <br>du CO
+### Modification <br>du CO
 
-###### Art. 1
+#### Art. 1
 
-…[^art_1-4]
+…[^art_1-5]
 
-[^art_1-4]: Les mod. peuvent être consultées au RO 1971 1461.
+[^art_1-5]: Les mod. peuvent être consultées au RO 1971 1461.
 
-###### Modification <br>du CC
+### Modification <br>du CC
 
-###### Art. 2
+#### Art. 2
 
 …[^art_2-3]
 
 [^art_2-3]: Les mod. peuvent être consultées au RO 1971 1461.
 
-###### Modification de la loi sur le contrat d’assurance
+### Modification de la loi sur le contrat d’assurance
 
-###### Art. 3
+#### Art. 3
 
 …[^art_3-3]
 
 [^art_3-3]: Les mod. peuvent être consultées au RO 1971 1461.
 
-###### Modification <br>de la loi sur l’agriculture
+### Modification <br>de la loi sur l’agriculture
 
-###### Art. 4
+#### Art. 4
 
 …[^art_4-1]
 
 [^art_4-1]: Les mod. peuvent être consultées au RO 1971 1461.
 
-###### Modification <br>de la loi <br>sur le travail
+### Modification <br>de la loi <br>sur le travail
 
-###### Art. 5
+#### Art. 5
 
 …[^art_5-1]
 
 [^art_5-1]: Les mod. peuvent être consultées au RO 1971 1461.
 
-###### Abrogation <br>de dispositions de droit fédéral
+### Abrogation <br>de dispositions de droit fédéral
 
-###### Art. 6
+#### Art. 6
 
 Sont abrogés dès l’entrée en vigueur de la présente loi:
 
@@ -16107,9 +16253,9 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 [^art_6-10]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RO 1979 1687 art. 75]
 [^art_6-11]: RS 822.11. L’art. 64 a actuellement une nouvelle teneur.
 
-###### Adaptation <br>des rapports juridiques nés sous l’empire <br>de l’ancien droit
+### Adaptation <br>des rapports juridiques nés sous l’empire <br>de l’ancien droit
 
-###### Art. 7
+#### Art. 7
 
 <sup>1</sup> Les contrats de travail (contrats individuels de travail, contrats-types de travail et conventions collectives de travail) existant au moment de l’entrée en vigueur de la présente loi doivent être adaptés à ses dispositions dans le délai d’une année; passé ce délai, la présente loi est applicable à tous les contrats de travail.
 
@@ -16118,19 +16264,19 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 [^art_7-1]: er janv. 1972
 [^art_7-2]: Nouvelle teneur selon le ch. I de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 1972; FF 1976 I 1273).
 
-###### Entrée <br>en vigueur
+### Entrée <br>en vigueur
 
-###### Art. 8
+#### Art. 8
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-##### Dispositions finales du chapitre IV du titre treizième[^dispositions_finales_du_chapitre_iv_du_t-1]
+## Dispositions finales du chapitre IV du titre treizième[^dispositions_finales_du_chapitre_iv_du_t-1]
 
 [^dispositions_finales_du_chapitre_iv_du_t-1]: Introduites par le ch. II de la LF du 4 fév. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 813; FF 1947 III 681).
 
-###### A. Régime <br>transitoire
+### A. Régime <br>transitoire
 
-###### Art. 1
+#### Art. 1
 
 <sup>1</sup> Les art. 418*d*, al. 1, 418*f*, al. 1, 418*k*, al. 2, 418*o*, 418*p*, 418*r* et 418*s* s’appliquent immédiatement aux contrats d’agence déjà conclus à l’entrée en vigueur de la nouvelle loi.
 
@@ -16138,21 +16284,21 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 <sup>3</sup> Sauf convention contraire, les dispositions du présent chapitre seront également applicables, après l’expiration du délai de deux ans, aux contrats déjà conclus à l’entrée en vigueur de la nouvelle loi par des personnes n’exerçant qu’accessoirement la profession d’agent.
 
-###### B. Privilège <br>dans la faillite
+### B. Privilège <br>dans la faillite
 
-###### Art. 2
+#### Art. 2
 
 …[^art_2-4]
 
 [^art_2-4]: Les mod. peuvent être consultées au RO 1949 I 813.
 
-###### C. Entrée <br>en vigueur
+### C. Entrée <br>en vigueur
 
-###### Art. 3
+#### Art. 3
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-##### Dispositions transitoires du titre vingtième[^dispositions_transitoires_du_titre_vingt-1]
+## Dispositions transitoires du titre vingtième[^dispositions_transitoires_du_titre_vingt-1]
 
 [^dispositions_transitoires_du_titre_vingt-1]: Introduites par le ch. II de la LF du 10 déc. 1941, en vigueur depuis le 1er juil. 1942 (RO 58 279 290 646; FF 1939 II 857).
 
@@ -16174,23 +16320,23 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 [^dispositions_transitoires_du_titre_vingt-2]: RS 631.0
 [^dispositions_transitoires_du_titre_vingt-3]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 
-##### Dispositions finales et transitoires des titres <br>vingt-quatrième à trente-troisième[^dispositions_finales_et_transitoires_des-1]
+## Dispositions finales et transitoires des titres <br>vingt-quatrième à trente-troisième[^dispositions_finales_et_transitoires_des-1]
 
 [^dispositions_finales_et_transitoires_des-1]: Introduites par la LF du 18 déc. 1936 (RO 53 185; FF 1928 I 233, 1932 I 217).
 
-###### A. Application du titre final
+### A. Application du titre final
 
-###### Art. 1
+#### Art. 1
 
-Les dispositions du titre final du code civil[^art_1-5] sont applicables aux matières régies par la présente loi.
+Les dispositions du titre final du code civil[^art_1-6] sont applicables aux matières régies par la présente loi.
 
-[^art_1-5]: RS 210
+[^art_1-6]: RS 210
 
-###### B. Adaptation des sociétés <br>de l’ancien droit au nouveau régime légal
+### B. Adaptation des sociétés <br>de l’ancien droit au nouveau régime légal
 
-###### I. En général
+#### I. En général
 
-###### Art. 2
+##### Art. 2
 
 <sup>1</sup> Les sociétés anonymes, les sociétés en commandite par actions et les sociétés coopératives inscrites sur le registre du commerce lors de l’entrée en vigueur de la présente loi, et qui ne seraient pas conformes aux règles de celle-ci, sont tenues d’adapter, dans un délai de cinq ans, leurs statuts aux exigences de la législation nouvelle.
 
@@ -16200,9 +16346,9 @@ Les dispositions du titre final du code civil[^art_1-5] sont applicables aux mat
 
 <sup>4</sup> Le Conseil fédéral peut, dans un cas déterminé, prolonger l’application de la loi ancienne aux sociétés coopératives d’assurance et de crédit. La demande doit lui en être faite avant l’expiration de trois ans à partir de l’entrée en vigueur de la loi.
 
-###### II. Fonds de bienfaisance
+#### II. Fonds de bienfaisance
 
-###### Art. 3
+##### Art. 3
 
 Si des sociétés anonymes, sociétés en commandite par actions et sociétés coopératives ont, avant l’entrée en vigueur de la présente loi, affecté des biens d’une façon reconnaissable à la création et au soutien d’oeuvres de bienfaisance[^art_3-4] au profit d’employés, d’ouvriers ou de sociétaires, elles sont tenues d’adapter ces fonds dans le délai de cinq ans aux dispositions des art. 673[^art_3-5] et 862[^art_3-6].
 
@@ -16210,27 +16356,27 @@ Si des sociétés anonymes, sociétés en commandite par actions et sociétés c
 [^art_3-5]: Cet article a actuellement une nouvelle teneur.
 [^art_3-6]: Cet article a actuellement une nouvelle teneur.
 
-###### Art. 4[^art_4-2]
+##### Art. 4[^art_4-2]
 
 [^art_4-2]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 
-###### C. Règles concernant le bilan
+### C. Règles concernant le bilan
 
-###### I. Dérogation <br>en cas de crise économique
+#### I. Dérogation <br>en cas de crise économique
 
-###### Art. 5
+##### Art. 5
 
 <sup>1</sup> Lorsque des difficultés économiques extraordinaires l’exigent, le Conseil fédéral peut prescrire que les personnes et sociétés tenues de dresser un bilan auront le droit de déroger aux règles prévues par le présent code en matière de bilan. La décision doit être publiée.
 
 <sup>2</sup> Lorsqu’une telle décision a été appliquée pour l’établissement d’un bilan, il en est fait mention dans ce dernier.
 
-###### Art. 6[^art_6-12]
+##### Art. 6[^art_6-12]
 
 [^art_6-12]: Sans objet.
 
-###### D. Responsabilité des membres d’une société <br>coopérative
+### D. Responsabilité des membres d’une société <br>coopérative
 
-###### Art. 7
+#### Art. 7
 
 <sup>1</sup> Les modifications que subit, de par la présente loi, la responsabilité des membres de sociétés coopératives ne peuvent porter atteinte aux droits des créanciers existant lors de l’entrée en vigueur de la législation nouvelle.
 
@@ -16240,25 +16386,25 @@ Si des sociétés anonymes, sociétés en commandite par actions et sociétés c
 
 [^art_7-3]: RO 27 321
 
-###### E. Raisons <br>de commerce
+### E. Raisons <br>de commerce
 
-###### Art. 8
+#### Art. 8
 
 <sup>1</sup> Les raisons de commerce existant lors de l’entrée en vigueur de la présente loi et qui ne seraient pas conformes à ses dispositions peuvent subsister sans changement pendant deux ans à compter de ce moment.
 
 <sup>2</sup> Toutefois, si elles subissent dans l’intervalle des modifications quelconques, elles doivent être mises en harmonie avec les règles de la législation nouvelle.
 
-###### F. Papiers- <br>valeurs
+### F. Papiers- <br>valeurs
 
-###### I. Titres <br>nominatifs
+#### I. Titres <br>nominatifs
 
-###### Art. 9
+##### Art. 9
 
 Les livrets de caisse d’épargne et de dépôt, les certificats d’épargne et de dépôt, créés comme titres nominatifs avant l’entrée en vigueur de la législation nouvelle, sont régis par les dispositions de l’art. 977 relatives à l’annulation de titres même si le débiteur ne s’est pas expressément réservé, dans le titre, la faculté de payer sans que ce dernier lui soit présenté ou soit annulé.
 
-###### II. Actions
+#### II. Actions
 
-###### 1. Valeur <br>nominale
+##### 1. Valeur <br>nominale
 
 ###### Art. 10
 
@@ -16267,7 +16413,7 @@ Les actions émises avant l’entrée en vigueur de la présente loi peuvent:
 - 1. conserver une valeur nominale inférieure à 100 francs;
 - 2. être réduites dans les trois ans dès l’entrée en vigueur de la présente loi, à une valeur nominale inférieure à 100 francs en cas de réduction du capital social.
 
-###### 2. Actions <br>au porteur <br>non entièrement <br>libérées
+##### 2. Actions <br>au porteur <br>non entièrement <br>libérées
 
 ###### Art. 11
 
@@ -16275,64 +16421,64 @@ Les actions émises avant l’entrée en vigueur de la présente loi peuvent:
 
 <sup>2</sup> Les droits et obligations des souscripteurs et acquéreurs de ces titres sont régis par le droit jusqu’ici en vigueur.
 
-###### III. Lettres <br>de change <br>et chèques
+#### III. Lettres <br>de change <br>et chèques
 
-###### Art. 12
+##### Art. 12
 
 Les lettres de change et les chèques créés avant l’entrée en vigueur de la présente loi sont soumis, pour tous leurs effets, au droit ancien.
 
-###### G. Communauté des créanciers
+### G. Communauté des créanciers
 
-###### Art. 13
+#### Art. 13
 
 Les dispositions de l’ordonnance du 20 février 1918[^art_13-2] sur la communauté des créanciers dans les emprunts par obligations, de même que les arrêtés complémentaires du Conseil fédéral[^art_13-3], demeurent applicables aux cas qui ont été réglés sous leur empire.
 
 [^art_13-2]: [RO 34 231, 35 301, 36 637 913]
 [^art_13-3]: [RO 51 684, 53 454, 57 1549, 58 936, 62 1072, 63 1343]
 
-###### H. …
+### H. …
 
-###### Art. 14[^art_14-3]
+#### Art. 14[^art_14-3]
 
 [^art_14-3]: Abrogé par le ch. I let. c de l’annexe à la LF du 18 déc. 1987 sur le droit international privé, avec effet au 1er janv. 1989 (RO 1988 1776; FF 1983 I 255).
 
-###### J. Modification de la loi sur la poursuite pour dettes et la faillite
+### J. Modification de la loi sur la poursuite pour dettes et la faillite
 
-###### Art. 15
+#### Art. 15
 
 …[^art_15-1]
 
 [^art_15-1]: Les mod. peuvent être consultées au RO 53 185.
 
-###### K. Rapport avec <br>la loi sur les banques
+### K. Rapport avec <br>la loi sur les banques
 
-###### I. Réserve <br>générale
+#### I. Réserve <br>générale
 
-###### Art. 16
+##### Art. 16
 
 Demeurent réservées les prescriptions de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^art_16-1].
 
 [^art_16-1]: RS 952.0
 
-###### II. Modification de certaines prescriptions
+#### II. Modification de certaines prescriptions
 
-###### Art. 17
+##### Art. 17
 
 …[^art_17-1]
 
 [^art_17-1]: Les mod. peuvent être consultées au RO 53 185.
 
-###### L. Abrogation du droit civil fédéral
+### L. Abrogation du droit civil fédéral
 
-###### Art. 18
+#### Art. 18
 
 Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes les dispositions contraires du droit civil fédéral, en particulier la troisième partie du code fédéral des obligations, du 14 juin 1881[^art_18-1], intitulée: «Des sociétés commerciales, des papiers-valeurs et des raisons de commerce» (art. 552 à 715, 720 à 880).
 
 [^art_18-1]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1. RS 2 3 tit. fin. art. 60 al. 2]
 
-###### M. Entrée en <br>vigueur de la présente loi
+### M. Entrée en <br>vigueur de la présente loi
 
-###### Art. 19
+#### Art. 19
 
 <sup>1</sup> La présente loi entre en vigueur le 1er juillet 1937.
 
@@ -16342,23 +16488,23 @@ Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes
 
 [^art_19-1]: Ce chapitre a été mis en vigueur selon le texte du 1er avril 1949 (RO 53 185).
 
-##### Dispositions finales du titre vingt-sixième[^dispositions_finales_du_titre_vingt_sixi-1]
+## Dispositions finales du titre vingt-sixième[^dispositions_finales_du_titre_vingt_sixi-1]
 
 [^dispositions_finales_du_titre_vingt_sixi-1]: Introduites par le ch. III de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
-###### A. Titre final <br>du code civil
+### A. Titre final <br>du code civil
 
-###### Art. 1
+#### Art. 1
 
-Le titre final du code civil[^art_1-6] est applicable à la présente loi.
+Le titre final du code civil[^art_1-7] est applicable à la présente loi.
 
-[^art_1-6]: RS 210
+[^art_1-7]: RS 210
 
-###### B. Adaptation <br>au nouveau régime légal
+### B. Adaptation <br>au nouveau régime légal
 
-###### I. En général
+#### I. En général
 
-###### Art. 2
+##### Art. 2
 
 <sup>1</sup> Les sociétés anonymes et les sociétés en commandite par actions inscrites au registre du commerce lors de l’entrée en vigueur de la présente loi et qui ne seraient pas conformes aux règles de celle-ci sont tenues d’adapter leurs statuts aux exigences de la législation nouvelle dans un délai de cinq ans.
 
@@ -16366,9 +16512,9 @@ Le titre final du code civil[^art_1-6] est applicable à la présente loi.
 
 <sup>3</sup> Les autres dispositions statutaires incompatibles avec le nouveau régime légal restent en vigueur jusqu’à leur adaptation, mais au plus pendant cinq ans.
 
-###### II. Dispositions particulières
+#### II. Dispositions particulières
 
-###### 1. Bons de <br>participation et de jouissance
+##### 1. Bons de <br>participation et de jouissance
 
 ###### Art. 3
 
@@ -16378,13 +16524,13 @@ Le titre final du code civil[^art_1-6] est applicable à la présente loi.
 
 <sup>3</sup> Les titres autres que ceux qui sont mentionnés au al. 1 sont soumis aux nouvelles dispositions sur les bons de jouissance, même s’ils sont qualifiés de bons de participation. Ils doivent être qualifiés conformément au nouveau droit dans un délai de cinq ans et ne peuvent plus avoir de valeur nominale. Les statuts doivent être modifiés en conséquence. La conversion en bons de participation est réservée.
 
-###### 2. Refus des <br>propriétaires d’actions <br>nominatives
+##### 2. Refus des <br>propriétaires d’actions <br>nominatives
 
 ###### Art. 4
 
 En complément à l’art. 685d, al. 1, la société peut, en vertu d’une disposition statutaire, refuser l’acquéreur d’actions nominatives cotées en bourse, pour autant et aussi longtemps que leur acceptation pourrait empêcher la société de produire la preuve exigée par la législation fédérale relative à la composition du cercle des actionnaires.
 
-###### 3. Actions <br>à droit de vote privilégié
+##### 3. Actions <br>à droit de vote privilégié
 
 ###### Art. 5
 
@@ -16392,35 +16538,35 @@ Les sociétés qui, en application de l’art. 10 des dispositions finales et tr
 
 [^art_5-2]: Ci-devant.
 
-###### 4. Majorités qualifiées
+##### 4. Majorités qualifiées
 
 ###### Art. 6
 
 Si une société, en reproduisant simplement des dispositions de l’ancien droit, a repris dans ses statuts, pour certaines décisions, les dispositions relatives à des majorités qualifiées, elle peut dans l’année qui suit l’entrée en vigueur de cette loi décider de s’adapter au nouveau droit à la majorité absolue des voix représentées a l’assemblée générale.
 
-###### C. Modification de lois fédérales
+### C. Modification de lois fédérales
 
-###### Art. 7
+#### Art. 7
 
 …[^art_7-4]
 
 [^art_7-4]: Les mod. peuvent être consultées au RO 1992 733.
 
-###### D. Référendum
+### D. Référendum
 
-###### Art. 8
+#### Art. 8
 
 La présente loi est sujette au référendum facultatif.
 
-###### E. Entrée <br>en vigueur
+### E. Entrée <br>en vigueur
 
-###### Art. 9
+#### Art. 9
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-##### Dispositions finales du chapitre II du titre <br>trente-quatrième[^dispositions_finales_du_chapitre_ii_du_t-1]
+## Dispositions finales du chapitre II du titre <br>trente-quatrième[^dispositions_finales_du_chapitre_ii_du_t-1]
 
-[^dispositions_finales_du_chapitre_ii_du_t-1]: Introduites par le ch. II de la LF du 1er avril 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820; FF 1947 III 905).
+[^dispositions_finales_du_chapitre_ii_du_t-1]: Introduites par le ch. II de la LF du 1er avr. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820; FF 1947 III 905).
 
 - 1. et 2.[^dispositions_finales_du_chapitre_ii_du_t-2]
 - 3. Les décisions de la communauté votées sous le régime de l’ancien droit demeurent valables sous celui du nouveau droit.
