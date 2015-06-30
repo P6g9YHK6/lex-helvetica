@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20140701/de"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20150701/de"
+version_date: "2015-07-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Juli 2014)
+vom 30. März 1911 (Stand am 1. Juli 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -8367,18 +8367,19 @@ Zu ihrer Verbindlichkeit bedürfen der Aufnahme in die Statuten Bestimmungen üb
 - 4. die Begrenzung der Dauer der Gesellschaft;
 - 5. Konventionalstrafen bei nicht rechtzeitiger Leistung der Einlage;
 - 6. die genehmigte und die bedingte Kapitalerhöhung;
-- 7. die Zulassung der Umwandlung von Namenaktien in Inhaberaktien und umgekehrt;
+- 7. [^art_627-2] …
 - 8. die Beschränkung der Übertragbarkeit von Namenaktien;
 - 9. die Vorrechte einzelner Kategorien von Aktien, über Partizipationsscheine, Genussscheine und über die Gewährung besonderer Vorteile;
 - 10. die Beschränkung des Stimmrechts und des Rechts der Aktionäre, sich vertreten zu lassen;
 - 11. die im Gesetz nicht vorgesehenen Fälle, in denen die Generalversammlung nur mit qualifizierter Mehrheit Beschluss fassen kann;
 - 12. die Ermächtigung zur Übertragung der Geschäftsführung auf einzelne Mitglieder des Verwaltungsrates oder Dritte;
 - 13. die Organisation und die Aufgaben der Revisionsstelle, sofern dabei über die gesetzlichen Vorschriften hinausgegangen wird;
-- 14. [^art_627-2] die Möglichkeit, in bestimmter Form ausgegebene Aktien in eine andere Form umzuwandeln, sowie eine Verteilung der dabei entstehenden Kosten, soweit sie von der Regelung des Bucheffektengesetzes vom 3. Oktober 2008[^art_627-3] abweicht.
+- 14. [^art_627-3] die Möglichkeit, in bestimmter Form ausgegebene Aktien in eine andere Form umzuwandeln, sowie eine Verteilung der dabei entstehenden Kosten, soweit sie von der Regelung des Bucheffektengesetzes vom 3. Oktober 2008[^art_627-4] abweicht.
 
 [^art_627-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-[^art_627-2]: Eingefügt durch Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^art_627-3]: SR 957.1
+[^art_627-2]: Aufgehoben durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, mit Wirkung seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
+[^art_627-3]: Eingefügt durch Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^art_627-4]: SR 957.1
 
 ###### 2. Im besonderen Sacheinlagen, Sachübernahmen, besondere Vorteile
 
@@ -9488,7 +9489,7 @@ Lehnt die Gesellschaft das Gesuch des Erwerbers um Anerkennung innert 20 Tagen n
 
 ###### Art. 686[^art_686-1]
 
-<sup>1</sup> Die Gesellschaft führt über die Namenaktien ein Aktienbuch, in welches die Eigentümer und Nutzniesser mit Namen und Adresse eingetragen werden.
+<sup>1</sup> Die Gesellschaft führt über die Namenaktien ein Aktienbuch, in welches die Eigentümer und Nutzniesser mit Namen und Adresse eingetragen werden. Sie muss es so führen, dass in der Schweiz jederzeit darauf zugegriffen werden kann.[^art_686-2]
 
 <sup>2</sup> Die Eintragung in das Aktienbuch setzt einen Ausweis über den Erwerb der Aktie zu Eigentum oder die Begründung einer Nutzniessung voraus.
 
@@ -9496,7 +9497,11 @@ Lehnt die Gesellschaft das Gesuch des Erwerbers um Anerkennung innert 20 Tagen n
 
 <sup>4</sup> Im Verhältnis zur Gesellschaft gilt als Aktionär oder als Nutzniesser, wer im Aktienbuch eingetragen ist.
 
+<sup>5</sup> Die Belege, die einer Eintragung zugrunde liegen, müssen während zehn Jahren nach der Streichung des Eigentümers oder Nutzniessers aus dem Aktienbuch aufbewahrt werden.[^art_686-3]
+
 [^art_686-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
+[^art_686-2]: Zweiter Satz eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
+[^art_686-3]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
 
 ###### b. Streichung
 
@@ -9768,13 +9773,90 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 [^art_697g-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
-#### Dritter Abschnitt: Organisation der Aktiengesellschaft
-
-##### A. Die Generalversammlung
-
 ###### Art. 697*h*[^art_697h-1]
 
 [^art_697h-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745). Aufgehoben durch Ziff. I 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), mit Wirkung seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+
+##### K. Meldepflicht des Aktionärs
+
+###### I. Meldung des Erwerbs von Inhaberaktien
+
+###### Art. 697*i*[^art_697i-1]
+
+<sup>1</sup> Wer Inhaberaktien einer Gesellschaft erwirbt, deren Aktien nicht an einer Börse kotiert sind, muss den Erwerb, seinen Vor- und seinen Nachnamen oder seine Firma sowie seine Adresse innert Monatsfrist der Gesellschaft melden.
+
+<sup>2</sup> Der Aktionär hat den Besitz der Inhaberaktie nachzuweisen und sich wie folgt zu identifizieren:
+
+- a. als natürliche Person: durch einen amtlichen Ausweis mit Fotografie, namentlich durch den Pass, die Identitätskarte oder den Führerausweis, im Original oder in Kopie;
+- b. als schweizerische juristische Person: durch einen Handelsregisterauszug;
+- c. als ausländische juristische Person: durch einen aktuellen beglaubigten Auszug aus dem ausländischen Handelsregister oder durch eine gleichwertige Urkunde.
+
+<sup>3</sup> Der Aktionär muss der Gesellschaft jede Änderung seines Vor- oder seines Nachnamens oder seiner Firma sowie seiner Adresse melden.
+
+<sup>4</sup> Die Meldepflicht besteht nicht, wenn die Inhaberaktien nach dem Bucheffektengesetz vom 3. Oktober 2008[^art_697i-2] als Bucheffekten ausgestaltet sind. Die Gesellschaft bezeichnet die Verwahrungsstelle, bei der die Inhaberaktien hinterlegt oder ins Hauptregister eingetragen werden; die Verwahrungsstelle muss in der Schweiz sein.
+
+[^art_697i-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
+[^art_697i-2]: SR 957.1
+
+###### II. Meldung der <br>an Aktien wirtschaftlich berechtigten Person
+
+###### Art. 697*j*[^art_697j-1]
+
+<sup>1</sup> Wer allein oder in gemeinsamer Absprache mit Dritten Aktien einer Gesellschaft, deren Aktien nicht an einer Börse kotiert sind, erwirbt und dadurch den Grenzwert von 25 Prozent des Aktienkapitals oder der Stimmen erreicht oder überschreitet, muss der Gesellschaft innert Monatsfrist den Vor- und den Nachnamen und die Adresse der natürlichen Person melden, für die er letztendlich handelt (wirtschaftlich berechtigte Person).
+
+<sup>2</sup> Der Aktionär muss der Gesellschaft jede Änderung des Vor- oder des Nachnamens oder der Adresse der wirtschaftlich berechtigten Person melden.
+
+<sup>3</sup> Die Meldepflicht besteht nicht, wenn die Aktien nach dem Bucheffektengesetz vom 3. Oktober 2008[^art_697j-2] als Bucheffekten ausgestaltet sind. Die Gesellschaft bezeichnet die Verwahrungsstelle, bei der die Aktien hinterlegt oder ins Hauptregister eingetragen werden; die Verwahrungsstelle muss in der Schweiz sein.
+
+[^art_697j-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
+[^art_697j-2]: SR 957.1
+
+###### III. Meldung an einen Finanzintermediär und Auskunftspflicht des Finanzintermediärs
+
+###### Art. 697*k*[^art_697k-1]
+
+<sup>1</sup> Die Generalversammlung kann vorsehen, dass die Meldungen nach den Artikeln 697*i* und 697*j*, die Inhaberaktien betreffen, nicht der Gesellschaft zu erstatten sind, sondern einem Finanzintermediär im Sinne des Geldwäschereigesetzes vom 10. Oktober 1997[^art_697k-2].
+
+<sup>2</sup> Der Verwaltungsrat bezeichnet den Finanzintermediär und macht den Aktionären bekannt, wen er bezeichnet hat.
+
+<sup>3</sup> Der Finanzintermediär hat der Gesellschaft jederzeit darüber Auskunft zu geben, für welche Inhaberaktien die vorgeschriebenen Meldungen erstattet und der Besitz nachgewiesen wurden.
+
+[^art_697k-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
+[^art_697k-2]: SR 955.0
+
+###### IV. Verzeichnis
+
+###### Art. 697*l*[^art_697l-1]
+
+<sup>1</sup> Die Gesellschaft führt ein Verzeichnis über die Inhaberaktionäre sowie über die der Gesellschaft gemeldeten wirtschaftlich berechtigten Personen.
+
+<sup>2</sup> Dieses Verzeichnis enthält den Vor- und den Nachnamen oder die Firma sowie die Adresse der Inhaberaktionäre und der wirtschaftlich berechtigten Personen. Es enthält die Staatsangehörigkeit und das Geburtsdatum der Inhaberaktionäre.
+
+<sup>3</sup> Die Belege, die einer Meldung nach den Artikeln 697*i* und 697*j* zugrunde liegen, müssen während zehn Jahren nach der Streichung der Person aus dem Verzeichnis aufbewahrt werden.
+
+<sup>4</sup> Hat die Gesellschaft nach Artikel 697*k* einen Finanzintermediär bezeichnet, so ist dieser für die Führung des Verzeichnisses und die Aufbewahrung der Belege zuständig.
+
+<sup>5</sup> Das Verzeichnis muss so geführt werden, dass in der Schweiz jederzeit darauf zugegriffen werden kann.
+
+[^art_697l-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
+
+###### V. Nicht-einhaltung der Meldepflichten
+
+###### Art. 697*m*[^art_697m-1]
+
+<sup>1</sup> Solange der Aktionär seinen Meldepflichten nicht nachgekommen ist, ruhen die Mitgliedschaftsrechte, die mit den Aktien verbunden sind, deren Erwerb gemeldet werden muss.
+
+<sup>2</sup> Die Vermögensrechte, die mit solchen Aktien verbunden sind, kann der Aktionär erst geltend machen, wenn er seinen Meldepflichten nachgekommen ist.
+
+<sup>3</sup> Kommt der Aktionär seinen Meldepflichten nicht innert eines Monats nach dem Erwerb der Aktien nach, so sind die Vermögensrechte verwirkt. Holt er die Meldung zu einem späteren Zeitpunkt nach, so kann er die ab diesem Zeitpunkt entstehenden Vermögensrechte geltend machen.
+
+<sup>4</sup> Der Verwaltungsrat stellt sicher, dass keine Aktionäre unter Verletzung der Meldepflichten ihre Rechte ausüben.
+
+[^art_697m-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
+
+#### Dritter Abschnitt: Organisation der Aktiengesellschaft
+
+##### A. Die Generalversammlung
 
 ###### I. Befugnisse
 
@@ -9890,6 +9972,14 @@ Die Generalversammlung fasst ihre Beschlüsse und vollzieht ihre Wahlen, soweit 
 [^art_704-2]: Fassung gemäss Anhang Ziff. 1 des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
 [^art_704-3]: SR 952.0
 [^art_704-4]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+
+###### 3. Umwandlung von Inhaber- <br>in Namenaktien
+
+###### Art. 704*a*[^art_704a-1]
+
+Der Beschluss der Generalversammlung über die Umwandlung von Inhaberaktien in Namenaktien kann mit der Mehrheit der abgegebenen Stimmen gefasst werden. Die Statuten dürfen die Umwandlung nicht erschweren.
+
+[^art_704a-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
 
 ###### VI. Abberufung des Verwaltungsrates und der Revisionsstelle
 
@@ -10116,10 +10206,10 @@ Jedes Mitglied des Verwaltungsrates kann unter Angabe der Gründe vom Präsident
 
 <sup>3</sup> Mindestens ein Mitglied des Verwaltungsrates muss zur Vertretung befugt sein.
 
-<sup>4</sup> Die Gesellschaft muss durch eine Person vertreten werden können, die Wohnsitz in der Schweiz hat. Dieses Erfordernis kann durch ein Mitglied des Verwaltungsrates oder einen Direktor erfüllt werden.[^art_718-2]
+<sup>4</sup> Die Gesellschaft muss durch eine Person vertreten werden können, die Wohnsitz in der Schweiz hat. Diese Person muss Mitglied des Verwaltungsrates oder Direktor sein. Sie muss Zugang zum Aktienbuch sowie zum Verzeichnis nach Artikel 697*l* haben, soweit dieses Verzeichnis nicht von einem Finanzintermediär geführt wird.[^art_718-2]
 
 [^art_718-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-[^art_718-2]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^art_718-2]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht) (AS 2007 4791; BBl 2002 3148, 2004 3969). Fassung gemäss Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
 
 ###### 2. Umfang und Beschränkung
 
@@ -10639,11 +10729,15 @@ Die aufgelöste Gesellschaft tritt in Liquidation, unter Vorbehalt der Fälle de
 
 Nach Beendigung der Liquidation ist das Erlöschen der Firma von den Liquidatoren beim Handelsregisteramt anzumelden.
 
-###### V. Aufbewahrung der <br>Geschäftsbücher
+###### V. Aufbewahrung von Aktienbuch, Geschäftsbüchern und Verzeichnis
 
-###### Art. 747
+###### Art. 747[^art_747-1]
 
-Die Geschäftsbücher der aufgelösten Gesellschaft sind während zehn Jahren an einem sicheren Ort aufzubewahren, der von den Liquidatoren, und wenn sie sich nicht einigen, vom Handelsregisteramt zu bezeichnen ist.
+<sup>1</sup> Das Aktienbuch, die Geschäftsbücher und das Verzeichnis nach Artikel 697*l* sowie die diesem zugrunde liegenden Belege müssen während zehn Jahren nach der Löschung der Gesellschaft an einem sicheren Ort aufbewahrt werden. Dieser Ort wird von den Liquidatoren bezeichnet oder, wenn sie sich nicht einigen können, vom Handelsregisteramt.
+
+<sup>2</sup> Das Aktienbuch sowie das Verzeichnis sind so aufzubewahren, dass in der Schweiz jederzeit darauf zugegriffen werden kann.
+
+[^art_747-1]: Fassung gemäss Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
 
 ##### C. Auflösung ohne Liquidation
 
@@ -11194,7 +11288,7 @@ Jeder Beschluss der Gesellschafterversammlung über eine Änderung der Statuten 
 
 ###### Art. 790
 
-<sup>1</sup> Die Gesellschaft führt über die Stammanteile ein Anteilbuch.
+<sup>1</sup> Die Gesellschaft führt über die Stammanteile ein Anteilbuch. Sie muss es so führen, dass in der Schweiz jederzeit darauf zugegriffen werden kann.[^art_790-1]
 
 <sup>2</sup> In das Anteilbuch sind einzutragen:
 
@@ -11206,6 +11300,23 @@ Jeder Beschluss der Gesellschafterversammlung über eine Änderung der Statuten 
 <sup>3</sup> Gesellschafter, die nicht zur Ausübung des Stimmrechts und der damit zusammenhängenden Rechte befugt sind, müssen als Gesellschafter ohne Stimmrecht bezeichnet werden.
 
 <sup>4</sup> Den Gesellschaftern steht das Recht zu, in das Anteilbuch Einsicht zu nehmen.
+
+<sup>5</sup> Die Belege, die einer Eintragung zugrunde liegen, müssen während zehn Jahren nach der Streichung der eingetragenen Person aus dem Anteilbuch aufbewahrt werden.[^art_790-2]
+
+[^art_790-1]: Zweiter Satz eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
+[^art_790-2]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
+
+###### IIIbis. Meldung <br>der an Stammanteilen wirtschaftlich berechtigten Person
+
+###### Art. 790*a*[^art_790a-1]
+
+<sup>1</sup> Wer allein oder in gemeinsamer Absprache mit Dritten Stammanteile erwirbt und dadurch den Grenzwert von 25 Prozent des Stammkapitals oder der Stimmen erreicht oder überschreitet, muss der Gesellschaft innert Monatsfrist den Vor- und den Nachnamen und die Adresse der natürlichen Person melden, für die er letztendlich handelt (wirtschaftlich berechtigte Person).
+
+<sup>2</sup> Der Gesellschafter muss der Gesellschaft jede Änderung des Vor- oder des Nachnamens oder der Adresse der wirtschaftlich berechtigten Person melden.
+
+<sup>3</sup> Die Bestimmungen des Aktienrechts betreffend das Verzeichnis über die wirtschaftlich berechtigten Personen (Art. 697*l*) und die Folgen der Nichteinhaltung der Meldepflichten (Art. 697*m*) sind sinngemäss anwendbar.
+
+[^art_790a-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
 
 ###### IV. Eintragung ins Handelsregister
 
@@ -11600,13 +11711,15 @@ Die Geschäftsführer sowie Dritte, die mit der Geschäftsführung befasst sind,
 
 <sup>2</sup> Die Statuten können die Vertretung abweichend regeln, jedoch muss mindestens ein Geschäftsführer zur Vertretung befugt sein. Für Einzelheiten können die Statuten auf ein Reglement verweisen.
 
-<sup>3</sup> Die Gesellschaft muss durch eine Person vertreten werden können, die Wohnsitz in der Schweiz hat. Dieses Erfordernis kann durch einen Geschäftsführer oder einen Direktor erfüllt werden.
+<sup>3</sup> Die Gesellschaft muss durch eine Person vertreten werden können, die Wohnsitz in der Schweiz hat. Diese Person muss Geschäftsführer oder Direktor sein. Sie muss Zugang zum Anteilbuch sowie zum Verzeichnis über die wirtschaftlich berechtigten Personen nach Artikel 697*l* haben.[^art_814-1]
 
 <sup>4</sup> Für den Umfang und die Beschränkung der Vertretungsbefugnis sowie für Verträge zwischen der Gesellschaft und der Person, die sie vertritt, sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 
 <sup>5</sup> Die zur Vertretung der Gesellschaft befugten Personen haben in der Weise zu zeichnen, dass sie der Firma der Gesellschaft ihre Unterschrift beifügen.
 
 <sup>6</sup> Sie müssen ins Handelsregister eingetragen werden. Sie haben ihre Unterschrift beim Handelsregisteramt zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
+
+[^art_814-1]: Fassung gemäss Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
 
 ###### VII. Abberufung von Geschäftsführern; Entziehung der Vertretungsbefugnis
 
@@ -11856,13 +11969,15 @@ Zweigniederlassungen sind ins Handelsregister des Ortes einzutragen, an dem sie 
 
 [^art_836-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 
-###### 3. Verzeichnis der Genossenschafter
+###### 3. Genossenschafter-verzeichnis
 
 ###### Art. 837[^art_837-1]
 
-Genossenschaften, deren Statuten eine persönliche Haftung oder Nachschusspflicht vorsehen, müssen dem Handelsregisteramt ein Verzeichnis der Genossenschafter einreichen. Dieses wird nicht ins Handelsregister eingetragen, steht jedoch zur Einsicht offen.
+<sup>1</sup> Die Genossenschaft führt ein Verzeichnis, in dem der Vor- und der Nachname oder die Firma der Genossenschafter sowie die Adresse eingetragen werden. Sie muss das Verzeichnis so führen, dass in der Schweiz jederzeit darauf zugegriffen werden kann.
 
-[^art_837-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+<sup>2</sup> Die Belege, die einer Eintragung zugrunde liegen, müssen während zehn Jahren nach der Streichung des Genossenschafters aus dem Verzeichnis aufbewahrt werden.
+
+[^art_837-1]: Fassung gemäss Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
 
 ###### V. Erwerb der Persönlichkeit
 
@@ -12470,9 +12585,10 @@ Die Statuten können einen Teil der Pflichten und Befugnisse der Verwaltung eine
 
 <sup>1</sup> Die Statuten können die Generalversammlung oder die Verwaltung ermächtigen, die Geschäftsführung oder einzelne Zweige derselben und die Vertretung an eine oder mehrere Personen, Geschäftsführer oder Direktoren zu übertragen, die nicht Mitglieder der Genossenschaft zu sein brauchen.
 
-<sup>2</sup> Die Genossenschaft muss durch eine Person vertreten werden können, die Wohnsitz in der Schweiz hat. Dieses Erfordernis kann durch ein Mitglied der Verwaltung, einen Geschäftsführer oder einen Direktor erfüllt werden.
+<sup>2</sup> Die Genossenschaft muss durch eine Person vertreten werden können, die Wohnsitz in der Schweiz hat. Diese Person muss Mitglied der Verwaltung, Geschäftsführer oder Direktor sein. Diese Person muss Zugang zum Verzeichnis nach Artikel 837 haben.[^art_898-2]
 
 [^art_898-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^art_898-2]: Fassung gemäss Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
 
 ###### 2. Umfang und Beschränkung
 
@@ -15989,15 +16105,45 @@ Die Bestimmung dieser Änderung gilt vom ersten Geschäftsjahr an, das mit dem I
 
 <sup>4</sup> Bei erstmaliger Anwendung der Vorschriften zur Rechnungslegung kann auf die Nennung der Zahlen der Vorjahre verzichtet werden. Bei der zweiten Anwendung müssen nur die Zahlen des Vorjahres angegeben werden. Werden Zahlen der vorgängigen Geschäftsjahre genannt, so kann auf die Stetigkeit der Darstellung und die Gliederung verzichtet werden. Im Anhang ist auf diesen Umstand hinzuweisen.
 
+## Übergangsbestimmungen der Änderung <br>vom 12. Dezember 2014[^übergangsbestimmungen_der_änderung_vom_1-2]
+
+[^übergangsbestimmungen_der_änderung_vom_1-2]: AS 2015 1389; BBl 2014 605
+
+### A. Allgemeine Regel
+
+#### Art. 1
+
+<sup>1</sup> Die Artikel 1–4 des Schlusstitels des Zivilgesetzbuches[^art_1-3] gelten für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
+
+<sup>2</sup> Die Bestimmungen der Änderung vom 12. Dezember 2014 werden mit ihrem Inkrafttreten auf bestehende Gesellschaften anwendbar.
+
+[^art_1-3]: SR 210
+
+### B. Anpassung <br>von Statuten und Reglementen
+
+#### Art. 2
+
+<sup>1</sup> Gesellschaften, die im Zeitpunkt des Inkrafttretens der Änderung vom 12. Dezember 2014 im Handelsregister eingetragen sind, jedoch den neuen Vorschriften nicht entsprechen, müssen innerhalb von zwei Jahren ihre Statuten und Reglemente den neuen Bestimmungen anpassen.
+
+<sup>2</sup> Bestimmungen der Statuten und Reglemente, die mit dem neuen Recht nicht vereinbar sind, bleiben bis zur Anpassung, längstens aber noch zwei Jahre in Kraft.
+
+### C. Meldepflichten
+
+#### Art. 3
+
+<sup>1</sup> Personen, die beim Inkrafttreten der Änderung vom 12. Dezember 2014 bereits Inhaberaktien halten, müssen den Meldepflichten nachkommen, die nach den Artikeln 697*i* und 697*j* beim Aktienerwerb gelten.
+
+<sup>2</sup> Die Frist für die Verwirkung der Vermögensrechte (Art. 697*m* Abs. 3) läuft in diesem Fall sechs Monate nach Inkrafttreten der Änderung vom 12. Dezember 2014 ab.
+
 ## Schlussbestimmungen zum VIII. Titel <br>und zum VIIIbis. Titel[^schlussbestimmungen_zum_viii_titel_und_z-1]
 
 [^schlussbestimmungen_zum_viii_titel_und_z-1]: Eingefügt durch Ziff. II des BG vom 15. Dez. 1989, in Kraft seit 1. Juli 1990 (AS 1990 802; BBl 1985 I 1389).
 
 ### Art. 1
 
-Der Bundesbeschluss vom 30. Juni 1972[^art_1-3] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
+Der Bundesbeschluss vom 30. Juni 1972[^art_1-4] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
 
-[^art_1-3]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
+[^art_1-4]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
 
 ### Art. 2–4
 
@@ -16025,9 +16171,9 @@ Der Bundesbeschluss vom 30. Juni 1972[^art_1-3] über Massnahmen gegen Missbräu
 
 #### Art. 1
 
-…[^art_1-4]
+…[^art_1-5]
 
-[^art_1-4]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
+[^art_1-5]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
 
 ### Änderung <br>des ZGB
 
@@ -16168,9 +16314,9 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 #### Art. 1
 
-Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-5] finden auch Anwendung auf dieses Gesetz.
+Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-6] finden auch Anwendung auf dieses Gesetz.
 
-[^art_1-5]: SR 210
+[^art_1-6]: SR 210
 
 ### B. Anpassung <br>alter Gesellschaften an das neue Recht
 
@@ -16337,9 +16483,9 @@ Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zi
 
 #### Art. 1
 
-Der Schlusstitel des Zivilgesetzbuches[^art_1-6] gilt für dieses Gesetz.
+Der Schlusstitel des Zivilgesetzbuches[^art_1-7] gilt für dieses Gesetz.
 
-[^art_1-6]: SR 210
+[^art_1-7]: SR 210
 
 ### B. Anpassung an das neue Recht
 
@@ -16411,8 +16557,8 @@ Der Bundesrat bestimmt das Inkrafttreten.
 
 [^schlussbestimmungen_zum_zweiten_abschnit-1]: Eingefügt durch Ziff. II des BG vom 1. April 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 791; BBl 1947 III 869).
 
-- 1. …[^schlussbestimmungen_zum_zweiten_abschnit-2]
-- 2. …[^schlussbestimmungen_zum_zweiten_abschnit-3]
+- 1. [^schlussbestimmungen_zum_zweiten_abschnit-2] …
+- 2. [^schlussbestimmungen_zum_zweiten_abschnit-3] …
 - 3. Die unter dem bisherigen Recht gefassten Gemeinschaftsbeschlüsse behalten ihre Gültigkeit unter dem neuen Recht.
 - Für Beschlüsse, die nach Inkrafttreten dieses Gesetzes gefasst werden, sind die Vorschriften des neuen Rechts massgebend.
 - Sind indessen einem Schuldner schon unter dem bisherigen Recht durch Gläubigergemeinschaftsbeschlüsse Erleichterungen gewährt worden, die den in Artikel 1170 vorgesehenen gleich oder entsprechend sind, so müssen sie bei der Anwendung dieser Vorschrift angemessen berücksichtigt werden.
