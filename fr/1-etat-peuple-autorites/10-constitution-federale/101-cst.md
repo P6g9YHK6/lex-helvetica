@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20150614/fr"
-version_date: "2015-06-14"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20160101/fr"
+version_date: "2016-01-01"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (Etat le 14 juin 2015))
+du 18 avril 1999 (Etat le 1er janvier 2016)
 
 ## Préambule
 
@@ -361,7 +361,7 @@ Toute personne a droit à ce que sa cause soit jugée par une autorité judiciai
 
 Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leurs compétences.
 
-##### Art. 43*a*[^art_43aprincipes-1] Principes applicables lors de l’attribution et <br>de l’accomplissement des tâches étatiques
+##### Art. 43*a*[^art_43aprincipes-1] Principes applicables lors de l’attribution et de l’accomplissement des tâches étatiques
 
 <sup>1</sup> La Confédération n’assume que les tâches qui excèdent les possibilités des cantons ou qui nécessitent une réglementation uniforme par la Confédération.
 
@@ -428,7 +428,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 [^art_48conventions-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 [^art_48conventions-2]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
-##### Art. 48*a*[^art_48ad-1] Déclaration de force obligatoire générale et <br>obligation d’adhérer à des conventions
+##### Art. 48*a*[^art_48ad-1] Déclaration de force obligatoire générale et obligation d’adhérer à des conventions
 
 <sup>1</sup> A la demande des cantons intéressés, la Confédération peut donner force obligatoire générale à des conventions intercantonales ou obliger certains cantons à adhérer à des conventions intercantonales dans les domaines suivants:
 
@@ -763,7 +763,7 @@ La Confédération et les cantons œuvrent à l’établissement d’un équilib
 
 <sup>2</sup> La loi oblige les communes à publier chaque année leur plan de quotas de résidences principales et l’état détaillé de son exécution.
 
-[^art_75br-1]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012 (AF du 17 juin 2011, ACF du 20 juin 2012 – RO 2012 3627; FF 2008 1003 7891, 2011 4473, 2012 6149).
+[^art_75br-1]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012 (AF du 17 juin 2011, ACF du 20 juin 2012; RO 2012 3627; FF 2008 1003 7891, 2011 4473, 2012 6149).
 [^art_75br-2]: * avec disposition transitoire
 
 ##### Art. 76 Eaux
@@ -825,6 +825,14 @@ La Confédération fixe les principes applicables à la pratique de la pêche et
 
 La Confédération peut, dans l’intérêt du pays ou d’une grande partie de celui-ci, réaliser des travaux publics et exploiter des ouvrages publics ou encourager leur réalisation.
 
+##### Art. 81*a*[^art_81atransports-1] Transports publics
+
+<sup>1</sup> La Confédération et les cantons veillent à ce qu’une offre suffisante de transports publics par rail, route, voie navigable et installations à câbles soit proposée dans toutes les régions du pays. Ce faisant, ils tiennent compte de manière appropriée du fret ferroviaire.
+
+<sup>2</sup> Les prix payés par les usagers des transports publics couvrent une part appropriée des coûts.
+
+[^art_81atransports-1]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
+
 ##### Art. 82 Circulation routière
 
 <sup>1</sup> La Confédération légifère sur la circulation routière.
@@ -859,13 +867,14 @@ La Confédération peut, dans l’intérêt du pays ou d’une grande partie de 
 
 <sup>1</sup> La Confédération peut prélever sur la circulation des poids lourds une redevance proportionnelle aux prestations ou à la consommation si ce trafic entraîne pour la collectivité des coûts non couverts par d’autres prestations ou redevances.
 
-<sup>2</sup> Le produit net de la redevance sert à couvrir les frais liés à la circulation routière.
+<sup>2</sup> Le produit net de la redevance sert à couvrir les frais liés aux transports terrestres.[^art_85redevance-2]
 
 <sup>3</sup> Les cantons reçoivent une part du produit net de cette redevance. Lors du calcul de ces parts, les conséquences particulières du prélèvement de la redevance pour les régions de montagne et les régions périphériques doivent être prises en considération.
 
 [^art_85redevance-1]: * avec disposition transitoire
+[^art_85redevance-2]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
 
-##### Art. 86 Impôt à la consommation sur les carburants et autres redevances <br>sur la circulation
+##### Art. 86 Impôt à la consommation sur les carburants et autres redevances sur la circulation
 
 <sup>1</sup> La Confédération peut prélever un impôt à la consommation sur les carburants.
 
@@ -903,6 +912,24 @@ La Confédération peut, dans l’intérêt du pays ou d’une grande partie de 
 La législation sur le transport ferroviaire, les téléphériques, la navigation, l’aviation et la navigation spatiale relève de la compétence de la Confédération.
 
 [^art_87transports-1]: * avec disposition transitoire
+
+##### Art. 87*a*[^art_87ainfrastructure-1] Infrastructure ferroviaire[^art_87ainfrastructure-2]*
+
+<sup>1</sup> La Confédération prend à sa charge la part principale du financement de l’infrastructure ferroviaire.
+
+<sup>2</sup> Le financement de l’infrastructure ferroviaire est assuré par un fonds. Celui-ci est alimenté par les ressources suivantes:
+
+- a. deux tiers au plus du produit de la redevance sur la circulation des poids lourds visée à l’art. 85;
+- b. le produit résultant de l’augmentation des taux de la taxe sur la valeur ajoutée selon l’art. 130, al. 3bis;
+- c. 2,0 % des recettes résultant de l’impôt fédéral direct perçu sur le revenu des personnes physiques;
+- d. 2300 millions de francs par an provenant des finances fédérales; la loi règle l’indexation de ce montant.
+
+<sup>3</sup> Les cantons participent de manière appropriée au financement de l’infrastructure ferroviaire. La loi règle les modalités.
+
+<sup>4</sup> La loi peut prévoir un financement complémentaire provenant de tiers.
+
+[^art_87ainfrastructure-1]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
+[^art_87ainfrastructure-2]: * avec disposition transitoire
 
 ##### Art. 88 Chemins et sentiers pédestres
 
@@ -982,7 +1009,7 @@ La législation sur l’énergie nucléaire relève de la compétence de la Conf
 - d. toute violation des dispositions prévues aux let. a à c sera sanctionnée d’une peine privative de liberté de trois ans au plus et d’une peine pécuniaire pouvant atteindre six rémunérations annuelles.[^art_95activit-2]
 
 [^art_95activit-1]: * avec disposition transitoire
-[^art_95activit-2]: Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 3 mars 2013 (ACF du 15 nov. 2012 et du 30 avril 2013 – RO 2013 1303; FF 2006 8319, 2008 2325, 2009 265, 2012 8503, 2013 2759).
+[^art_95activit-2]: Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 3 mars 2013 (ACF du 15 nov. 2012 et du 30 avril 2013; RO 2013 1303; FF 2006 8319, 2008 2325, 2009 265, 2012 8503, 2013 2759).
 
 ##### Art. 96 Politique en matière de concurrence
 
@@ -1098,7 +1125,7 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 <sup>7</sup> La Confédération et les cantons coordonnent leurs efforts dans l’accomplissement de leurs tâches. La loi institue à cet effet un organe commun composé à parts égales de membres des autorités d’exécution de la Confédération et de membres des autorités d’exécution des cantons.
 
-[^art_106jeux-1]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012 (AF du 29 sept. 2011, ACF du 20 juin 2012 – RO 2012 3629; FF 2009 6357, 2010 7255, 2012 6149).
+[^art_106jeux-1]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012 (AF du 29 sept. 2011, ACF du 20 juin 2012; RO 2012 3629; FF 2009 6357, 2010 7255, 2012 6149).
 
 ##### Art. 107 Armes et matériel de guerre
 
@@ -1108,7 +1135,7 @@ La législation sur la fabrication, l’importation, la rectification et la vent
 
 #### Section 8 Logement, travail, sécurité sociale et santé
 
-##### Art. 108 Encouragement de la construction de logements et de l’accession <br>à la propriété
+##### Art. 108 Encouragement de la construction de logements et de l’accession à la propriété
 
 <sup>1</sup> La Confédération encourage la construction de logements ainsi que l’acquisition d’appartements et de maisons familiales destinés à l’usage personnel de particuliers et les activités des maîtres d’ouvrage et des organisations œuvrant à la construction de logements d’utilité publique.
 
@@ -1268,7 +1295,7 @@ Les personnes dans le besoin sont assistées par leur canton de domicile. La Con
 - a. sur la formation de base et la formation spécialisée dans le domaine des professions des soins médicaux de base et sur les conditions d’exercice de ces professions;
 - b. sur la rémunération appropriée des prestations de la médecine de famille.
 
-[^art_117asoins-1]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 18 mai 2014. (AF du 19 sept. 2013, ACF du 18 août 2014; RO 2014 2769; FF 2010 2679, 2011 4125 6953, 2013 6571, 2014 6121).
+[^art_117asoins-1]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 18 mai 2014 (AF du 19 sept. 2013, ACF du 18 août 2014; RO 2014 2769; FF 2010 2679, 2011 6953, 2013 6571, 2014 6121).
 
 ##### Art. 118 Protection de la santé
 
@@ -1299,7 +1326,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 [^art_118brecherche-1]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 7 mars 2010 (AF du 25 sept. 2009, ACF du 15 avril 2010; RO 2010 1569; FF 2007 6345, 2009 6005, 2010 2397).
 
-##### Art. 119 Procréation médicalement assistée et génie génétique <br>dans le domaine humain
+##### Art. 119 Procréation médicalement assistée et génie génétique dans le domaine humain
 
 <sup>1</sup> L’être humain doit être protégé contre les abus en matière de procréation médicalement assistée et de génie génétique.
 
@@ -1348,7 +1375,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 <sup>4</sup> Le législateur précise les faits constitutifs des infractions visées à l’al. 3. Il peut les compléter par d’autres faits constitutifs.[^art_121l-4]
 
-<sup>5</sup> Les étrangers qui, en vertu des al. 3 et 4, sont privés de leur titre de séjour et de tous leurs droits à séjourner en Suisse doivent être expulsés du pays par les autorités compétentes et frappés d’une interdiction d’entrer sur le territoire allant de 5 à 15 ans. En cas de récidive, l’interdiction d’entrer sur le territoire sera fixée à <br>20 ans.[^art_121l-5]
+<sup>5</sup> Les étrangers qui, en vertu des al. 3 et 4, sont privés de leur titre de séjour et de tous leurs droits à séjourner en Suisse doivent être expulsés du pays par les autorités compétentes et frappés d’une interdiction d’entrer sur le territoire allant de 5 à 15 ans. En cas de récidive, l’interdiction d’entrer sur le territoire sera fixée à 20 ans.[^art_121l-5]
 
 <sup>6</sup> Les étrangers qui contreviennent à l’interdiction d’entrer sur le territoire ou qui y entrent illégalement de quelque manière que ce soit sont punissables. Le législateur édicte les dispositions correspondantes.[^art_121l-6]
 
@@ -1409,13 +1436,13 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 [^art_123a-1]: Accepté en votation populaire du 8 fév. 2004, en vigueur depuis le 8 fév. 2004 (AF du 20 juin 2003, ACF du 21 avril 2004; RO 2004 2341; FF 2000 3124, 2001 3265, 2003 3979, 2004 2045).
 
-##### Art. 123*b*[^art_123bimprescriptibilit-1] Imprescriptibilité de l’action pénale et de la peine <br>pour les auteurs d’actes d’ordre sexuel ou pornographique <br>sur des enfants impubères
+##### Art. 123*b*[^art_123bimprescriptibilit-1] Imprescriptibilité de l’action pénale et de la peine pour les auteurs d’actes d’ordre sexuel ou pornographique sur des enfants impubères
 
 L’action pénale et la peine pour un acte punissable d’ordre sexuel ou pornographique sur un enfant impubère sont imprescriptibles.
 
 [^art_123bimprescriptibilit-1]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 30 nov. 2008 (AF du 13 juin 2008, ACF du 23 janv. 2009; RO 2009 471; FF 2006 3529, 2007 5099, 2008 4749, 2009 499).
 
-##### Art. 123*c*[^art_123cmesure-1] Mesure consécutive aux infractions sexuelles sur des enfants, <br>des personnes incapables de résistance ou de discernement
+##### Art. 123*c*[^art_123cmesure-1] Mesure consécutive aux infractions sexuelles sur des enfants, des personnes incapables de résistance ou de discernement
 
 Quiconque est condamné pour avoir porté atteinte à l’intégrité sexuelle d’un enfant ou d’une personne dépendante est définitivement privé du droit d’exercer une activité professionnelle ou bénévole en contact avec des mineurs ou des personnes dépendantes.
 
@@ -1488,12 +1515,15 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>3</sup> Si, par suite de l’évolution de la pyramide des âges, le financement de l’assurance-vieillesse, survivants et invalidité n’est plus assuré, la Confédération peut, dans une loi fédérale, relever de 1 point au plus le taux normal de la taxe sur la valeur ajoutée et de 0,3 point au plus son taux réduit.[^art_130taxe-4]
 
+<sup>3bis</sup> Les taux sont augmentés de 0,1 point pour financer l’infrastructure ferroviaire.[^art_130taxe-5]
+
 4 5 % du produit non affecté de la taxe sont employés à la réduction des primes de l’assurance-maladie en faveur des classes de revenus inférieures, à moins que la loi n’attribue ce montant à une autre utilisation en faveur de ces classes.
 
 [^art_130taxe-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
 [^art_130taxe-2]: * avec disposition transitoire
 [^art_130taxe-3]: Du 1er janv. 2011 au 31 déc. 2017, l’impôt grevant les prestations du secteur de l’hébergement est fixé à 3,8 % (art. 25 al. 4 la LF du 12 juin 2009 sur la TVA; RS 641.20).
 [^art_130taxe-4]: Du 1er janv. 2011 au 31 déc. 2017, le taux normal de la taxe sur la valeur ajoutée est fixé à 8 % et le taux réduit à 2,5 % (art. 25 al. 1 et 2 de la LF du 12 juin 2009 sur la TVA; RS 641.20).
+[^art_130taxe-5]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
 
 #### Art. 131 Impôts à la consommation spéciaux[^art_131imp-1]*
 
@@ -1585,7 +1615,7 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 [^art_139a-1]: Accepté en votation populaire du 9 fév. 2003 (AF du 4 oct. 2002, ACF du 25 mars 2003; RO 2003 1949; FF 2001 4590 5783, 2002 6026, 2003 2784). Abrogé en votation populaire du 27 sept. 2009, avec effet au 27 sept. 2009 (AF du 19 déc. 2008, ACF du 1er déc. 2009; RO 2009 6409; FF 2008 2549 2565, 2009 19 7889). Cet art., dans la teneur de l’AF du 4 oct. 2002, n’est jamais entré en vigueur.
 
-#### Art. 139*b*[^art_139bproc-1] Procédure applicable lors du vote sur une initiative et <br>son contre-projet
+#### Art. 139*b*[^art_139bproc-1] Procédure applicable lors du vote sur une initiative et son contreprojet
 
 <sup>1</sup> Les citoyens et citoyennes ayant le droit de vote se prononcent simultanément sur l’initiative et le contre-projet.[^art_139bproc-2]
 
@@ -1648,7 +1678,7 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 <sup>3</sup> Le résultat du vote populaire dans un canton représente la voix de celui-ci.
 
-<sup>4</sup> Les cantons d’Obwald, de Nidwald, de Bâle-Ville, de Bâle-Campagne, d’Appen-zell Rhodes-Extérieures et d’Appenzell Rhodes-Intérieures comptent chacun pour une demi-voix.
+<sup>4</sup> Les cantons d’Obwald, de Nidwald, de Bâle-Ville, de Bâle-Campagne, d’Appenzell Rhodes-Extérieures et d’Appenzell Rhodes-Intérieures comptent chacun pour une demi-voix.
 
 ## Titre 5 Autorités fédérales
 
@@ -2060,7 +2090,7 @@ Le Tribunal fédéral et les autres autorités sont tenus d’appliquer les lois
 
 <sup>3</sup> La loi peut instituer d’autres autorités judiciaires de la Confédération.
 
-[^art_191aautres-1]: Accepté en votation populaire du 12 mars 2000, en vigueur pour l’al. 1 depuis le 1er avril 2003 et pour les al. 2 et 3 depuis le 1er sept. 2005 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002, AF du 2 mars 2005; RO 2002 3148, 2005 1475; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000, 2004 4481).
+[^art_191aautres-1]: Accepté en votation populaire du 12 mars 2000, en vigueur pour l’al. 1 depuis le 1er avr. 2003 et pour les al. 2 et 3 depuis le 1er sept. 2005 (AF du 8 oct. 1999, ACF du 17 mai 2000, AF du 24 sept. 2002, AF du 2 mars 2005; RO 2002 3148, 2005 1475; FF 1997 I 1, 1999 7831, 2000 2814, 2001 4000, 2004 4481).
 
 #### Art. 191*b* Autorités judiciaires des cantons
 
@@ -2118,17 +2148,18 @@ Le trafic de transit des marchandises doit avoir été transféré de la route a
 
 <sup>2</sup> Cette redevance s’élève à:
 
-|  | a. | pour les camions et les véhicules articulés dont le tonnage | Fr. |
-|---|---|---|---|
-|  | – est supérieur à 3,5 t et inférieur ou égal à 12 t | 650 |  |
-|  | – est supérieur à 12 t et inférieur ou égal à 18 t | 2000 |  |
-|  | – est supérieur à 18 t et inférieur ou égal à 26 t | 3000 |  |
-|  | – est supérieur à 26 t | 4000 |  |
-|  | b. | pour les remorques dont le tonnage | Fr. |
-|  | – est supérieur à 3,5 t et inférieur ou égal à 8 t | 650 |  |
-|  | – est supérieur à 8 t et inférieur ou égal à 10 t | 1500 |  |
-|  | – est supérieur à 10 t | 2000 |  |
-|  | c. | pour les autocars | 650 |
+|  | Fr. |
+|---|---|
+| a. pour les camions et les véhicules articulés dont le tonnage |  |
+| – est supérieur à 3,5 t et inférieur ou égal à 12 t | 650 |
+| – est supérieur à 12 t et inférieur ou égal à 18 t | 2000 |
+| – est supérieur à 18 t et inférieur ou égal à 26 t | 3000 |
+| – est supérieur à 26 t | 4000 |
+| b. pour les remorques dont le tonnage |  |
+| – est supérieur à 3,5 t et inférieur ou égal à 8 t | 650 |
+| – est supérieur à 8 t et inférieur ou égal à 10 t | 1500 |
+| – est supérieur à 10 t | 2000 |
+| c. pour les autocars | 650 |
 
 <sup>3</sup> Les montants de cette redevance peuvent être adaptés par une loi fédérale dans la mesure où le coût du trafic routier le justifie.
 
@@ -2146,16 +2177,9 @@ Le trafic de transit des marchandises doit avoir été transféré de la route a
 
 <sup>1</sup> Les grands projets ferroviaires comprennent la nouvelle ligne ferroviaire à travers les Alpes (NLFA), RAIL 2000, le raccordement de la Suisse orientale et occidentale au réseau européen des trains à haute performance et l’amélioration, au moyen de mesures actives et passives, de la protection contre le bruit le long des voies ferrées.
 
-<sup>2</sup> Pour financer les grands projets ferroviaires, le Conseil fédéral peut:
+<sup>2</sup> Le Conseil fédéral peut affecter au financement de l’infrastructure ferroviaire jusqu’au 31 décembre 2018, et ensuite à la rémunération et au remboursement des avances faites au fonds visé à l’art. 87*a*, al. 2, 9 % du produit net de l’impôt à la consommation au sens de l’art. 86, al. 1 et 4, mais au plus 310 millions de francs par année. La loi règle l’indexation de ce montant.[^art_196dispositions-4]
 
-- a. jusqu’à l’entrée en vigueur de la redevance sur le trafic des poids lourds liée aux prestations ou à la consommation prévue à l’art. 85 utiliser le produit total de la redevance forfaitaire sur les poids lourds prévue à l’art. 196, ch. 2, et à cet effet augmenter le taux de la redevance de 100 % au plus;
-- b. utiliser deux tiers au plus du produit de la redevance sur le trafic des poids lourds liée aux prestations ou à la consommation prévue à l’art. 85;
-- c. utiliser les fonds provenant de l’impôt sur les huiles minérales prévu à l’art. 86, al. 3, let. b, pour couvrir à raison de 25 % les coûts occasionnés par les lignes de base de la NLFA;
-- d. prélever des fonds sur le marché des capitaux, jusqu’à concurrence de 25 % au plus des coûts occasionnés par les projets de la NLFA, RAIL 2000 et le raccordement de la Suisse orientale et occidentale au réseau européen des trains à haute performance;
-- e. [^art_196dispositions-4] relever de 0,1 point les taux de la taxe sur la valeur ajoutée fixés à l’art. 130, al. 1 à 3;
-- f. faire appel aux possibilités d’un financement complémentaire privé ou réalisé grâce à des organisations internationales.
-
-<sup>3</sup> Le financement des grands projets ferroviaires mentionnés à l’al. 1 est assuré par un fonds juridiquement dépendant de la Confédération et doté d’une comptabilité propre. Les ressources provenant des redevances et impôts mentionnés à l’al. 2 sont comptabilisées dans le compte financier de la Confédération et versées au fonds durant la même année. La Confédération peut accorder des avances au fonds. L’Assemblée fédérale édicte le règlement du fonds sous la forme d’une ordonnance.
+<sup>3</sup> Les grands projets ferroviaires visés à l’al. 1 sont financés par le fonds selon l’art. 87*a*, al. 2.[^art_196dispositions-5]
 
 <sup>4</sup> Les quatre grands projets ferroviaires mentionnés à l’al. 1 sont régis par des lois fédérales. La nécessité de chaque grand projet doit être globalement établie, de même que l’état d’avancement de sa planification. Dans le cadre du projet de la NLFA, les différentes phases de la construction doivent figurer dans la loi fédérale y relative. L’Assemblée fédérale alloue les fonds nécessaires par des crédits d’engagement. Le Conseil fédéral approuve les étapes de la construction et détermine le calendrier.
 
@@ -2177,67 +2201,75 @@ Jusqu’à l’adoption d’une législation, les cantons sont tenus à la recon
 
 7\. Disposition transitoire ad art. 103 (Politique structurelle)
 
-Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-5] dès l’entrée en vigueur de la Constitution, à subordonner à un besoin l’ouverture de nouveaux établissements dans un secteur déterminé de l’hôtellerie et de la restauration pour assurer l’existence de parties importantes de ce secteur.
+Les cantons peuvent continuer pendant dix ans au moins,[^art_196dispositions-6] dès l’entrée en vigueur de la Constitution, à subordonner à un besoin l’ouverture de nouveaux établissements dans un secteur déterminé de l’hôtellerie et de la restauration pour assurer l’existence de parties importantes de ce secteur.
 
-8\. …[^art_196dispositions-6]
+8\. …[^art_196dispositions-7]
 
 9\. Disposition transitoire ad art. 110, al. 3 (Jour de la fête nationale)
 
 <sup>1</sup> Le Conseil fédéral règle les modalités jusqu’à l’entrée en vigueur de la nouvelle législation fédérale.
 
-<sup>2</sup> Le jour de la fête nationale n’est pas compté au nombre des jours fériés fixés à l’art. 18, al. 2, de la loi du 13 mars 1964 sur le travail[^art_196dispositions-7].
+<sup>2</sup> Le jour de la fête nationale n’est pas compté au nombre des jours fériés fixés à l’art. 18, al. 2, de la loi du 13 mars 1964 sur le travail[^art_196dispositions-8].
 
-10\. …[^art_196dispositions-8]
+10\. …[^art_196dispositions-9]
 
 11\. Disposition transitoire ad art. 113 (Prévoyance professionnelle)
 
 Les assurés qui font partie de la génération d’entrée et qui, pour cette raison, ne disposent pas d’un temps de cotisation complet doivent recevoir, en fonction de leur revenu, la protection minimale accordée par la loi après une période dont la durée varie entre dix et vingt ans à compter de l’entrée en vigueur de la loi.
 
-12\. …[^art_196dispositions-9]
+12\. …[^art_196dispositions-10]
 
-13.[^art_196dispositions-10] Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
+13.[^art_196dispositions-11] Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
 
 L’impôt fédéral direct peut être prélevé jusqu’à la fin de 2020.
 
-14.[^art_196dispositions-11] Disposition transitoire ad art. 130 (Taxe sur la valeur ajoutée)[^art_196dispositions-12]
+14.[^art_196dispositions-12] Disposition transitoire ad art. 130 (Taxe sur la valeur ajoutée)[^art_196dispositions-13]
 
 <sup>1</sup> La taxe sur la valeur ajoutée peut être perçue jusqu’à la fin de 2020.
 
 <sup>2</sup> Pour garantir le financement de l’assurance-invalidité, le Conseil fédéral relève comme suit les taux de la taxe sur la valeur ajoutée, du 1er janvier 2011 au 31 décembre 2017:
 
-- a. de 0,4 point pour le taux normal visé à l’art. 36, al. 3, de la loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée (LTVA)[^art_196dispositions-13];
-- b. de 0,1 point pour le taux réduit visé à l’art. 36, al. 1,[^art_196dispositions-14] LTVA;
-- c. de 0,2 point pour le taux spécial prévu à l’art. 36, al. 2,[^art_196dispositions-15] LTVA pour les prestations du secteur de l’hébergement.[^art_196dispositions-16]
+- a. de 0,4 point pour le taux normal visé à l’art. 36, al. 3, de la loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée (LTVA)[^art_196dispositions-14];
+- b. de 0,1 point pour le taux réduit visé à l’art. 36, al. 1,[^art_196dispositions-15] LTVA;
+- c. de 0,2 point pour le taux spécial prévu à l’art. 36, al. 2,[^art_196dispositions-16] LTVA pour les prestations du secteur de l’hébergement.[^art_196dispositions-17]
 
-<sup>3</sup> Le produit du relèvement prévu à l’al. 2 est entièrement affecté au Fonds de compensation de l’assurance-invalidité.[^art_196dispositions-17]
+<sup>3</sup> Le produit du relèvement prévu à l’al. 2 est entièrement affecté au Fonds de compensation de l’assurance-invalidité.[^art_196dispositions-18]
+
+<sup>4</sup> Pour garantir le financement de l’infrastructure ferroviaire, le Conseil fédéral relève de 0,1 point les taux visés à l’art. 25 de la loi du 12 juin 2009 sur la TVA[^art_196dispositions-19] à partir du 1er janvier 2018 et jusqu’au 31 décembre 2030 au plus tard, pour autant que le délai visé à l’al. 1 soit prolongé.[^art_196dispositions-20]
+
+<sup>5</sup> Le produit du relèvement prévu à l’al. 4 est entièrement affecté au fonds visé à l’art. 87*a*.[^art_196dispositions-21]
 
 15\. Disposition transitoire ad art. 131 (Impôt sur la bière)
 
-L’impôt sur la bière sera prélevé selon le droit en vigueur jusqu’à l’adoption d’une nouvelle loi fédérale[^art_196dispositions-18].
+L’impôt sur la bière sera prélevé selon le droit en vigueur jusqu’à l’adoption d’une nouvelle loi fédérale[^art_196dispositions-22].
 
-16\. …[^art_196dispositions-19]
+16\. …[^art_196dispositions-23]
 
 [^art_196dispositions-1]: Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avril 2002; RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_196dispositions-2]: RS 741.01
 [^art_196dispositions-3]: RS 641.81. La loi est entrée en vigueur le 1er fév. 2000.
-[^art_196dispositions-4]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
-[^art_196dispositions-5]: Lire: «Les cantons peuvent continuer pendant dix ans *au plus*, dès l’entrée en vigueur ...», conformément aux versions allemande et italienne, qui ont la teneur suivante: «Die Kantone können während *längstens* zehn Jahren ab Inkrafttreten ...»; «Per *non oltre* dieci anni dall’entrata in vigore ...».
-[^art_196dispositions-6]: L’art. 106 ayant une nouvelle teneur depuis le 11 mars 2012, la disp. trans. est sans objet.
-[^art_196dispositions-7]: RS 822.11
-[^art_196dispositions-8]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007 – RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
-[^art_196dispositions-9]: L’art. 126 ayant une nouvelle teneur depuis le 2 déc. 2001, la disp. trans. est sans objet.
-[^art_196dispositions-10]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
+[^art_196dispositions-4]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
+[^art_196dispositions-5]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
+[^art_196dispositions-6]: Lire: «Les cantons peuvent continuer pendant dix ans *au plus*, dès l’entrée en vigueur ...», conformément aux versions allemande et italienne, qui ont la teneur suivante: «Die Kantone können während *längstens* zehn Jahren ab Inkrafttreten ...»; «Per *non oltre*dieci anni dall’entrata in vigore ...».
+[^art_196dispositions-7]: L’art. 106 ayant une nouvelle teneur depuis le 11 mars 2012, la disp. trans. est sans objet.
+[^art_196dispositions-8]: RS 822.11
+[^art_196dispositions-9]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_196dispositions-10]: L’art. 126 ayant une nouvelle teneur depuis le 2 déc. 2001, la disp. trans. est sans objet.
 [^art_196dispositions-11]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
-[^art_196dispositions-12]: Accepté en votation populaire du 26 sept. 2009, en vigueur depuis le 1er janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; RO 2010 3821; FF 2005 4377, 2008 4745, 2009 3893 3899 3901 7889).
-[^art_196dispositions-13]: [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110]. Voir actuellement l’art. 25 al. 1 de la LF du 12 juin 2009 (RS 641.20).
-[^art_196dispositions-14]: Voir actuellement l’art. 25 al. 2 de la LF du 12 juin 2009 (RS 641.20).
-[^art_196dispositions-15]: Voir actuellement l’art. 25 al. 4 de la LF du 12 juin 2009 (RS 641.20).
-[^art_196dispositions-16]: Accepté en votation populaire du 26 sept. 2009, en vigueur depuis le 1er janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; RO 2010 3821; FF 2005 4377, 2008 4745, 2009 3893 3899 3901 7889).
+[^art_196dispositions-12]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
+[^art_196dispositions-13]: Accepté en votation populaire du 26 sept. 2009, en vigueur depuis le 1er janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; RO 2010 3821; FF 2005 4377, 2008 4745, 2009 3893 3899 3901 7889).
+[^art_196dispositions-14]: [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110]. Voir actuellement l’art. 25 al. 1 de la LF du 12 juin 2009 (RS 641.20).
+[^art_196dispositions-15]: Voir actuellement l’art. 25 al. 2 de la LF du 12 juin 2009 (RS 641.20).
+[^art_196dispositions-16]: Voir actuellement l’art. 25 al. 4 de la LF du 12 juin 2009 (RS 641.20).
 [^art_196dispositions-17]: Accepté en votation populaire du 26 sept. 2009, en vigueur depuis le 1er janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; RO 2010 3821; FF 2005 4377, 2008 4745, 2009 3893 3899 3901 7889).
-[^art_196dispositions-18]: RS 641.411. La loi du 6 oct. 2006 sur l’imposition de la bière est entrée en vigueur le 1er juil. 2007.
-[^art_196dispositions-19]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_196dispositions-18]: Accepté en votation populaire du 26 sept. 2009, en vigueur depuis le 1er janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; RO 2010 3821; FF 2005 4377, 2008 4745, 2009 3893 3899 3901 7889).
+[^art_196dispositions-19]: RS 641.20
+[^art_196dispositions-20]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
+[^art_196dispositions-21]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
+[^art_196dispositions-22]: RS 641.411. La loi du 6 oct. 2006 sur l’imposition de la bière est entrée en vigueur le 1er juil. 2007.
+[^art_196dispositions-23]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
-#### Art. 197[^art_197dispositions-1] Dispositions transitoires après acceptation de la Constitution <br>du 18 avril 1999
+#### Art. 197[^art_197dispositions-1] Dispositions transitoires après acceptation de la Constitution du 18 avril 1999
 
 1\. Adhésion de la Suisse à l’ONU
 
@@ -2261,7 +2293,7 @@ Dès l’entrée en vigueur de l’arrêté fédéral du 3 octobre 2003 concerna
 
 Les cantons continuent de verser aux organisations d’aide et de soins à domicile les prestations destinées aux personnes âgées et aux personnes handicapées qui leur sont actuellement allouées en vertu de l’art. 101bis de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_197dispositions-12], jusqu’à ce qu’ils aient eux-mêmes mis en vigueur une réglementation en la matière.
 
-7.[^art_197dispositions-13] Disposition transitoire ad art. 120 (Génie génétique dans le domaine <br>non humain)
+7.[^art_197dispositions-13] Disposition transitoire ad art. 120 (Génie génétique dans le domaine non humain)
 
 L’agriculture suisse n’utilise pas d’organismes génétiquement modifiés durant les cinq ans qui suivent l’adoption de la présente disposition constitutionnelle. Ne pourront en particulier être importés ni mis en circulation:
 
@@ -2304,8 +2336,8 @@ Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-18]
 [^art_197dispositions-12]: RS 831.10
 [^art_197dispositions-13]: Accepté en votation populaire du 27 nov. 2005, en vigueur depuis le 27 nov. 2005 (AF du 17 juin 2005, ACF du 19 janv. 2006; RO 2006 89; FF 2003 6327, 2004 4629, 2005 3823, 2006 1037).
 [^art_197dispositions-14]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010 (AF du 18 juin 2010, ACF du 17 mai 2011; RO 2011 1199; FF 2008 1745, 2009 4571, 2010 3853, 2011 2593).
-[^art_197dispositions-15]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012 (AF du 17 juin 2011, ACF du 20 juin 2012 – RO 2012 3627; FF 2008 1003 7891, 2011 4473, 2012 6149).
-[^art_197dispositions-16]: Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 3 mars 2013 (ACF du 15 nov. 2012 et du 30 avril 2013 – RO 2013 1303; FF 2006 8319, 2008 2325, 2009 265, 2012 8503, 2013 2759).
+[^art_197dispositions-15]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012 (AF du 17 juin 2011, ACF du 20 juin 2012; RO 2012 3627; FF 2008 1003 7891, 2011 4473, 2012 6149).
+[^art_197dispositions-16]: Accepté en votation populaire du 3 mars 2013, en vigueur depuis le 3 mars 2013 (ACF du 15 nov. 2012 et du 30 avril 2013; RO 2013 1303; FF 2006 8319, 2008 2325, 2009 265, 2012 8503, 2013 2759).
 [^art_197dispositions-17]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 9 fév. 2014 (AF du 27 sept. 2013, ACF du 13 mai 2014; RO 2014 1391; FF 2011 5845, 2012 3611, 2013 279 6575, 2014 3957).
 [^art_197dispositions-18]: AF du 28 sept. 1999 (RO 1999 2555; FF 1999 7145)
 
@@ -2351,11 +2383,16 @@ IV
 
 2 L’Assemblée fédérale fixe la date de l’entrée en vigueur.
 
-Index des matières
+[^dispositions_finales_de_l_arrêté_fédéral-1]: [RS 1 3; RO 1949 1614 art. 2, 1951 603 art. 2, 1957 1041 art. 2, 1958 371 art. 2 798 art. 2 800 art. 2, 1959 234 art. 2 942 art. 2, 1961 486 art. 2, 1962 783 art. 2 1695 art. 2 1858, 1964 93 art. 2, 1966 1730 art. 2, 1969 1265 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1509 art. 2 1512 art. 2, 1973 429 art. 2 ch. I à IV 1051 art. 2 1455, 1974 721 art. 2 ch. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025, 1026 1648, 1987 282 art. 2 al. 2 1125, 1988 art. 1 al. 2, 1991 246 247 art. 1 al. 2 1122 1578, 1992 1579 art. 2 al. 2, 1993 3040 3041 art. 1 al. 2, 1994 258 263 265 267 ch. II 1096 1097 1099 1101 art. 1 al. 2, 1995 1455, 1996 1490 à 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+[^dispositions_finales_de_l_arrêté_fédéral-2]: Art. 105
+[^dispositions_finales_de_l_arrêté_fédéral-3]: Art. 86 al. 2
+[^dispositions_finales_de_l_arrêté_fédéral-4]: Voir actuellement l’art. 139*b*.
+
+## Index des matières
 
 Les chiffres arabes se rapportent aux articles, les chiffres romains aux dispositions finales de l’Arrêté fédéral du 18 décembre 1998. Les indications sont informelles et n’ont pas de valeur juridique.
 
-A
+### A
 
 Abaissement du coût de la construction et du logement 108
 
@@ -2369,12 +2406,12 @@ Acceptation par le peuple 51
 
 Accès
 
-- – à une activité économique lucrative <br>privée 27
+- – à une activité économique lucrative privée 27
 - – au Tribunal fédéral 191
 - – aux données relatives à son ascendance 119
 - – garantie de l’- au juge 29*a*
 
-Accession à la propriété, encouragement <br>de l’ 108
+Accession à la propriété, encouragement de l’ 108
 
 Accessoires d’armes 107
 
@@ -2447,7 +2484,7 @@ Allocations familiales 116
 
 Alpes
 
-- – protection contre le trafic de transit 84, <br>196 ch. 1
+- – protection contre le trafic de transit 84, 196 ch. 1
 
 Aménagement du territoire 75
 
@@ -2471,7 +2508,7 @@ Application du droit fédéral 49, 173
 Approbation
 
 - – des actes législatifs cantonaux 186
-- – des conventions conclues par les <br>cantons 172
+- – des conventions conclues par les cantons 172
 - – des traités internationaux 184
 
 Approvisionnement
@@ -2540,7 +2577,7 @@ Assurance sociale 111ss
 
 - – des Suisses de l’étranger 40
 
-Attentats terroristes et détournement <br>d’avions, mesures de sûreté 86
+Attentats terroristes et détournement d’avions, mesures de sûreté 86
 
 Audience 30
 
@@ -2582,7 +2619,7 @@ Aviation 87
 
 Avis des cantons 45, 55
 
-B
+### B
 
 Bail à loyer 109
 
@@ -2650,7 +2687,7 @@ Buts d’utilité publique 106
 
 Buts sociaux 41
 
-C
+### C
 
 Caisse de compensation familiale 116
 
@@ -2881,7 +2918,7 @@ Constitution fédérale
 - – application, assurer l’ 173
 - – but 2
 - – entrée en vigueur 195
-- – limitation de la souveraineté des <br>cantons 3
+- – limitation de la souveraineté des cantons 3
 - – révision 192–194
 
 Constitution fédérale du 29 mai 1874, abrogation ch. II
@@ -2894,7 +2931,7 @@ Construction
 - – de minarets 72
 - – des routes nationales 83
 
-Constructions d’ouvrages de protection contre les sinistres dus aux éléments <br>naturels 86
+Constructions d’ouvrages de protection contre les sinistres dus aux éléments naturels 86
 
 Consultation, procédure de 147
 
@@ -2951,7 +2988,7 @@ Crédit, domaine du 100
 
 Culture 69
 
-D
+### D
 
 Débats, publicité des 30
 
@@ -2980,7 +3017,7 @@ Délégation
 - – de la compétence d’édicter des règles de droit 164
 - – de tâches de l’administration 178
 
-Délégations des commissions de <br>contrôle 169
+Délégations des commissions de contrôle 169
 
 Délibérations
 
@@ -3008,7 +3045,7 @@ Dépendance, lutte contre la 131
 Dépenses
 
 - – en général 126, 167
-- – majorité pour les décisions prises sur <br>les 159
+- – majorité pour les décisions prises sur les 159
 
 Députés
 
@@ -3120,7 +3157,7 @@ Droit
 - – public 191*a*, 191*b*
 - – de recours à l’intérieur de l’administration 177
 - – de timbre 132, 134
-- – de vote au niveau cantonal et <br>communal 39
+- – de vote au niveau cantonal et communal 39
 - – de vote au niveau fédéral 39
 - – des cantons 3
 - – des enfants et des jeunes 11
@@ -3149,7 +3186,7 @@ Durée de fonction
 
 Durée de validité des lois fédérales urgentes 140, 141
 
-E
+### E
 
 Eau 76
 
@@ -3214,7 +3251,7 @@ Enfant
 - – activités extra-scolaires 67
 - – buts sociaux 41
 - – enseignement de base 62
-- – interdiction d’exercer une activité <br>professionnelle ou bénévole avec des <br>enfants 123*c*
+- – interdiction d’exercer une activité professionnelle ou bénévole avec des enfants 123*c*
 - – mesures éducatives 123
 - – mesures consécutives aux infractions sexuelles 123*c*
 - – musique 67*a*
@@ -3270,7 +3307,7 @@ EPF 63*a*
 
 Epidémies 118
 
-Epuration des eaux, convention <br>intercantonale 48*a*
+Epuration des eaux, convention intercantonale 48*a*
 
 Equilibre des dépenses et des recettes 126
 
@@ -3321,7 +3358,7 @@ Etre humain
 
 Evaluation 170
 
-Evolution des prix, adaptation des rentes <br>à l’ 112
+Evolution des prix, adaptation des rentes à l’- 112
 
 Excédents de dépenses 126
 
@@ -3356,11 +3393,11 @@ Expropriation dans l’intérêt de la protection de la nature et du patrimoine 
 
 Expulsion 25, 121
 
-Extinction, protection des espèces <br>menacées d’ 78
+Extinction, protection des espèces menacées d’- 78
 
 Extradition 25
 
-F
+### F
 
 Fabrication
 
@@ -3387,6 +3424,7 @@ Filiation 38
 
 Financement
 
+- – des infrastructures ferroviaires 87*a*
 - – des tâches et des dépenses liées à la circulation routière et au trafic aérien 86
 - – source de - accordée aux cantons 47
 
@@ -3439,7 +3477,7 @@ Fribourg 1
 
 Frontières cantonales, rectification des 53
 
-G
+### G
 
 Gains de loterie 132
 
@@ -3472,7 +3510,7 @@ Gestion du Conseil fédéral 187
 
 Gestion financière 126, 183, 196 ch. 12
 
-Gestion des déchets, convention <br>intercantonale 48*a*
+Gestion des déchets, convention intercantonale 48*a*
 
 Glaris 1
 
@@ -3489,7 +3527,7 @@ Groupes d’intérêts, liens des parlementaires avec des 161
 
 Guerre, prévention de la 58
 
-H
+### H
 
 Habitation 41, 75*b*
 
@@ -3526,7 +3564,7 @@ Huiles minérales
 - – imposition 131
 - – utilisation du produit de l’impôt 196 ch. 3
 
-I
+### I
 
 Immogration 121*a*, 197 ch. 11
 
@@ -3558,7 +3596,7 @@ Impôts
 
 - – affectation des 85, 86, 112, 196 ch. 3
 - – directs 128, 196 ch. 13
-- – indirects 85, 86, 112, 130–132, 196 <br>ch. 14, 15
+- – indirects 85, 86, 112, 130–132, 196 ch. 14, 15
 - – principes généraux 127
 
 Imprescriptibilité 123*b*
@@ -3587,6 +3625,8 @@ Information
 - – par le Conseil fédéral 180
 
 Information des proches 31
+
+Infrastructures ferroviaires 87*a*, 130
 
 Initiative
 
@@ -3659,7 +3699,7 @@ Invalidité d’une initiative 139, 156
 
 Italien 4, 70
 
-J
+### J
 
 Jackpot 106
 
@@ -3673,7 +3713,7 @@ Jeunes
 
 Jeux
 
-- – d’argent, réseau de <br>communication électronique, développement du tourisme 106
+- – d’argent, réseau de communication électronique, développement du tourisme 106
 
 Jour férié 110, 196 ch. 9
 
@@ -3707,9 +3747,9 @@ Jurisprudence
 - – en matière de droit pénal 123
 - – du Tribunal fédéral 188, 189
 
-K
+### K
 
-L
+### L
 
 Langues
 
@@ -3792,7 +3832,7 @@ Loyer 109
 
 Lucerne 1
 
-M
+### M
 
 Maintien de la paix 58
 
@@ -3854,7 +3894,7 @@ Matières auxiliaires 104
 
 Médecine
 
-- – médecine de pointe, convention <br>intercantonale 48*a*
+- – médecine de pointe, convention intercantonale 48*a*
 - – recherche sur l’être humain 118*b*
 - – de la transplantation 119*a*
 - – soins médicaux de base 117*a*
@@ -3886,7 +3926,7 @@ Minorités, linguistiques 70
 
 Mise en danger de la santé 118
 
-Mise en circulation d’organismes <br>génétiquement modifiés 197 ch. 7
+Mise en circulation d’organismes génétiquement modifiés 197 ch. 7
 
 Mise en œuvre
 
@@ -3919,7 +3959,7 @@ Munition 107
 
 Musique 69, 67*a*
 
-N
+### N
 
 Nationalité 37, 38
 
@@ -3946,7 +3986,7 @@ Niveau de vie, antérieur 113, 196 ch. 11
 
 NLFA 196 ch. 3
 
-O
+### O
 
 Obligations
 
@@ -4016,7 +4056,7 @@ Ouvrages de protection, construction d’ 86
 
 Ovules 119
 
-P
+### P
 
 Paiements directs 104
 
@@ -4086,7 +4126,7 @@ Pénurie 102
 
 Péréquation financière intercantonale
 
-- – dans le domaine de la circulation <br>routière 86
+- – dans le domaine de la circulation routière 86
 - – en général 128, 135
 
 Personne 6, 9
@@ -4285,7 +4325,7 @@ Protection
 
 Publicité des débats 30
 
-R
+### R
 
 Rabais, afin de stabiliser la conjoncture 100
 
@@ -4293,7 +4333,9 @@ Race 8
 
 Radio 17, 93
 
-Rail 2000 196 ch. 3
+Rail 87*a*
+
+- – 2000 196 ch. 3
 
 Rapport de gestion du Conseil fédéral 187
 
@@ -4373,7 +4415,7 @@ Régions
 
 - – alpines, protection contre le trafic de transit 84, 196 ch. 1
 - – de montagne 50, 85
-- – économiquement menacées 103, 196 <br>ch. 7
+- – économiquement menacées 103, 196 ch. 7
 - – périphériques 85
 
 Registres, officiels 65
@@ -4414,7 +4456,7 @@ Rentes 112
 
 Renvoi 121 al. 3 à 6
 
-Répartition des tâches entre la <br>Confédération et les cantons 3, 54–125
+Répartition des tâches entre la Confédération et les cantons 3, 54–125
 
 Représentation de la Suisse à l’étranger 184
 
@@ -4484,7 +4526,7 @@ Routes
 - – principales 86
 - – publiques 82
 
-S
+### S
 
 Saint-Gall 1
 
@@ -4605,7 +4647,7 @@ Système
 - – bicaméral 148
 - – proportionnel 149
 
-T
+### T
 
 Tâches
 
@@ -4684,8 +4726,9 @@ Transport 87
 
 - – d’énergie 91
 - – de véhicules routiers accompagnés 86
-- – en agglomération, convention <br>intercantonale 48*a*
+- – en agglomération, convention intercantonale 48*a*
 - – par conduite 91
+- – publics 81*a*
 
 Travail 8, 41, 110, 196 ch. 9
 
@@ -4713,7 +4756,7 @@ Trouble de l’ordre dans un canton 52
 
 Troupes, levée dans les cas d’urgence 185
 
-U
+### U
 
 Unité
 
@@ -4735,7 +4778,7 @@ Utilisation
 
 Utilisation des routes nationales 85, 86, 196 ch. 2, ch. II
 
-V
+### V
 
 Valais 1
 
@@ -4781,7 +4824,7 @@ Votations
 - – référendum facultatif 141, 141*a*
 - – référendum obligatoire 140, 141*a*
 - – sur des initiatives 138, 139, 139*b*
-- – sur des lois fédérales déclarées <br>urgentes 165
+- – sur des lois fédérales déclarées urgentes 165
 
 Votations populaires
 
@@ -4789,19 +4832,14 @@ Votations populaires
 - – référendum facultatif 141, 141*a*, 142
 - – référendum obligatoire 140, 141*a*, 142
 - – sur des initiatives 138, 139, 139*b*
-- – sur des lois fédérales déclarées <br>urgentes 165
+- – sur des lois fédérales déclarées urgentes 165
 
 Vulgarisation, agricole 104
 
-Z
+### Z
 
 Zoug 1
 
 Zurich 1
 
 Table des matières
-
-[^dispositions_finales_de_l_arrêté_fédéral-1]: [RS 1 3; RO 1949 1614 art. 2, 1951 603 art. 2, 1957 1041 art. 2, 1958 371 art. 2 798 art. 2 800 art. 2, 1959 234 art. 2 942 art. 2, 1961 486 art. 2, 1962 783 art. 2 1695 art. 2 1858, 1964 93 art. 2, 1966 1730 art. 2, 1969 1265 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1509 art. 2 1512 art. 2, 1973 429 art. 2 ch. I à IV 1051 art. 2 1455, 1974 721 art. 2 ch. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025, 1026 1648, 1987 282 art. 2 al. 2 1125, 1988 art. 1 al. 2, 1991 246 247 art. 1 al. 2 1122 1578, 1992 1579 art. 2 al. 2, 1993 3040 3041 art. 1 al. 2, 1994 258 263 265 267 ch. II 1096 1097 1099 1101 art. 1 al. 2, 1995 1455, 1996 1490 à 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^dispositions_finales_de_l_arrêté_fédéral-2]: Art. 105
-[^dispositions_finales_de_l_arrêté_fédéral-3]: Art. 86 al. 2
-[^dispositions_finales_de_l_arrêté_fédéral-4]: Voir actuellement l’art. 139*b*.
