@@ -3,8 +3,8 @@ sr: "210"
 title: "Cudesch civil svizzer dals 10 da december 1907"
 short: "CCS"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20140701/rm"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20160101/rm"
+version_date: "2016-01-01"
 type: "Lescha federala"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 # Cudesch civil svizzer
 
-dals 10 da december 1907 (versiun dal 1. da fanadur 2014) Attenziun: Las midadas per ils 1.1.2016 n’èn betg anc integradas. Attenziun: Las midadas per ils 1.1.2017 n’èn betg anc integradas.
+dals 10 da december 1907 (versiun dal 1. da fanadur 2014) Attenziun: Las midadas per ils 1.1.2016 n’èn betg anc integradas. Attenziun: Las midadas per ils 1.4.2016 n’èn betg anc integradas. Attenziun: Las midadas per ils 1.1.2017 n’èn betg anc integradas.
 
 L’Assamblea federala da la Confederaziun svizra,
 

@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20140701/it"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20160101/it"
+version_date: "2016-01-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° luglio 2014)
+del 10 dicembre 1907 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -751,9 +751,11 @@ Abrogati
 
 <sup>1</sup> Le unioni di persone organizzate corporativamente e gli istituti autonomi e destinati ad un fine particolare conseguono il diritto alla personalità mediante l’iscrizione nel registro di commercio.
 
-<sup>2</sup> Le corporazioni e gli istituti di diritto pubblico, le fondazioni ecclesiastiche e di famiglia e le associazioni che non si prefiggono uno scopo economico non abbisognano dell’iscrizione.
+<sup>2</sup> Le corporazioni, gli istituti di diritto pubblico e le associazioni che non si prefiggono uno scopo economico non abbisognano dell’iscrizione.[^art_52-1]
 
 <sup>3</sup> Le unioni di persone e gli istituti che si propongono uno scopo illecito od immorale non possono ottenere la personalità.
+
+[^art_52-1]: Nuovo testo giusta il n. I 1 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
 
 ##### B. Godimento dei diritti civili
 
@@ -1292,7 +1294,7 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 - 22. il salario assicurabile e il reddito assicurabile (art. 79*c*),
 - 23. l’informazione degli assicurati (art. 86*b*).[^art_89a-17]
 
-[^art_89a-1]: Originario art. 89bis. Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393).
+[^art_89a-1]: Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393). Fino all’entrata della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione) il 1° gen. 2013 (RU 2011 725): art. 89<sup>bis</sup>.
 [^art_89a-2]: RS 220
 [^art_89a-3]: Nuovo testo giusta il n. II art. 2 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
 [^art_89a-4]: Abrogato dal n. III della LF del 21 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 3067; FF 1996 I 493 509).
@@ -2057,7 +2059,7 @@ Se un coniuge non adempie il suo obbligo di mantenimento, il giudice può ordina
 [^art_179-1]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
 [^art_179-2]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
-#### Titolo sesto[^titolo_sesto_del_regime_dei_beni_fra_i_c-1]: Del regime dei beni fra i coniugi
+#### Titolo sesto:[^titolo_sesto_del_regime_dei_beni_fra_i_c-1] Del regime dei beni fra i coniugi
 
 [^titolo_sesto_del_regime_dei_beni_fra_i_c-1]: Nuovo testo del titolo sesto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119). Vedi anche gli art. 9–11*a* del titolo finale, qui di seguito.
 
@@ -11171,9 +11173,12 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 
 <sup>2</sup> Le persone giuridiche già esistenti, per la cui costituzione, secondo le prescrizioni della nuova legge sarebbe necessaria l’iscrizione in un registro pubblico, devono, entro il termine di cinque anni dall’entrata in vigore della medesima, ottenere questa iscrizione, anche se non era prescritta dal diritto anteriore; decorso questo termine senza essere iscritte, la loro personalità non è più riconosciuta.
 
+<sup>2bis</sup> Le fondazioni ecclesiastiche e le fondazioni di famiglia che al momento dell’entrata in vigore della modifica del 12 dicembre 2014 (art. 52 cpv. 2) non sono iscritte nel registro di commercio conservano la personalità giuridica. Devono tuttavia farsi iscrivere nel registro di commercio entro cinque anni. Nello stabilire i requisiti dell’iscrizione, il Consiglio federale tiene conto della situazione particolare delle fondazioni ecclesiastiche.[^art_6b-2]
+
 <sup>3</sup> I diritti inerenti alla personalità sono determinati per tutte le persone giuridiche da questo codice, dal momento della sua entrata in vigore.
 
 [^art_6b-1]: Originario art. 7 e art. 6*a*.
+[^art_6b-2]: Introdotto dal n. I 1 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
 
 ###### 2. Contabilità <br>e ufficio di revisione
 
@@ -11950,18 +11955,18 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 
 ###### Art. 52
 
-<sup>1</sup> I Cantoni emanano le disposizioni di complemento di questo codice, in ispecie a riguardo della competenza delle autorità, dell’organizzazione degli uffici di stato civile, di tutela[^art_52-1] e di registro fondiario.
+<sup>1</sup> I Cantoni emanano le disposizioni di complemento di questo codice, in ispecie a riguardo della competenza delle autorità, dell’organizzazione degli uffici di stato civile, di tutela[^art_52-2] e di registro fondiario.
 
-<sup>2</sup> In quanto tali disposizioni complementari siano richieste per l’esecuzione della nuova legge, i Cantoni sono obbligati ad emanarle, e possono farlo provvisoriamente in via di regolamento.[^art_52-2]
+<sup>2</sup> In quanto tali disposizioni complementari siano richieste per l’esecuzione della nuova legge, i Cantoni sono obbligati ad emanarle, e possono farlo provvisoriamente in via di regolamento.[^art_52-3]
 
-<sup>3</sup> Le disposizioni di complemento dei Cantoni in materia di registri sottostanno all’approvazione della Confederazione.[^art_52-3]
+<sup>3</sup> Le disposizioni di complemento dei Cantoni in materia di registri sottostanno all’approvazione della Confederazione.[^art_52-4]
 
-<sup>4</sup> Le altre disposizioni di complemento dei Cantoni devono essere comunicate all’Ufficio federale di giustizia.[^art_52-4]
+<sup>4</sup> Le altre disposizioni di complemento dei Cantoni devono essere comunicate all’Ufficio federale di giustizia.[^art_52-5]
 
-[^art_52-1]: Ora: le autorità di vigilanza (vedi art. 440).
-[^art_52-2]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^art_52-3]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^art_52-4]: Introdotto dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149). Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_52-2]: Ora: le autorità di vigilanza (vedi art. 440).
+[^art_52-3]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^art_52-4]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_52-5]: Introdotto dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149). Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ##### II. Disposizioni della Confederazione in luogo dei Cantoni
 
