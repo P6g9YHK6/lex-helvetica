@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20150614/de"
-version_date: "2015-06-14"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20160101/de"
+version_date: "2016-01-01"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 14. Juni 2015)
+vom 18. April 1999 (Stand am 1. Januar 2016)
 
 ## Präambel
 
@@ -827,6 +827,14 @@ Der Bund legt Grundsätze fest über die Ausübung der Fischerei und der Jagd, i
 
 Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffentliche Werke errichten und betreiben oder ihre Errichtung unterstützen.
 
+##### Art. 81*a*[^art_81a-1] Öffentlicher Verkehr
+
+<sup>1</sup> Bund und Kantone sorgen für ein ausreichendes Angebot an öffentlichem Verkehr auf Schiene, Strasse, Wasser und mit Seilbahnen in allen Landesgegenden. Die Belange des Schienengüterverkehrs sind dabei angemessen zu berücksichtigen.
+
+<sup>2</sup> Die Kosten des öffentlichen Verkehrs werden zu einem angemessenen Teil durch die von den Nutzerinnen und Nutzern bezahlten Preise gedeckt.
+
+[^art_81a-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+
 ##### Art. 82 Strassenverkehr
 
 <sup>1</sup> Der Bund erlässt Vorschriften über den Strassenverkehr.
@@ -861,11 +869,12 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 <sup>1</sup> Der Bund kann auf dem Schwerverkehr eine leistungs- oder verbrauchsabhängige Abgabe erheben, soweit der Schwerverkehr der Allgemeinheit Kosten verursacht, die nicht durch andere Leistungen oder Abgaben gedeckt sind.
 
-<sup>2</sup> Der Reinertrag der Abgabe wird zur Deckung von Kosten verwendet, die im Zusammenhang mit dem Strassenverkehr stehen.
+<sup>2</sup> Der Reinertrag der Abgabe wird zur Deckung von Kosten verwendet, die im Zusammenhang mit dem Landverkehr stehen.[^art_85schwerverkehrsabgabe-2]
 
 <sup>3</sup> Die Kantone werden am Reinertrag beteiligt. Bei der Bemessung der Anteile sind die besonderen Auswirkungen der Abgabe in Berg- und Randgebieten zu berücksichtigen.
 
 [^art_85schwerverkehrsabgabe-1]: * Mit Übergangsbestimmung.
+[^art_85schwerverkehrsabgabe-2]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
 
 ##### Art. 86 Verbrauchssteuer auf Treibstoffen und übrige Verkehrsabgaben
 
@@ -905,6 +914,24 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 Die Gesetzgebung über den Eisenbahnverkehr, die Seilbahnen, die Schifffahrt sowie über die Luft- und Raumfahrt ist Sache des Bundes.
 
 [^art_87eisenbahnen-1]: * Mit Übergangsbestimmung.
+
+##### Art. 87*a*[^art_87aeisenbahninfrastruktur-1] Eisenbahninfrastruktur[^art_87aeisenbahninfrastruktur-2]*
+
+<sup>1</sup> Der Bund trägt die Hauptlast der Finanzierung der Eisenbahninfrastruktur.
+
+<sup>2</sup> Die Eisenbahninfrastruktur wird über einen Fonds finanziert. Dem Fonds werden folgende Mittel zugewiesen:
+
+- a. höchstens zwei Drittel des Ertrags der Schwerverkehrsabgabe nach Artikel 85;
+- b. der Ertrag aus der Mehrwertsteuererhöhung nach Artikel 130 Absatz 3bis;
+- c. 2,0 Prozent der Einnahmen aus der direkten Bundessteuer der natürlichen Personen;
+- d. 2300 Millionen Franken pro Jahr aus dem allgemeinen Bundeshaushalt; das Gesetz regelt die Indexierung dieses Betrags.
+
+<sup>3</sup> Die Kantone beteiligen sich angemessen an der Finanzierung der Eisenbahninfrastruktur. Das Gesetz regelt die Einzelheiten.
+
+<sup>4</sup> Das Gesetz kann eine ergänzende Finanzierung durch Dritte vorsehen.
+
+[^art_87aeisenbahninfrastruktur-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^art_87aeisenbahninfrastruktur-2]: * Mit Übergangsbestimmung.
 
 ##### Art. 88 Fuss- und Wanderwege
 
@@ -984,7 +1011,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 - d. Widerhandlung gegen die Bestimmungen nach den Buchstaben a–c wird mit Freiheitsstrafe bis zu drei Jahren und Geldstrafe bis zu sechs Jahresvergütungen bestraft.[^art_95privatwirtschaftliche-2]
 
 [^art_95privatwirtschaftliche-1]: * Mit Übergangsbestimmung.
-[^art_95privatwirtschaftliche-2]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 - AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
+[^art_95privatwirtschaftliche-2]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 – AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
 
 ##### Art. 96 Wettbewerbspolitik
 
@@ -1417,7 +1444,7 @@ Die Verfolgung sexueller oder pornografischer Straftaten an Kindern vor der Pube
 
 [^art_123bunverj-1]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 30. Nov. 2008 (BB vom 13. Juni 2008, BRB vom 23. Jan. 2009 – AS 2009 471; BBl 2006 3657, 2007 5369, 2008 5245, 2009 605).
 
-##### Art. 123*c*[^art_123cmassnahme-1] Massnahme nach Sexualdelikten an Kindern oder an <br>zum Widerstand unfähigen oder urteilsunfähigen Personen
+##### Art. 123*c*[^art_123cmassnahme-1] Massnahme nach Sexualdelikten an Kindern oder an zum Widerstand unfähigen oder urteilsunfähigen Personen
 
 Personen, die verurteilt werden, weil sie die sexuelle Unversehrtheit eines Kindes oder einer abhängigen Person beeinträchtigt haben, verlieren endgültig das Recht, eine berufliche oder ehrenamtliche Tätigkeit mit Minderjährigen oder Abhängigen auszuüben.
 
@@ -1490,12 +1517,15 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>3</sup> Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters-, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann in der Form eines Bundesgesetzes der Normalsatz um höchstens 1 Prozentpunkt und der reduzierte Satz um höchstens 0,3 Prozentpunkte erhöht werden.[^art_130mehrwertsteuer-4]
 
+<sup>3bis</sup> Zur Finanzierung der Eisenbahninfrastruktur werden die Sätze um 0,1 Prozentpunkte erhöht.[^art_130mehrwertsteuer-5]
+
 4 5 Prozent des nicht zweckgebundenen Ertrags werden für die Prämienverbilligung in der Krankenversicherung zu Gunsten unterer Einkommensschichten verwendet, sofern nicht durch Gesetz eine andere Verwendung zur Entlastung unterer Einkommensschichten festgelegt wird.
 
 [^art_130mehrwertsteuer-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
 [^art_130mehrwertsteuer-2]: * Mit Übergangsbestimmung.
 [^art_130mehrwertsteuer-3]: Vom 1. Jan. 2011 bis zum 31. Dez. 2017 beträgt der Sondersatz für Beherbergungsleistungen 3,8 % (Art. 25 Abs. 4 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).
 [^art_130mehrwertsteuer-4]: Vom 1. Jan. 2011 bis zum 31. Dez. 2017 betragen die Mehrwertsteuersätze 8 % (Normalsatz) und 2,5 % (ermässigter Satz) (Art. 25 Abs. 1 und 2 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).
+[^art_130mehrwertsteuer-5]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
 
 #### Art. 131 Besondere Verbrauchssteuern[^art_131besondere-1]*
 
@@ -2106,7 +2136,7 @@ Die ganz oder teilweise revidierte Bundesverfassung tritt in Kraft, wenn sie von
 
 ### 2. Kapitel: Übergangsbestimmungen
 
-#### Art. 196 Übergangsbestimmungen gemäss Bundesbeschluss <br>vom 18. Dezember 1998 über eine neue Bundesverfassung[^art_196-1]
+#### Art. 196 Übergangsbestimmungen gemäss Bundesbeschluss vom 18. Dezember 1998 über eine neue Bundesverfassung[^art_196-1]
 
 1\. Übergangsbestimmung zu Art. 84 (Alpenquerender Transitverkehr)
 
@@ -2118,18 +2148,18 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 
 <sup>2</sup> Diese Abgabe beträgt:
 
-|  | a. | für Lastwagen und Sattelmotorfahrzeuge von |  |  |
-|---|---|---|---|---|
-|  |  |  |  | Fr. |
-|  |  | – | über 3,5 bis 12 t | 650 |
-|  |  | – | über 12 bis 18 t | 2000 |
-|  |  | – | über 18 bis 26 t | 3000 |
-|  |  | – | über 26 t | 4000 |
-|  | b. | für Anhänger von |  |  |
-|  |  | – | über 3,5 bis 8 t | 650 |
-|  |  | – | über 8 bis 10 t | 1500 |
-|  |  | – | über 10 t | 2000 |
-|  | c. | für Gesellschaftswagen | 650 |  |
+|  | Fr. |
+|---|---|
+| a. für Lastwagen und Sattelmotorfahrzeuge von |  |
+| – über 3,5 bis 12 t | 650 |
+| – über 12 bis 18 t | 2000 |
+| – über 18 bis 26 t | 3000 |
+| – über 26 t | 4000 |
+| b. für Anhänger von |  |
+| – über 3,5 bis 8 t | 650 |
+| – über 8 bis 10 t | 1500 |
+| – über 10 t | 2000 |
+| c. für Gesellschaftswagen | 650 |
 
 <sup>3</sup> Die Abgabesätze können in der Form eines Bundesgesetzes angepasst werden, sofern die Strassenverkehrskosten dies rechtfertigen.
 
@@ -2147,16 +2177,9 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 
 <sup>1</sup> Die Eisenbahngrossprojekte umfassen die Neue Eisenbahn-Alpentransversale (NEAT), BAHN 2000, den Anschluss der Ost- und Westschweiz an das europäische Eisenbahn-Hochleistungsnetz sowie die Verbesserung des Lärmschutzes entlang der Eisenbahnstrecken durch aktive und passive Massnahmen.
 
-<sup>2</sup> Der Bundesrat kann zur Finanzierung der Eisenbahngrossprojekte:
+<sup>2</sup> Der Bundesrat kann zur Finanzierung der Eisenbahninfrastruktur bis zum 31. Dezember 2018 und anschliessend zur Verzinsung und zur Rückzahlung der Bevorschussung des Fonds gemäss Artikel 87*a* Absatz 2 9 Prozent des Reinertrages der zweckgebundenen Verbrauchssteuer nach Artikel 86 Absätze 1 und 4 verwenden, höchstens aber 310 Millionen Franken pro Jahr. Das Gesetz regelt die Indexierung dieses Betrags.[^art_196-4]
 
-- a. den vollen Ertrag der pauschalen Schwerverkehrsabgabe nach Artikel 196 Ziffer 2 bis zur Inkraftsetzung der leistungs- oder verbrauchsabhängigen Schwerverkehrsabgabe nach Artikel 85 verwenden und dafür die Abgabesätze bis um höchstens 100 Prozent erhöhen;
-- b. höchstens zwei Drittel des Ertrags der leistungs- oder verbrauchsabhängigen Schwerverkehrsabgabe nach Artikel 85 verwenden;
-- c. Mineralölsteuermittel nach Artikel 86 Absatz 3 Buchstabe b verwenden, um 25 Prozent der Gesamtaufwendungen für die Basislinien der NEAT zu decken;
-- d. Mittel auf dem Kapitalmarkt aufnehmen, höchstens aber 25 Prozent der Gesamtaufwendungen für die NEAT, BAHN 2000 und den Anschluss der Ost- und Westschweiz an das europäische Eisenbahn-Hochleistungsnetz;
-- e. [^art_196-4] die in Artikel 130 Absätze 1–3 festgelegten Sätze der Mehrwertsteuer um 0,1 Prozentpunkt erhöhen;
-- f. eine ergänzende Finanzierung durch Private oder durch internationale Organisationen vorsehen.
-
-<sup>3</sup> Die Finanzierung der Eisenbahngrossprojekte gemäss Absatz 1 erfolgt über einen rechtlich unselbständigen Fonds mit eigener Rechnung. Die Mittel aus den in Absatz 2 erwähnten Abgaben und Steuern werden über die Finanzrechnung des Bundes verbucht und im gleichen Jahr in den Fonds eingelegt. Der Bund kann dem Fonds Vorschüsse gewähren. Die Bundesversammlung erlässt das Fondsreglement in der Form einer Verordnung.
+<sup>3</sup> Die Eisenbahngrossprojekte nach Absatz 1 werden über den Fonds nach Artikel 87*a* Absatz 2 finanziert.[^art_196-5]
 
 <sup>4</sup> Die vier Eisenbahngrossprojekte gemäss Absatz 1 werden in der Form von Bundesgesetzen beschlossen. Für jedes Grossprojekt als Ganzes sind Bedarf und Ausführungsreife nachzuweisen. Beim NEAT-Projekt bilden die einzelnen Bauphasen Bestandteil des Bundesgesetzes. Die Bundesversammlung bewilligt die erforderlichen Mittel mit Verpflichtungskrediten. Der Bundesrat genehmigt die Bauetappen und bestimmt den Zeitplan.
 
@@ -2180,64 +2203,72 @@ Bis zum Erlass einer Bundesgesetzgebung sind die Kantone zur gegenseitigen Anerk
 
 Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfassung bestehende Regelungen beibehalten, welche zur Sicherung der Existenz bedeutender Teile eines bestimmten Zweigs des Gastgewerbes die Eröffnung von Betrieben vom Bedürfnis abhängig machen.
 
-8.[^art_196-5] …
+8.[^art_196-6] …
 
 9\. Übergangsbestimmung zu Art. 110 Abs. 3 (Bundesfeiertag)
 
 <sup>1</sup> Bis zum Inkrafttreten der geänderten Bundesgesetzgebung regelt der Bundesrat die Einzelheiten.
 
-<sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964[^art_196-6] nicht angerechnet.
+<sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964[^art_196-7] nicht angerechnet.
 
-10.[^art_196-7] …
+10.[^art_196-8] …
 
 11\. Übergangsbestimmung zu Art. 113 (Berufliche Vorsorge)
 
 Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die volle Beitragszeit verfügen, sollen je nach Höhe ihres Einkommens innert 10 bis 20 Jahren nach Inkrafttreten des Gesetzes den gesetzlich vorgeschriebenen Mindestschutz erhalten.
 
-12.[^art_196-8] …
+12.[^art_196-9] …
 
-13.[^art_196-9] Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
+13.[^art_196-10] Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
 
 Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2020 befristet.
 
-14.[^art_196-10] Übergangsbestimmung zu Art. 130 (Mehrwertsteuer)[^art_196-11]
+14.[^art_196-11] Übergangsbestimmung zu Art. 130 (Mehrwertsteuer)[^art_196-12]
 
 <sup>1</sup> Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2020 befristet.
 
 <sup>2</sup> Zur Sicherung der Finanzierung der Invalidenversicherung hebt der Bundesrat die Mehrwertsteuersätze vom 1. Januar 2011 bis 31. Dezember 2017 wie folgt an:
 
-- a. um 0,4 Prozentpunkte den Normalsatz nach Artikel 36 Absatz 3 des Bundesgesetzes vom 2. September 1999[^art_196-12] über die Mehrwertsteuer (MWSTG);
-- b. um 0,1 Prozentpunkte den reduzierten Satz nach Artikel 36 Absatz 1[^art_196-13] MWSTG;
-- c. um 0,2 Prozentpunkte den Sondersatz für Beherbergungsleistungen nach Artikel 36 Absatz 2[^art_196-14] MWSTG.[^art_196-15]
+- a. um 0,4 Prozentpunkte den Normalsatz nach Artikel 36 Absatz 3 des Bundesgesetzes vom 2. September 1999[^art_196-13] über die Mehrwertsteuer (MWSTG);
+- b. um 0,1 Prozentpunkte den reduzierten Satz nach Artikel 36 Absatz 1[^art_196-14] MWSTG;
+- c. um 0,2 Prozentpunkte den Sondersatz für Beherbergungsleistungen nach Artikel 36 Absatz 2[^art_196-15] MWSTG.[^art_196-16]
 
-<sup>3</sup> Der Ertrag aus der Anhebung nach Absatz 2 wird vollumfänglich dem Ausgleichsfonds der Invalidenversicherung zugewiesen.[^art_196-16]
+<sup>3</sup> Der Ertrag aus der Anhebung nach Absatz 2 wird vollumfänglich dem Ausgleichsfonds der Invalidenversicherung zugewiesen.[^art_196-17]
+
+<sup>4</sup> Zur Sicherung der Finanzierung der Eisenbahninfrastruktur hebt der Bundesrat die Steuersätze nach Artikel 25 des Mehrwertsteuergesetzes vom 12. Juni 2009[^art_196-18] ab 1. Januar 2018 um 0,1 Prozentpunkt an, im Fall einer Verlängerung der Frist gemäss Absatz 1 bis längstens 31. Dezember 2030.[^art_196-19]
+
+<sup>5</sup> Der Ertrag aus der Anhebung nach Absatz 4 wird vollumfänglich dem Fonds nach Artikel 87*a* zugewiesen.[^art_196-20]
 
 15\. Übergangsbestimmung zu Art. 131 (Biersteuer)
 
-Die Biersteuer wird bis zum Erlass eines Bundesgesetzes[^art_196-17] nach dem bisherigen Recht erhoben.
+Die Biersteuer wird bis zum Erlass eines Bundesgesetzes[^art_196-21] nach dem bisherigen Recht erhoben.
 
-16.[^art_196-18] …
+16.[^art_196-22] …
 
 [^art_196-1]: Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
 [^art_196-2]: SR 741.01
 [^art_196-3]: SR 641.81
-[^art_196-4]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_196-5]: Art. 106 hat seit dem 11. März 2012 eine neue Fassung.
-[^art_196-6]: SR 822.11
-[^art_196-7]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_196-8]: Art. 126 hat seit dem 2. Dez. 2001 eine neue Fassung.
-[^art_196-9]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_196-4]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^art_196-5]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^art_196-6]: Art. 106 hat seit dem 11. März 2012 eine neue Fassung.
+[^art_196-7]: SR 822.11
+[^art_196-8]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_196-9]: Art. 126 hat seit dem 2. Dez. 2001 eine neue Fassung.
 [^art_196-10]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_196-11]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
-[^art_196-12]: [AS 2000 1134 1300, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545 Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe heute: Art. 25 Abs. 1 des BG vom 12. Juni 2009 (SR 641.20).
-[^art_196-13]: Siehe heute: Art. 25 Abs. 2 des BG vom 12. Juni 2009 (SR 641.20).
-[^art_196-14]: Siehe heute: Art. 25 Abs. 4 des BG vom 12. Juni 2009 (SR 641.20).
-[^art_196-15]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
+[^art_196-11]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^art_196-12]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
+[^art_196-13]: [AS 2000 1134 1300, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545 Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe heute: Art. 25 Abs. 1 des BG vom 12. Juni 2009 (SR 641.20).
+[^art_196-14]: Siehe heute: Art. 25 Abs. 2 des BG vom 12. Juni 2009 (SR 641.20).
+[^art_196-15]: Siehe heute: Art. 25 Abs. 4 des BG vom 12. Juni 2009 (SR 641.20).
 [^art_196-16]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
-[^art_196-17]: SR 641.411. Das Biersteuergesetz vom 6. Okt. 2006 ist am 1. Juli 2007 in Kraft getreten.
-[^art_196-18]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_196-17]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
+[^art_196-18]: SR 641.20
+[^art_196-19]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^art_196-20]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^art_196-21]: SR 641.411. Das Biersteuergesetz vom 6. Okt. 2006 ist am 1. Juli 2007 in Kraft getreten.
+[^art_196-22]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 
-#### Art. 197[^art_197-1] Übergangsbestimmungen nach Annahme der Bundesverfassung <br>vom 18. April 1999
+#### Art. 197[^art_197-1] Übergangsbestimmungen nach Annahme der Bundesverfassung vom 18. April 1999
 
 1\. Beitritt der Schweiz zur UNO
 
@@ -2268,7 +2299,7 @@ Die schweizerische Landwirtschaft bleibt für die Dauer von fünf Jahren nach An
 - a. gentechnisch veränderte vermehrungsfähige Pflanzen, Pflanzenteile und Saatgut, welche für die landwirtschaftliche, gartenbauliche oder forstwirtschaftliche Anwendung in der Umwelt bestimmt sind;
 - b. gentechnisch veränderte Tiere, welche für die Produktion von Lebensmitteln und anderen landwirtschaftlichen Erzeugnissen bestimmt sind.
 
-8.[^art_197-14] Übergangsbestimmung zu Art. 121 (Aufenthalt und Niederlassung von <br>Ausländerinnen und Ausländern)
+8.[^art_197-14] Übergangsbestimmung zu Art. 121 (Aufenthalt und Niederlassung von Ausländerinnen und Ausländern)
 
 Der Gesetzgeber hat innert fünf Jahren seit Annahme von Artikel 121 Absätze 3–6 durch Volk und Stände die Tatbestände nach Artikel 121 Absatz 3 zu definieren und zu ergänzen und die Strafbestimmungen bezüglich illegaler Einreise nach Artikel 121 Absatz 6 zu erlassen.
 
@@ -2305,7 +2336,7 @@ Datum des Inkrafttretens: 1. Januar 2000[^art_197-18]
 [^art_197-13]: Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005 (BB vom 17. Juni 2005, BRB vom 19. Jan. 2006 – AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061).
 [^art_197-14]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
 [^art_197-15]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
-[^art_197-16]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 - AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
+[^art_197-16]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 – AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
 [^art_197-17]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
 [^art_197-18]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
 
@@ -2362,7 +2393,7 @@ Die arabischen Zahlen beziehen sich auf die Artikelnummern, römische Ziffern au
 
 Die Hinweise sind bloss informell und haben keine rechtliche Verbindlichkeit.
 
-A
+### A
 
 Aargau 1
 
@@ -2602,7 +2633,7 @@ Autonomie
 - – der Kantone 3, 43, 47
 - – in der Programmgestaltung 93
 
-B
+### B
 
 Backmehl 196 Ziff. 6
 
@@ -2853,13 +2884,13 @@ Bürger, Bürgerinnen 2
 
 Bürgerrecht 37, 38
 
-C
+### C
 
 Chancengleichheit 2
 
 Chemikalien 104, 118
 
-D
+### D
 
 Dasein, menschenwürdiges 12
 
@@ -2915,7 +2946,7 @@ Durchgangsverkehr 84, 196 Ziff. 1
 
 Durchsetzung des Bundesrechts 49, 173
 
-E
+### E
 
 Ehe 14
 
@@ -2988,8 +3019,9 @@ Einzelakte 173
 
 Eisenbahnen
 
-- – allgemein 87, 196 Ziff. 3
-- – Eisenbahngrossprojekte 196 Ziff. 3
+- – allgemein 87*a*, 87, 196 Ziff. 3
+- – Eisenbahngrossprojekte 87*a*, 196 Ziff. 3
+- – Eisenbahninfrastruktur 87*a*
 - – Eisenbahnverkehr 87, 196 Ziff. 3
 
 Eizellen 119
@@ -3076,7 +3108,7 @@ Evaluation 170
 
 Existenzbedarf 112, 112*a*, 196 Ziff. 10
 
-F
+### F
 
 Fahrzeuge, Energieverbrauch der 89
 
@@ -3178,7 +3210,7 @@ Fürsorgeeinrichtungen 196 Ziff. 8
 
 Fusswege 88
 
-G
+### G
 
 Garantien der Kantone 189
 
@@ -3352,7 +3384,7 @@ Güter, lebenswichtige 102, 196 Ziff. 6
 
 Gütertransitverkehr 84, 196 Ziff. 1
 
-H
+### H
 
 Haft 31
 
@@ -3412,7 +3444,7 @@ Höchstrente 112
 
 Humanbereich der Gentechnologie 119
 
-I
+### I
 
 Immunität 162
 
@@ -3471,7 +3503,7 @@ Investitionshilfen 104
 
 Italienisch 4, 70
 
-J
+### J
 
 Ja, doppeltes 139*b*, Ziff. II
 
@@ -3492,7 +3524,7 @@ Jugendsport 68
 
 Jura 1
 
-K
+### K
 
 Kammern 148
 
@@ -3641,7 +3673,7 @@ Kunstfreiheit 21
 
 Kursäle 196 Ziff. 8
 
-L
+### L
 
 Land
 
@@ -3721,7 +3753,7 @@ Luftverkehr 86
 
 Luzern 1
 
-M
+### M
 
 Mangellagen 102
 
@@ -3831,7 +3863,7 @@ Mutterschaft 41
 
 Mutterschaftsversicherung 116
 
-N
+### N
 
 Nachhaltigkeit (Präambel), 2, 73
 
@@ -3896,7 +3928,7 @@ Nutzung
 - – des Wassers 76
 - – der Gewässer 76
 
-O
+### O
 
 Oberaufsicht
 
@@ -3904,6 +3936,8 @@ Oberaufsicht
 - – über die Strassen 82
 
 Obwalden 1
+
+Öffentlicher Verkehr 81*a*
 
 Öffentlichkeit der Gerichtsverhandlung 30
 
@@ -3947,7 +3981,7 @@ Organismen 118, 120, 197 Ziff. 7
 
 Ortsbilder 78
 
-P
+### P
 
 Pädophile 123*c*
 
@@ -4011,7 +4045,7 @@ Prozessrecht
 - – Zivilrecht 122
 - – Strafrecht 123
 
-R
+### R
 
 Rabatte, konjunkturstabilisierende 100
 
@@ -4144,7 +4178,7 @@ Rücksichtnahme
 - – allgemein (Präambel)
 - – von Bund und Kantonen, gegenseitige 44
 
-S
+### S
 
 Sachleistungen 112
 
@@ -4252,7 +4286,10 @@ Sonntag 110, 196 Ziff. 9
 
 Souveränität der Kantone 3
 
-Sozialversicherungen 40
+Sozialversicherungen 111ff
+
+- – Unterstützung der Auslandschweizerinnen und Auslandschweizer 40
+- – missbräuchlicher Bezug von Leistungen durch Ausländerinnen und Ausländer 121
 
 Sozialziele 41
 
@@ -4403,7 +4440,7 @@ Subventionsbestimmungen 159
 
 Suchtprobleme, Bekämpfung der 131
 
-T
+### T
 
 Tabaksteuer 112, 131
 
@@ -4469,7 +4506,7 @@ Treu und Glauben 5, 9
 
 Truppen, Aufgebot in dringlichen Fällen 185
 
-U
+### U
 
 Übergangsbestimmung 196
 
@@ -4557,7 +4594,7 @@ Urteilsfähigkeit
 
 Urteilsverkündung 30
 
-V
+### V
 
 Verantwortung
 
@@ -4605,6 +4642,7 @@ Verkehr
 - – Zuständigkeiten des Bundes 82–88, 196 Ziff. 2
 - – internationaler 86
 - – kombinierter 84, 86, 196 Ziff. 1
+- – öffentlicher 81*a*
 - – Trennung 86
 - – Verkehrsabgaben 82, 85, 86
 
@@ -4725,7 +4763,7 @@ Vorsorge, berufliche 111, 113, 196 Ziff. 11
 
 Vorsorgeeinrichtung 113
 
-W
+### W
 
 Waadt 1
 
@@ -4854,13 +4892,13 @@ Wohnungssuchende 41
 
 Würde 7, 118*b*, 120
 
-Z
+### Z
 
 Zensur 17
 
 Zentralbank 99
 
-<br>Zivilklage 30
+Zivilklage 30
 
 Zivilprozessrecht 122
 

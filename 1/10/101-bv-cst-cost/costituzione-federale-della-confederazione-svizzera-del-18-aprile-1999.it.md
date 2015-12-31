@@ -3,17 +3,17 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20150614/it"
-version_date: "2015-06-14"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20160101/it"
+version_date: "2016-01-01"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
 source_format: "doc"
 ---
 
-# Costituzione federale della Confederazione Svizzera
+# Costituzione federale <br>della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 14 giugno 2015)
+del 18 aprile 1999 (Stato 1° gennaio 2016)
 
 ## Preambolo
 
@@ -31,7 +31,7 @@ Coscienti delle acquisizioni comuni nonché delle loro responsabilità verso le 
 
 Consci che libero è soltanto chi usa della sua libertà e che la forza di un popolo si commisura al benessere dei più deboli dei suoi membri,
 
-*si sono dati la presente Costituzione*[^preambolo-1]*:*
+*si sono dati la presente Costituzione*[^preambolo-1]:
 
 [^preambolo-1]: Accettata nella votazione popolare del 18 apr. 1999 (DF del 18 dic. 1998, DCF dell’11 ago. 1999 – RU 1999 2556; FF 1997 I 1, 1999 151 4968).
 
@@ -827,6 +827,14 @@ La Confederazione emana principi sull’esercizio della pesca e della caccia, in
 
 Nell’interesse del Paese o di una sua gran parte, la Confederazione può realizzare e gestire opere pubbliche o sostenerne la realizzazione.
 
+##### Art. 81*a*[^art_81atrasporti-1] Trasporti pubblici
+
+<sup>1</sup> La Confederazione e i Cantoni provvedono a un’offerta sufficiente in materia di trasporti pubblici su strada, per ferrovia, vie d’acqua e filovia in tutte le regioni del Paese. Al riguardo va tenuto conto in misura adeguata del trasporto di merci per ferrovia.
+
+<sup>2</sup> I costi dei trasporti pubblici sono coperti in misura adeguata dai prezzi pagati dagli utenti dei trasporti pubblici.
+
+[^art_81atrasporti-1]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
+
 ##### Art. 82 Circolazione stradale
 
 <sup>1</sup> La Confederazione emana prescrizioni sulla circolazione stradale.
@@ -861,11 +869,12 @@ Nell’interesse del Paese o di una sua gran parte, la Confederazione può reali
 
 <sup>1</sup> La Confederazione può riscuotere sul traffico pesante una tassa commisurata alle prestazioni o al consumo, per quanto tale traffico causi alla collettività costi che non possono essere coperti con altre prestazioni o tasse.
 
-<sup>2</sup> Il prodotto netto della tassa è impiegato per coprire le spese connesse al traffico stradale.
+<sup>2</sup> Il prodotto netto della tassa è impiegato per coprire le spese connesse ai trasporti terrestri.[^art_85tassa-2]
 
 <sup>3</sup> Una parte del prodotto netto è devoluta ai Cantoni. Per il calcolo delle quote cantonali si considerano le particolari ripercussioni della tassa nelle regioni di montagna e periferiche.
 
 [^art_85tassa-1]: * Con disposizione transitoria.
+[^art_85tassa-2]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
 
 ##### Art. 86 Imposta di consumo sui carburanti e altre tasse sul traffico
 
@@ -902,9 +911,26 @@ Nell’interesse del Paese o di una sua gran parte, la Confederazione può reali
 
 ##### Art. 87 Ferrovie e altri mezzi di trasporto[^art_87ferrovie-1]*
 
-La legislazione sui trasporti ferroviari, sulle filovie, sulla navigazione nonché <br>sull’aviazione e l’astronautica compete alla Confederazione.
+La legislazione sui trasporti ferroviari, sulle filovie, sulla navigazione nonché sull’aviazione e l’astronautica compete alla Confederazione.
 
 [^art_87ferrovie-1]: * Con disposizione transitoria.
+
+##### Art. 87*a*[^art_87ainfrastruttura-1] Infrastruttura ferroviaria
+
+<sup>1</sup> La Confederazione assume l’onere maggiore del finanziamento dell’infrastruttura ferroviaria.
+
+<sup>2</sup> L’infrastruttura ferroviaria è finanziata mediante un fondo. A tale fondo sono assegnati i mezzi seguenti:
+
+- a. al massimo due terzi del prodotto della tassa sul traffico pesante di cui all’articolo 85;
+- b. il prodotto dell’aumento dell’imposta sul valore aggiunto di cui all’articolo 130 capoverso 3bis;
+- c. il 2 per cento delle entrate provenienti dall’imposta federale diretta sul reddito delle persone fisiche;
+- d. 2300 milioni di franchi all’anno dal bilancio generale della Confederazione; la legge disciplina l’indicizzazione di questo importo.
+
+<sup>3</sup> I Cantoni partecipano in misura adeguata al finanziamento dell’infrastruttura ferroviaria. La legge disciplina i dettagli.
+
+<sup>4</sup> La legge può prevedere un finanziamento complementare da parte di terzi.
+
+[^art_87ainfrastruttura-1]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
 
 ##### Art. 88 Sentieri e percorsi pedonali
 
@@ -1110,7 +1136,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 
 #### Sezione 8: Alloggio, lavoro, sicurezza sociale e sanità
 
-##### Art. 108 Promozione della costruzione d’abitazioni e dell’accesso <br>alla proprietà
+##### Art. 108 Promozione della costruzione d’abitazioni e dell’accesso alla proprietà
 
 <sup>1</sup> La Confederazione promuove la costruzione d’abitazioni e l’acquisto in proprietà di appartamenti e case per il fabbisogno privato personale, nonché l’attività di enti e organizzazioni dediti alla costruzione d’abitazioni a scopi d’utilità pubblica.
 
@@ -1411,13 +1437,13 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 [^art_123a-1]: Accettato nella votazione popolare dell’8 feb. 2004, in vigore dall’8 feb. 2004 (DF del 20 giu. 2003, DCF del 21 apr. 2004 – RU 2004 2341; FF 2000 2947, 2001 3063, 2003 3833, 2004 1935).
 
-##### Art. 123*b*[^art_123bimprescrittibilit-1] Imprescrittibilità dell’azione penale e della pena per <br>gli autori di reati sessuali o di pornografia commessi su <br>fanciulli impuberi
+##### Art. 123*b*[^art_123bimprescrittibilit-1] Imprescrittibilità dell’azione penale e della pena per gli autori di reati sessuali o di pornografia commessi su fanciulli impuberi
 
 L’azione penale e la pena per i reati sessuali o di pornografia commessi su fanciulli impuberi sono imprescrittibili.
 
 [^art_123bimprescrittibilit-1]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008 (DF del 13 giu. 2008, DCF del 23 gen. 2009 – RU 2009 471; FF 2006 3529, 2007 4931, 2008 4577, 2009 483).
 
-##### Art. 123*c*[^art_123cmisura-1] Misura conseguente ai reati sessuali commessi su fanciulli <br>o su persone inette a resistere o incapaci di discernimento
+##### Art. 123*c*[^art_123cmisura-1] Misura conseguente ai reati sessuali commessi su fanciulli o su persone inette a resistere o incapaci di discernimento
 
 Chi è condannato per aver leso l’integrità sessuale di un fanciullo o di una persona dipendente è definitivamente privato del diritto di esercitare un’attività professionale od onorifica a contatto con minorenni o persone dipendenti.
 
@@ -1490,12 +1516,15 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 <sup>3</sup> Se, a causa dell’evolversi della piramide delle età, il finanziamento dell’assicurazione vecchiaia, superstiti e invalidità non fosse più garantito, l’aliquota normale può essere maggiorata di 1 punto percentuale al massimo e l’aliquota ridotta di 0,3 punti percentuali al massimo mediante legge federale.[^art_130imposta-4]
 
+<sup>3bis</sup> Per finanziare l’infrastruttura ferroviaria le aliquote sono aumentate di 0,1 punti percentuali.[^art_130imposta-5]
+
 <sup>4</sup> Il 5 per cento del gettito d’imposta la cui destinazione non è vincolata è impiegato per la riduzione dei premi dell’assicurazione malattie a favore delle classi di reddito inferiori, per quanto non si stabilisca per legge un’altra utilizzazione volta a sgravare queste classi di reddito.
 
 [^art_130imposta-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
 [^art_130imposta-2]: * Con disposizione transitoria.
 [^art_130imposta-3]: Dal 1° gen. 2011 al 31 dic. 2017 l’aliquota speciale per le prestazioni del settore alberghiero ammonta al 3,8 % (art. 25 cpv. 4 della legge del 12 giu. 2009 sull’IVA - RS 641.20).
 [^art_130imposta-4]: Dal 1° gen. 2011 al 31 dic. 2017 l’aliquota normale ammonta all’8 % e l’aliquota ridotta al 2,5 % (art. 25 cpv. 1 e 2 della legge del 12 giu. 2009 sull’IVA - RS 641.20).
+[^art_130imposta-5]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
 
 #### Art. 131 Imposte speciali di consumo[^art_131imposte-1]
 
@@ -1569,7 +1598,7 @@ I partiti partecipano alla formazione dell’opinione e della volontà popolari.
 
 [^art_138iniziativa-1]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF del 4 ott. 2002, DCF del 25 mar. 2003, DF del 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
 
-#### Art. 139[^art_139iniziativa-1] Iniziativa popolare per la revisione parziale <br>della Costituzione federale
+#### Art. 139[^art_139iniziativa-1] Iniziativa popolare per la revisione parziale della Costituzione federale
 
 1 100 000 aventi diritto di voto possono chiedere la revisione parziale della Costituzione entro diciotto mesi dalla pubblicazione ufficiale della relativa iniziativa.
 
@@ -1587,7 +1616,7 @@ I partiti partecipano alla formazione dell’opinione e della volontà popolari.
 
 [^art_139a-1]: Accettato nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogato nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questo art. non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
 
-#### Art. 139*b*[^art_139bprocedura-1] Procedura in caso di votazione su un’iniziativa e sul relativo <br>controprogetto
+#### Art. 139*b*[^art_139bprocedura-1] Procedura in caso di votazione su un’iniziativa e sul relativo controprogetto
 
 <sup>1</sup> Gli aventi diritto di voto si pronunciano nel contempo sull’iniziativa e sul controprogetto.[^art_139bprocedura-2]
 
@@ -2036,7 +2065,7 @@ Il Consiglio federale sottopone all’Assemblea federale disegni di atti legisla
 
 <sup>4</sup> Gli atti dell’Assemblea federale e del Consiglio federale non possono essere impugnati presso il Tribunale federale. Le eccezioni sono stabilite dalla legge.
 
-[^art_189competenze-1]: Accettata nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogata nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questo cpv. non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
+[^art_189competenze-1]: Accettata nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogato nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questo cpv. non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
 
 #### Art. 190 Diritto determinante
 
@@ -2118,17 +2147,17 @@ Il trasferimento del trasporto merci di transito dalla strada alla ferrovia deve
 
 <sup>2</sup> La tassa ammonta a:
 
-| a. | per gli autocarri e i veicoli articolati: | Fr. |
-|---|---|---|
-|  | – di oltre 3,5 fino a 12 tonnellate | 650 |
-|  | – di oltre 12 fino a 18 tonnellate | 2000 |
-|  | – di oltre 18 fino a 26 tonnellate | 3000 |
-|  | – di oltre 26 tonnellate | 4000 |
-| b. | per i rimorchi: |  |
-|  | – di oltre 3,5 fino a 8 tonnellate | 650 |
-|  | – di oltre 8 fino a 10 tonnellate | 1500 |
-|  | – di oltre 10 tonnellate | 2000 |
-| c. | per gli autobus: | 650 |
+| a. per gli autocarri e i veicoli articolati: | Fr. |
+|---|---|
+| – di oltre 3,5 fino a 12 tonnellate | 650 |
+| – di oltre 12 fino a 18 tonnellate | 2000 |
+| – di oltre 18 fino a 26 tonnellate | 3000 |
+| – di oltre 26 tonnellate | 4000 |
+| b. per i rimorchi: |  |
+| – di oltre 3,5 fino a 8 tonnellate | 650 |
+| – di oltre 8 fino a 10 tonnellate | 1500 |
+| – di oltre 10 tonnellate | 2000 |
+| c. per gli autobus: | 650 |
 
 <sup>3</sup> L’ammontare della tassa può essere adattato mediante legge federale, sempreché i costi del traffico stradale lo giustifichino.
 
@@ -2146,16 +2175,9 @@ Il trasferimento del trasporto merci di transito dalla strada alla ferrovia deve
 
 <sup>1</sup> I grandi progetti ferroviari comprendono la nuova ferrovia transalpina (NFTA), Ferrovia 2000, il raccordo della Svizzera orientale e occidentale alla rete ferroviaria europea ad alta velocità e il miglioramento, per mezzo di provvedimenti attivi e passivi, della protezione contro l’inquinamento fonico lungo le tratte ferroviarie.
 
-<sup>2</sup> Per finanziare i grandi progetti ferroviari il Consiglio federale può:
+<sup>2</sup> Per finanziare l’infrastruttura ferroviaria fino al 31 dicembre 2018 e in seguito per rimunerare e rimborsare gli anticipi al fondo secondo l’articolo 87*a* capoverso 2 il Consiglio federale può utilizzare il 9 per cento del prodotto netto dell’imposta di consumo a destinazione vincolata di cui all’articolo 86 capoversi 1 e 4, ma al massimo 310 milioni di franchi all’anno. La legge disciplina l’indicizzazione di questo importo.[^art_196disposizioni-4]
 
-- a. fino all’entrata in vigore della tassa sul traffico pesante commisurata alle prestazioni o al consumo di cui all’articolo 85, utilizzare l’intero prodotto della tassa forfetaria sul traffico pesante di cui all’articolo 196 numero 2 e, a tal fine, al massimo raddoppiare le aliquote;
-- b. utilizzare al massimo due terzi del prodotto della tassa sul traffico pesante commisurata alle prestazioni o al consumo di cui all’articolo 85;
-- c. utilizzare fondi provenienti dall’imposta sugli oli minerali di cui all’articolo 86 capoverso 3 lettera b per coprire nella misura del 25 per cento le spese globali per le linee di base della NFTA;
-- d. prelevare fondi sul mercato dei capitali, ma al massimo fino a concorrenza del 25 per cento delle spese globali della NFTA, di Ferrovia 2000 e del raccordo della Svizzera orientale e occidentale alla rete ferroviaria europea ad alta velocità;
-- e. [^art_196disposizioni-4] aumentare di 0,1 punti percentuali le aliquote dell’imposta sul valore aggiunto stabilite nell’articolo 130 capoversi 1–3;
-- f. avvalersi di possibili sistemi di finanziamento comportanti un contributo complementare privato o realizzato grazie a organizzazioni internazionali.
-
-<sup>3</sup> Il finanziamento dei grandi progetti ferroviari conformemente al capoverso 1 è garantito da un fondo giuridicamente dipendente e dotato di contabilità propria. Gli introiti risultanti dalle tasse e imposte menzionate nel capoverso 2 sono contabilizzati nel conto finanziario della Confederazione e attribuiti al fondo nel medesimo anno. La Confederazione può concedere anticipi al fondo. L’Assemblea federale emana il regolamento del fondo per mezzo di un’ordinanza.
+<sup>3</sup> Il finanziamento dei grandi progetti ferroviari conformemente al capoverso 1 avviene tramite il fondo di cui all’articolo 87*a* capoverso 2.[^art_196disposizioni-5]
 
 <sup>4</sup> I quattro grandi progetti ferroviari previsti nel capoverso 1 sono decisi mediante leggi federali. Occorre provare la necessità e la realizzabilità di ogni grande progetto nel suo insieme. Per il progetto NFTA ogni diversa fase di costruzione è integrata nella legge federale. L’Assemblea federale stanzia i necessari mezzi finanziari mediante crediti d’impegno. Il Consiglio federale approva le tappe dei lavori e stabilisce le scadenze.
 
@@ -2179,62 +2201,70 @@ Fino all’emanazione della pertinente legislazione federale, i Cantoni sono ten
 
 Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i Cantoni possono mantenere i loro disciplinamenti che, per assicurare l’esistenza di parti significative di un determinato ramo dell’industria alberghiera e della ristorazione, subordinano alla prova del bisogno l’apertura di nuovi esercizi pubblici.
 
-8\. ...[^art_196disposizioni-5]
+8\. ...[^art_196disposizioni-6]
 
 9\. Disposizione transitoria dell’art. 110 cpv. 3 (Festa nazionale)
 
 <sup>1</sup> Sino all’entrata in vigore della nuova legislazione federale, il Consiglio federale disciplina i particolari.
 
-<sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi secondo l’articolo 18 capoverso 2 della legge del 13 marzo 1964[^art_196disposizioni-6] sul lavoro.
+<sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi secondo l’articolo 18 capoverso 2 della legge del 13 marzo 1964[^art_196disposizioni-7] sul lavoro.
 
-10\. …[^art_196disposizioni-7]
+10\. …[^art_196disposizioni-8]
 
 11\. Disposizione transitoria dell’art. 113 (Previdenza professionale)
 
 Gli assicurati che appartengono alla generazione d’entrata e che non dispongono pertanto di un periodo intero di contribuzione devono poter beneficiare della protezione minima prescritta dalla legge, a seconda dell’importo del loro reddito, entro 10–20 anni dall’entrata in vigore di quest’ultima.
 
-12\. ...[^art_196disposizioni-8]
+12\. ...[^art_196disposizioni-9]
 
-13.[^art_196disposizioni-9] Disposizione transitoria dell’art. 128 (Durata della riscossione dell’imposta)
+13.[^art_196disposizioni-10] Disposizione transitoria dell’art. 128 (Durata della riscossione dell’imposta)
 
 La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2020.
 
-14.[^art_196disposizioni-10] Disposizioni transitorie ad art. 130 (Imposta sul valore aggiunto)[^art_196disposizioni-11]
+14.[^art_196disposizioni-11] Disposizioni transitorie ad art. 130 (Imposta sul valore aggiunto)[^art_196disposizioni-12]
 
 <sup>1</sup> La facoltà di riscuotere l’imposta sul valore aggiunto decade alla fine del 2020.
 
 <sup>2</sup> Per garantire il finanziamento dell’assicurazione invalidità, il Consiglio federale aumenta le aliquote dell’imposta sul valore aggiunto, dal 1° gennaio 2011 al 31 dicembre 2017, come segue:
 
-- a. di 0,4 punti percentuali l’aliquota normale secondo l’articolo 36 capoverso 3 della legge federale del 2 settembre 1999[^art_196disposizioni-12] concernente l’imposta sul valore aggiunto (legge sull’IVA);
-- b. di 0,1 punti percentuali l’aliquota ridotta secondo l’articolo 36 capoverso 1 della legge sull’IVA[^art_196disposizioni-13];
-- c. di 0,2 punti percentuali l’aliquota speciale applicabile alle prestazioni nel settore alberghiero secondo l’articolo 36 capoverso 2 della legge sull’IVA[^art_196disposizioni-14].[^art_196disposizioni-15]
+- a. di 0,4 punti percentuali l’aliquota normale secondo l’articolo 36 capoverso 3 della legge federale del 2 settembre 1999[^art_196disposizioni-13] concernente l’imposta sul valore aggiunto (legge sull’IVA);
+- b. di 0,1 punti percentuali l’aliquota ridotta secondo l’articolo 36 capoverso 1 della legge sull’IVA[^art_196disposizioni-14];
+- c. di 0,2 punti percentuali l’aliquota speciale applicabile alle prestazioni nel settore alberghiero secondo l’articolo 36 capoverso 2 della legge sull’IVA[^art_196disposizioni-15].[^art_196disposizioni-16]
 
-<sup>3</sup> Il provento dell’aumento secondo il capoverso 2 è devoluto integralmente al fondo di compensazione dell’assicurazione invalidità.[^art_196disposizioni-16]
+<sup>3</sup> Il provento dell’aumento secondo il capoverso 2 è devoluto integralmente al fondo di compensazione dell’assicurazione invalidità.[^art_196disposizioni-17]
+
+<sup>4</sup> Per garantire il finanziamento dell’infrastruttura ferroviaria, dal 1° gennaio 2018 il Consiglio federale aumenta di 0,1 punti percentuali le aliquote secondo l’articolo 25 della legge del 12 giugno 2009[^art_196disposizioni-18] sull’IVA; in caso di proroga del termine di cui al capoverso 1, l’aumento si applica al più tardi sino al 31 dicembre 2030.[^art_196disposizioni-19]
+
+<sup>5</sup> Il provento dell’aumento secondo il capoverso 4 è devoluto integralmente al fondo di cui all’articolo 87*a.*[^art_196disposizioni-20]
 
 15\. Disposizione transitoria dell’art. 131 (Imposta sulla birra)
 
-Fino all’emanazione della nuova legge federale[^art_196disposizioni-17], l’imposta sulla birra è riscossa secondo il diritto anteriore.
+Fino all’emanazione della nuova legge federale[^art_196disposizioni-21], l’imposta sulla birra è riscossa secondo il diritto anteriore.
 
-16\. …[^art_196disposizioni-18]
+16\. …[^art_196disposizioni-22]
 
 [^art_196disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
 [^art_196disposizioni-2]: RS 741.01
 [^art_196disposizioni-3]: RS 641.81
-[^art_196disposizioni-4]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
-[^art_196disposizioni-5]: L’art. 106 ha un nuovo testo dall’11 mar. 2012, le disp. trans sono prive d’oggetto.
-[^art_196disposizioni-6]: RS 822.11
-[^art_196disposizioni-7]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_196disposizioni-8]: L’art. 126 ha un nuovo testo dal 2 dic. 2001, le disp. trans. sono prive d’oggetto.
-[^art_196disposizioni-9]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
+[^art_196disposizioni-4]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
+[^art_196disposizioni-5]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
+[^art_196disposizioni-6]: L’art. 106 ha un nuovo testo dall’11 mar. 2012, le disp. trans. sono prive d’oggetto.
+[^art_196disposizioni-7]: RS 822.11
+[^art_196disposizioni-8]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_196disposizioni-9]: L’art. 126 ha un nuovo testo dal 2 dic. 2001, le disp. trans. sono prive d’oggetto.
 [^art_196disposizioni-10]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
-[^art_196disposizioni-11]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
-[^art_196disposizioni-12]: [RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2, 2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637 all. n. II 5. RU 2009 5203 art. 110]. Vedi ora l’art. 25 cpv. 1 della LF del 12 giu. 2009 (RS 641.20)
-[^art_196disposizioni-13]: Vedi ora l’art. 25 cpv. 2 della LF del 12 giu. 2009 (RS 641.20)
-[^art_196disposizioni-14]: Vedi ora l’art. 25 cpv. 4 della LF del 12 giu. 2009 (RS 641.20)
-[^art_196disposizioni-15]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
+[^art_196disposizioni-11]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
+[^art_196disposizioni-12]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
+[^art_196disposizioni-13]: [RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2, 2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637 all. n. II 5. RU 2009 5203 art. 110]. Vedi ora l’art. 25 cpv. 1 della LF del 12 giu. 2009 (RS 641.20)
+[^art_196disposizioni-14]: Vedi ora l’art. 25 cpv. 2 della LF del 12 giu. 2009 (RS 641.20)
+[^art_196disposizioni-15]: Vedi ora l’art. 25 cpv. 4 della LF del 12 giu. 2009 (RS 641.20)
 [^art_196disposizioni-16]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
-[^art_196disposizioni-17]: RS 641.411. La L del 6 ott. 2006 è entrata in vigore il 1° lug. 2007.
-[^art_196disposizioni-18]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_196disposizioni-17]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
+[^art_196disposizioni-18]: RS 641.20
+[^art_196disposizioni-19]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
+[^art_196disposizioni-20]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
+[^art_196disposizioni-21]: RS 641.411. La L del 6 ott. 2006 è entrata in vigore il 1° lug. 2007.
+[^art_196disposizioni-22]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 
 #### Art. 197[^art_197disposizioni-1] Disposizioni transitorie successive all’accettazione <br>della Costituzione federale del 18 aprile 1999
 
@@ -2246,7 +2276,7 @@ Fino all’emanazione della nuova legge federale[^art_196disposizioni-17], l’i
 
 2.[^art_197disposizioni-3] Disposizione transitoria dell’art. 62 (Scuola)
 
-Dall’entrata in vigore del decreto federale del 3 ottobre 2003[^art_197disposizioni-4] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, questi ultimi assumono, fino all’adozione di una propria strategia in materia di istruzione scolastica speciale ma almeno per tre anni, le prestazioni dell’assicurazione invalidità in materia di istruzione scolastica speciale (inclusa quella precoce di natura pedagogico-terapeutica secondo l’art. 19 della LF del 19 giu. 1959[^art_197disposizioni-5] sull’assicurazione per l’invalidità).
+Dall’entrata in vigore del decreto federale del 3 ottobre 2003[^art_197disposizioni-4] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, questi ultimi assumono, fino all’adozione di una propria strategia in materia di istruzione scolastica speciale ma almeno per tre anni, le prestazioni dell’assicurazione invalidità in materia di istruzione scolastica speciale (inclusa quella precoce di natura pedagogico–terapeutica secondo l’art. 19 della LF del 19 giu. 1959[^art_197disposizioni-5] sull’assicurazione per l’invalidità).
 
 3.[^art_197disposizioni-6] Disposizione transitoria dell’art. 83 (Strade nazionali)
 
@@ -2308,7 +2338,7 @@ Data dell’entrata in vigore: 1° gennaio 2000[^art_197disposizioni-18]
 [^art_197disposizioni-17]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU 2014 1391; FF 2011 5663, 2012 3451, 2013 275 6303, 2014 3511).
 [^art_197disposizioni-18]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784).
 
-### Disposizioni finali del Decreto federale del 18 dicembre 1998
+## Disposizioni finali del Decreto federale del 18 dicembre 1998
 
 II
 
@@ -2350,13 +2380,18 @@ IV
 
 2 L’Assemblea federale ne determina l’entrata in vigore.
 
-Indice analitico
+[^disposizioni_finali_del_decreto_federale-1]: [RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II 1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+[^disposizioni_finali_del_decreto_federale-2]: Art. 105
+[^disposizioni_finali_del_decreto_federale-3]: Art. 86 cpv. 2
+[^disposizioni_finali_del_decreto_federale-4]: Ora art. 139*b*
+
+## Indice analitico
 
 I numeri arabi si riferiscono agli articoli e i numeri romani alle disposizioni finali del Decreto federale del 18 dicembre 1998.
 
 Le indicazioni sono solo informali e non sono giuridicamente vincolanti.
 
-A
+### A
 
 Abitazioni 41, 108–109
 
@@ -2426,6 +2461,12 @@ Aiuto
 Alcol 105, 131, 196 n. 15, cifra II
 
 Alimenti 118
+
+Aliquita
+
+- – armonizzazione fiscale 129
+- – imposta sul valore aggiunto 130
+- – imposte dirette 128
 
 Alpi
 
@@ -2525,7 +2566,9 @@ Assicurazioni obbligatorie 112, 113, 116, 117, 196 n. 11
 
 Assicurazioni private 98
 
-Assicurazioni sociali 40
+Assicurazioni sociali 111 ss
+
+- – svizzeri all’estero 40
 
 Assistenza
 
@@ -2597,7 +2640,7 @@ Aziende
 
 Azioni civili 30
 
-B
+### B
 
 Bacini di accumulazione 76
 
@@ -2639,7 +2682,7 @@ Buona fede 5, 9
 
 Budget 126, 167, 156, 183
 
-C
+### C
 
 Caccia 79
 
@@ -2929,6 +2972,7 @@ Corte penale 191*a*
 Costi
 
 - – abitativi 108
+- – dei trasporti pubblici 81*a*
 - – per la protezione dell’ambiente 74
 
 Costituzione federale
@@ -2965,7 +3009,7 @@ Cure 41
 
 - – mediche di base 117*a*
 
-D
+### D
 
 Danni
 
@@ -3148,7 +3192,7 @@ Durata del mandato
 
 Durata di validità delle leggi federali 140, 141
 
-E
+### E
 
 Economia
 
@@ -3260,7 +3304,7 @@ Età 8, 41
 
 Evoluzione dei prezzi, adattamento delle rendite alla 112
 
-F
+### F
 
 Fabbisogno 112, 108
 
@@ -3294,8 +3338,10 @@ Ferrovie
 
 - – grandi progetti ferroviari 196 n. 3
 - – in generale 87, 196 n. 3
+- – infrastruttura ferroviaria 87*a*
 - – protezione contro l’inquinamento fonico 196 n. 3
 - – traffico ferroviario 87, 196 n. 3
+- – trasporto di merci per 81*a*
 
 Fertilizzanti 104
 
@@ -3304,6 +3350,18 @@ Festa nazionale, giorno della 110, 196 n. 9
 Filovie 87
 
 Finanze pubbliche 100, 167, 183
+
+Finanziamento
+
+- – autonomia dei Cantoni 47
+- – dell’assicurazione vecchiaia, superstiti e invalidità 130
+- – dell’infrastruttura ferroviaria 87*a*
+- – sostegno alle scuole universitarie 63*a*
+
+Fondo
+
+- – compensazione dell’assicurazione <br>invalidità disp. trans.
+- – infrastruttura ferroviaria 87*a*, disp. trans.
 
 Fonti di finanziamento 46, 47
 
@@ -3334,7 +3392,7 @@ Friburgo 1
 
 Funzioni protettive delle foreste 77
 
-G
+### G
 
 Garanzia
 
@@ -3416,7 +3474,7 @@ Gruppi parlamentari
 
 Guerra, prevenzione 58
 
-I
+### I
 
 Immigrazione 121*a*, 197 n.11
 
@@ -3502,6 +3560,11 @@ Informazione
 
 Infortunio 41
 
+Infrastruttura
+
+- – dei trasporti 86
+- – ferroviaria 87*a*, 130
+
 Ingegneria genetica 119, 120, 197 n. 7
 
 Iniziativa
@@ -3580,11 +3643,11 @@ Istruzione
 
 Italiano 4, 70
 
-J
+### J
 
 Jackpot 106
 
-L
+### L
 
 Lavoratori, Lavoratrici 28, 110, 111, 112, 113, 114
 
@@ -3666,7 +3729,7 @@ Lucerna 1
 
 Luoghi storici 78
 
-M
+### M
 
 Maggioranza
 
@@ -3771,7 +3834,7 @@ Monumenti naturali 78
 
 Munizioni 107
 
-N
+### N
 
 Natura 73
 
@@ -3799,7 +3862,7 @@ Norme, di diritto 163, 164
 
 Nullità di un’iniziativa 139, 156
 
-O
+### O
 
 Obbligatorietà generale 48*a*
 
@@ -3814,6 +3877,13 @@ Obiettivi sociali 41
 Obvaldo 1
 
 Occupazione del territorio 104
+
+Offerta
+
+- – cinematografica 71
+- – dei trasporti pubblici 81*a*
+- – formazione professionale 63
+- – giochi in denaro 106
 
 Ognuno 6, 9
 
@@ -3882,7 +3952,7 @@ Origine 8, 38
 
 Oro 99
 
-P
+### P
 
 Pace
 
@@ -4176,7 +4246,7 @@ Pubblicità
 
 Punizione, crudele, inumana o degradante 10, 25
 
-Q
+### Q
 
 Quanto espresso nelle Camere 162
 
@@ -4192,7 +4262,7 @@ Quota cantonale
 - – del prodotto delle imposte federali dirette 128
 - – di partecipazione all’imposta preventiva 196 n. 16
 
-R
+### R
 
 Radiazioni ionizzanti 118
 
@@ -4367,7 +4437,7 @@ Rispetto
 
 Romancio 4, 70
 
-S
+### S
 
 Salario 8
 
@@ -4510,6 +4580,7 @@ Specie
 
 Spese
 
+- – connesse ai trasporti terrestri 85
 - – connesse al traffico pesante 85
 - – connesse al traffico stradale 85, 196 n. 2
 - – connesse alla circolazione stradale 86
@@ -4566,7 +4637,7 @@ Svitto 1
 
 Svizzeri all’estero 40
 
-T
+### T
 
 Tabacco, imposta sul 112, 131
 
@@ -4627,13 +4698,19 @@ Transito
 Trasporto
 
 - – aziende di 76
+- – costi del 81*a*
 - – di animali 80
 - – di energia 91
-- – di merci 84
+- – di merci 84, 81*a*
 - – di veicoli a motore accompagnati 86
 - – in condotta 91
 - – merci di transito 84, 196 n. 1
 - – mezzi di 87
+- – offerta del 81*a*
+- – pubblico 81*a*
+- – per ferrovia 81*a*
+- – spese connesse ai trasporti terrestri 85
+- – su strada 81*a*
 
 Trattamento, crudele, inumano o degradante 10, 25
 
@@ -4709,7 +4786,7 @@ Tutela
 - – della sicurezza esterna 173, 185
 - – della sicurezza interna 173, 185
 
-U
+### U
 
 Uccelli 79
 
@@ -4737,6 +4814,10 @@ Uscite
 - – in generale 126, 167
 - – maggioranza richiesta per 159
 
+Utenti
+
+- – dei trasporti pubblici 81*a*
+
 Utilità pubblica,
 
 - – enti e organizzazioni <br>dedite alla costruzione d’abitazioni a scopi di 108
@@ -4744,7 +4825,7 @@ Utilità pubblica,
 
 Utilizzazione delle strade 85, 86, 196 n. 2, cifra II
 
-V
+### V
 
 Validità delle iniziative popolari 156, 173
 
@@ -4807,13 +4888,8 @@ Voto
 - – di Cantone 142
 - – espressione fedele del 34
 
-Z
+### Z
 
 Zugo, Zurigo 1
 
 Indice
-
-[^disposizioni_finali_del_decreto_federale-1]: [RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II 1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^disposizioni_finali_del_decreto_federale-2]: Art. 105
-[^disposizioni_finali_del_decreto_federale-3]: Art. 86 cpv. 2
-[^disposizioni_finali_del_decreto_federale-4]: Ora. art. 139*b*
