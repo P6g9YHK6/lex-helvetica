@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20150101/fr"
-version_date: "2015-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20160101/fr"
+version_date: "2016-01-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er janvier 2015)
+du 21 décembre 1937 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -33,7 +33,7 @@ arrête:
 
 #### Titre 1 Champ d’application
 
-##### 1. Pas de <br>sanction sans loi
+##### 1. Pas de sanction sans loi
 
 ###### Art. 1
 
@@ -1039,7 +1039,7 @@ d. l’audition de l’auteur.
 
 - a. traite d’êtres humains (art. 182), contrainte sexuelle (art. 189), viol (art. 190), actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance (art. 191), actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues (art. 192), abus de la détresse (art. 193) et encouragement à la prostitution (art. 195), si la victime était mineure;
 - b. actes d’ordre sexuel avec des enfants (art. 187) ou des personnes dépendantes (art. 188);
-- c. pornographie qualifiée (art. 197, ch. 3), si les objets ou représentations avaient comme contenu des actes d’ordre sexuel avec des enfants.
+- c. pornographie qualifiée (art. 197, al. 3), si les objets ou représentations avaient comme contenu des actes d’ordre sexuel avec des enfants.
 
 <sup>4</sup> Si l’auteur a été condamné à une peine privative de liberté de plus de six mois, à une peine pécuniaire de plus de 180 jours-amende ou à une des mesures prévues aux art. 59 à 61 et 64 pour un des actes suivants commis sur un adulte particulièrement vulnérable, le juge lui interdit l’exercice de toute activité professionnelle et de toute activité non professionnelle organisée impliquant des contacts réguliers avec des adultes particulièrement vulnérables pour une durée de dix ans: traite d’êtres humains (art. 182), contrainte sexuelle (art. 189), viol (art. 190), actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance (art. 191), actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues (art. 192), abus de la détresse (art. 193) et encouragement à la prostitution (art. 195).
 
@@ -1470,6 +1470,24 @@ Si la mise à l’épreuve est subie avec succès, la libération est définitiv
 ###### Art. 92
 
 L’exécution des peines et des mesures peut être interrompue pour un motif grave.
+
+###### Droit à l’information
+
+###### Art. 92*a*[^art_92a-1]
+
+<sup>1</sup> Les victimes et les proches de la victime au sens de l’art. 1, al. 1 <br>et 2, de la loi du 23 mars 2007 sur l’aide aux victimes (LAVI)[^art_92a-2] ainsi que les tiers, dans la mesure où ceux-ci ont un intérêt digne de protection, peuvent demander par écrit à l’autorité d’exécution qu’elle les informe:
+
+- a. du début de l’exécution d’une peine ou d’une mesure par le condamné, de l’établissement d’exécution, de la forme de l’exécution, si celle-ci diverge de l’exécution ordinaire, de l’interruption de l’exécution, de l’allégement dans l’exécution (art. 75*a*, al. 2), de la libération conditionnelle ou définitive et de la réintégration dans l’exécution;
+- b. sans délai, de toute fuite du condamné ou de la fin de celle-ci.
+
+<sup>2</sup> L’autorité d’exécution statue sur la demande après avoir entendu le condamné.
+
+<sup>3</sup> Elle peut refuser d’informer ou révoquer sa décision de le faire uniquement si un intérêt prépondérant du condamné le justifie.
+
+<sup>4</sup> Si l’autorité d’exécution accepte la demande, elle rend son auteur attentif au caractère confidentiel des informations communiquées. Les personnes qui ont droit à une aide aux victimes selon la LAVI ne sont pas tenues à la confidentialité envers la personne chargée de les conseiller dans un centre de consultation au sens de l’art. 9 LAVI.
+
+[^art_92a-1]: Introduit par le ch. I 1 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
+[^art_92a-2]: RS 312.5
 
 #### Titre 5 <br>Assistance de probation, règles de conduite et assistance <br>sociale facultative
 
@@ -2885,8 +2903,6 @@ Quiconque, contre une rémunération ou une promesse de rémunération, commet u
 
 <sup>3</sup> Quiconque recrute un mineur pour qu’il participe à une représentation pornographique ou favorise sa participation à une telle représentation est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-3\. Celui qui aura fabriqué, importé, pris en dépôt, mis en circulation, promu, exposé, offert, montré, rendu accessibles ou mis à la disposition des objets ou représentations visés au ch. 1, ayant comme contenu des actes d’ordre sexuel avec des enfants, des animaux, des excréments humains ou comprenant des actes de violence, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
-
 <sup>4</sup> Quiconque fabrique, importe, prend en dépôt, met en circulation, promeut, expose, offre, montre, rend accessible, met à disposition, acquiert, obtient par voie électronique ou d’une autre manière ou possède des objets ou représentations visés à l’al. 1, ayant comme contenu des actes d’ordre sexuel avec des animaux, des actes de violence entre adultes ou des actes d’ordre sexuel non effectifs avec des mineurs, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. Si les objets ou représentations ont pour contenu des actes d’ordre sexuel effectifs avec des mineurs, la sanction est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire.
 
 <sup>5</sup> Quiconque consomme ou, pour sa propre consommation, fabrique, importe, prend en dépôt, acquiert, obtient par voie électronique ou d’une autre manière ou possède des objets ou représentations visés à l’al. 1, ayant comme contenu des actes d’ordre sexuel avec des animaux, des actes de violence entre adultes ou des actes d’ordre sexuel non effectifs avec des mineurs, est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire. Si les objets ou représentations ont pour contenu des actes d’ordre sexuel effectifs avec des mineurs, la sanction est une peine privative de liberté de trois ans au plus ou une peine pécuniaire.
@@ -3136,15 +3152,11 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 #### Propagation <br>d’une maladie <br>de l’homme
 
-##### Art. 231
+##### Art. 231[^art_231-1]
 
-1\. Celui qui, intentionnellement, aura propagé une maladie de l’homme dangereuse et transmissible sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins.[^art_231-1]
+Celui qui, par bassesse de caractère, aura propagé une maladie de l’homme dangereuse et transmissible sera puni d’une peine privative de liberté d’un an au moins et de cinq ans au plus.
 
-La peine sera une peine privative de liberté de un à cinq ans si le délinquant a agi par bassesse de caractère.
-
-2\. La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire si le délinquant a agi par négligence.
-
-[^art_231-1]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^art_231-1]: Nouvelle teneur selon l’art. 86 ch. 1 de la LF du 28 sept. 2012 sur les épidémies, en vigueur depuis le 1er janv. 2016 (RO 2015 1435; FF 2011 291).
 
 #### Propagation <br>d’une épizootie
 
@@ -4332,24 +4344,28 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 ##### Art. 305bis[^art_305bis-1]
 
-1\. Celui qui aura commis un acte propre à entraver l’identification de l’origine, la découverte ou la confiscation de valeurs patrimoniales dont il savait ou devait présumer qu’elles provenaient d’un crime,
+1\. Celui qui aura commis un acte propre à entraver l’identification de l’origine, la découverte ou la confiscation de valeurs patrimoniales dont il savait ou devait présumer qu’elles provenaient d’un crime ou d’un délit fiscal qualifié, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^art_305bis-2]
 
-sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+1bis. Sont considérées comme un délit fiscal qualifié, les infractions mentionnées à l’art. 186 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^art_305bis-3] et à l’art. 59, al. 1, 1er paragraphe, de la loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes[^art_305bis-4], lorsque les impôts soustraits par période fiscale se montent à plus de 300 000 francs.[^art_305bis-5]
 
-2\. Dans les cas graves, la peine sera une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire de 500 jours-amende au plus est également prononcée.[^art_305bis-2]
+2\. Dans les cas graves, la peine sera une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire de 500 jours-amende au plus est également prononcée.[^art_305bis-6]
 
 Le cas est grave, notamment lorsque le délinquant:
 
 - a. agit comme membre d’une organisation criminelle;
-- b. agit comme membre d’une bande formée pour se livrer de manière systématique au blanchiment d’argent[^art_305bis-3];
+- b. agit comme membre d’une bande formée pour se livrer de manière systématique au blanchiment d’argent[^art_305bis-7];
 - c. réalise un chiffre d’affaires ou un gain importants en faisant métier de blanchir de l’argent.
 
-3\. Le délinquant est aussi punissable lorsque l’infraction principale a été commise à l’étranger et lorsqu’elle est aussi punissable dans l’Etat où elle a été commise.[^art_305bis-4]
+3\. Le délinquant est aussi punissable lorsque l’infraction principale a été commise à l’étranger et lorsqu’elle est aussi punissable dans l’Etat où elle a été commise.[^art_305bis-8]
 
 [^art_305bis-1]: Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er août 1990 (RO 1990 1077; FF 1989 II 961).
-[^art_305bis-2]: Nouvelle teneur des phrases selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^art_305bis-3]: Nouvelle teneur selon l’art. 43 de la LF du 10 oct. 1997 sur le blanchiment d’argent, en vigueur depuis le 1er avril 1998 (RO 1998 892; FF 1996 III 1057).
-[^art_305bis-4]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+[^art_305bis-2]: Nouvelle teneur selon le ch. I 4 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585). Voir aussi disp. trans. de cette mod. à la fin du texte.
+[^art_305bis-3]: RS 642.11
+[^art_305bis-4]: RS 642.14
+[^art_305bis-5]: Introduit par le ch. I 4 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
+[^art_305bis-6]: Nouvelle teneur des phrases selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^art_305bis-7]: Nouvelle teneur selon l’art. 43 de la LF du 10 oct. 1997 sur le blanchiment d’argent, en vigueur depuis le 1er avr. 1998 (RO 1998 892; FF 1996 III 1057).
+[^art_305bis-8]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 
 #### Défaut <br>de vigilance <br>en matière d’opérations <br>financières et droit de communication
 
@@ -4357,11 +4373,11 @@ Le cas est grave, notamment lorsque le délinquant:
 
 <sup>1</sup> Celui qui, dans l’exercice de sa profession, aura accepté, gardé en dépôt ou aidé à placer ou à transférer des valeurs patrimoniales appartenant à un tiers et qui aura omis de vérifier l’identité de l’ayant droit économique avec la vigilance que requièrent les circonstances, sera puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^art_305ter-2]
 
-<sup>2</sup> Les personnes visées à l’al. 1 ont le droit de communiquer au Bureau de communication en matière de blanchiment d’argent de l’Office fédéral de la police les indices fondant le soupçon que des valeurs patrimoniales proviennent d’un crime.[^art_305ter-3]
+<sup>2</sup> Les personnes visées à l’al. 1 ont le droit de communiquer au Bureau de communication en matière de blanchiment d’argent de l’Office fédéral de la police les indices fondant le soupçon que des valeurs patrimoniales proviennent d’un crime ou d’un délit fiscal qualifié au sens de l’art. 305bis, ch. 1bis.[^art_305ter-3]
 
 [^art_305ter-1]: Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er août 1990 (RO 1990 1077; FF 1989 II 961).
 [^art_305ter-2]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^art_305ter-3]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1994 1614; FF 1993 III 269). Nouvelle teneur selon le ch. I 1 de la LF du 3 oct. 2008 (Recommandations révisées du Groupe d’action financière), en vigueur depuis le 1er fév. 2009 (RO 2009 361; FF 2007 5919).
+[^art_305ter-3]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1994 1614; FF 1993 III 269). Nouvelle teneur selon le ch. I 4 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
 
 #### Fausse <br>déclaration <br>d’une partie <br>en justice
 
@@ -5073,7 +5089,7 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 
 ##### Art. 362[^art_362-1]
 
-Lorsqu’une autorité d’instruction constate que des objets pornographiques (art. 197, ch. 3) ont été fabriqués sur le territoire d’un Etat étranger ou qu’ils ont été importés, elle en informe immédiatement le service central institué par la Confédération en vue de la répression de la pornographie.
+Lorsqu’une autorité d’instruction constate que des objets pornographiques (art. 197, al. 4) ont été fabriqués sur le territoire d’un Etat étranger ou qu’ils ont été importés, elle en informe immédiatement le service central institué par la Confédération en vue de la répression de la pornographie.
 
 [^art_362-1]: Nouvelle teneur selon le ch. I de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
 
@@ -5663,8 +5679,6 @@ Le présent code entre en vigueur le 1er janvier 1942.
 
 Les cantons doivent créer des établissements pour l’exécution des mesures visées aux art. 59, al. 3, et 64, al. 3, dans les dix ans qui suivent l’entrée en vigueur des présentes modifications.
 
-Table des matières
-
 [^dispositions_finales_de_la_modification_-3]: RO 1971 777
 [^dispositions_finales_de_la_modification_-4]: RS 3 193
 [^dispositions_finales_de_la_modification_-5]: RO 1951 1
@@ -5674,3 +5688,15 @@ Table des matières
 [^dispositions_finales_de_la_modification_-9]: RO 1971 777
 [^dispositions_finales_de_la_modification_-10]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
 [^dispositions_finales_de_la_modification_-11]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+
+## Disposition transitoire de la modification du 12 décembre 2014[^disposition_transitoire_de_la_modificati-1]
+
+[^disposition_transitoire_de_la_modificati-1]: RO 2015 1389; FF 2014 585
+
+L’art. 305bis ne s’applique pas aux délits fiscaux qualifiés visés à l’art. 305bis, ch. 1bis, qui ont été commis avant l’entrée en vigueur de la modification du 12 décembre 2014.
+
+### Disposition transitoire de la modification du 26 septembre 2014
+
+Le droit à l’information prévu à l’art. 92*a* s’applique aussi à l’exécution ordonnée en vertu de l’ancien droit.
+
+Table des matières
