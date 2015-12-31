@@ -3,8 +3,8 @@ sr: "220"
 title: "Lescha federala dals 30 da mars 1911 davart la cumplettaziun dal cudesch civil svizzer (Tschintgavla part: Dretg d'obligaziuns)"
 short: "DO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20150701/rm"
-version_date: "2015-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160101/rm"
+version_date: "2016-01-01"
 type: "Lescha federala"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 # Lescha federala davart la cumplettaziun dal Cudesch civil svizzer (Tschintgavla part: Dretg d’obligaziuns) 
 
-dals 30 da mars 1911 (versiun dal 1. da fanadur 2015) Attenziun: Las midadas per il 1-1-2016 n’èn betg anc integradas Attenziun: Las midadas per il 1-1-2017 n’èn betg anc integradas
+dals 30 da mars 1911 (versiun dal 1. da schaner 2016) Attenziun: Las midadas per il 1.7.2016 n’èn betg anc integradas Attenziun: Las midadas per il 1.1.2017 n’èn betg anc integradas
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -23,7 +23,7 @@ suenter avair gì invista da las missivas dal Cussegl federal dals 3 da mars 190
 
 concluda:
 
-[^preamble-1]: Fegl uffizial federal 1905 II 1, 1909 III 725, 1911 I 845 
+[^preamble-1]: Fegl uffizial federal 1905 II 1, 1909 III 725, 1911 I 845. 
 
 ## Emprima partiziun: Disposiziuns generalas Emprim titel: L’origin da las obligaziuns Emprim chapitel: Obligaziuns che resultan tras contract 
 
@@ -87,7 +87,7 @@ Sch’i na po betg vegnir spetgada in’acceptaziun expressiva pervia da la nati
 
 <sup>3</sup> Sch’ina chaussa betg empustada è vegnida furnida evidentamain per sbagl, sto il retschavider infurmar il speditur.
 
-[^art_6a-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990, en vigur dapi il 1. da fanadur 1991 (CULF 1991 846 848; Fegl uffizial federal 1986 II 354) 
+[^art_6a-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990, en vigur dapi il 1. da fanadur 1991 (CULF 1991 846 848; Fegl uffizial federal 1986 II 354). 
 
 #### 4. Offerta betg lianta, offerta publica, exposiziun
 
@@ -151,7 +151,7 @@ Sche la lescha prescriva la furma scritta per in contract, vala questa prescripz
 
 <sup>2</sup> …[^art_13-1]
 
-[^art_13-1]: Abolì per il 1. da schaner 2005 tras la cifra 2 da l’agiunta tar la LF dals 19 da december 2003 davart la signatura electronica (CULF 2004 5085; Fegl uffizial federal 2001 5679) 
+[^art_13-1]: Abolì per il 1. da schaner 2005 tras la cifra 2 da l’agiunta tar la LF dals 19 da december 2003 davart la signatura electronica (CULF 2004 5085; Fegl uffizial federal 2001 5679). 
 
 ###### c. Suttascripziun
 
@@ -351,7 +351,7 @@ Sche l’offerta u sche l’acceptaziun è vegnida transmessa incorrectamain tra
 
 <sup>3</sup> Sche la persuna represchentada ha rendì explicitamain u effectivamain enconuschent il plainpudair, po ella far valair sia revocaziun cumpletta u parziala vers terzas persunas da buna fai mo, sch’ella las ha er communitgà questa revocaziun.
 
-[^art_34-1]: Versiun tenor la cifra II art. 1 cifra 1 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X) 
+[^art_34-1]: Versiun tenor la cifra II art. 1 cifra 1 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
 
 ###### b. Influenza da la mort, da l’inabilitad d’agir e.u.v.
 
@@ -363,7 +363,7 @@ Sche l’offerta u sche l’acceptaziun è vegnida transmessa incorrectamain tra
 
 <sup>3</sup> Las pretensiuns persunalas vicendaivlas na vegnan betg pertutgadas da quai.
 
-[^art_35-1]: Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001) 
+[^art_35-1]: Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (Protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001). 
 
 ###### c. Restituziun dal document da plainpudair
 
@@ -422,7 +422,7 @@ En quai che concerna il plainpudair da represchentants sco er d’organs da soci
 
 <sup>3</sup> Sche la capacitad da cumpra dals daners sa mida en moda essenziala, adatta il Cussegl federal correspundentamain l’import che vegn numnà en l’alinea 1 litera b.
 
-[^art_40a-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990, en vigur dapi il 1. da fanadur 1991 (CULF 1991 846 848; Fegl uffizial federal 1986 II 354) 
+[^art_40a-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990, en vigur dapi il 1. da fanadur 1991 (CULF 1991 846 848; Fegl uffizial federal 1986 II 354). 
 
 #### II. Princip
 
@@ -432,10 +432,12 @@ Il client po revocar sia proposta da far in contract u sia decleraziun d’accep
 
 - a.[^art_40b-2] a sia plazza da lavur, en locals d’abitar u en lur conturns directs;
 - b. en meds da transport publics u sin vias e plazzas publicas;
-- c. tar in’occurrenza da reclama ch’era colliada cun in’excursiun u cun in arranschament sumegliant.
+- c. tar in’occurrenza da reclama ch’era colliada cun in’excursiun u cun in arranschament sumegliant;
+- d.[^art_40b-3] al telefon u sur meds cumparegliabels da la telecommunicaziun simultana a bucca.
 
-[^art_40b-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990, en vigur dapi il 1. da fanadur 1991 (CULF 1991 846 848; Fegl uffizial federal 1986 II 354) 
-[^art_40b-2]: Versiun tenor la cifra I da la LF dals 18 da zercladur 1993, en vigur dapi il 1. da schaner 1994 (CULF 1993 3120 3121; Fegl uffizial federal 1993 I 805) 
+[^art_40b-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990, en vigur dapi il 1. da fanadur 1991 (CULF 1991 846 848; Fegl uffizial federal 1986 II 354). 
+[^art_40b-2]: Versiun tenor la cifra I da la LF dals 18 da zercladur 1993, en vigur dapi il 1. da schaner 1994 (CULF 1993 3120 3121; Fegl uffizial federal 1993 I 805). 
+[^art_40b-3]: Integrà tras la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
 
 #### III. Excepziuns
 
@@ -446,19 +448,21 @@ Il client n’ha nagin dretg da revocaziun, sch’el:
 - a. ha giavischà explicitamain las tractativas contractualas;
 - b. ha dà sia decleraziun sin in stan da fiera u d’exposiziun.
 
-[^art_40c-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990 (CULF 1991 846; Fegl uffizial federal 1986 II 354). Versiun tenor la cifra I da la LF dals 18 da zercladur 1993, en vigur dapi il 1. da schaner 1994 (CULF 1993 3120 3121; Fegl uffizial federal 1993 I 805) 
+[^art_40c-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990 (CULF 1991 846; Fegl uffizial federal 1986 II 354). Versiun tenor la cifra I da la LF dals 18 da zercladur 1993, en vigur dapi il 1. da schaner 1994 (CULF 1993 3120 3121; Fegl uffizial federal 1993 I 805). 
 
 #### IV. Obligaziun da l’offerent d’infurmar il client
 
 ##### Art. 40d[^art_40d-1]
 
-<sup>1</sup> L’offerent sto infurmar en scrit il client davart il dretg da revocaziun sco er davart la furma e davart il termin da la revocaziun e sto dar ad el sia adressa.
+<sup>1</sup> L’offerent sto infurmar il client en scrit u en in’autra furma che permetta ina cumprova tras text, davart il dretg da revocaziun sco er davart la furma e davart il termin da la revocaziun e sto communitgar ad el sia adressa.[^art_40d-2]
 
 <sup>2</sup> Questas indicaziuns ston esser datadas e ston pussibilitar l’identificaziun dal contract.
 
-<sup>3</sup> Ellas ston vegnir surdadas al client, uschia ch’el las enconuscha, sch’el propona u accepta il contract.
+<sup>3</sup> Ellas ston vegnir transmessas al client uschia, ch’el las enconuscha, cur ch’el propona u accepta il contract.[^art_40d-3]
 
-[^art_40d-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990 (CULF 1991 846; Fegl uffizial federal 1986 II 354). Versiun tenor la cifra I da la LF dals 18 da zercladur 1993, en vigur dapi il 1. da schaner 1994 (CULF 1993 3120 3121; Fegl uffizial federal 1993 I 805) 
+[^art_40d-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990 (CULF 1991 846; Fegl uffizial federal 1986 II 354). Versiun tenor la cifra I da la LF dals 18 da zercladur 1993, en vigur dapi il 1. da schaner 1994 (CULF 1993 3120 3121; Fegl uffizial federal 1993 I 805). 
+[^art_40d-2]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
+[^art_40d-3]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
 
 #### V. Revocaziun
 
@@ -466,18 +470,21 @@ Il client n’ha nagin dretg da revocaziun, sch’el:
 
 ###### Art. 40e[^art_40e-1]
 
-<sup>1</sup> Il client sto communitgar en scrit la revocaziun a l’offerent.
+<sup>1</sup> La revocaziun n’è suttamessa a nagina furma. La cumprova che la revocaziun haja gì lieu entaifer il termin, è chaussa dal client.[^art_40e-2]
 
-<sup>2</sup> Il termin da revocaziun importa 7 dis e cumenza, uschespert ch’il client:
+<sup>2</sup> Il termin da revocaziun importa 14 dis e cumenza, uschespert ch’il client:[^art_40e-3]
 
 - a. ha proponì u acceptà il contract; e
 - b. ha survegnì enconuschientscha da las indicaziuns tenor l’artitgel 40d.
 
 <sup>3</sup> La cumprova dal termin, ch’il client ha survegnì enconuschientscha da las indicaziuns tenor l’artitgel 40d, è chaussa da l’offerent.
 
-<sup>4</sup> Il termin è observà, sche la decleraziun da revocaziun vegn surdada a la posta il 7avel di.
+<sup>4</sup> Il termin è observà, sch’il client communitgescha sia revocaziun a l’offerent u surdat sia decleranza da revocaziun a la posta l’ultim di dal termin da revocaziun.[^art_40e-4]
 
-[^art_40e-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990 (CULF 1991 846; Fegl uffizial federal 1986 II 354). Versiun tenor la cifra I da la LF dals 18 da zercladur 1993, en vigur dapi il 1. da schaner 1994 (CULF 1993 3120 3121; Fegl uffizial federal 1993 I 805) 
+[^art_40e-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990 (CULF 1991 846; Fegl uffizial federal 1986 II 354). Versiun tenor la cifra I da la LF dals 18 da zercladur 1993, en vigur dapi il 1. da schaner 1994 (CULF 1993 3120 3121; Fegl uffizial federal 1993 I 805). 
+[^art_40e-2]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
+[^art_40e-3]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
+[^art_40e-4]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
 
 ##### 2. Consequenzas
 
@@ -491,11 +498,11 @@ Il client n’ha nagin dretg da revocaziun, sch’el:
 
 <sup>4</sup> Il client na debitescha naginas autras indemnisaziuns a l’offerent.
 
-[^art_40f-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990, en vigur dapi il 1. da fanadur 1991 (CULF 1991 846 848; Fegl uffizial federal 1986 II 354) 
+[^art_40f-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990, en vigur dapi il 1. da fanadur 1991 (CULF 1991 846 848; Fegl uffizial federal 1986 II 354). 
 
 ###### Art. 40g[^art_40g-1]
 
-[^art_40g-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990 (CULF 1991 846; Fegl uffizial federal 1986 II 354). Abolì per il 1. da schaner 2001 tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas (CS 272) 
+[^art_40g-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990 (CULF 1991 846; Fegl uffizial federal 1986 II 354). Abolì per il 1. da schaner 2001 tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas (CULF 2000 2355, Fegl uffizial federal 1999 2829). 
 
 ## Segund chapitel: Obligaziuns che resultan tras acts illegals
 
@@ -519,7 +526,7 @@ Il client n’ha nagin dretg da revocaziun, sch’el:
 
 <sup>3</sup> En cas dad animals che vegnan tegnids en il sectur chasan e che na vegnan betg tegnids per intents da facultad u per intents da gudogn pon ils custs da guariziun vegnir fatgs valair sco adequats per in donn, er sch’els surpassan la valur da l’animal.[^art_42-1]
 
-[^art_42-1]: Integrà tras la cifra II da la LF dals 4 d’october 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avrigl 2003 (CULF 2003 463 466; Fegl uffizial federal 
+[^art_42-1]: Integrà tras la cifra II da la LF dals 4 d’october 2002 (Artitgel da princip concernent animals), en vigur dapi il 1. d’avrigl 2003 (CULF 2003 463 466; Fegl uffizial federal 
 
 #### III. Fixaziun da l’indemnisaziun
 
@@ -531,7 +538,7 @@ Il client n’ha nagin dretg da revocaziun, sch’el:
 
 <sup>2</sup> Sche l’indemnisaziun vegn fixada en furma d’ina renta, vegn il debitur obligà il medem mument da prestar ina garanzia.
 
-[^art_43-1]: Integrà tras la cifra II da la LF dals 4 d’october 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avrigl 2003 (CULF 2003 463 466; Fegl uffizial federal 
+[^art_43-1]: Integrà tras la cifra II da la LF dals 4 d’october 2002 (Artitgel da princip concernent animals), en vigur dapi il 1. d’avrigl 2003 (CULF 2003 463 466; Fegl uffizial federal 
 
 #### IV. Motivs da reducziun
 
@@ -569,11 +576,11 @@ Il client n’ha nagin dretg da revocaziun, sch’el:
 
 Sch’in uman vegn mazzà e sch’el subescha blessuras corporalas, po il derschader – considerond las circumstanzas spezialas – attribuir a la persuna blessada u als confamigliars da la persuna mazzada ina summa da daners adequata sco satisfacziun.
 
-##### 2. ...
+##### 2. …
 
 ###### Art. 48[^art_48-1]
 
-[^art_48-1]: Abolì tras l’art. 21 al. 1 da la LF dals 30 da settember 1943 davart la concurrenza illoiala [CRLF 2 951] 
+[^art_48-1]: Abolì per il 1. da mars 1945 tras l’art. 21 al. 1 da la LF dals 30 da settember 1943 davart la concurrenza illoiala [CRLF 2 951]. 
 
 ##### 3. Violaziun da la persunalitad
 
@@ -583,7 +590,7 @@ Sch’in uman vegn mazzà e sch’el subescha blessuras corporalas, po il dersch
 
 <sup>2</sup> Empè u ultra da questa prestaziun po il derschader er fixar in’autra moda da satisfacziun.
 
-[^art_49-1]: Versiun tenor la cifra II 1 da la LF dals 16 da december 1983, en vigur dapi il 1. da fanadur 1985 (CULF 1984 778 782; Fegl uffizial federal 1982 II 636) 
+[^art_49-1]: Versiun tenor la cifra II 1 da la LF dals 16 da december 1983, en vigur dapi il 1. da fanadur 1985 (CULF 1984 778 782; Fegl uffizial federal 1982 II 636). 
 
 #### VI. Responsabladad da pliras persunas
 
@@ -639,7 +646,7 @@ Sch’in uman vegn mazzà e sch’el subescha blessuras corporalas, po il dersch
 
 <sup>2</sup> Il patrun d’in manaschi po prender regress sin quella persuna che ha chaschunà il donn, uschenavant che questa persuna è sezza obligada da pajar l’indemnisaziun.
 
-[^art_55-1]: Versiun tenor la cifra II art. 1 cifra 2 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X) 
+[^art_55-1]: Versiun tenor la cifra II art. 1 cifra 2 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
 
 ### D. Responsabladad per animals
 
@@ -653,7 +660,7 @@ Sch’in uman vegn mazzà e sch’el subescha blessuras corporalas, po il dersch
 
 <sup>3</sup> …[^art_56-1]
 
-[^art_56-1]: Abolì tras l’art. 27 cifra 3 da la Lescha da chatscha dals 20 da zercladur 1986 (CS 922.0) 
+[^art_56-1]: Abolì tras l’art. 27 cifra 3 da la Lescha da chatscha dals 20 da zercladur 1986 (CULF 1988 506, Fegl uffizial federal 1983 II 1197). 
 
 #### II. Pendrada da l’animal
 
@@ -691,12 +698,12 @@ Sch’in uman vegn mazzà e sch’el subescha blessuras corporalas, po il dersch
 
 <sup>3</sup> Il Cussegl federal circumscriva las mesiras da segirezza en il senn da l’artitgel 2.
 
-[^art_59a-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 19 da december 2003 davart la signatura electronica, en vigur dapi il 1. da schaner 2005 (CS 943.03) 
+[^art_59a-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 19 da december 2003 davart la signatura electronica, en vigur dapi il 1. da schaner 2005 (CULF 2004 5085, Fegl uffizial federal 
 [^art_59a-2]: CS 943.03 
 
 ### G. Surannaziun[^g_surannaziun-1]
 
-[^g_surannaziun-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 19 da december 2003 davart la signatura electronica, en vigur dapi il 1. da schaner 2005 (CS 943.03) 
+[^g_surannaziun-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 19 da december 2003 davart la signatura electronica, en vigur dapi il 1. da schaner 2005 (CULF 2004 5085, Fegl uffizial federal 2001 5679). 
 
 #### Art. 60
 
@@ -708,7 +715,7 @@ Sch’in uman vegn mazzà e sch’el subescha blessuras corporalas, po il dersch
 
 ### H. Responsabladad da funcziunaris e d’emploiads publics[^h_responsabladad_da_funcziunaris_e_d_emp-1]
 
-[^h_responsabladad_da_funcziunaris_e_d_emp-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 19 da december 2003 davart la signatura electronica, en vigur dapi il 1. da schaner 2005 (CULF 2004 5085; Fegl uffizial federal 2001 5679) 
+[^h_responsabladad_da_funcziunaris_e_d_emp-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 19 da december 2003 davart la signatura electronica, en vigur dapi il 1. da schaner 2005 (CULF 2004 5085; Fegl uffizial federal 2001 5679). 
 
 #### Art. 61
 
@@ -780,9 +787,7 @@ Il debitur è obligà d’ademplir persunalmain sia obligaziun mo, sch’il cred
 
 #### II. Object da l’adempliment
 
-##### 1. Pajament parzial
-
-###### Art. 69
+##### Art. 69
 
 <sup>1</sup> Il creditur na sto betg acceptar in pajament parzial, sche l’entir debit è liquid e sch’il termin dal pajament è arrivà.
 
@@ -829,7 +834,8 @@ Sche l’obligaziun da pajar il debit s’extenda sin pliras prestaziuns en quel
 <sup>2</sup> Nua ch’i n’è fixà nagut auter, valan ils suandants princips:
 
 - 1. debits en daners ston vegnir pajads en quel lieu, nua ch’il creditur ha ses domicil il mument ch’il pajament sto vegnir fatg;
-- 2. sch’i vegn debitada ina tscherta chaussa, sto quella vegnir surdada là, nua ch’ella sa chatta il mument ch’il contract è vegnì fatg; 3. autras obligaziuns ston vegnir ademplidas en quel lieu, nua ch’il debitur ha gì ses domicil il mument che quellas èn naschidas.
+- 2. sch’i vegn debitada ina tscherta chaussa, sto quella vegnir surdada là, nua ch’ella sa chatta il mument ch’il contract è vegnì fatg;
+- 3. autras obligaziuns ston vegnir ademplidas en quel lieu, nua ch’il debitur ha gì ses domicil il mument che quellas èn naschidas.
 
 <sup>3</sup> Sch’il creditur mida ses domicil, al qual el po pretender che l’obligaziun vegnia ademplida, suenter che quella è naschida, e sch’i resulta tras quai ina grevezza considerabla per il debitur, ha quel il dretg d’ademplir l’obligaziun al domicil oriund.
 
@@ -859,9 +865,7 @@ Sch’il temp da l’adempliment n’è determinà ni tras contract ni tras la n
 
 - 1. en cas ch’il termin è fixà tenor dis, vala l’ultim di dal termin, dentant senza quintar il di ch’il contract è vegnì fatg, ed – en cas ch’il termin è fixà sin 8 u sin 15 dis – na vala betg il temp dad 1 u da 2 emnas, mabain dad 8 u da 15 dis cumplains;
 - 2. en cas ch’il termin è fixà tenor emnas, vala quel di da l’ultima emna che correspunda cun ses num al di, ch’il contract è vegnì fatg;
-- 3. en cas ch’il termin è fixà tenor mais u tenor ina perioda che cumpiglia plirs mais (onn, mez onn, quart onn), vala quel di da l’ultim mais, dal qual la cifra correspunda al di ch’il contract è vegnì fatg e – sche quest di manca en l’ultim mais – vala l’ultim di da quest mais.
-
-La noziun «mez mais» vegn definida sco in temp da 15 dis che ston vegnir quintads sco ultims, sch’in termin vegn fixà per 1 u per plirs mais e mez.
+- 3. en cas ch’il termin è fixà tenor mais u tenor ina perioda che cumpiglia plirs mais (onn, mez onn, quart onn), vala quel di da l’ultim mais, dal qual la cifra correspunda al di ch’il contract è vegnì fatg e – sche quest di manca en l’ultim mais – vala l’ultim di da quest mais. La noziun «mez mais» vegn definida sco in temp da 15 dis che ston vegnir quintads sco ultims, sch’in termin vegn fixà per 1 u per plirs mais e mez.
 
 <sup>2</sup> Da medema maniera vegn il termin calculà er, sch’el na cumenza betg il di ch’il contract è vegnì fatg, mabain ad in’autra data.
 
@@ -875,7 +879,7 @@ La noziun «mez mais» vegn definida sco in temp da 15 dis che ston vegnir quint
 
 <sup>2</sup> Cunvegnas divergentas restan resalvadas.
 
-[^art_78-1]: Concernent il termin legal dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zercladur 1963 davart il curs dals termins las sondas – CS 173.110.3) 
+[^art_78-1]: Concernent il termin legal dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (Art. 1 da la LF dals 21 da zercladur 1963 davart il curs dals termins las sondas; CS 173.110.3). 
 
 #### III. Adempliment durant las uras da fatschenta
 
@@ -923,7 +927,7 @@ Tgi che vul pretender da l’autra partida l’adempliment d’in contract bilat
 
 <sup>2</sup> Sch’il debit sa cloma sin in’unitad monetara che n’è betg la valuta dal pajais, po la summa debitada tuttina vegnir pajada en la valuta dal pajais tenor sia valur il di da scadenza dal termin, sch’i n’è betg vegnì fixà – duvrond la noziun «valur effectiva» u in’agiunta sumeglianta – ch’il contract stoppia vegnir ademplì pled per pled.
 
-[^art_84-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 22 da december 1999 davart l’unitad monetara ed ils meds da pajament, en vigur dapi il 1. da matg 2000 (CULF 2000 1144; Fegl uffizial federal 1999 7258) 
+[^art_84-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 22 da december 1999 davart l’unitad monetara ed ils meds da pajament, en vigur dapi il 1. da matg 2000 (CULF 2000 1144; Fegl uffizial federal 1999 7258). 
 
 #### II. Imputaziun
 
@@ -1003,7 +1007,7 @@ Il creditur vegn en retard, sch’el refusa en moda nungiustifitgada d’accepta
 
 <sup>2</sup> Il lieu dal deposit sto vegnir fixà dal derschader. Rauba po dentant er vegnir depositada en in magasin senza ina disposiziun giudiziala.[^art_92-1]
 
-[^art_92-1]: Versiun tenor la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schaner 2001 (CULF 2000 2355; Fegl uffizial federal 1999 2829) 
+[^art_92-1]: Versiun tenor la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schaner 2001 (CULF 2000 2355; Fegl uffizial federal 1999 2829). 
 
 ###### b. Dretg da vender
 
@@ -1049,7 +1053,7 @@ Sch’ina obligaziun debitada na po betg vegnir ademplida vers il creditur ed er
 
 [^art_97-1]: CS 281.1 
 [^art_97-2]: CS 272 
-[^art_97-3]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_97-3]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 
 ###### 2. Obligaziuns da far u da betg far insatge
 
@@ -1093,7 +1097,7 @@ Sch’ina obligaziun debitada na po betg vegnir ademplida vers il creditur ed er
 
 <sup>3</sup> Sche la persuna che renunzia stat en il servetsch da l’autra persuna u sche la responsabladad resulta tras la gestiun d’in manaschi ch’è concessiunà da las autoritads, dastga la responsabladad vegnir refusada maximalmain per ils cas che resultan tras ina leva culpa.
 
-[^art_101-1]: Versiun tenor la cifra II art. 1 cifra 3 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X) 
+[^art_101-1]: Versiun tenor la cifra II art. 1 cifra 3 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
 
 #### B. Retard dal debitur
 
@@ -1107,7 +1111,7 @@ Sch’ina obligaziun debitada na po betg vegnir ademplida vers il creditur ed er
 
 ##### II. Effect
 
-###### 1. Responsabladad per casualitad
+###### 1. Respon-
 
 ###### Art. 103
 
@@ -1192,7 +1196,9 @@ Tgi che empermetta ad in’autra persuna che la prestaziun vegnia furnida d’in
 
 #### C. Contract a favur d’ina terza persuna
 
-##### Art. 112
+##### I. En general
+
+###### Art. 112
 
 <sup>1</sup> Sch’ina persuna che agescha en agen num è sa laschada empermetter ina prestaziun a favur d’ina terza persuna, ha ella il dretg da pretender che questa prestaziun vegnia furnida a la terza persuna.
 
@@ -1318,8 +1324,6 @@ Cunter la veglia dal creditur na pon betg vegnir pajadas tras scuntrada:
 - 2. obligaziuns, da las qualas la natira pretenda ch’ellas vegnian ademplidas effectivamain vers il creditur, sco dretgs d’aliments e dabuns da salari ch’èn absolutamain necessaris per il mantegniment dal creditur e da sia famiglia;
 - 3. obligaziuns a favur da la communitad che resultan tras il dretg public.
 
-#### IV. Renunzia
-
 ##### Art. 126
 
 Il debitur po renunziar gia ordavant a la scuntrada.
@@ -1328,7 +1332,9 @@ Il debitur po renunziar gia ordavant a la scuntrada.
 
 #### I. Termins
 
-##### Art. 127
+##### 1. 10 onns
+
+###### Art. 127
 
 Suenter 10 onns suranneschan tut las pretensiuns, per las qualas il dretg civil federal na dispona betg insatge auter.
 
@@ -1342,7 +1348,7 @@ Suenter 5 onns suranneschan las pretensiuns:
 - 2. per furniziuns da victualias, per la dunsena e per debits d’ustaria;
 - 3.[^art_128-1] per lavurs da mastergn, per la vendita da rauba en detagl, per tractaments dal medi, per lavurs professiunalas d’advocats, d’agents da dretg, da procuraturs, da notars sco er per relaziuns da lavur da lavurants.
 
-[^art_128-1]: Versiun tenor la cifra II art. 1 cifra 4 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X) 
+[^art_128-1]: Versiun tenor la cifra II art. 1 cifra 4 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
 
 ##### 3. Invariabladad dals termins
 
@@ -1402,22 +1408,23 @@ Cun la pretensiun principala suranneschan er ils tschains che resultan tras ques
 
 <sup>3</sup> Resalvadas restan las prescripziuns spezialas davart il dretg da scussiun e da concurs.
 
-[^art_134-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 26 da zercladur 1998, en vigur dapi il 1. da schaner 2000 (CULF 1999 1118 1144; Fegl uffizial federal 1996 I 1) 
-[^art_134-2]: Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001) 
-[^art_134-3]: Integrà tras la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CS 211.231) 
-[^art_134-4]: Versiun tenor la cifra II art. 1 cifra 5 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X) 
+[^art_134-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 26 da zercladur 1998, en vigur dapi il 1. da schaner 2000 (CULF 1999 1118 1144; Fegl uffizial federal 1996 I 1). 
+[^art_134-2]: Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (Protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001). 
+[^art_134-3]: Integrà tras la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288). 
+[^art_134-4]: Versiun tenor la cifra II art. 1 cifra 5 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
 
 #### IV. Interrupziun da la surannaziun
 
-##### 1. Motivs da
+##### 1. Motivs da l’interrupziun
 
 ###### Art. 135
 
 La surannaziun vegn interrutta:
 
-- 1. sch’il debitur renconuscha la pretensiun, en spezial cun pajar tschains e ratas sco er cun dar in pegn u ina cauziun; 2.[^art_135-1] tras scussiun, cun purtar plant u cun far objecziun davant ina dretgira u davant ina dretgira da cumpromiss sco er tras ina intervenziun en cas da concurs u tras ina citaziun ad in’emprova da mediaziun uffiziala.
+- 1. sch’il debitur renconuscha la pretensiun, en spezial cun pajar tschains e ratas sco er cun dar in pegn u ina cauziun;
+- 2.[^art_135-1] tras scussiun, cun purtar plant u cun far objecziun davant ina dretgira u davant ina dretgira da cumpromiss sco er tras ina intervenziun en cas da concurs u tras ina citaziun ad in’emprova da mediaziun uffiziala.
 
-[^art_135-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_135-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 
 ##### 2. Effect d’interrupziun tranter cunobligads
 
@@ -1449,11 +1456,13 @@ La surannaziun vegn interrutta:
 
 <sup>3</sup> Sche l’interrupziun vegn chaschunada tras ina intervenziun en cas da concurs, cumenza la nova surannaziun il mument che la pretensiun po puspè vegnir fatga valair tenor il dretg da concurs.
 
-[^art_138-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_138-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 
-###### Art. 139[^art_139-1]
+#### V. …
 
-[^art_139-1]: Abolì tras la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+##### Art. 139[^art_139-1]
+
+[^art_139-1]: Abolì tras la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 
 #### VI. Surannaziun en cas da dretg da pegn movibel
 
@@ -1493,7 +1502,7 @@ Il derschader na dastga betg resguardar d’uffizi la surannaziun.
 
 ##### 1. Effect
 
-###### a. Responsabladad dals debiturs
+###### a. Responsabla-
 
 ###### Art. 144
 
@@ -1623,17 +1632,15 @@ Sch’ina cundiziun vegn fixada cun l’intenziun da promover in act illegal u i
 
 <sup>3</sup> Sch’igl è vegnida concludida ina chaparra penala, po il pajader sa retrair dal contract renunziond a l’import pajà ed il retschavider pajond l’import dubel.
 
-#### B. ...
+#### B. …
 
 ##### Art. 159[^art_159-1]
 
-[^art_159-1]: Abolì tras la cifra II art. 6 cifra 1 da la LF dals 25 da zercladur 1971 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X) 
+[^art_159-1]: Abolì per il 1. da schaner 1972 tras la cifra II art. 6 cifra 1 da la LF dals 25 da zercladur 1971 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
 
 #### C. Chasti convenziunal
 
 ##### I. Dretg dal creditur
-
-###### 1. Relaziun tranter il chasti e l’adempliment dal contract
 
 ###### Art. 160
 
@@ -1643,7 +1650,7 @@ Sch’ina cundiziun vegn fixada cun l’intenziun da promover in act illegal u i
 
 <sup>3</sup> Al debitur resti resalvà da cumprovar ch’el haja il dretg da sa retrair dal contract suenter avair pajà il chasti concludì.
 
-###### 2. Relaziun tranter il chasti
+###### 2. Relaziun tranter il chasti ed il donn
 
 ###### Art. 161
 
@@ -1659,7 +1666,7 @@ Sch’ina cundiziun vegn fixada cun l’intenziun da promover in act illegal u i
 
 <sup>2</sup> …[^art_162-1]
 
-[^art_162-1]: Abolì tras la cifra II 1 da l’agiunta 2 tar la LF dals 23 da mars 2001 davart credits da consum (CULF 2002 3846; Fegl uffizial federal 1999 3155) 
+[^art_162-1]: Abolì per il 1. da schaner 2003 tras la cifra II 1 da l’agiunta 2 tar la LF dals 23 da mars 2001 davart credits da consum (CULF 2002 3846; Fegl uffizial federal  
 
 ##### II. Autezza, nunvalaivladad e reducziun dal chasti
 
@@ -1843,13 +1850,15 @@ Nua che la lescha prescriva disposiziuns spezialas per transferir pretensiuns, r
 
 <sup>4</sup> La surpigliada da la facultad u da la fatschenta da societads commerzialas, d’associaziuns, d’uniuns, da fundaziuns e d’interpresas singulas ch’èn inscrittas en il register da commerzi sa drizza tenor las prescripziuns da la Lescha dals 3 d’october 2003 davart la fusiun[^art_181-2].[^art_181-3]
 
-[^art_181-1]: Versiun tenor la cifra 2 da l’agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337) 
+[^art_181-1]: Versiun tenor la cifra 2 da l’agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337). 
 [^art_181-2]: CS 221.301 
-[^art_181-3]: Versiun tenor la cifra 2 da l’agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun (CULF 2004 2617; Fegl uffizial federal 2000 4337). Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148,  
+[^art_181-3]: Versiun tenor la cifra 2 da l’agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun (CULF 2004 2617; Fegl uffizial federal 2000 4337). Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148,  
+
+#### VI. …
 
 ##### Art. 182[^art_182-1]
 
-[^art_182-1]: Abolì tras la cifra 2 da l’agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337) 
+[^art_182-1]: Abolì tras la cifra 2 da l’agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337). 
 
 #### VII. Partiziun d’ierta ed alienaziun da bains immobigliars
 
@@ -1957,7 +1966,7 @@ Sch’i n’exista betg ina cunvegna u ina isanza cuntraria, porta il vendider i
 
 <sup>2</sup> Sche la denunzia da la dispita è vegnida tralaschada dal vendider senza motiv, vegn quel deliberà da l’obligaziun da dar ina garanzia, uschenavant ch’el po cumprovar ch’i fiss stà pussaivel da cuntanscher in resultat pli favuraivel dal process, sche la dispita fiss vegnida denunziada a temp.
 
-[^art_193-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_193-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 [^art_193-2]: CS 272 
 
 ###### b. Renconuschientscha dal dretg d’ina terza persuna senza decisiun giudiziala
@@ -1999,7 +2008,7 @@ Sch’i n’exista betg ina cunvegna u ina isanza cuntraria, porta il vendider i
 
 Per bains culturals en il senn da l’artitgel 2 alinea 1 da la Lescha federala dals 20 da zercladur 2003[^art_196a-2] davart il transferiment internaziunal da bains culturals surannescha il plant sin garanzia areguard la privaziun 1 onn, suenter ch’il cumprader ha scuvrì la mancanza, en mintga cas dentant 30 onns suenter la conclusiun dal contract.
 
-[^art_196a-1]: Integrà tras l’art. 32 cifra 2 da la LF dals 20 da zercladur 2003 davart il transferiment da bains culturals, en vigur dapi il 1. da zercladur 2005 (CS 444.1) 
+[^art_196a-1]: Integrà tras l’art. 32 cifra 2 da la LF dals 20 da zercladur 2003 davart il transferiment da bains culturals, en vigur dapi il 1. da zercladur 2005 (CULF 2005 1869; Fegl uffizial federal 2002 535). 
 [^art_196a-2]: CS 444.1 
 
 ##### III. Garanzia pervia da mancanzas da la chaussa
@@ -2144,7 +2153,7 @@ Sch’il vendider engiona intenziunadamain il cumprader, na datti betg ina restr
 
 <sup>6</sup> Il vendider na po betg far valair la surannaziun, sch’i vegn cumprovà ch’el haja engianà intenziunadamain il cumprader. Quai na vala betg per il termin da 30 onns tenor l’alinea 3.
 
-[^art_210-1]: Versiun tenor la cifra I da la LF dals 16 da mars 2012 (termins da surannaziun dals dretgs da garanzia; prolungaziun e coordinaziun), en vigur dapi il 1. da schaner 2013 (CULF 2012 5415; Fegl uffizial federal 2011 2889 3903) 
+[^art_210-1]: Versiun tenor la cifra I da la LF dals 16 da mars 2012 (Termins da surannaziun dals dretgs da garanzia; prolungaziun e coordinaziun), en vigur dapi il 1. da schaner 2013 (CULF 2012 5415; Fegl uffizial federal 2011 2889 3903). 
 [^art_210-2]: CS 444.1 
 
 #### C. Obligaziuns dal cumprader
@@ -2197,7 +2206,7 @@ Sch’il vendider engiona intenziunadamain il cumprader, na datti betg ina restr
 
 ### Terz chapitel: La cumpra da bains immobigliars
 
-#### A. Prescripziuns da la furma dal contract
+#### A. Prescripziuns da la furma dal
 
 ##### Art. 216
 
@@ -2207,8 +2216,8 @@ Sch’il vendider engiona intenziunadamain il cumprader, na datti betg ina restr
 
 <sup>3</sup> Contracts davart in dretg da precumpra che na fixeschan betg ordavant il pretsch da cumpra èn valaivels en furma scritta.[^art_216-2]
 
-[^art_216-1]: Versiun tenor la cifra II da la LF dals 4 d’october 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schaner 1994 (CULF 1993 1404 1409; Fegl uffizial federal 1988 III 953) 
-[^art_216-2]: Versiun tenor la cifra II da la LF dals 4 d’october 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schaner 1994 (CULF 1993 1404 1409; Fegl uffizial federal 1988 III 953) 
+[^art_216-1]: Versiun tenor la cifra II da la LF dals 4 d’october 1991 davart la revisiun parziala dal Cudesch civil svizzer (Dretgs reals immobigliars) e dal Dretg d’obligaziuns (Cumpra da bains immobigliars), en vigur dapi il 1. da schaner 1994 (CULF 1993 1404 1409; Fegl uffizial federal 1988 III 953). 
+[^art_216-2]: Versiun tenor la cifra II da la LF dals 4 d’october 1991 davart la revisiun parziala dal Cudesch civil svizzer (Dretgs reals immobigliars) e dal Dretg d’obligaziuns (Cumpra da bains immobigliars), en vigur dapi il 1. da schaner 1994 (CULF 1993 1404 1409; Fegl uffizial federal 1988 III 953). 
 
 #### Abis. Limitaziun temporara e prenotaziun
 
@@ -2216,7 +2225,7 @@ Sch’il vendider engiona intenziunadamain il cumprader, na datti betg ina restr
 
 Ils dretgs da precumpra e da recumpra dastgan vegnir concludids e prenotads en il register funsil per maximalmain 25 onns, dretgs da cumpra per maximalmain 10 onns.
 
-[^art_216a-1]: Integrà tras la cifra II da la LF dals 4 d’october 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schaner 1994 (CULF 1993 1404 1409; Fegl uffizial federal 1988 III 953) 
+[^art_216a-1]: Integrà tras la cifra II da la LF dals 4 d’october 1991 davart la revisiun parziala dal Cudesch civil svizzer (Dretgs reals immobigliars) e dal Dretg d’obligaziuns (Cumpra da bains immobigliars), en vigur dapi il 1. da schaner 1994 (CULF 1993 1404 1409; Fegl uffizial federal 1988 III 953). 
 
 #### Ater. Transmissibladad tras ierta e cessiun
 
@@ -2226,7 +2235,7 @@ Ils dretgs da precumpra e da recumpra dastgan vegnir concludids e prenotads en i
 
 <sup>2</sup> Sche la cessiun è admissibla tenor contract, basegna ella la medema furma sco la motivaziun.
 
-[^art_216b-1]: Integrà tras la cifra II da la LF dals 4 d’october 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schaner 1994 (CULF 1993 1404 1409; Fegl uffizial federal 1988 III 953) 
+[^art_216b-1]: Integrà tras la cifra II da la LF dals 4 d’october 1991 davart la revisiun parziala dal Cudesch civil svizzer (Dretgs reals immobigliars) e dal Dretg d’obligaziuns (Cumpra da bains immobigliars), en vigur dapi il 1. da schaner 1994 (CULF 1993 1404 1409; Fegl uffizial federal 1988 III 953). 
 
 #### Aquater. Dretg da precumpra
 
@@ -2238,7 +2247,7 @@ Ils dretgs da precumpra e da recumpra dastgan vegnir concludids e prenotads en i
 
 <sup>2</sup> Betg sco cas da precumpra na valan en spezial l’assegnaziun ad in ertavel en la partiziun d’ierta, l’ingiant sfurzà e l’acquist per ademplir incumbensas publicas.
 
-[^art_216c-1]: Integrà tras la cifra II da la LF dals 4 d’october 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schaner 1994 (CULF 1993 1404 1409; Fegl uffizial federal 1988 III 953) 
+[^art_216c-1]: Integrà tras la cifra II da la LF dals 4 d’october 1991 davart la revisiun parziala dal Cudesch civil svizzer (Dretgs reals immobigliars) e dal Dretg d’obligaziuns (Cumpra da bains immobigliars), en vigur dapi il 1. da schaner 1994 (CULF 1993 1404 1409; Fegl uffizial federal 1988 III 953). 
 
 ##### II. Effects dal cas da precumpra, cundiziuns
 
@@ -2250,7 +2259,7 @@ Ils dretgs da precumpra e da recumpra dastgan vegnir concludids e prenotads en i
 
 <sup>3</sup> Sch’il contract da precumpra na prevesa nagut auter, po il titular dal dretg da precumpra acquistar il bain immobigliar per las cundiziuns ch’il vendider ha concludì cun la terza persuna.
 
-[^art_216d-1]: Integrà tras la cifra II da la LF dals 4 d’october 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schaner 1994 (CULF 1993 1404 1409; Fegl uffizial federal 1988 III 953) 
+[^art_216d-1]: Integrà tras la cifra II da la LF dals 4 d’october 1991 davart la revisiun parziala dal Cudesch civil svizzer (Dretgs reals immobigliars) e dal Dretg d’obligaziuns (Cumpra da bains immobigliars), en vigur dapi il 1. da schaner 1994 (CULF 1993 1404 1409; Fegl uffizial federal 1988 III 953). 
 
 ##### III. Diever dal dretg, perdita
 
@@ -2258,7 +2267,7 @@ Ils dretgs da precumpra e da recumpra dastgan vegnir concludids e prenotads en i
 
 Sch’il titular dal dretg da precumpra vul far diever da ses dretg, sto el far valair quel entaifer 3 mais vers il vendider ubain – sche quest dretg è prenotà en il register funsil – vers il proprietari. Il termin cumenza cun l’enconuschientscha da la conclusiun e dal cuntegn dal contract.
 
-[^art_216e-1]: Integrà tras la cifra II da la LF dals 4 d’october 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schaner 1994 (CULF 1993 1404 1409; Fegl uffizial federal 1988 III 953) 
+[^art_216e-1]: Integrà tras la cifra II da la LF dals 4 d’october 1991 davart la revisiun parziala dal Cudesch civil svizzer (Dretgs reals immobigliars) e dal Dretg d’obligaziuns (Cumpra da bains immobigliars), en vigur dapi il 1. da schaner 1994 (CULF 1993 1404 1409; Fegl uffizial federal 1988 III 953). 
 
 #### B. Cumpra cun cundiziuns e resalva da la proprietad
 
@@ -2274,7 +2283,7 @@ Sch’il titular dal dretg da precumpra vul far diever da ses dretg, sto el far 
 
 Per l’alienaziun da bains immobigliars agriculs vala ultra da quai la Lescha federala dals 4 d’october 1991[^art_218-2] davart il dretg funsil puril.
 
-[^art_218-1]: Versiun tenor l’art. 92 cifra 2 da la LF dals 4 d’october 1991 davart il dretg funsil puril, en vigur dapi il 1. da schaner 1994 (CULF 1993 1410; Fegl uffizial federal 1988 III 953) 
+[^art_218-1]: Versiun tenor l’art. 92 cifra 2 da la LF dals 4 d’october 1991 davart il dretg funsil puril, en vigur dapi il 1. da schaner 1994 (CULF 1993 1410; Fegl uffizial federal 1988 III 953). 
 [^art_218-2]: CS 211.412.11 
 
 #### D. Garanzia
@@ -2293,7 +2302,7 @@ Per l’alienaziun da bains immobigliars agriculs vala ultra da quai la Lescha f
 
 Sch’igl è fixà en il contract in tschert termin, per il qual il cumprader surpiglia il bain immobigliar, vegni supponì ch’il profit e ch’il privel vegnian transferids sin il cumprader pir per quest termin.
 
-#### F. Renviament a la cumpra da
+#### F. Renviament a la cumpra da bains movibels
 
 ##### Art. 221
 
@@ -2341,39 +2350,39 @@ Per la cumpra d’in bain immobigliar vegnan dal rest applitgadas correspundenta
 
 ##### Art. 226[^art_226-1]
 
-[^art_226-1]: Abolì tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 
+[^art_226-1]: Abolì per il 1. da schaner 1963 tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 1960 I 523). 
 
 ##### Art. 226a<sup>–</sup>226d[^art_226a-1]
 
-[^art_226a-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 1960 I 523). Abolì tras la cifra II 1 da l’agiunta 2 tar la LF dals 23 da mars 2001 davart credits da consum (CULF 2002 3846; Fegl uffizial federal 1999 3155) 
+[^art_226a-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 1960 I 523). Abolì per il 1. da schaner 2003 tras la cifra II 1 da l’agiunta 2 tar la LF dals 23 da mars 2001 davart credits da consum (CULF 2002 3846; Fegl uffizial federal 
 
 ##### Art. 226e[^art_226e-1]
 
-[^art_226e-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 1960 I 523). Abolì tras la cifra I da la LF dals 14 da december 1990 (CULF 1991 974; Fegl uffizial federal 1989 III 1233, 1990 I 120) 
+[^art_226e-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 1960 I 523). Abolì per il 1. da fanader 1991 tras la cifra I da la LF dals 14 da december 1990 (CULF 1991 974; Fegl uffizial federal 1989 III 1233, 1990 I 120). 
 
 ##### Art. 226f <sup>–</sup>226k[^art_226f-1]
 
-[^art_226f-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 1960 I 523). Abolì tras la cifra II 1 da l’agiunta 2 tar la LF dals 23 da mars 2001 davart credits da consum (CULF 2002 3846; Fegl uffizial federal 1999 3155) 
+[^art_226f-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 1960 I 523). Abolì per il 1. da schaner 2003 tras la cifra II 1 da l’agiunta 2 tar la LF dals 23 da mars 2001 davart credits da consum (CULF 2002 3846; Fegl uffizial federal 
 
 ##### Art. 226l[^art_226l-1]
 
-[^art_226l-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 1960 I 523). Abolì tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas (CULF 2000 2355; Fegl uffizial federal 1999 2829) 
+[^art_226l-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 1960 I 523). Abolì per il 1. da schaner 2003 tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas (CULF 2000 2355; Fegl uffizial federal 1999 2829). 
 
 ##### Art. 226m[^art_226m-1]
 
-[^art_226m-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 1960 I 523). Abolì tras la cifra II 1 da l’agiunta 2 tar la LF dals 23 da mars 2001 davart credits da consum (CULF 2002 3846; Fegl uffizial federal 1999 3155) 
+[^art_226m-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 1960 I 523). Abolì per il 1. da schaner 2003 tras la cifra II 1 da l’agiunta 2 tar la LF dals 23 da mars 2001 davart credits da consum (CULF 2002 3846; Fegl uffizial federal 
 
 ##### Art. 227[^art_227-1]
 
-[^art_227-1]: Abolì tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 
+[^art_227-1]: Abolì per il 1. da schaner 1963 tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 1960 I 523). 
 
 ##### Art. 227a–227i[^art_227a-1]
 
-[^art_227a-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 1960 I 523). Abolì tras la cifra I da la LF dals 13 da december 2013 (aboliziun da las disposiziuns davart il contract da pajament anticipà), en vigur dapi il 1. da fanadur 2014 (CULF 2014 869; Fegl uffizial federal 2013 4631 5793) 
+[^art_227a-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 (CULF 1962 1047; Fegl uffizial federal 1960 I 523). Abolì tras la cifra I da la LF dals 13 da december 2013 (Aboliziun da las disposiziuns davart il contract da pajament anticipà), en vigur dapi il 1. da fanadur 2014 (CULF 2014 869; Fegl uffizial federal 2013 4631 5793). 
 
 ##### Art. 228[^art_228-1]
 
-[^art_228-1]: Abolì tras la cifra I da la LF dals 13 da december 2013 (aboliziun da las disposiziuns davart il contract da pajament anticipà), en vigur dapi il 1. da fanadur 2014 (CULF 2014 869; Fegl uffizial federal 2013 4631 5793) 
+[^art_228-1]: Abolì tras la cifra I da la LF dals 13 da december 2013 (Aboliziun da las disposiziuns davart il contract da pajament anticipà), en vigur dapi il 1. da fanadur 2014 (CULF 2014 869; Fegl uffizial federal 2013 4631 5793). 
 
 #### D. Ingiant
 
@@ -2485,8 +2494,8 @@ Sche la chaussa barattada vegn prendida davent u restituida pervia da sias manca
 
 <sup>3</sup> …[^art_240-2]
 
-[^art_240-1]: Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001) 
-[^art_240-2]: Abolì tras la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001) 
+[^art_240-1]: Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (Protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001). 
+[^art_240-2]: Abolì tras la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (Protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001). 
 
 #### II. Dal donatari
 
@@ -2568,11 +2577,10 @@ Tgi che surdat insatge ad in’autra persuna cun l’intent da far ina donaziun 
 
 En cas d’ina donaziun da maun a maun ed en cas che empermischuns da donaziun èn exequidas po il donatur revocar la donaziun e pretender enavos la chaussa ch’el ha regalà, uschenavant ch’il donatari è anc enritgì:
 
-- 1.[^art_249-1] sch’il donatari ha commess in act chastiabel grev vers il donatur ubain vers ina persuna che stat datiers dad el;
-- 2. sch’el ha violà grevamain sias obligaziuns dal dretg da famiglia vers il donatur ubain vers in da ses confamigliars;
+- 1.[^art_249-1] sch’il donatari ha commess in act chastiabel grev vers il donatur ubain vers ina persuna che stat datiers dad el; 2. sch’el ha violà grevamain sias obligaziuns dal dretg da famiglia vers il donatur ubain vers in da ses confamigliars;
 - 3. n’ademplescha – senza motivs giustifitgads – betg las cundiziuns ch’èn colliadas cun la donaziun.
 
-[^art_249-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 26 da zercladur 1998, en vigur dapi il 1. da schaner 2000 (CULF 1999 1118 1144; Fegl uffizial federal 1996 I 1) 
+[^art_249-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 26 da zercladur 1998, en vigur dapi il 1. da schaner 2000 (CULF 1999 1118 1144; Fegl uffizial federal 1996 I 1). 
 
 #### II. Revocaziun e scadenza da l’empermischun da donaziun
 
@@ -2602,9 +2610,9 @@ En cas d’ina donaziun da maun a maun ed en cas che empermischuns da donaziun �
 
 Sch’il donatur è s’obligà a prestaziuns periodicas, extingua questa obligaziun cun la mort dal donatur, nun ch’i saja vegnì fixà insatge auter.
 
-## Otgavel titel:[^otgavel_titel_74_la_locaziun-1] La locaziun
+## Otgavel titel:[^otgavel_titel_80_la_locaziun-1] La locaziun
 
-[^otgavel_titel_74_la_locaziun-1]: Versiun tenor la cifra I da la LF dals 15 da december 1989, en vigur dapi il 1. da fanadur 1990 (CULF 1990 802 834; Fegl uffizial federal 1985 I 1389). Vesair er l’art. 5 da las disposiziuns finalas tar ils titels VIII ed VIIIbis a la fin dal DO 
+[^otgavel_titel_80_la_locaziun-1]: Versiun tenor la cifra I da la LF dals 15 da december 1989, en vigur dapi il 1. da fanadur 1990 (CULF 1990 802 834; Fegl uffizial federal 1985 I 1389). Vesair er l’art. 5 da las disposiziuns finalas tar ils titels VIII ed VIIIbis a la fin dal DO. 
 
 ### Emprim chapitel: Disposiziuns generalas
 
@@ -2683,11 +2691,15 @@ Il locatur porta las grevezzas e paja las taxas publicas ch’èn colliadas cun 
 
 #### E. Obligaziuns dal locatari
 
-##### Art. 257
+##### I. Pajar il tschains da locaziun ed ils custs accessorics
+
+###### 1. Tschains da locaziun
+
+###### Art. 257
 
 Il tschains da locaziun è la bunificaziun ch’il locatari debitescha al locatur per la surlaschada da la chaussa.
 
-##### 2. Custs accessorics
+###### 2. Custs accessorics
 
 ###### a. En general
 
@@ -2705,13 +2717,13 @@ Il tschains da locaziun è la bunificaziun ch’il locatari debitescha al locatu
 
 <sup>2</sup> Sin dumonda sto il locatur conceder al locatari invista dals mussaments.
 
-##### 3. Termins da pajament
+###### 3. Termins da pajament
 
 ###### Art. 257c
 
 Il locatari sto pajar il tschains da locaziun ed eventualmain ils custs accessorics per la fin da mintga mais, il pli tard dentant per la fin dal temp da locaziun, sch’i n’è betg vegnì concludì in auter termin u sch’in auter termin n’è betg usità al lieu.
 
-##### 4. Retard dal pajament dal locatari
+###### 4. Retard dal pajament dal locatari
 
 ###### Art. 257d
 
@@ -2799,10 +2811,13 @@ Il locatari sto eliminar tenor l’isanza locala e sin agens custs mancanzas che
 
 ###### 2. Eliminaziun da la mancanza
 
+###### a. Princip
+
 ###### Art. 259b
 
-Sch’il locatur enconuscha ina mancanza e sch’el na l’eliminescha betg entaifer in termin adequat, po il locatari: a. desdir immediatamain il contract, sche la mancanza excluda u restrenscha considerablamain l’abilitad per il diever previs d’ina chaussa immovibla u sche la mancanza sminuescha l’abilitad per il diever previs d’ina chaussa movibla;
+Sch’il locatur enconuscha ina mancanza e sch’el na l’eliminescha betg entaifer in termin adequat, po il locatari:
 
+- a. desdir immediatamain il contract, sche la mancanza excluda u restrenscha considerablamain l’abilitad per il diever previs d’ina chaussa immovibla u sche la mancanza sminuescha l’abilitad per il diever previs d’ina chaussa movibla;
 - b. laschar eliminar la mancanza sin donn e cust dal locatur, sche questa mancanza sminuescha bain l’abilitad per il diever previs da la chaussa, na la restrenscha dentant betg considerablamain.
 
 ###### b. Excepziun
@@ -2853,7 +2868,7 @@ Sch’ina terza persuna fa valair in dretg sin la chaussa che na sa cumporta bet
 
 La procedura sa drizza tenor la Procedura civila[^art_259i-2].
 
-[^art_259i-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_259i-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 [^art_259i-2]: CS 272 
 
 #### H. Renovaziuns e midadas
@@ -3054,7 +3069,7 @@ Il locatari d’ina chaussa movibla che serva a ses diever privat e che vegn dad
 
 <sup>3</sup> Per partenadis registrads vala la medema regulaziun confurm al senn.[^art_266m-1]
 
-[^art_266m-1]: Integrà tras la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288) 
+[^art_266m-1]: Integrà tras la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288). 
 
 ###### b. Desditga tras il locatur
 
@@ -3062,7 +3077,7 @@ Il locatari d’ina chaussa movibla che serva a ses diever privat e che vegn dad
 
 La desditga tras il locatur sco er la fixada d’in termin da pajament cun la smanatscha da desditga (art. 257d) ston vegnir consegnadas separadamain al locatari ed a ses conjugal, a sia partenaria registrada u a ses partenari registrà.
 
-[^art_266n-1]: Versiun tenor la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288) 
+[^art_266n-1]: Versiun tenor la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288). 
 
 ###### 3. Desditga nunvalaivla
 
@@ -3278,7 +3293,8 @@ Il contract da locaziun vala vinavant senza midadas:
 - a. las circumstanzas da la conclusiun dal contract ed il cuntegn da quel;
 - b. la durada da la relaziun da locaziun;
 - c. las relaziuns persunalas, famigliaras ed economicas da las partidas e lur cumportament;
-- d. in eventual basegn dal locatur per sasez, per proxims parents u per quinads, sco er l’urgenza da quest basegn; e. las relaziuns sin il martgà local da localitads d’abitar e da fatschenta.
+- d. in eventual basegn dal locatur per sasez, per proxims parents u per quinads, sco er l’urgenza da quest basegn;
+- e. las relaziuns sin il martgà local da localitads d’abitar e da fatschenta.
 
 <sup>3</sup> Sch’il locatari pretenda ina segunda prolungaziun, resguarda l’autoritad cumpetenta er, sch’el ha fatg tut il pussaivel ch’ins po pretender dad el per impedir la direzza.
 
@@ -3322,7 +3338,7 @@ Sche la decisiun da prolungaziun u sche la cunvegna da prolungaziun na fixescha 
 
 #### C. Termins e proceduras[^c_termins_e_proceduras-1]
 
-[^c_termins_e_proceduras-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^c_termins_e_proceduras-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 
 ##### Art. 273
 
@@ -3340,8 +3356,8 @@ Sche la decisiun da prolungaziun u sche la cunvegna da prolungaziun na fixescha 
 <sup>5</sup> Sche l’autoritad responsabla refusa la contestaziun da la desditga tras il locatari, sto ella examinar uffizialmain, sche la relaziun da locaziun po vegnir prolungada.[^art_273-3]
 
 [^art_273-1]: CS 272 
-[^art_273-2]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
-[^art_273-3]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_273-2]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
+[^art_273-3]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 
 #### D. Abitaziun da la famiglia
 
@@ -3353,7 +3369,7 @@ Sche la decisiun da prolungaziun u sche la cunvegna da prolungaziun na fixescha 
 
 <sup>3</sup> Per partenadis registrads vala la medema regulaziun confurm al senn.[^art_273a-1]
 
-[^art_273a-1]: Integrà tras la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288) 
+[^art_273a-1]: Integrà tras la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288). 
 
 #### E. Sutlocaziun
 
@@ -3371,15 +3387,15 @@ Sche la decisiun da prolungaziun u sche la cunvegna da prolungaziun na fixescha 
 
 <sup>2</sup> Cunvegnas divergentas n’èn betg valaivlas.
 
-### Quart chapitel: ...
+### Quart chapitel: …
 
 #### Art. 274 –274g [^art_274-1]
 
-[^art_274-1]: Abolì tras la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_274-1]: Abolì tras la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 
-### Otgavel titel<sup>bis</sup>:[^otgavel_titelbis_85_la_fittanza-1] La fittanza
+### Otgavel titel<sup>bis</sup>:[^otgavel_titelbis_91_la_fittanza-1] La fittanza
 
-[^otgavel_titelbis_85_la_fittanza-1]: Integrà tras la cifra I da la LF dals 15 da december 1989, en vigur dapi il 1. da fanadur 1990 (CULF 1990 802 834; Fegl uffizial federal 1985 I 1389). Vesair er l’art. 5 da las disposiziuns finalas tar ils titels VIII ed VIIIbis a la fin dal DO 
+[^otgavel_titelbis_91_la_fittanza-1]: Integrà tras la cifra I da la LF dals 15 da december 1989, en vigur dapi il 1. da fanadur 1990 (CULF 1990 802 834; Fegl uffizial federal 1985 I 1389). Vesair er l’art. 5 da las disposiziuns finalas tar ils titels VIII ed VIIIbis a la fin dal DO 
 
 #### A. Noziun e champ d’applicaziun
 
@@ -3391,7 +3407,7 @@ Cun il contract da fittanza s’oblighescha l’affittader, da surlaschar al fit
 
 ##### II. Champ d’applicaziun
 
-###### 1. Localitads
+###### 1. Localitads d’abitar e da fatschenta
 
 ###### Art. 276
 
@@ -3612,7 +3628,7 @@ Per scuntrar pretensiuns e debits che resultan tras la relaziun da fittanza vala
 
 ##### III. Terminaziun extraordinaria
 
-###### 1. Per motivs
+###### 1. Per motivs impurtants
 
 ###### Art. 297
 
@@ -3671,7 +3687,7 @@ Sch’il fittadin mora, pon tant ses ertavels sco er l’affittader – observon
 
 <sup>3</sup> Sche l’affittader chatta talas mancanzas pli tard, sto el annunziar immediatamain quellas al fittadin.
 
-##### III. Remplazzament d’objects inventarisads
+##### III. Remplazzament d’objects
 
 ###### Art. 299b
 
@@ -3695,11 +3711,13 @@ Per in tschains da fittanza scadì e per in tschains current ha l’affittader d
 
 <sup>2</sup> Las disposiziuns davart l’abitaziun da la famiglia (art. 273a) n’èn betg applitgablas.
 
+#### Q. Procedura
+
 ##### Art. 301[^art_301-1]
 
 La procedura sa drizza tenor la Procedura civila[^art_301-2].
 
-[^art_301-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_301-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 [^art_301-2]: CS 272 
 
 #### R. Fittanza ed affittaziun da muvel
@@ -3740,7 +3758,7 @@ Cun il contract d’emprest per il diever s’oblighescha l’emprestader da sur
 
 ### B. Effect
 
-#### I. Dretg dal diever da
+#### I. Dretg dal diever da l’emprestant
 
 ##### Art. 306
 
@@ -3780,6 +3798,8 @@ Sche pliras persunas han emprestà cuminaivlamain ina chaussa, èn ellas respons
 
 Sche l’emprestader ha surlaschà la chaussa per in diever che n’è determinà ni areguard la durada ni areguard l’intent, po el pretender enavos la chaussa, cur ch’el vul.
 
+#### III. Mort da l’emprestant
+
 ##### Art. 311
 
 L’emprest per il diever finescha cun la mort da l’emprestant.
@@ -3804,7 +3824,7 @@ Cun il contract d’emprest da daners s’oblighescha l’emprestader da transfe
 
 <sup>2</sup> En il traffic commerzial ston vegnir pajads tschains er senza ch’igl existia ina cunvegna.
 
-###### 2. Prescripziuns concernent ils tschains
+###### 2. Prescripziuns concernent ils
 
 ###### Art. 314
 
@@ -3842,9 +3862,9 @@ Il dretg da l’emprestant da consegnar l’emprest da daners ed il dretg da l�
 
 Sch’il contract na fixescha ni ina tscherta data ni in termin da desditga e sch’el n’oblighescha betg l’emprestant da rembursar l’emprest da daners sin cumond da l’emprestader, sto l’emprestant rembursar l’emprest da daners entaifer 6 emnas a partir da l’emprim cumond.
 
-## Dieschavel titel:[^dieschavel_titel_90_il_contract_da_lavur-1] Il contract da lavur
+## Dieschavel titel:[^dieschavel_titel_96_il_contract_da_lavur-1] Il contract da lavur
 
-[^dieschavel_titel_90_il_contract_da_lavur-1]: Versiun tenor la cifra I da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (CULF 1971 1465 1507; Fegl uffizial federal 1967 II 241). Vesair er l’art. 7 da las disposiziuns finalas e transitoricas dal titel X a la fin dal DO 
+[^dieschavel_titel_96_il_contract_da_lavur-1]: Versiun tenor la cifra I da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (CULF 1971 1465 1507; Fegl uffizial federal 1967 II 241). Vesair er l’art. 7 da las disposiziuns finalas e transitoricas dal titel X a la fin dal DO 
 
 ### Emprim chapitel: Il contract individual da lavur
 
@@ -3944,7 +3964,7 @@ Il lavurant sto prestar persunalmain la lavur ch’el ha surpiglià tras il cont
 
 <sup>3</sup> Sch’igl è vegnì concludì ina participaziun vi dal gudogn da l’interpresa, sto ultra da quai vegnir consegnada al lavurant – sch’el pretenda quai – ina copia dal quint economic.[^art_322a-1]
 
-[^art_322a-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_322a-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ###### 3. Provisiun
 
@@ -4010,7 +4030,7 @@ Il lavurant sto prestar persunalmain la lavur ch’el ha surpiglià tras il cont
 
 ##### III. Salari en cas d’impediment da lavurar
 
-###### 1. En cas da retard
+###### 1. En cas da retard dal patrun
 
 ###### Art. 324
 
@@ -4032,7 +4052,7 @@ Il lavurant sto prestar persunalmain la lavur ch’el ha surpiglià tras il cont
 
 <sup>4</sup> Tras ina cunvegna en scrit, tras in contract normal u tras in contract collectiv da lavur poi vegnir concludida ina regulaziun che divergescha da las disposiziuns qua survart, sche quella è almain equivalenta per il lavurant.
 
-[^art_324a-1]: Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522, 2003 1112 2923) 
+[^art_324a-1]: Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522,  
 
 ###### b. Excepziuns
 
@@ -4054,8 +4074,8 @@ Il lavurant sto prestar persunalmain la lavur ch’el ha surpiglià tras il cont
 
 <sup>2</sup> La cessiun e l’impegnaziun da pretensiuns da salari futuras per segirar autras obligaziuns èn nunvalaivlas.
 
-[^art_325-1]: Versiun tenor la cifra I da la LF dals 14 da december 1990, en vigur dapi il 1. da fanadur 1991 (CULF 1991 974 975; Fegl uffizial federal 1989 III 1233, 1990 I 120) 
-[^art_325-2]: CS 281.1 
+[^art_325-1]: Versiun tenor la cifra I da la LF dals 14 da december 1990, en vigur dapi il 1. da fanadur 1991 (CULF 1991 974 975; Fegl uffizial federal 1989 III 1233, 1990 I 120). 
+[^art_325-2]: CS 281.1
 
 ##### V. Lavur en accord
 
@@ -4080,6 +4100,8 @@ Il lavurant sto prestar persunalmain la lavur ch’el ha surpiglià tras il cont
 <sup>2</sup> Sch’il patrun tralascha da far questa communicaziun, sto el pajar il salari tenor la tariffa ch’è fixada per lavurs equivalentas u sumegliantas.
 
 ##### VI. Utensils da lavur, material ed expensas
+
+###### 1. Utensils da lavur e material
 
 ###### Art. 327
 
@@ -4109,7 +4131,7 @@ Il lavurant sto prestar persunalmain la lavur ch’el ha surpiglià tras il cont
 
 <sup>3</sup> …[^art_327b-1]
 
-[^art_327b-1]: Abolì tras la cifra 12 da l’agiunta tar la LF davart l’assicuranza d’accidents (CULF 1982 1676 1724 art. 1 al. 1; Fegl uffizial federal 1976 III 141) 
+[^art_327b-1]: Abolì per il 1. da schaner 1984 tras la cifra 12 da l’agiunta tar la LF dals 20 da mars 1981 davart l’assicuranza d’accidents (CULF 1982 1676 1724 art. 1 al. 1; Fegl uffizial federal 
 
 ###### c. Pajament
 
@@ -4129,9 +4151,9 @@ Il lavurant sto prestar persunalmain la lavur ch’el ha surpiglià tras il cont
 
 <sup>2</sup> Per proteger la vita, la sanadad e l’integritad persunala dals lavurants sto el prender las mesiras ch’èn necessarias tenor l’experientscha, applitgablas tenor il stadi da la tecnica ed adattadas a las relaziuns en il manaschi u en la chasada, sche quai po vegnir pretendì raschunaivlamain dad el, resguardond la singula relaziun da lavur e la natira da la prestaziun pretendida[^art_328-2].[^art_328-3]
 
-[^art_328-1]: Integrà la segunda frasa tras la cifra 3 da l’agiunta tar la LF d’egualitad dals 24 da mars 1995, en vigur dapi il 1. da fanadur 1996 (CULF 1996 498; Fegl uffizial federal 1993 I 1248) 
-[^art_328-2]: Correctura da la Cumissiun da redacziun da l’Assamblea federala (CULF 1974 1051) 
-[^art_328-3]: Versiun tenor la cifra 3 da l’agiunta tar la LF d’egualitad dals 24 da mars 1995, en vigur dapi il 1. da fanadur 1996 (CULF 1996 498; Fegl uffizial federal 1993 I 1248) 
+[^art_328-1]: Integrà la segunda frasa tras la cifra 3 da l’agiunta tar la LF d’egualitad dals 24 da mars 1995, en vigur dapi il 1. da fanadur 1996 (CULF 1996 498; Fegl uffizial federal 1993 I 1248). 
+[^art_328-2]: Correctura da la Cumissiun da redacziun da l’Assamblea federala (CULF 1974 1051).
+[^art_328-3]: Versiun tenor la cifra 3 da l’agiunta tar la LF d’egualitad dals 24 da mars 1995, en vigur dapi il 1. da fanadur 1996 (CULF 1996 498; Fegl uffizial federal 1993 I 1248). 
 
 ###### 2. En la chasada dal patrun
 
@@ -4180,8 +4202,8 @@ Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concer
 
 <sup>3</sup> Per in onn da servetsch incumplet ston las vacanzas vegnir concedidas proporziunalmain a la durada da la relaziun da lavur durant l’onn da servetsch respectiv.
 
-[^art_329a-1]: Versiun tenor la cifra I da la LF dals 16 da december 1983, en vigur dapi il 1. da fanadur 1984 (CULF 1984 580 581; Fegl uffizial federal 1982 III 201) 
-[^art_329a-2]: Abolì tras la cifra I da la LF dals 16 da december 1983 (CULF 1984 580; Fegl uffizial federal 1982 III 201) 
+[^art_329a-1]: Versiun tenor la cifra I da la LF dals 16 da december 1983, en vigur dapi il 1. da fanadur 1984 (CULF 1984 580 581; Fegl uffizial federal 1982 III 201). 
+[^art_329a-2]: Abolì per il 1. da fanadur 1984 tras la cifra I da la LF dals 16 da december 1983 (CULF 1984 580; Fegl uffizial federal 1982 III 201). 
 
 ###### b. Reducziun
 
@@ -4195,11 +4217,11 @@ Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concer
 
 <sup>4</sup> Tras in contract normal u tras in contract collectiv da lavur poi vegnir concludida ina regulaziun che divergescha dals alineas 2 e 3, sche quella è tut en tut almain equivalenta per il lavurant.[^art_329b-5]
 
-[^art_329b-1]: Versiun tenor l’art. 117 da la LF davart l’assicuranza cunter la dischoccupaziun, en vigur dapi il 1. da schaner 1984 (CULF 1982 2184; Fegl uffizial federal 1980 III 489) 
-[^art_329b-2]: Versiun tenor l’art. 13 da la LF dals 6 d’october 1989 davart la lavur cun giuvenils, en vigur dapi il 1. da schaner 1991 (CULF 1990 2007; Fegl uffizial federal 1988 I 825) 
+[^art_329b-1]: Versiun tenor l’art. 117 da la LF davart l’assicuranza cunter la dischoccupaziun, en vigur dapi il 1. da schaner 1984 (CULF 1982 2184; Fegl uffizial federal 1980 III 489). 
+[^art_329b-2]: Versiun tenor l’art. 13 da la LF dals 6 d’october 1989 davart la lavur cun giuvenils, en vigur dapi il 1. da schaner 1991 (CULF 1990 2007; Fegl uffizial federal 1988 I 825). 
 [^art_329b-3]: CS 834.1
-[^art_329b-4]: Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522, 2003 1112 2923) 
-[^art_329b-5]: Integrà tras la cifra I da la LF dals 16 da december 1983, en vigur dapi il 1. da fanadur 1984 (CULF 1984 580 581; Fegl uffizial federal 1982 III 201) 
+[^art_329b-4]: Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522,  
+[^art_329b-5]: Integrà tras la cifra I da la LF dals 16 da december 1983, en vigur dapi il 1. da fanadur 1984 (CULF 1984 580 581; Fegl uffizial federal 1982 III 201). 
 
 ###### c. Coerenza e data
 
@@ -4209,7 +4231,7 @@ Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concer
 
 <sup>2</sup> Il patrun fixescha la data da las vacanzas, resguardond ils giavischs dal lavurant, uschenavant che quels èn cumpatibels cun ils interess dal manaschi u da la chasada.
 
-[^art_329c-1]: Versiun tenor la cifra I da la LF dals 16 da december 1983, en vigur dapi il 1. da fanadur 1984 (CULF 1984 580 581; Fegl uffizial federal 1982 III 201) 
+[^art_329c-1]: Versiun tenor la cifra I da la LF dals 16 da december 1983, en vigur dapi il 1. da fanadur 1984 (CULF 1984 580 581; Fegl uffizial federal 1982 III 201). 
 
 ###### d. Salari
 
@@ -4233,7 +4255,7 @@ Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concer
 
 <sup>4</sup> Sin dumonda dal patrun sto il lavurant cumprovar sias activitads e sias funcziuns en il rom da la lavur cun giuvenils ordaifer la scola.
 
-[^art_329e-1]: Integrà tras l’art. 13 da la LF dals 6 d’october 1989 davart la lavur cun giuvenils, en vigur dapi il 1. da schaner 1991 (CS 446.1) 
+[^art_329e-1]: Integrà tras l’art. 13 da la LF dals 6 d’october 1989 davart la lavur cun giuvenils, en vigur dapi il 1. da schaner 1991 (CULF 1990 2007; Fegl uffizial federal 1988 I 825). 
 
 ###### 4. Congedi da maternitad
 
@@ -4241,7 +4263,7 @@ Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concer
 
 Suenter la pagliola ha la lavuranta il dretg d’in congedi da maternitad d’almain 14 emnas.
 
-[^art_329f-1]: Integrà tras la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522, 2003 1112 2923) 
+[^art_329f-1]: Integrà tras la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522,  
 
 ##### IX. Ulteriuras obligaziuns
 
@@ -4279,13 +4301,13 @@ Suenter la pagliola ha la lavuranta il dretg d’in congedi da maternitad d’al
 
 <sup>2</sup> Sch’i vegnan midads durant la relaziun da lavur elements dal contract che suttastattan a l’obligaziun da dar infurmaziuns tenor l’alinea 1, ston questas midadas vegnir communitgadas en scrit al lavurant il pli tard 1 mais suenter ch’ellas èn entradas en vigur.
 
-[^art_330b-1]: Integrà tras l’art. 2 cifra 2 dal COF dals 17 da december 2004 pertutgant l’approvaziun e la realisaziun dal protocol concernent l’extensiun da la cunvegna davart la libra circulaziun da persunas sin ils novs stadis commembers da la CE tranter la Confederaziun svizra d’ina vart e la Communitad europeica e ses stadis commembers da l’autra vart sco er pertutgant l’approvaziun da la revisiun da las mesiras accumpagnantas concernent la libra circulaziun da persunas, en vigur dapi il 1. d’avrigl 2006 (CULF 2006 979 994; Fegl uffizial federal 2004 5891 6565) 
+[^art_330b-1]: Integrà tras l’art. 2 cifra 2 dal COF dals 17 da december 2004 pertutgant l’approvaziun e la realisaziun dal protocol concernent l’extensiun da la cunvegna davart la libra circulaziun da persunas sin ils novs stadis commembers da la CE tranter la Confederaziun svizra d’ina vart e la Communitad europeica e ses stadis commembers da l’autra vart sco er pertutgant l’approvaziun da la revisiun da las mesiras accumpagnantas concernent la libra circulaziun da persunas, en vigur dapi il 1. d’avrigl 2006 (CULF 2006 979 994; Fegl uffizial federal 2004 5891 6565). 
 
 #### D. Prevenziun dal persunal
 
 ##### I. Obligaziuns dal patrun[^i_obligaziuns_dal_patrun-1]
 
-[^i_obligaziuns_dal_patrun-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 17 da december 1993 davart la libra circulaziun, en vigur dapi il 1. da schaner 1995 (CULF 1994 2386; Fegl uffizial federal  
+[^i_obligaziuns_dal_patrun-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 17 da december 1993 davart la libra circulaziun, en vigur dapi il 1. da schaner 1995 (CULF 1994 2386; Fegl uffizial federal 
 
 ###### Art. 331
 
@@ -4300,9 +4322,9 @@ Suenter la pagliola ha la lavuranta il dretg d’in congedi da maternitad d’al
 <sup>5</sup> Sin dumonda dal post central da la 2. pitga al furnescha il patrun las indicaziuns disponiblas ch’èn adattadas da chattar las persunas che han il dretg sin dabuns emblidads u las instituziuns che administreschan tals dabuns.[^art_331-4]
 
 [^art_331-1]: Expressiun tenor la cifra 2 da l’agiunta tar la LF dals 17 da december 1993 davart la libra circulaziun, en vigur dapi il 1. da schaner 1995 (CULF 1994 2386; Fegl uffizial federal 
-[^art_331-2]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 3 d’october 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schaner 2005 (CULF 2004 1677 1700; Fegl uffizial federal  
+[^art_331-2]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 3 d’october 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schaner 2005 (CULF 2004 1677 1700; Fegl uffizial federal 
 [^art_331-3]: Expressiun tenor la cifra 2 da l’agiunta tar la LF dals 17 da december 1993 davart la libra circulaziun, en vigur dapi il 1. da schaner 1995 (CULF 1994 2386; Fegl uffizial federal 
-[^art_331-4]: Integrà tras la cifra II 2 da la LF dals 18 da december 1998, en vigur dapi il 1. da matg 1999 (CULF 1999 1384 1387; Fegl uffizial federal 1998 5569) 
+[^art_331-4]: Integrà tras la cifra II 2 da la LF dals 18 da december 1998, en vigur dapi il 1. da matg 1999 (CULF 1999 1384 1387; Fegl uffizial federal 1998 5569). 
 
 ##### II. Cumenzament e fin da la prevenziun
 
@@ -4352,11 +4374,10 @@ Areguard las ristgas da mort e d’invaliditad dastgan las instituziuns da preve
 
 <sup>7</sup> Il Cussegl federal fixescha:
 
-- a. ils intents d’impegnaziun admissibels e la noziun «proprietad d’abitaziuns per l’agen basegn»;
-- b. las premissas che ston esser ademplidas per impegnar certificats da participaziun d’ina societad per la construcziun d’abitaziuns u participaziuns sumegliantas.
+- a. ils intents d’impegnaziun admissibels e la noziun «proprietad d’abitaziuns per l’agen basegn»; b. las premissas che ston esser ademplidas per impegnar certificats da participaziun d’ina societad per la construcziun d’abitaziuns u participaziuns sumegliantas.
 
-[^art_331d-1]: Integrà tras la cifra II da la LF dals 17 da december 1993 davart la promoziun da la proprietad d’abitaziuns cun meds da la prevenziun professiunala, en vigur dapi il 1. da schaner 1995 (CULF 1994 2372 2378; Fegl uffizial federal 1992 VI 237) 
-[^art_331d-2]: Versiun tenor la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CS 211.231) 
+[^art_331d-1]: Integrà tras la cifra II da la LF dals 17 da december 1993 davart la promoziun da la proprietad d’abitaziuns cun meds da la prevenziun professiunala, en vigur dapi il 1. da schaner 1995 (CULF 1994 2372 2378; Fegl uffizial federal 1992 VI 237). 
+[^art_331d-2]: Versiun tenor la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288). 
 [^art_331d-3]: CS 831.40
 
 ###### 2. Retratga anticipada
@@ -4379,12 +4400,12 @@ Areguard las ristgas da mort e d’invaliditad dastgan las instituziuns da preve
 
 <sup>8</sup> Dal rest valan ils artitgels 30d–30f ed 83a da la Lescha federala dals 25 da zercladur 1982[^art_331e-7] davart la prevenziun professiunala per vegliadetgna, survivents ed invaliditad.
 
-[^art_331e-1]: Integrà tras la cifra II da la LF dals 17 da december 1993 davart la promoziun da la proprietad d’abitaziuns cun meds da la prevenziun professiunala, en vigur dapi il 1. da schaner 1995 (CULF 1994 2372 2378; Fegl uffizial federal 1992 VI 237) 
-[^art_331e-2]: Versiun tenor la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CS 211.231) 
+[^art_331e-1]: Integrà tras la cifra II da la LF dals 17 da december 1993 davart la promoziun da la proprietad d’abitaziuns cun meds da la prevenziun professiunala, en vigur dapi il 1. da schaner 1995 (CULF 1994 2372 2378; Fegl uffizial federal 1992 VI 237). 
+[^art_331e-2]: Versiun tenor la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288). 
 [^art_331e-3]: CS 210
 [^art_331e-4]: CS 272
 [^art_331e-5]: CS 831.42
-[^art_331e-6]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_331e-6]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 [^art_331e-7]: CS 831.40. Ussa: art. 30d, 30e, 30g ed 83a
 
 ###### 3. Restricziuns durant che l’instituziun da prevenziun n’è betg cuvrida suffizientamain
@@ -4395,7 +4416,7 @@ Areguard las ristgas da mort e d’invaliditad dastgan las instituziuns da preve
 
 <sup>2</sup> Il Cussegl federal fixescha las premissas, sut las qualas las restricziuns tenor l’alinea 1 èn admissiblas, e determinescha lur dimensiun.
 
-[^art_331f-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2005 (CULF 2004 4635 4638; Fegl uffizial federal 2003 6399) 
+[^art_331f-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2005 (CULF 2004 4635 4638; Fegl uffizial federal 2003 6399). 
 
 #### E. Dretgs sin invenziuns e sin designs
 
@@ -4409,17 +4430,17 @@ Areguard las ristgas da mort e d’invaliditad dastgan las instituziuns da preve
 
 <sup>4</sup> Sche l’invenziun u sch’il design na vegn betg surlaschà al lavurant, sto il patrun pajar ina indemnisaziun adequata ad el; fixond questa indemnisaziun ston vegnir resguardadas tut las circumstanzas, en spezial la valur economica da l’invenziun u dal design, la cooperaziun dal patrun e da sias persunas auxiliaras, il diever dals indrizs da manaschi, ils custs dal lavurant sco er sia posiziun en il manaschi.
 
-[^art_332-1]: Versiun tenor la cifra II 1 da l’agiunta tar la LF dals 5 d’october 2001 davart il design, en vigur dapi il 1. da fanadur 2002 (CULF 2002 1456; Fegl uffizial federal 2000 2729) 
+[^art_332-1]: Versiun tenor la cifra II 1 da l’agiunta tar la LF dals 5 d’october 2001 davart il design, en vigur dapi il 1. da fanadur 2002 (CULF 2002 1456; Fegl uffizial federal 2000 2729). 
 
 ##### Art. 332a[^art_332a-1]
 
-[^art_332a-1]: Abolì tras la cifra II 1 da l’agiunta tar la LF dals 5 d’october 2001 davart il design (CULF 2002 1456; Fegl uffizial federal 2000 2729) 
+[^art_332a-1]: Abolì per il 1. de fanadur 2002 tras la cifra II 1 da l’agiunta tar la LF dals 5 d’october 2001 davart il design (CULF 2002 1456; Fegl uffizial federal 2000 2729). 
 
 #### F. Transferiment da la relaziun da lavur
 
 ##### 1. Effects[^1_effects-1]
 
-[^1_effects-1]: Versiun tenor la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805) 
+[^1_effects-1]: Versiun tenor la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805). 
 
 ###### Art. 333
 
@@ -4433,8 +4454,8 @@ Areguard las ristgas da mort e d’invaliditad dastgan las instituziuns da preve
 
 <sup>4</sup> Dal rest na po il patrun betg transferir ad ina terza persuna ils dretgs che resultan tras la relaziun da lavur, nun ch’i saja vegnì concludì insatge auter u ch’i resultia insatge auter tras las circumstanzas.
 
-[^art_333-1]: Versiun tenor la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805) 
-[^art_333-2]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805) 
+[^art_333-1]: Versiun tenor la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805). 
+[^art_333-2]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805). 
 
 ##### 2. Consultaziun da la represchentanza dals lavurants
 
@@ -4447,7 +4468,7 @@ Areguard las ristgas da mort e d’invaliditad dastgan las instituziuns da preve
 
 <sup>2</sup> Sch’igl èn – pervia dal transferiment – previsas mesiras che concernan ils lavurants, ston la represchentanza dals lavurants u – per mancanza d’ina tala – ils lavurants sezs vegnir consultads a temp, avant la realisaziun dal transferiment.
 
-[^art_333a-1]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805) 
+[^art_333a-1]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805). 
 
 ##### 3. Transferiment dal manaschi en cas d’insolvenza
 
@@ -4455,7 +4476,7 @@ Areguard las ristgas da mort e d’invaliditad dastgan las instituziuns da preve
 
 Sch’il manaschi u ina part dal manaschi vegn transferì ad ina terza persuna durant in moratori, en il rom d’in concurs u d’in contract d’accumodament cun cessiun da facultad, passa la relaziun da lavur cun tut ils dretgs e cun tut las obligaziuns a l’acquistader, premess che quai saja vegnì fixà uschia cun l’acquistader e ch’il lavurant na refusia betg il transferiment. Dal rest valan l’artitgel 333, cun excepziun da ses alinea 3, e l’artitgel 333a tenor il senn.
 
-[^art_333b-1]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455) 
+[^art_333b-1]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455). 
 
 #### G. Fin da la relaziun da lavur
 
@@ -4469,7 +4490,7 @@ Sch’il manaschi u ina part dal manaschi vegn transferì ad ina terza persuna d
 
 <sup>3</sup> Suenter la scadenza da 10 onns po ina relaziun da lavur limitada, ch’è vegnida concludida per pli che 10 onns, vegnir desditga da mintga partida contrahenta da tut temp per la fin d’in mais, observond in termin da desditga da 6 mais.
 
-[^art_334-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551) 
+[^art_334-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551). 
 
 ##### II. Relaziun da lavur illimitada
 
@@ -4481,7 +4502,7 @@ Sch’il manaschi u ina part dal manaschi vegn transferì ad ina terza persuna d
 
 <sup>2</sup> La partida che desdi sto motivar en scrit la desditga, sche l’autra partida pretenda quai.
 
-[^art_335-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551) 
+[^art_335-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551). 
 
 ###### 2. Termins da desditga
 
@@ -4493,7 +4514,7 @@ Sch’il manaschi u ina part dal manaschi vegn transferì ad ina terza persuna d
 
 <sup>2</sup> Sch’il patrun ha desditg la relaziun da lavur per motivs economics u sch’el ha communitgà ina tala intenziun, dastgan dentant vegnir concludids termins da desditga pli curts a favur dal lavurant tras ina cunvegna, tras in contract normal u tras in contract collectiv da lavur.
 
-[^art_335a-1]: Integrà tras la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551) 
+[^art_335a-1]: Integrà tras la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551). 
 
 ###### b. Durant il temp d’emprova
 
@@ -4505,7 +4526,7 @@ Sch’il manaschi u ina part dal manaschi vegn transferì ad ina terza persuna d
 
 <sup>3</sup> En cas ch’il temp d’emprova vegn effectivamain reducì pervia da malsogna, pervia d’accident u pervia da l’adempliment d’ina obligaziun legala che n’è betg vegnida surpigliada voluntarmain, vegn il temp d’emprova prolungà correspundentamain.
 
-[^art_335b-1]: Integrà tras la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551) 
+[^art_335b-1]: Integrà tras la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551). 
 
 ###### c. Suenter il temp d’emprova
 
@@ -4515,7 +4536,7 @@ Sch’il manaschi u ina part dal manaschi vegn transferì ad ina terza persuna d
 
 <sup>2</sup> Quests termins dastgan vegnir midads tras ina cunvegna en scrit, tras in contract normal u tras in contract collectiv da lavur; sut 1 mais dastgan els dentant vegnir reducids mo tras in contract collectiv da lavur e mo per l’emprim onn da servetsch.
 
-[^art_335c-1]: Integrà tras la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551) 
+[^art_335c-1]: Integrà tras la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551). 
 
 ##### IIbis. Relaschada en massa
 
@@ -4529,7 +4550,7 @@ Relaschadas en massa èn desditgas ch’il patrun pronunzia en in manaschi entai
 - 2. almain 10 pertschient dals lavurants en manaschis che occupan per regla almain 100 e main che 300 lavurants;
 - 3. almain 30 lavurants en manaschis che occupan per regla almain 300 lavurants.
 
-[^art_335d-1]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805) 
+[^art_335d-1]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805). 
 
 ###### 2. Champ d’applicaziun
 
@@ -4539,8 +4560,8 @@ Relaschadas en massa èn desditgas ch’il patrun pronunzia en in manaschi entai
 
 <sup>2</sup> Ellas na valan betg per manaschis che vegnan serrads sin basa da decisiuns giudizialas, per relaschadas en massa en consequenza d’in concurs u per contracts d’accumodament cun cessiun da facultad.[^art_335e-2]
 
-[^art_335e-1]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805) 
-[^art_335e-2]: Versiun tenor l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455) 
+[^art_335e-1]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805). 
+[^art_335e-2]: Versiun tenor l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455). 
 
 ###### 3. Consultaziun da la represchentanza dals lavurants
 
@@ -4554,12 +4575,11 @@ Relaschadas en massa èn desditgas ch’il patrun pronunzia en in manaschi entai
 
 - a. ils motivs da la relaschada en massa;
 - b. il dumber da lavurants che duain vegnir relaschads;
-- c. il dumber da lavurants ch’èn occupads per regla;
-- d. la perioda, entaifer la quala las desditgas duain vegnir pronunziadas.
+- c. il dumber da lavurants ch’èn occupads per regla; d. la perioda, entaifer la quala las desditgas duain vegnir pronunziadas.
 
 <sup>4</sup> A l’uffizi chantunal da lavur trametta el ina copia da la communicaziun tenor l’alinea 3.
 
-[^art_335f-1]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805) 
+[^art_335f-1]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805). 
 
 ###### 4. Procedura
 
@@ -4573,7 +4593,7 @@ Relaschadas en massa èn desditgas ch’il patrun pronunzia en in manaschi entai
 
 <sup>4</sup> Sche la relaziun da lavur è vegnida desditga en il rom d’ina relaschada en massa, finescha ella 30 dis suenter che la relaschada en massa previsa è vegnida communitgada a l’uffizi chantunal da lavur, nun che la desditga entria en vigur ad in termin posteriur tenor las disposiziuns contractualas u legalas.
 
-[^art_335g-1]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805) 
+[^art_335g-1]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805). 
 
 ###### 5. Plan social
 
@@ -4585,7 +4605,7 @@ Relaschadas en massa èn desditgas ch’il patrun pronunzia en in manaschi entai
 
 <sup>2</sup> El na dastga betg periclitar la cuntinuitad dal manaschi.
 
-[^art_335h-1]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455) 
+[^art_335h-1]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455). 
 
 ###### b. Obligaziun da manar tractativas
 
@@ -4606,7 +4626,7 @@ Relaschadas en massa èn desditgas ch’il patrun pronunzia en in manaschi entai
 
 <sup>4</sup> Las federaziuns da lavurants, la represchentanza dals lavurants u ils lavurants pon clamar experts a las tractativas. Quels èn suttamess a l’obligaziun da discreziun envers persunas che n’appartegnan betg al manaschi.
 
-[^art_335i-1]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455) 
+[^art_335i-1]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455). 
 
 ###### c. Fixaziun tras ina dretgira da cumpromiss
 
@@ -4616,7 +4636,7 @@ Relaschadas en massa èn desditgas ch’il patrun pronunzia en in manaschi entai
 
 <sup>2</sup> La dretgira da cumpromiss fixescha in plan social tras ina sentenzia da cumpromiss lianta.
 
-[^art_335j-1]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455) 
+[^art_335j-1]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455). 
 
 ###### d. Durant ina procedura da concurs u d’accumodament
 
@@ -4624,7 +4644,7 @@ Relaschadas en massa èn desditgas ch’il patrun pronunzia en in manaschi entai
 
 Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per relaschadas en massa che han lieu durant ina procedura da concurs u d’accumodament che vegn concludida cun in contract d’accumodament.
 
-[^art_335k-1]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455) 
+[^art_335k-1]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455). 
 
 ##### III. Protecziun cunter la desditga
 
@@ -4638,7 +4658,8 @@ Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per rela
 
 - a. per ina raschun che sa chatta tar la persunalitad da l’autra partida, nun che questa raschun stettia en in connex cun la relaziun da lavur u disturbia considerablamain la collavuraziun en il manaschi;
 - b. perquai che l’autra partida exequescha in dretg constituziunal, nun che l’execuziun da quest dretg violeschia in’obligaziun che resulta tras la relaziun da lavur u disturbia considerablamain la collavuraziun en il manaschi;
-- c. sulettamain per impedir ch’i cumenzian pretensiuns da l’autra partida che resultan tras la relaziun da lavur; d. perquai che l’autra partida fa valair en buna fai pretensiuns che resultan tras la relaziun da lavur;
+- c. sulettamain per impedir ch’i cumenzian pretensiuns da l’autra partida che resultan tras la relaziun da lavur;
+- d. perquai che l’autra partida fa valair en buna fai pretensiuns che resultan tras la relaziun da lavur;
 - e.[^art_336-2] perquai che l’autra partida presta obligatoricamain servetsch militar u servetsch da protecziun civila svizzer u servetsch civil svizzer ubain ademplescha in’obligaziun legala che n’è betg vegnida surpigliada voluntarmain.
 
 <sup>2</sup> La desditga da la relaziun da lavur tras il patrun è ultra da quai abusiva, sch’ella vegn pronunziada:
@@ -4649,10 +4670,10 @@ Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per rela
 
 <sup>3</sup> Sch’il mandat d’in represchentant dals lavurants va a fin pervia dal transferiment da la relaziun da lavur (art. 333), cuntinuescha sia protecziun tenor l’alinea 2 litera b uschè ditg, sco quai ch’il mandat avess durà en cas che la relaziun da lavur na fiss betg vegnida transferida.[^art_336-4]
 
-[^art_336-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551) 
+[^art_336-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551). 
 [^art_336-2]: Versiun tenor la cifra 3 da l’agiunta tar la LF dals 6 d’october 1995 davart il servetsch civil, en vigur dapi il 1. d’october 1996 (CULF 1996 1445; Fegl uffizial federal  
-[^art_336-3]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805) 
-[^art_336-4]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805) 
+[^art_336-3]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805). 
+[^art_336-4]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805). 
 
 ###### b. Sancziuns
 
@@ -4664,8 +4685,8 @@ Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per rela
 
 <sup>3</sup> Sche la desditga è abusiva tenor l’artitgel 336 alinea 2 litera c, na dastga l’indemnisaziun betg importar dapli ch’il salari dal lavurant per 2 mais.[^art_336a-2]
 
-[^art_336a-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551) 
-[^art_336a-2]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805) 
+[^art_336a-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551). 
+[^art_336a-2]: Integrà tras la cifra I da la LF dals 17 da december 1993, en vigur dapi il 1. da matg 1994 (CULF 1994 804; Fegl uffizial federal 1993 I 805). 
 
 ###### c. Procedura
 
@@ -4675,7 +4696,7 @@ Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per rela
 
 <sup>2</sup> Sche la protesta è vegnida inoltrada valaivlamain e sche las partidas na sa cunvegnan betg da cuntinuar cun la relaziun da lavur, po la partida che ha survegnì la desditga far valair ses dretg da survegnir ina indemnisaziun. Sch’i na vegn betg purtà plant entaifer 180 dis suenter la finiziun da la relaziun da lavur, scada il dretg.
 
-[^art_336b-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551) 
+[^art_336b-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551). 
 
 ###### 2. Desditga da temp maladattà
 
@@ -4694,9 +4715,9 @@ Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per rela
 
 <sup>3</sup> Sch’i vala – per la fin da la relaziun da lavur – in termin final, sco la fin d’in mais u la fin d’ina emna da lavur, e sche quest termin final n’è betg identic cun la fin dal termin da desditga ch’è vegnì cuntinuà, sa prolunghescha il termin da desditga fin al proxim termin final.
 
-[^art_336c-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551) 
+[^art_336c-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551). 
 [^art_336c-2]: Versiun tenor la cifra 3 da l’agiunta tar la LF dals 6 d’october 1995 davart il servetsch civil, en vigur dapi il 1. d’october 1996 (CULF 1996 1455; Fegl uffizial federal  
-[^art_336c-3]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC – CULF 1974 1051] 
+[^art_336c-3]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC; CULF 1974 1051] 
 
 ###### b. Tras il lavurant
 
@@ -4706,7 +4727,7 @@ Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per rela
 
 <sup>2</sup> L’artitgel 336c alineas 2 e 3 è applitgabel analogamain.
 
-[^art_336d-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551) 
+[^art_336d-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551). 
 
 ##### IV. Schliaziun immediata
 
@@ -4722,7 +4743,7 @@ Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per rela
 
 <sup>3</sup> Davart l’existenza da talas circumstanzas decida il derschader tenor ses appreziar; el na dastga dentant renconuscher en nagin cas sco motiv impurtant il fatg ch’il lavurant è stà impedì senza sia culpa da lavurar.
 
-[^art_337-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551) 
+[^art_337-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551). 
 
 ###### b. Pervia d’insolvenza dal patrun
 
@@ -4750,7 +4771,7 @@ Sch’il patrun daventa insolvent, po il lavurant schliar immediatamain la relaz
 
 <sup>3</sup> Il derschader po obligar il patrun da pajar al lavurant ina indemnisaziun ch’el fixescha tenor liber appreziar, tegnend quint da tut las circumstanzas; questa indemnisaziun na dastga dentant betg surpassar il salari dal lavurant per 6 mais.
 
-[^art_337c-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551) 
+[^art_337c-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551). 
 
 ###### c. Betg cumparair a la lavur u bandunar la lavur senza motivs giustifitgads
 
@@ -4762,10 +4783,7 @@ Sch’il patrun daventa insolvent, po il lavurant schliar immediatamain la relaz
 
 <sup>3</sup> Sch’il dretg da survegnir ina indemnisaziun n’extingua betg tras scuntrada, sto el vegnir fatg valair tras plant u tras scussiun entaifer 30 dis, dapi ch’il lavurant n’è betg cumparì a la lavur u ha bandunà la lavur; cas cuntrari scada il dretg.[^art_337d-1]
 
-<sup>4</sup> …[^art_337d-2]
-
 [^art_337d-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551). Cuntrari al sboz dal Cussegl federal ha l’Assamblea federala acceptà in text ch’è dal tuttafatg identic cun la versiun oriunda 
-[^art_337d-2]: Abolì tras la cifra I da la LF dals 18 da mars 1988 (CULF 1988 1472; Fegl uffizial federal
 
 ##### V. Mort dal lavurant u dal patrun
 
@@ -4777,7 +4795,7 @@ Sch’il patrun daventa insolvent, po il lavurant schliar immediatamain la relaz
 
 <sup>2</sup> Il patrun ha dentant da pajar il salari per 1 ulteriur mais e suenter 5 onns da servetsch per 2 ulteriurs mais, quintà dal di da la mort davent, sch’il lavurant lascha enavos in conjugal, in partenari registrà ubain uffants minorens u – per mancanza da quests ertavels – autras persunas, vers las qualas el ha ademplì in’obligaziun da sustegn.[^art_338-1]
 
-[^art_338-1]: Versiun tenor la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288) 
+[^art_338-1]: Versiun tenor la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288). 
 
 ###### 2. Mort dal patrun
 
@@ -4819,7 +4837,7 @@ Sch’il patrun daventa insolvent, po il lavurant schliar immediatamain la relaz
 
 <sup>2</sup> Sch’il lavurant mora durant la relaziun da lavur, sto l’indemnisaziun vegnir pajada al conjugal survivent, al partenari registrà ubain als uffants minorens u – per mancanza da quests ertavels – ad autras persunas, vers las qualas il lavurant ha ademplì in’obligaziun da sustegn.[^art_339b-1]
 
-[^art_339b-1]: Versiun tenor la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288) 
+[^art_339b-1]: Versiun tenor la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288). 
 
 ###### b. Autezza e pajament
 
@@ -4841,7 +4859,7 @@ Sch’il patrun daventa insolvent, po il lavurant schliar immediatamain la relaz
 
 <sup>2</sup> Il patrun n’ha er betg da pajar ina indemnisaziun, sch’el s’oblighescha da pajar al lavurant prestaziuns da prevenziun futuras u lascha garantir quai tras ina terza persuna.
 
-[^art_339d-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 25 da zercladur 1982 davart la prevenziun professiunala per vegliadetgna, survivents ed invaliditad, en vigur dapi il 1. da schaner 1985 (CULF 1983 797 827 art. 1 al. 1; Fegl uffizial federal 1976 I 149) 
+[^art_339d-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 25 da zercladur 1982 davart la prevenziun professiunala per vegliadetgna, survivents ed invaliditad, en vigur dapi il 1. da schaner 1985 (CULF 1983 797 827 art. 1 al. 1; Fegl uffizial federal 1976 I 149). 
 
 ##### VII. Scumond da concurrenza
 
@@ -4879,7 +4897,7 @@ Sch’il patrun daventa insolvent, po il lavurant schliar immediatamain la relaz
 
 <sup>2</sup> Plinavant croda il scumond, sch’il patrun desdi la relaziun da lavur, senza ch’il lavurant l’avess dà in motiv giustifitgà, ubain sch’il lavurant schlia la relaziun da lavur per in motiv giustifitgà ch’il patrun sto responsar.
 
-#### H. Nunpussaivladad da
+#### H. Nunpussaivladad da renunziar a la surannaziun
 
 ##### Art. 341
 
@@ -4898,15 +4916,15 @@ Sch’il patrun daventa insolvent, po il lavurant schliar immediatamain la relaz
 
 <sup>2</sup> Sche las prescripziuns da la Confederaziun u dals chantuns davart la lavur e davart la furmaziun professiunala imponan al patrun u al lavurant in’obligaziun da dretg public, ha l’autra partida contrahenta il dretg da pretender l’adempliment sin via civila, sche l’obligaziun pudess esser ina part d’in contract individual da lavur.
 
-[^art_342-1]: Versiun tenor la cifra II 2 da la LF dals 18 da december 1998, en vigur dapi il 1. da matg 1999 (CULF 1999 1384 1387; Fegl uffizial federal 1998 5569) 
+[^art_342-1]: Versiun tenor la cifra II 2 da la LF dals 18 da december 1998, en vigur dapi il 1. da matg 1999 (CULF 1999 1384 1387; Fegl uffizial federal 1998 5569). 
 
 ###### Art. 343[^art_343-1]
 
-[^art_343-1]: Abolì tras la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_343-1]: Abolì tras la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 
 ### Segund chapitel: Ils contracts individuals spezials da lavur A.[^segund_chapitel_ils_contracts_individual-1] Il contract d’emprendissadi 
 
-[^segund_chapitel_ils_contracts_individual-1]: Versiun tenor la cifra II 3 da l’agiunta tar la LF dals 13 da december 2002 davart la furmaziun professiunala, en vigur dapi il 1. da schaner 2004 (CULF 2003 4557; Fegl uffizial federal 2000 56868) 
+[^segund_chapitel_ils_contracts_individual-1]: Versiun tenor la cifra II 3 da l’agiunta tar la LF dals 13 da december 2002 davart la furmaziun professiunala, en vigur dapi il 1. da schaner 2004 (CULF 2003 4557; Fegl uffizial federal 2000 56868). 
 
 #### I. Noziun e furmaziun
 
@@ -4956,7 +4974,9 @@ Tras il contract d’emprendissadi s’oblighescha il patrun da scolar l’empre
 
 #### III. Fin dal contract
 
-##### Art. 346
+##### 1. Schliaziun anticipada
+
+###### Art. 346
 
 <sup>1</sup> Durant il temp d’emprova dastga la relaziun d’emprendissadi vegnir desditga da tut temp, observond in termin da desditga da 7 dis.
 
@@ -4994,7 +5014,8 @@ Tras il contract d’emprendissadi s’oblighescha il patrun da scolar l’empre
 
 - a. la durada e la fin da la relaziun da lavur;
 - b. ils plainpudairs dal viagiatur da commerzi;
-- c. la remuneraziun e l’indemnisaziun da las expensas; d. il dretg applitgabel e la dretgira cumpetenta, sch’ina partida contrahenta è domiciliada a l’exteriur.
+- c. la remuneraziun e l’indemnisaziun da las expensas;
+- d. il dretg applitgabel e la dretgira cumpetenta, sch’ina partida contrahenta è domiciliada a l’exteriur.
 
 <sup>2</sup> Sche la relaziun da lavur n’è betg reglada tras in contract en scrit, vegn il cuntegn, ch’è circumscrit en l’alinea precedent, determinà tras las prescripziuns legalas e tras las cundiziuns da lavur usitadas.
 
@@ -5258,8 +5279,9 @@ Per il contract d’emprendissadi, per il contract d’engaschament dal viagiatu
 
 ###### Art. 357b
 
-<sup>1</sup> En in contract collectiv da lavur ch’è vegnì concludì tranter federaziuns pon las partidas contrahentas concluder ch’ellas hajan communablamain il dretg da pretender dals patruns e dals lavurants participads ch’il contract vegnia observà, sch’i sa tracta da las suandantas chaussas: a. conclusiun, cuntegn e fin da la relaziun da lavur; il dretg sa referescha dentant mo a la constataziun;
+<sup>1</sup> En in contract collectiv da lavur ch’è vegnì concludì tranter federaziuns pon las partidas contrahentas concluder ch’ellas hajan communablamain il dretg da pretender dals patruns e dals lavurants participads ch’il contract vegnia observà, sch’i sa tracta da las suandantas chaussas:
 
+- a. conclusiun, cuntegn e fin da la relaziun da lavur; il dretg sa referescha dentant mo a la constataziun;
 - b. contribuziuns a cassas da cumpensaziun ed ad autras instituziuns che concernan la relaziun da lavur, represchentanza dals lavurants en ils manaschis e mantegniment da la pasch da lavur;
 - c. controlla, cauziuns e chastis convenziunals en connex cun las disposiziuns tenor las literas a e b.
 
@@ -5315,7 +5337,7 @@ Il dretg stringent da la Confederaziun e dals chantuns ha la precedenza vers las
 
 <sup>2</sup> Ils salaris minimals na dastgan ni cuntrafar a l’interess general ni violar ils interess giustifitgads en autras branschas u en auters circuls da la populaziun. Els ston tegnair quint adequatamain dals interess da las minoritads en las branschas u en las professiuns pertutgadas, sche quests interess èn il resultat da differenzas regiunalas u da differenzas en ils manaschis.
 
-[^art_360a-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’october 1999 davart ils lavurants tramess en Svizra, en vigur dapi il 1. da zercladur 2004 (CULF 2003 1370; Fegl uffizial federal 1999 6128) 
+[^art_360a-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’october 1999 davart ils lavurants tramess en Svizra, en vigur dapi il 1. da zercladur 2004 (CULF 2003 1370; Fegl uffizial federal 1999 6128). 
 
 ##### 2. Cumissiuns tripartitas
 
@@ -5333,8 +5355,8 @@ Il dretg stringent da la Confederaziun e dals chantuns ha la precedenza vers las
 
 <sup>6</sup> Sche quai è necessari per far lur scleriments, pon las cumissiuns tripartitas retrair da l’Uffizi federal da statistica – sin dumonda – las datas da persunas ch’èn cuntegnidas en contracts da lavur collectivs da firmas.[^art_360b-2]
 
-[^art_360b-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’october 1999 davart ils lavurants tramess en Svizra, en vigur dapi il 1. da zercladur 2003 (CULF 2003 1370; Fegl uffizial federal 1999 6128) 
-[^art_360b-2]: Integrà tras l’art. 2 cifra 2 dal COF dals 17 da december 2004 pertutgant l’approvaziun e la realisaziun dal protocol concernent l’extensiun da la cunvegna davart la libra circulaziun da persunas sin ils novs stadis commembers da la CE tranter la Confederaziun svizra d’ina vart e la Communitad europeica e ses stadis commembers da l’autra vart sco er pertutgant l’approvaziun da la revisiun da las mesiras accumpagnantas concernent la libra circulaziun da persunas, en vigur dapi il 1. d’avrigl 2006 (CULF 2006 979 994; Fegl uffizial federal 2004 5891 6565) 
+[^art_360b-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’october 1999 davart ils lavurants tramess en Svizra, en vigur dapi il 1. da zercladur 2003 (CULF 2003 1370; Fegl uffizial federal 1999 6128). 
+[^art_360b-2]: Integrà tras l’art. 2 cifra 2 dal COF dals 17 da december 2004 pertutgant l’approvaziun e la realisaziun dal protocol concernent l’extensiun da la cunvegna davart la libra circulaziun da persunas sin ils novs stadis commembers da la CE tranter la Confederaziun svizra d’ina vart e la Communitad europeica e ses stadis commembers da l’autra vart sco er pertutgant l’approvaziun da la revisiun da las mesiras accumpagnantas concernent la libra circulaziun da persunas, en vigur dapi il 1. d’avrigl 2006 (CULF 2006 979 994; Fegl uffizial federal 2004 5891 6565). 
 
 ##### 3. Secret d’uffizi
 
@@ -5344,7 +5366,7 @@ Il dretg stringent da la Confederaziun e dals chantuns ha la precedenza vers las
 
 <sup>2</sup> Questa obligaziun vala er suenter l’extrada or da la cumissiun tripartita.
 
-[^art_360c-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’october 1999 davart ils lavurants tramess en Svizra, en vigur dapi il 1. da zercladur 2003 (CULF 2003 1370; Fegl uffizial federal 1999 6128) 
+[^art_360c-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’october 1999 davart ils lavurants tramess en Svizra, en vigur dapi il 1. da zercladur 2003 (CULF 2003 1370; Fegl uffizial federal 1999 6128). 
 
 ##### 4. Effects
 
@@ -5354,7 +5376,7 @@ Il dretg stringent da la Confederaziun e dals chantuns ha la precedenza vers las
 
 <sup>2</sup> Tras ina cunvegna na dastgi betg vegnir divergià dal contract normal da lavur tenor l’artitgel 360a a disfavur dal lavurant.
 
-[^art_360d-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’october 1999 davart ils lavurants tramess en Svizra, en vigur dapi il 1. da zercladur 2004 (CULF 2003 1370; Fegl uffizial federal 1999 6128) 
+[^art_360d-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’october 1999 davart ils lavurants tramess en Svizra, en vigur dapi il 1. da zercladur 2004 (CULF 2003 1370; Fegl uffizial federal 1999 6128). 
 
 ##### 5. Dretg da las federaziuns da purtar plant
 
@@ -5362,7 +5384,7 @@ Il dretg stringent da la Confederaziun e dals chantuns ha la precedenza vers las
 
 Las federaziuns da patruns e da lavurants han in dretg da laschar constatar ina dretgira, sch’in patrun ademplescha il contract normal da lavur tenor l’artitgel 360a.
 
-[^art_360e-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’october 1999 davart ils lavurants tramess en Svizra, en vigur dapi il 1. da zercladur 2004 (CULF 2003 1370; Fegl uffizial federal 1999 6128) 
+[^art_360e-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’october 1999 davart ils lavurants tramess en Svizra, en vigur dapi il 1. da zercladur 2004 (CULF 2003 1370; Fegl uffizial federal 1999 6128). 
 
 ##### 6. Communicaziun
 
@@ -5370,8 +5392,8 @@ Las federaziuns da patruns e da lavurants han in dretg da laschar constatar ina 
 
 Sch’in chantun relascha in contract normal da lavur en applicaziun da l’artitgel 360a, trametta el in exemplar a l’uffizi federal cumpetent[^art_360f-2].
 
-[^art_360f-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’october 1999 davart ils lavurants tramess en Svizra, en vigur dapi il 1. da zercladur 2004 (CULF 2003 1370; Fegl uffizial federal 1999 6128) 
-[^art_360f-2]: Actualmain il Secretariat da stadi per l’economia (SECO)
+[^art_360f-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’october 1999 davart ils lavurants tramess en Svizra, en vigur dapi il 1. da zercladur 2004 (CULF 2003 1370; Fegl uffizial federal 1999 6128). 
+[^art_360f-2]: Actualmain il Secretariat da stadi per l’economia (SECO).
 
 ### Quart chapitel: Prescripziuns stringentas
 
@@ -5393,7 +5415,9 @@ artitgel 326: alinea 2 (assegnaziun da lavur)
 
 artitgel 329d: alineas 2 e 3 (salari da vacanzas)
 
-artitgel 331: alineas 1 e 2 (prestaziuns a la prevenziun dal persunal) artitgel 331b: (cessiun ed impegnaziun da pretensiuns da prestaziuns da prevenziun)[^art_361-1]
+artitgel 331: alineas 1 e 2 (prestaziuns a la prevenziun dal persunal)
+
+artitgel 331b: (cessiun ed impegnaziun da pretensiuns da prestaziuns da prevenziun)[^art_361-1]
 
 …[^art_361-2]
 
@@ -5403,9 +5427,7 @@ artitgel 335: (desditga da la relaziun da lavur)
 
 artitgel 335k: (plan social durant ina procedura da concurs u d’accumodament)[^art_361-3]
 
-artitgel 336: alinea 1 (desditga abusiva)
-
-artitgel 336a: (indemnisaziun en cas d’ina desditga abusiva u nungiustifitgada)
+artitgel 336: alinea 1 (desditga abusiva) artitgel 336a: (indemnisaziun en cas d’ina desditga abusiva u nungiustifitgada)
 
 artitgel 336b: (far valair l’indemnisaziun)
 
@@ -5431,15 +5453,17 @@ artitgel 346: (schliaziun anticipada dal contract d’emprendissadi)
 
 artitgel 349c: alinea 3 (impediment da viagiar)
 
-artitgel 350: (desditga speziala) artitgel 350a: alinea 2 (restituziun)[^art_361-5].
+artitgel 350: (desditga speziala)
+
+artitgel 350a: alinea 2 (restituziun)[^art_361-5].
 
 <sup>2</sup> Cunvegnas e disposiziuns da contracts collectivs e da contracts normals da lavur che divergeschan da las prescripziuns numnadas qua survart a disfavur dal patrun u dal lavurant, èn nunvalaivlas.
 
 [^art_361-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 17 da december 1993 davart la libra circulaziun, en vigur dapi il 1. da schaner 1995 (CULF 1994 2386; Fegl uffizial federal 
-[^art_361-2]: Abolì tras la cifra 2 da l’agiunta tar la LF dals 17 da december 1993 davart la libra circulaziun (CULF 1994 2386; Fegl uffizial federal 1992 III 533) 
-[^art_361-3]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455) 
-[^art_361-4]: Abolì tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas (CULF 2000 2355; Fegl uffizial federal 1999 2829) 
-[^art_361-5]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551) 
+[^art_361-2]: Abolì per il 1. da schaner 1995 tras la cifra 2 da l’agiunta tar la LF dals 17 da december 1993 davart la libra circulaziun (CULF 1994 2386; Fegl uffizial federal 
+[^art_361-3]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455). 
+[^art_361-4]: Abolì per il 1. da schaner 2001 tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas (CULF 2000 2355; Fegl uffizial federal 1999 2829). 
+[^art_361-5]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551). 
 
 #### B. Nunpussaivladad da midar las disposiziuns a disfavur dal lavurant
 
@@ -5447,9 +5471,7 @@ artitgel 350: (desditga speziala) artitgel 350a: alinea 2 (restituziun)[^art_361
 
 <sup>1</sup> Tras ina cunvegna, tras in contract normal u tras in contract collectiv da lavur na dastgi betg vegnir divergià da las suandantas disposiziuns a disfavur dal lavurant:[^art_362-1]
 
-artitgel 321e: (responsabladad dal lavurant)
-
-artitgel 322a: alineas 2 e 3 (participaziun al resultat da la fatschenta)
+artitgel 321e: (responsabladad dal lavurant) artitgel 322a: alineas 2 e 3 (participaziun al resultat da la fatschenta)
 
 artitgel 322b: alineas 1 e 2 (cumenzament dal dretg da survegnir ina provisiun)
 
@@ -5477,7 +5499,9 @@ artitgel 328: (protecziun da la persunalitad dal lavurant en general)
 
 artitgel 328a: (protecziun da la persunalitad dal lavurant en la chasada dal patrun)
 
-artitgel 328b: (protecziun da la persunalitad a chaschun da l’elavuraziun da datas da persunas)[^art_362-2] artitgel 329: alineas 1, 2 e 3 (temp liber)
+artitgel 328b: (protecziun da la persunalitad a chaschun da l’elavuraziun da datas da persunas)[^art_362-2]
+
+artitgel 329: alineas 1, 2 e 3 (temp liber)
 
 artitgel 329a: alineas 1 e 3 (durada da las vacanzas)
 
@@ -5489,9 +5513,7 @@ artitgel 329d: alinea 1 (salari da vacanzas)
 
 artitgel 329e: alineas 1 e 3 (congedi per giuvenils)[^art_362-3]
 
-artitgel 329f: (congedi da maternitad)[^art_362-4]
-
-artitgel 330: alineas 1, 3 e 4 (cauziun)
+artitgel 329f: (congedi da maternitad)[^art_362-4] artitgel 330: alineas 1, 3 e 4 (cauziun)
 
 artitgel 330a: (attestat)
 
@@ -5515,7 +5537,9 @@ artitgel 336c: (desditga da temp maladattà tras il patrun)
 
 artitgel 337a: (schliaziun immediata pervia d’insolvenza dal patrun)
 
-artitgel 337c: alinea 1 (consequenzas en cas da relaschada nungiustifitgada) artitgel 338: (mort dal lavurant)
+artitgel 337c: alinea 1 (consequenzas en cas da relaschada nungiustifitgada)
+
+artitgel 338: (mort dal lavurant)
 
 artitgel 338a: (mort dal patrun)
 
@@ -5529,9 +5553,7 @@ artitgel 340a: alinea 1 (restricziun dal scumond da concurrenza)
 
 artitgel 340c: (scrudada dal scumond da concurrenza)
 
-artitgel 341: alinea 1 (nunpussaivladad da renunziar a la surannaziun)
-
-artitgel 345a: (obligaziuns dal patrun d’emprendissadi[^art_362-9])
+artitgel 341: alinea 1 (nunpussaivladad da renunziar a la surannaziun) artitgel 345a: (obligaziuns dal patrun d’emprendissadi[^art_362-9])
 
 artitgel 346a: (attestat d’emprendissadi)
 
@@ -5555,16 +5577,16 @@ artitgel 353b: alinea 1 (salari en cas d’impediment da lavurar).[^art_362-10]
 
 <sup>2</sup> Cunvegnas e disposiziuns da contracts collectivs e da contracts normals da lavur che divergeschan da las prescripziuns numnadas qua survart a disfavur dal lavurant, èn nunvalaivlas.
 
-[^art_362-1]: Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522, 2003 1112 2923) 
+[^art_362-1]: Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522, 2003 1112 2923). 
 [^art_362-2]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 19 da zercladur 1992 davart la protecziun da datas, en vigur dapi il 1. da fanadur 1993 (CULF 1993 1954; Fegl uffizial federal  
-[^art_362-3]: Integrà tras l’art. 13 da la LF dals 6 d’october 1989 davart la lavur cun giuvenils, en vigur dapi il 1. da schaner 1991 (CULF 1990 2007; Fegl uffizial federal 1988 I 825) 
-[^art_362-4]: Integrà tras la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522, 2003 1112 2923) 
+[^art_362-3]: Integrà tras l’art. 13 da la LF dals 6 d’october 1989 davart la lavur cun giuvenils, en vigur dapi il 1. da schaner 1991 (CULF 1990 2007; Fegl uffizial federal 1988 I 825). 
+[^art_362-4]: Integrà tras la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522, 2003 1112 2923). 
 [^art_362-5]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 17 da december 1993 davart la libra circulaziun, en vigur dapi il 1. da schaner 1995 (CULF 1994 2386; Fegl uffizial federal 
-[^art_362-6]: Abolì tras la cifra 2 da l’agiunta tar la LF dals 17 da december 1993 davart la libra circulaziun (CULF 1994 2386; Fegl uffizial federal 1992 III 533) 
-[^art_362-7]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455) 
-[^art_362-8]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455) 
-[^art_362-9]: Ussa: dal patrun
-[^art_362-10]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551) 
+[^art_362-6]: Abolì per il 1. da schaner 1995 tras la cifra 2 da l’agiunta tar la LF dals 17 da december 1993 davart la libra circulaziun (CULF 1994 2386; Fegl uffizial federal 
+[^art_362-7]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455). 
+[^art_362-8]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455). 
+[^art_362-9]: Ussa: dal patrun.
+[^art_362-10]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551). 
 
 ## Indeschavel titel: Il contract d’execuziun da lavurs
 
@@ -5588,7 +5610,7 @@ Il contract d’execuziun da lavurs oblighescha l’interprendider d’exequir i
 
 <sup>3</sup> L’interprendider ha da procurar sin agens custs per ils meds auxiliars, per las iseglias e per ils utensils ch’èn necessaris per exequir la lavur, nun ch’igl existia ina isanza u ina cunvegna cuntraria.
 
-[^art_364-1]: Versiun tenor la cifra II art. 1 cifra 6 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X) 
+[^art_364-1]: Versiun tenor la cifra II art. 1 cifra 6 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
 
 ##### 2. Concernent la materia furnida
 
@@ -5654,7 +5676,7 @@ Ils dretgs che l’empustader ha en cas che l’ovra ha mancanzas scrodan, sch�
 
 <sup>3</sup> Dal rest vegnan applitgadas confurm al senn las reglas davart la surannaziun dals dretgs correspundents dal cumprader.
 
-[^art_371-1]: Versiun tenor la cifra I da la LF dals 16 da mars 2012 (termins da surannaziun dals dretgs da garanzia; prolungaziun e coordinaziun), en vigur dapi il 1. da schaner 2013 (CULF 2012 5415; Fegl uffizial federal 2011 2889 3903) 
+[^art_371-1]: Versiun tenor la cifra I da la LF dals 16 da mars 2012 (Termins da surannaziun dals dretgs da garanzia; prolungaziun e coordinaziun), en vigur dapi il 1. da schaner 2013 (CULF 2012 5415; Fegl uffizial federal 2011 2889 3903). 
 
 #### II. Obligaziuns da l’empustader
 
@@ -5886,7 +5908,7 @@ Sco acceptà vala in mandat che n’è betg vegnì refusà immediatamain, sch’
 
 <sup>3</sup> In’autorisaziun speziala basegna il mandatari sch’i sa tracta d’instradar in process, da far in’enclegientscha, d’acceptar ina dretgira da cumpromiss, da surpigliar obligaziuns che pertutgan cambialas, d’alienar u d’engrevgiar bains immobigliars u da far donaziuns.[^art_396-1]
 
-[^art_396-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_396-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 
 #### II. Obligaziun dal mandatari
 
@@ -5902,7 +5924,7 @@ Sco acceptà vala in mandat che n’è betg vegnì refusà immediatamain, sch’
 
 Sch’il mandant daventa probablamain permanentamain inabel da giuditgar, sto il mandatari infurmar l’autoritad da protecziun da creschids al domicil dal mandant, sch’ina tala annunzia para inditgada per mantegnair ils interess.
 
-[^art_397a-1]: Integrà tras la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001) 
+[^art_397a-1]: Integrà tras la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (Protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001). 
 
 ##### 2. Responsabladad per in’execuziun buna e fidaivla
 
@@ -5916,7 +5938,7 @@ Sch’il mandant daventa probablamain permanentamain inabel da giuditgar, sto il
 
 <sup>3</sup> El sto ademplir persunalmain la fatschenta, nun ch’el haja l’autorisaziun u nun ch’el saja sfurzà tras las circumstanzas da la surdar ad ina terza persuna, ubain sch’ina substituziun vegn – tenor isanza – resguardada sco admessa.
 
-[^art_398-1]: Versiun tenor la cifra II art. 1 cifra 7 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X) 
+[^art_398-1]: Versiun tenor la cifra II art. 1 cifra 7 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
 
 ###### b. En cas da transferiment ad ina terza persuna
 
@@ -5927,8 +5949,6 @@ Sch’il mandant daventa probablamain permanentamain inabel da giuditgar, sto il
 <sup>2</sup> Sch’el era autorisà da sa laschar substituir, è el mo responsabel d’avair tschernì ed instruì la terza persuna cun la premura necessaria.
 
 <sup>3</sup> En tuts dus cas po il mandant far valair ils dretgs ch’il mandatari ha vers la terza persuna directamain cunter quella.
-
-##### 3. Rendaquint
 
 ###### Art. 400
 
@@ -5982,7 +6002,7 @@ Sch’il mandant daventa probablamain permanentamain inabel da giuditgar, sto il
 
 <sup>2</sup> Sche l’extincziun dal mandat periclitescha dentant ils interess dal mandant, èn il mandatari, ses ertavels u ses represchentant obligads da procurar ch’i vegnia cuntinuà cun la fatschenta fin ch’il mandant, ses ertavels u ses represchentant èn en cas da far quai sez.
 
-[^art_405-1]: Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001) 
+[^art_405-1]: Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (Protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001). 
 
 #### II. Effect da l’extincziun
 
@@ -5990,9 +6010,9 @@ Sch’il mandant daventa probablamain permanentamain inabel da giuditgar, sto il
 
 Il mandant u ses ertavel è obligà da laschar exequir il mandatari las fatschentas ch’el ha manà avant che avair survegnì enconuschientscha da l’extincziun dal mandat, sco sch’il mandat existiss anc adina.
 
-### Emprim chapitel<sup>bis</sup>:[^emprim_chapitelbis_206_mandat_per_l_inte-1] Mandat per l’intermediaziun da
+### Emprim chapitel<sup>bis</sup>:[^emprim_chapitelbis_212_mandat_per_l_inte-1] Mandat per l’intermediaziun da
 
-[^emprim_chapitelbis_206_mandat_per_l_inte-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 26 da zercladur 1998, en vigur dapi il 1. da schaner 2000 (CULF 1999 1118 1144; Fegl uffizial federal 1996 I 1) 
+[^emprim_chapitelbis_212_mandat_per_l_inte-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 26 da zercladur 1998, en vigur dapi il 1. da schaner 2000 (CULF 1999 1118 1144; Fegl uffizial federal 1996 I 1). 
 
 ### maridaglias u da partenadis
 
@@ -6038,24 +6058,30 @@ Il contract è mo valaivel, sch’el vegn fixà en scrit e sch’el cuntegna las
 - 2. il dumber e la spezia da las prestaziuns, per las qualas il mandatari s’oblighescha, sco er l’autezza da l’indemnisaziun e dals custs ch’èn colliads cun mintga prestaziun, en spezial la taxa d’inscripziun;
 - 3. l’import maximal da l’indemnisaziun ch’il mandant debitescha al mandatari, sche quel ha pajà ils custs dal viadi da return en cas d’ina intermediaziun da persunas da l’exteriur u a persunas da l’exteriur (art. 406b);
 - 4. las cundiziuns da pajament;
-- 5. il dretg dal mandant da sa retrair dal contract entaifer 7 dis en scrit e senza stuair pajar ina indemnisaziun;
-- 6. il scumond per il mandatari d’acceptar in pajament avant ch’il termin da 7 dis è scadì; 7. il dretg dal mandant da desdir da tut temp il contract senza stuair pajar ina indemnisaziun, cun resalva da l’obligaziun da prestar ina indemnisaziun pervia d’ina desditga da temp maladattà.
+- 5.[^art_406d-1] il dretg dal mandant da revocar entaifer 14 dis – en scrit e senza stuair pajar ina indemnisaziun – sia proposta da far in contract u sia decleraziun d’acceptaziun;
+- 6.[^art_406d-2] il scumond per il mandatari d’acceptar in pajament avant la scadenza dal termin da 14 dis;
+- 7. il dretg dal mandant da desdir da tut temp il contract senza stuair pajar ina indemnisaziun, cun resalva da l’obligaziun da prestar ina indemnisaziun pervia d’ina desditga da temp maladattà.
 
-#### D. Entrada en vigur, retratga
+[^art_406d-1]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
+[^art_406d-2]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
 
-##### Art. 406e
+#### D. Entrada en vigur, revocaziun, desditga
 
-<sup>1</sup> Per il mandant entra il contract en vigur pir 7 dis suenter ch’el ha survegnì ina copia dal contract ch’è vegnì suttascrit da tuttas duas partidas. Entaifer quest termin po il mandant declerar en scrit al mandatari ch’el sa retiria dal contract. Ina renunzia a quest dretg ch’è vegnida declerada ordavant è nunlianta. I basta, sche la decleraziun da retratga vegn messa sin posta il 7avel di dal termin.
+##### Art. 406e[^art_406e-1]
 
-<sup>2</sup> Avant ch’il termin da 7 dis è scadì, na dastga il mandatari betg pretender in pajament dal mandant.
+<sup>1</sup> Per il mandant entra il contract en vigur pir 14 dis suenter ch’el ha survegnì ina copia dal contract ch’è vegnì suttascrit da tuttas duas partidas. Avant la scadenza da quest termin na dastga il mandatari acceptar nagin pajament dal mandant.
 
-<sup>3</sup> Sch’il mandant sa retira dal contract, na dastgi vegnir pretendì nagina indemnisaziun dad el.
+<sup>2</sup> Entaifer il termin tenor l’alinea 1 po il mandant revocar en scrit sia proposta da far in contract u sia decleraziun d’acceptaziun. Ina renunzia anticipada a quest dretg è nunlianta. Dal rest èn applitgablas tenor il senn las disposiziuns davart las consequenzas da la revocaziun (art. 40f).
 
-#### E. Decleraziun da retratga e desditga
+<sup>3</sup> La desditga sto vegnir fatga en scrit.
 
-##### Art. 406f
+[^art_406e-1]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
 
-La decleraziun da retratga e la desditga ston vegnir fatgas en scrit.
+#### E. …
+
+##### Art. 406f[^art_406f-1]
+
+[^art_406f-1]: Abolì tras la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal  
 
 #### F. Infurmaziun e protecziun da datas
 
@@ -6147,11 +6173,9 @@ Sche l’import da l’indemnisaziun na vegn betg fixà, vala ina taxa, nua ch�
 
 Sche l’intermediatur è stà activ per l’auter en ina moda che cuntrafa al contract ubain sch’el è sa laschà empermetter er da l’auter in salari en in cas, che cuntrafa a la buna fai, na po el pretender da ses mandant ni il salari ni l’indemnisaziun da las expensas.
 
-##### IV. ...
-
 ###### Art. 416[^art_416-1]
 
-[^art_416-1]: Abolì tras la cifra 2 da l’agiunta tar la LF dals 26 da zercladur (CULF 1999 1118; Fegl uffizial federal 1996 I 1) 
+[^art_416-1]: Abolì per il 1. da schaner 2000 tras la cifra 2 da l’agiunta tar la LF dals 26 da zercladur 1998 (CULF 1999 1118; Fegl uffizial federal 1996 I 1). 
 
 ##### V. Reducziun
 
@@ -6159,7 +6183,7 @@ Sche l’intermediatur è stà activ per l’auter en ina moda che cuntrafa al c
 
 Sch’igl è vegnì concludì in salari sproporziunà per l’intermediatur per inditgar l’occasiun da far in contract individual da lavur u da cumprar in bain immobigliar ubain per intermediar in tal contract u ina tala cumpra, po il derschader – sin dumonda dal debitur – reducir quest salari ad in import adequat.
 
-[^art_417-1]: Versiun tenor la cifra II art. 1 cifra 8 resp. 9 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X) 
+[^art_417-1]: Versiun tenor la cifra II art. 1 cifra 8 resp. 9 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
 
 #### C. Resalva dal dretg chantunal
 
@@ -6167,9 +6191,9 @@ Sch’igl è vegnì concludì in salari sproporziunà per l’intermediatur per 
 
 I resta resalvà als chantuns da far prescripziuns spezialas davart las activitads dals agents da bursa, dals intermediaturs sco er dals intermediaturs da plazzas.
 
-### Quart chapitel:[^quart_chapitel_210_il_contract_d_agentur-1] Il contract d’agentura
+### Quart chapitel:[^quart_chapitel_220_il_contract_d_agentur-1] Il contract d’agentura
 
-[^quart_chapitel_210_il_contract_d_agentur-1]: Integrà tras la cifra I da la LF dals 4 da favrer 1949, en vigur dapi il 1. da schaner 1950 (CULF 1949 I 802 808; Fegl uffizial federal 1947 III 661). Vesair las disposiziuns finalas tar quest chapitel (quart chapitel dal titel XIII) a la fin dal DO 
+[^quart_chapitel_220_il_contract_d_agentur-1]: Integrà tras la cifra I da la LF dals 4 da favrer 1949, en vigur dapi il 1. da schaner 1950 (CULF 1949 I 802 808; Fegl uffizial federal 1947 III 661). Vesair las disposiziuns finalas tar quest chapitel (quart chapitel dal titel XIII) a la fin dal DO 
 
 #### A. En general
 
@@ -6181,17 +6205,13 @@ I resta resalvà als chantuns da far prescripziuns spezialas davart las activita
 
 <sup>2</sup> Per agents che exequeschan in’activitad d’agent mo sco professiun accessorica vegnan las prescripziuns da quest chapitel applitgadas mo uschenavant che las partidas n’han betg concludì insatge auter en scrit. Las prescripziuns davart il delcredere, davart il scumond da far concurrenza e davart la schliaziun dal contract per motivs impurtants na dastgan betg vegnir exclusas a disfavur da l’agent.
 
-[^art_418a-1]: Versiun tenor la cifra II art. 1 cifra 8 resp. 9 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X) 
+[^art_418a-1]: Versiun tenor la cifra II art. 1 cifra 8 resp. 9 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
 
 ##### II. Dretg applitgabel
 
 ###### Art. 418b
 
 <sup>1</sup> Las prescripziuns davart il contract d’intermediaziun èn applitgablas per l’agent che intermediescha fatschentas, quellas davart la cumissiun per l’agent che concluda fatschentas.
-
-<sup>2</sup> …[^art_418b-1]
-
-[^art_418b-1]: Abolì tras la cifra I litera b da l’agiunta tar la LF dals 18 da december 1987 davart il dretg internaziunal privat (CULF 1988 1776; Fegl uffizial federal 1983 I 263) 
 
 #### B. Obligaziuns da l’agent
 
@@ -6337,7 +6357,7 @@ Uschenavant ch’i n’exista betg ina cunvegna u ina isanza cuntraria, vegn la 
 
 <sup>2</sup> Las disposiziuns davart il contract da servetsch èn applitgablas correspundentamain.
 
-##### III. Mort, inabilitad d’agir, concurs
+##### III. Mort, inabilitad d’agir,
 
 ###### Art. 418s
 
@@ -6708,7 +6728,7 @@ Il transportader da rauba ha d’annunziar al retschavider immediatamain che la 
 
 <sup>3</sup> Las prescripziuns spezialas per contracts da transport da furnituras postalas, da las viafiers e dals bastiments a vapur restan resalvadas.[^art_455-1]
 
-[^art_455-1]: Versiun tenor la cifra II 2 da l’agiunta a la Lescha da posta dals 17 da december 2010, en vigur dapi il 1. d’october 2012 (CULF 2012 4993; Fegl uffizial federal 2009 I 5181) 
+[^art_455-1]: Versiun tenor la cifra II 2 da l’agiunta a la Lescha da posta dals 17 da december 2010, en vigur dapi il 1. d’october 2012 (CULF 2012 4993; Fegl uffizial federal 2009 I 5181). 
 
 ### D. Cooperaziun d’ina instituziun da transport publica
 
@@ -6774,11 +6794,11 @@ Il speditur che sa serva d’ina instituziun da transport publica per exequir se
 
 <sup>2</sup> Il mandatari è dentant mo autorisà da suttascriver cambialas, da far emprests da daners e da manar process, sch’el ha survegnì expressivamain la cumpetenza da far quai.
 
-### C. ...
+### C. …
 
 #### Art. 463[^art_463-1]
 
-[^art_463-1]: Abolì tras la cifra II art. 6 cifra 1 da la LF dals 25 da zercladur 1971 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X) 
+[^art_463-1]: Abolì per il 1. da schaner 1972 tras la cifra II art. 6 cifra 1 da la LF dals 25 da zercladur 1971 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
 
 ### D. Scumond da concurrenza
 
@@ -6788,7 +6808,7 @@ Il speditur che sa serva d’ina instituziun da transport publica per exequir se
 
 <sup>2</sup> En cas che questa prescripziun vegn surpassada, po il patrun dal manaschi pretender ch’il donn chaschunà vegnia indemnisà e surpigliar las fatschentas correspundentas sin agen quint.
 
-[^art_464-1]: Versiun tenor la cifra II art. 1 cifra 10 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X) 
+[^art_464-1]: Versiun tenor la cifra II art. 1 cifra 10 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
 
 ### E. Extincziun da la procura e dals auters mandats commerzials
 
@@ -6798,7 +6818,7 @@ Il speditur che sa serva d’ina instituziun da transport publica per exequir se
 
 <sup>2</sup> La mort dal patrun dal manaschi u la perdita da sia abilitad d’agir n’ha chaschuna betg l’extincziun da la procura u dals auters mandats commerzials.
 
-[^art_465-1]: Versiun tenor la cifra II art. 1 cifra 11 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X) 
+[^art_465-1]: Versiun tenor la cifra II art. 1 cifra 11 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
 
 ## Deschdotgavel titel: L’assegnaziun
 
@@ -6830,7 +6850,7 @@ Cun l’assegnaziun vegn l’assegnà autorisà da consegnar – a quint da l’
 
 <sup>3</sup> Da declerar ch’el acceptia l’assegnaziun avant ch’il pajament è fatg, n’è l’assegnà obligà gnanc en quest cas, nun ch’el haja concludì il cuntrari cun l’assegnader.
 
-#### III. Obligaziun d’annunzia, en cas ch’il pajament è vegnì refusà
+#### III. Obligaziun d’annunzia,
 
 ##### Art. 469
 
@@ -6848,7 +6868,7 @@ Sche l’assegnà refusa da far il pajament che vegn pretendì dal retschavider 
 
 <sup>3</sup> Sche l’assegnader fa concurs, vala l’assegnaziun – en cas ch’ella n’è anc betg vegnida acceptada – sco revocada.
 
-[^art_470-1]: Integrà tras la cifra 3 da l’agiunta a la LF davart las vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. d’october 2009 (CULF 2009 3577; Fegl uffizial federal  
+[^art_470-1]: Integrà tras la cifra 3 da l’agiunta a la LF davart las vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. d’october 2009 (CULF 2009 3577; Fegl uffizial federal 2006 9315). 
 
 ### D. Assegnaziun en cas da vaglias
 
@@ -6918,7 +6938,7 @@ La chaussa depositada sto vegnir restituida sin donn e cust dal depositur al lie
 
 Sche pliras persunas han survegnì cuminaivlamain la chaussa per la conservar, èn ellas responsablas en moda solidarica.
 
-##### 4. Pretensiuns da proprietad da terzas persunas
+##### 4. Pretensiuns da proprietad da
 
 ###### Art. 479
 
@@ -7038,9 +7058,9 @@ Sche pliras persunas han deposità ina chaussa, da la quala las relaziuns giurid
 
 <sup>2</sup> Las disposiziuns davart il dretg da retenziun dal locatur vegnan applitgadas confurm al senn.
 
-## Ventgavel titel:[^ventgavel_titel_219_la_garanzia-1] La garanzia
+## Ventgavel titel:[^ventgavel_titel_229_la_garanzia-1] La garanzia
 
-[^ventgavel_titel_219_la_garanzia-1]: Versiun tenor la cifra I da la LF dals 10 da december 1941, en vigur dapi il 1. da fanadur 1942 (CULF 58 279 290 644; Fegl uffizial federal 1939 II 841). Vesair las disposiziuns transitoricas da quest titel a la fin dal DO 
+[^ventgavel_titel_229_la_garanzia-1]: Versiun tenor la cifra I da la LF dals 10 da december 1941, en vigur dapi il 1. da fanadur 1942 (CULF 58 279 290 644; Fegl uffizial federal 1939 II 841). Vesair las disposiziuns transitoricas da quest titel a la fin dal DO 
 
 ### A. Premissas
 
@@ -7086,8 +7106,8 @@ Sche pliras persunas han deposità ina chaussa, da la quala las relaziuns giurid
 
 <sup>4</sup> Per partenadis registrads vala la medema regulaziun confurm al senn.[^art_494-2]
 
-[^art_494-1]: Abolì tras la cifra I da la LF dals 17 da zercladur 2005 (garanzias; consentiment dal conjugal), en vigur dapi il 1. da december 2005 (CULF 2005 5097 5098; Fegl uffizial federal 
-[^art_494-2]: Abolì tras la cifra II 2 da la LF dals 5 d’october 1984 davart la midada dal CCS (CULF 1986 122; Fegl uffizial federal 1979 II 1191) versiun tenor la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288) 
+[^art_494-1]: Abolì per il 1. da december 2005 tras la cifra I da la LF dals 17 da zercladur 2005 (garanzias; consentiment dal conjugal; CULF 2005 5097 5098; Fegl uffizial federal 2004 4955 4965)  
+[^art_494-2]: Versiun tenor la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288). 
 
 ### B. Cuntegn
 
@@ -7195,7 +7215,7 @@ Sche pliras persunas han deposità ina chaussa, da la quala las relaziuns giurid
 
 <sup>4</sup> Il garant vegn deliberà, sch’il creditur refusa nungiustifitgadamain da far quests pass ubain sch’el è sa privà cun malart u per greva negligientscha dals meds da cumprova ch’èn avant maun u dals pegns e da las autras segirezzas, per ils quals el è responsabel. El po pretender enavos quai ch’el ha pajà ed ultra da quai pretender ch’il donn ch’è resultà tras quai vegnia indemnisà.
 
-[^art_503-1]: Versiun tenor la cifra II art. 1 cifra 12 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X) 
+[^art_503-1]: Versiun tenor la cifra II art. 1 cifra 12 da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
 
 ###### f. Obligaziun dal creditur d’acceptar il pajament
 
@@ -7339,13 +7359,13 @@ Il garant po pretender segirezzas dal debitur principal e, sch’il debit princi
 
 <sup>3</sup> Lottarias e contracts da trair la sort ch’èn permess a l’exteriur giaudan ina protecziun legala en Svizra mo, sche l’autoritad svizra cumpetenta ha permess la vendita dals numers da lottaria e da las bistgettas.
 
-### D. Gieu en bancas da gieu, emprests da daners da bancas da gieu
+### D. Gieu en bancas da gieu, emprests da daners da bancas
 
 #### Art. 515a[^art_515a-1]
 
 Da gieus da fortuna che vegnan fatgs en bancas da gieu naschan pretensiuns accusablas, premess che la banca da gieu saja vegnida approvada da l’autoritad cumpetenta.
 
-[^art_515a-1]: Integrà tras la cifra 5 da l’agiunta tar la LF da bancas da gieu dals 18 da december 1998, en vigur dapi il 1. d’avrigl 2000 (CULF 2000 677; Fegl uffizial federal 1997 III 145) 
+[^art_515a-1]: Integrà tras la cifra 5 da l’agiunta tar la LF da bancas da gieu dals 18 da december 1998, en vigur dapi il 1. d’avrigl 2000 (CULF 2000 677; Fegl uffizial federal 1997 III 145). 
 
 ## Ventgadusavel titel: Il contract da renta vitalizia ed il vitalizi 
 
@@ -7381,15 +7401,11 @@ Per esser valaivel sto il contract da renta vitalizia vegnir concludì en scrit.
 
 ##### 2. Transferibilitad[^2_transferibilitad-1]
 
-[^2_transferibilitad-1]: Versiun tenor la cifra 6 da l’agiunta tar la LF dals 16 da december 1994, en vigur dapi il 1. da schaner 1997 (CULF 1995 1227 1307; Fegl uffizial federal 1991 III 1) 
+[^2_transferibilitad-1]: Versiun tenor la cifra 6 da l’agiunta tar la LF dals 16 da december 1994, en vigur dapi il 1. da schaner 1997 (CULF 1995 1227 1307; Fegl uffizial federal 1991 III 1). 
 
 ###### Art. 519
 
 <sup>1</sup> Il creditur da la renta vitalizia po ceder l’execuziun da ses dretgs, nun ch’i saja vegnì concludì insatge auter.
-
-<sup>2</sup> …[^art_519-1]
-
-[^art_519-1]: Abolì tras la cifra 6 da l’agiunta tar la LF dals 16 da december 1994 (CULF 1995 1227; Fegl uffizial federal 1991 III 1) 
 
 #### IV. Rentas vitalizias tenor la Lescha federala davart il contract d’assicuranza
 
@@ -7509,9 +7525,7 @@ Sch’il vitalizià ha surdà in bain immobigliar al vitaliziari, ha el – sco 
 
 #### II. Gudogn e perdita
 
-##### 1. Repartiziun dal gudogn
-
-###### Art. 532
+##### Art. 532
 
 Mintga associà è obligà da parter cun ils auters associads in gudogn che appartegna tenor sia natira a la societad.
 
@@ -7649,7 +7663,7 @@ Nagins dals associads na dastgan far fatschentas per lur avantatg persunal che i
 
 <sup>2</sup> Per motivs impurtants po la dissoluziun da la societad vegnir pretendida avant che la durada dal contract è scadida u, sch’il contract è vegnì fatg per ina durada illimitada, senza ina desditga precedenta.
 
-[^art_545-1]: Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001) 
+[^art_545-1]: Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (Protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001). 
 
 ##### 2. Societad da durada illimitada
 
@@ -7699,15 +7713,15 @@ Nagins dals associads na dastgan far fatschentas per lur avantatg persunal che i
 
 <sup>2</sup> Sch’il contract da societad ha però pertutgà mo tschertas singulas fatschentas ch’in dals associads ha gì da procurar en ses agen num sin quint da la societad, ha quel da liquidar sulet questas fatschentas er suenter che la societad è vegnida dissolvida, ed ha da render quint als ulteriurs associads.
 
-#### IV. Responsabladad vers terzas persunas
+#### IV. Responsabladad vers
 
 ##### Art. 551
 
 La dissoluziun da la societad na mida nagut vi da las obligaziuns ch’èn vegnidas surpigliadas vers terzas persunas.
 
-### Terza partiziun:[^terza_partiziun_228-1]
+### Terza partiziun:[^terza_partiziun_238-1]
 
-[^terza_partiziun_228-1]: Versiun tenor la LF dals 18 da december 1936, en vigur dapi il 1. da fanadur 1937 (CULF 53 185; Fegl uffizial federal 1928 I 205, 1932 I 217). Vesair las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO 
+[^terza_partiziun_238-1]: Versiun tenor la LF dals 18 da december 1936, en vigur dapi il 1. da fanadur 1937 (CULF 53 185; Fegl uffizial federal 1928 I 205, 1932 I 217). Vesair las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO. 
 
 ### Las societads commerzialas e l’associaziun Ventgaquatteravel titel: La societad collectiva Emprim chapitel: Noziun e constituziun 
 
@@ -7725,13 +7739,15 @@ La dissoluziun da la societad na mida nagut vi da las obligaziuns ch’èn vegni
 
 Sch’ina tala societad maina ina interpresa en furma betg commerziala, exista ella sco societad collectiva pir a partir dal mument ch’ella sa lascha inscriver en il register da commerzi.
 
-#### C. Inscripziun en il register
+#### C. Inscripziun en il register da commerzi
 
-##### Art. 554[^art_554-1]
+##### I. Lieu
+
+###### Art. 554[^art_554-1]
 
 La societad sto vegnir inscritta en il register da commerzi da quel lieu, nua ch’ella ha sia sedia.
 
-[^art_554-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_554-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ##### II. Represchentanza
 
@@ -7759,7 +7775,7 @@ En il register da commerzi pon vegnir inscrittas mo talas disposiziuns davart la
 
 #### B. Rendaquint[^b_rendaquint-1]
 
-[^b_rendaquint-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^b_rendaquint-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ##### Art. 558
 
@@ -7769,7 +7785,7 @@ En il register da commerzi pon vegnir inscrittas mo talas disposiziuns davart la
 
 <sup>3</sup> Eruind il gudogn e la perdita vegn in onurari, ch’è fixà contractualmain per la lavur d’in associà, tractà sco debit da la societad.
 
-[^art_558-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_558-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 #### C. Dretg sin il gudogn, sin ils tschains e sin ils onuraris
 
@@ -7781,8 +7797,8 @@ En il register da commerzi pon vegnir inscrittas mo talas disposiziuns davart la
 
 <sup>3</sup> Ils gudogns, ils tschains ed ils onuraris ch’in associà na retira betg, vegnan agiuntads a sia quota da chapital suenter l’approvaziun dal rapport da gestiun, nun ch’in auter associà fetschia objecziuns cunter quai.[^art_559-2]
 
-[^art_559-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
-[^art_559-2]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_559-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
+[^art_559-2]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 #### D. Perditas
 
@@ -7940,7 +7956,7 @@ Sch’ils associads èn sa cunvegnids avant la dissoluziun da cuntinuar cun la s
 
 Sche la dissoluziun da la societad pudess vegnir pretendida per motivs impurtants e sche quests motivs sa chattan en emprima lingia en la persuna d’in u da plirs associads, po il derschader pronunziar lur exclusiun, ordinond che lur quotas vi da la facultad da la societad vegnian pajadas or, premess che tut ils ulteriurs associads pretendian quai.
 
-##### III. Exclusiun tras ils ulteriurs associads
+##### III. Exclusiun tras ils ulteriurs
 
 ###### Art. 578
 
@@ -8092,7 +8108,7 @@ Sch’ina tala societad maina ina interpresa en furma betg commerziala, exista e
 
 #### I. Lieu ed apport en natiralias[^i_lieu_ed_apport_en_natiralias-1]
 
-[^i_lieu_ed_apport_en_natiralias-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^i_lieu_ed_apport_en_natiralias-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### Art. 596
 
@@ -8102,8 +8118,8 @@ Sch’ina tala societad maina ina interpresa en furma betg commerziala, exista e
 
 <sup>3</sup> Sche la summa commanditara na duai betg vegnir pajada en daner blut u duai vegnir pajada mo per part en daner blut, ston l’apport en natiralias e la valur attribuida vegnir designads expressivamain en l’annunzia e vegnir inscrits en il register da commerzi.
 
-[^art_596-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
-[^art_596-2]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_596-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^art_596-2]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### II. Pretensiuns formalas
 
@@ -8139,7 +8155,7 @@ La gestiun da la societad vegn procurada da l’associà u dals associads cun re
 
 <sup>3</sup> El ha il dretg da pretender ina copia dal quint economic e da la bilantscha e da controllar lur correctadad, prendend invista dals cudeschs da fatschenta e da las quittanzas da cudeschaziun, ubain da laschar controllar lur correctadad tras in expert independent; en cas da dispita designescha il derschader l’expert.[^art_600-1]
 
-[^art_600-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_600-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 #### D. Participaziun al gudogn ed a la perdita
 
@@ -8209,7 +8225,7 @@ Sch’il num dal commanditari è vegnì recepì en la firma da la societad, è i
 
 <sup>2</sup> Per las obligaziuns ch’èn resultadas avant questa communicaziun resta il commanditari responsabel cun l’entira summa commanditara.
 
-##### VI. Dretg dals crediturs
+##### VI. Dretg dals crediturs da purtar plant
 
 ###### Art. 610
 
@@ -8225,7 +8241,7 @@ Sch’il num dal commanditari è vegnì recepì en la firma da la societad, è i
 
 <sup>2</sup> Il commanditari è obligà da restituir tschains e gudogns ch’el ha retratg senza dretg. L’artitgel 64 è applitgabel.[^art_611-1]
 
-[^art_611-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_611-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ##### VIII. Participaziun ad ina societad
 
@@ -8289,11 +8305,11 @@ En il concurs dal commanditari n’han ni ils crediturs da la societad ni la soc
 
 <sup>2</sup> Sch’in commanditari fa concurs u sche sia quota da liquidaziun vegn impegnada, èn applitgablas analogamain las disposiziuns che valan per l’associà collectiv. Percunter na vegn la societad betg dissolvida, sch’il commanditari mora u sch’el vegn mess sut curatella cumplessiva.[^art_619-1]
 
-[^art_619-1]: Versiun da la segunda frasa tenor la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001) 
+[^art_619-1]: Versiun da la segunda frasa tenor la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (Protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001). 
 
-## Ventgasisavel titel:[^ventgasisavel_titel_241_la_societad_anon-1] La societad anonima
+## Ventgasisavel titel:[^ventgasisavel_titel_251_la_societad_anon-1] La societad anonima
 
-[^ventgasisavel_titel_241_la_societad_anon-1]: Vesair er las disposiziuns finalas tar quest titel a la fin dal DO
+[^ventgasisavel_titel_251_la_societad_anon-1]: Vesair er las disposiziuns finalas tar quest titel a la fin dal DO
 
 ### Emprim chapitel: Disposiziuns generalas
 
@@ -8315,7 +8331,7 @@ En il concurs dal commanditari n’han ni ils crediturs da la societad ni la soc
 
 Il chapital d’aczias sto importar almain 100 000 francs.
 
-[^art_621-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_621-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### C. Aczias
 
@@ -8334,7 +8350,7 @@ Il chapital d’aczias sto importar almain 100 000 francs.
 <sup>5</sup> Ils titels da las aczias ston vegnir suttascrits d’almain in commember dal cussegl d’administraziun[^art_622-4]. La societad po decider che er aczias che vegnan emessas en grond dumber stoppian purtar almain ina suttascripziun ch’è scritta cun agen maun.
 
 [^art_622-1]: CS 957.1
-[^art_622-2]: Versiun tenor la cifra 3 da l’agiunta a la LF davart las vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal  
+[^art_622-2]: Versiun tenor la cifra 3 da l’agiunta a la LF davart las vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal 2006 9315). 
 [^art_622-3]: Versiun tenor la cifra I da la LF dals 15 da december 2000, en vigur dapi il 1. da matg 2001 (CULF 2001 1047; Fegl uffizial federal 2000 4337 cifra 2.2.1 5501)  
 [^art_622-4]: Expressiun tenor la cifra II 3 da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Questa midada è resguardada en l’entir decret 
 
@@ -8352,9 +8368,9 @@ Il chapital d’aczias sto importar almain 100 000 francs.
 
 <sup>1</sup> Las aczias dastgan vegnir emessas mo per la valur nominala u per in import pli aut che la valur nominala. Resalvada resta l’emissiun da novas aczias ch’èn destinadas a remplazzar aczias annulladas.
 
-2–3 ...[^art_624-1]
+2–3 …[^art_624-1]
 
-[^art_624-1]: Abolì tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal
+[^art_624-1]: Abolì per il 1. da fanadur 1992 tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### D. Acziunaris
 
@@ -8362,7 +8378,7 @@ Il chapital d’aczias sto importar almain 100 000 francs.
 
 Ina societad anonima po vegnir fundada dad ina u da pliras persunas natiralas u giuridicas ubain dad autras societads commerzialas.
 
-[^art_625-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_625-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### E. Statuts
 
@@ -8380,7 +8396,7 @@ Ils statuts ston cuntegnair disposiziuns davart:
 - 6. ils organs per l’administraziun e per la revisiun;
 - 7. la furma, tenor la quala las communicaziuns da la societad ston vegnir fatgas.
 
-[^art_626-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_626-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### II. Ulteriuras disposiziuns
 
@@ -8393,8 +8409,7 @@ Per esser liantas ston esser fixadas en ils statuts disposiziuns davart:
 - 1. la midada dals statuts, uschenavant ch’els divergeschan da las disposiziuns legalas;
 - 2. il pajament da tantiemas;
 - 3. la garanzia da tschains da construcziun;
-- 4. la limitaziun da la durada da la societad;
-- 5. ils chastis convenziunals, en cas che l’apport na vegn betg prestà a temp;
+- 4. la limitaziun da la durada da la societad; 5. ils chastis convenziunals, en cas che l’apport na vegn betg prestà a temp;
 - 6. l’augment dal chapital approvà e l’augment dal chapital cundiziunà;
 - 7.[^art_627-2] …
 - 8. la restricziun da la transferibilitad d’aczias al num;
@@ -8405,14 +8420,14 @@ Per esser liantas ston esser fixadas en ils statuts disposiziuns davart:
 - 13. l’organisaziun e las incumbensas dal post da revisiun, sche questas disposiziuns surpassan las prescripziuns legalas.
 - 14.[^art_627-3] la pussaivladad da transfurmar aczias emessas en ina furma en in’autra furma e la repartiziun dals custs che quai chaschuna, tant enavant ch’ellas devieschan da las directivas da la Lescha davart las vaglias contabilisadas dals 3 d’october 2008[^art_627-4].
 
-[^art_627-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_627-2]: Abolì tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
-[^art_627-3]: Integrà tras la cifra 3 da la LF davart las vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal 2006 9315) 
+[^art_627-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_627-2]: Abolì tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
+[^art_627-3]: Integrà tras la cifra 3 da la LF davart las vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal 2006 9315). 
 [^art_627-4]: CS 957.1
 
 ###### 2. En spezial: apports en natiralias, surpigliadas da bains, avantatgs spezials[^2_en_spezial_apports_en_natiralias_surpi-1]
 
-[^2_en_spezial_apports_en_natiralias_surpi-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^2_en_spezial_apports_en_natiralias_surpi-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### Art. 628
 
@@ -8424,10 +8439,10 @@ Per esser liantas ston esser fixadas en ils statuts disposiziuns davart:
 
 <sup>4</sup> Suenter 10 onns po la radunanza generala abolir disposiziuns statutaras davart apports en natiralias u davart surpigliadas da bains. Disposiziuns davart surpigliadas da bains pon er vegnir abolidas, sche la societad renunzia definitivamain a talas surpigliadas.[^art_628-3] [^art_628-4]
 
-[^art_628-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_628-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
-[^art_628-3]: Integrà la segunda frasa tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
-[^art_628-4]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_628-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_628-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^art_628-3]: Integrà la segunda frasa tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^art_628-4]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### F. Fundaziun
 
@@ -8445,7 +8460,7 @@ Per esser liantas ston esser fixadas en ils statuts disposiziuns davart:
 - 2. ch’ils apports empermess correspundan a l’entir import d’emissiun;
 - 3. ch’ils apports èn vegnids fatgs tenor las pretensiuns legalas e statutaras.
 
-[^art_629-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_629-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 2. Suttascripziun d’aczias
 
@@ -8456,7 +8471,7 @@ Per esser valaivla sto la suttascripziun cuntegnair:
 - 1. l’indicaziun dal dumber, da la valur nominala, da la spezia, da la categoria e da l’import d’emissiun da las aczias;
 - 2. in’obligaziun nuncundiziunada da prestar in apport che correspunda a l’import d’emissiun.
 
-[^art_630-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_630-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### II. Mussaments
 
@@ -8473,7 +8488,7 @@ Per esser valaivla sto la suttascripziun cuntegnair:
 - 5. ils contracts d’apports en natiralias;
 - 6. ils contracts davart la surpigliada da bains ch’èn gia avant maun.
 
-[^art_631-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_631-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### III. Apports
 
@@ -8485,7 +8500,7 @@ Per esser valaivla sto la suttascripziun cuntegnair:
 
 <sup>2</sup> En mintga cas ston ils apports prestads importar almain 50 000 francs.
 
-[^art_632-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_632-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 2. Prestaziun dals apports
 
@@ -8497,7 +8512,7 @@ Per esser valaivla sto la suttascripziun cuntegnair:
 
 <sup>2</sup> L’institut dat liber quest import pir, cur che la societad è inscritta en il register da commerzi.
 
-[^art_633-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_633-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 [^art_633-2]: CS 952.0
 
 ###### b. Apports en natiralias
@@ -8510,7 +8525,7 @@ Ils apports en natiralias valan mo alura sco garanzia, sche:
 - 2. la societad po – suenter sia inscripziun en il register da commerzi – disponer immediatamain da quests apports sco proprietaria u survegn in dretg nuncundiziunà ch’ils apports vegnian inscrits en il register funsil;
 - 3. igl è avant maun in rapport da fundaziun cun ina conferma da controlla.
 
-[^art_634-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_634-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### c. Prestaziun posteriura
 
@@ -8520,7 +8535,7 @@ Ils apports en natiralias valan mo alura sco garanzia, sche:
 
 <sup>2</sup> La prestaziun posteriura po vegnir fatga en daners, tras in apport en natiralias u tras ina cumpensaziun.
 
-[^art_634a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_634a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 3. Controlla dals apports
 
@@ -8534,7 +8549,7 @@ En in rapport en scrit rendan ils fundaturs quint davart:
 - 2. l’existenza e la cumpensabladad dal debit;
 - 3. ils motivs e l’adequatezza d’avantatgs spezials a favur da fundaturs u d’autras persunas.
 
-[^art_635-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_635-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### b. Conferma da la controlla
 
@@ -8542,11 +8557,11 @@ En in rapport en scrit rendan ils fundaturs quint davart:
 
 In revisur admess controllescha il rapport da fundaziun e conferma en scrit che quest rapport saja cumplet e correct.
 
-[^art_635a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_635a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 636–639[^art_636-1]
 
-[^art_636-1]: Abolì tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal
+[^art_636-1]: Abolì per il 1. da fanadur 1992 tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### G. Inscripziun en il register da commerzi
 
@@ -8556,7 +8571,7 @@ In revisur admess controllescha il rapport da fundaziun e conferma en scrit che 
 
 La societad sto vegnir inscritta en il register da commerzi da quel lieu, nua ch’ella ha sia sedia.
 
-[^art_640-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_640-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### II. Filialas
 
@@ -8564,7 +8579,7 @@ La societad sto vegnir inscritta en il register da commerzi da quel lieu, nua ch
 
 Las filialas ston vegnir inscrittas en il register da commerzi da quel lieu, nua ch’ellas sa chattan.
 
-[^art_641-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_641-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### III. Apports en natiralias, surpigliadas da bains, avantatgs spezials
 
@@ -8572,13 +8587,13 @@ Las filialas ston vegnir inscrittas en il register da commerzi da quel lieu, nua
 
 L’object dals apports en natiralias e las aczias che vegnan emessas per quests apports, l’object da las surpigliadas da bains e la cuntraprestaziun da la societad sco er il cuntegn e la valur dals avantatgs spezials ston vegnir inscrits en il register da commerzi.
 
-[^art_642-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_642-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### H. Acquist da la persunalitad
 
 ##### I. Termin; mancanza da premissas[^i_termin_mancanza_da_premissas-1]
 
-[^i_termin_mancanza_da_premissas-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^i_termin_mancanza_da_premissas-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### Art. 643
 
@@ -8586,11 +8601,11 @@ L’object dals apports en natiralias e las aczias che vegnan emessas per quests
 
 <sup>2</sup> Tras l’inscripziun vegn la persunalitad giuridica acquistada er, sche las premissas per l’inscripziun n’eran effectivamain betg ademplidas.
 
-<sup>3</sup> Sche prescripziuns legalas u statutaras èn dentant vegnidas violadas a chaschun da la fundaziun e sch’ils interess da crediturs u d’acziunaris èn vegnids periclitads u violads considerablamain tras quai, po il derschader ordinar la dissoluziun da la societad sin dumonda da tals crediturs u acziunaris. ...[^art_643-1]
+<sup>3</sup> Sche prescripziuns legalas u statutaras èn dentant vegnidas violadas a chaschun da la fundaziun e sch’ils interess da crediturs u d’acziunaris èn vegnids periclitads u violads considerablamain tras quai, po il derschader ordinar la dissoluziun da la societad sin dumonda da tals crediturs u acziunaris. …[^art_643-1]
 
 <sup>4</sup> Il dretg da purtar plant extingua, sch’il plant na vegn betg inoltrà il pli tard 3 mais suenter la publicaziun en il Fegl uffizial svizzer da commerzi.
 
-[^art_643-1]: Abolì la segunda frasa tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_643-1]: Abolì la segunda frasa tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### II. Aczias emessas avant l’inscripziun
 
@@ -8610,7 +8625,7 @@ L’object dals apports en natiralias e las aczias che vegnan emessas per quests
 
 ###### Art. 646[^art_646-1]
 
-[^art_646-1]: Abolì tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal
+[^art_646-1]: Abolì per il 1. da fanadur 1992 tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### J. Midada dals statuts
 
@@ -8618,11 +8633,11 @@ L’object dals apports en natiralias e las aczias che vegnan emessas per quests
 
 Mintga conclus da la radunanza generala u dal cussegl d’administraziun davart ina midada dals statuts sto vegnir documentà publicamain e vegnir inscrit en il register da commerzi.
 
-[^art_647-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_647-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### Art. 648–649[^art_648-1]
 
-[^art_648-1]: Abolì tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal
+[^art_648-1]: Abolì per il 1. da fanadur 1992 tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### K. Augment dal chapital d’aczias
 
@@ -8648,7 +8663,7 @@ Mintga conclus da la radunanza generala u dal cussegl d’administraziun davart 
 
 <sup>3</sup> Sche l’augment dal chapital na vegn betg inscrit entaifer 3 mais en il register da commerzi, scada il conclus da la radunanza generala.
 
-[^art_650-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_650-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 2. Augment dal chapital approvà
 
@@ -8666,9 +8681,9 @@ Mintga conclus da la radunanza generala u dal cussegl d’administraziun davart 
 
 <sup>5</sup> Resalvadas restan las prescripziuns da la Lescha da banca dals 8 da november 1934[^art_651-2] davart il chapital da reserva.[^art_651-3]
 
-[^art_651-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_651-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 [^art_651-2]: CS 952.0
-[^art_651-3]: Integrà tras la cifra 1 da l’annexa da la LF dals 30 da settember 2011 (rinforzament da la stabilitad dal sectur da finanzas), en vigur dapi il 1. da mars 2012 (CULF 2012 811; Fegl uffizial federal 2011 4717) 
+[^art_651-3]: Integrà tras la cifra 1 da l’annexa da la LF dals 30 da settember 2011 (Rinforzament da la stabilitad dal sectur da finanzas), en vigur dapi il 1. da mars 2012 (CULF 2012 811; Fegl uffizial federal 2011 4717). 
 
 ###### b. Adattaziun dals statuts
 
@@ -8678,7 +8693,7 @@ Mintga conclus da la radunanza generala u dal cussegl d’administraziun davart 
 
 <sup>2</sup> Suenter la scadenza dal termin ch’è vegnì fixà per augmentar il chapital concluda il cussegl d’administraziun da stritgar or dals statuts la disposiziun statutara correspundenta.
 
-[^art_651a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_651a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 3. Prescripziuns cuminaivlas
 
@@ -8692,15 +8707,14 @@ Mintga conclus da la radunanza generala u dal cussegl d’administraziun davart 
 
 <sup>3</sup> Sch’il scrit da suttascripziun na cuntegna betg in termin, perda el ses caracter obligant 3 mais suenter la suttascripziun.
 
-[^art_652-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_652-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### b. Prospect d’emissiun
 
 ###### Art. 652a[^art_652a-1]
 
-<sup>1</sup> Sche novas aczias vegnan offridas publicamain per la suttascripziun, edescha la societad in prospect d’emissiun che infurmescha davart:
+<sup>1</sup> Sche novas aczias vegnan offridas publicamain per la suttascripziun, edescha la societad in prospect d’emissiun che infurmescha davart: 1. il cuntegn da l’inscripziun existenta en il register da commerzi, cun excepziun da las indicaziuns davart las persunas ch’èn autorisadas da represchentar la societad;
 
-- 1. il cuntegn da l’inscripziun existenta en il register da commerzi, cun excepziun da las indicaziuns davart las persunas ch’èn autorisadas da represchentar la societad;
 - 2. l’autezza e la cumposiziun dal chapital d’aczias existent, inditgond il dumber, la valur nominala e la spezia da las aczias sco er ils privilegis da singulas categorias d’aczias;
 - 3. disposiziuns statutaras davart in augment dal chapital approvà u davart in augment dal chapital cundiziunà;
 - 4. il dumber dals certificats da giudida ed il cuntegn dals dretgs ch’èn colliads cun quels;
@@ -8712,8 +8726,8 @@ Mintga conclus da la radunanza generala u dal cussegl d’administraziun davart 
 
 <sup>3</sup> Sche la societad n’ha betg in post da revisiun, sto il cussegl d’administraziun laschar far in revisur admess in rapport da revisiun ed infurmar en il prospect d’emissiun davart il resultat da la revisiun.[^art_652a-2]
 
-[^art_652a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_652a-2]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_652a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_652a-2]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### c. Dretg da suttascripziun
 
@@ -8725,7 +8739,7 @@ Mintga conclus da la radunanza generala u dal cussegl d’administraziun davart 
 
 <sup>3</sup> Pervia d’ina restricziun statutara da la transferibilitad d’aczias al num na po la societad betg scumandar a l’acziunari da far diever dal dretg da suttascriver aczias ch’ella ha concedì a l’acziunari.
 
-[^art_652b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_652b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### d. Prestaziun dals apports
 
@@ -8733,7 +8747,7 @@ Mintga conclus da la radunanza generala u dal cussegl d’administraziun davart 
 
 Sche la lescha na prescriva nagut auter, ston ils apports vegnir prestads tenor las disposiziuns davart la fundaziun.
 
-[^art_652c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_652c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### e. Augment tras agen chapital
 
@@ -8743,8 +8757,8 @@ Sche la lescha na prescriva nagut auter, ston ils apports vegnir prestads tenor 
 
 <sup>2</sup> La cumprova che l’import d’augment saja garantì vegn furnida cun il quint annual, en la versiun approvada dals acziunaris, e cun il rapport da revisiun d’in revisur admess. Sche la bilantscha da quests quints è vegnida fatga avant passa 6 mais, è necessaria ina bilantscha intermediara controllada.[^art_652d-2]
 
-[^art_652d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_652d-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_652d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_652d-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### f. Rapport davart l’augment dal chapital
 
@@ -8758,18 +8772,17 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 - 4. l’observaziun dal conclus da la radunanza generala, en spezial davart la restricziun u davart l’aboliziun dal dretg da suttascripziun e davart l’attribuziun da dretgs da suttascripziun che n’èn betg vegnids exequids u ch’èn vegnids retratgs;
 - 5. ils motivs e l’adequatezza d’avantatgs spezials a favur da singuls acziunaris u d’autras persunas.
 
-[^art_652e-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_652e-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### g. Conferma da la controlla
 
 ###### Art. 652f [^art_652f-1]
 
-<sup>1</sup> In revisur admess controllescha il rapport davart l’augment dal chapital e conferma en scrit che quest rapport saja cumplet e correct.[^art_652f-2]
+<sup>1</sup> In revisur admess controllescha il rapport davart l’augment dal chapital e conferma en scrit che quest rapport saja cumplet e correct.<sup>303</sup>
 
 <sup>2</sup> I na dovra betg ina conferma da controlla, sche l’apport sin il nov chapital d’aczias vegn prestà en daners, sch’il chapital d’aczias na vegn betg augmentà en vista ad ina surpigliada da bains e sch’ils dretgs da suttascripziun na vegnan ni restrenschids ni abolids.
 
-[^art_652f-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_652f-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_652f-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### h. Midada dals statuts e constataziuns
 
@@ -8785,7 +8798,7 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 
 <sup>3</sup> Al document public ston vegnir agiuntads ils statuts midads, il rapport davart l’augment dal chapital, la conferma da controlla sco er ils contracts d’apports en natiralias ed ils contracts davart la surpigliada da bains ch’èn gia avant maun.
 
-[^art_652g-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_652g-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### i. Inscripziun en il register da commerzi, nunvalaivladad d’aczias emessas avant l’inscripziun
 
@@ -8800,7 +8813,7 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 
 <sup>3</sup> Las aczias che vegnan emessas avant l’inscripziun da l’augment dal chapital èn nunvalaivlas; las obligaziuns che resultan tras la suttascripziun d’aczias restan percunter intactas.
 
-[^art_652h-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_652h-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### II. Augment dal chapital cundiziunà
 
@@ -8814,9 +8827,9 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 
 <sup>3</sup> Resalvadas restan las prescripziuns da la Lescha da bancas dals 8 da november 1934[^art_653-2] davart il chapital convertibel.[^art_653-3]
 
-[^art_653-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_653-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 [^art_653-2]: CS 952.0
-[^art_653-3]: Integrà tras la cifra 1 da l’annexa da la LF dals 30 da settember 2011 (rinforzament da la stabilitad dal sectur da finanzas), en vigur dapi il 1. da mars 2012 (CULF 2012 811; Fegl uffizial federal 2011 4717) 
+[^art_653-3]: Integrà tras la cifra 1 da l’annexa da la LF dals 30 da settember 2011 (Rinforzament da la stabilitad dal sectur da finanzas), en vigur dapi il 1. da mars 2012 (CULF 2012 811; Fegl uffizial federal 2011 4717). 
 
 ###### 2. Limits
 
@@ -8826,7 +8839,7 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 
 <sup>2</sup> L’apport prestà sto correspunder almain a la valur nominala.
 
-[^art_653a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_653a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 3. Basa statutara
 
@@ -8838,8 +8851,7 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 - 2. il dumber, la valur nominala e la spezia da las aczias;
 - 3. il circul dals possessurs d’in dretg da conversiun u d’opziun;
 - 4. l’aboliziun dals dretgs da suttascripziun dals acziunaris vertents;
-- 5. ils privilegis da singulas categorias d’aczias;
-- 6. la restricziun da la transferibilitad da novas aczias al num.
+- 5. ils privilegis da singulas categorias d’aczias; 6. la restricziun da la transferibilitad da novas aczias al num.
 
 <sup>2</sup> Sche las obligaziuns d’emprest u sche las obligaziuns sumegliantas che cuntegnan dretgs da conversiun u d’opziun na vegnan betg offridas l’emprim als acziunaris per la suttascripziun, ston ils statuts inditgar ultra da quai:
 
@@ -8848,7 +8860,7 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 
 <sup>3</sup> Ils dretgs da conversiun u d’opziun che vegnan concedids avant che la disposiziun statutara davart l’augment dal chapital cundiziunà è vegnida inscritta en il register da commerzi, èn nunvalaivels.
 
-[^art_653b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_653b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 4. Protecziun dals acziunaris
 
@@ -8860,7 +8872,7 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 
 <sup>3</sup> Tras l’aboliziun dal dretg da suttascripziun, ch’è necessaria per in augment dal chapital cundiziunà, sco er tras ina restricziun u tras in’aboliziun dal dretg da suttascripziun preferenzial na dastga nagin vegnir favurisà u dischavantagià en moda nungiustifitgada.
 
-[^art_653c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_653c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 5. Protecziun dals possessurs d’in dretg da conversiun u d’opziun
 
@@ -8870,7 +8882,7 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 
 <sup>2</sup> Tras l’augment dal chapital d’aczias, tras l’emissiun da novs dretgs da conversiun u d’opziun u en autra moda dastgan ils dretgs da conversiun u d’opziun vegnir restrenschids mo, sch’il pretsch da conversiun vegn sbassà, sch’i vegn concedida in’autra cumpensaziun adequata als possessurs da quests dretgs u sche la medema restricziun tutga er ils acziunaris.
 
-[^art_653d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_653d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 6. Execuziun da l’augment dal chapital
 
@@ -8884,7 +8896,7 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 
 <sup>3</sup> Ils dretgs d’acziunari naschan il mument che l’obligaziun d’apport è ademplida.
 
-[^art_653e-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_653e-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 [^art_653e-2]: CS 952.0
 
 ###### b. Conferma da la controlla
@@ -8895,8 +8907,8 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 
 <sup>2</sup> El conferma quai en scrit.
 
-[^art_653f-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_653f-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_653f-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_653f-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### c. Adattaziun dals statuts
 
@@ -8906,7 +8918,7 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 
 <sup>2</sup> En il document public constatescha il funcziunari da documentaziun che la conferma da controlla cuntegnia las indicaziuns pretendidas.
 
-[^art_653g-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_653g-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### d. Inscripziun en il register da commerzi
 
@@ -8914,7 +8926,7 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 
 Il pli tard 3 mais suenter la fin da l’onn da gestiun annunzia il cussegl d’administraziun la midada dals statuts al register da commerzi, ed inoltrescha il document public e la conferma da controlla.
 
-[^art_653h-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_653h-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 7. Stritgada
 
@@ -8924,13 +8936,13 @@ Il pli tard 3 mais suenter la fin da l’onn da gestiun annunzia il cussegl d’
 
 <sup>2</sup> En il document public constatescha il funcziunari da documentaziun ch’il rapport da controlla cuntegnia las indicaziuns pretendidas.
 
-[^art_653i-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_653i-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### III. Aczias privilegiadas
 
 ###### 1. Premissas[^1_premissas-1]
 
-[^1_premissas-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^1_premissas-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### Art. 654
 
@@ -8942,11 +8954,11 @@ Il pli tard 3 mais suenter la fin da l’onn da gestiun annunzia il cussegl d’
 
 ###### Art. 655[^art_655-1]
 
-[^art_655-1]: Abolì tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal
+[^art_655-1]: Abolì per il 1. da fanadur 1992 tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 2. Posiziun da las aczias privilegiadas[^2_posiziun_da_las_aczias_privilegiadas-1]
 
-[^2_posiziun_da_las_aczias_privilegiadas-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^2_posiziun_da_las_aczias_privilegiadas-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### Art. 656
 
@@ -8966,7 +8978,7 @@ Il pli tard 3 mais suenter la fin da l’onn da gestiun annunzia il cussegl d’
 
 <sup>3</sup> Ils certificats da participaziun ston vegnir designads sco tals.
 
-[^art_656a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_656a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### II. Chapital da participaziun e chapital d’aczias
 
@@ -8982,7 +8994,7 @@ Il pli tard 3 mais suenter la fin da l’onn da gestiun annunzia il cussegl d’
 
 <sup>5</sup> Il chapital da participaziun po vegnir creà tras la procedura da l’augment dal chapital approvà u dal chapital cundiziunà.
 
-[^art_656b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_656b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### III. Posiziun giuridica dal participant
 
@@ -8996,7 +9008,7 @@ Il pli tard 3 mais suenter la fin da l’onn da gestiun annunzia il cussegl d’
 
 <sup>3</sup> Sch’ils statuts na concedan betg ad el il dretg da survegnir infurmaziuns, da prender invista da documents u da far propostas (art. 697a ss.), po il participant far ina dumonda en scrit per mauns da la radunanza generala cun l’intent da survegnir infurmaziuns, da prender invista da documents u d’introducir ina controlla speziala.
 
-[^art_656c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_656c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 2. Communicaziun da la convocaziun e dals conclus da la radunanza generala
 
@@ -9006,7 +9018,7 @@ Il pli tard 3 mais suenter la fin da l’onn da gestiun annunzia il cussegl d’
 
 <sup>2</sup> Tut ils conclus da la radunanza generala ston vegnir exponids immediatamain a la sedia da la societad ed en las filialas ch’èn inscrittas en il register da commerzi, per ch’ils participants possian prender invista da tals. En la communicaziun ston ils participants vegnir rendids attents a questa exposiziun.
 
-[^art_656d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_656d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 3. Represchentanza en il cussegl d’administraziun
 
@@ -9014,11 +9026,9 @@ Il pli tard 3 mais suenter la fin da l’onn da gestiun annunzia il cussegl d’
 
 Ils statuts pon conceder als participants il dretg d’avair in represchentant en il cussegl d’administraziun.
 
-[^art_656e-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_656e-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 4. Dretgs da facultad
-
-###### a. En general
 
 ###### Art. 656f [^art_656f-1]
 
@@ -9030,7 +9040,7 @@ Ils statuts pon conceder als participants il dretg d’avair in represchentant e
 
 <sup>4</sup> Uschenavant ch’ils statuts na disponan betg autramain, dastgan ils privilegis ed ils dretgs da cundecisiun statutars dals participants vegnir restrenschids u abolids mo cun il consentiment d’ina radunanza speziala dals participants pertutgads e da la radunanza generala dals acziunaris.
 
-[^art_656f-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_656f-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### b. Dretgs da suttascripziun
 
@@ -9042,7 +9052,7 @@ Ils statuts pon conceder als participants il dretg d’avair in represchentant e
 
 <sup>3</sup> Sche mo il chapital da participaziun u sche mo il chapital d’aczias vegn augmentà ubain sch’in da quests chapitals vegn augmentà pli fitg che l’auter, ston ils dretgs da suttascripziun vegnir attribuids uschia, ch’ils acziunaris e ch’ils participants pon mantegnair la participaziun a l’entir chapital en la medema proporziun sco fin ussa.
 
-[^art_656g-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_656g-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### M. Certificats da giudida
 
@@ -9058,11 +9068,11 @@ Ils statuts pon conceder als participants il dretg d’avair in represchentant e
 
 <sup>5</sup> Novs certificats da giudida dastgan vegnir creads a favur dals fundaturs da la societad mo, sch’ils statuts oriunds prevesan quai.
 
-[^art_657-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_657-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### Art. 658[^art_658-1]
 
-[^art_658-1]: Abolì tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal
+[^art_658-1]: Abolì per il 1. da fanadur 1992 tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### N. Atgnas aczias
 
@@ -9074,7 +9084,7 @@ Ils statuts pon conceder als participants il dretg d’avair in represchentant e
 
 <sup>2</sup> Sch’ella acquista aczias al num en connex cun ina restricziun da la transferibilitad, importa il limit maximal 20 pertschient. Las atgnas aczias ch’èn vegnidas acquistadas sur il limit da 10 pertschient dal chapital d’aczias, ston vegnir alienadas u annulladas tras ina reducziun dal chapital entaifer 2 onns.
 
-[^art_659-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_659-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### II. Consequenzas da l’acquist
 
@@ -9084,7 +9094,7 @@ Ils statuts pon conceder als participants il dretg d’avair in represchentant e
 
 <sup>2</sup> Per las atgnas aczias ha la societad da constituir ina reserva separada d’in import che correspunda a la valur d’acquisiziun da questas aczias.
 
-[^art_659a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_659a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### III. Acquist tras filialas
 
@@ -9096,7 +9106,7 @@ Ils statuts pon conceder als participants il dretg d’avair in represchentant e
 
 <sup>3</sup> L’obligaziun da constituir reservas è chaussa da la societad che ha la participaziun da maioritad.
 
-[^art_659b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_659b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ### Segund chapitel: Dretgs ed obligaziuns dals acziunaris
 
@@ -9112,7 +9122,7 @@ Ils statuts pon conceder als participants il dretg d’avair in represchentant e
 
 <sup>3</sup> Resalvads restan ils privilegis ch’èn fixads en ils statuts per singulas categorias d’aczias.
 
-[^art_660-1]: Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_660-1]: Versiun tenor la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ##### II. Moda da calculaziun
 
@@ -9122,29 +9132,29 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 ###### Art. 662[^art_662-1]
 
-[^art_662-1]: Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_662-1]: Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ###### Art. 662a[^art_662a-1]
 
-[^art_662a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal  
+[^art_662a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 
 
 ###### Art. 663[^art_663-1]
 
-[^art_663-1]: Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_663-1]: Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ###### Art. 663a e 663b[^art_663a-1]
 
-[^art_663a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal  
+[^art_663a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 
 
 #### B.[^b_rapport_da_gestiun-1] Rapport da gestiun
 
-[^b_rapport_da_gestiun-1]: Versiun tenor la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^b_rapport_da_gestiun-1]: Versiun tenor la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ##### I. Indicaziuns supplementaras per las societads cun aczias quotadas a la bursa
 
 ###### 1. Indemnisaziuns
 
-###### Art. 663b<sup>bis 330</sup>
+###### Art. 663b<sup>bis 340</sup>
 
 <sup>1</sup> Las societads cun aczias ch’èn quotadas ad ina bursa han d’inditgar en l’agiunta da la bilantscha:
 
@@ -9182,7 +9192,7 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 ###### 2. Participaziuns[^2_participaziuns-1]
 
-[^2_participaziuns-1]: Versiun tenor la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^2_participaziuns-1]: Versiun tenor la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ###### Art. 663c[^art_663c-1]
 
@@ -9192,37 +9202,37 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 <sup>3</sup> D’inditgar èn plinavant las participaziuns vi da la societad sco er ils dretgs da conversiun e d’opziun da mintga commember actual dal cussegl d’administraziun, da la direcziun e dal cussegl consultativ, inclusiv las participaziuns da las persunas che stattan en ina stretga relaziun cun quests commembers, inditgond il num e la funcziun dals commembers respectivs.[^art_663c-3]
 
-[^art_663c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_663c-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC – CULF 1974 1051] 
-[^art_663c-3]: Integrà tras la cifra I da la LF dals 7 d’october 2005 (transparenza concernent las indemnisaziuns che vegnan pajadas als commembers dal cussegl d’administraziun e da la direcziun), en vigur dapi il 1. da schaner 2007 (CULF 2006 2629 2632; Fegl uffizial federal 
+[^art_663c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_663c-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC; CULF 1974 1051] 
+[^art_663c-3]: Integrà tras la cifra I da la LF dals 7 d’october 2005 (Transparenza concernent las indemnisaziuns che vegnan pajadas als commembers dal cussegl d’administraziun e da la direcziun), en vigur dapi il 1. da schaner 2007 (CULF 2006 2629 2632; Fegl uffizial federal 2004 4471). 
 
 ###### Art. 663d–663h[^art_663d-1]
 
-[^art_663d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal  
+[^art_663d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 
 
 ###### Art. 664 e 665[^art_664-1]
 
-[^art_664-1]: Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_664-1]: Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ###### Art. 665a[^art_665a-1]
 
-[^art_665a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal  
+[^art_665a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 
 
 ###### Art. 666 e 667[^art_666-1]
 
-[^art_666-1]: Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_666-1]: Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ###### Art. 668[^art_668-1]
 
-[^art_668-1]: Abolì tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_668-1]: Abolì tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### Art. 669[^art_669-1]
 
-[^art_669-1]: Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_669-1]: Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ##### II. Valitaziun. Augment da la valur[^ii_valitaziun_augment_da_la_valur-1]
 
-[^ii_valitaziun_augment_da_la_valur-1]: Versiun tenor la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^ii_valitaziun_augment_da_la_valur-1]: Versiun tenor la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ###### Art. 670[^art_670-1]
 
@@ -9230,8 +9240,8 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 <sup>2</sup> L’augment da la valur è admissibla mo, sch’in revisur admess conferma en scrit per mauns da la radunanza generala che las disposiziuns legalas sajan vegnidas observadas.[^art_670-2]
 
-[^art_670-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_670-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_670-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_670-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### C. Reservas
 
@@ -9243,10 +9253,10 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 <sup>1</sup> 5 pertschient dal gudogn annual sto vegnir attribuì a la reserva generala, fin che quella cuntanscha 20 pertschient dal chapital d’aczias liberà.
 
-<sup>2</sup> Er suenter che questa reserva ha cuntanschì l’autezza legala, la ston vegnir attribuids: 1. in retgav supplementar che deriva da l’emissiun d’aczias, che surpassa lur valur nominala e che resta suenter la cuvrida dals custs d’emissiun, nun che quel vegnia duvrà per far amortisaziuns u per intents da prevenziun;
+<sup>2</sup> Er suenter che questa reserva ha cuntanschì l’autezza legala, la ston vegnir attribuids:
 
-- 2. il saldo dals pajaments prestads sin aczias annulladas, suenter ch’in eventual retgav pli pitschen, che fiss resultà tras las aczias ch’èn vegnidas emessas per quest intent, è vegnì cuvert;
-- 3. 10 pertschient dals imports che vegnan pajads sco quota dal gudogn suenter il pajament d’ina dividenda da 5 pertschient.
+- 1. in retgav supplementar che deriva da l’emissiun d’aczias, che surpassa lur valur nominala e che resta suenter la cuvrida dals custs d’emissiun, nun che quel vegnia duvrà per far amortisaziuns u per intents da prevenziun;
+- 2. il saldo dals pajaments prestads sin aczias annulladas, suenter ch’in eventual retgav pli pitschen, che fiss resultà tras las aczias ch’èn vegnidas emessas per quest intent, è vegnì cuvert; 3. 10 pertschient dals imports che vegnan pajads sco quota dal gudogn suenter il pajament d’ina dividenda da 5 pertschient.
 
 <sup>3</sup> Uschenavant che la reserva generala na surpassa betg la mesadad dal chapital d’aczias, dastga ella vegnir duvrada mo per cuvrir perditas u per prender mesiras che permettan a l’interpresa da sa mantegnair en temps d’in nausch andament da las fatschentas, d’evitar la dischoccupaziun u da mitigiar sias consequenzas.
 
@@ -9256,9 +9266,9 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 <sup>6</sup> …[^art_671-3]
 
-[^art_671-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_671-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 [^art_671-2]: Abolì tras la cifra II 2 da la LF dals 20 da mars 2009 davart la refurma da viafier 2, en vigur dapi il 1. da schaner 2010 (CULF 2009 5597 5629; Fegl uffizial federal 2005 2415, 
-[^art_671-3]: Abolì tras la cifra II 1 da l’agiunta tar la LF dals 17 da december 2004 davart la surveglianza da las interpresas d’assicuranza, en vigur dapi il 1. da schaner 2006 (CULF 
+[^art_671-3]: Abolì tras la cifra II 1 da l’agiunta tar la LF dals 17 da december 2004 davart la surveglianza da las interpresas d’assicuranza, en vigur dapi il 1. da schaner 2006 (CULF 2005 5269; Fegl uffizial federal 2003 3789). 
 
 ###### 2. Reserva per atgnas aczias
 
@@ -9266,7 +9276,7 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 La reserva per atgnas aczias po vegnir abolida en la dimensiun da las valurs d’acquisiziun, sche las aczias vegnan alienadas u annulladas.
 
-[^art_671a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_671a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 3. Reserva per l’augment da la valur
 
@@ -9274,7 +9284,7 @@ La reserva per atgnas aczias po vegnir abolida en la dimensiun da las valurs d�
 
 La reserva per l’augment da la valur po vegnir dissolvida mo tras ina conversiun en chapital d’aczias, tras ina reamortisaziun u tras in’alienaziun da las aczias, da las qualas la valur è vegnida augmentada.
 
-[^art_671b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_671b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### II. Reservas statutaras
 
@@ -9286,7 +9296,7 @@ La reserva per l’augment da la valur po vegnir dissolvida mo tras ina conversi
 
 <sup>2</sup> Els pon prevair la constituziun d’ulteriuras reservas e fixar lur intent e lur applicaziun.
 
-[^art_672-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_672-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 2. Per intents da prevenziun a favur dals lavurants
 
@@ -9294,7 +9304,7 @@ La reserva per l’augment da la valur po vegnir dissolvida mo tras ina conversi
 
 Ils statuts pon prevair en spezial er reservas per fundar e per sustegnair instituziuns da prevenziun a favur dals lavurants da l’interpresa.
 
-[^art_673-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_673-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### III. Relaziun tranter quota dal gudogn e reservas
 
@@ -9309,7 +9319,7 @@ Ils statuts pon prevair en spezial er reservas per fundar e per sustegnair insti
 
 <sup>3</sup> Per fundar e per sustegnair instituziuns da prevenziun a favur dals lavurants da l’interpresa sco er per auters intents da prevenziun po la radunanza generala medemamain constituir reservas cun il gudogn che resulta tras la bilantscha, er sche talas n’èn betg previsas en ils statuts.
 
-[^art_674-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_674-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### D. Dividendas, tschains da construcziun e tantiemas
 
@@ -9321,7 +9331,7 @@ Ils statuts pon prevair en spezial er reservas per fundar e per sustegnair insti
 
 <sup>2</sup> Las dividendas dastgan vegnir pajadas mo cun il gudogn che resulta tras la bilantscha e cun las reservas ch’èn vegnidas constituidas per quest intent.[^art_675-1]
 
-[^art_675-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_675-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### II. Tschains da construcziun
 
@@ -9337,7 +9347,7 @@ Ils statuts pon prevair en spezial er reservas per fundar e per sustegnair insti
 
 Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas dal gudogn mo, sche quellas vegnan prendidas or dal gudogn che resulta tras la bilantscha, suenter ch’igl è vegnì fatg l’attribuziun a las reservas legalas e suenter ch’igl è vegnì pajà als acziunaris ina dividenda da 5 pertschient u ina dividenda pli auta ch’è fixada en ils statuts.
 
-[^art_677-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_677-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### E. Restituziun da prestaziuns
 
@@ -9353,7 +9363,7 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 <sup>4</sup> L’obligaziun da restituziun surannescha 5 onns suenter avair survegnì la prestaziun.
 
-[^art_678-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_678-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### II. Tantiemas en cas da concurs
 
@@ -9361,10 +9371,7 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 <sup>1</sup> En il concurs da la societad ston ils commembers dal cussegl d’administraziun restituir tut las tantiemas ch’els han survegnì ils ultims 3 onns avant la decleraziun dal concurs, nun ch’els cumprovian che las premissas per pajar las tantiemas eran ademplidas tenor lescha e tenor statuts; en spezial stoi vegnir cumprovà ch’il pajament haja gì lieu sin basa d’ina bilantschaziun precauta.
 
-<sup>2</sup> …[^art_679-2]
-
-[^art_679-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_679-2]: Abolì tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455) 
+[^art_679-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### F. Prestaziuns da l’acziunari
 
@@ -9398,11 +9405,9 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 <sup>3</sup> L’acziunari tardivant è responsabel vers la societad per l’import che n’è betg cuvrì tras las prestaziuns dal nov acziunari.
 
-#### G. Emissiun e transferiment da las aczias
+#### G. Emissiun e transferiment
 
-##### I. Aczias al possessur
-
-###### Art. 683
+##### Art. 683
 
 <sup>1</sup> Las aczias al possessur dastgan vegnir emessas pir suenter che l’entira valur nominala è vegnida pajada.
 
@@ -9416,7 +9421,7 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 <sup>2</sup> Il transferiment tras in act giuridic po avair lieu cun surdar il titel indossà a l’acquistader.
 
-[^art_684-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_684-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### H. Restricziun da la transferibilitad
 
@@ -9428,7 +9433,7 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 <sup>2</sup> La societad po refusar l’approvaziun mo, sche la solvenza da l’acquistader è dubitaivla e sche la garanzia che vegn pretendida da la societad na vegn betg prestada.
 
-[^art_685-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_685-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### II. Restricziun statutara
 
@@ -9442,7 +9447,7 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 <sup>3</sup> Sche la societad entra en liquidaziun, scada la restricziun da la transferibilitad.
 
-[^art_685a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_685a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 2. Aczias al num betg quotadas a la bursa
 
@@ -9464,7 +9469,7 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 <sup>7</sup> Ils statuts na dastgan betg engrevgiar las cundiziuns da la transferibilitad.
 
-[^art_685b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_685b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### b. Effect
 
@@ -9476,7 +9481,7 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 <sup>3</sup> L’approvaziun vala sco dada, sche la societad na refusa betg la dumonda d’approvaziun entaifer 3 mais suenter avair survegnì la dumonda u sche la societad refusa nungiustifitgadamain la dumonda.
 
-[^art_685c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_685c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 3. Aczias al num quotadas a la bursa
 
@@ -9490,8 +9495,8 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 <sup>3</sup> Sche aczias al num ch’èn quotadas a la bursa[^art_685d-2] èn vegnidas acquistadas tras ierta, tras ina partiziun d’ierta u tras il dretg dals bains matrimonials, na po l’acquistader betg vegnir refusà.
 
-[^art_685d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_685d-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC – CULF 1974 1051] 
+[^art_685d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_685d-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC; CULF 1974 1051] 
 
 ###### b. Obligaziun d’annunzia
 
@@ -9499,7 +9504,7 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 Sche aczias al num ch’èn quotadas a la bursa vegnan vendidas a la bursa, annunzia la banca da l’alienader immediatamain a la societad il num da l’alienader ed il dumber da las aczias vendidas.
 
-[^art_685e-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_685e-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### c. Transferiment dals dretgs
 
@@ -9513,7 +9518,7 @@ Sche aczias al num ch’èn quotadas a la bursa vegnan vendidas a la bursa, annu
 
 <sup>4</sup> Sche la refusa è illegala, ha la societad da renconuscher il dretg da votar ed ils dretgs che stattan en connex cun il dretg da votar a partir dal mument che la sentenzia giudiziala è vegnida pronunziada; plinavant ha la societad da prestar ina indemnisaziun, nun ch’ella cumprovia ch’ella n’haja nagina culpa.
 
-[^art_685f-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_685f-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### d. Termin da refusa
 
@@ -9521,7 +9526,7 @@ Sche aczias al num ch’èn quotadas a la bursa vegnan vendidas a la bursa, annu
 
 Sche la societad na refusa betg entaifer 20 dis la renconuschientscha da l’acquistader, è quel renconuschì sco acziunari.
 
-[^art_685g-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_685g-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 4. Register da las aczias
 
@@ -9539,9 +9544,9 @@ Sche la societad na refusa betg entaifer 20 dis la renconuschientscha da l’acq
 
 <sup>5</sup> Ils mussaments che resultan d’ina inscripziun ston vegnir conservads durant 10 onns suenter ch’il proprietari u il giudider è vegnì stritgà or dal register da las aczias.[^art_686-3]
 
-[^art_686-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_686-2]: Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
-[^art_686-3]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
+[^art_686-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_686-2]: Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
+[^art_686-3]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 
 ###### b. Stritgada
 
@@ -9549,11 +9554,11 @@ Sche la societad na refusa betg entaifer 20 dis la renconuschientscha da l’acq
 
 Suenter avair tadlà il pertutgà po la societad stritgar inscripziuns en il register da las aczias, sche quellas eran vegnidas fatgas sin basa da faussas indicaziuns da l’acquistader. L’acquistader sto vegnir infurmà immediatamain davart la stritgada.
 
-[^art_686a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_686a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 5. Aczias al num betg pajadas entiramain[^5_aczias_al_num_betg_pajadas_entiramain-1]
 
-[^5_aczias_al_num_betg_pajadas_entiramain-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^5_aczias_al_num_betg_pajadas_entiramain-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### Art. 687
 
@@ -9587,7 +9592,7 @@ Suenter avair tadlà il pertutgà po la societad stritgar inscripziuns en il reg
 
 <sup>2</sup> A la radunanza generala po el represchentar sez sias aczias u las laschar represchentar tras ina terza persuna che na sto – cun resalva da disposiziuns statutaras divergentas – betg esser acziunaria.
 
-[^art_689-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_689-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 2. Legitimaziun vers la societad
 
@@ -9597,7 +9602,7 @@ Suenter avair tadlà il pertutgà po la societad stritgar inscripziuns en il reg
 
 <sup>2</sup> Exequir ils dretgs da commembranza che resultan da las aczias al possessur po, tgi che sa legitimescha sco possessur, preschentond las aczias. Il cussegl d’administraziun po ordinar in’autra moda per cumprovar il possess.
 
-[^art_689a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_689a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 3. Represchentanza da l’acziunari
 
@@ -9609,7 +9614,7 @@ Suenter avair tadlà il pertutgà po la societad stritgar inscripziuns en il reg
 
 <sup>2</sup> Tgi che posseda in’aczia al possessur sin basa d’ina impegnaziun, d’in deposit u d’in emprest, dastga exequir ils dretgs da commembranza mo, sch’el ha survegnì l’autorisaziun da l’acziunari tras in document spezial.
 
-[^art_689b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_689b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### b. Tras in commember d’in organ da la societad
 
@@ -9617,7 +9622,7 @@ Suenter avair tadlà il pertutgà po la societad stritgar inscripziuns en il reg
 
 Sche la societad propona als acziunaris in commember da ses organs u in’autra persuna dependenta per represchentar ils dretgs da votar ad ina radunanza generala, sto ella designar a medem temp ina persuna independenta che po vegnir incumbensada dals acziunaris cun la represchentanza.
 
-[^art_689c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_689c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### c. Tras in depositari
 
@@ -9629,7 +9634,7 @@ Sche la societad propona als acziunaris in commember da ses organs u in’autra 
 
 <sup>3</sup> Sco depositaris valan ils instituts ch’èn suttamess a la Lescha federala dals 8 da november 1934[^art_689d-2] davart las bancas e cassas da spargn sco er ils administraturs da facultad professiunals.
 
-[^art_689d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_689d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 [^art_689d-2]: CS 952.0
 
 ###### d. Communicaziun
@@ -9640,11 +9645,11 @@ Sche la societad propona als acziunaris in commember da ses organs u in’autra 
 
 <sup>2</sup> Il parsura communitgescha questas indicaziuns a la radunanza generala, e quai globalmain per mintga moda da represchentaziun. Sch’el na fa betg quai, cumbain ch’in acziunari ha pretendì quai, po mintga acziunari contestar ils conclus da la radunanza generala cun in plant cunter la societad.
 
-[^art_689e-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_689e-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 4. Plirs proprietaris, giudida[^4_plirs_proprietaris_giudida-1]
 
-[^4_plirs_proprietaris_giudida-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^4_plirs_proprietaris_giudida-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### Art. 690
 
@@ -9662,7 +9667,9 @@ Sche la societad propona als acziunaris in commember da ses organs u in’autra 
 
 <sup>3</sup> Sche persunas che n’èn betg autorisadas da sa participar a la radunanza generala coopereschan ad in conclus, po mintga acziunari – er sch’el n’ha betg fatg protesta – contestar quest conclus, nun che la societad accusada cumprovia che questa cooperaziun n’haja gì nagina influenza sin il conclus.
 
-##### III. Dretg da votar a la radu-
+##### III. Dretg da votar a la radunanza generala
+
+###### 1. Princip
 
 ###### Art. 692
 
@@ -9687,8 +9694,8 @@ Sche la societad propona als acziunaris in commember da ses organs u in’autra 
 - 3. decider davart l’introducziun d’ina controlla speziala;
 - 4. decider, sch’i duai vegnir purtà in plant da responsabladad.[^art_693-2]
 
-[^art_693-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_693-2]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_693-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_693-2]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 3. Cumenzament dal dretg da votar
 
@@ -9702,6 +9709,10 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>1</sup> En cas da conclus davart la distgargia dal cussegl d’administraziun n’han las persunas ch’èn sa participadas en ina moda u l’autra a la gestiun nagin dretg da votar.
 
+<sup>2</sup> …[^art_695-1]
+
+[^art_695-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+
 ##### IV. Dretgs da controlla dals acziunaris
 
 ###### 1. Communicaziun dal rapport da gestiun
@@ -9714,7 +9725,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>3</sup> Anc durant 1 onn suenter la radunanza generala po mintga acziunari pretender da la societad il rapport da gestiun en la furma ch’è vegnida approvada da la radunanza generala sco er il rapport da revisiun.
 
-[^art_696-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_696-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 2. Infurmaziun ed invista
 
@@ -9728,8 +9739,8 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>4</sup> Sche l’infurmaziun u sche l’invista vegn refusada nungiustifitgadamain, vegn ella ordinada dal derschader sin dumonda.[^art_697-2]
 
-[^art_697-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_697-2]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_697-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_697-2]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 
 ##### V. Dretg sin l’introducziun d’ina controlla speziala
 
@@ -9741,7 +9752,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>2</sup> Sche la radunanza generala accepta la proposta, po la societad u mintga acziunari dumandar entaifer 30 dis il derschader da designar in controllader spezial.
 
-[^art_697a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_697a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 2. En cas da refusa tras la radunanza generala
 
@@ -9751,7 +9762,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>2</sup> Ils petents han il dretg sin la designaziun d’in controllader spezial, sch’els pon far valair vardaivlamain che fundaturs u che organs hajan violà la lescha u ils statuts ed hajan uschia donnegià la societad u ils acziunaris.
 
-[^art_697b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_697b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 3. Designaziun
 
@@ -9763,7 +9774,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>3</sup> Il derschader po er incumbensar plirs experts da far cuminaivlamain la controlla speziala.
 
-[^art_697c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_697c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 4. Activitad
 
@@ -9777,7 +9788,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>4</sup> El è suttamess a l’obligaziun da discreziun.
 
-[^art_697d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_697d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 5. Rapport
 
@@ -9789,7 +9800,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>3</sup> A la societad ed als petents dat el la chaschun da prender posiziun davart il rapport rectifitgà e da far dumondas supplementaras.
 
-[^art_697e-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_697e-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 6. Deliberaziun e communicaziun
 
@@ -9799,7 +9810,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>2</sup> Durant 1 onn suenter la radunanza generala po mintga acziunari pretender da la societad in exemplar dal rapport e da las posiziuns.
 
-[^art_697f-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_697f-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 7. Adossament dals custs
 
@@ -9809,11 +9820,11 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>2</sup> Sche la radunanza generala ha acceptà la controlla speziala, surpiglia la societad ils custs.
 
-[^art_697g-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_697g-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### Art. 697h[^art_697h-1]
 
-[^art_697h-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal  
+[^art_697h-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Abolì tras la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 
 
 #### K. Obligaziun d’annunzia da l’acziunari
 
@@ -9833,7 +9844,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>4</sup> Betg suttamessas a l’obligaziun d’annunzia n’èn las aczias al possessur ch’èn concepidas sco titels contabels tenor la Lescha federala dals 3 d’october 2008[^art_697i-2] davart las vaglias contabilisadas. La societad designescha il lieu da deposit, nua che las aczias al possessur vegnan depositadas u inscrittas en il register principal; il lieu da deposit sto esser en Svizra.
 
-[^art_697i-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
+[^art_697i-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 [^art_697i-2]: CS 957.1
 
 ##### II. Annunzia da la persuna che ha il dretg economic da las aczias
@@ -9846,7 +9857,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>3</sup> Betg suttamessas a l’obligaziun d’annunzia n’èn las aczias ch’èn concepidas sco titels contabels tenor la Lescha federala dals 3 d’october 2008[^art_697j-2] davart las vaglias contabilisadas. La societad designescha il lieu da deposit, nua che las aczias vegnan depositadas u inscrittas en il register principal; il lieu da deposit sto esser en Svizra.
 
-[^art_697j-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
+[^art_697j-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 [^art_697j-2]: CS 957.1
 
 ##### III. Annunzia ad in intermediari finanzial ed obligaziun da l’intermediari finanzial da dar infurmaziuns
@@ -9859,7 +9870,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>3</sup> L’intermediari finanzial sto infurmar da tut temp la societad, per tge aczias al possessur che las annunzias prescrittas èn vegnidas fatgas e ch’il possess è vegnì cumprovà.
 
-[^art_697k-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
+[^art_697k-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 [^art_697k-2]: CS 955.0
 
 ##### IV. Glista
@@ -9876,7 +9887,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>5</sup> La glista sto vegnir manada uschia, ch’igl è pussaivel d’acceder da tut temp a tala en Svizra.
 
-[^art_697l-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
+[^art_697l-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 
 ##### V. Inobservanza da las obligaziuns d’annunzia
 
@@ -9890,7 +9901,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>4</sup> Il cussegl d’administraziun procura che nagins acziunaris na fetschian diever da lur dretgs violond las obligaziuns d’annunzia.
 
-[^art_697m-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
+[^art_697m-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 
 ### Terz chapitel: Organisaziun da la societad anonima A. La radunanza generala 
 
@@ -9909,14 +9920,14 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 - 5. distgargiar ils commembers dal cussegl d’administraziun;
 - 6. decider davart fatschentas ch’èn resalvadas a la radunanza generala tras la lescha u tras ils statuts.[^art_698-2]
 
-[^art_698-1]: Versiun tenor la cifra I 1 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
-[^art_698-2]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_698-1]: Versiun tenor la cifra I 1 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
+[^art_698-2]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### II. Convocaziun ed inscripziun en la glista da tractandas
 
 ##### 1. Dretg ed obligaziun[^1_dretg_ed_obligaziun-1]
 
-[^1_dretg_ed_obligaziun-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^1_dretg_ed_obligaziun-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### Art. 699
 
@@ -9929,7 +9940,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 <sup>4</sup> Sch’il cussegl d’administraziun n’accepta betg questa dumonda entaifer in termin adequat, ha il derschader d’ordinar la convocaziun sin proposta dals petents.
 
 [^art_699-1]: Expressiun tenor la cifra II 2 da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Questa midada è resguardada en l’entir decret 
-[^art_699-2]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_699-2]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### 2. Furma
 
@@ -9943,8 +9954,8 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>4</sup> Per far propostas en il rom dals objects da tractanda e per tractar fatschentas, per las qualas i na sto betg vegnir prendida ina decisiun, na dovri betg in’annunzia precedenta.
 
-[^art_700-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_700-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_700-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_700-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### 3. Radunanza da tut ils acziunaris
 
@@ -9969,7 +9980,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>3</sup> Ils acziunaris han il dretg da prender invista dal protocol.
 
-[^art_702-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_702-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### IV. Participaziun dals commem-
 
@@ -9977,13 +9988,13 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 Ils commembers dal cussegl d’administraziun han il dretg da sa participar a la radunanza generala. Els pon far propostas.
 
-[^art_702a-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_702a-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### V. Conclus ed elecziuns
 
 ##### 1. En general[^1_en_general-1]
 
-[^1_en_general-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^1_en_general-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 703
 
@@ -10008,10 +10019,10 @@ La radunanza generala prenda ses conclus e fa sias elecziuns cun la maioritad ab
 
 <sup>3</sup> Ils possessurs d’aczias al num che n’han betg approvà in conclus davart la midada da l’intent da la societad u davart l’introducziun d’aczias cun dretg da votar n’èn betg liads vi da las restricziuns statutaras da la transferibilitad da las aczias, e quai durant 6 mais suenter la publicaziun dal conclus en il Fegl uffizial svizzer da commerzi.
 
-[^art_704-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_704-2]: Integrà tras la cifra 1 da l’annexa da la LF dals 30 da settember 2011 (rinforzament da la stabilitad dal sectur da finanzas), en vigur dapi il 1. da mars 2012 (CULF 2012 811; Fegl uffizial federal 2011 4717) 
+[^art_704-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_704-2]: Integrà tras la cifra 1 da l’annexa da la LF dals 30 da settember 2011 (Rinforzament da la stabilitad dal sectur da finanzas), en vigur dapi il 1. da mars 2012 (CULF 2012 811; Fegl uffizial federal 2011 4717). 
 [^art_704-3]: CS 952.0
-[^art_704-4]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_704-4]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### 3. Conversiun d’aczias al num en aczias al possessur
 
@@ -10019,11 +10030,11 @@ La radunanza generala prenda ses conclus e fa sias elecziuns cun la maioritad ab
 
 Davart la conversiun d’aczias al num en aczias al possessur po la radunanza generala concluder cun la maioritad da las vuschs consegnadas. Ils statuts na dastgan betg engrevgiar la conversiun.
 
-[^art_704a-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
+[^art_704a-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 
 #### VI. Revocaziun dal cussegl d’administraziun e dal post da revisiun[^vi_revocaziun_dal_cussegl_d_administrazi-1]
 
-[^vi_revocaziun_dal_cussegl_d_administrazi-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^vi_revocaziun_dal_cussegl_d_administrazi-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### Art. 705
 
@@ -10035,7 +10046,7 @@ Davart la conversiun d’aczias al num en aczias al possessur po la radunanza ge
 
 ##### 1. Legitimaziun e motivs[^1_legitimaziun_e_motivs-1]
 
-[^1_legitimaziun_e_motivs-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^1_legitimaziun_e_motivs-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 706
 
@@ -10048,12 +10059,12 @@ Davart la conversiun d’aczias al num en aczias al possessur po la radunanza ge
 - 3. chaschunan in tractament inegual u in dischavantatg per ils acziunaris che n’è betg giustifitgà tras l’intent da la societad;
 - 4. aboleschan la finamira da la societad da far gudogn, senza il consentiment da tut ils acziunaris.[^art_706-1]
 
-3–4 ...[^art_706-2]
+3–4 …[^art_706-2]
 
 <sup>5</sup> La sentenzia che abolescha in conclus da la radunanza generala ha in effect per e cunter tut ils acziunaris.
 
-[^art_706-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_706-2]: Abolì tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal
+[^art_706-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_706-2]: Abolì per il 1. da fanadur 1992 tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### 2. Procedura
 
@@ -10065,12 +10076,12 @@ Davart la conversiun d’aczias al num en aczias al possessur po la radunanza ge
 
 <sup>3</sup> …[^art_706a-2]
 
-[^art_706a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_706a-2]: Abolì tras la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_706a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_706a-2]: Abolì tras la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 
 #### VIII. Nunvalaivladad[^viii_nunvalaivladad-1]
 
-[^viii_nunvalaivladad-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^viii_nunvalaivladad-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### Art. 706b[^art_706b-1]
 
@@ -10080,17 +10091,17 @@ Nunvalaivels èn en spezial ils conclus da la radunanza generala che:
 - 2. restrenschan ils dretgs da controlla dals acziunaris en ina moda che surpassa la dimensiun che vegn admessa da la lescha; u
 - 3. cuntrafan a las structuras fundamentalas da la societad anonima u violeschan las disposiziuns davart la protecziun dal chapital.
 
-[^art_706b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_706b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
-### B. Il cussegl d’administraziun[^b_il_cussegl_d_administraziun426-1]
+### B. Il cussegl d’administraziun[^b_il_cussegl_d_administraziun436-1]
 
-[^b_il_cussegl_d_administraziun426-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^b_il_cussegl_d_administraziun436-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### I. En general
 
 ##### 1. Elegibladad[^1_elegibladad-1]
 
-[^1_elegibladad-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^1_elegibladad-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### Art. 707
 
@@ -10100,16 +10111,16 @@ Nunvalaivels èn en spezial ils conclus da la radunanza generala che:
 
 <sup>3</sup> Sch’ina persuna giuridica u sch’ina societad commerziala è participada a la societad, n’è ella sco tala betg elegibla sco commembra dal cussegl d’administraziun; percunter pon ses represchentants vegnir elegids empè dad ella.
 
-[^art_707-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
-[^art_707-2]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_707-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^art_707-2]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 708[^art_708-1]
 
-[^art_708-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_708-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### 2. Represchentanza da categorias e da gruppas d’acziunaris[^2_represchentanza_da_categorias_e_da_gru-1]
 
-[^2_represchentanza_da_categorias_e_da_gru-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^2_represchentanza_da_categorias_e_da_gru-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 709[^art_709-1]
 
@@ -10117,11 +10128,11 @@ Nunvalaivels èn en spezial ils conclus da la radunanza generala che:
 
 <sup>2</sup> Ils statuts pon prevair disposiziuns spezialas per proteger minoritads u singulas gruppas d’acziunaris.
 
-[^art_709-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_709-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### 3. Perioda d’uffizi[^3_perioda_d_uffizi-1]
 
-[^3_perioda_d_uffizi-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^3_perioda_d_uffizi-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 710[^art_710-1]
 
@@ -10129,11 +10140,11 @@ Nunvalaivels èn en spezial ils conclus da la radunanza generala che:
 
 <sup>2</sup> Ina reelecziun è pussaivla.
 
-[^art_710-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_710-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### Art. 711[^art_711-1]
 
-[^art_711-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_711-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### II. Organisaziun
 
@@ -10145,7 +10156,7 @@ Nunvalaivels èn en spezial ils conclus da la radunanza generala che:
 
 <sup>2</sup> Ils statuts pon fixar ch’il president vegnia elegì da la radunanza generala.
 
-[^art_712-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_712-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### 2. Conclus
 
@@ -10157,7 +10168,7 @@ Nunvalaivels èn en spezial ils conclus da la radunanza generala che:
 
 <sup>3</sup> Davart las tractativas e davart ils conclus sto vegnir fatg in protocol che vegn suttascrit dal parsura e dal secretari.
 
-[^art_713-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_713-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### 3. Conclus nunvalaivels
 
@@ -10165,7 +10176,7 @@ Nunvalaivels èn en spezial ils conclus da la radunanza generala che:
 
 Per ils conclus dal cussegl d’administraziun valan confurm al senn ils medems motivs da nunvalaivladad sco per ils conclus da la radunanza generala.
 
-[^art_714-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_714-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### 4. Dretg da convocaziun
 
@@ -10173,7 +10184,7 @@ Per ils conclus dal cussegl d’administraziun valan confurm al senn ils medems 
 
 Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretender dal president ch’el convocheschia immediatamain ina sesida.
 
-[^art_715-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_715-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### 5. Dretg da survegnir infurmaziuns u da prender invista da documents
 
@@ -10191,7 +10202,7 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 
 <sup>6</sup> Regulaziuns u conclus dal cussegl d’administraziun ch’extendan il dretg dals commembers da survegnir infurmaziuns u da prender invista da documents, restan resalvads.
 
-[^art_715a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_715a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### III. Incumbensas
 
@@ -10203,7 +10214,7 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 
 <sup>2</sup> Il cussegl d’administraziun maina las fatschentas da la societad, nun ch’el haja delegà la gestiun.
 
-[^art_716-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_716-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### 2. Incumbensas intransferiblas
 
@@ -10212,16 +10223,16 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 <sup>1</sup> Il cussegl d’administraziun ha las suandantas incumbensas intransferiblas e nunprivablas:
 
 - 1. exequir la direcziun superiura da la societad e dar las directivas necessarias;
-- 2. fixar l’organisaziun;
-- 3. concepir la contabilitad, la controlla da finanzas sco er la planisaziun da finanzas, sche quella è necessaria per manar la societad;
+- 2. fixar l’organisaziun; 3. concepir la contabilitad, la controlla da finanzas sco er la planisaziun da finanzas, sche quella è necessaria per manar la societad;
 - 4. nominar e revocar las persunas ch’èn incumbensadas cun la gestiun e cun la represchentanza;
 - 5. exequir la surveglianza suprema da las persunas ch’èn incumbensadas cun la gestiun, en spezial en vista a l’observaziun da las leschas, dals statuts, dals reglaments e da las directivas;
-- 6. far il rapport da gestiun[^art_716a-2] sco er preparar la radunanza generala ed exequir ses conclus; 7. infurmar il derschader en cas d’ina surdebitaziun.
+- 6. far il rapport da gestiun[^art_716a-2] sco er preparar la radunanza generala ed exequir ses conclus;
+- 7. infurmar il derschader en cas d’ina surdebitaziun.
 
 <sup>2</sup> Il cussegl d’administraziun po surdar la preparaziun e l’execuziun da ses conclus u la surveglianza da fatschentas a giuntas u a singuls commembers. El ha da procurar che ses commembers vegnian infurmads adequatamain.
 
-[^art_716a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_716a-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC – CULF 1974 1051] 
+[^art_716a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_716a-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC; CULF 1974 1051] 
 
 ##### 3. Delegaziun da la gestiun
 
@@ -10233,7 +10244,7 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 
 <sup>3</sup> Sche la gestiun n’è betg vegnida delegada, vegn ella exequida cuminaivlamain da tut ils commembers dal cussegl d’administraziun.
 
-[^art_716b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_716b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### IV. Quità e fidaivladad
 
@@ -10243,7 +10254,7 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 
 <sup>2</sup> Els han da tractar da medema maniera ils acziunaris che sa chattan en la medema situaziun.
 
-[^art_717-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_717-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### V. Represchentanza
 
@@ -10259,8 +10270,8 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 
 <sup>4</sup> La societad sto pudair vegnir represchentada tras ina persuna ch’è domiciliada en Svizra. Questa persuna sto appartegnair al cussegl d’administraziun u esser directura. Ella sto avair access al register da las aczias sco er a la glista tenor l’artitgel 697l, nun che questa glista vegnia manada d’in intermediari finanzial.[^art_718-2]
 
-[^art_718-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_718-2]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas) (CULF 2007 4791; Fegl uffizial federal 2002 3148, 2004 3969). Versiun tenor la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
+[^art_718-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_718-2]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas; CULF 2007 4791; Fegl uffizial federal 2002 3148, 
 
 ##### 2. Dimensiun e restricziun
 
@@ -10270,7 +10281,7 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 
 <sup>2</sup> Ina restricziun da questa autorisaziun da represchentanza n’ha nagin effect vers terzas persunas da buna fai; exceptadas èn las disposiziuns ch’èn inscrittas en il register da commerzi concernent la represchentanza exclusiva da la sedia principala u d’ina filiala ubain concernent la represchentanza cuminaivla da la societad.
 
-[^art_718a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_718a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### 3. Contracts tranter la societad e ses represchentant
 
@@ -10278,11 +10289,11 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 
 Sche la societad fa in contract e sch’ella vegn represchentada en questa fatschenta tras quella persuna, cun la quala ella fa il contract, sto il contract vegnir fatg en scrit. Questa pretensiun na vala betg per contracts da las fatschentas currentas, tar las qualas la prestaziun da la societad na surpassa betg la valur da 1000 francs.
 
-[^art_718b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_718b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### 4. Suttascripziun[^4_suttascripziun-1]
 
-[^4_suttascripziun-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^4_suttascripziun-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 719
 
@@ -10290,7 +10301,7 @@ Las persunas ch’èn autorisadas da represchentar la societad han da suttascriv
 
 ##### 5. Inscripziun[^5_inscripziun-1]
 
-[^5_inscripziun-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^5_inscripziun-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 720
 
@@ -10298,27 +10309,27 @@ Las persunas ch’èn autorisadas da represchentar la societad ston vegnir annun
 
 ##### 6. Procurists e mandataris[^6_procurists_e_mandataris-1]
 
-[^6_procurists_e_mandataris-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^6_procurists_e_mandataris-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 721[^art_721-1]
 
 Il cussegl d’administraziun po nominar procurists ed auters mandataris.
 
-[^art_721-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_721-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### VI. Responsabladad dals organs[^vi_responsabladad_dals_organs-1]
 
-[^vi_responsabladad_dals_organs-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^vi_responsabladad_dals_organs-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### Art. 722[^art_722-1]
 
 La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cun la gestiun u ch’è autorisada da represchentar la societad, commetta tras acts illegals, exequind sias fatschentas.
 
-[^art_722-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_722-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### Art. 723–724[^art_723-1]
 
-[^art_723-1]: Abolì tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal
+[^art_723-1]: Abolì per il 1. da fanadur 1992 tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### VII. Perdita da chapital e surdebitaziun
 
@@ -10332,9 +10343,9 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 <sup>3</sup> Sche la societad n’ha betg in post da revisiun, ha il revisur admess d’ademplir las obligaziuns d’annunzia dal post da revisiun che fa la controlla limitada.[^art_725-3]
 
-[^art_725-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_725-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
-[^art_725-3]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_725-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_725-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^art_725-3]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### 2. Decleraziun u suspensiun dal concurs
 
@@ -10346,11 +10357,11 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 <sup>3</sup> La suspensiun dal concurs sto vegnir publitgada mo, sche quai è necessari per proteger terzas persunas.
 
-[^art_725a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_725a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### VIII. Revocaziun e suspensiun[^viii_revocaziun_e_suspensiun-1]
 
-[^viii_revocaziun_e_suspensiun-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^viii_revocaziun_e_suspensiun-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### Art. 726
 
@@ -10360,9 +10371,9 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 <sup>3</sup> Las pretensiuns d’indemnisaziun da las persunas ch’èn vegnidas revocadas u ch’èn vegnidas suspendidas da lur funcziuns restan resalvadas.
 
-### C.[^c_462_il_post_da_revisiun-1] Il post da revisiun
+### C.[^c_472_il_post_da_revisiun-1] Il post da revisiun
 
-[^c_462_il_post_da_revisiun-1]: Versiun tenor la cifra I 1 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^c_472_il_post_da_revisiun-1]: Versiun tenor la cifra I 1 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### I. Obligaziun da revisiun
 
@@ -10386,7 +10397,7 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 <sup>3</sup> Sche la lescha na pretenda betg ina revisiun ordinaria dal quint annual, pon ils statuts prevair u po la radunanza generala concluder ch’il quint annual vegnia suttamess ad ina controlla ordinaria.
 
-[^art_727-1]: Versiun tenor la cifra 1 da la LF dals 17 da zercladur 2011 (dretg da revisiun), en vigur dapi il 1. da schaner 2012 (CULF 2011 5863; Fegl uffizial federal 2008 159). Vair er las disposiziuns transitoricas tar questa midada 
+[^art_727-1]: Versiun tenor la cifra 1 da la LF dals 17 da zercladur 2011 (Dretg da revisiun), en vigur dapi il 1. da schaner 2012 (CULF 2011 5863; Fegl uffizial federal 2008 159). Vair er las disposiziuns transitoricas tar questa midada 
 
 ##### 2. Revisiun limitada
 
@@ -10424,7 +10435,7 @@ Las societads che han l’obligaziun da far ina revisiun limitada ston designar 
 
 #### III. Revisiun ordinaria
 
-##### 1. Independenza
+##### 1. Independenza dal post da revisiun
 
 ###### Art. 728
 
@@ -10598,9 +10609,9 @@ Sche la societad è evidentamain indebitada e sch’il cussegl d’administraziu
 
 <sup>3</sup> La radunanza generala po nominar experts per laschar controllar la gestiun u singulas parts da la gestiun.
 
-### D.[^d_466_mancanzas_en_l_organisaziun_da_la_-1] Mancanzas en l’organisaziun da la societad
+### D.[^d_476_mancanzas_en_l_organisaziun_da_la_-1] Mancanzas en l’organisaziun da la societad
 
-[^d_466_mancanzas_en_l_organisaziun_da_la_-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^d_476_mancanzas_en_l_organisaziun_da_la_-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### Art. 731b
 
@@ -10630,9 +10641,9 @@ Sche la societad è evidentamain indebitada e sch’il cussegl d’administraziu
 
 <sup>5</sup> Il chapital d’aczias dastga vegnir reducì sut 100 000 mo, sch’el vegn remplazzà a medem temp tras nov chapital en l’autezza d’almain 100 000 francs, che sto vegnir liberà cumplainamain.[^art_732-3]
 
-[^art_732-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
-[^art_732-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
-[^art_732-3]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_732-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^art_732-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^art_732-3]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### B. Annullaziun d’aczias a chaschun d’ina sanaziun
 
@@ -10642,11 +10653,11 @@ Sche la societad è evidentamain indebitada e sch’il cussegl d’administraziu
 
 <sup>2</sup> Cur ch’il chapital d’aczias vegn puspè augmentà, han ils acziunaris anteriurs in dretg da suttascripziun che na po betg vegnir retratg dad els.
 
-[^art_732a-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_732a-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### C. Appel als crediturs[^c_appel_als_crediturs-1]
 
-[^c_appel_als_crediturs-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^c_appel_als_crediturs-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### Art. 733
 
@@ -10654,17 +10665,17 @@ Sche la radunanza generala ha concludì da reducir il chapital d’aczias, publi
 
 #### D. Execuziun da la reducziun[^d_execuziun_da_la_reducziun-1]
 
-[^d_execuziun_da_la_reducziun-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^d_execuziun_da_la_reducziun-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### Art. 734
 
 Il chapital d’aczias dastga vegnir reducì pir suenter la scadenza dal termin ch’è vegnì fixà per ils crediturs e pir suenter ch’ils crediturs annunziads han survegnì ina satisfacziun u ina garanzia; la reducziun dastga vegnir inscritta en il register da commerzi pir, cur ch’igl è vegnì constatà tras in document public che las prescripziuns da quest chapitel sajan ademplidas. Il rapport da controlla sto vegnir agiuntà al document public.[^art_734-1]
 
-[^art_734-1]: Versiun da la segunda frasa tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_734-1]: Versiun da la segunda frasa tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### E. Reducziun en cas d’ina bilantscha deficitara[^e_reducziun_en_cas_d_ina_bilantscha_defi-1]
 
-[^e_reducziun_en_cas_d_ina_bilantscha_defi-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^e_reducziun_en_cas_d_ina_bilantscha_defi-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### Art. 735
 
@@ -10686,7 +10697,7 @@ La societad vegn dissolvida:
 - 4.[^art_736-1] tras ina sentenzia giudiziala, sche acziunaris che represchentan ensemen almain 10 pertschient dal chapital d’aczias, pretendan la dissoluziun per motivs impurtants. Empè da la dissoluziun po il derschader concluder in’autra soluziun adequata ch’è supportabla per las persunas participadas;
 - 5. en ils ulteriurs cas ch’èn previs da la lescha.
 
-[^art_736-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_736-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### II. Annunzia al register da commerzi
 
@@ -10694,7 +10705,7 @@ La societad vegn dissolvida:
 
 Sche la societad na vegn betg dissolvida tras concurs u tras ina sentenzia giudiziala, sto la dissoluziun vegnir annunziada dal cussegl d’administraziun per l’inscripziun en il register da commerzi.
 
-[^art_737-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_737-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### III. Consequenzas
 
@@ -10702,7 +10713,7 @@ Sche la societad na vegn betg dissolvida tras concurs u tras ina sentenzia giudi
 
 La societad dissolvida entra en liquidaziun, cun resalva dals cas da la fusiun, da la spartiziun e dal transferiment da sia facultad ad ina corporaziun da dretg public.
 
-[^art_738-1]: Versiun tenor la cifra 2 da l’agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CS 221.301) 
+[^art_738-1]: Versiun tenor la cifra 2 da l’agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337). 
 
 #### B. Dissoluziun cun liquidaziun
 
@@ -10718,7 +10729,7 @@ La societad dissolvida entra en liquidaziun, cun resalva dals cas da la fusiun, 
 
 ###### 1. Nominaziun[^1_nominaziun-1]
 
-[^1_nominaziun-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^1_nominaziun-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### Art. 740
 
@@ -10732,8 +10743,8 @@ La societad dissolvida entra en liquidaziun, cun resalva dals cas da la fusiun, 
 
 <sup>5</sup> En cas da concurs procura l’administraziun da concurs la liquidaziun tenor las prescripziuns dal dretg da concurs. Ils organs da la societad mantegnan l’autorisaziun da represchentanza mo, sch’ina represchentanza da lur vart è anc necessaria.
 
-[^art_740-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
-[^art_740-2]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_740-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^art_740-2]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ###### 2. Revocaziun
 
@@ -10743,7 +10754,7 @@ La societad dissolvida entra en liquidaziun, cun resalva dals cas da la fusiun, 
 
 <sup>2</sup> Sin dumonda d’in acziunari e per motivs impurtants po il derschader revocar ils liquidaturs e numnar auters, sche quai fa da basegn.
 
-[^art_741-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_741-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### III. Activitad dals liquidaturs
 
@@ -10789,8 +10800,8 @@ La societad dissolvida entra en liquidaziun, cun resalva dals cas da la fusiun, 
 
 <sup>3</sup> Ina repartiziun dastga vegnir fatga gia suenter la scadenza da 3 mais, sch’in expert da revisiun admess conferma ch’ils debits sajan pajads e ch’i possia – tenor las circumstanzas – vegnir supponì che nagins interess da terzas persunas vegnian periclitads.[^art_745-2]
 
-[^art_745-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_745-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_745-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_745-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### IV. Extincziun en il register da commerzi
 
@@ -10806,7 +10817,7 @@ Suenter che la liquidaziun è finida, ston ils liquidaturs annunziar l’extincz
 
 <sup>2</sup> Il register da las aczias sco er la glista ston vegnir conservads uschia, ch’igl è pussaivel d’acceder da tut temp a tals en Svizra.
 
-[^art_747-1]: Versiun tenor la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
+[^art_747-1]: Versiun tenor la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 
 #### C. Dissoluziun senza liquidaziun
 
@@ -10814,7 +10825,7 @@ Suenter che la liquidaziun è finida, ston ils liquidaturs annunziar l’extincz
 
 ###### Art. 748–750[^art_748-1]
 
-[^art_748-1]: Abolì tras la cifra 2 da l’agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337) 
+[^art_748-1]: Abolì tras la cifra 2 da l’agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337). 
 
 ##### II. Surpigliada tras ina corporaziun da dretg public
 
@@ -10836,19 +10847,18 @@ Suenter che la liquidaziun è finida, ston ils liquidaturs annunziar l’extincz
 
 Sch’igl èn – a chaschun da la fundaziun d’ina societad u a chaschun da l’emissiun d’aczias, d’obligaziuns u d’auters titels – vegnidas fatgas u derasadas en prospects d’emissiun u en communicaziuns sumegliantas indicaziuns ch’èn faussas, che mainan en errur u che na correspundan betg a las pretensiuns legalas, è mintgin, che ha cooperà intenziunadamain u per negligientscha a quests acts, responsabel vers ils acquistaders dals titels per il donn ch’el ha chaschunà.
 
-[^art_752-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_752-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### II. Per la fundaziun
 
 ###### Art. 753[^art_753-1]
 
-Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas che coopereschan a la fundaziun, daventan responsabels tant vers la societad sco er vers ils singuls acziunaris e crediturs da la societad per il donn, sch’els:
+Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas che coopereschan a la fundaziun, daventan responsabels tant vers la societad sco er vers ils singuls acziunaris e crediturs da la societad per il donn, sch’els: 1. inditgeschan en moda faussa u en ina moda che maina en errur, taschentan u zuppentan intenziunadamain u per negligientscha apports en natiralias, surpigliadas da bains u la concessiun d’avantatgs spezials a favur d’acziunaris u d’autras persunas, en ils statuts, en in rapport da fundaziun u en in rapport davart l’augment dal chapital, ubain cuntrafan en autra moda a la lescha a chaschun da l’approvaziun d’ina tala mesira;
 
-- 1. inditgeschan en moda faussa u en ina moda che maina en errur, taschentan u zuppentan intenziunadamain u per negligientscha apports en natiralias, surpigliadas da bains u la concessiun d’avantatgs spezials a favur d’acziunaris u d’autras persunas, en ils statuts, en in rapport da fundaziun u en in rapport davart l’augment dal chapital, ubain cuntrafan en autra moda a la lescha a chaschun da l’approvaziun d’ina tala mesira;
 - 2. fan inscriver intenziunadamain u per negligientscha la societad en il register da commerzi sin basa d’ina attestaziun u d’in document che cuntegnan indicaziuns faussas;
 - 3. contribueschan sapientivamain al fatg che suttascripziuns da persunas insolventas vegnan acceptadas.
 
-[^art_753-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_753-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### III. Per l’administraziun, per la gestiun e per la liquidaziun
 
@@ -10858,7 +10868,7 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 <sup>2</sup> Tgi che transferescha en moda legala l’adempliment d’ina incumbensa ad in auter organ, è responsabel per il donn che quest organ chaschuna, nun ch’el cumprovia ch’el haja agì cun tut il quità che vegn pretendì da las circumstanzas en quai che reguarda la tscherna, l’instrucziun e la surveglianza da quest organ.
 
-[^art_754-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_754-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### IV. Per la revisiun
 
@@ -10868,16 +10878,21 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 <sup>2</sup> Sche la controlla è vegnida fatga d’ina controlla da finanzas dal maun public u d’in da ses collavuraturs, è responsabla l’instituziun publica respectiva. Il regress a las persunas ch’èn stadas participadas a la controlla sa drizza tenor il dretg public.[^art_755-2]
 
-[^art_755-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_755-2]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_755-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_755-2]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### B. Donn chaschunà a la societad
 
-##### Art. 756[^art_756-1]
+##### I. Pretensiuns ordaifer il concurs
+
+###### Art. 756[^art_756-1]
 
 <sup>1</sup> Ultra da la societad han er ils singuls acziunaris il dretg da purtar plant sin ina indemnisaziun dal donn ch’è vegnì chaschunà a la societad. L’acziunari po mo purtar plant sin ina prestaziun a la societad.
 
-[^art_756-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+<sup>2</sup> …[^art_756-2]
+
+[^art_756-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_756-2]: Abolì tras la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 
 ##### II. Pretensiuns en il concurs
 
@@ -10889,7 +10904,7 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 <sup>3</sup> Resalvada resta la cessiun da pretensiuns da la societad tenor l’artitgel 260 da la Lescha federala dals 11 d’avrigl 1889 davart scussiun e concurs.
 
-[^art_757-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_757-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 [^art_757-2]: CS 281.1
 
 ##### III. Effect dal conclus da distgargia
@@ -10900,7 +10915,7 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 <sup>2</sup> Il dretg dals ulteriurs acziunaris da purtar plant extingua 6 mais suenter che la distgargia è vegnida concludida.
 
-[^art_758-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_758-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### C. Solidaritad e regress
 
@@ -10912,7 +10927,7 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 <sup>3</sup> Il derschader fixescha il regress tranter plirs participads, tegnend quint da tut las circumstanzas.
 
-[^art_759-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_759-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### D. Surannaziun
 
@@ -10924,7 +10939,7 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 ##### Art. 761[^art_761-1]
 
-[^art_761-1]: Abolì tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas (CULF 2000 2355; Fegl uffizial federal 1999 2829) 
+[^art_761-1]: Abolì per il 1. da schaner 2001 tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas (CULF 2000 2355; Fegl uffizial federal 1999 2829). 
 
 ### Settavel chapitel: Participaziun da corporaziuns da dretg public 
 
@@ -10938,8 +10953,8 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 <sup>4</sup> Per ils commembers ch’èn vegnids delegads d’ina corporaziun da dretg public è la corporaziun responsabla vers la societad, vers ils acziunaris e vers ils crediturs, cun resalva dal regress tenor il dretg federal e chantunal.
 
-[^art_762-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
-[^art_762-2]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^art_762-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_762-2]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ### Otgavel chapitel: Instituziuns da dretg public che n’èn betg suttamessas a questa lescha 
 
@@ -10951,9 +10966,7 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 ## Ventgasettavel titel: La societad acziunara commanditara
 
-### A. Noziun
-
-#### Art. 764
+### Art. 764
 
 <sup>1</sup> La societad acziunara commanditara è ina societad, da la quala il chapital è dividì en aczias e tar la quala in u plirs commembers èn responsabels illimitadamain e solidaricamain vers ils crediturs da la societad, sumegliantamain als associads d’ina societad collectiva.
 
@@ -10973,7 +10986,7 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 <sup>3</sup> Per midar il dumber dals commembers che stattan buns illimitadamain dovri il consentiment dals auters commembers che fan part da l’administraziun sco er ina midada dals statuts.
 
-[^art_765-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_765-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### II. Consentiment als conclus da la radunanza generala
 
@@ -11019,7 +11032,7 @@ Conclus da la radunanza generala davart la midada da l’intent da la societad, 
 
 <sup>3</sup> …[^art_770-1]
 
-[^art_770-1]: Abolì tras la cifra 2 da l’agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337) 
+[^art_770-1]: Abolì tras la cifra 2 da l’agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337). 
 
 ### E. Desditga
 
@@ -11029,9 +11042,9 @@ Conclus da la radunanza generala davart la midada da l’intent da la societad, 
 
 <sup>2</sup> Sch’in da plirs associads che stattan buns illimitadamain fa diever da ses dretg da desditga, vegn la societad cuntinuada dals auters, nun ch’ils statuts disponian autramain.
 
-## Ventgotgavel titel:[^ventgotgavel_titel_502-1]
+## Ventgotgavel titel:[^ventgotgavel_titel_512-1]
 
-[^ventgotgavel_titel_502-1]: Versiun tenor la cifra I 2 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^ventgotgavel_titel_512-1]: Versiun tenor la cifra I 2 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ### La societad cun responsabladad limitada Emprim chapitel: Disposiziuns generalas 
 
@@ -11042,6 +11055,8 @@ Conclus da la radunanza generala davart la midada da l’intent da la societad, 
 <sup>1</sup> La societad cun responsabladad limitada è ina societad da chapital che sa referescha ad ina persuna ed a la quala ina u pliras persunas u societads commerzialas èn participadas. Ses chapital da basa è fixà en ils statuts. Responsabla per ses debits è unicamain la facultad da la societad.
 
 <sup>2</sup> Ils associads èn participads al chapital da basa cun mintgamai almain ina quota da basa. Ils statuts pon preveder per els in’obligaziun da far pajaments supplementars u da furnir prestaziuns accessoricas.
+
+#### B. Chapital da basa
 
 ##### Art. 773
 
@@ -11069,7 +11084,7 @@ Ina societad cun responsabladad limitada po vegnir fundada dad ina u da pliras p
 
 #### F. Statuts
 
-##### I. Disposiziuns prescrittas da la lescha
+##### I. Disposiziuns
 
 ###### Art. 776
 
@@ -11101,8 +11116,7 @@ Ils statuts ston cuntegnair disposiziuns davart:
 - 13. la cumpetenza dals mainagestiun da nominar directurs, procurists sco er mandataris;
 - 14. il pajament da tantiemas als mainagestiun;
 - 15. la garanzia da tschains da construcziun;
-- 16. l’organisaziun e las incumbensas dal post da revisiun, sche questas disposiziuns surpassan en quest connex las prescripziuns legalas;
-- 17. l’introducziun d’in dretg statutar da sortir da la societad, las cundiziuns per l’execuziun da quest dretg e l’indemnisaziun correspundenta;
+- 16. l’organisaziun e las incumbensas dal post da revisiun, sche questas disposiziuns surpassan en quest connex las prescripziuns legalas; 17. l’introducziun d’in dretg statutar da sortir da la societad, las cundiziuns per l’execuziun da quest dretg e l’indemnisaziun correspundenta;
 - 18. ils motivs spezials d’excluder associads da la societad;
 - 19. ils auters motivs da dissoluziun che quels che vegnan previs da la lescha.
 
@@ -11355,7 +11369,8 @@ Mintga conclus da la radunanza dals associads davart ina midada dals statuts sto
 <sup>2</sup> En il register da participaziun ston vegnir registrads:
 
 - 1. il num e l’adressa dals associads;
-- 2. il dumber, la valur nominala ed eventualmain er la categoria da las quotas da basa da mintga associà; 3. il num e l’adressa dals giudiders;
+- 2. il dumber, la valur nominala ed eventualmain er la categoria da las quotas da basa da mintga associà;
+- 3. il num e l’adressa dals giudiders;
 - 4. il num e l’adressa dals crediturs da pegn.
 
 <sup>3</sup> Ils associads che n’èn betg autorisads da far diever dal dretg da votar e dals dretgs che stattan en connex cun il dretg da votar, ston vegnir designads sco associads senza dretg da votar.
@@ -11364,8 +11379,8 @@ Mintga conclus da la radunanza dals associads davart ina midada dals statuts sto
 
 <sup>5</sup> Ils mussaments che resultan d’ina inscripziun ston vegnir conservads durant 10 onns suenter che la persuna inscritta è vegnida stritgada or dal register da participaziun.[^art_790-2]
 
-[^art_790-1]: Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
-[^art_790-2]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
+[^art_790-1]: Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal  
+[^art_790-2]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 
 ##### IIIbis. Annunzia da la persuna che ha il dretg economic da las quotas da basa
 
@@ -11377,7 +11392,7 @@ Mintga conclus da la radunanza dals associads davart ina midada dals statuts sto
 
 <sup>3</sup> Las disposiziuns dal dretg d’aczias concernent la glista da las persunas che han il dretg economic (art. 697l) e las consequenzas da l’inobservanza da las obligaziuns d’annunzia (art. 697m) èn applitgablas tenor il senn.
 
-[^art_790a-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
+[^art_790a-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 
 ##### IV. Inscripziun en il register da commerzi
 
@@ -11526,7 +11541,7 @@ Per restituir prestaziuns da la societad als associads, als mainagestiun sco er 
 
 Per las reservas èn applitgablas correspundentamain las prescripziuns dal dretg d’aczias.
 
-[^art_801-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_801-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 #### J. Consegna dal rapport da gestiun
 
@@ -11578,13 +11593,13 @@ Per las reservas èn applitgablas correspundentamain las prescripziuns dal dretg
 - 4.[^art_804-1] approvar il rapport da situaziun ed il quint dal concern;
 - 5. approvar il quint annual sco er decider davart il diever dal gudogn che resulta da la bilantscha, en spezial fixar la dividenda e la tantiema;
 - 6. fixar l’indemnisaziun dals mainagestiun;
-- 7. distgargiar ils mainagestiun;
-- 8. approvar la cessiun da las quotas da basa respectivamain renconuscher ils associads cun dretg da votar;
+- 7. distgargiar ils mainagestiun; 8. approvar la cessiun da las quotas da basa respectivamain renconuscher ils associads cun dretg da votar;
 - 9. approvar l’installaziun d’in dretg da pegn sin las quotas da basa, sch’ils statuts prevesan quai;
 - 10. decider davart l’execuziun dals dretgs statutars da preferenza, da precumpra e da cumpra;
 - 11. autorisar ils mainagestiun d’acquistar atgnas quotas da basa tras la societad u d’approvar in tal acquist;
 - 12. reglar pli detagliadamain las obligaziuns da furnir prestaziuns accessoricas en in reglament, sch’ils statuts renvieschan ad in reglament;
-- 13. approvar activitads dals mainagestiun e dals associads che cuntrafan a l’obligaziun da fidaivladad u al scumond da concurrenza, sch’ils statuts desistan da la necessitad che tut ils associads ston approvar talas activitads; 14. decider davart la dumonda, sch’i duai vegnir pretendì da la dretgira d’excluder in associà per motivs impurtants;
+- 13. approvar activitads dals mainagestiun e dals associads che cuntrafan a l’obligaziun da fidaivladad u al scumond da concurrenza, sch’ils statuts desistan da la necessitad che tut ils associads ston approvar talas activitads;
+- 14. decider davart la dumonda, sch’i duai vegnir pretendì da la dretgira d’excluder in associà per motivs impurtants;
 - 15. excluder in associà per motivs ch’èn previs en ils statuts;
 - 16. dissolver la societad;
 - 17. approvar las fatschentas dals mainagestiun, las qualas ston vegnir approvadas da la radunanza dals associads tenor ils statuts;
@@ -11592,7 +11607,7 @@ Per las reservas èn applitgablas correspundentamain las prescripziuns dal dretg
 
 <sup>3</sup> La radunanza dals associads nominescha ils directurs, ils procurists sco er ils mandataris. Ils statuts pon conceder questa cumpetenza er als mainagestiun.
 
-[^art_804-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_804-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ##### II. Convocaziun e realisaziun
 
@@ -11694,7 +11709,7 @@ Il president da la radunanza dals associads prenda la decisiun da tagl. Ils stat
 
 <sup>2</sup> Disposiziuns dals statuts che fixeschan maioritads pli grondas che quellas ch’èn prescrittas da la lescha per prender tscherts conclus, pon mo vegnir introducidas cun la maioritad previsa.
 
-##### VI. Contestaziun dals conclus da
+##### VI. Contestaziun dals conclus da la radunanza dals associads
 
 ###### Art. 808c
 
@@ -11722,8 +11737,7 @@ Per contestar ils conclus da la radunanza dals associads èn applitgablas corres
 
 <sup>2</sup> Cun resalva da las disposiziuns che suondan qua sutvart, han ils mainagestiun las suandantas incumbensas intransferiblas e nunprivablas:
 
-- 1. exequir la direcziun superiura da la societad e dar las directivas ch’èn necessarias;
-- 2. determinar l’organisaziun en il rom da la lescha e dals statuts;
+- 1. exequir la direcziun superiura da la societad e dar las directivas ch’èn necessarias; 2. determinar l’organisaziun en il rom da la lescha e dals statuts;
 - 3. concepir la contabilitad e la controlla da finanzas sco er la planisaziun da finanzas, premess che quella saja necessaria per manar la societad;
 - 4. survegliar las persunas ch’èn incaricadas cun parts da la gestiun, en spezial en vista a l’observaziun da las leschas, dals statuts, dals reglaments e da las directivas;
 - 5. elavurar il rapport da gestiun (il quint annual, il rapport annual ed eventualmain il quint dal concern);
@@ -11733,7 +11747,8 @@ Per contestar ils conclus da la radunanza dals associads èn applitgablas corres
 <sup>3</sup> Il president dals mainagestiun, respectivamain l’unic mainagestiun ha las suandantas incumbensas:
 
 - 1. convocar e manar la radunanza dals associads;
-- 2. far tut las communicaziuns als associads; 3. garantir che las annunzias necessarias sajan fatgas tar il register da commerzi.
+- 2. far tut las communicaziuns als associads;
+- 3. garantir che las annunzias necessarias sajan fatgas tar il register da commerzi.
 
 ##### III. Approvaziun tras la radunanza dals associads
 
@@ -11778,7 +11793,7 @@ Ils mainagestiun sco er terzas persunas che sa fatschentan cun la gestiun ston t
 
 <sup>6</sup> Ellas ston vegnir inscrittas en il register da commerzi. Ellas ston dar lur suttascripziun tar l’uffizi dal register da commerzi u inoltrar la suttascripziun en furma legalisada.
 
-[^art_814-1]: Versiun tenor la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
+[^art_814-1]: Versiun tenor la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 
 ##### VII. Revocaziun dals mainagestiun; retratga da l’autorisaziun da represchentanza
 
@@ -11903,8 +11918,9 @@ En ina procedura concernent l’extrada d’in associà po la dretgira decider s
 
 ###### Art. 825a
 
-<sup>1</sup> L’indemnisaziun sto vegnir pajada cun l’extrada, uschenavant che la societad: 1. dispona dad agen chapital;
+<sup>1</sup> L’indemnisaziun sto vegnir pajada cun l’extrada, uschenavant che la societad:
 
+- 1. dispona dad agen chapital;
 - 2. po alienar las quotas da basa da la persuna ch’extrescha;
 - 3. dastga reducir ses chapital da basa resguardond las prescripziuns correspundentas.
 
@@ -11962,7 +11978,7 @@ L’associaziun exista suenter che la radunanza constitutiva ha deliberà ed app
 
 <sup>2</sup> Sch’il dumber dals associads sa sminuescha pli tard sut quest dumber minimal, ston vegnir applitgadas correspundentamain las prescripziuns dal dretg d’aczias davart mancanzas en l’organisaziun da la societad.[^art_831-1]
 
-[^art_831-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_831-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### II. Statuts
 
@@ -11974,10 +11990,11 @@ Ils statuts ston cuntegnair disposiziuns davart:
 
 - 1. il num (la firma) e la sedia da l’associaziun;
 - 2. l’intent da l’associaziun;
-- 3. in’obligaziun eventuala dals associads da furnir prestaziuns en daners u autras prestaziuns sco er davart la natira e la valur da questas prestaziuns; 4.[^art_832-1] ils organs per l’administraziun e per la revisiun e la moda e maniera da represchentar l’associaziun;
+- 3. in’obligaziun eventuala dals associads da furnir prestaziuns en daners u autras prestaziuns sco er davart la natira e la valur da questas prestaziuns;
+- 4.[^art_832-1] ils organs per l’administraziun e per la revisiun e la moda e maniera da represchentar l’associaziun;
 - 5. la furma, tenor la quala las communicaziuns da l’associaziun ston vegnir fatgas.
 
-[^art_832-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_832-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### 2. Ulteriuras disposiziuns
 
@@ -12014,7 +12031,7 @@ Per esser liantas ston esser fixadas en ils statuts:
 
 L’associaziun sto vegnir inscritta en il register da commerzi da quel lieu, nua ch’ella ha sia sedia.
 
-[^art_835-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_835-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### 2. Filialas
 
@@ -12022,7 +12039,7 @@ L’associaziun sto vegnir inscritta en il register da commerzi da quel lieu, nu
 
 Las filialas ston vegnir inscrittas en il register da commerzi dal lieu, nua ch’ellas sa chattan.
 
-[^art_836-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_836-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### 3. Glista dals associads
 
@@ -12032,7 +12049,7 @@ Las filialas ston vegnir inscrittas en il register da commerzi dal lieu, nua ch�
 
 <sup>2</sup> Ils mussaments che resultan d’ina inscripziun ston vegnir conservads durant 10 onns suenter che l’associà è vegnì stritgà da la glista.
 
-[^art_837-1]: Versiun tenor la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
+[^art_837-1]: Versiun tenor la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 
 #### V. Acquist da la persunalitad giuridica
 
@@ -12212,7 +12229,7 @@ Ils dretgs ch’ils associads han en fatgs da l’associaziun, en spezial aregua
 
 <sup>2</sup> Ils statuts pon fixar che mintga associà ha il dretg da pretender ina copia dal quint da gestiun e da la bilantscha, e quai sin donn e cust da l’associaziun.
 
-[^art_856-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_856-1]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ###### 2. Dar infurmaziuns
 
@@ -12226,15 +12243,15 @@ Ils dretgs ch’ils associads han en fatgs da l’associaziun, en spezial aregua
 
 <sup>4</sup> Il dretg da controlla dals associads na dastga vegnir abolì u restrenschì ni dals statuts ni dal conclus d’in organ da l’associaziun.
 
-[^art_857-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_857-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### III. Eventuals dretgs dal retgav net
 
-###### 1. ...
+###### 1. …
 
 ###### Art. 858[^art_858-1]
 
-[^art_858-1]: Abolì tras la cifra I 3 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_858-1]: Abolì tras la cifra I 3 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ###### 2. Princips da la repartiziun
 
@@ -12256,10 +12273,6 @@ Ils dretgs ch’ils associads han en fatgs da l’associaziun, en spezial aregua
 
 <sup>3</sup> Uschenavant ch’il fond da reservas na surpassa betg la mesadad da l’ulteriura facultad da l’associaziun u – en cas ch’igl existan certificats da participaziun – la mesadad dal chapital da l’associaziun, dastga el vegnir duvrà mo per cuvrir las perditas u per mesiras ch’èn adattadas da garantir che la finamira da l’associaziun vegnia cuntanschida en temps che las fatschentas van mal.
 
-<sup>4</sup> …[^art_860-1]
-
-[^art_860-1]: Abolì tras la cifra II 1 da l'agiunta tar la LF dals 17 da december 2004 davart la surveglianza da las interpresas d'assicuranza, en vigur dapi il 1. da schaner 2006 (CULF 2005 5269; Fegl uffizial federal 2003 3789) 
-
 ###### 4. Retgav net tar associaziuns per credits
 
 ###### Art. 861
@@ -12276,9 +12289,9 @@ Ils dretgs ch’ils associads han en fatgs da l’associaziun, en spezial aregua
 
 <sup>1</sup> Ils statuts pon prevair en spezial er fonds per fundar e per sustegnair instituziuns da prevenziun per ils emploiads e per ils lavurants da l’interpresa sco er per ils associads.
 
-2–4 ...[^art_862-1]
+2–4 …[^art_862-1]
 
-[^art_862-1]: Abolì tras la cifra I litera b da la LF dals 21 da mars 1958 (CULF 1958 379; Fegl uffizial federal 1956 II 825) 
+[^art_862-1]: Abolì per il 1. da fanadur 1958 tras la cifra I litera b da la LF dals 21 da mars 1958 (CULF 1958 379; Fegl uffizial federal 1956 II 825). 
 
 ###### 6. Autras reservas
 
@@ -12393,7 +12406,7 @@ Disposiziuns dals statuts che restrenschan la responsabladad ad in tschert temp 
 <sup>4</sup> La procedura vegn reglada tras in’ordinaziun dal Cussegl federal.[^art_873-2]
 
 [^art_873-1]: CS 281.1
-[^art_873-2]: Versiun tenor la cifra II 10 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d'avust 2008 (CULF 2008 3437 3452; Fegl uffizial federal 2007 6121) 
+[^art_873-2]: Versiun tenor la cifra II 10 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d'avust 2008 (CULF 2008 3437 3452; Fegl uffizial federal 2007 6121). 
 
 ###### f. Midada da las disposiziuns da responsabladad
 
@@ -12461,8 +12474,8 @@ Disposiziuns dals statuts che restrenschan la responsabladad ad in tschert temp 
 - 4. distgargiar l’administraziun;
 - 5. decider davart fatschentas ch’èn resalvadas a la radunanza generala tras la lescha u tras ils statuts.
 
-[^art_879-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
-[^art_879-2]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589) 
+[^art_879-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^art_879-2]: Versiun tenor la cifra I 3 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). 
 
 ##### II. Votaziun per correspundenza
 
@@ -12482,7 +12495,7 @@ En cas ch’ina associaziun ha pli che 300 commembers u en cas che la maioritad 
 
 <sup>3</sup> Sche l’administraziun n’accepta betg questa dumonda entaifer in termin adequat, ha il derschader d’ordinar la convocaziun sin proposta dals petents.
 
-[^art_881-1]: Versiun da l'emprima frasa tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_881-1]: Versiun da l'emprima frasa tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### 2. Furma
 
@@ -12530,9 +12543,9 @@ Mintga associà ha ina vusch en la radunanza generala u tar la votaziun per corr
 
 <sup>1</sup> En cas da conclus davart la distgargia da l’administraziun n’han las persunas ch’èn sa participadas en ina moda u l’autra a la gestiun nagin dretg da votar.
 
-<sup>2</sup> ... [^art_887-1]
+<sup>2</sup> … [^art_887-1]
 
-[^art_887-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_887-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### VII. Deliberaziun
 
@@ -12544,7 +12557,7 @@ Mintga associà ha ina vusch en la radunanza generala u tar la votaziun per corr
 
 <sup>2</sup> Per dissolver l’associaziun sco er per midar ils statuts dovri ina maioritad da dus terzs da las vuschs dadas. Ils statuts pon anc engrevgiar las cundiziuns per quests conclus.[^art_888-1]
 
-[^art_888-1]: Versiun tenor la cifra 2 da l'agiunta tar la Lescha dals 3 d'october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337) 
+[^art_888-1]: Versiun tenor la cifra 2 da l'agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337). 
 
 ###### 2. En cas d’in augment da las prestaziuns dals associads
 
@@ -12558,7 +12571,7 @@ Mintga associà ha ina vusch en la radunanza generala u tar la votaziun per corr
 
 ##### VIII. Revocaziun da l’administraziun e dal post da revisiun[^viii_revocaziun_da_l_administraziun_e_da-1]
 
-[^viii_revocaziun_da_l_administraziun_e_da-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^viii_revocaziun_da_l_administraziun_e_da-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 890
 
@@ -12568,7 +12581,7 @@ Mintga associà ha ina vusch en la radunanza generala u tar la votaziun per corr
 
 <sup>3</sup> Pretensiuns d’indemnisaziun dals revocads restan resalvadas.
 
-[^art_890-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_890-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### IX. Contestaziun dals conclus da la radunanza generala
 
@@ -12600,7 +12613,7 @@ Mintga associà ha ina vusch en la radunanza generala u tar la votaziun per corr
 
 <sup>2</sup> Las cumpetenzas da la radunanza generala per introducir u per extender l’obligaziun da far in pajament supplementar, per dissolver, per fusiunar, per sparter l’associaziun e per midar la furma giuridica da l’associaziun èn intransmissiblas.[^art_893-1]
 
-[^art_893-1]: Versiun tenor la cifra 2 da l'agiunta tar la Lescha dals 3 d'october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337) 
+[^art_893-1]: Versiun tenor la cifra 2 da l'agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337). 
 
 #### B. Administraziun
 
@@ -12614,11 +12627,11 @@ Mintga associà ha ina vusch en la radunanza generala u tar la votaziun per corr
 
 <sup>2</sup> Sch’ina persuna giuridica u sch’ina societad commerziala è sa participada a l’associaziun, n’è ella betg elegibla sco tala sco commembra da l’administraziun; percunter pon lur represchentants vegnir elegids empè dad ella.
 
-###### 2. ...
+###### 2. …
 
 ###### Art. 895[^art_895-1]
 
-[^art_895-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_895-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### II. Perioda d’uffizi
 
@@ -12644,8 +12657,8 @@ Ils statuts pon surdar ina part da las obligaziuns e da las cumpetenzas da l’a
 
 <sup>2</sup> L’associaziun sto pudair vegnir represchentada d’ina persuna che ha ses domicil en Svizra. Questa persuna sto appartegnair a l’administraziun ubain esser gestiunaria u directura. Questa persuna sto avair access a la glista tenor l’artitgel 837.[^art_898-2]
 
-[^art_898-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
-[^art_898-2]: Versiun tenor la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal "Groupe d’action financière", revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605) 
+[^art_898-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^art_898-2]: Versiun tenor la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 
 ###### 2. Dimensiun e restricziun
 
@@ -12663,11 +12676,11 @@ Ils statuts pon surdar ina part da las obligaziuns e da las cumpetenzas da l’a
 
 Sche l’associaziun fa in contract e sch’ella vegn represchentada en questa fatschenta da quella persuna, cun la quala ella fa il contract, sto il contract vegnir fatg en scrit. Questa necessitad na vala betg per contracts da las fatschentas currentas, tar las qualas la prestaziun da l’associaziun na surpassa betg la valur da 1000 francs.
 
-[^art_899a-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_899a-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### 4. Suttascripziun[^4_suttascripziun-2]
 
-[^4_suttascripziun-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^4_suttascripziun-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 900
 
@@ -12675,7 +12688,7 @@ Las persunas che han il dretg da represchentar l’associaziun ston suttascriver
 
 ###### 5. Inscripziun[^5_inscripziun-2]
 
-[^5_inscripziun-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^5_inscripziun-2]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 901
 
@@ -12696,7 +12709,7 @@ Las persunas ch’èn autorisadas da represchentar l’associaziun ston vegnir a
 
 <sup>3</sup> L’administraziun è responsabla che ses protocols e che quels da la radunanza generala, ch’ils cudeschs da fatschenta necessaris e che las glistas dals associads vegnian manads regularmain; ella procura ch’il quint annual e che la bilantscha annuala sajan fatgs tenor las prescripziuns legalas e ch’els vegnian suttamess a l’examinaziun dal post da revisiun; plinavant è ella responsabla che las entradas e che las extradas dad associads vegnian annunziadas confurm a las prescripziuns a l’uffizi dal register da commerzi.[^art_902-1]
 
-[^art_902-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_902-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### 2. Obligaziun d’annunzia en cas da surdebitaziun ed en cas da perdita da chapital
 
@@ -12748,17 +12761,17 @@ Las persunas ch’èn autorisadas da represchentar l’associaziun ston vegnir a
 - 2. ils associads che represchentan ensemen almain 10 pertschient dal chapital dals certificats da participaziun;
 - 3. ils associads ch’èn suttamess ad ina responsabladad persunala u ad in’obligaziun da far in pajament supplementar.
 
-[^art_906-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_906-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
-##### II. Controlla dal register d’associads
+##### II. Controlla dal register
 
 ###### Art. 907[^art_907-1]
 
 En cas d’associads che han ina responsabladad persunala u in’obligaziun da far in pajament supplementar sto il post da revisiun controllar, sch’il register d’associads[^art_907-2] vegn manà en moda correcta. Sche l’associaziun n’ha nagin post da revisiun, sto l’administraziun laschar controllar il register d’associads[^art_907-3] tras in revisur admess.
 
-[^art_907-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
-[^art_907-2]: Rectifitgà da la Cumissiun da redacziun da l'Assamblea federala (art. 58 al. 1 LParl; CS 171.10) 
-[^art_907-3]: Rectifitgà da la Cumissiun da redacziun da l'Assamblea federala (art. 58 al. 1 LParl; CS 171.10) 
+[^art_907-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^art_907-2]: Rectifitgà da la Cumissiun da redacziun da l'Assamblea federala (Art. 58 al. 1 LParl; CS 171.10). 
+[^art_907-3]: Rectifitgà da la Cumissiun da redacziun da l'Assamblea federala (Art. 58 al. 1 LParl; CS 171.10). 
 
 #### D. Mancanzas en l’organisaziun
 
@@ -12766,11 +12779,11 @@ En cas d’associads che han ina responsabladad persunala u in’obligaziun da f
 
 En cas da mancanzas en l’organisaziun da l’associaziun èn applitgablas correspundentamain las prescripziuns dal dretg d’aczias.
 
-[^art_908-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_908-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### Art. 909 e 910[^art_909-1]
 
-[^art_909-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_909-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ### Sisavel chapitel: Dissoluziun da l’associaziun
 
@@ -12805,11 +12818,11 @@ Sche la dissoluziun da l’associaziun na vegn betg fatga tras concurs, ha l’a
 
 <sup>5</sup> La decisiun en questa chaussa cumpeta a la radunanza generala, nun ch’ils statuts disponian insatge auter.
 
-#### D. ...
+#### D. …
 
 ##### Art. 914[^art_914-1]
 
-[^art_914-1]: Abolì tras la cifra 2 da l'agiunta tar la Lescha dals 3 d'october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337) 
+[^art_914-1]: Abolì tras la cifra 2 da l'agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337). 
 
 #### E. Surpigliada tras ina corporaziun dal dretg public
 
@@ -12829,7 +12842,7 @@ Sche la dissoluziun da l’associaziun na vegn betg fatga tras concurs, ha l’a
 
 Tut las persunas ch’èn incumbensadas cun l’administraziun, cun la gestiun, cun la revisiun u cun la liquidaziun èn responsablas per il donn ch’ellas chaschunan a l’associaziun cun violar intenziunadamain u per negligientscha lur obligaziuns.
 
-[^art_916-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_916-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### B. Responsabladad vers l’associaziun, vers ils associads e vers ils crediturs
 
@@ -12911,12 +12924,12 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 
 <sup>3</sup> Il dretg da revocar ils commembers da l’administraziun e dal post da revisiun ch’èn vegnids delegads da la corporaziun dal dretg public ha mo la corporaziun sezza.[^art_926-2] Quella stat buna per quests commembers vers l’associaziun, vers ils associads e vers ils crediturs, cun resalva dal regress tenor il dretg da la Confederaziun e dals chantuns.
 
-[^art_926-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
-[^art_926-2]: Versiun da l'emprima frasa tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_926-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^art_926-2]: Versiun da l'emprima frasa tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
-### Quarta partiziun:[^quarta_partiziun_547_il_register_da_comm-1] Il register da commerzi, las firmas
+### Quarta partiziun:[^quarta_partiziun_557_il_register_da_comm-1] Il register da commerzi, las firmas
 
-[^quarta_partiziun_547_il_register_da_comm-1]: Versiun tenor la LF dals 18 da december 1936, en vigur dapi il 1. da fanadur 1937 (CULF 53 185; Fegl uffizial federal 1928 I 205, 1932 I 217). Vesair las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO 
+[^quarta_partiziun_557_il_register_da_comm-1]: Versiun tenor la LF dals 18 da december 1936, en vigur dapi il 1. da fanadur 1937 (CULF 53 185; Fegl uffizial federal 1928 I 205, 1932 I 217). Vesair las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO 
 
 ### commerzialas e la contabilitad commerziala Trentavel titel: Il register da commerzi 
 
@@ -12942,7 +12955,7 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 
 <sup>3</sup> Sch’il donn na vegn betg cuvrì dals funcziunaris responsabels, ha il chantun da star bun per quel.
 
-[^art_928-1]: Abolì tras la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001) 
+[^art_928-1]: Abolì tras la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (Protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001). 
 
 ##### III. Ordinaziun
 
@@ -12956,7 +12969,7 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 
 <sup>2</sup> Las taxas duain esser adattadas a l’impurtanza economica da l’interpresa.
 
-[^art_929-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_929-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### 2. En cas da la gestiun dal register da commerzi cun agid da l’informatica
 
@@ -12998,11 +13011,11 @@ Il register da commerzi è public; il medem vala er per las annunzias e per ils 
 
 <sup>2</sup> L’annunzia sto vegnir suttascritta da dus commembers da l’organ directiv u administrativ suprem u d’in commember che ha il dretg da suttascripziun singula. L’annunzia sto vegn ir suttascritta tar l’uffizi dal register da commerzi u sto vegnir inoltrada cun las suttascripziuns legalisadas.
 
-[^art_931a-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_931a-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### II. Cumenzament da l’effect[^ii_cumenzament_da_l_effect-1]
 
-[^ii_cumenzament_da_l_effect-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^ii_cumenzament_da_l_effect-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 932
 
@@ -13014,7 +13027,7 @@ Il register da commerzi è public; il medem vala er per las annunzias e per ils 
 
 ##### III. Effects[^iii_effects-1]
 
-[^iii_effects-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^iii_effects-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 933
 
@@ -13032,7 +13045,7 @@ Il register da commerzi è public; il medem vala er per las annunzias e per ils 
 
 <sup>2</sup> Tgi che maina sut ina firma in mastergn che na sto betg vegnir inscrit, ha il dretg d’al laschar inscriver en il register da commerzi al lieu da la sedia principala.
 
-[^art_934-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_934-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### 2. Filialas
 
@@ -13063,7 +13076,7 @@ Il Cussegl federal relascha las prescripziuns detagliadas davart l’obligaziun 
 
 ##### V. Midadas [^v_midadas-1]
 
-[^v_midadas-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^v_midadas-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 937
 
@@ -13077,7 +13090,7 @@ Sch’in fatg è inscrit en il register da commerzi, sto er vegnir inscritta min
 
 Sch’in manaschi ch’è inscrit en il register da commerzi finescha d’exister u sch’el vegn transferì ad in’autra persuna, èn ils anteriurs possessurs u lur ertavels obligads da laschar extinguer l’inscripziun.
 
-[^art_938-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_938-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### 2. Extincziun d’uffizi
 
@@ -13089,7 +13102,7 @@ Sch’in manaschi ch’è inscrit en il register da commerzi finescha d’existe
 
 <sup>3</sup> Il Cussegl federal regla ils detagls.
 
-[^art_938a-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_938a-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### 3. Organs ed autorisaziuns da represchentanza
 
@@ -13101,11 +13114,11 @@ Sch’in manaschi ch’è inscrit en il register da commerzi finescha d’existe
 
 <sup>3</sup> Questas prescripziuns èn er applitgablas per extinguer las persunas che han il dretg da suttascriver.
 
-[^art_938b-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_938b-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### VII. Concurs da societads commerzialas e d’associaziuns[^vii_concurs_da_societads_commerzialas_e_-1]
 
-[^vii_concurs_da_societads_commerzialas_e_-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^vii_concurs_da_societads_commerzialas_e_-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 939
 
@@ -13119,7 +13132,7 @@ Sch’in manaschi ch’è inscrit en il register da commerzi finescha d’existe
 
 ###### 1. Obligaziun d’examinar[^1_obligaziun_d_examinar-1]
 
-[^1_obligaziun_d_examinar-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^1_obligaziun_d_examinar-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 940
 
@@ -13143,9 +13156,13 @@ L’administratur dal register da commerzi ha d’intimar ils participants d’a
 
 <sup>3</sup> Sche las prescripziuns stringentas davart il post da revisiun da l’uniun èn violadas, fa l’administratur dal register da commerzi la proposta al derschader da prender las mesiras necessarias.
 
-[^art_941a-1]: Integrà tras la cifra 1 da l'agiunta tar la LF dals 8 d'october 2004 (dretg da fundaziun), en vigur dapi il 1. da schaner 2006 (CULF 2005 4545 4549; Fegl uffizial federal 2003 8153 8191). Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_941a-1]: Integrà tras la cifra 1 da l'agiunta tar la LF dals 8 d’october 2004 (Dretg da fundaziun), en vigur dapi il 1. da schaner 2006 (CULF 2005 4545 4549; Fegl uffizial federal 2003 8153 8191). Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### IX. Negligientscha da las prescripziuns
+
+###### 1. Responsabladad per donns[^1_responsabladad_per_donns-1]
+
+[^1_responsabladad_per_donns-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 942
 
@@ -13175,7 +13192,7 @@ Tgi ch’è obligà d’annunziar ina inscripziun en il register da commerzi e t
 
 ##### 1. Cuntegn principal[^1_cuntegn_principal-1]
 
-[^1_cuntegn_principal-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^1_cuntegn_principal-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### Art. 945
 
@@ -13185,9 +13202,9 @@ Tgi ch’è obligà d’annunziar ina inscripziun en il register da commerzi e t
 
 <sup>3</sup> I n’è betg permess d’agiuntar a la firma insatge che fa presumar l’existenza d’ina societad.
 
-[^art_945-1]: Abolì tras la cifra I da la LF dals 4 d'october 1991 (CULF 1992 733; Fegl uffizial federal
+[^art_945-1]: Abolì per il 1. da fanadur 1992 tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
-##### 2. Exclusivitad da la firma
+##### 2. Exclusivitad da la firma inscritta
 
 ###### Art. 946
 
@@ -13226,7 +13243,7 @@ Tgi ch’è obligà d’annunziar ina inscripziun en il register da commerzi e t
 
 ###### Art. 949[^art_949-1]
 
-[^art_949-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_949-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### 2. Societad anonima, societad cun responsabladad limitada ed associaziun
 
@@ -13234,7 +13251,7 @@ Tgi ch’è obligà d’annunziar ina inscripziun en il register da commerzi e t
 
 Societads anonimas, societads cun responsabladad limitada ed associaziuns pon eleger libramain lur firma, cun la cundiziun ch’ellas observian ils princips generals davart la furmaziun d’ina firma. En la firma sto vegnir inditgada la furma giuridica da la firma.
 
-[^art_950-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_950-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### 3. Exclusivitad da la firma inscritta
 
@@ -13244,7 +13261,7 @@ Societads anonimas, societads cun responsabladad limitada ed associaziuns pon el
 
 <sup>2</sup> Las firmas da las societads anonimas, da las societads cun responsabladad limitada e da las associaziuns ston sa distinguer cleramain da tut las firmas da societads che han ina da questas furmas giuridicas e ch’èn gia inscrittas en Svizra.
 
-[^art_951-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_951-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### IV. Filialas
 
@@ -13276,11 +13293,11 @@ La firma vertenta po vegnir mantegnida, sch’il num dal possessur da la fatsche
 
 <sup>2</sup> Supplementarmain pon vegnir duvrads designaziuns curtas, logos, designaziuns da fatschenta, ensainas ed indicaziuns sumegliantas.
 
-[^art_954a-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_954a-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ### C. Surveglianza[^c_surveglianza-1]
 
-[^c_surveglianza-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^c_surveglianza-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### Art. 955
 
@@ -13288,7 +13305,7 @@ L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils
 
 ### D. Protecziun da la firma[^d_protecziun_da_la_firma-1]
 
-[^d_protecziun_da_la_firma-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^d_protecziun_da_la_firma-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### Art. 956
 
@@ -13296,9 +13313,9 @@ L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils
 
 <sup>2</sup> Tgi che vegn pregiuditgà tras l’utilisaziun nunautorisada d’ina firma, po dumandar dal derschader da metter ina fin a quest abus; en cas da culpa po el purtar plant per pretender ina indemnisaziun.
 
-## Trentadusavel titel:[^trentadusavel_titel_577-1]
+## Trentadusavel titel:[^trentadusavel_titel_587-1]
 
-[^trentadusavel_titel_577-1]: Versiun tenor la cifra I 2 da la LF dals 23 da december 2011 (dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). Vesair er las disposiziuns transitoricas da questa midada a la fin dal text 
+[^trentadusavel_titel_587-1]: Versiun tenor la cifra I 2 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). Vesair er las disposiziuns transitoricas da questa midada a la fin dal text 
 
 ### Contabilitad commerziala e rendaquint Emprim chapitel: Disposiziuns generalas 
 
@@ -13459,8 +13476,7 @@ L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils
 - c. autras pretensiuns a curta vista,
 - d. provisiuns e servetschs betg facturads,
 - e. cudeschaziuns transitoricas activas;
-- 2. facultad d’investiziun: a. investiziuns finanzialas,
-- b. participaziuns,
+- 2. facultad d’investiziun: a. investiziuns finanzialas, b. participaziuns,
 - c. investiziuns materialas,
 - d. investiziuns immaterialas,
 - e. chapital da basa, chapital da la societad u chapital da la fundaziun betg pajà.
@@ -13484,7 +13500,7 @@ L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils
 
 <sup>4</sup> Pretensiuns e debits envers persunas participadas directamain u indirectamain, envers organs ed envers interpresas, vi da las qualas l’interpresa è participada directamain u indirectamain, ston mintgamai vegnir preschentads separadamain en la bilantscha u en l’agiunta.
 
-#### B. Quint economic; structura minimala
+#### B. Quint economic; structura
 
 ##### Art. 959b
 
@@ -13759,7 +13775,8 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 <sup>1</sup> Il quint dal concern da las suandantas interpresas sto vegnir fatg tenor in standard da rendaquint renconuschì:
 
 - 1. societads, sche lur titels da participaziun èn quotads ad ina bursa e sche la bursa pretenda quai;
-- 2. associaziuns cun almain 2000 commembers; 3. fundaziuns ch’èn obligadas tras lescha da laschar far ina revisiun ordinaria.
+- 2. associaziuns cun almain 2000 commembers;
+- 3. fundaziuns ch’èn obligadas tras lescha da laschar far ina revisiun ordinaria.
 
 <sup>2</sup> L’artitgel 962a alineas 1–3 e 5 è applitgabel confurm al senn.
 
@@ -13767,17 +13784,16 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 
 <sup>4</sup> In quint dal concern sto tuttina vegnir fatg tenor in standard da rendaquint renconuschì, sche:
 
-- 1. quai vegn pretendì dad associads che represchentan almain 20 pertschient dal chapital da basa, da 10 pertschient dals commembers da l’associaziun u da 20 pertschient dals commembers da l’uniun;
-- 2. quai vegn pretendì d’in associà u d’in commember da l’uniun ch’è suttamess ad ina responsabladad persunala u ad in’obligaziun da far pajaments supplementars; u
+- 1. quai vegn pretendì dad associads che represchentan almain 20 pertschient dal chapital da basa, da 10 pertschient dals commembers da l’associaziun u da 20 pertschient dals commembers da l’uniun; 2. quai vegn pretendì d’in associà u d’in commember da l’uniun ch’è suttamess ad ina responsabladad persunala u ad in’obligaziun da far pajaments supplementars; u
 - 3. quai vegn pretendì da l’autoritad da surveglianza da la fundaziun.
 
 ##### Art. 964[^art_964-1]
 
-[^art_964-1]: Abolì tras la cifra I da la LF dals 22 da december 1999, en vigur dapi il 1. da zercladur 2002 (CULF 2002 949; Fegl uffizial federal 1999 5149) 
+[^art_964-1]: Abolì tras la cifra I da la LF dals 22 da december 1999, en vigur dapi il 1. da zercladur 2002 (CULF 2002 949; Fegl uffizial federal 1999 5149). 
 
-### Tschintgavla partiziun:[^tschintgavla_partiziun_580_las_vaglias-1] Las vaglias
+### Tschintgavla partiziun:[^tschintgavla_partiziun_590_las_vaglias-1] Las vaglias
 
-[^tschintgavla_partiziun_580_las_vaglias-1]: Versiun tenor la LF dals 18 da december 1936, en vigur dapi il 1. da fanadur 1937 (CULF 53 185; Fegl uffizial federal 1928 I 205, 1932 I 217). Vesair las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO 
+[^tschintgavla_partiziun_590_las_vaglias-1]: Versiun tenor la LF dals 18 da december 1936, en vigur dapi il 1. da fanadur 1937 (CULF 53 185; Fegl uffizial federal 1928 I 205, 1932 I 217). Vesair las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO 
 
 ## Trentatraisavel titel: Ils titels nominals, ils titels al possessur ed ils titels a l’ordra Emprim chapitel: Disposiziuns generalas 
 
@@ -13787,7 +13803,7 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 
 Ina vaglia è mintga document, cun il qual è collià in dretg uschia, ch’el na po ni vegnir fatg valair ni vegnir transferì sin insatgi auter senza il document.
 
-### B. Obligaziun sin basa d’ina
+### B. Obligaziun sin basa d’ina vaglia
 
 #### Art. 966
 
@@ -13867,7 +13883,7 @@ Resalvadas restan las prescripziuns spezialas davart las vaglias, sco en spezial
 
 <sup>3</sup> Il depositur ha en mintga mument il dretg da survegnir sia cumpart da vaglias or dal deposit collectiv, independentamain da l’agir u dal consentiment d’auters depositurs.
 
-[^art_973a-1]: Integrà tras la cifra 3 da l’agiunta tar la Lescha da vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal  
+[^art_973a-1]: Integrà tras la cifra 3 da l’agiunta tar la Lescha da vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal 2006 9315). 
 
 #### II. Certificat global
 
@@ -13877,7 +13893,7 @@ Resalvadas restan las prescripziuns spezialas davart las vaglias, sco en spezial
 
 <sup>2</sup> Il certificat global è ina vaglia dal medem tip ch’ils singuls dretgs ch’el represchenta. Ils depositurs ch’èn participads al certificat global possedan mintgamai ina cumpart en relaziun a lur participaziun. Per il status ed ils dretgs dals possessurs dal certificat global vala analogamain l’artitgel 973a.
 
-[^art_973b-1]: Integrà tras la cifra 3 da l’agiunta tar la Lescha da vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal  
+[^art_973b-1]: Integrà tras la cifra 3 da l’agiunta tar la Lescha da vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal 2006 9315). 
 
 #### III. Dretgs da vaglias
 
@@ -13889,9 +13905,9 @@ Resalvadas restan las prescripziuns spezialas davart las vaglias, sco en spezial
 
 <sup>3</sup> Ils dretgs da vaglias resultan cun la registraziun en la contabilitad ed èn valaivels mo tenor las disposiziuns da questa registraziun.
 
-<sup>4</sup> Per la transmissiun da dretgs da vaglias dovri ina decleranza da cessiun en scrit. Lur impegnaziun sa drizza tenor las prescripziuns dal dretg da pegn sin pretensiuns.
+<sup>4</sup> Per la transmissiun da dretgs da vaglias dovri ina decleraziun da cessiun en scrit. Lur impegnaziun sa drizza tenor las prescripziuns dal dretg da pegn sin pretensiuns.
 
-[^art_973c-1]: Integrà tras la cifra 3 da l’agiunta tar la Lescha da vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal  
+[^art_973c-1]: Integrà tras la cifra 3 da l’agiunta tar la Lescha da vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal 2006 9315). 
 
 ### Segund chapitel: Ils titels nominals
 
@@ -13961,7 +13977,7 @@ Sch’il debitur ha resalvà en il titel nominal il dretg da dastgar pajar a min
 
 ###### 1. Dumonda[^1_dumonda-1]
 
-[^1_dumonda-1]: Versiun tenor la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schaner 2001 (CULF 2009 3577; Fegl uffizial federal 2006 9315) 
+[^1_dumonda-1]: Versiun tenor la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schaner 2001 (CULF 2009 3577; Fegl uffizial federal 2006 9315). 
 
 ###### Art. 981
 
@@ -13973,7 +13989,7 @@ Sch’il debitur ha resalvà en il titel nominal il dretg da dastgar pajar a min
 
 <sup>4</sup> Sch’il possessur dal titel ch’è munì cun in fegl da cupons u cun in talun per retrair tals cupons ha pers sulettamain quest fegl u quest talun, basti da preschentar il titel principal per giustifitgar la dumonda.
 
-[^art_981-1]: Abolì tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas (CULF 2009 3577; Fegl uffizial federal 2006 9315) 
+[^art_981-1]: Abolì per il 1. da schaner 2001 tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas (CULF 2009 3577; Fegl uffizial federal  
 
 ###### 2. Scumond da pajar
 
@@ -14031,13 +14047,13 @@ Sch’il derschader è da l’avis che la preschentaziun dal petent concernent s
 
 Sch’i sa tracta da bancnotas e d’auters titels al possessur che vegnan emess en grond dumber per ina summa fixa, ch’èn pajabels a vista e ch’èn destinads per remplazzar ils daners, na vegn betg fatga in’annullaziun.
 
-#### D. Brev ipotecara e
+#### D. Brev ipotecara e brev da rendita
 
 ##### Art. 989[^art_989-1]
 
 Resalvadas restan las disposiziuns spezialas davart la brev ipotecara e davart che pertutga il possessur.
 
-[^art_989-1]: Versiun tenor la cifra II 2 da la LF dals 11 da december 2009 (brev ipotecara registrada ed ulteriuras midadas dal dretg real), en vigur dapi il 1. da schaner 2012 (CULF 2011 4637; Fegl uffizial federal 2007 5283) 
+[^art_989-1]: Versiun tenor la cifra II 2 da la LF dals 11 da december 2009 (brev ipotecara registrada ed ulteriuras midadas dal dretg real), en vigur dapi il 1. da schaner 2012 (CULF 2011 4637; Fegl uffizial federal 2007 5283). 
 
 ### Quart chapitel: La cambiala A. Abilitad da s’obligar cun ina cambiala 
 
@@ -14086,7 +14102,7 @@ La cambiala tratga cuntegna:
 
 #### 4. Lieus da
 
-##### pajament. Midada dal domicil
+##### pajament.
 
 ###### Art. 994
 
@@ -14176,8 +14192,7 @@ Sch’ina cambiala, ch’è stada incumpletta il mument da l’emissiun, è vegn
 
 <sup>2</sup> Sch’i sa tracta d’in indossament en blanco, po il possessur:
 
-- 1. emplenir or l’indossament sin ses num u sin il num d’in auter;
-- 2. indossar la cambiala cun in indossament en blanco u l’indossar vinavant ad ina persuna determinada;
+- 1. emplenir or l’indossament sin ses num u sin il num d’in auter; 2. indossar la cambiala cun in indossament en blanco u l’indossar vinavant ad ina persuna determinada;
 - 3. dar vinavant la cambiala ad ina terza persuna senza emplenir or l’indossament en blanco e senza l’indossar.
 
 ##### b. Funcziun da garanzia
@@ -14402,7 +14417,7 @@ Dal possessur da la cambiala u da mintgin che l’ha en ses mauns po quella vegn
 
 <sup>2</sup> La preschentaziun da la cambiala ad in post da rendaquint ch’è renconuschì da la banca naziunala svizra è equivalenta a la preschentaziun per il pajament.[^art_1028-1]
 
-[^art_1028-1]: Versiun tenor la cifra II 2 da l'agiunta tar la Lescha dals 3 d'october 2003 davart la banca naziunala svizra, en vigur dapi il 1. da matg 2004 (CULF 2004 1985; Fegl uffizial federal 
+[^art_1028-1]: Versiun tenor la cifra II 2 da l'agiunta tar la Lescha dals 3 d’october 2003 davart la banca naziunala svizra, en vigur dapi il 1. da matg 2004 (CULF 2004 1985; Fegl uffizial federal 
 
 #### 2. Dretg da survegnir ina quittanza. Pajament parzial
 
@@ -14456,7 +14471,7 @@ Sche la cambiala na vegn betg preschentada per il pajament entaifer il termin fi
 - 2. sch’igl è vegnì declerà il concurs sin la facultad dal trassà, ch’el haja acceptà u refusà la cambiala, u sch’il trassà ha er mo suspendì ses pajaments u sch’ina execuziun sfurzada cunter sia facultad è vegnida fatga senza success;
 - 3. sch’igl è vegnì declerà il concurs sin la facultad da l’emittent d’ina cambiala che n’è betg acceptabla.
 
-[^art_1033-1]: En il text franzos e talian consista quest artitgel d'in unic alinea
+[^art_1033-1]: En il text franzos e talian consista quest artitgel d'in unic alinea.
 
 #### 2. Protesta
 
@@ -14866,7 +14881,7 @@ La surannaziun vegn interrutta cun l’inoltraziun dal plant, cun l’inoltraziu
 
 <sup>2</sup> Cun il scumond da pajar dat il derschader al trassà il dretg da depositar la summa da la cambiala il di che quella scada, ed el fixescha il lieu dal deposit.
 
-[^art_1072-1]: Versiun tenor la cifra 5 da l'agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schaner 2001 (CULF 2000 2355; Fegl uffizial federal 1999 2829) 
+[^art_1072-1]: Versiun tenor la cifra 5 da l'agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schaner 2001 (CULF 2000 2355; Fegl uffizial federal 1999 2829). 
 
 #### 2. Possessur enconuschent
 
@@ -14948,7 +14963,7 @@ Sch’il derschader è da l’avis che la preschentaziun dal petent concernent l
 
 <sup>2</sup> Sche l’ultim di d’in termin, entaifer il qual in da quests acts sto vegnir exequì, croda sin ina dumengia u sin in auter firà uffizial[^art_1081-1], vegn il termin prolungà fin al proxim lavurdi. Firads che han lieu en il decurs d’in termin vegnan dumbrads tar la calculaziun dal termin.
 
-[^art_1081-1]: Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zercladur 1963 davart il curs dals termins las sondas – CS 173.110.3) 
+[^art_1081-1]: Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (Art. 1 da la LF dals 21 da zercladur 1963 davart il curs dals termins las sondas; CS 173.110.3). 
 
 ##### b. Calculaziun dals termins
 
@@ -15114,8 +15129,7 @@ Il schec cuntegna:
 - 2. il cumond da pajar senza cundiziuns ina summa determinada;
 - 3. il num da quel che duai pajar (trassà);
 - 4. l’indicaziun dal lieu da pajament;
-- 5. l’indicaziun dal di e dal lieu da l’emissiun;
-- 6. la suttascripziun da l’emittent.
+- 5. l’indicaziun dal di e dal lieu da l’emissiun; 6. la suttascripziun da l’emittent.
 
 #### 2. Mancanza da parts dal cuntegn
 
@@ -15269,7 +15283,7 @@ Sch’in schec è tratg tranter dus lieus che han differents chalenders, vegn il
 
 La preschentaziun dal schec ad in post da rendaquint ch’è renconuschì da la banca naziunala svizra è equivalenta a la preschentaziun per il pajament.[^art_1118-1]
 
-[^art_1118-1]: Versiun tenor la cifra 2 da l'agiunta tar la Lescha dals 3 d'october 2003 davart la banca naziunala svizra, en vigur dapi il 1. da matg 2004 (CULF 2004 1985; Fegl uffizial federal 
+[^art_1118-1]: Versiun tenor la cifra 2 da l'agiunta tar la Lescha dals 3 d’october 2003 davart la banca naziunala svizra, en vigur dapi il 1. da matg 2004 (CULF 2004 1985; Fegl uffizial federal 
 
 #### 5. Revocaziun
 
@@ -15454,7 +15468,7 @@ Cun la noziun «banchier» en quest chapitel èn manegiadas las firmas che sutta
 
 <sup>2</sup> Sche l’ultim di d’in termin, entaifer il qual in dals acts en connex cun il schec sto vegnir exequì – en spezial la preschentaziun, la protesta u ina constataziun equivalenta –, croda sin ina dumengia u sin in auter firà uffizial[^art_1136-1], vegn il termin prolungà fin al proxim lavurdi.Firads che han lieu en il decurs d’in termin vegnan dumbrads tar la calculaziun dal termin.
 
-[^art_1136-1]: Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zercladur 1963 davart il curs dals termins las sondas – CS 173.110.3) 
+[^art_1136-1]: Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (Art. 1 da la LF dals 21 da zercladur 1963 davart il curs dals termins las sondas; CS 173.110.3). 
 
 ##### b. Calculaziun dals termins
 
@@ -15472,7 +15486,7 @@ Tar la calculaziun dals termins ch’èn previs da questa lescha na vegn betg du
 
 <sup>2</sup> Sch’in schec è – tenor quest dretg – nunvalaivel areguard la persuna dal trassà, èn tuttina valaivlas las obligaziuns che derivan da suttascripziuns, ch’èn vegnidas messas sin il schec en pajais che na prevesan betg il dretg da nunvalaivladad per in tal motiv.
 
-#### 2. Furma e termins per decleraziuns da schec
+#### 2. Furma e termins per
 
 ##### Art. 1139
 
@@ -15531,9 +15545,9 @@ Il plant pervia d’enritgiment nungiustifitgà cunter il trassà u cunter il do
 - 11. artitgel 1043 davart la dispensa da la protesta;
 - 12. artitgel 1044 davart la responsabladad solidarica dals obligads a la cambiala;
 - 13. artitgels 1046 e 1047 davart la pretensiun da regress en cas dal pajament da la cambiala e davart il dretg da consegnar la cambiala, la protesta e la quittanza;
-- 14. artitgel 1052 davart il plant pervia d’enritgiment nungiustifitgà;
-- 15. artitgel 1053 davart il transferiment da la garanzia;
-- 16. artitgel 1064 davart la relaziun tranter plirs duplicats; 17. artitgel 1068 davart midadas;
+- 14. artitgel 1052 davart il plant pervia d’enritgiment nungiustifitgà; 15. artitgel 1053 davart il transferiment da la garanzia;
+- 16. artitgel 1064 davart la relaziun tranter plirs duplicats;
+- 17. artitgel 1068 davart midadas;
 - 18. artitgels 1070 e 1071 davart l’interrupziun da la surannaziun;
 - 19. artitgels 1072–1078 e 1079 alinea 1 davart l’annullaziun;
 - 20. artitgels 1083–1085 davart l’exclusiun da dis da respect, davart il lieu, nua che acts che concernan la cambiala vegnan exequids e davart la suttascripziun cun agen maun;
@@ -15668,9 +15682,9 @@ Ils titels da martganzia che vegnan emess d’in possessur d’in magasin u d’
 
 <sup>3</sup> Sche obligaziuns èn vegnidas emessas senza preschentar in prospect confurm a las prescripziuns precedentas u sche quest prospect cuntegna indicaziuns betg correctas u indicaziuns che na correspundan betg a las pretensiuns legalas, ston las persunas che han agì sapientivamain u per greva negligientscha star bunas solidaricamain per il donn.
 
-### Segund chapitel:[^segund_chapitel_597_la_cuminanza_dals_cr-1] La cuminanza dals crediturs en cas
+### Segund chapitel:[^segund_chapitel_607_la_cuminanza_dals_cr-1] La cuminanza dals crediturs en cas
 
-[^segund_chapitel_597_la_cuminanza_dals_cr-1]: Versiun tenor la cifra I da la LF dal 1. d'avrigl 1949, en vigur dapi il 1. da schaner 1950 (CULF 1949 I 791 801; Fegl uffizial federal 1947 III 869). Vesair las disposiziuns finalas tar quest chapitel (segund chapitel dal titel XXXIV) a la fin dal DO 
+[^segund_chapitel_607_la_cuminanza_dals_cr-1]: Versiun tenor la cifra I da la LF dal 1. d'avrigl 1949, en vigur dapi il 1. da schaner 1950 (CULF 1949 I 791 801; Fegl uffizial federal 1947 III 869). Vesair las disposiziuns finalas tar quest chapitel (segund chapitel dal titel XXXIV) a la fin dal DO 
 
 ### d’obligaziuns d’emprest
 
@@ -15774,8 +15788,8 @@ Ils titels da martganzia che vegnan emess d’in possessur d’in magasin u d’
 
 <sup>4</sup> Sch’il debitur ha u aveva mo in domicil en Svizra, è il derschader da quel lieu obligantamain cumpetent.[^art_1165-2]
 
-[^art_1165-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
-[^art_1165-2]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_1165-1]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
+[^art_1165-2]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 
 ###### 2. Prorogaziun
 
@@ -15830,7 +15844,8 @@ Il Cussegl federal relascha las prescripziuns davart la convocaziun da la raduna
 <sup>1</sup> Ina maioritad d’almain dus terzs dal chapital ch’è en circulaziun è necessaria per concluder valaivlamain, sch’i sa tracta da las suandantas mesiras:
 
 - 1. prorogaziun dals tschains per la durada da maximalmain 5 onns, cun la pussaivladad da prolungar la prorogaziun duas giadas per mintgamai maximalmain 5 onns;
-- 2. renunzia a maximalmain tschintg tschains annuals entaifer ina perioda da 7 onns; 3. reducziun dal tschains fin a la mesadad da la tariffa ch’è fixada en las cundiziuns d’emprest u midada d’in tschains fix en in tschains che dependa dal resultat da la fatschenta, tuts dus per maximalmain 10 onns, cun la pussaivladad da la prolungar per maximalmain 5 onns;
+- 2. renunzia a maximalmain tschintg tschains annuals entaifer ina perioda da 7 onns;
+- 3. reducziun dal tschains fin a la mesadad da la tariffa ch’è fixada en las cundiziuns d’emprest u midada d’in tschains fix en in tschains che dependa dal resultat da la fatschenta, tuts dus per maximalmain 10 onns, cun la pussaivladad da la prolungar per maximalmain 5 onns;
 - 4. prolungaziun dal termin d’amortisaziun per maximalmain 10 onns reducind l’annuitad u augmentond il dumber da las quotas da rembursament u suspendend temporarmain las prestaziuns, cun la pussaivladad da la prolungar per maximalmain 5 onns;
 - 5. prorogaziun per maximalmain 10 onns d’in emprest che sto vegnir pajà ussa u che sto vegnir pajà entaifer 5 onns u d’imports parzials d’in tal emprest, cun la pussaivladad da la prolungar per maximalmain 5 onns;
 - 6. autorisaziun da rembursar il chapital avant il termin fixà;
@@ -15882,7 +15897,7 @@ Il Cussegl federal relascha las prescripziuns davart la convocaziun da la raduna
 
 Ina proposta da prender las mesiras ch’èn numnadas en l’artitgel 1170 dastga vegnir fatga dal debitur e dastga vegnir prendida en consideraziun da la radunanza dals crediturs mo sin basa d’in status ch’è vegnì fatg per il di da la radunanza dals crediturs u sin basa d’ina bilantscha ch’è vegnida fatga confurm a l’urden e ch’è datada enavos per betg pli ditg che 6 mais e ch’è eventualmain vegnida confermada sco correcta dal post da revisiun.
 
-[^art_1175-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^art_1175-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ###### 3. Approvaziun
 
@@ -15995,17 +16010,19 @@ Conclus en il senn dals artitgels 1180 e 1181 che violeschan la lescha u las cun
 
 I. Il titel final dal Cudesch civil svizzer[^disposiziuns_transitoricas_da_la_lescha_-1] vegn midà sco suonda:
 
-...[^disposiziuns_transitoricas_da_la_lescha_-2] II. Questa lescha entra en vigur il 1. da schaner 1912.
+…[^disposiziuns_transitoricas_da_la_lescha_-2]
+
+II. Questa lescha entra en vigur il 1. da schaner 1912.
 
 Il Cussegl federal è incumbensà da publitgar questa lescha sin basa da las disposiziuns da la Lescha federala dals 17 da zercladur 1874[^disposiziuns_transitoricas_da_la_lescha_-3] concernent la votaziun dal pievel davart leschas federalas e davart conclus federals.
 
 [^disposiziuns_transitoricas_da_la_lescha_-1]: CS 210
-[^disposiziuns_transitoricas_da_la_lescha_-2]: Las modificaziuns pon vegnir consultadas en la CULF 27 317
+[^disposiziuns_transitoricas_da_la_lescha_-2]: Las modificaziuns pon vegnir consultadas en la CULF 27 317.
 [^disposiziuns_transitoricas_da_la_lescha_-3]: [CRLF 1 173; CULF 1962 789 art. 11 al. 3, 1978 712 art. 89 lit. b]
 
 ### Disposiziuns finalas da la midada dals 23 da mars 1962[^disposiziuns_finalas_da_la_midada_dals_2-1]
 
-[^disposiziuns_finalas_da_la_midada_dals_2-1]: Integrà tras la cifra II da la LF dals 23 da mars 1962, en vigur dapi il 1. da schaner 1963 (CULF 1962 1047 1056; Fegl uffizial federal 1960 I 523) 
+[^disposiziuns_finalas_da_la_midada_dals_2-1]: Integrà tras la cifra II da la LF dals 23 da mars 1962, en vigur dapi il 1. da schaner 1963 (CULF 1962 1047 1056; Fegl uffizial federal 1960 I 523). 
 
 #### A. Privilegi da concurs
 
@@ -16013,7 +16030,7 @@ Il Cussegl federal è incumbensà da publitgar questa lescha sin basa da las dis
 
 …[^art_1-1]
 
-[^art_1-1]: Las modificaziuns pon vegnir consultadas en la CULF 1962 1047
+[^art_1-1]: Las modificaziuns pon vegnir consultadas en la CULF 1962 1047.
 
 #### B. Concurrenza illoiala
 
@@ -16021,7 +16038,7 @@ Il Cussegl federal è incumbensà da publitgar questa lescha sin basa da las dis
 
 …[^art_2-1]
 
-[^art_2-1]: Las modificaziuns pon vegnir consultadas en la CULF 1962 1047
+[^art_2-1]: Las modificaziuns pon vegnir consultadas en la CULF 1962 1047.
 
 #### C. Dretg transitoric
 
@@ -16031,15 +16048,17 @@ Il Cussegl federal è incumbensà da publitgar questa lescha sin basa da las dis
 
 <sup>2</sup> Per contracts cun pajaments en ratas anticipadas ch’èn vegnids fatgs avant che questa lescha è entrada en vigur vegn applitgà mo l’artitgel 226k. Tals contracts ston dentant vegnir adattads entaifer 1 onn a las disposiziuns da l’artitgel 227b, cas cuntrari perdan els lur vigur ed i sto vegnir pajà ora al cumprader ses entir dabun, inclusiv tut ils tschains e tut las bunificaziuns.
 
-[^art_3-1]: Quests artitgels èn ussa abolids
+[^art_3-1]: Quests artitgels èn ussa abolids.
+
+#### D. Entrada en vigur
 
 ##### Art. 4
 
 Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
-### Disposiziuns transitoricas da la midada dals 16 da december 2005[^disposiziuns_transitoricas_da_la_midada-1] 
+### Disposiziuns transitoricas da la midada dals 16 da december 2005[^disposiziuns_transitoricas_da_la_midada_-1] 
 
-[^disposiziuns_transitoricas_da_la_midada-1]: Integrà tras la cifra III da la LF dals 16 da december 2005 (dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148, 2004 3969) 
+[^disposiziuns_transitoricas_da_la_midada_-1]: Integrà tras la cifra III da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### A. Regla generala
 
@@ -16121,7 +16140,7 @@ Sch’ina societad cun responsabladad limitada ha integrà – e quai mo cun rep
 
 Sch’il chapital d’aczias u sch’il chapital da basa è vegnì reducì a nulla ed alura puspè augmentà per intents da sanaziun, e quai avant l’entrada en vigur da questa lescha, van ils dretgs da commembranza dals acziunaris u dals associads anteriurs a perder tras l’entrada en vigur.
 
-#### L. Exclusivitad da firmas inscrittas
+#### L. Exclusivitad da firmas
 
 ##### Art. 11
 
@@ -16129,15 +16148,15 @@ L’exclusivitad da firmas ch’èn vegnidas inscrittas en il register da commer
 
 [^art_11-1]: CULF 53 185
 
-### Disposiziun transitorica da la midada dals 17 da zercladur 2011[^disposiziun_transitorica_da_la_midada-1] 
+### Disposiziun transitorica da la midada dals 17 da zercladur 2011[^disposiziun_transitorica_da_la_midada_da-1] 
 
 La disposiziun da questa midada vala a partir da l’emprim onn da gestiun che cumenza cun l’entrada en vigur da questa midada u suenter.
 
-[^disposiziun_transitorica_da_la_midada-1]: CULF 2011 5863; Fegl uffizial federal 2008 1589
+[^disposiziun_transitorica_da_la_midada_da-1]: CULF 2011 5863; Fegl uffizial federal 2008 1589.
 
-### Disposiziuns transitoricas da la midada dals 23 da december 2011[^disposiziuns_transitoricas_da_la_midada-2] 
+### Disposiziuns transitoricas da la midada dals 23 da december 2011[^disposiziuns_transitoricas_da_la_midada-1] 
 
-[^disposiziuns_transitoricas_da_la_midada-2]: CULF 2012 6679; Fegl uffizial federal 2008 1589
+[^disposiziuns_transitoricas_da_la_midada-1]: CULF 2012 6679; Fegl uffizial federal 2008 1589.
 
 #### A. Regla generala
 
@@ -16161,9 +16180,9 @@ La disposiziun da questa midada vala a partir da l’emprim onn da gestiun che c
 
 <sup>4</sup> Tar l’emprima applicaziun da las prescripziuns davart il rendaquint poi vegnir desistì da numnar las cifras dals onns precedents. Tar la segunda applicaziun ston vegnir inditgadas mo las cifras da l’onn precedent. Sch’i vegnan numnadas las cifras dals onns da gestiun precedents, poi vegnir renunzià a la cuntinuitad da la preschentaziun ed a la structura. En l’agiunta stoi vegnir rendì attent quest fatg.
 
-### Disposiziuns transitoricas da la midada dals 12 da december 2014[^disposiziuns_transitoricas_da_la_midada-3] 
+### Disposiziuns transitoricas da la midada dals 12 da december 2014[^disposiziuns_transitoricas_da_la_midada_-2] 
 
-[^disposiziuns_transitoricas_da_la_midada-3]: CULF 2015 1389; Fegl uffizial federal 2014 605
+[^disposiziuns_transitoricas_da_la_midada_-2]: CULF 2015 1389; Fegl uffizial federal 2014 605.
 
 #### A. Regla generala
 
@@ -16193,7 +16212,7 @@ La disposiziun da questa midada vala a partir da l’emprim onn da gestiun che c
 
 ### Disposiziuns finalas da l’otgavel titel e da l’otgavel titel<sup>bis</sup>[^disposiziuns_finalas_da_l_otgavel_titel_-1]
 
-[^disposiziuns_finalas_da_l_otgavel_titel_-1]: Integrà tras la cifra II da la LF dals 15 da december 1989, en vigur dapi il 1. da fanadur 1990 (CULF 1990 802 834; Fegl uffizial federal 1985 I 1389) 
+[^disposiziuns_finalas_da_l_otgavel_titel_-1]: Integrà tras la cifra II da la LF dals 15 da december 1989, en vigur dapi il 1. da fanadur 1990 (CULF 1990 802 834; Fegl uffizial federal 1985 I 1389). 
 
 #### Art. 1
 
@@ -16205,7 +16224,7 @@ Il Conclus federal dals 30 da zercladur 1972[^art_1-4] davart mesiras cunter l�
 
 …[^art_2-2]
 
-[^art_2-2]: Las modificaziuns pon vegnir consultadas en la CULF 1990 802
+[^art_2-2]: Las modificaziuns pon vegnir consultadas en la CULF 1990 802.
 
 #### Art. 5
 
@@ -16221,7 +16240,7 @@ Il Conclus federal dals 30 da zercladur 1972[^art_1-4] davart mesiras cunter l�
 
 ### Disposiziuns finalas e transitoricas dal dieschavel titel[^disposiziuns_finalas_e_transitoricas_dal-1]
 
-[^disposiziuns_finalas_e_transitoricas_dal-1]: Integrà tras la cifra II da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (CULF 1971 1465 1507; Fegl uffizial federal 1967 II 241) 
+[^disposiziuns_finalas_e_transitoricas_dal-1]: Integrà tras la cifra II da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (CULF 1971 1465 1507; Fegl uffizial federal 1967 II 241). 
 
 #### Midada dal DO
 
@@ -16229,15 +16248,9 @@ Il Conclus federal dals 30 da zercladur 1972[^art_1-4] davart mesiras cunter l�
 
 …[^art_1-5]
 
-[^art_1-5]: Las modificaziuns pon vegnir consultadas en la CULF 1971 1465
-
-#### Midada dal CCS
+[^art_1-5]: Las modificaziuns pon vegnir consultadas en la CULF 1971 1465.
 
 ##### Art. 2
-
-…[^art_2-3]
-
-[^art_2-3]: Las modificaziuns pon vegnir consultadas en la CULF 1971 1465
 
 #### Midada da la Lescha davart il contract d’assicuranza
 
@@ -16245,7 +16258,7 @@ Il Conclus federal dals 30 da zercladur 1972[^art_1-4] davart mesiras cunter l�
 
 …[^art_3-3]
 
-[^art_3-3]: Las modificaziuns pon vegnir consultadas en la CULF 1971 1465
+[^art_3-3]: Las modificaziuns pon vegnir consultadas en la CULF 1971 1465.
 
 #### Midada da la Lescha davart l’agricultura
 
@@ -16253,7 +16266,7 @@ Il Conclus federal dals 30 da zercladur 1972[^art_1-4] davart mesiras cunter l�
 
 …[^art_4-1]
 
-[^art_4-1]: Las modificaziuns pon vegnir consultadas en la CULF 1971 1465
+[^art_4-1]: Las modificaziuns pon vegnir consultadas en la CULF 1971 1465.
 
 #### Midada da la Lescha da lavur
 
@@ -16261,7 +16274,7 @@ Il Conclus federal dals 30 da zercladur 1972[^art_1-4] davart mesiras cunter l�
 
 …[^art_5-1]
 
-[^art_5-1]: Las modificaziuns pon vegnir consultadas en la CULF 1971 1465
+[^art_5-1]: Las modificaziuns pon vegnir consultadas en la CULF 1971 1465.
 
 #### Aboliziun da prescripziuns federalas
 
@@ -16270,40 +16283,29 @@ Il Conclus federal dals 30 da zercladur 1972[^art_1-4] davart mesiras cunter l�
 Cun l’entrada en vigur da questa lescha vegnan abolids:
 
 - 1. ils artitgels 159 e 463 dal Dretg d’obligaziuns;
-
-<sup>2.</sup> l’artitgel 130 da la Lescha federala dals 13 da zercladur 1911[^art_6-1] davart l’assicuranza da malsauns e davart l’assicuranza cunter accidents;
-
-<sup>3.</sup> ils artitgels 20 fin 26, 28, 29 e 69 alineas 2 e 5 da la Lescha federala dals 18 da zercladur 1914[^art_6-2] davart la lavur en las fabricas;
-
-<sup>4.</sup> ils artitgels 4, 8 alineas 1, 2 e 5, 9 e 19 da la Lescha federala dals 12 da december 1940[^art_6-3] davart la lavur a chasa;
-
-<sup>5.</sup> la Lescha federala dals 13 da zercladur 1941[^art_6-4] davart la relaziun d’engaschament da viagiaturs da commerzi;
-
-<sup>6.</sup> la Lescha federala dal 1. d’avrigl 1949[^art_6-5] davart la limitaziun da la desditga da relaziuns d’engaschament en cas da servetsch militar;
-
-<sup>7.</sup> ils artitgels 96 e 97 da la Lescha federala dals 3 d’october 1951[^art_6-6] davart l’agricultura;
-
-<sup>8.</sup> l’artitgel 32 da la Lescha federala dals 25 da settember 1952[^art_6-7] davart l’indemnisaziun da la perdita da gudogn a persunas ch’èn obligadas da far servetsch militar (urden da cumpensaziun dal gudogn);
-
-<sup>9.</sup> l’artitgel 19 da la Lescha federala dals 28 da settember 1956[^art_6-8] davart la decleranza impegnativa da contracts collectivs da lavur;
-
-<sup>10.</sup> l’artitgel 49 da la Lescha federala davart la protecziun civila[^art_6-9];
-
-- 11. ils artitgels 20 alinea 2 e 59 da la Lescha federala dals 20 da settember 1963[^art_6-10] davart la furmaziun professiunala;
-- 12. ils artitgels 64[^art_6-11] e 72 alinea 2 litera a da la Lescha federala dals 13 da mars 1964[^art_6-12] davart la lavur en l’industria, en il mastergn ed en il commerzi.
+- 2. l’artitgel 130 da la Lescha federala dals 13 da zercladur 1911[^art_6-1] davart l’assicuranza da malsauns e davart l’assicuranza cunter accidents;
+- 3. ils artitgels 20 fin 26, 28, 29 e 69 alineas 2 e 5 da la Lescha federala dals 18 da zercladur 1914[^art_6-2] davart la lavur en las fabricas;
+- 4. ils artitgels 4, 8 alineas 1, 2 e 5, 9 e 19 da la Lescha federala dals 12 da december 1940[^art_6-3] davart la lavur a chasa;
+- 5. la Lescha federala dals 13 da zercladur 1941[^art_6-4] davart la relaziun d’engaschament da viagiaturs da commerzi;
+- 6. la Lescha federala dal 1. d’avrigl 1949[^art_6-5] davart la limitaziun da la desditga da relaziuns d’engaschament en cas da servetsch militar;
+- 7. ils artitgels 96 e 97 da la Lescha federala dals 3 d’october 1951<sup>642</sup> davart l’agricultura;
+- 8. l’artitgel 32 da la Lescha federala dals 25 da settember 1952[^art_6-6] davart l’indemnisaziun da la perdita da gudogn a persunas ch’èn obligadas da far servetsch militar (urden da cumpensaziun dal gudogn);
+- 9. l’artitgel 19 da la Lescha federala dals 28 da settember 1956[^art_6-7] davart la decleranza impegnativa da contracts collectivs da lavur;
+- 10. l’artitgel 49 da la Lescha federala davart la protecziun civila[^art_6-8];
+- 11. ils artitgels 20 alinea 2 e 59 da la Lescha federala dals 20 da settember 1963[^art_6-9] davart la furmaziun professiunala;
+- 12. ils artitgels 64[^art_6-10] e 72 alinea 2 litera a da la Lescha federala dals 13 da mars 1964[^art_6-11] davart la lavur en l’industria, en il mastergn ed en il commerzi.
 
 [^art_6-1]: [CRLF 8 281; CULF 1959 858, 1964 965 cifras I–III, 1968 64, 1977 2249 cifra I 611,
 [^art_6-2]: CS 821.41
 [^art_6-3]: [CRLF 8 229; CULF 1951 1231 art. 14 al. 2, 1966 57 art. 68. CULF 1983 108 art. 21 cifra 3] 
 [^art_6-4]: [CRLF 2 776; CULF 1966 57 art. 69]
 [^art_6-5]: [CULF 1949 II 1293]
-[^art_6-6]: [CULF 1953 1073, 1954 1364 art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 cifra I 921 942 931, 
-[^art_6-7]: CS 834.1. Ussa: LF davart l'urden da cumpensaziun dal gudogn per persunas che prestan servetsch ed en cas d'ina maternitad (Lescha davart l'urden da cumpensaziun dal gudogn, LCG) 
-[^art_6-8]: CS 221.215.311
-[^art_6-9]: [CULF 1962 1089, 1964 487 art. 22 al. 2 lit. b, 1968 1025 art. 35, 1969 310 cifra III,
-[^art_6-10]: [CULF 1965 321 428, 1968 86, 1972 1681, 1975 1078 cifra III, 1977 2249 cifra I 331. CULF 1979 1687 art. 75] 
-[^art_6-11]: Quest artitgel è ussa abolì
-[^art_6-12]: CS 822.11
+[^art_6-6]: CS 834.1. Ussa: LF davart l'urden da cumpensaziun dal gudogn per persunas che prestan servetsch ed en cas d'ina maternitad (Lescha davart l'urden da cumpensaziun dal gudogn, LCG). 
+[^art_6-7]: CS 221.215.311
+[^art_6-8]: [CULF 1962 1089, 1964 487 art. 22 al. 2 lit. b, 1968 1025 art. 35, 1969 310 cifra III,
+[^art_6-9]: [CULF 1965 321 428, 1968 86, 1972 1681, 1975 1078 cifra III, 1977 2249 cifra I 331. CULF 1979 1687 art. 75] 
+[^art_6-10]: Quest artitgel è ussa abolì
+[^art_6-11]: CS 822.11
 
 #### Adattaziun da relaziuns giuridicas ch’èn naschidas sut il dretg vegl
 
@@ -16314,7 +16316,7 @@ Cun l’entrada en vigur da questa lescha vegnan abolids:
 <sup>2</sup> Las instituziuns da prevenziun per il persunal ch’existan il mument che questa lescha entra en vigur[^art_7-1] han d’adattar fin il pli tard il 1. da schaner 1977 lur statuts u lur reglaments als artitgels 331a, 331b e 331c, resguardond las prescripziuns formalas che valan per la midada; a partir dal 1. da schaner 1977 èn questas disposiziuns applitgablas per tut las instituziuns da prevenziun per il persunal[^art_7-2].
 
 [^art_7-1]: Il 1. da schaner 1972
-[^art_7-2]: Versiun tenor la cifra I da la LF dals 25 da zercladur 1976, en vigur dapi il 1. da schaner 1977 (CULF 1976 1972 1974; Fegl uffizial federal 1976 I 1269) 
+[^art_7-2]: Versiun tenor la cifra I da la LF dals 25 da zercladur 1976, en vigur dapi il 1. da schaner 1977 (CULF 1976 1972 1974; Fegl uffizial federal 1976 I 1269). 
 
 #### Entrada en vigur da la lescha
 
@@ -16324,7 +16326,7 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 ### Disposiziuns finalas dal quart chapitel dal tredeschavel titel[^disposiziuns_finalas_dal_quart_chapitel_-1] 
 
-[^disposiziuns_finalas_dal_quart_chapitel_-1]: Integrà tras la cifra II da la LF dals 4 da favrer 1949, en vigur dapi il 1. da schaner 1950 (CULF 1949 I 802 808; Fegl uffizial federal 1947 III 661) 
+[^disposiziuns_finalas_dal_quart_chapitel_-1]: Integrà tras la cifra II da la LF dals 4 da favrer 1949, en vigur dapi il 1. da schaner 1950 (CULF 1949 I 802 808; Fegl uffizial federal 1947 III 661). 
 
 #### A. Dretg transitoric
 
@@ -16340,11 +16342,9 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 ##### Art. 2
 
-…[^art_2-4]
+…[^art_2-3]
 
-[^art_2-4]: Las modificaziuns pon vegnir consultadas en la CULF 1949 I 802
-
-#### C. Entrada en vigur
+[^art_2-3]: Las modificaziuns pon vegnir consultadas en la CULF 1949 I 802.
 
 ##### Art. 3
 
@@ -16367,9 +16367,9 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 <sup>4</sup> Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
-[^disposiziuns_transitoricas_dal_ventgavel-1]: Integrà tras la cifra II da la LF dals 10 da december 1941, en vigur dapi il 1. da fanadur 1942 (CULF 58 279 290 644; Fegl uffizial federal 1939 II 841) 
+[^disposiziuns_transitoricas_dal_ventgavel-1]: Integrà tras la cifra II da la LF dals 10 da december 1941, en vigur dapi il 1. da fanadur 1942 (CULF 58 279 290 644; Fegl uffizial federal 1939 II 841). 
 [^disposiziuns_transitoricas_dal_ventgavel-2]: CS 631.0
-[^disposiziuns_transitoricas_dal_ventgavel-3]: Versiun tenor la cifra 2 da l'agiunta tar la Lescha da dazi dals 18 da mars 2005, en vigur dapi il 1. da matg 2007 (CULF 2007 1411; Fegl uffizial federal 2004 567) 
+[^disposiziuns_transitoricas_dal_ventgavel-3]: Versiun tenor la cifra 2 da l'agiunta tar la Lescha da dazi dals 18 da mars 2005, en vigur dapi il 1. da matg 2007 (CULF 2007 1411; Fegl uffizial federal 2004 567). 
 
 ### Disposiziuns finalas e transitoricas dal ventgaquatteravel fin al trentatraisavel titel[^disposiziuns_finalas_e_transitoricas_dal-2] 
 
@@ -16403,12 +16403,12 @@ Las prescripziuns dal titel final dal Cudesch civil svizzer[^art_1-6] vegnan er 
 
 Sche societads anonimas, sche societads acziunaras commanditaras e sche associaziuns han – avant l’entrada en vigur da questa lescha – destinà en moda evidenta parts da lur facultad per fundar e per sustegnair instituziuns da prevenziun, han ellas d’adattar quests fonds entaifer 5 onns a las disposiziuns dals artitgels 673[^art_3-4] ed 862[^art_3-5].
 
-[^art_3-4]: Quest artitgel ha ussa ina nova versiun
-[^art_3-5]: Quest artitgel ha ussa ina nova versiun
+[^art_3-4]: Quest artitgel ha ussa ina nova versiun.
+[^art_3-5]: Quest artitgel ha ussa ina nova versiun.
 
 ###### Art. 4[^art_4-2]
 
-[^art_4-2]: Abolì tras la cifra 2 da l'agiunta tar la Lescha dals 3 d'october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337) 
+[^art_4-2]: Abolì tras la cifra 2 da l'agiunta tar la Lescha dals 3 d’october 2003 davart la fusiun, en vigur dapi il 1. da fanadur 2004 (CULF 2004 2617; Fegl uffizial federal 2000 4337). 
 
 #### C. Prescripziuns concernent la bilantscha
 
@@ -16420,11 +16420,11 @@ Sche societads anonimas, sche societads acziunaras commanditaras e sche associaz
 
 <sup>2</sup> Sch’in tal conclus dal Cussegl federal è vegnì applitgà per far la bilantscha, sto quai vegnir remartgà en la bilantscha.
 
-##### II. ...
+##### II. …
 
-###### Art. 6[^art_6-13]
+###### Art. 6[^art_6-12]
 
-[^art_6-13]: Senza impurtanza
+[^art_6-12]: Senza impurtanza.
 
 #### D. Relaziuns da responsabladad dals associads
 
@@ -16488,11 +16488,9 @@ Las disposiziuns da l’Ordinaziun dals 20 da favrer 1918[^art_13-2] davart la c
 [^art_13-2]: [CULF 34 231, 35 297, 36 623 893]
 [^art_13-3]: [CULF 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
 
-#### H. ...
-
 ##### Art. 14[^art_14-3]
 
-[^art_14-3]: Abolì tras la cifra I litera c da l'agiunta tar la LF dals 18 da december 1987 davart il dretg internaziunal privat (CULF 1998 1776; Fegl uffizial federal 1983 I 263) 
+[^art_14-3]: Abolì per il 1. da schaner 1989 tras la cifra I litera c da l'agiunta tar la LF dals 18 da december 1987 davart il dretg internaziunal privat (CULF 1988 1776; Fegl uffizial federal 1983 I 263). 
 
 #### J. Midada da la Lescha federala davart scussiun e concurs
 
@@ -16500,7 +16498,7 @@ Las disposiziuns da l’Ordinaziun dals 20 da favrer 1918[^art_13-2] davart la c
 
 …[^art_15-1]
 
-[^art_15-1]: Las modificaziuns pon vegnir consultadas en la CULF 53 185
+[^art_15-1]: Las modificaziuns pon vegnir consultadas en la CULF 53 185.
 
 #### K. Relaziun tar la Lescha da bancas
 
@@ -16518,7 +16516,7 @@ Las prescripziuns da la Lescha federala dals 8 da november 1934[^art_16-1] davar
 
 …[^art_17-1]
 
-[^art_17-1]: Las modificaziuns pon vegnir consultadas en la CULF 53 185
+[^art_17-1]: Las modificaziuns pon vegnir consultadas en la CULF 53 185.
 
 #### L. Aboliziun dal dretg civil federal
 
@@ -16538,11 +16536,11 @@ Cun l’entrada en vigur da questa lescha vegnan abolidas las disposiziuns dal d
 
 <sup>3</sup> Il Cussegl federal vegn incumbensà cun l’execuziun da questa lescha.
 
-[^art_19-1]: Questa part è vegnida messa en vigur en la versiun da la LF dal 1. d'avrigl 1949. Pertutgant il text da la versiun oriunda vesair CULF 53 185 
+[^art_19-1]: Questa part è vegnida messa en vigur en la versiun da la LF dal 1. d'avrigl 1949. Pertutgant il text da la versiun oriunda vesair CULF 53 185. 
 
 ### Disposiziuns finalas dal ventgasisavel titel[^disposiziuns_finalas_dal_ventgasisavel_t-1]
 
-[^disposiziuns_finalas_dal_ventgasisavel_t-1]: Integrà tras la cifra III da la LF dals 4 d'october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745) 
+[^disposiziuns_finalas_dal_ventgasisavel_t-1]: Integrà tras la cifra III da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### A. Titel final dal Cudesch civil svizzer
 
@@ -16588,7 +16586,7 @@ En cumplettaziun da l’artitgel 685d alinea 1 po la societad – sin basa da di
 
 Societads che han – applitgond l’artitgel 10 da las disposiziuns finalas e transitoricas da la Lescha federala dals 18 da december 1936 davart la revisiun dals titels 24–33 dal Dretg d’obligaziuns[^art_5-2] – mantegnì aczias cun dretg da votar che han ina valur nominala sut 10 francs, sco er societads, tar las qualas la valur nominala da las aczias pli grondas importa dapli che diesch giadas la valur nominala da las aczias pli pitschnas, na ston betg adattar lur statuts a l’artitgel 693 alinea 2 segunda frasa. Ellas na dastgan dentant emetter naginas aczias novas pli, da las qualas la valur nominala importa dapli che diesch giadas la valur nominala da las aczias pli pitschnas u main che 10 pertschient da la valur nominala da las aczias pli grondas.
 
-[^art_5-2]: Vesair l'annotaziun numnada survart
+[^art_5-2]: Vesair l'annotaziun numnada survart.
 
 ###### 4. Maioritads qualifitgadas
 
@@ -16596,13 +16594,7 @@ Societads che han – applitgond l’artitgel 10 da las disposiziuns finalas e t
 
 Sch’ina societad ha integrà – e quai mo cun repeter disposiziuns dal dretg vertent – prescripziuns en ils statuts che prevesan maioritads qualifitgadas per tscherts conclus, po la radunanza dals associads concluder entaifer 1 onn dapi l’entrada en vigur da questa lescha cun la maioritad absoluta da tut las vuschs d’aczias represchentadas che questas disposiziuns vegnian adattadas al nov dretg.
 
-#### C. Midada da leschas federalas
-
-##### Art. 7
-
-…[^art_7-4]
-
-[^art_7-4]: Las modificaziuns pon vegnir consultadas en la CULF 1992 733
+###### Art. 7
 
 #### D. Referendum
 
@@ -16618,26 +16610,27 @@ Il Cussegl federal fixescha l’entrada en vigur.
 
 ### Disposiziuns finalas dal segund chapitel dal trentaquatteravel titel[^disposiziuns_finalas_dal_segund_chapitel-1] 
 
-- 1. ...[^disposiziuns_finalas_dal_segund_chapitel-2]
-- 2. ...[^disposiziuns_finalas_dal_segund_chapitel-3]
+- 1. …[^disposiziuns_finalas_dal_segund_chapitel-2]
+- 2. …[^disposiziuns_finalas_dal_segund_chapitel-3]
 - 3. Ils conclus da la cuminanza ch’èn vegnids prendids sin basa dal dretg vertent restan valaivels sut il dretg nov.
 
 Per conclus che vegnan prendids suenter l’entrada en vigur da questa lescha èn decisivas las prescripziuns dal dretg nov.
 
 Sch’in debitur ha dentant survegnì gia sin basa dal dretg vertent e tras conclus da la cuminanza dals debiturs facilitaziuns ch’èn egualas u che correspundan a quellas ch’èn previsas en l’artitgel 1170, ston ellas vegnir resguardadas adequatamain tar l’applicaziun da questa prescripziun.
 
-Dal rest èn applitgablas las disposiziuns finalas e transitoricas da la Lescha federala dals 18 da december 1936 davart la revisiun dal ventgaquatteravel fin al trentatraisavel titel dal Dretg d’obligaziuns. 4. Cun l’entrada en vigur da questa lescha vegnan abolidas las disposiziuns che cuntrafan a questa lescha, en spezial l’Ordinaziun dal Cussegl federal dals 20 da favrer 1918[^disposiziuns_finalas_dal_segund_chapitel-4]davart la cuminanza da crediturs en cas d’obligaziuns d’emprest.
+Dal rest èn applitgablas las disposiziuns finalas e transitoricas da la Lescha federala dals 18 da december 1936 davart la revisiun dal ventgaquatteravel fin al trentatraisavel titel dal Dretg d’obligaziuns.
 
-5\. Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
+- 4. Cun l’entrada en vigur da questa lescha vegnan abolidas las disposiziuns che cuntrafan a questa lescha, en spezial l’Ordinaziun dal Cussegl federal dals 20 da favrer 1918[^disposiziuns_finalas_dal_segund_chapitel-4]davart la cuminanza da crediturs en cas d’obligaziuns d’emprest.
+- 5. Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
-[^disposiziuns_finalas_dal_segund_chapitel-1]: Integrà tras la cifra II da la LF dal 1. d'avrigl 1949, en vigur dapi il 1. da schaner 1950 (CULF 1949 I 791 801; Fegl uffizial federal 1947 III 869) 
-[^disposiziuns_finalas_dal_segund_chapitel-2]: Las modificaziuns pon vegnir consultadas en la CULF 1949 I 791
-[^disposiziuns_finalas_dal_segund_chapitel-3]: Las modificaziuns pon vegnir consultadas en la CULF 1949 I 791
+[^disposiziuns_finalas_dal_segund_chapitel-1]: Integrà tras la cifra II da la LF dal 1. d'avrigl 1949, en vigur dapi il 1. da schaner 1950 (CULF 1949 I 791 801; Fegl uffizial federal 1947 III 869). 
+[^disposiziuns_finalas_dal_segund_chapitel-2]: Las modificaziuns pon vegnir consultadas en la CULF 1949 I 791.
+[^disposiziuns_finalas_dal_segund_chapitel-3]: Las modificaziuns pon vegnir consultadas en la CULF 1949 I 791.
 [^disposiziuns_finalas_dal_segund_chapitel-4]: [CULF 34 231, 35 297, 36 623 893]
 
 ### Cuntegn
 
-### Il Dretg d’obligaziuns Emprima partiziun: Disposiziuns generalas Emprim titel: L’origin da las obligaziuns 
+### Emprima partiziun: Disposiziuns generalas Emprim titel: L’origin da las obligaziuns 
 
 ### Emprim chapitel: Obligaziuns che resultan tras contract A. Conclusiun dal contract 
 
@@ -16679,15 +16672,16 @@ II. Furma scritta
 
 I. Determinaziun dal cuntegn Art. 19
 
-II. Nunvalaivladad Art. 20 III. Usura Art. 21
+II. Nunvalaivladad Art. 20
+
+III. Usura Art. 21
 
 IV. Contract preliminar Art. 22
 
 ### F. Mancanzas dal contract
 
-I. Errur
+I. Errur 1. Effect Art. 23
 
-- 1. Effect Art. 23
 - 2. Cas d’errur Art. 24
 - 3. Errur che vegn fatga valair cunter la buna fai Art. 25
 - 4. Errur per negligientscha Art. 26
@@ -16730,7 +16724,9 @@ II. Princip Art. 40b
 
 III. Excepziuns Art. 40c
 
-IV. Obligaziun da l’offerent d’infurmar il client Art. 40d V. Revocaziun
+IV. Obligaziun da l’offerent d’infurmar il client Art. 40d
+
+V. Revocaziun
 
 - 1. Furma e termin Art. 40e
 - 2. Consequenzas Art. 40f
@@ -16753,7 +16749,7 @@ V. Cas spezials
 - a. Indemnisaziun en cas da mazzament Art. 45
 - b. Indemnisaziun en cas da blessura corporala Art. 46
 - c. Satisfacziun Art. 47
-- 2. ... Art. 48
+- 2. … Art. 48
 - 3. Violaziun da la persunalitad Art. 49
 
 VI. Responsabladad da pliras persunas
@@ -16777,9 +16773,7 @@ I. Obligaziun da prestar indemnisaziuns Art. 58
 
 II. Mesiras da segirezza Art. 59
 
-### F. Responsabladad per la clav da signatura Art. 59a G. Surannaziun Art. 60 H. Responsabladad da funcziunaris e d’emploiads publics Art. 61 
-
-### Terz chapitel: Obligaziuns che resultan tras enritgiment nungiustifitgà A. Premissas 
+### F. Responsabladad per la clav da signatura Art. 59a G. Surannaziun Art. 60 H. Responsabladad da funcziunaris e d’emploiads publics Art. 61 Terz chapitel: Obligaziuns che resultan tras enritgiment nungiustifitgà A. Premissas 
 
 I. En general Art. 62
 
@@ -16830,7 +16824,9 @@ VI. En cas da contracts bilaterals
 
 ### D. Pajament
 
-I. Valuta dal pajais Art. 84 II. Imputaziun
+I. Valuta dal pajais Art. 84
+
+II. Imputaziun
 
 - 1. En cas d’in pajament parzial Art. 85
 - 2. En cas da plirs debits
@@ -16880,7 +16876,8 @@ II. Effect
 - b. En cas da tschains, da rentas e da donaziuns Art. 105
 - 3. Ulteriur donn Art. 106
 - 4. Retratga ed indemnisaziun
-- a. Cun fixar in termin Art. 107 b. Senza fixar in termin Art. 108
+- a. Cun fixar in termin Art. 107
+- b. Senza fixar in termin Art. 108
 - c. Effect da la retratga Art. 109
 
 ### Terz chapitel: Effects da las obligaziuns vers terzas persunas A. Cuntentada d’ina terza persuna Art. 110 B. Contract sin donn e cust d’ina terza persuna Art. 111 C. Contract a favur d’ina terza persuna 
@@ -16922,7 +16919,9 @@ I. Termins
 - 4. Cumenzament da la surannaziun
 - a. En general Art. 130
 - b. En cas da prestaziuns periodicas Art. 131
-- 5. Calculaziun dals termins Art. 132 II. Effect per ils dretgs accessorics Art. 133
+- 5. Calculaziun dals termins Art. 132
+
+II. Effect per ils dretgs accessorics Art. 133
 
 III. Impediment e suspensiun da la surannaziun Art. 134
 
@@ -16932,9 +16931,7 @@ IV. Interrupziun da la surannaziun
 - 2. Effect d’interrupziun tranter cunobligads Art. 136
 - 3. Cumenzament d’in nov termin
 - a. En cas da renconuschientscha e da sentenzia Art. 137
-- b. En cas d’acts dal creditur Art. 138
-
-V. ... Art. 139
+- b. En cas d’acts dal creditur Art. 138 V. … Art. 139
 
 VI. Surannaziun en cas da dretg da pegn movibel Art. 140
 
@@ -16977,13 +16974,12 @@ II. Impediment cunter la buna fai Art. 156
 
 III. Cundiziuns scumandadas Art. 157
 
-### Terz chapitel: Cauziun e chaparra penala. Deducziuns dal salari. Chasti convenziunal A. Cauziun e chaparra penala Art. 158 B. ... Art. 159 C. Chasti convenziunal 
+### Terz chapitel: Cauziun e chaparra penala. Deducziuns dal salari. Chasti convenziunal A. Cauziun e chaparra penala Art. 158 B. … Art. 159 C. Chasti convenziunal 
 
 I. Dretg dal creditur
 
 - 1. Relaziun tranter il chasti e l’adempliment dal contract Art. 160
-- 2. Relaziun tranter il chasti ed il donn Art. 161
-- 3. Scadenza da pajaments parzials Art. 162
+- 2. Relaziun tranter il chasti ed il donn Art. 161 3. Scadenza da pajaments parzials Art. 162
 
 II. Autezza, nunvalaivladad e reducziun dal chasti Art. 163
 
@@ -17019,7 +17015,10 @@ I. Debitur e surpigliader dal debit Art. 175
 II. Contract cun il creditur
 
 - 1. Offerta ed acceptaziun Art. 176
-- 2. Scadenza da l’offerta Art. 177 III. Effect da la midada dal debitur
+- 2. Scadenza da l’offerta Art. 177
+
+III. Effect da la midada dal debitur
+
 - 1. Dretgs accessorics Art. 178
 - 2. Objecziuns Art. 179
 
@@ -17027,7 +17026,7 @@ IV. Annullaziun dal contract davart la surpigliada dal debit Art. 180
 
 V. Surpigliada d’ina facultad u d’ina fatschenta Art. 181
 
-VI. ... Art. 182
+VI. … Art. 182
 
 VII. Partiziun d’ierta ed alienaziun da bains immobigliars Art. 183
 
@@ -17052,7 +17051,10 @@ II. Garanzia areguard la privaziun
 - 3. Dretgs dal cumprader
 - a. En cas d’ina privaziun totala Art. 195
 - b. En cas d’ina privaziun parziala Art. 196
-- c. En cas da bains culturals Art. 196a III. Garanzia pervia da mancanzas da la chaussa
+- c. En cas da bains culturals Art. 196a
+
+III. Garanzia pervia da mancanzas da la chaussa
+
 - 1. Object da la garanzia
 - a. En general Art. 197
 - b. Tar il commerzi da muvel Art. 198
@@ -17061,8 +17063,7 @@ II. Garanzia areguard la privaziun
 - 4. Reclamaziun da mancanzas
 - a. En general Art. 201
 - b. Tar il commerzi da muvel Art. 202
-- 5. Engion intenziunà Art. 203
-- 6. Procedura tar la vendita a distanza Art. 204
+- 5. Engion intenziunà Art. 203 6. Procedura tar la vendita a distanza Art. 204
 - 7. Cuntegn dal plant dal cumprader
 - a. Annullaziun da la vendita u reducziun dal pretsch Art. 205
 - b. Prestaziun d’ina indemnisaziun Art. 206
@@ -17091,9 +17092,7 @@ II. Effects dal cas da precumpra, cundiziuns Art. 216d
 
 III. Diever dal dretg, perdita Art. 216e
 
-### B. Cumpra cun cundiziuns e resalva da la proprietad Art. 217 C. Bains immobigliars agriculs Art. 218 D. Garanzia Art. 219 
-
-### E. Profit e privel Art. 220 F. Renviament a la cumpra da bains movibels Art. 221 Quart chapitel: Geners spezials da la cumpra A. Cumpra tenor muster Art. 222 B. Cumpra sin emprova u sin examinaziun 
+### B. Cumpra cun cundiziuns e resalva da la proprietad Art. 217 C. Bains immobigliars agriculs Art. 218 D. Garanzia Art. 219 E. Profit e privel Art. 220 F. Renviament a la cumpra da bains movibels Art. 221 Quart chapitel: Geners spezials da la cumpra A. Cumpra tenor muster Art. 222 B. Cumpra sin emprova u sin examinaziun 
 
 I. Noziun Art. 223
 
@@ -17101,11 +17100,7 @@ II. Examinaziun tar il vendider Art. 224
 
 III. Examinaziun tar il cumprader Art. 225
 
-### C. …
-
-Abolì Art. 226–227, 227a–227i, 228
-
-### D. Ingiant
+### C. … Art. 226–228 D. Ingiant 
 
 I. Conclusiun da la cumpra Art. 229
 
@@ -17146,7 +17141,9 @@ III. Effects da l’acceptaziun Art. 244
 
 I. En general Art. 245
 
-II. Execuziun da las cundiziuns Art. 246 III. Cunvegna concernent il return Art. 247
+II. Execuziun da las cundiziuns Art. 246
+
+III. Cunvegna concernent il return Art. 247
 
 ### E. Responsabladad dal donatur Art. 248 F. Annullaziun da la donaziun 
 
@@ -17200,9 +17197,7 @@ IV. Obligaziun d’annunzia Art. 257g
 
 V. Obligaziun da tolerar Art. 257h
 
-### F. Nunadempliment u adempliment manglus dal contract tar la surdada da la chaussa Art. 258 
-
-### G. Mancanzas durant la locaziun
+### F. Nunadempliment u adempliment manglus dal contract tar la surdada da la chaussa Art. 258 G. Mancanzas durant la locaziun 
 
 I. Obligaziuns dal locatari da far pitschnas lavurs da nettegiament e da reparatura Art. 259
 
@@ -17249,7 +17244,8 @@ II. Termins da desditga
 
 III. Desditga extraordinaria
 
-- 1. Per motivs impurtants Art. 266g 2. Concurs dal locatari Art. 266h
+- 1. Per motivs impurtants Art. 266g
+- 2. Concurs dal locatari Art. 266h
 - 3. Mort dal locatari Art. 266i
 - 4. Chaussas moviblas Art. 266k
 
@@ -17258,8 +17254,7 @@ IV. Furma da la desditga en cas da localitads d’abitar e da fatschenta
 - 1. En general Art. 266l
 - 2. Abitaziun da la famiglia
 - a. Desditga tras il locatari Art. 266m
-- b. Desditga tras il locatur Art. 266n
-- 3. Desditga nunvalaivla Art. 266o
+- b. Desditga tras il locatur Art. 266n 3. Desditga nunvalaivla Art. 266o
 
 ### P. Restituziun da la chaussa
 
@@ -17304,17 +17299,15 @@ II. Desditga tras il locatur Art. 271a
 
 I. Dretg dal locatari Art. 272
 
-II. Exclusiun da la prolungaziun Art. 272a
-
-III. Durada da la prolungaziun Art. 272b
+II. Exclusiun da la prolungaziun Art. 272a III. Durada da la prolungaziun Art. 272b
 
 IV. Valaivladad dal contract da locaziun Art. 272c
 
 V. Desditga durant la prolungaziun Art. 272d
 
-### C. Termins e proceduras Art. 273 D. Abitaziun da la famiglia Art. 273a E. Sutlocaziun Art. 273b F. Disposiziuns stringentas Art. 273c Quart chapitel: ... 
+### C. Termins e proceduras Art. 273 D. Abitaziun da la famiglia Art. 273a E. Sutlocaziun Art. 273b F. Disposiziuns stringentas Art. 273c Quart chapitel: … 
 
-Abolì Art. 274 –274g
+Art. 274 –274g
 
 ### Otgavel titel<sup>bis</sup>: La fittanza
 
@@ -17344,7 +17337,8 @@ I. Pajar il tschains da fittanza ed ils custs accessorics
 
 II. Quità, resguard vers vischins e mantegniment
 
-- 1. Quità e resguard vers vischins Art. 283 2. Mantegniment ordinari Art. 284
+- 1. Quità e resguard vers vischins Art. 283
+- 2. Mantegniment ordinari Art. 284
 - 3. Violaziun da las obligaziuns Art. 285
 
 III. Obligaziun d’annunzia Art. 286
@@ -17399,9 +17393,7 @@ III. Responsabladad da plirs emprestants Art. 308
 
 ### C. Terminaziun
 
-I. En cas d’in diever determinà Art. 309
-
-II. En cas d’in diever betg determinà Art. 310
+I. En cas d’in diever determinà Art. 309 II. En cas d’in diever betg determinà Art. 310
 
 III. Mort da l’emprestant Art. 311
 
@@ -17453,8 +17445,7 @@ I. Salari
 
 II. Pajament dal salari
 
-- 1. Termins da pajament Art. 323
-- 2. Retenziun dal salari Art. 323a
+- 1. Termins da pajament Art. 323 2. Retenziun dal salari Art. 323a
 - 3. Garanzia dal salari Art. 323b
 
 III. Salari en cas d’impediment da lavurar
@@ -17506,9 +17497,7 @@ IX. Ulteriuras obligaziuns
 
 I. Obligaziuns dal patrun Art. 331
 
-II. Cumenzament e fin da la prevenziun Art. 331a
-
-III. Cessiun ed impegnaziun Art. 331b
+II. Cumenzament e fin da la prevenziun Art. 331a III. Cessiun ed impegnaziun Art. 331b
 
 IV. Resalvas per motivs da sanadad Art. 331c
 
@@ -17545,7 +17534,8 @@ II. Relaziun da lavur illimitada
 - 4. Procedura Art. 335g
 - 5. Plan social
 - a. Noziun e princips Art. 335h
-- b. Obligaziun da manar tractativas Art. 335i c. Fixaziun tras ina dretgira da cumpromiss Art. 335j
+- b. Obligaziun da manar tractativas Art. 335i
+- c. Fixaziun tras ina dretgira da cumpromiss Art. 335j
 - d. Durant ina procedura da concurs u d’accumodament Art. 335k
 
 III. Protecziun cunter la desditga
@@ -17555,8 +17545,7 @@ III. Protecziun cunter la desditga
 - b. Sancziuns Art. 336a
 - c. Procedura Art. 336b
 - 2. Desditga da temp maladattà
-- a. Tras il patrun Art. 336c
-- b. Tras il lavurant Art. 336d
+- a. Tras il patrun Art. 336c b. Tras il lavurant Art. 336d
 
 IV. Schliaziun immediata
 
@@ -17603,10 +17592,7 @@ I. Noziun e furmaziun
 II. Effects
 
 - 1. Obligaziuns spezialas da l’emprendist e da sia represchentanza legala Art. 345
-- 2. Obligaziuns spezialas dal patrun Art. 345a
-
-III. Fin dal contract
-
+- 2. Obligaziuns spezialas dal patrun Art. 345a III. Fin dal contract
 - 1. Schliaziun anticipada Art. 346
 - 2. Attestat d’emprendissadi Art. 346a
 
@@ -17643,7 +17629,10 @@ IV. Fin dal contract
 I. Noziun e furmaziun
 
 - 1. Noziun Art. 351
-- 2. Communicaziun da las cundiziuns da lavur Art. 351a II. Obligaziuns spezialas dal lavurant
+- 2. Communicaziun da las cundiziuns da lavur Art. 351a
+
+II. Obligaziuns spezialas dal lavurant
+
 - 1. Execuziun da la lavur Art. 352
 - 2. Material ed utensils da lavur Art. 352a
 
@@ -17733,13 +17722,17 @@ V. Mort ed inabilitad da l’interprendider Art. 379
 
 ## Dudeschavel titel: Il contract d’ediziun
 
-### A. Noziun Art. 380 B. Effects 
+### A. Noziun Art. 380
+
+B. Effects
 
 I. Transferiment e garanzia dal dretg d’autur Art. 381
 
 II. Dretg da disponer da l’autur Art. 382
 
-III. Disposiziuns davart las ediziuns Art. 383 IV. Reproducziun e vendita Art. 384
+III. Disposiziuns davart las ediziuns Art. 383
+
+IV. Reproducziun e vendita Art. 384
 
 V. Meglieraziuns e rectificaziuns Art. 385
 
@@ -17752,13 +17745,11 @@ VIII. Onurari da l’autur
 - 1. Autezza da l’onurari Art. 388
 - 2. Scadenza, rendaquint ed exemplars gratuits Art. 389
 
-### C. Fin dal contract
+C. Fin dal contract
 
 I. Perdita da l’ovra Art. 390
 
-II. Perdita da l’ediziun Art. 391
-
-III. Motivs che sa chattan en la persuna da l’autur e da l’editur Art. 392
+II. Perdita da l’ediziun Art. 391 III. Motivs che sa chattan en la persuna da l’autur e da l’editur Art. 392
 
 ### D. Elavuraziun d’ina ovra tenor il plan da l’editur Art. 393
 
@@ -17770,7 +17761,10 @@ I. Dimensiun dal mandat Art. 396
 
 II. Obligaziun dal mandatari
 
-- 1. Execuziun tenor las prescripziuns Art. 397 1<sup>bis</sup>. Obligaziun d’annunzia Art. 397a
+- 1. Execuziun tenor las prescripziuns Art. 397
+
+1<sup>bis</sup>. Obligaziun d’annunzia Art. 397a
+
 - 2. Responsabladad per in’execuziun buna e fidaivla
 - a. En general Art. 398
 - b. En cas da transferiment ad ina terza persuna Art. 399
@@ -17790,15 +17784,17 @@ I. Motivs
 
 II. Effect da l’extincziun Art. 406
 
-### Emprim chapitel<sup>bis</sup>: Mandat per l’intermediaziun da maridaglias u da partenadis A. Noziun e dretg applitgabel Art. 406a 
-
-### B. Intermediaziun da persunas da l’exteriur u a persunas da l’exteriur 
+### Emprim chapitel<sup>bis</sup>: Mandat per l’intermediaziun da maridaglias u da partenadis A. Noziun e dretg applitgabel Art. 406a B. Intermediaziun da persunas da l’exteriur u a persunas da l’exteriur 
 
 I. Custs dal viadi da return Art. 406b
 
 II. Obligaziun da dumandar ina permissiun Art. 406c
 
-### C. Furma e cuntegn Art. 406d D. Entrada en vigur, retratga Art. 406e E. Decleraziun da retratga e desditga Art. 406f F. Infurmaziun e protecziun da datas Art. 406g G. Reducziun Art. 406h Segund chapitel: La brev da credit ed il mandat da credit A. La brev da credit Art. 407 B. Il mandat da credit 
+### C. Furma e cuntegn Art. 406d D. Entrada en vigur, revocaziun, desditga Art. 406e E. … Art. 406f F. Infurmaziun e protecziun da datas Art. 406g 
+
+### G. Reducziun Art. 406h Segund chapitel: La brev da credit ed il mandat da credit A. La brev da credit Art. 407 
+
+B. Il mandat da credit
 
 I. Noziun e furma Art. 408
 
@@ -17816,7 +17812,7 @@ II. Fixaziun Art. 414
 
 III. Perdita dal dretg da survegnir in salari Art. 415
 
-IV. ... Art. 416
+IV. … Art. 416
 
 V. Reducziun Art. 417
 
@@ -17834,10 +17830,14 @@ II. Obligaziun da discreziun e scumond da far concurrenza Art. 418d
 
 ### C. Autorisaziun da represchentanza Art. 418e D. Obligaziuns dal mandant 
 
-I. En general Art. 418f II. Provisiun
+I. En general Art. 418f
+
+II. Provisiun
 
 - 1. Provisiun per l’intermediaziun e per la conclusiun
-- a. Dimensiun e furmaziun Art. 418g
+
+A. Dimensiun e furmaziun Art. 418g
+
 - b. Perdita dal dretg da survegnir ina provisiun Art. 418h
 - c. Termin da pajament Art. 418i
 - d. Rendaquint Art. 418k
@@ -17845,9 +17845,7 @@ I. En general Art. 418f II. Provisiun
 
 III. Impediment da lavurar Art. 418m
 
-IV. Custs ed expensas Art. 418n
-
-V. Dretg da retenziun Art. 418o
+IV. Custs ed expensas Art. 418n V. Dretg da retenziun Art. 418o
 
 ### E. Finiziun
 
@@ -17887,7 +17885,7 @@ III. Approvaziun da la gestiun Art. 424
 
 ## Quindeschavel titel: La cumissiun
 
-### A. Cumissiun da cumpra e da vendita
+A. Cumissiun da cumpra e da vendita
 
 I. Noziun Art. 425
 
@@ -17912,11 +17910,13 @@ III. Dretgs dal cumissiunari
 - b. Surpigliada presumada dal cumissiunari Art. 437
 - c. Scrudada da la surpigliada Art. 438
 
-### B. Contract da spediziun Art. 439
+B. Contract da spediziun Art. 439
 
 ## Sedeschavel titel: Il contract da transport
 
-### A. Noziun Art. 440 B. Effects 
+A. Noziun Art. 440
+
+B. Effects
 
 I. Posiziun dal speditur
 
@@ -17940,25 +17940,35 @@ II. Posiziun dal transportader da rauba
 - 6. Procedura Art. 453
 - 7. Surannaziun dals plants d’indemnisaziun Art. 454
 
-### C. Instituziuns da transport concessiunadas e statalas Art. 455 D. Cooperaziun d’ina instituziun da transport publica Art. 456 E. Responsabladad dal speditur Art. 457 
+C. Instituziuns da transport concessiunadas e statalas Art. 455
+
+D. Cooperaziun d’ina instituziun da transport publica Art. 456
+
+E. Responsabladad dal speditur Art. 457
 
 ## Deschsettavel titel: La procura ed auters mandats commerzials 
 
-### A. Procura
+A. Procura
 
 I. Noziun e constituziun Art. 458
 
 II. Extensiun da la procura Art. 459
 
-III. Limitaziun Art. 460
+III. Limitaziun Art. 460 IV. Extincziun da la procura Art. 461
 
-IV. Extincziun da la procura Art. 461
+B. Auters mandats commerzials Art. 462
 
-### B. Auters mandats commerzials Art. 462 C. ... Art. 463 D. Scumond da concurrenza Art. 464 E. Extincziun da la procura e dals auters mandats commerzials Art. 465 
+C. … Art. 463
+
+D. Scumond da concurrenza Art. 464
+
+E. Extincziun da la procura e dals auters mandats commerzials Art. 465
 
 ## Deschdotgavel titel: L’assegnaziun
 
-### A. Noziun Art. 466 B. Effects 
+A. Noziun Art. 466
+
+B. Effects
 
 I. Relaziun tranter l’assegnader ed il retschavider da l’assegnaziun Art. 467
 
@@ -17966,11 +17976,13 @@ II. Obligaziun da l’assegnà Art. 468
 
 III. Obligaziun d’annunzia, en cas ch’il pajament è vegnì refusà Art. 469
 
-### C. Revocaziun Art. 470 D. Assegnaziun en cas da vaglias Art. 471 
+C. Revocaziun Art. 470
+
+D. Assegnaziun en cas da vaglias Art. 471
 
 ## Deschnovavel titel: Il contract da deposit
 
-### A. Il deposit en general
+A. Il deposit en general
 
 I. Noziun Art. 472
 
@@ -17988,7 +18000,9 @@ III. Obligaziuns dal conservader
 
 IV. Sequester Art. 480
 
-### B. Il deposit da chaussas remplazzablas Art. 481 C. Magasin da deposit 
+B. Il deposit da chaussas remplazzablas Art. 481
+
+C. Magasin da deposit
 
 - 1. Dretg d’emetter attests da rauba Art. 482
 
@@ -18000,7 +18014,7 @@ IV. Dretg dal possessur d’in magasin Art. 485
 
 V. Restituziun da la rauba Art. 486
 
-### D. Ustiers e possessurs da stallas publicas
+D. Ustiers e possessurs da stallas publicas
 
 I. Responsabladad dals ustiers
 
@@ -18039,7 +18053,8 @@ II. Disposiziuns cuminaivlas
 - c. Obligaziun dal garant da pajar Art. 501
 - d. Objecziuns Art. 502
 - e. Obligaziun dal creditur d’avair quità e da consegnar ils documents Art. 503
-- f. Obligaziun dal creditur d’acceptar il pajament Art. 504 g. Obligaziun dal creditur da communitgar e d’annunziar al garant, sch’il debitur ha fatg concurs e sch’i dat ina procedura da relasch cunter el Art. 505
+- f. Obligaziun dal creditur d’acceptar il pajament Art. 504
+- g. Obligaziun dal creditur da communitgar e d’annunziar al garant, sch’il debitur ha fatg concurs e sch’i dat ina procedura da relasch cunter el Art. 505
 - 2. Relaziun tranter il garant ed il debitur principal
 - a. Dretg da pretender segirezza e deliberaziun Art. 506
 - b. Dretg dal garant da prender regress
@@ -18086,7 +18101,9 @@ II. Furmaziun
 
 III. Cuntegn Art. 524
 
-IV. Contestaziun e reducziun Art. 525 V. Aboliziun
+IV. Contestaziun e reducziun Art. 525
+
+V. Aboliziun
 
 - 1. Desditga Art. 526
 - 2. Aboliziun unilaterala Art. 527
@@ -18103,9 +18120,7 @@ I. Contribuziuns Art. 531
 II. Gudogn e perdita
 
 - 1. Repartiziun dal gudogn Art. 532
-- 2. Participaziun al gudogn ed a la perdita Art. 533
-
-III. Conclus da la societad Art. 534
+- 2. Participaziun al gudogn ed a la perdita Art. 533 III. Conclus da la societad Art. 534
 
 IV. Gestiun Art. 535
 
@@ -18143,7 +18158,9 @@ III. Liquidaziun
 
 - 1. Tractament dals apports Art. 548
 - 2. Repartiziun dal surpli e dal deficit Art. 549
-- 3. Proceder tar la liquidaziun Art. 550 IV. Responsabladad vers terzas persunas Art. 551
+- 3. Proceder tar la liquidaziun Art. 550
+
+IV. Responsabladad vers terzas persunas Art. 551
 
 ### Terza partiziun: Las societads commerzialas e l’associaziun Ventgaquatteravel titel: La societad collectiva 
 
@@ -18177,9 +18194,7 @@ III. Concurs da la societad Art. 570
 
 IV. Concurs da la societad e dals associads Art. 571
 
-### D. Posiziun dal creditur privat d’in associà Art. 572 E. Cumpensaziun Art. 573 
-
-### Quart chapitel: Dissoluziun da la societad ed extrada dals associads A. En general Art. 574 B. Desditga tras ils crediturs d’in associà Art. 575 C. Extrada d’associads 
+### D. Posiziun dal creditur privat d’in associà Art. 572 E. Cumpensaziun Art. 573 Quart chapitel: Dissoluziun da la societad ed extrada dals associads A. En general Art. 574 B. Desditga tras ils crediturs d’in associà Art. 575 C. Extrada d’associads 
 
 I. Cunvegna Art. 576
 
@@ -18193,7 +18208,9 @@ V. Fixaziun da l’import Art. 580
 
 VI. Inscripziun Art. 581
 
-### Tschintgavel chapitel: Liquidaziun A. Princip Art. 582 B. Liquidaturs Art. 583 C. Represchentanza d’ertavels Art. 584 D. Dretgs ed obligaziuns dals liquidaturs Art. 585 E. Repartiziun provisorica Art. 586 F. Regulaziun dals quints 
+### Tschintgavel chapitel: Liquidaziun A. Princip Art. 582 
+
+### B. Liquidaturs Art. 583 C. Represchentanza d’ertavels Art. 584 D. Dretgs ed obligaziuns dals liquidaturs Art. 585 E. Repartiziun provisorica Art. 586 F. Regulaziun dals quints 
 
 I. Bilantscha Art. 587
 
@@ -18243,9 +18260,7 @@ Art. 619
 
 ## Ventgasisavel titel: La societad anonima
 
-### Emprim chapitel: Disposiziuns generalas A. Noziun Art. 620 B. Chapital minimal Art. 621 
-
-### C. Aczias
+### Emprim chapitel: Disposiziuns generalas A. Noziun Art. 620 B. Chapital minimal Art. 621 C. Aczias 
 
 I. Spezias Art. 622
 
@@ -18267,9 +18282,7 @@ II. Ulteriuras disposiziuns
 I. Act da constituziun
 
 - 1. Cuntegn Art. 629
-- 2. Suttascripziun d’aczias Art. 630
-
-II. Mussaments Art. 631
+- 2. Suttascripziun d’aczias Art. 630 II. Mussaments Art. 631
 
 III. Apports
 
@@ -18282,7 +18295,7 @@ III. Apports
 - a. Rapport da fundaziun Art. 635
 - b. Conferma da la controlla Art. 635a
 
-Art. 636–639
+Abolì Art. 636–639
 
 ### G. Inscripziun en il register da commerzi
 
@@ -18320,10 +18333,9 @@ I. Augment dal chapital ordinari ed approvà
 - c. Dretg da suttascripziun Art. 652b
 - d. Prestaziun dals apports Art. 652c
 - e. Augment tras agen chapital Art. 652d
-- f. Rapport davart l’augment dal chapital Art. 652e Art. 652f
-- g. Conferma da la controlla
-- h. Midada dals statuts e constataziuns Art. 652g
-- i. Inscripziun en il register da commerzi, nunvalaivladad d’aczias emessas avant l’inscripziun Art. 652h
+- f. Rapport davart l’augment dal chapital Art. 652e
+- g. Conferma da la controlla Art. 652f
+- h. Midada dals statuts e constataziuns Art. 652g i. Inscripziun en il register da commerzi, nunvalaivladad d’aczias emessas avant l’inscripziun Art. 652h
 
 II. Augment dal chapital cundiziunà
 
@@ -18358,13 +18370,13 @@ III. Posiziun giuridica dal participant
 - 1. En general Art. 656c
 - 2. Communicaziun da la convocaziun e dals conclus da la radunanza generala Art. 656d
 - 3. Represchentanza en il cussegl d’administraziun Art. 656e
-- 4. Dretgs da facultad Art. 656f
-- a. En general
+- 4. Dretgs da facultad
+- a. En general Art. 656f
 - b. Dretgs da suttascripziun Art. 656g
 
 ### M. Certificats da giudida Art. 657
 
-Art. 658
+Abolì Art. 658
 
 ### N. Atgnas aczias
 
@@ -18380,9 +18392,9 @@ I. En general Art. 660
 
 II. Moda da calculaziun Art. 661
 
-### B. Rapport da gestiun
-
 Abolì Art. 662–663b
+
+### B. Rapport da gestiun
 
 I. Indicaziuns supplementaras per las societads cun aczias quotadas a la bursa
 
@@ -18441,16 +18453,15 @@ II. Aczias al num Art. 684
 
 I. Restricziun legala Art. 685
 
-II. Restricziun statutara
+II. Restricziun statutara 1. Princips Art. 685a
 
-- 1. Princips Art. 685a
 - 2. Aczias al num betg quotadas a la bursa
 - a. Motivs per ina refusa Art. 685b
 - b. Effect Art. 685c
 - 3. Aczias al num quotadas a la bursa
 - a. Motivs per ina refusa Art. 685d
-- b. Obligaziun d’annunzia Art. 685e
-- c. Transferiment dals dretgs Art. 685f
+- b. Obligaziun d’annunzia Art. 685e Art. 685f
+- c. Transferiment dals dretgs
 - d. Termin da refusa Art. 685g
 - 4. Register da las aczias
 - a. Inscripziun Art. 686
@@ -18470,7 +18481,9 @@ I. Participaziun a la radunanza generala
 - b. Tras in commember d’in organ da la societad Art. 689c
 - c. Tras in depositari Art. 689d
 - d. Communicaziun Art. 689e
-- 4. Plirs proprietaris, giudida Art. 690 II. Participaziun nunautorisada Art. 691
+- 4. Plirs proprietaris, giudida Art. 690
+
+II. Participaziun nunautorisada Art. 691
 
 III. Dretg da votar a la radunanza generala
 
@@ -18506,7 +18519,7 @@ III. Annunzia ad in intermediari finanzial ed obligaziun da l’intermediari fin
 
 IV. Glista Art. 697l
 
-V. Inobservanza da las obliga¬ziuns d’annunzia Art. 697m
+V. Inobservanza da las obligaziuns d’annunzia Art. 697m
 
 ### Terz chapitel: Organisaziun da la societad anonima A. La radunanza generala 
 
@@ -18524,7 +18537,8 @@ IV. Participaziun dals commembers dal cussegl d’administraziun Art. 702a
 
 V. Conclus ed elecziuns
 
-- 1. En general Art. 703 2. Conclus impurtants Art. 704
+- 1. En general Art. 703
+- 2. Conclus impurtants Art. 704
 - 3. Conversiun d’aczias al num en aczias al possessur Art. 704a
 
 VI. Revocaziun dal cussegl d’administraziun e dal post da revisiun Art. 705
@@ -18542,12 +18556,10 @@ I. En general
 
 - 1. Elegibladad Art. 707
 
-Art. 708
+Abolì Art. 708
 
 - 2. Represchentanza da categorias e da gruppas d’acziunaris Art. 709
-- 3. Perioda d’uffizi Art. 710
-
-Art. 711
+- 3. Perioda d’uffizi Art. 710 Abolì Art. 711
 
 II. Organisaziun
 
@@ -18581,7 +18593,9 @@ Abolì Art. 723–724
 VII. Perdita da chapital e surdebitaziun
 
 - 1. Obligaziuns d’annunzia Art. 725
-- 2. Decleraziun u suspensiun dal concurs Art. 725a VIII. Revocaziun e suspensiun Art. 726
+- 2. Decleraziun u suspensiun dal concurs Art. 725a
+
+VIII. Revocaziun e suspensiun Art. 726
 
 ### C. Il post da revisiun
 
@@ -18624,9 +18638,7 @@ V. Disposiziuns cuminaivlas
 
 Art. 731b
 
-### Quart chapitel: Reducziun dal chapital d’aczias A. Conclus da reducziun Art. 732 B. Annullaziun d’aczias a chaschun d’ina sanaziun Art. 732a C. Appel als crediturs Art. 733 D. Execuziun da la reducziun Art. 734 E. Reducziun en cas d’ina bilantscha deficitara Art. 735 
-
-### Tschintgavel chapitel: Dissoluziun da la societad anonima A. Dissoluziun en general 
+### Quart chapitel: Reducziun dal chapital d’aczias A. Conclus da reducziun Art. 732 B. Annullaziun d’aczias a chaschun d’ina sanaziun Art. 732a C. Appel als crediturs Art. 733 D. Execuziun da la reducziun Art. 734 E. Reducziun en cas d’ina bilantscha deficitara Art. 735 Tschintgavel chapitel: Dissoluziun da la societad anonima A. Dissoluziun en general 
 
 I. Motivs Art. 736
 
@@ -18647,8 +18659,7 @@ III. Activitad dals liquidaturs
 
 - 1. Bilantscha, clom da quints Art. 742
 - 2. Ulteriuras incumbensas Art. 743
-- 3. Protecziun dals crediturs Art. 744
-- 4. Repartiziun da la facultad Art. 745
+- 3. Protecziun dals crediturs Art. 744 4. Repartiziun da la facultad Art. 745
 
 IV. Extincziun en il register da commerzi Art. 746
 
@@ -18656,7 +18667,7 @@ V. Conservaziun dal register da las aczias, dals cudeschs da fatschenta e da la 
 
 ### C. Dissoluziun senza liquidaziun
 
-I. Abolì Art. 748–750
+I. … Art. 748–750
 
 II. Surpigliada tras ina corporaziun da dretg public Art. 751
 
@@ -18738,18 +18749,12 @@ I. Termin; mancanza da premissas Art. 779
 
 II. Obligaziuns surpigliadas avant l’inscripziun Art. 779a
 
-### K. Midada dals statuts Art. 780 L. Augment dal chapital da basa Art. 781 M. Reducziun dal chapital da basa Art. 782 N. Acquist da quotas da basa proprias Art. 783 
-
-### Segund chapitel: Dretgs ed obligaziuns dals associads
-
-### A. Quotas da basa
+### K. Midada dals statuts Art. 780 L. Augment dal chapital da basa Art. 781 M. Reducziun dal chapital da basa Art. 782 N. Acquist da quotas da basa proprias Art. 783 Segund chapitel: Dretgs ed obligaziuns dals associads A. Quotas da basa 
 
 I. Document Art. 784
 
-II. Transferiment
+### II. Transferiment 1. Cessiun a. Furma Art. 785 
 
-- 1. Cessiun
-- a. Furma Art. 785
 - b. Necessitads da consentiment Art. 786
 - c. Transferiment dals dretgs Art. 787
 - 2. Modas spezialas d’acquisiziun Art. 788
@@ -18787,17 +18792,11 @@ II. Tschains Art. 798a
 
 III. Tantiemas Art. 798b
 
-### F. Quotas da basa privilegiadas Art. 799 G. Restituziuns da prestaziuns Art. 800 H. Reservas Art. 801 J. Consegna dal rapport da gestiun Art. 801a K. Dretg da survegnir infurmaziuns e da prender invista Art. 802 L. Obligaziun da fidaivladad e scumond da concurrenza Art. 803 
-
-### Terz chapitel: Organisaziun da la societad
-
-### A. Radunanza dals associads
+### F. Quotas da basa privilegiadas Art. 799 G. Restituziuns da prestaziuns Art. 800 H. Reservas Art. 801 J. Consegna dal rapport da gestiun Art. 801a K. Dretg da survegnir infurmaziuns e da prender invista Art. 802 L. Obligaziun da fidaivladad e scumond da concurrenza Art. 803 Terz chapitel: Organisaziun da la societad A. Radunanza dals associads 
 
 I. Incumbensas Art. 804
 
-II. Convocaziun e realisaziun Art. 805
-
-III. Dretg da votar
+II. Convocaziun e realisaziun Art. 805 III. Dretg da votar
 
 - 1. Fixaziun Art. 806
 - 2. Exclusiun dal dretg da votar Art. 806a
@@ -18833,13 +18832,7 @@ VIII. Nunvalaivladad da conclus Art. 816
 
 IX. Responsabladad Art. 817
 
-### C. Post da revisiun Art. 818
-
-### D. Mancanzas en l’organisaziun da la societad Art. 819 E. Perdita da chapital e surdebitaziun Art. 820 
-
-### Quart chapitel: Dissoluziun ed extrada
-
-### A. Dissoluziun
+### C. Post da revisiun Art. 818 D. Mancanzas en l’organisaziun da la societad Art. 819 E. Perdita da chapital e surdebitaziun Art. 820 Quart chapitel: Dissoluziun ed extrada A. Dissoluziun 
 
 I. Motivs Art. 821
 
@@ -18860,7 +18853,9 @@ V. Indemnisaziun
 - 1. Dretg ed autezza Art. 825
 - 2. Pajament Art. 825a
 
-### C. Liquidaziun Art. 826 Tschintgavel chapitel: Responsabladad 
+### C. Liquidaziun Art. 826
+
+### Tschintgavel chapitel: Responsabladad
 
 Art. 827
 
@@ -18900,9 +18895,7 @@ IV. Dretg d’extrada en cas da concurs e d’impegnaziun Art. 845
 
 ### B. Exclusiun Art. 846 C. Mort da l’associà Art. 847 D. Perdita d’ina funcziun u d’in engaschament ubain d’in contract Art. 848 E. Transferiment da la commembranza 
 
-I. En general Art. 849
-
-II. Tras il transferiment da bains immobigliars u da manaschis economics Art. 850
+I. En general Art. 849 II. Tras il transferiment da bains immobigliars u da manaschis economics Art. 850
 
 ### F. Extrada dal successur legal Art. 851 Quart chapitel: Dretgs ed obligaziuns dals associads A. Cumprova da la commembranza Art. 852 B. Certificats da participaziun Art. 853 C. Egualitad giuridica Art. 854 D. Dretgs 
 
@@ -18915,12 +18908,15 @@ II. Dretg da controlla dals associads
 
 III. Eventuals dretgs dal retgav net
 
-- 1. Abolì Art. 858
+- 1. … Art. 858
 - 2. Princips da la repartiziun Art. 859
 - 3. Obligaziun da furmar e d’augmentar in fond da reservas Art. 860
 - 4. Retgav net tar associaziuns per credits Art. 861
 - 5. Fond per intents da prevenziun Art. 862
-- 6. Autras reservas Art. 863 IV. Dretg vi da la facultad da l’associaziun
+- 6. Autras reservas Art. 863
+
+IV. Dretg vi da la facultad da l’associaziun
+
 - 1. A norma dals statuts Art. 864
 - 2. Tenor lescha Art. 865
 
@@ -18941,8 +18937,7 @@ III. Responsabladad
 - e. Procedura en cas da concurs Art. 873
 - f. Midada da las disposiziuns da responsabladad Art. 874
 - g. Responsabladad da novs associads Art. 875
-- h. Responsabladad suenter l’extrada u suenter la dissoluziun Art. 876
-- i. Annunzia d’entradas e d’extradas a l’uffizi dal register da commerzi Art. 877
+- h. Responsabladad suenter l’extrada u suenter la dissoluziun Art. 876 i. Annunzia d’entradas e d’extradas a l’uffizi dal register da commerzi Art. 877
 - k. Surannaziun da la responsabladad Art. 878
 
 ### Tschintgavel chapitel: Organisaziun da l’associaziun A. Radunanza generala 
@@ -18973,14 +18968,16 @@ VIII. Revocaziun da l’administraziun e dal post da revisiun Art. 890
 
 IX. Contestaziun dals conclus da la radunanza generala Art. 891
 
-X. Radunanza da delegads Art. 892 XI. Disposiziuns excepziunalas per associaziuns d’assicuranza Art. 893
+X. Radunanza da delegads Art. 892
+
+XI. Disposiziuns excepziunalas per associaziuns d’assicuranza Art. 893
 
 ### B. Administraziun
 
 I. Elegibladad
 
 - 1. Commembranza Art. 894
-- 2. ... Art. 895
+- 2. … Art. 895
 
 II. Perioda d’uffizi Art. 896
 
@@ -18997,9 +18994,7 @@ IV. Gestiun e represchentanza
 V. Obligaziuns
 
 - 1. En general Art. 902
-- 2. Obligaziun d’annunzia en cas da surdebitaziun ed en cas da perdita da chapital Art. 903
-
-VI. Restituziun da pajaments Art. 904
+- 2. Obligaziun d’annunzia en cas da surdebitaziun ed en cas da perdita da chapital Art. 903 VI. Restituziun da pajaments Art. 904
 
 VII. Suspensiun e revocaziun Art. 905
 
@@ -19013,9 +19008,7 @@ II. Controlla dal register d’associads Art. 907
 
 Abolì Art. 909 e 910
 
-### Sisavel chapitel: Dissoluziun da l’associaziun A. Motivs da dissoluziun Art. 911 B. Annunzia a l’uffizi dal register da commerzi Art. 912 C. Liquidaziun, repartiziun da la facultad Art. 913 D. ... Art. 914 E. Surpigliada tras ina corporaziun dal dretg public Art. 915 Settavel chapitel: Responsabladad A. Responsabladad vers l’associaziun Art. 916 B. Responsabladad vers l’associaziun, vers ils associads e vers ils crediturs Art. 917 C. Solidaritad e regress Art. 918 D. Surannaziun Art. 919 
-
-### E. En cas d’associaziuns da credit e d’assicuranza Art. 920 Otgavel chapitel: Federaziuns d’associaziuns A. Premissas Art. 921 B. Organisaziun 
+### Sisavel chapitel: Dissoluziun da l’associaziun A. Motivs da dissoluziun Art. 911 B. Annunzia a l’uffizi dal register da commerzi Art. 912 C. Liquidaziun, repartiziun da la facultad Art. 913 D. … Art. 914 E. Surpigliada tras ina corporaziun dal dretg public Art. 915 Settavel chapitel: Responsabladad A. Responsabladad vers l’associaziun Art. 916 B. Responsabladad vers l’associaziun, vers ils associads e vers ils crediturs Art. 917 C. Solidaritad e regress Art. 918 D. Surannaziun Art. 919 E. En cas d’associaziuns da credit e d’assicuranza Art. 920 Otgavel chapitel: Federaziuns d’associaziuns A. Premissas Art. 921 B. Organisaziun 
 
 I. Radunanza da delegads Art. 922
 
@@ -19086,9 +19079,7 @@ IX. Negligientscha da las prescripziuns
 
 ### A. Princips per furmar firmas
 
-I. Disposiziuns generalas Art. 944
-
-II. Interpresas singulas
+I. Disposiziuns generalas Art. 944 II. Interpresas singulas
 
 - 1. Cuntegn principal Art. 945
 - 2. Exclusivitad da la firma inscritta Art. 946
@@ -19099,7 +19090,7 @@ III. Firmas da societads
 - a. Furmaziun da la firma Art. 947
 - b. Midada da la firma Art. 948
 
-Art. 949
+Abolì Art. 949
 
 - 2. Societad anonima, societad cun responsabladad limitada ed associaziun Art. 950
 - 3. Exclusivitad da la firma inscritta Art. 951
@@ -19114,9 +19105,7 @@ VI. Midada dal num Art. 954
 
 ## Trentadusavel titel: Contabilitad commerziala e rendaquint 
 
-### Emprim chapitel: Disposiziuns generalas A. Obligaziun da far ina contabilitad e da render quint Art. 957 B. Contabilitad Art. 957a 
-
-### C. Rendaquint
+### Emprim chapitel: Disposiziuns generalas A. Obligaziun da far ina contabilitad e da render quint Art. 957 B. Contabilitad Art. 957a C. Rendaquint 
 
 I. Intent e cuntegn Art. 958
 
@@ -19131,9 +19120,7 @@ IV. Preschentaziun, valuta e lingua Art. 958d
 
 ### D. Publicaziun ed invista Art. 958e E. Manar e conservar ils cudeschs da fatschenta Art. 958f Segund chapitel: Quint annual A. Bilantscha 
 
-I. Intent da la bilantscha, obligaziun ed abilitad da far ina bilantscha Art. 959
-
-II. Structura minimala Art. 959a
+I. Intent da la bilantscha, obligaziun ed abilitad da far ina bilantscha Art. 959 II. Structura minimala Art. 959a
 
 ### B. Quint economic; structura minimala Art. 959b C. Agiunta Art. 959c D. Valitaziun 
 
@@ -19148,13 +19135,15 @@ II. Activas
 
 III. Debits Art. 960e
 
-### Terz chapitel: Rendaquint en interpresas grondas A. Pretensiuns supplementaras envers il rapport da gestiun Art. 961 B. Indicaziuns supplementaras en l’agiunta dal quint annual Art. 961a C. Quint da la circulaziun dals daners Art. 961b D. Rapport da situaziun Art. 961c E. Facilitaziun en consequenza dal quint dal concern Art. 961d Quart chapitel: Clusiun tenor in standard da rendaquint renconuschì A. En general Art. 962 
+### Terz chapitel: Rendaquint en interpresas grondas A. Pretensiuns supplementaras envers il rapport da gestiun Art. 961 B. Indicaziuns supplementaras en l’agiunta dal quint annual Art. 961a C. Quint da la circulaziun dals daners Art. 961b D. Rapport da situaziun Art. 961c E. Facilitaziun en consequenza dal quint dal concern Art. 961d Quart chapitel: Clusiun tenor in standard da rendaquint renconuschì A. En general Art. 962 B. Standards da rendaquint renconuschids Art. 962a Tschintgavel chapitel: Quint dal concern A. Obligaziun da far il quint Art. 963 B. Liberaziun da l’obligaziun da far il quint Art. 963a C. Standards da rendaquint renconuschids Art. 963b 
 
-### B. Standards da rendaquint renconuschids Art. 962a Tschintgavel chapitel: Quint dal concern A. Obligaziun da far il quint Art. 963 B. Liberaziun da l’obligaziun da far il quint Art. 963a C. Standards da rendaquint renconuschids Art. 963b Abolì Art. 964 
+Abolì Art. 964
 
 ### Tschintgavla partiziun: Las vaglias Trentatraisavel titel: Ils titels nominals, ils titels al possessur ed ils titels a l’ordra 
 
-### Emprim chapitel: Disposiziuns generalas A. Noziun da la vaglia Art. 965 B. Obligaziun sin basa d’ina vaglia Art. 966 C. Transferiment da la vaglia 
+### Emprim chapitel: Disposiziuns generalas A. Noziun da la vaglia Art. 965 B. Obligaziun sin basa d’ina vaglia Art. 966 
+
+### C. Transferiment da la vaglia
 
 I. Furma generala Art. 967
 
@@ -19169,23 +19158,13 @@ I. Cundiziuns Art. 971
 
 II. Procedura, effect Art. 972
 
-### F. Prescripziuns spezialas Art. 973 G. Deposit collectiv, certificat global e dretgs da vaglias 
-
-I. Deposit collectiv da vaglias Art. 973a
-
-II. Certificat global Art. 973b
-
-III. Dretgs da vaglias Art. 973c
-
-### Segund chapitel: Ils titels nominals A. Noziun Art. 974 B. Mussament dal dretg dal creditur 
+### F. Prescripziuns spezialas Art. 973 G. Deposit collectiv, certificat global e dretgs da vaglias I. Deposit collectiv da vaglias Art. 973a II. Certificat global Art. 973b III. Dretgs da vaglias Art. 973c Segund chapitel: Ils titels nominals A. Noziun Art. 974 B. Mussament dal dretg dal creditur 
 
 I. Regla generala Art. 975
 
 II. Mussament sulettamain pervia dal possess Art. 976
 
-### C. Annullaziun Art. 977
-
-### Terz chapitel: Ils titels al possessur A. Noziun Art. 978 B. Objecziuns dal debitur 
+### C. Annullaziun Art. 977 Terz chapitel: Ils titels al possessur A. Noziun Art. 978 B. Objecziuns dal debitur 
 
 I. En general Art. 979
 
@@ -19203,37 +19182,32 @@ I. En general
 - a. En cas da la preschentaziun dal document Art. 985
 - b. Sch’il document na vegn betg preschentà Art. 986
 
-II. En cas da cupons en spezial Art. 987
-
-III. En cas da bancnotas e da titels sumegliants Art. 988
+II. En cas da cupons en spezial Art. 987 III. En cas da bancnotas e da titels sumegliants Art. 988
 
 ### D. Brev ipotecara e brev da rendita Art. 989 Quart chapitel: La cambiala A. Abilitad da s’obligar cun ina cambiala 
 
 Art. 990
 
-### B. Cambiala tratga I. Emissiun e furma da la cambiala tratga 1. Cuntegn da la cambiala Art. 991 2. Mancanza da parts dal cuntegn Art. 992 3. Spezias da cambialas Art. 993 4. Lieus da pajament. Midada dal domicil Art. 994 5. Empermischun da tschains Art. 995 6. Indicaziuns differentas da la summa Art. 996 7. Suttascripziuns da persunas incapablas da s’obligar Art. 997 8. Suttascripziun senza autorisaziun Art. 998 9. Responsabladad da l’emittent Art. 999 10. Cambiala en blanco Art. 1000 II. Indossament 1. Transferibilitad Art. 1001 
-
-### 2. Pretensiuns Art. 1002 3. Furma Art. 1003 4. Effects 
+### B. Cambiala tratga I. Emissiun e furma da la cambiala tratga 1. Cuntegn da la cambiala Art. 991 2. Mancanza da parts dal cuntegn Art. 992 3. Spezias da cambialas Art. 993 4. Lieus da pajament. Midada dal domicil Art. 994 5. Empermischun da tschains Art. 995 6. Indicaziuns differentas da la summa Art. 996 7. Suttascripziuns da persunas incapablas da s’obligar Art. 997 8. Suttascripziun senza autorisaziun Art. 998 9. Responsabladad da l’emittent Art. 999 10. Cambiala en blanco Art. 1000 II. Indossament 1. Transferibilitad Art. 1001 2. Pretensiuns Art. 1002 3. Furma Art. 1003 4. Effects 
 
 - a. Funcziun da transferiment Art. 1004
 - b. Funcziun da garanzia Art. 1005
 - c. Legitimaziun dal possessur Art. 1006
 
-### 5. Objecziuns Art. 1007 6. Indossament per procura Art. 1008 7. Indossament d’impegnaziun Art. 1009 8. Indossament suenter la scadenza u suenter la protesta Art. 1010 III. Acceptaziun 1. Dretg da preschentaziun Art. 1011 2. Cumond e scumond da preschentaziun Art. 1012 3. Obligaziun da preschentar las cambialas emessas a vista per in tschert temp Art. 1013 4. Segunda preschentaziun Art. 1014 5. Furma da l’acceptaziun Art. 1015 6. Restricziuns da l’acceptaziun Art. 1016 7. Domicil e lieu da pajament Art. 1017 8. Effect da l’acceptaziun 
+### 5. Objecziuns Art. 1007 6. Indossament per procura Art. 1008 7. Indossament d’impegnaziun Art. 1009 8. Indossament suenter la scadenza u suenter la protesta Art. 1010 III. Acceptaziun 1. Dretg da preschentaziun Art. 1011 2. Cumond e scumond da preschentaziun Art. 1012 
+
+### 3. Obligaziun da preschentar las cambialas emessas a vista per in tschert temp Art. 1013 4. Segunda preschentaziun Art. 1014 5. Furma da l’acceptaziun Art. 1015 6. Restricziuns da l’acceptaziun Art. 1016 7. Domicil e lieu da pajament Art. 1017 8. Effect da l’acceptaziun 
 
 - a. En general Art. 1018
 - b. En cas da stritgada Art. 1019
 
-### IV. Garanzia d’aval 1. Avallants Art. 1020 2. Furma Art. 1021 3. Effects Art. 1022 V. Scadenza 1. En general Art. 1023 2. Cambialas a vista Art. 1024 3. Cambialas emessas a vista per in tschert temp Art. 1025 4. Calculaziun dals termins Art. 1026 5. Calculaziun dal temp tenor il stil vegl Art. 1027 
-
-### VI. Pajament 1. Preschentaziun per il pajament Art. 1028 2. Dretg da survegnir ina quittanza. Pajament parzial Art. 1029 3. Pajament anticipà e pajament a la scadenza Art. 1030 4. Pajament en valuta estra Art. 1031 5. Deposit Art. 1032 VII. Regress per mancanza d’acceptaziun e per mancanza da pajament 1. Regress dal possessur Art. 1033 2. Protesta 
+### IV. Garanzia d’aval 1. Avallants Art. 1020 2. Furma Art. 1021 3. Effects Art. 1022 V. Scadenza 1. En general Art. 1023 2. Cambialas a vista Art. 1024 3. Cambialas emessas a vista per in tschert temp Art. 1025 4. Calculaziun dals termins Art. 1026 5. Calculaziun dal temp tenor il stil vegl Art. 1027 VI. Pajament 1. Preschentaziun per il pajament Art. 1028 2. Dretg da survegnir ina quittanza. Pajament parzial Art. 1029 3. Pajament anticipà e pajament a la scadenza Art. 1030 4. Pajament en valuta estra Art. 1031 5. Deposit Art. 1032 VII. Regress per mancanza d’acceptaziun e per mancanza da pajament 1. Regress dal possessur Art. 1033 2. Protesta 
 
 - a. Termins e pretensiuns Art. 1034
 - b. Cumpetenza Art. 1035
 - c. Cuntegn Art. 1036
 - d. Furma Art. 1037
-- e. En cas d’ina acceptaziun parziala Art. 1038
-- f. Cunter pliras persunas Art. 1039
+- e. En cas d’ina acceptaziun parziala Art. 1038 f. Cunter pliras persunas Art. 1039
 - g. Copia dal document da protesta Art. 1040
 - h. Protesta manglusa Art. 1041
 
@@ -19255,9 +19229,7 @@ Art. 990
 
 Art. 1053
 
-### IX. Intervenziun 1. Prescripziuns generalas Art. 1054 
-
-### 2. Acceptaziun per intervenziun
+### IX. Intervenziun 1. Prescripziuns generalas Art. 1054 2. Acceptaziun per intervenziun 
 
 - a. Premissas. Posiziun dal possessur Art. 1055
 - b. Furma Art. 1056
@@ -19324,9 +19296,9 @@ Art. 1068
 - e. Transferiment da la garanzia Art. 1094
 - f. Annullaziun Art. 1095
 
-### C. Atgna cambiala 1. Cuntegn da l’atgna cambiala Art. 1096 2. Mancanza da parts dal cuntegn Art. 1097 3. Renviament a la cambiala tratga Art. 1098 4. Responsabladad da l’emittent, preschentaziun a vista Art. 1099 Tschintgavel chapitel: Il schec I. Emissiun e furma dal schec 1. Cuntegn dal schec Art. 1100 
+### C. Atgna cambiala 1. Cuntegn da l’atgna cambiala Art. 1096 2. Mancanza da parts dal cuntegn Art. 1097 3. Renviament a la cambiala tratga Art. 1098 4. Responsabladad da l’emittent, preschentaziun a vista Art. 1099 Tschintgavel chapitel: Il schec I. Emissiun e furma dal schec 1. Cuntegn dal schec Art. 1100 2. Mancanza da parts dal cuntegn Art. 1101 3. Obligaziun da pajar passiva Art. 1102 4. Necessitad da garanzia Art. 1103 5. Exclusiun da l’acceptaziun Art. 1104 6. Designaziun dal remittent Art. 1105 7. Remartga da tschains Art. 1106 8. Lieus da pajament. Schec domicilià Art. 1107 II. Transferiment 1. Transferibilitad Art. 1108 2. Cuntegn dal schec Art. 1109 3. Legitimaziun dal possessur Art. 1110 4. Schec al possessur Art. 1111 5. Schec ch’è ì a perder Art. 1112 6. Dretgs che derivan da l’indossament suenter la scadenza u suenter la protesta Art. 1113 
 
-### 2. Mancanza da parts dal cuntegn Art. 1101 3. Obligaziun da pajar passiva Art. 1102 4. Necessitad da garanzia Art. 1103 5. Exclusiun da l’acceptaziun Art. 1104 6. Designaziun dal remittent Art. 1105 7. Remartga da tschains Art. 1106 8. Lieus da pajament. Schec domicilià Art. 1107 II. Transferiment 1. Transferibilitad Art. 1108 2. Cuntegn dal schec Art. 1109 3. Legitimaziun dal possessur Art. 1110 4. Schec al possessur Art. 1111 5. Schec ch’è ì a perder Art. 1112 6. Dretgs che derivan da l’indossament suenter la scadenza u suenter la protesta Art. 1113 III. Garanzia per schecs 
+### III. Garanzia per schecs
 
 Art. 1114
 
@@ -19342,7 +19314,8 @@ Art. 1114
 
 ### 2. Schec da scuntrada
 
-- a. En general Art. 1125 b. Dretgs dal possessur en cas da concurs, da sistida dals pajaments, d’execuziun sfurzada Art. 1126
+- a. En general Art. 1125
+- b. Dretgs dal possessur en cas da concurs, da sistida dals pajaments, d’execuziun sfurzada Art. 1126
 - c. Dretgs dal possessur en cas da refusa da la bunificaziun u da la gulivaziun Art. 1127
 
 ### VI. Regress pervia da mancanza da pajament 1. Dretgs da regress dal possessur Art. 1128 2. Far protesta, termins Art. 1129 3. Cuntegn da la pretensiun da regress Art. 1130 4. Resalva da la forza superiura Art. 1131 VII. Il schec falsifitgà 
@@ -19378,7 +19351,9 @@ Art. 1144
 
 ### Sisavel chapitel: Titels che sumeglian cambialas ed auters titels a l’ordra A. En general 
 
-I. Premissas Art. 1145 II. Objecziuns dal debitur Art. 1146
+I. Premissas Art. 1145
+
+II. Objecziuns dal debitur Art. 1146
 
 ### B. Titels che sumeglian cambialas
 
@@ -19444,8 +19419,7 @@ I. Intervenziuns en ils dretgs dals crediturs
 - 3. Approvaziun
 - a. En general Art. 1176
 - b. Premissas Art. 1177
-- c. Recurs Art. 1178
-- d. Revocaziun Art. 1179
+- c. Recurs Art. 1178 d. Revocaziun Art. 1179
 
 II. Auters conclus
 
@@ -19461,9 +19435,25 @@ II. Concordat Art. 1184
 
 III. Emprests d’interpresas da viafier u da navigaziun Art. 1185
 
-### F. Dretg stringent Art. 1186 Disposiziuns transitoricas da la Lescha federala dals 30 da mars 1911 Disposiziuns finalas da la midada dals 23 da mars 1962 A. Privilegi da concurs Art. 1 B. Concurrenza illoiala Art. 2 C. Dretg transitoric Art. 3 D. Entrada en vigur Art. 4 Disposiziuns transitoricas da la midada dals 16 da december 2005 A. Regla generala Art. 1 B. Termin d’adattaziun Art. 2 C. Prestaziun dals apports Art. 3 
+### F. Dretg stringent Art. 1186
 
-### D. Certificats da participaziun e certificats da giudida Art. 4 E. Atgnas quotas da basa Art. 5 F. Obligaziun da far pajaments supplementars Art. 6 G. Post da revisiun Art. 7 H. Dretg da votar Art. 8 J. Adattaziun da las relaziuns da maioritad statutaras Art. 9 K. Annullaziun d’aczias e da quotas da basa a chaschun d’ina sanaziun Art. 10 L. Exclusivitad da firmas inscrittas Art. 11 Disposiziuns transitoricas da la midada dals 23 da december 2011 A. Regla generala Art. 1 B. Contabilitad commerziala e rendaquint Art. 2 Disposiziuns transitoricas da la midada dals 12 da december 2014 A. Regla generala Art. 1 B. Adattaziun dals statuts e dals reglaments Art. 2 C. Obligaziuns d’annunzia Art. 3 Disposiziuns finalas da l’otgavel titel e da l’otgavel titel<sup>bis</sup>
+### Disposiziuns transitoricas da la Lescha federala dals 30 da mars 1911 Disposiziuns finalas da la midada dals 23 da mars 1962 
+
+### A. Privilegi da concurs Art. 1 B. Concurrenza illoiala Art. 2 C. Dretg transitoric Art. 3 D. Entrada en vigur Art. 4 
+
+### Disposiziuns transitoricas da la midada dals 16 da december 2005 
+
+### A. Regla generala Art. 1 B. Termin d’adattaziun Art. 2 C. Prestaziun dals apports Art. 3 D. Certificats da participaziun e certificats da giudida Art. 4 E. Atgnas quotas da basa Art. 5 F. Obligaziun da far pajaments supplementars Art. 6 G. Post da revisiun Art. 7 H. Dretg da votar Art. 8 J. Adattaziun da las relaziuns da maioritad statutaras Art. 9 K. Annullaziun d’aczias e da quotas da basa a chaschun d’ina sanaziun Art. 10 L. Exclusivitad da firmas inscrittas Art. 11 
+
+### Disposiziun transitorica da la midada dals 17 da zercladur 2011 Disposiziuns transitoricas da la midada dals 23 da december 2011 
+
+### A. Regla generala Art. 1 B. Contabilitad commerziala e rendaquint Art. 2 
+
+### Disposiziuns transitoricas da la midada dals 12 da december 2014 
+
+### A. Regla generala Art. 1 B. Adattaziun dals statuts e dals reglaments Art. 2 C. Obligaziuns d’annunzia Art. 3 
+
+### Disposiziuns finalas da l’otgavel titel e da l’otgavel titel<sup>bis</sup>
 
 Art. 1
 
@@ -19473,9 +19463,17 @@ Art. 5
 
 Art. 6
 
-### Disposiziuns finalas e transitoricas dal dieschavel titel Midada dal DO Art. 1 Midada dal CCS Art. 2 Midada da la Lescha davart il contract d’assicuranza Art. 3 Midada da la Lescha davart l’agricultura Art. 4 Midada da la Lescha da lavur Art. 5 Aboliziun da prescripziuns federalas Art. 6 Adattaziun da relaziuns giuridicas ch’èn naschidas sut il dretg vegl Art. 7 Entrada en vigur da la lescha Art. 8 
+### Disposiziuns finalas e transitoricas dal dieschavel titel
 
-### Disposiziuns finalas dal quart chapitel dal tredeschavel titel A. Dretg transitoric Art. 1 B. Privilegi da concurs Art. 2 C. Entrada en vigur Art. 3 Disposiziuns transitoricas dal ventgavel titel Disposiziuns finalas e transitoricas dal ventgaquatteravel fin al trentatraisavel titel A. Applitgabladad dal titel final Art. 1 B. Adattaziun da veglias societads al dretg nov 
+### Midada dal DO Art. 1 Midada dal CCS Art. 2 Midada da la Lescha davart il contract d’assicuranza Art. 3 Midada da la Lescha davart l’agricultura Art. 4 Midada da la Lescha da lavur Art. 5 Aboliziun da prescripziuns federalas Art. 6 Adattaziun da relaziuns giuridicas ch’èn naschidas sut il dretg vegl Art. 7 Entrada en vigur da la lescha Art. 8 
+
+### Disposiziuns finalas dal quart chapitel dal tredeschavel titel 
+
+### A. Dretg transitoric Art. 1 B. Privilegi da concurs Art. 2 C. Entrada en vigur Art. 3 
+
+### Disposiziuns transitoricas dal ventgavel titel Disposiziuns finalas e transitoricas dal ventgaquatteravel fin al trentatraisavel titel 
+
+### A. Applitgabladad dal titel final Art. 1 B. Adattaziun da veglias societads al dretg nov 
 
 I. En general Art. 2
 
@@ -19487,7 +19485,7 @@ Abolì Art. 4
 
 I. Resalva da relaziuns extraordinarias Art. 5
 
-II. ... Art. 6
+II. … Art. 6
 
 ### D. Relaziuns da responsabladad dals associads Art. 7 E. Firmas commerzialas Art. 8 F. Vaglias ch’èn vegnidas emessas pli baud 
 
@@ -19500,15 +19498,17 @@ II. Aczias
 
 III. Cambialas e schecs Art. 12
 
-### G. Cuminanza dals crediturs Art. 13 H. Abolì Art. 14 J. Midada da la Lescha federala davart scussiun e concurs Art. 15 K. Relaziun tar la Lescha da bancas 
+### G. Cuminanza dals crediturs Art. 13 H. … Art. 14 J. Midada da la Lescha federala davart scussiun e concurs Art. 15 K. Relaziun tar la Lescha da bancas 
 
 I. Resalva generala Art. 16
 
 II. Midadas da singulas prescripziuns Art. 17
 
-### L. Aboliziun dal dretg civil federal Art. 18 M. Entrada en vigur da questa lescha Art. 19 Disposiziuns finalas dal ventgasisavel titel A. Titel final dal Cudesch civil svizzer Art. 1 
+### L. Aboliziun dal dretg civil federal Art. 18 M. Entrada en vigur da questa lescha Art. 19 
 
-### B. Adattaziuns al dretg nov
+### Disposiziuns finalas dal ventgasisavel titel
+
+## A. Titel final dal Cudesch civil svizzer Art. 1 B. Adattaziuns al dretg nov 
 
 I. En general Art. 2
 
@@ -19519,4 +19519,6 @@ II. Singulas disposiziuns
 - 3. Aczias cun dretg da votar Art. 5
 - 4. Maioritads qualifitgadas Art. 6
 
-### C. Midada da leschas federalas Art. 7 D. Referendum Art. 8 E. Entrada en vigur Art. 9 Disposiziuns finalas dal segund chapitel dal trentaquatteravel titel 
+### C. Midada da leschas federalas Art. 7 D. Referendum Art. 8 E. Entrada en vigur Art. 9 
+
+### Disposiziuns finalas dal segund chapitel dal trentaquatteravel titel 

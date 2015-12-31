@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20150701/de"
-version_date: "2015-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160101/de"
+version_date: "2016-01-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Juli 2015)
+vom 30. März 1911 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -22,8 +22,6 @@ nach Einsicht in die Botschaften des Bundesrates vom 3. März 1905 und <br>1. Ju
 beschliesst:
 
 [^preamble-1]: BBl 1905 II 1, 1909 III 725, 1911 I 845
-
-## Das Obligationenrecht
 
 ## Erste Abteilung: Allgemeine Bestimmungen
 
@@ -444,10 +442,12 @@ Der Kunde kann seinen Antrag zum Vertragsabschluss oder seine Annahmeerklärung 
 
 - a. [^art_40b-2] an seinem Arbeitsplatz, in Wohnräumen oder in deren unmittelbaren Umgebung;
 - b. in öffentlichen Verkehrsmitteln oder auf öffentlichen Strassen und Plätzen;
-- c. an einer Werbeveranstaltung, die mit einer Ausflugsfahrt oder einem ähnlichen Anlass verbunden war.
+- c. an einer Werbeveranstaltung, die mit einer Ausflugsfahrt oder einem ähnlichen Anlass verbunden war;
+- d. [^art_40b-3] am Telefon oder über vergleichbare Mittel der gleichzeitigen mündlichen Telekommunikation.
 
 [^art_40b-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Juli 1991 (AS 1991 846; BBl 1986 II 354).
 [^art_40b-2]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994 (AS 1993 3120; BBl 1993 I 805).
+[^art_40b-3]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
 
 ###### III. Ausnahmen
 
@@ -464,13 +464,15 @@ Der Kunde hat kein Widerrufsrecht, wenn er:
 
 ###### Art. 40*d*[^art_40d-1]
 
-<sup>1</sup> Der Anbieter muss den Kunden schriftlich über das Widerrufsrecht sowie über Form und Frist des Widerrufs unterrichten und ihm seine Adresse bekannt geben.
+<sup>1</sup> Der Anbieter muss den Kunden schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, über das Widerrufsrecht sowie über Form und Frist des Widerrufs unterrichten und ihm seine Adresse bekannt geben.[^art_40d-2]
 
 <sup>2</sup> Diese Angaben müssen datiert sein und die Identifizierung des Vertrags ermöglichen.
 
-<sup>3</sup> Sie sind dem Kunden so zu übergeben, dass er sie kennt, wenn er den Vertrag beantragt oder annimmt.
+<sup>3</sup> Sie sind dem Kunden so zu übermitteln, dass er sie kennt, wenn er den Vertrag beantragt oder annimmt.[^art_40d-3]
 
 [^art_40d-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990 (AS 1991 846; BBl 1986 II 354). Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994 (AS 1993 3120; BBl 1993 I 805).
+[^art_40d-2]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+[^art_40d-3]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
 
 ###### V. Widerruf
 
@@ -478,18 +480,21 @@ Der Kunde hat kein Widerrufsrecht, wenn er:
 
 ###### Art. 40*e*[^art_40e-1]
 
-<sup>1</sup> Der Kunde muss dem Anbieter den Widerruf schriftlich erklären.
+<sup>1</sup> Der Widerruf ist an keine Form gebunden. Der Nachweis des fristgemässen Widerrufs obliegt dem Kunden.[^art_40e-2]
 
-<sup>2</sup> Die Widerrufsfrist beträgt sieben Tage und beginnt, sobald der Kunde:
+<sup>2</sup> Die Widerrufsfrist beträgt 14 Tage und beginnt, sobald der Kunde:[^art_40e-3]
 
 - a. den Vertrag beantragt oder angenommen hat; und
 - b. von den Angaben nach Artikel 40*d* Kenntnis erhalten hat.
 
 <sup>3</sup> Der Beweis des Zeitpunkts, in dem der Kunde von den Angaben nach Artikel 40*d* Kenntnis erhalten hat, obliegt dem Anbieter.
 
-<sup>4</sup> Die Frist ist eingehalten, wenn die Widerrufserklärung am siebenten Tag der Post übergeben wird.
+<sup>4</sup> Die Frist ist eingehalten, wenn der Kunde am letzten Tag der Widerrufsfrist dem Anbieter seinen Widerruf mitteilt oder seine Widerrufserklärung der Post übergibt.[^art_40e-4]
 
 [^art_40e-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990 (AS 1991 846; BBl 1986 II 354). Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994 (AS 1993 3120; BBl 1993 I 805).
+[^art_40e-2]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+[^art_40e-3]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+[^art_40e-4]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
 
 ###### 2. Folgen
 
@@ -6008,25 +6013,30 @@ Der Vertrag bedarf zu seiner Gültigkeit der schriftlichen Form und hat folgende
 - 2. die Anzahl und die Art der Leistungen, zu denen sich der Beauftragte verpflichtet, sowie die Höhe der Vergütung und der Kosten, die mit jeder Leistung verbunden sind, namentlich die Einschreibegebühr;
 - 3. den Höchstbetrag der Entschädigung, die der Auftraggeber dem Beauftragten schuldet, wenn dieser bei der Vermittlung von oder an Personen aus dem Ausland die Kosten für die Rückreise getragen hat (Art. 406*b*);
 - 4. die Zahlungsbedingungen;
-- 5. das Recht des Auftraggebers, schriftlich und entschädigungslos innerhalb von sieben Tagen vom Vertrag zurückzutreten;
-- 6. das Verbot für den Beauftragten, vor Ablauf der Frist von sieben Tagen eine Zahlung entgegenzunehmen;
+- 5. [^art_406d-1] das Recht des Auftraggebers, schriftlich und entschädigungslos innerhalb von 14 Tagen seinen Antrag zum Vertragsabschluss oder seine Annahmeerklärung zu widerrufen;
+- 6. [^art_406d-2] das Verbot für den Beauftragten, vor Ablauf der Frist von 14 Tagen eine Zahlung entgegenzunehmen;
 - 7. das Recht des Auftraggebers, den Vertrag jederzeit entschädigungslos zu kündigen, unter Vorbehalt der Schadenersatzpflicht wegen Kündigung zur Unzeit.
 
-##### D. Inkrafttreten, <br>Rücktritt
+[^art_406d-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+[^art_406d-2]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
 
-###### Art. 406*e*
+##### D. Inkrafttreten, Widerruf, Kündigung
 
-<sup>1</sup> Der Vertrag tritt für den Auftraggeber erst sieben Tage nach Erhalt eines beidseitig unterzeichneten Vertragsdoppels in Kraft. Innerhalb dieser Frist kann der Auftraggeber dem Beauftragten schriftlich seinen Rücktritt vom Vertrag erklären. Ein im Voraus erklärter Verzicht auf dieses Recht ist unverbindlich. Die Postaufgabe der Rücktrittserklärung am siebten Tag der Frist genügt.
+###### Art. 406*e*[^art_406e-1]
 
-<sup>2</sup> Vor Ablauf der Frist von sieben Tagen darf der Beauftragte vom Auftraggeber keine Zahlung entgegennehmen.
+<sup>1</sup> Der Vertrag tritt für den Auftraggeber erst 14 Tage nach Erhalt eines beidseitig unterzeichneten Vertragsdoppels in Kraft. Vor Ablauf dieser Frist darf der Beauftragte vom Auftraggeber keine Zahlung entgegennehmen.
 
-<sup>3</sup> Tritt der Auftraggeber vom Vertrag zurück, so kann von ihm keine Entschädigung verlangt werden.
+<sup>2</sup> Innerhalb der Frist nach Absatz 1 kann der Auftraggeber seinen Antrag zum Vertragsabschluss oder seine Annahmeerklärung schriftlich widerrufen. Ein im Voraus erklärter Verzicht auf dieses Recht ist unverbindlich. Im Übrigen sind die Bestimmungen über die Widerrufsfolgen (Art. 40*f*) sinngemäss anwendbar.
 
-##### E. Rücktrittserklärung und Kündigung
+<sup>3</sup> Die Kündigung bedarf der Schriftform.
 
-###### Art. 406*f*
+[^art_406e-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
 
-Die Rücktrittserklärung und die Kündigung bedürfen der Schriftform.
+##### E. …
+
+###### Art. 406*f*[^art_406f-1]
+
+[^art_406f-1]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), mit Wirkung seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
 
 ##### F. Information <br>und Datenschutz
 
