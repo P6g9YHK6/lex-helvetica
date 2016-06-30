@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160101/de"
-version_date: "2016-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160701/de"
+version_date: "2016-07-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Januar 2016)
+vom 30. März 1911 (Stand am 1. Juli 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -590,7 +590,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 ###### Art. 48[^art_48-1]
 
-[^art_48-1]: Aufgehoben durch Art. 21 Abs. 1 des BG vom 30. Sept. 1943 über den unlauteren Wettbewerb, mit Wirkung seit 1. März 1945 [BS 2 951].
+[^art_48-1]: Aufgehoben durch Art. 21 Abs. 1 des BG vom 30. Sept. 1943 über den unlauteren Wettbewerb, mit Wirkung seit 1. März 1945 (BS 2 951).
 
 ###### 3. Bei Verletzung der <br>Persönlichkeit
 
@@ -2376,7 +2376,7 @@ Im Übrigen finden auf den Grundstückkauf die Bestimmungen über den Fahrniskau
 
 ###### Art. 226*e*[^art_226e-1]
 
-[^art_226e-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990 (AS 1991 974; BBl 1989 III 1233, 1990 I 120).
+[^art_226e-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 (AS 1962 1047; BBl 1960 I 523). Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990, mit Wirkung seit 1. Juli 1991 (AS 1991 974; BBl 1989 III 1233, 1990 I 120).
 
 ###### Art. 226*f* –226*k*[^art_226f-1]
 
@@ -7068,7 +7068,7 @@ Haben mehrere eine Sache, deren Rechtsverhältnisse streitig oder unklar sind, z
 <sup>4</sup> Die gleiche Regelung gilt bei eingetragenen Partnerschaften sinngemäss.[^art_494-2]
 
 [^art_494-1]: Aufgehoben durch Ziff. I des BG vom 17. Juni 2005 (Bürgschaften. Zustimmung des Ehegatten), mit Wirkung seit 1. Dez. 2005 (AS 2005 5097; BBl 2004 4955 4965).
-[^art_494-2]: Aufgehoben durch Ziff. II 2 des BG vom 5. Okt. 1984 über die Änderung des ZGB (AS 1986 122; BBl 1979 II 1191). Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^art_494-2]: Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 
 #### B. Inhalt
 
@@ -8166,11 +8166,11 @@ Schliesst der Kommanditär für die Gesellschaft Geschäfte ab, ohne ausdrückli
 
 Ist die Gesellschaft vor der Eintragung in das Handelsregister im Verkehr aufgetreten, so haftet der Kommanditär für die bis zur Eintragung entstandenen Verbindlichkeiten Dritten gegenüber gleich einem unbeschränkt haftenden Gesellschafter, wenn er nicht beweist, dass ihnen die Beschränkung seiner Haftung bekannt war.
 
-###### III. Name des Kommanditärs in der Firma
+###### III. …
 
-###### Art. 607
+###### Art. 607[^art_607-1]
 
-Ist der Name des Kommanditärs in die Firma der Gesellschaft aufgenommen worden, so haftet dieser den Gesellschaftsgläubigern wie ein unbeschränkt haftender Gesellschafter.
+[^art_607-1]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015 (Firmenrecht), mit Wirkung seit 1. Juli 2016 (AS 2016 1507; BBl 2014 9305).
 
 ###### IV. Umfang <br>der Haftung
 
@@ -8567,7 +8567,7 @@ Der Gegenstand von Sacheinlagen und die dafür ausgegebenen Aktien, der Gegensta
 
 <sup>4</sup> Das Klagerecht erlischt, wenn die Klage nicht spätestens drei Monate nach der Veröffentlichung im Schweizerischen Handelsamtsblatt angehoben wird.
 
-[^art_643-1]: Zweiter Satz aufgehoben durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^art_643-1]: Zweiter Satz aufgehoben durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 
 ###### II. Vor der <br>Eintragung ausgegebene Aktien
 
@@ -10237,7 +10237,7 @@ Jedes Mitglied des Verwaltungsrates kann unter Angabe der Gründe vom Präsident
 
 Wird die Gesellschaft beim Abschluss eines Vertrages durch diejenige Person vertreten, mit der sie den Vertrag abschliesst, so muss der Vertrag schriftlich abgefasst werden. Dieses Erfordernis gilt nicht für Verträge des laufenden Geschäfts, bei denen die Leistung der Gesellschaft den Wert von 1000 Franken nicht übersteigt.
 
-[^art_718b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733, BBl 1983 II 745). Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^art_718b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733, BBl 1983 II 745). Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 
 ###### 4. Zeichnung
 
@@ -13118,11 +13118,11 @@ Wer zur Anmeldung einer Eintragung in das Handelsregister verpflichtet ist und d
 
 <sup>1</sup> Wer als alleiniger Inhaber ein Geschäft betreibt, muss den wesentlichen Inhalt seiner Firma aus dem Familiennamen mit oder ohne Vornamen bilden.
 
-<sup>2</sup> …[^art_945-1]
+<sup>2</sup> Enthält die Firma weitere Familiennamen, so muss aus ihr hervorgehen, welches der Familienname des Inhabers ist.[^art_945-1]
 
 <sup>3</sup> Der Firma darf kein Zusatz beigefügt werden, der ein Gesellschaftsverhältnis andeutet.
 
-[^art_945-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
+[^art_945-1]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Firmenrecht), in Kraft seit 1. Juli 2016 (AS 2016 1507; BBl 2014 9305).
 
 ###### 2. Ausschliesslichkeit der <br>eingetragenen Firma
 
@@ -13137,51 +13137,33 @@ Wer zur Anmeldung einer Eintragung in das Handelsregister verpflichtet ist und d
 [^art_946-1]: Heute: Firma.
 [^art_946-2]: Heute: Firma.
 
-##### III. Gesellschaftsfirmen
+###### Art. 947 und 948[^art_947-1]
 
-###### 1. Kollektiv-, Kommandit- <br>und Kommanditaktiengesellschaft
-
-###### a. Bildung der Firma
-
-###### Art. 947
-
-<sup>1</sup> Die Firma einer Kollektivgesellschaft muss, sofern nicht sämtliche Gesellschafter namentlich aufgeführt werden, den Familiennamen wenigstens eines der Gesellschafter mit einem das Gesellschaftsverhältnis andeutenden Zusatz enthalten.
-
-<sup>2</sup> Bei Aufnahme weiterer Gesellschafter kann die Kollektivgesellschaft ihre Firma unverändert beibehalten.
-
-<sup>3</sup> Die Firma einer Kommanditgesellschaft oder Kommanditaktiengesellschaft muss den Familiennamen wenigstens eines unbeschränkt haftenden Gesellschafters mit einem das Gesellschaftsverhältnis andeutenden Zusatz enthalten.
-
-<sup>4</sup> Die Namen anderer Personen als der unbeschränkt haftenden Gesellschafter dürfen in der Firma einer Kollektivgesellschaft, Kommanditgesellschaft oder Kommanditaktiengesellschaft nicht enthalten sein.
-
-###### b. Änderung <br>der Firma
-
-###### Art. 948
-
-<sup>1</sup> Wenn eine Person, deren Familienname in der Firma einer Kollektivgesellschaft, Kommanditgesellschaft oder Kommanditaktiengesellschaft enthalten ist, aus der Gesellschaft ausscheidet, so darf auch mit Einwilligung dieser Person oder ihrer Erben ihr Name in der Gesellschaftsfirma nicht beibehalten werden.
-
-<sup>2</sup> Ausnahmen können bewilligt werden, wenn das Gesellschaftsverhältnis durch eine verwandtschaftliche Beziehung ausgedrückt ist, solange wenigstens unter zwei unbeschränkt haftenden Gesellschaftern noch eine Verwandtschaft oder Schwägerschaft besteht und einer von ihnen den in der Firma enthaltenen Familiennamen trägt.
+[^art_947-1]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015 (Firmenrecht), mit Wirkung seit 1. Juli 2016 (AS 2016 1507; BBl 2014 9305). Siehe jedoch die UeB dieser Änd. am Schluss des Textes.
 
 ###### Art. 949[^art_949-1]
 
 [^art_949-1]: Aufgehoben durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 
-###### 2. Aktiengesellschaft, Gesellschaft mit beschränkter Haftung und Genossenschaft
+##### III. Gesellschaftsfirmen
+
+###### 1. Bildung der Firma
 
 ###### Art. 950[^art_950-1]
 
-Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften können unter Wahrung der allgemeinen Grundsätze der Firmenbildung ihre Firma frei wählen. In der Firma muss die Rechtsform angegeben werden.
+<sup>1</sup> Handelsgesellschaften und Genossenschaften können unter Wahrung der allgemeinen Grundsätze der Firmenbildung ihre Firma frei wählen. In der Firma muss die Rechtsform angegeben werden.
 
-[^art_950-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+<sup>2</sup> Der Bundesrat legt fest, welche Abkürzungen der Rechtsformen zulässig sind.
 
-###### 3. Ausschliesslichkeit der eingetragenen Firma
+[^art_950-1]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Firmenrecht), in Kraft seit 1. Juli 2016 (AS 2016 1507; BBl 2014 9305).
+
+###### 2. Ausschliesslichkeit der eingetragenen Firma
 
 ###### Art. 951[^art_951-1]
 
-<sup>1</sup> Die Vorschriften über die Ausschliesslichkeit der eingetragenen Firma von Einzelunternehmen gelten auch für die Firma der Kollektivgesellschaft, der Kommanditgesellschaft und der Kommanditaktiengesellschaft.
+Die Firma einer Handelsgesellschaft oder einer Genossenschaft muss sich von allen in der Schweiz bereits eingetragenen Firmen von Handelsgesellschaften und Genossenschaften deutlich unterscheiden.
 
-<sup>2</sup> Die Firmen der Aktiengesellschaften, der Gesellschaften mit beschränkter Haftung und der Genossenschaften müssen sich von allen in der Schweiz bereits eingetragenen Firmen von Gesellschaften in einer dieser Rechtsformen deutlich unterscheiden.
-
-[^art_951-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^art_951-1]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Firmenrecht), in Kraft seit 1. Juli 2016 (AS 2016 1507; BBl 2014 9305). Siehe jedoch die UeB dieser Änd. am Schluss des Textes.
 
 ##### IV. Zweigniederlassungen
 
@@ -13191,13 +13173,11 @@ Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaf
 
 <sup>2</sup> Die Firma der Zweigniederlassung eines Unternehmens, dessen Sitz sich im Auslande befindet, muss überdies den Ort der Hauptniederlassung, den Ort der Zweigniederlassung und die ausdrückliche Bezeichnung als solche enthalten.
 
-##### V. Übernahme eines Geschäftes
+##### V. …
 
-###### Art. 953
+###### Art. 953[^art_953-1]
 
-<sup>1</sup> Wer ein Geschäft übernimmt, ist an die Vorschriften gebunden, die für die Bildung und die Führung einer Firma aufgestellt sind.
-
-<sup>2</sup> Der Übernehmer darf jedoch mit ausdrücklicher oder stillschweigender Zustimmung der früheren Inhaber oder ihrer Erben die bisherige Firma weiterführen, sofern in einem Zusatz das Nachfolgeverhältnis zum Ausdruck gebracht und der neue Inhaber genannt wird.
+[^art_953-1]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015 (Firmenrecht), mit Wirkung seit 1. Juli 2016 (AS 2016 1507; BBl 2014 9305).
 
 ##### VI. Namensänderung
 
@@ -13988,7 +13968,7 @@ Wer sich durch Verträge verpflichten kann, ist wechselfähig.
 
 ##### B. Gezogener Wechsel
 
-I. Ausstellung und Form des gezogenen Wechsels
+##### I. Ausstellung und Form des gezogenen Wechsels
 
 ###### 1. Erfordernisse
 
@@ -14077,7 +14057,7 @@ Wer auf einem Wechsel seine Unterschrift als Vertreter eines anderen setzt, ohne
 
 Wenn ein Wechsel, der bei der Begebung unvollständig war, den getroffenen Vereinbarungen zuwider ausgefüllt worden ist, so kann die Nichteinhaltung dieser Vereinbarungen dem Inhaber nicht entgegengesetzt werden, es sei denn, dass er den Wechsel in bösem Glauben erworben hat oder ihm beim Erwerb eine grobe Fahrlässigkeit zur Last fällt.
 
-II. Indossament
+##### II. Indossament
 
 ###### 1. Übertragbarkeit
 
@@ -14169,7 +14149,7 @@ Wer aus dem Wechsel in Anspruch genommen wird, kann dem Inhaber keine Einwendung
 
 <sup>2</sup> Bis zum Beweis des Gegenteils wird vermutet, dass ein nicht datiertes Indossament vor Ablauf der für die Erhebung des Protestes bestimmten Frist auf den Wechsel gesetzt worden ist.
 
-III. Annahme
+##### III. Annahme
 
 ###### 1. Recht zur Vorlegung
 
@@ -14249,7 +14229,7 @@ Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Hä
 
 <sup>2</sup> Hat der Bezogene jedoch dem Inhaber oder einer Person, deren Unterschrift sich auf dem Wechsel befindet, die Annahme schriftlich mitgeteilt, so haftet er diesen nach dem Inhalt seiner Annahmeerklärung.
 
-IV. Wechselbürgschaft
+##### IV. Wechselbürgschaft
 
 ###### 1. Wechselbürgen
 
@@ -14281,7 +14261,7 @@ IV. Wechselbürgschaft
 
 <sup>3</sup> Der Wechselbürge, der den Wechsel bezahlt, erwirbt die Rechte aus dem Wechsel gegen denjenigen, für den er sich verbürgt hat, und gegen alle, die diesem wechselmässig haften.
 
-V. Verfall
+##### V. Verfall
 
 ###### 1. Im <br>Allgemeinen
 
@@ -14333,7 +14313,7 @@ V. Verfall
 
 <sup>4</sup> Die Vorschriften dieses Artikels finden keine Anwendung wenn sich aus einem Vermerk im Wechsel oder sonst aus dessen Inhalt ergibt, dass etwas anderes beabsichtigt war.
 
-VI. Zahlung
+##### VI. Zahlung
 
 ###### 1. Vorlegung <br>zur Zahlung
 
@@ -14383,7 +14363,7 @@ VI. Zahlung
 
 Wird der Wechsel nicht innerhalb der im Artikel 1028 bestimmten Frist zur Zahlung vorgelegt, so kann der Schuldner die Wechselsumme bei der zuständigen Behörde auf Gefahr und Kosten des Inhabers hinterlegen.
 
-VII. Rückgriff mangels Annahme und mangels Zahlung
+##### VII. Rückgriff mangels Annahme und mangels Zahlung
 
 ###### 1. Rückgriff <br>des Inhabers
 
@@ -14617,7 +14597,7 @@ verliert der Inhaber seine Rechte gegen die Indossanten, den Aussteller und alle
 
 <sup>3</sup> Ein solcher Anspruch besteht dagegen nicht gegen die Indossanten, deren wechselmässige Verbindlichkeit erloschen ist.
 
-VIII. Übergang der Deckung
+##### VIII. Übergang der Deckung
 
 ###### Art. 1053
 
@@ -14627,7 +14607,7 @@ VIII. Übergang der Deckung
 
 <sup>3</sup> Der Bezogene darf, sobald der Konkurs veröffentlicht oder ihm die Abtretung angezeigt ist, nur an den gehörig ausgewiesenen Inhaber gegen Rückgabe des Wechsels Zahlung leisten.
 
-IX. Ehreneintritt
+##### IX. Ehreneintritt
 
 ###### 1. Allgemeine Vorschriften
 
@@ -14711,7 +14691,7 @@ Weist der Inhaber die Ehrenzahlung zurück, so verliert er den Rückgriff gegen 
 
 <sup>3</sup> Sind mehrere Ehrenzahlungen angeboten, so gebührt derjenigen der Vorzug, durch welche die meisten Wechselverpflichteten frei werden. Wer entgegen dieser Vorschrift in Kenntnis der Sachlage zu Ehren zahlt, verliert den Rückgriff gegen diejenigen, die sonst frei geworden wären.
 
-X. Ausfertigung mehrerer Stücke eines Wechsels <br>(Duplikate), Wechselabschriften (Wechselkopien)
+##### X. Ausfertigung mehrerer Stücke eines Wechsels <br>(Duplikate), Wechselabschriften (Wechselkopien)
 
 ###### 1. Ausfertigungen
 
@@ -14766,7 +14746,7 @@ X. Ausfertigung mehrerer Stücke eines Wechsels <br>(Duplikate), Wechselabschrif
 
 <sup>3</sup> Enthält die Urschrift nach dem letzten, vor Anfertigung der Abschrift daraufgesetzten Indossament den Vermerk «von hier ab gelten Indossamente nur noch auf der Abschrift» oder einen gleichbedeutenden Vermerk, so ist ein später auf die Urschrift gesetztes Indossament nichtig.
 
-XI. Änderungen des Wechsels
+##### XI. Änderungen des Wechsels
 
 ###### Art. 1068
 
@@ -14800,7 +14780,7 @@ Die Verjährung wird durch Anhebung der Klage, durch Einreichung des Betreibungs
 
 <sup>2</sup> Mit der Unterbrechung der Verjährung beginnt eine neue Verjährungsfrist von gleicher Dauer zu laufen.
 
-XIII. Kraftloserklärung
+##### XIII. Kraftloserklärung
 
 ###### 1. Vorsorgliche Massnahmen
 
@@ -14880,7 +14860,7 @@ Erachtet der Richter die Darstellung des Gesuchstellers über den frühern Besit
 
 <sup>2</sup> Die Sicherheit haftet dem gutgläubigen Erwerber des Wechsels. Sie wird frei, wenn der Wechsel kraftlos erklärt wird oder die Ansprüche aus ihm sonst erlöschen.
 
-XIV. Allgemeine Vorschriften
+##### XIV. Allgemeine Vorschriften
 
 ###### 1. Fristbestimmungen
 
@@ -14926,7 +14906,7 @@ Weder gesetzliche noch richterliche Respekttage werden anerkannt.
 
 <sup>3</sup> Die Unterschrift des Blinden muss beglaubigt sein.
 
-XV. Geltungsbereich der Gesetze
+##### XV. Geltungsbereich der Gesetze
 
 ###### 1. Wechselfähigkeit
 
@@ -16145,15 +16125,41 @@ Die Bestimmung dieser Änderung gilt vom ersten Geschäftsjahr an, das mit dem I
 
 <sup>2</sup> Die Frist für die Verwirkung der Vermögensrechte (Art. 697*m* Abs. 3) läuft in diesem Fall sechs Monate nach Inkrafttreten der Änderung vom 12. Dezember 2014 ab.
 
+## Übergangsbestimmungen der Änderung <br>vom 25. September 2015[^übergangsbestimmungen_der_änderung_vom_2-2]
+
+[^übergangsbestimmungen_der_änderung_vom_2-2]: AS 2016 1507; BBl 2014 9305
+
+### A. Allgemeine Regel
+
+#### Art. 1
+
+<sup>1</sup> Die Artikel 1–4 des Schlusstitels des Zivilgesetzbuches[^art_1-4] gelten für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
+
+<sup>2</sup> Die Bestimmungen der Änderung vom 25. September 2015 werden mit ihrem Inkrafttreten auf bestehende Rechtseinheiten anwendbar.
+
+[^art_1-4]: SR 210
+
+### B. Anpassung eingetragener Firmen
+
+#### Art. 2
+
+Kollektiv-, Kommandit- und Kommanditaktiengesellschaften, die im Zeitpunkt des Inkrafttretens der Änderung vom 25. September 2015 im Handelsregister eingetragen sind und deren Firma den Vorschriften dieser Änderung vom 25. September 2015 nicht entspricht, können ihre Firma unverändert fortführen, solange die Artikel 947 und 948 des bisherigen Rechts keine Änderung erfordern.
+
+### C. Ausschliesslichkeit der eingetragenen Firma
+
+#### Art. 3
+
+Wurde die Firma einer Kollektiv-, Kommandit- oder Kommanditaktiengesellschaft vor dem Inkrafttreten der Änderung vom 25. September 2015 ins Handelsregister eingetragen, so beurteilt sich ihre Ausschliesslichkeit nach Artikel 946 des geltenden und nach Artikel 951 des bisherigen Rechts.
+
 ## Schlussbestimmungen zum VIII. Titel <br>und zum VIIIbis. Titel[^schlussbestimmungen_zum_viii_titel_und_z-1]
 
 [^schlussbestimmungen_zum_viii_titel_und_z-1]: Eingefügt durch Ziff. II des BG vom 15. Dez. 1989, in Kraft seit 1. Juli 1990 (AS 1990 802; BBl 1985 I 1389).
 
 ### Art. 1
 
-Der Bundesbeschluss vom 30. Juni 1972[^art_1-4] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
+Der Bundesbeschluss vom 30. Juni 1972[^art_1-5] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
 
-[^art_1-4]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
+[^art_1-5]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
 
 ### Art. 2–4
 
@@ -16181,9 +16187,9 @@ Der Bundesbeschluss vom 30. Juni 1972[^art_1-4] über Massnahmen gegen Missbräu
 
 #### Art. 1
 
-…[^art_1-5]
+…[^art_1-6]
 
-[^art_1-5]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
+[^art_1-6]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
 
 ### Änderung <br>des ZGB
 
@@ -16324,9 +16330,9 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 #### Art. 1
 
-Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-6] finden auch Anwendung auf dieses Gesetz.
+Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-7] finden auch Anwendung auf dieses Gesetz.
 
-[^art_1-6]: SR 210
+[^art_1-7]: SR 210
 
 ### B. Anpassung <br>alter Gesellschaften an das neue Recht
 
@@ -16493,9 +16499,9 @@ Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zi
 
 #### Art. 1
 
-Der Schlusstitel des Zivilgesetzbuches[^art_1-7] gilt für dieses Gesetz.
+Der Schlusstitel des Zivilgesetzbuches[^art_1-8] gilt für dieses Gesetz.
 
-[^art_1-7]: SR 210
+[^art_1-8]: SR 210
 
 ### B. Anpassung an das neue Recht
 
@@ -16576,8 +16582,8 @@ Der Bundesrat bestimmt das Inkrafttreten.
 - 4. Mit dem Inkrafttreten dieses Gesetzes werden die widersprechenden Bestimmungen, insbesondere die Verordnung des Bundesrates vom 20. Februar 1918[^schlussbestimmungen_zum_zweiten_abschnit-4] betreffend die Gläubigergemeinschaft bei Anleihensobligationen, aufgehoben.
 - 5. Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-Inhaltsverzeichnis
-
 [^schlussbestimmungen_zum_zweiten_abschnit-2]: Die Änderungen können unter AS 1949 I 791 konsultiert werden.
 [^schlussbestimmungen_zum_zweiten_abschnit-3]: Die Änderungen können unter AS 1949 I 791 konsultiert werden.
 [^schlussbestimmungen_zum_zweiten_abschnit-4]: [AS 34 231, 35 297, 36 623 893]
+
+## Inhaltsverzeichnis

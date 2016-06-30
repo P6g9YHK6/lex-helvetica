@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160101/it"
-version_date: "2016-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160701/it"
+version_date: "2016-07-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° gennaio 2016)
+del 30 marzo 1911 (Stato 1° luglio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -591,7 +591,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 ###### Art. 48[^art_48-1]
 
-[^art_48-1]: Abrogato dall’art. 21 cpv. 1 della LF del 30 set. 1943 sulla concorrenza sleale, con effetto dal 1° marzo 1945 (CS 2 935).
+[^art_48-1]: Abrogato dall’art. 21 cpv. 1 della LF del 30 set. 1943 sulla concorrenza sleale, con effetto dal 1° mar. 1945 (CS 2 935).
 
 ###### 3. Lesione alla personalità
 
@@ -4342,7 +4342,7 @@ Dopo il parto la lavoratrice ha diritto a un congedo di maternità di almeno 14 
 <sup>5</sup> Su richiesta, il datore di lavoro deve fornire all’Ufficio centrale del 2° pilastro i dati di cui dispone adatti a reperire gli aventi diritto di averi dimenticati o gli istituti che gestiscono simili averi.[^art_331-2]
 
 [^art_331-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2431).
-[^art_331-2]: Introdotto giusta il n. II 2 della LF del 18 dicembre 1998, in vigore dal 1° maggio 1999 (RU 1999 1384; FF 1998 4409)
+[^art_331-2]: Introdotto giusta il n. II 2 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 (RU 1999 1384; FF 1998 4409)
 
 ###### II. Inizio e fine della previdenza
 
@@ -4395,7 +4395,7 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 - a. gli scopi per i quali la costituzione in pegno è ammessa e il concetto di «proprietà di un’abitazione ad uso proprio»;
 - b. le condizioni da soddisfare per costituire in pegno quote di partecipazione a una cooperativa di costruzione di abitazioni o forme analoghe di partecipazione.
 
-[^art_331d-1]: Introdotto dal n. II della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995(RU 1994 3272; FF 1992 VI 209).
+[^art_331d-1]: Introdotto dal n. II della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 3272; FF 1992 VI 209).
 [^art_331d-2]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 [^art_331d-3]: RS 831.40
 
@@ -5428,36 +5428,63 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 
 <sup>1</sup> Alle disposizioni seguenti non può essere derogato a svantaggio del datore di lavoro o del lavoratore mediante accordo, contratto normale o contratto collettivo di lavoro:
 
-| articolo 321*c* | capoverso 1 (lavoro straordinario); |
-|---|---|
-| articolo 323 | capoverso 4 (anticipazioni); |
-| articolo 323*b* | capoverso 2 (compensazione con crediti); |
-| articolo 325 | capoverso 2 (cessione e costituzione in pegno di crediti di salario); |
-| articolo 326 | capoverso 2 (affidamento di lavoro); |
-| articolo 329*d* | capoversi 2 e 3 (salario relativo alle vacanze); |
-| articolo 331 | capoversi 1 e 2 (devoluzioni a scopo di previdenza a favore del personale); |
-| articolo 331*b* | (cessione e costituzione in pegno di crediti in prestazioni di previdenza); |
-| …[^art_361-1] |  |
-| articolo 334 | capoverso 3 (disdetta del rapporto di lavoro dilunga durata); |
-| articolo 335 | (disdetta del rapporto di lavoro); |
-| articolo 335*i* | (obbligo di negoziazione) |
-| articolo 335*k*[^art_361-2] | (piano sociale durante un fallimento o una procedura concordataria) |
-| articolo 336 | capoverso 1 (disdetta abusiva); |
-| articolo 336*a* | (indennità in caso di disdetta abusiva); |
-| articolo 336*b* | (indennità, procedura); |
-| articolo 336*d* | (disdetta in tempo inopportuno da parte del lavoratore); |
-| articolo 337 | capoversi 1 e 2 (risoluzione immediata per cause gravi); |
-| articolo 337*b* | capoverso 1 (conseguenze della risoluzione giustificata); |
-| articolo 337*d* | (conseguenze del mancato inizio o dell’abbandono ingiustificato dell’impiego); |
-| articolo 339 | capoverso 1 (esigibilità dei crediti); |
-| articolo 339*a* | (obbligo di restituzione); |
-| articolo 340*b* | capoversi 1 e 2 (effetti della contravvenzione al divieto di concorrenza); |
-| articolo 342 | capoverso 2 (effetti di diritto civile del diritto pubblico); |
-| …[^art_361-3] |  |
-| articolo 346 | (disdetta anticipata del rapporto di tirocinio); |
-| articolo 349*c* | capoverso 3 (impedimento di viaggiare); |
-| articolo 350 | (caso speciale di disdetta); |
-| articolo 350*a* | capoverso 2 (obbligo di restituzione).[^art_361-4] |
+articolo 321*c* capoverso 1 (lavoro straordinario);
+
+articolo 323 capoverso 4 (anticipazioni);
+
+articolo 323*b* capoverso 2 (compensazione con crediti);
+
+articolo 325 capoverso 2 (cessione e costituzione in pegno di crediti di salario);
+
+articolo 326 capoverso 2 (affidamento di lavoro);
+
+articolo 329*d* capoversi 2 e 3 (salario relativo alle vacanze);
+
+articolo 331 capoversi 1 e 2 (devoluzioni a scopo di previdenza a favore del personale);
+
+articolo 331*b* (cessione e costituzione in pegno di crediti in prestazioni di previdenza);
+
+…[^art_361-1]
+
+articolo 334 capoverso 3 (disdetta del rapporto di lavoro dilunga durata);
+
+articolo 335 (disdetta del rapporto di lavoro);
+
+articolo 335*i* (obbligo di negoziazione)
+
+articolo 335*k*[^art_361-2] (piano sociale durante un fallimento o una procedura concordataria)
+
+articolo 336 capoverso 1 (disdetta abusiva);
+
+articolo 336*a* (indennità in caso di disdetta abusiva);
+
+articolo 336*b* (indennità, procedura);
+
+articolo 336*d* (disdetta in tempo inopportuno da parte del lavoratore);
+
+articolo 337 capoversi 1 e 2 (risoluzione immediata per cause gravi);
+
+articolo 337*b* capoverso 1 (conseguenze della risoluzione giustificata);
+
+articolo 337*d* (conseguenze del mancato inizio o dell’abbandono ingiustificato dell’impiego);
+
+articolo 339 capoverso 1 (esigibilità dei crediti);
+
+articolo 339*a* (obbligo di restituzione);
+
+articolo 340*b* capoversi 1 e 2 (effetti della contravvenzione al divieto di concorrenza);
+
+articolo 342 capoverso 2 (effetti di diritto civile del diritto pubblico);
+
+…[^art_361-3]
+
+articolo 346 (disdetta anticipata del rapporto di tirocinio);
+
+articolo 349*c* capoverso 3 (impedimento di viaggiare);
+
+articolo 350 (caso speciale di disdetta);
+
+articolo 350*a* capoverso 2 (obbligo di restituzione).[^art_361-4]
 
 <sup>2</sup> Sono nulli gli accordi e le clausole di contratti normali e contratti collettivi di lavoro deroganti alle disposizioni surriferite a svantaggio del datore di lavoro o del lavoratore.
 
@@ -5472,62 +5499,115 @@ Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360
 
 <sup>1</sup> Alle disposizioni seguenti non può essere derogato a svantaggio del lavoratore mediante accordo, contratto normale o contratto collettivo di lavoro:
 
-| articolo 321*e* | (responsabilità del lavoratore); |
-|---|---|
-| articolo 322*a* | capoversi 2 e 3 (partecipazione al risultato dell’esercizio); |
-| articolo 322*b* | capoversi 1 e 2 (inizio del diritto di provvigione); |
-| articolo 322*c* | (rendiconto della provvigione); |
-| articolo 323*b* | capoverso 1 secondo periodo (rendiconto del salario); |
-| articolo 324 | (salario in caso di mora del datore di lavoro); |
-| articolo 324*a* | capoversi 1 e 3 (salario in caso di impedimento del lavoratore); |
-| articolo 324*b* | (salario in caso di assicurazione obbligatoria del lavoratore); |
-| articolo 326 | capoversi 1, 3 e 4 (affidamento di lavoro a cottimo); |
-| articolo 326*a* | (salario per lavoro a cottimo); |
-| articolo 327*a* | capoverso 1 (rimborso delle spese in generale); |
-| articolo 327*b* | capoverso 1 (rimborso delle spese per uso di veicoli a motore); |
-| articolo 327*c* | capoverso 2 (anticipazioni per spese); |
-| articolo 328 | (protezione della personalità del lavoratore in generale); |
-| articolo 328*a* | (protezione della personalità del lavoratore in caso di comunione domestica); |
-| articolo 328*b* | (protezione della personalità nel trattamento di dati personali)[^art_362-1] |
-| articolo 329 | capoversi 1, 2 e 3 (tempo libero); |
-| articolo 329*a* | capoversi 1 e 3 (durata delle vacanze); |
-| articolo 329*b* | capoversi 2 e 3 (riduzione delle vacanze); |
-| articolo 329*c* | (continuità e data delle vacanze); |
-| articolo 329*d* | capoverso 1 (salario relativo alle vacanze); |
-| articolo 329*e* | capoversi 1 e 3 (congedo giovanile);[^art_362-2] |
-| articolo 329*f* | (congedo di maternità);[^art_362-3] |
-| articolo 330 | capoversi 1, 3 e 4 (cauzione); |
-| articolo 330*a* | (attestato); |
-| articolo 331 | capoversi 3 e 4 (contributi e obbligo di informazione nel campo della previdenza a favore del personale); |
-| articolo 331*a* | (inizio e fine della previdenza);[^art_362-4] |
-| …[^art_362-5] |  |
-| articolo 332 | capoverso 4 (compenso in caso d’invenzione); |
-| articolo 333 | capoverso 3 (responsabilità in caso di trasferimento del rapporto di lavoro); |
-| articolo 335*i*[^art_362-6] | (obbligo di negoziazione) |
-| articolo 335*j*[^art_362-7] | (elaborazione del piano sociale da parte di un tribunale arbitrale) |
-| articolo 336 | capoverso 2 (disdetta abusiva da parte del datore di lavoro); |
-| articolo 336*c* | (disdetta in tempo inopportuno da parte del datore di lavoro); |
-| articolo 337*a* | (risoluzione immediata per insolvenza del datore di lavoro); |
-| articolo 337*c* | capoverso 1 (conseguenze del licenziamento ingiustificato); |
-| articolo 338 | (morte del lavoratore); |
-| articolo 338*a* | (morte del datore di lavoro); |
-| articolo 339*b* | (presupposti dell’indennità di partenza); |
-| articolo 339*d* | (prestazioni sostitutive); |
-| articolo 340 | capoverso 1 (presupposti del divieto di concorrenza); |
-| articolo 340*a* | capoverso 1 (limitazioni del divieto di concorrenza); |
-| articolo 340*c* | (cessazione del divieto di concorrenza); |
-| articolo 341 | capoverso 1 (irrinunciabilità); |
-| articolo 345*a* | (obblighi del maestro di tirocinio[^art_362-8]); |
-| articolo 346*a* | (attestato di tirocinio); |
-| articolo 349*a* | capoverso 1 (salario del commesso viaggiatore); |
-| articolo 349*b* | capoverso 3 (pagamento della provvigione); |
-| articolo 349*c* | capoverso 1 (salario in caso d’impedimento di <br>viaggiare); |
-| articolo 349*e* | capoverso 1 (diritto di ritenzione del commesso <br>viaggiatore); |
-| articolo 350*a* | capoverso 1 (provvigione alla fine del rapporto <br>d’impiego); |
-| articolo 352*a* | capoverso 3 (responsabilità del lavoratore a <br>domicilio); |
-| articolo 353 | (accettazione del prodotto del lavoro); |
-| articolo 353*a* | (pagamento del salario); |
-| articolo 353*b* | capoverso 1 (salario in caso di impedimento al <br>lavoro).[^art_362-9] |
+articolo 321*e* (responsabilità del lavoratore);
+
+articolo 322*a* capoversi 2 e 3 (partecipazione al risultato dell’esercizio);
+
+articolo 322*b* capoversi 1 e 2 (inizio del diritto di provvigione);
+
+articolo 322*c* (rendiconto della provvigione);
+
+articolo 323*b* capoverso 1 secondo periodo (rendiconto del salario);
+
+articolo 324 (salario in caso di mora del datore di lavoro);
+
+articolo 324*a* capoversi 1 e 3 (salario in caso di impedimento del lavoratore);
+
+articolo 324*b* (salario in caso di assicurazione obbligatoria del lavoratore);
+
+articolo 326 capoversi 1, 3 e 4 (affidamento di lavoro a cottimo);
+
+articolo 326*a* (salario per lavoro a cottimo);
+
+articolo 327*a* capoverso 1 (rimborso delle spese in generale);
+
+articolo 327*b* capoverso 1 (rimborso delle spese per uso di veicoli a motore);
+
+articolo 327*c* capoverso 2 (anticipazioni per spese);
+
+articolo 328 (protezione della personalità del lavoratore in generale);
+
+articolo 328*a* (protezione della personalità del lavoratore in caso di comunione domestica);
+
+articolo 328*b* (protezione della personalità nel trattamento di dati personali)[^art_362-1]
+
+articolo 329 capoversi 1, 2 e 3 (tempo libero);
+
+articolo 329*a* capoversi 1 e 3 (durata delle vacanze);
+
+articolo 329*b* capoversi 2 e 3 (riduzione delle vacanze);
+
+articolo 329*c* (continuità e data delle vacanze);
+
+articolo 329*d* capoverso 1 (salario relativo alle vacanze);
+
+articolo 329*e* capoversi 1 e 3 (congedo giovanile);[^art_362-2]
+
+articolo 329*f* (congedo di maternità);[^art_362-3]
+
+articolo 330 capoversi 1, 3 e 4 (cauzione);
+
+articolo 330*a* (attestato);
+
+articolo 331 capoversi 3 e 4 (contributi e obbligo di informazione nel campo della previdenza a favore del personale);
+
+articolo 331*a* (inizio e fine della previdenza);[^art_362-4]
+
+…[^art_362-5]
+
+articolo 332 capoverso 4 (compenso in caso d’invenzione);
+
+articolo 333 capoverso 3 (responsabilità in caso di trasferimento del rapporto di lavoro);
+
+articolo 335*i*[^art_362-6] (obbligo di negoziazione)
+
+articolo 335*j*[^art_362-7] (elaborazione del piano sociale da parte di un tribunale arbitrale)
+
+articolo 336 capoverso 2 (disdetta abusiva da parte del datore di lavoro);
+
+articolo 336*c* (disdetta in tempo inopportuno da parte del datore di lavoro);
+
+articolo 337*a* (risoluzione immediata per insolvenza del datore di lavoro);
+
+articolo 337*c* capoverso 1 (conseguenze del licenziamento ingiustificato);
+
+articolo 338 (morte del lavoratore);
+
+articolo 338*a* (morte del datore di lavoro);
+
+articolo 339*b* (presupposti dell’indennità di partenza);
+
+articolo 339*d* (prestazioni sostitutive);
+
+articolo 340 capoverso 1 (presupposti del divieto di concorrenza);
+
+articolo 340*a* capoverso 1 (limitazioni del divieto di concorrenza);
+
+articolo 340*c* (cessazione del divieto di concorrenza);
+
+articolo 341 capoverso 1 (irrinunciabilità);
+
+articolo 345*a* (obblighi del maestro di tirocinio[^art_362-8]);
+
+articolo 346*a* (attestato di tirocinio);
+
+articolo 349*a* capoverso 1 (salario del commesso viaggiatore);
+
+articolo 349*b* capoverso 3 (pagamento della provvigione);
+
+articolo 349*c* capoverso 1 (salario in caso d’impedimento di <br>viaggiare);
+
+articolo 349*e* capoverso 1 (diritto di ritenzione del commesso <br>viaggiatore);
+
+articolo 350*a* capoverso 1 (provvigione alla fine del rapporto <br>d’impiego);
+
+articolo 352*a* capoverso 3 (responsabilità del lavoratore a <br>domicilio);
+
+articolo 353 (accettazione del prodotto del lavoro);
+
+articolo 353*a* (pagamento del salario);
+
+articolo 353*b* capoverso 1 (salario in caso di impedimento al <br>lavoro).[^art_362-9]
 
 <sup>2</sup> Sono nulli gli accordi e le clausole di contratti normali e contratti collettivi di lavoro deroganti alle disposizioni surriferite a svantaggio del lavoratore.
 
@@ -8167,11 +8247,11 @@ L’accomandante che faccia affari per la società, senza dichiarare espressamen
 
 Ove la società abbia fatto affari prima di essere iscritta nel registro di commercio, l’accomandante risponde verso i terzi, come un socio illimitatamente responsabile, delle obbligazioni della società nate prima dell’iscrizione, quando non provi che essi conoscevano la limitazione della sua responsabilità.
 
-###### III. Nome <br>dell’accomandante nella ditta
+###### III. ...
 
-###### Art. 607
+###### Art. 607[^art_607-1]
 
-L’accomandante, il cui nome faccia parte della ditta sociale è responsabile verso i creditori della società come un socio illimitatamente responsabile.
+[^art_607-1]: Abrogato dal n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), con effetto dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039).
 
 ###### IV. Estensione della <br>responsabilità
 
@@ -13110,7 +13190,7 @@ Chiunque è tenuto a fare una notificazione per l’iscrizione nel registro di c
 
 <sup>2</sup> Il Consiglio federale può determinare, per via d’ordinanza, in quale misura è lecito includere nelle ditte designazioni nazionali e territoriali.
 
-##### II. Imprese <br>individuali
+##### II. Imprese individuali
 
 ###### 1. Contenuto <br>essenziale
 
@@ -13118,11 +13198,11 @@ Chiunque è tenuto a fare una notificazione per l’iscrizione nel registro di c
 
 <sup>1</sup> Chiunque esercita da solo un’azienda deve assumere come elemento essenziale della ditta il suo cognome, con o senza nomi.
 
-<sup>2</sup> …[^art_945-1]
+<sup>2</sup> Se la ditta contiene altri cognomi, il cognome del titolare deve essere messo in evidenza.[^art_945-1]
 
 <sup>3</sup> Non sono permesse aggiunte che accennino ad un rapporto di società.
 
-[^art_945-1]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
+[^art_945-1]: Nuovo testo giusta il n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), in vigore dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039).
 
 ###### 2. Diritto esclusivo di usare la ditta iscritta
 
@@ -13134,51 +13214,33 @@ Chiunque è tenuto a fare una notificazione per l’iscrizione nel registro di c
 
 <sup>3</sup> Rimangono riservate, in favore delle ditte iscritte in un altro luogo, le disposizioni sulla concorrenza sleale.
 
-##### III. Ditte sociali
+###### Art. 947 e 948[^art_947-1]
 
-###### 1. Società in nome collettivo, in accomandita <br>e in accomandita per azioni
-
-###### a. Formazione della ditta
-
-###### Art. 947
-
-<sup>1</sup> La ditta d’una società in nome collettivo, quando non comprenda il cognome di tutti i soci, deve contenere almeno quello d’uno di essi con un’aggiunta che denoti il rapporto sociale.
-
-<sup>2</sup> La società in nome collettivo, che ammetta nuovi soci, può mantenere inalterata la sua ditta.
-
-<sup>3</sup> La ditta d’una società in accomandita o d’una società in accomandita per azioni deve contenere il cognome d’uno almeno dei soci illimitatamente responsabili con un’aggiunta che denoti il rapporto sociale.
-
-<sup>4</sup> La ditta di una società in nome collettivo o in accomandita o in accomandita per azioni non deve contenere i nomi di altre persone oltre quelli dei soci illimitatamente responsabili.
-
-###### b. Modificazione della ditta
-
-###### Art. 948
-
-<sup>1</sup> Quando una persona il cui cognome fa parte della ditta d’una società in nome collettivo, in accomandita o in accomandita per azioni cessa di essere socio, il suo cognome non può essere conservato nella ditta nemmeno col suo consenso o con quello dei suoi eredi.
-
-<sup>2</sup> Possono essere consentite eccezioni, qualora il rapporto sociale sia espresso mediante una relazione di parentela, purché almeno due soci illimitatamente responsabili siano consanguinei o affini ed uno di essi abbia il cognome che fa parte della ditta.
+[^art_947-1]: Abrogati dal n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), con effetto dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 
 ###### Art. 949[^art_949-1]
 
 [^art_949-1]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 
-###### 2. Società anonime, società a garanzia limi- <br>tata e società <br>cooperative
+##### III. Ditte sociali
+
+###### 1. Formazione della ditta
 
 ###### Art. 950[^art_950-1]
 
-Le società anonime, le società a garanzia limitata e le società cooperative possono scegliere liberamente la loro ditta, purché siano osservate le norme generali sulla formazione delle ditte. Nella ditta dev’essere indicata la forma giuridica.
+<sup>1</sup> Le società commerciali e le società cooperative possono scegliere liberamente la loro ditta, purché siano osservate le norme generali sulla formazione delle ditte. Nella ditta dev’essere indicata la forma giuridica.
 
-[^art_950-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+<sup>2</sup> Il Consiglio federale stabilisce le abbreviazioni della forma giuridica ammesse.
 
-###### 3. Diritto esclusivo di usare la ditta iscritta
+[^art_950-1]: Nuovo testo giusta il n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), in vigore dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039).
+
+###### 2. Diritto esclusivo di usare la ditta iscritta
 
 ###### Art. 951[^art_951-1]
 
-<sup>1</sup> Le disposizioni sul diritto esclusivo di valersi della ditta di imprese individuali iscritta nel registro di commercio si applicano anche alla ditta della società in nome collettivo, della società in accomandita e della società in accomandita per azioni.
+La ditta di una società commerciale o di una società cooperativa deve distinguersi chiaramente da ogni ditta, già iscritta in Svizzera, di società commerciali o società cooperative.
 
-<sup>2</sup> Le ditte delle società anonime, delle società a garanzia limitata e delle società cooperative devono distinguersi chiaramente da ogni ditta, già iscritta in Svizzera, di società che rivestono una di queste forme giuridiche.
-
-[^art_951-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^art_951-1]: Nuovo testo giusta il n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), in vigore dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 
 ##### IV. Succursali
 
@@ -13188,13 +13250,11 @@ Le società anonime, le società a garanzia limitata e le società cooperative p
 
 <sup>2</sup> La ditta della succursale di un’azienda, la cui sede principale trovasi all’estero, deve inoltre indicare la sede principale e la sede della succursale, e contenere l’esplicita qualifica di succursale.
 
-##### V. Assunzione <br>di una azienda
+##### V. ...
 
-###### Art. 953
+###### Art. 953[^art_953-1]
 
-<sup>1</sup> Chi continua un’azienda altrui deve uniformarsi alle disposizioni sulla formazione e sull’uso della ditta.
-
-<sup>2</sup> Tuttavia, se il precedente titolare o i suoi eredi vi acconsentano espressamente o tacitamente, l’assuntore potrà far uso della ditta preesistente, purché un’aggiunta indichi il rapporto di successione ed il nuovo titolare.
+[^art_953-1]: Abrogato dal n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), con effetto dal 1° lug. 2016 (RU 2016 1507; FF 2014 8039).
 
 ##### VI. <br>Cambiamento di nome
 
@@ -13985,7 +14045,7 @@ Sono fatte salve le norme speciali riguardanti la cartella ipotecaria al portato
 
 ##### B. Della cambiale
 
-I. Della emissione e della forma della cambiale
+##### I. Della emissione e della forma della cambiale
 
 ###### 1. Requisiti
 
@@ -14074,7 +14134,7 @@ Chi appone la firma sulla cambiale quale rappresentante di una persona per la qu
 
 Se una cambiale, incompleta quando fu emessa, venga completata contrariamente agli accordi interceduti, l’inosservanza di tali accordi non può essere opposta al portatore, a meno che questi abbia acquistato la cambiale in mala fede, ovvero abbia commesso colpa grave acquistandola.
 
-II. Della girata
+##### II. Della girata
 
 ###### 1. Trasmissibilità
 
@@ -14166,7 +14226,7 @@ La persona contro la quale sia promossa azione cambiaria non può opporre al por
 
 <sup>2</sup> La girata senza data si presume, fino a prova contraria, fatta prima dello spirare del termine stabilito per levare protesto.
 
-III. Dell’accettazione
+##### III. Dell’accettazione
 
 ###### 1. Diritto di <br>presentazione
 
@@ -14246,7 +14306,7 @@ La cambiale può, dal portatore o da un semplice detentore, essere presentata pe
 
 <sup>2</sup> Nondimeno, se il trattario ha dato notizia dell’accettazione per iscritto al portatore o a un firmatario qualsiasi, è tenuto verso di essi nei termini dell’accettazione.
 
-IV. Dell’avallo
+##### IV. Dell’avallo
 
 ###### 1. Avallanti
 
@@ -14278,7 +14338,7 @@ IV. Dell’avallo
 
 <sup>3</sup> L’avallante che paga la cambiale acquista i diritti ad essa inerenti contro l’avallato e contro coloro che sono obbligati cambiariamente verso quest’ultimo.
 
-V. Della scadenza
+##### V. Della scadenza
 
 ###### 1. In genere
 
@@ -14338,7 +14398,7 @@ a giorno fisso.
 
 <sup>4</sup> Queste disposizioni non si applicano se da clausola della cambiale o anche dalle sole enunciazioni del titolo risulti l’intenzione di adottare norme diverse.
 
-VI. Del pagamento
+##### VI. Del pagamento
 
 ###### 1. Presentazione per il pagamento
 
@@ -14388,7 +14448,7 @@ VI. Del pagamento
 
 Se la cambiale non è presentata per il pagamento nel termine fissato dall’articolo 1028, qualsiasi debitore ha facoltà di depositare la somma presso l’autorità competente, a spese, rischio e pericolo del portatore del titolo.
 
-VII. Del regresso per mancata accettazione o per mancato <br>pagamento
+##### VII. Del regresso per mancata accettazione o per mancato <br>pagamento
 
 ###### 1. Regresso del portatore
 
@@ -14612,7 +14672,7 @@ In caso di regresso dopo un’accettazione parziale, chi paga la somma per la qu
 
 <sup>3</sup> Siffatta azione non può per contro esercitarsi contro i giranti, la cui obbligazione cambiaria è estinta.
 
-VIII. Del trasferimento della provvista
+##### VIII. Del trasferimento della provvista
 
 ###### Art. 1053
 
@@ -14622,7 +14682,7 @@ VIII. Del trasferimento della provvista
 
 <sup>3</sup> Tosto che il fallimento sia stato pubblicato o la cessione sia stata notificata al trattario, questi può pagare soltanto al portatore debitamente legittimato, contro restituzione della cambiale.
 
-IX. Dell’intervento
+##### IX. Dell’intervento
 
 ###### 1. Disposizioni generali
 
@@ -14706,7 +14766,7 @@ Il portatore che rifiuta il pagamento per intervento perde il regresso contro co
 
 <sup>3</sup> Se più persone offrono il pagamento per intervento, è preferita quella il cui pagamento libera il maggior numero di obbligati. Chi scientemente interviene in contrasto con questa disposizione perde il regresso contro coloro che sarebbero stati liberati.
 
-X. Dei duplicati e delle copie
+##### X. Dei duplicati e delle copie
 
 ###### 1. Dei duplicati
 
@@ -14795,7 +14855,7 @@ La prescrizione è interrotta mediante promovimento dell’azione, presentazione
 
 <sup>2</sup> Coll’interruzione incomincia a decorrere una nuova prescrizione di eguale durata.
 
-XIII. Dell’ammortamento
+##### XIII. Dell’ammortamento
 
 ###### 1. Misure <br>provvisionali
 
@@ -14875,7 +14935,7 @@ Qualora siano resi verosimili il possesso e lo smarrimento della cambiale, il gi
 
 <sup>2</sup> L’acquirente in buona fede della cambiale ha il diritto di essere soddisfatto sulla garanzia. Questa è svincolata quando la cambiale sia annullata o si estinguano altrimenti i diritti da essa derivanti.
 
-XIV. Disposizioni generali
+##### XIV. Disposizioni generali
 
 ###### 1. Termini
 
@@ -14922,7 +14982,7 @@ Non sono ammessi giorni di rispetto né legali né giudiziari.
 
 <sup>3</sup> La firma del cieco deve essere autenticata.
 
-XV. Del conflitto delle leggi
+##### XV. Del conflitto delle leggi
 
 ###### 1. Capacità di obbligarsi in via cambiaria
 
@@ -16147,15 +16207,41 @@ Le disposizioni della presente modifica si applicano a partire dal primo eserciz
 
 <sup>2</sup> Il termine di decadenza dei diritti patrimoniali (art. 697*m* cpv. 3) scade in questo caso sei mesi dopo l’entrata in vigore della modifica del 12 dicembre 2014.
 
+## Disposizioni transitorie della modifica del 25 settembre 2015[^disposizioni_transitorie_della_modifica_-3]
+
+[^disposizioni_transitorie_della_modifica_-3]: RU 2016 1507; FF 2014 8039
+
+### A. Regola generale
+
+#### Art. 1
+
+<sup>1</sup> Gli articoli 1–4 del titolo finale del Codice civile[^art_1-5] si applicano alla presente legge, in quanto le disposizioni seguenti non prevedano altrimenti.
+
+<sup>2</sup> Dall’entrata in vigore della modifica del 25 settembre 2015, le disposizioni della stessa si applicano anche agli enti giuridici esistenti.
+
+[^art_1-5]: RS 210
+
+### B. Adeguamento delle ditte iscritte
+
+#### Art. 2
+
+Le società in nome collettivo, in accomandita o in accomandita per azioni iscritte nel registro di commercio al momento dell’entrata in vigore della modifica del 25 settembre 2015 e la cui ditta non è conforme alle disposizioni di tale modifica possono mantenere invariata la propria ditta, fintanto che gli articoli 947 e 948 del diritto anteriore non richiedano una modifica.
+
+### C. Diritto esclusivo di usare la ditta iscritta
+
+#### Art. 3
+
+Il diritto esclusivo di usare la ditta di una società in nome collettivo, in accomandita o in accomandita per azioni iscritta nel registro di commercio prima dell’entrata in vigore della modifica del 25 settembre 2015 è retto dagli articoli 946 del diritto vigente e 951 del diritto anteriore.
+
 ## Disposizioni finali dei titoli VIII e VIIIbis[^disposizioni_finali_dei_titoli_viii_e_vi-1]
 
 [^disposizioni_finali_dei_titoli_viii_e_vi-1]: Introdotte dal n. II della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 (RU 1990 802; FF 1985 I 1202).
 
 ### Art. 1
 
-Il decreto federale del 30 giugno 1972[^art_1-5] concernente provvedimenti contro gli abusi in materia di locazione è abrogato.
+Il decreto federale del 30 giugno 1972[^art_1-6] concernente provvedimenti contro gli abusi in materia di locazione è abrogato.
 
-[^art_1-5]: [RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
+[^art_1-6]: [RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
 
 ### Art. 2 a 4
 
@@ -16186,9 +16272,9 @@ La legge federale del 4 ottobre 1985[^art_2-3] sull’affitto agricolo è modifi
 
 #### Art. 1
 
-…[^art_1-6]
+…[^art_1-7]
 
-[^art_1-6]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
+[^art_1-7]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
 
 ### Modificazione del CC
 
@@ -16329,9 +16415,9 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 #### Art. 1
 
-Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^art_1-7] valgono anche per la presente legge.
+Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^art_1-8] valgono anche per la presente legge.
 
-[^art_1-7]: RS 210
+[^art_1-8]: RS 210
 
 ### B. Adattamento al nuovo diritto delle società <br>anteriori
 
@@ -16499,9 +16585,9 @@ Con l’attuazione della presente legge rimangono abrogate le disposizioni del d
 
 #### Art. 1
 
-Il titolo finale del Codice civile[^art_1-8] è applicabile parimenti alla presente legge.
+Il titolo finale del Codice civile[^art_1-9] è applicabile parimenti alla presente legge.
 
-[^art_1-8]: RS 210
+[^art_1-9]: RS 210
 
 ### B. Adeguamento alla nuova <br>disciplina legale
 
@@ -16581,7 +16667,7 @@ Il Consiglio federale determina l’entrata in vigore.
 
 5\. Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-Indice
-
 [^disposizioni_finali_del_capo_secondo_del-2]: Le mod. possono essere consultate alla RU 1949 I 822.
 [^disposizioni_finali_del_capo_secondo_del-3]: [RU 34 249, 35 396, 36 599 933]
+
+## Indice
