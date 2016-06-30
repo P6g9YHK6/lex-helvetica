@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20160101/it"
-version_date: "2016-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20160701/it"
+version_date: "2016-07-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 1° gennaio 2016)
+del 21 dicembre 1937 (Stato 1° luglio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -45,9 +45,11 @@ Una pena o misura può essere inflitta soltanto per un fatto per cui la legge co
 
 <sup>2</sup> Il presente Codice si applica anche in caso di crimini o delitti commessi prima della sua entrata in vigore ma giudicati dopo, se più favorevole all’autore.
 
-### 3. Condizioni di luogo. Crimini o delitti commessi in Svizzera
+### 3. Condizioni di
 
-#### Art. 3
+#### luogo. Crimini o delitti commessi in Svizzera
+
+##### Art. 3
 
 <sup>1</sup> Il presente Codice si applica a chiunque commette un crimine o un delitto in Svizzera.
 
@@ -209,9 +211,11 @@ a<sup>bis</sup>.[^art_5-2] atti sessuali con persone dipendenti (art. 188) e att
 
 <sup>2</sup> Se avesse potuto evitare l’errore usando le debite precauzioni, è punibile per negligenza qualora la legge reprima l’atto come reato colposo.
 
-### 3. Atti leciti e colpa. Atto permesso dalla legge
+### 3. Atti leciti e
 
-#### Art. 14
+#### colpa. Atto permesso dalla legge
+
+##### Art. 14
 
 Chiunque agisce come lo impone o lo consente la legge si comporta lecitamente anche se l’atto in sé sarebbe punibile secondo il presente Codice o un’altra legge.
 
@@ -251,7 +255,7 @@ Chiunque commette un reato per preservare un bene giuridico proprio o un bene gi
 
 <sup>2</sup> Se al momento del fatto l’autore era soltanto in parte capace di valutarne il carattere illecito o di agire secondo tale valutazione, il giudice attenua la pena.
 
-<sup>3</sup> Possono  tuttavia  essere  disposte  le misure  previste  negli  articoli 59–61, 63, 64, 67, 67b e 67e.[^art_19-1]
+<sup>3</sup> Possono tuttavia essere disposte le misure previste negli articoli 59– 61, 63, 64, 67, 67b e 67e.[^art_19-1]
 
 <sup>4</sup> I capoversi 1–3 non sono applicabili se l’autore poteva evitare l’incapacità o la scemata imputabilità e prevedere così l’atto commesso in tale stato.
 
@@ -950,7 +954,7 @@ Se l’autore è stato così duramente colpito dalle conseguenze dirette del suo
 
 ##### Art. 64c[^art_64c-1]
 
-<sup>1</sup> In caso di internamento a vita secondo l’articolo 64 capoverso 1<sup>bis</sup>, l’autorità competente esamina, d’ufficio o su richiesta, se vi sono nuove conoscenze scientifiche che permettano di prevedere che l’autore possa essere curato in modo da non costituire più un pericolo per la collettività. Essa decide fondandosi sul rapporto della commissione peritale federale incaricata di valutare l’idoneità alla terapia dei criminali  internati a vita.
+<sup>1</sup> In caso di internamento a vita secondo l’articolo 64 capoverso 1<sup>bis</sup>, l’autorità competente esamina, d’ufficio o su richiesta, se vi sono nuove conoscenze scientifiche che permettano di prevedere che l’autore possa essere curato in modo da non costituire più un pericolo per la collettività. Essa decide fondandosi sul rapporto della commissione peritale federale incaricata di valutare l’idoneità alla terapia dei criminali internati a vita.
 
 <sup>2</sup> Se conclude che l’autore può essere curato, l’autorità competente gli propone un trattamento. Tale trattamento si svolge in un’istituzione chiusa. Le disposizioni in materia di esecuzione dell’internamento a vita restano applicabili fino alla soppressione dell’internamento secondo il capoverso 3.
 
@@ -1001,7 +1005,7 @@ Se l’autore è stato così duramente colpito dalle conseguenze dirette del suo
 
 - a. tratta di esseri umani (art. 182), coazione sessuale (art. 189), violenza carnale (art. 190), atti sessuali con persone incapaci di discernimento o inette a resistere (art. 191), atti sessuali con persone ricoverate, detenute od imputate (art. 192), sfruttamento dello stato di bisogno (art. 193) o promovimento della prostituzione (art. 195), se la vittima è minorenne;
 - b. atti sessuali con fanciulli (art. 187) o atti sessuali con persone dipendenti (art. 188);
-- c. pornografia qualificata (art. 197 n. 3), se gli oggetti o le rappresentazioni vertono su atti sessuali con fanciulli.
+- c. pornografia qualificata (art. 197 n. 3[^art_67-2]), se gli oggetti o le rappresentazioni vertono su atti sessuali con fanciulli.
 
 <sup>4</sup> Se alcuno è stato condannato a una pena detentiva superiore a sei mesi, a una pena pecuniaria di oltre 180 aliquote giornaliere o a una delle misure di cui agli articoli 59–61 o 64 per aver commesso uno dei reati seguenti su un maggiorenne particolarmente vulnerabile, il giudice gli interdice per dieci anni lʼesercizio di qualsiasi attività professionale o extraprofessionale organizzata implicante un contatto regolare con maggiorenni particolarmente vulnerabili: tratta di esseri umani (art. 182), coazione sessuale (art. 189), violenza carnale (art. 190), atti sessuali con persone incapaci di discernimento o inette a resistere (art. 191), atti sessuali con persone ricoverate, detenute od imputate (art. 192), sfruttamento dello stato di bisogno (art. 193) o promovimento della prostituzione (art. 195).
 
@@ -1012,6 +1016,7 @@ Se l’autore è stato così duramente colpito dalle conseguenze dirette del suo
 <sup>7</sup> Il giudice può ordinare unʼassistenza riabilitativa per la durata dellʼinterdizione. Ordina in ogni caso tale assistenza se è stata pronunciata unʼinterdizione in seguito a un reato di cui al capoverso 3 o 4.
 
 [^art_67-1]: Nuovo testo giusta il n. I 1 della LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 (RU 2014 2055; FF 2012 7765). 
+[^art_67-2]: Art. 197 ha ora un nuovo testo. 
 
 ##### Contenuto e portata
 
@@ -1033,8 +1038,9 @@ Se l’autore è stato così duramente colpito dalle conseguenze dirette del suo
 
 <sup>1</sup> Se alcuno ha commesso un crimine o un delitto contro una o più persone determinate o contro i membri di un gruppo determinato e sussiste il rischio che commetta altri crimini o delitti nel caso in cui abbia contatti con tali persone, il giudice può pronunciare nei suoi confronti un divieto di avere contatti e di accedere ad aree determinate per un tempo di cinque anni al massimo.
 
-<sup>2</sup> Pronunciando il divieto di avere contatti e di accedere ad aree determinate il giudice può vietare allʼautore di: a. mettersi in contatto, direttamente o tramite terzi, con una o più persone determinate o con i membri di un gruppo determinato, in particolare per telefono, per scritto o per via elettronica, impiegarle, alloggiarle, formarle, sorvegliarle, curarle o frequentarle in altro modo;
+<sup>2</sup> Pronunciando il divieto di avere contatti e di accedere ad aree determinate il giudice può vietare allʼautore di:
 
+- a. mettersi in contatto, direttamente o tramite terzi, con una o più persone determinate o con i membri di un gruppo determinato, in particolare per telefono, per scritto o per via elettronica, impiegarle, alloggiarle, formarle, sorvegliarle, curarle o frequentarle in altro modo;
 - b. avvicinarsi a una determinata persona o accedere a un perimetro determinato attorno alla sua abitazione;
 - c. trattenersi in determinati luoghi, in particolare vie, piazze o quartieri.
 
@@ -1081,7 +1087,7 @@ Se l’autore è stato così duramente colpito dalle conseguenze dirette del suo
 
 ###### Art. 67d[^art_67d-1]
 
-<sup>1</sup> Se durante lʼesecuzione di unʼinterdizione di esercitare unʼattività o  di un divieto di avere contatti e di accedere ad aree determinate si  constata che lʼautore adempie le condizioni per unʼestensione dellʼinterdizione o del divieto o per unʼinterdizione o un divieto aggiuntivi, il giudice può ordinarli a posteriori su proposta dellʼautorità di esecuzione.
+<sup>1</sup> Se durante lʼesecuzione di unʼinterdizione di esercitare unʼattività o di un divieto di avere contatti e di accedere ad aree determinate si constata che lʼautore adempie le condizioni per unʼestensione dellʼinterdizione o del divieto o per unʼinterdizione o un divieto aggiuntivi, il giudice può ordinarli a posteriori su proposta dellʼautorità di esecuzione.
 
 <sup>2</sup> Se durante lʼesecuzione di una pena detentiva o di una misura privativa della libertà si constata che lʼautore adempie le condizioni per unʼinterdizione di cui allʼarticolo 67 capoverso 1 o 2 oppure per un divieto di cui allʼarticolo 67b, il giudice può ordinarli a posteriori su proposta dellʼautorità di esecuzione.
 
@@ -1117,7 +1123,7 @@ Se l’autore ha utilizzato un veicolo a motore per commettere un crimine o un d
 
 <sup>2</sup> Il giudice può ordinare che gli oggetti confiscati siano resi inservibili o distrutti.
 
-#### b. Confisca di valori patrimoniali. Principi
+#### b. Confisca di valori
 
 ##### Art. 70
 
@@ -1153,7 +1159,8 @@ Il giudice ordina la confisca di tutti i valori patrimoniali di cui un’organiz
 
 <sup>1</sup> Se, in seguito a un crimine o a un delitto, alcuno patisce un danno non coperto da un’assicurazione e si deve presumere che il danno o il torto morale non saranno risarciti dall’autore, il giudice assegna al danneggiato, a sua richiesta, fino all’importo del risarcimento o dell’indennità per torto morale stabiliti giudizialmente o mediante transazione:
 
-- a. la pena pecuniaria o la multa pagata dal condannato; b. gli oggetti e i beni confiscati o il ricavo della loro realizzazione, dedotte le spese;
+- a. la pena pecuniaria o la multa pagata dal condannato;
+- b. gli oggetti e i beni confiscati o il ricavo della loro realizzazione, dedotte le spese;
 - c. le pretese di risarcimento;
 - d. l’importo della cauzione preventiva prestata.
 
@@ -1246,7 +1253,7 @@ La segregazione cellulare, in forma di isolamento ininterrotto dagli altri deten
 - b. a tutela del detenuto o di terzi;
 - c. come sanzione disciplinare.
 
-#### Forma dell’esecuzione per pene detentive di breve durata
+#### Forma dell’esecuzione per pene detentive di
 
 ##### Art. 79
 
@@ -1324,6 +1331,8 @@ Al detenuto idoneo deve per quanto possibile essere data la possibilità di acqu
 <sup>2</sup> Il detenuto sospettato di celare su di sé o nel suo corpo oggetti vietati può essere sottoposto a un esame corporale. L’esame è effettuato da una persona dello stesso sesso. Se implica una svestizione, non può essere eseguito in presenza di altri detenuti. L’esame all’interno del corpo è effettuato da un medico o da personale medico.
 
 #### Liberazione condizionale
+
+#### a. Concessione
 
 ##### Art. 86
 
@@ -1418,6 +1427,8 @@ Se il liberato condizionalmente ha superato con successo il periodo di prova, la
 
 [^art_91-1]: Introdotta dal n. I della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197). 
 [^art_91-2]: Originaria lett. c. 
+
+#### Interruzione dell’esecuzione
 
 ##### Art. 92
 
@@ -1573,7 +1584,7 @@ La prescrizione decorre dal giorno in cui la sentenza acquista forza di cosa giu
 
 <sup>1</sup> Se in un’impresa, nell’esercizio di attività commerciali conformi allo scopo imprenditoriale, è commesso un crimine o un delitto che, per carente organizzazione interna, non può essere ascritto a una persona fisica determinata, il crimine o il delitto è ascritto all’impresa. In questo caso l’impresa è punita con la multa fino a cinque milioni di franchi.
 
-<sup>2</sup> Se si tratta di un reato ai sensi degli articoli 260<sup>ter</sup>, 260<sup>quinquies</sup>, 305<sup>bis</sup>, 322<sup>ter</sup>, 322<sup>quinquies</sup> o 322<sup>septies</sup> capoverso 1 oppure di un reato secondo l’articolo 4a capoverso 1 lettera a della legge federale del 19 dicembre 1986[^art_102-1] contro la concorrenza sleale, l’impresa è punita a prescindere dalla punibilità delle persone fisiche qualora le si possa rimproverare di non avere preso tutte le misure organizzative ragionevoli e indispensabili per impedire un simile reato.[^art_102-2]
+<sup>2</sup> Se si tratta di un reato ai sensi degli articoli 260<sup>ter</sup>, 260<sup>quinquies</sup>, 305<sup>bis</sup>, 322<sup>ter</sup>, 322<sup>quinquies</sup>, 322<sup>septies</sup> capoverso 1 o 322<sup>octies</sup>, l’impresa è punita a prescindere dalla punibilità delle persone fisiche qualora le si possa rimproverare di non avere preso tutte le misure organizzative ragionevoli e indispensabili per impedire un simile reato.[^art_102-1]
 
 <sup>3</sup> Il giudice determina la multa in particolare in funzione della gravità del reato, della gravità delle lacune organizzative e del danno provocato, nonché della capacità economica dell’impresa.
 
@@ -1582,11 +1593,10 @@ La prescrizione decorre dal giorno in cui la sentenza acquista forza di cosa giu
 - a. le persone giuridiche di diritto privato;
 - b. le persone giuridiche di diritto pubblico, eccettuati gli enti territoriali;
 - c. le società;
-- d. le ditte individuali[^art_102-3].
+- d. le ditte individuali[^art_102-2].
 
-[^art_102-1]: RS 241 
-[^art_102-2]: Nuovo testo giusta l’art. 2 n. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. agg., in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189). 
-[^art_102-3]: Ora: imprese individuali. 
+[^art_102-1]: Nuovo testo giusta il n. I della LF del 25 set. 2015 (Disposizioni penali sulla corruzione), in vigore dal 1° lug. 2016 (RU 2016 1287; FF 2014 3099). 
+[^art_102-2]: Ora: imprese individuali. 
 
 #### Art. 102a[^art_102a-1]
 
@@ -1606,7 +1616,7 @@ Sono contravvenzioni i reati cui è comminata la multa.
 
 Le disposizioni della parte prima del presente Codice si applicano anche alle contravvenzioni, con le modifiche qui appresso.
 
-### Inapplicabilità  o applicabilità condizionale
+### Inapplicabilità o applicabilità condizionale
 
 #### Art. 105
 
@@ -2693,9 +2703,9 @@ coinvolge una tale persona in un atto sessuale,
 
 <sup>2.</sup> L’atto non è punibile se la differenza d’età tra le persone coinvolte non eccede i tre anni.
 
-3.[^art_187-1] Se il colpevole, al momento dellʼatto o del primo atto, non aveva ancora compiuto ventʼanni e sussistono circostanze particolari o se la vittima ha contratto con lui matrimonio o unʼunione domestica registrata, lʼautorità competente può prescindere dal procedimento penale, dal rinvio a giudizio o dalla punizione.
+<sup>3.</sup> Se il colpevole, al momento dellʼatto o del primo atto, non aveva ancora compiuto ventʼanni e sussistono circostanze particolari o se la vittima ha contratto con lui matrimonio o unʼunione domestica registrata, lʼautorità competente può prescindere dal procedimento penale, dal rinvio a giudizio o dalla punizione.[^art_187-1]
 
-<sup>4.</sup> La pena è una pena detentiva sino a tre anni o una pena pecuniaria se il colpevole ha agito ritenendo erroneamente che la vittima avesse almeno sedici anni, benché usando la dovuta cautela gli fosse possibile evitare l’errore.
+4\.  La pena è una pena detentiva sino a tre anni o una pena pecuniaria se il colpevole ha agito ritenendo erroneamente che la vittima avesse almeno sedici anni, benché usando la dovuta cautela gli fosse possibile evitare l’errore.
 
 5.[^art_187-2]  …
 
@@ -2713,7 +2723,9 @@ coinvolge una tale persona in un atto sessuale,
 
 chiunque induce una tale persona ad un atto sessuale, profittando della dipendenza in cui essa si trova,
 
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. 2.[^art_188-1] Se la vittima ha contratto successivamente matrimonio o un’unione domestica registrata con il colpevole, l’autorità competente può prescindere dal procedimento penale, dal rinvio a giudizio o dalla punizione.
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+
+<sup>2.</sup> Se la vittima ha contratto successivamente matrimonio o un’unione domestica registrata con il colpevole, l’autorità competente può prescindere dal procedimento penale, dal rinvio a giudizio o dalla punizione.[^art_188-1]
 
 [^art_188-1]: Nuovo testo giusta il n. 18 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
 
@@ -2745,7 +2757,7 @@ chiunque induce una tale persona ad un atto sessuale, profittando della dipenden
 [^art_190-1]: Abrogato dal n. I della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi o tra partner), con effetto dal 1° apr. 2004 (RU 2004 1403; FF 2003 1732 1761). 
 [^art_190-2]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi o tra partner), in vigore dal 1° apr. 2004 (RU 2004 1403; FF 2003 1732 1761). 
 
-#### Atti sessuali con persone incapaci di discernimento o inette a resistere
+#### Atti sessuali con persone incapaci di  discernimento o inette a resistere
 
 ##### Art. 191
 
@@ -3660,9 +3672,11 @@ Gli articoli 264d–264j si applicano nel contesto di conflitti armati internazi
 
 <sup>2</sup> In casi particolarmente gravi il giudice può pronunciare la pena detentiva a vita.
 
-### 4. Rottura di un armistizio o della pace. Reati contro un parlamentario. Ritardo nel rimpatrio di prigionieri di guerra
+### 4. Rottura di un armistizio o della
 
-#### Art. 264i
+#### pace. Reati contro un parlamentario. Ritardo nel rimpatrio di prigionieri di guerra
+
+##### Art. 264i
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque:
 
@@ -3734,9 +3748,11 @@ Il perseguimento dei reati previsti dai titoli dodicesimo<sup>bis</sup> e dodice
 
 ## Titolo tredicesimo: Dei crimini o dei delitti contro lo Stato e la difesa nazionale 
 
-### 1. Crimini o delitti contro lo Stato. Alto tradimento
+### 1. Crimini o delitti contro lo
 
-#### Art. 265
+#### Stato. Alto tradimento
+
+##### Art. 265
 
 Chiunque commette un atto diretto
 
@@ -3764,9 +3780,9 @@ a provocare l’ingerenza di uno Stato estero negli affari della Confederazione 
 
 è punito con una pena detentiva non inferiore a un anno.
 
-2.[^art_266-1] Chiunque tiene intelligenze col governo di uno Stato estero o con agenti di esso allo scopo di provocare una guerra contro la Confederazione, è punito con una pena detentiva non inferiore a tre anni.
+<sup>2.</sup> Chiunque tiene intelligenze col governo di uno Stato estero o con agenti di esso allo scopo di provocare una guerra contro la Confederazione, è punito con una pena detentiva non inferiore a tre anni.
 
-Nei casi gravi, può essere pronunciata la pena detentiva a vita.
+Nei casi gravi, può essere pronunciata la pena detentiva a vita.[^art_266-1]
 
 [^art_266-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 (RU 1951 1 16; FF 1949 613). 
 
@@ -3792,9 +3808,9 @@ chiunque, come rappresentante della Confederazione, intenzionalmente intavola co
 
 è punito con una pena detentiva non inferiore a un anno.
 
-2.[^art_267-2]  Chiunque intenzionalmente rivela o rende accessibile al pubblico un segreto che doveva essere conservato nell’interesse della Confederazione, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
+<sup>2.</sup> Chiunque intenzionalmente rivela o rende accessibile al pubblico un segreto che doveva essere conservato nell’interesse della Confederazione, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.[^art_267-2]
 
-3.[^art_267-3]  La pena è una pena detentiva sino a tre anni o una pena pecuniaria se il colpevole ha agito per negligenza.
+3\.  La pena è una pena detentiva sino a tre anni o una pena pecuniaria se il colpevole ha agito per negligenza.[^art_267-3]
 
 [^art_267-1]: Nuovo testo giusta il n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852; FF 1996 IV 449). 
 [^art_267-2]: Introdotto dal n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 (RU 1998 1 852; FF 1996 IV 449). 
@@ -3991,7 +4007,7 @@ chiunque altera il risultato di una elezione, di una votazione, di una raccolta 
 
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-2.[^art_282-1] Se il colpevole ha agito in qualità ufficiale, la pena è una pena detentiva sino a tre anni o una pena pecuniaria non inferiore a 30 aliquote giornaliere. Con la pena detentiva può essere cumulata una pena pecuniaria.
+<sup>2.</sup> Se il colpevole ha agito in qualità ufficiale, la pena è una pena detentiva sino a tre anni o una pena pecuniaria non inferiore a 30 aliquote giornaliere. Con la pena detentiva può essere cumulata una pena pecuniaria.[^art_282-1]
 
 [^art_282-1]: Nuovo testo giusta il n. II 1 cpv. 16 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 
@@ -4048,7 +4064,7 @@ Sono considerati funzionari anche gli impiegati di imprese ai sensi della legge 
 [^art_286-3]: RS 745.1
 [^art_286-4]: RS 742.41
 [^art_286-5]: RS 745.2
-[^art_286-6]: Nuovo testo giusta l’art. 11 cpv. 2 della LF del 18 giu. 2010 sugli organi di sicurezza delle imprese di trasporto pubblico, in vigore dal 1° ott. 2011 (RU 2011 3961; FF 2010 793 817). 
+[^art_286-6]: Nuovo testo giusta l art. 11 cpv. 2 della LF del 18 giu. 2010 sugli organi di sicurezza delle imprese di trasporto pubblico, in vigore dal 1° ott. 2011 (RU 2011 3961; FF 2010 793 817). 
 
 ### Usurpazione di funzioni
 
@@ -4502,15 +4518,15 @@ Chiunque, in qualità di membro di un’autorità giudiziaria o di un’altra au
 
 #### Concessione di vantaggi
 
-##### Art. 322<sup>quinquies</sup>
+##### Art. 322<sup>quinquies 319</sup>
 
-Chiunque offre, promette o procura un indebito vantaggio a un membro di un’autorità giudiziaria o di un’altra autorità, a un funzionario, a un perito, traduttore o interprete delegato dall’autorità, a un arbitro o a un militare in considerazione dell’espletamento della sua attività ufficiale, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+Chiunque offre, promette o procura un indebito vantaggio a un membro di un’autorità giudiziaria o di un’altra autorità, a un funzionario, a un perito, traduttore o interprete delegato dall’autorità, a un arbitro o a un militare, a favore di lui o di terzi, in considerazione dell’espletamento della sua attività ufficiale, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
 #### Accettazione di vantaggi
 
-##### Art. 322<sup>sexies</sup>
+##### Art. 322<sup>sexies 320</sup>
 
-Chiunque, in qualità di membro di un’autorità giudiziaria o di un’altra autorità, di funzionario, di perito, traduttore o interprete delegato dall’autorità o di arbitro, domanda, si fa promettere o accetta un indebito vantaggio in considerazione dell’espletamento della sua attività ufficiale, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+Chiunque, in qualità di membro di un’autorità giudiziaria o di un’altra autorità, di funzionario, di perito, traduttore o interprete delegato dall’autorità o di arbitro, domanda, si fa promettere o accetta un indebito vantaggio, per sé o per terzi, in considerazione dell’espletamento della sua attività ufficiale, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
 ### 2. Corruzione di pubblici ufficiali stranieri
 
@@ -4522,24 +4538,43 @@ chiunque in qualità di membro di un’autorità giudiziaria o di un’altra aut
 
 è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.[^art_322-6]
 
-[^art_322-5]: Nuovo testo giusta l’art. 2 n. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. agg., in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189). 
+[^art_322-5]: Comma introdotto dall’art. 2 n. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. agg., in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189). 
 [^art_322-6]: Nuovo testo giusta l’art. 2 n. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. agg., in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189). 
 
-### 3. Disposizioni comuni
+### 3. Corruzione di privati Corruzione attiva
 
-#### Art. 322<sup>octies</sup>
+#### Art. 322<sup>octies 323</sup>
 
-<sup>1.</sup> …[^art_322-7]
+<sup>1</sup> Chiunque offre, promette o procura un indebito vantaggio a un lavoratore, a un socio, a un mandatario o a un altro ausiliario di un terzo nel settore privato, a favore di lui o di terzi, per indurlo a commettere un atto o un’omissione in relazione con la sua attività di servizio o d’affari e contrastante coi doveri d’ufficio o sottostante al suo potere d’apprezzamento, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-2\.  Non sono indebiti i vantaggi ammessi dalle norme in materia di rapporti di servizio e quelli di lieve entità, usuali nelle relazioni sociali.
+<sup>2</sup> Nei casi poco gravi il reato è punito soltanto a querela di parte.
 
-<sup>3.</sup> Sono equiparati a pubblici ufficiali i privati che adempiono compiti pubblici.
+#### Corruzione passiva
 
-[^art_322-7]: Abrogato dal n. II 2 della LF del 13 dic. 2002, con effetto dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
+##### Art. 322<sup>novies</sup> [^art_322-7]
 
-## Titolo ventesimo:[^titolo_ventesimo_322-1]
+<sup>1</sup> Chiunque, in qualità di lavoratore, socio, mandatario o altro ausiliario di un terzo nel settore privato domanda, si fa promettere o accetta un indebito vantaggio, per sé o per terzi, per commettere un atto o un’omissione in relazione con la sua attività di servizio o d’affari e contrastante coi doveri d’ufficio o sottostante al suo potere d’apprezzamento, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-[^titolo_ventesimo_322-1]: Originariamente tit. diciannovesimo.
+<sup>2</sup> Nei casi poco gravi il reato è punito soltanto a querela di parte.
+
+[^art_322-7]: Introdotto dal n. I della LF del 25 set. 2015 (Disposizioni penali sulla corruzione), in vigore dal 1° lug. 2016 (RU 2016 1287; FF 2014 3099). 
+
+### 4. Disposizioni comuni
+
+#### Art. 322<sup>decies</sup> [^art_322-8]
+
+<sup>1</sup> Non sono indebiti vantaggi:
+
+- a. i vantaggi ammessi dalle norme in materia di rapporti di servizio o accettati contrattualmente dal terzo;
+- b. i vantaggi di lieve entità, usuali nelle relazioni sociali.
+
+<sup>2</sup> Sono equiparati a pubblici ufficiali i privati che adempiono compiti pubblici.
+
+[^art_322-8]: Introdotto dal n. I della LF del 25 set. 2015 (Disposizioni penali sulla corruzione), in vigore dal 1° lug. 2016 (RU 2016 1287; FF 2014 3099). 
+
+## Titolo ventesimo:[^titolo_ventesimo_326-1]
+
+[^titolo_ventesimo_326-1]: Originariamente tit. diciannovesimo.
 
 ## Delle contravvenzioni a disposizioni del diritto federale
 
@@ -4588,13 +4623,11 @@ chiunque intenzionalmente o per negligenza non ottempera all’obbligo imposto d
 
 ### Infrazioni alle disposizioni sulla protezione dei conduttori di locali d’abitazione e commerciali
 
-#### Art. 325<sup>bis 330</sup>
+#### Art. 325<sup>bis 334</sup>
 
 Chiunque, minacciando svantaggi, segnatamente lo scioglimento successivo del rapporto di locazione, impedisce o tenta di impedire il conduttore a contestare pigioni od altre pretese del locatore,
 
-chiunque dà la disdetta al conduttore poiché questi tutela o intende tutelare i diritti spettantigli in virtù del Codice delle obbligazioni[^art_325-1],
-
-chiunque impone o tenta di imporre illecitamente pigioni o altre pretese dopo il fallimento di un esperimento di conciliazione o dopo una decisione giudiziale,
+chiunque dà la disdetta al conduttore poiché questi tutela o intende tutelare i diritti spettantigli in virtù del Codice delle obbligazioni[^art_325-1], chiunque impone o tenta di imporre illecitamente pigioni o altre pretese dopo il fallimento di un esperimento di conciliazione o dopo una decisione giudiziale,
 
 è punito, a querela del conduttore, con la multa.
 
@@ -4612,7 +4645,7 @@ chiunque impone o tenta di imporre illecitamente pigioni o altre pretese dopo il
 
 ### 2. Nel caso dell’articolo 325bis
 
-#### Art. 326<sup>bis 334</sup>
+#### Art. 326<sup>bis 338</sup>
 
 <sup>1</sup> Se una delle infrazioni previste nell’articolo 325<sup>bis</sup> è commessa nella gestione degli affari di una persona giuridica, di una società in nome collettivo o in accomandita o di una ditta individuale[^art_326-2], o altrimenti nell’esercizio di incombenze d’affari o di servizio per terze persone, le disposizioni penali si applicano alle persone fisiche che l’hanno commessa.
 
@@ -4660,7 +4693,7 @@ chiunque importa, mette in vendita od in circolazione tali contraffazioni,
 
 è punito con la multa.
 
-2.[^art_328-1] Le contraffazioni sono confiscate.
+<sup>2.</sup> Le contraffazioni sono confiscate.[^art_328-1]
 
 [^art_328-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951(RU 1951 1; FF 1949 613). 
 
@@ -4703,9 +4736,9 @@ Chiunque non dà l’avviso prescritto dall’articolo 720 capoverso 2, 720a e 7
 [^art_332-1]: Nuovo testo giusta il n. III della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207). 
 [^art_332-2]: RS 210
 
-## Libro terzo:[^libro_terzo_346-1]
+## Libro terzo:[^libro_terzo_350-1]
 
-[^libro_terzo_346-1]: Nuovo testo giusta il n. III della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
+[^libro_terzo_350-1]: Nuovo testo giusta il n. III della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 
 ## Dell’attuazione e dell’applicazione del Codice penale Titolo primo: Della relazione del presente Codice con altre leggi della Confederazione e con le leggi dei Cantoni 
 
@@ -4727,9 +4760,8 @@ Chiunque non dà l’avviso prescritto dall’articolo 720 capoverso 2, 720a e 7
 
 <sup>5</sup> Se un’altra legge federale commina la multa per un crimine o un delitto, è applicabile l’articolo 34. Le norme di commisurazione deroganti all’articolo 34 non sono applicabili. È fatto salvo l’articolo 8 della legge federale del 22 marzo 1974 sul diritto penale amministrativo. Se è inferiore a 1 080 000 franchi, l’importo massimo della multa comminata decade. Se è comminata una multa di almeno 1 080 000 franchi, tale importo minimo è mantenuto. In questo caso, il numero massimo delle aliquote giornaliere risulta dall’importo massimo della multa diviso per 3000.
 
-<sup>6</sup> Nelle altre leggi federali, fintanto che non siano formalmente adeguate al nuovo diritto, vale quanto segue:
+<sup>6</sup> Nelle altre leggi federali, fintanto che non siano formalmente adeguate al nuovo diritto, vale quanto segue: a. i termini di prescrizione dell’azione penale per i crimini e i delitti sono aumentati della metà e quelli per le contravvenzioni aumentati del doppio;
 
-- a. i termini di prescrizione dell’azione penale per i crimini e i delitti sono aumentati della metà e quelli per le contravvenzioni aumentati del doppio;
 - b. i termini di prescrizione dell’azione penale per le contravvenzioni, se superiori a un anno, sono raddoppiati;
 - c. le norme sull’interruzione e la sospensione della prescrizione dell’azione penale sono abrogate. È fatto salvo l’articolo 11 capoverso 3 della legge federale del 22 marzo 1974 sul diritto penale amministrativo;
 - d. l’azione penale non si prescrive più se prima della scadenza del termine di prescrizione è pronunciata una sentenza in prima istanza;
@@ -4778,7 +4810,7 @@ Se in una disposizione di diritto penale è fatto riferimento a norme modificate
 
 ### 2. Collaborazione con INTERPOL
 
-#### a. Competenza352
+#### a. Competenza356
 
 ##### Art. 350
 
@@ -4926,8 +4958,7 @@ Gli organi di polizia federali e cantonali eseguono le disposizioni contenute ne
 
 - a. la comunicazione è necessaria per prevenire, accertare o perseguire un reato o per eseguire una decisione in materia penale;
 - b. il destinatario è competente per prevenire, accertare o perseguire un reato o per eseguire una decisione in materia penale;
-- c. lo Stato Schengen che ha trasmesso o reso disponibili i dati personali ha fornito il suo consenso preliminare; e
-- d. lo Stato terzo o l’organo internazionale assicura un’adeguata protezione dei dati.
+- c. lo Stato Schengen che ha trasmesso o reso disponibili i dati personali ha fornito il suo consenso preliminare; e d. lo Stato terzo o l’organo internazionale assicura un’adeguata protezione dei dati.
 
 <sup>2</sup> In deroga al capoverso 1 lettera c, in singoli casi i dati personali possono essere comunicati se:
 
@@ -4955,7 +4986,8 @@ Gli organi di polizia federali e cantonali eseguono le disposizioni contenute ne
 - b. lo Stato Schengen che ha trasmesso o reso disponibili i dati personali ha fornito il suo consenso preliminare;
 - c. nessun interesse preponderante degno di protezione della persona interessata si oppone alla comunicazione; e
 - d. la comunicazione è indispensabile: 1. all’adempimento di un compito legale da parte della persona fisica o giuridica,
-- 2. per prevenire, accertare o perseguire un reato oppure per eseguire una decisione in materia penale, 3. per prevenire una minaccia imminente e grave alla sicurezza pubblica, o
+- 2. per prevenire, accertare o perseguire un reato oppure per eseguire una decisione in materia penale,
+- 3. per prevenire una minaccia imminente e grave alla sicurezza pubblica, o
 - 4. per prevenire una grave violazione dei diritti di terzi.
 
 <sup>2</sup> L’autorità competente comunica i dati alla persona fisica o giuridica con il divieto esplicito di utilizzarli per scopi diversi da quelli stabiliti dall’autorità.
@@ -5007,9 +5039,10 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 - g. procedura di naturalizzazione;
 - h. rilascio e revoca di licenze di condurre o per allievo conducente ai sensi della legge federale del 19 dicembre 1958[^art_365-3] sulla circolazione stradale;
 - i. esecuzione della protezione consolare;
-- j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_365-4] sulla statistica federale; k.[^art_365-5] pronuncia o revoca di misure di protezione dei minori o degli adulti;
-- l.[^art_365-6] esclusione dal servizio civile ai sensi della legge del 6 ottobre 1995[^art_365-7] sul servizio civile;
-- m.[^art_365-8] valutazione dell’idoneità a determinati impieghi ai sensi della legge del 6 ottobre 1995 sul servizio civile;
+- j. trattamento di dati statistici ai sensi della legge del 9 ottobre 1992[^art_365-4] sulla statistica federale;
+- k.[^art_365-5] pronuncia o revoca di misure di protezione dei minori o degli adulti;
+- l.[^art_365-6] esclusione dal servizio civile o da prestazioni di servizio civile ai sensi della legge del 6 ottobre 1995[^art_365-7] sul servizio civile;
+- m.[^art_365-8] verifica della reputazione in vista di determinati impieghi ai sensi della legge sul servizio civile;
 - n.[^art_365-9] esame di una decisione di non reclutamento o di un’ammissione al reclutamento, di un’esclusione dall’esercito o di una riammissione nell’esercito oppure di una degradazione ai sensi della legge militare del 3 febbraio 1995[^art_365-10] (LM);
 - o.[^art_365-11] esame dell’idoneità a una promozione o a una nomina ai sensi della LM;
 - p.[^art_365-12] esame dei motivi d’impedimento per la cessione dell’arma personale ai sensi della LM;
@@ -5020,9 +5053,9 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 [^art_365-3]: RS 741.01
 [^art_365-4]: RS 431.01
 [^art_365-5]: Nuovo testo giusta il n. 14 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391). 
-[^art_365-6]: Introdotta dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093; FF 2008 2255). 
+[^art_365-6]: Introdotta dal n. II 1 della LF del 3 ott. 2008 (RU 2009 1093; FF 2008 2255). Nuovo testo giusta il n. II 1 della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883; FF 
 [^art_365-7]: RS 824.0
-[^art_365-8]: Introdotta dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093; FF 2008 2255). 
+[^art_365-8]: Introdotta dal n. II 1 della LF del 3 ott. 2008 (RU 2009 1093; FF 2008 2255). Nuovo testo giusta il n. II 1 della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883; FF 
 [^art_365-9]: Introdotta dal n. 1 dell’all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685). 
 [^art_365-10]: RS 510.10
 [^art_365-11]: Introdotta dal n. 1 dell’all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685). 
@@ -5040,8 +5073,7 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 
 - a. le condanne per crimini e delitti sempreché sia stata pronunciata una pena o una misura;
 - b. le condanne per contravvenzioni al presente Codice o ad altre leggi federali, designate con ordinanza del Consiglio federale;
-- c. le comunicazioni provenienti dall’estero circa condanne pronunciate all’estero e sottoposte all’obbligo dell’iscrizione secondo il presente Codice;
-- d. i fatti che rendono necessaria la modifica di iscrizioni esistenti.
+- c. le comunicazioni provenienti dall’estero circa condanne pronunciate all’estero e sottoposte all’obbligo dell’iscrizione secondo il presente Codice; d. i fatti che rendono necessaria la modifica di iscrizioni esistenti.
 
 <sup>3</sup> Le sentenze pronunciate contro minori per un crimine o un delitto sono iscritte se la sanzione inflitta è:
 
@@ -5108,9 +5140,9 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 
 <sup>3</sup> Qualora il numero delle domande d’informazione lo giustifichi e previa consultazione dell’Incaricato federale della protezione dei dati e della trasparenza[^art_367-18], il Consiglio federale può estendere il diritto d’accesso di cui al capoverso 2 ad altre autorità giudiziarie e amministrative della Confederazione e dei Cantoni sino all’entrata in vigore di una base legale in senso formale.
 
-<sup>4</sup> I dati personali concernenti richieste di estratti del casellario giudiziale registrate in relazione a procedimenti penali pendenti possono essere trattati soltanto dalle autorità di cui al capoverso 2 lettere a–e, nonché l.[^art_367-19]
+<sup>4</sup> I dati personali concernenti procedimenti penali pendenti possono essere trattati soltanto dalle autorità di cui al capoverso 2 lettere a–e, j e l.[^art_367-19]
 
-<sup>4bis</sup> Per adempiere il compito secondo l’articolo 365 capoverso 2 lettera m, l’autorità di cui al capoverso 2 lettera j può, previa domanda scritta e con il consenso dell’interessato, consultare i dati personali concernenti procedimenti penali pendenti.[^art_367-20]
+<sup>4bis</sup> …[^art_367-20]
 
 <sup>4ter</sup> Per verificare la reputazione in vista del rilascio o della sospensione di un riconoscimento di quadro Gioventù e Sport, l’Ufficio federale dello sport può consultare, su domanda scritta, i dati personali concernenti procedimenti penali pendenti.[^art_367-21]
 
@@ -5130,7 +5162,7 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 [^art_367-1]: Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal 1° gen. 2013 (RU 2010 6015, 2011 487; FF 2009 5137). 
 [^art_367-2]: Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal 1° gen. 2013 (RU 2010 6015, 2011 487; FF 2009 5137). 
 [^art_367-3]: Nuovo testo giusta il n. I 3 dell’O del 3 nov. 2004 concernente l’adeguamento delle disposizioni legali in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 1° gen. 2005 (RU 2004 4655). 
-[^art_367-4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2015. 
+[^art_367-4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. 
 [^art_367-5]: Abrogata dal n. I 3 dell’O del 3 nov. 2004 concernente l’adeguamento delle disposizioni legali in seguito alla fusione degli uffici federali IMES e UFR, con effetto dal 1° gen. 2005 (RU 2004 4655). 
 [^art_367-6]: RS 120
 [^art_367-7]: Introdotta dal n. II della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4843; FF 2001 5451). 
@@ -5144,9 +5176,9 @@ Se è stato commesso un reato contro un minorenne, le persone tenute al segreto 
 [^art_367-15]: Introdotto dal n. 1 dell’all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari (RU 2009 6617; FF 2008 2685). Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal 1° gen. 2013 (RU 2010 6015, 2011 487; FF 2009 5137). 
 [^art_367-16]: Introdotto dal n. 1 dell’all. alla LF del 3 ott. 2008 sui sistemi d’informazione militari (RU 2009 6617; FF 2008 2685). Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal 1° gen. 2013 (RU 2010 6015, 2011 487; FF 2009 5137). 
 [^art_367-17]: Introdotto dall’art. 34 n. 1 e 36 della LF del 17 giu. 2011 sulla promozione dello sport e dell’attività fisica, in vigore dal 1° ott. 2012 (RU 2012 3953; FF 2009 7113). 
-[^art_367-18]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). 
-[^art_367-19]: Nuovo testo giusta il n. 3 dell’all. alla LF del 23 dic. 2011 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6715; FF 2011 1). 
-[^art_367-20]: Introdotto dal n. II 1 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093; FF 2008 2255). 
+[^art_367-18]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). 
+[^art_367-19]: Nuovo testo giusta il n. II 1 della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749). 
+[^art_367-20]: Introdotto dal n. II 1 della LF del 3 ott. 2008 (RU 2009 1093; FF 2008 2255). Abrogato dal n. II 1 della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749). 
 [^art_367-21]: Introdotto dall’art. 34 n. 1 della LF del 17 giu. 2011 sulla promozione dello sport e dell’attività fisica, in vigore dal 1° ott. 2012 (RU 2012 3953; FF 2009 7113). 
 
 ### Comunicazione dei fatti che devono essere iscritti
@@ -5360,17 +5392,16 @@ Le decisioni passate in giudicato e pronunciate in applicazione del diritto pena
 
 <sup>1</sup> Le spese dell’esecuzione di pene e misure sono a carico dei Cantoni.
 
-<sup>2</sup> Il condannato è tenuto a partecipare in modo adeguato alle spese di esecuzione:
+<sup>2</sup> Il condannato è tenuto a partecipare in modo adeguato alle spese di esecuzione: a. mediante compensazione con il lavoro da lui prestato nell’ambito dell’esecuzione di pene e misure;
 
-- a. mediante compensazione con il lavoro da lui prestato nell’ambito dell’esecuzione di pene e misure;
 - b. proporzionalmente al suo reddito e alla sua sostanza se rifiuta di eseguire il lavoro che gli è assegnato, benché questo corrisponda alle esigenze dell’articolo 81 o 90 capoverso 3;
 - c. mediante deduzione di una quota del reddito realizzato per il tramite di un’attività nell’ambito della semiprigionia, del lavoro esterno o del lavoro e alloggio esterni.
 
 <sup>3</sup> I Cantoni emanano disposizioni dettagliate sulla partecipazione alle spese da parte dei condannati.
 
-## Titolo settimo a:[^titolo_settimo_a_447-1]
+## Titolo settimo a:[^titolo_settimo_a_451-1]
 
-[^titolo_settimo_a_447-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961; FF 2006 807). 
+[^titolo_settimo_a_451-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961; FF 2006 807). 
 
 ## Responsabilità in caso di soppressione dell’internamento a vita 
 
@@ -5548,9 +5579,7 @@ Il presente Codice entra in vigore il 1° gennaio 1942.
 - b. il trattamento speciale (art. 92 nel tenore del 18 mar. 1971);
 - c. l’obbligo di prestare un lavoro (art. 95 nel tenore del 18 mar. 1971).[^disposizioni_finali_della_modifica_del_1-10]
 
-<sup>3</sup> Le iscrizioni cancellate secondo il diritto previgente non figurano più su estratti del casellario giudiziale rilasciati a privati.[^disposizioni_finali_della_modifica_del_1-11]
-
-4\. Istituzioni per l’esecuzione delle misure
+<sup>3</sup> Le iscrizioni cancellate secondo il diritto previgente non figurano più su estratti del casellario giudiziale rilasciati a privati.[^disposizioni_finali_della_modifica_del_1-11] 4. Istituzioni per l’esecuzione delle misure
 
 Al più tardi dieci anni dopo l’entrata in vigore del nuovo diritto i Cantoni istituiscono le istituzioni per l’esecuzione delle misure di cui agli articoli 59 capoverso 3 e 64 capoverso 3.
 
@@ -5581,11 +5610,7 @@ Il diritto d’informazione di cui all’articolo 92a si applica anche all’ese
 
 ## Libro primo: Disposizioni generali Parte prima: Dei crimini e dei delitti 
 
-## Titolo primo: Del campo d’applicazione
-
-- 1. Nessuna sanzione senza legge Art. 1
-- 2. Condizioni di tempo Art. 2
-- 3. Condizioni di luogo
+## Titolo primo: Del campo d’applicazione 1. Nessuna sanzione senza legge Art. 1 2. Condizioni di tempo Art. 2 3. Condizioni di luogo. 
 
 Crimini o delitti commessi in Svizzera Art. 3
 
@@ -5599,23 +5624,19 @@ Altri reati commessi all’estero Art. 7
 
 Luogo del reato Art. 8
 
-- 4. Condizioni personali Art. 9
-
-## Titolo secondo: Della punibilità
-
-- 1. Crimini e delitti
+## 4. Condizioni personali Art. 9 Titolo secondo: Della punibilità 1. Crimini e delitti. 
 
 Definizioni Art. 10
 
 Commissione per omissione Art. 11
 
-- 2. Intenzione e negligenza
+## 2. Intenzione e negligenza.
 
 Definizioni Art. 12
 
 Errore sui fatti Art. 13
 
-- 3. Atti leciti e colpa
+## 3. Atti leciti e colpa.
 
 Atto permesso dalla legge Art. 14
 
@@ -5633,26 +5654,27 @@ Dubbio sull’imputabilità Art. 20
 
 Errore sull’illiceità Art. 21
 
-- 4. Tentativo
+## 4. Tentativo.
 
 Punibilità Art. 22
 
 Desistenza e pentimento attivo Art. 23
 
-- 5. Partecipazione
+## 5. Partecipazione.
 
-Istigazione Art. 24 Complicità Art. 25
+Istigazione Art. 24
+
+Complicità Art. 25
 
 Partecipazione a un reato speciale Art. 26
 
 Circostanze personali Art. 27
 
-- 6. Punibilità dei mass media Art. 28
+## 6. Punibilità dei mass media Art. 28
 
 Tutela delle fonti Art. 28a
 
-- 7. Rapporti di rappresentanza Art. 29
-- 8. Querela della parte lesa
+## 7. Rapporti di rappresentanza Art. 29 8. Querela della parte lesa. 
 
 Diritto di querela Art. 30
 
@@ -5662,9 +5684,7 @@ Indivisibilità Art. 32
 
 Desistenza Art. 33
 
-## Titolo terzo: Delle pene e delle misure Capo primo: Delle pene Sezione 1: Della pena pecuniaria, del lavoro di pubblica utilità e della pena detentiva 
-
-- 1. Pena pecuniaria
+## Titolo terzo: Delle pene e delle misure Capo primo: Delle pene Sezione 1: Della pena pecuniaria, del lavoro di pubblica utilità e della pena detentiva 1. Pena pecuniaria. 
 
 Commisurazione Art. 34
 
@@ -5672,7 +5692,7 @@ Esazione Art. 35
 
 Pena detentiva sostitutiva Art. 36
 
-- 2. Lavoro di pubblica utilità
+## 2. Lavoro di pubblica utilità.
 
 Contenuto Art. 37
 
@@ -5680,17 +5700,13 @@ Esecuzione Art. 38
 
 Commutazione Art. 39
 
-- 3. Pena detentiva
+## 3. Pena detentiva.
 
 In generale Art. 40
 
 Pena detentiva di breve durata senza condizionale Art. 41
 
-## Sezione 2: Della condizionale
-
-- 1. Pene con la condizionale Art. 42
-- 2. Pene con condizionale parziale Art. 43
-- 3. Disposizioni comuni
+## Sezione 2: Della condizionale 1. Pene con la condizionale Art. 42 2. Pene con condizionale parziale Art. 43 3. Disposizioni comuni. 
 
 Periodo di prova Art. 44
 
@@ -5698,20 +5714,13 @@ Successo del periodo di prova Art. 45
 
 Insuccesso del periodo di prova Art. 46
 
-## Sezione 3: Della commisurazione della pena
+## Sezione 3: Della commisurazione della pena 1. Principio Art. 47 2. Attenuazione della pena. 
 
-- 1. Principio Art. 47
-- 2. Attenuazione della pena
+Circostanze attenuanti Art. 48
 
-Circostanze attenuanti Art. 48 Effetti Art. 48a
+Effetti Art. 48a
 
-- 3. Concorso di reati Art. 49
-- 4. Obbligo di motivazione Art. 50
-- 5. Computo del carcere preventivo Art. 51
-
-## Sezione 4: Dell’impunità e della sospensione del procedimento 
-
-- 1. Motivi d’impunità
+## 3. Concorso di reati Art. 49 4. Obbligo di motivazione Art. 50 5. Computo del carcere preventivo Art. 51 Sezione 4: Dell’impunità e della sospensione del procedimento 1. Motivi d’impunità. 
 
 Punizione priva di senso Art. 52
 
@@ -5719,14 +5728,11 @@ Riparazione Art. 53
 
 Autore duramente colpito Art. 54
 
-- 2. Disposizioni comuni Art. 55
-- 3. Sospensione del procedimento
+## 2. Disposizioni comuni Art. 55 3. Sospensione del procedimento. 
 
 Coniuge, partner registrato o partner convivente quale vittima Art. 55a
 
-## Capo secondo: Delle misure Sezione 1: Delle misure terapeutiche e dell’internamento 
-
-- 1. Principi Art. 56
+## Capo secondo: Delle misure Sezione 1: Delle misure terapeutiche e dell’internamento 1. Principi Art. 56 
 
 Concorso di misure Art. 56a
 
@@ -5734,7 +5740,7 @@ Relazione tra le misure e le pene Art. 57
 
 Esecuzione Art. 58
 
-- 2. Misure terapeutiche stazionarie
+## 2. Misure terapeutiche stazionarie.
 
 Trattamento di turbe psichiche Art. 59
 
@@ -5752,28 +5758,24 @@ Soppressione della misura Art. 62c
 
 Esame della liberazione e della soppressione Art. 62d
 
-- 3. Trattamento ambulatoriale
+## 3. Trattamento ambulatoriale.
 
 Condizioni e esecuzione Art. 63
 
-Soppressione della misura Art. 63a
+Soppressione della misura Art. 63a Esecuzione della pena detentiva sospesa Art. 63b
 
-Esecuzione della pena detentiva sospesa Art. 63b
-
-- 4. Internamento
+## 4. Internamento.
 
 Condizioni e esecuzione Art. 64
 
 Fine dell’interna-mento e liberazione Art. 64a
 
-Esame della liberazione Art. 64b Esame della liberazione dall’internamento a vita e liberazione condizionale Art. 64c
+Esame della liberazione Art. 64b
 
-- 5. Modifica della sanzione Art. 65
+Esame della liberazione dall’internamento a vita e liberazione condizionale Art. 64c
 
-## Sezione 2: Delle altre misure
+## 5. Modifica della sanzione Art. 65 Sezione 2: Delle altre misure 1. Cauzione preventiva Art. 66 2. Interdizione di esercitare unʼattività e divieto di avere contatti e di accedere ad aree determinate. 
 
-- 1. Cauzione preventiva Art. 66
-- 2. Interdizione di esercitare unʼattività e divieto di avere contatti e di accedere ad aree determinate.
 - a. Interdizione di esercitare unʼattività, condizioni Art. 67
 
 Contenuto e portata Art. 67a
@@ -5785,10 +5787,10 @@ Esecuzione dellʼinterdizione o del divieto Art. 67c
 
 Modifica o pronuncia a posteriori di unʼinterdizione o di un divieto Art. 67d
 
-- 4. Pubblicazione della sentenza Art. 68
-- 5. Confisca
+## 3. Divieto di condurre Art. 67e 4. Pubblicazione della sentenza Art. 68 5. Confisca 
+
 - a. Confisca di oggetti pericolosi Art. 69
-- b. Confisca di valori patrimoniali
+- b. Confisca di valori patrimoniali.
 
 Principi Art. 70
 
@@ -5796,12 +5798,7 @@ Risarcimenti Art. 71
 
 Confisca di valori patrimoniali di una organizzazione criminale Art. 72
 
-- 6. Assegnamenti al danneggiato Art. 73
-
-## Titolo quarto: Dell’esecuzione delle pene detentive e delle misure privative della libertà 
-
-- 1. Principi dell’esecuzione Art. 74
-- 2. Esecuzione delle pene detentive
+## 6. Assegnamenti al danneggiato Art. 73 Titolo quarto: Dell’esecuzione delle pene detentive e delle misure privative della libertà 1. Principi dell’esecuzione Art. 74 2. Esecuzione delle pene detentive. 
 
 Principi Art. 75
 
@@ -5809,9 +5806,7 @@ Misure particolari di sicurezza Art. 75a
 
 Luogo dell’esecuzione Art. 76
 
-Esecuzione ordinaria Art. 77
-
-Lavoro e alloggio esterni Art. 77a
+Esecuzione ordinaria Art. 77 Lavoro e alloggio esterni Art. 77a
 
 Semiprigionia Art. 77b
 
@@ -5825,7 +5820,9 @@ Lavoro Art. 81
 
 Formazione e perfezionamento Art. 82
 
-Retribuzione Art. 83 Relazioni con il mondo esterno Art. 84
+Retribuzione Art. 83
+
+Relazioni con il mondo esterno Art. 84
 
 Controlli e ispezioni Art. 85
 
@@ -5835,8 +5832,8 @@ Liberazione condizionale
 - b. Periodo di prova Art. 87
 - c. Successo del periodo di prova Art. 88
 - d. Insuccesso del periodo di prova Art. 89
-- 3. Esecuzione di misure Art. 90
-- 4. Disposizioni comuni
+
+## 3. Esecuzione di misure Art. 90 4. Disposizioni comuni. 
 
 Diritto disciplinare Art. 91
 
@@ -5844,63 +5841,37 @@ Interruzione dell’esecuzione Art. 92
 
 Diritto d’informazione Art. 92a
 
-## Titolo quinto: Dell’assistenza riabilitativa, delle norme di condotta e dell’assistenza sociale volontaria 
-
-Assistenza riabilitativa Art. 93
-
-Norme di condotta Art. 94
-
-Disposizioni comuni Art. 95
-
-Assistenza sociale volontaria Art. 96
-
-## Titolo sesto: Della prescrizione
-
-- 1. Prescrizione dell’azione penale
+## Titolo quinto: Dell’assistenza riabilitativa, delle norme di condotta e dell’assistenza sociale volontaria Assistenza riabilitativa Art. 93 Norme di condotta Art. 94 Disposizioni comuni Art. 95 Assistenza sociale volontaria Art. 96 Titolo sesto: Della prescrizione 1. Prescrizione dell’azione penale. 
 
 Termini Art. 97
 
 Decorrenza Art. 98
 
-- 2. Prescrizione della pena.
+## 2. Prescrizione della pena.
 
 Termini Art. 99
 
 Decorrenza Art. 100
 
-- 3. Imprescrittibilità Art. 101
-
-## Titolo settimo: Della responsabilità dell’impresa
-
-Punibilità Art. 102
+## 3. Imprescrittibilità Art. 101 Titolo settimo: Della responsabilità dell’impresa Punibilità Art. 102 
 
 Abrogato Art. 102a
 
 ## Parte seconda: Delle contravvenzioni
 
-Definizione Art. 103
+## Definizione Art. 103 Applicabilità delle disposizioni della parte prima Art. 104 Inapplicabilità o applicabilità condizionale Art. 105 Multa Art. 106 Lavoro di pubblica utilità Art. 107 
 
-Applicabilità delle disposizioni della parte prima Art. 104
+Abrogato Art. 108
 
-Inapplicabilità o applicabilità condizionale Art. 105
-
-Multa Art. 106
-
-Lavoro di pubblica utilità Art. 107
-
-Privo di contenuto Art. 108
-
-Prescrizione Art. 109
+## Prescrizione Art. 109
 
 ## Parte terza: Definizioni
 
 Art. 110
 
-## Libro secondo: Disposizioni speciali
+## Libro secondo: Disposizioni speciali Titolo primo: Dei reati contro la vita e l’integrità della persona 
 
-## Titolo primo: Dei reati contro la vita e l’integrità della persona 
-
-- 1. Omicidio
+## 1. Omicidio.
 
 Omicidio intenzionale Art. 111
 
@@ -5916,7 +5887,7 @@ Infanticidio Art. 116
 
 Omicidio colposo Art. 117
 
-- 2. Interruzione della gravidanza
+## 2. Interruzione della gravidanza.
 
 Interruzione punibile della gravidanza Art. 118
 
@@ -5926,7 +5897,7 @@ Contravvenzioni commesse dal medico Art. 120
 
 Abrogato Art. 121
 
-- 3. Lesioni personali
+## 3. Lesioni personali.
 
 Lesioni gravi Art. 122
 
@@ -5938,11 +5909,9 @@ Lesioni colpose Art. 125
 
 Vie di fatto Art. 126
 
-- 4. Esposizione a pericolo della vita o salute altrui
+## 4. Esposizione a pericolo della vita o salute altrui.
 
-Abbandono Art. 127
-
-Omissione di soccorso Art. 128
+Abbandono Art. 127 Omissione di soccorso Art. 128
 
 Falso allarme Art. 128<sup>bis</sup>
 
@@ -5960,7 +5929,7 @@ Somministrazione a fanciulli di sostanze pericolose per la salute Art. 136
 
 ## Titolo secondo: Dei reati contro il patrimonio
 
-- 1. Reati contro il patrimonio
+## 1. Reati contro il patrimonio.
 
 Appropriazione semplice Art. 137
 
@@ -6010,24 +5979,25 @@ Contraffazione di merci Art. 155
 
 Estorsione Art. 156
 
-Usura Art. 157
-
-Amministrazione infedele Art. 158
+Usura Art. 157 Amministrazione infedele Art. 158
 
 Appropriazione indebita di trattenute salariali Art. 159
 
 Ricettazione Art. 160
 
-Abrogati Art. 161 e 161<sup>bis</sup>
+Abrogato Art. 161
 
-- 2. Violazione del segreto di fabbrica o commerciale Art. 162
-- 3. Crimini o delitti nel fallimento e nell’esecuzione per debiti
+Abrogato Art. 161<sup>bis</sup>
+
+## 2. Violazione del segreto di fabbrica o commerciale Art. 162 3. Crimini o delitti nel fallimento e nell’esecuzione per debiti. 
 
 Bancarotta fraudolenta e frode nel pignoramento Art. 163
 
 Diminuzione dell’attivo in danno dei creditori Art. 164
 
-Cattiva gestione Art. 165 Omissione della contabilità Art. 166
+Cattiva gestione Art. 165
+
+Omissione della contabilità Art. 166
 
 Favori concessi ad un creditore Art. 167
 
@@ -6041,7 +6011,7 @@ Concordato giudiziale Art. 171
 
 Revoca del fallimento Art. 171<sup>bis</sup>
 
-- 4. Disposizioni generali
+## 4. Disposizioni generali
 
 Abrogato Art. 172
 
@@ -6051,7 +6021,7 @@ Reati di poca entità Art. 172<sup>ter</sup>
 
 ## Titolo terzo: Dei delitti contro l’onore e la sfera personale riservata 
 
-- 1. Delitti contro l’onore
+## 1. Delitti contro l’onore.
 
 Diffamazione Art. 173
 
@@ -6065,15 +6035,13 @@ Ingiuria Art. 177
 
 Prescrizione Art. 178
 
-- 2. Delitti contro la sfera personale riservata
+## 2. Delitti contro la sfera personale riservata.
 
 Violazione di segreti privati Art. 179
 
 Ascolto e registrazione di conversazioni estranee Art. 179<sup>bis</sup>
 
-Registrazione clandestina di conversazioni Art. 179<sup>ter</sup>
-
-Violazione della sfera segreta o privata mediante apparecchi di presa d’immagini Art. 179<sup>quater</sup>
+Registrazione clandestina di conversazioni Art. 179<sup>ter</sup> Violazione della sfera segreta o privata mediante apparecchi di presa d’immagini Art. 179<sup>quater</sup>
 
 Registrazioni non punibili Art. 179<sup>quinquies</sup>
 
@@ -6087,29 +6055,17 @@ Sottrazione di dati personali Art. 179<sup>novies</sup>
 
 ## Titolo quarto: Del crimini o dei delitti contro la libertà personale 
 
-Minaccia Art. 180
-
-Coazione Art. 181
-
-Matrimonio forzato, unione domestica registrata forzata Art. 181a Tratta di esseri umani Art. 182
-
-Sequestro di persona e rapimento Art. 183
-
-Circostanze aggravanti Art. 184
-
-Presa d’ostaggio Art. 185
-
-Violazione di domicilio Art. 186
+## Minaccia Art. 180 Coazione Art. 181 Matrimonio forzato, unione domestica registrata forzata Art. 181a Tratta di esseri umani Art. 182 Sequestro di persona e rapimento Art. 183 Circostanze aggravanti Art. 184 Presa d’ostaggio Art. 185 Violazione di domicilio Art. 186 
 
 ## Titolo quinto: Dei reati contro l’integrità sessuale
 
-- 1. Esposizione a pericolo dello sviluppo di minorenni
+## 1. Esposizione a pericolo dello sviluppo di minorenni.
 
 Atti sessuali con fanciulli Art. 187
 
 Atti sessuali con persone dipendenti Art. 188
 
-- 2. Offese alla libertà ed all’onore sessuali.
+## 2. Offese alla libertà ed all’onore sessuali.
 
 Coazione sessuale Art. 189
 
@@ -6123,156 +6079,65 @@ Sfruttamento dello stato di bisogno Art. 193
 
 Esibizionismo Art. 194
 
-- 3. Sfruttamento di atti sessuali
-
-Promovimento della prostituzione Art. 195
+## 3. Sfruttamento di atti sessuali. Promovimento della prostituzione Art. 195 
 
 Atti sessuali con minorenni contro rimunerazione Art. 196
 
-- 4. Pornografia Art. 197
-- 5. Contravvenzioni contro l’integrità sessuale
+## 4. Pornografia Art. 197 5. Contravvenzioni contro l’integrità sessuale. 
 
-Molestie sessuali Art. 198
+Molestie sessuali Art. 198 Esercizio illecito della prostituzione Art. 199
 
-Esercizio illecito della prostituzione Art. 199
-
-- 6. Reato collettivo Art. 200
+## 6. Reato collettivo Art. 200
 
 Abrogati Art. 201 a 212
 
 ## Titolo sesto: Dei crimini o dei delitti contro la famiglia
 
-Incesto Art. 213
+## Incesto Art. 213
 
 Abrogato Art. 214
 
-Bigamia nel matrimonio o nell’unione domestica registrata Art. 215
+## Bigamia nel matrimonio o nell’unione domestica registrata Art. 215 
 
 Abrogato Art. 216
 
-Trascuranza degli obblighi di mantenimento Art. 217
+## Trascuranza degli obblighi di mantenimento Art. 217
 
 Abrogato Art. 218
 
-Violazione del dovere d’assistenza o educazione Art. 219
+## Violazione del dovere d’assistenza o educazione Art. 219 Sottrazione di minorenne Art. 220 
 
-Sottrazione di minorenne Art. 220
+## Titolo settimo: Dei crimini o dei delitti di comune pericolo 
 
-## Titolo settimo: Dei crimini o dei delitti di comune pericolo
-
-Incendio intenzionale Art. 221
-
-Incendio colposo Art. 222 Esplosione Art. 223
-
-Uso delittuoso di materie esplosive o gas velenosi Art. 224
-
-Uso colposo di materie esplosive o gas velenosi Art. 225
-
-Fabbricazione, occultamento e trasporto di materie esplosive o gas velenosi Art. 226
-
-Pericolo dovuto all’energia nucleare, alla radioattività e a raggi ionizzanti Art. 226<sup>bis</sup>
-
-Atti preparatori punibili Art. 226<sup>ter</sup>
-
-Inondazione. Franamento Art. 227
-
-Danneggiamento d’impianti elettrici, di opere idrauliche e di opere di premunizione Art. 228
-
-Violazione delle regole dell’arte edilizia Art. 229
-
-Rimozione od omissione di apparecchi protettivi Art. 230
+## Incendio intenzionale Art. 221 Incendio colposo Art. 222 Esplosione Art. 223 Uso delittuoso di materie esplosive o gas velenosi Art. 224 Uso colposo di materie esplosive o gas velenosi Art. 225 Fabbricazione, occultamento e trasporto di materie esplosive o gas velenosi Art. 226 Pericolo dovuto all’energia nucleare, alla radioattività e a raggi ionizzanti Art. 226<sup>bis</sup> Atti preparatori punibili Art. 226<sup>ter</sup> Inondazione. Franamento Art. 227 Danneggiamento d’impianti elettrici, di opere idrauliche e di opere di premunizione Art. 228 Violazione delle regole dell’arte edilizia Art. 229 Rimozione od omissione di apparecchi protettivi Art. 230 
 
 ## Titolo ottavo: Dei crimini o dei delitti contro la salute pubblica 
 
-Pericoli causati da organismi geneticamente modificati o patogeni Art. 230<sup>bis</sup>
+## Pericoli causati da organismi geneticamente modificati o patogeni Art. 230<sup>bis</sup>
 
-Propagazione di malattie dell’essere umano Art. 231
-
-Propagazione di epizoozie Art. 232
-
-Propagazione di parassiti pericolosi Art. 233
-
-Inquinamento di acque potabili Art. 234
-
-Fabbricazione di foraggi nocivi Art. 235
-
-Commercio di foraggi adulterati Art. 236
+## Propagazione di malattie dell’essere umano Art. 231 Propagazione di epizoozie Art. 232 Propagazione di parassiti pericolosi Art. 233 Inquinamento di acque potabili Art. 234 Fabbricazione di foraggi nocivi Art. 235 Commercio di foraggi adulterati Art. 236 
 
 ## Titolo nono: Dei crimini o dei delitti contro le pubbliche comunicazioni 
 
-Perturbamento della circolazione pubblica Art. 237
-
-Perturbamento del servizio ferroviario Art. 238
-
-Perturbamento di pubblici servizi Art. 239
+## Perturbamento della circolazione pubblica Art. 237 Perturbamento del servizio ferroviario Art. 238 Perturbamento di pubblici servizi Art. 239 
 
 ## Titolo decimo: Della falsificazione delle monete, dei valori ufficiali di bollo, delle marche ufficiali, dei pesi e delle misure 
 
-Contraffazione di monete Art. 240
-
-Alterazione di monete Art. 241
-
-Messa in circolazione di monete false Art. 242
-
-Imitazione di biglietti di banca, monete o valori di bollo ufficiali senza fine di falsificazione Art. 243
-
-Importazione, acquisto e deposito di monete false Art. 244
-
-Falsificazione di valori di bollo ufficiali Art. 245
-
-Falsificazione di marche ufficiali Art. 246 Strumenti per la falsificazione e uso illegittimo di strumenti Art. 247
-
-Falsificazione dei pesi e delle misure Art. 248
-
-Confisca Art. 249
-
-Monete e bolli di valore esteri Art. 250
+## Contraffazione di monete Art. 240 Alterazione di monete Art. 241 Messa in circolazione di monete false Art. 242 Imitazione di biglietti di banca, monete o valori di bollo ufficiali senza fine di falsificazione Art. 243 Importazione, acquisto e deposito di monete false Art. 244 Falsificazione di valori di bollo ufficiali Art. 245 Falsificazione di marche ufficiali Art. 246 Strumenti per la falsificazione e uso illegittimo di strumenti Art. 247 Falsificazione dei pesi e delle misure Art. 248 Confisca Art. 249 Monete e bolli di valore esteri Art. 250 
 
 ## Titolo undecimo: Della falsità in atti
 
-Falsità in documenti Art. 251
+## Falsità in documenti Art. 251 Falsità in certificati Art. 252 Conseguimento fraudolento di una falsa attestazione Art. 253 Soppressioni di documento Art. 254 Documenti esteri Art. 255 
 
-Falsità in certificati Art. 252
-
-Conseguimento fraudolento di una falsa attestazione Art. 253
-
-Soppressioni di documento Art. 254
-
-Documenti esteri Art. 255
-
-Rimozione di termini Art. 256
-
-Soppressione di segnali trigonometrici e limnimetrici Art. 257
+## Rimozione di termini Art. 256 Soppressione di segnali trigonometrici e limnimetrici Art. 257 
 
 ## Titolo dodicesimo: Dei crimini o dei delitti contro la tranquillità pubblica 
 
-Pubblica intimidazione Art. 258
+## Pubblica intimidazione Art. 258 Pubblica istigazione a un crimine o alla violenza Art. 259 Sommossa Art. 260 Atti preparatori punibili Art. 260<sup>bis</sup> Organizzazione criminale Art. 260<sup>ter</sup> Messa in pericolo della sicurezza pubblica con armi Art. 260<sup>quater</sup> Finanziamento del terrorismo Art. 260<sup>quinquies</sup> Perturbamento della libertà di credenza e di culto Art. 261 Discriminazione razziale Art. 261<sup>bis</sup> Turbamento della pace dei defunti Art. 262 Atti commessi in istato di irresponsabilità colposa Art. 263 
 
-Pubblica istigazione a un crimine o alla violenza Art. 259
+## Titolo dodicesimo:<sup>bis</sup> Genocidio e crimini contro l’umanità 
 
-Sommossa Art. 260
-
-Atti preparatori punibili Art. 260<sup>bis</sup>
-
-Organizzazione criminale Art. 260<sup>ter</sup>
-
-Messa in pericolo della sicurezza pubblica con armi Art. 260<sup>quater</sup>
-
-Finanziamento del terrorismo Art. 260<sup>quinquies</sup>
-
-Perturbamento della libertà di credenza e di culto Art. 261
-
-Discriminazione razziale Art. 261<sup>bis</sup>
-
-Turbamento della pace dei defunti Art. 262
-
-Atti commessi in istato di irresponsabilità colposa Art. 263
-
-## Titolo dodicesimo<sup>bis</sup>: Genocidio e crimini contro l’umanità
-
-Genocidio Art. 264
-
-Crimini contro l’umanità Art. 264a
+## Genocidio Art. 264 Crimini contro l’umanità 
 
 - a. Omicidio intenzionale
 - b. Sterminio
@@ -6280,37 +6145,30 @@ Crimini contro l’umanità Art. 264a
 - d. Sequestro di persona
 - e. Sparizione forzata di persone
 - f. Tortura
-- g. Lesione dell’autodeterminazione sessuale
+- g. Lesione dell’autodetermi- nazione sessuale
 - h. Deportazione o trasferimento forzato
 - i. Persecuzione e apartheid
-- j. Altri atti inumani
+- j. Altri atti inumani Art. 264a
 
 ## Titolo dodicesimo<sup>ter</sup>: Crimini di guerra
 
-- 1. Campo d’applicazione Art. 264b
-- 2. Gravi violazioni delle Convenzioni di Ginevra Art. 264c
-- 3. Altri crimini di guerra Art. 264d
-- a. Attacchi contro persone e beni di carattere civile
+## 1. Campo d’applicazione Art. 264b 2. Gravi violazioni delle Convenzioni di Ginevra Art. 264c 3. Altri crimini di guerra 
+
+- a. Attacchi contro persone e beni di carattere civile Art. 264d
 - b. Trattamento medico ingiustificato, lesione dell’autodeterminazione sessuale e della dignità umana Art. 264e
 - c. Reclutamento e impiego di bambini-soldato Art. 264f
 - d. Metodi di guerra vietati Art. 264g
 - e. Impiego di armi vietate Art. 264h
-- 4. Rottura di un armistizio o della pace. Reati contro un parlamentario. Ritardo nel rimpatrio di prigionieri di guerra Art. 264i
-- 5. Altre violazioni del diritto internazionale umanitario Art. 264j
 
-## Titolo dodicesimo<sup>quater</sup>: Disposizioni comuni ai titoli dodicesimo<sup>bis</sup> e dodicesimo<sup>ter</sup> 
+## 4. Rottura di un armistizio o della pace. Reati contro un parlamentario. Ritardo nel rimpatrio di prigionieri di guerra Art. 264i 5. Altre violazioni del diritto internazionale umanitario Art. 264j 
 
-Punibilità dei superiori Art. 264k
+## Titolo dodicesimo<sup>quater</sup>: Disposizioni comuni ai titoli dodicesimo<sup>bis</sup> e dodicesimo<sup>ter</sup>
 
-Commissione di un reato in esecuzione di un ordine Art. 264l
-
-Reati commessi all’estero Art. 264m
-
-Esclusione dell’immunità relativa Art. 264n
+## Punibilità dei superiori Art. 264k Commissione di un reato in esecuzione di un ordine Art. 264l Reati commessi all’estero Art. 264m Esclusione dell’immunità relativa Art. 264n 
 
 ## Titolo tredicesimo: Dei crimini o dei delitti contro lo Stato e la difesa nazionale 
 
-- 1. Crimini o delitti contro lo Stato
+## 1. Crimini o delitti contro lo Stato.
 
 Alto tradimento Art. 265
 
@@ -6328,7 +6186,7 @@ Offese agli emblemi svizzeri Art. 270
 
 Atti compiuti senza autorizzazione per conto di uno Stato estero Art. 271
 
-- 2. Spionaggio
+## 2. Spionaggio.
 
 Spionaggio politico Art. 272
 
@@ -6336,13 +6194,15 @@ Spionaggio economico Art. 273
 
 Spionaggio militare Art. 274
 
-- 3. Messa in pericolo dell’ordine costituzionale
+## 3. Messa in pericolo dell’ordine costituzionale.
 
-Attentati contro l’ordine costituzionale Art. 275 Propaganda sovversiva Art. 275<sup>bis</sup>
+Attentati contro l’ordine costituzionale Art. 275
+
+Propaganda sovversiva Art. 275<sup>bis</sup>
 
 Associazioni illecite Art. 275<sup>ter</sup>
 
-- 4. Attentati contro la sicurezza militare
+## 4. Attentati contro la sicurezza militare.
 
 Provocazione ed incitamento alla violazione degli obblighi militari Art. 276
 
@@ -6352,239 +6212,137 @@ Turbamento del servizio militare Art. 278
 
 ## Titolo quattordicesimo: Dei delitti contro la volontà popolare 
 
-Perturbamento ed impedimento di elezioni e votazioni Art. 279
-
-Attentati contro il diritto di voto Art. 280
-
-Corruzione elettorale Art. 281
-
-Frode elettorale Art. 282
-
-Incetta di voti Art. 282<sup>bis</sup>
-
-Violazione del segreto del voto Art. 283
+## Perturbamento ed impedimento di elezioni e votazioni Art. 279 Attentati contro il diritto di voto Art. 280 Corruzione elettorale Art. 281 Frode elettorale Art. 282 Incetta di voti Art. 282<sup>bis</sup> Violazione del segreto del voto Art. 283 
 
 Abrogato Art. 284
 
-## Titolo quindicesimo: Dei reati contro la pubblica autorità
+## Titolo quindicesimo: Dei reati contro la pubblica autorità 
 
-Violenza o minaccia contro le autorità e i funzionari Art. 285
-
-Impedimento di atti dell’autorità Art. 286
-
-Usurpazione di funzioni Art. 287
+## Violenza o minaccia contro le autorità e i funzionari Art. 285 Impedimento di atti dell’autorità Art. 286 Usurpazione di funzioni Art. 287 
 
 Abrogato Art. 288
 
-Sottrazione di cose requisite o sequestrate Art. 289
-
-Rottura di sigilli Art. 290
-
-Violazione del bando Art. 291
-
-Disobbedienza a decisioni dell’autorità Art. 292
-
-Pubblicazione di deliberazioni ufficiali segrete Art. 293
-
-Violazione dellʼinterdizione di esercitare unʼattività o del divieto di avere contatti e di accedere ad aree determinate Art. 294
-
-Violazione dellʼassistenza riabilitativa e delle norme di condotta Art. 295
+## Sottrazione di cose requisite o sequestrate Art. 289 Rottura di sigilli Art. 290 Violazione del bando Art. 291 Disobbedienza a decisioni dell’autorità Art. 292 Pubblicazione di deliberazioni ufficiali segrete Art. 293 Violazione dellʼinterdizione di esercitare unʼattività o del divieto di avere contatti e di accedere ad aree determinate Art. 294 Violazione dellʼassistenza riabilitativa e delle norme di condotta Art. 295 
 
 ## Titolo sedicesimo: Dei crimini o dei delitti che compromettono le relazioni con gli Stati esteri 
 
-Oltraggio ad uno Stato estero Art. 296
+## Oltraggio ad uno Stato estero Art. 296 Oltraggi a istituzioni internazionali Art. 297 Offese agli emblemi di uno Stato estero Art. 298 
 
-Oltraggi a istituzioni internazionali Art. 297
-
-Offese agli emblemi di uno Stato estero Art. 298
-
-Violazione della sovranità territoriale di uno Stato estero Art. 299
-
-Atti di ostilità contro un belligerante o contro truppe straniere Art. 300 Spionaggio in danno di Stati esteri Art. 301
-
-Procedimento Art. 302
+## Violazione della sovranità territoriale di uno Stato estero Art. 299 Atti di ostilità contro un belligerante o contro truppe straniere Art. 300 Spionaggio in danno di Stati esteri Art. 301 Procedimento Art. 302 
 
 ## Titolo diciassettesimo: Dei crimini o dei delitti contro l’amministrazione della giustizia 
 
-Denuncia mendace Art. 303
-
-Sviamento della giustizia Art. 304
-
-Favoreggiamento Art. 305
-
-Riciclaggio di denaro Art. 305<sup>bis</sup>
-
-Carente diligenza in operazioni finanziarie e diritto di comunicazione Art. 305<sup>ter</sup>
-
-Dichiarazione falsa di una parte in giudizio Art. 306
-
-Falsa testimonianza, falsa perizia, falsa traduzione od interpretazione Art. 307
-
-Attenuazione di pene Art. 308
-
-Cause amministrative e procedura davanti a tribunali internazionali Art. 309
-
-Liberazione di detenuti Art. 310
-
-Ammutinamento di detenuti Art. 311
+## Denuncia mendace Art. 303 Sviamento della giustizia Art. 304 Favoreggiamento Art. 305 Riciclaggio di denaro Art. 305<sup>bis</sup> Carente diligenza in operazioni finanziarie e diritto di comunicazione Art. 305<sup>ter</sup> Dichiarazione falsa di una parte in giudizio Art. 306 Falsa testimonianza, falsa perizia, falsa traduzione od interpretazione Art. 307 Attenuazione di pene Art. 308 Cause amministrative e procedura davanti a tribunali internazionali Art. 309 Liberazione di detenuti Art. 310 Ammutinamento di detenuti Art. 311 
 
 ## Titolo diciottesimo: Dei reati contro i doveri d’ufficio e professionali 
 
-Abuso di autorità Art. 312
-
-Concussione Art. 313
-
-Infedeltà nella gestione pubblica Art. 314
+## Abuso di autorità Art. 312 Concussione Art. 313 Infedeltà nella gestione pubblica Art. 314 
 
 Abrogati Art. 315 e 316
 
-Falsità in atti formati da pubblici ufficiali o funzionari Art. 317
+## Falsità in atti formati da pubblici ufficiali o funzionari Art. 317 Atti non punibili Art. 317<sup>bis</sup> Falso certificato medico Art. 318 Aiuto alla evasione di detenuti Art. 319 Violazione del segreto d’ufficio Art. 320 Violazione del segreto professionale Art. 321 
 
-Atti non punibili Art. 317<sup>bis</sup>
-
-Falso certificato medico Art. 318
-
-Aiuto alla evasione di detenuti Art. 319
-
-Violazione del segreto d’ufficio Art. 320
-
-Violazione del segreto professionale Art. 321
-
-Segreto professionale nella ricerca sull’essere umano Art. 321<sup>bis</sup>
-
-Violazione del segreto postale e del segreto delle telecomunicazioni Art. 321<sup>ter</sup>
-
-Violazione dell’obbligo d’informare dei mass media Art. 322
-
-Mancata opposizione a una pubblicazione punibile Art. 322<sup>bis</sup>
+## Segreto professionale nella ricerca sull’essere umano Art. 321<sup>bis</sup> Violazione del segreto postale e del segreto delle telecomunicazioni Art. 321<sup>ter</sup> Violazione dell’obbligo d’informare dei mass media Art. 322 Mancata opposizione a una pubblicazione punibile Art. 322<sup>bis</sup>
 
 ## Titolo diciannovesimo: Della corruzione
 
-- 1. Corruzione di pubblici ufficiali svizzeri
+## 1. Corruzione di pubblici ufficiali svizzeri.
 
-Corruzione attiva Art. 322<sup>ter</sup> Corruzione passiva Art. 322<sup>quater</sup>
+Corruzione attiva Art. 322<sup>ter</sup>
+
+Corruzione passiva Art. 322<sup>quater</sup>
 
 Concessione di vantaggi Art. 322<sup>quinquies</sup>
 
 Accettazione di vantaggi Art. 322<sup>sexies</sup>
 
-- 2. Corruzione di pubblici ufficiali stranieri Art. 322<sup>septies</sup>
-- 3. Disposizioni comuni Art. 322<sup>octies</sup>
+## 2. Corruzione di pubblici ufficiali stranieri Art. 322<sup>septies</sup> 3. Corruzione di privati 
+
+Corruzione attiva Art. 322<sup>octies</sup>
+
+Corruzione passiva Art. 322<sup>novies</sup>
+
+## 4. Disposizioni comuni Art. 322<sup>decies</sup>
 
 ## Titolo ventesimo: Delle contravvenzioni a disposizioni del diritto federale 
 
-Inosservanza da parte del debitore di norme della procedura di esecuzione e fallimento Art. 323
-
-Inosservanza da parte di terzi di norme della procedura di esecuzione e fallimento e della procedura concordataria Art. 324
-
-Inosservanza delle norme legali sulla contabilità Art. 325
-
-Infrazioni alle disposizioni sulla protezione dei conduttori di locali d’abitazione e commerciali Art. 325<sup>bis</sup>
-
-Persone giuridiche, società commerciali e ditte individuali
+## Inosservanza da parte del debitore di norme della procedura di esecuzione e fallimento Art. 323 Inosservanza da parte di terzi di norme della procedura di esecuzione e fallimento e della procedura concordataria Art. 324 Inosservanza delle norme legali sulla contabilità Art. 325 Infrazioni alle disposizioni sulla protezione dei conduttori di locali d’abitazione e commerciali Art. 325<sup>bis</sup> Persone giuridiche, società commerciali e ditte individuali 
 
 - 1. Abrogato Art. 326
 - 2. Nel caso dell’articolo 325<sup>bis</sup> Art. 326<sup>bis</sup>
 
-Contravvenzioni alle disposizioni su ditte e nomi commerciali Art. 326<sup>ter</sup>
-
-False informazioni da parte di istituzioni di previdenza a favore del personale Art. 326<sup>quater</sup>
+## Contravvenzioni alle disposizioni su ditte e nomi commerciali Art. 326<sup>ter</sup> False informazioni da parte di istituzioni di previdenza a favore del personale Art. 326<sup>quater</sup>  
 
 Abrogato Art. 327
 
-Contraffazione di segni di valore postali senza fine di falsificazione Art. 328
+## Contraffazione di segni di valore postali senza fine di falsificazione Art. 328 
 
-Violazione di segreti militari Art. 329
+## Violazione di segreti militari Art. 329 Commercio di materiali sequestrati o requisiti dall’esercito Art. 330 Uso indebito della uniforme militare Art. 331 Omessa notificazione del rinvenimento di cose smarrite Art. 332 
 
-Commercio di materiali sequestrati o requisiti dall’esercito Art. 330
+## Libro terzo: Dell’attuazione e dell’applicazione del Codice penale Titolo primo: Della relazione del presente Codice con altre leggi della Confederazione e con le leggi dei Cantoni 
 
-Uso indebito della uniforme militare Art. 331
-
-Omessa notificazione del rinvenimento di cose smarrite Art. 332
-
-## Libro terzo: Dell’attuazione e dell’applicazione del Codice penale 
-
-## Titolo primo: Della relazione del presente Codice con altre leggi della Confederazione e con le leggi dei Cantoni 
-
-Applicazione della parte generale ad altre leggi federali Art. 333
-
-Riferimento a disposizioni abrogate Art. 334
-
-Leggi cantonali Art. 335
+## Applicazione della parte generale ad altre leggi federali Art. 333 Riferimento a disposizioni abrogate Art. 334 Leggi cantonali Art. 335 
 
 ## Titolo secondo: …
 
 Abrogati Art. 336 a 338
 
-## Titolo terzo: …
+## Titolo terzo:…
 
 Abrogati Art. 339 a 348
 
 ## Titolo quarto: Dell’assistenza in materia di polizia
 
-- 1. Abrogato Art. 349
-- 2. Collaborazione con INTERPOL
+## 1. Abrogato Art. 349 2. Collaborazione con INTERPOL 
+
 - a. Competenza Art. 350
 - b. Compiti Art. 351
 - c. Protezione dei dati Art. 352
 - d. Aiuti finanziari e indennità Art. 353
-- 3. Collaborazione a scopo d’identificazione di persone Art. 354
-- 4. Abrogato Art. 355
-- 5. Cooperazione con Europol
+
+## 3. Collaborazione a scopo d’identificazione di persone Art. 354 4. Abrogato Art. 355 5. Cooperazione con Europol 
+
 - a. Scambio di dati Art. 355a
 - b. Estensione del mandato Art. 355b
 
-5<sup>bis</sup>. Cooperazione nell’ambito degli accordi di associazione alla normativa di Schengen.
+## 5bis. Cooperazione nell’ambito degli accordi di associazione alla normativa di Schengen. 
 
 Competenza Art. 355c
 
-5<sup>ter</sup>. Abrogato Art. 355d
+## 5ter. Abrogato Art. 355d 
 
-5<sup>quater</sup>. Ufficio SIRENE Art. 355e 5<sup>quinquies</sup> Cooperazione giudiziaria nell’ambito degli accordi di associazione a Schengen: comunicazione di dati personali
+## 5quater. Ufficio SIRENE Art. 355e 5quinquies Cooperazione giudiziaria nell’ambito degli accordi di associazione a Schengen: comunicazione di dati personali 
 
 - a. A uno Stato terzo o a un organo internazionale Art. 355f
 - b. A una persona fisica o giuridica Art. 355g
 
 Abrogati Art. 356 a 361
 
-- 6. Avviso in caso di pornografia Art. 362
+## 6. Avviso in caso di pornografia Art. 362
 
 ## Titolo quinto: Dell’avviso concernente i reati commessi contro minorenni 
 
 Abrogato Art. 363
 
-Diritto d’avviso Art. 364
+## Diritto d’avviso Art. 364
 
 ## Titolo sesto: Del casellario giudiziale
 
-Scopo Art. 365
-
-Contenuto Art. 366
-
-Trattamento dei dati e accesso Art. 367
-
-Comunicazione dei fatti che devono essere iscritti Art. 368
-
-Eliminazione dell’iscrizione Art. 369
-
-Eliminazione di sentenze contenenti unʼinterdizione di esercitare unʼattività o un divieto di avere contatti e di accedere ad aree determinate Art. 369a Diritto di consultazione Art. 370
-
-Estratto per privati Art. 371
+## Scopo Art. 365 Contenuto Art. 366 Trattamento dei dati e accesso Art. 367 Comunicazione dei fatti che devono essere iscritti Art. 368 Eliminazione dell’iscrizione Art. 369 Eliminazione di sentenze contenenti unʼinterdizione di esercitare unʼattività o un divieto di avere contatti e di accedere ad aree determinate Art. 369a Diritto di consultazione Art. 370 Estratto per privati Art. 371 
 
 Estratto specifico per privati Art. 371a
 
 ## Titolo settimo: Dell’esecuzione delle pene e delle misure, dell’assistenza riabilitativa, dei penitenziari e delle istituzioni 
 
-- 1. Obbligo di eseguire pene e misure Art. 372
-- 2. Pene pecuniarie, multe, spese e confische
+## 1. Obbligo di eseguire pene e misure Art. 372 2. Pene pecuniarie, multe, spese e confische. 
 
 Esecuzione Art. 373
 
 Diritto di disposizione Art. 374
 
-- 3. Lavoro di pubblica utilità Art. 375
-- 4. Assistenza riabilitativa Art. 376
-- 5. Penitenziari e istituzioni
+## 3. Lavoro di pubblica utilità Art. 375 4. Assistenza riabilitativa Art. 376 
+
+## 5. Penitenziari e istituzioni.
 
 Obbligo dei Cantoni di istituirli e gestirli Art. 377
 
@@ -6598,9 +6356,9 @@ Spese Art. 380
 
 Art. 380a
 
-## Titolo ottavo: Della grazia, dell’amnistia e della revisione
+## Titolo ottavo: Della grazia, dell’amnistia e della revisione 
 
-- 1. Grazia
+## 1. Grazia.
 
 Competenza Art. 381
 
@@ -6608,14 +6366,11 @@ Domanda di grazia Art. 382
 
 Effetti Art. 383
 
-- 2. Amnistia Art. 384
-- 3. Revisione Art. 385
+## 2. Amnistia Art. 384 3. Revisione Art. 385 
 
 ## Titolo nono: Misure preventive, disposizioni completive e disposizioni generali transitorie 
 
-- 1. Misure preventive Art. 386
-- 2. Disposizioni completive del Consiglio federale Art. 387
-- 3. Disposizioni transitorie generali
+## 1. Misure preventive Art. 386 2. Disposizioni completive del Consiglio federale Art. 387 3. Disposizioni transitorie generali. 
 
 Esecuzione di sentenze anteriori Art. 388
 
@@ -6623,7 +6378,6 @@ Prescrizione Art. 389
 
 Reati perseguibili a querela di parte Art. 390
 
-- 4. Disposizioni cantonali d’applicazione Art. 391
-- 5. Entrata in vigore Art. 392
+## 4. Disposizioni cantonali d’applicazione Art. 391 5. Entrata in vigore Art. 392 
 
 ## Disposizioni finali della modifica del 18 marzo 1971 Disposizioni finali della modifica del 13 dicembre 2002 Disposizione transitoria della modifica del 12 dicembre 2014 Disposizione transitoria della modifica del 26 settembre 2014 
