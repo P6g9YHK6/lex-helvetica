@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160101/fr"
-version_date: "2016-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160701/fr"
+version_date: "2016-07-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er janvier 2016)
+du 30 mars 1911 (Etat le 1er juillet 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -537,7 +537,7 @@ L’acquéreur ne peut invoquer son droit de révocation:
 
 <sup>3</sup> Les frais de traitement pour les animaux qui vivent en milieu domestique et ne sont pas gardés dans un but patrimonial ou de gain font l’objet d’un remboursement approprié, même s’ils sont supérieurs à la valeur de l’animal.[^art_42-1]
 
-[^art_42-1]: Introduit par le ch. II de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463; FF 2002 3885 5418).
+[^art_42-1]: Introduit par le ch. II de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
 
 ###### III. Fixation de l’indemnité
 
@@ -549,7 +549,7 @@ L’acquéreur ne peut invoquer son droit de révocation:
 
 <sup>2</sup> Des dommages-intérêts ne peuvent être alloués sous forme de rente que si le débiteur est en même temps astreint à fournir des sûretés.
 
-[^art_43-1]: Introduit par le ch. II de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463; FF 2002 3885 5418).
+[^art_43-1]: Introduit par le ch. II de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
 
 ###### IV. Réduction de l’indemnité
 
@@ -672,7 +672,7 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 <sup>3</sup> …[^art_56-1]
 
-[^art_56-1]: Abrogé par l’art. 27 ch. 3 de la LF du 20 juin 1986 sur la chasse, avec effet au 1er avril 1988 (RO 1988 506; FF 1983 II 1229).
+[^art_56-1]: Abrogé par l’art. 27 ch. 3 de la LF du 20 juin 1986 sur la chasse, avec effet au 1er avr. 1988 (RO 1988 506; FF 1983 II 1229).
 
 ###### II. Droit de s’emparer des animaux
 
@@ -4326,7 +4326,7 @@ En cas de maternité, la travailleuse a droit, après l’accouchement, à un co
 
 <sup>2</sup> Lorsque des éléments faisant l’objet de l’information écrite obligatoire au sens de l’al. 1 sont modifiés durant le rapport de travail, les modifications doivent être communiquées par écrit au travailleur, au plus tard un mois après qu’elles ont pris effet.
 
-[^art_330b-1]: Introduit par l’art. 2 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avril 2006 (RO 2006 979; FF 2004 5523 6187).
+[^art_330b-1]: Introduit par l’art. 2 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avr. 2006 (RO 2006 979; FF 2004 5523 6187).
 
 ##### D. Prévoyance en faveur du personnel
 
@@ -5385,7 +5385,7 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 <sup>6</sup> Lorsque cela est nécessaire à l’exécution de leurs enquêtes, les commissions tripartites qui en font la demande peuvent obtenir de l’Office fédéral de la statistique les données individuelles contenues dans des conventions collectives de travail d’entreprises.[^art_360b-2]
 
 [^art_360b-1]: Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RO 2003 1370; FF 1999 5440).
-[^art_360b-2]: Introduit par l’art. 2 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avril 2006 (RO 2006 979; FF 2004 5523 6187).
+[^art_360b-2]: Introduit par l’art. 2 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avr. 2006 (RO 2006 979; FF 2004 5523 6187).
 
 ###### 3. Secret de fonction
 
@@ -7256,7 +7256,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>2</sup> Le créancier est en outre responsable envers la caution d’officiers publics et de fonctionnaires lorsqu’il a négligé d’exercer sur le travailleur la surveillance à laquelle il était tenu ou la diligence qu’on pouvait attendre de lui, et que la dette est née de ce chef ou a augmenté dans des proportions qu’elle n’eût pas atteintes.[^art_503-1]
 
-<sup>3</sup> Le créancier est tenu de remettre à la caution qui le paie les titres pouvant l’aider à exercer ses droits et de lui donner les renseignements nécessaires. 11 doit aussi lui remettre les gages et autres sûretés existant au moment du cautionnement ou constitués dans la suite par le débiteur spécialement pour la créance ou remplir les formalités prescrites pour leur transfert. Les droits de gage et de rétention qui appartiennent au créancier pour d’autres créances sont réservés, en tant qu’ils sont de rang préférable à ceux de la caution.
+<sup>3</sup> Le créancier est tenu de remettre à la caution qui le paie les titres pouvant l’aider à exercer ses droits et de lui donner les renseignements nécessaires. Il doit aussi lui remettre les gages et autres sûretés existant au moment du cautionnement ou constitués dans la suite par le débiteur spécialement pour la créance ou remplir les formalités prescrites pour leur transfert. Les droits de gage et de rétention qui appartiennent au créancier pour d’autres créances sont réservés, en tant qu’ils sont de rang préférable à ceux de la caution.
 
 <sup>4</sup> Si le créancier refuse indûment de s’exécuter ou s’il s’est dessaisi de mauvaise foi ou par négligence grave des preuves existantes ou des gages et autres sûretés dont il est responsable, la caution est libérée. Elle peut exiger la restitution de ce qu’elle a payé et la réparation du dommage supplémentaire.
 
@@ -7410,7 +7410,7 @@ La caution peut requérir des sûretés du débiteur et, si la dette est exigibl
 
 Les jeux de hasard dans les maisons de jeu donnent un droit de créance dans la mesure où ils se sont déroulés dans une maison de jeu autorisée par l’autorité compétente.
 
-[^art_515a-1]: Introduit par le ch. 5 de l’annexe à la LF du 18 déc. 1998 sur les maisons de jeu, en vigueur depuis le 1er avril 2000 (RO 2000 677; FF 1997 III 137).
+[^art_515a-1]: Introduit par le ch. 5 de l’annexe à la LF du 18 déc. 1998 sur les maisons de jeu, en vigueur depuis le 1er avr. 2000 (RO 2000 677; FF 1997 III 137).
 
 ### Titre vingt-deuxième: <br>De la rente viagère et du contrat d’entretien viager
 
@@ -8250,11 +8250,11 @@ Le commanditaire qui conclut des affaires pour la société sans déclarer expre
 
 Lorsque la société a fait des affaires avant d’être inscrite sur le registre du commerce, le commanditaire est tenu, à l’égard des tiers, comme un associé indéfiniment responsable, des dettes sociales nées antérieurement, à moins qu’il n’établisse que les tiers connaissaient les restrictions apportées à sa responsabilité.
 
-###### III. Nom du commanditaire dans la raison sociale
+###### III. …
 
-###### Art. 607
+###### Art. 607[^art_607-1]
 
-Le commanditaire dont le nom figure dans la raison sociale est tenu envers les créanciers de la société de la même manière qu’un associé indéfiniment responsable.
+[^art_607-1]: Abrogé par le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), avec effet au 1er juil. 2016 (RO 2016 1507; FF 2014 9105).
 
 ###### IV. Etendue de la responsabilité
 
@@ -8419,7 +8419,7 @@ Le capital-actions ne peut être inférieur à 100 000 francs.
 
 <sup>2</sup> et 3 …[^art_624-1]
 
-[^art_624-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_624-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
 ##### D. Actionnaires
 
@@ -8609,7 +8609,7 @@ Un réviseur agréé vérifie le rapport de fondation et atteste par écrit qu�
 
 ###### Art. 636 à 639[^art_636-1]
 
-[^art_636-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_636-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
 ##### G. Inscription au registre du commerce
 
@@ -8671,7 +8671,7 @@ L’objet des apports en nature et les actions émises en échange, l’objet de
 
 ###### Art. 646[^art_646-1]
 
-[^art_646-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_646-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
 ##### J. Modification des statuts
 
@@ -8683,7 +8683,7 @@ Toute décision de l’assemblée générale ou du conseil d’administration mo
 
 ###### Art. 648 et 649[^art_648-1]
 
-[^art_648-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_648-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
 ##### K. Augmentation du capital-actions
 
@@ -9001,7 +9001,7 @@ Dans les trois mois qui suivent la clôture de l’exercice, le conseil d’admi
 
 ###### Art. 655[^art_655-1]
 
-[^art_655-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_655-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
 ###### 2. Droits attachés aux actions privilégiées
 
@@ -9119,7 +9119,7 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 ###### Art. 658[^art_658-1]
 
-[^art_658-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_658-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
 ##### N. Acquisition par la société de ses propres actions
 
@@ -9269,7 +9269,7 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 ###### Art. 668[^art_668-1]
 
-[^art_668-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_668-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
 ###### Art. 669[^art_669-1]
 
@@ -10106,7 +10106,7 @@ L’assemblée générale peut décider, à la majorité des voix exprimées, de
 <sup>5</sup> Le jugement qui annule une décision de l’assemblée générale est opposable à tous les actionnaires, et chacun d’eux peut s’en prévaloir.
 
 [^art_706-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_706-2]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733, FF 1983 II 757).
+[^art_706-2]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
 ###### 2. Procédure
 
@@ -10356,7 +10356,7 @@ La société répond des actes illicites commis dans la gestion de ses affaires 
 
 ###### Art. 723 et 724[^art_723-1]
 
-[^art_723-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_723-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
 ###### VII. Perte de capital et surendettement
 
@@ -13211,11 +13211,11 @@ Celui qui, intentionnellement ou par négligence, ne procède pas à une inscrip
 
 <sup>1</sup> Celui qui est seul à la tête d’une maison doit prendre comme élément essentiel de la raison de commerce son nom de famille avec ou sans prénoms.
 
-<sup>2</sup> …[^art_945-1]
+<sup>2</sup> Lorsque la raison de commerce contient d’autres noms de famille, le nom de famille du titulaire doit être mis en évidence.[^art_945-1]
 
 <sup>3</sup> La raison de commerce ne doit pas comprendre d’adjonction pouvant faire présumer l’existence d’une société.
 
-[^art_945-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_945-1]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), en vigueur depuis le 1er juil. 2016 (RO 2016 1507; FF 2014 9105).
 
 ###### 2. Droit exclusif d’user de la raison inscrite
 
@@ -13227,51 +13227,33 @@ Celui qui, intentionnellement ou par négligence, ne procède pas à une inscrip
 
 <sup>3</sup> Demeurent réservés, à l’égard d’une raison individuelle inscrite dans un autre lieu, les droits dérivant des dispositions relatives à la concurrence déloyale.
 
-##### III. Raisons sociales
+###### Art. 947 et 948[^art_947-1]
 
-###### 1. Sociétés en nom collectif, en commandite et en commandite par actions
-
-###### a. Formation de la raison
-
-###### Art. 947
-
-<sup>1</sup> La raison de commerce d’une société en nom collectif doit, si tous les associés n’y sont pas nommés, contenir au moins le nom de famille de l’un d’entre eux, avec une adjonction indiquant l’existence d’une société.
-
-<sup>2</sup> La société en nom collectif qui admet de nouveaux associés peut maintenir sans changement sa raison de commerce.
-
-<sup>3</sup> La raison de commerce d’une société en commandite ou en commandite par actions doit contenir le nom de famille de l’un au moins des associés indéfiniment responsables, avec une adjonction indiquant l’existence d’une société.
-
-<sup>4</sup> Les noms de personnes autres que les associés indéfiniment responsables ne peuvent entrer dans la raison de commerce d’une société en nom collectif, en commandite ou en commandite par actions.
-
-###### b. Modification
-
-###### Art. 948
-
-<sup>1</sup> Lorsqu’un associé dont le nom de famille figure dans la raison de commerce d’une société en nom collectif, en commandite ou en commandite par actions cesse de faire partie de la société, ce nom ne peut être maintenu dans la raison sociale, même avec son assentiment ou celui de ses héritiers.
-
-<sup>2</sup> Des exceptions peuvent être autorisées dans les cas où l’existence d’une société est exprimée par un rapport de parenté, aussi longtemps au moins qu’une parenté ou alliance existe encore entre deux associés indéfiniment responsables et que l’un d’eux porte le nom de famille figurant dans la raison de commerce.
+[^art_947-1]: Abrogés par le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), avec effet au 1er juil. 2016 (RO 2016 1507; FF 2014 9105). Voir les disp. trans. de cette mod. à la fin du texte.
 
 ###### Art. 949[^art_949-1]
 
 [^art_949-1]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 
-###### 2. Société anonyme, société à responsabilité limitée et société coopérative
+##### III. Raisons sociales
+
+###### 1. Formation de la raison
 
 ###### Art. 950[^art_950-1]
 
-La société anonyme, la société à responsabilité limitée et la société coopérative peuvent, sous réserve des dispositions générales sur la formation des raisons de commerce, former librement leur raison de commerce. Celle-ci doit en désigner la forme juridique.
+<sup>1</sup> Les sociétés commerciales et les sociétés coopératives peuvent, sous réserve des dispositions générales sur la formation des raisons de commerce, former librement leur raison de commerce. Celle-ci doit en désigner la forme juridique.
 
-[^art_950-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+<sup>2</sup> Le Conseil fédéral détermine les abréviations autorisées des formes juridiques.
 
-###### 3. Droit exclusif à la raison de commerce inscrite
+[^art_950-1]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), en vigueur depuis le 1er juil. 2016 (RO 2016 1507; FF 2014 9105).
+
+###### 2. Droit exclusif à la raison de commerce inscrite
 
 ###### Art. 951[^art_951-1]
 
-<sup>1</sup> Les dispositions concernant le droit exclusif à la raison de commerce de l’entreprise individuelle s’appliquent également à la raison d’une société en nom collectif, d’une société en commandite ou d’une société en commandite par actions.
+La raison de commerce d’une société commerciale ou d’une société coopérative doit se distinguer nettement de toute autre raison de commerce d’une société commerciale ou d’une société coopérative déjà inscrite en Suisse.
 
-<sup>2</sup> La raison de commerce de la société anonyme, de la société à responsabilité limitée et de la société coopérative doit se distinguer nettement de toute autre raison d’une société revêtant l’une de ces formes déjà inscrite en Suisse.
-
-[^art_951-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_951-1]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), en vigueur depuis le 1er juil. 2016 (RO 2016 1507; FF 2014 9105). Voir les disp. trans. de cette mod. à la fin du texte.
 
 ##### IV. Succursales
 
@@ -13281,13 +13263,11 @@ La société anonyme, la société à responsabilité limitée et la société c
 
 <sup>2</sup> Lorsque le siège d’une entreprise est à l’étranger, la raison de la succursale indiquera en outre le siège de l’établissement principal, celui de la succursale et la désignation expresse de celle-ci avec sa qualité.
 
-##### V. Reprise d’une maison existante
+##### V. …
 
-###### Art. 953
+###### Art. 953[^art_953-1]
 
-<sup>1</sup> Celui qui reprend une maison existante est soumis aux dispositions régissant la formation et l’usage d’une raison de commerce.
-
-<sup>2</sup> Il peut toutefois, s’il y est expressément ou tacitement autorisé par ses prédécesseurs ou leurs héritiers, maintenir l’ancienne raison de commerce, en y apportant une adjonction exprimant qu’il en est le successeur.
+[^art_953-1]: Abrogé par le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), avec effet au 1er juil. 2016 (RO 2016 1507; FF 2014 9105).
 
 ##### VI. Changement de nom
 
@@ -13490,7 +13470,7 @@ Le préposé au registre du commerce doit inviter d’office les intéressés à
   - d. immobilisations incorporelles,
   - e. capital social ou capital de la fondation non libéré.
 
-<sup>2</sup> Le passif du bilan est présenté par ordre d’exigibilité croissante; il comporte au moins les postes ci-après, indiqués séparément et selon la structure suivante:
+<sup>2</sup> Le passif du bilan est présenté par ordre d’exigibilité décroissante; il comporte au moins les postes ci-après, indiqués séparément et selon la structure suivante:
 
 - 1. capitaux étrangers à court terme:
   - a. dettes résultant de l’achat de biens et de prestations de services,
@@ -15748,7 +15728,7 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 #### Chapitre II: <br>De la communauté des créanciers dans les emprunts par obligations[^chapitre_ii_de_la_communauté_des_créanci-1]
 
-[^chapitre_ii_de_la_communauté_des_créanci-1]: Nouvelle teneur selon le ch. I de la LF du 1er avril 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820 830; FF 1947 III 905). Voir les disp. fin. de ce chapitre à la fin du CO (chap. II du tit. XXXIV).
+[^chapitre_ii_de_la_communauté_des_créanci-1]: Nouvelle teneur selon le ch. I de la LF du 1er avr. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820 830; FF 1947 III 905). Voir les disp. fin. de ce chapitre à la fin du CO (chap. II du tit. XXXIV).
 
 ##### A. Conditions
 
@@ -16272,15 +16252,41 @@ La disposition de la présente modification est applicable dès l’exercice qui
 
 <sup>2</sup> Le délai relatif à l’extinction des droits patrimoniaux (art. 697*m*, al. 3) expire six mois après l’entrée en vigueur de la modification du 12 décembre 2014.
 
+## Dispositions transitoires de la modification du <br>25 septembre 2015[^dispositions_transitoires_de_la_modifica-4]
+
+[^dispositions_transitoires_de_la_modifica-4]: RO 2016 1507; FF 2014 9105
+
+### A. Règle générale
+
+#### Art. 1
+
+<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^art_1-4] sont applicables à la présente loi dans la mesure où les dispositions suivantes n’en disposent pas autrement.
+
+<sup>2</sup> Les dispositions de la modification du 25 septembre 2015 s’appliquent dès son entrée en vigueur aux entités juridiques existantes.
+
+[^art_1-4]: RS 210
+
+### B. Adaptation des raisons de commerce inscrites
+
+#### Art. 2
+
+Les sociétés en nom collectif, les sociétés en commandite, et les sociétés en commandite par actions qui, à l’entrée en vigueur de la modification du 25 septembre 2015, sont inscrites dans le registre du commerce et dont la raison de commerce n’est pas conforme aux dispositions de cette modification peuvent maintenir leur raison de commerce sans changement, tant que les art. 947 et 948 de l’ancien droit ne requièrent pas de modification.
+
+### C. Droit exclusif à la raison de commerce inscrite
+
+#### Art. 3
+
+Le droit exclusif à la raison de commerce d’une société en nom collectif, d’une société en commandite ou d’une société en commandite par actions, qui a été inscrite dans le registre du commerce avant l’entrée en vigueur de modification du 25 septembre 2015, est régi par l’art. 946 du droit en vigueur et par l’art. 951 de l’ancien droit.
+
 ## Dispositions finales des titres huitième et huitièmebis[^dispositions_finales_des_titres_huitième-1]
 
 [^dispositions_finales_des_titres_huitième-1]: Introduites par le ch. II de la LF du 15 déc. 1989, en vigueur depuis le 1er juil. 1990 (RO 1990 802: FF 1985 I 1369).
 
 ### Art. 1
 
-L’arrêté fédéral du 30 juin 1972[^art_1-4] instituant des mesures contre les abus dans le secteur locatif est abrogé.
+L’arrêté fédéral du 30 juin 1972[^art_1-5] instituant des mesures contre les abus dans le secteur locatif est abrogé.
 
-[^art_1-4]: [RO 1972 1531, 1977 1269, 1982 1234, 1987 1189]
+[^art_1-5]: [RO 1972 1531, 1977 1269, 1982 1234, 1987 1189]
 
 ### Art. 2 à 4
 
@@ -16308,9 +16314,9 @@ L’arrêté fédéral du 30 juin 1972[^art_1-4] instituant des mesures contre l
 
 #### Art. 1
 
-…[^art_1-5]
+…[^art_1-6]
 
-[^art_1-5]: Les mod. peuvent être consultées au RO 1971 1461.
+[^art_1-6]: Les mod. peuvent être consultées au RO 1971 1461.
 
 ### Modification du CC
 
@@ -16450,9 +16456,9 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 #### Art. 1
 
-Les dispositions du titre final du code civil[^art_1-6] sont applicables aux matières régies par la présente loi.
+Les dispositions du titre final du code civil[^art_1-7] sont applicables aux matières régies par la présente loi.
 
-[^art_1-6]: RS 210
+[^art_1-7]: RS 210
 
 ### B. Adaptation des sociétés de l’ancien droit au nouveau régime légal
 
@@ -16608,7 +16614,7 @@ Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes
 
 <sup>3</sup> Le Conseil fédéral est chargé d’assurer l’exécution de la présente loi.
 
-[^art_19-1]: Ce chapitre a été mis en vigueur selon le texte du 1er avril 1949 (RO 53 185).
+[^art_19-1]: Ce chapitre a été mis en vigueur selon le texte du 1er avr. 1949 (RO 53 185).
 
 ## Dispositions finales du titre vingt-sixième[^dispositions_finales_du_titre_vingt_sixi-1]
 
@@ -16618,9 +16624,9 @@ Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes
 
 #### Art. 1
 
-Le titre final du code civil[^art_1-7] est applicable à la présente loi.
+Le titre final du code civil[^art_1-8] est applicable à la présente loi.
 
-[^art_1-7]: RS 210
+[^art_1-8]: RS 210
 
 ### B. Adaptation au nouveau régime légal
 
@@ -16696,9 +16702,9 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 - Toutefois, lorsqu’un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l’ancien droit, de facilités égales ou correspondantes à celles que prévoit l’art. 1170, il en sera tenu équitablement compte lors de l’application de cette disposition.
 - En outre les dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 révisant les titres vingt-quatrième à trente-troisième du code des obligations sont applicables.
 - 4. La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l’ordonnance du Conseil fédéral du 20 février 1918[^dispositions_finales_du_chapitre_ii_du_t-3] sur la communauté des créanciers dans les emprunts par obligations.
-- 5. Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
-
-Table des matières
+- 5. Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi. <br>
 
 [^dispositions_finales_du_chapitre_ii_du_t-2]: Les mod. peuvent être consultées au RO 1949 I 820 ch. II ch. 2.
 [^dispositions_finales_du_chapitre_ii_du_t-3]: [RO 34 231, 35 301, 36 637 913]
+
+## Table des matières
