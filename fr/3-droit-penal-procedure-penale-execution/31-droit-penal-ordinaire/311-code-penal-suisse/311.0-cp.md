@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20160701/fr"
-version_date: "2016-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20161001/fr"
+version_date: "2016-10-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1er juillet 2016)
+du 21 décembre 1937 (Etat le 1er octobre 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1025,6 +1025,87 @@ d. l’audition de l’auteur.
 
 <sup>3</sup> S’il commet l’infraction dans les deux ans à partir du jour où il a fourni les sûretés, celles-ci sont acquises à l’Etat. En cas contraire, elles sont rendues à l’ayant droit.
 
+###### 1*a*. Expulsion
+
+###### a. Expulsion obligatoire
+
+###### Art. 66*a*[^art_66a-1]
+
+<sup>1</sup> Le juge expulse de Suisse l’étranger qui est condamné pour l’une des infractions suivantes, quelle que soit la quotité de la peine prononcée à son encontre, pour une durée de cinq à quinze ans:
+
+- a. meurtre (art. 111), assassinat (art. 112), meurtre passionnel (art. 113), incitation et assistance au suicide (art. 115), interruption de grossesse punissable (art. 118, al. 1 et 2);
+- b. lésions corporelles graves (art. 122), mutilation d’organes génitaux féminins (art. 124, al. 1), exposition (art. 127), mise en danger de la vie d’autrui (art. 129), aggression (art. 134);
+- c. abus de confiance qualifié (art. 138, ch. 2), vol qualifié (art. 139, ch. 2 et 3), brigandage (art. 140), escroquerie par métier (art. 146, al. 2), utilisation frauduleuse d’un ordinateur par métier (art. 147, al. 2), abus de cartes-chèques ou de cartes de crédit par métier (art. 148, al. 2), extorsion et chantage qualifiés (art. 156, ch. 2 à 4), usure par métier (art. 157, ch. 2), recel par métier (art. 160, ch. 2);
+- d. vol (art. 139) en lien avec une violation de domicile (art. 186);
+- e. escroquerie (art. 146, al. 1) à une assurance sociale ou à l’aide sociale, obtention illicite de prestations d’une assurance sociale ou de l’aide sociale (art. 148*a*, al. 1);
+- f. escroquerie (art. 146, al. 1), escroquerie en matière de prestations et de contributions (art. 14, al. 1, 2 et 4, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_66a-2]), fraude fiscale, détournement de l’impôt à la source ou autre infraction en matière de contributions de droit public passible d’une peine privative de liberté maximale d’un an ou plus;
+- g. mariage forcé, partenariat forcé (art. 181*a*), traite d’êtres humains (art. 182), séquestration et enlèvement (art. 183), séquestration et enlèvement qualifiés (art. 184), prise d’otage (art. 185);
+- h. contrainte d’ordre sexuel avec des enfants (art. 187, ch. 1), contrainte sexuelle (art. 189), viol (art. 190), actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance (art. 191), encouragement à la prostitution (art. 195), pornographie (art. 197, al. 4, 2e phrase);
+- i. incendie intentionnel (art. 221, al. 1 et 2), explosion intentionnelle (art. 223, ch. 1, al. 1), emploi, avec dessein délictueux, d’explosifs ou de gaz toxiques (art. 224, al. 1), emploi intentionnel sans dessein délictueux (art. 225, al. 1), fabriquer, dissimuler et transporter des explosifs ou des gaz toxiques (art. 226), danger imputable à l’énergie nucléaire, à la radioactivité et aux rayonnements ionisants (art. 226bis), actes préparatoires punissables (art. 226ter), inondation, écroulement causés intentionnellement (art. 227, ch. 1, al. 1), dommages intentionnels aux installations électriques, travaux hydrauliques et ouvrages de protection (art. 228, ch. 1, al. 1);
+- j. mise en danger intentionnelle par des organismes génétiquement modifiés ou pathogènes (art. 230bis, al. 1), propagation d’une maladie de l’homme (art. 231, ch. 1), contamination intentionnelle d’eau potable (art. 234, al. 1);
+- k. entrave qualifiée de la circulation publique (art. 237, ch. 1, al. 2), entrave intentionnelle au service des chemins de fer (art. 238, al. 1);
+- l. actes préparatoires délictueux (art. 260bis, al. 1 et 3), participation ou soutien à une organisation criminelle (art. 260ter), mise en danger de la sécurité publique au moyen d’armes (art. 260quater), financement du terrorisme (art. 260quinquies);
+- m. génocide (art. 264), crimes contre l’humanité (art. 264*a*), infractions graves aux conventions de Genève du 12 août 1949[^art_66a-3] (art. 264*c*), autres crimes de guerre (art. 264*d* à 264*h*);
+- n. infraction intentionnelle à l’art. 116, al. 3, ou 118, al. 3, de la loi fédérale du 16 décembre 2005 sur les étrangers[^art_66a-4];
+- o. infraction à l’art. 19, al. 2, ou 20, al. 2, de la loi du 3 octobre 1951 sur les stupéfiants (LStup)[^art_66a-5].
+
+<sup>2</sup> Le juge peut exceptionnellement renoncer à une expulsion lorsque celle-ci mettrait l’étranger dans une situation personnelle grave et que les intérêts publics à l’expulsion ne l’emportent pas sur l’intérêt privé de l’étranger à demeurer en Suisse. A cet égard, il tiendra compte de la situation particulière de l’étranger qui est né ou qui a grandi en Suisse.
+
+<sup>3</sup> Le juge peut également renoncer à l’expulsion si l’acte a été commis en état de défense excusable (art. 16, al. 1) ou de nécessité excusable (art. 18, al. 1).
+
+[^art_66a-1]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^art_66a-2]: RS 313.0
+[^art_66a-3]: RS 0.518.12; 0.518.23; 0.518.42; 0.518.51
+[^art_66a-4]: RS 142.20
+[^art_66a-5]: RS 812.121
+
+###### b. Expulsion non obligatoire
+
+###### Art. 66*a*bis[^art_66abis-1]
+
+Le juge peut expulser un étranger du territoire suisse pour une durée de trois à quinze ans si, pour un crime ou un délit non visé à l’art. 66*a*, celui-ci a été condamné à une peine ou a fait l’objet d’une mesure au sens des art. 59 à 61 ou 64.
+
+[^art_66abis-1]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+
+###### c. Dispositions communes. Récidive
+
+###### Art. 66*b*[^art_66b-1]
+
+<sup>1</sup> Lorsqu’une personne contre qui une expulsion a été ordonnée commet une nouvelle infraction remplissant les conditions d’une expulsion au sens de l’art. 66*a*, une nouvelle expulsion est prononcée pour une durée de vingt ans.
+
+<sup>2</sup> L’expulsion peut être prononcée à vie si le nouvel acte a été commis alors que la première expulsion avait encore effet.
+
+[^art_66b-1]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+
+###### d. Moment de l’exécution
+
+###### Art. 66*c*[^art_66c-1]
+
+<sup>1</sup> L’expulsion s’applique dès l’entrée en force du jugement.
+
+<sup>2</sup> La peine ou partie de peine ferme ou la mesure privative de liberté doit être exécutée avant l’expulsion.
+
+<sup>3</sup> L’expulsion est exécutée dès que la personne condamnée est libérée conditionnellement ou définitivement de l’exécution de la peine ou de la mesure, ou dès que la mesure privative de liberté est levée, s’il n’y a pas de peine restante à exécuter et qu’aucune autre mesure privative de liberté n’est ordonnée.
+
+<sup>4</sup> Si la personne sous le coup d’une expulsion est transférée vers son pays d’origine pour y exécuter la peine ou la mesure, le transfèrement a valeur d’exécution de l’expulsion.
+
+<sup>5</sup> La durée de l’expulsion est calculée à partir du jour où la personne condamnée a quitté la Suisse.
+
+[^art_66c-1]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+
+###### e. Report de l’exécution de l’expulsion obligatoire
+
+###### Art. 66*d*[^art_66d-1]
+
+- 1 Le report de l’expulsion obligatoire selon l’art. 66a ne peut être reportée que:
+- lorsque la vie ou la liberté de la personne concernée dont le statut de réfugié a été reconnu par la Suisse serait menacée en raison de sa race, de sa religion, de sa nationalité, de son appartenance à un certain groupe social ou de ses opinions politiques; cette disposition ne s’applique pas au réfugié qui ne peut invoquer l’interdiction de refoulement prévue à l’art. 5, al. 2, de la loi du 26 juin 1998 sur l’asile[^art_66d-2];
+- lorsque d’autres règles impératives du droit international s’opposent à l’expulsion.
+
+<sup>2</sup> Lorsqu’elle prend sa décision, l’autorité cantonale compétente présume qu’une expulsion vers un Etat que le Conseil fédéral a désigné comme un Etat sûr au sens de l’art. 6*a*, al. 2, de la loi du 26 juin 1998 sur l’asile ne contrevient pas à l’art. 25, al. 2 et 3, de la Constitution.
+
+[^art_66d-1]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^art_66d-2]: RS 142.31
+
 ###### 2. Interdiction d’exercer une activité, interdiction de contact et interdiction géographique
 
 ###### a Interdiction d’exercer une activité, conditions
@@ -1660,13 +1741,13 @@ Les dispositions de la première partie du présent code s’appliquent aux cont
 
 ##### Art. 105
 
-<sup>1</sup> Les dispositions sur le sursis et le sursis partiel (art. 42 et 43) et celles sur la responsabilité de l’entreprise (art. 102 et 102*a*[^art_105-1]) ne sont pas applicables en cas de contravention.
+<sup>1</sup> Les dispositions sur le sursis et le sursis partiel (art. 42 et 43), sur l’expulsion (art. 66*a* à 66*d*) et sur la responsabilité de l’entreprise (art. 102) ne s’appliquent pas en cas de contravention.[^art_105-1]
 
 <sup>2</sup> La tentative et la complicité ne sont punissables que dans les cas expressément prévus par la loi.
 
 <sup>3</sup> Les mesures entraînant une privation de liberté (art. 59 à 61 et 64), l’interdiction d’exercer une activité (art. 67), l’interdiction de contact et l’interdiction géographique (art. 67*b*) ainsi que la publication du jugement (art. 68) ne peuvent être ordonnées que dans les cas expressément prévus par la loi.[^art_105-2]
 
-[^art_105-1]: Art. abrogé. Voir actuellement l’art. 112 du CPP (RS 312.0).
+[^art_105-1]: Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
 [^art_105-2]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
 
 #### Amende
@@ -2180,6 +2261,16 @@ Le débiteur qui, dans le dessein de nuire à son créancier, aura soustrait à 
 <sup>1</sup> Celui qui, quoique insolvable ou non disposé à s’acquitter de son dû, aura obtenu des prestations de nature patrimoniale en utilisant une carte-chèque, une carte de crédit ou tout moyen de paiement analogue et aura ainsi porté atteinte aux intérêts pécuniaires de l’organisme d’émission qui le lui avait délivré sera, pour autant que l’organisme d’émission et l’entreprise contractuelle aient pris les mesures que l’on pouvait attendre d’eux pour éviter l’abus de la carte, puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
 <sup>2</sup> Si l’auteur fait métier de tels actes, la peine sera une peine privative de liberté de dix ans au plus ou une peine pécuniaire de 90 jours-amende au moins.
+
+##### Obtention illicite de prestations d’une assurance sociale ou de l’aide sociale
+
+###### Art. 148*a*[^art_148a-1]
+
+<sup>1</sup> Quiconque, par des déclarations fausses ou incomplètes, en passant des faits sous silence ou de toute autre façon, induit une personne en erreur ou la conforte dans son erreur, et obtient de la sorte pour lui-même ou pour un tiers des prestations indues d’une assurance sociale ou de l’aide sociale, est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
+
+<sup>2</sup> Dans les cas de peu de gravité, la peine est l’amende.
+
+[^art_148a-1]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
 
 ##### Filouterie d’auberge
 
@@ -4856,7 +4947,7 @@ Celui qui n’aura pas donné l’avis prescrit aux art. 720, al. 2, 720*a*, et 
 [^art_332-1]: Nouvelle teneur selon le ch. III de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
 [^art_332-2]: RS 210
 
-## Livre 3[^livre_3entrée_en_vigueur_et_application_-1] <br>Entrée en vigueur et application du code pénal
+## Livre 3[^livre_3entrée_en_vigueur_et_application_-1] Entrée en vigueur et application du code pénal
 
 [^livre_3entrée_en_vigueur_et_application_-1]: Nouvelle teneur selon le ch. III de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
@@ -5238,25 +5329,27 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 - d. les services de coordination des cantons et l’Office fédéral de la justice, pour l’accomplissement de leurs tâches légales dans le cadre de la tenue du registre;
 - e. les autorités d’exécution des peines, pour l’exécution des peines et des mesures (art. 365, al. 2, let. c).[^art_367-13]
 
-<sup>2ter</sup> Le service fédéral responsable du casier judiciaire communique immédiatement à l’Etat-major de conduite de l’armée, en vue de poursuivre les buts énoncés à l’art. 365, al. 2, let. n à p:
+<sup>2ter</sup> Les autorités visées aux al. 2, let. c à l, et 2septies, peuvent consulter le jugement dans lequel est prononcée une expulsion aussi longtemps que la personne concernée est sous le coup de cette dernière. Si les délais déterminants au sens de l’art. 369 sont plus longs, ce sont eux qui s’appliquent à la consultation.[^art_367-14]
+
+<sup>2quater</sup> Le service fédéral responsable du casier judiciaire communique immédiatement à l’Etat-major de conduite de l’armée, en vue de poursuivre les buts énoncés à l’art. 365, al. 2, let. n à p:
 
 - a. les condamnations pour crime ou délit;
 - b. les mesures entraînant une privation de liberté;
-- c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^art_367-14]
+- c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^art_367-15]
 
-<sup>2quater</sup> Le service responsable du casier judiciaire communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2ter. Si l’Etat-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service responsable transmet les données relatives aux peines prononcées.[^art_367-15]
+<sup>2quinquies</sup> Le service fédéral responsable du casier judiciaire communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2quater. Si l’Etat-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service chargé du casier judiciaire transmet les données relatives aux peines prononcées.[^art_367-16]
 
-<sup>2quinquies</sup> La communication et le constat visés à l’al. 2quater peuvent être effectués par une interface entre le SIPA et le casier judiciaire.[^art_367-16]
+<sup>2sexies</sup> La communication et le constat visés à l’al. 2quinquies peuvent être effectués par une interface entre le Système d’information sur le personnel de l’armée (SIPA) et le casier judiciaire.[^art_367-17]
 
-<sup>2sexies</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles relatives à des condamnations afin d’examiner la réputation d’une personne avant de lui attribuer ou de lui retirer un certificat de cadre «Jeunesse et sport».[^art_367-17]
+<sup>2septies</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles relatives à des condamnations afin d’examiner la réputation d’une personne avant de lui attribuer ou de lui retirer un certificat de cadre «Jeunesse et sport».[^art_367-18]
 
-<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-18], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
+<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-19], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
 
-<sup>4</sup> Les données personnelles concernant les enquêtes pénales en cours ne peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e, j et l.[^art_367-19]
+<sup>4</sup> Les données personnelles concernant les enquêtes pénales en cours ne peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e, j et l.[^art_367-20]
 
-<sup>4bis</sup> …[^art_367-20]
+<sup>4bis</sup> …[^art_367-21]
 
-<sup>4ter</sup> L'Office fédéral du sport peut consulter, sur demande écrite, les données personnelles concernant des enquêtes pénales en cours afin d'examiner la réputation d'une personne avant de lui attribuer un certificat de cadre «Jeunesse et sport» ou de le suspendre.[^art_367-21]
+<sup>4ter</sup> L'Office fédéral du sport peut consulter, sur demande écrite, les données personnelles concernant des enquêtes pénales en cours afin d'examiner la réputation d'une personne avant de lui attribuer un certificat de cadre «Jeunesse et sport» ou de le suspendre.[^art_367-22]
 
 <sup>5</sup> Chaque canton désigne un service de coordination pour le traitement des données enregistrées dans le casier judiciaire.
 
@@ -5284,14 +5377,15 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 [^art_367-11]: RS 510.10
 [^art_367-12]: RS 120
 [^art_367-13]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
-[^art_367-14]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
-[^art_367-15]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
-[^art_367-16]: Introduit par le ch. 2 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^art_367-17]: Introduit par les art. 34 ch. 1 et 36 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
-[^art_367-18]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^art_367-19]: Nouvelle teneur selon le ch. II 1 de la LF du 25 sept. 2015, en vigeur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-[^art_367-20]: Introduit par le ch. II 1 de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Abrogé par selon le ch. II 1 de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-[^art_367-21]: Introduit par l’art. 34 ch. 1 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique (RO 2012 3953; FF 2009 7401).
+[^art_367-14]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^art_367-15]: Anciennement al. 2ter. Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
+[^art_367-16]: Introduit par le ch. 2 de l’annexe à la LF du 19 mars 2010 (RO 2010 6015; FF 2009 5331). Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^art_367-17]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^art_367-18]: Anciennement al. 2sexies. Introduit par les art. 34 ch. 1 et 36 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
+[^art_367-19]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^art_367-20]: Nouvelle teneur selon le ch. II 1 de la LF du 25 sept. 2015, en vigeur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+[^art_367-21]: Introduit par le ch. II 1 de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Abrogé par selon le ch. II 1 de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+[^art_367-22]: Introduit par l’art. 34 ch. 1 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique (RO 2012 3953; FF 2009 7401).
 
 #### Communication de faits donnant lieu à une inscription
 
@@ -5326,10 +5420,12 @@ L’autorité fédérale compétente peut communiquer à l’Etat dont le condam
 
 <sup>5</sup> Les délais fixés à l’al. 4 sont augmentés de la durée du solde de la peine.
 
+<sup>5bis</sup> Le jugement dans lequel une expulsion est prononcée reste inscrit au casier judiciaire jusqu’au décès de la personne concernée. Si cette personne ne séjourne pas en Suisse, le jugement est éliminé du casier judiciaire au plus tard 100 ans après sa naissance. Si elle acquiert la nationalité suisse, elle peut demander huit ans plus tard l’élimination du jugement au terme des délais visés aux al. 1 à 5.[^art_369-10]
+
 <sup>6</sup> Le délai court:
 
 - a. à compter du jour où le jugement est exécutoire, pour les jugements visés aux al. 1, 3 et 4ter;
-- b. à compter du jour de la levée de la mesure ou de la libération définitive de la personne concernée, pour les jugements visés aux al. 4 et 4bis.[^art_369-10]
+- b. à compter du jour de la levée de la mesure ou de la libération définitive de la personne concernée, pour les jugements visés aux al. 4 et 4bis.[^art_369-11]
 
 <sup>7</sup> L’inscription ne doit pas pouvoir être reconstituée après son élimination. Le jugement éliminé ne peut plus être opposé à la personne concernée.
 
@@ -5344,7 +5440,8 @@ L’autorité fédérale compétente peut communiquer à l’Etat dont le condam
 [^art_369-7]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire, RO 2006 3539; FF 2005 4425). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
 [^art_369-8]: RS 321.0
 [^art_369-9]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire, RO 2006 3539; FF 2005 4425). Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
-[^art_369-10]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^art_369-10]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^art_369-11]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
 
 #### Elimination des jugements prononçant une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique
 
@@ -5372,18 +5469,24 @@ Les jugements dans lesquels est prononcée une interdiction au sens des art. 67,
 
 <sup>2</sup> Les jugements concernant les mineurs sont mentionnés dans l’extrait du casier judiciaire uniquement si le mineur a été condamné comme adulte en raison d’autres infractions qui doivent y figurer.
 
-<sup>3</sup> Le jugement qui prononce une peine ne figure plus sur l’extrait du casier judiciaire lorsque les deux tiers de la durée déterminante pour l’élimination de l’inscription en vertu de l’art. 369 sont écoulés.
+<sup>3</sup> Le jugement dans lequel une peine est prononcée ne figure plus sur l’extrait du casier judiciaire lorsque deux tiers de la durée déterminante pour l’élimination de l’inscription en vertu de l’art. 369, al. 1 à 5 et 6, sont écoulés.[^art_371-4]
 
-<sup>3bis</sup> Un jugement qui prononce une peine avec sursis ou sursis partiel n’apparaît plus dans l’extrait du casier judiciaire lorsque le condamné a subi la mise à l’épreuve avec succès.[^art_371-4]
+<sup>3bis</sup> Un jugement qui prononce une peine avec sursis ou sursis partiel n’apparaît plus dans l’extrait du casier judiciaire lorsque le condamné a subi la mise à l’épreuve avec succès.[^art_371-5]
 
-<sup>4</sup> Le jugement qui prononce soit une mesure accompagnant une peine soit une mesure exclusivement ne figure plus sur l’extrait du casier judiciaire lorsque la moitié de la durée déterminante pour l’élimination de l’inscription en vertu de l’art. 369 est écoulée.
+<sup>4</sup> Le jugement dans lequel est prononcée soit une mesure accompagnant une peine soit une mesure exclusivement ne figure plus sur l’extrait du casier judiciaire lorsque la moitié de la durée déterminante pour l’élimination de l’inscription en vertu de l’art. 369, al. 1 à 5 et 6, est écoulée.[^art_371-6]
 
-<sup>5</sup> Après l’expiration des délais visés aux al. 3 et 4, le jugement reste mentionné sur l’extrait du casier judiciaire si cet extrait contient un autre jugement pour lequel ce délai n’est pas encore expiré.
+<sup>4bis</sup> Le jugement dans lequel une expulsion est prononcée figure sur l’extrait du casier judiciaire pendant toute la durée de validité de l’expulsion. Si les délais visés aux al. 3 ou 4 sont plus longs, ce sont eux qui déterminent la durée pendant laquelle le jugement figure sur l’extrait du casier judiciaire.[^art_371-7]
+
+<sup>5</sup> Après l’expiration des délais visés aux al. 3, 4 et 4bis, le jugement reste mentionné sur l’extrait du casier judiciaire si cet extrait contient un autre jugement pour lequel le délai appliqué n’est pas encore expiré.[^art_371-8]
 
 [^art_371-1]: RS 321.0
 [^art_371-2]: RS 311.1
 [^art_371-3]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
-[^art_371-4]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^art_371-4]: Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^art_371-5]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^art_371-6]: Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^art_371-7]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^art_371-8]: Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
 
 #### Extrait spécial du casier judiciaire destiné à des particuliers
 
@@ -5720,6 +5823,6 @@ L’art. 305bis ne s’applique pas aux délits fiscaux qualifiés visés à l�
 
 ## Disposition transitoire de la modification du 26 septembre 2014
 
-Le droit à l’information prévu à l’art. 92*a* s’applique aussi à l’exécution ordonnée en vertu de l’ancien droit.
+Le droit à l’information prévu à l’art. 92*a* s’applique aussi à l’exécution ordonnée en vertu de l’ancien droit. <br>
 
-Table des matières
+## Table des matières
