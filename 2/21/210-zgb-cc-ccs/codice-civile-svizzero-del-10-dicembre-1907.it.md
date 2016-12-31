@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20160401/it"
-version_date: "2016-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20170101/it"
+version_date: "2017-01-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° aprile 2016)
+del 10 dicembre 1907 (Stato 1° gennaio 2017) (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -653,11 +653,12 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 - 2. assiste e consiglia gli ufficiali dello stato civile;
 - 3. collabora alla tenuta dei registri e alla procedura preparatoria del matrimonio;
 - 4. decide circa il riconoscimento e la trascrizione dei fatti concernenti lo stato civile avvenuti all’estero, nonché delle decisioni relative allo stato civile prese da autorità estere;
-- 5. assicura la formazione e il perfezionamento delle persone operanti nell’ambito dello stato civile.
+- 5. [^art_45-1] assicura la formazione e la formazione continua delle persone operanti nell’ambito dello stato civile.
 
-<sup>3</sup> La Confederazione esercita l’alta vigilanza. Può impugnare le decisioni degli ufficiali dello stato civile e delle autorità di vigilanza mediante i rimedi giuridici cantonali.[^art_45-1]
+<sup>3</sup> La Confederazione esercita l’alta vigilanza. Può impugnare le decisioni degli ufficiali dello stato civile e delle autorità di vigilanza mediante i rimedi giuridici cantonali.[^art_45-2]
 
-[^art_45-1]: Nuovo testo giusta il n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
+[^art_45-1]: Nuovo testo giusta il n. 8 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^art_45-2]: Nuovo testo giusta il n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
 
 ###### I*a*. Banca dati centrale
 
@@ -694,7 +695,7 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 
 <sup>1</sup> L’autorità cantonale di vigilanza reprime disciplinarmente le trasgressioni intenzionali o per negligenza ai doveri d’ufficio commesse dalle persone operanti negli uffici dello stato civile.
 
-<sup>2</sup> Le sanzioni disciplinari consistono nell’ammonimento, nella multa fino a franchi 1000 oppure, in casi gravi, nella destituzione.
+<sup>2</sup> Le sanzioni disciplinari consistono nell’ammonimento, nella multa fino a franchi 1 000 oppure, in casi gravi, nella destituzione.
 
 <sup>3</sup> È fatta salva l’azione penale.
 
@@ -709,11 +710,11 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 <sup>2</sup> Esso disciplina in particolare
 
 - 1. i registri da tenere e i dati da registrare;
-- 2. l’utilizzazione del numero di assicurato conformemente all’articolo 50*c* della legge federale del 20 dicembre 1946[^art_48-1] sull’assicurazione per la vecchiaia e per i superstiti (LAVS) ai fini dello scambio elettronico di dati tra i registri ufficiali di persone;
+- 2. l’utilizzazione del numero di assicurato conformemente all’articolo 50*c* della legge federale del 20 dicembre 1946[^art_48-1] sull’assicurazione per la vecchiaia e per i superstiti (LAVS) ai fini dello scambio elettronico di dati tra i registri ufficiali di per-sone;
 - 3. la tenuta dei registri;
 - 4. la vigilanza*.*[^art_48-2]
 
-<sup>3</sup> Per garantire un’esecuzione tecnicamente corretta il Consiglio federale può stabilire esigenze minime per la formazione e il perfezionamento delle persone operanti nell’ambito dello stato civile, nonché per il tasso d’occupazione degli ufficiali dello stato civile.
+<sup>3</sup> Per garantire un’esecuzione tecnicamente corretta il Consiglio federale può stabilire esigenze minime per la formazione e la formazione continua delle persone operanti nell’ambito dello stato civile, nonché per il tasso d’occupazione degli ufficiali dello stato civile.[^art_48-3]
 
 <sup>4</sup> Stabilisce gli emolumenti da riscuotere in materia di stato civile.
 
@@ -721,11 +722,12 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 
 - 1. alla notificazione di fatti dello stato civile;
 - 2. al rilascio di dichiarazioni concernenti lo stato civile;
-- 3. alla notificazione di comunicazioni e al rilascio di estratti dei registri.[^art_48-3]
+- 3. alla notificazione di comunicazioni e al rilascio di estratti dei registri.[^art_48-4]
 
 [^art_48-1]: RS 831.10
 [^art_48-2]: Nuovo testo giusta il n. 2 dell’all. alla L del 23 giu. 2006 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2006 4165; FF 2006 397).
-[^art_48-3]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
+[^art_48-3]: Nuovo testo giusta il n. 8 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^art_48-4]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
 
 ###### II. Diritto cantonale
 
@@ -1121,7 +1123,7 @@ L’ufficio di revisione trasmette all’autorità di vigilanza una copia della 
 
 [^art_83c-1]: Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 
-###### IV. Lacune nel- l’organizzazione
+###### IV. Lacune nell’organizzazione
 
 ###### Art. 83*d*[^art_83d-1]
 
@@ -1271,19 +1273,21 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 - 1. [^art_89a-8] la definizione e i principi della previdenza professionale e del salario o reddito assicurabile (art. 1, 33*a* e 33*b*),
 - 2. [^art_89a-9] l’assoggettamento delle persone all’AVS (art. 5 cpv. 1);
 - 3. i beneficiari di prestazioni per i superstiti (art. 20*a*),
-- 3*a*. [^art_89a-10] la proroga provvisoria del rapporto di assicurazione e il mantenimento del diritto alle prestazioni in caso di riduzione o soppressione della rendita dell’assicurazione per l’invalidità (art. 26*a*),
-- 4. [^art_89a-11] l’adeguamento delle prestazioni regolamentari all’evoluzione dei prezzi (art. 36 cpv. 2–4),
+- 3*a*. [^art_89a-10] l’adeguamento della rendita d’invalidità dopo il conguaglio della previdenza professionale (art. 24 cpv. 5),
+- 3*b*. [^art_89a-11] la proroga provvisoria del rapporto di assicurazione e il mantenimento del diritto alle prestazioni in caso di riduzione o sop-pressione della rendita dell’assicurazione invalidità (art. 26*a*),
+- 4. [^art_89a-12] l’adeguamento delle prestazioni regolamentari all’evoluzione dei prezzi (art. 36 cpv. 2–4),
+- 4*a*. [^art_89a-13] il consenso alla liquidazione in capitale (art. 37*a*),
 - 5. la prescrizione dei diritti e la conservazione di documenti (art. 41),
-- 5*a*. [^art_89a-12] l’utilizzazione, il trattamento e la comunicazione del numero d’assicurato dell’assicurazione vecchiaia e superstiti (art. 48 cpv. 4, 85*a* lett. f e 86*a* cpv. 2 lett. bbis),
+- 5*a*. [^art_89a-14] l’utilizzazione, il trattamento e la comunicazione del numero d’assicurato dell’assicurazione vecchiaia e superstiti (art. 48 cpv. 4, 85*a* lett. f e 86*a* cpv. 2 lett. bbis),
 - 6. la responsabilità (art. 52),
-- 7. [^art_89a-13] l’abilitazione e i compiti degli organi di controllo (art. 52*a*–52*e*),
-- 8. [^art_89a-14] l’integrità e la lealtà dei responsabili, i negozi giuridici con persone vicine e i conflitti d’interesse (art. 51*b*, 51*c* e 53*a*),
+- 7. [^art_89a-15] l’abilitazione e i compiti degli organi di controllo (art. 52*a*52*e*),
+- 8. [^art_89a-16] l’integrità e la lealtà dei responsabili, i negozi giuridici con persone vicine e i conflitti d’interesse (art. 51*b*, 51*c* e 53*a*),
 - 9. la liquidazione parziale o totale (art. 53*b*–53*d*),
-- 10. [^art_89a-15] lo scioglimento dei contratti (art. 53*e* e 53*f*),
+- 10. [^art_89a-17] lo scioglimento dei contratti (art. 53*e* e 53*f*),
 - 11. il fondo di garanzia (art. 56 cpv. 1 lett. c e cpv. 2–5, 56*a*, 57 e 59),
-- 12. [^art_89a-16] la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*c*),
-- 13. [^art_89a-17] ...
-- 14. [^art_89a-18] la sicurezza finanziaria (art. 65 cpv. 1, 3 e 4, 66 cpv. 4, 67 e 72*a*–72*g*),
+- 12. [^art_89a-18] la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*c*),
+- 13. [^art_89a-19] ...
+- 14. [^art_89a-20] la sicurezza finanziaria (art. 65 cpv. 1, 3 e 4, 66 cpv. 4, 67 e 72*a*–72*g*),
 - 15. la trasparenza (art. 65*a*),
 - 16. le riserve (art. 65*b*),
 - 17. i contratti assicurativi tra istituti di previdenza e istituti d’assicurazione (art. 68 cpv. 3 e 4),
@@ -1292,7 +1296,7 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 - 20. le disposizioni penali (art. 75–79),
 - 21. il riscatto (art. 79*b*),
 - 22. il salario assicurabile e il reddito assicurabile (art. 79*c*),
-- 23. l’informazione degli assicurati (art. 86*b*).[^art_89a-19]
+- 23. l’informazione degli assicurati (art. 86*b*).[^art_89a-21]
 
 <sup>7</sup> Per le fondazioni di previdenza a favore del personale che operano nel campo della previdenza professionale per la vecchiaia, i superstiti e l’invalidità, ma non soggiacciono alla LFLP, come i cosiddetti fondi padronali di previdenza con prestazioni discrezionali e le fondazioni di finanziamento, si applicano soltanto le seguenti disposizioni della LPP concernenti:
 
@@ -1305,13 +1309,13 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 - 7. la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*b*);
 - 8. il contenzioso (art. 73 e 74);
 - 9. le disposizioni penali (art. 75–79);
-- 10. il trattamento fiscale (art. 80, 81 cpv. 1 e 83).[^art_89a-20]
+- 10. il trattamento fiscale (art. 80, 81 cpv. 1 e 83).[^art_89a-22]
 
 <sup>8</sup> Per le fondazioni di previdenza a favore del personale di cui al capoverso 7 si applicano inoltre le disposizioni seguenti:
 
 - 1. esse amministrano il loro patrimonio in modo da garantire la sicurezza degli investimenti, la loro sufficiente redditività e le liquidità necessarie all’adempimento dei propri compiti;
 - 2. l’autorità di vigilanza decide, su richiesta del consiglio di fondazione, in merito a fatti concernenti la liquidazione parziale di fondi padronali di previdenza con prestazioni discrezionali;
-- 3. esse tengono conto, per analogia, dei principi della parità di trattamento e di adeguatezza.[^art_89a-21]
+- 3. esse tengono conto, per analogia, dei principi della parità di trattamento e di adeguatezza.[^art_89a-23]
 
 [^art_89a-1]: Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393). Fino all’entrata della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione) il 1° gen. 2013 (RU 2011 725): art. 89<sup>bis</sup>.
 [^art_89a-2]: RS 220
@@ -1320,20 +1324,22 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 [^art_89a-5]: RS 831.42
 [^art_89a-6]: RS 831.40
 [^art_89a-7]: Nuovo testo giusta il n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
-[^art_89a-8]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427; FF 2007 5199).
-[^art_89a-9]: Nuovo testo giusta il n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
-[^art_89a-10]: Introdotta dal n. 2 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^art_89a-11]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
-[^art_89a-12]: Introdotto dal n.1 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^art_89a-13]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^art_89a-14]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^art_89a-15]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
+[^art_89a-8]: Nuovo testo giusta giugoil n. II 1 della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427; FF 2007 5199).
+[^art_89a-9]: Nuovo testo giusta il n. I della LF del 25 set. 2016 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
+[^art_89a-10]: Introdotta dal n. 2 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure) (RU 2011 5659; FF 2010 1603). Nuovo testo giusta il n. 1 della LF del 19 giugno 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^art_89a-11]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^art_89a-12]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^art_89a-13]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^art_89a-14]: Introdotto dal n.1 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^art_89a-15]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
 [^art_89a-16]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^art_89a-17]: Abrogato dal n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^art_89a-18]: Nuovo testo giusta il n. II 1 della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^art_89a-19]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RU 1983 797; FF 1976 I 113). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2431).
-[^art_89a-20]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
-[^art_89a-21]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
+[^art_89a-17]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
+[^art_89a-18]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^art_89a-19]: Abrogato dal n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^art_89a-20]: Nuovo testo giusta il n. II 1 della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^art_89a-21]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RU 1983 797; FF 1976 I 113). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2431).
+[^art_89a-22]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
+[^art_89a-23]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2015 (RU 2016 935; FF 2014 5295 5673).
 
 ### Titolo secondobis:[^titolo_secondobis_delle_collette_pubblic-1] Delle collette pubbliche
 
@@ -1712,33 +1718,97 @@ Il coniuge che ha cambiato cognome in occasione del matrimonio conserva il nuovo
 
 ###### D. Previdenza professionale
 
-###### I. Prima del sopraggiungere di un caso di previdenza
+###### I. Principio
 
-###### 1. Divisione delle prestazioni d’uscita
+###### Art. 122[^art_122-1]
 
-###### Art. 122
+Le pretese di previdenza professionale acquisite durante il matrimonio fino al promovimento della procedura di divorzio sono oggetto di conguaglio.
 
-<sup>1</sup> Se un coniuge o ambedue i coniugi sono affiliati a un istituto di previdenza professionale e se non è sopraggiunto alcun caso d’assicurazione, ogni coniuge ha diritto alla metà della prestazione d’uscita dell’altro calcolata per la durata del matrimonio secondo le disposizioni della legge del 17 dicembre 1993[^art_122-1] sul libero passaggio.
+[^art_122-1]: Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 
-<sup>2</sup> Se i coniugi hanno crediti reciproci, deve essere divisa soltanto la differenza fra questi due crediti.
+###### II. Conguaglio delle prestazioni d’uscita
 
-[^art_122-1]: RS 831.42
+###### Art. 123[^art_123-1]
 
-###### 2. Rinuncia ed esclusione
+<sup>1</sup> Le prestazioni d’uscita acquisite, compresi gli averi di libero passaggio e i prelievi anticipati per la proprietà di un’abitazione, sono divisi per metà.
 
-###### Art. 123
+<sup>2</sup> Il capoverso 1 non si applica ai versamenti unici di beni propri per legge.
 
-<sup>1</sup> Un coniuge può, nella convenzione, rinunciare in tutto o in parte al proprio diritto, a condizione che la sua previdenza per i casi di vecchiaia e d’invalidità sia garantita in altro modo.
+<sup>3</sup> Le prestazioni d’uscita da dividere sono calcolate conformemente agli articoli 15–17 e 22*a* o 22*b* della legge del 17 dicembre 1993[^art_123-2] sul libero passaggio.
 
-<sup>2</sup> Il giudice può rifiutare in tutto o in parte la divisione ove appaia manifestamente iniqua dal profilo della liquidazione del regime dei beni oppure della situazione economica dei coniugi dopo il divorzio.
+[^art_123-1]: Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^art_123-2]: RS 831.42
 
-###### II. Dopo il sopraggiungere di un caso di previdenza o d’impossibilità della divisione
+###### III. Conguaglio delle rendite d’invalidità versate prima dell’età di pensionamento stabilita dal regolamento
 
-###### Art. 124
+###### Art. 124[^art_124-1]
 
-<sup>1</sup> Un’indennità adeguata è dovuta allorché è già sopraggiunto un caso di previdenza per uno dei coniugi o per entrambi ovvero allorché le pretese in materia di previdenza professionale acquisite durante il matrimonio non possono essere divise per altri motivi.
+<sup>1</sup> Se, al momento del promovimento della procedura di divorzio, un coniuge percepisce una rendita d’invalidità e non ha ancora raggiunto l’età di pensionamento stabilita dal regolamento, l’importo che gli spetterebbe conformemente all’articolo 2 capoverso 1ter della legge del 17 dicembre 1993[^art_124-2] sul libero passaggio in caso di soppressione della rendita d’invalidità vale come prestazione d’uscita.
 
-<sup>2</sup> Il giudice può obbligare il debitore a garantire l’indennità, se le circostanze lo giustificano.
+<sup>2</sup> Le disposizioni sul conguaglio delle prestazioni d’uscita si applicano per analogia.
+
+<sup>3</sup> Il Consiglio federale stabilisce in quali casi, in seguito alla riduzione della rendita d’invalidità per sovraindennizzo, l’importo di cui al capo-verso 1 non può essere utilizzato per il conguaglio.
+
+[^art_124-1]: Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^art_124-2]: RS 831.42
+
+###### IV. Conguaglio delle rendite d’invalidità versate dopo l’età di pensionamento stabilita dal regolamento o di rendite di vecchiaia
+
+###### Art. 124*a*[^art_124a-1]
+
+<sup>1</sup> Se, al momento del promovimento della procedura di divorzio, un coniuge percepisce una rendita d’invalidità e ha già raggiunto l’età di pensionamento stabilita dal regolamento, oppure percepisce una rendita di vecchiaia, il giudice decide secondo equità sulla divisione della rendita. A tal fine, tiene conto in particolare della durata del matrimonio e dei bisogni di previdenza di entrambi i coniugi.
+
+<sup>2</sup> La parte di rendita assegnata al coniuge creditore è convertita in una rendita vitalizia. Quest’ultima gli è versata dall’istituto di previdenza del coniuge debitore o è trasferita nella sua previdenza.
+
+<sup>3</sup> Il Consiglio federale disciplina:
+
+- 1. la conversione attuariale della parte di rendita in una rendita vitalizia;
+- 2. il modo di procedere in caso di differimento della prestazione di vecchiaia o di riduzione della rendita d’invalidità per sovraindennizzo.
+
+[^art_124a-1]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+
+###### V. Eccezioni
+
+###### Art. 124*b*[^art_124b-1]
+
+<sup>1</sup> In una convenzione sugli effetti del divorzio i coniugi possono derogare al principio della divisione per metà o rinunciare al conguaglio della previdenza professionale, se rimane garantita un’adeguata previdenza per la vecchiaia e per l’invalidità.
+
+<sup>2</sup> Il giudice assegna al coniuge creditore meno della metà della prestazione d’uscita o rifiuta completamente la divisione se sussistono motivi gravi. Vi è motivo grave in particolare ove la divisione per metà appaia iniqua sotto il profilo:
+
+- 1. della liquidazione del regime dei beni oppure della situazione economica dei coniugi dopo il divorzio;
+- 2. dei bisogni previdenziali dei coniugi, in particolare tenuto conto della loro differenza di età.
+
+<sup>3</sup> Il giudice può assegnare più della metà della prestazione d’uscita al coniuge creditore che provvede alla cura dei figli comuni dopo il divorzio, se la previdenza per la vecchiaia e per l’invalidità del coniuge debitore rimane adeguata.
+
+[^art_124b-1]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+
+###### VI. Compensazione di pretese reciproche
+
+###### Art. 124*c*[^art_124c-1]
+
+<sup>1</sup> Le pretese reciproche dei coniugi su prestazioni d’uscita o su parti di rendite sono compensate. La compensazione delle pretese su una rendita è compiuta prima di convertire la parte di rendita assegnata al coniuge creditore in una rendita vitalizia.
+
+<sup>2</sup> Le prestazioni d’uscita possono essere compensate con parti di rendite soltanto se i coniugi e i loro istituti di previdenza professionale vi acconsentono.
+
+[^art_124c-1]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+
+###### VII. Conguaglio non ragionevolmente esigibile
+
+###### Art. 124*d*[^art_124d-1]
+
+Se la ponderazione dei bisogni previdenziali dei due coniugi rivela che il conguaglio dei fondi della previdenza professionale non può essere ragionevolmente preteso, il coniuge debitore deve al coniuge creditore una liquidazione in capitale.
+
+[^art_124d-1]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+
+###### VIII. Conguaglio impossibile
+
+###### Art. 124*e*[^art_124e-1]
+
+<sup>1</sup> Se il conguaglio dei fondi della previdenza professionale è impossibile, il coniuge debitore deve al coniuge creditore un’indennità adeguata sotto forma di liquidazione in capitale o di rendita.
+
+<sup>2</sup> Una sentenza svizzera può essere modificata su richiesta del coniuge debitore, se pretese di previdenza sussistenti all’estero sono prima state conguagliate da un’indennità adeguata ai sensi del capoverso 1 e sono poi divise da una sentenza estera vincolante per il debitore estero della previdenza.
+
+[^art_124e-1]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 
 ###### E. Obbligo di mantenimento dopo il divorzio
 
@@ -1809,19 +1879,27 @@ Il giudice può decidere che il contributo di mantenimento sia aumentato o ridot
 
 ###### IV. Esecuzione
 
-###### 1. Aiuto all’incasso e anticipi
+###### 1. Aiuto all’incasso
 
-###### Art. 131
+###### Art. 131[^art_131-1]
 
-<sup>1</sup> Se l’obbligo di mantenimento non è adempiuto, l’autorità di protezione dei minori[^art_131-1] o un altro servizio designato dal diritto cantonale aiuta in maniera adeguata e di regola gratuitamente l’avente diritto che ne faccia richiesta a ottenere l’esecuzione del contributo di mantenimento.
+<sup>1</sup> Se l’obbligo di mantenimento non è adempiuto, un ufficio specializzato designato dal diritto cantonale aiuta in maniera adeguata e di regola gratuitamente l’avente diritto che ne faccia richiesta a ottenere l’esecuzione della pretesa di mantenimento.
 
-<sup>2</sup> È fatta salva la competenza del diritto pubblico di disciplinare l’erogazione di anticipi allorché l’obbligato non adempia l’obbligo di mantenimento.
+<sup>2</sup> Il Consiglio federale definisce le prestazioni di aiuto all’incasso.
 
-<sup>3</sup> La pretesa di mantenimento passa, con i diritti ad essa connessi, all’ente pubblico nella misura in cui quest’ultimo assuma il mantenimento dell’avente diritto.
+[^art_131-1]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
-[^art_131-1]: Nuova espr. giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391). Di detta mod. é tenuto conto in tutto il presente testo.
+###### 2. Anticipi
 
-###### 2. Avvisi ai debitori e garanzia
+###### Art. 131*a*[^art_131a-1]
+
+<sup>1</sup> È fatta salva la competenza del diritto pubblico di disciplinare l’erogazione di anticipi allorché l’obbligato non adempia l’obbligo di mantenimento.
+
+<sup>2</sup> La pretesa di mantenimento passa, con i diritti ad essa connessi, all’ente pubblico nella misura in cui quest’ultimo assuma il mantenimento dell’avente diritto.
+
+[^art_131a-1]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+
+###### 3. Diffida ai debitori e garanzia
 
 ###### Art. 132
 
@@ -2047,7 +2125,7 @@ Un coniuge è autorizzato a sospendere la comunione domestica sintanto che la co
 
 <sup>1</sup> Ove sia giustificata la sospensione della comunione domestica, il giudice, ad istanza di uno dei coniugi:
 
-- 1. stabilisce i contributi pecuniari dell’uno in favore dell’altro;
+- 1. [^art_176-1] stabilisce i contributi di mantenimento destinati ai figli e al coniuge;
 - 2. prende le misure riguardanti l’abitazione e le suppellettili domestiche;
 - 3. ordina la separazione dei beni se le circostanze la giustificano.
 
@@ -2055,7 +2133,19 @@ Un coniuge è autorizzato a sospendere la comunione domestica sintanto che la co
 
 <sup>3</sup> Se i coniugi hanno figli minorenni, il giudice prende le misure necessarie secondo le disposizioni sugli effetti della filiazione.
 
-###### 4. Diffida ai debitori
+[^art_176-1]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+
+###### 4. Esecuzione
+
+###### a. Aiuto all’incasso e anticipi
+
+###### Art. 176*a*[^art_176a-1]
+
+Sono applicabili le disposizioni relative all’aiuto all’incasso e agli anticipi previste in caso di divorzio e nell’ambito degli effetti della filiazione.
+
+[^art_176a-1]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+
+###### b. Diffida ai debitori
 
 ###### Art. 177
 
@@ -3223,7 +3313,7 @@ L’azione deve essere proposta entro sei mesi dal momento in cui fu conosciuto 
 
 ###### A. Cognome
 
-###### I. Figlio di geni-tori coniugati
+###### I. Figlio di genitori coniugati
 
 ###### Art. 270[^art_270-1]
 
@@ -3342,17 +3432,31 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 [^capo_secondo_del_mantenimento_da_parte_d-1]: Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### A. Oggetto e estensione
+###### A. In genere
+
+###### I. Oggetto e estensione
 
 ###### Art. 276[^art_276-1]
 
-<sup>1</sup> I genitori devono provvedere al mantenimento del figlio, incluse le spese d’educazione e formazione e delle misure prese a sua tutela.
+<sup>1</sup> Il mantenimento consiste nella cura, nell’educazione e in prestazioni pecuniarie.[^art_276-2]
 
-<sup>2</sup> Il mantenimento consiste nella cura e nell’educazione ovvero, se il figlio non è sotto la custodia dei genitori, in prestazioni pecuniarie.
+<sup>2</sup> I genitori provvedono in comune, ciascuno nella misura delle sue forze, al debito mantenimento del figlio e assumono in particolare le spese di cura, di educazione, di formazione e delle misure prese a sua tutela.[^art_276-3]
 
 <sup>3</sup> I genitori sono liberati dall’obbligo di mantenimento nella misura in cui si possa ragionevolmente pretendere che il figlio vi provveda da sé con il provento del suo lavoro o con altri mezzi.
 
 [^art_276-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_276-2]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^art_276-3]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+
+###### II. Priorità dell’obbligo di mantenimento nei confronti del figlio minorenne
+
+###### Art. 276*a*[^art_276a-1]
+
+<sup>1</sup> L’obbligo di mantenimento nei confronti del figlio minorenne prevale sugli altri obblighi di mantenimento del diritto di famiglia.
+
+<sup>2</sup> In casi motivati, il giudice può derogare a questa regola, in particolare per non penalizzare il figlio maggiorenne avente diritto al mantenimento.
+
+[^art_276a-1]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
 ###### B. Durata
 
@@ -3383,7 +3487,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 <sup>1</sup> Il figlio può proporre azione contro il padre o la madre o contro ambedue per chiedere il mantenimento futuro e quello per l’anno precedente l’azione.
 
-<sup>2</sup> e 3[^art_279-2]
+<sup>2</sup> e 3 ...[^art_279-2]
 
 [^art_279-1]: Nuovo testo il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 [^art_279-2]: Abrogati dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
@@ -3394,34 +3498,59 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 [^art_280-1]: Abrogati dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
-###### IV. Commisurazione del contributo per il mantenimento
+###### IV. Commisurazione del contributo di mantenimento
+
+###### 1. Contributo dei genitori
 
 ###### Art. 285[^art_285-1]
 
-<sup>1</sup> Il contributo per il mantenimento deve essere commisurato ai bisogni del figlio, alla situazione sociale e alle possibilità dei genitori, e tener conto inoltre della sostanza e dei redditi del figlio, come pure della partecipazione del genitore che non ha la custodia del figlio alle cure di costui.[^art_285-2]
+<sup>1</sup> Il contributo di mantenimento deve essere commisurato ai bisogni del figlio, alla situazione sociale e alle possibilità dei genitori; si tiene inoltre conto della sostanza e dei redditi del figlio.
 
-<sup>2</sup> Salvo diversa disposizione del giudice, gli assegni per i figli, le rendite d’assicurazione sociale e analoghe prestazioni per il mantenimento del figlio, spettanti alla persona tenuta al mantenimento, sono pagate in aggiunta al contributo.
+<sup>2</sup> Il contributo di mantenimento serve anche a garantire la cura del figlio da parte dei genitori o di terzi.
 
-<sup>2bis</sup> L’obbligato al mantenimento che, per motivi d’età o invalidità, riceva successivamente rendite delle assicurazioni sociali o analoghe prestazioni destinate al mantenimento del figlio, che sostituiscono il reddito di un’attività lucrativa, deve pagare tali importi al figlio; il precedente contributo di mantenimento va diminuito per legge dell’importo di tali nuove prestazioni.[^art_285-3]
+<sup>3</sup> Il contributo è pagato anticipatamente. Il giudice fissa le scadenze del pagamento.
 
-<sup>3</sup> Il contributo è pagato anticipatamente, per le scadenze fissate dal giudice.
+[^art_285-1]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
-[^art_285-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^art_285-2]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^art_285-3]: Introdotto dal n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+###### 2. Altre prestazioni destinate al mantenimento del figlio
+
+###### Art. 285*a*[^art_285a-1]
+
+<sup>1</sup> Gli assegni familiari versati al genitore tenuto al mantenimento sono pagati in aggiunta al contributo di mantenimento.
+
+<sup>2</sup> Salvo diversa disposizione del giudice, le rendite delle assicurazioni sociali e analoghe prestazioni destinate al mantenimento del figlio, spettanti al genitore tenuto al mantenimento, sono pagate in aggiunta al contributo di mantenimento.
+
+<sup>3</sup> Il genitore tenuto al mantenimento che, per motivi d’età o d’invalidità, riceva successivamente rendite delle assicurazioni sociali o analoghe prestazioni destinate al mantenimento del figlio, che sostituiscono il reddito di un’attività lucrativa, deve pagare tali importi al figlio; il precedente contributo di mantenimento va diminuito per legge dell’importo di tali nuove prestazioni.
+
+[^art_285a-1]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
 ###### V. Modificazione delle circostanze
 
+###### 1. In genere
+
 ###### Art. 286[^art_286-1]
 
-<sup>1</sup> Il giudice può ordinare che il contributo per il mantenimento sia senz’altro aumentato o ridotto in caso di determinate modificazioni dei bisogni del figlio, delle possibilità dei genitori o del costo della vita.
+<sup>1</sup> Il giudice può ordinare che il contributo di mantenimento sia senz’altro aumentato o ridotto in caso di determinate modificazioni dei bisogni del figlio, delle possibilità dei genitori o del costo della vita.[^art_286-2]
 
 <sup>2</sup> Se le circostanze siano notevolmente mutate, il giudice, ad istanza di un genitore o del figlio, modifica o toglie il contributo.
 
-<sup>3</sup> Il giudice può obbligare i genitori a versare un contributo speciale allorché lo richiedano bisogni straordinari e imprevisti del figlio.[^art_286-2]
+<sup>3</sup> Il giudice può obbligare i genitori a versare un contributo speciale allorché lo richiedano bisogni straordinari e imprevisti del figlio.[^art_286-3]
 
 [^art_286-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^art_286-2]: Introdotto dal n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^art_286-2]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^art_286-3]: Introdotto dal n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+
+###### 2. Casi di ammanco
+
+###### Art. 286*a*[^art_286a-1]
+
+<sup>1</sup> Se in un contratto di mantenimento approvato o in una decisione è stabilito che non è stato possibile fissare un contributo sufficiente ad assicurare il debito mantenimento del figlio e se la situazione del genitore tenuto al mantenimento è da allora migliorata in modo straordinario, il figlio ha il diritto di esigere che tale genitore versi gli importi mancanti per coprire il debito mantenimento degli ultimi cinque anni nei quali il contributo di mantenimento era dovuto.
+
+<sup>2</sup> Tale diritto deve essere fatto valere entro un anno dal momento in cui si viene a conoscenza del miglioramento straordinario della situazione del genitore tenuto al mantenimento.
+
+<sup>3</sup> Tale diritto passa, con i diritti ad esso connessi, all’altro genitore o all’ente pubblico, in quanto abbia provveduto a versare l’importo mancante per coprire il debito mantenimento del figlio.
+
+[^art_286a-1]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
 ###### E. Contratti circa l’obbligo di mantenimento
 
@@ -3431,13 +3560,27 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 <sup>1</sup> I contratti circa l’obbligo di mantenimento vincolano il figlio soltanto se approvati dall’autorità di protezione dei minori.
 
-<sup>2</sup> I contributi per il mantenimento contrattualmente stabiliti possono essere modificati, salvo stipulazione contraria approvata dall’autorità di protezione dei minori.
+<sup>2</sup> I contributi di mantenimento contrattualmente stabiliti possono essere modificati, salvo stipulazione contraria approvata dall’autorità di protezione dei minori.[^art_287-2]
 
 <sup>3</sup> Se il contratto è concluso in una procedura giudiziaria, l’approvazione è di competenza del giudice.
 
 [^art_287-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_287-2]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
-###### II. Tacitazione
+###### II. Contenuto del contratto di mantenimento
+
+###### Art. 287*a*[^art_287a-1]
+
+Il contratto che fissa i contributi di mantenimento deve menzionare:
+
+- a. quali elementi del reddito e della sostanza di ciascun genitore e di ciascun figlio sono stati presi in considerazione per il calcolo;
+- b. quale importo è assegnato a ciascun figlio;
+- c. quale importo manca per coprire il debito mantenimento di ciascun figlio;
+- d. se e in quale misura i contributi di mantenimento devono essere adattati alle variazioni del costo della vita.
+
+[^art_287a-1]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+
+###### III. Tacitazione
 
 ###### Art. 288[^art_288-1]
 
@@ -3456,22 +3599,24 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 ###### Art. 289[^art_289-1]
 
-<sup>1</sup> I contributi di mantenimento spettano al figlio e, per la durata della minore età, sono versati al suo rappresentante legale oppure al detentore della custodia.[^art_289-2]
+<sup>1</sup> Salvo diversa disposizione del giudice, i contributi di mantenimento spettano al figlio e, per la durata della minore età, sono versati al suo rappresentante legale oppure al detentore della custodia.[^art_289-2]
 
 <sup>2</sup> Tuttavia, la pretesa si trasmette con tutti i diritti all’ente pubblico che provveda al mantenimento.
 
 [^art_289-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
-[^art_289-2]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^art_289-2]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
 ###### II. Esecuzione
 
-###### 1. Aiuto appropriato
+###### 1. Aiuto all’incasso
 
 ###### Art. 290[^art_290-1]
 
-Se il padre o la madre non adempie l’obbligo di mantenimento, l’autorità di protezione dei minori o un altro ufficio designato dal diritto cantonale deve, ad istanza dell’altro genitore, prestare un aiuto appropriato e gratuito per l’esecuzione della pretesa di mantenimento.
+<sup>1</sup> Se il padre o la madre non adempie l’obbligo di mantenimento, un ufficio specializzato designato dal diritto cantonale aiuta in maniera adeguata e gratuitamente il figlio o l’altro genitore che ne faccia richiesta a ottenere l’esecuzione della pretesa di mantenimento.
 
-[^art_290-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+<sup>2</sup> Il Consiglio federale definisce le prestazioni di aiuto all’incasso..
+
+[^art_290-1]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
 ###### 2. Diffida ai debitori
 
@@ -3560,9 +3705,15 @@ Se i genitori trascurano ostinatamente il loro obbligo di mantenimento o se vi �
 
 <sup>2</sup> Può anche limitarsi a disciplinare la custodia, le relazioni personali o la partecipazione di ciascun genitore alla cura del figlio, se non vi sono prospettive di un accordo in merito tra i genitori.
 
+<sup>2bis</sup> Per decidere sulla custodia, sulle relazioni personali o sulla partecipazione alla cura, il giudice tiene conto del diritto del figlio a intrattenere regolarmente relazioni personali con entrambi i genitori.[^art_298-2]
+
+<sup>2ter</sup> In caso di esercizio congiunto dell’autorità parentale, ad istanza di uno dei genitori o del figlio il giudice valuta se, per il bene del figlio, sia opportuno disporre la custodia alternata.[^art_298-3]
+
 <sup>3</sup> Invita l’autorità di protezione dei minori a nominare un tutore se né la madre né il padre sono idonei ad assumere l’autorità parentale.
 
 [^art_298-1]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^art_298-2]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^art_298-3]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
 ###### Aquater. Riconoscimento e sentenza di paternità
 
@@ -3593,11 +3744,18 @@ Se i genitori trascurano ostinatamente il loro obbligo di mantenimento o se vi �
 
 <sup>2</sup> L’autorità di protezione dei minori dispone l’autorità parentale congiunta sempreché, per tutelare il bene del figlio, non si imponga di mantenere l’autorità parentale esclusiva della madre o di trasferirla al padre.
 
-<sup>3</sup> Contestualmente alla decisione sull’autorità parentale, l’autorità di protezione dei minori disciplina anche le altre questioni litigiose. È fatta salva l’azione di mantenimento.
+<sup>3</sup> Contestualmente alla decisione sull’autorità parentale, l’autorità di protezione dei minori disciplina anche le altre questioni litigiose. È fatta salva l’azione di mantenimento dinanzi al giudice competente; in tal caso il giudice decide anche in merito all’autorità parentale e alle altre questioni riguardanti i figli.[^art_298b-2]
+
+<sup>3bis</sup> Per decidere sulla custodia, sulle relazioni personali o sulla partecipazione alla cura, l’autorità di protezione dei minori tiene conto del diritto del figlio a intrattenere regolarmente relazioni personali con entrambi i genitori.[^art_298b-3]
+
+<sup>3ter</sup> In caso di esercizio congiunto dell’autorità parentale, ad istanza di uno dei genitori o del figlio l’autorità di protezione dei minori valuta se, per il bene del figlio, sia opportuno disporre la custodia alternata.[^art_298b-4]
 
 <sup>4</sup> Se la madre è minorenne o sotto curatela generale, l’autorità di protezione dei minori trasferisce l’autorità parentale al padre o nomina un tutore, scegliendo la soluzione più adatta a tutelare il bene del figlio.
 
 [^art_298b-1]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^art_298b-2]: Nuovo testo del secondo per. giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^art_298b-3]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^art_298b-4]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
 ###### III. Azione di paternità
 
@@ -3615,7 +3773,10 @@ Se accoglie un’azione di paternità, il giudice dispone l’autorità parental
 
 <sup>2</sup> Può anche limitarsi a disciplinare la custodia, le relazioni personali o la partecipazione di ciascun genitore alla cura del figlio.
 
+<sup>3</sup> È fatta salva l’azione di modifica del contributo di mantenimento dinanzi al giudice competente; in tal caso il giudice decide se necessario anche in merito all’autorità parentale e alle altre questioni riguardanti i figli.[^art_298d-2]
+
 [^art_298d-1]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
+[^art_298d-2]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
 ###### Aquinquies. Patrigno e matrigna
 
@@ -4044,7 +4205,7 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 [^art_325-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### F. Fine dell’am- ministrazione
+###### F. Fine dell’amministrazione
 
 ###### I. Restituzione
 
@@ -4115,12 +4276,15 @@ Il minorenne sotto tutela ha lo stesso stato giuridico del minorenne sotto autor
 
 <sup>1</sup> L’azione di assistenza è proposta contro gli obbligati, secondo l’ordine dei loro diritti ereditari, ed ha per oggetto le prestazioni necessarie al mantenimento dell’istante, compatibilmente con le condizioni dell’obbligato.
 
-<sup>2</sup> Se, per circostanze speciali, appaia iniquo esigere le prestazioni dall’obbligato, il giudice può limitare o togliere l’obbligo assistenziale.[^art_329-1]
+<sup>1bis</sup> L’azione di assistenza non può essere proposta se la situazione di bisogno è dovuta a una limitazione dell’attività lucrativa al fine di prendersi cura dei propri figli.[^art_329-1]
 
-<sup>3</sup> Le disposizioni sull’azione di mantenimento del figlio e sulla trasmissione del suo diritto all’ente pubblico si applicano per analogia.[^art_329-2]
+<sup>2</sup> Se, per circostanze speciali, appaia iniquo esigere le prestazioni dall’obbligato, il giudice può limitare o togliere l’obbligo assistenziale.[^art_329-2]
 
-[^art_329-1]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+<sup>3</sup> Le disposizioni sull’azione di mantenimento del figlio e sulla trasmissione del suo diritto all’ente pubblico si applicano per analogia.[^art_329-3]
+
+[^art_329-1]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 [^art_329-2]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+[^art_329-3]: Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
 ###### C. Assistenza di trovatelli
 
@@ -5108,7 +5272,7 @@ Salvo che l’autorità di protezione degli adulti disponga altrimenti, il curat
 
 Chi è ricoverato in un istituto può designare una persona di fiducia che l’assista durante il soggiorno e fino al termine di tutte le procedure connesse.
 
-###### E. Provvedi-menti medici in caso di turba psichica
+###### E. Provvedimenti medici in caso di turba psichica
 
 ###### I. Piano terapeutico
 
@@ -5242,7 +5406,7 @@ Alle misure restrittive della libertà di movimento in seno all’istituto si ap
 
 <sup>4</sup> Se lo scambio di opinioni non consente di addivenire a un’intesa, l’autorità preventivamente adita sottopone la questione della propria competenza all’autorità giudiziaria di reclamo.
 
-###### C. Provvedi- menti cautelari
+###### C. Provvedimenti cautelari
 
 ###### Art. 445
 
@@ -5373,7 +5537,7 @@ Il reclamo ha effetto sospensivo, salvo che l’autorità di protezione degli ad
 
 <sup>1</sup> Il reclamo contro una decisione in materia di ricovero a scopo di assistenza non deve essere motivato.
 
-<sup>2</sup> Il reclamo non ha effetto sospensivo, salvo che l’autorità di protezione degli adulti o l’autorità giudiziaria di reclamo disponga altrimenti.
+<sup>2</sup> Il reclamo non ha effetto sospensivo, salvo che l’autorità di protezione degli adulti o l’autorità giudiziaria di reclamo disponga altri-menti.
 
 <sup>3</sup> In caso di turbe psichiche la decisione è presa sulla base della perizia di uno specialista.
 
@@ -5449,7 +5613,7 @@ Per il resto si applicano per analogia le disposizioni del diritto processuale c
 
 <sup>3</sup> Se la lesione risulta dall’emanazione o dall’esecuzione di una misura permanente, la prescrizione del diritto nei confronti del Cantone non comincia prima che la misura stessa decada o sia continuata da un altro Cantone.
 
-###### C. Responsa- bilità secondo le norme sul mandato
+###### C. Responsabilità secondo le norme sul mandato
 
 ###### Art. 456
 
@@ -5750,7 +5914,7 @@ Mediante disposizione a causa di morte, l’erede può essere privato della legi
 
 ###### Art. 487
 
-Il disponente può designare una o più persone, a cui debbano essere devoluti l’eredità od il legato nel caso di premorienza o rinuncia <br>dell’erede o del legatario.
+Il disponente può designare una o più persone, a cui debbano essere devoluti l’eredità od il legato nel caso di premorienza o rinuncia dell’erede o del legatario.
 
 ###### F. Sostituzione fedecommissaria
 
@@ -9579,7 +9743,7 @@ Qualora un diritto di pegno sia stato costituito in grado posteriore senza che n
 
 <sup>1</sup> Se ha sostenuto spese necessarie per la conservazione del fondo costituito in pegno, segnatamente pagando i premi di assicurazione dovuti dal proprietario, il creditore pignoratizio ha per esse un diritto di pegno sul fondo. Tale diritto nasce senza iscrizione nel registro fondiario e prevale su ogni altro onere iscritto.
 
-<sup>2</sup> Se supera l’importo di 1000 franchi e non è stato iscritto entro quattro mesi dal compimento dell’atto in questione, il diritto di pegno non è opponibile ai terzi che si riferiscono in buona fede al registro fondiario.
+<sup>2</sup> Se supera l’importo di 1 000 franchi e non è stato iscritto entro quattro mesi dal compimento dell’atto in questione, il diritto di pegno non è opponibile ai terzi che si riferiscono in buona fede al registro fondiario.
 
 [^art_819-1]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 
@@ -9735,7 +9899,7 @@ La cessione del credito ipotecario non richiede per la sua validità l’iscrizi
 
 <sup>1</sup> Se il diritto cantonale accorda al creditore il diritto alla costituzione di un pegno immobiliare per crediti direttamente connessi con il fondo gravato, tale pegno nasce con l’iscrizione nel registro fondiario.
 
-<sup>2</sup> Scaduti i termini di cui al presente capoverso, le ipoteche legali di importo superiore a 1000 franchi che nascono senza iscrizione in virtù del diritto cantonale non sono opponibili ai terzi che si riferiscono in buona fede al registro fondiario se non vi sono state iscritte entro quattro mesi dall’esigibilità del credito su cui si fondano, ma in ogni caso entro due anni dalla nascita dello stesso.
+<sup>2</sup> Scaduti i termini di cui al presente capoverso, le ipoteche legali di importo superiore a 1 000 franchi che nascono senza iscrizione in virtù del diritto cantonale non sono opponibili ai terzi che si riferiscono in buona fede al registro fondiario se non vi sono state iscritte entro quattro mesi dall’esigibilità del credito su cui si fondano, ma in ogni caso entro due anni dalla nascita dello stesso.
 
 <sup>3</sup> Sono fatte salve le normative cantonali più restrittive.
 
@@ -10666,7 +10830,7 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 
 <sup>2</sup> I Cantoni possono prescrivere delle norme speciali per l’iscrizione di quei diritti immobiliari che rimangono soggetti al diritto cantonale; esse richiedono per la loro validità l’approvazione della Confederazione.
 
-###### b. Tenuta informatizzata <br>del registro <br>fondiario
+###### b. Tenuta informatizzata del registro fondiario
 
 ###### Art. 949*a*[^art_949a-1]
 
@@ -10686,7 +10850,7 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 
 [^art_949a-1]: Introdotto giusta il n. I della LF del 4 ott. 1991 (RU 1993 1404; FF 1988 III 821). Nuovo testo giusta il n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
 
-###### 5. Misurazione <br>ufficiale
+###### 5. Misurazione ufficiale
 
 ###### Art. 950[^art_950-1]
 
@@ -10775,7 +10939,7 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 
 [^art_956a-1]: Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 
-###### 2. Procedura <br>di ricorso
+###### 2. Procedura di ricorso
 
 ###### Art. 956*b*[^art_956b-1]
 
@@ -10791,7 +10955,7 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 
 ##### B. Iscrizione
 
-###### I. Diritti da <br>iscriversi
+###### I. Diritti da iscriversi
 
 ###### 1. Proprietà e diritti reali
 
@@ -10805,7 +10969,7 @@ Nel registro fondiario sono iscritti i seguenti diritti fondiari:
 
 ###### 2. Annotazioni
 
-###### a. Diritti <br>personali
+###### a. Diritti personali
 
 ###### Art. 959
 
@@ -10871,7 +11035,7 @@ Un’annotazione non impedisce l’iscrizione di un diritto di grado posteriore.
 
 Nel registro fondiario può essere menzionata l’identità:
 
-- 1. del rappresentante legale, su sua richiesta o su quella <br>dell’autorità competente;
+- 1. del rappresentante legale, su sua richiesta o su quella dell’autorità competente;
 - 2. dell’amministratore dell’eredità, del rappresentante degli eredi, del liquidatore ufficiale e dell’esecutore testamentario, su loro richiesta o su quella di un erede o dell’autorità competente;
 - 3. del rappresentante di un proprietario, di un creditore pignoratizio o del titolare di una servitù irreperibili, su sua richiesta o su quella del giudice;
 - 4. del rappresentante di una persona giuridica o di un altro soggetto giuridico privi degli organi prescritti, su sua richiesta o su quella del giudice;
@@ -10883,7 +11047,7 @@ Nel registro fondiario può essere menzionata l’identità:
 
 ###### 1. Indicazioni
 
-###### a. Per le <br>iscrizioni
+###### a. Per le iscrizioni
 
 ###### Art. 963
 
@@ -10893,7 +11057,7 @@ Nel registro fondiario può essere menzionata l’identità:
 
 <sup>3</sup> I funzionari ai quali è commessa dal diritto cantonale la celebrazione degli atti pubblici, possono essere incaricati dai Cantoni di notificare per l’iscrizione nel registro fondiario i rapporti giuridici risultanti dai loro atti.
 
-###### b. Per le <br>cancellazioni
+###### b. Per le cancellazioni
 
 ###### Art. 964
 
@@ -10921,7 +11085,7 @@ Nel registro fondiario può essere menzionata l’identità:
 
 <sup>2</sup> Se però il titolo giuridico è stabilito e si tratta solo di completare la prova del diritto di disporre, si può far luogo ad un’iscrizione provvisoria col consenso del proprietario o per ordine del giudice.
 
-###### IV. Modo <br>dell’iscrizione
+###### IV. Modo dell’iscrizione
 
 ###### 1. In genere
 
@@ -10951,7 +11115,7 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 ##### C. Pubblicità del registro
 
-###### I. Comunicazione di <br>informazioni e consultazione
+###### I. Comunicazione di informazioni e consultazione
 
 ###### Art. 970[^art_970-1]
 
@@ -10989,7 +11153,7 @@ L’iscrizione e la cancellazione delle servitù prediali devono aver luogo sui 
 
 <sup>2</sup> L’estensione del diritto può essere dimostrata coi documenti od in altro modo entro i limiti dell’iscrizione.
 
-###### II. Effetti <br>dell’iscrizione
+###### II. Effetti dell’iscrizione
 
 ###### 1. In genere
 
@@ -11262,6 +11426,31 @@ Nei processi di divorzio pendenti al momento dell’entrata in vigore della modi
 [^art_7c-1]: Nuovo testo giusta il n. I della LF del 19 dic. 2003 (Termine di separazione nel diritto del divorzio), in vigore dal 1° giu. 2004 (RU 2004 2161; FF 2003 7101 5066).
 [^art_7c-2]: RU 2004 2161
 
+###### 4. Previdenza professionale
+
+###### Art. 7*d*[^art_7d-1]
+
+<sup>1</sup> La previdenza professionale in caso di divorzio è retta dalla legge nuova dopo l’entrata in vigore della modifica del presente Codice del 19 giugno 2015.
+
+<sup>2</sup> Ai processi di divorzio pendenti dinanzi a un’autorità cantonale al momento dell’entrata in vigore della modifica del presente Codice del 19 giugno 2015 si applica la legge nuova.
+
+<sup>3</sup> Il Tribunale federale applica la legge anteriore allorché la decisione impugnata è stata pronunciata prima dell’entrata in vigore della modifica del presente Codice del 19 giugno 2015; lo stesso vale anche in caso di rinvio all’autorità cantonale.
+
+[^art_7d-1]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+
+###### 5. Conversione di rendite in corso
+
+###### Art. 7*e*[^art_7e-1]
+
+<sup>1</sup> Se, in un divorzio pronunciato dopo che sia sopraggiunto un caso di previdenza, il giudice ha assegnato al coniuge creditore, secondo la legge anteriore, un’indennità sotto forma di rendita che si estingue soltanto con la morte del coniuge debitore o del coniuge creditore, quest’ultimo può chiedere al giudice, entro un anno dall’entrata in vigore della modifica del presente Codice del 19 giugno 2015, di assegnargli invece una rendita vitalizia secondo l’articolo 124*a*, sempre che il coniuge debitore percepisca una rendita d’invalidità e abbia già raggiunto l’età di pensionamento stabilita dal regolamento oppure percepisca una rendita di vecchiaia.
+
+<sup>2</sup> Per quanto concerne le decisioni straniere, la competenza è regolata secondo l’articolo 64 della legge federale del 18 dicembre 1987[^art_7e-2] sul diritto internazionale privato.
+
+<sup>3</sup> La rendita secondo la legge anteriore vale come parte di rendita assegnata.
+
+[^art_7e-1]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^art_7e-2]: RS 291
+
 ##### Iter. Effetti del matrimonio in generale
 
 ###### 1. Principio
@@ -11497,7 +11686,7 @@ Le norme sulla protezione dei creditori in caso di modificazione del regime dei 
 
 ###### 4. Collocamento in vista d’adozione
 
-###### Art. 12*cbis*[^art_12cbis-1]
+###### Art. 12*c*bis[^art_12cbis-1]
 
 <sup>1</sup> Le autorizzazioni rilasciate dall’autorità cantonale di vigilanza restano valide sino alla loro scadenza.
 
@@ -11543,13 +11732,24 @@ Chi raggiunge la maggiore età in virtù dell’entrata in vigore della legge fe
 
 [^art_13b-1]: Introdotto dal n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921).
 
-##### IVter. Alimenti
+##### IVter. Contributi di mantenimento
+
+###### 1. Titoli di mantenimento esistenti
 
 ###### Art. 13*c*[^art_13c-1]
 
-Gli alimenti stabiliti prima dell’entrata in vigore della legge federale del 7 ottobre 1994 fino al raggiungimento della maggiore età vanno versati fino al compimento dei 20 anni.
+I contributi di mantenimento del figlio fissati prima dell’entrata in vigore della modifica del 20 marzo 2015 in un contratto di mantenimento approvato o in una decisione sono ridefiniti ad istanza del figlio. Se sono stati fissati unitamente ai contributi di mantenimento per il genitore, possono essere modificati soltanto se le circostanze sono notevolmente mutate.
 
-[^art_13c-1]: Introdotto dal n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921).
+Art. 13cbis[^art_13c-2]
+
+[^art_13c-1]: Introdotto dal n. I 1 della LF del 7 ott. 1994 (RU 1995 1126; FF 1993 I 921). Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^art_13c-2]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+
+###### 2. Procedimenti pendenti
+
+1 Ai procedimenti pendenti al momento dell’entrata in vigore della modifica del 20 marzo 2015 si applica il nuovo diritto.
+
+2 Il Tribunale federale applica il diritto anteriore se la decisione impugnata è stata pronunciata prima dell’entrata in vigore della modifica del 20 marzo 2015; lo stesso vale anche in caso di rinvio all’autorità cantonale.
 
 ##### IVquater. Cognome del figlio
 
@@ -11916,13 +12116,13 @@ Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codi
 
 ###### 4. Diritti reali soppressi
 
-###### Art. 45[^art_45-2]
+###### Art. 45[^art_45-3]
 
 <sup>1</sup> I diritti reali che non potrebbero più essere costituiti secondo le disposizioni sul registro fondiario, come le piante nel fondo altrui, i diritti di anticresi e simili non vi possono essere iscritti, ma vi devono essere menzionati in modo opportuno.
 
 <sup>2</sup> Estinguendosi per qualsiasi causa, questi diritti eccezionali non possono più essere ristabiliti.
 
-[^art_45-2]: Nuovo testo giusta il n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
+[^art_45-3]: Nuovo testo giusta il n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009; FF 1962 1809).
 
 ###### 5. Introduzione del registro differita
 
@@ -12030,12 +12230,13 @@ Con l’entrata in vigore di questo codice rimangono abrogate le disposizioni di
 
 <sup>2</sup> Possono inoltre autorizzare i pubblici ufficiali rogatori a certificare elettronicamente la conformità agli originali cartacei di copie da loro realizzate in forma elettronica nonché l’autenticità di firme.
 
-<sup>3</sup> Il pubblico ufficiale rogatore deve utilizzare una firma elettronica qualificata fondata su un certificato qualificato di un prestatore di servizi di certificazione riconosciuto ai sensi della legge del 19 dicembre 2003[^art_55a-2] sulla firma elettronica.
+<sup>3</sup> Il pubblico ufficiale rogatore deve utilizzare una firma elettronica qualificata fondata su un certificato qualificato di un prestatore di servizi di certificazione riconosciuto ai sensi della legge del 18 marzo 2016[^art_55a-2] sulla firma elettronica.[^art_55a-3]
 
 <sup>4</sup> Il Consiglio federale emana disposizioni di esecuzione atte a garantire l’interoperabilità dei sistemi informatici nonché l’integrità, l’autenticità e la sicurezza dei dati.
 
 [^art_55a-1]: Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 [^art_55a-2]: RS 943.03
+[^art_55a-3]: Nuovo testo giusta il n. II 3 dell’all. alla L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
 
 #### E. Concessioni idrauliche
 
@@ -12063,7 +12264,7 @@ La legge federale dell’11 aprile 1889[^art_58-2] sulla esecuzione e sul fallim
 
 [^art_58-1]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
 [^art_58-2]: RS 281.1
-[^art_58-3]: Testo inserito nella L menzionata. Per il testo degli art. 132bis, 141 cpv. 3 e 258 cpv. 4 vedi RU 24 233 tit. fin. art. 60.
+[^art_58-3]: Le mod. possono essere consultate alla RU 24 233. Per il testo degli art. 132bis, 141 cpv. 3 e 258 cpv. 4 vedi RU 24 233 tit. fin. art. 60.
 
 #### K. Applicazione del diritto svizzero e straniero
 
@@ -12073,13 +12274,14 @@ La legge federale dell’11 aprile 1889[^art_58-2] sulla esecuzione e sul fallim
 
 <sup>2</sup> …[^art_59-3]
 
-<sup>3</sup> La stessa legge è completata come segue: <br>art. 7*a* a 7*i*
+<sup>3</sup> La stessa legge è completata come segue:
 
-…
+…[^art_59-4]
 
 [^art_59-1]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
 [^art_59-2]: [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1. RU 1988 1776 all. n. I lett. a]. Vedi ora la LF del 18 dic. 1987 sul diritto internazionale privato (RS 291).
 [^art_59-3]: Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
+[^art_59-4]: Le mod. possono essere consultate alla RU 24 233
 
 #### L. Abrogazione di leggi federali
 
@@ -12861,4 +13063,4 @@ Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui la
 
 <sup>3</sup> La pubblicazione delle convenzioni matrimoniali indica soltanto il regime dei beni adottato dai coniugi.
 
-Indice
+## Indice
