@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160701/fr"
-version_date: "2016-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20170101/fr"
+version_date: "2017-01-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er juillet 2016)
+du 30 mars 1911 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -173,12 +173,12 @@ Lorsque la loi exige qu’un contrat soit fait en la forme écrite, cette règle
 
 <sup>2</sup> Celle qui procède de quelque moyen mécanique n’est tenu pour suffisante que dans les affaires où elle est admise par l’usage, notamment lorsqu’il s’agit de signer des papiers-valeurs émis en nombre considérable.
 
-<sup>2bis</sup> La signature électronique qualifiée, basée sur un certificat qualifié émanant d’un fournisseur de services de certification reconnu au sens de la loi du 19 décembre 2003 sur la signature électronique[^art_14-1] est assimilée à la signature manuscrite. Les dispositions légales ou conventionnelles contraires sont réservées.[^art_14-2]
+<sup>2bis</sup> La signature électronique qualifiée avec horodatage électronique qualifié au sens de la loi du 18 mars 2016 sur la signature électronique[^art_14-1] est assimilée à la signature manuscrite. Les dispositions légales ou conventionnelles contraires sont réservées.[^art_14-2]
 
 <sup>3</sup> La signature des aveugles ne les oblige que si elle a été dûment légalisée, ou s’il est établi qu’ils ont connu le texte de l’acte au moment de signer.
 
 [^art_14-1]: RS 943.03
-[^art_14-2]: Introduit par le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^art_14-2]: Introduit par le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique (RO 2004 5085; FF 2001 5423). Nouvelle teneur selon le ch. II 4 de l’annexe à la LF du 18 mars 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4651; FF 2014 957).
 
 ###### d. Marques pouvant remplacer la signature
 
@@ -700,17 +700,17 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 <sup>2</sup> Sont réservés les règlements de police concernant la protection des personnes et des propriétés.
 
-##### F. Responsabilité en matière de clé de signature
+##### F. Responsabilité en matière de clé cryptographique
 
 ###### Art. 59*a*[^art_59a-1]
 
-<sup>1</sup> Le titulaire d’une clé de signature répond envers les tiers des dommages que ces derniers ont subis parce qu’ils se sont fiés à un certificat qualifié valable délivré par un fournisseur de services de certification reconnu au sens de la loi du 19 décembre 2003 sur la signature électronique[^art_59a-2].
+<sup>1</sup> Le titulaire d’une clé cryptographique utilisée pour créer une signature ou un cachet électronique répond envers les tiers des dommages que ces derniers ont subis parce qu’ils se sont fiés à un certificat réglementé valable délivré par un fournisseur de services de certification reconnu au sens de la loi du 18 mars 2016 sur la signature électronique[^art_59a-2].
 
-<sup>2</sup> Le titulaire de la clé de signature est libéré de sa responsabilité s’il peut établir de manière crédible qu’il a pris les mesures de sécurité raisonnablement imposées par les circonstances pour éviter une utilisation abusive de la clé de signature.
+<sup>2</sup> Le titulaire de la clé est libéré de sa responsabilité s’il peut établir de manière crédible qu’il a pris les mesures de sécurité raisonnablement imposées par les circonstances pour éviter qu’elle ne soit utilisée de façon abusive.
 
 <sup>3</sup> Le Conseil fédéral arrête les mesures de sécurité à prendre au sens de l’al. 2.
 
-[^art_59a-1]: Introduit par le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^art_59a-1]: Introduit par le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique (RO 2004 5085; FF 2001 5423). Nouvelle teneur selon le ch. II 4 de l’annexe à la LF du 18 mars 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4651; FF 2014 957).
 [^art_59a-2]: RS 943.03
 
 ##### G. Prescription
@@ -1415,7 +1415,7 @@ La prescription de la créance principale entraîne celle des intérêts et autr
 
 <sup>1</sup> La prescription ne court point et, si elle avait commencé à courir, elle est suspendue:
 
-- 1. [^art_134-1] à l’égard des créances des enfants contre leurs père et mère, tant que dure l’autorité parentale;
+- 1. [^art_134-1] à l’égard des créances des enfants contre leurs père et mère, jusqu’à la majorité des enfants;
 - 2. [^art_134-2] à l’égard des créances de la personne incapable de discernement contre le mandataire pour cause d’inaptitude pendant la durée de validité du mandat;
 - 3. à l’égard des créances des époux l’un contre l’autre, pendant le mariage;
 - 3bis. [^art_134-3] à l’égard des créances des partenaires enregistrés l’un contre l’autre, pendant le partenariat;
@@ -1427,7 +1427,7 @@ La prescription de la créance principale entraîne celle des intérêts et autr
 
 <sup>3</sup> Sont réservées les dispositions spéciales de la loi sur la poursuite et la faillite.
 
-[^art_134-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_134-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 [^art_134-2]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 [^art_134-3]: Introduit par le ch. 11 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^art_134-4]: Nouvelle teneur selon le ch. II art. 1 ch. 5 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
@@ -3992,7 +3992,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 <sup>3</sup> Si une participation aux bénéfices de l’entreprise est convenue, une copie du compte de résultat est en outre remise au travailleur qui le demande.[^art_322a-1]
 
-[^art_322a-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_322a-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### 3. Provision
 
@@ -4272,7 +4272,7 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 
 ###### Art. 329*e*[^art_329e-1]
 
-<sup>1</sup> Chaque année de service, l’employeur accorde au travailleur jusqu’à l’âge de 30 ans révolus un congé-jeunesse représentant au plus et en tout une semaine de travail, lorsque ce dernier se livre bénévolement à des activités de jeunesse extra-scolaires pour le compte d’une organisation du domaine culturel ou social, en y exerçant des fonctions de direction, d’encadrement ou de conseil, ou qu’il suit la formation et les cours de perfectionnement nécessaires à l’exercice de ces activités.
+<sup>1</sup> Chaque année de service, l’employeur accorde au travailleur jusqu’à l’âge de 30 ans révolus un congé-jeunesse représentant au plus et en tout une semaine de travail, lorsque ce dernier se livre bénévolement à des activités de jeunesse extra-scolaires pour le compte d’une organisation du domaine culturel ou social, en y exerçant des fonctions de direction, d’encadrement ou de conseil, ou qu’il suit la formation et la formation continue nécessaires à l’exercice de ces activités.[^art_329e-2]
 
 <sup>2</sup> Le travailleur n’a pas droit a un salaire pendant le congé-jeunesse. Un accord, un contrat-type de travail ou une convention collective peuvent déroger à cette règle, au profit du travailleur.
 
@@ -4281,6 +4281,7 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 <sup>4</sup> A la demande de l’employeur, le travailleur apportera la preuve des tâches et des fonctions qui lui ont été attribuées dans le cadre des activités de jeunesse extra-scolaires.
 
 [^art_329e-1]: Introduit par l’art. 13 de la LF du 6 oct. 1989 sur les activités de jeunesse, en vigueur depuis le 1er janv. 1991 (RO 1990 2007; FF 1988 I 777).
+[^art_329e-2]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 
 ###### 4. Congé de maternité
 
@@ -4390,9 +4391,9 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 <sup>4</sup> Les travailleurs âgés de plus de 50 ans peuvent mettre en gage au maximum la prestation de libre passage à laquelle ils avaient droit à l’âge de 50 ans ou la moitié de la prestation de libre passage déterminante au moment de la mise en gage.
 
-<sup>5</sup> Lorsque le travailleur est marié, la mise en gage n’est autorisée que si le conjoint donne son consentement écrit. S’il n’est pas possible de recueillir ce consentement ou s’il est refusé, le travailleur peut en appeler au tribunal. Cette disposition s’applique aux partenaires enregistrés.[^art_331d-2]
+<sup>5</sup> Lorsque le travailleur est marié, la mise en gage n’est autorisée que si le conjoint donne son consentement écrit. S’il n’est pas possible de recueillir ce consentement ou s’il est refusé, le travailleur peut en appeler au tribunal civil.[^art_331d-2] Cette disposition s’applique aux partenaires enregistrés.[^art_331d-3]
 
-<sup>6</sup> Si le gage est réalisé avant la survenance d’un cas de prévoyance ou avant le paiement en espèces, les art. 30*d* à 30*f* et 83*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^art_331d-3] sont applicables.
+<sup>6</sup> Si le gage est réalisé avant la survenance d’un cas de prévoyance ou avant le paiement en espèces, les art. 30*d*, 30*e*, 30*g* et 83*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^art_331d-4] sont applicables.[^art_331d-5]
 
 <sup>7</sup> Le Conseil fédéral détermine:
 
@@ -4400,8 +4401,10 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 - b. les conditions à remplir pour la mise en gage des parts d’une coopérative de construction et d’habitation ou des formes similaires de participation.
 
 [^art_331d-1]: Introduit par le ch. II de la LF du 17 déc. 1993 sur l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle, en vigueur depuis le 1er janv. 1995 (RO 1994 2372; FF 1992 VI 229).
-[^art_331d-2]: Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^art_331d-3]: RS 831.40
+[^art_331d-2]: Nouvelle teneur de la phrase selon le ch. 1 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_331d-3]: Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_331d-4]: RS 831.40
+[^art_331d-5]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 
 ###### 2. Versement anticipé
 
@@ -4415,21 +4418,22 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 <sup>4</sup> Le versement entraîne simultanément une réduction des prestations de prévoyance calculée d’après les règlements de prévoyance et les bases techniques des institutions de prévoyance respectives. Afin d’éviter que la couverture de prévoyance ne soit restreinte par la diminution des prestations en cas de décès ou d’invalidité, l’institution de prévoyance offre elle-même une assurance complémentaire ou fait office d’intermédiaire pour la conclusion d’une telle assurance.
 
-<sup>5</sup> Lorsque le travailleur est marié, le versement est autorisé uniquement si le conjoint donne son consentement écrit. S’il n’est pas possible de recueillir ce consentement ou s’il est refusé, le travailleur peut en appeler au tribunal. Cette disposition s’applique aux partenaires enregistrés.[^art_331e-2]
+<sup>5</sup> Lorsque le travailleur est marié, le versement et la constitution ultérieure d’un droit de gage immobilier ne sont autorisés que si le conjoint donne son consentement écrit. S’il n’est pas possible de recueillir ce consentement ou s’il est refusé, le travailleur peut en appeler au tribunal civil. Cette disposition s’applique par analogie aux partenaires enregistrés.[^art_331e-2]
 
-<sup>6</sup> Lorsque les époux divorcent avant la survenance d’un cas de prévoyance, le versement anticipé est considéré comme une prestation de libre passage; il est partagé conformément aux art. 122 et 123 du code civil[^art_331e-3], à l’art. 280 CPC[^art_331e-4] et à l’art. 22 de la loi du 17 décembre 1993 sur le libre passage[^art_331e-5]. Cette disposition est applicable en cas de dissolution judiciaire du partenariat enregistré.[^art_331e-6]
+<sup>6</sup> Lorsque les époux divorcent avant la survenance d’un cas de prévoyance, le versement anticipé est considéré comme une prestation de libre passage; il est partagé conformément aux art. 123 du code civil[^art_331e-3], 280 et 281 CPC[^art_331e-4] et 22 à 22*b* de la loi du 17 décembre 1993 sur le libre passage[^art_331e-5]. Cette disposition s’applique par analogie en cas de dissolution judiciaire du partenariat enregistré.[^art_331e-6]
 
 <sup>7</sup> Si le versement anticipé ou la mise en gage remettent en question les liquidités de l’institution de prévoyance, celle-ci peut différer l’exécution des demandes y relatives. L’institution de prévoyance fixe dans son règlement un ordre de priorités pour l’ajournement de ces versements anticipés ou de ces mises en gage. Le Conseil fédéral règle les modalités.
 
-<sup>8</sup> Sont en outre applicables les art. 30*d* à 30*f* et 83*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^art_331e-7].
+<sup>8</sup> Sont en outre applicables les art. 30*d*, 30*e*, 30*g* et 83*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^art_331e-7].[^art_331e-8]
 
 [^art_331e-1]: Introduit par le ch. II de la LF du 17 déc. 1993 sur l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle, en vigueur depuis le 1er janv. 1995 (RO 1994 2372; FF 1992 VI 229).
-[^art_331e-2]: Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_331e-2]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 [^art_331e-3]: RS 210
 [^art_331e-4]: RS 272
 [^art_331e-5]: RS 831.42
-[^art_331e-6]: Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^art_331e-7]: RS 831.40. Actuellement «art. 30*d,* 30*e,* 30*g* et 83*a*».
+[^art_331e-6]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_331e-7]: RS 831.40
+[^art_331e-8]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 
 ###### 3. Limitations en cas de découvert de l’institution de prévoyance
 
@@ -4441,7 +4445,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 [^art_331f-1]: Introduit par le ch. 2 de l’annexe à la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
 
-###### E. Droit sur des inventions et des designs
+##### E. Droit sur des inventions et des designs
 
 ###### Art. 332[^art_332-1]
 
@@ -4459,7 +4463,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 [^art_332a-1]: Abrogé par le ch. II 1 de l’annexe à la LF du 5 oct. 2001 sur les designs, avec effet au 1er juil. 2002 (RO 2002 1456; FF 2000 2587).
 
-###### F. Transfert des rapports de travail
+##### F. Transfert des rapports de travail
 
 ###### 1. Effets
 
@@ -7834,7 +7838,7 @@ Ne peuvent être inscrites sur le registre du commerce, en matière de droit de 
 
 <sup>3</sup> Lors du calcul des bénéfices et des pertes, les honoraires convenus pour le travail d’un associé sont assimilés à une dette de la société.
 
-[^art_558-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_558-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ##### C. Droit aux bénéfices, intérêts et honoraires
 
@@ -7846,8 +7850,8 @@ Ne peuvent être inscrites sur le registre du commerce, en matière de droit de 
 
 <sup>3</sup> Les bénéfices, intérêts et honoraires que l’associé n’a pas perçus sont ajoutés à sa part de l’actif social après l’approbation du rapport de gestion, si aucun des autres associés ne s’y oppose.[^art_559-2]
 
-[^art_559-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^art_559-2]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_559-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_559-2]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ##### D. Pertes
 
@@ -8204,7 +8208,7 @@ La société est gérée par l’associé ou les associés indéfiniment respons
 
 <sup>3</sup> Il a le droit de réclamer une copie du compte de résultat et du bilan et d’en contrôler l’exactitude en consultant les livres et les pièces comptables, ou de remettre ce contrôle aux soins d’un expert indépendant; en cas de contestation, l’expert est désigné par le juge.[^art_600-1]
 
-[^art_600-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_600-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ##### D. Participation aux bénéfices et aux pertes
 
@@ -8290,7 +8294,7 @@ Lorsque la société a fait des affaires avant d’être inscrite sur le registr
 
 <sup>2</sup> Le commanditaire qui a perçu indûment des intérêts ou bénéfices est tenu à restitution. L’art. 64 est applicable.[^art_611-1]
 
-[^art_611-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_611-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### VIII. Entrée dans une société
 
@@ -8471,7 +8475,7 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 - 14. [^art_627-3] la possibilité de convertir en une autre forme les actions émises sous une certaine forme ainsi que la répartition des frais qui résultent de cette conversion dans la mesure où ces règles dérogent à la loi du 3 octobre 2008 sur les titres intermédiés[^art_627-4].
 
 [^art_627-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_627-2]: Abrogé par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, avec effet au 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_627-2]: Abrogé par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, avec effet au 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 [^art_627-3]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 [^art_627-4]: RS 957.1
 
@@ -9179,19 +9183,19 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 ###### Art. 662[^art_662-1]
 
-[^art_662-1]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_662-1]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### Art. 662*a*[^art_662a-1]
 
-[^art_662a-1]: Introduit par le ch. I de la LF du 4 oct. 1991(RO 1992 733; FF 1983 II 757). Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_662a-1]: Introduit par le ch. I de la LF du 4 oct. 1991(RO 1992 733; FF 1983 II 757). Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### Art. 663[^art_663-1]
 
-[^art_663-1]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_663-1]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### Art. 663*a* et 663*b*[^art_663a-1]
 
-[^art_663a-1]: Introduits par le ch. I de la LF du 4 oct. 1991(RO 1992 733; FF 1983 II 757). Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_663a-1]: Introduits par le ch. I de la LF du 4 oct. 1991(RO 1992 733; FF 1983 II 757). Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ##### B. Rapport de gestion
 
@@ -9253,19 +9257,19 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 ###### Art. 663*d* à 663*h*[^art_663d-1]
 
-[^art_663d-1]: Introduits par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_663d-1]: Introduits par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### Art. 664 et 665[^art_664-1]
 
-[^art_664-1]: Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_664-1]: Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### Art. 665*a*[^art_665a-1]
 
-[^art_665a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_665a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### Art. 666 et 667[^art_666-1]
 
-[^art_666-1]: Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_666-1]: Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### Art. 668[^art_668-1]
 
@@ -9273,7 +9277,7 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 ###### Art. 669[^art_669-1]
 
-[^art_669-1]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_669-1]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### II. Evaluation. Réévaluation
 
@@ -9596,8 +9600,8 @@ Si la société ne refuse pas la reconnaissance de l’acquéreur dans les 20 jo
 <sup>5</sup> Les pièces justificatives de l’inscription doivent être conservées pendant dix ans après la radiation du propriétaire ou de l’usufruitier du registre des actions.[^art_686-3]
 
 [^art_686-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_686-2]: Phrase introduite par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
-[^art_686-3]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_686-2]: Phrase introduite par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_686-3]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### b. Radiation
 
@@ -9871,7 +9875,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 ###### Art. 697*h*[^art_697h-1]
 
-[^art_697h-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_697h-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ##### K. Obligation d’annoncer de l’actionnaire
 
@@ -9891,7 +9895,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 <sup>4</sup> L’acquisition d’actions au porteur émises sous forme de titres intermédiés au sens de la loi du 3 octobre 2008 sur les titres intermédiés[^art_697i-2] n’est pas soumise à l’obligation d’annoncer. La société désigne le dépositaire auprès duquel les actions au porteur sont déposées ou inscrites au registre principal; ce dépositaire doit être en Suisse.
 
-[^art_697i-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_697i-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 [^art_697i-2]: RS 957.1
 
 ###### II. Annonce de l’ayant droit économique des actions
@@ -9904,7 +9908,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 <sup>3</sup> L’acquisition d’actions émises sous forme de titres intermédiés au sens de la loi du 3 octobre 2008 sur les titres intermédiés[^art_697j-2] n’est pas soumise à l’obligation d’annoncer. La société désigne le dépositaire auprès duquel les actions sont déposées ou inscrites au registre principal; ce dépositaire doit être en Suisse.
 
-[^art_697j-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_697j-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 [^art_697j-2]: RS 957.1
 
 ###### III. Annonce auprès d’un intermédiaire financier et obligation de renseigner incombant à ce dernier
@@ -9917,7 +9921,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 <sup>3</sup> L’intermédiaire financier doit renseigner en tout temps la société sur les actions au porteur pour lesquelles les annonces prescrites ont été effectuées et la détention a été établie.
 
-[^art_697k-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_697k-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 [^art_697k-2]: RS 955.0
 
 ###### IV. Liste
@@ -9934,7 +9938,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 <sup>5</sup> La liste doit être tenue de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.
 
-[^art_697l-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_697l-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### V. Non-respect des obligations d’annoncer
 
@@ -9948,7 +9952,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 <sup>4</sup> Le conseil d’administration s’assure qu’aucun actionnaire n’exerce ses droits en violation de ses obligations d’annoncer.
 
-[^art_697m-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_697m-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 
 #### Chapitre III: Organisation de la société
 
@@ -9970,7 +9974,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 - 6. de prendre toutes les décisions qui lui sont réservées par la loi ou les statuts.[^art_698-3]
 
 [^art_698-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^art_698-2]: Nouvelle teneur selon le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_698-2]: Nouvelle teneur selon le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 [^art_698-3]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
 ###### II. Convocation et inscription à l’ordre du jour
@@ -10076,7 +10080,7 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 
 L’assemblée générale peut décider, à la majorité des voix exprimées, de convertir des actions au porteur en actions nominatives. Les statuts ne doivent pas durcir les conditions de la conversion.
 
-[^art_704a-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_704a-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### VI. Droit de révoquer le conseil d’administration et l’organe de révision
 
@@ -10306,7 +10310,7 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 <sup>4</sup> La société doit pouvoir être représentée par une personne domiciliée en Suisse. Cette personne doit être un membre du conseil d’administration ou un directeur. Elle doit avoir accès au registre des actions et à la liste visée à l’art. 697*l* à moins que cette liste ne soit tenue par un intermédiaire financier.[^art_718-2]
 
 [^art_718-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_718-2]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce) (RO 2007 4791; FF 2002 2949, 2004 3745). Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_718-2]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce) (RO 2007 4791; FF 2002 2949, 2004 3745). Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### 2. Etendue et limitation
 
@@ -10835,7 +10839,7 @@ Après la fin de la liquidation, les liquidateurs sont tenus d’aviser le prép
 
 <sup>2</sup> Le registre des actions et la liste doivent être conservés de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.
 
-[^art_747-1]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_747-1]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ##### C. Dissolution sans liquidation
 
@@ -11401,8 +11405,8 @@ Toute décision de l’assemblée des associés qui modifie les statuts doit fai
 
 <sup>5</sup> Les pièces justificatives de l’inscription doivent être conservées pendant dix ans après la radiation de la personne concernée du registre des parts sociales.[^art_790-2]
 
-[^art_790-1]: Phrase introduite par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
-[^art_790-2]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_790-1]: Phrase introduite par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_790-2]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### IIIbis. Annonce de l’ayant droit économique des parts sociales
 
@@ -11414,7 +11418,7 @@ Toute décision de l’assemblée des associés qui modifie les statuts doit fai
 
 <sup>3</sup> Les dispositions du droit de la société anonyme relatives à la liste des ayants droit économiques (art. 697*l*) et aux conséquences du non-respect des obligations d’annoncer (art. 697*m*) sont applicables par analogie.
 
-[^art_790a-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_790a-1]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### IV. Inscription au registre du commerce
 
@@ -11563,7 +11567,7 @@ Les dispositions du droit de la société anonyme concernant la restitution de p
 
 Les dispositions du droit de la société anonyme concernant les réserves sont applicables par analogie.
 
-[^art_801-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_801-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ##### J. Remise du rapport de gestion
 
@@ -11630,7 +11634,7 @@ Les dispositions du droit de la société anonyme concernant les réserves sont 
 
 <sup>3</sup> L’assemblée des associés nomme les directeurs, les fondés de procuration et les mandataires commerciaux. Les statuts peuvent aussi conférer ce droit aux gérants.
 
-[^art_804-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_804-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### II. Convocation et tenue
 
@@ -11817,7 +11821,7 @@ Les gérants ainsi que les tiers chargés de la gestion traitent de la même man
 
 <sup>6</sup> Elles doivent être inscrites au registre du commerce. Elles apposent leur signature à l’office du registre du commerce ou la lui remettent dûment légalisée.
 
-[^art_814-1]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_814-1]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### VII. Révocation de gérants; retrait des pouvoirs de représentation
 
@@ -12075,7 +12079,7 @@ Les succursales doivent être inscrites au registre du commerce du lieu où elle
 
 <sup>2</sup> Les pièces justificatives de l’inscription doivent être conservées pendant dix ans après la radiation de l’associé concerné de la liste.
 
-[^art_837-1]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_837-1]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### V. Acquisition de la personnalité
 
@@ -12255,7 +12259,7 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 <sup>2</sup> Les statuts peuvent autoriser tout associé à se faire délivrer, aux frais de la société, une copie du compte d’exploitation et du bilan.
 
-[^art_856-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_856-1]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### 2. Renseignements
 
@@ -12277,7 +12281,7 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 ###### Art. 858[^art_858-1]
 
-[^art_858-1]: Abrogé par le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_858-1]: Abrogé par le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### 2. Principes appliqués à la répartition
 
@@ -12512,7 +12516,7 @@ Ne sont pas valables les dispositions statutaires qui limitent la responsabilit�
 
 [^art_879-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 [^art_879-2]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^art_879-3]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^art_879-3]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 
 ###### II. Votation par correspondance
 
@@ -12693,7 +12697,7 @@ Les statuts peuvent conférer une partie des obligations et des pouvoirs de l’
 <sup>2</sup> La société coopérative doit pouvoir être représentée par une personne domiciliée en Suisse. Cette personne doit être un administrateur, un gérant ou un directeur. Elle doit avoir accès à la liste des associés selon l’art. 837.[^art_898-2]
 
 [^art_898-1]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^art_898-2]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> juil. 2015 (RO 2015 1389; FF 2014 585).
+[^art_898-2]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 
 ###### 2. Etendue et limitation des pouvoirs
 
@@ -13173,7 +13177,7 @@ Le préposé au registre du commerce doit inviter les intéressés à requérir 
 
 <sup>3</sup> Si les prescriptions impératives concernant l’organe de révision d’une association ne sont pas respectées, le préposé au registre du commerce requiert du juge qu’il prenne les mesures nécessaires.
 
-[^art_941a-1]: Introduit par le ch. 1 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations) (RO 2005 4545; FF 2003 7425 7463). Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_941a-1]: Introduit par le ch. 1 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations; RO 2005 4545; FF 2003 7425 7463). Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 
 ##### IX. Inobservation des prescriptions
 
@@ -13291,7 +13295,15 @@ L’ancienne raison de commerce peut être maintenue si le nom du titulaire ou d
 
 Le préposé au registre du commerce doit inviter d’office les intéressés à se conformer aux dispositions concernant la formation des raisons de commerce.
 
-#### D. Protection des raisons de commerce
+#### D. Réserve en faveur des autres dispositions fédérales
+
+##### Art. 955*a*[^art_955a-1]
+
+L’inscription d’une raison de commerce au registre ne libère pas l’ayant droit de l’obligation de respecter les autres dispositions fédérales, notamment celles qui établissent une protection contre les tromperies dans les relations commerciales.
+
+[^art_955a-1]: Introduit par le ch. 2 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+
+#### E. Protection des raisons de commerce
 
 ##### Art. 956
 
@@ -13301,7 +13313,7 @@ Le préposé au registre du commerce doit inviter d’office les intéressés à
 
 ### Titre trente-deuxième:[^titre_trente_deuxième_de_la_comptabilité-1] <br>De la comptabilité commerciale et de la présentation des comptes
 
-[^titre_trente_deuxième_de_la_comptabilité-1]: Nouvelle teneur selon le ch. I 2 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 (RO 2012 6679; FF 2008 1407). Voir aussi les disp. trans. à la fin du texte.
+[^titre_trente_deuxième_de_la_comptabilité-1]: Nouvelle teneur selon le ch. I 2 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407). Voir aussi les disp. trans. à la fin du texte.
 
 #### Chapitre I: Dispositions générales
 
@@ -16252,7 +16264,7 @@ La disposition de la présente modification est applicable dès l’exercice qui
 
 <sup>2</sup> Le délai relatif à l’extinction des droits patrimoniaux (art. 697*m*, al. 3) expire six mois après l’entrée en vigueur de la modification du 12 décembre 2014.
 
-## Dispositions transitoires de la modification du <br>25 septembre 2015[^dispositions_transitoires_de_la_modifica-4]
+## Dispositions transitoires de la modification du 25 septembre 2015[^dispositions_transitoires_de_la_modifica-4]
 
 [^dispositions_transitoires_de_la_modifica-4]: RO 2016 1507; FF 2014 9105
 
@@ -16375,7 +16387,7 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 [^art_6-4]: [RS 2 768; RO 1966 57 art. 69]
 [^art_6-5]: [RO 1949 II 1394]
 [^art_6-6]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
-[^art_6-7]: RS 834.1. Actuellement «LF sur les allocations pour perte de gain en cas de service et de maternité».
+[^art_6-7]: RS 834.1. Actuellement: LF sur les allocations pour perte de gain en cas de service et de maternité.
 [^art_6-8]: RS 221.215.311
 [^art_6-9]: [RO 1962 1127, 1964 423 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]
 [^art_6-10]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RO 1979 1687 art. 75]
@@ -16702,9 +16714,9 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 - Toutefois, lorsqu’un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l’ancien droit, de facilités égales ou correspondantes à celles que prévoit l’art. 1170, il en sera tenu équitablement compte lors de l’application de cette disposition.
 - En outre les dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 révisant les titres vingt-quatrième à trente-troisième du code des obligations sont applicables.
 - 4. La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l’ordonnance du Conseil fédéral du 20 février 1918[^dispositions_finales_du_chapitre_ii_du_t-3] sur la communauté des créanciers dans les emprunts par obligations.
-- 5. Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi. <br>
+- 5. Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
+
+Table des matières
 
 [^dispositions_finales_du_chapitre_ii_du_t-2]: Les mod. peuvent être consultées au RO 1949 I 820 ch. II ch. 2.
 [^dispositions_finales_du_chapitre_ii_du_t-3]: [RO 34 231, 35 301, 36 637 913]
-
-## Table des matières
