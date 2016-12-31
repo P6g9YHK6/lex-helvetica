@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20160401/de"
-version_date: "2016-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20170101/de"
+version_date: "2017-01-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 1. April 2016)
+vom 10. Dezember 1907 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -81,7 +81,7 @@ Wo das Gesetz das Gericht auf sein Ermessen oder auf die Würdigung der Umständ
 
 <sup>2</sup> Sie können in den Schranken ihrer Hoheit den Verkehr mit gewissen Arten von Sachen beschränken oder untersagen oder die Rechtsgeschäfte über solche Sachen als ungültig bezeichnen.
 
-### D. Allgemeine <br>Bestimmungen <br>des Obligationenrechtes
+### D. Allgemeine Bestimmungen des Obligationenrechtes
 
 #### Art. 7
 
@@ -544,11 +544,11 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 [^art_38-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
 
-##### Zweiter Abschnitt:[^zweiter_abschnitt_die_beurkundung_des_pe-1] <br>Die Beurkundung des Personenstandes
+#### Zweiter Abschnitt:[^zweiter_abschnitt_die_beurkundung_des_pe-1] <br>Die Beurkundung des Personenstandes
 
 [^zweiter_abschnitt_die_beurkundung_des_pe-1]: Fassung gemäss Ziff. I 1 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
 
-###### A. Register
+##### A. Register
 
 ###### I. Allgemeines
 
@@ -579,7 +579,7 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 [^art_40-1]: Aufgehoben durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), mit Wirkung seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
 
-###### III. Nachweis <br>nicht streitiger <br>Angaben
+###### III. Nachweis nicht streitiger Angaben
 
 ###### Art. 41
 
@@ -630,7 +630,7 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 [^art_43a-6]: Heute: Art. 365.
 [^art_43a-7]: Zurzeit das Bundesamt für Polizei.
 
-###### B. Organisation
+##### B. Organisation
 
 ###### I. Zivilstandsbehörden
 
@@ -665,7 +665,7 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 [^art_45-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
 
-###### I*a*. Zentrale Datenbank
+###### I*a*. Zentrale <br>Datenbank
 
 ###### Art. 45*a*[^art_45a-1]
 
@@ -704,7 +704,7 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 <sup>3</sup> Vorbehalten bleibt die strafrechtliche Verfolgung.
 
-###### C. Ausführungsbestimmungen
+##### C. Ausführungsbestimmungen
 
 ###### I. Bundesrecht
 
@@ -1173,9 +1173,9 @@ Die Revisionsstelle übermittelt der Aufsichtsbehörde eine Kopie des Revisionsb
 
 [^art_84b-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Aufgehoben durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), mit Wirkung seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 
-##### D. Umwandlung <br>der Stiftung
+##### D. Umwandlung der Stiftung
 
-###### I. Änderung der <br>Organisation
+###### I. Änderung der Organisation
 
 ###### Art. 85[^art_85-1]
 
@@ -1274,21 +1274,23 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 <sup>6</sup> Für Personalfürsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind und die dem Freizügigkeitsgesetz vom 17. Dezember 1993[^art_89a-6] (FZG) unterstellt sind, gelten überdies die folgenden Bestimmungen des Bundesgesetzes vom 25. Juni 1982[^art_89a-7] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) über:[^art_89a-8]
 
 - 1. [^art_89a-9] die Definition und Grundsätze der beruflichen Vorsorge sowie des versicherbaren Lohnes oder des versicherbaren Einkommens (Art. 1, 33*a* und 33*b*),
-- 2. [^art_89a-10] die Unterstellung der Personen unter die AHV (Art. 5 Abs. 1);
+- 2. [^art_89a-10] die Unterstellung der Personen unter die AHV (Art. 5 Abs. 1),
 - 3. die Begünstigten bei Hinterlassenenleistungen (Art. 20*a*),
-- 3*a*. [^art_89a-11] die provisorische Weiterversicherung und Aufrechterhaltung des Leistungsanspruchs bei Herabsetzung oder Aufhebung der Rente der Invalidenversicherung (Art. 26*a*),
-- 4. [^art_89a-12] die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2–4),
+- 3*a*. [^art_89a-11] die Anpassung der Invalidenrente nach dem Vorsorgeausgleich (Art. 24 Abs. 5),
+- 3*b*. [^art_89a-12] die provisorische Weiterversicherung und Aufrechterhaltung des Leistungsanspruchs bei Herabsetzung oder Aufhebung der Rente der Invalidenversicherung (Art. 26*a*),
+- 4. [^art_89a-13] die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2–4),
+- 4*a*. [^art_89a-14] die Zustimmung bei Kapitalabfindung (Art. 37*a*),
 - 5. die Verjährung von Ansprüchen und die Aufbewahrung von Vorsorgeunterlagen (Art. 41),
-- 5*a*. [^art_89a-13] die Verwendung, Bearbeitung und Bekanntgabe der Versichertennummer der Alters- und Hinterlassenenversicherung (Art. 48 Abs. 4, Art. 85*a* Bst. f und Art. 86*a* Abs. 2 Bst. bbis),
+- 5*a*. [^art_89a-15] die Verwendung, Bearbeitung und Bekanntgabe der Versichertennummer der Alters- und Hinterlassenenversicherung (Art. 48 Abs. 4, Art. 85*a* Bst. f und Art. 86*a* Abs. 2 Bst. bbis),
 - 6. die Verantwortlichkeit (Art. 52),
-- 7. [^art_89a-14] die Zulassung und die Aufgaben der Kontrollorgane (Art. 52*a*–52*e*),
-- 8. [^art_89a-15] die Integrität und Loyalität der Verantwortlichen, die Rechtsgeschäfte mit Nahestehenden und die Interessenkonflikte (Art. 51*b*, 51*c* und 53*a*),
+- 7. [^art_89a-16] die Zulassung und die Aufgaben der Kontrollorgane (Art. 52*a*–52*e*),
+- 8. [^art_89a-17] die Integrität und Loyalität der Verantwortlichen, die Rechtsgeschäfte mit Nahestehenden und die Interessenkonflikte (Art. 51*b*, 51*c* und 53*a*),
 - 9. die Teil- oder Gesamtliquidation (Art. 53*b*–53*d*),
-- 10. [^art_89a-16] die Auflösung von Verträgen (Art. 53*e* und 53*f*),
+- 10. [^art_89a-18] die Auflösung von Verträgen (Art. 53*e* und 53*f*),
 - 11. den Sicherheitsfonds (Art. 56 Abs. 1 Bst. c und Abs. 2–5, Art. 56*a*, 57 und 59),
-- 12. [^art_89a-17] die Aufsicht und die Oberaufsicht (Art. 61–62*a* und 64–64*c*),
-- 13. [^art_89a-18] …
-- 14. [^art_89a-19] die finanzielle Sicherheit (Art. 65 Abs. 1, 3 und 4, Art. 66 Abs. 4, Art. 67 und Art. 72*a*–72*g*),
+- 12. [^art_89a-19] die Aufsicht und die Oberaufsicht (Art. 61–62*a* und 64–64*c*),
+- 13. [^art_89a-20] …
+- 14. [^art_89a-21] die finanzielle Sicherheit (Art. 65 Abs. 1, 3 und 4, Art. 66 Abs. 4, Art. 67 und Art. 72*a*–72*g*),
 - 15. die Transparenz (Art. 65*a*),
 - 16. die Rückstellungen (Art. 65*b*),
 - 17. die Versicherungsverträge zwischen Vorsorgeeinrichtungen und Versicherungseinrichtungen (Art. 68 Abs. 3 und 4),
@@ -1297,12 +1299,12 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 - 20. die Strafbestimmungen (Art. 75–79),
 - 21. den Einkauf (Art. 79*b*),
 - 22. den versicherbaren Lohn und das versicherbare Einkommen (Art. 79*c*),
-- 23. die Information der Versicherten (Art. 86*b*).[^art_89a-20]
+- 23. die Information der Versicherten (Art. 86*b*).[^art_89a-22]
 
 <sup>7</sup> Für Personalfürsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, aber nicht dem FZG unterstellt sind, wie sogenannte patronale Wohlfahrtsfonds mit Ermessensleistungen sowie Finanzierungsstiftungen, gelten von den Bestimmungen des BVG nur die folgenden:
 
 - 1. die Unterstellung der Personen unter die AHV (Art. 5 Abs. 1);
-- 2. die Verwendung, Bearbeitung und Bekanntgabe der Versichertennummer der AHV (Art. 48 Abs. 4, 85*a* Bst. f und 86*a* Abs. 2 Bst. bbis).
+- 2. die Verwendung, Bearbeitung und Bekanntgabe der Versichertennummer der AHV (Art. 48 Abs. 4, 85*a* Bst. f und 86*a* Abs. 2 Bst. bbis);
 - 3. die Verantwortlichkeit (Art. 52);
 - 4. die Zulassung und die Aufgaben der Revisionsstelle (Art. 52*a*, 52*b* und 52*c* Abs. 1 Bst. a–d und g, 2 und 3);
 - 5. die Integrität und Loyalität der Verantwortlichen, die Rechtsgeschäfte mit Nahestehenden und die Interessenkonflikte (Art. 51*b*, 51*c* und 53*a*);
@@ -1310,13 +1312,13 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 - 7. die Aufsicht und die Oberaufsicht (Art. 61–62*a* und 64–64*b*);
 - 8. die Rechtspflege (Art. 73 und 74);
 - 9. die Strafbestimmungen (Art. 75–79);
-- 10. die steuerliche Behandlung (Art. 80, 81 Abs. 1 und 83).[^art_89a-21]
+- 10. die steuerliche Behandlung (Art. 80, 81 Abs. 1 und 83).[^art_89a-23]
 
 <sup>8</sup> Für Personalfürsorgestiftungen nach Absatz 7 gelten zudem die folgenden Bestimmungen:
 
 - 1. Sie verwalten ihr Vermögen so, dass Sicherheit, genügender Ertrag auf den Anlagen und die für ihre Aufgaben benötigten flüssigen Mittel gewährleistet sind.
 - 2. Über Teilliquidationssachverhalte von patronalen Wohlfahrtsfonds mit Ermessensleistungen verfügt die Aufsichtsbehörde auf Antrag des Stiftungsrats.
-- 3. Sie beachten die Grundsätze der Gleichbehandlung und der Angemessenheit sinngemäss.[^art_89a-22]
+- 3. Sie beachten die Grundsätze der Gleichbehandlung und der Angemessenheit sinngemäss.[^art_89a-24]
 
 [^art_89a-1]: Eingefügt durch Ziff. II des BG vom 21. März 1958, in Kraft seit 1. Juli 1958 (AS 1958 379; BBl 1956 II 825). Bis zum Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht) am 1. Jan. 2013 (AS 2011 725): Art. 89<sup>bis</sup>*.*
 [^art_89a-2]: SR 220
@@ -1328,18 +1330,20 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 [^art_89a-8]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
 [^art_89a-9]: Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Massnahmen zur Erleichterung der Arbeitsmarktbeteiligung älterer Arbeitnehmender), in Kraft seit 1. Jan. 2011 (AS 2010 4427; BBl 2007 5669).
 [^art_89a-10]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
-[^art_89a-11]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmepaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
-[^art_89a-12]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4635; BBl 2003 6399).
-[^art_89a-13]: Eingefügt durch Anhang Ziff. 1 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^art_89a-14]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^art_89a-15]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^art_89a-16]: Fassung gemäss Ziff. II des BG vom 20. Dez. 2006 (Wechsel der Vorsorgeeinrichtung), in Kraft seit 1. Mai 2007 (AS 2007 1803; BBl 2005 5941 5953).
+[^art_89a-11]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmepaket (AS 2011 5659; BBl 2010 1817). Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^art_89a-12]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^art_89a-13]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4635; BBl 2003 6399).
+[^art_89a-14]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^art_89a-15]: Eingefügt durch Anhang Ziff. 1 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^art_89a-16]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
 [^art_89a-17]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^art_89a-18]: Aufgehoben durch Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), mit Wirkung seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^art_89a-19]: Fassung gemäss Ziff. II 1 des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385; BBl 2008 8411).
-[^art_89a-20]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (AS 1983 797; BBl 1976 I 149). Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10–12, 14 (mit Ausnahme von Art. 66 Abs. 4), 15, 17–20 und 23 in Kraft seit 1. April 2004, Ziff. 3–5, 8, 9, 13, 14 (Art. 66 Abs. 4) und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 (AS 2004 1677; BBl 2000 2637).
-[^art_89a-21]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
-[^art_89a-22]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
+[^art_89a-18]: Fassung gemäss Ziff. II des BG vom 20. Dez. 2006 (Wechsel der Vorsorgeeinrichtung), in Kraft seit 1. Mai 2007 (AS 2007 1803; BBl 2005 5941 5953).
+[^art_89a-19]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
+[^art_89a-20]: Aufgehoben durch Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), mit Wirkung seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
+[^art_89a-21]: Fassung gemäss Ziff. II 1 des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385; BBl 2008 8411).
+[^art_89a-22]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (AS 1983 797; BBl 1976 I 149). Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10–12, 14 (mit Ausnahme von Art. 66 Abs. 4), 15, 17–20 und 23 in Kraft seit 1. April 2004, Ziff. 3–5, 8, 9, 13, 14 (Art. 66 Abs. 4) und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 (AS 2004 1677; BBl 2000 2637).
+[^art_89a-23]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
+[^art_89a-24]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
 
 ### Zweiter Titelbis:[^zweiter_titelbis_die_sammelvermögen-1][^zweiter_titelbis_die_sammelvermögen-2] Die Sammelvermögen
 
@@ -1450,7 +1454,7 @@ Wer eine neue Ehe eingehen will, hat den Nachweis zu erbringen, dass die früher
 
 <sup>3</sup> Eine religiöse Eheschliessung darf vor der Ziviltrauung nicht durchgeführt werden.
 
-###### Abis. Umgehung des Ausländerrechts
+###### Abis. Umgehung <br>des Ausländerrechts
 
 ###### Art. 97*a*[^art_97a-1]
 
@@ -1721,33 +1725,97 @@ Der Ehegatte, der seinen Namen bei der Eheschliessung geändert hat, behält die
 
 ###### D. Berufliche Vorsorge
 
-###### I. Vor Eintritt eines Vorsorgefalls
+###### I. Grundsatz
 
-###### 1. Teilung der Austrittsleistungen
+###### Art. 122[^art_122-1]
 
-###### Art. 122
+Die während der Ehe bis zum Zeitpunkt der Einleitung des Scheidungsverfahrens erworbenen Ansprüche aus der beruflichen Vorsorge werden bei der Scheidung ausgeglichen.
 
-<sup>1</sup> Gehört ein Ehegatte oder gehören beide Ehegatten einer Einrichtung der beruflichen Vorsorge an und ist bei keinem Ehegatten ein Vorsorgefall eingetreten, so hat jeder Ehegatte Anspruch auf die Hälfte der nach dem Freizügigkeitsgesetz vom 17. Dezember 1993[^art_122-1] für die Ehedauer zu ermittelnden Austrittsleistung des anderen Ehegatten.
+[^art_122-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
 
-<sup>2</sup> Stehen den Ehegatten gegenseitig Ansprüche zu, so ist nur der Differenzbetrag zu teilen.
+###### II. Ausgleich bei Austrittsleistungen
 
-[^art_122-1]: SR 831.42
+###### Art. 123[^art_123-1]
 
-###### 2. Verzicht und Ausschluss
+<sup>1</sup> Die erworbenen Austrittsleistungen samt Freizügigkeitsguthaben und Vorbezügen für Wohneigentum werden hälftig geteilt.
 
-###### Art. 123
+<sup>2</sup> Absatz 1 ist nicht anwendbar auf Einmaleinlagen aus Eigengut nach Gesetz.
 
-<sup>1</sup> Ein Ehegatte kann in der Vereinbarung auf seinen Anspruch ganz oder teilweise verzichten, wenn eine entsprechende Alters- und Invalidenvorsorge auf andere Weise gewährleistet ist.
+<sup>3</sup> Die zu teilenden Austrittsleistungen berechnen sich nach den Artikeln 15–17 und 22*a* oder 22*b* des Freizügigkeitsgesetzes vom 17. Dezember 1993[^art_123-2].
 
-<sup>2</sup> Das Gericht kann die Teilung ganz oder teilweise verweigern, wenn sie aufgrund der güterrechtlichen Auseinandersetzung oder der wirtschaftlichen Verhältnisse nach der Scheidung offensichtlich unbillig wäre.
+[^art_123-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^art_123-2]: SR 831.42
 
-###### II. Nach Eintritt eines Vorsorgefalls oder bei Unmöglichkeit der Teilung
+###### III. Ausgleich bei Invalidenrenten vor dem reglementarischen Rentenalter
 
-###### Art. 124
+###### Art. 124[^art_124-1]
 
-<sup>1</sup> Ist bei einem oder bei beiden Ehegatten ein Vorsorgefall bereits eingetreten oder können aus andern Gründen Ansprüche aus der beruflichen Vorsorge, die während der Dauer der Ehe erworben worden sind, nicht geteilt werden, so ist eine angemessene Entschädigung geschuldet.
+<sup>1</sup> Bezieht ein Ehegatte im Zeitpunkt der Einleitung des Scheidungsverfahrens eine Invalidenrente vor dem reglementarischen Rentenalter, so gilt der Betrag, der ihm nach Artikel 2 Absatz 1ter des Freizügigkeitsgesetzes vom 17. Dezember 1993[^art_124-2] nach Aufhebung der Invalidenrente zukommen würde, als Austrittsleistung.
 
-<sup>2</sup> Das Gericht kann den Schuldner verpflichten, die Entschädigung sicherzustellen, wenn es die Umstände rechtfertigen.
+<sup>2</sup> Die Bestimmungen über den Ausgleich bei Austrittsleistungen gelten sinngemäss.
+
+<sup>3</sup> Der Bundesrat regelt, in welchen Fällen der Betrag nach Absatz 1 wegen einer Überentschädigungskürzung der Invalidenrente nicht für den Ausgleich verwendet werden kann.
+
+[^art_124-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^art_124-2]: SR 831.42
+
+###### IV. Ausgleich bei Invalidenrenten nach dem reglementarischen Rentenalter und bei Altersrenten
+
+###### Art. 124*a*[^art_124a-1]
+
+<sup>1</sup> Bezieht ein Ehegatte im Zeitpunkt der Einleitung des Scheidungsverfahrens eine Invalidenrente nach dem reglementarischen Rentenalter oder eine Altersrente, so entscheidet das Gericht nach Ermessen über die Teilung der Rente. Es beachtet dabei insbesondere die Dauer der Ehe und die Vorsorgebedürfnisse beider Ehegatten.
+
+<sup>2</sup> Der dem berechtigten Ehegatten zugesprochene Rentenanteil wird in eine lebenslange Rente umgerechnet. Diese wird ihm von der Vorsorgeeinrichtung des verpflichteten Ehegatten ausgerichtet oder in seine Vorsorge übertragen.
+
+<sup>3</sup> Der Bundesrat regelt:
+
+- 1. die versicherungstechnische Umrechnung des Rentenanteils in eine lebenslange Rente;
+- 2. das Vorgehen in Fällen, in denen die Altersleistung aufgeschoben oder die Invalidenrente wegen Überentschädigung gekürzt ist.
+
+[^art_124a-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+
+###### V. Ausnahmen
+
+###### Art. 124*b*[^art_124b-1]
+
+<sup>1</sup> Die Ehegatten können in einer Vereinbarung über die Scheidungsfolgen von der hälftigen Teilung abweichen oder auf den Vorsorgeausgleich verzichten, wenn eine angemessene Alters- und Invalidenvorsorge gewährleistet bleibt.
+
+<sup>2</sup> Das Gericht spricht dem berechtigten Ehegatten weniger als die Hälfte der Austrittsleistung zu oder verweigert die Teilung ganz, wenn wichtige Gründe vorliegen. Ein wichtiger Grund liegt insbesondere vor, wenn die hälftige Teilung unbillig wäre:
+
+- 1. aufgrund der güterrechtlichen Auseinandersetzung oder der wirtschaftlichen Verhältnisse nach der Scheidung;
+- 2. aufgrund der Vorsorgebedürfnisse, insbesondere unter Berücksichtigung des Altersunterschiedes zwischen den Ehegatten.
+
+<sup>3</sup> Das Gericht kann dem berechtigten Ehegatten mehr als die Hälfte der Austrittsleistung zusprechen, wenn er nach der Scheidung gemeinsame Kinder betreut und der verpflichtete Ehegatte weiterhin über eine angemessene Alters- und Invalidenvorsorge verfügt.
+
+[^art_124b-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+
+###### VI. Verrechnung gegenseitiger Ansprüche
+
+###### Art. 124*c*[^art_124c-1]
+
+<sup>1</sup> Gegenseitige Ansprüche der Ehegatten auf Austrittsleistungen oder auf Rentenanteile werden verrechnet. Die Verrechnung der Rentenansprüche findet vor der Umrechnung des dem berechtigten Ehegatten zugesprochenen Rentenanteils in eine lebenslange Rente statt.
+
+<sup>2</sup> Austrittsleistungen können mit Rentenanteilen nur dann verrechnet werden, wenn die Ehegatten und die Einrichtungen der beruflichen Vorsorge einverstanden sind.
+
+[^art_124c-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+
+###### VII. Unzumutbarkeit
+
+###### Art. 124*d*[^art_124d-1]
+
+Ist aufgrund einer Abwägung der Vorsorgebedürfnisse beider Ehegatten ein Ausgleich aus Mitteln der beruflichen Vorsorge nicht zumutbar, so schuldet der verpflichtete Ehegatte dem berechtigten Ehegatten eine Kapitalabfindung.
+
+[^art_124d-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+
+###### VIII. Unmöglichkeit
+
+###### Art. 124*e*[^art_124e-1]
+
+<sup>1</sup> Ist ein Ausgleich aus Mitteln der beruflichen Vorsorge nicht möglich, so schuldet der verpflichtete Ehegatte dem berechtigten Ehegatten eine angemessene Entschädigung in Form einer Kapitalabfindung oder einer Rente.
+
+<sup>2</sup> Ein schweizerisches Urteil kann auf Begehren des verpflichteten Ehegatten abgeändert werden, wenn im Ausland bestehende Vorsorgeansprüche durch eine angemessene Entschädigung nach Absatz 1 ausgeglichen wurden und diese Vorsorgeansprüche danach durch eine für den ausländischen Vorsorgeschuldner verbindliche ausländische Entscheidung geteilt werden.
+
+[^art_124e-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
 
 ###### E. Nachehelicher Unterhalt
 
@@ -1816,21 +1884,31 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>2</sup> Vorbehältlich einer anderen Vereinbarung entfällt sie auch bei Wiederverheiratung der berechtigten Person.
 
-###### IV. <br>Vollstreckung
+###### IV.
 
-###### 1. Inkassohilfe und Vorschüsse
+###### Vollstreckung
 
-###### Art. 131
+###### 1. Inkassohilfe
 
-<sup>1</sup> Erfüllt die verpflichtete Person die Unterhaltspflicht nicht, so hat die Kindesschutzbehörde[^art_131-1] oder eine andere vom kantonalen Recht bezeichnete Stelle der berechtigten Person auf Gesuch hin bei der Vollstreckung des Unterhaltsanspruchs in geeigneter Weise und in der Regel unentgeltlich zu helfen.
+###### Art. 131[^art_131-1]
 
-<sup>2</sup> Dem öffentlichen Recht bleibt vorbehalten, die Ausrichtung von Vorschüssen zu regeln, wenn die verpflichtete Person ihrer Unterhaltspflicht nicht nachkommt.
+<sup>1</sup> Erfüllt die verpflichtete Person die Unterhaltspflicht nicht, so hilft eine vom kantonalen Recht bezeichnete Fachstelle der berechtigten Person auf Gesuch hin bei der Vollstreckung des Unterhaltsanspruchs in geeigneter Weise und in der Regel unentgeltlich.
 
-<sup>3</sup> Soweit das Gemeinwesen für den Unterhalt der berechtigten Person aufkommt, geht der Unterhaltsanspruch mit allen Rechten auf das Gemeinwesen über.
+<sup>2</sup> Der Bundesrat legt die Leistungen der Inkassohilfe fest.
 
-[^art_131-1]: Ausdruck gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^art_131-1]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
-###### 2. Anweisungen an die Schuldner und Sicherstellung
+###### 2. Vorschüsse
+
+###### Art. 131*a*[^art_131a-1]
+
+<sup>1</sup> Dem öffentlichen Recht bleibt vorbehalten, die Ausrichtung von Vorschüssen zu regeln, wenn die verpflichtete Person ihrer Unterhaltspflicht nicht nachkommt.
+
+<sup>2</sup> Soweit das Gemeinwesen für den Unterhalt der berechtigten Person aufkommt, geht der Unterhaltsanspruch mit allen Rechten auf das Gemeinwesen über.
+
+[^art_131a-1]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+
+###### 3. Anweisungen an die Schuldner und Sicherstellung
 
 ###### Art. 132
 
@@ -2056,17 +2134,28 @@ Ein Ehegatte ist berechtigt, den gemeinsamen Haushalt für solange aufzuheben, a
 
 <sup>1</sup> Ist die Aufhebung des gemeinsamen Haushaltes begründet, so muss das Gericht auf Begehren eines Ehegatten:
 
-- 1. die Geldbeiträge, die der eine Ehegatte dem andern schuldet, festsetzen;
+- 1. [^art_176-1] die Unterhaltsbeiträge an die Kinder und den Unterhaltsbeitrag an den Ehegatten festlegen;
 - 2. die Benützung der Wohnung und des Hausrates regeln;
 - 3. die Gütertrennung anordnen, wenn es die Umstände rechtfertigen.
 
 <sup>2</sup> Diese Begehren kann ein Ehegatte auch stellen, wenn das Zusammenleben unmöglich ist, namentlich weil der andere es grundlos ablehnt.
 
-<sup>3</sup> Haben die Ehegatten minderjährige Kinder, so trifft das Gericht nach den Bestimmungen über die Wirkungen des Kindesverhältnisses die nötigen Massnahmen.[^art_176-1]
+<sup>3</sup> Haben die Ehegatten minderjährige Kinder, so trifft das Gericht nach den Bestimmungen über die Wirkungen des Kindesverhältnisses die nötigen Massnahmen.[^art_176-2]
 
-[^art_176-1]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_176-1]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^art_176-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
-###### 4. Anweisungen an die Schuldner
+###### 4. Vollstreckung
+
+###### a. Inkassohilfe und Vorschüsse
+
+###### Art. 176*a*[^art_176a-1]
+
+Die Bestimmungen über die Inkassohilfe und die Vorschüsse bei Scheidung und bei den Wirkungen des Kindesverhältnisses finden Anwendung.
+
+[^art_176a-1]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+
+###### b. Anweisungen an die Schuldner
 
 ###### Art. 177
 
@@ -2169,7 +2258,7 @@ Der Ehevertrag muss öffentlich beurkundet und von den vertragschliessenden Pers
 
 <sup>2</sup> Ist der Grund der Gütertrennung weggefallen, so kann das Gericht auf Begehren eines Ehegatten die Wiederherstellung des früheren Güterstandes anordnen.
 
-###### II. Bei Konkurs und Pfändung
+###### II. Bei Konkurs <br>und Pfändung
 
 ###### 1. Bei Konkurs
 
@@ -2209,7 +2298,7 @@ Ist ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld betriebe
 
 Tritt Gütertrennung ein, so gelten für die güterrechtliche Auseinandersetzung die Bestimmungen des bisherigen Güterstandes, sofern das Gesetz nichts anderes bestimmt.
 
-###### D. Schutz der Gläubiger
+###### D. Schutz <br>der Gläubiger
 
 ###### Art. 193
 
@@ -2326,7 +2415,7 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 <sup>2</sup> Bei Scheidung, Trennung, Ungültigerklärung der Ehe oder gerichtlicher Anordnung der Gütertrennung wird die Auflösung des Güterstandes auf den Tag zurückbezogen, an dem das Begehren eingereicht worden ist.
 
-###### II. Rücknahme von Vermögenswerten und Regelung der Schulden
+###### II. Rücknahme von Vermögenswerten und <br>Regelung der Schulden
 
 ###### 1. Im Allgemeinen
 
@@ -2497,7 +2586,7 @@ Der Güterstand der Gütergemeinschaft umfasst das Gesamtgut und das Eigengut je
 
 ###### II. Gesamtgut
 
-###### 1. Allgemeine <br>Gütergemeinschaft
+###### 1. Allgemeine Gütergemeinschaft
 
 ###### Art. 222
 
@@ -2636,7 +2725,7 @@ Jeder Ehegatte haftet mit seinem Eigengut und dem Gesamtgut:
 
 <sup>3</sup> Für die Zusammensetzung des Gesamtgutes und des Eigengutes ist der Zeitpunkt der Auflösung des Güterstandes massgebend.
 
-###### II. Zuweisungzum Eigengut
+###### II. Zuweisung zum Eigengut
 
 ###### Art. 237
 
@@ -2732,7 +2821,7 @@ Innerhalb der gesetzlichen Schranken verwaltet und nutzt jeder Ehegatte sein Ver
 
 <sup>2</sup> Kann dieser Beweis nicht erbracht werden, so wird Miteigentum beider Ehegatten angenommen.
 
-###### B. Haftung gegenüber Dritten
+###### B. Haftung gegenüberDritten
 
 ###### Art. 249
 
@@ -2833,7 +2922,7 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 [^art_256a-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^art_256a-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
 
-###### 2. Bei Zeugung <br>vor der Ehe oder während Aufhebung des Haushaltes
+###### 2. Bei Zeugung vor der Ehe oder während Aufhebung des Haushaltes
 
 ###### Art. 256*b*[^art_256b-1]
 
@@ -3364,17 +3453,31 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 [^zweiter_abschnitt_die_unterhaltspflicht_-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
-###### A. Gegenstand und Umfang
+###### A. Allgemeines
+
+###### I. Gegenstand und Umfang
 
 ###### Art. 276[^art_276-1]
 
-<sup>1</sup> Die Eltern haben für den Unterhalt des Kindes aufzukommen, inbegriffen die Kosten von Erziehung, Ausbildung und Kindesschutzmassnahmen.
+<sup>1</sup> Der Unterhalt wird durch Pflege, Erziehung und Geldzahlung geleistet.[^art_276-2]
 
-<sup>2</sup> Der Unterhalt wird durch Pflege und Erziehung oder, wenn das Kind nicht unter der Obhut der Eltern steht, durch Geldzahlung geleistet.
+<sup>2</sup> Die Eltern sorgen gemeinsam, ein jeder Elternteil nach seinen Kräften, für den gebührenden Unterhalt des Kindes und tragen insbesondere die Kosten von Betreuung, Erziehung, Ausbildung und Kindesschutzmassnahmen.[^art_276-3]
 
 <sup>3</sup> Die Eltern sind von der Unterhaltspflicht in dem Mass befreit, als dem Kinde zugemutet werden kann, den Unterhalt aus seinem Arbeitserwerb oder andern Mitteln zu bestreiten.
 
 [^art_276-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_276-2]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^art_276-3]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+
+###### II. Vorrang der Unterhaltspflicht gegenüber einem minderjährigen Kind
+
+###### Art. 276*a*[^art_276a-1]
+
+<sup>1</sup> Die Unterhaltspflicht gegenüber dem minderjährigen Kind geht den anderen familienrechtlichen Unterhaltspflichten vor.
+
+<sup>2</sup> In begründeten Fällen kann das Gericht von dieser Regel absehen, insbesondere um eine Benachteiligung des unterhaltsberechtigten volljährigen Kindes zu vermeiden.
+
+[^art_276a-1]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
 ###### B. Dauer
 
@@ -3388,7 +3491,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 [^art_277-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 [^art_277-3]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
 
-###### C. Verheiratete Eltern
+###### C. Verheiratete <br>Eltern
 
 ###### Art. 278[^art_278-1]
 
@@ -3417,23 +3520,35 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 [^art_280-1]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 
-###### IV. Bemessung des Unterhaltsbeitrages
+###### IV. Bemessung des Unterhalts-beitrages
+
+###### 1. Beitrag der Eltern
 
 ###### Art. 285[^art_285-1]
 
-<sup>1</sup> Der Unterhaltsbeitrag soll den Bedürfnissen des Kindes sowie der Lebensstellung und Leistungsfähigkeit der Eltern entsprechen und ausserdem Vermögen und Einkünfte des Kindes sowie den Beitrag des nicht obhutsberechtigten Elternteils an der Betreuung des Kindes berücksichtigen.[^art_285-2]
+<sup>1</sup> Der Unterhaltsbeitrag soll den Bedürfnissen des Kindes sowie der Lebensstellung und Leistungsfähigkeit der Eltern entsprechen; dabei sind das Vermögen und die Einkünfte des Kindes zu berücksichtigen.
 
-<sup>2</sup> Kinderzulagen, Sozialversicherungsrenten und ähnliche für den Unterhalt des Kindes bestimmte Leistungen, die dem Unterhaltspflichtigen zustehen, sind zusätzlich zum Unterhaltsbeitrag zu zahlen, soweit das Gericht es nicht anders bestimmt.
+<sup>2</sup> Der Unterhaltsbeitrag dient auch der Gewährleistung der Betreuung des Kindes durch die Eltern oder Dritte.
 
-<sup>2bis</sup> Erhält der Unterhaltspflichtige infolge Alter oder Invalidität nachträglich Sozialversicherungsrenten oder ähnliche für den Unterhalt des Kindes bestimmte Leistungen, die Erwerbseinkommen ersetzen, so hat er diese Beträge dem Kind zu zahlen; der bisherige Unterhaltsbeitrag vermindert sich von Gesetzes wegen im Umfang dieser neuen Leistungen.[^art_285-3]
+<sup>3</sup> Er ist zum Voraus zu entrichten. Das Gericht setzt die Zahlungstermine fest.
 
-<sup>3</sup> Der Unterhaltsbeitrag ist zum voraus auf die Termine zu entrichten, die das Gericht festsetzt.
+[^art_285-1]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
-[^art_285-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^art_285-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^art_285-3]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+###### 2. Andere für den Unterhalt des Kindes bestimmte Leistungen
 
-###### V. Veränderung <br>der Verhältnisse
+###### Art. 285*a*[^art_285a-1]
+
+<sup>1</sup> Familienzulagen, die dem unterhaltspflichtigen Elternteil ausgerichtet werden, sind zusätzlich zum Unterhaltsbeitrag zu zahlen.
+
+<sup>2</sup> Sozialversicherungsrenten und ähnliche für den Unterhalt des Kindes bestimmte Leistungen, die dem unterhaltspflichtigen Elternteil zustehen, sind zusätzlich zum Unterhaltsbeitrag zu zahlen, soweit das Gericht es nicht anders bestimmt.
+
+<sup>3</sup> Erhält der unterhaltspflichtige Elternteil infolge Alter oder Invalidität nachträglich Sozialversicherungsrenten oder ähnliche für den Unterhalt des Kindes bestimmte Leistungen, die Erwerbseinkommen ersetzen, so hat er diese Beträge an das Kind zu zahlen; der bisherige Unterhaltsbeitrag vermindert sich von Gesetzes wegen im Umfang dieser neuen Leistungen.
+
+[^art_285a-1]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+
+###### V. Veränderung der Verhältnisse
+
+###### 1. Im Allgemeinen
 
 ###### Art. 286[^art_286-1]
 
@@ -3445,6 +3560,18 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 [^art_286-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^art_286-2]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+
+###### 2. Mankofälle
+
+###### Art. 286*a*[^art_286a-1]
+
+<sup>1</sup> Wurde in einem genehmigten Unterhaltsvertrag oder in einem Entscheid festgestellt, dass kein Unterhaltsbeitrag festgelegt werden konnte, der den gebührenden Unterhalt des Kindes deckt, und haben sich seither die Verhältnisse des unterhaltspflichtigen Elternteils ausserordentlich verbessert, so hat das Kind Anspruch darauf, dass dieser Elternteil diejenigen Beträge zahlt, die während der letzten fünf Jahre, in denen der Unterhaltsbeitrag geschuldet war, zur Deckung des gebührenden Unterhalts fehlten.
+
+<sup>2</sup> Der Anspruch muss innerhalb eines Jahres seit Kenntnis der ausserordentlichen Verbesserung geltend gemacht werden.
+
+<sup>3</sup> Dieser Anspruch geht mit allen Rechten auf den anderen Elternteil oder auf das Gemeinwesen über, soweit dieser Elternteil oder das Gemeinwesen für den fehlenden Anteil des gebührenden Unterhalts aufgekommen ist.
+
+[^art_286a-1]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
 ###### E. Verträge über die Unterhaltspflicht
 
@@ -3460,7 +3587,20 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 [^art_287-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
-###### II. Abfindung
+###### II. Inhalt des Unterhalts-vertrages
+
+###### Art. 287*a*[^art_287a-1]
+
+Werden im Unterhaltsvertrag Unterhaltsbeiträge festgelegt, so ist darin anzugeben:
+
+- a. von welchem Einkommen und Vermögen jedes Elternteils und jedes Kindes ausgegangen wird;
+- b. welcher Betrag für jedes Kind bestimmt ist;
+- c. welcher Betrag zur Deckung des gebührenden Unterhalts jedes Kindes fehlt;
+- d. ob und in welchem Ausmass die Unterhaltsbeiträge den Veränderungen der Lebenskosten angepasst werden.
+
+[^art_287a-1]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+
+###### III. Abfindung
 
 ###### Art. 288[^art_288-1]
 
@@ -3479,22 +3619,24 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ###### Art. 289[^art_289-1]
 
-<sup>1</sup> Der Anspruch auf Unterhaltsbeiträge steht dem Kind zu und wird, solange das Kind minderjährig ist, durch Leistung an dessen gesetzlichen Vertreter oder den Inhaber der Obhut erfüllt.[^art_289-2]
+<sup>1</sup> Der Anspruch auf Unterhaltsbeiträge steht dem Kind zu und wird, solange das Kind minderjährig ist, durch Leistung an dessen gesetzlichen Vertreter oder den Inhaber der Obhut erfüllt, soweit das Gericht es nicht anders bestimmt.[^art_289-2]
 
 <sup>2</sup> Kommt jedoch das Gemeinwesen für den Unterhalt auf, so geht der Unterhaltsanspruch mit allen Rechten auf das Gemeinwesen über.
 
 [^art_289-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^art_289-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_289-2]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
 ###### II. Vollstreckung
 
-###### 1. Geeignete Hilfe
+###### 1. Inkassohilfe
 
 ###### Art. 290[^art_290-1]
 
-Erfüllt der Vater oder die Mutter die Unterhaltspflicht nicht, so hat die Kindesschutzbehörde oder eine andere vom kantonalen Recht bezeichnete Stelle auf Gesuch dem anderen Elternteil bei der Vollstreckung des Unterhaltsanspruches in geeigneter Weise und unentgeltlich zu helfen.
+<sup>1</sup> Erfüllt der Vater oder die Mutter die Unterhaltspflicht nicht, so hilft eine vom kantonalen Recht bezeichnete Fachstelle auf Gesuch hin dem Kind sowie dem anderen Elternteil bei der Vollstreckung des Unterhaltsanspruches in geeigneter Weise und unentgeltlich.
 
-[^art_290-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+<sup>2</sup> Der Bundesrat legt die Leistungen der Inkassohilfe fest.
+
+[^art_290-1]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
 ###### 2. Anweisungen an die Schuldner
 
@@ -3583,9 +3725,15 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 <sup>2</sup> Es kann sich auch auf eine Regelung der Obhut, des persönlichen Verkehrs oder der Betreuungsanteile beschränken, wenn keine Aussicht besteht, dass sich die Eltern diesbezüglich einigen.
 
+<sup>2bis</sup> Es berücksichtigt beim Entscheid über die Obhut, den persönlichen Verkehr oder die Betreuungsanteile das Recht des Kindes, regelmässige persönliche Beziehungen zu beiden Elternteilen zu pflegen.[^art_298-2]
+
+<sup>2ter</sup> Bei gemeinsamer elterlicher Sorge prüft es im Sinne des Kindeswohls die Möglichkeit einer alternierenden Obhut, wenn ein Elternteil oder das Kind dies verlangt.[^art_298-3]
+
 <sup>3</sup> Es fordert die Kindesschutzbehörde auf, dem Kind einen Vormund zu bestellen, wenn weder die Mutter noch der Vater für die Übernahme der elterlichen Sorge in Frage kommt.
 
 [^art_298-1]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^art_298-2]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^art_298-3]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
 ###### Aquater. Anerkennung und Vaterschaftsurteil
 
@@ -3616,11 +3764,18 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 <sup>2</sup> Die Kindesschutzbehörde verfügt die gemeinsame elterliche Sorge, sofern nicht zur Wahrung des Kindeswohls an der alleinigen elterlichen Sorge der Mutter festzuhalten oder die alleinige elterliche Sorge dem Vater zu übertragen ist.
 
-<sup>3</sup> Zusammen mit dem Entscheid über die elterliche Sorge regelt die Kindesschutzbehörde die übrigen strittigen Punkte. Vorbehalten bleibt die Klage auf Leistung des Unterhalts.
+<sup>3</sup> Zusammen mit dem Entscheid über die elterliche Sorge regelt die Kindesschutzbehörde die übrigen strittigen Punkte. Vorbehalten bleibt die Klage auf Leistung des Unterhalts an das zuständige Gericht; in diesem Fall entscheidet das Gericht auch über die elterliche Sorge sowie die weiteren Kinderbelange.[^art_298b-2]
+
+<sup>3bis</sup> Die Kindesschutzbehörde berücksichtigt beim Entscheid über die Obhut, den persönlichen Verkehr oder die Betreuungsanteile das Recht des Kindes, regelmässige persönliche Beziehungen zu beiden Elternteilen zu pflegen.[^art_298b-3]
+
+<sup>3ter</sup> Bei gemeinsamer elterlicher Sorge prüft sie im Sinne des Kindeswohls die Möglichkeit einer alternierenden Obhut, wenn ein Elternteil oder das Kind dies verlangt.[^art_298b-4]
 
 <sup>4</sup> Ist die Mutter minderjährig oder steht sie unter umfassender Beistandschaft, so weist die Kindesschutzbehörde die elterliche Sorge dem Vater zu oder bestellt dem Kind einen Vormund, je nachdem, was zur Wahrung des Kindeswohls besser geeignet ist.
 
 [^art_298b-1]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^art_298b-2]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^art_298b-3]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^art_298b-4]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
 ###### III. Vaterschaftsklage
 
@@ -3638,7 +3793,10 @@ Heisst das Gericht eine Vaterschaftsklage gut, so verfügt es die gemeinsame elt
 
 <sup>2</sup> Sie kann sich auf die Regelung der Obhut, des persönlichen Verkehrs oder der Betreuungsanteile beschränken.
 
+<sup>3</sup> Vorbehalten bleibt die Klage auf Änderung des Unterhaltsbeitrags an das zuständige Gericht; in diesem Fall regelt das Gericht nötigenfalls die elterliche Sorge sowie die weiteren Kinderbelange neu.[^art_298d-2]
+
 [^art_298d-1]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^art_298d-2]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
 ###### Aquinquies. Stiefeltern
 
@@ -3770,7 +3928,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ###### C. Kindesschutz
 
-###### I. Geeignete <br>Massnahmen
+###### I. Geeignete Massnahmen
 
 ###### Art. 307[^art_307-1]
 
@@ -3842,7 +4000,7 @@ Die Kindesschutzbehörde entzieht die elterliche Sorge:[^art_312-2]
 [^art_312-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^art_312-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
-###### V. Änderung <br>der Verhältnisse
+###### V. Änderung der Verhältnisse
 
 ###### Art. 313[^art_313-1]
 
@@ -3920,7 +4078,7 @@ Die Kindesschutzbehörde entzieht die elterliche Sorge:[^art_312-2]
 
 ###### 2. In eherechtlichen Verfahren
 
-###### a. Zuständigkeit <br>des Gerichts
+###### a. Zuständigkeit des Gerichts
 
 ###### Art. 315*a*[^art_315a-1]
 
@@ -3965,7 +4123,7 @@ Die Kindesschutzbehörde entzieht die elterliche Sorge:[^art_312-2]
 [^art_316-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^art_316-2]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (AS 2002 3988; BBl 1999 5795).
 
-###### IX. Zusammenarbeit in der <br>Jugendhilfe
+###### IX. Zusammenarbeit in der Jugendhilfe
 
 ###### Art. 317[^art_317-1]
 
@@ -3991,7 +4149,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 [^art_318-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 [^art_318-3]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
-###### B. Verwendung der Erträge
+###### B. Verwendung <br>der Erträge
 
 ###### Art. 319[^art_319-1]
 
@@ -4140,12 +4298,15 @@ Das Kind unter Vormundschaft hat die gleiche Rechtsstellung wie das Kind unter e
 
 <sup>1</sup> Der Anspruch auf Unterstützung ist gegen die Pflichtigen in der Reihenfolge ihrer Erbberechtigung geltend zu machen und geht auf die Leistung, die zum Lebensunterhalt des Bedürftigen erforderlich und den Verhältnissen des Pflichtigen angemessen ist.
 
-<sup>2</sup> Erscheint die Heranziehung eines Pflichtigen wegen besonderer Umstände als unbillig, so kann das Gericht die Unterstützungspflicht ermässigen oder aufheben.[^art_329-1]
+<sup>1bis</sup> Kein Anspruch auf Unterstützung kann geltend gemacht werden, wenn die Notlage auf einer Einschränkung der Erwerbstätigkeit zur Betreuung eigener Kinder beruht.[^art_329-1]
 
-<sup>3</sup> Die Bestimmungen über die Unterhaltsklage des Kindes und über den Übergang seines Unterhaltsanspruches auf das Gemeinwesen finden entsprechende Anwendung.[^art_329-2]
+<sup>2</sup> Erscheint die Heranziehung eines Pflichtigen wegen besonderer Umstände als unbillig, so kann das Gericht die Unterstützungspflicht ermässigen oder aufheben.[^art_329-2]
 
-[^art_329-1]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+<sup>3</sup> Die Bestimmungen über die Unterhaltsklage des Kindes und über den Übergang seines Unterhaltsanspruches auf das Gemeinwesen finden entsprechende Anwendung.[^art_329-3]
+
+[^art_329-1]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 [^art_329-2]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^art_329-3]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
 ###### C. Unterhalt von Findelkindern
 
@@ -4266,9 +4427,9 @@ Der Vertrag über die Begründung einer Gemeinderschaft bedarf zu seiner Gültig
 
 <sup>3</sup> Sie können während der Gemeinderschaft weder eine Teilung beanspruchen noch über ihre Gemeinschaftsanteile verfügen.
 
-###### 2. Leitung und <br>Vertretung
+###### 2. Leitung und Vertretung
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 340
 
@@ -4276,7 +4437,7 @@ Der Vertrag über die Begründung einer Gemeinderschaft bedarf zu seiner Gültig
 
 <sup>2</sup> Jeder von ihnen kann ohne Mitwirkung der übrigen gewöhnliche Verwaltungshandlungen vornehmen.
 
-###### b. Befugnis des Hauptes
+###### b. Befugnis <br>des Hauptes
 
 ###### Art. 341
 
@@ -4318,7 +4479,7 @@ Die Aufhebung der Gemeinderschaft erfolgt:
 
 <sup>2</sup> Verheiratet sich ein Gemeinder, so kann er ohne Kündigung die Abfindung beanspruchen.
 
-###### 3. Tod eines Gemeinders
+###### 3. Tod eines <br>Gemeinders
 
 ###### Art. 345
 
@@ -4535,7 +4696,7 @@ Die beauftragte Person kann die Erwachsenenschutzbehörde um Auslegung des Vorso
 
 <sup>3</sup> Für Rechtshandlungen im Rahmen der ausserordentlichen Vermögensverwaltung muss der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner die Zustimmung der Erwachsenenschutzbehörde einholen.
 
-###### B. Ausübung des Vertretungrechts
+###### B. Ausübung des Vertretungsrechts
 
 ###### Art. 375
 
@@ -4862,7 +5023,7 @@ Die Begleit-, die Vertretungs- und die Mitwirkungsbeistandschaft können miteina
 
 <sup>4</sup> Dritte sind verpflichtet, alle für die Aufnahme des Inventars erforderlichen Auskünfte zu erteilen.
 
-###### B. Verhältnis zur betroffenen Person
+###### B. Verhältnis <br>zur betroffenen Person
 
 ###### Art. 406
 
@@ -4952,7 +5113,7 @@ Der Beistand oder die Beiständin informiert die Erwachsenenschutzbehörde unver
 
 <sup>3</sup> Sie trifft nötigenfalls Massnahmen, die zur Wahrung der Interessen der betroffenen Person angezeigt sind.
 
-###### B. Zustimmungsbedürftige Geschäfte
+###### B. Zustimungsbedürftige Geschäfte
 
 ###### I. Von Gesetzes wegen
 
@@ -5190,7 +5351,7 @@ Jede Person, die in einer Einrichtung untergebracht wird, kann eine Person ihres
 
 Auf Massnahmen, die die Bewegungsfreiheit der betroffenen Personen in der Einrichtung einschränken, sind die Bestimmungen über die Einschränkung der Bewegungsfreiheit in Wohn- oder Pflegeeinrichtungen sinngemäss anwendbar. Vorbehalten bleibt die Anrufung des Gerichts.
 
-###### G. Anrufung des Gerichts
+###### G. Anrufung <br>des Gerichts
 
 ###### Art. 439
 
@@ -5501,7 +5662,7 @@ Die Haftung der vorsorgebeauftragten Person sowie diejenige des Ehegatten, der e
 
 <sup>3</sup> An die Stelle vorverstorbener Kinder treten ihre Nachkommen, und zwar in allen Graden nach Stämmen.
 
-###### II. Elterlicher Stamm
+###### II. Elterlicher <br>Stamm
 
 ###### Art. 458
 
@@ -5891,7 +6052,7 @@ Ist der Erblasser zur Zeit der Eröffnung des Erbganges zahlungsunfähig, und we
 
 ###### I. Errichtung
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 498
 
@@ -5905,7 +6066,7 @@ Der Erblasser kann eine letztwillige Verfügung entweder mit öffentlicher Beurk
 
 Die öffentliche letztwillige Verfügung erfolgt unter Mitwirkung von zwei Zeugen vor dem Beamten, Notar oder einer anderen Urkundsperson, die nach kantonalem Recht mit diesen Geschäften betraut sind.
 
-###### b. Mitwirkung des Beamten
+###### b. Mitwirkung <br>des Beamten
 
 ###### Art. 500
 
@@ -5915,7 +6076,7 @@ Die öffentliche letztwillige Verfügung erfolgt unter Mitwirkung von zwei Zeuge
 
 <sup>3</sup> Der Beamte hat die Urkunde zu datieren und ebenfalls zu unterschreiben.
 
-###### c. Mitwirkung der Zeugen
+###### c. Mitwirkung <br>der Zeugen
 
 ###### Art. 501
 
@@ -5925,7 +6086,7 @@ Die öffentliche letztwillige Verfügung erfolgt unter Mitwirkung von zwei Zeuge
 
 <sup>3</sup> Es ist nicht erforderlich, dass die Zeugen vom Inhalt der Urkunde Kenntnis erhalten.
 
-###### d. Errichtung ohne Lesen und Unterschrift <br>des Erblassers
+###### d. Errichtung ohne Lesen und Unterschrift des Erblassers
 
 ###### Art. 502
 
@@ -6046,7 +6207,7 @@ Wer auf Grund eines Erbvertrages Leistungen unter Lebenden zu fordern hat, kann,
 
 [^art_514-1]: SR 220
 
-###### 2. Vorabsterben <br>des Erben
+###### 2. Vorabsterben des Erben
 
 ###### Art. 515
 
@@ -6620,7 +6781,7 @@ Ist ein Inventar als Sicherungsmassregel aufgenommen worden, so beginnt die Fris
 
 <sup>2</sup> Hat ein Erbe sich vor Ablauf der Frist in die Angelegenheiten der Erbschaft eingemischt oder Handlungen vorgenommen, die nicht durch die blosse Verwaltung der Erbschaft und durch den Fortgang der Geschäfte des Erblassers gefordert waren, oder hat er Erbschaftssachen sich angeeignet oder verheimlicht, so kann er die Erbschaft nicht mehr ausschlagen.
 
-###### III. Ausschlagung eines <br>Miterben
+###### III. Ausschlagung eines Miterben
 
 ###### Art. 572
 
@@ -7746,7 +7907,7 @@ Stehen Vorrichtungen zur Abgrenzung zweier Grundstücke, wie Mauern, Hecken, Zä
 
 <sup>3</sup> Bei bösem Glauben des bauenden Materialeigentümers kann es auch nur dasjenige zusprechen, was der Bau für den Grundeigentümer allermindestens wert ist.
 
-###### c. Zuweisung des Grundeigentums
+###### c. Zuweisung <br>des Grundeigentums
 
 ###### Art. 673
 
@@ -7862,7 +8023,7 @@ Fügt ein Grundeigentümer bei rechtmässiger Bewirtschaftung seines Grundstück
 
 [^art_681a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 
-###### 3. Abänderung, Verzicht
+###### 3. Abänderung, <br>Verzicht
 
 ###### Art. 681*b*[^art_681b-1]
 
@@ -8848,7 +9009,7 @@ Die Ersatzansprüche des Eigentümers wegen Veränderung oder Wertverminderung d
 
 <sup>3</sup> Bei der Ausübung dieses Rechtes hat er nach den Regeln einer sorgfältigen Wirtschaft zu verfahren.
 
-###### b. Natürliche Früchte
+###### b. Natürliche <br>Früchte
 
 ###### Art. 756
 
@@ -9661,7 +9822,7 @@ Lässt sich ein Grundpfandgläubiger nicht identifizieren oder ist sein Wohnort 
 
 ###### II. Untergang
 
-###### 1. Recht auf <br>Löschung
+###### 1. Recht auf Löschung
 
 ###### Art. 826
 
@@ -10056,7 +10217,7 @@ Anleihensobligationen, die auf den Namen der Gläubiger oder auf den Inhaber lau
 - 1. durch Errichtung einer Grundpfandverschreibung oder eines Schuldbriefes für das ganze Anleihen und die Bezeichnung eines Stellvertreters für die Gläubiger und den Schuldner;
 - 2. durch die Errichtung eines Grundpfandrechtes für das ganze Anleihen zugunsten der Ausgabestelle und Bestellung eines Pfandrechtes an dieser Grundpfandforderung für die Obligationsgläubiger.
 
-###### B. ...
+###### B. …
 
 #### Dreiundzwanzigster Titel: Das Fahrnispfand
 
@@ -10588,7 +10749,7 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 ###### I. Bestand
 
-###### 1. Im <br>Allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 942
 
@@ -10676,7 +10837,7 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 ###### 4. Verordnungen
 
-###### a. Im <br>Allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 949
 
@@ -11144,9 +11305,9 @@ Das Grundbuchamt kann einen Eintrag von Amtes wegen löschen, wenn dieser:
 
 [^erster_abschnitt_die_anwendung_bisherige-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
 
-#### A. Allgemeine <br>Bestimmungen
+#### A. Allgemeine Bestimmungen
 
-##### I. Regel <br>der Nichtrückwirkung
+##### I. Regel der Nichtrückwirkung
 
 ###### Art. 1
 
@@ -11284,6 +11445,31 @@ Für Scheidungsprozesse, die beim Inkrafttreten der Änderung vom 19. Dezember 2
 [^art_7c-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2003 (Trennungsfrist im Scheidungsrecht), in Kraft seit 1. Juni 2004 (AS 2004 2161; BBl 2003 3927 5825).
 [^art_7c-2]: AS 2004 2161
 
+###### 4. Berufliche Vorsorge
+
+###### Art. 7*d*[^art_7d-1]
+
+<sup>1</sup> Für die berufliche Vorsorge bei Scheidung gilt das neue Recht, sobald die Änderung vom 19. Juni 2015 in Kraft getreten ist.
+
+<sup>2</sup> Auf Scheidungsprozesse, die beim Inkrafttreten der Änderung vom 19. Juni 2015 vor einer kantonalen Instanz rechtshängig sind, findet das neue Recht Anwendung.
+
+<sup>3</sup> Das Bundesgericht entscheidet nach bisherigem Recht, wenn der angefochtene Entscheid vor dem Inkrafttreten der Änderung vom 19. Juni 2015 ergangen ist; dies gilt auch bei einer allfälligen Rückweisung an die kantonale Instanz.
+
+[^art_7d-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+
+###### 5. Umwandlung bestehender Renten
+
+###### Art. 7*e*[^art_7e-1]
+
+<sup>1</sup> Hat das Gericht unter bisherigem Recht bei Scheidung nach Eintritt eines Vorsorgefalls dem berechtigten Ehegatten eine Entschädigung in Form einer Rente zugesprochen, die erst mit dem Tod des verpflichteten oder des berechtigten Ehegatten erlischt, so kann der berechtigte Ehegatte innerhalb eines Jahres nach dem Inkrafttreten der Änderung vom 19. Juni 2015 beim Gericht verlangen, dass ihm stattdessen eine lebenslange Rente nach Artikel 124*a* zugesprochen wird, wenn der verpflichtete Ehegatte eine Invalidenrente nach dem reglementarischen Rentenalter oder eine Altersrente bezieht.
+
+<sup>2</sup> Bei ausländischen Entscheidungen bestimmt sich die Zuständigkeit nach Artikel 64 des Bundesgesetzes vom 18. Dezember 1987[^art_7e-2] über das Internationale Privatrecht.
+
+<sup>3</sup> Die Rente nach bisherigem Recht gilt als zugesprochener Rentenanteil.
+
+[^art_7e-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^art_7e-2]: SR 291
+
 ##### Iter. Wirkungen der Ehe im Allgemeinen
 
 ###### 1. Grundsatz
@@ -11376,7 +11562,7 @@ Die bisherigen Bestimmungen über die Ersatzforderungen der Ehefrau für das ein
 
 [^art_9e-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 
-###### 4. Beibehaltung der gesetzlichen oder gerichtlichen Gütertrennung
+###### 4. Beibehaltung <br>der gesetzlichen <br>oder gerichtlichen Gütertrennung
 
 ###### Art. 9*f*[^art_9f-1]
 
@@ -11426,7 +11612,7 @@ Haben die Ehegatten unter dem bisherigen Recht Gütertrennung vereinbart, so gel
 
 [^art_10c-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 
-###### e. Im Hinblick auf das Inkrafttreten des neuen Rechts abgeschlossene Eheverträge
+###### e. Im Hinblick auf das Inkrafttreten des <br>neuen Rechts abgeschlossene Eheverträge
 
 ###### Art. 10*d*[^art_10d-1]
 
@@ -11536,7 +11722,7 @@ Für die Anfechtung einer unter dem bisherigen Recht erfolgten Ehelicherklärung
 
 ##### IV. Vaterschaftsklage
 
-###### 1. Hängige <br>Klagen
+###### 1. Hängige Klagen
 
 ###### Art. 13[^art_13-2]
 
@@ -11566,11 +11752,22 @@ Wer durch das Inkrafttreten des Bundesgesetzes vom 7. Oktober 1994 mündig wird,
 
 ##### IVter. Unterhaltsbeiträge
 
+##### 1. Bestehende Unterhaltstitel
+
 ###### Art. 13*c*[^art_13c-1]
 
-Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober 1994 bis zur Mündigkeit festgelegt worden sind, werden bis zur Vollendung des 20. Altersjahres geschuldet.
+Unterhaltsbeiträge an das Kind, die vor dem Inkrafttreten der Änderung vom 20. März 2015 in einem genehmigten Unterhaltsvertrag oder in einem Entscheid festgelegt worden sind, werden auf Gesuch des Kindes neu festgelegt. Sofern sie gleichzeitig mit Unterhaltsbeiträgen an den Elternteil festgelegt worden sind, ist ihre Anpassung nur bei einer erheblichen Veränderung der Verhältnisse zulässig.
 
-[^art_13c-1]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
+Art. 13cbis[^art_13c-2]
+
+[^art_13c-1]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 1126; BBl 1993 I 1169). Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^art_13c-2]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+
+###### 2. Rechtshängige Verfahren
+
+1 Auf Verfahren, die beim Inkrafttreten der Änderung vom 20. März 2015 rechtshängig sind, findet das neue Recht Anwendung.
+
+2 Das Bundesgericht entscheidet nach bisherigem Recht, wenn der angefochtene Entscheid vor dem Inkrafttreten der Änderung vom 20. März 2015 ergangen ist; dies gilt auch bei einer allfälligen Rückweisung an die kantonale Instanz.
 
 ##### IVquater. Name des Kindes
 
@@ -12051,12 +12248,13 @@ Mit dem Inkrafttreten dieses Gesetzes sind die zivilrechtlichen Bestimmungen der
 
 <sup>2</sup> Sie können die Urkundspersonen auch ermächtigen, die Übereinstimmung der von ihnen erstellten elektronischen Kopien mit den Originaldokumenten auf Papier sowie die Echtheit von Unterschriften elektronisch zu beglaubigen.
 
-<sup>3</sup> Die Urkundsperson muss eine qualifizierte elektronische Signatur verwenden, die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 19. Dezember 2003[^art_55a-2] über die elektronische Signatur beruht.
+<sup>3</sup> Die Urkundsperson muss eine qualifizierte elektronische Signatur verwenden, die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 18. März 2016[^art_55a-2] über die elektronische Signatur beruht.[^art_55a-3]
 
 <sup>4</sup> Der Bundesrat erlässt Ausführungsbestimmungen, welche die Interoperabilität der Informatiksysteme sowie die Integrität, Authentizität und Sicherheit der Daten gewährleisten.
 
 [^art_55a-1]: Eingefügt durch Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^art_55a-2]: SR 943.03
+[^art_55a-3]: Fassung gemäss Anhang Ziff. II 3 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001).
 
 #### E. Wasserrechtsverleihungen
 
@@ -12086,7 +12284,7 @@ Das Bundesgesetz vom 11. April 1889[^art_58-2] über Schuldbetreibung und Konkur
 [^art_58-2]: SR 281.1
 [^art_58-3]: Text siehe im genannten BG. Für die Fassung der Art. 132bis, 141 Abs. 3 und 258 Abs. 4 siehe AS 24 233 SchlT Art. 60.
 
-#### K. Anwendung schweizerischen und fremden Rechtes
+#### K. Anwendung schweizerischen <br>und fremden Rechtes
 
 ##### Art. 59[^art_59-1]
 
@@ -12108,11 +12306,7 @@ Das Bundesgesetz vom 11. April 1889[^art_58-2] über Schuldbetreibung und Konkur
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zivilrechtlichen Bestimmungen des Bundes aufgehoben.
 
-<sup>2</sup> Insbesondere sind aufgehoben:
-
-das Bundesgesetz vom 24. Dezember 1874[^art_60-2] betreffend Feststellung und Beurkundung des Zivilstandes und die Ehe;
-
-das Bundesgesetz vom 22. Juni 1881[^art_60-3] betreffend die persönliche Handlungsfähigkeit; <br>das Bundesgesetz vom 14. Juni 1881[^art_60-4] über das Obligationenrecht.
+<sup>2</sup> Insbesondere sind aufgehoben: <br>das Bundesgesetz vom 24. Dezember 1874[^art_60-2] betreffend Feststellung und Beurkundung des Zivilstandes und die Ehe; <br>das Bundesgesetz vom 22. Juni 1881[^art_60-3] betreffend die persönliche Handlungsfähigkeit; <br>das Bundesgesetz vom 14. Juni 1881[^art_60-4] über das Obligationenrecht.
 
 <sup>3</sup> In Geltung bleiben die Spezialgesetze betreffend das Eisenbahn-, Dampfschiff-, Post-, Telegraphen- und Telefonrecht, die Verpfändung und Zwangsliquidation der Eisenbahnen, diejenigen betreffend die Fabrikarbeit und die Haftbarkeit aus Fabrikbetrieb und aus andern Unternehmungen sowie alle Bundesgesetze über Gegenstände des Obligationenrechts, die neben dem Bundesgesetz vom 14. Juni 1881 über das Obligationenrecht erlassen worden sind.
 
@@ -12716,7 +12910,7 @@ Bei der Teilung kann der überlebende Ehegatte verlangen, dass ihm auf Anrechnun
 
 <sup>2</sup> Wird diese Aufhebung von dem Gläubiger eines Kindes gefordert, so können die übrigen Beteiligten verlangen, dass es ausscheide.
 
-###### 4. Durch Heirat <br>oder Tod eines Kindes
+###### 4. Durch Heirat oder Tod eines Kindes
 
 ###### Art. 235
 

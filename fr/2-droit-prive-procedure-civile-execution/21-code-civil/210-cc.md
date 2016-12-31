@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20160401/fr"
-version_date: "2016-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20170101/fr"
+version_date: "2017-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er avril 2016)
+du 10 décembre 1907 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -618,7 +618,7 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 [^art_43a-3]: RS 143.1
 [^art_43a-4]: Nouvelle teneur selon le ch. 4 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
 [^art_43a-5]: RS 361
-[^art_43a-6]: RS 311.0. Actuellement «art. 365».
+[^art_43a-6]: RS 311.0. Actuellement: art. 365.
 [^art_43a-7]: Office fédéral de la police
 
 ##### B. Organisation
@@ -650,11 +650,12 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 - 2. assister et conseiller les officiers de l’état civil;
 - 3. collaborer à la tenue des registres et à la procédure préparatoire du mariage;
 - 4. décider de la reconnaissance et de la transcription des faits d’état civil survenus à l’étranger et des décisions relatives à l’état civil prises par des autorités étrangères;
-- 5. assurer la formation et le perfectionnement des personnes qui travaillent dans le domaine de l’état civil.
+- 5. [^art_45-1] assurer la formation et la formation continue des personnes qui travaillent dans le domaine de l’état civil.
 
-<sup>3</sup> La Confédération exerce la haute surveillance. Elle peut saisir les voies de droit cantonales contre les décisions des officiers de l’état civil et celles des autorités de surveillance.[^art_45-1]
+<sup>3</sup> La Confédération exerce la haute surveillance. Elle peut saisir les voies de droit cantonales contre les décisions des officiers de l’état civil et celles des autorités de surveillance.[^art_45-2]
 
-[^art_45-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
+[^art_45-1]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
+[^art_45-2]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
 
 ###### I*a*. Banque de données centrale
 
@@ -712,7 +713,7 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 
 4\. à la surveillance.[^art_48-2]
 
-<sup>3</sup> Afin d’assurer une exacte exécution des tâches, le Conseil fédéral peut fixer des exigences minimales quant à la formation et au perfectionnement des personnes qui travaillent dans le domaine de l’état civil et quant au degré d’occupation des officiers de l’état civil.
+<sup>3</sup> Afin d’assurer une exacte exécution des tâches, le Conseil fédéral peut fixer des exigences minimales quant à la formation et à la formation continue des personnes qui travaillent dans le domaine de l’état civil et quant au degré d’occupation des officiers de l’état civil.[^art_48-3]
 
 <sup>4</sup> Il fixe le tarif des émoluments en matière d’état civil.
 
@@ -720,11 +721,12 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 
 - 1. l’annonce des faits relevant de l’état civil;
 - 2. les déclarations concernant l’état civil;
-- 3. les communications et l’établissement d’extraits des registres.[^art_48-3]
+- 3. les communications et l’établissement d’extraits des registres.[^art_48-4]
 
 [^art_48-1]: RS 831.10
 [^art_48-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 23 juin 2006 sur l’harmonisation de registres, en vigueur depuis le 1er janv. 2008 (RO 2006 4165; FF 2006 439).
-[^art_48-3]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
+[^art_48-3]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
+[^art_48-4]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
 
 ###### II. Droit cantonal
 
@@ -1268,19 +1270,21 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 - 1. [^art_89a-9] la définition et les principes de la prévoyance professionnelle et le salaire ou le revenu assuré (art. 1, 33*a* et 33*b*),
 - 2. [^art_89a-10] l’assujettissement des personnes à l’AVS (art. 5, al. 1),
 - 3. les bénéficiaires de prestations de survivants (art. 20*a*),
-- 3*a*. [^art_89a-11] le maintien provisoire de l’assurance et du droit aux prestations en cas de réduction ou de suppression de la rente de l’assurance-invalidité (art. 26*a*),
-- 4. [^art_89a-12] l’adaptation à l’évolution des prix des prestations réglementaires (art. 36, al. 2 à 4),
+- 3*a*. [^art_89a-11] l’adaptation de la rente d’invalidité après le partage de la prévoyance professionnelle (art. 24, al. 5),
+- 3*b*. [^art_89a-12] le maintien provisoire de l’assurance et du droit aux prestations en cas de réduction ou de suppression de la rente de l’assurance-invalidité (art. 26*a*),
+- 4. [^art_89a-13] l’adaptation à l’évolution des prix des prestations réglementaires (art. 36, al. 2 à 4),
+- 4*a*[^art_89a-14]. le consentement au versement de la prestation en capital (art. 37*a*),
 - 5. la prescription des droits et la conservation des pièces (art. 41),
-- 5*a*. [^art_89a-13] l’utilisation, le traitement et la communication du numéro d’assuré AVS (art. 48, al. 4, 85*a*, let. f, et 86*a*, al. 2, let. bbis),
+- 5*a*. [^art_89a-15] l’utilisation, le traitement et la communication du numéro d’assuré AVS (art. 48, al. 4, 85*a*, let. f, et 86*a*, al. 2, let. bbis),
 - 6. la responsabilité (art. 52),
-- 7. [^art_89a-14] l’agrément et les tâches des organes de contrôle (art. 52*a* à 52*e*),
-- 8*. *[^art_89a-15] l’intégrité et la loyauté des responsables, les actes juridiques passés avec des personnes proches et les conflits d’intérêts (art. 51*b*, 51*c* et 53*a*),
+- 7. [^art_89a-16] l’agrément et les tâches des organes de contrôle (art. 52*a* à 52*e*),
+- 8*. *[^art_89a-17] l’intégrité et la loyauté des responsables, les actes juridiques passés avec des personnes proches et les conflits d’intérêts (art. 51*b*, 51*c* et 53*a*),
 - 9. la liquidation partielle ou totale (art. 53*b* à 53*d*),
-- 10. [^art_89a-16] la résiliation de contrats (art. 53*e* et 53*f*),
+- 10. [^art_89a-18] la résiliation de contrats (art. 53*e* et 53*f*),
 - 11. le fonds de garantie (art. 56, al. 1, let. c, al. 2 à 5, art. 56*a*, 57 et 59),
-- 12. [^art_89a-17] la surveillance et la haute surveillance (art. 61 à 62*a* et 64 à 64*c*),
-- 13. [^art_89a-18] …
-- 14. [^art_89a-19] la sécurité financière (art. 65, al. 1, 3 et 4, 66, al. 4, 67 et 72*a* à 72*g*),
+- 12. [^art_89a-19] la surveillance et la haute surveillance (art. 61 à 62*a* et 64 à 64*c*),
+- 13. [^art_89a-20] …
+- 14. [^art_89a-21] la sécurité financière (art. 65, al. 1, 3 et 4, 66, al. 4, 67 et 72*a* à 72*g*),
 - 15. la transparence (art. 65*a*),
 - 16. les réserves (art. 65*b*),
 - 17. les contrats d’assurance entre institutions de prévoyance et institutions d’assurance (art. 68, al. 3 et 4),
@@ -1289,7 +1293,7 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 - 20. les dispositions pénales (art. 75 à 79),
 - 21. le rachat (art. 79*b*),
 - 22. le salaire et le revenu assurable (art. 79*c*),
-- 23. l’information des assurés (art. 86*b*).[^art_89a-20]
+- 23. l’information des assurés (art. 86*b*).[^art_89a-22]
 
 <sup>7</sup> Les fondations de prévoyance en faveur du personnel dont l’activité s’étend au domaine de la prévoyance vieillesse, survivants et invalidité mais qui ne sont pas soumises à la LFLP, comme les fonds patronaux de prévoyance à prestations discrétionnaires et les fondations de financement, sont régies exclusivement par les dispositions suivantes de la LPP sur:
 
@@ -1302,13 +1306,13 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 - 7. la surveillance et la haute surveillance (art. 61 à 62*a* et 64 à 64*b*);
 - 8. le contentieux (art. 73 et 74);
 - 9. les dispositions pénales (art. 75 à 79);
-- 10. le traitement fiscal (art. 80, 81, al. 1, et 83).[^art_89a-21]
+- 10. le traitement fiscal (art. 80, 81, al. 1, et 83).[^art_89a-23]
 
 <sup>8</sup> Les fondations de prévoyance visées à l’al. 7 sont en outre régies par les dispositions suivantes:
 
 - 1. elles administrent leur fortune de manière à garantir la sécurité des placements, un rendement raisonnable et à disposer des liquidités nécessaires à l’exécution de leurs tâches;
 - 2. l’autorité de surveillance décide, sur demande du conseil de fondation, de la liquidation partielle des fonds patronaux de prévoyance à prestations discrétionnaires;
-- 3. elles tiennent compte, par analogie, des principes de l’égalité de traitement et de l’adéquation.[^art_89a-22]
+- 3. elles tiennent compte, par analogie, des principes de l’égalité de traitement et de l’adéquation.[^art_89a-24]
 
 [^art_89a-1]: Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845). Jusqu’à l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation) le 1<sup>er</sup> janv. 2013 (RO 2011 725): art. 89bis.
 [^art_89a-2]: RS 220
@@ -1320,22 +1324,24 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 [^art_89a-8]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1er avr. 2016 (RO 2016 935; FF 2014 5929 6399).
 [^art_89a-9]: Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Mesures destinées à faciliter la participation des travailleurs âgés au marché du travail), en vigueur depuis le 1er janv. 2011 (RO 2010 4427; FF 2007 5381).
 [^art_89a-10]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1er avr. 2016 (RO 2016 935; FF 2014 5929 6399).
-[^art_89a-11]: Introduit par le ch. 2 de l’annexe à la LF du 18 mars 2011 (6e révision AI, premier volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
-[^art_89a-12]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
-[^art_89a-13]: Introduit par le ch. 1 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^art_89a-14]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^art_89a-15]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^art_89a-16]: Nouvelle teneur selon le ch. II de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803; FF 2005 5571 5583).
+[^art_89a-11]: Introduit par le ch. 2 de l’annexe à la LF du 18 mars 2011 (6e révision AI, premier volet) (RO 2011 5659; FF 2010 1647). Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_89a-12]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_89a-13]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
+[^art_89a-14]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_89a-15]: Introduit par le ch. 1 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^art_89a-16]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
 [^art_89a-17]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^art_89a-18]: Abrogé par le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^art_89a-19]: Nouvelle teneur selon le ch. II 1 de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619).
-[^art_89a-20]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RO 1983 797; FF 1976 I 117). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avr. 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677; FF 2000 2495).
-[^art_89a-21]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1er avr. 2016 (RO 2016 935; FF 2014 5929 6399).
-[^art_89a-22]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1er avr. 2016 (RO 2016 935; FF 2014 5929 6399).
+[^art_89a-18]: Nouvelle teneur selon le ch. II de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803; FF 2005 5571 5583).
+[^art_89a-19]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^art_89a-20]: Abrogé par le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^art_89a-21]: Nouvelle teneur selon le ch. II 1 de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619).
+[^art_89a-22]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RO 1983 797; FF 1976 I 117). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avr. 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677; FF 2000 2495).
+[^art_89a-23]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1er avr. 2016 (RO 2016 935; FF 2014 5929 6399).
+[^art_89a-24]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1er avr. 2016 (RO 2016 935; FF 2014 5929 6399).
 
 ### Titre deuxièmebis:[^titre_deuxièmebis_des_fonds_recueillis-1] Des fonds recueillis
 
-[^titre_deuxièmebis_des_fonds_recueillis-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635). Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^titre_deuxièmebis_des_fonds_recueillis-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635). Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 
 #### A. Défaut d’administration
 
@@ -1709,33 +1715,97 @@ L’époux qui a changé de nom lors de la conclusion du mariage conserve ce nom
 
 ###### D. Prévoyance professionnelle
 
-###### I. Avant la survenance d’un cas de prévoyance
+###### I. Principe
 
-###### 1. Partage des prestations de sortie
+###### Art. 122[^art_122-1]
 
-###### Art. 122
+Les prétentions de prévoyance professionnelle acquises durant le mariage et jusqu’à l’introduction de la procédure de divorce sont partagées entre les époux.
 
-<sup>1</sup> Lorsque l’un des époux au moins est affilié à une institution de prévoyance professionnelle et qu’aucun cas de prévoyance n’est survenu, chaque époux a droit à la moitié de la prestation de sortie de son conjoint calculée pour la durée du mariage selon les dispositions de la loi du 17 décembre 1993 sur le libre passage[^art_122-1].
+[^art_122-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 
-<sup>2</sup> Lorsque les conjoints ont des créances réciproques, seule la différence entre ces deux créances doit être partagée.
+###### II. Partage des prestations de sortie
 
-[^art_122-1]: RS 831.42
+###### Art. 123[^art_123-1]
 
-###### 2. Renonciation et exclusion
+<sup>1</sup> Les prestations de sortie acquises, y compris les avoirs de libre passage et les versements anticipés pour la propriété du logement, sont partagées par moitié.
 
-###### Art. 123
+<sup>2</sup> L’al. 1 ne s’applique pas aux versements uniques issus de biens propres de par la loi.
 
-<sup>1</sup> Un époux peut, par convention, renoncer en tout ou en partie à son droit, à condition qu’il puisse bénéficier d’une autre manière d’une prévoyance vieillesse et invalidité équivalente.
+<sup>3</sup> Les prestations de sortie à partager se calculent conformément aux art. 15 à 17 et 22*a* ou 22*b* de la loi du 17 décembre 1993 sur le libre passage[^art_123-2].
 
-<sup>2</sup> Le juge peut refuser le partage, en tout ou en partie, lorsque celui-ci s’avère manifestement inéquitable pour des motifs tenant à la liquidation du régime matrimonial ou à la situation économique des époux après le divorce.
+[^art_123-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_123-2]: RS 831.42
 
-###### II. Après la survenance d’un cas de prévoyance ou en cas d’impossibilité du partage
+###### III. Partage en cas de perception d’une rente d’invalidité avant l’âge réglementaire de la retraite
 
-###### Art. 124
+###### Art. 124[^art_124-1]
 
-<sup>1</sup> Une indemnité équitable est due lorsqu’un cas de prévoyance est déjà survenu pour l’un des époux ou pour les deux ou que les prétentions en matière de prévoyance professionnelle acquises durant le mariage ne peuvent être partagées pour d’autres motifs.
+<sup>1</sup> Si, au moment de l’introduction de la procédure de divorce, l’un des époux perçoit une rente d’invalidité et qu’il n’a pas encore atteint l’âge réglementaire de la retraite, le montant auquel il aurait droit en vertu de l’art. 2, al. 1ter, de la loi du 17 décembre 1993 sur le libre passage[^art_124-2] en cas de suppression de sa rente est considéré comme prestation de sortie.
 
-<sup>2</sup> Le juge peut astreindre le débiteur à fournir des sûretés si les circonstances le justifient.
+<sup>2</sup> Les dispositions relatives au partage des prestations de sortie s’appliquent par analogie.
+
+<sup>3</sup> Le Conseil fédéral détermine quels sont les cas dans lesquels le montant visé à l’al. 1 ne peut pas être utilisé pour le partage parce que la rente d’invalidité est réduite pour cause de surindemnisation.
+
+[^art_124-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_124-2]: RS 831.42
+
+###### IV. Partage en cas de perception d’une rente d’invalidité après l’âge réglementaire de la retraite ou d’une rente de vieillesse
+
+###### Art. 124*a*[^art_124a-1]
+
+<sup>1</sup> Si, au moment de l’introduction de la procédure de divorce, l’un des époux perçoit une rente d’invalidité alors qu’il a déjà atteint l’âge réglementaire de la retraite ou perçoit une rente de vieillesse, le juge apprécie les modalités du partage. Il tient compte en particulier de la durée du mariage et des besoins de prévoyance de chacun des époux.
+
+<sup>2</sup> La part de rente attribuée au conjoint créancier est convertie en rente viagère. L’institution de prévoyance du conjoint débiteur lui verse cette dernière ou la transfère dans sa prévoyance professionnelle.
+
+<sup>3</sup> Le Conseil fédéral règle:
+
+- 1. la conversion technique de la part de rente attribuée au conjoint créancier en une rente viagère;
+- 2. la manière de procéder lorsque les prestations de vieillesse sont différées ou que la rente d’invalidité est réduite pour cause de surindemnisation.
+
+[^art_124a-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+
+###### V. Exceptions
+
+###### Art. 124*b*[^art_124b-1]
+
+<sup>1</sup> Les époux peuvent, dans une convention sur les effets du divorce, s’écarter du partage par moitié ou renoncer au partage de la prévoyance professionnelle, à condition qu’une prévoyance vieillesse et invalidité adéquate reste assurée.
+
+<sup>2</sup> Le juge attribue moins de la moitié de la prestation de sortie au conjoint créancier ou n’en attribue aucune pour de justes motifs. C’est le cas en particulier lorsque le partage par moitié s’avère inéquitable en raison:
+
+- 1. de la liquidation du régime matrimonial ou de la situation économique des époux après le divorce;
+- 2. des besoins de prévoyance de chacun des époux, compte tenu notamment de leur différence d’âge.
+
+<sup>3</sup> Le juge peut ordonner l’attribution de plus de la moitié de la prestation de sortie au conjoint créancier lorsque celui-ci prend en charge des enfants communs après le divorce et que le conjoint débiteur dispose encore d’une prévoyance vieillesse et invalidité adéquate.
+
+[^art_124b-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+
+###### VI. Compensation des prétentions réciproques
+
+###### Art. 124*c*[^art_124c-1]
+
+<sup>1</sup> Les prétentions réciproques des époux à des prestations de sortie ou à des parts de rente sont compensées entre elles. La compensation des prétentions à une rente a lieu avant la conversion de la part de rente attribuée au conjoint créancier en une rente viagère.
+
+<sup>2</sup> Les prestations de sortie ne peuvent être compensées par des parts de rente que si les époux et leurs institutions de prévoyance respectives y consentent.
+
+[^art_124c-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+
+###### VII. Exécution ne pouvant être raisonnablement exigée
+
+###### Art. 124*d*[^art_124d-1]
+
+Si l’exécution du partage au moyen de la prévoyance professionnelle ne peut être raisonnablement exigée compte tenu des besoins de prévoyance de chacun des époux, le conjoint débiteur est redevable au conjoint créancier d’une prestation en capital.
+
+[^art_124d-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+
+###### VIII. Exécution impossible
+
+###### Art. 124*e*[^art_124e-1]
+
+<sup>1</sup> Si l’exécution du partage au moyen de la prévoyance professionnelle s’avère impossible, le conjoint débiteur est redevable au conjoint créancier d’une indemnité équitable sous la forme d’une prestation en capital ou d’une rente.
+
+<sup>2</sup> A la demande du conjoint débiteur, un jugement suisse peut être adapté lorsque des prétentions de prévoyance existant à l’étranger ont été compensées par une indemnité équitable au sens de l’al. 1 et que ces prétentions de prévoyance ont par la suite été partagées en vertu d’une décision étrangère contraignante pour le débiteur étranger des prestations de prévoyance.
+
+[^art_124e-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 
 ###### E. Entretien après le divorce
 
@@ -1806,19 +1876,27 @@ Le juge peut décider que la contribution d’entretien sera augmentée ou rédu
 
 ###### IV. Exécution
 
-###### 1. Aide au recouvrement et avances
+###### 1. Aide au recouvrement
 
-###### Art. 131
+###### Art. 131[^art_131-1]
 
-<sup>1</sup> Lorsque le débiteur néglige son obligation d’entretien, l’autorité de protection de l’enfant[^art_131-1] ou un autre office désigné par le droit cantonal aide de manière adéquate, et en règle générale gratuitement, le créancier qui le demande à obtenir le versement de la contribution d’entretien.
+<sup>1</sup> Lorsque le débiteur néglige son obligation d’entretien, un office spécialisé désigné par le droit cantonal aide de manière adéquate, et en règle générale gratuitement, le créancier qui le demande à obtenir l’exécution des prestations d’entretien.
 
-<sup>2</sup> Il appartient au droit public de régler le versement d’avances lorsque le débiteur ne satisfait pas à son obligation d’entretien.
+<sup>2</sup> Le Conseil fédéral définit les prestations d’aide au recouvrement.
 
-<sup>3</sup> La prétention de la contribution d’entretien passe avec tous les droits qui lui sont rattachés à la collectivité publique lorsque celle-ci assume l’entretien du créancier.
+[^art_131-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 
-[^art_131-1]: Nouvelle expression selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635). Il a été tenu compte de cette mod. dans tout le texte.
+###### 2. Avances
 
-###### 2. Avis aux débiteurs et fourniture de sûretés
+###### Art. 131*a*[^art_131a-1]
+
+<sup>1</sup> Il appartient au droit public de régler le versement d’avances lorsque le débiteur ne satisfait pas à son obligation d’entretien.
+
+<sup>2</sup> La prétention à la contribution d’entretien passe avec tous les droits qui lui sont rattachés à la collectivité publique lorsque celle-ci assume l’entretien du créancier.
+
+[^art_131a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+
+###### 3. Avis aux débiteurs et fourniture de sûretés
 
 ###### Art. 132
 
@@ -2040,9 +2118,9 @@ Un époux est fondé à refuser la vie commune aussi longtemps que sa personnali
 
 ###### Art. 176
 
-<sup>1</sup> A la requête d’un des conjoints et si la suspension de la vie commune est fondée, le juge:
+<sup>1</sup> A la requête d’un époux et si la suspension de la vie commune est fondée, le juge:[^art_176-1]
 
-- 1. fixe la contribution pécuniaire à verser par l’une des parties à l’autre;
+- 1. [^art_176-2] fixe les contributions d’entretien à verser respectivement aux enfants et à l’époux;
 - 2. prend les mesures en ce qui concerne le logement et le mobilier de ménage;
 - 3. ordonne la séparation de biens si les circonstances le justifient.
 
@@ -2050,7 +2128,20 @@ Un époux est fondé à refuser la vie commune aussi longtemps que sa personnali
 
 <sup>3</sup> Lorsqu’il y a des enfants mineurs, le juge ordonne les mesures nécessaires, d’après les dispositions sur les effets de la filiation.
 
-###### 4. Avis aux débiteurs
+[^art_176-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_176-2]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+
+###### 4. Exécution
+
+###### a. Aide au recouvrement et avances
+
+###### Art. 176*a*[^art_176a-1]
+
+Les dispositions du droit du divorce et du droit des effets de la filiation relatives à l’aide au recouvrement et aux avances sont applicables.
+
+[^art_176a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+
+###### b. Avis aux débiteurs
 
 ###### Art. 177
 
@@ -3338,17 +3429,31 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 [^chapitre_ii_de_l_obligation_d_entretien_-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 
-###### A. Objet et étendue
+###### A. En général
+
+###### I. Objet et étendue
 
 ###### Art. 276[^art_276-1]
 
-<sup>1</sup> Les père et mère doivent pourvoir à l’entretien de l’enfant et assumer, par conséquent, les frais de son éducation, de sa formation et des mesures prises pour le protéger.
+<sup>1</sup> L’entretien est assuré par les soins, l’éducation et des prestations pécuniaires.[^art_276-2]
 
-<sup>2</sup> L’entretien est assuré par les soins et l’éducation ou, lorsque l’enfant n’est pas sous la garde de ses père et mère, par des prestations pécuniaires.
+<sup>2</sup> Les père et mère contribuent ensemble, chacun selon ses facultés, à l’entretien convenable de l’enfant et assument en particulier les frais de sa prise en charge, de son éducation, de sa formation et des mesures prises pour le protéger.[^art_276-3]
 
 <sup>3</sup> Les père et mère sont déliés de leur obligation d’entretien dans la mesure où l’on peut attendre de l’enfant qu’il subvienne à son entretien par le produit de son travail ou par ses autres ressources.
 
 [^art_276-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_276-2]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_276-3]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+
+###### II. Priorité de l’obligation d’entretien à l’égard de l’enfant mineur
+
+###### Art. 276*a*[^art_276a-1]
+
+<sup>1</sup> L’obligation d’entretien envers un enfant mineur prime les autres obligations d’entretien du droit de la famille.
+
+<sup>2</sup> Dans des cas dûment motivés, le juge peut déroger à cette règle, en particulier pour éviter de porter préjudice à l’enfant majeur qui a droit à une contribution d’entretien.
+
+[^art_276a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 
 ###### B. Durée
 
@@ -3390,23 +3495,35 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 [^art_280-1]: Abrogés par le ch. II 3 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
-###### IV. Etendue de la contribution d’entretien
+###### IV. Détermination de la contribution d’entretien
+
+###### 1. Contribution des père et mère
 
 ###### Art. 285[^art_285-1]
 
-<sup>1</sup> La contribution d’entretien doit correspondre aux besoins de l’enfant ainsi qu’à la situation et aux ressources des père et mère; il est tenu compte de la fortune et des revenus de l’enfant ainsi que de la participation de celui des parents qui n’a pas la garde de l’enfant à la prise en charge de ce dernier.[^art_285-2]
+<sup>1</sup> La contribution d’entretien doit correspondre aux besoins de l’enfant ainsi qu’à la situation et aux ressources de ses père et mère; il est tenu compte de la fortune et des revenus de l’enfant.
 
-<sup>2</sup> Sauf décision contraire du juge, les allocations pour enfants, les rentes d’assurances sociales et d’autres prestations destinées à l’entretien de l’enfant, qui reviennent à la personne tenue de pourvoir à son entretien, doivent être versées en sus de la contribution d’entretien.
+<sup>2</sup> La contribution d’entretien sert aussi à garantir la prise en charge de l’enfant par les parents et les tiers.
 
-<sup>2bis</sup> Les rentes d’assurances sociales ou d’autres prestations destinées à l’entretien de l’enfant, qui reviennent par la suite au père ou à la mère en raison de leur âge ou de leur invalidité et en remplacement du revenu d’une activité, doivent être versées à l’enfant; le montant de la contribution d’entretien versée jusqu’alors est réduit d’office en conséquence.[^art_285-3]
+<sup>3</sup> Elle doit être versée d’avance. Le juge fixe les échéances de paiement.
 
-<sup>3</sup> La contribution d’entretien doit être versée d’avance, aux époques fixées par le juge.
+[^art_285-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 
-[^art_285-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_285-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-[^art_285-3]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+###### 2. Autres prestations destinées à l’entretien de l’enfant
+
+###### Art. 285*a*[^art_285a-1]
+
+<sup>1</sup> Les allocations familiales versées à la personne tenue de pourvoir à l’entretien de l’enfant doivent être payées en sus de la contribution d’entretien.
+
+<sup>2</sup> Les rentes d’assurances sociales et les autres prestations destinées à l’entretien de l’enfant qui reviennent à la personne tenue de pourvoir à son entretien doivent être payées en sus de la contribution d’entretien, sauf décision contraire du juge.
+
+<sup>3</sup> Les rentes d’assurances sociales ou les autres prestations destinées à l’entretien de l’enfant qui reviennent par la suite au père ou à la mère en raison de son âge ou de son invalidité et en remplacement du revenu d’une activité doivent être versées à l’enfant; le montant de la contribution d’entretien versée jusqu’alors est réduit d’office en conséquence.
+
+[^art_285a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 
 ###### V. Faits nouveaux
+
+###### 1. En général
 
 ###### Art. 286[^art_286-1]
 
@@ -3418,6 +3535,18 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 [^art_286-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 [^art_286-2]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+
+###### 2. Situations de déficit
+
+###### Art. 286*a*[^art_286a-1]
+
+<sup>1</sup> Lorsqu’une convention d’entretien approuvée ou une décision relative à la contribution d’entretien indique qu’il n’a pas été possible de fixer une contribution permettant d’assurer l’entretien convenable de l’enfant, et que la situation du parent débiteur s’est améliorée de manière exceptionnelle depuis lors, l’enfant peut exiger de ce parent le versement des montants qui auraient été nécessaires pour assurer son entretien convenable pendant les cinq dernières années où l’entretien était dû.
+
+<sup>2</sup> La créance doit être réclamée dans le délai d’une année à partir de la connaissance de l’amélioration exceptionnelle de la situation du parent débiteur.
+
+<sup>3</sup> Elle passe avec tous les droits qui lui sont rattachés à l’autre parent ou à la collectivité publique, lorsque ce parent ou la collectivité publique ont assumé la part manquante de l’entretien convenable.
+
+[^art_286a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 
 ###### E. Convention concernant l’obligation d’entretien
 
@@ -3433,7 +3562,20 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 [^art_287-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 
-###### II. Indemnité unique
+###### II. Contenu de la convention relative aux contributions d’entretien
+
+###### Art. 287*a*[^art_287a-1]
+
+La convention qui fixe les contributions d’entretien indique:
+
+- a. les éléments du revenu et de la fortune de chaque parent et de chaque enfant pris en compte dans le calcul;
+- b. le montant attribué à chaque enfant;
+- c. le montant nécessaire pour assurer l’entretien convenable de chaque enfant;
+- d. si et dans quelle mesure les contributions doivent être adaptées aux variations du coût de la vie.
+
+[^art_287a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+
+###### III. Indemnité unique
 
 ###### Art. 288[^art_288-1]
 
@@ -3452,22 +3594,24 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 ###### Art. 289[^art_289-1]
 
-<sup>1</sup> Les contributions d’entretien sont dues à l’enfant et sont versées durant sa minorité à son représentant légal ou au parent qui en assume la garde.[^art_289-2]
+<sup>1</sup> Les contributions d’entretien sont dues à l’enfant et sont versées durant sa minorité à son représentant légal ou au parent qui en assume la garde, sauf si le juge en décide autrement.[^art_289-2]
 
 <sup>2</sup> La prétention à la contribution d’entretien passe avec tous les droits qui lui sont rattachés à la collectivité publique lorsque celle-ci assume l’entretien de l’enfant.
 
 [^art_289-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_289-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_289-2]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 
 ###### II. Exécution
 
-###### 1. Aide appropriée
+###### 1. Aide au recouvrement
 
 ###### Art. 290[^art_290-1]
 
-Lorsque le père ou la mère néglige son obligation d’entretien, l’autorité de protection de l’enfant ou un autre office désigné par le droit cantonal aide de manière adéquate et gratuitement l’autre parent qui le demande à obtenir l’exécution des prestations d’entretien.
+<sup>1</sup> Lorsque le père ou la mère néglige son obligation d’entretien, un office spécialisé désigné par le droit cantonal aide de manière adéquate et gratuitement l’enfant ou l’autre parent qui le demande à obtenir l’exécution des prestations d’entretien.
 
-[^art_290-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+<sup>2</sup> Le Conseil fédéral définit les prestations d’aide au recouvrement.
+
+[^art_290-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 
 ###### 2. Avis aux débiteurs
 
@@ -3556,9 +3700,15 @@ Lorsque les père et mère persistent à négliger leur obligation d’entretien
 
 <sup>2</sup> Lorsqu’aucun accord entre les parents ne semble envisageable sur ce point, le juge peut aussi se limiter à statuer sur la garde de l’enfant ainsi que sur les relations personnelles ou la participation de chaque parent à sa prise en charge*.*
 
+<sup>2bis</sup> Lorsqu’il statue sur la garde de l’enfant, les relations personnelles ou la participation de chaque parent à la prise en charge de l’enfant, le juge tient compte du droit de l’enfant d’entretenir régulièrement des relations personnelles avec ses deux parents.[^art_298-2]
+
+<sup>2ter</sup> Lorsque l’autorité parentale est exercée conjointement, le juge examine, selon le bien de l’enfant, la possibilité de la garde alternée, si le père, la mère ou l’enfant la demande.[^art_298-3]
+
 <sup>3</sup> Il invite l’autorité de protection de l’enfant à nommer un tuteur si aucun des deux parents n’est apte à assumer l’exercice de l’autorité parentale.
 
 [^art_298-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_298-2]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_298-3]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 
 ###### Aquater. Reconnaissance et jugement de paternité
 
@@ -3589,11 +3739,18 @@ Lorsque les père et mère persistent à négliger leur obligation d’entretien
 
 <sup>2</sup> L’autorité de protection de l’enfant institue l’autorité parentale conjointe à moins que le bien de l’enfant ne commande que la mère reste seule détentrice de l’autorité parentale ou que cette dernière soit attribuée exclusivement au père.
 
-<sup>3</sup> Lorsqu’elle statue sur l’autorité parentale, l’autorité de protection de l’enfant règle également les autres points litigieux. L’action alimentaire est réservée.
+<sup>3</sup> Lorsqu’elle statue sur l’autorité parentale, l’autorité de protection de l’enfant règle également les autres points litigieux. L’action alimentaire, à intenter devant le juge compétent, est réservée; dans ce cas, le juge statue aussi sur l’autorité parentale et sur les autres points concernant le sort des enfants.[^art_298b-2]
+
+<sup>3bis</sup> Lorsqu’elle statue sur la garde de l’enfant, les relations personnelles ou la participation de chaque parent à la prise en charge de l’enfant, l’autorité de protection de l’enfant tient compte du droit de l’enfant d’entretenir régulièrement des relations personnelles avec ses deux parents.[^art_298b-3]
+
+<sup>3ter</sup> Lorsque l’autorité parentale est exercée conjointement, l’autorité de protection de l’enfant examine, selon le bien de l’enfant, la possibilité de la garde alternée, si le père, la mère ou l’enfant la demande.[^art_298b-4]
 
 <sup>4</sup> Si la mère est mineure ou sous curatelle de portée générale, l’autorité de protection de l’enfant attribue l’autorité parentale au père ou nomme un tuteur selon le bien de l’enfant.
 
 [^art_298b-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_298b-2]: Nouvelle teneur de la phrase selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_298b-3]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_298b-4]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 
 ###### III. Action en paternité
 
@@ -3611,7 +3768,10 @@ Lorsqu’un jugement constatant la paternité a été rendu, le juge prononce l�
 
 <sup>2</sup> Elle peut aussi se limiter à statuer sur la garde de l’enfant, les relations personnelles ou la participation de chaque parent à sa prise en charge.
 
+<sup>3</sup> L’action en modification de la contribution d’entretien, à intenter devant le juge compétent, est réservée; dans ce cas, le juge modifie au besoin la manière dont l’autorité parentale et les autres points concernant le sort des enfants ont été réglés.[^art_298d-2]
+
 [^art_298d-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_298d-2]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 
 ###### Aquinquies. Beaux-parents
 
@@ -4112,12 +4272,15 @@ Le statut juridique de l’enfant sous tutelle est le même que celui de l’enf
 
 <sup>1</sup> L’action alimentaire est intentée contre les débiteurs dans l’ordre de leurs droits de succession; elle tend aux prestations nécessaires à l’entretien du demandeur et compatibles avec les ressources de l’autre partie.
 
-<sup>2</sup> Si en raison de circonstances particulières, il paraît inéquitable d’exiger d’un débiteur qu’il s’acquitte de ses obligations, le juge peut réduire ou supprimer la dette alimentaire.[^art_329-1]
+<sup>1bis</sup> L’action alimentaire est exclue lorsque la situation de besoin trouve son origine dans une limitation de l’activité lucrative due à la prise en charge des enfants.[^art_329-1]
 
-<sup>3</sup> Les dispositions concernant l’action alimentaire de l’enfant et le transfert de son droit à l’entretien à la collectivité publique sont applicables par analogie.[^art_329-2]
+<sup>2</sup> Si en raison de circonstances particulières, il paraît inéquitable d’exiger d’un débiteur qu’il s’acquitte de ses obligations, le juge peut réduire ou supprimer la dette alimentaire.[^art_329-2]
 
-[^art_329-1]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+<sup>3</sup> Les dispositions concernant l’action alimentaire de l’enfant et le transfert de son droit à l’entretien à la collectivité publique sont applicables par analogie.[^art_329-3]
+
+[^art_329-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 [^art_329-2]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_329-3]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 
 ###### C. Entretien des enfants trouvés
 
@@ -4164,7 +4327,7 @@ Le statut juridique de l’enfant sous tutelle est le même que celui de l’enf
 [^art_333-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 [^art_333-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
-###### III. Créance des enfants et petitsenfants
+###### III. Créance des enfants et petits-enfants
 
 ###### 1. Conditions
 
@@ -9787,7 +9950,7 @@ Les artisans et entrepreneurs au bénéfice d’hypothèques légales séparéme
 
 <sup>3</sup> Dès que le début des travaux a été mentionné au registre foncier sur l’avis d’un ayant droit, et jusqu’à la fin du délai d’inscription, aucun gage immobilier ne peut être inscrit, si ce n’est sous forme d’hypothèque.
 
-##### Chapitre III:[^chapitre_iii_de_la_cédule_hypothécaire-1] <br>De la cédule hypothécaire
+##### Chapitre III:[^chapitre_iii_de_la_cédule_hypothécaire-1] De la cédule hypothécaire
 
 [^chapitre_iii_de_la_cédule_hypothécaire-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
 
@@ -10167,7 +10330,7 @@ Est nulle toute clause qui autoriserait le créancier à s’approprier le gage 
 
 <sup>2</sup> S’il s’agit de titres nominatifs, le préposé ou l’office des faillites procède en lieu et place du débiteur aux actes nécessaires à la réalisation.
 
-##### Chapitre II: <br>Du gage sur les créances et autres droits
+##### Chapitre II: Du gage sur les créances et autres droits
 
 ###### A. En général
 
@@ -11104,7 +11267,7 @@ L’office du registre foncier peut radier une inscription d’office dans les c
 
 ## Titre final: <br>De l’entrée en vigueur et de l’application du code civil
 
-### Chapitre 1: <br>De l’application du droit ancien et du droit nouveau
+### Chapitre I: <br>De l’application du droit ancien et du droit nouveau
 
 #### A. Principes généraux
 
@@ -11245,6 +11408,31 @@ Dans les procès en divorce pendants lors de l’entrée en vigueur de la modifi
 
 [^art_7c-1]: Introduit par le ch. I de la LF du 19 déc. 2003 (Délai de séparation en droit du divorce), en vigueur depuis le 1er juin 2004 (RO 2004 2161 2162; FF 2003 3490 5310).
 [^art_7c-2]: RO 2004 2161
+
+###### 4. Prévoyance professionnelle
+
+###### Art. 7*d*[^art_7d-1]
+
+<sup>1</sup> Le traitement de la prévoyance professionnelle en cas de divorce est régi par le nouveau droit dès l’entrée en vigueur de la modification du 19 juin 2015.
+
+<sup>2</sup> Les procès en divorce pendants devant une instance cantonale sont soumis au nouveau droit dès l’entrée en vigueur de la modification du 19 juin 2015.
+
+<sup>3</sup> Lorsque la décision attaquée a été prononcée avant l’entrée en vigueur de la modification du 19 juin 2015, le Tribunal fédéral applique l’ancien droit; il en va de même en cas de renvoi à l’autorité cantonale.
+
+[^art_7d-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+
+###### 5. Conversion de rentes existantes
+
+###### Art. 7*e*[^art_7e-1]
+
+<sup>1</sup> Lorsque le tribunal, dans le cas d’un divorce prononcé conformément à l’ancien droit après la survenance d’un cas de prévoyance, a attribué au conjoint créancier une indemnité sous la forme d’une rente qui ne s’éteint qu’au décès du conjoint débiteur ou du conjoint créancier, ce dernier peut demander au tribunal, dans un délai d’un an à compter de l’entrée en vigueur de la modification du 19 juin 2015, qu’une rente viagère au sens de l’art. 124*a* lui soit attribuée en lieu et place si le conjoint débiteur perçoit une rente de vieillesse ou une rente d’invalidité après l’âge réglementaire de la retraite.
+
+<sup>2</sup> Pour les décisions étrangères, la compétence se détermine conformément à l’art. 64 de la loi fédérale du 18 décembre 1987 sur le droit international privé[^art_7e-2].
+
+<sup>3</sup> La rente au sens de l’ancien droit vaut comme part de rente attribuée.
+
+[^art_7e-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_7e-2]: RS 291
 
 ##### Iter. Effets généraux du mariage
 
@@ -11439,7 +11627,7 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 
 [^art_12-1]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 [^art_12-2]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
-[^art_12-3]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^art_12-3]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 [^art_12-4]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 
 ##### IIIbis. Adoption
@@ -11528,13 +11716,24 @@ Celui qui accède à la majorité du fait de l’entrée en vigueur de la loi f�
 
 [^art_13b-1]: Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 1126; FF 1993 I 1093).
 
-##### IVter. Aliments
+##### IVter. Contribution d’entretien
+
+###### 1. Titres d’entretien existants
 
 ###### Art. 13*c*[^art_13c-1]
 
-Les aliments fixés avant l’entrée en vigueur de la loi fédérale du 7 octobre 1994 jusqu’à l’accession à la majorité sont dus jusqu’à l’âge de 20 ans révolus.
+Les contributions d’entretien destinées à l’enfant qui ont été fixées dans une convention d’entretien approuvée ou dans une décision antérieure à l’entrée en vigueur de la modification du 20 mars 2015 sont modifiées à la demande de l’enfant. Lorsqu’elles ont été fixées en même temps que les contributions d’entretien dues au parent, les contributions d’entretien dues à l’enfant peuvent être modifiées seulement si la situation change notablement.
 
-[^art_13c-1]: Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 1126; FF 1993 I 1093).
+Art. 13cbis[^art_13c-2]
+
+[^art_13c-1]: Introduit par le ch. I 1 de la LF du 7 oct. 1994 (RO 1995 1126; FF 1993 I 1093). Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_13c-2]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+
+###### 2. Procédures en cours
+
+1 Les procédures en cours à l’entrée en vigueur de la modification du 20 mars 2015 sont soumises au nouveau droit.
+
+2 Le Tribunal fédéral applique l’ancien droit lorsque la décision attaquée a été prononcée avant l’entrée en vigueur de la modification du 20 mars 2015; il en va de même en cas de renvoi à l’autorité cantonale.
 
 ##### IVquater. Nom de l’enfant
 
@@ -11899,13 +12098,13 @@ La possession est régie par le présent code dès l’entrée en vigueur de cel
 
 ###### 4. Droits réels abolis
 
-###### Art. 45[^art_45-2]
+###### Art. 45[^art_45-3]
 
 <sup>1</sup> Les droits réels qui ne peuvent plus être constitués à teneur des dispositions relatives au registre foncier (propriété d’arbres plantés dans le fonds d’autrui, antichrèse, etc.) ne seront pas inscrits, mais simplement mentionnés d’une manière suffisante.
 
 <sup>2</sup> Lorsque ces droits s’éteignent pour une cause quelconque, ils ne peuvent plus être rétablis.
 
-[^art_45-2]: Nouvelle teneur selon le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_45-3]: Nouvelle teneur selon le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
 
 ###### 5. Ajournement de l’introduction du registre foncier
 
@@ -12013,12 +12212,13 @@ Sauf disposition contraire du droit fédéral, toutes les lois civiles des canto
 
 <sup>2</sup> Ils peuvent également autoriser les officiers publics à certifier que les documents qu’ils établissent sous la forme électronique sont conformes à des originaux figurant sur un support papier et à attester l’authenticité de signatures par la voie électronique.
 
-<sup>3</sup> L’officier public doit utiliser une signature électronique qualifiée reposant sur un certificat qualifié d’un fournisseur de services de certification reconnu au sens de la loi du 19 décembre 2003 sur la signature électronique[^art_55a-2].
+<sup>3</sup> L’officier public doit utiliser une signature électronique qualifiée reposant sur un certificat qualifié d’un fournisseur de services de certification reconnu au sens de la loi du 18 mars 2016 sur la signature électronique[^art_55a-2].[^art_55a-3]
 
 <sup>4</sup> Le Conseil fédéral édicte des dispositions d’exécution en vue d’assurer l’interopérabilité des systèmes informatiques et l’intégrité, l’authenticité et la sécurité des données.
 
 [^art_55a-1]: Introduit par le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
 [^art_55a-2]: RS 943.03
+[^art_55a-3]: Nouvelle teneur selon le ch. II 3 de la L du 18 mars 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4651; FF 2014 957).
 
 #### E. Concessions hydrauliques
 
@@ -12060,7 +12260,7 @@ La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^
 
 …[^art_59-5]
 
-[^art_59-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RO 27 321; FF 1905 II 1, 1909 III 747, 1911 I 695).
+[^art_59-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RO 27 321; RS 2 189; FF 1905 II 1, 1909 III 747, 1911 I 695).
 [^art_59-2]: [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1. RO 1988 1776 annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé (RS 291).
 [^art_59-3]: Abrogé par le ch. I 2 de la LF du 5 oct. 1984, avec effet au 1er janv. 1988 (RO 1986 122; FF 1979 II 1179).
 [^art_59-4]: [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1. RO 1988 1776 annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé (RS 291).
@@ -12080,14 +12280,13 @@ La loi fédérale du 22 juin 1881 sur la capacité civile[^art_60-4];
 
 Le code fédéral des obligations du 14 juin 1881[^art_60-5].
 
-<sup>3</sup> Demeurent en vigueur les lois spéciales concernant les chemins de fer, les postes, les télégraphes et téléphones, l’hypothèque et la liquidation forcée des chemins de fer, le travail dans les fabriques, la responsabilité civile des fabricants et autres chefs d’industrie, de même que toutes les lois se rapportant au droit des obligations et aux transactions mobilières et qui ont été promulguées en complément du code fédéral du 14 juin 1881[^art_60-6].
+<sup>3</sup> Demeurent en vigueur les lois spéciales concernant les chemins de fer, les postes, les télégraphes et téléphones, l’hypothèque et la liquidation forcée des chemins de fer, le travail dans les fabriques, la responsabilité civile des fabricants et autres chefs d’industrie, de même que toutes les lois se rapportant au droit des obligations et aux transactions mobilières et qui ont été promulguées en complément du code fédéral du 14 juin 1881.
 
-[^art_60-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RO 27 321; FF 1905 II 1, 1909 III 747, 1911 I 695).
+[^art_60-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RO 27 321; RS 2 189; FF 1905 II 1, 1909 III 747, 1911 I 695).
 [^art_60-2]: Nouvelle teneur selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RO 27 321; RS 2 189; FF 1905 II 1, 1909 III 747, 1911 I 695).
 [^art_60-3]: [RO 1 471]
 [^art_60-4]: [RO 5 504]
 [^art_60-5]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1]
-[^art_60-6]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1]
 
 #### M. Dispositions finales
 
@@ -12097,7 +12296,7 @@ Le code fédéral des obligations du 14 juin 1881[^art_60-5].
 
 <sup>2</sup> Le Conseil fédéral peut, avec l’autorisation de l’Assemblée fédérale, mettre en vigueur avant cette date l’une ou l’autre des dispositions du présent code.
 
-[^art_61-2]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RO 27 321; FF 1905 II 1, 1909 III 747, 1911 I 695).
+[^art_61-2]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RO 27 321; RS 2 189; FF 1905 II 1, 1909 III 747, 1911 I 695).
 
 ## Teneur des anciennes dispositions du titre sixième[^teneur_des_anciennes_dispositions_du_tit-1]
 
@@ -12858,6 +13057,6 @@ Chaque époux a droit aux revenus de ses biens et au produit de son travail.
 
 <sup>2</sup> Le registre est public; des extraits sont délivrés à quiconque en fait la demande.
 
-<sup>3</sup> La publication du contrat de mariage mentionne simplement le régime matrimonial adopté par les époux.
+<sup>3</sup> La publication du contrat de mariage mentionne simplement le régime matrimonial adopté par les époux. <br>
 
-Table des matières
+## Table des matières
