@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160701/de"
-version_date: "2016-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20170101/de"
+version_date: "2017-01-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Juli 2016)
+vom 30. März 1911 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -171,12 +171,12 @@ Ist für einen Vertrag die schriftliche Form gesetzlich vorgeschrieben, so gilt 
 
 <sup>2</sup> Eine Nachbildung der eigenhändigen Schrift auf mechanischem Wege wird nur da als genügend anerkannt, wo deren Gebrauch im Verkehr üblich ist, insbesondere wo es sich um die Unterschrift auf Wertpapieren handelt, die in grosser Zahl ausgegeben werden.
 
-<sup>2bis</sup> Der eigenhändigen Unterschrift gleichgestellt ist die qualifizierte elektronische Signatur, die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 19. Dezember 2003[^art_14-1] über die elektronische Signatur beruht. Abweichende gesetzliche oder vertragliche Regelungen bleiben vorbehalten.[^art_14-2]
+<sup>2bis</sup> Der eigenhändigen Unterschrift gleichgestellt ist die mit einem qualifizierten Zeitstempel verbundene qualifizierte elektronische Signatur gemäss Bundesgesetz vom 18. März 2016[^art_14-1] über die elektronische Signatur. Abweichende gesetzliche oder vertragliche Regelungen bleiben vorbehalten.[^art_14-2]
 
 <sup>3</sup> Für den Blinden ist die Unterschrift nur dann verbindlich, wenn sie beglaubigt ist, oder wenn nachgewiesen wird, dass er zur Zeit der Unterzeichnung den Inhalt der Urkunde gekannt hat.
 
 [^art_14-1]: SR 943.03
-[^art_14-2]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^art_14-2]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische Signatur (AS 2004 5085; BBl 2001 5679). Fassung gemäss Anhang Ziff. II 4 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001).
 
 ###### d. Ersatz der <br>Unterschrift
 
@@ -698,17 +698,17 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 <sup>2</sup> Vorbehalten bleiben die Anordnungen der Polizei zum Schutze von Personen und Eigentum.
 
-##### F. Haftung für <br>Signaturschlüssel
+##### F. Haftung für kryptografische Schlüssel
 
 ###### Art. 59*a*[^art_59a-1]
 
-<sup>1</sup> Der Inhaber eines Signaturschlüssels haftet Drittpersonen für Schäden, die diese erleiden, weil sie sich auf das qualifizierte gültige Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 19. Dezember 2003[^art_59a-2] über die elektronische Signatur verlassen haben.
+<sup>1</sup> Der Inhaber eines kryptografischen Schlüssels, der zur Erzeugung elektronischer Signaturen oder Siegel eingesetzt wird, haftet Dritt-personen für Schäden, die diese erleiden, weil sie sich auf ein gültiges geregeltes Zertifikat einer anerkannten Anbieterin von Zertifizie-rungsdiensten im Sinne des Bundesgesetzes vom 18. März 2016[^art_59a-2] über die elektronische Signatur verlassen haben.
 
-<sup>2</sup> Die Haftung entfällt, wenn der Inhaber des Signaturschlüssels glaubhaft darlegen kann, dass er die nach den Umständen notwendigen und zumutbaren Sicherheitsvorkehrungen getroffen hat, um den Missbrauch des Signaturschlüssels zu verhindern.
+<sup>2</sup> Die Haftung entfällt, wenn der Inhaber glaubhaft darlegen kann, dass er die nach den Umständen notwendigen und zumutbaren Sicherheitsvorkehrungen getroffen hat, um den Missbrauch des kryptografischen Schlüssels zu verhindern.
 
 <sup>3</sup> Der Bundesrat umschreibt die Sicherheitsvorkehrungen im Sinne von Absatz 2.
 
-[^art_59a-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^art_59a-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische Signatur (AS 2004 5085; BBl 2001 5679). Fassung gemäss Anhang Ziff. II 4 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001).
 [^art_59a-2]: SR 943.03
 
 ##### G. Verjährung
@@ -1408,7 +1408,7 @@ Mit dem Hauptanspruche verjähren die aus ihm entspringenden Zinse und andere Ne
 
 <sup>1</sup> Die Verjährung beginnt nicht und steht still, falls sie begonnen hat:
 
-- 1. [^art_134-1] für Forderungen der Kinder gegen die Eltern während der Dauer der elterlichen Sorge;
+- 1. [^art_134-1] für Forderungen der Kinder gegen die Eltern bis zur Volljährigkeit der Kinder;
 - 2. [^art_134-2] für Forderungen der urteilsunfähigen Person gegen die vorsorgebeauftragte Person, solange der Vorsorgeauftrag wirksam ist;
 - 3. für Forderungen der Ehegatten gegeneinander während der Dauer der Ehe;
 - 3bis. [^art_134-3] für Forderungen von eingetragenen Partnerinnen oder Partnern gegeneinander, während der Dauer ihrer eingetragenen Partnerschaft;
@@ -1420,7 +1420,7 @@ Mit dem Hauptanspruche verjähren die aus ihm entspringenden Zinse und andere Ne
 
 <sup>3</sup> Vorbehalten bleiben die besondern Vorschriften des Schuldbetreibungs- und Konkursrechtes.
 
-[^art_134-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^art_134-1]: Fassung gemäss Anhang Ziff. 1 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 [^art_134-2]: Fassung gemäss Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 [^art_134-3]: Eingefügt durch Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^art_134-4]: Fassung gemäss Ziff. II Art. 1 Ziff. 5 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
@@ -4383,9 +4383,9 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 
 <sup>4</sup> Arbeitnehmer, die das 50. Altersjahr überschritten haben, dürfen höchstens die Freizügigkeitsleistung, auf die sie im 50. Altersjahr Anspruch gehabt hätten, oder die Hälfte der Freizügigkeitsleistung im Zeitpunkt der Verpfändung als Pfand einsetzen.
 
-<sup>5</sup> Ist der Arbeitnehmer verheiratet, so ist die Verpfändung nur zulässig, wenn sein Ehegatte schriftlich zustimmt. Kann er die Zustimmung nicht einholen oder wird sie ihm verweigert, so kann er das Gericht anrufen. Die gleiche Regelung gilt bei eingetragenen Partnerschaften.[^art_331d-2]
+<sup>5</sup> Ist der Arbeitnehmer verheiratet, so ist die Verpfändung nur zulässig, wenn sein Ehegatte schriftlich zustimmt. Kann der Arbeitnehmer die Zustimmung nicht einholen oder wird sie ihm verweigert, so kann er das Zivilgericht anrufen.[^art_331d-2] Die gleiche Regelung gilt bei eingetragenen Partnerschaften.[^art_331d-3]
 
-<sup>6</sup> Wird das Pfand vor dem Vorsorgefall oder vor der Barauszahlung verwertet, so finden die Artikel 30*d*–30*f* und 83*a* des Bundesgesetzes vom 25. Juni 1982[^art_331d-3] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge Anwendung.
+<sup>6</sup> Wird das Pfand vor dem Vorsorgefall oder vor der Barauszahlung verwertet, so finden die Artikel 30*d*, 30*e*, 30*g* und 83*a* des Bundesgesetzes vom 25. Juni 1982[^art_331d-4] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge Anwendung.[^art_331d-5]
 
 <sup>7</sup> Der Bundesrat bestimmt:
 
@@ -4393,8 +4393,10 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 - b. welche Voraussetzungen bei der Verpfändung von Anteilscheinen einer Wohnbaugenossenschaft oder ähnlicher Beteiligungen zu erfüllen sind.
 
 [^art_331d-1]: Eingefügt durch Ziff. II des BG vom 17. Dez. 1993 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Jan. 1995 (AS 1994 2372; BBl 1992 VI 237).
-[^art_331d-2]: Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^art_331d-3]: SR 831.40
+[^art_331d-2]: Fassung des zweiten Satzes gemäss Anhang Ziff. 1 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^art_331d-3]: Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^art_331d-4]: SR 831.40
+[^art_331d-5]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
 
 ###### 2. Vorbezug
 
@@ -4408,21 +4410,22 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 
 <sup>4</sup> Mit dem Bezug wird gleichzeitig der Anspruch auf Vorsorgeleistungen entsprechend den jeweiligen Vorsorgereglementen und den technischen Grundlagen der Vorsorgeeinrichtung gekürzt. Um eine Einbusse des Vorsorgeschutzes durch eine Leistungskürzung bei Tod oder Invalidität zu vermeiden, bietet die Vorsorgeeinrichtung eine Zusatzversicherung an oder vermittelt eine solche.
 
-<sup>5</sup> Ist der Arbeitnehmer verheiratet, so ist der Bezug nur zulässig, wenn sein Ehegatte schriftlich zustimmt. Kann er die Zustimmung nicht einholen oder wird sie ihm verweigert, so kann er das Gericht anrufen. Die gleiche Regelung gilt bei eingetragenen Partnerschaften.[^art_331e-2]
+<sup>5</sup> Ist der Arbeitnehmer verheiratet, so sind der Bezug und jede nachfolgende Begründung eines Grundpfandrechts nur zulässig, wenn sein Ehegatte schriftlich zustimmt. Kann der Arbeitnehmer die Zustimmung nicht einholen oder wird sie ihm verweigert, so kann er das Zivilgericht anrufen. Die gleiche Regelung gilt bei eingetragenen Partnerschaften.[^art_331e-2]
 
-<sup>6</sup> Werden Ehegatten vor Eintritt eines Vorsorgefalles geschieden, so gilt der Vorbezug als Freizügigkeitsleistung und wird nach den Artikeln 122 und 123 des Zivilgesetzbuches[^art_331e-3], nach Artikel 280 ZPO[^art_331e-4] und Artikel 22 des Freizügigkeitsgesetzes vom 17. Dezember 1993[^art_331e-5] geteilt. Die gleiche Regelung gilt bei gerichtlicher Auflösung einer eingetragenen Partnerschaft.[^art_331e-6]
+<sup>6</sup> Werden Ehegatten vor Eintritt eines Vorsorgefalles geschieden, so gilt der Vorbezug als Freizügigkeitsleistung und wird nach Artikel 123 des Zivilgesetzbuches[^art_331e-3], den Artikeln 280 und 281 ZPO[^art_331e-4] und den Artikeln 22–22*b* des Freizügigkeitsgesetzes vom 17. Dezember 1993[^art_331e-5] geteilt. Die gleiche Regelung gilt bei gerichtlicher Auflösung einer eingetragenen Partnerschaft.[^art_331e-6]
 
 <sup>7</sup> Wird durch den Vorbezug oder die Verpfändung die Liquidität der Vorsorgeeinrichtung in Frage gestellt, so kann diese die Erledigung der entsprechenden Gesuche aufschieben. Sie legt in ihrem Reglement eine Prioritätenordnung für das Aufschieben dieser Vorbezüge beziehungsweise Verpfändungen fest. Der Bundesrat regelt die Einzelheiten.
 
-<sup>8</sup> Im Übrigen gelten die Artikel 30*d*–30*f* und 83*a* des Bundesgesetzes vom 25. Juni 1982[^art_331e-7] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
+<sup>8</sup> Im Übrigen gelten die Artikel 30*d*, 30*e*, 30*g* und 83*a* des Bundesgesetzes vom 25. Juni 1982[^art_331e-7] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.[^art_331e-8]
 
 [^art_331e-1]: Eingefügt durch Ziff. II des BG vom 17. Dez. 1993 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Jan. 1995 (AS 1994 2372; BBl 1992 VI 237).
-[^art_331e-2]: Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^art_331e-2]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^art_331e-3]: SR 210
 [^art_331e-4]: SR 272
 [^art_331e-5]: SR 831.42
-[^art_331e-6]: Fassung gemäss Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^art_331e-7]: SR 831.40. Heute: Art. 30*d*, 30*e*, 30*g* und 83*a.*
+[^art_331e-6]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^art_331e-7]: SR 831.40
+[^art_331e-8]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
 
 ###### 3. Einschränkungen während einer Unterdeckung der Vorsorgeeinrichtung
 
@@ -10751,7 +10754,7 @@ Nach Beendigung der Liquidation ist das Erlöschen der Firma von den Liquidatore
 
 ##### C. Auflösung ohne Liquidation
 
-##### I. …
+###### I. …
 
 ###### Art. 748–750[^art_748-1]
 
@@ -13201,7 +13204,15 @@ Die bisherige Firma kann beibehalten werden, wenn der darin enthaltene Name des 
 
 Der Registerführer ist von Amtes wegen verpflichtet, die Beteiligten zur Beobachtung der Bestimmungen über die Firmenbildung anzuhalten.
 
-#### D. Schutz <br>der Firma
+#### D. Vorbehalt anderer bundesrechtlicher Vorschriften
+
+##### Art. 955*a*[^art_955a-1]
+
+Die Eintragung einer Firma entbindet den Berechtigten nicht von der Einhaltung anderer bundesrechtlicher Vorschriften, namentlich zum Schutz vor Täuschungen im Geschäftsverkehr.
+
+[^art_955a-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+
+#### E. Schutz der Firma
 
 ##### Art. 956
 
@@ -13776,21 +13787,21 @@ Mit der Indossierung und der Übergabe der indossierten Urkunde gehen bei allen 
 
 Die besondern Vorschriften über die Wertpapiere, wie namentlich über den Wechsel, den Check und die Pfandtitel, bleiben vorbehalten.
 
+##### G. Sammelverwahrung, Globalurkunde und <br>Wertrechte
+
+###### I. Sammelverwahrung von Wertpapieren
+
 ###### Art. 973*a*[^art_973a-1]
 
-G. Sammelverwahrung, Globalurkunde und <br>Wertrechte
+<sup>1</sup> Der Aufbewahrer ist befugt, vertretbare Wertpapiere mehrerer Hinterleger ungetrennt zu verwahren, es sei denn, ein Hinterleger verlangt ausdrücklich die gesonderte Verwahrung seiner Wertpapiere.
+
+<sup>2</sup> Werden vertretbare Wertpapiere einem Aufbewahrer zur Sammelverwahrung anvertraut, so erwirbt der Hinterleger mit der Einlieferung beim Aufbewahrer Miteigentum nach Bruchteilen an den zum Sammelbestand gehörenden Wertpapieren gleicher Gattung. Für die Bestimmung des Bruchteils ist der Nennwert, bei Wertpapieren ohne Nennwert die Stückzahl massgebend.
+
+<sup>3</sup> Der Hinterleger hat einen jederzeitigen, von der Mitwirkung oder Zustimmung der anderen Hinterleger unabhängigen Anspruch auf Herausgabe von Wertpapieren aus dem Sammelbestand im Umfang seines Bruchteils.
 
 [^art_973a-1]: Eingefügt durch Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
 
-##### I. Sammelverwahrung von Wertpapieren
-
-1 Der Aufbewahrer ist befugt, vertretbare Wertpapiere mehrerer Hinterleger ungetrennt zu verwahren, es sei denn, ein Hinterleger verlangt ausdrücklich die gesonderte Verwahrung seiner Wertpapiere.
-
-2 Werden vertretbare Wertpapiere einem Aufbewahrer zur Sammelverwahrung anvertraut, so erwirbt der Hinterleger mit der Einlieferung beim Aufbewahrer Miteigentum nach Bruchteilen an den zum Sammelbestand gehörenden Wertpapieren gleicher Gattung. Für die Bestimmung des Bruchteils ist der Nennwert, bei Wertpapieren ohne Nennwert die Stückzahl massgebend.
-
-3 Der Hinterleger hat einen jederzeitigen, von der Mitwirkung oder Zustimmung der anderen Hinterleger unabhängigen Anspruch auf Herausgabe von Wertpapieren aus dem Sammelbestand im Umfang seines Bruchteils.
-
-##### II. Globalurkunde
+###### II. Globalurkunde
 
 ###### Art. 973*b*[^art_973b-1]
 
@@ -13800,7 +13811,7 @@ G. Sammelverwahrung, Globalurkunde und <br>Wertrechte
 
 [^art_973b-1]: Eingefügt durch Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
 
-##### III. Wertrechte
+###### III. Wertrechte
 
 ###### Art. 973*c*[^art_973c-1]
 
