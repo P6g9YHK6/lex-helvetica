@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20160101/it"
-version_date: "2016-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20170212/it"
+version_date: "2017-02-12"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale <br>della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 1° gennaio 2016)
+del 18 aprile 1999 (Stato 12 febbraio 2017)
 
 ## Preambolo
 
@@ -305,7 +305,12 @@ Nelle controversie giuridiche ognuno ha diritto al giudizio da parte di un’aut
 
 <sup>2</sup> La Confederazione emana prescrizioni minime sulla naturalizzazione degli stranieri da parte dei Cantoni e rilascia il relativo permesso.
 
-<sup>3</sup> Essa agevola la naturalizzazione dei fanciulli apolidi.
+<sup>3</sup> Essa agevola la naturalizzazione:
+
+- a. degli stranieri della terza generazione;
+- b. dei fanciulli apolidi.[^art_38acquisizione-1]
+
+[^art_38acquisizione-1]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 12 feb. 2017 (DF del 30 set. 2016, DCF del 13 apr. 2017– RU 2017 2643; FF 2015 717 1201, 2017 2821).
 
 #### Art. 39 Esercizio dei diritti politici
 
@@ -1184,7 +1189,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 <sup>2</sup> In tale ambito si attiene ai principi seguenti:
 
 - a. l’assicurazione è obbligatoria;
-- abis. [^art_112assicurazione-1]versa prestazioni in denaro e in natura;
+- abis. [^art_112assicurazione-1] versa prestazioni in denaro e in natura;
 - b. le rendite devono coprire adeguatamente il fabbisogno vitale;
 - c. la rendita massima non può superare il doppio di quella minima;
 - d. le rendite vanno adattate almeno all’evoluzione dei prezzi.
@@ -2695,7 +2700,7 @@ Camere 148, 151
 
 Cancelleria federale 179
 
-Cancelliere federale, Cancelliera federale
+Cancelliere federale
 
 - – durata del mandato 145
 - – elezione 168
@@ -3319,8 +3324,9 @@ Famiglia 8, 14, 41, 108, 116
 
 Fanciulli
 
+- – apolidi 38
 - – misure educative 123
-- – naturalizzazione dei fanciulli apolidi 38
+- – naturalizzazione agevoltata 38
 - – obiettivi sociali 41
 - – protezione 11
 - – reati sessuali commessi su 123*b,* 123*c*
@@ -3840,9 +3846,10 @@ Natura 73
 
 Naturalizzazione
 
-- – degli stranieri 38
 - – dei fanciulli apolidi 38
 - – permesso 38
+- – degli stranieri 38
+- – agevolata degli stranieri della terza generazione 38
 
 Navigazione 87
 
@@ -4613,6 +4620,8 @@ Strade
 - – pubbliche 82
 
 Stranieri 121, 121*a*
+
+– naturalizzazione 38
 
 Stupefacenti 118
 
