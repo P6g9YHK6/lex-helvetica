@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20160101/de"
-version_date: "2016-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20170212/de"
+version_date: "2017-02-12"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 1. Januar 2016)
+vom 18. April 1999 (Stand am 12. Februar 2017)
 
 ## Präambel
 
@@ -305,7 +305,12 @@ Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch eine ric
 
 <sup>2</sup> Er erlässt Mindestvorschriften über die Einbürgerung von Ausländerinnen und Ausländern durch die Kantone und erteilt die Einbürgerungsbewilligung.
 
-<sup>3</sup> Er erleichtert die Einbürgerung staatenloser Kinder.
+<sup>3</sup> Er erleichtert die Einbürgerung von:
+
+- a. Personen der dritten Ausländergeneration;
+- b. staatenlosen Kindern.[^art_38erwerb-1]
+
+[^art_38erwerb-1]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 12. Febr. 2017 (BB vom 30. Sept. 2016, BRB vom 13. April 2017 – AS 2017 2643; BBl 2015 769 1327, 2017 3387).
 
 #### Art. 39 Ausübung der politischen Rechte
 
@@ -2673,7 +2678,7 @@ Behinderung 8
 Behörden
 
 - – ausländische 56
-- – des Bundes 143–191
+- – des Bundes 143–191*c*
 - – zivile 58
 
 Beistand von Bund und Kantonen 44
@@ -2794,7 +2799,7 @@ Bund
 - – Zuständigkeiten 54–125
 - – Zweck 2
 
-Bundesbehörden 143–191
+Bundesbehörden 143–191*c*
 
 Bundesbeschluss
 
@@ -2807,7 +2812,7 @@ Bundesgarantien 51–53
 
 Bundesgericht
 
-- – allgemein 188–191
+- – allgemein 188–191*c*
 - – als einzige Instanz 32
 - – massgebendes Recht 190
 - – Stellung 188
@@ -2819,7 +2824,7 @@ Bundesgesetz
 - – dringlich erklärtes 140, 141, 165
 - – Erlassformen 163, 164
 - – fakultatives Referendum 141, 141*a*
-- – Massgeblichkeit 191
+- – Massgeblichkeit 190
 - – obligatorisches Referendum 140
 
 Bundeskanzlei 179
@@ -2969,7 +2974,8 @@ Einberufung der Räte 151
 Einbürgerung
 
 - – von Ausländern 38
-- – staatenloser Kinder 38
+- – von Personen der dritten Ausländergeneration 38
+- – von staatenlosen Kindern 38
 
 Einbürgerungsbewilligung 38
 
@@ -3941,7 +3947,7 @@ Obwalden 1
 
 Öffentlichkeit der Gerichtsverhandlung 30
 
-Öffentlichrechtliche Streitigkeiten 191*a*
+Öffentlich-rechtliche Streitigkeiten 191*a*
 
 Opfer von Elementarschäden 196 Ziff. 8
 
@@ -4168,7 +4174,7 @@ Richter, Richterin
 
 Richterliche Behörden
 
-- – des Bundes 188–191*a*
+- – des Bundes 188–191*c*
 - – der Kantone 191*b*
 
 Rohrleitungsanlagen 91
@@ -4335,7 +4341,7 @@ Staatsverträge
 
 - – fakultatives Referendum 141, 141*a*
 - – obligatorisches Referendum 140, 141*a*
-- – Massgeblichkeit 191
+- – Massgeblichkeit 190
 - – Verletzung 189
 - – Umsetzung 141*a*
 - – Vernehmlassung 147
@@ -4619,7 +4625,7 @@ Vereinigungsfreiheit 23
 Verfassungsgerichtsbarkeit
 
 - – Zuständigkeit des Bundesgerichts 189
-- – nicht für Bundesgesetze 191
+- – nicht für Bundesgesetze 190
 
 Verfassungsgrundlage dringlich erklärter Bundesgesetze 165
 
@@ -4696,7 +4702,7 @@ Verteidigungsrechte 32
 Verträge
 
 - – der Kantone mit dem Ausland 56, 172, 186
-- – völkerrechtliche 140, 141, 141*a,* 147, 166, 184, 189, 191
+- – völkerrechtliche 140, 141, 141*a,* 147, 166, 184, 189, 190
 - – zwischen Kantonen 48, 48*a*, 172, 186, 189
 
 Vertretung der Schweiz nach aussen 184
@@ -4731,7 +4737,7 @@ Volk (Präambel)
 
 Volk und Stände 136–142
 
-Völkerrecht 5, 139, 141*a*, 191, 193, 194
+Völkerrecht 5, 139, 141*a*, 189, 190, 193, 194
 
 Volksabstimmungen
 

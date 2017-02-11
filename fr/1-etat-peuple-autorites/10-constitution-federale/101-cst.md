@@ -3,17 +3,17 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20160101/fr"
-version_date: "2016-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20170212/fr"
+version_date: "2017-02-12"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
 source_format: "doc"
 ---
 
-# Constitution fédérale de la Confédération suisse
+# Constitution fédérale <br>de la Confédération suisse
 
-du 18 avril 1999 (Etat le 1er janvier 2016)
+du 18 avril 1999 (Etat le 12 février 2017)
 
 ## Préambule
 
@@ -305,7 +305,12 @@ Toute personne a droit à ce que sa cause soit jugée par une autorité judiciai
 
 <sup>2</sup> Elle édicte des dispositions minimales sur la naturalisation des étrangers par les cantons et octroie l’autorisation de naturalisation.
 
-<sup>3</sup> Elle facilite la naturalisation des enfants apatrides.
+<sup>3</sup> Elle facilite la naturalisation:
+
+- a. des étrangers de la troisième génération;
+- b. des enfants apatrides.[^art_38acquisition-1]
+
+[^art_38acquisition-1]: Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 12 fév. 2017 (AF du 30 sept. 2016, ACF du 13 avr. 2017; RO 2017 2643; FF 2015 739 1253; 2017 3213).
 
 #### Art. 39 Exercice des droits politiques
 
@@ -3612,7 +3617,7 @@ Indépendance
 
 - – de la radio et de la télévision 93
 - – de la Suisse (Préambule), 2, 54, 173, 185
-- – des autorités judiciaires 30, 191*c*
+- – des autorités judiciaires 30, 190, 191*c*
 - – des cantons 3, 43, 47
 
 Inégalités 8
@@ -3739,7 +3744,7 @@ Jura 1
 Juridiction
 
 - – compétence du Tribunal fédéral 189
-- – fédérale 191*a*
+- – fédérale 190, 191*a*
 
 Jurisprudence
 
@@ -3965,6 +3970,7 @@ Nationalité 37, 38
 
 Naturalisation
 
+- – de la troisième génération 38
 - – des enfants apatrides 38
 - – des étrangers 38
 
@@ -4751,6 +4757,8 @@ Tribunal fédéral
 Tribunal pénal 191*a*
 
 Tribunaux d’exception 30
+
+Troisième génération 383
 
 Trouble de l’ordre dans un canton 52
 
