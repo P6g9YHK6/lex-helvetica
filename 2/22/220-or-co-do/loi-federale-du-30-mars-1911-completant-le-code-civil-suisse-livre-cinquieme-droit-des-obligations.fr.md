@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20170101/fr"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20170401/fr"
+version_date: "2017-04-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er janvier 2017)
+du 30 mars 1911 (Etat le 1er avril 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -5370,7 +5370,10 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 
 <sup>2</sup> Les salaires minimaux ne doivent pas être contraires à l’intérêt général et ne doivent pas léser les intérêts légitimes d’autres branches économiques ou d’autres milieux de la population. Ils doivent tenir équitablement compte des intérêts des minorités dans les branches économiques ou professions concernées, quand ces intérêts résultent de la diversité des conditions régionales et des entreprises.
 
+<sup>3</sup> Si les dispositions d’un contrat-type de travail fixant des salaires minimaux au sens de l’al. 1 font l’objet d’infractions répétées ou s’il existe des indices que l’arrivée à échéance du contrat-type peut conduire à de nouveaux abus au sens de l’al. 1, l’autorité compétente peut, sur demande de la commission tripartite, proroger le contrat-type pour une durée limitée.[^art_360a-2]
+
 [^art_360a-1]: Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440).
+[^art_360a-2]: Introduit par le ch. II de la LF du 30 sept. 2016, en vigueur depuis le 1er avr. 2017 (RO 2017 2077; FF 2015 5359).
 
 ###### 2. Commissions tripartites
 
@@ -5393,13 +5396,13 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 
 ###### 3. Secret de fonction
 
-###### Art. 360*c*[^art_360c-1]
+###### Art. 360*c*[^art_360cp-1]*p*
 
 <sup>1</sup> Les membres des commissions tripartites sont soumis au secret de fonction; ils ont en particulier l’obligation de garder le secret envers les tiers sur toutes les indications de nature commerciale ou privée dont ils ont eu connaissance en leur qualité de membre.
 
 <sup>2</sup> Cette obligation subsiste après la fin de leur activité au sein de la commission tripartite.
 
-[^art_360c-1]: Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RO 2003 1370; FF 1999 5440).
+[^art_360cp-1]: Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RO 2003 1370; FF 1999 5440).
 
 ###### 4. Effets
 
@@ -6482,7 +6485,7 @@ Celui qui, sans mandat, gère l’affaire d’autrui, est tenu de la gérer conf
 
 <sup>3</sup> A l’égard des dépenses que le gérant n’est pas admis à répéter, il a le droit d’enlèvement comme en matière d’enrichissement illégitime.
 
-##### II. Affaire entreprise dans l’inté du gérant
+##### II. Affaire entreprise dans l’intérêt du gérant
 
 ###### Art. 423
 
@@ -10516,7 +10519,8 @@ Les sociétés tenues à un contrôle restreint désignent comme organe de révi
 - 2. des indications attestant de l’indépendance de l’organe de révision;
 - 3. des indications sur la personne qui a dirigé la révision et sur ses qualifications professionnelles;
 - 4. une recommandation d’approuver, avec ou sans réserve, les comptes annuels et les comptes de groupe, ou de les refuser.
-- 3 Les deux rapports doivent être signés par la personne qui a dirigé la révision.
+
+<sup>3</sup> Les deux rapports doivent être signés par la personne qui a dirigé la révision.
 
 ###### c. Avis obligatoires
 
@@ -10569,7 +10573,8 @@ Les sociétés tenues à un contrôle restreint désignent comme organe de révi
 - 2. un avis sur le résultat de la révision;
 - 3. des indications attestant de l’indépendance de l’organe de révision et, le cas échéant, de la collaboration à la tenue de la comptabilité ainsi que de la fourniture d’autres prestations à la société soumise au contrôle;
 - 4. des indications sur la personne qui a dirigé la révision et sur ses qualifications professionnelles.
-- 2 Le rapport doit être signé par la personne qui a dirigé la révision.
+
+<sup>2</sup> Le rapport doit être signé par la personne qui a dirigé la révision.
 
 ###### c. Avis obligatoires
 
@@ -16714,9 +16719,9 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 - Toutefois, lorsqu’un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l’ancien droit, de facilités égales ou correspondantes à celles que prévoit l’art. 1170, il en sera tenu équitablement compte lors de l’application de cette disposition.
 - En outre les dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 révisant les titres vingt-quatrième à trente-troisième du code des obligations sont applicables.
 - 4. La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l’ordonnance du Conseil fédéral du 20 février 1918[^dispositions_finales_du_chapitre_ii_du_t-3] sur la communauté des créanciers dans les emprunts par obligations.
-- 5. Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
-
-Table des matières
+- 5. Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi. <br>
 
 [^dispositions_finales_du_chapitre_ii_du_t-2]: Les mod. peuvent être consultées au RO 1949 I 820 ch. II ch. 2.
 [^dispositions_finales_du_chapitre_ii_du_t-3]: [RO 34 231, 35 301, 36 637 913]
+
+## Table des matières

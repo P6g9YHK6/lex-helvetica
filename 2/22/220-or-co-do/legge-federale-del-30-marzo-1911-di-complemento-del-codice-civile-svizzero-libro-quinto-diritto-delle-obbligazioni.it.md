@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20170101/it"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20170401/it"
+version_date: "2017-04-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° gennaio 2017) (Stato 1° gennaio 2017)
+del 30 marzo 1911 (Stato 1° aprile 2017) (Stato 1° aprile 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -5364,7 +5364,10 @@ Il diritto imperativo federale e cantonale prevale sul contratto collettivo; non
 
 <sup>2</sup> I salari minimi non possono pregiudicare gli interessi generali né gli interessi legittimi di altre cerchie della popolazione o di altri rami. Devono tenere debitamente conto degli interessi delle minoranze dei rami o delle professioni in questione, dovuti a diversità regionali o aziendali.
 
+<sup>3</sup> Qualora le disposizioni sul salario minimo di un contratto normale di lavoro secondo il capoverso 1 siano ripetutamente violate o vi sia motivo di credere che al termine della durata di validità del contratto normale di lavoro possano verificarsi nuovi abusi secondo il capoverso 1, l’autorità competente può prolungare a tempo determinato la durata di validità del contratto normale di lavoro su proposta della Commissione tripartita di cui all’articolo 360*b*.[^art_360a-2]
+
 [^art_360a-1]: Introdotto dal n. 2 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° lug. 2004 (RU 2003 1370; FF 1999 5092).
+[^art_360a-2]: Introdotto dal n. II della LF del 30 set. 2016, in vigore dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
 
 ###### 2. Commissioni tripartite
 
