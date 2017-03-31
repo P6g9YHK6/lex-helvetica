@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20170101/de"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20170401/de"
+version_date: "2017-04-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Januar 2017)
+vom 30. März 1911 (Stand am 1. April 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -5362,7 +5362,10 @@ Das zwingende Recht des Bundes und der Kantone geht den Bestimmungen des Gesamta
 
 <sup>2</sup> Die Mindestlöhne dürfen weder dem Gesamtinteresse zuwiderlaufen noch die berechtigten Interessen anderer Branchen oder Bevölkerungskreise beeinträchtigen. Sie müssen den auf regionalen oder betrieblichen Verschiedenheiten beruhenden Minderheitsinteressen der betroffenen Branchen oder Berufe angemessen Rechnung tragen.
 
+<sup>3</sup> Wird wiederholt gegen die Bestimmungen über den Mindestlohn in einem Normalarbeitsvertrag nach Absatz 1 verstossen oder liegen Hinweise vor, dass der Wegfall des Normalarbeitsvertrages zu erneuten Missbräuchen nach Absatz 1 führen kann, so kann die zuständige Behörde den Normalarbeitsvertrag auf Antrag der tripartiten Kommission befristet verlängern.[^art_360a-2]
+
 [^art_360a-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (AS 2003 1370; BBl 1999 6128).
+[^art_360a-2]: Eingefügt durch Ziff. II des BG vom 30. Sept. 2016, in Kraft seit 1. April 2017 (AS 2017 2077; BBl 2015 5845).
 
 ###### 2. Tripartite <br>Kommissionen
 
@@ -11537,7 +11540,7 @@ Für die Reserven sind die Vorschriften des Aktienrechts entsprechend anwendbar.
 - 11. die Ermächtigung der Geschäftsführer zum Erwerb eigener Stammanteile durch die Gesellschaft oder die Genehmigung eines solchen Erwerbs;
 - 12. die nähere Regelung von Nebenleistungspflichten in einem Reglement, falls die Statuten auf ein Reglement verweisen;
 - 13. die Zustimmung zu Tätigkeiten der Geschäftsführer und der Gesellschafter, die gegen die Treuepflicht oder das Konkurrenzverbot verstossen, sofern die Statuten auf das Erfordernis der Zustimmung aller Gesellschafter verzichten;
-- 14. die Beschlussfassung darüber, ob dem Gericht beantragt werden soll, ein Gesellschafter aus wichtigem Grund auszuschliessen;
+- 14. die Beschlussfassung darüber, ob dem Gericht beantragt werden soll, einen Gesellschafter aus wichtigem Grund auszuschliessen;
 - 15. der Ausschluss eines Gesellschafters aus in den Statuten vorgesehenen Gründen;
 - 16. die Auflösung der Gesellschaft;
 - 17. die Genehmigung von Geschäften der Geschäftsführer, für die die Statuten die Zustimmung der Gesellschafterversammlung fordern;
