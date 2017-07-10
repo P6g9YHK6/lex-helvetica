@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20170101/de"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20170711/de"
+version_date: "2017-07-11"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937 (Stand am 1. Januar 2017)
+vom 21. Dezember 1937 (Stand am 11. Juli 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -747,13 +747,11 @@ Ist der Täter durch die unmittelbaren Folgen seiner Tat so schwer betroffen, da
 
 <sup>2</sup> Die Einrichtungen für junge Erwachsene sind von den übrigen Anstalten und Einrichtungen dieses Gesetzes getrennt zu führen.
 
-<sup>3</sup> Dem Täter sollen die Fähigkeiten vermittelt werden, selbstverantwortlich und straffrei zu leben. Insbesondere ist seine berufliche Aus- und Weiterbildung[^art_61-1] zu fördern.
+<sup>3</sup> Dem Täter sollen die Fähigkeiten vermittelt werden, selbstverantwortlich und straffrei zu leben. Insbesondere ist seine berufliche Aus- und Weiterbildung zu fördern.
 
 <sup>4</sup> Der mit der Massnahme verbundene Freiheitsentzug beträgt höchstens vier Jahre. Er darf im Falle der Rückversetzung nach bedingter Entlassung die Höchstdauer von insgesamt sechs Jahren nicht überschreiten. Die Massnahme ist spätestens dann aufzuheben, wenn der Täter das 30. Altersjahr vollendet hat.
 
 <sup>5</sup> Wurde der Täter auch wegen einer vor dem 18. Altersjahr begangenen Tat verurteilt, so kann die Massnahme in einer Einrichtung für Jugendliche vollzogen werden.
-
-[^art_61-1]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729). 
 
 ###### Bedingte Entlassung
 
@@ -767,7 +765,8 @@ Ist der Täter durch die unmittelbaren Folgen seiner Tat so schwer betroffen, da
 
 <sup>4</sup> Erscheint bei Ablauf der Probezeit eine Fortführung der ambulanten Behandlung, der Bewährungshilfe oder der Weisungen notwendig, um der Gefahr weiterer mit dem Zustand des bedingt Entlassenen in Zusammenhang stehender Verbrechen und Vergehen zu begegnen, so kann das Gericht auf Antrag der Vollzugsbehörde die Probezeit wie folgt verlängern:
 
-- a. bei der bedingten Entlassung aus einer Massnahme nach Artikel 59 jeweils um ein bis fünf Jahre; b. bei der bedingten Entlassung aus einer Massnahme nach den Artikeln 60 und 61 um ein bis drei Jahre.
+- a. bei der bedingten Entlassung aus einer Massnahme nach Artikel 59 jeweils um ein bis fünf Jahre;
+- b. bei der bedingten Entlassung aus einer Massnahme nach den Artikeln 60 und 61 um ein bis drei Jahre.
 
 <sup>5</sup> Die Probezeit nach der bedingten Entlassung aus einer Massnahme nach den Artikeln 60 und 61 darf insgesamt höchstens sechs Jahre dauern.
 
@@ -1027,7 +1026,7 @@ Ist der Täter durch die unmittelbaren Folgen seiner Tat so schwer betroffen, da
 
 ###### b. Nicht obligatorische Landesverweisung
 
-###### Art. 66a<sup>bis 52</sup>
+###### Art. 66a<sup>bis 51</sup>
 
 Das Gericht kann einen Ausländer für 3–15 Jahre des Landes verweisen, wenn er wegen eines Verbrechens oder Vergehens, das nicht von Artikel 66a erfasst wird, zu einer Strafe verurteilt oder gegen ihn eine Massnahme nach den Artikeln 59–61 oder 64 angeordnet wird.
 
@@ -1061,15 +1060,16 @@ Das Gericht kann einen Ausländer für 3–15 Jahre des Landes verweisen, wenn e
 
 ###### Art. 66d[^art_66d-1]
 
-<sup>1</sup> Der Vollzug der obligatorischen Landesverweisung nach Artikel 66a kann nur aufgeschoben werden, wenn:
+<sup>1</sup> Der Vollzug der obligatorischen Landesverweisung nach Artikel 66a kann nur aufgeschoben werden, wenn:[^art_66d-2]
 
-- a. der Betroffene ein von der Schweiz anerkannter Flüchtling ist und durch die Landesverweisung sein Leben oder seine Freiheit wegen seiner Rasse, Religion, Nationalität, Zugehörigkeit zu einer bestimmten sozialen Gruppe oder seiner politischen Anschauungen gefährdet wäre; davon ausgenommen ist der Flüchtling, der sich gemäss Artikel 5 Absatz 2 des Asylgesetzes vom 26. Juni 1998[^art_66d-2] nicht auf das Rückschiebungsverbot berufen kann;
+- a. der Betroffene ein von der Schweiz anerkannter Flüchtling ist und durch die Landesverweisung sein Leben oder seine Freiheit wegen seiner Rasse, Religion, Nationalität, Zugehörigkeit zu einer bestimmten sozialen Gruppe oder seiner politischen Anschauungen gefährdet wäre; davon ausgenommen ist der Flüchtling, der sich gemäss Artikel 5 Absatz 2 des Asylgesetzes vom 26. Juni 1998[^art_66d-3] nicht auf das Rückschiebungsverbot berufen kann;
 - b. andere zwingende Bestimmungen des Völkerrechts entgegenstehen.
 
 <sup>2</sup> Bei ihrem Entscheid hat die zuständige kantonale Behörde von der Vermutung auszugehen, dass die Ausweisung in einen Staat, den der Bundesrat nach Artikel 6a Absatz 2 des Asylgesetzes vom 26. Juni 1998 als sicher bezeichnet, nicht gegen Artikel 25 Absätze 2 und 3 der Bundesverfassung verstösst.
 
-[^art_66d-1]: Eingefügt durch Ziff. I 1 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975). 
-[^art_66d-2]: SR 142.31 
+[^art_66d-1]: Eingefügt durch Ziff. I 1 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).  
+[^art_66d-2]: Die Berichtigung vom 21. Juni 2017, veröffentlicht am 11. Juli 2017 betrifft nur den französischen Text (AS 2017 3695). 
+[^art_66d-3]: SR 142.31 
 
 ###### 2. Tätigkeitsverbot, Kontakt- und Rayon-
 
@@ -1122,7 +1122,8 @@ Das Gericht kann einen Ausländer für 3–15 Jahre des Landes verweisen, wenn e
 
 <sup>2</sup> Mit dem Kontakt- und Rayonverbot kann das Gericht dem Täter verbieten:
 
-- a. mit einer oder mehreren bestimmten Personen oder mit Personen einer bestimmten Gruppe direkt oder über Drittpersonen Kontakt aufzunehmen, namentlich auf telefonischem, schriftlichem oder elektronischem Weg, sie zu beschäftigen, zu beherbergen, auszubilden, zu beaufsichtigen, zu pflegen oder in anderer Weise mit ihnen zu verkehren; b. sich einer bestimmten Person zu nähern oder sich in einem bestimmten Umkreis ihrer Wohnung aufzuhalten;
+- a. mit einer oder mehreren bestimmten Personen oder mit Personen einer bestimmten Gruppe direkt oder über Drittpersonen Kontakt aufzunehmen, namentlich auf telefonischem, schriftlichem oder elektronischem Weg, sie zu beschäftigen, zu beherbergen, auszubilden, zu beaufsichtigen, zu pflegen oder in anderer Weise mit ihnen zu verkehren;
+- b. sich einer bestimmten Person zu nähern oder sich in einem bestimmten Umkreis ihrer Wohnung aufzuhalten;
 - c. sich an bestimmten Orten, namentlich bestimmten Strassen, Plätzen oder Quartieren, aufzuhalten.
 
 <sup>3</sup> Für den Vollzug des Verbots kann die zuständige Behörde technische Geräte einsetzen, die mit dem Täter fest verbunden sind. Diese können insbesondere der Feststellung des Standortes des Täters dienen.
