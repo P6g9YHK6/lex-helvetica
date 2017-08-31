@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20170101/de"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20170901/de"
+version_date: "2017-09-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 1. Januar 2017)
+vom 10. Dezember 1907 (Stand am 1. September 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -620,7 +620,8 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 - 1. die ausstellenden Behörden nach dem Bundesgesetz vom 22. Juni 2001[^art_43a-3] über die Ausweise für Schweizer Staatsangehörige;
 - 2. [^art_43a-4] die für die Führung des automatisierten Polizeifahndungssystem nach Artikel 15 des Bundesgesetzes vom 13. Juni 2008[^art_43a-5] über die polizeilichen Informationssysteme des Bundes zuständige Stelle des Bundes und die Filtrierstellen der im Fahndungssystem ausschreibenden kantonalen und städtischen Polizeikorps;
 - 3. die für die Führung des automatisierten Strafregisters nach Artikel 359[^art_43a-6] des Strafgesetzbuches zuständige Stelle des Bundes;
-- 4. die für die Nachforschungen nach vermissten Personen zuständige Stelle des Bundes[^art_43a-7].
+- 4. die für die Nachforschungen nach vermissten Personen zuständige Stelle des Bundes[^art_43a-7];
+- 5. [^art_43a-8] der Nachrichtendienst des Bundes für das frühzeitige Erkennen und Verhindern von Bedrohungen für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a des Nachrichtendienstgesetzes vom 25. September 2015[^art_43a-9].
 
 [^art_43a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
 [^art_43a-2]: Eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
@@ -629,6 +630,8 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 [^art_43a-5]: SR 361
 [^art_43a-6]: Heute: Art. 365.
 [^art_43a-7]: Zurzeit das Bundesamt für Polizei.
+[^art_43a-8]: Eingefügt durch Anhang Ziff. II 4 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^art_43a-9]: SR 121
 
 ##### B. Organisation
 
@@ -1330,7 +1333,7 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 [^art_89a-8]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
 [^art_89a-9]: Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Massnahmen zur Erleichterung der Arbeitsmarktbeteiligung älterer Arbeitnehmender), in Kraft seit 1. Jan. 2011 (AS 2010 4427; BBl 2007 5669).
 [^art_89a-10]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
-[^art_89a-11]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmepaket (AS 2011 5659; BBl 2010 1817). Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^art_89a-11]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmepaket) (AS 2011 5659; BBl 2010 1817). Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^art_89a-12]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^art_89a-13]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4635; BBl 2003 6399).
 [^art_89a-14]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
@@ -1884,9 +1887,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>2</sup> Vorbehältlich einer anderen Vereinbarung entfällt sie auch bei Wiederverheiratung der berechtigten Person.
 
-###### IV.
-
-###### Vollstreckung
+###### IV. <br>Vollstreckung
 
 ###### 1. Inkassohilfe
 
@@ -1950,8 +1951,6 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 [^art_134-1]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 [^art_134-2]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 [^art_134-3]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-
-##### Vierter Abschnitt: …
 
 ###### Art. 135–149[^art_135-1]
 
@@ -5113,7 +5112,7 @@ Der Beistand oder die Beiständin informiert die Erwachsenenschutzbehörde unver
 
 <sup>3</sup> Sie trifft nötigenfalls Massnahmen, die zur Wahrung der Interessen der betroffenen Person angezeigt sind.
 
-###### B. Zustimungsbedürftige Geschäfte
+###### B. Zustimmungsbedürftige Geschäfte
 
 ###### I. Von Gesetzes wegen
 
@@ -11752,22 +11751,23 @@ Wer durch das Inkrafttreten des Bundesgesetzes vom 7. Oktober 1994 mündig wird,
 
 ##### IVter. Unterhaltsbeiträge
 
-##### 1. Bestehende Unterhaltstitel
+###### 1. Bestehende Unterhaltstitel
 
 ###### Art. 13*c*[^art_13c-1]
 
 Unterhaltsbeiträge an das Kind, die vor dem Inkrafttreten der Änderung vom 20. März 2015 in einem genehmigten Unterhaltsvertrag oder in einem Entscheid festgelegt worden sind, werden auf Gesuch des Kindes neu festgelegt. Sofern sie gleichzeitig mit Unterhaltsbeiträgen an den Elternteil festgelegt worden sind, ist ihre Anpassung nur bei einer erheblichen Veränderung der Verhältnisse zulässig.
 
-Art. 13cbis[^art_13c-2]
-
 [^art_13c-1]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 1126; BBl 1993 I 1169). Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^art_13c-2]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
 ###### 2. Rechtshängige Verfahren
 
-1 Auf Verfahren, die beim Inkrafttreten der Änderung vom 20. März 2015 rechtshängig sind, findet das neue Recht Anwendung.
+###### Art. 13*c*bis[^art_13cbis-1]
 
-2 Das Bundesgericht entscheidet nach bisherigem Recht, wenn der angefochtene Entscheid vor dem Inkrafttreten der Änderung vom 20. März 2015 ergangen ist; dies gilt auch bei einer allfälligen Rückweisung an die kantonale Instanz.
+<sup>1</sup> Auf Verfahren, die beim Inkrafttreten der Änderung vom 20. März 2015 rechtshängig sind, findet das neue Recht Anwendung.
+
+<sup>2</sup> Das Bundesgericht entscheidet nach bisherigem Recht, wenn der angefochtene Entscheid vor dem Inkrafttreten der Änderung vom 20. März 2015 ergangen ist; dies gilt auch bei einer allfälligen Rückweisung an die kantonale Instanz.
+
+[^art_13cbis-1]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
 ##### IVquater. Name des Kindes
 
@@ -13072,8 +13072,6 @@ Die Einkünfte und der Erwerb gehören dem Ehegatten, von dessen Vermögen oder 
 
 <sup>2</sup> Jedermann ist befugt, das Güterrechtsregister einzusehen oder Auszüge zu verlangen.
 
-<sup>3</sup> Die Veröffentlichung der Eheverträge hat nur anzugeben, welchen Güterstand die Ehegatten gewählt haben.
+<sup>3</sup> Die Veröffentlichung der Eheverträge hat nur anzugeben, welchen Güterstand die Ehegatten gewählt haben. <br>
 
-Inhaltsverzeichnis
-
-*Aufgehoben* Art. 616
+## Inhaltsverzeichnis

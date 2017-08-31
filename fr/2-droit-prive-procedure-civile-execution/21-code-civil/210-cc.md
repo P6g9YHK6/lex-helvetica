@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20170101/fr"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20170901/fr"
+version_date: "2017-09-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er janvier 2017)
+du 10 décembre 1907 (Etat le 1er septembre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -611,7 +611,8 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 - 1. les autorités d’établissement au sens de la loi fédérale du 22 juin 2001 sur les documents d’identité des ressortissants suisses[^art_43a-3];
 - 2. [^art_43a-4] le service fédéral qui gère le système de recherche informatisé de police prévu à l’art. 15 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^art_43a-5] et les services de filtrage des corps de police cantonaux et municipaux raccordés à ce système de recherche;
 - 3. le service fédéral qui tient le casier judiciaire informatisé prévu à l’art. 359 du code pénal[^art_43a-6];
-- 4. le service fédéral chargé de la recherche de personnes disparues[^art_43a-7].
+- 4. le service fédéral chargé de la recherche de personnes disparues[^art_43a-7];
+- 5. [^art_43a-8] le Service de renseignement de la Confédération en vue de déceler à temps et de prévenir des menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, let. a, de la loi fédérale du 25 septembre 2015 sur le renseignement[^art_43a-9].
 
 [^art_43a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
 [^art_43a-2]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 (RO 2013 1035; FF 2011 2045).
@@ -620,6 +621,8 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 [^art_43a-5]: RS 361
 [^art_43a-6]: RS 311.0. Actuellement: art. 365.
 [^art_43a-7]: Office fédéral de la police
+[^art_43a-8]: Introduit par le ch. II 4 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^art_43a-9]: RS 121
 
 ##### B. Organisation
 
@@ -11724,16 +11727,17 @@ Celui qui accède à la majorité du fait de l’entrée en vigueur de la loi f�
 
 Les contributions d’entretien destinées à l’enfant qui ont été fixées dans une convention d’entretien approuvée ou dans une décision antérieure à l’entrée en vigueur de la modification du 20 mars 2015 sont modifiées à la demande de l’enfant. Lorsqu’elles ont été fixées en même temps que les contributions d’entretien dues au parent, les contributions d’entretien dues à l’enfant peuvent être modifiées seulement si la situation change notablement.
 
-Art. 13cbis[^art_13c-2]
-
 [^art_13c-1]: Introduit par le ch. I 1 de la LF du 7 oct. 1994 (RO 1995 1126; FF 1993 I 1093). Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^art_13c-2]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 
 ###### 2. Procédures en cours
 
-1 Les procédures en cours à l’entrée en vigueur de la modification du 20 mars 2015 sont soumises au nouveau droit.
+###### Art. 13*c*bis[^art_13cbis-1]
 
-2 Le Tribunal fédéral applique l’ancien droit lorsque la décision attaquée a été prononcée avant l’entrée en vigueur de la modification du 20 mars 2015; il en va de même en cas de renvoi à l’autorité cantonale.
+<sup>1</sup> Les procédures en cours à l’entrée en vigueur de la modification du 20 mars 2015 sont soumises au nouveau droit.
+
+<sup>2</sup> Le Tribunal fédéral applique l’ancien droit lorsque la décision attaquée a été prononcée avant l’entrée en vigueur de la modification du 20 mars 2015; il en va de même en cas de renvoi à l’autorité cantonale.
+
+[^art_13cbis-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 
 ##### IVquater. Nom de l’enfant
 

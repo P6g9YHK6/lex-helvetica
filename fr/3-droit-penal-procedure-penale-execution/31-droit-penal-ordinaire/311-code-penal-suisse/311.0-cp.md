@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20170711/fr"
-version_date: "2017-07-11"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20170901/fr"
+version_date: "2017-09-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 11    juillet 2017)
+du 21 décembre 1937 (Etat le 1<sup>er</sup> septembre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2762,7 +2762,9 @@ Lorsqu’une infraction prévue dans le présent titre aura été commise en com
 
 ## Titre 6 Crimes ou délits contre la famille
 
-### Art. 213[^art_213-1]
+### Inceste
+
+#### Art. 213[^art_213-1]
 
 <sup>1</sup> L’acte sexuel entre ascendants et descendants, ou entre frères et soeurs germains, consanguins ou utérins, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -2773,7 +2775,7 @@ Lorsqu’une infraction prévue dans le présent titre aura été commise en com
 [^art_213-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le
 [^art_213-2]: Abrogé par le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants), avec effet au 1er oct. 2002 (RO 2002 2993; FF 2000 2769). 
 
-### Art. 214[^art_214-1]
+#### Art. 214[^art_214-1]
 
 [^art_214-1]: Abrogé par le ch. I de la LF du 23 juin 1989, avec effet au 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021). 
 
@@ -3739,7 +3741,7 @@ Celui qui, par des procédés illicites, aura réussi à découvrir dans quel se
 [^art_285-3]: RS 742.41
 [^art_285-4]: RS 745.2
 [^art_285-5]: Nouvelle teneur du par. selon l’art. 11 al. 2 de la LF du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics, en vigueur depuis le 1er oct. 2011 (RO 2011 3961; FF 2010 821 845) 
-[^art_285-6]: Nouvelle teneur selon le ch. II 5 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517). 
+[^art_285-6]: Nouvelle teneur selon le ch. II 5 de l’annexe à la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517). 
 [^art_285-7]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). 
 
 ### Empêchement d’accomplir un acte officiel
@@ -3748,7 +3750,7 @@ Celui qui, par des procédés illicites, aura réussi à découvrir dans quel se
 
 Celui qui aura empêché une autorité, un membre d’une autorité ou un fonctionnaire d’accomplir un acte entrant dans ses fonctions sera puni d’une peine pécuniaire de 30 jours-amende au plus. Les employés des entreprises définies par la loi du 20 décembre 1957 sur les chemins de fer[^art_286-2], la loi du 20 mars 2009 sur le transport de voyageurs[^art_286-3] et la loi du 19 décembre 2008 sur le transport ferroviaire de marchandises[^art_286-4] ainsi que les employés des organisations mandatées conformément à la loi fédérale du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics[^art_286-5] et pourvues d’une autorisation de l’Office fédéral des transports sont également considérés comme des fonctionnaires.[^art_286-6]
 
-[^art_286-1]: Nouvelle teneur selon le ch. II 5 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517). 
+[^art_286-1]: Nouvelle teneur selon le ch. II 5 de l’annexe à la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,  
 [^art_286-2]: RS 742.101
 [^art_286-3]: RS 745.1
 [^art_286-4]: RS 742.41
@@ -4061,15 +4063,17 @@ Les membres d’une autorité et les fonctionnaires qui, dans le dessein de se p
 
 #### Art. 317<sup>bis 320</sup>
 
-<sup>1</sup> Celui qui, avec l’autorisation d’un juge, fabrique, modifie ou utilise des titres pour constituer ou assurer sa couverture dans le cadre d’une investigation secrète ou qui, avec l’autorisation du chef du Département fédéral de la défense, de la protection de la population et des sports (DDPS), en vertu de l’art. 14c de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sécurité intérieure (LMSI)[^art_317-2], fabrique, modifie ou utilise des titres pour constituer ou assurer son identité d’emprunt n’est pas punissable en vertu des art. 251, 252, 255 et 317.
+<sup>1</sup> Celui qui, avec l’autorisation d’un juge, fabrique, modifie ou utilise des titres pour constituer ou assurer sa couverture ou son identité d’emprunt dans le cadre d’une investigation secrète ou qui, avec l’autorisation du Service de renseignement de la Confédération (SRC) en vertu de l’art. 17 de la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^art_317-2] ou avec l’aval du chef du Département fédéral de la défense, de la protection de la population et des sports (DDPS) en vertu de l’art. 18 LRens, fabrique, modifie ou utilise des titres pour constituer ou assurer sa couverture ou son identité d’emprunt n’est pas punissable en vertu des art. 251, 252, 255 et 317.[^art_317-3]
 
-<sup>2</sup> Celui qui, autorisé à entreprendre une investigation secrète ou avec l’accord du chef du DDPS, fabrique ou modifie des titres selon l’art. 14c de la LMSI pour des identités d’emprunt n’est pas punissable en vertu des art. 251, 252, 255 et 317.
+<sup>2</sup> Celui qui, autorisé à entreprendre une investigation secrète ou chargé par l’autorité compétente en vertu des art. 17 ou 18 LRens, fabrique ou modifie des titres pour constituer ou assurer des couvertures ou des identités d’emprunt n’est pas punissable en vertu des art. 251, 252, 255 et 317.[^art_317-4]
 
-<sup>3</sup> Celui qui fabrique, modifie ou utilise des titres en exécution de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^art_317-3] n’est pas punissable en vertu des art. 251, 252, 255 et 317.[^art_317-4]
+<sup>3</sup> Celui qui fabrique, modifie ou utilise des titres en exécution de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^art_317-5] n’est pas punissable en vertu des art. 251, 252, 255 et 317.[^art_317-6]
 
-[^art_317-2]: RS 120
-[^art_317-3]: RS 312.2
-[^art_317-4]: Introduit par le ch. 3 de l’annexe à la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1). 
+[^art_317-2]: RS 121
+[^art_317-3]: Nouvelle teneur selon le ch. II 5 de l’annexe à la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029). 
+[^art_317-4]: Nouvelle teneur selon le ch. II 5 de l’annexe à la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029). 
+[^art_317-5]: RS 312.2
+[^art_317-6]: Introduit par le ch. 3 de l’annexe à la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1). 
 
 ### Faux certificat médical
 
@@ -4108,7 +4112,7 @@ Le fonctionnaire qui aura aidé dans son évasion ou aura laissé s’évader un
 
 ### Secret professionnel en matière de recherche sur l’être humain
 
-#### Art. 321<sup>bis 326</sup>
+#### Art. 321<sup>bis 328</sup>
 
 <sup>1</sup> Celui qui, sans droit, aura révélé un secret professionnel dont il a eu connaissance dans le cadre de son activité pour la recherche sur l’être humain au sens de la loi du 30 septembre 2011 relative à la recherche sur l’être humain[^art_321-3] sera puni en vertu de l’art. 321.
 
@@ -4118,7 +4122,7 @@ Le fonctionnaire qui aura aidé dans son évasion ou aura laissé s’évader un
 
 ### Violation du secret des postes et des télécommunications
 
-#### Art. 321<sup>ter 328</sup>
+#### Art. 321<sup>ter 330</sup>
 
 <sup>1</sup> Celui qui, en sa qualité de fonctionnaire, d’employé ou d’auxiliaire d’une organisation fournissant des services postaux ou de télécommunication, aura transmis à un tiers des renseignements sur les relations postales, le trafic des paiements ou les télécommunications de la clientèle, ouvert un envoi fermé ou cherché à prendre connaissance de son contenu ou encore fourni à un tiers l’occasion de se livrer à un tel acte sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -4146,7 +4150,7 @@ Le fonctionnaire qui aura aidé dans son évasion ou aura laissé s’évader un
 
 ### Défaut d’opposition à une publication constituant une infraction
 
-#### Art. 322<sup>bis 332</sup>
+#### Art. 322<sup>bis 334</sup>
 
 La personne responsable au sens de l’art. 28, al. 2 et 3, d’une publication constituant une infraction[^art_322-4] sera punie d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire[^art_322-5] si, intentionnellement, elle ne s’est pas opposée à la publication. Si elle a agi par négligence, la peine sera l’amende.[^art_322-6]
 
@@ -4154,9 +4158,9 @@ La personne responsable au sens de l’art. 28, al. 2 et 3, d’une publication 
 [^art_322-5]: Nouvelle du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). 
 [^art_322-6]: Nouvelle teneur de la phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). 
 
-## Titre 19[^titre_19336_corruption-1] Corruption
+## Titre 19[^titre_19338_corruption-1] Corruption
 
-[^titre_19336_corruption-1]: Introduit par le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), en vigueur depuis le 1er mai 2000 (RO 2000 1121; FF 1999 5045). 
+[^titre_19338_corruption-1]: Introduit par le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), en vigueur depuis le 1er mai 2000 (RO 2000 1121; FF 1999 5045). 
 
 ### 1. Corruption d’agents publics suisses Corruption active
 
@@ -4170,15 +4174,15 @@ Celui qui aura offert, promis ou octroyé un avantage indu à un membre d’une 
 
 Celui qui, en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, ou en tant qu’arbitre, aura sollicité, se sera fait promettre ou aura accepté un avantage indu, en sa faveur ou en celle d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité officielle et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
-#### Octroi d’un avantage
+#### Octroi d’un
 
-##### Art. 322<sup>quinquies 337</sup>
+##### Art. 322<sup>quinquies 339</sup>
 
 Quiconque offre, promet ou octroie un avantage indu à un membre d’une autorité judiciaire ou autre, à un fonctionnaire, à un expert, un traducteur ou un interprète commis par une autorité, à un arbitre ou à un militaire, en faveur de cette personne ou d’un tiers, pour qu’il accomplisse les devoirs de sa charge est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 #### Acceptation d’un avantage
 
-##### Art. 322<sup>sexies 338</sup>
+##### Art. 322<sup>sexies 340</sup>
 
 Quiconque, en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, ou en tant qu’arbitre, sollicite, se fait promettre ou accepte un avantage indu, en sa faveur ou en faveur d’un tiers, pour accomplir les devoirs de sa charge est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -4194,7 +4198,7 @@ Celui qui aura offert, promis ou octroyé un avantage indu à une personne agiss
 
 ### 3. Corruption privée Corruption privée active
 
-#### Art. 322<sup>octies 341</sup>
+#### Art. 322<sup>octies 343</sup>
 
 <sup>1</sup> Quiconque offre, promet ou octroie un avantage indu à un employé, un associé, un mandataire ou un autre auxiliaire d’autrui dans le secteur privé, en faveur de cette personne ou d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui est contraire à ses devoirs ou dépend de son pouvoir d’appréciation est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -4202,7 +4206,7 @@ Celui qui aura offert, promis ou octroyé un avantage indu à une personne agiss
 
 #### Corruption privée passive
 
-##### Art. 322<sup>novies 342</sup>
+##### Art. 322<sup>novies 344</sup>
 
 <sup>1</sup> Quiconque, en tant qu’employé, en tant qu’associé, en tant que mandataire ou en tant qu’autre auxiliaire d’autrui dans le secteur privé, sollicite, se fait promettre ou accepte, en sa faveur ou en faveur d’un tiers, un avantage indu pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui est contraire à ses devoirs ou dépend de son pouvoir d’appréciation est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -4210,7 +4214,7 @@ Celui qui aura offert, promis ou octroyé un avantage indu à une personne agiss
 
 ### 4. Dispositions communes
 
-#### Art. 322<sup>decies 343</sup>
+#### Art. 322<sup>decies 345</sup>
 
 <sup>1</sup> Ne constituent pas des avantages indus:
 
@@ -4219,9 +4223,9 @@ Celui qui aura offert, promis ou octroyé un avantage indu à une personne agiss
 
 <sup>2</sup> Les particuliers qui accomplissent des tâches publiques sont assimilés aux agents publics.
 
-## Titre 20[^titre_20344-1]
+## Titre 20[^titre_20346-1]
 
-[^titre_20344-1]: Anciennement titre 19.
+[^titre_20346-1]: Anciennement titre 19.
 
 ## Contraventions à des dispositions du droit fédéral
 
@@ -4275,15 +4279,11 @@ Celui qui, intentionnellement ou par négligence, aura contrevenu à l’obligat
 
 ### Inobservation des prescriptions légales sur la protection des locataires d’habitations et de locaux commerciaux
 
-#### Art. 325<sup>bis 353</sup>
+#### Art. 325<sup>bis 355</sup>
 
 Celui qui, en menaçant le locataire de désavantages tels que la résiliation du bail, l’aura empêché ou aura tenté de l’empêcher de contester le montant du loyer ou d’autres prétentions du bailleur, celui qui aura dénoncé le bail parce que le locataire sauvegarde ou se propose de sauvegarder les droits que lui confère le code des obligations[^art_325-1], celui qui, de manière illicite, aura appliqué ou tenté d’appliquer un loyer ou aura fait valoir ou tenté de faire valoir d’autres prétentions à la suite de l’échec de la tentative de conciliation ou à la suite d’une décision judiciaire, sera, sur plainte du locataire, puni d’une amende.
 
 [^art_325-1]: RS 220
-
-### Personnes morales, sociétés commerciales et entreprises individuelles
-
-### 1. …
 
 #### Art. 326[^art_326-1]
 
@@ -4291,7 +4291,7 @@ Celui qui, en menaçant le locataire de désavantages tels que la résiliation d
 
 ### 2. En cas de l’art. 325bis
 
-#### Art. 326<sup>bis 356</sup>
+#### Art. 326<sup>bis 358</sup>
 
 <sup>1</sup> Si l’une des infractions prévues à l’art. 325<sup>bis</sup> est commise dans la gestion d’une personne morale, d’une société en nom collectif, d’une société en commandite ou d’une entreprise individuelle, ou de quelque autre manière dans l’exercice d’une activité pour un tiers, les dispositions pénales sont applicables aux personnes physiques qui ont commis l’infraction.
 
@@ -4301,15 +4301,15 @@ Celui qui, en menaçant le locataire de désavantages tels que la résiliation d
 
 #### Contravention aux dispositions concernant les raisons de commerce et les noms
 
-##### Art. 326<sup>ter 357</sup>
+##### Art. 326<sup>ter 359</sup>
 
 Celui qui, pour désigner une succursale ou un sujet inscrits au registre du commerce, utilise une dénomination non conforme à cette inscription et de nature à induire en erreur, celui qui, pour désigner une succursale ou un sujet non inscrits au registre du commerce, utilise une dénomination trompeuse, celui qui créé l’illusion qu’un sujet étranger non inscrit au registre du commerce a son siège ou une succursale en Suisse, est puni d’une amende[^art_326-2].
 
 [^art_326-2]: Rectifié par la CdR de l’Ass. féd. (art. 58 al. 2 LParl; RS 171.10).
 
-#### Faux renseignements émanant d’une institution de prévoyance en faveur du personnel
+#### Faux renseignements émanant d’une institution de prévoyance en faveur du
 
-##### Art. 326<sup>quater 359</sup>
+##### Art. 326<sup>quater 361</sup>
 
 Celui qui, en sa qualité d’organe d’une institution de prévoyance en faveur du personnel, est tenu légalement de renseigner les bénéficiaires et les autorités de surveillance et ne le fait pas ou donne des renseignements contraires à la vérité sera puni d’une amende.
 
@@ -4360,9 +4360,9 @@ Celui qui n’aura pas donné l’avis prescrit aux art. 720, al. 2, 720a, et 72
 [^art_332-1]: Nouvelle teneur selon le ch. III de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
 [^art_332-2]: RS 210
 
-## Livre 3[^livre_3366-1]
+## Livre 3[^livre_3368-1]
 
-[^livre_3366-1]: Nouvelle teneur selon le ch. III de la LF du 13 déc. 2002, en vigueur depuis le
+[^livre_3368-1]: Nouvelle teneur selon le ch. III de la LF du 13 déc. 2002, en vigueur depuis le
 
 ## Entrée en vigueur et application du code pénal Titre 1 Relation entre le code pénal et les lois fédérales et cantonales 
 
@@ -4375,7 +4375,8 @@ Celui qui n’aura pas donné l’avis prescrit aux art. 720, al. 2, 720a, et 72
 <sup>2</sup> Dans les autres lois fédérales:
 
 - a. la réclusion est remplacée par une peine privative de liberté de plus d’un an;
-- b. l’emprisonnement est remplacé par une peine privative de liberté de trois ans au plus ou par une peine pécuniaire; c. l’emprisonnement de moins de six mois est remplacé par la peine pécuniaire, un mois d’emprisonnement valant 30 joursamende d’au maximum 3000 francs.
+- b. l’emprisonnement est remplacé par une peine privative de liberté de trois ans au plus ou par une peine pécuniaire;
+- c. l’emprisonnement de moins de six mois est remplacé par la peine pécuniaire, un mois d’emprisonnement valant 30 joursamende d’au maximum 3000 francs.
 
 <sup>3</sup> L’infraction passible de l’amende ou des arrêts, ou de l’amende exclusivement, est une contravention. Les art. 106 et 107 sont applicables. Est réservé l’art. 8 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_333-1]. L’infraction passible, en vertu d’une autre loi fédérale entrée en vigueur avant 1942, d’une peine d’emprisonnement ne dépassant pas trois mois est également une contravention.
 
@@ -4422,9 +4423,9 @@ Lorsqu’une prescription du droit fédéral renvoie à une disposition modifié
 
 [^art_339-1]: Abrogé par le ch. II 8 de l’annexe 1 au CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
 
-## Titre 4 Entraide en matière de police[^titre_4_entraide_en_matière_de_police370-1]
+## Titre 4 Entraide en matière de police[^titre_4_entraide_en_matière_de_police372-1]
 
-[^titre_4_entraide_en_matière_de_police370-1]: Nouvelle teneur selon le ch. II 8 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le
+[^titre_4_entraide_en_matière_de_police372-1]: Nouvelle teneur selon le ch. II 8 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le
 
 ### 1. …
 
@@ -4473,7 +4474,9 @@ Lorsqu’une prescription du droit fédéral renvoie à une disposition modifié
 [^art_352-1]: RS 351.1
 [^art_352-2]: RS 235.1
 
-#### d. Aides financières et
+#### d. Aides financières et indemnités[^d_aides_financières_et_indemnités-1]
+
+[^d_aides_financières_et_indemnités-1]: Nouvelle teneur selon le ch. II 8 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le
 
 ##### Art. 353
 
@@ -4552,9 +4555,7 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 [^art_355c-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 (Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin), en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593). 
 [^art_355c-2]: Ac. du 26 oct. 2004 entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avr. 2005 entre la Suisse et le Danemark portant sur la création de droits et d’obligations entre ces Etats dans le domaine de la coopération Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Suisse, l’Islande et la Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32); Prot. du 28 fév. 2008 entre la Suisse, l’UE, la CE et le Liechtenstein sur l’adhésion du Liechtenstein à l’Ac. entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311). 
 
-#### 5ter …
-
-##### Art. 355d[^art_355d-1]
+#### Art. 355d[^art_355d-1]
 
 [^art_355d-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin (RO 2008 447; FF 2004 5593). Abrogé par le ch. II de l’annexe 2 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819). 
 
@@ -4609,8 +4610,7 @@ c. des garanties suffisantes permettent d’assurer un niveau de protection adé
 - b. l’Etat Schengen qui a transmis ou mis à disposition les données personnelles a donné son accord préalable;
 - c. aucun intérêt digne de protection prépondérant de la personne concernée ne s’oppose à la communication;
 - d. la communication est indispensable: 1. à l’accomplissement d’une tâche légale de la personne physique ou morale,
-- 2. à la prévention, à la constatation ou à la poursuite d’une infraction ou à l’exécution d’une décision pénale,
-- 3. à la prévention d’un danger immédiat et sérieux pour la sécurité publique,
+- 2. à la prévention, à la constatation ou à la poursuite d’une infraction ou à l’exécution d’une décision pénale, 3. à la prévention d’un danger immédiat et sérieux pour la sécurité publique,
 - 4. à la prévention d’une atteinte grave aux droits d’une tierce personne.
 
 <sup>2</sup> L’autorité compétente communique les données à la personne physique ou morale avec l’interdiction expresse de les utiliser à d’autres fins que celles qui ont été fixées par l’autorité.
@@ -4651,35 +4651,38 @@ Lorsqu’il y va de l’intérêt des mineurs, les personnes astreintes au secre
 
 <sup>1</sup> L’Office fédéral de la justice gère, en collaboration avec d’autres autorités fédérales et les cantons (art. 367, al. 1), un casier judiciaire informatisé contenant des données sensibles et des profils de la personnalité relatifs aux condamnations ainsi que des données sensibles et des profils de la personnalité relatifs aux demandes d’extrait du casier judiciaire déposées dans le cadre d’enquêtes pénales en cours. Ces deux types de données sont traités séparément dans le casier judiciaire informatisé.
 
-<sup>2</sup> Le casier sert les autorités fédérales et cantonales dans l’accomplissement des tâches suivantes:[^art_365-1] a. conduite de procédures pénales;
+<sup>2</sup> Le casier sert les autorités fédérales et cantonales dans l’accomplissement des tâches suivantes:[^art_365-1]
 
-b. procédures internationales d’entraide judiciaire et d’extradition;
-
-c. exécution des peines et des mesures;
-
-d. contrôles de sécurité civils et militaires;
-
-e. prise et levée de mesures d’éloignement contre des étrangers en vertu de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^art_365-2] et d’autres mesures d’expulsion administrative ou judiciaire;
-
-f. appréciation de l’indignité du requérant d’asile en raison d’actes répréhensibles, au sens de la loi du 26 juin 1998 sur l’asile[^art_365-3];
-
-g. procédure de naturalisation;
-
-h. délivrance et retrait du permis de conduire et du permis d’élève conducteur selon la loi fédérale du 19 décembre 1958 sur la circulation routière[^art_365-4];
-
-i. mise en œuvre de la protection consulaire;
-
-j. travaux statistiques au sens de la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^art_365-5];
+- a. conduite de procédures pénales;
+- b. procédures internationales d’entraide judiciaire et d’extradition;
+- c. exécution des peines et des mesures;
+- d. contrôles de sécurité civils et militaires;
+- e. prise et levée de mesures d’éloignement contre des étrangers en vertu de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^art_365-2] et d’autres mesures d’expulsion administrative ou judiciaire;
+- f. appréciation de l’indignité du requérant d’asile en raison d’actes répréhensibles, au sens de la loi du 26 juin 1998 sur l’asile[^art_365-3];
+- g. procédure de naturalisation;
+- h. délivrance et retrait du permis de conduire et du permis d’élève conducteur selon la loi fédérale du 19 décembre 1958 sur la circulation routière[^art_365-4];
+- i. mise en œuvre de la protection consulaire; j. travaux statistiques au sens de la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^art_365-5];
 
 k.[^art_365-6] prise et levée de mesures relevant de la protection de l’enfant ou de l’adulte.
 
 l.[^art_365-7] exclusion du service civil ou interdiction d’accomplir des périodes de service en vertu de la loi fédérale du 6 octobre 1995 sur le service civil[^art_365-8];
 
-m.[^art_365-9] vérification de la réputation pour certaines affectations en vertu de la loi fédérale sur le service civil; n.[^art_365-10] décision de non-recrutement ou d’admission au recrutement, décision d’exclusion de l’armée ou de réintégration dans l’armée et décision de dégradation au sens de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire (LAAM)[^art_365-11];
+m.[^art_365-9] vérification de la réputation pour certaines affectations en vertu de la loi fédérale sur le service civil;
 
-- o.[^art_365-12] détermination de l’aptitude à une promotion ou à une nomination dans l’armée au sens de la LAAM;
-- p.[^art_365-13] examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM;
-- q.[^art_365-14] décision d’exclusion du service de protection civile au sens de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^art_365-15].
+n.[^art_365-10] décision de non-recrutement ou d’admission au recrutement, décision d’exclusion de l’armée ou de réintégration dans l’armée et décision de dégradation au sens de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire (LAAM)[^art_365-11];
+
+o.[^art_365-12] détermination de l’aptitude à une promotion ou à une nomination dans l’armée au sens de la LAAM;
+
+p.[^art_365-13] examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM;
+
+q.[^art_365-14] décision d’exclusion du service de protection civile au sens de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^art_365-15];
+
+r.[^art_365-16] détection à temps et prévention des menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, LRens[^art_365-17];
+
+- s.[^art_365-18] transmission d’informations à Europol en vertu de l’art. 355a, pour autant que les données d’Europol soient utilisées aux fins visées à la let. r;
+- t.[^art_365-19] examen des mesures d’éloignement à l’encontre d’étrangers au sens de la loi fédérale du 16 décembre 2005 sur les étrangers[^art_365-20] et préparation des décisions d’expulsion au sens de l’art. 121, al. 2, de la Constitution;
+- u.[^art_365-21] recherche et transmission d’informations à des autorités de sûreté étrangères qui en font la demande au sens de l’art. 12,
+- al. 1, let. d, LRens; les données dont la transmission n’est pas dans l’intérêt de la personne concernée ne peuvent être transmises qu’avec le consentement explicite de cette personne.
 
 [^art_365-1]: Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635). 
 [^art_365-2]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20). 
@@ -4687,15 +4690,21 @@ m.[^art_365-9] vérification de la réputation pour certaines affectations en ve
 [^art_365-4]: RS 741.01
 [^art_365-5]: RS 431.01
 [^art_365-6]: Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635). 
-[^art_365-7]: Introduite par le ch. II 1 de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Nouvelle teneur selon le ch. II 1 de la LF du 25 sept. 2015, en vigeur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493). 
+[^art_365-7]: Introduite par le ch. II 1 de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Nouvelle teneur selon le ch. II 1 de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493). 
 [^art_365-8]: RS 824.0
-[^art_365-9]: Introduite par le ch. II 1 de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Nouvelle teneur selon le ch. II 1 de la LF du 25 sept. 2015, en vigeur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493). 
+[^art_365-9]: Introduite par le ch. II 1 de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Nouvelle teneur selon le ch. II 1 de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493). 
 [^art_365-10]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841). 
 [^art_365-11]: RS 510.10
 [^art_365-12]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841). 
 [^art_365-13]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841). 
 [^art_365-14]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841). 
 [^art_365-15]: RS 520.1
+[^art_365-16]: Introduite par le ch. II 5 de l’annexe à la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029). 
+[^art_365-17]: RS 121
+[^art_365-18]: Introduite par le ch. II 5 de l’annexe à la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029). 
+[^art_365-19]: Introduite par le ch. II 5 de l’annexe à la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029). 
+[^art_365-20]: RS 142.20
+[^art_365-21]: Introduite par le ch. II 5 de l’annexe à la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029). 
 
 ### Contenu
 
@@ -4714,8 +4723,7 @@ m.[^art_365-9] vérification de la réputation pour certaines affectations en ve
 
 - a. une privation de liberté (art. 25 DPMin[^art_366-1]);
 - b. un placement (art. 15 DPMin);
-- c. un traitement ambulatoire (art. 14 DPMin);
-- d. une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique (art. 16a DPMin).[^art_366-2]
+- c. un traitement ambulatoire (art. 14 DPMin); d. une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique (art. 16a DPMin).[^art_366-2]
 
 <sup>3bis</sup> Les jugements concernant les mineurs ayant commis une contravention sont inscrits dans le casier judiciaire lorsqu’une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique (art. 16a DPMin) a été prononcée.[^art_366-3]
 
@@ -4745,43 +4753,45 @@ e les services de coordination des cantons.
 - b. le Ministère public de la Confédération;
 - c. l’Office fédéral de la police, dans le cadre des enquêtes de police judiciaire;
 - d. le Groupe du personnel de l’armée;
-- e.<sup>425</sup> le Secrétariat d’Etat aux migrations<sup>426</sup>; f.[^art_367-3] …
+- e.[^art_367-3] le Secrétariat d’Etat aux migrations[^art_367-4];
+- f.[^art_367-5] …
 - g. les autorités cantonales de la police des étrangers;
 - h. les autorités cantonales chargées de la circulation routière;
-- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-4];
-- j.[^art_367-5] l’organe d’exécution du service civil;
-- k.[^art_367-6] les services cantonaux chargés de l’exclusion du service de protection civile;
-- l.[^art_367-7] le Service de protection des témoins, en vertu de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^art_367-8], pour l’exécution de ses tâches.
+- i.[^art_367-6] les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 2, let. a, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-7];
+- j.[^art_367-8] l’organe d’exécution du service civil;
+- k.[^art_367-9] les services cantonaux chargés de l’exclusion du service de protection civile;
+- l.[^art_367-10] le Service de protection des témoins, en vertu de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^art_367-11], pour l’exécution de ses tâches;
+- m.[^art_367-12] le SRC.
 
 <sup>2bis</sup> Les données personnelles relatives aux jugements visés à l’art. 366, al. 3, let. c, peuvent aussi être consultées en ligne par les autorités suivantes:
 
-- a. l’Etat-major de conduite de l’armée, pour les décisions de nonrecrutement ou d’admission au recrutement, les décisions d’exclusion de l’armée ou de réintégration dans l’armée et les décision de dégradation au sens de la LAAM[^art_367-9], pour l’examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM et pour détermination de l’aptitude à une promotion ou à une nomination dans l’armée au sens de la LAAM;
-- b. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-10];
+- a. l’Etat-major de conduite de l’armée, pour les décisions de nonrecrutement ou d’admission au recrutement, les décisions d’exclusion de l’armée ou de réintégration dans l’armée et les décision de dégradation au sens de la LAAM[^art_367-13], pour l’examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM et pour détermination de l’aptitude à une promotion ou à une nomination dans l’armée au sens de la LAAM;
+- b.[^art_367-14] les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 2, let. a, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure;
 - c. les autorités de poursuite pénale, pour la conduite de procédures pénales (art. 365, al. 2, let. a);
 - d. les services de coordination des cantons et l’Office fédéral de la justice, pour l’accomplissement de leurs tâches légales dans le cadre de la tenue du registre;
-- e. les autorités d’exécution des peines, pour l’exécution des peines et des mesures (art. 365, al. 2, let. c).[^art_367-11]
+- e. les autorités d’exécution des peines, pour l’exécution des peines et des mesures (art. 365, al. 2, let. c).[^art_367-15]
 
-<sup>2ter</sup> Les autorités visées aux al. 2, let. c à l, et 2<sup>septies</sup>, peuvent consulter le jugement dans lequel est prononcée une expulsion aussi longtemps que la personne concernée est sous le coup de cette dernière. Si les délais déterminants au sens de l’art. 369 sont plus longs, ce sont eux qui s’appliquent à la consultation.[^art_367-12]
+<sup>2ter</sup> Les autorités visées aux al. 2, let. c à l, et 2<sup>septies</sup>, peuvent consulter le jugement dans lequel est prononcée une expulsion aussi longtemps que la personne concernée est sous le coup de cette dernière. Si les délais déterminants au sens de l’art. 369 sont plus longs, ce sont eux qui s’appliquent à la consultation.[^art_367-16]
 
 <sup>2quater</sup> Le service fédéral responsable du casier judiciaire communique immédiatement à l’Etat-major de conduite de l’armée, en vue de poursuivre les buts énoncés à l’art. 365, al. 2, let. n à p:
 
 - a. les condamnations pour crime ou délit;
 - b. les mesures entraînant une privation de liberté;
-- c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^art_367-13]
+- c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^art_367-17]
 
-<sup>2quinquies</sup> Le service fédéral responsable du casier judiciaire communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2<sup>quater</sup>. Si l’Etat-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service chargé du casier judiciaire transmet les données relatives aux peines prononcées.[^art_367-14]
+<sup>2quinquies</sup> Le service fédéral responsable du casier judiciaire communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2<sup>quater</sup>. Si l’Etat-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service chargé du casier judiciaire transmet les données relatives aux peines prononcées.[^art_367-18]
 
-<sup>2sexies</sup> La communication et le constat visés à l’al. 2<sup>quinquies</sup> peuvent être effectués par une interface entre le Système d’information sur le personnel de l’armée (SIPA) et le casier judiciaire.[^art_367-15]
+<sup>2sexies</sup> La communication et le constat visés à l’al. 2<sup>quinquies</sup> peuvent être effectués par une interface entre le Système d’information sur le personnel de l’armée (SIPA) et le casier judiciaire.[^art_367-19]
 
-<sup>2septies</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles relatives à des condamnations afin d’examiner la réputation d’une personne avant de lui attribuer ou de lui retirer un certificat de cadre «Jeunesse et sport».[^art_367-16]
+<sup>2septies</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles relatives à des condamnations afin d’examiner la réputation d’une personne avant de lui attribuer ou de lui retirer un certificat de cadre «Jeunesse et sport».[^art_367-20]
 
-<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-17], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
+<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-21], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
 
-<sup>4</sup> Les données personnelles concernant les enquêtes pénales en cours ne peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e, j et l.[^art_367-18]
+<sup>4</sup> Les données personnelles relatives à des procédures pénales en cours ne peuvent être consultées que par les autorités énumérées à l’al. 2, let. a à e, l, et m.[^art_367-22]
 
-<sup>4bis</sup> …[^art_367-19]
+<sup>4bis</sup> …[^art_367-23]
 
-<sup>4ter</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles concernant des enquêtes pénales en cours afin d’examiner la réputation d’une personne avant de lui attribuer un certificat de cadre «Jeunesse et sport» ou de le suspendre.[^art_367-20]
+<sup>4ter</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles concernant des enquêtes pénales en cours afin d’examiner la réputation d’une personne avant de lui attribuer un certificat de cadre «Jeunesse et sport» ou de le suspendre.[^art_367-24]
 
 <sup>5</sup> Chaque canton désigne un service de coordination pour le traitement des données enregistrées dans le casier judiciaire.
 
@@ -4791,31 +4801,34 @@ e les services de coordination des cantons.
 - b. les catégories de données saisies et leur durée de conservation;
 - c. la collaboration avec les autorités concernées;
 - d. les tâches des services de coordination;
-- e. le droit à l’information et les autres droits de procédure visant la protection des personnes concernées;
-- f. la sécurité des données;
+- e. le droit à l’information et les autres droits de procédure visant la protection des personnes concernées; f. la sécurité des données;
 - g. les autorités qui peuvent communiquer des données personnelles par écrit, celles qui peuvent introduire des données dans le casier, celles qui peuvent consulter le casier et celles auxquelles des données personnelles peuvent être communiquées cas par cas;
 - h. la transmission électronique de données à l’Office fédéral de la statistique.
 
 [^art_367-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
 [^art_367-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le
-[^art_367-3]: Abrogée par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de disp. légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005 (RO 2004 4655). 
-[^art_367-4]: RS 120
-[^art_367-5]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843; FF 2001 5819). 
-[^art_367-6]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841). 
-[^art_367-7]: Introduite par le ch. 3 de l’annexe à la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1). 
-[^art_367-8]: RS 312.2
-[^art_367-9]: RS 510.10
-[^art_367-10]: RS 120
-[^art_367-11]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331). 
-[^art_367-12]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373). 
-[^art_367-13]: Anciennement al. 2ter. Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331). 
-[^art_367-14]: Introduit par le ch. 2 de l’annexe à la LF du 19 mars 2010 (RO 2010 6015; FF 2009 5331). Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 
-[^art_367-15]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373). 
-[^art_367-16]: Anciennement al. 2sexies. Introduit par les art. 34 ch. 1 et 36 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401). 
-[^art_367-17]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4237). 
-[^art_367-18]: Nouvelle teneur selon le ch. II 1 de la LF du 25 sept. 2015, en vigeur depuis le
-[^art_367-19]: Introduit par le ch. II 1 de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Abrogé par selon le ch. II 1 de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883; FF 2014 6493). 
-[^art_367-20]: Introduit par l’art. 34 ch. 1 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401). 
+[^art_367-3]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de disp. légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1er janv. 2005 (RO 2004 4655). 
+[^art_367-4]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4237). 
+[^art_367-5]: Abrogée par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de disp. légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005 (RO 2004 4655). 
+[^art_367-6]: Nouvelle teneur selon le ch. II 5 de l’annexe à la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029). 
+[^art_367-7]: RS 120
+[^art_367-8]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843; FF 2001 5819). 
+[^art_367-9]: Introduite par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841). 
+[^art_367-10]: Introduite par le ch. 3 de l’annexe à la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1). 
+[^art_367-11]: RS 312.2
+[^art_367-12]: Introduite par le ch. II 5 de l’annexe à la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029). 
+[^art_367-13]: RS 510.10
+[^art_367-14]: Nouvelle teneur selon le ch. II 5 de l’annexe à la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029). 
+[^art_367-15]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331). 
+[^art_367-16]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373). 
+[^art_367-17]: Anciennement al. 2ter. Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331). 
+[^art_367-18]: Introduit par le ch. 2 de l’annexe à la LF du 19 mars 2010 (RO 2010 6015; FF 2009 5331). Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 
+[^art_367-19]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373). 
+[^art_367-20]: Anciennement al. 2sexies. Introduit par les art. 34 ch. 1 et 36 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401). 
+[^art_367-21]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4237). 
+[^art_367-22]: Nouvelle teneur selon le ch. II 5 de l’annexe à la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029). 
+[^art_367-23]: Introduit par le ch. II 1 de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Abrogé par selon le ch. II 1 de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883; FF 2014 6493). 
+[^art_367-24]: Introduit par l’art. 34 ch. 1 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401). 
 
 ### Communication de faits donnant lieu à une inscription
 
@@ -4840,7 +4853,8 @@ L’autorité fédérale compétente peut communiquer à l’Etat dont le condam
 
 <sup>4</sup> Les jugements qui prononcent soit une mesure institutionnelle accompagnant une peine, soit exclusivement une mesure institutionnelle sont éliminés d’office:
 
-- a. après quinze ans en cas de mesure ordonnée en vertu des art. 59 à 61 et 64; b. après dix ans en cas de placement en établissement fermé au sens de l’art. 15, al. 2, DPMin;
+- a. après quinze ans en cas de mesure ordonnée en vertu des art. 59 à 61 et 64;
+- b. après dix ans en cas de placement en établissement fermé au sens de l’art. 15, al. 2, DPMin;
 - c.[^art_369-5] après sept ans en cas de placement en établissement ouvert ou chez des particuliers en vertu de l’art. 15, al. 1, DPMin.[^art_369-6]
 
 <sup>4bis</sup> Les jugements qui prononcent exclusivement un traitement ambulatoire au sens de l’art. 63 sont éliminés d’office après dix ans. Les jugements qui prononcent un traitement ambulatoire au sens de l’art. 14 DPMin sont éliminés d’office après cinq ans, si les al. 1 à 4 ne s’appliquent pas au calcul du délai. [^art_369-7]
@@ -4925,9 +4939,8 @@ Les jugements dans lesquels est prononcée une interdiction au sens des art. 67,
 
 <sup>1</sup> Toute personne qui postule à une activité professionnelle ou à une activité non professionnelle organisée impliquant des contacts réguliers avec des mineurs ou d’autres personnes particulièrement vulnérables ou qui exerce une telle activité peut demander un extrait spécial de son casier judiciaire.
 
-<sup>2</sup> Le requérant doit joindre à sa demande une confirmation écrite de l’employeur ou de l’organisation qui exige la production d’un extrait spécial du casier judiciaire, confirmation attestant:
+<sup>2</sup> Le requérant doit joindre à sa demande une confirmation écrite de l’employeur ou de l’organisation qui exige la production d’un extrait spécial du casier judiciaire, confirmation attestant: a. qu’il postule à une activité au sens de l’al. 1 ou l’exerce;
 
-- a. qu’il postule à une activité au sens de l’al. 1 ou l’exerce;
 - b. qu’il doit produire l’extrait spécial pour exercer ou poursuivre l’activité concernée.
 
 <sup>3</sup> Sont mentionnés dans l’extrait spécial:
@@ -5001,9 +5014,8 @@ Une fois passée en force, toute décision rendue en vertu des législations pé
 
 <sup>1</sup> Les cantons créent et exploitent les établissements et les sections d’établissements nécessaires à l’exécution des peines en milieu ouvert et en milieu fermé et à l’accueil des détenus en semi-détention ou travaillant à l’extérieur.
 
-<sup>2</sup> Ils peuvent également aménager des sections distinctes pour certains groupes de détenus, notamment:
+<sup>2</sup> Ils peuvent également aménager des sections distinctes pour certains groupes de détenus, notamment: a. pour les femmes;
 
-- a. pour les femmes;
 - b. pour les détenus de classes d’âge déterminées;
 - c. pour les détenus subissant de très longues ou de très courtes peines;
 - d. pour les détenus qui exigent une prise en charge ou un traitement particuliers ou qui reçoivent une formation ou une formation continue.
@@ -5039,13 +5051,14 @@ Une fois passée en force, toute décision rendue en vertu des législations pé
 <sup>2</sup> Le condamné est astreint à participer aux frais de l’exécution dans une mesure appropriée:
 
 - a. par compensation de ceux-ci avec les prestations de travail dans l’établissement d’exécution des peines et des mesures;
-- b. proportionnellement à son revenu et à sa fortune, s’il refuse d’exécuter le travail qui lui est attribué, bien qu’il satisfasse aux exigences des art. 81 ou 90, al. 3; c. par imputation d’une partie du gain qu’il réalise par une activité dans le cadre de la semi-détention, du travail externe ou du travail et logement externe.
+- b. proportionnellement à son revenu et à sa fortune, s’il refuse d’exécuter le travail qui lui est attribué, bien qu’il satisfasse aux exigences des art. 81 ou 90, al. 3;
+- c. par imputation d’une partie du gain qu’il réalise par une activité dans le cadre de la semi-détention, du travail externe ou du travail et logement externe.
 
 <sup>3</sup> Les cantons édictent des dispositions afin de préciser les modalités de la participation du condamné aux frais.
 
-## Titre 7a[^titre_7a474-1]
+## Titre 7a[^titre_7a484-1]
 
-[^titre_7a474-1]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869). 
+[^titre_7a484-1]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869). 
 
 ## Responsabilité en cas de levée de l’internement à vie
 
@@ -5075,7 +5088,7 @@ Pour les jugements rendus en vertu du présent code ou d’une autre loi fédér
 
 ##### Art. 382
 
-<sup>1</sup> Le recours en grâce peut être formé par le condamné, par son représentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.<sup>477</sup>
+<sup>1</sup> Le recours en grâce peut être formé par le condamné, par son représentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.<sup>487</sup>
 
 <sup>2</sup> En matière de crimes ou délits politiques et d’infractions connexes avec un crime ou un délit politiques, le Conseil fédéral ou le gouvernement cantonal peut, en outre, ouvrir d’office une procédure en grâce.
 
@@ -5217,9 +5230,7 @@ Le présent code entre en vigueur le 1<sup>er</sup> janvier 1942.
 - b. les traitements spéciaux (art. 92, dans sa version du 18 mars 1971);
 - c. les astreintes au travail (art. 95, dans sa version du 18 mars 1971).[^dispositions_finales_de_la_modification_-10]
 
-<sup>3</sup> Les inscriptions radiées en vertu de l’ancien droit n’apparaissent plus dans les extraits du casier judiciaire destinés aux particuliers.[^dispositions_finales_de_la_modification_-11]
-
-4\. Etablissements d’exécution des mesures
+<sup>3</sup> Les inscriptions radiées en vertu de l’ancien droit n’apparaissent plus dans les extraits du casier judiciaire destinés aux particuliers.[^dispositions_finales_de_la_modification_-11] 4. Etablissements d’exécution des mesures
 
 Les cantons doivent créer des établissements pour l’exécution des mesures visées aux art. 59, al. 3, et 64, al. 3, dans les dix ans qui suivent l’entrée en vigueur des présentes modifications.
 
@@ -5240,9 +5251,11 @@ L’art. 305<sup>bis</sup> ne s’applique pas aux délits fiscaux qualifiés vi
 
 [^disposition_transitoire_de_la_modificati-1]: RO 2015 1389; FF 2014 585
 
-## Disposition transitoire de la modification du 26 septembre 2014 
+## Disposition transitoire de la modification du 26 septembre 2014[^disposition_transitoire_de_la_modificati-2] 
 
 Le droit à l’information prévu à l’art. 92a s’applique aussi à l’exécution ordonnée en vertu de l’ancien droit.
+
+[^disposition_transitoire_de_la_modificati-2]: RO 2015 1623; FF 2014 863 885
 
 ## Table des matières
 
