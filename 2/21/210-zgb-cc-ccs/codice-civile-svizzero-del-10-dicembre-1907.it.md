@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20170101/it"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20170901/it"
+version_date: "2017-09-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° gennaio 2017) (Stato 1° gennaio 2017)
+del 10 dicembre 1907 (Stato 1° settembre 2017) (Stato 1° settembre 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -614,7 +614,8 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 - 1. le autorità di rilascio ai sensi della legge federale del 22 giugno 2001[^art_43a-3] sui documenti d’identità dei cittadini svizzeri;
 - 2. [^art_43a-4] il servizio federale competente per la gestione del sistema di ricerca informatizzato di polizia di cui all’articolo 15 della legge federale del 13 giugno 2008[^art_43a-5] sui sistemi d’informazione di polizia della Confederazione e i servizi di filtraggio dei corpi di polizia cantonali e comunali collegati a tale sistema;
 - 3. il servizio federale competente per la gestione del casellario giudiziale informatizzato di cui all’articolo 359[^art_43a-6] del Codice penale;
-- 4. il servizio federale competente per la ricerca di persone scomparse[^art_43a-7].
+- 4. il servizio federale competente per la ricerca di persone scomparse[^art_43a-7];
+- 5. [^art_43a-8] il Servizio delle attività informative della Confederazione per individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo l’articolo 6 capoverso 1 lettera a della legge federale del 25 settembre 2015[^art_43a-9] sulle attività informative.
 
 [^art_43a-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
 [^art_43a-2]: Introdotto dal n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
@@ -623,6 +624,8 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 [^art_43a-5]: RS 361
 [^art_43a-6]: Vedi ora l’art. 365.
 [^art_43a-7]: Attualmente l’Ufficio federale di polizia.
+[^art_43a-8]: Introdotto dal n. II 4 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^art_43a-9]: RS 121
 
 ##### B. Organizzazione
 
@@ -1942,8 +1945,6 @@ Il giudice può decidere che il contributo di mantenimento sia aumentato o ridot
 [^art_134-2]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 [^art_134-3]: Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
-##### Capo quarto: …
-
 ###### Art. 135 a 149[^art_135-1]
 
 [^art_135-1]: Abrogati dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
@@ -2855,13 +2856,17 @@ Se un bene è in comproprietà, il coniuge che provi d’avere un interesse prep
 
 ###### B. …
 
+###### Art. 253[^art_253-1]
+
+[^art_253-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+
 ##### Capo secondo: Della paternità del marito[^capo_secondo_della_paternità_del_marito-1]
 
 [^capo_secondo_della_paternità_del_marito-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### Art. 253[^art_253-1]
+###### Art. 254[^art_254-1]
 
-[^art_253-1]: Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^art_254-1]: Abrogato dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 ###### A. Presunzione
 
@@ -9929,25 +9934,25 @@ La cessione del credito ipotecario non richiede per la sua validità l’iscrizi
 
 L’iscrizione dell’ipoteca del venditore, dei coeredi o dei membri di un’indivisione dev’essere fatta al più tardi entro tre mesi dalla trasmissione della proprietà.
 
-Art. 839[^art_838-1]
-
-[^art_838-1]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
 ###### 3. Artigiani e imprenditori
 
 ###### a. Iscrizione
 
-1 L’ipoteca degli artigiani e imprenditori può essere iscritta nel registro fondiario dal momento in cui si sono assunti il lavoro.
+###### Art. 839[^art_839-1]
 
-2 L’iscrizione dev’essere fatta al più tardi entro quattro mesi dal compimento del lavoro.
+<sup>1</sup> L’ipoteca degli artigiani e imprenditori può essere iscritta nel registro fondiario dal momento in cui si sono assunti il lavoro.
 
-3 L’iscrizione può farsi soltanto se la somma garantita dall’ipoteca è riconosciuta dal proprietario o giudizialmente accertata; non può inoltre essere chiesta se il proprietario presta sufficiente garanzia per il credito preteso.
+<sup>2</sup> L’iscrizione dev’essere fatta al più tardi entro quattro mesi dal compimento del lavoro.
 
-4 Se è incontroverso che il fondo appartiene al patrimonio amministrativo e se il debito del proprietario non deriva da obblighi contrattuali, questi risponde verso gli artigiani o imprenditori, per i crediti riconosciuti o giudizialmente accertati, secondo le disposizioni sulla fideiussione semplice, purché il credito gli sia stato notificato per scritto nei quattro mesi dal compimento del lavoro con esplicito richiamo alla fideiussione legale.
+<sup>3</sup> L’iscrizione può farsi soltanto se la somma garantita dall’ipoteca è riconosciuta dal proprietario o giudizialmente accertata; non può inoltre essere chiesta se il proprietario presta sufficiente garanzia per il credito preteso.
 
-5 Nel caso in cui sia controverso se il fondo appartenga al patrimonio amministrativo, l’artigiano o l’imprenditore può, nei quattro mesi dal compimento del lavoro, chiedere l’iscrizione provvisoria della sua ipoteca nel registro fondiario.
+<sup>4</sup> Se è incontroverso che il fondo appartiene al patrimonio amministrativo e se il debito del proprietario non deriva da obblighi contrattuali, questi risponde verso gli artigiani o imprenditori, per i crediti riconosciuti o giudizialmente accertati, secondo le disposizioni sulla fideiussione semplice, purché il credito gli sia stato notificato per scritto nei quattro mesi dal compimento del lavoro con esplicito richiamo alla fideiussione legale.
 
-6 Se è accertato con sentenza che il fondo appartiene al patrimonio amministrativo, l’iscrizione provvisoria dell’ipoteca è cancellata. Questa è sostituita dalla fideiussione legale, purché siano adempiute le condizioni di cui al capoverso 4. Il termine è considerato osservato con l’iscrizione provvisoria dell’ipoteca.
+<sup>5</sup> Nel caso in cui sia controverso se il fondo appartenga al patrimonio amministrativo, l’artigiano o l’imprenditore può, nei quattro mesi dal compimento del lavoro, chiedere l’iscrizione provvisoria della sua ipoteca nel registro fondiario.
+
+<sup>6</sup> Se è accertato con sentenza che il fondo appartiene al patrimonio amministrativo, l’iscrizione provvisoria dell’ipoteca è cancellata. Questa è sostituita dalla fideiussione legale, purché siano adempiute le condizioni di cui al capoverso 4. Il termine è considerato osservato con l’iscrizione provvisoria dell’ipoteca.
+
+[^art_839-1]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 
 ###### b. Grado
 
@@ -11740,16 +11745,17 @@ Chi raggiunge la maggiore età in virtù dell’entrata in vigore della legge fe
 
 I contributi di mantenimento del figlio fissati prima dell’entrata in vigore della modifica del 20 marzo 2015 in un contratto di mantenimento approvato o in una decisione sono ridefiniti ad istanza del figlio. Se sono stati fissati unitamente ai contributi di mantenimento per il genitore, possono essere modificati soltanto se le circostanze sono notevolmente mutate.
 
-Art. 13cbis[^art_13c-2]
-
 [^art_13c-1]: Introdotto dal n. I 1 della LF del 7 ott. 1994 (RU 1995 1126; FF 1993 I 921). Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^art_13c-2]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
 ###### 2. Procedimenti pendenti
 
-1 Ai procedimenti pendenti al momento dell’entrata in vigore della modifica del 20 marzo 2015 si applica il nuovo diritto.
+###### Art. 13*c*bis[^art_13cbis-1]
 
-2 Il Tribunale federale applica il diritto anteriore se la decisione impugnata è stata pronunciata prima dell’entrata in vigore della modifica del 20 marzo 2015; lo stesso vale anche in caso di rinvio all’autorità cantonale.
+<sup>1</sup> Ai procedimenti pendenti al momento dell’entrata in vigore della modifica del 20 marzo 2015 si applica il nuovo diritto.
+
+<sup>2</sup> Il Tribunale federale applica il diritto anteriore se la decisione impugnata è stata pronunciata prima dell’entrata in vigore della modifica del 20 marzo 2015; lo stesso vale anche in caso di rinvio all’autorità cantonale.
+
+[^art_13cbis-1]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
 ##### IVquater. Cognome del figlio
 
