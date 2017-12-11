@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20170901/fr"
-version_date: "2017-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20171212/fr"
+version_date: "2017-12-12"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1<sup>er</sup> septembre 2017)
+du 21 décembre 1937 (Etat le 12    décembre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -996,14 +996,14 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 - e. escroquerie (art. 146, al. 1) à une assurance sociale ou à l’aide sociale, obtention illicite de prestations d’une assurance sociale ou de l’aide sociale (art. 148a, al. 1);
 - f. escroquerie (art. 146, al. 1), escroquerie en matière de prestations et de contributions (art. 14, al. 1, 2 et 4, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_66a-2]), fraude fiscale, détournement de l’impôt à la source ou autre infraction en matière de contributions de droit public passible d’une peine privative de liberté maximale d’un an ou plus;
 - g.  mariage forcé, partenariat forcé (art. 181a), traite d’êtres humains (art. 182), séquestration et enlèvement (art. 183), séquestration et enlèvement qualifiés (art. 184), prise d’otage (art. 185);
-- h.  contrainte d’ordre sexuel avec des enfants (art. 187, ch. 1), contrainte sexuelle (art. 189), viol (art. 190), actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance (art. 191), encouragement à la prostitution (art. 195), pornographie (art. 197, al. 4, 2<sup>e</sup> phrase);
+- h.[^art_66a-3]  actes d’ordre sexuel avec des enfants (art. 187, ch. 1), contrainte sexuelle (art. 189), viol (art. 190), actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance (art. 191), encouragement à la prostitution (art. 195), pornographie (art. 197, al. 4, 2<sup>e</sup> phrase);
 - i. incendie intentionnel (art. 221, al. 1 et 2), explosion intentionnelle (art. 223, ch. 1, al. 1), emploi, avec dessein délictueux, d’explosifs ou de gaz toxiques (art. 224, al. 1), emploi intentionnel sans dessein délictueux (art. 225, al. 1), fabriquer, dissimuler et transporter des explosifs ou des gaz toxiques (art. 226), danger imputable à l’énergie nucléaire, à la radioactivité et aux rayonnements ionisants (art. 226<sup>bis</sup>), actes préparatoires punissables (art. 226<sup>ter</sup>), inondation, écroulement causés intentionnellement (art. 227, ch. 1, al. 1), dommages intentionnels aux installations électriques, travaux hydrauliques et ouvrages de protection (art. 228, ch. 1, al. 1);
 - j. mise en danger intentionnelle par des organismes génétiquement modifiés ou pathogènes (art. 230<sup>bis</sup>, al. 1), propagation d’une maladie de l’homme (art. 231, ch. 1), contamination intentionnelle d’eau potable (art. 234, al. 1);
 - k. entrave qualifiée de la circulation publique (art. 237, ch. 1, al. 2), entrave intentionnelle au service des chemins de fer (art. 238, al. 1);
 - l. actes préparatoires délictueux (art. 260<sup>bis</sup>, al. 1 et 3), participation ou soutien à une organisation criminelle (art. 260<sup>ter</sup>), mise en danger de la sécurité publique au moyen d’armes (art. 260<sup>quater</sup>), financement du terrorisme (art. 260<sup>quinquies</sup>);
-- m. génocide (art. 264), crimes contre l’humanité (art. 264a), infractions graves aux conventions de Genève du 12 août 1949[^art_66a-3] (art. 264c), autres crimes de guerre (art. 264d à 264h);
-- n. infraction intentionnelle à l’art. 116, al. 3, ou 118, al. 3, de la loi fédérale du 16 décembre 2005 sur les étrangers[^art_66a-4];
-- o. infraction à l’art. 19, al. 2, ou 20, al. 2, de la loi du 3 octobre 1951 sur les stupéfiants (LStup)[^art_66a-5].
+- m. génocide (art. 264), crimes contre l’humanité (art. 264a), infractions graves aux conventions de Genève du 12 août 1949[^art_66a-4] (art. 264c), autres crimes de guerre (art. 264d à 264h);
+- n. infraction intentionnelle à l’art. 116, al. 3, ou 118, al. 3, de la loi fédérale du 16 décembre 2005 sur les étrangers[^art_66a-5];
+- o. infraction à l’art. 19, al. 2, ou 20, al. 2, de la loi du 3 octobre 1951 sur les stupéfiants (LStup)[^art_66a-6].
 
 <sup>2</sup> Le juge peut exceptionnellement renoncer à une expulsion lorsque celle-ci mettrait l’étranger dans une situation personnelle grave et que les intérêts publics à l’expulsion ne l’emportent pas sur l’intérêt privé de l’étranger à demeurer en Suisse. A cet égard, il tiendra compte de la situation particulière de l’étranger qui est né ou qui a grandi en Suisse.
 
@@ -1011,13 +1011,14 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 
 [^art_66a-1]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels, en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373). 
 [^art_66a-2]: RS 313.0 
-[^art_66a-3]: RS 0.518.12; 0.518.23; 0.518.42; 0.518.51 
-[^art_66a-4]: RS 142.20 
-[^art_66a-5]: RS 812.121 
+[^art_66a-3]: Erratum de la CdR de l’Ass. féd. du 28 nov. 2017, publié le 12 déc. 2017 (RO 2017 7257). 
+[^art_66a-4]: RS 0.518.12; 0.518.23; 0.518.42; 0.518.51 
+[^art_66a-5]: RS 142.20 
+[^art_66a-6]: RS 812.121 
 
 #### b. Expulsion non obligatoire
 
-##### Art. 66a<sup>bis 51</sup>
+##### Art. 66a<sup>bis 52</sup>
 
 Le juge peut expulser un étranger du territoire suisse pour une durée de trois à quinze ans si, pour un crime ou un délit non visé à l’art. 66a, celui-ci a été condamné à une peine ou a fait l’objet d’une mesure au sens des art. 59 à 61 ou 64.
 
@@ -1635,7 +1636,7 @@ La prescription court dès le jour où le jugement devient exécutoire. En cas d
 
 <sup>2</sup> Le juge peut atténuer la peine dans le cas où l’action pénale est prescrite en vertu des art. 97 et 98.
 
-<sup>3</sup> Les al. 1, let. a, c et d, et 2 sont applicables si l’action pénale ou la peine n’était pas prescrite le 1<sup>er</sup> janvier 1983 en vertu du droit applicable à cette date. L’al. 1, let. b, est applicable si l’action pénale ou la peine n’était pas prescrite à l’entrée en vigueur de la modification du 18 juin 2010 du présent code, en vertu du droit applicable à cette date. L’al. 1, let. e, est applicable si l’action pénale ou la peine n’était pas prescrite le 30 novembre 2008 en vertu du droit applicable à cette date[^art_101-3].<sup>84</sup>
+<sup>3</sup> Les al. 1, let. a, c et d, et 2 sont applicables si l’action pénale ou la peine n’était pas prescrite le 1<sup>er</sup> janvier 1983 en vertu du droit applicable à cette date. L’al. 1, let. b, est applicable si l’action pénale ou la peine n’était pas prescrite à l’entrée en vigueur de la modification du 18 juin 2010 du présent code, en vertu du droit applicable à cette date. L’al. 1, let. e, est applicable si l’action pénale ou la peine n’était pas prescrite le 30 novembre 2008 en vertu du droit applicable à cette date[^art_101-3].<sup>85</sup>
 
 [^art_101-1]: Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461). 
 [^art_101-2]: Introduite par le ch. I 1 de la LF du 15 juin 2012 (Imprescriptibilité des actes d’ordre sexuel ou pornographique commis sur des enfants impubères), en vigueur depuis le 
@@ -1791,7 +1792,7 @@ Celui qui, cédant à un mobile honorable, notamment à la pitié, aura donné l
 
 Celui qui, poussé par un mobile égoïste, aura incité une personne au suicide, ou lui aura prêté assistance en vue du suicide, sera, si le suicide a été consommé ou tenté, puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire[^art_115-1].
 
-[^art_115-1]: Nouvelle expression selon le ch. II 1 al. 3 de la LF du 13 déc. 2002, en vigueur depuis le 
+[^art_115-1]: Nouvelle expression selon le ch. II 1 al. 3 de la LF du 13 déc. 2002, en vigueur depuis le
 
 #### Infanticide
 
@@ -1874,7 +1875,7 @@ Celui qui, intentionnellement, aura blessé une personne de façon à mettre sa 
 
 ##### Art. 123[^art_123-1]
 
-<sup>1.</sup> Celui qui, intentionnellement, aura fait subir à une personne une autre atteinte à l’intégrité corporelle ou à la santé sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. Dans les cas de peu de gravité, le juge pourra atténuer la peine (art. 48a).<sup>111</sup> 2. La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire et la poursuite aura lieu d’office, si le délinquant a fait usage du poison, d’une arme ou d’un objet dangereux, s’il s’en est pris à une personne hors d’état de se défendre ou à une personne, notamment à un enfant, dont il avait la garde ou sur laquelle il avait le devoir de veiller. si l’auteur est le conjoint de la victime et que l’atteinte a été commise durant le mariage ou dans l’année qui a suivi le divorce,[^art_123-2] si l’auteur est le partenaire enregistré de la victime et que l’atteinte a été commise durant le partenariat enregistré ou dans l’année qui a suivi sa dissolution judiciaire,[^art_123-3] si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime pour autant qu’ils fassent ménage commun pour une durée indéterminée et que l’atteinte ait été commise durant cette période ou dans l’année qui a suivi la séparation.[^art_123-4]
+<sup>1.</sup> Celui qui, intentionnellement, aura fait subir à une personne une autre atteinte à l’intégrité corporelle ou à la santé sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. Dans les cas de peu de gravité, le juge pourra atténuer la peine (art. 48a).<sup>112</sup> 2. La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire et la poursuite aura lieu d’office, si le délinquant a fait usage du poison, d’une arme ou d’un objet dangereux, s’il s’en est pris à une personne hors d’état de se défendre ou à une personne, notamment à un enfant, dont il avait la garde ou sur laquelle il avait le devoir de veiller, si l’auteur est le conjoint de la victime et que l’atteinte a été commise durant le mariage ou dans l’année qui a suivi le divorce,[^art_123-2] si l’auteur est le partenaire enregistré de la victime et que l’atteinte a été commise durant le partenariat enregistré ou dans l’année qui a suivi sa dissolution judiciaire,[^art_123-3] si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime pour autant qu’ils fassent ménage commun pour une durée indéterminée et que l’atteinte ait été commise durant cette période ou dans l’année qui a suivi la séparation.[^art_123-4]
 
 [^art_123-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le
 [^art_123-2]: Par. introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750 1779). 
@@ -1999,9 +2000,9 @@ Quiconque aura remis à un enfant de moins de seize ans ou aura mis à sa dispos
 
 [^art_136-1]: Nouvelle teneur selon le ch. II de la LF du 20 mars 2008, en vigueur depuis le
 
-## Titre 2[^titre_2132_infractions_contre_le_patrimo-1] Infractions contre le patrimoine
+## Titre 2[^titre_2133_infractions_contre_le_patrimo-1] Infractions contre le patrimoine
 
-[^titre_2132_infractions_contre_le_patrimo-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
+[^titre_2133_infractions_contre_le_patrimo-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
 
 ### 1. Infractions contre le patrimoine Appropriation illégitime
 
@@ -2080,7 +2081,7 @@ Celui qui, sans droit, aura utilisé à son profit ou au profit d’un tiers des
 
 #### Accès indu à un système informatique
 
-##### Art. 143<sup>bis 137</sup>
+##### Art. 143<sup>bis 138</sup>
 
 <sup>1</sup> Quiconque s’introduit sans droit, au moyen d’un dispositif de transmission de données, dans un système informatique appartenant à autrui et spécialement protégé contre tout accès de sa part est, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -2162,7 +2163,7 @@ Celui qui, sans bourse délier, aura frauduleusement obtenu une prestation qu’
 
 #### Fabrication et mise sur le marché d’équipements servant à décoder frauduleusement des services cryptés
 
-##### Art. 150<sup>bis 139</sup>
+##### Art. 150<sup>bis 140</sup>
 
 <sup>1</sup> Celui qui aura fabriqué, importé, exporté, transporté, mis sur le marché ou installé des appareils dont les composants ou les programmes de traitement des données servent à décoder frauduleusement des programmes de télévision ou des services de télécommunication cryptés ou sont utilisés à cet effet sera, sur plainte, puni de l’amende.[^art_150-1]
 
@@ -2252,7 +2253,7 @@ L’employeur qui aura violé l’obligation d’affecter une retenue de salaire
 
 [^art_161-1]: Abrogé par le ch. II 3 de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103; FF 2011 6329). 
 
-##### Art. 161<sup>bis 144</sup>
+##### Art. 161<sup>bis 145</sup>
 
 ### 2. Violation du secret de fabrication ou du secret commercial
 
@@ -2441,13 +2442,13 @@ Celui qui, sans en avoir le droit, aura ouvert un pli ou colis fermé pour prend
 
 #### Ecoute et enregistrement de conversations entre d’autres personnes
 
-##### Art. 179<sup>bis 158</sup>
+##### Art. 179<sup>bis 159</sup>
 
 Celui qui, sans le consentement de tous les participants, aura écouté à l’aide d’un appareil d’écoute ou enregistré sur un porteur de son une conversation non publique entre d’autres personnes, celui qui aura tiré profit ou donné connaissance à un tiers d’un fait qu’il savait ou devait présumer être parvenu à sa propre connaissance au moyen d’une infraction visée à l’al. 1, celui qui aura conservé ou rendu accessible à un tiers un enregistrement qu’il savait ou devait présumer avoir été réalisé au moyen d’une infraction visée à l’al. 1, sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 #### Enregistrement non autorisé de conversations
 
-##### Art. 179<sup>ter 159</sup>
+##### Art. 179<sup>ter 160</sup>
 
 Celui qui, sans le consentement des autres interlocuteurs, aura enregistré sur un porteur de son une conversation non publique à laquelle il prenait part, celui qui aura conservé un enregistrement qu’il savait ou devait présumer avoir été réalisé au moyen d’une infraction visée à l’al. 1, ou en aura tiré profit, ou l’aura rendu accessible à un tiers, sera, sur plainte, puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^art_179-1]
 
@@ -2455,13 +2456,13 @@ Celui qui, sans le consentement des autres interlocuteurs, aura enregistré sur 
 
 #### Violation du domaine secret ou du domaine
 
-##### Art. 179<sup>quater 161</sup>
+##### Art. 179<sup>quater 162</sup>
 
 Celui qui, sans le consentement de la personne intéressée, aura observé avec un appareil de prise de vues ou fixé sur un porteur d’images un fait qui relève du domaine secret de cette personne ou un fait ne pouvant être perçu sans autre par chacun et qui relève du domaine privé de celle-ci, celui qui aura tiré profit ou donné connaissance à un tiers d’un fait qu’il savait ou devait présumer être parvenu à sa propre connaissance au moyen d’une infraction visée à l’al. 1, celui qui aura conservé une prise de vues ou l’aura rendue accessible à un tiers, alors qu’il savait ou devait présumer qu’elle avait été obtenue au moyen d’une infraction visée à l’al. 1, sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 #### Enregistrements non punissables
 
-##### Art. 179<sup>quinquies 162</sup>
+##### Art. 179<sup>quinquies 163</sup>
 
 <sup>1</sup> N’est pas punissable en vertu des art. 179<sup>bis</sup>, al. 1, et 179<sup>ter</sup>, al. 1, celui qui, en tant qu’interlocuteur ou en tant qu’abonné[^art_179-2] de la ligne utilisée, aura enregistré des conversations téléphoniques:
 
@@ -2474,7 +2475,7 @@ Celui qui, sans le consentement de la personne intéressée, aura observé avec 
 
 #### Mise en circulation et réclame en faveur d’appareils d’écoute, de prise de son et de prise de vues
 
-##### Art. 179<sup>sexies 164</sup>
+##### Art. 179<sup>sexies 165</sup>
 
 <sup>1.</sup> Celui qui aura fabriqué, importé, exporté, acquis, stocké, possédé, transporté, remis à un tiers, vendu, loué, prêté ou mis en circulation de toute autre manière des appareils techniques servant en particulier à l’écoute illicite ou à la prise illicite de son ou de vues, fourni des indications en vue de leur fabrication ou fait de la réclame en leur faveur, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -2482,13 +2483,13 @@ Celui qui, sans le consentement de la personne intéressée, aura observé avec 
 
 #### Utilisation abusive d’une installation de télécommunication
 
-##### Art. 179<sup>septies 165</sup>
+##### Art. 179<sup>septies 166</sup>
 
 Celui qui, par méchanceté ou par espièglerie, aura utilisé abusivement une installation de télécommunication pour inquiéter un tiers ou pour l’importuner sera, sur plainte, puni d’une amende.
 
 #### Mesures officielles de surveillance. Exemption de peine
 
-##### Art. 179<sup>octies 166</sup>
+##### Art. 179<sup>octies 167</sup>
 
 <sup>1</sup> Celui qui, dans l’exercice d’une attribution que lui confère expressément la loi, ordonne ou met en œuvre la surveillance de la correspondance par poste et télécommunication d’une personne ou utilise des appareils techniques de surveillance (art. 179<sup>bis</sup> ss) n’est pas punissable, pour autant que l’autorisation du juge compétent ait été immédiatement demandée.
 
@@ -2498,7 +2499,7 @@ Celui qui, par méchanceté ou par espièglerie, aura utilisé abusivement une i
 
 #### Soustraction de données personnelles
 
-##### Art. 179<sup>novies 168</sup>
+##### Art. 179<sup>novies 169</sup>
 
 Celui qui aura soustrait d’un fichier des données personnelles sensibles ou des profils de la personnalité qui ne sont pas librement accessibles sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -2584,7 +2585,7 @@ La séquestration et l’enlèvement seront punis d’une peine privative de lib
 
 ### Disparition forcée
 
-#### Art. 185<sup>bis 178</sup>
+#### Art. 185<sup>bis 179</sup>
 
 <sup>1</sup> Est puni d’une peine privative de liberté d’un an au moins quiconque, dans l’intention de soustraire une personne à la protection de la loi pendant une période prolongée:
 
@@ -2599,9 +2600,9 @@ La séquestration et l’enlèvement seront punis d’une peine privative de lib
 
 Celui qui, d’une manière illicite et contre la volonté de l’ayant droit, aura pénétré dans une maison, dans une habitation, dans un local fermé faisant partie d’une maison, dans un espace, cour ou jardin clos et attenant à une maison, ou dans un chantier, ou y sera demeuré au mépris de l’injonction de sortir à lui adressée par un ayant droit sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-## Titre 5[^titre_5179_infractions_contre_l_intégrit-1] Infractions contre l’intégrité sexuelle
+## Titre 5[^titre_5180_infractions_contre_l_intégrit-1] Infractions contre l’intégrité sexuelle
 
-[^titre_5179_infractions_contre_l_intégrit-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1991, en vigueur depuis le 1er oct. 1992 (RO 1992 1670; FF 1985 II 1021). 
+[^titre_5180_infractions_contre_l_intégrit-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1991, en vigueur depuis le 1er oct. 1992 (RO 1992 1670; FF 1985 II 1021). 
 
 ### 1. Mise en danger du développement de mineurs Actes d’ordre sexuel avec
 
@@ -2882,7 +2883,7 @@ Celui qui aura soustrait ou refusé de remettre un mineur au détenteur du droit
 
 ### Danger imputable à l’énergie nucléaire, à la radioactivité et aux rayonnements ionisants
 
-#### Art. 226<sup>bis 205</sup>
+#### Art. 226<sup>bis 206</sup>
 
 <sup>1</sup> Quiconque, intentionnellement, aura mis en danger la vie ou la santé de personnes ou des biens d’une valeur considérable appartenant à des tiers en se servant de l’énergie nucléaire, de matières radioactives ou de rayonnements ionisants sera puni d’une peine privative de liberté ou d’une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
 
@@ -2890,7 +2891,7 @@ Celui qui aura soustrait ou refusé de remettre un mineur au détenteur du droit
 
 ### Actes préparatoires punissables
 
-#### Art. 226<sup>ter 206</sup>
+#### Art. 226<sup>ter 207</sup>
 
 <sup>1</sup> Quiconque aura préparé systématiquement, sur le plan technique ou organisationnel, des actes mettant en danger la vie ou la santé de personnes ou des biens appartenant à des tiers d’une valeur considérable en ayant recours à l’énergie nucléaire, aux matières radioactives ou aux rayonnements ionisants sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
 
@@ -2934,7 +2935,7 @@ Celui qui aura soustrait ou refusé de remettre un mineur au détenteur du droit
 
 ### Mise en danger par des organismes génétiquement modifiés ou pathogènes
 
-#### Art. 230<sup>bis 207</sup>
+#### Art. 230<sup>bis 208</sup>
 
 <sup>1</sup> Celui qui, intentionnellement, aura disséminé dans l’environnement des organismes génétiquement modifiés ou pathogènes, aura perturbé l’exploitation d’une installation destinée à la recherche sur ces organismes, à leur conservation ou à leur production, ou aura gêné leur transport, sera puni d’une peine privative de liberté de un à dix ans, s’il savait ou devait savoir que par ses actes:
 
@@ -3206,7 +3207,7 @@ Celui qui aura jeté l’alarme dans la population par la menace ou l’annonce 
 
 ### Actes préparatoires délictueux
 
-#### Art 260<sup>bis 223</sup>
+#### Art 260<sup>bis 224</sup>
 
 <sup>1</sup> Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire quiconque prend, conformément à un plan, des dispositions concrètes d’ordre technique ou organisationnel, dont la nature et l’ampleur indiquent qu’il s’apprête à passer à l’exécution de l’un des actes suivants:
 
@@ -3238,7 +3239,7 @@ f<sup>bis</sup>.[^art_260-2] disparition forcée (art. 185<sup>bis</sup>);
 
 ### Organisation criminelle
 
-#### Art. 260<sup>ter 228</sup>
+#### Art. 260<sup>ter 229</sup>
 
 <sup>1.</sup> Celui qui aura participé à une organisation qui tient sa structure et son effectif secrets et qui poursuit le but de commettre des actes de violence criminels ou de se procurer des revenus par des moyens criminels, celui qui aura soutenu une telle organisation dans son activité criminelle, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
@@ -3251,7 +3252,7 @@ f<sup>bis</sup>.[^art_260-2] disparition forcée (art. 185<sup>bis</sup>);
 
 ### Mise en danger de la sécurité publique au moyen d’armes
 
-#### Art. 260<sup>quater 231</sup>
+#### Art. 260<sup>quater 232</sup>
 
 Celui qui aura vendu, loué, donné ou laissé à la disposition d’un tiers une arme à feu, une arme prohibée par la loi, un élément essentiel d’arme, des accessoires d’armes, des munitions ou des éléments de munitions, ou en aura fait le courtage, alors qu’il savait ou devait présumer qu’ils serviraient à la commission d’un délit ou d’un crime, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire,[^art_260-7] pour autant qu’il ne remplisse pas les éléments constitutifs d’une infraction plus grave.
 
@@ -3259,7 +3260,7 @@ Celui qui aura vendu, loué, donné ou laissé à la disposition d’un tiers un
 
 ### Financement du terrorisme
 
-#### Art. 260<sup>quinquies 233</sup>
+#### Art. 260<sup>quinquies 234</sup>
 
 <sup>1</sup> Celui qui, dans le dessein de financer un acte de violence criminelle visant à intimider une population ou à contraindre un Etat ou une organisation internationale à accomplir ou à s’abstenir d’accomplir un acte quelconque, réunit ou met à disposition des fonds, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
@@ -3277,7 +3278,7 @@ Celui qui, publiquement et de façon vile, aura offensé ou bafoué les convicti
 
 ### Discrimination raciale
 
-#### Art. 261<sup>bis 234</sup>
+#### Art. 261<sup>bis 235</sup>
 
 Celui qui, publiquement, aura incité à la haine ou à la discrimination envers une personne ou un groupe de personnes en raison de leur appartenance raciale, ethnique ou religieuse; celui qui, publiquement, aura propagé une idéologie visant à rabaisser ou à dénigrer de façon systématique les membres d’une race, d’une ethnie ou d’une religion; celui qui, dans le même dessein, aura organisé ou encouragé des actions de propagande ou y aura pris part; celui qui aura publiquement, par la parole, l’écriture, l’image, le geste, par des voies de fait ou de toute autre manière, abaissé ou discriminé d’une façon qui porte atteinte à la dignité humaine une personne ou un groupe de personnes en raison de leur race, de leur appartenance ethnique ou de leur religion ou qui, pour la même raison, niera, minimisera grossièrement ou cherchera à justifier un génocide ou d’autres crimes contre l’humanité; celui qui aura refusé à une personne ou à un groupe de personnes, en raison de leur appartenance raciale, ethnique ou religieuse, une prestation destinée à l’usage public, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -3299,7 +3300,7 @@ Celui qui, publiquement, aura incité à la haine ou à la discrimination envers
 
 [^art_263-1]: Nouvelle teneur selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le
 
-## Titre 12<sup>bis 236</sup>Génocide et crimes contre l’humanité
+## Titre 12<sup>bis 237</sup>Génocide et crimes contre l’humanité
 
 ### Génocide
 
@@ -3355,9 +3356,9 @@ Est puni d’une peine privative de liberté à vie ou d’une peine privative d
 
 <sup>3</sup> Dans les cas de moindre gravité relevant de l’al. 1, let. c à j, le juge peut prononcer une peine privative de liberté d’un an au moins.
 
-## Titre 12<sup>ter</sup> [^titre_12ter_237_crimes_de_guerre-1] Crimes de guerre
+## Titre 12<sup>ter</sup> [^titre_12ter_238_crimes_de_guerre-1] Crimes de guerre
 
-[^titre_12ter_237_crimes_de_guerre-1]: Introduit par le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461). 
+[^titre_12ter_238_crimes_de_guerre-1]: Introduit par le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461). 
 
 ### 1. Champ d’application
 
@@ -3479,7 +3480,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 Quiconque, dans le contexte d’un conflit armé, enfreint, d’une manière qui n’est pas réprimée par les art. 264c à 264i, une norme du droit international humanitaire dont la violation est punissable en vertu du droit international coutumier ou d’une convention internationale reconnue comme contraignante par la Suisse est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-Titre 12<sup>quater 240</sup>
+Titre 12<sup>quater 241</sup>
 
 ## Dispositions communes aux titres 12<sup>bis</sup> et 12<sup>ter</sup>
 
@@ -3521,7 +3522,7 @@ La poursuite des actes visés aux titres 12<sup>bis</sup> et 12<sup>ter</sup> et
 - c. art. 17 de la loi du 13 décembre 2002 sur le Parlement[^art_264n-3];
 - d. art. 61a de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^art_264n-4];
 - e. art. 11 de la loi du 17 juin 2005 sur le Tribunal fédéral[^art_264n-5];
-- f. art. 12 de la loi 17 juin 2005 sur le Tribunal administratif fédéral<sup>246;</sup>
+- f. art. 12 de la loi 17 juin 2005 sur le Tribunal administratif fédéral<sup>247;</sup>
 - g. art. 16 de la loi du 20 mars 2009 sur le Tribunal fédéral des brevets[^art_264n-6];
 - h. art. 50 de la loi du 19 mars 2010 sur l’organisation des autorités de poursuite pénale[^art_264n-7].
 
@@ -3556,7 +3557,7 @@ Celui qui aura commis un acte tendant à modifier par la violence la Constitutio
 
 #### Entreprises et menées de l’étranger contre la sécurité de la Suisse
 
-##### Art. 266<sup>bis 252</sup>
+##### Art. 266<sup>bis 253</sup>
 
 <sup>1</sup> Celui qui, à l’effet de provoquer ou de soutenir des entreprises ou menées de l’étranger contre la sécurité de la Suisse, sera entré en rapport avec un Etat étranger, ou avec des partis étrangers, ou avec d’autres organisations à l’étranger, ou avec leurs agents, ou aura lancé ou propagé des informations inexactes ou tendancieuses, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
@@ -3648,13 +3649,13 @@ Celui qui aura commis un acte tendant à troubler ou à modifier d’une manièr
 
 #### Propagande subversive
 
-##### Art. 275<sup>bis 264</sup>
+##### Art. 275<sup>bis 265</sup>
 
 Celui qui aura fait une propagande étrangère tendant à renverser par la violence l’ordre constitutionnel de la Confédération ou d’un canton sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 #### Groupements illicites
 
-##### Art. 275<sup>ter 265</sup>
+##### Art. 275<sup>ter 266</sup>
 
 Celui qui aura fondé un groupement qui vise ou dont l’activité consiste à accomplir des actes réprimés par les art. 265, 266, 266<sup>bis</sup>, 271 à 274, 275 et 275<sup>bis</sup>, celui qui aura adhéré à un tel groupement ou se sera associé à ses menées, celui qui aura provoqué à la fondation d’un tel groupement ou se sera conformé à ses instructions, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -3712,7 +3713,7 @@ Celui qui aura offert, promis, accordé ou fait tenir un don ou un autre avantag
 
 ### Captation de suffrages
 
-#### Art. 282<sup>bis 267</sup>
+#### Art. 282<sup>bis 268</sup>
 
 Celui qui recueille, remplit ou modifie systématiquement des bulletins de vote ou qui distribue des bulletins ainsi remplis ou modifiés sera puni d’une amende.
 
@@ -3919,7 +3920,7 @@ Celui qui, du territoire neutre de la Suisse, aura entrepris ou favorisé des ac
 
 [^blanchiment_d_argent-1]: Nouvelle teneur selon l’art. 43 de la LF du 10 oct. 1997 sur le blanchiment d’argent, en vigueur depuis le 1er avr. 1998 (RO 1998 892; FF 1996 III 1057). 
 
-#### Art. 305<sup>bis 294</sup>
+#### Art. 305<sup>bis 295</sup>
 
 <sup>1.</sup> Celui qui aura commis un acte propre à entraver l’identification de l’origine, la découverte ou la confiscation de valeurs patrimoniales dont il savait ou devait présumer qu’elles provenaient d’un crime ou d’un délit fiscal qualifié, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^art_305-3]
 
@@ -3947,7 +3948,7 @@ Le cas est grave, notamment lorsque le délinquant:
 
 [^défaut_de_vigilance_en_matière_d_opérati-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 
-#### Art. 305<sup>ter 303</sup>
+#### Art. 305<sup>ter 304</sup>
 
 <sup>1</sup> Celui qui, dans l’exercice de sa profession, aura accepté, gardé en dépôt ou aidé à placer ou à transférer des valeurs patrimoniales appartenant à un tiers et qui aura omis de vérifier l’identité de l’ayant droit économique avec la vigilance que requièrent les circonstances, sera puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^art_305-10]
 
@@ -4061,7 +4062,7 @@ Les membres d’une autorité et les fonctionnaires qui, dans le dessein de se p
 
 ### Actes non punissables
 
-#### Art. 317<sup>bis 320</sup>
+#### Art. 317<sup>bis 321</sup>
 
 <sup>1</sup> Celui qui, avec l’autorisation d’un juge, fabrique, modifie ou utilise des titres pour constituer ou assurer sa couverture ou son identité d’emprunt dans le cadre d’une investigation secrète ou qui, avec l’autorisation du Service de renseignement de la Confédération (SRC) en vertu de l’art. 17 de la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^art_317-2] ou avec l’aval du chef du Département fédéral de la défense, de la protection de la population et des sports (DDPS) en vertu de l’art. 18 LRens, fabrique, modifie ou utilise des titres pour constituer ou assurer sa couverture ou son identité d’emprunt n’est pas punissable en vertu des art. 251, 252, 255 et 317.[^art_317-3]
 
@@ -4112,7 +4113,7 @@ Le fonctionnaire qui aura aidé dans son évasion ou aura laissé s’évader un
 
 ### Secret professionnel en matière de recherche sur l’être humain
 
-#### Art. 321<sup>bis 328</sup>
+#### Art. 321<sup>bis 329</sup>
 
 <sup>1</sup> Celui qui, sans droit, aura révélé un secret professionnel dont il a eu connaissance dans le cadre de son activité pour la recherche sur l’être humain au sens de la loi du 30 septembre 2011 relative à la recherche sur l’être humain[^art_321-3] sera puni en vertu de l’art. 321.
 
@@ -4122,7 +4123,7 @@ Le fonctionnaire qui aura aidé dans son évasion ou aura laissé s’évader un
 
 ### Violation du secret des postes et des télécommunications
 
-#### Art. 321<sup>ter 330</sup>
+#### Art. 321<sup>ter 331</sup>
 
 <sup>1</sup> Celui qui, en sa qualité de fonctionnaire, d’employé ou d’auxiliaire d’une organisation fournissant des services postaux ou de télécommunication, aura transmis à un tiers des renseignements sur les relations postales, le trafic des paiements ou les télécommunications de la clientèle, ouvert un envoi fermé ou cherché à prendre connaissance de son contenu ou encore fourni à un tiers l’occasion de se livrer à un tel acte sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -4150,7 +4151,7 @@ Le fonctionnaire qui aura aidé dans son évasion ou aura laissé s’évader un
 
 ### Défaut d’opposition à une publication constituant une infraction
 
-#### Art. 322<sup>bis 334</sup>
+#### Art. 322<sup>bis 335</sup>
 
 La personne responsable au sens de l’art. 28, al. 2 et 3, d’une publication constituant une infraction[^art_322-4] sera punie d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire[^art_322-5] si, intentionnellement, elle ne s’est pas opposée à la publication. Si elle a agi par négligence, la peine sera l’amende.[^art_322-6]
 
@@ -4158,9 +4159,9 @@ La personne responsable au sens de l’art. 28, al. 2 et 3, d’une publication 
 [^art_322-5]: Nouvelle du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). 
 [^art_322-6]: Nouvelle teneur de la phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). 
 
-## Titre 19[^titre_19338_corruption-1] Corruption
+## Titre 19[^titre_19339_corruption-1] Corruption
 
-[^titre_19338_corruption-1]: Introduit par le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), en vigueur depuis le 1er mai 2000 (RO 2000 1121; FF 1999 5045). 
+[^titre_19339_corruption-1]: Introduit par le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), en vigueur depuis le 1er mai 2000 (RO 2000 1121; FF 1999 5045). 
 
 ### 1. Corruption d’agents publics suisses Corruption active
 
@@ -4176,13 +4177,13 @@ Celui qui, en tant que membre d’une autorité judiciaire ou autre, en tant que
 
 #### Octroi d’un
 
-##### Art. 322<sup>quinquies 339</sup>
+##### Art. 322<sup>quinquies 340</sup>
 
 Quiconque offre, promet ou octroie un avantage indu à un membre d’une autorité judiciaire ou autre, à un fonctionnaire, à un expert, un traducteur ou un interprète commis par une autorité, à un arbitre ou à un militaire, en faveur de cette personne ou d’un tiers, pour qu’il accomplisse les devoirs de sa charge est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 #### Acceptation d’un avantage
 
-##### Art. 322<sup>sexies 340</sup>
+##### Art. 322<sup>sexies 341</sup>
 
 Quiconque, en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, ou en tant qu’arbitre, sollicite, se fait promettre ou accepte un avantage indu, en sa faveur ou en faveur d’un tiers, pour accomplir les devoirs de sa charge est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -4198,7 +4199,7 @@ Celui qui aura offert, promis ou octroyé un avantage indu à une personne agiss
 
 ### 3. Corruption privée Corruption privée active
 
-#### Art. 322<sup>octies 343</sup>
+#### Art. 322<sup>octies 344</sup>
 
 <sup>1</sup> Quiconque offre, promet ou octroie un avantage indu à un employé, un associé, un mandataire ou un autre auxiliaire d’autrui dans le secteur privé, en faveur de cette personne ou d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui est contraire à ses devoirs ou dépend de son pouvoir d’appréciation est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -4206,7 +4207,7 @@ Celui qui aura offert, promis ou octroyé un avantage indu à une personne agiss
 
 #### Corruption privée passive
 
-##### Art. 322<sup>novies 344</sup>
+##### Art. 322<sup>novies 345</sup>
 
 <sup>1</sup> Quiconque, en tant qu’employé, en tant qu’associé, en tant que mandataire ou en tant qu’autre auxiliaire d’autrui dans le secteur privé, sollicite, se fait promettre ou accepte, en sa faveur ou en faveur d’un tiers, un avantage indu pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui est contraire à ses devoirs ou dépend de son pouvoir d’appréciation est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -4214,7 +4215,7 @@ Celui qui aura offert, promis ou octroyé un avantage indu à une personne agiss
 
 ### 4. Dispositions communes
 
-#### Art. 322<sup>decies 345</sup>
+#### Art. 322<sup>decies 346</sup>
 
 <sup>1</sup> Ne constituent pas des avantages indus:
 
@@ -4223,9 +4224,9 @@ Celui qui aura offert, promis ou octroyé un avantage indu à une personne agiss
 
 <sup>2</sup> Les particuliers qui accomplissent des tâches publiques sont assimilés aux agents publics.
 
-## Titre 20[^titre_20346-1]
+## Titre 20[^titre_20347-1]
 
-[^titre_20346-1]: Anciennement titre 19.
+[^titre_20347-1]: Anciennement titre 19.
 
 ## Contraventions à des dispositions du droit fédéral
 
@@ -4279,7 +4280,7 @@ Celui qui, intentionnellement ou par négligence, aura contrevenu à l’obligat
 
 ### Inobservation des prescriptions légales sur la protection des locataires d’habitations et de locaux commerciaux
 
-#### Art. 325<sup>bis 355</sup>
+#### Art. 325<sup>bis 356</sup>
 
 Celui qui, en menaçant le locataire de désavantages tels que la résiliation du bail, l’aura empêché ou aura tenté de l’empêcher de contester le montant du loyer ou d’autres prétentions du bailleur, celui qui aura dénoncé le bail parce que le locataire sauvegarde ou se propose de sauvegarder les droits que lui confère le code des obligations[^art_325-1], celui qui, de manière illicite, aura appliqué ou tenté d’appliquer un loyer ou aura fait valoir ou tenté de faire valoir d’autres prétentions à la suite de l’échec de la tentative de conciliation ou à la suite d’une décision judiciaire, sera, sur plainte du locataire, puni d’une amende.
 
@@ -4291,7 +4292,7 @@ Celui qui, en menaçant le locataire de désavantages tels que la résiliation d
 
 ### 2. En cas de l’art. 325bis
 
-#### Art. 326<sup>bis 358</sup>
+#### Art. 326<sup>bis 359</sup>
 
 <sup>1</sup> Si l’une des infractions prévues à l’art. 325<sup>bis</sup> est commise dans la gestion d’une personne morale, d’une société en nom collectif, d’une société en commandite ou d’une entreprise individuelle, ou de quelque autre manière dans l’exercice d’une activité pour un tiers, les dispositions pénales sont applicables aux personnes physiques qui ont commis l’infraction.
 
@@ -4301,7 +4302,7 @@ Celui qui, en menaçant le locataire de désavantages tels que la résiliation d
 
 #### Contravention aux dispositions concernant les raisons de commerce et les noms
 
-##### Art. 326<sup>ter 359</sup>
+##### Art. 326<sup>ter 360</sup>
 
 Celui qui, pour désigner une succursale ou un sujet inscrits au registre du commerce, utilise une dénomination non conforme à cette inscription et de nature à induire en erreur, celui qui, pour désigner une succursale ou un sujet non inscrits au registre du commerce, utilise une dénomination trompeuse, celui qui créé l’illusion qu’un sujet étranger non inscrit au registre du commerce a son siège ou une succursale en Suisse, est puni d’une amende[^art_326-2].
 
@@ -4309,7 +4310,7 @@ Celui qui, pour désigner une succursale ou un sujet inscrits au registre du com
 
 #### Faux renseignements émanant d’une institution de prévoyance en faveur du
 
-##### Art. 326<sup>quater 361</sup>
+##### Art. 326<sup>quater 362</sup>
 
 Celui qui, en sa qualité d’organe d’une institution de prévoyance en faveur du personnel, est tenu légalement de renseigner les bénéficiaires et les autorités de surveillance et ne le fait pas ou donne des renseignements contraires à la vérité sera puni d’une amende.
 
@@ -4360,9 +4361,9 @@ Celui qui n’aura pas donné l’avis prescrit aux art. 720, al. 2, 720a, et 72
 [^art_332-1]: Nouvelle teneur selon le ch. III de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
 [^art_332-2]: RS 210
 
-## Livre 3[^livre_3368-1]
+## Livre 3[^livre_3369-1]
 
-[^livre_3368-1]: Nouvelle teneur selon le ch. III de la LF du 13 déc. 2002, en vigueur depuis le
+[^livre_3369-1]: Nouvelle teneur selon le ch. III de la LF du 13 déc. 2002, en vigueur depuis le
 
 ## Entrée en vigueur et application du code pénal Titre 1 Relation entre le code pénal et les lois fédérales et cantonales 
 
@@ -4423,9 +4424,9 @@ Lorsqu’une prescription du droit fédéral renvoie à une disposition modifié
 
 [^art_339-1]: Abrogé par le ch. II 8 de l’annexe 1 au CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
 
-## Titre 4 Entraide en matière de police[^titre_4_entraide_en_matière_de_police372-1]
+## Titre 4 Entraide en matière de police[^titre_4_entraide_en_matière_de_police373-1]
 
-[^titre_4_entraide_en_matière_de_police372-1]: Nouvelle teneur selon le ch. II 8 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le
+[^titre_4_entraide_en_matière_de_police373-1]: Nouvelle teneur selon le ch. II 8 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le
 
 ### 1. …
 
@@ -5056,9 +5057,9 @@ Une fois passée en force, toute décision rendue en vertu des législations pé
 
 <sup>3</sup> Les cantons édictent des dispositions afin de préciser les modalités de la participation du condamné aux frais.
 
-## Titre 7a[^titre_7a484-1]
+## Titre 7a[^titre_7a485-1]
 
-[^titre_7a484-1]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869). 
+[^titre_7a485-1]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869). 
 
 ## Responsabilité en cas de levée de l’internement à vie
 
@@ -5088,7 +5089,7 @@ Pour les jugements rendus en vertu du présent code ou d’une autre loi fédér
 
 ##### Art. 382
 
-<sup>1</sup> Le recours en grâce peut être formé par le condamné, par son représentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.<sup>487</sup>
+<sup>1</sup> Le recours en grâce peut être formé par le condamné, par son représentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.<sup>488</sup>
 
 <sup>2</sup> En matière de crimes ou délits politiques et d’infractions connexes avec un crime ou un délit politiques, le Conseil fédéral ou le gouvernement cantonal peut, en outre, ouvrir d’office une procédure en grâce.
 
@@ -5526,7 +5527,7 @@ Art. 102a
 
 ## Partie 3 Définitions
 
-## Abrogé Art. 110
+## Art. 110
 
 ## Livre 2 Dispositions spéciales Titre 1 Infraction contre la vie et l’intégrité corporelle 
 
