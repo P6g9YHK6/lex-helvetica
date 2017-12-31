@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20170901/it"
-version_date: "2017-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20180101/it"
+version_date: "2018-01-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° settembre 2017) (Stato 1° settembre 2017)
+del 10 dicembre 1907 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -3081,47 +3081,73 @@ Se un bene è in comproprietà, il coniuge che provi d’avere un interesse prep
 
 ###### Art. 264[^art_264-1]
 
-Il minorenne può essere adottato quando i futuri genitori adottivi gli abbiano prodigato cure e provveduto alla sua educazione, durante almeno un anno, e l’insieme delle circostanze consenta di prevedere che il vincolo di filiazione servirà al suo bene, senza pregiudicare, in modo non equo, altri figli dei genitori adottivi.
+<sup>1</sup> Il minorenne può essere adottato quando gli aspiranti all’adozione abbiano provveduto alla sua cura ed educazione durante almeno un anno e l’insieme delle circostanze consenta di prevedere che il vincolo di filiazione servirà al suo bene, senza pregiudicare, in modo non equo, altri figli degli aspiranti all’adozione.
 
-[^art_264-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RU 2002 3988; FF 1999 4799).
+<sup>2</sup> Un’adozione è possibile soltanto se, considerata la loro età e situazione personale, gli aspiranti all’adozione sono in grado di provvedere ai bisogni del minorenne presumibilmente sino al raggiungimento della maggiore età.
+
+[^art_264-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 
 ###### II. Adozione congiunta
 
 ###### Art. 264*a*[^art_264a-1]
 
-<sup>1</sup> Coniugi possono adottare soltanto congiuntamente; l’adozione in comune non è permessa ad altri.
+<sup>1</sup> I coniugi possono adottare congiuntamente un minorenne se vivono in comunione domestica da almeno tre anni e se entrambi hanno almeno 28 anni.
 
-<sup>2</sup> I coniugi devono essere sposati da cinque anni o aver compito il trentacinquesimo anno d’età.
+<sup>2</sup> È possibile derogare all’età minima se è necessario per tutelare il bene del minorenne. I coniugi devono motivare la richiesta di una deroga.
 
-<sup>3</sup> Un coniuge può adottare il figlio dell’altro se i coniugi sono sposati da cinque anni.[^art_264a-2]
-
-[^art_264a-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 11 85).
-[^art_264a-2]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^art_264a-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 11 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 
 ###### III. Adozione singola
 
 ###### Art. 264*b*[^art_264b-1]
 
-<sup>1</sup> Una persona non coniugata può adottare da sola se ha compito il trentacinquesimo anno di età.
+<sup>1</sup> Una persona non coniugata e non vincolata da un’unione domestica registrata può adottare da sola un minorenne se ha almeno 28 anni.
 
-<sup>2</sup> Una persona coniugata che ha compito il trentacinquesimo anno d’età può adottare da sola se l’adozione congiunta si rileva impossibile poiché l’altro coniuge è durevolmente incapace di discernimento o è, da oltre due anni, assente con ignota dimora, oppure se vi è separazione giudiziale pronunciata da oltre tre anni.
+<sup>2</sup> Una persona coniugata di almeno 28 anni può adottare da sola un minorenne se il coniuge è durevolmente incapace di discernimento o è, da oltre due anni, assente con ignota dimora, oppure se vi è separazione giudiziale pronunciata da oltre tre anni.
 
-[^art_264b-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+<sup>3</sup> Una persona di almeno 28 anni vincolata da un’unione domestica registrata può adottare da sola un minorenne se il partner registrato è durevolmente incapace di discernimento o è, da oltre due anni, assente con ignota dimora.
 
-###### IV. Età e consenso dell’adottando
+<sup>4</sup> È possibile derogare all’età minima se è necessario per tutelare il bene del minorenne. L’aspirante all’adozione deve motivare la richiesta di una deroga.
+
+[^art_264b-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+
+###### IV. Adozione del figliastro
+
+###### Art. 264*c*[^art_264c-1]
+
+<sup>1</sup> Una persona può adottare il figlio del:
+
+- 1. coniuge;
+- 2. partner registrato;
+- 3. convivente di fatto.
+
+<sup>2</sup> La coppia deve vivere in comunione domestica da almeno tre anni.
+
+<sup>3</sup> I conviventi di fatto non possono essere né coniugati né vincolati da un’unione domestica registrata.
+
+[^art_264c-1]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+
+###### V. Differenza d’età
+
+###### Art. 264*d*[^art_264d-1]
+
+<sup>1</sup> La differenza d’età tra l’adottando e gli aspiranti all’adozione non può essere né inferiore a 16 anni né superiore a 45 anni.
+
+<sup>2</sup> Sono possibili deroghe se è necessario per tutelare il bene dell’adottando. Gli aspiranti all’adozione devono motivare la richiesta di una deroga.
+
+[^art_264d-1]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+
+###### VI. Consenso dell’adottando e dell’autorità di protezione dei minori
 
 ###### Art. 265[^art_265-1]
 
-<sup>1</sup> L’adottando deve avere almeno sedici anni meno dei genitori adottivi.
+<sup>1</sup> Se l’adottando è capace di discernimento, il suo consenso è necessario perché possa essere adottato.
 
-<sup>2</sup> Se è capace di discernimento, il suo consenso è necessario perché possa essere adottato.
+<sup>2</sup> Se è sotto tutela o curatela, è necessario il consenso dell’autorità di protezione dei minori, quand’anche l’adottando sia capace di discernimento.
 
-<sup>3</sup> Se è sotto tutela, è necessario il consenso dell’autorità di protezione dei minori[^art_265-2], quand’anche sia capace di discernimento.
+[^art_265-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 
-[^art_265-1]: Nuovo testo giusta il n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
-[^art_265-2]: Nuova espr. giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391). Di detta mod. é tenuto conto in tutto il presente testo.
-
-###### V. Consenso dei genitori del sangue
+###### VII. Consenso dei genitori
 
 ###### 1. Forma
 
@@ -3129,11 +3155,13 @@ Il minorenne può essere adottato quando i futuri genitori adottivi gli abbiano 
 
 <sup>1</sup> Per l’adozione è richiesto il consenso del padre e della madre dell’adottando.
 
-<sup>2</sup> Il consenso dev’essere dato, oralmente o per scritto, all’autorità di protezione dei minori del domicilio o della dimora dei genitori o dell’adottando e registrato a verbale.
+<sup>2</sup> Il consenso dev’essere dato, oralmente o per scritto, all’autorità di protezione dei minori[^art_265a-2] del domicilio o della dimora dei genitori o dell’adottando e registrato a verbale.
 
-<sup>3</sup> È valido anche ove non indicasse i futuri genitori adottivi o questi non fossero ancora designati.
+<sup>3</sup> È valido anche ove non indicasse gli aspiranti all’adozione o questi non fossero ancora designati.[^art_265a-3]
 
 [^art_265a-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^art_265a-2]: Nuova espr. giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391). Di detta mod. é tenuto conto in tutto il presente testo.
+[^art_265a-3]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 
 ###### 2. Termini
 
@@ -3153,42 +3181,37 @@ Il minorenne può essere adottato quando i futuri genitori adottivi gli abbiano 
 
 ###### Art. 265*c*[^art_265c-1]
 
-Si può prescindere dal consenso di un genitore:
+Si può prescindere dal consenso di un genitore se questi è sconosciuto, assente da lungo tempo con ignota dimora oppure durevolmente incapace di discernimento.
 
-- 1. s’egli è sconosciuto, assente da lungo tempo con ignota dimora oppure durevolmente incapace di discernimento;
-- 2. s’egli non si è curato seriamente del figlio.
-
-[^art_265c-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^art_265c-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 
 ###### b. Decisione
 
 ###### Art. 265*d*[^art_265d-1]
 
-<sup>1</sup> Se il genitore del figlio collocato in vista di un’adozione non dà il consenso, l’autorità di protezione dei minori del domicilio del figlio decide, a richiesta di un ufficio per il collocamento o dei genitori adottivi e, di regola, prima del collocamento, se si possa prescindere da tale consenso.
+<sup>1</sup> Se il minorenne è affidato in vista dell’adozione agli aspiranti all’adozione e fa difetto il consenso di uno dei genitori, l’autorità di protezione dei minori del domicilio del minorenne decide, a richiesta del tutore o del curatore, di un ufficio per il collocamento oppure degli aspiranti all’adozione e, di regola, prima dell’affidamento, se si possa prescindere da tale consenso.[^art_265d-2]
 
 <sup>2</sup> Negli altri casi, la decisione è presa al momento dell’adozione.
 
-<sup>3</sup> Il genitore, dal cui consenso si prescinde perché non si è curato seriamente del figlio, deve ricevere comunicazione scritta della decisione.
+<sup>3</sup> …[^art_265d-3]
 
 [^art_265d-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^art_265d-2]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^art_265d-3]: Abrogato dal n. I della LF del 17 giu. 2016 (Adozione), con effetto dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 
 ###### B. Adozione di maggiorenni
 
 ###### Art. 266[^art_266-1]
 
-<sup>1</sup> Ove manchino discendenti, una persona maggiorenne può essere adottata:[^art_266-2]
+<sup>1</sup> Una persona maggiorenne può essere adottata se:
 
-- 1. se è durevolmente bisognosa di aiuto, per infermità mentale o fisica, ed i genitori adottivi le hanno prodigato cure durante almeno cinque anni;
-- 2. se durante la sua minore età, i genitori adottivi, per almeno cinque anni, le hanno prodigato cure e provveduto alla sua educazione;
-- 3. se esistono altri motivi gravi ed essa ha vissuto, per almeno cinque anni, in comunione domestica con i genitori adottivi.
+- 1. è durevolmente bisognosa di aiuto per infermità fisica, mentale o psichica e gli aspiranti all’adozione hanno provveduto alla sua cura per almeno un anno;
+- 2. durante la sua minore età, gli aspiranti all’adozione hanno provveduto, per almeno un anno, alla sua cura ed educazione; o
+- 3. esistono altri motivi gravi ed essa ha vissuto, per almeno un anno, in comunione domestica con gli aspiranti all’adozione.
 
-<sup>2</sup> Un coniuge non può essere adottato senza il consenso dell’altro.
+<sup>2</sup> Per altro si applicano per analogia le disposizioni sull’adozione dei minorenni; è eccettuata la disposizione sul consenso dei genitori.
 
-<sup>3</sup> Per altro si applicano per analogia le disposizioni sull’adozione dei minorenni.[^art_266-3]
-
-[^art_266-1]: Nuovo testo giusta il n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
-[^art_266-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^art_266-3]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_266-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 
 ###### C. Effetti
 
@@ -3196,23 +3219,39 @@ Si può prescindere dal consenso di un genitore:
 
 ###### Art. 267[^art_267-1]
 
-<sup>1</sup> L’adottato acquista lo stato giuridico di figlio dei genitori adottivi.
+<sup>1</sup> L’adottato acquista lo stato giuridico di figlio dell’adottante.
 
-<sup>2</sup> I vincoli di filiazione anteriori sono sciolti, eccetto nei riguardi del coniuge dell’adottante.
+<sup>2</sup> I vincoli di filiazione anteriori sono sciolti.
 
-<sup>3</sup> Con l’adozione può essere dato al figlio un nuovo prenome.
+<sup>3</sup> Il vincolo di filiazione non è sciolto nei riguardi del:
 
-[^art_267-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
+- 1. coniuge dell’adottante;
+- 2. partner registrato dell’adottante;
+- 3. convivente di fatto dell’adottante.
 
-###### II. Cittadinanza
+[^art_267-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+
+###### II. Nome
 
 ###### Art. 267*a*[^art_267a-1]
 
-<sup>1</sup> Il figlio minorenne acquista la cittadinanza cantonale e l’attinenza comunale del genitore adottivo di cui porta il cognome, in luogo e vece di quelle anteriori.
+<sup>1</sup> In caso di adozione congiunta o di adozione singola può essere dato all’adottato minorenne, per motivi degni di rispetto, un nuovo prenome. Prima del cambiamento del prenome, il minorenne è sentito personalmente e appropriatamente dall’autorità competente o da un terzo incaricato, eccetto che la sua età o altri motivi gravi vi si oppongano. Se il minorenne ha almeno 12 anni è necessario il suo consenso.
 
-<sup>2</sup> Il figlio minorenne di un coniuge, se adottato dall’altro coniuge, ha la cittadinanza cantonale e l’attinenza comunale del genitore di cui porta il cognome.
+<sup>2</sup> Il cognome dell’adottato minorenne è retto dalle disposizioni sugli effetti della filiazione. Tali disposizioni si applicano per analogia se il minorenne è adottato dal partner registrato della madre o del padre.
 
-[^art_267a-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+<sup>3</sup> L’autorità competente può, per motivi degni di rispetto, autorizzare un adottando maggiorenne a conservare il cognome precedente.
+
+<sup>4</sup> Il cambiamento del cognome di un adottando maggiorenne non ha ripercussioni sul cognome di terzi che derivi dal cognome precedente dell’adottando, a meno che essi acconsentano espressamente a un cambiamento del cognome.
+
+[^art_267a-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+
+###### III. Cittadinanza
+
+###### Art. 267*b*[^art_267b-1]
+
+La cittadinanza dell’adottato minorenne è retta dalle disposizioni sugli effetti della filiazione.
+
+[^art_267b-1]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 
 ###### D. Procedura
 
@@ -3222,11 +3261,19 @@ Si può prescindere dal consenso di un genitore:
 
 <sup>1</sup> L’adozione è pronunciata dall’autorità cantonale competente del domicilio dei genitori adottivi.
 
-<sup>2</sup> Presentata la domanda, il sopravvenire della morte o dell’incapacità di discernimento dell’adottante non è di ostacolo all’adozione, purché non comprometta le altre condizioni.
+<sup>2</sup> Le condizioni di adozione devono essere adempiute già al momento della presentazione della domanda.[^art_268-2]
 
-<sup>3</sup> Se il figlio diventa maggiorenne dopo la presentazione della domanda, rimangono applicabili le disposizioni sull’adozione di minorenni se le pertinenti condizioni erano precedentemente adempite.
+<sup>3</sup> Presentata la domanda, il sopravvenire della morte o dell’incapacità di discernimento dell’adottante non è di ostacolo all’adozione, purché siano ancora adempiute le altre condizioni.[^art_268-3]
+
+<sup>4</sup> Se l’adottando diventa maggiorenne dopo la presentazione della domanda, rimangono applicabili le disposizioni sull’adozione di minorenni se le pertinenti condizioni erano precedentemente adempiute.[^art_268-4]
+
+<sup>5</sup> La decisione di adozione contiene tutte le indicazioni necessarie per l’iscrizione del prenome, del cognome e della cittadinanza dell’adottato nel registro dello stato civile.[^art_268-5]
 
 [^art_268-1]: Nuovo testo giusta il n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^art_268-2]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^art_268-3]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^art_268-4]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^art_268-5]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 
 ###### II. Istruttoria
 
@@ -3234,31 +3281,103 @@ Si può prescindere dal consenso di un genitore:
 
 <sup>1</sup> L’adozione può essere pronunciata solo dopo istruttoria sulle circostanze essenziali, eventualmente con la collaborazione di periti.
 
-<sup>2</sup> Occorre specialmente indagare su la personalità e la salute dei genitori adottivi e dell’adottando, la compatibilità dei soggetti, l’idoneità ad educare il figlio, la situazione economica, i motivi e le condizioni familiari dei genitori adottivi, come pure sul decorso dei rapporti d’assistenza.
+<sup>2</sup> Occorre specialmente indagare sulla personalità e la salute degli aspiranti all’adozione e dell’adottando, la compatibilità dei soggetti, l’idoneità ad educare il figlio, la situazione economica, i motivi e le condizioni familiari degli aspiranti all’adozione, come pure sul decorso dei rapporti d’assistenza.[^art_268a-2]
 
-<sup>3</sup> Va tenuto conto dell’atteggiamento dei discendenti dei genitori adottivi.
+<sup>3</sup> …[^art_268a-3]
 
 [^art_268a-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+[^art_268a-2]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^art_268a-3]: Abrogato dal n. I della LF del 17 giu. 2016 (Adozione), con effetto dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 
-###### Dbis. Segreto
+###### III. Audizione dell’adottando
+
+###### Art. 268*a*bis[^art_268abis-1]
+
+<sup>1</sup> L’adottando è personalmente e appropriatamene sentito dall’autorità cantonale cui compete la procedura d’adozione o da un terzo incaricato, eccetto che la sua età o altri motivi gravi vi si oppongano.
+
+<sup>2</sup> L’audizione è messa a verbale.
+
+<sup>3</sup> L’adottando capace di discernimento può interporre reclamo contro la negata audizione.
+
+[^art_268abis-1]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+
+###### IV. Rappresentanza dell’adottando
+
+###### Art. 268*a*ter[^art_268ater-1]
+
+<sup>1</sup> Se necessario, l’autorità cantonale cui compete la procedura d’adozione ordina che l’adottando sia rappresentato da un esperto in questioni assistenziali e giuridiche.
+
+<sup>2</sup> La rappresentanza è ordinata in ogni caso se l’adottando capace di discernimento la chiede.
+
+<sup>3</sup> L’adottando capace di discernimento può interporre reclamo contro il diniego di istituire la rappresentanza.
+
+[^art_268ater-1]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+
+###### V. Considerazione dell’atteggiamento dei congiunti
+
+###### Art. 268*a*quater[^art_268aquater-1]
+
+<sup>1</sup> Va tenuto conto dell’atteggiamento dei discendenti degli aspiranti all’adozione.
+
+<sup>2</sup> Prima dell’adozione di un maggiorenne va considerato anche l’atteggiamento:
+
+- 1. del coniuge o del partner registrato dell’adottando;
+- 2. dei genitori biologici dell’adottando; e
+- 3. dei discendenti dell’adottando, eccetto che la loro età o altri motivi gravi vi si oppongano.
+
+<sup>3</sup> La decisione di adozione è, per quanto possibile, comunicata a tali persone.
+
+[^art_268aquater-1]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+
+###### Dbis. Segreto dell’adozione
 
 ###### Art. 268*b*[^art_268b-1]
 
-I genitori adottivi, se non vi acconsentono, non possono essere resi noti ai genitori del sangue.
+<sup>1</sup> L’adottato e i genitori adottivi hanno diritto al rispetto del segreto dell’adozione.
 
-[^art_268b-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
+<sup>2</sup> Le informazioni atte a identificare il minorenne adottato o i suoi genitori adottivi possono essere rese note ai genitori biologici soltanto se l’adottato è capace di discernimento e se i genitori adottivi e l’adottato vi hanno acconsentito.
 
-###### Dter. Informazione circa l’identità dei genitori del sangue
+<sup>3</sup> Le informazioni atte a identificare l’adottato maggiorenne possono essere rese note ai genitori biologici e ai loro discendenti diretti soltanto se l’adottato vi ha acconsentito.
+
+[^art_268b-1]: Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+
+###### Dter. Informazione circa l’adozione, i genitori biologici e i loro discendenti
 
 ###### Art. 268*c*[^art_268c-1]
 
-<sup>1</sup> Se ha compiuto il diciottesimo anno di età, il figlio può in ogni tempo chiedere informazioni concernenti l’identità dei genitori del sangue; può farlo prima di aver raggiunto tale età se ha un interesse degno di protezione.
+<sup>1</sup> I genitori adottivi informano l’adottato circa la sua adozione tenendo conto della sua età e del suo grado di maturità.
 
-<sup>2</sup> Prima di comunicare i dati richiesti, l’autorità o l’ufficio che ne dispone informa, per quanto possibile, i genitori del sangue. Se questi ultimi rifiutano di stabilire un contatto personale, il figlio ne è informato ed è reso attento sui diritti della personalità dei genitori del sangue.
+<sup>2</sup> L’adottato minorenne ha diritto di essere informato sui suoi genitori biologici, purché le informazioni non permettano di identificarli. Gli sono fornite informazioni atte a identificarli soltanto se dimostra un interesse degno di protezione.
 
-<sup>3</sup> I Cantoni designano un ufficio adeguato incaricato di consigliare il figlio che ne faccia richiesta.
+<sup>3</sup> L’adottato maggiorenne può in ogni tempo chiedere che gli siano rese note l’identità dei suoi genitori biologici e altre informazioni su di essi. Può inoltre chiedere che gli siano fornite informazioni sui discendenti diretti dei suoi genitori biologici, se questi sono maggiorenni e vi hanno acconsentito.
 
-[^art_268c-1]: Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RU 2002 3988; FF 1999 4799).
+[^art_268c-1]: Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali (RU 2002 3988; FF 1999 4799). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+
+###### Dquater. Servizio cantonale preposto all’informazione e servizi di ricerca
+
+###### Art. 268*d*[^art_268d-1]
+
+<sup>1</sup> Le informazioni circa i genitori biologici e i loro discendenti diretti o l’adottato sono fornite dall’autorità cantonale cui compete la procedura d’adozione.
+
+<sup>2</sup> L’autorità cantonale informa in merito alla domanda d’informazione le persone oggetto di tale domanda e, se necessario, richiede il loro consenso a essere contattate dal richiedente. Può affidare tali compiti a un servizio specializzato nella ricerca di persone.
+
+<sup>3</sup> Se le persone oggetto della domanda d’informazione rifiutano di stabilire un contatto personale, l’autorità cantonale o il servizio incaricato delle ricerche ne informa i richiedenti e li rende attenti sui diritti della personalità delle persone oggetto della domanda d’informazione.
+
+<sup>4</sup> I Cantoni designano un ufficio incaricato di consigliare i genitori biologici, i loro discendenti diretti o l’adottato che ne facciano richiesta.
+
+[^art_268d-1]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+
+###### Dquinquies. Relazioni personali con i genitori biologici
+
+###### Art. 268*e*[^art_268e-1]
+
+<sup>1</sup> I genitori adottivi e i genitori biologici possono convenire che ai secondi sia concesso il diritto di intrattenere adeguate relazioni personali con l’adottato minorenne. Tale convenzione e le sue eventuali modifiche sono sottoposte per approvazione all’autorità di protezione dei minori del domicilio dell’adottato. Prima di decidere, l’autorità di protezione dei minori o un terzo incaricato sente personalmente e appropriatamente l’adottato, eccetto che la sua età o altri motivi gravi vi si oppongano. Se l’adottato è capace di discernimento è necessario il suo consenso alla convenzione.
+
+<sup>2</sup> Se il bene dell’adottato è minacciato o vi è disaccordo circa l’attuazione della convenzione, decide l’autorità di protezione dei minori.
+
+<sup>3</sup> L’adottato può rifiutare in ogni tempo il contatto con i genitori biologici. Contro la sua volontà i genitori adottivi non possono neppure fornire informazioni ai genitori biologici.
+
+[^art_268e-1]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 
 ###### E. Contestazione
 
@@ -3783,7 +3902,15 @@ Se accoglie un’azione di paternità, il giudice dispone l’autorità parental
 [^art_298d-1]: Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 [^art_298d-2]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
-###### Aquinquies. Patrigno e matrigna
+###### Aquinquies. Modificazione delle circostanze dopo l’adozione del figliastro del convivente di fatto
+
+###### Art. 298*e*[^art_298e-1]
+
+Se una persona ha adottato il figlio del convivente di fatto e si verificano fatti nuovi importanti, si applica per analogia la disposizione sulla modificazione delle circostanze in caso di riconoscimento e sentenza di paternità.
+
+[^art_298e-1]: Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+
+###### Asexies. Patrigno e matrigna
 
 ###### Art. 299[^art_299-1]
 
@@ -3791,7 +3918,7 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 [^art_299-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### Asexies. Genitori affilianti
+###### Asepties. Genitori affilianti
 
 ###### Art. 300[^art_300-1]
 
@@ -7229,15 +7356,11 @@ La ripresa e l’imputazione di aziende e fondi agricoli sono rette dalla legge 
 [^art_619-1]: Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
 [^art_619-2]: RS 211.412.11
 
-###### Art. 620[^art_620-1]
-
-[^art_620-1]: Abrogato dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, con effetto dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-
 ##### Capo terzo: Della collazione
 
-###### Art. 621 a 625[^art_621-1]
+###### Art. 620 a 625[^art_620-1]
 
-[^art_621-1]: Abrogati dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, con effetto dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+[^art_620-1]: Abrogati dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, con effetto dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
 
 ###### A. Obbligo di collazione
 
@@ -11665,39 +11788,25 @@ Le norme sulla protezione dei creditori in caso di modificazione del regime dei 
 [^art_12a-2]: Art. 465 CC nel testo del 1° gen. 1912: <sup>1</sup> Il figlio adottivo ed i suoi discendenti hanno, verso l’adottante, i medesimi diritti ereditari dei discendenti legittimi. <sup>2</sup> L’adottante ed i suoi parenti consanguinei non hanno diritto all’eredità dell’adottato.
 [^art_12a-3]: Introdotto dal n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921).
 
-###### 2. Soggezione al nuovo diritto
+###### 2. Procedure pendenti
 
 ###### Art. 12*b*[^art_12b-1]
 
-<sup>1</sup> L’adozione di un minorenne, pronunciata secondo il diritto anteriore, può essere sottoposta alle nuove prescrizioni, se i genitori adottivi e il figlio ne fanno richiesta in comune entro cinque anni dall’entrata in vigore di queste.
+Alle procedure di adozione pendenti all’entrata in vigore della modifica del 17 giugno 2016 si applica il nuovo diritto.
 
-<sup>2</sup> Il raggiungimento della maggiore età da parte del figlio non è di ostacolo a tale domanda.
+[^art_12b-1]: Introdotto dal n. I 3 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 
-<sup>3</sup> Le nuove norme si applicano alla procedura; il consenso dei genitori non è necessario.
-
-[^art_12b-1]: Introdotto dal n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
-
-###### 3. Adozione di maggiorenni o interdetti
+###### 3. Soggezione al nuovo diritto
 
 ###### Art. 12*c*[^art_12c-1]
 
-<sup>1</sup> Una persona maggiorenne o interdetta può essere adottata secondo le nuove disposizioni sull’adozione dei minorenni qualora il diritto previgente non ne abbia permesso l’adozione durante la minore età, ma le condizioni del nuovo diritto fossero state già allora adempite.
+Le disposizioni della modifica del 17 giugno 2016 relative al segreto dell’adozione, all’informazione circa i genitori biologici e i loro discendenti nonché alla possibile convenzione sulle relazioni personali tra i genitori biologici e l’adottato si applicano anche alle adozioni pronunciate prima dell’entrata in vigore o pendenti al momento dell’entrata in vigore di dette disposizioni.
 
-<sup>2</sup> Le disposizioni del previgente e nuovo diritto sul consenso dei genitori all’adozione di minorenni non sono tuttavia applicabili.
-
-<sup>3</sup> La richiesta dev’essere presentata entro cinque anni a contare dall’entrata in vigore delle nuove disposizioni.
-
-[^art_12c-1]: Introdotto dal n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
-
-###### 4. Collocamento in vista d’adozione
+[^art_12c-1]: Introdotto dal n. I 3 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 
 ###### Art. 12*c*bis[^art_12cbis-1]
 
-<sup>1</sup> Le autorizzazioni rilasciate dall’autorità cantonale di vigilanza restano valide sino alla loro scadenza.
-
-<sup>2</sup> Le autorità cantonali di vigilanza sugli uffici di collocamento in vista d’adozione trasmettono senza indugio all’Autorità federale di vigilanza tutti gli incartamenti concernenti la vigilanza e le procedure di autorizzazione allestiti nei cinque anni precedenti l’entrata in vigore della modifica dell’articolo 269*c* del 22 giugno 2001.
-
-[^art_12cbis-1]: Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RU 2002 3988; FF 1999 4799).
+[^art_12cbis-1]: Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, (RU 2002 3988; FF 1999 4799). Abrogato dal n. I della LF del 17 giu. 2016 (Adozione), con effetto dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 
 ##### IIIter. Contestazione della legittimazione
 

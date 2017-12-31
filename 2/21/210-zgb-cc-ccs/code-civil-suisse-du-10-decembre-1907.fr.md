@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20170901/fr"
-version_date: "2017-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20180101/fr"
+version_date: "2018-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er septembre 2017)
+du 10 décembre 1907 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -3078,46 +3078,73 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 ###### Art. 264[^art_264-1]
 
-Un enfant peut être adopté si les futurs parents adoptifs lui ont fourni des soins et ont pourvu à son éducation pendant au moins un an et si toutes les circonstances permettent de prévoir que l’établissement d’un lien de filiation servira au bien de l’enfant sans porter une atteinte inéquitable à la situation d’autres enfants des parents adoptifs.
+<sup>1</sup> Un enfant mineur peut être adopté si le ou les adoptants lui ont fourni des soins et ont pourvu à son éducation pendant au moins un an et si toutes les circonstances permettent de prévoir que l’établissement d’un lien de filiation servira le bien de l’enfant sans porter une atteinte inéquitable à la situation d’autres enfants du ou des adoptants.
 
-[^art_264-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, en vigueur depuis le 1er janv. 2003 (RO 2002 3988; FF 1999 5129).
+<sup>2</sup> Une adoption n’est possible que si le ou les adoptants, vu leur âge et leur situation personnelle, paraissent à même de prendre l’enfant en charge jusqu’à sa majorité.
+
+[^art_264-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 
 ###### II. Adoption conjointe
 
 ###### Art. 264*a*[^art_264a-1]
 
-<sup>1</sup> Des époux ne peuvent adopter que conjointement; l’adoption conjointe n’est pas permise à d’autres personnes.
+<sup>1</sup> Des époux peuvent adopter un enfant conjointement s’ils font ménage commun depuis au moins trois ans et sont tous deux âgés de 28 ans révolus*.*
 
-<sup>2</sup> Les époux doivent être mariés depuis cinq ans ou être âgés de 35 ans révolus.
+<sup>2</sup> Des exceptions à la condition de l’âge minimal sont possibles si le bien de l’enfant le commande. Les époux doivent motiver la demande de dérogation.
 
-<sup>3</sup> Un époux peut adopter l’enfant de son conjoint s’il est marié avec ce dernier depuis cinq ans.[^art_264a-2]
-
-[^art_264a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
-[^art_264a-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_264a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 
 ###### III. Adoption par une personne seule
 
 ###### Art. 264*b*[^art_264b-1]
 
-<sup>1</sup> Une personne non mariée peut adopter seule si elle a 35 ans révolus.
+<sup>1</sup> Une personne qui n’est ni mariée ni liée à une autre par un partenariat enregistré peut adopter un enfant seule si elle a 28 ans révolus.
 
-<sup>2</sup> Une personne mariée, âgée de 35 ans révolus, peut adopter seule lorsqu’une adoption conjointe se révèle impossible parce que le conjoint est devenu incapable de discernement de manière durable, ou qu’il est absent depuis plus de deux ans sans résidence connue, ou lorsque la séparation de corps a été prononcée depuis plus de trois ans.
+<sup>2</sup> Une personne mariée âgée de 28 ans révolus peut adopter un enfant seule lorsque son conjoint est devenu incapable de discernement de manière durable, qu’il est absent depuis plus de deux ans sans résidence connue ou que la séparation de corps a été prononcée depuis plus de trois ans.
 
-[^art_264b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
+<sup>3</sup> Une personne âgée de 28 ans révolus qui est liée à une autre par un partenariat enregistré peut adopter un enfant seule lorsque son partenaire est devenu incapable de discernement de manière durable ou qu’il est absent depuis plus de deux ans sans résidence connue.
 
-###### IV. Age et consentement de l’enfant
+<sup>4</sup> Des exceptions à la condition de l’âge minimal sont possibles si le bien de l’enfant le commande. L’adoptant doit motiver la demande de dérogation.
+
+[^art_264b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+
+###### IV. Adoption de l’enfant du conjoint ou du partenaire
+
+###### Art. 264*c*[^art_264c-1]
+
+<sup>1</sup> Une personne peut adopter l’enfant:
+
+- 1. de son conjoint;
+- 2. de son partenaire enregistré, ou
+- 3. de la personne avec laquelle elle mène de fait une vie de couple.
+
+<sup>2</sup> Le couple doit faire ménage commun depuis au moins trois ans.
+
+<sup>3</sup> Les personnes qui mènent de fait une vie de couple ne doivent être ni mariées ni liées par un partenariat enregistré.
+
+[^art_264c-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+
+###### V. Différence d’âge
+
+###### Art. 264*d*[^art_264d-1]
+
+<sup>1</sup> La différence d’âge entre l’enfant et le ou les adoptants ne peut pas être inférieure à seize ans ni supérieure à 45 ans.
+
+<sup>2</sup> Des exceptions sont possibles si le bien de l’enfant le commande. Le ou les adoptants doivent motiver la demande de dérogation.
+
+[^art_264d-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+
+###### VI. Consentement de l’enfant et de l’autorité de protection de l’enfant
 
 ###### Art. 265[^art_265-1]
 
-<sup>1</sup> L’enfant doit être d’au moins seize ans plus jeune que les parents adoptifs.
+<sup>1</sup> Si l’enfant est capable de discernement, son consentement à l’adoption est requis.
 
-<sup>2</sup> L’adoption ne peut avoir lieu que du consentement de l’enfant, si ce dernier est capable de discernement.
+<sup>2</sup> Lorsque l’enfant est sous tutelle ou curatelle, le consentement de l’autorité de protection de l’enfant est requis, même s’il est capable de discernement.
 
-<sup>3</sup> Lorsque l’enfant est sous tutelle, l’autorité de protection de l’enfant devra consentir à l’adoption, même s’il est capable de discernement.
+[^art_265-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 
-[^art_265-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
-
-###### V. Consentement des parents
+###### VII. Consentement des parents
 
 ###### 1. Forme
 
@@ -3127,9 +3154,10 @@ Un enfant peut être adopté si les futurs parents adoptifs lui ont fourni des s
 
 <sup>2</sup> Le consentement est déclaré, par écrit ou oralement, à l’autorité de protection de l’enfant du domicile ou du lieu de séjour des parents ou de l’enfant et il doit être consigné au procès-verbal.
 
-<sup>3</sup> Il est valable, même s’il ne nomme pas les futurs parents adoptifs ou si ces derniers ne sont pas encore désignés.
+<sup>3</sup> Il est valable, même s’il ne nomme pas le ou les adoptants ou si ces derniers ne sont pas encore désignés.[^art_265a-2]
 
 [^art_265a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_265a-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 
 ###### 2. Moment
 
@@ -3143,47 +3171,43 @@ Un enfant peut être adopté si les futurs parents adoptifs lui ont fourni des s
 
 [^art_265b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
-###### 3. Disposition du consentement
+###### 3. Renoncement au consentement
 
 ###### a. Conditions
 
 ###### Art. 265*c*[^art_265c-1]
 
-Il peut être fait abstraction du consentement d’un des parents,
+Il peut être fait abstraction du consentement d’un des parents lorsqu’il est inconnu, absent depuis longtemps sans résidence connue ou incapable de discernement de manière durable.
 
-- 1. lorsqu’il est inconnu, absent depuis longtemps sans résidence connue ou incapable de discernement de manière durable;
-- 2. lorsqu’il ne s’est pas soucié sérieusement de l’enfant.
-
-[^art_265c-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_265c-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 
 ###### b. Décision
 
 ###### Art. 265*d*[^art_265d-1]
 
-<sup>1</sup> Lorsque l’enfant est placé en vue d’une future adoption et que le consentement d’un des parents fait défaut, l’autorité de protection de l’enfant du domicile de l’enfant décide, sur requête d’un organisme de placement ou des parents adoptifs et en règle générale avant le début du placement, si l’on peut faire abstraction de ce consentement.
+<sup>1</sup> Lorsque l’enfant est accueilli en vue d’une future adoption et que le consentement d’un des parents fait défaut, l’autorité de protection de l’enfant du domicile de celui-ci décide, sur requête du tuteur ou du curateur, d’un organisme de placement ou du ou des adoptants, et en règle générale au préalable, si l’on peut faire abstraction de ce consentement.[^art_265d-2]
 
 <sup>2</sup> Dans les autres cas, c’est au moment de l’adoption qu’une décision sera prise à ce sujet.
 
-<sup>3</sup> Lorsqu’il est fait abstraction du consentement d’un des parents, parce qu’il ne s’est pas soucié sérieusement de l’enfant, la décision doit lui être communiquée par écrit.
+<sup>3</sup> …[^art_265d-3]
 
 [^art_265d-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_265d-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_265d-3]: Abrogé par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), avec effet au 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 
 ###### B. Adoption de majeurs
 
 ###### Art. 266[^art_266-1]
 
-<sup>1</sup> En l’absence de descendants, une personne majeure peut être adoptée:[^art_266-2]
+<sup>1</sup> Une personne majeure peut être adoptée:
 
-- 1. lorsqu’elle souffre d’une infirmité physique ou mentale nécessitant une aide permanente et que les parents adoptifs lui ont fourni des soins pendant au moins cinq ans;
-- 2. lorsque, durant sa minorité, les parents adoptifs lui ont fourni des soins et ont pourvu à son éducation pendant au moins cinq ans;
-- 3. lorsqu’il y a d’autres justes motifs et qu’elle a vécu pendant au moins cinq ans en communauté domestique avec les parents adoptifs.
+- 1. si elle a besoin de l’assistance permanente d’autrui en raison d’une infirmité physique, mentale ou psychique et que le ou les adoptants lui ont fourni des soins pendant au moins un an;
+- 2. lorsque, durant sa minorité, le ou les adoptants lui ont fourni des soins et ont pourvu à son éducation pendant au moins un an, ou
+- 3. pour d’autres justes motifs, lorsqu’elle a fait ménage commun pendant au moins un an avec le ou les adoptants.
 
-<sup>2</sup> Un époux ne peut être adopté sans le consentement de son conjoint.
+<sup>2</sup> Au surplus, les dispositions sur l’adoption de mineurs s’appliquent par analogie, à l’exception de celle sur le consentement des parents.
 
-<sup>3</sup> Au surplus, les dispositions sur l’adoption de mineurs s’appliquent par analogie.
-
-[^art_266-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
-[^art_266-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_266-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 
 ###### C. Effets
 
@@ -3191,23 +3215,39 @@ Il peut être fait abstraction du consentement d’un des parents,
 
 ###### Art. 267[^art_267-1]
 
-<sup>1</sup> L’enfant acquiert le statut juridique d’un enfant de ses parents adoptifs.
+<sup>1</sup> L’enfant acquiert le statut juridique d’un enfant du ou des parents adoptifs.
 
-<sup>2</sup> Les liens de filiation antérieurs sont rompus, sauf à l’égard du conjoint de l’adoptant.
+<sup>2</sup> Les liens de filiation antérieurs sont rompus.
 
-<sup>3</sup> Un nouveau prénom peut être donné à l’enfant lors de l’adoption.
+<sup>3</sup> Les liens de filiation ne sont pas rompus à l’égard de la personne avec laquelle le parent adoptif:
 
-[^art_267-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+- 1. est marié;
+- 2. est lié par un partenariat enregistré;
+- 3. mène de fait une vie de couple.
 
-###### II. Droit de cité
+[^art_267-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+
+###### II. Nom
 
 ###### Art. 267*a*[^art_267a-1]
 
-<sup>1</sup> L’enfant mineur acquiert, en lieu et place de son droit de cité cantonal et communal antérieur, celui du parent adoptif dont il porte le nom.
+<sup>1</sup> Un nouveau prénom peut être donné à l’enfant mineur lors de l’adoption conjointe ou de l’adoption par une personne seule s’il existe des motifs légitimes. L’enfant est entendu personnellement et de manière appropriée au préalable par l’autorité compétente ou un tiers nommé à cet effet, pour autant que son âge ou d’autres justes motifs ne s’y opposent pas. Si l’enfant est âgé de douze ans révolus, son consentement au changement de prénom est requis.
 
-<sup>2</sup> Lorsqu’une personne adopte l’enfant mineur de son conjoint, l’enfant acquiert le droit de cité cantonal et communal du parent dont il porte le nom.
+<sup>2</sup> Le nom de l’enfant est déterminé par les dispositions relatives aux effets de la filiation. Celles-ci s’appliquent par analogie en cas d’adoption de l’enfant par le partenaire enregistré de sa mère ou de son père.
 
-[^art_267a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+<sup>3</sup> L’autorité compétente peut autoriser une personne majeure qui fait l’objet d’une demande d’adoption à conserver son nom de famille s’il existe des motifs légitimes.
+
+<sup>4</sup> Le changement de nom d’une personne majeure qui fait l’objet d’une demande d’adoption n’affecte en rien le nom porté par des personnes tierces lorsque celui-ci dérive du nom précédemment porté par la personne majeure, sauf si lesdites personnes acceptent expressément un changement de nom.
+
+[^art_267a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+
+###### III. Droit de cité
+
+###### Art. 267*b*[^art_267b-1]
+
+Le droit de cité de l’enfant mineur est déterminé par les dispositions relatives aux effets de la filiation.
+
+[^art_267b-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 
 ###### D. Procédure
 
@@ -3217,11 +3257,19 @@ Il peut être fait abstraction du consentement d’un des parents,
 
 <sup>1</sup> L’adoption est prononcée par l’autorité cantonale compétente du domicile des parents adoptifs.
 
-<sup>2</sup> Lorsqu’une requête d’adoption est déposée, la mort ou l’incapacité de discernement de l’adoptant ne fait pas obstacle à l’adoption, si la réalisation des autres conditions ne s’en trouve pas compromise.
+<sup>2</sup> Les conditions de l’adoption doivent être réunies dès le dépôt de la requête.[^art_268-2]
 
-<sup>3</sup> Lorsque l’enfant devient majeur après le dépôt de la requête, les dispositions sur l’adoption de mineurs restent applicables si les conditions étaient réalisées auparavant.
+<sup>3</sup> Lorsqu’une requête est déposée, la mort ou l’incapacité de discernement du ou des adoptants ne fait pas obstacle à l’adoption si la réalisation des autres conditions ne s’en trouve pas compromise.[^art_268-3]
+
+<sup>4</sup> Lorsque l’enfant devient majeur après le dépôt de la requête, les dispositions sur l’adoption de mineurs restent applicables si les conditions étaient réalisées auparavant.[^art_268-4]
+
+<sup>5</sup> La décision d’adoption contient toutes les indications nécessaires à l’inscription au registre de l’état civil du prénom, du nom de famille et du droit de cité de la personne adoptée.[^art_268-5]
 
 [^art_268-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_268-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_268-3]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_268-4]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_268-5]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 
 ###### II. Enquête
 
@@ -3229,31 +3277,103 @@ Il peut être fait abstraction du consentement d’un des parents,
 
 <sup>1</sup> L’adoption ne peut être prononcée avant qu’une enquête portant sur toutes les circonstances essentielles n’ait été faite, au besoin avec le concours d’experts.
 
-<sup>2</sup> L’enquête devra porter notamment sur la personnalité et la santé des parents adoptifs et de l’enfant, sur leur convenance mutuelle, l’aptitude des parents adoptifs à éduquer l’enfant, leur situation économique, leurs mobiles et leurs conditions de famille, ainsi que sur l’évolution du lien nourricier.
+<sup>2</sup> L’enquête doit porter notamment sur la personnalité et la santé du ou des adoptants et de l’enfant, leurs relations, l’aptitude du ou des adoptants à éduquer l’enfant, leur situation économique, leurs mobiles et les conditions familiales, ainsi que sur l’évolution du lien nourricier.[^art_268a-2]
 
-<sup>3</sup> Lorsque les parents adoptifs ont des descendants, leur opinion doit être prise en considération.
+<sup>3</sup> …[^art_268a-3]
 
 [^art_268a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_268a-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_268a-3]: Abrogé par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), avec effet au 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+
+###### III. Droit de l’enfant d’être entendu
+
+###### Art. 268*a*bis[^art_268abis-1]
+
+<sup>1</sup> L’enfant est entendu personnellement et de manière appropriée par l’autorité cantonale compétente pour la procédure d’adoption ou par un tiers nommé à cet effet, pour autant que son âge ou d’autres justes motifs ne s’y opposent pas.
+
+<sup>2</sup> L’audition fait l’objet d’un procès-verbal.
+
+<sup>3</sup> L’enfant capable de discernement peut recourir contre le refus de l’entendre.
+
+[^art_268abis-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+
+###### IV. Représentation de l’enfant
+
+###### Art. 268*a*ter[^art_268ater-1]
+
+<sup>1</sup> L’autorité cantonale compétente pour la procédure d’adoption ordonne, si nécessaire, la représentation de l’enfant et désigne une personne expérimentée dans le domaine de l’assistance et en matière juridique.
+
+<sup>2</sup> Elle doit le faire si l’enfant capable de discernement le demande.
+
+<sup>3</sup> L’enfant capable de discernement peut recourir contre le refus de désigner un représentant.
+
+[^art_268ater-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+
+###### V. Prise en considération de l’opinion de membres de la parenté
+
+###### Art. 268*a*quater[^art_268aquater-1]
+
+<sup>1</sup> Lorsque le ou les adoptants ont des descendants, leur opinion doit être prise en considération.
+
+<sup>2</sup> Avant l’adoption d’une personne majeure, l’opinion des personnes suivantes doit en outre être prise en considération:
+
+- 1. conjoint ou partenaire enregistré de la personne qui fait l’objet de la demande d’adoption;
+- 2. parents biologiques de la personne qui fait l’objet de la demande d’adoption, et
+- 3. descendants de la personne qui fait l’objet de la demande d’adoption, pour autant que leur âge ou d’autres justes motifs ne s’y opposent pas.
+
+<sup>3</sup> La décision d’adoption doit être autant que possible communiquée à ces personnes.
+
+[^art_268aquater-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 
 ###### Dbis. Secret de l’adoption
 
 ###### Art. 268*b*[^art_268b-1]
 
-L’identité des parents adoptifs ne sera révélée aux parents de l’enfant qu’avec leur consentement.
+<sup>1</sup> L’enfant adopté et les parents adoptifs ont droit au respect du secret de l’adoption.
 
-[^art_268b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
+<sup>2</sup> Si l’enfant adopté est mineur, les informations permettant de l’identifier ou d’identifier ses parents adoptifs ne peuvent être révélées aux parents biologiques que s’il est capable de discernement et que les parents adoptifs et l’enfant y ont consenti.
 
-###### Dter. Information sur l’identité des parents biologiques
+<sup>3</sup> Lorsque l’enfant adopté est devenu majeur, les informations permettant de l’identifier peuvent être révélées aux parents biologiques et à leurs descendants directs s’il y a consenti.
+
+[^art_268b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+
+###### Dter. Informations sur l’adoption, les parents biologiques et leurs descendants
 
 ###### Art. 268*c*[^art_268c-1]
 
-<sup>1</sup> A partir de 18 ans révolus, l’enfant peut obtenir les données relatives à l’identité de ses parents biologiques; il a le droit d’obtenir ces données avant ses 18 ans lorsqu’il peut faire valoir un intérêt légitime.
+<sup>1</sup> Les parents adoptifs informent l’enfant qu’il a été adopté en tenant compte de son âge et de son degré de maturité.
 
-<sup>2</sup> Avant de communiquer à l’enfant les données demandées, l’autorité ou l’office qui les détient en informe les parents biologiques dans la mesure du possible. Si ces derniers refusent de rencontrer l’enfant, celui-ci doit en être avisé et doit être informé des droits de la personnalité des parents biologiques.
+<sup>2</sup> L’enfant mineur a le droit d’obtenir sur ses parents biologiques les informations qui ne permettent pas de les identifier. Il n’a le droit d’obtenir des informations sur leur identité que s’il peut faire valoir un intérêt légitime.
 
-<sup>3</sup> Les cantons désignent un office approprié, qui conseille l’enfant, à sa demande.
+<sup>3</sup> L’enfant devenu majeur peut exiger en tout temps de connaître l’identité de ses parents biologiques et les autres informations les concernant. En outre, il peut demander des informations concernant les descendants directs des parents biologiques si lesdits descendants sont majeurs et y ont consenti.
 
-[^art_268c-1]: Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, en vigueur depuis le 1er janv. 2003 (RO 2002 3988; FF 1999 5129).
+[^art_268c-1]: Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale (RO 2002 3988; FF 1999 5129). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+
+###### Dquater. Service cantonal d’information et services de recherche
+
+###### Art. 268*d*[^art_268d-1]
+
+<sup>1</sup> L’autorité cantonale compétente pour la procédure d’adoption communique les informations relatives aux parents biologiques, à leurs descendants directs et à l’enfant.
+
+<sup>2</sup> Elle avise la personne concernée qu’elle a reçu une demande d’information à son sujet et requiert dans la mesure nécessaire son consentement à la prise de contact. Elle peut mandater un service de recherche spécialisé.
+
+<sup>3</sup> Si la personne concernée refuse de rencontrer l’auteur de la demande, l’autorité ou le service de recherche mandaté en avise ce dernier et l’informe des droits de la personnalité de ladite personne.
+
+<sup>4</sup> Les cantons désignent un service qui conseille, à leur demande, les parents biologiques, leurs descendants directs et l’enfant.
+
+[^art_268d-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+
+###### Dquinquies. Relations personnelles avec les parents biologiques
+
+###### Art. 268*e*[^art_268e-1]
+
+<sup>1</sup> Les parents adoptifs et les parents biologiques peuvent convenir que ces derniers ont le droit d’entretenir avec l’enfant mineur les relations personnelles indiquées par les circonstances. Cette convention et ses modifications sont soumises à l’approbation de l’autorité de protection de l’enfant du domicile de celui-ci. L’enfant est entendu avant la prise de décision personnellement et de manière appropriée par l’autorité de protection de l’enfant ou un tiers nommé à cet effet, pour autant que son âge ou d’autres justes motifs ne s’y opposent pas. S’il est capable de discernement, son consentement est requis.
+
+<sup>2</sup> Si le bien de l’enfant est menacé ou en cas de divergence sur l’application de la convention, l’autorité de protection de l’enfant statue.
+
+<sup>3</sup> L’enfant peut refuser en tout temps le contact avec ses parents biologiques. En outre, les parents adoptifs n’ont pas le droit de fournir des informations aux parents biologiques contre son gré.
+
+[^art_268e-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 
 ###### E. Action en annulation
 
@@ -3776,7 +3896,15 @@ Lorsqu’un jugement constatant la paternité a été rendu, le juge prononce l�
 [^art_298d-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
 [^art_298d-2]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 
-###### Aquinquies. Beaux-parents
+###### Aquinquies. Faits nouveaux après l’adoption de l’enfant du partenaire en cas de vie de couple de fait
+
+###### Art. 298*e*[^art_298e-1]
+
+Si une personne a adopté un enfant alors qu’elle mène de fait une vie de couple avec la mère ou le père de celui-ci et que des faits nouveaux importants surviennent, la disposition sur les faits nouveaux en cas de reconnaissance et de jugement de paternité s’applique par analogie.
+
+[^art_298e-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+
+###### Asexies. Beaux-parents
 
 ###### Art. 299[^art_299-1]
 
@@ -3784,7 +3912,7 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 [^art_299-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 
-###### Asexies. Parents nourriciers
+###### Asepties. Parents nourriciers
 
 ###### Art. 300[^art_300-1]
 
@@ -11647,39 +11775,25 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 [^art_12a-2]: Art. 465 CC, dans la teneur du 1er janv. 1912: 1 L’adopté et ses descendants ont envers l’adoptant le même droit de succession que les descendants légitimes. 2 L’adoption ne confère à l’adoptant et à ses parents aucun droit sur la succession de l’adopté.
 [^art_12a-3]: Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 1126; FF 1993 I 1093).
 
-###### 2. Soumission au nouveau droit
+###### 2. Procédures pendantes
 
 ###### Art. 12*b*[^art_12b-1]
 
-<sup>1</sup> L’adoption d’une personne mineure, prononcée en vertu de l’ancien droit, peut être soumise aux nouvelles dispositions, si les parents adoptifs et l’enfant le demandent conjointement dans les cinq ans dès l’entrée en vigueur de ces dispositions.
+Le nouveau droit est applicable aux procédures d’adoption pendantes au moment de l’entrée en vigueur de la modification du 17 juin 2016.
 
-<sup>2</sup> Le fait que l’enfant adoptif atteint sa majorité n’est pas un obstacle à cette demande.
+[^art_12b-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 
-<sup>3</sup> Les nouvelles dispositions s’appliquent à la procédure de demande; le consentement des parents n’est pas nécessaire.
-
-[^art_12b-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
-
-###### 3. Adoption de personnes majeures ou interdites
+###### 3. Soumission au nouveau droit
 
 ###### Art. 12*c*[^art_12c-1]
 
-<sup>1</sup> Une personne majeure ou interdite peut être adoptée selon les nouvelles dispositions sur l’adoption de mineurs, lorsqu’elle n’a pu, selon l’ancien droit, être adoptée durant sa minorité, mais que les conditions prévues par le nouveau droit étaient alors réalisées.
+Les dispositions de la modification du 17 juin 2016 relatives au secret de l’adoption, à la communication d’informations sur les parents biologiques et leurs descendants et à la possibilité de convenir de relations personnelles entre les parents biologiques et l’enfant s’appliquent également aux adoptions prononcées avant l’entrée en vigueur de cette modification et aux procédures pendantes au moment de son entrée en vigueur.
 
-<sup>2</sup> Les prescriptions de l’ancien et du nouveau droit relatives au consentement des père et mère à l’adoption de mineurs ne sont cependant pas applicables.
-
-<sup>3</sup> La requête doit être présentée dans les cinq ans dès l’entrée en vigueur des nouvelles dispositions.
-
-[^art_12c-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
-
-###### 4. Activité d’intermédiaire en vue d’adoption
+[^art_12c-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 
 ###### Art. 12*c*bis[^art_12cbis-1]
 
-<sup>1</sup> Les autorisations données par l’autorité cantonale de surveillance en matière d’activité d’intermédiaire en vue d’adoption restent valables jusqu’à leur expiration.
-
-<sup>2</sup> L’autorité cantonale de surveillance en matière d’activité d’intermédiaire en vue d’adoption transmet immédiatement à l’autorité fédérale de surveillance tous les dossiers concernant la surveillance et les procédures d’autorisation déposés dans les cinq années précédant l’entrée en vigueur de la modification du 22 juin 2001.
-
-[^art_12cbis-1]: Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, en vigueur depuis le 1er janv. 2003 (RO 2002 3988; FF 1999 5129).
+[^art_12cbis-1]: Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale (RO 2002 3988; FF 1999 5129). Abrogé par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), avec effet au 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 
 ##### IIIter. Contestation de la légitimation
 
