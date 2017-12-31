@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20170901/de"
-version_date: "2017-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20180101/de"
+version_date: "2018-01-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 1. September 2017)
+vom 10. Dezember 1907 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -3093,46 +3093,73 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 ###### Art. 264[^art_264-1]
 
-Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während wenigstens eines Jahres Pflege und Erziehung erwiesen haben und nach den gesamten Umständen zu erwarten ist, die Begründung eines Kindesverhältnisses diene seinem Wohl, ohne andere Kinder der Adoptiveltern in unbilliger Weise zurückzusetzen.
+<sup>1</sup> Ein minderjähriges Kind darf adoptiert werden, wenn die adoptionswilligen Personen während mindestens eines Jahres für Pflege und Erziehung des Kindes gesorgt haben und nach den gesamten Umständen zu erwarten ist, die Begründung eines Kindesverhältnisses diene seinem Wohl, ohne andere Kinder dieser Personen in unbilliger Weise zurückzusetzen.
 
-[^art_264-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (AS 2002 3988; BBl 1999 5795).
+<sup>2</sup> Eine Adoption ist nur möglich, wenn die adoptionswilligen Personen aufgrund ihres Alters und ihrer persönlichen Verhältnisse für das Kind voraussichtlich bis zu dessen Volljährigkeit sorgen können.
+
+[^art_264-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
 ###### II. Gemeinschaftliche Adoption
 
 ###### Art. 264*a*[^art_264a-1]
 
-<sup>1</sup> Ehegatten können nur gemeinschaftlich adoptieren; anderen Personen ist die gemeinschaftliche Adoption nicht gestattet.
+<sup>1</sup> Ehegatten dürfen ein Kind gemeinschaftlich adoptieren, wenn sie seit mindestens drei Jahren einen gemeinsamen Haushalt führen und beide mindestens 28 Jahre alt sind.
 
-<sup>2</sup> Die Ehegatten müssen 5 Jahre verheiratet sein oder das 35. Altersjahr zurückgelegt haben.
+<sup>2</sup> Vom Mindestalter kann abgewichen werden, wenn dies zur Wahrung des Kindeswohls nötig ist. Die Ehegatten haben die Abweichung zu begründen.
 
-<sup>3</sup> Eine Person darf das Kind ihres Ehegatten adoptieren, wenn die Ehegatten seit mindestens fünf Jahren verheiratet sind.[^art_264a-2]
-
-[^art_264a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^art_264a-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^art_264a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
 ###### III. Einzeladoption
 
 ###### Art. 264*b*[^art_264b-1]
 
-<sup>1</sup> Eine unverheiratete Person darf allein adoptieren, wenn sie das 35. Altersjahr zurückgelegt hat.
+<sup>1</sup> Eine Person, die nicht verheiratet ist und nicht in eingetragener Partnerschaft lebt, darf ein Kind allein adoptieren, wenn sie mindestens 28 Jahre alt ist.
 
-<sup>2</sup> Eine verheiratete Person, die das 35. Altersjahr zurückgelegt hat, darf allein adoptieren, wenn sich die gemeinschaftliche Adoption als unmöglich erweist, weil der Ehegatte dauernd urteilsunfähig oder seit mehr als 2 Jahren mit unbekanntem Aufenthalt abwesend, oder wenn die Ehe seit mehr als 3 Jahren gerichtlich getrennt ist.
+<sup>2</sup> Eine verheiratete Person, die mindestens 28 Jahre alt ist, darf ein Kind allein adoptieren, wenn der Ehegatte dauernd urteilsunfähig oder seit mehr als zwei Jahren mit unbekanntem Aufenthalt abwesend ist oder wenn die Ehe seit mehr als drei Jahren gerichtlich getrennt ist.
 
-[^art_264b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+<sup>3</sup> Eine in eingetragener Partnerschaft lebende Person, die mindestens 28 Jahre alt ist, darf ein Kind allein adoptieren, wenn ihre eingetragene Partnerin oder ihr eingetragener Partner dauernd urteilsunfähig oder seit mehr als zwei Jahren mit unbekanntem Aufenthalt abwesend ist.
 
-###### IV. Alter und Zustimmung des Kindes
+<sup>4</sup> Vom Mindestalter kann abgewichen werden, wenn dies zur Wahrung des Kindeswohls nötig ist. Die adoptionswillige Person hat die Abweichung zu begründen.
+
+[^art_264b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+
+###### IV. Stiefkindadoption
+
+###### Art. 264*c*[^art_264c-1]
+
+<sup>1</sup> Eine Person darf das Kind adoptieren, mit dessen Mutter oder Vater sie:
+
+- 1. verheiratet ist;
+- 2. in eingetragener Partnerschaft lebt;
+- 3. eine faktische Lebensgemeinschaft führt.
+
+<sup>2</sup> Das Paar muss seit mindestens drei Jahren einen gemeinsamen Haushalt führen.
+
+<sup>3</sup> Personen in einer faktischen Lebensgemeinschaft dürfen weder verheiratet noch durch eine eingetragene Partnerschaft gebunden sein.
+
+[^art_264c-1]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+
+###### V. Altersunterschied
+
+###### Art. 264*d*[^art_264d-1]
+
+<sup>1</sup> Der Altersunterschied zwischen dem Kind und den adoptionswilligen Personen darf nicht weniger als 16 Jahre und nicht mehr als 45 Jahre betragen.
+
+<sup>2</sup> Davon kann abgewichen werden, wenn dies zur Wahrung des Kindeswohls nötig ist. Die adoptionswilligen Personen haben die Abweichung zu begründen.
+
+[^art_264d-1]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+
+###### VI. Zustimmung des Kindes und der Kindesschutzbehörde
 
 ###### Art. 265[^art_265-1]
 
-<sup>1</sup> Das Kind muss wenigstens 16 Jahre jünger sein als die Adoptiveltern.
+<sup>1</sup> Ist das Kind urteilsfähig, so bedarf die Adoption seiner Zustimmung.
 
-<sup>2</sup> Ist das Kind urteilsfähig, so ist zur Adoption seine Zustimmung notwendig.
+<sup>2</sup> Ist es bevormundet oder verbeiständet, so kann, auch wenn es urteilsfähig ist, die Adoption nur mit Zustimmung der Kindesschutzbehörde erfolgen.
 
-<sup>3</sup> Ist es bevormundet, so kann, auch wenn es urteilsfähig ist, die Adoption nur mit Zustimmung der Kindesschutzbehörde erfolgen.
+[^art_265-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
-[^art_265-1]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-
-###### V. Zustimmung der Eltern
+###### VII. Zustimmung der Eltern
 
 ###### 1. Form
 
@@ -3142,9 +3169,10 @@ Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während w
 
 <sup>2</sup> Die Zustimmung ist bei der Kindesschutzbehörde am Wohnsitz oder Aufenthaltsort der Eltern oder des Kindes mündlich oder schriftlich zu erklären und im Protokoll vorzumerken.
 
-<sup>3</sup> Sie ist gültig, selbst wenn die künftigen Adoptiveltern nicht genannt oder noch nicht bestimmt sind.
+<sup>3</sup> Sie ist gültig, selbst wenn die adoptionswilligen Personen nicht genannt oder noch nicht bestimmt sind.[^art_265a-2]
 
 [^art_265a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^art_265a-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
 ###### 2. Zeitpunkt
 
@@ -3164,67 +3192,77 @@ Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während w
 
 ###### Art. 265*c*[^art_265c-1]
 
-Von der Zustimmung eines Elternteils kann abgesehen werden,
+Von der Zustimmung eines Elternteils kann abgesehen werden, wenn er unbekannt, mit unbekanntem Aufenthalt länger abwesend oder dauernd urteilsunfähig ist.
 
-- 1. wenn er unbekannt, mit unbekanntem Aufenthalt länger abwesend oder dauernd urteilsunfähig ist,
-- 2. wenn er sich um das Kind nicht ernstlich gekümmert hat.
-
-[^art_265c-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^art_265c-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
 ###### b. Entscheid
 
 ###### Art. 265*d*[^art_265d-1]
 
-<sup>1</sup> Wird das Kind zum Zwecke späterer Adoption untergebracht und fehlt die Zustimmung eines Elternteils, so entscheidet die Kindesschutzbehörde am Wohnsitz des Kindes, auf Gesuch einer Vermittlungsstelle oder der Adoptiveltern und in der Regel vor Beginn der Unterbringung, ob von dieser Zustimmung abzusehen sei.
+<sup>1</sup> Wird das Kind adoptionswilligen Personen zum Zweck der späteren Adoption anvertraut und fehlt die Zustimmung eines Elternteils, so entscheidet die Kindesschutzbehörde am Wohnsitz des Kindes auf Gesuch der mit der Vormundschaft oder Beistandschaft betrauten Person, einer Vermittlungsstelle oder der adoptionswilligen Personen und in der Regel vorgängig, ob von dieser Zustimmung abgesehen werden kann.[^art_265d-2]
 
 <sup>2</sup> In den andern Fällen ist hierüber anlässlich der Adoption zu entscheiden.
 
-<sup>3</sup> Wird von der Zustimmung eines Elternteils abgesehen, weil er sich um das Kind nicht ernstlich gekümmert hat, so ist ihm der Entscheid schriftlich mitzuteilen.
+<sup>3</sup> …[^art_265d-3]
 
 [^art_265d-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^art_265d-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^art_265d-3]: Aufgehoben durch Ziff. I des BG vom 17. Juni 2016 (Adoption), mit Wirkung seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
 ###### B. Adoption einer volljährigen Person
 
 ###### Art. 266[^art_266-1]
 
-<sup>1</sup> Fehlen Nachkommen, so darf eine volljährige Person adoptiert werden:[^art_266-2]
+<sup>1</sup> Eine volljährige Person darf adoptiert werden, wenn:
 
-- 1. wenn sie infolge körperlicher oder geistiger Gebrechen dauernd hilfsbedürftig ist und die Adoptiveltern ihr während wenigstens fünf Jahren Pflege erwiesen haben,
-- 2. [^art_266-3] wenn ihr während ihrer Minderjährigkeit die Adoptiveltern wenigstens fünf Jahre lang Pflege und Erziehung erwiesen haben,
-- 3. wenn andere wichtige Gründe vorliegen und die zu adoptierende Person während wenigstens fünf Jahren mit den Adoptiveltern in Hausgemeinschaft gelebt hat.
+- 1. sie aus körperlichen, geistigen oder psychischen Gründen dauernd hilfsbedürftig ist und die adoptionswilligen Personen ihr während mindestens eines Jahres Pflege erwiesen haben;
+- 2. die adoptionswilligen Personen ihr während ihrer Minderjährigkeit mindestens ein Jahr lang Pflege und Erziehung erwiesen haben; oder
+- 3. andere wichtige Gründe vorliegen und sie während mindestens eines Jahres mit den adoptionswilligen Personen im gleichen Haushalt gelebt hat.
 
-<sup>2</sup> Eine verheiratete Person kann nur mit Zustimmung ihres Ehegatten adoptiert werden.
+<sup>2</sup> Im Übrigen sind die Bestimmungen über die Adoption Minderjähriger sinngemäss anwendbar; ausgenommen davon ist die Bestimmung über die Zustimmung der Eltern.
 
-<sup>3</sup> Im Übrigen sind die Bestimmungen über die Adoption Minderjähriger sinngemäss anwendbar.[^art_266-4]
+[^art_266-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
-[^art_266-1]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^art_266-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^art_266-3]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^art_266-4]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-
-###### C. Wirkung
+###### C. Wirkungen
 
 ###### I. Im Allgemeinen
 
 ###### Art. 267[^art_267-1]
 
-<sup>1</sup> Das Adoptivkind erhält die Rechtsstellung eines Kindes der Adoptiveltern.
+<sup>1</sup> Das Adoptivkind erhält die Rechtsstellung eines Kindes der adoptierenden Personen.
 
-<sup>2</sup> Das bisherige Kindesverhältnis erlischt; vorbehalten bleibt es zum Elternteil, der mit dem Adoptierenden verheiratet ist.
+<sup>2</sup> Das bisherige Kindesverhältnis erlischt.
 
-<sup>3</sup> Bei der Adoption kann dem Kind ein neuer Vorname gegeben werden.
+<sup>3</sup> Das Kindesverhältnis erlischt nicht zum Elternteil, der mit der adoptierenden Person:
 
-[^art_267-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+- 1. verheiratet ist;
+- 2. in eingetragener Partnerschaft lebt;
+- 3. eine faktische Lebensgemeinschaft führt.
 
-###### II. Bürgerrecht
+[^art_267-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+
+###### II. Name
 
 ###### Art. 267*a*[^art_267a-1]
 
-<sup>1</sup> Das minderjährige Kind erhält anstelle seines bisherigen Kantons- und Gemeindebürgerrechts dasjenige des Adoptivelternteils, dessen Namen es trägt.
+<sup>1</sup> Bei der gemeinschaftlichen Adoption und bei der Einzeladoption kann dem minderjährigen Kind ein neuer Vorname gegeben werden, wenn achtenswerte Gründe vorliegen. Vorher wird das Kind durch die zuständige Behörde oder eine beauftragte Drittperson in geeigneter Weise persönlich angehört, sofern sein Alter oder andere wichtige Gründe nicht dagegen sprechen. Ist das Kind mindestens zwölf Jahre alt, so bedarf die Änderung seiner Zustimmung.
 
-<sup>2</sup> Adoptiert ein Ehegatte das minderjährige Kind des andern, so hat dieses das Kantons- und Gemeindebürgerrecht des Elternteils, dessen Namen es trägt.
+<sup>2</sup> Der Name des Kindes bestimmt sich nach den Bestimmungen über die Wirkungen des Kindesverhältnisses. Diese gelten bei der Adoption des Kindes durch die eingetragene Partnerin seiner Mutter oder den eingetragenen Partner seines Vaters sinngemäss.
 
-[^art_267a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+<sup>3</sup> Die zuständige Behörde kann einer zu adoptierenden volljährigen Person die Weiterführung des bisherigen Namens bewilligen, wenn achtenswerte Gründe vorliegen.
+
+<sup>4</sup> Die Namensänderung einer zu adoptierenden volljährigen Person hat keine Auswirkungen auf die Namensführung von Personen, deren Name sich aus dem bisherigen Namen der zu adoptierenden Person ableitet, es sei denn, diese stimmen einer Namensänderung ausdrücklich zu.
+
+[^art_267a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+
+###### III. Bürgerrecht
+
+###### Art. 267*b*[^art_267b-1]
+
+Das Bürgerrecht des minderjährigen Kindes bestimmt sich nach den Bestimmungen über die Wirkungen des Kindesverhältnisses.
+
+[^art_267b-1]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
 ###### D. Verfahren
 
@@ -3234,12 +3272,19 @@ Von der Zustimmung eines Elternteils kann abgesehen werden,
 
 <sup>1</sup> Die Adoption wird von der zuständigen kantonalen Behörde am Wohnsitz der Adoptiveltern ausgesprochen.
 
-<sup>2</sup> Ist das Adoptionsgesuch eingereicht, so hindert Tod oder Eintritt der Urteilsunfähigkeit des Adoptierenden die Adoption nicht, sofern deren Voraussetzungen im Übrigen nicht berührt werden.
+<sup>2</sup> Die Adoptionsvoraussetzungen müssen bereits bei der Einreichung des Gesuchs erfüllt sein.[^art_268-2]
 
-<sup>3</sup> Wird das Kind nach Einreichung des Gesuches volljährig, so bleiben die Bestimmungen über die Adoption Minderjähriger anwendbar, wenn deren Voraussetzungen vorher erfüllt waren.[^art_268-2]
+<sup>3</sup> Ist das Gesuch eingereicht, so hindert Tod oder Eintritt der Urteilsunfähigkeit der adoptierenden Person die Adoption nicht, sofern die anderen Voraussetzungen weiterhin erfüllt sind.[^art_268-3]
+
+<sup>4</sup> Wird das Kind nach Einreichung des Gesuchs volljährig, so bleiben die Bestimmungen über die Adoption Minderjähriger anwendbar, wenn deren Voraussetzungen vorher erfüllt waren.[^art_268-4]
+
+<sup>5</sup> Der Adoptionsentscheid enthält alle für die Eintragung in das Personenstandsregister erforderlichen Angaben betreffend den Vornamen, den Namen und das Bürgerrecht der adoptierten Person.[^art_268-5]
 
 [^art_268-1]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^art_268-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_268-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^art_268-3]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^art_268-4]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^art_268-5]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
 ###### II. Untersuchung
 
@@ -3247,31 +3292,103 @@ Von der Zustimmung eines Elternteils kann abgesehen werden,
 
 <sup>1</sup> Die Adoption darf erst nach umfassender Untersuchung aller wesentlichen Umstände, nötigenfalls unter Beizug von Sachverständigen, ausgesprochen werden.
 
-<sup>2</sup> Namentlich sind die Persönlichkeit und die Gesundheit der Adoptiveltern und des Adoptivkindes, ihre gegenseitige Beziehung, die erzieherische Eignung, die wirtschaftliche Lage, die Beweggründe und die Familienverhältnisse der Adoptiveltern sowie die Entwicklung des Pflegeverhältnisses abzuklären.
+<sup>2</sup> Namentlich sind die Persönlichkeit und die Gesundheit der adoptionswilligen Personen und des Kindes, ihre gegenseitige Beziehung, die erzieherische Eignung, die wirtschaftliche Lage, die Beweggründe und die Familienverhältnisse der adoptionswilligen Personen sowie die Entwicklung des Pflegeverhältnisses abzuklären.[^art_268a-2]
 
-<sup>3</sup> Haben die Adoptiveltern Nachkommen, so ist deren Einstellung zur Adoption zu würdigen.
+<sup>3</sup> …[^art_268a-3]
 
 [^art_268a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^art_268a-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^art_268a-3]: Aufgehoben durch Ziff. I des BG vom 17. Juni 2016 (Adoption), mit Wirkung seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+
+###### III. Anhörung des Kindes
+
+###### Art. 268*a*bis[^art_268abis-1]
+
+<sup>1</sup> Das Kind wird durch die für das Adoptionsverfahren zuständige kantonale Behörde oder durch eine beauftragte Drittperson in geeigneter Weise persönlich angehört, sofern sein Alter oder andere wichtige Gründe nicht dagegen sprechen.
+
+<sup>2</sup> Über die Anhörung ist Protokoll zu führen.
+
+<sup>3</sup> Das urteilsfähige Kind kann die Verweigerung der Anhörung mit Beschwerde anfechten.
+
+[^art_268abis-1]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+
+###### IV. Vertretung des Kindes
+
+###### Art. 268*a*ter[^art_268ater-1]
+
+<sup>1</sup> Die für das Adoptionsverfahren zuständige kantonale Behörde ordnet wenn nötig die Vertretung des Kindes an und bezeichnet als Vertretung eine in fürsorgerischen und rechtlichen Fragen erfahrene Person.
+
+<sup>2</sup> Stellt das urteilsfähige Kind Antrag auf eine Vertretung, so ist diese anzuordnen.
+
+<sup>3</sup> Das urteilsfähige Kind kann die Nichtanordnung mit Beschwerde anfechten.
+
+[^art_268ater-1]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+
+###### V. Würdigung der Einstellung von Angehörigen
+
+###### Art. 268*a*quater[^art_268aquater-1]
+
+<sup>1</sup> Haben die adoptionswilligen Personen Nachkommen, so ist deren Einstellung zur Adoption zu würdigen.
+
+<sup>2</sup> Vor der Adoption einer volljährigen Person zusätzlich zu würdigen ist die Einstellung:
+
+- 1. des Ehegatten oder der eingetragenen Partnerin oder des eingetragenen Partners der zu adoptierenden Person;
+- 2. der leiblichen Eltern der zu adoptierenden Person; und
+- 3. der Nachkommen der zu adoptierenden Person, sofern nicht ihr Alter oder andere wichtige Gründe dagegen sprechen.
+
+<sup>3</sup> Der Adoptionsentscheid ist diesen Personen, sofern möglich, mitzuteilen.
+
+[^art_268aquater-1]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
 ###### Dbis.Adoptionsgeheimnis
 
 ###### Art. 268*b*[^art_268b-1]
 
-Die Adoptiveltern dürfen ohne ihre Zustimmung den Eltern des Kindes nicht bekannt gegeben werden.
+<sup>1</sup> Das Adoptivkind und die Adoptiveltern haben Anspruch auf Wahrung des Adoptionsgeheimnisses.
 
-[^art_268b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+<sup>2</sup> Identifizierende Informationen über das minderjährige Kind oder über seine Adoptiveltern dürfen den leiblichen Eltern nur bekannt gegeben werden, wenn das Kind urteilsfähig ist und die Adoptiveltern sowie das Kind der Bekanntgabe zugestimmt haben.
 
-###### Dter.Auskunft über die Personalien der leiblichen Eltern
+<sup>3</sup> Identifizierende Informationen über das volljährige Kind dürfen den leiblichen Eltern sowie deren direkten Nachkommen bekannt gegeben werden, wenn das Kind der Bekanntgabe zugestimmt hat.
+
+[^art_268b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+
+###### Dter. Auskunft über die Adoption und die leiblichen Eltern und deren Nachkommen
 
 ###### Art. 268*c*[^art_268c-1]
 
-<sup>1</sup> Hat das Kind das 18. Lebensjahr vollendet, so kann es jederzeit Auskunft über die Personalien seiner leiblichen Eltern verlangen; vorher kann es Auskunft verlangen, wenn es ein schutzwürdiges Interesse hat.
+<sup>1</sup> Die Adoptiveltern haben das Kind entsprechend seinem Alter und seiner Reife über die Tatsache seiner Adoption in Kenntnis zu setzen.
 
-<sup>2</sup> Bevor die Behörde oder Stelle, welche über die gewünschten Angaben verfügt, Auskunft erteilt, informiert sie wenn möglich die leiblichen Eltern. Lehnen diese den persönlichen Kontakt ab, so ist das Kind darüber zu informieren und auf die Persönlichkeitsrechte der leiblichen Eltern aufmerksam zu machen.
+<sup>2</sup> Das minderjährige Kind hat Anspruch auf Auskunft über seine leiblichen Eltern, soweit dadurch keine Rückschlüsse auf deren Identität möglich sind. Identifizierende Informationen erhält es nur, wenn es ein schutzwürdiges Interesse nachweisen kann.
 
-<sup>3</sup> Die Kantone bezeichnen eine geeignete Stelle, welche das Kind auf Wunsch beratend unterstützt.
+<sup>3</sup> Das volljährige Kind kann jederzeit verlangen, dass ihm die Personalien seiner leiblichen Eltern und weitere Informationen über diese bekannt gegeben werden. Ausserdem kann es verlangen, dass ihm Informationen über direkte Nachkommen seiner leiblichen Eltern bekannt gegeben werden, wenn die Nachkommen volljährig sind und der Bekanntgabe zugestimmt haben.
 
-[^art_268c-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (AS 2002 3988; BBl 1999 5795).
+[^art_268c-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (AS 2002 3988; BBl 1999 5795). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+
+###### Dquater. Kantonale Auskunftsstelle und Suchdienste
+
+###### Art. 268*d*[^art_268d-1]
+
+<sup>1</sup> Auskunft über die leiblichen Eltern, über deren direkte Nachkommen sowie über das Kind erteilt die für das Adoptionsverfahren zuständige kantonale Behörde.
+
+<sup>2</sup> Die Behörde informiert die vom Auskunftsgesuch betroffene Person über das Gesuch und holt, wo nötig, deren Zustimmung zur Kontaktaufnahme mit der gesuchstellenden Person ein. Sie kann diese Aufgaben an einen spezialisierten Suchdienst übertragen.
+
+<sup>3</sup> Lehnt die vom Auskunftsgesuch betroffene Person den persönlichen Kontakt ab, so informiert die Behörde oder der beauftragte Suchdienst die gesuchstellende Person darüber und macht diese auf die Persönlichkeitsrechte der vom Auskunftsgesuch betroffenen Person aufmerksam.
+
+<sup>4</sup> Die Kantone bezeichnen eine Stelle, welche die leiblichen Eltern, deren direkte Nachkommen sowie das Kind auf Wunsch beratend unterstützt.
+
+[^art_268d-1]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+
+###### Dquinquies. Persönlicher Verkehr mit den leiblichen Eltern
+
+###### Art. 268*e*[^art_268e-1]
+
+<sup>1</sup> Die Adoptiveltern und die leiblichen Eltern können vereinbaren, dass den leiblichen Eltern ein Anspruch auf angemessenen persönlichen Verkehr mit dem minderjährigen Kind eingeräumt wird. Diese Vereinbarung sowie ihre Änderung sind der Kindesschutzbehörde am Wohnsitz des Kindes zur Genehmigung zu unterbreiten. Die Kindesschutzbehörde oder eine beauftragte Drittperson hört das Kind vor dem Entscheid in geeigneter Weise persönlich an, sofern dessen Alter oder andere wichtige Gründe nicht dagegen sprechen. Ist das Kind urteilsfähig, so bedarf die Vereinbarung seiner Zustimmung.
+
+<sup>2</sup> Ist das Kindeswohl gefährdet oder besteht Uneinigkeit über die Umsetzung der Vereinbarung, so entscheidet die Kindesschutzbehörde.
+
+<sup>3</sup> Das Kind kann den Kontakt zu den leiblichen Eltern jederzeit verweigern. Gegen seinen Willen dürfen die Adoptiveltern auch keine Informationen an die leiblichen Eltern weitergeben.
+
+[^art_268e-1]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
 ###### E. Anfechtung
 
@@ -3797,7 +3914,15 @@ Heisst das Gericht eine Vaterschaftsklage gut, so verfügt es die gemeinsame elt
 [^art_298d-1]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 [^art_298d-2]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
-###### Aquinquies. Stiefeltern
+###### Aquinquies. Veränderung der Verhältnisse nach Stiefkindadoption in faktischen Lebensgemeinschaften
+
+###### Art. 298*e*[^art_298e-1]
+
+Hat eine Person das Kind adoptiert, mit dessen Mutter oder Vater sie eine faktische Lebensgemeinschaft führt, und tritt eine wesentliche Änderung der Verhältnisse ein, so ist die Bestimmung über die Veränderung der Verhältnisse bei Anerkennung und Vaterschaftsurteil sinngemäss anwendbar.
+
+[^art_298e-1]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+
+###### Asexies. Stiefeltern
 
 ###### Art. 299[^art_299-1]
 
@@ -3805,7 +3930,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 [^art_299-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
-###### Asexies. Pflegeeltern
+###### Asepties. Pflegeeltern
 
 ###### Art. 300[^art_300-1]
 
@@ -11677,39 +11802,25 @@ Bereitet bei einer güterrechtlichen Auseinandersetzung im Zusammenhang mit dem 
 [^art_12a-2]: Art. 465 ZGB in der Fassung vom 1. Jan. 1912: <sup>1</sup> Das angenommene Kind und seine Nachkommen haben zum Annehmenden das gleiche Erbrecht wie die ehelichen Nachkommen. <sup>2</sup> Der Annehmende und seine Blutsverwandten haben kein Erbrecht gegenüber dem angenommenen Kinde.
 [^art_12a-3]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
 
-###### 2. Unterstellung unter das neue Recht
+###### 2. Hängige Verfahren
 
 ###### Art. 12*b*[^art_12b-1]
 
-<sup>1</sup> Eine nach dem bisherigen Recht ausgesprochene Adoption einer unmündigen Person kann auf gemeinsames Begehren der Adoptiveltern und des Adoptivkindes binnen fünf Jahren nach Inkrafttreten der neuen Bestimmungen diesen unterstellt werden.
+Für Adoptionsverfahren, die im Zeitpunkt des Inkrafttretens der Änderung vom 17. Juni 2016 hängig sind, gilt das neue Recht.
 
-<sup>2</sup> Der Eintritt der Mündigkeit des Adoptivkindes steht diesem Begehren nicht entgegen.
+[^art_12b-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
-<sup>3</sup> Anwendbar sind die neuen Bestimmungen über das Verfahren; die Zustimmung der Eltern ist nicht erforderlich.
-
-[^art_12b-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-
-###### 3. Adoption mündiger oder entmündigter Personen
+###### 3. Unterstellung unter das neue Recht
 
 ###### Art. 12*c*[^art_12c-1]
 
-<sup>1</sup> Eine mündige oder entmündigte Person kann nach den neuen Bestimmungen über die Adoption Unmündiger adoptiert werden, wenn das bisherige Recht die Adoption während ihrer Unmündigkeit nicht zugelassen hat, die Voraussetzungen des neuen Rechts aber damals erfüllt gewesen wären.
+Die Bestimmungen der Änderung vom 17. Juni 2016 über das Adoptionsgeheimnis, die Auskunft über die leiblichen Eltern und deren Nachkommen sowie die Möglichkeit der Vereinbarung eines persönlichen Verkehrs zwischen den leiblichen Eltern und dem Kind gelten auch für Adoptionen, die vor ihrem Inkrafttreten ausgesprochen oder im Zeitpunkt ihres Inkrafttretens hängig sind.
 
-<sup>2</sup> Die Vorschriften des bisherigen und des neuen Rechts über die Zustimmung der Eltern zur Adoption Unmündiger finden jedoch keine Anwendung.
-
-<sup>3</sup> Das Gesuch ist binnen fünf Jahren seit Inkrafttreten der neuen Bestimmungen zu stellen.
-
-[^art_12c-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-
-###### 4. Adoptionsvermittlung
+[^art_12c-1]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
 ###### Art. 12*c*bis[^art_12cbis-1]
 
-<sup>1</sup> Die von den kantonalen Aufsichtsbehörden über die Adoptionsvermittlungsstellen erteilten Bewilligungen bleiben bis zu ihrem Ablauf gültig.
-
-<sup>2</sup> Die kantonalen Aufsichtsbehörden über die Adoptionsvermittlungsstellen übermitteln der Aufsichtsbehörde des Bundes unverzüglich alle die Aufsicht und die Bewilligungsverfahren betreffenden Akten, die innerhalb der letzten fünf Jahre vor Inkrafttreten der Änderung von Artikel 269*c* vom 22. Juni 2001 angelegt worden sind.
-
-[^art_12cbis-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (AS 2002 3988; BBl 1999 5795).
+[^art_12cbis-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (AS 2002 3988; BBl 1999 5795). Aufgehoben durch Ziff. I des BG vom 17. Juni 2016 (Adoption), mit Wirkung seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
 ##### IIIter. Anfechtung der Ehelicherklärung
 
