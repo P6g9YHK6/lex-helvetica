@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20180101/it"
-version_date: "2018-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20180923/it"
+version_date: "2018-09-23"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale <br>della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 1° gennaio 2018)
+del 18 aprile 1999 (Stato 23 settembre 2018)
 
 ## Preambolo
 
@@ -951,13 +951,15 @@ La metà del prodotto netto dell’imposta di consumo sui carburanti per l’avi
 
 [^art_87bimpiego-1]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 30 set. 2016, DCF del 10 nov. 2016; RU 2017 6731; FF 2015 1717, 2016 6825, 2017 2961).
 
-##### Art. 88 Sentieri e percorsi pedonali
+##### Art. 88[^art_88sentieri-1] Sentieri, percorsi pedonali e vie ciclabili
 
-<sup>1</sup> La Confederazione emana principi sulle reti di sentieri e percorsi pedonali.
+<sup>1</sup> La Confederazione emana principi sulle reti di sentieri, percorsi pedonali e vie ciclabili.
 
-<sup>2</sup> Può sostenere e coordinare i provvedimenti dei Cantoni per la realizzazione e la manutenzione di queste reti.
+<sup>2</sup> Può sostenere e coordinare i provvedimenti dei Cantoni e di terzi per la realizzazione e la manutenzione di tali reti, nonché per informare sulle medesime. In tale contesto rispetta le competenze dei Cantoni.
 
-<sup>3</sup> Nell’adempimento dei suoi compiti, considera le reti dei sentieri e percorsi pedonali e sostituisce i percorsi e sentieri che deve sopprimere.
+<sup>3</sup> Nell’adempimento dei suoi compiti, prende in considerazione tali reti. Sostituisce i sentieri, i percorsi pedonali o le vie ciclabili che deve sopprimere.
+
+[^art_88sentieri-1]: Accettato nella votazione popolare del 23 set. 2018, in vigore dal 23 set. 2018 (DF del 13 mar. 2018, DCF del 21 gen. 2019; RU 2019 525; FF 2016 1493, 2017 5033, 2018 1549, 2019 1181).
 
 #### Sezione 6: Energia e comunicazioni
 
@@ -1353,7 +1355,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 - a. ogni progetto di ricerca presuppone che la persona che vi partecipa o la persona autorizzata dalla legge abbia dato il proprio consenso dopo essere stata sufficientemente informata; la legge può prevedere eccezioni; un rifiuto è in ogni caso vincolante;
 - b. i rischi e gli incomodi per le persone che partecipano a un progetto di ricerca non devono essere sproporzionati rispetto al beneficio che ne risulta;
-- c. un progetto di ricerca può essere effettuato con persone incapaci di discernimento soltanto se non si possono ottenere risultati equivalenti con persone capaci di discernimento; se il progetto di ricerca non lascia sperare in un be1modi devono essere ridotti al minimo;
+- c. un progetto di ricerca può essere effettuato con persone incapaci di discernimento soltanto se non si possono ottenere risultati equivalenti con persone capaci di discernimento; se il progetto di ricerca non lascia sperare in un beneficio diretto per la persona incapace di discernimento, i rischi e gli incomodi devono essere ridotti al minimo;
 - d. un esame indipendente del progetto di ricerca deve aver accertato che è garantita la tutela delle persone che vi partecipano.
 
 [^1art_118bricerca_sull_essere_umano-1]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 7 mar. 2010 (DF del 25 set. 2009, DCF del 15 apr. 2010 – RU 2010 1569; FF 2007 6099, 2009 5789, 2010 2317).
@@ -2664,7 +2666,7 @@ Autorità
 - – di ricorso in materia di programmi 93
 - – estere 56
 - – federali 143–191*a*
-- – giudiziarie 29, 29*a*, 188-191*c*
+- – giudiziarie 29, 29*a*, 188–191*c*
 
 Aviazione 87
 
@@ -3510,6 +3512,8 @@ Gruppi parlamentari
 - – diritto di iniziativa 160
 
 Guerra, prevenzione 58
+
+### H
 
 ### I
 
@@ -4390,6 +4394,7 @@ Reti
 
 - – elettroniche di telecomunicazione, giochi 106
 - – di percorsi pedonali 88
+- – vie ciclabili 88
 
 Retribuzioni 95
 
@@ -4796,7 +4801,7 @@ Tribunale federale
 - – amministrazione del 188
 - – come istanza unica 32
 - – Corte penale 191*a*
-- – in generale 188-191
+- – in generale 188–191
 - – organizzazione 188
 - – possibilità di adirlo 191
 
@@ -4910,6 +4915,8 @@ Via giudiziaria 29a
 
 Viabilità delle strade nazionali 83
 
+Vie ciclabili 88
+
 Vigilanza
 
 - – sull’amministrazione federale 187
@@ -4943,8 +4950,10 @@ Voto
 - – di Cantone 142
 - – espressione fedele del 34
 
+### <br>W
+
 ### Z
 
 Zugo, Zurigo 1
 
-Indice
+## Indice
