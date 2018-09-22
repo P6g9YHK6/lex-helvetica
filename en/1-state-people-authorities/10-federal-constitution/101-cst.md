@@ -3,8 +3,8 @@ sr: "101"
 title: "Federal Constitution of 18 April 1999 of the Swiss Confederation"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20180101/en"
-version_date: "2018-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20180923/en"
+version_date: "2018-09-23"
 type: "Federal decree subject to mandatory referendum"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,13 +13,15 @@ source_format: "pdf-a"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-# Federal Constitution of the Swiss Confederation 
-
-of 18 April 1999 (Status as of 1 January 2018)
-
-## Preamble
+# Federal Constitution
 
 In the name of Almighty God!
+
+## of the Swiss Confederation
+
+of 18 April 1999 (Status as of 23 September 2018)
+
+## Preamble
 
 The Swiss People and the Cantons,
 
@@ -35,7 +37,7 @@ and in the knowledge that only those who use their freedom remain free, and that
 
 adopt the following Constitution[^preamble-1]:
 
-[^preamble-1]: Adopted by the popular vote on 18 April 1999 (Federal Decree of 18 Dec. 1998, Federal Council Decree of 11 Aug. 1999; AS 1999 2556; BBl 1997 I 1, 1999 162 5986). 
+[^preamble-1]: Adopted by the popular vote on 18 April 1999 (FedD of 18 Dec. 1998, FCD of 11 Aug. 1999; AS 1999 2556; BBl 1997 I 1, 1999 162 5986). 
 
 ## Title 1 General Provisions
 
@@ -75,7 +77,7 @@ The National Languages are German, French, Italian, and Romansh.
 
 The principle of subsidiarity must be observed in the allocation and performance of state tasks.
 
-[^art_5a-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct. 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_5a-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct. 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ### Art. 6 Individual and collective responsibility
 
@@ -233,7 +235,7 @@ Freedom of artistic expression is guaranteed.
 
 In a legal dispute, every person has the right to have their case determined by a judicial authority. The Confederation and the Cantons may by law preclude the determination by the courts of certain exceptional categories of case.
 
-[^art_29a-1]: Adopted by the popular vote on 12 March 2000, in force since 1 Jan. 2007 (Federal Decree of 8 Oct. 1999, Federal Council Decree of 17 May 2000, Federal Decree of 8 March 2005; AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202). 
+[^art_29a-1]: Adopted by the popular vote on 12 March 2000, in force since 1 Jan. 2007 (FedD of 8 Oct. 1999, FCD of 17 May 2000, FedD of 8 March 2005; AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202). 
 
 ### Art. 30 Judicial proceedings
 
@@ -310,7 +312,7 @@ In a legal dispute, every person has the right to have their case determined by 
 - a. third generation immigrants;
 - b. stateless children.[^art_38-1]
 
-[^art_38-1]: Adopted by the popular vote on 12 Feb. 2017, in force since 12 Feb. 2017 (Federal Decree of 30 Sept. 2016, Federal Council Decree of 13 April 2017 – AS 2017 2643; BBl 2015 769 1327, 2017 3387). 
+[^art_38-1]: Adopted by the popular vote on 12 Feb. 2017, in force since 12 Feb. 2017 (FedD of 30 Sept. 2016, FCD of 13 April 2017 – AS 2017 2643; BBl 2015 769 1327, 2017 3387). 
 
 ### Art. 39 Exercise of political rights
 
@@ -340,23 +342,19 @@ In a legal dispute, every person has the right to have their case determined by 
 - d. every person who is fit to work can earn their living by working under fair conditions;
 - e. any person seeking accommodation for themselves and their family can find suitable accommodation on reasonable terms;
 - f. children and young people as well as persons of employable age can obtain an education and undergo basic and advanced training in accordance with their abilities;
-- g. children and young people are encouraged to develop into independent and socially responsible people and are supported in their social, cultural and political integration.
+- g. children and young people are encouraged to develop into independent and socially responsible people and are supported in their social, cultural and poobjectives. litical integration.
 
 <sup>2</sup> The Confederation and Cantons shall endeavour to ensure that every person is protected against the economic consequences of old-age, invalidity, illness, accident, unemployment, maternity, being orphaned and being widowed.
 
 <sup>3</sup> They shall endeavour to achieve these social objectives within the scope of their constitutional powers and the resources available to them.
 
-<sup>4</sup> No direct right to state benefits may be established on the basis of these social objectives.
+<sup>4</sup> No direct right to state benefits may be established on the basis of these social
 
 ## Title 3 Confederation, Cantons and Communes Chapter 1 Relations between the Confederation and the Cantons Section 1 Duties of the Confederation and the Cantons 
 
 ### Art. 42 Duties of the Confederation
 
 <sup>1</sup> The Confederation shall fulfil the duties that are assigned to it by Federal Constitution.
-
-<sup>2</sup> …[^art_42-1]
-
-[^art_42-1]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2008 (Federal Decree of 3 Oct. 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ### Art. 43 Duties of the Cantons
 
@@ -374,7 +372,7 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>5</sup> State tasks must be fulfilled economically and in accordance with demand.
 
-[^art_43a-1]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_43a-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ## Section 2 Cooperation between the Confederation and the Cantons
 
@@ -396,12 +394,11 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>1</sup> The Cantons shall implement federal law in accordance with the Federal Constitution and federal legislation.
 
-<sup>2</sup> The Confederation and the Cantons may together agree that the Cantons should achieve specific goals in the implementation of federal law and may to this end conduct programmes that receive financial support from the Confederation.[^art_46-1]
+<sup>2</sup> The Confederation and the Cantons may together agree that the Cantons should achieve specific goals in the implementation of federal law and may to this end conduct programmes that receive financial support from the Confederation.<sup>7</sup>
 
-<sup>3</sup> The Confederation shall allow the Cantons all possible discretion to organise their own affairs and shall take account of cantonal particularities.[^art_46-2]
+<sup>3</sup> The Confederation shall allow the Cantons all possible discretion to organise their own affairs and shall take account of cantonal particularities.[^art_46-1]
 
-[^art_46-1]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
-[^art_46-2]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_46-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ### Art. 47 Autonomy of the Cantons
 
@@ -409,7 +406,7 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>2</sup> It shall leave the Cantons sufficient tasks of their own and respect their organisational autonomy. It shall leave the Cantons with sufficient sources of finance and contribute towards ensuring that they have the financial resources required to fulfil their tasks.[^art_47-1]
 
-[^art_47-1]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_47-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ### Art. 48 Intercantonal agreements
 
@@ -424,9 +421,10 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 - a. has been approved under the same procedure that applies to other legislation;
 - b. determines the basic content of the provisions.[^art_48-1]
 
-<sup>5</sup> The Cantons shall comply with intercantonal law.<sup>11</sup>
+<sup>5</sup> The Cantons shall comply with intercantonal law.[^art_48-2]
 
-[^art_48-1]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_48-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_48-2]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ### Art. 48a[^art_48a-1] Declaration of general application and requirement of participation
 
@@ -446,9 +444,9 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>3</sup> The law shall specify the requirements for a declaration of general application and for a participation requirement and regulate the procedure.
 
-[^art_48a-1]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
-[^art_48a-2]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
-[^art_48a-3]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_48a-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_48a-2]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_48a-3]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
 
 ### Art. 49 Precedence of and compliance with federal law
 
@@ -482,13 +480,15 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 ### Art. 53 Number and territory of the Cantons
 
+Cantons concerned.
+
 <sup>1</sup> The Confederation shall protect the existence and territory of the Cantons.
 
 <sup>2</sup> Any change in the number of Cantons requires the consent of the citizens and the Cantons concerned together with the consent of the People and the Cantons.
 
 <sup>3</sup> Any change in territory between Cantons requires the consent both of the Cantons concerned and of their citizens as well as the approval of the Federal Assembly in the form of a Federal Decree.
 
-<sup>4</sup> Inter-cantonal boundary adjustments may be made by agreement between the Cantons concerned.
+<sup>4</sup> Inter-cantonal boundary adjustments may be made by agreement between the
 
 ## Chapter 2 Powers Section 1 Relations with Foreign States 
 
@@ -532,7 +532,7 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>3</sup> The deployment of the armed forces is the responsibility of the Confederation.[^art_58-1]
 
-[^art_58-1]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_58-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ### Art. 59 Military service and alternative service
 
@@ -554,7 +554,7 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>3</sup> The Confederation may, in return for appropriate compensation, take over the running of cantonal military installations
 
-[^art_60-1]: Repealed by the popular vote on 28 Nov 2004, with effect from 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_60-1]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ### Art. 61 Civil defence
 
@@ -578,7 +578,7 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>3</sup> They shall ensure in the fulfilment of their duties[^art_61a-2] that general and vocational courses of study achieve equal recognition in society.
 
-[^art_61a-1]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_61a-1]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
 [^art_61a-2]: Revised by the Editing Committee of the Federal Assembly, Art. 58 para. 1 ParlA (SR 171.10). * With transitional provision. 
 
 ### Art. 62 School education<sup>*</sup>
@@ -595,11 +595,11 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>6</sup> The Cantons shall participate in the drafting of federal legislation on school education that affects cantonal responsibilities, and special account shall be taken of their opinions.[^art_62-5]
 
-[^art_62-1]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
-[^art_62-2]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
-[^art_62-3]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
-[^art_62-4]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
-[^art_62-5]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_62-1]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_62-2]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_62-3]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_62-4]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_62-5]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
 
 ### Art. 63[^art_63-1] Vocational and professional education and training
 
@@ -607,7 +607,7 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>2</sup> It shall encourage the provision of a diverse and accessible range of courses in vocational and professional education and training.
 
-[^art_63-1]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_63-1]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
 
 ### Art. 63a[^art_63a-1] Higher education institutions
 
@@ -621,7 +621,7 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>5</sup> If the Confederation and the Cantons fail to reach their common goals by means of coordination, the Confederation shall issue regulations on levels of studies and the transition from one level to another, on postgraduate education and on the recognition of institutions and qualifications. In addition, the Confederation may impose standard funding principles for subsidising of universities, and may make subsidies contingent on universities sharing particularly cost-intensive activities.
 
-[^art_63a-1]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_63a-1]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
 
 ### Art. 64 Research
 
@@ -631,8 +631,8 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>3</sup> It may establish, take over or run research institutes.
 
-[^art_64-1]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
-[^art_64-2]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_64-1]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_64-2]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
 
 ### Art. 64a[^art_64a-1] Continuing education and training
 
@@ -642,7 +642,7 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>3</sup> The law shall specify the fields of and the criteria for such promotion.
 
-[^art_64a-1]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_64a-1]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
 
 ### Art. 65 Statistics
 
@@ -650,7 +650,7 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>2</sup> It may issue regulations on the harmonisation and maintenance of official registers in order to reduce the cost of compiling data.
 
-[^art_65-1]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_65-1]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
 
 ### Art. 66 Education grants[^art_66-1]
 
@@ -658,8 +658,8 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>2</sup> It may also supplement cantonal measures while preserving cantonal autonomy in education matters by taking its own measures to promote education.
 
-[^art_66-1]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
-[^art_66-2]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_66-1]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_66-2]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
 
 ### Art. 67 Encouragement of children and young people[^art_67-1]
 
@@ -667,8 +667,8 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>2</sup> The Confederation may supplement cantonal measures by supporting extracurricular work with children and young people.[^art_67-2]
 
-[^art_67-1]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
-[^art_67-2]: Adopted by the popular vote on 21 May 2006 (Federal Decree of 16 Dec. 2005, Federal Council Decree of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_67-1]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
+[^art_67-2]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725). 
 
 ### Art. 67a[^art_67a-1] Musical education
 
@@ -678,7 +678,7 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>3</sup> In consultation with the Cantons, the Confederation shall set out principles to help young people to engage in musical activities and to encourage musically gifted persons.
 
-[^art_67a-1]: Adopted by the popular vote on 23 Sept. 2012, in force since 23 Sept. 2012 (Federal Decree of 15 March 2012, Federal Council Decree of 29 Jan. 2013; AS 2013 435; BBl 2009 613, 2010 1, 2012 3443 6899, 2013 1135). 
+[^art_67a-1]: Adopted by the popular vote on 23 Sept. 2012, in force since 23 Sept. 2012 (FedD of 15 March 2012, FCD of 29 Jan. 2013; AS 2013 435; BBl 2009 613, 2010 1, 2012 3443 6899, 2013 1135). 
 
 ### Art. 68 Sport
 
@@ -722,7 +722,7 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 
 <sup>3</sup> The construction of minarets is prohibited.[^art_72-1]
 
-[^art_72-1]: Adopted by the popular vote on 29 Nov. 2009, in force since 29 Nov. 2009 (Federal Decree of 12 June 2009, Federal Council Decree of 5 May 2010; AS 2010 2161; BBl 2008 6851 7603, 2009 4381, 2010 3437). 
+[^art_72-1]: Adopted by the popular vote on 29 Nov. 2009, in force since 29 Nov. 2009 (FedD of 12 June 2009, FCD of 5 May 2010; AS 2010 2161; BBl 2008 6851 7603, 2009 4381, 2010 3437). 
 
 ## Section 4 Environment and Spatial Planning
 
@@ -754,7 +754,7 @@ The Confederation and the Cantons shall endeavour to achieve a balanced and sust
 
 <sup>3</sup> It may issue regulations on the harmonisation of official information relating to the land.
 
-[^art_75a-1]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_75a-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ### Art. 75b[^art_75b-1] Second homes<sup>*</sup>
 
@@ -762,7 +762,7 @@ The Confederation and the Cantons shall endeavour to achieve a balanced and sust
 
 <sup>2</sup> The law shall require communes to publish their first home percentage plan and a detailed report on its implementation every year.
 
-[^art_75b-1]: Adopted by the popular vote on 11 March 2012, in force since 11 March 2012 (Federal Decree of 17 June 2011, Federal Council Decree of 20 June 2012; AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623). * With transitional provision. 
+[^art_75b-1]: Adopted by the popular vote on 11 March 2012, in force since 11 March 2012 (FedD of 17 June 2011, FCD of 20 June 2012; AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623). * With transitional provision. 
 
 ### Art. 76 Water
 
@@ -829,7 +829,7 @@ The Confederation may in the interests of the country as a whole or a large part
 
 <sup>2</sup> The costs of public transport shall be covered to an appropriate extent by the prices paid by users.
 
-[^art_81a-1]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (Federal Decree of 20 June 2013, Federal Council Decree of 13 May 2014, Federal Council Decree of 2 June 2014, Federal Council Decree of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117). 
+[^art_81a-1]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117). 
 
 ### Art. 82 Road transport
 
@@ -845,7 +845,7 @@ The Confederation may in the interests of the country as a whole or a large part
 
 2 The Confederation shall ensure the construction of a network of national highways and guarantee that they remain useable. It shall construct, operate and maintain the national highways. It shall bear the costs thereof. It may assign this task wholly or partly to public or private bodies or combined public-private bodies.
 
-[^art_83-1]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (Federal Decree of 30 Sept. 2016, Federal Council Decree of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). * With transitional provision 
+[^art_83-1]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). * With transitional provision * With transitional provision 
 
 ### Art. 84 Alpine transit traffic<sup>*</sup>
 
@@ -863,13 +863,13 @@ The Confederation may in the interests of the country as a whole or a large part
 
 <sup>3</sup> The Cantons are entitled to a share of the net revenue. In the assessment of the shares allocated, the particular consequences that levying the charge have for mountainous and remote regions shall be taken into account.
 
-[^art_85-1]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (Federal Decree of 20 June 2013, Federal Council Decree of 13 May 2014, Federal Council Decree of 2 June 2014, Federal Council Decree of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117). 
+[^art_85-1]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117). 
 
 ### Art. 85a[^art_85a-1] Charge for using the national highways
 
 The Confederation shall levy a charge for the use of the national highways by motor vehicles and trailers that are not liable to pay the heavy vehicle charge.
 
-[^art_85a-1]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (Federal Decree of 30 Sept. 2016, Federal Council Decree of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
+[^art_85a-1]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
 
 ### Art. 86[^art_86-1] Use of charges for tasks and costs in connection with road transport<sup>*</sup>
 
@@ -879,7 +879,8 @@ The Confederation shall levy a charge for the use of the national highways by mo
 
 - a. the net proceeds of the national highways charge in accordance with Article 85a;
 - b. the net proceeds of the special consumption tax in accordance with Article 131 paragraph 1 letter d;
-- c. the net proceeds of the surcharge in accordance with Article 131 paragraph 2 letter a; d. the net proceeds of the charge in accordance with Article 131 paragraph 2 letter b;
+- c. the net proceeds of the surcharge in accordance with Article 131 paragraph 2 letter a;
+- d. the net proceeds of the charge in accordance with Article 131 paragraph 2 letter b;
 - e. a percentage of the net proceeds from the consumption tax on all motor fuels, with the exception of aviation fuels, in accordance with Article 131 paragraph 1 letter e; this shall amount to 9 per cent each of the net proceeds under letter c and 9 per cent of one half of the net proceeds of the consumption tax on all motor fuels, with the exception of aviation fuels, but no more than 310 million francs per year; the indexation of this amount shall be regulated by law;
 - f. in general, 10 per cent of the net proceeds of consumption tax on all motor fuels, with the exception of aviation fuels, in accordance with Article 131 paragraph 1 letter e;
 - g.[^art_86-2] …
@@ -899,9 +900,9 @@ The Confederation shall levy a charge for the use of the national highways by mo
 
 <sup>5</sup> Where the special finance programme has a proven need and in order to form appropriate reserves in the special finance programme, proceeds from the consumption tax in accordance with Article 131 paragraph 1 letter d shall be allocated to the special finance programme instead of the fund.
 
-[^art_86-1]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (Federal Decree of 30 Sept. 2016, Federal Council Decree of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). * With transitional provision. 
+[^art_86-1]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). * With transitional provision. 
 [^art_86-2]: Comes into force on 1 Jan. 2020. 
-[^art_86-3]: Comes into force on 1 Jan. 2020. 
+[^art_86-3]: Comes into force on 1 Jan. 2020. * With transitional provision 
 
 ### Art. 87 Railways and other modes of transport<sup>*</sup>
 
@@ -922,7 +923,7 @@ The legislation on rail transport, cableways, shipping, aviation and space trave
 
 <sup>4</sup> The law may provide for additional financing from third parties.
 
-[^art_87a-1]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (Federal Decree of 20 June 2013, Federal Council Decree of 13 May 2014, Federal Council Decree of 2 June 2014, Federal Council Decree of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117). * With transitional provision. 
+[^art_87a-1]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117). * With transitional provision. 
 
 ### Art. 87b[^art_87b-1] Use of charges for tasks and costs in connection with air traffic
 
@@ -932,15 +933,17 @@ One half of the net proceeds of the consumption tax on aviation fuels and the su
 - b. contributions towards security measures to protect against unlawful acts against air traffic, and in particular against terrorist attacks and the hijacking of aircraft, insofar as such measures are not the responsibility of national authorities;
 - c. contributions towards measures to ensure a high technical level of safety in air traffic.
 
-[^art_87b-1]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (Federal Decree of 30 Sept. 2016, Federal Council Decree of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
+[^art_87b-1]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
 
-### Art. 88 Footpaths and hiking trails
+### Art. 88[^art_88-1] Footpaths, hiking trails and cycle paths
 
-<sup>1</sup> The Confederation shall lay down principles with regard to the network of footpaths and hiking trails.
+<sup>1</sup> The Confederation shall lay down principles with regard to the network of footpaths, hiking trails and cycle paths.
 
-<sup>2</sup> It may support and coordinate cantonal measures to construct and maintain such networks.
+<sup>2</sup> It may support and coordinate measures by the cantons and third parties to construct and maintain such networks and to provide information about them. In doing so, it shall respect the powers of the cantons.
 
-<sup>3</sup> It shall take account of the network of footpaths and hiking trails in the fulfilment of its duties and shall replace paths and trails that it has to close.
+<sup>3</sup> It shall take account of these networks in the fulfilment of its duties. It shall replace paths and trails that it has to close.
+
+[^art_88-1]: Adopted by the popular vote on 23 Sept. 2018, in force since 23 Sept. 2018 (FedD of 13 March 2018, FCD of 21 Jan. 2019 – AS 2019 525; BBl 2016 1791, 2017 5901, 2018 1859, 2019 1311). 
 
 ## Section 6 Energy and Communications
 
@@ -976,13 +979,13 @@ The Confederation is responsible for legislation in the field of nuclear energy.
 
 <sup>1</sup> The Confederation is responsible for legislation on radio and television as well as on other forms of public broadcasting of features and information.
 
-<sup>2</sup> Radio and television shall contribute to education and cultural development, to the free shaping of opinion and to entertainment. They shall take account of the particularities of the country and the needs of the Cantons. They shall present events accurately and allow a diversity of opinions to be expressed appropriately.
+<sup>2</sup> Radio and television shall contribute to education and cultural development, to the authority. free shaping of opinion and to entertainment. They shall take account of the particularities of the country and the needs of the Cantons. They shall present events accurately and allow a diversity of opinions to be expressed appropriately.
 
 <sup>3</sup> The independence of radio and television as well as their autonomy in deciding on programming is guaranteed.
 
 <sup>4</sup> Account must be taken of the role and duties of other media, in particular the press.
 
-<sup>5</sup> Complaints about programmes may be submitted to an independent complaints authority.
+<sup>5</sup> Complaints about programmes may be submitted to an independent complaints
 
 ## Section 7 The Economy
 
@@ -1007,9 +1010,9 @@ The Confederation is responsible for legislation in the field of nuclear energy.
 - a. the general meeting votes on an annual basis on the total amount of all remuneration (money and the value of benefits in kind) given to the board of directors, the executive board and the board of advisors. It elects on an annual basis the president of the board of directors, the individual members of the board of directors and the remuneration committee, and the independent representatives of voting rights. Pension funds vote in the interests of their insured members and disclose how they have voted. Shareholders may vote remotely online; they may not be represented by a governing officer of the company or by a custodian bank;
 - b. the governing officers may not be given severance or similar payments, advance payments, bonuses for company purchases and sales, additional contracts as consultants to or employees of other companies in the group. The management of the company may not be delegated to a legal entity;
 - c. the articles of association regulate the amount of credits, loans and pensions payable to governing officers, their profit-sharing and equity participation plans and the number of mandates they may accept outside the group, as well as the duration of employment contracts of members of the executive board;
-- d. Persons violating the provisions under letters a-c are liable to a custodial sentence not exceeding three years and to a monetary penalty not exceeding six times their annual remuneration.[^art_95-1]
+- d. persons violating the provisions under letters a-c are liable to a custodial sentence not exceeding three years and to a monetary penalty not exceeding six times their annual remuneration.[^art_95-1]
 
-[^art_95-1]: Adopted by the popular vote on 3 March 2013, in force since 3 March 2013 (Federal Council Decree of 15 Nov. 2012 and 30 April 2013; AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129). 
+[^art_95-1]: Adopted by the popular vote on 3 March 2013, in force since 3 March 2013 (FCD of 15 Nov. 2012 and 30 April 2013; AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129). 
 
 ### Art. 96 Competition policy
 
@@ -1107,7 +1110,7 @@ In order to guarantee the supply of food to the population, the Confederation sh
 - d.  cross-border trade relations that contribute to the sustainable development of the agriculture and food sector;
 - e.  using food in a way that conserves natural resources.
 
-[^art_104a-1]: Adopted by the popular vote on 24. Sept. 2017, in force since 24 Sept. 2017 (Federal Decree of 14 March 2017, Federal Council Decree of 30 Nov. 2017 – AS 2017 6735; BBl 2014 6135, 2015 5753, 2017 2495 7829). 
+[^art_104a-1]: Adopted by the popular vote on 24. Sept. 2017, in force since 24 Sept. 2017 (FedD of 14 March 2017, FCD of 30 Nov. 2017 – AS 2017 6735; BBl 2014 6135, 2015 5753, 2017 2495 7829). 
 
 ### Art. 105 Alcohol
 
@@ -1133,7 +1136,7 @@ The legislation on the manufacture, import, rectification and sale of alcohol ob
 
 <sup>7</sup> The Confederation and the cantons shall coordinate their efforts to fulfil their tasks. To this end the law shall establish a joint body, one half of whose members shall be from the federal implementing bodies and the other half from the cantonal implementing bodies.
 
-[^art_106-1]: Adopted by the popular vote on 11 March 2012, in force since 11 March 2012 (Federal Decree of 29 Sept. 2011, Federal Council Decree of 20 June 2012; AS 2012 3629; BBl 2009 7019, 2010 7961, 2012 6623). 
+[^art_106-1]: Adopted by the popular vote on 11 March 2012, in force since 11 March 2012 (FedD of 29 Sept. 2011, FCD of 20 June 2012; AS 2012 3629; BBl 2009 7019, 2010 7961, 2012 6623). 
 
 ### Art. 107 Weapons and war material
 
@@ -1188,10 +1191,7 @@ The legislation on the manufacture, import, rectification and sale of alcohol ob
 
 <sup>2</sup> In doing so, it shall adhere to the following principles:
 
-- a. the insurance is compulsory;
-
-a<sup>bis</sup>.[^art_112-1] it provides cash and non-cash benefits;
-
+- a. the insurance is compulsory; a<sup>bis</sup>.[^art_112-1] it provides cash and non-cash benefits;
 - b. pensions must be sufficient to cover basic living expenses adequately;
 - c. the maximum pension must not be more than twice the minimum pension;
 - d. pensions must as a minimum be adjusted in line with price trends.
@@ -1205,9 +1205,12 @@ a<sup>bis</sup>.[^art_112-1] it provides cash and non-cash benefits;
 
 <sup>5</sup> The subsidies from the Confederation shall in the first place be funded from the net proceeds of the tax on tobacco, the tax on distilled spirits and the tax on the revenues from gaming houses.
 
-[^art_112-1]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct. 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
-[^art_112-2]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct. 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
-[^art_112-3]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct. 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+<sup>6</sup> …[^art_112-4]
+
+[^art_112-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct. 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_112-2]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct. 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_112-3]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct. 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_112-4]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ### Art. 112a[^art_112a-1] Supplementary benefits
 
@@ -1215,7 +1218,7 @@ a<sup>bis</sup>.[^art_112-1] it provides cash and non-cash benefits;
 
 <sup>2</sup> The law determines the extent of the supplementary benefits as well as the tasks and responsibilities of the Confederation and Cantons.
 
-[^art_112a-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct. 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_112a-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct. 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ### Art. 112b[^art_112b-1] Promoting the rehabilitation of people eligible for invalidity
 
@@ -1227,7 +1230,7 @@ benefits<sup>*</sup>
 
 <sup>3</sup> The law determines the goals of rehabilitation and the principles and criteria.
 
-[^art_112b-1]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). * With transitional provision. 
+[^art_112b-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). * With transitional provision. 
 
 ### Art. 112c[^art_112c-1] Aid for elderly people and people with disabilities<sup>*</sup>
 
@@ -1235,7 +1238,7 @@ benefits<sup>*</sup>
 
 <sup>2</sup> The Confederation shall support national efforts for the benefit of elderly people and people with disabilities. For this purpose, it may use resources from the Old-age, Survivors and Invalidity Insurance.
 
-[^art_112c-1]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). * With transitional provision. * With transitional provision 
+[^art_112c-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). * With transitional provision. * With transitional provision 
 
 ### Art. 113 Occupational pension scheme<sup>*</sup>
 
@@ -1243,7 +1246,8 @@ benefits<sup>*</sup>
 
 <sup>2</sup> In doing so, it shall adhere to the following principles:
 
-- a. the occupational pension scheme, together with the Old-age, Survivors’ and Invalidity Insurance, enables the insured person to maintain his or her previous lifestyle in an appropriate manner. b. the occupational pension scheme is compulsory for employees; the law may provide for exceptions.
+- a. the occupational pension scheme, together with the Old-age, Survivors’ and Invalidity Insurance, enables the insured person to maintain his or her previous lifestyle in an appropriate manner.
+- b. the occupational pension scheme is compulsory for employees; the law may provide for exceptions.
 - c. employers shall insure their employees with a pension institution; if required, the Confederation shall make it possible for employees to be insured with a federal pension institution.
 - d. self-employed persons may insure themselves on a voluntary basis with a pension institution.
 - e. for specific groups of self-employed persons, the Confederation may declare the occupational pension scheme to be compulsory, either in general terms or for individual risks only.
@@ -1297,7 +1301,7 @@ Persons in need shall be supported by their Canton of residence. The Confederati
 - a. basic and continuing education and training for family medicine professions and the requirements for practising these professions;
 - b. appropriate remuneration for family medicine services.
 
-[^art_117a-1]: Adopted by the popular vote on 18 May 2014, in force since 18 May 2014 (Federal Decree of 19 Sept. 2013, Federal Council Decree of 18 Aug. 2014; AS 2014 2769; BBl 2010 2939, 2011 7553, 2013 7347, 2014 6349). 
+[^art_117a-1]: Adopted by the popular vote on 18 May 2014, in force since 18 May 2014 (FedD of 19 Sept. 2013, FCD of 18 Aug. 2014; AS 2014 2769; BBl 2010 2939, 2011 7553, 2013 7347, 2014 6349). 
 
 ### Art. 118 Health protection
 
@@ -1313,7 +1317,7 @@ Persons in need shall be supported by their Canton of residence. The Confederati
 
 The Confederation and the Cantons shall within the scope of their powers ensure that consideration is given to complementary medicine.
 
-[^art_118a-1]: Adopted by the popular vote on 17 May 2009 (Federal Decree of 3 Oct. 2008, Federal Council Decree of 21 Oct. 2009; AS 2009 5325; BBl 2005 6001, 2006 7591, 2008 8229, 2009 7539). 
+[^art_118a-1]: Adopted by the popular vote on 17 May 2009, in force since 17 May 2009 (FedD of 3 Oct. 2008, FCD of 21 Oct. 2009; AS 2009 5325; BBl 2005 6001, 2006 7591, 2008 8229, 2009 7539). 
 
 ### Art. 118b[^art_118b-1] Research on human beings
 
@@ -1326,7 +1330,7 @@ The Confederation and the Cantons shall within the scope of their powers ensure 
 - c. A research project involving persons lacking the capacity to consent may be conducted only if findings of equal value cannot be obtained from research involving persons who have the capacity to consent. If the research project is not expected to bring any immediate benefit to the persons lacking the capacity to consent, the risks and stress must be minimal.
 - d. An independent assessment of the research project must have determined that the safety of the participants is guaranteed.
 
-[^art_118b-1]: Adopted by the popular vote on 7 March 2010, in force since 7 March 2010 (Federal Decree of 25 Sept. 2009, Federal Council Decree of 15 April 2010; AS 2010 1569; BBl 2007 6713, 2009 6649, 2010 2625). 
+[^art_118b-1]: Adopted by the popular vote on 7 March 2010, in force since 7 March 2010 (FedD of 25 Sept. 2009, FCD of 15 April 2010; AS 2010 1569; BBl 2007 6713, 2009 6649, 2010 2625). 
 
 ### Art. 119 Reproductive medicine and gene technology involving human
 
@@ -1344,7 +1348,7 @@ beings
 - f. The genetic material of a person may be analysed, registered or made public only with the consent of the person concerned or if the law so provides.
 - g. Every person shall have access to data relating to their ancestry.
 
-[^art_119-1]: Adopted by the popular vote on 14 June 2015, in force since 14 June 2015 (Federal Decree of 12 Dec. 2014, Federal Council Decree of 21 Aug. 2015; AS 2015 2887; BBl 2013 5853, 2014 9675, 2015 6313). 
+[^art_119-1]: Adopted by the popular vote on 14 June 2015, in force since 14 June 2015 (FedD of 12 Dec. 2014, FCD of 21 Aug. 2015; AS 2015 2887; BBl 2013 5853, 2014 9675, 2015 6313). 
 
 ### Art. 119a[^art_119a-1] Transplant medicine
 
@@ -1354,7 +1358,7 @@ beings
 
 <sup>3</sup> Any donation of human organs, tissue and cells must be free of charge. The trade in human organs is prohibited.
 
-[^art_119a-1]: Adopted by the popular vote on 7 Feb. 1999 (Federal Decree of 26 June 1998, Federal Council Decree of 23 March 1999; AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768). * With transitional provision * With transitional provision. 
+[^art_119a-1]: Adopted by the popular vote on 7 Feb. 1999, in force since 1 Jan 2000 (FedD of 26 June 1998, FCD of 23 March 1999; AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768). * With transitional provision * With transitional provision. 
 
 ### Art. 120 Non-human gene technology<sup>*</sup>
 
@@ -1364,7 +1368,7 @@ beings
 
 ## Section 9 Residence and Permanent Settlement of Foreign Nationals
 
-### Art. 121 Legislation on foreign nationals and asylum<sup>*62</sup>
+### Art. 121 Legislation on foreign nationals and asylum<sup>* 63</sup>
 
 <sup>1</sup> The Confederation is responsible for legislation on entry to and exit from Switzerland, the residence and the permanent settlement of foreign nationals and on the granting of asylum.
 
@@ -1381,10 +1385,10 @@ beings
 
 <sup>6</sup> Any person who fails to comply with the ban on entry or otherwise enters Switzerland illegally commits an offence. The legislature shall issue the relevant provisions.[^art_121-4]
 
-[^art_121-1]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (Federal Decree of 18 June 2010, Federal Council Decree of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771). 
-[^art_121-2]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (Federal Decree of 18 June 2010, Federal Council Decree of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771). 
-[^art_121-3]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (Federal Decree of 18 June 2010, Federal Council Decree of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771). 
-[^art_121-4]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (Federal Decree of 18 June 2010, Federal Council Decree of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771). 
+[^art_121-1]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (FedD of 18 June 2010, FCD of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771). 
+[^art_121-2]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (FedD of 18 June 2010, FCD of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771). 
+[^art_121-3]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (FedD of 18 June 2010, FCD of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771). 
+[^art_121-4]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (FedD of 18 June 2010, FCD of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771). 
 
 ### Art. 121a[^art_121a-1] Control of immigration<sup>*</sup>
 
@@ -1398,7 +1402,7 @@ beings
 
 <sup>5</sup> The law shall regulate the details.
 
-[^art_121a-1]: Adopted by the popular vote on 9 Feb. 2014, in force since 9 Feb. 2014 (Federal Decree of 27 Sept. 2013, Federal Council Decree of 13 May 2014; AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117). * With transitional provision. 
+[^art_121a-1]: Adopted by the popular vote on 9 Feb. 2014, in force since 9 Feb. 2014 (FedD of 27 Sept. 2013, FCD of 13 May 2014; AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117). * With transitional provision. 
 
 ## Section 10 Civil Law, Criminal Law, Weights and Measures
 
@@ -1408,7 +1412,7 @@ beings
 
 <sup>2</sup> The Cantons are responsible for the organisation of the courts and the administration of justice in civil matters, unless the law provides otherwise.
 
-[^art_122-1]: Adopted by the popular vote on 12 March 2000, in force since 1 Jan. 2007 (Federal Decree of 8 Oct. 1999, Federal Council Decree of 17 May 2000, Federal Decree of 8 March 2005; AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202). 
+[^art_122-1]: Adopted by the popular vote on 12 March 2000, in force since 1 Jan. 2007 (FedD of 8 Oct. 1999, FCD of 17 May 2000, FedD of 8 March 2005; AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202). 
 
 ### Art. 123[^art_123-1] Criminal law
 
@@ -1422,8 +1426,8 @@ beings
 - b. improvements in the execution of penalties and measures;
 - c. institutions that conduct educative measures for the benefit of children, adolescents and young adults.[^art_123-2]
 
-[^art_123-1]: Adopted by the popular vote on 12 March 2000, in force since 1 April 2003 (Federal Council Decree of 8 Oct. 1999, Federal Council Decree of 17 May 2000, Federal Council Decree of 24 Sept. 2002; AS 2002 3148; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202). 
-[^art_123-2]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_123-1]: Adopted by the popular vote on 12 March 2000, in force since 1 April 2003 (FCD of 8 Oct. 1999, FCD of 17 May 2000, FCD of 24 Sept. 2002; AS 2002 3148; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202). 
+[^art_123-2]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ### Art. 123a[^art_123a-1]
 
@@ -1433,7 +1437,7 @@ beings
 
 <sup>3</sup> All reports assessing sex offenders or violent offenders must be drawn up by at least two experienced specialists who are independent of each other. The reports must take account of all the principles that are important for the assessment.
 
-[^art_123a-1]: Adopted by the popular vote on 8 February 2004 (Federal Decree of 20 June 2003, Federal Council Decree of 21 April 2004; AS 2004 2341; BBl 2000 3336, 2001 3433, 2003 4434, 2004 2199). 
+[^art_123a-1]: Adopted by the popular vote on 8 Feb. 2004, in force since 8 Feb. 2004 (FedD of 20 June 2003, FCD of 21 April 2004; AS 2004 2341; BBl 2000 3336, 2001 3433, 2003 4434, 2004 2199). 
 
 ### Art. 123b[^art_123b-1] No time limit for the right to prosecute or for penalties for sexual or
 
@@ -1441,7 +1445,7 @@ pornography offences involving prepubescent children
 
 The right to prosecute sexual or pornography offences involving prepubescent children and the penalties for such offences is not subject to a time limit.
 
-[^art_123b-1]: Adopted by the popular vote on 30 Nov. 2008, in force since 30 Nov. 2008 (Federal Decree of 13 June 2008, Federal Council Decree of 23 Jan. 2009; AS 2009 471; BBl 2006 3657, 2007 5369, 2008 5245, 2009 605). 
+[^art_123b-1]: Adopted by the popular vote on 30 Nov. 2008, in force since 30 Nov. 2008 (FedD of 13 June 2008, FCD of 23 Jan. 2009; AS 2009 471; BBl 2006 3657, 2007 5369, 2008 5245, 2009 605). 
 
 ### Art. 123c[^art_123c-1] Measure relating to sexual offences involving children or persons
 
@@ -1449,7 +1453,7 @@ who are incapable of judgement or resistance
 
 Persons convicted of harming the sexual integrity of a child or of a dependent person shall permanently lose the right to carry on a profession or voluntary activity involving minors or dependent persons.
 
-[^art_123c-1]: Adopted by the popular vote on 18 May 2014, in force since 18 May 2014 (Federal Council Decree of 20 Feb. 2014; AS 2014 2771; BBl 2009 7021, 2011 4435, 2012 8819, 2014 6349 1779). 
+[^art_123c-1]: Adopted by the popular vote on 18 May 2014, in force since 18 May 2014 (FCD of 20 Feb. 2014; AS 2014 2771; BBl 2009 7021, 2011 4435, 2012 8819, 2014 6349 1779). 
 
 ### Art. 124 Victim support
 
@@ -1473,7 +1477,7 @@ The Confederation is responsible for legislation on weights and measures.
 
 <sup>5</sup> The details are regulated by law.
 
-[^art_126-1]: Adopted by the popular vote on 2 Dec. 2001 (Federal Decree of 22 June 2001, Federal Council Decree of 4 Feb. 2002; AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209). * With transitional provision 
+[^art_126-1]: Adopted by the popular vote on 2 Dec. 2001, in force since 2 Dec. 2001 (FedD of 22 June 2001, FCD of 4 Feb. 2002; AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209). 
 
 ### Art. 127 Principles of taxation
 
@@ -1495,11 +1499,11 @@ The Confederation is responsible for legislation on weights and measures.
 
 <sup>3</sup> In relation to the tax on the income of private individuals, regular revisions shall be made to compensate for the consequences of an increased tax burden due to inflation.
 
-<sup>4</sup> The tax is assessed and collected by the Cantons. A minimum of 17 per cent of the gross revenue from taxation is allocated to the Cantons. This share may be reduced to 15 per cent if the consequences of financial equalisation so require.[^art_128-3].
+<sup>4</sup> The tax is assessed and collected by the Cantons. A minimum of 17 per cent of the gross revenue from taxation is allocated to the Cantons. This share may be reduced to 15 per cent if the consequences of financial equalisation so require.[^art_128-3]
 
-[^art_128-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (Federal Decree of 19 March 2004, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951). 
-[^art_128-2]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2007 (Federal Decree of 19 March 2004, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951). 
-[^art_128-3]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_128-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951). 
+[^art_128-2]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951). 
+[^art_128-3]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ### Art. 129 Tax harmonisation
 
@@ -1521,10 +1525,10 @@ The Confederation is responsible for legislation on weights and measures.
 
 <sup>4</sup> 5 per cent of the non-earmarked revenues shall be used to reduce the health insurance premiums of persons on low incomes, unless an alternative method of assisting such persons is provided for by law.
 
-[^art_130-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (Federal Decree of 19 March 2004, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951). * With transitional provision 
-[^art_130-2]: The legislature has made use of this power; see Art. 25 para. 4 of the Value Added Tax Act of 12 June 2009 (SR 641.20), under which the rate of value added tax amounts to 3.8% (special rate for accommodation services), valid from 1 Jan. 2011 until 31 Dec. 2017. 
-[^art_130-3]: The legislature has made use of this power; see Art. 25 para. 1 and 2 of the Value Added Tax Act of 12 June 2009 (SR 641.20) under which the rates of value added tax amounts to 8 % (standard rate) and 2.5% (reduced rate) valid from 1 Jan. 2011 until 31 Dec. 2017. 
-[^art_130-4]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (Federal Decree of 20 June 2013, Federal Council Decree of 13 May 2014, Federal Council Decree of 2 June 2014, Federal Council Decree of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117). 
+[^art_130-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951). * With transitional provision 
+[^art_130-2]: The legislature has made use of this power; see Art. 25 para. 4 of the Value Added Tax Act of 12 June 2009 (SR 641.20), under which the rate of value added tax amounts to 3.7% (special rate for accommodation services), valid from 1 Jan. 2018 until 31 Dec. 2027. 
+[^art_130-3]: The legislature has made use of this power; see Art. 25 para. 1 and 2 of the Value Added Tax Act of 12 June 2009 (SR 641.20) under which the rates of value added tax amounts to 7.7% (standard rate) and 2.5% (reduced rate) valid from 1 Jan. 2018 until 31 Dec. 2027. 
+[^art_130-4]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117). * With transitional provision 
 
 ### Art. 131 Special consumption taxes<sup>*</sup>
 
@@ -1533,8 +1537,7 @@ The Confederation is responsible for legislation on weights and measures.
 - a. tobacco and tobacco products;
 - b. distilled spirits;
 - c. beer;
-- d. automobiles and their parts;
-- e. petroleum, other mineral oils, natural gas and products obtained by refining these resources, as well as on motor fuels.
+- d. automobiles and their parts; e. petroleum, other mineral oils, natural gas and products obtained by refining these resources, as well as on motor fuels.
 
 <sup>2</sup> It may also levy:
 
@@ -1545,8 +1548,8 @@ The Confederation is responsible for legislation on weights and measures.
 
 <sup>3</sup> The Cantons shall receive ten per cent of the net proceeds from the taxation of distilled spirits. These funds must be used to fight the causes and effects of substance addiction.
 
-[^art_131-1]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (Federal Decree of 30 Sept. 2016, Federal Council Decree of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
-[^art_131-2]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (Federal Decree of 30 Sept. 2016, Federal Council Decree of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
+[^art_131-1]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
+[^art_131-2]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
 
 ### Art. 132 Stamp duty and withholding tax
 
@@ -1554,7 +1557,7 @@ The Confederation is responsible for legislation on weights and measures.
 
 <sup>2</sup> The Confederation may levy a withholding tax on income from moveable capital assets, on lottery winnings and on insurance benefits. 10 per cent of the tax revenue shall be allocated to the Cantons.[^art_132-1]
 
-[^art_132-1]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_132-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ### Art. 133 Customs duties
 
@@ -1572,13 +1575,12 @@ Anything that is declared by federal legislation to be subject to, or exempt fro
 
 - a. reduce the differences in financial capacity among the Cantons;
 - b. guarantee the Cantons a minimum level of financial resources;
-- c. compensate for excessive financial burdens on individual Cantons due to geo-topographical or socio-demographic factors;
-- d. encourage intercantonal cooperation on burden equalisation;
+- c. compensate for excessive financial burdens on individual Cantons due to geo-topographical or socio-demographic factors; ation. d. encourage intercantonal cooperation on burden equalisation;
 - e. maintain the tax competitiveness of the Cantons by national and international comparison.
 
-<sup>3</sup> The funds for the equalisation of financial resources shall be provided by those Cantons with a higher level of resources and by the Confederation. The payments made by those Cantons with a higher level of resources shall amount to a minimum of two thirds and a maximum of 80 per cent of the payments made by the Confederation.
+<sup>3</sup> The funds for the equalisation of financial resources shall be provided by those Cantons with a higher level of resources and by the Confederation. The payments made by those Cantons with a higher level of resources shall amount to a minimum of two thirds and a maximum of 80 per cent of the payments made by the Confeder-
 
-[^art_135-1]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_135-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
 
 ## Title 4 The People and the Cantons Chapter 1 General Provisions 
 
@@ -1602,7 +1604,7 @@ Constitution
 
 <sup>2</sup> This proposal must be submitted to a vote of the People.
 
-[^art_138-1]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003, Federal Decree of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
+[^art_138-1]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
 
 ### Art. 139[^art_139-1] Popular initiative requesting a partial revision of the Federal
 
@@ -1618,11 +1620,11 @@ Constitution in specific terms
 
 <sup>5</sup> An initiative in the form of a specific draft shall be submitted to the vote of the People and the Cantons. The Federal Assembly shall recommend whether the initiative should be adopted or rejected. It may submit a counter-proposal to the initiative.
 
-[^art_139-1]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
+[^art_139-1]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
 
 ### Art. 139a[^art_139a-1]
 
-[^art_139a-1]: Adopted by the popular vote on 9 Feb. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This article in its version in the Federal Decree of 4 Oct. 2002 never came into force. 
+[^art_139a-1]: Adopted by the popular vote on 9 Feb. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This article in its version in the FedD of 4 Oct. 2002 never came into force. 
 
 ### Art. 139b[^art_139b-1] Procedure applicable to an initiative and counter-proposal
 
@@ -1632,8 +1634,8 @@ Constitution in specific terms
 
 <sup>3</sup> If in response to the third question one proposal to amend the Constitution receives more votes from the People and the other more votes from the Cantons, the proposal that comes into force is that which achieves the higher sum if the percentage of votes of the People and the percentage of votes of the Cantons in the third question are added together.
 
-[^art_139b-1]: Adopted by the popular vote on 9 Feb. 2003, para. 2 und 3 in force since 1 Aug. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003, Federal Decree of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Para. 1 in its version in the Federal Decree of 4 Oct. 2002 never came into force. 
-[^art_139b-2]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
+[^art_139b-1]: Adopted by the popular vote on 9 Feb. 2003, para. 2 und 3 in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Para. 1 in its version in the FedD of 4 Oct. 2002 never came into force. 
+[^art_139b-2]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
 
 ### Art. 140 Mandatory referendum
 
@@ -1649,10 +1651,10 @@ Constitution in specific terms
 
 a<sup>bis</sup>.[^art_140-1] …
 
-- b.<sup>92</sup> popular initiatives for a partial revision of the Federal Constitution in the form of a general proposal that have been rejected by the Federal Assembly;
-- c. the question of whether a total revision of the Federal Constitution should be carried out, in the event that there is disagreement between the two Councils.
+- b.[^art_140-2] popular initiatives for a partial revision of the Federal Constitution in the form of a general proposal that have been rejected by the Federal Assembly; c. the question of whether a total revision of the Federal Constitution should be carried out, in the event that there is disagreement between the two Councils.
 
-[^art_140-1]: Adopted by the popular vote on 9 Feb. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This let. in its version of Federal Decree of 4 Oct. 2002 never came into force. 
+[^art_140-1]: Adopted by the popular vote on 9 Feb. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This let. in its version of FedD of 4 Oct. 2002 never came into force. 
+[^art_140-2]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
 
 ### Art. 141 Optional referendum
 
@@ -1661,15 +1663,16 @@ a<sup>bis</sup>.[^art_140-1] …
 - a. federal acts;
 - b. emergency federal acts whose term of validity exceeds one year;
 - c. federal decrees, provided the Constitution or an act so requires;
-- d. international treaties that: 1. are of unlimited duration and may not be terminated,
+- d. international treaties that:
+- 1. are of unlimited duration and may not be terminated,
 - 2. provide for accession to an international organisation,
 - 3.[^art_141-2] contain important legislative provisions or whose implementation requires the enactment of federal legislation.
 
 <sup>2</sup> …[^art_141-3]
 
-[^art_141-1]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003, Federal Decree of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
-[^art_141-2]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003, Federal Decree of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
-[^art_141-3]: Repealed by the popular vote on 9 Feb. 2003, with effect from 1 Aug. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25. March 2003, Federal Decree of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
+[^art_141-1]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
+[^art_141-2]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
+[^art_141-3]: Repealed by the popular vote on 9 Feb. 2003, with effect from 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25. March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
 
 ### Art. 141a[^art_141a-1] Implementation of international treaties
 
@@ -1677,7 +1680,7 @@ a<sup>bis</sup>.[^art_140-1] …
 
 <sup>2</sup> If the decision on ratification of an international treaty is subject to an optional referendum, the Federal Assembly may incorporate in the decision on ratification the amendments to the law that provide for the implementation of the treaty.
 
-[^art_141a-1]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003, Federal Decree of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
+[^art_141a-1]: Adopted by the popular vote on 9 Feb. 2003, in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
 
 ### Art. 142 Required majorities
 
@@ -1781,18 +1784,19 @@ The Federal Assembly has parliamentary services at its disposal. It may call on 
 
 - a. the validity or partial invalidity of a popular initiative;
 - b.[^art_156-1] the implementation of a popular initiative in the form of a general proposal that has been adopted by the People;
-- c.[^art_156-2] the implementation of a Federal Decree initiating a total revision of the Federal Constitution that has been approved by the People;
+
+order to: c.[^art_156-2] the implementation of a Federal Decree initiating a total revision of the Federal Constitution that has been approved by the People;
+
 - d. the budget or any amendment to it.[^art_156-3]
 
-[^art_156-1]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
-[^art_156-2]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
-[^art_156-3]: Adopted by the popular vote on 9 Feb. 2003, lets. a and d in force since 1 Aug. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003, Federal Decree of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
+[^art_156-1]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
+[^art_156-2]: Adopted by the popular vote on 27 Sept. 2009, in force since 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). 
+[^art_156-3]: Adopted by the popular vote on 9 Feb. 2003, lets. a and d in force since 1 Aug. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003, FedD of 19 June 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). 
 
 ### Art. 157 Joint proceedings
 
-<sup>1</sup> The National Council and Council of States hold joint proceedings as the United Federal Assembly under the presidency of the President of the National Council in order to:
+<sup>1</sup> The National Council and Council of States hold joint proceedings as the United Federal Assembly under the presidency of the President of the National Council in a. conduct elections;
 
-- a. conduct elections;
 - b. decide on conflicts of jurisdiction between the highest federal authorities;
 - c. decide on applications for pardons.
 
@@ -1816,8 +1820,8 @@ Meetings of the Councils are held in public. The law may provide for exceptions.
 
 <sup>4</sup> The Federal Assembly may, by ordinance, adjust subsidies made in terms of paragraph 3 letter b in line with inflation.[^art_159-2]
 
-[^art_159-1]: Adopted by the popular vote on 2 Dec. 2001 (Federal Decree of 22 June 2001, Federal Council Decree of 4 Feb. 2002; AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209). 
-[^art_159-2]: Adopted by the popular vote on 2 Dec. 2001 (Federal Decree of 22 June 2001, Federal Council Decree of 4 Feb. 2002; AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209). 
+[^art_159-1]: Adopted by the popular vote on 2 Dec. 2001, in force since 2 Dec. 2001 (FedD of 22 June 2001, FCD of 4 Feb. 2002; AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209). 
+[^art_159-2]: Adopted by the popular vote on 2 Dec. 2001, in force since 2 Dec. 2001 (FedD of 22 June 2001, FCD of 4 Feb. 2002; AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209). 
 
 ### Art. 160 Right to submit initiatives and motions
 
@@ -1829,13 +1833,13 @@ Meetings of the Councils are held in public. The law may provide for exceptions.
 
 <sup>1</sup> No member of the Federal Assembly may vote on the instructions of another person.
 
-<sup>2</sup> Members must disclose their links to interest groups.
+<sup>2</sup> Members must disclose their links to interest groups. other persons.
 
 ### Art. 162 Immunity
 
 <sup>1</sup> The members of the Federal Assembly and the Federal Council as well as the Federal Chancellor may not be held liable for statements that they make in the Assembly or in its organs.
 
-<sup>2</sup> The law may provide for further forms of immunity and extend its scope to include other persons.
+<sup>2</sup> The law may provide for further forms of immunity and extend its scope to include
 
 ## Section 3 Powers
 
@@ -1942,8 +1946,8 @@ The Federal Council is the supreme governing and executive authority of the Conf
 
 <sup>4</sup> In electing the Federal Council, care must be taken to ensure that the various geographical and language regions of the country are appropriately represented.[^art_175-2]
 
-[^art_175-1]: Adopted by the popular vote on 7 Feb. 1999 (Federal Decree of 9 Oct. 1998, Federal Council Decree of 2 March 1999; AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768). 
-[^art_175-2]: Adopted by the popular vote on 7 Feb. 1999 (Federal Decree of 9 Oct. 1998, Federal Council Decree of 2 March 1999; AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768). 
+[^art_175-1]: Adopted by the popular vote on 7 Feb. 1999, in force since 1 Jan 2000 (FedD of 9 Oct. 1998, FCD of 2 March 1999; AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768). 
+[^art_175-2]: Adopted by the popular vote on 7 Feb. 1999, in force since 1 Jan 2000 (FedD of 9 Oct. 1998, FCD of 2 March 1999; AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768). 
 
 ### Art. 176 Presidency
 
@@ -2036,9 +2040,9 @@ The Federal Council submits drafts of Federal Assembly legislation to the Federa
 
 <sup>2</sup> Other duties and powers may be delegated by law to the Federal Council.
 
-## Chapter 4[^chapter_4104_federal_supreme_court_and_o-1]  Federal Supreme Court and other Judicial Authorities
+## Chapter 4[^chapter_4105_federal_supreme_court_and_o-1]  Federal Supreme Court and other Judicial Authorities
 
-[^chapter_4104_federal_supreme_court_and_o-1]: Adopted by the popular vote on 12 March 2000, in force since 1 Jan. 2007 (Federal Decree of 8 Oct. 1999, Federal Council Decree of 17 May 2000, Federal Decree of 8 March 2005; AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202). 
+[^chapter_4105_federal_supreme_court_and_o-1]: Adopted by the popular vote on 12 March 2000, in force since 1 Jan. 2007 (FedD of 8 Oct. 1999, FCD of 17 May 2000, FedD of 8 March 2005; AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202). 
 
 ### Art. 188 Status
 
@@ -2067,7 +2071,7 @@ The Federal Council submits drafts of Federal Assembly legislation to the Federa
 
 <sup>4</sup> Acts of the Federal Assembly or the Federal Council may not be challenged in the Federal Supreme Court. Exceptions may be provided for by law.
 
-[^art_189-1]: Adopted by the popular vote on 9 Feb. 2003 (Federal Decree of 4 Oct. 2002, Federal Council Decree of 25 March 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (Federal Decree of 19 Dec. 2008, Federal Council Decree of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This paragraph in its version of Federal Decree of 4 Oct. 2002 never came into force. 
+[^art_189-1]: Adopted by the popular vote on 9 Feb. 2003 (FedD of 4 Oct. 2002, FCD of 25 March 2003; AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Repealed in the Popular Vote on 27 Sept. 2009, with effect from 27 Sept. 2009 (FedD of 19 Dec. 2008, FCD of 1 Dec. 2009; AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). This paragraph in its version of FedD of 4 Oct. 2002 never came into force. 
 
 ### Art. 190 Applicable law
 
@@ -2091,9 +2095,11 @@ The Federal Supreme Court and the other judicial authorities apply the federal a
 
 <sup>3</sup> The law may provide for further federal judicial authorities.
 
-[^art_191a-1]: Adopted by the popular vote on 12 March 2000, para. 1 in force since 1 April 2003, paras 2 and 3 in force since 1 Sept. 2005 (Federal Decree of 8 Oct. 1999, Federal Council Decree of 17 May 2000, Federal Decree of 24 Sept. 2002; AS 2002 3148; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2005 1475).  
+[^art_191a-1]: Adopted by the popular vote on 12 March 2000, para. 1 in force since 1 April 2003, paras 2 and 3 in force since 1 Sept. 2005 (FedD of 8 Oct. 1999, FCD of 17 May 2000, FedD of 24 Sept. 2002; AS 2002 3148; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2005 1475).  
 
 ### Art. 191b Cantonal judicial authorities
+
+are bound only by the law.
 
 <sup>1</sup> The Cantons shall appoint judicial authorities to judge civil and public law disputes and criminal law cases.
 
@@ -2101,7 +2107,7 @@ The Federal Supreme Court and the other judicial authorities apply the federal a
 
 ### Art. 191c Independence of the judiciary
 
-The judicial authorities are independent in the exercise of their judicial powers and are bound only by the law.
+The judicial authorities are independent in the exercise of their judicial powers and
 
 ## Title 6 Revision of the Federal Constitution and Transitional Provisions Chapter 1 Revision 
 
@@ -2131,7 +2137,7 @@ The judicial authorities are independent in the exercise of their judicial power
 
 ### Art. 195 Commencement
 
-The totally or partly revised Federal Constitution comes into force when it is approved by the People and the Cantons.
+The totally or partly revised Federal Constitution comes into force when it is approved by the People and the Cantons. from transit traffic.
 
 ## Chapter 2 Transitional Provisions
 
@@ -2141,9 +2147,9 @@ The totally or partly revised Federal Constitution comes into force when it is a
 
 1\. Transitional provision to Art. 84 (Transalpine transit traffic)
 
-The transfer of freight transit traffic from road to rail must be completed ten years after the adoption of the popular initiative for the protection of the alpine regions from transit traffic.
+The transfer of freight transit traffic from road to rail must be completed ten years after the adoption of the popular initiative for the protection of the alpine regions
 
-<sup>2.</sup> Transitional provision to Art. 85 (Flat-rate heavy vehicle charge)
+2\. Transitional provision to Art. 85 (Flat-rate heavy vehicle charge)
 
 <sup>1</sup> The Confederation shall levy an annual charge for the use of roads that are open to general traffic on domestic and foreign motor vehicles and trailers that have a maximum permissible weight of over 3.5 tonnes.
 
@@ -2151,12 +2157,11 @@ The transfer of freight transit traffic from road to rail must be completed ten 
 
 Fr.
 
-- a. for trucks and articulated motor vehicles of 650 – over 3.5 to 12 t – over 12 to 18 t 2000 – over 18 to 26 t 3000 – over 26 t 4000
-- b. for trailers of 650 – over 3.5 to 8 t – over 8 to 10 t 1500 – over 10 t 2000
+- a. for trucks and articulated motor vehicles of – over 3.5 to 12 t 650 – over 12 to 18 t 2000 – over 18 to 26 t 3000 – over 26 t 4000
+- b. for trailers of – over 3.5 to 8 t 650 – over 8 to 10 t 1500 – over 10 t 2000
 
-650
-
-- c. for coaches
+| c. | for coaches | 650 |
+|---|---|---|
 
 <sup>3</sup> The rates of the charge may be adjusted by federal act insofar as this is justified by the cost of road transport.
 
@@ -2164,13 +2169,13 @@ Fr.
 
 <sup>5</sup> For vehicles that are not on the road in Switzerland for the entire year, the Federal Council shall determine suitably graduated rates of the charge; it shall take account of the costs of collecting the charge.
 
-<sup>6</sup> The Federal Council shall regulate the implementation of the charge. It may determine rates in terms of paragraph 2 for special categories of vehicle, exempt certain vehicles from the charge and issue special regulations, in particular for journeys in border areas. Such regulations must not result in vehicles registered abroad being treated more favourably than Swiss vehicles. The Federal Council may provide for fines in respect of contraventions. The Cantons shall collect the charge on vehicles registered in Switzerland.
+<sup>6</sup> The Federal Council shall regulate the implementation of the charge. It may determine rates in terms of paragraph 2 for special categories of vehicle, exempt certain vehicles from the charge and issue special regulations, in particular for journeys in border areas. Such regulations must not result in vehicles registered abroad being 1997[^art_196-3] comes into force. treated more favourably than Swiss vehicles. The Federal Council may provide for fines in respect of contraventions. The Cantons shall collect the charge on vehicles registered in Switzerland.
 
 <sup>7</sup> The charge may be limited or abolished by law.
 
-<sup>8</sup> This provision applies until the Heavy Vehicle Charge Act of 19 December 1997[^art_196-3] comes into force.
+<sup>8</sup> This provision applies until the Heavy Vehicle Charge Act of 19 December
 
-<sup>3.</sup> Transitional provisions to Art. 86 (Use of charges for tasks and costs in connection with road transport), Art. 87 (Railways and other carriers) and Art. 87a (Railway infrastructure)[^art_196-4]
+3\. Transitional provisions to Art. 86 (Use of charges for tasks and costs in connection with road transport), Art. 87 (Railways and other carriers) and Art. 87a (Railway infrastructure)[^art_196-4]
 
 <sup>1</sup> The major rail projects include the New Rail Link through the Alps (NRLA), RAIL 2000, the connection of Eastern and Western Switzerland to the European High Speed Rail Network as well as the improvement of noise protection along railway lines through active and passive measures.
 
@@ -2182,11 +2187,11 @@ Fr.
 
 <sup>3</sup> The financing of the major rail projects in accordance with paragraph 1 shall be carried out through the fund under Article 87a paragraph 2.[^art_196-8]
 
-<sup>4</sup> The four major rail projects in terms of paragraph 1 shall be adopted by federal acts. Proof must be established of the necessity and readiness for implementation For each major project in its entirety. In the case of the NRLA project, each of the construction phases shall form the subject matter of a federal act. The Federal Assembly shall approve the required financing through guarantee credits. The Federal Council shall approve the construction phases and determine the time schedule.
+<sup>4</sup> The four major rail projects in terms of paragraph 1 shall be adopted by federal acts. Proof must be established of the necessity and readiness for implementation in paragraph 1. For each major project in its entirety. In the case of the NRLA project, each of the construction phases shall form the subject matter of a federal act. The Federal Assembly shall approve the required financing through guarantee credits. The Federal Council shall approve the construction phases and determine the time schedule.
 
-<sup>5</sup> This provision applies until the conclusion of the construction work and of the financing (through repayment of the advances) of the major rail projects mentioned in paragraph 1.
+<sup>5</sup> This provision applies until the conclusion of the construction work and of the financing (through repayment of the advances) of the major rail projects mentioned
 
-<sup>4.</sup> Transitional provision to Art. 90 (Nuclear energy)
+4\. Transitional provision to Art. 90 (Nuclear energy)
 
 Until 23 September 2000, no general, construction, start-up or operating licences for new facilities for the production of nuclear energy may be granted.
 
@@ -2196,7 +2201,7 @@ Until the enactment of federal legislation, the Cantons must mutually recognise 
 
 <sup>6.</sup> Transitional provision to Art. 102 (National economic supply)
 
-<sup>1</sup> The Confederation shall guarantee the national supply of bread grain and baking flour.
+<sup>1</sup> The Confederation shall guarantee the national supply of bread grain and baking flour. 8.[^art_196-9] …
 
 <sup>2</sup> This transitional provision remains in force until 31 December 2003 at the latest.
 
@@ -2204,63 +2209,56 @@ Until the enactment of federal legislation, the Cantons must mutually recognise 
 
 For no more than ten years from the date on which the Constitution comes into force, the Cantons may retain existing regulations that make the opening of new businesses dependent on establishing a need, in order to guarantee the existence of important parts of a specific branch of the hotel and restaurant industry.
 
-8.[^art_196-9] …
-
-9\. Transitional provision to Art. 110 para. 3 (National Day of the Swiss Confederation)
+10.[^art_196-10] … 9. Transitional provision to Art. 110 para. 3 (National Day of the Swiss Confederation)
 
 <sup>1</sup> Until the amended federal legislation comes into force, the Federal Council shall regulate the details.
 
-<sup>2</sup> The National Day of the Swiss Confederation shall not be included in the calculation of the number the public holidays in accordance with Article 18 paragraph 2 of the Employment Act[^art_196-10].
-
-10.[^art_196-11] …
-
-11\. Transitional provision to Art. 113 (Occupational Pension Scheme)
+<sup>2</sup> The National Day of the Swiss Confederation shall not be included in the calculation of the number the public holidays in accordance with Article 18 paragraph 2 of the Employment Act of 13 March 1964[^art_196-11]. 12.[^art_196-12] … 11. Transitional provision to Art. 113 (Occupational Pension Scheme)
 
 Insured persons who belong to the generation working at the time of the introduction of the occupational pension scheme and therefore do not contribute for the full period shall receive the statutory minimum benefits, according to their income, within 10 to 20 years of the Act coming into force.
 
-12.[^art_196-12] …
-
 13.[^art_196-13] Transitional provision to Art. 128 (Duration of tax levy)
 
-The power to levy the direct federal tax shall be limited until the end of 2020. 14.[^art_196-14] Transitional provision to Art. 130 (Value Added Tax)[^art_196-15]
+The power to levy the direct federal tax shall be limited until the end of 2020.
+
+14.[^art_196-14] Transitional provision to Art. 130 (Value Added Tax)[^art_196-15]
 
 <sup>1</sup> The power to levy value added tax is limited until the end of 2020.
 
-<sup>2</sup> In order to guarantee the funding of invalidity insurance, the Federal Council shall raise the value added tax rates from 1 January 2011 until 31 December 2017 as follows: …
+<sup>2</sup> In order to guarantee the funding of invalidity insurance, the Federal Council shall raise the value added tax rates from 1 January 2011 until 31 December 2017 as fund under Article 87a.[^art_196-16] follows: …
 
-<sup>3</sup> The revenue from the increase in rates in accordance with paragraph 2 will be allocated in full to the Compensation Fund for Invalidity Insurance.[^art_196-16]
+<sup>3</sup> The revenue from the increase in rates in accordance with paragraph 2 will be allocated in full to the Compensation Fund for Invalidity Insurance.[^art_196-17]
 
-<sup>4</sup> In order to secure the financing of railway infrastructure, the Federal Council shall raise the tax rates under Article 25 of the Value Added Tax Act of 12 June 2009[^art_196-17] from 1 January 2018 by 0.1 of a percentage point, in the event of an extension of the time limit under paragraph 1 until 31 December 2030 at the latest.[^art_196-18]
+<sup>4</sup> In order to secure the financing of railway infrastructure, the Federal Council shall raise the tax rates under Article 25 of the Value Added Tax Act of 12 June 2009[^art_196-18] from 1 January 2018 by 0.1 of a percentage point, in the event of an extension of the time limit under paragraph 1 until 31 December 2030 at the latest.[^art_196-19]
 
-<sup>5</sup> The entire revenue from the increase under paragraph 4 shall be allocated to the fund under Article 87a.[^art_196-19]
-
-15\. Transitional provision to Art. 131 (Beer tax)
+<sup>5</sup> The entire revenue from the increase under paragraph 4 shall be allocated to the 15. Transitional provision to Art. 131 (Beer tax)
 
 Until a federal act[^art_196-20] comes into force, the beer tax shall be levied in accordance with the current law.
 
-16.[^art_196-21] …
+16.[^art_196-21] … the UN Charter[^art_196-22].
 
-[^art_196-1]: Adopted by the popular vote on 3 March 2002 (Federal Decree of 5 Oct. 2001, Federal Council Decree of 26 April 2002; AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690). 
+[^art_196-1]: Adopted by the popular vote on 3 March 2002, in force since 3 March 2002 (FedD of 5 Oct. 2001, FCD of 26 April 2002; AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690). 
 [^art_196-2]: SR 741.01
 [^art_196-3]: SR 641.81
-[^art_196-4]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (Federal Decree of 30 Sept. 2016, Federal Council Decree of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
-[^art_196-5]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (Federal Decree of 30 Sept. 2016, Federal Council Decree of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
-[^art_196-6]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (Federal Decree of 30 Sept. 2016, Federal Council Decree of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
-[^art_196-7]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (Federal Decree of 30 Sept. 2016, Federal Council Decree of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
-[^art_196-8]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (Federal Decree of 20 June 2013, Federal Council Decree of 13 May 2014, Federal Council Decree of 2 June 2014, Federal Council Decree of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117). 
+[^art_196-4]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
+[^art_196-5]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
+[^art_196-6]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
+[^art_196-7]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387). 
+[^art_196-8]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117). 
 [^art_196-9]: Art. 106 was revised on 11 March 2012.
-[^art_196-10]: SR 822.11
-[^art_196-11]: Repealed by the popular vote on 28 Nov 2004, with effect from 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951) 
+[^art_196-10]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951) 
+[^art_196-11]: SR 822.11
 [^art_196-12]: Art. 126 was revised on 2 Dec. 2001.
-[^art_196-13]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (Federal Decree of 19 March 2004, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951). 
-[^art_196-14]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (Federal Decree of 19 March 2004, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951). 
-[^art_196-15]: Adopted by the popular vote on 27 Sept. 2009, in force since 1 Jan. 2011 (Federal Decree of 13 June 2008 and of 12 June 2009, Federal Council Decree of 7 Sept. 2010; AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719). 
-[^art_196-16]: Adopted by the popular vote on 27 Sept. 2009, in force since 1 Jan. 2011 (Federal Decree of 13 June 2008 and of 12 June 2009, Federal Council Decree of 7 Sept. 2010; AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719). 
-[^art_196-17]: SR 641.20
-[^art_196-18]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (Federal Decree of 20 June 2013, Federal Council Decree of 13 May 2014, Federal Council Decree of 2 June 2014, Federal Council Decree of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117). 
-[^art_196-19]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (Federal Decree of 20 June 2013, Federal Council Decree of 13 May 2014, Federal Council Decree of 2 June 2014, Federal Council Decree of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117). 
+[^art_196-13]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951). 
+[^art_196-14]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951). 
+[^art_196-15]: Adopted by the popular vote on 27 Sept. 2009, in force since 1 Jan. 2011 (FedD of 13 June 2008 and of 12 June 2009, FCD of 7 Sept. 2010; AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719). 
+[^art_196-16]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117). 
+[^art_196-17]: Adopted by the popular vote on 27 Sept. 2009, in force since 1 Jan. 2011 (FedD of 13 June 2008 and of 12 June 2009, FCD of 7 Sept. 2010; AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719). 
+[^art_196-18]: SR 641.20
+[^art_196-19]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117). 
 [^art_196-20]: SR 641.411. The Beer Tax Act of 6 Oct. 2006 came into force on 1 July 2007.
-[^art_196-21]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951) 
+[^art_196-21]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951) 
+[^art_196-22]: SR 0.120
 
 ### Art. 197[^art_197-1] Transitional provisions following the adoption of the Federal
 
@@ -2270,64 +2268,65 @@ Constitution of 18 April 1999
 
 <sup>1</sup> Switzerland shall accede to the United Nations.
 
-<sup>2</sup> The Federal Council shall be authorised to submit an application to the Secretary General of the United Nations (UN) requesting Switzerland’s accession to the organisation, together with a declaration on the acceptance of the obligations contained in the UN Charter[^art_197-2].
+<sup>2</sup> The Federal Council shall be authorised to submit an application to the Secretary General of the United Nations (UN) requesting Switzerland’s accession to the organisation, together with a declaration on the acceptance of the obligations contained in
 
-2.[^art_197-3] Transitional provision to Art. 62 (School education)
+2.[^art_197-2] Transitional provision to Art. 62 (School education)
 
-From the date on which the Federal Decree of 3 October 2003[^art_197-4] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons comes into force, the Cantons shall, until they have their own approved special-needs school strategies, but for a minimum of three years, assume responsibility for the current payments made by the Invalidity Insurance for special needs education (including the special needs pre-school education in accordance with Art. 19 of the Federal Act of 19 June 1959[^art_197-5] on Invalidity Insurance).
+From the date on which the Federal Decree of 3 October 2003[^art_197-3] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons comes into force, the Cantons shall, until they have their own approved special-needs school strategies, but for a minimum of three years, assume responsibility for the current payments made by the Invalidity Insurance for special needs education (including the special needs pre-school education in accordance with Art. 19 of the Federal Act of 19 June 1959[^art_197-4] on Invalidity Insurance).
 
-3.[^art_197-6] Transitional provision to Art. 83 (National highways)
+3.[^art_197-5] Transitional provision to Art. 83 (National highways)
 
-The Cantons shall construct the national highways listed in the Federal Decree of 21 June 1960[^art_197-7] on the National Highway Network (in its version valid on the commencement of the Federal Decree of 3 Oct. 2003[^art_197-8] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons) in accordance with the regulations of and subject to the oversight of the Confederation. The Confederation and Cantons shall share the costs. The share of the costs borne by the individual Cantons shall be determined by the burden imposed on them by the national highways, their interest in these highways, and their financial capacity. 4.[^art_197-9] Transitional provision to Art. 112b (Promoting the rehabilitation of people eligible for invalidity benefits)
+The Cantons shall construct the national highways listed in the Federal Decree of 21 June 1960[^art_197-6] on the National Highway Network (in its version valid on the commencement of the Federal Decree of 3 Oct. 2003[^art_197-7] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons) in accordance with the regulations of and subject to the oversight of the Confederation. The Confederation and Cantons shall share the costs. The share of the costs borne by the individual Cantons shall be determined by the burden imposed on them by the national highways, their interest in these highways, and their financial capacity.
 
-From the date on which the Federal Decree of 3 October 2003[^art_197-10] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons comes into force, the Cantons shall assume responsibility for the current payments made by the Invalidity Insurance to institutions, workshops and residential homes until they have an approved strategy on people with disabilities that also regulates the granting of cantonal contributions towards the construction and running of institutions that accept residents from outside the relevant canton, but for a minimum of three years.
+for a minimum of three years. 4.[^art_197-8] Transitional provision to Art. 112b (Promoting the rehabilitation of people eligible for invalidity benefits)
 
-5.[^art_197-11] Transitional provision to Art. 112c (Aid for elderly people and people with disabilities)
+From the date on which the Federal Decree of 3 October 2003[^art_197-9] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons comes into force, the Cantons shall assume responsibility for the current payments made by the Invalidity Insurance to institutions, workshops and residential homes until they have an approved strategy on people with disabilities that also regulates the granting of cantonal contributions towards the construction home come into force. and running of institutions that accept residents from outside the relevant canton, but
 
-The current payments under Article 101<sup>bis</sup> of the Federal Act of 20 December 1946[^art_197-12] on the Old-Age and Survivors’ Insurance for assistance and care in the home for elderly people and people with disabilities shall continue to be paid by the Cantons until cantonal regulations on the financing of assistance and care in the home come into force.
+5.[^art_197-10] Transitional provision to Art. 112c (Aid for elderly people and people with disabilities)
 
-7.[^art_197-13] Transitional Provision to Art. 120 (Non-human gene technology)
+The current payments under Article 101<sup>bis</sup> of the Federal Act of 20 December 1946[^art_197-11] on the Old-Age and Survivors’ Insurance for assistance and care in the home for elderly people and people with disabilities shall continue to be paid by the Cantons until cantonal regulations on the financing of assistance and care in the
+
+7.[^art_197-12] Transitional Provision to Art. 120 (Non-human gene technology)
 
 Swiss agriculture shall remain free of gene technology for a period of five years following the adoption of this constitutional provision. In particular, the following may neither be imported nor placed on the market:
 
 - a. genetically modified plants that are capable of propagation, parts of plants and seeds that are intended for agricultural, horticultural or forestry use in the environment;
-- b. genetically modified animals that are intended for the production of foodstuffs and other agricultural products. 8.[^art_197-14] Transitional provision to Art. 121 (Residence and Permanent Settlement of Foreign Nationals)
+- b. genetically modified animals that are intended for the production of foodstuffs and other agricultural products. 8.[^art_197-13] Transitional provision to Art. 121 (Residence and Permanent Settlement of Foreign Nationals)
 
 The legislature must define and add to the offences covered by Article 121 paragraph 3 and issue the criminal provisions relating to illegal entry in accordance with Article 121 paragraph 6 within five years of the adoption of Article 121 paragraphs 3–6 by the People and the Cantons.
 
-9.[^art_197-15] Transitional provision to Art. 75b (Second homes)
+9.[^art_197-14] Transitional provision to Art. 75b (Second homes)
 
 <sup>1</sup> If the relevant legislation does not come into force within two years of the adoption of Article 75b, the Federal Council shall issue the required implementing provisions on construction, sale and recording in the land register by ordinance.
 
 <sup>2</sup> Building permits for second homes granted between 1 January of the year following the adoption of Article 75b and the date on which the implementing provisions come into force shall be null and void.
 
-10.[^art_197-16] Transitional provision to Art. 95 para. 3
+10.[^art_197-15] Transitional provision to Art. 95 para. 3
 
 Until the statutory provisions come into force, the Federal Council shall issue the required implementing provisions within one year of the adoption of Article 95 paragraph 3 by the People and the Cantons.
 
-11.[^art_197-17] Transitional provision to Art. 121a (Control of immigration)
+11.[^art_197-16] Transitional provision to Art. 121a (Control of immigration)
 
 <sup>1</sup> International agreements that contradict Article 121a must be renegotiated and amended within three years of its adoption by the People and the Cantons.
 
 <sup>2</sup> If the implementing legislation for Article 121a has not come into force within three years of its adoption by the People and the Cantons, the Federal Council shall issue temporary implementing provisions in the form of an ordinance.
 
-[^art_197-1]: Adopted by the popular vote on 3 March 2002 (Federal Decree of 5 Oct. 2001, Federal Council Decree of 26 April 2002; AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690). 
-[^art_197-2]: SR 0.120
-[^art_197-3]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
-[^art_197-4]: AS 2007 5765
-[^art_197-5]: SR 831.20
-[^art_197-6]: Article 83 has now been revised. Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
-[^art_197-7]: SR 725.113.11
-[^art_197-8]: AS 2007 5765
-[^art_197-9]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
-[^art_197-10]: AS 2007 5765
-[^art_197-11]: Adopted by the popular vote on 28 Nov 2004, in force since 1 Jan. 2008 (Federal Council Decree of 3 Oct 2003, Federal Council Decree of 26 Jan. 2005, Federal Council Decree of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
-[^art_197-12]: SR 831.10
-[^art_197-13]: Adopted by the popular vote on 27 Nov. 2005 (Federal Decree of 17 June 2005, Federal Council Decree of 19 Jan. 2006; AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061). 
-[^art_197-14]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (Federal Decree of 18 June 2010, Federal Council Decree of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771). 
-[^art_197-15]: Adopted by the popular vote on 11 March 2012, in force since 11 March 2012 (Federal Decree of 17 June 2011, Federal Council Decree of 20 June 2012; AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623). 
-[^art_197-16]: Adopted by the popular vote on 3 March 2013, in force since 3 March 2013 (Federal Council Decree of 15 Nov. 2012 und 30 April 2013; AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129). 
-[^art_197-17]: Adopted by the popular vote on 9 Feb. 2014, in force since 9 Feb. 2014 (Federal Decree of 27 Sept. 2013, Federal Council Decree of 13 May 2014; AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117). 
+[^art_197-1]: Adopted by the popular vote on 3 March 2002, in force since 3 March 2002 (FedD of 5 Oct. 2001, FCD of 26 April 2002; AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690). 
+[^art_197-2]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_197-3]: AS 2007 5765
+[^art_197-4]: SR 831.20
+[^art_197-5]: Article 83 has now been revised. Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_197-6]: SR 725.113.11
+[^art_197-7]: AS 2007 5765
+[^art_197-8]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_197-9]: AS 2007 5765
+[^art_197-10]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951). 
+[^art_197-11]: SR 831.10
+[^art_197-12]: Adopted by the popular vote on 27 Nov. 2005, in force since 27 Nov. 2005 (FedD of 17 June 2005, FCD of 19 Jan. 2006; AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061). 
+[^art_197-13]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (FedD of 18 June 2010, FCD of 17 March 2011; AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771). 
+[^art_197-14]: Adopted by the popular vote on 11 March 2012, in force since 11 March 2012 (FedD of 17 June 2011, FCD of 20 June 2012; AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623). 
+[^art_197-15]: Adopted by the popular vote on 3 March 2013, in force since 3 March 2013 (FCD of 15 Nov. 2012 und 30 April 2013; AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129). 
+[^art_197-16]: Adopted by the popular vote on 9 Feb. 2014, in force since 9 Feb. 2014 (FedD of 27 Sept. 2013, FCD of 13 May 2014; AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117). 
 
 ## Final Provisions of the Federal Decree of 18 December 1998
 
@@ -2374,77 +2373,77 @@ IV
 [^final_provisions_of_the_federal_decree_o-1]: [BS 1 3; AS 1949 1511, 1951 606, 1957 1027, 1958 362 768 770, 1959 224 912, 1961 476, 1962 749 1637 1804, 1964 97, 1966 1672, 1969 1249, 1970 1649, 1971 325 905 907, 1972 1481 1484, 1973 429 1051 1455, 1974 721, 1975 1205, 1976 713 715 2003, 1977 807 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150, 151 658 659 1025 1026 1648, 1987 282 1125, 1988 352, 1991 246 247 1122, 1992 1578 1579, 1993 3040 3041, 1994 258 263 265 267 1096 1097 1099 1101, 1995 1455, 1996 1490 1491 1492 2502, 1998 918 2031, 1999 741 743 1239 1341] 
 [^final_provisions_of_the_federal_decree_o-2]: Art. 105
 [^final_provisions_of_the_federal_decree_o-3]: Art. 86 para. 2
-[^final_provisions_of_the_federal_decree_o-4]: See now: Art. 139b..
+[^final_provisions_of_the_federal_decree_o-4]: See now: Art. 139b.
 
 ## Contents
 
-.................................................................................................. Preamble
+................................................................................................. Preamble
 
 ## Title 1 General Provisions
 
-The Swiss Confederation ................................................................ Art. 1
+The Swiss Confederation .............................................................. Art. 1
 
-Aims ............................................................................................... Art. 2
+Aims ............................................................................................. Art. 2
 
-Cantons ........................................................................................... Art. 3
+Cantons ......................................................................................... Art. 3
 
-National languages ......................................................................... Art. 4
+National languages........................................................................ Art. 4
 
-Rule of law ..................................................................................... Art. 5
+Rule of law ................................................................................... Art. 5
 
-Subsidiarity ................................................................................... Art. 5a
+Subsidiarity ..................................................................................Art. 5a
 
-Individual and collective responsibility .......................................... Art. 6
+Individual and collective responsibility ........................................ Art. 6
 
 ## Title 2 Fundamental Rights, Citizenship and Social Goals Chapter 1 Fundamental Rights 
 
-Human dignity ................................................................................ Art. 7
+Human dignity .............................................................................. Art. 7
 
-Equality before the law ................................................................... Art. 8
+Equality before the law ................................................................. Art. 8
 
-Protection against arbitrary conduct and principle of good faith ................................................................................................. Art. 9
+Protection against arbitrary conduct and principle of good faith ............................................................................................... Art. 9
 
-Right to life and to personal freedom ........................................... Art. 10
+Right to life and to personal freedom ...........................................Art. 10
 
-Protection of children and young people ...................................... Art. 11
+Protection of children and young people .....................................Art. 11
 
-Right to assistance when in need .................................................. Art. 12
+Right to assistance when in need .................................................Art. 12
 
-Right to privacy ............................................................................ Art. 13
+Right to privacy ...........................................................................Art. 13
 
-Right to marry and to have a family ............................................. Art. 14
+Right to marry and to have a family ............................................Art. 14
 
-Freedom of religion and conscience ............................................. Art. 15
+Freedom of religion and conscience ............................................Art. 15
 
-Freedom of expression and of information................................... Art. 16
+Freedom of expression and of information ..................................Art. 16
 
-Freedom of the media ................................................................... Art. 17
+Freedom of the media ..................................................................Art. 17
 
-Freedom to use any language ....................................................... Art. 18
+Freedom to use any language .......................................................Art. 18
 
-Right to basic education ............................................................... Art. 19
+Right to basic education ...............................................................Art. 19
 
-Academic freedom ........................................................................ Art. 20
+Academic freedom .......................................................................Art. 20
 
-Freedom of artistic expression ...................................................... Art. 21
+Freedom of artistic expression .....................................................Art. 21
 
-Freedom of assembly .................................................................... Art. 22
+Freedom of assembly ...................................................................Art. 22
 
-Freedom of association ................................................................. Art. 23
+Freedom of association ................................................................Art. 23
 
-Freedom of domicile ..................................................................... Art. 24
+Freedom of domicile ....................................................................Art. 24
 
-Protection against expulsion, extradition and deportation............ Art. 25
+Protection against expulsion, extradition and deportation ...........Art. 25
 
-Guarantee of ownership ................................................................ Art. 26
+Guarantee of ownership ...............................................................Art. 26
 
-Economic freedom ........................................................................ Art. 27
+Economic freedom .......................................................................Art. 27
 
-Right to form professional associations ....................................... Art. 28 General procedural guarantees .................................................... Art. 29
+Right to form professional associations .......................................Art. 28
 
-Guarantee of access to the courts ............................................... Art. 29a
+General procedural guarantees .....................................................Art. 29 Guarantee of access to the courts ............................................... Art. 29a
 
-Judicial proceedings ..................................................................... Art. 30
+Judicial proceedings..................................................................... Art. 30
 
 Deprivation of liberty .................................................................. Art. 31
 
@@ -2478,7 +2477,7 @@ The Swiss abroad ...............................................................
 
 Duties of the Confederation ......................................................... Art. 42
 
-Duties of the Cantons ................................................................... Art. 43
+Duties of the Cantons................................................................... Art. 43
 
 Principles for the allocation and fulfilment of state tasks .......... Art. 43a
 
@@ -2504,79 +2503,79 @@ Precedence of and compliance with federal law .......................... Art. 49
 
 ## Section 4 Federal Guarantees
 
-Cantonal constitutions .................................................................. Art. 51
+Cantonal constitutions .................................................................Art. 51
 
-Constitutional order ...................................................................... Art. 52
+Constitutional order .....................................................................Art. 52
 
-Number and territory of the Cantons ............................................ Art. 53
+Number and territory of the Cantons ...........................................Art. 53
 
 ## Chapter 2 Powers
 
 ## Section 1 Relations with Foreign States
 
-Foreign relations ........................................................................... Art. 54
+Foreign relations ..........................................................................Art. 54
 
-Participation of the Cantons in foreign policy decisions .............. Art. 55
+Participation of the Cantons in foreign policy decisions ..............Art. 55
 
-Relations between the Cantons and foreign states........................ Art. 56
+Relations between the Cantons and foreign states .......................Art. 56
 
 ## Section 2 Security, National Defence, Civil Defence
 
-Security ......................................................................................... Art. 57
+Security ........................................................................................Art. 57
 
-Armed forces ................................................................................ Art. 58
+Armed forces ...............................................................................Art. 58
 
-Military service and alternative service ........................................ Art. 59
+Military service and alternative service .......................................Art. 59
 
-Armed forces organisation, training and equipment .................... Art. 60
+Armed forces organisation, training and equipment ....................Art. 60
 
-Civil defence ................................................................................. Art. 61
+Civil defence ................................................................................Art. 61
 
 ## Section 3 Education, Research and Culture
 
-Swiss Education Area ................................................................. Art. 61a
+Swiss Education Area ................................................................Art. 61a
 
-School education .......................................................................... Art. 62
+School education ..........................................................................Art. 62
 
-Vocational and professional education and training .................... Art. 63
+Vocational and professional education and training ....................Art. 63
 
-Higher education institutions ...................................................... Art. 63a
+Higher education institutions .....................................................Art. 63a
 
-Research ....................................................................................... Art. 64
+Research ......................................................................................Art. 64
 
-Continuing education and training ............................................. Art. 64a
+Continuing education and training .............................................Art. 64a
 
-Statistics ........................................................................................ Art. 65
+Statistics .......................................................................................Art. 65
 
-Education grants ........................................................................... Art. 66
+Education grants ..........................................................................Art. 66
 
-Encouragement of children and young people ............................. Art. 67
+Encouragement of children and young people .............................Art. 67
 
-Musical education ....................................................................... Art. 67a
+Musical education ......................................................................Art. 67a
 
-Sport ............................................................................................. Art. 68
+Sport ............................................................................................Art. 68
 
-Culture .......................................................................................... Art. 69
+Culture .........................................................................................Art. 69
 
-Languages ..................................................................................... Art. 70
+Languages ....................................................................................Art. 70
 
-Cinema .......................................................................................... Art. 71
+Cinema .........................................................................................Art. 71
 
-Church and state ........................................................................... Art. 72
+Church and state ..........................................................................Art. 72
 
 ## Section 4 Environment and Spatial Planning
 
-Sustainable development .............................................................. Art. 73
+Sustainable development .............................................................Art. 73
 
-Protection of the environment ...................................................... Art. 74
+Protection of the environment ......................................................Art. 74
 
-Spatial planning ............................................................................ Art. 75
+Spatial planning ...........................................................................Art. 75
 
-National Land Survey ................................................................. Art. 75a
+National Land Survey ................................................................Art. 75a
 
-Second homes ............................................................................. Art. 75b Water ............................................................................................ Art. 76
+Second homes ............................................................................Art. 75b Water ........................................................................................... Art. 76
 
-Forests .......................................................................................... Art. 77
+Forests ......................................................................................... Art. 77
 
 Protection of natural and cultural heritage ................................... Art. 78
 
@@ -2590,7 +2589,7 @@ Public Construction Works ......................................................
 
 Public transport .......................................................................... Art. 81a
 
-Road transport .............................................................................. Art. 82
+Road transport ............................................................................. Art. 82
 
 Road infrastructure ...................................................................... Art. 83
 
@@ -2598,17 +2597,17 @@ Alpine transit traffic .........................................................
 
 Heavy vehicle charge ................................................................... Art. 85
 
-Charge for using the national highways .................................... Art. 85a
+Charge for using the national highways ..................................... Art. 85a
 
 Use of charges for tasks and costs in connection with road transport ....................................................................................... Art. 86
 
-Railways and other modes of transport ....................................... Art. 87
+Railways and other modes of transport ........................................ Art. 87
 
 Railway infrastructure ............................................................... Art. 87a
 
-Use of charges for tasks and costs in connection with air traffic .......................................................................................... Art. 87b
+Use of charges for tasks and costs in connection with air traffic ......................................................................................... Art. 87b
 
-Footpaths and hiking trails ........................................................... Art. 88
+Footpaths, hiking trails and cycle paths ....................................... Art. 88
 
 ## Section 6 Energy and Communications
 
@@ -2616,7 +2615,7 @@ Energy policy ..................................................................
 
 Nuclear energy ............................................................................. Art. 90
 
-Transport of energy ...................................................................... Art. 91
+Transport of energy ..................................................................... Art. 91
 
 Postal and telecommunications services ...................................... Art. 92
 
@@ -2624,9 +2623,9 @@ Radio and television ...........................................................
 
 ## Section 7 The Economy
 
-Principles of the economic system .............................................. Art. 94
+Principles of the economic system ............................................... Art. 94
 
-Professional activities in the private sector ................................. Art. 95
+Professional activities in the private sector .................................. Art. 95
 
 Competition policy ...................................................................... Art. 96
 
@@ -2642,73 +2641,73 @@ Foreign economic policy ........................................................
 
 National economic supply ......................................................... Art. 102
 
-Structural policy ......................................................................... Art. 103
+Structural policy ........................................................................ Art. 103
 
-Agriculture ................................................................................. Art. 104 Food security ............................................................................ Art. 104a
+Agriculture ................................................................................. Art. 104 Food security ........................................................................... Art. 104a
 
-Alcohol ....................................................................................... Art. 105
+Alcohol ......................................................................................Art. 105
 
-Gambling .................................................................................... Art. 106
+Gambling ...................................................................................Art. 106
 
-Weapons and war material ......................................................... Art. 107
+Weapons and war material .........................................................Art. 107
 
 ## Section 8 Housing, Employment, Social Security and Health 
 
-Construction of housing and home ownership ........................... Art. 108
+Construction of housing and home ownership ...........................Art. 108
 
-Landlord and tenant .................................................................... Art. 109
+Landlord and tenant ...................................................................Art. 109
 
-Employment ............................................................................... Art. 110
+Employment...............................................................................Art. 110
 
-Old-age, survivors’ and invalidity pension provision ................ Art. 111
+Old-age, survivors’ and invalidity pension provision ................Art. 111
 
-Old-age, Survivors’ and Invalidity Insurance............................. Art. 112
+Old-age, Survivors’ and Invalidity Insurance ............................Art. 112
 
-Supplementary benefits ............................................................ Art. 112a
+Supplementary benefits............................................................ Art. 112a
 
-Promoting the rehabilitation of people eligible for invalidity benefits ..................................................................... Art. 112b
+Promoting the rehabilitation of people eligible for invalidity benefits .................................................................... Art. 112b
 
 Aid for elderly people and people with disabilities .................. Art. 112c
 
-Occupational pension scheme .................................................... Art. 113
+Occupational pension scheme ....................................................Art. 113
 
-Unemployment insurance ........................................................... Art. 114
+Unemployment insurance ..........................................................Art. 114
 
-Support for persons in need ........................................................ Art. 115
+Support for persons in need .......................................................Art. 115
 
-Child allowances and maternity insurance ................................. Art. 116
+Child allowances and maternity insurance .................................Art. 116
 
-Health and accident insurance .................................................... Art. 117
+Health and accident insurance ...................................................Art. 117
 
-Primary medical care ................................................................ Art. 117a
+Primary medical care ............................................................... Art. 117a
 
-Health protection ........................................................................ Art. 118
+Health protection .......................................................................Art. 118
 
-Complementary medicine ......................................................... Art. 118a
+Complementary medicine ........................................................ Art. 118a
 
-Research on human beings ....................................................... Art. 118b
+Research on human beings ...................................................... Art. 118b
 
-Reproductive medicine and gene technology involving human beings .............................................................................. Art. 119
+Reproductive medicine and gene technology involving human beings .............................................................................Art. 119
 
 Transplant medicine ................................................................. Art. 119a
 
-Non-human gene technology ...................................................... Art. 120
+Non-human gene technology .....................................................Art. 120
 
 ## Section 9 Residence and Permanent Settlement of Foreign Nationals 
 
-Legislation on foreign nationals and asylum .............................. Art. 121
+Legislation on foreign nationals and asylum..............................Art. 121
 
-Control of immigration ............................................................. Art. 121a
+Control of immigration ............................................................ Art. 121a
 
 ## Section 10 Civil Law, Criminal Law, Weights and Measures 
 
-Civil law ..................................................................................... Art. 122
+Civil law ....................................................................................Art. 122
 
-Criminal law ............................................................................... Art. 123
+Criminal law ..............................................................................Art. 123
 
-.................................................................................................. Art. 123a No time limit for the right to prosecute or for penalties for sexual or pornography offences involving prepubescent children .................................................................................... Art. 123b
+................................................................................................. Art. 123a No time limit for the right to prosecute or for penalties for sexual or pornography offences involving prepubescent children .................................................................................... Art. 123b
 
-Measure relating to sexual offences involving children or persons who are incapable of judgement or resistance ............. Art. 123c
+Measure relating to sexual offences involving children or persons who are incapable of judgement or resistance ............ Art. 123c
 
 Victim support ........................................................................... Art. 124
 
@@ -2734,7 +2733,7 @@ Customs duties .................................................................
 
 Exclusion of cantonal and communal taxation .......................... Art. 134
 
-Equalisation of financial resources and burdens ....................... Art. 135
+Equalisation of financial resources and burdens ........................ Art. 135
 
 ## Title 4 The People and the Cantons Chapter 1 General Provisions 
 
@@ -2744,11 +2743,11 @@ Political parties ..............................................................
 
 ## Chapter 2 Initiative and Referendum
 
-Popular initiative requesting the total revision of the Federal Constitution ................................................................... Art. 138
+Popular initiative requesting the total revision of the Federal Constitution .................................................................. Art. 138
 
 Popular initiative requesting a partial revision of the Federal Constitution in specific terms ....................................... Art. 139
 
-................................................................................................. Art. 139a
+Repealed .................................................................................. Art. 139a
 
 Procedure applicable to an initiative and counter-proposal ..... Art. 139b
 
@@ -2762,85 +2761,85 @@ Required majorities ............................................................
 
 ## Title 5 Federal Authorities Chapter 1 General Provisions 
 
-Eligibility for election ................................................................ Art. 143 Incompatibility ........................................................................... Art. 144
+Eligibility for election ................................................................ Art. 143 Incompatibility ...........................................................................Art. 144
 
-Term of office ............................................................................. Art. 145
+Term of office ............................................................................Art. 145
 
-State liability ............................................................................... Art. 146
+State liability ..............................................................................Art. 146
 
-Consultation procedure ............................................................... Art. 147
+Consultation procedure ..............................................................Art. 147
 
 ## Chapter 2 Federal Assembly
 
 ## Section 1 Organisation
 
-Status .......................................................................................... Art. 148
+Status .........................................................................................Art. 148
 
-Composition and election of the National Council .................... Art. 149
+Composition and election of the National Council ....................Art. 149
 
-Composition and election of the Council of States .................... Art. 150
+Composition and election of the Council of States ....................Art. 150
 
-Sessions ...................................................................................... Art. 151
+Sessions .....................................................................................Art. 151
 
-Presidency ................................................................................... Art. 152
+Presidency ..................................................................................Art. 152
 
-Parliamentary committees .......................................................... Art. 153
+Parliamentary committees ..........................................................Art. 153
 
-Parliamentary groups .................................................................. Art. 154
+Parliamentary groups .................................................................Art. 154
 
-Parliamentary Services ............................................................... Art. 155
+Parliamentary Services ..............................................................Art. 155
 
 ## Section 2 Procedure
 
-Separate proceedings .................................................................. Art. 156
+Separate proceedings .................................................................Art. 156
 
-Joint proceedings ........................................................................ Art. 157
+Joint proceedings .......................................................................Art. 157
 
-Public meetings .......................................................................... Art. 158
+Public meetings ..........................................................................Art. 158
 
-Quorum and required majority ................................................... Art. 159
+Quorum and required majority...................................................Art. 159
 
-Right to submit initiatives and motions ...................................... Art. 160
+Right to submit initiatives and motions .....................................Art. 160
 
-Prohibition of voting instructions ............................................... Art. 161
+Prohibition of voting instructions ..............................................Art. 161
 
-Immunity .................................................................................... Art. 162
+Immunity ...................................................................................Art. 162
 
 ## Section 3 Powers
 
-Form of Federal Assembly enactments ...................................... Art. 163
+Form of Federal Assembly enactments ......................................Art. 163
 
-Legislation .................................................................................. Art. 164
+Legislation .................................................................................Art. 164
 
-Emergency legislation ................................................................ Art. 165
+Emergency legislation ...............................................................Art. 165
 
-Foreign relations and international treaties ................................ Art. 166
+Foreign relations and international treaties ................................Art. 166
 
-Finance ....................................................................................... Art. 167
+Finance ......................................................................................Art. 167
 
-Appointments ............................................................................. Art. 168
+Appointments.............................................................................Art. 168
 
-Oversight .................................................................................... Art. 169
+Oversight ...................................................................................Art. 169
 
-Evaluation of effectiveness ......................................................... Art. 170
+Evaluation of effectiveness ........................................................Art. 170
 
-Tasks of the Federal Council ...................................................... Art. 171
+Tasks of the Federal Council .....................................................Art. 171
 
-Relations between the Confederation and the Cantons .............. Art. 172
+Relations between the Confederation and the Cantons ..............Art. 172
 
-Further duties and powers .......................................................... Art. 173
+Further duties and powers ..........................................................Art. 173
 
 ## Chapter 3 Federal Council and Federal Administration 
 
 ## Section 1 Organisation and Procedure
 
-Federal Council .......................................................................... Art. 174
+Federal Council.......................................................................... Art. 174
 
 Composition and election .......................................................... Art. 175
 
-Presidency .................................................................................. Art. 176
+Presidency.................................................................................. Art. 176
 
-Principle of collegiality and allocation to departments ............. Art. 177
+Principle of collegiality and allocation to departments .............. Art. 177
 
 Federal Administration .............................................................. Art. 178
 
@@ -2860,15 +2859,15 @@ Foreign relations ..............................................................
 
 External and internal security .................................................... Art. 185
 
-Relations between the Confederation and the Cantons ............. Art. 186
+Relations between the Confederation and the Cantons .............. Art. 186
 
 Further duties and powers .......................................................... Art. 187
 
 ## Chapter 4 Federal Supreme Court and other Judicial Authorities 
 
-Status .......................................................................................... Art. 188
+Status ......................................................................................... Art. 188
 
-Jurisdiction of the Federal Supreme Court ................................ Art. 189
+Jurisdiction of the Federal Supreme Court................................. Art. 189
 
 Applicable law ........................................................................... Art. 190
 
@@ -2878,7 +2877,7 @@ Other federal judicial authorities .............................................
 
 Cantonal judicial authorities .................................................... Art. 191b
 
-Independence of the judiciary ................................................... Art. 191c
+Independence of the judiciary .................................................. Art. 191c
 
 ## Title 6 Revision of the Federal Constitution and Transitional Provisions Chapter 1 Revision 
 
@@ -2892,8 +2891,8 @@ Commencement ...................................................................
 
 ## Chapter 2 Transitional Provisions
 
-Transitional provisions in terms of the Federal Decree of 18 December 1998 on a new Federal Constitution .................... Art. 196
+Transitional provisions in terms of the Federal Decree of 18 December 1998 on a new Federal Constitution ....................Art. 196
 
-Transitional provisions following the adoption of the Federal Constitution of 18 April 1999 ........................................ Art. 197
+Transitional provisions following the adoption of the Federal Constitution of 18 April 1999 .......................................Art. 197
 
 ## Final Provisions of the Federal Decree of 18 December 1998 

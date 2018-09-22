@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20180101/fr"
-version_date: "2018-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20180923/fr"
+version_date: "2018-09-23"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale <br>de la Confédération suisse
 
-du 18 avril 1999 (Etat le 1er janvier 2018)
+du 18 avril 1999 (Etat le 23 septembre 2018)
 
 ## Préambule
 
@@ -950,13 +950,15 @@ La moitié du produit net de l’impôt à la consommation sur les carburants d�
 
 [^art_87butilisation-1]: Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 1er janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; RO 2017 6731; FF 2015 1899, 2016 7371 8121, 2017 3213).
 
-##### Art. 88 Chemins et sentiers pédestres
+##### Art. 88[^art_88chemins-1] Chemins et sentiers pédestres et voies cyclables
 
-<sup>1</sup> La Confédération fixe les principes applicables aux réseaux de chemins et de sentiers pédestres.
+<sup>1</sup> La Confédération fixe les principes applicables aux réseaux de chemins et de sentiers pédestres et aux réseaux de voies cyclables.
 
-<sup>2</sup> Elle peut soutenir et coordonner les mesures des cantons visant à l’aménagement et à l’entretien de ces réseaux.
+<sup>2</sup> Elle peut soutenir et coordonner les mesures prises par les cantons et par des tiers visant à aménager et entretenir ces réseaux et à fournir des informations sur ceux-ci. Ce faisant, elle respecte les compétences des cantons.
 
-<sup>3</sup> Dans l’accomplissement de ses tâches, elle prend en considération les réseaux de chemins et sentiers pédestres et remplace les chemins et sentiers qu’elle doit supprimer.
+<sup>3</sup> Elle prend ces réseaux en considération dans l’accomplissement de ses tâches. Elle remplace les chemins et sentiers pédestres et les voies cyclables qu’elle doit supprimer.
+
+[^art_88chemins-1]: Accepté en votation populaire du 23 sept. 2018, en vigueur depuis le 23 sept. 2018 (AF du 13 mars 2018, ACF du 21 janv. 2019; RO 2019 525; FF 2016 1631, 2017 5547, 2018 1849, 2019 1291).
 
 #### Section 6 Energie et communications
 
@@ -2269,15 +2271,19 @@ L’impôt fédéral direct peut être prélevé jusqu’à la fin de 2020.
 
 <sup>1</sup> La taxe sur la valeur ajoutée peut être perçue jusqu’à la fin de 2020.
 
-<sup>2</sup> Pour garantir le financement de l’assurance-invalidité, le Conseil fédéral relève comme suit les taux de la taxe sur la valeur ajoutée, du 1er janvier 2011 au 31 décembre 2017:
+<sup>2</sup> Pour garantir le financement de l’assurance-invalidité, le Conseil fédéral relève comme suit les taux de la taxe sur la valeur ajoutée, du 1er janvier 2011 au 31 décembre 2017: …
 
-…
+<sup>3</sup> Le produit du relèvement prévu à l’al. 2 est entièrement affecté au Fonds de compensation de l’assurance-invalidité.[^art_196dispositions-17]
+
+<sup>4</sup> Pour garantir le financement de l’infrastructure ferroviaire, le Conseil fédéral relève de 0,1 point les taux visés à l’art. 25 de la loi du 12 juin 2009 sur la TVA[^art_196dispositions-18] à partir du 1er janvier 2018 et jusqu’au 31 décembre 2030 au plus tard, pour autant que le délai visé à l’al. 1 soit prolongé.[^art_196dispositions-19]
+
+<sup>5</sup> Le produit du relèvement prévu à l’al. 4 est entièrement affecté au fonds visé à l’art. 87*a*.[^art_196dispositions-20]
 
 15\. Disposition transitoire ad art. 131 (Impôt sur la bière)
 
-L’impôt sur la bière sera prélevé selon le droit en vigueur jusqu’à l’adoption d’une nouvelle loi fédérale[^art_196dispositions-17].
+L’impôt sur la bière sera prélevé selon le droit en vigueur jusqu’à l’adoption d’une nouvelle loi fédérale[^art_196dispositions-21].
 
-16\. …[^art_196dispositions-18]
+16\. …[^art_196dispositions-22]
 
 [^art_196dispositions-1]: Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avr. 2002; RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_196dispositions-2]: RS 741.01
@@ -2295,8 +2301,12 @@ L’impôt sur la bière sera prélevé selon le droit en vigueur jusqu’à l�
 [^art_196dispositions-14]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
 [^art_196dispositions-15]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2007 (AF du 19 mars 2004, ACF du 26 janv. 2005, ACF du 2 fév. 2006; RO 2006 1057; FF 2003 1388, 2004 1245, 2005 883).
 [^art_196dispositions-16]: Accepté en votation populaire du 26 sept. 2009, en vigueur depuis le 1er janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; RO 2010 3821; FF 2005 4377, 2008 4745, 2009 3893 3899 3901 7889).
-[^art_196dispositions-17]: RS 641.411. La loi du 6 oct. 2006 sur l’imposition de la bière est entrée en vigueur le 1er juil. 2007.
-[^art_196dispositions-18]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
+[^art_196dispositions-17]: Accepté en votation populaire du 26 sept. 2009, en vigueur depuis le 1er janv. 2011 (AF du 13 juin 2008 et du 12 juin 2009, ACF du 7 sept. 2010; RO 2010 3821; FF 2005 4377, 2008 4745, 2009 3893 3899 3901 7889).
+[^art_196dispositions-18]: RS 641.20
+[^art_196dispositions-19]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
+[^art_196dispositions-20]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er janv. 2016 (AF du 20 juin 2013, ACF du 13 mai 2014, ACF du 2 juin 2014, ACF du 6 juin 2014; RO 2015 645; FF 2010 6049, 2012 1371, 2013 4191 5872, 2014 3953 3957).
+[^art_196dispositions-21]: RS 641.411. La loi du 6 oct. 2006 sur l’imposition de la bière est entrée en vigueur le 1er juil. 2007.
+[^art_196dispositions-22]: Abrogé par la votation populaire du 28 nov. 2004, avec effet au 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
 #### Art. 197[^art_197dispositions-1] Dispositions transitoires après acceptation de la Constitution du 18 avril 1999
 
@@ -2351,7 +2361,7 @@ D’ici à l’entrée en vigueur des dispositions légales, le Conseil fédéra
 
 Date de l’entrée en vigueur: 1er janvier 2000[^art_197dispositions-17] <br>
 
-[^art_197dispositions-1]: Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avr. 2002; RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
+[^art_197dispositions-1]: L’art. 83 a une nouvelle teneur. Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 3 mars 2002 (AF du 5 oct. 2001, ACF du 26 avr. 2002; RO 2002 885; FF 2000 2346, 2001 1117 5473, 2002 3452).
 [^art_197dispositions-2]: RS 0.120
 [^art_197dispositions-3]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 [^art_197dispositions-4]: RO 2007 5765
@@ -4156,10 +4166,7 @@ Peines et mesures, exécution et amélioration des 123
 
 Pénurie 102
 
-Péréquation financière intercantonale
-
-- – dans le domaine de la circulation routière 86
-- – en général 128, 135
+Péréquation financière 128, 135
 
 Personne 6, 9
 
@@ -4496,7 +4503,8 @@ Représentation de la Suisse à l’étranger 184
 Réseau
 
 - – infrastructure routière 83
-- – de sentiers pédestres 88
+- – de sentiers et chemins pédestres 88
+- – de voies cyclables 88
 
 Réserves
 
@@ -4848,7 +4856,10 @@ Villes 50
 
 Violation de droits constitutionnels 189
 
-Voies de droit des organisations de consommateurs 97
+Voies
+
+- – cyclables 88
+- – de droit des organisations de consommateurs 97
 
 Vote de l’Etat 142
 
@@ -4869,6 +4880,8 @@ Votations populaires
 - – sur des lois fédérales déclarées urgentes 165
 
 Vulgarisation, agricole 104
+
+### W
 
 ### Z
 
