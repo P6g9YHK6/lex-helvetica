@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20180101/fr"
-version_date: "2018-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20190101/fr"
+version_date: "2019-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er janvier 2018)
+du 10 décembre 1907 (Etat le 1er janvier 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -540,23 +540,23 @@ Si l’absent reparaît avant l’expiration du délai, si l’on a de ses nouve
 
 [^chapitre_ii_des_actes_de_l_état_civil-1]: Nouvelle teneur selon le ch. I 1 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
 
-##### A. Registres
+##### A. Registre
 
 ###### I. Généralités
 
-###### Art. 39
+###### Art. 39[^art_39-1]
 
-<sup>1</sup> L’état civil est constaté par des registres électroniques.[^art_39-1]
+<sup>1</sup> L’état civil est constaté dans un registre informatisé (registre de l’état civil).
 
 <sup>2</sup> Par état civil, on entend notamment:
 
-- 1. les faits d’état civil directement liés à une personne, tels que la naissance, le mariage, le décès;
-- 2. le statut personnel et familial d’une personne, tels que la majorité, la filiation, le lien matrimonial;
+- 1. les faits d’état civil, tels que la naissance, le mariage, la conclusion d’un partenariat enregistré, le décès;
+- 2. le statut personnel et familial, tels que la majorité, la filiation, le lien matrimonial, le partenariat enregistré;
 - 3. les noms;
 - 4. les droits de cité cantonal et communal;
 - 5. la nationalité.
 
-[^art_39-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
+[^art_39-1]: Nouvelle teneur selon le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1er janv. 2019 (RO 2018 4017; FF 2014 3395).
 
 ###### II. Obligation de déclarer
 
@@ -612,7 +612,10 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 - 2. [^art_43a-4] le service fédéral qui gère le système de recherche informatisé de police prévu à l’art. 15 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^art_43a-5] et les services de filtrage des corps de police cantonaux et municipaux raccordés à ce système de recherche;
 - 3. le service fédéral qui tient le casier judiciaire informatisé prévu à l’art. 359 du code pénal[^art_43a-6];
 - 4. le service fédéral chargé de la recherche de personnes disparues[^art_43a-7];
-- 5. [^art_43a-8] le Service de renseignement de la Confédération en vue de déceler à temps et de prévenir des menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, let. a, de la loi fédérale du 25 septembre 2015 sur le renseignement[^art_43a-9].
+- 5. [^art_43a-8] le Service de renseignement de la Confédération en vue de déceler à temps et de prévenir des menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, let. a, de la loi fédérale du 25 septembre 2015 sur le renseignement[^art_43a-9];
+- 6. [^art_43a-10] les autorités compétentes pour la tenue des registres cantonaux et communaux des habitants au sens de la loi du 23 juin 2006 sur l’harmonisation des registres[^art_43a-11];
+- 7. [^art_43a-12] le service fédéral compétent pour la tenue du registre central des assurés prévu à l’art. 71, al. 4, let. a, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_43a-13];
+- 8. [^art_43a-14] les services fédéraux compétents pour la tenue du registre des Suisses de l’étranger prévu à l’art. 4, al. 1, de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^art_43a-15].
 
 [^art_43a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
 [^art_43a-2]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 (RO 2013 1035; FF 2011 2045).
@@ -623,6 +626,12 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 [^art_43a-7]: Office fédéral de la police
 [^art_43a-8]: Introduit par le ch. II 4 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 [^art_43a-9]: RS 121
+[^art_43a-10]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1er janv. 2019 (RO 2018 4017; FF 2014 3395).
+[^art_43a-11]: RS 431.02
+[^art_43a-12]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1er janv. 2019 (RO 2018 4017; FF 2014 3395).
+[^art_43a-13]: RS 831.10
+[^art_43a-14]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1er janv. 2019 (RO 2018 4017; FF 2014 3395).
+[^art_43a-15]: RS 235.2
 
 ##### B. Organisation
 
@@ -660,22 +669,30 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 [^art_45-1]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 [^art_45-2]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
 
-###### I*a*. Banque de données centrale
+###### I*a*. Système d’information central de personnes
 
 ###### Art. 45*a*[^art_45a-1]
 
-<sup>1</sup> La Confédération exploite une banque de données centrale pour les cantons.
+<sup>1</sup> La Confédération exploite et développe un système d’information central de personnes pour la tenue du registre de l’état civil.
 
-<sup>2</sup> Le financement est assuré par les cantons. Les dépenses sont réparties en fonction du nombre d’habitants.
+<sup>2</sup> Elle finance l’exploitation et le développement du système.
 
-<sup>3</sup> Dans le cadre de la loi et avec le concours des cantons, le Conseil fédéral règle:
+<sup>3</sup> Les cantons lui versent un émolument annuel pour l’utilisation du système dans le domaine de l’état civil.
 
-- 1. le mode de collaboration;
-- 2. les droits d’accès des autorités de l’état civil;
-- 3. les mesures organisationnelles et techniques nécessaires pour assurer la protection et la sécurité des données;
-- 4. l’archivage.
+<sup>4</sup> La Confédération associe les cantons au développement du système. Elle leur fournit un soutien technique pour son utilisation.
 
-[^art_45a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
+<sup>5</sup> Le Conseil fédéral règle en collaboration avec les cantons:
+
+- 1. les modalités de l’association des cantons au développement du système;
+- 2. le montant de l’émolument des cantons pour l’utilisation du système;
+- 3. les droits d’accès des autorités de l’état civil et des autres autorités qui disposent d’un droit d’accès;
+- 4. la collaboration opérationnelle entre la Confédération et les cantons;
+- 5. les mesures techniques et organisationnelles nécessaires pour assurer la protection et la sécurité des données;
+- 6. l’archivage des données.
+
+<sup>6</sup> Il peut prévoir que les coûts engendrés par des prestations en faveur de tiers à des fins qui ne relèvent pas du domaine de l’état civil sont facturés aux bénéficiaires.
+
+[^art_45a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil) (RO 2004 2911; FF 2001 1537). Nouvelle teneur selon le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1er janv. 2019 (RO 2018 4017; FF 2014 3395).
 
 ###### II. Responsabilité
 
@@ -4166,6 +4183,49 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 [^art_314b-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
+###### 5. Droit d’aviser l’autorité
+
+###### Art. 314*c*[^art_314c-1]
+
+<sup>1</sup> Toute personne a le droit d’aviser l’autorité de protection de l’enfant que l’intégrité physique, psychique ou sexuelle d’un enfant semble menacée.
+
+<sup>2</sup> Les personnes soumises au secret professionnel en vertu du code pénal[^art_314c-2] ont elles aussi le droit d’aviser l’autorité lorsque l’intérêt de l’enfant le justifie. Cette disposition ne s’applique pas aux auxiliaires soumis au secret professionnel en vertu du code pénal.
+
+[^art_314c-1]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
+[^art_314c-2]: RS 311.0
+
+###### 6. Obligation d’aviser l’autorité
+
+###### Art. 314*d*[^art_314d-1]
+
+<sup>1</sup> Les personnes ci-après, dans la mesure où elles ne sont pas soumises au secret professionnel en vertu du code pénal[^art_314d-2], sont tenues d’aviser l’autorité de protection de l’enfant lorsque des indices concrets existent que l’intégrité physique, psychique ou sexuelle de l’enfant est menacée et qu’elles ne peuvent pas remédier à la situation dans le cadre de leur activité:
+
+- 1. les professionnels de la médecine, de la psychologie, des soins, de la prise en charge et du service social, les éducateurs, les enseignants, les intervenants du domaine de la religion et du domaine du sport, lorsqu’ils sont en contact régulier avec les enfants dans l’exercice de leur activité professionnelle;
+- 2. les personnes ayant connaissance d’un tel cas dans l’exercice de leur fonction officielle.
+
+<sup>2</sup> Toute personne qui transmet l’annonce à son supérieur hiérarchique est réputée satisfaire à l’obligation d’aviser l’autorité.
+
+<sup>3</sup> Les cantons peuvent prévoir d’autres obligations d’aviser l’autorité.
+
+[^art_314d-1]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
+[^art_314d-2]: RS 311.0
+
+###### 7. Collaboration et assistance administrative
+
+###### Art. 314*e*[^art_314e-1]
+
+<sup>1</sup> Les personnes parties à la procédure et les tiers sont tenus de collaborer à l’établissement des faits. L’autorité de protection de l’enfant prend les mesures nécessaires pour sauvegarder les intérêts dignes de protection. En cas de nécessité, elle ordonne que l’obligation de collaborer soit accomplie sous la contrainte.
+
+<sup>2</sup> Les personnes soumises au secret professionnel en vertu du code pénal[^art_314e-2] ont le droit de collaborer sans se faire délier au préalable du secret professionnel. Cette disposition ne s’applique pas aux auxiliaires soumis au secret professionnel en vertu du code pénal.
+
+<sup>3</sup> Les personnes soumises au secret professionnel en vertu du code pénal sont tenues de collaborer si l’intéressé les y a autorisées ou que l’autorité supérieure ou l’autorité de surveillance les a déliées du secret professionnel à la demande de l’autorité de protection de l’enfant. L’art. 13 de la loi du 23 juin 2000 sur les avocats[^art_314e-3] est réservé.
+
+<sup>4</sup> Les autorités administratives et les tribunaux fournissent les documents nécessaires, établissent les rapports officiels et communiquent les informations requises, à moins que des intérêts dignes de protection ne s’y opposent.
+
+[^art_314e-1]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
+[^art_314e-2]: RS 311.0
+[^art_314e-3]: RS 935.61
+
 ###### VII. For et compétence
 
 ###### 1. En général
@@ -5072,9 +5132,11 @@ Les curatelles d’accompagnement, de représentation et de coopération peuvent
 
 <sup>1</sup> L’autorité de protection de l’adulte nomme curateur une personne physique qui possède les aptitudes et les connaissances nécessaires à l’accomplissement des tâches qui lui seront confiées, qui dispose du temps nécessaire et qui les exécute en personne. Elle peut nommer plusieurs personnes si des circonstances particulières le justifient.
 
-<sup>2</sup> Sous réserve de justes motifs, la personne nommée est tenue d’accepter la curatelle.
+<sup>2</sup> La personne nommée ne peut l’être qu’avec son accord.[^art_400-1]
 
 <sup>3</sup> L’autorité de protection de l’adulte veille à ce que le curateur reçoive les instructions, les conseils et le soutien dont il a besoin pour accomplir ses tâches.
+
+[^art_400-1]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2017, en vigueur depuis le 1er janv. 2019 (RO 2018 2801; FF 2017 1661 3011).
 
 ###### II. Souhaits de la personne concernée ou de ses proches
 
@@ -5518,7 +5580,12 @@ Les règles sur les mesures limitant la liberté de mouvement d’une personne r
 
 <sup>1</sup> Toute personne a le droit d’aviser l’autorité de protection de l’adulte qu’une personne semble avoir besoin d’aide. Les dispositions sur le secret professionnel sont réservées.
 
-<sup>2</sup> Toute personne qui, dans l’exercice de sa fonction officielle, a connaissance d’un tel cas est tenue d’en informer l’autorité. Les cantons peuvent prévoir d’autres obligations d’aviser l’autorité.
+<sup>2</sup> Toute personne qui, dans l’exercice de sa fonction officielle, a connaissance d’un tel cas est tenue d’en informer l’autorité si elle ne peut pas remédier à la situation dans le cadre de son activité. Les dispositions relatives au secret professionnel sont réservées.[^art_443-1]
+
+<sup>3</sup> Les cantons peuvent prévoir d’autres obligations d’aviser l’autorité.[^art_443-2]
+
+[^art_443-1]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
+[^art_443-2]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
 
 ###### B. Examen de la compétence
 
@@ -5568,11 +5635,13 @@ Les règles sur les mesures limitant la liberté de mouvement d’une personne r
 
 <sup>1</sup> Les personnes parties à la procédure et les tiers sont tenus de collaborer à l’établissement des faits. L’autorité de protection de l’adulte prend les mesures nécessaires pour sauvegarder les intérêts dignes de protection. En cas de nécessité, elle ordonne que l’obligation de collaborer soit accomplie sous la contrainte.
 
-<sup>2</sup> Les médecins, les dentistes, les pharmaciens, les sages-femmes ainsi que leurs auxiliaires ne sont tenus de collaborer que si la personne concernée les y a autorisés ou que, à la demande de l’autorité de protection de l’adulte, l’autorité supérieure les ait déliés du secret professionnel.
+<sup>2</sup> Les médecins, les dentistes, les pharmaciens, les sages-femmes, les chiropraticiens et les psychologues ainsi que leurs auxiliaires ne sont tenus de collaborer que si l’intéressé les y a autorisés ou que l’autorité supérieure ou l’autorité de surveillance les a déliés du secret professionnel à leur demande ou à celle de l’autorité de protection de l’adulte.[^art_448-1]
 
 <sup>3</sup> Sont dispensés de l’obligation de collaborer les ecclésiastiques, les avocats, les défenseurs en justice, les médiateurs ainsi que les précédents curateurs nommés pour la procédure.
 
 <sup>4</sup> Les autorités administratives et les tribunaux sont tenus de fournir les documents nécessaires, d’établir les rapports officiels et de communiquer les informations requises, à moins que des intérêts dignes de protection ne s’y opposent.
+
+[^art_448-1]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
 
 ###### G. Expertise effectuée dans une institution
 
@@ -10963,6 +11032,32 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 <sup>3</sup> Le Département fédéral de justice et police ainsi que le Département fédéral de la défense, de la protection de la population et des sports définissent des modèles de données et des interfaces uniformes pour le registre foncier et pour la mensuration cadastrale.
 
 [^art_949a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404; FF 1988 III 889). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+
+###### 4*a*. …
+
+###### Art. 949*b*[^art_949b-1]
+
+[^art_949b-1]: Pas encore en vigueur (RO 2018 4017).
+
+###### 4*b*. …
+
+###### Art. 949*c*[^art_949c-1]
+
+[^art_949c-1]: Pas encore en vigueur (RO 2018 4017).
+
+###### 4*c*. Recours à des délégataires privés dans l’exploitation du registre foncier informatisé
+
+###### Art. 949*d*[^art_949d-1]
+
+<sup>1</sup> Les cantons qui tiennent le registre foncier au moyen de l’informatique peuvent charger des délégataires privés de l’accomplissement des tâches suivantes:
+
+- 1. garantir l’accès aux données du registre foncier selon une procédure en ligne;
+- 2. garantir l’accès public aux données du grand livre consultables sans justification d’un intérêt;
+- 3. assurer les communications et les transactions électroniques avec l’office du registre foncier.
+
+<sup>2</sup> Les délégataires privés sont soumis à la surveillance des cantons et à la haute surveillance de la Confédération.
+
+[^art_949d-1]: Introduit par le ch. I 2 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1er janv. 2019 (RO 2018 4017; FF 2014 3395).
 
 ###### 5. Mensuration officielle
 

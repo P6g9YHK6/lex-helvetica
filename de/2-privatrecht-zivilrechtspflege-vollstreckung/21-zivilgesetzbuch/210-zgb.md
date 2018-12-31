@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20180101/de"
-version_date: "2018-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20190101/de"
+version_date: "2019-01-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 1. Januar 2018)
+vom 10. Dezember 1907 (Stand am 1. Januar 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -552,20 +552,19 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 ###### I. Allgemeines
 
-###### Art. 39
+###### Art. 39[^art_39-1]
 
-<sup>1</sup> Zur Beurkundung des Personenstandes werden elektronische Register geführt.[^art_39-1]
+<sup>1</sup> Der Personenstand wird in einem elektronischen Register beurkundet (Personenstandsregister).
 
 <sup>2</sup> Zum Personenstand gehören insbesondere:
 
-- 1. die eine Person unmittelbar betreffenden Zivilstandstatsachen wie die Geburt, die Heirat, der Tod;
-- 2. [^art_39-2] die personen- und familienrechtliche Stellung einer Person wie die Volljährigkeit, die Abstammung, die Ehe;
+- 1. die Zivilstandstatsachen wie die Geburt, die Heirat, die Beurkundung einer eingetragenen Partnerschaft, der Tod;
+- 2. die personen- und familienrechtliche Stellung wie die Volljährigkeit, die Abstammung, die Ehe, die eingetragene Partnerschaft;
 - 3. die Namen;
 - 4. die Kantons- und Gemeindebürgerrechte;
 - 5. die Staatsangehörigkeit.
 
-[^art_39-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
-[^art_39-2]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^art_39-1]: Fassung gemäss Ziff. I 1 des BG vom 15. Dez. 2017 (Beurkundung des Personenstands und Grundbuch), in Kraft seit 1. Jan. 2019 (AS 2018 4017; BBl 2014 3551).
 
 ###### II. Meldepflicht
 
@@ -621,7 +620,10 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 - 2. [^art_43a-4] die für die Führung des automatisierten Polizeifahndungssystem nach Artikel 15 des Bundesgesetzes vom 13. Juni 2008[^art_43a-5] über die polizeilichen Informationssysteme des Bundes zuständige Stelle des Bundes und die Filtrierstellen der im Fahndungssystem ausschreibenden kantonalen und städtischen Polizeikorps;
 - 3. die für die Führung des automatisierten Strafregisters nach Artikel 359[^art_43a-6] des Strafgesetzbuches zuständige Stelle des Bundes;
 - 4. die für die Nachforschungen nach vermissten Personen zuständige Stelle des Bundes[^art_43a-7];
-- 5. [^art_43a-8] der Nachrichtendienst des Bundes für das frühzeitige Erkennen und Verhindern von Bedrohungen für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a des Nachrichtendienstgesetzes vom 25. September 2015[^art_43a-9].
+- 5. [^art_43a-8] der Nachrichtendienst des Bundes für das frühzeitige Erkennen und Verhindern von Bedrohungen für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a des Nachrichtendienstgesetzes vom 25. September 2015[^art_43a-9];
+- 6. [^art_43a-10] die für die Führung der kantonalen und kommunalen Einwohnerregister nach dem Registerharmonisierungsgesetz vom 23. Juni 2006[^art_43a-11] zuständigen Behörden;
+- 7. [^art_43a-12] die für die Führung des zentralen Versichertenregisters nach Artikel 71 Absatz 4 Buchstabe a des Bundesgesetzes vom 20. Dezember 1946[^art_43a-13] über die Alters- und Hinterlassenenversicherung zuständige Stelle des Bundes;
+- 8. [^art_43a-14] die für die Führung des Auslandschweizerregisters nach Artikel 4 Absatz 1 des Bundesgesetzes vom 24. März 2000[^art_43a-15] über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten zuständigen Stellen des Bundes.
 
 [^art_43a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
 [^art_43a-2]: Eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
@@ -632,6 +634,12 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 [^art_43a-7]: Zurzeit das Bundesamt für Polizei.
 [^art_43a-8]: Eingefügt durch Anhang Ziff. II 4 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
 [^art_43a-9]: SR 121
+[^art_43a-10]: Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 (Beurkundung des Personenstands und Grundbuch), in Kraft seit 1. Jan. 2019 (AS 2018 4017; BBl 2014 3551).
+[^art_43a-11]: SR 431.02
+[^art_43a-12]: Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 (Beurkundung des Personenstands und Grundbuch), in Kraft seit 1. Jan. 2019 (AS 2018 4017; BBl 2014 3551).
+[^art_43a-13]: SR 831.10
+[^art_43a-14]: Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 (Beurkundung des Personenstands und Grundbuch), in Kraft seit 1. Jan. 2019 (AS 2018 4017; BBl 2014 3551).
+[^art_43a-15]: SR 235.2
 
 ##### B. Organisation
 
@@ -668,22 +676,30 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 [^art_45-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
 
-###### I*a*. Zentrale <br>Datenbank
+###### I*a*. Zentrales Personen-Informationssystem
 
 ###### Art. 45*a*[^art_45a-1]
 
-<sup>1</sup> Der Bund betreibt für die Kantone eine zentrale Datenbank.
+<sup>1</sup> Der Bund betreibt und entwickelt für die Führung des Personenstandsregisters ein zentrales Personen-Informationssystem.
 
-<sup>2</sup> Die Datenbank wird von den Kantonen finanziert. Die Kosten werden nach der Einwohnerzahl aufgeteilt.
+<sup>2</sup> Er trägt die Betriebs- und die Entwicklungskosten.
 
-<sup>3</sup> Der Bundesrat regelt im Rahmen des Gesetzes und unter Mitwirkung der Kantone:
+<sup>3</sup> Die Kantone bezahlen dem Bund jährlich eine Gebühr für die Anwendung des Systems für Zwecke des Zivilstandswesens.
 
-- 1. das Verfahren der Zusammenarbeit;
-- 2. die Zugriffsrechte der Zivilstandsbehörden;
-- 3. die zur Sicherstellung des Datenschutzes und der Datensicherheit erforderlichen organisatorischen und technischen Massnahmen;
-- 4. die Archivierung.
+<sup>4</sup> Der Bund bezieht die Kantone in die Entwicklung des Systems ein. Er unterstützt sie fachlich bei dessen Anwendung.
 
-[^art_45a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
+<sup>5</sup> Der Bundesrat regelt unter Mitwirkung der Kantone:
+
+- 1. die Einzelheiten des Einbezuges der Kantone in die Entwicklung des Systems;
+- 2. die Höhe der Gebühr der Kantone für die Anwendung;
+- 3. die Zugriffsrechte der Zivilstandsbehörden und der weiteren Stellen, die Zugriff haben;
+- 4. die betriebliche Zusammenarbeit zwischen Bund und Kantonen;
+- 5. die zur Sicherstellung des Datenschutzes und der Datensicherheit erforderlichen technischen und organisatorischen Massnahmen;
+- 6. die Archivierung der Daten.
+
+<sup>6</sup> Er kann vorsehen, dass Kosten von Dienstleistungen für Dritte für Zwecke ausserhalb des Zivilstandswesens diesen Dritten in Rechnung gestellt werden.
+
+[^art_45a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister (AS 2004 2911; BBl 2001 1639). Fassung gemäss Ziff. I 1 des BG vom 15. Dez. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 4017; BBl 2014 3551).
 
 ###### II. Haftung
 
@@ -4185,6 +4201,50 @@ Die Kindesschutzbehörde entzieht die elterliche Sorge:[^art_312-2]
 
 [^art_314b-1]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
+###### Art. 314*c*[^art_314c-1]
+
+<sup>1</sup> Jede Person kann der Kindesschutzbehörde Meldung erstatten, wenn die körperliche, psychische oder sexuelle Integrität eines Kindes gefährdet erscheint.
+
+[^art_314c-1]: Eingefügt durch Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+
+###### 5. Melderechte
+
+2 Liegt eine Meldung im Interesse des Kindes, so sind auch Personen meldeberechtigt, die dem Berufsgeheimnis nach dem Strafgesetzbuch[^5_melderechte-1] unterstehen. Diese Bestimmung gilt nicht für die nach dem Strafgesetzbuch an das Berufsgeheimnis gebundenen Hilfspersonen.
+
+[^5_melderechte-1]: SR 311.0
+
+###### 6. Meldepflichten
+
+###### Art. 314*d*[^art_314d-1]
+
+<sup>1</sup> Folgende Personen, soweit sie nicht dem Berufsgeheimnis nach dem Strafgesetzbuch[^art_314d-2] unterstehen, sind zur Meldung verpflichtet, wenn konkrete Hinweise dafür bestehen, dass die körperliche, psychische oder sexuelle Integrität eines Kindes gefährdet ist und sie der Gefährdung nicht im Rahmen ihrer Tätigkeit Abhilfe schaffen können:
+
+- 1. Fachpersonen aus den Bereichen Medizin, Psychologie, Pflege, Betreuung, Erziehung, Bildung, Sozialberatung, Religion und Sport, die beruflich regelmässig Kontakt zu Kindern haben;
+- 2. wer in amtlicher Tätigkeit von einem solchen Fall erfährt.
+
+<sup>2</sup> Die Meldepflicht erfüllt auch, wer die Meldung an die vorgesetzte Person richtet.
+
+<sup>3</sup> Die Kantone können weitere Meldepflichten vorsehen.
+
+[^art_314d-1]: Eingefügt durch Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^art_314d-2]: SR 311.0
+
+###### 7. Mitwirkung und Amtshilfe
+
+###### Art. 314*e*[^art_314e-1]
+
+<sup>1</sup> Die am Verfahren beteiligten Personen und Dritte sind zur Mitwirkung bei der Abklärung des Sachverhalts verpflichtet. Die Kindesschutzbehörde trifft die zur Wahrung schutzwürdiger Interessen erforderlichen Anordnungen. Nötigenfalls ordnet sie die zwangsweise Durchsetzung der Mitwirkungspflicht an.
+
+<sup>2</sup> Personen, die dem Berufsgeheimnis nach dem Strafgesetzbuch[^art_314e-2] unterstehen, sind zur Mitwirkung berechtigt, ohne sich vorgängig vom Berufsgeheimnis entbinden zu lassen. Diese Bestimmung gilt nicht für die nach dem Strafgesetzbuch an das Berufsgeheimnis gebundenen Hilfspersonen.
+
+<sup>3</sup> Personen, die dem Berufsgeheimnis nach dem Strafgesetzbuch unterstehen, sind zur Mitwirkung verpflichtet, wenn die geheimnisberechtigte Person sie dazu ermächtigt hat oder die vorgesetzte Behörde oder die Aufsichtsbehörde sie auf Gesuch der Kindesschutzbehörde vom Berufsgeheimnis entbunden hat. Artikel 13 des Anwaltsgesetzes vom 23. Juni 2000[^art_314e-3] bleibt vorbehalten.
+
+<sup>4</sup> Verwaltungsbehörden und Gerichte geben die notwendigen Akten heraus, erstatten Bericht und erteilen Auskünfte, soweit nicht schutzwürdige Interessen entgegenstehen.
+
+[^art_314e-1]: Eingefügt durch Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^art_314e-2]: SR 311.0
+[^art_314e-3]: SR 935.61
+
 ###### VII. Zuständigkeit
 
 ###### 1. Im Allgemeinen
@@ -5093,9 +5153,11 @@ Die Begleit-, die Vertretungs- und die Mitwirkungsbeistandschaft können miteina
 
 <sup>1</sup> Die Erwachsenenschutzbehörde ernennt als Beistand oder Beiständin eine natürliche Person, die für die vorgesehenen Aufgaben persönlich und fachlich geeignet ist, die dafür erforderliche Zeit einsetzen kann und die Aufgaben selber wahrnimmt. Bei besonderen Umständen können mehrere Personen ernannt werden.
 
-<sup>2</sup> Die ernannte Person ist verpflichtet, die Beistandschaft zu übernehmen, wenn nicht wichtige Gründe dagegen sprechen.
+<sup>2</sup> Die Person darf nur mit ihrem Einverständnis ernannt werden.[^art_400-1]
 
 <sup>3</sup> Die Erwachsenenschutzbehörde sorgt dafür, dass der Beistand oder die Beiständin die erforderliche Instruktion, Beratung und Unterstützung erhält.
+
+[^art_400-1]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 2801; BBl 2017 1811 3205).
 
 ###### II. Wünsche der betroffenen Person oder ihr nahestehender Personen
 
@@ -5539,7 +5601,12 @@ Auf Massnahmen, die die Bewegungsfreiheit der betroffenen Personen in der Einric
 
 <sup>1</sup> Jede Person kann der Erwachsenenschutzbehörde Meldung erstatten, wenn eine Person hilfsbedürftig erscheint. Vorbehalten bleiben die Bestimmungen über das Berufsgeheimnis.
 
-<sup>2</sup> Wer in amtlicher Tätigkeit von einer solchen Person erfährt, ist meldepflichtig. Die Kantone können weitere Meldepflichten vorsehen.
+<sup>2</sup> Wer in amtlicher Tätigkeit von einer solchen Person erfährt und der Hilfsbedürftigkeit im Rahmen seiner Tätigkeit nicht Abhilfe schaffen <br> <br>kann, ist meldepflichtig. Vorbehalten bleiben die Bestimmungen über das Berufsgeheimnis.[^art_443-1]
+
+<sup>3</sup> Die Kantone können weitere Meldepflichten vorsehen.[^art_443-2]
+
+[^art_443-1]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^art_443-2]: Eingefügt durch Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
 
 ###### B. Prüfung der Zuständigkeit
 
@@ -5589,11 +5656,13 @@ Auf Massnahmen, die die Bewegungsfreiheit der betroffenen Personen in der Einric
 
 <sup>1</sup> Die am Verfahren beteiligten Personen und Dritte sind zur Mitwirkung bei der Abklärung des Sachverhalts verpflichtet. Die Erwachsenenschutzbehörde trifft die zur Wahrung schutzwürdiger Interessen erforderlichen Anordnungen. Nötigenfalls ordnet sie die zwangsweise Durchsetzung der Mitwirkungspflicht an.
 
-<sup>2</sup> Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker und Hebammen sowie ihre Hilfspersonen sind nur dann zur Mitwirkung verpflichtet, wenn die geheimnisberechtigte Person sie dazu ermächtigt hat oder die vorgesetzte Stelle sie auf Gesuch der Erwachsenenschutzbehörde vom Berufsgeheimnis entbunden hat.
+<sup>2</sup> Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker, Hebammen und Entbindungspfleger, Chiropraktoren, Psychologen sowie ihre Hilfspersonen sind nur dann zur Mitwirkung verpflichtet, wenn die geheimnisberechtigte Person sie dazu ermächtigt hat oder die vorgesetzte Behörde oder die Aufsichtsbehörde sie auf eigenes Gesuch oder auf Gesuch der Erwachsenenschutzbehörde vom Berufsgeheimnis entbunden hat.[^art_448-1]
 
 <sup>3</sup> Nicht zur Mitwirkung verpflichtet sind Geistliche, Rechtsanwältinnen und Rechtsanwälte, Verteidigerinnen und Verteidiger, Mediatorinnen und Mediatoren sowie ehemalige Beiständinnen und Beistände, die für das Verfahren ernannt wurden.
 
 <sup>4</sup> Verwaltungsbehörden und Gerichte geben die notwendigen Akten heraus, erstatten Bericht und erteilen Auskünfte, soweit nicht schutzwürdige Interessen entgegenstehen.
+
+[^art_448-1]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
 
 ###### G. Begutachtung in einer Einrichtung
 
@@ -10341,8 +10410,6 @@ Anleihensobligationen, die auf den Namen der Gläubiger oder auf den Inhaber lau
 - 1. durch Errichtung einer Grundpfandverschreibung oder eines Schuldbriefes für das ganze Anleihen und die Bezeichnung eines Stellvertreters für die Gläubiger und den Schuldner;
 - 2. durch die Errichtung eines Grundpfandrechtes für das ganze Anleihen zugunsten der Ausgabestelle und Bestellung eines Pfandrechtes an dieser Grundpfandforderung für die Obligationsgläubiger.
 
-###### B. …
-
 #### Dreiundzwanzigster Titel: Das Fahrnispfand
 
 ##### Erster Abschnitt: Faustpfand und Retentionsrecht
@@ -10988,6 +11055,32 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 <sup>3</sup> Das Eidgenössische Justiz- und Polizeidepartement sowie das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport legen für das Grundbuch und für die amtliche Vermessung Datenmodelle und einheitliche Schnittstellen fest.
 
 [^art_949a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953). Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+
+###### 4*a*. …
+
+###### Art. 949*b*[^art_949b-1]
+
+[^art_949b-1]: Noch nicht in Kraft (AS 2018 4017).
+
+###### 4*b.* …
+
+###### Art. 949*c*[^art_949c-1]
+
+[^art_949c-1]: Noch nicht in Kraft (AS 2018 4017).
+
+###### 4*c*. Beizug Privater zur Nutzung des informatisierten Grundbuchs
+
+###### Art. 949*d*[^art_949d-1]
+
+<sup>1</sup> Die Kantone, die das Grundbuch mittels Informatik führen, können private Aufgabenträger einsetzen, um:
+
+- 1. den Zugriff auf die Daten des Grundbuchs im Abrufverfahren zu gewährleisten;
+- 2. den öffentlichen Zugang zu den ohne Interessennachweis einsehbaren Daten des Hauptbuchs zu gewährleisten;
+- 3. den elektronischen Geschäftsverkehr mit dem Grundbuchamt abzuwickeln.
+
+<sup>2</sup> Die privaten Aufgabenträger unterstehen der Aufsicht der Kantone und der Oberaufsicht des Bundes.
+
+[^art_949d-1]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 (Beurkundung des Personenstands und Grundbuch), in Kraft seit 1. Jan. 2019 (AS 2018 4017; BBl 2014 3551).
 
 ###### 5. Amtliche Vermessung
 
@@ -12190,11 +12283,11 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 ###### a. …
 
-###### Art. 39[^art_39-3]
+###### Art. 39[^art_39-2]
 
 …
 
-[^art_39-3]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817)
+[^art_39-2]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817)
 
 ###### b. Verhältnis zum Grundbuch
 

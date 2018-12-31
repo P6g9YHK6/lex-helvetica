@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20180101/it"
-version_date: "2018-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20190101/it"
+version_date: "2019-01-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
+del 10 dicembre 1907 (Stato 1° gennaio 2019) (Stato 1° gennaio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -543,23 +543,23 @@ L’istanza cade se, entro il termine indicato, la persona sparita od assente si
 
 [^capo_secondo_degli_atti_dello_stato_civi-1]: Nuovo testo giusta il n. I 1 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
 
-##### A. Registri
+##### A. Registro
 
 ###### I. In genere
 
-###### Art. 39
+###### Art. 39[^art_39-1]
 
-<sup>1</sup> Per la documentazione dello stato civile si tengono appositi registri elettronici.[^art_39-1]
+<sup>1</sup> Lo stato civile è documentato in un registro elettronico (registro dello stato civile).
 
 <sup>2</sup> Lo stato civile comprende in particolare i dati seguenti:
 
-- 1. i fatti dello stato civile che toccano direttamente una persona, quali nascita, matrimonio, morte;
-- 2. lo statuto personale e familiare di una persona, come maggiore età, filiazione e vincolo coniugale;
+- 1. i fatti dello stato civile come nascita, matrimonio, registrazione di un’unione domestica, morte;
+- 2. lo statuto personale e familiare come maggiore età, filiazione, vincolo coniugale, unione domestica registrata;
 - 3. i nomi;
 - 4. i diritti di attinenza cantonali e comunali;
 - 5. la cittadinanza nazionale.
 
-[^art_39-1]: Nuovo testo giusta il n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
+[^art_39-1]: Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario), in vigore dal 1° gen. 2019 (RU 2018 4017; FF 2014 3059).
 
 ###### II. Obbligo di notificazione
 
@@ -615,7 +615,10 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 - 2. [^art_43a-4] il servizio federale competente per la gestione del sistema di ricerca informatizzato di polizia di cui all’articolo 15 della legge federale del 13 giugno 2008[^art_43a-5] sui sistemi d’informazione di polizia della Confederazione e i servizi di filtraggio dei corpi di polizia cantonali e comunali collegati a tale sistema;
 - 3. il servizio federale competente per la gestione del casellario giudiziale informatizzato di cui all’articolo 359[^art_43a-6] del Codice penale;
 - 4. il servizio federale competente per la ricerca di persone scomparse[^art_43a-7];
-- 5. [^art_43a-8] il Servizio delle attività informative della Confederazione per individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo l’articolo 6 capoverso 1 lettera a della legge federale del 25 settembre 2015[^art_43a-9] sulle attività informative.
+- 5. [^art_43a-8] il Servizio delle attività informative della Confederazione per individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo l’articolo 6 capoverso 1 lettera a della legge federale del 25 settembre 2015[^art_43a-9] sulle attività informative;
+- 6. [^art_43a-10] le autorità competenti per la tenuta dei registri cantonali e comunali degli abitanti ai sensi della legge del 23 giugno 2006[^art_43a-11] sull’armonizzazione dei registri;
+- 7. [^art_43a-12] il servizio federale competente per la tenuta del registro centrale degli assicurati di cui all’articolo 71 capoverso 4 lettera a della legge federale del 20 dicembre 1946[^art_43a-13] sull’assicurazione per la vecchiaia e per i superstiti;
+- 8. [^art_43a-14] i servizi federali competenti per la gestione del registro degli Svizzeri all’estero di cui all’articolo 4 capoverso 1 della legge federale del 24 marzo 2000[^art_43a-15] sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri.
 
 [^art_43a-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
 [^art_43a-2]: Introdotto dal n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
@@ -626,6 +629,12 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 [^art_43a-7]: Attualmente l’Ufficio federale di polizia.
 [^art_43a-8]: Introdotto dal n. II 4 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
 [^art_43a-9]: RS 121
+[^art_43a-10]: Introdotto dal n. I 1 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario), in vigore dal 1° gen. 2019 (RU 2018 4017; FF 2014 3059).
+[^art_43a-11]: RS 431.02
+[^art_43a-12]: Introdotto dal n. I 1 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario), in vigore dal 1° gen. 2019 (RU 2018 4017; FF 2014 3059).
+[^art_43a-13]: RS 831.10
+[^art_43a-14]: Introdotto dal n. I 1 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario), in vigore dal 1° gen. 2019 (RU 2018 4017; FF 2014 3059).
+[^art_43a-15]: RS 235.2
 
 ##### B. Organizzazione
 
@@ -663,22 +672,30 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 [^art_45-1]: Nuovo testo giusta il n. 8 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 [^art_45-2]: Nuovo testo giusta il n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
 
-###### I*a*. Banca dati centrale
+###### I*a*. Sistema centrale d’informazione sulle persone
 
 ###### Art. 45*a*[^art_45a-1]
 
-<sup>1</sup> La Confederazione gestisce per i Cantoni una banca dati centrale.
+<sup>1</sup> La Confederazione gestisce e sviluppa un sistema centrale d’informazione sulle persone per la tenuta del registro dello stato civile.
 
-<sup>2</sup> La banca dati è finanziata dai Cantoni. I costi sono ripartiti in base al numero di abitanti.
+<sup>2</sup> La Confederazione si assume i costi di gestione e sviluppo.
 
-<sup>3</sup> Nei limiti della legge e con la partecipazione dei Cantoni, il Consiglio federale disciplina:
+<sup>3</sup> I Cantoni versano alla Confederazione un emolumento annuo per l’uso del sistema a scopi inerenti allo stato civile.
 
-- 1. la procedura di collaborazione;
-- 2. i diritti di accesso delle autorità dello stato civile;
-- 3. le misure organizzative e tecniche necessarie per garantire la protezione e la sicurezza dei dati;
-- 4. l’archiviazione.
+<sup>4</sup> La Confederazione coinvolge i Cantoni nello sviluppo del sistema. Fornisce loro il sostegno tecnico per l’uso del sistema.
 
-[^art_45a-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
+<sup>5</sup> Con la partecipazione dei Cantoni, il Consiglio federale disciplina:
+
+- 1. i dettagli relativi al coinvolgimento dei Cantoni nello sviluppo del sistema;
+- 2. l’ammontare dell’emolumento versato dai Cantoni per l’uso del sistema;
+- 3. i diritti di accesso delle autorità dello stato civile e degli altri servizi aventi accesso al sistema;
+- 4. la collaborazione operativa tra la Confederazione e i Cantoni;
+- 5. le misure tecniche e organizzative necessarie per garantire la protezione e la sicurezza dei dati;
+- 6. l’archiviazione dei dati.
+
+<sup>6</sup> Il Consiglio federale può prescrivere che i costi delle prestazioni fornite a terzi per scopi non inerenti allo stato civile siano loro addebitati.
+
+[^art_45a-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile (RU 2004 2911; FF 2001 1417). Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario), in vigore dal 1° gen. 2019 (RU 2018 4017; FF 2014 3059).
 
 ###### II. Responsabilità
 
@@ -4171,6 +4188,49 @@ L’autorità di protezione dei minori priva i genitori dell’autorità parenta
 
 [^art_314b-1]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
+###### 5. Diritti di avviso
+
+###### Art. 314*c*[^art_314c-1]
+
+<sup>1</sup> Quando l’integrità fisica, psichica o sessuale di un minorenne pare minacciata, chiunque può avvisarne l’autorità di protezione dei minori.
+
+<sup>2</sup> Se l’avviso è nell’interesse del minorenne, anche le persone vincolate dal segreto professionale secondo il Codice penale[^art_314c-2] possono avvisare l’autorità di protezione dei minori. La presente disposizione non si applica agli ausiliari vincolati dal segreto professionale secondo il Codice penale.
+
+[^art_314c-1]: Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+[^art_314c-2]: RS 311.0
+
+###### 6. Obblighi di avviso
+
+###### Art. 314*d*[^art_314d-1]
+
+<sup>1</sup> Salvo che siano vincolate dal segreto professionale secondo il Codice penale[^art_314d-2], le seguenti persone sono tenute ad avvisare l’autorità di protezione dei minori se vi sono indizi concreti che l’integrità fisica, psichica o sessuale di un minorenne è minacciata ed esse non possono rimediarvi nell’ambito della loro attività:
+
+- 1. i professionisti dei settori della medicina, della psicologia, delle cure, dell’accudimento, dell’educazione, della formazione, della consulenza sociale, della religione e dello sport che nella loro attività professionale sono regolarmente in contatto con minorenni;
+- 2. le persone che apprendono nello svolgimento di un’attività ufficiale che un minorenne versa in tali condizioni.
+
+<sup>2</sup> Adempie l’obbligo di avviso pure chi avvisa il proprio superiore.
+
+<sup>3</sup> I Cantoni possono prevedere ulteriori obblighi di avviso.
+
+[^art_314d-1]: Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+[^art_314d-2]: RS 311.0
+
+###### 7. Collaborazione e assistenza amministrativa
+
+###### Art. 314*e*[^art_314e-1]
+
+<sup>1</sup> Le persone che partecipano al procedimento e i terzi sono tenuti a collaborare all’accertamento dei fatti. L’autorità di protezione dei minori prende le disposizioni necessarie per la salvaguardia di interessi degni di protezione. Se necessario, ordina l’esecuzione coattiva dell’obbligo di collaborare.
+
+<sup>2</sup> Le persone vincolate dal segreto professionale secondo il Codice penale[^art_314e-2] possono collaborare senza farsi previamente liberare dal segreto professionale. La presente disposizione non si applica agli ausiliari vincolati dal segreto professionale secondo il Codice penale.
+
+<sup>3</sup> Le persone vincolate dal segreto professionale secondo il Codice penale sono tenute a collaborare se sono state autorizzate a farlo dal titolare del segreto o se, su richiesta dell’autorità di protezione dei minori, l’autorità superiore o l’autorità di vigilanza le ha liberate dal segreto professionale. È fatto salvo l’articolo 13 della legge del 23 giugno 2000[^art_314e-3] sugli avvocati.
+
+<sup>4</sup> Le autorità amministrative e giudiziarie consegnano gli atti necessari, fanno rapporto e forniscono informazioni, sempre che non vi si oppongano interessi degni di protezione.
+
+[^art_314e-1]: Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+[^art_314e-2]: RS 311.0
+[^art_314e-3]: RS 935.61
+
 ###### VII. Competenza
 
 ###### 1. In genere
@@ -4628,7 +4688,7 @@ L’indivisione si scioglie:
 
 [^art_349-1]: Abrogati dal n. I 4 della LF del 26 giu. 1998, con effetto dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
 
-### Parte terza:[^parte_terza_della_protezione_degli_adult-1] Della protezione degli adulti
+### Parte terza:[^parte_terza_della_protezione_degli_adult-1] <br>Della protezione degli adulti
 
 [^parte_terza_della_protezione_degli_adult-1]: Nuovo testo giusta il n. I 1 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
@@ -5078,9 +5138,11 @@ L’amministrazione di sostegno e le curatele di rappresentanza e di cooperazion
 
 <sup>1</sup> L’autorità di protezione degli adulti nomina quale curatore una persona fisica che sia idonea, dal profilo personale e delle competenze, ad adempiere i compiti previsti, disponga del tempo necessario e svolga personalmente i suoi compiti. In circostanze particolari possono essere nominati più curatori.
 
-<sup>2</sup> La persona nominata deve investirsi della curatela, salvo che motivi gravi vi si oppongano.
+<sup>2</sup> Può essere nominato curatore soltanto chi vi abbia acconsentito.[^art_400-1]
 
 <sup>3</sup> L’autorità di protezione degli adulti si adopera affinché siano forniti al curatore l’istruzione, la consulenza e il sostegno necessari.
+
+[^art_400-1]: Nuovo testo giusta il n. I della LF del 29 set. 2017, in vigore dal 1° gen. 2019 (RU 2018 2801; FF 2017 1565 2815).
 
 ###### II. Desideri dell’interessato o delle persone a lui vicine
 
@@ -5524,7 +5586,12 @@ Alle misure restrittive della libertà di movimento in seno all’istituto si ap
 
 <sup>1</sup> Quando una persona pare bisognosa d’aiuto, chiunque può avvisarne l’autorità di protezione degli adulti. Sono fatte salve le disposizioni sul segreto professionale.
 
-<sup>2</sup> Chiunque, nello svolgimento di un’attività ufficiale, apprende che una persona versa in tali condizioni è tenuto ad avvisarne l’autorità di protezione degli adulti. I Cantoni possono prevedere ulteriori obblighi di avviso.
+<sup>2</sup> Chiunque, nello svolgimento di un’attività ufficiale, apprende che una persona versa in tali condizioni è tenuto ad avvisarne l’autorità di protezione degli adulti se non può rimediarvi nell’ambito della sua attività. Sono fatte salve le disposizioni sul segreto professionale.[^art_443-1]
+
+<sup>3</sup> I Cantoni possono prevedere ulteriori obblighi di avviso.[^art_443-2]
+
+[^art_443-1]: Nuovo testo giusta il n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+[^art_443-2]: Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
 
 ###### B. Esame della competenza
 
@@ -5574,11 +5641,13 @@ Alle misure restrittive della libertà di movimento in seno all’istituto si ap
 
 <sup>1</sup> Le persone che partecipano al procedimento e i terzi sono tenuti a collaborare all’accertamento dei fatti. L’autorità di protezione degli adulti prende le disposizioni necessarie per la salvaguardia di interessi degni di protezione. Se necessario, ordina l’esecuzione coattiva dell’obbligo di collaborare.
 
-<sup>2</sup> I medici, i dentisti, i farmacisti, le levatrici e i loro ausiliari sono tenuti a collaborare soltanto se sono stati autorizzati a farlo dal titolare del segreto o se, su richiesta dell’autorità di protezione degli adulti, l’organo loro preposto li ha liberati dal segreto professionale.
+<sup>2</sup> I medici, i dentisti, i farmacisti, le levatrici, i chiropratici e gli psicologi, nonché i loro ausiliari, sono tenuti a collaborare soltanto se sono stati autorizzati a farlo dal titolare del segreto o se, su loro richiesta o su richiesta dell’autorità di protezione degli adulti, l’autorità superiore o l’autorità di vigilanza li ha liberati dal segreto professionale.[^art_448-1]
 
 <sup>3</sup> Non sono tenuti a collaborare gli ecclesiastici, gli avvocati, i difensori e i mediatori, nonché gli ex curatori che avevano patrocinato l’interessato nel procedimento.
 
 <sup>4</sup> Le autorità amministrative e giudiziarie consegnano gli atti necessari, fanno rapporto e forniscono informazioni, sempre che non vi si oppongano interessi degni di protezione.
+
+[^art_448-1]: Nuovo testo giusta il n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
 
 ###### G. Ricovero per perizia
 
@@ -5824,11 +5893,11 @@ Il coniuge superstite o il partner registrato superstite riceve:[^art_462-2]
 [^art_462-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 [^art_462-2]: Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
-##### C. ...
-
 ###### Art. 463 e 464[^art_463-1]
 
 [^art_463-1]: Abrogati dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122; FF 1979 II 1119).
+
+##### C. ...
 
 ###### Art. 465[^art_465-1]
 
@@ -10977,6 +11046,32 @@ Il possessore che vuol far valere la prescrizione acquisitiva ha diritto di aggi
 <sup>3</sup> Il Dipartimento federale di giustizia e polizia e il Dipartimento federale della difesa, della protezione della popolazione e dello sport definiscono modelli di dati e interfaccia uniformi per il registro fondiario e per la misurazione catastale.
 
 [^art_949a-1]: Introdotto giusta il n. I della LF del 4 ott. 1991 (RU 1993 1404; FF 1988 III 821). Nuovo testo giusta il n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+
+###### 4*a*. ...
+
+###### Art. 949*b*[^art_949b-1]
+
+[^art_949b-1]: Non ancora in vigore (RU 2018 4017).
+
+###### 4*b*. ...
+
+###### Art. 949*c*[^art_949c-1]
+
+[^art_949c-1]: Non ancora in vigore (RU 2018 4017).
+
+###### 4*c*. Ricorso a privati per l’uso del registro fondiario informatizzato
+
+###### Art. 949*d*[^art_949d-1]
+
+<sup>1</sup> I Cantoni che tengono il registro fondiario su supporti informatici possono incaricare organizzazioni private di realizzare i compiti seguenti:
+
+- 1. garantire l’accesso ai dati del registro fondiario mediante procedura di richiamo;
+- 2. garantire l’accesso pubblico ai dati del libro mastro consultabili senza dover far valere un interesse;
+- 3. svolgere le pratiche con l’ufficio del registro fondiario per via elettronica.
+
+<sup>2</sup> Le organizzazioni incaricate sottostanno alla vigilanza dei Cantoni e all’alta vigilanza della Confederazione.
+
+[^art_949d-1]: Introdotto dal n. I 2 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario), in vigore dal 1° gen. 2019 (RU 2018 4017; FF 2014 3059).
 
 ###### 5. Misurazione ufficiale
 
