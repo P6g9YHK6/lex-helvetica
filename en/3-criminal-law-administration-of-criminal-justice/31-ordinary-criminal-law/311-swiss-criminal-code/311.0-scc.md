@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Swiss Criminal Code of 21 December 1937"
 short: "SCC"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20180301/en"
-version_date: "2018-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20190101/en"
+version_date: "2019-01-01"
 type: "Federal act"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 # Swiss Criminal Code
 
-of 21 December 1937 (Status as of 1 March 2018)
+of 21 December 1937 (Status as of 1 January 2019)
 
 The Federal Assembly the Swiss Confederation,
 
@@ -431,7 +431,7 @@ If an entitled person files a complaint against one person who participated in t
 
 <sup>2</sup> If the monetary penalty has been imposed by an administrative authority, the court decides on the alternative custodial sentence.
 
-<sup>3</sup> to <sup>5</sup> …[^art_36-1]
+3–5 …[^art_36-1]
 
 [^art_36-1]: Repealed by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), with effect from 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721). 
 
@@ -631,7 +631,7 @@ If the offender is so seriously affected by the immediate consequences of his ac
 
 ##### Art. 55a[^art_55a-1]
 
-<sup>1</sup> In a case of common assault (Art. 123 no. 2 para. 3–5), repeated acts of aggression (Art. 126 para. 2 let. b, b<sup>bis</sup> and c), threatening behaviour (Art. 180 para. 2) and coercion (Art. 181), the public prosecutor or the court may suspend the proceedings if:[^art_55a-2]
+<sup>1</sup> In a case of common assault (Art. 123 no 2 para. 3–5), repeated acts of aggression (Art. 126 para. 2 let. b, b<sup>bis</sup> and c), threatening behaviour (Art. 180 para. 2) and coercion (Art. 181), the public prosecutor or the court may suspend the proceedings if:[^art_55a-2]
 
 - a.[^art_55a-3] the victim: 1. is the spouse of the offender and the offence was committed during the marriage or within a year of divorce, or
 - 2. is the registered partner of the offender and the offence was committed during the registered partnership or within a year of its dissolution, or
@@ -1085,29 +1085,49 @@ The court may expel a foreign national from Switzerland for 3–15 years if he i
 
 ##### Art. 67[^art_67-1]
 
-<sup>1</sup> If a person has committed a felony or misdemeanour in the course of carrying on a professional activity or an organised non-professional activity, and has as a result received a custodial sentence in excess of six months, and if there is a risk that he will abuse his activity in order to commit a further felony or misdemeanour, the court may prohibit him totally or partially from carrying on this activity or comparable activities for a period of six months to five years.[^art_67-2]
+<sup>1</sup> If a person has committed a felony or misdemeanour while carrying on a professional activity or an organised non-professional activity, and has as a result received a custodial sentence in excess of six months, and if there is a risk that he will abuse his activity in order to commit a further felony or misdemeanour, the court may prohibit him totally or partially from carrying on this activity or comparable activities for a period of six months to five years.[^art_67-2]
 
-<sup>2</sup> If a person has committed a felony or misdemeanour against a minor or another especially vulnerable person and if there is a risk that in the course of carrying on a professional activity or an organised nonprofessional activity that involves regular contact with any minors or with other especially vulnerable persons he will commit further offences of this nature, the court may prohibit him from carrying on the activity concerned for one to ten years.
+<sup>2</sup> If a person has committed a felony or misdemeanour against a minor or another especially vulnerable person and if there is a risk that in carrying on a professional activity or an organised non-professional activity that involves regular contact with any minors or with other especially vulnerable persons he will commit further offences of this nature, the court may prohibit him from carrying on the activity concerned for one to ten years.
 
-<sup>3</sup> If a person is sentenced to a custodial sentence of more than six months or a measure in accordance with Articles 59–61 or 64 for any of the following offences, the court shall prohibit him from carrying on any professional activity or organised non-professional activity that involves regular contact with any minors for ten years:[^art_67-3]
+<sup>2bis</sup> The court may impose a lifelong prohibition order under paragraph 2 if is anticipated that the offender will still represent a danger after the period of ten years. At the request of the executive authority, it may extend a prohibition order that is limited in time in terms of paragraph 2 by a maximum of five years on any one occasion if this is deemed necessary to prevent the offender from committing further felonies and misdemeanours of the type that led to the prohibition order.[^art_67-3]
 
-- a. trafficking in human beings (Art. 182), indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of judgement or resistance (Art. 191), sexual acts with persons in institutional care, prisoners and persons on remand (Art. 192), exploitation of a person in a position of need or dependency (Art. 193) or encouraging prostitution (Art. 195), provided the offence is committed against a minor;
-- b. sexual acts with children (Art. 187) or sexual acts with dependent persons (Art. 188);
-- c. aggravated pornography (Art. 197 No 3[^art_67-4]), provided the content of the items or performances involved sexual acts with children.
+<sup>3</sup> If a person receives a sentence or is made subject to a measure under Articles 59–61, 63 or 64 for any of the following offences, the court shall prohibit him for the rest of his life from carrying on any professional activity or organised non-professional activity that involves regular contact with any minors:
 
-<sup>4</sup> If a person is sentenced to a custodial sentence of over six months or a measure in accordance with Articles 59–61 or 64 for committing any of the following offences against an especially vulnerable adult person, the court shall prohibit him from carrying on any professional activity or organised non-professional activity that involves regular contact with especially vulnerable adult persons for ten years: trafficking in human beings (Art. 182), indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of judgement or resistance (Art. 191), sexual acts with persons in institutional care, prisoners and persons on remand (Art. 192), exploitation of a person in a position of need or dependency (Art. 193) or encouraging prostitution (Art. 195).[^art_67-5]
+- a. trafficking in human beings (Art. 182) where the offence was committed for the purpose of the sexual exploitation of a minor;
+- b. sexual acts with children (Art. 187), sexual acts with dependent persons (Art. 188) or sexual acts with minors against payment (Art. 196);
+- c. indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of judgement or resistance (Art. 191), sexual acts with persons in institutional care, prisoners and persons on remand (Art. 192), exploitation of a person in a position of need or dependency (Art. 193), indecent conduct (Art. 194), encouraging prostitution (Art. 195) or sexual harassment (Art. 198), where the offence is committed against or in front of a minor;
+- d. pornography (Art. 197): 1. under Article 197 paragraph 1 or 3,
+- 2. under Article 197 paragraph 4 or 5, where the content of the items or performances involved sexual acts with minors.[^art_67-4]
 
-<sup>5</sup> If the offender receives a sentence or is made subject to a measure for two or more offences in the same proceedings, the court shall specify what portion of the sentence or which measure applies to an offence that entails an activity prohibition order. This portion of the sentence, the measure and the offence are decisive in determining whether an activity prohibition order under paragraph 1, 2, 3 or 4 is imposed. The sentence portions for two or more relevant offences are added together. More than one activity prohibition order may be imposed.
+<sup>4</sup> If a person receives a sentence or is made subject to a measure under Articles 59–61, 63 or 64 for any of the following offences, the court shall prohibit him from carrying on any professional activity or organised non-professional activity that involves regular contact with especially vulnerable adult persons, as well as any professional activity or organised non-professional activity in the health sector that involves direct contact with patients:
 
-<sup>6</sup> The court may impose lifelong prohibition orders under paragraphs 2, 3 and 4 if it is probable that a term of ten years is insufficient to guarantee that the offender will no longer represent a risk. On application from the executive authority, it may extend limited prohibition orders under paragraphs 2, 3 and 4 by a maximum of five years in each case if this is necessary to prevent the offender from committing further felonies and misdemeanours of the type that gave rise to the prohibition order.
+- a. trafficking in human beings (Art. 182) for the purpose of sexual exploitation, indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of judgement or resistance (Art. 191), sexual acts with persons in institutional care, prisoners and persons on remand (Art. 192), exploitation of a person in a position of need or dependency (Art. 193), indecent conduct (Art. 194), encouraging prostitution (Art. 195) or sexual harassment (Art. 198), where the offence is committed against or in front of:
+- 1. an especially vulnerable adult victim, or
+- 2. an adult victim who is not especially vulnerable, but who was incapable of resistance or of judgement or who was unable to defend him- or herself as a result of physical or psychological dependence;
+- b. pornography (Art. 197 para. 2 first sentence and para. 4 or 5), where the items or performances had the following content:
+- 1. sexual acts with especially vulnerable adult victims, or
+- 2. sexual acts with adult victims who are not especially vulnerable, but who were incapable of resistance or of judgement or who were unable to defend themselves as a result of physical or psychological dependence.[^art_67-5]
 
-<sup>7</sup> The court may order probation assistance for the duration of the prohibition orders. It shall order probation assistance in every case in which a prohibition order has been imposed for an offence under paragraph 3 or 4.
+<sup>4bis</sup> By way of exception, the court may refrain from imposing a prohibition order under paragraph 3 or 4 in particularly minor cases if a prohibition order of this type does not appear necessary to prevent the offender from committing further offences of the same type. The court may not refrain from imposing a prohibition order if the offender:
+
+- a. has been convicted of trafficking in human beings (Art. 182), indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of judgement or resistance (Art. 191) or encouraging prostitution (Art. 195); or
+- b. is a paedophile in accordance with the internationally recognised classification criteria.[^art_67-6]
+
+<sup>5</sup> If the offender receives a sentence or is made subject to a measure for two or more offences in the same proceedings, the court shall specify what portion of the sentence or which measure applies to an offence that entails an activity prohibition order. This portion of the sentence, the measure and the offence are decisive in determining whether an activity prohibition order under paragraph 1, 2, 2<sup>bis</sup>, 3 or 4 is imposed. The sentence portions for two or more relevant offences are added together. More than one activity prohibition order may be imposed.[^art_67-7]
+
+<sup>6</sup> The court may order probation assistance for the duration of the prohibition orders.[^art_67-8]
+
+<sup>7</sup> …[^art_67-9]
 
 [^art_67-1]: Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819). 
 [^art_67-2]: Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721). 
-[^art_67-3]: Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721). 
-[^art_67-4]: Art. 197 has now been reworked. 
-[^art_67-5]: Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721). 
+[^art_67-3]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_67-4]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_67-5]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_67-6]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_67-7]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_67-8]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_67-9]: Repealed by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), with effect from 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
 
 ##### Content and scope
 
@@ -1121,7 +1141,25 @@ The court may expel a foreign national from Switzerland for 3–15 years if he i
 
 <sup>4</sup> Prohibition orders under Article 67 paragraphs 3 and 4 always apply to the entire activity.
 
+<sup>5</sup> The following are deemed to be activities with regular contact with minors or with other especially vulnerable persons:
+
+- a. activities that directly and specifically involve minors or other especially vulnerable persons, and in particular:
+- 1. teaching or training,
+- 2. parenting or counselling,
+- 3. care or supervision,
+- 4. nursing,
+- 5. physical examination or treatment,
+- 6. psychological examination or treatment,
+- 7. preparing and serving meals,
+- 8. transport,
+- 9. the direct sale or loan of objects intended specifically for minors or other particularly vulnerable persons, and acting as a direct intermediary in such sales or loans, where this is the main activity of the person concerned;
+- b. other activities that are primarily or repeatedly carried on in institutions that offer the services listed under letter a, with the exception of activities where it is ensured at the location or time concerned that no contact with minors or other especially vulnerable persons can take place.[^art_67a-2]
+
+<sup>6</sup> Especially vulnerable persons are persons who because of their age, an illness or long-term physical, mental or psychological impairment are dependent on help from others in their daily activities or way of living.[^art_67a-3]
+
 [^art_67a-1]: Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819). 
+[^art_67a-2]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_67a-3]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
 
 #### b. Contact prohibition and exclusion order
 
@@ -1159,18 +1197,26 @@ The court may expel a foreign national from Switzerland for 3–15 years if he i
 
 - a. in the case of a prohibition order under Article 67 paragraph 1 or under Article 67b: after the order has been in force for two years;
 - b. in the case of a limited prohibition order under Article 67 paragraph 2: after half of the term of the prohibition order, provided the order has been in force for at least three years;
-- c. in the case of a limited prohibition order under Article 67 paragraph 3 or 4: after the order has been in force for five years;
-- d. in the case of a lifelong prohibition order under Article 67 paragraph 2, 3 or 4: after the order has been in force for ten years.
+- c.[^art_67c-2] …
+- d.[^art_67c-3] in the case of a lifelong prohibition order under Article 67 paragraph 2<sup>bis</sup>: after the order has been in force for ten years.
 
 <sup>6</sup> If it is considered unlikely that the offender will commit any further felonies or misdemeanours by misusing an activity or by having contact with specific persons of a specific group to and the offender has provided reasonable compensation for the loss, damage or injury caused, the competent authority shall revoke the prohibition order in cases falling under paragraph 4 or 5.
 
+<sup>6bis</sup> Prohibition orders under Article 67 paragraphs 3 or 4 may not revoked.[^art_67c-4]
+
 <sup>7</sup> If the offender breaches an activity prohibition order or a contact prohibition and exclusion order or if he fails to comply with the associated probation assistance, or if such assistance cannot be provided or is no longer required, the competent authority shall submit a report to the court or the executive authority. The court or the executive authority may revoke or make a new order for probation assistance.
+
+<sup>7bis</sup> The executive authority may order probation assistance for the entire duration of the prohibition from carrying on an activity or the contact and exclusion order.[^art_67c-5]
 
 <sup>8</sup> If the offender fails to comply with the probation assistance during a probationary period, Article 95 paragraphs 4 and 5 apply.
 
 <sup>9</sup> If the offender breaches an activity prohibition order or a contact prohibition and exclusion order during a probationary period, Article 294 and the provisions on revoking a suspended sentence or the suspended part of a sentence and on a recall to custody in respect of a sentence or measure apply.
 
 [^art_67c-1]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819). 
+[^art_67c-2]: Repealed by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), with effect from 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_67c-3]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_67c-4]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_67c-5]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
 
 ##### Modification of a prohibition order or subsequent imposition of a prohibition order
 
@@ -1461,7 +1507,7 @@ Where he shows the required aptitude and the possibility exists, the prison inma
 <sup>7</sup> Article 36 of the Vienna Convention of 24 April 1963[^art_84-2] on Consular Relations and other regulations under international law on visits and correspondence that are binding on Switzerland are reserved.
 
 [^art_84-1]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889). 
-[^art_84-2]: SR 0.191.02 
+[^art_84-2]: SR 0.191.02
 
 #### Searches and inspections
 
@@ -1497,7 +1543,7 @@ Where he shows the required aptitude and the possibility exists, the prison inma
 
 <sup>3</sup> If parole is granted to an inmate serving a custodial sentence for an offence mentioned in Article 64 paragraph 1, and if on expiry of the probationary period a continuation of the probation assistance or the conduct orders appear to be required in order to reduce the risk of further offences of this type being committed, the court may at the request of the executive authority extend the probation assistance or the conduct orders in each case by one to five years or impose a new conduct order for this period. A recall to custody in accordance with Article 95 paragraph 5 is not possible in such cases.
 
-#### c. Successful completion of probation
+#### c. Successful completion of
 
 ##### Art. 88
 
@@ -1565,7 +1611,7 @@ If the person released on parole is of good behaviour throughout the probationar
 <sup>3</sup> The cantons shall enact disciplinary regulations applicable to the execution of sentences and measures. The regulations detail the disciplinary offences, the sanctions and how they are fixed, and regulate the procedure.
 
 [^art_91-1]: Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689). 
-[^art_91-2]: Originally let. c. 
+[^art_91-2]: Originally let. c.
 
 #### Interruption of execution
 
@@ -1589,7 +1635,7 @@ The execution of sentences and measures may be interrupted for good cause.
 <sup>4</sup> If the executive authority approves a request, it shall advise the person entitled to information of the confidentiality of the information disclosed. Persons entitled to victim support under the VSA are not required to maintain confidentiality in their dealings with a counsellor at a counselling service under Article 9 VSA.
 
 [^art_92a-1]: Inserted by No I 1 of the FA of 26 Sept. 2014 on Victims’ Right to Information, in force since 1 Jan. 2016 (AS 2015 1623; BBl 2014 889 913). See also the transitional provision to this amendment at the end of the text. 
-[^art_92a-2]: SR 312.5 
+[^art_92a-2]: SR 312.5
 
 ## Title Five: Probation Assistance, Conduct Orders and Voluntary Social Supervision 
 
@@ -1683,7 +1729,8 @@ The limitation period begins:
 
 <sup>2</sup> The limitation period for a custodial sentence is extended:
 
-- a. by the time that the offender spends serving without interruption that or any other custodial sentence or measure that is executed immediately beforehand; b. by the length of the probationary period in the case of release on parole.
+- a. by the time that the offender spends serving without interruption that or any other custodial sentence or measure that is executed immediately beforehand;
+- b. by the length of the probationary period in the case of release on parole.
 
 #### Commencement
 
@@ -1705,7 +1752,7 @@ The limitation period begins on the day on which the judgment becomes legally en
 
 <sup>2</sup> If the right to prosecute the offence would have been time barred had Articles 97 and 98 applied, the court may in its discretion impose a more lenient penalty.
 
-<sup>3</sup> Paragraphs 1 letters a, c and d and paragraph 2 apply if the right to prosecute or execute the sentence had not been time barred by 1 January 1983 in accordance with the law applicable until that point in time. Paragraph 1 letter b applies if the right to prosecute or execute the penalty is not time barred under the previous law when the Amendment of 18 June 2010 to this Code comes into force. Paragraph 1 letter e applies if the prosecution or the sentence is not time barred by 30 November 2008 in accordance with the law applicable until that point in time.<sup>107108</sup>
+<sup>3</sup> Paragraphs 1 letters a, c and d and paragraph 2 apply if the right to prosecute or execute the sentence had not been time barred by 1 January 1983 in accordance with the law applicable until that point in time. Paragraph 1 letter b applies if the right to prosecute or execute the penalty is not time barred under the previous law when the Amendment of 18 June 2010 to this Code comes into force. Paragraph 1 letter e applies if the prosecution or the sentence is not time barred by 30 November 2008 in accordance with the law applicable until that point in time.<sup>117118</sup>
 
 [^art_101-1]: Inserted by No I 1 of the FA of 15 June 2012 (Non-applicability of Limitation to Sexual or Pornography Offences against Prepubescent Children), in force since 1 Jan. 2013 (AS 2012 5951; BBl 2011 5977). 
 [^art_101-2]: Amended by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863). 
@@ -1738,9 +1785,7 @@ The limitation period begins on the day on which the judgment becomes legally en
 
 ## Part Two: Contraventions
 
-### Definition
-
-#### Art. 103
+### Art. 103
 
 Contraventions are acts that are punishable by a fine.
 
@@ -1842,7 +1887,7 @@ Where the offender acts in a state of extreme emotion that is excusable in the c
 [^art_113-1]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009). 
 [^art_113-2]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). 
 
-#### Homicide at the request of the
+#### Homicide at the request of the victim
 
 ##### Art. 114[^art_114-1]
 
@@ -1950,7 +1995,9 @@ is liable to a custodial sentence of at least six months and no more than ten ye
 
 <sup>1.</sup> Any person who wilfully causes injury to the person or the health of another in any other way is liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
-In minor cases, the court may impose a reduced penalty (Art. 48a).[^art_123-2] 2.  The penalty is a custodial sentence not exceeding three years or a monetary penalty, and the offender is prosecuted ex officio, if he uses poison, a weapon or a dangerous object, if he commits the act on a person, and in particular on a child, who is unable to defend himself, or is under his protection or in his care. if he is the spouse of the victim and the act was committed during the marriage or up to one year after divorce,[^art_123-3] if he is the registered partner of the victim and the offence was committed during the period of the registered partnership or up to a year after its dissolution,[^art_123-4] or if he is the heterosexual or homosexual partner of the victim provided they have at any time cohabited and the act was committed at that time or up to one year after separation.[^art_123-5]
+In minor cases, the court may impose a reduced penalty (Art. 48a).[^art_123-2]
+
+2\.  The penalty is a custodial sentence not exceeding three years or a monetary penalty, and the offender is prosecuted ex officio, if he uses poison, a weapon or a dangerous object, if he commits the act on a person, and in particular on a child, who is unable to defend himself, or is under his protection or in his care. if he is the spouse of the victim and the act was committed during the marriage or up to one year after divorce,[^art_123-3] if he is the registered partner of the victim and the offence was committed during the period of the registered partnership or up to a year after its dissolution,[^art_123-4] or if he is the heterosexual or homosexual partner of the victim provided they have at any time cohabited and the act was committed at that time or up to one year after separation.[^art_123-5]
 
 [^art_123-1]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009). 
 [^art_123-2]: Amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). 
@@ -2014,7 +2061,7 @@ Any person who fails to offer aid to another whom he has injured or to another w
 
 #### False alarm
 
-##### Art. 128<sup>bis 147</sup>
+##### Art. 128<sup>bis 157</sup>
 
 Any person who wilfully and without good reason alerts a public or charitable security, rescue or emergency service, and in particular the police, fire or ambulance services is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -2072,11 +2119,11 @@ Any person who participates in an attack on one or more other persons which caus
 
 Any person who administers or makes available for consumption to children under the age of 16 alcoholic beverages or other substances in such quantities as may endanger their health is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-[^art_136-1]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645). 
+[^art_136-1]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
 
-## Title Two:[^title_two_158_offences_against_property-1] Offences against Property
+## Title Two:[^title_two_168_offences_against_property-1] Offences against Property
 
-[^title_two_158_offences_against_property-1]: Amended by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969). 
+[^title_two_168_offences_against_property-1]: Amended by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969). 
 
 ### 1. Offences against property Unlawful appropriation
 
@@ -2162,7 +2209,7 @@ Any person who for his own or another's benefit unlawfully uses financial assets
 
 #### Unauthorised access to a data processing system
 
-##### Art. 143<sup>bis 164</sup>
+##### Art. 143<sup>bis 174</sup>
 
 <sup>1</sup> Any person who obtains unauthorised access by means of data transmission equipment to a data processing system that has been specially secured to prevent his access is liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -2246,7 +2293,7 @@ Any person who obtains a service without paying, knowing that the service is onl
 
 #### Production and marketing of equipment for the unauthorised decoding of encoded services
 
-##### Art. 150<sup>bis 166</sup>
+##### Art. 150<sup>bis 176</sup>
 
 <sup>1</sup> Any person who manufactures, imports, exports, transports, markets or installs equipment, the components or data processing programs of which are designed and are suitable for the unauthorised decoding of encoded television or radio programmes or telecommunications services is liable on complaint to a fine.[^art_150-1]
 
@@ -2340,9 +2387,9 @@ Any employer who breaches his obligation to make use of a deduction from an empl
 
 ##### Art. 161[^art_161-1]
 
-[^art_161-1]: Repealed by No. II 3 of the FA of 28 Sept. 2012, with effect from 1 May 2013 (AS 2013 1103; BBl 2011 6873). 
+[^art_161-1]: Repealed by No II 3 of the FA of 28 Sept. 2012, with effect from 1 May 2013 (AS 2013 1103; BBl 2011 6873). 
 
-##### Art. 161<sup>bis 171</sup>
+##### Art. 161<sup>bis 181</sup>
 
 ### 2. Breach of manufacturing or trade secrecy
 
@@ -2434,7 +2481,7 @@ Any debtor who misleads his creditors, the Commissioner, or the debt collection 
 
 [^art_172-1]: Repealed by No II 3 of the FA of 13 Dec. 2002, with effect from 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). 
 
-#### Art. 172<sup>bis175</sup>
+#### Art. 172<sup>bis185</sup>
 
 #### Minor offences against property
 
@@ -2524,13 +2571,13 @@ Any person who without authority opens a sealed document or sealed mail in order
 
 #### Listening in on and recording the conversations of others
 
-##### Art. 179<sup>bis 184</sup>
+##### Art. 179<sup>bis 194</sup>
 
 Any person who by using a listening device and without the permission of all those participating, listens in on a private conversation between other persons, or records such a conversation on a recording device, any person who makes use of information that he knows or must assume has come to his knowledge as the result of an offence under the above paragraph or makes such information known to a third party, any person who stores or allows a third party access to a recording that he knows or must assume has been made as the result of an offence under paragraph 1 above, is liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
 #### Unauthorised recording of conversations
 
-##### Art. 179<sup>ter 185</sup>
+##### Art. 179<sup>ter 195</sup>
 
 Any person who, as a participant in a private conversation, records the conversation on a recording device without the permission of the other participants, any person who stores or makes use of a recording, makes the recording available or discloses its content to a third party when he knows or must assume that the recording has been made as the result of an offence under paragraph 1 above, is liable on complaint to a custodial sentence not exceeding one year or to a monetary penalty.[^art_179-1]
 
@@ -2538,13 +2585,13 @@ Any person who, as a participant in a private conversation, records the conversa
 
 #### Breach of secrecy or privacy through the use of an image-carrying device
 
-##### Art. 179<sup>quater 187</sup>
+##### Art. 179<sup>quater 197</sup>
 
 Any person who observes with a recording device or records with an image-carrying device information from the secret domain of another or information which is not automatically accessible from the private domain of another, any person who makes use of information or makes information known to a third party, which he knows or must assume has been produced as a result of an offence under paragraph 1 above, any person who stores or allows a third party access to a recording that he knows or must assume has been made as the result of an offence under paragraph 1 above, is liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
 #### Legal recordings
 
-##### Art. 179<sup>quinquies 188</sup>
+##### Art. 179<sup>quinquies 198</sup>
 
 <sup>1</sup> Persons who as participants in the conversation or subscribers to a participating line record calls:
 
@@ -2557,7 +2604,7 @@ are not liable to a penalty under Article 179<sup>bis</sup> paragraph 1 or Artic
 
 #### Marketing and promotion of devices for unlawful listening or sound or image recording
 
-##### Art. 179<sup>sexies 189</sup>
+##### Art. 179<sup>sexies 199</sup>
 
 <sup>1.</sup> Any person who manufactures, imports, exports, acquires, stores, possesses, transports, passes on to another, sells, leases, lends or in any other manner markets, promotes or provides instruction on the manufacture of technical devices which are in particular intended for unlawful listening or the unlawful making of sound or image recordings, is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -2567,13 +2614,13 @@ are not liable to a penalty under Article 179<sup>bis</sup> paragraph 1 or Artic
 
 #### Misuse of a telecommunications installation
 
-##### Art. 179<sup>septies 191</sup>
+##### Art. 179<sup>septies 201</sup>
 
 Any person who uses a telecommunications installation maliciously or mischievously in order to cause distress to or harass another, is liable on complaint to a fine.
 
 #### Official surveillance, exempted acts
 
-##### Art. 179<sup>octies 192</sup>
+##### Art. 179<sup>octies 202</sup>
 
 <sup>1</sup> Any person who, in the exercise of express statutory powers, orders or carries out the surveillance of postal or telecommunications traffic of another or makes use of technical surveillance devices (Art. 179<sup>bis</sup> ff.) does not commit an offence provided that the consent of the appropriate court is obtained without delay.
 
@@ -2583,7 +2630,7 @@ Any person who uses a telecommunications installation maliciously or mischievous
 
 #### Obtaining personal data without authorisation
 
-##### Art. 179<sup>novies 194</sup>
+##### Art. 179<sup>novies 204</sup>
 
 Any person who without authorisation obtains from a data collection personal data or personality profiles that are particularly sensitive and that are not freely accessible is liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -2675,7 +2722,7 @@ The penalty for false imprisonment and abduction is a custodial sentence of not 
 
 ### Enforced disappearance
 
-#### Art. 185<sup>bis 205</sup>
+#### Art. 185<sup>bis 215</sup>
 
 <sup>1</sup> Any person who with the intention of removing a person from the protection of the law for a prolonged period of time:
 
@@ -2690,9 +2737,9 @@ The penalty for false imprisonment and abduction is a custodial sentence of not 
 
 Any person who, against the will of the lawful occupants enters a building, an apartment, a self-contained room within a building, an enclosed area, courtyard or garden forming a direct part of a building, or a clearly demarcated workplace or, despite requests from the lawful occupants to leave, remains in such a location, is liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
-## Title Five:[^title_five_206-1]
+## Title Five:[^title_five_216-1]
 
-[^title_five_206-1]: Amended by No 1 of the FA of 21 June 1991, in force since 1 Oct. 1992 (AS 1992 1670 1678; BBl 1985 II 1009). 
+[^title_five_216-1]: Amended by No 1 of the FA of 21 June 1991, in force since 1 Oct. 1992 (AS 1992 1670 1678; BBl 1985 II 1009). 
 
 ## Offences against Sexual Integrity
 
@@ -2780,7 +2827,7 @@ Any person who, in the knowledge that another person is incapable of judgement o
 
 ##### Art. 194
 
-<sup>1</sup> Any person who engages in an act of exhibitionism is liable on complaint to a monetary penalty.[^art_194-1]
+<sup>1</sup> Any person who engages in an act of indecent conduct is liable on complaint to a monetary penalty.[^art_194-1]
 
 <sup>2</sup> If the offender undergoes medical treatment, the criminal proceedings may be suspended. They may be resumed if the offender refuses to continue treatment.
 
@@ -2978,7 +3025,7 @@ Any person who removes a minor from or refuses to return a minor to the person h
 
 ### Causing danger by means of nuclear energy, radioactivity or ionising radiation
 
-#### Art. 226<sup>bis 234</sup>
+#### Art. 226<sup>bis 244</sup>
 
 <sup>1</sup> Any person who wilfully causes serious danger to the life or the health of people or to the property of others by means of nuclear energy, radioactive substances or ionising radiation is liable to a custodial sentence or a monetary penalty. A custodial sentence must be combined with a monetary penalty.
 
@@ -2986,7 +3033,7 @@ Any person who removes a minor from or refuses to return a minor to the person h
 
 ### Preparatory offences
 
-#### Art. 226<sup>ter 235</sup>
+#### Art. 226<sup>ter 245</sup>
 
 <sup>1</sup> Any person who systematically carries out specific technical or organisational preparations for acts intended to cause danger to the life or the health of people or to the property of others by means of nuclear energy, radioactive substances or ionising radiation of substantial value is liable to a custodial sentence not exceeding five years or to a monetary penalty. A custodial sentence must be combined with a monetary penalty.
 
@@ -3034,7 +3081,7 @@ If only minor loss, damage or injury is caused, a custodial sentence not exceedi
 
 ### Causing danger by means of genetically modified or pathogenic organisms
 
-#### Art. 230<sup>bis 236</sup>
+#### Art. 230<sup>bis 246</sup>
 
 <sup>1</sup> Any person who wilfully releases genetically modified or pathogenic organisms or the disrupts the operation of a facility for the research into, or the safeguarding, production or transport of such organisms is liable to a custodial sentence not exceeding ten years, provided he knows or must assume that through his acts:
 
@@ -3304,7 +3351,7 @@ Any person who causes fear and alarm among the general public by threatening or 
 
 ### Acts preparatory to the commission of an offence
 
-#### Art. 260<sup>bis 252</sup>
+#### Art. 260<sup>bis 262</sup>
 
 <sup>1</sup> Any person who, in accordance with a plan, carries out specific technical or organisational measures, the nature and extent of which indicate that the offender intends to commit any of the offences listed below is liable to a custodial sentence not exceeding five years or to a monetary penalty: a. intentional homicide (Art. 111);
 
@@ -3341,7 +3388,7 @@ j.  war crimes (Art. 264c–264h).[^art_260-3]
 
 ### Criminal organisation
 
-#### Art. 260<sup>ter 257</sup>
+#### Art. 260<sup>ter 267</sup>
 
 <sup>1.</sup> Any person who participates in an organisation, the structure and personal composition of which is kept secret and which pursues the objective of committing crimes of violence or securing a financial gain by criminal means, any person who supports such an organisation in its criminal activities, is liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
@@ -3354,7 +3401,7 @@ j.  war crimes (Art. 264c–264h).[^art_260-3]
 
 ### Endangering public safety with weapons
 
-#### Art. 260<sup>quater 260</sup>
+#### Art. 260<sup>quater 270</sup>
 
 Any person who sells, hires, gifts, hands over or procures firearms, weapons prohibited by law, essential components of weapons, weapons accessories, ammunition or components of ammunition, although he knows or must assume that the weapons are intended to be used to commit a felony or misdemeanour is liable, provided his activities do not constitute a more serious offence, to a custodial sentence not exceeding five years or to a monetary penalty.[^art_260-7]
 
@@ -3362,7 +3409,7 @@ Any person who sells, hires, gifts, hands over or procures firearms, weapons pro
 
 ### Financing terrorism
 
-#### Art. 260<sup>quinquies 262</sup>
+#### Art. 260<sup>quinquies 272</sup>
 
 <sup>1</sup> Any person who collects or provides funds with a view to financing a violent crime that is intended to intimidate the public or to coerce a state or international organisation into carrying out or not carrying out an act is liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
@@ -3382,7 +3429,7 @@ Any person who publicly and maliciously insults or mocks the religious convictio
 
 ### Racial discrimination
 
-#### Art. 261<sup>bis 264</sup>
+#### Art. 261<sup>bis 274</sup>
 
 Any person who publicly incites hatred or discrimination against a person or a group of persons on the grounds of their race, ethnic origin or religion, any person who publicly disseminates ideologies that have as their object the systematic denigration or defamation of the members of a race, ethnic group or religion, any person who with the same objective organises, encourages or participates in propaganda campaigns, any person who publicly denigrates or discriminates against another or a group of persons on the grounds of their race, ethnic origin or religion in a manner that violates human dignity, whether verbally, in writing or pictorially, by using gestures, through acts of aggression or by other means, or any person who on any of these grounds denies, trivialises or seeks justification for genocide or other crimes against humanity, any person who refuses to provide a service to another on the grounds of that person’s race, ethnic origin or religion when that service is intended to be provided to the general public, is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -3405,9 +3452,9 @@ Any person who publicly incites hatred or discrimination against a person or a g
 [^art_263-1]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721). 
 [^art_263-2]: Amended by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). 
 
-## Title Twelve<sup>bis</sup>:[^title_twelvebis_267-1]
+## Title Twelve<sup>bis</sup>:[^title_twelvebis_277-1]
 
-[^title_twelvebis_267-1]: Inserted by No I of the FA of 24 March 2000 (AS 2000 2725; BBl 1999 5327). Amended by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863). 
+[^title_twelvebis_277-1]: Inserted by No I of the FA of 24 March 2000 (AS 2000 2725; BBl 1999 5327). Amended by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863). 
 
 ## Genocide and Crimes against Humanity
 
@@ -3461,9 +3508,9 @@ Any person who publicly incites hatred or discrimination against a person or a g
 
 <sup>3</sup> In less serious cases under paragraph 1 letters c–j, a custodial sentence of not less than one year may be imposed.
 
-## Title Twelve<sup>ter</sup>:[^title_twelveter_268_war_crimes-1] War Crimes
+## Title Twelve<sup>ter</sup>:[^title_twelveter_278_war_crimes-1] War Crimes
 
-[^title_twelveter_268_war_crimes-1]: Inserted by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863). 
+[^title_twelveter_278_war_crimes-1]: Inserted by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863). 
 
 ### 1. Scope of application
 
@@ -3588,9 +3635,9 @@ The penalty is a custodial sentence not exceeding three years or a monetary pena
 
 The penalty is a custodial sentence not exceeding three years or a monetary penalty for any person who in connection with an armed conflict violates a provision of international humanitarian law other than those mentioned in Articles 264c–264i, where such a violation is declared to be an offence under customary international law or an international treaty recognised as binding by Switzerland.
 
-## Title Twelve<sup>quater</sup>:[^title_twelvequater_271-1]
+## Title Twelve<sup>quater</sup>:[^title_twelvequater_281-1]
 
-[^title_twelvequater_271-1]: Inserted by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863). 
+[^title_twelvequater_281-1]: Inserted by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863). 
 
 ## Common Provisions for Title Twelve<sup>bis</sup> and Title Twelve<sup>ter</sup>
 
@@ -3668,7 +3715,7 @@ Any person who carries out an act with the aim, through the use of violence, of 
 
 #### Foreign operations and activities directed against the security of Switzerland
 
-##### Art. 266<sup>bis 284</sup>
+##### Art. 266<sup>bis 294</sup>
 
 <sup>1</sup> Any person who with a view to bringing about or supporting foreign operations or activities directed against the security of Switzerland, contacts a foreign state, foreign parties, or other foreign organisations or their agents, or issues or disseminates false or distorted information is liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
@@ -3710,7 +3757,7 @@ Any person who maliciously removes, damages or acts in an insulting manner towar
 
 ##### Art. 271[^art_271-1]
 
-<sup>1.</sup> Any person who carries out activities on behalf of a foreign state on Swiss territory without lawful authority, where such activities are the responsibility of a public authority or public official, any person who carries out such activities for a foreign party or organisation, any person who encourages such activities, is liable to a custodial sentence not exceeding three years or to a monetary penalty, or in serious cases to a custodial sentence of not less than one year.[^art_271-2]
+<sup>1.</sup> Any person who carries out activities on behalf of a foreign state on Swiss territory without lawful authority, where such activities are the responsibility of a public authority or public official, any person who carries out such activities for a foreign party or organisation, any person who facilitates such activities, is liable to a custodial sentence not exceeding three years or to a monetary penalty, or in serious cases to a custodial sentence of not less than one year.[^art_271-2]
 
 2\.  Any person who abducts another by using violence, false pretences or threats and takes him abroad in order to hand him over to a foreign authority, party or other organisation or to expose him to a danger to life or limb is liable to a custodial sentence of not less than one year.
 
@@ -3723,7 +3770,7 @@ Any person who maliciously removes, damages or acts in an insulting manner towar
 
 #### Art. 272[^art_272-1]
 
-<sup>1.</sup> Any person who provides political intelligence-gathering services or organises such services in the interest of a foreign state, a foreign party or any other foreign organisation, to the detriment of Switzerland or its citizens, inhabitants or organisations, any person who recruits or encourages others to provide such services, is liable to a custodial sentence not exceeding three years or to a monetary penalty.
+<sup>1.</sup> Any person who provides political intelligence-gathering services or organises such services in the interest of a foreign state, a foreign party or any other foreign organisation, to the detriment of Switzerland or its citizens, inhabitants or organisations, any person who recruits others for or facilitates such services, is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 <sup>2.</sup> In serious cases, the penalty is a custodial sentence of not less than one year. A serious case is constituted, in particular, where the offender incites activities or makes false reports such that the internal or external security of the Confederation is threatened.
 
@@ -3733,7 +3780,7 @@ Any person who maliciously removes, damages or acts in an insulting manner towar
 
 ##### Art. 273
 
-Any person who obtains a manufacturing or trade secret in order to make it available to an external official agency, a foreign organisation, a private enterprise, or the agents of any of these, or, any person who makes a manufacturing or trade secret available to an external official agency, a foreign organisation, a private enterprise, or the agents of any of these, is liable to a custodial sentence not exceeding three years or to a monetary penalty, or in serious cases to a custodial sentence of not less than one year. Any custodial sentence may be combined with a monetary penalty.[^art_273-1]
+Any person who seeks to obtain a manufacturing or trade secret in order to make it available to an external official agency, a foreign organisation, a private enterprise, or the agents of any of these, or, any person who makes a manufacturing or trade secret available to an foreign official agency, a foreign organisation, a private enterprise, or the agents of any of these, is liable to a custodial sentence not exceeding three years or to a monetary penalty, or in serious cases to a custodial sentence of not less than one year. Any custodial sentence may be combined with a monetary penalty.[^art_273-1]
 
 [^art_273-1]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). 
 
@@ -3741,11 +3788,11 @@ Any person who obtains a manufacturing or trade secret in order to make it avail
 
 ##### Art. 274[^art_274-1]
 
-<sup>1.</sup> Any person who conducts, organises, recruits others to conduct or encourages military intelligence-gathering services on behalf of a foreign state and to the detriment of Switzerland, is liable to a custodial sentence not exceeding three years or to a monetary penalty. In serious cases, a custodial sentence of not less than one year may be imposed.
+<sup>1.</sup> Any person who conducts, organises, recruits others to conduct or facilitates military intelligence-gathering services on behalf of a foreign state and to the detriment of Switzerland, is liable to a custodial sentence not exceeding three years or to a monetary penalty. In serious cases, a custodial sentence of not less than one year may be imposed.
 
-<sup>2.</sup> Any correspondence and materials will be confiscated.
+<sup>2.</sup> Any correspondence and materials shall be confiscated.
 
-[^art_274-1]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249). 
+[^art_274-1]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951(AS 1951 1 16; BBl 1949 1 1249). 
 
 ### 3. Endangering the constitutional order Attacks on the constitutional
 
@@ -3759,13 +3806,13 @@ Any person who carries out an act which is intended to disrupt or alter the cons
 
 #### Subversive propaganda
 
-##### Art. 275<sup>bis 296</sup>
+##### Art. 275<sup>bis 306</sup>
 
 Any person who disseminates foreign propaganda which is intended to bring about the violent overthrow of the constitutional order of the Confederation or a canton is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 #### Unlawful association
 
-##### Art. 275<sup>ter 297</sup>
+##### Art. 275<sup>ter 307</sup>
 
 Any person who founds an association, the aim of which or the activity of which involves the commission of acts that  are offences under Articles 265, 266, 266<sup>bis</sup>, 271–274, 275 and 275<sup>bis</sup>, any person who joins such an association or participates in its activities, and any person who calls for the formation of such an association or follows its instructions, is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -3825,7 +3872,7 @@ Any person who offers, promises, or gives a voter or arranges for a voter to be 
 
 ### Vote catching
 
-#### Art. 282<sup>bis 300</sup>
+#### Art. 282<sup>bis 310</sup>
 
 Any person who systematically collects, completes or alters ballot papers, or distributes ballot papers which have been completed or altered in this way is liable to a fine.
 
@@ -3981,7 +4028,7 @@ Any person who from neutral Swiss territory acts in a hostile manner towards or 
 
 #### Art. 301
 
-<sup>1.</sup> Any person who conducts or organises the conduct of military intelligence gathering services on Swiss territory for a foreign state against another foreign state, and any person who recruits persons for, or encourages others to provide such services, is liable to a custodial sentence not exceeding three years or to a monetary penalty.
+<sup>1.</sup> Any person who conducts or organises the conduct of military intelligence gathering services on Swiss territory for a foreign state against another foreign state, and any person who recruits persons for or facilitates such services, is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 <sup>2.</sup> Any correspondence and other materials are forfeited.
 
@@ -4031,13 +4078,15 @@ Any person who from neutral Swiss territory acts in a hostile manner towards or 
 
 ### Money laundering
 
-#### Art. 305<sup>bis 328</sup>
+#### Art. 305<sup>bis 338</sup>
 
 <sup>1.</sup> Any person who carries out an act that is aimed at frustrating the identification of the origin, the tracing or the forfeiture of assets which he knows or must assume originate from a felony or aggravated tax misdemeanour is liable to a custodial sentence not exceeding three years or to a monetary penalty.[^art_305-3]
 
 1<sup>bis</sup>. An aggravated tax misdemeanour is any of the offences set out in Article 186 of the Federal Act of 14 December 1990[^art_305-4] on Direct Federal Taxation and Article 59 paragraph 1 clause one of the Federal Act of 14 December 1990[^art_305-5] on the Harmonisation of Direct Federal Taxation at Cantonal and Communal Levels, if the tax evaded in any tax period exceeds 300 000 francs.[^art_305-6]
 
-2\.  In serious cases, the penalty is a custodial sentence not exceeding five years or a monetary penalty. A custodial sentence is combined with a monetary penalty not exceeding 500 daily penalty units.[^art_305-7] A serious case is constituted, in particular, where the offender:
+2\.  In serious cases, the penalty is a custodial sentence not exceeding five years or a monetary penalty. A custodial sentence is combined with a monetary penalty not exceeding 500 daily penalty units.[^art_305-7]
+
+A serious case is constituted, in particular, where the offender:
 
 - a. acts as a member of a criminal organisation;
 - b. acts as a member of a group that has been formed for the purpose of the continued conduct of money laundering activities; or
@@ -4050,13 +4099,13 @@ Any person who from neutral Swiss territory acts in a hostile manner towards or 
 [^art_305-5]: SR 642.14
 [^art_305-6]: Inserted by No I 4 of the FA of 12 Dec. 2014 on the Implementation of the 2012 Revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605). See also the transitional provision to this amendment at the end of the text. 
 [^art_305-7]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). 
-[^art_305-8]: Corrected by the Drafting Committee of the Federal Assembly [Art. 33 ParlPA; AS 1974 1051]. 
+[^art_305-8]: Corrected by the Drafting Committee of the Federal Assembly (Art. 33 ParlPA; AS 1974 1051). 
 
 ### Insufficient diligence in financial transactions and right to report[^insufficient_diligence_in_financial_tran-1]
 
 [^insufficient_diligence_in_financial_tran-1]: Amended by No I of the FA of 18 March 1994, in force since 1 Aug. 1994 (AS 1994 1614 1618; BBl 1993 III 277). 
 
-#### Art. 305<sup>ter 335</sup>
+#### Art. 305<sup>ter 345</sup>
 
 <sup>1</sup> Any person who as part of his profession accepts, holds on deposit, or assists in investing or transferring outside assets and fails to ascertain the identity of the beneficial owner of the assets with the care that is required in the circumstances is liable to a custodial sentence not exceeding one year or to a monetary penalty.[^art_305-9]
 
@@ -4110,7 +4159,7 @@ Articles 306–308 also apply to:
 
 [^art_309-1]: Amended by No I 1 of the FA of 22 June 2001 (Offences against the Administration of Justice before International Courts), in force since 1 July 2002 (AS 2002 1491 1492; BBl 2001 391). 
 
-### Assisting prisoners to escape
+### Assisting prisoners to
 
 #### Art. 310
 
@@ -4170,7 +4219,7 @@ Any member of an authority or public official who, in the course of a legal tran
 
 ### Exempted acts
 
-#### Art. 317<sup>bis 352</sup>
+#### Art. 317<sup>bis 362</sup>
 
 <sup>1</sup> Any person who, as part of a covert investigation, produces, amends or uses documents with the authority of a court in order to construct or maintain his cover story or produces, amends or uses documents with the authorisation of the Federal Intelligence Service (FIS) under Article 17 of the Intelligence Service Act of 25 September 2015[^art_317-2] (IntelSA) or the authorisation of the Head of the Federal Department of Defence, Civil Protection and Sport (DDPS) in accordance with Article 18 IntelSA in order to create or maintain his cover story or assumed identity does not commit an offence under Articles 251, 252, 255 and 317.[^art_317-3]
 
@@ -4214,24 +4263,25 @@ Any public official who assists or allows a person under arrest, a convicted pri
 
 <sup>2.</sup> The person disclosing the information is not liable to any penalty if he does so with the consent of the person to whom the information pertains or on the basis of written authorisation issued in response to his application by a superior authority or supervisory authority.
 
-<sup>3.</sup> The federal and cantonal provisions on the duty to testify and on the obligation to provide information to an authority are reserved.
+<sup>3.</sup> The federal and cantonal provisions on the duties to report and cooperate, the duty to testify and on the obligation to provide information to an authority are reserved.[^art_321-3]
 
 [^art_321-1]: SR 220
 [^art_321-2]: Amended by Art. 48 No 1 of the Psychology Professions Act of 18 March 2011, in force since 1 April 2013 (AS 2012 1929, 2013 915 975; BBl 2009 6897). 
+[^art_321-3]: Amended by Annex No 1 of the FA of 15 Dec. 2017 (Child Protection), in force since 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431). 
 
 ### Breach of professional confidentiality in research involving human beings
 
-#### Art. 321<sup>bis 360</sup>
+#### Art. 321<sup>bis 371</sup>
 
-<sup>1</sup> Any person who discloses without authorisation a professional secret that has come to his knowledge in the course of his research activities involving human beings in accordance with the Human Research Act of 30 September 2011[^art_321-3] is liable to a penalty in accordance with Article 321.
+<sup>1</sup> Any person who discloses without authorisation a professional secret that has come to his knowledge in the course of his research activities involving human beings in accordance with the Human Research Act of 30 September 2011[^art_321-4] is liable to a penalty in accordance with Article 321.
 
 <sup>2</sup> Professional secrets may be disclosed for the purpose of research into human diseases and concerning the structure and function of the human body if the requirements of Article 34 of the Human Research Act of 30 September 2011 are met and authorisation for disclosure has been obtained from the responsible ethics committee.
 
-[^art_321-3]: SR 810.30
+[^art_321-4]: SR 810.30
 
 ### Breach of postal or telecommunications secrecy
 
-#### Art. 321<sup>ter 362</sup>
+#### Art. 321<sup>ter 373</sup>
 
 <sup>1</sup> Any person who in his capacity as a public official, employee or auxiliary of an organisation providing postal or telecommunications services reveals to a third party details of customers' post, payments or telecommunications, opens sealed mail or tries to find out its content, or allows a third party the opportunity to carry out such an act is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -4266,9 +4316,9 @@ Any person who, as the person responsible in terms of Article 28 paragraphs 2 an
 [^art_322-4]: Inserted by No I of the FA of 10 Oct. 1997, in force since 1 April 1998 (AS 1998 852 856; BBl 1996 IV 525). 
 [^art_322-5]: Part of sentence amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). 
 
-## Title Nineteen:[^title_nineteen_368_bribery-1] Bribery
+## Title Nineteen:[^title_nineteen_379_bribery-1] Bribery
 
-[^title_nineteen_368_bribery-1]: Inserted by No I 1 of the FA of 22 Dec. 1999 (Revision of the Criminal Law on Corruption), in force since 1 May 2000 (AS 2000 1121 1126; BBl 1999 5497). 
+[^title_nineteen_379_bribery-1]: Inserted by No I 1 of the FA of 22 Dec. 1999 (Revision of the Criminal Law on Corruption), in force since 1 May 2000 (AS 2000 1121 1126; BBl 1999 5497). 
 
 ### 1. Bribery of Swiss public officials Bribery
 
@@ -4288,13 +4338,13 @@ is liable to a custodial sentence not exceeding five years or to a monetary pena
 
 #### Granting an advantage
 
-##### Art. 322<sup>quinquies369</sup>
+##### Art. 322<sup>quinquies380</sup>
 
 Any person who offers, promises or gives a member of a judicial or other authority, a public official, an officially-appointed expert, translator or interpreter, an arbitrator or a member of the armed forces an undue advantage for that person or for a third party in order that the person carries out his official duties is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 #### Acceptance of an advantage
 
-##### Art. 322<sup>sexies370</sup>
+##### Art. 322<sup>sexies381</sup>
 
 Any person who as a member of a judicial or other authority, as a public official, officially-appointed expert, translator or interpreter, or as an arbitrator, demands, secures the promise of, or accepts an undue advantage for himself or for a third party in order that he carries out his official duties is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -4310,7 +4360,7 @@ is liable to a custodial sentence not exceeding five years or to a monetary pena
 
 ### 3. Bribery of private individu- als Bribery
 
-#### Art. 322<sup>octies372</sup>
+#### Art. 322<sup>octies383</sup>
 
 <sup>1.</sup> Any person who offers, promises or gives an employee, partner, agent or any other auxiliary of a third party in the private sector an undue advantage for that person or a third party in order that the person carries out or fails to carry out an act in connection with his official activities which is contrary to his duties or dependent on his discretion is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -4339,9 +4389,9 @@ is liable to a custodial sentence not exceeding five years or to a monetary pena
 
 [^art_322-8]: Inserted by No I of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591). 
 
-## Title Twenty:[^title_twenty_375_contraventions_of_feder-1] Contraventions of Federal Law
+## Title Twenty:[^title_twenty_386_contraventions_of_feder-1] Contraventions of Federal Law
 
-[^title_twenty_375_contraventions_of_feder-1]: Originally Title 19.
+[^title_twenty_386_contraventions_of_feder-1]: Originally Title 19.
 
 ### Failure of a debtor to comply with the regulations governing Debt Enforcement and Bankruptcy proceedings
 
@@ -4349,7 +4399,7 @@ is liable to a custodial sentence not exceeding five years or to a monetary pena
 
 The following persons are liable to a fine:
 
-<sup>1.</sup> a debtor who is not present or has not appointed a representative to be present at the seizure of or the recording of an inventory of his assets of which he has been given lawful notice (Art. 91 para. 1 no. 1, 163 para. 2 and 345 para. 1[^art_323-2] DEBA[^art_323-3]);
+<sup>1.</sup> a debtor who is not present or has not appointed a representative to be present at the seizure of or the recording of an inventory of his assets of which he has been given lawful notice (Art. 91 para. 1 no 1, 163 para. 2 and 345 para. 1[^art_323-2] DEBA[^art_323-3]);
 
 <sup>2.</sup> a debtor who fails to disclose his assets including those not in his possession, or his claims and rights against third parties to the extent required to obtain satisfaction by seizure or to implement an attachment (Art. 91 para. 1 para. 2 and 275 DEBA);
 
@@ -4392,7 +4442,7 @@ Any person who wilfully or through negligence fails to comply with the statutory
 
 ### Failure to comply with the regulations governing the protection of tenants of domestic and commercial properties
 
-#### Art. 325<sup>bis 383</sup>
+#### Art. 325<sup>bis 394</sup>
 
 Any person who prevents or attempts to prevent a tenant by the threat of detrimental consequences, and in particular the termination of the lease, from contesting the level of rent or other claims of the landlord, any person who serves notice of termination on the tenant because the tenant asserts or wishes to assert his rights under Swiss Code of Obligations[^art_325-1], or any person who unlawfully demands or attempts to demand payment of rent or other claims after the failure of an attempt to reach agreement thereon or following a court judgment thereon, is liable on complaint by the tenant to a fine.
 
@@ -4410,7 +4460,7 @@ Any person who prevents or attempts to prevent a tenant by the threat of detrime
 
 ### 2. In cases falling under Article 325bis
 
-#### Art. 326<sup>bis 387</sup>
+#### Art. 326<sup>bis 398</sup>
 
 <sup>1</sup> Where the acts constituting offences under Article 325<sup>bis</sup> are committed while attending to the affairs of a legal entity, general or limited partnership or sole proprietorship[^art_326-2] or otherwise in the provision of commercial or business services to another, the criminal provisions apply to those natural persons who have committed the acts.
 
@@ -4423,7 +4473,7 @@ Any person who prevents or attempts to prevent a tenant by the threat of detrime
 
 #### Contravention of the law on business and other names
 
-##### Art. 326<sup>ter 390</sup>
+##### Art. 326<sup>ter 401</sup>
 
 Any person who uses a name for a legal entity or branch entered in the Commercial Register that does not correspond to the name entered in the Commercial Register and which may be misleading, any person who uses a misleading name for a legal entity or branch not entered in the Commercial Register, or any person who gives the impression that a foreign legal entity not entered in the Commercial Register has its registered office or a branch in Switzerland, is liable to a fine[^art_326-4].
 
@@ -4431,7 +4481,7 @@ Any person who uses a name for a legal entity or branch entered in the Commercia
 
 #### Provision of false information by an employee benefits institution
 
-##### Art. 326<sup>quater 392</sup>
+##### Art. 326<sup>quater 403</sup>
 
 Any person who as a management officer of an employee benefits institution is under a statutory obligation to provide information to beneficiaries and supervisory bodies but fails to provide any information or provides false information is liable to a fine.
 
@@ -4480,9 +4530,9 @@ Any person who finds or comes into the possession of property and fails to make 
 [^art_332-1]: Amended by No III of the FA of 4 Oct. 2002 (Basic Article Animals), in force since 1 April 2003 (AS 2003 463 466; BBl 2002 4164 5806). 
 [^art_332-2]: SR 210
 
-## Book Three:[^book_three_398_introduction_and_applicat-1] Introduction and Application of the Code
+## Book Three:[^book_three_409_introduction_and_applicat-1] Introduction and Application of the Code
 
-[^book_three_398_introduction_and_applicat-1]: Amended by No III of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). 
+[^book_three_409_introduction_and_applicat-1]: Amended by No III of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). 
 
 ## Title One: Relationship between this Code and other Federal and Cantonal Acts 
 
@@ -4747,19 +4797,15 @@ If an investigating authority establishes that pornographic articles (Art. 197 p
 
 [^art_362-1]: Amended by Annex No 1 of the Federal Decree of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 (AS 2014 1159; BBl 2012 7571). 
 
-## Title Five: Notification of Offences against Minors
+## Title Five: …
 
 ### Art. 363[^art_363-1]
 
 [^art_363-1]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085). Revised by the Federal Assembly Drafting Committee on 20 Feb. 2013 (AS 2013 845). 
 
-### Right to report
+### Art. 364[^art_364-1]
 
-#### Art. 364[^art_364-1]
-
-Where an offence has been committed against a minor, persons bound by official and professional secrecy (Art. 320 and 321) are entitled to report the matter to the child protection authority where this is in the interests of the minor.
-
-[^art_364-1]: Amended by Annex No 14 of the FA of 19 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
+[^art_364-1]: Repealed by Annex No 1 of the FA of 15 Dec. 2017 (Child Protection), with effect from 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431). 
 
 ## Title Six: Register of Criminal Convictions
 
@@ -4774,53 +4820,54 @@ Where an offence has been committed against a minor, persons bound by official a
 - a. the conduct of criminal proceedings;
 - b. international mutual assistance and extradition proceedings;
 - c. the execution of sentences and measures;
-- d. civilian and military security checks; e. the imposition and revocation of measures banning entry on foreign nationals under the Federal Act of 26 March 1931[^art_365-1] on the Residence and Permanent Settlement of Foreign Nationals as well as the other forms of expulsion;
+- d. civilian and military security checks;
+- e. the imposition and revocation of measures banning entry on foreign nationals under the Federal Act of 26 March 1931<sup>447</sup> on the Residence and Permanent Settlement of Foreign Nationals as well as the other forms of expulsion;
 
-f. the assessment of eligibility for asylum under the Asylum Act of 26 June 1998[^art_365-2];
+f. the assessment of eligibility for asylum under the Asylum Act of 26 June 1998[^art_365-1];
 
 g. naturalisation procedures;
 
-h. the grant and revocation of full and provisional driving licences under the Road Traffic Act from 19 December 1958[^art_365-3];
+h. the grant and revocation of full and provisional driving licences under the Road Traffic Act from 19 December 1958[^art_365-2];
 
 i. conduct of consular protection measures;
 
-j. statistical processing under the Federal Statistics Act of 9 October 1992[^art_365-4];
+j. statistical processing under the Federal Statistics Act of 9 October 1992[^art_365-3];
 
-k.[^art_365-5] the imposition or revocation of child or adult protection measures;
+k.[^art_365-4] the imposition or revocation of child or adult protection measures;
 
-l.[^art_365-6] exclusion from the performance of alternative civilian service or prohibition from performing periods of service under the Civilian Service Act of 6 October 1995[^art_365-7];
+l.[^art_365-5] exclusion from the performance of alternative civilian service or prohibition from performing periods of service under the Civilian Service Act of 6 October 1995[^art_365-6];
 
-m.[^art_365-8] the assessment of good character for certain forms of work under the Civilian Service Act of 6 October 1995;
+m.[^art_365-7] the assessment of good character for certain forms of work under the Civilian Service Act of 6 October 1995;
 
-n.[^art_365-9]  the assessment of eligibility for recruitment, exclusion from the armed forces, or readmission to the armed forces or demotion under the Armed Forces Act of 3 February 1995[^art_365-10] (ArmA); o.[^art_365-11]  the assessment of suitability for promotion or appointment under the ArmA;
+n.[^art_365-8]  the assessment of eligibility for recruitment, exclusion from the armed forces, or readmission to the armed forces or demotion under the Armed Forces Act of 3 February 1995[^art_365-9] (ArmA);
 
-- p.[^art_365-12]  the assessment of grounds for refusing to issue a personal weapon under the ArmA;
-- q.[^art_365-13]  the assessment of exclusion from service under the Civil Protection and Civil Defence Act of 4 October 2002[^art_365-14];
-- r.[^art_365-15] the early recognition and prevention of the threats to internal or external security in accordance with Article 6 paragraph 1 IntelSA[^art_365-16];
-- s.[^art_365-17] coordinating the exchange of information with Europol in accordance with Article 355a, provided the data from Europol is required for purposes in accordance with letter r;
-- t.[^art_365-18] reviewing measures banning the entry of foreign nationals under the Foreign Nationals Act of 16 December 2005[^art_365-19] and the preparation of decisions on expulsion under Article 121 paragraph 2 of the Federal Constitution;
-- u.[^art_365-20] procuring and passing on information to foreign security authorities in connection with the requests made under Article 12 paragraph 1 letter d IntelSA; where the passing on of data is not in the interests of the person concerned, such data may only be passed on with that person’s express consent.
+o.[^art_365-10]  the assessment of suitability for promotion or appointment under the ArmA; p.[^art_365-11]  the assessment of grounds for refusing to issue a personal weapon under the ArmA;
 
-[^art_365-1]: [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362 No II 11 1034 No III, 1995 146, 1999 1111 2262 Annex No 1, 2000 1891 No IV 2, 2002 685 No I 1 701 No I 1 3988 Annex No 3, 2003 4557 Annex No II 2, 2004 1633 No I 1 4655 No I 1, 2005 5685 Annex No 2, 2006 979 Art. 2 No 1 1931 Art. 18 No 1 2197 Annex No 3 3459 Annex No 1 4745 Annex No 1, 2007 359 Annex No 1. AS 2007 5437 Annex No I]. See now the FA of 16 Dec. 2005 on Foreign Nationals (SR 142.20). 
-[^art_365-2]: SR 142.31
-[^art_365-3]: SR 741.01
-[^art_365-4]: SR 431.01
-[^art_365-5]: Amended by Annex No 14 of the FA of 19 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
-[^art_365-6]: Inserted by No II 1 of the FA of 3 Oct. 2008 (AS 2009 1093 1100; BBl 2008 2707). Amended by No II 1 of the FA of 25 Sept. 2015, in force since 1 July 2016 (AS 2016 1883; BBl 2014 6741). 
-[^art_365-7]: SR 824.0
-[^art_365-8]: Inserted by No II 1 of the FA of 3 Oct. 2008 (AS 2009 1093 1100; BBl 2008 2707). Amended by No II 1 of the FA of 25 Sept. 2015, in force since 1 July 2016 (AS 2016 1883; BBl 2014 6741). 
-[^art_365-9]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213). 
-[^art_365-10]: SR 510.10
+- q.[^art_365-12]  the assessment of exclusion from service under the Civil Protection and Civil Defence Act of 4 October 2002[^art_365-13];
+- r.[^art_365-14] the early recognition and prevention of the threats to internal or external security in accordance with Article 6 paragraph 1 IntelSA[^art_365-15];
+- s.[^art_365-16] coordinating the exchange of information with Europol in accordance with Article 355a, provided the data from Europol is required for purposes in accordance with letter r;
+- t.[^art_365-17] reviewing measures banning the entry of foreign nationals under the Foreign Nationals Act of 16 December 2005[^art_365-18] and the preparation of decisions on expulsion under Article 121 paragraph 2 of the Federal Constitution;
+- u.[^art_365-19] procuring and passing on information to foreign security authorities in connection with the requests made under Article 12 paragraph 1 letter d IntelSA; where the passing on of data is not in the interests of the person concerned, such data may only be passed on with that person’s express consent.
+
+[^art_365-1]: SR 142.31
+[^art_365-2]: SR 741.01
+[^art_365-3]: SR 431.01
+[^art_365-4]: Amended by Annex No 14 of the FA of 19 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
+[^art_365-5]: Inserted by No II 1 of the FA of 3 Oct. 2008 (AS 2009 1093 1100; BBl 2008 2707). Amended by No II 1 of the FA of 25 Sept. 2015, in force since 1 July 2016 (AS 2016 1883; BBl 2014 6741). 
+[^art_365-6]: SR 824.0
+[^art_365-7]: Inserted by No II 1 of the FA of 3 Oct. 2008 (AS 2009 1093 1100; BBl 2008 2707). Amended by No II 1 of the FA of 25 Sept. 2015, in force since 1 July 2016 (AS 2016 1883; BBl 2014 6741). 
+[^art_365-8]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213). 
+[^art_365-9]: SR 510.10
+[^art_365-10]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213). 
 [^art_365-11]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213). 
 [^art_365-12]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213). 
-[^art_365-13]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213). 
-[^art_365-14]: SR 520.1
-[^art_365-15]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
-[^art_365-16]: SR 121
+[^art_365-13]: SR 520.1
+[^art_365-14]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
+[^art_365-15]: SR 121
+[^art_365-16]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
 [^art_365-17]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
-[^art_365-18]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
-[^art_365-19]: SR 142.20
-[^art_365-20]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
+[^art_365-18]: SR 142.20
+[^art_365-19]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
 
 ### Content
 
@@ -4874,40 +4921,40 @@ n.[^art_365-9]  the assessment of eligibility for recruitment, exclusion from th
 - g. the cantonal immigration authorities;
 - h. the cantonal authorities responsible for road traffic matters;
 - i.[^art_367-7] the federal authorities responsible for the conduct of personal security checks in terms of Article 2 paragraph 2 letter a of the Federal Act of 21 March 1997[^art_367-8] on Measures to Safeguard Internal Security;
-- j.[^art_367-9] the Central Office for Civilian Service.
-- k.[^art_367-10] the cantonal authorities responsible for decisions on ineligibility for civil defence service.
-- l.[^art_367-11] the Federal Witness Protection Agency in accordance with the Federal Act of 23 December 2011[^art_367-12] on Extra-Procedural Witness Protection in order to fulfil their tasks.
-- m.[^art_367-13] the FIS.
+- j.[^art_367-9] the Federal Office for Civilian Service[^art_367-10];
+- k.[^art_367-11] the cantonal authorities responsible for decisions on ineligibility for civil defence service;
+- l.[^art_367-12] the Federal Witness Protection Agency in accordance with the Federal Act of 23 December 2011[^art_367-13] on Extra-Procedural Witness Protection in order to fulfil their tasks;
+- m.[^art_367-14] the FIS.
 
 <sup>2bis</sup> The following authorities may also have online access to the personal data on convictions in accordance with Article 366 paragraphs 3 letters c:
 
-- a. the Defence Group[^art_367-14] for the purposes of assessing eligibility for recruitment, exclusion from the armed forces, or readmission to the armed forces or demotion under the ArmA[^art_367-15], the assessment of grounds for refusing to issue a personal weapon under the ArmA, and the assessment of suitability for promotion or appointment under the;
-- b.[^art_367-16]  the federal authorities responsible for personnel security screening under Article 2 paragraph 2 letter a of the Federal Act of 21 March 1997 on Measures to Safeguard Internal Security;
+- a. the Defence Group[^art_367-15] for the purposes of assessing eligibility for recruitment, exclusion from the armed forces, or readmission to the armed forces or demotion under the ArmA[^art_367-16], the assessment of grounds for refusing to issue a personal weapon under the ArmA, and the assessment of suitability for promotion or appointment under the;
+- b.[^art_367-17]  the federal authorities responsible for personnel security screening under Article 2 paragraph 2 letter a of the Federal Act of 21 March 1997 on Measures to Safeguard Internal Security;
 - c. authorities responsible for the administration of civilian criminal justice in order to conduct criminal proceedings (Art. 365 para. 2 let. a);
 - d. cantonal coordination offices and the Federal Office of Justice in order to fulfil their statutory duties in relation to keeping registers;
-- e. the authorities responsible for the execution of sentences and measures in order to execute sentences and measures (Art. 365 para. 2 let. c).[^art_367-17]
+- e. the authorities responsible for the execution of sentences and measures in order to execute sentences and measures (Art. 365 para. 2 let. c).[^art_367-18]
 
-<sup>2ter</sup> Authorities in terms of paragraphs 2 letters c–l and 2<sup>septies</sup> may access judgements that include an expulsion order for as long as the person concerned is subject to that order. If the period under Article 369 is longer, that period applies as the duration of access.[^art_367-18]
+<sup>2ter</sup> Authorities in terms of paragraphs 2 letters c–l and 2<sup>septies</sup> may access judgements that include an expulsion order for as long as the person concerned is subject to that order. If the period under Article 369 is longer, that period applies as the duration of access.[^art_367-19]
 
-<sup>2quater</sup> In order to fulfil its duties under Article 365 paragraph 2 letters n–q, the federal office responsible for the register shall notify the Defence Group regularly of the following data newly recorded in VOSTRA relating to persons eligible for military service, members of the armed forces and persons required to do civil defence service:[^art_367-19]
+<sup>2quater</sup> In order to fulfil its duties under Article 365 paragraph 2 letters n–q, the federal office responsible for the register shall notify the Defence Group regularly of the following data newly recorded in VOSTRA relating to persons eligible for military service, members of the armed forces and persons required to do civil defence service:[^art_367-20]
 
 - a. convictions for felonies or misdemeanours;
 - b. custodial measures;
-- c. decisions on breaches of probation by persons subject to recruitment and members of the armed forces.[^art_367-20]
+- c. decisions on breaches of probation by persons subject to recruitment and members of the armed forces.[^art_367-21]
 
-<sup>2quinquies</sup> Notice is given of the personal details of Swiss nationals over the age of 17 who are registered in accordance with paragraph 2<sup>quater</sup>. If the Armed Forces Joint Staff identifies a reported person as being subject to recruitment or as a member of the armed forces, the office responsible for the register also provides the data on the conviction and sentence.[^art_367-21]
+<sup>2quinquies</sup> Notice is given of the personal details of Swiss nationals over the age of 17 who are registered in accordance with paragraph 2<sup>quater</sup>. If the Armed Forces Joint Staff identifies a reported person as being subject to recruitment or as a member of the armed forces, the office responsible for the register also provides the data on the conviction and sentence.[^art_367-22]
 
-<sup>2sexies</sup> Notice and identification in accordance with paragraph 2<sup>quinquies</sup> may be effected via an electronic interface between the Armed Forces Personnel Information System (PISA) and the register.[^art_367-22]
+<sup>2sexies</sup> Notice and identification in accordance with paragraph 2<sup>quinquies</sup> may be effected via an electronic interface between the Armed Forces Personnel Information System (PISA) and the register.[^art_367-23]
 
-<sup>2septies</sup> For the purpose of carrying out background checks with a view to granting or withdrawing recognition as a "Youth and Sport" officer, the Federal Office of Sport may by written request inspect personal data relating to criminal convictions.[^art_367-23]
+<sup>2septies</sup> For the purpose of carrying out background checks with a view to granting or withdrawing recognition as a "Youth and Sport" officer, the Federal Office of Sport may by written request inspect personal data relating to criminal convictions.[^art_367-24]
 
-<sup>3</sup> The Federal Council may, if the number of requests for information so justifies, after consulting the Federal Data Protection and Information Commissioner[^art_367-24] and until formal legislation on the relevant legal principles comes into force, extend the rights of inspection under paragraph 2 to additional federal and cantonal law enforcement and administrative authorities.
+<sup>3</sup> The Federal Council may, if the number of requests for information so justifies, after consulting the Federal Data Protection and Information Commissioner[^art_367-25] and until formal legislation on the relevant legal principles comes into force, extend the rights of inspection under paragraph 2 to additional federal and cantonal law enforcement and administrative authorities.
 
-<sup>4</sup> Personal data in relation to pending criminal proceedings may only be processed by the authorities listed in paragraph 2 letters a–e, j, l and m.[^art_367-25]
+<sup>4</sup> Personal data in relation to pending criminal proceedings may only be processed by the authorities listed in paragraph 2 letters a–e, j, l and m.[^art_367-26]
 
-<sup>4bis</sup> …[^art_367-26]
+<sup>4bis</sup> …[^art_367-27]
 
-<sup>4ter</sup> For the purpose of carrying out background checks with a view to granting or suspending recognition as a "Youth and Sport" officer, the Federal Office of Sport may by written request inspect personal data relating to criminal convictions.[^art_367-27]
+<sup>4ter</sup> For the purpose of carrying out background checks with a view to granting or suspending recognition as a "Youth and Sport" officer, the Federal Office of Sport may by written request inspect personal data relating to criminal convictions.[^art_367-28]
 
 <sup>5</sup> Each canton shall establish a coordination office for the processing of the data in the register.
 
@@ -4931,24 +4978,25 @@ n.[^art_365-9]  the assessment of eligibility for recruitment, exclusion from th
 [^art_367-7]: Amended by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
 [^art_367-8]: SR 120
 [^art_367-9]: Inserted by No II of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4843 4854; BBl 2001 6127). 
-[^art_367-10]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213). 
-[^art_367-11]: Inserted by Annex No 3 of the FA of 23 Dec. 2011 on Extra-Procedural Witness Protection, in force since 1 Jan. 2013 (AS 2012 6715; BBl 2011 1). 
-[^art_367-12]: SR 312.2
-[^art_367-13]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
-[^art_367-14]: Name in accordance with Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955). 
-[^art_367-15]: SR 510.10
-[^art_367-16]: Amended by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
-[^art_367-17]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems (AS 2009 6617; BBl 2008 3213). Amended by Annex No 2 of the FA of 19 March 2010, in force since 1 Jan. 2013 (AS 2010 6015, 2011 487; BBl 2009 5917). 
-[^art_367-18]: Inserted by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975). 
-[^art_367-19]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955). 
-[^art_367-20]: Originally: para. 2ter. Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems (AS 2009 6617; BBl 2008 3213). Amended by Annex No 2 of the FA of 19 March 2010, in force since 1 Jan. 2013 (AS 2010 6015, 2011 487; BBl 2009 5917). 
-[^art_367-21]: Inserted by Annex No 2 of the FA of 19 March 2010 (AS 2010 6015, 2011 487; BBl 2009 5917). Amended by No I 1 of the FA of 20 March 2015 (Implementation of Art.  121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975). 
-[^art_367-22]: Inserted by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975). 
-[^art_367-23]: Originally: para. 2sexies. Inserted by Art. 34 No 1 of the Sport Promotion Act of 17 June 2011, in force since 1 Oct. 2012 (AS 2012 3953; BBl 2009 8189). 
-[^art_367-24]: The name of this administrative unit was amended by Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937). 
-[^art_367-25]: Amended by Art. 87 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
-[^art_367-26]: Inserted by No II 1 of the FA of 3 Oct. 2008 (AS 2009 1093; BBl 2008 2707). Repealed by No II 1 of the FA of 25 Sept. 2015, with effect from 1 July 2016 (AS 2016 1883; BBl 2014 6741). 
-[^art_367-27]: Inserted by Art. 34 No 1 of the Sport Promotion Act of 17 June 2011, in force since 1 Oct. 2012 (AS 2012 3953; BBl 2009 8189). 
+[^art_367-10]: The name of this administrative unit was amended by Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1), in force since 1 Jan. 2019. 
+[^art_367-11]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213). 
+[^art_367-12]: Inserted by Annex No 3 of the FA of 23 Dec. 2011 on Extra-Procedural Witness Protection, in force since 1 Jan. 2013 (AS 2012 6715; BBl 2011 1). 
+[^art_367-13]: SR 312.2
+[^art_367-14]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
+[^art_367-15]: Name in accordance with Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955). 
+[^art_367-16]: SR 510.10
+[^art_367-17]: Amended by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
+[^art_367-18]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems (AS 2009 6617; BBl 2008 3213). Amended by Annex No 2 of the FA of 19 March 2010, in force since 1 Jan. 2013 (AS 2010 6015, 2011 487; BBl 2009 5917). 
+[^art_367-19]: Inserted by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975). 
+[^art_367-20]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955). 
+[^art_367-21]: Originally: para. 2ter. Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems (AS 2009 6617; BBl 2008 3213). Amended by Annex No 2 of the FA of 19 March 2010, in force since 1 Jan. 2013 (AS 2010 6015, 2011 487; BBl 2009 5917). 
+[^art_367-22]: Inserted by Annex No 2 of the FA of 19 March 2010 (AS 2010 6015, 2011 487; BBl 2009 5917). Amended by No I 1 of the FA of 20 March 2015 (Implementation of Art.  121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975). 
+[^art_367-23]: Inserted by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975). 
+[^art_367-24]: Originally: para. 2sexies. Inserted by Art. 34 No 1 of the Sport Promotion Act of 17 June 2011, in force since 1 Oct. 2012 (AS 2012 3953; BBl 2009 8189). 
+[^art_367-25]: The name of this administrative unit was amended by Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937). 
+[^art_367-26]: Amended by Art. 87 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
+[^art_367-27]: Inserted by No II 1 of the FA of 3 Oct. 2008 (AS 2009 1093; BBl 2008 2707). Repealed by No II 1 of the FA of 25 Sept. 2015, with effect from 1 July 2016 (AS 2016 1883; BBl 2014 6741). 
+[^art_367-28]: Inserted by Art. 34 No 1 of the Sport Promotion Act of 17 June 2011, in force since 1 Oct. 2012 (AS 2012 3953; BBl 2009 8189). 
 
 ### Notice of information subject to registration
 
@@ -4980,14 +5028,18 @@ The competent federal authority may give notice of entries in the register to th
 
 <sup>4ter</sup> Convictions that solely involve a measure under Article 66 paragraph 1, 67 paragraph 1 or 67e of this Code or under Articles 48, 50 paragraph 1 or 50e of the Military Criminal Code[^art_369-7] are removed ex officio after ten years.[^art_369-8]
 
+<sup>4quater</sup> Convictions that solely involve a prohibition order under Article 67 paragraphs 2–4 or under 67b of this Act or under Article 50 paragraphs 2–4 or under 50b MCC are removed ex officio after ten years.[^art_369-9]
+
+<sup>4quinquies</sup> Convictions that solely involve a prohibition order under Article 16a JCLA are removed ex officio after seven years.[^art_369-10]
+
 <sup>5</sup> The periods in accordance with paragraph 4 are extended by the duration of the remainder of the sentence.
 
-<sup>5bis</sup> Convictions that include an expulsion order remain on the register until the death of the person concerned. If the person concerned is not resident in Switzerland, the conviction is removed from the register at the latest 100 years after his birth. If the person concerned acquires Swiss citizenship, he may apply to have the conviction removed in accordance with periods set out in paragraphs 1–5 eight years after naturalisation.[^art_369-9]
+<sup>5bis</sup> Convictions that include an expulsion order remain on the register until the death of the person concerned. If the person concerned is not resident in Switzerland, the conviction is removed from the register at the latest 100 years after his birth. If the person concerned acquires Swiss citizenship, he may apply to have the conviction removed in accordance with periods set out in paragraphs 1–5 eight years after naturalisation.[^art_369-11]
 
 <sup>6</sup> The period begins to run:
 
-- a. in the case of convictions under paragraphs 1, 3 and 4<sup>ter</sup>: on the day on which the conviction becomes legally enforceable;
-- b. in the case of convictions under paragraphs 4 and 4<sup>bis</sup>: on the day on which the measure is revoked or the person concerned receives his final discharge from the measure.[^art_369-10]
+- a.[^art_369-12] in the case of convictions under paragraphs 1, 3 and 4<sup>ter</sup>, 4<sup>quater</sup> und 4<sup>quinquies</sup>: on the day on which the conviction becomes legally binding;
+- b. in the case of convictions under paragraphs 4 and 4<sup>bis</sup>: on the day on which the measure is revoked or the person concerned receives his final discharge from the measure.[^art_369-13]
 
 <sup>7</sup> After removal, the entry may no longer be reconstructed. The removed conviction may no longer be cited against the person concerned.
 
@@ -5001,18 +5053,22 @@ The competent federal authority may give notice of entries in the register to th
 [^art_369-6]: Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions)(AS 2006 3539 3544; BBl 2005 4689). Amended by Annex No 2 of the FA of 19 March 2010, in force since 1 Jan. 2013 (AS 2010 6015, 2011 487; BBl 2009 5917). 
 [^art_369-7]: SR 321.0
 [^art_369-8]: Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689). Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819). 
-[^art_369-9]: Inserted by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975). 
-[^art_369-10]: Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689). 
+[^art_369-9]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_369-10]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_369-11]: Inserted by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975). 
+[^art_369-12]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_369-13]: Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689). 
 
 ### Removal of convictions involving an activity prohibition order or a contact prohibition and exclusion order
 
 #### Art. 369a[^art_369a-1]
 
-Convictions that involve a prohibition order under Article 67 paragraph 2, 3 or 4 or under Article 67b of this Code, under Article 50 paragraph 2, 3 or 4 or under Article 50b MCC[^art_369a-2] or under Article 16a JCLA[^art_369a-3]shall be removed ten years after the expiry of the prohibition order. If the terms are longer under under Article 369, then these terms apply.
+Convictions that involve a prohibition order under Article 67 paragraphs 2–4 or 67b of this Code, under Article 50 paragraphs 2–4 or 50b MCC[^art_369a-2] or under Article 16a JCLA[^art_369a-3]shall be removed ex officio ten years after the expiry of the prohibition order.[^art_369a-4] If the terms are longer under Article 369, then these terms apply.
 
 [^art_369a-1]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819). 
 [^art_369a-2]: SR 321.0
 [^art_369a-3]: SR 311.1
+[^art_369a-4]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
 
 ### Right to inspect
 
@@ -5055,24 +5111,31 @@ Convictions that involve a prohibition order under Article 67 paragraph 2, 3 or 
 
 #### Art. 371a[^art_371a-1]
 
-<sup>1</sup> Any person who applies to carry on a professional or organised nonprofessional activity that involves regular contact with minors or with other especially vulnerable persons or who carries on such an activity may request a special private extract register of convictions relating to his person.
+<sup>1</sup> The following persons may request a special private extract from the register of convictions relating to their person:
 
-<sup>2</sup> Along with the application, he must submit written confirmation in which the employer or the organisation requesting him to provide the special private extract confirms that:
+- a. a person applying: 1. to carry on a professional or organised non-professional activity that involves regular contact with minors or with other especially vulnerable persons, or
+- 2. to carry on a professional or organised non-professional activity in the health sector with direct contact with patients; or
+- b. a person carrying on an activity under letter a.[^art_371a-2]
+
+<sup>2</sup> Along with the application, he must submit written confirmation in which the entity requesting him to provide the special private extract, be it the employer, the organisation or the competent authority for authorising the exercise of the activity, confirms that:[^art_371a-3]
 
 - a. the applicant is applying to carry on or is carrying on the activity under paragraph 1; and
 - b. he must provide the special private extract for the purpose of the new activity or of continuing existing activity.
 
 <sup>3</sup> The special private extract displays:
 
-- a. convictions that involve an activity prohibition order under Article 67 paragraph 2, 3 or 4 of this Code or under Article 50 paragraph 2, 3 or 4 MCC[^art_371a-2];
+- a.[^art_371a-4] convictions that involve an activity prohibition order under Article 67 paragraphs 2–4 of this Code or under Article 50 paragraphs 2–4 MCC[^art_371a-5];
 - b. convictions that involve a contact prohibition and exclusion order under Article 67b of this Code or under Article 50b MCC, provided this prohibition order was imposed in order to protect minors or other especially vulnerable persons;
-- c. convictions against juveniles that involve an activity prohibition order under Article 16a paragraph 1 JCLA[^art_371a-3] or a contact prohibition and exclusion order under Article 16a paragraph 2 JCLA that was imposed in order to protect minors or other especially vulnerable persons.
+- c. convictions against juveniles that involve an activity prohibition order under Article 16a paragraph 1 JCLA[^art_371a-6] or a contact prohibition and exclusion order under Article 16a paragraph 2 JCLA that was imposed in order to protect minors or other especially vulnerable persons.
 
 <sup>4</sup> A conviction shall be displayed in the special private extract for as long as a prohibition order under paragraph 3 involved therein continues to apply.
 
 [^art_371a-1]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819). 
-[^art_371a-2]: SR 321.0
-[^art_371a-3]: SR 311.1
+[^art_371a-2]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_371a-3]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_371a-4]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115). 
+[^art_371a-5]: SR 321.0
+[^art_371a-6]: SR 311.1
 
 ## Title Seven: Execution of Sentences and Measures, Probation Assistance, Institutions and Facilities 
 
@@ -5100,14 +5163,15 @@ Legally binding decisions issued on the basis of federal or cantonal criminal la
 
 <sup>1</sup> The cantons are entitled to the monetary penalties and fines imposed and the property and assets forfeited in accordance with this Code.
 
-<sup>2</sup> The Confederation is entitled to the proceeds of the cases judged by the Criminal Chamber of the Federal Criminal Court.
+<sup>2</sup> The Confederation is entitled to the proceeds of the cases judged by the Criminal or Appeals Chamber of the Federal Criminal Court.[^art_374-1]
 
 <sup>3</sup> The use of proceeds for the benefit of persons harmed in accordance with Article 73 is reserved.
 
-<sup>4</sup> The provisions of the Federal Act of 19 March 2004[^art_374-1] on the Division of Forfeited Assets are reserved.[^art_374-2]
+<sup>4</sup> The provisions of the Federal Act of 19 March 2004[^art_374-2] on the Division of Forfeited Assets are reserved.[^art_374-3]
 
-[^art_374-1]: SR 312.4
-[^art_374-2]: Inserted by Annex No 1 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441). 
+[^art_374-1]: Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109,  
+[^art_374-2]: SR 312.4
+[^art_374-3]: Inserted by Annex No 1 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441). 
 
 ### 3. Community service
 
@@ -5178,9 +5242,9 @@ Legally binding decisions issued on the basis of federal or cantonal criminal la
 
 [^art_380-1]: Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721). 
 
-## Title 7a:[^title_7a_516-1]
+## Title 7a:[^title_7a_536-1]
 
-[^title_7a_516-1]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889). 
+[^title_7a_536-1]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889). 
 
 ## Liability in Cases of Discharge from Lifelong Incarceration
 
@@ -5201,10 +5265,11 @@ Legally binding decisions issued on the basis of federal or cantonal criminal la
 
 #### Art. 381
 
-The right to grant a pardon in relation to convictions based on this Code or any other federal act is exercised:
+The right to grant a pardon in relation to convictions based on this Code or any other federal act is exercised: a.[^art_381-1] by the Federal Assembly in cases in which the Criminal or Appeals Chamber of the Federal Criminal Court or an administrative authority of the Confederation has passed judgment;
 
-- a. by the Federal Assembly in cases in which the Criminal Chamber of the Federal Criminal Court or an administrative authority of the Confederation has passed judgment;
 - b. by the pardons authority of the Canton in cases in which a cantonal authority has passed judgment.
+
+[^art_381-1]: Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109,  
 
 #### Pardon petition
 
@@ -5293,7 +5358,9 @@ In the case of convictions based on this Code or any other federal act, where im
 
 <sup>3</sup> The provisions of the new law on the regime for the execution of sentences and measures and on the rights and obligations of prison inmates also apply to offenders who have been convicted in accordance with the previous law.
 
-#### Art. 389
+#### Limitation
+
+##### Art. 389
 
 <sup>1</sup> Unless the law provides otherwise, the provisions of the new law on time limits for prosecution and the execution of sentences and measures, if they are less strict, also apply to offenders who have committed offences or been convicted before this Code comes into force.
 
@@ -5315,11 +5382,9 @@ In the case of convictions based on this Code or any other federal act, where im
 
 The cantons shall notify the Confederation of the required transitional provisions to the Swiss Criminal Code.
 
-#### Art. 179quinquies
+#### Art. 392
 
-##### Art. 392
-
-This Code comes into force on 1 January 1942.
+This Code comes into force on 1 January 1942. Final Provisions of the Amendment of 18 March 1971
 
 ## Final Provisions of the Amendment of 18 March 1971[^final_provisions_of_the_amendment_of_18_-1]
 
@@ -5343,9 +5408,7 @@ This Code comes into force on 1 January 1942.
 - b. The detention of young adults in a vocational training institution (Art. 100<sup>bis</sup> in its version of 18 March 1971[^final_provisions_of_the_amendment_of_13_-7]) and any measure for young adults (Art.
 - 61) may not be for a period in excess of four years.
 
-<sup>2</sup> Until twelve months at the latest after the new law comes into force, the court shall assess whether persons indefinitely incarcerated under Articles 42 or 43 number 1 paragraph 2 of the previous law fulfil the requirements for imposing a therapeutic Transitional Provision to the Amendment of 12 December 2014
-
-measure (Art. 59–61 or 63). If they do, the court shall impose the relevant; if not, indefinite incarceration is continued in accordance with the new law.
+<sup>2</sup> Until twelve months at the latest after the new law comes into force, the court shall assess whether persons indefinitely incarcerated under Articles 42 or 43 number 1 paragraph 2 of the previous law fulfil the requirements for imposing a therapeutic measure (Art. 59–61 or 63). If they do, the court shall impose the relevant; if not, indefinite incarceration is continued in accordance with the new law.
 
 3\. Register of criminal convictions
 
@@ -5382,13 +5445,13 @@ Article 305<sup>bis</sup> does not apply to aggravated tax misdemeanours as defi
 
 ## Transitional Provision to the Amendment of 26 September 2014[^transitional_provision_to_the_amendment_-2]
 
-The right to information under Article 92a also applies to the execution of sentences and measures that was ordered under the previous law.
+The right to information under Article 92a also applies to the execution of sentences and measures that was ordered under the previous law. Transitional Provision to the Amendment of 19 June 2015
 
 [^transitional_provision_to_the_amendment_-2]: AS 2015 1623; BBl 2014 889 913
 
 ## Transitional Provision to the Amendment of 19 June 2015[^transitional_provision_to_the_amendment_-3]
 
-If the offender was sentenced under the previous law to a monetary penalty of more than 180 daily penalty units within the five years prior to the offence the sentence may only be suspended (Art. 42 Abs. 1) where the circumstances are especially favourable.
+If the offender was sentenced under the previous law to a monetary penalty of more than 180 daily penalty units within the five years prior to the offence the sentence may only be suspended (Art. 42 para. 1) where the circumstances are especially favourable.
 
 [^transitional_provision_to_the_amendment_-3]: AS 2016 1249; BBl 2012 4721
 
@@ -5837,7 +5900,7 @@ Unauthorised recording of conversations Art. 179<sup>ter</sup>
 
 Breach of secrecy or privacy through the use of an imagecarrying device Art. 179<sup>quater</sup>
 
-Legal recordings
+Legal recordings Art. 179<sup>quinquies</sup>
 
 Marketing and promotion of devices for unlawful listening or sound or image recording Art. 179<sup>sexies</sup>
 
@@ -5895,9 +5958,9 @@ Repealed Art. 201–212
 
 ## Title Seven: Felonies and Misdemeanours constituting a Public Danger 
 
-## Arson Art. 221 Negligent arson Art. 222 Causing an explosion Art. 223 
+## Arson Art. 221
 
-## Misuse of explosives and toxic gases with criminal intent Art. 224 Misuse of explosives or toxic gases without criminal intent or through negligence Art. 225 Manufacture, concealment and transport of explosives and toxic gases Art. 226 Causing danger by means of nuclear energy, radioactivity or ionising radiation Art. 226<sup>bis</sup> Preparatory offences Art. 226<sup>ter</sup> Causing a flood, collapse or landslide Art. 227 Criminal damage to electrical installations, and hydraulic or protective structures Art. 228 Violation of construction regulations Art. 229 Removal or non-installation of safety devices Art. 230 
+## Negligent arson Art. 222 Causing an explosion Art. 223 Misuse of explosives and toxic gases with criminal intent Art. 224 Misuse of explosives or toxic gases without criminal intent or through negligence Art. 225 Manufacture, concealment and transport of explosives and toxic gases Art. 226 Causing danger by means of nuclear energy, radioactivity or ionising radiation Art. 226<sup>bis</sup> Preparatory offences Art. 226<sup>ter</sup> Causing a flood, collapse or landslide Art. 227 Criminal damage to electrical installations, and hydraulic or protective structures Art. 228 Violation of construction regulations Art. 229 Removal or non-installation of safety devices Art. 230 
 
 ## Title Eight: Felonies and Misdemeanours against Public Health 
 
@@ -5909,9 +5972,7 @@ Repealed Art. 201–212
 
 ## Title Ten: Counterfeiting of Money, Official Stamps, Official Marks, Weights and Measures 
 
-## Counterfeiting money Art. 240 Falsification of money Art. 241 
-
-## Passing or tendering counterfeit money Art. 242 Imitation of bank notes, coins or official stamps without intent to commit forgery Art. 243 Import, acquisition and storage of counterfeit money Art. 244 Forgery of official stamps Art. 245 Forgery of official marks Art. 246 Counterfeiting equipment and unlawful use of equipment Art. 247 Falsification of weights and measures Art. 248 Forfeiture Art. 249 Foreign currency and stamps Art. 250 
+## Counterfeiting money Art. 240 Falsification of money Art. 241 Passing or tendering counterfeit money Art. 242 Imitation of bank notes, coins or official stamps without intent to commit forgery Art. 243 Import, acquisition and storage of counterfeit money Art. 244 Forgery of official stamps Art. 245 Forgery of official marks Art. 246 Counterfeiting equipment and unlawful use of equipment Art. 247 Falsification of weights and measures Art. 248 Forfeiture Art. 249 Foreign currency and stamps Art. 250 
 
 ## Title Eleven: Forgery
 
@@ -5919,7 +5980,9 @@ Repealed Art. 201–212
 
 ## Title Twelve: Felonies and Misdemeanours against Public Order 
 
-## Causing fear and alarm among the general public Art. 258 Public incitement to commit a felony or act of violence Art. 259 Rioting Art. 260 Acts preparatory to the commission of an offence Art. 260<sup>bis</sup> Criminal organisation Art. 260<sup>ter</sup> Endangering public safety with weapons Art. 260<sup>quater</sup> Financing terrorism Art. 260<sup>quinquies</sup> Attack on the freedom of faith and the freedom to worship Art. 261 Racial discrimination Art. 261<sup>bis</sup> Disturbing the peace of the dead Art. 262 Committing an offence while in a state of voluntarily induced mental incapacity Art. 263 
+## Causing fear and alarm among the general public Art. 258 Public incitement to commit a felony or act of violence Art. 259 Rioting Art. 260 Acts preparatory to the commission of an offence Art. 260<sup>bis</sup> Criminal organisation Art. 260<sup>ter</sup> Endangering public safety with weapons Art. 260<sup>quater</sup> Financing terrorism Art. 260<sup>quinquies</sup> Attack on the freedom of faith and the freedom to worship Art. 261 
+
+## Racial discrimination Art. 261<sup>bis</sup> Disturbing the peace of the dead Art. 262 Committing an offence while in a state of voluntarily induced mental incapacity Art. 263 
 
 ## Title Twelve<sup>bis</sup>: Genocide and Crimes against Humanity 
 
@@ -5998,7 +6061,9 @@ Disruption of military service Art. 278
 
 ## Title Fourteen: Misdemeanours against the Will of the People 
 
-## Disruption and obstruction of elections and votes Art. 279 Attacks on the right to vote Art. 280 Corrupt electoral practices Art. 281 Electoral fraud Art. 282 Vote catching Art. 282<sup>bis</sup> Breach of voting secrecy Art. 283 Repealed Art. 284 
+## Disruption and obstruction of elections and votes Art. 279 Attacks on the right to vote Art. 280 
+
+## Corrupt electoral practices Art. 281 Electoral fraud Art. 282 Vote catching Art. 282<sup>bis</sup> Breach of voting secrecy Art. 283 Repealed Art. 284 
 
 ## Title Fifteen: Offences against Official Powers
 
@@ -6010,13 +6075,13 @@ Disruption of military service Art. 278
 
 ## Title Seventeen: Felonies and Misdemeanours against the Administration of Justice 
 
-## False accusation Art. 303 Misleading the judicial authorities Art. 304 Assisting offenders Art. 305 Money laundering Art. 305<sup>bis</sup> Insufficient diligence in financial transactions and right to report Art. 305<sup>ter</sup> Perjury by a party to civil proceedings Art. 306 Perjury. Perjury by an expert witness. False translation Art. 307 
+## False accusation Art. 303 Misleading the judicial authorities Art. 304 
 
-## Mitigation of the sentence Art. 308 Administrative cases and proceedings before international courts Art. 309 Assisting prisoners to escape Art. 310 Prison mutiny Art. 311 
+## Assisting offenders Art. 305 Money laundering Art. 305<sup>bis</sup> Insufficient diligence in financial transactions and right to report Art. 305<sup>ter</sup> Perjury by a party to civil proceedings Art. 306 Perjury. Perjury by an expert witness. False translation Art. 307 Mitigation of the sentence Art. 308 Administrative cases and proceedings before international courts Art. 309 Assisting prisoners to escape Art. 310 Prison mutiny Art. 311 
 
 ## Title Eighteen: Offences against Official or Professional Duty 
 
-## Abuse of public office Art. 312 Overcharging of taxes Art. 313 Misconduct in public office Art. 314 Repealed Art. 315–316 Forgery of a document by a public official Art. 317 Exempted acts Art. 317<sup>bis</sup> Issuing a false medical certificate Art. 318 Assistance by a public official in the escape of prisoners Art. 319 Breach of official secrecy Art. 320 Breach of professional confidentiality Art. 321 Breach of professional confidentiality in research involving human beings Art. 321<sup>bis</sup> Breach of postal or telecommunications secrecy Art. 321<sup>ter</sup> Breach of the media duty to provide information Art. 322 Art. 322<sup>bis</sup> Failure to prevent an illegal publication 
+## Abuse of public office Art. 312 Overcharging of taxes Art. 313 Misconduct in public office Art. 314 Repealed Art. 315–316 Forgery of a document by a public official Art. 317 Exempted acts Art. 317<sup>bis</sup> Issuing a false medical certificate Art. 318 Assistance by a public official in the escape of prisoners Art. 319 Breach of official secrecy Art. 320 Breach of professional confidentiality Art. 321 Breach of professional confidentiality in research involving human beings Art. 321<sup>bis</sup> Breach of postal or telecommunications secrecy Art. 321<sup>ter</sup> Breach of the media duty to provide information Art. 322 Failure to prevent an illegal publication Art. 322<sup>bis</sup>
 
 ## Title Nineteen: Bribery
 
@@ -6034,9 +6099,7 @@ Acceptance of an advantage Art. 322<sup>sexies</sup>
 
 ## Title Twenty: Contraventions of Federal Law
 
-## Failure of a debtor to comply with the regulations governing Debt Enforcement and Bankruptcy proceedings Art. 323 
-
-## Failure of third parties to comply with the regulations governing debt collection, bankruptcy and composition proceedings Art. 324 Failure to comply with accounting regulations Art. 325 Failure to comply with the regulations governing the protection of tenants of domestic and commercial properties Art. 325<sup>bis</sup> Application to legal entities, trading companies and sole proprietorships 
+## Failure of a debtor to comply with the regulations governing Debt Enforcement and Bankruptcy proceedings Art. 323 Failure of third parties to comply with the regulations governing debt collection, bankruptcy and composition proceedings Art. 324 Failure to comply with accounting regulations Art. 325 Failure to comply with the regulations governing the protection of tenants of domestic and commercial properties Art. 325<sup>bis</sup> Application to legal entities, trading companies and sole proprietorships 
 
 - 1. … Art. 326
 - 2. In cases falling under Article 325<sup>bis</sup> Art. 326<sup>bis</sup>
@@ -6049,11 +6112,11 @@ Acceptance of an advantage Art. 322<sup>sexies</sup>
 
 ## Title Two: …
 
-## Repealed Art. 336-338
+## Repealed Art. 336–338
 
 ## Title Three: …
 
-## Repealed Art. 339-348
+## Repealed Art. 339–348
 
 ## Title Four: Administrative Assistance on Police Matters 
 
@@ -6074,17 +6137,17 @@ Acceptance of an advantage Art. 322<sup>sexies</sup>
 - a. To a third country or international body Art. 355f
 - b. To a natural or legal person Art. 355g
 
-## Repealed Art. 356-361 6. Notification in relation to pornography Art. 362 
+## Repealed Art. 356–361 6. Notification in relation to pornography Art. 362 
 
-## Title Five: Notification of Offences against Minors
+## Title Five: …
 
-## Repealed Art. 363 Right to report Art. 364 
+## Repealed Art. 363–364
 
 ## Title Six: Register of Criminal Convictions
 
-## Purpose Art. 365 Content Art. 366 Processing of and access to data Art. 367 Notice of information subject to registration Art. 368 Removal of entries Art. 369 Right to inspect Art. 370 
+## Purpose Art. 365 Content Art. 366 
 
-## Extract from the register of convictions for private individuals Art. 371 
+## Processing of and access to data Art. 367 Notice of information subject to registration Art. 368 Removal of entries Art. 369 Right to inspect Art. 370 Extract from the register of convictions for private individuals Art. 371 
 
 ## Title Seven: Execution of Sentences and Measures, Probation Assistance, Institutions and Facilities 
 
@@ -6124,7 +6187,9 @@ Effects Art. 383
 
 ## 1. Preventive measures Art. 386 2. Supplementary provisions of the Federal Council Art. 387 3. General transitional provisions. 
 
-Execution of earlier judgments Art. 388 Limitation Art. 389
+Execution of earlier judgments Art. 388
+
+Limitation Art. 389
 
 Offences prosecuted on complaint Art. 390
 
