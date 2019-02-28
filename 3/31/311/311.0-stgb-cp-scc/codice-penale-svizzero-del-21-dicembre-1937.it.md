@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20190101/it"
-version_date: "2019-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20190301/it"
+version_date: "2019-03-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 1° gennaio 2019)
+del 21 dicembre 1937 (Stato 1° marzo 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1507,8 +1507,6 @@ Al detenuto idoneo deve per quanto possibile essere data la possibilità di acqu
 
 <sup>3</sup> Per la partecipazione a misure di formazione o formazione professionale continua che il piano d’esecuzione prevede in luogo del lavoro il detenuto riceve un congruo compenso.
 
-#### Relazioni con il mondo esterno
-
 ##### Art. 84
 
 <sup>1</sup> Il detenuto ha il diritto di ricevere visite e di mantenere contatti con persone all’esterno del penitenziario. Dev’essergli agevolato il contatto con persone a lui vicine.
@@ -1818,7 +1816,7 @@ La prescrizione decorre dal giorno in cui la sentenza acquista forza di cosa giu
 
 Sono contravvenzioni i reati cui è comminata la multa.
 
-### Applicabilità delle disposizio-
+### Applicabilità delle disposizioni della parte prima
 
 #### Art. 104
 
@@ -1858,6 +1856,8 @@ Le disposizioni della parte prima del presente Codice si applicano anche alle co
 #### Art. 108[^art_108-1]
 
 [^art_108-1]: Per ragioni di tecnica legislativa, l’art. é privo di contenuto. Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl ; RS 171.10). 
+
+### Prescrizione
 
 #### Art. 109
 
@@ -2032,7 +2032,9 @@ se egli ha agito contro una persona incapace di difendersi o contro una persona,
 
 se egli è il coniuge della vittima e ha agito durante il matrimonio o nell’anno successivo al divorzio,[^art_123-3]
 
-se egli è il partner registrato o l’ex partner registrato della vittima e ha agito durante l’unione domestica registrata o nell’anno successivo al suo scioglimento,[^art_123-4] se egli è il partner eterosessuale o omosessuale della vittima, a condizione che essi vivevano in comunione domestica per un tempo indeterminato e l’atto sia stato commesso durante questo tempo o nell’anno successivo alla separazione.[^art_123-5]
+se egli è il partner registrato o l’ex partner registrato della vittima e ha agito durante l’unione domestica registrata o nell’anno successivo al suo scioglimento,[^art_123-4]
+
+se egli è il partner eterosessuale o omosessuale della vittima, a condizione che essi vivevano in comunione domestica per un tempo indeterminato e l’atto sia stato commesso durante questo tempo o nell’anno successivo alla separazione.[^art_123-5]
 
 [^art_123-1]: Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 2449; FF 1985 II 901). 
 [^art_123-2]: Nuovo testo del per. giusta il n. II 2 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
@@ -2294,7 +2296,9 @@ Chiunque impiega indebitamente, a profitto proprio o altrui, valori patrimoniali
 
 Il giudice può pronunciare una pena detentiva da uno a cinque anni se il colpevole ha causato un danno considerevole. Il perseguimento ha luogo d’ufficio.
 
-<sup>2.</sup> Chiunque allestisce, importa, mette in circolazione, propaganda, offre o rende comunque accessibili programmi che sa o deve presumere destinati a scopi di cui al numero 1, o dà indicazioni per allestirli, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. Se il colpevole ha agito per mestiere, può essere punito con una pena detentiva da uno a cinque anni.
+<sup>2.</sup> Chiunque allestisce, importa, mette in circolazione, propaganda, offre o rende comunque accessibili programmi che sa o deve presumere destinati a scopi di cui al numero 1, o dà indicazioni per allestirli, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+
+Se il colpevole ha agito per mestiere, può essere punito con una pena detentiva da uno a cinque anni.
 
 #### Appropriazione e sottrazione di cose date in pegno o soggette a ritenzione
 
@@ -2330,7 +2334,7 @@ Il debitore che, nell’intenzione di nuocere al proprio creditore, gli sottrae 
 
 <sup>2</sup> La pena è una pena detentiva sino a dieci anni o una pena pecuniaria non inferiore a 90 aliquote giornaliere se il colpevole fa mestiere di tali operazioni.
 
-#### Ottenimento illecito di prestazioni di un’assicurazione sociale o dell’aiuto sociale
+#### Ottenimento illecito di prestazioni di
 
 ##### Art. 148a[^art_148a-1]
 
@@ -2427,7 +2431,9 @@ Abrogato
 
 <sup>1.</sup> Chiunque sfrutta lo stato di bisogno o di dipendenza, l’inesperienza o la carente capacità di discernimento di una persona per farle dare o promettere a sé o ad altri, come corrispettivo di una prestazione, vantaggi pecuniari che sono in manifesta sproporzione economica con la propria prestazione,
 
-chiunque acquisisce un credito usurario e lo aliena o lo fa valere, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
+chiunque acquisisce un credito usurario e lo aliena o lo fa valere,
+
+è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 
 <sup>2.</sup> Il colpevole è punito con una pena detentiva da uno a dieci anni se fa mestiere dell’usura.
 
@@ -2505,7 +2511,9 @@ riconosce debiti fittizi oppure incita un terzo a farli valere,
 
 <sup>1.</sup> Il debitore che, in danno dei suoi creditori, diminuisce il proprio attivo in quanto
 
-deteriora, distrugge, svaluta o rende inservibili valori patrimoniali, aliena gratuitamente o contro una prestazione manifestamente inferiore valori patrimoniali, rifiuta senza validi motivi diritti che gli spettano o rinuncia gratuitamente a tali diritti,
+deteriora, distrugge, svaluta o rende inservibili valori patrimoniali, aliena gratuitamente o contro una prestazione manifestamente inferiore valori patrimoniali,
+
+rifiuta senza validi motivi diritti che gli spettano o rinuncia gratuitamente a tali diritti,
 
 è punito, se viene dichiarato il suo fallimento o se viene rilasciato contro di lui un attestato di carenza di beni, con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 
@@ -2571,7 +2579,9 @@ deteriora, distrugge, svaluta o rende inservibili tali valori patrimoniali,
 
 ##### Art. 170
 
-Il debitore che, allo scopo di ottenere una moratoria o l’omologazione di un concordato giudiziale, induce in errore sulla propria situazione patrimoniale i creditori, il commissario del concordato o l’autorità dei concordati, in modo particolare mediante contabilità inesatta o bilanci falsi, il terzo che compie tali atti a vantaggio del debitore,
+Il debitore che, allo scopo di ottenere una moratoria o l’omologazione di un concordato giudiziale, induce in errore sulla propria situazione patrimoniale i creditori, il commissario del concordato o l’autorità dei concordati, in modo particolare mediante contabilità inesatta o bilanci falsi,
+
+il terzo che compie tali atti a vantaggio del debitore,
 
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
@@ -2607,9 +2617,9 @@ Il debitore che, allo scopo di ottenere una moratoria o l’omologazione di un c
 
 ##### Art. 172<sup>ter</sup>
 
-<sup>1</sup> Se il reato concerne soltanto un elemento patrimoniale di poco valore o un danno di lieve entità, il colpevole è punito, a querela di parte, con la multa.
+<sup>1.</sup> Se il reato concerne soltanto un elemento patrimoniale di poco valore o un danno di lieve entità, il colpevole è punito, a querela di parte, con la multa.
 
-<sup>2</sup> Il presente disposto non è applicabile al furto aggravato (art. 139 n. 2 e 3), alla rapina e all’estorsione.
+<sup>2.</sup> Il presente disposto non è applicabile al furto aggravato (art. 139 n. 2 e 3), alla rapina e all’estorsione.
 
 ## Titolo terzo: Dei delitti contro l’onore e la sfera personale riservata[^titolo_terzo-1] 
 
@@ -2646,7 +2656,9 @@ chiunque, sapendo di dire cosa non vera, divulga una tale incolpazione o un tale
 
 è punito, a querela di parte, con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-<sup>2.</sup> Se il colpevole ha agito col proposito deliberato di rovinare la riputazione di una persona, la pena è una pena detentiva sino a tre anni o una pena pecuniaria non inferiore a 30 aliquote giornaliere.[^art_174-1] 3.  Se il colpevole ritratta davanti al giudice come non vero quanto egli ha detto, può essere punito con pena attenuata. Il giudice dà all’offeso atto della ritrattazione.
+<sup>2.</sup> Se il colpevole ha agito col proposito deliberato di rovinare la riputazione di una persona, la pena è una pena detentiva sino a tre anni o una pena pecuniaria non inferiore a 30 aliquote giornaliere.[^art_174-1]
+
+3\.  Se il colpevole ritratta davanti al giudice come non vero quanto egli ha detto, può essere punito con pena attenuata. Il giudice dà all’offeso atto della ritrattazione.
 
 [^art_174-1]: Nuovo testo di parte del per. giusta il n. II 1 cpv. 16 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 
@@ -2687,13 +2699,15 @@ Alla diffamazione e alla calunnia verbali sono parificate la diffamazione e la c
 [^art_178-1]: Nuovo testo giusta il n. I della LF del 22 mar. 2002 (Prescrizione dell’azione penale), in vigore dal 1° ott. 2002 (RU 2002 2986; FF 2002 2416 1513). 
 [^art_178-2]: Nuovo testo giusta il n. II 2 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 
-### 2.[^2_delitti_contro_la_sfera_per-1] Delitti contro la sfera per-
+### 2.[^2_delitti_contro_la_sfera_personale_rise-1] Delitti contro la sfera personale riservata. Violazione di segreti privati
 
-[^2_delitti_contro_la_sfera_per-1]: Nuovo testo giusta il n. I della LF del 20 dic. 1968, in vigore dal 1° mag. 1969 (RU 1969 327; FF 1968 I 427). 
+[^2_delitti_contro_la_sfera_personale_rise-1]: Nuovo testo giusta il n. I della LF del 20 dic. 1968, in vigore dal 1° mag. 1969 (RU 1969 327; FF 1968 I 427). 
 
 #### Art. 179
 
-Chiunque, senza averne il diritto, apre uno scritto o un involto chiuso per prendere cognizione del suo contenuto, chiunque, avendo preso cognizione di fatti coll’apertura di uno scritto o di un involto chiuso a lui non destinato, li divulga o ne trae profitto,
+Chiunque, senza averne il diritto, apre uno scritto o un involto chiuso per prendere cognizione del suo contenuto,
+
+chiunque, avendo preso cognizione di fatti coll’apertura di uno scritto o di un involto chiuso a lui non destinato, li divulga o ne trae profitto,
 
 è punito, a querela di parte, con la multa.
 
@@ -2727,7 +2741,9 @@ chiunque conserva, sfrutta o rende accessibile a un terzo una registrazione che 
 
 Chiunque, con un apparecchio da presa, osserva o fissa su un supporto d’immagini un fatto rientrante nella sfera segreta oppure un fatto, non osservabile senz’altro da ognuno, rientrante nella sfera privata d’una persona, senza l’assenso di quest’ultima,
 
-chiunque sfrutta o comunica a un terzo un fatto, del quale egli sa o deve presumere d’essere venuto a conoscenza mediante un reato secondo il capoverso 1, chiunque conserva o rende accessibile a un terzo una presa d’immagini, che sa o deve presumere eseguita mediante un reato secondo il capoverso 1,
+chiunque sfrutta o comunica a un terzo un fatto, del quale egli sa o deve presumere d’essere venuto a conoscenza mediante un reato secondo il capoverso 1,
+
+chiunque conserva o rende accessibile a un terzo una presa d’immagini, che sa o deve presumere eseguita mediante un reato secondo il capoverso 1,
 
 è punito, a querela di parte, con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
@@ -2793,7 +2809,10 @@ Chiunque sottrae da una collezione dati personali degni di particolare protezion
 
 <sup>2</sup> Il colpevole è perseguito d’ufficio se:
 
-- a. è il coniuge della vittima e la minaccia è stata commessa durante il matrimonio o nell’anno successivo al divorzio; o a<sup>bis</sup>.[^art_180-1] è il partner registrato della vittima o l’ex partner registrato e la minaccia è stata commessa durante l’unione domestica registrata o nell’anno successivo al suo scioglimento; o
+- a. è il coniuge della vittima e la minaccia è stata commessa durante il matrimonio o nell’anno successivo al divorzio; o
+
+a<sup>bis</sup>.[^art_180-1] è il partner registrato della vittima o l’ex partner registrato e la minaccia è stata commessa durante l’unione domestica registrata o nell’anno successivo al suo scioglimento; o
+
 - b. è il partner eterosessuale o omosessuale della vittima, a condizione che essi vivevano in comunione domestica per un tempo indeterminato e la minaccia sia stata commessa durante questo tempo o nell’anno successivo alla separazione.[^art_180-2]
 
 [^art_180-1]: Introdotta dal n. 18 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
@@ -2908,7 +2927,9 @@ Chiunque, indebitamente e contro la volontà dell’avente diritto, s’introduc
 
 induce una tale persona ad un atto sessuale,
 
-coinvolge una tale persona in un atto sessuale, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
+coinvolge una tale persona in un atto sessuale,
+
+è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 
 <sup>2.</sup> L’atto non è punibile se la differenza d’età tra le persone coinvolte non eccede i tre anni.
 
@@ -3098,9 +3119,7 @@ Se un reato previsto nel presente titolo è stato commesso insieme da più perso
 
 Chiunque contrae matrimonio o un’unione domestica registrata essendo già coniugato o vincolato da un’unione domestica registrata,
 
-chiunque contrae matrimonio o un’unione domestica registrata con una persona coniugata o vincolata da un’unione domestica registrata,
-
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+chiunque contrae matrimonio o un’unione domestica registrata con una persona coniugata o vincolata da un’unione domestica registrata, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
 [^art_215-1]: Nuovo testo giusta il n. 18 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165). 
 
@@ -3122,7 +3141,7 @@ chiunque contrae matrimonio o un’unione domestica registrata con una persona c
 
 [^art_218-1]: Abrogato dal n. I della LF del 23 giu. 1989, con effetto dal 1° gen. 1990 (RU 1989 2449; FF 1985 II 901). 
 
-### Violazione del dovere
+### Violazione del dovere d’assistenza o educazione
 
 #### Art. 219[^art_219-1]
 
@@ -3165,7 +3184,9 @@ Chiunque sottrae o si rifiuta di restituire un minorenne alla persona che ha il 
 
 #### Art. 223
 
-<sup>1.</sup> Chiunque intenzionalmente cagiona esplosione di gas, benzina, petrolio o materie simili e mette con ciò scientemente in pericolo la vita o l’integrità delle persone o l’altrui proprietà, è punito con una pena detentiva non inferiore ad un anno. Se ne è derivato soltanto un danno di lieve importanza, può essere pronunciata una pena detentiva sino a tre anni o una pena pecuniaria.
+<sup>1.</sup> Chiunque intenzionalmente cagiona esplosione di gas, benzina, petrolio o materie simili e mette con ciò scientemente in pericolo la vita o l’integrità delle persone o l’altrui proprietà, è punito con una pena detentiva non inferiore ad un anno.
+
+Se ne è derivato soltanto un danno di lieve importanza, può essere pronunciata una pena detentiva sino a tre anni o una pena pecuniaria.
 
 <sup>2.</sup> La pena è una pena detentiva sino a tre anni o una pena pecuniaria se il colpevole ha agito per negligenza.
 
@@ -3337,7 +3358,9 @@ Se il colpevole fa mestiere di tale manipolazione o fabbricazione, la pena è un
 
 #### Art. 237
 
-<sup>1.</sup> Chiunque intenzionalmente impedisce, perturba o pone in pericolo la circolazione pubblica, in modo particolare la circolazione sulle strade, sull’acqua o nell’aria e mette con ciò scientemente in pericolo la vita o l’integrità delle persone, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. Se il colpevole mette scientemente in pericolo la vita o l’integrità di molte persone, può essere pronunciata una pena detentiva da uno a dieci anni.
+<sup>1.</sup> Chiunque intenzionalmente impedisce, perturba o pone in pericolo la circolazione pubblica, in modo particolare la circolazione sulle strade, sull’acqua o nell’aria e mette con ciò scientemente in pericolo la vita o l’integrità delle persone, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+
+Se il colpevole mette scientemente in pericolo la vita o l’integrità di molte persone, può essere pronunciata una pena detentiva da uno a dieci anni.
 
 <sup>2.</sup> La pena é una pena detentiva sino a tre anni o una pena pecuniaria se il colpevole ha agito per negligenza.
 
@@ -3405,7 +3428,9 @@ chiunque, senza fine di falsificazione, fabbrica oggetti simili per conio, peso 
 
 chiunque, senza fine di falsificazione, riproduce o imita valori di bollo ufficiali in modo che possa esistere il pericolo di confusione con i valori di bollo ufficiali,
 
-chiunque importa, mette in vendita o in circolazione siffatti oggetti, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^art_243-2]
+chiunque importa, mette in vendita o in circolazione siffatti oggetti,
+
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^art_243-2]
 
 <sup>2</sup> La pena è la multa se il colpevole ha agito per negligenza.[^art_243-3]
 
@@ -3443,7 +3468,9 @@ Il colpevole è punibile anche quando ha commesso il reato all’estero, se è a
 
 Chiunque, al fine di usarne come genuine od inalterate, contraffà od altera marche ufficiali apposte dall’autorità ad un oggetto per constatare il risultato di un esame o la concessione di un permesso, quali per esempio i bolli di controllo dei lavori d’oro e d’argento, i bolli degli ispettori delle carni, le marche dell’Amministrazione delle dogane,
 
-chiunque usa come genuini od inalterati segni di detto genere contraffatti od alterati, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+chiunque usa come genuini od inalterati segni di detto genere contraffatti od alterati,
+
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
 ### Strumenti per la falsificazione e uso illegittimo di strumenti
 
@@ -3563,7 +3590,7 @@ Chiunque diffonde lo spavento nella popolazione con la minaccia o con il falso a
 
 [^art_258-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290; FF 1991 II 797). 
 
-### Pubblica istigazione a un
+### Pubblica istigazione a un crimine o alla violenza
 
 #### Art. 259[^art_259-1]
 
@@ -3603,7 +3630,8 @@ c<sup>bis</sup>.[^art_260-1] Mutilazione di organi genitali femminili (art. 124)
 f<sup>bis</sup>.[^art_260-2] Sparizione forzata (art. 185<sup>bis</sup>);
 
 - g. Incendio intenzionale (art. 221);
-- h. Genocidio (art. 264); i. Crimini contro l’umanità (art. 264a);
+- h. Genocidio (art. 264);
+- i. Crimini contro l’umanità (art. 264a);
 - j. Crimini di guerra (art. 264c–264h).[^art_260-3]
 
 <sup>2</sup> Chi spontaneamente desiste dal consumare un atto preparatorio iniziato è esente da pena.
@@ -3760,7 +3788,8 @@ Chiunque, nell’intento di distruggere, del tutto o in parte, un gruppo naziona
 - c. si arroga un diritto di proprietà su una persona ed esercita su questa un potere di disposizione, segnatamente nel contesto della tratta di esseri umani, dello sfruttamento sessuale o del lavoro forzato;
 - d. priva una persona della libertà contravvenendo in modo grave alle regole fondamentali del diritto internazionale;
 - e. nell’intento di sottrarre una persona per un prolungato periodo di tempo alla protezione della legge:
-- 1. priva la persona della libertà su mandato o con l’approvazione di uno Stato o di un’organizzazione politica, negando in seguito la fornitura di informazioni sulla sorte di tale persona o sul luogo in cui questa si trova, o 2. si rifiuta di fornire informazioni sulla sorte di tale persona o sul luogo in cui questa si trova, su mandato di uno Stato o di un’organizzazione politica oppure in violazione di un obbligo legale;
+- 1. priva la persona della libertà su mandato o con l’approvazione di uno Stato o di un’organizzazione politica, negando in seguito la fornitura di informazioni sulla sorte di tale persona o sul luogo in cui questa si trova, o
+- 2. si rifiuta di fornire informazioni sulla sorte di tale persona o sul luogo in cui questa si trova, su mandato di uno Stato o di un’organizzazione politica oppure in violazione di un obbligo legale;
 - f. infligge a una persona di cui ha la custodia o il controllo grandi sofferenze o un grave danno al corpo o alla salute fisica o psichica;
 - g. stupra una persona di sesso femminile o, dopo che questa è stata resa gravida contro la sua volontà, la tiene sequestrata nell’intento di modificare la composizione etnica di una popolazione, costringe una persona a subire un atto sessuale di gravità analoga allo stupro o a prostituirsi, oppure la sottopone a sterilizzazione forzata;
 - h. deporta persone dalla regione nella quale si trovano legittimamente o le trasferisce con la forza in un altro luogo;
@@ -3819,9 +3848,7 @@ Gli articoli 264d–264j si applicano nel contesto di conflitti armati internazi
 - b. persone, installazioni, materiale o veicoli utilizzati nell’ambito di una missione di soccorso umanitario o di mantenimento della pace in conformità della Carta delle Nazioni Unite del 26 giugno 1945[^art_264d-1], nella misura in cui gli stessi siano protetti dal diritto internazionale umanitario;
 - c. beni di carattere civile, luoghi o edifici non difesi oppure contro zone smilitarizzate che non costituiscono un obiettivo militare;
 - d. unità sanitarie, edifici, materiale o veicoli che portano un emblema distintivo del diritto internazionale umanitario, o il cui carattere protetto è riconoscibile anche senza emblemi distintivi, ospedali o luoghi dove sono riuniti malati e feriti;
-- e. beni culturali, persone cui è affidata la loro protezione o veicoli adibiti al trasporto di tali beni, edifici dedicati al culto religioso, all’arte, all’educazione, alla scienza o a scopi umanitari, nella misura in cui siano protetti dal diritto internazionale umanitario,
-
-è punito con una pena detentiva non inferiore a tre anni.
+- e. beni culturali, persone cui è affidata la loro protezione o veicoli adibiti al trasporto di tali beni, edifici dedicati al culto religioso, all’arte, all’educazione, alla scienza o a scopi umanitari, nella misura in cui siano protetti dal diritto internazionale umanitario, è punito con una pena detentiva non inferiore a tre anni.
 
 <sup>2</sup> Nei casi particolarmente gravi concernenti attacchi contro persone, il giudice può pronunciare la pena detentiva a vita.
 
@@ -3883,8 +3910,7 @@ Gli articoli 264d–264j si applicano nel contesto di conflitti armati internazi
 <sup>1</sup> Chiunque, nel contesto di un conflitto armato:
 
 - a. utilizza veleno o armi velenose;
-- b. utilizza armi biologiche o chimiche, inclusi gas, sostanze e liquidi tossici o asfissianti;
-- c. utilizza proiettili che all’interno del corpo umano si espandono o si appiattiscono facilmente oppure vi esplodono;
+- b. utilizza armi biologiche o chimiche, inclusi gas, sostanze e liquidi tossici o asfissianti; c. utilizza proiettili che all’interno del corpo umano si espandono o si appiattiscono facilmente oppure vi esplodono;
 - d. utilizza armi il cui effetto principale è ferire con schegge che non possono essere localizzate nel corpo umano mediante raggi X;
 - e. utilizza armi laser il cui effetto principale è procurare la cecità permanente, è punito con una pena detentiva non inferiore a tre anni.
 
@@ -3934,8 +3960,9 @@ Gli articoli 264d–264j si applicano nel contesto di conflitti armati internazi
 
 <sup>1</sup> È punibile anche colui che ha commesso all’estero un reato previsto dai titoli dodicesimo<sup>bis</sup>, dodicesimo<sup>ter</sup> o dall’articolo 264k, se si trova in Svizzera e non è estradato a un altro Stato o consegnato a un tribunale penale internazionale di cui la Svizzera riconosce la competenza.
 
-<sup>2</sup> Se l’autore del reato non ha la cittadinanza svizzera e il reato non è stato commesso contro un cittadino svizzero, il giudice può prescindere dal perseguimento penale o abbandonarlo, fatte salve le misure atte ad assicurare le prove, se: a. un’autorità estera o un tribunale penale internazionale di cui la Svizzera riconosce la competenza persegue il reato e l’autore del reato viene estradato o consegnato a tale tribunale; o
+<sup>2</sup> Se l’autore del reato non ha la cittadinanza svizzera e il reato non è stato commesso contro un cittadino svizzero, il giudice può prescindere dal perseguimento penale o abbandonarlo, fatte salve le misure atte ad assicurare le prove, se:
 
+- a. un’autorità estera o un tribunale penale internazionale di cui la Svizzera riconosce la competenza persegue il reato e l’autore del reato viene estradato o consegnato a tale tribunale; o
 - b. l’autore del reato non si trova più in Svizzera e un suo ritorno in Svizzera appare improbabile.
 
 <sup>3</sup> L’articolo 7 capoversi 4 e 5 è applicabile, a meno che l’assoluzione, il condono o la prescrizione della pena all’estero siano avvenuti con lo scopo di sottrarre ingiustamente l’autore a ogni sanzione.
@@ -3946,8 +3973,7 @@ Gli articoli 264d–264j si applicano nel contesto di conflitti armati internazi
 
 Il perseguimento dei reati previsti dai titoli dodicesimo<sup>bis</sup> e dodicesimo<sup>ter</sup> e dall’articolo 264k non è subordinato a nessuna delle autorizzazioni di cui agli articoli seguenti:
 
-- a. articolo 7 capoverso 2 lettera b del Codice di procedura penale[^art_264n-1];
-- b. articoli 14 e 15 della legge del 14 marzo 1958[^art_264n-2] sulla responsabilità;
+- a. articolo 7 capoverso 2 lettera b del Codice di procedura penale[^art_264n-1]; b. articoli 14 e 15 della legge del 14 marzo 1958[^art_264n-2] sulla responsabilità;
 - c. articolo 17 della legge federale del 13 dicembre 2002[^art_264n-3] sull’Assemblea federale;
 - d. articolo 61a della legge federale del 21 marzo 1997[^art_264n-4] sull’organizzazione del Governo e dell’Amministrazione;
 - e. articolo 11 della legge federale del 17 giugno 2005[^art_264n-5] sul Tribunale federale;
@@ -4064,9 +4090,7 @@ chiunque compie siffatti atti per conto di un partito estero o di un’altra org
 
 chiunque favorisce tali atti,
 
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria e, in casi gravi, con una pena detentiva non inferiore a un anno.[^art_271-2]
-
-2\.  Chiunque, usando violenza, astuzia o minaccia, trae all’estero una persona per consegnarla ad un’autorità, ad un partito o ad una organizzazione analoga dell’estero o per metterne in pericolo la vita o la integrità personale, è punito con una pena detentiva non inferiore ad un anno.
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria e, in casi gravi, con una pena detentiva non inferiore a un anno.[^art_271-2] 2.  Chiunque, usando violenza, astuzia o minaccia, trae all’estero una persona per consegnarla ad un’autorità, ad un partito o ad una organizzazione analoga dell’estero o per metterne in pericolo la vita o la integrità personale, è punito con una pena detentiva non inferiore ad un anno.
 
 <sup>3.</sup> Chiunque prepara un tale atto, è punito con una pena detentiva o pecuniaria.
 
@@ -4103,9 +4127,7 @@ chiunque rende accessibile un segreto di fabbricazione o di affari ad un organis
 
 ##### Art. 274[^art_274-1]
 
-<sup>1.</sup> Chiunque raccoglie informazioni militari per conto di uno Stato estero in danno della Svizzera, ovvero organizza un servizio siffatto;
-
-chiunque arruola persone per siffatti servizi o li favorisce,
+<sup>1.</sup> Chiunque raccoglie informazioni militari per conto di uno Stato estero in danno della Svizzera, ovvero organizza un servizio siffatto; chiunque arruola persone per siffatti servizi o li favorisce,
 
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
@@ -4259,9 +4281,7 @@ Chiunque con manovre illecite procura di conoscere il voto dato da singoli elett
 
 Sono considerati funzionari anche gli impiegati di imprese ai sensi della legge federale del 20 dicembre 1957[^art_285-2] sulle ferrovie, della legge del 20 marzo 2009[^art_285-3] sul trasporto di viaggiatori, della legge del 19 dicembre 2008[^art_285-4] sul trasporto di merci, come pure gli impiegati delle organizzazioni incaricate ai sensi della legge federale del 18 giugno 2010[^art_285-5] sugli organi di sicurezza delle imprese di trasporto pubblico e autorizzate dall’Ufficio federale dei trasporti.[^art_285-6]
 
-2\.  Se il reato è commesso da un assembramento di persone, chiunque vi partecipa è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
-
-I compartecipi che hanno commesso atti di violenza contro le persone o le cose, sono puniti con una pena detentiva sino a tre anni o con una pena pecuniaria non inferiore a 30 aliquote giornaliere.[^art_285-7]
+2\.  Se il reato è commesso da un assembramento di persone, chiunque vi partecipa è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. I compartecipi che hanno commesso atti di violenza contro le persone o le cose, sono puniti con una pena detentiva sino a tre anni o con una pena pecuniaria non inferiore a 30 aliquote giornaliere.[^art_285-7]
 
 [^art_285-1]: Nuovo testo giusta il n. II 5 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2011 (RU 2009 5597 5629; FF 2183, 2007 2457). 
 [^art_285-2]: RS 742.101
@@ -4347,7 +4367,7 @@ Chiunque non ottempera ad una decisione a lui intimata da una autorità competen
 [^art_294-2]: RS 321.0
 [^art_294-3]: RS 311.1
 
-### Violazione dellʼassistenza riabilitativa e
+### Violazione dellʼassistenza riabilitativa e delle norme di condotta
 
 #### Art. 295[^art_295-1]
 
@@ -4379,13 +4399,11 @@ Chiunque pubblicamente offende un’istituzione internazionale o una sua organiz
 
 Chiunque per malevolenza rimuove, danneggia o con atti oltraggia gli emblemi di sovranità di uno Stato estero esposti pubblicamente dal rappresentante riconosciuto di questo Stato, in modo particolare lo stemma o la bandiera, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-### Violazione della sovranità territoriale di uno Stato estero
+### Violazione della sovranità terri-
 
 #### Art. 299
 
-<sup>1.</sup> Chiunque viola la sovranità territoriale di uno Stato estero, in modo particolare compiendo illecitamente atti ufficiali nel territorio di esso,
-
-chiunque penetra nel territorio di uno Stato estero contrariamente al diritto delle genti,
+<sup>1.</sup> Chiunque viola la sovranità territoriale di uno Stato estero, in modo particolare compiendo illecitamente atti ufficiali nel territorio di esso, chiunque penetra nel territorio di uno Stato estero contrariamente al diritto delle genti,
 
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
@@ -4432,7 +4450,9 @@ chiunque arruola persone per servizi siffatti o li favorisce, è punito con una 
 
 <sup>1.</sup> Chiunque denuncia all’autorità come colpevole di un crimine o di un delitto una persona che egli sa innocente, per provocare contro di essa un procedimento penale,
 
-chiunque in altro modo ordisce mene subdole per provocare un procedimento penale contro una persona che egli sa innocente, è punito con una pena detentiva o pecuniaria.
+chiunque in altro modo ordisce mene subdole per provocare un procedimento penale contro una persona che egli sa innocente,
+
+è punito con una pena detentiva o pecuniaria.
 
 <sup>2.</sup> Se la denuncia mendace concerne una contravvenzione, la pena è una pena detentiva sino a tre anni o una pena pecuniaria.
 
@@ -4465,7 +4485,9 @@ chiunque falsamente incolpa, presso l’autorità, sé medesimo di un atto punib
 
 #### Art. 305<sup>bis</sup> [^art_305-3]
 
-<sup>1.</sup> Chiunque compie un atto suscettibile di vanificare l’accertamento dell’origine, il ritrovamento o la confisca di valori patrimoniali sapendo o dovendo presumere che provengono da un crimine o da un delitto fiscale qualificato, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^art_305-4] 1<sup>bis</sup>. Sono considerati delitto fiscale qualificato i reati di cui all’articolo 186 della legge federale del 14 dicembre 1990[^art_305-5] sull’imposta federale diretta e all’articolo 59 capoverso 1 primo comma della legge federale del 14 dicembre 1990[^art_305-6] sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni, se le imposte sottratte ammontano a oltre 300 000 franchi per periodo fiscale.[^art_305-7]
+<sup>1.</sup> Chiunque compie un atto suscettibile di vanificare l’accertamento dell’origine, il ritrovamento o la confisca di valori patrimoniali sapendo o dovendo presumere che provengono da un crimine o da un delitto fiscale qualificato, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^art_305-4]
+
+1<sup>bis</sup>. Sono considerati delitto fiscale qualificato i reati di cui all’articolo 186 della legge federale del 14 dicembre 1990[^art_305-5] sull’imposta federale diretta e all’articolo 59 capoverso 1 primo comma della legge federale del 14 dicembre 1990[^art_305-6] sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni, se le imposte sottratte ammontano a oltre 300 000 franchi per periodo fiscale.[^art_305-7]
 
 2\. Nei casi gravi, la pena è una pena detentiva sino a cinque anni o una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria sino a 500 aliquote giornaliere.[^art_305-8]
 
@@ -4484,9 +4506,7 @@ Vi è caso grave segnatamente se l’autore:
 [^art_305-7]: Introdotto dal n. I 4 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563). Vedi anche le dis. trans. di detta mod. alla fine del presente testo.  
 [^art_305-8]: Nuovo testo dei per. giusta il n. II 1 cpv. 16 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669). 
 
-### Carente diligenza in operazioni finanziarie e diritto di comunicazione[^carente_diligenza_in_operazioni_finanzia-1]
-
-[^carente_diligenza_in_operazioni_finanzia-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° ago 1994 (RU 1994 1614; FF 1993 III 193). 
+### Carente diligenza in operazioni finanziarie
 
 #### Art. 305<sup>ter</sup>[^art_305-9]
 
@@ -4561,11 +4581,11 @@ I compartecipi, che hanno commesso atti di violenza contro le persone o le cose,
 
 <sup>1.</sup> I detenuti o le persone collocate in uno stabilimento per decisione dell’autorità, che si assembrano
 
-per aggredire di concerto i funzionari dello stabilimento od altre persone incaricate della sorveglianza,
+per aggredire di concerto i funzionari dello stabilimento od altre persone incaricate della sorveglianza, per costringere con violenza o con minaccia di violenza i funzionari dello stabilimento od altre persone incaricate della sorveglianza a fare o ad omettere un atto,
 
-per costringere con violenza o con minaccia di violenza i funzionari dello stabilimento od altre persone incaricate della sorveglianza a fare o ad omettere un atto,
+per evadere violentemente,
 
-per evadere violentemente, sono puniti con una pena detentiva sino a tre anni o con una pena pecuniaria non inferiore a 30 aliquote giornaliere.[^art_311-1]
+sono puniti con una pena detentiva sino a tre anni o con una pena pecuniaria non inferiore a 30 aliquote giornaliere.[^art_311-1]
 
 2\.  I compartecipi, che hanno commesso atti di violenza contro le persone o le cose, sono puniti con una pena detentiva sino a cinque anni o con una pena pecuniaria non inferiore a 90 aliquote giornaliere.[^art_311-2]
 
@@ -4815,8 +4835,7 @@ Sono puniti con la multa:
 - 1. il debitore che, avvisato nelle forme di legge, non assiste e non si fa rappresentare ad un pignoramento o a una compilazione d’inventario (art. 91 cpv. 1 n. 1, 163 cpv. 2, 345 cpv. 1[^art_323-2] LEF[^art_323-3]);
 - 2. il debitore che non indica, sino a concorrenza di quanto sia necessario per un sufficiente pignoramento o per l’esecuzione di un sequestro, tutti i suoi beni, compresi quelli che non sono in suo possesso, come pure i suoi crediti e diritti verso terzi (art. 91 cpv. 1 n. 2, 275 LEF);
 - 3. il debitore che, all’atto della compilazione di un inventario, non indica tutti i suoi beni, compresi quelli che non sono in suo possesso, come pure i suoi crediti e diritti verso terzi (art. 163 cpv. 2, 345 cpv. 1[^art_323-4] LEF);
-- 4. il fallito che non indica all’ufficio dei fallimenti tutti i suoi beni e non li mette a disposizione di esso (art. 222 cpv. 1 LEF);
-- 5. il fallito che, senza esserne stato espressamente dispensato, non sta a disposizione dell’amministrazione durante la procedura di fallimento (art. 229 cpv. 1 LEF).
+- 4. il fallito che non indica all’ufficio dei fallimenti tutti i suoi beni e non li mette a disposizione di esso (art. 222 cpv. 1 LEF); 5. il fallito che, senza esserne stato espressamente dispensato, non sta a disposizione dell’amministrazione durante la procedura di fallimento (art. 229 cpv. 1 LEF).
 
 [^art_323-1]: Nuovo testo giusta il n. 8 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1). 
 [^art_323-2]: Ora: l’art. 341 cpv. 1
@@ -4990,8 +5009,9 @@ Chiunque non dà l’avviso prescritto dall’articolo 720 capoverso 2, 720a e 7
 
 <sup>5</sup> Se un’altra legge federale commina la multa per un crimine o un delitto, è applicabile l’articolo 34. Le norme di commisurazione deroganti all’articolo 34 non sono applicabili. È fatto salvo l’articolo 8 della legge federale del 22 marzo 1974 sul diritto penale amministrativo. Se è inferiore a 1 080 000 franchi, l’importo massimo della multa comminata decade. Se è comminata una multa di almeno 1 080 000 franchi, tale importo minimo è mantenuto. In questo caso, il numero massimo delle aliquote giornaliere risulta dall’importo massimo della multa diviso per 3000.
 
-<sup>6</sup> Nelle altre leggi federali, fintanto che non siano formalmente adeguate al nuovo diritto, vale quanto segue: a. i termini di prescrizione dell’azione penale per i crimini e i delitti sono aumentati della metà e quelli per le contravvenzioni aumentati del doppio;
+<sup>6</sup> Nelle altre leggi federali, fintanto che non siano formalmente adeguate al nuovo diritto, vale quanto segue:
 
+- a. i termini di prescrizione dell’azione penale per i crimini e i delitti sono aumentati della metà e quelli per le contravvenzioni aumentati del doppio;
 - b. i termini di prescrizione dell’azione penale per le contravvenzioni, se superiori a un anno, sono raddoppiati;
 - c. le norme sull’interruzione e la sospensione della prescrizione dell’azione penale sono abrogate. È fatto salvo l’articolo 11 capoverso 3 della legge federale del 22 marzo 1974 sul diritto penale amministrativo;
 - d. l’azione penale non si prescrive più se prima della scadenza del termine di prescrizione è pronunciata una sentenza in prima istanza;
@@ -5032,15 +5052,155 @@ Se in una disposizione di diritto penale è fatto riferimento a norme modificate
 
 [^titolo_quarto_dell_assistenza_in_materia-1]: Nuovo testo giusta il n. II 8 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
 
-### 1. …
-
-#### Art. 349[^art_349-1]
+### Art. 349[^art_349-1]
 
 [^art_349-1]: Abrogato dal n. 5 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631). 
 
+### 1. Protezione dei dati personali
+
+#### a. Basi legali
+
+##### Art. 349a[^art_349a-1]
+
+Le autorità federali competenti hanno il diritto di comunicare dati personali soltanto se esiste una base legale ai sensi dell’articolo 7 della legge del 28 settembre 2018[^art_349a-2] sulla protezione dei dati in ambito Schengen (LPDS) oppure se:
+
+- a. la comunicazione dei dati personali è necessaria per proteggere la vita o l’integrità fisica dell’interessato o di un terzo;
+- b. l’interessato ha reso i suoi dati personali accessibili a chiunque e non si è opposto espressamente alla comunicazione.
+
+[^art_349a-1]: Introdotto dal n. II 2 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).  
+[^art_349a-2]: RS 235.3
+
+#### b. Parità di trattamento
+
+##### Art. 349b[^art_349b-1]
+
+<sup>1</sup> La comunicazione di dati personali alle autorità competenti di Stati vincolati da un accordo di associazione alla normativa di Schengen (Stati Schengen) non può essere soggetta a regole di protezione dei dati personali più severe di quelle applicabili alla comunicazione alle autorità penali svizzere.
+
+<sup>2</sup> Le leggi speciali che prevedono regole di protezione dei dati personali più severe per la comunicazione di dati personali alle autorità estere competenti non si applicano alla comunicazione alle autorità competenti degli Stati Schengen.
+
+[^art_349b-1]: Introdotto dal n. II 2 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).  
+
+#### c. Comunicazione di dati personali a uno Stato terzo o a un organo internazionale
+
+##### Art. 349c[^art_349c-1]
+
+<sup>1</sup> Non possono essere comunicati dati personali all’autorità competente di uno Stato che non è vincolato da un accordo di associazione alla normativa di Schengen (Stato terzo) o a un organo internazionale qualora la personalità dell’interessato possa subirne grave pregiudizio, dovuto in particolare all’assenza di una protezione adeguata.
+
+<sup>2</sup> Una protezione adeguata è garantita:
+
+- a. dalla legislazione dello Stato terzo nel caso in cui l’Unione europea l’abbia constatato tramite decisione;
+- b. da un trattato internazionale;
+- c. da garanzie specifiche.
+
+<sup>3</sup> Se è un’autorità federale, l’autorità che comunica i dati informa l’Incaricato federale della protezione dei dati e della trasparenza (Incaricato) sulle categorie delle comunicazioni di dati personali effettuate sulla base di garanzie specifiche secondo il capoverso 2 lettera c. Ogni comunicazione è documentata.
+
+<sup>4</sup> In deroga al capoverso 1, possono essere comunicati dati personali all’autorità competente di uno Stato terzo o a un organo internazionale se ciò è necessario nel caso specifico per:
+
+- a. proteggere la vita o l’integrità fisica dell’interessato o di un terzo;
+- b. prevenire una minaccia imminente e grave per la sicurezza pubblica di uno Stato Schengen o di uno Stato terzo;
+- c. prevenire, accertare o perseguire un reato, a condizione che nessun interesse degno di protezione e preponderante dell’interessato si opponga alla comunicazione;
+- d. esercitare o far valere un diritto davanti a un’autorità competente per prevenire, accertare o perseguire un reato, a condizione che nessun interesse degno di protezione e preponderante dell’interessato si opponga alla comunicazione.
+
+<sup>5</sup> Se è un’autorità federale, l’autorità che comunica i dati informa l’Incaricato sulla comunicazione di dati personali effettuata in virtù del capoverso 4.
+
+[^art_349c-1]: Introdotto dal n. II 2 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).  
+
+#### d. Comunicazione a uno Stato terzo o a un organo internazionale di dati personali provenienti da uno Stato Schengen
+
+##### Art. 349d[^art_349d-1]
+
+<sup>1</sup> I dati personali trasmessi o messi a disposizione da uno Stato Schengen possono essere comunicati all’autorità competente di uno Stato terzo o a un organo internazionale soltanto se:
+
+- a. la comunicazione è necessaria per prevenire, accertare o perseguire un reato;
+- b. lo Stato Schengen che ha trasmesso o messo a disposizione i dati personali ha fornito il suo consenso preliminare; e
+- c. le condizioni di cui all’articolo 349c sono adempiute.
+
+<sup>2</sup> In deroga al capoverso 1 lettera b, i dati personali possono essere comunicati se nel caso specifico:
+
+- a. il consenso preliminare dello Stato Schengen non può essere ottenuto in tempo utile; e
+- b. la comunicazione è indispensabile per prevenire una minaccia imminente e grave alla sicurezza pubblica di uno Stato Schengen o di uno Stato terzo o per salvaguardare gli interessi essenziali di uno Stato Schengen.
+
+<sup>3</sup> Lo Stato Schengen è informato senza indugio delle comunicazioni effettuate in virtù del capoverso 2.
+
+[^art_349d-1]: Introdotto dal n. II 2 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).  
+
+#### e. Comunicazione di dati personali a un destinatario domiciliato in uno Stato terzo
+
+##### Art. 349e[^art_349e-1]
+
+<sup>1</sup> Se i dati personali non possono essere comunicati all’autorità competente di uno Stato terzo tramite i canali consueti della cooperazione di polizia, segnatamente in una situazione d’urgenza, l’autorità competente può eccezionalmente comunicarli a un destinatario domiciliato in questo Stato se:
+
+- a. la comunicazione è indispensabile per l’adempimento di un compito legale dell’autorità che comunica i dati; e
+- b. nessun interesse degno di protezione e preponderante dell’interessato vi si oppone.
+
+<sup>2</sup> Al momento della comunicazione dei dati, l’autorità competente comunica al destinatario che può utilizzarli unicamente per gli scopi da essa fissati.
+
+<sup>3</sup> L’autorità competente informa senza indugio l’autorità competente dello Stato terzo in merito a qualsiasi comunicazione di dati personali, sempre che lo consideri appropriato.
+
+<sup>4</sup> Se è un’autorità federale, l’autorità competente informa l’Incaricato senza indugio sulle comunicazioni di dati personali effettuate in virtù del capoverso 1.
+
+<sup>5</sup> L’autorità competente documenta le comunicazioni di dati personali. Il Consiglio federale disciplina le modalità.
+
+[^art_349e-1]: Introdotto dal n. II 2 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).  
+
+#### f. Esattezza dei dati personali
+
+##### Art. 349f[^art_349f-1]
+
+<sup>1</sup> L’autorità competente rettifica senza indugio i dati personali inesatti.
+
+<sup>2</sup> Informa senza indugio dell’avvenuta rettifica l’autorità che le ha trasmesso o messo a disposizione tali dati o alla quale li ha comunicati.
+
+<sup>3</sup> Indica al destinatario l’attualità e l’affidabilità dei dati personali che comunica.
+
+<sup>4</sup> Comunica inoltre al destinatario qualsiasi informazione che permette di distinguere nella misura del possibile:
+
+- a. le diverse categorie di interessati;
+- b. i dati personali fondati su fatti da quelli fondati su valutazioni personali.
+
+<sup>5</sup> L’obbligo di informare il destinatario non sussiste qualora le informazioni previste ai capoversi 3 o 4 risultino dai dati personali stessi o dalle circostanze.
+
+[^art_349f-1]: Introdotto dal n. II 2 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).  
+
+#### g. Verifica della liceità del trattamento
+
+##### Art. 349g[^art_349g-1]
+
+<sup>1</sup> L’interessato può chiedere all’Incaricato di verificare se gli eventuali dati che lo concernono sono trattati in modo lecito qualora:
+
+- a. il suo diritto di essere informato su uno scambio di dati che lo concernono sia limitato o differito (art. 18a e 18b della legge federale del 19 giugno 1992[^art_349g-2] sulla protezione dei dati);
+- b. il suo diritto d’accesso sia negato, limitato o differito (art. 17 e 18 LPDS[^art_349g-3]); o c. il suo diritto di esigere la rettifica, la distruzione o la cancellazione dei dati che lo concernono sia parzialmente o totalmente negato (art. 19 cpv. 2 lett. a LPDS).
+
+<sup>2</sup> Una verifica può essere effettuata unicamente nei confronti di un’autorità federale soggetta alla sorveglianza dell’Incaricato.
+
+<sup>3</sup> L’Incaricato effettua la verifica; comunica all’interessato che nessun dato che lo concerne è trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati personali, che ha aperto un’inchiesta conformemente all’articolo 22 LPDS.
+
+<sup>4</sup> Se riscontra errori nel trattamento dei dati, l’Incaricato ordina all’autorità federale competente di porvi rimedio.
+
+<sup>5</sup> Le comunicazioni di cui al capoverso 3 hanno sempre lo stesso tenore e non vengono motivate. Non sono impugnabili.
+
+[^art_349g-1]: Introdotto dal n. II 2 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).  
+[^art_349g-2]: RS 235.1
+[^art_349g-3]: RS 235.3
+
+#### h. Inchiesta
+
+##### Art. 349h[^art_349h-1]
+
+<sup>1</sup> Chi rende verosimile che uno scambio di dati personali che lo concernono potrebbe violare le disposizioni sulla protezione dei dati personali può chiedere all’Incaricato di aprire un’inchiesta ai sensi dell’articolo 22 LPDS[^art_349h-2].
+
+<sup>2</sup> Un’inchiesta può essere aperta unicamente nei confronti di un’autorità federale soggetta alla sorveglianza dell’Incaricato.
+
+<sup>3</sup> L’interessato e l’autorità federale nei confronti della quale è stata aperta un’inchiesta hanno qualità di parte.
+
+<sup>4</sup> Per il rimanente sono applicabili gli articoli 23 e 24 LPDS.
+
+[^art_349h-1]: Introdotto dal n. II 2 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).  
+[^art_349h-2]: RS 235.3
+
 ### 2. Collaborazione con INTERPOL
 
-#### a. Competenza419
+#### a. Competenza431
 
 ##### Art. 350
 
@@ -5114,8 +5274,6 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 [^art_354-4]: RS 363
 [^art_354-5]: Nuovo testo giusta il n. 5 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631). 
 
-### 4. …
-
 #### Art. 355[^art_355-1]
 
 [^art_355-1]: Abrogato dal n. 5 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631). 
@@ -5139,9 +5297,12 @@ all’Ufficio europeo di polizia (Europol) dati personali, inclusi quelli degni 
 
 <sup>3</sup> Contemporaneamente alla trasmissione dei dati, l’Ufficio federale di polizia informa Europol sullo scopo a cui i dati sono destinati, come pure su tutte le altre restrizioni concernenti il loro trattamento cui esso stesso sottostà in conformità della legislazione federale o cantonale.
 
+<sup>4</sup> Gli scambi di dati personali con Europol sono equiparati a uno scambio con un’autorità competente di uno Stato Schengen (art. 349b).[^art_355a-4]
+
 [^art_355a-1]: Introdotto dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero l’Acc. tra la Confederazione Svizzera e l’Ufficio europeo di polizia, in vigore dal 1° apr. 2006 (RU 2006 1017; FF 2005 859). 
 [^art_355a-2]: Nuovo testo giusta il n. I 3 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921). 
 [^art_355a-3]: RS 0.362.2
+[^art_355a-4]: Introdotto dal n. II 2 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).  
 
 #### b. Estensione del mandato[^b_estensione_del_mandato-1]
 
@@ -5163,6 +5324,8 @@ Gli organi di polizia federali e cantonali eseguono le disposizioni contenute ne
 [^art_355c-1]: Introdotto dall’art. 3 n. 4 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, in vigore dal 1° giu. 2008 (RU 2008 447 2179 2227; FF 2004 5273). 
 [^art_355c-2]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.31); Acc. del 20 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca riguardante la costituzione di diritti e di doveri tra i due Stati in vista della cooperazione Schengen (RS 0.362.33); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.362.32); Prot. del 28 feb. 2008 tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.311). 
 
+### 5ter. …
+
 #### Art. 355d[^art_355d-1]
 
 [^art_355d-1]: Introdotto dall’art. 3 n. 4 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino (RU 2008 447 2179 2227; FF 2004 5273). Abrogato dal n. II dell’all. 2 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631). 
@@ -5178,53 +5341,11 @@ Gli organi di polizia federali e cantonali eseguono le disposizioni contenute ne
 [^art_355e-1]: Introdotto dall’art. 3 n. 4 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, in vigore dal 1° giu. 2008 (RU 2008 447 2179 2227; FF 2004 5273). 
 [^art_355e-2]: Supplementary Information REquest at the National Entry (richieste di informazioni supplementari presso il servizio nazionale). 
 
-#### 5quinquies Cooperazione giudiziaria nell’ambito degli accordi di associazione a Schengen: comunicazione di dati personali
+#### Art. 355f e 355g[^art_355f-1]
 
-#### a. A uno Stato terzo o a un organo internazionale
+[^art_355f-1]: Introdotti dal n. 4 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale (RU 2010 3387 3417; FF 2009 5873). Abrogati dal n. II 2 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, con effetto dal 1° mar. 2019 (RU 2019 625; FF 2017 5939). 
 
-##### Art. 355f[^art_355f-1]
-
-<sup>1</sup> I dati personali trasmessi o messi a disposizione da uno Stato vincolato da un accordo di associazione alla normativa di Schengen[^art_355f-2] (Stato Schengen) possono essere comunicati all’autorità competente di uno Stato terzo o a un organo internazionale se:
-
-- a. la comunicazione è necessaria per prevenire, accertare o perseguire un reato o per eseguire una decisione in materia penale;
-- b. il destinatario è competente per prevenire, accertare o perseguire un reato o per eseguire una decisione in materia penale;
-- c. lo Stato Schengen che ha trasmesso o reso disponibili i dati personali ha fornito il suo consenso preliminare; e d. lo Stato terzo o l’organo internazionale assicura un’adeguata protezione dei dati.
-
-<sup>2</sup> In deroga al capoverso 1 lettera c, in singoli casi i dati personali possono essere comunicati se:
-
-- a. il consenso preliminare dello Stato Schengen non può essere ottenuto in tempo utile; e
-- b. la comunicazione è indispensabile per prevenire una minaccia imminente e grave alla sicurezza pubblica di uno Stato Schengen o di uno Stato terzo o per salvaguardare gli interessi essenziali di uno Stato Schengen.
-
-<sup>3</sup> L’autorità competente informa senza indugio lo Stato Schengen che ha trasmesso o reso disponibili i dati personali delle comunicazioni effettuate in virtù del capoverso 2.
-
-<sup>4</sup> In deroga al capoverso 1 lettera d, in singoli casi i dati personali possono essere comunicati se:
-
-- a. la comunicazione è necessaria per tutelare interessi preponderanti degni di protezione della persona interessata o di terzi;
-- b. la comunicazione è necessaria per tutelare un interesse pubblico preponderante; o
-- c. garanzie sufficienti assicurano un’adeguata protezione dei dati.
-
-[^art_355f-1]: Introdotto dal n. 4 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010 (RU 2010 3387 3417; FF 2009 5873). 
-[^art_355f-2]: Gli accordi di associazione alla normativa di Schengen comprendono: a. l’Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.31); b. l’Acc. del 26 ott. 2004 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi (RS 0.362.1); c. l’Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.362.32); d. l’Acc. del 28 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea (RS 0.362.33); e. il Prot. del 28 feb. 2008 tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’Accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.311). 
-
-#### b. A una persona fisica o giuridica
-
-##### Art. 355g[^art_355g-1]
-
-<sup>1</sup> I dati personali trasmessi o messi a disposizione da uno Stato Schengen possono essere comunicati in singoli casi a una persona fisica o giuridica in uno Stato Schengen se:
-
-- a. la legislazione speciale o un trattato internazionale lo prevede;
-- b. lo Stato Schengen che ha trasmesso o reso disponibili i dati personali ha fornito il suo consenso preliminare;
-- c. nessun interesse preponderante degno di protezione della persona interessata si oppone alla comunicazione; e
-- d. la comunicazione è indispensabile: 1. all’adempimento di un compito legale da parte della persona fisica o giuridica,
-- 2. per prevenire, accertare o perseguire un reato oppure per eseguire una decisione in materia penale,
-- 3. per prevenire una minaccia imminente e grave alla sicurezza pubblica, o
-- 4. per prevenire una grave violazione dei diritti di terzi.
-
-<sup>2</sup> L’autorità competente comunica i dati alla persona fisica o giuridica con il divieto esplicito di utilizzarli per scopi diversi da quelli stabiliti dall’autorità.
-
-[^art_355g-1]: Introdotto dal n. 4 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010 (RU 2010 3387 3417; FF 2009 5873). 
-
-##### Art. 356 a 361[^art_356-1]
+#### Art. 356 a 361[^art_356-1]
 
 [^art_356-1]: Abrogati dal n. II 8 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989). 
 
@@ -5680,9 +5801,9 @@ Le decisioni passate in giudicato e pronunciate in applicazione del diritto pena
 
 [^art_380-1]: Nuovo testo giusta il n. I 1 della LF del LF del 17 mar. 2017 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181). 
 
-## Titolo settimo a:[^titolo_settimo_a_541-1]
+## Titolo settimo a:[^titolo_settimo_a_552-1]
 
-[^titolo_settimo_a_541-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961; FF 2006 807). 
+[^titolo_settimo_a_552-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 (RU 2008 2961; FF 2006 807). 
 
 ## Responsabilità in caso di soppressione dell’internamento a vita 
 
@@ -6843,15 +6964,24 @@ Abrogati Art. 339 a 348
 
 ## Titolo quarto: Dell’assistenza in materia di polizia
 
-- 1. Abrogato Art. 349
+Abrogato Art. 349
+
+- 1. Protezione dei dati personali
+- a. Basi legali Art. 349a
+- b. Parità di trattamento Art. 349b
+- c. Comunicazione di dati personali a uno Stato terzo o a un organo internazionale Art. 349c
+- d. Comunicazione a uno Stato terzo o a un organo internazionale di dati personali provenienti da uno Stato Schengen Art. 349d
+- e. Comunicazione di dati personali a un destinatario domiciliato in uno Stato terzo Art. 349e
+- f. Esattezza dei dati personali Art. 349f
+- g. Verifica della liceità del trattamento Art. 349g
+- h. Inchiesta Art. 349h
 - 2. Collaborazione con INTERPOL
 - a. Competenza Art. 350
 - b. Compiti Art. 351
 - c. Protezione dei dati Art. 352
 - d. Aiuti finanziari e indennità Art. 353
 - 3. Collaborazione a scopo d’identificazione di persone Art. 354
-- 4. Abrogato Art. 355
-- 5. Cooperazione con Europol
+- 4. Abrogato Art. 355 5. Cooperazione con Europol
 - a. Scambio di dati Art. 355a
 - b. Estensione del mandato Art. 355b
 
@@ -6863,10 +6993,11 @@ Competenza Art. 355c
 
 5<sup>quater</sup>. Ufficio SIRENE Art. 355e 5<sup>quinquies</sup> Cooperazione giudiziaria nell’ambito degli accordi di associazione a Schengen: comunicazione di dati personali
 
-- a. A uno Stato terzo o a un organo internazionale Art. 355f
-- b. A una persona fisica o giuridica Art. 355g
+Abrogati Art. 355f e 355g
 
-Abrogati Art. 356 a 361 6. Avviso in caso di pornografia Art. 362
+Abrogati Art. 356 a 361
+
+- 6. Avviso in caso di pornografia Art. 362
 
 ## Titolo quinto: …
 
@@ -6905,9 +7036,7 @@ Diritto di disposizione Art. 374
 - 4. Assistenza riabilitativa Art. 376
 - 5. Penitenziari e istituzioni
 
-Obbligo dei Cantoni di istituirli e gestirli Art. 377
-
-Collaborazione intercantonale Art. 378
+Obbligo dei Cantoni di istituirli e gestirli Art. 377 Collaborazione intercantonale Art. 378
 
 Stabilimenti privati Art. 379
 

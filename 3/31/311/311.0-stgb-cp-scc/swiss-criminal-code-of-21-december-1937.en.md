@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Swiss Criminal Code of 21 December 1937"
 short: "SCC"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20190101/en"
-version_date: "2019-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20190301/en"
+version_date: "2019-03-01"
 type: "Federal act"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 # Swiss Criminal Code
 
-of 21 December 1937 (Status as of 1 January 2019)
+of 21 December 1937 (Status as of 1 March 2019)
 
 The Federal Assembly the Swiss Confederation,
 
@@ -93,7 +93,7 @@ a<sup>bis</sup>.[^art_5-2] sexual acts with dependent persons (Art. 188) and sex
 [^art_5-3]: Amended by Annex No 1 of the Federal Decree of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 (AS 2014 1159; BBl 2012 7571). 
 [^art_5-4]: SR 0.101 
 
-#### Offences committed abroad prosecuted in terms of an international obligation
+#### Offences committed abroad prosecut- ed in terms of an international obligation
 
 ##### Art. 6
 
@@ -1492,7 +1492,7 @@ Where he shows the required aptitude and the possibility exists, the prison inma
 
 <sup>1</sup> The prison inmate has the right to receive visitors and to cultivate contacts with persons outside the institution. Contact with close relatives and friends shall be facilitated.
 
-<sup>2</sup> Contact may be monitored and for the preservation of order and security in the penal institution it may be restricted or prohibited. The supervision of visits is not permitted without the knowledge of those concerned. The foregoing does not apply to procedural measures in order to secure evidence for the purposes of a prosecution.
+<sup>2</sup> Contact may be monitored and for the preservation of order and security in the penal institution it may be restricted or prohibited. The monitoring of visits is not permitted without the knowledge of those concerned. The foregoing does not apply to procedural measures in order to secure evidence for the purposes of a prosecution.
 
 <sup>3</sup> Clerics, doctors, attorneys, notaries and guardians as well as persons with comparable duties may be permitted to communicate freely with the prison inmates subject to the general institution rules.
 
@@ -2622,9 +2622,9 @@ Any person who uses a telecommunications installation maliciously or mischievous
 
 ##### Art. 179<sup>octies 202</sup>
 
-<sup>1</sup> Any person who, in the exercise of express statutory powers, orders or carries out the surveillance of postal or telecommunications traffic of another or makes use of technical surveillance devices (Art. 179<sup>bis</sup> ff.) does not commit an offence provided that the consent of the appropriate court is obtained without delay.
+<sup>1</sup> Any person who, in the exercise of express statutory powers, orders or carries out the surveillance of the post or telecommunications of another or makes use of technical surveillance devices (Art. 179<sup>bis</sup> ff.) does not commit an offence provided that the approval of the appropriate court is obtained without delay.
 
-<sup>2</sup> The requirements for the surveillance of postal or telecommunications traffic and the procedure therefor is governed by the Federal Act of 6 October 2000[^art_179-3] on the Surveillance of Postal and Telecommunications Traffic.
+<sup>2</sup> The requirements for the surveillance of post or telecommunications and the procedure therefor is governed by the Federal Act of 6 October 2000[^art_179-3] on the Surveillance of Post and Telecommunications.
 
 [^art_179-3]: SR 780.1
 
@@ -2712,13 +2712,12 @@ The penalty for false imprisonment and abduction is a custodial sentence of not 
 
 <sup>3.</sup> In particularly serious cases, and in particular if the act involves several victims, the offender is liable to a custodial sentence of life.
 
-4.[^art_185-2]  If the offender abandons the coercion and releases the victim, a reduced penalty may be imposed (Art. 48a).
+4.<sup>213</sup>  If the offender abandons the coercion and releases the victim, a reduced penalty may be imposed (Art. 48a).
 
-<sup>5.</sup> Any person who commits the offence abroad is also liable to the foregoing penalties provided he is arrested in Switzerland and not extradited. Article 7 paragraphs 4 and 5 apply.[^art_185-3]
+<sup>5.</sup> Any person who commits the offence abroad is also liable to the foregoing penalties provided he is arrested in Switzerland and not extradited. Article 7 paragraphs 4 and 5 apply.[^art_185-2]
 
 [^art_185-1]: Amended by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 1530 1534; BBl 1980 I 1241). 
-[^art_185-2]: Amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). 
-[^art_185-3]: Second sentence amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). 
+[^art_185-2]: Second sentence amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). 
 
 ### Enforced disappearance
 
@@ -2743,7 +2742,7 @@ Any person who, against the will of the lawful occupants enters a building, an a
 
 ## Offences against Sexual Integrity
 
-### 1. Endangering the development of minors Sexual acts with children
+### 1. Endangering the development of minors
 
 #### Art. 187
 
@@ -2767,7 +2766,9 @@ Any person who, against the will of the lawful occupants enters a building, an a
 
 ##### Art. 188
 
-<sup>1.</sup> Any person who commits a sexual act by exploiting his or her relationship with a minor over the age of 16 who is dependent on him due to a relationship arising from the minor's education, care or employment or another form of dependent relationship, any person who encourages such a minor to commit a sexual act by exploiting such a relationship, is liable to a custodial sentence not exceeding three years or to a monetary penalty. 2.[^art_188-1]  If the minor is the spouse or registered partner of the offender, the responsible authority may dispense with prosecution, referral to the court or the imposition of a penalty.
+<sup>1.</sup> Any person who commits a sexual act by exploiting his or her relationship with a minor over the age of 16 who is dependent on him due to a relationship arising from the minor's education, care or employment or another form of dependent relationship, any person who encourages such a minor to commit a sexual act by exploiting such a relationship, is liable to a custodial sentence not exceeding three years or to a monetary penalty.
+
+2.[^art_188-1]  If the minor is the spouse or registered partner of the offender, the responsible authority may dispense with prosecution, referral to the court or the imposition of a penalty.
 
 [^art_188-1]: Amended by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288). 
 
@@ -3236,7 +3237,7 @@ If only minor loss, damage or injury is caused, a custodial sentence not exceedi
 
 #### Art. 246
 
-Any person who forges or falsifies an official mark which the authorities affix to an object to confirm the result of an inspection or the granting of authorisation such as hallmarks, or marks stamped on goods by meat inspectors or customs officials, with the intention of passing the mark off as genuine, any person who passes off such forged or falsified marks as genuine or non-falsified, is liable to a custodial sentence not exceeding three years or to a monetary penalty.
+Any person who forges or falsifies an official mark which the authorities affix to an object to confirm the result of an inspection or the granting of approval such as hallmarks, or marks stamped on goods by meat inspectors or customs officials, with the intention of passing the mark off as genuine, any person who passes off such forged or falsified marks as genuine or non-falsified, is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 ### Counterfeiting equipment and unlawful use of equipment
 
@@ -4221,7 +4222,7 @@ Any member of an authority or public official who, in the course of a legal tran
 
 #### Art. 317<sup>bis 362</sup>
 
-<sup>1</sup> Any person who, as part of a covert investigation, produces, amends or uses documents with the authority of a court in order to construct or maintain his cover story or produces, amends or uses documents with the authorisation of the Federal Intelligence Service (FIS) under Article 17 of the Intelligence Service Act of 25 September 2015[^art_317-2] (IntelSA) or the authorisation of the Head of the Federal Department of Defence, Civil Protection and Sport (DDPS) in accordance with Article 18 IntelSA in order to create or maintain his cover story or assumed identity does not commit an offence under Articles 251, 252, 255 and 317.[^art_317-3]
+<sup>1</sup> Any person who, as part of a covert investigation, produces, amends or uses documents with the approval of a court in order to construct or maintain his cover story or produces, amends or uses documents with the authorisation of the Federal Intelligence Service (FIS) under Article 17 of the Intelligence Service Act of 25 September 2015[^art_317-2] (IntelSA) or the authorisation of the Head of the Federal Department of Defence, Civil Protection and Sport (DDPS) in accordance with Article 18 IntelSA in order to create or maintain his cover story or assumed identity does not commit an offence under Articles 251, 252, 255 and 317.[^art_317-3]
 
 <sup>2</sup> Any person who, with authorisation for a covert investigation or as instructed by the competent authority under Article 17 or 18 IntelSA, produces or amends official documents for the purposes of cover stories or assumed identities does not commit an offence under Articles 251, 252, 255 and 317.[^art_317-4]
 
@@ -4597,11 +4598,152 @@ If reference is made in federal legislation to provisions being amended or repea
 
 [^title_four_administrative_assistance_on_-1]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085). 
 
-### 1. …
-
-#### Art. 349[^art_349-1]
+### Art. 349[^art_349-1]
 
 [^art_349-1]: Repealed by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061). 
+
+### 1. Protection of personal data.
+
+#### a. Legal basis
+
+##### Art. 349a[^art_349a-1]
+
+The competent federal authorities may only disclose personal data if there is a legal basis for doing so under Article 7 of the Schengen Data Protection Act of 28 September 2018[^art_349a-2] (SADP) or if:
+
+- a. disclosure of personal data is required to protect the life or physical integrity of the person concerned or of a third party;
+- b. the person concerned has made their personal data general accessible and has not expressly prohibited the disclosure of the data.
+
+[^art_349a-1]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941). 
+[^art_349a-2]: SR 235.3
+
+#### b. Equal treatment
+
+##### Art. 349b[^art_349b-1]
+
+<sup>1</sup> For the disclosure of personal data to the competent authorities of states linked to Switzerland by one of the Schengen association agreements (Schengen States), no stricter data protection rules may apply than for the disclosure of personal data to Swiss criminal authorities.
+
+<sup>2</sup> Special laws providing for stricter data protection rules for the disclosure of personal data to the competent foreign authorities do not apply to disclosure to the competent authorities of the Schengen States.
+
+[^art_349b-1]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941). 
+
+#### c. Disclosure of personal data to a third country or an international body
+
+##### Art. 349c[^art_349c-1]
+
+<sup>1</sup> Personal data may not be disclosed to the competent authority of a state which is not linked to Switzerland by one of the Schengen association agreements (third country), or to an international body if this would seriously endanger the privacy of the data subjects, in particular due to a lack of adequate protection.
+
+<sup>2</sup> Adequate protection shall be ensured by:
+
+- a. the legislation of the third country, if the European Union has so provided in a in a resolution;
+- b. an international treaty;
+- c. specific guarantees.
+
+<sup>3</sup> If the disclosing authority is a federal authority, it shall inform the Federal Data Protection and Information Commissioner (Commissioner) of the categories of disclosures of personal data made on the basis of specific guarantees pursuant to paragraph 2 letter c. Every disclosure is documented.
+
+<sup>4</sup> By way of derogation from paragraph 1, personal data may be disclosed to the competent authority of a third country or an international body if disclosure is necessary in a particular case:
+
+- a. to protect the life or the physical integrity of the data subject or of a third party;
+- b. to prevent imminent serious danger threatening the public security of a Schengen or a third country;
+- c. to prevent, detect or prosecute a criminal offence, provided that disclosure does not conflict with the overriding legitimate interests of the data subject;
+- d. to exercise or enforce legal claims against an authority responsible for the prevention, detection or prosecution of a criminal offence, provided that disclosure does not conflict with the overriding legitimate interests of the data subject.
+
+<sup>5</sup> If the disclosing authority is a federal authority, it shall inform the Commissioner of the disclosures pursuant to paragraph 4.
+
+[^art_349c-1]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941). 
+
+#### d. Disclosure of personal data by a Schengen State to a third country or an international body
+
+##### Art. 349d[^art_349d-1]
+
+<sup>1</sup> Personal data transmitted or made available by a Schengen State may be disclosed to the competent authority of a third country or an international body, only if:
+
+- a. the disclosure is necessary to prevent, detect or prosecute a criminal offence;
+- b. the Schengen State which transmitted or made available the personal data has given its prior consent to the disclosure; and
+- c. the requirements under Article 349c are fulfilled.
+
+<sup>2</sup> By way of derogation from paragraph 1 letter b, personal data may be disclosed in a particular case, if:
+
+- a. the prior consent of the Schengen State not cannot be obtained in time; and
+- b. disclosure is essential to prevent an imminent serious threat to the public security of a Schengen State or a third country or for safeguarding the essential interests of a Schengen State.
+
+<sup>3</sup> The Schengen State shall be informed immediately of the disclosure referred to in paragraph 2.
+
+[^art_349d-1]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941). 
+
+#### e. Disclosure of personal data to a recipient established in a third country
+
+##### Art. 349e[^art_349e-1]
+
+<sup>1</sup> Where it is not possible, in particular in cases of emergency, to disclose personal data to the competent authority of a third country through the normal channels of police cooperation, the competent authority may exceptionally disclose them to a recipient established in that country, provided the following requirements are fulfilled:
+
+- a. The disclosure is essential to fulfil a statutory task of the authority disclosing the data.
+- b. No overriding interests of the data subject worthy of protection stand in the way of disclosure.
+
+<sup>2</sup> The competent authority shall inform the recipient of the personal data at the time of disclosure that he may use the data only for the purposes specified by the authority.
+
+<sup>3</sup> It shall inform the competent authority of the third country without delay of any disclosure of personal data, provided it considers this appropriate.
+
+<sup>4</sup> If the responsible authority is a federal authority, it shall inform the Commissioner without delay of any disclosure pursuant to paragraph 1.
+
+<sup>5</sup> It shall document each disclosure of personal data. The Federal Council shall regulate the details.
+
+[^art_349e-1]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941). 
+
+#### f. Accuracy of personal data
+
+##### Art. 349f[^art_349f-1]
+
+<sup>1</sup> The competent authority shall correct incorrect personal data without delay.
+
+<sup>2</sup> It shall notify the authority which transmitted the data, made them available or disclosed them of the correction without delay.
+
+<sup>3</sup> It shall inform the recipient whether the data it has disclosed are upto-date and reliable.
+
+<sup>4</sup> It shall also provide the recipient with any further information that can be used to distinguish:
+
+- a. the different categories of data subjects;
+- b. personal data based on facts and on personal assessments.
+
+<sup>5</sup> The obligation to inform the recipient ceases to apply if the information referred to in paragraphs 3 and 4 is clear from the personal data itself or from the circumstances.
+
+[^art_349f-1]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941). 
+
+#### g. Verification of the legality of the data processing
+
+##### Art. 349g[^art_349g-1]
+
+<sup>1</sup> The data subject may request the Commissioner to check whether any data relating to the data subject is being processed lawfully if:
+
+- a. the data subject’s right to information about the exchange of data about them is restricted or deferred (Art. 18a and 18b of the Federal Act of 19 June 1992[^art_349g-2] on Data Protection);
+- b. his or her right to information is denied, restricted or deferred (Art. 17 and 18 SADP[^art_349g-3]); or
+- c. his or her right to request the rectification, destruction or deletion of data relating to him or her is partially or completely denied (Art. 19 para. 2 let. a SADP).
+
+<sup>2</sup> Only a federal authority under the supervision of the Commissioner may be examined.
+
+<sup>3</sup> The Commissioner shall complete the verification; he shall notify the data subject that either no data relating to him or her has been unlawfully processed, or that he has opened an investigation pursuant to Article 22 SADP in the case of errors in the processing of personal data.
+
+<sup>4</sup> If the Commissioner finds errors in the processing of the data, he shall order the competent federal authority to correct them.
+
+<sup>5</sup> The notification referred to in paragraph 3 shall always be worded in the same way and is not substantiated. It may not be contested.
+
+[^art_349g-1]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941). 
+[^art_349g-2]: SR 235.1
+[^art_349g-3]: SR 235.3
+
+#### h. Investigation
+
+##### Art. 349h[^art_349h-1]
+
+<sup>1</sup> If a data subject credibly demonstrates that an exchange of personal data concerning him or her could violate the provisions on the protection of personal data, he or she may request the Commissioner to open an investigation pursuant to Article 22 SADP[^art_349h-2].
+
+<sup>2</sup> An investigation may only be opened against a federal authority that is under the supervision of the Commissioner.
+
+<sup>3</sup> The parties are the data subject and the federal authority against which the investigation has been opened.
+
+<sup>4</sup> Articles 23 and 24 SADP also apply.
+
+[^art_349h-1]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941). 
+[^art_349h-2]: SR 235.3
 
 ### 2. Cooperation with INTERPOL
 
@@ -4644,7 +4786,9 @@ If reference is made in federal legislation to provisions being amended or repea
 [^art_352-1]: SR 351.1
 [^art_352-2]: SR 235.1
 
-#### d. Financial aid and other
+#### d. Financial aid and other payments[^d_financial_aid_and_other_payments-1]
+
+[^d_financial_aid_and_other_payments-1]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085). 
 
 ##### Art. 353
 
@@ -4679,6 +4823,8 @@ The Confederation may provide financial aid and make payments to INTERPOL.
 [^art_354-4]: SR 363
 [^art_354-5]: Amended by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information System, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061). 
 
+### 4.  …
+
 #### Art. 355[^art_355-1]
 
 [^art_355-1]: Repealed by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061). 
@@ -4697,9 +4843,12 @@ The Confederation may provide financial aid and make payments to INTERPOL.
 
 <sup>3</sup> At the same time as passing on data, the Federal Office of Police shall notify Europol of the purpose for which the data is provided as well as of any restrictions with regard to its processing to which it is itself subject in accordance with federal or cantonal legislation.
 
+<sup>4</sup> The exchange of personal data with Europol is regarded as equivalent to an exchange with a competent authority of a Schengen State (Art. 349b).[^art_355a-4]
+
 [^art_355a-1]: Inserted by Art. 2 of the Federal Decree of 7 Oct. 2005 on the Approval and Implementation of the Agreement between Switzerland and Europol, in force since 1 April 2006 (AS 2006 1017 1018; BBl 2005 983). 
 [^art_355a-2]: Amended by No I 3 of the Ordinance of 4 Dec. 2009 on the Amendment of Legislation due to the Creation of the Federal Intelligence Service, in force since 1 Jan. 2010 (AS 2009 6921). 
 [^art_355a-3]: SR 0.360.268.2
+[^art_355a-4]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941). 
 
 #### b. Extension of mandate[^b_extension_of_mandate-1]
 
@@ -4721,8 +4870,6 @@ The federal and cantonal police authorities shall implement the provisions of th
 [^art_355c-1]: Inserted by Art. 3 No 4 of the Federal Decree of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 1 June 2008 (AS 2008 447 2179; BBl 2004 5965). 
 [^art_355c-2]: Agreement of 26 Oct. 2004 between the Swiss Confederation, the European Union and the European Community on the Association of that State with the Implementation, Application and Development of the Schengen Acquis (SR 0.362.31); Agreement of 28 April 2005 between the Swiss Confederation and the Kingdom of Denmark on the Establishment of Rights and Obligations between these two States with a view to Cooperation on Schengen (SR 0.362.33); Agreement of 17 Dec. 2004 between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the implementation, application and development of the Schengen Acquis and on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway (SR 0.362.32). 
 
-### 5ter. …
-
 #### Art. 355d[^art_355d-1]
 
 [^art_355d-1]: Inserted by Art. 3 No 4 of the Federal Decree of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin (AS 2008 447 2179; BBl 2004 5965). Repealed by Annex 2 No II of the FA of 13 June 2008 on the Federal Police Information System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061). 
@@ -4736,56 +4883,13 @@ The federal and cantonal police authorities shall implement the provisions of th
 <sup>2</sup> Das SIRENE Office is the contact, coordination and consultation point for the exchange of information in connection with the alerts in the SIS. It reviews the formal admissibility of Swiss and foreign alerts in the SIS.
 
 [^art_355e-1]: Inserted by Art. 3 No 4 of the Federal Decree of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 1 June 2008 (AS 2008 447 2179; BBl 2004 5965). 
-[^art_355e-2]: Supplementary Information REquest at the National Entry.
+[^art_355e-2]: Supplementary Information Request at the National Entry.
 
-### 5quinquies. Judicial cooperation under the Schengen- Association Agreements: Disclosure of personal data
+#### Art. 355f–355g[^art_355f-1]
 
-#### a. To a third country or international body
+[^art_355f-1]: Inserted by No 4 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters (AS 2010 3387; BBl 2009 6749). Repealed by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, with effect from 1 March 2019 (AS 2019 625; BBl 2017 6941). 
 
-##### Art. 355f[^art_355f-1]
-
-<sup>1</sup> Personal data that has been transmitted or made available by a state, bound by any of Schengen Association Agreements[^art_355f-2] (a Schengen state) may be disclosed to the competent authority of a third state or to an international body if:
-
-- a. disclosure is required in order to prevent, detect or prosecute a criminal offence or to execute a criminal judgment;
-- b. the receiving authority is responsible for the prevention, detection or prosecution of criminal offences or the execution of a criminal judgment;
-- c. the Schengen state that has transmitted the personal data or made it available has given its prior consent to disclosure; and
-- d. the third state or the international body provides adequate safeguards for the data.
-
-<sup>2</sup> By way of derogation from paragraph 1 letter c, personal data may be disclosed in an individual case if:
-
-- a. the prior consent of the Schengen states cannot be obtained in good time; and
-- b. disclosure is essential for the prevention of an immediate and serious threat to the public security of a Schengen states or of a third state or to safeguard the essential interests of a Schengen state.
-
-<sup>3</sup> The competent authority shall give immediate notice of the disclosure of personal data under paragraph 2 to the Schengen state that has transmitted the personal data or made it available.
-
-<sup>4</sup> By way of derogation from paragraph 1 letter d, personal data may be disclosed in an individual case if:
-
-- a. this is required to protect prevailing legitimate interests of the person concerned or a third person;
-- b. this is required to protect a prevailing public interest; or
-- c. adequate guarantees suitable protection are provided.
-
-[^art_355f-1]: Inserted by No 4 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749). 
-[^art_355f-2]: The Schengen Association Agreements comprise: a. the Agreement of 26 October 2004 between the Swiss Confederation, the European Union and the European Community on the association of that State with the implementation, application and development of the Schengen Acquis (SR 0.362.31); b. the Agreement of 26 October 2004 in the form of an exchange of letters between the Council of the European Union and the Swiss Confederation on the Committees that assist the European Commission in the exercise of its executive powers (SR 0.362.1); c. the Agreement of 17 December 2004 between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the Implementation, Application and Development of the Schengen Acquis and on the Criteria and Procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway (SR 0.362.32); d. the Agreement of 28 April 2005 between the Swiss Confederation and the Kingdom of Denmark on the implementation, application and development of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community (SR 0.362.33); e. the Protocol of 28 February 2008 between the Swiss Confederation, the European Union, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation, the European Union and the European Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis (SR 0.362.311). 
-
-#### b. To a natural or legal person
-
-##### Art. 355g[^art_355g-1]
-
-<sup>1</sup> Personal data that has been transmitted or made available by a Schengen state may be disclosed to a natural or legal person in an individual case if:
-
-- a. the specific legislation or an international agreement so provides;
-- b. the Schengen state that has transmitted the personal data or made it available has given its prior consent to disclosure; and;
-- c. no prevailing legitimate interests of the person concerned prevent disclosure; and
-- d. disclosure is essential for: 1. compliance with a statutory duty by the natural or legal person,
-- 2. the prevention, detection or prosecution of a criminal offence or the execution of a criminal judgment,
-- 3. the prevention of an immediate and serious threat to public security, or
-- 4. the prevention of a serious breach of third party rights.
-
-<sup>2</sup> The competent authority shall disclose the data to the natural or legal person subject to the express condition that it is used exclusively for the purpose specified by the authority.
-
-[^art_355g-1]: Inserted by No 4 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749). 
-
-##### Art. 356-361[^art_356-1]
+#### Art. 356–361[^art_356-1]
 
 [^art_356-1]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085). 
 
@@ -4821,53 +4925,52 @@ If an investigating authority establishes that pornographic articles (Art. 197 p
 - b. international mutual assistance and extradition proceedings;
 - c. the execution of sentences and measures;
 - d. civilian and military security checks;
-- e. the imposition and revocation of measures banning entry on foreign nationals under the Federal Act of 26 March 1931<sup>447</sup> on the Residence and Permanent Settlement of Foreign Nationals as well as the other forms of expulsion;
-
-f. the assessment of eligibility for asylum under the Asylum Act of 26 June 1998[^art_365-1];
-
-g. naturalisation procedures;
-
-h. the grant and revocation of full and provisional driving licences under the Road Traffic Act from 19 December 1958[^art_365-2];
+- e. the imposition and revocation of measures banning entry on foreign nationals under the Federal Act of 26 March 1931[^art_365-1] on the Residence and Permanent Settlement of Foreign Nationals as well as the other forms of expulsion;
+- f. the assessment of eligibility for asylum under the Asylum Act of 26 June 1998[^art_365-2];
+- g. naturalisation procedures; h. the grant and revocation of full and provisional driving licences under the Road Traffic Act from 19 December 1958[^art_365-3];
 
 i. conduct of consular protection measures;
 
-j. statistical processing under the Federal Statistics Act of 9 October 1992[^art_365-3];
+j. statistical processing under the Federal Statistics Act of 9 October 1992[^art_365-4];
 
-k.[^art_365-4] the imposition or revocation of child or adult protection measures;
+k.[^art_365-5] the imposition or revocation of child or adult protection measures;
 
-l.[^art_365-5] exclusion from the performance of alternative civilian service or prohibition from performing periods of service under the Civilian Service Act of 6 October 1995[^art_365-6];
+l.[^art_365-6] exclusion from the performance of alternative civilian service or prohibition from performing periods of service under the Civilian Service Act of 6 October 1995[^art_365-7];
 
-m.[^art_365-7] the assessment of good character for certain forms of work under the Civilian Service Act of 6 October 1995;
+m.[^art_365-8] the assessment of good character for certain forms of work under the Civilian Service Act of 6 October 1995;
 
-n.[^art_365-8]  the assessment of eligibility for recruitment, exclusion from the armed forces, or readmission to the armed forces or demotion under the Armed Forces Act of 3 February 1995[^art_365-9] (ArmA);
+n.[^art_365-9]  the assessment of eligibility for recruitment, exclusion from the armed forces, or readmission to the armed forces or demotion under the Armed Forces Act of 3 February 1995[^art_365-10] (ArmA);
 
-o.[^art_365-10]  the assessment of suitability for promotion or appointment under the ArmA; p.[^art_365-11]  the assessment of grounds for refusing to issue a personal weapon under the ArmA;
+o.[^art_365-11]  the assessment of suitability for promotion or appointment under the ArmA;
 
-- q.[^art_365-12]  the assessment of exclusion from service under the Civil Protection and Civil Defence Act of 4 October 2002[^art_365-13];
-- r.[^art_365-14] the early recognition and prevention of the threats to internal or external security in accordance with Article 6 paragraph 1 IntelSA[^art_365-15];
-- s.[^art_365-16] coordinating the exchange of information with Europol in accordance with Article 355a, provided the data from Europol is required for purposes in accordance with letter r;
-- t.[^art_365-17] reviewing measures banning the entry of foreign nationals under the Foreign Nationals Act of 16 December 2005[^art_365-18] and the preparation of decisions on expulsion under Article 121 paragraph 2 of the Federal Constitution;
-- u.[^art_365-19] procuring and passing on information to foreign security authorities in connection with the requests made under Article 12 paragraph 1 letter d IntelSA; where the passing on of data is not in the interests of the person concerned, such data may only be passed on with that person’s express consent.
+p.[^art_365-12]  the assessment of grounds for refusing to issue a personal weapon under the ArmA;
 
-[^art_365-1]: SR 142.31
-[^art_365-2]: SR 741.01
-[^art_365-3]: SR 431.01
-[^art_365-4]: Amended by Annex No 14 of the FA of 19 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
-[^art_365-5]: Inserted by No II 1 of the FA of 3 Oct. 2008 (AS 2009 1093 1100; BBl 2008 2707). Amended by No II 1 of the FA of 25 Sept. 2015, in force since 1 July 2016 (AS 2016 1883; BBl 2014 6741). 
-[^art_365-6]: SR 824.0
-[^art_365-7]: Inserted by No II 1 of the FA of 3 Oct. 2008 (AS 2009 1093 1100; BBl 2008 2707). Amended by No II 1 of the FA of 25 Sept. 2015, in force since 1 July 2016 (AS 2016 1883; BBl 2014 6741). 
-[^art_365-8]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213). 
-[^art_365-9]: SR 510.10
-[^art_365-10]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213). 
+q.[^art_365-13]  the assessment of exclusion from service under the Civil Protection and Civil Defence Act of 4 October 2002[^art_365-14];
+
+r.<sup>472</sup> the early recognition and prevention of the threats to internal or external security in accordance with Article 6 paragraph 1 IntelSA<sup>473</sup>;
+
+- s.[^art_365-15] coordinating the exchange of information with Europol in accordance with Article 355a, provided the data from Europol is required for purposes in accordance with letter r;
+- t.[^art_365-16] reviewing measures banning the entry of foreign nationals under the Foreign Nationals Act of 16 December 2005[^art_365-17] and the preparation of decisions on expulsion under Article 121 paragraph 2 of the Federal Constitution;
+- u.[^art_365-18] procuring and passing on information to foreign security authorities in connection with the requests made under Article 12 paragraph 1 letter d IntelSA; where the passing on of data is not in the interests of the person concerned, such data may only be passed on with that person’s express consent.
+
+[^art_365-1]: [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362 No II 11 1034 No III, 1995 146, 1999 1111 2262 Annex No 1, 2000 1891 No IV 2, 2002 685 No I 1 701 No I 1 3988 Annex No 3, 2003 4557 Annex No II 2, 2004 1633 No I 1 4655 No I 1, 2005 5685 Annex No 2, 2006 979 Art. 2 No 1 1931 Art. 18 No 1 2197 Annex No 3 3459 Annex No 1 4745 Annex No 1, 2007 359 Annex No 1. AS 2007 5437 Annex No I]. See now the FA of 16 Dec. 2005 on Foreign Nationals (SR 142.20). 
+[^art_365-2]: SR 142.31
+[^art_365-3]: SR 741.01
+[^art_365-4]: SR 431.01
+[^art_365-5]: Amended by Annex No 14 of the FA of 19 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
+[^art_365-6]: Inserted by No II 1 of the FA of 3 Oct. 2008 (AS 2009 1093 1100; BBl 2008 2707). Amended by No II 1 of the FA of 25 Sept. 2015, in force since 1 July 2016 (AS 2016 1883; BBl 2014 6741). 
+[^art_365-7]: SR 824.0
+[^art_365-8]: Inserted by No II 1 of the FA of 3 Oct. 2008 (AS 2009 1093 1100; BBl 2008 2707). Amended by No II 1 of the FA of 25 Sept. 2015, in force since 1 July 2016 (AS 2016 1883; BBl 2014 6741). 
+[^art_365-9]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213). 
+[^art_365-10]: SR 510.10
 [^art_365-11]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213). 
 [^art_365-12]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213). 
-[^art_365-13]: SR 520.1
-[^art_365-14]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
-[^art_365-15]: SR 121
+[^art_365-13]: Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213). 
+[^art_365-14]: SR 520.1
+[^art_365-15]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
 [^art_365-16]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
-[^art_365-17]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
-[^art_365-18]: SR 142.20
-[^art_365-19]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
+[^art_365-17]: SR 142.20
+[^art_365-18]: Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
 
 ### Content
 
@@ -4886,8 +4989,7 @@ o.[^art_365-10]  the assessment of suitability for promotion or appointment unde
 
 - a. a custody order (Art. 25 JCLA[^art_366-1]); or
 - b. accommodation in a secure institution (Art. 15 para. 2 JCLA); or
-- c. out-patient treatment (Art. 14 JCLA); or
-- d. an activity prohibition order or a contact prohibition and exclusion order (Art. 16a JCLA).[^art_366-2]
+- c. out-patient treatment (Art. 14 JCLA); or d. an activity prohibition order or a contact prohibition and exclusion order (Art. 16a JCLA).[^art_366-2]
 
 <sup>3bis</sup> Convictions of juveniles for contraventions must be included if the penalty involves an activity prohibition order or a contact prohibition and exclusion order (Art. 16a JCLA).[^art_366-3]
 
@@ -4958,9 +5060,8 @@ o.[^art_365-10]  the assessment of suitability for promotion or appointment unde
 
 <sup>5</sup> Each canton shall establish a coordination office for the processing of the data in the register.
 
-<sup>6</sup> The Federal Council regulates the details, and in particular:
+<sup>6</sup> The Federal Council regulates the details, and in particular: a. responsibility for data processing;
 
-- a. responsibility for data processing;
 - b. the categories of data to be recorded and their retention periods;
 - c. cooperation with the authorities concerned;
 - d. the duties of the coordination offices;
@@ -5008,8 +5109,9 @@ The competent federal authority may give notice of entries in the register to th
 
 #### Art. 369
 
-<sup>1</sup> Convictions that involve a custodial sentence are removed ex officio if the following periods have elapsed over and above the period of the sentence imposed by the court: a. 20 years in the case of a custodial sentence of at least five years;
+<sup>1</sup> Convictions that involve a custodial sentence are removed ex officio if the following periods have elapsed over and above the period of the sentence imposed by the court:
 
+- a. 20 years in the case of a custodial sentence of at least five years;
 - b. 15 years in the case of a custodial sentence of at least one but less than five years;
 - c. ten years in the case of custodial sentences of less than a year;
 - d.[^art_369-1] ten years in the case of deprivation of liberty in accordance with Article 25 JCLA[^art_369-2].
@@ -5163,15 +5265,14 @@ Legally binding decisions issued on the basis of federal or cantonal criminal la
 
 <sup>1</sup> The cantons are entitled to the monetary penalties and fines imposed and the property and assets forfeited in accordance with this Code.
 
-<sup>2</sup> The Confederation is entitled to the proceeds of the cases judged by the Criminal or Appeals Chamber of the Federal Criminal Court.[^art_374-1]
+<sup>2</sup> The Confederation is entitled to the proceeds of the cases judged by the Criminal or Appeals Chamber of the Federal Criminal Court.<sup>543</sup>
 
 <sup>3</sup> The use of proceeds for the benefit of persons harmed in accordance with Article 73 is reserved.
 
-<sup>4</sup> The provisions of the Federal Act of 19 March 2004[^art_374-2] on the Division of Forfeited Assets are reserved.[^art_374-3]
+<sup>4</sup> The provisions of the Federal Act of 19 March 2004[^art_374-1] on the Division of Forfeited Assets are reserved.[^art_374-2]
 
-[^art_374-1]: Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109,  
-[^art_374-2]: SR 312.4
-[^art_374-3]: Inserted by Annex No 1 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441). 
+[^art_374-1]: SR 312.4
+[^art_374-2]: Inserted by Annex No 1 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441). 
 
 ### 3. Community service
 
@@ -5242,9 +5343,9 @@ Legally binding decisions issued on the basis of federal or cantonal criminal la
 
 [^art_380-1]: Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721). 
 
-## Title 7a:[^title_7a_536-1]
+## Title 7a:[^title_7a_547-1]
 
-[^title_7a_536-1]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889). 
+[^title_7a_547-1]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889). 
 
 ## Liability in Cases of Discharge from Lifelong Incarceration
 
@@ -5265,8 +5366,9 @@ Legally binding decisions issued on the basis of federal or cantonal criminal la
 
 #### Art. 381
 
-The right to grant a pardon in relation to convictions based on this Code or any other federal act is exercised: a.[^art_381-1] by the Federal Assembly in cases in which the Criminal or Appeals Chamber of the Federal Criminal Court or an administrative authority of the Confederation has passed judgment;
+The right to grant a pardon in relation to convictions based on this Code or any other federal act is exercised:
 
+- a.[^art_381-1] by the Federal Assembly in cases in which the Criminal or Appeals Chamber of the Federal Criminal Court or an administrative authority of the Confederation has passed judgment;
 - b. by the pardons authority of the Canton in cases in which a cantonal authority has passed judgment.
 
 [^art_381-1]: Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109,  
@@ -6120,7 +6222,19 @@ Acceptance of an advantage Art. 322<sup>sexies</sup>
 
 ## Title Four: Administrative Assistance on Police Matters 
 
-## 1. … Art. 349 2. Cooperation with INTERPOL. 
+Repealed Art. 349
+
+- 1. Protection of personal data
+- a. Legal basis Art. 349a
+- b. Equal treatment Art. 349b
+- c. Disclosure of personal data to a third country or an international body Art. 349c
+- d. Disclosure of personal data by a Schengen State to a third country or an international body Art. 349d
+- e. Disclosure of personal data to a recipient established in a third country Art. 349e
+- f. Accuracy of personal data Art. 349f
+- g. Verification of the legality of the data processing Art. 349g
+- h. Investigation Art. 349h
+
+## 2. Cooperation with INTERPOL.
 
 - a. Jurisdiction Art. 350
 - b. Tasks Art. 351
@@ -6132,12 +6246,13 @@ Acceptance of an advantage Art. 322<sup>sexies</sup>
 - a. Exchange of data Art. 355a
 - b. Extension of mandate Art. 355b
 
-## 5<sup>bis</sup>. Cooperation under the Schengen Association Agreement. Jurisdiction Art. 355c 5<sup>ter</sup>. … Art. 355d 5<sup>quater</sup>. SIRENE Office Art. 355e 5<sup>quinquies</sup>. Judicial cooperation under the Schengen- Association Agreements: Disclosure of personal data 
+## 5<sup>bis</sup>. Cooperation under the Schengen Association Agreement. Jurisdiction Art. 355c 5<sup>ter</sup>. … Art. 355d 5<sup>quater</sup>. SIRENE Office Art. 355e 
 
-- a. To a third country or international body Art. 355f
-- b. To a natural or legal person Art. 355g
+Repealed Art. 355f–355g
 
-## Repealed Art. 356–361 6. Notification in relation to pornography Art. 362 
+## Repealed Art. 356–361
+
+## 6. Notification in relation to pornography Art. 362
 
 ## Title Five: …
 
@@ -6145,9 +6260,7 @@ Acceptance of an advantage Art. 322<sup>sexies</sup>
 
 ## Title Six: Register of Criminal Convictions
 
-## Purpose Art. 365 Content Art. 366 
-
-## Processing of and access to data Art. 367 Notice of information subject to registration Art. 368 Removal of entries Art. 369 Right to inspect Art. 370 Extract from the register of convictions for private individuals Art. 371 
+## Purpose Art. 365 Content Art. 366 Processing of and access to data Art. 367 Notice of information subject to registration Art. 368 Removal of entries Art. 369 Right to inspect Art. 370 Extract from the register of convictions for private individuals Art. 371 
 
 ## Title Seven: Execution of Sentences and Measures, Probation Assistance, Institutions and Facilities 
 
@@ -6175,9 +6288,7 @@ Allocation of costs Art. 380
 
 ## 1. Pardons.
 
-Jurisdiction Art. 381
-
-Pardon petition Art. 382
+Jurisdiction Art. 381 Pardon petition Art. 382
 
 Effects Art. 383
 
