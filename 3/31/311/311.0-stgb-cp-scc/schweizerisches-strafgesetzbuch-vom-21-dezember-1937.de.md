@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20190701/de"
-version_date: "2019-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20191101/de"
+version_date: "2019-11-01"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937 (Stand am 1. Juli 2019)
+vom 21. Dezember 1937 (Stand am 1. November 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -4884,9 +4884,29 @@ wird mit Busse[^art_326-4] bestraft.
 
 Wer als Organ einer Personalvorsorgeeinrichtung gesetzlich verpflichtet ist, Begünstigten oder Aufsichtsbehörden Auskunft zu erteilen und keine oder eine unwahre Auskunft erteilt, wird mit Busse bestraft.
 
+###### Verletzung der Pflichten zur Meldung der an Aktien oder Stammanteilen wirtschaftlich berechtigten Person
+
 ###### Art. 327[^art_327-1]
 
-[^art_327-1]: Aufgehoben durch Anhang Ziff. 3 des BG vom 22. Dez. 1999 über die Währung und die Zahlungsmittel, mit Wirkung seit 1. Mai 2000 (AS 2000 1144; BBl 1999 7258). 
+Wer vorsätzlich den Pflichten nach Artikel 697j Absätze 1–4 oder Artikel 790a Absätze 1–4 des Obligationenrechts (OR)[^art_327-2] zur Meldung der an den Aktien oder Stammanteilen wirtschaftlich berechtigten Person nicht nachkommt, wird mit Busse bestraft.
+
+[^art_327-1]: Fassung gemäss Ziff. I 2 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279). 
+[^art_327-2]: SR 220
+
+###### Verletzung der gesellschaftsrechtlichen Pflichten zur Führung von Verzeichnissen
+
+###### Art. 327a[^art_327a-1]
+
+Mit Busse wird bestraft, wer vorsätzlich eines der folgenden Verzeichnisse nicht vorschriftsgemäss führt oder die damit verbundenen gesellschaftsrechtlichen Pflichten verletzt:
+
+- a. bei einer Aktiengesellschaft: das Aktienbuch nach Artikel 686 Absätze 1–3 und 5 OR[^art_327a-2] oder das Verzeichnis über die an Aktien wirtschaftlich berechtigten Personen nach Artikel 697l OR;
+- b. bei einer Gesellschaft mit beschränkter Haftung: das Anteilbuch nach Artikel 790 Absätze 1–3 und 5 OR oder das Verzeichnis der an Stammanteilen wirtschaftlich berechtigten Personen nach Artikel 790a Absatz 5 OR in Verbindung mit Artikel 697l OR;
+- c. bei einer Genossenschaft: das Verzeichnis der Genossenschafter nach Artikel 837 Absätze 1 und 2 OR;
+- d. bei einer Investmentgesellschaft mit variablem Kapital (Art. 36 des Kollektivanlagengesetzes vom 23. Juni 2006[^art_327a-3]); das Aktienbuch über die Unternehmeraktionärinnen und Unternehmeraktionäre oder das Verzeichnis der Personen, die an den Aktien der Unternehmeraktionärinnen und -aktionäre wirtschaftlich berechtigt sind, nach Artikel 46 Absatz 3 des Kollektivanlagengesetzes vom 23. Juni 2006.
+
+[^art_327a-1]: Eingefügt durch Ziff. I 2 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279). 
+[^art_327a-2]: SR 220
+[^art_327a-3]: SR 951.31
 
 ###### Nachmachen von Postwertzeichen ohne Fälschungsabsicht
 
@@ -4914,7 +4934,7 @@ wird mit Busse bestraft.
 
 <sup>2.</sup> Versuch und Gehilfenschaft sind strafbar.
 
-###### Handel mit militärisch beschlagnahm-
+###### Handel mit militärisch beschlagnahmtem Material
 
 ###### Art. 330
 
@@ -4922,7 +4942,7 @@ Wer Gegenstände, die von der Heeresverwaltung zum Zwecke der Landesverteidigung
 
 [^art_330-1]: Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979). 
 
-###### Unbefugtes Tragen der militärischen Uniform
+###### Unbefugtes Tragen der mili-
 
 ###### Art. 331
 
@@ -4939,9 +4959,9 @@ Wer beim Fund oder bei der Zuführung einer Sache nicht die in den Artikeln 720 
 [^art_332-1]: Fassung gemäss Ziff. III des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806). 
 [^art_332-2]: SR 210
 
-## Drittes Buch:[^drittes_buch_410_einführung_und_anwendun-1] Einführung und Anwendung des Gesetzes
+## Drittes Buch:[^drittes_buch_414_einführung_und_anwendun-1] Einführung und Anwendung des Gesetzes
 
-[^drittes_buch_410_einführung_und_anwendun-1]: Fassung gemäss Ziff. III des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979). 
+[^drittes_buch_414_einführung_und_anwendun-1]: Fassung gemäss Ziff. III des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979). 
 
 ### Erster Titel: Verhältnis dieses Gesetzes zu andern Gesetzen des Bundes und zu den Gesetzen der Kantone 
 
@@ -4976,7 +4996,7 @@ Wer beim Fund oder bei der Zuführung einer Sache nicht die in den Artikeln 720 
 
 [^art_333-1]: SR 313.0
 
-#### Verweisung auf aufgehobene
+#### Verweisung auf aufgehobene Bestimmungen
 
 ##### Art. 334
 
@@ -5016,8 +5036,9 @@ Wird in Bundesvorschriften auf Bestimmungen verwiesen, die durch dieses Gesetz g
 
 ###### Art. 349a[^art_349a-1]
 
-Die zuständigen Bundesbehörden dürfen Personendaten nur bekannt geben, wenn dafür eine Rechtsgrundlage im Sinne von Artikel 7 des Schengen-Datenschutzgesetzes vom 28. September 2018[^art_349a-2] (SDSG) besteht oder wenn: a. die Bekanntgabe von Personendaten notwendig ist, um das Leben oder die körperliche Unversehrtheit der betroffenen Person oder eines Dritten zu schützen;
+Die zuständigen Bundesbehörden dürfen Personendaten nur bekannt geben, wenn dafür eine Rechtsgrundlage im Sinne von Artikel 7 des Schengen-Datenschutzgesetzes vom 28. September 2018[^art_349a-2] (SDSG) besteht oder wenn:
 
+- a. die Bekanntgabe von Personendaten notwendig ist, um das Leben oder die körperliche Unversehrtheit der betroffenen Person oder eines Dritten zu schützen;
 - b. die betroffene Person ihre Personendaten allgemein zugänglich gemacht und die Bekanntgabe nicht ausdrücklich untersagt hat.
 
 [^art_349a-1]: Eingefügt durch Ziff. II 2 des BG vom 28. Sept. 2018 über die Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung, in Kraft seit 1. März 2019 (AS 2019 625; BBl 2017 6941). 
@@ -5049,8 +5070,7 @@ Die zuständigen Bundesbehörden dürfen Personendaten nur bekannt geben, wenn d
 
 <sup>4</sup> In Abweichung von Absatz 1 können Personendaten der zuständigen Behörde eines Drittstaates oder einem internationalen Organ bekannt gegeben werden, wenn die Bekanntgabe im Einzelfall notwendig ist:
 
-- a. zum Schutz des Lebens oder der körperlichen Unversehrtheit der betroffenen Person oder eines Dritten;
-- b. zur Abwehr einer unmittelbar drohenden ernsthaften Gefahr für die öffentliche Sicherheit eines Schengen-Staates oder eines Drittstaates;
+- a. zum Schutz des Lebens oder der körperlichen Unversehrtheit der betroffenen Person oder eines Dritten; b. zur Abwehr einer unmittelbar drohenden ernsthaften Gefahr für die öffentliche Sicherheit eines Schengen-Staates oder eines Drittstaates;
 - c. zur Verhütung, Feststellung oder Verfolgung einer Straftat, sofern der Bekanntgabe keine überwiegenden schutzwürdigen Interessen der betroffenen Person entgegenstehen;
 - d. zur Ausübung oder Durchsetzung von Rechtsansprüchen gegenüber einer für die Verhütung, Feststellung oder Verfolgung einer Straftat zuständigen Behörde, sofern der Bekanntgabe keine überwiegenden schutzwürdigen Interessen der betroffenen Person entgegenstehen.
 
@@ -5070,7 +5090,8 @@ Die zuständigen Bundesbehörden dürfen Personendaten nur bekannt geben, wenn d
 
 <sup>2</sup> Abweichend von Absatz 1 Buchstabe b dürfen Personendaten im Einzelfall bekannt gegeben werden, wenn:
 
-- a. die vorgängige Zustimmung des Schengen-Staates nicht rechtzeitig eingeholt werden kann; und b. die Bekanntgabe zur Abwehr einer unmittelbar drohenden ernsthaften Gefahr für die öffentliche Sicherheit eines Schengen-Staates oder eines Drittstaates oder zur Wahrung der wesentlichen Interessen eines Schengen-Staates unerlässlich ist.
+- a. die vorgängige Zustimmung des Schengen-Staates nicht rechtzeitig eingeholt werden kann; und
+- b. die Bekanntgabe zur Abwehr einer unmittelbar drohenden ernsthaften Gefahr für die öffentliche Sicherheit eines Schengen-Staates oder eines Drittstaates oder zur Wahrung der wesentlichen Interessen eines Schengen-Staates unerlässlich ist.
 
 <sup>3</sup> Der Schengen-Staat wird unverzüglich über die Bekanntgabe nach Absatz 2 informiert.
 
@@ -5212,7 +5233,8 @@ Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 
 - a. das Rechenzentrum des Eidgenössischen Justiz- und Polizeidepartementes;
 - b. das Bundesamt für Polizei;
-- c. die Grenzstellen; d. die Polizeibehörden der Kantone.
+- c. die Grenzstellen;
+- d. die Polizeibehörden der Kantone.
 
 <sup>3</sup> Die Personendaten, die sich auf erkennungsdienstliche Daten nach Absatz 1 beziehen, werden in getrennten Informationssystemen bearbeitet; dabei gelten die Bestimmungen des Bundesgesetzes vom 13. Juni 2008[^art_354-1] über die polizeilichen Informationssysteme des Bundes, des Asylgesetzes vom 26. Juni 1998[^art_354-2] und des Bundesgesetzes vom 16. Dezember 2005[^art_354-3] über die Ausländerinnen und Ausländer. Das DNA-Profil-Informationssystem unterliegt den Bestimmungen des DNA-Profil-Gesetzes vom 20. Juni 2003[^art_354-4].[^art_354-5]
 
@@ -5227,6 +5249,8 @@ Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 [^art_354-3]: SR 142.20
 [^art_354-4]: SR 363
 [^art_354-5]: Fassung gemäss Anhang 1 Ziff. 5 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061). 
+
+#### 4. …
 
 ##### Art. 355[^art_355-1]
 
@@ -5411,8 +5435,7 @@ u.[^art_365-20] Beschaffung und Weitergabe von Informationen an ausländische Si
 
 <sup>1</sup> Folgende Behörden bearbeiten im Register Personendaten über Urteile nach Artikel 366 Absätze 1–3:[^art_367-1]
 
-- a. das Bundesamt für Justiz;
-- b. die Strafjustizbehörden;
+- a. das Bundesamt für Justiz; b. die Strafjustizbehörden;
 - c. die Militärjustizbehörden;
 - d. die Strafvollzugsbehörden;
 - e. die Koordinationsstellen der Kantone.
@@ -5429,7 +5452,8 @@ u.[^art_365-20] Beschaffung und Weitergabe von Informationen an ausländische Si
 - h. die für den Strassenverkehr zuständigen Behörden der Kantone;
 - i.[^art_367-7] die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 2 Buchstabe a des Bundesgesetzes vom 21. März 1997[^art_367-8] über Massnahmen zur Wahrung der inneren Sicherheit;
 - j.[^art_367-9] das Bundesamt für Zivildienst[^art_367-10];
-- k.[^art_367-11] die für Entscheide über den Ausschluss vom Schutzdienst zuständigen Stellen der Kantone; l.[^art_367-12] die Zeugenschutzstelle des Bundes gemäss dem Bundesgesetz vom 23. Dezember 2011[^art_367-13] über den ausserprozessualen Zeugenschutz zur Erfüllung ihrer Aufgaben;
+- k.[^art_367-11] die für Entscheide über den Ausschluss vom Schutzdienst zuständigen Stellen der Kantone;
+- l.[^art_367-12] die Zeugenschutzstelle des Bundes gemäss dem Bundesgesetz vom 23. Dezember 2011[^art_367-13] über den ausserprozessualen Zeugenschutz zur Erfüllung ihrer Aufgaben;
 - m.[^art_367-14] der NDB.
 
 <sup>2bis</sup> Folgende Behörden dürfen durch ein Abrufverfahren auch Einsicht in die Personendaten über Urteile nach Artikel 366 Absatz 3 Buchstabe c nehmen:
@@ -5741,8 +5765,9 @@ Die auf Grund des Strafrechts des Bundes oder der Kantone ergangenen rechtskräf
 
 <sup>1</sup> Die Kosten des Straf- und Massnahmenvollzugs tragen die Kantone.
 
-<sup>2</sup> Der Verurteilte wird in angemessener Weise an den Kosten des Vollzugs beteiligt: a. durch deren Verrechnung mit seiner Arbeitsleistung im Straf- oder Massnahmenvollzug;
+<sup>2</sup> Der Verurteilte wird in angemessener Weise an den Kosten des Vollzugs beteiligt:
 
+- a. durch deren Verrechnung mit seiner Arbeitsleistung im Straf- oder Massnahmenvollzug;
 - b. nach Massgabe seines Einkommens und Vermögens, wenn er eine ihm zugewiesene Arbeit verweigert, obwohl sie den Vorgaben der Artikel 81 oder 90 Absatz 3 genügt; oder
 - c.[^art_380-1] durch Abzug eines Teils des Einkommens, das er auf Grund einer Tätigkeit im Rahmen der Halbgefangenschaft, des Vollzugs durch elektronische Überwachung, des Arbeitsexternats oder des Wohn- und Arbeitsexternats erzielt.
 
@@ -5750,9 +5775,9 @@ Die auf Grund des Strafrechts des Bundes oder der Kantone ergangenen rechtskräf
 
 [^art_380-1]: Fassung gemäss Ziff. I 1 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721). 
 
-### 7a. Titel:[^7a_titel_548-1]
+### 7a. Titel:[^7a_titel_552-1]
 
-[^7a_titel_548-1]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Lebenslängliche Verwahrung extrem gefährlicher Straftäter), in Kraft seit 1. Aug. 2008 (AS 2008 2961; BBl 2006 889). 
+[^7a_titel_552-1]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Lebenslängliche Verwahrung extrem gefährlicher Straftäter), in Kraft seit 1. Aug. 2008 (AS 2008 2961; BBl 2006 889). 
 
 #### Haftung bei Aufhebung der lebenslänglichen Verwahrung
 
@@ -5773,9 +5798,8 @@ Die auf Grund des Strafrechts des Bundes oder der Kantone ergangenen rechtskräf
 
 ##### Art. 381
 
-Das Recht der Begnadigung mit Bezug auf Urteile, die auf Grund dieses oder eines andern Bundesgesetzes ergangen sind, wird ausgeübt:
+Das Recht der Begnadigung mit Bezug auf Urteile, die auf Grund dieses oder eines andern Bundesgesetzes ergangen sind, wird ausgeübt: a.[^art_381-1] in den Fällen, in denen die Straf- oder Berufungskammer des Bundesstrafgerichts oder eine Verwaltungsbehörde des Bundes geurteilt hat, durch die Bundesversammlung;
 
-- a.[^art_381-1] in den Fällen, in denen die Straf- oder Berufungskammer des Bundesstrafgerichts oder eine Verwaltungsbehörde des Bundes geurteilt hat, durch die Bundesversammlung;
 - b. in den Fällen, in denen eine kantonale Behörde geurteilt hat, durch die Begnadigungsbehörde des Kantons.
 
 [^art_381-1]: Fassung gemäss Ziff. II 2 des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109,  
@@ -6668,7 +6692,8 @@ Völkermord Art. 264
 
 Verbrechen gegen die Menschlichkeit Art. 264a
 
-- a. Vorsätzliche Tötung b. Ausrottung
+- a. Vorsätzliche Tötung
+- b. Ausrottung
 - c. Versklavung
 - d. Freiheitsberaubung
 - e. Verschwindenlassen von Personen
@@ -6889,7 +6914,9 @@ Anwendung auf juristische Personen, Handelsgesellschaften und Einzelfirmen
 
 Unwahre Auskunft durch eine Personalvorsorgeeinrichtung Art. 326<sup>quater</sup>
 
-Aufgehoben Art. 327
+Verletzung der Pflichten zur Meldung der an Aktien oder Stammanteilen wirtschaftlich berechtigten Person Art. 327
+
+Verletzung der gesellschaftsrechtlichen Pflichten zur Führung von Verzeichnissen Art. 327a
 
 Nachmachen von Postwertzeichen ohne Fälschungsabsicht Art. 328
 
@@ -6905,7 +6932,9 @@ Nichtanzeigen eines Fundes Art. 332
 
 ### Erster Titel: Verhältnis dieses Gesetzes zu andern Gesetzen des Bundes und zu den Gesetzen der Kantone 
 
-Anwendung des Allgemeinen Teils auf andere Bundesgesetze Art. 333 Verweisung auf aufgehobene Bestimmungen Art. 334
+Anwendung des Allgemeinen Teils auf andere Bundesgesetze Art. 333
+
+Verweisung auf aufgehobene Bestimmungen Art. 334
 
 Gesetze der Kantone Art. 335
 
@@ -6945,9 +6974,7 @@ Aufgehoben Art. 349
 
 Zuständigkeit Art. 355c
 
-5<sup>ter</sup>. … Art. 355d
-
-5<sup>quater</sup>. SIRENE-Büro Art. 355e
+5<sup>ter</sup>. … Art. 355d 5<sup>quater</sup>. SIRENE-Büro Art. 355e
 
 Aufgehoben Art. 355f und 355g
 
@@ -7008,9 +7035,7 @@ Art. 380a
 
 - 1. Begnadigung.
 
-Zuständigkeit Art. 381
-
-Begnadigungsgesuch Art. 382
+Zuständigkeit Art. 381 Begnadigungsgesuch Art. 382
 
 Wirkungen Art. 383
 

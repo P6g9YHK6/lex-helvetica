@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20170401/it"
-version_date: "2017-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20191101/it"
+version_date: "2019-11-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° aprile 2017) (Stato 1° aprile 2017)
+del 30 marzo 1911 (Stato 1° novembre 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -87,7 +87,7 @@ decreta:
 
 Quando la natura particolare del negozio o le circostanze non importino un’accettazione espressa, il contratto si considera conchiuso se entro un congruo termine la proposta non è respinta.
 
-###### 3.*a* Invio di cose non ordinate
+###### 3*a.* Invio di cose non ordinate
 
 ###### Art. 6*a*[^art_6a-1]
 
@@ -5815,7 +5815,7 @@ Il contratto d’edizione è quello per cui l’autore di un’opera letteraria,
 
 <sup>2</sup> L’autore può sempre ripubblicare gli articoli di giornali e le singole pubblicazioni di poca estensione inserite nelle riviste.
 
-<sup>3</sup> Le memorie che fanno parte d’un opera collettiva e quelle di maggior estensione inserite nelle riviste non possono essere ripubblicate dall’autore prima che siano trascorsi tre mesi da quando ne fu compiuta la pubblicazione.
+<sup>3</sup> Le memorie che fanno parte di un’opera collettiva e quelle di maggior estensione inserite nelle riviste non possono essere ripubblicate dall’autore prima che siano trascorsi tre mesi da quando ne fu compiuta la pubblicazione.
 
 ##### III. Numero delle edizioni
 
@@ -8392,17 +8392,26 @@ Il capitale azionario non può essere inferiore a 100 000 franchi.
 
 <sup>1</sup> Le azioni sono nominative o al portatore. Le azioni emesse quali titoli contabili ai sensi della legge del 3 ottobre 2008[^art_622-1] sui titoli contabili prendono la forma, dal punto di vista del diritto della società anonima, di azioni nominative o di azioni al portatore.[^art_622-2]
 
+<sup>1bis</sup> Le azioni al portatore sono ammesse soltanto se la società ha titoli di partecipazione quotati in borsa o se le stesse rivestono la forma di titoli contabili ai sensi della legge del 3 ottobre 2008 sui titoli contabili e sono depositate in Svizzera presso un ente di custodia designato dalla società o iscritte nel registro principale.[^art_622-3]
+
 <sup>2</sup> Possono coesistere azioni delle due specie nella proporzione determinata dallo statuto.
+
+<sup>2bis</sup> Una società con azioni al portatore deve far iscrivere nel registro di commercio se ha titoli di partecipazione quotati in borsa o se le sue azioni al portatore rivestono la forma di titoli contabili.[^art_622-4]
+
+<sup>2ter</sup> Se tutti i suoi titoli di partecipazione non sono più quotati in borsa, entro sei mesi la società deve convertire le azioni al portatore esistenti in azioni nominative o conferire loro la forma di titoli contabili.[^art_622-5]
 
 <sup>3</sup> Lo statuto può disporre che azioni nominative dovranno o potranno essere convertite nella forma al portatore o azioni al portatore nella forma nominativa.
 
-<sup>4</sup> Il valore nominale dell’azione non può essere inferiore a 1 centesimo.[^art_622-3]
+<sup>4</sup> Il valore nominale dell’azione non può essere inferiore a 1 centesimo.[^art_622-6]
 
 <sup>5</sup> I titoli delle azioni devono essere sottoscritti da almeno un amministratore. La società può stabilire che, anche ove si tratti d’azioni emesse in gran numero, una firma almeno sia autografa.
 
 [^art_622-1]: RS 957.1
 [^art_622-2]: Nuovo testo giusta il n. 3 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-[^art_622-3]: Nuovo testo giusta il n. I della LF del 15 dic. 2000, in vigore dal 1° mag. 2001 (RU 2001 1047; FF 2000 3765 n. 2.2.1 4798).
+[^art_622-3]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^art_622-4]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^art_622-5]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^art_622-6]: Nuovo testo giusta il n. I della LF del 15 dic. 2000, in vigore dal 1° mag. 2001 (RU 2001 1047; FF 2000 3765 n. 2.2.1 4798).
 
 ###### II. Divisione e riunione
 
@@ -8718,7 +8727,7 @@ Ogni deliberazione dell’assemblea generale o del consiglio d’amministrazione
 
 ###### Art. 651[^art_651-1]
 
-<sup>1</sup> L’assemblea generale può, mediante modificazione dello statuto, autorizzare il consiglio d’amministrazione ed aumentare il capitale azionario entro un termine non superiore a due anni.
+<sup>1</sup> L’assemblea generale può, mediante modificazione dello statuto, autorizzare il consiglio d’amministrazione ad aumentare il capitale azionario entro un termine non superiore a due anni.
 
 <sup>2</sup> Lo statuto indica di quale ammontare nominale il consiglio d’amministrazione può aumentare il capitale azionario. Il capitale autorizzato non può eccedere la metà del capitale azionario esistente.
 
@@ -9056,7 +9065,7 @@ Entro tre mesi dalla chiusura dell’esercizio, il consiglio d’amministrazione
 
 [^art_656c-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
-###### 2. Comunicazione della convoczione e delle deliberazioni dell’assemblea generale
+###### 2. Comunicazione della convocazione e delle deliberazioni dell’assemblea generale
 
 ###### Art. 656*d*[^art_656d-1]
 
@@ -9900,14 +9909,17 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 ###### Art. 697*j*[^art_697j-1]
 
-<sup>1</sup> Chi, da solo o d’intesa con terzi, acquista azioni di una società le cui azioni non sono quotate in borsa, ottenendo in tal modo una partecipazione che raggiunge o supera il limite del 25 per cento del capitale azionario o dei voti, deve annunciare entro un mese alla società il nome, il cognome e l’indirizzo della persona fisica per la quale, in definitiva, agisce (avente economicamente diritto).
+<sup>1</sup> Chi, da solo o d’intesa con terzi, acquista azioni di una società i cui diritti di partecipazione non sono quotati in borsa, ottenendo in tal modo una partecipazione che raggiunge o supera il limite del 25 per cento del capitale azionario o dei diritti di voto, deve annunciare entro un mese alla società il nome, il cognome e l’indirizzo della persona fisica per la quale, in definitiva, agisce (avente economicamente diritto).
 
-<sup>2</sup> L’azionista deve annunciare alla società ogni modifica del nome, del cognome o dell’indirizzo dell’avente economicamente diritto.
+<sup>2</sup> Se l’azionista è una persona giuridica o una società di persone, quale avente economicamente diritto deve essere annunciata ogni persona fisica che controlla l’azionista in applicazione per analogia dell’articolo 963 capoverso 2. Se non esiste una simile persona, l’azionista lo deve annunciare alla società.
 
-<sup>3</sup> L’obbligo di annunciare non sussiste se le azioni rivestono la forma di azioni emesse quali titoli contabili ai sensi della legge del 3 ottobre 2008[^art_697j-2] sui titoli contabili. La società designa l’ente di custodia presso il quale le azioni sono depositate o nel cui registro principale sono iscritte; tale ente di custodia deve essere in Svizzera.
+<sup>3</sup> Se è una società di capitali i cui diritti di partecipazione sono quotati in borsa, è controllato ai sensi dell’articolo 963 capoverso 2 da una società di questo tipo o la controlla, l’azionista deve annunciare solo questo fatto nonché la ditta e la sede della società di capitali.
 
-[^art_697j-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^art_697j-2]: RS 957.1
+<sup>4</sup> L’azionista deve annunciare alla società, entro tre mesi, ogni modifica del nome, del cognome o dell’indirizzo dell’avente economicamente diritto.
+
+<sup>5</sup> L’obbligo di annunciare non sussiste se le azioni rivestono la forma di titoli contabili e sono depositate presso un ente di custodia in Svizzera o iscritte nel registro principale. La società designa l’ente di custodia.
+
+[^art_697j-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, (RU 2015 1389; FF 2014 563). Nuovo testo giusta il n. dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
 
 ###### III. Annuncio a un intermediario finanziario e obbligo di informare dell’intermediario finanziario
 
@@ -10644,15 +10656,24 @@ Se la società è manifestamente oberata di debiti, l’ufficio di revisione ne 
 
 ###### Art. 731*b*
 
-<sup>1</sup> Se la società è priva di uno degli organi prescritti o uno di tali organi non è composto conformemente alle prescrizioni, un azionista, un creditore o l’ufficiale del registro di commercio può chiedere al giudice di prendere le misure necessarie. Il giudice può segnatamente:
+<sup>1</sup> Un azionista, un creditore o l’ufficiale del registro di commercio può chiedere al giudice di prendere le misure necessarie in presenza delle seguenti lacune nell’organizzazione della società:
+
+- 1. la società è priva di uno degli organi prescritti;
+- 2. uno degli organi prescritti della società non è composto correttamente;
+- 3. la società non tiene conformemente alle prescrizioni il libro delle azioni o l’elenco degli aventi economicamente diritto ad essa annunciati.[^art_731b-1]
+
+<sup>1bis</sup> Il giudice può segnatamente:
 
 - 1. assegnare alla società, sotto comminatoria di scioglimento, un termine per ripristinare la situazione legale;
 - 2. nominare l’organo mancante o un commissario;
-- 3. pronunciare lo scioglimento della società e ordinarne la liquidazione secondo le prescrizioni applicabili al fallimento.
+- 3. pronunciare lo scioglimento della società e ordinarne la liquidazione secondo le prescrizioni applicabili al fallimento.[^art_731b-2]
 
 <sup>2</sup> Se nomina l’organo mancante o un commissario, il giudice ne determina la durata del mandato. Obbliga la società a farsi carico delle spese e a versare un anticipo alle persone nominate.
 
 <sup>3</sup> In caso di gravi motivi, la società può chiedere al giudice la revoca di persone da lui nominate.
+
+[^art_731b-1]: Nuovo testo giusta il n. dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275). Con l’entrata in vigore della mod. del del CO del 17 mar. 2017 (Diritto del registro di commercio) (FF 2017 2117), il tenore del cpv. 1 é quella del n. II della presente mod.
+[^art_731b-2]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
 
 #### Capo quarto: Riduzione del capitale azionario
 
@@ -11410,13 +11431,17 @@ Ogni deliberazione dell’assemblea dei soci che modifichi lo statuto deve risul
 
 ###### Art. 790*a*[^art_790a-1]
 
-<sup>1</sup> Chi, da solo o d’intesa con terzi, acquista quote sociali ottenendo in tal modo una partecipazione che raggiunge o supera il limite del 25 per cento del capitale sociale o dei voti deve annunciare entro un mese alla società il nome, il cognome e l’indirizzo della persona fisica per la quale, in definitiva, agisce (avente economicamente diritto).
+<sup>1</sup> Chi, da solo o d’intesa con terzi, acquista quote sociali, ottenendo in tal modo una partecipazione che raggiunge o supera il limite del 25 per cento del capitale sociale o dei diritti di voto, deve annunciare entro un mese alla società il nome, il cognome e l’indirizzo della persona fisica per la quale, in definitiva, agisce (avente economicamente diritto).
 
-<sup>2</sup> Il socio deve annunciare alla società ogni modifica del nome, del cognome o dell’indirizzo dell’avente economicamente diritto.
+<sup>2</sup> Se il socio è una persona giuridica o una società di persone, quale avente economicamente diritto deve essere annunciata ogni persona fisica che controlla il socio in applicazione per analogia dell’articolo 963 capoverso 2. Se non esiste una simile persona, il socio lo deve annunciare alla società.
 
-<sup>3</sup> Le disposizioni del diritto della società anonima riguardanti l’elenco degli aventi economicamente diritto (art. 697*l*) e le conseguenze dell’inosservanza degli obblighi di annunciare (art. 697*m*) sono applicabili per analogia.
+<sup>3</sup> Se è una società di capitali i cui diritti di partecipazione sono quotati in borsa, è controllato ai sensi dell’articolo 963 capoverso 2 da una società di questo tipo o la controlla, il socio deve annunciare solo questo fatto nonché la ditta e la sede della società di capitali.
 
-[^art_790a-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
+<sup>4</sup> Il socio deve annunciare alla società, entro tre mesi, ogni modifica del nome, del cognome o dell’indirizzo dell’avente economicamente diritto.
+
+<sup>5</sup> Le disposizioni del diritto della società anonima riguardanti l’elenco degli aventi economicamente diritto (art. 697*l*) e le conseguenze dell’inosservanza degli obblighi di annunciare (art. 697*m*) sono applicabili per analogia.
+
+[^art_790a-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Nuovo testo giusta il n. dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
 
 ###### IV. Iscrizione nel registro di commercio
 
@@ -16283,15 +16308,96 @@ Le società in nome collettivo, in accomandita o in accomandita per azioni iscri
 
 Il diritto esclusivo di usare la ditta di una società in nome collettivo, in accomandita o in accomandita per azioni iscritta nel registro di commercio prima dell’entrata in vigore della modifica del 25 settembre 2015 è retto dagli articoli 946 del diritto vigente e 951 del diritto anteriore.
 
+## Disposizioni transitorie della modifica del 21 giugno 2019[^disposizioni_transitorie_della_modifica_-4]
+
+[^disposizioni_transitorie_della_modifica_-4]: RU 2019 3161; FF 2019 275
+
+### A. Disposizioni generali
+
+#### Art. 1
+
+<sup>1</sup> Gli articoli 1–4 del titolo finale del Codice civile[^art_1-6] si applicano alla presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
+
+<sup>2</sup> Dall’entrata in vigore della modifica del 21 giugno 2019, le disposizioni della stessa si applicano anche alle società già esistenti.
+
+[^art_1-6]: RS 210
+
+### B. Annuncio dei casi eccezionali all’ufficio del registro di commercio
+
+#### Art. 2
+
+Le società anonime e le società in accomandita per azioni con azioni al portatore che hanno titoli di partecipazione quotati in borsa o le cui azioni al portatore rivestono la forma di titoli contabili devono, entro 18 mesi dall’entrata in vigore dell’articolo 622 capoverso 1bis, chiedere all’ufficio del registro di commercio l’iscrizione secondo l’articolo 622 capoverso 2bis.
+
+### C. Società senza titoli di partecipazione quotati in borsa e le cui azioni al portatore non rivestono la forma di titoli contabili
+
+#### 1. Campo di applicazione
+
+##### Art. 3
+
+Gli articoli 4–8 si applicano a società che non hanno titoli di partecipazione quotati in borsa e le cui azioni al portatore non rivestono la forma di titoli contabili, nonché a società che non hanno chiesto l’iscrizione secondo l’articolo 622 capoverso 2bis.
+
+#### 2. Conversione di azioni al portatore in azioni nominative
+
+##### Art. 4
+
+<sup>1</sup> Se, dopo 18 mesi dall’entrata in vigore dell’articolo 622 capoverso 1bis, le società anonime e le società in accomandita per azioni hanno ancora azioni al portatore che non sono state iscritte secondo l’articolo 622 capoverso 2bis, queste sono convertite per legge in azioni nominative. La conversione esplica i suoi effetti nei confronti di ogni persona, indipendentemente da eventuali disposizioni statutarie o iscrizioni nel registro di commercio di diverso tenore e dal fatto che siano stati o non siano stati emessi titoli delle azioni.
+
+<sup>2</sup> L’ufficio del registro di commercio procede d’ufficio alle modifiche dell’iscrizione derivanti dal capoverso 1. Esso registra anche un’osservazione sul fatto che i documenti giustificativi contengono indicazioni divergenti dall’iscrizione.
+
+<sup>3</sup> Le azioni convertite mantengono il loro valore nominale, la loro quota di liberazione e le loro caratteristiche relative al diritto di voto e ai diritti patrimoniali. La loro trasferibilità non è limitata.
+
+#### 3. Adeguamento dello statuto e iscrizione nel registro di commercio
+
+##### Art. 5
+
+<sup>1</sup> Le società anonime e le società in accomandita per azioni le cui azioni sono state convertite devono adeguare di conseguenza il loro statuto in occasione della prossima modificazione dello stesso.
+
+<sup>2</sup> Fintanto che tale adeguamento non è avvenuto, l’ufficio del registro di commercio respinge qualsiasi notificazione per l’iscrizione nel registro di commercio di un’altra modificazione dello statuto.
+
+<sup>3</sup> Una società che ha titoli di partecipazione quotati in borsa o le cui azioni convertite rivestono la forma di titoli contabili non deve adeguare il proprio statuto se:
+
+- a. l’assemblea generale decide di riconvertire in azioni al portatore le azioni convertite, senza modificarne il numero, il valore nominale o la categoria; e
+- b. la società chiede l’iscrizione secondo l’articolo 622 capoverso 2bis.
+
+<sup>4</sup> Se la società ha adeguato lo statuto secondo il capoverso 1 o un adeguamento non è necessario secondo il capoverso 3, l’ufficio del registro di commercio cancella l’osservazione di cui all’articolo 4 capoverso 2.
+
+#### 4. Aggiornamento del libro delle azioni e sospensione di diritti
+
+##### Art. 6
+
+<sup>1</sup> Dopo la conversione di azioni al portatore in azioni nominative la società iscrive nel libro delle azioni gli azionisti che hanno ottemperato al loro obbligo di annunciare previsto all’articolo 697*i* del diritto anteriore.
+
+<sup>2</sup> I diritti societari degli azionisti che non hanno ottemperato all’obbligo di annunciare sono sospesi e i diritti patrimoniali decadono. Il consiglio d’amministrazione provvede affinché nessun azionista eserciti i propri diritti in violazione della presente disposizione.
+
+<sup>3</sup> Nel libro delle azioni viene indicato che tali azionisti non hanno ottemperato all’obbligo di annunciare e che i diritti inerenti alle azioni non possono essere esercitati.
+
+#### 5. Annuncio effettuato in un secondo tempo
+
+##### Art. 7
+
+<sup>1</sup> Gli azionisti che non hanno ottemperato al loro obbligo di annunciare secondo l’articolo 697*i* del diritto anteriore e le cui azioni al portatore sono state convertite secondo l’articolo 4 in azioni nominative possono chiedere al giudice, entro cinque anni dall’entrata in vigore dell’articolo 622 capoverso 1bis e previa approvazione della società, la loro iscrizione nel libro delle azioni. Il giudice accetta la richiesta se l’azionista prova la sua qualità di azionista.
+
+<sup>2</sup> Il giudice decide in procedura sommaria. L’azionista si fa carico delle spese processuali.
+
+<sup>3</sup> Se il giudice accetta la richiesta, la società provvede all’iscrizione. Gli azionisti possono far valere i diritti patrimoniali sorti a decorrere da tale data.
+
+#### 6. Perdita definitiva della qualità di azionista
+
+##### Art. 8
+
+<sup>1</sup> Le azioni degli azionisti che dopo cinque anni dall’entrata in vigore dell’articolo 622 capoverso 1bis non hanno chiesto al giudice la loro iscrizione nel libro delle azioni della società secondo l’articolo 7 sono annullate per legge. Gli azionisti perdono i diritti connessi con le loro azioni. Le azioni annullate sono sostituite da azioni proprie della società.
+
+<sup>2</sup> Gli azionisti le cui azioni sono state annullate per motivi a loro non imputabili possono, entro dieci anni dall’annullamento delle azioni, far valere nei confronti della società un diritto a un’indennità, purché siano in grado di dimostrare la loro qualità di azionisti al momento dell’annullamento delle azioni. L’indennità corrisponde al valore reale delle azioni al momento della loro conversione secondo l’articolo 4. Se al momento in cui è fatto valere il diritto all’indennità il valore reale delle azioni è inferiore rispetto al loro valore reale al momento della conversione, la società deve agli azionisti questo valore più basso. Il versamento di un’indennità è escluso se la società non dispone del capitale proprio disponibile necessario.
+
 ## Disposizioni finali dei titoli VIII e VIIIbis[^disposizioni_finali_dei_titoli_viii_e_vi-1]
 
 [^disposizioni_finali_dei_titoli_viii_e_vi-1]: Introdotte dal n. II della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 (RU 1990 802; FF 1985 I 1202).
 
 ### Art. 1
 
-Il decreto federale del 30 giugno 1972[^art_1-6] concernente provvedimenti contro gli abusi in materia di locazione è abrogato.
+Il decreto federale del 30 giugno 1972[^art_1-7] concernente provvedimenti contro gli abusi in materia di locazione è abrogato.
 
-[^art_1-6]: [RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
+[^art_1-7]: [RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
 
 ### Art. 2 a 4
 
@@ -16322,9 +16428,9 @@ La legge federale del 4 ottobre 1985[^art_2-3] sull’affitto agricolo è modifi
 
 #### Art. 1
 
-…[^art_1-7]
+…[^art_1-8]
 
-[^art_1-7]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
+[^art_1-8]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
 
 ### Modificazione del CC
 
@@ -16465,9 +16571,9 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 #### Art. 1
 
-Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^art_1-8] valgono anche per la presente legge.
+Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^art_1-9] valgono anche per la presente legge.
 
-[^art_1-8]: RS 210
+[^art_1-9]: RS 210
 
 ### B. Adattamento al nuovo diritto delle società anteriori
 
@@ -16635,9 +16741,9 @@ Con l’attuazione della presente legge rimangono abrogate le disposizioni del d
 
 #### Art. 1
 
-Il titolo finale del Codice civile[^art_1-9] è applicabile parimenti alla presente legge.
+Il titolo finale del Codice civile[^art_1-10] è applicabile parimenti alla presente legge.
 
-[^art_1-9]: RS 210
+[^art_1-10]: RS 210
 
 ### B. Adeguamento alla nuova disciplina legale
 

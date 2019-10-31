@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20190701/fr"
-version_date: "2019-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20191101/fr"
+version_date: "2019-11-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1<sup>er</sup> juillet 2019)
+du 21 décembre 1937 (Etat le 1<sup>er</sup> novembre 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -59,11 +59,11 @@ arrête:
 [^art_3-1]: RS 101 
 [^art_3-2]: RS 0.101 
 
-### Crimes ou délits commis à l’étranger contre l’Etat
+### Crimes ou délits commis à l’étranger contre l’État
 
 #### Art. 4
 
-<sup>1</sup> Le présent code est applicable à quiconque commet à l’étranger un crime ou un délit contre l’Etat et la défense nationale (art. 265 à 278).
+<sup>1</sup> Le présent code est applicable à quiconque commet à l’étranger un crime ou un délit contre l’État et la défense nationale (art. 265 à 278).
 
 <sup>2</sup> Si, en raison de cet acte, l’auteur a été condamné à l’étranger et qu’il y a subi la totalité ou une partie de la peine prononcée contre lui, le juge impute la peine subie sur la peine à prononcer.
 
@@ -97,7 +97,7 @@ a<sup>bis</sup>.[^art_5-2] actes d’ordre sexuel avec des personnes dépendante
 
 <sup>1</sup> Le présent code est applicable à quiconque commet à l’étranger un crime ou un délit que la Suisse s’est engagée à poursuivre en vertu d’un accord international:
 
-- a. si l’acte est aussi réprimé dans l’Etat où il a été commis ou que le lieu de commission de l’acte ne relève d’aucune juridiction pénale et
+- a. si l’acte est aussi réprimé dans l’État où il a été commis ou que le lieu de commission de l’acte ne relève d’aucune juridiction pénale et
 - b. si l’auteur se trouve en Suisse et qu’il n’est pas extradé.
 
 <sup>2</sup> Le juge fixe les sanctions de sorte que l’auteur ne soit pas traité plus sévèrement qu’il ne l’aurait été en vertu du droit applicable au lieu de commission de l’acte.
@@ -117,7 +117,7 @@ a<sup>bis</sup>.[^art_5-2] actes d’ordre sexuel avec des personnes dépendante
 
 <sup>1</sup> Le présent code est applicable à quiconque commet un crime ou un délit à l’étranger, sans que soient réalisées les conditions prévues aux art. 4, 5 ou 6:
 
-- a. si l’acte est aussi réprimé dans l’Etat où il a été commis ou que le lieu de commission de l’acte ne relève d’aucune juridiction pénale;
+- a. si l’acte est aussi réprimé dans l’État où il a été commis ou que le lieu de commission de l’acte ne relève d’aucune juridiction pénale;
 - b. si l’auteur se trouve en Suisse ou qu’il est remis à la Suisse en raison de cet acte et
 - c. si, selon le droit suisse, l’acte peut donner lieu à l’extradition, mais que l’auteur n’est pas extradé.
 
@@ -223,13 +223,13 @@ Quiconque, de manière contraire au droit, est attaqué ou menacé d’une attaq
 
 <sup>2</sup> Si cet excès provient d’un état excusable d’excitation ou de saisissement causé par l’attaque, l’auteur n’agit pas de manière coupable.
 
-#### Etat de nécessité licite
+#### État de nécessité licite
 
 ##### Art. 17
 
 Quiconque commet un acte punissable pour préserver d’un danger imminent et impossible à détourner autrement un bien juridique lui appartenant ou appartenant à un tiers agit de manière licite s’il sauvegarde ainsi des intérêts prépondérants.
 
-#### Etat de nécessité excusable
+#### État de nécessité excusable
 
 ##### Art. 18
 
@@ -315,7 +315,7 @@ Les relations, qualités et circonstances personnelles particulières qui aggrav
 
 <sup>1</sup> Lorsqu’une infraction a été commise et consommée sous forme de publication par un média, l’auteur est seul punissable, sous réserve des dispositions suivantes.
 
-<sup>2</sup> Si l’auteur ne peut être découvert ou qu’il ne peut être traduit en Suisse devant un tribunal, le rédacteur responsable est punissable en vertu de l’art. 322<sup>bis</sup>. A défaut de rédacteur, la personne responsable de la publication en cause est punissable en vertu de ce même article.
+<sup>2</sup> Si l’auteur ne peut être découvert ou qu’il ne peut être traduit en Suisse devant un tribunal, le rédacteur responsable est punissable en vertu de l’art. 322<sup>bis</sup>. À défaut de rédacteur, la personne responsable de la publication en cause est punissable en vertu de ce même article.
 
 <sup>3</sup> Si la publication a eu lieu à l’insu de l’auteur ou contre sa volonté, le rédacteur ou, à défaut, la personne responsable de la publication, est punissable comme auteur de l’infraction.
 
@@ -512,7 +512,7 @@ a si une peine privative de liberté paraît justifiée pour détourner l’aute
 
 Si le condamné a subi la mise à l’épreuve avec succès, il n’exécute pas la peine prononcée avec sursis.
 
-#### Echec de la mise à l’épreuve
+#### Échec de la mise à l’épreuve
 
 ##### Art. 46
 
@@ -774,7 +774,7 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 
 <sup>6</sup> Si l’auteur a commis une infraction prévue à l’art. 64, al. 1, le délai d’épreuve peut être prolongé autant de fois qu’il le faut pour prévenir d’autres infractions de même genre.
 
-#### Echec de la mise à l’épreuve
+#### Échec de la mise à l’épreuve
 
 ##### Art. 62a
 
@@ -981,7 +981,7 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 
 <sup>2</sup> S’il refuse de s’engager ou si, par mauvaise volonté, il ne fournit pas les sûretés dans le délai fixé, le juge peut l’y astreindre en ordonnant sa détention. Cette détention ne peut excéder deux mois. Elle est exécutée comme une courte peine privative de liberté (art. 79[^art_66-1]).
 
-<sup>3</sup> S’il commet l’infraction dans les deux ans à partir du jour où il a fourni les sûretés, celles-ci sont acquises à l’Etat. En cas contraire, elles sont rendues à l’ayant droit.
+<sup>3</sup> S’il commet l’infraction dans les deux ans à partir du jour où il a fourni les sûretés, celles-ci sont acquises à l’État. En cas contraire, elles sont rendues à l’ayant droit.
 
 [^art_66-1]: Cet art. est abrogé (RO 2016 1249; FF 2012 4385). 
 
@@ -1009,7 +1009,7 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 - n. infraction intentionnelle à l’art. 116, al. 3, ou 118, al. 3, de la loi fédérale du 16 décembre 2005 sur les étrangers[^art_66a-5];
 - o. infraction à l’art. 19, al. 2, ou 20, al. 2, de la loi du 3 octobre 1951 sur les stupéfiants (LStup)[^art_66a-6].
 
-<sup>2</sup> Le juge peut exceptionnellement renoncer à une expulsion lorsque celle-ci mettrait l’étranger dans une situation personnelle grave et que les intérêts publics à l’expulsion ne l’emportent pas sur l’intérêt privé de l’étranger à demeurer en Suisse. A cet égard, il tiendra compte de la situation particulière de l’étranger qui est né ou qui a grandi en Suisse.
+<sup>2</sup> Le juge peut exceptionnellement renoncer à une expulsion lorsque celle-ci mettrait l’étranger dans une situation personnelle grave et que les intérêts publics à l’expulsion ne l’emportent pas sur l’intérêt privé de l’étranger à demeurer en Suisse. À cet égard, il tiendra compte de la situation particulière de l’étranger qui est né ou qui a grandi en Suisse.
 
 <sup>3</sup> Le juge peut également renoncer à l’expulsion si l’acte a été commis en état de défense excusable (art. 16, al. 1) ou de nécessité excusable (art. 18, al. 1).
 
@@ -1064,7 +1064,7 @@ Le juge peut expulser un étranger du territoire suisse pour une durée de trois
 - al. 2, de la loi du 26 juin 1998 sur l’asile[^art_66d-3];
 - b. lorsque d’autres règles impératives du droit international s’opposent à l’expulsion.
 
-<sup>2</sup> Lorsqu’elle prend sa décision, l’autorité cantonale compétente présume qu’une expulsion vers un Etat que le Conseil fédéral a désigné comme un Etat sûr au sens de l’art. 6a, al. 2, de la loi du 26 juin 1998 sur l’asile ne contrevient pas à l’art. 25, al. 2 et 3, de la Constitution.
+<sup>2</sup> Lorsqu’elle prend sa décision, l’autorité cantonale compétente présume qu’une expulsion vers un État que le Conseil fédéral a désigné comme un État sûr au sens de l’art. 6a, al. 2, de la loi du 26 juin 1998 sur l’asile ne contrevient pas à l’art. 25, al. 2 et 3, de la Constitution.
 
 [^art_66d-1]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373). 
 [^art_66d-2]: Erratum de la CdR de l’Ass. féd. du 21 juin 2017, publié le 11 juil. 2017 (RO 2017 3695). 
@@ -1080,7 +1080,7 @@ Le juge peut expulser un étranger du territoire suisse pour une durée de trois
 
 <sup>2</sup> Si l’auteur a commis un crime ou un délit contre un mineur ou une autre personne particulièrement vulnérable et qu’il y a lieu de craindre qu’il commette un nouvel acte de même genre dans l’exercice d’une activité professionnelle ou d’une activité non professionnelle organisée impliquant des contacts réguliers avec des mineurs ou d’autres personnes particulièrement vulnérables, le juge peut lui interdire l’exercice de cette activité pour une durée de un à dix ans.
 
-<sup>2bis</sup> Le juge peut prononcer à vie une interdiction au sens de l’al. 2 s’il est à prévoir qu’une durée de dix ans ne suffira pas pour que l’auteur ne représente plus de danger. A la demande des autorités d’exécution, il peut prolonger de cinq ans en cinq ans au plus une interdiction limitée dans le temps prononcée en vertu de l’al. 2 lorsque cette prolongation est nécessaire pour empêcher l’auteur de commettre un nouveau crime ou délit de même genre que celui qui a donné lieu à l’interdiction.[^art_67-3]
+<sup>2bis</sup> Le juge peut prononcer à vie une interdiction au sens de l’al. 2 s’il est à prévoir qu’une durée de dix ans ne suffira pas pour que l’auteur ne représente plus de danger. À la demande des autorités d’exécution, il peut prolonger de cinq ans en cinq ans au plus une interdiction limitée dans le temps prononcée en vertu de l’al. 2 lorsque cette prolongation est nécessaire pour empêcher l’auteur de commettre un nouveau crime ou délit de même genre que celui qui a donné lieu à l’interdiction.[^art_67-3]
 
 <sup>3</sup> S’il a été prononcé contre l’auteur une peine ou une mesure prévue aux art. 59 à 61, 63 ou 64 pour un des actes suivants, le juge lui interdit à vie l’exercice de toute activité professionnelle et de toute activité non professionnelle organisée impliquant des contacts réguliers avec des mineurs:
 
@@ -1236,7 +1236,7 @@ Si l’auteur a utilisé un véhicule automobile pour commettre un crime ou un d
 
 <sup>1</sup> Si l’intérêt public, l’intérêt du lésé ou l’intérêt de la personne habilitée à porter plainte l’exigent, le juge ordonne la publication du jugement aux frais du condamné.
 
-<sup>2</sup> Si l’intérêt public, l’intérêt de l’accusé acquitté ou l’intérêt de la personne libérée de toute inculpation l’exigent, le juge ordonne la publication du jugement d’acquittement ou de la décision de libération de la poursuite pénale aux frais de l’Etat ou du dénonciateur.
+<sup>2</sup> Si l’intérêt public, l’intérêt de l’accusé acquitté ou l’intérêt de la personne libérée de toute inculpation l’exigent, le juge ordonne la publication du jugement d’acquittement ou de la décision de libération de la poursuite pénale aux frais de l’État ou du dénonciateur.
 
 <sup>3</sup> La publication dans l’intérêt du lésé, de la personne habilitée à porter plainte, de l’accusé acquitté ou de la personne libérée de toute inculpation n’a lieu qu’à leur requête.
 
@@ -1270,11 +1270,11 @@ Si l’auteur a utilisé un véhicule automobile pour commettre un crime ou un d
 
 ###### Art. 71
 
-<sup>1</sup> Lorsque les valeurs patrimoniales à confisquer ne sont plus disponibles, le juge ordonne leur remplacement par une créance compensatrice de l’Etat d’un montant équivalent; elle ne peut être prononcée contre un tiers que dans la mesure où les conditions prévues à l’art. 70, al. 2, ne sont pas réalisées.
+<sup>1</sup> Lorsque les valeurs patrimoniales à confisquer ne sont plus disponibles, le juge ordonne leur remplacement par une créance compensatrice de l’État d’un montant équivalent; elle ne peut être prononcée contre un tiers que dans la mesure où les conditions prévues à l’art. 70, al. 2, ne sont pas réalisées.
 
 <sup>2</sup> Le juge peut renoncer totalement ou partiellement à la créance compensatrice s’il est à prévoir qu’elle ne serait pas recouvrable ou qu’elle entraverait sérieusement la réinsertion de la personne concernée.
 
-<sup>3</sup> L’autorité d’instruction peut placer sous séquestre, en vue de l’exécution d’une créance compensatrice, des valeurs patrimoniales appartenant à la personne concernée. Le séquestre ne crée pas de droit de préférence en faveur de l’Etat lors de l’exécution forcée de la créance compensatrice.
+<sup>3</sup> L’autorité d’instruction peut placer sous séquestre, en vue de l’exécution d’une créance compensatrice, des valeurs patrimoniales appartenant à la personne concernée. Le séquestre ne crée pas de droit de préférence en faveur de l’État lors de l’exécution forcée de la créance compensatrice.
 
 ##### Confiscation de valeurs patrimoniales d’une organisation criminelle
 
@@ -1293,7 +1293,7 @@ Le juge prononce la confiscation de toutes les valeurs patrimoniales sur lesquel
 - c. les créances compensatrices;
 - d. le montant du cautionnement préventif.
 
-<sup>2</sup> Le juge ne peut ordonner cette mesure que si le lésé cède à l’Etat une part correspondante de sa créance.
+<sup>2</sup> Le juge ne peut ordonner cette mesure que si le lésé cède à l’État une part correspondante de sa créance.
 
 <sup>3</sup> Les cantons instituent une procédure simple et rapide pour le cas où il n’est pas possible d’ordonner cette allocation dans le jugement pénal.
 
@@ -1419,7 +1419,7 @@ La détention cellulaire sous la forme de l’isolement ininterrompu d’avec le
 
 ##### Art. 79b[^art_79b-1]
 
-<sup>1</sup> A la demande du condamné, l’autorité d’exécution peut ordonner l’utilisation d’un appareil électronique fixé au condamné (surveillance électronique):
+<sup>1</sup> À la demande du condamné, l’autorité d’exécution peut ordonner l’utilisation d’un appareil électronique fixé au condamné (surveillance électronique):
 
 - a. au titre de l’exécution d’une peine privative de liberté ou d’une peine privative de liberté de substitution de 20 jours à douze mois, ou
 - b. à la place du travail externe ou du travail et logement externes, pour une durée de trois à douze mois.
@@ -1533,7 +1533,7 @@ Le détenu doit, autant que possible, pouvoir acquérir une formation et une for
 
 Si la mise à l’épreuve est subie avec succès, la libération est définitive.
 
-#### d. Echec de la mise à l’épreuve
+#### d. Échec de la mise à l’épreuve
 
 ##### Art. 89
 
@@ -1838,7 +1838,7 @@ L’action pénale et la peine se prescrivent par trois ans.
 
 <sup>4</sup> Sont des titres tous les écrits destinés et propres à prouver un fait ayant une portée juridique et tous les signes destinés à prouver un tel fait. L’enregistrement sur des supports de données et sur des supportsimages est assimilé à un écrit s’il a la même destination.
 
-<sup>5</sup> Sont des titres authentiques tous les titres émanant des membres d’une autorité, de fonctionnaires ou d’officiers publics agissant dans l’exercice de leurs fonctions. Sont exceptés les titres émanant de l’administration des entreprises économiques et des monopoles de l’Etat ou d’autres corporations ou établissements de droit public qui ont trait à des affaires de droit civil.
+<sup>5</sup> Sont des titres authentiques tous les titres émanant des membres d’une autorité, de fonctionnaires ou d’officiers publics agissant dans l’exercice de leurs fonctions. Sont exceptés les titres émanant de l’administration des entreprises économiques et des monopoles de l’État ou d’autres corporations ou établissements de droit public qui ont trait à des affaires de droit civil.
 
 <sup>6</sup> Le jour est compté à raison de vingt-quatre heures consécutives. Le mois et l’année sont comptés de quantième à quantième.
 
@@ -1934,7 +1934,7 @@ Celui qui, par négligence, aura causé la mort d’une personne sera puni d’u
 
 <sup>4</sup> Le canton désigne les cabinets et les établissements hospitaliers qui remplissent les conditions nécessaires à la pratique de l’interruption de grossesse dans les règles de l’art et au conseil approfondi de la femme enceinte.
 
-<sup>5</sup> A des fins statistiques, toute interruption de grossesse doit être annoncée à l’autorité de santé publique compétente; l’anonymat de la femme concernée est garanti et le secret médical doit être respecté.
+<sup>5</sup> À des fins statistiques, toute interruption de grossesse doit être annoncée à l’autorité de santé publique compétente; l’anonymat de la femme concernée est garanti et le secret médical doit être respecté.
 
 [^art_119-1]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1er oct. 2002 (RO 2002 2989; FF 1998 2629 4734). 
 
@@ -2467,7 +2467,7 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 ### 1. Délits contre l’honneur Diffamation
 
-#### Art 173[^art_173-1]
+#### Art.173[^art_173-1]
 
 <sup>1.</sup> Celui qui, en s’adressant à un tiers, aura accusé une personne ou jeté sur elle le soupçon de tenir une conduite contraire à l’honneur, ou de tout autre fait propre à porter atteinte à sa considération, celui qui aura propagé une telle accusation ou un tel soupçon, sera, sur plainte, puni d’une peine pécuniaire.[^art_173-2]
 
@@ -2505,7 +2505,7 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 ##### Art. 176
 
-A la diffamation et à la calomnie verbales sont assimilées la diffamation et la calomnie par l’écriture, l’image, le geste, ou par tout autre moyen.
+À la diffamation et à la calomnie verbales sont assimilées la diffamation et la calomnie par l’écriture, l’image, le geste, ou par tout autre moyen.
 
 #### Injure
 
@@ -2538,7 +2538,7 @@ A la diffamation et à la calomnie verbales sont assimilées la diffamation et l
 
 Celui qui, sans en avoir le droit, aura ouvert un pli ou colis fermé pour prendre connaissance de son contenu, celui qui, ayant pris connaissance de certains faits en ouvrant un pli ou colis fermé qui ne lui était pas destiné, aura divulgué ces faits ou en aura tiré profit, sera, sur plainte, puni d’une amende.
 
-#### Ecoute et enregistrement de conversations entre d’autres personnes
+#### Écoute et enregistrement de conversations entre d’autres personnes
 
 ##### Art. 179<sup>bis 196</sup>
 
@@ -2690,8 +2690,8 @@ La séquestration et l’enlèvement seront punis d’une peine privative de lib
 
 <sup>1</sup> Est puni d’une peine privative de liberté d’un an au moins quiconque, dans l’intention de soustraire une personne à la protection de la loi pendant une période prolongée:
 
-- a. la prive de liberté sur mandat ou avec l’assentiment d’un Etat ou d’une organisation politique, toute indication sur le sort qui lui est réservé ou sur l’endroit où elle se trouve étant ensuite refusée, ou
-- b. refuse toute indication sur le sort qui lui est réservé ou sur l’endroit où elle se trouve, sur mandat d’un Etat ou d’une organisation politique ou en enfreignant une obligation légale.
+- a. la prive de liberté sur mandat ou avec l’assentiment d’un État ou d’une organisation politique, toute indication sur le sort qui lui est réservé ou sur l’endroit où elle se trouve étant ensuite refusée, ou
+- b. refuse toute indication sur le sort qui lui est réservé ou sur l’endroit où elle se trouve, sur mandat d’un État ou d’une organisation politique ou en enfreignant une obligation légale.
 
 <sup>2</sup> Est également punissable quiconque commet l’infraction à l’étranger, s’il se trouve en Suisse et qu’il n’est pas extradé. L’art. 7, al. 4 et 5, est applicable.
 
@@ -3002,7 +3002,7 @@ Celui qui aura soustrait ou refusé de remettre un mineur au détenteur du droit
 
 <sup>3</sup> Quiconque aura fourni à un tiers des indications pour produire de telles substances ou pour fabriquer de tels installations, appareils ou objets, alors qu’il savait ou devait présumer qu’ils étaient destinés à un emploi délictueux, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
 
-### Inondation. Ecroulement
+### Inondation. Écroulement
 
 #### Art. 227
 
@@ -3139,7 +3139,7 @@ Celui qui, par bassesse de caractère, aura propagé une maladie de l’homme da
 
 <sup>2</sup> Dans les cas de très peu de gravité, la peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire.
 
-<sup>3</sup> Le délinquant est aussi punissable lorsqu’il a commis le crime à l’étranger, s’il est arrêté en Suisse et n’est pas extradé à l’étranger, et si l’acte est réprimé dans l’Etat où il a été commis.
+<sup>3</sup> Le délinquant est aussi punissable lorsqu’il a commis le crime à l’étranger, s’il est arrêté en Suisse et n’est pas extradé à l’étranger, et si l’acte est réprimé dans l’État où il a été commis.
 
 ### Falsification de la monnaie
 
@@ -3187,7 +3187,7 @@ Celui qui, par bassesse de caractère, aura propagé une maladie de l’homme da
 
 #### Art. 245
 
-<sup>1.</sup> Celui qui, dans le dessein de les employer comme authentiques ou intacts, aura contrefait ou falsifié des timbres officiels de valeur, notamment des timbres-poste, des estampilles ou des timbres-quittances, celui qui aura donné à des timbres officiels de valeur oblitérés l’apparence de timbres encore valables, pour les employer comme tels, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. Le délinquant est aussi punissable lorsqu’il a commis le délit à l’étranger, s’il est arrêté en Suisse et n’est pas extradé à l’étranger, et si l’acte est réprimé dans l’Etat où il a été commis.
+<sup>1.</sup> Celui qui, dans le dessein de les employer comme authentiques ou intacts, aura contrefait ou falsifié des timbres officiels de valeur, notamment des timbres-poste, des estampilles ou des timbres-quittances, celui qui aura donné à des timbres officiels de valeur oblitérés l’apparence de timbres encore valables, pour les employer comme tels, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. Le délinquant est aussi punissable lorsqu’il a commis le délit à l’étranger, s’il est arrêté en Suisse et n’est pas extradé à l’étranger, et si l’acte est réprimé dans l’État où il a été commis.
 
 <sup>2.</sup> Celui qui aura employé comme authentiques, intacts ou encore valables des timbres officiels de valeur faux, falsifiés ou oblitérés, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -3300,7 +3300,7 @@ Celui qui aura jeté l’alarme dans la population par la menace ou l’annonce 
 [^art_259-1]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530; FF 1980 I 1216). 
 [^art_259-2]: Introduit par le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461). 
 
-### Emeute
+### Émeute
 
 #### Art. 260
 
@@ -3310,7 +3310,7 @@ Celui qui aura jeté l’alarme dans la population par la menace ou l’annonce 
 
 ### Actes préparatoires délictueux
 
-#### Art 260<sup>bis 263</sup>
+#### Art.260<sup>bis 263</sup>
 
 <sup>1</sup> Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire quiconque prend, conformément à un plan, des dispositions concrètes d’ordre technique ou organisationnel, dont la nature et l’ampleur indiquent qu’il s’apprête à passer à l’exécution de l’un des actes suivants:
 
@@ -3365,11 +3365,11 @@ Celui qui aura vendu, loué, donné ou laissé à la disposition d’un tiers un
 
 #### Art. 260<sup>quinquies 273</sup>
 
-<sup>1</sup> Celui qui, dans le dessein de financer un acte de violence criminelle visant à intimider une population ou à contraindre un Etat ou une organisation internationale à accomplir ou à s’abstenir d’accomplir un acte quelconque, réunit ou met à disposition des fonds, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
+<sup>1</sup> Celui qui, dans le dessein de financer un acte de violence criminelle visant à intimider une population ou à contraindre un État ou une organisation internationale à accomplir ou à s’abstenir d’accomplir un acte quelconque, réunit ou met à disposition des fonds, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
 <sup>2</sup> Si l’auteur n’a fait que s’accommoder de l’éventualité que les fonds en question servent à financer un acte terroriste, il n’est pas punissable au sens de la présente disposition.
 
-<sup>3</sup> L’acte n’est pas considéré comme financement du terrorisme lorsqu’il vise à instaurer ou à rétablir un régime démocratique ou un Etat de droit, ou encore à permettre l’exercice des droits de l’homme ou la sauvegarde de ceux-ci.
+<sup>3</sup> L’acte n’est pas considéré comme financement du terrorisme lorsqu’il vise à instaurer ou à rétablir un régime démocratique ou un État de droit, ou encore à permettre l’exercice des droits de l’homme ou la sauvegarde de ceux-ci.
 
 <sup>4</sup> L’al. 1 ne s’applique pas si le financement est destiné à soutenir des actes qui ne sont pas en contradiction avec les règles du droit international applicable en cas de conflit armé.
 
@@ -3450,8 +3450,8 @@ Est puni d’une peine privative de liberté à vie ou d’une peine privative d
 - c. dispose d’une personne en s’arrogeant sur elle un droit de propriété, notamment dans le contexte de la traite d’êtres humains, de l’exploitation sexuelle ou du travail forcé;
 - d. inflige à une personne une grave privation de liberté en infraction aux règles fondamentales du droit international;
 - e. dans l’intention de soustraire une personne à la protection de la loi pendant une période prolongée:
-- 1. la prive de liberté sur mandat ou avec l’assentiment d’un Etat ou d’une organisation politique, toute indication sur le sort qui lui est réservé ou sur l’endroit où elle se trouve étant ensuite refusée,
-- 2. refuse toute indication sur le sort qui lui est réservé ou l’endroit où elle se trouve, sur mandat d’un Etat ou d’une organisation politique ou en enfreignant une obligation légale;
+- 1. la prive de liberté sur mandat ou avec l’assentiment d’un État ou d’une organisation politique, toute indication sur le sort qui lui est réservé ou sur l’endroit où elle se trouve étant ensuite refusée,
+- 2. refuse toute indication sur le sort qui lui est réservé ou l’endroit où elle se trouve, sur mandat d’un État ou d’une organisation politique ou en enfreignant une obligation légale;
 - f. inflige à une personne se trouvant sous sa garde ou sous son contrôle de grandes souffrances ou porte gravement atteinte à son intégrité corporelle ou à sa santé physique ou psychique;
 - g. viole une personne de sexe féminin, la détient alors qu’elle a été mise enceinte contre sa volonté dans l’intention de modifier la composition ethnique d’une population, contraint une personne à subir un acte sexuel d’une gravité comparable, la contraint à se prostituer ou la stérilise de force;
 - h. déporte des personnes de la région où elles se trouvent légalement ou les transfère de force;
@@ -3640,9 +3640,9 @@ La poursuite des actes visés aux titres 12<sup>bis</sup> et 12<sup>ter</sup> et
 [^art_264n-6]: RS 173.41
 [^art_264n-7]: RS 173.71
 
-## Titre 13 Crimes ou délits contre l’Etat et la défense nationale 
+## Titre 13 Crimes ou délits contre l’État et la défense nationale 
 
-### 1. Crimes ou délits contre l’Etat Haute trahison
+### 1. Crimes ou délits contre l’État Haute trahison
 
 #### Art. 265
 
@@ -3657,7 +3657,7 @@ Celui qui aura commis un acte tendant à modifier par la violence la Constitutio
 
 <sup>1.</sup> Celui qui aura commis un acte tendant à porter atteinte à l’indépendance de la Confédération ou à mettre en danger cette indépendance, ou à provoquer de la part d’une puissance étrangère, dans les affaires de la Confédération, une immixtion de nature à mettre en danger l’indépendance de la Confédération, sera puni d’une peine privative de liberté d’un an au moins.
 
-<sup>2.</sup> Celui qui aura noué des intelligences avec le gouvernement d’un Etat étranger ou avec un de ses agents dans le dessein de provoquer une guerre contre la Confédération sera puni d’une peine privative de liberté de trois ans au moins. Dans les cas graves, le juge pourra prononcer une peine privative de liberté à vie.[^art_266-1]
+<sup>2.</sup> Celui qui aura noué des intelligences avec le gouvernement d’un État étranger ou avec un de ses agents dans le dessein de provoquer une guerre contre la Confédération sera puni d’une peine privative de liberté de trois ans au moins. Dans les cas graves, le juge pourra prononcer une peine privative de liberté à vie.[^art_266-1]
 
 [^art_266-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233). 
 
@@ -3665,7 +3665,7 @@ Celui qui aura commis un acte tendant à modifier par la violence la Constitutio
 
 ##### Art. 266<sup>bis 294</sup>
 
-<sup>1</sup> Celui qui, à l’effet de provoquer ou de soutenir des entreprises ou menées de l’étranger contre la sécurité de la Suisse, sera entré en rapport avec un Etat étranger, ou avec des partis étrangers, ou avec d’autres organisations à l’étranger, ou avec leurs agents, ou aura lancé ou propagé des informations inexactes ou tendancieuses, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
+<sup>1</sup> Celui qui, à l’effet de provoquer ou de soutenir des entreprises ou menées de l’étranger contre la sécurité de la Suisse, sera entré en rapport avec un État étranger, ou avec des partis étrangers, ou avec d’autres organisations à l’étranger, ou avec leurs agents, ou aura lancé ou propagé des informations inexactes ou tendancieuses, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
 <sup>2</sup> Dans les cas graves, le juge pourra prononcer une peine privative de liberté d’un an au moins.
 
@@ -3673,7 +3673,7 @@ Celui qui aura commis un acte tendant à modifier par la violence la Constitutio
 
 ##### Art. 267
 
-<sup>1.</sup> Celui qui, intentionnellement, aura révélé ou rendu accessible à un Etat étranger ou à l’un de ses agents un secret que l’intérêt de la Confédération commandait de garder,[^art_267-1] celui qui aura falsifié, détruit, fait disparaître ou soustrait des titres ou des moyens de preuve relatifs à des rapports de droit entre la Confédération ou un canton et un Etat étranger et aura ainsi, intentionnellement, compromis des intérêts de la Confédération ou d’un canton, celui qui, en sa qualité de représentant de la Confédération, aura intentionnellement conduit au détriment de celle-ci des négociations avec un gouvernement étranger, sera puni d’une peine privative de liberté d’un an au moins.
+<sup>1.</sup> Celui qui, intentionnellement, aura révélé ou rendu accessible à un État étranger ou à l’un de ses agents un secret que l’intérêt de la Confédération commandait de garder,[^art_267-1] celui qui aura falsifié, détruit, fait disparaître ou soustrait des titres ou des moyens de preuve relatifs à des rapports de droit entre la Confédération ou un canton et un État étranger et aura ainsi, intentionnellement, compromis des intérêts de la Confédération ou d’un canton, celui qui, en sa qualité de représentant de la Confédération, aura intentionnellement conduit au détriment de celle-ci des négociations avec un gouvernement étranger, sera puni d’une peine privative de liberté d’un an au moins.
 
 <sup>2.</sup> Celui qui, intentionnellement, aura révélé ou rendu accessible au public un secret que l’intérêt de la Confédération commandait de garder, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.[^art_267-2]
 
@@ -3703,11 +3703,11 @@ Celui qui aura pénétré sur le territoire suisse contrairement au droit des ge
 
 Celui qui, par malveillance, aura enlevé, dégradé, ou aura par des actes outragé un emblème suisse de souveraineté arboré par une autorité, notamment les armes ou le drapeau de la Confédération ou d’un canton, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-#### Actes exécutés sans droit pour un Etat étranger
+#### Actes exécutés sans droit pour un État étranger
 
 ##### Art. 271[^art_271-1]
 
-<sup>1.</sup> Celui qui, sans y être autorisé, aura procédé sur le territoire suisse pour un Etat étranger à des actes qui relèvent des pouvoirs publics, celui qui aura procédé à de tels actes pour un parti étranger ou une autre organisation de l’étranger, celui qui aura favorisé de tels actes, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire et, dans les cas graves, d’une peine privative de liberté d’un an au moins.[^art_271-2]
+<sup>1.</sup> Celui qui, sans y être autorisé, aura procédé sur le territoire suisse pour un État étranger à des actes qui relèvent des pouvoirs publics, celui qui aura procédé à de tels actes pour un parti étranger ou une autre organisation de l’étranger, celui qui aura favorisé de tels actes, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire et, dans les cas graves, d’une peine privative de liberté d’un an au moins.[^art_271-2]
 
 2\.  Celui qui, en usant de violence, ruse ou menace, aura entraîné une personne à l’étranger pour la livrer à une autorité, à un parti ou à une autre organisation de l’étranger, ou pour mettre sa vie ou son intégrité corporelle en danger, sera puni d’une peine privative de liberté d’un an au moins.
 
@@ -3720,7 +3720,7 @@ Celui qui, par malveillance, aura enlevé, dégradé, ou aura par des actes outr
 
 #### Art. 272[^art_272-1]
 
-<sup>1.</sup> Celui qui, dans l’intérêt d’un Etat étranger, ou d’un parti étranger ou d’une autre organisation de l’étranger, et au préjudice de la Suisse ou de ses ressortissants, habitants ou organismes, aura pratiqué un service de renseignements politiques, ou aura organisé un tel service, celui qui aura engagé autrui pour un tel service ou favorisé de tels agissements, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+<sup>1.</sup> Celui qui, dans l’intérêt d’un État étranger, ou d’un parti étranger ou d’une autre organisation de l’étranger, et au préjudice de la Suisse ou de ses ressortissants, habitants ou organismes, aura pratiqué un service de renseignements politiques, ou aura organisé un tel service, celui qui aura engagé autrui pour un tel service ou favorisé de tels agissements, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 <sup>2.</sup> Dans les cas graves, le juge prononcera une peine privative de liberté d’un an au moins. Sera en particulier considéré comme grave le fait d’avoir incité à des actes propres à compromettre la sûreté intérieure ou extérieure de la Confédération ou d’avoir donné de fausses informations de cette nature.
 
@@ -3937,11 +3937,11 @@ Quiconque se soustrait à l’assistance de probation ordonnée par le juge ou l
 
 ## Titre 16 Crimes ou délits de nature à compromettre les relations avec l’étranger 
 
-### Outrages aux Etats étrangers
+### Outrages aux États étrangers
 
 #### Art. 296[^art_296-1]
 
-Celui qui, publiquement, aura outragé un Etat étranger dans la personne de son chef, dans son gouvernement ou dans la personne d’un de ses agents diplomatiques ou d’un de ses délégués officiels à une conférence diplomatique siégeant en Suisse ou d’un de ses représentants officiels au sein d’une institution interétatique ou de son organisation établie ou siégeant en Suisse, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+Celui qui, publiquement, aura outragé un État étranger dans la personne de son chef, dans son gouvernement ou dans la personne d’un de ses agents diplomatiques ou d’un de ses délégués officiels à une conférence diplomatique siégeant en Suisse ou d’un de ses représentants officiels au sein d’une institution interétatique ou de son organisation établie ou siégeant en Suisse, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 [^art_296-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233). 
 
@@ -3957,15 +3957,15 @@ Celui qui, publiquement, aura outragé une institution interétatique ou son org
 
 #### Art. 298
 
-Celui qui, par malveillance, aura enlevé, dégradé ou aura par des actes outragé les emblèmes de souveraineté d’un Etat étranger arborés publiquement par un représentant officiel de cet Etat, notamment ses armes ou son drapeau, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+Celui qui, par malveillance, aura enlevé, dégradé ou aura par des actes outragé les emblèmes de souveraineté d’un État étranger arborés publiquement par un représentant officiel de cet État, notamment ses armes ou son drapeau, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 ### Violation de la souveraineté territoriale étrangère
 
 #### Art. 299
 
-<sup>1.</sup> Celui qui aura violé la souveraineté territoriale d’un Etat étranger, notamment en procédant indûment à des actes officiels sur le territoire de cet Etat, celui qui aura pénétré sur le territoire d’un Etat étranger contrairement au droit des gens, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+<sup>1.</sup> Celui qui aura violé la souveraineté territoriale d’un État étranger, notamment en procédant indûment à des actes officiels sur le territoire de cet État, celui qui aura pénétré sur le territoire d’un État étranger contrairement au droit des gens, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>2.</sup> Celui qui, du territoire suisse, aura tenté de troubler par la violence l’ordre politique d’un Etat étranger sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+<sup>2.</sup> Celui qui, du territoire suisse, aura tenté de troubler par la violence l’ordre politique d’un État étranger sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 ### Actes d’hostilité contre un belligérant ou des troupes étrangères
 
@@ -3977,7 +3977,7 @@ Celui qui, du territoire neutre de la Suisse, aura entrepris ou favorisé des ac
 
 #### Art. 301
 
-<sup>1.</sup> Celui qui, sur territoire suisse, aura recueilli des renseignements militaires pour un Etat étranger au préjudice d’un autre Etat étranger ou aura organisé un tel service, celui qui aura engagé autrui dans un tel service ou favorisé de tels agissements, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+<sup>1.</sup> Celui qui, sur territoire suisse, aura recueilli des renseignements militaires pour un État étranger au préjudice d’un autre État étranger ou aura organisé un tel service, celui qui aura engagé autrui dans un tel service ou favorisé de tels agissements, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 <sup>2.</sup> La correspondance et le matériel seront confisqués.
 
@@ -3987,7 +3987,7 @@ Celui qui, du territoire neutre de la Suisse, aura entrepris ou favorisé des ac
 
 <sup>1</sup> Les crimes et les délits prévus au présent titre ne seront poursuivis que sur décision du Conseil fédéral.
 
-<sup>2</sup> Le Conseil fédéral n’ordonnera la poursuite que si la demande en est faite par le gouvernement de l’Etat étranger dans les cas prévus à l’art. 296 et par un organe de l’institution interétatique dans les cas visés à l’art. 297. En temps de service actif, il pourra ordonner la poursuite même en l’absence d’une telle requête.
+<sup>2</sup> Le Conseil fédéral n’ordonnera la poursuite que si la demande en est faite par le gouvernement de l’État étranger dans les cas prévus à l’art. 296 et par un organe de l’institution interétatique dans les cas visés à l’art. 297. En temps de service actif, il pourra ordonner la poursuite même en l’absence d’une telle requête.
 
 <sup>3</sup> Dans les cas prévus aux art. 296 et 297, l’action pénale se prescrit par deux ans.[^art_302-2]
 
@@ -4043,7 +4043,7 @@ Le cas est grave, notamment lorsque le délinquant:
 - b. agit comme membre d’une bande formée pour se livrer de manière systématique au blanchiment d’argent[^art_305-8];
 - c. réalise un chiffre d’affaires ou un gain importants en faisant métier de blanchir de l’argent.
 
-<sup>3.</sup> Le délinquant est aussi punissable lorsque l’infraction principale a été commise à l’étranger et lorsqu’elle est aussi punissable dans l’Etat où elle a été commise.[^art_305-9]
+<sup>3.</sup> Le délinquant est aussi punissable lorsque l’infraction principale a été commise à l’étranger et lorsqu’elle est aussi punissable dans l’État où elle a été commise.[^art_305-9]
 
 [^art_305-3]: Nouvelle teneur selon le ch. I 4 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 
 [^art_305-4]: RS 642.11
@@ -4082,9 +4082,9 @@ Le cas est grave, notamment lorsque le délinquant:
 
 <sup>1</sup> Celui qui, étant témoin, expert, traducteur ou interprète en justice, aura fait une déposition fausse sur les faits de la cause, fourni un constat ou un rapport faux, ou fait une traduction fausse sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
-<sup>2</sup> Si le déclarant a prêté serment ou s’il a promis solennellement de dire la vérité, la peine la peine sera une peine privative de liberté de six mois à cinq ans.[^art_307-1]
+<sup>2</sup> Si le déclarant a prêté serment ou s’il a promis solennellement de dire la vérité, la peine sera une peine privative de liberté de six mois à cinq ans.[^art_307-1]
 
-<sup>3</sup> La peine sera une peine pécuniaire si[^art_307-2] si la fausse déclaration a trait à des faits qui ne peuvent exercer aucune influence sur la décision du juge.
+<sup>3</sup> La peine sera une peine pécuniaire si[^art_307-2] la fausse déclaration a trait à des faits qui ne peuvent exercer aucune influence sur la décision du juge.
 
 [^art_307-1]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385). 
 [^art_307-2]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385). 
@@ -4303,7 +4303,7 @@ Quiconque, en tant que membre d’une autorité judiciaire ou autre, en tant que
 
 #### Art. 322<sup>septies</sup>
 
-Celui qui aura offert, promis ou octroyé un avantage indu à une personne agissant pour un Etat étranger ou une organisation internationale en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, ou en tant qu’arbitre ou militaire, en faveur de cette personne ou d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité officielle et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation, celui qui, agissant pour un Etat étranger ou une organisation internationale en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, en tant qu’arbitre ou militaire, aura sollicité, se sera fait promettre ou aura accepté, en sa faveur ou en faveur d’un tiers, un avantage indu pour l’exécution ou l’omission d’un acte en relation avec son activité officielle et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation,[^art_322-7] sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
+Celui qui aura offert, promis ou octroyé un avantage indu à une personne agissant pour un État étranger ou une organisation internationale en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, ou en tant qu’arbitre ou militaire, en faveur de cette personne ou d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité officielle et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation, celui qui, agissant pour un État étranger ou une organisation internationale en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, en tant qu’arbitre ou militaire, aura sollicité, se sera fait promettre ou aura accepté, en sa faveur ou en faveur d’un tiers, un avantage indu pour l’exécution ou l’omission d’un acte en relation avec son activité officielle et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation,[^art_322-7] sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
 [^art_322-7]: Par. 2 introduit par l’art. 2 ch. 2 de l’AF du 7 oct. 2005 (Mise en oeuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add.), en vigueur depuis le 
 
@@ -4424,17 +4424,35 @@ Celui qui, pour désigner une succursale ou un sujet inscrits au registre du com
 
 Celui qui, en sa qualité d’organe d’une institution de prévoyance en faveur du personnel, est tenu légalement de renseigner les bénéficiaires et les autorités de surveillance et ne le fait pas ou donne des renseignements contraires à la vérité sera puni d’une amende.
 
+#### Violation des obligations d’annoncer l’ayant droit économique des actions ou des parts sociales
+
 ##### Art. 327[^art_327-1]
 
-[^art_327-1]: Abrogé par l’annexe ch. 3 de la LF du 22 déc. 1999 sur l’unité monétaire et les moyens de paiement, avec effet au 1er mai 2000 (RO 2000 1144; FF 1999 6536). 
+Est puni d’une amende quiconque contrevient intentionnellement aux obligations prévues aux art. 697j, al. 1 à 4, ou 790a, al. 1 à 4, du code des obligations[^art_327-2] d’annoncer l’ayant droit économique des actions ou des parts sociales.
+
+[^art_327-1]: Nouvelle teneur selon le ch. I 2 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277). 
+[^art_327-2]: RS 220
+
+#### Violation des obligations du droit des sociétés sur la tenue de listes et registres
+
+##### Art. 327a[^art_327a-1]
+
+Est puni d’une amende quiconque, intentionnellement, ne tient pas conformément aux prescriptions l’un des registres suivants ou viole les obligations du droit des sociétés y relatives:
+
+- a. pour une société anonyme: le registre des actions au sens de l’art. 686, al. 1 à 3 et 5, du code des obligations[^art_327a-2] ou la liste des ayants droit économiques des actions au sens de l’art. 697l du code des obligations;
+- b. pour une société à responsabilité limitée: le registre des parts sociales au sens de l’art. 790, al. 1 à 3 et 5, du code des obligations ou la liste des ayants droit économiques des parts sociales au sens de l’art. 790a, al. 5, du code des obligations en relation avec l’art. 697l du code des obligations;
+- c. pour une société coopérative: la liste des associés au sens de l’art. 837, al. 1 et 2, du code des obligations;
+- d. pour une société d’investissement à capital variable (art. 36 de la loi du 23 juin 2006 sur les placements collectifs[^art_327a-3]): le registre des actionnaires entrepreneurs ou la liste des ayants droit économiques des actions d’actionnaires entrepreneurs au sens de l’art. 46, al. 3, de la loi du 23 juin 2006 sur les placements collectifs.
+
+[^art_327a-1]: Introduit par le ch. I 2 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277). 
+[^art_327a-2]: RS 220
+[^art_327a-3]: RS 951.31
 
 #### Contrefaçon de valeurs postales sans dessein de faux
 
 ##### Art. 328
 
-<sup>1.</sup> Celui qui, dans le dessein de les mettre en circulation comme facsimilés, aura contrefait des valeurs postales suisses ou étrangères sans marquer chaque pièce d’un signe la désignant comme fac-similé, celui qui aura importé ou aura mis en vente ou en circulation de tels fac-similés, sera puni d’une amende.
-
-2.[^art_328-1]  Les contrefaçons seront confisquées.
+<sup>1.</sup> Celui qui, dans le dessein de les mettre en circulation comme facsimilés, aura contrefait des valeurs postales suisses ou étrangères sans marquer chaque pièce d’un signe la désignant comme fac-similé, celui qui aura importé ou aura mis en vente ou en circulation de tels fac-similés, sera puni d’une amende. 2.[^art_328-1]  Les contrefaçons seront confisquées.
 
 [^art_328-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233). 
 
@@ -4471,9 +4489,9 @@ Celui qui n’aura pas donné l’avis prescrit aux art. 720, al. 2, 720a, et 72
 [^art_332-1]: Nouvelle teneur selon le ch. III de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
 [^art_332-2]: RS 210
 
-## Livre 3[^livre_3413-1]
+## Livre 3[^livre_3417-1]
 
-[^livre_3413-1]: Nouvelle teneur selon le ch. III de la LF du 13 déc. 2002, en vigueur depuis le
+[^livre_3417-1]: Nouvelle teneur selon le ch. III de la LF du 13 déc. 2002, en vigueur depuis le
 
 ## Entrée en vigueur et application du code pénal Titre 1 Relation entre le code pénal et les lois fédérales et cantonales 
 
@@ -4497,8 +4515,7 @@ Celui qui n’aura pas donné l’avis prescrit aux art. 720, al. 2, 720a, et 72
 
 <sup>6</sup> Jusqu’à l’adaptation des autres lois fédérales:
 
-- a. les délais de prescription de l’action pénale sont augmentés de la moitié de la durée ordinaire pour les crimes et les délits et du double de la durée ordinaire pour les contraventions;
-- b. les délais de prescription de l’action pénale pour les contraventions, qui dépassent un an sont augmentés d’une fois la durée ordinaire;
+- a. les délais de prescription de l’action pénale sont augmentés de la moitié de la durée ordinaire pour les crimes et les délits et du double de la durée ordinaire pour les contraventions; b. les délais de prescription de l’action pénale pour les contraventions, qui dépassent un an sont augmentés d’une fois la durée ordinaire;
 - c. les règles sur l’interruption et la suspension de la prescription de l’action pénale sont abrogées; est réservé l’art. 11, al. 3, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif;
 - d. la prescription de l’action pénale ne court plus si, avant son échéance, un jugement de première instance a été rendu;
 - e. les délais de prescription de la peine sont maintenus pour les crimes et les délits et augmentés de moitié pour les contraventions;
@@ -4534,9 +4551,9 @@ Lorsqu’une prescription du droit fédéral renvoie à une disposition modifié
 
 [^art_339-1]: Abrogé par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
 
-## Titre 4 Entraide en matière de police[^titre_4_entraide_en_matière_de_police417-1]
+## Titre 4 Entraide en matière de police[^titre_4_entraide_en_matière_de_police421-1]
 
-[^titre_4_entraide_en_matière_de_police417-1]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le
+[^titre_4_entraide_en_matière_de_police421-1]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le
 
 ### Art. 349[^art_349-1]
 
@@ -4556,34 +4573,34 @@ Les autorités fédérales compétentes ne sont en droit de communiquer des donn
 [^art_349a-1]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625 ; FF 2017 6565). 
 [^art_349a-2]: RS 235.3
 
-#### b. Egalité de traitement
+#### b. Égalité de traitement
 
 ##### Art. 349b[^art_349b-1]
 
-<sup>1</sup> La communication de données personnelles aux autorités compétentes des Etats qui sont liés à la Suisse par l’un des accords d’association à Schengen (Etats Schengen) ne doit pas être soumise à des règles de protection des données personnelles plus strictes que celles prévues pour la communication aux autorités pénales suisses.
+<sup>1</sup> La communication de données personnelles aux autorités compétentes des États qui sont liés à la Suisse par l’un des accords d’association à Schengen (États Schengen) ne doit pas être soumise à des règles de protection des données personnelles plus strictes que celles prévues pour la communication aux autorités pénales suisses.
 
-<sup>2</sup> Les lois spéciales qui prévoient des règles de protection des données personnelles plus strictes pour la communication de données personnelles aux autorités compétentes étrangères ne s’appliquent pas à la communication aux autorités compétentes des Etats Schengen.
+<sup>2</sup> Les lois spéciales qui prévoient des règles de protection des données personnelles plus strictes pour la communication de données personnelles aux autorités compétentes étrangères ne s’appliquent pas à la communication aux autorités compétentes des États Schengen.
 
 [^art_349b-1]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625 ; FF 2017 6565). 
 
-#### c. Communication de données personnelles à un Etat tiers ou à un organisme international
+#### c. Communication de données personnelles à un État tiers ou à un organisme international
 
 ##### Art. 349c[^art_349c-1]
 
-<sup>1</sup> Aucune donnée personnelle ne peut être communiquée à l’autorité compétente d’un Etat qui n’est pas lié à la Suisse par l’un des accords d’association à Schengen (Etat tiers) ou à un organisme international si la personnalité de la personne concernée devait s’en trouver gravement menacée, notamment du fait de l’absence d’un niveau de protection adéquat.
+<sup>1</sup> Aucune donnée personnelle ne peut être communiquée à l’autorité compétente d’un État qui n’est pas lié à la Suisse par l’un des accords d’association à Schengen (État tiers) ou à un organisme international si la personnalité de la personne concernée devait s’en trouver gravement menacée, notamment du fait de l’absence d’un niveau de protection adéquat.
 
 <sup>2</sup> Un niveau de protection adéquat est assuré par:
 
-- a. la législation de l’Etat tiers lorsque l’Union européenne l’a constaté par voie de décision;
+- a. la législation de l’État tiers lorsque l’Union européenne l’a constaté par voie de décision;
 - b. un traité international;
 - c. des garanties spécifiques.
 
 <sup>3</sup> Si l’autorité qui communique les données est une autorité fédérale, elle informe le Préposé fédéral à la protection des données et à la transparence (préposé) des catégories de communications de données personnelles effectuées sur la base de garanties spécifiques au sens de l’al. 2, let. c. Chaque communication est documentée.
 
-<sup>4</sup> En dérogation à l’al. 1, des données personnelles peuvent être communiquées à l’autorité compétente d’un Etat tiers ou à un organisme international lorsque la communication est, en l’espèce, nécessaire:
+<sup>4</sup> En dérogation à l’al. 1, des données personnelles peuvent être communiquées à l’autorité compétente d’un État tiers ou à un organisme international lorsque la communication est, en l’espèce, nécessaire:
 
 - a. pour protéger la vie ou l’intégrité corporelle de la personne concernée ou d’un tiers;
-- b. pour parer à un danger immédiat et sérieux pour la sécurité publique d’un Etat Schengen ou d’un Etat tiers;
+- b. pour parer à un danger immédiat et sérieux pour la sécurité publique d’un État Schengen ou d’un État tiers;
 - c. pour prévenir, constater ou poursuivre une infraction pour autant qu’aucun intérêt digne de protection prépondérant de la personne concernée ne s’oppose à la communication;
 - d. à l’exercice ou à la défense d’un droit devant une autorité compétente pour prévenir, constater ou poursuivre une infraction, pour autant qu’aucun intérêt digne de protection prépondérant de la personne concernée ne s’oppose à la communication.
 
@@ -4591,37 +4608,36 @@ Les autorités fédérales compétentes ne sont en droit de communiquer des donn
 
 [^art_349c-1]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625 ; FF 2017 6565). 
 
-#### d. Communication de données personnelles provenant d’un Etat Schengen à un Etat tiers ou à un organisme international
+#### d. Communication de données personnelles provenant d’un État Schengen à un État tiers ou à un organisme international
 
 ##### Art. 349d[^art_349d-1]
 
-<sup>1</sup> Les données personnelles transmises ou mises à disposition par un Etat Schengen ne peuvent être communiquées à l’autorité compétente d’un Etat tiers ou à un organisme international que si les conditions suivantes sont réunies:
+<sup>1</sup> Les données personnelles transmises ou mises à disposition par un État Schengen ne peuvent être communiquées à l’autorité compétente d’un État tiers ou à un organisme international que si les conditions suivantes sont réunies:
 
 - a. la communication est nécessaire pour prévenir, constater ou poursuivre une infraction;
-- b. l’Etat Schengen qui a transmis ou mis à disposition les données personnelles a donné son accord préalable;
+- b. l’État Schengen qui a transmis ou mis à disposition les données personnelles a donné son accord préalable;
 - c. les conditions prévues à l’art. 349c sont respectées.
 
 <sup>2</sup> En dérogation à l’al. 1, let. b, des données personnelles peuvent être communiquées si, dans le cas d’espèce, les conditions suivantes sont réunies:
 
-- a. l’accord préalable de l’Etat Schengen ne peut pas être obtenu en temps utile;
-- b. la communication est indispensable pour prévenir un danger immédiat et sérieux pour la sécurité publique d’un Etat Schengen ou d’un Etat tiers ou pour protéger les intérêts essentiels d’un Etat Schengen.
+- a. l’accord préalable de l’État Schengen ne peut pas être obtenu en temps utile;
+- b. la communication est indispensable pour prévenir un danger immédiat et sérieux pour la sécurité publique d’un État Schengen ou d’un État tiers ou pour protéger les intérêts essentiels d’un État Schengen.
 
-<sup>3</sup> L’Etat Schengen est informé sans délai des communications effectuées en vertu de l’al. 2.
+<sup>3</sup> L’État Schengen est informé sans délai des communications effectuées en vertu de l’al. 2.
 
 [^art_349d-1]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625 ; FF 2017 6565). 
 
-#### e. Communication de données personnelles à un destinataire établi dans un Etat tiers
+#### e. Communication de données personnelles à un destinataire établi dans un État tiers
 
 ##### Art. 349e[^art_349e-1]
 
-<sup>1</sup> Si des données personnelles ne peuvent pas être communiquées à l’autorité compétente d’un Etat tiers par les voies habituelles de la coopération policière, notamment dans une situation d’urgence, l’autorité compétente peut exceptionnellement les communiquer à un destinataire établi dans cet Etat lorsque les conditions suivantes sont réunies:
+<sup>1</sup> Si des données personnelles ne peuvent pas être communiquées à l’autorité compétente d’un État tiers par les voies habituelles de la coopération policière, notamment dans une situation d’urgence, l’autorité compétente peut exceptionnellement les communiquer à un destinataire établi dans cet État lorsque les conditions suivantes sont réunies: a. la communication est indispensable à l’accomplissement d’une tâche légale de l’autorité qui communique les données;
 
-- a. la communication est indispensable à l’accomplissement d’une tâche légale de l’autorité qui communique les données;
 - b. aucun intérêt digne de protection prépondérant de la personne concernée ne s’oppose à la communication.
 
 <sup>2</sup> L’autorité compétente communique les données personnelles au destinataire en lui indiquant qu’il ne peut les utiliser pour d’autres finalités que celles qu’elle a fixées.
 
-<sup>3</sup> Elle informe sans délai l’autorité compétente de l’Etat tiers de toute communication de données personnelles, pour autant que cette information soit jugée appropriée.
+<sup>3</sup> Elle informe sans délai l’autorité compétente de l’État tiers de toute communication de données personnelles, pour autant que cette information soit jugée appropriée.
 
 <sup>4</sup> Si l’autorité compétente est une autorité fédérale, elle informe sans délai le préposé des communications de données effectuées en vertu de l’al. 1.
 
@@ -4695,7 +4711,7 @@ Les autorités fédérales compétentes ne sont en droit de communiquer des donn
 
 <sup>1</sup> L’Office fédéral de la police assume les tâches d’un bureau central national au sens des statuts de l’Organisation internationale de police criminelle (INTERPOL).
 
-<sup>2</sup> Il lui appartient de procéder à des échanges d’informations entre les autorités fédérales et cantonales de poursuite pénale d’une part et les bureaux centraux nationaux d’autres Etats et le Secrétariat général d’INTERPOL d’autre part.
+<sup>2</sup> Il lui appartient de procéder à des échanges d’informations entre les autorités fédérales et cantonales de poursuite pénale d’une part et les bureaux centraux nationaux d’autres États et le Secrétariat général d’INTERPOL d’autre part.
 
 #### b. Tâches[^b_tâches-1]
 
@@ -4721,7 +4737,7 @@ Les autorités fédérales compétentes ne sont en droit de communiquer des donn
 
 <sup>2</sup> La loi fédérale du 19 juin 1992 sur la protection des données[^art_352-2] régit les échanges d’informations opérés en vue de rechercher des personnes disparues et d’identifier des inconnus de même que ceux qui sont effectués à des fins administratives.
 
-<sup>3</sup> L’Office fédéral de la police peut transmettre des informations directement aux bureaux centraux nationaux d’autres pays si l’Etat destinataire est soumis aux prescriptions d’INTERPOL en matière de protection des données.
+<sup>3</sup> L’Office fédéral de la police peut transmettre des informations directement aux bureaux centraux nationaux d’autres pays si l’État destinataire est soumis aux prescriptions d’INTERPOL en matière de protection des données.
 
 [^art_352-1]: RS 351.1
 [^art_352-2]: RS 235.1
@@ -4771,9 +4787,9 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 ### 5. Collaboration avec Europol
 
-#### a. Echange de données[^a_echange_de_données-1]
+#### a. Échange de données[^a_échange_de_données-1]
 
-[^a_echange_de_données-1]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le
+[^a_échange_de_données-1]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le
 
 ##### Art. 355a[^art_355a-1]
 
@@ -4783,7 +4799,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 <sup>3</sup> Lorsqu’il transmet des données à Europol, l’Office fédéral de la police lui notifie leur finalité ainsi que toute restriction de traitement à laquelle il est lui-même soumis par le droit fédéral ou le droit cantonal.
 
-<sup>4</sup> Les échanges de données personnelles avec Europol sont assimilés à un échange avec une autorité compétente d’un Etat Schengen (art. 349b).[^art_355a-4]
+<sup>4</sup> Les échanges de données personnelles avec Europol sont assimilés à un échange avec une autorité compétente d’un État Schengen (art. 349b).[^art_355a-4]
 
 [^art_355a-1]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Suisse et l’Office européen de police, en vigueur depuis le 1er avr. 2006 (RO 2006 1017; FF 2005 895).  
 [^art_355a-2]: Nouvelle teneur selon le ch. I 3 de l’O du 4 déc. 2009 concernant l’adaptation de disp. légales à la suite de la création du Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6921). 
@@ -4808,7 +4824,7 @@ Le Conseil fédéral est autorisé à convenir avec Europol d’une modification
 Les organes de police fédéraux et cantonaux appliquent les dispositions des accords d’association à Schengen[^art_355c-2] en conformité avec la législation nationale.
 
 [^art_355c-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 (Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin), en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593). 
-[^art_355c-2]: Ac. du 26 oct. 2004 entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avr. 2005 entre la Suisse et le Danemark portant sur la création de droits et d’obligations entre ces Etats dans le domaine de la coopération Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Suisse, l’Islande et la Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32); Prot. du 28 fév. 2008 entre la Suisse, l’UE, la CE et le Liechtenstein sur l’adhésion du Liechtenstein à l’Ac. entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311). 
+[^art_355c-2]: Ac. du 26 oct. 2004 entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avr. 2005 entre la Suisse et le Danemark portant sur la création de droits et d’obligations entre ces États dans le domaine de la coopération Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Suisse, l’Islande et la Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32); Prot. du 28 fév. 2008 entre la Suisse, l’UE, la CE et le Liechtenstein sur l’adhésion du Liechtenstein à l’Ac. entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311). 
 
 #### 5ter …
 
@@ -4839,7 +4855,7 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 
 #### Art. 362[^art_362-1]
 
-Lorsqu’une autorité d’instruction constate que des objets pornographiques (art. 197, al. 4) ont été fabriqués sur le territoire d’un Etat étranger ou qu’ils ont été importés, elle en informe immédiatement le service central institué par la Confédération en vue de la répression de la pornographie.
+Lorsqu’une autorité d’instruction constate que des objets pornographiques (art. 197, al. 4) ont été fabriqués sur le territoire d’un État étranger ou qu’ils ont été importés, elle en informe immédiatement le service central institué par la Confédération en vue de la répression de la pornographie.
 
 [^art_362-1]: Nouvelle teneur selon l’annexe ch. I de l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051). 
 
@@ -4887,8 +4903,9 @@ n.[^art_365-10] décision de non-recrutement ou d’admission au recrutement, d�
 
 o.[^art_365-12] détermination de l’aptitude à une promotion ou à une nomination dans l’armée au sens de la LAAM;
 
-p.[^art_365-13] examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM; q.[^art_365-14] décision d’exclusion du service de protection civile au sens de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^art_365-15];
+p.[^art_365-13] examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM;
 
+- q.[^art_365-14] décision d’exclusion du service de protection civile au sens de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^art_365-15];
 - r.[^art_365-16] détection à temps et prévention des menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, LRens[^art_365-17];
 - s.[^art_365-18] transmission d’informations à Europol en vertu de l’art. 355a, pour autant que les données d’Europol soient utilisées aux fins visées à la let. r;
 - t.[^art_365-19] examen des mesures d’éloignement à l’encontre d’étrangers au sens de la loi fédérale du 16 décembre 2005 sur les étrangers[^art_365-20] et préparation des décisions d’expulsion au sens de l’art. 121, al. 2, de la Constitution;
@@ -4927,8 +4944,7 @@ p.[^art_365-13] examen des motifs empêchant la remise de l’arme personnelle a
 
 - a. les jugements pour crime ou délit, pour autant qu’une peine ou une mesure ait été prononcée;
 - b. les jugements prononcés pour les contraventions au présent code ou à une autre loi fédérale désignées dans une ordonnance du Conseil fédéral;
-- c. les communications provenant de l’étranger qui concernent des jugements prononcés à l’étranger et donnent lieu à une inscription en vertu du présent code;
-- d. les faits qui entraînent une modification des inscriptions portées au casier.
+- c. les communications provenant de l’étranger qui concernent des jugements prononcés à l’étranger et donnent lieu à une inscription en vertu du présent code; d. les faits qui entraînent une modification des inscriptions portées au casier.
 
 <sup>3</sup> Les jugements concernant les mineurs ayant commis un crime ou un délit sont inscrits dans le casier judiciaire lorsqu’une des peines ou mesures suivantes a été prononcée:
 
@@ -4967,7 +4983,7 @@ c. l’Office fédéral de la police, dans le cadre des enquêtes de police judi
 
 d. le Groupement Défense[^art_367-3];
 
-e.[^art_367-4] le Secrétariat d’Etat aux migrations[^art_367-5];
+e.[^art_367-4] le Secrétariat d’État aux migrations[^art_367-5];
 
 f.[^art_367-6] …
 
@@ -5001,7 +5017,7 @@ m.[^art_367-14] le SRC.
 - b. les mesures entraînant une privation de liberté;
 - c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^art_367-21]
 
-<sup>2quinquies</sup> Le service fédéral responsable du casier judiciaire communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2<sup>quater</sup>. Si l’Etat-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service chargé du casier judiciaire transmet les données relatives aux peines prononcées.[^art_367-22]
+<sup>2quinquies</sup> Le service fédéral responsable du casier judiciaire communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2<sup>quater</sup>. Si l’État-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service chargé du casier judiciaire transmet les données relatives aux peines prononcées.[^art_367-22]
 
 <sup>2sexies</sup> La communication et le constat visés à l’al. 2<sup>quinquies</sup> peuvent être effectués par une interface entre le Système d’information sur le personnel de l’armée (SIPA) et le casier judiciaire.[^art_367-23]
 
@@ -5061,15 +5077,16 @@ m.[^art_367-14] le SRC.
 
 #### Art. 368
 
-L’autorité fédérale compétente peut communiquer à l’Etat dont le condamné est ressortissant les inscriptions portées au casier judiciaire.
+L’autorité fédérale compétente peut communiquer à l’État dont le condamné est ressortissant les inscriptions portées au casier judiciaire.
 
-### Elimination de l’inscription
+### Élimination de l’inscription
 
 #### Art. 369
 
 <sup>1</sup> Les jugements qui prononcent une peine privative de liberté sont éliminés d’office lorsqu’il s’est écoulé, dès la fin de la durée de la peine fixée par le jugement:[^art_369-1]
 
-- a. 20 ans en cas de peine privative de liberté de cinq ans au moins; b. quinze ans en cas de peine privative de liberté de un an ou plus, mais de moins de cinq ans;
+- a. 20 ans en cas de peine privative de liberté de cinq ans au moins;
+- b. quinze ans en cas de peine privative de liberté de un an ou plus, mais de moins de cinq ans;
 - c. dix ans en cas de peine privative de liberté de moins d’un an;
 - d.[^art_369-2] dix ans en cas de privation de liberté selon l’art. 25 DPMin[^art_369-3].
 
@@ -5119,7 +5136,7 @@ L’autorité fédérale compétente peut communiquer à l’Etat dont le condam
 [^art_369-13]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905). 
 [^art_369-14]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425). 
 
-### Elimination des jugements prononçant une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique
+### Élimination des jugements prononçant une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique
 
 #### Art. 369a[^art_369a-1]
 
@@ -5251,7 +5268,7 @@ Une fois passée en force, toute décision rendue en vertu des législations pé
 
 <sup>2</sup> L’assistance de probation incombe en règle générale au canton dans lequel la personne prise en charge a son domicile.
 
-### 5. Etablissements d’exécution des peines et des mesures Obligation des cantons de les créer et de les exploiter
+### 5. Établissements d’exécution des peines et des mesures Obligation des cantons de les créer et de les exploiter
 
 #### Art. 377
 
@@ -5278,7 +5295,7 @@ Une fois passée en force, toute décision rendue en vertu des législations pé
 
 <sup>2</sup> Les cantons s’informent réciproquement des particularités de leurs établissements, notamment des possibilités de prise en charge, de traitement et de travail qu’ils offrent; ils collaborent pour la répartition des détenus.
 
-#### Etablissements privés
+#### Établissements privés
 
 ##### Art. 379
 
@@ -5302,9 +5319,9 @@ Une fois passée en force, toute décision rendue en vertu des législations pé
 
 [^art_380-1]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385). 
 
-## Titre 7a[^titre_7a553-1]
+## Titre 7a[^titre_7a557-1]
 
-[^titre_7a553-1]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869). 
+[^titre_7a557-1]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869). 
 
 ## Responsabilité en cas de levée de l’internement à vie
 
@@ -5484,7 +5501,7 @@ Le présent code entre en vigueur le 1<sup>er</sup> janvier 1942.
 
 <sup>3</sup> Les inscriptions radiées en vertu de l’ancien droit n’apparaissent plus dans les extraits du casier judiciaire destinés aux particuliers.[^dispositions_finales_de_la_modification_-11]
 
-4\. Etablissements d’exécution des mesures
+4\. Établissements d’exécution des mesures
 
 Les cantons doivent créer des établissements pour l’exécution des mesures visées aux art. 59, al. 3, et 64, al. 3, dans les dix ans qui suivent l’entrée en vigueur des présentes modifications.
 
@@ -5529,7 +5546,7 @@ Il ne peut y avoir de sursis à l’exécution d’une peine (art. 42, al. 1) qu
 
 Crimes ou délits commis en Suisse Art. 3
 
-Crimes ou délits commis à l’étranger contre l’Etat Art. 4
+Crimes ou délits commis à l’étranger contre l’État Art. 4
 
 Infractions commises à l’étranger sur des mineurs Art. 5
 
@@ -5563,9 +5580,9 @@ Légitime défense Art. 15
 
 Défense excusable Art. 16
 
-Etat de nécessité licite Art. 17
+État de nécessité licite Art. 17
 
-Etat de nécessité excusable Art. 18
+État de nécessité excusable Art. 18
 
 Irresponsabilité et responsabilité restreinte Art. 19
 
@@ -5579,7 +5596,9 @@ Punissabilité de la tentative Art. 22
 
 Désistement et repentir actif Art. 23
 
-- 5. Participation Instigation Art. 24
+- 5. Participation
+
+Instigation Art. 24
 
 Complicité Art. 25
 
@@ -5632,12 +5651,13 @@ Délai d’épreuve Art. 44
 
 Succès de la mise à l’épreuve Art. 45
 
-Echec de la mise à l’épreuve Art. 46
+Échec de la mise à l’épreuve Art. 46
 
 ## Section 3 Fixation de la peine
 
-- 1. Principe Art. 47
-- 2. Atténuation de la peine Circonstances atténuantes Art. 48
+- 1. Principe Art. 47 2. Atténuation de la peine
+
+Circonstances atténuantes Art. 48
 
 Effets de l’atténuation Art. 48a
 
@@ -5683,7 +5703,7 @@ Mesures applicables aux jeunes adultes Art. 61
 
 Libération conditionnelle Art. 62
 
-Echec de la mise à l’épreuve Art. 62a
+Échec de la mise à l’épreuve Art. 62a
 
 Libération définitive Art. 62b
 
@@ -5703,9 +5723,9 @@ Exécution de la peine privative de liberté suspendue Art. 63b
 
 Conditions et exécution Art. 64
 
-Levée et libération Art. 64a
+Levée et libération Art. 64a Examen de la libération Art. 64b
 
-Examen de la libération Art. 64b Examen de la libération de l’internement à vie et libération conditionnelle Art. 64c
+Examen de la libération de l’internement à vie et libération conditionnelle Art. 64c
 
 - 5. Changement de sanction Art. 65
 
@@ -5759,9 +5779,9 @@ Art. 73
 - 1. Principes Art. 74
 - 2. Exécution des peines privatives de liberté
 
-Principes Art. 75
+Principes Art. 75 Mesures particulières de sécurité Art. 75a
 
-Mesures particulières de sécurité Art. 75a Lieu de l’exécution des peines privatives de liberté Art. 76
+Lieu de l’exécution des peines privatives de liberté Art. 76
 
 Exécution ordinaire Art. 77
 
@@ -5794,7 +5814,7 @@ Libération conditionnelle
 - a. Octroi Art. 86
 - b. Délai d’épreuve Art. 87
 - c. Succès de la mise à l’épreuve Art. 88
-- d. Echec de la mise à l’épreuve Art. 89
+- d. Échec de la mise à l’épreuve Art. 89
 - 3. Exécution des mesures Art. 90
 - 4. Dispositions communes
 
@@ -5812,7 +5832,7 @@ Règles de conduite Art. 94
 
 Dispositions communes Art. 95
 
-Art. 96 Assistance sociale
+Assistance sociale Art. 96
 
 ## Titre 6 Prescription
 
@@ -5822,9 +5842,9 @@ Délais Art. 97
 
 Point de départ Art. 98
 
-- 2. Prescription de la peine
+- 2. Prescription de la peine Délais Art. 99
 
-Délais Art. 99 Point de départ Art. 100
+Point de départ Art. 100
 
 - 3. Imprescriptibilité Art. 101
 
@@ -5890,9 +5910,9 @@ Lésions corporelles graves Art. 122
 
 Lésions corporelles simples Art. 123
 
-Mutilation d’organes génitaux féminins Art. 124
+Mutilation d’organes génitaux féminins Art. 124 Lésions corporelles par négligence Art. 125
 
-Lésions corporelles par négligence Art. 125 Voies de fait Art. 126
+Voies de fait Art. 126
 
 - 4. Mise en danger de la vie ou de la santé d’autrui
 
@@ -5956,9 +5976,9 @@ Obtention frauduleuse d’une prestation Art. 150
 
 Fabrication et mise sur le marché d’équipements servant à Art. 150bis décoder frauduleusement des services cryptés
 
-Atteinte astucieuse aux intérêts pécuniaires d’autrui Art. 151
+Atteinte astucieuse aux intérêts pécuniaires d’autrui Art. 151 Faux renseignements sur des entreprises commerciales Art. 152
 
-Faux renseignements sur des entreprises commerciales Art. 152 Fausses communications aux autorités chargées du registre du commerce Art. 153
+Fausses communications aux autorités chargées du registre du commerce Art. 153
 
 Abrogé Art. 154
 
@@ -6011,7 +6031,7 @@ Art. 172ter Infractions d’importance mineure
 
 - 1. Délits contre l’honneur
 
-Diffamation Art 173
+Diffamation Art.173
 
 Calomnie Art. 174
 
@@ -6021,11 +6041,11 @@ Disposition commune Art. 176
 
 Injure Art. 177
 
-Prescription Art. 178
+Prescription Art. 178 2. Infractions contre le domaine secret ou le domaine privé
 
-- 2. Infractions contre le domaine secret ou le domaine privé Violation de secrets privés Art. 179
+Violation de secrets privés Art. 179
 
-Ecoute et enregistrement de conversations entre d’autres Art. 179bis personnes
+Écoute et enregistrement de conversations entre d’autres Art. 179bis personnes
 
 Art. 179ter Enregistrement non autorisé de conversations
 
@@ -6081,7 +6101,9 @@ Actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenue
 
 Abus de la détresse Art. 193
 
-Exhibitionnisme Art. 194 3. Exploitation de l’activité sexuelle
+Exhibitionnisme Art. 194
+
+- 3. Exploitation de l’activité sexuelle
 
 Encouragement à la prostitution Art. 195
 
@@ -6134,7 +6156,7 @@ Danger imputable à l’énergie nucléaire, à la radioactivité et aux Art. 22
 
 Art. 226ter Actes préparatoires punissables
 
-Inondation. Ecroulement Art. 227
+Inondation. Écroulement Art. 227
 
 Dommages aux installations électriques, travaux hydrauliques et ouvrages de protection Art. 228
 
@@ -6210,9 +6232,9 @@ Menaces alarmant la population Art. 258
 
 Provocation publique au crime ou à la violence Art. 259
 
-Emeute Art. 260
+Émeute Art. 260
 
-Art 260bis Actes préparatoires délictueux
+Art.260bis Actes préparatoires délictueux
 
 Art. 260ter Organisation criminelle
 
@@ -6253,8 +6275,7 @@ Crimes contre l’humanité Art. 264a
 - a. Attaque contre des civils ou des biens de caractère civil Art. 264d
 - b. Traitement médical immotivé, atteinte au droit à l’autodétermination sexuelle ou à la dignité de la personne Art. 264e
 - c. Recrutement ou utilisation d’enfants soldats Art. 264f
-- d. Méthodes de guerre prohibées Art. 264g
-- e. Utilisation d’armes prohibées Art. 264h
+- d. Méthodes de guerre prohibées Art. 264g e. Utilisation d’armes prohibées Art. 264h
 - 4. Rupture d’un armistice ou de la paix. Délit contre un parlementaire. Retardement du rapatriement de prisonniers de guerre Art. 264i
 - 5. Autres infractions au droit international humanitaire Art. 264j
 
@@ -6268,9 +6289,9 @@ Actes commis à l’étranger Art. 264m
 
 Art. 264n Exclusion de l’immunité relative
 
-## Titre 13 Crimes ou délits contre l’Etat et la défense nationale 
+## Titre 13 Crimes ou délits contre l’État et la défense nationale 
 
-- 1. Crimes ou délits contre l’Etat
+- 1. Crimes ou délits contre l’État
 
 Haute trahison Art. 265
 
@@ -6286,7 +6307,7 @@ Violation de la souveraineté territoriale de la Suisse Art. 269
 
 Atteinte aux emblèmes suisses Art. 270
 
-Actes exécutés sans droit pour un Etat étranger Art. 271
+Actes exécutés sans droit pour un État étranger Art. 271
 
 - 2. Espionnage
 
@@ -6314,7 +6335,9 @@ Entraver le service militaire Art. 278
 
 ## Titre 14 Délits contre la volonté populaire
 
-Violences Art. 279 Atteinte au droit de vote Art. 280
+Violences Art. 279
+
+Atteinte au droit de vote Art. 280
 
 Corruption électorale Art. 281
 
@@ -6352,7 +6375,7 @@ Non-respect de l’assistance de probation ou des règles de conduite Art. 295
 
 ## Titre 16 Crimes ou délits de nature à compromettre les relations avec l’étranger 
 
-Outrages aux Etats étrangers Art. 296
+Outrages aux États étrangers Art. 296
 
 Outrages à des institutions interétatiques Art. 297
 
@@ -6362,7 +6385,7 @@ Violation de la souveraineté territoriale étrangère Art. 299
 
 Actes d’hostilité contre un belligérant ou des troupes étrangères Art. 300
 
-Espionnage militaire au préjudice d’un Etat étranger Art. 301
+Espionnage militaire au préjudice d’un État étranger Art. 301
 
 Art. 302 Poursuite
 
@@ -6370,11 +6393,11 @@ Art. 302 Poursuite
 
 Dénonciation calomnieuse Art. 303
 
-Induire la justice en erreur Art. 304
+Induire la justice en erreur Art. 304 Entrave à l’action pénale Art. 305
 
-Entrave à l’action pénale Art. 305
+Art. 305bis Blanchiment d’argent
 
-Art. 305bis Blanchiment d’argent Défaut de vigilance en matière d’opérations financières et droit Art. 305ter de communication
+Défaut de vigilance en matière d’opérations financières et droit Art. 305ter de communication
 
 Fausse déclaration d’une partie en justice Art. 306
 
@@ -6428,11 +6451,10 @@ Art. 322quater Corruption passive
 
 Art. 322quinquies Octroi d’un avantage
 
-Art. 322sexies Acceptation d’un avantage
+Art. 322sexies Acceptation d’un avantage Art. 322septies
 
-Art. 322septies
-
-- 2. Corruption d’agents publics étrangers 3. Corruption privée
+- 2. Corruption d’agents publics étrangers
+- 3. Corruption privée
 
 Art. 322octies Corruption privée active
 
@@ -6464,7 +6486,9 @@ Contravention aux dispositions concernant les raisons de com- Art. 326ter merce 
 
 Faux renseignements émanant d’une institution de prévoyance Art. 326quater en faveur du personnel
 
-Abrogé Art. 327
+Violation des obligations d’annoncer l’ayant droit économique des actions ou des parts sociales Art. 327
+
+Violation des obligations du droit des sociétés sur la tenue de listes et registres Art. 327a
 
 Contrefaçon de valeurs postales sans dessein de faux Art. 328
 
@@ -6500,10 +6524,10 @@ Abrogé Art. 349
 
 - 1. Protection des données personnelles
 - a. Bases juridiques Art. 349a
-- b. Egalité de traitement Art. 349b
-- c. Communication de données personnelles à un Etat tiers ou à un organisme international Art. 349c
-- d. Communication de données personnelles provenant d’un Etat Schengen à un Etat tiers ou à un organisme international Art. 349d
-- e. Communication de données personnelles à un destinataire établi dans un Etat tiers Art. 349e
+- b. Égalité de traitement Art. 349b
+- c. Communication de données personnelles à un État tiers ou à un organisme international Art. 349c
+- d. Communication de données personnelles provenant d’un État Schengen à un État tiers ou à un organisme international Art. 349d
+- e. Communication de données personnelles à un destinataire établi dans un État tiers Art. 349e
 - f. Exactitude des données personnelles Art. 349f
 - g. Vérification de la licéité du traitement Art. 349g
 - h. Enquête Art. 349h
@@ -6515,10 +6539,8 @@ Abrogé Art. 349
 - 3. Collaboration à des fins d’identification de personnes Art. 354
 - 4. … Art. 355
 - 5. Collaboration avec Europol
-- a. Echange de données Art. 355a
-- b. Extension du mandat Art. 355b
-
-5bis. Coopération dans le cadre des accords d’association à Schengen.
+- a. Échange de données Art. 355a
+- b. Extension du mandat Art. 355b 5bis. Coopération dans le cadre des accords d’association à Schengen.
 
 Droit applicable. Art. 355c
 
@@ -6548,9 +6570,9 @@ Traitement et consultation des données Art. 367
 
 Communication de faits donnant lieu à une inscription Art. 368
 
-Elimination de l’inscription Art. 369
+Élimination de l’inscription Art. 369
 
-Elimination des jugements prononçant une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique Art. 369a
+Élimination des jugements prononçant une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique Art. 369a
 
 Droit de consultation Art. 370
 
@@ -6569,13 +6591,13 @@ Attribution du produit Art. 374
 
 - 3. Travail d’intérêt général Art. 375
 - 4. Assistance de probation Art. 376
-- 5. Etablissements d’exécution des peines et des mesures
+- 5. Établissements d’exécution des peines et des mesures
 
 Obligation des cantons de les créer et de les exploiter Art. 377
 
 Collaboration intercantonale Art. 378
 
-Etablissements privés Art. 379
+Établissements privés Art. 379
 
 Frais Art. 380
 
@@ -6594,7 +6616,10 @@ Recours en grâce Art. 382
 Effet Art. 383
 
 - 2. Amnistie Art. 384
-- 3. Révision Art. 385
+
+Art. 385
+
+- 3. Révision
 
 ## Titre 9 Mesures préventives, dispositions complémentaires et dispositions transitoires générales 
 
