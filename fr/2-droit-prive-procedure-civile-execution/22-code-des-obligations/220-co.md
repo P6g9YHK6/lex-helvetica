@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20191101/fr"
-version_date: "2019-11-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20200101/fr"
+version_date: "2020-01-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er novembre 2019)
+du 30 mars 1911 (Etat le 1er janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -163,7 +163,7 @@ Lorsque la loi exige qu’un contrat soit fait en la forme écrite, cette règle
 
 <sup>2</sup> …[^art_13-1]
 
-[^art_13-1]: Abrogé par le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique, avec effet au 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^art_13-1]: Abrogé par l’annexe ch. 2 de la LF du 19 déc. 2003 sur la signature électronique, avec effet au 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
 
 ###### c. Signature
 
@@ -178,7 +178,7 @@ Lorsque la loi exige qu’un contrat soit fait en la forme écrite, cette règle
 <sup>3</sup> La signature des aveugles ne les oblige que si elle a été dûment légalisée, ou s’il est établi qu’ils ont connu le texte de l’acte au moment de signer.
 
 [^art_14-1]: RS 943.03
-[^art_14-2]: Introduit par le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique (RO 2004 5085; FF 2001 5423). Nouvelle teneur selon le ch. II 4 de l’annexe à la LF du 18 mars 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4651; FF 2014 957).
+[^art_14-2]: Introduit par l’annexe ch. 2 de la LF du 19 déc. 2003 sur la signature électronique (RO 2004 5085; FF 2001 5423). Nouvelle teneur selon l’annexe ch. II 4 de la LF du 18 mars 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4651; FF 2014 957).
 
 ###### d. Marques pouvant remplacer la signature
 
@@ -375,7 +375,7 @@ Les règles concernant l’erreur s’appliquent par analogie, lorsque la volont
 
 <sup>3</sup> Les droits personnels des parties l’une envers l’autre demeurent réservés.
 
-[^art_35-1]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_35-1]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ###### c. Restitution du titre constatant les pouvoirs
 
@@ -430,11 +430,13 @@ Sont réservées les dispositions spéciales sur les pouvoirs des représentants
 - a. le fournisseur de biens ou de services a agi dans le cadre d’une activité professionnelle ou commerciale et que
 - b. la prestation de l’acquéreur dépasse 100 francs.
 
-<sup>2</sup> Ces dispositions ne sont pas applicables aux contrats d’assurance.
+<sup>2</sup> Ces dispositions ne sont applicables ni aux contrats d’assurance ni aux actes juridiques conclus par des établissements financiers ou par des banques dans le cadre de contrats de prestations financières existants au sens de la loi fédérale du 15 juin 2018 sur les services financiers[^art_40a-2].[^art_40a-3]
 
 <sup>3</sup> En cas de modification importante du pouvoir d’achat de la monnaie, le Conseil fédéral adapte en conséquence le montant indiqué à l’al. 1, let. b.
 
 [^art_40a-1]: Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er juil. 1991 (RO 1991 846; FF 1986 II 360).
+[^art_40a-2]: RS 950.1
+[^art_40a-3]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
 
 ###### II. Principe
 
@@ -515,7 +517,7 @@ L’acquéreur ne peut invoquer son droit de révocation:
 
 ##### Art. 40*g*[^art_40g-1]
 
-[^art_40g-1]: Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er juil. 1991 (RO 1991 846; FF 1986 II 360). Abrogé par le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_40g-1]: Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er juil. 1991 (RO 1991 846; FF 1986 II 360). Abrogé par l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 
 ##### A. Principes généraux
 
@@ -587,7 +589,7 @@ L’acquéreur ne peut invoquer son droit de révocation:
 
 Le juge peut, en tenant compte de circonstances particulières, allouer à la victime de lésions corporelles ou, en cas de mort d’homme, à la famille une indemnité équitable à titre de réparation morale.
 
-###### 2. …
+###### 2. ...
 
 ###### Art. 48[^art_48-1]
 
@@ -602,7 +604,7 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 <sup>2</sup> Le juge peut substituer ou ajouter à l’allocation de cette indemnité un autre mode de réparation.
 
 [^art_49-1]: Nouvelle teneur selon le ch. II 1 de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
-[^art_49-2]: Dans le texte allemand «… *und diese nicht anders wiedergutgemacht worden ist*» et dans le texte italien «… *e questa non sia stata riparata in altro modo*…» (… et que le préjudice subi n’ait pas été réparé autrement …).
+[^art_49-2]: Dans le texte allemand «... *und diese nicht anders wiedergutgemacht worden ist*» et dans le texte italien «... *e questa non sia stata riparata in altro modo*...» (... et que le préjudice subi n’ait pas été réparé autrement ...).
 
 ###### VI. Responsabilité plurale
 
@@ -710,18 +712,24 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 <sup>3</sup> Le Conseil fédéral arrête les mesures de sécurité à prendre au sens de l’al. 2.
 
-[^art_59a-1]: Introduit par le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique (RO 2004 5085; FF 2001 5423). Nouvelle teneur selon le ch. II 4 de l’annexe à la LF du 18 mars 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4651; FF 2014 957).
+[^art_59a-1]: Introduit par l’annexe ch. 2 de la LF du 19 déc. 2003 sur la signature électronique (RO 2004 5085; FF 2001 5423). Nouvelle teneur selon l’annexe ch. II 4 de la LF du 18 mars 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4651; FF 2014 957).
 [^art_59a-2]: RS 943.03
 
 ##### G. Prescription
 
 ###### Art. 60
 
-<sup>1</sup> L’action en dommages-intérêts ou en paiement d’une somme d’argent à titre de réparation morale se prescrit par un an à compter du jour où la partie lésée a eu connaissance du dommage ainsi que de la personne qui en est l’auteur, et, dans tous les cas, par dix ans dès le jour où le fait dommageable s’est produit.
+<sup>1</sup> L’action en dommages-intérêts ou en paiement d’une somme d’argent à titre de réparation morale se prescrit par trois ans à compter du jour où la partie lésée a eu connaissance du dommage ainsi que de la personne tenue à réparation et, dans tous les cas, par dix ans à compter du jour où le fait dommageable s’est produit ou a cessé.[^art_60-1]
 
-<sup>2</sup> Toutefois, si les dommages-intérêts dérivent d’un acte punissable soumis par les lois pénales à une prescription de plus longue durée, cette prescription s’applique à l’action civile.
+<sup>1bis</sup> En cas de mort d’homme ou de lésions corporelles, elle se prescrit par trois ans à compter du jour où la partie lésée a eu connaissance du dommage ainsi que de la personne tenue à réparation et, dans tous les cas, par vingt ans à compter du jour où le fait dommageable s’est produit ou a cessé.[^art_60-2]
+
+<sup>2</sup> Si le fait dommageable résulte d’un acte punissable de la personne tenue à réparation, elle se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale, nonobstant les alinéas précédents. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.[^art_60-3]
 
 <sup>3</sup> Si l’acte illicite a donné naissance à une créance contre la partie lésée, celle-ci peut en refuser le paiement lors même que son droit d’exiger la réparation du dommage serait atteint par la prescription.
+
+[^art_60-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^art_60-2]: Introduit par le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^art_60-3]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 
 ##### H. Responsabilité des fonctionnaires et employés publics
 
@@ -781,9 +789,11 @@ Il n’y a pas lieu à répétition de ce qui a été donné en vue d’atteindr
 
 ###### Art. 67
 
-<sup>1</sup> L’action pour cause d’enrichissement illégitime se prescrit par un an à compter du jour où la partie lésée a eu connaissance de son droit de répétition, et, dans tous les cas, par dix ans dès la naissance de ce droit.
+<sup>1</sup> L’action pour cause d’enrichissement illégitime se prescrit par trois ans à compter du jour où la partie lésée a eu connaissance de son droit de répétition et, dans tous les cas, par dix ans à compter de la naissance de ce droit.[^art_67-1]
 
 <sup>2</sup> Si l’enrichissement consiste en une créance contre la partie lésée, celle-ci peut en refuser le paiement lors même que ses droits seraient atteints par la prescription.
+
+[^art_67-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 
 ### Titre deuxième: De l’effet des obligations
 
@@ -942,7 +952,7 @@ Celui qui poursuit l’exécution d’un contrat bilatéral doit avoir exécuté
 
 <sup>2</sup> Si la dette est exprimée dans une monnaie qui n’est pas la monnaie du pays du lieu de paiement, elle peut être acquittée en monnaie du pays au cours du jour de l’échéance, à moins que l’exécution littérale du contrat n’ait été stipulée par les mots «valeur effective» ou par quelqu’autre complément analogue.
 
-[^art_84-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 déc. 1999 sur l’unité monétaire et les moyens de paiement, en vigueur depuis le 1er mai 2000 (RO 2000 1144; FF 1999 6536).
+[^art_84-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 22 déc. 1999 sur l’unité monétaire et les moyens de paiement, en vigueur depuis le 1er mai 2000 (RO 2000 1144; FF 1999 6536).
 
 ###### II. Imputation
 
@@ -1022,7 +1032,7 @@ Le créancier est en demeure lorsqu’il refuse sans motif légitime d’accepte
 
 <sup>2</sup> Le juge décide du lieu de la consignation; toutefois les marchandises peuvent, même sans décision du juge, être consignées dans un entrepôt.[^art_92-1]
 
-[^art_92-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_92-1]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 
 ###### b. Droit de vendre
 
@@ -1068,7 +1078,7 @@ Le débiteur est autorisé à consigner ou à se départir du contrat, comme dan
 
 [^art_97-1]: RS 281.1
 [^art_97-2]: RS 272
-[^art_97-3]: Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_97-3]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 ###### 2. Obligations de faire et de ne pas faire
 
@@ -1112,7 +1122,7 @@ Le débiteur est autorisé à consigner ou à se départir du contrat, comme dan
 
 <sup>3</sup> Si le créancier est au service du débiteur, ou si la responsabilité résulte de l’exercice d’une industrie concédée par l’autorité, le débiteur ne peut s’exonérer conventionnellement que de la responsabilité découlant d’une faute légère.
 
-[^art_101-1]: Nouvelle teneur selon le ch. II art. 1 ch. 3 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972. Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
+[^art_101-1]: Nouvelle teneur selon le ch. II art. 1 ch. 3 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
 
 ##### B. Demeure du débiteur
 
@@ -1371,6 +1381,14 @@ Se prescrivent par cinq ans:
 
 [^art_128-1]: Nouvelle teneur selon le ch. II art. 1 ch. 4 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
 
+###### 2*a*. Vingt ans
+
+###### Art. 128*a*[^art_128a-1]
+
+En cas de mort d’homme ou de lésions corporelles résultant d’une faute contractuelle, l’action en dommages-intérêts ou en paiement d’une somme d’argent à titre de réparation morale se prescrit par trois ans à compter du jour où la partie lésée a eu connaissance du dommage et, dans tous les cas, par vingt ans à compter du jour où le fait dommageable s’est produit ou a cessé.
+
+[^art_128a-1]: Introduit par le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+
 ###### 3. Délais péremptoires
 
 ###### Art. 129
@@ -1421,16 +1439,21 @@ La prescription de la créance principale entraîne celle des intérêts et autr
 - 3bis. [^art_134-3] à l’égard des créances des partenaires enregistrés l’un contre l’autre, pendant le partenariat;
 - 4. [^art_134-4] à l’égard des créances des travailleurs contre l’employeur, lorsqu’ils vivent dans son ménage, pendant la durée des rapports de travail;
 - 5. tant que le débiteur est usufruitier de la créance;
-- 6. tant qu’il est impossible de faire valoir la créance devant un tribunal suisse.
+- 6. [^art_134-5] tant qu’il est impossible, pour des raisons objectives, de faire valoir la créance devant un tribunal;
+- 7. [^art_134-6] à l’égard des créances et dettes de la succession, pendant l’inventaire;
+- 8. [^art_134-7] pendant les discussions en vue d’une transaction, pendant une médiation ou pendant toute autre procédure extrajudiciaire visant la résolution d’un litige, si les parties en sont convenues par écrit.
 
 <sup>2</sup> La prescription commence à courir, ou reprend son cours, dès l’expiration du jour où cessent les causes qui la suspendent.
 
 <sup>3</sup> Sont réservées les dispositions spéciales de la loi sur la poursuite et la faillite.
 
-[^art_134-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^art_134-2]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_134-3]: Introduit par le ch. 11 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_134-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_134-2]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_134-3]: Introduit par l’annexe ch. 11 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^art_134-4]: Nouvelle teneur selon le ch. II art. 1 ch. 5 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249). Voir aussi les disp. fin. et trans. tit. X à la fin du texte.
+[^art_134-5]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^art_134-6]: Introduit par le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^art_134-7]: Introduit par le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 
 ##### IV. Interruption
 
@@ -1443,17 +1466,21 @@ La prescription est interrompue:
 - 1. lorsque le débiteur reconnaît la dette, notamment en payant des intérêts ou des acomptes, en constituant un gage ou en fournissant une caution;
 - 2. [^art_135-1] lorsque le créancier fait valoir ses droits par des poursuites, par une requête de conciliation, par une action ou une exception devant un tribunal ou un tribunal arbitral ou par une intervention dans une faillite.
 
-[^art_135-1]: Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_135-1]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 ###### 2. Effets de l’interruption envers des coobligés
 
-###### Art. 136
+###### Art. 136[^art_136-1]
 
-<sup>1</sup> La prescription interrompue contre l’un des débiteurs solidaires ou l’un des codébiteurs d’une dette indivisible l’est également contre tous les autres.
+<sup>1</sup> La prescription interrompue contre l’un des débiteurs solidaires ou l’un des codébiteurs d’une dette indivisible l’est également contre tous les autres, si l’interruption découle d’un acte du créancier.
 
-<sup>2</sup> La prescription interrompue contre le débiteur principal l’est également contre la caution.
+<sup>2</sup> La prescription interrompue contre le débiteur principal l’est également contre la caution, si l’interruption découle d’un acte du créancier.
 
 <sup>3</sup> La prescription interrompue contre la caution ne l’est point contre le débiteur principal.
+
+<sup>4</sup> La prescription interrompue contre l’assureur l’est aussi contre le débiteur et inversement, s’il existe un droit d’action direct contre l’assureur.
+
+[^art_136-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 
 ###### 3. Début du nouveau délai
 
@@ -1475,13 +1502,15 @@ La prescription est interrompue:
 
 <sup>3</sup> Si l’interruption résulte de l’intervention dans une faillite, la prescription recommence à courir dès le moment où, d’après la législation sur la matière, il est de nouveau possible de faire valoir la créance.
 
-[^art_138-1]: Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_138-1]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
-##### V. …
+##### V. Prescription de l’action récursoire
 
 ###### Art. 139[^art_139-1]
 
-[^art_139-1]: Abrogé par le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Lorsque plusieurs personnes répondent solidairement, le recours de celui qui a indemnisé le créancier se prescrit par trois ans à compter du jour où il a indemnisé ce dernier et qu’il connaît le codébiteur.
+
+[^art_139-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 
 ##### VI. Créance garantie par gage mobilier
 
@@ -1489,15 +1518,23 @@ La prescription est interrompue:
 
 L’existence d’un gage mobilier en faveur de la créance n’empêche pas la prescription de celle-ci, mais le créancier conserve le droit de faire valoir son gage.
 
-##### VII. Renonciation à la prescription
+##### VII. Renonciation à soulever l’exception de prescription
 
 ###### Art. 141
 
-<sup>1</sup> Est nulle toute renonciation anticipée à la prescription.
+<sup>1</sup> Le débiteur peut renoncer à soulever l’exception de prescription, à chaque fois pour dix ans au plus, à compter du début du délai de prescription.[^art_141-1]
+
+<sup>1bis</sup> La renonciation s’effectue par écrit. Seul l’utilisateur des conditions générales peut renoncer dans celles-ci à soulever l’exception de prescription.[^art_141-2]
 
 <sup>2</sup> La renonciation faite par l’un des codébiteurs solidaires n’est pas opposable aux autres.
 
-<sup>3</sup> Il en est de même si elle émane de l’un des codébiteurs d’une dette indivisible; et la renonciation faite par le débiteur principal n’est pas non plus opposable à la caution.
+<sup>3</sup> Il en est de même si elle émane de l’un des codébiteurs d’une dette indivisible, et la renonciation faite par le débiteur principal n’est pas non plus opposable à la caution.
+
+<sup>4</sup> La renonciation faite par le débiteur est opposable à l’assureur et inversement, s’il existe un droit d’action direct contre ce dernier.[^art_141-3]
+
+[^art_141-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^art_141-2]: Introduit par le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^art_141-3]: Introduit par le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 
 ##### VIII. Invocation de la prescription
 
@@ -1653,7 +1690,7 @@ Lorsque la condition stipulée a pour objet de provoquer soit un acte, soit une 
 
 <sup>3</sup> Lorsqu’un dédit a été stipulé, chacun des contractants est censé pouvoir se départir du contrat, celui qui a versé la somme en l’abandonnant, celui qui l’a reçue en la restituant au double.
 
-##### B. …
+##### B. ...
 
 ###### Art. 159[^art_159-1]
 
@@ -1689,7 +1726,7 @@ Lorsque la condition stipulée a pour objet de provoquer soit un acte, soit une 
 
 <sup>2</sup> …[^art_162-1]
 
-[^art_162-1]: Abrogé par le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, avec effet au 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
+[^art_162-1]: Abrogé par l’annexe 2 ch. II 1 de la LF du 23 mars 2001 sur le crédit à la consommation, avec effet au 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
 
 ###### II. Montant, nullité et réduction de la peine
 
@@ -1873,15 +1910,15 @@ Sont réservées les règles spéciales auxquelles la loi soumet la cession de c
 
 <sup>4</sup> La cession d’un patrimoine ou d’une entreprise appartenant à des sociétés commerciales, à des sociétés coopératives, à des associations, à des fondations ou à des entreprises individuelles qui sont inscrites au registre du commerce, est régie par les dispositions de la loi du 3 octobre 2003 sur la fusion[^art_181-2].[^art_181-3]
 
-[^art_181-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^art_181-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 [^art_181-2]: RS 221.301
-[^art_181-3]: Introduit par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^art_181-3]: Introduit par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 
-##### VI. …
+##### VI. ...
 
 ###### Art. 182[^art_182-1]
 
-[^art_182-1]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^art_182-1]: Abrogé par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 
 ##### VII. En matière de partages et de ventes immobilières
 
@@ -1993,7 +2030,7 @@ Sauf usage ou convention contraire, les frais de la délivrance, notamment ceux 
 
 <sup>2</sup> Lorsque le défaut de dénonciation d’instance n’est pas imputable au vendeur, celui-ci est libéré de son obligation de garantie dans la mesure où il prouve que le procès aurait pu avoir une issue plus favorable si l’instance lui avait été dénoncée à temps.
 
-[^art_193-1]: Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_193-1]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 [^art_193-2]: RS 272
 
 ###### b. Abandon de la chose sans décision judiciaire
@@ -2377,11 +2414,11 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 [^art_226-1]: Abrogé par le ch. I de la LF du 23 mars 1962, avec effet au 1er janv. 1963 (RO 1962 1082; FF 1960 I 537).
 
-##### C. …
+##### C. ...
 
 ###### Art. 226*a* à 226*d*[^art_226a-1]
 
-[^art_226a-1]: Introduits par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogés par le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, avec effet au 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
+[^art_226a-1]: Introduits par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogés par l’annexe 2 ch. II 1 de à la LF du 23 mars 2001 sur le crédit à la consommation, avec effet au 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
 
 ###### Art. 226*e*[^art_226e-1]
 
@@ -2389,15 +2426,15 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 ###### Art. 226*f* à 226*k*[^art_226f-1]
 
-[^art_226f-1]: Introduits par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogés par le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, avec effet au 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
+[^art_226f-1]: Introduits par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogés par l’annexe 2 ch. II 1 de la LF du 23 mars 2001 sur le crédit à la consommation, avec effet au 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
 
 ###### Art. 226*l*[^art_226l-1]
 
-[^art_226l-1]: Introduit par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogé par le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2000 (RO 2000 2355; FF 1999 2591).
+[^art_226l-1]: Introduit par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogé par l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2000 (RO 2000 2355; FF 1999 2591).
 
 ###### Art. 226*m*[^art_226m-1]
 
-[^art_226m-1]: Introduit par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogé par le ch. II 1 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, avec effet au 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
+[^art_226m-1]: Introduit par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537). Abrogé par l’annexe 2 ch. II 1 de la LF du 23 mars 2001 sur le crédit à la consommation, avec effet au 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
 
 ###### Art. 227[^art_227-1]
 
@@ -2519,10 +2556,10 @@ Le copermutant qui est évincé de la chose par lui reçue ou qui l’a rendue e
 
 <sup>2</sup> Les biens d’un incapable ne peuvent être donnés que s’il s’agit de présents d’usage. La responsabilité du représentant légal est réservée.[^art_240-1]
 
-<sup>3</sup> *…*[^art_240-2]
+<sup>3</sup> *...*[^art_240-2]
 
-[^art_240-1]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_240-2]: Abrogé par le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), avec effet au 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_240-1]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_240-2]: Abrogé par l’annexe ch. 10 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), avec effet au 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ##### II. De recevoir
 
@@ -2608,7 +2645,7 @@ Le donateur peut révoquer les dons manuels et les promesses de donner qu’il a
 - 2. lorsqu’il a gravement failli aux devoirs que la loi lui impose envers le donateur ou sa famille;
 - 3. lorsqu’il n’exécute pas, sans cause légitime, les charges grevant la donation.
 
-[^art_249-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_249-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
 
 ##### II. Révocation de la promesse de donner et refus d’exécution
 
@@ -2896,7 +2933,7 @@ Si un tiers fait valoir sur la chose un droit incompatible avec celui du locatai
 
 La procédure est régie par le CPC[^art_259i-2].
 
-[^art_259i-1]: Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_259i-1]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 [^art_259i-2]: RS 272
 
 ##### H. Rénovation et modification
@@ -3097,7 +3134,7 @@ Le locataire d’une chose mobilière servant à son usage privé et louée par 
 
 <sup>3</sup> Le présent article s’applique par analogie aux partenaires enregistrés.[^art_266m-1]
 
-[^art_266m-1]: Introduit par le ch. 11 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_266m-1]: Introduit par l’annexe ch. 11 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
 ###### b. Congé donné par le bailleur
 
@@ -3105,7 +3142,7 @@ Le locataire d’une chose mobilière servant à son usage privé et louée par 
 
 Le congé donné par le bailleur ainsi que la fixation d’un délai de paiement assorti d’une menace de résiliation (art. 257*d*) doivent être communiqués séparément au locataire et à son conjoint ou à son partenaire enregistré.
 
-[^art_266n-1]: Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_266n-1]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
 ###### 3. Nullité du congé
 
@@ -3197,7 +3234,7 @@ Les conventions prévoyant que le loyer est adapté en fonction d’un indice ne
 Les conventions prévoyant que le loyer sera majoré périodiquement d’un montant déterminé ne sont valables que si:
 
 - a. le bail est conclu pour une durée minimale de trois ans;
-- b. le loyer n’est pas augmenté plus d’une fois par an; et
+- b. le loyer n’est pas augmenté plus d’une fois par an, et
 - c. le montant de l’augmentation est fixé en francs.
 
 ##### D. Augmentations de loyer et autres modifications unilatérales du contrat par le bailleur
@@ -3224,7 +3261,7 @@ Les conventions prévoyant que le loyer sera majoré périodiquement d’un mont
 
 <sup>1</sup> Lorsque le locataire estime que le montant du loyer initial est abusif au sens des art. 269 et 269*a*, il peut le contester devant l’autorité de conciliation dans les 30 jours qui suivent la réception de la chose et en demander la diminution:
 
-- a. s’il a été contraint de conclure le bail par nécessité personnelle ou familiale ou en raison de la situation sur le marché local du logement et des locaux commerciaux; ou
+- a. s’il a été contraint de conclure le bail par nécessité personnelle ou familiale ou en raison de la situation sur le marché local du logement et des locaux commerciaux, ou
 - b. si le bailleur a sensiblement augmenté le loyer initial pour la même chose par rapport au précédent loyer.
 
 <sup>2</sup> En cas de pénurie de logements, les cantons peuvent rendre obligatoire, sur tout ou partie de leur territoire, l’usage de la formule officielle mentionnée à l’art. 269*d* pour la conclusion de tout nouveau bail.
@@ -3382,8 +3419,8 @@ Le bail reste en vigueur sans changement:
 <sup>5</sup> Lorsque l’autorité compétente rejette une requête en annulabilité du congé introduite par le locataire, elle examine d’office si le bail peut être prolongé.[^art_273-3]
 
 [^art_273-1]: RS 272
-[^art_273-2]: Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^art_273-3]: Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_273-2]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_273-3]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 ##### D. Logement de la famille
 
@@ -3395,7 +3432,7 @@ Le bail reste en vigueur sans changement:
 
 <sup>3</sup> Le présent article s’applique par analogie aux partenaires enregistrés.[^art_273a-1]
 
-[^art_273a-1]: Introduit par le ch. 11 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_273a-1]: Introduit par l’annexe ch. 11 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
 ##### E. Sous-location
 
@@ -3413,7 +3450,7 @@ Le bail reste en vigueur sans changement:
 
 <sup>2</sup> Les conventions contraires sont nulles.
 
-#### Chapitre IV: …
+#### Chapitre IV: ...
 
 ### Titre huitièmebis:[^titre_huitièmebis_du_bail_à_ferme-1] Du bail à ferme
 
@@ -3421,7 +3458,7 @@ Le bail reste en vigueur sans changement:
 
 #### Art. 274 à 274*g*[^art_274-1]
 
-[^art_274-1]: Abrogés par le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_274-1]: Abrogés par l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 #### A. Définition et champ d’application
 
@@ -3448,7 +3485,7 @@ Les dispositions concernant les baux à ferme portant sur des habitations ou des
 <sup>2</sup> Au surplus, le code des obligations est applicable, à l’exception des dispositions relatives aux baux à ferme portant sur des habitations ou des locaux commerciaux.[^art_276a-2]
 
 [^art_276a-1]: RS 221.213.2
-[^art_276a-2]: Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_276a-2]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 #### B. Inventaire
 
@@ -3743,7 +3780,7 @@ Le bailleur a, pour la garantie du fermage de l’année écoulée et de l’ann
 
 La procédure est régie par le CPC[^art_301-2].
 
-[^art_301-1]: Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_301-1]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 [^art_301-2]: RS 272
 
 #### R. Bail à cheptel
@@ -4080,7 +4117,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 <sup>4</sup> Un accord écrit, un contrat-type de travail ou une convention collective peut déroger aux présentes dispositions à condition d’accorder au travailleur des prestations au moins équivalentes.
 
-[^art_324a-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+[^art_324a-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 
 ###### b. Exceptions
 
@@ -4092,7 +4129,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 <sup>3</sup> Si les prestations d’assurance ne sont versées qu’après un délai d’attente, l’employeur doit verser pendant cette période quatre cinquièmes au moins du salaire.[^art_324b-1]
 
-[^art_324b-1]: Introduit par le ch. 12 de l’annexe à la LF du 20 mars 1981 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1; FF 1976 III 143).
+[^art_324b-1]: Introduit par l’annexe ch. 12 de la LF du 20 mars 1981 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1; FF 1976 III 143).
 
 ###### IV. Cession et mise en gage de créances
 
@@ -4159,7 +4196,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 <sup>3</sup> …[^art_327b-1]
 
-[^art_327b-1]: Abrogé par le ch. 12 de l’annexe à la LF du 20 mars 1981 sur l’assurance-accidents, avec effet au 1er janv. 1984 (RO 1982 1676; FF 1976 III 143).
+[^art_327b-1]: Abrogé par l’annexe ch. 12 de la LF du 20 mars 1981 sur l’assurance-accidents, avec effet au 1er janv. 1984 (RO 1982 1676; FF 1976 III 143).
 
 ###### c. Échéance
 
@@ -4179,8 +4216,8 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 <sup>2</sup> Il prend, pour protéger la vie, la santé et l’intégrité personnelle du travailleur, les mesures commandées par l’expérience, applicables en l’état de la technique, et adaptées aux conditions de l’exploitation ou du ménage, dans la mesure où les rapports de travail et la nature du travail permettent équitablement de l’exiger de lui.[^art_328-2]
 
-[^art_328-1]: Phrase introduite par le ch. 3 de l’annexe à la LF du 24 mars 1995 sur l’égalité, en vigueur depuis le 1er juil. 1996 (RO 1996 1498; FF 1993 I 1163).
-[^art_328-2]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 24 mars 1995 sur l’égalité, en vigueur depuis le 1er juil. 1996 (RO 1996 1498; FF 1993 I 1163).
+[^art_328-1]: Phrase introduite par l’annexe ch. 3 de la LF du 24 mars 1995 sur l’égalité, en vigueur depuis le 1er juil. 1996 (RO 1996 1498; FF 1993 I 1163).
+[^art_328-2]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 24 mars 1995 sur l’égalité, en vigueur depuis le 1er juil. 1996 (RO 1996 1498; FF 1993 I 1163).
 
 ###### 2. Communauté domestique
 
@@ -4198,7 +4235,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 L’employeur ne peut traiter des données concernant le travailleur que dans la mesure où ces données portent sur les aptitudes du travailleur à remplir son emploi ou sont nécessaires à l’exécution du contrat de travail. En outre, les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^art_328b-2] sont applicables.
 
-[^art_328b-1]: Introduit par le ch. 2 de l’annexe à la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juil. 1993 (RO 1993 1945; FF 1988 II 421).
+[^art_328b-1]: Introduit par l’annexe ch. 2 de la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juil. 1993 (RO 1993 1945; FF 1988 II 421).
 [^art_328b-2]: RS 235.1
 
 ###### VIII. Congé hebdomadaire, vacances et congé pour les activités de jeunesse et congé de maternité
@@ -4245,7 +4282,7 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 [^art_329b-1]: Nouvelle teneur selon l’art. 117 de la LF du 25 juin 1982 sur l’assurance-chômage, en vigueur depuis le 1er janv. 1984 (RO 1982 2184, 1983 1204; FF 1980 III 485).
 [^art_329b-2]: Nouvelle teneur selon l’art. 13 de la LF du 6 oct. 1989 sur les activités de jeunesse, en vigueur depuis le 1er janv. 1991 (RO 1990 2007; FF 1988 I 777).
 [^art_329b-3]: RS 834.1
-[^art_329b-4]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+[^art_329b-4]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 [^art_329b-5]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1984 (RO 1984 580; FF 1982 III 177).
 
 ###### c. Continuité et date
@@ -4281,7 +4318,7 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 <sup>4</sup> À la demande de l’employeur, le travailleur apportera la preuve des tâches et des fonctions qui lui ont été attribuées dans le cadre des activités de jeunesse extra-scolaires.
 
 [^art_329e-1]: Introduit par l’art. 13 de la LF du 6 oct. 1989 sur les activités de jeunesse, en vigueur depuis le 1er janv. 1991 (RO 1990 2007; FF 1988 I 777).
-[^art_329e-2]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
+[^art_329e-2]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 
 ###### 4. Congé de maternité
 
@@ -4289,7 +4326,7 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 
 En cas de maternité, la travailleuse a droit, après l’accouchement, à un congé d’au moins 14 semaines.
 
-[^art_329f-1]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+[^art_329f-1]: Introduit par l’annexe ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 
 ###### IX. Autres obligations
 
@@ -4345,8 +4382,8 @@ En cas de maternité, la travailleuse a droit, après l’accouchement, à un co
 
 <sup>5</sup> L’employeur livre à la Centrale du 2e pilier, sur demande de celle-ci, les informations dont il dispose et qui pourraient permettre de retrouver les ayants droit d’avoirs oubliés ou les institutions qui les gèrent.[^art_331-3]
 
-[^art_331-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^art_331-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
+[^art_331-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^art_331-2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
 [^art_331-3]: Introduit par le ch. II 2 de la LF du 18 déc. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1384; FF 1998 4873).
 
 ###### II. Début et fin de la prévoyance
@@ -4359,7 +4396,7 @@ En cas de maternité, la travailleuse a droit, après l’accouchement, à un co
 
 <sup>3</sup> L’institution de prévoyance peut exiger de l’assuré des cotisations de risque pour la prévoyance maintenue après la fin du rapport de prévoyance.
 
-[^art_331a-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
+[^art_331a-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
 
 ###### III. Cession et mise en gage
 
@@ -4367,7 +4404,7 @@ En cas de maternité, la travailleuse a droit, après l’accouchement, à un co
 
 La créance en prestations de prévoyance futures ne peut être valablement ni cédée ni mise en gage avant d’être exigible.
 
-[^art_331b-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
+[^art_331b-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
 
 ###### IV. Réserves pour raisons de santé
 
@@ -4375,7 +4412,7 @@ La créance en prestations de prévoyance futures ne peut être valablement ni c
 
 Les institutions de prévoyance peuvent faire des réserves pour raisons de santé en relation avec les risques d’invalidité et de décès. La durée de ces réserves est de cinq ans au plus.
 
-[^art_331c-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
+[^art_331c-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
 
 ###### V. Encouragement à la propriété du logement
 
@@ -4401,10 +4438,10 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 - b. les conditions à remplir pour la mise en gage des parts d’une coopérative de construction et d’habitation ou des formes similaires de participation.
 
 [^art_331d-1]: Introduit par le ch. II de la LF du 17 déc. 1993 sur l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle, en vigueur depuis le 1er janv. 1995 (RO 1994 2372; FF 1992 VI 229).
-[^art_331d-2]: Nouvelle teneur de la phrase selon le ch. 1 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^art_331d-3]: Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_331d-2]: Nouvelle teneur de la phrase selon l’annexe ch. 1 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_331d-3]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^art_331d-4]: RS 831.40
-[^art_331d-5]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_331d-5]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 
 ###### 2. Versement anticipé
 
@@ -4427,13 +4464,13 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 <sup>8</sup> Sont en outre applicables les art. 30*d*, 30*e*, 30*g* et 83*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^art_331e-7].[^art_331e-8]
 
 [^art_331e-1]: Introduit par le ch. II de la LF du 17 déc. 1993 sur l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle, en vigueur depuis le 1er janv. 1995 (RO 1994 2372; FF 1992 VI 229).
-[^art_331e-2]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_331e-2]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 [^art_331e-3]: RS 210
 [^art_331e-4]: RS 272
 [^art_331e-5]: RS 831.42
-[^art_331e-6]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_331e-6]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 [^art_331e-7]: RS 831.40
-[^art_331e-8]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_331e-8]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 
 ###### 3. Limitations en cas de découvert de l’institution de prévoyance
 
@@ -4443,7 +4480,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 <sup>2</sup> Le Conseil fédéral fixe les conditions dans lesquelles les limitations au sens de l’al. 1 sont admises et en détermine l’étendue.
 
-[^art_331f-1]: Introduit par le ch. 2 de l’annexe à la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
+[^art_331f-1]: Introduit par l’annexe ch. 1 de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
 
 ##### E. Droit sur des inventions et des designs
 
@@ -4457,11 +4494,11 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 <sup>4</sup> Si l’invention ou le design n’est pas laissé au travailleur, l’employeur lui verse une rétribution spéciale équitable, compte tenu de toutes les circonstances, notamment de la valeur économique de l’invention ou du design, de la collaboration de l’employeur et de ses auxiliaires, de l’usage qui a été fait de ses installations, ainsi que des dépenses du travailleur et de sa situation dans l’entreprise.
 
-[^art_332-1]: Nouvelle teneur selon le ch. II 1 de l’annexe à la LF du 5 oct. 2001 sur les designs, en vigueur depuis le 1er juil. 2002 (RO 2002 1456; FF 2000 2587).
+[^art_332-1]: Nouvelle teneur sleon l’annexe ch. II 1 de la LF du 5 oct. 2001 sur les designs, en vigueur depuis le 1er juil. 2002 (RO 2002 1456; FF 2000 2587).
 
 ###### Art. 332*a*[^art_332a-1]
 
-[^art_332a-1]: Abrogé par le ch. II 1 de l’annexe à la LF du 5 oct. 2001 sur les designs, avec effet au 1er juil. 2002 (RO 2002 1456; FF 2000 2587).
+[^art_332a-1]: Abrogé par l’annexe ch. II 1 de la LF du 5 oct. 2001 sur les designs, avec effet au 1er juil. 2002 (RO 2002 1456; FF 2000 2587).
 
 ##### F. Transfert des rapports de travail
 
@@ -4501,7 +4538,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 Lorsque l’entreprise ou une partie de celle-ci est transférée à un tiers durant un sursis concordataire dans le cadre d’une faillite ou dans celui d’un concordat par abandon d’actifs, les rapports de travail passent à l’acquéreur avec tous les droits et les obligations qui en découlent pour autant que ce transfert ait été convenu avec l’acquéreur et que le travailleur ne s’y oppose pas. Pour le reste, les art. 333, à l’exception de l’al. 3, et 333*a* sont applicables par analogie.
 
-[^art_333b-1]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^art_333b-1]: Introduit par l’annexe de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 
 ##### G. Fin des rapports de travail
 
@@ -4631,7 +4668,7 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 
 <sup>2</sup> Il ne doit pas mettre en danger l’existence de l’entreprise.
 
-[^art_335h-1]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^art_335h-1]: Introduit par l’annexe de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 
 ###### b. Obligation de négocier
 
@@ -4652,7 +4689,7 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 
 <sup>4</sup> Les associations de travailleurs, les représentants des travailleurs ou les travailleurs peuvent se faire assister par des experts lors des négociations. Les experts sont tenus de garder le secret envers les personnes étrangères à l’entreprise.
 
-[^art_335i-1]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^art_335i-1]: Introduit par l’annexe de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 
 ###### c. Plan social établi par sentence arbitrale
 
@@ -4662,7 +4699,7 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 
 <sup>2</sup> Le tribunal arbitral arrête un plan social obligatoire.
 
-[^art_335j-1]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^art_335j-1]: Introduit par l’annexe de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 
 ###### d. Licenciement collectif pendant une procédure de faillite ou de concordat
 
@@ -4670,7 +4707,7 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 
 Les dispositions relatives au plan social (art. 335*h* à 335*j*) ne s’appliquent pas en cas de licenciement collectif effectué pendant une procédure de faillite ou une procédure concordataire qui aboutit à la conclusion d’un concordat.
 
-[^art_335k-1]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^art_335k-1]: Introduit par l’annexe de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 
 ###### III. Protection contre les congés
 
@@ -4697,7 +4734,7 @@ Les dispositions relatives au plan social (art. 335*h* à 335*j*) ne s’appliqu
 <sup>3</sup> Dans les cas prévus à l’al. 2, let. b, la protection du représentant des travailleurs dont le mandat a pris fin en raison d’un transfert des rapports de travail (art. 333) est maintenue jusqu’au moment où ce mandat aurait expiré si le transfert n’avait pas eu lieu.[^art_336-4]
 
 [^art_336-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472; FF 1984 II 574).
-[^art_336-2]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
+[^art_336-2]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
 [^art_336-3]: Introduite par le ch. I de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994 (RO 1994 804; FF 1993 I 757).
 [^art_336-4]: Introduit par le ch. I de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994 (RO 1994 804; FF 1993 I 757).
 
@@ -4742,7 +4779,7 @@ Les dispositions relatives au plan social (art. 335*h* à 335*j*) ne s’appliqu
 <sup>3</sup> Lorsque les rapports de travail doivent cesser à un terme, tel que la fin d’un mois ou d’une semaine de travail, et que ce terme ne coïncide pas avec la fin du délai de congé qui a recommencé à courir, ce délai est prolongé jusqu’au prochain terme.
 
 [^art_336c-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472; FF 1984 II 574).
-[^art_336c-2]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
+[^art_336c-2]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
 [^art_336c-3]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 [^art_336c-4]: Rectifié par la Commission de rédaction le 10 nov. 1988.
 
@@ -4826,7 +4863,7 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 <sup>2</sup> Toutefois, l’employeur doit payer le salaire, à partir du jour du décès, pour un mois encore et, si les rapports de travail ont duré plus de cinq ans, pour deux mois encore, si le travailleur laisse un conjoint, un partenaire enregistré ou des enfants mineurs ou, à défaut, d’autres personnes en faveur desquelles il remplissait une obligation d’entretien.[^art_338-1]
 
-[^art_338-1]: Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_338-1]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
 ###### 2. Décès de l’employeur
 
@@ -4868,7 +4905,7 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 <sup>2</sup> Si le travailleur meurt pendant la durée des rapports de travail, l’indemnité est versée au conjoint ou au partenaire enregistré survivant, aux enfants mineurs ou, à défaut, aux autres personnes en faveur desquelles le travailleur remplissait une obligation d’entretien.[^art_339b-1]
 
-[^art_339b-1]: Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_339b-1]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
 ###### b. Montant et échéance
 
@@ -4890,7 +4927,7 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 <sup>2</sup> L’employeur est également libéré de l’obligation de verser une indemnité de départ dans la mesure où il s’engage à payer dans le futur des prestations de prévoyance au travailleur ou les lui fait assurer par un tiers.
 
-[^art_339d-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1983 797 827 art. 1 al. 1; FF 1976 I 117).
+[^art_339d-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1983 797 827 art. 1 al. 1; FF 1976 I 117).
 
 ###### VII. Prohibition de faire concurrence
 
@@ -4953,11 +4990,11 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 ##### A.[^a_du_contrat_d_apprentissage-1] Du contrat d’apprentissage
 
-[^a_du_contrat_d_apprentissage-1]: Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 13 déc. 2002 sur la formation professionnelle, en vigueur depuis le 1er janv. 2004 (RO 2003 4557; FF 2000 5256).
+[^a_du_contrat_d_apprentissage-1]: Nouvelle teneur selon l’annexe ch. II 3 de la LF du 13 déc. 2002 sur la formation professionnelle, en vigueur depuis le 1er janv. 2004 (RO 2003 4557; FF 2000 5256).
 
 ###### Art. 343[^art_343-1]
 
-[^art_343-1]: Abrogé par le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_343-1]: Abrogé par l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 ###### I. Définition et formation
 
@@ -5372,7 +5409,7 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 
 <sup>3</sup> Si les dispositions d’un contrat-type de travail fixant des salaires minimaux au sens de l’al. 1 font l’objet d’infractions répétées ou s’il existe des indices que l’arrivée à échéance du contrat-type peut conduire à de nouveaux abus au sens de l’al. 1, l’autorité compétente peut, sur demande de la commission tripartite, proroger le contrat-type pour une durée limitée.[^art_360a-2]
 
-[^art_360a-1]: Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440).
+[^art_360a-1]: Introduit par l’annexe ch. 2 de la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440).
 [^art_360a-2]: Introduit par le ch. II de la LF du 30 sept. 2016, en vigueur depuis le 1er avr. 2017 (RO 2017 2077; FF 2015 5359).
 
 ###### 2. Commissions tripartites
@@ -5391,18 +5428,18 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 
 <sup>6</sup> Lorsque cela est nécessaire à l’exécution de leurs enquêtes, les commissions tripartites qui en font la demande peuvent obtenir de l’Office fédéral de la statistique les données individuelles contenues dans des conventions collectives de travail d’entreprises.[^art_360b-2]
 
-[^art_360b-1]: Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RO 2003 1370; FF 1999 5440).
+[^art_360b-1]: Introduit par l’annexe ch. 2 de la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RO 2003 1370; FF 1999 5440).
 [^art_360b-2]: Introduit par l’art. 2 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avr. 2006 (RO 2006 979; FF 2004 5523 6187).
 
 ###### 3. Secret de fonction
 
-###### Art. 360*c*[^art_360cp-1]*p*
+###### Art. 360*c*[^art_360c-1]
 
 <sup>1</sup> Les membres des commissions tripartites sont soumis au secret de fonction; ils ont en particulier l’obligation de garder le secret envers les tiers sur toutes les indications de nature commerciale ou privée dont ils ont eu connaissance en leur qualité de membre.
 
 <sup>2</sup> Cette obligation subsiste après la fin de leur activité au sein de la commission tripartite.
 
-[^art_360cp-1]: Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RO 2003 1370; FF 1999 5440).
+[^art_360c-1]: Introduit par l’annexe ch. 2 de la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2003 (RO 2003 1370; FF 1999 5440).
 
 ###### 4. Effets
 
@@ -5412,7 +5449,7 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 
 <sup>2</sup> Il ne peut pas être dérogé à un contrat-type de travail au sens de l’art. 360*a* en défaveur du travailleur.
 
-[^art_360d-1]: Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440).
+[^art_360d-1]: Introduit par l’annexe ch. 2 de la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440).
 
 ###### 5. Qualité pour agir des associations
 
@@ -5420,7 +5457,7 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 
 Les associations représentant les employeurs ou les travailleurs peuvent ouvrir une action tendant à faire constater le respect ou le non-respect du contrat-type de travail au sens de l’art. 360*a*.
 
-[^art_360e-1]: Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440).
+[^art_360e-1]: Introduit par l’annexe ch. 2 de la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440).
 
 ###### 6. Communication
 
@@ -5428,7 +5465,7 @@ Les associations représentant les employeurs ou les travailleurs peuvent ouvrir
 
 Les cantons qui édictent un contrat-type de travail en application de l’art. 360*a* en font tenir un exemplaire à l’office fédéral compétent[^art_360f-2].
 
-[^art_360f-1]: Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440).
+[^art_360f-1]: Introduit par l’annexe ch. 2 de la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440).
 [^art_360f-2]: Actuellement Secrétariat d’Etat à l’économie (SECO).
 
 #### Chapitre IV: Dispositions impératives
@@ -5497,10 +5534,10 @@ art. 350*a*, al. 2 (restitution).[^art_361-5]
 
 <sup>2</sup> Les accords et les dispositions de contrats-types de travail et de conventions collectives qui dérogent aux dispositions susdites au détriment de l’employeur ou du travailleur, sont nuls.
 
-[^art_361-1]: Introduit par le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
-[^art_361-2]: Abrogé par le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, avec effet au 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
-[^art_361-3]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^art_361-4]: Abrogé par le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_361-1]: Introduit par l’annexe ch. 2 de la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
+[^art_361-2]: Abrogé par l’annexe ch. 2 de la LF du 17 déc. 1993 sur le libre passage, avec effet au 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
+[^art_361-3]: Introduit par l’annexe de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^art_361-4]: Abrogé par l’annexe 5 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 [^art_361-5]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472; FF 1984 II 574).
 
 ##### B. Dispositions auxquelles il ne peut pas être dérogé au détriment du travailleur
@@ -5539,7 +5576,7 @@ art. 328, (protection de la personne du travailleur en général);
 
 art. 328*a*, (protection de la personne du travailleur en cas de communauté domestique);
 
-art. 328*b*, (Protection de la personnalité lors du traitement de données personnelles);[^art_362-2]
+art. 328*b*, (protection de la personnalité lors du traitement de données personnelles);[^art_362-2]
 
 art. 329, al. 1, 2 et 3 (congé);
 
@@ -5621,14 +5658,14 @@ art. 353*b*, al. 1 (paiement du salaire en cas d’empêchement de travailler).[
 
 <sup>2</sup> Les accords et les dispositions de contrats-types de travail et de conventions collectives qui dérogent aux dispositions susdites au détriment du travailleur, sont nuls.
 
-[^art_362-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-[^art_362-2]: Introduit par le ch. 2 de l’annexe à la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juil. 1993 (RO 1993 1945; FF 1988 II 421).
+[^art_362-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+[^art_362-2]: Introduit par l’annexe ch. 2 de la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juil. 1993 (RO 1993 1945; FF 1988 II 421).
 [^art_362-3]: Introduit par l’art. 13 de la LF du 6 oct. 1989 sur les activités de jeunesse, en vigueur depuis le 1er janv. 1991 (RO 1990 2007; FF 1988 I 777).
-[^art_362-4]: Introduit par le ch. 1 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-[^art_362-5]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
-[^art_362-6]: Abrogé par le ch. 2 de l’annexe à la LF du 17 déc. 1993 sur le libre passage, avec effet au 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
-[^art_362-7]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^art_362-8]: Introduit par l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^art_362-4]: Introduit par l’annexe ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+[^art_362-5]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
+[^art_362-6]: Abrogé par l’annexe ch. 2 de la LF du 17 déc. 1993 sur le libre passage, avec effet au 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
+[^art_362-7]: Introduit par l’annexe de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^art_362-8]: Introduit par l’annexe de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^art_362-9]: Actuellement: de l’employeur.
 [^art_362-10]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472; FF 1984 II 574).
 
@@ -5954,7 +5991,7 @@ Sauf convention contraire, le droit de traduction demeure exclusivement réserv�
 
 <sup>3</sup> Le mandataire ne peut, sans un pouvoir spécial, transiger, compromettre, souscrire des engagements de change, aliéner ou grever des immeubles, ni faire des donations.[^art_396-1]
 
-[^art_396-1]: Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_396-1]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 ###### II. Obligations du mandataire
 
@@ -5972,7 +6009,7 @@ Sauf convention contraire, le droit de traduction demeure exclusivement réserv�
 
 Lorsque le mandant est frappé d’une incapacité de discernement probablement durable, le mandataire doit en informer l’autorité de protection de l’adulte du domicile du mandant pour autant que la démarche paraisse appropriée au regard de la sauvegarde de ses intérêts.
 
-[^art_397a-1]: Introduit par le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_397a-1]: Introduit par l’annexe ch. 10 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ###### 2. Responsabilité pour une bonne et fidèle exécution
 
@@ -6052,7 +6089,7 @@ Lorsque le mandant est frappé d’une incapacité de discernement probablement 
 
 <sup>2</sup> Toutefois, si l’extinction du mandat met en péril les intérêts du mandant, le mandataire, ses héritiers ou son représentant sont tenus de continuer la gestion jusqu’à ce que le mandant, ses héritiers ou son représentant soient en mesure d’y pourvoir eux-mêmes.
 
-[^art_405-1]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_405-1]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ###### II. Effets de l’extinction du mandat
 
@@ -6062,7 +6099,7 @@ Le mandant ou ses héritiers sont tenus, comme si le mandat eût encore existé,
 
 #### Chapitre Ibis:[^chapitre_ibis_du_mandat_visant_à_la_conc-1] <br>Du mandat visant à la conclusion d’un mariage ou à l’établissement d’un partenariat
 
-[^chapitre_ibis_du_mandat_visant_à_la_conc-1]: Introduit par le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^chapitre_ibis_du_mandat_visant_à_la_conc-1]: Introduit par l’annexe ch. 2 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
 
 ##### A. Définition et droit applicable
 
@@ -6125,7 +6162,7 @@ Le contrat n’est valable que s’il est établi en la forme écrite et contien
 
 [^art_406e-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Révision du droit de révocation), en vigueur depuis le 1er janv. 2016 (RO 2015 4107; FF 2014 893 2883).
 
-##### E. …
+##### E. ...
 
 ###### Art. 406*f*[^art_406f-1]
 
@@ -6221,11 +6258,11 @@ La rémunération qui n’est pas déterminée s’acquitte, s’il existe un ta
 
 Le courtier perd son droit au salaire et au remboursement de ses dépenses, s’il agit dans l’intérêt du tiers contractant au mépris de ses obligations, ou s’il se fait promettre par lui une rémunération dans des circonstances où les règles de la bonne foi s’y opposaient.
 
-###### IV. …
+###### IV. ...
 
 ###### Art. 416[^art_416-1]
 
-[^art_416-1]: Abrogé par le ch. 2 de l’annexe à la LF du 26 juin 1998, avec effet au 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_416-1]: Abrogé par l’annexe ch. 2 de la LF du 26 juin 1998, avec effet au 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
 
 ###### V. Salaire excessif
 
@@ -6263,7 +6300,7 @@ Les cantons peuvent soumettre à des prescriptions spéciales les agents de chan
 
 <sup>2</sup> …[^art_418b-1]
 
-[^art_418b-1]: Abrogé par le ch. I let. c de l’annexe à la LF du 18 déc. 1987 sur le droit international privé, avec effet au 1er janv. 1989 (RO 1988 1776; FF 1983 I 255).
+[^art_418b-1]: Abrogé par l’annexe ch. I let. c de la LF du 18 déc. 1987 sur le droit international privé, avec effet au 1er janv. 1989 (RO 1988 1776; FF 1983 I 255).
 
 ##### B. Obligations de l’agent
 
@@ -6674,7 +6711,7 @@ Le commissionnaire-expéditeur ou agent de transport qui, moyennant salaire et e
 - 3. lorsque le voiturier a expédié au destinataire un avis écrit de l’arrivée de la marchandise, afin qu’il eût à la retirer;
 - 4. lorsque le destinataire, après l’arrivée de la marchandise dans le lieu de destination, en a demandé la livraison.
 
-<sup>2</sup> Dans ces cas, le voiturier est tenu de se conformer unique ment aux instructions du destinataire; toutefois, lorsque l’expéditeur s’est fait délivrer un récépissé, le voiturier n’est lié par ces instructions, avant l’arrivée de la marchandise dans le lieu de destination, que si le récépissé a été remis au destinataire.[^art_443-1]
+<sup>2</sup> Dans ces cas, le voiturier est tenu de se conformer uniquement aux instructions du destinataire; toutefois, lorsque l’expéditeur s’est fait délivrer un récépissé, le voiturier n’est lié par ces instructions, avant l’arrivée de la marchandise dans le lieu de destination, que si le récépissé a été remis au destinataire.[^art_443-1]
 
 [^art_443-1]: La teneur de cet alinéa correspond aux textes allemand et italien. Le texte français du RO contient une erreur manifeste de traduction.
 
@@ -6782,7 +6819,7 @@ Le voiturier est tenu d’aviser le destinataire aussitôt après l’arrivée d
 
 <sup>3</sup> Les dispositions spéciales concernant les transports effectués par les prestataires de services postaux, les chemins de fer et les bateaux à vapeur sont réservées.[^art_455-1]
 
-[^art_455-1]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 17 déc. 2010 sur la poste, en vigueur depuis le 1er oct. 2012 (RO 2012 4993; FF 2009 4649).
+[^art_455-1]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 17 déc. 2010 sur la poste, en vigueur depuis le 1er oct. 2012 (RO 2012 4993; FF 2009 4649).
 
 #### D. Emploi d’une entreprise publique de transport
 
@@ -6848,7 +6885,7 @@ Le commissionnaire-expéditeur qui utilise une entreprise publique de transport 
 
 <sup>2</sup> Toutefois le mandataire commercial ne peut souscrire des engagements de change, emprunter ni plaider, si ce n’est en vertu de pouvoirs exprès.
 
-#### C. …
+#### C. ...
 
 ##### Art. 463[^art_463-1]
 
@@ -6920,7 +6957,7 @@ Si l’assigné refuse le paiement que lui demande l’assignataire ou s’il d�
 
 <sup>3</sup> La faillite de l’assignant emporte révocation de l’assignation qui n’est pas encore acceptée.
 
-[^art_470-1]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er oct. 2009 (RO 2009 3577; FF 2006 8817).
+[^art_470-1]: Introduit par l’annexe ch. 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er oct. 2009 (RO 2009 3577; FF 2006 8817).
 
 #### D. Assignation en matière de papiers-valeurs
 
@@ -7159,7 +7196,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 <sup>4</sup> Le présent article s’applique par analogie aux partenaires enregistrés.[^art_494-2]
 
 [^art_494-1]: Abrogé par le ch. I de la LF du 17 juin 2005 (Cautionnement. Consentement du conjoint), avec effet au 1er déc. 2005 (RO 2005 5097; FF 2004 4647 4657)
-[^art_494-2]: Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192)
+[^art_494-2]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192)
 
 #### B. Objet
 
@@ -7417,7 +7454,7 @@ La caution peut requérir des sûretés du débiteur et, si la dette est exigibl
 
 Les jeux de hasard dans les maisons de jeu donnent un droit de créance dans la mesure où ils se sont déroulés dans une maison de jeu autorisée par l’autorité compétente.
 
-[^art_515a-1]: Introduit par le ch. 5 de l’annexe à la LF du 18 déc. 1998 sur les maisons de jeu, en vigueur depuis le 1er avr. 2000 (RO 2000 677; FF 1997 III 137).
+[^art_515a-1]: Introduit par l’annexe ch. 5 de la LF du 18 déc. 1998 sur les maisons de jeu, en vigueur depuis le 1er avr. 2000 (RO 2000 677; FF 1997 III 137).
 
 ### Titre vingt-deuxième: <br>De la rente viagère et du contrat d’entretien viager
 
@@ -7459,7 +7496,7 @@ Le contrat de rente viagère n’est valable que s’il a été fait en la forme
 
 <sup>2</sup> …[^art_519-1]
 
-[^art_519-1]: Abrogé par le ch. 6 de l’annexe à la LF du 16 déc. 1994, avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^art_519-1]: Abrogé par l’annexe ch. 6 de la LF du 16 déc. 1994, avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 
 ##### IV. Rentes viagères soumises à la loi sur le contrat d’assurance
 
@@ -7719,7 +7756,7 @@ Aucun associé ne peut faire pour son compte personnel des affaires qui seraient
 
 <sup>2</sup> La dissolution peut être demandée, pour de justes motifs, avant le terme fixé par le contrat ou, si la société a été formée pour une durée indéterminée, sans avertissement préalable.
 
-[^art_545-1]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_545-1]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ###### 2. Société de durée indéterminée
 
@@ -8257,7 +8294,7 @@ Le commanditaire qui conclut des affaires pour la société sans déclarer expre
 
 Lorsque la société a fait des affaires avant d’être inscrite sur le registre du commerce, le commanditaire est tenu, à l’égard des tiers, comme un associé indéfiniment responsable, des dettes sociales nées antérieurement, à moins qu’il n’établisse que les tiers connaissaient les restrictions apportées à sa responsabilité.
 
-###### III. …
+###### III. ...
 
 ###### Art. 607[^art_607-1]
 
@@ -8361,7 +8398,7 @@ Les créanciers sociaux et la société ne jouissent, dans la faillite d’un co
 
 <sup>2</sup> Si un commanditaire est déclaré en faillite ou si sa part dans la liquidation est saisie, les dispositions concernant les associés en nom collectif s’appliquent par analogie. Toutefois, la société n’est pas dissoute par la mort ou la mise sous curatelle de portée générale d’un commanditaire.[^art_619-1]
 
-[^art_619-1]: Nouvelle teneur de la phrase selon le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_619-1]: Nouvelle teneur de la phrase selon l’annexe ch. 10 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ### Titre vingt-sixième: De la société anonyme[^titre_vingt_sixième_de_la_société_anonym-1]
 
@@ -8433,7 +8470,7 @@ Le capital-actions ne peut être inférieur à 100 000 francs.
 
 <sup>1</sup> Les actions ne peuvent être émises qu’au pair ou à un cours supérieur. Demeure réservée l’émission de nouvelles actions destinées à remplacer celles qui ont été annulées.
 
-<sup>2</sup> et 3 …[^art_624-1]
+<sup>2</sup> et 3 ...[^art_624-1]
 
 [^art_624-1]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
@@ -8477,7 +8514,7 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 - 4. la durée de la société;
 - 5. les peines conventionnelles en cas de retard dans le versement des apports;
 - 6. l’augmentation autorisée et conditionnelle du capital;
-- 7. [^art_627-2] …
+- 7. [^art_627-2] ...
 - 8. les restrictions de la transmissibilité des actions nominatives;
 - 9. les privilèges attachés à certaines catégories d’actions, ainsi que les bons de participation, les bons de jouissance et les avantages particuliers;
 - 10. les restrictions du droit de vote des actionnaires et de leur droit de se faire représenter;
@@ -8488,7 +8525,7 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 [^art_627-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^art_627-2]: Abrogé par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, avec effet au 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^art_627-3]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^art_627-3]: Introduit par l’annexe 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 [^art_627-4]: RS 957.1
 
 ###### 2. Dispositions particulières relatives aux apports en nature, aux reprises de biens et aux avantages particuliers
@@ -8663,7 +8700,7 @@ L’objet des apports en nature et les actions émises en échange, l’objet de
 
 <sup>2</sup> La personnalité est acquise de par l’inscription, même si les conditions de celle-ci n’étaient pas remplies.
 
-<sup>3</sup> Toutefois, lorsque les intérêts de créanciers ou d’actionnaires sont gravement menacés ou compromis par le fait que des dispositions légales ou statutaires ont été violées lors de la fondation, le juge peut, à la requête d’un de ces créanciers ou actionnaires, prononcer la dissolution de la société. …[^art_643-1]
+<sup>3</sup> Toutefois, lorsque les intérêts de créanciers ou d’actionnaires sont gravement menacés ou compromis par le fait que des dispositions légales ou statutaires ont été violées lors de la fondation, le juge peut, à la requête d’un de ces créanciers ou actionnaires, prononcer la dissolution de la société. ...[^art_643-1]
 
 <sup>4</sup> L’action s’éteint si elle n’est pas introduite au plus tard trois mois dès la publication dans la *Feuille officielle suisse du commerce.*
 
@@ -8745,7 +8782,7 @@ Toute décision de l’assemblée générale ou du conseil d’administration mo
 
 [^art_651-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^art_651-2]: RS 952.0
-[^art_651-3]: Introduit par le ch. 1 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
+[^art_651-3]: Introduit par l’annexe ch. 1 de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
 
 ###### b. Adaptation des statuts
 
@@ -8771,26 +8808,11 @@ Toute décision de l’assemblée générale ou du conseil d’administration mo
 
 [^art_652-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 
-###### b. Prospectus d’émission
+###### b. ...
 
 ###### Art. 652*a*[^art_652a-1]
 
-<sup>1</sup> Lorsque des actions nouvelles sont offertes en souscription publique, la société publie un prospectus d’émission donnant des indications sur:
-
-- 1. le contenu de l’inscription figurant au registre du commerce, à l’exception des indications concernant les personnes autorisées à représenter la société;
-- 2. le montant et la composition actuels du capital-actions avec la mention du nombre, de la valeur nominale et de l’espèce des actions, ainsi que des privilèges attachés à certaines catégories d’entre elles;
-- 3. les dispositions statutaires concernant l’augmentation autorisée ou conditionnelle du capital-actions;
-- 4. le nombre des bons de jouissance et le contenu des droits qui leur sont attachés;
-- 5. les derniers comptes annuels et comptes de groupe avec les rapports de révision et, lorsque la date de clôture de ces comptes remonte à plus de six mois, des comptes intermédiaires;
-- 6. les dividendes payés pendant les cinq dernières années ou depuis la fondation;
-- 7. la décision relative à l’émission d’actions nouvelles.
-
-<sup>2</sup> Est public tout appel de souscriptions qui ne s’adresse pas à un cercle limité de personnes.
-
-<sup>3</sup> Si la société ne dispose pas d’un organe de révision, le conseil d’administration fait établir un rapport de révision par un réviseur agréé et rend compte du résultat de la révision dans le prospectus d’émission.[^art_652a-2]
-
-[^art_652a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_652a-2]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_652a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogé par l’annexe ch. 1 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
 
 ###### c. Droit de souscription préférentiel
 
@@ -8893,7 +8915,7 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 [^art_653-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^art_653-2]: RS 952.0
-[^art_653-3]: Introduit par le ch. 1 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
+[^art_653-3]: Introduit par l’annexe ch. 1 de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
 
 ###### 2. Limites
 
@@ -9328,7 +9350,7 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 [^art_671-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^art_671-2]: Abrogé par le ch. II 2 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^art_671-3]: Abrogé par le ch. II 1 de l’annexe à la LF du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
+[^art_671-3]: Abrogé par l’annexe ch. II 1 de la LF du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
 
 ###### 2. Réserve pour actions propres
 
@@ -9470,7 +9492,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 <sup>3</sup> L’actionnaire en demeure est tenu, envers la société, du montant qui n’est pas couvert par les prestations du nouvel actionnaire.
 
-##### G. Emission et transfert
+##### G. Émission et transfert
 
 ###### I. Actions au porteur
 
@@ -9627,7 +9649,7 @@ La société peut, après avoir entendu la personne concernée, biffer les inscr
 
 ###### Art. 687
 
-<sup>1</sup> L’acquéreur d’une action nominative qui n’est pas intégralement libérée répond des versements à l’égard de la société dès qu’il est inscrit sur le registre des actions.
+<sup>1</sup> L’acquéreur d’une action nominative qui n’est pas intégralement libéré répond des versements à l’égard de la société dès qu’il est inscrit sur le registre des actions.
 
 <sup>2</sup> Lorsque le souscripteur aliène son action, il peut être recherché pour le montant non versé si la société est déclarée en faillite dans les deux ans qui suivent son inscription sur le registre du commerce et si l’ayant cause a été déclaré déchu de ses droits d’actionnaire.
 
@@ -9697,10 +9719,12 @@ Si la société propose aux actionnaires de les faire représenter à une assemb
 
 <sup>2</sup> Si les instructions du déposant ne sont pas données à temps, le représentant dépositaire exerce le droit de vote conformément aux instructions générales du déposant; à défaut de celles-ci, il suit les propositions du conseil d’administration.
 
-<sup>3</sup> Sont considérés comme représentants dépositaires les établissements soumis à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^art_689d-2] ainsi que les gérants de fortune professionnels.
+<sup>3</sup> Sont considérés comme représentants dépositaires les établissements soumis à la loi du 8 novembre 1934 sur les banques[^art_689d-2] et les établissements financiers au sens de la loi fédérale du 15 juin 2018 sur les établissements financiers[^art_689d-3].[^art_689d-4]
 
 [^art_689d-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^art_689d-2]: RS 952.0
+[^art_689d-3]: RS 954.1
+[^art_689d-4]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 
 ###### d. Communication
 
@@ -9803,7 +9827,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 <sup>4</sup> Si les renseignements ou la consultation ont été refusés, le juge statue sur requête.[^art_697-2]
 
 [^art_697-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_697-2]: Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_697-2]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 ###### V. Droit à l’institution d’un contrôle spécial
 
@@ -10085,7 +10109,7 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 <sup>3</sup> Les titulaires d’actions nominatives qui n’ont pas adhéré à une décision ayant pour objet la transformation du but social ou l’introduction d’actions à droit de vote privilégié ne sont pas liés par les restrictions statutaires de la transmissibilité des actions pendant un délai de six mois à compter de la publication de cette décision dans la *Feuille officielle suisse du commerce.*
 
 [^art_704-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_704-2]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
+[^art_704-2]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
 [^art_704-3]: RS 952.0
 [^art_704-4]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 
@@ -10120,7 +10144,7 @@ L’assemblée générale peut décider, à la majorité des voix exprimées, de
 - 3. entraînent pour les actionnaires une inégalité de traitement ou un préjudice non justifiés par le but de la société;
 - 4. suppriment le but lucratif de la société sans l’accord de tous les actionnaires.[^art_706-1]
 
-<sup>3</sup> et 4 …[^art_706-2]
+<sup>3</sup> et 4 ...[^art_706-2]
 
 <sup>5</sup> Le jugement qui annule une décision de l’assemblée générale est opposable à tous les actionnaires, et chacun d’eux peut s’en prévaloir.
 
@@ -10138,7 +10162,7 @@ L’assemblée générale peut décider, à la majorité des voix exprimées, de
 <sup>3</sup> …[^art_706a-2]
 
 [^art_706a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_706a-2]: Abrogé par ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_706a-2]: Abrogé par l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 ###### VIII. Nullité
 
@@ -10542,7 +10566,7 @@ Les sociétés tenues à un contrôle restreint désignent comme organe de révi
 
 <sup>2</sup> L’organe de révision informe également l’assemblée générale lorsqu’il constate une violation de la loi ou des statuts:
 
-- 1. [^art_728c-1] si celle-ci est grave; ou
+- 1. [^art_728c-1] si celle-ci est grave, ou
 - 2. si le conseil d’administration omet de prendre des mesures adéquates après un avertissement écrit de l’organe de révision.
 
 <sup>3</sup> Si la société est manifestement surendettée et que le conseil d’administration omet d’en aviser le juge, l’organe de révision avertit ce dernier.[^art_728c-2]
@@ -10763,7 +10787,7 @@ Sauf le cas de faillite ou de décision judiciaire, la dissolution est inscrite 
 
 La société dissoute entre en liquidation, sauf en cas de fusion, de division ou de transfert de son patrimoine à une corporation de droit public.
 
-[^art_738-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^art_738-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 
 ##### B. Dissolution avec liquidation
 
@@ -10869,11 +10893,11 @@ Après la fin de la liquidation, les liquidateurs sont tenus d’aviser le prép
 
 ##### C. Dissolution sans liquidation
 
-###### I. …
+###### I. ...
 
 ###### Art. 748 à 750[^art_748-1]
 
-[^art_748-1]: Abrogés par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^art_748-1]: Abrogés par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 
 ###### II. Reprise par une corporation de droit public
 
@@ -10889,13 +10913,11 @@ Après la fin de la liquidation, les liquidateurs sont tenus d’aviser le prép
 
 ##### A. Responsabilité
 
-###### I. Pour le prospectus d’émission
+###### I. ...
 
 ###### Art. 752[^art_752-1]
 
-Ceux qui, lors de la fondation d’une société ou d’une émission d’actions, d’obligations ou d’autres titres, ont inséré, intentionnellement ou par négligence, dans les prospectus d’émission ou dans des documents analogues, des informations inexactes, trompeuses ou non conformes aux exigences légales, les ont diffusées ou ont participé à ces actes, répondent envers les acquéreurs des titres du dommage qu’ils leur ont causé.
-
-[^art_752-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^art_752-1]: Abrogé par l’annexe ch. 1 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
 
 ###### II. Dans les actes de fondation
 
@@ -10941,7 +10963,7 @@ Les fondateurs, les membres du conseil d’administration et toutes les personne
 <sup>2</sup> …[^art_756-2]
 
 [^art_756-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^art_756-2]: Abrogé par ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_756-2]: Abrogé par l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 ###### II. Prétentions dans la faillite
 
@@ -10980,17 +11002,19 @@ Les fondateurs, les membres du conseil d’administration et toutes les personne
 
 ##### D. Prescription
 
-###### Art. 760
+###### Art. 760[^art_760-1]
 
-<sup>1</sup> Les actions en responsabilité que régissent les dispositions qui précèdent se prescrivent par cinq ans à compter du jour où la partie lésée a eu connaissance du dommage, ainsi que de la personne responsable, et, dans tous les cas, par dix ans dès le jour où le fait dommageable s’est produit.
+<sup>1</sup> Les actions en responsabilité que régissent les dispositions qui précèdent se prescrivent par cinq ans à compter du jour où la partie lésée a eu connaissance du dommage ainsi que de la personne responsable et, dans tous les cas, par dix ans à compter du jour où le fait dommageable s’est produit ou a cessé.
 
-<sup>2</sup> Si les dommages-intérêts dérivent d’une infraction soumise par les lois pénales à une prescription de plus longue durée, cette prescription s’applique à l’action civile.
+<sup>2</sup> Si le fait dommageable résulte d’un acte punissable de la personne responsable, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.
+
+[^art_760-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 
 #### Chapitre VII: Participation de corporations de droit public
 
 ##### Art. 761[^art_761-1]
 
-[^art_761-1]: Abrogé par le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_761-1]: Abrogé par l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 
 ##### Art. 762
 
@@ -11083,7 +11107,7 @@ Les décisions de l’assemblée générale concernant la transformation du but 
 
 <sup>3</sup> …[^art_770-1]
 
-[^art_770-1]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^art_770-1]: Abrogé par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 
 #### E. Dénonciation
 
@@ -12307,7 +12331,7 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 ###### III. Droit éventuel à l’excédent
 
-###### 1. …
+###### 1. ...
 
 ###### Art. 858[^art_858-1]
 
@@ -12335,7 +12359,7 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 <sup>4</sup> …[^art_860-1]
 
-[^art_860-1]: Abrogé par le ch. II 1 de l’annexe à la LF du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
+[^art_860-1]: Abrogé par l’annexe ch. II 1 de la LF du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
 
 ###### 4. Emploi de l’excédent par les sociétés de crédit
 
@@ -12353,7 +12377,7 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 <sup>1</sup> Les statuts peuvent notamment prévoir la constitution de fonds destinés soit à créer et à soutenir des institutions[^art_862-1] de prévoyance[^art_862-2] au profit d’employés et d’ouvriers de l’entreprise, soit à favoriser des associés.
 
-<sup>2</sup> à 4 …[^art_862-3]
+<sup>2</sup> à 4 ...[^art_862-3]
 
 [^art_862-1]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845).
 [^art_862-2]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845).
@@ -12524,7 +12548,9 @@ Ne sont pas valables les dispositions statutaires qui limitent la responsabilit�
 
 <sup>1</sup> Les droits des créanciers dérivant de la responsabilité personnelle des divers associés peuvent encore être exercés par chacun d’eux dans l’année qui suit la clôture de la procédure de faillite, à moins qu’ils ne soient déjà éteints en vertu d’une disposition légale.
 
-<sup>2</sup> Le droit de recours des associés entre eux se prescrit également par une année à compter du paiement qui est l’objet du recours.
+<sup>2</sup> Le droit de recours des associés entre eux se prescrit par trois ans à compter du paiement qui est l’objet du recours.[^art_878-1]
+
+[^art_878-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 
 #### Chapitre V: Organisation de la société
 
@@ -12628,7 +12654,7 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>2</sup> La majorité des deux tiers des voix émises est nécessaire pour la dissolution de la société coopérative et pour la révision des statuts. Toutefois, les statuts peuvent assujettir ces décisions à des règles plus rigoureuses.[^art_888-1]
 
-[^art_888-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^art_888-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 
 ###### 2. Extension des obligations imposées aux associés
 
@@ -12682,7 +12708,7 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>2</sup> Ne peuvent être transférées les attributions de l’assemblée générale relatives à l’introduction ou à l’extension du régime des versements supplémentaires, à la dissolution de la société, à sa fusion, à sa scission et à la transformation de sa forme juridique.[^art_893-1]
 
-[^art_893-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^art_893-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 
 ##### B. Administration
 
@@ -12696,7 +12722,7 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>2</sup> Les personnes morales et les sociétés commerciales ne peuvent être nommées comme telles; leurs représentants sont toutefois éligibles à leur place.
 
-###### 2. …
+###### 2. ...
 
 ###### Art. 895[^art_895-1]
 
@@ -12881,11 +12907,11 @@ Sauf le cas de faillite, la dissolution de la société est communiquée au Bure
 
 <sup>5</sup> Si les statuts n’en disposent autrement, l’affectation est du ressort de l’assemblée générale.
 
-##### D. …
+##### D. ...
 
 ###### Art. 914[^art_914-1]
 
-[^art_914-1]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^art_914-1]: Abrogé par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 
 ##### E. Reprise par une corporation de droit public
 
@@ -12925,11 +12951,13 @@ Toutes les personnes chargées de l’administration, de la gestion, de la révi
 
 ##### D. Prescription
 
-###### Art. 919
+###### Art. 919[^art_919-1]
 
-<sup>1</sup> Les actions en responsabilité que régissent les dispositions qui précèdent se prescrivent par cinq ans à compter du jour où la partie lésée a eu connaissance du dommage, ainsi que de la personne responsable, et, dans tous les cas, par dix ans dès le jour où le fait dommageable s’est produit.
+<sup>1</sup> Les actions en responsabilité que régissent les dispositions qui précèdent se prescrivent par cinq ans à compter du jour où la partie lésée a eu connaissance du dommage ainsi que de la personne responsable et, dans tous les cas, par dix ans à compter du jour où le fait dommageable s’est produit ou a cessé.
 
-<sup>2</sup> Si les dommages-intérêts dérivent d’une infraction soumise par les lois pénales à une prescription de plus longue durée, cette prescription s’applique à l’action civile.
+<sup>2</sup> Si le fait dommageable résulte d’un acte punissable de la personne responsable, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.
+
+[^art_919-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 
 ##### E. Dans des sociétés de crédit et d’assurance
 
@@ -13018,7 +13046,7 @@ Les membres de la société qui entre dans une fédération ne peuvent être ast
 
 <sup>3</sup> Les cantons sont tenus subsidiairement du dommage non réparé par les fonctionnaires responsables.
 
-[^art_928-1]: Abrogé par le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), avec effet au 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_928-1]: Abrogé par l’annexe ch. 10 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), avec effet au 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ##### III. Ordonnances
 
@@ -13040,7 +13068,7 @@ Les membres de la société qui entre dans une fédération ne peuvent être ast
 
 <sup>2</sup> Le Conseil fédéral règle les conditions auxquelles, le cas échéant, le dépôt électronique de réquisitions et de pièces justificatives aux offices du registre du commerce est admissible. Il peut édicter des dispositions sur la conservation des pièces justificatives et prescrire aux cantons l’établissement d’extraits certifiés conformes du registre du commerce sous forme électronique.
 
-[^art_929a-1]: Introduit par le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^art_929a-1]: Introduit par l’annexe ch. 2 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
 
 ##### IV. Publicité
 
@@ -13060,7 +13088,7 @@ Le registre du commerce est public; la publicité s’applique aux demandes d’
 
 <sup>3</sup> Le Conseil fédéral édicte les prescriptions relatives à l’organisation de la *Feuille officielle suisse du commerce*.
 
-[^art_931-1]: Introduit par le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^art_931-1]: Introduit par l’annexe ch. 2 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
 
 #### B. Inscriptions
 
@@ -13128,7 +13156,7 @@ Le Conseil fédéral édicte les prescriptions particulières concernant l’ins
 
 <sup>3</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il peut prévoir que le numéro d’identification des entreprises figure, avec la raison de commerce, sur les lettres, les notes de commande et les factures.
 
-[^art_936a-1]: Introduit par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion (RO 2004 2617; FF 2000 3995). Nouvelle teneur selon le ch. 1 de l'annexe à la LF du 18 juin 2010 sur le numéro d’identification des entreprises, en vigueur depuis le 1er janv. 2011 (RO 2010 4989; FF 2009 7093).
+[^art_936a-1]: Introduit par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion (RO 2004 2617; FF 2000 3995). Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 juin 2010 sur le numéro d’identification des entreprises, en vigueur depuis le 1er janv. 2011 (RO 2010 4989; FF 2009 7093).
 [^art_936a-2]: RS 431.03
 
 ##### V. Modifications
@@ -13207,7 +13235,7 @@ Le préposé au registre du commerce doit inviter les intéressés à requérir 
 
 <sup>3</sup> Si les prescriptions impératives concernant l’organe de révision d’une association ne sont pas respectées, le préposé au registre du commerce requiert du juge qu’il prenne les mesures nécessaires.
 
-[^art_941a-1]: Introduit par le ch. 1 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations; RO 2005 4545; FF 2003 7425 7463). Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_941a-1]: Introduit par l’annexe ch. 1 de la LF du 8 oct. 2004 (Droit des fondations; RO 2005 4545; FF 2003 7425 7463). Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 
 ##### IX. Inobservation des prescriptions
 
@@ -13297,7 +13325,7 @@ La raison de commerce d’une société commerciale ou d’une société coopér
 
 <sup>2</sup> Lorsque le siège d’une entreprise est à l’étranger, la raison de la succursale indiquera en outre le siège de l’établissement principal, celui de la succursale et la désignation expresse de celle-ci avec sa qualité.
 
-##### V. …
+##### V. ...
 
 ###### Art. 953[^art_953-1]
 
@@ -13331,7 +13359,7 @@ Le préposé au registre du commerce doit inviter d’office les intéressés à
 
 L’inscription d’une raison de commerce au registre ne libère pas l’ayant droit de l’obligation de respecter les autres dispositions fédérales, notamment celles qui établissent une protection contre les tromperies dans les relations commerciales.
 
-[^art_955a-1]: Introduit par le ch. 2 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^art_955a-1]: Introduit par l’annexe ch. 2 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
 
 #### E. Protection des raisons de commerce
 
@@ -13922,7 +13950,7 @@ Demeurent réservées les règles spéciales concernant les divers papiers-valeu
 
 <sup>3</sup> Le déposant peut, sans le concours ni le consentement des autres déposants, exiger en tout temps la remise de papiers-valeurs à charge du dépôt collectif à hauteur de sa quote-part.
 
-[^art_973a-1]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^art_973a-1]: Introduit par l’annexe ch. 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 
 ###### II. Certificat global
 
@@ -13932,7 +13960,7 @@ Demeurent réservées les règles spéciales concernant les divers papiers-valeu
 
 <sup>2</sup> Le certificat global est un papier-valeur de même espèce que les papiers-valeurs qu’il remplace. Il appartient en copropriété aux propriétaires des titres qu’il remplace à proportion de leurs quote-parts respectives. L’art. 973*a*, al. 2, est applicable par analogie aux droits des copropriétaires.
 
-[^art_973b-1]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^art_973b-1]: Introduit par l’annexe ch. 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 
 ###### III. Droits-valeurs
 
@@ -13946,7 +13974,7 @@ Demeurent réservées les règles spéciales concernant les divers papiers-valeu
 
 <sup>4</sup> Le transfert des droits-valeurs exige une cession écrite. Leur nantissement est soumis aux règles relatives à l’engagement des créances.
 
-[^art_973c-1]: Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^art_973c-1]: Introduit par l’annexe ch. 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 
 #### Chapitre II: Des titres nominatifs
 
@@ -14026,7 +14054,7 @@ Le débiteur qui s’est réservé, sur le titre nominatif, la faculté de payer
 
 <sup>4</sup> Lorsque le porteur a perdu seulement la feuille de coupons ou le talon dont le titre était muni, il suffit que le titre principal soit produit à l’appui de sa requête.
 
-[^art_981-1]: Abrogé par le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_981-1]: Abrogé par l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 
 ###### 2. Défense de payer
 
@@ -14465,7 +14493,7 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 <sup>2</sup> La présentation d’une lettre de change à une chambre de compensation reconnue par la Banque nationale suisse équivaut à une présentation au paiement.[^art_1028-1]
 
-[^art_1028-1]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 3 oct. 2003 sur la Banque nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
+[^art_1028-1]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 3 oct. 2003 sur la Banque nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
 
 ###### 2. Quittance. Paiement partiel
 
@@ -14934,7 +14962,7 @@ La prescription est interrompue par l’introduction d’une action en justice, 
 
 <sup>2</sup> Dans cette ordonnance, le juge autorise le tiré à consigner, lors de l’échéance, le montant de la lettre de change et il désigne le lieu de la consignation.
 
-[^art_1072-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_1072-1]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 
 ###### 2. Si le détenteur du titre est connu
 
@@ -15366,7 +15394,7 @@ Lorsqu’un chèque est tiré entre deux places ayant des calendriers différent
 
 La présentation d’un chèque à une chambre de compensation reconnue par la Banque nationale suisse équivaut à la présentation au paiement.
 
-[^art_1118-1]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 3 oct. 2003 sur la Banque nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
+[^art_1118-1]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 3 oct. 2003 sur la Banque nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
 
 ###### 5. Révocation
 
@@ -15758,19 +15786,15 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 ### Titre trente-quatrième: Des emprunts par obligations
 
-#### Chapitre I: <br>Du prospectus obligatoire pour les émissions
-
-##### Art. 1156
-
-<sup>1</sup> Les obligations d’un emprunt ne peuvent être mises en souscription publique ou introduites en bourse que sur la foi d’un prospectus.
-
-<sup>2</sup> Les dispositions concernant le prospectus pour l’émission d’actions nouvelles sont applicables par analogie; au surplus, le prospectus doit mentionner le détail des conditions de l’emprunt, notamment en ce qui a trait aux intérêts, au remboursement, aux garanties particulières prévues pour les obligations et, le cas échéant, à la représentation de la communauté des créanciers.
-
-<sup>3</sup> Lorsque des obligations ont été émises sans un prospectus conforme aux dispositions qui précédent, ou lorsque le prospectus contient des assertions inexactes ou des indications contraires aux exigences de la loi, les personnes qui y ont contribué sont solidairement responsables du préjudice qu’elles ont causé intentionnellement ou par négligence.
+#### Chapitre I: ...
 
 #### Chapitre II: <br>De la communauté des créanciers dans les emprunts par obligations[^chapitre_ii_de_la_communauté_des_créanci-1]
 
 [^chapitre_ii_de_la_communauté_des_créanci-1]: Nouvelle teneur selon le ch. I de la LF du 1er avr. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820 830; FF 1947 III 905). Voir les disp. fin. de ce chapitre à la fin du CO (chap. II du tit. XXXIV).
+
+##### Art. 1156[^art_1156-1]
+
+[^art_1156-1]: Abrogé par l’annexe ch. 1 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
 
 ##### A. Conditions
 
@@ -15872,8 +15896,8 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 <sup>4</sup> Lorsque le débiteur n’a ou n’avait qu’un établissement en Suisse, le tribunal du lieu de cet établissement est impérativement compétent.[^art_1165-2]
 
-[^art_1165-1]: Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^art_1165-2]: Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_1165-1]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_1165-2]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 ###### 2. Sursis
 
@@ -16609,7 +16633,7 @@ Si des sociétés anonymes, sociétés en commandite par actions et sociétés c
 
 ##### Art. 4[^art_4-2]
 
-[^art_4-2]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^art_4-2]: Abrogé par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 
 ### C. Règles concernant le bilan
 
@@ -16687,11 +16711,11 @@ Les dispositions de l’ordonnance du 20 février 1918[^art_13-2] sur la communa
 [^art_13-2]: [RO 34 231, 35 301, 36 637 913]
 [^art_13-3]: [RO 51 684, 53 454, 57 1549, 58 936, 62 1072, 63 1343]
 
-### H. …
+### H. ...
 
 #### Art. 14[^art_14-3]
 
-[^art_14-3]: Abrogé par le ch. I let. c de l’annexe à la LF du 18 déc. 1987 sur le droit international privé, avec effet au 1er janv. 1989 (RO 1988 1776; FF 1983 I 255).
+[^art_14-3]: Abrogé par l’annexe ch. I let. c de la LF du 18 déc. 1987 sur le droit international privé, avec effet au 1er janv. 1989 (RO 1988 1776; FF 1983 I 255).
 
 ### J. Modification de la loi sur la poursuite pour dettes et la faillite
 
