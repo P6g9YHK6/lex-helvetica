@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20180923/it"
-version_date: "2018-09-23"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20200101/it"
+version_date: "2020-01-01"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Costituzione federale <br>della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 23 settembre 2018)
+del 18 aprile 1999 (Stato 1° gennaio 2020)
 
 ## Preambolo
 
@@ -686,7 +686,7 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>3</sup> Con la collaborazione dei Cantoni, la Confederazione stabilisce i principi per l’accesso dei giovani alla pratica musicale e la promozione dei talenti musicali.
 
-[^art_67aformazione-1]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 23 set. 2012 (DF del 15 mar. 2012, DCF del 29 gen. 2013 – RU 2013 435; FF 2009 419, 2010 1, 2012 3059 6177, 2013 1015).
+[^art_67aformazione-1]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 23 set. 2012 (DF del 15 mar. 2012, DCF del 29 gen. 2013 – RU 2013 435; FF 2009 491, 2010 1, 2012 3059 6177, 2013 1015).
 
 ##### Art. 68 Sport
 
@@ -895,7 +895,7 @@ La Confederazione riscuote una tassa per l’utilizzazione delle strade nazional
 - d. il prodotto netto dell’imposta di cui all’articolo 131 capoverso 2 lettera b;
 - e. una quota del prodotto netto dell’imposta di consumo sui carburanti, eccetto i carburanti per l’aviazione, di cui all’articolo 131 capoverso 1 lettera e; tale quota ammonta al 9 per cento dei mezzi di cui alla lettera c e al 9 per cento della metà del prodotto netto dell’imposta di consumo sui carburanti, eccetto i carburanti per l’aviazione, ma al massimo a 310 milioni di franchi all’anno; la legge disciplina l’indicizzazione di questo importo;
 - f. di norma, il 10 per cento del prodotto netto dell’imposta di consumo sui carburanti, eccetto i carburanti per l’aviazione, di cui all’articolo 131 capoverso 1 lettera e;
-- g. [^art_86impiego-3] ...
+- g. il prodotto, prelevato dal finanziamento speciale di cui al capoverso 3 lettera g e dai contributi dei Cantoni, destinato a compensare le spese supplementari derivanti dall’integrazione di nuove tratte nella rete delle strade nazionali;
 - h. altri mezzi assegnati per legge e connessi alla circolazione stradale.
 
 <sup>3</sup> È istituito un finanziamento speciale per i seguenti compiti e spese connessi alla circolazione stradale:
@@ -906,16 +906,14 @@ La Confederazione riscuote una tassa per l’utilizzazione delle strade nazional
 - d. contributi generali alle spese cantonali per le strade aperte ai veicoli a motore;
 - e. contributi ai Cantoni senza strade nazionali;
 - f. ricerca e amministrazione;
-- g. [^art_86impiego-4] ...
+- g. i contributi al fondo di cui al capoverso 2 lettera g.
 
 <sup>4</sup> Al finanziamento speciale è accreditata la metà del prodotto netto dell’imposta di consumo sui carburanti, eccetto i carburanti per l’aviazione, di cui all’articolo 131 capoverso 1 lettera e, al netto dei mezzi di cui al capoverso 2 lettera e.
 
 <sup>5</sup> Se ne è comprovata la necessità per il finanziamento speciale o per la costituzione di riserve adeguate nell’ambito di tale finanziamento, il prodotto dell’imposta di consumo di cui all’articolo 131 capoverso 1 lettera d è accreditato al finanziamento speciale anziché al fondo.
 
-[^art_86impiego-1]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
+[^art_86impiego-1]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018, i cpv. 2 lett. g e 3 lett. g entrano in vigore il 1° gen. 2020 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
 [^art_86impiego-2]: * Con disposizione transitoria.
-[^art_86impiego-3]: Entra in vigore il 1° gen. 2020.
-[^art_86impiego-4]: Entra in vigore il 1° gen. 2020.
 
 ##### Art. 87 Ferrovie e altri mezzi di trasporto[^art_87ferrovie-1]*
 
@@ -1116,7 +1114,7 @@ La Confederazione può sostenere le regioni del Paese economicamente minacciate 
 
 - a. completa il reddito contadino con pagamenti diretti al fine di remunerare in modo equo le prestazioni fornite, a condizione che sia fornita la prova che le esigenze ecologiche sono rispettate;
 - b. promuove mediante incentivi economicamente redditizi le forme di produzione particolarmente in sintonia con la natura e rispettose dell’ambiente e degli animali;
-- c. emana prescrizioni concernen1ti la dichiarazione relativa alla provenienza, la qualità, i metodi di produzione e i procedimenti di trasformazione delle derrate alimentari;
+- c. emana prescrizioni concernenti la dichiarazione relativa alla provenienza, la qualità, i metodi di produzione e i procedimenti di trasformazione delle derrate alimentari;
 - d. protegge l’ambiente dai danni dovuti all’utilizzazione eccessiva di fertilizzanti, prodotti chimici e altre sostanze ausiliarie;
 - e. può promuovere la ricerca, la consulenza e la formazione agricole e versare contributi d’investimento;
 - f. può emanare prescrizioni per consolidare la proprietà fondiaria rurale.
@@ -1355,7 +1353,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 - a. ogni progetto di ricerca presuppone che la persona che vi partecipa o la persona autorizzata dalla legge abbia dato il proprio consenso dopo essere stata sufficientemente informata; la legge può prevedere eccezioni; un rifiuto è in ogni caso vincolante;
 - b. i rischi e gli incomodi per le persone che partecipano a un progetto di ricerca non devono essere sproporzionati rispetto al beneficio che ne risulta;
-- c. un progetto di ricerca può essere effettuato con persone incapaci di discernimento soltanto se non si possono ottenere risultati equivalenti con persone capaci di discernimento; se il progetto di ricerca non lascia sperare in un beneficio diretto per la persona incapace di discernimento, i rischi e gli incomodi devono essere ridotti al minimo;
+- c. un progetto di ricerca può essere effettuato con persone incapaci di discernimento soltanto se non si possono ottenere risultati equivalenti con persone capaci di discernimento; se il progetto di ricerca non lascia sperare in un be1modi devono essere ridotti al minimo;
 - d. un esame indipendente del progetto di ricerca deve aver accertato che è garantita la tutela delle persone che vi partecipano.
 
 [^1art_118bricerca_sull_essere_umano-1]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 7 mar. 2010 (DF del 25 set. 2009, DCF del 15 apr. 2010 – RU 2010 1569; FF 2007 6099, 2009 5789, 2010 2317).
@@ -1474,7 +1472,7 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 L’azione penale e la pena per i reati sessuali o di pornografia commessi su fanciulli impuberi sono imprescrittibili.
 
-[^art_123bimprescrittibilit-1]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008 (DF del 13 giu. 2008, DCF del 23 gen. 2009 – RU 2009 471; FF 2006 3529, 2007 4931, 2008 4577, 2009 483).
+[^art_123bimprescrittibilit-1]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008 (DF del 13 giu. 2008, DCF del 23 gen. 2009 – RU 2009 471; FF 2006 3399, 2007 4931, 2008 4577, 2009 483).
 
 ##### Art. 123*c*[^art_123cmisura-1] Misura conseguente ai reati sessuali commessi su fanciulli o su persone inette a resistere o incapaci di discernimento
 
@@ -1519,8 +1517,8 @@ La legislazione sulla metrologia compete alla Confederazione.
 <sup>1</sup> La Confederazione può riscuotere un’imposta diretta:
 
 - a. sul reddito delle persone fisiche, con un’aliquota massima dell’11,5 per cento;
-- b. [^art_128imposte-2] sul reddito netto delle persone giuridiche, con un’aliquota massima dell’8,5 per cento.
-- c. [^art_128imposte-3] …
+- b. [^art_128imposte-2] sul reddito netto delle persone giuridiche, con un’aliquota massima dell’8,5 per cento;
+- c. [^art_128imposte-3] ...
 
 <sup>2</sup> Nella determinazione delle aliquote la Confederazione prende in considerazione l’onere causato dalle imposte dirette cantonali e comunali.
 
@@ -1678,7 +1676,7 @@ I partiti partecipano alla formazione dell’opinione e della volontà popolari.
 <sup>2</sup> Sottostanno al voto del Popolo:
 
 - a. le iniziative popolari per la revisione totale della Costituzione;
-- abis. [^art_140referendum-1] …
+- abis. [^art_140referendum-1] ...
 - b. [^art_140referendum-2] le iniziative popolari per la revisione parziale della Costituzione presentate in forma di proposta generica e respinte dall’Assemblea federale;
 - c. il principio di una revisione totale della Costituzione in caso di disaccordo fra le due Camere.
 
@@ -2253,7 +2251,7 @@ Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i
 
 <sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi secondo l’articolo 18 capoverso 2 della legge del 13 marzo 1964[^art_196disposizioni-10] sul lavoro.
 
-10\. …[^art_196disposizioni-11]
+10\. ...[^art_196disposizioni-11]
 
 11\. Disposizione transitoria dell’art. 113 (Previdenza professionale)
 
@@ -2283,7 +2281,7 @@ La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2020
 
 Fino all’emanazione della nuova legge federale[^art_196disposizioni-20], l’imposta sulla birra è riscossa secondo il diritto anteriore.
 
-16\. …[^art_196disposizioni-21]
+16\. ...[^art_196disposizioni-21]
 
 [^art_196disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
 [^art_196disposizioni-2]: RS 741.01
@@ -2393,11 +2391,11 @@ Per le bevande spiritose sono vietati il commercio ambulante e ogni forma di ven
 
 b. Art. 36quinquies cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo[^disposizioni_finali_del_decreto_federale-3]
 
-1 La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 tonnellate. …
+1 La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 tonnellate. ...
 
-2 … [Il Consiglio federale] Può esentare dalla tassa determinati veicoli e prevedere disposizioni speciali, segnatamente per gli spostamenti nelle zone di confine. Queste disposizioni non devono privilegiare i veicoli immatricolati all’estero. Il Consiglio federale può prevedere multe in casi di contravvenzione. I Cantoni prelevano la tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle prescrizioni per tutti i veicoli.
+2 ... [Il Consiglio federale] Può esentare dalla tassa determinati veicoli e prevedere disposizioni speciali, segnatamente per gli spostamenti nelle zone di confine. Queste disposizioni non devono privilegiare i veicoli immatricolati all’estero. Il Consiglio federale può prevedere multe in casi di contravvenzione. I Cantoni prelevano la tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle prescrizioni per tutti i veicoli.
 
-4 … Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
+4 ... Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
 
 c. Art. 121bis cpv. 1, 2 e 3 primo e secondo periodo[^disposizioni_finali_del_decreto_federale-4]
 
@@ -2409,7 +2407,7 @@ c. Art. 121bis cpv. 1, 2 e 3 primo e secondo periodo[^disposizioni_finali_del_de
 
 2 La maggioranza assoluta è accertata separatamente per ogni domanda. Non è tenuto conto delle domande lasciate senza risposta.
 
-3 Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. …
+3 Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. ...
 
 III
 
@@ -4950,7 +4948,7 @@ Voto
 - – di Cantone 142
 - – espressione fedele del 34
 
-### <br>W
+### W
 
 ### Z
 

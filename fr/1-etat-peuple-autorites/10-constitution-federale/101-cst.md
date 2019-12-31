@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20180923/fr"
-version_date: "2018-09-23"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20200101/fr"
+version_date: "2020-01-01"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Constitution fédérale <br>de la Confédération suisse
 
-du 18 avril 1999 (Etat le 23 septembre 2018)
+du 18 avril 1999 (Etat le 1er janvier 2020)
 
 ## Préambule
 
@@ -59,13 +59,13 @@ Les cantons sont souverains en tant que leur souveraineté n’est pas limitée 
 
 Les langues nationales sont l’allemand, le français, l’italien et le romanche.
 
-### Art. 5 Principes de l’activité de l’Etat régi par le droit
+### Art. 5 Principes de l’activité de l’État régi par le droit
 
-<sup>1</sup> Le droit est la base et la limite de l’activité de l’Etat.
+<sup>1</sup> Le droit est la base et la limite de l’activité de l’État.
 
-<sup>2</sup> L’activité de l’Etat doit répondre à un intérêt public et être proportionnée au but visé.
+<sup>2</sup> L’activité de l’État doit répondre à un intérêt public et être proportionnée au but visé.
 
-<sup>3</sup> Les organes de l’Etat et les particuliers doivent agir de manière conforme aux règles de la bonne foi.
+<sup>3</sup> Les organes de l’État et les particuliers doivent agir de manière conforme aux règles de la bonne foi.
 
 <sup>4</sup> La Confédération et les cantons respectent le droit international.
 
@@ -77,7 +77,7 @@ L’attribution et l’accomplissement des tâches étatiques se fondent sur le 
 
 ### Art. 6 Responsabilité individuelle et sociale
 
-Toute personne est responsable d’elle-même et contribue selon ses forces à l’accomplissement des tâches de l’Etat et de la société.
+Toute personne est responsable d’elle-même et contribue selon ses forces à l’accomplissement des tâches de l’État et de la société.
 
 ## Titre 2 Droits fondamentaux, citoyenneté et buts sociaux
 
@@ -87,7 +87,7 @@ Toute personne est responsable d’elle-même et contribue selon ses forces à l
 
 La dignité humaine doit être respectée et protégée.
 
-#### Art. 8 Egalité
+#### Art. 8 Égalité
 
 <sup>1</sup> Tous les êtres humains sont égaux devant la loi.
 
@@ -99,7 +99,7 @@ La dignité humaine doit être respectée et protégée.
 
 #### Art. 9 Protection contre l’arbitraire et protection de la bonne foi
 
-Toute personne a le droit d’être traitée par les organes de l’Etat sans arbitraire et conformément aux règles de la bonne foi.
+Toute personne a le droit d’être traitée par les organes de l’État sans arbitraire et conformément aux règles de la bonne foi.
 
 #### Art. 10 Droit à la vie et liberté personnelle
 
@@ -195,9 +195,9 @@ La liberté de l’art est garantie.
 
 <sup>1</sup> Les Suisses et les Suissesses ne peuvent être expulsés du pays; ils ne peuvent être remis à une autorité étrangère que s’ils y consentent.
 
-<sup>2</sup> Les réfugiés ne peuvent être refoulés sur le territoire d’un Etat dans lequel ils sont persécutés ni remis aux autorités d’un tel Etat.
+<sup>2</sup> Les réfugiés ne peuvent être refoulés sur le territoire d’un État dans lequel ils sont persécutés ni remis aux autorités d’un tel État.
 
-<sup>3</sup> Nul ne peut être refoulé sur le territoire d’un Etat dans lequel il risque la torture ou tout autre traitement ou peine cruels et inhumains.
+<sup>3</sup> Nul ne peut être refoulé sur le territoire d’un État dans lequel il risque la torture ou tout autre traitement ou peine cruels et inhumains.
 
 #### Art. 26 Garantie de la propriété
 
@@ -277,7 +277,7 @@ Toute personne a droit à ce que sa cause soit jugée par une autorité judiciai
 
 <sup>1</sup> Les droits fondamentaux doivent être réalisés dans l’ensemble de l’ordre juridique.
 
-<sup>2</sup> Quiconque assume une tâche de l’Etat est tenu de respecter les droits fondamentaux et de contribuer à leur réalisation.
+<sup>2</sup> Quiconque assume une tâche de l’État est tenu de respecter les droits fondamentaux et de contribuer à leur réalisation.
 
 <sup>3</sup> Les autorités veillent à ce que les droits fondamentaux, dans la mesure où ils s’y prêtent, soient aussi réalisés dans les relations qui lient les particuliers entre eux.
 
@@ -346,7 +346,7 @@ Toute personne a droit à ce que sa cause soit jugée par une autorité judiciai
 
 <sup>3</sup> Ils s’engagent en faveur des buts sociaux dans le cadre de leurs compétences constitutionnelles et des moyens disponibles.
 
-<sup>4</sup> Aucun droit subjectif à des prestations de l’Etat ne peut être déduit directement des buts sociaux.
+<sup>4</sup> Aucun droit subjectif à des prestations de l’État ne peut être déduit directement des buts sociaux.
 
 ## Titre 3 Confédération, cantons et communes
 
@@ -370,13 +370,13 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>1</sup> La Confédération n’assume que les tâches qui excèdent les possibilités des cantons ou qui nécessitent une réglementation uniforme par la Confédération.
 
-<sup>2</sup> Toute collectivité bénéficiant d’une prestation de l’Etat prend en charge les coûts de cette prestation.
+<sup>2</sup> Toute collectivité bénéficiant d’une prestation de l’État prend en charge les coûts de cette prestation.
 
-<sup>3</sup> Toute collectivité qui prend en charge les coûts d’une prestation de l’Etat décide de cette prestation.
+<sup>3</sup> Toute collectivité qui prend en charge les coûts d’une prestation de l’État décide de cette prestation.
 
 <sup>4</sup> Les prestations de base doivent être accessibles à tous dans une mesure comparable.
 
-<sup>5</sup> Les tâches de l’Etat doivent être accomplies de manière rationnelle et adéquate.
+<sup>5</sup> Les tâches de l’État doivent être accomplies de manière rationnelle et adéquate.
 
 [^art_43aprincipes-1]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er janv. 2008 (AF du 3 oct. 2003, ACF du 26 janv. 2005, ACF du 7 nov. 2007; RO 2007 5765; FF 2002 2155, 2003 6035, 2005 883).
 
@@ -435,7 +435,7 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 ##### Art. 48*a*[^art_48ad-1] Déclaration de force obligatoire générale et obligation d’adhérer à des conventions
 
-<sup>1</sup> A la demande des cantons intéressés, la Confédération peut donner force obligatoire générale à des conventions intercantonales ou obliger certains cantons à adhérer à des conventions intercantonales dans les domaines suivants:
+<sup>1</sup> À la demande des cantons intéressés, la Confédération peut donner force obligatoire générale à des conventions intercantonales ou obliger certains cantons à adhérer à des conventions intercantonales dans les domaines suivants:
 
 - a. exécution des peines et des mesures;
 - b. [^art_48ad-2] instruction publique pour les domaines visés à l’art. 62, al. 4;
@@ -720,15 +720,15 @@ Les cantons définissent les tâches qu’ils accomplissent dans le cadre de leu
 
 <sup>2</sup> Elle peut légiférer pour encourager une offre d’œuvres cinématographiques variée et de qualité.
 
-##### Art. 72 Eglise et Etat
+##### Art. 72 Église et État
 
-<sup>1</sup> La réglementation des rapports entre l’Eglise et l’Etat est du ressort des cantons.
+<sup>1</sup> La réglementation des rapports entre l’Église et l’État est du ressort des cantons.
 
 <sup>2</sup> Dans les limites de leurs compétences respectives, la Confédération et les cantons peuvent prendre des mesures propres à maintenir la paix entre les membres des diverses communautés religieuses.
 
-<sup>3</sup> La construction de minarets est interdite.[^art_72eglise-1]
+<sup>3</sup> La construction de minarets est interdite.[^art_72-1]
 
-[^art_72eglise-1]: Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 2009 (AF du 12 juin 2009, ACF du 5 mai 2010; RO 2010 2161; FF 2008 6259 6923, 2009 3903, 2010 3117).
+[^art_72-1]: Accepté en votation populaire du 29 nov. 2009, en vigueur depuis le 29 nov. 2009 (AF du 12 juin 2009, ACF du 5 mai 2010; RO 2010 2161; FF 2008 6259 6923, 2009 3903, 2010 3117).
 
 #### Section 4 Environnement et aménagement du territoire
 
@@ -781,7 +781,7 @@ La Confédération et les cantons œuvrent à l’établissement d’un équilib
 
 <sup>4</sup> Les cantons disposent des ressources en eau. Ils peuvent prélever, dans les limites prévues par la législation fédérale, une taxe pour leur utilisation. La Confédération a le droit d’utiliser les eaux pour ses entreprises de transport, auquel cas elle paie une taxe et une indemnité.
 
-<sup>5</sup> Avec le concours des cantons concernés, elle statue sur les droits relatifs aux ressources en eau qui intéressent plusieurs Etats et fixe les taxes d’utilisation de ces ressources. Elle statue également sur ces droits lorsque les ressources en eau intéressent plusieurs cantons et que ces derniers ne s’entendent pas.
+<sup>5</sup> Avec le concours des cantons concernés, elle statue sur les droits relatifs aux ressources en eau qui intéressent plusieurs États et fixe les taxes d’utilisation de ces ressources. Elle statue également sur ces droits lorsque les ressources en eau intéressent plusieurs cantons et que ces derniers ne s’entendent pas.
 
 <sup>6</sup> Dans l’accomplissement de ses tâches, elle prend en considération les intérêts des cantons d’où provient l’eau.
 
@@ -893,7 +893,7 @@ La Confédération prélève une redevance pour l’utilisation des routes natio
 - d. le produit net de la redevance prévue à l’art. 131, al. 2, let. b;
 - e. une part du produit net de l’impôt à la consommation prélevé sur tous les carburants, à l’exception des carburants d’aviation, conformément à l’art. 131, al. 1, let. e; la part correspond à 9 % des moyens prévus à la let. c et à 9 % de la moitié du produit net de l’impôt à la consommation prélevé sur tous les carburants, à l’exception des carburants d’aviation, mais au plus à 310 millions de francs par an; son indexation est régie par la loi;
 - f. en règle générale 10 % du produit net de l’impôt à la consommation prélevé sur tous les carburants, à l’exception des carburants d’aviation, conformément à l’art. 131, al. 1, let. e;
-- g. [^art_86utilisation-3] …
+- g. les revenus issus du financement spécial au sens de l’al. 3, let. g, et des contributions des cantons aux fins de compensation des dépenses supplémentaires induites par l’intégration de nouveaux tronçons dans le réseau des routes nationales;
 - h. d’autres moyens affectés par la loi et en lien avec la circulation routière.
 
 <sup>3</sup> Un financement spécial est géré pour les tâches et les dépenses suivantes, qui sont liées à la circulation routière:
@@ -904,16 +904,14 @@ La Confédération prélève une redevance pour l’utilisation des routes natio
 - d. contributions générales aux frais des cantons relatifs aux routes ouvertes à la circulation des véhicules automobiles;
 - e. contributions aux cantons dépourvus de routes nationales;
 - f. recherche et administration;
-- g. [^art_86utilisation-4] …
+- g. contributions au fonds visées à l’al. 2, let. g.
 
 <sup>4</sup> La moitié du produit net de l’impôt à la consommation prélevé sur tous les carburants, à l’exception des carburants d’aviation, conformément à l’art. 131, al. 1, let. e, est créditée au financement spécial après déduction des moyens visés à l’al. 2, let. e.
 
 <sup>5</sup> Si le besoin est avéré dans le financement spécial et en vue de constituer une provision appropriée dans le cadre de ce financement, les revenus de l’impôt à la consommation selon l’art. 131, al. 1, let. d, sont à imputer sur le financement spécial au lieu d’être affectés au fonds.
 
-[^art_86utilisation-1]: Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 1er janv. 2018 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; RO 2017 6731; FF 2015 1899, 2016 7371 8121, 2017 3213).
+[^art_86utilisation-1]: Accepté en votation populaire du 12 fév. 2017, en vigueur depuis le 1er janv. 2018, sauf l’al. 2 let. g et l’al. 3 let. g, en vigueur depuis le 1er janv. 2020 (AF du 18 fév. 2015, AF du 30 sept. 2016, ACF du 10 nov. 2016, ACF du 13 avr. 2017; RO 2017 6731; FF 2015 1899, 2016 7371 8121, 2017 3213).
 [^art_86utilisation-2]: * avec disposition transitoire
-[^art_86utilisation-3]: Pas encore en vigueur.
-[^art_86utilisation-4]: Pas encore en vigueur.
 
 ##### Art. 87 Chemins de fer et autres moyens de transport[^art_87chemins-1][^art_87chemins-2]*
 
@@ -960,7 +958,7 @@ La moitié du produit net de l’impôt à la consommation sur les carburants d�
 
 [^art_88chemins-1]: Accepté en votation populaire du 23 sept. 2018, en vigueur depuis le 23 sept. 2018 (AF du 13 mars 2018, ACF du 21 janv. 2019; RO 2019 525; FF 2016 1631, 2017 5547, 2018 1849, 2019 1291).
 
-#### Section 6 Energie et communications
+#### Section 6 Énergie et communications
 
 ##### Art. 89 Politique énergétique
 
@@ -974,11 +972,11 @@ La moitié du produit net de l’impôt à la consommation sur les carburants d�
 
 <sup>5</sup> Dans sa politique énergétique, la Confédération tient compte des efforts des cantons, des communes et des milieux économiques; elle prend en considération les réalités de chaque région et les limites de ce qui est économiquement supportable.
 
-##### Art. 90 Energie nucléaire[^art_90energie-1]*
+##### Art. 90 Énergie nucléaire[^art_90-1]*
 
 La législation sur l’énergie nucléaire relève de la compétence de la Confédération.
 
-[^art_90energie-1]: * avec disposition transitoire
+[^art_90-1]: * avec disposition transitoire
 
 ##### Art. 91 Transport d’énergie
 
@@ -1004,7 +1002,7 @@ La législation sur l’énergie nucléaire relève de la compétence de la Conf
 
 <sup>5</sup> Les plaintes relatives aux programmes peuvent être soumises à une autorité indépendante.
 
-#### Section 7 Economie
+#### Section 7 Économie
 
 ##### Art. 94 Principes de l’ordre économique
 
@@ -1403,7 +1401,7 @@ La Confédération et les cantons pourvoient, dans les limites de leurs compéte
 
 <sup>3</sup> Ils sont privés de leur titre de séjour, indépendamment de leur statut, et de tous leurs droits à séjourner en Suisse:
 
-- a. s’ils ont été condamnés par un jugement entré en force pour meurtre, viol, ou tout autre délit sexuel grave, pour un acte de violence d’une autre nature tel que le brigandage, la traite d’êtres humains, le trafic de drogue ou l’effraction; ou
+- a. s’ils ont été condamnés par un jugement entré en force pour meurtre, viol, ou tout autre délit sexuel grave, pour un acte de violence d’une autre nature tel que le brigandage, la traite d’êtres humains, le trafic de drogue ou l’effraction, ou
 - b. s’ils ont perçu abusivement des prestations des assurances sociales ou de l’aide sociale.[^art_121l-3]
 
 <sup>4</sup> Le législateur précise les faits constitutifs des infractions visées à l’al. 3. Il peut les compléter par d’autres faits constitutifs.[^art_121l-4]
@@ -1499,7 +1497,7 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>3</sup> Des besoins financiers exceptionnels peuvent justifier un relèvement approprié du plafond des dépenses cité à l’al. 2. L’Assemblée fédérale décide d’un tel relèvement conformément à l’art. 159, al. 3, let. c.
 
-<sup>4</sup> Si les dépenses totales figurant dans le compte d’Etat dépassent le plafond fixé conformément aux al. 2 ou 3, les dépenses supplémentaires seront compensées les années suivantes.
+<sup>4</sup> Si les dépenses totales figurant dans le compte d’État dépassent le plafond fixé conformément aux al. 2 ou 3, les dépenses supplémentaires seront compensées les années suivantes.
 
 <sup>5</sup> La loi règle les modalités.
 
@@ -1724,13 +1722,13 @@ Les partis politiques contribuent à former l’opinion et la volonté populaire
 
 ### Chapitre 1 Dispositions générales
 
-#### Art. 143 Eligibilité
+#### Art. 143 Éligibilité
 
 Tout citoyen ou citoyenne ayant le droit de vote est éligible au Conseil national, au Conseil fédéral et au Tribunal fédéral.
 
 #### Art. 144 Incompatibilités
 
-<sup>1</sup> Les fonctions de membre du Conseil national, du Conseil des Etats, du Conseil fédéral et de juge au Tribunal fédéral sont incompatibles.
+<sup>1</sup> Les fonctions de membre du Conseil national, du Conseil des États, du Conseil fédéral et de juge au Tribunal fédéral sont incompatibles.
 
 <sup>2</sup> Les membres du Conseil fédéral, de même que les juges au Tribunal fédéral assumant une charge complète, ne peuvent revêtir aucune autre fonction au service de la Confédération ou d’un canton, ni exercer d’autre activité lucrative.
 
@@ -1756,7 +1754,7 @@ Les cantons, les partis politiques et les milieux intéressés sont invités à 
 
 <sup>1</sup> L’Assemblée fédérale est l’autorité suprême de la Confédération, sous réserve des droits du peuple et des cantons.
 
-<sup>2</sup> Elle se compose de deux Chambres, le Conseil national et le Conseil des Etats, dotées des mêmes compétences.
+<sup>2</sup> Elle se compose de deux Chambres, le Conseil national et le Conseil des États, dotées des mêmes compétences.
 
 ##### Art. 149 Composition et élection du Conseil national
 
@@ -1768,13 +1766,13 @@ Les cantons, les partis politiques et les milieux intéressés sont invités à 
 
 <sup>4</sup> Les sièges sont répartis entre les cantons proportionnellement à leur population. Chaque canton a droit à un siège au moins.
 
-##### Art. 150 Composition et élection du Conseil des Etats
+##### Art. 150 Composition et élection du Conseil des États
 
-<sup>1</sup> Le Conseil des Etats se compose de 46 députés des cantons.
+<sup>1</sup> Le Conseil des États se compose de 46 députés des cantons.
 
 <sup>2</sup> Les cantons d’Obwald, de Nidwald, de Bâle-Ville, de Bâle-Campagne, d’Appenzell Rhodes-Extérieures et d’Appenzell Rhodes-Intérieures élisent chacun un député; les autres cantons élisent chacun deux députés.
 
-<sup>3</sup> Les cantons édictent les règles applicables à l’élection de leurs députés au Conseil des Etats.
+<sup>3</sup> Les cantons édictent les règles applicables à l’élection de leurs députés au Conseil des États.
 
 ##### Art. 151 Sessions
 
@@ -1808,7 +1806,7 @@ L’Assemblée fédérale dispose des Services du parlement. Elle peut faire app
 
 ##### Art. 156 Délibérations séparées
 
-<sup>1</sup> Le Conseil national et le Conseil des Etats délibèrent séparément.
+<sup>1</sup> Le Conseil national et le Conseil des États délibèrent séparément.
 
 <sup>2</sup> Les décisions de l’Assemblée fédérale requièrent l’approbation des deux conseils.
 
@@ -1825,7 +1823,7 @@ L’Assemblée fédérale dispose des Services du parlement. Elle peut faire app
 
 ##### Art. 157 Délibérations communes
 
-<sup>1</sup> Le Conseil national et le Conseil des Etats délibèrent en conseils réunis, sous la direction du président ou de la présidente du Conseil national, pour:
+<sup>1</sup> Le Conseil national et le Conseil des États délibèrent en conseils réunis, sous la direction du président ou de la présidente du Conseil national, pour:
 
 - a. procéder à des élections;
 - b. statuer sur les conflits de compétence entre les autorités fédérales suprêmes;
@@ -1912,9 +1910,9 @@ Les séances des conseils sont publiques. La loi peut prévoir des exceptions.
 
 ##### Art. 167 Finances
 
-L’Assemblée fédérale vote les dépenses de la Confédération, établit le budget et approuve le compte d’Etat.
+L’Assemblée fédérale vote les dépenses de la Confédération, établit le budget et approuve le compte d’État.
 
-##### Art. 168 Elections
+##### Art. 168 Élections
 
 <sup>1</sup> L’Assemblée fédérale élit les membres du Conseil fédéral, le chancelier ou la chancelière de la Confédération, les juges au Tribunal fédéral et le général.
 
@@ -1926,7 +1924,7 @@ L’Assemblée fédérale vote les dépenses de la Confédération, établit le 
 
 <sup>2</sup> Le secret de fonction ne constitue pas un motif qui peut être opposé aux délégations particulières des commissions de contrôle prévues par la loi.
 
-##### Art. 170 Evaluation de l’efficacité
+##### Art. 170 Évaluation de l’efficacité
 
 L’Assemblée fédérale veille à ce que l’efficacité des mesures prises par la Confédération fasse l’objet d’une évaluation.
 
@@ -1952,7 +1950,7 @@ L’Assemblée fédérale peut confier des mandats au Conseil fédéral. La loi 
 - d. elle ordonne le service actif et, à cet effet, met sur pied l’armée ou une partie de l’armée;
 - e. elle prend des mesures afin d’assurer l’application du droit fédéral;
 - f. elle statue sur la validité des initiatives populaires qui ont abouti;
-- g. elle participe aux planifications importantes des activités de l’Etat;
+- g. elle participe aux planifications importantes des activités de l’État;
 - h. elle statue sur des actes particuliers lorsqu’une loi fédérale le prévoit expressément;
 - i. elle statue sur les conflits de compétence entre les autorités fédérales suprêmes;
 - k. elle statue sur les recours en grâce et prononce l’amnistie.
@@ -2014,7 +2012,7 @@ La Chancellerie fédérale est l’état-major du Conseil fédéral. Elle est di
 
 ##### Art. 180 Politique gouvernementale
 
-<sup>1</sup> Le Conseil fédéral détermine les buts et les moyens de sa politique gouvernementale. Il planifie et coordonne les activités de l’Etat.
+<sup>1</sup> Le Conseil fédéral détermine les buts et les moyens de sa politique gouvernementale. Il planifie et coordonne les activités de l’État.
 
 <sup>2</sup> Il renseigne le public sur son activité en temps utile et de manière détaillée, dans la mesure où aucun intérêt public ou privé prépondérant ne s’y oppose.
 
@@ -2030,7 +2028,7 @@ Le Conseil fédéral soumet à l’Assemblée fédérale des projets relatifs au
 
 ##### Art. 183 Finances
 
-<sup>1</sup> Le Conseil fédéral élabore le plan financier ainsi que le projet du budget et établit le compte d’Etat.
+<sup>1</sup> Le Conseil fédéral élabore le plan financier ainsi que le projet du budget et établit le compte d’État.
 
 <sup>2</sup> Il veille à une gestion financière correcte.
 
@@ -2229,7 +2227,7 @@ Le trafic de transit des marchandises doit avoir été transféré de la route a
 
 <sup>5</sup> Le présent chiffre est applicable jusqu’à l’achèvement des travaux de construction et du financement (remboursement des avances) des grands projets ferroviaires mentionnés à l’al. 1.
 
-4\. Disposition transitoire ad art. 90 (Energie nucléaire)
+4\. Disposition transitoire ad art. 90 (Énergie nucléaire)
 
 Jusqu’au 23 septembre 2000, aucune autorisation générale et aucune autorisation de construire, de mettre en service ou d’exploiter de nouvelles installations destinées à la production d’énergie nucléaire ne sera accordée.
 
@@ -2477,7 +2475,7 @@ Actes
 
 Action civile 30
 
-Activité de l’Etat 5
+Activité de l’État 5
 
 Activité étatique 180
 
@@ -2487,7 +2485,7 @@ Activité étatique 180
 Activité
 
 - – indépendante 113
-- – de l’Etat 173
+- – de l’État 173
 
 Adaptation de projets de révision ch. III
 
@@ -2635,8 +2633,7 @@ Autonomie
 Autorisation
 
 - – de naturalisation 38
-
-– des jeux d’argent 106
+- – des jeux d’argent 106
 
 Autorité
 
@@ -2879,7 +2876,7 @@ Compétences
 - – du Conseil fédéral 180–187
 - – du Tribunal fédéral 189
 
-Compte d’Etat 167, 183
+Compte d’État 167, 183
 
 Conception des programmes 93
 
@@ -2925,7 +2922,7 @@ Congés dans le bail à loyer 109
 
 Conjoncture, évolution de la 100
 
-Conseil des Etats
+Conseil des États
 
 - – composition et élection 150
 - – incompatibilités 144
@@ -3208,7 +3205,7 @@ Droit
 - – politiques 34, 37, 39, 136, 164, 189
 - – régaliens des cantons 94
 - – restriction de droits constitutionnels 164
-- – subjectif à des prestations de l’Etat 41
+- – subjectif à des prestations de l’État 41
 - – violation de droits constitutionnels 189
 
 Droits fondamentaux
@@ -3232,11 +3229,11 @@ Eau 76
 - – cycle hydrologique 76
 - – redevance hydraulique 76
 
-Ecole de sport 68
+École de sport 68
 
-Ecoles 19, 62
+Écoles 19, 62
 
-Economie
+Économie
 
 - – compétence de la Confédération 94–107
 - – statistique 65
@@ -3246,23 +3243,23 @@ Effet horizontal des droits fondamentaux 35
 
 Efficacité des mesures 170
 
-Egalité 8, 109
+Égalité 8, 109
 
-Egalité des chances 2
+Égalité des chances 2
 
-Eglise 72
+Église 72
 
-Election
+Élection
 
-- – du Conseil des Etats 150
+- – du Conseil des États 150
 - – du Conseil fédéral, du chancelier de la Confédération, du Tribunal fédéral, du général 168
 - – du Conseil national 149
 - – par l’Assemblée fédérale 157, 168
 - – par le Conseil fédéral 187
 
-Eléments naturels 86
+Éléments naturels 86
 
-Eligibilité dans les autorités fédérales 143
+Éligibilité dans les autorités fédérales 143
 
 Embryons 119
 
@@ -3279,9 +3276,9 @@ Encouragement
 
 Endettement, frein à l’ 126
 
-Energie, compétence de la Confédération 89–91
+Énergie, compétence de la Confédération 89–91
 
-Energie nucléaire 90, 196 ch. 4
+Énergie nucléaire 90, 196 ch. 4
 
 Enfant
 
@@ -3343,15 +3340,15 @@ Environnement
 
 EPF 63*a*
 
-Epidémies 118
+Épidémies 118
 
-Epuration des eaux, convention intercantonale 48*a*
+Épuration des eaux, convention intercantonale 48*a*
 
-Equilibre des dépenses et des recettes 126
+Équilibre des dépenses et des recettes 126
 
-Equipement 108
+Équipement 108
 
-Equipement de l’armée 60
+Équipement de l’armée 60
 
 Espace économique 95
 
@@ -3363,40 +3360,40 @@ Espèces
 
 Essence des droits fondamentaux 36
 
-Etablissement
+Établissement
 
 - – en général 24, 121
 - – personnes nouvellement établies 39
 
-Etablissements
+Établissements
 
 - – droit pénal 123
 
-Etat
+État
 
 - – de droit 5
 - – rapports avec la société 6
-- – rapports avec l’Eglise 72
+- – rapports avec l’Église 72
 
-Etat-major du Conseil fédéral 179
+État-major du Conseil fédéral 179
 
-Etats (cantons) 136–142, 195
+États (cantons) 136–142, 195
 
-Etranger 54 à 56, 166, 184
+Étranger 54 à 56, 166, 184
 
-Etrangères, affaires 54
+Étrangères, affaires 54
 
-Etrangers 121, 121*a*
+Étrangers 121, 121*a*
 
-Etre humain
+Être humain
 
 - – dignité 7
 - – égalité 8
 - – recherche 118*b*
 
-Evaluation 170
+Évaluation 170
 
-Evolution des prix, adaptation des rentes à l’- 112
+Évolution des prix, adaptation des rentes à l’- 112
 
 Excédents de dépenses 126
 
@@ -3838,7 +3835,7 @@ Liens avec des groupes d’intérêts des parlementaires 161
 
 Lieu de domicile 39
 
-Limite de l’activité de l’Etat 5
+Limite de l’activité de l’État 5
 
 Livraison d’énergie 91
 
@@ -3914,7 +3911,7 @@ Marchandises, trafic de 84, 196 ch. 1
 
 Marché pour les produits agricoles 104
 
-Marge de manoeuvre des cantons 46
+Marge de manœuvre des cantons 46
 
 Mariage 14, 38
 
@@ -4062,7 +4059,7 @@ Ordre
 - – économique 94
 - – international 2
 
-Organes, de l’Etat 5, 9
+Organes, de l’État 5, 9
 
 Organisation
 
@@ -4204,7 +4201,7 @@ Plaintes relatives aux programmes 93
 
 Plan financier 183
 
-Planifications importantes des activités de l’Etat 173
+Planifications importantes des activités de l’État 173
 
 Plurilinguisme 70
 
@@ -4237,7 +4234,7 @@ Pratique du sport par les jeunes 68
 
 Précipitations 76
 
-Présidence du Conseil national et du Conseil des Etats 152
+Présidence du Conseil national et du Conseil des États 152
 
 Président du Conseil national 152, 157
 
@@ -4279,7 +4276,7 @@ Principe
 - – de proportionnalité 5, 36
 - – de territorialité dans le domaine des langues 70
 
-Principes de l’activité de l’Etat 5
+Principes de l’activité de l’État 5
 
 Prise de position 45, 55
 
@@ -4692,7 +4689,7 @@ Système
 
 Tâches
 
-- – de l’Etat 35
+- – de l’État 35
 - – d’intérêt régional 48
 - – étatiques 5*a*, 43*a*
 
@@ -4749,7 +4746,7 @@ Traités internationaux
 - – compétence de l’Assemblée fédérale 166
 - – compétence du Conseil fédéral 184
 - – consultation 147
-- – mise en oeuvre de 141*a*
+- – mise en œuvre de 141*a*
 - – référendum facultatif 141, 141*a*
 - – référendum obligatoire 141*a*
 - – violation 189
@@ -4861,7 +4858,7 @@ Voies
 - – cyclables 88
 - – de droit des organisations de consommateurs 97
 
-Vote de l’Etat 142
+Vote de l’État 142
 
 Votations
 
