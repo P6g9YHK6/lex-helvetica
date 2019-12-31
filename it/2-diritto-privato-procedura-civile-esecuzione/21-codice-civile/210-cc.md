@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20190101/it"
-version_date: "2019-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20200101/it"
+version_date: "2020-01-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° gennaio 2019) (Stato 1° gennaio 2019)
+del 10 dicembre 1907 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -146,7 +146,7 @@ Chi è maggiorenne e capace di discernimento ha l’esercizio dei diritti civili
 
 [^art_14-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
-###### c. …
+###### c. ...
 
 ###### Art. 15[^art_15-1]
 
@@ -366,7 +366,7 @@ Il domicilio dei maggiorenni sotto curatela generale è nella sede dell’autori
 
 [^art_28b-1]: Introdotto dal n. I della LF del 16 dic. 1983 (RU 1984 778; FF 1982 II 628). Nuovo testo giusta il n. I della LF del 23 giu. 2006 (Protezione della personalità in caso di violenza, minacce o insidie), in vigore dal 1° lug. 2007 (RU 2007 137; FF 2005 6127 6151).
 
-###### 3. …
+###### 3. ...
 
 ###### Art. 28*c* a 28*f*[^art_28c-1]
 
@@ -1357,7 +1357,7 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 [^art_89a-18]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
 [^art_89a-19]: Abrogato dal n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
 [^art_89a-20]: Nuovo testo giusta il n. II 1 della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^art_89a-21]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RU 1983 797; FF 1976 I 113). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2431).
+[^art_89a-21]: Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RU 1983 797; FF 1976 I 113). Nuovo testo giusta il n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2416).
 [^art_89a-22]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
 [^art_89a-23]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2015 (RU 2016 935; FF 2014 5295 5673).
 
@@ -1505,22 +1505,23 @@ Chi vuol contrarre un nuovo matrimonio deve fornire la prova che il suo matrimon
 - 2. l’identità dei fidanzati sia accertata;
 - 3. [^art_99-1] siano soddisfatti i requisiti del matrimonio, in particolare se non sussistano circostanze secondo cui la domanda manifestamente non corrisponde alla libera volontà dei fidanzati.
 
-<sup>2</sup> Se tale è il caso, l’ufficio dello stato civile comunica ai fidanzati la conclusione della procedura preparatoria nonché i termini legali per la celebrazione del matrimonio.
+<sup>2</sup> Se tale è il caso, l’ufficio dello stato civile comunica ai fidanzati la conclusione della procedura preparatoria nonché il termine legale per la celebrazione del matrimonio.[^art_99-2]
 
 <sup>3</sup> L’ufficio dello stato civile fissa d’intesa con i fidanzati, nel quadro delle disposizioni cantonali, il momento della celebrazione del matrimonio oppure, se ne è richiesto, autorizza la celebrazione in un altro circondario dello stato civile.
 
-<sup>4</sup> L’ufficio dello stato civile comunica all’autorità competente l’identità dei fidanzati che non hanno fornito la prova della legalità del loro soggiorno in Svizzera.[^art_99-2]
+<sup>4</sup> L’ufficio dello stato civile comunica all’autorità competente l’identità dei fidanzati che non hanno fornito la prova della legalità del loro soggiorno in Svizzera.[^art_99-3]
 
 [^art_99-1]: Nuovo testo giusta il n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-[^art_99-2]: Introdotto dal n. I della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
+[^art_99-2]: Nuovo testo giusta il n. I della LF del 28 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3813; FF 2017 5777).
+[^art_99-3]: Introdotto dal n. I della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
 
-###### III. Termini
+###### III. Termine
 
-###### Art. 100
+###### Art. 100[^art_100-1]
 
-<sup>1</sup> Il matrimonio può essere celebrato al più presto dieci giorni e al più tardi tre mesi dopo la comunicazione della chiusura della procedura preparatoria.
+Il matrimonio può essere celebrato al più tardi tre mesi dopo la comunicazione della chiusura della procedura preparatoria.
 
-<sup>2</sup> Quando uno dei fidanzati è in pericolo di morte e vi è da temere che l’osservanza del termine di dieci giorni non sia più possibile, l’ufficiale dello stato civile può, dietro presentazione di un attestato medico, abbreviare il termine o celebrare immediatamente il matrimonio.
+[^art_100-1]: Nuovo testo giusta il n. I della LF del 28 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3813; FF 2017 5777).
 
 ###### C. Celebrazione del matrimonio
 
@@ -2252,7 +2253,7 @@ La convenzione matrimoniale si fa per atto pubblico firmato dalle persone contra
 
 <sup>3</sup> L’istanza di separazione dei beni per durevole incapacità di discernimento può essere proposta anche dal rappresentante legale del coniuge incapace.
 
-###### 2. …
+###### 2. ...
 
 ###### Art. 186[^art_186-1]
 
@@ -2314,7 +2315,7 @@ In caso di separazione dei beni, la liquidazione fra i coniugi è retta dalle no
 
 <sup>2</sup> Se tali beni sono passati in proprietà di uno dei coniugi, questi è tenuto al pagamento dei debiti, ma può limitare questa responsabilità in quanto provi che i beni ricevuti non bastano per il pagamento integrale.
 
-###### E. …
+###### E. ...
 
 ###### Art. 194[^art_194-1]
 
@@ -2871,7 +2872,7 @@ Se un bene è in comproprietà, il coniuge che provi d’avere un interesse prep
 
 [^art_252-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### B. …
+###### B. ...
 
 ###### Art. 253[^art_253-1]
 
@@ -3633,7 +3634,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 [^art_279-1]: Nuovo testo il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 [^art_279-2]: Abrogati dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
-###### II e III …
+###### II e III ...
 
 ###### Art. 280 a 284[^art_280-1]
 
@@ -5808,11 +5809,15 @@ Per il resto si applicano per analogia le disposizioni del diritto processuale c
 
 ###### Art. 455
 
-<sup>1</sup> Il diritto al risarcimento del danno o alla riparazione morale si prescrive in un anno dal giorno nel quale la persona lesa ha avuto conoscenza del danno, ma in ogni caso in dieci anni dal giorno nel quale il fatto dannoso è stato commesso.
+<sup>1</sup> Il diritto al risarcimento del danno o alla riparazione morale si prescrive secondo le disposizioni del Codice delle obbligazioni[^art_455-1] sugli atti illeciti.[^art_455-2]
 
-<sup>2</sup> Se il diritto al risarcimento del danno o alla riparazione morale deriva da un atto punibile a riguardo del quale il diritto penale prevede un termine di prescrizione più lungo, si applica questo termine.
+<sup>2</sup> Se il fatto commesso dalla persona che ha cagionato il danno costituisce un fatto punibile, il diritto al risarcimento del danno o alla riparazione morale si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, esso si prescrive al più presto in tre anni dalla comunicazione della sentenza.[^art_455-3]
 
 <sup>3</sup> Se la lesione risulta dall’emanazione o dall’esecuzione di una misura permanente, la prescrizione del diritto nei confronti del Cantone non comincia prima che la misura stessa decada o sia continuata da un altro Cantone.
+
+[^art_455-1]: RS 220
+[^art_455-2]: Nuovo testo giusta il n. 3 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^art_455-3]: Nuovo testo giusta il n. 3 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 
 ###### C. Responsabilità secondo le norme sul mandato
 
@@ -5968,7 +5973,7 @@ La porzione legittima è:
 [^art_471-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 [^art_471-2]: Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
-###### III. …
+###### III. ...
 
 ###### Art. 472[^art_472-1]
 
@@ -6860,7 +6865,7 @@ L’apposizione dei sigilli può essere ordinata nei casi previsti dal diritto c
 
 <sup>3</sup> Per gli eredi istituiti, gli effetti dell’acquisto risalgono al momento dell’apertura della successione, e gli eredi legittimi sono tenuti a consegnar loro l’eredità secondo le regole del possesso.
 
-###### II. …
+###### II. ...
 
 ###### Art. 561[^art_561-1]
 
@@ -7088,9 +7093,11 @@ La rinuncia al legato fatta dal legatario profitta al debitore di esso, eccettoc
 
 <sup>1</sup> Durante la procedura d’inventario è sospesa ogni esecuzione per i debiti del defunto.
 
-<sup>2</sup> La prescrizione non decorre.
+<sup>2</sup> …[^art_586-1]
 
 <sup>3</sup> Le cause in corso sono sospese e non se ne possono proporre di nuove, riservati i casi d’urgenza.
+
+[^art_586-1]: Abrogato dal n. 3 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), con effetto dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 
 ###### D. Effetti
 
@@ -9103,7 +9110,7 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 <sup>2</sup> Per l’acquisto dell’usufrutto su cose mobili e fondi e per l’iscrizione valgono, salvo disposizione contraria, le prescrizioni circa la proprietà.
 
-###### 2. …
+###### 2. ...
 
 ###### Art. 747[^art_747-1]
 
@@ -10707,7 +10714,7 @@ La compera a patto di ricupera, professionalmente esercitata, è parificata al p
 
 [^art_915-1]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 
-##### Capo quarto: …
+##### Capo quarto: ...
 
 ### Parte terza: Del possesso e del registro fondiario
 
@@ -12183,7 +12190,7 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 [^art_30-3]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 
-###### 8. …
+###### 8. ...
 
 ###### Art. 31 e 32[^art_31-1]
 
@@ -12271,7 +12278,7 @@ Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codi
 
 ###### 2. Misurazione ufficiale
 
-###### a. …
+###### a. ...
 
 ###### Art. 39[^art_39-2]
 
@@ -12360,13 +12367,17 @@ Le disposizioni di questo codice sui diritti reali sono applicabili in generale 
 
 #### F. Prescrizione
 
-##### Art. 49
+##### Art. 49[^art_49-1]
 
-<sup>1</sup> Ove questo codice stabilisca dei termini di prescrizione di cinque o più anni, si computa anche il termine decorso di una prescrizione già cominciata anteriormente all’entrata in vigore del medesimo, ma in tal caso, perché la prescrizione si compia, è necessario il decorso di almeno due anni da quel momento.
+<sup>1</sup> Se il nuovo diritto stabilisce un termine più lungo rispetto al diritto anteriore, si applica il nuovo diritto, purché secondo il diritto anteriore non sia ancora sopravvenuta la prescrizione.
 
-<sup>2</sup> I termini più brevi di prescrizione o di perenzione stabiliti da questa legge cominciano a decorrere solo dalla entrata in vigore della legge nuova.
+<sup>2</sup> Se il nuovo diritto stabilisce un termine più breve, si applica il diritto anteriore.
 
-<sup>3</sup> Del resto la prescrizione è regolata a partire da questo punto dalle disposizioni della legge nuova.
+<sup>3</sup> L’entrata in vigore del nuovo diritto non ha effetti sull’inizio di una prescrizione in corso, salvo che la legge disponga altrimenti.
+
+<sup>4</sup> Per il resto, il nuovo diritto si applica alla prescrizione dalla sua entrata in vigore.
+
+[^art_49-1]: Nuovo testo giusta il n. 3 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 
 #### G. Forme dei contratti
 
@@ -12458,7 +12469,7 @@ Le concessioni di acque pubbliche, in quanto siano date per almeno trent’anni 
 
 [^art_56-2]: Vedi ora l’art. 59 della LF del 22 dic. 1916 sulla utilizzazione delle forze idriche (RS 721.80).
 
-#### F. a H. …
+#### F. a H. ...
 
 ##### Art. 57[^art_57-3]
 
@@ -13271,6 +13282,6 @@ Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui la
 
 <sup>2</sup> Ognuno ha il diritto di esaminare il registro dei beni matrimoniali e di chiederne degli estratti.
 
-<sup>3</sup> La pubblicazione delle convenzioni matrimoniali indica soltanto il regime dei beni adottato dai coniugi.
+<sup>3</sup> La pubblicazione delle convenzioni matrimoniali indica soltanto il regime dei beni adottato dai coniugi. <br>
 
 ## Indice
