@@ -3,8 +3,8 @@ sr: "220"
 title: "Lescha federala dals 30 da mars 1911 davart la cumplettaziun dal cudesch civil svizzer (Tschintgavla part: Dretg d'obligaziuns)"
 short: "DO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20191101/rm"
-version_date: "2019-11-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20200101/rm"
+version_date: "2020-01-01"
 type: "Lescha federala"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 # Lescha federala davart la cumplettaziun dal Cudesch civil svizzer (Tschintgavla part: Dretg d’obligaziuns) 
 
-dals 30 da mars 1911 (versiun dal 1. da november 2019)
+dals 30 da mars 1911 (versiun dal 1. da schaner 2020)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -255,7 +255,7 @@ Sch’ina persuna è stada en in’errur essenziala il mument ch’il contract �
 
 <sup>3</sup> Sbagls simpels da calculaziun na fan betg ch’il contract è nunvalaivel. Els ston dentant vegnir curregids.
 
-##### 3. Errur che vegn fatga valair
+##### 3. Errur che vegn fatga valair cunter la buna fai
 
 ###### Art. 25
 
@@ -418,11 +418,13 @@ En quai che concerna il plainpudair da represchentants sco er d’organs da soci
 - a. l’offerent da la rauba u da las prestaziuns da servetsch ha agì en il rom d’ina activitad professiunala u commerziala; e
 - b. la prestaziun dal client surpassa 100 francs.
 
-<sup>2</sup> Questas disposiziuns na valan betg per contracts d’assicuranza.
+<sup>2</sup> Questas disposiziuns na valan betg per contracts d’assicuranza e per acts giuridics che vegnan concludids tras instituts da finanzas e tras bancas en il rom da contracts da servetschs finanziars existents tenor la Lescha federala dals 15 da zercladur 2018[^art_40a-2] davart ils servetschs finanziars.[^art_40a-3]
 
 <sup>3</sup> Sche la capacitad da cumpra dals daners sa mida en moda essenziala, adatta il Cussegl federal correspundentamain l’import che vegn numnà en l’alinea 1 litera b.
 
 [^art_40a-1]: Integrà tras la cifra I da la LF dals 5 d’oct. 1990, en vigur dapi il 1. da fan. 1991 (AS 1991 846; BBl 1986 II 354). 
+[^art_40a-2]: SR 950.1 
+[^art_40a-3]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, en vigur dapi il 1. da schan. 2020 (AS 2019 4417; BBl 2015 8901). 
 
 #### II. Princip
 
@@ -562,7 +564,7 @@ Il client n’ha nagin dretg da revocaziun, sch’el:
 
 <sup>3</sup> Sche autras persunas han pers lur provedider pervia dal mazzament, sto er quest donn vegnir indemnisà.
 
-###### b. Indemnisaziun en cas da bles-
+###### b. Indemnisaziun en cas da blessura corporala
 
 ###### Art. 46
 
@@ -604,7 +606,7 @@ Sch’in uman vegn mazzà e sch’el subescha blessuras corporalas, po il dersch
 
 <sup>3</sup> Il cumplizi è responsabla per l’indemnisaziun mo alura e mo uschenavant ch’el ha survegnì ina part dal gudogn u ha chaschunà in donn cun sia participaziun.
 
-##### 2. En cas da differents
+##### 2. En cas da differents motivs giuridics
 
 ###### Art. 51
 
@@ -662,7 +664,7 @@ Sch’in uman vegn mazzà e sch’el subescha blessuras corporalas, po il dersch
 
 [^art_56-1]: Abolì tras l’art. 27 cifra 3 da la L da chatscha dals 20 da zer. 1986 (AS 1988 506, BBl 1983 II 1197). 
 
-#### II. Pendrada da l’animal
+#### II. Impegnaziun da l’animal
 
 ##### Art. 57
 
@@ -707,11 +709,17 @@ Sch’in uman vegn mazzà e sch’el subescha blessuras corporalas, po il dersch
 
 #### Art. 60
 
-<sup>1</sup> Il dretg sin indemnisaziun u sin satisfacziun surannescha suenter 1 onn a partir dal di che la persuna donnegiada è vegnida a savair dal donn e da la persuna che sto pajar l’indemnisaziun, en mintga cas dentant suenter la scadenza da 10 onns dapi il di che l’act donnegiant ha gì lieu.
+<sup>1</sup> Il dretg sin indemnisaziun u sin satisfacziun surannescha suenter 3 onns quintà a partir dal di che la persuna donnegiada è vegnida a savair dal donn e da la persuna che sto pajar l’indemnisaziun u la satisfacziun, en mintga cas dentant suenter 10 onns quintà a partir dal di ch’il cumportament donnegiant ha gì lieu u è vegnì terminà.[^art_60-1]
 
-<sup>2</sup> Sch’il plant vegn dentant deducì d’in act chastiabel, per il qual il dretg penal prescriva ina surannaziun pli lunga, vala questa surannaziun er per la pretensiun civila.
+<sup>1bis</sup> En cas dal mazzament d’in uman u en cas da blessuras corporalas surannescha il dretg sin indemnisaziun u sin satisfacziun suenter 3 onns quintà a partir dal di che la persuna donnegiada è vegnida a savair dal donn e da la persuna che sto pajar l’indemnisaziun u la satisfacziun, en mintga cas dentant suenter 20 onns quintà a partir dal di ch’il cumportament donnegiant ha gì lieu u è vegnì terminà.[^art_60-2]
+
+<sup>2</sup> Sche la persuna responsabla ha commess in malfatg tras ses cumportament donnegiant, surannescha il dretg sin indemnisaziun u sin satisfacziun – independentamain dals alineas qua survart – il pli baud cun l’entrada da la surannaziun da la persecuziun penala. Sche la surannaziun da la persecuziun penala n’entra betg pli en consequenza d’ina sentenzia penala da l’emprima instanza, surannescha il dretg il pli baud 3 onns suenter la communicaziun da la sentenzia.[^art_60-3]
 
 <sup>3</sup> Sch’igl è vegnida stabilida ina pretensiun che sa basa sin in act illegal vers la persuna donnegiada, po quella persuna refusar d’ademplir questa pretensiun er, sche ses dretg che sa basa sin quest act illegal è surannà.
+
+[^art_60-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
+[^art_60-2]: Integrà tras la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
+[^art_60-3]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 ### H. Responsabladad da funcziunaris e d’emploiads publics[^h_responsabladad_da_funcziunaris_e_d_emp-1]
 
@@ -771,9 +779,11 @@ Quai ch’è vegnì dà cun ina intenziun illegala u immorala na po betg vegnir 
 
 #### Art. 67
 
-<sup>1</sup> Il dretg d’enritgiment surannescha 1 onn suenter che la persuna donnegiada ha survegnì enconuschientscha da ses dretg, en mintga cas dentant 10 onns suenter il cumenzament da quest dretg.
+<sup>1</sup> Il dretg d’enritgiment surannescha 3 onns suenter che la persuna donnegiada ha survegnì enconuschientscha da ses dretg, en mintga cas dentant 10 onns suenter il cumenzament da quest dretg.[^art_67-1]
 
 <sup>2</sup> Sche l’enritgiment consista d’ina pretensiun a la persuna donnegiada, po quella refusar d’ademplir questa pretensiun er, sch’il dretg d’enritgiment è surannà.
+
+[^art_67-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 ## Segund titel: L’effect da las obligaziuns Emprim chapitel: L’adempliment da las obligaziuns 
 
@@ -1109,7 +1119,7 @@ Sch’ina obligaziun debitada na po betg vegnir ademplida vers il creditur ed er
 
 <sup>1</sup> Sch’ina obligaziun è scadida, vegn il debitur mess en retard tras l’admoniziun dal creditur.
 
-<sup>2</sup> Sche l’adempliment è vegnì fixà sin in di determinà u sch’in tal di resulta en consequenza d’ina desditga ch’è stada resalvada e ch’è vegnida pronunziada en moda correcta, vegn il debitur mess en retard gia cun la scadenza da quest di.
+<sup>2</sup> Sche l’adempliment è vegnì fixà sin in di determinà u sch’in tal di resulta en consequenza d’ina disditga ch’è stada resalvada e ch’è vegnida pronunziada en moda correcta, vegn il debitur mess en retard gia cun la scadenza da quest di.
 
 ##### II. Effect
 
@@ -1168,8 +1178,7 @@ Sch’ina obligaziun debitada na po betg vegnir ademplida vers il creditur ed er
 I n’è betg necessari da fixar in termin per l’adempliment posteriur:
 
 - 1. sch’i resorta dal cumportament dal debitur ch’in tal termin fiss inutil;
-- 2. sche la prestaziun è daventada inutila per il creditur pervia dal retard dal creditur;
-- 3. sch’i resulta – tras il contract – l’intenziun da las partidas che la prestaziun stoppia vegnir fatga precis ad in tschert termin u fin ad in tschert termin.
+- 2. sche la prestaziun è daventada inutila per il creditur pervia dal retard dal creditur; 3. sch’i resulta – tras il contract – l’intenziun da las partidas che la prestaziun stoppia vegnir fatga precis ad in tschert termin u fin ad in tschert termin.
 
 ###### c. Effect da la retratga
 
@@ -1348,11 +1357,18 @@ Suenter 10 onns suranneschan tut las pretensiuns, per las qualas il dretg civil 
 
 Suenter 5 onns suranneschan las pretensiuns:
 
-- 1. per tschains da locaziun, da fittanza e da chapital sco er per autras prestaziuns periodicas;
-- 2. per furniziuns da victualias, per la dunsena e per debits d’ustaria;
+- 1. per tschains da locaziun, da fittanza e da chapital sco er per autras prestaziuns periodicas; 2. per furniziuns da victualias, per la dunsena e per debits d’ustaria;
 - 3.[^art_128-1] per lavurs da mastergn, per la vendita da rauba en detagl, per tractaments dal medi, per lavurs professiunalas d’advocats, d’agents da dretg, da procuraturs, da notars sco er per relaziuns da lavur da lavurants.
 
 [^art_128-1]: Versiun tenor la cifra II art. 1 cifra 4 da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X; AS 1971 1465; BBl 1967 II 241). 
+
+###### 2a. 20 onns
+
+###### Art. 128a[^art_128a-1]
+
+Pretensiuns sin indemnisaziun u sin satisfacziun pervia da blessuras corporalas u pervia dal mazzament d’in uman en consequenza d’in sbagl contractual suranneschan suenter 3 onns quintà a partir dal di che la persuna donnegiada è vegnida a savair dal donn e da la persuna che sto pajar l’indemnisaziun u la satisfacziun, en mintga cas dentant suenter 20 onns quintà a partir dal di ch’il cumportament donnegiant ha gì lieu u è vegnì terminà.
+
+[^art_128a-1]: Integrà tras la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 ##### 3. Invariabladad dals termins
 
@@ -1368,7 +1384,7 @@ Ils termins da surannaziun che vegnan menziunads en quest titel na pon betg vegn
 
 <sup>1</sup> La surannaziun cumenza cun la scadenza da la pretensiun.
 
-<sup>2</sup> Sche la scadenza da la pretensiun dependa d’ina desditga, cumenza la surannaziun cun il di che la desditga po vegnir fatga.
+<sup>2</sup> Sche la scadenza da la pretensiun dependa d’ina disditga, cumenza la surannaziun cun il di che la disditga po vegnir fatga.
 
 ###### b. En cas da prestaziuns periodicas
 
@@ -1386,7 +1402,7 @@ Ils termins da surannaziun che vegnan menziunads en quest titel na pon betg vegn
 
 <sup>2</sup> Dal rest valan las prescripziuns per calcular il termin da l’adempliment er per la surannaziun.
 
-#### II. Effect per ils dretgs
+#### II. Effect per ils dretgs accessorics
 
 ##### Art. 133
 
@@ -1406,7 +1422,8 @@ Cun la pretensiun principala suranneschan er ils tschains che resultan tras ques
 
 - 4.[^art_134-4] per pretensiuns dals lavurants che vivan en la medema chasada cun il patrun, vers quel durant la relaziun da lavur;
 - 5. uschè ditg ch’il debitur ha in dretg da giudida vi da la pretensiun;
-- 6. uschè ditg ch’ina pretensiun na po betg vegnir fatga valair davant ina dretgira svizra.
+- 6.[^art_134-5] uschè ditg ch’ina pretensiun na po betg vegnir fatga valair davant ina dretgira per motivs objectivs; 7.[^art_134-6] per pretensiuns dal testader u cunter il testader, durant l’inventari public;
+- 8.[^art_134-7] durant discurs d’enclegientscha, durant ina procedura da mediaziun u durant autras proceduras che han l’intent da reglar dispitas sin via extragiudiziala, uschenavant che las partidas fixeschan quai en scrit.
 
 <sup>2</sup> Sch’il di che questas relaziuns van a fin è passà, cumenza la surannaziun u – sch’ella aveva gia cumenzà – cuntinuescha ella.
 
@@ -1416,6 +1433,9 @@ Cun la pretensiun principala suranneschan er ils tschains che resultan tras ques
 [^art_134-2]: Versiun tenor la cifra 10 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001). 
 [^art_134-3]: Integrà tras la cifra 11 da l’agiunta da la L da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288). 
 [^art_134-4]: Versiun tenor la cifra II art. 1 cifra 5 da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X; AS 1971 1465; BBl 1967 II 241). 
+[^art_134-5]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
+[^art_134-6]: Integrà tras la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
+[^art_134-7]: Integrà tras la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 #### IV. Interrupziun da la surannaziun
 
@@ -1430,15 +1450,19 @@ La surannaziun vegn interrutta:
 
 [^art_135-1]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
-##### 2. Effect d’interrupziun tranter cunobligads
+##### 2. Effect da l’interrupziun tranter cunobligads
 
-###### Art. 136
+###### Art. 136[^art_136-1]
 
-<sup>1</sup> Sche la surannaziun cunter in debitur solidaric u cunter il cundebitur d’ina prestaziun indivisibla vegn interrutta, vala quai er per ils auters cundebiturs.
+<sup>1</sup> Sche la surannaziun cunter in debitur solidaric u cunter il cundebitur d’ina prestaziun indivisibla vegn interrutta, vala quai er per ils auters cundebiturs, uschenavant che l’interrupziun resulta d’ina acziun dal debitur.
 
-<sup>2</sup> Sche la surannaziun cunter il debitur principal è interrutta, è quai er il cas cunter il garant.
+<sup>2</sup> Sche la surannaziun cunter il debitur principal è interrutta, è quai er il cas cunter il garant, uschenavant che l’interrupziun resulta d’ina acziun dal debitur.
 
 <sup>3</sup> Percunter na vala l’interrupziun cunter il garant betg cunter il debitur principal.
+
+<sup>4</sup> L’interrupziun cunter l’assicurader vala er cunter il debitur e viceversa, uschenavant ch’in dretg da pretensiun direct exista cunter l’assicurader.
+
+[^art_136-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 ##### 3. Cumenzament d’in nov termin
 
@@ -1462,11 +1486,13 @@ La surannaziun vegn interrutta:
 
 [^art_138-1]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
-#### V. …
+#### V. Surannaziun dal dretg da regress
 
 ##### Art. 139[^art_139-1]
 
-[^art_139-1]: Abolì tras la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221). 
+Sche plirs debiturs èn responsabels solidaricamain, surannescha il dretg da regress da quel debitur, che ha indemnisà il creditur, suenter 3 onns quintà a partir dal di ch’el ha indemnisà il creditur e ch’el enconuscha il cundebitur.
+
+[^art_139-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 #### VI. Surannaziun en cas da dretg da pegn movibel
 
@@ -1474,15 +1500,25 @@ La surannaziun vegn interrutta:
 
 Tras l’existenza d’in dretg da pegn movibel na vegn la surannaziun d’ina pretensiun betg exclusa. Sch’ella cumenza, n’impedescha quai betg il creditur da far valair il dretg da pegn.
 
-#### VII. Renunzia a la surannaziun
+#### VII. Renunzia a l’objecziun da prescripziun[^vii_renunzia_a_l_objecziun_da_prescripzi-1]
+
+[^vii_renunzia_a_l_objecziun_da_prescripzi-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 ##### Art. 141
 
-<sup>1</sup> I na po betg vegnir renunzià ordavant a la surannaziun.
+<sup>1</sup> Il debitur po renunziar d’inoltrar l’objecziun da prescripziun per mintgamai maximalmain 10 onns quintà a partir dal cumenzament da la surannaziun.[^art_141-1]
+
+<sup>1bis</sup> La renunzia sto vegnir fatga en scrit. Mo l’utilisader da cundiziuns generalas da fatschenta po renunziar en quellas d’inoltrar l’objecziun da prescripziun.[^art_141-2]
 
 <sup>2</sup> La renunzia d’in debitur solidaric na po betg vegnir opponida cunter ils ulteriurs debiturs solidarics.
 
 <sup>3</sup> Il medem vala tranter plirs debiturs d’ina prestaziun indivisibla e per il garant en cas da la renunzia dal debitur principal.
+
+<sup>4</sup> La renunzia tras il debitur po vegnir opponida cunter l’assicurader e viceversa, uschenavant ch’in dretg da pretensiun direct exista cunter l’assicurader.[^art_141-3]
+
+[^art_141-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
+[^art_141-2]: Integrà tras la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
+[^art_141-3]: Integrà tras la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 #### VIII. Far valair la surannaziun
 
@@ -1570,7 +1606,9 @@ In debitur solidaric na po, uschenavant che quai n’è betg fixà autramain, be
 
 #### A. Cundiziun suspensiva
 
-##### Art. 151
+##### I. En general
+
+###### Art. 151
 
 <sup>1</sup> In contract sto vegnir resguardà sco cundiziunà, sche sia obligaziun vegn fatga dependenta dal fatg ch’in eveniment intschert entria.
 
@@ -1604,7 +1642,7 @@ In debitur solidaric na po, uschenavant che quai n’è betg fixà autramain, be
 
 #### C. Prescripziuns communablas
 
-##### I. Adempliment da la cundiziun
+##### I. Adempliment
 
 ###### Art. 155
 
@@ -1864,7 +1902,7 @@ Nua che la lescha prescriva disposiziuns spezialas per transferir pretensiuns, r
 
 [^art_182-1]: Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337). 
 
-#### VII. Partiziun d’ierta ed alienaziun da bains
+#### VII. Partiziun d’ierta ed alienaziun da bains immobigliars
 
 ##### Art. 183
 
@@ -1989,7 +2027,8 @@ Sch’i n’exista betg ina cunvegna u ina isanza cuntraria, porta il vendider i
 
 <sup>1</sup> En cas d’ina privaziun totala sto il contract da cumpra vegnir considerà sco abolì ed il cumprader ha il dretg da pretender:
 
-- 1. la restituziun dal pretsch pajà inclusiv tschains, dal qual èn vegnids deducids ils fritgs ch’el ha racoltà u ha negligì da racoltar e las ulteriuras utilisaziuns; 2. l’indemnisaziun da las expensas ch’el ha fatg per la chaussa, uschenavant che questa indemnisaziun n’è betg obtegnibla da la terza persuna che ha quest dretg;
+- 1. la restituziun dal pretsch pajà inclusiv tschains, dal qual èn vegnids deducids ils fritgs ch’el ha racoltà u ha negligì da racoltar e las ulteriuras utilisaziuns;
+- 2. l’indemnisaziun da las expensas ch’el ha fatg per la chaussa, uschenavant che questa indemnisaziun n’è betg obtegnibla da la terza persuna che ha quest dretg;
 - 3. l’indemnisaziun da tut ils custs giudizials ed extragiudizials ch’èn vegnids chaschunads tras il process, cun excepziun da quels custs che avessan pudì vegnir evitads, sche la dispita fiss vegnida denunziada;
 - 4. l’indemnisaziun da l’ulteriur donn ch’è vegnì chaschunà directamain tras la privaziun.
 
@@ -2016,7 +2055,9 @@ Per bains culturals en il senn da l’artitgel 2 alinea 1 da la Lescha federala 
 
 ##### III. Garanzia pervia da mancanzas da la chaussa
 
-###### 1. Object da
+###### 1. Object da la garanzia
+
+###### a. En general
 
 ###### Art. 197
 
@@ -2207,7 +2248,7 @@ Sch’il vendider engiona intenziunadamain il cumprader, na datti betg ina restr
 
 ### Terz chapitel: La cumpra da bains immobigliars
 
-#### A. Prescripziuns da la furma dal contract
+#### A. Prescripziuns da la furma dal
 
 ##### Art. 216
 
@@ -2240,7 +2281,7 @@ Ils dretgs da precumpra e da recumpra dastgan vegnir concludids e prenotads en i
 
 #### Aquater. Dretg da precumpra
 
-##### I. Cas da
+##### I. Cas da precumpra
 
 ###### Art. 216c[^art_216c-1]
 
@@ -2278,7 +2319,7 @@ Sch’il titular dal dretg da precumpra vul far diever da ses dretg, sto el far 
 
 <sup>2</sup> L’inscripziun d’ina resalva da la proprietad è exclusa.
 
-#### C. Bains immobigliars
+#### C. Bains immobigliars agriculs
 
 ##### Art. 218[^art_218-1]
 
@@ -2321,9 +2362,11 @@ Per la cumpra d’in bain immobigliar vegnan dal rest applitgadas correspundenta
 
 <sup>3</sup> Sch’il muster è vegnì ruinà u sch’el è ì en malura tar il cumprader, e quai er senza sia culpa, n’ha betg il vendider da cumprovar che la chaussa correspundia al muster, mabain ha il cumprader da cumprovar il cuntrari.
 
-#### B. Cumpra sin emprova u sin
+#### B. Cumpra sin emprova u sin examinaziun
 
-##### Art. 223
+##### I. Noziun
+
+###### Art. 223
 
 <sup>1</sup> Sch’igl è vegnida concludida ina cumpra sin emprova u sin examinaziun, statti liber al cumprader d’acceptar u da refusar la chaussa.
 
@@ -2576,8 +2619,7 @@ Tgi che surdat insatge ad in’autra persuna cun l’intent da far ina donaziun 
 
 En cas d’ina donaziun da maun a maun ed en cas che empermischuns da donaziun èn exequidas po il donatur revocar la donaziun e pretender enavos la chaussa ch’el ha regalà, uschenavant ch’il donatari è anc enritgì:
 
-- 1.[^art_249-1] sch’il donatari ha commess in act chastiabel grev vers il donatur ubain vers ina persuna che stat datiers dad el;
-- 2. sch’el ha violà grevamain sias obligaziuns dal dretg da famiglia vers il donatur ubain vers in da ses confamigliars;
+- 1.[^art_249-1] sch’il donatari ha commess in act chastiabel grev vers il donatur ubain vers ina persuna che stat datiers dad el; 2. sch’el ha violà grevamain sias obligaziuns dal dretg da famiglia vers il donatur ubain vers in da ses confamigliars;
 - 3. n’ademplescha – senza motivs giustifitgads – betg las cundiziuns ch’èn colliadas cun la donaziun.
 
 [^art_249-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1). 
@@ -2610,9 +2652,9 @@ En cas d’ina donaziun da maun a maun ed en cas che empermischuns da donaziun �
 
 Sch’il donatur è s’obligà a prestaziuns periodicas, extingua questa obligaziun cun la mort dal donatur, nun ch’i saja vegnì fixà insatge auter.
 
-## Otgavel titel:[^otgavel_titel_80_la_locaziun-1] La locaziun
+## Otgavel titel:[^otgavel_titel_95_la_locaziun-1] La locaziun
 
-[^otgavel_titel_80_la_locaziun-1]: Versiun tenor la cifra I da la LF dals 15 da dec. 1989, en vigur dapi il 1. da fan. 1990 (AS 1990 802; BBl 1985 I 1389). Guardar er l’art. 5 da las disposiziuns finalas dals titels VIII ed VIIIbis a la fin dal DO. 
+[^otgavel_titel_95_la_locaziun-1]: Versiun tenor la cifra I da la LF dals 15 da dec. 1989, en vigur dapi il 1. da fan. 1990 (AS 1990 802; BBl 1985 I 1389). Guardar er l’art. 5 da las disposiziuns finalas dals titels VIII ed VIIIbis a la fin dal DO. 
 
 ### Emprim chapitel: Disposiziuns generalas
 
@@ -2658,7 +2700,7 @@ Ina fatschenta cumbinada che stat en connex cun la locaziun da localitads d’ab
 
 <sup>1</sup> La relaziun da locaziun po esser fixada per in temp limità u per in temp illimità.
 
-<sup>2</sup> La relaziun da locaziun è limitada, sch’ella duai finir – senza ch’ella stoppia vegnir desditga – cun la scadenza da la durada fixada.
+<sup>2</sup> La relaziun da locaziun è limitada, sch’ella duai finir – senza ch’ella stoppia vegnir disditga – cun la scadenza da la durada fixada.
 
 <sup>3</sup> Las ulteriuras relaziuns da locaziun valan sco illimitadas.
 
@@ -2727,9 +2769,9 @@ Il locatari sto pajar il tschains da locaziun ed eventualmain ils custs accessor
 
 ###### Art. 257d
 
-<sup>1</sup> Sch’il locatari è – suenter ch’el ha surpiglià la chaussa – en retard cun pajar ils tschains da locaziun u ils custs accessorics scadids, po il locatur fixar ad el en scrit in termin da pajament e smanatschar da desdir la relaziun da locaziun, sch’il termin scada senza ch’i vegnia pajà. Quest termin importa almain 10 dis, en cas da localitads d’abitar e da fatschenta almain 30 dis.
+<sup>1</sup> Sch’il locatari è – suenter ch’el ha surpiglià la chaussa – en retard cun pajar ils tschains da locaziun u ils custs accessorics scadids, po il locatur fixar ad el en scrit in termin da pajament e smanatschar da disdir la relaziun da locaziun, sch’il termin scada senza ch’i vegnia pajà. Quest termin importa almain 10 dis, en cas da localitads d’abitar e da fatschenta almain 30 dis.
 
-<sup>2</sup> Sch’il locatari na paja betg entaifer il termin fixà, po il locatur desdir immediatamain il contract da locaziun, en cas da localitads d’abitar e da fatschenta cun in termin d’almain 30 dis per la fin d’in mais.
+<sup>2</sup> Sch’il locatari na paja betg entaifer il termin fixà, po il locatur disdir immediatamain il contract da locaziun, en cas da localitads d’abitar e da fatschenta cun in termin d’almain 30 dis per la fin d’in mais.
 
 ##### II. Garanzias dal locatari
 
@@ -2751,9 +2793,9 @@ Il locatari sto pajar il tschains da locaziun ed eventualmain ils custs accessor
 
 <sup>2</sup> Il locatari d’ina chaussa immovibla sto prender resguard dals avdants sco er dals vischins.
 
-<sup>3</sup> Sch’il locatari violescha vinavant sia obligaziun d’avair quità u da prender resguard vers ils vischins malgrà in’admoniziun en scrit dal locatur, uschia ch’ins na po betg pretender dal locatur ubain dals avdants da supportar vinavant la relaziun da locaziun, po il locatur desdir immediatamain il contract da locaziun, en cas da localitads d’abitar e da fatschenta cun in termin d’almain 30 dis per la fin d’in mais.
+<sup>3</sup> Sch’il locatari violescha vinavant sia obligaziun d’avair quità u da prender resguard vers ils vischins malgrà in’admoniziun en scrit dal locatur, uschia ch’ins na po betg pretender dal locatur ubain dals avdants da supportar vinavant la relaziun da locaziun, po il locatur disdir immediatamain il contract da locaziun, en cas da localitads d’abitar e da fatschenta cun in termin d’almain 30 dis per la fin d’in mais.
 
-<sup>4</sup> Il locatur da localitads d’abitar u da fatschenta po dentant desdir immediatamain il contract da locaziun, sch’il locatari chaschuna intenziunadamain grond donn a la chaussa.
+<sup>4</sup> Il locatur da localitads d’abitar u da fatschenta po dentant disdir immediatamain il contract da locaziun, sch’il locatari chaschuna intenziunadamain grond donn a la chaussa.
 
 ##### IV. Obligaziun d’annunzia
 
@@ -2817,7 +2859,7 @@ Il locatari sto eliminar tenor l’isanza locala e sin agens custs mancanzas che
 
 Sch’il locatur enconuscha ina mancanza e sch’el na l’eliminescha betg entaifer in termin adequat, po il locatari:
 
-- a. desdir immediatamain il contract, sche la mancanza excluda u restrenscha considerablamain l’abilitad per il diever previs d’ina chaussa immovibla u sche la mancanza sminuescha l’abilitad per il diever previs d’ina chaussa movibla;
+- a. disdir immediatamain il contract, sche la mancanza excluda u restrenscha considerablamain l’abilitad per il diever previs d’ina chaussa immovibla u sche la mancanza sminuescha l’abilitad per il diever previs d’ina chaussa movibla;
 - b. laschar eliminar la mancanza sin donn e cust dal locatur, sche questa mancanza sminuescha bain l’abilitad per il diever previs da la chaussa, na la restrenscha dentant betg considerablamain.
 
 ###### b. Excepziun
@@ -2877,7 +2919,7 @@ La procedura sa drizza tenor la Procedura civila[^art_259i-2].
 
 ###### Art. 260
 
-<sup>1</sup> Il locatur po far renovaziuns e midadas vi da la chaussa mo, sch’ellas èn supportablas per il locatari e sche la relaziun da locaziun n’è betg desditga.
+<sup>1</sup> Il locatur po far renovaziuns e midadas vi da la chaussa mo, sch’ellas èn supportablas per il locatari e sche la relaziun da locaziun n’è betg disditga.
 
 <sup>2</sup> Il locatur sto prender resguard dals interess dal locatari tar l’execuziun da las lavurs; eventuals dretgs dal locatari sin reducziun dal tschains da locaziun (art. 259d) u sin indemnisaziun da donns (art. 259e) restan resalvads.
 
@@ -2901,10 +2943,10 @@ La procedura sa drizza tenor la Procedura civila[^art_259i-2].
 
 <sup>2</sup> Il nov proprietari po dentant:
 
-- a. en cas da localitads d’abitar e da fatschenta: desdir la relaziun da locaziun observond il termin legal per la proxima data legala, sch’el fa valair in agen basegn urgent per sasez, per proxims parents u per quinads;
-- b. en cas d’ina autra chaussa: desdir la relaziun da locaziun observond il termin legal per la proxima data legala, sch’il contract na permetta betg d’al schliar pli baud.
+- a. en cas da localitads d’abitar e da fatschenta: disdir la relaziun da locaziun observond il termin legal per la proxima data legala, sch’el fa valair in agen basegn urgent per sasez, per proxims parents u per quinads;
+- b. en cas d’ina autra chaussa: disdir la relaziun da locaziun observond il termin legal per la proxima data legala, sch’il contract na permetta betg d’al schliar pli baud.
 
-<sup>3</sup> Sch’il nov proprietari desdi il contract pli baud che quai ch’i fiss stà permess tenor il contract cun il locatur vertent, è quel responsabel vers il locatari per tut ils donns che resultan tras quai.
+<sup>3</sup> Sch’il nov proprietari disdescha il contract pli baud che quai ch’i fiss stà permess tenor il contract cun il locatur vertent, è quel responsabel vers il locatari per tut ils donns che resultan tras quai.
 
 <sup>4</sup> Resalvadas restan las disposiziuns davart l’expropriaziun.
 
@@ -2952,7 +2994,7 @@ Las disposiziuns davart l’alienaziun da la chaussa èn applitgablas confurm al
 
 ##### Art. 264
 
-<sup>1</sup> Sch’il locatari restituescha la chaussa senza observar il termin da desditga, è el deliberà da sias obligaziuns vers il locatur mo, sch’el propona in nov locatari ch’è acceptabel per il locatur; il nov locatari sto esser solvent e pront da surpigliar il contract da locaziun per las medemas cundiziuns.
+<sup>1</sup> Sch’il locatari restituescha la chaussa senza observar il termin da disditga, è el deliberà da sias obligaziuns vers il locatur mo, sch’el propona in nov locatari ch’è acceptabel per il locatur; il nov locatari sto esser solvent e pront da surpigliar il contract da locaziun per las medemas cundiziuns.
 
 <sup>2</sup> Cas cuntrari sto el pajar il tschains da locaziun fin al mument che la relaziun da locaziun finescha u po vegnir terminada tenor contract u tenor lescha.
 
@@ -2973,59 +3015,59 @@ Il locatur ed il locatari na pon betg renunziar gia ordavant al dretg da scuntra
 
 ###### Art. 266
 
-<sup>1</sup> Sche las partidas han concludì expressivamain u taciturnamain ina tscherta durada dal contract, finescha la relaziun da locaziun senza desditga cun la scadenza da quest termin.
+<sup>1</sup> Sche las partidas han concludì expressivamain u taciturnamain ina tscherta durada dal contract, finescha la relaziun da locaziun senza disditga cun la scadenza da quest termin.
 
 <sup>2</sup> Sche las partidas cuntinueschan taciturnamain cun la relaziun da locaziun, vala quella sco relaziun da locaziun illimitada.
 
-##### II. Termins da desditga
+##### II. Termins da disditga
 
 ###### 1. En general
 
 ###### Art. 266a
 
-<sup>1</sup> Las partidas pon desdir la relaziun da locaziun illimitada, observond ils termins legals, sch’ellas n’han betg concludì in termin pli lung u in auter termin.
+<sup>1</sup> Las partidas pon disdir la relaziun da locaziun illimitada, observond ils termins legals, sch’ellas n’han betg concludì in termin pli lung u in auter termin.
 
-<sup>2</sup> Sche las partidas n’observan betg il termin, vala la desditga per il proxim termin ch’è pussaivel.
+<sup>2</sup> Sche las partidas n’observan betg il termin, vala la disditga per il proxim termin ch’è pussaivel.
 
 ###### 2. Chaussas immoviblas e construcziuns moviblas
 
 ###### Art. 266b
 
-Sche chaussas immoviblas e sche construcziuns moviblas èn vegnidas prendidas en locaziun, pon las partidas – observond in termin da 3 mais – desdir il contract sin in termin d’usit local u, sch’i na dat betg ina isanza locala, per la fin d’ina durada da locaziun da 6 mais.
+Sche chaussas immoviblas e sche construcziuns moviblas èn vegnidas prendidas en locaziun, pon las partidas – observond in termin da 3 mais – disdir il contract sin in termin d’usit local u, sch’i na dat betg ina isanza locala, per la fin d’ina durada da locaziun da 6 mais.
 
 ###### 3. Abitaziuns
 
 ###### Art. 266c
 
-Sche abitaziuns èn vegnidas prendidas en locaziun, pon las partidas – observond in termin da 3 mais – desdir il contract sin in termin d’usit local u, sch’i na dat betg ina isanza locala, per la fin d’ina durada da locaziun da 3 mais.
+Sche abitaziuns èn vegnidas prendidas en locaziun, pon las partidas – observond in termin da 3 mais – disdir il contract sin in termin d’usit local u, sch’i na dat betg ina isanza locala, per la fin d’ina durada da locaziun da 3 mais.
 
 ###### 4. Localitads da fatschenta
 
 ###### Art. 266d
 
-Sche localitads da fatschenta èn vegnidas prendidas en locaziun, pon las partidas – observond in termin da 6 mais – desdir il contract sin in termin d’usit local u, sch’i na dat betg ina isanza locala, per la fin d’ina durada da locaziun da 3 mais.
+Sche localitads da fatschenta èn vegnidas prendidas en locaziun, pon las partidas – observond in termin da 6 mais – disdir il contract sin in termin d’usit local u, sch’i na dat betg ina isanza locala, per la fin d’ina durada da locaziun da 3 mais.
 
 ###### 5. Chombras mobigliadas e plazzas da parcar
 
 ###### Art. 266e
 
-Sche chombras mobigliadas e sche plazzas da parcar che vegnan dadas en locaziun separadamain u sche indrizs sumegliants èn vegnids prendids en locaziun, pon las partidas – observond in termin da 2 emnas – desdir il contract per la fin d’ina durada da locaziun da 3 mais.
+Sche chombras mobigliadas e sche plazzas da parcar che vegnan dadas en locaziun separadamain u sche indrizs sumegliants èn vegnids prendids en locaziun, pon las partidas – observond in termin da 2 emnas – disdir il contract per la fin d’ina durada da locaziun da 3 mais.
 
 ###### 6. Chaussas moviblas
 
 ###### Art. 266f
 
-Sche chaussas moviblas èn vegnidas prendidas en locaziun, pon las partidas – observond in termin da 3 dis – desdir il contract sin tge termin ch’i saja.
+Sche chaussas moviblas èn vegnidas prendidas en locaziun, pon las partidas – observond in termin da 3 dis – disdir il contract sin tge termin ch’i saja.
 
-##### III. Desditga extraordinaria
+##### III. Disditga extraordinaria
 
 ###### 1. Per motivs impurtants
 
 ###### Art. 266g
 
-<sup>1</sup> Per motivs impurtants pon las partidas – observond il termin legal – desdir ina relaziun da locaziun sin tge termin ch’i saja, sche l’adempliment dal contract è daventà insupportabel per ellas.
+<sup>1</sup> Per motivs impurtants pon las partidas – observond il termin legal – disdir ina relaziun da locaziun sin tge termin ch’i saja, sche l’adempliment dal contract è daventà insupportabel per ellas.
 
-<sup>2</sup> Il derschader regla las consequenzas patrimonialas da la desditga anticipada, considerond tut las circumstanzas.
+<sup>2</sup> Il derschader regla las consequenzas patrimonialas da la disditga anticipada, considerond tut las circumstanzas.
 
 ###### 2. Concurs dal locatari
 
@@ -3033,37 +3075,37 @@ Sche chaussas moviblas èn vegnidas prendidas en locaziun, pon las partidas – 
 
 <sup>1</sup> Sch’il locatari fa concurs, suenter ch’el ha surpiglià la chaussa, po il locatur pretender ina garanzia per ils tschains da locaziun futurs. Per quest intent sto el fixar en scrit in termin adequat per il locatari sco er per l’administraziun da concurs.
 
-<sup>2</sup> Sch’il locatur na survegn betg ina garanzia entaifer quest termin, po el desdir immediatamain il contract da locaziun.
+<sup>2</sup> Sch’il locatur na survegn betg ina garanzia entaifer quest termin, po el disdir immediatamain il contract da locaziun.
 
 ###### 3. Mort dal locatari
 
 ###### Art. 266i
 
-Sch’il locatari mora, pon ses ertavels – observond il termin legal – desdir il contract per il proxim termin legal.
+Sch’il locatari mora, pon ses ertavels – observond il termin legal – disdir il contract per il proxim termin legal.
 
 ###### 4. Chaussas moviblas
 
 ###### Art. 266k
 
-Il locatari d’ina chaussa movibla che serva a ses diever privat e che vegn dada en locaziun dal locatur en il rom da sia activitad commerziala po desdir il contract – observond in termin d’almain 30 dis – per la fin d’ina durada da locaziun da 3 mais. Il locatur n’ha nagin dretg da survegnir ina indemnisaziun.
+Il locatari d’ina chaussa movibla che serva a ses diever privat e che vegn dada en locaziun dal locatur en il rom da sia activitad commerziala po disdir il contract – observond in termin d’almain 30 dis – per la fin d’ina durada da locaziun da 3 mais. Il locatur n’ha nagin dretg da survegnir ina indemnisaziun.
 
-##### IV. Furma da la desditga en cas da localitads d’abitar e da fatschenta
+##### IV. Furma da la disditga en cas da localitads d’abitar e da fatschenta
 
 ###### 1. En general
 
 ###### Art. 266l
 
-<sup>1</sup> Il locatur ed il locatari da localitads d’abitar e da fatschenta ston desdir il contract en scrit.
+<sup>1</sup> Il locatur ed il locatari da localitads d’abitar e da fatschenta ston disdir il contract en scrit.
 
-<sup>2</sup> Il locatur sto desdir cun in formular ch’è approvà dal chantun e che inditgescha, co ch’il locatari ha da proceder, sch’el vul contestar la desditga ubain pretender ina prolungaziun da la relaziun da locaziun.
+<sup>2</sup> Il locatur sto disdir cun in formular ch’è approvà dal chantun e che inditgescha, co ch’il locatari ha da proceder, sch’el vul contestar la disditga ubain pretender ina prolungaziun da la relaziun da locaziun.
 
 ###### 2. Abitaziun da la famiglia
 
-###### a. Desditga tras il locatari
+###### a. Disditga tras il locatari
 
 ###### Art. 266m
 
-<sup>1</sup> Sche la chaussa prendida en locaziun serva a la famiglia sco abitaziun, po il conjugal desdir il contract da locaziun mo cun il consentiment expressiv da l’auter conjugal.
+<sup>1</sup> Sche la chaussa prendida en locaziun serva a la famiglia sco abitaziun, po il conjugal disdir il contract da locaziun mo cun il consentiment expressiv da l’auter conjugal.
 
 <sup>2</sup> Sch’il conjugal na po betg cuntanscher quest consentiment u sche quel al vegn refusà senza in motiv plausibel, po el appellar al derschader.
 
@@ -3071,19 +3113,19 @@ Il locatari d’ina chaussa movibla che serva a ses diever privat e che vegn dad
 
 [^art_266m-1]: Integrà tras la cifra 11 da l’agiunta da la L da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288). 
 
-###### b. Desditga tras il locatur
+###### b. Disditga tras il locatur
 
 ###### Art. 266n[^art_266n-1]
 
-La desditga tras il locatur sco er la fixada d’in termin da pajament cun la smanatscha da desditga (art. 257d) ston vegnir consegnadas separadamain al locatari ed a ses conjugal, a sia partenaria registrada u a ses partenari registrà.
+La disditga tras il locatur sco er la fixada d’in termin da pajament cun la smanatscha da disditga (art. 257d) ston vegnir consegnadas separadamain al locatari ed a ses conjugal, a sia partenaria registrada u a ses partenari registrà.
 
 [^art_266n-1]: Versiun tenor la cifra 11 da l’agiunta da la L da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288). 
 
-###### 3. Desditga nunvalaivla
+###### 3. Disditga nunvalaivla
 
 ###### Art. 266o
 
-La desditga è nunvalaivla, sch’ella na correspunda betg als artitgels 266l–266n.
+La disditga è nunvalaivla, sch’ella na correspunda betg als artitgels 266l–266n.
 
 #### P. Restituziun da la chaussa
 
@@ -3123,7 +3165,7 @@ La desditga è nunvalaivla, sch’ella na correspunda betg als artitgels 266l–
 
 <sup>1</sup> Ils dretgs da terzas persunas vi da chaussas, da las qualas il locatur ha savì u ha stuì savair ch’ellas na tutgan betg al locatari, sco er vi da chaussas enguladas, persas u vegnidas davent en autra moda precedan il dretg da retenziun dal locatur.
 
-<sup>2</sup> Sch’il locatur vegn a savair pir durant la locaziun che chaussas ch’èn en possess dal locatari na tutgan betg a quel, extingua ses dretg da retenziun vi da questas chaussas, sch’el na desdi betg il contract da locaziun sin il proxim termin ch’è pussaivel.
+<sup>2</sup> Sch’il locatur vegn a savair pir durant la locaziun che chaussas ch’èn en possess dal locatari na tutgan betg a quel, extingua ses dretg da retenziun vi da questas chaussas, sch’el na disdescha betg il contract da locaziun sin il proxim termin ch’è pussaivel.
 
 ##### III. Far valair il dretg
 
@@ -3176,13 +3218,13 @@ La cunvegna ch’il tschains da locaziun s’augmentia periodicamain per in tsch
 
 ##### Art. 269d
 
-<sup>1</sup> Il locatur po augmentar il tschains da locaziun da tut temp sin il proxim termin da desditga ch’è pussaivel. El sto communitgar – sin in formular approvà dal chantun – l’augment dal tschains da locaziun al locatari e motivar quest augment, e quai almain 10 dis avant ch’il termin da desditga cumenza.
+<sup>1</sup> Il locatur po augmentar il tschains da locaziun da tut temp sin il proxim termin da disditga ch’è pussaivel. El sto communitgar – sin in formular approvà dal chantun – l’augment dal tschains da locaziun al locatari e motivar quest augment, e quai almain 10 dis avant ch’il termin da disditga cumenza.
 
 <sup>2</sup> L’augment dal tschains da locaziun è nunvalaivel, sch’il locatur:
 
 - a. n’al communitgescha betg cun il formular prescrit;
 - b. n’al motivescha betg;
-- c. smanatscha en la communicaziun cun la desditga dal contract u pronunzia quella en la communicaziun.
+- c. smanatscha en la communicaziun cun la disditga dal contract u pronunzia quella en la communicaziun.
 
 <sup>3</sup> Ils alineas 1 e 2 valan er, sch’il locatur ha l’intenziun da midar autramain il contract da locaziun mo sin donn e cust dal locatari, spezialmain cun reducir sias prestaziuns vertentas u cun introducir novs custs accessorics.
 
@@ -3196,7 +3238,8 @@ La cunvegna ch’il tschains da locaziun s’augmentia periodicamain per in tsch
 
 <sup>1</sup> Il locatari po contestar il tschains da locaziun inizial sco abusiv tar l’autoritad da mediaziun e quai entaifer 30 dis dapi la surpigliada da la chaussa e confurm als artitgels 269 e 269a e pretender la reducziun dal tschains, sche:
 
-- a. el è stà sfurzà da far il contract da locaziun pervia d’ina situaziun d’urgenza persunala u famigliara ubain pervia da las relaziuns sin il martgà local da localitads d’abitar e da fatschenta; u b. il locatur ha – cumpareglià cun l’anteriur tschains da locaziun – augmentà considerablamain il tschains da locaziun inizial per la medema chaussa.
+- a. el è stà sfurzà da far il contract da locaziun pervia d’ina situaziun d’urgenza persunala u famigliara ubain pervia da las relaziuns sin il martgà local da localitads d’abitar e da fatschenta; u
+- b. il locatur ha – cumpareglià cun l’anteriur tschains da locaziun – augmentà considerablamain il tschains da locaziun inizial per la medema chaussa.
 
 <sup>2</sup> En cas da mancanza d’abitaziuns pon ils chantuns obligar ils locaturs da duvrar per lur territori u per ina part da quel il formular tenor l’artitgel 269d per far in nov contract da locaziun.
 
@@ -3204,7 +3247,7 @@ La cunvegna ch’il tschains da locaziun s’augmentia periodicamain per in tsch
 
 ###### Art. 270a
 
-<sup>1</sup> Il locatari po contestar il tschains da locaziun sco abusiv e pretender ch’el vegnia reducì sin il proxim termin da desditga ch’è pussaivel, sch’el ha motivs da supponer ch’il locatur realiseschia in profit stravagà tenor ils artitgels 269 e 269a tras la chaussa dada en locaziun, e quai pervia d’ina midada essenziala da la basa da calculaziun, spezialmain pervia d’ina reducziun dals custs.
+<sup>1</sup> Il locatari po contestar il tschains da locaziun sco abusiv e pretender ch’el vegnia reducì sin il proxim termin da disditga ch’è pussaivel, sch’el ha motivs da supponer ch’il locatur realiseschia in profit stravagà tenor ils artitgels 269 e 269a tras la chaussa dada en locaziun, e quai pervia d’ina midada essenziala da la basa da calculaziun, spezialmain pervia d’ina reducziun dals custs.
 
 <sup>2</sup> Il locatari sto far en scrit la dumonda da reducziun al locatur; quel sto prender posiziun entaifer 30 dis. Sch’il locatur na correspunda betg u mo parzialmain a la dumonda ubain sch’el na respunda betg entaifer il termin, po il locatari appellar entaifer 30 dis a l’autoritad da mediaziun.
 
@@ -3239,23 +3282,23 @@ Il contract da locaziun vala vinavant senza midadas:
 - a. durant la procedura da mediaziun, sch’i na vegn betg cuntanschida in’enclegientscha tranter las partidas; e
 - b. durant la procedura giudiziala, cun resalva da mesiras preventivas dal derschader.
 
-### Terz chapitel: Protecziun cunter la desditga abusiva en cas d’ina locaziun da localitads d’abitar e da fatschenta 
+### Terz chapitel: Protecziun cunter la disditga abusiva en cas d’ina locaziun da localitads d’abitar e da fatschenta 
 
-#### A. Contestabladad da la desditga
+#### A. Contestabladad da la disditga
 
 ##### I. En general
 
 ###### Art. 271
 
-<sup>1</sup> La desditga è contestabla, sch’ella cuntrafa al princip da la buna fai.
+<sup>1</sup> La disditga è contestabla, sch’ella cuntrafa al princip da la buna fai.
 
-<sup>2</sup> La desditga sto vegnir motivada, sche quai vegn pretendì da l’autra partida.
+<sup>2</sup> La disditga sto vegnir motivada, sche quai vegn pretendì da l’autra partida.
 
-##### II. Desditga tras il locatur
+##### II. Disditga tras il locatur
 
 ###### Art. 271a
 
-<sup>1</sup> La desditga tras il locatur è contestabla en spezial, sch’ella vegn pronunziada:
+<sup>1</sup> La disditga tras il locatur è contestabla en spezial, sch’ella vegn pronunziada:
 
 - a. perquai ch’il locatari fa valair en buna fai pretensiuns or da la relaziun da locaziun;
 - b. perquai ch’il locatur vul chatschar tras ina midada unilaterala dal contract u in’adattaziun dal tschains da locaziun sin donn e cust dal locatari;
@@ -3264,12 +3307,13 @@ Il contract da locaziun vala vinavant senza midadas:
 - e. avant la scadenza da 3 onns suenter la terminaziun d’ina procedura da mediaziun u d’ina procedura giudiziala che stat en connex cun la relaziun da locaziun, ed en la quala il locatur:
 - 1. ha stuì suttacumber per ina part considerabla;
 - 2. ha retratg u reducì considerablamain sia pretensiun u ses plant;
-- 3. ha renunzià d’appellar al derschader; 4. ha concludì in’enclegientscha u è sa cunvegnì autramain cun il locatari;
+- 3. ha renunzià d’appellar al derschader;
+- 4. ha concludì in’enclegientscha u è sa cunvegnì autramain cun il locatari;
 - f. pervia da midadas da la situaziun famigliara dal locatari che na chaschunan betg dischavantatgs essenzials per il locatur.
 
 <sup>2</sup> L’alinea 1 litera e è er applitgabel, sch’il locatari po cumprovar cun documents en scrit ch’el saja sa cunvegnì cun il locatur davart ina pretensiun da la relaziun da locaziun, e quai ordaifer ina procedura da mediaziun ubain ordaifer ina procedura giudiziala.
 
-<sup>3</sup> L’alinea 1 literas d ed e n’èn betg applitgablas en cas da desditgas:
+<sup>3</sup> L’alinea 1 literas d ed e n’èn betg applitgablas en cas da disditgas:
 
 - a. pervia d’in basegn urgent dal locatur per sasez, per proxims parents u per quinads;
 - b. pervia da retard dal pajament dal locatari (art. 257d);
@@ -3300,7 +3344,7 @@ Il contract da locaziun vala vinavant senza midadas:
 
 ###### Art. 272a
 
-<sup>1</sup> La prolungaziun è exclusa en cas da desditgas:
+<sup>1</sup> La prolungaziun è exclusa en cas da disditgas:
 
 - a. pervia da retard dal pajament dal locatari (art. 257d);
 - b. perquai ch’il locatari ha violà grevamain l’obligaziun d’avair quità e da prender resguard (art. 257f al. 3 e 4);
@@ -3325,11 +3369,11 @@ Il contract da locaziun vala vinavant senza midadas:
 
 <sup>2</sup> Sch’il contract n’è betg vegnì midà cun la decisiun da prolungaziun, vala el senza midadas per il temp da prolungaziun; resalvadas restan las pussaivladads d’adattaziun che la lescha permetta.
 
-##### V. Desditga durant la prolungaziun
+##### V. Disditga durant la prolungaziun
 
 ###### Art. 272d
 
-Sche la decisiun da prolungaziun u sche la cunvegna da prolungaziun na fixescha betg insatge auter, po il locatari desdir la relaziun da locaziun sco suonda:
+Sche la decisiun da prolungaziun u sche la cunvegna da prolungaziun na fixescha betg insatge auter, po il locatari disdir la relaziun da locaziun sco suonda:
 
 - a. en cas d’ina prolungaziun fin ad 1 onn cun in termin dad 1 mais per la fin d’in mais;
 - b. en cas d’ina prolungaziun per dapli che 1 onn cun in termin da 3 mais sin in termin legal.
@@ -3340,20 +3384,20 @@ Sche la decisiun da prolungaziun u sche la cunvegna da prolungaziun na fixescha 
 
 ##### Art. 273
 
-<sup>1</sup> Sch’ina partida vul contestar la desditga, sto ella inoltrar la contestaziun a l’autoritad da mediaziun entaifer 30 dis suenter avair retschavì la desditga.
+<sup>1</sup> Sch’ina partida vul contestar la disditga, sto ella inoltrar la contestaziun a l’autoritad da mediaziun entaifer 30 dis suenter avair retschavì la disditga.
 
 <sup>2</sup> Sch’il locatari vul pretender che la relaziun da locaziun vegnia prolungada, sto el inoltrar la dumonda a l’autoritad da mediaziun:
 
-- a. en cas d’ina relaziun da locaziun illimitada entaifer 30 dis suenter avair retschavì la desditga;
+- a. en cas d’ina relaziun da locaziun illimitada entaifer 30 dis suenter avair retschavì la disditga;
 - b. en cas d’ina relaziun da locaziun limitada il pli tard 60 dis avant la scadenza dal contract.
 
 <sup>3</sup> La dumonda per ina segunda prolungaziun sto il locatari inoltrar a l’autoritad da mediaziun il pli tard 60 dis avant la scadenza da l’emprima prolungaziun.
 
 <sup>4</sup> Il process da l’autoritad da mediaziun sa drizza tenor la Procedura civila[^art_273-1].[^art_273-2]
 
-<sup>5</sup> Sche l’autoritad responsabla refusa la contestaziun da la desditga tras il locatari, sto ella examinar uffizialmain, sche la relaziun da locaziun po vegnir prolungada.[^art_273-3]
+<sup>5</sup> Sche l’autoritad responsabla refusa la contestaziun da la disditga tras il locatari, sto ella examinar uffizialmain, sche la relaziun da locaziun po vegnir prolungada.[^art_273-3]
 
-[^art_273-1]: SR 272 
+[^art_273-1]: SR 272
 [^art_273-2]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221). 
 [^art_273-3]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
@@ -3361,7 +3405,7 @@ Sche la decisiun da prolungaziun u sche la cunvegna da prolungaziun na fixescha 
 
 ##### Art. 273a
 
-<sup>1</sup> Sche la chaussa prendida en locaziun serva a la famiglia sco abitaziun, po er il conjugal dal locatari contestar la desditga, pretender la prolungaziun da la relaziun da locaziun u far diever dals ulteriurs dretgs ch’il locatari ha en cas d’ina desditga.
+<sup>1</sup> Sche la chaussa prendida en locaziun serva a la famiglia sco abitaziun, po er il conjugal dal locatari contestar la disditga, pretender la prolungaziun da la relaziun da locaziun u far diever dals ulteriurs dretgs ch’il locatari ha en cas d’ina disditga.
 
 <sup>2</sup> Cunvegnas davart la prolungaziun èn mo valaivlas, sch’ellas èn vegnidas concludidas cun tuts dus conjugals.
 
@@ -3375,7 +3419,7 @@ Sche la decisiun da prolungaziun u sche la cunvegna da prolungaziun na fixescha 
 
 <sup>1</sup> Las disposiziuns da quest chapitel valan per la sutlocaziun, uschè ditg che la relaziun da locaziun principala n’è betg dissolvida. La sutlocaziun po mo vegnir prolungada per la durada da la relaziun da locaziun principala.
 
-<sup>2</sup> Sche la sutlocaziun ha spezialmain l’intent da guntgir las prescripziuns davart la protecziun cunter la desditga, vegn la protecziun cunter la desditga concedida al sutlocatari senza prender resguard da la relaziun da locaziun principala. Sche la relaziun da locaziun principala vegn desditga, surpiglia il locatur empè dal locatari il contract cun il sutlocatari.
+<sup>2</sup> Sche la sutlocaziun ha spezialmain l’intent da guntgir las prescripziuns davart la protecziun cunter la disditga, vegn la protecziun cunter la disditga concedida al sutlocatari senza prender resguard da la relaziun da locaziun principala. Sche la relaziun da locaziun principala vegn disditga, surpiglia il locatur empè dal locatari il contract cun il sutlocatari.
 
 #### F. Disposiziuns stringentas
 
@@ -3391,9 +3435,9 @@ Sche la decisiun da prolungaziun u sche la cunvegna da prolungaziun na fixescha 
 
 [^art_274-1]: Abolì tras la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
-### Otgavel titel<sup>bis</sup>:[^otgavel_titelbis_91_la_fittanza-1] La fittanza
+### Otgavel titel<sup>bis</sup>:[^otgavel_titelbis_106_la_fittanza-1] La fittanza
 
-[^otgavel_titelbis_91_la_fittanza-1]: Integrà tras la cifra I da la LF dals 15 da dec. 1989, en vigur dapi il 1. da fan. 1990 (AS 1990 802; BBl 1985 I 1389). Guardar er l’art. 5 da las disposiziuns finalas dals titels VIII ed VIIIbis a la fin dal DO. 
+[^otgavel_titelbis_106_la_fittanza-1]: Integrà tras la cifra I da la LF dals 15 da dec. 1989, en vigur dapi il 1. da fan. 1990 (AS 1990 802; BBl 1985 I 1389). Guardar er l’art. 5 da las disposiziuns finalas dals titels VIII ed VIIIbis a la fin dal DO. 
 
 #### A. Noziun e champ d’applicaziun
 
@@ -3419,7 +3463,7 @@ Las disposiziuns davart la fittanza da localitads d’abitar e da fatschenta val
 
 <sup>2</sup> Dal rest vala il Dretg d’obligaziuns, cun excepziun da las disposiziuns davart la fittanza da locals d’abitar e da fatschenta.[^art_276a-2]
 
-[^art_276a-1]: SR 221.213.2 
+[^art_276a-1]: SR 221.213.2
 [^art_276a-2]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
 #### B. Inventarisaziun
@@ -3468,9 +3512,9 @@ L’affittader porta las grevezzas e paja las taxas publicas ch’èn colliadas 
 
 ###### Art. 282
 
-<sup>1</sup> Sch’il fittadin è – suenter ch’el ha surpiglià la chaussa – en retard cun pajar ils tschains da fittanza u ils custs accessorics scadids, po l’affittader fixar ad el en scrit in termin da pajament d’almain 60 dis e smanatschar da desdir la relaziun da fittanza, sch’il termin scada senza ch’i vegnia pajà.
+<sup>1</sup> Sch’il fittadin è – suenter ch’el ha surpiglià la chaussa – en retard cun pajar ils tschains da fittanza u ils custs accessorics scadids, po l’affittader fixar ad el en scrit in termin da pajament d’almain 60 dis e smanatschar da disdir la relaziun da fittanza, sch’il termin scada senza ch’i vegnia pajà.
 
-<sup>2</sup> Sch’il fittadin na paja betg entaifer il termin fixà, po l’affittader desdir immediatamain il contract da fittanza, en cas da localitads d’abitar e da fatschenta cun in termin d’almain 30 dis per la fin d’in mais.
+<sup>2</sup> Sch’il fittadin na paja betg entaifer il termin fixà, po l’affittader disdir immediatamain il contract da fittanza, en cas da localitads d’abitar e da fatschenta cun in termin d’almain 30 dis per la fin d’in mais.
 
 ##### II. Quità, resguard vers vischins e mantegniment
 
@@ -3494,9 +3538,9 @@ L’affittader porta las grevezzas e paja las taxas publicas ch’èn colliadas 
 
 ###### Art. 285
 
-<sup>1</sup> Sch’il fittadin violescha vinavant sia obligaziun d’avair quità u da prender resguard malgrà in’admoniziun en scrit da l’affittader, uschia ch’ins na po betg pretender da l’affittader u dals avdants da supportar vinavant la relaziun da fittanza, po l’affittader desdir immediatamain il contract da fittanza, en cas da localitads d’abitar e da fatschenta cun in termin d’almain 30 dis per la fin dal mais.
+<sup>1</sup> Sch’il fittadin violescha vinavant sia obligaziun d’avair quità u da prender resguard malgrà in’admoniziun en scrit da l’affittader, uschia ch’ins na po betg pretender da l’affittader u dals avdants da supportar vinavant la relaziun da fittanza, po l’affittader disdir immediatamain il contract da fittanza, en cas da localitads d’abitar e da fatschenta cun in termin d’almain 30 dis per la fin dal mais.
 
-<sup>2</sup> L’affittader da localitads d’abitar u da fatschenta po dentant desdir immediatamain il contract da fittanza, sch’il fittadin chaschuna intenziunadamain grond donn a la chaussa.
+<sup>2</sup> L’affittader da localitads d’abitar u da fatschenta po dentant disdir immediatamain il contract da fittanza, sch’il fittadin chaschuna intenziunadamain grond donn a la chaussa.
 
 ##### III. Obligaziun d’annunzia
 
@@ -3536,7 +3580,7 @@ L’affittader porta las grevezzas e paja las taxas publicas ch’èn colliadas 
 
 ###### Art. 289
 
-<sup>1</sup> L’affittader po far renovaziuns e midadas vi da la chaussa mo, sch’ellas èn supportablas per il fittadin e sche la relaziun da fittanza n’è betg desditga.
+<sup>1</sup> L’affittader po far renovaziuns e midadas vi da la chaussa mo, sch’ellas èn supportablas per il fittadin e sche la relaziun da fittanza n’è betg disditga.
 
 <sup>2</sup> L’affittader sto prender resguard dals interess dal fittadin tar l’execuziun da talas lavurs ed inspecziuns; per eventuals dretgs dal fittadin sin reducziun dal tschains da fittanza u sin indemnisaziun da donns vala il dretg da locaziun (art. 259d e 259e) confurm al senn.
 
@@ -3551,7 +3595,7 @@ L’affittader porta las grevezzas e paja las taxas publicas ch’èn colliadas 
 
 <sup>2</sup> Sche l’affittader ha dà ses consentiment, po el pretender che l’anteriur stadi vegnia restabilì mo, sche quai è vegnì concludì en scrit.
 
-<sup>3</sup> Sche l’affittader n’ha betg dà ses consentiment en scrit per ina midada tenor l’alinea 1 litera a e sch’il fittadin na restabilescha questa midada betg entaifer in termin adequat, po l’affittader desdir immediatamain il contract da fittanza, en cas da localitads d’abitar e da fatschenta cun in termin d’almain 30 dis per la fin d’in mais.
+<sup>3</sup> Sche l’affittader n’ha betg dà ses consentiment en scrit per ina midada tenor l’alinea 1 litera a e sch’il fittadin na restabilescha questa midada betg entaifer in termin adequat, po l’affittader disdir immediatamain il contract da fittanza, en cas da localitads d’abitar e da fatschenta cun in termin d’almain 30 dis per la fin d’in mais.
 
 #### G. Midada dal proprietari
 
@@ -3587,7 +3631,7 @@ Per transferir la fittanza da localitads da fatschenta sin ina terza persuna val
 
 ##### Art. 293
 
-<sup>1</sup> Sch’il fittadin restituescha la chaussa senza observar il termin da desditga, è el deliberà da sias obligaziuns vers l’affittader mo, sch’el propona in nov fittadin ch’è acceptabel per l’affittader; il nov fittadin sto esser solvent e pront da surpigliar il contract da fittanza per las medemas cundiziuns.
+<sup>1</sup> Sch’il fittadin restituescha la chaussa senza observar il termin da disditga, è el deliberà da sias obligaziuns vers l’affittader mo, sch’el propona in nov fittadin ch’è acceptabel per l’affittader; il nov fittadin sto esser solvent e pront da surpigliar il contract da fittanza per las medemas cundiziuns.
 
 <sup>2</sup> Cas cuntrari sto el pajar il tschains da fittanza fin al mument che la relaziun da fittanza finescha u po vegnir terminada tenor contract u tenor lescha.
 
@@ -3608,21 +3652,21 @@ Per scuntrar pretensiuns e debits che resultan tras la relaziun da fittanza vala
 
 ###### Art. 295
 
-<sup>1</sup> Sche las partidas han concludì expressivamain u taciturnamain ina tscherta durada dal contract, finescha la relaziun da fittanza senza desditga cun la scadenza da quest termin.
+<sup>1</sup> Sche las partidas han concludì expressivamain u taciturnamain ina tscherta durada dal contract, finescha la relaziun da fittanza senza disditga cun la scadenza da quest termin.
 
 <sup>2</sup> Sche las partidas cuntinueschan taciturnamain cun la relaziun da fittanza, vala quella per las medemas cundiziuns mintgamai per in ulteriur onn, sch’i n’è betg vegnì concludì insatge auter.
 
-<sup>3</sup> Las partidas pon desdir la relaziun da fittanza ch’è vegnida cuntinuada – observond il termin legal – per la fin d’in onn da fittanza.
+<sup>3</sup> Las partidas pon disdir la relaziun da fittanza ch’è vegnida cuntinuada – observond il termin legal – per la fin d’in onn da fittanza.
 
-##### II. Termins da desditga
+##### II. Termins da disditga
 
 ###### Art. 296
 
-<sup>1</sup> Las partidas pon desdir la relaziun da fittanza illimitada – observond in termin da 6 mais – sin tge termin ch’i saja, sch’i n’è betg fixà insatge auter tras contract u tenor l’isanza locala e sch’i na sto betg vegnir supponida in’autra veglia da las partidas sin fundament da la spezia da l’object da fittanza.
+<sup>1</sup> Las partidas pon disdir la relaziun da fittanza illimitada – observond in termin da 6 mais – sin tge termin ch’i saja, sch’i n’è betg fixà insatge auter tras contract u tenor l’isanza locala e sch’i na sto betg vegnir supponida in’autra veglia da las partidas sin fundament da la spezia da l’object da fittanza.
 
-<sup>2</sup> Sche localitads d’abitar e da fatschenta èn vegnidas prendidas a fittanza illimitadamain, pon las partidas – observond in termin d’almain 6 mais – desdir il contract sin in termin d’usit local u, sch’i na dat betg ina isanza locala, per la fin d’ina durada da fittanza da 3 mais. Ellas pon concluder in termin pli lung ed in’autra data.
+<sup>2</sup> Sche localitads d’abitar e da fatschenta èn vegnidas prendidas a fittanza illimitadamain, pon las partidas – observond in termin d’almain 6 mais – disdir il contract sin in termin d’usit local u, sch’i na dat betg ina isanza locala, per la fin d’ina durada da fittanza da 3 mais. Ellas pon concluder in termin pli lung ed in’autra data.
 
-<sup>3</sup> Sche las partidas n’observan betg il termin u la data, vala la desditga per il proxim termin ch’è pussaivel.
+<sup>3</sup> Sche las partidas n’observan betg il termin u la data, vala la disditga per il proxim termin ch’è pussaivel.
 
 ##### III. Terminaziun extraordinaria
 
@@ -3630,9 +3674,9 @@ Per scuntrar pretensiuns e debits che resultan tras la relaziun da fittanza vala
 
 ###### Art. 297
 
-<sup>1</sup> Per motivs impurtants pon las partidas – observond il termin legal – desdir ina relaziun da fittanza sin tge termin ch’i saja, sche l’adempliment dal contract è daventà insupportabel per ellas.
+<sup>1</sup> Per motivs impurtants pon las partidas – observond il termin legal – disdir ina relaziun da fittanza sin tge termin ch’i saja, sche l’adempliment dal contract è daventà insupportabel per ellas.
 
-<sup>2</sup> Il derschader regla las consequenzas patrimonialas da la desditga anticipada, considerond tut las circumstanzas.
+<sup>2</sup> Il derschader regla las consequenzas patrimonialas da la disditga anticipada, considerond tut las circumstanzas.
 
 ###### 2. Concurs dal fittadin
 
@@ -3646,17 +3690,17 @@ Per scuntrar pretensiuns e debits che resultan tras la relaziun da fittanza vala
 
 ###### Art. 297b
 
-Sch’il fittadin mora, pon tant ses ertavels sco er l’affittader – observond il termin legal – desdir il contract sin il proxim termin legal.
+Sch’il fittadin mora, pon tant ses ertavels sco er l’affittader – observond il termin legal – disdir il contract sin il proxim termin legal.
 
-##### IV. Furma da la desditga en cas da localitads d’abitar e da fatschenta
+##### IV. Furma da la disditga en cas da localitads d’abitar e da fatschenta
 
 ###### Art. 298
 
-<sup>1</sup> L’affittader ed il fittadin da localitads d’abitar e da fatschenta ston desdir il contract en scrit.
+<sup>1</sup> L’affittader ed il fittadin da localitads d’abitar e da fatschenta ston disdir il contract en scrit.
 
-<sup>2</sup> L’affittader sto desdir cun in formular ch’è approvà dal chantun e che inditgescha, co ch’il fittadin ha da proceder, sch’el vul contestar la desditga u pretender ina prolungaziun da la relaziun da fittanza.
+<sup>2</sup> L’affittader sto disdir cun in formular ch’è approvà dal chantun e che inditgescha, co ch’il fittadin ha da proceder, sch’el vul contestar la disditga u pretender ina prolungaziun da la relaziun da fittanza.
 
-<sup>3</sup> La desditga è nunvalaivla, sch’ella na correspunda betg a questas pretensiuns.
+<sup>3</sup> La disditga è nunvalaivla, sch’ella na correspunda betg a questas pretensiuns.
 
 #### N. Restituziun da la chaussa
 
@@ -3701,11 +3745,11 @@ Sch’il fittadin mora, pon tant ses ertavels sco er l’affittader – observon
 
 Per in tschains da fittanza scadì e per in tschains current ha l’affittader da localitads da fatschenta il medem dretg da retenziun sco il locatur per las pretensiuns da tschains da locaziun (art. 268 ss.).
 
-#### P. Protecziun cunter la desditga abusiva en cas d’ina fittanza da localitads d’abitar e da fatschenta
+#### P. Protecziun cunter la disditga abusiva en cas d’ina fittanza da localitads d’abitar e da fatschenta
 
 ##### Art. 300
 
-<sup>1</sup> Per la protecziun cunter la desditga abusiva en cas d’ina fittanza da localitads d’abitar e da fatschenta vala il dretg da locaziun (art. 271– 273c) confurm al senn.
+<sup>1</sup> Per la protecziun cunter la disditga abusiva en cas d’ina fittanza da localitads d’abitar e da fatschenta vala il dretg da locaziun (art. 271– 273c) confurm al senn.
 
 <sup>2</sup> Las disposiziuns davart l’abitaziun da la famiglia (art. 273a) n’èn betg applitgablas.
 
@@ -3714,7 +3758,7 @@ Per in tschains da fittanza scadì e per in tschains current ha l’affittader d
 La procedura sa drizza tenor la Procedura civila[^art_301-2].
 
 [^art_301-1]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221). 
-[^art_301-2]: SR 272 
+[^art_301-2]: SR 272
 
 #### R. Fittanza ed affittaziun da muvel
 
@@ -3736,13 +3780,13 @@ La procedura sa drizza tenor la Procedura civila[^art_301-2].
 
 <sup>3</sup> Il fittadin sto annunziar a l’affittader uschè svelt sco pussaivel accidents pli grevs u malsognas pli grevas.
 
-##### III. Desditga
+##### III. Disditga
 
 ###### Art. 304
 
-<sup>1</sup> Sch’il contract è vegnì fatg per in temp illimità, al po mintga partida desdir sin tge termin ch’i saja, nun ch’il contract u che l’isanza locala disponia autramain.
+<sup>1</sup> Sch’il contract è vegnì fatg per in temp illimità, al po mintga partida disdir sin tge termin ch’i saja, nun ch’il contract u che l’isanza locala disponia autramain.
 
-<sup>2</sup> La desditga duai dentant vegnir fatga en buna fai e betg da temp maladattà.
+<sup>2</sup> La disditga duai dentant vegnir fatga en buna fai e betg da temp maladattà.
 
 ## Novavel titel: L’emprest Emprim chapitel: L’emprest per il diever 
 
@@ -3854,11 +3898,11 @@ Il dretg da l’emprestant da consegnar l’emprest da daners ed il dretg da l�
 
 ##### Art. 318
 
-Sch’il contract na fixescha ni ina tscherta data ni in termin da desditga e sch’el n’oblighescha betg l’emprestant da rembursar l’emprest da daners sin cumond da l’emprestader, sto l’emprestant rembursar l’emprest da daners entaifer 6 emnas a partir da l’emprim cumond.
+Sch’il contract na fixescha ni ina tscherta data ni in termin da disditga e sch’el n’oblighescha betg l’emprestant da rembursar l’emprest da daners sin cumond da l’emprestader, sto l’emprestant rembursar l’emprest da daners entaifer 6 emnas a partir da l’emprim cumond.
 
-## Dieschavel titel:[^dieschavel_titel_96_il_contract_da_lavur-1] Il contract da lavur
+## Dieschavel titel:[^dieschavel_titel_111_il_contract_da_lavu-1] Il contract da lavur
 
-[^dieschavel_titel_96_il_contract_da_lavur-1]: Versiun tenor la cifra I da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 (AS 1971 1465; BBl 1967 II 241). Guardar er l’art. 7 da las disposiziuns finalas e transitoricas dal titel X a la fin dal DO. 
+[^dieschavel_titel_111_il_contract_da_lavu-1]: Versiun tenor la cifra I da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 (AS 1971 1465; BBl 1967 II 241). Guardar er l’art. 7 da las disposiziuns finalas e transitoricas dal titel X a la fin dal DO. 
 
 ### Emprim chapitel: Il contract individual da lavur
 
@@ -4180,7 +4224,7 @@ Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concer
 
 <sup>2</sup> Sut circumstanzas spezialas e cun il consentiment dal lavurant po il patrun excepziunalmain conceder ad el plirs dis libers in suenter l’auter u – empè dad 1 di liber – 2 mezs dis libers.
 
-<sup>3</sup> Al lavurant ston dal rest vegnir concedids las uras ed ils dis libers usitads e – suenter che la plazza è vegnida desditga – il temp ch’i dovra per tschertgar in’autra plazza.
+<sup>3</sup> Al lavurant ston dal rest vegnir concedids las uras ed ils dis libers usitads e – suenter che la plazza è vegnida disditga – il temp ch’i dovra per tschertgar in’autra plazza.
 
 <sup>4</sup> Fixond il temp liber stoi vegnir tegnì quint adequatamain dals interess dal patrun sco er dal lavurant.
 
@@ -4444,9 +4488,9 @@ Areguard las ristgas da mort e d’invaliditad dastgan las instituziuns da preve
 
 <sup>1</sup> Sch’il patrun transferescha il manaschi u ina part dal manaschi ad ina terza persuna, passa – il di dal transferiment – la relaziun da lavur cun tut ils dretgs e cun tut las obligaziuns a l’acquistader, nun ch’il lavurant refusia il transferiment.[^art_333-1]
 
-<sup>1bis</sup> Sche la relaziun da lavur transferida è reglada tras in contract collectiv da lavur, sto l’acquistader observar quest contract durant 1 onn, nun ch’el fineschia avant pervia da scadenza u pervia da desditga.[^art_333-2]
+<sup>1bis</sup> Sche la relaziun da lavur transferida è reglada tras in contract collectiv da lavur, sto l’acquistader observar quest contract durant 1 onn, nun ch’el fineschia avant pervia da scadenza u pervia da disditga.[^art_333-2]
 
-<sup>2</sup> Sch’il transferiment vegn refusà, vegn la relaziun da lavur schliada cun la fin dal termin legal da desditga; fin a quest termin èn l’acquistader dal manaschi ed il lavurant obligads d’ademplir il contract.
+<sup>2</sup> Sch’il transferiment vegn refusà, vegn la relaziun da lavur schliada cun la fin dal termin legal da disditga; fin a quest termin èn l’acquistader dal manaschi ed il lavurant obligads d’ademplir il contract.
 
 <sup>3</sup> Il patrun vertent e l’acquistader dal manaschi stattan buns solidaricamain per las pretensiuns dal lavurant ch’èn scadidas avant il transferiment e che scadan pli tard fin al mument che la relaziun da lavur avess pudì vegnir terminada en moda regulara u vegn terminada en cas ch’il lavurant refusa il transferiment.
 
@@ -4482,35 +4526,35 @@ Sch’il manaschi u ina part dal manaschi vegn transferì ad ina terza persuna d
 
 ###### Art. 334[^art_334-1]
 
-<sup>1</sup> Ina relaziun da lavur limitada finescha senza desditga.
+<sup>1</sup> Ina relaziun da lavur limitada finescha senza disditga.
 
 <sup>2</sup> Sch’ina relaziun da lavur limitada vegn cuntinuada taciturnamain suenter la fin da la durada fixada, vala ella sco relaziun da lavur illimitada.
 
-<sup>3</sup> Suenter la scadenza da 10 onns po ina relaziun da lavur limitada, ch’è vegnida concludida per pli che 10 onns, vegnir desditga da mintga partida contrahenta da tut temp per la fin d’in mais, observond in termin da desditga da 6 mais.
+<sup>3</sup> Suenter la scadenza da 10 onns po ina relaziun da lavur limitada, ch’è vegnida concludida per pli che 10 onns, vegnir disditga da mintga partida contrahenta da tut temp per la fin d’in mais, observond in termin da disditga da 6 mais.
 
 [^art_334-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989 (AS 1988 1472; BBl 1984 II 551). 
 
 ##### II. Relaziun da lavur illimitada
 
-###### 1. Desditga en general
+###### 1. Disditga en general
 
 ###### Art. 335[^art_335-1]
 
-<sup>1</sup> Ina relaziun da lavur illimitada po vegnir desditga da mintga partida contrahenta da tut temp.
+<sup>1</sup> Ina relaziun da lavur illimitada po vegnir disditga da mintga partida contrahenta da tut temp.
 
-<sup>2</sup> La partida che desdi sto motivar en scrit la desditga, sche l’autra partida pretenda quai.
+<sup>2</sup> La partida che disdescha sto motivar en scrit la disditga, sche l’autra partida pretenda quai.
 
 [^art_335-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989 (AS 1988 1472; BBl 1984 II 551). 
 
-###### 2. Termins da desditga
+###### 2. Termins da disditga
 
 ###### a. En general
 
 ###### Art. 335a[^art_335a-1]
 
-<sup>1</sup> Per il patrun e per il lavurant ston ils termins da desditga esser identics; en cas d’ina cunvegna cuntradictorica vala il termin pli lung per tuttas duas partidas.
+<sup>1</sup> Per il patrun e per il lavurant ston ils termins da disditga esser identics; en cas d’ina cunvegna cuntradictorica vala il termin pli lung per tuttas duas partidas.
 
-<sup>2</sup> Sch’il patrun ha desditg la relaziun da lavur per motivs economics u sch’el ha communitgà ina tala intenziun, dastgan dentant vegnir concludids termins da desditga pli curts a favur dal lavurant tras ina cunvegna, tras in contract normal u tras in contract collectiv da lavur.
+<sup>2</sup> Sch’il patrun ha disditg la relaziun da lavur per motivs economics u sch’el ha communitgà ina tala intenziun, dastgan dentant vegnir concludids termins da disditga pli curts a favur dal lavurant tras ina cunvegna, tras in contract normal u tras in contract collectiv da lavur.
 
 [^art_335a-1]: Integrà tras la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989 (AS 1988 1472; BBl 1984 II 551). 
 
@@ -4518,7 +4562,7 @@ Sch’il manaschi u ina part dal manaschi vegn transferì ad ina terza persuna d
 
 ###### Art. 335b[^art_335b-1]
 
-<sup>1</sup> Durant il temp d’emprova dastga la relaziun da lavur vegnir desditga da tut temp, observond in termin da desditga da 7 dis; sco temp d’emprova vala l’emprim mais da la relaziun da lavur.
+<sup>1</sup> Durant il temp d’emprova dastga la relaziun da lavur vegnir disditga da tut temp, observond in termin da disditga da 7 dis; sco temp d’emprova vala l’emprim mais da la relaziun da lavur.
 
 <sup>2</sup> Tras ina cunvegna en scrit, tras in contract normal u tras in contract collectiv da lavur pon vegnir concludidas cunvegnas divergentas; il temp d’emprova dastga dentant vegnir prolungà a maximalmain 3 mais.
 
@@ -4530,7 +4574,7 @@ Sch’il manaschi u ina part dal manaschi vegn transferì ad ina terza persuna d
 
 ###### Art. 335c[^art_335c-1]
 
-<sup>1</sup> La relaziun da lavur po vegnir desditga durant l’emprim onn da servetsch observond in termin da desditga dad 1 mais, durant il segund fin e cun il 9avel onn da servetsch observond in termin da desditga da 2 mais, e suenter observond in termin da desditga da 3 mais, e quai mintgamai per la fin d’in mais.
+<sup>1</sup> La relaziun da lavur po vegnir disditga durant l’emprim onn da servetsch observond in termin da disditga dad 1 mais, durant il segund fin e cun il 9avel onn da servetsch observond in termin da disditga da 2 mais, e suenter observond in termin da disditga da 3 mais, e quai mintgamai per la fin d’in mais.
 
 <sup>2</sup> Quests termins dastgan vegnir midads tras ina cunvegna en scrit, tras in contract normal u tras in contract collectiv da lavur; sut 1 mais dastgan els dentant vegnir reducids mo tras in contract collectiv da lavur e mo per l’emprim onn da servetsch.
 
@@ -4542,7 +4586,7 @@ Sch’il manaschi u ina part dal manaschi vegn transferì ad ina terza persuna d
 
 ###### Art. 335d[^art_335d-1]
 
-Relaschadas en massa èn desditgas ch’il patrun pronunzia en in manaschi entaifer 30 dis per motivs che na stattan betg en connex cun la persuna dal lavurant e che concernan:
+Relaschadas en massa èn disditgas ch’il patrun pronunzia en in manaschi entaifer 30 dis per motivs che na stattan betg en connex cun la persuna dal lavurant e che concernan:
 
 - 1. almain 10 lavurants en manaschis che occupan per regla passa 20 e main che 100 lavurants;
 - 2. almain 10 pertschient dals lavurants en manaschis che occupan per regla almain 100 e main che 300 lavurants;
@@ -4567,14 +4611,14 @@ Relaschadas en massa èn desditgas ch’il patrun pronunzia en in manaschi entai
 
 <sup>1</sup> Sch’il patrun ha l’intenziun da pronunziar ina relaschada en massa, sto el consultar la represchentanza dals lavurants u – per mancanza d’ina tala – ils lavurants sezs.
 
-<sup>2</sup> L’emprim als dat il patrun almain la pussaivladad da far propostas per evitar las desditgas u per reducir lur dumber sco er per diminuir lur consequenzas.
+<sup>2</sup> L’emprim als dat il patrun almain la pussaivladad da far propostas per evitar las disditgas u per reducir lur dumber sco er per diminuir lur consequenzas.
 
 <sup>3</sup> A la represchentanza dals lavurants u – per mancanza d’ina tala – als lavurants sezs sto el dar tut las infurmaziuns utilas e communitgar en scrit en mintga cas:
 
 - a. ils motivs da la relaschada en massa;
 - b. il dumber da lavurants che duain vegnir relaschads;
 - c. il dumber da lavurants ch’èn occupads per regla;
-- d. la perioda, entaifer la quala las desditgas duain vegnir pronunziadas.
+- d. la perioda, entaifer la quala las disditgas duain vegnir pronunziadas.
 
 <sup>4</sup> A l’uffizi chantunal da lavur trametta el ina copia da la communicaziun tenor l’alinea 3.
 
@@ -4590,7 +4634,7 @@ Relaschadas en massa èn desditgas ch’il patrun pronunzia en in manaschi entai
 
 <sup>3</sup> L’uffizi chantunal da lavur emprova da chattar soluziuns per ils problems che vegnan chaschunads tras la relaschada en massa previsa. La represchentanza dals lavurants u – per mancanza d’ina tala – ils lavurants sezs pon inoltrar lur remartgas a l’uffizi chantunal da lavur.
 
-<sup>4</sup> Sche la relaziun da lavur è vegnida desditga en il rom d’ina relaschada en massa, finescha ella 30 dis suenter che la relaschada en massa previsa è vegnida communitgada a l’uffizi chantunal da lavur, nun che la desditga entria en vigur ad in termin posteriur tenor las disposiziuns contractualas u legalas.
+<sup>4</sup> Sche la relaziun da lavur è vegnida disditga en il rom d’ina relaschada en massa, finescha ella 30 dis suenter che la relaschada en massa previsa è vegnida communitgada a l’uffizi chantunal da lavur, nun che la disditga entria en vigur ad in termin posteriur tenor las disposiziuns contractualas u legalas.
 
 [^art_335g-1]: Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994 (AS 1994 804; BBl 1993 I 805). 
 
@@ -4600,7 +4644,7 @@ Relaschadas en massa èn desditgas ch’il patrun pronunzia en in manaschi entai
 
 ###### Art. 335h[^art_335h-1]
 
-<sup>1</sup> Il plan social è ina cunvegna, en la quala il patrun ed ils lavurants fixeschan las mesiras per evitar desditgas, per limitar il dumber da desditgas e per mitigiar lur consequenzas.
+<sup>1</sup> Il plan social è ina cunvegna, en la quala il patrun ed ils lavurants fixeschan las mesiras per evitar disditgas, per limitar il dumber da disditgas e per mitigiar lur consequenzas.
 
 <sup>2</sup> El na dastga betg periclitar la cuntinuitad dal manaschi.
 
@@ -4615,7 +4659,7 @@ Relaschadas en massa èn desditgas ch’il patrun pronunzia en in manaschi entai
 - a. occupa normalmain almain 250 lavurants; e
 - b. ha l’intenziun da relaschar entaifer 30 dis almain 30 lavurants per motivs che na stattan betg en connex cun lur persuna.
 
-<sup>2</sup> Desditgas ch’èn repartidas sur in temp, ma che sa basan sin la medema decisiun manaschiala vegnan quintadas ensemen.
+<sup>2</sup> Disditgas ch’èn repartidas sur in temp, ma che sa basan sin la medema decisiun manaschiala vegnan quintadas ensemen.
 
 <sup>3</sup> Il patrun maina tractativas:
 
@@ -4645,15 +4689,15 @@ Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per rela
 
 [^art_335k-1]: Integrà tras l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455). 
 
-##### III. Protecziun cunter la desditga
+##### III. Protecziun cunter la disditga
 
-###### 1. Desditga abusiva
+###### 1. Disditga abusiva
 
 ###### a. Princip
 
 ###### Art. 336[^art_336-1]
 
-<sup>1</sup> La desditga d’ina relaziun da lavur è abusiva, sch’ella vegn pronunziada d’ina partida:
+<sup>1</sup> La disditga d’ina relaziun da lavur è abusiva, sch’ella vegn pronunziada d’ina partida:
 
 - a. per ina raschun che sa chatta tar la persunalitad da l’autra partida, nun che questa raschun stettia en in connex cun la relaziun da lavur u disturbia considerablamain la collavuraziun en il manaschi;
 - b. perquai che l’autra partida exequescha in dretg constituziunal, nun che l’execuziun da quest dretg violeschia in’obligaziun che resulta tras la relaziun da lavur u disturbia considerablamain la collavuraziun en il manaschi;
@@ -4661,10 +4705,11 @@ Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per rela
 - d. perquai che l’autra partida fa valair en buna fai pretensiuns che resultan tras la relaziun da lavur;
 - e.[^art_336-2] perquai che l’autra partida presta obligatoricamain servetsch militar u servetsch da protecziun civila svizzer u servetsch civil svizzer ubain ademplescha in’obligaziun legala che n’è betg vegnida surpigliada voluntarmain.
 
-<sup>2</sup> La desditga da la relaziun da lavur tras il patrun è ultra da quai abusiva, sch’ella vegn pronunziada:
+<sup>2</sup> La disditga da la relaziun da lavur tras il patrun è ultra da quai abusiva, sch’ella vegn pronunziada:
 
 - a. perquai ch’il lavurant appartegna u n’appartegna betg ad ina federaziun da lavurants u perquai ch’el exequescha legalmain in’activitad sindicala;
-- b. durant ch’il lavurant fa part – sco represchentant elegì dals lavurants – d’ina instituziun da l’interpresa u d’ina instituziun ch’è colliada cun l’interpresa, entant ch’il patrun na po betg cumprovar d’avair gì in motiv giustifitgà per pronunziar la desditga; c.[^art_336-3] en il rom d’ina relaschada en massa, senza avair consultà la represchentanza dals lavurants u – per mancanza d’ina tala – ils lavurants sezs (art. 335f).
+- b. durant ch’il lavurant fa part – sco represchentant elegì dals lavurants – d’ina instituziun da l’interpresa u d’ina instituziun ch’è colliada cun l’interpresa, entant ch’il patrun na po betg cumprovar d’avair gì in motiv giustifitgà per pronunziar la disditga;
+- c.[^art_336-3] en il rom d’ina relaschada en massa, senza avair consultà la represchentanza dals lavurants u – per mancanza d’ina tala – ils lavurants sezs (art. 335f).
 
 <sup>3</sup> Sch’il mandat d’in represchentant dals lavurants va a fin pervia dal transferiment da la relaziun da lavur (art. 333), cuntinuescha sia protecziun tenor l’alinea 2 litera b uschè ditg, sco quai ch’il mandat avess durà en cas che la relaziun da lavur na fiss betg vegnida transferida.[^art_336-4]
 
@@ -4677,11 +4722,11 @@ Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per rela
 
 ###### Art. 336a[^art_336a-1]
 
-<sup>1</sup> La partida che desdi la relaziun da lavur en moda abusiva, ha da pajar ina indemnisaziun a l’autra partida.
+<sup>1</sup> La partida che disdescha la relaziun da lavur en moda abusiva, ha da pajar ina indemnisaziun a l’autra partida.
 
 <sup>2</sup> L’indemnisaziun vegn fixada dal derschader, tegnend quint da tut las circumstanzas; ella na dastga dentant betg surpassar l’import che correspunda al salari dal lavurant per 6 mais. Pretensiuns d’indemnisaziun che resultan tras auters titels giuridics restan resalvadas.
 
-<sup>3</sup> Sche la desditga è abusiva tenor l’artitgel 336 alinea 2 litera c, na dastga l’indemnisaziun betg importar dapli ch’il salari dal lavurant per 2 mais.[^art_336a-2]
+<sup>3</sup> Sche la disditga è abusiva tenor l’artitgel 336 alinea 2 litera c, na dastga l’indemnisaziun betg importar dapli ch’il salari dal lavurant per 2 mais.[^art_336a-2]
 
 [^art_336a-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989 (AS 1988 1472; BBl 1984 II 551). 
 [^art_336a-2]: Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994 (AS 1994 804; BBl 1993 I 805). 
@@ -4690,28 +4735,28 @@ Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per rela
 
 ###### Art. 336b[^art_336b-1]
 
-<sup>1</sup> Tgi che vul far valair ina indemnisaziun sin basa dals artitgels 336 e 336a, sto inoltrar ina protesta en scrit cunter la desditga tar l’autra partida, e quai fin il pli tard a la scadenza dal termin da desditga.
+<sup>1</sup> Tgi che vul far valair ina indemnisaziun sin basa dals artitgels 336 e 336a, sto inoltrar ina protesta en scrit cunter la disditga tar l’autra partida, e quai fin il pli tard a la scadenza dal termin da disditga.
 
-<sup>2</sup> Sche la protesta è vegnida inoltrada valaivlamain e sche las partidas na sa cunvegnan betg da cuntinuar cun la relaziun da lavur, po la partida che ha survegnì la desditga far valair ses dretg da survegnir ina indemnisaziun. Sch’i na vegn betg purtà plant entaifer 180 dis suenter la finiziun da la relaziun da lavur, scada il dretg.
+<sup>2</sup> Sche la protesta è vegnida inoltrada valaivlamain e sche las partidas na sa cunvegnan betg da cuntinuar cun la relaziun da lavur, po la partida che ha survegnì la disditga far valair ses dretg da survegnir ina indemnisaziun. Sch’i na vegn betg purtà plant entaifer 180 dis suenter la finiziun da la relaziun da lavur, scada il dretg.
 
 [^art_336b-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989 (AS 1988 1472; BBl 1984 II 551). 
 
-###### 2. Desditga da temp maladattà
+###### 2. Disditga da temp maladattà
 
 ###### a. Tras il patrun
 
 ###### Art. 336c[^art_336c-1]
 
-<sup>1</sup> Suenter la fin dal temp d’emprova na dastga il patrun betg desdir la relaziun da lavur:
+<sup>1</sup> Suenter la fin dal temp d’emprova na dastga il patrun betg disdir la relaziun da lavur:
 
 - a.[^art_336c-2] durant che l’autra partida presta obligatoricamain servetsch militar u servetsch da protecziun civila svizzer u servetsch civil svizzer e – sch’il servetsch dura passa 11[^art_336c-3] dis – durant las 4 emnas avant e suenter;
 - b. durant ch’il lavurant è – senza sia culpa – impedì cumplettamain u parzialmain da lavurar pervia da malsogna u d’accident, e quai l’emprim onn da servetsch durant 30 dis, a partir dal segund fin e cun il 5avel onn da servetsch durant 90 dis ed a partir dal 6avel onn da servetsch durant 180 dis;
 - c. durant la gravidanza e durant las 16 emnas suenter la pagliola;
 - d. durant ch’il lavurant sa participescha – cun il consentiment dal patrun – ad in servetsch che l’autoritad federala cumpetenta ha ordinà en il rom d’ina acziun d’agid a l’exteriur.
 
-<sup>2</sup> La desditga che vegn pronunziada durant in temp da bloccada tenor l’alinea 1 è nunvalaivla; sche la desditga è dentant vegnida pronunziada avant il cumenzament d’in tal temp da bloccada e sch’il termin da desditga n’è betg anc scadì fin alura, vegn la scadenza dal termin interrutta e cuntinuada pir suenter la fin dal temp da bloccada.
+<sup>2</sup> La disditga che vegn pronunziada durant in temp da bloccada tenor l’alinea 1 è nunvalaivla; sche la disditga è dentant vegnida pronunziada avant il cumenzament d’in tal temp da bloccada e sch’il termin da disditga n’è betg anc scadì fin alura, vegn la scadenza dal termin interrutta e cuntinuada pir suenter la fin dal temp da bloccada.
 
-<sup>3</sup> Sch’i vala – per la fin da la relaziun da lavur – in termin final, sco la fin d’in mais u la fin d’ina emna da lavur, e sche quest termin final n’è betg identic cun la fin dal termin da desditga ch’è vegnì cuntinuà, sa prolunghescha il termin da desditga fin al proxim termin final.
+<sup>3</sup> Sch’i vala – per la fin da la relaziun da lavur – in termin final, sco la fin d’in mais u la fin d’ina emna da lavur, e sche quest termin final n’è betg identic cun la fin dal termin da disditga ch’è vegnì cuntinuà, sa prolunghescha il termin da disditga fin al proxim termin final.
 
 [^art_336c-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989 (AS 1988 1472; BBl 1984 II 551). 
 [^art_336c-2]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 6 d’oct. 1995 davart il servetsch civil, en vigur dapi il 1. d’oct. 1996 (AS 1996 1455; BBl 1994 III 1609). 
@@ -4721,7 +4766,7 @@ Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per rela
 
 ###### Art. 336d[^art_336d-1]
 
-<sup>1</sup> Suenter la fin dal temp d’emprova na dastga il lavurant betg desdir la relaziun da lavur, sch’in superiur cun funcziuns ch’il lavurant è en cas d’exequir, ubain sch’il patrun sez è impedì d’exequir l’activitad tenor las premissas da l’artitgel 336c alinea 1 litera a e sch’il lavurant ha da surpigliar questa activitad durant l’impediment.
+<sup>1</sup> Suenter la fin dal temp d’emprova na dastga il lavurant betg disdir la relaziun da lavur, sch’in superiur cun funcziuns ch’il lavurant è en cas d’exequir, ubain sch’il patrun sez è impedì d’exequir l’activitad tenor las premissas da l’artitgel 336c alinea 1 litera a e sch’il lavurant ha da surpigliar questa activitad durant l’impediment.
 
 <sup>2</sup> L’artitgel 336c alineas 2 e 3 è applitgabel analogamain.
 
@@ -4737,7 +4782,7 @@ Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per rela
 
 <sup>1</sup> Per motivs impurtants po tant il patrun sco er il lavurant schliar da tut temp immediatamain la relaziun da lavur; la schliaziun immediata sto vegnir motivada en scrit, sche l’autra partida pretenda quai.[^art_337-1]
 
-<sup>2</sup> Sco motiv impurtant vala en spezial mintga circumstanza che na permetta – tenor las reglas da buna fai – betg pli a la persuna che ha pronunzià la desditga da cuntinuar cun la relaziun da lavur.
+<sup>2</sup> Sco motiv impurtant vala en spezial mintga circumstanza che na permetta – tenor las reglas da buna fai – betg pli a la persuna che ha pronunzià la disditga da cuntinuar cun la relaziun da lavur.
 
 <sup>3</sup> Davart l’existenza da talas circumstanzas decida il derschader tenor ses appreziar; el na dastga dentant renconuscher en nagin cas sco motiv impurtant il fatg ch’il lavurant è stà impedì senza sia culpa da lavurar.
 
@@ -4763,7 +4808,7 @@ Sch’il patrun daventa insolvent, po il lavurant schliar immediatamain la relaz
 
 ###### Art. 337c[^art_337c-1]
 
-<sup>1</sup> Sch’il patrun relascha immediatamain il lavurant senza motivs impurtants, ha il lavurant il dretg da quai ch’el avess gudagnà, sche la relaziun da lavur fiss vegnida terminada observond il termin da desditga ubain a la fin da la durada determinada dal contract.
+<sup>1</sup> Sch’il patrun relascha immediatamain il lavurant senza motivs impurtants, ha il lavurant il dretg da quai ch’el avess gudagnà, sche la relaziun da lavur fiss vegnida terminada observond il termin da disditga ubain a la fin da la durada determinada dal contract.
 
 <sup>2</sup> Il lavurant sto sa laschar deducir quai ch’el ha spargnà pervia da la fin da la relaziun da lavur sco er quai ch’el ha gudagnà tras in’autra lavur u ha tralaschà intenziunadamain da gudagnar.
 
@@ -4848,7 +4893,7 @@ Sch’il patrun daventa insolvent, po il lavurant schliar immediatamain la relaz
 
 <sup>2</sup> Sche l’autezza da l’indemnisaziun n’è betg determinada, sto ella vegnir fixada dal derschader tenor ses appreziar, tegnend quint da tut las circumstanzas; ella na dastga dentant betg surpassar l’import che correspunda al salari dal lavurant per 8 mais.
 
-<sup>3</sup> L’indemnisaziun po vegnir reducida u stritgada, sch’il lavurant desdi la relaziun da lavur senza motivs impurtants u sch’il patrun schlia immediatamain la relaziun da lavur per motivs impurtants u sch’il patrun vegniss en ina situaziun d’urgenza, pajond questa indemnisaziun.
+<sup>3</sup> L’indemnisaziun po vegnir reducida u stritgada, sch’il lavurant disdescha la relaziun da lavur senza motivs impurtants u sch’il patrun schlia immediatamain la relaziun da lavur per motivs impurtants u sch’il patrun vegniss en ina situaziun d’urgenza, pajond questa indemnisaziun.
 
 <sup>4</sup> L’indemnisaziun sto vegnir pajada a la fin da la relaziun da lavur; il termin da pajament po dentant vegnir suspendì tras ina cunvegna en scrit, tras in contract normal u tras in contract collectiv da lavur ubain tras il derschader.
 
@@ -4896,7 +4941,7 @@ Sch’il patrun daventa insolvent, po il lavurant schliar immediatamain la relaz
 
 <sup>1</sup> Il scumond da concurrenza scroda, cur ch’igl è cumprovà ch’il patrun n’ha betg pli in interess considerabel da mantegnair quest scumond.
 
-<sup>2</sup> Plinavant croda il scumond, sch’il patrun desdi la relaziun da lavur, senza ch’il lavurant l’avess dà in motiv giustifitgà, ubain sch’il lavurant schlia la relaziun da lavur per in motiv giustifitgà ch’il patrun sto responsar.
+<sup>2</sup> Plinavant croda il scumond, sch’il patrun disdescha la relaziun da lavur, senza ch’il lavurant l’avess dà in motiv giustifitgà, ubain sch’il lavurant schlia la relaziun da lavur per in motiv giustifitgà ch’il patrun sto responsar.
 
 #### H. Nunpussaivladad da renunziar a la surannaziun
 
@@ -4979,12 +5024,11 @@ Tras il contract d’emprendissadi s’oblighescha il patrun da scolar l’empre
 
 ###### Art. 346
 
-<sup>1</sup> Durant il temp d’emprova dastga la relaziun d’emprendissadi vegnir desditga da tut temp, observond in termin da desditga da 7 dis.
+<sup>1</sup> Durant il temp d’emprova dastga la relaziun d’emprendissadi vegnir disditga da tut temp, observond in termin da disditga da 7 dis.
 
 <sup>2</sup> Per motivs impurtants en il senn da l’artitgel 337 po la relaziun d’emprendissadi vegnir schliada immediatamain, en spezial sche:
 
-- a. la persuna dal fatg ch’è responsabla per la furmaziun n’ha betg las abilitads professiunalas e las qualitads persunalas necessarias per scolar l’emprendist;
-- b. l’emprendist n’ha betg las disposiziuns corporalas u spiertalas ch’èn indispensablas per sia furmaziun ubain sia sanadad u sia morala è periclitada; l’emprendist ed eventualmain sia represchentanza legala ston l’emprim vegnir tadlads;
+- a. la persuna dal fatg ch’è responsabla per la furmaziun n’ha betg las abilitads professiunalas e las qualitads persunalas necessarias per scolar l’emprendist; b. l’emprendist n’ha betg las disposiziuns corporalas u spiertalas ch’èn indispensablas per sia furmaziun ubain sia sanadad u sia morala è periclitada; l’emprendist ed eventualmain sia represchentanza legala ston l’emprim vegnir tadlads;
 - c. la furmaziun na po betg vegnir terminada u po vegnir terminada mo sut cundiziuns considerablamain differentas da las cundiziuns previsas.
 
 ##### 2. Attestat d’emprendissadi
@@ -5064,7 +5108,7 @@ Tras il contract d’emprendissadi s’oblighescha il patrun da scolar l’empre
 
 <sup>1</sup> Sch’in tschert intschess u sch’in tschert circul da clientella è vegnì attribuì al viagiatur da commerzi e sch’i n’è vegnì concludì nagut auter en scrit, è el engaschà cun exclusiun d’autras persunas; il patrun ha dentant il dretg da concluder persunalmain fatschentas cun la clientella da l’intschess u dal circul dal viagiatur da commerzi.
 
-<sup>2</sup> Il patrun po midar unilateralmain la disposiziun contractuala concernent l’intschess u concernent il circul da clientella, sch’in motiv giustifitgà al sforza da far ina midada avant la fin dal termin da desditga; en quest cas resta dentant resalvà il dretg dal viagiatur da commerzi da pretender ina indemnisaziun e da schliar la relaziun da lavur per motivs impurtants.
+<sup>2</sup> Il patrun po midar unilateralmain la disposiziun contractuala concernent l’intschess u concernent il circul da clientella, sch’in motiv giustifitgà al sforza da far ina midada avant la fin dal termin da disditga; en quest cas resta dentant resalvà il dretg dal viagiatur da commerzi da pretender ina indemnisaziun e da schliar la relaziun da lavur per motivs impurtants.
 
 ##### 2. Salari
 
@@ -5116,13 +5160,13 @@ Tras il contract d’emprendissadi s’oblighescha il patrun da scolar l’empre
 
 #### IV. Fin dal contract
 
-##### 1. Desditga speziala
+##### 1. Disditga speziala
 
 ###### Art. 350
 
-<sup>1</sup> Sche la provisiun importa almain in 5avel dal salari e sch’ella è suttamessa a fluctuaziuns stagiunalas considerablas, dastga il patrun desdir la relaziun da lavur al viagiatur da commerzi, che ha lavurà per el dapi la fin da la stagiun precedenta, durant la nova stagiun mo per la fin dal segund mais che suonda il mais da la desditga.
+<sup>1</sup> Sche la provisiun importa almain in 5avel dal salari e sch’ella è suttamessa a fluctuaziuns stagiunalas considerablas, dastga il patrun disdir la relaziun da lavur al viagiatur da commerzi, che ha lavurà per el dapi la fin da la stagiun precedenta, durant la nova stagiun mo per la fin dal segund mais che suonda il mais da la disditga.
 
-<sup>2</sup> Sut las medemas premissas dastga il viagiatur da commerzi desdir la relaziun da lavur al patrun, che l’ha occupà fin la fin da la stagiun, fin al cumenzament da la proxima stagiun mo per la fin dal segund mais che suonda il mais da la desditga.
+<sup>2</sup> Sut las medemas premissas dastga il viagiatur da commerzi disdir la relaziun da lavur al patrun, che l’ha occupà fin la fin da la stagiun, fin al cumenzament da la proxima stagiun mo per la fin dal segund mais che suonda il mais da la disditga.
 
 ##### 2. Consequenzas spezialas
 
@@ -5254,9 +5298,9 @@ Per il contract d’emprendissadi, per il contract d’engaschament dal viagiatu
 
 ###### Art. 356c
 
-<sup>1</sup> La conclusiun dal contract collectiv da lavur, sia midada e sia aboliziun tras ina cunvegna da las partidas, la participaziun d’ina nova partida contrahenta sco er la desditga èn mo valaivlas, sch’ellas vegnan fixadas en scrit; il medem vala per la decleraziun da participaziun da singuls patruns e da singuls lavurants, per il consentiment da las partidas contrahentas tenor l’artitgel 356b alinea 1 sco er per la desditga da la participaziun.
+<sup>1</sup> La conclusiun dal contract collectiv da lavur, sia midada e sia aboliziun tras ina cunvegna da las partidas, la participaziun d’ina nova partida contrahenta sco er la disditga èn mo valaivlas, sch’ellas vegnan fixadas en scrit; il medem vala per la decleraziun da participaziun da singuls patruns e da singuls lavurants, per il consentiment da las partidas contrahentas tenor l’artitgel 356b alinea 1 sco er per la disditga da la participaziun.
 
-<sup>2</sup> Sch’il contract collectiv da lavur n’è betg vegnì concludì per in temp limità e sch’el na prevesa nagut auter, al po mintga partida contrahenta desdir da tut temp suenter 1 onn cun effect per tut las autras partidas, observond in termin da desditga da 6 mais. Questa disposiziun vala confurm al senn er per la participaziun.
+<sup>2</sup> Sch’il contract collectiv da lavur n’è betg vegnì concludì per in temp limità e sch’el na prevesa nagut auter, al po mintga partida contrahenta disdir da tut temp suenter 1 onn cun effect per tut las autras partidas, observond in termin da disditga da 6 mais. Questa disposiziun vala confurm al senn er per la participaziun.
 
 #### II. Effects
 
@@ -5280,8 +5324,9 @@ Per il contract d’emprendissadi, per il contract d’engaschament dal viagiatu
 
 ###### Art. 357b
 
-<sup>1</sup> En in contract collectiv da lavur ch’è vegnì concludì tranter federaziuns pon las partidas contrahentas concluder ch’ellas hajan communablamain il dretg da pretender dals patruns e dals lavurants participads ch’il contract vegnia observà, sch’i sa tracta da las suandantas chaussas: a. conclusiun, cuntegn e fin da la relaziun da lavur; il dretg sa referescha dentant mo a la constataziun;
+<sup>1</sup> En in contract collectiv da lavur ch’è vegnì concludì tranter federaziuns pon las partidas contrahentas concluder ch’ellas hajan communablamain il dretg da pretender dals patruns e dals lavurants participads ch’il contract vegnia observà, sch’i sa tracta da las suandantas chaussas:
 
+- a. conclusiun, cuntegn e fin da la relaziun da lavur; il dretg sa referescha dentant mo a la constataziun;
 - b. contribuziuns a cassas da cumpensaziun ed ad autras instituziuns che concernan la relaziun da lavur, represchentanza dals lavurants en ils manaschis e mantegniment da la pasch da lavur;
 - c. controlla, cauziuns e chastis convenziunals en connex cun las disposiziuns tenor las literas a e b.
 
@@ -5422,19 +5467,19 @@ artitgel 331: alineas 1 e 2 (prestaziuns a la prevenziun dal persunal) artitgel 
 
 …[^art_361-2]
 
-artitgel 334: alinea 3 (desditga d’ina relaziun da lavur da blers onns)
+artitgel 334: alinea 3 (disditga d’ina relaziun da lavur da blers onns)
 
-artitgel 335: (desditga da la relaziun da lavur)
+artitgel 335: (disditga da la relaziun da lavur)
 
 artitgel 335k: (plan social durant ina procedura da concurs u d’accumodament)[^art_361-3]
 
-artitgel 336: alinea 1 (desditga abusiva)
+artitgel 336: alinea 1 (disditga abusiva)
 
-artitgel 336a: (indemnisaziun en cas d’ina desditga abusiva u nungiustifitgada)
+artitgel 336a: (indemnisaziun en cas d’ina disditga abusiva u nungiustifitgada)
 
 artitgel 336b: (far valair l’indemnisaziun)
 
-artitgel 336d: (desditga da temp maladattà tras il lavurant)
+artitgel 336d: (disditga da temp maladattà tras il lavurant)
 
 artitgel 337: alineas 1 e 2 (schliaziun immediata per motivs impurtants)
 
@@ -5456,7 +5501,7 @@ artitgel 346: (schliaziun anticipada dal contract d’emprendissadi)
 
 artitgel 349c: alinea 3 (impediment da viagiar)
 
-artitgel 350: (desditga speziala)
+artitgel 350: (disditga speziala)
 
 artitgel 350a: alinea 2 (restituziun).[^art_361-5]
 
@@ -5536,9 +5581,9 @@ artitgel 335i: (obligaziun da manar tractativas per concluder in plan social)[^a
 
 artitgel 335j: (fixaziun dal plan social tras ina dretgira da cumpromiss)[^art_362-8]
 
-artitgel 336: alinea 2 (desditga abusiva tras il patrun)
+artitgel 336: alinea 2 (disditga abusiva tras il patrun)
 
-artitgel 336c: (desditga da temp maladattà tras il patrun)
+artitgel 336c: (disditga da temp maladattà tras il patrun)
 
 artitgel 337a: (schliaziun immediata pervia d’insolvenza dal patrun)
 
@@ -5995,11 +6040,11 @@ Sch’il mandant daventa probablamain permanentamain inabel da giuditgar, sto il
 
 #### I. Motivs
 
-##### 1. Revocaziun, desditga
+##### 1. Revocaziun, disditga
 
 ###### Art. 404
 
-<sup>1</sup> Il mandat po vegnir revocà u desditg da tut temp da mintga partida.
+<sup>1</sup> Il mandat po vegnir revocà u disditg da tut temp da mintga partida.
 
 <sup>2</sup> Sche quai succeda dentant da temp maladattà, è la partida che sa retira obligada d’indemnisar il donn che vegn chaschunà a l’autra partida.
 
@@ -6019,9 +6064,9 @@ Sch’il mandant daventa probablamain permanentamain inabel da giuditgar, sto il
 
 Il mandant u ses ertavel è obligà da laschar exequir il mandatari las fatschentas ch’el ha manà avant che avair survegnì enconuschientscha da l’extincziun dal mandat, sco sch’il mandat existiss anc adina.
 
-### Emprim chapitel<sup>bis</sup>:[^emprim_chapitelbis_216_mandat_per_l_inte-1] Mandat per l’intermediaziun da
+### Emprim chapitel<sup>bis</sup>:[^emprim_chapitelbis_231_mandat_per_l_inte-1] Mandat per l’intermediaziun da
 
-[^emprim_chapitelbis_216_mandat_per_l_inte-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1). 
+[^emprim_chapitelbis_231_mandat_per_l_inte-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1). 
 
 ### maridaglias u da partenadis
 
@@ -6066,14 +6111,15 @@ Il contract è mo valaivel, sch’el vegn fixà en scrit e sch’el cuntegna las
 - 1. il num ed il domicil da las partidas;
 - 2. il dumber e la spezia da las prestaziuns, per las qualas il mandatari s’oblighescha, sco er l’autezza da l’indemnisaziun e dals custs ch’èn colliads cun mintga prestaziun, en spezial la taxa d’inscripziun;
 - 3. l’import maximal da l’indemnisaziun ch’il mandant debitescha al mandatari, sche quel ha pajà ils custs dal viadi da return en cas d’ina intermediaziun da persunas da l’exteriur u a persunas da l’exteriur (art. 406b);
-- 4. las cundiziuns da pajament; 5.[^art_406d-1] il dretg dal mandant da revocar entaifer 14 dis – en scrit e senza stuair pajar ina indemnisaziun – sia proposta da far in contract u sia decleraziun d’acceptaziun;
+- 4. las cundiziuns da pajament;
+- 5.[^art_406d-1] il dretg dal mandant da revocar entaifer 14 dis – en scrit e senza stuair pajar ina indemnisaziun – sia proposta da far in contract u sia decleraziun d’acceptaziun;
 - 6.[^art_406d-2] il scumond per il mandatari d’acceptar in pajament avant la scadenza dal termin da 14 dis;
-- 7. il dretg dal mandant da desdir da tut temp il contract senza stuair pajar ina indemnisaziun, cun resalva da l’obligaziun da prestar ina indemnisaziun pervia d’ina desditga da temp maladattà.
+- 7. il dretg dal mandant da disdir da tut temp il contract senza stuair pajar ina indemnisaziun, cun resalva da l’obligaziun da prestar ina indemnisaziun pervia d’ina disditga da temp maladattà.
 
 [^art_406d-1]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (revisiun dal dretg da revocaziun), en vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993). 
 [^art_406d-2]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (revisiun dal dretg da revocaziun), en vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993). 
 
-#### D. Entrada en vigur, revocaziun, desditga
+#### D. Entrada en vigur, revocaziun, disditga
 
 ##### Art. 406e[^art_406e-1]
 
@@ -6081,7 +6127,7 @@ Il contract è mo valaivel, sch’el vegn fixà en scrit e sch’el cuntegna las
 
 <sup>2</sup> Entaifer il termin tenor l’alinea 1 po il mandant revocar en scrit sia proposta da far in contract u sia decleraziun d’acceptaziun. Ina renunzia anticipada a quest dretg è nunlianta. Dal rest èn applitgablas tenor il senn las disposiziuns davart las consequenzas da la revocaziun (art. 40f).
 
-<sup>3</sup> La desditga sto vegnir fatga en scrit.
+<sup>3</sup> La disditga sto vegnir fatga en scrit.
 
 [^art_406e-1]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (revisiun dal dretg da revocaziun), en vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993). 
 
@@ -6129,11 +6175,13 @@ Sch’igl èn vegnids concludids indemnisaziuns u custs sproporziunads, po la dr
 
 <sup>2</sup> Per questa obligaziun dovri la decleraziun en scrit dal mandant.
 
-##### II. Inabilitad da la terza persuna da far in contract
+##### II. Inabilitad da la terza persuna
 
 ###### Art. 409
 
 Il mandant na po betg far l’objecziun vers il mandatari che la terza persuna na saja betg stada abla da surpigliar persunalmain il debit.
+
+##### III. Prorogaziun arbitrara
 
 ###### Art. 410
 
@@ -6199,9 +6247,9 @@ Sch’igl è vegnì concludì in salari sproporziunà per l’intermediatur per 
 
 I resta resalvà als chantuns da far prescripziuns spezialas davart las activitads dals agents da bursa, dals intermediaturs sco er dals intermediaturs da plazzas.
 
-### Quart chapitel:[^quart_chapitel_224_il_contract_d_agentur-1] Il contract d’agentura
+### Quart chapitel:[^quart_chapitel_239_il_contract_d_agentur-1] Il contract d’agentura
 
-[^quart_chapitel_224_il_contract_d_agentur-1]: Integrà tras la cifra I da la LF dals 4 da favr. 1949, en vigur dapi il 1. da schan. 1950 (AS 1949 I 802 808; BBl 1947 III 661). Guardar las disposiziuns finalas da quest chapitel (quart chapitel dal titel XIII) a la fin dal DO. 
+[^quart_chapitel_239_il_contract_d_agentur-1]: Integrà tras la cifra I da la LF dals 4 da favr. 1949, en vigur dapi il 1. da schan. 1950 (AS 1949 I 802 808; BBl 1947 III 661). Guardar las disposiziuns finalas da quest chapitel (quart chapitel dal titel XIII) a la fin dal DO. 
 
 #### A. En general
 
@@ -6343,23 +6391,23 @@ Uschenavant ch’i n’exista betg ina cunvegna u ina isanza cuntraria, vegn la 
 
 ###### Art. 418p
 
-<sup>1</sup> Sch’il contract d’agentura è vegnì fatg per in tschert temp u sch’in tal resulta tras l’intent dal contract, finescha el er senza ina desditga, cur che quest temp è scadì.
+<sup>1</sup> Sch’il contract d’agentura è vegnì fatg per in tschert temp u sch’in tal resulta tras l’intent dal contract, finescha el er senza ina disditga, cur che quest temp è scadì.
 
 <sup>2</sup> Sch’in contract d’agentura ch’è vegnì fatg per in tschert temp vegn cuntinuà taciturnamain da tuttas duas partidas, suenter che quest temp è scadì, vala il contract sco renovà per la medema durada, dentant maximalmain per 1 onn.
 
-<sup>3</sup> Sch’in contract po vegnir schlià mo cun ina desditga, vala el sco renovà, sche questa desditga vegn tralaschada da tuttas duas partidas.
+<sup>3</sup> Sch’in contract po vegnir schlià mo cun ina disditga, vala el sco renovà, sche questa disditga vegn tralaschada da tuttas duas partidas.
 
-##### II. Desditga
+##### II. Disditga
 
 ###### 1. En general
 
 ###### Art. 418q
 
-<sup>1</sup> Sch’in contract d’agentura n’è betg vegnì fatg per in tschert temp e sch’in tal na resulta er betg tras l’intent dal contract, po el vegnir desditg en l’emprim onn da sia durada da tuttas duas partidas per la fin dal mais chalendar che suonda il mais da la desditga. In termin da desditga pli curt sto vegnir fixà en scrit.
+<sup>1</sup> Sch’in contract d’agentura n’è betg vegnì fatg per in tschert temp e sch’in tal na resulta er betg tras l’intent dal contract, po el vegnir disditg en l’emprim onn da sia durada da tuttas duas partidas per la fin dal mais chalendar che suonda il mais da la disditga. In termin da disditga pli curt sto vegnir fixà en scrit.
 
-<sup>2</sup> Sche la relaziun da contract ha durà almain 1 onn, po ella vegnir desditga cun in termin da 2 mais per la fin d’in quartal chalendar. I po dentant vegnir concludì in termin da desditga pli lung u in auter termin final.
+<sup>2</sup> Sche la relaziun da contract ha durà almain 1 onn, po ella vegnir disditga cun in termin da 2 mais per la fin d’in quartal chalendar. I po dentant vegnir concludì in termin da disditga pli lung u in auter termin final.
 
-<sup>3</sup> I na dastgan betg vegnir concludids termins da desditga ch’èn differents per il mandat e per l’agent.
+<sup>3</sup> I na dastgan betg vegnir concludids termins da disditga ch’èn differents per il mandat e per l’agent.
 
 ###### 2. Per motivs impurtants
 
@@ -6481,7 +6529,7 @@ Sche la gestiun vegn approvada posteriuramain dal patrun, vegnan applitgadas las
 
 <sup>2</sup> El è mo obligà d’assicurar la rauba ch’el ha surpiglià en cumissiun, sch’el ha survegnì l’incumbensa dal committent da far quai.
 
-##### 2. Tractament da la rauba en
+##### 2. Tractament da la rauba en cumissiun
 
 ###### Art. 427
 
@@ -7070,9 +7118,9 @@ Sche pliras persunas han deposità ina chaussa, da la quala las relaziuns giurid
 
 <sup>2</sup> Las disposiziuns davart il dretg da retenziun dal locatur vegnan applitgadas confurm al senn.
 
-## Ventgavel titel:[^ventgavel_titel_233_la_garanzia-1] La garanzia
+## Ventgavel titel:[^ventgavel_titel_248_la_garanzia-1] La garanzia
 
-[^ventgavel_titel_233_la_garanzia-1]: Versiun tenor la cifra I da la LF dals 10 da dec. 1941, en vigur dapi il 1. da fan. 1942 (AS 58 279 290 644; BBl 1939 II 841). Guardar las disposiziuns transitoricas da quest titel a la fin dal DO. 
+[^ventgavel_titel_248_la_garanzia-1]: Versiun tenor la cifra I da la LF dals 10 da dec. 1941, en vigur dapi il 1. da fan. 1942 (AS 58 279 290 644; BBl 1939 II 841). Guardar las disposiziuns transitoricas da quest titel a la fin dal DO. 
 
 ### A. Premissas
 
@@ -7177,7 +7225,8 @@ Sche pliras persunas han deposità ina chaussa, da la quala las relaziuns giurid
 
 <sup>2</sup> Fin a quest import maximal stat il garant bun cun resalva d’ina autra cunvegna:
 
-- 1. per l’import respectiv dal debit principal sco er per las consequenzas legalas d’ina culpa u d’in retard dal debitur principal; per il donn che resulta tras l’annullaziun dal contract e per in chasti convenziunal vala quai mo, sche quai è vegnì concludì expressivamain; 2. per ils custs da la scussiun e da plants cunter il debitur principal, uschenavant ch’il garant ha survegnì ad uras la chaschun d’evitar quests custs cun cuntentar il creditur, sco er eventualmain per ils custs per consegnar pegns e per transferir dretgs da pegn;
+- 1. per l’import respectiv dal debit principal sco er per las consequenzas legalas d’ina culpa u d’in retard dal debitur principal; per il donn che resulta tras l’annullaziun dal contract e per in chasti convenziunal vala quai mo, sche quai è vegnì concludì expressivamain;
+- 2. per ils custs da la scussiun e da plants cunter il debitur principal, uschenavant ch’il garant ha survegnì ad uras la chaschun d’evitar quests custs cun cuntentar il creditur, sco er eventualmain per ils custs per consegnar pegns e per transferir dretgs da pegn;
 - 3. per tschains ch’èn fixads en in contract fin a l’import dal tschains annual current e dal tschains annual scadì u eventualmain per in’annuitad currenta e per in’annuitad scadida.
 
 <sup>3</sup> Il garant ha mo da star bun per las obligaziuns ch’el ha surpiglià dal debitur principal cun suttascriver la garanzia, nun ch’i resultia insatge auter tras il contract da garanzia u tras las circumstanzas.
@@ -7198,7 +7247,7 @@ Sche pliras persunas han deposità ina chaussa, da la quala las relaziuns giurid
 
 <sup>2</sup> Prestond ina garanzia reala po il garant pretender per mintga spezia da garanzia ch’il derschader suspendia la scussiun cunter el, fin che tut ils pegns èn vegnids realisads e fin ch’igl è avant maun in attest da perdita definitiv cunter il debitur principal ubain fin ch’in concordat è vegnì fatg.
 
-<sup>3</sup> Sch’il debit principal dovra per sia scadenza la desditga tras il creditur u tras il debitur principal, cumenza il termin a currer per il garant pir quel di ch’el survegn la communicaziun da questa desditga.
+<sup>3</sup> Sch’il debit principal dovra per sia scadenza la disditga tras il creditur u tras il debitur principal, cumenza il termin a currer per il garant pir quel di ch’el survegn la communicaziun da questa disditga.
 
 <sup>4</sup> Sche la legislaziun estra, per exempel las prescripziuns davart il traffic da cumpensaziun u ils scumonds da far transferiments, aboleschan u limiteschan las obligaziuns da prestaziun d’in debitur che ha ses domicil a l’exteriur, po il garant che viva en Svizra medemamain far valair quai, nun ch’el haja renunzià da far questas objecziuns.
 
@@ -7304,7 +7353,7 @@ Il garant po pretender segirezzas dal debitur principal e, sch’il debit princi
 
 <sup>5</sup> Ina prolungaziun po vegnir fatga tras ina decleraziun en scrit dal garant per maximalmain 10 ulteriurs onns. Quella è dentant mo valaivla, sch’ella na vegn betg fatga pli baud che 1 onn avant che la garanzia extingua.
 
-<sup>6</sup> Sch’il debit principal sto vegnir pajà main che 2 onns avant l’extincziun da la garanzia e sch’il creditur na l’ha betg pudì desdir avant quest termin, sto il garant star bun per mintga spezia da garanzia e senza ch’il debitur principal u senza che ses pegns vegnian obligads precedentamain a prestaziuns. Il garant ha dentant il dretg da prender regress sin il debitur principal, e quai gia avant ch’il debit principal sto vegnir pajà.
+<sup>6</sup> Sch’il debit principal sto vegnir pajà main che 2 onns avant l’extincziun da la garanzia e sch’il creditur na l’ha betg pudì disdir avant quest termin, sto il garant star bun per mintga spezia da garanzia e senza ch’il debitur principal u senza che ses pegns vegnian obligads precedentamain a prestaziuns. Il garant ha dentant il dretg da prender regress sin il debitur principal, e quai gia avant ch’il debit principal sto vegnir pajà.
 
 #### II. Garanzia per in temp limità; revocaziun
 
@@ -7326,7 +7375,7 @@ Il garant po pretender segirezzas dal debitur principal e, sch’il debit princi
 
 <sup>1</sup> Sche la garanzia è vegnida surpigliada per in temp illimità e sch’il debit principal sto vegnir pajà, po il garant pretender – sche quai è la premissa per ch’el possia vegnir obligà a prestaziuns – ch’il creditur fetschia valair giuridicamain la pretensiun vers il debitur principal entaifer 4 emnas, ch’el inizieschia la realisaziun d’eventuals pegns e ch’el persequiteschia la via giudiziala senza interrupziuns considerablas.
 
-<sup>2</sup> Sch’i sa tracta d’ina pretensiun, da la quala la scadenza po vegnir chaschunada tras la desditga dal creditur, ha il garant il dretg da pretender – suenter che 1 onn è passà dapi che la garanzia è vegnida surpigliada – ch’il creditur dettia la desditga e ch’el fetschia valair ses dretg – suenter che la scadenza ha cumenzà – en il senn da la disposiziun qua survart.
+<sup>2</sup> Sch’i sa tracta d’ina pretensiun, da la quala la scadenza po vegnir chaschunada tras la disditga dal creditur, ha il garant il dretg da pretender – suenter che 1 onn è passà dapi che la garanzia è vegnida surpigliada – ch’il creditur dettia la disditga e ch’el fetschia valair ses dretg – suenter che la scadenza ha cumenzà – en il senn da la disposiziun qua survart.
 
 <sup>3</sup> Sch’il creditur n’ademplescha betg questa pretensiun, è il garant deliberà da sia garanzia.
 
@@ -7334,11 +7383,11 @@ Il garant po pretender segirezzas dal debitur principal e, sch’il debit princi
 
 ##### Art. 512
 
-<sup>1</sup> Ina garanzia per uffizis publics ch’è vegnida surpigliada per in temp illimità po vegnir desditga per la fin d’ina perioda d’uffizi, observond in termin da desditga dad 1 onn.
+<sup>1</sup> Ina garanzia per uffizis publics ch’è vegnida surpigliada per in temp illimità po vegnir disditga per la fin d’ina perioda d’uffizi, observond in termin da disditga dad 1 onn.
 
-<sup>2</sup> Sch’i n’exista betg ina perioda d’uffizi limitada, po il garant uffizial desdir la garanzia mintgamai per la fin dal 4. onn suenter l’entrada en uffizi, observond in termin da desditga dad 1 onn.
+<sup>2</sup> Sch’i n’exista betg ina perioda d’uffizi limitada, po il garant uffizial disdir la garanzia mintgamai per la fin dal 4. onn suenter l’entrada en uffizi, observond in termin da disditga dad 1 onn.
 
-<sup>3</sup> Sch’in garant surpiglia ina garanzia per servetschs publics per in temp illimità, ha el il medem dretg da desditga sco il garant uffizial en cas d’ina perioda d’uffizi illimitada.
+<sup>3</sup> Sch’in garant surpiglia ina garanzia per servetschs publics per in temp illimità, ha el il medem dretg da disditga sco il garant uffizial en cas d’ina perioda d’uffizi illimitada.
 
 <sup>4</sup> Cunvegnas cuntrarias restan resalvadas.
 
@@ -7478,15 +7527,15 @@ Sch’il vitalizià ha surdà in bain immobigliar al vitaliziari, ha el – sco 
 
 #### V. Aboliziun
 
-##### 1. Desditga
+##### 1. Disditga
 
 ###### Art. 526
 
-<sup>1</sup> Il contract da vitalizi po vegnir desditg da tut temp, observond in termin d’in mez onn, tant dal vitalizià sco er dal vitaliziari, sche – tenor il contract – la prestaziun d’in dad els è – en quai che reguarda sia valur – considerablamain pli gronda che la prestaziun da l’auter e sch’il retschavider da la prestaziun pli gronda na po betg cumprovar che l’auter haja gì l’intent da far ina donaziun.
+<sup>1</sup> Il contract da vitalizi po vegnir disditg da tut temp, observond in termin d’in mez onn, tant dal vitalizià sco er dal vitaliziari, sche – tenor il contract – la prestaziun d’in dad els è – en quai che reguarda sia valur – considerablamain pli gronda che la prestaziun da l’auter e sch’il retschavider da la prestaziun pli gronda na po betg cumprovar che l’auter haja gì l’intent da far ina donaziun.
 
 <sup>2</sup> Decisiva en quest connex è la proporziun tranter il chapital e la renta vitalizia tenor ils princips d’ina cassa da rentas solida.
 
-<sup>3</sup> Las prestaziuns ch’èn gia vegnidas fatgas il mument da la desditga dal contract vegnan restituidas, cumpensond la valur dal chapital ed ils tschains.
+<sup>3</sup> Las prestaziuns ch’èn gia vegnidas fatgas il mument da la disditga dal contract vegnan restituidas, cumpensond la valur dal chapital ed ils tschains.
 
 ##### 2. Aboliziun unilaterala
 
@@ -7506,7 +7555,7 @@ Sch’il vitalizià ha surdà in bain immobigliar al vitaliziari, ha el – sco 
 
 <sup>2</sup> En quest cas po el far valair ina pretensiun cunter ils ertavel, sco ch’el avess il dretg da far en cas da concurs dal vitaliziari.
 
-#### VI. Intransferibilitad, validaziun da pretensiuns en cas da concurs e da sequestraziun
+#### VI. Intransferibilitad, validaziun da pretensiuns en cas da concurs e d’impegnaziun
 
 ##### Art. 529
 
@@ -7514,7 +7563,7 @@ Sch’il vitalizià ha surdà in bain immobigliar al vitaliziari, ha el – sco 
 
 <sup>2</sup> En cas ch’il vitaliziari fa concurs importa la pretensiun dal vitalizià quella summa, per la quala el pudess acquistar tar ina cassa da rentas solida ina renta vitalizia che correspunda a la valur da las prestaziuns che vegnan debitadas ad el.
 
-<sup>3</sup> Sch’i dat ina sequestraziun cunter il vitaliziari, po il vitalizià sa participar a quella per sia pretensiun, e quai senza ch’i saja vegnida fatga ordavant ina scussiun.
+<sup>3</sup> Sch’i dat ina scussiun sin impegnaziun cunter il vitaliziari, po il vitalizià sa participar a quella per sia pretensiun, e quai senza ch’i saja vegnida fatga ordavant ina scussiun.
 
 ## Ventgatraisavel titel: La societad simpla
 
@@ -7673,10 +7722,10 @@ Nagins dals associads na dastgan far fatschentas per lur avantatg persunal che i
 - 3.[^art_545-1] sche la part da liquidaziun d’in associà è l’object d’ina utilisaziun sfurzada u sch’in associà fa concurs e vegn mess sut curatella cumplessiva;
 - 4. tras ina cunvegna reciproca;
 - 5. sch’il temp è scadì, per il qual la societad è vegnida fundada;
-- 6. tras la desditga d’in dals associads, sch’ina tala desditga è resalvada en il contract da societad u sche la societad è vegnida fundada per ina durada illimitada u per il temp da vita d’in dals associads;
+- 6. tras la disditga d’in dals associads, sch’ina tala disditga è resalvada en il contract da societad u sche la societad è vegnida fundada per ina durada illimitada u per il temp da vita d’in dals associads;
 - 7. tras la sentenzia dal derschader, sche la societad duai vegnir dissolvida per in motiv impurtant.
 
-<sup>2</sup> Per motivs impurtants po la dissoluziun da la societad vegnir pretendida avant che la durada dal contract è scadida u, sch’il contract è vegnì fatg per ina durada illimitada, senza ina desditga precedenta.
+<sup>2</sup> Per motivs impurtants po la dissoluziun da la societad vegnir pretendida avant che la durada dal contract è scadida u, sch’il contract è vegnì fatg per ina durada illimitada, senza ina disditga precedenta.
 
 [^art_545-1]: Versiun tenor la cifra 10 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001). 
 
@@ -7684,9 +7733,9 @@ Nagins dals associads na dastgan far fatschentas per lur avantatg persunal che i
 
 ###### Art. 546
 
-<sup>1</sup> Sche la societad è vegnida fundada per ina durada illimitada u per il temp da vita d’in dals associads, po mintga associà desdir il contract, observond in termin da desditga da 6 mais.
+<sup>1</sup> Sche la societad è vegnida fundada per ina durada illimitada u per il temp da vita d’in dals associads, po mintga associà disdir il contract, observond in termin da disditga da 6 mais.
 
-<sup>2</sup> La desditga duai dentant vegnir fatga en buna fai e betg da temp maladattà e dastga vegnir fatga mo per la fin d’in onn da gestiun per il cas ch’igl èn previs rendaquints annuals.
+<sup>2</sup> La disditga duai dentant vegnir fatga en buna fai e betg da temp maladattà e dastga vegnir fatga mo per la fin d’in onn da gestiun per il cas ch’igl èn previs rendaquints annuals.
 
 <sup>3</sup> Sch’ina societad ch’è vegnida fundada per in tschert temp vegn cuntinuada taciturnamain, suenter che quest temp è scadì, vala ella sco renovada per in temp illimità.
 
@@ -7694,7 +7743,7 @@ Nagins dals associads na dastgan far fatschentas per lur avantatg persunal che i
 
 ##### Art. 547
 
-<sup>1</sup> Sche la societad vegn dissolvida en autra moda che tras desditga, exista vinavant la cumpetenza d’in associà d’ademplir la gestiun en sia favur, fin ch’el vegn a savair da la dissoluziun u ch’el stuess vegnir a savair da tala cun far l’attenziun duaivla.
+<sup>1</sup> Sche la societad vegn dissolvida en autra moda che tras disditga, exista vinavant la cumpetenza d’in associà d’ademplir la gestiun en sia favur, fin ch’el vegn a savair da la dissoluziun u ch’el stuess vegnir a savair da tala cun far l’attenziun duaivla.
 
 <sup>2</sup> Sche la societad vegn dissolvida tras la mort d’in associà, ha l’ertavel da quel d’annunziar immediatamain il mortori als auters associads e da cuntinuar en buna fai cun la gestiun da las fatschentas che ses testader sto far, fin ch’ins ha prendì las mesiras necessarias.
 
@@ -7734,9 +7783,9 @@ Nagins dals associads na dastgan far fatschentas per lur avantatg persunal che i
 
 La dissoluziun da la societad na mida nagut vi da las obligaziuns ch’èn vegnidas surpigliadas vers terzas persunas.
 
-### Terza partiziun:[^terza_partiziun_242-1]
+### Terza partiziun:[^terza_partiziun_257-1]
 
-[^terza_partiziun_242-1]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Guardar las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO. 
+[^terza_partiziun_257-1]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Guardar las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO. 
 
 ### Las societads commerzialas e l’associaziun Ventgaquatteravel titel: La societad collectiva Emprim chapitel: Noziun e constituziun 
 
@@ -7947,15 +7996,15 @@ Igl è pussaivel da dar la procura e da conceder in mandat commerzial per manar 
 
 <sup>3</sup> Sch’igl è vegnì fatg in plant sin dissoluziun da la societad, po il derschader ordinar mesiras preventivas sin dumonda d’ina partida.
 
-#### B. Desditga tras ils crediturs d’in associà
+#### B. Disditga tras ils crediturs d’in associà
 
 ##### Art. 575
 
-<sup>1</sup> Sch’in associà ha fatg concurs, po l’administraziun dal concurs – observond in termin da desditga d’almain 6 mais – pretender che la societad vegnia dissolvida, e quai er sche la societad è vegnida fundada per in temp limità.
+<sup>1</sup> Sch’in associà ha fatg concurs, po l’administraziun dal concurs – observond in termin da disditga d’almain 6 mais – pretender che la societad vegnia dissolvida, e quai er sche la societad è vegnida fundada per in temp limità.
 
 <sup>2</sup> Il medem dretg ha il creditur d’in associà, sche quest creditur ha impegnà la quota da liquidaziun da l’associà.
 
-<sup>3</sup> Uschè ditg che la dissoluziun n’è betg inscritta en il register da commerzi, pon la societad u ils ulteriurs associads dentant evitar l’effect d’ina tala desditga cun cuntentar la massa da concurs u il creditur stumant.
+<sup>3</sup> Uschè ditg che la dissoluziun n’è betg inscritta en il register da commerzi, pon la societad u ils ulteriurs associads dentant evitar l’effect d’ina tala disditga cun cuntentar la massa da concurs u il creditur stumant.
 
 #### C. Extrada d’associads
 
@@ -8322,9 +8371,9 @@ En il concurs dal commanditari n’han ni ils crediturs da la societad ni la soc
 
 [^art_619-1]: Versiun da la segunda frasa tenor la cifra 10 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001). 
 
-## Ventgasisavel titel:[^ventgasisavel_titel_256_la_societad_anon-1] La societad anonima
+## Ventgasisavel titel:[^ventgasisavel_titel_271_la_societad_anon-1] La societad anonima
 
-[^ventgasisavel_titel_256_la_societad_anon-1]: Guardar er las disposiziuns finalas da quest titel a la fin dal DO.
+[^ventgasisavel_titel_271_la_societad_anon-1]: Guardar er las disposiziuns finalas da quest titel a la fin dal DO.
 
 ### Emprim chapitel: Disposiziuns generalas
 
@@ -8432,7 +8481,8 @@ Per esser liantas ston esser fixadas en ils statuts disposiziuns davart:
 - 4. la limitaziun da la durada da la societad;
 - 5. ils chastis convenziunals, en cas che l’apport na vegn betg prestà a temp;
 - 6. l’augment dal chapital approvà e l’augment dal chapital cundiziunà;
-- 7.[^art_627-2] … 8. la restricziun da la transferibilitad d’aczias al num;
+- 7.[^art_627-2] …
+- 8. la restricziun da la transferibilitad d’aczias al num;
 - 9. ils privilegis da singulas categorias d’aczias, ils certificats da participaziun, ils certificats da giudida e la concessiun d’avantatgs spezials;
 - 10. la limitaziun dal dretg da votar dals acziunaris e da lur dretg da sa laschar represchentar;
 - 11. ils cas che n’èn betg previs en la lescha, en ils quals la radunanza generala po concluder mo cun maioritad qualifitgada;
@@ -8542,8 +8592,7 @@ Per esser valaivla sto la suttascripziun cuntegnair:
 Ils apports en natiralias valan mo alura sco garanzia, sche:
 
 - 1. els vegnan prestads sin basa d’in contract d’apports en natiralias en scrit u sin basa d’in contract d’apports en natiralias ch’è documentà publicamain;
-- 2. la societad po – suenter sia inscripziun en il register da commerzi – disponer immediatamain da quests apports sco proprietaria u survegn in dretg nuncundiziunà ch’ils apports vegnian inscrits en il register funsil;
-- 3. igl è avant maun in rapport da fundaziun cun ina conferma da controlla.
+- 2. la societad po – suenter sia inscripziun en il register da commerzi – disponer immediatamain da quests apports sco proprietaria u survegn in dretg nuncundiziunà ch’ils apports vegnian inscrits en il register funsil; 3. igl è avant maun in rapport da fundaziun cun ina conferma da controlla.
 
 [^art_634-1]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). 
 
@@ -8669,7 +8718,8 @@ Mintga conclus da la radunanza generala u dal cussegl d’administraziun davart 
 
 <sup>2</sup> Il conclus da la radunanza generala sto vegnir documentà publicamain e sto inditgar:
 
-- 1. l’entir import nominal, per il qual il chapital d’aczias duai vegnir augmentà, e l’import dals apports che ston vegnir prestads; 2. il dumber, la valur nominala e la spezia da las aczias sco er ils privilegis da singulas categorias;
+- 1. l’entir import nominal, per il qual il chapital d’aczias duai vegnir augmentà, e l’import dals apports che ston vegnir prestads;
+- 2. il dumber, la valur nominala e la spezia da las aczias sco er ils privilegis da singulas categorias;
 - 3. l’import d’emissiun u l’autorisaziun al cussegl d’administraziun da fixar quest import, sco er il cumenzament dal dretg da retrair dividendas;
 - 4. la spezia dals apports, en cas d’apports en natiralias lur object e lur valitaziun sco er il num da la persuna che fa l’apport en natiralias e las aczias che vegnan attribuidas ad ella;
 - 5. en cas da surpigliada da bains l’object, il num da l’alienader e la cuntraprestaziun da la societad;
@@ -8726,25 +8776,11 @@ Mintga conclus da la radunanza generala u dal cussegl d’administraziun davart 
 
 [^art_652-1]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). 
 
-###### b. Prospect d’emissiun
+###### b. …
 
 ###### Art. 652a[^art_652a-1]
 
-<sup>1</sup> Sche novas aczias vegnan offridas publicamain per la suttascripziun, edescha la societad in prospect d’emissiun che infurmescha davart:
-
-- 1. il cuntegn da l’inscripziun existenta en il register da commerzi, cun excepziun da las indicaziuns davart las persunas ch’èn autorisadas da represchentar la societad;
-- 2. l’autezza e la cumposiziun dal chapital d’aczias existent, inditgond il dumber, la valur nominala e la spezia da las aczias sco er ils privilegis da singulas categorias d’aczias; 3. disposiziuns statutaras davart in augment dal chapital approvà u davart in augment dal chapital cundiziunà;
-- 4. il dumber dals certificats da giudida ed il cuntegn dals dretgs ch’èn colliads cun quels;
-- 5. l’ultim quint annual e l’ultim quint dal concern cun il rapport da revisiun e – sche la bilantscha da quests quints è vegnida fatga avant passa 6 mais – las bilantschas intermediaras;
-- 6. las dividendas ch’èn vegnidas pajadas durant ils ultims 5 onns u dapi la fundaziun;
-- 7. il conclus davart l’emissiun da novas aczias.
-
-<sup>2</sup> Public è mintga invit da suttascripziun che na sa drizza betg ad in circul da persunas limità.
-
-<sup>3</sup> Sche la societad n’ha betg in post da revisiun, sto il cussegl d’administraziun laschar far in revisur admess in rapport da revisiun ed infurmar en il prospect d’emissiun davart il resultat da la revisiun.[^art_652a-2]
-
-[^art_652a-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). 
-[^art_652a-2]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 
+[^art_652a-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Abolì tras la cifra 1 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, cun effect dapi il 1. da schan. 2020 (AS 2019 4417; BBl 2015 8901). 
 
 ###### c. Dretg da suttascripziun
 
@@ -8785,8 +8821,7 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 
 - 1. la spezia ed il stadi d’apports en natiralias u da surpigliadas da bains e l’adequatezza da la valitaziun;
 - 2. l’existenza e la cumpensabladad dal debit;
-- 3. la libra disponibladad d’agen chapital convertì;
-- 4. l’observaziun dal conclus da la radunanza generala, en spezial davart la restricziun u davart l’aboliziun dal dretg da suttascripziun e davart l’attribuziun da dretgs da suttascripziun che n’èn betg vegnids exequids u ch’èn vegnids retratgs;
+- 3. la libra disponibladad d’agen chapital convertì; 4. l’observaziun dal conclus da la radunanza generala, en spezial davart la restricziun u davart l’aboliziun dal dretg da suttascripziun e davart l’attribuziun da dretgs da suttascripziun che n’èn betg vegnids exequids u ch’èn vegnids retratgs;
 - 5. ils motivs e l’adequatezza d’avantatgs spezials a favur da singuls acziunaris u d’autras persunas.
 
 [^art_652e-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). 
@@ -8834,6 +8869,8 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 [^art_652h-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). 
 
 ##### II. Augment dal chapital cundiziunà
+
+###### 1. Princip
 
 ###### Art. 653[^art_653-1]
 
@@ -8903,7 +8940,7 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 
 ###### 6. Execuziun da l’augment dal chapital
 
-###### a. Execuziun dals dretgs;
+###### a. Execuziun dals dretgs; apport
 
 ###### Art. 653e[^art_653e-1]
 
@@ -9014,6 +9051,8 @@ Il pli tard 3 mais suenter la fin da l’onn da gestiun annunzia il cussegl d’
 [^art_656b-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). 
 
 ##### III. Posiziun giuridica dal participant
+
+###### 1. En general
 
 ###### Art. 656c[^art_656c-1]
 
@@ -9171,7 +9210,7 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 ###### 1. Indemnisaziuns
 
-###### Art. 663b<sup>bis 348</sup>
+###### Art. 663b<sup>bis 362</sup>
 
 <sup>1</sup> Las societads cun aczias ch’èn quotadas ad ina bursa han d’inditgar en l’agiunta da la bilantscha:
 
@@ -9264,8 +9303,6 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 ##### I. Reservas legalas
 
-###### 1. Reserva generala
-
 ###### Art. 671[^art_671-1]
 
 <sup>1</sup> 5 pertschient dal gudogn annual sto vegnir attribuì a la reserva generala, fin che quella cuntanscha 20 pertschient dal chapital d’aczias liberà.
@@ -9316,7 +9353,7 @@ La reserva per l’augment da la valur po vegnir dissolvida mo tras ina conversi
 
 [^art_672-1]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). 
 
-###### 2. Per intents da prevenziun
+###### 2. Per intents da prevenziun a favur dals lavurants
 
 ###### Art. 673[^art_673-1]
 
@@ -9396,7 +9433,9 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 #### F. Prestaziuns da l’acziunari
 
-##### Art. 680
+##### I. Object
+
+###### Art. 680
 
 <sup>1</sup> L’acziunari na po er betg vegnir obligà tras ils statuts da prestar dapli che l’import ch’è fixà per acquistar aczias a chaschun da lur emissiun.
 
@@ -9653,10 +9692,12 @@ Sche la societad propona als acziunaris in commember da ses organs u in’autra 
 
 <sup>2</sup> Sch’il depositari na survegn betg a temp las directivas dal depositur, exequescha el il dretg da votar tenor ina directiva generala dal depositur; sch’ina tala manca, suonda el las propostas dal cussegl d’administraziun.
 
-<sup>3</sup> Sco depositaris valan ils instituts ch’èn suttamess a la Lescha federala dals 8 da november 1934[^art_689d-2] davart las bancas e cassas da spargn sco er ils administraturs da facultad professiunals.
+<sup>3</sup> Sco depositaris valan ils instituts ch’èn suttamess a la Lescha federala dals 8 da november 1934[^art_689d-2] davart las bancas e cassas da spargn sco er ils instituts da finanzas tenor la Lescha federala dals 15 da zercladur 2018[^art_689d-3] davart ils instituts da finanzas.[^art_689d-4]
 
 [^art_689d-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). 
 [^art_689d-2]: SR 952.0
+[^art_689d-3]: SR 954.1
+[^art_689d-4]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 15 da zer. 2018 davart ils instituts da finanzas, en vigur dapi il 1. da schan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901). 
 
 ###### d. Communicaziun
 
@@ -9855,9 +9896,8 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>1</sup> Tgi ch’acquista aczias al possessur d’ina societad, da la quala las aczias n’èn betg quotadas a la bursa, sto annunziar a la societad entaifer 1 mais l’acquist, ses prenum e ses num u sia firma sco er sia adressa.
 
-<sup>2</sup> L’acziunari sto cumprovar ch’el posseda l’aczia al possessur e sto s’identifitgar sco suonda:
+<sup>2</sup> L’acziunari sto cumprovar ch’el posseda l’aczia al possessur e sto s’identifitgar sco suonda: a. sco persuna natirala: tras in document d’identitad uffizial cun fotografia, en spezial tras l’original u tras ina copia dal passaport, da la carta d’identitad u dal permiss da manischar;
 
-- a. sco persuna natirala: tras in document d’identitad uffizial cun fotografia, en spezial tras l’original u tras ina copia dal passaport, da la carta d’identitad u dal permiss da manischar;
 - b. sco persuna giuridica svizra: tras in extract dal register da commerzi;
 - c. sco persuna giuridica estra: tras in extract actual legalisà uffizialmain dal register da commerzi ester u tras in document equivalent.
 
@@ -9938,7 +9978,8 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 <sup>2</sup> Ella ha las suandantas cumpetenzas intransferiblas:
 
 - 1. fixar e midar ils statuts;
-- 2. eleger ils commembers dal cussegl d’administraziun e dal post da revisiun; 3.[^art_698-1] approvar il rapport da situaziun ed il quint dal concern;
+- 2. eleger ils commembers dal cussegl d’administraziun e dal post da revisiun;
+- 3.[^art_698-1] approvar il rapport da situaziun ed il quint dal concern;
 - 4. approvar il quint annual sco er decider davart l’utilisaziun dal gudogn che resulta tras la bilantscha, en spezial fixar la dividenda e la tantiema;
 - 5. distgargiar ils commembers dal cussegl d’administraziun;
 - 6. decider davart fatschentas ch’èn resalvadas a la radunanza generala tras la lescha u tras ils statuts.[^art_698-2]
@@ -10077,7 +10118,8 @@ Davart la conversiun d’aczias al possessur en aczias al num po la radunanza ge
 
 <sup>2</sup> Contestabels èn en spezial ils conclus che:
 
-- 1. retiran u restrenschan ils dretgs dals acziunaris, violond la lescha u ils statuts; 2. retiran u restrenschan ils dretgs dals acziunaris en moda nunfundada;
+- 1. retiran u restrenschan ils dretgs dals acziunaris, violond la lescha u ils statuts;
+- 2. retiran u restrenschan ils dretgs dals acziunaris en moda nunfundada;
 - 3. chaschunan in tractament inegual u in dischavantatg per ils acziunaris che n’è betg giustifitgà tras l’intent da la societad;
 - 4. aboleschan la finamira da la societad da far gudogn, senza il consentiment da tut ils acziunaris.[^art_706-1]
 
@@ -10115,9 +10157,9 @@ Nunvalaivels èn en spezial ils conclus da la radunanza generala che:
 
 [^art_706b-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). 
 
-### B. Il cussegl d’administraziun[^b_il_cussegl_d_administraziun443-1]
+### B. Il cussegl d’administraziun[^b_il_cussegl_d_administraziun459-1]
 
-[^b_il_cussegl_d_administraziun443-1]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). 
+[^b_il_cussegl_d_administraziun459-1]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). 
 
 #### I. En general
 
@@ -10394,9 +10436,9 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 <sup>3</sup> Las pretensiuns d’indemnisaziun da las persunas ch’èn vegnidas revocadas u ch’èn vegnidas suspendidas da lur funcziuns restan resalvadas.
 
-### C.[^c_479_il_post_da_revisiun-1] Il post da revisiun
+### C.[^c_495_il_post_da_revisiun-1] Il post da revisiun
 
-[^c_479_il_post_da_revisiun-1]: Versiun tenor la cifra I 1 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 
+[^c_495_il_post_da_revisiun-1]: Versiun tenor la cifra I 1 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 
 
 #### I. Obligaziun da revisiun
 
@@ -10407,8 +10449,7 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 <sup>1</sup> Las suandantas societads ston laschar far in post da revisiun ina controlla ordinaria da lur quint annual ed eventualmain da lur quint dal concern:
 
 - 1. societads ch’èn avertas per il public, quai vul dir societads che:
-- a. han quotà ils titels da participaziun ad ina bursa,
-- b. han da pajar obligaziuns d’emprest,
+- a. han quotà ils titels da participaziun ad ina bursa, b. han da pajar obligaziuns d’emprest,
 - c. che contribueschan almain 20 pertschient da las activas u da la svieuta al quint dal concern d’ina societad tenor la litera a u b;
 - 2.[^art_727-1] societads che surpassan durant dus onns da gestiun consecutivs duas da las suandantas grondezzas:
 - a. ina summa da bilantscha da 20 milliuns francs,
@@ -10469,8 +10510,7 @@ Las societads che han l’obligaziun da far ina revisiun limitada ston designar 
 - 1. l’appartegnientscha en il cussegl d’administraziun, in’autra funcziun da decisiun en la societad u ina relaziun da lavur cun la societad;
 - 2. ina participaziun directa u ina participaziun indirecta impurtanta al chapital d’aczias ubain ina pretensiun u in debit considerabel vers la societad;
 - 3. in stretga relaziun tranter la persuna che maina la controlla ed in commember dal cussegl d’administraziun, in’autra persuna cun ina funcziun da decisiun u in acziunari impurtant;
-- 4. la cooperaziun a la contabilitad sco er la furniziun da prestaziuns che cuntegnan il privel da stuair controllar atgnas lavurs sco post da revisiun;
-- 5. la surpigliada d’ina incumbensa che chaschuna ina dependenza economica;
+- 4. la cooperaziun a la contabilitad sco er la furniziun da prestaziuns che cuntegnan il privel da stuair controllar atgnas lavurs sco post da revisiun; 5. la surpigliada d’ina incumbensa che chaschuna ina dependenza economica;
 - 6. la conclusiun d’in contract a cundiziuns che na correspundan betg al martgà u la conclusiun d’in contract, tras il qual il post da revisiun survegn in interess vi dal resultat da la controlla;
 - 7. l’acceptaziun da regals custaivels u d’avantatgs spezials.
 
@@ -10632,9 +10672,9 @@ Sche la societad è evidentamain indebitada e sch’il cussegl d’administraziu
 
 <sup>3</sup> La radunanza generala po nominar experts per laschar controllar la gestiun u singulas parts da la gestiun.
 
-### D.[^d_483_mancanzas_en_l_organisaziun_da_la_-1] Mancanzas en l’organisaziun da la societad
+### D.[^d_499_mancanzas_en_l_organisaziun_da_la_-1] Mancanzas en l’organisaziun da la societad
 
-[^d_483_mancanzas_en_l_organisaziun_da_la_-1]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 
+[^d_499_mancanzas_en_l_organisaziun_da_la_-1]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 
 
 #### Art. 731b
 
@@ -10647,7 +10687,8 @@ Sche la societad è evidentamain indebitada e sch’il cussegl d’administraziu
 <sup>1bis</sup> La dretgira po en spezial:
 
 - 1. fixar a la societad in termin per restabilir il stadi legal, smanatschond da dissolver la societad;
-- 2. nominar l’organ mancant u in curatur; 3. dissolver la societad ed ordinar sia liquidaziun tenor las prescripziuns davart il concurs.[^art_731b-2]
+- 2. nominar l’organ mancant u in curatur;
+- 3. dissolver la societad ed ordinar sia liquidaziun tenor las prescripziuns davart il concurs.[^art_731b-2]
 
 <sup>2</sup> Sch’il derschader nominescha l’organ mancant u in curatur, fixescha el la durada, per la quala la nominaziun è valaivla. El oblighescha la societad da surpigliar ils custs e da pajar ina provisiun a las persunas nominadas.
 
@@ -10868,13 +10909,11 @@ Suenter che la liquidaziun è finida, ston ils liquidaturs annunziar l’extincz
 
 #### A. Responsabladad
 
-##### I. Per il prospect d’emissiun
+##### I. …
 
 ###### Art. 752[^art_752-1]
 
-Sch’igl èn – a chaschun da la fundaziun d’ina societad u a chaschun da l’emissiun d’aczias, d’obligaziuns u d’auters titels – vegnidas fatgas u derasadas en prospects d’emissiun u en communicaziuns sumegliantas indicaziuns ch’èn faussas, che mainan en errur u che na correspundan betg a las pretensiuns legalas, è mintgin, che ha cooperà intenziunadamain u per negligientscha a quests acts, responsabel vers ils acquistaders dals titels per il donn ch’el ha chaschunà.
-
-[^art_752-1]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). 
+[^art_752-1]: Abolì tras la cifra 1 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, cun effect dapi il 1. da schan. 2020 (AS 2019 4417; BBl 2015 8901). 
 
 ##### II. Per la fundaziun
 
@@ -10911,16 +10950,11 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 #### B. Donn chaschunà a la societad
 
-##### I. Pretensiuns ordaifer il concurs
-
-###### Art. 756[^art_756-1]
+##### Art. 756[^art_756-1]
 
 <sup>1</sup> Ultra da la societad han er ils singuls acziunaris il dretg da purtar plant sin ina indemnisaziun dal donn ch’è vegnì chaschunà a la societad. L’acziunari po mo purtar plant sin ina prestaziun a la societad.
 
-<sup>2</sup> …[^art_756-2]
-
 [^art_756-1]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). 
-[^art_756-2]: Abolì tras la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
 ##### II. Pretensiuns en il concurs
 
@@ -10959,11 +10993,13 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 #### D. Surannaziun
 
-##### Art. 760
+##### Art. 760[^art_760-1]
 
-<sup>1</sup> Il dretg sin indemnisaziun cunter las persunas responsablas tenor las disposiziuns qua survart surannescha suenter 5 onns a partir dal di che la persuna donnegiada è vegnida a savair dal donn e da la persuna che sto pajar l’indemnisaziun, en mintga cas dentant suenter la scadenza da 10 onns dapi il di che l’act donnegiant ha gì lieu.
+<sup>1</sup> Il dretg sin indemnisaziun cunter las persunas responsablas tenor las disposiziuns qua survart surannescha suenter 5 onns a partir dal di che la persuna donnegiada è vegnida a savair dal donn e da la persuna che sto pajar l’indemnisaziun, en mintga cas dentant suenter 10 onns quintà a partir dal di ch’il cumportament donnegiant ha gì lieu u è vegnì terminà.
 
-<sup>2</sup> Sch’il plant vegn deducì d’in act chastiabel, per il qual il dretg penal prescriva ina surannaziun pli lunga, vala questa surannaziun er per la pretensiun civila.
+<sup>2</sup> Sche la persuna responsabla ha commess in malfatg tras ses cumportament donnegiant, surannescha il dretg d’indemnisaziun il pli baud cun l’entrada da la surannaziun da la persecuziun penala. Sche la surannaziun da la persecuziun penala n’entra betg pli en consequenza d’ina sentenzia penala da l’emprima instanza, surannescha il dretg il pli baud 3 onns suenter la communicaziun da la sentenzia.
+
+[^art_760-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 ##### Art. 761[^art_761-1]
 
@@ -11064,17 +11100,17 @@ Conclus da la radunanza generala davart la midada da l’intent da la societad, 
 
 [^art_770-1]: Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337). 
 
-### E. Desditga
+### E. Disditga
 
 #### Art. 771
 
-<sup>1</sup> L’associà che stat bun illimitadamain ha il medem dretg da desditga sco l’associà collectiv.
+<sup>1</sup> L’associà che stat bun illimitadamain ha il medem dretg da disditga sco l’associà collectiv.
 
-<sup>2</sup> Sch’in da plirs associads che stattan buns illimitadamain fa diever da ses dretg da desditga, vegn la societad cuntinuada dals auters, nun ch’ils statuts disponian autramain.
+<sup>2</sup> Sch’in da plirs associads che stattan buns illimitadamain fa diever da ses dretg da disditga, vegn la societad cuntinuada dals auters, nun ch’ils statuts disponian autramain.
 
-## Ventgotgavel titel:[^ventgotgavel_titel_521-1]
+## Ventgotgavel titel:[^ventgotgavel_titel_538-1]
 
-[^ventgotgavel_titel_521-1]: Versiun tenor la cifra I 2 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 
+[^ventgotgavel_titel_538-1]: Versiun tenor la cifra I 2 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 
 
 ### La societad cun responsabladad limitada Emprim chapitel: Disposiziuns generalas 
 
@@ -11120,7 +11156,8 @@ Ina societad cun responsabladad limitada po vegnir fundada dad ina u da pliras p
 
 Ils statuts ston cuntegnair disposiziuns davart:
 
-- 1. la firma e la sedia da la societad; 2. l’intent da la societad;
+- 1. la firma e la sedia da la societad;
+- 2. l’intent da la societad;
 - 3. l’import dal chapital da basa sco er il dumber e la valur nominala da las quotas da basa;
 - 4. la furma, tenor la quala las communicaziuns da la societad ston vegnir fatgas.
 
@@ -11145,8 +11182,7 @@ Ils statuts ston cuntegnair disposiziuns davart:
 - 13. la cumpetenza dals mainagestiun da nominar directurs, procurists sco er mandataris;
 - 14. il pajament da tantiemas als mainagestiun;
 - 15. la garanzia da tschains da construcziun;
-- 16. l’organisaziun e las incumbensas dal post da revisiun, sche questas disposiziuns surpassan en quest connex las prescripziuns legalas;
-- 17. l’introducziun d’in dretg statutar da sortir da la societad, las cundiziuns per l’execuziun da quest dretg e l’indemnisaziun correspundenta;
+- 16. l’organisaziun e las incumbensas dal post da revisiun, sche questas disposiziuns surpassan en quest connex las prescripziuns legalas; 17. l’introducziun d’in dretg statutar da sortir da la societad, las cundiziuns per l’execuziun da quest dretg e l’indemnisaziun correspundenta;
 - 18. ils motivs spezials d’excluder associads da la societad;
 - 19. ils auters motivs da dissoluziun che quels che vegnan previs da la lescha.
 
@@ -11182,8 +11218,9 @@ Ils statuts ston cuntegnair disposiziuns davart:
 
 <sup>1</sup> Per che la suttascripziun da las quotas da basa saja valaivla, ston vegnir inditgads il dumber, la valur nominala, l’import d’emissiun sco eventualmain er la categoria da las quotas da basa.
 
-<sup>2</sup> En il document davart la suttascripziun stoi vegnir renvià a las disposiziuns statutaras davart: 1. las obligaziuns da far pajaments supplementars;
+<sup>2</sup> En il document davart la suttascripziun stoi vegnir renvià a las disposiziuns statutaras davart:
 
+- 1. las obligaziuns da far pajaments supplementars;
 - 2. las obligaziuns da furnir prestaziuns accessoricas;
 - 3. ils scumonds per ils associads da far concurrenza;
 - 4. ils dretgs da preferenza, ils dretgs da precumpra u ils dretgs da cumpra dals associads u da la societad;
@@ -11437,9 +11474,8 @@ Mintga conclus da la radunanza dals associads davart ina midada dals statuts sto
 
 ###### Art. 792
 
-Sche pliras persunas autorisadas han il dretg nundividì d’ina quota da basa, ston ellas:
+Sche pliras persunas autorisadas han il dretg nundividì d’ina quota da basa, ston ellas: 1. inditgar cuminaivlamain ina persuna che represchenta ellas; ellas pon exequir ils dretgs da la quota da basa mo tras questa persuna;
 
-- 1. inditgar cuminaivlamain ina persuna che represchenta ellas; ellas pon exequir ils dretgs da la quota da basa mo tras questa persuna;
 - 2. star bun solidaricamain per obligaziuns da far pajaments supplementars e per obligaziuns da furnir prestaziuns accessoricas.
 
 #### B. Prestaziun dals apports
@@ -11629,7 +11665,8 @@ Per las reservas èn applitgablas correspundentamain las prescripziuns dal dretg
 - 9. approvar l’installaziun d’in dretg da pegn sin las quotas da basa, sch’ils statuts prevesan quai;
 - 10. decider davart l’execuziun dals dretgs statutars da preferenza, da precumpra e da cumpra;
 - 11. autorisar ils mainagestiun d’acquistar atgnas quotas da basa tras la societad u d’approvar in tal acquist;
-- 12. reglar pli detagliadamain las obligaziuns da furnir prestaziuns accessoricas en in reglament, sch’ils statuts renvieschan ad in reglament; 13. approvar activitads dals mainagestiun e dals associads che cuntrafan a l’obligaziun da fidaivladad u al scumond da concurrenza, sch’ils statuts desistan da la necessitad che tut ils associads ston approvar talas activitads;
+- 12. reglar pli detagliadamain las obligaziuns da furnir prestaziuns accessoricas en in reglament, sch’ils statuts renvieschan ad in reglament;
+- 13. approvar activitads dals mainagestiun e dals associads che cuntrafan a l’obligaziun da fidaivladad u al scumond da concurrenza, sch’ils statuts desistan da la necessitad che tut ils associads ston approvar talas activitads;
 - 14. decider davart la dumonda, sch’i duai vegnir pretendì da la dretgira d’excluder in associà per motivs impurtants;
 - 15. excluder in associà per motivs ch’èn previs en ils statuts;
 - 16. dissolver la societad;
@@ -11659,8 +11696,7 @@ Per las reservas èn applitgablas correspundentamain las prescripziuns dal dretg
 - 3. ils objects da tractativa;
 - 4. las propostas;
 - 5. la radunanza universala;
-- 6. las mesiras preparatoricas;
-- 7. il protocol;
+- 6. las mesiras preparatoricas; 7. il protocol;
 - 8. la represchentanza dals associads;
 - 9. la participaziun senza dretg.
 
@@ -11772,7 +11808,8 @@ Per contestar ils conclus da la radunanza dals associads èn applitgablas corres
 - 2. determinar l’organisaziun en il rom da la lescha e dals statuts;
 - 3. concepir la contabilitad e la controlla da finanzas sco er la planisaziun da finanzas, premess che quella saja necessaria per manar la societad;
 - 4. survegliar las persunas ch’èn incaricadas cun parts da la gestiun, en spezial en vista a l’observaziun da las leschas, dals statuts, dals reglaments e da las directivas;
-- 5. elavurar il rapport da gestiun (il quint annual, il rapport annual ed eventualmain il quint dal concern); 6. preparar la radunanza dals associads sco er exequir lur conclus;
+- 5. elavurar il rapport da gestiun (il quint annual, il rapport annual ed eventualmain il quint dal concern);
+- 6. preparar la radunanza dals associads sco er exequir lur conclus;
 - 7. infurmar la dretgira en cas d’ina surdebitaziun.
 
 <sup>3</sup> Il president dals mainagestiun, respectivamain l’unic mainagestiun ha las suandantas incumbensas:
@@ -12036,8 +12073,7 @@ Per esser liantas ston esser fixadas en ils statuts:
 - 1. prescripziuns davart la furmaziun d’in chapital d’associaziun tras participaziuns dals associads (certificats da participaziun);
 - 2. disposiziuns davart ils apports al chapital d’associaziun che na vegnan betg fatgs tras pajament (apports en natiralias), davart lur object e davart lur valur sco er davart la persuna da l’associà che fa quests apports;
 - 3. disposiziuns davart valurs da facultad ch’èn vegnidas surpigliadas tar la fundaziun, davart l’indemnisaziun che sto vegnir prestada per questas valurs e davart la persuna dal proprietari da questas valurs da facultad;
-- 4. prescripziuns che divergeschan da las disposiziuns legalas davart la participaziun a l’associaziun e davart la perdita da la commembranza;
-- 5. disposiziuns davart la responsabladad persunala dals associads e davart lur obligaziun da far pajaments supplementars;
+- 4. prescripziuns che divergeschan da las disposiziuns legalas davart la participaziun a l’associaziun e davart la perdita da la commembranza; 5. disposiziuns davart la responsabladad persunala dals associads e davart lur obligaziun da far pajaments supplementars;
 - 6. prescripziuns che divergeschan da las disposiziuns legalas davart l’organisaziun, davart la represchentanza, davart la midada dals statuts e davart las decisiuns che ston vegnir prendidas da la radunanza generala;
 - 7. restricziuns ed extensiuns dal dretg da votar;
 - 8. disposiziuns davart la calculaziun e davart l’utilisaziun dal retgav net e dal surpli da liquidaziun.
@@ -12144,13 +12180,13 @@ Las filialas ston vegnir inscrittas en il register da commerzi dal lieu, nua ch�
 
 <sup>2</sup> Per motivs impurtants po l’associà extrar er durant quest termin. L’obligaziun da pajar ina summa da deliberaziun adequata tenor las premissas ch’èn previsas per l’extrada libra resta resalvada.
 
-##### III. Termin da desditga e mument da l’extrada
+##### III. Termin da disditga e mument da l’extrada
 
 ###### Art. 844
 
-<sup>1</sup> L’extrada po avair lieu mo per la fin da l’onn da gestiun ed observond in termin da desditga dad 1 onn.
+<sup>1</sup> L’extrada po avair lieu mo per la fin da l’onn da gestiun ed observond in termin da disditga dad 1 onn.
 
-<sup>2</sup> I resta resalvà als statuts da prescriver in termin da desditga pli curt e da permetter l’extrada er durant l’onn da gestiun.
+<sup>2</sup> I resta resalvà als statuts da prescriver in termin da disditga pli curt e da permetter l’extrada er durant l’onn da gestiun.
 
 ##### IV. Dretg d’extrada en cas da concurs e d’impegnaziun
 
@@ -12485,7 +12521,9 @@ Disposiziuns dals statuts che restrenschan la responsabladad ad in tschert temp 
 
 <sup>1</sup> Ils dretgs dals crediturs che derivan da la responsabladad persunala dals singuls associads pon vegnir fatgs valair da mintga creditur anc durant 1 onn suenter la fin da la procedura da concurs, uschenavant ch’els n’èn betg extinguids gia avant sin basa d’ina prescripziun legala.
 
-<sup>2</sup> Il regress dals associads tranter els surannescha er entaifer 1 onn a partir dal mument dal pajament, per il qual il regress è vegnì fatg valair.
+<sup>2</sup> Il regress dals associads tranter els surannescha entaifer 3 onns a partir dal mument dal pajament, per il qual il regress è vegnì fatg valair.[^art_878-1]
+
+[^art_878-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 ### Tschintgavel chapitel: Organisaziun da l’associaziun
 
@@ -12891,11 +12929,13 @@ Tut las persunas ch’èn incumbensadas cun l’administraziun, cun la gestiun, 
 
 #### D. Surannaziun
 
-##### Art. 919
+##### Art. 919[^art_919-1]
 
-<sup>1</sup> Il dretg sin indemnisaziun cunter las persunas responsablas tenor las disposiziuns qua survart surannescha suenter 5 onns a partir dal di che la persuna donnegiada è vegnida a savair dal donn e da la persuna che sto pajar l’indemnisaziun, en mintga cas dentant suenter la scadenza da 10 onns dapi il di che l’act donnegiant ha gì lieu.
+<sup>1</sup> Il dretg sin indemnisaziun cunter las persunas responsablas tenor las disposiziuns qua survart surannescha suenter 5 onns a partir dal di che la persuna donnegiada è vegnida a savair dal donn e da la persuna che sto pajar l’indemnisaziun, en mintga cas dentant suenter 10 onns quintà a partir dal di ch’il cumportament donnegiant ha gì lieu u è vegnì terminà.
 
-<sup>2</sup> Sch’il plant vegn deducì d’in act chastiabel, per il qual il dretg penal prescriva ina surannaziun pli lunga, vala questa surannaziun er per la pretensiun civila.
+<sup>2</sup> Sche la persuna responsabla ha commess in malfatg tras ses cumportament donnegiant, surannescha il dretg d’indemnisaziun il pli baud cun l’entrada da la surannaziun da la persecuziun penala. Sche la surannaziun da la persecuziun penala n’entra betg pli en consequenza d’ina sentenzia penala da l’emprima instanza, surannescha il dretg il pli baud 3 onns suenter la communicaziun da la sentenzia.
+
+[^art_919-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 #### E. En cas d’associaziuns da credit e d’assicuranza
 
@@ -12956,9 +12996,9 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 [^art_926-1]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 
 [^art_926-2]: Versiun da l’emprima frasa tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
-### Quarta partiziun:[^quarta_partiziun_566_il_register_da_comm-1] Il register da commerzi, las firmas
+### Quarta partiziun:[^quarta_partiziun_585_il_register_da_comm-1] Il register da commerzi, las firmas
 
-[^quarta_partiziun_566_il_register_da_comm-1]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Guardar las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO. 
+[^quarta_partiziun_585_il_register_da_comm-1]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Guardar las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO. 
 
 ### commerzialas e la contabilitad commerziala Trentavel titel: Il register da commerzi 
 
@@ -13326,9 +13366,9 @@ Tras l’inscripziun d’ina firma na vegn la persuna autorisada betg deliberada
 
 <sup>2</sup> Tgi che vegn pregiuditgà tras l’utilisaziun nunautorisada d’ina firma, po dumandar dal derschader da metter ina fin a quest abus; en cas da culpa po el purtar plant per pretender ina indemnisaziun.
 
-## Trentadusavel titel:[^trentadusavel_titel_599-1]
+## Trentadusavel titel:[^trentadusavel_titel_618-1]
 
-[^trentadusavel_titel_599-1]: Versiun tenor la cifra I 2 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589). Guardar er las disposiziuns transitoricas da questa midada a la fin dal text. 
+[^trentadusavel_titel_618-1]: Versiun tenor la cifra I 2 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589). Guardar er las disposiziuns transitoricas da questa midada a la fin dal text. 
 
 ### Contabilitad commerziala e rendaquint Emprim chapitel: Disposiziuns generalas 
 
@@ -13344,8 +13384,7 @@ Tras l’inscripziun d’ina firma na vegn la persuna autorisada betg deliberada
 <sup>2</sup> Obligadas da far ina contabilitad mo davart las entradas e las expensas sco er davart la situaziun da la facultad èn:
 
 - 1. interpresas singulas e societads da persunas cun in retgav da la svieuta da main che 500 000 francs durant l’ultim onn da gestiun;
-- 2. uniuns e fundaziuns che n’èn betg obligadas da laschar s’inscriver en il register da commerzi;
-- 3. fundaziuns ch’èn deliberadas da l’obligaziun da designar in post da revisiun tenor l’artitgel 83b alinea 2 CCS[^art_957-1].
+- 2. uniuns e fundaziuns che n’èn betg obligadas da laschar s’inscriver en il register da commerzi; 3. fundaziuns ch’èn deliberadas da l’obligaziun da designar in post da revisiun tenor l’artitgel 83b alinea 2 CCS[^art_957-1].
 
 <sup>3</sup> Per las interpresas tenor l’alinea 2 valan ils princips da la contabilitad regulara confurm al senn.
 
@@ -13485,8 +13524,7 @@ Tras l’inscripziun d’ina firma na vegn la persuna autorisada betg deliberada
 <sup>1</sup> Tar las activas ston vegnir preschentadas separadamain – tut tenor lur grad da liquiditad – almain las suandantas posiziuns, e quai en la suandanta successiun:
 
 - 1. facultad en circulaziun: a. meds liquids sco er activas quotadas a la bursa e tegnidas a curta vista,
-- b. pretensiuns da furniziuns e da prestaziuns,
-- c. autras pretensiuns a curta vista,
+- b. pretensiuns da furniziuns e da prestaziuns, c. autras pretensiuns a curta vista,
 - d. provisiuns e servetschs betg facturads,
 - e. cudeschaziuns transitoricas activas;
 - 2. facultad d’investiziun: a. investiziuns finanzialas,
@@ -13567,9 +13605,10 @@ Tras l’inscripziun d’ina firma na vegn la persuna autorisada betg deliberada
 - 3. la firma, la furma giuridica e la sedia da las interpresas, vi da las qualas l’interpresa è participada en moda directa u en moda indirecta relevanta, inditgond la quota da chapital e la quota dals dretgs da votar;
 - 4. il dumber d’atgnas quotas che vegnan tegnidas da l’interpresa sezza e da las interpresas, vi da las qualas l’interpresa è participada;
 - 5. l’acquist e l’alienaziun d’atgnas quotas e las cundiziuns, sut las qualas ellas èn vegnidas acquistadas u alienadas;
-- 6. l’import restant dals debits or da fatschentas da leasing sumegliantas al contract da cumpra ed or d’autras fatschentas da leasing, sche quellas na fineschan betg entaifer 12 mais a partir dal di da referenza da la bilantscha u na pon betg vegnir desditgas entaifer quest termin;
+- 6. l’import restant dals debits or da fatschentas da leasing sumegliantas al contract da cumpra ed or d’autras fatschentas da leasing, sche quellas na fineschan betg entaifer 12 mais a partir dal di da referenza da la bilantscha u na pon betg vegnir disditgas entaifer quest termin;
 - 7. ils debits envers instituziuns da prevenziun;
-- 8. l’import total da las segirezzas constituidas per ils debits da terzas persunas; 9. mintgamai l’import total da las activas duvradas per segirar agens debits sco er da las activas sut resalva da la proprietad;
+- 8. l’import total da las segirezzas constituidas per ils debits da terzas persunas;
+- 9. mintgamai l’import total da las activas duvradas per segirar agens debits sco er da las activas sut resalva da la proprietad;
 - 10. las obligaziuns giuridicas u effectivas, sch’ina deflussiun da meds na para betg d’esser probabla u sch’ellas han ina valur che na po betg vegnir stimada en moda fidada (obligaziuns eventualas);
 - 11. il dumber e la valur da dretgs da participaziun u d’opziuns sin tals dretgs per tut ils organs directivs ed administrativs sco er per ils collavuraturs;
 - 12. explicaziuns davart posiziuns extraordinarias u unicas dal quint economic u davart posiziuns che sa refereschan ad autras periodas;
@@ -13701,7 +13740,8 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 
 <sup>2</sup> In rendaquint tenor las prescripziuns da quest chapitel po vegnir pretendì:
 
-- 1. dals associads che represchentan almain 10 pertschient dal chapital da basa; 2. da 10 pertschient dals commembers da l’associaziun u da 20 pertschient dals commembers da l’uniun;
+- 1. dals associads che represchentan almain 10 pertschient dal chapital da basa;
+- 2. da 10 pertschient dals commembers da l’associaziun u da 20 pertschient dals commembers da l’uniun;
 - 3. da mintga associà u commember ch’è suttamess ad ina responsabladad persunala u ad in’obligaziun da far pajaments supplementars.
 
 ### Quart chapitel: Clusiun tenor in standard da rendaquint renconuschì 
@@ -13766,7 +13806,8 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 
 - 1. na surpassa betg – ensemen cun las interpresas controlladas – duas da las suandantas grondezzas entaifer 2 onns consecutivs:
 - a. summa da bilantscha da 20 milliuns francs,
-- b. retgav da la svieuta da 40 milliuns francs, c. 250 plazzas a temp cumplain en la media annuala;
+- b. retgav da la svieuta da 40 milliuns francs,
+- c. 250 plazzas a temp cumplain en la media annuala;
 - 2. vegn controllada d’ina interpresa, da la quala il quint dal concern è vegnì fatg e controllà en moda ordinaria tenor prescripziuns svizras u tenor prescripziuns estras equivalentas; u
 - 3. ha delegà l’obligaziun da far in quint dal concern ad ina interpresa controllada tenor l’artitgel 963 alinea 4.
 
@@ -13793,9 +13834,8 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 
 <sup>3</sup> Il quint dal concern da las ulteriuras interpresas è suttamess als princips dal rendaquint regular. En l’agiunta dal quint dal concern menziunescha l’interpresa las reglas da valitaziun. Sch’ella divergescha da questas reglas, inditgescha ella quai en l’agiunta e furnescha en autra moda las indicaziuns ch’èn necessarias per dar invista da la situaziun da la facultad, da la finanziaziun e dal retgav dal concern.
 
-<sup>4</sup> In quint dal concern sto tuttina vegnir fatg tenor in standard da rendaquint renconuschì, sche:
+<sup>4</sup> In quint dal concern sto tuttina vegnir fatg tenor in standard da rendaquint renconuschì, sche: 1. quai vegn pretendì dad associads che represchentan almain 20 pertschient dal chapital da basa, da 10 pertschient dals commembers da l’associaziun u da 20 pertschient dals commembers da l’uniun;
 
-- 1. quai vegn pretendì dad associads che represchentan almain 20 pertschient dal chapital da basa, da 10 pertschient dals commembers da l’associaziun u da 20 pertschient dals commembers da l’uniun;
 - 2. quai vegn pretendì d’in associà u d’in commember da l’uniun ch’è suttamess ad ina responsabladad persunala u ad in’obligaziun da far pajaments supplementars; u
 - 3. quai vegn pretendì da l’autoritad da surveglianza da la fundaziun.
 
@@ -13803,9 +13843,9 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 
 [^art_964-1]: Abolì tras la cifra I da la LF dals 22 da dec. 1999, cun effect dapi il 1. da zer. 2002 (AS 2002 949; BBl 1999 5149). 
 
-### Tschintgavla partiziun:[^tschintgavla_partiziun_602_las_vaglias-1] Las vaglias
+### Tschintgavla partiziun:[^tschintgavla_partiziun_621_las_vaglias-1] Las vaglias
 
-[^tschintgavla_partiziun_602_las_vaglias-1]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Guardar las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO. 
+[^tschintgavla_partiziun_621_las_vaglias-1]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Guardar las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO. 
 
 ## Trentatraisavel titel: Ils titels nominals, ils titels al possessur ed ils titels a l’ordra Emprim chapitel: Disposiziuns generalas 
 
@@ -15566,8 +15606,7 @@ Il plant pervia d’enritgiment nungiustifitgà cunter il trassà u cunter il do
 - 17. artitgel 1068 davart midadas;
 - 18. artitgels 1070 e 1071 davart l’interrupziun da la surannaziun;
 - 19. artitgels 1072–1078 e 1079 alinea 1 davart l’annullaziun;
-- 20. artitgels 1083–1085 davart l’exclusiun da dis da respect, davart il lieu, nua che acts che concernan la cambiala vegnan exequids e davart la suttascripziun cun agen maun;
-- 21. artitgels 1086, 1088 e 1089 davart il champ d’applicaziun da las leschas areguard l’abilitad da s’obligar cun ina cambiala, areguard ils acts per exequir e per mantegnair ils dretgs concernent la cambiala ed areguard l’execuziun dals dretgs da regress.
+- 20. artitgels 1083–1085 davart l’exclusiun da dis da respect, davart il lieu, nua che acts che concernan la cambiala vegnan exequids e davart la suttascripziun cun agen maun; 21. artitgels 1086, 1088 e 1089 davart il champ d’applicaziun da las leschas areguard l’abilitad da s’obligar cun ina cambiala, areguard ils acts per exequir e per mantegnair ils dretgs concernent la cambiala ed areguard l’execuziun dals dretgs da regress.
 
 <sup>2</sup> Las disposiziuns dals artitgels che concernan l’acceptaziun da la cambiala na vegnan betg applitgadas per il schec.
 
@@ -15686,19 +15725,15 @@ Ils titels da martganzia che vegnan emess d’in possessur d’in magasin u d’
 
 <sup>2</sup> Certificats che vegnan emess da possessurs d’in magasin senza che l’autoritad cumpetenta haja dà la permissiun, che vegn pretendida da la lescha, ston vegnir renconuschids sco vaglias, sch’els correspundan a las prescripziuns formalas legalas. Lur emittents vegnan chastiads da l’autoritad chantunala cumpetenta cun ina multa disciplinara da fin a 1000 francs.
 
-## Trentaquatteravel titel: Las obligaziuns d’emprest Emprim chapitel: Prospect obligatoric per las emissiuns 
+## Trentaquatteravel titel: Las obligaziuns d’emprest Emprim chapitel: … 
 
-### Art. 1156
+### Art. 1156[^art_1156-1]
 
-<sup>1</sup> Obligaziuns d’emprest dastgan vegnir offridas publicamain per la suttascripziun u dastgan vegnir introducidas a la bursa mo sin basa d’in prospect.
+[^art_1156-1]: Abolì tras la cifra 1 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, cun effect dapi il 1. da schan. 2020 (AS 2019 4417; BBl 2015 8901). 
 
-<sup>2</sup> Las disposiziuns davart il prospect tar l’emissiun da novas aczias vegnan applitgadas correspundentamain; ultra da quai duai il prospect cuntegnair las indicaziuns pli detagliadas davart ils emprests da daners, en spezial davart las cundiziuns da tschains e da restituziun, davart las garanzias spezialas ch’èn constituidas a favur da las obligaziuns ed eventualmain davart la represchentanza dals crediturs d’emprest.
+### Segund chapitel:[^segund_chapitel_639_la_cuminanza_dals_cr-1] La cuminanza dals crediturs en cas
 
-<sup>3</sup> Sche obligaziuns èn vegnidas emessas senza preschentar in prospect confurm a las prescripziuns precedentas u sche quest prospect cuntegna indicaziuns betg correctas u indicaziuns che na correspundan betg a las pretensiuns legalas, ston las persunas che han agì sapientivamain u per greva negligientscha star bunas solidaricamain per il donn.
-
-### Segund chapitel:[^segund_chapitel_619_la_cuminanza_dals_cr-1] La cuminanza dals crediturs en cas
-
-[^segund_chapitel_619_la_cuminanza_dals_cr-1]: Versiun tenor la cifra I da la LF dal 1. d’avr. 1949, en vigur dapi il 1. da schan. 1950 (AS 1949 I 791 801; BBl 1947 III 869). Guardar las disposiziuns finalas da quest chapitel (segund chapitel dal titel XXXIV) a la fin dal DO. 
+[^segund_chapitel_639_la_cuminanza_dals_cr-1]: Versiun tenor la cifra I da la LF dal 1. d’avr. 1949, en vigur dapi il 1. da schan. 1950 (AS 1949 I 791 801; BBl 1947 III 869). Guardar las disposiziuns finalas da quest chapitel (segund chapitel dal titel XXXIV) a la fin dal DO. 
 
 ### d’obligaziuns d’emprest
 
@@ -15861,8 +15896,7 @@ Il Cussegl federal decretescha las prescripziuns davart la convocaziun da la rad
 - 2. renunzia a maximalmain tschintg tschains annuals entaifer ina perioda da 7 onns;
 - 3. reducziun dal tschains fin a la mesadad da la tariffa ch’è fixada en las cundiziuns d’emprest u midada d’in tschains fix en in tschains che dependa dal resultat da la fatschenta, tuts dus per maximalmain 10 onns, cun la pussaivladad da la prolungar per maximalmain 5 onns;
 - 4. prolungaziun dal termin d’amortisaziun per maximalmain 10 onns reducind l’annuitad u augmentond il dumber da las quotas da rembursament u suspendend temporarmain las prestaziuns, cun la pussaivladad da la prolungar per maximalmain 5 onns;
-- 5. prorogaziun per maximalmain 10 onns d’in emprest che sto vegnir pajà ussa u che sto vegnir pajà entaifer 5 onns u d’imports parzials d’in tal emprest, cun la pussaivladad da la prolungar per maximalmain 5 onns;
-- 6. autorisaziun da rembursar il chapital avant il termin fixà;
+- 5. prorogaziun per maximalmain 10 onns d’in emprest che sto vegnir pajà ussa u che sto vegnir pajà entaifer 5 onns u d’imports parzials d’in tal emprest, cun la pussaivladad da la prolungar per maximalmain 5 onns; 6. autorisaziun da rembursar il chapital avant il termin fixà;
 - 7. concessiun d’in dretg da pegn prioritar en favur dal chapital ch’è vegnì furnì da nov a l’interpresa sco er midada da las garanzias ch’existan per in emprest u renunzia cumpletta u parziala a talas;
 - 8. approvaziun d’ina midada da las disposiziuns che limiteschan l’emissiun d’obligaziuns en relaziun cun il chapital d’aczias;
 - 9. approvaziun d’ina transfurmaziun cumpletta u parziala d’obligaziuns d’emprest en aczias.
@@ -15933,8 +15967,7 @@ Ina proposta da prender las mesiras ch’èn numnadas en l’artitgel 1170 dastg
 
 L’approvaziun dastga vegnir refusada mo:
 
-- 1. sche las prescripziuns davart la convocaziun da la radunanza dals crediturs e davart las cundiziuns per cuntanscher ils conclus da quella èn vegnidas violadas;
-- 2. sch’i sa mussa ch’il conclus, ch’è vegnì prendì per evitar ina situaziun d’urgenza dal debitur, n’è betg stà necessari;
+- 1. sche las prescripziuns davart la convocaziun da la radunanza dals crediturs e davart las cundiziuns per cuntanscher ils conclus da quella èn vegnidas violadas; 2. sch’i sa mussa ch’il conclus, ch’è vegnì prendì per evitar ina situaziun d’urgenza dal debitur, n’è betg stà necessari;
 - 3. sch’ils interess cuminaivels dals crediturs d’emprest n’èn betg mantegnids e defendids en moda suffizienta;
 - 4. sch’il conclus è vegnì prendì en moda incorrecta u en moda betg permessa.
 
@@ -16349,9 +16382,9 @@ Il Conclus federal dals 30 da zercladur 1972[^art_1-6] davart mesiras cunter l�
 
 #### Art. 5
 
-<sup>1</sup> Las prescripziuns davart la protecziun cunter la desditga abusiva en cas d’ina locaziun ed en cas d’ina fittanza da localitads d’abitar e da fatschenta èn applitgablas per tut las relaziuns da locaziun e da fittanza che vegnan desditgas suenter l’entrada en vigur da questa lescha.
+<sup>1</sup> Las prescripziuns davart la protecziun cunter la disditga abusiva en cas d’ina locaziun ed en cas d’ina fittanza da localitads d’abitar e da fatschenta èn applitgablas per tut las relaziuns da locaziun e da fittanza che vegnan disditgas suenter l’entrada en vigur da questa lescha.
 
-<sup>2</sup> Sch’ina relaziun da locaziun u da fittanza è vegnida desditga avant l’entrada en vigur da questa lescha, dentant cun l’effect per in termin suenter l’entrada en vigur, cumenzan ils termins per contestar la desditga e per pretender ina prolungaziun (art. 273) cun l’entrada en vigur da la lescha.
+<sup>2</sup> Sch’ina relaziun da locaziun u da fittanza è vegnida disditga avant l’entrada en vigur da questa lescha, dentant cun l’effect per in termin suenter l’entrada en vigur, cumenzan ils termins per contestar la disditga e per pretender ina prolungaziun (art. 273) cun l’entrada en vigur da la lescha.
 
 #### Art. 6
 
@@ -16395,7 +16428,13 @@ Il Conclus federal dals 30 da zercladur 1972[^art_1-6] davart mesiras cunter l�
 
 [^art_4-1]: Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
 
+#### Midada da la Lescha da lavur
+
 ##### Art. 5
+
+…[^art_5-1]
+
+[^art_5-1]: Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
 
 #### Aboliziun da prescripziuns federalas
 
@@ -16406,14 +16445,24 @@ Cun l’entrada en vigur da questa lescha vegnan abolids:
 - 1. ils artitgels 159 e 463 dal Dretg d’obligaziuns;
 - 2. l’artitgel 130 da la Lescha federala dals 13 da zercladur 1911[^art_6-1] davart l’assicuranza da malsauns e davart l’assicuranza cunter accidents;
 - 3. ils artitgels 20 fin 26, 28, 29 e 69 alineas 2 e 5 da la Lescha federala dals 18 da zercladur 1914[^art_6-2] davart la lavur en las fabricas;
-- 4. ils artitgels 4, 8 alineas 1, 2 e 5, 9 e 19 da la Lescha federala dals 12 da december 1940[^art_6-3] davart la lavur a chasa;
-- 5. la Lescha federala dals 13 da zercladur 1941[^art_6-4] davart la relaziun d’engaschament da viagiaturs da commerzi;
-- 6. la Lescha federala dal 1. d’avrigl 1949[^art_6-5] davart la limitaziun da la desditga da relaziuns d’engaschament en cas da servetsch militar;
-- 7. ils artitgels 96 e 97 da la Lescha federala dals 3 d’october 1951[^art_6-6] davart l’agricultura;
-- 8. l’artitgel 32 da la Lescha federala dals 25 da settember 1952[^art_6-7] davart l’indemnisaziun da la perdita da gudogn a persunas ch’èn obligadas da far servetsch militar (urden da cumpensaziun dal gudogn);
-- 9. l’artitgel 19 da la Lescha federala dals 28 da settember 1956[^art_6-8] davart la decleranza impegnativa da contracts collectivs da lavur; 10. l’artitgel 49 da la Lescha federala davart la protecziun civila[^art_6-9];
-- 11. ils artitgels 20 alinea 2 e 59 da la Lescha federala dals 20 da settember 1963[^art_6-10] davart la furmaziun professiunala;
-- 12. ils artitgels 64[^art_6-11] e 72 alinea 2 litera a da la Lescha federala dals 13 da mars 1964[^art_6-12] davart la lavur en l’industria, en il mastergn ed en il commerzi.
+
+<sup>4.</sup> ils artitgels 4, 8 alineas 1, 2 e 5, 9 e 19 da la Lescha federala dals 12 da december 1940[^art_6-3] davart la lavur a chasa;
+
+<sup>5.</sup> la Lescha federala dals 13 da zercladur 1941[^art_6-4] davart la relaziun d’engaschament da viagiaturs da commerzi;
+
+<sup>6.</sup> la Lescha federala dal 1. d’avrigl 1949[^art_6-5] davart la limitaziun da la disditga da relaziuns d’engaschament en cas da servetsch militar;
+
+<sup>7.</sup> ils artitgels 96 e 97 da la Lescha federala dals 3 d’october 1951[^art_6-6] davart l’agricultura;
+
+<sup>8.</sup> l’artitgel 32 da la Lescha federala dals 25 da settember 1952[^art_6-7] davart l’indemnisaziun da la perdita da gudogn a persunas ch’èn obligadas da far servetsch militar (urden da cumpensaziun dal gudogn);
+
+<sup>9.</sup> l’artitgel 19 da la Lescha federala dals 28 da settember 1956[^art_6-8] davart la decleranza impegnativa da contracts collectivs da lavur;
+
+<sup>10.</sup> l’artitgel 49 da la Lescha federala davart la protecziun civila[^art_6-9];
+
+<sup>11.</sup> ils artitgels 20 alinea 2 e 59 da la Lescha federala dals 20 da settember 1963[^art_6-10] davart la furmaziun professiunala;
+
+<sup>12.</sup> ils artitgels 64[^art_6-11] e 72 alinea 2 litera a da la Lescha federala dals 13 da mars 1964[^art_6-12] davart la lavur en l’industria, en il mastergn ed en il commerzi.
 
 [^art_6-1]: [BS 8 281; AS 1959 858, 1964 965 cifras I–III, 1968 64, 1977 2249 cifra I 611, 1978 1836 agiunta cifra 4, 1982 196 1676 agiunta cifra 1 2184 art. 114, 1990 1091,1991 362 cifra II 412, 1992 288 agiunta cifra 37 2350, 1995 511. AS 1995 1328 agiunta cifra 1] 
 [^art_6-2]: SR 821.41
@@ -16459,13 +16508,7 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 <sup>3</sup> Per ils contracts d’agentura ch’existan il mument, ch’il nov dretg entra en vigur, e che pertutgan agents, che exequeschan in’activitad d’agent mo sco professiun accessorica, vegnan, nun ch’i dettia cunvegnas cuntrarias, applitgadas medemamain las prescripziuns da quest chapitel suenter la scadenza da 2 onns.
 
-#### B. Privilegi da concurs
-
 ##### Art. 2
-
-…[^art_2-4]
-
-[^art_2-4]: Las modificaziuns pon vegnir consultadas en la AS 1949 I 802.
 
 #### C. Entrada en vigur
 
@@ -16588,7 +16631,7 @@ Aczias ch’èn vegnidas emessas avant l’entrada en vigur da questa lescha pon
 - 1. mantegnair ina valur nominala da main che 100 francs;
 - 2. entaifer 3 onns dapi che la lescha è entrada en vigur vegnir reducidas ad ina valur nominala da main che 100 francs en cas ch’il chapital da basa vegnia er reducì.
 
-###### 2. Aczias al possessur betg pajadas
+###### 2. Aczias al possessur betg pajadas entiramain
 
 ###### Art. 11
 
@@ -16610,8 +16653,6 @@ Las disposiziuns da l’Ordinaziun dals 20 da favrer 1918[^art_13-2] davart la c
 
 [^art_13-2]: [AS 34 231, 35 297, 36 623 893]
 [^art_13-3]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
-
-#### H. …
 
 ##### Art. 14[^art_14-3]
 
@@ -16709,9 +16750,9 @@ En cumplettaziun da l’artitgel 685d alinea 1 po la societad – sin basa da di
 
 ###### Art. 5
 
-Societads che han – applitgond l’artitgel 10 da las disposiziuns finalas e transitoricas da la Lescha federala dals 18 da december 1936 davart la revisiun dals titels 24–33 dal Dretg d’obligaziuns[^art_5-1] – mantegnì aczias cun dretg da votar che han ina valur nominala sut 10 francs, sco er societads, tar las qualas la valur nominala da las aczias pli grondas importa dapli che diesch giadas la valur nominala da las aczias pli pitschnas, na ston betg adattar lur statuts a l’artitgel 693 alinea 2 segunda frasa. Ellas na dastgan dentant emetter naginas aczias novas pli, da las qualas la valur nominala importa dapli che diesch giadas la valur nominala da las aczias pli pitschnas u main che 10 pertschient da la valur nominala da las aczias pli grondas.
+Societads che han – applitgond l’artitgel 10 da las disposiziuns finalas e transitoricas da la Lescha federala dals 18 da december 1936 davart la revisiun dals titels 24–33 dal Dretg d’obligaziuns[^art_5-2] – mantegnì aczias cun dretg da votar che han ina valur nominala sut 10 francs, sco er societads, tar las qualas la valur nominala da las aczias pli grondas importa dapli che diesch giadas la valur nominala da las aczias pli pitschnas, na ston betg adattar lur statuts a l’artitgel 693 alinea 2 segunda frasa. Ellas na dastgan dentant emetter naginas aczias novas pli, da las qualas la valur nominala importa dapli che diesch giadas la valur nominala da las aczias pli pitschnas u main che 10 pertschient da la valur nominala da las aczias pli grondas.
 
-[^art_5-1]: Guardar l’annotaziun numnada survart.
+[^art_5-2]: Guardar l’annotaziun numnada survart.
 
 ###### 4. Maioritads qualifitgadas
 
@@ -16719,13 +16760,7 @@ Societads che han – applitgond l’artitgel 10 da las disposiziuns finalas e t
 
 Sch’ina societad ha integrà – e quai mo cun repeter disposiziuns dal dretg vertent – prescripziuns en ils statuts che prevesan maioritads qualifitgadas per tscherts conclus, po la radunanza dals associads concluder entaifer 1 onn dapi l’entrada en vigur da questa lescha cun la maioritad absoluta da tut las vuschs d’aczias represchentadas che questas disposiziuns vegnian adattadas al nov dretg.
 
-#### C. Midada da leschas federalas
-
-##### Art. 7
-
-…[^art_7-4]
-
-[^art_7-4]: Las modificaziuns pon vegnir consultadas en la AS 1992 733.
+###### Art. 7
 
 #### D. Referendum
 
@@ -16749,11 +16784,12 @@ Il Cussegl federal fixescha l’entrada en vigur.
 
 Per conclus che vegnan prendids suenter l’entrada en vigur da questa lescha èn decisivas las prescripziuns dal dretg nov.
 
-Sch’in debitur ha dentant survegnì gia sin basa dal dretg vertent e tras conclus da la cuminanza dals debiturs facilitaziuns ch’èn egualas u che correspundan a quellas ch’èn previsas en l’artitgel 1170, ston ellas vegnir resguardadas adequatamain tar l’applicaziun da questa prescripziun. Dal rest èn applitgablas las disposiziuns finalas e transitoricas da la Lescha federala dals 18 da december 1936 davart la revisiun dal ventgaquatteravel fin al trentatraisavel titel dal Dretg d’obligaziuns.
+Sch’in debitur ha dentant survegnì gia sin basa dal dretg vertent e tras conclus da la cuminanza dals debiturs facilitaziuns ch’èn egualas u che correspundan a quellas ch’èn previsas en l’artitgel 1170, ston ellas vegnir resguardadas adequatamain tar l’applicaziun da questa prescripziun.
 
-4\. Cun l’entrada en vigur da questa lescha vegnan abolidas las disposiziuns che cuntrafan a questa lescha, en spezial l’Ordinaziun dal Cussegl federal dals 20 da favrer 1918[^disposiziuns_finalas_dal_segund_chapitel-4]davart la cuminanza da crediturs en cas d’obligaziuns d’emprest.
+Dal rest èn applitgablas las disposiziuns finalas e transitoricas da la Lescha federala dals 18 da december 1936 davart la revisiun dal ventgaquatteravel fin al trentatraisavel titel dal Dretg d’obligaziuns.
 
-5\. Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
+- 4. Cun l’entrada en vigur da questa lescha vegnan abolidas las disposiziuns che cuntrafan a questa lescha, en spezial l’Ordinaziun dal Cussegl federal dals 20 da favrer 1918[^disposiziuns_finalas_dal_segund_chapitel-4]davart la cuminanza da crediturs en cas d’obligaziuns d’emprest.
+- 5. Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 [^disposiziuns_finalas_dal_segund_chapitel-1]: Integrà tras la cifra II da la LF dal 1. d’avr. 1949, en vigur dapi il 1. da schan. 1950 (AS 1949 I 791 801; BBl 1947 III 869). 
 [^disposiziuns_finalas_dal_segund_chapitel-2]: Las modificaziuns pon vegnir consultadas en la AS 1949 I 791.
@@ -16898,7 +16934,7 @@ VIII. Relaziun cun il dretg penal Art. 53
 
 I. Obligaziun da prestar indemnisaziuns Art. 56
 
-II. Pendrada da l’animal Art. 57
+II. Impegnaziun da l’animal Art. 57
 
 ### E. Responsabladad dal proprietari d’ina ovra
 
@@ -17045,6 +17081,9 @@ I. Termins
 
 - 1. 10 onns Art. 127
 - 2. 5 onns Art. 128
+
+2a. 20 onns Art. 128a
+
 - 3. Invariabladad dals termins Art. 129
 - 4. Cumenzament da la surannaziun
 - a. En general Art. 130
@@ -17061,11 +17100,11 @@ III. Impediment e suspensiun da la surannaziun Art. 134 IV. Interrupziun da la s
 - a. En cas da renconuschientscha e da sentenzia Art. 137
 - b. En cas d’acts dal creditur Art. 138
 
-V. … Art. 139
+V. Surannaziun dal dretg da regress Art. 139
 
 VI. Surannaziun en cas da dretg da pegn movibel Art. 140
 
-VII. Renunzia a la surannaziun Art. 141
+VII. Renunzia a l’objecziun da prescripziun Art. 141
 
 VIII. Far valair la surannaziun Art. 142
 
@@ -17361,7 +17400,7 @@ III. Prenotaziun en il register funsil Art. 261b
 
 I. Scadenza da la durada fixada Art. 266
 
-II. Termins da desditga
+II. Termins da disditga
 
 - 1. En general Art. 266a
 - 2. Chaussas immoviblas e construcziuns moviblas Art. 266b
@@ -17370,20 +17409,20 @@ II. Termins da desditga
 - 5. Chombras mobigliadas e plazzas da parcar Art. 266e
 - 6. Chaussas moviblas Art. 266f
 
-III. Desditga extraordinaria
+III. Disditga extraordinaria
 
 - 1. Per motivs impurtants Art. 266g
 - 2. Concurs dal locatari Art. 266h
 - 3. Mort dal locatari Art. 266i
 - 4. Chaussas moviblas Art. 266k
 
-IV. Furma da la desditga en cas da localitads d’abitar e da fatschenta
+IV. Furma da la disditga en cas da localitads d’abitar e da fatschenta
 
 - 1. En general Art. 266l
 - 2. Abitaziun da la famiglia
-- a. Desditga tras il locatari Art. 266m
-- b. Desditga tras il locatur Art. 266n
-- 3. Desditga nunvalaivla Art. 266o
+- a. Disditga tras il locatari Art. 266m
+- b. Disditga tras il locatur Art. 266n
+- 3. Disditga nunvalaivla Art. 266o
 
 ### P. Restituziun da la chaussa
 
@@ -17418,11 +17457,11 @@ III. Contestaziun da tschains da locaziun indexads Art. 270c
 
 IV. Contestaziun da tschains da locaziun graduads Art. 270d
 
-### F. Valaivladad dal contract da locaziun durant la procedura da contestaziun Art. 270e Terz chapitel: Protecziun cunter la desditga abusiva en cas d’ina locaziun da localitads d’abitar e da fatschenta A. Contestabladad da la desditga 
+### F. Valaivladad dal contract da locaziun durant la procedura da contestaziun Art. 270e Terz chapitel: Protecziun cunter la disditga abusiva en cas d’ina locaziun da localitads d’abitar e da fatschenta A. Contestabladad da la disditga 
 
 I. En general Art. 271
 
-II. Desditga tras il locatur Art. 271a
+II. Disditga tras il locatur Art. 271a
 
 ### B. Prolungaziun da la relaziun da locaziun
 
@@ -17434,7 +17473,7 @@ III. Durada da la prolungaziun Art. 272b
 
 IV. Valaivladad dal contract da locaziun Art. 272c
 
-V. Desditga durant la prolungaziun Art. 272d
+V. Disditga durant la prolungaziun Art. 272d
 
 ### C. Termins e proceduras Art. 273 D. Abitaziun da la famiglia Art. 273a E. Sutlocaziun Art. 273b F. Disposiziuns stringentas Art. 273c Quart chapitel: ... Art. 274‒274g 
 
@@ -17484,7 +17523,7 @@ II. Tras il fittadin Art. 289a
 
 I. Scadenza da la durada fixada Art. 295
 
-II. Termins da desditga Art. 296
+II. Termins da disditga Art. 296
 
 III. Terminaziun extraordinaria
 
@@ -17492,7 +17531,7 @@ III. Terminaziun extraordinaria
 - 2. Concurs dal fittadin Art. 297a
 - 3. Mort dal fittadin Art. 297b
 
-IV. Furma da la desditga en cas da localitads d’abitar e da fatschenta Art. 298
+IV. Furma da la disditga en cas da localitads d’abitar e da fatschenta Art. 298
 
 ### N. Restituziun da la chaussa
 
@@ -17502,13 +17541,13 @@ II. Examinaziun da la chaussa ed annunzia al fittadin Art. 299a
 
 III. Remplazzament d’objects inventarisads Art. 299b
 
-### O. Dretg da retenziun Art. 299c P. Protecziun cunter la desditga abusiva en cas d’ina fittanza da localitads d’abitar e da fatschenta Art. 300 Q. Procedura Art. 301 R. Fittanza ed affittaziun da muvel 
+### O. Dretg da retenziun Art. 299c P. Protecziun cunter la disditga abusiva en cas d’ina fittanza da localitads d’abitar e da fatschenta Art. 300 Q. Procedura Art. 301 R. Fittanza ed affittaziun da muvel 
 
 I. Dretgs ed obligaziuns dal fittadin Art. 302
 
 II. Responsabladad Art. 303
 
-III. Desditga Art. 304
+III. Disditga Art. 304
 
 ## Novavel titel: L’emprest
 
@@ -17656,8 +17695,8 @@ I. Relaziun da lavur limitada Art. 334
 
 II. Relaziun da lavur illimitada
 
-- 1. Desditga en general Art. 335
-- 2. Termins da desditga
+- 1. Disditga en general Art. 335
+- 2. Termins da disditga
 - a. En general Art. 335a
 - b. Durant il temp d’emprova Art. 335b
 - c. Suenter il temp d’emprova Art. 335c II<sup>bis</sup>. Relaschada en massa
@@ -17671,13 +17710,13 @@ II. Relaziun da lavur illimitada
 - c. Fixaziun tras ina dretgira da cumpromiss Art. 335j
 - d. Durant ina procedura da concurs u d’accumodament Art. 335k
 
-III. Protecziun cunter la desditga
+III. Protecziun cunter la disditga
 
-- 1. Desditga abusiva
+- 1. Disditga abusiva
 - a. Princip Art. 336
 - b. Sancziuns Art. 336a
 - c. Procedura Art. 336b
-- 2. Desditga da temp maladattà
+- 2. Disditga da temp maladattà
 - a. Tras il patrun Art. 336c
 - b. Tras il lavurant Art. 336d
 
@@ -17756,7 +17795,7 @@ III. Obligaziuns spezialas dal patrun
 
 IV. Fin dal contract
 
-- 1. Desditga speziala Art. 350
+- 1. Disditga speziala Art. 350
 - 2. Consequenzas spezialas Art. 350a
 
 ### C. Il contract da lavur a chasa
@@ -17909,7 +17948,7 @@ IV. Responsabladad da pliras persunas Art. 403
 
 I. Motivs
 
-- 1. Revocaziun, desditga Art. 404
+- 1. Revocaziun, disditga Art. 404
 - 2. Mort, inabilitad d’agir, concurs Art. 405
 
 II. Effect da l’extincziun Art. 406
@@ -17922,7 +17961,7 @@ I. Custs dal viadi da return Art. 406b
 
 II. Obligaziun da dumandar ina permissiun Art. 406c
 
-### C. Furma e cuntegn Art. 406d D. Entrada en vigur, revocaziun, desditga Art. 406e E. … Art. 406f F. Infurmaziun e protecziun da datas Art. 406g G. Reducziun Art. 406h Segund chapitel: La brev da credit ed il mandat da credit A. La brev da credit Art. 407 B. Il mandat da credit 
+### C. Furma e cuntegn Art. 406d D. Entrada en vigur, revocaziun, disditga Art. 406e E. … Art. 406f F. Infurmaziun e protecziun da datas Art. 406g G. Reducziun Art. 406h Segund chapitel: La brev da credit ed il mandat da credit A. La brev da credit Art. 407 B. Il mandat da credit 
 
 I. Noziun e furma Art. 408
 
@@ -17979,7 +18018,7 @@ V. Dretg da retenziun Art. 418o
 
 I. Scadenza dal temp fixà Art. 418p
 
-II. Desditga
+II. Disditga
 
 - 1. En general Art. 418q
 - 2. Per motivs impurtants Art. 418r
@@ -18213,11 +18252,11 @@ III. Cuntegn Art. 524
 
 IV. Contestaziun e reducziun Art. 525 V. Aboliziun
 
-- 1. Desditga Art. 526
+- 1. Disditga Art. 526
 - 2. Aboliziun unilaterala Art. 527
 - 3. Mort dal vitaliziari Art. 528
 
-VI. Intransferibilitad, validaziun da pretensiuns en cas da concurs e da sequestraziun Art. 529
+VI. Intransferibilitad, validaziun da pretensiuns en cas da concurs e d’impegnaziun Art. 529
 
 ## Ventgatraisavel titel: La societad simpla
 
@@ -18304,7 +18343,7 @@ IV. Concurs da la societad e dals associads Art. 571
 
 ### D. Posiziun dal creditur privat d’in associà Art. 572 E. Cumpensaziun Art. 573 
 
-### Quart chapitel: Dissoluziun da la societad ed extrada dals associads A. En general Art. 574 B. Desditga tras ils crediturs d’in associà Art. 575 C. Extrada d’associads 
+### Quart chapitel: Dissoluziun da la societad ed extrada dals associads A. En general Art. 574 B. Disditga tras ils crediturs d’in associà Art. 575 C. Extrada d’associads 
 
 I. Cunvegna Art. 576
 
@@ -18441,7 +18480,7 @@ I. Augment dal chapital ordinari ed approvà
 - b. Adattaziun dals statuts Art. 651a
 - 3. Prescripziuns cuminaivlas
 - a. Suttascripziun d’aczias Art. 652
-- b. Prospect d’emissiun Art. 652a
+- b. Abolì Art. 652a
 - c. Dretg da suttascripziun Art. 652b
 - d. Prestaziun dals apports Art. 652c
 - e. Augment tras agen chapital Art. 652d
@@ -18787,7 +18826,7 @@ II. Surpigliada tras ina corporaziun da dretg public Art. 751
 
 ### Sisavel chapitel: Responsabladad A. Responsabladad 
 
-I. Per il prospect d’emissiun Art. 752
+I. Abolì Art. 752
 
 II. Per la fundaziun Art. 753
 
@@ -18831,7 +18870,7 @@ I. Nominaziun e cumpetenzas Art. 768
 
 II. Plant da responsabladad Art. 769
 
-### D. Dissoluziun Art. 770 E. Desditga Art. 771 
+### D. Dissoluziun Art. 770 E. Disditga Art. 771 
 
 ## Ventgotgavel titel: La societad cun responsabladad limitada 
 
@@ -19007,7 +19046,7 @@ I. Libertad d’extrada Art. 842
 
 II. Limitaziun da l’extrada Art. 843
 
-III. Termin da desditga e mument da l’extrada Art. 844
+III. Termin da disditga e mument da l’extrada Art. 844
 
 IV. Dretg d’extrada en cas da concurs e d’impegnaziun Art. 845
 
@@ -19503,9 +19542,9 @@ II. Empermischun da pajar a l’ordra Art. 1151
 
 ## Trentaquatteravel titel: Las obligaziuns d’emprest
 
-### Emprim chapitel: Prospect obligatoric per las emissiuns
+### Emprim chapitel: …
 
-Art. 1156
+Abolì Art. 1156
 
 ### Segund chapitel: La cuminanza dals crediturs en cas d’obligaziuns d’emprest A. Premissas Art. 1157 B. Represchentant da la cuminanza 
 

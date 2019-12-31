@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20191101/it"
-version_date: "2019-11-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20200101/it"
+version_date: "2020-01-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° novembre 2019)
+del 30 marzo 1911 (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -161,7 +161,7 @@ Quando la legge prescrive per un contratto la forma scritta, questa s’intende 
 
 <sup>2</sup> …[^art_13-1]
 
-[^art_13-1]: Abrogato dal n. 2 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, con effetto dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+[^art_13-1]: Abrogato dall’all. n. 2 della LF del 19 dic. 2003 sulla firma elettronica, con effetto dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
 
 ###### c. Firma
 
@@ -176,7 +176,7 @@ Quando la legge prescrive per un contratto la forma scritta, questa s’intende 
 <sup>3</sup> La firma apposta da un cieco è valida solo quando sia autenticata, o sia provato che al momento della sottoscrizione egli conosceva il tenore del documento.
 
 [^art_14-1]: RS 943.03
-[^art_14-2]: Introdotto dal n. 2 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica (RU 2004 5085; FF 2001 5109). Nuovo testo giusta il n. II 4 dell’all. alla L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
+[^art_14-2]: Introdotto dall’all. n. 2 della LF del 19 dic. 2003 sulla firma elettronica (RU 2004 5085; FF 2001 5109). Nuovo testo giusta l’all. n. II 4 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
 
 ###### d. Sostitutivo della firma
 
@@ -373,7 +373,7 @@ Le disposizioni relative all’errore sono applicabili per analogia, se nella co
 
 <sup>3</sup> Restano salvi i reciproci diritti personali.
 
-[^art_35-1]: Nuovo testo giusta il n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_35-1]: Nuovo testo giusta l’all. n. 10 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### c. Restituzione del titolo del mandato
 
@@ -428,11 +428,13 @@ Rimangono ferme le disposizioni speciali per ciò che riguarda il mandato dei ra
 - a. l’offerente dei beni o dei servizi ha agito nell’ambito di un’attività professionale o commerciale e
 - b. la prestazione del cliente supera 100 franchi.
 
-<sup>2</sup> Le disposizioni non si applicano ai contratti d’assicurazione.
+<sup>2</sup> Le disposizioni non si applicano ai contratti d’assicurazione e ai negozi giuridici conclusi da istituti finanziari o da banche nell’ambito di contratti esistenti per prestazioni finanziarie ai sensi della legge del 15 giugno 2018[^art_40a-2] sui servizi finanziari.[^art_40a-3]
 
 <sup>3</sup> Nel caso di modificazione importante del potere d’acquisto della moneta, il Consiglio federale adegua in modo corrispondente l’importo indicato nel capoverso 1 lettera b.
 
 [^art_40a-1]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° lug. 1991 (RU 1991 846; FF 1986 II 231).
+[^art_40a-2]: RS 950.1
+[^art_40a-3]: Nuovo testo giusta l’all. n. 1 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
 
 ###### II. Principio
 
@@ -515,7 +517,7 @@ Il cliente non ha diritto di revoca se:
 
 ##### Art. 40*g*[^art_40g-1]
 
-[^art_40g-1]: Introdotto dal n. I della LF del 5 ott. 1990 (RU 1991 846; FF 1986 II 231). Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^art_40g-1]: Introdotto dal n. I della LF del 5 ott. 1990 (RU 1991 846; FF 1986 II 231). Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ##### A. Responsabilità in generale
 
@@ -549,7 +551,7 @@ Il cliente non ha diritto di revoca se:
 
 <sup>2</sup> Se il risarcimento è pronunciato nella forma di una rendita, il debitore deve contemporaneamente essere condannato a fornire garanzia.
 
-[^art_43-1]: Introdotto dal n. II della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 466; FF 2002 3734 5207).
+[^art_43-1]: Introdotto dal n. II della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
 
 ###### IV. Motivi di riduzione
 
@@ -587,7 +589,7 @@ Il cliente non ha diritto di revoca se:
 
 Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto delle particolari circostanze, potrà attribuire al danneggiato o ai congiunti dell’ucciso un’equa indennità pecuniaria a titolo di riparazione.
 
-###### 2. …
+###### 2. ...
 
 ###### Art. 48[^art_48-1]
 
@@ -709,18 +711,24 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 <sup>3</sup> Il Consiglio federale definisce le misure di sicurezza ai sensi del capoverso 2.
 
-[^art_59a-1]: Introdotto dal n. 2 dell’all. alla L del 19 dic. 2003 sulla firma elettronica (RU 2004 5085; FF 2001 5109). Nuovo testo giusta il n. II 4 dell’all. alla L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
+[^art_59a-1]: Introdotto dall’all. n. 2 della L del 19 dic. 2003 sulla firma elettronica (RU 2004 5085; FF 2001 5109). Nuovo testo giusta l’all. n. II 4 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
 [^art_59a-2]: RS 943.03
 
 ##### G. Prescrizione
 
 ###### Art. 60
 
-<sup>1</sup> L’azione di risarcimento o di riparazione si prescrive in un anno decorribile dal giorno in cui il danneggiato conobbe il danno e la persona responsabile, e in ogni caso nel termine di dieci anni dal giorno dell’atto che ha causato il danno.
+<sup>1</sup> L’azione di risarcimento o di riparazione si prescrive in tre anni dal giorno in cui il danneggiato ha avuto conoscenza del danno e della persona responsabile, ma in ogni caso in dieci anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.[^art_60-1]
 
-<sup>2</sup> Se però la detta azione deriva da un atto punibile, a riguardo del quale la legislazione penale stabilisca una prescrizione più lunga, questa si applica anche all’azione civile.
+<sup>1bis</sup> L’azione di risarcimento o di riparazione per morte di un uomo o lesione corporale si prescrive in tre anni dal giorno in cui il danneggiato ha avuto conoscenza del danno e della persona responsabile, ma in ogni caso in 20 anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.[^art_60-2]
+
+<sup>2</sup> Nonostante i capoversi precedenti, se il fatto dannoso commesso dalla persona responsabile costituisce un fatto punibile, l’azione di risarcimento o di riparazione si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, l’azione civile si prescrive al più presto in tre anni dalla comunicazione della sentenza.[^art_60-3]
 
 <sup>3</sup> Qualora l’atto illecito abbia fatto nascere un credito verso il danneggiato, questi può rifiutare il pagamento anche dopo prescritta l’azione derivata dall’atto illecito.
+
+[^art_60-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343, 2019 2107; FF 2014 211).
+[^art_60-2]: Introdotto dal n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^art_60-3]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 
 ##### H. <br>Responsabilità di pubblici funzionari ed impiegati
 
@@ -780,9 +788,11 @@ Non vi ha luogo a ripetizione di ciò che fu dato intenzionalmente per uno scopo
 
 ###### Art. 67
 
-<sup>1</sup> L’azione di indebito arricchimento si prescrive in un anno decorribile dal giorno in cui il danneggiato ebbe conoscenza del suo diritto di ripetizione, in ogni caso nel termine di dieci anni dal giorno in cui nacque tale diritto.
+<sup>1</sup> L’azione di indebito arricchimento si prescrive in tre anni dal giorno in cui il danneggiato ha avuto conoscenza del suo diritto di ripetizione, ma in ogni caso in dieci anni dal giorno in cui è nato tale diritto.[^art_67-1]
 
 <sup>2</sup> Se l’arricchimento consiste in un credito verso il danneggiato, questi può rifiutarne il pagamento anche dopo prescritta l’azione d’indebito.
+
+[^art_67-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 
 ### Titolo secondo: Degli effetti delle obbligazioni
 
@@ -1022,7 +1032,7 @@ Il creditore è in mora quando, senza legittimo motivo, ricusi di ricevere la pr
 
 <sup>2</sup> Il luogo del deposito viene designato dal giudice; le merci possono tuttavia essere depositate in un magazzino di deposito anche senza designazione del giudice.[^art_92-1]
 
-[^art_92-1]: Nuovo testo giusta il n. 5 dell’all. della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^art_92-1]: Nuovo testo giusta dall’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### b. Diritto alla vendita
 
@@ -1068,7 +1078,7 @@ Se l’adempimento della prestazione dovuta non può aver luogo né in confronto
 
 [^art_97-1]: RS 281.1
 [^art_97-2]: RS 272
-[^art_97-3]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_97-3]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 ###### 2. Per le obbligazioni di fare e non fare
 
@@ -1369,6 +1379,14 @@ Si prescrivono col decorso di cinque anni le azioni:
 
 [^art_128-1]: Nuovo testo giusta il n. II art. 1 n. 4 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
+###### 2*a*. Vent’anni
+
+###### Art. 128*a*[^art_128a-1]
+
+L’azione di risarcimento o di riparazione per morte di un uomo o lesione corporale derivanti da colpa contrattuale si prescrive in tre anni dal giorno in cui il danneggiato ha avuto conoscenza del danno, ma in ogni caso in 20 anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.
+
+[^art_128a-1]: Introdotto dal n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+
 ###### 3. Invariabilità dei termini
 
 ###### Art. 129
@@ -1419,16 +1437,21 @@ Prescritto il credito principale, sono insieme prescritti gli interessi e le alt
 - 3bis. [^art_134-3] per i crediti fra i partner durante l’unione domestica registrata;
 - 4. [^art_134-4] per i crediti contro il datore di lavoro dei lavoratori che vivono nella sua economia domestica, durante il tempo del rapporto di lavoro;
 - 5. finché il debitore abbia l’usufrutto del credito;
-- 6. finché sia impossibile di promuovere l’azione davanti un tribunale svizzero.
+- 6. [^art_134-5] finché sia impossibile, per motivi oggettivi, far valere il credito davanti a un tribunale;
+- 7. [^art_134-6] per i crediti dell’ereditando o contro lo stesso, durante la procedura d’inventario;
+- 8. [^art_134-7] durante trattative transattive, una procedura di mediazione o altre procedure di composizione stragiudiziale delle controversie, purché le parti lo convengano per scritto.
 
 <sup>2</sup> Allo spirare del giorno in cui cessano siffatti rapporti, la prescrizione comincia il suo corso, o, se era già cominciata, lo prosegue.
 
 <sup>3</sup> Sono riservate le disposizioni speciali delle leggi sull’esecuzione e sul fallimento.
 
-[^art_134-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^art_134-2]: Nuovo testo giusta il n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^art_134-3]: Introdotto dal n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^art_134-1]: Nuovo testo giusta l’all. n. 1 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^art_134-2]: Nuovo testo giusta l’all. n. 10 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_134-3]: Introdotto dall’all. n. 11 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 [^art_134-4]: Nuovo testo giusta il n. II art. 1 n. 5 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
+[^art_134-5]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^art_134-6]: Introdotta dal n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^art_134-7]: Introdotta dal n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 
 ##### IV. Interruzione della prescrizione
 
@@ -1441,17 +1464,21 @@ La prescrizione è interrotta:
 - 1. mediante riconoscimento del debito per parte del debitore, in ispecie mediante il pagamento di interessi o di acconti e la dazione di pegni o fideiussioni;
 - 2. [^art_135-1] mediante atti di esecuzione, istanza di conciliazione, azione o eccezione davanti a un tribunale statale o arbitrale, nonché mediante insinuazione nel fallimento.
 
-[^art_135-1]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_135-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 ###### 2. Effetti della interruzione fra coobbligati
 
-###### Art. 136
+###### Art. 136[^art_136-1]
 
-<sup>1</sup> L’interruzione rimpetto ad un debitore solidale o ad un condebitore d’una prestazione indivisibile vale anche in confronto degli altri condebitori.
+<sup>1</sup> L’interruzione nei confronti di un debitore solidale o di un condebitore di una prestazione indivisibile vale anche nei confronti degli altri condebitori, purché si fondi su un atto del creditore.
 
-<sup>2</sup> L’interruzione rimpetto al debitore principale vale anche in confronto del suo fideiussore.
+<sup>2</sup> L’interruzione nei confronti del debitore principale vale anche nei confronti del suo fideiussore, purché si fondi su un atto del creditore.
 
-<sup>3</sup> Al contrario l’interruzione rimpetto al fideiussore non vale in confronto del debitore principale.
+<sup>3</sup> Al contrario l’interruzione nei confronti del fideiussore non vale nei confronti del debitore principale.
+
+<sup>4</sup> L’interruzione nei confronti dell’assicuratore vale anche nei confronti del debitore e viceversa, purché sussista un diritto di credito diretto verso l’assicuratore.
+
+[^art_136-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 
 ###### 3. Principio di un nuovo termine
 
@@ -1473,13 +1500,15 @@ La prescrizione è interrotta:
 
 <sup>3</sup> Quando l’interruzione ha luogo mediante insinuazione nel fallimento, la nuova prescrizione comincia dal momento nel quale, a norma della procedura sul fallimento, si può nuovamente far valere il credito.
 
-[^art_138-1]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_138-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
-##### V. …
+##### V. Prescrizione del diritto di regresso
 
 ###### Art. 139[^art_139-1]
 
-[^art_139-1]: Abrogato dal n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Quando più debitori siano responsabili solidalmente, il diritto di regresso del debitore che ha soddisfatto il creditore si prescrive in tre anni dal giorno in cui il debitore ha soddisfatto il creditore e gli è noto il condebitore.
+
+[^art_139-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 
 ##### VI. Credito con pegno mobiliare
 
@@ -1487,15 +1516,23 @@ La prescrizione è interrotta:
 
 L’esistenza di un pegno mobiliare non esclude la prescrizione di un credito, ma, questa verificandosi, non è impedito al creditore di far valere il diritto di pegno.
 
-##### VII. Rinuncia alla prescrizione
+##### VII. Rinuncia all’eccezione di prescrizione
 
 ###### Art. 141
 
-<sup>1</sup> La rinuncia preventiva alla prescrizione è nulla.
+<sup>1</sup> Dall’inizio della prescrizione il debitore può, ogni volta per dieci anni al massimo, rinunciare a eccepire la prescrizione.[^art_141-1]
+
+<sup>1bis</sup> La rinuncia è fatta per scritto. Soltanto l’utilizzatore delle condizioni generali può rinunciare nelle stesse a eccepire la prescrizione.[^art_141-2]
 
 <sup>2</sup> La rinuncia fatta da un debitore solidale non è opponibile agli altri debitori solidali.
 
 <sup>3</sup> Lo stesso vale fra più debitori di una prestazione indivisibile e per il fideiussore in caso di rinuncia fatta dal debitore principale.
+
+<sup>4</sup> La rinuncia fatta dal debitore è opponibile all’assicuratore e viceversa, purché sussista un diritto di credito diretto verso l’assicuratore.[^art_141-3]
+
+[^art_141-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^art_141-2]: Introdotto dal n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^art_141-3]: Introdotto dal n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 
 ##### VIII. Non opponibile d’ufficio
 
@@ -1651,7 +1688,7 @@ La condizione diretta allo scopo di promuovere un atto od una omissione illecita
 
 <sup>3</sup> Se fu pattuita una pena di recesso, colui che la diede può recedere dal contratto perdendo il denaro dato e colui che la ricevette restituendo il doppio.
 
-##### B. …
+##### B. ...
 
 ###### Art. 159[^art_159-1]
 
@@ -1687,7 +1724,7 @@ La condizione diretta allo scopo di promuovere un atto od una omissione illecita
 
 <sup>2</sup> …[^art_162-1]
 
-[^art_162-1]: Abrogato dal n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
+[^art_162-1]: Abrogato dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
 ###### II. Ammontare, nullità e riduzione della pena
 
@@ -1871,15 +1908,15 @@ Rimangono riservate le speciali disposizioni che la legge stabilisce per la tras
 
 <sup>4</sup> L’assunzione del patrimonio o dell’azienda di società commerciali, società cooperative, associazioni, fondazioni o imprese individuali iscritte nel registro di commercio è retta dalle disposizioni della legge del 3 ottobre 2003[^art_181-2] sulla fusione.[^art_181-3]
 
-[^art_181-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
+[^art_181-1]: Nuovo testo giusta l’all. n. 2 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 [^art_181-2]: RS 221.301
-[^art_181-3]: Introdotto dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione (RU 2004 2617; FF 2000 3765). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^art_181-3]: Introdotto dall’all. n. 2 della LF del 3 ott. 2003 sulla fusione (RU 2004 2617; FF 2000 3765). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 
-##### VI. …
+##### VI. ...
 
 ###### Art. 182[^art_182-1]
 
-[^art_182-1]: Abrogato dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
+[^art_182-1]: Abrogato dall’all. n. 2 della LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 
 ##### VII. Divisione ereditaria: vendita di fondi
 
@@ -1991,7 +2028,7 @@ Salvo patto od uso contrario, le spese della consegna e particolarmente quelle d
 
 <sup>2</sup> Quando si sia omessa la denuncia della lite, e ciò non sia imputabile al venditore, questi è prosciolto dall’obbligo della garanzia, in quanto possa provare che la lite avrebbe avuto un esito più favorevole ove gli fosse stata denunciata in tempo.
 
-[^art_193-1]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_193-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^art_193-2]: RS 272
 
 ###### b. Riconoscimento del diritto del terzo senza sentenza
@@ -2379,7 +2416,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### Art. 226*a* a 226*d*[^art_226a-1]
 
-[^art_226a-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Abrogati dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
+[^art_226a-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Abrogati all’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
 ###### Art. 226*e*[^art_226e-1]
 
@@ -2387,15 +2424,15 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### Art. 226*f* a 226*k*[^art_226f-1]
 
-[^art_226f-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Abrogati dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
+[^art_226f-1]: Introdotti dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Abrogati dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
 ###### Art. 226*l*[^art_226l-1]
 
-[^art_226l-1]: Introdotto dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^art_226l-1]: Introdotto dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### Art. 226*m*[^art_226m-1]
 
-[^art_226m-1]: Introdotto dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice. Abrogato dal n. II 1 dell’all. 2 alla LF del 23 mar. 2001, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
+[^art_226m-1]: Introdotto dal n. I della LF del 23 mar. 1962 (RU 1962 1085; FF 1962 593). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice. Abrogato dall’all. 2 n. II 2 della LF del 23 mar. 2001, con effetto dal 1° gen. 2003 (RU 2002 3846; FF 1999 2697).
 
 ###### Art. 227[^art_227-1]
 
@@ -2519,8 +2556,8 @@ Ove la cosa permutata venga evitta o restituita pei suoi difetti, la parte danne
 
 <sup>3</sup> …[^art_240-2]
 
-[^art_240-1]: Nuovo testo giusta il n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^art_240-2]: Abrogato dal n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_240-1]: Nuovo testo giusta l’all. n. 10 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_240-2]: Abrogato dall’all. n. 10 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ##### II. Del donatario
 
@@ -2892,7 +2929,7 @@ Se un terzo fa valere sulla cosa un diritto incompatibile con quello del condutt
 
 La procedura è retta dal CPC[^art_259i-2].
 
-[^art_259i-1]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_259i-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^art_259i-2]: RS 272
 
 ##### H. Migliorie e modificazioni
@@ -3093,7 +3130,7 @@ Il conduttore di una cosa mobile destinata al suo uso privato e locata dal locat
 
 <sup>3</sup> Il presente articolo si applica per analogia ai partner registrati.[^art_266m-1]
 
-[^art_266m-1]: Introdotto dal n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^art_266m-1]: Introdotto dall’all. n. 11 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
 ###### b. Disdetta da parte del locatore
 
@@ -3101,7 +3138,7 @@ Il conduttore di una cosa mobile destinata al suo uso privato e locata dal locat
 
 La disdetta data dal locatore e l’imposizione di un termine di pagamento con comminatoria di disdetta (art. 257*d*) devono essere notificate separatamente al conduttore ed al suo coniuge o al suo partner registrato.
 
-[^art_266n-1]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^art_266n-1]: Nuovo testo giusta l’all. n. 11 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
 ###### 3. Nullità della disdetta
 
@@ -3378,8 +3415,8 @@ Se la decisione di protrazione o le parti non dispongono altrimenti, il condutto
 <sup>5</sup> L’autorità competente, qualora respinga una richiesta del conduttore concernente la contestazione della disdetta, esamina d’ufficio se la locazione possa essere protratta.[^art_273-3]
 
 [^art_273-1]: RS 272
-[^art_273-2]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^art_273-3]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_273-2]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_273-3]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 ##### D. Abitazioni familiari
 
@@ -3391,7 +3428,7 @@ Se la decisione di protrazione o le parti non dispongono altrimenti, il condutto
 
 <sup>3</sup> Il presente articolo si applica per analogia ai partner registrati.[^art_273a-1]
 
-[^art_273a-1]: Introdotto dal n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^art_273a-1]: Introdotto dall’all. n. 11 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
 ##### E. Sublocazione
 
@@ -3409,7 +3446,7 @@ Se la decisione di protrazione o le parti non dispongono altrimenti, il condutto
 
 <sup>2</sup> Le convenzioni contrarie sono nulle.
 
-#### Capo quarto: …
+#### Capo quarto: ...
 
 ### Titolo ottavobis:[^titolo_ottavobis_dell_affitto-1] Dell’affitto
 
@@ -3417,7 +3454,7 @@ Se la decisione di protrazione o le parti non dispongono altrimenti, il condutto
 
 #### Art. 274 a 274*g*[^art_274-1]
 
-[^art_274-1]: Abrogati dal il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_274-1]: Abrogati dall’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 #### A. Definizione e campo d’applicazione
 
@@ -3444,7 +3481,7 @@ Le disposizioni concernenti l’affitto di locali d’abitazione e commerciali s
 <sup>2</sup> Per il resto si applica il presente Codice, ad eccezione delle disposizioni concernenti l’affitto di locali d’abitazione e commerciali.[^art_276a-2]
 
 [^art_276a-1]: RS 221.213.2
-[^art_276a-2]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_276a-2]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 #### B. Inventario
 
@@ -3739,7 +3776,7 @@ Per il fitto annuale scaduto e per quello in corso il locatore di locali commerc
 
 La procedura è retta dal CPC[^art_301-2].
 
-[^art_301-1]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_301-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^art_301-2]: RS 272
 
 #### R. Affitto di bestiame e soccida
@@ -4076,7 +4113,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>4</sup> Alle disposizioni precedenti può essere derogato mediante accordo scritto, contratto normale o contratto collettivo, che sancisca un ordinamento almeno equivalente per il lavoratore.
 
-[^art_324a-1]: Nuovo testo giusta il n. 1 dell’all. alla LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
+[^art_324a-1]: Nuovo testo giusta l’all. n. 1 della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 
 ###### b. Eccezioni
 
@@ -4088,7 +4125,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>3</sup> Se le prestazioni assicurative sono versate solo dopo un periodo di attesa, il datore di lavoro deve versare durante questo periodo almeno i quattro quinti del salario.[^art_324b-1]
 
-[^art_324b-1]: Introdotto dal n. 12 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art. 1 cpv. 1; FF 1976 III 155).
+[^art_324b-1]: Introdotto dall’all. n. 12 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art. 1 cpv. 1; FF 1976 III 155).
 
 ###### IV. Cessione e costituzione in pegno di crediti
 
@@ -4155,7 +4192,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>3</sup> …[^art_327b-1]
 
-[^art_327b-1]: Abrogato dal n. 12 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, con effetto dal 1° gen. 1984 (RU 1982 1676 1724; FF 1976 III 155).
+[^art_327b-1]: Abrogato dall’all. n. 12 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, con effetto dal 1° gen. 1984 (RU 1982 1676 1724; FF 1976 III 155).
 
 ###### c. Esigibilità
 
@@ -4175,8 +4212,8 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>2</sup> Egli deve prendere i provvedimenti realizzabili secondo lo stato della tecnica ed adeguati alle condizioni dell’azienda o dell’economia domestica, che l’esperienza ha dimostrato necessari per la tutela della vita, della salute e dell’integrità personale del lavoratore, in quanto il singolo rapporto di lavoro e la natura del lavoro consentano equamente di pretenderlo.[^art_328-2]
 
-[^art_328-1]: Per. introdotto dal n. 3 dell’all. alla LF del 24 mar. 1995 sulla parità dei sessi, in vigore dal 1° lug. 1996 (RU 1996 1498; FF 1993 I 987).
-[^art_328-2]: Nuovo testo giusta il n. 3 dell’all. alla LF del 24 mar. 1995 sulla parità dei sessi, in vigore dal 1° lug. 1996 (RU 1996 1498; FF 1993 I 987).
+[^art_328-1]: Per. introdotto dall’all. n. 3 della LF del 24 mar. 1995 sulla parità dei sessi, in vigore dal 1° lug. 1996 (RU 1996 1498; FF 1993 I 987).
+[^art_328-2]: Nuovo testo giusta l’all. n. 3 della LF del 24 mar. 1995 sulla parità dei sessi, in vigore dal 1° lug. 1996 (RU 1996 1498; FF 1993 I 987).
 
 ###### 2. Nella comunione domestica
 
@@ -4194,7 +4231,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in quanto si riferiscano all’idoneità lavorativa o siano necessari all’esecuzione del contratto di lavoro. Inoltre, sono applicabili le disposizioni della legge federale del 19 giugno 1992[^art_328b-3] sulla protezione dei dati.
 
-[^art_328b-1]: Introdotto dal n. 2 dall’all. della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RU 1993 1945, FF 1988 II 353).
+[^art_328b-1]: Introdotto dall’all. n. 2 della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RU 1993 1945, FF 1988 II 353).
 [^art_328b-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
 [^art_328b-3]: RS 235.1
 
@@ -4242,7 +4279,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 [^art_329b-1]: Nuovo testo giusta l’art. 117 della L del 25 giu. 1982 sull’assicurazione contro la disoccupazione, in vigore dal 1° gen. 1984 (RU 1982 2184 1983 1204; FF 1980 III 469).
 [^art_329b-2]: Nuovo testo giusta l’art. 13 della L del 6 ott. 1989 sulle attività giovanili, in vigore dal 1° gen. 1991 (RU 1990 2007; FF 1988 I 641).
 [^art_329b-3]: RS 834.1
-[^art_329b-4]: Nuovo testo giusta il n. 1 dell’all. alla LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
+[^art_329b-4]: Nuovo testo giusta l’all. n. 1 della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 [^art_329b-5]: Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° lug. 1984 (RU 1984 580; FF 1982 III 161).
 
 ###### c. Continuità e data
@@ -4278,7 +4315,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 <sup>4</sup> A richiesta del datore di lavoro, il lavoratore deve fornire la prova delle sue attività e funzioni giovanili extrascolastiche.
 
 [^art_329e-1]: Introdotto dall’art. 13 della L del 6 ott. 1989 sulle attività giovanili, in vigore dal 1° gen. 1991 (RU 1990 2007; FF 1988 I 641).
-[^art_329e-2]: Nuovo testo giusta il n. 9 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^art_329e-2]: Nuovo testo giusta l’all. n. 9 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 
 ###### 4. Congedo di maternità
 
@@ -4286,7 +4323,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 
 Dopo il parto la lavoratrice ha diritto a un congedo di maternità di almeno 14 settimane.
 
-[^art_329f-1]: Introdotto dal n. 1 dell’all. alla LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
+[^art_329f-1]: Introdotto dall’all. n. 1 della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 
 ###### IX. Altri obblighi
 
@@ -4342,7 +4379,7 @@ Dopo il parto la lavoratrice ha diritto a un congedo di maternità di almeno 14 
 
 <sup>5</sup> Su richiesta, il datore di lavoro deve fornire all’Ufficio centrale del 2° pilastro i dati di cui dispone adatti a reperire gli aventi diritto di averi dimenticati o gli istituti che gestiscono simili averi.[^art_331-2]
 
-[^art_331-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2431).
+[^art_331-1]: Nuovo testo giusta l’all. n. 2 della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2416).
 [^art_331-2]: Introdotto giusta il n. II 2 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 (RU 1999 1384; FF 1998 4409)
 
 ###### II. Inizio e fine della previdenza
@@ -4355,7 +4392,7 @@ Dopo il parto la lavoratrice ha diritto a un congedo di maternità di almeno 14 
 
 <sup>3</sup> L’istituzione di previdenza può esigere dall’assicurato contributi di rischio per la previdenza mantenuta dopo la fine del rapporto di previdenza.
 
-[^art_331a-1]: Nuovo testo giusta il n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
+[^art_331a-1]: Nuovo testo giusta l’all. n. 2 della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
 
 ###### III. Cessione e costituzione in pegno
 
@@ -4363,7 +4400,7 @@ Dopo il parto la lavoratrice ha diritto a un congedo di maternità di almeno 14 
 
 Il credito in prestazioni di previdenza future non può validamente essere ceduto né costituito in pegno prima di essere esigibile.
 
-[^art_331b-1]: Nuovo testo giusta il n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
+[^art_331b-1]: Nuovo testo giusta l’all. n. 2 della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
 
 ###### IV. Riserve per motivi di salute
 
@@ -4371,7 +4408,7 @@ Il credito in prestazioni di previdenza future non può validamente essere cedut
 
 Gli istituti di previdenza possono applicare riserve per motivi di salute per quanto concerne i rischi morte e invalidità. La durata di tali riserve non può superare i cinque anni.
 
-[^art_331c-1]: Nuovo testo giusta il n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
+[^art_331c-1]: Nuovo testo giusta l’all. n. 2 della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
 
 ###### V. Promozione della proprietà d’abitazioni
 
@@ -4397,10 +4434,10 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 - b. le condizioni da soddisfare per costituire in pegno quote di partecipazione a una cooperativa di costruzione di abitazioni o forme analoghe di partecipazione.
 
 [^art_331d-1]: Introdotto dal n. II della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995(RU 1994 3272; FF 1992 VI 209).
-[^art_331d-2]: Nuovo testo del per. giusta il n. 1 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^art_331d-3]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^art_331d-2]: Nuovo testo del per. giusta l’all. n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^art_331d-3]: Nuovo testo giusta l’all. n. 11 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 [^art_331d-4]: RS 831.40
-[^art_331d-5]: Nuovo testo giusta il n. 1 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^art_331d-5]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 
 ###### 2. Prelievo anticipato
 
@@ -4423,13 +4460,13 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 <sup>8</sup> Sono inoltre applicabili gli articoli 30*d*, 30*e*, 30*g* e 83*a* della legge federale del 25 giugno 1982[^art_331e-7] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.[^art_331e-8]
 
 [^art_331e-1]: Introdotto dal n. II della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 3272 2378; FF 1992 VI 209).
-[^art_331e-2]: Nuovo testo giusta il n. 1 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^art_331e-2]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 [^art_331e-3]: RS 210
 [^art_331e-4]: RS 272
 [^art_331e-5]: RS 831.42
-[^art_331e-6]: Nuovo testo giusta il n. 1 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^art_331e-6]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 [^art_331e-7]: RS 831.40
-[^art_331e-8]: Nuovo testo giusta il n. 1 dell’all. alla LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^art_331e-8]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 
 ###### 3. Restrizioni in caso di copertura insufficiente dell’istituto di previdenza
 
@@ -4439,7 +4476,7 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 <sup>2</sup> Il Consiglio federale stabilisce le condizioni per le restrizioni di cui al capoverso 1 e ne determina l’entità.
 
-[^art_331f-1]: Introdotto dal n. 2 dell’all. della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^art_331f-1]: Introdotto dall’all. n. 2 della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
 
 ##### E. Diritti sulle invenzioni e sui design
 
@@ -4453,11 +4490,11 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 <sup>4</sup> Se l’invenzione o il design non sono lasciati al lavoratore, il datore di lavoro deve pagargli uno speciale equo compenso, determinato tenendo conto di tutte le circostanze, segnatamente il valore economico dell’invenzione rispettivamente del design, la cooperazione del datore di lavoro e dei suoi ausiliari, l’impiego degli impianti aziendali e le spese sopportate dal lavoratore nonché la sua situazione nell’azienda.
 
-[^art_332-1]: Nuovo testo giusta il n. II 1 dell’all. alla L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 (RU 2002 1456; FF 2000 2432).
+[^art_332-1]: Nuovo testo giusta l’all. n. II 1 della L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 (RU 2002 1456; FF 2000 2432).
 
 ###### Art. 332*a*[^art_332a-1]
 
-[^art_332a-1]: Abrogato dal n. II 1 dell’all. alla L del 5 ott. 2001 sul design, con effetto dal 1° lug. 2002 (RU 2002 1456; FF 2000 2432).
+[^art_332a-1]: Abrogato dall’all. n. II 1 della L del 5 ott. 2001 sul design, con effetto dal 1° lug. 2002 (RU 2002 1456; FF 2000 2432).
 
 ##### F. Trasferimento del rapporto di lavoro
 
@@ -4497,7 +4534,7 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 Se l’azienda o una parte di essa è trasferita a un terzo nel corso di una moratoria concordataria a seguito di un fallimento o di un concordato con abbandono dell’attivo, il rapporto di lavoro passa con tutti i diritti e gli obblighi all’acquirente se tale trasferimento è stato concordato con l’acquirente e il lavoratore non vi si oppone. Per il resto si applicano per analogia gli articoli333, eccettuato il capoverso3, e 333*a*.
 
-[^art_333b-1]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+[^art_333b-1]: Introdotto dall’all. della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
 
 ##### G. Fine del rapporto di lavoro
 
@@ -4582,7 +4619,7 @@ Per licenziamento collettivo si intendono le disdette date in un’azienda dal d
 <sup>2</sup> Esse non si applicano in caso di cessazione dell’attività dell’azienda a seguito di decisione giudiziaria nonché in caso di licenziamenti collettivi a seguito di un fallimento o di un concordato con abbandono dell’attivo.[^art_335e-2]
 
 [^art_335e-1]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1993 804; FF 1993 I 609).
-[^art_335e-2]: Nuovo testo l’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+[^art_335e-2]: Nuovo testo giusta l’all. della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
 
 ###### 3. Consultazione dei lavoratori
 
@@ -4627,7 +4664,7 @@ Per licenziamento collettivo si intendono le disdette date in un’azienda dal d
 
 <sup>2</sup> Il piano sociale non deve compromettere la sopravvivenza dell’azienda.
 
-[^art_335h-1]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+[^art_335h-1]: Introdotto dall’all. della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
 
 ###### b. Obbligo di negoziazione
 
@@ -4648,7 +4685,7 @@ Per licenziamento collettivo si intendono le disdette date in un’azienda dal d
 
 <sup>4</sup> Le associazioni dei lavoratori, i rappresentanti dei lavoratori o i lavoratori stessi possono far capo a periti durante le trattative. I periti sono tenuti al segreto nei confronti di persone estranee all’azienda.
 
-[^art_335i-1]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+[^art_335i-1]: Introdotto dall’all. della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
 
 ###### c. Elaborazione da parte di un tribunale arbitrale
 
@@ -4658,7 +4695,7 @@ Per licenziamento collettivo si intendono le disdette date in un’azienda dal d
 
 <sup>2</sup> Il tribunale arbitrale stabilisce un piano sociale mediante lodo vincolante.
 
-[^art_335j-1]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+[^art_335j-1]: Introdotto dall’all. della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
 
 ###### d. Durante un fallimento o una procedura concordataria
 
@@ -4666,7 +4703,7 @@ Per licenziamento collettivo si intendono le disdette date in un’azienda dal d
 
 Le disposizioni sul piano sociale (art. 335*h*–335*j*) non si applicano ai licenziamenti collettivi operati durante un fallimento o una procedura concordataria conclusa con un concordato.
 
-[^art_335k-1]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+[^art_335k-1]: Introdotto dall’all. della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
 
 ###### III. Protezione dalla disdetta
 
@@ -4693,7 +4730,7 @@ Le disposizioni sul piano sociale (art. 335*h*–335*j*) non si applicano ai lic
 <sup>3</sup> Nei casi previsti dal capoverso 2 lettera b, la tutela dei rappresentanti dei lavoratori il cui mandato sia cessato in seguito al trasferimento del rapporto di lavoro (art. 333) continua fino al momento in cui il mandato sarebbe cessato se non fosse sopravvenuto il trasferimento del rapporto di lavoro.[^art_336-4]
 
 [^art_336-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472; FF 1984 II 494).
-[^art_336-2]: Nuovo testo giusta il n. 3 dell’all. alla LF del 6 ott. 1995 sul servizio civile sostitutivo, in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
+[^art_336-2]: Nuovo testo giusta l’all. n. 3 della LF del 6 ott. 1995 sul servizio civile sostitutivo, in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
 [^art_336-3]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1993 804; FF 1993 I 609).
 [^art_336-4]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1993 804; FF 1993 I 609).
 
@@ -4738,7 +4775,7 @@ Le disposizioni sul piano sociale (art. 335*h*–335*j*) non si applicano ai lic
 <sup>3</sup> Se per la cessazione di un rapporto di lavoro vale un giorno fisso, come la fine di un mese o di una settimana lavorativa, che non coincide con la scadenza del termine prorogato di disdetta, questo è protratto sino al giorno fisso immediatamente successivo.
 
 [^art_336c-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472; FF 1984 II 494).
-[^art_336c-2]: Nuovo testo giusta il n. 3 dell’all. alla LF del 6 ott. 1995 sul servizio civile sostitutivo, in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
+[^art_336c-2]: Nuovo testo giusta l’all. n. 3 della LF del 6 ott. 1995 sul servizio civile sostitutivo, in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
 [^art_336c-3]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
 
 ###### b. da parte del lavoratore
@@ -4820,7 +4857,7 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 <sup>2</sup> Tuttavia, il datore di lavoro deve pagare il salario per un altro mese a contare dal giorno della morte e, se il rapporto di lavoro è durato più di cinque anni, per due altri mesi sempreché il lavoratore lasci il coniuge, il partner registrato o figli minorenni o, in mancanza di questi eredi, altre persone verso le quali egli adempiva un obbligo di assistenza.[^art_338-1]
 
-[^art_338-1]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^art_338-1]: Nuovo testo giusta l’all. n. 11 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
 ###### 2. Morte del datore di lavoro
 
@@ -4862,7 +4899,7 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 <sup>2</sup> Se il lavoratore muore durante il rapporto di lavoro, l’indennità deve essere pagata al coniuge superstite, al partner registrato superstite o ai figli minorenni o, in mancanza di questi eredi, alle altre persone verso le quali il lavoratore adempiva un obbligo di assistenza.[^art_339b-1]
 
-[^art_339b-1]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^art_339b-1]: Nuovo testo giusta l’all. n. 11 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
 ###### b. Importo ed esigibilità
 
@@ -4884,7 +4921,7 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 <sup>2</sup> Il datore di lavoro non deve alcuna indennità neppure nella misura in cui s’impegni a pagare al lavoratore future prestazioni previdenziali o gliele assicuri attraverso un terzo.
 
-[^art_339d-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1983 797 827 art. 1 cpv. 1; FF 1976 I 113).
+[^art_339d-1]: Nuovo testo giusta l’all. n. 2 della LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1983 797 827 art. 1 cpv. 1; FF 1976 I 113).
 
 ###### VII. Divieto di concorrenza
 
@@ -4947,11 +4984,11 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 ##### A.[^a_del_contratto_di_tirocinio-1] Del contratto di tirocinio
 
-[^a_del_contratto_di_tirocinio-1]: Nuovo testo giusta il n. II 3 dell’all. alla LF del 13 dic. 2002 sulla formazione professionale, in vigore dal 1° gen. 2004 (RU 2003 4557; FF 2000 4957).
+[^a_del_contratto_di_tirocinio-1]: Nuovo testo giusta l’all. n. II 3 della LF del 13 dic. 2002 sulla formazione professionale, in vigore dal 1° gen. 2004 (RU 2003 4557; FF 2000 4957).
 
 ###### Art. 343[^art_343-1]
 
-[^art_343-1]: Abrogato dal n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_343-1]: Abrogato dall’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 ###### I. Definizione e formazione
 
@@ -5366,7 +5403,7 @@ Il diritto imperativo federale e cantonale prevale sul contratto collettivo; non
 
 <sup>3</sup> Qualora le disposizioni sul salario minimo di un contratto normale di lavoro secondo il capoverso 1 siano ripetutamente violate o vi sia motivo di credere che al termine della durata di validità del contratto normale di lavoro possano verificarsi nuovi abusi secondo il capoverso 1, l’autorità competente può prolungare a tempo determinato la durata di validità del contratto normale di lavoro su proposta della Commissione tripartita di cui all’articolo 360*b*.[^art_360a-2]
 
-[^art_360a-1]: Introdotto dal n. 2 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° lug. 2004 (RU 2003 1370; FF 1999 5092).
+[^art_360a-1]: Introdotto dall’all. n. 2 della LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° lug. 2004 (RU 2003 1370; FF 1999 5092).
 [^art_360a-2]: Introdotto dal n. II della LF del 30 set. 2016, in vigore dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
 
 ###### 2. Commissioni tripartite
@@ -5385,7 +5422,7 @@ Il diritto imperativo federale e cantonale prevale sul contratto collettivo; non
 
 <sup>6</sup> Se necessario per l’esecuzione delle loro inchieste, le Commissioni tripartite che ne fanno domanda ricevono dall’Ufficio federale di statistica i dati personali contenuti in contratti collettivi di impresa.[^art_360b-2]
 
-[^art_360b-1]: Introdotto dal n. 2 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2003 (RU 2003 1370; FF 1999 5092).
+[^art_360b-1]: Introdotto dall’all. n. 2 della LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2003 (RU 2003 1370; FF 1999 5092).
 [^art_360b-2]: Introdotto dall’art. 2 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979; FF 2004 5203 5863).
 
 ###### 3. Segreto d’ufficio
@@ -5396,7 +5433,7 @@ Il diritto imperativo federale e cantonale prevale sul contratto collettivo; non
 
 <sup>2</sup> Tale obbligo sussiste anche dopo aver dimissionato dalla Commissione tripartita.
 
-[^art_360c-1]: Introdotto dal n. 2 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2003 (RU 2003 1370; FF 1999 5092).
+[^art_360c-1]: Introdotto dall’all. n. 2 della LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2003 (RU 2003 1370; FF 1999 5092).
 
 ###### 4. Effetti
 
@@ -5406,7 +5443,7 @@ Il diritto imperativo federale e cantonale prevale sul contratto collettivo; non
 
 <sup>2</sup> Non può essere derogato a svantaggio del lavoratore, mediante accordo, al contratto normale di lavoro di cui all’articolo 360*a*.
 
-[^art_360d-1]: Introdotto dal n. 2 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° lug. 2004 (RU 2003 1370; FF 1999 5092).
+[^art_360d-1]: Introdotto dall’all. n. 2 della LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° lug. 2004 (RU 2003 1370; FF 1999 5092).
 
 ###### 5. Azione delle associazioni
 
@@ -5414,7 +5451,7 @@ Il diritto imperativo federale e cantonale prevale sul contratto collettivo; non
 
 Le associazioni dei datori di lavoro e dei lavoratori sono legittimate ad adire l’autorità giudiziaria per accertare se il datore di lavoro adempie il contratto normale di lavoro previsto nell’articolo 360*a*.
 
-[^art_360e-1]: Introdotto dal n. 2 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° lug. 2004 (RU 2003 1370; FF 1999 5092).
+[^art_360e-1]: Introdotto dall’all. n. 2 della LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° lug. 2004 (RU 2003 1370; FF 1999 5092).
 
 ###### 6. Notifica
 
@@ -5422,7 +5459,7 @@ Le associazioni dei datori di lavoro e dei lavoratori sono legittimate ad adire 
 
 Se stabilisce un contratto normale di lavoro in applicazione dell’articolo 360*a*, il Cantone ne notifica un esemplare all’ufficio federale[^art_360f-2] competente.
 
-[^art_360f-1]: Introdotto dal n. 2 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° lug. 2004 (RU 2003 1370; FF 1999 5092).
+[^art_360f-1]: Introdotto dall’all. n. 2 della LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° lug. 2004 (RU 2003 1370; FF 1999 5092).
 [^art_360f-2]: Attualmente la Segreteria di Stato dell’economia (SECO).
 
 #### Capo quarto: Disposizioni imperative
@@ -5493,9 +5530,9 @@ articolo 350*a* capoverso 2 (obbligo di restituzione).[^art_361-4]
 
 <sup>2</sup> Sono nulli gli accordi e le clausole di contratti normali e contratti collettivi di lavoro deroganti alle disposizioni surriferite a svantaggio del datore di lavoro o del lavoratore.
 
-[^art_361-1]: Abrogato dal n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
-[^art_361-2]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
-[^art_361-3]: Rinvio stralciato giusta il n. 5 dell’all. della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^art_361-1]: Abrogato dall’all. n. 2 della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
+[^art_361-2]: Introdotto dall’all. della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+[^art_361-3]: Rinvio stralciato giusta l’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 [^art_361-4]: Nuovo testo giusta il n. I della LF del 18 mar 1988, in vigore dal 1° gen. 1989 (RU 1988 1472; FF 1984 II 494).
 
 ##### B. Disposizioni inderogabili a svantaggio del lavoratore
@@ -5616,13 +5653,13 @@ articolo 353*b* capoverso 1 (salario in caso di impedimento al lavoro).[^art_362
 
 <sup>2</sup> Sono nulli gli accordi e le clausole di contratti normali e contratti collettivi di lavoro deroganti alle disposizioni surriferite a svantaggio del lavoratore.
 
-[^art_362-1]: Introdotto dal n. 2 dell’all. della LF del 19 giu. 1993 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RU 1993 1945, FF 1988 II 353).
+[^art_362-1]: Introdotto dall’all. n. 2 della LF del 19 giu. 1993 sulla protezione dei dati, in vigore dal 1° lug. 1993 (RU 1993 1945, FF 1988 II 353).
 [^art_362-2]: Nuovo testo giusta l’art. 13 della L del 6 ott. 1989 sulle attività giovanili, in vigore dal 1° gen. 1991 (RU 1990 2007; FF 1988 I 641).
-[^art_362-3]: Introdotto dal n. 1 dell’all. alla LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
-[^art_362-4]: Nuovo testo giusta il n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
-[^art_362-5]: Abrogato dal n. 2 dell’all. della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
-[^art_362-6]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
-[^art_362-7]: Introdotto dall’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+[^art_362-3]: Introdotto dall’all. n. 1 della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
+[^art_362-4]: Nuovo testo giusta l’all. n. 2 della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
+[^art_362-5]: Abrogato dall’all. n. 2 della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
+[^art_362-6]: Introdotto dall’all. della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+[^art_362-7]: Introdotto dall’all. della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
 [^art_362-8]: Ora: del datore di lavoro.
 [^art_362-9]: Nuovo testo giusta il n. I del DF del 18 mar. 1988, in vigore dal 1° gen. 1989 (RU 1988 1472; FF 1984 II 494).
 
@@ -5949,7 +5986,7 @@ Se il mandato concerne affari che il mandatario tratta in forza di nomina offici
 
 <sup>3</sup> Il mandatario abbisogna di una speciale autorizzazione per fare transazioni, accettare arbitrati, contrarre obbligazioni cambiarie, alienare o vincolare fondi e fare donazioni.[^art_396-1]
 
-[^art_396-1]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_396-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 ###### II. Obblighi del mandatario
 
@@ -5967,7 +6004,7 @@ Se il mandato concerne affari che il mandatario tratta in forza di nomina offici
 
 Se il mandante è presumibilmente affetto da durevole incapacità di discernimento, il mandatario ne avvisa l’autorità di protezione degli adulti del domicilio del mandante, a condizione che tale avviso appaia adeguato a tutelarne gli interessi.
 
-[^art_397a-1]: Introdotto dal n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_397a-1]: Introdotto dall’all. n. 10 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### 2. Responsabilità per fedele esecuzione
 
@@ -6047,7 +6084,7 @@ Se il mandante è presumibilmente affetto da durevole incapacità di discernimen
 
 <sup>2</sup> Qualora però la cessazione del mandato ponesse in pericolo gli interessi del mandante, il mandatario, il suo erede o il suo rappresentante sono tenuti a provvedere alla continuazione dell’affare medesimo, finché il mandante, il suo erede o il suo rappresentante si trovino in condizioni di provvedervi direttamente.
 
-[^art_405-1]: Nuovo testo giusta il n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_405-1]: Nuovo testo giusta l’all. n. 10 della alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### II. Effetti della cessazione
 
@@ -6057,7 +6094,7 @@ Riguardo a ciò che il mandatario ha fatto prima che gli fosse nota la cessazion
 
 #### Capo primobis:[^capo_primobis_del_mandato_di_mediazione_-1] <br>Del mandato di mediazione matrimoniale o di ricerca di partner
 
-[^capo_primobis_del_mandato_di_mediazione_-1]: Introdotto dal n. 2 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^capo_primobis_del_mandato_di_mediazione_-1]: Introdotto dall’all. n. 2 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
 
 ##### A. Definizione e diritto applicabile
 
@@ -6216,11 +6253,11 @@ Se l’importo della mercede non è determinato, questa è dovuta secondo la tar
 
 Ove il mediatore, contrariamente ai patti, avesse agito anche nell’interesse dell’altra parte, o contrariamente alle norme della buona fede si fosse fatto promettere anche dalla medesima una ricompensa, egli non potrà pretendere dal suo mandante né la mercede né il rimborso delle spese.
 
-###### IV. …
+###### IV. ...
 
 ###### Art. 416[^art_416-1]
 
-[^art_416-1]: Abrogato dal n. 2 dell’all. della LF del 26 giu. 1998, con effetto dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^art_416-1]: Abrogato dall’all. n. 2 della LF del 26 giu. 1998, con effetto dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
 
 ###### V. Riduzione
 
@@ -6260,7 +6297,7 @@ Se per indicare l’occasione di conchiudere un contratto individuale di lavoro 
 
 <sup>2</sup> …[^art_418b-1]
 
-[^art_418b-1]: Abrogato dal n. I lett. b dell’all. alla LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
+[^art_418b-1]: Abrogato dall’all.n. I lett. b della LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
 
 ##### B. Obblighi dell’agente
 
@@ -6777,7 +6814,7 @@ Il vetturale deve, non appena arrivare le merci, darne notizia al destinatario.
 
 <sup>3</sup> Sono riservate le disposizioni speciali sui contratti di trasporto con i fornitori di servizi postali, con le ferrovie e con i battelli a vapore.[^art_455-1]
 
-[^art_455-1]: Nuovo testo giusta il n. II 2 dell’all. alla L del 7 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
+[^art_455-1]: Nuovo testo giusta l’all. n. II 2 della L del 7 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
 
 #### D. Cooperazione d’una pubblica impresa di trasporto
 
@@ -6843,7 +6880,7 @@ Lo spedizioniere, che ricorre ad una pubblica impresa di trasporto per eseguire 
 
 <sup>2</sup> L’agente di negozio però non può firmare cambiali, contrarre mutui o stare in giudizio, ove non gli sia stata conferita siffatta speciale facoltà.
 
-#### C. …
+#### C. ...
 
 ##### Art. 463[^art_463-1]
 
@@ -6913,7 +6950,7 @@ Se l’assegnato rifiuta il pagamento richiestogli dall’assegnatario, gli dich
 
 <sup>3</sup> Colla dichiarazione di fallimento dell’assegnante si ritiene revocato l’assegno non ancora accettato.
 
-[^art_470-1]: Introdotto dal n. 3 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° ott. 2009 (RU 2009 3577; FF 2006 8533).
+[^art_470-1]: Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° ott. 2009 (RU 2009 3577; FF 2006 8533).
 
 #### D. Assegno nelle cartevalori
 
@@ -7152,7 +7189,7 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 <sup>4</sup> Il presente articolo si applica per analogia ai partner registrati.[^art_494-2]
 
 [^art_494-1]: Abrogato dal n. I della LF del 17 giu. 2005 (Fideiussione. Consenso del coniuge), con effetto dal 1° dic. 2005 (RU 2005 5097; FF 2004 4383 4393).
-[^art_494-2]: Nuovo testo giusta il n. 11 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^art_494-2]: Nuovo testo giusta l’all. n. 11 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
 #### B. Oggetto
 
@@ -7412,7 +7449,7 @@ Il fideiussore può esigere garanzie dal debitore principale e, se il debito è 
 
 I giochi d’azzardo nelle case da gioco danno luogo a pretese deducibili in giudizio per quanto la casa da gioco sia stata approvata dall’autorità competente.
 
-[^art_515a-1]: Introdotto dal n. 5 dell’all. della LF del 18 dic. 1998 sulle case da gioco, in vigore dal 1° apr. 2000 (RU 2000 677; FF 1997 III 129).
+[^art_515a-1]: Introdotto dall’all. n. 5 della LF del 18 dic. 1998 sulle case da gioco, in vigore dal 1° apr. 2000 (RU 2000 677; FF 1997 III 129).
 
 ### Titolo ventesimosecondo: <br>Della rendita vitalizia e del vitalizio
 
@@ -7454,7 +7491,7 @@ Per la validità del contratto di rendita vitalizia si richiede l’atto scritto
 
 <sup>2</sup> …[^art_519-1]
 
-[^art_519-1]: Abrogato dal n. 6 dell’all. alla LF del 16 dic. 1995, con effetto dal 1° gen. 1997 (RU 1995 1227 ; FF 1991 III 1).
+[^art_519-1]: Abrogato dall’all. n. 6 della LF del 16 dic. 1995, con effetto dal 1° gen. 1997 (RU 1995 1227 ; FF 1991 III 1).
 
 ##### IV. Rendite vitalizie secondo la legge sul contratto di assicurazione
 
@@ -7714,7 +7751,7 @@ Nessun socio può fare per proprio conto affari, che possano frustrare o pregiud
 
 <sup>2</sup> Per motivi gravi, lo scioglimento d’una società può domandarsi anche prima dello spirare del termine convenuto, e senza preavviso quando la società sia stipulata per un tempo indeterminato.
 
-[^art_545-1]: Nuovo testo giusta il n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_545-1]: Nuovo testo giusta l’all. n. 10 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### 2. Società a tempo indeterminato
 
@@ -8356,7 +8393,7 @@ Nel fallimento dell’accomandante non spetta né ai creditori della società n�
 
 <sup>2</sup> Qualora un accomandante sia dichiarato in fallimento o sia pignorata la quota che gli spetta nella liquidazione, si applicano per analogia le disposizioni riguardanti il socio della società in nome collettivo. Per contro la società non si scioglie per la morte dell’accomandante né se questi è sottoposto a curatela generale.[^art_619-1]
 
-[^art_619-1]: Nuovo testo del per. giusta il n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_619-1]: Nuovo testo del per. giusta l’all. n. 10 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ### Titolo ventesimosesto: Della società anonima[^titolo_ventesimosesto_della_società_anon-1]
 
@@ -8407,7 +8444,7 @@ Il capitale azionario non può essere inferiore a 100 000 franchi.
 <sup>5</sup> I titoli delle azioni devono essere sottoscritti da almeno un amministratore. La società può stabilire che, anche ove si tratti d’azioni emesse in gran numero, una firma almeno sia autografa.
 
 [^art_622-1]: RS 957.1
-[^art_622-2]: Nuovo testo giusta il n. 3 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^art_622-2]: Nuovo testo giusta l’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
 [^art_622-3]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
 [^art_622-4]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
 [^art_622-5]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
@@ -8427,7 +8464,7 @@ Il capitale azionario non può essere inferiore a 100 000 franchi.
 
 <sup>1</sup> Le azioni possono emettersi solo per il loro valore nominale o per somma superiore. Rimane riservata l’emissione di nuove azioni destinate a sostituire quelle annullate.
 
-<sup>2</sup> e 3 …[^art_624-1]
+<sup>2</sup> e 3 ...[^art_624-1]
 
 [^art_624-1]: Abrogati dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
@@ -8482,7 +8519,7 @@ Non obbligano, se non sono contenute nello statuto, le disposizioni riguardanti:
 
 [^art_627-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 [^art_627-2]: Abrogato dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, con effetto dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
-[^art_627-3]: Introdotto dal n. 3 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^art_627-3]: Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
 [^art_627-4]: RS 957.1
 
 ###### 2. In particolare, conferimenti in natura, assunzione di beni, vantaggi speciali
@@ -8657,7 +8694,7 @@ L’oggetto dei conferimenti in natura e le azioni emesse quale corrispettivo, l
 
 <sup>2</sup> La società acquista la personalità con l’iscrizione, anche se non si verificano le condizioni di questa.
 
-<sup>3</sup> Tuttavia, se, all’atto della costituzione, furono violate disposizioni legali o statutarie sì da porre in grave pericolo o da ledere gravemente gli interessi di creditori o di azionisti, il giudice può, ad istanza d’uno di questi creditori o azionisti, pronunciare lo scioglimento della società. …[^art_643-1]
+<sup>3</sup> Tuttavia, se, all’atto della costituzione, furono violate disposizioni legali o statutarie sì da porre in grave pericolo o da ledere gravemente gli interessi di creditori o di azionisti, il giudice può, ad istanza d’uno di questi creditori o azionisti, pronunciare lo scioglimento della società. ...[^art_643-1]
 
 <sup>4</sup> L’azione si estingue se non è proposta al più tardi entro tre mesi dalla pubblicazione nel *Foglio ufficiale svizzero di commercio.*
 
@@ -8739,7 +8776,7 @@ Ogni deliberazione dell’assemblea generale o del consiglio d’amministrazione
 
 [^art_651-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 [^art_651-2]: RS 952.0
-[^art_651-3]: Introdotto dal n. 1 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+[^art_651-3]: Introdotto dall’all. n. 1 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 
 ###### b. Adeguamento dello statuto
 
@@ -8765,26 +8802,11 @@ Ogni deliberazione dell’assemblea generale o del consiglio d’amministrazione
 
 [^art_652-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 
-###### b. Prospetto d’emissione
+###### b. ...
 
 ###### Art. 652*a*[^art_652a-1]
 
-<sup>1</sup> Qualora nuove azioni siano offerte in sottoscrizione pubblica, la società dà in un prospetto d’emissione ragguagli su:
-
-- 1. il contenuto dell’iscrizione figurante nel registro di commercio, eccettuate le indicazioni concernenti le persone autorizzate a rappresentare la società;
-- 2. l’ammontare attuale e la composizione del capitale azionario, con la menzione del numero, del valore nominale e della specie delle azioni, come pure dei privilegi inerenti a determinate categorie di azioni;
-- 3. le disposizioni statutarie relative all’aumento autorizzato o condizionale del capitale;
-- 4. il numero dei buoni di godimento e il contenuto dei diritti ad essi inerenti;
-- 5. l’ultimo conto annuale e l’ultimo conto di gruppo con la relazione di revisione e, ove questi conti risalgano a più di sei mesi, i conti intermedi;
-- 6. i dividendi pagati negli ultimi cinque anni o dalla costituzione in poi;
-- 7. la deliberazione relativa all’emissione di nuove azioni.
-
-<sup>2</sup> È pubblica ogni offerta di sottoscrizione non rivolta a una cerchia limitata di persone.
-
-<sup>3</sup> Il consiglio d’amministrazione delle società che non dispongono di un ufficio di revisione fa allestire una relazione di revisione da un revisore abilitato e rende conto del risultato della revisione nel prospetto d’emissione.[^art_652a-2]
-
-[^art_652a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^art_652a-2]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^art_652a-1]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1992 733; FF 1983 II 713). Abrogato dall’all. n. 1 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
 
 ###### c. Diritto d’opzione
 
@@ -8887,7 +8909,7 @@ Il consiglio d’amministrazione dà in una relazione scritta ragguagli su:
 
 [^art_653-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 [^art_653-2]: RS 952.0
-[^art_653-3]: Introdotto dal n. 1 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+[^art_653-3]: Introdotto dall’all. n. 1 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 
 ###### 2. Limiti
 
@@ -9322,7 +9344,7 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 [^art_671-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 [^art_671-2]: Abrogato dal n. II 2 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^art_671-3]: Abrogato dal n. II 1 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
+[^art_671-3]: Abrogato dall’all. n. II 1 della LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
 
 ###### 2. Riserva per azioni proprie
 
@@ -9428,7 +9450,7 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 <sup>2</sup> …[^art_679-2]
 
 [^art_679-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^art_679-2]: Abrogato dall’all. alla LF del 21 giu. 2013, con effetto dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
+[^art_679-2]: Abrogato dall’all. della LF del 21 giu. 2013, con effetto dal 1° gen. 2014 (RU 2013 4111; FF 2010 5667).
 
 ##### F. Versamenti degli azionisti
 
@@ -9692,10 +9714,12 @@ Se propone agli azionisti un membro dei suoi organi o altra persona da essa dipe
 
 <sup>2</sup> Se le istruzioni del deponente non sono date tempestivamente, il rappresentante depositario esercita il diritto di voto conformemente alle istruzioni generali del deponente; in difetto di queste segue le proposte del consiglio d’amministrazione.
 
-<sup>3</sup> Sono considerati rappresentanti depositari gli istituti soggetti alla legge federale dell’8 novembre 1934[^art_689d-2] su le banche e le casse di risparmio, come pure gli amministratori professionali di beni.
+<sup>3</sup> Sono considerati rappresentanti depositari gli istituti soggetti alla legge dell’8 novembre 1934[^art_689d-2] sulle banche, come pure gli istituti finanziari soggetti alla legge del 15 giugno 2018[^art_689d-3] sugli istituti finanziari.[^art_689d-4]
 
 [^art_689d-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 [^art_689d-2]: RS 952.0
+[^art_689d-3]: RS 954.1
+[^art_689d-4]: Nuovo testo giusta l’all. n. II 1 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 
 ###### d. Comunicazione
 
@@ -9798,7 +9822,7 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 <sup>4</sup> Il giudice ordina, su richiesta, che i ragguagli siano forniti o la consultazione autorizzata, se sono stati rifiutati in modo ingiustificato.[^art_697-2]
 
 [^art_697-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^art_697-2]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_697-2]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 ###### V. Diritto all’istituzione di una verifica speciale
 
@@ -10080,7 +10104,7 @@ Salvo contraria disposizione della legge o dello statuto, l’assemblea generale
 <sup>3</sup> I titolari di azioni nominative che non abbiano aderito ad una deliberazione concernente la modificazione dello scopo sociale o l’introduzione di azioni con diritto di voto privilegiato non sono vincolati, durante un periodo di sei mesi dalla pubblicazione di questa deliberazione nel «Foglio ufficiale svizzero di commercio», alle limitazioni statutarie della trasferibilità delle azioni.
 
 [^art_704-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^art_704-2]: Nuovo testo giusta il n. 1 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+[^art_704-2]: Nuovo testo giusta l’all. n. 1 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 [^art_704-3]: RS 952.0
 [^art_704-4]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 
@@ -10115,7 +10139,7 @@ La deliberazione dell’assemblea generale di convertire le azioni al portatore 
 - 3. provocano per gli azionisti un’ineguaglianza di trattamento o un pregiudizio non giustificati dallo scopo della società;
 - 4. sopprimono lo scopo lucrativo della società senza il consenso di tutti gli azionisti.[^art_706-1]
 
-<sup>3</sup> e 4 …[^art_706-2]
+<sup>3</sup> e 4 ...[^art_706-2]
 
 <sup>5</sup> L’annullamento per sentenza delle deliberazioni ha effetto per tutti gli azionisti.
 
@@ -10133,7 +10157,7 @@ La deliberazione dell’assemblea generale di convertire le azioni al portatore 
 <sup>3</sup> …[^art_706a-2]
 
 [^art_706a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^art_706a-2]: Abrogato dal n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_706a-2]: Abrogato dall’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 ###### VIII. Nullità
 
@@ -10757,7 +10781,7 @@ Lo scioglimento della società, eccetto che avvenga per fallimento o sentenza de
 
 La società sciolta entra in liquidazione, tranne nei casi di fusione, di scissione o di trasferimento del suo patrimonio a una corporazione di diritto pubblico.
 
-[^art_738-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
+[^art_738-1]: Nuovo testo giusta l’all. n. 2 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 
 ##### B. Scioglimento seguito da liquidazione
 
@@ -10863,11 +10887,11 @@ Terminata la liquidazione, i liquidatori devono notificare all’ufficio del reg
 
 ##### C. Scioglimento senza liquidazione
 
-###### I. …
+###### I. ...
 
 ###### Art. 748 a 750[^art_748-1]
 
-[^art_748-1]: Abrogati dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
+[^art_748-1]: Abrogati dall’all. n. 2 della LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 
 ###### II. Assunzione da parte di una corporazione di diritto pubblico
 
@@ -10883,13 +10907,11 @@ Terminata la liquidazione, i liquidatori devono notificare all’ufficio del reg
 
 ##### A. Fattispecie
 
-###### I. Responsabilità per prospetti d’emissione
+###### I. ...
 
 ###### Art. 752[^art_752-1]
 
-Chiunque, in occasione della costituzione di una società o dell’emissione di azioni, di obbligazioni o di altri titoli abbia, sia intenzionalmente sia per negligenza, cooperato a dare o a diffondere in prospetti d’emissione o documenti analoghi indicazioni inesatte, suscettibili d’indurre in errore o non conformi ai requisiti legali, è responsabile, verso gli acquirenti dei titoli, del danno loro cagionato.
-
-[^art_752-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
+[^art_752-1]: Abrogato dall’all. n. 1 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
 
 ###### II. Responsabilità per la costituzione
 
@@ -10935,7 +10957,7 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 <sup>2</sup> …[^art_756-2]
 
 [^art_756-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^art_756-2]: Abrogato dal n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_756-2]: Abrogato dall’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 ###### II. Pretese nel fallimento
 
@@ -10974,17 +10996,19 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 
 ##### D. Prescrizione
 
-###### Art. 760
+###### Art. 760[^art_760-1]
 
-<sup>1</sup> Le azioni di risarcimento contro le persone responsabili a norma delle precedenti disposizioni si prescrivono in cinque anni dal giorno in cui il danneggiato conobbe il danno e la persona responsabile, e in ogni caso nel termine di dieci anni dal giorno dell’atto che ha causato il danno.
+<sup>1</sup> Le azioni di risarcimento contro le persone responsabili a norma delle precedenti disposizioni si prescrivono in cinque anni dal giorno in cui il danneggiato ha avuto conoscenza del danno e della persona responsabile, ma in ogni caso in dieci anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.
 
-<sup>2</sup> Se l’azione deriva da un atto punibile, a riguardo del quale la legislazione penale stabilisca una prescrizione più lunga, questa si applica anche all’azione civile.
+<sup>2</sup> Se il fatto dannoso commesso dalla persona responsabile costituisce un fatto punibile, l’azione di risarcimento si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, l’azione civile si prescrive al più presto in tre anni dalla comunicazione della sentenza.
+
+[^art_760-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 
 #### Capo settimo: <br>Partecipazione di corporazioni di diritto pubblico
 
 ##### Art. 761[^art_761-1]
 
-[^art_761-1]: Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^art_761-1]: Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ##### Art. 762
 
@@ -11077,7 +11101,7 @@ Le deliberazioni dell’assemblea generale riguardanti il cambiamento dello scop
 
 <sup>3</sup> …[^art_770-1]
 
-[^art_770-1]: Abrogato dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
+[^art_770-1]: Abrogato dall’all. n. 2 della LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 
 #### E. Disdetta
 
@@ -12323,7 +12347,7 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 <sup>4</sup> …[^art_860-1]
 
-[^art_860-1]: Abrogato dal n. II 1 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
+[^art_860-1]: Abrogato dall’all. n. II 1 della LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
 
 ###### 4. Avanzo netto nelle società cooperative di credito
 
@@ -12341,7 +12365,7 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 <sup>1</sup> Lo statuto può in ispecie prevedere la costituzione di fondi destinati a creare ed a sostenere istituzioni di previdenza[^art_862-1] a favore d’impiegati e d’operai dell’impresa o di soci.
 
-<sup>2</sup> a 4 …[^art_862-2]
+<sup>2</sup> a 4 ...[^art_862-2]
 
 [^art_862-1]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393; FF 1958 266).
 [^art_862-2]: Abrogati dal n. I lett. b della LF del 21 mar. 1958, con effetto dal 1° lug. 1958 (RU 1958 393; FF 1958 266).
@@ -12511,7 +12535,9 @@ Non sono valide le disposizioni statutarie che limitano la responsabilità ad un
 
 <sup>1</sup> Le azioni che derivano ai creditori dalla responsabilità personale dei singoli soci possono ancora essere fatte valere da ciascun creditore durante un anno dalla chiusura del fallimento, in quanto non sono già estinte prima a termini di legge.
 
-<sup>2</sup> Il regresso dei soci tra loro si prescrive egualmente in un anno dal momento del pagamento, per il quale è esercitato.
+<sup>2</sup> Il regresso dei soci tra loro si prescrive in tre anni dal momento del pagamento per il quale è esercitato.[^art_878-1]
+
+[^art_878-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 
 #### Capo quinto: Organizzazione della società
 
@@ -12613,7 +12639,7 @@ Nell’assemblea generale o nella votazione per corrispondenza ogni socio ha un 
 
 <sup>2</sup> Per lo scioglimento della società cooperativa e la modificazione del suo statuto è necessario che la maggioranza favorevole sia costituita dai due terzi dei voti emessi. Lo statuto può porre, per siffatte deliberazioni, requisiti anche più rigorosi.[^art_888-1]
 
-[^art_888-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
+[^art_888-1]: Nuovo testo giusta l’all. n. 2 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 
 ###### 2. Aumento delle prestazioni dei soci
 
@@ -12665,7 +12691,7 @@ Nell’assemblea generale o nella votazione per corrispondenza ogni socio ha un 
 
 <sup>2</sup> Non possono essere delegati i poteri dell’assemblea generale riguardanti l’introduzione o l’aggravamento dell’obbligo di eseguire versamenti suppletivi, lo scioglimento della società, la sua fusione, la sua scissione e la trasformazione della sua forma giuridica.[^art_893-1]
 
-[^art_893-1]: Nuovo testo giusta il n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
+[^art_893-1]: Nuovo testo giusta l’all. n. 2 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 
 ##### B. Amministrazione
 
@@ -12679,7 +12705,7 @@ Nell’assemblea generale o nella votazione per corrispondenza ogni socio ha un 
 
 <sup>2</sup> Le persone giuridiche e le società commerciali non possono, anche se soci, essere amministratori, ma sono eleggibili, in luogo d’esse, i loro rappresentanti.
 
-###### 2. …
+###### 2. ...
 
 ###### Art. 895[^art_895-1]
 
@@ -12864,11 +12890,11 @@ Lo scioglimento della società, eccetto che avvenga per fallimento, dev’essere
 
 <sup>5</sup> Qualora lo statuto non disponga diversamente, la destinazione è deliberata dall’assemblea generale.
 
-##### D. …
+##### D. ...
 
 ###### Art. 914[^art_914-1]
 
-[^art_914-1]: Abrogato dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
+[^art_914-1]: Abrogato dall’all. n. 2 della LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 
 ##### E. Assunzione da parte d’una corporazione di diritto pubblico
 
@@ -12908,11 +12934,13 @@ Tutte le persone incaricate dell’amministrazione, della gestione, della revisi
 
 ##### D. Prescrizione
 
-###### Art. 919
+###### Art. 919[^art_919-1]
 
-<sup>1</sup> Le azioni di risarcimento contro le persone responsabili a norma delle precedenti disposizioni si prescrivono in cinque anni dal giorno in cui il danneggiato conobbe il danno e la persona responsabile e in ogni caso nel termine di dieci anni dal giorno dell’atto che ha causato il danno.
+<sup>1</sup> Le azioni di risarcimento contro le persone responsabili a norma delle precedenti disposizioni si prescrivono in cinque anni dal giorno in cui il danneggiato ha avuto conoscenza del danno e della persona responsabile, ma in ogni caso in dieci anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.
 
-<sup>2</sup> Se l’azione deriva da un atto punibile, a riguardo del quale la legislazione penale stabilisca una prescrizione più lunga, questa si applica anche all’azione civile.
+<sup>2</sup> Se il fatto dannoso commesso dalla persona responsabile costituisce un fatto punibile, l’azione di risarcimento si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, l’azione civile si prescrive al più presto in tre anni dalla comunicazione della sentenza.
+
+[^art_919-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 
 ##### E. Nelle cooperative di credito e nelle società mutue d’assicurazione
 
@@ -13000,7 +13028,7 @@ L’ingresso d’una società cooperativa in una federazione non può avere per 
 
 <sup>3</sup> Se il danno non è risarcito dai funzionari responsabili, il Cantone risponde sussidiariamente dell’ammanco.
 
-[^art_928-1]: Abrogato dal n. 10 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_928-1]: Abrogato dall’all. n. 10 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ##### III. Ordinanze
 
@@ -13022,7 +13050,7 @@ L’ingresso d’una società cooperativa in una federazione non può avere per 
 
 <sup>2</sup> Il Consiglio federale decide se e a quali condizioni è ammissibile la presentazione elettronica di richieste e di documenti giustificativi all’ufficio del registro di commercio. Esso può emanare prescrizioni circa la conservazione elettronica dei documenti giustificativi e prescrivere ai Cantoni l’allestimento elettronico di estratti certificati conformi del registro di commercio.
 
-[^art_929a-1]: Introdotto dal n. 2 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+[^art_929a-1]: Introdotto dall’all. n. 2 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
 
 ##### IV. Pubblicità
 
@@ -13042,7 +13070,7 @@ Il registro di commercio è pubblico; lo stesso dicasi delle notificazioni e dei
 
 <sup>3</sup> Le norme riguardanti l’organizzazione del *Foglio ufficiale svizzero di commercio* sono emanate dal Consiglio federale.
 
-[^art_931-1]: Introdotto dal n. 2 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+[^art_931-1]: Introdotto dall’all. n. 2 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
 
 #### B. Iscrizioni
 
@@ -13110,7 +13138,7 @@ Il Consiglio federale emana le norme particolareggiate riguardanti l’obbligo d
 
 <sup>3</sup> Il Consiglio federale emana le disposizioni esecutive. Può prevedere che il numero di identificazione delle imprese figuri, con la ditta, sulle lettere, i bollettini d’ordinazione e le fatture.
 
-[^art_936a-1]: Introdotto dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione (RU 2004 2617; FF 2000 3765). Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
+[^art_936a-1]: Introdotto dall’all. n. 2 della LF del 3 ott. 2003 sulla fusione (RU 2004 2617; FF 2000 3765). Nuovo testo giusta l’all. n. 1 della LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
 [^art_936a-2]: RS 431.03
 
 ##### V. Modificazioni
@@ -13189,7 +13217,7 @@ L’ufficiale del registro deve invitare gli interessati a fare le notificazioni
 
 <sup>3</sup> Se in un’associazione sono violate le disposizioni imperative concernenti l’ufficio di revisione, l’ufficiale del registro chiede al giudice di prendere le misure necessarie.
 
-[^art_941a-1]: Introdotto dal n. 1 dell’all. alla LF dell’8 ott. 2004 (diritto delle fondazioni) (RU 2005 4545; FF 2003 7053 7093). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^art_941a-1]: Introdotto dall’all. n. 1 della LF dell’8 ott. 2004 (diritto delle fondazioni) (RU 2005 4545; FF 2003 7053 7093). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 
 ##### IX. Inosservanza delle norme
 
@@ -13313,7 +13341,7 @@ L’ufficiale del registro deve vegliare d’ufficio a che gli interessati osser
 
 L’iscrizione di una ditta nel registro di commercio non esenta l’avente diritto dall’obbligo di rispettare le altre disposizioni federali, in particolare quelle relative alla protezione dagli inganni nelle relazioni commerciali.
 
-[^art_955a-1]: Introdotto dal n. 2 dell’all. LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^art_955a-1]: Introdotto dall’all. n. 2 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 
 #### E. Protezione della ditta
 
@@ -13902,7 +13930,7 @@ Rimangono riservate le norme particolari riguardanti le singole specie di titoli
 
 <sup>3</sup> Il deponente ha diritto, in ogni momento e indipendentemente dalla partecipazione o dal consenso degli altri deponenti, a farsi consegnare, nella misura della sua quota, titoli di credito appartenenti al portafoglio custodito collettivamente.
 
-[^art_973a-1]: Introdotto dal n. 3 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^art_973a-1]: Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
 
 ###### II. Certificato globale
 
@@ -13912,7 +13940,7 @@ Rimangono riservate le norme particolari riguardanti le singole specie di titoli
 
 <sup>2</sup> Il certificato globale è un titolo di credito della stessa categoria dei singoli diritti che esso rappresenta. Esso è comproprietà dei deponenti partecipanti, proporzionalmente alla loro partecipazione. Alla posizione giuridica e ai diritti dei comproprietari del certificato globale si applica per analogia l’articolo 973*a* capoverso 2.
 
-[^art_973b-1]: Introdotto dal n. 3 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^art_973b-1]: Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
 
 ###### III. Diritti valori
 
@@ -13926,7 +13954,7 @@ Rimangono riservate le norme particolari riguardanti le singole specie di titoli
 
 <sup>4</sup> Il trasferimento di diritti valori necessita di una dichiarazione scritta di cessione. La loro costituzione in pegno sottostà alle disposizioni concernenti il diritto di pegno sui crediti.
 
-[^art_973c-1]: Introdotto dal n. 3 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^art_973c-1]: Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
 
 #### Capo secondo: Dei titoli nominativi
 
@@ -14006,7 +14034,7 @@ Qualora il debitore si sia riservato nel titolo nominativo il diritto di pagare 
 
 <sup>4</sup> Qualora l’istante abbia smarrito soltanto il foglio di cedole o il tallone di cui era munito il titolo principale, basterà, per giustificare l’istanza, la produzione di questo.
 
-[^art_981-1]: Abrogato dal n. 5 dell’all. della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^art_981-1]: Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### 2. Divieto di pagamento
 
@@ -14445,7 +14473,7 @@ a giorno fisso.
 
 <sup>2</sup> La presentazione della cambiale ad una stanza di compensazione riconosciuta dalla Banca Nazionale Svizzera equivale a presentazione per il pagamento.[^art_1028-1]
 
-[^art_1028-1]: Nuovo testo giusta il n. II 2 dell’all. alla L sulla Banca nazionale del 3 ott. 2003, in vigore dal 1° mag. 2004 (RU 2004 1985; FF 2002 5413).
+[^art_1028-1]: Nuovo testo giusta l’all. n. II 2 della L sulla Banca nazionale del 3 ott. 2003, in vigore dal 1° mag. 2004 (RU 2004 1985; FF 2002 5413).
 
 ###### 2. Diritto alla quietanza. Pagamento parziale
 
@@ -14914,7 +14942,7 @@ La prescrizione è interrotta mediante promovimento dell’azione, presentazione
 
 <sup>2</sup> Pronunciando questo divieto, il giudice autorizza il trattario a depositare alla scadenza la somma della cambiale e designa il luogo del deposito.
 
-[^art_1072-1]: Nuovo testo giusta il n. 5 dell’all. della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^art_1072-1]: Nuovo testo giusta dall’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ###### 2. Portatore conosciuto
 
@@ -15348,7 +15376,7 @@ Se un assegno bancario è tratto fra due piazze che hanno calendari diversi, il 
 
 La presentazione d’un assegno bancario ad una stanza di compensazione riconosciuta dalla Banca Nazionale Svizzera equivale a presentazione per il pagamento.
 
-[^art_1118-1]: Nuovo testo giusta il n. II 2 dell’all. alla L sulla Banca nazionale del 3 ott. 2003, in vigore dal 1° mag. 2004 (RU 2004 1985; FF 2002 5413).
+[^art_1118-1]: Nuovo testo giusta l’all. n. II 2 della L sulla Banca nazionale del 3 ott. 2003, in vigore dal 1° mag. 2004 (RU 2004 1985; FF 2002 5413).
 
 ###### 5. Revoca
 
@@ -15742,19 +15770,15 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 
 ### Titolo trentesimoquarto: Dei prestiti in obbligazioni
 
-#### Capo primo: Obbligo d’un manifesto per l’emissione
-
-##### Art. 1156
-
-<sup>1</sup> Le obbligazioni di prestiti possono essere offerte in sottoscrizione pubblica o introdotte alla borsa soltanto in base ad un manifesto.
-
-<sup>2</sup> Si applicano per analogia al manifesto le disposizioni sul programma d’emissione di nuove azioni; il manifesto deve enumerare inoltre minutamente le condizioni del prestito, in particolar modo l’interesse che le obbligazioni producono, il modo in cui saranno rimborsate, le speciali garanzie costituite in favore di esse e le norme che fossero stabilite per la rappresentanza degli obbligazionisti.
-
-<sup>3</sup> Quando l’emissione abbia avuto luogo senza la pubblicazione d’un manifesto conforme a queste norme ovvero il manifesto contenga enunciazioni inesatte o non conformi alle esigenze della legge, le persone che vi hanno cooperato intenzionalmente o per negligenza sono solidalmente responsabili del danno.
+#### Capo primo: ...
 
 #### Capo secondo: Della comunione degli obbligazionisti[^capo_secondo_della_comunione_degli_obbli-1]
 
 [^capo_secondo_della_comunione_degli_obbli-1]: Nuovo testo giusta il n. I della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 822 832). Vedi le disp. fin. di questo capo (cap. II tit. XXXIV), alla fine del presente Codice.
+
+##### Art. 1156[^art_1156-1]
+
+[^art_1156-1]: Abrogato dall’all. n. 1 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
 
 ##### A. Requisiti
 
@@ -15856,8 +15880,8 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 
 <sup>4</sup> Se il debitore ha o aveva in Svizzera soltanto una stabile organizzazione, è imperativo il foro del luogo di questa stabile organizzazione.[^art_1165-2]
 
-[^art_1165-1]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^art_1165-2]: Nuovo testo giusta il n. II 5 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_1165-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^art_1165-2]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 ###### 2. Moratoria
 
@@ -16074,7 +16098,7 @@ Contro le deliberazioni previste negli articoli 1180 e 1181 ogni obbligazionista
 
 <sup>2</sup> Sono riservate le disposizioni delle condizioni del prestito che possono assoggettare a requisiti più rigorosi le deliberazioni dell’assemblea degli obbligazionisti.
 
-## Disposizioni transitorie della legge federale del 30 marzo 1911
+## Disposizioni transitorie della legge federale del <br>30 marzo 1911
 
 I. Il titolo finale del Codice civile svizzero del 10 dicembre 1907[^disposizioni_transitorie_della_legge_fed-1] è modificato come segue:
 
@@ -16128,7 +16152,7 @@ Negli articoli 1 e 13 della legge federale del 30 settembre 1943[^art_2-1] sulla
 
 Il Consiglio federale stabilisce il giorno in cui la presente legge entra in vigore.
 
-## Disposizioni transitorie della modifica del 16 dicembre 2005[^disposizioni_transitorie_della_modifica_-1]
+## Disposizioni transitorie della modifica del <br>16 dicembre 2005[^disposizioni_transitorie_della_modifica_-1]
 
 [^disposizioni_transitorie_della_modifica_-1]: Introdotte dal n. III della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 
@@ -16226,7 +16250,7 @@ Il diritto esclusivo di valersi delle ditte iscritte nel registro di commercio p
 
 Le disposizioni della presente modifica si applicano a partire dal primo esercizio che comincia con l’entrata in vigore della presente legge o successivamente.
 
-## Disposizione transitoria della modifica del 23 dicembre 2011[^disposizione_transitoria_della_modifica_-2]
+## Disposizione transitoria della modifica del <br>23 dicembre 2011[^disposizione_transitoria_della_modifica_-2]
 
 [^disposizione_transitoria_della_modifica_-2]: RU 2012 6679; FF 2008 1321
 
@@ -16252,9 +16276,9 @@ Le disposizioni della presente modifica si applicano a partire dal primo eserciz
 
 <sup>4</sup> All’atto della prima applicazione delle disposizioni relative alla presentazione dei conti, l’impresa può rinunciare a indicare le cifre degli esercizi precedenti. All’atto della seconda applicazione vanno indicate soltanto le cifre dell’esercizio precedente. Qualora indichi le cifre degli esercizi anteriori, l’impresa può derogare al principio della continuità nella presentazione e nell’articolazione. Tale scelta va segnalata nell’allegato.
 
-## Disposizioni transitorie della modifica del 12 dicembre 2014[^disposizioni_transitorie_della_modifica_-2]
+## Disposizioni transitorie della modifica del <br>12 dicembre 2014[^disposizioni_transitorie_della_modifica_-2]
 
-[^disposizioni_transitorie_della_modifica_-2]: RU 2015 1389; FF 2011 563
+[^disposizioni_transitorie_della_modifica_-2]: RU 2015 1389; FF 2014 563
 
 ### A. Regola generale
 
@@ -16282,7 +16306,7 @@ Le disposizioni della presente modifica si applicano a partire dal primo eserciz
 
 <sup>2</sup> Il termine di decadenza dei diritti patrimoniali (art. 697*m* cpv. 3) scade in questo caso sei mesi dopo l’entrata in vigore della modifica del 12 dicembre 2014.
 
-## Disposizioni transitorie della modifica del 25 settembre 2015[^disposizioni_transitorie_della_modifica_-3]
+## Disposizioni transitorie della modifica del <br>25 settembre 2015[^disposizioni_transitorie_della_modifica_-3]
 
 [^disposizioni_transitorie_della_modifica_-3]: RU 2016 1507; FF 2014 8039
 
@@ -16561,7 +16585,7 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 4 Il Consiglio federale fissa il giorno in cui la presente legge entra in vigore.
 
 [^disposizioni_transitorie_del_titolo_xx-2]: RS 631.0
-[^disposizioni_transitorie_del_titolo_xx-3]: Nuovo testo giusta il n. 2 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^disposizioni_transitorie_del_titolo_xx-3]: Nuovo testo giusta l’all. n. 2 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
 
 ## Disposizioni finali e transitorie dei titoli XXIV a XXXIII[^disposizioni_finali_e_transitorie_dei_ti-1]
 
@@ -16601,7 +16625,7 @@ Le società anonime, le società in accomandita per azioni e le società coopera
 
 ##### Art. 4[^art_4-2]
 
-[^art_4-2]: Abrogato dal n. 2 dell’all. alla LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
+[^art_4-2]: Abrogato dall’all. n. 2 della LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 
 ### C. Norme riguardanti il bilancio
 
@@ -16613,7 +16637,7 @@ Le società anonime, le società in accomandita per azioni e le società coopera
 
 <sup>2</sup> Se nell’allestimento d’un bilancio fu applicata una siffatta decisione del Consiglio federale, deve esserne fatta menzione nel bilancio.
 
-#### II. …
+#### II. ...
 
 ##### Art. 6[^art_6-13]
 
@@ -16681,11 +16705,11 @@ Le disposizioni dell’ordinanza del 20 febbraio 1918[^art_13-2] concernente la 
 [^art_13-2]: [RU 34 249, 35 396, 36 599 933. CS 2 193 in fine, disp. fin. cap. II tit. XXXIV n. 4]
 [^art_13-3]: [RU 51 779, 53 459, 57 1595, 58 978, 62 1105, 63 1348]
 
-### H. …
+### H. ...
 
 #### Art. 14[^art_14-3]
 
-[^art_14-3]: Abrogato dal n. I lett. *c* dell’all. alla LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
+[^art_14-3]: Abrogato dall’all. n. I lett. *c* della LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
 
 ### J. Modificazioni della legge sulla esecuzione e sul fallimento
 
@@ -16815,7 +16839,7 @@ Il Consiglio federale determina l’entrata in vigore.
 
 [^disposizioni_finali_del_capo_secondo_del-1]: Introdotte dal n. II della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 822).
 
-1\. e 2. …[^disposizioni_finali_del_capo_secondo_del-2]
+1\. e 2. ...[^disposizioni_finali_del_capo_secondo_del-2]
 
 3\. Le decisioni della comunione votata durante il periodo di validità del precedente diritto rimangono valide con la introduzione delle nuove disposizioni legislative.
 
@@ -16827,7 +16851,7 @@ Inoltre, sono applicabili le disposizioni finali e transitorie della legge feder
 
 4\. La presente legge abroga tutte le disposizioni ad essa contrarie, in particolare l’ordinanza del Consiglio federale del 20 febbraio 1918[^disposizioni_finali_del_capo_secondo_del-3] sulla comunione dei creditori nei prestiti per obbligazioni.
 
-5\. Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
+5\. Il Consiglio federale fissa la data dell’entrata in vigore della presente legge. <br>
 
 [^disposizioni_finali_del_capo_secondo_del-2]: Le mod. possono essere consultate alla RU 1949 I 822.
 [^disposizioni_finali_del_capo_secondo_del-3]: [RU 34 249, 35 396, 36 599 933]

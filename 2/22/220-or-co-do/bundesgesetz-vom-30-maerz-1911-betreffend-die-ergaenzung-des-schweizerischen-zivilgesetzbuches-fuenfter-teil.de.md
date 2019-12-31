@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20191101/de"
-version_date: "2019-11-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20200101/de"
+version_date: "2020-01-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. November 2019)
+vom 30. März 1911 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -159,7 +159,7 @@ Ist für einen Vertrag die schriftliche Form gesetzlich vorgeschrieben, so gilt 
 
 <sup>1</sup> Ein Vertrag, für den die schriftliche Form gesetzlich vorgeschrieben ist, muss die Unterschriften aller Personen tragen, die durch ihn verpflichtet werden sollen.
 
-<sup>2</sup> …[^art_13-1]
+<sup>2</sup> *...*[^art_13-1]
 
 [^art_13-1]: Aufgehoben durch Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische Signatur, mit Wirkung seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
 
@@ -428,11 +428,13 @@ In Bezug auf die Vollmacht der Vertreter und Organe von Gesellschaften, der Prok
 - a. der Anbieter der Güter oder Dienstleistungen im Rahmen einer beruflichen oder gewerblichen Tätigkeit gehandelt hat und
 - b. die Leistung des Kunden 100 Franken übersteigt.
 
-<sup>2</sup> Die Bestimmungen gelten nicht für Versicherungsverträge.
+<sup>2</sup> Die Bestimmungen gelten nicht für Versicherungsverträge und für Rechtsgeschäfte, die im Rahmen von bestehenden Finanzdienstleistungsverträgen gemäss Bundesgesetz vom 15. Juni 2018[^art_40a-2] über die Finanzdienstleistungen durch Finanzinstitute und Banken abgeschlossen werden.[^art_40a-3]
 
 <sup>3</sup> Bei wesentlicher Veränderung der Kaufkraft des Geldes passt der Bundesrat den in Absatz 1 Buchstabe b genannten Betrag entsprechend an.
 
 [^art_40a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Juli 1991 (AS 1991 846; BBl 1986 II 354).
+[^art_40a-2]: SR 950.1
+[^art_40a-3]: Fassung gemäss Anhang Ziff. 1 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
 
 ###### II. Grundsatz
 
@@ -586,7 +588,7 @@ Der Kunde hat kein Widerrufsrecht, wenn er:
 
 Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdigung der besonderen Umstände dem Verletzten oder den Angehörigen des Getöteten eine angemessene Geldsumme als Genugtuung zusprechen.
 
-###### 2. …
+###### 2. *...*
 
 ###### Art. 48[^art_48-1]
 
@@ -668,7 +670,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 <sup>2</sup> Vorbehalten bleibt ihm der Rückgriff, wenn das Tier von einem andern oder durch das Tier eines andern gereizt worden ist.
 
-<sup>3</sup> …[^art_56-1]
+<sup>3</sup> *...*[^art_56-1]
 
 [^art_56-1]: Aufgehoben durch Art. 27 Ziff. 3 des Jagdgesetzes vom 20. Juni 1986, mit Wirkung seit 1. April 1988 (AS 1988 506; BBl 1983 II 1197).
 
@@ -715,11 +717,17 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 ###### Art. 60
 
-<sup>1</sup> Der Anspruch auf Schadenersatz oder Genugtuung verjährt in einem Jahre von dem Tage hinweg, wo der Geschädigte Kenntnis vom Schaden und von der Person des Ersatzpflichtigen erlangt hat, jedenfalls aber mit dem Ablaufe von zehn Jahren, vom Tage der schädigenden Handlung an gerechnet.
+<sup>1</sup> Der Anspruch auf Schadenersatz oder Genugtuung verjährt mit Ablauf von drei Jahren von dem Tage an gerechnet, an welchem der Geschädigte Kenntnis vom Schaden und von der Person des Ersatzpflichtigen erlangt hat, jedenfalls aber mit Ablauf von zehn Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.[^art_60-1]
 
-<sup>2</sup> Wird jedoch die Klage aus einer strafbaren Handlung hergeleitet, für die das Strafrecht eine längere Verjährung vorschreibt, so gilt diese auch für den Zivilanspruch.
+<sup>1bis</sup> Bei Tötung eines Menschen oder bei Körperverletzung verjährt der Anspruch auf Schadenersatz oder Genugtuung mit Ablauf von drei Jahren von dem Tage an gerechnet, an welchem der Geschädigte Kenntnis vom Schaden und von der Person des Ersatzpflichtigen erlangt hat, jedenfalls aber mit Ablauf von zwanzig Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.[^art_60-2]
+
+<sup>2</sup> Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz oder Genugtuung ungeachtet der vorstehenden Absätze frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.[^art_60-3]
 
 <sup>3</sup> Ist durch die unerlaubte Handlung gegen den Verletzten eine Forderung begründet worden, so kann dieser die Erfüllung auch dann verweigern, wenn sein Anspruch aus der unerlaubten Handlung verjährt ist.
+
+[^art_60-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^art_60-2]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^art_60-3]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 
 ##### H. Verantwortlichkeit öffentlicher Beamter und Angestellter
 
@@ -777,9 +785,11 @@ Was in der Absicht, einen rechtswidrigen oder unsittlichen Erfolg herbeizuführe
 
 ###### Art. 67
 
-<sup>1</sup> Der Bereicherungsanspruch verjährt mit Ablauf eines Jahres, nachdem der Verletzte von seinem Anspruch Kenntnis erhalten hat, in jedem Fall aber mit Ablauf von zehn Jahren seit der Entstehung des Anspruchs.
+<sup>1</sup> Der Bereicherungsanspruch verjährt mit Ablauf von drei Jahren, nachdem der Verletzte von seinem Anspruch Kenntnis erhalten hat, in jedem Fall aber mit Ablauf von zehn Jahren seit der Entstehung des Anspruchs.[^art_67-1]
 
 <sup>2</sup> Besteht die Bereicherung in einer Forderung an den Verletzten, so kann dieser die Erfüllung auch dann verweigern, wenn der Bereicherungsanspruch verjährt ist.
+
+[^art_67-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 
 ### Zweiter Titel: Die Wirkung der Obligationen
 
@@ -1364,6 +1374,14 @@ Mit Ablauf von fünf Jahren verjähren die Forderungen:
 
 [^art_128-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 4 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
 
+###### 2*a*. Zwanzig Jahre
+
+###### Art. 128*a*[^art_128a-1]
+
+Forderungen auf Schadenersatz oder Genugtuung aus vertragswidriger Körperverletzung oder Tötung eines Menschen verjähren mit Ablauf von drei Jahren vom Tage an gerechnet, an welchem der Geschädigte Kenntnis vom Schaden erlangt hat, jedenfalls aber mit Ablauf von zwanzig Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.
+
+[^art_128a-1]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+
 ###### 3. Unabänderlichkeit der <br>Fristen
 
 ###### Art. 129
@@ -1414,7 +1432,9 @@ Mit dem Hauptanspruche verjähren die aus ihm entspringenden Zinse und andere Ne
 - 3bis. [^art_134-3] für Forderungen von eingetragenen Partnerinnen oder Partnern gegeneinander, während der Dauer ihrer eingetragenen Partnerschaft;
 - 4. [^art_134-4] für Forderungen der Arbeitnehmer, die mit dem Arbeitgeber in Hausgemeinschaft leben, gegen diesen während der Dauer des Arbeitsverhältnisses;
 - 5. solange dem Schuldner an der Forderung eine Nutzniessung zusteht;
-- 6. solange eine Forderung vor einem schweizerischen Gerichte nicht geltend gemacht werden kann.
+- 6. [^art_134-5] solange eine Forderung aus objektiven Gründen vor keinem Gericht geltend gemacht werden kann;
+- 7. [^art_134-6] für Forderungen des Erblassers oder gegen diesen, während der Dauer des öffentlichen Inventars;
+- 8. [^art_134-7] während der Dauer von Vergleichsgesprächen, eines Mediationsverfahrens oder anderer Verfahren zur aussergerichtlichen Streitbeilegung, sofern die Parteien dies schriftlich vereinbaren.
 
 <sup>2</sup> Nach Ablauf des Tages, an dem diese Verhältnisse zu Ende gehen, nimmt die Verjährung ihren Anfang oder, falls sie begonnen hatte, ihren Fortgang.
 
@@ -1424,6 +1444,9 @@ Mit dem Hauptanspruche verjähren die aus ihm entspringenden Zinse und andere Ne
 [^art_134-2]: Fassung gemäss Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 [^art_134-3]: Eingefügt durch Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^art_134-4]: Fassung gemäss Ziff. II Art. 1 Ziff. 5 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241). Siehe auch die Schl- und UeB des X. Tit.
+[^art_134-5]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^art_134-6]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^art_134-7]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 
 ##### IV. Unterbrechung der Verjährung
 
@@ -1440,13 +1463,17 @@ Die Verjährung wird unterbrochen:
 
 ###### 2. Wirkung der Unterbrechung unter Mitverpflichteten
 
-###### Art. 136
+###### Art. 136[^art_136-1]
 
-<sup>1</sup> Die Unterbrechung der Verjährung gegen einen Solidarschuldner oder den Mitschuldner einer unteilbaren Leistung wirkt auch gegen die übrigen Mitschuldner.
+<sup>1</sup> Die Unterbrechung der Verjährung gegen einen Solidarschuldner oder den Mitschuldner einer unteilbaren Leistung wirkt auch gegen die übrigen Mitschuldner, sofern sie auf einer Handlung des Gläubigers beruht.
 
-<sup>2</sup> Ist die Verjährung gegen den Hauptschuldner unterbrochen, so ist sie es auch gegen den Bürgen.
+<sup>2</sup> Ist die Verjährung gegen den Hauptschuldner unterbrochen, so ist sie es auch gegen den Bürgen, sofern die Unterbrechung auf einer Handlung des Gläubigers beruht.
 
 <sup>3</sup> Dagegen wirkt die gegen den Bürgen eingetretene Unterbrechung nicht gegen den Hauptschuldner.
+
+<sup>4</sup> Die Unterbrechung gegenüber dem Versicherer wirkt auch gegenüber dem Schuldner und umgekehrt, sofern ein direktes Forderungsrecht gegen den Versicherer besteht.
+
+[^art_136-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 
 ###### 3. Beginn einer neuen Frist
 
@@ -1470,11 +1497,13 @@ Die Verjährung wird unterbrochen:
 
 [^art_138-1]: Fassung gemäss Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 
-##### V. …
+##### V. Verjährung des Regress-anspruchs
 
 ###### Art. 139[^art_139-1]
 
-[^art_139-1]: Aufgehoben durch Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Haften mehrere Schuldner solidarisch, so verjährt der Regressanspruch jenes Schuldners, der den Gläubiger befriedigt hat, mit Ablauf von drei Jahren vom Tage an gerechnet, an welchem er den Gläubiger befriedigt hat und den Mitschuldner kennt.
+
+[^art_139-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 
 ##### VI. Verjährung bei Fahrnispfandrecht
 
@@ -1482,15 +1511,23 @@ Die Verjährung wird unterbrochen:
 
 Durch das Bestehen eines Fahrnispfandrechtes wird die Verjährung einer Forderung nicht ausgeschlossen, ihr Eintritt verhindert jedoch den Gläubiger nicht an der Geltendmachung des Pfandrechtes.
 
-##### VII. Verzicht auf die Verjährung
+##### VII. Verzicht auf die Verjährungs-einrede
 
 ###### Art. 141
 
-<sup>1</sup> Auf die Verjährung kann nicht zum voraus verzichtet werden.
+<sup>1</sup> Der Schuldner kann ab Beginn der Verjährung jeweils für höchstens zehn Jahre auf die Erhebung der Verjährungseinrede verzichten.[^art_141-1]
+
+<sup>1bis</sup> Der Verzicht muss in schriftlicher Form erfolgen. In allgemeinen Geschäftsbedingungen kann lediglich der Verwender auf die Erhebung der Verjährungseinrede verzichten.[^art_141-2]
 
 <sup>2</sup> Der Verzicht eines Solidarschuldners kann den übrigen Solidarschuldnern nicht entgegengehalten werden.
 
 <sup>3</sup> Dasselbe gilt unter mehreren Schuldnern einer unteilbaren Leistung und für den Bürgen beim Verzicht des Hauptschuldners.
+
+<sup>4</sup> Der Verzicht durch den Schuldner kann dem Versicherer entgegengehalten werden und umgekehrt, sofern ein direktes Forderungsrecht gegenüber dem Versicherer besteht.[^art_141-3]
+
+[^art_141-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^art_141-2]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^art_141-3]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 
 ##### VIII. Geltendmachung
 
@@ -1646,7 +1683,7 @@ Wird eine Bedingung in der Absicht beigefügt, eine widerrechtliche oder unsittl
 
 <sup>3</sup> Ist ein Reugeld verabredet worden, so kann der Geber gegen Zurücklassung des bezahlten und der Empfänger gegen Erstattung des doppelten Betrages von dem Vertrage zurücktreten.
 
-##### B. …
+##### B. *...*
 
 ###### Art. 159[^art_159-1]
 
@@ -1680,7 +1717,7 @@ Wird eine Bedingung in der Absicht beigefügt, eine widerrechtliche oder unsittl
 
 <sup>1</sup> Die Abrede, dass Teilzahlungen im Falle des Rücktrittes dem Gläubiger verbleiben sollen, ist nach den Vorschriften über die Konventionalstrafe zu beurteilen.
 
-<sup>2</sup> …[^art_162-1]
+<sup>2</sup> *...*[^art_162-1]
 
 [^art_162-1]: Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
 
@@ -1870,7 +1907,7 @@ Wo das Gesetz für die Übertragung von Forderungen besondere Bestimmungen aufst
 [^art_181-2]: SR 221.301
 [^art_181-3]: Eingefügt durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003 (AS 2004 2617; BBl 2000 4337). Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 
-##### VI. …
+##### VI. *...*
 
 ###### Art. 182[^art_182-1]
 
@@ -2370,7 +2407,7 @@ Im Übrigen finden auf den Grundstückkauf die Bestimmungen über den Fahrniskau
 
 [^art_226-1]: Aufgehoben durch Ziff. I des BG vom 23. März 1962, mit Wirkung seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
 
-##### C. …
+##### C. *...*
 
 ###### Art. 226*a*–226*d*[^art_226a-1]
 
@@ -2512,7 +2549,7 @@ Wird die eingetauschte Sache entwehrt oder wegen ihrer Mängel zurückgegeben, s
 
 <sup>2</sup> Aus dem Vermögen eines Handlungsunfähigen dürfen nur übliche Gelegenheitsgeschenke ausgerichtet werden. Die Verantwortlichkeit des gesetzlichen Vertreters bleibt vorbehalten.[^art_240-1]
 
-<sup>3</sup> …[^art_240-2]
+<sup>3</sup> *...*[^art_240-2]
 
 [^art_240-1]: Fassung gemäss Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 [^art_240-2]: Aufgehoben durch Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), mit Wirkung seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
@@ -3406,7 +3443,7 @@ Legt der Erstreckungsentscheid oder die Erstreckungsvereinbarung nichts anderes 
 
 <sup>2</sup> Abweichende Vereinbarungen sind nichtig.
 
-#### Vierter Abschnitt: …
+#### Vierter Abschnitt: *...*
 
 ### Achter Titelbis:[^achter_titelbis_die_pacht-1] Die Pacht
 
@@ -4150,7 +4187,7 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 <sup>2</sup> Stellt der Arbeitnehmer im Einverständnis mit dem Arbeitgeber selbst ein Motorfahrzeug, so sind ihm überdies die öffentlichen Abgaben für das Fahrzeug, die Prämien für die Haftpflichtversicherung und eine angemessene Entschädigung für die Abnützung des Fahrzeugs nach Massgabe des Gebrauchs für die Arbeit zu vergüten.
 
-<sup>3</sup> …[^art_327b-1]
+<sup>3</sup> *...*[^art_327b-1]
 
 [^art_327b-1]: Aufgehoben durch Anhang Ziff. 12 des Unfallversicherungsgesetzes vom 20. März 1981, mit Wirkung seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
 
@@ -4217,7 +4254,7 @@ Der Arbeitgeber darf Daten über den Arbeitnehmer nur bearbeiten, soweit sie des
 
 <sup>1</sup> Der Arbeitgeber hat dem Arbeitnehmer jedes Dienstjahr wenigstens vier Wochen, dem Arbeitnehmer bis zum vollendeten 20. Altersjahr wenigstens fünf Wochen Ferien zu gewähren.[^art_329a-1]
 
-<sup>2</sup> …[^art_329a-2]
+<sup>2</sup> *...*[^art_329a-2]
 
 <sup>3</sup> Für ein unvollständiges Dienstjahr sind Ferien entsprechend der Dauer des Arbeitsverhältnisses im betreffenden Dienstjahr zu gewähren.
 
@@ -4803,7 +4840,7 @@ Wird der Arbeitgeber zahlungsunfähig, so kann der Arbeitnehmer das Arbeitsverh�
 
 <sup>3</sup> Erlischt der Anspruch auf Entschädigung nicht durch Verrechnung, so ist er durch Klage oder Betreibung innert 30 Tagen seit dem Nichtantritt oder Verlassen der Arbeitsstelle geltend zu machen; andernfalls ist der Anspruch verwirkt.[^art_337d-1]
 
-<sup>4</sup> …[^art_337d-2]
+<sup>4</sup> *...*[^art_337d-2]
 
 [^art_337d-1]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472; BBl 1984 II 551). Im Gegensatz zum Entwurf des BR wurde von der BVers ein mit der ursprünglichen Fassung völlig identischer Text angenommen.
 [^art_337d-2]: Aufgehoben durch Ziff. I des BG vom 18. März 1988, mit Wirkung seit 1. Jan. 1989 (AS 1988 1472; BBl 1984 II 551).
@@ -5442,7 +5479,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 329*d*: | Absätze 2 und 3 (Ferienlohn) |
 | Artikel 331: | Absätze 1 und 2 (Zuwendungen für die Personalfürsorge) |
 | Artikel 331*b:* | (Abtretung und Verpfändung von Forderungen auf Vorsorgeleistungen)[^art_361-1] |
-| …[^art_361-2] |  |
+| *...*[^art_361-2] |  |
 | Artikel 334: | Absatz 3 (Kündigung beim langjährigen Arbeitsverhältnis) |
 | Artikel 335: | (Kündigung des Arbeitsverhältnisses) |
 | Artikel 335*k*: | (Sozialplan während eines Konkurs- oder eines Nachlassverfahrens)[^art_361-3] |
@@ -5457,7 +5494,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 339*a*: | (Rückgabepflichten) |
 | Artikel 340*b*: | Absätze 1 und 2 (Folgen der Übertretung des Konkurrenzverbotes) |
 | Artikel 342: | Absatz 2 (Zivilrechtliche Wirkungen des <br>öffentlichen Rechts) |
-| …[^art_361-4] |  |
+| *...*[^art_361-4] |  |
 | Artikel 346: | (Vorzeitige Auflösung des Lehrvertrages) |
 | Artikel 349*c*: | Absatz 3 (Verhinderung an der Reisetätigkeit) |
 | Artikel 350: | (Besondere Kündigung) |
@@ -5505,7 +5542,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 330*a*: | (Zeugnis) |
 | Artikel 331: | Absätze 3 und 4 (Beitragsleistung und Auskunftspflicht bei Personalfürsorge) |
 | Artikel 331*a*: | (Beginn und Ende des Vorsorgeschutzes)[^art_362-5] |
-| …[^art_362-6] |  |
+| *...*[^art_362-6] |  |
 | Artikel 332: | Absatz 4 (Vergütung bei Erfindungen) |
 | Artikel 333: | Absatz 3 (Haftung bei Übergang des Arbeitsverhältnisses) |
 | Artikel 335*i*: | (Verhandlungspflicht zwecks Abschlusses eines <br>Sozialplans)[^art_362-7] |
@@ -6040,7 +6077,7 @@ Der Vertrag bedarf zu seiner Gültigkeit der schriftlichen Form und hat folgende
 
 [^art_406e-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
 
-##### E. …
+##### E. ...
 
 ###### Art. 406*f*[^art_406f-1]
 
@@ -6136,7 +6173,7 @@ Wird der Betrag der Vergütung nicht festgesetzt, so gilt, wo eine Taxe besteht,
 
 Ist der Mäkler in einer Weise, die dem Vertrage widerspricht, für den andern tätig gewesen, oder hat er sich in einem Falle, wo es wider Treu und Glauben geht, auch von diesem Lohn versprechen lassen, so kann er von seinem Auftraggeber weder Lohn noch Ersatz für Aufwendungen beanspruchen.
 
-###### IV. …
+###### IV. ...
 
 ###### Art. 416[^art_416-1]
 
@@ -6763,7 +6800,7 @@ Der Spediteur, der sich zur Ausführung des Vertrages einer öffentlichen Transp
 
 <sup>2</sup> Jedoch ist der Handlungsbevollmächtigte zum Eingehen von Wechselverbindlichkeiten, zur Aufnahme von Darlehen und zur Prozessführung nur ermächtigt, wenn ihm eine solche Befugnis ausdrücklich erteilt worden ist.
 
-#### C. …
+#### C. ...
 
 ##### Art. 463[^art_463-1]
 
@@ -8174,7 +8211,7 @@ Schliesst der Kommanditär für die Gesellschaft Geschäfte ab, ohne ausdrückli
 
 Ist die Gesellschaft vor der Eintragung in das Handelsregister im Verkehr aufgetreten, so haftet der Kommanditär für die bis zur Eintragung entstandenen Verbindlichkeiten Dritten gegenüber gleich einem unbeschränkt haftenden Gesellschafter, wenn er nicht beweist, dass ihnen die Beschränkung seiner Haftung bekannt war.
 
-###### III. …
+###### III. ...
 
 ###### Art. 607[^art_607-1]
 
@@ -8350,7 +8387,7 @@ Das Aktienkapital muss mindestens 100 000 Franken betragen.
 
 <sup>1</sup> Die Aktien dürfen nur zum Nennwert oder zu einem diesen übersteigenden Betrage ausgegeben werden. Vorbehalten bleibt die Ausgabe neuer Aktien, die an Stelle ausgefallener Aktien treten.
 
-2–3 …[^art_624-1]
+2–3 ...[^art_624-1]
 
 [^art_624-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
@@ -8394,7 +8431,7 @@ Zu ihrer Verbindlichkeit bedürfen der Aufnahme in die Statuten Bestimmungen üb
 - 4. die Begrenzung der Dauer der Gesellschaft;
 - 5. Konventionalstrafen bei nicht rechtzeitiger Leistung der Einlage;
 - 6. die genehmigte und die bedingte Kapitalerhöhung;
-- 7. [^art_627-2] …
+- 7. [^art_627-2] ...
 - 8. die Beschränkung der Übertragbarkeit von Namenaktien;
 - 9. die Vorrechte einzelner Kategorien von Aktien, über Partizipationsscheine, Genussscheine und über die Gewährung besonderer Vorteile;
 - 10. die Beschränkung des Stimmrechts und des Rechts der Aktionäre, sich vertreten zu lassen;
@@ -8580,7 +8617,7 @@ Der Gegenstand von Sacheinlagen und die dafür ausgegebenen Aktien, der Gegensta
 
 <sup>2</sup> Das Recht der Persönlichkeit wird durch die Eintragung auch dann erworben, wenn die Voraussetzungen der Eintragung tatsächlich nicht vorhanden waren.
 
-<sup>3</sup> Sind jedoch bei der Gründung gesetzliche oder statutarische Vorschriften missachtet und dadurch die Interessen von Gläubigern oder Aktionären in erheblichem Masse gefährdet oder verletzt worden, so kann der Richter auf Begehren solcher Gläubiger oder Aktionäre die Auflösung der Gesellschaft verfügen. …[^art_643-1]
+<sup>3</sup> Sind jedoch bei der Gründung gesetzliche oder statutarische Vorschriften missachtet und dadurch die Interessen von Gläubigern oder Aktionären in erheblichem Masse gefährdet oder verletzt worden, so kann der Richter auf Begehren solcher Gläubiger oder Aktionäre die Auflösung der Gesellschaft verfügen. ...[^art_643-1]
 
 <sup>4</sup> Das Klagerecht erlischt, wenn die Klage nicht spätestens drei Monate nach der Veröffentlichung im Schweizerischen Handelsamtsblatt angehoben wird.
 
@@ -8688,26 +8725,11 @@ Jeder Beschluss der Generalversammlung oder des Verwaltungsrates über eine Änd
 
 [^art_652-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 
-###### b. Emissionsprospekt
+###### b. ...
 
 ###### Art. 652*a*[^art_652a-1]
 
-<sup>1</sup> Werden neue Aktien öffentlich zur Zeichnung angeboten, so gibt die Gesellschaft in einem Emissionsprospekt Aufschluss über:
-
-- 1. den Inhalt der bestehenden Eintragung im Handelsregister, mit Ausnahme der Angaben über die zur Vertretung befugten Personen;
-- 2. die bisherige Höhe und Zusammensetzung des Aktienkapitals unter Angabe von Anzahl, Nennwert und Art der Aktien sowie der Vorrechte einzelner Kategorien von Aktien;
-- 3. Bestimmungen der Statuten über eine genehmigte oder eine bedingte Kapitalerhöhung;
-- 4. die Anzahl der Genussscheine und den Inhalt der damit verbundenen Rechte;
-- 5. die letzte Jahresrechnung und Konzernrechnung mit dem Revisionsbericht und, wenn der Bilanzstichtag mehr als sechs Monate zurückliegt, über die Zwischenabschlüsse;
-- 6. die in den letzten fünf Jahren oder seit der Gründung ausgerichteten Dividenden;
-- 7. den Beschluss über die Ausgabe neuer Aktien.
-
-<sup>2</sup> Öffentlich ist jede Einladung zur Zeichnung, die sich nicht an einen begrenzten Kreis von Personen richtet.
-
-<sup>3</sup> Bei Gesellschaften, die über keine Revisionsstelle verfügen, muss der Verwaltungsrat durch einen zugelassenen Revisor einen Revisionsbericht erstellen lassen und über das Ergebnis der Revision im Emissionsprospekt Aufschluss geben.[^art_652a-2]
-
-[^art_652a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-[^art_652a-2]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^art_652a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745). Aufgehoben durch Anhang Ziff. 1 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
 
 ###### c. Bezugsrecht
 
@@ -9612,10 +9634,12 @@ Schlägt die Gesellschaft den Aktionären ein Mitglied ihrer Organe oder eine an
 
 <sup>2</sup> Sind Weisungen des Hinterlegers nicht rechtzeitig erhältlich, so übt der Depotvertreter das Stimmrecht nach einer allgemeinen Weisung des Hinterlegers aus; fehlt eine solche, so folgt er den Anträgen des Verwaltungsrates.
 
-<sup>3</sup> Als Depotvertreter gelten die dem Bankengesetz vom 8. November 1934[^art_689d-2] unterstellten Institute sowie gewerbsmässige Vermögensverwalter.
+<sup>3</sup> Als Depotvertreter gelten die dem Bankengesetz vom 8. November 1934[^art_689d-2] unterstellten Institute und die Finanzinstitute nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^art_689d-3].[^art_689d-4]
 
 [^art_689d-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 [^art_689d-2]: SR 952.0
+[^art_689d-3]: SR 954.1
+[^art_689d-4]: Fassung gemäss Anhang Ziff. II 1 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 
 ###### d. Bekanntgabe
 
@@ -10034,7 +10058,7 @@ Der Beschluss der Generalversammlung über die Umwandlung von Inhaberaktien in N
 - 3. eine durch den Gesellschaftszweck nicht gerechtfertigte Ungleichbehandlung oder Benachteiligung der Aktionäre bewirken;
 - 4. die Gewinnstrebigkeit der Gesellschaft ohne Zustimmung sämtlicher Aktionäre aufheben.[^art_706-1]
 
-3–4 …[^art_706-2]
+3–4 ...[^art_706-2]
 
 <sup>5</sup> Das Urteil, das einen Beschluss der Generalversammlung aufhebt, wirkt für und gegen alle Aktionäre.
 
@@ -10780,7 +10804,7 @@ Nach Beendigung der Liquidation ist das Erlöschen der Firma von den Liquidatore
 
 ##### C. Auflösung ohne Liquidation
 
-###### I. …
+###### I. ...
 
 ###### Art. 748–750[^art_748-1]
 
@@ -10800,13 +10824,11 @@ Nach Beendigung der Liquidation ist das Erlöschen der Firma von den Liquidatore
 
 ##### A. Haftung
 
-###### I. Für den <br>Emissionsprospekt
+###### I. ...
 
 ###### Art. 752[^art_752-1]
 
-Sind bei der Gründung einer Gesellschaft oder bei der Ausgabe von Aktien, Obligationen oder anderen Titeln in Emissionsprospekten oder ähnlichen Mitteilungen unrichtige, irreführende oder den gesetzlichen Anforderungen nicht entsprechende Angaben gemacht oder verbreitet worden, so haftet jeder, der absichtlich oder fahrlässig dabei mitgewirkt hat, den Erwerbern der Titel für den dadurch verursachten Schaden.
-
-[^art_752-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
+[^art_752-1]: Aufgehoben durch Anhang Ziff. 1 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
 
 ###### II. Gründungshaftung
 
@@ -10891,11 +10913,13 @@ Gründer, Mitglieder des Verwaltungsrates und alle Personen, die bei der Gründu
 
 ##### D. Verjährung
 
-###### Art. 760
+###### Art. 760[^art_760-1]
 
-<sup>1</sup> Der Anspruch auf Schadenersatz gegen die nach den vorstehenden Bestimmungen verantwortlichen Personen verjährt in fünf Jahren von dem Tage an, an dem der Geschädigte Kenntnis vom Schaden und von der Person des Ersatzpflichtigen erlangt hat, jedenfalls aber mit dem Ablaufe von zehn Jahren, vom Tage der schädigenden Handlung an gerechnet.
+<sup>1</sup> Der Anspruch auf Schadenersatz gegen die nach den vorstehenden Bestimmungen verantwortlichen Personen verjährt in fünf Jahren von dem Tage an, an dem der Geschädigte Kenntnis vom Schaden und von der Person des Ersatzpflichtigen erlangt hat, jedenfalls aber mit dem Ablaufe von zehn Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.
 
-<sup>2</sup> Wird die Klage aus einer strafbaren Handlung hergeleitet, für die das Strafrecht eine längere Verjährung vorschreibt, so gilt diese auch für den Zivilanspruch.
+<sup>2</sup> Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.
+
+[^art_760-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 
 #### Siebenter Abschnitt: <br>Beteiligung von Körperschaften des öffentlichen Rechts
 
@@ -12218,7 +12242,7 @@ Die Rechte, die den Genossenschaftern in den Angelegenheiten der Genossenschaft,
 
 ###### III. Allfällige Rechte auf den Reinertrag
 
-###### 1. …
+###### 1. ...
 
 ###### Art. 858[^art_858-1]
 
@@ -12264,7 +12288,7 @@ Die Rechte, die den Genossenschaftern in den Angelegenheiten der Genossenschaft,
 
 <sup>1</sup> Die Statuten können insbesondere auch Fonds zur Gründung und Unterstützung von Wohlfahrtseinrichtungen für Angestellte und Arbeiter des Unternehmens sowie für Genossenschafter vorsehen.
 
-2–4 …[^art_862-1]
+2–4 ...[^art_862-1]
 
 [^art_862-1]: Aufgehoben durch Ziff. I Buchst. *b* des BG vom 21. März 1958, mit Wirkung seit 1. Juli 1958 (AS 1958 379; BBl 1956 II 825).
 
@@ -12429,7 +12453,9 @@ Bestimmungen der Statuten, welche die Haftung auf bestimmte Zeit oder auf besond
 
 <sup>1</sup> Die Ansprüche der Gläubiger aus der persönlichen Haftung der einzelnen Genossenschafter können noch während der Dauer eines Jahres vom Schlusse des Konkursverfahrens an von jedem Gläubiger geltend gemacht werden, sofern sie nicht nach gesetzlicher Vorschrift schon vorher erloschen sind.
 
-<sup>2</sup> Der Rückgriff der Genossenschafter unter sich verjährt ebenfalls in einem Jahre vom Zeitpunkt der Zahlung an, für die er geltend gemacht wird.
+<sup>2</sup> Der Rückgriff der Genossenschafter unter sich verjährt mit Ablauf von drei Jahren vom Zeitpunkt der Zahlung an, für die er geltend gemacht wird.[^art_878-1]
+
+[^art_878-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 
 #### Fünfter Abschnitt: Organisation der Genossenschaft
 
@@ -12600,7 +12626,7 @@ Jeder Genossenschafter hat in der Generalversammlung oder in der Urabstimmung ei
 
 <sup>2</sup> Ist an der Genossenschaft eine juristische Person oder eine Handelsgesellschaft beteiligt, so ist sie als solche nicht als Mitglied der Verwaltung wählbar; dagegen können an ihrer Stelle ihre Vertreter gewählt werden.
 
-###### 2. …
+###### 2. ...
 
 ###### Art. 895[^art_895-1]
 
@@ -12787,7 +12813,7 @@ Erfolgt die Auflösung der Genossenschaft nicht durch Konkurs, so ist sie von de
 
 <sup>5</sup> Der Entscheid hierüber steht, wenn die Statuten es nicht anders ordnen, der Generalversammlung zu.
 
-##### D. …
+##### D. ...
 
 ###### Art. 914[^art_914-1]
 
@@ -12831,11 +12857,13 @@ Alle mit der Verwaltung, Geschäftsführung, Revision oder Liquidation befassten
 
 ##### D. Verjährung
 
-###### Art. 919
+###### Art. 919[^art_919-1]
 
-<sup>1</sup> Der Anspruch auf Schadenersatz gegen die nach den vorstehenden Bestimmungen verantwortlichen Personen verjährt in fünf Jahren von dem Tage an, an dem der Geschädigte Kenntnis vom Schaden und von der Person des Ersatzpflichtigen erlangt hat, jedenfalls aber mit dem Ablaufe von zehn Jahren, vom Tage der schädigenden Handlung an gerechnet.
+<sup>1</sup> Der Anspruch auf Schadenersatz gegen die nach den vorstehenden Bestimmungen verantwortlichen Personen verjährt in fünf Jahren von dem Tage an, an dem der Geschädigte Kenntnis vom Schaden und von der Person des Ersatzpflichtigen erlangt hat, jedenfalls aber mit dem Ablaufe von zehn Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.
 
-<sup>2</sup> Wird die Klage aus einer strafbaren Handlung hergeleitet, für die das Strafrecht eine längere Verjährung vorschreibt, so gilt diese auch für den Zivilanspruch.
+<sup>2</sup> Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.
+
+[^art_919-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 
 ##### E. Bei Kredit- und Versicherungsgenossenschaften
 
@@ -13206,7 +13234,7 @@ Die Firma einer Handelsgesellschaft oder einer Genossenschaft muss sich von alle
 
 <sup>2</sup> Die Firma der Zweigniederlassung eines Unternehmens, dessen Sitz sich im Auslande befindet, muss überdies den Ort der Hauptniederlassung, den Ort der Zweigniederlassung und die ausdrückliche Bezeichnung als solche enthalten.
 
-##### V. …
+##### V. ...
 
 ###### Art. 953[^art_953-1]
 
@@ -15630,19 +15658,15 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 ### Vierunddreissigster Titel: Anleihensobligationen
 
-#### Erster Abschnitt: <br>Prospektzwang bei Ausgabe von Anleihensobligationen
-
-##### Art. 1156
-
-<sup>1</sup> Anleihensobligationen dürfen nur auf Grund eines Prospektes öffentlich zur Zeichnung aufgelegt oder an der Börse eingeführt werden.
-
-<sup>2</sup> Die Bestimmungen über den Prospekt bei Ausgabe neuer Aktien finden entsprechende Anwendung; überdies soll der Prospekt die nähern Angaben enthalten über das Anleihen, insbesondere die Verzinsungs- und Rückzahlungsbedingungen, die für die Obligationen bestellten besondern Sicherheiten und gegebenenfalls die Vertretung der Anleihensgläubiger.
-
-<sup>3</sup> Sind Obligationen ohne Zugrundelegung eines diesen Vorschriften entsprechenden Prospektes ausgegeben worden, oder enthält dieser unrichtige oder den gesetzlichen Erfordernissen nicht entsprechende Angaben, so sind die Personen, die absichtlich oder fahrlässig mitgewirkt haben, solidarisch für den Schaden haftbar.
+#### Erster Abschnitt: ...
 
 #### Zweiter Abschnitt:[^zweiter_abschnitt_gläubigergemeinschaft_-1] <br>Gläubigergemeinschaft bei Anleihensobligationen
 
 [^zweiter_abschnitt_gläubigergemeinschaft_-1]: Fassung gemäss Ziff. I des BG vom 1. April 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 791; BBl 1947 III 869). Siehe die SchlB zu diesem Abschn. (zweiter Abschn. des XXXIV. Tit.) am Schluss des OR.
+
+##### Art. 1156[^art_1156-1]
+
+[^art_1156-1]: Aufgehoben durch Anhang Ziff. 1 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
 
 ##### A. Voraussetzungen
 
@@ -16412,7 +16436,7 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 #### Art. 2
 
-…[^art_2-4]
+*...*[^art_2-4]
 
 [^art_2-4]: Die Änderungen können unter AS 1949 I 802 konsultiert werden.
 
@@ -16493,7 +16517,7 @@ Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften v
 
 <sup>2</sup> Wenn bei der Aufstellung einer Bilanz ein solcher Bundesratsbeschluss zur Anwendung gekommen ist, ist dies in der Bilanz zu vermerken.
 
-#### II. …
+#### II. *...*
 
 ##### Art. 6[^art_6-13]
 
@@ -16561,7 +16585,7 @@ Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar 1918[^art_1
 [^art_13-2]: [AS 34 231, 35 297, 36 623 893]
 [^art_13-3]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
 
-### H. …
+### H. *...*
 
 #### Art. 14[^art_14-3]
 
@@ -16571,7 +16595,7 @@ Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar 1918[^art_1
 
 #### Art. 15
 
-…[^art_15-1]
+*...*[^art_15-1]
 
 [^art_15-1]: Die Änderungen können unter AS 53 185 konsultiert werden.
 
@@ -16589,7 +16613,7 @@ Die Vorschriften des Bankengesetzes vom 8. November 1934[^art_16-1] bleiben vorb
 
 ##### Art. 17
 
-…[^art_17-1]
+*...*[^art_17-1]
 
 [^art_17-1]: Die Änderungen können unter AS 53 185 konsultiert werden.
 
@@ -16673,7 +16697,7 @@ Hat eine Gesellschaft durch blosse Wiedergabe von Bestimmungen des bisherigen Re
 
 #### Art. 7
 
-…[^art_7-4]
+*...*[^art_7-4]
 
 [^art_7-4]: Die Änderungen können unter AS 1992 733 konsultiert werden.
 
@@ -16693,8 +16717,8 @@ Der Bundesrat bestimmt das Inkrafttreten.
 
 [^schlussbestimmungen_zum_zweiten_abschnit-1]: Eingefügt durch Ziff. II des BG vom 1. April 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 791; BBl 1947 III 869).
 
-- 1. [^schlussbestimmungen_zum_zweiten_abschnit-2] …
-- 2. [^schlussbestimmungen_zum_zweiten_abschnit-3] …
+- 1. [^schlussbestimmungen_zum_zweiten_abschnit-2] *...*
+- 2. [^schlussbestimmungen_zum_zweiten_abschnit-3] *...*
 - 3. Die unter dem bisherigen Recht gefassten Gemeinschaftsbeschlüsse behalten ihre Gültigkeit unter dem neuen Recht.
 - Für Beschlüsse, die nach Inkrafttreten dieses Gesetzes gefasst werden, sind die Vorschriften des neuen Rechts massgebend.
 - Sind indessen einem Schuldner schon unter dem bisherigen Recht durch Gläubigergemeinschaftsbeschlüsse Erleichterungen gewährt worden, die den in Artikel 1170 vorgesehenen gleich oder entsprechend sind, so müssen sie bei der Anwendung dieser Vorschrift angemessen berücksichtigt werden.
