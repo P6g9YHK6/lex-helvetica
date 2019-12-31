@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20180923/de"
-version_date: "2018-09-23"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20200101/de"
+version_date: "2020-01-01"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 23. September 2018)
+vom 18. April 1999 (Stand am 1. Januar 2020)
 
 ## Präambel
 
@@ -895,7 +895,7 @@ Der Bund erhebt eine Abgabe für die Benützung der Nationalstrassen durch Motor
 - d. der Reinertrag der Abgabe nach Artikel 131 Absatz 2 Buchstabe b;
 - e. ein Anteil des Reinertrags der Verbrauchssteuer auf allen Treibstoffen, ausser den Flugtreibstoffen, nach Artikel 131 Absatz 1 Buchstabe e; der Anteil beträgt je 9 Prozent der Mittel nach Buchstabe c und der Hälfte des Reinertrags der Verbrauchssteuer auf allen Treibstoffen, ausser den Flugtreibstoffen, höchstens aber 310 Millionen Franken pro Jahr; das Gesetz regelt die Indexierung dieses Betrags;
 - f. in der Regel 10 Prozent des Reinertrags der Verbrauchssteuer auf allen Treibstoffen, ausser den Flugtreibstoffen, nach Artikel 131 Absatz 1 Buchstabe e;
-- g. [^art_86verwendung-3] …
+- g. die Erträge zur Kompensation von Mehraufwendungen für neu ins Nationalstrassennetz aufgenommene Strecken aus der Spezialfinanzierung nach Absatz 3 Buchstabe g und aus Beiträgen der Kantone;
 - h. weitere vom Gesetz zugewiesene Mittel, die im Zusammenhang mit dem Strassenverkehr stehen.
 
 <sup>3</sup> Für folgende Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr wird eine Spezialfinanzierung geführt:
@@ -906,16 +906,14 @@ Der Bund erhebt eine Abgabe für die Benützung der Nationalstrassen durch Motor
 - d. allgemeine Beiträge an die kantonalen Kosten für Strassen, die dem Motorfahrzeugverkehr geöffnet sind;
 - e. Beiträge an Kantone ohne Nationalstrassen;
 - f. Forschung und Verwaltung;
-- g. [^art_86verwendung-4] …
+- g. Beiträge an den Fonds nach Absatz 2 Buchstabe g.
 
 <sup>4</sup> Der Spezialfinanzierung wird die Hälfte des Reinertrags der Verbrauchssteuer auf allen Treibstoffen, ausser den Flugtreibstoffen, nach Artikel 131 Absatz 1 Buchstabe e abzüglich der Mittel nach Absatz 2 Buchstabe e gutgeschrieben.
 
 <sup>5</sup> Ist der Bedarf in der Spezialfinanzierung ausgewiesen und soll in der Spezialfinanzierung eine angemessene Rückstellung gebildet werden, so sind Erträge aus der Verbrauchssteuer nach Artikel 131 Absatz 1 Buchstabe d, statt dem Fonds zuzuweisen, der Spezialfinanzierung gutzuschreiben.
 
-[^art_86verwendung-1]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^art_86verwendung-1]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018, Abs. 2 Bst. g und 3 Bst. g in in Kraft seit 1. Jan. 2020 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
 [^art_86verwendung-2]: * Mit Übergangsbestimmung.
-[^art_86verwendung-3]: Tritt am 1. Jan. 2020 in Kraft.
-[^art_86verwendung-4]: Tritt am 1. Jan. 2020 in Kraft.
 
 ##### Art. 87 Eisenbahnen und weitere Verkehrsträger[^art_87eisenbahnen-1]*
 
@@ -959,7 +957,7 @@ Für die folgenden Aufgaben und Aufwendungen im Zusammenhang mit dem Luftverkehr
 
 <sup>3</sup> Er nimmt bei der Erfüllung seiner Aufgaben Rücksicht auf solche Netze. Er ersetzt Wege, die er aufheben muss.
 
-[^art_88fuss-1]: Angenommen in der Volksabstimmung vom 23. Sept. 2018, in Kraft seit 23. Sept. 2018 (BB vom 13. März 2018, BRB vom 21. Jan. 2019 – AS 2019 525; BBl 2016 1791, 2017 5901, 2018 1859, 2019 1311).
+[^art_88fuss-1]: Angenommen in der Volksabstimmung vom 23. Sept. 2018, in Kraft seit 23. Sept. 2018 (BB vom 13. März 2018, BRB vom 27. Jan. 2019 – AS 2019 525; BBl 2016 1791, 2017 5901, 2018 1859, 2019 1311).
 
 #### 6. Abschnitt: Energie und Kommunikation
 
@@ -1415,10 +1413,10 @@ Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtig
 
 [^art_121gesetzgebung-1]: * Mit Übergangsbestimmung.
 [^art_121gesetzgebung-2]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
-[^art_121gesetzgebung-3]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB vom 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^art_121gesetzgebung-4]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB vom 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^art_121gesetzgebung-5]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB vom 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^art_121gesetzgebung-6]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB vom 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^art_121gesetzgebung-3]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^art_121gesetzgebung-4]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^art_121gesetzgebung-5]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^art_121gesetzgebung-6]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
 
 ##### Art. 121*a*[^art_121asteuerung-1] Steuerung der Zuwanderung[^art_121asteuerung-2]*
 
@@ -2372,7 +2370,7 @@ Datum des Inkrafttretens: 1. Januar 2000[^art_197-18]
 [^art_197-11]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^art_197-12]: SR 831.10
 [^art_197-13]: Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005 (BB vom 17. Juni 2005, BRB vom 19. Jan. 2006 – AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061).
-[^art_197-14]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB vom 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^art_197-14]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
 [^art_197-15]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
 [^art_197-16]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 – AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
 [^art_197-17]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
@@ -3780,9 +3778,8 @@ Leistungen
 
 Leistungsfähigkeit
 
-– wirtschaftliche 127
-
-– finanzielle 135
+- – wirtschaftliche 127
+- – finanzielle 135
 
 Leistungsnachweis ökologischer 104
 
