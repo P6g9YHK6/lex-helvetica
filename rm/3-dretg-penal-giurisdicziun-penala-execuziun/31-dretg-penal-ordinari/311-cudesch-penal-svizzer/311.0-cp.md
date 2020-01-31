@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Cudesch penal svizzer dals 21 da december 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20191101/rm"
-version_date: "2019-11-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20200201/rm"
+version_date: "2020-02-01"
 type: "Lescha federala"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 # Cudesch penal svizzer
 
-dals 21 da december 1937 (versiun dal 1. da november 2019).
+dals 21 da december 1937 (versiun dal 1. da favrer 2020)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -4647,7 +4647,7 @@ Il funcziunari che gida a fugir u che lascha fugir in arrestà, in praschunier u
 
 ##### Art. 321
 
-<sup>1.</sup> Spirituals, advocats, defensurs, notars, advocats da patenta, revisurs ch’èn suttamess al secret professiunal tenor il Dretg d’obligaziuns (DO)[^art_321-1], medis, dentists, chiropratichers, apotechers, spendreras, psicologs sco er lur persunal auxiliar che palaisan in secret ch’è vegnì confidà ad els pervia da lur professiun ubain ch’els han percepì cun pratitgar lur professiun, vegnan chastiads, sin plant, cun in chasti da detenziun fin a 3 onns u cun in chasti pecuniar.[^art_321-2]
+<sup>1.</sup> Spirituals, advocats, defensurs, notars, advocats da patenta, revisurs ch’èn suttamess al secret professiunal tenor il Dretg d’obligaziuns (DO)[^art_321-1], medis, dentists, chiropratichers, apotechers, spendreras, psicologs, tgirunzs, fisioterapeuts, ergoterapeuts, cussegliaders da nutriment, optometrists, osteopats sco er lur persunal auxiliar che palaisan in secret ch’è vegnì confidà ad els pervia da lur professiun ubain ch’els han percepì cun pratitgar lur professiun, vegnan chastiads, sin plant, cun in chasti da detenziun fin a 3 onns u cun in chasti pecuniar.[^art_321-2]
 
 Medemamain vegnan chastiads students che palaisan in secret ch’els han percepì durant lur studi.
 
@@ -4658,7 +4658,7 @@ La violaziun dal secret professiunal resta chastiabla er suenter la finiziun da 
 <sup>3.</sup> Resalvadas restan las disposiziuns federalas e chantunalas davart ils dretgs d'annunzia e da cundecisiun, davart l'obligaziun da dar perditga e davart l'obligaziun d'infurmar in'autoritad.[^art_321-3]
 
 [^art_321-1]: SR 220
-[^art_321-2]: Versiun tenor l’art. 48 cifra 1 da la LF dals 18 da mars 2011 davart las professiuns psicologicas, en vigur dapi il 1. d’avr. 2013 (AS 2012 1929, 2013 915 975; BBl 2009 6897). 
+[^art_321-2]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 30 da sett. 2016 davart las professiuns da sanadad, en vigur dapi il 1. da favr. 2020 (AS 2020 57; BBl 2015 8715). 
 [^art_321-3]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431). 
 
 #### Secret professiunal en la perscrutaziun vi da l’uman
