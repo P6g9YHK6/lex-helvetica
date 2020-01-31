@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Swiss Criminal Code of 21 December 1937"
 short: "SCC"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20191101/en"
-version_date: "2019-11-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20200201/en"
+version_date: "2020-02-01"
 type: "Federal act"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 # Swiss Criminal Code
 
-of 21 December 1937 (Status as of 1 November 2019)
+of 21 December 1937 (Status as of 1 February 2020)
 
 The Federal Assembly the Swiss Confederation,
 
@@ -54,7 +54,7 @@ No one may be punished for an act unless it has been expressly de- 1. No penalty
 <sup>3</sup> If the person concerned has been prosecuted in a foreign country at the request of the Swiss authorities, then unless the offence involves a gross violation of the principles of the Federal Constitution or the Convention from 4 November 1950[^art_3-1] for the protection of Human Rights and Fundamental Freedoms (ECHR), he is not prosecuted in Switzerland for the same offence if:
 
 - a. the foreign court has acquitted him and the judgment has taken full legal effect;
-- b. the penalty to which he had been sentenced in the foreign country has been served, suspended or has prescribed.
+- b. the penalty to which he had been sentenced in the foreign country has been served, remitted or become time-barred.
 
 <sup>4</sup> If the person prosecuted abroad at the request of the Swiss authorities has not served the sentence or has only served it in part, the whole sentence or the remainder shall be served in Switzerland. The court decides whether a measure that has not been executed abroad or has only been served in part must be executed or continued in Switzerland.
 
@@ -84,7 +84,7 @@ a<sup>bis</sup>.[^art_5-2] sexual acts with dependent persons (Art. 188) and sex
 <sup>2</sup> Unless the offence involves a gross violation of the principles of the Federal Constitution and the ECHR[^art_5-4], the person concerned is not liable to further prosecution in Switzerland for the offence if:
 
 - a. he has been acquitted of the offence abroad in a legally binding judgment;
-- b. the sentence that was imposed abroad has been served, waived, or has prescribed.
+- b. the sentence that was imposed abroad has been served, remitted, or become time-barred.
 
 <sup>3</sup> If the person concerned has been convicted of the offence abroad and if the sentence imposed abroad has been partly served, the court shall take the part served into account in the sentence to be imposed. The court decides whether a measure ordered abroad but only partly executed there must be continued or taken into account in the sentence imposed in Switzerland.
 
@@ -107,7 +107,7 @@ a<sup>bis</sup>.[^art_5-2] sexual acts with dependent persons (Art. 188) and sex
 <sup>3</sup> Unless the offence involves a gross violation of the principles of the Federal Constitution and of the ECHR[^art_6-1], the person concerned is not liable to further prosecution in Switzerland if:
 
 - a. he has been acquitted of the offence abroad in a legally binding judgment;
-- b. the sentence that was imposed abroad has been executed, waived, or has prescribed.
+- b. the sentence that was imposed abroad has been served, remitted, or become time-barred.
 
 <sup>4</sup> If the person concerned has been convicted of the offence abroad and if the sentence imposed abroad has been partly served, the court shall take the part served into account in the sentence to be imposed. The court decides whether a measure ordered abroad but only partly executed there must be continued or taken into account in the sentence imposed in Switzerland.
 
@@ -133,7 +133,7 @@ a<sup>bis</sup>.[^art_5-2] sexual acts with dependent persons (Art. 188) and sex
 <sup>4</sup> Unless the offence involves a gross violation of the principles of the Federal Constitution and the ECHR[^art_7-1], the person concerned is not liable to further prosecution in Switzerland for the offence if:
 
 - a. he has been acquitted of the offence abroad in a legally binding judgment;
-- b. the sentence that was imposed abroad has been served, waived, or has prescribed.
+- b. the sentence that was imposed abroad has been served, remitted, or become time-barred.
 
 <sup>5</sup> If the person concerned has been convicted of the offence abroad and if the sentence imposed abroad has been partly served, the court shall take the part served into account in the sentence to be imposed. The court decides whether a measure ordered abroad but only partly executed there must be continued or taken into account in the sentence imposed in Switzerland.
 
@@ -1678,7 +1678,7 @@ The conduct orders that the court or the executive authority may impose on the o
 
 The cantons shall guarantee the provision of social assistance for the duration of the criminal proceedings and of the execution of the sentence which may be claimed voluntarily.
 
-## Title Six: Limitation
+## Title Six: Statute of Limitations
 
 ### 1. Limitation of prosecution rights Periods
 
@@ -1739,7 +1739,7 @@ The limitation period begins on the day on which the judgment becomes legally en
 
 #### Art. 101
 
-<sup>1</sup> There is no limitation of the right to prosecute the offences of:
+<sup>1</sup> There is no statue of limitations for the offences of:
 
 - a. genocide (Art. 264);
 - b. crimes against humanity (Art. 264a para. 1 and 2);
@@ -1747,9 +1747,9 @@ The limitation period begins on the day on which the judgment becomes legally en
 - d. felonies that have caused or threatened to cause danger to life and limb to a large number of persons as a method of extortion or duress, in particular through the use of means of mass destruction, the causing of catastrophes, or as part of a hostage taking offence.
 - e.[^art_101-1] sexual acts with children (Art. 187 No 1), indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of judgement or resistance (Art. 191), sexual acts with persons in institutional care, prisoners and persons on remand (Art. 192 para. 1) and exploitation of a person in a position of need or dependency (Art. 193 para. 1) if committed against children under the age of 12.[^art_101-2]
 
-<sup>2</sup> If the right to prosecute the offence would have been time barred had Articles 97 and 98 applied, the court may in its discretion impose a more lenient penalty.
+<sup>2</sup> If the right to prosecute the offence would have become time barred had Articles 97 and 98 applied, the court may in its discretion impose a more lenient penalty.
 
-<sup>3</sup> Paragraphs 1 letters a, c and d and paragraph 2 apply if the right to prosecute or execute the sentence had not been time barred by 1 January 1983 in accordance with the law applicable until that point in time. Paragraph 1 letter b applies if the right to prosecute or execute the penalty is not time barred under the previous law when the Amendment of 18 June 2010 to this Code comes into force. Paragraph 1 letter e applies if the prosecution or the sentence is not time barred by 30 November 2008 in accordance with the law applicable until that point in time.<sup>118119</sup>
+<sup>3</sup> Paragraphs 1 letters a, c and d and paragraph 2 apply if the right to prosecute or execute the sentence had not become time barred by 1 January 1983 in accordance with the law applicable until that point in time. Paragraph 1 letter b applies if the right to prosecute or execute the penalty has not become time barred under the previous law when the Amendment of 18 June 2010 to this Code comes into force. Paragraph 1 letter e applies if the prosecution or the sentence has not become time barred by 30 November 2008 in accordance with the law applicable until that point in time.<sup>118119</sup>
 
 [^art_101-1]: Inserted by No I 1 of the FA of 15 June 2012 (Non-applicability of Limitation to Sexual or Pornography Offences against Prepubescent Children), in force since 1 Jan. 2013 (AS 2012 5951; BBl 2011 5977). 
 [^art_101-2]: Amended by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863). 
@@ -1925,7 +1925,7 @@ Any person who causes the death of another through negligence or recklessness is
 
 <sup>3</sup> Any woman who has her pregnancy terminated or otherwise participates in the termination of her pregnancy following the end of the twelfth week since her last period and without the requirements of Article 119 being fulfilled is liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>4</sup> In cases falling under paragraphs 1 and 3 above, prescription takes effect after three years.[^art_118-3]
+<sup>4</sup> Cases falling under paragraphs 1 and 3 above are subject to a limitation period of three years.[^art_118-3]
 
 [^art_118-1]: Amended by No I of the FA of 23 March 2001 (Abortion), in force since 1 Oct. 2002 (AS 2002 2989 2992; BBl 1998 3005 5376). 
 [^art_118-2]: Term in accordance with No II 1 para. 4 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book. 
@@ -4042,7 +4042,7 @@ Any person who from neutral Swiss territory acts in a hostile manner towards or 
 
 <sup>2</sup> The Federal Council shall order a prosecution only if a request to do so is received from the government of the foreign state in the case of Article 296 or from a governing officer of the international organisation in the case of Article 297. In times of active service, the Federal Council may also order a prosecution in the absence of a request.
 
-<sup>3</sup> In the case of Articles 296 and 297, the right to prosecution is subject to a time limit of two years.[^art_302-2]
+<sup>3</sup> In the case of Articles 296 and 297, the right to prosecute is subject to a limitation period of two years.[^art_302-2]
 
 [^art_302-1]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249). 
 [^art_302-2]: Amended by No I of the FA of 22 March 2002 (Limitation of the Right to Prosecute), in force since 1 Oct. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649). 
@@ -4261,14 +4261,14 @@ Any public official who assists or allows a person under arrest, a convicted pri
 
 #### Art. 321
 
-<sup>1.</sup> Any person who in his capacity as a member of the clergy, lawyer, defence lawyer, notary, patent attorney, auditor subject to a duty of confidentiality under the Code of Obligations (CO)[^art_321-1], doctor, dentist, chiropractor, pharmacist, midwife, psychologist or as an auxiliary to any of the foregoing persons discloses confidential information that has been confided to him in his professional capacity or which has come to his knowledge in the practice of his profession is liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.[^art_321-2] A student who discloses confidential information that has come to his knowledge in the course of his studies is also liable to the foregoing penalties. A breach of professional confidentiality remains an offence following the termination of professional employment or of the studies.
+<sup>1.</sup> Any person who in his capacity as a member of the clergy, lawyer, defence lawyer, notary, patent attorney, auditor subject to a duty of confidentiality under the Code of Obligations (CO)[^art_321-1], doctor, dentist, chiropractor, pharmacist, midwife, psychologist, nurse, physiotherapist, occupational therapist, dietician, optometrist, osteopath or as an assistant to any of the foregoing persons discloses confidential information that has been confided to him in his professional capacity or which has come to his knowledge in the practice of his profession is liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.[^art_321-2] A student who discloses confidential information that has come to his knowledge in the course of his studies is also liable to the foregoing penalties. A breach of professional confidentiality remains an offence following the termination of professional employment or of the studies.
 
 <sup>2.</sup> The person disclosing the information is not liable to any penalty if he does so with the consent of the person to whom the information pertains or on the basis of written authorisation issued in response to his application by a superior authority or supervisory authority.
 
 <sup>3.</sup> The federal and cantonal provisions on the duties to report and cooperate, the duty to testify and on the obligation to provide information to an authority are reserved.[^art_321-3]
 
 [^art_321-1]: SR 220
-[^art_321-2]: Amended by Art. 48 No 1 of the Psychology Professions Act of 18 March 2011, in force since 1 April 2013 (AS 2012 1929, 2013 915 975; BBl 2009 6897). 
+[^art_321-2]: Amended by Annex No 1 of the Healthcare Occupations Act of 30 Sept. 2016, in force since 1 Feb. 2020 (AS 2020 57; BBl 2015 8715). 
 [^art_321-3]: Amended by Annex No 1 of the FA of 15 Dec. 2017 (Child Protection), in force since 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431). 
 
 ### Breach of professional confidentiality in research involving human beings
@@ -4591,7 +4591,7 @@ Any person who finds or comes into the possession of property and fails to make 
 - a. the limitation periods for the prosecution of felonies and misdemeanours are increased by half and the limitation periods for the prosecution of contraventions by twice the ordinary duration;
 - b. the limitation periods for the prosecution of contraventions that exceed one year are increased by the ordinary duration;
 - c. the rules on the interruption and suspension of the limitation period for prosecution are repealed. Article 11 paragraph 3 of the Federal Act of 22 March 1974 on Administrative Criminal Law remains reserved;
-- d. prescription of the right to prosecute no longer applies if a judgment is issued by a court of first instance before expiry of the limitation period.
+- d. the limitation period for prosecution no longer applies if a judgment is issued by a court of first instance before expiry of the limitation period.
 - e. the limitation periods for the execution of penalties for felonies and misdemeanours continue to apply, and those for penalties for contraventions are increased by one half.
 - f. the provisions on the suspension of the limitation period for the execution of a penalty continue to apply, and those on interruption are repealed.
 
@@ -5497,7 +5497,7 @@ In the case of convictions based on this Code or any other federal act, where im
 
 ##### Art. 389
 
-<sup>1</sup> Unless the law provides otherwise, the provisions of the new law on time limits for prosecution and the execution of sentences and measures, if they are less strict, also apply to offenders who have committed offences or been convicted before this Code comes into force.
+<sup>1</sup> Unless the law provides otherwise, the provisions of the new statute of limitations for prosecution and the execution of sentences and measures, if they are less strict, also apply to offenders who have committed offences or been convicted before this Code comes into force.
 
 <sup>2</sup> The periods of time that have elapsed before the new law comes into force are taken into account.
 
@@ -5839,7 +5839,7 @@ Interruption of execution Art. 92
 
 ## Title Five: Probation Assistance, Conduct Orders and Voluntary Social Supervision Probation assistance Art. 93 Conduct orders Art. 94 General provisions Art. 95 Social assistance Art. 96 
 
-## Title Six: Limitation 1. Limitation of prosecution rights. 
+## Title Six: Statute of Limitations 1. Limitation of prosecution rights. 
 
 Periods Art. 97
 
