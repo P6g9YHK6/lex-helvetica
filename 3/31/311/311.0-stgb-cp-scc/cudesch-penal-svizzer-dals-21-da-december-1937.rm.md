@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Cudesch penal svizzer dals 21 da december 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20200201/rm"
-version_date: "2020-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20200303/rm"
+version_date: "2020-03-03"
 type: "Lescha federala"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 # Cudesch penal svizzer
 
-dals 21 da december 1937 (versiun dal 1. da favrer 2020)
+dals 21 da december 1937 (versiun dal 3 da mars 2020)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -432,11 +432,11 @@ Sch’ina persuna che ha il dretg da purtar plant porta plant cunter ina persuna
 
 <sup>2</sup> Sch’il chasti pecuniar è vegnì decretà d’ina autoritad administrativa, decida il derschader davart il chasti da detenziun subsidiar.
 
-3–5 …[^art_36-1]
+3–5 ...[^art_36-1]
 
 [^art_36-1]: Abolì tras la cifra I 1 da la LF dals 19 da zer. 2015 (midadas dal dretg da sancziuns), cun effect dapi il 1. da schan. 2018 (AS 2016 1249; BBl 2012 4721). 
 
-##### 2. …
+##### 2. ...
 
 ###### Art. 37–39[^art_37-1]
 
@@ -1218,7 +1218,7 @@ dischonuraziun (art. 191) u promoziun da la prostituziun (art. 195); u
 
 - a. en cas dʼin scumond tenor lʼartitgel 67 alinea 1 u tenor lʼartitgel 67b: suenter inʼexecuziun da 2 onns;
 - b. en cas dʼin scumond da durada limitada tenor lʼartitgel 67 alinea 2: suenter la mesadad da la durada dal scumond, il pli baud dentant suenter inʼexecuziun da 3 onns;
-- c.[^art_67c-2] …
+- c.[^art_67c-2] ...
 - d.[^art_67c-3] en cas d'in scumond per vita duranta tenor l'artitgel 67 alinea 2<sup>bis</sup>: suenter 10 onns da l'execuziun.
 
 <sup>6</sup> Schʼins na sto betg pli temair chʼil delinquent fetschia abus dʼina activitad per commetter ulteriurs crims u delicts u chʼel commettia ulteriurs crims u delicts en cas chʼel ha contact cun tschertas persunas u cun persunas dʼina tscherta gruppa e schʼel ha – uschenavant chʼins pudeva pretender dad el – remplazzà il donn chʼel aveva chaschunà, abolescha lʼautoritad cumpetenta il scumond en ils cas tenor lʼalinea 4 u 5.
@@ -2147,7 +2147,7 @@ Tgi che sa participescha ad in’agressiun cunter in u cunter plirs umans che ch
 <sup>3</sup> Sch’il delinquent agescha per motivs d’engurdientscha, vegn el chastià cun in chasti da detenziun fin a 3 onns u cun in chasti pecuniar. Cun il chasti da detenziun sto vegnir collià in chasti pecuniar.[^art_135-4]
 
 [^art_135-1]: Versiun tenor la cifra I da la LF dals 23 da zer. 1989, en vigur dapi il 1. da schan. 1990 (AS 1989 2449; BBl 1985 II 1009). 
-[^art_135-2]: Nova circumscripziun da la smanatscha da chasti tenor la cifra II 1 al. 16 da la LF dals 13 da dec. 2002, en vigur dapi il 1. da schan. 2007 (AS 2006 3459; BBl 1999 1979). 
+[^art_135-2]: Nova circumscripziun da la smanatscha da chasti tenor la cifra II 1 al. 16 da la LF dals 13 da dec. 2002, en vigur dapi il 1. da schan. 2007 (AS 2006 3459; BBl 1999 1979). La rectificaziun da la Cumissiun da redacziun da la AF dals 25 da favrer 2020 concerna mo il text franzos (AS 2020 623). 
 [^art_135-3]: Integrà tras la cifra I da la LF dals 5 d’oct. 2001 (acts chastiabels cunter l’integritad sexuala; scumond da posseder pornografia dira), en vigur dapi il 1. d’avr. 2002 (AS 2002 408; BBl 2000 2943). 
 [^art_135-4]: Expressiun tenor la cifra II 1 al. 7 da la LF dals 13 da dec. 2002, en vigur dapi il 1. da schan. 2007 (AS 2006 3459; BBl 1999 1979). Questa midada è vegnida resguardada en l’entir segund cudesch qua avant maun. 
 
@@ -2597,7 +2597,7 @@ vegn chastià cun in chasti da detenziun fin a 3 onns u cun in chasti pecuniar.
 
 [^art_171-1]: SR 281.1
 
-#### 4. Disposiziuns generalas. …
+#### 4. Disposiziuns generalas. ...
 
 ##### Art. 172[^art_172-1]
 
@@ -2929,9 +2929,9 @@ vegn chastià cun in chasti da detenziun fin a 5 onns u cun in chasti pecuniar.
 
 <sup>4.</sup> Sch’il delinquent ha agì sut l’influenza d’ina errur presumond che l’uffant haja almain 16 onns, ma sch’el avess – observond la precauziun duaivla – pudì evitar l’errur, vegn el chastià cun in chasti da detenziun fin a 3 onns u cun in chasti pecuniar.
 
-<sup>5.</sup> …[^art_187-2]
+<sup>5.</sup> ...[^art_187-2]
 
-6\. …[^art_187-3]
+6\. ...[^art_187-3]
 
 [^art_187-1]: Versiun tenor la cifra I 1 da la LF dals 13 da dec. 2013 davart il scumond dʼactivitad e davart il scumond da contact e dʼareal, en vigur dapi il 1. da schan. 2015 (AS 2014 2055; BBl 2012 8819). 
 [^art_187-2]: Abolì tras la cifra I da la LF dals 21 da mars 1997, cun effect dapi il 1. da sett. 1997 (AS 1997 1626; BBl 1996 IV 1318 1322). 
@@ -4857,7 +4857,7 @@ vegn chastià, sin plant dal locatari, cun multa.
 
 [^applicaziun_per_persunas_giuridicas_per_-1]: Ussa: interpresas singulas.
 
-##### 1. …
+##### 1. ...
 
 ###### Art. 326[^art_326-1]
 
@@ -5019,13 +5019,13 @@ Sche prescripziuns federalas renvieschan a disposiziuns che vegnan midadas u abo
 
 <sup>2</sup> Ils chantuns han il dretg da smanatschar cun sancziuns las cuntravenziuns cunter il dretg administrativ e cunter il dretg processual chantunal.
 
-### Segund titel: …
+### Segund titel: ...
 
 #### Art. 336–338[^art_336-1]
 
 [^art_336-1]: Abolì tras la cifra II 8 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, cun effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085). 
 
-### Terz titel: …
+### Terz titel: ...
 
 #### Art. 339–348[^art_339-1]
 
@@ -5303,7 +5303,7 @@ Ils organs da polizia da la Confederaziun e dals chantuns exequeschan las dispos
 [^art_355c-1]: Integrà tras l’art. 3 cifra 4 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi il 1. da zer. 2008 (AS 2008 447 2179 2227; BBl 2004 5965). 
 [^art_355c-2]: Cunvegna dals 26 d’oct. 2004 tranter la Confederaziun svizra, l’Uniun europeica e la Communitad europeica davart l’associaziun da quest stadi a la realisaziun, a l’applicaziun ed al svilup da l’acquist a Schengen (SR 0.362.31); Cunvegna dals 28 d’avr. 2005 tranter la Confederaziun svizra ed il Reginavel dal Danemarc davart la constituziun da dretgs e d’obligaziuns tranter quests dus stadis areguard la collavuraziun tenor Schengen (SR 0.362.33); Cunvegna dals 17 da dec. 2004 tranter la Confederaziun svizra, la Republica da l’Islanda ed il Reginavel da la Norvegia davart la realisaziun, l’applicaziun ed il svilup da l’acquist a Schengen e davart ils criteris e las proceduras per determinar il stadi cumpetent per examinar ina dumonda d’asil inoltrada en Svizra, en Islanda u en Norvegia (SR 0.362.32); Protocol dals 28 da favr. 2008 tranter la Confederaziun svizra, l’Uniun europeica, la Communitad europeica ed il Principadi da Liechtenstein davart la participaziun dal Principadi da Liechtenstein a la Cunvegna tranter la Confederaziun svizra, l’Uniun europeica e la Communitad europeica davart l’associaziun da la Confederaziun svizra a la realisaziun, a l’applicaziun ed al svilup da l’acquist da Schengen (SR 0.362.311). 
 
-#### 5ter. …
+#### 5ter. ...
 
 ##### Art. 355d[^art_355d-1]
 
@@ -5336,7 +5336,7 @@ Sch’ina autoritad d’inquisiziun constatescha che objects pornografics (art. 
 
 [^art_362-1]: Versiun tenor la cifra 1 da l’agiunta dal COF dals 27 da sett. 2013 (Convenziun da Lanzarote), en vigur dapi il 1. da fan. 2014 (AS 2014 1159; BBl 2012 7571). 
 
-### Tschintgavel titel: …
+### Tschintgavel titel: ...
 
 #### Art. 363[^art_363-1]
 
@@ -5452,7 +5452,7 @@ t.[^art_365-18] examinar mesiras d’allontanament envers persunas estras tenor 
 - c. l’Uffizi federal da polizia en il rom da proceduras da retschertga da la polizia giudiziala;
 - d. la Gruppa da defensiun[^art_367-3];
 - e.[^art_367-4] il Secretariat da stadi per migraziun[^art_367-5];
-- f.[^art_367-6] …
+- f.[^art_367-6] ...
 - g. las autoritads chantunalas da la polizia d’esters;
 - h. las autoritads chantunalas ch’èn cumpetentas per il traffic sin via; i.[^art_367-7] las autoritads federalas ch’èn cumpetentas per realisar controllas da segirezza relativas a persunas en il senn da l’artitgel 2 alinea 2 litera a da la Lescha federala dals 21 da mars 1997[^art_367-8] davart mesiras per mantegnair la segirezza interna;
 - j.[^art_367-9] l’Uffizi federal dal servetsch civil[^art_367-10];
@@ -6915,7 +6915,7 @@ Cuntravenziuns cunter las disposiziuns per la protecziun da locataris da localit
 
 Applicaziun per persunas giuridicas, per societads commerzialas e per firmas singulas
 
-- 1. … Art. 326
+- 1. ... Art. 326
 - 2. En cas da l’artitgel 325<sup>bis</sup> Art. 326<sup>bis</sup>
 
 Surpassament da las disposiziuns davart il dretg commerzial Art. 326<sup>ter</sup>
@@ -6944,11 +6944,11 @@ Applicaziun da la part generala per autras leschas federalas Art. 333
 
 Renviaments a disposiziuns abolidas Art. 334 Leschas chantunalas Art. 335
 
-### Segund titel: …
+### Segund titel: ...
 
 Abolì Art. 336–338
 
-### Terz titel: …
+### Terz titel: ...
 
 Abolì Art. 339–348
 
@@ -6971,7 +6971,7 @@ Abolì Art. 349
 - c. Protecziun da datas Art. 352
 - d. Agids finanzials ed indemnisaziuns Art. 353
 - 3. Collavuraziun tar l’identificaziun da persunas Art. 354
-- 4. … Art. 355
+- 4. ... Art. 355
 - 5. Collavuraziun cun Europol
 - a. Barat da datas Art. 355a
 - b. Extensiun dal mandat Art. 355b
@@ -6980,7 +6980,7 @@ Abolì Art. 349
 
 Cumpetenza Art. 355c
 
-5ter … Art. 355d
+5ter ... Art. 355d
 
 5quater. Biro SIRENE Art. 355e
 
@@ -6990,7 +6990,7 @@ Abolì Art. 356–361
 
 - 6. Communicaziun en cas da pornografia Art. 362
 
-### Tschintgavel titel: …
+### Tschintgavel titel: ...
 
 Abolì Art. 363 e 364
 
