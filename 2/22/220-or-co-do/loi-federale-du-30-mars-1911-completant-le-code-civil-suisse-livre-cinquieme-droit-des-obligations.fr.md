@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20200101/fr"
-version_date: "2020-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20200401/fr"
+version_date: "2020-04-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er janvier 2020)
+du 30 mars 1911 (Etat le 1er avril 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -10686,7 +10686,7 @@ Si la société est manifestement surendettée et que le conseil d’administrat
 
 ###### Art. 731*b*
 
-<sup>1</sup> Un actionnaire, un créancier ou le préposé au registre du commerce peut requérir du tribunal qu’il prenne les mesures nécessaires lorsque l’organisation de la société présente l’une des carences suivantes:
+<sup>1</sup> Un actionnaire ou un créancier ou le préposé au registre du commerce peut requérir du tribunal qu’il prenne les mesures nécessaires lorsque l’organisation de la société présente l’une des carences suivantes:
 
 - 1. un des organes prescrits fait défaut;
 - 2. un organe prescrit n’est pas composé correctement;
@@ -10702,7 +10702,7 @@ Si la société est manifestement surendettée et que le conseil d’administrat
 
 <sup>3</sup> La société peut, pour de justes motifs, demander au juge la révocation de personnes qu’il a nommées.
 
-[^art_731b-1]: Nouvelle teneur selon le ch. I 1 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277). Lors de l’entrée en vigueur de la mod. du 17 mars 2017 du CO (Droit du registre du commerce) (FF 2017 2259), l’al. 1 aura la teneur du ch. II de la présente mod.
+[^art_731b-1]: Nouvelle teneur selon le ch. I 1 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019, sous réserve du ch. 4, en vigueur depuis le 1er mai 2021 (RO 2019 3161, 2020 957; FF 2019 277).
 [^art_731b-2]: Introduit par le ch. I 1 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
 
 #### Chapitre IV: Réduction du capital-actions
@@ -13252,6 +13252,34 @@ Celui qui, intentionnellement ou par négligence, ne procède pas à une inscrip
 <sup>1</sup> Lorsque la loi oblige les intéressés eux-mêmes à requérir une inscription, l’autorité préposée au registre doit, en cas de contravention, frapper les contrevenants d’une amende d’ordre de 10 à 500 francs.
 
 <sup>2</sup> La même amende est prononcée contre les administrateurs d’une société anonyme qui, malgré sommation, ne déposent pas au Bureau du registre du commerce le compte de profits et pertes et le bilan.
+
+#### Articles de la révision du 17 mars 2017 du Titre trentième déjà en vigueur
+
+##### C. Bases de données centrales
+
+###### Art. 928*b*[^art_928b-1]
+
+<sup>1</sup> L’autorité de haute surveillance de la Confédération gère les bases de données centrales des entités juridiques et des personnes inscrites dans les registres des cantons. Les bases de données centrales permettent de différencier et de rechercher les entités juridiques et les personnes inscrites, et de mettre ces données en relation.
+
+<sup>2</sup> La saisie dans la base de données centrale des entités juridiques incombe à l’autorité de haute surveillance de la Confédération. Celle-ci fait en sorte que les données publiques des entités juridiques puissent faire gratuitement l’objet d’interrogations spécifiques sur Internet.
+
+<sup>3</sup> La saisie dans la base de données centrale des personnes incombe aux offices du registre du commerce.
+
+<sup>4</sup> La Confédération est responsable de la sécurité des systèmes d’information et de la légalité du traitement des données.
+
+[^art_928b-1]: Introduit par le ch. I 1 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er avr. 2020 (RO 2020 957; FF 2015 3255).
+
+##### D. Numéro AVS et numéro personnel
+
+###### Art. 928*c*[^art_928c-1]
+
+<sup>1</sup> Les autorités du registre du commerce utilisent systématiquement le numéro AVS pour l’identification des personnes physiques.
+
+<sup>2</sup> Elles ne communiquent le numéro AVS qu’à d’autres services et institutions qui en ont besoin pour accomplir leurs tâches légales en relation avec le registre du commerce et qui sont habilités à l’utiliser de manière systématique.
+
+<sup>3</sup> Les personnes physiques inscrites dans la base de données centrale des personnes se voient en outre attribuer un numéro personnel non signifiant.
+
+[^art_928c-1]: Introduit par le ch. I 1 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er avr. 2020 (RO 2020 957; FF 2015 3255).
 
 ### Titre trente et unième: Des raisons de commerce
 

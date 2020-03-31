@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20200101/it"
-version_date: "2020-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20200401/it"
+version_date: "2020-04-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° gennaio 2020)
+del 30 marzo 1911 (Stato 1° aprile 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -6084,7 +6084,7 @@ Se il mandante è presumibilmente affetto da durevole incapacità di discernimen
 
 <sup>2</sup> Qualora però la cessazione del mandato ponesse in pericolo gli interessi del mandante, il mandatario, il suo erede o il suo rappresentante sono tenuti a provvedere alla continuazione dell’affare medesimo, finché il mandante, il suo erede o il suo rappresentante si trovino in condizioni di provvedervi direttamente.
 
-[^art_405-1]: Nuovo testo giusta l’all. n. 10 della alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^art_405-1]: Nuovo testo giusta l’all. n. 10 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
 ###### II. Effetti della cessazione
 
@@ -10696,8 +10696,8 @@ Se la società è manifestamente oberata di debiti, l’ufficio di revisione ne 
 
 <sup>3</sup> In caso di gravi motivi, la società può chiedere al giudice la revoca di persone da lui nominate.
 
-[^art_731b-1]: Nuovo testo giusta il n. dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275). Con l’entrata in vigore della mod. del del CO del 17 mar. 2017 (Diritto del registro di commercio) (FF 2017 2117), il tenore del cpv. 1 é quella del n. II della presente mod.
-[^art_731b-2]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^art_731b-1]: Nuovo testo giusta il n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019, il n. 4 entra in vigore il 1° mag. 2021 (RU 2019 3161, 2020 957; FF 2019 275
+[^art_731b-2]: Introdotto dal n. I della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
 
 #### Capo quarto: Riduzione del capitale azionario
 
@@ -13234,6 +13234,34 @@ Chiunque è tenuto a fare una notificazione per l’iscrizione nel registro di c
 <sup>1</sup> Qualora la legge obblighi gli interessati a una notificazione per l’iscrizione, l’autorità del registro procederà d’ufficio contro i contravventori, applicando un’ammenda da dieci a cinquecento franchi.
 
 <sup>2</sup> La stessa ammenda è inflitta agli amministratori di una società anonima che non diano seguito alla diffida di depositare presso l’ufficio del registro il conto dei profitti e delle perdite e il bilancio.
+
+### Articoli della modifica del 17 marzo 2017 del Titolo trentesimo in vigore
+
+#### C. Banche dati centrali
+
+##### Art. 928*b*[^art_928b-1]
+
+<sup>1</sup> L’autorità federale di alta vigilanza gestisce le banche dati centrali degli enti giuridici e delle persone iscritti nei registri dei Cantoni. Le banche dati centrali servono a distinguere e localizzare gli enti giuridici e le persone registrati, nonché a collegare tali dati.
+
+<sup>2</sup> La registrazione dei dati nella banca dati centrale degli enti giuridici è di competenza dell’autorità federale di alta vigilanza. Quest’ultima provvede affinché i dati pubblici riguardanti gli enti giuridici siano gratuitamente accessibili per la consultazione individuale via Internet.
+
+<sup>3</sup> La registrazione dei dati nella banca dati centrale delle persone spetta agli uffici del registro di commercio.
+
+<sup>4</sup> La Confederazione è responsabile della sicurezza dei sistemi d’informazione e della legalità del trattamento dei dati.
+
+[^art_928b-1]: Introdotto dal n. I 1 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° apr. 2020 (RU 2020 957; FF 2015 2849).
+
+#### D. Numero d’assicurato AVS e numero personale
+
+##### Art. 928*c*[^art_928c-1]
+
+<sup>1</sup> Per identificare le persone fisiche le autorità del registro di commercio utilizzano sistematicamente il numero d’assicurato AVS.
+
+2 Comunicano il numero d’assicurato AVS soltanto ai servizi e alle istituzioni che ne necessitano per adempiere i loro compiti legali relativi al registro di commercio e sono autorizzati a utilizzarlo sistematicamente.
+
+<sup>3</sup> Alle persone fisiche iscritte nella banca dati centrale delle persone è inoltre attribuito un numero personale non significante.
+
+[^art_928c-1]: Introdotto dal n. I 1 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° apr. 2020 (RU 2020 957; FF 2015 2849).
 
 ### Titolo trentesimoprimo: Delle ditte commerciali
 
@@ -16851,7 +16879,7 @@ Inoltre, sono applicabili le disposizioni finali e transitorie della legge feder
 
 4\. La presente legge abroga tutte le disposizioni ad essa contrarie, in particolare l’ordinanza del Consiglio federale del 20 febbraio 1918[^disposizioni_finali_del_capo_secondo_del-3] sulla comunione dei creditori nei prestiti per obbligazioni.
 
-5\. Il Consiglio federale fissa la data dell’entrata in vigore della presente legge. <br>
+5\. Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
 [^disposizioni_finali_del_capo_secondo_del-2]: Le mod. possono essere consultate alla RU 1949 I 822.
 [^disposizioni_finali_del_capo_secondo_del-3]: [RU 34 249, 35 396, 36 599 933]
