@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20200101/de"
-version_date: "2020-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20200401/de"
+version_date: "2020-04-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesgesetz <br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Januar 2020)
+vom 30. März 1911 (Stand am 1. April 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -10613,7 +10613,7 @@ Ist die Gesellschaft offensichtlich überschuldet und unterlässt der Verwaltung
 
 <sup>3</sup> Liegt ein wichtiger Grund vor, so kann die Gesellschaft vom Richter die Abberufung von Personen verlangen, die dieser eingesetzt hat.
 
-[^art_731b-1]: Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279). Mit Inkrafttreten der Änd. vom 17. März 2017 des OR (Handelsregisterrecht) (BBl 2017 2433), erhält Abs. 1 den Wortlaut von Ziff. II dieser Änd.
+[^art_731b-1]: Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019, Ziff. 4 in Kraft ab 1. Mai 2021 (AS 2019 3161, 2020 957; BBl 2019 279).
 [^art_731b-2]: Eingefügt durch Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
 
 #### Vierter Abschnitt: Herabsetzung des Aktienkapitals
@@ -13158,6 +13158,34 @@ Wer zur Anmeldung einer Eintragung in das Handelsregister verpflichtet ist und d
 <sup>1</sup> Wenn das Gesetz die Beteiligten zur Anmeldung einer Eintragung verpflichtet, hat die Registerbehörde von Amtes wegen gegen die Fehlbaren mit Ordnungsbussen im Betrage von 10 bis 500 Franken einzuschreiten.
 
 <sup>2</sup> Die nämliche Busse ist gegen die Mitglieder der Verwaltung einer Aktiengesellschaft auszusprechen, die der Aufforderung zur Auflegung der Gewinn- und Verlustrechnung und der Bilanz beim Handelsregisteramt nicht nachkommen.
+
+#### Bereits in Kraft gesetzte Artikel der Revision des dreissigsten Titels
+
+##### C. Zentrale Datenbanken
+
+###### Art. 928*b*[^art_928b-1]
+
+<sup>1</sup> Die Oberaufsichtsbehörde des Bundes betreibt die zentralen Datenbanken über die Rechtseinheiten und die Personen, die in den kantonalen Registern eingetragen sind. Die zentralen Datenbanken dienen der Verknüpfung der Daten, der Unterscheidung und dem Auffinden der eingetragenen Rechtseinheiten und Personen.
+
+<sup>2</sup> Die Datenerfassung für die zentrale Datenbank Rechtseinheiten obliegt der Oberaufsichtsbehörde des Bundes. Diese macht die öffentlichen Daten der Rechtseinheiten für Einzelabfragen im Internet gebührenfrei zugänglich.
+
+<sup>3</sup> Die Datenerfassung für die zentrale Datenbank Personen obliegt den Handelsregisterämtern.
+
+<sup>4</sup> Der Bund ist für die Sicherheit der Informationssysteme und die Rechtmässigkeit der Datenbearbeitung verantwortlich.
+
+[^art_928b-1]: Eingefügt durch Ziff. I 1 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. April 2020 (AS 2020 957; BBl 2015 3617).
+
+##### D. AHV-Versicherten-nummer und Personen-nummer
+
+###### Art. 928*c*[^art_928c-1]
+
+<sup>1</sup> Die Handelsregisterbehörden verwenden zur Identifizierung von natürlichen Personen systematisch die AHV-Versichertennummer.
+
+<sup>2</sup> Sie geben die AHV-Versichertennummer nur anderen Stellen und Institutionen bekannt, die sie zur Erfüllung ihrer gesetzlichen Aufgaben im Zusammenhang mit dem Handelsregister benötigen und zur systematischen Verwendung dieser Nummer berechtigt sind.
+
+<sup>3</sup> Den in der zentralen Datenbank Personen erfassten natürlichen Personen wird zusätzlich eine nichtsprechende Personennummer zugeteilt.
+
+[^art_928c-1]: Eingefügt durch Ziff. I 1 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. April 2020 (AS 2020 957; BBl 2015 3617).
 
 ### Einunddreissigster Titel: Die Geschäftsfirmen
 
