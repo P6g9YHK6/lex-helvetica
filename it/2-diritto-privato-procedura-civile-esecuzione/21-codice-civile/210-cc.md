@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20200101/it"
-version_date: "2020-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20200701/it"
+version_date: "2020-07-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 10 dicembre 1907 (Stato 1° luglio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -22,7 +22,7 @@ visto l’articolo 64 della Costituzione federale[^preamble-1] (Cost.);[^preambl
 decreta:
 
 [^preamble-1]: [CS 1 3]. A questa disp. corrisponde ora l’art. 122 della Cost. del 18 apr. 1999 (RS 101).
-[^preamble-2]: Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^preamble-2]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
 ## Titolo preliminare
 
@@ -146,7 +146,7 @@ Chi è maggiorenne e capace di discernimento ha l’esercizio dei diritti civili
 
 [^art_14-1]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 
-###### c. ...
+###### c. …
 
 ###### Art. 15[^art_15-1]
 
@@ -362,11 +362,14 @@ Il domicilio dei maggiorenni sotto curatela generale è nella sede dell’autori
 - 1. obbligare l’attore a versare un’indennità adeguata all’autore della lesione per l’uso esclusivo dell’abitazione; o
 - 2. con il consenso del locatore, trasferire al solo attore i diritti e gli obblighi derivanti dal contratto di locazione.
 
+<sup>3bis</sup> Il giudice comunica la sua decisione alle competenti autorità di protezione dei minori e degli adulti nonché al competente servizio cantonale di cui al capoverso 4 e ad altre autorità e terzi, per quanto ciò appaia necessario all’adempimento dei loro compiti o alla protezione dell’attore o serva all’esecuzione della decisione.[^art_28b-2]
+
 <sup>4</sup> I Cantoni designano un servizio che può decidere l’allontanamento immediato dell’autore della lesione dall’abitazione comune in caso di crisi e disciplinano la procedura.
 
 [^art_28b-1]: Introdotto dal n. I della LF del 16 dic. 1983 (RU 1984 778; FF 1982 II 628). Nuovo testo giusta il n. I della LF del 23 giu. 2006 (Protezione della personalità in caso di violenza, minacce o insidie), in vigore dal 1° lug. 2007 (RU 2007 137; FF 2005 6127 6151).
+[^art_28b-2]: Introdotto dal n. I 1 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
 
-###### 3. ...
+###### 3. …
 
 ###### Art. 28*c* a 28*f*[^art_28c-1]
 
@@ -1337,7 +1340,7 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 - 2. l’autorità di vigilanza decide, su richiesta del consiglio di fondazione, in merito a fatti concernenti la liquidazione parziale di fondi padronali di previdenza con prestazioni discrezionali;
 - 3. esse tengono conto, per analogia, dei principi della parità di trattamento e di adeguatezza.[^art_89a-23]
 
-[^art_89a-1]: Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393). Fino all’entrata della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione) il 1° gen. 2013 (RU 2011 725): art. 89<sup>bis</sup>.
+[^art_89a-1]: Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393). Fino all’entrata della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione) il 1° gen. 2013 (RU 2011 725): art. 89bis.
 [^art_89a-2]: RS 220
 [^art_89a-3]: Nuovo testo giusta il n. II art. 2 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
 [^art_89a-4]: Abrogato dal n. III della LF del 21 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 3067; FF 1996 I 493 509).
@@ -2253,7 +2256,7 @@ La convenzione matrimoniale si fa per atto pubblico firmato dalle persone contra
 
 <sup>3</sup> L’istanza di separazione dei beni per durevole incapacità di discernimento può essere proposta anche dal rappresentante legale del coniuge incapace.
 
-###### 2. ...
+###### 2. …
 
 ###### Art. 186[^art_186-1]
 
@@ -2315,7 +2318,7 @@ In caso di separazione dei beni, la liquidazione fra i coniugi è retta dalle no
 
 <sup>2</sup> Se tali beni sono passati in proprietà di uno dei coniugi, questi è tenuto al pagamento dei debiti, ma può limitare questa responsabilità in quanto provi che i beni ricevuti non bastano per il pagamento integrale.
 
-###### E. ...
+###### E. …
 
 ###### Art. 194[^art_194-1]
 
@@ -2872,7 +2875,7 @@ Se un bene è in comproprietà, il coniuge che provi d’avere un interesse prep
 
 [^art_252-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 
-###### B. ...
+###### B. …
 
 ###### Art. 253[^art_253-1]
 
@@ -3634,7 +3637,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 [^art_279-1]: Nuovo testo il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237; FF 1974 II 1).
 [^art_279-2]: Abrogati dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 
-###### II e III ...
+###### II e III …
 
 ###### Art. 280 a 284[^art_280-1]
 
@@ -5973,7 +5976,7 @@ La porzione legittima è:
 [^art_471-1]: Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 [^art_471-2]: Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
-###### III. ...
+###### III. …
 
 ###### Art. 472[^art_472-1]
 
@@ -6865,7 +6868,7 @@ L’apposizione dei sigilli può essere ordinata nei casi previsti dal diritto c
 
 <sup>3</sup> Per gli eredi istituiti, gli effetti dell’acquisto risalgono al momento dell’apertura della successione, e gli eredi legittimi sono tenuti a consegnar loro l’eredità secondo le regole del possesso.
 
-###### II. ...
+###### II. …
 
 ###### Art. 561[^art_561-1]
 
@@ -9110,7 +9113,7 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 <sup>2</sup> Per l’acquisto dell’usufrutto su cose mobili e fondi e per l’iscrizione valgono, salvo disposizione contraria, le prescrizioni circa la proprietà.
 
-###### 2. ...
+###### 2. …
 
 ###### Art. 747[^art_747-1]
 
@@ -10714,7 +10717,7 @@ La compera a patto di ricupera, professionalmente esercitata, è parificata al p
 
 [^art_915-1]: Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 
-##### Capo quarto: ...
+##### Capo quarto: …
 
 ### Parte terza: Del possesso e del registro fondiario
 
@@ -11603,8 +11606,15 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 
 Le disposizioni della modifica del 16 dicembre 2005[^art_6c-2] concernenti la contabilità e l’ufficio di revisione si applicano dal primo esercizio che comincia con l’entrata in vigore della presente legge o successivamente.
 
+Art. 6d[^art_6c-3]
+
 [^art_6c-1]: Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 [^art_6c-2]: RU 2007 4791; FF 2002 2841, 2004 3545
+[^art_6c-3]: Introdotto dal n. I 1 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
+
+##### IV. Protezione della personalità da violenze, minacce e insidie
+
+Ai procedimenti pendenti al momento dell’entrata in vigore della modifica del 14 dicembre 2018 si applica la legge nuova.
 
 #### C. Diritto di famiglia
 
@@ -11887,7 +11897,7 @@ Le norme sulla protezione dei creditori in caso di modificazione del regime dei 
 <sup>2</sup> Le persone che non hanno ancora compiuto venti anni al momento dell’entrata in vigore della legge federale del 7 ottobre 1994, anche se sono maggiorenni, possono ancora essere adottate secondo le disposizioni applicabili ai minorenni nella misura in cui la domanda sia presentata prima del compimento del ventesimo anno d’età e nei due anni successivi all’entrata in vigore della legge suddetta.[^art_12a-3]
 
 [^art_12a-1]: Introdotto dal n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973 (RU 1972 2653; FF 1971 II 85).
-[^art_12a-2]: Art. 465 CC nel testo del 1° gen. 1912: <sup>1</sup> Il figlio adottivo ed i suoi discendenti hanno, verso l’adottante, i medesimi diritti ereditari dei discendenti legittimi. <sup>2</sup> L’adottante ed i suoi parenti consanguinei non hanno diritto all’eredità dell’adottato.
+[^art_12a-2]: Art. 465 CC nel testo del 1° gen. 1912: 1 Il figlio adottivo ed i suoi discendenti hanno, verso l’adottante, i medesimi diritti ereditari dei discendenti legittimi. 2 L’adottante ed i suoi parenti consanguinei non hanno diritto all’eredità dell’adottato.
 [^art_12a-3]: Introdotto dal n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126; FF 1993 I 921).
 
 ###### 2. Procedure pendenti
@@ -12190,7 +12200,7 @@ La disdetta dei crediti garantiti da pegno immobiliare e la trasmissione dei tit
 
 [^art_30-3]: Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 
-###### 8. ...
+###### 8. …
 
 ###### Art. 31 e 32[^art_31-1]
 
@@ -12278,7 +12288,7 @@ Il possesso è soggetto alla legge nuova dall’entrata in vigore di questo codi
 
 ###### 2. Misurazione ufficiale
 
-###### a. ...
+###### a. …
 
 ###### Art. 39[^art_39-2]
 
@@ -12469,7 +12479,7 @@ Le concessioni di acque pubbliche, in quanto siano date per almeno trent’anni 
 
 [^art_56-2]: Vedi ora l’art. 59 della LF del 22 dic. 1916 sulla utilizzazione delle forze idriche (RS 721.80).
 
-#### F. a H. ...
+#### F. a H. …
 
 ##### Art. 57[^art_57-3]
 
@@ -13282,6 +13292,6 @@ Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui la
 
 <sup>2</sup> Ognuno ha il diritto di esaminare il registro dei beni matrimoniali e di chiederne degli estratti.
 
-<sup>3</sup> La pubblicazione delle convenzioni matrimoniali indica soltanto il regime dei beni adottato dai coniugi. <br>
+<sup>3</sup> La pubblicazione delle convenzioni matrimoniali indica soltanto il regime dei beni adottato dai coniugi.
 
 ## Indice
