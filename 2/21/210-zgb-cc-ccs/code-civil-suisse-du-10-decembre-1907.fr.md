@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20200101/fr"
-version_date: "2020-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20200701/fr"
+version_date: "2020-07-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,11 +13,11 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er janvier 2020)
+du 10 décembre 1907 (Etat le 1er juillet 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 64 de la constitution[^preamble-1];[^preamble-2] <br>vu le message du Conseil fédéral du 28 mai 1904[^preamble-3],
+vu l’art. 64 de la constitution[^preamble-1],[^preamble-2] <br>vu le message du Conseil fédéral du 28 mai 1904[^preamble-3],
 
 décrète:
 
@@ -37,7 +37,7 @@ décrète:
 
 <sup>3</sup> Il s’inspire des solutions consacrées par la doctrine et la jurisprudence.
 
-### B. étendue des droits civils
+### B. Étendue des droits civils
 
 #### I. Devoirs généraux
 
@@ -359,9 +359,12 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 - 1. astreindre le demandeur à verser à l’auteur de l’atteinte une indemnité appropriée pour l’utilisation exclusive du logement;
 - 2. avec l’accord du bailleur, attribuer au seul demandeur les droits et les obligations qui résultent du contrat de bail.
 
+<sup>3bis</sup> Il communique sa décision aux autorités de protection de l’enfant et de l’adulte compétentes et au service cantonal visé à l’al. 4, ainsi qu’à d’autres autorités ou à des tiers si cela semble nécessaire à l’accomplissement de leur tâche ou à la protection du demandeur ou si cela sert à l’exécution de la décision.[^art_28b-2]
+
 <sup>4</sup> Les cantons désignent un service qui peut prononcer l’expulsion immédiate du logement commun en cas de crise, et règlent la procédure.
 
 [^art_28b-1]: Introduit par le ch. I de la LF du 16 déc. 1983 (RO 1984 778; FF 1982 II 661). Nouvelle teneur selon le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1er juil. 2007 (RO 2007 137; FF 2005 6437 6461).
+[^art_28b-2]: Introduit par le ch. I 1 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
 
 ###### 3. …
 
@@ -618,7 +621,7 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 - 8. [^art_43a-14] les services fédéraux compétents pour la tenue du registre des Suisses de l’étranger prévu à l’art. 4, al. 1, de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^art_43a-15].
 
 [^art_43a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
-[^art_43a-2]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 (RO 2013 1035; FF 2011 2045).
+[^art_43a-2]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
 [^art_43a-3]: RS 143.1
 [^art_43a-4]: Nouvelle teneur selon l’annexe 1 ch. 4 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
 [^art_43a-5]: RS 361
@@ -1334,7 +1337,7 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 - 2. l’autorité de surveillance décide, sur demande du conseil de fondation, de la liquidation partielle des fonds patronaux de prévoyance à prestations discrétionnaires;
 - 3. elles tiennent compte, par analogie, des principes de l’égalité de traitement et de l’adéquation.[^art_89a-24]
 
-[^art_89a-1]: Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845). Jusqu’à l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation) le 1<sup>er</sup> janv. 2013 (RO 2011 725): art. 89bis.
+[^art_89a-1]: Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845). Jusqu’à l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation) le 1er janv. 2013 (RO 2011 725): art. 89bis.
 [^art_89a-2]: RS 220
 [^art_89a-3]: Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
 [^art_89a-4]: Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
@@ -1509,7 +1512,7 @@ Toute personne qui veut se remarier doit établir que son précédent mariage a 
 
 <sup>4</sup> L’office de l’état civil communique à l’autorité compétente l’identité des fiancés qui n’ont pas établi la légalité de leur séjour en Suisse.[^art_99-3]
 
-[^art_99-1]: Nouvelle teneur selon le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 (RO 2013 1035; FF 2011 2045).
+[^art_99-1]: Nouvelle teneur selon le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
 [^art_99-2]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2020 (RO 2019 3813; FF 2017 6395).
 [^art_99-3]: Introduit par le ch. I de la LF du 12 juin 2009 (Empêcher les mariages en cas de séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247 2261).
 
@@ -1574,8 +1577,8 @@ Le mariage doit être annulé:
 
 [^art_105-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2006 (RO 2005 5685; FF 2003 1192).
 [^art_105-2]: Introduit par l’annexe ch. II 4 de la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
-[^art_105-3]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 (RO 2013 1035; FF 2011 2045).
-[^art_105-4]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 (RO 2013 1035; FF 2011 2045).
+[^art_105-3]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
+[^art_105-4]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
 
 ###### II. Action
 
@@ -1587,7 +1590,7 @@ Le mariage doit être annulé:
 
 <sup>3</sup> L’action peut être intentée en tout temps.
 
-[^art_106-1]: Phrase introduite par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 (RO 2013 1035; FF 2011 2045).
+[^art_106-1]: Phrase introduite par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
 
 ###### C. Causes relatives
 
@@ -1602,7 +1605,7 @@ Un époux peut demander l’annulation du mariage:
 - 3. lorsqu’il a contracté mariage en ayant été à dessein induit en erreur au sujet de qualités personnelles essentielles de son conjoint.
 - 4. [^art_107-1] …
 
-[^art_107-1]: Abrogé par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, avec effet au 1<sup>er</sup> juil. 2013 (RO 2013 1035; FF 2011 2045).
+[^art_107-1]: Abrogé par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, avec effet au 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
 
 ###### II. Action
 
@@ -7564,7 +7567,7 @@ Le partage peut être rescindé pour les mêmes causes que les autres contrats.
 
 #### Titre dix-huitième: Dispositions générales
 
-##### A. éléments du droit de propriété
+##### A. Éléments du droit de propriété
 
 ###### I. En général
 
@@ -7967,7 +7970,7 @@ Les règles admises pour la prescription des créances s’appliquent à la comp
 
 ###### Art. 664
 
-<sup>1</sup> Les choses sans maître et les biens du domaine public sont soumis à la haute police de l’état sur le territoire duquel ils se trouvent.
+<sup>1</sup> Les choses sans maître et les biens du domaine public sont soumis à la haute police de l’État sur le territoire duquel ils se trouvent.
 
 <sup>2</sup> Sauf preuve contraire, les eaux publiques, de même que les régions impropres à la culture, rochers, éboulis, névés, glaciers et les sources en jaillissant, ne rentrent pas dans le domaine privé.
 
@@ -8283,7 +8286,7 @@ Les droits de préemption sur les entreprises et les immeubles agricoles sont en
 
 La législation cantonale peut déterminer la distance que les propriétaires sont tenus d’observer dans leurs plantations, selon les diverses espèces de plantes et d’immeubles; elle peut, d’autre part, obliger les voisins à souffrir que les branches et les racines d’arbres fruitiers avancent sur leurs fonds, comme aussi régler ou supprimer le droit du propriétaire aux fruits pendant sur son terrain.
 
-###### 4. écoulement des eaux
+###### 4. Écoulement des eaux
 
 ###### Art. 689
 
@@ -8873,7 +8876,7 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 [^art_724-1]: Nouvelle teneur selon l’art. 32 ch. 1 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RO 2005 1869; FF 2002 505).
 [^art_724-2]: Introduit par l’art. 32 ch. 1 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RO 2005 1869; FF 2002 505).
 
-###### IV. épaves
+###### IV. Épaves
 
 ###### Art. 725
 
@@ -9945,13 +9948,13 @@ Lorsqu’un droit de gage a été constitué en rang postérieur et qu’il n’
 
 <sup>1</sup> Lorsqu’un immeuble rural a augmenté de valeur par suite d’une amélioration du sol exécutée avec le concours d’autorités publiques, le propriétaire peut le grever pour sa part de frais, en faveur de son créancier, d’un droit de gage, qui est inscrit au registre foncier et qui prime toutes les autres charges inscrites sur le fonds.
 
-<sup>2</sup> Le propriétaire ne peut grever son fonds que pour les deux tiers au plus de ses frais, lorsque l’amélioration du sol a été exécutée sans subside de l’état.
+<sup>2</sup> Le propriétaire ne peut grever son fonds que pour les deux tiers au plus de ses frais, lorsque l’amélioration du sol a été exécutée sans subside de l’État.
 
 ###### 2. Extinction de la créance et du gage
 
 ###### Art. 821
 
-<sup>1</sup> Dans les cas d’améliorations du sol exécutées sans subside de l’état, la dette inscrite sera amortie par des annuités qui ne peuvent être inférieures à 5 % du capital.
+<sup>1</sup> Dans les cas d’améliorations du sol exécutées sans subside de l’État, la dette inscrite sera amortie par des annuités qui ne peuvent être inférieures à 5 % du capital.
 
 <sup>2</sup> Le droit de gage s’éteint, tant pour la créance que pour chaque annuité, trois ans après qu’elles sont devenues exigibles, et les créanciers postérieurs avancent selon leur rang.
 
@@ -11109,7 +11112,7 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 [^art_953-1]: Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369: FF 1988 II 1293).
 
-###### 3. émoluments
+###### 3. Émoluments
 
 ###### Art. 954
 
@@ -11403,7 +11406,7 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 ##### E. Radiation et modification des inscriptions
 
-###### I. épuration
+###### I. Épuration
 
 ###### 1. En cas de division d’un immeuble
 
@@ -11591,6 +11594,14 @@ Les dispositions de la modification du 16 décembre 2005[^art_6c-2] concernant l
 
 [^art_6c-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 [^art_6c-2]: RO 2007 4791; FF 2002 2949, 2004 3745
+
+##### IV. Protection de la personnalité contre la violence, les menaces et le harcèlement
+
+###### Art. 6*d*[^art_6d-1]
+
+Les procédures pendantes sont soumises au nouveau droit dès l’entrée en vigueur de la modification du 14 décembre 2018.
+
+[^art_6d-1]: Introduit par le ch. I 1 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
 
 #### C. Droit de la famille
 
@@ -12250,7 +12261,7 @@ La possession est régie par le présent code dès l’entrée en vigueur de cel
 
 ##### X. Registre foncier
 
-###### 1. établissement
+###### 1. Établissement
 
 ###### Art. 38
 
